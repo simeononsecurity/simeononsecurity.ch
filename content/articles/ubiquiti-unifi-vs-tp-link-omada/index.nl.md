@@ -1,7 +1,7 @@
 ---
 title: "Ubiquiti Unifi versus TP-Link Omada: welk netwerksysteem past bij u?"
 date: 2023-05-06
-lastmod: 2026-11-27
+lastmod: 2026-11-28
 toc: true
 draft: false
 description: "Vergelijk de netwerksystemen Ubiquiti Unifi en TP-Link Omada op beheer, hardware, ondersteuning, functies en prijzen, zodat u het systeem kiest dat bij uw behoeften past."
@@ -192,7 +192,7 @@ Recente verbeteringen aan Omada zijn onder meer:
 
 ### Nadelen
 
-**Beperkingen van het ecosysteem:** Omada biedt sterke netwerkfuncties, **maar mist het brede ecosysteem** van Ubiquiti. TP-Link heeft geen rechtstreeks equivalent van Unifi Protect (videobewaking), Unifi Access (toegangscontrole) of Unifi Talk (VoIP-telefonie).
+**Beperkingen van het ecosysteem:** [Omada Central](https://www.tp-link.com/us/support/faq/4476/) beheert Omada- en VIGI-camera's naast netwerkapparatuur. Camera's van andere fabrikanten vereisen een compatibele netwerkvideorecorder (NVR) van Omada of VIGI en bieden beperkte functies. [Fusion Pro-gateways](https://www.omadanetworks.com/us/business-networking/omada/fusion-gateway/) hebben ingebouwd videobeheer; standaard Fusion-modellen beheren alleen het netwerk.
 
 **Omvang van de community:** De **Omada-community groeit, maar is kleiner** dan die van Unifi. Daardoor zijn er mogelijk minder handleidingen, integraties en oplossingen van gebruikers.
 
@@ -202,7 +202,7 @@ Recente verbeteringen aan Omada zijn onder meer:
 
 ### Belangrijkste punten:
 - **Scherpe prijzen** en een goede prijs-kwaliteitverhouding.
-- Een groeiend productaanbod dat vooral op netwerken is gericht.
+- Netwerken en videobewaking.
 - Een **lagere instapdrempel** voor kleine bedrijven en prosumers.
 - **Meerdere controlleropties: software**, hardware en cloud.
 - Betrouwbare hardware met **goede garantieondersteuning**.
@@ -330,7 +330,7 @@ De vergelijking hieronder is gebaseerd op onafhankelijke tests in praktijksituat
 | 10GbE-opties | ✓ | ✓ | Gelijkspel |
 | PoE++-ondersteuning | ✓ | ✓ | Gelijkspel |
 | **Ecosysteem** |||
-| Videobewaking | ✓ (Unifi Protect) | ✗ | Unifi |
+| Videobewaking | ✓ (Unifi Protect) | ✓ (Omada Central, Fusion Pro) | Afhankelijk van camera's en functies |
 | Toegangscontrole | ✓ (Unifi Access) | ✗ | Unifi |
 | VoIP-systeem | ✓ (Unifi Talk) | ✗ | Unifi |
 | **Ondersteuning en community** |||
@@ -458,7 +458,7 @@ ______
 ✓ een **langere garantie** nodig hebt (vijf jaar tegenover één jaar)\
 ✓ flexibiliteit wilt bij de **keuze** van de controller (software, hardware of cloud)\
 ✓ een **eenvoudigere interface** wilt zonder essentiële functies op te geven\
-✓ geen geïntegreerde videobewaking of toegangscontrole nodig hebt\
+✓ een opstelling zoekt die je camera's en de gewenste opnamefuncties ondersteunt\
 ✓ waarde hecht aan **meer switchpoorten** en grotere PoE-budgetten\
 ✓ de voorkeur geeft aan een traditionele architectuur **met** aparte router, switch en access points\
 ✓ goede **prestaties wilt** zonder premiumprijzen te betalen
@@ -496,7 +496,7 @@ ______
 | **Updatefrequentie** | Maandelijks | Per kwartaal | Unifi |
 | **Omvang community** | Zeer groot (meer dan 150.000 op Reddit) | Groeiend (meer dan 15.000 op Reddit) | Unifi |
 | **Documentatie** | Uitstekend | Zeer goed | Unifi |
-| **Breedte ecosysteem** | Protect, Access, Talk, ID | Alleen netwerken | Unifi |
+| **Breedte ecosysteem** | Protect, Access, Talk, ID | Netwerken en videobewaking (Omada Central, Fusion Pro) | Unifi |
 | **Beschikbaarheid Wi-Fi 7** | Ja (U7 Pro $299) | Ja (EAP773 $349) | Unifi (prijs) |
 | **Geschikt voor** | Functierijke implementaties en ecosysteemgebruikers | Prijsbewuste gebruikers en netwerkfocus | Afhankelijk van behoeften |
 

@@ -1,7 +1,7 @@
 ---
 title: "Ubiquiti Unifi et TP-Link Omada : quel système réseau choisir ?"
 date: 2023-05-06
-lastmod: 2026-11-27
+lastmod: 2026-11-28
 toc: true
 draft: false
 description: "Comparez Ubiquiti Unifi et TP-Link Omada en matière de gestion, matériel, assistance, fonctionnalités et tarifs pour choisir le système réseau adapté à vos besoins."
@@ -192,7 +192,7 @@ Les améliorations récentes de l'écosystème Omada comprennent :
 
 ### Inconvénients
 
-**Limites de l'écosystème :** Omada propose des fonctions réseau robustes, **mais n'a pas l'écosystème** complet d'Ubiquiti. TP-Link n'offre pas d'équivalents directs à Unifi Protect (vidéosurveillance), Unifi Access (contrôle d'accès) ou Unifi Talk (téléphonie VoIP).
+**Limites de l'écosystème :** [Omada Central](https://www.tp-link.com/us/support/faq/4476/) gère les caméras Omada et VIGI en même temps que les équipements réseau. Les caméras tierces nécessitent un enregistreur vidéo réseau (NVR) Omada ou VIGI compatible et leurs fonctions sont limitées. Les [passerelles Fusion Pro](https://www.omadanetworks.com/us/business-networking/omada/fusion-gateway/) intègrent la gestion vidéo ; les modèles Fusion standard gèrent uniquement le réseau.
 
 **Taille de la communauté :** La **communauté Omada grandit, mais reste** plus petite que celle d'Unifi. Les guides tiers, intégrations et ressources de dépannage peuvent donc être moins nombreux.
 
@@ -202,7 +202,7 @@ Les améliorations récentes de l'écosystème Omada comprennent :
 
 ### Points clés :
 - **Prix agressifs** et excellent rapport qualité-prix.
-- Gamme de produits en expansion, principalement axée sur les réseaux.
+- Réseau et vidéosurveillance.
 - **Seuil d'entrée plus bas** pour les petites entreprises et les prosumers.
 - **Plusieurs options pour le contrôleur** : logiciel, matériel et cloud.
 - Matériel fiable et **garantie solide**.
@@ -330,7 +330,7 @@ Ces résultats s'appuient sur des tests indépendants en conditions réelles.
 | Options 10GbE | ✓ | ✓ | Égalité |
 | Prise en charge du PoE++ | ✓ | ✓ | Égalité |
 | **Écosystème** |||
-| Vidéosurveillance | ✓ (Unifi Protect) | ✗ | Unifi |
+| Vidéosurveillance | ✓ (Unifi Protect) | ✓ (Omada Central, Fusion Pro) | Selon les caméras et les fonctions |
 | Contrôle d'accès | ✓ (Unifi Access) | ✗ | Unifi |
 | Système VoIP | ✓ (Unifi Talk) | ✗ | Unifi |
 | **Assistance et communauté** |||
@@ -458,7 +458,7 @@ ______
 ✓ avez besoin d'une **garantie plus longue** (5 ans contre 1 an)\
 ✓ préférez **choisir le mode de déploiement du contrôleur** (logiciel, matériel ou cloud)\
 ✓ souhaitez une **interface plus simple** sans sacrifier les fonctions essentielles\
-✓ n'avez pas besoin de vidéosurveillance ni de contrôle d'accès intégrés\
+✓ recherchez une installation compatible avec vos caméras et les fonctions d'enregistrement dont vous avez besoin\
 ✓ appréciez **davantage de ports de commutateur** et un budget PoE supérieur\
 ✓ préférez une architecture traditionnelle avec **routeur**, commutateur et points d'accès séparés\
 ✓ **voulez de bonnes performances** sans prix premium
@@ -496,7 +496,7 @@ ______
 | **Fréquence des mises à jour** | Mensuelle | Trimestrielle | Unifi |
 | **Taille de la communauté** | Très grande (plus de 150 000 sur Reddit) | En croissance (plus de 15 000 sur Reddit) | Unifi |
 | **Documentation** | Excellente | Très bonne | Unifi |
-| **Étendue de l'écosystème** | Protect, Access, Talk, ID | Réseau uniquement | Unifi |
+| **Étendue de l'écosystème** | Protect, Access, Talk, ID | Réseau et vidéosurveillance (Omada Central, Fusion Pro) | Unifi |
 | **Disponibilité du Wi-Fi 7** | Oui (U7 Pro 299 $) | Oui (EAP773 349 $) | Unifi (prix) |
 | **Idéal pour** | Déploiements riches en fonctions et écosystème | Valeur et réseau spécialisé | Selon les besoins |
 

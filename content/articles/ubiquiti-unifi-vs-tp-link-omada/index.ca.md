@@ -1,7 +1,7 @@
 ---
 title: "Ubiquiti Unifi i TP-Link Omada: quin sistema de xarxa heu de triar?"
 date: 2023-05-06
-lastmod: 2026-11-27
+lastmod: 2026-11-28
 toc: true
 draft: false
 description: "Compareu els sistemes de xarxa Ubiquiti Unifi i TP-Link Omada pel que fa a gestió, maquinari, assistència, funcions i preus per triar l'opció adequada."
@@ -192,7 +192,7 @@ Entre les millores recents de l'ecosistema Omada hi ha:
 
 ### Inconvenients
 
-**Límits de l'ecosistema:** Omada ofereix funcions de xarxa sòlides, **però no té l'ecosistema** complet d'Ubiquiti. TP-Link no ofereix equivalents directes a Unifi Protect (videovigilància), Unifi Access (control d'accés) o Unifi Talk (telefonia VoIP).
+**Límits de l'ecosistema:** [Omada Central](https://www.tp-link.com/us/support/faq/4476/) gestiona les càmeres Omada i VIGI juntament amb els dispositius de xarxa. Les càmeres d'altres fabricants requereixen un gravador de vídeo en xarxa (NVR) compatible d'Omada o VIGI i tenen funcions limitades. Les [passarel·les Fusion Pro](https://www.omadanetworks.com/us/business-networking/omada/fusion-gateway/) integren la gestió de vídeo; els models Fusion estàndard només gestionen la xarxa.
 
 **Mida de la comunitat:** La comunitat **Omada creix, però és més** petita que la d'Unifi. Pot haver-hi menys guies, integracions i recursos comunitaris per resoldre problemes.
 
@@ -202,7 +202,7 @@ Entre les millores recents de l'ecosistema Omada hi ha:
 
 ### Punts clau:
 - **Preus competitius** i bona relació qualitat-preu.
-- Oferta de productes en creixement, centrada principalment en xarxes.
+- Xarxes i videovigilància.
 - **Llindar d'entrada més baix** per a petites empreses i prosumers.
 - **Diverses opcions de controlador: programari**, maquinari i núvol.
 - Maquinari fiable amb **bon suport de garantia**.
@@ -330,7 +330,7 @@ Aquestes dades es basen en proves independents en instal·lacions reals.
 | Opcions 10GbE | ✓ | ✓ | Empat |
 | Compatibilitat amb PoE++ | ✓ | ✓ | Empat |
 | **Ecosistema** |||
-| Videovigilància | ✓ (Unifi Protect) | ✗ | Unifi |
+| Videovigilància | ✓ (Unifi Protect) | ✓ (Omada Central, Fusion Pro) | Depèn de les càmeres i les funcions |
 | Control d'accés | ✓ (Unifi Access) | ✗ | Unifi |
 | Sistema VoIP | ✓ (Unifi Talk) | ✗ | Unifi |
 | **Assistència i comunitat** |||
@@ -458,7 +458,7 @@ ______
 ✓ necessiteu una **garantia més llarga** (5 anys en lloc d'1)<br>
 ✓ preferiu **flexibilitat per desplegar el controlador** (programari, maquinari o núvol)<br>
 ✓ voleu una **interfície més senzilla** sense perdre funcions essencials<br>
-✓ no necessiteu videovigilància ni control d'accés integrats<br>
+✓ voleu una instal·lació compatible amb les vostres càmeres i amb les funcions d'enregistrament que necessiteu<br>
 ✓ valoreu **més ports de commutador** i pressupostos PoE més elevats<br>
 ✓ preferiu l'arquitectura tradicional amb **encaminador**, commutador i punts d'accés separats<br>
 ✓ **voleu bon rendiment** sense pagar preus premium
@@ -496,7 +496,7 @@ ______
 | **Freqüència d'actualització** | Mensual | Trimestral | Unifi |
 | **Mida de la comunitat** | Molt gran (més de 150.000 a Reddit) | En creixement (més de 15.000 a Reddit) | Unifi |
 | **Documentació** | Excel·lent | Molt bona | Unifi |
-| **Amplitud de l'ecosistema** | Protect, Access, Talk, ID | Només xarxes | Unifi |
+| **Amplitud de l'ecosistema** | Protect, Access, Talk, ID | Xarxes i videovigilància (Omada Central, Fusion Pro) | Unifi |
 | **Disponibilitat de Wi-Fi 7** | Sí (U7 Pro $299) | Sí (EAP773 $349) | Unifi (preu) |
 | **Ideal per a** | Instal·lacions riques en funcions i ecosistema | Valor i xarxes especialitzades | Depèn de les necessitats |
 

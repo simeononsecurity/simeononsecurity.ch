@@ -1,7 +1,7 @@
 ---
 title: "Ubiquiti Unifi 与 TP-Link Omada：哪种网络系统适合您？"
 date: 2023-05-06
-lastmod: 2026-11-27
+lastmod: 2026-11-28
 toc: true
 draft: false
 description: "比较 Ubiquiti Unifi 与 TP-Link Omada 网络系统的管理、硬件、支持、功能和价格，帮助您按需选择。"
@@ -192,7 +192,7 @@ Omada 生态系统近期改进包括：
 
 ### 缺点
 
-**生态系统有限：** Omada 提供稳健的网络功能，但**缺少 Ubiquiti 那样全面的生态系统**。TP-Link 没有 Unifi Protect（视频监控）、Unifi Access（门禁控制）或 Unifi Talk（VoIP 电话系统）的直接对应产品。
+**生态系统有限：** [Omada Central](https://www.tp-link.com/us/support/faq/4476/) 可集中管理网络设备以及 Omada 和 VIGI 摄像头。第三方摄像头需要接入兼容的 Omada 或 VIGI 网络录像机（NVR），且可用功能有限。[Fusion Pro 网关](https://www.omadanetworks.com/us/business-networking/omada/fusion-gateway/)内置视频管理功能；标准 Fusion 型号仅支持网络管理。
 
 **社区规模：** Omada 社区持续增长，但**规模小于 Unifi**，因此第三方指南、集成和社区故障排除资源可能较少。
 
@@ -202,7 +202,7 @@ Omada 生态系统近期改进包括：
 
 ### 要点
 - **定价积极**，性价比高
-- 产品生态系统持续扩大，主要聚焦网络
+- 网络和视频监控
 - 小企业和高级个人用户的**入门门槛较低**
 - **控制器部署选项多**：软件、硬件和云
 - 硬件可靠，**保修支持扎实**
@@ -330,7 +330,7 @@ ______
 | 10GbE 选项 | ✓ | ✓ | 平手 |
 | 支持 PoE++ | ✓ | ✓ | 平手 |
 | **生态系统** |||
-| 视频监控 | ✓（Unifi Protect） | ✗ | Unifi |
+| 视频监控 | ✓（Unifi Protect） | ✓ (Omada Central, Fusion Pro) | 取决于摄像头和所需功能 |
 | 门禁控制 | ✓（Unifi Access） | ✗ | Unifi |
 | VoIP 系统 | ✓（Unifi Talk） | ✗ | Unifi |
 | **支持与社区** |||
@@ -458,7 +458,7 @@ ______
 ✓ 您需要**更长的保修期**（5 年，而非 1 年）<br>
 ✓ **您希望灵活部署控制器，可选**软件、硬件或云<br>
 ✓ 您希望获得**更简单的界面**，同时保留核心功能<br>
-✓ 您不需要集成监控或门禁控制<br>
+✓ 您希望选择兼容现有摄像头并支持所需录像功能的系统<br>
 ✓ 您重视**更多交换机端口**和更大的 PoE 功率预算<br>
 ✓ 您偏好传统的独立路由**器**/交换机/AP 架构<br>
 ✓ 您希望获得**良好性能**，但不想支付高端价格
@@ -496,7 +496,7 @@ ______
 | **更新频率** | 每月 | 每季度 | Unifi |
 | **社区规模** | 很大（Reddit 超过 15 万成员） | 正在增长（Reddit 超过 1.5 万成员） | Unifi |
 | **文档** | 优秀 | 很好 | Unifi |
-| **生态系统范围** | Protect、Access、Talk、ID | 仅网络产品 | Unifi |
+| **生态系统范围** | Protect、Access、Talk、ID | 网络和视频监控（Omada Central、Fusion Pro） | Unifi |
 | **Wi-Fi 7 产品** | 有（U7 Pro，299 美元） | 有（EAP773，349 美元） | Unifi（价格） |
 | **适合对象** | 功能丰富的部署、重视生态系统的用户 | 注重价值、专注网络的用户 | 依需求而定 |
 

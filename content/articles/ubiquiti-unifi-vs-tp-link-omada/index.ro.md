@@ -1,7 +1,7 @@
 ---
 title: "Ubiquiti Unifi și TP-Link Omada: ce sistem de rețea să alegeți?"
 date: 2023-05-06
-lastmod: 2026-11-27
+lastmod: 2026-11-28
 toc: true
 draft: false
 description: "Comparați sistemele de rețea Ubiquiti Unifi și TP-Link Omada în privința administrării, hardware-ului, asistenței, funcțiilor și prețurilor pentru a alege opțiunea potrivită nevoilor dvs."
@@ -192,7 +192,7 @@ Sistemul Omada este cunoscut pentru **prețurile competitive**, care oferă **va
 
 ### Dezavantaje
 
-**Limitele ecosistemului:** Deși sistemul Omada oferă funcții solide de rețea, **nu are ecosistemul cuprinzător** al Ubiquiti. TP-Link nu oferă echivalente directe pentru Unifi Protect (supraveghere video), Unifi Access (controlul accesului) sau Unifi Talk (sistem de telefonie VoIP).
+**Limitele ecosistemului:** [Omada Central](https://www.tp-link.com/us/support/faq/4476/) gestionează camerele Omada și VIGI împreună cu echipamentele de rețea. Camerele altor producători necesită un înregistrator video în rețea (NVR) compatibil de la Omada sau VIGI și au funcții limitate. [Gateway-urile Fusion Pro](https://www.omadanetworks.com/us/business-networking/omada/fusion-gateway/) au gestionare video integrată; modelele Fusion standard gestionează doar rețeaua.
 
 **Dimensiunea comunității:** Comunitatea Omada este în creștere, dar **mai mică decât cea Unifi**, ceea ce poate însemna mai puține ghiduri terțe, integrări și resurse comunitare de depanare.
 
@@ -202,7 +202,7 @@ Sistemul Omada este cunoscut pentru **prețurile competitive**, care oferă **va
 
 ### Idei principale
 - **Prețuri competitive** și valoare bună
-- Ecosistem de produse în creștere, axat în principal pe rețelistică
+- Rețea și supraveghere video
 - **Prag de intrare mai mic** pentru companii mici și utilizatori avansați de acasă
 - **Mai multe opțiuni de implementare a controlerului**: software, hardware și cloud
 - Hardware fiabil și **suport bun pentru garanție**
@@ -330,7 +330,7 @@ Pe baza testelor independente în implementări reale:
 | Opțiuni 10GbE | ✓ | ✓ | Egalitate |
 | Suport PoE++ | ✓ | ✓ | Egalitate |
 | **Ecosistem** |||
-| Supraveghere video | ✓ (Unifi Protect) | ✗ | Unifi |
+| Supraveghere video | ✓ (Unifi Protect) | ✓ (Omada Central, Fusion Pro) | Depinde de camere și de funcții |
 | Controlul accesului | ✓ (Unifi Access) | ✗ | Unifi |
 | Sistem VoIP | ✓ (Unifi Talk) | ✗ | Unifi |
 | **Asistență și comunitate** |||
@@ -458,7 +458,7 @@ ______
 ✓ Aveți nevoie de **garanție mai lungă** (5 ani față de 1 an)<br>
 ✓ Preferați **flexibilitate la implementarea controlerului**: software, hardware sau cloud<br>
 ✓ Doriți o **interfață mai simplă** fără să renunțați la funcțiile esențiale<br>
-✓ Nu aveți nevoie de supraveghere sau control al accesului integrate<br>
+✓ Căutați un sistem compatibil cu camerele și cu funcțiile de înregistrare de care aveți nevoie<br>
 ✓ Apreciați **mai multe porturi de switch** și bugete PoE mai mari<br>
 ✓ Preferați arhitectura tradițională **cu** router, switch și AP separate<br>
 ✓ Aveți nevoie de **performanță bună** fără prețuri premium
@@ -496,7 +496,7 @@ ______
 | **Frecvența actualizărilor** | Lunară | Trimestrială | Unifi |
 | **Dimensiunea comunității** | Foarte mare (peste 150K pe Reddit) | În creștere (peste 15K pe Reddit) | Unifi |
 | **Documentație** | Excelentă | Foarte bună | Unifi |
-| **Amploarea ecosistemului** | Protect, Access, Talk, ID | Doar rețelistică | Unifi |
+| **Amploarea ecosistemului** | Protect, Access, Talk, ID | Rețea și supraveghere video (Omada Central, Fusion Pro) | Unifi |
 | **Disponibilitate Wi-Fi 7** | Da (U7 Pro 299 USD) | Da (EAP773 349 USD) | Unifi (preț) |
 | **Recomandat pentru** | Implementări bogate în funcții, ecosistem integrat | Utilizatori preocupați de valoare, axați pe rețea | Depinde |
 
