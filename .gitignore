@@ -2,13 +2,9 @@
 /public/
 /assets/jsconfig.json
 
-# Hugo generated resources and build cache. Regenerated on demand by any local
-# build, and restored in CI from actions/cache (see
-# .github/workflows/branch_build_hugo_*.yml), never from git. Each workflow also
-# deletes resources/ before pushing the built output to its website-<lang>
-# branch, so nothing here ever reaches a deploy branch.
-resources/_gen/
-resources/json
+# Hugo rebuilds these caches from source. Keep other resource paths visible to Git.
+/resources/_gen/
+/resources/json/
 hugo_stats.json
 
 # Executable may be added to repository

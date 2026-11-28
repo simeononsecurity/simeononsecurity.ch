@@ -555,13 +555,9 @@ narrow viewport, gained a `:focus-visible` outline and a `prefers-reduced-motion
 `@media (max-width: 767px) { .sponsor-button a::after { margin: auto; } }` rule (targeted a
 `::after` pseudo-element that never existed in the markup) was removed entirely.
 
-**Caution for anyone re-running a full local Hugo build while investigating a CSS/asset
-issue**: `resources/_gen/` is gitignored, so freshly generated cache entries never show up
-in `git status`. Historically tracked copies still do, so `hugo --gc` pruning them appears
-as ` D resources/_gen/images/...`; recover with `git checkout -- resources/` before
-committing anything else. Do not `rm -rf resources/_gen` casually either: a cold-cache
-rebuild takes roughly 2x as long (~240s vs ~110s locally) since every image variant is
-reprocessed from scratch instead of reused.
+Keep the local `resources/_gen/` cache when troubleshooting CSS or templates.
+Hugo reuses those files on later builds. For a cold-cache check, build in a fresh
+checkout and verify the rendered asset URLs resolve in the output.
 
 ## Hugo Content File Conventions for This Site
 
