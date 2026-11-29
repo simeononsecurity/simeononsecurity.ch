@@ -2470,11 +2470,15 @@ def high_confidence_english_paragraphs(text: str, locale: str) -> list[str]:
             capitalized = sum(word[0].isupper() for word in title_words)
             if title_words and capitalized / len(title_words) >= 0.6:
                 continue
-        paragraph = normalize(visible_text(raw, include_link_labels=False))
+        visible = visible_text(raw, include_link_labels=False)
+        paragraph = normalize(visible)
         # Keep accented Latin words intact. Dropping them makes some localized
         # prose look English-heavy because short words overlap with English
         # stopwords.
-        tokens = re.findall(r"[^\W\d_]+(?:'[^\W\d_]+)?", paragraph.lower())
+        # Italian elisions such as all'anno are single words. Normalizing the
+        # apostrophe to a space would count "all" as an English signal.
+        token_text = visible.replace("’", "'") if locale == "it" else paragraph
+        tokens = re.findall(r"[^\W\d_]+(?:'[^\W\d_]+)?", token_text.lower())
         if len(tokens) < 12:
             continue
         english_signals = sum(word in ENGLISH_STOPWORDS for word in tokens)

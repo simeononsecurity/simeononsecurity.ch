@@ -1308,6 +1308,23 @@ class FencedProseTests(unittest.TestCase):
         )
         self.assertEqual(high_confidence_english_paragraphs(romanian, "ro"), [])
 
+    def test_high_confidence_gate_preserves_italian_apostrophes(self):
+        for apostrophe in ("'", "’"):
+            with self.subTest(apostrophe=apostrophe):
+                pricing = (
+                    "**Prezzi (2026)**:\n"
+                    f"- **Individuale**: $36 all{apostrophe}anno\n"
+                    f"- **Famiglie**: $60 all{apostrophe}anno (5 utenti)\n"
+                    f"- **Aziende**: $96 per utente all{apostrophe}anno"
+                )
+                self.assertEqual(high_confidence_english_paragraphs(pricing, "it"), [])
+
+        english = (
+            "The annual subscription is available for all customers who have an "
+            "account, and the provider handles the payment at the end of the year."
+        )
+        self.assertEqual(high_confidence_english_paragraphs(english, "it"), [normalize(english)])
+
     def test_high_confidence_gate_strips_link_labels_but_keeps_english_sentence(self):
         mixed = (
             "- Elija [**StartMail**](https://example.com/) if you seek a user-friendly interface, "

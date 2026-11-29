@@ -738,7 +738,9 @@
   citations do not look like reader prose. The strict paragraph screen skips
   Markdown table rows because copied descriptive cells have their own check,
   and counts accented Latin words as whole tokens before comparing English and
-  locale stopwords.
+  locale stopwords. In Italian paragraph scoring, keep the apostrophe inside
+  elisions such as `all’anno` so the preposition does not count as the
+  English word `all`.
   Run it on the temporary
   candidate before integration and again on the frozen in-tree bundle. Do not
   count code fences, tables, headings, shortcodes, linked list entries that
