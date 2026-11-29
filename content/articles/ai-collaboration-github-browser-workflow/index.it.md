@@ -1,7 +1,7 @@
 ---
 title: "Workflow GitHub con IA per non programmatori: issue e pull request"
 date: 2026-10-01
-lastmod: 2026-11-12
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: "Usa modifiche dal browser, issue, pacchetti di contesto della chat e pull request revisionate senza un ambiente di sviluppo locale."
@@ -72,7 +72,7 @@ Ruolo successivo: maintainer supplies verified main commit and runs checks
 
 ## Aprire un'issue
 
-**Seleziona Issues, New issue** e usa il titolo **`PROP-042: propose thirty-day synthetic retention`**. Incolla questa descrizione e allega il pacchetto delle fonti.
+**Seleziona Issues (problemi), New issue (nuovo problema)** e usa il titolo **`PROP-042: propose thirty-day synthetic retention`**. Incolla questa descrizione e allega il pacchetto delle fonti.
 
 ```text
 Proposta: PROP-042
@@ -93,15 +93,15 @@ Ripristino: reviewed restoration of the approved baseline
 
 ## Inviare modifiche dal browser
 
-1. **Apri la scheda Code del repository.** Seleziona il menu dei branch sopra l'elenco dei file, conferma **`main`**, digita **`proposal-042`** e scegli **Create branch: proposal-042 from main**. Se la creazione del branch non è disponibile, usa un fork approvato o il percorso dell'issue riportato sotto.
+1. **Apri la scheda Code (codice) del repository.** Seleziona il menu dei branch sopra l'elenco dei file, conferma **`main`**, digita **`proposal-042`** e scegli **Create branch (crea un branch): proposal-042 from main**. Se la creazione del branch non è disponibile, usa un fork approvato o il percorso dell'issue riportato sotto.
 2. **Conferma `proposal-042` nel menu dei branch** prima di aprire un file. Seleziona il file e la sua icona a matita per modificarlo. L'editor web di GitHub non modifica un branch protetto.
 3. **Modifica il requisito** a trenta giorni e alla revisione 2. Riapri il menu dei branch prima di ogni modifica restante. Modifica configurazione e runbook sullo stesso branch.
 4. **Modifica `proposal.json`** con to_days 30, from_days 7 e base_revision 1.
 5. **Visualizza l'anteprima Markdown** e controlla la punteggiatura JSON. Esegui il commit di ogni modifica dal browser su **`proposal-042`**.
-6. **Apri Pull requests, poi New pull request.** Confronta **`proposal-042`** con **`main`**, controlla tutte e quattro le modifiche ai file e crea una PR che richiami l'issue. Chiedi al maintainer di allegare un manifest aggiornato della base protetta ed eseguire il controllo di coerenza.
+6. **Apri Pull requests (richieste di integrazione), poi New pull request (nuova richiesta di integrazione).** Confronta **`proposal-042`** con **`main`**, controlla tutte e quattro le modifiche ai file e crea una PR che richiami l'issue. Chiedi al maintainer di allegare un manifest aggiornato della base protetta ed eseguire il controllo di coerenza.
 7. **Richiedi le revisioni dei responsabili** sull'ultima revisione della proposta. Mantieni aperta la consegna finché revisione e rilettura non sono riuscite.
 
-**Registro di navigazione:** annota nome del repository, numero dell'issue, branch della proposta, percorsi dei file modificati, numero della PR, nome del controllo, revisione esaminata e commit finale di `main`. Usa le viste Issues, Code, Pull requests, Actions e PR Checks/Reviews del repository per ritrovarli. Se GitHub sposta un controllo, ritrova lo stesso record usando il numero o l'ID del commit invece di indovinare da uno screenshot. Esporta una nota privata delle prove con gli URL dei record e lo stato osservato. Prima di condividere la nota fuori dal team autorizzato, rimuovi nomi degli account, indirizzi email, token, identificativi del tenant e dati di repository non pertinenti. Conserva la prova non redatta nella posizione privata approvata.
+**Registro di navigazione:** annota nome del repository, numero dell'issue, branch della proposta, percorsi dei file modificati, numero della PR, nome del controllo, revisione esaminata e commit finale di `main`. Usa le viste Issues (problemi), Code (codice), Pull requests (richieste di integrazione), Actions (azioni) e PR Checks/Reviews (controlli/revisioni della PR) del repository per ritrovarli. Se GitHub sposta un controllo, ritrova lo stesso record usando il numero o l'ID del commit invece di indovinare da uno screenshot. Esporta una nota privata delle prove con gli URL dei record e lo stato osservato. Prima di condividere la nota fuori dal team autorizzato, rimuovi nomi degli account, indirizzi email, token, identificativi del tenant e dati di repository non pertinenti. Conserva la prova non redatta nella posizione privata approvata.
 
 **GitHub documenta i percorsi di contribuzione tramite branch e fork.** Un collaboratore senza accesso in scrittura al repository usa un fork approvato o il percorso dell'issue. Un fork non concede accesso alla pubblicazione nel repository originale.
 

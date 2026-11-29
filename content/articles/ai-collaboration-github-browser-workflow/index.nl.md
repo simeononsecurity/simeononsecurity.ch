@@ -1,7 +1,7 @@
 ---
 title: "GitHub AI-workflow voor niet-programmeurs: Issues en pull requests"
 date: 2026-10-01
-lastmod: 2026-11-12
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: "Gebruik browserbewerkingen, Issues, chatcontextpakketten en beoordeelde pull requests zonder lokale ontwikkelomgeving."
@@ -72,7 +72,7 @@ Volgende rol: maintainer supplies verified main commit and runs checks
 
 ## Een Issue openen
 
-**Selecteer Issues, New issue** en gebruik de titel **`PROP-042: propose thirty-day synthetic retention`**. Plak deze beschrijving en voeg het bronpakket toe.
+**Selecteer Issues (problemen), New issue (nieuw probleem)** en gebruik de titel **`PROP-042: propose thirty-day synthetic retention`**. Plak deze beschrijving en voeg het bronpakket toe.
 
 ```text
 Voorstel: PROP-042
@@ -93,15 +93,15 @@ Terugdraaien: reviewed restoration of the approved baseline
 
 ## Browserbewerkingen indienen
 
-1. **Open het tabblad Code van de repository.** Selecteer het branchmenu boven de bestandslijst, bevestig **`main`**, typ **`proposal-042`** en kies **Create branch: proposal-042 from main**. Als branchcreatie niet beschikbaar is, gebruik je een goedgekeurde fork of de Issue-route hieronder.
+1. **Open het tabblad Code (code) van de repository.** Selecteer het branchmenu boven de bestandslijst, bevestig **`main`**, typ **`proposal-042`** en kies **Create branch (branch aanmaken): proposal-042 from main**. Als branchcreatie niet beschikbaar is, gebruik je een goedgekeurde fork of de Issue-route hieronder.
 2. **Bevestig `proposal-042` in het branchmenu** voordat je een bestand opent. Selecteer het bestand en het potloodpictogram om te bewerken. De webeditor van GitHub bewerkt geen beschermde branch.
 3. **Bewerk de vereiste** naar dertig dagen en revisie 2. Open het branchmenu opnieuw vóór elke volgende bewerking. Bewerk configuratie en runbook op dezelfde branch.
 4. **Bewerk `proposal.json`** met to_days 30, from_days 7 en base_revision 1.
 5. **Bekijk de Markdown-voorvertoning** en controleer JSON-interpunctie. Commit elke browserbewerking naar **`proposal-042`**.
-6. **Open Pull requests en daarna New pull request.** Vergelijk **`proposal-042`** met **`main`**, controleer alle vier gewijzigde bestanden en maak een PR die naar de Issue verwijst. Vraag de maintainer een vers manifest van de beschermde basis toe te voegen en de consistentiecontrole uit te voeren.
+6. **Open Pull requests (wijzigingsverzoeken) en daarna New pull request (nieuw wijzigingsverzoek).** Vergelijk **`proposal-042`** met **`main`**, controleer alle vier gewijzigde bestanden en maak een PR die naar de Issue verwijst. Vraag de maintainer een vers manifest van de beschermde basis toe te voegen en de consistentiecontrole uit te voeren.
 7. **Vraag beoordelingen van de eigenaren** op de laatste revisie van het voorstel. Houd de overdracht open totdat beoordeling en teruglezen zijn geslaagd.
 
-**Navigatieregister:** noteer repositorynaam, Issuenummer, voorstelbranch, paden van gewijzigde bestanden, PR-nummer, naam van de controle-run, beoordeelde revisie en de laatste `main`-commit. Gebruik de weergaven Issues, Code, Pull requests, Actions en PR Checks/Reviews om ze terug te vinden. Als GitHub een bediening verplaatst, zoek je hetzelfde record via nummer of commit-ID in plaats van te gokken op basis van een screenshot. Exporteer een privébewijsnotitie met record-URL's en waargenomen status. Verwijder accountnamen, e-mailadressen, tokens, tenant-id's en niet-gerelateerde repositorygegevens voordat je de notitie buiten het bevoegde team deelt. Bewaar het onbewerkte bewijs op de goedgekeurde privéplek.
+**Navigatieregister:** noteer repositorynaam, Issuenummer, voorstelbranch, paden van gewijzigde bestanden, PR-nummer, naam van de controle-run, beoordeelde revisie en de laatste `main`-commit. Gebruik de weergaven Issues (problemen), Code (code), Pull requests (wijzigingsverzoeken), Actions (acties) en PR Checks/Reviews (PR-controles/beoordelingen) om ze terug te vinden. Als GitHub een bediening verplaatst, zoek je hetzelfde record via nummer of commit-ID in plaats van te gokken op basis van een screenshot. Exporteer een privébewijsnotitie met record-URL's en waargenomen status. Verwijder accountnamen, e-mailadressen, tokens, tenant-id's en niet-gerelateerde repositorygegevens voordat je de notitie buiten het bevoegde team deelt. Bewaar het onbewerkte bewijs op de goedgekeurde privéplek.
 
 **GitHub documenteert bijdrage-routes via branches en forks.** Een bijdrager zonder schrijfrechten gebruikt een goedgekeurde fork of de Issue-route. Een fork geeft geen publicatierechten op de oorspronkelijke repository.
 

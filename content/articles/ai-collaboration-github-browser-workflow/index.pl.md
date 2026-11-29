@@ -1,7 +1,7 @@
 ---
 title: "Workflow AI w GitHub dla osób bez kodowania: Issues i pull requesty"
 date: 2026-10-01
-lastmod: 2026-11-12
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: "Korzystaj z edycji w przeglądarce, zgłoszeń, pakietów kontekstu czatu i sprawdzonych pull requestów bez lokalnego środowiska programistycznego."
@@ -72,7 +72,7 @@ Następna rola: maintainer supplies verified main commit and runs checks
 
 ## Otwórz Issue
 
-**Wybierz Issues, New issue** i nadaj tytuł **`PROP-042: propose thirty-day synthetic retention`**. Wklej ten opis i dołącz pakiet źródłowy.
+**Wybierz Issues (zgłoszenia), New issue (nowe zgłoszenie)** i nadaj tytuł **`PROP-042: propose thirty-day synthetic retention`**. Wklej ten opis i dołącz pakiet źródłowy.
 
 ```text
 Propozycja: PROP-042
@@ -93,15 +93,15 @@ Wycofanie: reviewed restoration of the approved baseline
 
 ## Wprowadzaj zmiany w przeglądarce
 
-1. **Otwórz kartę Code repozytorium.** Rozwiń menu gałęzi nad listą plików, potwierdź **`main`**, wpisz **`proposal-042`** i wybierz **Create branch: proposal-042 from main**. Jeśli nie możesz utworzyć gałęzi, użyj zatwierdzonego forka albo ścieżki Issue poniżej.
+1. **Otwórz kartę Code (kod) repozytorium.** Rozwiń menu gałęzi nad listą plików, potwierdź **`main`**, wpisz **`proposal-042`** i wybierz **Create branch (utwórz gałąź): proposal-042 from main**. Jeśli nie możesz utworzyć gałęzi, użyj zatwierdzonego forka albo ścieżki Issue poniżej.
 2. **Przed otwarciem pliku potwierdź `proposal-042` w menu gałęzi.** Wybierz plik i ikonę ołówka. Edytor internetowy GitHub nie zmienia chronionej gałęzi.
 3. **Zmień wymaganie** na trzydzieści dni i rewizję 2. Przed każdą kolejną edycją ponownie otwórz menu gałęzi. Konfigurację i instrukcję zmień na tej samej gałęzi.
 4. **Edytuj `proposal.json`**, ustawiając to_days 30, from_days 7 i base_revision 1.
 5. **Wyświetl podgląd Markdown** i sprawdź interpunkcję JSON. Zapisz każdą edycję z przeglądarki w gałęzi **`proposal-042`**.
-6. **Otwórz Pull requests, a następnie New pull request.** Porównaj **`proposal-042`** z **`main`**, sprawdź zmiany we wszystkich czterech plikach i utwórz PR powiązany z Issue. Poproś opiekuna o dołączenie nowego manifestu z chronionej bazy i uruchomienie kontroli spójności.
+6. **Otwórz Pull requests (prośby o scalenie zmian), a następnie New pull request (nowa prośba o scalenie zmian).** Porównaj **`proposal-042`** z **`main`**, sprawdź zmiany we wszystkich czterech plikach i utwórz PR powiązany z Issue. Poproś opiekuna o dołączenie nowego manifestu z chronionej bazy i uruchomienie kontroli spójności.
 7. **Poproś właścicieli o przegląd** końcowej rewizji propozycji. Nie zamykaj dostawy, dopóki przegląd i odczyt kontrolny nie zakończą się powodzeniem.
 
-**Zapis nawigacji:** zanotuj nazwę repozytorium, numer Issue, gałąź propozycji, ścieżki zmienionych plików, numer PR, nazwę uruchomionej kontroli, rewizję poddaną przeglądowi i końcowy commit `main`. Ponownie znajdziesz te dane w widokach Issues, Code, Pull requests, Actions oraz PR Checks/Reviews. Jeśli GitHub przeniesie kontrolkę, znajdź ten sam rekord po numerze lub ID commitu, zamiast zgadywać na podstawie zrzutu ekranu. Wyeksportuj prywatną notatkę dowodową z adresami rekordów i zaobserwowanym stanem. Przed udostępnieniem jej poza upoważnionym zespołem usuń nazwy kont, adresy e-mail, tokeny, identyfikatory tenantów i niepowiązane dane repozytoriów. Nieocenzurowane dowody przechowuj wyłącznie w zatwierdzonym prywatnym miejscu.
+**Zapis nawigacji:** zanotuj nazwę repozytorium, numer Issue, gałąź propozycji, ścieżki zmienionych plików, numer PR, nazwę uruchomionej kontroli, rewizję poddaną przeglądowi i końcowy commit `main`. Ponownie znajdziesz te dane w widokach Issues (zgłoszenia), Code (kod), Pull requests (prośby o scalenie zmian), Actions (działania) oraz PR Checks/Reviews (kontrole/przeglądy PR). Jeśli GitHub przeniesie kontrolkę, znajdź ten sam rekord po numerze lub ID commitu, zamiast zgadywać na podstawie zrzutu ekranu. Wyeksportuj prywatną notatkę dowodową z adresami rekordów i zaobserwowanym stanem. Przed udostępnieniem jej poza upoważnionym zespołem usuń nazwy kont, adresy e-mail, tokeny, identyfikatory tenantów i niepowiązane dane repozytoriów. Nieocenzurowane dowody przechowuj wyłącznie w zatwierdzonym prywatnym miejscu.
 
 **Dokumentacja GitHub opisuje ścieżki współtworzenia przez gałęzie i forki.** Osoba bez prawa zapisu w repozytorium używa zatwierdzonego forka albo ścieżki Issue. Fork nie daje prawa publikacji w oryginalnym repozytorium.
 

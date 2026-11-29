@@ -1,7 +1,7 @@
 ---
 title: "非编码人员的 GitHub AI 工作流：Issues 与拉取请求"
 date: 2026-10-01
-lastmod: 2026-11-12
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: "无需本地开发环境，即可使用浏览器编辑、Issues、聊天上下文包和经过审查的拉取请求。"
@@ -40,15 +40,15 @@ coverCaption: ""
 
 ```text
 项目: export-service-lab
-任务: PROP-042 draft, no publication permission
-授权依据: requirement.json, REQ-17 revision 1
+任务: PROP-042 草稿，无权发布
+授权依据: requirement.json, REQ-17 修订版 1
 基准值: retention_days 7
-策略: POL-01 version 1
+策略: POL-01 版本 1
 请求的提案: retention_days 30
-证据: attach browser-verified commit references
-缺失证据: no runtime deletion observations
-输出: proposed wording, affected files, questions, rollback
-停止条件: source unavailable, changed revision, conflicting authority
+证据: 附上已在浏览器中核验的提交引用
+缺失证据: 没有运行时删除观察记录
+输出: 建议措辞、受影响文件、问题和回滚方案
+停止条件: 源文件不可用、修订版已变更或授权存在冲突
 ```
 
 **私下附上沙箱中的实际修订版。**模板不含已完成的证据。建议发布前，请助手找出缺失的记录。
@@ -57,51 +57,51 @@ coverCaption: ""
 
 ```text
 项目: export-service-lab
-任务: draft PROP-042 in an Issue
-已批准的基准值: REQ-17 revision 1, retention_days 7
-提案: retention_days 30, synthetic export files only
+任务: 在 Issue（问题）中起草 PROP-042
+已批准的基准值: REQ-17 修订版 1, retention_days 7
+提案: retention_days 30，仅适用于合成导出文件
 受影响的记录: requirement.json, config.json, proposal.json, runbook.md
 排除项: 生产数据、备份和法律保留内容
-已知证据: supplied lab baseline files
-缺失证据: current main commit, owner decisions, runtime deletion result
-状态: Draft, publication blocked until current revisions and reviews exist
-下一角色: maintainer supplies verified main commit and runs checks
+已知证据: 提供的实验室基准文件
+缺失证据: main 当前提交、负责人决定和运行时删除结果
+状态: 草稿；当前修订版和审查完成前禁止发布
+下一角色: 维护者提供经过核验的 main 提交并运行检查
 ```
 
 **此材料包已构成完整的提案草稿。**缺失证据一项是刻意保留的。请求发布前，请用实时沙箱修订版替换提供的实验室基线。
 
 ## 创建 Issue
 
-**选择 Issues、New issue**，标题填写 **`PROP-042: propose thirty-day synthetic retention`**。粘贴以下说明并附上源材料包。
+**选择 Issues（问题）、New issue（新建问题）**，标题填写 **`PROP-042：提议将合成数据保留三十天`**。粘贴以下说明并附上源材料包。
 
 ```text
 提案: PROP-042
 状态: Draft
-当前批准值: 7 days, REQ-17 revision 1
+当前批准值: 7 days, REQ-17 修订版 1
 请求值: 30 days
-原因: fictional pilot requirement, not compliance advice
-范围: synthetic export records only
+原因: 虚构试点要求，不构成合规建议
+范围: 仅限合成导出记录
 受影响的文件: requirement.json, config.json, runbook.md
-证据: source revisions and policy version attached
-审阅者: product-owner and operations-owner
-实施审阅者: repository-maintainer
-验收: consistent records, denied publication, fresh handoff
-回滚: reviewed restoration of the approved baseline
+证据: 已附上源文件修订版和策略版本
+审阅者: 产品负责人和运营负责人
+实施审阅者: 代码库维护者
+验收: 记录一致、拒绝发布并完成新交接
+回滚: 经审查后恢复已批准的基准版本
 ```
 
 **请聊天工具将提案与材料包进行比较，**列出假设并起草面向负责人的问题。将草稿保存到 Issue。不要要求它批准更改，也不要把聊天线程当作决策登记簿。
 
 ## 在浏览器中提交编辑
 
-1. **打开仓库的 Code 选项卡。**在文件列表上方打开分支菜单，确认 **`main`**，输入 **`proposal-042`**，然后选择 **Create branch: proposal-042 from main**。如果无法创建分支，请使用已批准的 fork 或下面的 Issue 路径。
+1. **打开仓库的 Code（代码）选项卡。**在文件列表上方打开分支菜单，确认 **`main`**，输入 **`proposal-042`**，然后选择 **Create branch（创建分支）: proposal-042 from main**。如果无法创建分支，请使用已批准的 fork 或下面的 Issue 路径。
 2. **打开文件前，在分支菜单中确认 `proposal-042`。**选择文件和铅笔图标进行编辑。GitHub 网页编辑器不会编辑受保护分支。
 3. **将需求改为三十天并更新到修订版 2。**每次后续编辑前都重新打开分支菜单。在同一分支中编辑配置和运行手册。
 4. **编辑 `proposal.json`**，设置 to_days 30、from_days 7 和 base_revision 1。
 5. **预览 Markdown**并检查 JSON 标点。将每次浏览器编辑提交到 **`proposal-042`**。
-6. **打开 Pull requests，然后选择 New pull request。**比较 **`proposal-042`** 与 **`main`**，检查四个文件的全部更改，并创建关联 Issue 的 PR。请维护者从受保护基线附加新的清单并运行一致性检查。
+6. **打开 Pull requests（拉取请求），然后选择 New pull request（新建拉取请求）。**比较 **`proposal-042`** 与 **`main`**，检查四个文件的全部更改，并创建关联 Issue 的 PR。请维护者从受保护基线附加新的清单并运行一致性检查。
 7. 在最终提案修订版上**请求负责人审查。**直到审查和回读均成功后，再完成交付。
 
-**导航记录：**写下仓库名称、Issue 编号、提案分支、已更改文件路径、PR 编号、检查运行名称、审查的修订版和最终 `main` 提交。之后可在仓库的 Issues、Code、Pull requests、Actions 和 PR Checks/Reviews 视图中查找。如果 GitHub 移动了某个控件，请根据编号或提交 ID 找到同一记录，不要看着截图猜位置。导出一份私密证据说明，记录各条目的 URL 和观察到的状态。将说明分享给授权团队之外的人员前，删除账户名、电子邮件、令牌、租户标识符和无关仓库数据。未脱敏证据仅保存在批准的私密位置。
+**导航记录：**写下仓库名称、Issue 编号、提案分支、已更改文件路径、PR 编号、检查运行名称、审查的修订版和最终 `main` 提交。之后可在仓库的 Issues（问题）、Code（代码）、Pull requests（拉取请求）、Actions（操作）和 PR Checks/Reviews（PR 检查/审查）视图中查找。如果 GitHub 移动了某个控件，请根据编号或提交 ID 找到同一记录，不要看着截图猜位置。导出一份私密证据说明，记录各条目的 URL 和观察到的状态。将说明分享给授权团队之外的人员前，删除账户名、电子邮件、令牌、租户标识符和无关仓库数据。未脱敏证据仅保存在批准的私密位置。
 
 **GitHub 文档介绍了通过分支和 fork 贡献的路径。**没有仓库写入权限的贡献者应使用已批准的 fork 或 Issue 路径。Fork 不会授予向原仓库发布内容的权限。
 
@@ -126,14 +126,14 @@ coverCaption: ""
 ```text
 交接: HANDOFF-042
 提案: PROP-042
-策略: POL-01 version 1
-来源: attach current requirement, runbook, and config revisions
-已发布的值: record after reading main
-已完成: merged files and check reference
-剩余事项: runtime deletion service not tested
-下一角色: operations-owner
-下一步操作: independent source read and runbook verification
-停止条件: changed source, missing access, conflicting authority
+策略: POL-01 版本 1
+来源：附上当前 requirement、runbook 和 config 修订版
+已发布的值：读取 main 后记录
+已完成：已合并的文件和检查引用
+剩余事项：尚未测试运行时删除服务
+下一角色：运营负责人
+下一步操作：独立阅读源文件并核验 runbook
+停止条件：源文件已变更、缺少访问权限或授权冲突
 ```
 
 **新会话只提供映射和交接记录。**要求重新读取源文件，或明确要求提供浏览器证据。助手应根据源记录重建数值，而不是重复前一个助手的摘要。
@@ -174,7 +174,7 @@ coverCaption: ""
 
 ## 检查建议措辞
 
-**不妥措辞示例：**“导出内容现在可以保留三十天。”这句话把交付说成已完成，还漏掉了合成数据范围。审查期间请使用提案表述。
+**不妥措辞示例：**“导出内容现在可以保留三十天。”这句话把交付说成已完成，还漏掉了合成数据范围。审查期间请明确说明这是提案。
 
 ```text
 提议意图:

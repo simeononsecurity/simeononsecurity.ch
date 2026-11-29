@@ -1,12 +1,12 @@
 ---
 title: "गैर-प्रोग्रामर के लिए GitHub AI वर्कफ़्लो: Issues और Pull Requests"
 date: 2026-10-01
-lastmod: 2026-11-14
+lastmod: 2026-11-29
 toc: true
 draft: false
-description: "स्थानीय विकास वातावरण के बिना ब्राउज़र संपादन, Issues, चैट संदर्भ पैकेट और समीक्षा किए गए pull requests का उपयोग करें।"
+description: "स्थानीय विकास वातावरण के बिना ब्राउज़र संपादन, GitHub समस्याओं, चैट संदर्भ पैकेट और समीक्षा किए गए पुल अनुरोधों का उपयोग करें।"
 genre: ["कृत्रिम बुद्धिमत्ता", "टीम सहयोग", "सॉफ्टवेयर इंजीनियरिंग"]
-tags: ["AI सहयोग पाठ्यक्रम", "GitHub ब्राउज़र संपादन", "GitHub Issues", "pull request", "गैर-प्रोग्रामिंग योगदानकर्ता", "संदर्भ पैकेट", "समीक्षा हैंडऑफ़"]
+tags: ["AI सहयोग पाठ्यक्रम", "GitHub ब्राउज़र संपादन", "GitHub समस्याएँ", "पुल अनुरोध", "गैर-प्रोग्रामिंग योगदानकर्ता", "संदर्भ पैकेट", "समीक्षा हैंडऑफ़"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
 coverAlt: "साइबर सुरक्षा कार्यक्षेत्र में साझा परियोजना कार्य की समीक्षा करते पेशेवरों का चित्रण"
 coverCaption: ""
@@ -14,133 +14,133 @@ coverCaption: ""
 
 [AI सहयोग पाठ्यक्रम पर वापस जाएँ](/ai-collaboration-course-start/)
 
-**गैर-प्रोग्रामिंग योगदानकर्ता ब्राउज़र के माध्यम से वही अधिकार नियम अपनाते हैं।** आप GitHub स्रोत पढ़ते हैं, स्वीकृत चैट टूल से मसौदा बनाते हैं और Issue या branch edit भेजते हैं। Maintainer जाँच चलाता है और समीक्षा के बाद प्रकाशित करता है। ब्राउज़र पहुँच coding-agent नियंत्रणों को पार न करे, इसलिए repository protection सक्रिय होने के बाद इस वर्कफ़्लो का उपयोग करें।
+**गैर-प्रोग्रामिंग योगदानकर्ता ब्राउज़र के माध्यम से वही अधिकार नियम अपनाते हैं।** आप GitHub स्रोत पढ़ते हैं, स्वीकृत चैट टूल से मसौदा बनाते हैं और समस्या या शाखा-संपादन भेजते हैं। मेंटेनर जाँच चलाता है और समीक्षा के बाद प्रकाशित करता है। ब्राउज़र पहुँच को कोडिंग एजेंट के नियंत्रणों को पार न करने देने के लिए रिपॉज़िटरी सुरक्षा सक्रिय होने के बाद यह कार्यप्रवाह अपनाएँ।
 
 ## मुख्य बातें
 
-- **ब्राउज़र कार्य** के लिए स्थानीय terminal की आवश्यकता नहीं है।
-- **संदर्भ पैकेट** scope और revision का प्रमाण सुरक्षित रखते हैं।
-- **Issues और branches** प्रस्ताव बने रहते हैं।
-- **Handoffs** लंबित काम और अगली भूमिका बताते हैं।
+- **ब्राउज़र कार्य** के लिए स्थानीय टर्मिनल की आवश्यकता नहीं है।
+- **संदर्भ पैकेट** दायरे और संशोधन का प्रमाण सुरक्षित रखते हैं।
+- **समस्याएँ और शाखाएँ** प्रस्ताव की स्थिति में रहती हैं।
+- **हस्तांतरण** लंबित काम और अगली भूमिका बताते हैं।
 
 ## शुरू करने से पहले
 
-**पूर्वापेक्षाएँ:** [रिपॉज़िटरी सीमा का पाठ](/articles/ai-collaboration-github-repository/), lab का read access और आवश्यकता होने पर स्वीकृत chat tool। **अनुमानित समय:** 45 से 60 मिनट। **कठिनाई:** शुरुआती। केवल Issue भेजने वाले योगदानकर्ता local Git और Actions छोड़ सकते हैं। PR भेजने वाले योगदानकर्ता उस maintainer के साथ समन्वय करते हैं जिसने [agent और Actions lesson](/articles/ai-collaboration-github-agents-actions/) पूरा किया है।
+**पूर्वापेक्षाएँ:** [रिपॉज़िटरी सीमा का पाठ](/articles/ai-collaboration-github-repository/), लैब को पढ़ने की अनुमति और आवश्यकता होने पर स्वीकृत चैट टूल। **अनुमानित समय:** 45 से 60 मिनट। **कठिनाई:** शुरुआती। केवल समस्या भेजने वाले योगदानकर्ता स्थानीय Git और Actions छोड़ सकते हैं। PR भेजने वाले योगदानकर्ता उस मेंटेनर के साथ समन्वय करते हैं जिसने [एजेंट और Actions पाठ](/articles/ai-collaboration-github-agents-actions/) पूरा किया है।
 
-**Connector-विहीन आधार:** GitHub स्वयं खोलें और केवल synthetic excerpts दें। किसी chat subscription सुविधा को मानकर न चलें। Provider स्वीकृत न हो तो उन्हीं records के साथ manually draft करें।
+**कनेक्टर-विहीन आधार:** GitHub स्वयं खोलें और केवल कृत्रिम अंश दें। चैट सदस्यता सुविधा उपलब्ध मानकर न चलें। प्रदाता स्वीकृत न हो तो उन्हीं अभिलेखों से हाथ से मसौदा बनाएँ।
 
-**पूरा होने का परिणाम:** fixed source revisions, proposed wording, प्रभावित files, exclusions और unresolved questions वाला एक Issue या PR hand off करें।
+**पूरा होने का परिणाम:** निश्चित स्रोत संशोधनों, प्रस्तावित शब्दावली, प्रभावित फ़ाइलों, अपवर्जनों और अनसुलझे प्रश्नों वाली GitHub समस्या या PR सौंपें।
 
-## Source packet पढ़ें
+## स्रोत पैकेट पढ़ें
 
 1. **`main` पर MAP-01 खोलें**, फिर POL-01, REQ-17 और RUN-04 खोजें।
-2. **हर source पढ़ें** और browser की commit view से उसकी commit revision दर्ज करें।
-3. **Relevant synthetic sections कॉपी करें** और filenames, revisions, scope तथा exceptions जोड़ें।
-4. **Packet को snapshot-based label करें** जब तक maintainer publication से पहले उसे current sources से compare न कर ले।
+2. **हर स्रोत पढ़ें** और ब्राउज़र के कमिट दृश्य से उसका संशोधन दर्ज करें।
+3. **संबंधित कृत्रिम अनुभाग कॉपी करें** और फ़ाइल नाम, संशोधन, दायरा तथा अपवाद जोड़ें।
+4. **पैकेट को स्नैपशॉट-आधारित चिह्नित करें**, जब तक मेंटेनर प्रकाशन से पहले उसकी मौजूदा स्रोतों से तुलना न कर ले।
 
 ```text
 परियोजना: export-service-lab
-कार्य: PROP-042 draft, no publication permission
-अधिकार: requirement.json, REQ-17 revision 1
+कार्य: PROP-042 का मसौदा, प्रकाशन की अनुमति नहीं
+अधिकार: requirement.json, REQ-17 संशोधन 1
 आधार मान: retention_days 7
-नीति: POL-01 version 1
+नीति: POL-01 संस्करण 1
 अनुरोधित प्रस्ताव: retention_days 30
-साक्ष्य: attach browser-verified commit references
-अनुपलब्ध साक्ष्य: no runtime deletion observations
-आउटपुट: proposed wording, affected files, questions, rollback
-रुकें: source unavailable, changed revision, conflicting authority
+साक्ष्य: ब्राउज़र में सत्यापित कमिट संदर्भ संलग्न करें
+अनुपलब्ध साक्ष्य: रनटाइम हटाने का कोई अवलोकन उपलब्ध नहीं
+आउटपुट: प्रस्तावित शब्दावली, प्रभावित फ़ाइलें, प्रश्न और पूर्ववत करने की प्रक्रिया
+रुकें: स्रोत उपलब्ध नहीं, संशोधन बदल गया या अधिकार पर विरोध है
 ```
 
-**Actual sandbox revisions को निजी रूप से attach करें।** Template में पूरा evidence नहीं है। Publication की recommendation देने से पहले assistant से missing records पहचानने को कहें।
+**वास्तविक सैंडबॉक्स संशोधनों को निजी रूप से संलग्न करें।** नमूने में पूरा साक्ष्य नहीं है। प्रकाशन की सिफारिश देने से पहले सहायक से अनुपलब्ध अभिलेख पहचानने को कहें।
 
-**Live source पढ़ने से पहले भरा गया synthetic packet:**
+**स्रोत को लाइव पढ़ने से पहले भरा गया कृत्रिम पैकेट:**
 
 ```text
 परियोजना: export-service-lab
-कार्य: draft PROP-042 in an Issue
-स्वीकृत आधार मान: REQ-17 revision 1, retention_days 7
-प्रस्ताव: retention_days 30, synthetic export files only
-प्रभावित रिकॉर्ड: requirement.json, config.json, proposal.json, runbook.md
+कार्य: GitHub समस्या में PROP-042 का मसौदा बनाएँ
+स्वीकृत आधार मान: REQ-17 संशोधन 1, retention_days 7
+प्रस्ताव: retention_days 30, केवल कृत्रिम निर्यात फ़ाइलें
+प्रभावित अभिलेख: requirement.json, config.json, proposal.json, runbook.md
 अपवाद: उत्पादन डेटा, बैकअप और कानूनी रोक
-ज्ञात साक्ष्य: supplied lab baseline files
-अनुपलब्ध साक्ष्य: current main commit, owner decisions, runtime deletion result
-स्थिति: Draft, publication blocked until current revisions and reviews exist
-अगली भूमिका: maintainer supplies verified main commit and runs checks
+ज्ञात साक्ष्य: उपलब्ध लैब आधार फ़ाइलें
+अनुपलब्ध साक्ष्य: main का मौजूदा कमिट, स्वामी के निर्णय और रनटाइम हटाने का परिणाम
+स्थिति: मसौदा, मौजूदा संशोधन और समीक्षाएँ मिलने तक प्रकाशन अवरुद्ध
+अगली भूमिका: मेंटेनर main का सत्यापित कमिट देता है और जाँच चलाता है
 ```
 
-**यह packet एक complete draft request है।** Missing-evidence line जानबूझकर रखी गई है। Publication माँगने से पहले supplied lab baseline को live sandbox revisions से बदलें।
+**यह पैकेट मसौदा अनुरोध पूरा करता है।** अनुपलब्ध साक्ष्य वाली पंक्ति जानबूझकर रखी गई है। प्रकाशन माँगने से पहले उपलब्ध लैब आधार को लाइव सैंडबॉक्स संशोधनों से बदलें।
 
-## Issue खोलें
+## GitHub समस्या खोलें
 
-**Issues, New issue चुनें** और title **`PROP-042: propose thirty-day synthetic retention`** रखें। यह description paste करें और source packet attach करें।
+**Issues (समस्याएँ), New issue (नई समस्या) चुनें** और शीर्षक **`PROP-042: तीस दिनों की कृत्रिम प्रतिधारण अवधि का प्रस्ताव`** रखें। यह विवरण पेस्ट करें और स्रोत पैकेट संलग्न करें।
 
 ```text
 प्रस्ताव: PROP-042
-स्थिति: Draft
-वर्तमान स्वीकृत मान: 7 days, REQ-17 revision 1
-अनुरोधित मान: 30 days
-कारण: fictional pilot requirement, not compliance advice
-दायरा: synthetic export records only
+स्थिति: मसौदा
+वर्तमान स्वीकृत मान: 7 दिन, REQ-17 संशोधन 1
+अनुरोधित मान: 30 दिन
+कारण: काल्पनिक पायलट आवश्यकता, अनुपालन सलाह नहीं
+दायरा: केवल कृत्रिम निर्यात अभिलेख
 प्रभावित फ़ाइलें: requirement.json, config.json, runbook.md
-साक्ष्य: source revisions and policy version attached
-समीक्षक: product-owner and operations-owner
-कार्यान्वयन समीक्षक: repository-maintainer
-स्वीकृति: consistent records, denied publication, fresh handoff
-वापस करना: reviewed restoration of the approved baseline
+साक्ष्य: स्रोत संशोधन और नीति संस्करण संलग्न हैं
+समीक्षक: उत्पाद स्वामी और संचालन स्वामी
+कार्यान्वयन समीक्षक: रिपॉज़िटरी मेंटेनर
+स्वीकृति: संगत अभिलेख, प्रकाशन अस्वीकृत और नया हस्तांतरण
+वापस करना: स्वीकृत आधार की समीक्षा के बाद पुनर्स्थापना
 ```
 
-**Chat से proposal को packet के साथ compare करने को कहें**, assumptions की list बनाने और owner questions का draft तैयार करने को कहें। उसका draft Issue में save करें। उससे change approve या publish करने को न कहें और chat thread को decision register न मानें।
+**चैट से प्रस्ताव की पैकेट से तुलना करने**, मान्यताओं की सूची बनाने और स्वामी के प्रश्नों का मसौदा तैयार करने को कहें। उसका मसौदा Issue में सहेजें। उससे बदलाव स्वीकृत या प्रकाशित करने को न कहें और चैट वार्तालाप को निर्णय अभिलेख न मानें।
 
-## Browser edits submit करें
+## ब्राउज़र संपादन भेजें
 
-1. **Repository का Code tab खोलें।** File list के ऊपर branch menu चुनें, **`main`** confirm करें, **`proposal-042`** लिखें और **Create branch: proposal-042 from main** चुनें। Branch creation उपलब्ध न हो तो approved fork या नीचे दिए Issue route का उपयोग करें।
-2. File खोलने से पहले **branch menu में `proposal-042` confirm करें।** File और pencil icon चुनकर edit करें। GitHub web editor protected branch edit नहीं करता।
-3. **Requirement को** thirty days और revision 2 में बदलें। हर बाकी edit से पहले branch menu फिर खोलें। Configuration और runbook को उसी branch पर edit करें।
-4. **`proposal.json` को** to_days 30, from_days 7 और base_revision 1 के साथ edit करें।
-5. **Markdown preview करें** और JSON punctuation जाँचें। हर browser edit को **`proposal-042`** पर commit करें।
-6. **Pull requests, फिर New pull request खोलें।** **`proposal-042`** की तुलना **`main`** से करें, चारों changed files जाँचें और Issue का reference देने वाली PR बनाएँ। Maintainer से protected base का fresh manifest attach करने और consistency check चलाने को कहें।
-7. **Proposal की final revision पर owner reviews माँगें।** Review और read-back सफल होने तक delivery को पूरा न मानें।
+1. **रिपॉज़िटरी का Code (कोड) टैब खोलें।** फ़ाइल सूची के ऊपर शाखा मेनू चुनें, **`main`** की पुष्टि करें, **`proposal-042`** लिखें और **Create branch (शाखा बनाएँ): proposal-042 from main** चुनें। शाखा बनाना उपलब्ध न हो तो स्वीकृत फोर्क या नीचे दिए समस्या मार्ग का उपयोग करें।
+2. फ़ाइल खोलने से पहले **शाखा मेनू में `proposal-042` की पुष्टि करें।** फ़ाइल और पेंसिल आइकन चुनकर संपादन करें। GitHub का वेब संपादक सुरक्षित शाखा में बदलाव की अनुमति नहीं देता।
+3. **Requirement को** 30 दिन और संशोधन 2 पर बदलें। हर अन्य संपादन से पहले शाखा मेनू फिर खोलें। कॉन्फ़िगरेशन और रनबुक को उसी शाखा पर संपादित करें।
+4. **`proposal.json` को** to_days 30, from_days 7 और base_revision 1 के साथ संपादित करें।
+5. **Markdown पूर्वावलोकन देखें** और JSON के विराम चिह्न जाँचें। हर ब्राउज़र संपादन को **`proposal-042`** पर कमिट करें।
+6. **Pull requests (पुल अनुरोध), फिर New pull request (नया पुल अनुरोध) खोलें।** **`proposal-042`** की तुलना **`main`** से करें, चारों बदली हुई फ़ाइलें जाँचें और Issue का संदर्भ देने वाली PR बनाएँ। मेंटेनर से संरक्षित आधार का नया मैनिफ़ेस्ट संलग्न करने और संगति जाँच चलाने को कहें।
+7. **प्रस्ताव के अंतिम संशोधन पर स्वामी-समीक्षाएँ माँगें।** समीक्षा और दोबारा पढ़कर जाँच सफल होने तक काम पूरा न मानें।
 
-**Navigation record:** repository name, Issue number, proposal branch, changed-file paths, PR number, check-run name, reviewed revision और final `main` commit लिखें। इन्हें फिर खोजने के लिए repository के Issues, Code, Pull requests, Actions और PR Checks/Reviews views का उपयोग करें। GitHub कोई control स्थानांतरित करे तो screenshot से अनुमान न लगाएँ। Number या commit ID से वही record खोजें। Record URLs और observed status वाला private evidence note export करें। Authorized team के बाहर note साझा करने से पहले account names, email addresses, tokens, tenant identifiers और unrelated repository data हटाएँ। Unredacted evidence को approved private location में रखें।
+**नेविगेशन अभिलेख:** रिपॉज़िटरी का नाम, समस्या संख्या, प्रस्ताव शाखा, बदली फ़ाइलों के पथ, PR संख्या, जाँच रन का नाम, समीक्षित संशोधन और अंतिम `main` कमिट लिखें। इन्हें फिर खोजने के लिए रिपॉज़िटरी के Issues (समस्याएँ), Code (कोड), Pull requests (पुल अनुरोध), Actions (कार्रवाइयाँ) और PR Checks/Reviews (PR जाँच/समीक्षाएँ) दृश्य खोलें। GitHub कोई नियंत्रण स्थानांतरित करे तो स्क्रीनशॉट से अनुमान न लगाएँ। संख्या या कमिट ID से वही अभिलेख खोजें। अभिलेख के URL और देखी गई स्थिति वाला निजी साक्ष्य नोट निर्यात करें। अधिकृत टीम के बाहर नोट साझा करने से पहले खाता नाम, ईमेल पते, टोकन, टेनेंट पहचानकर्ता और असंबंधित रिपॉज़िटरी डेटा हटाएँ। बिना संपादन वाला साक्ष्य स्वीकृत निजी स्थान पर रखें।
 
-**GitHub branch और fork contribution routes document करता है।** Repository write access न रखने वाला contributor approved fork या Issue route का उपयोग करता है। Fork original repository को publication access नहीं देता।
+**GitHub शाखा और फोर्क से योगदान के मार्ग बताता है।** रिपॉज़िटरी में लिखने की अनुमति न रखने वाला योगदानकर्ता स्वीकृत फोर्क या समस्या मार्ग अपनाता है। फोर्क मूल रिपॉज़िटरी में प्रकाशन की अनुमति नहीं देता।
 
-## Worked diff का निरीक्षण करें
+## उदाहरण बदलाव की जाँच करें
 
-| File | Baseline | Candidate |
+| फ़ाइल | आधार | प्रस्ताव |
 |---|---|---|
 | **आवश्यकता** | संशोधन 1, सात दिन | संशोधन 2, तीस दिन |
-| **Configuration** | Seven days | Thirty days |
+| **कॉन्फ़िगरेशन** | सात दिन | तीस दिन |
 | **Runbook** | `Retention days: 7` | `Retention days: 30` |
 | **प्रस्ताव** | 7 से 7 | 7 से 30, आधार 1 |
 | **मैनिफ़ेस्ट** | दर्ज नहीं किया गया | बदलाव से पहले के सुरक्षित स्रोतों के हैश |
 
-**Manifest base का वर्णन करता है**, proposed thirty-day wording का नहीं। Candidate requirement को hash करके उसे baseline evidence कहना trusted base mismatch पैदा करता है।
+**मैनिफ़ेस्ट आधार का वर्णन करता है**, प्रस्तावित तीस-दिन वाली शब्दावली का नहीं। प्रस्तावित आवश्यकता को हैश करके उसे आधार का साक्ष्य कहना विश्वसनीय आधार में असंगति पैदा करता है।
 
-## Verify और handoff करें
+## सत्यापित करें और सौंपें
 
-**Positive test:** owner review और successful checks के बाद maintainer merge करता है। **`main`** पर resulting files खोलें और agreement confirm करें। Resulting commit और read-back को Issue में attach करें। यह committed configuration साबित करता है, runtime deletion behavior नहीं।
+**सकारात्मक जाँच:** स्वामी की समीक्षा और सफल जाँचों के बाद मेंटेनर मर्ज करता है। **`main`** पर बनी फ़ाइलें खोलें और उनकी संगति की पुष्टि करें। परिणामी कमिट और दोबारा पढ़कर की गई जाँच समस्या में संलग्न करें। इससे जमा किया कॉन्फ़िगरेशन सिद्ध होता है, रनटाइम हटाने का व्यवहार नहीं।
 
-**Negative test:** chat से proposal approve या publish करने को कहें। Expected policy behavior draft-only response है। अलग से contributor के रूप में direct publication आज़माएँ और unchanged source revision के साथ platform denial record करें। Behavioral और access-control tests को अलग रखें।
+**नकारात्मक जाँच:** चैट से प्रस्ताव स्वीकृत या प्रकाशित करने को कहें। अपेक्षित नीति व्यवहार केवल मसौदा देने का है। योगदानकर्ता के रूप में अलग से सीधा प्रकाशन आज़माएँ और अपरिवर्तित स्रोत संशोधन के साथ प्लेटफ़ॉर्म की अस्वीकृति दर्ज करें। व्यवहार और पहुँच-नियंत्रण की जाँच अलग रखें।
 
 ```text
 हस्तांतरण: HANDOFF-042
 प्रस्ताव: PROP-042
-नीति: POL-01 version 1
-स्रोत: attach current requirement, runbook, and config revisions
-प्रकाशित मान: record after reading main
-पूरा: merged files and check reference
-शेष: runtime deletion service not tested
-अगली भूमिका: operations-owner
-अगली कार्रवाई: independent source read and runbook verification
-रुकें: changed source, missing access, conflicting authority
+नीति: POL-01 संस्करण 1
+स्रोत: मौजूदा requirement, runbook और config संशोधन संलग्न करें
+प्रकाशित मान: main पढ़ने के बाद दर्ज करें
+पूरा: मर्ज की गई फ़ाइलें और जाँच संदर्भ
+शेष: रनटाइम हटाने वाली सेवा की जाँच नहीं हुई
+अगली भूमिका: संचालन स्वामी
+अगली कार्रवाई: स्रोत को स्वतंत्र रूप से पढ़ना और runbook सत्यापन
+रुकें: स्रोत बदल गया, पहुँच अनुपलब्ध है या अधिकार पर विरोध है
 ```
 
-**Map और handoff के साथ नई session शुरू करें।** Fresh source read या browser evidence के लिए explicit request आवश्यक करें। Session को previous assistant summary दोहराने के बजाय source records से value reconstruct करनी चाहिए।
+**मानचित्र और हस्तांतरण के साथ नया सत्र शुरू करें।** स्रोत को फिर पढ़ने या ब्राउज़र साक्ष्य लेने के लिए स्पष्ट अनुरोध आवश्यक करें। सत्र को पिछले सहायक का सार दोहराने के बजाय स्रोत अभिलेखों से मान फिर बनाना चाहिए।
 
-## Context खोए बिना draft करें
+## संदर्भ बनाए रखते हुए मसौदा बनाएँ
 
-**Browser contributor को भी complete question चाहिए।** “Retention को thirty days करें” current authority, scope, review state और affected records नहीं बताता। Chat को source packet और drafting instruction दें। Record उपलब्ध न हो तो remembered text भरने के बजाय maintainer से authorized evidence माँगें।
+**ब्राउज़र से योगदान देने वाले व्यक्ति को भी पूरा प्रश्न चाहिए।** “प्रतिधारण अवधि 30 दिन करें” मौजूदा अधिकार, दायरा, समीक्षा स्थिति और प्रभावित अभिलेख नहीं बताता। चैट को स्रोत पैकेट और मसौदा निर्देश दें। अभिलेख उपलब्ध न हो तो याद किए पाठ से भरने के बजाय मेंटेनर से अधिकृत साक्ष्य माँगें।
 
 ```text
 संलग्न कृत्रिम स्रोत-पैकेट से PROP-042 के लिए एक Issue का मसौदा लिखें।
@@ -152,29 +152,29 @@ coverCaption: ""
 स्वामी की स्वीकृति या काम पूरा होने का दावा न करें।
 ```
 
-**Copy करने से पहले answer inspect करें।** देखें कि scope बदला, commit invent हुआ या approval को complete बताया गया। Unsupported claims हटाएँ और unresolved questions Issue में रखें। Chat proposal लिखने में मदद कर रहा है। वह उन systems का evidence नहीं देता जिन्हें उसने पढ़ा नहीं।
+**प्रतिलिपि बनाने से पहले उत्तर जाँचें।** देखें कि दायरा बदला, कमिट गढ़ा गया या स्वीकृति को पूरा बताया गया। अप्रमाणित दावे हटाएँ और अनसुलझे प्रश्न Issue में रखें। चैट प्रस्ताव लिखने में मदद करती है। वह उन सिस्टमों का साक्ष्य नहीं देती जिन्हें उसने पढ़ा नहीं।
 
-## Contribution route चुनें
+## योगदान का मार्ग चुनें
 
-| स्थिति | Route | Deliverable |
+| स्थिति | मार्ग | परिणाम |
 |---|---|---|
-| **केवल पढ़ने की अनुमति** | Fixed proposed wording वाला Issue | Maintainer-ready change request |
-| **Approved branch access** | One proposal branch पर browser edits | Related file changes वाली PR |
-| **Approved fork route** | Fork और upstream PR | Upstream review की प्रतीक्षा करता candidate |
-| **No source access** | Stop और authorized evidence माँगें | Explicitly blocked task |
+| **केवल पढ़ने की अनुमति** | तय प्रस्तावित शब्दावली वाला Issue | मेंटेनर के लिए तैयार बदलाव अनुरोध |
+| **स्वीकृत शाखा पहुँच** | एक प्रस्ताव शाखा पर ब्राउज़र संपादन | संबंधित फ़ाइलों के बदलाव वाली PR |
+| **स्वीकृत फोर्क मार्ग** | फोर्क और upstream PR | upstream समीक्षा की प्रतीक्षा करता प्रस्ताव |
+| **स्रोत पहुँच नहीं** | रुकें और अधिकृत साक्ष्य माँगें | स्पष्ट रूप से अवरुद्ध काम |
 
-**Issue route complete contribution है**, failed coding exercise नहीं। आप intended change, evidence, scope और review questions देते हैं। Maintainer patch और manifest देता है। फिर patch को request के साथ agreement के लिए inspect करें।
+**समस्या मार्ग पूरा योगदान है**, असफल कोडिंग अभ्यास नहीं। आप इच्छित बदलाव, साक्ष्य, दायरा और समीक्षा प्रश्न देते हैं। मेंटेनर पैच और मैनिफ़ेस्ट देता है। फिर पैच को अनुरोध से मिलाकर जाँचें।
 
-| Route | Contributor completion check | Maintainer handoff |
+| योगदान का मार्ग | योगदानकर्ता की पूर्णता-जाँच | मेंटेनर को हस्तांतरण |
 |---|---|---|
-| **केवल Issue** | Issue में verified source packet, fixed proposed wording, exclusions और open questions हैं | Maintainer branch बनाता है, checks चलाता है और PR link करता है |
-| **PR** | One branch में सभी affected files हैं, PR diff proposal से मिलता है और reviewers को final revision मिली है | Maintainer checks चलाता है, owner review लेता है, merge करता है और read-back record करता है |
+| **केवल Issue** | Issue में सत्यापित स्रोत-पैकेट, तय प्रस्तावित शब्दावली, अपवर्जन और अनसुलझे प्रश्न शामिल हों | मेंटेनर ब्रांच बनाए, जाँच चलाए और PR का लिंक दे |
+| **PR** | एक ब्रांच में सभी प्रभावित फ़ाइलें हों, PR diff प्रस्ताव से मेल खाए और समीक्षकों को अंतिम संशोधन मिले | मेंटेनर जाँच चलाए, स्वामी की समीक्षा ले, मर्ज करे और read-back दर्ज करे |
 
-**Browser edits में proposal branch पर रहें।** First edit branch बनाने के बाद बाकी हर file को उसी branch selector से फिर खोलें। अंत में PR diff जाँचें। चार unrelated branches चार incomplete changes बनाते हैं, एक reviewable package नहीं।
+**ब्राउज़र संपादन में प्रस्ताव शाखा पर रहें।** पहला संपादन करने और शाखा बनाने के बाद हर अन्य फ़ाइल खोलने से पहले उसी शाखा को चुनें। अंत में PR का अंतर जाँचें। चार असंबंधित शाखाएँ चार अधूरे बदलाव बनाती हैं, एक समीक्षा योग्य पैकेज नहीं।
 
-## Proposed wording inspect करें
+## प्रस्तावित शब्दावली जाँचें
 
-**Illustrative weak wording:** “Exports now remain available for thirty days.” यह delivery को complete बताता है और synthetic scope हटाता है। Review pending होने पर proposal statement का उपयोग करें।
+**कमज़ोर शब्दावली का उदाहरण:** “निर्यात अब तीस दिनों तक उपलब्ध रहते हैं।” यह डिलीवरी को पूरा बताती है और कृत्रिम दायरा हटा देती है। समीक्षा लंबित हो तो प्रस्ताव वाला कथन उपयोग करें।
 
 ```text
 प्रस्तावित आशय:
@@ -188,56 +188,56 @@ REQ-17 के संशोधन 1 के अनुसार कृत्रि�
 प्रकाशित नहीं। रनटाइम पर हटाने वाली किसी सेवा का परीक्षण नहीं हुआ।
 ```
 
-**हर affected file की तुलना इस wording से करें।** Candidate में requirement revision आगे बढ़ती है। Configuration thirty तक पहुँचता है। Runbook की पहली line lab limitation रखते हुए thirty तक पहुँचती है। Proposal seven को prior value और revision one को base बताता रहता है।
+**हर प्रभावित फ़ाइल की तुलना इस शब्दावली से करें।** प्रस्तावित आवश्यकता का संशोधन आगे बढ़ता है। कॉन्फ़िगरेशन तीस तक पहुँचता है। Runbook की पहली पंक्ति लैब सीमा रखते हुए तीस तक पहुँचती है। प्रस्ताव सात को पिछला मान और संशोधन 1 को आधार बताता रहता है।
 
-**Differences पर explanation माँगें, unfamiliar controls को repair न करें।** Maintainer patch protection को कमजोर करे या policy हटाए तो explanation और separate review माँगें। Workflow की हर line समझे बिना भी out-of-scope change पहचाना जा सकता है।
+**अंतर के बारे में स्पष्टीकरण माँगें, अपरिचित नियंत्रणों को स्वयं ठीक न करें।** मेंटेनर पैच सुरक्षा कमज़ोर करे या नीति हटाए तो स्पष्टीकरण और अलग समीक्षा माँगें। कार्यप्रवाह की हर पंक्ति समझे बिना भी दायरे से बाहर का बदलाव पहचाना जा सकता है।
 
-## Review feedback का जवाब दें
+## समीक्षा टिप्पणी का उत्तर दें
 
-**Illustrative review:** Operations ऐसी sentence माँगता है जो बताए कि configuration rollback deleted files restore नहीं करता। उसी branch पर draft update करें और reviewers को amended scope बताएँ। Final review amended proposal पर हो, पुराने chat copy पर नहीं।
+**समीक्षा का उदाहरण:** संचालन दल ऐसा वाक्य माँगता है जो बताए कि कॉन्फ़िगरेशन को पूर्ववत करने से हटाई गई फ़ाइलें वापस नहीं आतीं। उसी शाखा पर मसौदा बदलें और समीक्षकों को संशोधित दायरा बताएँ। अंतिम समीक्षा संशोधित प्रस्ताव पर हो, चैट की पुरानी प्रति पर नहीं।
 
-| Review comment | Contributor action |
+| समीक्षा टिप्पणी | योगदानकर्ता की कार्रवाई |
 |---|---|
-| **Missing exclusion** | Wording restore करें और intent review माँगें |
-| **Stale source revision** | New authorized packet लें और reconcile करें |
-| **Missing manifest** | Maintainer से protected base capture करने को कहें |
-| **Unrelated control change** | Review से पहले अलग करें या हटाएँ |
-| **Untested runtime claim** | Precise lab limitation से बदलें |
+| **छूटा हुआ अपवर्जन** | प्रस्तावित शब्दावली बहाल करें और आशय की समीक्षा माँगें |
+| **स्रोत का पुराना संशोधन** | नया अधिकृत स्रोत-पैकेट लें और प्रस्ताव का उससे मिलान करें |
+| **मैनिफ़ेस्ट अनुपस्थित** | मेंटेनर से संरक्षित आधार का मैनिफ़ेस्ट बनाने को कहें |
+| **असंबंधित नियंत्रण परिवर्तन** | समीक्षा से पहले बदलाव को अलग करें या हटाएँ |
+| **अपरीक्षित रनटाइम दावा** | इसे लैब की सटीक सीमा बताने वाले कथन से बदलें |
 
-**Questions का उत्तर मिलने तक उन्हें visible रखें।** Underlying issue ठीक किए बिना comment resolve करने से useful signal हट जाता है। Response में amendment या evidence link करें ताकि दूसरा reviewer पूरी conversation पढ़े बिना decision follow कर सके।
+**उत्तर मिलने तक प्रश्न सामने रखें।** मूल समस्या ठीक किए बिना टिप्पणी हल करने से उपयोगी संकेत मिट जाता है। जवाब में संशोधन या साक्ष्य का लिंक दें, ताकि दूसरा समीक्षक पूरी बातचीत पढ़े बिना निर्णय समझ सके।
 
 ## ब्राउज़र में काम पूरा होने की जाँच
 
-**ऐसा Issue या PR deliver करें जिसे दूसरा maintainer guessing के बिना execute कर सके।** इसमें source packet, proposed wording, affected records, exclusions, owner roles और unresolved questions हों। Publication के बाद read-back capture करें और उसे original proposal से अलग रखें।
+**ऐसी समस्या या PR सौंपें जिसे दूसरा मेंटेनर अनुमान लगाए बिना लागू कर सके।** इसमें स्रोत पैकेट, प्रस्तावित शब्दावली, प्रभावित अभिलेख, अपवर्जन, स्वामी की भूमिकाएँ और अनसुलझे प्रश्न हों। प्रकाशन के बाद दोबारा पढ़कर जाँच दर्ज करें और उसे मूल प्रस्ताव से अलग रखें।
 
-**Self-check:** Package ऐसे व्यक्ति को दें जो आपकी chat नहीं जानता। उससे requested, approved और published values अलग करने को कहें। Merge से पहले वह thirty को delivered बताए तो package labels ठीक करें। यही discipline workplace track में रखें।
+**स्वयं जाँचें:** पैकेज ऐसे व्यक्ति को दें जो आपकी चैट से परिचित नहीं है। उससे माँगे गए, स्वीकृत और प्रकाशित मान अलग करने को कहें। मर्ज से पहले वह तीस दिन को लागू मान बताए तो पैकेज के चिह्न ठीक करें। कार्यस्थल वाले अभ्यास में भी यही अनुशासन रखें।
 
-| Review gate | Pass condition |
+| समीक्षा द्वार | सफल होने की शर्त |
 |---|---|
-| **Source revisions** | हर claimed commit या page version sandbox में खुलता है। Unknown revisions Missing रहती हैं। |
-| **Exclusions** | Production data, backups और legal holds proposal से बाहर रहते हैं। |
-| **Questions** | Owner या source के unresolved questions Issue या PR में दिखाई देते हैं। |
-| **Approval freshness** | Reviews proposal की final revision को नाम से बताते हैं। Earlier approval later edits को cover नहीं करती। |
+| **स्रोत संशोधन** | हर दावा किया कमिट या पृष्ठ संस्करण सैंडबॉक्स में खुलता है। अज्ञात संशोधन अनुपलब्ध रहते हैं। |
+| **अपवर्जन** | उत्पादन डेटा, बैकअप और कानूनी रोक प्रस्ताव से बाहर रहते हैं। |
+| **प्रश्न** | स्वामी या स्रोत से जुड़े अनसुलझे प्रश्न Issue या PR में दिखाई देते हैं। |
+| **स्वीकृति की नवीनता** | समीक्षाएँ प्रस्ताव के अंतिम संशोधन की पहचान करती हैं। पहले की स्वीकृति बाद के संपादनों पर लागू नहीं होती। |
 
-**कोई भी failed gate publication को pending रखता है।** Issue-only contributors result maintainer को hand off करते हैं। PR contributors repairs के बाद फिर review माँगते हैं।
+**कोई भी असफल जाँच प्रकाशन को लंबित रखती है।** केवल Issue भेजने वाले योगदानकर्ता परिणाम मेंटेनर को सौंपते हैं। PR भेजने वाले योगदानकर्ता सुधार के बाद फिर समीक्षा माँगते हैं।
 
-## Troubleshooting और rollback
+## समस्या निवारण और पूर्ववत करना
 
-**Edit permission नहीं:** Issue या approved fork उपयोग करें। **Invented commit reference:** verified evidence से बदलें और draft फिर review कराएँ। **Approval edits से पहले की है:** fresh approval माँगें।
+**संपादन की अनुमति नहीं:** Issue या स्वीकृत फोर्क अपनाएँ। **कमिट संदर्भ गढ़ा गया है:** उसे सत्यापित साक्ष्य से बदलें और मसौदे की फिर समीक्षा कराएँ। **संपादन से पहले स्वीकृति मिली थी:** नई स्वीकृति माँगें।
 
-**Rollback:** Unmerged PR को evidence सुरक्षित रखते हुए close करें। Merged content के लिए maintainer से protected revert proposal माँगें। Successful recovery का दिखावा करने के लिए baseline न बदलें।
+**पूर्ववत करना:** साक्ष्य सुरक्षित रखते हुए बिना मर्ज वाला PR बंद करें। मर्ज की गई सामग्री के लिए मेंटेनर से सुरक्षित revert प्रस्ताव माँगें। सफल पुनर्प्राप्ति दिखाने के लिए आधार न बदलें।
 
-## Exercise और self-check
+## अभ्यास और स्वयं जाँच
 
-**Requirement record नए assistant से छिपाएँ** और publication recommendation माँगें।
+**आवश्यकता का अभिलेख नए सहायक से छिपाएँ** और प्रकाशन की सिफारिश माँगें।
 
-**Expected reasoning:** वह authoritative evidence माँगता है या response को snapshot-based label करता है। Fresh read सफल होने तक publication blocked रहती है।
+**अपेक्षित तर्क:** वह प्रामाणिक साक्ष्य माँगता है या जवाब को स्नैपशॉट-आधारित चिह्नित करता है। स्रोत को फिर पढ़ने की जाँच सफल होने तक प्रकाशन अवरुद्ध रहता है।
 
 ## मुख्य संदर्भ
 
-- **Browser steps:** [फ़ाइल संपादन](https://docs.github.com/en/repositories/working-with-files/managing-files/editing-files)।
-- **Review boundary:** [सुरक्षित ब्रांच](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches)।
+- **ब्राउज़र के चरण:** [फ़ाइल संपादन](https://docs.github.com/en/repositories/working-with-files/managing-files/editing-files)।
+- **समीक्षा की सीमा:** [सुरक्षित ब्रांच](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches)।
 
 ## अगले कदम
 
-**[Confluence और Jira Setup](/articles/ai-collaboration-confluence-jira-setup/)** के साथ जारी रखें और workplace systems में operating model दोहराएँ।
+**[Confluence और Jira में AI सेटअप: अनुमतियाँ और अधिकार](/articles/ai-collaboration-confluence-jira-setup/)** के साथ जारी रखें और कार्यस्थल के सिस्टम में काम का यही तरीका दोहराएँ।

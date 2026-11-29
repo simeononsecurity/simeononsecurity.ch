@@ -1,7 +1,7 @@
 ---
 title: "Flujo de trabajo de GitHub con IA para personas no programadoras: Issues y Pull Requests"
 date: 2026-10-01
-lastmod: 2026-11-12
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: "Usa ediciones desde el navegador, Issues, paquetes de contexto del chat y pull requests revisados sin un entorno de desarrollo local."
@@ -72,7 +72,7 @@ Siguiente rol: maintainer supplies verified main commit and runs checks
 
 ## Abrir un Issue
 
-**Selecciona Issues, New issue** y usa el título **`PROP-042: propose thirty-day synthetic retention`**. Pega esta descripción y adjunta el paquete de fuentes.
+**Selecciona Issues (incidencias), New issue (nueva incidencia)** y usa el título **`PROP-042: propose thirty-day synthetic retention`**. Pega esta descripción y adjunta el paquete de fuentes.
 
 ```text
 Propuesta: PROP-042
@@ -93,15 +93,15 @@ Reversión: reviewed restoration of the approved baseline
 
 ## Enviar ediciones desde el navegador
 
-1. **Abre la pestaña Code del repositorio.** Selecciona el menú de ramas sobre la lista de archivos, confirma **`main`**, escribe **`proposal-042`** y elige **Create branch: proposal-042 from main**. Si no se permite crear la rama, usa un fork aprobado o la ruta de Issue indicada abajo.
+1. **Abre la pestaña Code (código) del repositorio.** Selecciona el menú de ramas sobre la lista de archivos, confirma **`main`**, escribe **`proposal-042`** y elige **Create branch (crear rama): proposal-042 from main**. Si no se permite crear la rama, usa un fork aprobado o la ruta de Issue indicada abajo.
 2. **Confirma `proposal-042` en el menú de ramas** antes de abrir un archivo. Selecciona el archivo y el icono del lápiz. El editor web de GitHub no edita una rama protegida.
 3. **Edita el requisito** a treinta días y revisión 2. Vuelve a abrir el menú de ramas antes de cada edición restante. Edita la configuración y el runbook en la misma rama.
 4. **Edita `proposal.json`** con to_days 30, from_days 7 y base_revision 1.
 5. **Previsualiza Markdown** y revisa la puntuación JSON. Confirma cada edición del navegador en **`proposal-042`**.
-6. **Abre Pull requests y después New pull request.** Compara **`proposal-042`** con **`main`**, revisa los cuatro archivos modificados y crea un PR que cite el Issue. Pide al mantenedor un manifest nuevo de la base protegida y la ejecución del control de coherencia.
+6. **Abre Pull requests (solicitudes de cambio) y después New pull request (nueva solicitud de cambio).** Compara **`proposal-042`** con **`main`**, revisa los cuatro archivos modificados y crea un PR que cite el Issue. Pide al mantenedor un manifest nuevo de la base protegida y la ejecución del control de coherencia.
 7. **Solicita revisiones de los responsables** en la revisión final de la propuesta. Mantén abierta la entrega hasta que la revisión y la lectura posterior tengan éxito.
 
-**Registro de navegación:** anota el nombre del repositorio, número de Issue, rama de propuesta, rutas modificadas, número de PR, nombre del check-run, revisión de revisión y commit final de `main`. Usa las vistas Issues, Code, Pull requests, Actions y PR Checks/Reviews. Si GitHub mueve un control, localiza el registro por su número o ID de commit en vez de adivinar desde una captura. Exporta una nota privada de evidencia con las URL y el estado observado. Antes de compartirla fuera del equipo autorizado, elimina nombres de cuentas, correos, tokens, identificadores de inquilino y datos de repositorios ajenos. Conserva la evidencia sin redactar en el lugar privado aprobado.
+**Registro de navegación:** anota el nombre del repositorio, número de Issue, rama de propuesta, rutas modificadas, número de PR, nombre del check-run, revisión de revisión y commit final de `main`. Usa las vistas Issues (incidencias), Code (código), Pull requests (solicitudes de cambio), Actions (acciones) y PR Checks/Reviews (comprobaciones/revisiones de PR). Si GitHub mueve un control, localiza el registro por su número o ID de commit en vez de adivinar desde una captura. Exporta una nota privada de evidencia con las URL y el estado observado. Antes de compartirla fuera del equipo autorizado, elimina nombres de cuentas, correos, tokens, identificadores de inquilino y datos de repositorios ajenos. Conserva la evidencia sin redactar en el lugar privado aprobado.
 
 **GitHub documenta las rutas de contribución mediante ramas y forks.** Quien no tiene permisos de escritura usa un fork aprobado o la ruta de Issue. Un fork no concede permiso de publicación en el repositorio original.
 

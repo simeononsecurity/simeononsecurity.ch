@@ -1,7 +1,7 @@
 ---
 title: "Fluxo de trabalho de IA no GitHub para quem não programa: Issues e pull requests"
 date: 2026-10-01
-lastmod: 2026-11-12
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: "Use edições no navegador, Issues, pacotes de contexto do chat e pull requests revisados sem um ambiente de desenvolvimento local."
@@ -72,7 +72,7 @@ Próxima função: maintainer supplies verified main commit and runs checks
 
 ## Abra um Issue
 
-**Selecione Issues, New issue** e use o título **`PROP-042: propose thirty-day synthetic retention`**. Cole esta descrição e anexe o pacote de fontes.
+**Selecione Issues (problemas), New issue (novo problema)** e use o título **`PROP-042: propose thirty-day synthetic retention`**. Cole esta descrição e anexe o pacote de fontes.
 
 ```text
 Proposta: PROP-042
@@ -93,15 +93,15 @@ Reversão: reviewed restoration of the approved baseline
 
 ## Envie edições pelo navegador
 
-1. **Abra a guia Code do repositório.** Selecione o menu de branches acima da lista de arquivos, confirme **`main`**, digite **`proposal-042`** e escolha **Create branch: proposal-042 from main**. Se não puder criar a branch, use um fork aprovado ou o caminho pelo Issue abaixo.
+1. **Abra a guia Code (código) do repositório.** Selecione o menu de branches acima da lista de arquivos, confirme **`main`**, digite **`proposal-042`** e escolha **Create branch (criar branch): proposal-042 from main**. Se não puder criar a branch, use um fork aprovado ou o caminho pelo Issue abaixo.
 2. **Confirme `proposal-042` no menu de branches** antes de abrir um arquivo. Selecione o arquivo e o ícone de lápis para editar. O editor web do GitHub não edita uma branch protegida.
 3. **Mude o requisito** para trinta dias e revisão 2. Reabra o menu de branches antes de cada edição restante. Edite a configuração e o manual na mesma branch.
 4. **Edite `proposal.json`** com to_days 30, from_days 7 e base_revision 1.
 5. **Visualize o Markdown** e confira a pontuação do JSON. Faça commit de cada edição do navegador em **`proposal-042`**.
-6. **Abra Pull requests e depois New pull request.** Compare **`proposal-042`** com **`main`**, inspecione as alterações nos quatro arquivos e crie um PR que faça referência ao Issue. Peça ao mantenedor para anexar um manifesto atualizado da base protegida e executar a verificação de consistência.
+6. **Abra Pull requests (solicitações de alteração) e depois New pull request (nova solicitação de alteração).** Compare **`proposal-042`** com **`main`**, inspecione as alterações nos quatro arquivos e crie um PR que faça referência ao Issue. Peça ao mantenedor para anexar um manifesto atualizado da base protegida e executar a verificação de consistência.
 7. **Solicite a revisão dos responsáveis** na revisão final da proposta. Mantenha a entrega aberta até que a revisão e a leitura de retorno sejam concluídas com êxito.
 
-**Registro de navegação:** anote o nome do repositório, número do Issue, branch da proposta, caminhos dos arquivos alterados, número do PR, nome da verificação executada, revisão analisada e commit final em `main`. Use as visualizações Issues, Code, Pull requests, Actions e PR Checks/Reviews para encontrá-los novamente. Se o GitHub mover um controle, localize o mesmo registro pelo número ou ID do commit, em vez de adivinhar pela captura de tela. Exporte uma nota privada de evidências com URLs dos registros e o estado observado. Antes de compartilhar a nota fora da equipe autorizada, remova nomes de contas, endereços de e-mail, tokens, identificadores de tenant e dados de repositórios sem relação com o trabalho. Guarde as evidências não editadas apenas no local privado aprovado.
+**Registro de navegação:** anote o nome do repositório, número do Issue, branch da proposta, caminhos dos arquivos alterados, número do PR, nome da verificação executada, revisão analisada e commit final em `main`. Use as visualizações Issues (problemas), Code (código), Pull requests (solicitações de alteração), Actions (ações) e PR Checks/Reviews (verificações/revisões de PR) para encontrá-los novamente. Se o GitHub mover um controle, localize o mesmo registro pelo número ou ID do commit, em vez de adivinhar pela captura de tela. Exporte uma nota privada de evidências com URLs dos registros e o estado observado. Antes de compartilhar a nota fora da equipe autorizada, remova nomes de contas, endereços de e-mail, tokens, identificadores de tenant e dados de repositórios sem relação com o trabalho. Guarde as evidências não editadas apenas no local privado aprovado.
 
 **A documentação do GitHub descreve contribuições por branch e fork.** Um colaborador sem acesso de gravação ao repositório usa um fork aprovado ou o caminho pelo Issue. Um fork não concede permissão para publicar no repositório original.
 

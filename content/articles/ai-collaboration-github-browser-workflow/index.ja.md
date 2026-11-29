@@ -1,7 +1,7 @@
 ---
 title: "非コーダー向け GitHub AI ワークフロー: Issues とプルリクエスト"
 date: 2026-10-01
-lastmod: 2026-11-12
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: "ローカル開発環境なしで、ブラウザー編集、Issues、チャットのコンテキストパケット、レビュー済みプルリクエストを使います。"
@@ -40,15 +40,15 @@ coverCaption: ""
 
 ```text
 プロジェクト: export-service-lab
-タスク: PROP-042 draft, no publication permission
-権限: requirement.json, REQ-17 revision 1
+タスク: PROP-042の下書き、公開権限なし
+権限: requirement.json, REQ-17改訂1
 基準値: retention_days 7
-ポリシー: POL-01 version 1
+ポリシー: POL-01バージョン1
 要求する提案: retention_days 30
-証拠: attach browser-verified commit references
-不足している証拠: no runtime deletion observations
-出力: proposed wording, affected files, questions, rollback
-停止: source unavailable, changed revision, conflicting authority
+証拠: ブラウザーで確認したコミット参照を添付する
+不足している証拠: 実行時の削除を確認した記録はない
+出力: 提案文、影響するファイル、質問、ロールバック手順
+停止: ソースが利用できない、改訂が変わった、権限が競合している
 ```
 
 **実際のサンドボックスリビジョンは非公開で添付します。** このテンプレートには完成した証拠はありません。公開を勧める前に、不足している記録をアシスタントに特定させます。
@@ -57,51 +57,51 @@ coverCaption: ""
 
 ```text
 プロジェクト: export-service-lab
-タスク: draft PROP-042 in an Issue
-承認済み基準値: REQ-17 revision 1, retention_days 7
-提案: retention_days 30, synthetic export files only
+タスク: Issue（課題）でPROP-042を下書きする
+承認済み基準値: REQ-17改訂1, retention_days 7
+提案: retention_days 30、合成エクスポートファイルのみ
 影響を受ける記録: requirement.json, config.json, proposal.json, runbook.md
 除外事項: 本番データ、バックアップ、法的保全対象
-既知の証拠: supplied lab baseline files
-不足している証拠: current main commit, owner decisions, runtime deletion result
-状態: Draft, publication blocked until current revisions and reviews exist
-次の役割: maintainer supplies verified main commit and runs checks
+既知の証拠: 提供されたラボの基準ファイル
+不足している証拠: mainの現在のコミット、責任者の判断、実行時の削除結果
+状態: 下書き。現在の改訂版とレビューがそろうまで公開しない
+次の役割: メンテナーが確認済みのmainコミットを提示し、チェックを実行する
 ```
 
 **このパケットは完全な下書き依頼です。** 不足証拠の行は意図的に残しています。公開を依頼する前に、提供されたラボのベースラインをライブサンドボックスのリビジョンに置き換えます。
 
 ## Issue を開く
 
-**Issues、New issue**を選び、タイトル **`PROP-042: propose thirty-day synthetic retention`** を使います。この説明を貼り付け、ソースパケットを添付します。
+**Issues（課題）、New issue（新しい課題）**を選び、タイトル **`PROP-042: 合成データを30日間保持する提案`** を使います。この説明を貼り付け、ソースパケットを添付します。
 
 ```text
 提案: PROP-042
 状態: Draft
-現在の承認値: 7 days, REQ-17 revision 1
+現在の承認値: 7 days, REQ-17改訂1
 要求値: 30 days
-理由: fictional pilot requirement, not compliance advice
-範囲: synthetic export records only
+理由: 架空の試験要件であり、コンプライアンスに関する助言ではない
+範囲: 合成エクスポート記録のみ
 影響を受けるファイル: requirement.json, config.json, runbook.md
-証拠: source revisions and policy version attached
-レビュー担当者: product-owner and operations-owner
-実装レビュー担当者: repository-maintainer
-受け入れ条件: consistent records, denied publication, fresh handoff
-ロールバック: reviewed restoration of the approved baseline
+証拠: ソースの改訂版とポリシーのバージョンを添付済み
+レビュー担当者: 製品責任者と運用責任者
+実装レビュー担当者: リポジトリのメンテナー
+受け入れ条件: 記録の整合性、公開の拒否、新しい引き継ぎ
+ロールバック: 承認済みの基準状態をレビュー後に復元する
 ```
 
 **チャットに提案とパケットを比較させ**、仮定を一覧にし、責任者向けの質問を下書きさせます。その下書きを Issue に保存します。変更の承認を依頼したり、チャットスレッドを意思決定記録として扱ったりしません。
 
 ## ブラウザーで編集を提出する
 
-1. **リポジトリの Code タブを開きます。** ファイル一覧の上にあるブランチメニューを選び、**`main`** を確認し、**`proposal-042`** と入力して **Create branch: proposal-042 from main** を選びます。ブランチを作成できない場合は、承認済みのフォークまたは下記の Issue ルートを使います。
+1. **リポジトリの Code（コード）タブを開きます。** ファイル一覧の上にあるブランチメニューを選び、**`main`** を確認し、**`proposal-042`** と入力して **Create branch（ブランチを作成）: proposal-042 from main** を選びます。ブランチを作成できない場合は、承認済みのフォークまたは下記の Issue ルートを使います。
 2. ファイルを開く前に、**ブランチメニューで `proposal-042` を確認します。** ファイルと鉛筆アイコンを選んで編集します。GitHub の Web エディターは保護されたブランチを編集しません。
 3. **要件を**30 日、リビジョン 2 に変更します。残りの編集の前にブランチメニューを開き直します。同じブランチで設定と runbook を編集します。
-4. **`proposal.json` を** to_days 30、from_days 7、base_revision 1 に変更します。
+4. **`proposal.json`** を to_days 30、from_days 7、base_revision 1 に変更します。
 5. **Markdown をプレビューし**、JSON の句読点を確認します。ブラウザー編集を **`proposal-042`** にそれぞれコミットします。
-6. **Pull requests、New pull request** の順に開きます。**`proposal-042`** と **`main`** を比較し、4 つの変更ファイルを確認して Issue を参照する PR を作成します。保護されたベースから新しいマニフェストを添付し、一貫性チェックを実行するようメンテナーに依頼します。
+6. **Pull requests（プルリクエスト）、New pull request（新しいプルリクエスト）** の順に開きます。**`proposal-042`** と **`main`** を比較し、4 つの変更ファイルを確認して Issue を参照する PR を作成します。保護されたベースから新しいマニフェストを添付し、一貫性チェックを実行するようメンテナーに依頼します。
 7. **提案の最終リビジョンで責任者のレビューを依頼します。** レビューと読み戻しが成功するまで納品を完了にしません。
 
-**ナビゲーション記録:** リポジトリ名、Issue 番号、提案ブランチ、変更ファイルのパス、PR 番号、チェック実行名、レビューリビジョン、`main` の最終コミットを書き留めます。再度確認するときは、リポジトリの Issues、Code、Pull requests、Actions、PR Checks/Reviews ビューを使います。GitHub が操作を移動した場合は、スクリーンショットから推測せず、番号またはコミット ID で同じ記録を探します。記録 URL と観測した状態を含む証拠メモを非公開で書き出します。承認されたチームの外に共有する前に、アカウント名、メールアドレス、トークン、テナント識別子、無関係なリポジトリデータを削除します。未編集の証拠は承認済みの非公開場所に保管します。
+**ナビゲーション記録:** リポジトリ名、Issue 番号、提案ブランチ、変更ファイルのパス、PR 番号、チェック実行名、レビューリビジョン、`main` の最終コミットを書き留めます。再度確認するときは、リポジトリの Issues（課題）、Code（コード）、Pull requests（プルリクエスト）、Actions（アクション）、PR Checks/Reviews（PR のチェック/レビュー）ビューを使います。GitHub が操作を移動した場合は、スクリーンショットから推測せず、番号またはコミット ID で同じ記録を探します。記録 URL と観測した状態を含む証拠メモを非公開で書き出します。承認されたチームの外に共有する前に、アカウント名、メールアドレス、トークン、テナント識別子、無関係なリポジトリデータを削除します。未編集の証拠は承認済みの非公開場所に保管します。
 
 **GitHub はブランチとフォークによる貢献ルートを文書化しています。** リポジトリへの書き込み権限がない貢献者は、承認済みのフォークまたは Issue ルートを使います。フォークは元のリポジトリへの公開権限を与えません。
 
@@ -126,14 +126,14 @@ coverCaption: ""
 ```text
 引き継ぎ: HANDOFF-042
 提案: PROP-042
-ポリシー: POL-01 version 1
-情報源: attach current requirement, runbook, and config revisions
-公開済みの値: record after reading main
-完了: merged files and check reference
-残り: runtime deletion service not tested
-次の役割: operations-owner
-次の操作: independent source read and runbook verification
-停止: changed source, missing access, conflicting authority
+ポリシー: POL-01バージョン1
+情報源: 現在のrequirement、runbook、configの改訂版を添付する
+公開済みの値: mainを読んだ後に記録する
+完了: マージ済みファイルとチェックの参照
+残り: 実行時の削除サービスは未テスト
+次の役割: 運用責任者
+次の操作: ソースを独立して読み、runbookを確認する
+停止条件: ソース変更、アクセス不能、権限の競合
 ```
 
 **マップと引き継ぎだけで新しいセッションを開始します。** 新しいソース読み取り、またはブラウザー証拠への明示的な依頼を要求します。以前のアシスタントの要約を繰り返すのではなく、ソース記録から値を再構築させます。

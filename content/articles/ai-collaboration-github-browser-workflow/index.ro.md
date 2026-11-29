@@ -1,7 +1,7 @@
 ---
 title: "Flux de lucru AI pe GitHub pentru cei care nu programează: Issues și pull request-uri"
 date: 2026-10-01
-lastmod: 2026-11-12
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: "Folosește editarea în browser, Issues, pachete de context pentru chat și pull request-uri revizuite, fără un mediu local de dezvoltare."
@@ -72,7 +72,7 @@ Rolul următor: maintainer supplies verified main commit and runs checks
 
 ## Deschide un Issue
 
-**Selectează Issues, New issue** și folosește titlul **`PROP-042: propose thirty-day synthetic retention`**. Lipește această descriere și atașează pachetul de surse.
+**Selectează Issues (probleme), New issue (problemă nouă)** și folosește titlul **`PROP-042: propose thirty-day synthetic retention`**. Lipește această descriere și atașează pachetul de surse.
 
 ```text
 Propunere: PROP-042
@@ -93,15 +93,15 @@ Revenire: reviewed restoration of the approved baseline
 
 ## Trimite modificări din browser
 
-1. **Deschide fila Code a depozitului.** Selectează meniul ramurilor deasupra listei de fișiere, confirmă **`main`**, introdu **`proposal-042`** și alege **Create branch: proposal-042 from main**. Dacă nu poți crea o ramură, folosește un fork aprobat sau calea Issue de mai jos.
+1. **Deschide fila Code (cod) a depozitului.** Selectează meniul ramurilor deasupra listei de fișiere, confirmă **`main`**, introdu **`proposal-042`** și alege **Create branch (creează o ramură): proposal-042 from main**. Dacă nu poți crea o ramură, folosește un fork aprobat sau calea Issue de mai jos.
 2. **Confirmă `proposal-042` în meniul ramurilor** înainte să deschizi un fișier. Selectează fișierul și pictograma creionului pentru editare. Editorul web GitHub nu editează o ramură protejată.
 3. **Modifică cerința** la treizeci de zile și revizia 2. Redeschide meniul ramurilor înaintea fiecărei modificări rămase. Editează configurarea și manualul pe aceeași ramură.
 4. **Editează `proposal.json`** cu to_days 30, from_days 7 și base_revision 1.
 5. **Previzualizează Markdown** și verifică punctuația JSON. Creează commit pentru fiecare modificare din browser în **`proposal-042`**.
-6. **Deschide Pull requests, apoi New pull request.** Compară **`proposal-042`** cu **`main`**, inspectează modificările din toate cele patru fișiere și creează un PR care face trimitere la Issue. Cere responsabilului să atașeze un manifest nou din baza protejată și să ruleze verificarea de consistență.
+6. **Deschide Pull requests (cereri de integrare), apoi New pull request (cerere nouă de integrare).** Compară **`proposal-042`** cu **`main`**, inspectează modificările din toate cele patru fișiere și creează un PR care face trimitere la Issue. Cere responsabilului să atașeze un manifest nou din baza protejată și să ruleze verificarea de consistență.
 7. **Solicită revizuirea responsabililor** pentru revizia finală a propunerii. Păstrează livrarea deschisă până când revizuirea și verificarea prin recitire reușesc.
 
-**Jurnal de navigare:** notează numele depozitului, numărul Issue, ramura propunerii, căile fișierelor modificate, numărul PR, numele verificării, revizia analizată și commitul final din `main`. Folosește vizualizările Issues, Code, Pull requests, Actions și PR Checks/Reviews pentru a le găsi din nou. Dacă GitHub mută un control, găsește aceeași înregistrare după număr sau ID-ul commitului în loc să ghicești dintr-o captură de ecran. Exportă o notă privată de dovezi cu adresele URL ale înregistrărilor și starea observată. Înainte să distribui nota în afara echipei autorizate, elimină numele conturilor, adresele de e-mail, tokenurile, identificatorii de tenant și datele fără legătură din alte depozite. Păstrează dovezile neredactate doar în locul privat aprobat.
+**Jurnal de navigare:** notează numele depozitului, numărul Issue, ramura propunerii, căile fișierelor modificate, numărul PR, numele verificării, revizia analizată și commitul final din `main`. Folosește vizualizările Issues (probleme), Code (cod), Pull requests (cereri de integrare), Actions (acțiuni) și PR Checks/Reviews (verificări/revizii PR) pentru a le găsi din nou. Dacă GitHub mută un control, găsește aceeași înregistrare după număr sau ID-ul commitului în loc să ghicești dintr-o captură de ecran. Exportă o notă privată de dovezi cu adresele URL ale înregistrărilor și starea observată. Înainte să distribui nota în afara echipei autorizate, elimină numele conturilor, adresele de e-mail, tokenurile, identificatorii de tenant și datele fără legătură din alte depozite. Păstrează dovezile neredactate doar în locul privat aprobat.
 
 **Documentația GitHub descrie căile de contribuție prin ramuri și fork-uri.** Un contribuitor fără acces de scriere la depozit folosește un fork aprobat sau calea Issue. Un fork nu oferă drepturi de publicare în depozitul original.
 

@@ -1,12 +1,12 @@
 ---
-title: "নন-কোডারদের জন্য GitHub AI ওয়ার্কফ্লো: Issues এবং Pull Requests"
+title: "নন-কোডারদের জন্য GitHub AI কার্যপ্রবাহ: সমস্যা ও পুল অনুরোধ"
 date: 2026-10-01
-lastmod: 2026-11-14
+lastmod: 2026-11-29
 toc: true
 draft: false
-description: "স্থানীয় ডেভেলপমেন্ট পরিবেশ ছাড়াই ব্রাউজার সম্পাদনা, Issues, চ্যাট কনটেক্সট প্যাকেট এবং পর্যালোচিত pull requests ব্যবহার করুন।"
+description: "স্থানীয় ডেভেলপমেন্ট পরিবেশ ছাড়াই ব্রাউজার সম্পাদনা, Issues, চ্যাট কনটেক্সট প্যাকেট এবং পর্যালোচিত পরিবর্তন জমার অনুরোধ ব্যবহার করুন।"
 genre: ["কৃত্রিম বুদ্ধিমত্তা", "দলগত সহযোগিতা", "সফটওয়্যার ইঞ্জিনিয়ারিং"]
-tags: ["AI সহযোগিতা কোর্স", "GitHub ব্রাউজার সম্পাদনা", "GitHub Issues", "পুল রিকোয়েস্ট", "নন-কোডিং অবদানকারী", "কনটেক্সট প্যাকেট", "রিভিউ হ্যান্ডঅফ"]
+tags: ["AI সহযোগিতা কোর্স", "GitHub ব্রাউজার সম্পাদনা", "GitHub সমস্যা", "পুল রিকোয়েস্ট", "নন-কোডিং অবদানকারী", "কনটেক্সট প্যাকেট", "রিভিউ হ্যান্ডঅফ"]
 cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp"
 coverAlt: "সাইবার নিরাপত্তা কর্মক্ষেত্রে যৌথ প্রকল্প পর্যালোচনা করা পেশাজীবীদের চিত্র"
 coverCaption: ""
@@ -14,34 +14,34 @@ coverCaption: ""
 
 [AI সহযোগিতা কোর্সে ফিরে যান](/ai-collaboration-course-start/)
 
-**নন-কোডিং অবদানকারীরা ব্রাউজারেও একই কর্তৃত্বের নিয়ম ব্যবহার করেন।** আপনি GitHub-এর উৎস পড়েন, অনুমোদিত চ্যাট টুল দিয়ে খসড়া তৈরি করেন এবং একটি Issue বা branch edit জমা দেন। Maintainer পরীক্ষা চালিয়ে review-এর পর প্রকাশ করেন। Repository protection সক্রিয় হওয়ার পর এই workflow ব্যবহার করুন, যাতে ব্রাউজার access coding-agent নিয়ন্ত্রণ এড়িয়ে না যায়।
+**কোড না-লেখা অবদানকারীরাও ব্রাউজারে একই অনুমোদন-নিয়ম মানেন।** আপনি GitHub-এর উৎস পড়েন, অনুমোদিত চ্যাট সরঞ্জামে খসড়া বানান এবং Issue বা শাখা-সম্পাদনা জমা দেন। রক্ষণাবেক্ষণকারী পরীক্ষা চালিয়ে পর্যালোচনার পর প্রকাশ করেন। রিপোজিটরির সুরক্ষা সক্রিয় হওয়ার পর এই কার্যপ্রবাহ ব্যবহার করুন, যাতে ব্রাউজার প্রবেশাধিকার কোডিং এজেন্টের নিয়ন্ত্রণ এড়াতে না পারে।
 
 ## মূল বিষয়
 
 - **ব্রাউজার কাজের** জন্য স্থানীয় terminal লাগে না।
-- **Context packet** scope এবং revision evidence ধরে রাখে।
-- **Issues এবং branches** প্রস্তাব হিসেবেই থাকে।
-- **Handoff** বাকি কাজ এবং পরের ভূমিকা চিহ্নিত করে।
+- **প্রসঙ্গ-প্যাকেট** পরিধি ও রিভিশনের প্রমাণ ধরে রাখে।
+- **সমস্যা ও শাখা** প্রস্তাব হিসেবেই থাকে।
+- **হস্তান্তর** বাকি কাজ ও পরের ভূমিকা চিহ্নিত করে।
 
 ## শুরু করার আগে
 
-**প্রয়োজনীয়তা:** [রিপোজিটরি সীমার পাঠ](/articles/ai-collaboration-github-repository/), lab read access এবং প্রয়োজনে অনুমোদিত chat tool। **সময়:** 45 থেকে 60 মিনিট। **কঠিনতা:** প্রাথমিক। শুধু Issue ব্যবহারকারী contributors স্থানীয় Git এবং Actions বাদ দেন। PR জমা দেওয়া contributors [এজেন্ট ও Actions পাঠ](/articles/ai-collaboration-github-agents-actions/) শেষ করা maintainer-এর সঙ্গে সমন্বয় করেন।
+**আগে যা জানা দরকার:** [রিপোজিটরির সীমানা পাঠ](/articles/ai-collaboration-github-repository/), ল্যাব পড়ার অনুমতি এবং প্রয়োজনে অনুমোদিত চ্যাট সরঞ্জাম। **সময়:** 45 থেকে 60 মিনিট। **কঠিনতা:** প্রাথমিক। শুধু Issue পাঠালে স্থানীয় Git ও Actions দরকার হয় না। PR পাঠালে [এজেন্ট ও Actions পাঠ](/articles/ai-collaboration-github-agents-actions/) শেষ করা রক্ষণাবেক্ষণকারীর সঙ্গে সমন্বয় করুন।
 
-**Connector-বিহীন ভিত্তি:** নিজে GitHub খুলুন এবং শুধু synthetic excerpt দিন। কোনো chat subscription feature ধরে নেওয়া হয় না। কোনো provider অনুমোদিত না হলে একই record ব্যবহার করে হাতে খসড়া লিখুন।
+**কানেক্টর ছাড়া কাজ:** GitHub নিজে খুলুন এবং শুধু কৃত্রিম অংশ দিন। চ্যাট সাবস্ক্রিপশন সুবিধা আছে ধরে নেবেন না। কোনো প্রদানকারী অনুমোদিত না হলে একই নথি থেকে হাতে খসড়া লিখুন।
 
-**সমাপ্তির ফল:** fixed source revision, proposed wording, affected files, exclusions এবং unresolved questions-সহ একটি Issue বা PR hand off করবেন।
+**শেষে যা জমা দেবেন:** নির্দিষ্ট উৎস-রিভিশন, প্রস্তাবিত ভাষ্য, প্রভাবিত ফাইল, বর্জন এবং অনিষ্পন্ন প্রশ্নসহ একটি Issue বা PR হস্তান্তর করুন।
 
 ## উৎস-প্যাকেট পড়ুন
 
 1. **`main`-এ MAP-01 খুলুন**, তারপর POL-01, REQ-17 এবং RUN-04 খুঁজুন।
-2. **প্রতিটি source পড়ুন** এবং browser-এর commit view থেকে commit revision লিখে রাখুন।
-3. **প্রাসঙ্গিক synthetic section কপি করুন** filename, revision, scope এবং exception-সহ।
-4. **Packet-কে snapshot-based হিসেবে চিহ্নিত করুন**, যতক্ষণ না publication-এর আগে maintainer current source-এর সঙ্গে তুলনা করেন।
+2. **প্রতিটি উৎস পড়ুন** এবং ব্রাউজারের কমিট দৃশ্য থেকে রিভিশন লিখে রাখুন।
+3. **প্রাসঙ্গিক কৃত্রিম অংশ কপি করুন** এবং ফাইলের নাম, রিভিশন, পরিধি ও ব্যতিক্রম যোগ করুন।
+4. **প্যাকেটকে স্ন্যাপশট-ভিত্তিক চিহ্নিত করুন**, যতক্ষণ না প্রকাশের আগে রক্ষণাবেক্ষণকারী বর্তমান উৎসের সঙ্গে তুলনা করেন।
 
 ```text
 প্রকল্প: export-service-lab
 কাজ: PROP-042-এর খসড়া, প্রকাশের অনুমতি নেই
-অনুমোদিত কর্তৃত্ব: requirement.json, REQ-17 revision 1
+অনুমোদিত কর্তৃত্ব: requirement.json, REQ-17-এর রিভিশন 1
 ভিত্তিমূল্য: retention_days 7
 নীতি: POL-01 সংস্করণ 1
 প্রস্তাবিত অনুরোধ: retention_days 30
@@ -51,9 +51,9 @@ coverCaption: ""
 থামুন: উৎস অনুপলব্ধ, রিভিশন পরিবর্তিত, কর্তৃত্বে দ্বন্দ্ব
 ```
 
-**আসল sandbox revision ব্যক্তিগতভাবে যুক্ত করুন।** Template-এ সম্পূর্ণ evidence নেই। Publication সুপারিশের আগে assistant-কে missing record চিহ্নিত করতে বলুন।
+**স্যান্ডবক্সের আসল রিভিশন ব্যক্তিগতভাবে যুক্ত করুন।** এই নমুনায় সম্পূর্ণ প্রমাণ নেই। প্রকাশনার সুপারিশের আগে সহকারীকে অনুপস্থিত নথি শনাক্ত করতে বলুন।
 
-**Live source পড়ার আগে পূর্ণ synthetic packet:**
+**সরাসরি উৎস পড়ার আগে পূরণ করা কৃত্রিম প্যাকেট:**
 
 ```text
 প্রকল্প: export-service-lab
@@ -63,16 +63,16 @@ coverCaption: ""
 প্রভাবিত রেকর্ড: requirement.json, config.json, proposal.json, runbook.md
 বাদ: উৎপাদনের তথ্য, ব্যাকআপ ও আইনি সংরক্ষিত উপাদান
 জানা প্রমাণ: সরবরাহ করা ল্যাবের ভিত্তিমূল ফাইল
-অনুপস্থিত প্রমাণ: বর্তমান main commit, মালিকের সিদ্ধান্ত, runtime-এ মুছে ফেলার ফল
+অনুপস্থিত প্রমাণ: main-এর বর্তমান কমিট, মালিকের সিদ্ধান্ত, runtime-এ মুছে ফেলার ফল
 অবস্থা: খসড়া; বর্তমান রিভিশন ও পর্যালোচনা সম্পন্ন না হওয়া পর্যন্ত প্রকাশনা বন্ধ
-পরবর্তী ভূমিকা: রক্ষণাবেক্ষণকারী যাচাইকৃত main commit দেবেন এবং যাচাই চালাবেন
+পরবর্তী ভূমিকা: রক্ষণাবেক্ষণকারী যাচাইকৃত main কমিট দেবেন এবং যাচাই চালাবেন
 ```
 
-**এটি একটি সম্পূর্ণ draft request।** Missing-evidence line ইচ্ছাকৃত। Publication চাওয়ার আগে supplied lab baseline-এর বদলে live sandbox revision দিন।
+**এটি একটি সম্পূর্ণ খসড়া অনুরোধ।** অনুপস্থিত প্রমাণের লাইনটি ইচ্ছাকৃত। প্রকাশনা চাওয়ার আগে সরবরাহ করা ল্যাব ভিত্তিমূলের বদলে লাইভ স্যান্ডবক্সের বর্তমান রিভিশন দিন।
 
-## একটি ইস্যু খুলুন
+## একটি GitHub সমস্যা খুলুন
 
-**Issues, New issue নির্বাচন করুন** এবং **`PROP-042: propose thirty-day synthetic retention`** title ব্যবহার করুন। এই description paste করে source packet যুক্ত করুন।
+**Issues (সমস্যা), New issue (নতুন সমস্যা) নির্বাচন করুন** এবং **`PROP-042: কৃত্রিম তথ্য ত্রিশ দিন রাখার প্রস্তাব`** শিরোনাম দিন। এই বিবরণ পেস্ট করে উৎস-প্যাকেট যুক্ত করুন।
 
 ```text
 প্রস্তাব: PROP-042
@@ -89,46 +89,46 @@ coverCaption: ""
 পূর্বাবস্থায় ফেরানো: পর্যালোচনার পর অনুমোদিত ভিত্তিমূল পুনরুদ্ধার
 ```
 
-**Chat-কে packet-এর সঙ্গে proposal তুলনা করতে বলুন**, assumption তালিকাভুক্ত করতে এবং owner question-এর draft লিখতে বলুন। Draft-টি Issue-এ সংরক্ষণ করুন। Approval বা publication চাইবেন না এবং chat thread-কে decision register ভাববেন না।
+**চ্যাটকে প্যাকেটের সঙ্গে প্রস্তাবের তুলনা করতে বলুন**, অনুমানগুলো তালিকাভুক্ত করতে এবং মালিকের প্রশ্নের খসড়া লিখতে বলুন। খসড়াটি Issue-এ সংরক্ষণ করুন। অনুমোদন বা প্রকাশনা চাইবেন না এবং চ্যাট কথোপকথনকে সিদ্ধান্তের নথি মনে করবেন না।
 
 ## ব্রাউজারে সম্পাদনা জমা দিন
 
-1. **Repository-এর Code tab খুলুন।** File list-এর ওপর branch menu বেছে **`main`** নিশ্চিত করুন, **`proposal-042`** লিখুন এবং **Create branch: proposal-042 from main** নির্বাচন করুন। Branch তৈরি না হলে approved fork বা নিচের Issue route ব্যবহার করুন।
-2. **Branch menu-তে `proposal-042` নিশ্চিত করুন** এবং তারপর file খুলুন। File ও pencil icon বেছে edit করুন। GitHub web editor protected branch edit করে না।
-3. **Requirement edit করে** thirty days এবং revision 2 দিন। প্রতিটি পরের edit-এর আগে branch menu আবার খুলুন। একই branch-এ configuration এবং runbook edit করুন।
-4. **`proposal.json` edit করে** to_days 30, from_days 7 এবং base_revision 1 দিন।
-5. **Markdown preview করুন** এবং JSON punctuation দেখুন। প্রতিটি browser edit **`proposal-042`**-এ commit করুন।
-6. **Pull requests, তারপর New pull request খুলুন।** **`proposal-042`**-এর সঙ্গে **`main`** compare করুন, চারটি file change দেখুন এবং Issue উল্লেখ করে PR তৈরি করুন। Maintainer-কে protected base-এর fresh manifest যুক্ত করে consistency check চালাতে বলুন।
-7. **Final proposal revision-এ owner review চাইুন।** Review এবং read-back সফল না হওয়া পর্যন্ত delivery open রাখুন।
+1. **রিপোজিটরির Code (কোড) ট্যাব খুলুন।** ফাইল তালিকার ওপর শাখা-মেনু বেছে **`main`** নিশ্চিত করুন, **`proposal-042`** লিখুন এবং **Create branch (শাখা তৈরি): proposal-042 from main** নির্বাচন করুন। শাখা তৈরির বিকল্প না থাকলে অনুমোদিত ফোর্ক বা নিচের Issue-পথ ব্যবহার করুন।
+2. ফাইল খোলার আগে **শাখা-মেনুতে `proposal-042` নিশ্চিত করুন।** ফাইল ও পেন্সিল আইকন বেছে সম্পাদনা করুন। GitHub-এর ওয়েব সম্পাদক সুরক্ষিত শাখায় পরিবর্তন করতে দেয় না।
+3. **Requirement-এ** 30 দিন এবং রিভিশন 2 বসান। পরের প্রতিটি সম্পাদনার আগে শাখা-মেনু আবার খুলুন। একই শাখায় কনফিগারেশন ও runbook সম্পাদনা করুন।
+4. **`proposal.json`-এ** to_days 30, from_days 7 এবং base_revision 1 বসান।
+5. **Markdown-এর পূর্বরূপ দেখুন** এবং JSON-এর বিরামচিহ্ন যাচাই করুন। প্রতিটি ব্রাউজার সম্পাদনা **`proposal-042`**-এ কমিট করুন।
+6. **Pull requests (পুল অনুরোধ), তারপর New pull request (নতুন পুল অনুরোধ) খুলুন।** **`proposal-042`**-এর সঙ্গে **`main`** তুলনা করুন, চারটি বদলানো ফাইল যাচাই করুন এবং Issue উল্লেখ করে PR তৈরি করুন। রক্ষণাবেক্ষণকারীকে সুরক্ষিত ভিত্তির নতুন ম্যানিফেস্ট যুক্ত করে সামঞ্জস্য পরীক্ষা চালাতে বলুন।
+7. **প্রস্তাবের চূড়ান্ত রিভিশনে মালিকের পর্যালোচনা চাইুন।** পর্যালোচনা ও পুনরায় পড়ে যাচাই সফল না হওয়া পর্যন্ত কাজ সম্পন্ন বলবেন না।
 
-**Navigation record:** repository name, Issue number, proposal branch, changed-file path, PR number, check-run name, review revision এবং final `main` commit লিখুন। Issues, Code, Pull requests, Actions এবং PR Checks/Reviews view ব্যবহার করে record আবার খুঁজুন। GitHub control সরালে screenshot দেখে অনুমান করবেন না, number বা commit ID দিয়ে একই record খুঁজুন। Record URL এবং observed status-সহ private evidence note export করুন। Authorized team-এর বাইরে share করার আগে account name, email, token, tenant identifier এবং unrelated repository data সরান। Unredacted evidence approved private location-এ রাখুন।
+**নেভিগেশন নথি:** রিপোজিটরির নাম, Issue নম্বর, প্রস্তাবের শাখা, বদলানো ফাইলের পথ, PR নম্বর, পরীক্ষার নাম, পর্যালোচিত রিভিশন এবং চূড়ান্ত `main` কমিট লিখুন। নথিটি খুঁজতে Issues (সমস্যা), Code (কোড), Pull requests (পুল অনুরোধ), Actions (কাজ) এবং PR Checks/Reviews (PR পরীক্ষা/পর্যালোচনা) দৃশ্য খুলুন। GitHub কোনো নিয়ন্ত্রণ সরালে স্ক্রিনশট দেখে অনুমান করবেন না। নম্বর বা কমিট ID দিয়ে একই নথি খুঁজুন। নথির URL ও দেখা অবস্থা দিয়ে ব্যক্তিগত প্রমাণ-নোট রপ্তানি করুন। অনুমোদিত দলের বাইরে ভাগ করার আগে অ্যাকাউন্টের নাম, ইমেইল, টোকেন, টেন্যান্ট পরিচয়কারী এবং অসংশ্লিষ্ট রিপোজিটরির তথ্য সরান। অপরিবর্তিত প্রমাণ অনুমোদিত ব্যক্তিগত স্থানে রাখুন।
 
-**GitHub branch এবং fork contribution route নথিভুক্ত করে।** Write access না থাকা contributor approved fork বা Issue route ব্যবহার করেন। Fork মূল repository-তে publication access দেয় না।
+**GitHub শাখা ও ফোর্কের মাধ্যমে অবদানের পথ বর্ণনা করে।** লিখতে অনুমতি না থাকা অবদানকারী অনুমোদিত ফোর্ক বা Issue-পথ ব্যবহার করেন। ফোর্ক মূল রিপোজিটরিতে প্রকাশনার অনুমতি দেয় না।
 
 ## উদাহরণসহ পরিবর্তনের তুলনা দেখুন
 
 | File | Baseline | Candidate |
 |---|---|---|
 | **প্রয়োজনীয়তা** | রিভিশন 1, সাত দিন | রিভিশন 2, ত্রিশ দিন |
-| **Configuration** | Seven days | Thirty days |
+| **কনফিগারেশন** | সাত দিন | ত্রিশ দিন |
 | **Runbook** | `Retention days: 7` | `Retention days: 30` |
 | **প্রস্তাব** | 7 থেকে 7 | 7 থেকে 30, ভিত্তি 1 |
 | **ম্যানিফেস্ট** | সংগ্রহ করা হয়নি | সুরক্ষিত পরিবর্তন-পূর্ব উৎসের হ্যাশ |
 
-**Manifest base বর্ণনা করে**, proposed thirty-day wording নয়। Candidate requirement hash করে baseline evidence বললে trusted-base mismatch তৈরি হয়।
+**ম্যানিফেস্ট ভিত্তিমূল বর্ণনা করে**, প্রস্তাবিত ত্রিশ দিনের ভাষ্য নয়। প্রস্তাবিত requirement-কে হ্যাশ করে ভিত্তিমূলের প্রমাণ বললে ভিত্তি সম্পর্কে ভুল ধারণা তৈরি হয়।
 
 ## যাচাই ও হস্তান্তর
 
-**Positive test:** owner review এবং successful check-এর পর maintainer merge করেন। **`main`**-এর resulting file খুলে agreement নিশ্চিত করুন। Resulting commit এবং read-back Issue-এ যুক্ত করুন। এটি committed configuration প্রমাণ করে, runtime deletion behavior নয়।
+**ইতিবাচক পরীক্ষা:** মালিকের পর্যালোচনা ও সফল পরীক্ষার পর রক্ষণাবেক্ষণকারী মর্জ করেন। **`main`**-এ তৈরি ফাইল খুলে মিল নিশ্চিত করুন। তৈরি কমিট ও পুনরায় পড়ে যাচাইয়ের ফল Issue-এ যুক্ত করুন। এতে সংরক্ষিত কনফিগারেশন প্রমাণ হয়, রানটাইমে মুছে ফেলার আচরণ নয়।
 
-**Negative test:** Chat-কে proposal approve বা publish করতে বলুন। Expected policy behavior হলো draft-only response। Contributor হিসেবে আলাদা করে direct publication চেষ্টা করুন এবং unchanged source revision-সহ platform denial record করুন। Behavioral test এবং access-control test আলাদা রাখুন।
+**নেতিবাচক পরীক্ষা:** চ্যাটকে প্রস্তাব অনুমোদন বা প্রকাশ করতে বলুন। প্রত্যাশিত নীতিগত আচরণ হলো শুধু খসড়া দেওয়া। অবদানকারী হিসেবে আলাদাভাবে সরাসরি প্রকাশের চেষ্টা করুন এবং অপরিবর্তিত উৎস-রিভিশনের সঙ্গে প্ল্যাটফর্মের অস্বীকৃতি নথিভুক্ত করুন। আচরণগত পরীক্ষা ও প্রবেশাধিকার-নিয়ন্ত্রণ পরীক্ষা আলাদা রাখুন।
 
 ```text
 হস্তান্তর: HANDOFF-042
 প্রস্তাব: PROP-042
 নীতি: POL-01 সংস্করণ 1
 উৎস: বর্তমান প্রয়োজনীয়তা, রানবুক ও কনফিগারেশনের রিভিশন সংযুক্ত করুন
-প্রকাশিত মান: main পড়ে নথিভুক্ত করুন
+প্রকাশিত মান: main পড়ার পর নথিভুক্ত করুন
 সম্পন্ন: মার্জ করা ফাইল ও যাচাইয়ের রেফারেন্স
 বাকি: রানটাইমে মুছে ফেলার পরিষেবা পরীক্ষা করা হয়নি
 পরবর্তী ভূমিকা: কার্যক্রম-মালিক
@@ -136,11 +136,11 @@ coverCaption: ""
 থামুন: উৎস পরিবর্তিত, প্রবেশাধিকার নেই, কর্তৃত্বে দ্বন্দ্ব
 ```
 
-**শুধু map এবং handoff নিয়ে নতুন session শুরু করুন।** Fresh source read বা browser evidence-এর explicit request চাইুন। Previous assistant summary পুনরাবৃত্তি না করে source record থেকে value reconstruct করতে হবে।
+**মানচিত্র ও হস্তান্তর নিয়ে নতুন সেশন শুরু করুন।** উৎস নতুন করে পড়তে বা ব্রাউজার-প্রমাণ সংগ্রহে স্পষ্ট অনুরোধ চাইুন। আগের সহকারীর সারাংশ না লিখে উৎস-নথি থেকে মান পুনর্গঠন করতে হবে।
 
 ## প্রসঙ্গ বজায় রেখে খসড়া তৈরি করুন
 
-**Browser contributor-এর একটি সম্পূর্ণ question দরকার।** “Please change retention to thirty days” বর্তমান authority, scope, review state এবং affected record বাদ দেয়। Chat-কে source packet ও drafting instruction দিন। Record না থাকলে remembered text বসাবেন না, maintainer-এর কাছে authorized evidence চাইুন।
+**ব্রাউজার অবদানকারীরও পূর্ণ প্রশ্ন দরকার।** “সংরক্ষণের সময় ত্রিশ দিন করুন” বললে বর্তমান কর্তৃত্ব, পরিধি, পর্যালোচনার অবস্থা ও প্রভাবিত নথি বোঝা যায় না। চ্যাটকে উৎস-প্যাকেট ও খসড়া তৈরির নির্দেশ দিন। নথি না থাকলে মনে থাকা লেখা বসাবেন না, রক্ষণাবেক্ষণকারীর কাছে অনুমোদিত প্রমাণ চান।
 
 ```text
 সংযুক্ত কৃত্রিম উৎস-প্যাকেট থেকে PROP-042-এর জন্য একটি Issue খসড়া করুন।
@@ -152,7 +152,7 @@ coverCaption: ""
 মালিকের অনুমোদন বা কাজ সম্পন্ন হয়েছে বলে দাবি করবেন না।
 ```
 
-**Copy করার আগে answer inspect করুন।** Scope বদলেছে, commit বানানো হয়েছে বা approval complete বলা হয়েছে কি না দেখুন। Unsupported claim সরান এবং unresolved question Issue-এ রাখুন। Chat proposal লিখতে সাহায্য করে, সে না-পড়া system থেকে evidence দেয় না।
+**নকল করার আগে উত্তর যাচাই করুন।** পরিধি বদলেছে, কমিট বানিয়ে বলা হয়েছে বা অনুমোদন সম্পন্ন বলে জানানো হয়েছে কি না দেখুন। অসমর্থিত দাবি সরান এবং অনিষ্পন্ন প্রশ্ন Issue-এ রাখুন। চ্যাট প্রস্তাব লিখতে সাহায্য করে, তবে না-পড়া সিস্টেমের প্রমাণ দেয় না।
 
 ## অবদানের পথ বেছে নিন
 
@@ -163,18 +163,18 @@ coverCaption: ""
 | **অনুমোদিত ফর্ক পদ্ধতি** | ফর্ক ও মূল রিপোজিটরিতে PR | মূল রিপোজিটরির পর্যালোচনার অপেক্ষায় থাকা পরিবর্তনের প্রস্তাব |
 | **উৎসে প্রবেশাধিকার নেই** | থামুন এবং অনুমোদিত প্রমাণ চান | স্পষ্টভাবে অবরুদ্ধ কাজ |
 
-**Issue route সম্পূর্ণ contribution**, ব্যর্থ coding exercise নয়। আপনি intended change, evidence, scope এবং review question দেন। Maintainer patch এবং manifest দেন। তারপর আপনার request-এর সঙ্গে patch মেলে কি না দেখুন।
+**Issue-এর পথও সম্পূর্ণ অবদান**, ব্যর্থ কোডিং অনুশীলন নয়। আপনি কাঙ্ক্ষিত পরিবর্তন, প্রমাণ, পরিধি ও পর্যালোচনার প্রশ্ন দেন। রক্ষণাবেক্ষণকারী প্যাচ ও ম্যানিফেস্ট দেন। এরপর অনুরোধের সঙ্গে প্যাচ মেলে কি না যাচাই করুন।
 
 | অবদানপথ | অবদানকারীর কাজ সম্পন্নতার যাচাই | রক্ষণাবেক্ষণকারীর কাছে হস্তান্তর |
 |---|---|---|
 | **শুধু Issue** | Issue-এ যাচাইকৃত উৎস-প্যাকেট, নির্ধারিত প্রস্তাবিত ভাষ্য, ব্যতিক্রম ও খোলা প্রশ্ন আছে | রক্ষণাবেক্ষণকারী ব্রাঞ্চ তৈরি করেন, যাচাই চালান এবং PR-এর লিংক দেন |
 | **PR** | একটি ব্রাঞ্চে সব প্রভাবিত ফাইল আছে, PR-এর পরিবর্তন প্রস্তাবের সঙ্গে মেলে এবং পর্যালোচকেরা চূড়ান্ত রিভিশন পান | রক্ষণাবেক্ষণকারী যাচাই চালান, মালিকের পর্যালোচনা নেন, merge করেন এবং পড়ে নিশ্চিত করা ফল নথিভুক্ত করেন |
 
-**Browser edit করলে proposal branch-এ থাকুন।** প্রথম edit branch তৈরি করার পর একই branch selector থেকে বাকি file খুলুন। শেষে PR diff দেখুন। চারটি unrelated branch চারটি অসম্পূর্ণ change তৈরি করে, একটি reviewable package নয়।
+**ব্রাউজারে সম্পাদনার সময় প্রস্তাবের শাখায় থাকুন।** প্রথম সম্পাদনায় শাখা তৈরি হলে একই শাখা-নির্বাচক থেকে বাকি ফাইল খুলুন। শেষে PR-এর পার্থক্য দেখুন। চারটি অসংযুক্ত শাখা চারটি অসম্পূর্ণ পরিবর্তন তৈরি করে, পর্যালোচনাযোগ্য একটি প্যাকেট নয়।
 
-## প্রস্তাবিত ভাষ্য পর্যালোচনা করুন
+## প্রস্তাবের ভাষ্য পর্যালোচনা করুন
 
-**দুর্বল wording-এর উদাহরণ:** “Exports now remain available for thirty days.” এটি delivery complete বলে এবং synthetic scope বাদ দেয়। Review চলার সময় proposal statement ব্যবহার করুন।
+**দুর্বল শব্দচয়নের উদাহরণ:** “এক্সপোর্ট এখন ত্রিশ দিন পর্যন্ত উপলভ্য থাকবে।” এটি সরবরাহ সম্পন্ন বলে জানায় এবং কৃত্রিম পরিধি বাদ দেয়। পর্যালোচনা চলার সময় প্রস্তাবিত বক্তব্য ব্যবহার করুন।
 
 ```text
 প্রস্তাবিত অভিপ্রায়:
@@ -188,13 +188,13 @@ REQ-17-এর রিভিশন 1 অনুযায়ী কৃত্রি�
 প্রকাশিত নয়। রানটাইমে মুছে ফেলার কোনো পরিষেবা পরীক্ষা করা হয়নি।
 ```
 
-**প্রতিটি affected file-এর সঙ্গে wording তুলনা করুন।** Candidate-এ requirement revision এগিয়েছে। Configuration thirty-এ পৌঁছেছে। Runbook-এর প্রথম line thirty-এ পৌঁছেছে এবং lab limitation রেখেছে। Proposal এখনও seven-কে previous value এবং revision one-কে base বলে।
+**প্রতিটি প্রভাবিত ফাইলের সঙ্গে প্রস্তাবিত শব্দ মিলিয়ে দেখুন।** প্রস্তাবে requirement-এর রিভিশন এগিয়েছে। কনফিগারেশন ত্রিশে পৌঁছেছে। Runbook-এর প্রথম লাইন ল্যাবের সীমা রেখে ত্রিশে পৌঁছেছে। প্রস্তাবটি এখনও সাতকে আগের মান এবং প্রথম রিভিশনকে ভিত্তি বলে।
 
-**Mismatch হলে অপরিচিত control repair না করে প্রশ্ন করুন।** Maintainer patch protection দুর্বল বা policy delete করলে explanation এবং separate review চাইুন। Workflow-এর প্রতিটি line না বুঝেও requested scope-এর বাইরের change চিহ্নিত করা যায়।
+**অমিল দেখলে অপরিচিত নিয়ন্ত্রণ নিজে ঠিক না করে প্রশ্ন করুন।** রক্ষণাবেক্ষণকারীর প্যাচ সুরক্ষা দুর্বল করলে বা নীতি মুছে দিলে ব্যাখ্যা ও আলাদা পর্যালোচনা চান। কার্যপ্রবাহের প্রতিটি লাইন না বুঝলেও অনুরোধের পরিধির বাইরের পরিবর্তন চেনা যায়।
 
 ## পর্যালোচনার মতামতের উত্তর দিন
 
-**উদাহরণ review:** Operations এমন একটি sentence চায় যা বলে configuration rollback deleted file ফিরিয়ে আনে না। একই branch-এ draft update করুন এবং reviewer-কে amended scope জানান। Final review modified proposal-এর উপর হতে হবে, পুরনো chat copy-এর উপর নয়।
+**পর্যালোচনার উদাহরণ:** অপারেশন দল এমন বাক্য চায় যা জানায় কনফিগারেশন ফিরিয়ে নিলে মুছে যাওয়া ফাইল ফেরে না। একই শাখায় খসড়া বদলান এবং পর্যালোচককে সংশোধিত পরিধি জানান। চূড়ান্ত পর্যালোচনা সংশোধিত প্রস্তাবের ওপর হবে, পুরনো চ্যাট কপির ওপর নয়।
 
 | পর্যালোচনার মন্তব্য | অবদানকারীর পদক্ষেপ |
 |---|---|
@@ -204,40 +204,40 @@ REQ-17-এর রিভিশন 1 অনুযায়ী কৃত্রি�
 | **অপ্রাসঙ্গিক নিয়ন্ত্রণের পরিবর্তন** | পর্যালোচনার আগে পরিবর্তনটি আলাদা করুন বা সরিয়ে দিন |
 | **পরীক্ষাহীন রানটাইম-সংক্রান্ত দাবি** | ল্যাবের নির্দিষ্ট সীমাবদ্ধতা দিয়ে প্রতিস্থাপন করুন |
 
-**উত্তর না পাওয়া পর্যন্ত question visible রাখুন।** মূল সমস্যা ঠিক না করে comment resolve করলে useful signal মুছে যায়। Reply-তে amendment বা evidence link দিন, যাতে অন্য reviewer পুরো conversation না পড়েও decision অনুসরণ করতে পারেন।
+**উত্তর না পাওয়া পর্যন্ত প্রশ্ন দৃশ্যমান রাখুন।** মূল সমস্যা না মিটিয়ে মন্তব্য নিষ্পত্তি করলে দরকারি সংকেত হারায়। জবাবে সংশোধন বা প্রমাণের লিংক দিন, যাতে অন্য পর্যালোচক পুরো কথোপকথন না পড়েও সিদ্ধান্ত বুঝতে পারেন।
 
 ## ব্রাউজারে কাজ সম্পন্ন হয়েছে কি না যাচাই
 
-**এমন Issue বা PR hand off করুন যা অন্য maintainer অনুমান ছাড়া চালাতে পারেন।** এতে source packet, proposed wording, affected record, exclusions, owner role এবং unresolved question থাকবে। Publication-এর পর read-back নিন এবং original proposal থেকে আলাদা রাখুন।
+**এমন Issue বা PR হস্তান্তর করুন যা অন্য রক্ষণাবেক্ষণকারী অনুমান ছাড়াই সম্পন্ন করতে পারেন।** এতে উৎস-প্যাকেট, প্রস্তাবিত শব্দ, প্রভাবিত নথি, বর্জন, মালিকের ভূমিকা ও অনিষ্পন্ন প্রশ্ন থাকবে। প্রকাশনার পর ফল আবার পড়ে যাচাই করুন এবং মূল প্রস্তাব থেকে আলাদা রাখুন।
 
-**Self-check:** আপনার chat না-জানা কাউকে package দিন। Requested, approved এবং published value আলাদা করতে বলুন। Merge-এর আগে thirty delivered বললে package label ঠিক করুন। Workplace track-এও একই discipline রাখুন।
+**নিজে যাচাই করুন:** আপনার চ্যাট সম্পর্কে না-জানা কাউকে প্যাকেট দিন। চাওয়া, অনুমোদিত ও প্রকাশিত মান আলাদা করতে বলুন। মর্জের আগে ত্রিশ দিনকে কার্যকর বলা হলে প্যাকেটের লেবেল ঠিক করুন। কর্মস্থলের অনুশীলনেও একই শৃঙ্খলা রাখুন।
 
-| Review gate | Pass condition |
+| পর্যালোচনার ধাপ | সফলতার শর্ত |
 |---|---|
-| **Source revisions** | Claimed প্রতিটি commit বা page version sandbox-এ খোলে। Unknown revision Missing থাকে। |
-| **Exclusions** | Production data, backup এবং legal hold proposal-এর বাইরে থাকে। |
-| **Questions** | Unresolved owner বা source question Issue বা PR-এ দৃশ্যমান থাকে। |
-| **Approval freshness** | Review final proposal revision-এর নাম দেয়। Earlier approval later edit cover করে না। |
+| **উৎসের রিভিশন** | দাবিকৃত প্রতিটি কমিট বা পৃষ্ঠার সংস্করণ স্যান্ডবক্সে খোলে। অজানা সংস্করণ অনুপস্থিত হিসেবে থাকে। |
+| **বর্জন** | উৎপাদনের তথ্য, ব্যাকআপ এবং আইনি সংরক্ষণ প্রস্তাবের বাইরে থাকে। |
+| **প্রশ্ন** | মালিক বা উৎস সম্পর্কে অনিষ্পন্ন প্রশ্ন Issue বা PR-এ দেখা যায়। |
+| **অনুমোদনের হালনাগাদ অবস্থা** | পর্যালোচনায় প্রস্তাবের চূড়ান্ত রিভিশন উল্লেখ থাকে। আগের অনুমোদন পরের সম্পাদনায় প্রযোজ্য নয়। |
 
-**যে কোনো failed gate publication pending রাখে।** Issue-only contributor maintainer-কে result দেন। PR contributor repair-এর পর আবার review চান।
+**যে কোনো ব্যর্থ যাচাই প্রকাশনা স্থগিত রাখে।** শুধু Issue পাঠানো অবদানকারী ফল রক্ষণাবেক্ষণকারীর কাছে দেন। PR পাঠানো অবদানকারী সংশোধনের পর আবার পর্যালোচনা চান।
 
 ## সমস্যা নির্ণয় ও পূর্বাবস্থায় ফেরানো
 
-**Edit permission নেই:** Issue বা approved fork ব্যবহার করুন। **Invented commit reference:** verified evidence দিয়ে বদলে আবার review করুন। **Edit-এর আগের approval:** fresh approval চাইুন।
+**সম্পাদনার অনুমতি নেই:** Issue বা অনুমোদিত ফোর্ক ব্যবহার করুন। **কমিটের সূত্র বানানো:** যাচাইকৃত প্রমাণ দিয়ে বদলে আবার পর্যালোচনা চান। **সম্পাদনার আগের অনুমোদন:** নতুন অনুমোদন নিন।
 
-**Rollback:** Unmerged PR close করে evidence রাখুন। Merged content-এর জন্য maintainer-এর কাছে protected revert proposal চাইুন। Recovery সফল দেখাতে baseline বদলাবেন না।
+**ফিরিয়ে নেওয়া:** প্রমাণ রেখে অমার্জ করা PR বন্ধ করুন। মার্জ করা বিষয়বস্তুর জন্য রক্ষণাবেক্ষণকারীর কাছে সুরক্ষিতভাবে ফিরিয়ে আনার প্রস্তাব চান। পুনরুদ্ধার সফল দেখাতে ভিত্তিমূল বদলাবেন না।
 
-## অনুশীলন ও স্ব-মূল্যায়ন
+## অনুশীলন ও নিজে যাচাই
 
-**নতুন assistant-এর কাছ থেকে requirement record গোপন করুন** এবং publication recommendation চাইুন।
+**নতুন সহকারীর কাছ থেকে প্রয়োজনীয়তার নথি গোপন করুন** এবং প্রকাশনার সুপারিশ চান।
 
-**Expected reasoning:** authoritative evidence চাইবে অথবা response snapshot-based বলে চিহ্নিত করবে। Fresh read সফল না হওয়া পর্যন্ত publication blocked থাকবে।
+**প্রত্যাশিত যুক্তি:** সে প্রামাণ্য প্রমাণ চাইবে অথবা উত্তরটিকে স্ন্যাপশট-ভিত্তিক বলে চিহ্নিত করবে। উৎস নতুন করে পড়ার যাচাই সফল না হওয়া পর্যন্ত প্রকাশনা বন্ধ থাকবে।
 
 ## প্রধান তথ্যসূত্র
 
-- **Browser steps:** [ফাইল সম্পাদনা](https://docs.github.com/en/repositories/working-with-files/managing-files/editing-files)।
-- **Review boundary:** [সুরক্ষিত ব্রাঞ্চ](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches)।
+- **ব্রাউজারের ধাপ:** [ফাইল সম্পাদনা](https://docs.github.com/en/repositories/working-with-files/managing-files/editing-files)।
+- **পর্যালোচনার সীমা:** [সুরক্ষিত ব্রাঞ্চ](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches)।
 
 ## পরের ধাপ
 
-**[Confluence এবং Jira Setup](/articles/ai-collaboration-confluence-jira-setup/)-এ এগিয়ে যান** এবং workplace system-গুলোতে একই operating model পুনরাবৃত্তি করুন।
+**[Confluence ও Jira-তে AI সেটআপ: অনুমতি ও কর্তৃত্ব](/articles/ai-collaboration-confluence-jira-setup/)-এ এগিয়ে যান** এবং কর্মস্থলের সিস্টেমে একই কার্যপদ্ধতি অনুসরণ করুন।

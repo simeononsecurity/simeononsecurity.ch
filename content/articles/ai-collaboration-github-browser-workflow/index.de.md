@@ -1,7 +1,7 @@
 ---
 title: "GitHub-KI-Workflow für Nichtprogrammierer: Issues und Pull Requests"
 date: 2026-10-01
-lastmod: 2026-11-12
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: "Nutze Browser-Bearbeitung, Issues, Chat-Kontextpakete und geprüfte Pull Requests ohne lokale Entwicklungsumgebung."
@@ -72,7 +72,7 @@ Nächste Rolle: maintainer supplies verified main commit and runs checks
 
 ## Ein Issue öffnen
 
-**Wähle Issues, New issue** und verwende den Titel **`PROP-042: propose thirty-day synthetic retention`**. Füge diese Beschreibung ein und hänge das Quellpaket an.
+**Wähle Issues (Probleme), New issue (neues Problem)** und verwende den Titel **`PROP-042: propose thirty-day synthetic retention`**. Füge diese Beschreibung ein und hänge das Quellpaket an.
 
 ```text
 Vorschlag: PROP-042
@@ -93,15 +93,15 @@ Rücknahme: geprüfte Wiederherstellung des genehmigten Ausgangswerts
 
 ## Browseränderungen einreichen
 
-1. **Öffne den Code-Tab des Repositorys.** Wähle das Branch-Menü über der Dateiliste, bestätige **`main`**, gib **`proposal-042`** ein und wähle **Create branch: proposal-042 from main**. Wenn die Branch-Erstellung nicht verfügbar ist, nutze einen genehmigten Fork oder den folgenden Issue-Weg.
+1. **Öffne den Code (Quellcode)-Tab des Repositorys.** Wähle das Branch-Menü über der Dateiliste, bestätige **`main`**, gib **`proposal-042`** ein und wähle **Create branch (Branch erstellen): proposal-042 from main**. Wenn die Branch-Erstellung nicht verfügbar ist, nutze einen genehmigten Fork oder den folgenden Issue-Weg.
 2. **Bestätige `proposal-042` im Branch-Menü**, bevor du eine Datei öffnest. Wähle die Datei und das Stiftsymbol. Der Webeditor von GitHub bearbeitet keinen geschützten Branch.
 3. **Ändere die Anforderung** auf dreißig Tage und Revision 2. Öffne das Branch-Menü vor jeder weiteren Änderung erneut. Bearbeite Konfiguration und Runbook auf demselben Branch.
 4. **Bearbeite `proposal.json`** mit to_days 30, from_days 7 und base_revision 1.
 5. **Zeige Markdown in der Vorschau** und prüfe die JSON-Zeichensetzung. Committe jede Browseränderung auf **`proposal-042`**.
-6. **Öffne Pull requests und dann New pull request.** Vergleiche **`proposal-042`** mit **`main`**, prüfe alle vier Dateiänderungen und erstelle einen PR mit Verweis auf das Issue. Bitte den Maintainer, ein frisches Manifest der geschützten Basis anzuhängen und den Konsistenzcheck auszuführen.
+6. **Öffne Pull requests (Änderungsanfragen) und dann New pull request (neue Änderungsanfrage).** Vergleiche **`proposal-042`** mit **`main`**, prüfe alle vier Dateiänderungen und erstelle einen PR mit Verweis auf das Issue. Bitte den Maintainer, ein frisches Manifest der geschützten Basis anzuhängen und den Konsistenzcheck auszuführen.
 7. **Fordere die Prüfung durch die Verantwortlichen** bei der finalen Vorschlagsrevision an. Halte die Übergabe offen, bis Prüfung und Rücklesen erfolgreich sind.
 
-**Navigationsprotokoll:** Notiere Repositoryname, Issue-Nummer, Vorschlagsbranch, geänderte Dateipfade, PR-Nummer, Check-Run-Name, Prüfungsrevision und finalen `main`-Commit. Nutze die Ansichten Issues, Code, Pull requests, Actions und PR Checks/Reviews des Repositorys. Wenn GitHub ein Steuerelement verschiebt, suche denselben Datensatz über Nummer oder Commit-ID statt anhand eines Screenshots zu raten. Exportiere eine private Evidenznotiz mit Datensatz-URLs und beobachtetem Status. Entferne vor einer Weitergabe außerhalb des autorisierten Teams Kontonamen, E-Mail-Adressen, Tokens, Mandantenkennungen und Daten fremder Repositorys. Bewahre die ungekürzte Evidenz am genehmigten privaten Ort auf.
+**Navigationsprotokoll:** Notiere Repositoryname, Issue-Nummer, Vorschlagsbranch, geänderte Dateipfade, PR-Nummer, Check-Run-Name, Prüfungsrevision und finalen `main`-Commit. Nutze die Ansichten Issues (Probleme), Code (Quellcode), Pull requests (Änderungsanfragen), Actions (Aktionen) und PR Checks/Reviews (PR-Prüfungen/Reviews) des Repositorys. Wenn GitHub ein Steuerelement verschiebt, suche denselben Datensatz über Nummer oder Commit-ID statt anhand eines Screenshots zu raten. Exportiere eine private Evidenznotiz mit Datensatz-URLs und beobachtetem Status. Entferne vor einer Weitergabe außerhalb des autorisierten Teams Kontonamen, E-Mail-Adressen, Tokens, Mandantenkennungen und Daten fremder Repositorys. Bewahre die ungekürzte Evidenz am genehmigten privaten Ort auf.
 
 **GitHub dokumentiert Beiträge über Branch- und Fork-Wege.** Wer keinen Schreibzugriff auf das Repository besitzt, nutzt einen genehmigten Fork oder den Issue-Weg. Ein Fork verleiht keinen Veröffentlichungszugriff auf das ursprüngliche Repository.
 
@@ -156,7 +156,7 @@ Behaupte weder eine Freigabe durch den Verantwortlichen noch eine erfolgte Berei
 
 ## Deinen Beitragsweg wählen
 
-| Situation | Weg | Ergebnis |
+| Ausgangslage | Weg | Ergebnis |
 |---|---|---|
 | **Nur Lesezugriff** | Issue mit fester vorgeschlagener Formulierung | Änderungsanfrage für den Maintainer |
 | **Genehmigter Branchzugriff** | Browseränderungen auf einem Vorschlagsbranch | PR mit zusammengehörigen Dateiänderungen |

@@ -1,7 +1,7 @@
 ---
 title: "Workflow GitHub avec IA pour les non-développeurs : issues et pull requests"
 date: 2026-10-01
-lastmod: 2026-11-12
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: "Utilisez les modifications dans le navigateur, les issues, les paquets de contexte de chat et les pull requests révisées sans environnement de développement local."
@@ -72,7 +72,7 @@ Rôle suivant: maintainer supplies verified main commit and runs checks
 
 ## Ouvrir une issue
 
-**Sélectionnez Issues, New issue** et utilisez le titre **`PROP-042: propose thirty-day synthetic retention`**. Collez cette description et joignez le paquet source.
+**Sélectionnez Issues (problèmes), New issue (nouvelle issue)** et utilisez le titre **`PROP-042: propose thirty-day synthetic retention`**. Collez cette description et joignez le paquet source.
 
 ```text
 Proposition: PROP-042
@@ -93,15 +93,15 @@ Retour arrière: reviewed restoration of the approved baseline
 
 ## Soumettre des modifications dans le navigateur
 
-1. **Ouvrez l'onglet Code du dépôt.** Sélectionnez le menu des branches au-dessus de la liste des fichiers, confirmez **`main`**, saisissez **`proposal-042`**, puis choisissez **Create branch: proposal-042 from main**. Si la création de branche est indisponible, utilisez un fork approuvé ou l'itinéraire de l'issue ci-dessous.
+1. **Ouvrez l'onglet Code (code) du dépôt.** Sélectionnez le menu des branches au-dessus de la liste des fichiers, confirmez **`main`**, saisissez **`proposal-042`**, puis choisissez **Create branch (créer une branche): proposal-042 from main**. Si la création de branche est indisponible, utilisez un fork approuvé ou l'itinéraire de l'issue ci-dessous.
 2. **Confirmez `proposal-042` dans le menu des branches** avant d'ouvrir un fichier. Sélectionnez le fichier et son icône de crayon pour le modifier. L'éditeur Web de GitHub ne modifie pas une branche protégée.
 3. **Modifiez l'exigence** pour trente jours et la révision 2. Rouvrez le menu des branches avant chaque modification restante. Modifiez la configuration et le runbook sur la même branche.
 4. **Modifiez `proposal.json`** avec to_days 30, from_days 7 et base_revision 1.
 5. **Prévisualisez le Markdown** et inspectez la ponctuation JSON. Validez chaque modification du navigateur sur **`proposal-042`**.
-6. **Ouvrez Pull requests, puis New pull request.** Comparez **`proposal-042`** à **`main`**, inspectez les quatre fichiers modifiés et créez une PR qui fait référence à l'issue. Demandez au mainteneur de joindre un manifeste récent de la base protégée et d'exécuter le contrôle de cohérence.
+6. **Ouvrez Pull requests (demandes de fusion), puis New pull request (nouvelle demande de fusion).** Comparez **`proposal-042`** à **`main`**, inspectez les quatre fichiers modifiés et créez une PR qui fait référence à l'issue. Demandez au mainteneur de joindre un manifeste récent de la base protégée et d'exécuter le contrôle de cohérence.
 7. **Demandez les révisions des responsables** sur la dernière révision de la proposition. Ne clôturez pas la livraison avant la réussite de la révision et de la relecture.
 
-**Relevé de navigation :** notez le nom du dépôt, le numéro de l'issue, la branche de proposition, les chemins des fichiers modifiés, le numéro de PR, le nom de l'exécution de contrôle, la révision examinée et le commit final de `main`. Utilisez les vues Issues, Code, Pull requests, Actions et PR Checks/Reviews du dépôt pour les retrouver. Si GitHub déplace un contrôle, retrouvez le même relevé avec son numéro ou son identifiant de commit au lieu de vous fier à une capture d'écran. Exportez une note de preuve privée avec les URL des relevés et leur état observé. Avant de partager la note hors de l'équipe autorisée, supprimez les noms de compte, adresses e-mail, jetons, identifiants de locataire et données de dépôt sans rapport. Conservez la preuve non expurgée dans l'emplacement privé approuvé.
+**Relevé de navigation :** notez le nom du dépôt, le numéro de l'issue, la branche de proposition, les chemins des fichiers modifiés, le numéro de PR, le nom de l'exécution de contrôle, la révision examinée et le commit final de `main`. Utilisez les vues Issues (problèmes), Code (code), Pull requests (demandes de fusion), Actions (actions) et PR Checks/Reviews (contrôles/revues de PR) du dépôt pour les retrouver. Si GitHub déplace un contrôle, retrouvez le même relevé avec son numéro ou son identifiant de commit au lieu de vous fier à une capture d'écran. Exportez une note de preuve privée avec les URL des relevés et leur état observé. Avant de partager la note hors de l'équipe autorisée, supprimez les noms de compte, adresses e-mail, jetons, identifiants de locataire et données de dépôt sans rapport. Conservez la preuve non expurgée dans l'emplacement privé approuvé.
 
 **GitHub documente les itinéraires de contribution par branche et par fork.** Un contributeur sans accès en écriture au dépôt utilise un fork approuvé ou l'itinéraire de l'issue. Un fork n'accorde pas l'accès de publication au dépôt d'origine.
 
@@ -156,7 +156,7 @@ Ne prétends pas que le responsable a approuvé ni que la livraison est terminé
 
 ## Choisir votre itinéraire de contribution
 
-| Situation | Itinéraire | Livrable |
+| Contexte | Itinéraire | Livrable |
 |---|---|---|
 | **Accès en lecture uniquement** | Issue avec texte proposé figé | Demande de modification prête pour le mainteneur |
 | **Accès approuvé à une branche** | Modifications dans le navigateur sur une branche de proposition | PR contenant les fichiers liés |

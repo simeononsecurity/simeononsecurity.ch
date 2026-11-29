@@ -1,7 +1,7 @@
 ---
 title: "Flux de treball de GitHub amb IA per a persones no programadores: Issues i Pull Requests"
 date: 2026-10-01
-lastmod: 2026-11-12
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: "Utilitza edicions des del navegador, Issues, paquets de context del xat i pull requests revisats sense un entorn de desenvolupament local."
@@ -72,7 +72,7 @@ Rol següent: maintainer supplies verified main commit and runs checks
 
 ## Obre un Issue
 
-**Selecciona Issues, New issue** i utilitza el títol **`PROP-042: propose thirty-day synthetic retention`**. Enganxa aquesta descripció i adjunta el paquet de fonts.
+**Selecciona Issues (problemes), New issue (nou problema)** i utilitza el títol **`PROP-042: propose thirty-day synthetic retention`**. Enganxa aquesta descripció i adjunta el paquet de fonts.
 
 ```text
 Proposta: PROP-042
@@ -93,15 +93,15 @@ Reversió: reviewed restoration of the approved baseline
 
 ## Envia edicions des del navegador
 
-1. **Obre la pestanya Code del repositori.** Selecciona el menú de branques sobre la llista de fitxers, confirma **`main`**, escriu **`proposal-042`** i tria **Create branch: proposal-042 from main**. Si no es pot crear la branca, utilitza un fork aprovat o la ruta d'Issue següent.
+1. **Obre la pestanya Code (codi) del repositori.** Selecciona el menú de branques sobre la llista de fitxers, confirma **`main`**, escriu **`proposal-042`** i tria **Create branch (crear una branca): proposal-042 from main**. Si no es pot crear la branca, utilitza un fork aprovat o la ruta d'Issue següent.
 2. **Confirma `proposal-042` al menú de branques** abans d'obrir un fitxer. Selecciona el fitxer i la icona del llapis. L'editor web de GitHub no edita una branca protegida.
 3. **Edita el requisit** a trenta dies i revisió 2. Torna a obrir el menú de branques abans de cada edició restant. Edita la configuració i el runbook a la mateixa branca.
 4. **Edita `proposal.json`** amb to_days 30, from_days 7 i base_revision 1.
 5. **Previsualitza Markdown** i revisa la puntuació JSON. Confirma cada edició del navegador a **`proposal-042`**.
-6. **Obre Pull requests i després New pull request.** Compara **`proposal-042`** amb **`main`**, revisa els quatre fitxers modificats i crea un PR que faci referència a l'Issue. Demana al mantenidor un manifest nou de la base protegida i l'execució del control de coherència.
+6. **Obre Pull requests (sol·licituds de canvi) i després New pull request (nova sol·licitud de canvi).** Compara **`proposal-042`** amb **`main`**, revisa els quatre fitxers modificats i crea un PR que faci referència a l'Issue. Demana al mantenidor un manifest nou de la base protegida i l'execució del control de coherència.
 7. **Demana revisions als responsables** en la revisió final de la proposta. Mantén obert el lliurament fins que la revisió i la lectura posterior tinguin èxit.
 
-**Registre de navegació:** anota el nom del repositori, el número d'Issue, la branca de proposta, les rutes modificades, el número de PR, el nom del check-run, la revisió i el commit final de `main`. Utilitza les vistes Issues, Code, Pull requests, Actions i PR Checks/Reviews. Si GitHub mou un control, localitza el registre pel número o l'ID del commit en lloc d'endevinar a partir d'una captura. Exporta una nota privada d'evidència amb les URL i l'estat observat. Abans de compartir-la fora de l'equip autoritzat, elimina noms de comptes, correus, tokens, identificadors de llogater i dades de repositoris no relacionades. Conserva l'evidència sense editar al lloc privat aprovat.
+**Registre de navegació:** anota el nom del repositori, el número d'Issue, la branca de proposta, les rutes modificades, el número de PR, el nom del check-run, la revisió i el commit final de `main`. Utilitza les vistes Issues (problemes), Code (codi), Pull requests (sol·licituds de canvi), Actions (accions) i PR Checks/Reviews (comprovacions/revisions del PR). Si GitHub mou un control, localitza el registre pel número o l'ID del commit en lloc d'endevinar a partir d'una captura. Exporta una nota privada d'evidència amb les URL i l'estat observat. Abans de compartir-la fora de l'equip autoritzat, elimina noms de comptes, correus, tokens, identificadors de llogater i dades de repositoris no relacionades. Conserva l'evidència sense editar al lloc privat aprovat.
 
 **GitHub documenta les rutes de contribució amb branques i forks.** Qui no té accés d'escriptura utilitza un fork aprovat o la ruta d'Issue. Un fork no concedeix permís de publicació al repositori original.
 
