@@ -1,7 +1,7 @@
 ---
 title: "Come gli aggiornamenti delle certificazioni IT influenzano la tua carriera"
 date: 2024-03-10
-lastmod: 2026-11-12
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: "Segui gli aggiornamenti delle certificazioni IT e pianifica la tua crescita professionale. Scopri gli effetti su competenze, selezione, specializzazioni e rinnovi."
@@ -163,7 +163,7 @@ La sicurezza di rete è un aspetto fondamentale dell'infrastruttura IT. I profes
 
 * **Minacce emergenti**: gli aggiornamenti informano sulle **minacce e vulnerabilità più recenti**, aiutandoti ad applicare misure di sicurezza efficaci.
 * **Standard di settore**: seguire le modifiche ti permette di conoscere gli **standard e le migliori pratiche più recenti** per la sicurezza di rete.
-* **Competenze specialistiche**: gli aggiornamenti offrono occasioni per acquisire competenze in **penetration testing**, **risposta agli incidenti** e **difesa della rete**.
+* **Competenze specialistiche**: gli aggiornamenti offrono occasioni per acquisire competenze in **test di penetrazione**, **risposta agli incidenti** e **difesa della rete**.
 
 > Suggerimento: Controlla regolarmente i siti degli enti certificatori e delle organizzazioni di settore per aggiornamenti e risorse sulla sicurezza di rete.
 
