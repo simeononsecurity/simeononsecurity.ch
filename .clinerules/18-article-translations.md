@@ -989,6 +989,10 @@
   find the control, add a concise target-language gloss beside it in every
   instruction where the label appears. Translate the surrounding sentence and
   record the literal label and gloss as the reason for retaining English.
+  After adding a gloss, compare the complete localized instruction with the
+  source. Keep its action verb, surrounding text, and matching punctuation.
+  Reject duplicated opening quotes or parentheses left open by a clipped
+  replacement, even when the strict checker passes.
   For release-specific walkthroughs, verify exact UI strings against the
   official localization resources for the named release. General support pages
   can retain older wording. Update the English source and every locale when the
