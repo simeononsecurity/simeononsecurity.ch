@@ -3,7 +3,7 @@ title: "PowerShellスクリプティング：タスクを自動化するため�
 draft: false
 toc: true
 date: 2023-02-25
-lastmod: 2026-11-14
+lastmod: 2026-11-29
 description: "PowerShellスクリプトの基本を学び、タスクを自動化するための初心者向けステップバイステップガイドです。コマンドレット、ループ、関数などを網羅しています。"
 genre: ["技術情報", "プログラミング", "オートメーション", "ウィンドウズ", "スクリプト", "インフォメーション", "アドミニストレーティブタスク", "コンピュータ管理", "ソフトウェア開発", "コーディング"]
 tags: ["PowerShellスクリプティング", "PowerShellによる自動化", "ウィンドウズスクリプト", "PowerShellコマンドレット", "PowerShellモジュール", "PowerShellのループ", "PowerShellの条件文", "PowerShell関数", "PowerShellのベストプラクティス", "PowerShellのデバッギング", "PowerShellのテスト", "PowerShellの変数", "PowerShell ISE", "PowerShellリモーティング", "マイクロソフトテクノロジー", "ITオートメーション", "けいさんきかんり", "ビギナーズコーディング", "管理業務", "PowerShellスクリプトのアイデア", "自動バックアップ", "ファイル管理", "システム情報", "ユーザー管理", "ソフトウェアインストール", "ネットワーク構成", "セキュリティオートメーション", "タスクスケジューリング", "レジストリ操作", "リモート管理"]
@@ -11,7 +11,7 @@ cover: "/img/cover/A_cartoon_character_holding_a_script_and_standing.webp"
 coverAlt: "スクリプトを持ち、PowerShellプロンプトのあるPCの前に立つ漫画のキャラクターは、初心者のためのPowerShellスクリプトの容易さを示しています。"
 coverCaption: ""
 ---
-初心者のためのPowerShellスクリプティング**」を開催します。
+**初心者のためのPowerShellスクリプティング**
 
 PowerShellは、Microsoft社が開発した強力なコマンドラインシェルとスクリプト言語です。Windowsオペレーティングシステムやその他のMicrosoftテクノロジーの様々な側面を管理し、自動化するための膨大な数のコマンドと機能を提供します。今回は、初心者向けにPowerShellスクリプトの基本を説明し、始めるためのステップバイステップのガイドを提供します。
 
@@ -25,17 +25,33 @@ PowerShellは、Microsoft社が開発した強力なコマンドラインシェ�
 
 PowerShellは、ほとんどのバージョンのWindowsオペレーティングシステムにプリインストールされています。ただし、古いバージョンのWindowsを使用している場合や、より新しいバージョンのPowerShellが必要な場合は、Microsoftのウェブサイトからダウンロードすることができます。PowerShellのダウンロードとインストールは、以下の手順で行います：
 
-1.にアクセスします。 [Microsoft PowerShell の公式サイト](https://docs.microsoft.com/en-us/powershell/scripting/install/installing-powershell?view=powershell-7.2)をクリックし、インストールするPowerShellのバージョンを選択します。
-2.インストールファイルをダウンロードし、実行する。
-3.画面の指示に従って、インストールを完了します。
+1. にアクセスします。 [Microsoft PowerShell の公式サイト](https://docs.microsoft.com/en-us/powershell/scripting/install/installing-powershell?view=powershell-7.2)をクリックし、インストールするPowerShellのバージョンを選択します。
+2. インストールファイルをダウンロードし、実行する。
+3. 画面の指示に従って、インストールを完了します。
 
 ### PowerShell の起動
 
 PowerShellのインストールが完了したら、以下の手順でPowerShellを起動することができます：
 
-1.スタート」メニューをクリックし、検索バーに「PowerShell」と入力します。
-2.検索結果から "Windows PowerShell "を選択します。
-3.PowerShellが新しいウィンドウで開きます。
+1. スタート」メニューをクリックし、検索バーに「PowerShell」と入力します。
+2. 検索結果から "Windows PowerShell "を選択します。
+3. PowerShellが新しいウィンドウで開きます。
+
+### Visual Studio Code で PowerShell スクリプティング
+
+より快適にスクリプトを作成するには、人気の統合開発環境（IDE）である Visual Studio Code（VS Code）を使えます。VS Code には、構文の強調表示、コード補完、デバッグ、統合ターミナルなどの機能があります。VS Code で PowerShell スクリプトを始める手順は次のとおりです。
+
+1. [公式サイト](https://code.visualstudio.com/)から Visual Studio Code をインストールします。
+2. VS Code の拡張機能マーケットプレースで、Microsoft の「PowerShell」拡張機能をインストールします。
+3. VS Code で PowerShell スクリプトファイル（.ps1）を開けば、スクリプトを作成できます。
+
+### PowerShell によるシステム管理
+
+PowerShell は、さまざまなシステム管理作業に使える柔軟なツールです。単一行のコマンドから複雑な自動化ワークフローまで、手作業が必要だったタスクを効率化できます。Windows、Linux、macOS で共通のスクリプト基盤を提供するため、管理者は異なる環境でも一貫したツールを使えます。
+
+### コマンドプロンプトから Windows PowerShell へ
+
+コマンドプロンプトに慣れていて Windows PowerShell へ移行したい場合も、学習はスムーズに進められます。Windows PowerShell のスクリプティングはコマンドプロンプトの考え方を基礎としながら、より高度な機能を備えています。これまでの知識を活用し、PowerShell の追加機能やコマンドレットを少しずつ学べます。
 
 ### PowerShell の基礎知識
 
@@ -58,6 +74,19 @@ Get-Help <cmdlet name>
 PowerShellは、コマンドレットの短い名前であるエイリアスもサポートしています。利用可能なエイリアスのリストを表示するには、Get-Aliasコマンドを使用します：
 ```powershell
 Get-Alias
+```
+
+## スクリプトファイルと実行ポリシー
+PowerShell のスクリプトファイルには .ps1 拡張子が付きます。実行前に、実行ポリシーの設定が必要な場合があります。実行ポリシーは、スクリプトを実行できるかどうか、またどの種類を許可するかを定めます。設定には Set-ExecutionPolicy コマンドレットを使います。たとえば、スクリプトの実行を許可するには次のようにします。
+
+```powershell
+Set-ExecutionPolicy RemoteSigned
+```
+
+または（テスト目的のみ）
+
+```powershell
+Set-ExecutionPolicy Undefined
 ```
 
 ### PowerShell スクリプティング
@@ -93,9 +122,9 @@ Write-Host $i
 
 条件文は、特定の条件が真である場合にコードブロックを実行するために使用されます。PowerShellでは、次のようなタイプの条件文をサポートしています：
 
-- If文**：ある条件が真である場合に、コードのブロックを実行する。
-- If文**：条件が真である場合にコードのブロックを実行します。
-- Switch文**：ある値とマッチする可能性のあるセットを比較し、最初に見つかったマッチのためにコードのブロックを実行する。
+- **If文**：ある条件が真である場合に、コードのブロックを実行する。
+- **If文**：条件が真である場合にコードのブロックを実行します。
+- **Switch文**：ある値とマッチする可能性のあるセットを比較し、最初に見つかったマッチのためにコードのブロックを実行する。
 
 例えば、次のコードは、If文を使用して、ある数値が5より大きいかどうかをチェックしています：
 
@@ -108,8 +137,8 @@ if ($number -gt 5) {
 #### ファンクション
 関数は、特定のタスクを実行する再利用可能なコードブロックです。関数は、入力パラメータを受け取り、出力値を返します。PowerShellでは、以下の種類の関数をサポートしています：
 
-- スクリプトブロック**：実行可能なコードのブロックです。
-- アドバンスド関数**：メタデータとパラメータ検証を含む関数です。
+- **スクリプトブロック**：実行可能なコードのブロックです。
+- **アドバンスド関数**：メタデータとパラメータ検証を含む関数です。
 
 たとえば、次のコードは、2つの数値を加算する関数を定義しています：
 ```powershell
@@ -128,23 +157,23 @@ Write-Host "結果は $result です"
 ### PowerShell ISE
 PowerShell ISE (Integrated Scripting Environment) は、PowerShell スクリプトのためのグラフィカルユーザーインターフェイスです。PowerShell ISE は、リッチテキストエディタ、デバッグツール、および PowerShell スクリプトの作成とテストを容易にするその他の機能を提供します。PowerShell ISEを開くには、次の手順に従います：
 
-1.スタートメニューをクリックし、検索バーに「PowerShell ISE」と入力します。
-2.検索結果から "Windows PowerShell ISE "を選択します。
-3.PowerShell ISEが新しいウィンドウで開きます。
+1. スタートメニューをクリックし、検索バーに「PowerShell ISE」と入力します。
+2. 検索結果から "Windows PowerShell ISE "を選択します。
+3. PowerShell ISEが新しいウィンドウで開きます。
 
 ### PowerShell Remoting
 PowerShell Remoting を使用すると、ユーザーはリモートコンピューター上で PowerShell コマンドやスクリプトを実行することができます。PowerShell Remoting を使用するには、ローカルコンピュータとリモートコンピュータの両方で WinRM サービスが実行されている必要があります。PowerShell Remotingを有効にするには、次の手順に従います：
 
-1.管理者権限でPowerShellプロンプトを開きます。
-2.以下のコマンドを実行し、PowerShell Remotingを有効にします：
+1. 管理者権限でPowerShellプロンプトを開きます。
+2. 以下のコマンドを実行し、PowerShell Remotingを有効にします：
 ```powershell
    Enable-PSRemoting -Force
 ```
-3.以下のコマンドを実行し、リモートコンピュータをTrustedHostsリストに追加します：
+3. 以下のコマンドを実行し、リモートコンピュータをTrustedHostsリストに追加します：
 ```powershell
 Set-Item wsman:\localhost\Client\TrustedHosts -Value <computer name> -Force
 ```
-4.WinRMサービスを再起動する
+4. WinRMサービスを再起動する
 ```powershell
 Restart-Service WinRM
 ```
@@ -168,11 +197,11 @@ Get-InstalledModule
 
 ### PowerShell スクリプティングのベストプラクティス
 
-PowerShellスクリプト**を作成する場合、スクリプトが**安全**、*信頼性**、*保守性**であることを保証するために、ベストプラクティスに従うことが重要である。ここでは、覚えておくべきベストプラクティスをいくつか紹介します：
+**PowerShellスクリプト**を作成する場合、スクリプトが**安全**、**信頼性**、**保守性**であることを保証するために、ベストプラクティスに従うことが重要である。ここでは、覚えておくべきベストプラクティスをいくつか紹介します：
 
 - 説明的な変数名を使用する**：説明的な変数名**：目的を明確に示す変数名を使用する。
 - コメントを使用する**：コメントの使用**：コードの目的を説明するためにコメントを使用します。
-- エラー処理**を使用するエラーハンドリングを使用して、エラーや例外を優雅に処理する。その `Try...Catch...Finally`PowerShellのコンストラクトを使用すると、例外を処理し、適切なアクションを実行することができます。 [Microsoft のドキュメント](https://docs.microsoft.com/en-us/powershell/scripting/learn/deep-dives/everything-about-try-catch-finally?view=powershell-7.1)
+- **エラー処理**を使用するエラーハンドリングを使用して、エラーや例外を優雅に処理する。その `Try...Catch...Finally`PowerShellのコンストラクトを使用すると、例外を処理し、適切なアクションを実行することができます。 [Microsoft のドキュメント](https://docs.microsoft.com/en-us/powershell/scripting/learn/deep-dives/everything-about-try-catch-finally?view=powershell-7.1)
 - **スクリプトを十分にテストする**：スクリプトを徹底的にテストして、期待通りに動作することを確認します。PowerShellのテストフレームワークである**Pester**を使って、スクリプトのユニットテストを書き、実行することができます。 [Pester のドキュメント](https://pester.dev/)
 - **関数とモジュールを使う**：コードを整理し、再利用性を高めるために、関数とモジュールを使用します。関数はコードをより小さく、管理しやすい断片に分解することを可能にし、モジュールはコードをパッケージ化して配布する方法を提供します。 [関数について](https://docs.microsoft.com/en-us/powershell/scripting/learn/deep-dives/everything-about-functions?view=powershell-7.1), [モジュールについて](https://docs.microsoft.com/en-us/powershell/scripting/learn/deep-dives/everything-about-modules?view=powershell-7.1)
 - **値のハードコードを避ける**：スクリプト内で値をハードコードすることは避け、代わりにパラメータや変数を使用します。これにより、スクリプトはより柔軟で再利用しやすくなります。スクリプトにパラメータを渡すには、次のようにします。 `param`のキーワードを使用します。 [Microsoft のドキュメント](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_functions_advanced_parameters?view=powershell-7.1)
@@ -257,7 +286,7 @@ Write-Host "$count 個のプロセスが実行中です。"
 
 PowerShellスクリプトの初心者の方向けに、スクリプトのアイデアを10個ご紹介します：
 
-- バックアップの自動化**：重要なファイルやディレクトリを外付けハードドライブやクラウドストレージサービスにバックアップするプロセスを自動化するスクリプトを作成します。を使用することができます。 `Copy-Item`コマンドレットでファイルをコピーし `Start-Job`コマンドレットを使用すると、バックグラウンドでバックアップ処理を実行することができます。 [Microsoft のドキュメント](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.management/copy-item?view=powershell-7.1)
+- **バックアップの自動化**：重要なファイルやディレクトリを外付けハードドライブやクラウドストレージサービスにバックアップするプロセスを自動化するスクリプトを作成します。を使用することができます。 `Copy-Item`コマンドレットでファイルをコピーし `Start-Job`コマンドレットを使用すると、バックグラウンドでバックアップ処理を実行することができます。 [Microsoft のドキュメント](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.management/copy-item?view=powershell-7.1)
 
 - **ファイル管理**：ファイルやディレクトリを、ファイルの種類やサイズなどの条件に基づいて別のフォルダに分類して整理するスクリプトを作成します。を使用することができます。 `Get-ChildItem`コマンドレットでファイルを取得し `Move-Item`コマンドレットを使用して、目的の場所に移動させることができます。 [Microsoft のドキュメント](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.management/get-childitem?view=powershell-7.1), [Microsoft のドキュメント](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.management/move-item?view=powershell-7.1)
 
@@ -275,7 +304,7 @@ PowerShellスクリプトの初心者の方向けに、スクリプトのアイ�
 
 - **レジストリ操作**：特定のキーや値のレジストリ値を変更したり、取得したりするスクリプトを作成します。を使用することができます。 `Get-ItemProperty`と `Set-ItemProperty`レジストリと対話するためのコマンドレットです。 [Microsoft のドキュメント](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.management/get-itemproperty?view=powershell-7.1), [Microsoft のドキュメント](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.management/set-itemproperty?view=powershell-7.1)
 
-- **Remote administration**：Windowsコンピュータのリモート管理を可能にするスクリプトを作成し、ユーザーがリモートマシンでコマンドやスクリプトを実行できるようにします。を使用することができます。 `Enter-PSSession`コマンドレットまたは `Invoke-Command`コマンドレットを使用して、リモートコンピューター上でコマンドを実行することができます。 [Microsoft のドキュメント](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.core/enter-pssession?view=powershell-7.1), [Microsoft のドキュメント](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.core/invoke-command?view=powershell-7.1)
+- **リモート管理**：Windowsコンピュータのリモート管理を可能にするスクリプトを作成し、ユーザーがリモートマシンでコマンドやスクリプトを実行できるようにします。を使用することができます。 `Enter-PSSession`コマンドレットまたは `Invoke-Command`コマンドレットを使用して、リモートコンピューター上でコマンドを実行することができます。 [Microsoft のドキュメント](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.core/enter-pssession?view=powershell-7.1), [Microsoft のドキュメント](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.core/invoke-command?view=powershell-7.1)
 
 これらのスクリプトのアイデアを探求して、実践的な経験を積み、PowerShellのスキルを拡大することを始めましょう。
 

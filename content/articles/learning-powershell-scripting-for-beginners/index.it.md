@@ -3,7 +3,7 @@ title: "PowerShell Scripting: Una guida passo a passo per i principianti per aut
 draft: false
 toc: true
 date: 2023-02-25
-lastmod: 2026-11-14
+lastmod: 2026-11-29
 description: "Imparate le basi dello scripting PowerShell e automatizzate le attività con questa guida passo passo per principianti, che comprende cmdlet, loop, funzioni e altro ancora."
 genre: ["Tecnologia", "Programmazione", "Automazione", "Finestre", "Scripting", "IT", "Compiti amministrativi", "Gestione del computer", "Sviluppo di software", "Codifica"]
 tags: ["Scripting PowerShell", "Automazione PowerShell", "Scripting per Windows", "I cmdlet di PowerShell", "Moduli PowerShell", "Loop di PowerShell", "Dichiarazioni condizionali di PowerShell", "Funzioni PowerShell", "Le migliori pratiche di PowerShell", "Debug di PowerShell", "Test di PowerShell", "Variabili PowerShell", "PowerShell ISE", "Remoting PowerShell", "Tecnologie Microsoft", "Automazione IT", "gestione del computer", "codifica per principianti", "compiti amministrativi", "Idee di script PowerShell", "backup automatici", "gestione dei file", "informazioni sul sistema", "gestione degli utenti", "installazione del software", "configurazione di rete", "automazione della sicurezza", "programmazione dei task", "manipolazione del registro", "amministrazione remota"]
@@ -11,7 +11,7 @@ cover: "/img/cover/A_cartoon_character_holding_a_script_and_standing.webp"
 coverAlt: "Un personaggio dei cartoni animati con in mano uno script e in piedi davanti a un computer con il prompt di PowerShell, che indica la facilità di scripting di PowerShell per i principianti"
 coverCaption: ""
 ---
- Scripting PowerShell per principianti**
+** Scripting PowerShell per principianti**
 
 PowerShell è un potente linguaggio di scripting e shell a riga di comando sviluppato da Microsoft. Offre una vasta gamma di comandi e funzioni per la gestione e l'automazione di vari aspetti del sistema operativo Windows e di altre tecnologie Microsoft. In questo articolo tratteremo le basi dello scripting PowerShell per i principianti e forniremo una guida passo passo per iniziare.
 
@@ -37,6 +37,22 @@ Una volta installato PowerShell, è possibile avviarlo seguendo i seguenti passa
 2. Selezionate "Windows PowerShell" dai risultati della ricerca.
 3. PowerShell si aprirà in una nuova finestra.
 
+### Scripting PowerShell in Visual Studio Code
+
+Per un’esperienza di scripting più completa, puoi usare Visual Studio Code (VS Code), un popolare ambiente di sviluppo integrato (IDE). VS Code offre evidenziazione della sintassi, completamento del codice, debug e un terminale integrato. Per iniziare a creare script PowerShell in VS Code, segui questi passaggi:
+
+1. Installa Visual Studio Code dal [sito ufficiale](https://code.visualstudio.com/).
+2. Installa l’estensione «PowerShell» di Microsoft dal marketplace delle estensioni di VS Code.
+3. Apri un file di script PowerShell (.ps1) in VS Code e inizia a scrivere.
+
+### PowerShell per l’amministrazione dei sistemi
+
+PowerShell è uno strumento versatile per le attività di amministrazione dei sistemi. Dai comandi su una sola riga ai flussi di automazione complessi, semplifica attività che altrimenti richiederebbero un intervento manuale. La piattaforma di scripting unificata funziona su Windows, Linux e macOS e offre agli amministratori strumenti coerenti per gestire ambienti diversi.
+
+### Dal Prompt dei comandi a Windows PowerShell
+
+Se conosci il Prompt dei comandi e vuoi passare a Windows PowerShell, la transizione è semplice. Gli script di Windows PowerShell si basano sui concetti del Prompt dei comandi e offrono funzionalità più avanzate. Puoi partire dalle conoscenze che hai già e scoprire gradualmente le funzioni e i cmdlet aggiuntivi di PowerShell.
+
 ### Nozioni di base di PowerShell
 
 PowerShell fornisce un'interfaccia a riga di comando che consente agli utenti di interagire con il sistema operativo. I comandi di PowerShell sono chiamati cmdlets e sono organizzati in moduli. Per visualizzare un elenco dei moduli disponibili, utilizzare il comando Get-Module:
@@ -58,6 +74,19 @@ Get-Help <cmdlet name>
 PowerShell supporta anche gli alias, che sono nomi più brevi per le cmdlet. Per visualizzare un elenco degli alias disponibili, utilizzare il comando Get-Alias:
 ```powershell
 Get-Alias
+```
+
+## File di script e criteri di esecuzione
+I file di script PowerShell hanno estensione .ps1. Prima di eseguirli potrebbe essere necessario impostare i criteri di esecuzione, che stabiliscono se gli script possono essere eseguiti e quali tipi sono consentiti. Usa Set-ExecutionPolicy per impostarli. Per esempio, per consentire l’esecuzione degli script, puoi usare:
+
+```powershell
+Set-ExecutionPolicy RemoteSigned
+```
+
+o (solo a scopo di test):
+
+```powershell
+Set-ExecutionPolicy Undefined
 ```
 
 ### Scripting PowerShell
@@ -109,7 +138,7 @@ if ($number -gt 5) {
 Le funzioni sono blocchi di codice riutilizzabili che eseguono un compito specifico. Le funzioni accettano parametri di ingresso e restituiscono valori di uscita. PowerShell supporta i seguenti tipi di funzioni:
 
 - **Blocco di script**: un blocco di codice che può essere eseguito.
-- Funzione avanzata**: una funzione che include metadati e convalida dei parametri.
+- **Funzione avanzata**: una funzione che include metadati e convalida dei parametri.
 
 Ad esempio, il codice seguente definisce una funzione che aggiunge due numeri:
 ```powershell
@@ -171,7 +200,7 @@ Get-InstalledModule
 Quando si scrivono script **PowerShell**, è importante seguire le best practice per garantire che gli script siano **sicuri**, **affidabili** e **mantenibili**. Ecco alcune best practice da tenere a mente:
 
 - **Utilizzare nomi di variabili descrittivi**: Utilizzare nomi di variabili che indichino chiaramente il loro scopo.
-- Usare commenti**: Utilizzare commenti per spiegare lo scopo del codice.
+- **Usare commenti**: Utilizzare commenti per spiegare lo scopo del codice.
 - **Utilizzare la gestione degli errori**: Usare la gestione degli errori per gestire con grazia gli errori e le eccezioni. Il `Try...Catch...Finally` in PowerShell consente di gestire le eccezioni e di intraprendere azioni appropriate. [Documentazione Microsoft](https://docs.microsoft.com/en-us/powershell/scripting/learn/deep-dives/everything-about-try-catch-finally?view=powershell-7.1)
 - **Testare accuratamente gli script**: Testate accuratamente gli script per assicurarvi che funzionino come previsto. È possibile utilizzare **Pester**, un framework di test per PowerShell, per scrivere ed eseguire test unitari per gli script. [Documentazione di Pester](https://pester.dev/)
 - **Utilizzare funzioni e moduli**: Usare funzioni e moduli per organizzare il codice e migliorarne la riusabilità. Le funzioni consentono di suddividere il codice in parti più piccole e gestibili, mentre i moduli forniscono un modo per impacchettare e distribuire il codice. [Informazioni sulle funzioni](https://docs.microsoft.com/en-us/powershell/scripting/learn/deep-dives/everything-about-functions?view=powershell-7.1), [Informazioni sui moduli](https://docs.microsoft.com/en-us/powershell/scripting/learn/deep-dives/everything-about-modules?view=powershell-7.1)

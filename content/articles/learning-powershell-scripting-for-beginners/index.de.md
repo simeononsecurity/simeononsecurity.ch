@@ -3,7 +3,7 @@ title: "PowerShell-Skripterstellung: Eine Schritt-für-Schritt-Anleitung für Ei
 draft: false
 toc: true
 date: 2023-02-25
-lastmod: 2026-11-14
+lastmod: 2026-11-29
 description: "Lernen Sie die Grundlagen der PowerShell-Skripterstellung und automatisieren Sie Aufgaben mit diesem schrittweisen Leitfaden für Anfänger, der Cmdlets, Schleifen, Funktionen und mehr umfasst."
 genre: ["Technologie", "Programmierung", "Automatisierung", "Windows", "Skripting", "IT", "Administrative Aufgaben", "Computer-Management", "Software-Entwicklung", "Codierung"]
 tags: ["PowerShell-Skripterstellung", "PowerShell-Automatisierung", "Windows-Skripting", "PowerShell-Cmdlets", "PowerShell-Module", "PowerShell-Schleifen", "PowerShell-Bedingungsanweisungen", "PowerShell-Funktionen", "Bewährte PowerShell-Verfahren", "PowerShell-Debugging", "PowerShell-Tests", "PowerShell-Variablen", "PowerShell ISE", "PowerShell-Fernsteuerung", "Microsoft-Technologien", "IT-Automatisierung", "Computerverwaltung", "Coding für Anfänger", "Verwaltungsaufgaben", "Ideen für PowerShell-Skripte", "automatisierte Backups", "Dateiverwaltung", "Systeminformationen", "Benutzerverwaltung", "Software-Installation", "Netzwerkkonfiguration", "Sicherheitsautomatisierung", "Task-Planung", "Registry-Manipulation", "Fernverwaltung"]
@@ -11,7 +11,7 @@ cover: "/img/cover/A_cartoon_character_holding_a_script_and_standing.webp"
 coverAlt: "Eine Zeichentrickfigur, die ein Skript in der Hand hält und vor einem Computer mit PowerShell-Eingabeaufforderung steht, was darauf hindeutet, dass die PowerShell-Skripterstellung für Anfänger einfach ist"
 coverCaption: ""
 ---
- PowerShell-Skripterstellung für Einsteiger**
+** PowerShell-Skripterstellung für Einsteiger**
 
 PowerShell ist eine leistungsstarke Befehlszeilen-Shell und Skriptsprache, die von Microsoft entwickelt wurde. Sie bietet eine breite Palette von Befehlen und Funktionen für die Verwaltung und Automatisierung verschiedener Aspekte des Windows-Betriebssystems und anderer Microsoft-Technologien. In diesem Artikel werden wir die Grundlagen der PowerShell-Skripterstellung für Anfänger behandeln und eine Schritt-für-Schritt-Anleitung für die ersten Schritte bereitstellen.
 
@@ -37,6 +37,22 @@ Sobald Sie PowerShell installiert haben, können Sie es mit den folgenden Schrit
 2. Wählen Sie "Windows PowerShell" aus den Suchergebnissen aus.
 3. PowerShell wird in einem neuen Fenster geöffnet.
 
+### PowerShell-Skripting in Visual Studio Code
+
+Für eine komfortablere Skripterstellung können Sie Visual Studio Code (VS Code) verwenden, eine beliebte integrierte Entwicklungsumgebung (IDE). VS Code bietet Syntaxhervorhebung, Codevervollständigung, Debugging und ein integriertes Terminal. So beginnen Sie mit PowerShell-Skripting in VS Code:
+
+1. Installieren Sie Visual Studio Code über die [offizielle Website](https://code.visualstudio.com/).
+2. Installieren Sie die Microsoft-Erweiterung „PowerShell“ über den Erweiterungsmarkt in VS Code.
+3. Öffnen Sie eine PowerShell-Skriptdatei (.ps1) in VS Code. Danach können Sie mit dem Skripten beginnen!
+
+### PowerShell für die Systemverwaltung
+
+PowerShell eignet sich für viele Aufgaben der Systemverwaltung. Von einfachen Einzeilern bis hin zu komplexen Automatisierungsabläufen vereinfacht PowerShell Aufgaben, die sonst manuell erledigt werden müssten. Die einheitliche Skriptplattform funktioniert unter Windows, Linux und macOS und bietet Administratoren konsistente Werkzeuge für verschiedene Umgebungen.
+
+### Von der Eingabeaufforderung zu Windows PowerShell
+
+Wenn Sie mit der Eingabeaufforderung vertraut sind und zu Windows PowerShell wechseln möchten, fällt der Einstieg leicht. Windows PowerShell baut auf den Konzepten der Eingabeaufforderung auf und bietet zusätzliche Funktionen. Sie können Ihr vorhandenes Wissen nutzen und die erweiterten Funktionen und Cmdlets von PowerShell nach und nach kennenlernen.
+
 ### PowerShell-Grundlagen
 
 PowerShell bietet eine Befehlszeilenschnittstelle, über die Benutzer mit dem Betriebssystem interagieren können. Die Befehle in PowerShell werden Cmdlets genannt und sind in Module unterteilt. Um eine Liste der verfügbaren Module anzuzeigen, verwenden Sie den Befehl Get-Module:
@@ -60,6 +76,19 @@ PowerShell unterstützt auch Aliase, die kürzere Namen für Cmdlets sind. Um ei
 Get-Alias
 ```
 
+## Skriptdateien und Ausführungsrichtlinie
+PowerShell-Skriptdateien haben die Erweiterung .ps1. Vor dem Ausführen ist möglicherweise eine Ausführungsrichtlinie erforderlich. Sie bestimmt, ob und welche Arten von Skripten ausgeführt werden dürfen. Verwenden Sie Set-ExecutionPolicy, um sie festzulegen. Um Skripte auszuführen, können Sie zum Beispiel Folgendes verwenden:
+
+```powershell
+Set-ExecutionPolicy RemoteSigned
+```
+
+oder (nur zu Testzwecken):
+
+```powershell
+Set-ExecutionPolicy Undefined
+```
+
 ### PowerShell-Skripting
 Die PowerShell-Skripterstellung ist eine leistungsstarke Funktion, mit der Benutzer verschiedene Verwaltungsaufgaben automatisieren können. Die PowerShell-Skripterstellung unterstützt Variablen, Schleifen, bedingte Anweisungen und Funktionen und ist damit ein leistungsstarkes Werkzeug für die Automatisierung.
 
@@ -77,7 +106,7 @@ Schleifen werden verwendet, um einen Codeblock eine bestimmte Anzahl von Malen z
 
 - **Für-Schleife**: Wiederholt einen Codeblock eine bestimmte Anzahl von Malen.
 - **While-Schleife**: Wiederholt einen Codeblock so lange, wie eine Bedingung erfüllt ist.
-- Do-While-Schleife**: Wiederholt einen Code-Block mindestens einmal und dann so lange, wie eine Bedingung erfüllt ist.
+- **Do-While-Schleife**: Wiederholt einen Code-Block mindestens einmal und dann so lange, wie eine Bedingung erfüllt ist.
 - **orEach-Schleife**: Wiederholt einen Code-Block für jedes Element in einer Sammlung.
 
 Der folgende Code verwendet zum Beispiel eine For-Schleife, um die Zahlen 1 bis 5 zu drucken:
@@ -168,7 +197,7 @@ Get-InstalledModule
 
 ### Bewährte Praktiken für PowerShell-Skripting
 
-Beim Schreiben von **PowerShell-Skripten** ist es wichtig, Best Practices zu befolgen, um sicherzustellen, dass die Skripte **sicher**, **zuverlässig** und **wartbar** sind. Im Folgenden finden Sie einige bewährte Verfahren, die Sie beachten sollten:
+Beim Schreiben von **PowerShell-Skripten** ist es wichtig, bewährte Verfahren zu befolgen, um sicherzustellen, dass die Skripte **sicher**, **zuverlässig** und **wartbar** sind. Im Folgenden finden Sie einige bewährte Verfahren, die Sie beachten sollten:
 
 - **Verwenden Sie beschreibende Variablennamen**: Verwenden Sie Variablennamen, aus denen ihr Zweck klar hervorgeht.
 - **Verwenden Sie Kommentare**: Verwenden Sie Kommentare, um den Zweck des Codes zu erklären.
@@ -180,7 +209,7 @@ Beim Schreiben von **PowerShell-Skripten** ist es wichtig, Best Practices zu bef
 
 Wenn Sie diese bewährten Verfahren befolgen, können Sie effizientere und leichter zu wartende PowerShell-Skripts schreiben, Ihre Produktivität steigern und die Stabilität Ihrer Automatisierungsaufgaben gewährleisten.
 
-### Ausarbeitung der Best Practices für die PowerShell-Skripterstellung
+### Ausarbeitung der bewährte Verfahren für die PowerShell-Skripterstellung
 
 #### Fehlerbehandlung verwenden
 Die Fehlerbehandlung ist ein wichtiger Aspekt der PowerShell-Skripterstellung, da sie sicherstellt, dass das Skript Fehler und Ausnahmen ordnungsgemäß behandelt. PowerShell bietet mehrere Möglichkeiten zur Fehlerbehandlung, darunter die Try-Catch-Anweisung, die Trap-Anweisung und den ErrorAction-Parameter. Die Try-Catch-Anweisung wird zum Abfangen und Behandeln von Ausnahmen verwendet, während die Trap-Anweisung zum Abfangen und Behandeln von Fehlern verwendet wird. Mit dem Parameter ErrorAction wird gesteuert, wie das Skript mit Fehlern umgeht.
@@ -281,4 +310,4 @@ Probieren Sie diese Skriptideen aus, um praktische Erfahrungen zu sammeln und Ih
 
 ## Fazit
 
-PowerShell ist ein leistungsstarkes Tool für die Verwaltung und Automatisierung des Windows-Betriebssystems und anderer Microsoft-Technologien. In diesem Artikel haben wir die Grundlagen der PowerShell-Skripterstellung für Anfänger behandelt, einschließlich der Installation und des Starts von PowerShell, der Verwendung von Cmdlets, Variablen, Schleifen, bedingten Anweisungen und Funktionen sowie der Verwendung von PowerShell ISE, PowerShell Remoting und PowerShell-Modulen. Durch das Befolgen von Best Practices können PowerShell-Skripte sicher, zuverlässig und wartbar sein. Mit etwas Übung können Sie die PowerShell-Skripterstellung beherrschen und verschiedene administrative Aufgaben mühelos automatisieren.
+PowerShell ist ein leistungsstarkes Tool für die Verwaltung und Automatisierung des Windows-Betriebssystems und anderer Microsoft-Technologien. In diesem Artikel haben wir die Grundlagen der PowerShell-Skripterstellung für Anfänger behandelt, einschließlich der Installation und des Starts von PowerShell, der Verwendung von Cmdlets, Variablen, Schleifen, bedingten Anweisungen und Funktionen sowie der Verwendung von PowerShell ISE, PowerShell Remoting und PowerShell-Modulen. Durch das Befolgen von bewährte Verfahren können PowerShell-Skripte sicher, zuverlässig und wartbar sein. Mit etwas Übung können Sie die PowerShell-Skripterstellung beherrschen und verschiedene administrative Aufgaben mühelos automatisieren.

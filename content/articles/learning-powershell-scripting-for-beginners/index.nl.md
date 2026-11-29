@@ -3,15 +3,15 @@ title: "PowerShell Scripting: Een stap-voor-stap handleiding voor beginners om t
 draft: false
 toc: true
 date: 2023-02-25
-lastmod: 2026-11-14
+lastmod: 2026-11-29
 description: "Leer de basis van PowerShell scripting en automatiseer taken met deze stap-voor-stap handleiding voor beginners, waarin cmdlets, loops, functies en meer aan bod komen."
 genre: ["Technologie", "Programmeren", "Automatisering", "Windows", "Scripting", "IT", "Administratieve taken", "Computerbeheer", "Software Ontwikkeling", "Codering"]
-tags: ["PowerShell-scripting", "PowerShell automatisering", "Windows scripting", "PowerShell cmdlets", "PowerShell-modules", "PowerShell-lussen", "PowerShell voorwaardelijke verklaringen", "PowerShell-functies", "PowerShell best practices", "PowerShell debugging", "PowerShell testen", "PowerShell-variabelen", "PowerShell ISE", "PowerShell Remoting", "Microsoft-technologieën", "IT-automatisering", "computerbeheer", "coderen voor beginners", "administratieve taken", "PowerShell script-ideeën", "geautomatiseerde back-ups", "bestandsbeheer", "systeeminformatie", "gebruikersbeheer", "software-installatie", "netwerkconfiguratie", "veiligheidsautomatisering", "taakplanning", "register manipulatie", "administratie op afstand"]
+tags: ["PowerShell-scripting", "PowerShell automatisering", "Windows scripting", "PowerShell cmdlets", "PowerShell-modules", "PowerShell-lussen", "PowerShell voorwaardelijke verklaringen", "PowerShell-functies", "PowerShell beproefde werkwijzen", "PowerShell debugging", "PowerShell testen", "PowerShell-variabelen", "PowerShell ISE", "PowerShell Remoting", "Microsoft-technologieën", "IT-automatisering", "computerbeheer", "coderen voor beginners", "administratieve taken", "PowerShell script-ideeën", "geautomatiseerde back-ups", "bestandsbeheer", "systeeminformatie", "gebruikersbeheer", "software-installatie", "netwerkconfiguratie", "veiligheidsautomatisering", "taakplanning", "register manipulatie", "administratie op afstand"]
 cover: "/img/cover/A_cartoon_character_holding_a_script_and_standing.webp"
 coverAlt: "Een stripfiguurtje dat een script vasthoudt en voor een computer met PowerShell prompt staat, wat duidt op gemak in PowerShell scripting voor beginners"
 coverCaption: ""
 ---
- PowerShell Scripting voor beginners**
+** PowerShell Scripting voor beginners**
 
 PowerShell is een krachtige commandoregel-shell en scripttaal ontwikkeld door Microsoft. Het biedt een breed scala aan opdrachten en functies voor het beheren en automatiseren van verschillende aspecten van het Windows-besturingssysteem en andere Microsoft-technologieën. In dit artikel behandelen we de basisbeginselen van PowerShell-scripting voor beginners en geven we een stapsgewijze handleiding om aan de slag te gaan.
 
@@ -37,6 +37,22 @@ Nadat je PowerShell hebt geïnstalleerd, kun je het starten door de volgende sta
 2. Selecteer "Windows PowerShell" in de zoekresultaten.
 3. PowerShell wordt geopend in een nieuw venster.
 
+### PowerShell-scripting in Visual Studio Code
+
+Voor een prettigere scriptomgeving kun je Visual Studio Code (VS Code) gebruiken, een populaire geïntegreerde ontwikkelomgeving (IDE). VS Code biedt onder meer syntaxisaccentuering, codeaanvulling, foutopsporing en een geïntegreerde terminal. Zo begin je met PowerShell-scripting in VS Code:
+
+1. Installeer Visual Studio Code vanaf de [officiële website](https://code.visualstudio.com/).
+2. Installeer de Microsoft-extensie „PowerShell” via de extensiemarktplaats in VS Code.
+3. Open een PowerShell-scriptbestand (.ps1) in VS Code en begin met scripten.
+
+### PowerShell voor systeembeheer
+
+PowerShell is een veelzijdig hulpmiddel voor systeembeheer. Van opdrachten op één regel tot complexe automatiseringsworkflows: PowerShell vereenvoudigt taken waarvoor je anders handmatig werk zou moeten doen. Het biedt een uniform scriptplatform voor Windows, Linux en macOS, zodat beheerders verschillende omgevingen met dezelfde gereedschappen kunnen beheren.
+
+### Van de opdrachtprompt naar Windows PowerShell
+
+Als je de opdrachtprompt kent en wilt overstappen op Windows PowerShell, verloopt de overgang soepel. Windows PowerShell-scripts bouwen voort op de concepten van de opdrachtprompt en bieden meer mogelijkheden. Je kunt je bestaande kennis gebruiken en de extra functies en cmdlets van PowerShell geleidelijk verkennen.
+
 ### Basiskennis PowerShell
 
 PowerShell biedt een opdrachtregelinterface waarmee gebruikers kunnen communiceren met het besturingssysteem. De opdrachten in PowerShell worden cmdlets genoemd en ze zijn georganiseerd in modules. Gebruik de opdracht Get-Module om een lijst met beschikbare modules weer te geven:
@@ -58,6 +74,19 @@ Get-Help <cmdlet name>
 PowerShell ondersteunt ook aliassen, kortere namen voor cmdlets. Als je een lijst met beschikbare aliassen wilt bekijken, gebruik je de opdracht Get-Alias:
 ```powershell
 Get-Alias
+```
+
+## Scriptbestanden en uitvoeringsbeleid
+PowerShell-scriptbestanden hebben de extensie .ps1. Voordat je scripts uitvoert, moet je mogelijk het uitvoeringsbeleid instellen. Dit bepaalt of scripts mogen worden uitgevoerd en welke typen zijn toegestaan. Gebruik Set-ExecutionPolicy om het beleid in te stellen. Om scripts toe te staan, gebruik je bijvoorbeeld:
+
+```powershell
+Set-ExecutionPolicy RemoteSigned
+```
+
+of (alleen om te testen):
+
+```powershell
+Set-ExecutionPolicy Undefined
 ```
 
 ### PowerShell-scripting
@@ -168,7 +197,7 @@ Get-InstalledModule
 
 ### Beste praktijken voor PowerShell-scripting
 
-Bij het schrijven van **PowerShell scripts** is het belangrijk om best practices te volgen om ervoor te zorgen dat de scripts **veilig**, **betrouwbaar** en **onderhoudbaar** zijn. Hier volgen enkele best practices om in gedachten te houden:
+Bij het schrijven van **PowerShell scripts** is het belangrijk om beproefde werkwijzen te volgen om ervoor te zorgen dat de scripts **veilig**, **betrouwbaar** en **onderhoudbaar** zijn. Hier volgen enkele beproefde werkwijzen om in gedachten te houden:
 
 - **Gebruik beschrijvende namen voor variabelen**: Gebruik variabele namen die duidelijk hun doel aangeven.
 - **Gebruik commentaar**: Gebruik commentaar om het doel van de code uit te leggen.
@@ -178,9 +207,9 @@ Bij het schrijven van **PowerShell scripts** is het belangrijk om best practices
 - **Vermijd het coderen van waarden**: Vermijd het hardcoden van waarden in het script en gebruik in plaats daarvan parameters of variabelen. Dit maakt je scripts flexibeler en herbruikbaarder. Je kunt parameters aan je scripts doorgeven met de `param` trefwoord. [Microsoft-documentatie](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_functions_advanced_parameters?view=powershell-7.1)
 - **Uitgebreide uitvoer** gebruiken: Gebruik verbose uitvoer om extra informatie te geven over de voortgang van het script. U kunt de `Write-Verbose` cmdlet om uitgebreide berichten weer te geven tijdens het uitvoeren van het script. [Microsoft-documentatie](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/write-verbose?view=powershell-7.1)
 
-Als u deze best practices volgt, kunt u efficiëntere en beter onderhoudbare PowerShell-scripts schrijven, waardoor uw productiviteit toeneemt en de stabiliteit van uw automatiseringstaken wordt gegarandeerd.
+Als u deze beproefde werkwijzen volgt, kunt u efficiëntere en beter onderhoudbare PowerShell-scripts schrijven, waardoor uw productiviteit toeneemt en de stabiliteit van uw automatiseringstaken wordt gegarandeerd.
 
-### Uitwerking van best practices voor PowerShell-scripting
+### Uitwerking van beproefde werkwijzen voor PowerShell-scripting
 
 #### Foutafhandeling gebruiken
 Foutafhandeling is een kritisch aspect van PowerShell-scripting, omdat het ervoor zorgt dat het script fouten en uitzonderingen netjes afhandelt. PowerShell biedt verschillende manieren om fouten af te handelen, waaronder de Try-Catch-instructie, de Trap-instructie en de parameter ErrorAction. De Try-Catch-instructie wordt gebruikt om uitzonderingen op te vangen en af te handelen, terwijl de Trap-instructie wordt gebruikt om fouten op te vangen en af te handelen. De parameter ErrorAction wordt gebruikt om te bepalen hoe het script fouten afhandelt.
@@ -281,4 +310,4 @@ Begin met het verkennen van deze scriptideeën om praktische ervaring op te doen
 
 ## Conclusie
 
-PowerShell is een krachtig hulpmiddel voor het beheren en automatiseren van het Windows-besturingssysteem en andere Microsoft-technologieën. In dit artikel hebben we de basisbeginselen van PowerShell-scripting voor beginners behandeld, waaronder het installeren en starten van PowerShell, het gebruik van cmdlets, variabelen, lussen, voorwaardelijke verklaringen en functies, en het gebruik van PowerShell ISE, PowerShell Remoting en PowerShell-modules. Door best practices te volgen, kunnen PowerShell scripts veilig, betrouwbaar en onderhoudbaar zijn. Met oefening kunt u zich bekwamen in PowerShell scripting en diverse administratieve taken met gemak automatiseren.
+PowerShell is een krachtig hulpmiddel voor het beheren en automatiseren van het Windows-besturingssysteem en andere Microsoft-technologieën. In dit artikel hebben we de basisbeginselen van PowerShell-scripting voor beginners behandeld, waaronder het installeren en starten van PowerShell, het gebruik van cmdlets, variabelen, lussen, voorwaardelijke verklaringen en functies, en het gebruik van PowerShell ISE, PowerShell Remoting en PowerShell-modules. Door beproefde werkwijzen te volgen, kunnen PowerShell scripts veilig, betrouwbaar en onderhoudbaar zijn. Met oefening kunt u zich bekwamen in PowerShell scripting en diverse administratieve taken met gemak automatiseren.
