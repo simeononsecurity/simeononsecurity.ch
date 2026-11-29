@@ -447,6 +447,10 @@
 
 ## Validate the Result
 
+- Check internal destinations on the target language domain. When a lesson exists
+  only in English, use its verified absolute English URL in the source and
+  translations. Label the destination language in translated link text. Inspect
+  the rendered link because a relative path resolves on the locale subdomain.
 - Parse every changed file's YAML and compare nontranslated metadata with its
   source. Compare code, link targets, shortcode parameters, and heading levels.
 - Check bold and italic markup against the English source. Compare emphasis
