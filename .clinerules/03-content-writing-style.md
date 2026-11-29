@@ -225,6 +225,7 @@ systems, protocols, frameworks, attacks, controls. The pattern is a two-column l
   the attacker does, Framework/What it provides, System/Role).
 - Replace comparison paragraphs with tables whenever four or more items are being compared.
 - Keep tables to two or three columns for mobile readability. A 20-column table is unreadable.
+- When a benchmark article calls for both charts and tables, place a Markdown table next to each chart. Match units, workloads, estimates and rounding between the two. Mark projected configurations separately from measured runs.
 
 ---
 
