@@ -1,10 +1,10 @@
 ---
 title: "Come eseguire un unico modello linguistico su 2 vecchi telefoni Android"
 date: 2026-11-28
-lastmod: 2026-11-28
+lastmod: 2026-11-29
 toc: true
 draft: false
-description: "Abbina 2 telefoni Android con PrivateLM, carica lo stesso file GGUF prima su un solo telefono e poi su entrambi, verifica la quota di ciascuno e misura se la memoria aggiuntiva è utile."
+description: "Collega due telefoni Android con PrivateLM, poi stima il tempo di caricamento con llama.cpp RPC e i token al secondo usando la banda misurata sui telefoni e la velocità di un collegamento Gigabit."
 genre: ["IA locale", "Laboratorio domestico"]
 tags: ["Android", "PrivateLM", "inferenza distribuita", "cluster di telefoni", "pianificazione della memoria"]
 cover: "/img/cover/two-android-phones-one-model.webp"
@@ -37,6 +37,48 @@ Entrambi i telefoni devono eseguire una versione di Android 9 o successiva compi
 Supponi che Android segnali **2 GiB liberi sul coordinatore e 2 GiB liberi sul telefono ausiliario**. Questa versione calcola come quota utilizzabile il 70% della RAM libera del coordinatore e il 75% della RAM libera segnalata dal telefono ausiliario. La quota totale è 1,40 + 1,50 = **2,90 GiB**. Il pianificatore stima il fabbisogno del modello moltiplicando per 1,10 le dimensioni del file. Qwen2.5-3B-Instruct Q4_K_M occupa 2,105 GB su disco, pari a circa 1,96 GiB. La stima è di **2,16 GiB**. Il valore supera la quota di ciascun telefono preso singolarmente e rientra nella quota stimata per i 2 telefoni insieme. È un esempio di calcolo. Un contesto lungo, i buffer temporanei o un’altra app che usa la RAM possono comunque impedire il caricamento. [File del modello Qwen da 3B](https://huggingface.co/Qwen/Qwen2.5-3B-Instruct-GGUF/blob/main/qwen2.5-3b-instruct-q4_k_m.gguf) · [Calcolo del pianificatore](https://github.com/orailnoor/cross-platform-llm-client/blob/b12a87118c1c05ccc617539d1b9dbfe94dcfc99c/lib/services/cluster_service.dart)
 
 **Prova il file più grande solo dopo aver verificato che il modello piccolo funzioni.** Scarica dalla memoria il modello piccolo, importa il file più grande sul coordinatore, caricalo e controlla di nuovo entrambe le quote. Per provare con un terzo telefono, installa lo stesso APK, collegati alla stessa rete privata, seleziona il ruolo di telefono ausiliario e scansiona il suo codice QR dal coordinatore. Scarica dalla memoria il modello e ricaricalo. Controlla quanta memoria occupa il modello su ciascun telefono ausiliario. Il coordinatore raggruppa in una sola riga i telefoni ausiliari che riportano lo stesso nome di modello. In alcuni caricamenti, il pianificatore esclude i dispositivi superflui.
+
+## Che vantaggio offre un collegamento da 1 Gb/s a un cluster di telefoni con llama.cpp?
+
+**Con una ripartizione di Qwen2.5-3B in cui il worker riceve 18 blocchi, calcola circa 8,34 secondi per inviargli i pesi a 100 MB/s. A caricamento completato, la stima per la stessa ripartizione è di 6,83 token di output al secondo.** Queste stime combinano le velocità di calcolo dei telefoni con una velocità di collegamento ipotizzata. La connessione USB cablata del Redmi ha un limite inferiore. A cache vuota, il trasferimento sposta centinaia di megabyte una sola volta. Durante la generazione, ogni telefono legge dalla propria RAM i pesi assegnati e llama.cpp RPC trasporta i risultati intermedi tra i dispositivi. [Assegnazione dei livelli e dei pesi di output in PrivateLM](https://github.com/orailnoor/cross-platform-llm-client/blob/b12a87118c1c05ccc617539d1b9dbfe94dcfc99c/local_plugins/llama_flutter_android/android/src/main/cpp/jni_wrapper.cpp#L297-L341)
+
+### Stimare il tempo necessario per generare un token
+
+DistAi ha misurato **14,6 GB/s sul Galaxy Note 10** e **12,0 GB/s sul Redmi Note 12 Pro** in un breve test di moltiplicazione matrice-vettore in Q4_0. I valori indicano la velocità con cui ciascun telefono ha elaborato i pesi quantizzati in quel test. Applicarli a un modello Q4_K_M dà un risultato approssimativo. Il file GGUF di Qwen usato per il calcolo contiene 36 blocchi Transformer. Sommando i byte memorizzati per questi blocchi, il livello di proiezione in uscita, la normalizzazione finale e una riga della matrice di embedding di input, si ottengono circa **1,924 GB di pesi letti per token**. Su un telefono reale, la velocità varia in base allo stato delle cache, al kernel scelto, alla lunghezza della sequenza già elaborata dal meccanismo di attenzione e alla temperatura. [Misure di DistAi sui telefoni](https://github.com/alex8819/DistAi/blob/b1c17109498e87b3db99f8f23648d84483b68bb9/app/src/main/java/com/distai/app/RpcBench.kt#L10-L16) · [File GGUF di Qwen usato per il calcolo](https://huggingface.co/Qwen/Qwen2.5-3B-Instruct-GGUF/blob/7dabda4d13d513e3e842b20f0d435c732f172cbe/qwen2.5-3b-instruct-q4_k_m.gguf)
+
+Per stimare il tempo di generazione di **un token alla volta**, dividi i byte dei pesi assegnati a ciascun telefono per la sua velocità effettiva in byte al secondo e somma i risultati. Aggiungi poi il tempo di trasferimento dei dati intermedi e di attesa delle RPC. Nell’esempio con 18 blocchi per telefono, il Galaxy legge circa 1,090 GB e il Redmi 0,834 GB. Il lavoro richiede **1,090 ÷ 14,6 + 0,834 ÷ 12,0 ≈ 0,144 secondi** prima di considerare la comunicazione. A parità di blocchi, il Galaxy legge più byte perché conserva i pesi del livello di proiezione in uscita.
+
+| Ripartizione di esempio, con il Galaxy per primo | Pesi da inviare ai worker al caricamento con cache vuota | Tempo stimato per token di output | Token di output al secondo (stima) |
+|---|---:|---:|---:|
+| Solo Galaxy, tutti i 36 blocchi | 0 MB | 131,78 ms | 7,59 |
+| 27 blocchi al Galaxy, 9 al Redmi | 432 MB | 140,35 ms | 7,12 |
+| 18 blocchi al Galaxy, 18 al Redmi | 834 MB | 146,32 ms | 6,83 |
+| 12 blocchi al Galaxy, 12 ciascuno a due Redmi | 1.106 MB in totale | 152,52 ms | 6,56 |
+
+La tabella ipotizza **100 MB/s di velocità utile per il trasferimento dei dati**, con 16 KiB di traffico e 2 ms di sincronizzazione aggiuntiva per ogni worker e per ogni token di output, a titolo di esempio. Per dare un ordine di grandezza, trasferire in una direzione uno stato nascosto di 2.048 valori in virgola mobile a 32 bit richiede 8 KiB. I 16 KiB previsti corrispondono a due trasferimenti di questo tipo. I tipi effettivi dei tensori, l’instradamento, il numero di messaggi RPC e i tempi di attesa dipendono dalla build e dalla ripartizione. Con 18 blocchi per telefono, la stima è di circa **14,6 secondi per 100 token di output**, dopo il caricamento e l’elaborazione del prompt. L’app sceglie come ripartire il modello. Per interpretare i risultati di una prova, usa le quote mostrate sui tuoi dispositivi. [Dimensioni del modello Qwen](https://huggingface.co/Qwen/Qwen2.5-3B-Instruct/blob/aa8e72537993ba99e69dfaafa59ed015b17504d1/config.json)
+
+### Distinguere la velocità della porta Gigabit da quella tra i telefoni
+
+Un collegamento da **1 Gb/s** trasporta al massimo **125 MB/s** prima di considerare l’overhead delle trame e dei protocolli. Con la cache del worker vuota, dividendo gli 834.207.744 byte di pesi dei 18 blocchi per 125 MB/s si ottiene un minimo teorico di **6,67 secondi per il solo trasferimento**. A 10 MB/s lo stesso trasferimento richiede **83,42 secondi**. A parità di ritardo di sincronizzazione ipotizzato, ridurre la velocità utile da 100 a 10 MB/s fa scendere la velocità di generazione a modello già caricato solo da **6,83 a 6,77 token/s**. A 100 MB/s, invece, aumentare l’attesa da 2 a 10 ms per token abbassa la stima a **6,48 token/s**. L’accesso all’unità di archiviazione, l’allocazione della memoria e l’inizializzazione allungano l’avvio. Il tempo di caricamento cambia se il worker ha già i suoi pesi in cache. [Trasporto RPC e cache in llama.cpp](https://github.com/ggml-org/llama.cpp/blob/918fe468dbaae80bcdaf975c1b368023f2578ead/tools/rpc/README.md)
+
+{{< figure src="gigabit-shard-transfer.webp" link="gigabit-shard-transfer.webp" alt="Per inviare la quota di 834,2 MB assegnata al worker servono rispettivamente 83,42, 33,37, 16,68, 8,34 e 6,67 secondi a 10, 25, 50, 100 e 125 MB/s." >}}
+
+**Sul Redmi, la porta USB impone un limite più basso.** Il Redmi Note 12 Pro 5G con chip MediaTek ha una porta USB 2.0. Il limite nominale lordo di 480 Mb/s equivale a 60 MB/s, anche con un adattatore Ethernet Gigabit. Su quella porta, l’invio dei 18 blocchi richiede almeno **13,90 secondi**. Se misuri 25 MB/s, calcola **33,37 secondi**. Notebookcheck ha rilevato 44 MB/s in una prova di copia di file via USB su questo modello. La velocità via Ethernet va misurata a parte. [Porta USB del Redmi e prova di copia](https://www.notebookcheck.net/Xiaomi-Redmi-Note-12-Pro-5G-review-Slim-5G-smartphone-with-OIS-at-flagship-level.709529.0.html) · [Specifiche USB-IF per Hi-Speed USB](https://www.usb.org/node/214)
+
+**Misura la velocità lungo il percorso di rete usato dal worker.** Due telefoni collegati allo stesso punto di accesso potrebbero scambiarsi dati interamente via Wi-Fi, anche se il punto di accesso ha un uplink Ethernet Gigabit. Su Android, la funzione del codice QR di PrivateLM cerca un’interfaccia Wi-Fi. Per una prova cablata, usa adattatori USB Ethernet compatibili e build native con supporto RPC compilate dalla stessa revisione di llama.cpp per i due telefoni, in una rete fidata e isolata. Con iperf3 disponibile su entrambi i dispositivi, esegui `iperf3 -s` sul worker, poi `iperf3 -c WORKER_ADDRESS` e `iperf3 -c WORKER_ADDRESS -R` dal coordinatore. Annota la velocità rilevata dal ricevitore in ciascuna direzione, dividi per otto il valore in Mb/s per ottenere i MB/s, quindi arresta il server di prova. [Selezione dell’interfaccia in PrivateLM](https://github.com/orailnoor/cross-platform-llm-client/blob/b12a87118c1c05ccc617539d1b9dbfe94dcfc99c/lib/services/cluster_service.dart#L221-L232) · [Uso di iperf3](https://software.es.net/iperf/invoking.html)
+
+### Verificare la stima con llama.cpp RPC nativo
+
+Per un confronto da riga di comando, segui la [procedura di configurazione del worker RPC nativo](/articles/private-ai-server-old-laptops-phones/) usando la stessa revisione di llama.cpp con supporto RPC su entrambi i dispositivi. Esegui questi comandi sul coordinatore dopo aver impostato rispettivamente in `MODEL` e `RPC_ENDPOINT` il percorso del GGUF e un endpoint raggiungibile del worker. Ricava dall’elenco dei dispositivi il valore di `RPC_DEVICE`. Per questo modello Qwen a 36 blocchi, la revisione indicata include lo slot di output nel conteggio degli slot richiesti per l’offload. Richiedi 19 slot per assegnare 18 blocchi ripetuti al worker e vincola i pesi della proiezione in uscita e dell’embedding alla CPU del coordinatore. Imposta il numero di thread del worker all’avvio e mantienilo fisso tra le prove. Controlla le dimensioni dei buffer di entrambi i dispositivi nel log dettagliato. In questo modo riproduci la ripartizione prevista tra build diverse. I kernel e le condizioni termiche dei telefoni possono variare. [Opzioni di llama-bench nella revisione indicata](https://github.com/ggml-org/llama.cpp/blob/918fe468dbaae80bcdaf975c1b368023f2578ead/tools/llama-bench/README.md)
+
+```bash
+llama-bench -m "$MODEL" -ngl 0 -t 4 -p 512 -n 128 -r 5
+llama-bench --rpc "$RPC_ENDPOINT" --list-devices
+llama-bench -m "$MODEL" --rpc "$RPC_ENDPOINT" -dev "$RPC_DEVICE" \
+  -sm layer -ngl 19 -ot '^(output|token_embd)\.weight$=CPU' -t 4 -p 512 -n 128 -r 5 -v
+```
+
+Registra separatamente l’elaborazione del prompt (`pp512`) e la generazione (`tg128`). Cronometra separatamente un caricamento a cache vuota e un riavvio con i pesi in cache, poi ripeti la prova di generazione a modello già caricato quando i telefoni hanno raggiunto la normale temperatura di esercizio. Per una stima specifica per i tuoi telefoni, misura la velocità di generazione di ciascun telefono da solo con lo stesso file GGUF. Se le due velocità sono 8 e 4 token/s e ogni telefono svolge metà del lavoro per token, la stima prima di considerare le RPC è di **0,5 ÷ 8 + 0,5 ÷ 4 = 0,1875 secondi per token**, pari a **5,33 token/s**. Confronta la stima con la velocità osservata usando entrambi i telefoni per capire quanto tempo il calcolo lascia senza spiegazione.
 
 ## Quanto tempo impiega una risposta sui telefoni più vecchi?
 

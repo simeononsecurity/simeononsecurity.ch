@@ -1,10 +1,10 @@
 ---
 title: "So betreibst du ein Sprachmodell auf 2 alten Android-Handys"
 date: 2026-11-28
-lastmod: 2026-11-28
+lastmod: 2026-11-29
 toc: true
 draft: false
-description: "Kopple 2 Android-Handys mit PrivateLM, lade dieselbe GGUF-Datei erst auf einem Gerät und dann auf beiden, prüfe den Anteil jedes Handys und miss, ob der zusätzliche Arbeitsspeicher hilft."
+description: "Kopple zwei Android-Smartphones mit PrivateLM und schätze anhand der auf den Geräten gemessenen Bandbreite und einer Gigabit-Verbindung die Ladezeit und die Tokenrate von llama.cpp RPC."
 genre: ["Lokale KI", "Heimlabor"]
 tags: ["Android", "PrivateLM", "Verteilte Inferenz", "Handy-Cluster", "Speicherplanung"]
 cover: "/img/cover/two-android-phones-one-model.webp"
@@ -37,6 +37,48 @@ Auf beiden Handys muss eine 64-Bit-ARM-Version von Android 9 oder neuer laufen. 
 Angenommen, Android meldet **2 GiB freien RAM auf dem Koordinator und 2 GiB freien RAM auf dem Hilfsgerät**. Diese Version veranschlagt 70 % des freien RAM des Koordinators und 75 % des vom Hilfsgerät gemeldeten freien RAM. Zusammen ergibt das ein Budget von 1,40 + 1,50 = **2,90 GiB**. Die Speicherplanung setzt den Bedarf des Modells mit dem 1,10-Fachen seiner Dateigröße an. Qwen2.5-3B-Instruct Q4_K_M belegt als Datei 2,105 GB, also etwa 1,96 GiB. Der geschätzte Bedarf beträgt **2,16 GiB**. Er übersteigt das Budget jedes einzelnen Handys und liegt innerhalb des geschätzten Budgets für beide zusammen. Diese Rechnung dient als Beispiel. Ein langer Kontext, temporäre Puffer oder eine andere App, die RAM belegt, können den Ladevorgang trotzdem scheitern lassen. [Qwens 3B-Modelldatei](https://huggingface.co/Qwen/Qwen2.5-3B-Instruct-GGUF/blob/main/qwen2.5-3b-instruct-q4_k_m.gguf) · [Berechnung des Speicherbedarfs](https://github.com/orailnoor/cross-platform-llm-client/blob/b12a87118c1c05ccc617539d1b9dbfe94dcfc99c/lib/services/cluster_service.dart)
 
 **Probiere diese Datei erst aus, wenn das kleine Modell funktioniert.** Entlade das kleine Modell, importiere die größere Datei auf dem Koordinator, lade sie und prüfe erneut die Anteile beider Geräte. Um ein 3. Handy zu testen, installiere darauf dieselbe APK, verbinde das Handy mit demselben privaten Netz, wähle die Rolle als Hilfsgerät und scanne seinen QR-Code mit dem Koordinator. Entlade das Modell und lade es erneut. Prüfe auf jedem Hilfsgerät den belegten Speicher. Der Koordinator fasst Hilfsgeräte, die dieselbe Modellbezeichnung melden, in einer Zeile zusammen. Bei manchen Ladevorgängen lässt die Speicherplanung Geräte aus, die für das Modell nicht gebraucht werden.
+
+## Was bringt eine 1-Gb/s-Verbindung für einen Smartphone-Cluster mit llama.cpp?
+
+**Wenn der Worker 18 Blöcke von Qwen2.5-3B übernimmt, dauert die Übertragung seiner Gewichte bei 100 MB/s rund 8,34 Sekunden. Nach dem Laden ergibt sich für dieselbe Aufteilung eine geschätzte Rate von 6,83 Ausgabetoken/s.** Diese Schätzungen beruhen auf der Rechenleistung der Smartphones und einer angenommenen Übertragungsrate. Die kabelgebundene USB-Verbindung des Redmi hat eine niedrigere Obergrenze. Beim Laden ohne Cache werden einmalig mehrere Hundert Megabyte übertragen. Bei der Generierung liest jedes Smartphone die ihm zugewiesenen Gewichte aus seinem eigenen Arbeitsspeicher. llama.cpp RPC überträgt die Zwischenergebnisse zwischen den Geräten. [Verteilung der Schichten und Ausgabegewichte in PrivateLM](https://github.com/orailnoor/cross-platform-llm-client/blob/b12a87118c1c05ccc617539d1b9dbfe94dcfc99c/local_plugins/llama_flutter_android/android/src/main/cpp/jni_wrapper.cpp#L297-L341)
+
+### Zeit für die Generierung eines Tokens schätzen
+
+DistAi hat in einem kurzen Matrix-Vektor-Test mit Q4_0 **14,6 GB/s auf dem Galaxy Note 10** und **12,0 GB/s auf dem Redmi Note 12 Pro** gemessen. Die Werte geben an, mit welcher Rate die Geräte in diesem Test quantisierte Gewichte verarbeitet haben. Für ein Modell im Format Q4_K_M dienen sie als Näherung. Die hier verwendete Qwen-GGUF-Datei enthält 36 Transformer-Blöcke. Zählt man die gespeicherten Bytes dieser Blöcke, der Ausgabeprojektionsschicht, der abschließenden Normalisierung und einer Zeile der Eingabe-Embedding-Matrix zusammen, ergeben sich **rund 1,924 GB an zu lesenden Gewichten pro Token**. Gefüllte Caches, die Wahl der Rechenroutinen, ein längerer Attention-Verlauf und die Wärmeentwicklung beeinflussen die Rate auf dem Smartphone. [Smartphone-Messungen von DistAi](https://github.com/alex8819/DistAi/blob/b1c17109498e87b3db99f8f23648d84483b68bb9/app/src/main/java/com/distai/app/RpcBench.kt#L10-L16) · [Verwendete Qwen-GGUF-Datei](https://huggingface.co/Qwen/Qwen2.5-3B-Instruct-GGUF/blob/7dabda4d13d513e3e842b20f0d435c732f172cbe/qwen2.5-3b-instruct-q4_k_m.gguf)
+
+Bei der Generierung **jeweils eines Tokens** teilst du für jedes Smartphone die Größe der ihm zugewiesenen Gewichte in Byte durch seine effektive Rate in Byte pro Sekunde und addierst die Zeiten. Dazu kommen die Übertragung der Zwischendaten und die RPC-Wartezeit. Im Beispiel mit jeweils 18 Blöcken liest das Galaxy rund 1,090 GB und das Redmi 0,834 GB. Ohne Kommunikation benötigen beide zusammen **1,090 ÷ 14,6 + 0,834 ÷ 12,0 ≈ 0,144 Sekunden**. Trotz gleicher Blockzahl liest das Galaxy mehr Bytes, weil die Ausgabeprojektionsschicht auf ihm verbleibt.
+
+| Beispielhafte Blockverteilung, Galaxy zuerst | Beim Laden ohne Cache an die Worker zu übertragende Gewichte | Geschätzte Zeit pro Ausgabetoken | Geschätzte Ausgabetoken/s |
+|---|---:|---:|---:|
+| Galaxy allein, alle 36 Blöcke | 0 MB | 131,78 ms | 7,59 |
+| Galaxy 27, Redmi 9 | 432 MB | 140,35 ms | 7,12 |
+| Galaxy 18, Redmi 18 | 834 MB | 146,32 ms | 6,83 |
+| Galaxy 12, zwei Redmi mit je 12 Blöcken | insgesamt 1.106 MB | 152,52 ms | 6,56 |
+
+Die Tabelle setzt **100 MB/s Nutzdatendurchsatz** an und rechnet beispielhaft mit 16 KiB Datenverkehr und 2 ms zusätzlicher Synchronisationszeit je Worker und Ausgabetoken. Zur Einordnung benötigt die Übertragung eines Hidden State mit 2.048 Werten als 32-Bit-Gleitkommazahlen in eine Richtung 8 KiB. Die angesetzten 16 KiB entsprechen zwei solchen Übertragungen. Welche Tensortypen und Datenwege zum Einsatz kommen, wie viele RPC-Nachrichten anfallen und wie lange die Geräte warten, hängt vom Build und von der Verteilung ab. Bei der Aufteilung mit jeweils 18 Blöcken dauert die Generierung von **100 Ausgabetoken rechnerisch rund 14,6 Sekunden**, nachdem das Modell geladen und der Prompt verarbeitet wurde. Die App legt die Verteilung selbst fest. Nutze für die Auswertung eines Durchlaufs die Anteile, die deine Geräte anzeigen. [Dimensionen des Qwen-Modells](https://huggingface.co/Qwen/Qwen2.5-3B-Instruct/blob/aa8e72537993ba99e69dfaafa59ed015b17504d1/config.json)
+
+### Gigabit-Port und Übertragungsrate zwischen den Smartphones getrennt betrachten
+
+Eine Verbindung mit **1 Gb/s** überträgt vor Abzug des Aufwands für Ethernet-Frames und Protokolle höchstens **125 MB/s**. Bei leerem Worker-Cache ergibt die Division der Nutzdatenmenge von 834.207.744 Byte für 18 Blöcke durch 125 MB/s ein theoretisches Minimum von **6,67 Sekunden allein für die Übertragung**. Bei 10 MB/s dauert dieselbe Übertragung rechnerisch **83,42 Sekunden**. Bei unveränderter angenommener Synchronisationszeit sinkt die geschätzte Generierungsrate nach dem Laden bei einer Verringerung des Nutzdatendurchsatzes von 100 auf 10 MB/s nur von **6,83 auf 6,77 Token/s**. Steigt bei 100 MB/s die Wartezeit pro Token von 2 auf 10 ms, sinkt die Schätzung auf **6,48 Token/s**. Speicherzugriffe, Speicherzuweisung und Initialisierung verlängern den Start. Liegen die Gewichte bereits im Cache des Workers, fällt ein anderer Ladeaufwand an. [RPC-Übertragung und Cache in llama.cpp](https://github.com/ggml-org/llama.cpp/blob/918fe468dbaae80bcdaf975c1b368023f2578ead/tools/rpc/README.md)
+
+{{< figure src="gigabit-shard-transfer.webp" link="gigabit-shard-transfer.webp" alt="Für die Übertragung der 834,2 MB an Worker-Gewichten ergeben sich bei 10, 25, 50, 100 und 125 MB/s der Reihe nach 83,42, 33,37, 16,68, 8,34 und 6,67 Sekunden." >}}
+
+**Beim Redmi setzt der USB-Anschluss eine niedrigere Obergrenze.** Das Redmi Note 12 Pro 5G mit MediaTek-Chip verfügt über einen USB-2.0-Anschluss. Die maximale Bruttodatenrate liegt auch mit einem Gigabit-Ethernet-Adapter bei 480 Mb/s, also 60 MB/s. Für die Übertragung der 18 Blöcke über diesen Anschluss ergibt sich eine Mindestdauer von **13,90 Sekunden**. Wenn du 25 MB/s misst, rechne mit **33,37 Sekunden**. Notebookcheck hat bei einem USB-Dateikopiertest mit diesem Modell 44 MB/s gemessen. Miss den Ethernet-Durchsatz separat. [USB-Anschluss und Kopiertest des Redmi](https://www.notebookcheck.net/Xiaomi-Redmi-Note-12-Pro-5G-review-Slim-5G-smartphone-with-OIS-at-flagship-level.709529.0.html) · [Spezifikation für High-Speed USB des USB-IF](https://www.usb.org/node/214)
+
+**Miss den Durchsatz auf dem Übertragungsweg deines Workers.** Zwei Smartphones am selben Access Point tauschen ihre Daten unter Umständen vollständig über WLAN aus, selbst wenn der Access Point über Gigabit-Ethernet angebunden ist. Für den QR-Code sucht PrivateLM unter Android nach einer WLAN-Schnittstelle. Verwende für einen kabelgebundenen Test kompatible USB-Ethernet-Adapter und zueinander passende native RPC-Builds in einem vertrauenswürdigen, isolierten Netzwerk. Wenn iperf3 auf beiden Geräten verfügbar ist, führe `iperf3 -s` auf dem Worker und anschließend `iperf3 -c WORKER_ADDRESS` und `iperf3 -c WORKER_ADDRESS -R` auf dem Koordinator aus. Protokolliere für jede Richtung den vom Empfänger gemeldeten Durchsatz, teile den Wert in Mb/s durch acht, um MB/s zu erhalten, und beende anschließend den Testserver. [Auswahl der Netzwerkschnittstelle in PrivateLM](https://github.com/orailnoor/cross-platform-llm-client/blob/b12a87118c1c05ccc617539d1b9dbfe94dcfc99c/lib/services/cluster_service.dart#L221-L232) · [Verwendung von iperf3](https://software.es.net/iperf/invoking.html)
+
+### Die Schätzung mit nativem llama.cpp RPC überprüfen
+
+Für einen Vergleich auf der Kommandozeile folge der [Anleitung zur Einrichtung eines nativen RPC-Workers](/articles/private-ai-server-old-laptops-phones/) und verwende auf beiden Geräten dieselbe llama.cpp-Revision mit aktiviertem RPC. Führe die Befehle auf dem Koordinator aus und hinterlege den GGUF-Pfad und den erreichbaren Worker-Endpunkt in `MODEL` und `RPC_ENDPOINT`. Den Wert für `RPC_DEVICE` entnimmst du der Geräteliste. Bei diesem Qwen-Modell mit 36 Blöcken zählt die festgelegte Revision den Slot der Ausgabeprojektionsschicht bei der Gesamtzahl der auszulagernden Slots mit. Fordere 19 Slots für 18 Transformer-Blöcke an und weise die Gewichte der Ausgabeprojektionsschicht und der Embedding-Matrix fest der CPU des Koordinators zu. Lege die Threadzahl des Workers beim Start fest und verwende sie für alle Durchläufe. Prüfe die Puffergrößen beider Geräte im ausführlichen Protokoll. So entspricht die Verteilung in den Builds der vorgesehenen Aufteilung. Die Builds können unterschiedliche Rechenroutinen verwenden, und die Smartphones können sich unterschiedlich stark erwärmen. [Optionen von llama-bench in der festgelegten Revision](https://github.com/ggml-org/llama.cpp/blob/918fe468dbaae80bcdaf975c1b368023f2578ead/tools/llama-bench/README.md)
+
+```bash
+llama-bench -m "$MODEL" -ngl 0 -t 4 -p 512 -n 128 -r 5
+llama-bench --rpc "$RPC_ENDPOINT" --list-devices
+llama-bench -m "$MODEL" --rpc "$RPC_ENDPOINT" -dev "$RPC_DEVICE" \
+  -sm layer -ngl 19 -ot '^(output|token_embd)\.weight$=CPU' -t 4 -p 512 -n 128 -r 5 -v
+```
+
+Protokolliere die Prompt-Verarbeitung (`pp512`) und die Generierung (`tg128`) getrennt. Miss die Ladezeit ohne Cache und die Dauer eines Neustarts mit Cache separat. Wiederhole den Generierungstest bei geladenem Modell, sobald die Smartphones ihre normale Betriebstemperatur erreicht haben. Verwende für eine gerätespezifische Schätzung die Generierungsrate, die du für jedes Smartphone im Einzelbetrieb mit derselben GGUF-Datei gemessen hast. Liegen die Raten bei 8 und 4 Token/s und übernimmt jedes Smartphone die Hälfte der Arbeit pro Token, ergibt die Schätzung ohne RPC **0,5 ÷ 8 + 0,5 ÷ 4 = 0,1875 Sekunden pro Token**, also **5,33 Token/s**. Vergleiche die Schätzung mit der gemessenen Rate bei aufgeteiltem Modell, um zu sehen, wie viel Zeit die Rechnung offenlässt.
 
 ## Wie lange dauert eine Antwort auf älteren Handys?
 

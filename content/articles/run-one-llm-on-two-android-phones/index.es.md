@@ -1,10 +1,10 @@
 ---
 title: "Cómo ejecutar un modelo de lenguaje en 2 teléfonos Android antiguos"
 date: 2026-11-28
-lastmod: 2026-11-28
+lastmod: 2026-11-29
 toc: true
 draft: false
-description: "Vincula 2 teléfonos Android con PrivateLM, carga el mismo GGUF en 1 y luego en ambos, comprueba qué parte le corresponde a cada teléfono y mide si la memoria adicional ayuda."
+description: "Empareja dos teléfonos Android con PrivateLM y estima el tiempo de carga y los tokens por segundo con llama.cpp RPC a partir del ancho de banda medido en los teléfonos y de un enlace gigabit."
 genre: ["IA local", "Laboratorio doméstico"]
 tags: ["Android", "PrivateLM", "inferencia distribuida", "clústeres de teléfonos", "planificación de memoria"]
 cover: "/img/cover/two-android-phones-one-model.webp"
@@ -37,6 +37,48 @@ Ambos teléfonos deben ejecutar una versión de Android 9 o posterior compilada 
 Supón que Android indica **2 GiB libres en el coordinador y 2 GiB libres en el nodo de trabajo**. Para calcular el presupuesto de memoria, esta versión toma el 70 % de la RAM libre del coordinador y el 75 % de la RAM que el nodo de trabajo declara libre. El presupuesto total es 1,40 + 1,50 = **2,90 GiB**. El planificador estima la memoria necesaria para el modelo en 1,10 veces el tamaño del archivo. Qwen2.5-3B-Instruct Q4_K_M ocupa 2,105 GB en disco, unos 1,96 GiB. La estimación es de **2,16 GiB**. Esa cifra supera el presupuesto de cada teléfono por separado y cabe en el presupuesto estimado de los 2 juntos. Estas cifras son un ejemplo de cálculo. La carga aún puede fallar si usas un contexto largo, si hacen falta búferes temporales o si otra aplicación consume RAM. [Archivo del modelo 3B de Qwen](https://huggingface.co/Qwen/Qwen2.5-3B-Instruct-GGUF/blob/main/qwen2.5-3b-instruct-q4_k_m.gguf) · [Cálculo del planificador](https://github.com/orailnoor/cross-platform-llm-client/blob/b12a87118c1c05ccc617539d1b9dbfe94dcfc99c/lib/services/cluster_service.dart)
 
 **Prueba ese archivo solo cuando funcione el modelo pequeño.** Retira el modelo pequeño de la memoria, importa el archivo más grande en el coordinador, cárgalo y vuelve a comprobar el reparto. Para probar con un tercer teléfono, instala el mismo APK, conecta el teléfono a la misma red privada, selecciona la función de nodo de trabajo y escanea su código QR desde el coordinador. Retira el modelo de la memoria y vuelve a cargarlo. Comprueba cuánta memoria ocupa en cada nodo de trabajo. El coordinador agrupa en una sola fila los nodos de trabajo que declaran el mismo nombre de modelo de teléfono. En algunas cargas, el planificador omite los dispositivos que no necesita.
+
+## ¿Qué aporta un enlace de 1 Gb/s a un clúster de teléfonos con llama.cpp?
+
+**Para un reparto de Qwen2.5-3B con 18 bloques por teléfono, calcula unos 8,34 segundos para enviar al nodo trabajador sus pesos a 100 MB/s. Una vez cargado el modelo, la estimación para ese mismo reparto es de 6,83 tokens de salida/s.** Estas estimaciones combinan las tasas de cómputo de los teléfonos con una velocidad de enlace supuesta. La velocidad máxima de la conexión USB del Redmi es menor. La transferencia en frío mueve cientos de megabytes una sola vez. Durante la generación, cada teléfono lee los pesos que tiene asignados desde su propia RAM y llama.cpp RPC transmite entre ambos los resultados intermedios. [Asignación de capas y pesos de salida en PrivateLM](https://github.com/orailnoor/cross-platform-llm-client/blob/b12a87118c1c05ccc617539d1b9dbfe94dcfc99c/local_plugins/llama_flutter_android/android/src/main/cpp/jni_wrapper.cpp#L297-L341)
+
+### Estima el tiempo de generación de un token
+
+DistAi midió **14,6 GB/s en el Galaxy Note 10** y **12,0 GB/s en el Redmi Note 12 Pro** en una prueba breve de multiplicación matriz-vector con Q4_0. Esas cifras indican a qué velocidad procesó cada teléfono los pesos cuantizados en esa prueba. Aplicarlas a un modelo Q4_K_M es una aproximación. El archivo GGUF de Qwen usado para el cálculo tiene 36 bloques del transformador. Los bytes almacenados de esos bloques, más los de la capa de proyección de salida, la normalización final y una fila de la matriz de embeddings de entrada, suman unos **1,924 GB de pesos leídos por token**. El estado de la caché, la elección del kernel, un historial de atención más largo y la temperatura modifican la tasa en un teléfono real. [Mediciones de DistAi en teléfonos](https://github.com/alex8819/DistAi/blob/b1c17109498e87b3db99f8f23648d84483b68bb9/app/src/main/java/com/distai/app/RpcBench.kt#L10-L16) · [Archivo GGUF exacto de Qwen](https://huggingface.co/Qwen/Qwen2.5-3B-Instruct-GGUF/blob/7dabda4d13d513e3e842b20f0d435c732f172cbe/qwen2.5-3b-instruct-q4_k_m.gguf)
+
+Para generar **un token a la vez**, divide los bytes de pesos asignados a cada teléfono por su tasa efectiva en bytes por segundo y suma los tiempos de todos los teléfonos. Añade el tiempo de transferencia de los datos intermedios y la espera de RPC. En el ejemplo de 18 bloques por teléfono, el Galaxy lee unos 1,090 GB y el Redmi, 0,834 GB. El cómputo tarda **1,090 ÷ 14,6 + 0,834 ÷ 12,0 ≈ 0,144 segundos** antes de la comunicación. Aunque ambos teléfonos tienen el mismo número de bloques, el Galaxy lee más bytes porque conserva los pesos de la capa de proyección de salida.
+
+| Reparto de ejemplo, Galaxy primero | Pesos que se envían a los nodos trabajadores en una carga en frío | Tiempo estimado por token de salida | Tokens de salida/s estimados |
+|---|---:|---:|---:|
+| Galaxy solo, los 36 bloques | 0 MB | 131,78 ms | 7,59 |
+| Galaxy 27, Redmi 9 | 432 MB | 140,35 ms | 7,12 |
+| Galaxy 18, Redmi 18 | 834 MB | 146,32 ms | 6,83 |
+| Galaxy 12, dos teléfonos Redmi con 12 bloques cada uno | 1 106 MB en total | 152,52 ms | 6,56 |
+
+La tabla supone **100 MB/s de caudal útil de datos**, con 16 KiB de tráfico y 2 ms de sincronización adicional por nodo trabajador y por token de salida como valores de ejemplo. Como referencia, transferir en un sentido un estado oculto de 2 048 valores de coma flotante de 32 bits requiere 8 KiB. Los 16 KiB corresponden a dos transferencias de ese tamaño. Los tipos de tensores, sus rutas, el número de mensajes RPC y el tiempo de espera reales dependen de la compilación y del reparto. El reparto de 18 bloques por teléfono da un tiempo estimado de **14,6 segundos para 100 tokens de salida**, después de la carga y del procesamiento del prompt. La aplicación decide el reparto. Para interpretar una ejecución, usa las proporciones que muestran tus dispositivos. [Dimensiones del modelo Qwen](https://huggingface.co/Qwen/Qwen2.5-3B-Instruct/blob/aa8e72537993ba99e69dfaafa59ed015b17504d1/config.json)
+
+### Distingue la velocidad del puerto gigabit de la velocidad entre teléfonos
+
+Un enlace de **1 Gb/s** ofrece un máximo de **125 MB/s** antes de descontar la sobrecarga de las tramas y los protocolos. Con la caché del nodo trabajador vacía, dividir los 834 207 744 bytes de los pesos de los 18 bloques entre 125 MB/s da un mínimo teórico de **6,67 segundos solo para la transferencia**. A 10 MB/s, esa misma transferencia tarda **83,42 segundos**. Si mantienes fija la demora de sincronización supuesta y reduces el caudal útil de 100 a 10 MB/s, la tasa estimada de generación con el modelo ya cargado apenas baja **de 6,83 a 6,77 tokens/s**. A 100 MB/s, aumentar la espera de 2 a 10 ms por token reduce la estimación a **6,48 tokens/s**. Las operaciones de almacenamiento, la asignación de memoria y la inicialización añaden tiempo al arranque. Si el nodo trabajador ya tiene sus pesos en caché, el tiempo de carga cambia. [Transporte y caché de llama.cpp RPC](https://github.com/ggml-org/llama.cpp/blob/918fe468dbaae80bcdaf975c1b368023f2578ead/tools/rpc/README.md)
+
+{{< figure src="gigabit-shard-transfer.webp" link="gigabit-shard-transfer.webp" alt="Enviar los 834,2 MB de pesos asignados al nodo trabajador tarda 83,42, 33,37, 16,68, 8,34 y 6,67 segundos a 10, 25, 50, 100 y 125 MB/s, respectivamente." >}}
+
+**En el Redmi, el puerto USB impone un límite más bajo.** El Redmi Note 12 Pro 5G con MediaTek tiene un puerto USB 2.0. Su límite bruto de 480 Mb/s equivale a 60 MB/s, incluso con un adaptador Ethernet gigabit. Enviar los pesos de los 18 bloques por ese puerto requiere un mínimo teórico de **13,90 segundos**. Si mides 25 MB/s, calcula **33,37 segundos**. Notebookcheck registró 44 MB/s en una prueba de copia de archivos por USB con este modelo. El caudal por Ethernet requiere su propia medición. [Puerto USB del Redmi y prueba de copia](https://www.notebookcheck.net/Xiaomi-Redmi-Note-12-Pro-5G-review-Slim-5G-smartphone-with-OIS-at-flagship-level.709529.0.html) · [Especificación USB de alta velocidad de USB-IF](https://www.usb.org/node/214)
+
+**Mide el caudal en la ruta que usa tu nodo trabajador.** Dos teléfonos conectados al mismo punto de acceso podrían intercambiar todo el tráfico por Wi-Fi aunque el punto de acceso tenga un enlace ascendente Ethernet gigabit. La función de código QR de PrivateLM para Android busca una interfaz Wi-Fi. Para una prueba por cable, usa adaptadores USB Ethernet compatibles y compilaciones nativas de RPC de la misma revisión en una red aislada y de confianza. Con iperf3 disponible en ambos extremos, ejecuta `iperf3 -s` en el nodo trabajador, luego `iperf3 -c WORKER_ADDRESS` y `iperf3 -c WORKER_ADDRESS -R` desde el coordinador. Anota el caudal que indica el receptor en cada sentido, divide los Mb/s entre ocho para obtener MB/s y detén el servidor de pruebas. [Selección de interfaz en PrivateLM](https://github.com/orailnoor/cross-platform-llm-client/blob/b12a87118c1c05ccc617539d1b9dbfe94dcfc99c/lib/services/cluster_service.dart#L221-L232) · [Uso de iperf3](https://software.es.net/iperf/invoking.html)
+
+### Comprueba la estimación con llama.cpp RPC nativo
+
+Para comparar desde la línea de comandos, sigue las instrucciones de [configuración del nodo trabajador con RPC nativo](/articles/private-ai-server-old-laptops-phones/) y usa la misma revisión de llama.cpp con RPC habilitado en ambos extremos. Ejecuta estos comandos en el coordinador tras configurar la ruta al GGUF en `MODEL` y la dirección accesible del nodo trabajador en `RPC_ENDPOINT`. Obtén de la lista de dispositivos el valor de `RPC_DEVICE`. Para este modelo Qwen de 36 bloques, la revisión fijada incluye la posición de la capa de salida en el total de posiciones que se solicita asignar al dispositivo RPC. Solicita 19 posiciones para asignar 18 bloques repetitivos al nodo trabajador y mantén los pesos de la capa de salida y de los embeddings en la CPU del coordinador. Fija al iniciar el nodo trabajador su número de hilos y usa el mismo valor en todas las ejecuciones. Comprueba en el registro detallado el tamaño de los búferes de ambos dispositivos. Así reproduces el reparto previsto entre compilaciones, aunque los kernels y el comportamiento térmico de los teléfonos pueden variar. [Opciones de llama-bench en la revisión fijada](https://github.com/ggml-org/llama.cpp/blob/918fe468dbaae80bcdaf975c1b368023f2578ead/tools/llama-bench/README.md)
+
+```bash
+llama-bench -m "$MODEL" -ngl 0 -t 4 -p 512 -n 128 -r 5
+llama-bench --rpc "$RPC_ENDPOINT" --list-devices
+llama-bench -m "$MODEL" --rpc "$RPC_ENDPOINT" -dev "$RPC_DEVICE" \
+  -sm layer -ngl 19 -ot '^(output|token_embd)\.weight$=CPU' -t 4 -p 512 -n 128 -r 5 -v
+```
+
+Registra por separado el procesamiento del prompt (`pp512`) y la generación (`tg128`). Cronometra por separado una carga sin caché y un reinicio con caché. Repite la prueba de generación con el modelo ya cargado después de que los teléfonos alcancen su temperatura normal de funcionamiento. Para una estimación específica de tus teléfonos, usa la tasa de generación medida en cada uno al ejecutar por separado el mismo GGUF. Si las tasas son de 8 y 4 tokens/s y cada teléfono asume la mitad del trabajo por token, la estimación antes de sumar el coste de RPC es de **0,5 ÷ 8 + 0,5 ÷ 4 = 0,1875 segundos por token**, o **5,33 tokens/s**. Compárala con la tasa observada con el modelo repartido para ver cuánto tiempo queda sin explicar.
 
 ## ¿Cuánto tarda una respuesta en teléfonos antiguos?
 

@@ -1,10 +1,10 @@
 ---
 title: "Zo draai je één taalmodel op 2 oude Android-telefoons"
 date: 2026-11-28
-lastmod: 2026-11-28
+lastmod: 2026-11-29
 toc: true
 draft: false
-description: "Koppel 2 Android-telefoons met PrivateLM. Laad hetzelfde GGUF-model eerst op 1 telefoon en daarna op beide. Controleer het aandeel van elke telefoon en meet of het extra geheugen helpt."
+description: "Koppel twee Android-telefoons met PrivateLM en schat vervolgens de laadtijd en het aantal tokens per seconde voor llama.cpp RPC op basis van de gemeten bandbreedte van de telefoons en een gigabitverbinding."
 genre: ["Lokale AI", "Thuislab"]
 tags: ["Android", "PrivateLM", "gedistribueerde inferentie", "telefoonclusters", "geheugenplanning"]
 cover: "/img/cover/two-android-phones-one-model.webp"
@@ -37,6 +37,48 @@ Op beide telefoons moet een 64-bits ARM-versie van Android 9 of nieuwer draaien.
 Stel dat Android **2 GiB vrij op de coördinator en 2 GiB vrij op de worker** meldt. Deze versie rekent voor het geheugenbudget met 70% van het vrije RAM van de coördinator en 75% van het gemelde vrije RAM van de worker. Samen komt het budget uit op 1,40 + 1,50 = **2,90 GiB**. De planner schat de geheugenbehoefte van het model op 1,10 keer de bestandsgrootte. Qwen2.5-3B-Instruct Q4_K_M neemt 2,105 GB in beslag op schijf, ongeveer 1,96 GiB. De schatting komt uit op **2,16 GiB**. Dat overschrijdt het budget van elke telefoon afzonderlijk en past binnen het geschatte budget van beide telefoons samen. Dit is een rekenvoorbeeld. Bij een lange context, tijdelijke buffers of een andere app die RAM gebruikt, kan het laden alsnog mislukken. [3B-modelbestand van Qwen](https://huggingface.co/Qwen/Qwen2.5-3B-Instruct-GGUF/blob/main/qwen2.5-3b-instruct-q4_k_m.gguf) · [Berekening van de planner](https://github.com/orailnoor/cross-platform-llm-client/blob/b12a87118c1c05ccc617539d1b9dbfe94dcfc99c/lib/services/cluster_service.dart)
 
 **Probeer dat bestand pas als het kleine model werkt.** Haal het kleine model uit het geheugen, importeer het grotere bestand op de coördinator, laad het en controleer beide aandelen opnieuw. Wil je een 3e telefoon testen, installeer dan dezelfde APK, maak verbinding met hetzelfde privénetwerk, kies de workerrol en scan de QR-code met de coördinator. Haal het model uit het geheugen en laad het opnieuw. Controleer per worker hoeveel geheugen het model inneemt. De coördinator toont workers die dezelfde modelnaam melden samen in één rij. Bij sommige laadbeurten laat de planner apparaten weg die niet nodig zijn.
+
+## Wat levert een verbinding van 1 Gb/s op voor een telefooncluster met llama.cpp?
+
+**Reken bij een verdeling van Qwen2.5-3B waarbij de worker 18 blokken krijgt op ongeveer 8,34 seconden om de gewichten bij 100 MB/s naar de worker te sturen. Na het laden komt dezelfde verdeling volgens de berekening uit op 6,83 uitvoertokens/s.** Deze schattingen combineren de rekensnelheden van de telefoons met een aangenomen verbindingssnelheid. De bekabelde USB-verbinding van de Redmi heeft een lagere bovengrens. Als de worker de gewichten nog niet in zijn cache heeft, worden eenmalig honderden megabytes verstuurd. Tijdens het genereren leest elke telefoon de toegewezen gewichten uit zijn eigen RAM en verstuurt llama.cpp RPC tussenresultaten tussen de telefoons. [Toewijzing van lagen en uitvoergewichten in PrivateLM](https://github.com/orailnoor/cross-platform-llm-client/blob/b12a87118c1c05ccc617539d1b9dbfe94dcfc99c/local_plugins/llama_flutter_android/android/src/main/cpp/jni_wrapper.cpp#L297-L341)
+
+### Schat de tijd om één token te genereren
+
+DistAi mat **14,6 GB/s op de Galaxy Note 10** en **12,0 GB/s op de Redmi Note 12 Pro** in een korte Q4_0-test met matrix-vectorvermenigvuldiging. Deze cijfers geven aan hoe snel elke telefoon in die test gekwantiseerde gewichten verwerkte. Toepassing van deze cijfers op een Q4_K_M-model levert een benadering op. Dit specifieke Qwen-model in GGUF-formaat heeft 36 transformerblokken. Tel je de opgeslagen bytes van die blokken, de uitvoerprojectielaag, de laatste normalisatielaag en één rij uit de invoerembedding bij elkaar op, dan kom je uit op ongeveer **1,924 GB aan gewichten die per token worden gelezen**. Op een echte telefoon hangt de snelheid af van onder meer opgewarmde caches, de gekozen kernels, de lengte van de attentiongeschiedenis en de temperatuur. [Telefoonmetingen van DistAi](https://github.com/alex8819/DistAi/blob/b1c17109498e87b3db99f8f23648d84483b68bb9/app/src/main/java/com/distai/app/RpcBench.kt#L10-L16) · [Het gebruikte Qwen GGUF-bestand](https://huggingface.co/Qwen/Qwen2.5-3B-Instruct-GGUF/blob/7dabda4d13d513e3e842b20f0d435c732f172cbe/qwen2.5-3b-instruct-q4_k_m.gguf)
+
+Voor **één token tegelijk** deel je per telefoon het aantal bytes aan toegewezen gewichten door de effectieve verwerkingssnelheid in bytes per seconde. Tel de uitkomsten op en voeg de tijd toe voor het versturen van tussenresultaten en het wachten op RPC. In het voorbeeld met 18 blokken per telefoon leest de Galaxy ongeveer 1,090 GB en de Redmi 0,834 GB. Samen kost dat **1,090 ÷ 14,6 + 0,834 ÷ 12,0 ≈ 0,144 seconden** zonder de communicatietijd. Bij gelijke aantallen blokken leest de Galaxy meer bytes omdat de gewichten van de uitvoerprojectielaag op de Galaxy blijven.
+
+| Voorbeeldverdeling, Galaxy eerst | Naar de worker te versturen gewichten bij een lege workercache | Geschatte tijd per uitvoertoken | Geschat aantal uitvoertokens/s |
+|---|---:|---:|---:|
+| Alleen Galaxy, alle 36 blokken | 0 MB | 131,78 ms | 7,59 |
+| Galaxy 27, Redmi 9 | 432 MB | 140,35 ms | 7,12 |
+| Galaxy 18, Redmi 18 | 834 MB | 146,32 ms | 6,83 |
+| Galaxy 12, twee Redmi-telefoons met elk 12 blokken | 1.106 MB in totaal | 152,52 ms | 6,56 |
+
+De tabel gaat uit van **100 MB/s aan doorvoersnelheid voor nuttige gegevens** en rekent bij wijze van voorbeeld met 16 KiB aan dataverkeer en 2 ms extra synchronisatietijd per worker per uitvoertoken. Ter vergelijking, het versturen van een verborgen toestand met 2.048 waarden als 32-bits floatingpointgetallen kost 8 KiB in één richting. De aangenomen 16 KiB komt overeen met twee van zulke overdrachten. De gebruikte tensortypen, de routering, het aantal RPC-berichten en de wachttijd hangen af van de build en de verdeling. Met 18 blokken per telefoon duurt het genereren van **100 uitvoertokens naar schatting ongeveer 14,6 seconden**, nadat het model is geladen en de prompt is verwerkt. De app bepaalt zelf de verdeling. Baseer de interpretatie van je test op de verdeling die je apparaten tonen. [Afmetingen van het Qwen-model](https://huggingface.co/Qwen/Qwen2.5-3B-Instruct/blob/aa8e72537993ba99e69dfaafa59ed015b17504d1/config.json)
+
+### Maak onderscheid tussen de snelheid van de gigabitpoort en de snelheid tussen de telefoons
+
+Een verbinding van **1 Gb/s** haalt maximaal **125 MB/s**, vóór aftrek van overhead door framing en protocollen. Bij een lege workercache levert de payload van 834.207.744 bytes voor 18 blokken, gedeeld door 125 MB/s, een theoretisch minimum op van **6,67 seconden voor alleen de overdracht**. Bij 10 MB/s duurt dezelfde overdracht **83,42 seconden**. Als de aangenomen synchronisatietijd gelijk blijft, daalt de geschatte generatiesnelheid na het laden slechts van **6,83 naar 6,77 tokens/s** wanneer de payloaddoorvoer van 100 naar 10 MB/s daalt. Bij 100 MB/s daalt de schatting tot **6,48 tokens/s** als de wachttijd per token van 2 naar 10 ms stijgt. Lezen uit opslag, geheugentoewijzing en initialisatie verlengen de opstarttijd. Voor een worker die zijn gewichten al in de cache heeft, geldt een andere laadtijd. [RPC-transport en cache in llama.cpp](https://github.com/ggml-org/llama.cpp/blob/918fe468dbaae80bcdaf975c1b368023f2578ead/tools/rpc/README.md)
+
+{{< figure src="gigabit-shard-transfer.webp" link="gigabit-shard-transfer.webp" alt="Het versturen van de 834,2 MB aan gewichten voor de worker duurt volgens de berekening respectievelijk 83,42, 33,37, 16,68, 8,34 en 6,67 seconden bij 10, 25, 50, 100 en 125 MB/s." >}}
+
+**De USB-poort van de Redmi stelt een lagere bovengrens.** De Redmi Note 12 Pro 5G met MediaTek-chip heeft een USB 2.0-poort. De bruto bovengrens van 480 Mb/s komt overeen met 60 MB/s, ook met een gigabit-ethernetadapter. Het versturen van de 18 blokken via die poort duurt minimaal **13,90 seconden**. Meet je 25 MB/s, reken dan met **33,37 seconden**. Notebookcheck mat op dit model 44 MB/s bij het kopiëren van bestanden via USB. Meet de ethernetdoorvoer apart. [USB-poort en kopieertest van de Redmi](https://www.notebookcheck.net/Xiaomi-Redmi-Note-12-Pro-5G-review-Slim-5G-smartphone-with-OIS-at-flagship-level.709529.0.html) · [High-Speed USB-specificatie van USB-IF](https://www.usb.org/node/214)
+
+**Meet de verbinding die je worker gebruikt.** Twee telefoons op hetzelfde toegangspunt kunnen al hun onderlinge verkeer via wifi uitwisselen, ook als het toegangspunt een gigabit-ethernetuplink heeft. Bij het aanmaken van de QR-code zoekt PrivateLM op Android naar een wifi-interface. Gebruik voor een bekabelde test compatibele USB-ethernetadapters en overeenkomende native RPC-builds op een vertrouwd, geïsoleerd netwerk. Zorg dat iperf3 op beide apparaten beschikbaar is. Voer `iperf3 -s` uit op de worker en daarna `iperf3 -c WORKER_ADDRESS` en `iperf3 -c WORKER_ADDRESS -R` op de coördinator. Noteer voor elke richting de doorvoer die de ontvanger rapporteert, deel de waarde in Mb/s door acht om MB/s te krijgen en stop daarna de testserver. [Interfaceselectie in PrivateLM](https://github.com/orailnoor/cross-platform-llm-client/blob/b12a87118c1c05ccc617539d1b9dbfe94dcfc99c/lib/services/cluster_service.dart#L221-L232) · [Gebruik van iperf3](https://software.es.net/iperf/invoking.html)
+
+### Controleer de schatting met native RPC van llama.cpp
+
+Volg voor een vergelijking via de opdrachtregel de [instructies voor het instellen van een native RPC-worker](/articles/private-ai-server-old-laptops-phones/) en gebruik op beide apparaten dezelfde revisie van llama.cpp met RPC-ondersteuning. Voer deze opdrachten uit op de coördinator nadat je het GGUF-pad in `MODEL` en het bereikbare RPC-eindpunt van de worker in `RPC_ENDPOINT` hebt ingesteld. De apparatenlijst geeft de waarde voor `RPC_DEVICE`. Bij dit Qwen-model met 36 blokken telt de vastgelegde revisie het uitvoerslot mee in het totale aantal slots voor offloading. Vraag 19 slots aan voor 18 herhalende transformerblokken en wijs de gewichten van de uitvoerprojectie en de embedding expliciet toe aan de CPU van de coördinator. Stel bij het starten van de worker zijn eigen aantal threads in en houd dit bij elke testrun gelijk. Controleer de buffergroottes van beide apparaten in de uitgebreide loguitvoer. Zo gebruik je bij het vergelijken van builds de beoogde verdeling, terwijl de gebruikte kernels en de warmteontwikkeling van de telefoons kunnen verschillen. [Opties van de vastgelegde versie van llama-bench](https://github.com/ggml-org/llama.cpp/blob/918fe468dbaae80bcdaf975c1b368023f2578ead/tools/llama-bench/README.md)
+
+```bash
+llama-bench -m "$MODEL" -ngl 0 -t 4 -p 512 -n 128 -r 5
+llama-bench --rpc "$RPC_ENDPOINT" --list-devices
+llama-bench -m "$MODEL" --rpc "$RPC_ENDPOINT" -dev "$RPC_DEVICE" \
+  -sm layer -ngl 19 -ot '^(output|token_embd)\.weight$=CPU' -t 4 -p 512 -n 128 -r 5 -v
+```
+
+Noteer de resultaten voor promptverwerking (`pp512`) en generatie (`tg128`) afzonderlijk. Meet apart hoelang laden met een lege cache en herstarten met een gevulde cache duren. Herhaal de generatietest met het geladen model zodra de telefoons hun normale bedrijfstemperatuur hebben bereikt. Gebruik voor een schatting voor jouw telefoons de generatiesnelheid die je op elke telefoon afzonderlijk meet met hetzelfde GGUF-bestand. Bij snelheden van 8 en 4 tokens/s, waarbij elke telefoon de helft van het werk per token doet, is de schatting zonder RPC-tijd **0,5 ÷ 8 + 0,5 ÷ 4 = 0,1875 seconden per token**, oftewel **5,33 tokens/s**. Vergelijk die schatting met de gemeten snelheid bij de verdeling over beide telefoons om te zien hoeveel tijd het rekenmodel onverklaard laat.
 
 ## Hoe lang duurt een antwoord op oudere telefoons?
 
