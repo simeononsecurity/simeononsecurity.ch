@@ -8,13 +8,14 @@ tags: ["Pratiques de codage sécurisées", "Développement Web", "Le paysage de 
 cover: "/img/cover/A_cartoon_developer_standing_confidently_in_front_of_a_shield.webp"
 coverAlt: "Un développeur de bande dessinée se tenant avec confiance devant un bouclier avec un symbole de cadenas, tout en tenant un ordinateur portable."
 coverCaption: ""
+lastmod: 2026-11-29
 ---
 
 À l'ère du numérique, le développement web est un domaine en pleine expansion. Les sites web et les applications sont des éléments vitaux pour les entreprises et les organisations, et à ce titre, la **sécurité** est de la plus haute importance. Dans ce guide pour débutants, nous allons explorer quelques **pratiques de codage sécurisé** essentielles à suivre dans le développement web. À la fin de cet article, vous aurez acquis une solide compréhension de la manière de créer des applications web sécurisées et de réduire le risque de cyberattaques.
 
 ## Comprendre les bases
 
-Avant de se plonger dans les pratiques de codage sécurisé, il est important d'avoir une compréhension de base du **paysage de la cybersécurité**. **Les cyberattaques sont une menace constante et, en tant que développeur web, vous devez prendre les mesures nécessaires pour protéger votre site web et les données des utilisateurs.
+Avant de se plonger dans les pratiques de codage sécurisé, il est important d'avoir une compréhension de base du **paysage de la cybersécurité**. **Les cyberattaques** sont une menace constante et, en tant que développeur web, vous devez prendre les mesures nécessaires pour protéger votre site web et les données des utilisateurs.
 
 ### Cyberattaques courantes
 
@@ -22,28 +23,28 @@ Les types de cyberattaques les plus courants sont les suivants :
 
 - **Attaques par injection SQL** : Les attaquants utilisent l'injection SQL pour accéder aux données sensibles des bases de données. Cette attaque peut être évitée en validant les données saisies par l'utilisateur et en utilisant des requêtes paramétrées.
 - **Scripts intersites (XSS)** : Les attaquants injectent des scripts malveillants dans les pages web pour voler les données des utilisateurs ou détourner leurs sessions. Cette attaque peut être évitée en vérifiant les entrées de l'utilisateur et en codant les sorties.
-- Falsification des requêtes intersites (CSRF)** : Les attaquants incitent les utilisateurs à exécuter des actions non désirées sur une application web. Cette attaque peut être évitée en utilisant des jetons anti-CSRF et en validant l'origine de la demande.
+- **Falsification des requêtes intersites (CSRF)** : Les attaquants incitent les utilisateurs à exécuter des actions non désirées sur une application web. Cette attaque peut être évitée en utilisant des jetons anti-CSRF et en validant l'origine de la demande.
 
 ### OWASP Top Ten
 
 Le **Open Web Application Security Project (OWASP)** publie une liste des dix risques les plus critiques pour la sécurité des applications web. Ces risques sont les suivants :
 
-1. [**Injection flaws**](https://owasp.org/www-community/Injection_Flaws)
-2. [**Broken authentication and session management**](https://owasp.org/www-project-top-ten/2017/A2_2017-Broken_Authentication.html)
-3. [**Cross-site scripting (XSS)**](https://owasp.org/www-project-top-ten/2017/A7_2017-Cross-Site_Scripting_(XSS).html)
-4. [**Broken access controls**](https://owasp.org/www-project-top-ten/2017/A5_2017-Broken_Access_Control.html)
-5. [**Security misconfigurations**](https://owasp.org/www-project-top-ten/2017/A6_2017-Security_Misconfiguration.html)
-6. [**Insecure cryptographic storage**](https://owasp.deteact.com/cheat/cheatsheets/Cryptographic_Storage_Cheat_Sheet.html)
-7. [**Insufficient transport layer protection**](https://owasp.org/www-project-mobile-top-10/2014-risks/m3-insufficient-transport-layer-protection)
-8. [**Improper error handling**](https://owasp.org/www-community/Improper_Error_Handling)
-9. [**Insecure communication between components**](https://owasp.org/www-project-mobile-top-10/2016-risks/m3-insecure-communication)
-10. [**Poor code quality**](https://owasp.org/www-project-mobile-top-10/2016-risks/m7-client-code-quality)
+1. [**Failles d’injection**](https://owasp.org/www-community/Injection_Flaws)
+2. [**Défaillances de l’authentification et de la gestion des sessions**](https://owasp.org/www-project-top-ten/2017/A2_2017-Broken_Authentication.html)
+3. [**Scripts intersites (XSS)**](https://owasp.org/www-project-top-ten/2017/A7_2017-Cross-Site_Scripting_(XSS).html)
+4. [**Contrôles d’accès défaillants**](https://owasp.org/www-project-top-ten/2017/A5_2017-Broken_Access_Control.html)
+5. [**Mauvaises configurations de sécurité**](https://owasp.org/www-project-top-ten/2017/A6_2017-Security_Misconfiguration.html)
+6. [**Stockage cryptographique non sécurisé**](https://owasp.deteact.com/cheat/cheatsheets/Cryptographic_Storage_Cheat_Sheet.html)
+7. [**Protection insuffisante de la couche de transport**](https://owasp.org/www-project-mobile-top-10/2014-risks/m3-insufficient-transport-layer-protection)
+8. [**Mauvaise gestion des erreurs**](https://owasp.org/www-community/Improper_Error_Handling)
+9. [**Communication non sécurisée entre composants**](https://owasp.org/www-project-mobile-top-10/2016-risks/m3-insecure-communication)
+10. [**Mauvaise qualité du code**](https://owasp.org/www-project-mobile-top-10/2016-risks/m7-client-code-quality)
 
 ## Meilleures pratiques
 
 ### Utiliser un cycle de développement sécurisé (SDLC)
 
-A [**Secure Development Lifecycle (SDLC)**](https://en.wikipedia.org/wiki/Systems_development_life_cycle) est un ensemble de processus qui intègre la sécurité dans le processus de développement. Cela permet d'identifier et d'atténuer les risques de sécurité dès le début du cycle de développement. Un SDLC comprend les phases suivantes :
+A [**Cycle de vie de développement sécurisé (SDLC)**](https://en.wikipedia.org/wiki/Systems_development_life_cycle) est un ensemble de processus qui intègre la sécurité dans le processus de développement. Cela permet d'identifier et d'atténuer les risques de sécurité dès le début du cycle de développement. Un SDLC comprend les phases suivantes :
 
 1. **Planification**
 2. **Recueil des besoins**
@@ -63,7 +64,7 @@ Les applications web doivent utiliser des **protocoles de communication sécuris
 
 ### Mettre en place des contrôles d'accès
 
-**Les contrôles d'accès sont utilisés pour limiter l'accès aux ressources en fonction des rôles et des autorisations des utilisateurs. Des contrôles d'accès appropriés peuvent empêcher l'accès non autorisé à des données et fonctionnalités sensibles. Il est également important de respecter le principe du **moindre privilège**, qui consiste à n'accorder aux utilisateurs que les autorisations minimales nécessaires à l'exécution de leurs tâches.
+**Les contrôles d'accès** sont utilisés pour limiter l'accès aux ressources en fonction des rôles et des autorisations des utilisateurs. Des contrôles d'accès appropriés peuvent empêcher l'accès non autorisé à des données et fonctionnalités sensibles. Il est également important de respecter le principe du **moindre privilège**, qui consiste à n'accorder aux utilisateurs que les autorisations minimales nécessaires à l'exécution de leurs tâches.
 
 ### Stockage et traitement sécurisés des données
 

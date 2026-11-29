@@ -1,7 +1,7 @@
 ---
 title: "Práticas de Programação Segura para Desenvolvimento Web: Guia para Iniciantes"
 date: 2023-03-14
-lastmod: 2026-11-07
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: "Aprenda práticas essenciais de programação segura para desenvolver aplicações web protegidas e reduzir o risco de ataques cibernéticos."
@@ -31,28 +31,28 @@ O **Open Web Application Security Project (OWASP)** publica uma lista dos dez ri
 
 1. [**Falhas de injeção**](https://owasp.org/www-community/Injection_Flaws)
 2. [**Falhas de autenticação e gerenciamento de sessão**](https://owasp.org/www-project-top-ten/2017/A2_2017-Broken_Authentication.html)
-3. [**Cross-site scripting (XSS)**](https://owasp.org/www-project-top-ten/2017/A7_2017-Cross-Site_Scripting_(XSS).html)
-4. [**Controles de acesso insuficientes**](https://owasp.org/www-project-top-ten/2017/A5_2017-Broken_Access_Control.html)
+3. [**Scripts entre sites (XSS)**](https://owasp.org/www-project-top-ten/2017/A7_2017-Cross-Site_Scripting_(XSS).html)
+4. [**Controles de acesso inadequados**](https://owasp.org/www-project-top-ten/2017/A5_2017-Broken_Access_Control.html)
 5. [**Configurações de segurança incorretas**](https://owasp.org/www-project-top-ten/2017/A6_2017-Security_Misconfiguration.html)
 6. [**Armazenamento criptográfico inseguro**](https://owasp.deteact.com/cheat/cheatsheets/Cryptographic_Storage_Cheat_Sheet.html)
 7. [**Proteção insuficiente da camada de transporte**](https://owasp.org/www-project-mobile-top-10/2014-risks/m3-insufficient-transport-layer-protection)
-8. [**Tratamento incorreto de erros**](https://owasp.org/www-community/Improper_Error_Handling)
+8. [**Tratamento inadequado de erros**](https://owasp.org/www-community/Improper_Error_Handling)
 9. [**Comunicação insegura entre componentes**](https://owasp.org/www-project-mobile-top-10/2016-risks/m3-insecure-communication)
-10. [**Baixa qualidade de código**](https://owasp.org/www-project-mobile-top-10/2016-risks/m7-client-code-quality)
+10. [**Baixa qualidade do código**](https://owasp.org/www-project-mobile-top-10/2016-risks/m7-client-code-quality)
 
 ## Boas práticas
 
 ### Use um ciclo de vida de desenvolvimento seguro
 
-Um [**ciclo de vida de desenvolvimento seguro (SDLC)**](https://en.wikipedia.org/wiki/Systems_development_life_cycle) reúne processos que integram a segurança ao desenvolvimento. Isso ajuda a identificar e reduzir riscos de segurança no início do ciclo. Um SDLC inclui estas fases:
+Um [**Ciclo de vida de desenvolvimento seguro (SDLC)**](https://en.wikipedia.org/wiki/Systems_development_life_cycle) reúne processos que integram a segurança ao desenvolvimento. Isso ajuda a identificar e reduzir riscos de segurança no início do ciclo. Um SDLC inclui estas fases:
 
-1. Planejamento
-2. Levantamento de requisitos
-3. Projeto
-4. Implementação
-5. Testes
-6. Implantação
-7. Manutenção
+1. **Planejamento**
+2. **Levantamento de requisitos**
+3. **Projeto**
+4. **Implementação**
+5. **Testes**
+6. **Implantação**
+7. **Manutenção**
 
 ### Valide as entradas e escape as saídas
 

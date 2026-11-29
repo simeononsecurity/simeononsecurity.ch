@@ -8,6 +8,7 @@ tags: ["Pratiche di codifica sicure", "Sviluppo web", "Paesaggio della sicurezza
 cover: "/img/cover/A_cartoon_developer_standing_confidently_in_front_of_a_shield.webp"
 coverAlt: "Uno sviluppatore dei cartoni animati in piedi con sicurezza davanti a uno scudo con il simbolo di un lucchetto mentre tiene in mano un computer portatile."
 coverCaption: ""
+lastmod: 2026-11-29
 ---
 
 Nell'era digitale di oggi, lo sviluppo web è un settore in rapida crescita. I siti web e le applicazioni sono una componente vitale per le aziende e le organizzazioni e, per questo, la **sicurezza** è di estrema importanza. In questa guida per principianti, esploreremo alcune **pratiche di codifica sicure** essenziali da seguire nello sviluppo web. Alla fine di questo articolo, avrete una solida conoscenza di come costruire applicazioni web sicure e ridurre il rischio di attacchi informatici.
@@ -28,22 +29,22 @@ Alcuni tipi comuni di attacchi informatici includono:
 
 L'**Open Web Application Security Project (OWASP)** pubblica un elenco dei dieci rischi più critici per la sicurezza delle applicazioni web. Questi includono:
 
-1. [**Injection flaws**](https://owasp.org/www-community/Injection_Flaws)
-2. [**Broken authentication and session management**](https://owasp.org/www-project-top-ten/2017/A2_2017-Broken_Authentication.html)
-3. [**Cross-site scripting (XSS)**](https://owasp.org/www-project-top-ten/2017/A7_2017-Cross-Site_Scripting_(XSS).html)
-4. [**Broken access controls**](https://owasp.org/www-project-top-ten/2017/A5_2017-Broken_Access_Control.html)
-5. [**Security misconfigurations**](https://owasp.org/www-project-top-ten/2017/A6_2017-Security_Misconfiguration.html)
-6. [**Insecure cryptographic storage**](https://owasp.deteact.com/cheat/cheatsheets/Cryptographic_Storage_Cheat_Sheet.html)
-7. [**Insufficient transport layer protection**](https://owasp.org/www-project-mobile-top-10/2014-risks/m3-insufficient-transport-layer-protection)
-8. [**Improper error handling**](https://owasp.org/www-community/Improper_Error_Handling)
-9. [**Insecure communication between components**](https://owasp.org/www-project-mobile-top-10/2016-risks/m3-insecure-communication)
-10. [**Poor code quality**](https://owasp.org/www-project-mobile-top-10/2016-risks/m7-client-code-quality)
+1. [**Vulnerabilità di injection**](https://owasp.org/www-community/Injection_Flaws)
+2. [**Autenticazione e gestione delle sessioni inadeguate**](https://owasp.org/www-project-top-ten/2017/A2_2017-Broken_Authentication.html)
+3. [**Attacchi di script tra siti (XSS)**](https://owasp.org/www-project-top-ten/2017/A7_2017-Cross-Site_Scripting_(XSS).html)
+4. [**Controlli di accesso inadeguati**](https://owasp.org/www-project-top-ten/2017/A5_2017-Broken_Access_Control.html)
+5. [**Configurazioni di sicurezza errate**](https://owasp.org/www-project-top-ten/2017/A6_2017-Security_Misconfiguration.html)
+6. [**Archiviazione crittografica non sicura**](https://owasp.deteact.com/cheat/cheatsheets/Cryptographic_Storage_Cheat_Sheet.html)
+7. [**Protezione insufficiente del livello di trasporto**](https://owasp.org/www-project-mobile-top-10/2014-risks/m3-insufficient-transport-layer-protection)
+8. [**Gestione impropria degli errori**](https://owasp.org/www-community/Improper_Error_Handling)
+9. [**Comunicazione non sicura tra componenti**](https://owasp.org/www-project-mobile-top-10/2016-risks/m3-insecure-communication)
+10. [**Scarsa qualità del codice**](https://owasp.org/www-project-mobile-top-10/2016-risks/m7-client-code-quality)
 
 ## Migliori pratiche
 
 ### Utilizzare un ciclo di vita di sviluppo sicuro (SDLC)
 
-A [**Secure Development Lifecycle (SDLC)**](https://en.wikipedia.org/wiki/Systems_development_life_cycle) è un insieme di processi che integra la sicurezza nel processo di sviluppo. Ciò consente di identificare e ridurre i rischi per la sicurezza nelle prime fasi del ciclo di sviluppo. Un SDLC comprende le seguenti fasi:
+A [**Ciclo di vita di sviluppo sicuro (SDLC)**](https://en.wikipedia.org/wiki/Systems_development_life_cycle) è un insieme di processi che integra la sicurezza nel processo di sviluppo. Ciò consente di identificare e ridurre i rischi per la sicurezza nelle prime fasi del ciclo di sviluppo. Un SDLC comprende le seguenti fasi:
 
 1. **Pianificazione**
 2. **Raccolta dei requisiti**
@@ -51,7 +52,7 @@ A [**Secure Development Lifecycle (SDLC)**](https://en.wikipedia.org/wiki/System
 4. **Implementazione**
 5. **Test**
 6. **Distribuzione**
-7. **Manutenzione
+7. **Manutenzione**
 
 ### Convalidare l'input ed evadere l'output
 

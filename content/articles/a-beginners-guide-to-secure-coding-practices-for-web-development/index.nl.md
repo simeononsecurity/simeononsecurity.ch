@@ -1,7 +1,7 @@
 ---
 title: "Veilige codeerpraktijken voor webontwikkeling: Een beginnershandleiding"
 date: 2023-03-14
-lastmod: 2026-11-14
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: "Leer essentiële veilige codeerpraktijken voor webontwikkeling om veilige webtoepassingen te bouwen en het risico van cyberaanvallen te verminderen."
@@ -20,38 +20,38 @@ Voordat u zich verdiept in veilige codeerpraktijken, is het belangrijk om een ba
 
 Enkele veel voorkomende soorten cyberaanvallen zijn:
 
-- SQL-injectieaanvallen**: Aanvallers gebruiken SQL-injectie om toegang te krijgen tot gevoelige gegevens uit databases. Deze aanval kan worden voorkomen door gebruikersinvoer te valideren en query's met parameters te gebruiken.
-- Cross-site scripting (XSS)**: Aanvallers injecteren kwaadaardige scripts in webpagina's om gebruikersgegevens te stelen of gebruikerssessies te kapen. Deze aanval kan worden voorkomen door gebruikersinvoer te zuiveren en uitvoer te coderen.
-- Cross-site request forgery (CSRF)**: Aanvallers verleiden gebruikers tot het uitvoeren van ongewenste acties op een webtoepassing. Deze aanval kan worden voorkomen door anti-CSRF-tokens te gebruiken en de herkomst van het verzoek te valideren.
+- **SQL-injectieaanvallen**: Aanvallers gebruiken SQL-injectie om toegang te krijgen tot gevoelige gegevens uit databases. Deze aanval kan worden voorkomen door gebruikersinvoer te valideren en query's met parameters te gebruiken.
+- **Cross-site scripting (XSS)**: Aanvallers injecteren kwaadaardige scripts in webpagina's om gebruikersgegevens te stelen of gebruikerssessies te kapen. Deze aanval kan worden voorkomen door gebruikersinvoer te zuiveren en uitvoer te coderen.
+- **Cross-site request forgery (CSRF)**: Aanvallers verleiden gebruikers tot het uitvoeren van ongewenste acties op een webtoepassing. Deze aanval kan worden voorkomen door anti-CSRF-tokens te gebruiken en de herkomst van het verzoek te valideren.
 
 ### OWASP top tien
 
 Het **Open Web Application Security Project (OWASP)** publiceert een lijst met de tien meest kritieke beveiligingsrisico's voor webtoepassingen. Deze omvatten:
 
-1. [**Injection flaws**](https://owasp.org/www-community/Injection_Flaws)
-2. [**Broken authentication and session management**](https://owasp.org/www-project-top-ten/2017/A2_2017-Broken_Authentication.html)
-3. [**Cross-site scripting (XSS)**](https://owasp.org/www-project-top-ten/2017/A7_2017-Cross-Site_Scripting_(XSS).html)
-4. [**Broken access controls**](https://owasp.org/www-project-top-ten/2017/A5_2017-Broken_Access_Control.html)
-5. [**Security misconfigurations**](https://owasp.org/www-project-top-ten/2017/A6_2017-Security_Misconfiguration.html)
-6. [**Insecure cryptographic storage**](https://owasp.deteact.com/cheat/cheatsheets/Cryptographic_Storage_Cheat_Sheet.html)
-7. [**Insufficient transport layer protection**](https://owasp.org/www-project-mobile-top-10/2014-risks/m3-insufficient-transport-layer-protection)
-8. [**Improper error handling**](https://owasp.org/www-community/Improper_Error_Handling)
-9. [**Insecure communication between components**](https://owasp.org/www-project-mobile-top-10/2016-risks/m3-insecure-communication)
-10. [**Poor code quality**](https://owasp.org/www-project-mobile-top-10/2016-risks/m7-client-code-quality)
+1. [**Injectiefouten**](https://owasp.org/www-community/Injection_Flaws)
+2. [**Gebrekkige authenticatie en sessiebeheer**](https://owasp.org/www-project-top-ten/2017/A2_2017-Broken_Authentication.html)
+3. [**Cross-sitescripting (XSS)**](https://owasp.org/www-project-top-ten/2017/A7_2017-Cross-Site_Scripting_(XSS).html)
+4. [**Gebrekkige toegangscontrole**](https://owasp.org/www-project-top-ten/2017/A5_2017-Broken_Access_Control.html)
+5. [**Onveilige beveiligingsconfiguraties**](https://owasp.org/www-project-top-ten/2017/A6_2017-Security_Misconfiguration.html)
+6. [**Onveilige cryptografische opslag**](https://owasp.deteact.com/cheat/cheatsheets/Cryptographic_Storage_Cheat_Sheet.html)
+7. [**Onvoldoende transportlaagbeveiliging**](https://owasp.org/www-project-mobile-top-10/2014-risks/m3-insufficient-transport-layer-protection)
+8. [**Onjuiste foutafhandeling**](https://owasp.org/www-community/Improper_Error_Handling)
+9. [**Onveilige communicatie tussen componenten**](https://owasp.org/www-project-mobile-top-10/2016-risks/m3-insecure-communication)
+10. [**Slechte codekwaliteit**](https://owasp.org/www-project-mobile-top-10/2016-risks/m7-client-code-quality)
 
 ## Beste werkwijzen
 
 ### Gebruik een veilige ontwikkelingscyclus (SDLC).
 
-A [**Secure Development Lifecycle (SDLC)**](https://en.wikipedia.org/wiki/Systems_development_life_cycle) is een reeks processen die beveiliging in het ontwikkelingsproces integreert. Dit helpt beveiligingsrisico's vroeg in de ontwikkelingscyclus vast te stellen en te beperken. Een SDLC omvat de volgende fasen:
+A [**Veilige ontwikkelcyclus (SDLC)**](https://en.wikipedia.org/wiki/Systems_development_life_cycle) is een reeks processen die beveiliging in het ontwikkelingsproces integreert. Dit helpt beveiligingsrisico's vroeg in de ontwikkelingscyclus vast te stellen en te beperken. Een SDLC omvat de volgende fasen:
 
 1. **Planning**
 2. **Het verzamelen van eisen**
 3. **Ontwerpen**
 4. **Implementatie**
-5. **Testen
+5. **Testen**
 6. **Uitvoering**
-7. **Onderhoud
+7. **Onderhoud**
 
 ### Invoer valideren en uitvoer ontsnappen
 
