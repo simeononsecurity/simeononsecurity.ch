@@ -1,7 +1,7 @@
 ---
 title: "Thunderbird 153.6: Windows NTLM-gegevenslek en hoe je bijwerkt (2026)"
 date: 2026-10-28
-lastmod: 2026-11-12
+lastmod: 2026-11-28
 toc: true
 draft: false
 description: "Twee ernstige Thunderbird-kwetsbaarheden kunnen NTLM-authenticatiegegevens lekken wanneer je een speciaal gemaakte e-mail weergeeft. Lees hoe beide routes werken, controleer je versie en beperk uitgaand SMB-verkeer tijdens het bijwerken."
@@ -39,8 +39,8 @@ Voor de route via de **OpenPGP-bijlage** zegt Mozilla uitdrukkelijk dat het verz
 
 De kwetsbare handeling is **e-mail lezen in Thunderbird op Windows** voordat de relevante oplossing is geïnstalleerd. Mozilla noemt **Thunderbird 153.6** als de versie met de oplossing, maar geeft voor deze twee problemen geen volledig bereik van de oudste getroffen versies. De [releaseopmerkingen voor 153.6.0esr](https://www.thunderbird.net/en-US/thunderbird/153.6.0esr/releasenotes/) vermelden een ESR-build die op 27 oktober 2026 is uitgebracht. Leid de patchstatus van een ander kanaal, een fork of een opnieuw verpakte build niet alleen af uit het versielabel.
 
-1. Open op Windows **Help > About Thunderbird**. Lees de versie in het venster About af. Dit venster controleert ook op updates. De [update-instructies van Mozilla](https://support.mozilla.org/en-US/kb/updating-thunderbird) beschrijven deze stappen.
-2. Laat Thunderbird de update downloaden als er een beschikbaar is en kies daarna **Restart Thunderbird to Update**. Open na de herstart opnieuw **Help > About Thunderbird** en controleer de geïnstalleerde versie.
+1. Open op Windows **Help > About Thunderbird** (Hulp > Over Thunderbird). Lees de versie in het venster About af. Dit venster controleert ook op updates. De [update-instructies van Mozilla](https://support.mozilla.org/en-US/kb/updating-thunderbird) beschrijven deze stappen.
+2. Laat Thunderbird de update downloaden als er een beschikbaar is en kies daarna **Restart to update Thunderbird** (Thunderbird opnieuw starten om bij te werken). Open na de herstart opnieuw **Help > About Thunderbird** (Hulp > Over Thunderbird) en controleer de geïnstalleerde versie.
 3. Vergelijk bij de **153 ESR-lijn** de resulterende versie met **153.6.0esr** in de Thunderbird-releaseopmerkingen. Als je organisatie updates beheert, vraag de beheerder dan de oplossing van de leverancier te controleren in plaats van aan te nemen dat de update al is geïnstalleerd.
 
 > **Versieopmerking:** De releaseopmerkingen voor 153.6.0esr bevestigen dat deze release bestaat. MFSA 2026-122 koppelt de beveiligingsoplossingen aan Thunderbird 153.6. De releaseopmerkingen beschrijven deze twee CVE's niet afzonderlijk. Raadpleeg het advies voor de details van de kwetsbaarheden.

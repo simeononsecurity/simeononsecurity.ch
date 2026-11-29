@@ -1,7 +1,7 @@
 ---
 title: "Thunderbird 153.6 : exposition des identifiants NTLM sous Windows et mise à jour (2026)"
 date: 2026-10-28
-lastmod: 2026-11-12
+lastmod: 2026-11-28
 toc: true
 draft: false
 description: "Deux failles graves de Thunderbird exposent des données d’authentification NTLM sous Windows lorsqu’un courriel piégé est affiché. Découvrez les deux voies, vérifiez votre version et limitez le SMB sortant pendant la mise à jour."
@@ -39,8 +39,8 @@ Pour la voie de la **pièce jointe OpenPGP**, Mozilla précise que la requête c
 
 Le scénario concerné est **la lecture de courriels dans Thunderbird sous Windows** avant l’installation du correctif correspondant. L’avis de Mozilla désigne **Thunderbird 153.6** comme version corrigée, sans préciser la plage complète des versions antérieures concernées par ces deux problèmes. Les [notes de version 153.6.0esr](https://www.thunderbird.net/en-US/thunderbird/153.6.0esr/releasenotes/) indiquent une version ESR publiée le 27 octobre 2026. Ne déduisez pas l’état du correctif d’un autre canal, fork ou paquet à partir du seul numéro de version.
 
-1. Sous Windows, ouvrez **Help > About Thunderbird**. Lisez la version affichée dans la fenêtre About, qui recherche aussi les mises à jour. Les [instructions de mise à jour de Mozilla](https://support.mozilla.org/en-US/kb/updating-thunderbird) décrivent cette étape.
-2. Si une mise à jour est disponible, laissez Thunderbird la télécharger, puis choisissez **Restart Thunderbird to Update**. Rouvrez **Help > About Thunderbird** et vérifiez la version installée après le redémarrage.
+1. Sous Windows, ouvrez **Help > About Thunderbird** (Aide > À propos de Thunderbird). Lisez la version affichée dans la fenêtre About, qui recherche aussi les mises à jour. Les [instructions de mise à jour de Mozilla](https://support.mozilla.org/en-US/kb/updating-thunderbird) décrivent cette étape.
+2. Si une mise à jour est disponible, laissez Thunderbird la télécharger, puis choisissez **Restart to update Thunderbird** (Redémarrer Thunderbird pour mettre à jour). Rouvrez **Help > About Thunderbird** (Aide > À propos de Thunderbird) et vérifiez la version installée après le redémarrage.
 3. Pour la **branche 153 ESR**, comparez la version obtenue à **153.6.0esr** dans les notes de Thunderbird. Si votre organisation gère les mises à jour, demandez à l’administrateur de vérifier le correctif du fournisseur au lieu de supposer qu’il est déjà installé.
 
 > **Précision sur la version :** les notes de 153.6.0esr confirment l’existence de cette version, tandis que MFSA 2026-122 associe les correctifs de sécurité à Thunderbird 153.6. Les notes ne décrivent pas séparément ces deux CVE. Consultez l’avis pour les détails des failles.

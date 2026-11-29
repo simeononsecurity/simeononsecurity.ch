@@ -1,7 +1,7 @@
 ---
 title: "Thunderbird 153.6: WindowsでのNTLM認証情報漏えいと更新方法 (2026)"
 date: 2026-10-28
-lastmod: 2026-11-12
+lastmod: 2026-11-28
 toc: true
 draft: false
 description: "細工されたメールを表示すると、2つの重大なThunderbirdの脆弱性によりWindowsのNTLM認証データが漏えいするおそれがあります。2つの仕組み、バージョンの確認方法、更新中に送信SMBを制限する方法を説明します。"
@@ -39,8 +39,8 @@ MozillaはThunderbird 153.6で、**Windowsの認証情報を漏えいさせる�
 
 影響を受けるのは、修正が適用される前に**Windows上のThunderbirdでメールを読む操作**です。Mozillaは修正済みとして**Thunderbird 153.6**を挙げていますが、この2件について最も古い影響対象バージョンの完全な範囲は示していません。[153.6.0esrのリリースノート](https://www.thunderbird.net/en-US/thunderbird/153.6.0esr/releasenotes/)には、2026年10月27日に公開されたESRビルドが記載されています。別のチャンネル、フォーク、再パッケージ版のバージョン表記だけから、修正の適用状況を推測しないでください。
 
-1. Windowsで**Help > About Thunderbird**を開きます。Aboutウィンドウに表示されたバージョンを確認してください。この画面は更新も確認します。Mozillaの[更新手順](https://support.mozilla.org/en-US/kb/updating-thunderbird)に、この方法が記載されています。
-2. 更新が提示されたらThunderbirdにダウンロードさせ、**Restart Thunderbird to Update**を選びます。再起動後にもう一度**Help > About Thunderbird**を開き、インストール済みバージョンを確認します。
+1. Windowsで**Help > About Thunderbird** (ヘルプ > Thunderbird について)を開きます。Aboutウィンドウに表示されたバージョンを確認してください。この画面は更新も確認します。Mozillaの[更新手順](https://support.mozilla.org/en-US/kb/updating-thunderbird)に、この方法が記載されています。
+2. 更新が提示されたらThunderbirdにダウンロードさせ、**Restart to update Thunderbird** (更新するため Thunderbird を再起動)を選びます。再起動後にもう一度**Help > About Thunderbird** (ヘルプ > Thunderbird について)を開き、インストール済みバージョンを確認します。
 3. **153 ESR系列**では、表示されたバージョンをThunderbirdのリリースノートにある**153.6.0esr**と比較します。組織が更新を管理している場合は、すでに更新済みと決めつけず、管理者にベンダー修正の適用状況を確認してもらいます。
 
 > **バージョンに関する注意:** 153.6.0esrのリリースノートは、このリリースが存在することを確認できます。MFSA 2026-122はセキュリティ修正をThunderbird 153.6に結び付けています。リリースノートはこの2件のCVEを個別には説明していません。脆弱性の詳細は勧告を参照してください。

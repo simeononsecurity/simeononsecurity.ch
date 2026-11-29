@@ -1,7 +1,7 @@
 ---
 title: "Thunderbird 153.6: Windows NTLM Credential Exposure and How to Update (2026)"
 date: 2026-10-28
-lastmod: 2026-10-28
+lastmod: 2026-11-28
 toc: true
 draft: false
 description: "Two high-impact Thunderbird flaws expose Windows NTLM authentication data when a crafted email is displayed. Learn the two paths, check your version, and limit outbound SMB while updating."
@@ -40,7 +40,7 @@ For the **OpenPGP attachment** path, Mozilla explicitly says the request bypasse
 The affected workflow is **reading email in Thunderbird on Windows** before the relevant fix. Mozilla names **Thunderbird 153.6** as the fixed version in its advisory, without specifying a complete earliest-affected version range for these two issues. Its [153.6.0esr release notes](https://www.thunderbird.net/en-US/thunderbird/153.6.0esr/releasenotes/) identify an ESR build released on October 27, 2026. Do not infer the patch status of another channel, fork, or repackaged build from its version label alone.
 
 1. On Windows, open **Help > About Thunderbird**. Read the version shown in the About window, which also checks for updates. Mozilla's [update instructions](https://support.mozilla.org/en-US/kb/updating-thunderbird) describe this path.
-2. If an update is available, let Thunderbird download it, then select **Restart Thunderbird to Update**. Reopen **Help > About Thunderbird** and confirm the installed version after restart.
+2. If an update is available, let Thunderbird download it, then select **Restart to update Thunderbird**. Reopen **Help > About Thunderbird** and confirm the installed version after restart.
 3. For the **153 ESR line**, compare the resulting version with **153.6.0esr** in Thunderbird's release notes. If you manage updates through an organization, ask the administrator to verify the deployed vendor fix rather than assuming an update is already installed.
 
 > **Version caveat:** A 153.6.0esr release note confirms the release exists, while MFSA 2026-122 ties the security fixes to Thunderbird 153.6. The release notes do not describe each of these two CVEs individually. Use the advisory for the vulnerability details.

@@ -1,7 +1,7 @@
 ---
 title: "Thunderbird 153.6: كشف بيانات اعتماد NTLM على Windows وكيفية التحديث (2026)"
 date: 2026-10-28
-lastmod: 2026-11-12
+lastmod: 2026-11-28
 toc: true
 draft: false
 description: "تكشف ثغرتان خطيرتان في Thunderbird بيانات مصادقة NTLM على Windows عند عرض رسالة بريد مصممة خصيصًا. تعرّف على مساري الهجوم، وافحص الإصدار، وقيّد SMB الصادر أثناء التحديث."
@@ -39,8 +39,8 @@ coverCaption: ""
 
 سير العمل المتأثر هو **قراءة البريد في Thunderbird على Windows** قبل تثبيت الإصلاح المعني. يحدد تنبيه Mozilla **Thunderbird 153.6** باعتباره الإصدار الذي يتضمن الإصلاح، لكنه لا يذكر نطاقًا كاملًا لأقدم الإصدارات المتأثرة بهاتين المشكلتين. وتحدد [ملاحظات إصدار 153.6.0esr](https://www.thunderbird.net/en-US/thunderbird/153.6.0esr/releasenotes/) إصدار ESR صدر في 27 أكتوبر 2026. لا تستنتج حالة التصحيح لقناة أخرى أو نسخة مشتقة أو معاد تغليفها من رقم الإصدار وحده.
 
-1. على Windows، افتح **Help > About Thunderbird**. اقرأ الإصدار في نافذة About، التي تتحقق أيضًا من وجود تحديثات. تشرح [تعليمات التحديث من Mozilla](https://support.mozilla.org/en-US/kb/updating-thunderbird) هذا المسار.
-2. إذا توفر تحديث، دع Thunderbird ينزّله، ثم اختر **Restart Thunderbird to Update**. افتح **Help > About Thunderbird** مجددًا وتحقق من الإصدار المثبت بعد إعادة التشغيل.
+1. على Windows، افتح **Help > About Thunderbird** (مساعدة > حول Thunderbird). اقرأ الإصدار في نافذة About، التي تتحقق أيضًا من وجود تحديثات. تشرح [تعليمات التحديث من Mozilla](https://support.mozilla.org/en-US/kb/updating-thunderbird) هذا المسار.
+2. إذا توفر تحديث، دع Thunderbird ينزّله، ثم اختر **Restart to update Thunderbird** (أعد تشغيل Thunderbird للتحديث). افتح **Help > About Thunderbird** (مساعدة > حول Thunderbird) مجددًا وتحقق من الإصدار المثبت بعد إعادة التشغيل.
 3. بالنسبة إلى **خط 153 ESR**، قارن الإصدار الناتج بـ **153.6.0esr** في ملاحظات إصدار Thunderbird. إذا كانت مؤسستك تدير التحديثات، فاطلب من المسؤول تأكيد تثبيت إصلاح المورّد بدل افتراض أن التحديث مثبت.
 
 > **تنبيه الإصدار:** تؤكد ملاحظات إصدار 153.6.0esr وجود الإصدار، بينما يربط MFSA 2026-122 الإصلاحات الأمنية بـ Thunderbird 153.6. لا تفصّل ملاحظات الإصدار هاتين الثغرتين كلًّا على حدة. استخدم التنبيه لمعرفة تفاصيل الثغرات.
