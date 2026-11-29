@@ -1,7 +1,7 @@
 ---
 title: "Manual DoD 8140.03: Programa per al personal del ciberespai"
 date: 2023-02-15
-lastmod: 2026-11-19
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: "Conegueu el programa de qualificació i gestió del personal del ciberespai del DoD descrit al Manual 8140.03."
@@ -44,7 +44,7 @@ El **Manual DoD 8140.03** s'aplica a moltes entitats del Departament de Defensa 
 
 El manual exigeix que el personal del DoD en posicions relacionades amb el ciberespai compleixi les qualificacions i els estàndards de **DoDI 8140.02**. Aquesta instrucció ofereix orientació específica per identificar i classificar els rols de treball al ciberespai.
 
-Per exemple, DoDI 8140.02 identifica rols com ara **analistes de ciberseguretat**, **professionals de seguretat dels sistemes d'informació** i **planificadors d'operacions cibernètiques**. Aquests rols requereixen coneixements, habilitats i capacitats específics perquè el personal pugui fer la seva feina de manera eficaç.
+Per exemple, DoDI 8140.02 identifica **rols de treball al ciberespai**, com ara **analistes de ciberseguretat**, **professionals de seguretat dels sistemes d'informació** i **planificadors d'operacions cibernètiques**. Aquests rols requereixen **coneixements**, **habilitats** i **capacitats** específics perquè el personal pugui fer la seva feina de manera eficaç.
 
 En aplicar les directrius i els requisits del **Manual DoD 8140.03**, el DoD procura que el personal dels diferents components i entitats tingui les qualificacions i competències necessàries per treballar al ciberespai. Això reforça la postura general de ciberseguretat del DoD i ajuda a protegir la informació i els sistemes crítics.
 
@@ -54,13 +54,13 @@ Per obtenir més informació sobre l'aplicabilitat del **Manual DoD 8140.03**, c
 
 La secció 2 del **Manual DoD 8140.03** descriu les **responsabilitats** de les entitats que gestionen el personal del ciberespai del Departament de Defensa (DoD). Aquestes responsabilitats afavoreixen la qualificació i la gestió eficaces del personal que treballa al ciberespai. Entre les principals hi ha:
 
-- El **Chief Information Officer (CIO) del DoD** col·labora amb altres entitats i presenta recomanacions a la **Cyberspace Workforce Management Board (CWMB)** perquè les aprovi, sobre l'elaboració de mètriques per al personal del ciberespai del DoD. Això ajuda a establir mètriques uniformes per avaluar-ne la competència i les capacitats.
+- El **Chief Information Officer (CIO) del DoD** col·labora amb altres entitats i presenta **recomanacions** a la **Cyberspace Workforce Management Board (CWMB)** perquè les aprovi, sobre l'elaboració de mètriques per al personal del ciberespai del DoD. Això ajuda a establir mètriques uniformes per avaluar-ne la competència i les capacitats.
 
-- L'**Under Secretary of Defense for Personnel and Readiness (USD(P&R))** exerceix la **supervisió**, defineix orientacions de recursos humans, elabora recomanacions sobre **formació i educació** i identifica sistemes de personal per recopilar dades. Aquesta supervisió ajuda a garantir personal qualificat, programes de formació adequats i una gestió eficaç dels recursos humans.
+- L'**Under Secretary of Defense for Personnel and Readiness (USD(P&R))** exerceix la **supervisió**, defineix **orientacions de recursos humans**, elabora recomanacions sobre **formació i educació** i identifica **sistemes de personal** per recopilar dades. Aquesta supervisió ajuda a garantir personal qualificat, programes de formació adequats i una gestió eficaç dels recursos humans.
 
 - L'**Under Secretary of Defense for Intelligence and Security (USD(I&S))** supervisa el desenvolupament i la gestió dels rols de l'element d'**intel·ligència (ciberespai)** i coordina la recollida de dades de qualificació. Això alinea els rols d'intel·ligència al ciberespai amb els estàndards establerts i les dades necessàries.
 
-- L'**Oficina del Secretari de Defensa (OSD)** i els responsables dels **components del DoD** presenten recomanacions a la CWMB perquè les aprovi, relatives a les polítiques, els procediments i els processos necessaris per gestionar el personal del ciberespai. La col·laboració vol establir pràctiques coherents de qualificació i gestió a tot el DoD.
+- L'**Oficina del Secretari de Defensa (OSD)** i els responsables dels **components del DoD** presenten recomanacions a la CWMB perquè les aprovi, relatives a les **polítiques, els procediments i els processos** necessaris per gestionar el personal del ciberespai. La col·laboració vol establir pràctiques coherents de qualificació i gestió a tot el DoD.
 
 En definir clarament aquestes responsabilitats, el DoD promou un enfocament coordinat i eficaç per qualificar i gestionar el seu personal del ciberespai. Això permet desenvolupar mètriques estandarditzades, programes adequats de formació i educació, i polítiques i procediments que donen suport als objectius del **Programa de qualificació i gestió del personal del ciberespai**.
 
@@ -76,7 +76,7 @@ Entre els objectius i procediments destacats hi ha:
 
 - **Revisió i actualització contínues de les KSA:** Les KSA del personal del ciberespai del DoD es **revisen i actualitzen contínuament** per adaptar-les als canvis en tecnologia, amenaces i bones pràctiques. Així, el personal es manté al dia i pot respondre als nous reptes.
 
-- **Requisits fonamentals i de residència:** Els empleats civils del DoD i els membres de les Forces Armades assignats a rols de treball al ciberespai han de complir aquests requisits dins dels terminis establerts. Els empleats civils tenen 9 mesos i els membres de les Forces Armades, 12 mesos. Això els proporciona la formació i l'educació necessàries.
+- **Requisits fonamentals i de residència:** Els empleats civils del DoD i els membres de les Forces Armades assignats a rols de treball al ciberespai han de complir **aquests requisits** dins dels terminis establerts. Els empleats civils tenen 9 mesos i els membres de les Forces Armades, 12 mesos. Això els proporciona la formació i l'educació necessàries.
 
 - **Gestió dels requisits de qualificació:** L'**Oficina del Secretari de Defensa (OSD)** i els **components del DoD** gestionen el desenvolupament i la implementació dels requisits de les àrees de residència i CPD. Defineixen els coneixements i les habilitats de cada rol i estableixen processos per avaluar i validar les qualificacions.
 
@@ -98,7 +98,7 @@ El **Programa de qualificació i gestió del personal del ciberespai del DoD** d
 
 Les **àrees de qualificació fonamental** inclouen **educació, formació i certificacions del personal**. Aporten els coneixements i les habilitats bàsiques dels rols de treball al ciberespai i permeten desenvolupar especialització en disciplines concretes.
 
-Alguns punts destacats de la **secció 3** del **Manual DoD 8140.03** (DoDM 8140.03) sobre aquestes àrees són:
+Alguns **punts destacats** de la **secció 3** del **Manual DoD 8140.03** (DoDM 8140.03) sobre aquestes àrees són:
 
 - **Educació:** El programa defineix **requisits educatius** per als rols de treball al ciberespai. Poden incloure titulacions o certificacions en informàtica, ciberseguretat o tecnologia de la informació.
 
@@ -111,18 +111,18 @@ Aquestes àrees fonamentals ajuden a garantir que el personal tingui els coneixe
 #### Educació:
 
 - Cal un **diploma d'educació secundària o equivalent** per a tots els **rols de treball al ciberespai del DoD** i tots els nivells de competència.
-- Els requisits d'**educació superior** i de disciplina acadèmica s'avaluen i s'estableixen per a cada rol, de manera que la formació acadèmica s'ajusti a la feina.
+- Els requisits d'**educació superior** i de **disciplina acadèmica** s'avaluen i s'estableixen per a cada rol, de manera que la formació acadèmica s'ajusti a la feina.
 - En alguns casos, l'**experiència laboral continuada** en la disciplina corresponent pot substituir un títol formal. Això reconeix el valor de l'experiència pràctica al ciberespai.
 - Els components del DoD estableixen processos per **documentar, revisar, validar i aprovar el treball continuat al ciberespai**. Així, les persones sense títol formal poden demostrar la seva experiència.
-- En considerar les qualificacions educatives, es recomana que l'OSD i els components del DoD aprofitin l'experiència i les orientacions dels **Centers of Academic Excellence** del **Department of Homeland Security (DHS)** i de la **National Security Agency (NSA)**. Aquests centres promouen l'excel·lència en l'educació de ciberseguretat i aporten orientacions sobre requisits educatius.
+- En considerar les qualificacions educatives, es recomana que l'OSD i els components del DoD aprofitin l'experiència i les orientacions dels **Centers of Academic Excellence del Department of Homeland Security (DHS) i de la National Security Agency (NSA)**. Aquests centres promouen l'excel·lència en l'educació de ciberseguretat i aporten orientacions sobre requisits educatius.
 
 Aquests requisits ajuden a garantir que el personal tingui la base acadèmica necessària per a les seves funcions, ja sigui amb estudis formals o amb experiència laboral continuada. L'educació té un paper clau en el desenvolupament d'un personal competent al ciberespai.
 #### Formació:
 
-- Els **programes de formació** del Programa de qualificació i gestió del personal del ciberespai del DoD han de cobrir el **70%** de les tasques principals i del contingut KSA del rol, d'acord amb el nivell de competència corresponent. Així, la formació s'ajusta a les responsabilitats assignades.
-- La formació aprovada s'ha d'haver **completat durant els darrers 5 anys**, per mantenir actualitzats els coneixements i les habilitats. Tanmateix, l'experiència laboral continuada en la disciplina corresponent pot demostrar competència actual sense límit temporal.
-- L'OSD i els components del DoD documenten una llista de formacions acceptables i la seva rellevància per als rols i nivells de competència. La presenten a la **Cyberspace Workforce Management Board (CWMB)** perquè s'inclogui a la matriu de qualificació corresponent. Aquest procés centralitzat ajuda a alinear la formació amb els requisits del programa.
-- **Totes les formacions externes**, tant si les desenvolupa el govern com si són patrocinades o comercials, necessiten l'aprovació prèvia de la CWMB.
+- Els **programes de formació** del Programa de qualificació i gestió del personal del ciberespai del DoD han de cobrir el **70%** de les **tasques principals i del contingut KSA** del rol, d'acord amb el nivell de competència corresponent. Així, la formació s'ajusta a les responsabilitats assignades.
+- La formació aprovada s'ha d'haver **completat durant els darrers 5 anys**, per mantenir actualitzats els coneixements i les habilitats. Tanmateix, l'**experiència laboral continuada** en la disciplina corresponent pot demostrar competència actual sense límit temporal.
+- L'OSD i els components del DoD documenten **una llista de formacions acceptables i la seva rellevància** per als rols i nivells de competència. La presenten a la **Cyberspace Workforce Management Board (CWMB)** perquè s'inclogui a la matriu de qualificació corresponent. Aquest procés centralitzat ajuda a alinear la formació amb els requisits del programa.
+- **Totes les formacions externes**, tant si les desenvolupa el govern com si són patrocinades o comercials, **necessiten l'aprovació prèvia de la CWMB**.
 
 Aquestes directrius ajuden a garantir que el personal adquireixi els coneixements i les habilitats necessaris per als seus rols al ciberespai. L'aprenentatge continu i la formació actualitzada mantenen la seva competència.
 
@@ -156,7 +156,7 @@ Aquests sistemes d'informació permeten al DoD prendre decisions fonamentades so
 
 ## Conclusió
 
-El **Programa de qualificació i gestió del personal del ciberespai del DoD** vol desenvolupar i mantenir personal qualificat i competent, capaç de col·laborar amb combatents, empreses i responsables dels sistemes de missió. Estableix qualificacions per a cada **rol del DCWF** en diversos nivells de competència.
+El **Programa de qualificació i gestió del personal del ciberespai del DoD** vol desenvolupar i mantenir personal **qualificat i competent**, capaç de col·laborar amb combatents, empreses i responsables dels sistemes de missió. Estableix qualificacions per a cada **rol del DCWF** en diversos nivells de competència.
 
 El programa inclou requisits **fonamentals, de residència i de desenvolupament professional continu (CPD)** per afavorir el desenvolupament sostingut del personal. Les àrees fonamentals comprenen **educació, formació i certificacions del personal**, perquè les persones adquireixin els coneixements i les habilitats necessaris per a les seves funcions.
 
@@ -166,4 +166,4 @@ En establir requisits de qualificació i estàndards de rendiment, el **Programa
 
 El programa també destaca la importància de la **formació contínua i el desenvolupament professional**, perquè el personal segueixi les tendències, les tecnologies i les amenaces emergents. L'aprenentatge continu permet adaptar-se als canvis i mantenir una postura proactiva de ciberseguretat.
 
-El **Programa de qualificació i gestió del personal del ciberespai del DoD** ofereix un marc perquè el DoD disposi de personal capaç de defensar i protegir els seus sistemes d'informació i les seves xarxes. En promoure estàndards de qualificació i el creixement professional, reforça la ciberseguretat del DoD davant un panorama d'amenaces canviant.
+El **Programa de qualificació i gestió del personal del ciberespai del DoD** ofereix un marc perquè el DoD disposi de **personal capaç** de defensar i protegir els seus sistemes d'informació i les seves xarxes. En promoure estàndards de qualificació i el creixement professional, reforça la ciberseguretat del DoD davant un panorama d'amenaces canviant.

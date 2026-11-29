@@ -1,7 +1,7 @@
 ---
 title: "DoD-Handbuch 8140.03: Programm für die Cyberspace-Belegschaft"
 date: 2023-02-15
-lastmod: 2026-11-19
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: "Erfahren Sie mehr über das Programm zur Qualifizierung und Verwaltung der Cyberspace-Belegschaft des DoD aus Handbuch 8140.03."
@@ -44,7 +44,7 @@ Weitere Informationen zu Zweck und Umsetzung von **DoD-Handbuch 8140.03** finden
 
 Das Handbuch verlangt, dass DoD-Personal in Positionen mit Cyberspace-Aufgaben die Qualifikationen und Standards aus **DoDI 8140.02** erfüllt. Diese Anweisung enthält Vorgaben zur Identifizierung und Einstufung von Cyberspace-Arbeitsrollen.
 
-DoDI 8140.02 benennt beispielsweise **Cybersicherheitsanalysten**, **Fachkräfte für die Sicherheit von Informationssystemen** und **Planer für Cyberoperationen**. Für diese Arbeitsrollen sind bestimmte **Kenntnisse**, **Fähigkeiten** und **Kompetenzen** nötig, damit Beschäftigte ihre Aufgaben wirksam erfüllen.
+DoDI 8140.02 benennt beispielsweise **Cyberspace-Arbeitsrollen** wie **Cybersicherheitsanalysten**, **Fachkräfte für die Sicherheit von Informationssystemen** und **Planer für Cyberoperationen**. Für diese Arbeitsrollen sind bestimmte **Kenntnisse**, **Fähigkeiten** und **Kompetenzen** nötig, damit Beschäftigte ihre Aufgaben wirksam erfüllen.
 
 Mit den Vorgaben aus **DoD-Handbuch 8140.03** stellt das DoD sicher, dass Personal seiner Komponenten und Organisationseinheiten die für Cyberspace-Aufgaben nötigen Qualifikationen und Kompetenzen besitzt. Das stärkt die Cybersicherheit des DoD und schützt wichtige Informationen und Systeme.
 
@@ -54,13 +54,13 @@ Weitere Informationen zum Geltungsbereich von **DoD-Handbuch 8140.03** finden Si
 
 Abschnitt 2 von **DoD-Handbuch 8140.03** beschreibt die **Zuständigkeiten** der Organisationen, die die Cyberspace-Belegschaft des Verteidigungsministeriums (DoD) verwalten. Sie sollen eine wirksame Qualifizierung und Verwaltung des Cyberspace-Personals sicherstellen. Zu den wichtigsten Aufgaben gehören:
 
-- Der **Chief Information Officer (CIO) des DoD** arbeitet mit anderen Organisationen zusammen und unterbreitet dem **Cyberspace Workforce Management Board (CWMB)** Empfehlungen zur Genehmigung, wie Kennzahlen für die Cyberspace-Belegschaft des DoD entwickelt werden sollen. Einheitliche Kennzahlen unterstützen die Bewertung ihrer Fähigkeiten und Kompetenzen.
+- Der **Chief Information Officer (CIO) des DoD** arbeitet mit anderen Organisationen zusammen und unterbreitet dem **Cyberspace Workforce Management Board (CWMB)** **Empfehlungen** zur Genehmigung, wie Kennzahlen für die Cyberspace-Belegschaft des DoD entwickelt werden sollen. Einheitliche Kennzahlen unterstützen die Bewertung ihrer Fähigkeiten und Kompetenzen.
 
-- Der **Under Secretary of Defense for Personnel and Readiness (USD(P&R))** übernimmt die **Aufsicht**, legt Leitlinien für Personalangelegenheiten fest, gibt Empfehlungen zur **Ausbildung und Schulung** ab und bestimmt Personalverwaltungssysteme zur Datenerfassung. Dadurch sollen qualifiziertes Personal, angemessene Schulungsprogramme und eine wirksame Personalverwaltung verfügbar sein.
+- Der **Under Secretary of Defense for Personnel and Readiness (USD(P&R))** übernimmt die **Aufsicht**, legt **Leitlinien für Personalangelegenheiten** fest, gibt Empfehlungen zur **Ausbildung und Schulung** ab und bestimmt **Personalverwaltungssysteme** zur Datenerfassung. Dadurch sollen qualifiziertes Personal, angemessene Schulungsprogramme und eine wirksame Personalverwaltung verfügbar sein.
 
 - Der **Under Secretary of Defense for Intelligence and Security (USD(I&S))** beaufsichtigt die Entwicklung und Verwaltung von Arbeitsrollen des **Nachrichtenwesen-Elements (Cyberspace)** und koordiniert die Erfassung von Qualifizierungsdaten. Dadurch werden nachrichtendienstliche Cyberspace-Rollen an Qualifizierungsstandards ausgerichtet und notwendige Daten erfasst.
 
-- Das **Büro des Verteidigungsministers (OSD)** und die Leitungen der **DoD-Komponenten** legen dem CWMB Empfehlungen zu Richtlinien, Verfahren und Prozessen zur Verwaltung der Cyberspace-Belegschaft zur Genehmigung vor. Die Zusammenarbeit soll einheitliche Regeln zur Qualifizierung und Verwaltung des Personals im gesamten DoD schaffen.
+- Das **Büro des Verteidigungsministers (OSD)** und die Leitungen der **DoD-Komponenten** legen dem CWMB Empfehlungen zu **Richtlinien, Verfahren und Prozessen** zur Verwaltung der Cyberspace-Belegschaft zur Genehmigung vor. Die Zusammenarbeit soll einheitliche Regeln zur Qualifizierung und Verwaltung des Personals im gesamten DoD schaffen.
 
 Durch die klare Verteilung der Zuständigkeiten fördert das DoD eine koordinierte und wirksame Qualifizierung und Verwaltung seiner Cyberspace-Belegschaft. So entstehen einheitliche Kennzahlen, passende Ausbildungs- und Schulungsprogramme sowie Richtlinien und Verfahren zur Unterstützung der Ziele des **Programms zur Qualifizierung und Verwaltung der Cyberspace-Belegschaft**.
 
@@ -76,7 +76,7 @@ Zu den wichtigsten Zielen und Verfahren gehören:
 
 - **Laufende Prüfung und Aktualisierung der KSAs:** Die KSAs der Cyberspace-Belegschaft des DoD werden **regelmäßig überprüft und aktualisiert**, damit sie mit neuen Technologien, Bedrohungen und bewährten Verfahren Schritt halten. So bleibt die Belegschaft aktuell und auf neue Herausforderungen vorbereitet.
 
-- **Grundlegende und arbeitsplatzbezogene Qualifikationen:** Zivile Beschäftigte des DoD und Militärangehörige in Cyberspace-Arbeitsrollen müssen diese Anforderungen innerhalb festgelegter Fristen erfüllen. Zivilbeschäftigte haben 9 Monate, Militärangehörige 12 Monate. So erhalten sie die für ihre Aufgaben nötige Ausbildung und Schulung.
+- **Grundlegende und arbeitsplatzbezogene Qualifikationen:** Zivile Beschäftigte des DoD und Militärangehörige in Cyberspace-Arbeitsrollen müssen **diese Anforderungen** innerhalb festgelegter Fristen erfüllen. Zivilbeschäftigte haben 9 Monate, Militärangehörige 12 Monate. So erhalten sie die für ihre Aufgaben nötige Ausbildung und Schulung.
 
 - **Verwaltung der Qualifikationsanforderungen:** Das **Büro des Verteidigungsministers (OSD)** und die **DoD-Komponenten** verwalten die Entwicklung und Umsetzung der Qualifikationsanforderungen in den Bereichen Arbeitsplatz und CPD. Sie bestimmen das nötige Wissen und die erforderlichen Fähigkeiten je Arbeitsrolle und legen Verfahren zur Bewertung und Bestätigung der Qualifikationen fest.
 
@@ -98,7 +98,7 @@ Das **Programm zur Qualifizierung und Verwaltung der Cyberspace-Belegschaft des 
 
 Die **grundlegenden Qualifizierungsbereiche** umfassen **Ausbildung, Schulung und Personalzertifizierungen**. Sie vermitteln die Basiskenntnisse und -fähigkeiten für Cyberspace-Arbeitsrollen und schaffen eine Grundlage für Fachwissen in bestimmten Disziplinen.
 
-Zu den hervorgehobenen Punkten in **Abschnitt 3** von **DoD-Handbuch 8140.03** (DoDM 8140.03) gehören:
+Zu den **hervorgehobenen Punkten** in **Abschnitt 3** von **DoD-Handbuch 8140.03** (DoDM 8140.03) gehören:
 
 - **Ausbildung:** Das Programm legt **Ausbildungsanforderungen** für Cyberspace-Arbeitsrollen fest. Dazu können Abschlüsse oder Zertifizierungen in Informatik, Cybersicherheit oder Informationstechnologie gehören.
 
@@ -111,18 +111,18 @@ Diese grundlegenden Bereiche vermitteln dem Personal die Kenntnisse und Fähigke
 #### Ausbildung:
 
 - Für alle **DoD-Cyberspace-Arbeitsrollen** und Kompetenzstufen ist ein **Schulabschluss der Sekundarstufe oder ein gleichwertiger Abschluss** erforderlich.
-- Anforderungen an **höhere Bildung** und Studienfächer werden für jede Arbeitsrolle einzeln bewertet und festgelegt. So passt die akademische Ausbildung zur jeweiligen Aufgabe.
+- Anforderungen an **höhere Bildung** und **Studienfächer** werden für jede Arbeitsrolle einzeln bewertet und festgelegt. So passt die akademische Ausbildung zur jeweiligen Aufgabe.
 - In manchen Fällen kann **fortlaufende Berufserfahrung** im relevanten Fachgebiet einen formalen Abschluss ersetzen. Damit wird der Wert praktischer Erfahrung im Cyberspace anerkannt.
 - DoD-Komponenten legen Verfahren fest, um fortlaufende Cyberspace-Arbeit zu **dokumentieren, zu prüfen, zu bestätigen und zu genehmigen**. So können auch Personen ohne formalen Abschluss ihre Fachkenntnisse nachweisen.
-- Bei Ausbildungsanforderungen werden das OSD und die DoD-Komponenten ermutigt, die Expertise und Beratung der **Centers of Academic Excellence** des **Department of Homeland Security (DHS)** und der **National Security Agency (NSA)** einzubeziehen. Diese Zentren fördern hochwertige Cybersicherheitsausbildung und bieten Hinweise zu Ausbildungsanforderungen für Cyberspace-Arbeitsrollen.
+- Bei Ausbildungsanforderungen werden das OSD und die DoD-Komponenten ermutigt, die Expertise und Beratung der **Centers of Academic Excellence des Department of Homeland Security (DHS) und der National Security Agency (NSA)** einzubeziehen. Diese Zentren fördern hochwertige Cybersicherheitsausbildung und bieten Hinweise zu Ausbildungsanforderungen für Cyberspace-Arbeitsrollen.
 
 Diese Anforderungen schaffen die nötige Bildungsgrundlage für die jeweiligen Aufgaben. Sie kann durch formale Abschlüsse oder fortlaufende Berufserfahrung erworben werden. Ausbildung ist ein wichtiger Teil der Entwicklung einer kompetenten Cyberspace-Belegschaft.
 #### Schulung:
 
-- **Schulungsprogramme** des Programms zur Qualifizierung und Verwaltung der Cyberspace-Belegschaft des DoD müssen **70 %** der Kernaufgaben und KSA-Inhalte der Arbeitsrolle abdecken, abgestimmt auf die jeweilige Kompetenzstufe. So passt die Schulung zu den zugewiesenen Aufgaben.
-- Eine genehmigte Schulung muss innerhalb der letzten **5 Jahre abgeschlossen** worden sein, damit das Personal aktuelles Wissen und aktuelle Fähigkeiten besitzt. Fortlaufende Berufserfahrung im betreffenden Fachgebiet kann die aktuelle Kompetenz jedoch ohne zeitliche Begrenzung belegen.
-- Das OSD und die DoD-Komponenten dokumentieren akzeptierte Schulungsangebote und ihre Relevanz für Arbeitsrollen und Kompetenzstufen. Sie legen die Liste dem **Cyberspace Workforce Management Board (CWMB)** zur Aufnahme in die passende Qualifizierungsmatrix vor. Diese zentrale Freigabe stimmt die Schulung auf die Programmvorgaben ab.
-- **Alle externen Schulungsangebote**, ob von der Regierung entwickelt, gesponsert oder kommerziell, benötigen die vorherige Genehmigung des CWMB.
+- **Schulungsprogramme** des Programms zur Qualifizierung und Verwaltung der Cyberspace-Belegschaft des DoD müssen **70 %** der **Kernaufgaben und KSA-Inhalte** der Arbeitsrolle abdecken, abgestimmt auf die jeweilige Kompetenzstufe. So passt die Schulung zu den zugewiesenen Aufgaben.
+- Eine genehmigte Schulung muss innerhalb der letzten **5 Jahre abgeschlossen** worden sein, damit das Personal aktuelles Wissen und aktuelle Fähigkeiten besitzt. **Fortlaufende Berufserfahrung** im betreffenden Fachgebiet kann die aktuelle Kompetenz jedoch ohne zeitliche Begrenzung belegen.
+- Das OSD und die DoD-Komponenten dokumentieren eine **Liste akzeptierter Schulungsangebote und ihrer Relevanz** für Arbeitsrollen und Kompetenzstufen. Sie legen die Liste dem **Cyberspace Workforce Management Board (CWMB)** zur Aufnahme in die passende Qualifizierungsmatrix vor. Diese zentrale Freigabe stimmt die Schulung auf die Programmvorgaben ab.
+- **Alle externen Schulungsangebote**, ob von der Regierung entwickelt, gesponsert oder kommerziell, **benötigen die vorherige Genehmigung des CWMB**.
 
 Diese Vorgaben sorgen dafür, dass Beschäftigte das für ihre Cyberspace-Arbeitsrollen nötige Wissen und Können erwerben. Kontinuierliches Lernen und aktuelle Schulungen helfen, die Kompetenz zu erhalten.
 
@@ -156,7 +156,7 @@ Mit diesen Informationssystemen kann das DoD fundierte Entscheidungen über Ress
 
 ## Fazit
 
-Das **Programm zur Qualifizierung und Verwaltung der Cyberspace-Belegschaft des DoD** soll qualifiziertes und leistungsfähiges Personal aufbauen und erhalten, das mit Einsatzkräften, Unternehmen und Verantwortlichen für Missionssysteme zusammenarbeiten kann. Es legt Qualifikationen für jede **DCWF-Arbeitsrolle** auf mehreren Kompetenzstufen fest.
+Das **Programm zur Qualifizierung und Verwaltung der Cyberspace-Belegschaft des DoD** soll **qualifiziertes und leistungsfähiges Personal** aufbauen und erhalten, das mit Einsatzkräften, Unternehmen und Verantwortlichen für Missionssysteme zusammenarbeiten kann. Es legt Qualifikationen für jede **DCWF-Arbeitsrolle** auf mehreren Kompetenzstufen fest.
 
 Das Programm umfasst **grundlegende, arbeitsplatzbezogene und fortlaufende berufliche Entwicklungsanforderungen (CPD)**. Dadurch entwickelt sich die Cyberspace-Belegschaft kontinuierlich weiter. Zu den grundlegenden Bereichen gehören **Ausbildung, Schulung und Personalzertifizierungen**, durch die Beschäftigte das nötige Wissen und Können erwerben.
 
@@ -166,4 +166,4 @@ Mit Qualifikationsanforderungen und Leistungsstandards schafft das **Programm zu
 
 Das Programm betont außerdem **fortlaufende Schulung und berufliche Entwicklung**, damit Beschäftigte neue Trends, Technologien und Bedrohungen kennen. Durch kontinuierliches Lernen kann sich die Belegschaft an Veränderungen anpassen und Cybersicherheit vorausschauend angehen.
 
-Das **Programm zur Qualifizierung und Verwaltung der Cyberspace-Belegschaft des DoD** bietet einen Rahmen, damit das DoD über qualifiziertes Personal zur Abwehr von Angriffen und zum Schutz seiner Informationssysteme und Netzwerke verfügt. Durch Qualifizierungsstandards und berufliche Entwicklung stärkt das Programm die Cybersicherheit des DoD in einer sich rasch verändernden Bedrohungslage.
+Das **Programm zur Qualifizierung und Verwaltung der Cyberspace-Belegschaft des DoD** bietet einen Rahmen, damit das DoD über **qualifiziertes Personal** zur Abwehr von Angriffen und zum Schutz seiner Informationssysteme und Netzwerke verfügt. Durch Qualifizierungsstandards und berufliche Entwicklung stärkt das Programm die Cybersicherheit des DoD in einer sich rasch verändernden Bedrohungslage.
