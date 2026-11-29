@@ -1,10 +1,10 @@
 ---
 title: "How to Run One Language Model on Two Old Android Phones"
 date: 2026-11-28
-lastmod: 2026-11-28
+lastmod: 2026-11-29
 toc: true
 draft: false
-description: "Pair two Android phones with PrivateLM, load the same GGUF alone and together, verify each phone’s share, and measure whether the extra memory helps."
+description: "Pair two Android phones with PrivateLM, then estimate llama.cpp RPC load time and tokens per second from measured phone bandwidth and a gigabit link."
 genre: ["Local AI", "Homelab"]
 tags: ["Android", "PrivateLM", "distributed inference", "phone clusters", "memory planning"]
 cover: "/img/cover/two-android-phones-one-model.webp"
@@ -37,6 +37,48 @@ Both phones need a 64-bit ARM build of Android 9 or later. Pick the faster phone
 Suppose Android reports **2 GiB free on the coordinator and 2 GiB free on the worker**. This release budgets 70% of the coordinator’s free RAM and 75% of the worker’s reported free RAM. Together the budget is 1.40 + 1.50 = **2.90 GiB**. The planner estimates the model’s requirement as 1.10 times its file size. Qwen2.5-3B-Instruct Q4_K_M is 2.105 GB on disk, or about 1.96 GiB. The estimate is **2.16 GiB**. That exceeds either phone’s budget alone and fits the estimated two-phone budget. This is a worked estimate. A long context, temporary buffers, or another app consuming RAM can still cause the load to fail. [Qwen’s 3B file](https://huggingface.co/Qwen/Qwen2.5-3B-Instruct-GGUF/blob/main/qwen2.5-3b-instruct-q4_k_m.gguf) · [Planner calculation](https://github.com/orailnoor/cross-platform-llm-client/blob/b12a87118c1c05ccc617539d1b9dbfe94dcfc99c/lib/services/cluster_service.dart)
 
 **Try that file only after the small model works.** Unload the small model, import the larger file on the coordinator, load it and check both shares again. To test a third phone, install the same APK, join the same private network, select the worker role and scan its QR code from the coordinator. Unload and reload the model. Check held memory on each worker. The coordinator groups workers with the same reported model name into one row. The planner leaves unneeded devices out of some loads.
+
+## What does a 1 Gb/s link buy a llama.cpp phone cluster?
+
+**For an 18-block split of Qwen2.5-3B, budget about 8.34 seconds to send the worker its weights at 100 MB/s. Once loaded, the same split models at 6.83 output tokens/s.** These estimates combine the phones’ compute rates with an assumed link speed. The Redmi’s wired USB connection has a lower ceiling. The cold transfer moves hundreds of megabytes once. During generation, each phone reads its assigned weights from its own RAM, and llama.cpp RPC carries intermediate results between them. [PrivateLM’s placement of layers and output weights](https://github.com/orailnoor/cross-platform-llm-client/blob/b12a87118c1c05ccc617539d1b9dbfe94dcfc99c/local_plugins/llama_flutter_android/android/src/main/cpp/jni_wrapper.cpp#L297-L341)
+
+### Estimate the time to generate one token
+
+DistAi measured **14.6 GB/s on the Galaxy Note 10** and **12.0 GB/s on the Redmi Note 12 Pro** in a short Q4_0 matrix-vector test. Those figures describe how fast each phone worked through quantized weights in that test. Applying them to a Q4_K_M model is an approximation. The exact Qwen GGUF has 36 transformer blocks. Counting their stored bytes, the output projection, final normalization and one input embedding row gives about **1.924 GB of weight reads per token**. Hot caches, kernel choice, longer attention history and heat change the rate on a real phone. [DistAi’s phone measurements](https://github.com/alex8819/DistAi/blob/b1c17109498e87b3db99f8f23648d84483b68bb9/app/src/main/java/com/distai/app/RpcBench.kt#L10-L16) · [Exact Qwen GGUF](https://huggingface.co/Qwen/Qwen2.5-3B-Instruct-GGUF/blob/7dabda4d13d513e3e842b20f0d435c732f172cbe/qwen2.5-3b-instruct-q4_k_m.gguf)
+
+For **one token at a time**, add each phone’s assigned weight bytes divided by its effective bytes per second. Then add the time to move intermediate data and wait for RPC. In the 18-block example, the Galaxy reads about 1.090 GB and the Redmi reads 0.834 GB. Their work takes **1.090 ÷ 14.6 + 0.834 ÷ 12.0 ≈ 0.144 seconds** before communication. Equal block counts leave the Galaxy more bytes to read because it keeps the output projection.
+
+| Illustrative placement, Galaxy first | Worker weights to send on a cold load | Estimated time per output token | Estimated output tokens/s |
+|---|---:|---:|---:|
+| Galaxy alone, all 36 blocks | 0 MB | 131.78 ms | 7.59 |
+| Galaxy 27, Redmi 9 | 432 MB | 140.35 ms | 7.12 |
+| Galaxy 18, Redmi 18 | 834 MB | 146.32 ms | 6.83 |
+| Galaxy 12, two Redmis with 12 each | 1,106 MB total | 152.52 ms | 6.56 |
+
+The table assumes **100 MB/s of usable payload throughput**, with an illustrative 16 KiB of traffic and 2 ms of additional synchronization per worker per output token. For scale, moving a 2,048-value hidden state in 32-bit floats costs 8 KiB in one direction. The 16 KiB allowance represents two such transfers. Actual tensor types, routing, RPC message counts and waiting time depend on the build and placement. The 18-block split gives about **14.6 seconds for 100 output tokens**, after loading and prompt processing. The app chooses its own placement. Use the shares shown on your devices when interpreting a run. [Qwen model dimensions](https://huggingface.co/Qwen/Qwen2.5-3B-Instruct/blob/aa8e72537993ba99e69dfaafa59ed015b17504d1/config.json)
+
+### Separate the gigabit port speed from the phone-to-phone speed
+
+A **1 Gb/s** link carries at most **125 MB/s** before framing and protocol overhead. With an empty worker cache, dividing the 18-block payload of 834,207,744 bytes by 125 MB/s gives a theoretical minimum of **6.67 seconds for the transfer alone**. At 10 MB/s the same transfer takes **83.42 seconds**. Holding the assumed synchronization delay fixed, dropping payload throughput from 100 to 10 MB/s changes warm generation only from **6.83 to 6.77 tokens/s**. Conversely, at 100 MB/s, increasing the wait from 2 to 10 ms per token lowers the estimate to **6.48 tokens/s**. Storage, allocation and initialization add to startup. A worker with its weights already cached has a different load cost. [llama.cpp RPC transport and cache](https://github.com/ggml-org/llama.cpp/blob/918fe468dbaae80bcdaf975c1b368023f2578ead/tools/rpc/README.md)
+
+{{< figure src="gigabit-shard-transfer.webp" link="gigabit-shard-transfer.webp" alt="Sending the 834.2 MB worker share takes 83.42, 33.37, 16.68, 8.34 and 6.67 seconds at 10, 25, 50, 100 and 125 MB/s, respectively." >}}
+
+**On the Redmi, the USB port sets a lower limit.** The MediaTek Redmi Note 12 Pro 5G has a USB 2.0 port. Its 480 Mb/s raw ceiling is 60 MB/s, even with a gigabit Ethernet adapter. Sending the 18 blocks takes at least **13.90 seconds** over that port. If you measure 25 MB/s, use **33.37 seconds**. Notebookcheck recorded 44 MB/s in a USB file-copy test on this model. Ethernet throughput needs its own measurement. [Redmi USB port and copy test](https://www.notebookcheck.net/Xiaomi-Redmi-Note-12-Pro-5G-review-Slim-5G-smartphone-with-OIS-at-flagship-level.709529.0.html) · [USB-IF High-Speed USB specification](https://www.usb.org/node/214)
+
+**Measure the path your worker uses.** Two phones on the same access point might exchange traffic entirely over Wi-Fi, even with a gigabit Ethernet uplink. PrivateLM’s Android QR code looks for a Wi-Fi interface. For a wired test, use compatible USB Ethernet adapters and matching native RPC builds on a trusted, isolated network. With iperf3 available on both endpoints, run `iperf3 -s` on the worker, then `iperf3 -c WORKER_ADDRESS` and `iperf3 -c WORKER_ADDRESS -R` from the coordinator. Record the receiver’s throughput in each direction, divide Mb/s by eight for MB/s, then stop the test server. [PrivateLM interface selection](https://github.com/orailnoor/cross-platform-llm-client/blob/b12a87118c1c05ccc617539d1b9dbfe94dcfc99c/lib/services/cluster_service.dart#L221-L232) · [iperf3 usage](https://software.es.net/iperf/invoking.html)
+
+### Check the estimate with native llama.cpp RPC
+
+For a command-line comparison, follow the [native RPC worker setup](/articles/private-ai-server-old-laptops-phones/) using the same RPC-enabled llama.cpp revision on both sides. Run these commands on the coordinator with the GGUF path and reachable worker endpoint set in `MODEL` and `RPC_ENDPOINT`. The device listing supplies the value for `RPC_DEVICE`. For this 36-block Qwen model, the pinned revision counts the output slot in the offload total. Request 19 slots for 18 repeating blocks and pin the output and embedding weights to the coordinator CPU. Set the worker’s own thread count at startup and hold it fixed across runs. Check both devices’ buffer sizes in the verbose log. This matches the intended placement across builds, while their kernels and phone thermals can differ. [Pinned llama-bench options](https://github.com/ggml-org/llama.cpp/blob/918fe468dbaae80bcdaf975c1b368023f2578ead/tools/llama-bench/README.md)
+
+```bash
+llama-bench -m "$MODEL" -ngl 0 -t 4 -p 512 -n 128 -r 5
+llama-bench --rpc "$RPC_ENDPOINT" --list-devices
+llama-bench -m "$MODEL" --rpc "$RPC_ENDPOINT" -dev "$RPC_DEVICE" \
+  -sm layer -ngl 19 -ot '^(output|token_embd)\.weight$=CPU' -t 4 -p 512 -n 128 -r 5 -v
+```
+
+Record prompt processing (`pp512`) and generation (`tg128`) separately. Time an uncached load and a cached restart separately, and repeat the warm generation test after the phones reach their normal operating temperature. For a phone-specific estimate, use each phone’s measured solo generation rate on the same GGUF. If the two rates are 8 and 4 tokens/s and each phone handles half the per-token work, the estimate before RPC is **0.5 ÷ 8 + 0.5 ÷ 4 = 0.1875 seconds per token**, or **5.33 tokens/s**. Compare that with the observed split rate to see how much time the model leaves unexplained.
 
 ## How long does a reply take on older phones?
 
