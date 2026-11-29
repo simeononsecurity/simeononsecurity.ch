@@ -1,7 +1,7 @@
 ---
 title: "Gestalte deine Zukunft in der Cybersicherheit"
 date: 2023-12-12
-lastmod: 2026-11-12
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: "Lerne den Sicherheitszertifizierungspfad von Microsoft kennen und erfahre, wie die Zertifikate deine Karriere in der Cybersicherheit unterstützen."
@@ -26,7 +26,7 @@ ______
 
 Microsofts **Engagement für Sicherheit** zeigt sich in seinen Zertifizierungsprogrammen. Die Zertifikate begegnen der wachsenden Nachfrage nach Cybersicherheitsexperten in verschiedenen Branchen. Mit diesen Zertifikaten kannst du:
 
-1. **Dein Wissen erweitern**: Sicherheitskonzepte, Best Practices und Technologien gründlich verstehen. Dieses Wissen ist angesichts der sich ständig ändernden Bedrohungen wertvoll. Der Microsoft-Pfad für Sicherheitszertifizierungen umfasst zum Beispiel Kurse wie [Security Fundamentals](https://docs.microsoft.com/en-us/learn/certifications/exams/sc-900), die grundlegende Prinzipien der Cybersicherheit vermitteln.
+1. **Dein Wissen erweitern**: Sicherheitskonzepte, bewährte Verfahren und Technologien gründlich verstehen. Dieses Wissen ist angesichts der sich ständig ändernden Bedrohungen wertvoll. Der Microsoft-Pfad für Sicherheitszertifizierungen umfasst zum Beispiel Kurse wie [Sicherheitsgrundlagen](https://docs.microsoft.com/en-us/learn/certifications/exams/sc-900), die grundlegende Prinzipien der Cybersicherheit vermitteln.
 
 2. **Deine Karriere voranbringen**: Deine Fähigkeiten bestätigen und dich für sicherheitsbezogene Stellen interessanter machen. Arbeitgeber schätzen Fachkräfte mit Microsoft-Sicherheitszertifizierungen. Das Zertifikat [Microsoft Certified: Azure Security Engineer Associate](https://learn.microsoft.com/en-us/certifications/azure-security-engineer) belegt deine Kenntnisse beim Schutz von Microsoft-Azure-Umgebungen, einer wichtigen Kompetenz für Cloud-Sicherheit.
 
@@ -44,7 +44,7 @@ ______
 
 Weitere Informationen findest du auf der [Seite zu Microsoft Certified: Security, Compliance, and Identity Fundamentals](https://learn.microsoft.com/en-us/credentials/certifications/security-compliance-and-identity-fundamentals/).
 
-{{< figure src="microsoft-certified-fundamentals-badge.svg" alt="Microsoft Certified: Security, Compliance, and Identity Fundamentals" link="https://learn.microsoft.com/en-us/credentials/certifications/security-compliance-and-identity-fundamentals/" >}}
+{{< figure src="microsoft-certified-fundamentals-badge.svg" alt="Microsoft-Zertifizierungsabzeichen: Microsoft Certified: Security, Compliance, and Identity Fundamentals" link="https://learn.microsoft.com/en-us/credentials/certifications/security-compliance-and-identity-fundamentals/" >}}
 
 #### Was ist das?
 
@@ -64,7 +64,7 @@ Das Zertifikat **Microsoft Certified: Security, Compliance, and Identity Fundame
 
 - **Grundsätze zu Sicherheit, Compliance und Identität**: Lerne die Kernprinzipien hinter Cybersicherheit, Compliance und Identitätsverwaltung kennen. Diese Kenntnisse helfen dir in sicherheitsbezogenen Rollen.
 
-- **Wichtige Branchenstandards und Vorschriften**: Verstehe die Standards und Vorschriften, die Sicherheitspraktiken bestimmen. So kannst du deine Arbeit an etablierten Best Practices ausrichten.
+- **Wichtige Branchenstandards und Vorschriften**: Verstehe die Standards und Vorschriften, die Sicherheitspraktiken bestimmen. So kannst du deine Arbeit an etablierten bewährte Verfahren ausrichten.
 
 - **Sicherheitslösungen in Microsoft 365 und Azure**: Entdecke die Sicherheitslösungen von Microsoft 365 und Azure. Beide Plattformen sind in der Branche weit verbreitet. Das Zertifikat eignet sich daher für Menschen, die Cloud-Umgebungen absichern möchten.
 
@@ -76,7 +76,7 @@ ______
 
 Weitere Informationen findest du auf der [Seite zu Microsoft Certified: Azure Security Engineer Associate](https://learn.microsoft.com/en-us/credentials/certifications/azure-security-engineer/).
 
-{{< figure src="microsoft-certified-associate-badge.svg" alt="Microsoft Certified: Azure Security Engineer Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/azure-security-engineer/" >}}
+{{< figure src="microsoft-certified-associate-badge.svg" alt="Microsoft-Zertifizierungsabzeichen: Microsoft Certified: Azure Security Engineer Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/azure-security-engineer/" >}}
 
 #### Was ist das?
 
@@ -108,7 +108,7 @@ ______
 
 Weitere Informationen findest du auf der [Seite zu Microsoft Certified: Information Protection and Compliance Administrator Associate](https://learn.microsoft.com/en-us/credentials/certifications/information-protection-and-compliance-administrator/).
 
-{{< figure src="microsoft-certified-associate-badge.svg" alt="Microsoft Certified: Information Protection and Compliance Administrator Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/information-protection-and-compliance-administrator/" >}}
+{{< figure src="microsoft-certified-associate-badge.svg" alt="Microsoft-Zertifizierungsabzeichen: Microsoft Certified: Information Protection and Compliance Administrator Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/information-protection-and-compliance-administrator/" >}}
 
 #### Was ist das?
 
@@ -140,7 +140,7 @@ ______
 
 [Weitere Informationen zu Microsoft Certified: Security Operations Analyst Associate](https://learn.microsoft.com/en-us/credentials/certifications/security-operations-analyst/)
 
-{{< figure src="microsoft-certified-associate-badge.svg" alt="Microsoft Certified: Security Operations Analyst Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/security-operations-analyst/" >}}
+{{< figure src="microsoft-certified-associate-badge.svg" alt="Microsoft-Zertifizierungsabzeichen: Microsoft Certified: Security Operations Analyst Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/security-operations-analyst/" >}}
 
 #### Was ist das?
 
@@ -172,7 +172,7 @@ ______
 
 [Weitere Informationen zu Microsoft Certified: Identity and Access Administrator Associate](https://learn.microsoft.com/en-us/credentials/certifications/identity-and-access-administrator/)
 
-{{< figure src="microsoft-certified-associate-badge.svg" alt="Microsoft Certified: Identity and Access Administrator Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/identity-and-access-administrator/" >}}
+{{< figure src="microsoft-certified-associate-badge.svg" alt="Microsoft-Zertifizierungsabzeichen: Microsoft Certified: Identity and Access Administrator Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/identity-and-access-administrator/" >}}
 
 #### Was ist das?
 
@@ -204,7 +204,7 @@ ______
 
 [Weitere Informationen zu Microsoft Certified: Windows Server Hybrid Administrator Associate](https://learn.microsoft.com/en-us/credentials/certifications/windows-server-hybrid-administrator/)
 
-{{< figure src="microsoft-certified-associate-badge.svg" alt="Microsoft Certified: Windows Server Hybrid Administrator Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/windows-server-hybrid-administrator/" >}}
+{{< figure src="microsoft-certified-associate-badge.svg" alt="Microsoft-Zertifizierungsabzeichen: Microsoft Certified: Windows Server Hybrid Administrator Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/windows-server-hybrid-administrator/" >}}
 
 #### Was ist das?
 
@@ -236,7 +236,7 @@ ______
 
 [Weitere Informationen zu Microsoft Certified: Cybersecurity Architect Expert](https://learn.microsoft.com/en-us/credentials/certifications/cybersecurity-architect-expert/)
 
-{{< figure src="microsoft-certified-expert-badge.svg" alt="Microsoft Certified: Cybersecurity Architect Expert" link="https://learn.microsoft.com/en-us/credentials/certifications/cybersecurity-architect-expert/" >}}
+{{< figure src="microsoft-certified-expert-badge.svg" alt="Microsoft-Zertifizierungsabzeichen: Microsoft Certified: Cybersecurity Architect Expert" link="https://learn.microsoft.com/en-us/credentials/certifications/cybersecurity-architect-expert/" >}}
 
 #### Was ist das?
 
@@ -268,7 +268,7 @@ ______
 
 Der **Microsoft-Pfad für Sicherheitszertifizierungen** bietet einen strategischen und umfassenden Ansatz für eine erfolgreiche Karriere in der Cybersicherheit. Egal, ob du am Anfang stehst oder bereits über viel Erfahrung verfügst, diese Zertifizierungen helfen dir, deine Fähigkeiten auszubauen und wichtige Systeme und Daten zu schützen.
 
-Mit diesem Weg erwirbst du wichtige Kenntnisse und Fähigkeiten und zeigst zugleich dein Engagement für den Schutz digitaler Ressourcen. Die Entwicklung der Cybersicherheit erfordert Wachsamkeit. Wenn du dich über Trends, Vorschriften und Best Practices informierst, kannst du dich in diesem Bereich weiterentwickeln. Dein Einsatz für Microsoft-Sicherheitszertifizierungen zeigt dein Bekenntnis zu hoher Qualität beim digitalen Schutz.
+Mit diesem Weg erwirbst du wichtige Kenntnisse und Fähigkeiten und zeigst zugleich dein Engagement für den Schutz digitaler Ressourcen. Die Entwicklung der Cybersicherheit erfordert Wachsamkeit. Wenn du dich über Trends, Vorschriften und bewährte Verfahren informierst, kannst du dich in diesem Bereich weiterentwickeln. Dein Einsatz für Microsoft-Sicherheitszertifizierungen zeigt dein Bekenntnis zu hoher Qualität beim digitalen Schutz.
 
 ______
 

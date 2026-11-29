@@ -1,7 +1,7 @@
 ---
 title: "Préparez votre avenir en cybersécurité"
 date: 2023-12-12
-lastmod: 2026-11-12
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: "Découvrez le parcours de certification de sécurité Microsoft et la manière dont ses certifications soutiennent une carrière en cybersécurité."
@@ -26,7 +26,7 @@ ______
 
 L'**engagement de Microsoft en matière de sécurité** se reflète dans ses programmes de certification. Ces certifications répondent à la demande croissante d'experts en cybersécurité dans divers secteurs. En les obtenant, vous pouvez :
 
-1. **Approfondir vos connaissances** : Comprendre les concepts de sécurité, les bonnes pratiques et les technologies. Ces connaissances sont précieuses face à l'évolution des menaces. Par exemple, le parcours de certification de sécurité Microsoft comprend des cours comme [Security Fundamentals](https://docs.microsoft.com/en-us/learn/certifications/exams/sc-900), qui présentent les principes fondamentaux de la cybersécurité.
+1. **Approfondir vos connaissances** : Comprendre les concepts de sécurité, les bonnes pratiques et les technologies. Ces connaissances sont précieuses face à l'évolution des menaces. Par exemple, le parcours de certification de sécurité Microsoft comprend des cours comme [Fondamentaux de la sécurité](https://docs.microsoft.com/en-us/learn/certifications/exams/sc-900), qui présentent les principes fondamentaux de la cybersécurité.
 
 2. **Faire progresser votre carrière** : Valider vos compétences et devenir un candidat plus attrayant pour les postes liés à la sécurité. Les employeurs apprécient les professionnels titulaires de certifications de sécurité Microsoft. La certification [Microsoft Certified: Azure Security Engineer Associate](https://learn.microsoft.com/en-us/certifications/azure-security-engineer) atteste de votre savoir-faire pour sécuriser les environnements Microsoft Azure, une compétence clé en sécurité du cloud.
 
@@ -44,7 +44,7 @@ ______
 
 Consultez la [page Microsoft Certified: Security, Compliance, and Identity Fundamentals](https://learn.microsoft.com/en-us/credentials/certifications/security-compliance-and-identity-fundamentals/) pour plus de détails.
 
-{{< figure src="microsoft-certified-fundamentals-badge.svg" alt="Microsoft Certified: Security, Compliance, and Identity Fundamentals" link="https://learn.microsoft.com/en-us/credentials/certifications/security-compliance-and-identity-fundamentals/" >}}
+{{< figure src="microsoft-certified-fundamentals-badge.svg" alt="Badge de certification Microsoft : Microsoft Certified: Security, Compliance, and Identity Fundamentals" link="https://learn.microsoft.com/en-us/credentials/certifications/security-compliance-and-identity-fundamentals/" >}}
 
 #### De quoi s'agit-il ?
 
@@ -76,7 +76,7 @@ ______
 
 Pour plus d'informations, consultez la [page Microsoft Certified: Azure Security Engineer Associate](https://learn.microsoft.com/en-us/credentials/certifications/azure-security-engineer/).
 
-{{< figure src="microsoft-certified-associate-badge.svg" alt="Microsoft Certified: Azure Security Engineer Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/azure-security-engineer/" >}}
+{{< figure src="microsoft-certified-associate-badge.svg" alt="Badge de certification Microsoft : Microsoft Certified: Azure Security Engineer Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/azure-security-engineer/" >}}
 
 #### De quoi s'agit-il ?
 
@@ -108,7 +108,7 @@ ______
 
 Pour plus d'informations, consultez la [page Microsoft Certified: Information Protection and Compliance Administrator Associate](https://learn.microsoft.com/en-us/credentials/certifications/information-protection-and-compliance-administrator/).
 
-{{< figure src="microsoft-certified-associate-badge.svg" alt="Microsoft Certified: Information Protection and Compliance Administrator Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/information-protection-and-compliance-administrator/" >}}
+{{< figure src="microsoft-certified-associate-badge.svg" alt="Badge de certification Microsoft : Microsoft Certified: Information Protection and Compliance Administrator Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/information-protection-and-compliance-administrator/" >}}
 
 #### De quoi s'agit-il ?
 
@@ -140,7 +140,7 @@ ______
 
 [En savoir plus sur Microsoft Certified: Security Operations Analyst Associate](https://learn.microsoft.com/en-us/credentials/certifications/security-operations-analyst/)
 
-{{< figure src="microsoft-certified-associate-badge.svg" alt="Microsoft Certified: Security Operations Analyst Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/security-operations-analyst/" >}}
+{{< figure src="microsoft-certified-associate-badge.svg" alt="Badge de certification Microsoft : Microsoft Certified: Security Operations Analyst Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/security-operations-analyst/" >}}
 
 #### De quoi s'agit-il ?
 
@@ -172,7 +172,7 @@ ______
 
 [En savoir plus sur Microsoft Certified: Identity and Access Administrator Associate](https://learn.microsoft.com/en-us/credentials/certifications/identity-and-access-administrator/)
 
-{{< figure src="microsoft-certified-associate-badge.svg" alt="Microsoft Certified: Identity and Access Administrator Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/identity-and-access-administrator/" >}}
+{{< figure src="microsoft-certified-associate-badge.svg" alt="Badge de certification Microsoft : Microsoft Certified: Identity and Access Administrator Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/identity-and-access-administrator/" >}}
 
 #### De quoi s'agit-il ?
 
@@ -204,7 +204,7 @@ ______
 
 [En savoir plus sur Microsoft Certified: Windows Server Hybrid Administrator Associate](https://learn.microsoft.com/en-us/credentials/certifications/windows-server-hybrid-administrator/)
 
-{{< figure src="microsoft-certified-associate-badge.svg" alt="Microsoft Certified: Windows Server Hybrid Administrator Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/windows-server-hybrid-administrator/" >}}
+{{< figure src="microsoft-certified-associate-badge.svg" alt="Badge de certification Microsoft : Microsoft Certified: Windows Server Hybrid Administrator Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/windows-server-hybrid-administrator/" >}}
 
 #### De quoi s'agit-il ?
 
@@ -236,7 +236,7 @@ ______
 
 [En savoir plus sur Microsoft Certified: Cybersecurity Architect Expert](https://learn.microsoft.com/en-us/credentials/certifications/cybersecurity-architect-expert/)
 
-{{< figure src="microsoft-certified-expert-badge.svg" alt="Microsoft Certified: Cybersecurity Architect Expert" link="https://learn.microsoft.com/en-us/credentials/certifications/cybersecurity-architect-expert/" >}}
+{{< figure src="microsoft-certified-expert-badge.svg" alt="Badge de certification Microsoft : Microsoft Certified: Cybersecurity Architect Expert" link="https://learn.microsoft.com/en-us/credentials/certifications/cybersecurity-architect-expert/" >}}
 
 #### De quoi s'agit-il ?
 

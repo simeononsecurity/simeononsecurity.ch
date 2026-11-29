@@ -1,7 +1,7 @@
 ---
 title: "Bouw aan je toekomst in cybersecurity"
 date: 2023-12-12
-lastmod: 2026-11-12
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: "Lees meer over het Microsoft-certificeringstraject voor beveiliging en hoe de certificeringen je loopbaan in cybersecurity ondersteunen."
@@ -26,7 +26,7 @@ ______
 
 Microsoft toont zijn **inzet voor beveiliging** met zijn certificeringsprogramma's. Deze certificeringen spelen in op de groeiende vraag naar cybersecuritydeskundigen in verschillende sectoren. Met deze certificeringen kun je:
 
-1. **Je kennis uitbreiden**: Beveiligingsconcepten, aanbevolen werkwijzen en technologieën grondig begrijpen. Die kennis is waardevol nu bedreigingen veranderen. Het Microsoft-certificeringstraject voor beveiliging bevat bijvoorbeeld cursussen als [Security Fundamentals](https://docs.microsoft.com/en-us/learn/certifications/exams/sc-900), waarin de basisprincipes van cybersecurity aan bod komen.
+1. **Je kennis uitbreiden**: Beveiligingsconcepten, aanbevolen werkwijzen en technologieën grondig begrijpen. Die kennis is waardevol nu bedreigingen veranderen. Het Microsoft-certificeringstraject voor beveiliging bevat bijvoorbeeld cursussen als [Basisprincipes van beveiliging](https://docs.microsoft.com/en-us/learn/certifications/exams/sc-900), waarin de basisprincipes van cybersecurity aan bod komen.
 
 2. **Je loopbaan bevorderen**: Je vaardigheden aantonen en aantrekkelijker worden voor functies op het gebied van beveiliging. Werkgevers waarderen professionals met Microsoft-beveiligingscertificeringen. De certificering [Microsoft Certified: Azure Security Engineer Associate](https://learn.microsoft.com/en-us/certifications/azure-security-engineer) bewijst je kennis van het beveiligen van Microsoft Azure-omgevingen, een belangrijke vaardigheid voor cloudbeveiliging.
 
@@ -44,7 +44,7 @@ ______
 
 Ga voor meer informatie naar de [pagina Microsoft Certified: Security, Compliance, and Identity Fundamentals](https://learn.microsoft.com/en-us/credentials/certifications/security-compliance-and-identity-fundamentals/).
 
-{{< figure src="microsoft-certified-fundamentals-badge.svg" alt="Microsoft Certified: Security, Compliance, and Identity Fundamentals" link="https://learn.microsoft.com/en-us/credentials/certifications/security-compliance-and-identity-fundamentals/" >}}
+{{< figure src="microsoft-certified-fundamentals-badge.svg" alt="Microsoft-certificeringsbadge: Microsoft Certified: Security, Compliance, and Identity Fundamentals" link="https://learn.microsoft.com/en-us/credentials/certifications/security-compliance-and-identity-fundamentals/" >}}
 
 #### Wat is het?
 
@@ -76,7 +76,7 @@ ______
 
 Ga voor meer informatie naar de [pagina Microsoft Certified: Azure Security Engineer Associate](https://learn.microsoft.com/en-us/credentials/certifications/azure-security-engineer/).
 
-{{< figure src="microsoft-certified-associate-badge.svg" alt="Microsoft Certified: Azure Security Engineer Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/azure-security-engineer/" >}}
+{{< figure src="microsoft-certified-associate-badge.svg" alt="Microsoft-certificeringsbadge: Microsoft Certified: Azure Security Engineer Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/azure-security-engineer/" >}}
 
 #### Wat is het?
 
@@ -108,7 +108,7 @@ ______
 
 Ga voor meer informatie naar de [pagina Microsoft Certified: Information Protection and Compliance Administrator Associate](https://learn.microsoft.com/en-us/credentials/certifications/information-protection-and-compliance-administrator/).
 
-{{< figure src="microsoft-certified-associate-badge.svg" alt="Microsoft Certified: Information Protection and Compliance Administrator Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/information-protection-and-compliance-administrator/" >}}
+{{< figure src="microsoft-certified-associate-badge.svg" alt="Microsoft-certificeringsbadge: Microsoft Certified: Information Protection and Compliance Administrator Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/information-protection-and-compliance-administrator/" >}}
 
 #### Wat is het?
 
@@ -140,7 +140,7 @@ ______
 
 [Meer informatie over Microsoft Certified: Security Operations Analyst Associate](https://learn.microsoft.com/en-us/credentials/certifications/security-operations-analyst/)
 
-{{< figure src="microsoft-certified-associate-badge.svg" alt="Microsoft Certified: Security Operations Analyst Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/security-operations-analyst/" >}}
+{{< figure src="microsoft-certified-associate-badge.svg" alt="Microsoft-certificeringsbadge: Microsoft Certified: Security Operations Analyst Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/security-operations-analyst/" >}}
 
 #### Wat is het?
 
@@ -172,7 +172,7 @@ ______
 
 [Meer informatie over Microsoft Certified: Identity and Access Administrator Associate](https://learn.microsoft.com/en-us/credentials/certifications/identity-and-access-administrator/)
 
-{{< figure src="microsoft-certified-associate-badge.svg" alt="Microsoft Certified: Identity and Access Administrator Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/identity-and-access-administrator/" >}}
+{{< figure src="microsoft-certified-associate-badge.svg" alt="Microsoft-certificeringsbadge: Microsoft Certified: Identity and Access Administrator Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/identity-and-access-administrator/" >}}
 
 #### Wat is het?
 
@@ -204,7 +204,7 @@ ______
 
 [Meer informatie over Microsoft Certified: Windows Server Hybrid Administrator Associate](https://learn.microsoft.com/en-us/credentials/certifications/windows-server-hybrid-administrator/)
 
-{{< figure src="microsoft-certified-associate-badge.svg" alt="Microsoft Certified: Windows Server Hybrid Administrator Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/windows-server-hybrid-administrator/" >}}
+{{< figure src="microsoft-certified-associate-badge.svg" alt="Microsoft-certificeringsbadge: Microsoft Certified: Windows Server Hybrid Administrator Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/windows-server-hybrid-administrator/" >}}
 
 #### Wat is het?
 
@@ -236,7 +236,7 @@ ______
 
 [Meer informatie over Microsoft Certified: Cybersecurity Architect Expert](https://learn.microsoft.com/en-us/credentials/certifications/cybersecurity-architect-expert/)
 
-{{< figure src="microsoft-certified-expert-badge.svg" alt="Microsoft Certified: Cybersecurity Architect Expert" link="https://learn.microsoft.com/en-us/credentials/certifications/cybersecurity-architect-expert/" >}}
+{{< figure src="microsoft-certified-expert-badge.svg" alt="Microsoft-certificeringsbadge: Microsoft Certified: Cybersecurity Architect Expert" link="https://learn.microsoft.com/en-us/credentials/certifications/cybersecurity-architect-expert/" >}}
 
 #### Wat is het?
 

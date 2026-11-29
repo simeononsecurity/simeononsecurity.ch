@@ -1,7 +1,7 @@
 ---
 title: "Construiește-ți viitorul în securitate cibernetică"
 date: 2023-12-12
-lastmod: 2026-11-12
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: "Află despre traseul certificărilor de securitate Microsoft și cum te ajută aceste acreditări într-o carieră în securitate cibernetică."
@@ -26,7 +26,7 @@ ______
 
 **Angajamentul Microsoft pentru securitate** se reflectă în programele sale de certificare. Acestea răspund cererii tot mai mari de specialiști în securitate cibernetică din numeroase sectoare. Obținând aceste certificări, poți:
 
-1. **Să-ți extinzi cunoștințele**: Înțelege în profunzime conceptele de securitate, practicile recomandate și tehnologiile. Aceste cunoștințe sunt valoroase pe măsură ce amenințările evoluează. De exemplu, traseul de certificare Microsoft include cursuri precum [Security Fundamentals](https://docs.microsoft.com/en-us/learn/certifications/exams/sc-900), care prezintă principiile de bază ale securității cibernetice.
+1. **Să-ți extinzi cunoștințele**: Înțelege în profunzime conceptele de securitate, practicile recomandate și tehnologiile. Aceste cunoștințe sunt valoroase pe măsură ce amenințările evoluează. De exemplu, traseul de certificare Microsoft include cursuri precum [Noțiuni fundamentale de securitate](https://docs.microsoft.com/en-us/learn/certifications/exams/sc-900), care prezintă principiile de bază ale securității cibernetice.
 
 2. **Să-ți dezvolți cariera**: Validează-ți competențele și devino un candidat mai atractiv pentru roluri din domeniul securității. Angajatorii apreciază specialiștii cu certificări de securitate Microsoft. Certificarea [Microsoft Certified: Azure Security Engineer Associate](https://learn.microsoft.com/en-us/certifications/azure-security-engineer) demonstrează competența de a securiza mediile Microsoft Azure, o abilitate importantă pentru securitatea cloud.
 
@@ -44,7 +44,7 @@ ______
 
 Pentru detalii, vizitează [pagina Microsoft Certified: Security, Compliance, and Identity Fundamentals](https://learn.microsoft.com/en-us/credentials/certifications/security-compliance-and-identity-fundamentals/).
 
-{{< figure src="microsoft-certified-fundamentals-badge.svg" alt="Microsoft Certified: Security, Compliance, and Identity Fundamentals" link="https://learn.microsoft.com/en-us/credentials/certifications/security-compliance-and-identity-fundamentals/" >}}
+{{< figure src="microsoft-certified-fundamentals-badge.svg" alt="Insignă de certificare Microsoft: Microsoft Certified: Security, Compliance, and Identity Fundamentals" link="https://learn.microsoft.com/en-us/credentials/certifications/security-compliance-and-identity-fundamentals/" >}}
 
 #### Ce este?
 
@@ -76,7 +76,7 @@ ______
 
 Pentru mai multe informații, vizitează [pagina Microsoft Certified: Azure Security Engineer Associate](https://learn.microsoft.com/en-us/credentials/certifications/azure-security-engineer/).
 
-{{< figure src="microsoft-certified-associate-badge.svg" alt="Microsoft Certified: Azure Security Engineer Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/azure-security-engineer/" >}}
+{{< figure src="microsoft-certified-associate-badge.svg" alt="Insignă de certificare Microsoft: Microsoft Certified: Azure Security Engineer Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/azure-security-engineer/" >}}
 
 #### Ce este?
 
@@ -108,7 +108,7 @@ ______
 
 Pentru mai multe informații, vizitează [pagina Microsoft Certified: Information Protection and Compliance Administrator Associate](https://learn.microsoft.com/en-us/credentials/certifications/information-protection-and-compliance-administrator/).
 
-{{< figure src="microsoft-certified-associate-badge.svg" alt="Microsoft Certified: Information Protection and Compliance Administrator Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/information-protection-and-compliance-administrator/" >}}
+{{< figure src="microsoft-certified-associate-badge.svg" alt="Insignă de certificare Microsoft: Microsoft Certified: Information Protection and Compliance Administrator Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/information-protection-and-compliance-administrator/" >}}
 
 #### Ce este?
 
@@ -140,7 +140,7 @@ ______
 
 [Află mai multe despre Microsoft Certified: Security Operations Analyst Associate](https://learn.microsoft.com/en-us/credentials/certifications/security-operations-analyst/)
 
-{{< figure src="microsoft-certified-associate-badge.svg" alt="Microsoft Certified: Security Operations Analyst Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/security-operations-analyst/" >}}
+{{< figure src="microsoft-certified-associate-badge.svg" alt="Insignă de certificare Microsoft: Microsoft Certified: Security Operations Analyst Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/security-operations-analyst/" >}}
 
 #### Ce este?
 
@@ -172,7 +172,7 @@ ______
 
 [Află mai multe despre Microsoft Certified: Identity and Access Administrator Associate](https://learn.microsoft.com/en-us/credentials/certifications/identity-and-access-administrator/)
 
-{{< figure src="microsoft-certified-associate-badge.svg" alt="Microsoft Certified: Identity and Access Administrator Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/identity-and-access-administrator/" >}}
+{{< figure src="microsoft-certified-associate-badge.svg" alt="Insignă de certificare Microsoft: Microsoft Certified: Identity and Access Administrator Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/identity-and-access-administrator/" >}}
 
 #### Ce este?
 
@@ -204,7 +204,7 @@ ______
 
 [Află mai multe despre Microsoft Certified: Windows Server Hybrid Administrator Associate](https://learn.microsoft.com/en-us/credentials/certifications/windows-server-hybrid-administrator/)
 
-{{< figure src="microsoft-certified-associate-badge.svg" alt="Microsoft Certified: Windows Server Hybrid Administrator Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/windows-server-hybrid-administrator/" >}}
+{{< figure src="microsoft-certified-associate-badge.svg" alt="Insignă de certificare Microsoft: Microsoft Certified: Windows Server Hybrid Administrator Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/windows-server-hybrid-administrator/" >}}
 
 #### Ce este?
 
@@ -236,7 +236,7 @@ ______
 
 [Află mai multe despre Microsoft Certified: Cybersecurity Architect Expert](https://learn.microsoft.com/en-us/credentials/certifications/cybersecurity-architect-expert/)
 
-{{< figure src="microsoft-certified-expert-badge.svg" alt="Microsoft Certified: Cybersecurity Architect Expert" link="https://learn.microsoft.com/en-us/credentials/certifications/cybersecurity-architect-expert/" >}}
+{{< figure src="microsoft-certified-expert-badge.svg" alt="Insignă de certificare Microsoft: Microsoft Certified: Cybersecurity Architect Expert" link="https://learn.microsoft.com/en-us/credentials/certifications/cybersecurity-architect-expert/" >}}
 
 #### Ce este?
 

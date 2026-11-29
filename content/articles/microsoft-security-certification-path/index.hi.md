@@ -1,7 +1,7 @@
 ---
 title: "साइबर सुरक्षा में अपना भविष्य बनाएं"
 date: 2023-12-12
-lastmod: 2026-11-12
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: "Microsoft के सुरक्षा प्रमाणन मार्ग के बारे में जानें और समझें कि ये प्रमाणपत्र साइबर सुरक्षा करियर में कैसे मदद करते हैं।"
@@ -26,7 +26,7 @@ ______
 
 Microsoft की **सुरक्षा के प्रति प्रतिबद्धता** उसके प्रमाणन कार्यक्रमों में दिखती है। ये प्रमाणपत्र अलग-अलग उद्योगों में साइबर सुरक्षा विशेषज्ञों की बढ़ती मांग को पूरा करते हैं। इन्हें पाने से आप:
 
-1. **अपना ज्ञान बढ़ा सकते हैं**: सुरक्षा अवधारणाओं, सुझाए गए तरीकों और तकनीकों को गहराई से समझें। खतरे बदलते रहते हैं, इसलिए यह ज्ञान उपयोगी है। उदाहरण के लिए, Microsoft सुरक्षा प्रमाणन मार्ग में [Security Fundamentals](https://docs.microsoft.com/en-us/learn/certifications/exams/sc-900) जैसे पाठ्यक्रम हैं, जो साइबर सुरक्षा के मूल सिद्धांत समझाते हैं।
+1. **अपना ज्ञान बढ़ा सकते हैं**: सुरक्षा अवधारणाओं, सुझाए गए तरीकों और तकनीकों को गहराई से समझें। खतरे बदलते रहते हैं, इसलिए यह ज्ञान उपयोगी है। उदाहरण के लिए, Microsoft सुरक्षा प्रमाणन मार्ग में [सुरक्षा की बुनियादी बातें](https://docs.microsoft.com/en-us/learn/certifications/exams/sc-900) जैसे पाठ्यक्रम हैं, जो साइबर सुरक्षा के मूल सिद्धांत समझाते हैं।
 
 2. **करियर आगे बढ़ा सकते हैं**: अपने कौशल प्रमाणित करें और सुरक्षा से जुड़ी भूमिकाओं के लिए बेहतर उम्मीदवार बनें। नियोक्ता Microsoft सुरक्षा प्रमाणपत्र वाले पेशेवरों को महत्व देते हैं। [Microsoft Certified: Azure Security Engineer Associate](https://learn.microsoft.com/en-us/certifications/azure-security-engineer) प्रमाणपत्र Microsoft Azure वातावरण सुरक्षित करने में आपकी विशेषज्ञता दिखाता है, जो क्लाउड सुरक्षा का महत्वपूर्ण कौशल है।
 
@@ -44,7 +44,7 @@ ______
 
 अधिक जानकारी के लिए [Microsoft Certified: Security, Compliance, and Identity Fundamentals पृष्ठ](https://learn.microsoft.com/en-us/credentials/certifications/security-compliance-and-identity-fundamentals/) देखें।
 
-{{< figure src="microsoft-certified-fundamentals-badge.svg" alt="Microsoft Certified: Security, Compliance, and Identity Fundamentals" link="https://learn.microsoft.com/en-us/credentials/certifications/security-compliance-and-identity-fundamentals/" >}}
+{{< figure src="microsoft-certified-fundamentals-badge.svg" alt="Microsoft प्रमाणन बैज: Microsoft Certified: Security, Compliance, and Identity Fundamentals" link="https://learn.microsoft.com/en-us/credentials/certifications/security-compliance-and-identity-fundamentals/" >}}
 
 #### यह क्या है?
 
@@ -76,7 +76,7 @@ ______
 
 अधिक जानकारी के लिए [Microsoft Certified: Azure Security Engineer Associate पृष्ठ](https://learn.microsoft.com/en-us/credentials/certifications/azure-security-engineer/) देखें।
 
-{{< figure src="microsoft-certified-associate-badge.svg" alt="Microsoft Certified: Azure Security Engineer Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/azure-security-engineer/" >}}
+{{< figure src="microsoft-certified-associate-badge.svg" alt="Microsoft प्रमाणन बैज: Microsoft Certified: Azure Security Engineer Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/azure-security-engineer/" >}}
 
 #### यह क्या है?
 
@@ -108,7 +108,7 @@ ______
 
 अधिक जानकारी के लिए [Microsoft Certified: Information Protection and Compliance Administrator Associate पृष्ठ](https://learn.microsoft.com/en-us/credentials/certifications/information-protection-and-compliance-administrator/) देखें।
 
-{{< figure src="microsoft-certified-associate-badge.svg" alt="Microsoft Certified: Information Protection and Compliance Administrator Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/information-protection-and-compliance-administrator/" >}}
+{{< figure src="microsoft-certified-associate-badge.svg" alt="Microsoft प्रमाणन बैज: Microsoft Certified: Information Protection and Compliance Administrator Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/information-protection-and-compliance-administrator/" >}}
 
 #### यह क्या है?
 
@@ -140,7 +140,7 @@ ______
 
 [Microsoft Certified: Security Operations Analyst Associate के बारे में जानें](https://learn.microsoft.com/en-us/credentials/certifications/security-operations-analyst/)
 
-{{< figure src="microsoft-certified-associate-badge.svg" alt="Microsoft Certified: Security Operations Analyst Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/security-operations-analyst/" >}}
+{{< figure src="microsoft-certified-associate-badge.svg" alt="Microsoft प्रमाणन बैज: Microsoft Certified: Security Operations Analyst Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/security-operations-analyst/" >}}
 
 #### यह क्या है?
 
@@ -172,7 +172,7 @@ ______
 
 [Microsoft Certified: Identity and Access Administrator Associate के बारे में जानें](https://learn.microsoft.com/en-us/credentials/certifications/identity-and-access-administrator/)
 
-{{< figure src="microsoft-certified-associate-badge.svg" alt="Microsoft Certified: Identity and Access Administrator Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/identity-and-access-administrator/" >}}
+{{< figure src="microsoft-certified-associate-badge.svg" alt="Microsoft प्रमाणन बैज: Microsoft Certified: Identity and Access Administrator Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/identity-and-access-administrator/" >}}
 
 #### यह क्या है?
 
@@ -204,7 +204,7 @@ ______
 
 [Microsoft Certified: Windows Server Hybrid Administrator Associate के बारे में जानें](https://learn.microsoft.com/en-us/credentials/certifications/windows-server-hybrid-administrator/)
 
-{{< figure src="microsoft-certified-associate-badge.svg" alt="Microsoft Certified: Windows Server Hybrid Administrator Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/windows-server-hybrid-administrator/" >}}
+{{< figure src="microsoft-certified-associate-badge.svg" alt="Microsoft प्रमाणन बैज: Microsoft Certified: Windows Server Hybrid Administrator Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/windows-server-hybrid-administrator/" >}}
 
 #### यह क्या है?
 
@@ -236,7 +236,7 @@ ______
 
 [Microsoft Certified: Cybersecurity Architect Expert के बारे में जानें](https://learn.microsoft.com/en-us/credentials/certifications/cybersecurity-architect-expert/)
 
-{{< figure src="microsoft-certified-expert-badge.svg" alt="Microsoft Certified: Cybersecurity Architect Expert" link="https://learn.microsoft.com/en-us/credentials/certifications/cybersecurity-architect-expert/" >}}
+{{< figure src="microsoft-certified-expert-badge.svg" alt="Microsoft प्रमाणन बैज: Microsoft Certified: Cybersecurity Architect Expert" link="https://learn.microsoft.com/en-us/credentials/certifications/cybersecurity-architect-expert/" >}}
 
 #### यह क्या है?
 
