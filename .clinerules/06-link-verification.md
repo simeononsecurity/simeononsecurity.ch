@@ -157,6 +157,11 @@ verified canonical pages. Attribute memory-fit estimates to their original sourc
 when exact model-file revisions or runtime settings are unavailable. Keep those
 estimates separate from independently checked benchmark results.
 
+When a user asks about a video's description and comments, read both on the
+public video. Record how many comments and replies were available at the time.
+Link a reader question or owner report to its comment permalink, then check
+performance figures against the original test before comparing configurations.
+
 ## Research Metrics and Experimental Variants
 
 For research-based articles, inspect the methods and appendices before converting
