@@ -1,7 +1,7 @@
 ---
 title: "Promovarea examenelor CompTIA A+: Sfaturi și strategii"
 date: 2023-02-24
-lastmod: 2026-11-24
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: "Obțineți sfaturi și strategii de specialitate pentru a trece examenele CompTIA A+, inclusiv acronimele esențiale, cunoștințe despre echipamente și proceduri comune de depanare."
@@ -93,7 +93,7 @@ Una dintre cele mai bune modalități de a vă pregăti pentru examenele CompTIA
 
 Există o varietate de resurse online disponibile care oferă examene practice pentru examenele CompTIA A+. Unele opțiuni populare includ:
 
-- [**SimeonOnSecurity's A Plus Practice Test**](https://simeononsecurity.com/a-plus-practice-test)
+- [**Test de antrenament A Plus de la SimeonOnSecurity**](https://simeononsecurity.com/a-plus-practice-test)
 - [**CertMaster Practice de la CompTIA**](https://www.comptia.org/training/certmaster-practice/a) CertMaster Practice oferă o serie de examene practice și teste care sunt concepute pentru a vă ajuta să vă pregătiți pentru examenul real.
 - [**ExamCompass**](https://www.examcompass.com/) ExamCompass oferă o serie de examene practice gratuite pentru examenele CompTIA A+, precum și pentru alte certificări IT.
 - [**Udemy**](https://www.udemy.com/) Udemy oferă o varietate de cursuri plătite și examene practice pentru examenele CompTIA A+.

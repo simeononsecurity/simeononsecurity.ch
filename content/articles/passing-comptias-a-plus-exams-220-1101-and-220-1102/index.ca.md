@@ -1,7 +1,7 @@
 ---
 title: "Com aprovar els exàmens A+ de CompTIA: consells i estratègies"
 date: 2023-02-24
-lastmod: 2026-11-24
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: "Consells i estratègies per aprovar els exàmens A+ de CompTIA, amb sigles essencials, coneixements d'equipament i procediments habituals de resolució de problemes."
@@ -88,7 +88,7 @@ La pràctica reforça els conceptes de l'examen i ajuda a recordar-los durant la
 
 Les proves pràctiques ajuden a detectar mancances, millorar les tècniques d'examen i familiaritzar-se amb el format. Alguns recursos coneguts són:
 
-- [**SimeonOnSecurity's A Plus Practice Test**](https://simeononsecurity.com/a-plus-practice-test)
+- [**Prova pràctica d’A Plus de SimeonOnSecurity**](https://simeononsecurity.com/a-plus-practice-test)
 - [**CertMaster Practice de CompTIA**](https://www.comptia.org/training/certmaster-practice/a): ofereix proves i qüestionaris per preparar l'examen real.
 - [**ExamCompass**](https://www.examcompass.com/): ofereix proves gratuïtes de CompTIA A+ i d'altres certificacions de TI.
 - [**Udemy**](https://www.udemy.com/): ofereix cursos de pagament i proves pràctiques per als exàmens CompTIA A+.
