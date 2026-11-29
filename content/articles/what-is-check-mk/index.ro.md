@@ -1,7 +1,7 @@
 ---
 title: "CheckMK: O soluție completă de monitorizare pentru un management eficient al infrastructurii IT"
 date: 2023-06-08
-lastmod: 2026-11-14
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: "Explorați caracteristicile, beneficiile și cazurile de utilizare ale CheckMK, o soluție completă de monitorizare pentru gestionarea proactivă a infrastructurii IT."
@@ -90,9 +90,9 @@ Duceți eforturile de monitorizare la nivelul următor cu CheckMK și experiment
 
 ## Referințe
 
-1. [CheckMK Official Website](https://checkmk.com)
-2. [CheckMK Documentation](https://checkmk.com/documentation)
-3. [Download CheckMK](https://checkmk.com/download)
+1. [Site-ul oficial CheckMK](https://checkmk.com)
+2. [Documentația CheckMK](https://checkmk.com/documentation)
+3. [Descărcați CheckMK](https://checkmk.com/download)
 4. [Amazon Web Services (AWS)](https://aws.amazon.com)
 5. [Microsoft Azure](https://azure.microsoft.com)
 6. [Google Cloud Platform (GCP)](https://cloud.google.com)

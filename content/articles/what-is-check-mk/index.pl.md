@@ -1,6 +1,7 @@
 ---
 title: "CheckMK: Kompleksowe rozwiązanie monitorujące do efektywnego zarządzania infrastrukturą IT"
 date: 2023-06-08
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: "Poznaj funkcje, korzyści i przypadki użycia CheckMK, kompleksowego rozwiązania monitorującego do proaktywnego zarządzania infrastrukturą IT."
@@ -89,9 +90,9 @@ Przenieś swoje wysiłki w zakresie monitorowania na wyższy poziom dzięki Chec
 
 ## Referencje
 
-1. [CheckMK Official Website](https://checkmk.com)
-2. [CheckMK Documentation](https://checkmk.com/documentation)
-3. [Download CheckMK](https://checkmk.com/download)
+1. [Oficjalna strona CheckMK](https://checkmk.com)
+2. [Dokumentacja CheckMK](https://checkmk.com/documentation)
+3. [Pobierz CheckMK](https://checkmk.com/download)
 4. [Amazon Web Services (AWS)](https://aws.amazon.com)
 5. [Microsoft Azure](https://azure.microsoft.com)
 6. [Google Cloud Platform (GCP)](https://cloud.google.com)
