@@ -1,12 +1,12 @@
 ---
 title: "Is 16 GB VRAM genoeg voor serieus lokaal LLM-werk?"
 date: 2026-10-07
-lastmod: 2026-11-13
+lastmod: 2026-11-28
 toc: true
 draft: false
 description: "Bepaal de omvang van een lokale LLM-configuratie met 16 GB op basis van modelgewichten, KV-cache en promptverwerking. Vergelijk geheugenbudgetten, GPU-bandbreedte en eigendomskosten voor Qwen3.8 27B."
 genre: ["Lokale AI", "Computerhardware", "Zelfgehoste AI"]
-tags: ["16GB VRAM", "lokale LLM", "lokale AI", "Qwen3.8 27B", "GSQ-RCO", "kwantisatie", "KV-cache", "contextvenster", "RTX 5060 Ti", "RX 9060 XT", "RX 9070", "RX 9070 XT", "llama.cpp", "promptverwerking", "prefill", "inferentiesnelheid", "codeeragenten", "multi-tokenvoorspelling", "unified memory", "GPU-bandbreedte", "GPU-koopgids", "AI-hostingkosten"]
+tags: ["16GB VRAM", "lokale LLM", "lokale AI", "Qwen3.8 27B", "GSQ-RCO", "kwantisatie", "KV-cache", "contextvenster", "RTX 5060 Ti", "RX 9060 XT", "RX 9070", "RX 9070 XT", "llama.cpp", "promptverwerking", "voorbewerking van de prompt", "inferentiesnelheid", "codeeragenten", "multi-tokenvoorspelling", "gedeeld geheugen", "GPU-bandbreedte", "GPU-koopgids", "AI-hostingkosten"]
 cover: "/img/cover/16gb-vram-local-llm-workspace-illustration.webp"
 coverAlt: "Geïllustreerd desktop-GPU-werkstation met abstracte grafieken en een neuraal netwerk op de monitor"
 coverCaption: "Illustratie, geen benchmarkresultaat"
@@ -47,7 +47,7 @@ Kwantisatie slaat gewichten met minder bits op. De [Qwen3.8 27B-bestandstabel va
 
 De [GSQ-RCO-modelkaart van ISTA-DASLab](https://huggingface.co/ISTA-DASLab/Qwen3.8-27B-GSQ-RCO-GGUF) vermeldt IQ3_S op 11.8 GB. De methode geeft verschillende tensors binnen een groottebudget verschillende precisies. De optionele MTP-versie voegt ongeveer 0.35 GB toe. De visionprojector voegt ongeveer 0.9 GB toe.
 
-| Gepubliceerde benchmark | BF16 / IQ3_S-score |
+| Gepubliceerde benchmark | BF16 / IQ3_S-resultaat |
 |---|---|
 | AIME25 | 100.00 / 100.00 |
 | LiveCodeBench v6 | 85.71 / 85.71 |
@@ -62,9 +62,9 @@ De KV-cache bewaart attention-sleutels en -waarden voor al verwerkte tokens. Je 
 De [configuratie van Qwen](https://huggingface.co/Qwen/Qwen3.8-27B/blob/main/config.json) specificeert 64 lagen, volledige attention bij elke vierde laag, vier KV-heads en een headdimensie van 256. Voor de 16 lagen met volledige attention zijn de berekende FP16-cachekosten:
 
 ```text
-16 layers × 4 KV heads × 256 elements × 2 (K and V) × 2 bytes
-= 65,536 bytes per token
-= 64 KiB per token
+16 lagen × 4 KV-koppen × 256 elementen × 2 (K en V) × 2 bytes
+= 65.536 bytes per gegenereerd token
+= 64 KiB per gegenereerd token
 ```
 
 Deze berekening sluit recurrente toestand, uitlijning, tijdelijke buffers en allocaties voor speculatieve decoding uit. Andere architecturen vragen andere berekeningen.
@@ -167,11 +167,11 @@ Controleer bij laptops het exacte SKU, toegewezen geheugen, GPU-vermogenslimiet 
 Eigendom loont financieel wanneer vermeden hostingkosten hoger zijn dan bedrijfskosten en de aankoop terugverdienen. Begin met een voorbeeld voor alleen output: een kaart van $789, 35 outputtokens/s, 180W tijdens generatie, elektriciteit van $0.18/kWh en $2.95 per miljoen gehoste outputtokens. Dit zijn illustratieve invoerwaarden. Vervang ze door je aankoopofferte, gemeten vermogen, elektriciteitstarief en providerprijzen.
 
 ```text
-Hours per million output tokens = 1,000,000 ÷ 35 ÷ 3,600 = 7.94
-Electricity per million = 7.94 × 0.180 kW × $0.18/kWh = $0.257
-Savings per million = $2.95 - $0.257 = $2.693
-Break-even output = $789 ÷ $2.693 = 293 million tokens
-Continuous generation time = 293 × 7.94 ÷ 24 = about 97 days
+Uren per miljoen uitvoertokens = 1,000,000 ÷ 35 ÷ 3,600 = 7.94
+Elektriciteit per miljoen = 7.94 × 0.180 kW × $0.18/kWh = $0.257
+Besparing per miljoen = $2.95 - $0.257 = $2.693
+Uitvoer tot het omslagpunt = $789 ÷ $2.693 = 293 million tokens
+Tijd voor continue generatie = 293 × 7.94 ÷ 24 = about 97 days
 ```
 
 Bij acht uur ononderbroken generatie per dag duurt dezelfde berekening ongeveer 291 dagen. Acht uur met een geopende assistent verschilt van acht uur tokens genereren.
@@ -190,7 +190,7 @@ Twee kaarten van 16GB vereisen expliciete runtimeondersteuning. Ze worden geen t
 |---|---|
 | Lagen verdelen | Verschillende lagen bezetten verschillende apparaten |
 | Tensor- of rijverdeling | Werk binnen lagen voegt communicatie toe |
-| CPU plus GPU | Meer capaciteit met een ander latentieprofiel |
+| CPU en GPU | Meer capaciteit met een ander latentieprofiel |
 
 Een tweede kaart verdient aandacht wanneer moederbord, voeding, koeling en backend het plan al ondersteunen. Vergelijk de volledige systeemkosten met één grotere GPU. De [hardwaregids voor 32GB Qwen](/articles/32gb-vram-qwen-27b-hardware-guide/) behandelt deze alternatieven.
 

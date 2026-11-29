@@ -1,12 +1,12 @@
 ---
 title: "¿Son suficientes 16GB de VRAM para trabajar en serio con LLM locales?"
 date: 2026-10-07
-lastmod: 2026-10-10
+lastmod: 2026-11-28
 toc: true
 draft: false
 description: "Dimensiona una configuración de LLM local de 16GB según los pesos del modelo, la caché KV y el procesamiento de prompts. Compara los presupuestos de memoria, el ancho de banda de GPU y el coste de propiedad de Qwen3.8 27B."
 genre: ["IA local", "Hardware informático", "IA autoalojada"]
-tags: ["VRAM de 16GB", "LLM local", "IA local", "Qwen3.8 27B", "GSQ-RCO", "cuantización", "caché KV", "ventana de contexto", "RTX 5060 Ti", "RX 9060 XT", "RX 9070", "RX 9070 XT", "llama.cpp", "procesamiento de prompts", "prefill", "velocidad de inferencia", "agentes de código", "predicción de varios tokens", "memoria unificada", "ancho de banda de GPU", "guía de compra de GPU", "costes de hosting de IA"]
+tags: ["VRAM de 16GB", "LLM local", "IA local", "Qwen3.8 27B", "GSQ-RCO", "cuantización", "caché KV", "ventana de contexto", "RTX 5060 Ti", "RX 9060 XT", "RX 9070", "RX 9070 XT", "llama.cpp", "procesamiento de prompts", "preprocesamiento del prompt", "velocidad de inferencia", "agentes de código", "predicción de varios tokens", "memoria unificada", "ancho de banda de GPU", "guía de compra de GPU", "costes de hosting de IA"]
 cover: "/img/cover/16gb-vram-local-llm-workspace-illustration.webp"
 coverAlt: "Estación de trabajo con GPU de escritorio, gráficos abstractos y una red neuronal en el monitor"
 coverCaption: "Ilustración, no resultado de benchmark"
@@ -62,9 +62,9 @@ La caché KV guarda las claves y valores de atención de los tokens ya procesado
 La [configuración de Qwen](https://huggingface.co/Qwen/Qwen3.8-27B/blob/main/config.json) especifica 64 capas, atención completa cada cuarta capa, cuatro cabezas KV y una dimensión de cabeza de 256. Para esas 16 capas de atención completa, el coste FP16 calculado es:
 
 ```text
-16 layers × 4 KV heads × 256 elements × 2 (K and V) × 2 bytes
-= 65,536 bytes per token
-= 64 KiB per token
+16 capas × 4 cabezas KV × 256 elementos × 2 (K y V) × 2 bytes
+= 65.536 bytes por token
+= 64 KiB por token
 ```
 
 Este cálculo excluye el estado recurrente, la alineación, los buffers temporales y las asignaciones de decodificación especulativa. Otras arquitecturas requieren cálculos diferentes.
@@ -167,11 +167,11 @@ En portátiles, comprueba el SKU exacto, la memoria dedicada, el límite de pote
 La propiedad compensa económicamente cuando los cargos de hosting evitados superan los costes de operación y recuperan la compra del hardware. Empieza con un ejemplo solo de salida: tarjeta de $789, 35 tokens de salida/s, 180W durante la generación, electricidad a $0.18/kWh y $2.95 por millón de tokens de salida alojados. Son datos ilustrativos. Sustitúyelos por tu precio, potencia medida, tarifa eléctrica y precios del proveedor.
 
 ```text
-Hours per million output tokens = 1,000,000 ÷ 35 ÷ 3,600 = 7.94
-Electricity per million = 7.94 × 0.180 kW × $0.18/kWh = $0.257
-Savings per million = $2.95 - $0.257 = $2.693
-Break-even output = $789 ÷ $2.693 = 293 million tokens
-Continuous generation time = 293 × 7.94 ÷ 24 = about 97 days
+Horas por millón de tokens de salida = 1,000,000 ÷ 35 ÷ 3,600 = 7.94
+Electricidad por millón = 7.94 × 0.180 kW × $0.18/kWh = $0.257
+Ahorro por millón = $2.95 - $0.257 = $2.693
+Salida hasta el punto de equilibrio = $789 ÷ $2.693 = 293 million tokens
+Tiempo de generación continua = 293 × 7.94 ÷ 24 = about 97 days
 ```
 
 Con ocho horas de generación ininterrumpida al día, el mismo cálculo tarda unos 291 días. Ocho horas con un asistente abierto no equivalen a ocho horas generando tokens.

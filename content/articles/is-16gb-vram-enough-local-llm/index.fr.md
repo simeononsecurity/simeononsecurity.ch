@@ -1,12 +1,12 @@
 ---
 title: "16 Go de VRAM suffisent-ils pour un travail LLM local sérieux ?"
 date: 2026-10-07
-lastmod: 2026-10-10
+lastmod: 2026-11-28
 toc: true
 draft: false
 description: "Dimensionnez une configuration LLM locale de 16 Go autour des poids du modèle, du cache KV et du traitement des prompts. Comparez les budgets mémoire, la bande passante GPU et les coûts de possession de Qwen3.8 27B."
 genre: ["IA locale", "Matériel informatique", "IA auto-hébergée"]
-tags: ["16GB VRAM", "LLM local", "IA locale", "Qwen3.8 27B", "GSQ-RCO", "quantification", "cache KV", "fenêtre de contexte", "RTX 5060 Ti", "RX 9060 XT", "RX 9070", "RX 9070 XT", "llama.cpp", "traitement des prompts", "prefill", "vitesse d'inférence", "agents de codage", "prédiction multi-token", "mémoire unifiée", "bande passante GPU", "guide d'achat GPU", "coûts d'hébergement IA"]
+tags: ["16GB VRAM", "LLM local", "IA locale", "Qwen3.8 27B", "GSQ-RCO", "quantification", "cache KV", "fenêtre de contexte", "RTX 5060 Ti", "RX 9060 XT", "RX 9070", "RX 9070 XT", "llama.cpp", "traitement des prompts", "prétraitement du prompt", "vitesse d'inférence", "agents de codage", "prédiction multi-token", "mémoire unifiée", "bande passante GPU", "guide d'achat GPU", "coûts d'hébergement IA"]
 cover: "/img/cover/16gb-vram-local-llm-workspace-illustration.webp"
 coverAlt: "Station de travail GPU de bureau illustrée, avec des graphiques abstraits et un réseau neuronal sur le moniteur"
 coverCaption: "Illustration, pas un résultat de benchmark"
@@ -62,9 +62,9 @@ Le cache KV stocke les clés et les valeurs d'attention des tokens déjà trait�
 La [configuration de Qwen](https://huggingface.co/Qwen/Qwen3.8-27B/blob/main/config.json) indique 64 couches, une attention complète à chaque quatrième couche, quatre têtes KV et une dimension de tête de 256. Pour ces 16 couches à attention complète, le coût calculé du cache FP16 est :
 
 ```text
-16 layers × 4 KV heads × 256 elements × 2 (K and V) × 2 bytes
-= 65,536 bytes per token
-= 64 KiB per token
+16 couches × 4 têtes KV × 256 éléments × 2 (K et V) × 2 octets
+= 65 536 octets par jeton
+= 64 KiB par jeton
 ```
 
 Ce calcul exclut l'état récurrent, l'alignement, les tampons temporaires et les allocations du décodage spéculatif. Les autres architectures nécessitent des calculs différents.
@@ -167,11 +167,11 @@ Pour les ordinateurs portables, vérifiez le SKU exact du fabricant, la mémoire
 La possession devient rentable lorsque les frais d'hébergement évités dépassent les coûts d'exploitation et remboursent l'achat du matériel. Commencez par un exemple limité à la sortie : une carte à 789 $, 35 tokens de sortie/s, 180 W pendant la génération, 0,18 $/kWh d'électricité et 2,95 $ par million de tokens de sortie hébergés. Ces valeurs sont illustratives. Remplacez-les par votre devis, votre puissance mesurée, votre tarif d'électricité et les prix du fournisseur.
 
 ```text
-Hours per million output tokens = 1,000,000 ÷ 35 ÷ 3,600 = 7.94
-Electricity per million = 7.94 × 0.180 kW × $0.18/kWh = $0.257
-Savings per million = $2.95 - $0.257 = $2.693
-Break-even output = $789 ÷ $2.693 = 293 million tokens
-Continuous generation time = 293 × 7.94 ÷ 24 = about 97 days
+Heures par million de jetons générés = 1,000,000 ÷ 35 ÷ 3,600 = 7.94
+Électricité par million = 7.94 × 0.180 kW × $0.18/kWh = $0.257
+Économies par million = $2.95 - $0.257 = $2.693
+Volume généré au seuil de rentabilité = $789 ÷ $2.693 = 293 million tokens
+Durée de génération continue = 293 × 7.94 ÷ 24 = about 97 days
 ```
 
 Avec huit heures de génération ininterrompue par jour, le même calcul prend environ 291 jours. Huit heures avec un assistant ouvert diffèrent de huit heures à générer des tokens.
@@ -192,7 +192,7 @@ Deux cartes de 16GB nécessitent une prise en charge explicite du runtime. Elles
 | Répartition tensorielle ou par lignes | Le travail dans les couches ajoute des communications |
 | CPU et GPU | Plus de capacité avec un profil de latence différent |
 
-Une seconde carte mérite l'étude lorsque votre carte mère, votre alimentation, votre refroidissement et votre backend prennent déjà en charge le plan. Comparez le coût complet du système avec un GPU unique plus grand. Le [guide matériel Qwen 32GB](/articles/32gb-vram-qwen-27b-hardware-guide/) couvre ces options.
+Une seconde carte mérite l'étude lorsque votre carte mère, votre alimentation, votre refroidissement et votre backend prennent déjà en charge le plan. Comparez le coût complet du système avec un GPU unique plus grand. Le [32 Go de VRAM pour Qwen 27B : guide du matériel IA local pour octobre 2026](/articles/32gb-vram-qwen-27b-hardware-guide/) couvre ces options.
 
 ## Dépannage et prochaines étapes
 
@@ -200,4 +200,4 @@ Si le chargement échoue, réduisez le contexte et inspectez les allocations. Si
 
 Enregistrez un test reproductible contenant vos instructions habituelles, vos fichiers et vos sorties d'outils. Notez la révision du modèle, la version du runtime, la précision du cache, le contexte occupé, la mémoire maximale, la latence du premier token, la vitesse de decode et la réussite de la tâche. Répétez le test près de la session la plus longue attendue.
 
-Utilisez le [guide des modèles locaux et du contexte](/articles/local-ai-model-gpu-context-guide/) pour comparer des alternatives plus petites. Choisissez le plus petit modèle qui atteint vos exigences de qualité, puis réservez assez de mémoire pour la tâche complète. Dans ces conditions, 16GB constituent une cible utile pour une station de travail.
+Utilisez le [Quel modèle d'IA local devriez-vous exécuter ? Guide GPU, contexte et programmation pour octobre 2026](/articles/local-ai-model-gpu-context-guide/) pour comparer des alternatives plus petites. Choisissez le plus petit modèle qui atteint vos exigences de qualité, puis réservez assez de mémoire pour la tâche complète. Dans ces conditions, 16GB constituent une cible utile pour une station de travail.

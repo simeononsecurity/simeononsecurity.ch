@@ -1,12 +1,12 @@
 ---
 title: "Reichen 16GB VRAM für ernsthafte lokale LLM-Arbeit?"
 date: 2026-10-07
-lastmod: 2026-10-10
+lastmod: 2026-11-28
 toc: true
 draft: false
 description: "Plane ein lokales LLM-System mit 16GB anhand von Modellgewichten, KV-Cache und Prompt-Verarbeitung. Vergleiche die Speicherbudgets, GPU-Bandbreite und Betriebskosten von Qwen3.8 27B."
 genre: ["Lokale KI", "Computerhardware", "Selbstgehostete KI"]
-tags: ["16GB VRAM", "lokales LLM", "lokale KI", "Qwen3.8 27B", "GSQ-RCO", "Quantisierung", "KV-Cache", "Kontextfenster", "RTX 5060 Ti", "RX 9060 XT", "RX 9070", "RX 9070 XT", "llama.cpp", "Prompt-Verarbeitung", "Prefill", "Inferenzgeschwindigkeit", "Coding-Agenten", "Multi-Token-Vorhersage", "Unified Memory", "GPU-Bandbreite", "GPU-Kaufberatung", "KI-Hostingkosten"]
+tags: ["16GB VRAM", "lokales LLM", "lokale KI", "Qwen3.8 27B", "GSQ-RCO", "Quantisierung", "KV-Cache", "Kontextfenster", "RTX 5060 Ti", "RX 9060 XT", "RX 9070", "RX 9070 XT", "llama.cpp", "Prompt-Verarbeitung", "Prompt-Vorverarbeitung", "Inferenzgeschwindigkeit", "Coding-Agenten", "Multi-Token-Vorhersage", "gemeinsam genutzter Speicher", "GPU-Bandbreite", "GPU-Kaufberatung", "KI-Hostingkosten"]
 cover: "/img/cover/16gb-vram-local-llm-workspace-illustration.webp"
 coverAlt: "Illustrierte Desktop-GPU-Workstation mit abstrakten Diagrammen und einer neuronalen Netzwerk-Grafik auf dem Monitor"
 coverCaption: "Illustration, kein Benchmark-Ergebnis"
@@ -62,9 +62,9 @@ Der KV-Cache speichert Attention-Schlüssel und -Werte bereits verarbeiteter Tok
 [Qwens Konfiguration](https://huggingface.co/Qwen/Qwen3.8-27B/blob/main/config.json) nennt 64 Layer, vollständige Attention in jedem vierten Layer, vier KV-Heads und eine Head-Dimension von 256. Für die 16 Layer mit vollständiger Attention betragen die berechneten FP16-Kosten:
 
 ```text
-16 layers × 4 KV heads × 256 elements × 2 (K and V) × 2 bytes
-= 65,536 bytes per token
-= 64 KiB per token
+16 Schichten × 4 KV-Köpfe × 256 Elemente × 2 (K und V) × 2 Byte
+= 65.536 Byte pro Token
+= 64 KiB pro Token
 ```
 
 Die Rechnung schließt rekurrenten Zustand, Alignment, temporäre Buffer und Zuweisungen für speculative decoding aus. Andere Architekturen brauchen andere Rechnungen.
@@ -167,11 +167,11 @@ Bei Laptops prüfst du die exakte SKU, den dedizierten Speicher, das GPU-Power-L
 Finanziell lohnt sich der Besitz, wenn vermiedene Hostingkosten die Betriebskosten übersteigen und den Hardwarekauf zurückzahlen. Beginne mit einem reinen Ausgabe-Beispiel: $789 für die Karte, 35 Ausgabetokens/s, 180W während der Generierung, $0.18/kWh Strom und $2.95 je Million gehosteter Ausgabetokens. Die Werte dienen als Beispiel. Ersetze sie durch dein Angebot, gemessene Leistung, Stromtarif und Providerpreise.
 
 ```text
-Hours per million output tokens = 1,000,000 ÷ 35 ÷ 3,600 = 7.94
-Electricity per million = 7.94 × 0.180 kW × $0.18/kWh = $0.257
-Savings per million = $2.95 - $0.257 = $2.693
-Break-even output = $789 ÷ $2.693 = 293 million tokens
-Continuous generation time = 293 × 7.94 ÷ 24 = about 97 days
+Stunden pro Million Ausgabetoken = 1,000,000 ÷ 35 ÷ 3,600 = 7.94
+Stromkosten pro Million = 7.94 × 0.180 kW × $0.18/kWh = $0.257
+Ersparnis pro Million = $2.95 - $0.257 = $2.693
+Ausgabemenge bis zum Break-even = $789 ÷ $2.693 = 293 million tokens
+Dauer der kontinuierlichen Generierung = 293 × 7.94 ÷ 24 = about 97 days
 ```
 
 Bei acht Stunden ununterbrochener Generierung pro Tag dauert dieselbe Rechnung etwa 291 Tage. Acht Stunden mit geöffnetem Assistenten sind nicht dasselbe wie acht Stunden Token-Generierung.
@@ -190,7 +190,7 @@ Zwei 16GB-Karten brauchen ausdrückliche Runtime-Unterstützung. Sie werden nich
 |---|---|
 | Layer-Aufteilung | Verschiedene Layer liegen auf verschiedenen Geräten |
 | Tensor- oder Zeilen-Aufteilung | Arbeit innerhalb der Layer erzeugt Kommunikation |
-| CPU plus GPU | Mehr Kapazität mit anderem Latenzprofil |
+| CPU und GPU | Mehr Kapazität mit anderem Latenzprofil |
 
 Ziehe eine zweite Karte in Betracht, wenn Mainboard, Netzteil, Kühlung und Backend den Plan unterstützen. Vergleiche die Systemkosten mit einer einzelnen größeren GPU. Der [Qwen-Hardwareleitfaden für 32GB](/articles/32gb-vram-qwen-27b-hardware-guide/) behandelt diese Alternativen.
 

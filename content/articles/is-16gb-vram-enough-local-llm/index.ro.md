@@ -1,12 +1,12 @@
 ---
 title: "Este suficientă memoria VRAM de 16 GB pentru lucrul serios cu un LLM local?"
 date: 2026-10-07
-lastmod: 2026-10-10
+lastmod: 2026-11-28
 toc: true
 draft: false
 description: "Dimensionează un sistem LLM local de 16 GB în funcție de greutățile modelului, memoria cache KV și procesarea promptului. Compară bugetele de memorie Qwen3.8 27B, lățimea de bandă GPU și costurile de deținere."
 genre: ["AI local", "Hardware pentru computere", "AI găzduit propriu"]
-tags: ["16GB VRAM", "LLM local", "AI local", "Qwen3.8 27B", "GSQ-RCO", "cuantizare", "cache KV", "fereastră de context", "RTX 5060 Ti", "RX 9060 XT", "RX 9070", "RX 9070 XT", "llama.cpp", "procesarea promptului", "prefill", "viteză de inferență", "agenți de programare", "predicția mai multor tokenuri", "memorie unificată", "lățime de bandă GPU", "ghid de cumpărare GPU", "costuri de găzduire AI"]
+tags: ["16GB VRAM", "LLM local", "AI local", "Qwen3.8 27B", "GSQ-RCO", "cuantizare", "cache KV", "fereastră de context", "RTX 5060 Ti", "RX 9060 XT", "RX 9070", "RX 9070 XT", "llama.cpp", "procesarea promptului", "preprocesarea promptului", "viteză de inferență", "agenți de programare", "predicția mai multor tokenuri", "memorie unificată", "lățime de bandă GPU", "ghid de cumpărare GPU", "costuri de găzduire AI"]
 cover: "/img/cover/16gb-vram-local-llm-workspace-illustration.webp"
 coverAlt: "Stație de lucru GPU ilustrată, cu grafice abstracte și o rețea neuronală pe monitor"
 coverCaption: "Ilustrație, nu rezultat de benchmark"
@@ -62,9 +62,9 @@ Cache-ul KV păstrează cheile și valorile de atenție pentru tokenurile proces
 [Configurația Qwen](https://huggingface.co/Qwen/Qwen3.8-27B/blob/main/config.json) specifică 64 de straturi, atenție completă la fiecare al patrulea strat, patru capete KV și o dimensiune a capului de 256. Pentru cele 16 straturi cu atenție completă, costul calculat al cache-ului FP16 este:
 
 ```text
-16 layers × 4 KV heads × 256 elements × 2 (K and V) × 2 bytes
-= 65,536 bytes per token
-= 64 KiB per token
+16 straturi × 4 capete KV × 256 elemente × 2 (K și V) × 2 octeți
+= 65.536 octeți per token
+= 64 KiB pentru fiecare token
 ```
 
 Calculul exclude starea recurentă, alinierea, bufferele temporare și alocările pentru decodarea speculativă. Alte arhitecturi cer alte calcule.
@@ -167,11 +167,11 @@ Pentru laptopuri, verifică SKU-ul exact, memoria dedicată, limita de putere a 
 Deținerea se amortizează financiar când taxele de găzduire evitate depășesc costurile de operare și recuperează achiziția hardware. Începe cu un exemplu doar pentru ieșire: o placă de 789 USD, 35 de tokenuri de ieșire/s, 180 W în timpul generării, electricitate la 0,18 USD/kWh și 2,95 USD pentru un milion de tokenuri de ieșire găzduite. Acestea sunt valori ilustrative. Înlocuiește-le cu oferta ta, puterea măsurată, tariful electric și prețul furnizorului.
 
 ```text
-Hours per million output tokens = 1,000,000 ÷ 35 ÷ 3,600 = 7.94
-Electricity per million = 7.94 × 0.180 kW × $0.18/kWh = $0.257
-Savings per million = $2.95 - $0.257 = $2.693
-Break-even output = $789 ÷ $2.693 = 293 million tokens
-Continuous generation time = 293 × 7.94 ÷ 24 = about 97 days
+Ore pentru un milion de tokenuri generate = 1,000,000 ÷ 35 ÷ 3,600 = 7.94
+Electricitate per milion = 7.94 × 0.180 kW × $0.18/kWh = $0.257
+Economie per milion = $2.95 - $0.257 = $2.693
+Volum generat până la pragul de rentabilitate = $789 ÷ $2.693 = 293 million tokens
+Timp de generare continuă = 293 × 7.94 ÷ 24 = about 97 days
 ```
 
 La opt ore de generare neîntreruptă pe zi, același calcul durează aproximativ 291 de zile. Opt ore cu un asistent deschis diferă de opt ore de generare a tokenurilor.
@@ -190,7 +190,7 @@ Două plăci de 16 GB cer suport explicit din partea runtime-ului. Ele nu devin 
 |---|---|
 | Împărțire pe straturi | Straturi diferite ocupă dispozitive diferite |
 | Împărțire pe tensor sau rând | Lucrul din interiorul straturilor adaugă comunicare |
-| CPU plus GPU | Mai multă capacitate cu alt profil de latență |
+| CPU și GPU | Mai multă capacitate cu alt profil de latență |
 
 A doua placă merită luată în calcul când placa de bază, sursa, răcirea și backend-ul suportă deja planul. Compară costul complet al sistemului cu un GPU unic mai mare. [Ghidul hardware Qwen de 32 GB](/articles/32gb-vram-qwen-27b-hardware-guide/) acoperă aceste alternative.
 

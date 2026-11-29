@@ -1,12 +1,12 @@
 ---
 title: "Són suficients 16GB de VRAM per treballar seriosament amb LLM locals?"
 date: 2026-10-07
-lastmod: 2026-10-10
+lastmod: 2026-11-28
 toc: true
 draft: false
 description: "Dimensiona una configuració d'LLM local de 16GB segons els pesos del model, la memòria cau KV i el processament de prompts. Compara els pressupostos de memòria, l'amplada de banda de GPU i el cost de propietat de Qwen3.8 27B."
 genre: ["IA local", "Maquinari informàtic", "IA autohostada"]
-tags: ["VRAM de 16GB", "LLM local", "IA local", "Qwen3.8 27B", "GSQ-RCO", "quantització", "memòria cau KV", "finestra de context", "RTX 5060 Ti", "RX 9060 XT", "RX 9070", "RX 9070 XT", "llama.cpp", "processament de prompts", "prefill", "velocitat d'inferència", "agents de codi", "predicció multí-token", "memòria unificada", "amplada de banda de GPU", "guia de compra de GPU", "costos d'allotjament d'IA"]
+tags: ["VRAM de 16GB", "LLM local", "IA local", "Qwen3.8 27B", "GSQ-RCO", "quantització", "memòria cau KV", "finestra de context", "RTX 5060 Ti", "RX 9060 XT", "RX 9070", "RX 9070 XT", "llama.cpp", "processament de prompts", "processament previ del prompt", "velocitat d'inferència", "agents de codi", "predicció multí-token", "memòria unificada", "amplada de banda de GPU", "guia de compra de GPU", "costos d'allotjament d'IA"]
 cover: "/img/cover/16gb-vram-local-llm-workspace-illustration.webp"
 coverAlt: "Estació de treball amb GPU d'escriptori, gràfics abstractes i una xarxa neuronal al monitor"
 coverCaption: "Il·lustració, no resultat d'un benchmark"
@@ -62,9 +62,9 @@ La memòria cau KV desa les claus i els valors d'atenció dels tokens ja process
 La [configuració de Qwen](https://huggingface.co/Qwen/Qwen3.8-27B/blob/main/config.json) especifica 64 capes, atenció completa cada quarta capa, quatre caps KV i una dimensió de cap de 256. Per a les 16 capes d'atenció completa, el cost FP16 calculat és:
 
 ```text
-16 layers × 4 KV heads × 256 elements × 2 (K and V) × 2 bytes
-= 65,536 bytes per token
-= 64 KiB per token
+16 capes × 4 caps KV × 256 elements × 2 (K i V) × 2 bytes
+= 65.536 bytes per token generat
+= 64 KiB per token generat
 ```
 
 El càlcul exclou l'estat recurrent, l'alineació, els buffers temporals i les assignacions de descodificació especulativa. Altres arquitectures necessiten càlculs diferents.
@@ -167,11 +167,11 @@ En portàtils, comprova l'SKU exacte del fabricant, la memòria dedicada, el lí
 La propietat és rendible quan els càrrecs d'allotjament evitats superen els costos operatius i recuperen la compra del maquinari. Comença amb un exemple només de sortida: una targeta de $789, 35 tokens de sortida/s, 180W durant la generació, electricitat a $0.18/kWh i $2.95 per milió de tokens de sortida allotjats. Són entrades il·lustratives. Substitueix-les pel teu preu, potència mesurada, tarifa elèctrica i preu del proveïdor.
 
 ```text
-Hours per million output tokens = 1,000,000 ÷ 35 ÷ 3,600 = 7.94
-Electricity per million = 7.94 × 0.180 kW × $0.18/kWh = $0.257
-Savings per million = $2.95 - $0.257 = $2.693
-Break-even output = $789 ÷ $2.693 = 293 million tokens
-Continuous generation time = 293 × 7.94 ÷ 24 = about 97 days
+Hores per milió de tokens de sortida = 1,000,000 ÷ 35 ÷ 3,600 = 7.94
+Electricitat per milió = 7.94 × 0.180 kW × $0.18/kWh = $0.257
+Estalvi per milió = $2.95 - $0.257 = $2.693
+Sortida d’equilibri = $789 ÷ $2.693 = 293 million tokens
+Temps de generació contínua = 293 × 7.94 ÷ 24 = about 97 days
 ```
 
 Amb vuit hores de generació ininterrompuda al dia, el mateix càlcul triga uns 291 dies. Vuit hores amb un assistent obert són diferents de vuit hores generant tokens.

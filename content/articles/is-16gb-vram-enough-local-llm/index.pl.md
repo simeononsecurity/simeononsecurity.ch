@@ -1,12 +1,12 @@
 ---
 title: "Czy 16 GB VRAM wystarczy do poważnej pracy z lokalnym LLM?"
 date: 2026-10-07
-lastmod: 2026-10-10
+lastmod: 2026-11-28
 toc: true
 draft: false
 description: "Dobierz lokalny zestaw LLM z 16 GB, uwzględniając wagi modelu, pamięć podręczną KV i przetwarzanie promptu. Porównaj budżety pamięci Qwen3.8 27B, przepustowość GPU i koszty posiadania."
 genre: ["Lokalna AI", "Sprzęt komputerowy", "Samodzielnie hostowana AI"]
-tags: ["16GB VRAM", "lokalny LLM", "lokalna AI", "Qwen3.8 27B", "GSQ-RCO", "kwantyzacja", "pamięć KV", "okno kontekstu", "RTX 5060 Ti", "RX 9060 XT", "RX 9070", "RX 9070 XT", "llama.cpp", "przetwarzanie promptu", "prefill", "szybkość inferencji", "agenci programistyczni", "predykcja wielu tokenów", "pamięć zunifikowana", "przepustowość GPU", "poradnik zakupu GPU", "koszty hostingu AI"]
+tags: ["16GB VRAM", "lokalny LLM", "lokalna AI", "Qwen3.8 27B", "GSQ-RCO", "kwantyzacja", "pamięć KV", "okno kontekstu", "RTX 5060 Ti", "RX 9060 XT", "RX 9070", "RX 9070 XT", "llama.cpp", "przetwarzanie promptu", "wstępne przetwarzanie promptu", "szybkość inferencji", "agenci programistyczni", "predykcja wielu tokenów", "pamięć zunifikowana", "przepustowość GPU", "poradnik zakupu GPU", "koszty hostingu AI"]
 cover: "/img/cover/16gb-vram-local-llm-workspace-illustration.webp"
 coverAlt: "Ilustrowana stacja robocza GPU z abstrakcyjnymi wykresami i grafiką sieci neuronowej na monitorze"
 coverCaption: "Ilustracja, nie wynik benchmarku"
@@ -62,9 +62,9 @@ Cache KV przechowuje klucze i wartości uwagi dla wcześniej przetworzonych toke
 [Konfiguracja Qwen](https://huggingface.co/Qwen/Qwen3.8-27B/blob/main/config.json) określa 64 warstwy, pełną uwagę w co czwartej warstwie, cztery głowice KV i wymiar głowicy 256. Dla tych 16 warstw pełnej uwagi obliczony koszt cache FP16 wynosi:
 
 ```text
-16 layers × 4 KV heads × 256 elements × 2 (K and V) × 2 bytes
-= 65,536 bytes per token
-= 64 KiB per token
+16 warstw × 4 głowice KV × 256 elementów × 2 (K i V) × 2 bajty
+= 65 536 bajtów na token
+= 64 KiB na token
 ```
 
 Obliczenie pomija stan rekurencyjny, wyrównanie, bufory tymczasowe i alokacje dekodowania spekulatywnego. Inne architektury wymagają innych obliczeń.
@@ -167,11 +167,11 @@ W laptopach sprawdź dokładny SKU, pamięć dedykowaną, limit mocy GPU i chło
 Zakup opłaca się finansowo, gdy uniknięte opłaty za hosting przewyższają koszty działania i zwracają cenę sprzętu. Zacznij od przykładu obejmującego tylko wyjście: karta za 789 USD, 35 tokenów wyjściowych/s, 180 W podczas generowania, prąd po 0,18 USD/kWh i 2,95 USD za milion hostowanych tokenów wyjściowych. To dane ilustracyjne. Zastąp je własną ceną, zmierzoną mocą, stawką prądu i ceną dostawcy.
 
 ```text
-Hours per million output tokens = 1,000,000 ÷ 35 ÷ 3,600 = 7.94
-Electricity per million = 7.94 × 0.180 kW × $0.18/kWh = $0.257
-Savings per million = $2.95 - $0.257 = $2.693
-Break-even output = $789 ÷ $2.693 = 293 million tokens
-Continuous generation time = 293 × 7.94 ÷ 24 = about 97 days
+Godziny na milion tokenów wyjściowych = 1,000,000 ÷ 35 ÷ 3,600 = 7.94
+Energia na milion = 7.94 × 0.180 kW × $0.18/kWh = $0.257
+Oszczędność na milion = $2.95 - $0.257 = $2.693
+Liczba tokenów do progu rentowności = $789 ÷ $2.693 = 293 million tokens
+Czas ciągłego generowania = 293 × 7.94 ÷ 24 = about 97 days
 ```
 
 Przy ośmiu godzinach nieprzerwanego generowania dziennie to samo obliczenie trwa około 291 dni. Osiem godzin z otwartym asystentem różni się od ośmiu godzin generowania tokenów.
@@ -190,7 +190,7 @@ Dwie karty 16 GB wymagają jawnej obsługi runtime. Nie tworzą jednej przezrocz
 |---|---|
 | Podział warstw | Różne warstwy zajmują różne urządzenia |
 | Podział tensorów lub wierszy | Praca wewnątrz warstw dodaje komunikację |
-| CPU plus GPU | Większa pojemność z innym profilem opóźnienia |
+| CPU i GPU | Większa pojemność z innym profilem opóźnienia |
 
 Druga karta ma sens, gdy płyta główna, zasilacz, chłodzenie i backend już obsługują plan. Porównaj pełny koszt systemu z większą pojedynczą GPU. [Poradnik sprzętowy Qwen 32 GB](/articles/32gb-vram-qwen-27b-hardware-guide/) omawia te alternatywy.
 
