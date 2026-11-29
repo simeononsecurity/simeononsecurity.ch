@@ -1,7 +1,7 @@
 ---
 title: "Serviço de e-mail seguro: mais privacidade com StartMail"
 date: 2023-09-10
-lastmod: 2026-11-24
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: "Conheça os aliases de e-mail do StartMail, a criptografia PGP, as mensagens protegidas por senha e os limites do e-mail criptografado."
@@ -159,7 +159,7 @@ Provedores gratuitos podem impor limites de uso. Se você ultrapassar esses limi
 
 Contas gratuitas costumam ter pouco espaço. Quando ele acaba, você precisa excluir mensagens ou corre o risco de perder e-mails importantes.
 
-Em contraste, o [**StartMail**](https://www.startmail.com/en/partner/?ref=sos&tap_s=3999900-469b6c&tm_undefined=undefined) oferece um serviço de e-mail confiável e seguro, sem os problemas mencionados acima. Com criptografia avançada, mascaramento de e-mail e medidas de segurança robustas, o StartMail oferece alto nível de privacidade para suas comunicações. O suporte ao cliente é ágil e eficiente e presta assistência sempre que necessário. Ao escolher o StartMail, você assume o controle da sua segurança on-line e protege seus dados dos riscos associados a provedores de e-mail gratuitos.
+Em contraste, o [**StartMail**](https://www.startmail.com/en/partner/?ref=sos&tap_s=3999900-469b6c&tm_undefined=undefined) oferece um serviço de e-mail confiável e seguro, sem os problemas mencionados acima. As opções documentadas de PGP e de mensagens protegidas por senha protegem somente as mensagens enviadas por esses meios. Um alias de e-mail oculta seu endereço, mas não criptografa e-mails comuns. O suporte ao cliente é ágil e eficiente e presta assistência sempre que necessário. Ao escolher o StartMail, você assume o controle da sua segurança on-line e protege seus dados dos riscos associados a provedores de e-mail gratuitos.
 
 ### Lista de verificação para e-mail seguro
 
@@ -174,7 +174,7 @@ O StartMail facilita a separação de endereços e oferece mensagens PGP ou prot
 
 ## Conclusão
 
-O [**StartMail**](https://www.startmail.com/en/partner/?ref=sos&tap_s=3999900-469b6c&tm_undefined=undefined) é um serviço de e-mail com foco em privacidade que ajuda a reduzir ameaças, em especial com aliases mascarados. Eles ajudam a reduzir spam, ocultar seu endereço principal e limitar riscos de phishing. Os recursos de criptografia e segurança do serviço ajudam a proteger a confidencialidade das mensagens.
+O [**StartMail**](https://www.startmail.com/en/partner/?ref=sos&tap_s=3999900-469b6c&tm_undefined=undefined) é um serviço de e-mail com foco em privacidade que ajuda a reduzir ameaças, em especial com aliases mascarados. Eles ajudam a reduzir spam, ocultar seu endereço principal e limitar riscos de phishing. O StartMail oferece opções documentadas de mensagens com PGP ou protegidas por senha. Um alias, por si só, não criptografa e-mails comuns.
 
 Na era da conectividade digital, controlar a segurança do e-mail é importante. O [**StartMail**](https://www.startmail.com/en/partner/?ref=sos&tap_s=3999900-469b6c&tm_undefined=undefined) é uma opção para proteger sua identidade on-line e seus dados pessoais. Compare os recursos e limites atuais do serviço com suas necessidades de privacidade.
 

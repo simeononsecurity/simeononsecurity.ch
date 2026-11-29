@@ -1,7 +1,7 @@
 ---
 title: "Servei de correu segur: més privadesa amb StartMail"
 date: 2023-09-10
-lastmod: 2026-11-24
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: "Descobriu els àlies de correu de StartMail, el xifratge PGP, els missatges protegits amb contrasenya i els límits del correu xifrat."
@@ -159,7 +159,7 @@ Sovint imposen límits d'ús estrictes i poden suspendre el compte si els supere
 
 Els comptes gratuïts solen tenir poc espai. Quan s'esgota, potser haureu de suprimir correus o arriscar-vos a perdre missatges importants.
 
-En canvi, [**StartMail**](https://www.startmail.com/en/partner/?ref=sos&tap_s=3999900-469b6c&tm_undefined=undefined) ofereix un servei fiable i segur sense els problemes esmentats. El xifratge avançat, l'emmascarament del correu i les mesures de seguretat ajuden a protegir la privadesa de les comunicacions. L'assistència al client és ràpida i eficaç. Si trieu StartMail, controleu millor la seguretat en línia i protegiu les dades dels riscos potencials dels proveïdors gratuïts.
+En canvi, [**StartMail**](https://www.startmail.com/en/partner/?ref=sos&tap_s=3999900-469b6c&tm_undefined=undefined) ofereix un servei fiable i segur sense els problemes esmentats. Les opcions documentades de PGP i dels missatges protegits amb contrasenya només protegeixen els missatges enviats per aquestes vies. Un àlies de correu electrònic amaga la vostra adreça, però no xifra el correu ordinari. L'assistència al client és ràpida i eficaç. Si trieu StartMail, controleu millor la seguretat en línia i protegiu les dades dels riscos potencials dels proveïdors gratuïts.
 
 ### Llista de comprovació per a un correu segur
 
@@ -176,7 +176,7 @@ StartMail ajuda a separar les adreces i ofereix missatges amb PGP o protegits am
 
 ## Conclusió
 
-[**StartMail**](https://www.startmail.com/en/partner/?ref=sos&tap_s=3999900-469b6c&tm_undefined=undefined) és un servei de correu robust i centrat en la privadesa que ajuda a protegir-vos de les amenaces digitals, especialment amb l'emmascarament del correu. Els àlies emmascarats permeten mantenir l'anonimat, reduir el correu brossa i protegir-vos de la pesca de credencials. El xifratge i les altres mesures de seguretat ajuden a mantenir les comunicacions confidencials i segures.
+[**StartMail**](https://www.startmail.com/en/partner/?ref=sos&tap_s=3999900-469b6c&tm_undefined=undefined) és un servei de correu robust i centrat en la privadesa que ajuda a protegir-vos de les amenaces digitals, especialment amb l'emmascarament del correu. Els àlies emmascarats permeten mantenir l'anonimat, reduir el correu brossa i protegir-vos de la pesca de credencials. StartMail ofereix opcions documentades per enviar missatges amb PGP o protegits amb contrasenya. Un àlies, per si sol, no xifra els correus ordinaris.
 
 En l'era de la connectivitat digital, és fonamental controlar la seguretat del correu. [**StartMail**](https://www.startmail.com/en/partner/?ref=sos&tap_s=3999900-469b6c&tm_undefined=undefined) ofereix una solució eficaç per protegir la identitat en línia i les dades personals. És una opció adequada per a qui valora la privadesa i vol un servei de correu fiable.
 
