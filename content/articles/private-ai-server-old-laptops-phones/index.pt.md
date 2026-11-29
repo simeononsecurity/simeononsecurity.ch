@@ -133,6 +133,8 @@ Um modelo de mistura de especialistas (MoE) permite outro teste de distribuiçã
 
 **Um celular como worker do modelo.** A versão do PrivateLM com suporte a cluster usa um coordenador no Android e pareia celulares ou tablets compatíveis como workers. O desenvolvedor relata cerca de 4 a 5 tokens/s com um modelo de 26B distribuído entre quatro dispositivos. A RAM dos celulares, os limites do aplicativo e a quantização usada determinam o que cabe. Em um celular com apenas 1 GB de RAM, comece medindo uma tarefa de voz ou de câmera por vez. Um usuário relatou que essas tarefas já usavam quase toda a memória disponível. [Versão do PrivateLM com suporte a cluster](https://github.com/orailnoor/cross-platform-llm-client/releases/tag/1.0.7-cluster) · [Relato de um usuário com um celular de pouca memória](https://www.youtube.com/watch?v=HacERJp2D9o&lc=Ugy7u4VW2ByjXSTon5t4AaABAg)
 
+Para testar com 2 celulares Android, siga o [passo a passo do PrivateLM para emparelhar os aparelhos, carregar o modelo e conferir a parcela de cada um](/articles/run-one-llm-on-two-android-phones/).
+
 **Um celular para processar o prompt mais rápido.** O fork especializado Backburner conectou um Mac com M4 Pro e 24 GB a um iPhone 17 Pro Max por USB-C a 10 Gb/s. Com 16 mil tokens de contexto salvo, o projeto mediu 18,8 segundos para o Mac processar um acréscimo de 2.000 tokens e 13,1 segundos com o celular. Em um teste separado de geração, com um contexto de 27 mil a 33 mil tokens, as taxas foram de 25,0 e 25,1 tokens/s. Para quem revisa um documento longo, o ganho está na espera menor até aparecer a primeira palavra. [Condições e resultados dos testes do Backburner](https://github.com/StayLameBro/backburner#results)
 
 ## Restrinja o acesso e meça o consumo de energia na tomada

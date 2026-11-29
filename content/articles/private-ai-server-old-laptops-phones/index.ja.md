@@ -133,6 +133,8 @@ Mixture of Experts（MoE）モデルなら、別の配置も試せます。ア�
 
 **スマートフォンをモデルのワーカーにする。** PrivateLMのクラスター対応リリースでは、Android端末をコーディネーターにし、対応するスマートフォンやタブレットをワーカーとしてペアリングします。開発者は、4台の端末にまたがって26Bモデルを動かし、約4〜5トークン/秒だったと報告しています。どのモデルが収まるかは、スマートフォンのRAM、アプリの制限、使用する量子化方式で決まります。RAMが1 GBしかないスマートフォンなら、まず音声やカメラを使う処理を単独で実行し、メモリ使用量を測ります。あるユーザーは、そうした処理だけですでに空きメモリのほぼすべてを使ったと報告しています。[PrivateLMのクラスター対応リリース](https://github.com/orailnoor/cross-platform-llm-client/releases/tag/1.0.7-cluster) · [メモリの少ないスマートフォンを使うユーザーの報告](https://www.youtube.com/watch?v=HacERJp2D9o&lc=Ugy7u4VW2ByjXSTon5t4AaABAg)
 
+Androidスマホ2台で試すには、[PrivateLMでのペアリング、モデルの読み込み、各端末の分担の確認手順](/articles/run-one-llm-on-two-android-phones/)に従ってください。
+
 **スマートフォンでプロンプトの読み込みを速める。** Backburnerの専用フォークは、24 GBのM4 Pro搭載MacとiPhone 17 Pro Maxを10 Gb/sのUSB-Cで接続しました。保存済みコンテキストが16kトークンの状態で2,000トークンを追加したとき、プロジェクトの測定では読み込みにMac単体で18.8秒、iPhone併用で13.1秒かかりました。コンテキストが27k〜33kトークンの別の生成テストでは、生成速度はそれぞれ25.0トークン/秒と25.1トークン/秒でした。長い文書を推敲する人にとっては、最初の言葉が表示されるまでの待ち時間が短くなることに意味があります。[Backburnerのテスト条件と結果](https://github.com/StayLameBro/backburner#results)
 
 ## アクセスを制限し、コンセントで消費電力を測る

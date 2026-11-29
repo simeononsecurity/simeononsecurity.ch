@@ -133,6 +133,8 @@ llama-bench -m /path/to/model.gguf -p 512 -n 128 -r 5
 
 **让手机充当模型工作节点。** PrivateLM 的集群版本使用一台 Android 设备负责协调，并将受支持的手机或平板配对为工作节点。据开发者报告，一个 26B 模型分布在 4 台设备上运行时，速率约为 4–5 token/s。能装下多大的模型，取决于手机的 RAM、应用限制和具体的量化方式。如果手机只有 1 GB RAM，先单独测一项语音或相机任务。一位机主报告，这类任务已占用几乎全部可用内存。[PrivateLM 集群版本](https://github.com/orailnoor/cross-platform-llm-client/releases/tag/1.0.7-cluster) · [低内存手机机主的报告](https://www.youtube.com/watch?v=HacERJp2D9o&lc=Ugy7u4VW2ByjXSTon5t4AaABAg)
 
+想用 2 部安卓手机试一试，请参照 [PrivateLM 操作指南，完成配对、加载并核对每部手机分担的权重](/articles/run-one-llm-on-two-android-phones/)。
+
 **用手机加快提示词处理。** Backburner 的专用分支通过 10 Gb/s USB-C，将一台配有 24 GB 内存的 M4 Pro Mac 与一部 iPhone 17 Pro Max 相连。在已保存 16,000 个 token 的上下文时，项目团队测得，Mac 单独处理新增的 2,000 个 token 用了 18.8 秒，接入手机后用了 13.1 秒。在另一项生成测试中，上下文长度为 27,000–33,000 个 token，两种配置的速率分别为 25.0 和 25.1 token/s。对修订长文档的人来说，接入手机缩短了看到回复第一个词之前的等待时间。[Backburner 的测试条件与结果](https://github.com/StayLameBro/backburner#results)
 
 ## 限制服务访问，在插座端计量用电
