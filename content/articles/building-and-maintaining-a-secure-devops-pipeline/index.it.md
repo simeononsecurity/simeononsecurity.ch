@@ -1,7 +1,7 @@
 ---
 title: "Costruire e mantenere una pipeline DevOps sicura: Migliori pratiche e casi di studio"
 date: 2023-02-25
-lastmod: 2026-11-13
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: "Imparate a costruire e mantenere una pipeline DevOps sicura utilizzando best practice ed esempi reali in questa guida completa."
@@ -100,13 +100,13 @@ Netflix è un servizio di streaming video che utilizza una pipeline DevOps per f
 
 - **Implementazione di test di sicurezza automatizzati in tutta la pipeline**
     - Netflix ha implementato strumenti di test di sicurezza automatizzati come Prana e Stethoscope per rilevare le vulnerabilità di sicurezza.
-- Utilizzo di container sicuri per confezionare e distribuire le applicazioni**
+- **Utilizzo di container sicuri per confezionare e distribuire le applicazioni**
     - Netflix ha abbracciato la containerizzazione e utilizza container sicuri per confezionare e distribuire le proprie applicazioni. Utilizza i container Docker per isolare e proteggere le applicazioni e dispone di una propria piattaforma di gestione dei container chiamata Titus.
-- Conduzione di regolari controlli di sicurezza e valutazioni delle vulnerabilità**
+- **Conduzione di regolari controlli di sicurezza e valutazioni delle vulnerabilità**
     - Netflix effettua regolarmente controlli di sicurezza e valutazioni delle vulnerabilità per garantire la sicurezza della propria pipeline. Collabora inoltre con esperti di sicurezza di terze parti per identificare e risolvere eventuali vulnerabilità.
-- Implementazione dei controlli di accesso per tutti i componenti della pipeline**
+- **Implementazione dei controlli di accesso per tutti i componenti della pipeline**
     - Netflix ha implementato i controlli di accesso per tutti i componenti della pipeline, compresi il controllo di versione, i container e gli strumenti di monitoraggio. Utilizza una combinazione di controlli di accesso basati sui ruoli, segmentazione della rete e monitoraggio della sicurezza per garantire che solo il personale autorizzato abbia accesso.
-- Sviluppo di piani di disaster recovery e di continuità operativa**
+- **Sviluppo di piani di disaster recovery e di continuità operativa**
     - Netflix ha sviluppato piani di disaster recovery e business continuity per garantire la disponibilità e la sicurezza della propria pipeline. Utilizza una combinazione di backup, procedure di failover e infrastrutture ridondanti per garantire la disponibilità della pipeline anche in caso di disastro.
 
 ### 2. Capital One
@@ -115,15 +115,15 @@ Capital One è una società di servizi finanziari che utilizza una pipeline DevO
 
 - **Utilizzare pratiche di codifica sicure e condurre regolari revisioni del codice**
     - Capital One ha sviluppato [standard di codifica sicuri](https://simeononsecurity.com/articles/secure-coding-standards-for-c-sharp/) basati sulle migliori pratiche del settore, come OWASP. Inoltre, effettua revisioni regolari del codice per identificare e risolvere eventuali vulnerabilità di sicurezza.
-- Implementazione di test di sicurezza automatizzati in tutta la pipeline**
+- **Implementazione di test di sicurezza automatizzati in tutta la pipeline**
     - Capital One ha implementato una serie di strumenti di test di sicurezza automatizzati in tutta la pipeline DevOps, tra cui scanner di vulnerabilità e strumenti di analisi statica. Utilizza inoltre test automatizzati per garantire che tutto il codice sia conforme ai propri [standard di codifica sicura](https://simeononsecurity.com/articles/secure-coding-standards-for-c-sharp/).
-- Utilizzo di container sicuri per pacchettizzare e distribuire le applicazioni**
+- **Utilizzo di container sicuri per pacchettizzare e distribuire le applicazioni**
     - Capital One utilizza i container per pacchettizzare e distribuire le applicazioni nella sua pipeline DevOps. Ha implementato rigorosi controlli di sicurezza sui container, tra cui l'utilizzo di fonti affidabili e l'esecuzione di regolari scansioni delle vulnerabilità.
 - **Conduzione di regolari controlli di sicurezza e valutazioni delle vulnerabilità**
     - Capital One esegue regolarmente controlli di sicurezza e valutazioni delle vulnerabilità per garantire la sicurezza della propria pipeline. Collabora inoltre con esperti di sicurezza di terze parti per identificare e risolvere eventuali vulnerabilità.
-- Implementazione dei controlli di accesso per tutti i componenti della pipeline**
+- **Implementazione dei controlli di accesso per tutti i componenti della pipeline**
     - Capital One ha implementato controlli di accesso rigorosi per tutti i componenti della pipeline DevOps, compresi il controllo di versione, i container e gli strumenti di monitoraggio. Utilizza una combinazione di segmentazione di rete, firewall e controlli di accesso basati sui ruoli per garantire che solo il personale autorizzato abbia accesso.
-- Sviluppo di piani di disaster recovery e continuità operativa**
+- **Sviluppo di piani di disaster recovery e continuità operativa**
     - Capital One ha sviluppato piani di disaster recovery e business continuity per garantire la disponibilità e la sicurezza della pipeline DevOps. Ha implementato una serie di procedure di ridondanza e failover per garantire che la pipeline rimanga disponibile anche in caso di disastro.
 
 ## Conclusione
