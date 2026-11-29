@@ -965,6 +965,10 @@
   find the control, add a concise target-language gloss beside it in every
   instruction where the label appears. Translate the surrounding sentence and
   record the literal label and gloss as the reason for retaining English.
+  For release-specific walkthroughs, verify exact UI strings against the
+  official localization resources for the named release. General support pages
+  can retain older wording. Update the English source and every locale when the
+  release-specific string differs, then freeze and review the new source hash.
 - Distinguish automated structural checks from native-speaker review. Translation
   work does not establish a new technical fact-check of the English source.
 - Record strict blocker counts from the checker's terminal summary. The CSV can
