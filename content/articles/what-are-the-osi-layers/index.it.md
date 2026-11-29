@@ -3,6 +3,7 @@ title: "Fondamenti di rete: Comprensione dei livelli OSI e del modello IP TCP"
 draft: false
 toc: true
 date: 2023-07-22
+lastmod: 2026-11-28
 description: "Acquisire una comprensione completa dei livelli OSI e del modello IP TCP, strutture essenziali per il networking, per facilitare una comunicazione efficace e la risoluzione dei problemi."
 genre: ["Fondamenti di rete", "Livelli OSI", "Modello IP TCP", "Protocolli di rete", "Modelli di comunicazione", "Fondamenti di rete", "Trasmissione dati", "Risoluzione dei problemi di rete", "Architettura di rete", "Concetti di rete"]
 tags: ["Livelli OSI", "Modello IP TCP", "Nozioni di base per il networking", "protocolli di rete", "modelli di comunicazione", "trasmissione dei dati", "Risoluzione dei problemi di rete", "architettura di rete", "concetti di rete", "fondamenti di rete", "quadri di rete", "spiegazione dei protocolli di rete", "standard di rete", "livello fisico", "livello di collegamento dati", "livello di rete", "livello di trasporto", "livello di sessione", "livello di presentazione", "livello applicativo", "Livelli TCP IP", "livello di interfaccia di rete", "livello internet", "livello di trasporto", "livello applicativo", "I protocolli di rete spiegati", "modelli di rete", "I fondamenti del networking spiegati", "Guida al collegamento in rete", "Esercitazione sul networking", "Migliori pratiche di rete"]
@@ -10,6 +11,8 @@ cover: "/img/cover/An_animated_illustration_showcasing_a_network.webp"
 coverAlt: "Un'illustrazione animata che mostra una rete di nodi interconnessi con dati che scorrono tra loro, a simboleggiare una comunicazione e una rete efficienti."
 ---
  Fondamenti di rete: Comprendere i livelli OSI e il modello IP TCP
+
+## Fondamenti di rete: Comprensione dei livelli OSI e del modello IP TCP
 
 ### Introduzione
 
@@ -20,15 +23,15 @@ Nel mondo delle reti, la comprensione dei protocolli e dei modelli che regolano 
 Il **modello OSI** è un quadro concettuale che descrive come i protocolli di rete interagiscono e consentono la comunicazione tra sistemi diversi. È composto da sette livelli, ognuno dei quali ha responsabilità specifiche.
 
 
-| Strato OSI | Descrizione dello strato | Esempi | Protocolli | Standard |
-|----------------|---------------------------------------------------------------|---------------------|------------------------------------------------|---------------------------------------------|
-| Physical Layer | Si occupa della trasmissione fisica dei dati | Cavi, connettori | Ethernet, USB, HDMI | IEEE 802.3, USB 3.0 |
-| Data Link Layer| Assicura il trasferimento affidabile dei dati tra nodi adiacenti | Switch, NIC | Ethernet, Wi-Fi (802.11), PPP | IEEE 802.3, IEEE 802.11, RFC 1662 |
-| Network Layer | Instrada i pacchetti di dati attraverso reti diverse | Router | IP, ICMP, ARP | IPv4 (RFC 791), IPv6 (RFC 2460), ARP (RFC 826)|
-| Livello di trasporto| Fornisce una consegna affidabile dei dati end-to-end | Gateway | TCP, UDP | TCP (RFC 793), UDP (RFC 768) |
-| Session Layer | Gestisce le sessioni di comunicazione tra applicazioni | NetBIOS | NetBIOS, SIP | RFC 1001, RFC 1002, RFC 3261 |
-| Presentation Layer | Si occupa della sintassi e della semantica dello scambio di informazioni | SSL, HTTP | SSL/TLS, HTTP | SSL/TLS (RFC 5246), HTTP (RFC 2616) |
-| Application Layer| Interagisce direttamente con le applicazioni degli utenti finali | Browser Web, client di posta elettronica | HTTP, FTP, SMTP, DNS | HTTP (RFC 2616), FTP (RFC 959), SMTP (RFC 5321), DNS (RFC 1035) |
+| Livello OSI | Descrizione del livello | Esempi | Protocolli | Standard |
+| --- | --- | --- | --- | --- |
+| Livello fisico | Gestisce la trasmissione fisica dei dati | Cavi, connettori | Ethernet, USB, HDMI | IEEE 802.3, USB 3.0 |
+| Livello collegamento dati | Garantisce il trasferimento affidabile tra nodi adiacenti | Switch, NIC | Ethernet, Wi-Fi (802.11), PPP | IEEE 802.3, IEEE 802.11, RFC 1662 |
+| Livello di rete | Instrada pacchetti dati tra reti diverse | Router | IP, ICMP, ARP | IPv4 (RFC 791), IPv6 (RFC 2460), ARP (RFC 826) |
+| Livello di trasporto | Fornisce una consegna affidabile dei dati end-to-end | Gateway | TCP, UDP | TCP (RFC 793), UDP (RFC 768) |
+| Livello di sessione | Gestisce le sessioni di comunicazione tra applicazioni | NetBIOS | NetBIOS, SIP | RFC 1001, RFC 1002, RFC 3261 |
+| Livello di presentazione | Gestisce sintassi e semantica dello scambio di informazioni | SSL, HTTP | SSL/TLS, HTTP | SSL/TLS (RFC 5246), HTTP (RFC 2616) |
+| Livello applicazione | Interagisce direttamente con le applicazioni degli utenti | Browser web, client di posta | HTTP, FTP, SMTP, DNS | HTTP (RFC 2616), FTP (RFC 959), SMTP (RFC 5321), DNS (RFC 1035) |
 
 {{< youtube id="0y6FtKsg6J4" >}}
 
@@ -48,7 +51,7 @@ Il **Livello di rete** è responsabile dell'**instradamento dei pacchetti di dat
 
 ### Livello 4: Livello di trasporto
 
-Il **Transport Layer** assicura una **consegna affidabile ed efficiente dei dati end-to-end** tra applicazioni in esecuzione su dispositivi diversi. Stabilisce le **connessioni**, **segmenta i dati** in unità più piccole (se necessario) e fornisce meccanismi per il **recupero degli errori** e il **controllo del flusso**. Il **Transmission Control Protocol (TCP)** e lo **User Datagram Protocol (UDP)** sono protocolli di trasporto comunemente utilizzati.
+Il **livello di trasporto** assicura una **consegna affidabile ed efficiente dei dati end-to-end** tra applicazioni in esecuzione su dispositivi diversi. Stabilisce le **connessioni**, **segmenta i dati** in unità più piccole (se necessario) e fornisce meccanismi per il **recupero degli errori** e il **controllo del flusso**. Il **Transmission Control Protocol (TCP)** e lo **User Datagram Protocol (UDP)** sono protocolli di trasporto comunemente utilizzati.
 
 ### Livello 5: Livello di sessione
 
@@ -67,12 +70,12 @@ Il **Livello applicazione** è il livello più alto del modello OSI e interagisc
 Mentre il modello OSI fornisce un quadro concettuale, il modello TCP IP è la suite di protocolli effettivamente utilizzata su Internet. Comprende quattro livelli, che corrispondono ad alcuni livelli del modello OSI.
 
 
-| TCP IP Layer | Descrizione del layer | Esempi | Protocolli |
-|---------------------|---------------------------------------------------------------|---------------------|-------------------------------------------------|
-| Livello di interfaccia di rete | Gestisce la trasmissione fisica dei dati | NIC, cavi Ethernet | Ethernet, Wi-Fi (802.11) | Livello Internet | Responsabile della trasmissione fisica dei dati.
-| Livello Internet | Responsabile dell'indirizzamento, dell'instradamento e della frammentazione dei dati | Router | IP, ICMP, ARP |
+| Livello TCP IP | Descrizione del livello | Esempi | Protocolli |
+| --- | --- | --- | --- |
+| Livello interfaccia di rete | Gestisce la trasmissione fisica dei dati | NIC, cavi Ethernet | Ethernet, Wi-Fi (802.11) |
+| Livello Internet | Gestisce indirizzamento, instradamento e frammentazione dei dati | Router | IP, ICMP, ARP |
 | Livello di trasporto | Fornisce una comunicazione affidabile e orientata alla connessione | Gateway | TCP, UDP |
-| Livello applicativo | Rappresenta l'interfaccia tra applicazioni e protocolli | Browser web, client di posta elettronica | HTTP, FTP, SMTP, DNS |
+| Livello applicazione | Rappresenta l’interfaccia tra applicazioni e protocolli | Browser web, client di posta | HTTP, FTP, SMTP, DNS |
 
 {{< youtube id="OTwp3xtd4dg" >}}
 
@@ -88,7 +91,7 @@ Il **Livello Internet** è equivalente al **Livello Rete** nel modello OSI. Comp
 
 ### Livello 3: Livello di trasporto
 
-Il **Transport Layer** nel modello IP TCP si allinea al **Transport Layer** nel modello OSI. Fornisce una comunicazione **affidabile** e **orientata alla connessione** utilizzando il protocollo **TCP** o una comunicazione **leggera e senza connessione** utilizzando il protocollo **UDP**.
+Il **livello di trasporto** nel modello IP TCP si allinea al **livello di trasporto** nel modello OSI. Fornisce una comunicazione **affidabile** e **orientata alla connessione** utilizzando il protocollo **TCP** o una comunicazione **leggera e senza connessione** utilizzando il protocollo **UDP**.
 
 ### Livello 4: Livello applicazione
 
@@ -100,11 +103,11 @@ La comprensione dei **livelli OSI** e del **modello IPTCP** è fondamentale per 
 
 
 Riferimenti:
-- [OSI model](https://en.wikipedia.org/wiki/OSI_model)
-- [TCP IP model](https://www.geeksforgeeks.org/tcp-ip-model/)
+- [modello OSI](https://en.wikipedia.org/wiki/OSI_model)
+- [modello TCP/IP](https://www.geeksforgeeks.org/tcp-ip-model/)
 - [Ethernet](https://www.computernetworkingnotes.com/networking-tutorials/ethernet-standards-and-protocols-explained.html)
 - [Wi-Fi](https://www.wi-fi.org/)
-- [IP address](https://en.wikipedia.org/wiki IP_address)
+- [indirizzo IP](https://en.wikipedia.org/wiki IP_address)
 - [Transmission Control Protocol](https://en.wikipedia.org/wiki/Transmission_Control_Protocol)
 - [User Datagram Protocol](https://www.cloudflare.com/learning/ddos/glossary/user-datagram-protocol-udp/)
 - [NetBIOS](https://en.wikipedia.org/wiki/NetBIOS)

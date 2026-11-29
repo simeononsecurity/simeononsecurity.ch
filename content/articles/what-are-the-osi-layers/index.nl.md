@@ -3,6 +3,7 @@ title: "Basiskennis netwerken: OSI-lagen en TCP IP-model begrijpen"
 draft: false
 toc: true
 date: 2023-07-22
+lastmod: 2026-11-28
 description: "Een uitgebreid begrip krijgen van de OSI-lagen en het TCP IP-model, essentiële kaders in netwerken, om effectieve communicatie en probleemoplossing te vergemakkelijken."
 genre: ["Basisprincipes netwerken", "OSI-lagen", "TCP IP-model", "Netwerkprotocollen", "Communicatiemodellen", "Basiskennis netwerken", "Gegevensoverdracht", "Problemen met netwerken oplossen", "Netwerkarchitectuur", "Netwerkconcepten"]
 tags: ["OSI-lagen", "TCP IP-model", "basisbeginselen netwerken", "netwerkprotocollen", "communicatiemodellen", "gegevensoverdracht", "netwerkproblemen oplossen", "netwerkarchitectuur", "netwerkconcepten", "netwerkbeginselen", "netwerkkaders", "uitleg netwerkprotocollen", "netwerkstandaarden", "fysieke laag", "datalinklaag", "netwerklaag", "transportlaag", "sessielaag", "presentatielaag", "toepassingslaag", "TCP IP-lagen", "netwerkinterfacelaag", "internetlaag", "transportlaag", "toepassingslaag", "netwerkprotocollen uitgelegd", "netwerkmodellen", "netwerkprincipes uitgelegd", "netwerkgids", "netwerkhandleiding", "beste praktijken voor netwerken"]
@@ -10,6 +11,8 @@ cover: "/img/cover/An_animated_illustration_showcasing_a_network.webp"
 coverAlt: "Een geanimeerde illustratie van een netwerk van onderling verbonden knooppunten waartussen gegevens stromen, als symbool voor efficiënte communicatie en netwerken."
 ---
  Basiskennis netwerken: De OSI-lagen en het TCP IP-model begrijpen
+
+## Basiskennis netwerken: OSI-lagen en TCP IP-model begrijpen
 
 ### Inleiding
 
@@ -20,15 +23,15 @@ In de wereld van netwerken is het essentieel om de protocollen en modellen te be
 Het **OSI model** is een conceptueel raamwerk dat beschrijft hoe netwerkprotocollen op elkaar inwerken en communicatie tussen verschillende systemen mogelijk maken. Het bestaat uit zeven lagen, elk met zijn eigen unieke verantwoordelijkheden.
 
 
-| OSI Laag Beschrijving Voorbeelden Protocollen Normen.
-|----------------|---------------------------------------------------------------|---------------------|------------------------------------------------|---------------------------------------------|
-| Fysieke laag | Heeft te maken met de fysieke overdracht van gegevens | Kabels, connectoren | Ethernet, USB, HDMI | IEEE 802.3, USB 3.0 |
-| Data Link Layer | Zorgt voor betrouwbare gegevensoverdracht tussen aangrenzende knooppunten | Schakelaars, NIC's | Ethernet, Wi-Fi (802.11), PPP | IEEE 802.3, IEEE 802.11, RFC 1662 | Netwerklaag | Routeert gegevens tussen aangrenzende knooppunten.
-| Netwerklaag: routeert gegevenspakketten over verschillende netwerken: routers: IP, ICMP, ARP: IPv4 (RFC 791), IPv6 (RFC 2460), ARP (RFC 826).
-| Transportlaag: Biedt betrouwbare gegevenslevering van begin tot eind. Gateways: TCP, UDP: TCP (RFC 793), UDP (RFC 768).
-| Sessielaag: beheert communicatiesessies tussen toepassingen NetBIOS, SIP, RFC 1001, RFC 1002, RFC 3261.
-| Presentatie Laag: houdt zich bezig met syntaxis en semantiek van informatie-uitwisseling; SSL, HTTP; SSL/TLS, HTTP; SSL/TLS (RFC 5246), HTTP (RFC 2616).
-| Toepassingenlaag: directe interactie met toepassingen voor eindgebruikers: webbrowsers, e-mailclients: HTTP, FTP, SMTP, DNS: HTTP (RFC 2616), FTP (RFC 959), SMTP (RFC 5321), DNS (RFC 1035).
+| OSI-laag | Beschrijving van de laag | Voorbeelden | Protocollen | Normen |
+| --- | --- | --- | --- | --- |
+| Fysieke laag | Verzorgt de fysieke overdracht van gegevens | Kabels, connectoren | Ethernet, USB, HDMI | IEEE 802.3, USB 3.0 |
+| Datalinklaag | Zorgt voor betrouwbare overdracht tussen aangrenzende knooppunten | Switches, NIC’s | Ethernet, Wi-Fi (802.11), PPP | IEEE 802.3, IEEE 802.11, RFC 1662 |
+| Netwerklaag | Routeert datapakketten tussen verschillende netwerken | Routers | IP, ICMP, ARP | IPv4 (RFC 791), IPv6 (RFC 2460), ARP (RFC 826) |
+| Transportlaag | Levert gegevens betrouwbaar van begin tot eind | Gateways | TCP, UDP | TCP (RFC 793), UDP (RFC 768) |
+| Sessielaag | Beheert communicatiesessies tussen toepassingen | NetBIOS | NetBIOS, SIP | RFC 1001, RFC 1002, RFC 3261 |
+| Presentatielaag | Verwerkt de syntaxis en betekenis van gegevensuitwisseling | SSL, HTTP | SSL/TLS, HTTP | SSL/TLS (RFC 5246), HTTP (RFC 2616) |
+| Applicatielaag | Communiceert rechtstreeks met toepassingen van eindgebruikers | Webbrowsers, e-mailclients | HTTP, FTP, SMTP, DNS | HTTP (RFC 2616), FTP (RFC 959), SMTP (RFC 5321), DNS (RFC 1035) |
 
 {{< youtube id="0y6FtKsg6J4" >}}
 
@@ -40,7 +43,7 @@ De **fysieke laag** is de onderste laag van het OSI-model en heeft te maken met 
 
 ### Laag 2: Datalinklaag
 
-De **Data Link Layer** is verantwoordelijk voor de **betrouwbare** overdracht van gegevens tussen aangrenzende netwerkknooppunten, zoals switches en netwerkinterfacekaarten (NIC's). Deze laag zorgt voor **foutloze overdracht** en biedt mechanismen voor **flow control** en **foutdetectie**. Veelgebruikte protocollen op deze laag zijn **Ethernet, Wi-Fi (802.11) en Point-to-Point Protocol (PPP)**.
+De **datalinklaag** is verantwoordelijk voor de **betrouwbare** overdracht van gegevens tussen aangrenzende netwerkknooppunten, zoals switches en netwerkinterfacekaarten (NIC's). Deze laag zorgt voor **foutloze overdracht** en biedt mechanismen voor **flow control** en **foutdetectie**. Veelgebruikte protocollen op deze laag zijn **Ethernet, Wi-Fi (802.11) en Point-to-Point Protocol (PPP)**.
 
 ### Laag 3: Netwerklaag
 
@@ -60,19 +63,19 @@ De **presentatielaag** houdt zich bezig met de **syntax en semantiek** van de in
 
 ### Laag 7: Toepassingslaag
 
-De **Applicatielaag** is de bovenste laag van het OSI-model en staat in direct contact met **eindgebruikertoepassingen**. Het biedt diensten die **communicatie met de gebruiker** en **gegevensuitwisseling**** mogelijk maken. Voorbeelden van protocollen op deze laag zijn **HTTP**, **FTP**, **SMTP** en **DNS**.
+De **Applicatielaag** is de bovenste laag van het OSI-model en staat in direct contact met **eindgebruikertoepassingen**. Het biedt diensten die **communicatie met de gebruiker** en **gegevensuitwisseling** mogelijk maken. Voorbeelden van protocollen op deze laag zijn **HTTP**, **FTP**, **SMTP** en **DNS**.
 
 ## Het TCP IP-model
 
 Terwijl het OSI-model een conceptueel kader biedt, is het TCP IP-model de eigenlijke protocolsuite die op het internet wordt gebruikt. Het bestaat uit vier lagen, die overeenkomen met bepaalde lagen van het OSI-model.
 
 
-| TCP IP Laag | Laagbeschrijving | Voorbeelden | Protocollen |
-|---------------------|---------------------------------------------------------------|---------------------|-------------------------------------------------|
-| Netwerkinterfacelaag Behandelt de fysieke overdracht van gegevens via NIC's, Ethernetkabels, Ethernet, Wi-Fi (802.11).
-| Internetlaag: Verantwoordelijk voor adressering, routering en fragmentering van gegevens: Routers: IP, ICMP, ARP.
-| Transportlaag: zorgt voor betrouwbare en verbindingsgerichte communicatie. Gateways: TCP, UDP.
-| Toepassingenlaag: vertegenwoordigt de interface tussen toepassingen en protocollen: webbrowsers, e-mailclients: HTTP, FTP, SMTP, DNS.
+| TCP IP-laag | Beschrijving van de laag | Voorbeelden | Protocollen |
+| --- | --- | --- | --- |
+| Netwerkinterfacelaag | Verzorgt de fysieke overdracht van gegevens | NIC’s, ethernetkabels | Ethernet, Wi-Fi (802.11) |
+| Internetlaag | Verzorgt adressering, routering en fragmentatie van gegevens | Routers | IP, ICMP, ARP |
+| Transportlaag | Biedt betrouwbare, verbindingsgerichte communicatie | Gateways | TCP, UDP |
+| Applicatielaag | Vormt de interface tussen toepassingen en protocollen | Webbrowsers, e-mailclients | HTTP, FTP, SMTP, DNS |
 
 {{< youtube id="OTwp3xtd4dg" >}}
 
@@ -80,7 +83,7 @@ Laten we deze lagen eens verkennen:
 
 ### Laag 1: Netwerkinterfacelaag
 
-De **Netwerkinterfacelaag** komt overeen met de combinatie van de **Physical** en **Data Link** lagen in het OSI-model. Deze laag zorgt voor de fysieke overdracht van gegevens via het netwerk en biedt protocollen voor datalinkbesturing.
+De **Netwerkinterfacelaag** komt overeen met de combinatie van de **fysieke laag** en de **datalinklaag** in het OSI-model. Deze laag zorgt voor de fysieke overdracht van gegevens via het netwerk en biedt protocollen voor datalinkbesturing.
 
 ### Laag 2: Internetlaag
 
@@ -100,11 +103,11 @@ Het begrijpen van de **OSI lagen** en het **TCP IP model** is cruciaal voor iede
 
 
 Referenties:
-- [OSI model](https://en.wikipedia.org/wiki/OSI_model)
-- [TCP IP model](https://www.geeksforgeeks.org/tcp-ip-model/)
+- [OSI-model](https://en.wikipedia.org/wiki/OSI_model)
+- [TCP/IP-model](https://www.geeksforgeeks.org/tcp-ip-model/)
 - [Ethernet](https://www.computernetworkingnotes.com/networking-tutorials/ethernet-standards-and-protocols-explained.html)
 - [Wi-Fi](https://www.wi-fi.org/)
-- [IP address](https://en.wikipedia.org/wiki IP_address)
+- [IP-adres](https://en.wikipedia.org/wiki IP_address)
 - [Transmission Control Protocol](https://en.wikipedia.org/wiki/Transmission_Control_Protocol)
 - [User Datagram Protocol](https://www.cloudflare.com/learning/ddos/glossary/user-datagram-protocol-udp/)
 - [NetBIOS](https://en.wikipedia.org/wiki/NetBIOS)

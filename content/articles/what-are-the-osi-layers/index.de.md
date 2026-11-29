@@ -3,6 +3,7 @@ title: "Grundlagen der Netzwerktechnik: Verstehen der OSI-Schichten und des TCP-
 draft: false
 toc: true
 date: 2023-07-22
+lastmod: 2026-11-28
 description: "Gewinnen Sie ein umfassendes Verständnis der OSI-Schichten und des TCP-IP-Modells, die für Netzwerke unerlässlich sind, um eine effektive Kommunikation und Fehlersuche zu ermöglichen."
 genre: ["Grundlagen der Netzwerkarbeit", "OSI Layers", "TCP IP-Modell", "Netzwerk-Protokolle", "Kommunikationsmodelle", "Grundlagen der Netzwerkarbeit", "Datenübertragung", "Netzwerk-Fehlerbehebung", "Netzarchitektur", "Vernetzungskonzepte"]
 tags: ["OSI-Schichten", "TCP-IP-Modell", "Netzwerk-Grundlagen", "Netzwerkprotokolle", "Kommunikationsmodelle", "Datenübertragung", "Netzwerk-Fehlersuche", "Netzarchitektur", "Netzwerkkonzepte", "Netzwerk-Grundlagen", "Netzwerk-Frameworks", "Erklärung von Netzwerkprotokollen", "Vernetzungsstandards", "physikalische Schicht", "Datenverbindungsschicht", "Netzwerkschicht", "Transportschicht", "Sitzungsschicht", "Präsentationsschicht", "Anwendungsschicht", "TCP-IP-Schichten", "Netzwerkschnittstellenschicht", "Internetschicht", "Transportschicht", "Anwendungsschicht", "Netzwerkprotokolle erklärt", "Netzwerkmodelle", "Netzwerk-Grundlagen erklärt", "Netzwerk-Leitfaden", "Netzwerk-Tutorial", "bewährte Netzwerkpraktiken"]
@@ -10,6 +11,8 @@ cover: "/img/cover/An_animated_illustration_showcasing_a_network.webp"
 coverAlt: "Eine animierte Illustration, die ein Netz miteinander verbundener Knotenpunkte zeigt, zwischen denen Daten fließen, und die effiziente Kommunikation und Vernetzung symbolisiert."
 ---
  Grundlagen der Netzwerktechnik: Die OSI-Schichten und das TCP-IP-Modell verstehen
+
+## Grundlagen der Netzwerktechnik: Verstehen der OSI-Schichten und des TCP-IP-Modells
 
 ### Einführung
 
@@ -23,7 +26,7 @@ Das **OSI-Modell** ist ein konzeptioneller Rahmen, der beschreibt, wie Netzwerkp
 | OSI-Schicht | Schichtenbeschreibung | Beispiele | Protokolle | Standards |
 |----------------|---------------------------------------------------------------|---------------------|------------------------------------------------|---------------------------------------------|
 | Physikalische Schicht | Beschäftigt sich mit der physikalischen Übertragung von Daten | Kabel, Anschlüsse | Ethernet, USB, HDMI | IEEE 802.3, USB 3.0 |
-| Data Link Layer | Sorgt für die zuverlässige Übertragung von Daten zwischen benachbarten Knoten | Switches, NICs | Ethernet, Wi-Fi (802.11), PPP | IEEE 802.3, IEEE 802.11, RFC 1662 |
+| Datenverbindungsschicht | Sorgt für die zuverlässige Übertragung von Daten zwischen benachbarten Knoten | Switches, NICs | Ethernet, Wi-Fi (802.11), PPP | IEEE 802.3, IEEE 802.11, RFC 1662 |
 | Netzwerkschicht | Leitet Datenpakete über verschiedene Netzwerke hinweg | Router | IP, ICMP, ARP | IPv4 (RFC 791), IPv6 (RFC 2460), ARP (RFC 826)|
 | Transportschicht | Bietet zuverlässige End-to-End-Datenübertragung | Gateways | TCP, UDP | TCP (RFC 793), UDP (RFC 768) |
 | Sitzungsschicht | Verwaltet Kommunikationssitzungen zwischen Anwendungen | NetBIOS | NetBIOS, SIP | RFC 1001, RFC 1002, RFC 3261 |
@@ -100,11 +103,11 @@ Das Verständnis der **OSI-Schichten** und des **TCP-IP-Modells** ist für jeden
 
 
 Referenzen:
-- [OSI model](https://en.wikipedia.org/wiki/OSI_model)
-- [TCP IP model](https://www.geeksforgeeks.org/tcp-ip-model/)
+- [OSI-Modell](https://en.wikipedia.org/wiki/OSI_model)
+- [TCP/IP-Modell](https://www.geeksforgeeks.org/tcp-ip-model/)
 - [Ethernet](https://www.computernetworkingnotes.com/networking-tutorials/ethernet-standards-and-protocols-explained.html)
 - [Wi-Fi](https://www.wi-fi.org/)
-- [IP address](https://en.wikipedia.org/wiki IP_address)
+- [IP-Adresse](https://en.wikipedia.org/wiki IP_address)
 - [Transmission Control Protocol](https://en.wikipedia.org/wiki/Transmission_Control_Protocol)
 - [User Datagram Protocol](https://www.cloudflare.com/learning/ddos/glossary/user-datagram-protocol-udp/)
 - [NetBIOS](https://en.wikipedia.org/wiki/NetBIOS)

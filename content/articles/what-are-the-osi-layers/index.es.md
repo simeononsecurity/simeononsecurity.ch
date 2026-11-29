@@ -3,6 +3,7 @@ title: "Conceptos básicos sobre redes: Comprensión de las capas OSI y del mode
 draft: false
 toc: true
 date: 2023-07-22
+lastmod: 2026-11-28
 description: "Obtenga un conocimiento exhaustivo de las capas OSI y del modelo TCP IP, marcos esenciales en la creación de redes, para facilitar la comunicación eficaz y la resolución de problemas."
 genre: ["Conceptos básicos sobre redes", "Capas OSI", "Modelo TCP IP", "Protocolos de red", "Modelos de comunicación", "Fundamentos de las redes", "Transmisión de datos", "Solución de problemas de red", "Arquitectura de red", "Conceptos de red"]
 tags: ["Capas OSI", "Modelo TCP IP", "conceptos básicos de redes", "protocolos de red", "modelos de comunicación", "transmisión de datos", "solución de problemas de red", "arquitectura de red", "conceptos de red", "fundamentos de redes", "marcos de trabajo en red", "explicación de los protocolos de red", "normas de conexión en red", "capa física", "capa de enlace de datos", "capa de red", "capa de transporte", "capa de sesión", "capa de presentación", "capa de aplicación", "Capas TCP IP", "capa de interfaz de red", "capa de internet", "capa de transporte", "capa de aplicación", "explicación de los protocolos de red", "modelos de red", "explicación de los fundamentos de las redes", "guía de redes", "tutorial de redes", "mejores prácticas de trabajo en red"]
@@ -10,6 +11,8 @@ cover: "/img/cover/An_animated_illustration_showcasing_a_network.webp"
 coverAlt: "Ilustración animada que muestra una red de nodos interconectados con datos que fluyen entre ellos, simbolizando una comunicación y una red eficientes."
 ---
  Conceptos básicos sobre redes: Comprensión de las capas OSI y del modelo IP TCP
+
+## Conceptos básicos sobre redes: Comprensión de las capas OSI y del modelo IP TCP
 
 ### Introducción
 
@@ -20,15 +23,15 @@ En el mundo de las redes, es esencial comprender los protocolos y modelos que ri
 El **modelo OSI** es un marco conceptual que describe cómo los protocolos de red interactúan y permiten la comunicación entre diferentes sistemas. Consta de siete capas, cada una con sus propias responsabilidades.
 
 
-| Capas OSI | Descripción de Capas | Ejemplos | Protocolos | Estándares | Descripción de Capas OSI | Ejemplos | Protocolos | Estándares
-|----------------|---------------------------------------------------------------|---------------------|------------------------------------------------|---------------------------------------------|
-| Capa Física | Se ocupa de la transmisión física de datos | Cables, conectores | Ethernet, USB, HDMI | IEEE 802.3, USB 3.0 | Capa de Enlace de Datos
-| Capa de enlace de datos | Garantiza la transferencia fiable de datos entre nodos adyacentes | Conmutadores, NIC | Ethernet, Wi-Fi (802.11), PPP | IEEE 802.3, IEEE 802.11, RFC 1662 | Capa de red | Enruta los datos a través de la red.
-| Capa de red | Enruta los paquetes de datos a través de diferentes redes | Enrutadores | IP, ICMP, ARP | IPv4 (RFC 791), IPv6 (RFC 2460), ARP (RFC 826)| Capa de transporte | Proporciona una capa de transporte segura.
-| Capa de Transporte | Proporciona una entrega de datos fiable de extremo a extremo | Pasarelas | TCP, UDP | TCP (RFC 793), UDP (RFC 768) | Capa de Sesión | Gestiona la capa de sesión | IP, ICMP, ARP
-| Capa de Sesión: Gestiona las sesiones de comunicación entre aplicaciones: NetBIOS, SIP, RFC 1001, RFC 1002, RFC 3261.
-| Capa de presentación: se ocupa de la sintaxis y la semántica del intercambio de información: SSL, HTTP, SSL/TLS, HTTP, SSL/TLS (RFC 5246), HTTP (RFC 2616).
-| Capa de aplicación: Interactúa directamente con las aplicaciones de usuario final: Navegadores web, clientes de correo electrónico: HTTP, FTP, SMTP, DNS: HTTP (RFC 2616), FTP (RFC 959), SMTP (RFC 5321), DNS (RFC 1035).
+| Capa OSI | Descripción de la capa | Ejemplos | Protocolos | Normas |
+| --- | --- | --- | --- | --- |
+| Capa física | Se ocupa de la transmisión física de datos | Cables, conectores | Ethernet, USB, HDMI | IEEE 802.3, USB 3.0 |
+| Capa de enlace de datos | Garantiza la transferencia fiable de datos entre nodos adyacentes | Conmutadores, NIC | Ethernet, Wi-Fi (802.11), PPP | IEEE 802.3, IEEE 802.11, RFC 1662 |
+| Capa de red | Enruta paquetes de datos entre redes | Enrutadores | IP, ICMP, ARP | IPv4 (RFC 791), IPv6 (RFC 2460), ARP (RFC 826) |
+| Capa de transporte | Proporciona una entrega de datos fiable de extremo a extremo | Pasarelas | TCP, UDP | TCP (RFC 793), UDP (RFC 768) |
+| Capa de sesión | Gestiona sesiones de comunicación entre aplicaciones | NetBIOS | NetBIOS, SIP | RFC 1001, RFC 1002, RFC 3261 |
+| Capa de presentación | Trata la sintaxis y la semántica del intercambio de información | SSL, HTTP | SSL/TLS, HTTP | SSL/TLS (RFC 5246), HTTP (RFC 2616) |
+| Capa de aplicación | Interactúa directamente con aplicaciones de usuario final | Navegadores web, clientes de correo | HTTP, FTP, SMTP, DNS | HTTP (RFC 2616), FTP (RFC 959), SMTP (RFC 5321), DNS (RFC 1035) |
 
 {{< youtube id="0y6FtKsg6J4" >}}
 
@@ -67,12 +70,12 @@ La **Capa de Aplicación** es la capa superior del modelo OSI e interactúa dire
 Mientras que el modelo OSI proporciona un marco conceptual, el modelo TCP IP es el conjunto de protocolos utilizado en Internet. Comprende cuatro capas, que se alinean con ciertas capas del modelo OSI.
 
 
-| Capa TCP IP | Descripción de la Capa | Ejemplos | Protocolos | Descripción de la Capa | Ejemplos | Protocolos | Descripción de la Capa | Ejemplos | Protocolos
-|---------------------|---------------------------------------------------------------|---------------------|-------------------------------------------------|
-| Capa de Interfaz de Red | Se encarga de la transmisión física de datos | NICs, cables Ethernet | Ethernet, Wi-Fi (802.11) | Capa de Internet | Se encarga de la transmisión física de datos | TCP
-| Capa de Internet | Se encarga del direccionamiento, enrutamiento y fragmentación de los datos | Enrutadores | IP, ICMP, ARP | Capa de transporte | Se encarga de la transmisión física de los datos | NIC, cables Ethernet | Ethernet, Wi-Fi (802.11)
-| Capa de transporte | Proporciona una comunicación fiable y orientada a la conexión | Pasarelas | TCP, UDP | Capa de aplicación | Representa la capa de aplicación.
-| Capa de aplicación | Representa la interfaz entre aplicaciones y protocolos | Navegadores web, clientes de correo electrónico | HTTP, FTP, SMTP, DNS | Capa de transporte | Proporciona una comunicación fiable y orientada a la conexión | Pasarelas | TCP, UDP
+| Capa TCP IP | Descripción de la capa | Ejemplos | Protocolos |
+| --- | --- | --- | --- |
+| Capa de interfaz de red | Gestiona la transmisión física de datos | NIC, cables Ethernet | Ethernet, Wi-Fi (802.11) |
+| Capa de Internet | Se encarga del direccionamiento, el enrutamiento y la fragmentación de datos | Enrutadores | IP, ICMP, ARP |
+| Capa de transporte | Proporciona una comunicación fiable y orientada a la conexión | Pasarelas | TCP, UDP |
+| Capa de aplicación | Representa la interfaz entre aplicaciones y protocolos | Navegadores web, clientes de correo | HTTP, FTP, SMTP, DNS |
 
 {{< youtube id="OTwp3xtd4dg" >}}
 
@@ -100,11 +103,11 @@ Entender las **capas OSI** y el **modelo IP TCP** es crucial para cualquier pers
 
 
 Referencias:
-- [OSI model](https://en.wikipedia.org/wiki/OSI_model)
-- [TCP IP model](https://www.geeksforgeeks.org/tcp-ip-model/)
+- [modelo OSI](https://en.wikipedia.org/wiki/OSI_model)
+- [modelo TCP/IP](https://www.geeksforgeeks.org/tcp-ip-model/)
 - [Ethernet](https://www.computernetworkingnotes.com/networking-tutorials/ethernet-standards-and-protocols-explained.html)
 - [Wi-Fi](https://www.wi-fi.org/)
-- [IP address](https://en.wikipedia.org/wiki IP_address)
+- [dirección IP](https://en.wikipedia.org/wiki IP_address)
 - [Transmission Control Protocol](https://en.wikipedia.org/wiki/Transmission_Control_Protocol)
 - [User Datagram Protocol](https://www.cloudflare.com/learning/ddos/glossary/user-datagram-protocol-udp/)
 - [NetBIOS](https://en.wikipedia.org/wiki/NetBIOS)
