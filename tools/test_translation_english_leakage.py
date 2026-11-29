@@ -1030,6 +1030,19 @@ class FencedProseTests(unittest.TestCase):
             ["table 1, row 1, cell 2: mean prefix reuse per trial"],
         )
 
+    def test_accepts_exact_historical_mcse_tracks_but_flags_generic_table_labels(self):
+        table = (
+            "| Credential | Track |\n"
+            "| --- | --- |\n"
+            "| Microsoft MCSE | Cloud Platform and Infrastructure, Data Management and Analytics |\n"
+            "| General note | Total certifications |\n"
+        )
+
+        self.assertEqual(
+            copied_english_table_cells(table, table, "pa"),
+            ["table 1, row 3, cell 2: total certifications"],
+        )
+
     def test_flags_descriptive_table_cells_without_stopwords(self):
         table = "| Average latency |\n| --- |\n| 42 ms |\n"
         self.assertEqual(
@@ -2750,6 +2763,30 @@ class FencedProseTests(unittest.TestCase):
         self.assertEqual(len(findings), 1)
         self.assertIn("Enable two-factor authentication", findings[0])
 
+    def test_dutch_factor_cognate_does_not_flag_a_translated_internal_link(self):
+        with TemporaryDirectory() as temporary_directory:
+            articles = Path(temporary_directory) / "articles"
+            sibling = articles / "two-factor-authentication"
+            sibling.mkdir(parents=True)
+            (sibling / "index.nl.md").write_text(
+                "---\ntitle: 'Twee-factor-authenticatie'\n---\n", encoding="utf-8"
+            )
+            url = "https://simeononsecurity.com/articles/two-factor-authentication/"
+            source = f"See [Two-factor authentication]({url})."
+            translated = f"Lees [Twee-factor-authenticatie]({url})."
+            english_fallback = f"Lees [Two-factor authentication]({url})."
+
+            with patch("check_translation_english_leakage.ARTICLES", articles):
+                translated_findings = copied_english_internal_link_labels(
+                    source, translated, "nl"
+                )
+                fallback_findings = copied_english_internal_link_labels(
+                    source, english_fallback, "nl"
+                )
+
+        self.assertEqual(translated_findings, [])
+        self.assertEqual(len(fallback_findings), 1)
+
     def test_strict_gate_blocks_copied_internal_link_label(self):
         with TemporaryDirectory() as temporary_directory:
             root = Path(temporary_directory).resolve()
@@ -3739,6 +3776,34 @@ print('She said "Continue before saving"')
         self.assertIn("runtime allowance", findings)
         self.assertIn("Relevant context", findings)
         self.assertEqual(copied_english_mixed_phrases(source, target, "fr"), [])
+
+    def test_ignores_mixed_phrase_fragments_inside_exact_dod_titles(self):
+        source = (
+            "**Office of the Chairman of the Joint Chiefs of Staff (CJCS)** oversees readiness.\n"
+            "**Under Secretary of Defense for Personnel and Readiness (USD(P&R))** provides guidance.\n"
+            "**Under Secretary of Defense for Intelligence and Security (USD(I&S))** coordinates standards."
+        )
+        target = (
+            "**Office of the Chairman of the Joint Chiefs of Staff (CJCS)** يشرف على الجاهزية.\n"
+            "**Under Secretary of Defense for Personnel and Readiness (USD(P&R))** يقدم التوجيهات.\n"
+            "**Under Secretary of Defense for Intelligence and Security (USD(I&S))** ينسق المعايير."
+        )
+
+        self.assertEqual(copied_english_mixed_phrases(source, target, "ar"), [])
+
+    def test_still_flags_copied_prose_near_an_exact_dod_title(self):
+        source = (
+            "**Under Secretary of Defense for Intelligence and Security (USD(I&S))** oversees standards.\n"
+            "Please review the network security policy carefully."
+        )
+        target = (
+            "**Under Secretary of Defense for Intelligence and Security (USD(I&S))** يشرف على المعايير.\n"
+            "Please review the network security policy carefully."
+        )
+
+        findings = copied_english_mixed_phrases(source, target, "ar")
+
+        self.assertTrue(any("Please review" in finding for finding in findings))
 
     def test_strict_gate_blocks_generic_technical_descriptors(self):
         with TemporaryDirectory() as temporary_directory:

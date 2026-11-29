@@ -105,6 +105,11 @@ TRANSLITERATED_GENERIC_ENGLISH_TERMS = {
     "pa": {"incident response": {"ਇਨਸਿਡੈਂਟ ਰਿਸਪਾਂਸ"}},
 }
 MIXED_PHRASE_FIXED_VALUES = {"astra max", "glm-5 max", "opus max"}
+MIXED_PHRASE_FIXED_TITLES = {
+    "office of the chairman of the joint chiefs of staff",
+    "under secretary of defense for personnel and readiness",
+    "under secretary of defense for intelligence and security",
+}
 MIXED_PHRASE_STRICT_BLOCKER_THRESHOLD = 20
 LOCALE_ACCEPTED_TAXONOMY_LOANWORDS = {
     "de": {"cloud computing", "python interpreter"},
@@ -164,6 +169,8 @@ LOCALIZED_TECHNICAL_LOANWORDS = {
     # Italian uses "password" in standard phrases such as "gestore di password".
     # Exact copied labels still fail the equality check below.
     "it": {"password"},
+    # Dutch uses the cognate "factor" in "Twee-factor-authenticatie".
+    "nl": {"factor"},
 }
 UNLABELED_FENCE_SINGLE_WORD_LABELS = {
     "additional", "category", "common", "description", "device", "done",
@@ -1697,6 +1704,7 @@ TABLE_FIXED_NAMES = {
     "migrate for compute engine",
     "n a",
     "n a bigquery dataplex",
+    "cloud platform and infrastructure data management and analytics",
 }
 
 
@@ -2246,12 +2254,30 @@ def copied_english_mixed_phrases(source: str, target: str, locale: str) -> list[
         return []
 
     word_pattern = re.compile(r"[A-Za-z][A-Za-z0-9'-]*")
+    title_patterns = [
+        re.compile(
+            r"(?<![A-Za-z])"
+            + r"\s+".join(re.escape(word) for word in title.split())
+            + r"(?![A-Za-z])",
+            re.I,
+        )
+        for title in MIXED_PHRASE_FIXED_TITLES
+    ]
 
-    def phrases(text: str) -> dict[tuple[tuple[str, ...], tuple[bool, ...]], str]:
-        found: dict[tuple[tuple[str, ...], tuple[bool, ...]], str] = {}
+    def phrases(
+        text: str,
+    ) -> dict[tuple[tuple[str, ...], tuple[bool, ...]], list[tuple[str, bool]]]:
+        found: dict[
+            tuple[tuple[str, ...], tuple[bool, ...]], list[tuple[str, bool]]
+        ] = {}
         for line in visible_text(text).splitlines():
             matches = list(word_pattern.finditer(line))
             words = [match.group() for match in matches]
+            official_title_spans = [
+                match.span()
+                for pattern in title_patterns
+                for match in pattern.finditer(line)
+            ]
             letter_counts = [
                 sum(char.isascii() and char.isalpha() for char in word)
                 for word in words
@@ -2281,17 +2307,37 @@ def copied_english_mixed_phrases(source: str, target: str, locale: str) -> list[
                         tuple(word.lower() for word in original),
                         tuple(word[:1].isupper() for word in original),
                     )
-                    found.setdefault(key, " ".join(original))
+                    window_start = matches[start].start()
+                    window_end = matches[start + size - 1].end()
+                    inside_official_title = any(
+                        title_start <= window_start and window_end <= title_end
+                        for title_start, title_end in official_title_spans
+                    )
+                    found.setdefault(key, []).append(
+                        (" ".join(original), inside_official_title)
+                    )
         return found
 
     source_phrases = phrases(source)
     target_phrases = phrases(target)
     matches = source_phrases.keys() & target_phrases.keys()
-    return sorted(
-        source_phrases[key]
-        for key in matches
-        if " ".join(key[0]) not in MIXED_PHRASE_FIXED_VALUES
-    )
+    findings = []
+    for key in matches:
+        phrase = " ".join(key[0])
+        if phrase in MIXED_PHRASE_FIXED_VALUES:
+            continue
+        phrase_is_title_fragment = any(
+            f" {phrase} " in f" {title} "
+            for title in MIXED_PHRASE_FIXED_TITLES
+        )
+        if (
+            phrase_is_title_fragment
+            and all(in_title for _, in_title in source_phrases[key])
+            and all(in_title for _, in_title in target_phrases[key])
+        ):
+            continue
+        findings.append(source_phrases[key][0][0])
+    return sorted(findings)
 
 
 def copied_english_generic_terms(source: str, target: str, locale: str) -> list[str]:

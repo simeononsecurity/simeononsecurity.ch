@@ -95,6 +95,11 @@
   name the English source hash `source_sha256`, `english_source_sha256`, or
   `source_english_sha256`; verify the declared path and hash instead of assuming
   one field name or treating an absent guessed key as source drift.
+  Before marking a snapshot frozen or sending it for review, verify that
+  `snapshot_path` resolves to the candidate directory, the manifest marks the
+  snapshot frozen, and a recomputed content digest matches the manifest's exact
+  file set. A copied manifest from another batch does not freeze the current
+  directory.
 - Before assigning remaining locales in an unfinished candidate, enumerate its
   actual `index.<code>.md` files and verify their hashes against the candidate
   records. Derive the missing-code set from Hugo's configured locales minus the
@@ -520,6 +525,9 @@
   fixed identifiers when context supports them.
   Review each flag in context, then translate copied reader-facing prose before
   freezing the hash snapshot.
+  The Dutch link label `Twee-factor-authenticatie` correctly translates
+  `Two-factor authentication`; the checker treats `factor` as a Dutch cognate
+  only for this shared-word comparison. An unchanged English label still blocks.
   After the segment scan, read the complete article prose once in each target
   language against the English source. If a localized sentence repeatedly uses
   ordinary English words such as `single-user`, `trials`, `median`, `default`,
@@ -530,6 +538,13 @@
   and accepted technical terms only; translate generic descriptions and
   connective wording. Require the peer reviewer to perform the same whole-file
   language read and record any retained English term with a specific reason.
+  Mixed-script phrase fragments inside the exact DoD titles `Office of the
+  Chairman of the Joint Chiefs of Staff`, `Under Secretary of Defense for
+  Personnel and Readiness`, and `Under Secretary of Defense for Intelligence
+  and Security` are proper-name matches when the complete source title appears
+  in the same target line. Preserve those canonical titles and translate the
+  surrounding prose. The checker suppresses only fragments contained in those
+  complete source-matched titles; it still flags copied prose elsewhere.
   Treat every unexplained `English_reader_heading_copy` finding as an approval
   blocker. An official English term does not make a descriptive heading
   translated: localize the heading wording and retain the acronym or fixed
@@ -557,6 +572,10 @@
   identifier, or fixed value. After editing, rerun
   `tools/check_translation_english_leakage.py` on the affected article bundles
   and recheck the `copied_english_table_cells` report column before approval.
+  The exact combined MCSE track cell `Cloud Platform and Infrastructure, Data
+  Management and Analytics` is a historical credential-title pair. Retain the
+  exact source value in that table; do not exempt either track name by itself
+  or generic table wording such as `Total certifications`.
   A locale filename, nonempty body, expected-script sample, or low file-wide
   English ratio does not establish translated coverage. Before approval, inspect
   the title, description, opening, every section, and reader-facing examples in
