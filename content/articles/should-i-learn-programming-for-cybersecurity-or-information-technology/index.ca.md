@@ -1,12 +1,12 @@
 ---
 title: "Hauries d'aprendre programació per a TI i ciberseguretat?"
 date: 2023-02-12
-lastmod: 2026-11-07
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: "Tria les habilitats de programació útils per a la teva trajectòria en TI o ciberseguretat i comença amb PowerShell, Bash, Python, Ansible, Packer o Terraform."
-genre: ["IT and Cyber Security", "Programming Skills", "Career Advancement", "Automation", "Command Line", "Scripting", "Infrastructure Deployment", "Data Analysis", "Security Testing", "Professional Development"]
-tags: ["IT and Cyber Security", "Programming Skills", "Career Advancement", "PowerShell", "Bash", "Python", "Ansible", "Packer", "Terraform", "Automation", "Command Line", "Scripting", "Infrastructure Deployment", "Data Analysis", "Security Testing", "IT Careers", "Cyber Security Careers", "IT Professionals", "Cyber Security Professionals", "Network Automation", "Security Analysis", "Scripting Languages", "Configuration Management", "Infrastructure as Code", "IT Automation", "IT Industry", "Cyber Security Industry", "Job Market", "IT Skills"]
+genre: ["TI i ciberseguretat", "Habilitats de programació", "Progrés professional", "Automatització", "Línia d'ordres", "Creació de scripts", "Desplegament d'infraestructura", "Anàlisi de dades", "Proves de seguretat", "Desenvolupament professional"]
+tags: ["TI i ciberseguretat", "Habilitats de programació", "Progrés professional", "PowerShell", "Bash", "Python", "Ansible", "Packer", "Terraform", "Automatització", "Línia d'ordres", "Creació de scripts", "Desplegament d'infraestructura", "Anàlisi de dades", "Proves de seguretat", "Carreres de TI", "Carreres en ciberseguretat", "Professionals de TI", "Professionals de ciberseguretat", "Automatització de xarxes", "Anàlisi de seguretat", "Llenguatges de scripts", "Gestió de la configuració", "Infraestructura com a codi", "Automatització de TI", "Sector de TI", "Sector de la ciberseguretat", "Mercat laboral", "Competències de TI"]
 cover: "/img/cover/A_person_sitting_in_front_of_a_computer_typing_code.webp"
 coverAlt: "Una persona asseguda davant d'un ordinador escriu codi en una interfície de línia d'ordres, mentre el text es desplaça per la pantalla."
 coverCaption: "Aprofita el potencial de la programació en TI i ciberseguretat."
