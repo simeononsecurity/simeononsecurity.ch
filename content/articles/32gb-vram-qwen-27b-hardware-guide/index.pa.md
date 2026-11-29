@@ -1,12 +1,12 @@
 ---
 title: "Qwen 27B ਲਈ 32GB VRAM: ਅਕਤੂਬਰ 2026 ਦੀ ਸਥਾਨਕ AI ਹਾਰਡਵੇਅਰ ਗਾਈਡ"
 date: 2026-10-03
-lastmod: 2026-11-14
+lastmod: 2026-11-28
 toc: true
 draft: false
 description: "ਅਕਤੂਬਰ 2026 ਦੀ ਇਹ ਕਾਰਗਰ ਗਾਈਡ 32GB ਵਰਤਣਯੋਗ ਐਕਸਲੇਰੇਟਰ ਮੈਮੋਰੀ ਨਾਲ Qwen 27B ਮਾਡਲ ਚਲਾਉਣ ਦੇ ਤਰੀਕੇ ਦੱਸਦੀ ਹੈ। ਸਿੰਗਲ GPU, ਦੋ-ਕਾਰਡ ਬਿਲਡ, ਯੂਨੀਫਾਈਡ ਮੈਮੋਰੀ, ਵਰਤੇ ਡਾਟਾ-ਸੈਂਟਰ ਕਾਰਡ, ਕਿਰਾਏ ਦੀ ਕੰਪਿਊਟਿੰਗ, ਸਾਫਟਵੇਅਰ ਸਹਾਇਤਾ ਅਤੇ ਪੂਰੇ ਕਾਂਟੈਕਸਟ ਦੀਆਂ ਹੱਦਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ।"
 genre: ["ਸਥਾਨਕ AI", "AI ਹਾਰਡਵੇਅਰ", "GPU ਬੈਂਚਮਾਰਕਿੰਗ", "ਸਵੈ-ਹੋਸਟਡ AI", "ਕੰਪਿਊਟਰ ਹਾਰਡਵੇਅਰ", "AI ਅਰਥਸ਼ਾਸਤਰ"]
-tags: ["32GB VRAM", "Qwen 27B", "Qwen3.8 27B", "ਸਥਾਨਕ AI", "GPU ਖਰੀਦ ਗਾਈਡ", "VRAM", "llama.cpp", "RTX 5090", "RTX 5060 Ti", "Radeon AI PRO R9700", "Intel Arc Pro B70", "Tesla V100", "AMD Instinct MI50", "GPU ਕਿਰਾਇਆ", "ਲੰਮਾ ਕਾਂਟੈਕਸਟ", "KV cache", "ਮਲਟੀ GPU", "tensor split", "CUDA", "ROCm", "Metal", "ਯੂਨੀਫਾਈਡ ਮੈਮੋਰੀ", "ਸਥਾਨਕ LLM", "AI ਵਰਕਸਟੇਸ਼ਨ"]
+tags: ["32GB VRAM","Qwen 27B","Qwen3.8 27B","ਸਥਾਨਕ AI","GPU ਖਰੀਦ ਗਾਈਡ","VRAM","llama.cpp","RTX 5090","RTX 5060 Ti","Radeon AI PRO R9700","Intel Arc Pro B70","Tesla V100","AMD Instinct MI50","GPU ਕਿਰਾਇਆ","ਲੰਮਾ ਕਾਂਟੈਕਸਟ","KV cache","ਕਈ GPU","ਟੈਂਸਰ ਵੰਡ","CUDA","ROCm","Metal","ਇਕਜੁੱਟ ਮੈਮੋਰੀ","ਸਥਾਨਕ LLM","AI ਵਰਕਸਟੇਸ਼ਨ"]
 cover: "/img/cover/local-ai-2026-qwen3-8-bonsai-2-27b-models.webp"
 coverAlt: "ਗ੍ਰਾਫਿਕਸ ਕਾਰਡ ਅਤੇ ਸਥਾਨਕ AI ਮਾਡਲ ਦੀ ਕਾਰਗੁਜ਼ਾਰੀ ਦੇ ਅੰਕੜੇ ਦਿਖਾਉਂਦੀਆਂ ਸਕ੍ਰੀਨਾਂ ਵਾਲਾ ਉੱਚ-ਤਕਨੀਕੀ ਵਰਕਸਟੇਸ਼ਨ"
 coverCaption: ""
@@ -17,186 +17,189 @@ ref: ["/articles/local-ai-2026-build-your-rig-now", "/articles/qwen38-27b-vast-a
 
 *ਅਕਤੂਬਰ 2026 ਵਿੱਚ VRAM ਦੀ ਗਿਣਤੀ ਇਕੱਲੀ ਨਾ ਦੇਖੋ। ਵਰਤਣਯੋਗ ਮੈਮੋਰੀ ਅਤੇ ਪ੍ਰਤੀ ਡਾਲਰ ਪੂਰਾ ਹੋਇਆ ਕੰਮ ਦੇਖੋ।*
 
-ਇਹ ਗਾਈਡ ਵੱਡੀ ਕਾਂਟੈਕਸਟ ਵਿੰਡੋ ਨਾਲ 6-ਬਿਟ ਗੁਣਵੱਤਾ ਵਾਲਾ Qwen 27B ਮਾਡਲ ਚਲਾਉਣ ਦੇ ਕਾਰਗਰ ਤਰੀਕੇ ਵੇਖਦੀ ਹੈ। ਇਹ ਪ੍ਰਕਾਸ਼ਿਤ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਨੂੰ ਰਿਪੋਰਟ ਕੀਤੇ ਟੈਸਟ ਨਤੀਜਿਆਂ ਤੋਂ ਵੱਖ ਕਰਦੀ ਹੈ, ਕਿਉਂਕਿ ਕਿਸੇ ਇੱਕ ਵਿਅਕਤੀ ਦਾ tokens-per-second ਨਤੀਜਾ GPU ਦੀ ਸਾਰਵਭੌਮ ਵਿਸ਼ੇਸ਼ਤਾ ਨਹੀਂ ਹੁੰਦਾ।
+ਇਹ ਗਾਈਡ ਵੱਡੀ ਕਾਂਟੈਕਸਟ ਵਿੰਡੋ ਨਾਲ 6-ਬਿਟ ਗੁਣਵੱਤਾ ਵਾਲਾ Qwen 27B ਮਾਡਲ ਚਲਾਉਣ ਦੇ ਕਾਰਗਰ ਤਰੀਕੇ ਵੇਖਦੀ ਹੈ। ਇਹ ਪ੍ਰਕਾਸ਼ਿਤ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਨੂੰ ਰਿਪੋਰਟ ਕੀਤੇ ਟੈਸਟ ਨਤੀਜਿਆਂ ਤੋਂ ਵੱਖ ਕਰਦੀ ਹੈ, ਕਿਉਂਕਿ ਕਿਸੇ ਇੱਕ ਵਿਅਕਤੀ ਦਾ ਟੋਕਨ-ਪ੍ਰਤੀ-second ਨਤੀਜਾ GPU ਦੀ ਸਾਰਵਭੌਮ ਵਿਸ਼ੇਸ਼ਤਾ ਨਹੀਂ ਹੁੰਦਾ।
 
 ## 32GB ਨੂੰ ਟੀਚਾ ਕਿਉਂ ਬਣਾਇਆ ਜਾਂਦਾ ਹੈ
 
-ਮੈਮੋਰੀ ਦੀ ਲੋੜ ਵਜ਼ਨਾਂ ਤੋਂ ਸ਼ੁਰੂ ਹੁੰਦੀ ਹੈ। ਇੱਕ dense 27B ਮਾਡਲ ਜਨਰੇਸ਼ਨ ਦੌਰਾਨ ਪੂਰਾ parameter set ਪੜ੍ਹਦਾ ਹੈ। 6-ਬਿਟ quantization ਵਿੱਚ runtime allocation ਅਤੇ ਕਾਂਟੈਕਸਟ ਮੈਮੋਰੀ ਜੋੜਨ ਤੋਂ ਪਹਿਲਾਂ ਵਜ਼ਨ ਲਗਭਗ **20.5GB** ਲੈਂਦੇ ਹਨ।
+ਮੈਮੋਰੀ ਦੀ ਲੋੜ ਵਜ਼ਨਾਂ ਤੋਂ ਸ਼ੁਰੂ ਹੁੰਦੀ ਹੈ। ਇੱਕ dense 27B ਮਾਡਲ ਜਨਰੇਸ਼ਨ ਦੌਰਾਨ ਪੂਰਾ ਪੈਰਾਮੀਟਰ ਸੈੱਟ ਪੜ੍ਹਦਾ ਹੈ। 6-ਬਿਟ quantization ਵਿੱਚ ਰਨਟਾਈਮ ਵੰਡ ਅਤੇ ਕਾਂਟੈਕਸਟ ਮੈਮੋਰੀ ਜੋੜਨ ਤੋਂ ਪਹਿਲਾਂ ਵਜ਼ਨ ਲਗਭਗ **20.5GB** ਲੈਂਦੇ ਹਨ।
 
-128K-token ਕਾਂਟੈਕਸਟ ਹੋਰ ਵੱਡੀ allocation ਜੋੜਦਾ ਹੈ। ਸਹੀ KV-cache ਆਕਾਰ ਮਾਡਲ architecture, cache precision, batch settings ਅਤੇ backend ਨਾਲ ਬਦਲਦਾ ਹੈ। ਲਗਭਗ **8GB** ਦਾ ਕਾਰਗਰ ਅੰਦਾਜ਼ਾ ਵਜ਼ਨਾਂ ਅਤੇ ਕੈਸ਼ ਨੂੰ ਮਿਲਾ ਕੇ **28.5GB** ਦੇ ਨੇੜੇ ਲਿਆਉਂਦਾ ਹੈ। ਇਸ ਤੋਂ ਪਹਿਲਾਂ ਓਪਰੇਟਿੰਗ ਸਿਸਟਮ ਅਤੇ inference runtime ਆਪਣਾ ਹਿੱਸਾ ਲੈਂਦੇ ਹਨ।
+128K-ਟੋਕਨ ਕਾਂਟੈਕਸਟ ਹੋਰ ਵੱਡੀ ਵੰਡ ਜੋੜਦਾ ਹੈ। ਸਹੀ KV-ਕੈਸ਼ ਆਕਾਰ ਮਾਡਲ architecture, ਕੈਸ਼ precision, ਬੈਚ ਸੈਟਿੰਗਾਂ ਅਤੇ ਬੈਕਐਂਡ ਨਾਲ ਬਦਲਦਾ ਹੈ। ਲਗਭਗ **8GB** ਦਾ ਕਾਰਗਰ ਅੰਦਾਜ਼ਾ ਵਜ਼ਨਾਂ ਅਤੇ ਕੈਸ਼ ਨੂੰ ਮਿਲਾ ਕੇ **28.5GB** ਦੇ ਨੇੜੇ ਲਿਆਉਂਦਾ ਹੈ। ਇਸ ਤੋਂ ਪਹਿਲਾਂ ਓਪਰੇਟਿੰਗ ਸਿਸਟਮ ਅਤੇ ਇਨਫਰੈਂਸ ਰਨਟਾਈਮ ਆਪਣਾ ਹਿੱਸਾ ਲੈਂਦੇ ਹਨ।
 
 | ਸੰਰਚਨਾ | ਕੀ ਸਹਾਇਕ ਹੈ |
 |---|---|
-| **24GB discrete GPU** | ਘੱਟ ਕਾਂਟੈਕਸਟ ਨਾਲ 4-ਬਿਟ ਵਜ਼ਨ, ਜਾਂ ਅੰਸ਼ਕ offload |
-| **32GB discrete GPU** | ਵਰਤਣਯੋਗ 128K ਕਾਂਟੈਕਸਟ ਟੀਚੇ ਨਾਲ 6-ਬਿਟ ਵਜ਼ਨ |
-| **ਦੋ 16GB GPU** | runtime overhead ਲਈ ਘੱਟ headroom ਵਾਲਾ split model |
-| **64GB ਯੂਨੀਫਾਈਡ ਮੈਮੋਰੀ** | ਵੱਡਾ ਕਾਂਟੈਕਸਟ ਅਤੇ ਮਾਡਲ, GPU memory allocation limit ਦੇ ਅਧੀਨ |
+| **24GB ਵੱਖਰਾ GPU** | ਘੱਟ ਕਾਂਟੈਕਸਟ ਨਾਲ 4-ਬਿਟ ਵਜ਼ਨ, ਜਾਂ ਅੰਸ਼ਕ offload |
+| **32GB ਵੱਖਰਾ GPU** | ਵਰਤਣਯੋਗ 128K ਕਾਂਟੈਕਸਟ ਟੀਚੇ ਨਾਲ 6-ਬਿਟ ਵਜ਼ਨ |
+| **ਦੋ 16GB GPU** | ਰਨਟਾਈਮ overhead ਲਈ ਘੱਟ headroom ਵਾਲਾ ਵੰਡ ਮਾਡਲ |
+| **64GB ਯੂਨੀਫਾਈਡ ਮੈਮੋਰੀ** | ਵੱਡਾ ਕਾਂਟੈਕਸਟ ਅਤੇ ਮਾਡਲ, GPU ਮੈਮੋਰੀ ਵੰਡ limit ਦੇ ਅਧੀਨ |
 
-**32GB sizing point ਹੈ, ਗਾਰੰਟੀ ਨਹੀਂ।** ਮਾਡਲ load ਹੋ ਸਕਦਾ ਹੈ, ਪਰ ਲੰਮੇ prompt, ਵੱਡੇ batch, multimodal input ਜਾਂ ਦੂਜੇ process ਲਈ ਥਾਂ ਘੱਟ ਰਹਿ ਸਕਦੀ ਹੈ।
+**32GB ਆਕਾਰ ਦਾ ਟੀਚਾ ਹੈ, ਗਾਰੰਟੀ ਨਹੀਂ।** ਮਾਡਲ load ਹੋ ਸਕਦਾ ਹੈ, ਪਰ ਲੰਮੇ ਪ੍ਰੌਂਪਟ, ਵੱਡੇ batch, multimodal input ਜਾਂ ਦੂਜੇ process ਲਈ ਥਾਂ ਘੱਟ ਰਹਿ ਸਕਦੀ ਹੈ।
 
 ## ਵੀਡੀਓ ਇੱਕ ਲਾਭਦਾਇਕ ਮੈਦਾਨੀ ਹਵਾਲਾ ਹੈ
 
-ਹੇਠਾਂ ਦਿੱਤੀ ਵੀਡੀਓ local AI ਲਈ 32GB ਤੱਕ ਪਹੁੰਚਣ ਦੇ ਮੁੱਖ ਤਰੀਕਿਆਂ ਦੀ hands-on ਤੁਲਨਾ ਦਿੰਦੀ ਹੈ। ਇਹ ਰਿਪੋਰਟ ਕੀਤੀਆਂ ਕੀਮਤਾਂ, setup friction ਅਤੇ runtime ਨਤੀਜਿਆਂ ਲਈ ਮੈਦਾਨੀ ਹਵਾਲੇ ਵਜੋਂ ਲਾਭਦਾਇਕ ਹੈ। ਇਹ ਲੇਖ hardware specifications, model memory behavior, software support ਅਤੇ total ownership cost ਰਾਹੀਂ ਵੱਖਰੀ ਤੁਲਨਾ ਕਰਦਾ ਹੈ।
+ਹੇਠਾਂ ਦਿੱਤੀ ਵੀਡੀਓ ਸਥਾਨਕ AI ਲਈ 32GB ਤੱਕ ਪਹੁੰਚਣ ਦੇ ਮੁੱਖ ਤਰੀਕਿਆਂ ਦੀ ਅਮਲੀ ਤੁਲਨਾ ਕਰਦੀ ਹੈ। ਦੱਸੀਆਂ ਕੀਮਤਾਂ, ਸੈੱਟਅੱਪ ਦੀ ਔਖ ਅਤੇ ਰਨਟਾਈਮ ਦੇ ਨਤੀਜਿਆਂ ਨੂੰ ਸਮਝਣ ਲਈ ਇਹ ਅਸਲ ਵਰਤੋਂ ਦਾ ਲਾਭਦਾਇਕ ਹਵਾਲਾ ਹੈ। ਇਹ ਲੇਖ ਹਾਰਡਵੇਅਰ ਦੇ ਵੇਰਵਿਆਂ, ਮਾਡਲ ਦੀ ਮੈਮੋਰੀ ਦੇ ਵਿਹਾਰ, ਸਾਫਟਵੇਅਰ ਸਹਾਇਤਾ ਅਤੇ ਮਾਲਕੀ ਦੀ ਕੁੱਲ ਲਾਗਤ ਦੇ ਆਧਾਰ ਤੇ ਵੱਖਰੀ ਤੁਲਨਾ ਕਰਦਾ ਹੈ।
 
-{{< youtube id="uavLRbbfM94" enable="true" title="ਪੂਰੇ ਕਾਂਟੈਕਸਟ ਲਈ Local AI ਵਾਸਤੇ 32GB VRAM ਹਾਸਲ ਕਰਨ ਦੇ ਹਰ ਤਰੀਕੇ" description="32GB local AI workload ਲਈ single-GPU, multi-GPU, unified-memory, ਵਰਤੇ accelerator ਅਤੇ rental ਰਾਹਾਂ ਦੀ ਮੈਦਾਨੀ ਤੁਲਨਾ।" >}}
+{{< youtube id="uavLRbbfM94" enable="true" title="Every Ways to Get 32GB VRAM for Local AI at Full Context" description="32GB ਸਥਾਨਕ AI ਕੰਮ ਲਈ ਇੱਕ GPU, ਕਈ GPU, ਸਾਂਝੀ ਮੈਮੋਰੀ, ਵਰਤੇ ਐਕਸਲੇਰੇਟਰ ਅਤੇ ਕਿਰਾਏ ਦੇ ਵਿਕਲਪਾਂ ਦੀ ਅਮਲੀ ਤੁਲਨਾ।" >}}
 
 ## ਵਰਤਣਯੋਗ ਮੈਮੋਰੀ ਬਾਕਸ ਦੀ ਮੈਮੋਰੀ ਤੋਂ ਵੱਧ ਮਹੱਤਵਪੂਰਨ ਹੈ
 
-### Apple Unified Memory
+### Apple Unified ਮੈਮੋਰੀ
 
-Apple silicon CPU ਅਤੇ GPU ਲਈ ਸਾਂਝਾ pool ਵਰਤਦਾ ਹੈ। Apple 32GB unified-memory Mac mini configurations ਦੱਸਦਾ ਹੈ, ਪਰ ਪੂਰਾ pool dedicated graphics allocation ਨਹੀਂ ਹੁੰਦਾ। macOS, application ਅਤੇ inference runtime ਨੂੰ ਵੀ ਥਾਂ ਚਾਹੀਦੀ ਹੈ।
+Apple silicon CPU ਅਤੇ GPU ਲਈ ਸਾਂਝਾ pool ਵਰਤਦਾ ਹੈ। Apple 32GB unified-ਮੈਮੋਰੀ Mac mini ਸੰਰਚਨਾਵਾਂ ਦੱਸਦਾ ਹੈ, ਪਰ ਪੂਰਾ pool dedicated ਗ੍ਰਾਫਿਕਸ ਵੰਡ ਨਹੀਂ ਹੁੰਦਾ। macOS, application ਅਤੇ ਇਨਫਰੈਂਸ ਰਨਟਾਈਮ ਨੂੰ ਵੀ ਥਾਂ ਚਾਹੀਦੀ ਹੈ।
 
-ਕੁਝ llama.cpp sessions 32GB system ਉੱਤੇ ਲਗਭਗ **22,906MB available** ਦੱਸਦੇ ਹਨ। ਇਹ ਤਕਰੀਬਨ **21.3GiB** ਹੈ। ਇਸ ਨਾਲ 6-ਬਿਟ 27B ਮਾਡਲ ਅਤੇ ਵੱਡੇ KV cache ਲਈ ਥੋੜ੍ਹੀ ਥਾਂ ਬਚਦੀ ਹੈ। ਸਹੀ ਸੀਮਾ operating system, model runner, memory pressure ਅਤੇ launch settings ਉੱਤੇ ਨਿਰਭਰ ਕਰਦੀ ਹੈ।
+ਕੁਝ llama.C++ ਸੈਸ਼ਨ 32GB ਸਿਸਟਮ ਉੱਤੇ ਲਗਭਗ **22,906MB available** ਦੱਸਦੇ ਹਨ। ਇਹ ਤਕਰੀਬਨ **21.3GiB** ਹੈ। ਇਸ ਨਾਲ 6-ਬਿਟ 27B ਮਾਡਲ ਅਤੇ ਵੱਡੇ KV ਕੈਸ਼ ਲਈ ਥੋੜ੍ਹੀ ਥਾਂ ਬਚਦੀ ਹੈ। ਸਹੀ ਸੀਮਾ operating ਸਿਸਟਮ, ਮਾਡਲ runner, ਮੈਮੋਰੀ pressure ਅਤੇ ਲਾਂਚ ਸੈਟਿੰਗਾਂ ਉੱਤੇ ਨਿਰਭਰ ਕਰਦੀ ਹੈ।
 
-Apple silicon ਸ਼ਾਂਤ systems ਲਈ ਹਾਲੇ ਵੀ ਆਕਰਸ਼ਕ ਹੈ। llama.cpp Metal ਨੂੰ first-class backend ਮੰਨਦਾ ਹੈ ਅਤੇ Apple ਕਈ ਵਰਤੇ data-center cards ਵਾਲੀਆਂ driver ਅਤੇ power ਸਮੱਸਿਆਵਾਂ ਤੋਂ ਬਚਦਾ ਹੈ। ਬਦਲੇ ਵਿੱਚ high-end discrete GPU ਨਾਲੋਂ throughput ਘੱਟ ਅਤੇ memory headroom ਘੱਟ ਅਨੁਮਾਨਯੋਗ ਹੁੰਦਾ ਹੈ।
+Apple silicon ਸ਼ਾਂਤ systems ਲਈ ਹਾਲੇ ਵੀ ਆਕਰਸ਼ਕ ਹੈ। llama.cpp Metal ਨੂੰ ਪਹਿਲਾ-class ਬੈਕਐਂਡ ਮੰਨਦਾ ਹੈ ਅਤੇ Apple ਕਈ ਵਰਤੇ ਡਾਟਾ-ਸੈਂਟਰ ਕਾਰਡ ਵਾਲੀਆਂ ਡਰਾਈਵਰ ਅਤੇ ਬਿਜਲੀ ਸਮੱਸਿਆਵਾਂ ਤੋਂ ਬਚਦਾ ਹੈ। ਬਦਲੇ ਵਿੱਚ ਉੱਚ-ਪੱਧਰੀ ਵੱਖਰਾ GPU ਨਾਲੋਂ ਥਰੂਪੁੱਟ ਘੱਟ ਅਤੇ ਮੈਮੋਰੀ headroom ਘੱਟ ਅਨੁਮਾਨਯੋਗ ਹੁੰਦਾ ਹੈ।
 
 ### ਦੋ 16GB ਕਾਰਡ
 
-ਦੋ 16GB cards 32GB physical VRAM ਦਿੰਦੇ ਹਨ, ਪਰ model runtime ਨੂੰ per-device buffers ਅਤੇ communication space ਵੀ ਚਾਹੀਦੀ ਹੈ। ਇੱਕ ਕਾਰਡ 13.4GB ਵਰਤੋਂ ਦੱਸ ਸਕਦਾ ਹੈ ਅਤੇ ਦੂਜਾ 14.4GB। ਬਚੀ capacity context ਲਈ ਸਾਫ਼ 4GB reserve ਨਹੀਂ ਹੁੰਦੀ।
+ਦੋ 16GB cards 32GB ਅਸਲ VRAM ਦਿੰਦੇ ਹਨ, ਪਰ ਮਾਡਲ ਰਨਟਾਈਮ ਨੂੰ ਪ੍ਰਤੀ-device buffers ਅਤੇ ਸੰਚਾਰ ਲਈ ਥਾਂ ਵੀ ਚਾਹੀਦੀ ਹੈ। ਇੱਕ ਕਾਰਡ 13.4GB ਵਰਤੋਂ ਦੱਸ ਸਕਦਾ ਹੈ ਅਤੇ ਦੂਜਾ 14.4GB। ਬਚੀ ਸਮਰੱਥਾ ਕਾਂਟੈਕਸਟ ਲਈ ਸਾਫ਼ 4GB reserve ਨਹੀਂ ਹੁੰਦੀ।
 
-Split method ਵੀ ਮਹੱਤਵਪੂਰਨ ਹੈ। **Layer splitting** ਵੱਖ-ਵੱਖ model layers ਨੂੰ ਵੱਖਰੇ cards ਉੱਤੇ ਰੱਖਦਾ ਹੈ। Capacity ਵਧਦੀ ਹੈ, ਪਰ cards model ਰਾਹੀਂ ਵਾਰੀ-ਵਾਰੀ ਕੰਮ ਕਰਦੇ ਹਨ। **Tensor splitting** ਇੱਕੋ layer ਦਾ ਕੰਮ ਦੋਵਾਂ cards ਉੱਤੇ ਰੱਖਦਾ ਹੈ। Communication ਵਧਦੀ ਹੈ, ਪਰ ਦੋਵੇਂ devices ਸਿੱਧਾ ਵੱਧ ਯੋਗਦਾਨ ਦਿੰਦੇ ਹਨ।
+ਵੰਡ method ਵੀ ਮਹੱਤਵਪੂਰਨ ਹੈ। **ਪਰਤ ਵੰਡ** ਵੱਖ-ਵੱਖ ਮਾਡਲ ਪਰਤਾਂ ਨੂੰ ਵੱਖਰੇ cards ਉੱਤੇ ਰੱਖਦਾ ਹੈ। ਸਮਰੱਥਾ ਵਧਦੀ ਹੈ, ਪਰ cards ਮਾਡਲ ਰਾਹੀਂ ਵਾਰੀ-ਵਾਰੀ ਕੰਮ ਕਰਦੇ ਹਨ। **ਟੈਂਸਰ ਵੰਡ** ਇੱਕੋ ਪਰਤ ਦਾ ਕੰਮ ਦੋਵਾਂ cards ਉੱਤੇ ਰੱਖਦਾ ਹੈ। Communication ਵਧਦੀ ਹੈ, ਪਰ ਦੋਵੇਂ devices ਸਿੱਧਾ ਵੱਧ ਯੋਗਦਾਨ ਦਿੰਦੇ ਹਨ।
 
 | ਵੰਡਣ ਦੀ ਵਿਧੀ | ਮੁੱਖ ਲਾਭ | ਮੁੱਖ ਲਾਗਤ |
 |---|---|---|
-| **Layer split** | Capacity ਦਾ ਸੌਖਾ ਵਿਸਥਾਰ | ਇੱਕ card ਅਕਸਰ ਦੂਜੇ ਦੇ ਕੰਮ ਦੌਰਾਨ ਉਡੀਕਦਾ ਹੈ |
-| **Tensor split** | ਕੁਝ workloads ਵਿੱਚ ਵਧੀਆ parallel compute | ਵੱਧ tuning ਅਤੇ interconnect traffic |
-| **CPU plus GPU offload** | ਕੁੱਲ VRAM ਤੋਂ ਵੱਡੇ models fit ਕਰਦਾ ਹੈ | CPU ਵੱਲੋਂ layers ਵਾਰ-ਵਾਰ ਸੰਭਾਲਣ ਉੱਤੇ ਵੱਡੀ speed penalty |
+| **ਪਰਤਾਂ ਦੀ ਵੰਡ** | ਸਮਰੱਥਾ ਵਧਾਉਣ ਦਾ ਸੌਖਾ ਤਰੀਕਾ | ਇੱਕ ਕਾਰਡ ਅਕਸਰ ਦੂਜੇ ਦੇ ਕੰਮ ਦੌਰਾਨ ਉਡੀਕਦਾ ਹੈ |
+| **ਟੈਂਸਰ ਦੀ ਵੰਡ** | ਕੁਝ ਕੰਮਾਂ ਵਿੱਚ ਬਿਹਤਰ ਸਮਾਂਤਰ ਗਣਨਾ | ਹੋਰ ਸਮਾਯੋਜਨ ਅਤੇ ਇੰਟਰਕਨੈਕਟ ਉੱਤੇ ਵੱਧ ਡਾਟਾ ਆਵਾਜਾਈ |
+| **CPU ਅਤੇ GPU ਵੱਲ ਆਫਲੋਡ** | ਕੁੱਲ VRAM ਤੋਂ ਵੱਡੇ ਮਾਡਲ ਚਲਾਏ ਜਾ ਸਕਦੇ ਹਨ | CPU ਨੂੰ ਵਾਰ-ਵਾਰ ਪਰਤਾਂ ਸੰਭਾਲਣੀਆਂ ਪੈਣ ਤਾਂ ਗਤੀ ਬਹੁਤ ਘਟਦੀ ਹੈ |
 
-**ਦੋ-card ਯੋਜਨਾ ਲਈ ਖਰੀਦ ਤੋਂ ਪਹਿਲਾਂ tested backend ਲੋੜੀਂਦਾ ਹੈ।** PCIe generation, slot spacing, power delivery, driver support ਅਤੇ exact quantization ਸਾਰੇ ਨਤੀਜੇ ਬਦਲਦੇ ਹਨ।
+**ਦੋ-ਕਾਰਡ ਯੋਜਨਾ ਲਈ ਖਰੀਦ ਤੋਂ ਪਹਿਲਾਂ tested ਬੈਕਐਂਡ ਲੋੜੀਂਦਾ ਹੈ।** PCIe ਪੀੜ੍ਹੀ, ਸਲਾਟਾਂ ਵਿਚਕਾਰ ਫ਼ਾਸਲਾ, ਬਿਜਲੀ delivery, ਡਰਾਈਵਰ ਸਹਾਇਤਾ ਅਤੇ ਸਹੀ ਕੁਆਂਟਾਈਜ਼ੇਸ਼ਨ ਸਾਰੇ ਨਤੀਜੇ ਬਦਲਦੇ ਹਨ।
 
-## Single-Card ਵਿਕਲਪ
+## Single-ਕਾਰਡ ਵਿਕਲਪ
 
 ### RTX 5090
 
-NVIDIA RTX 5090 ਲਈ **32GB GDDR7** ਅਤੇ **1,792GB/s memory bandwidth** ਦੱਸਦਾ ਹੈ। ਇਸ ਵਿੱਚ broad CUDA support, mature tooling ਅਤੇ ਕਈ tested front ends ਹਨ। ਮੌਜੂਦਾ CUDA GPU table RTX 5090 ਨੂੰ compute capability 12.0 ਉੱਤੇ ਦਰਜ ਕਰਦੀ ਹੈ।
+NVIDIA RTX 5090 ਲਈ **32GB GDDR7** ਅਤੇ **1,792GB/s ਮੈਮੋਰੀ ਬੈਂਡਵਿਡਥ** ਦੱਸਦਾ ਹੈ। ਇਸ ਵਿੱਚ ਵਿਆਪਕ CUDA ਸਹਾਇਤਾ, ਪੱਕੇ ਟੂਲ ਅਤੇ ਕਈ ਪਰਖੇ ਫਰੰਟ ਐਂਡ ਹਨ। ਮੌਜੂਦਾ CUDA GPU ਸਾਰਣੀ RTX 5090 ਨੂੰ ਕੰਪਿਊਟ ਸਮਰੱਥਾ 12.0 ਉੱਤੇ ਦਰਜ ਕਰਦੀ ਹੈ।
 
-ਸਮੱਸਿਆ ਕੀਮਤ ਹੈ। ਨਵਾਂ 5090 32GB ਤੱਕ ਸਾਫ਼ ਰਸਤਾ ਦਿੰਦਾ ਹੈ, ਪਰ ਖਰੀਦ ਲਾਗਤ rented accelerator time ਦੇ ਕਈ ਮਹੀਨਿਆਂ ਨਾਲ ਮੁਕਾਬਲਾ ਕਰਦੀ ਹੈ। ਇਹ **575W total graphics power** ਤੱਕ ਵੀ ਲੈਂਦਾ ਹੈ। ਇਸ ਲਈ system ਨੂੰ serious power supply ਅਤੇ cooling plan ਚਾਹੀਦਾ ਹੈ।
+ਸਮੱਸਿਆ ਕੀਮਤ ਹੈ। ਨਵਾਂ 5090 32GB ਤੱਕ ਸਾਫ਼ ਰਸਤਾ ਦਿੰਦਾ ਹੈ, ਪਰ ਖਰੀਦ ਲਾਗਤ ਕਿਰਾਏ ਦਾ ਐਕਸਲੇਰੇਟਰ ਸਮਾਂ ਦੇ ਕਈ ਮਹੀਨਿਆਂ ਨਾਲ ਮੁਕਾਬਲਾ ਕਰਦੀ ਹੈ। ਇਹ **575W ਕੁੱਲ ਗ੍ਰਾਫਿਕਸ ਬਿਜਲੀ** ਤੱਕ ਵੀ ਲੈਂਦਾ ਹੈ। ਇਸ ਲਈ ਸਿਸਟਮ ਨੂੰ serious ਬਿਜਲੀ supply ਅਤੇ ਠੰਢਾ ਰੱਖਣ ਦੀ ਯੋਜਨਾ ਚਾਹੀਦਾ ਹੈ।
 
 ### Radeon AI PRO R9700
 
-R9700 high memory bandwidth ਵਾਲਾ 32GB-class AMD ਵਿਕਲਪ ਹੈ ਅਤੇ ਕਈ listings ਵਿੱਚ 5090 ਨਾਲੋਂ ਘੱਟ entry price ਰੱਖਦਾ ਹੈ। ਇਸ ਦੀ value runtime ਉੱਤੇ ਬਹੁਤ ਨਿਰਭਰ ਕਰਦੀ ਹੈ। Default llama.cpp path ਵਰਤਣਯੋਗ ਨਤੀਜਾ ਦਿੰਦਾ ਹੈ। Faster community backend ਕੁਝ reported tests ਵਿੱਚ ਉਸੇ card ਉੱਤੇ ਕਾਫ਼ੀ ਵੱਧ ਨਤੀਜਾ ਦਿੰਦਾ ਹੈ।
+R9700 high ਮੈਮੋਰੀ ਬੈਂਡਵਿਡਥ ਵਾਲਾ 32GB-class AMD ਵਿਕਲਪ ਹੈ ਅਤੇ ਕਈ listings ਵਿੱਚ 5090 ਨਾਲੋਂ ਘੱਟ entry ਕੀਮਤ ਰੱਖਦਾ ਹੈ। ਇਸ ਦੀ value ਰਨਟਾਈਮ ਉੱਤੇ ਬਹੁਤ ਨਿਰਭਰ ਕਰਦੀ ਹੈ। Default llama.cpp ਰਾਹ ਵਰਤਣਯੋਗ ਨਤੀਜਾ ਦਿੰਦਾ ਹੈ। Faster community ਬੈਕਐਂਡ ਕੁਝ ਰਿਪੋਰਟ ਕੀਤੇ ਟੈਸਟ ਵਿੱਚ ਉਸੇ ਕਾਰਡ ਉੱਤੇ ਕਾਫ਼ੀ ਵੱਧ ਨਤੀਜਾ ਦਿੰਦਾ ਹੈ।
 
-ਇਹ ਸਾਫ਼ ਦਿਖਾਉਂਦਾ ਹੈ ਕਿ GPU comparison ਵਿੱਚ ਦੋ speed columns ਕਿਉਂ ਚਾਹੀਦੇ ਹਨ। **Decode speed** generated tokens ਮਾਪਦੀ ਹੈ। **Prefill speed** ਮਾਪਦੀ ਹੈ ਕਿ backend ਪਹਿਲੇ generated token ਤੋਂ ਪਹਿਲਾਂ prompt ਕਿੰਨੀ ਤੇਜ਼ੀ ਨਾਲ ਪੜ੍ਹਦਾ ਹੈ। 50,000-token codebase weak prefill path ਦਿਖਾਉਂਦੀ ਹੈ, ਭਾਵੇਂ decode speed ਠੀਕ ਲੱਗੇ।
+ਇਹ ਸਾਫ਼ ਦਿਖਾਉਂਦਾ ਹੈ ਕਿ GPU ਤੁਲਨਾ ਵਿੱਚ ਦੋ ਗਤੀ columns ਕਿਉਂ ਚਾਹੀਦੇ ਹਨ। **Decode ਗਤੀ** generated ਟੋਕਨ ਮਾਪਦੀ ਹੈ। **Prefill ਗਤੀ** ਮਾਪਦੀ ਹੈ ਕਿ ਬੈਕਐਂਡ ਪਹਿਲੇ generated ਟੋਕਨ ਤੋਂ ਪਹਿਲਾਂ ਪ੍ਰੌਂਪਟ ਕਿੰਨੀ ਤੇਜ਼ੀ ਨਾਲ ਪੜ੍ਹਦਾ ਹੈ। 50,000-ਟੋਕਨ codebase ਹੌਲੀ ਪ੍ਰੀਫਿਲ ਰਾਹ ਦਿਖਾਉਂਦੀ ਹੈ, ਭਾਵੇਂ decode ਗਤੀ ਠੀਕ ਲੱਗੇ।
 
 ### Intel Arc Pro B70
 
-Arc Pro B70 professional workloads ਲਈ 32GB memory ਨੂੰ ਨਿਸ਼ਾਨਾ ਬਣਾਉਂਦਾ ਹੈ। ਇਹ capacity-per-dollar ਵਿਕਲਪ ਹੈ, ਪਰ software path ਨੂੰ CUDA hardware ਨਾਲੋਂ ਵੱਧ ਜਾਂਚ ਚਾਹੀਦੀ ਹੈ। Standard GGUF support, patched builds, draft-token settings ਅਤੇ backend maturity ਸਾਰੇ ਨਤੀਜੇ ਬਦਲਦੇ ਹਨ।
+Arc Pro B70 ਪੇਸ਼ੇਵਰ ਕੰਮ ਦਾ ਭਾਰ ਲਈ 32GB ਮੈਮੋਰੀ ਨੂੰ ਨਿਸ਼ਾਨਾ ਬਣਾਉਂਦਾ ਹੈ। ਇਹ ਸਮਰੱਥਾ-ਪ੍ਰਤੀ-dollar ਵਿਕਲਪ ਹੈ, ਪਰ ਸਾਫਟਵੇਅਰ ਰਾਹ ਨੂੰ CUDA ਹਾਰਡਵੇਅਰ ਨਾਲੋਂ ਵੱਧ ਜਾਂਚ ਚਾਹੀਦੀ ਹੈ। Standard GGUF ਸਹਾਇਤਾ, ਪੈਚ ਕੀਤੇ ਬਿਲਡ, draft-ਟੋਕਨ settings ਅਤੇ ਬੈਕਐਂਡ maturity ਸਾਰੇ ਨਤੀਜੇ ਬਦਲਦੇ ਹਨ।
 
-**ਘੱਟ purchase price working build ਲੱਭਣ ਵਿੱਚ ਲੱਗੇ ਘੰਟਿਆਂ ਦੀ ਭਰਪਾਈ ਨਹੀਂ ਕਰਦੀ।** Tinkerer ਲਈ ਇਹ ਕੰਮ project ਦਾ ਹਿੱਸਾ ਹੈ। ਹਰ ਰੋਜ਼ ਵਰਤੇ ਜਾਣ ਵਾਲੇ workstation ਲਈ driver ਅਤੇ application support ਦੀ ਅਸਲ ਕੀਮਤ ਹੈ।
+**ਘੱਟ purchase ਕੀਮਤ ਚੱਲਦਾ ਬਿਲਡ ਲੱਭਣ ਵਿੱਚ ਲੱਗੇ ਘੰਟਿਆਂ ਦੀ ਭਰਪਾਈ ਨਹੀਂ ਕਰਦੀ।** Tinkerer ਲਈ ਇਹ ਕੰਮ project ਦਾ ਹਿੱਸਾ ਹੈ। ਹਰ ਰੋਜ਼ ਵਰਤੇ ਜਾਣ ਵਾਲੇ workstation ਲਈ ਡਰਾਈਵਰ ਅਤੇ application ਸਹਾਇਤਾ ਦੀ ਅਸਲ ਕੀਮਤ ਹੈ।
 
-## ਵਰਤੇ Data-Center Cards
+{{< button href="https://www.amazon.com/ASRock-Creator-Workstation-Graphics-Honeywell/dp/B0GXHLFV2G?tag=sos08d-20" >}}Amazon ਉੱਤੇ ASRock Intel Arc Pro B70 32GB ਵੇਖੋ{{< /button >}}
+## ਵਰਤੇ ਡਾਟਾ-ਸੈਂਟਰ ਕਾਰਡ
 
 ### Tesla V100
 
-ਵਰਤੇ 32GB Tesla V100 cards ਧਿਆਨ ਖਿੱਚਦੇ ਹਨ ਕਿਉਂਕਿ card price ਘੱਟ ਦਿਖਾਈ ਦਿੰਦੀ ਹੈ। Full build ਵੱਧ ਮਹਿੰਗੀ ਹੁੰਦੀ ਹੈ। Passive data-center card ਨੂੰ airflow, ਢੁਕਵਾਂ chassis ਜਾਂ shroud, power adapters ਅਤੇ ਕਾਫ਼ੀ PCIe space ਵਾਲਾ host ਚਾਹੀਦਾ ਹੈ।
+ਵਰਤੇ 32GB Tesla V100 cards ਧਿਆਨ ਖਿੱਚਦੇ ਹਨ ਕਿਉਂਕਿ ਕਾਰਡ ਕੀਮਤ ਘੱਟ ਦਿਖਾਈ ਦਿੰਦੀ ਹੈ। Full build ਵੱਧ ਮਹਿੰਗੀ ਹੁੰਦੀ ਹੈ। Passive data-center ਕਾਰਡ ਨੂੰ airflow, ਢੁਕਵਾਂ chassis ਜਾਂ shroud, ਬਿਜਲੀ adapters ਅਤੇ ਕਾਫ਼ੀ PCIe ਥਾਂ ਵਾਲਾ host ਚਾਹੀਦਾ ਹੈ।
 
-ਦੂਜੀ ਸਮੱਸਿਆ software age ਹੈ। ਮੌਜੂਦਾ CUDA GPU table ਨਵੇਂ architectures ਉੱਤੇ ਕੇਂਦਰਿਤ ਹੈ ਅਤੇ ਆਪਣੀ current architecture table ਵਿੱਚ V100 ਨਹੀਂ ਦਿਖਾਉਂਦੀ। ਖਰੀਦ ਤੋਂ ਪਹਿਲਾਂ exact CUDA release, driver branch, backend ਅਤੇ community fork ਜਾਂਚੋ।
+ਦੂਜੀ ਸਮੱਸਿਆ ਸਾਫਟਵੇਅਰ age ਹੈ। ਮੌਜੂਦਾ CUDA GPU ਸਾਰਣੀ ਨਵੇਂ architectures ਉੱਤੇ ਕੇਂਦਰਿਤ ਹੈ ਅਤੇ ਆਪਣੀ ਮੌਜੂਦਾ ਆਰਕੀਟੈਕਚਰ ਸਾਰਣੀ ਵਿੱਚ V100 ਨਹੀਂ ਦਿਖਾਉਂਦੀ। ਖਰੀਦ ਤੋਂ ਪਹਿਲਾਂ ਸਹੀ CUDA ਵਰਜਨ, ਡਰਾਈਵਰ branch, ਬੈਕਐਂਡ ਅਤੇ ਕਮਿਊਨਿਟੀ ਫੋਰਕ ਜਾਂਚੋ।
 
-**Bare card ਨਹੀਂ, working V100 system ਦਾ budget ਬਣਾਓ।** $680 ਦੇ ਨੇੜੇ ਦਰਜ card cooling, adapters ਅਤੇ host platform ਤੋਂ ਬਾਅਦ ਲਗਭਗ $1,000 project ਬਣ ਸਕਦਾ ਹੈ। Popular local-AI workload ਨਾਲ retired accelerator ਦੀ ਮੰਗ ਵਧੇ ਤਾਂ used prices ਵੀ ਵਧਦੀਆਂ ਹਨ।
+**Bare ਕਾਰਡ ਨਹੀਂ, working V100 ਸਿਸਟਮ ਦਾ budget ਬਣਾਓ।** $680 ਦੇ ਨੇੜੇ ਦਰਜ ਕਾਰਡ cooling, adapters ਅਤੇ ਹੋਸਟ ਪਲੇਟਫਾਰਮ ਤੋਂ ਬਾਅਦ ਲਗਭਗ $1,000 project ਬਣ ਸਕਦਾ ਹੈ। Popular local-AI ਕੰਮ ਦਾ ਭਾਰ ਨਾਲ ਸੇਵਾ-ਮੁਕਤ ਐਕਸਲੇਰੇਟਰ ਦੀ ਮੰਗ ਵਧੇ ਤਾਂ ਵਰਤਿਆ prices ਵੀ ਵਧਦੀਆਂ ਹਨ।
 
 ### AMD Instinct MI50
 
-MI50 ਪ੍ਰਤੀ gigabyte ਆਕਰਸ਼ਕ used price ਦਿੰਦਾ ਹੈ, ਪਰ current software support ਗੰਭੀਰ ਰੁਕਾਵਟ ਹੈ। Older ROCm stack ਜਾਂ community-maintained fork ਦੀ ਲੋੜ ਵਾਲਾ card mainstream application support ਵਾਲੇ current consumer card ਦੇ ਬਰਾਬਰ ਨਹੀਂ ਹੁੰਦਾ।
+MI50 ਪ੍ਰਤੀ gigabyte ਆਕਰਸ਼ਕ ਵਰਤਿਆ ਕੀਮਤ ਦਿੰਦਾ ਹੈ, ਪਰ current ਸਾਫਟਵੇਅਰ ਸਹਾਇਤਾ ਗੰਭੀਰ ਰੁਕਾਵਟ ਹੈ। Older ROCm ਸਟੈਕ ਜਾਂ ਕਮਿਊਨਿਟੀ ਵੱਲੋਂ ਬਣਾਇਆ ਫੋਰਕ ਦੀ ਲੋੜ ਵਾਲਾ ਕਾਰਡ ਆਮ ਐਪਲੀਕੇਸ਼ਨ ਸਹਾਇਤਾ ਵਾਲੇ ਮੌਜੂਦਾ ਖਪਤਕਾਰ ਕਾਰਡ ਦੇ ਬਰਾਬਰ ਨਹੀਂ ਹੁੰਦਾ।
 
-Reported prompt-processing gap sticker price ਨਾਲੋਂ ਵੱਧ ਮਹੱਤਵ ਰੱਖਦਾ ਹੈ। ਇੱਕ comparison ਨੇ prompt-processing workload ਵਿੱਚ MI50 ਉੱਤੇ ਲਗਭਗ **128 tokens per second** ਅਤੇ ਨਵੇਂ 32GB card ਉੱਤੇ ਲਗਭਗ **2,652 tokens per second** ਮਾਪੇ। 50,000-token codebase generation ਸ਼ੁਰੂ ਹੋਣ ਤੋਂ ਪਹਿਲਾਂ slower path ਉੱਤੇ ਮਿੰਟ ਅਤੇ faster path ਉੱਤੇ seconds ਲਵੇਗੀ।
+Reported ਪ੍ਰੌਂਪਟ-processing gap sticker ਕੀਮਤ ਨਾਲੋਂ ਵੱਧ ਮਹੱਤਵ ਰੱਖਦਾ ਹੈ। ਇੱਕ comparison ਨੇ ਪ੍ਰੌਂਪਟ-processing ਕੰਮ ਦਾ ਭਾਰ ਵਿੱਚ MI50 ਉੱਤੇ ਲਗਭਗ **128 ਟੋਕਨ ਪ੍ਰਤੀ second** ਅਤੇ ਨਵੇਂ 32GB ਕਾਰਡ ਉੱਤੇ ਲਗਭਗ **2,652 ਟੋਕਨ ਪ੍ਰਤੀ second** ਮਾਪੇ। 50,000-ਟੋਕਨ codebase generation ਸ਼ੁਰੂ ਹੋਣ ਤੋਂ ਪਹਿਲਾਂ slower ਰਾਹ ਉੱਤੇ ਮਿੰਟ ਅਤੇ faster ਰਾਹ ਉੱਤੇ seconds ਲਵੇਗੀ।
 
-**MI50 ਇੱਕ narrow use case ਲਈ ਹੈ।** ਇਹ ਉਸ builder ਲਈ ਢੁਕਵਾਂ ਹੈ ਜੋ interaction speed ਨਾਲੋਂ capacity ਨੂੰ ਤਰਜੀਹ ਦਿੰਦਾ ਹੈ ਅਤੇ driver maintenance ਸਵੀਕਾਰ ਕਰਦਾ ਹੈ। Prefill time ਮਹੱਤਵਪੂਰਨ ਹੋਣ ਉੱਤੇ rapid codebase analysis ਲਈ ਇਹ ਮਾੜੀ ਚੋਣ ਹੈ।
+**MI50 ਇੱਕ ਸੀਮਤ ਵਰਤੋਂ ਦਾ ਮਾਮਲਾ ਲਈ ਹੈ।** ਇਹ ਉਸ builder ਲਈ ਢੁਕਵਾਂ ਹੈ ਜੋ interaction ਗਤੀ ਨਾਲੋਂ ਸਮਰੱਥਾ ਨੂੰ ਤਰਜੀਹ ਦਿੰਦਾ ਹੈ ਅਤੇ ਡਰਾਈਵਰ maintenance ਸਵੀਕਾਰ ਕਰਦਾ ਹੈ। Prefill ਸਮਾਂ ਮਹੱਤਵਪੂਰਨ ਹੋਣ ਉੱਤੇ ਤੇਜ਼ ਕੋਡਬੇਸ ਵਿਸ਼ਲੇਸ਼ਣ ਲਈ ਇਹ ਮਾੜੀ ਚੋਣ ਹੈ।
 
-## Software ਵੀ GPU ਦਾ ਹਿੱਸਾ ਹੈ
+## ਸਾਫਟਵੇਅਰ ਵੀ GPU ਦਾ ਹਿੱਸਾ ਹੈ
 
-llama.cpp CUDA, HIP, Metal, Vulkan, SYCL ਅਤੇ ਹੋਰ backends ਨੂੰ support ਕਰਦਾ ਹੈ। ਇਹ CPU plus GPU hybrid inference ਅਤੇ multi-GPU use ਵੀ support ਕਰਦਾ ਹੈ। ਇਹ features ਵੱਖਰੇ vendors ਜਾਂ model formats ਉੱਤੇ ਇੱਕੋ performance ਨਹੀਂ ਦਿੰਦੇ।
+llama.cpp CUDA, HIP, Metal, Vulkan, SYCL ਅਤੇ ਹੋਰ backends ਨੂੰ ਸਹਾਇਤਾ ਕਰਦਾ ਹੈ। ਇਹ CPU ਅਤੇ GPU ਮਿਲਾਪ ਇਨਫਰੈਂਸ ਅਤੇ ਮਲਟੀ-GPU ਵਰਤੋਂ ਵੀ ਸਹਾਇਤਾ ਕਰਦਾ ਹੈ। ਇਹ features ਵੱਖਰੇ vendors ਜਾਂ ਮਾਡਲ formats ਉੱਤੇ ਇੱਕੋ ਕਾਰਗੁਜ਼ਾਰੀ ਨਹੀਂ ਦਿੰਦੇ।
 
-ਇੱਕੋ physical card ਅਕਸਰ ਇਨ੍ਹਾਂ ਵਿੱਚ ਵੱਡੇ ਫਰਕ ਦਿਖਾਉਂਦਾ ਹੈ:
+ਇੱਕੋ physical ਕਾਰਡ ਅਕਸਰ ਇਨ੍ਹਾਂ ਵਿੱਚ ਵੱਡੇ ਫਰਕ ਦਿਖਾਉਂਦਾ ਹੈ:
 
-- **Default application build** conservative settings ਨਾਲ।
-- **Tuned llama.cpp build** backend-specific kernels ਨਾਲ।
-- **Community fork** speculative ਜਾਂ multi-token prediction ਨਾਲ।
-- **Patched model format** ਇੱਕ accelerator path ਲਈ ਬਣਿਆ ਹੋਇਆ।
+- **Default ਐਪਲੀਕੇਸ਼ਨ ਬਿਲਡ** ਸਾਵਧਾਨ ਸੈਟਿੰਗਾਂ ਨਾਲ।
+- **Tuned llama.C++ ਬਿਲਡ** ਬੈਕਐਂਡ-specific kernels ਨਾਲ।
+- **ਕਮਿਊਨਿਟੀ ਫੋਰਕ** speculative ਜਾਂ multi-ਟੋਕਨ prediction ਨਾਲ।
+- **Patched ਮਾਡਲ format** ਇੱਕ accelerator ਰਾਹ ਲਈ ਬਣਿਆ ਹੋਇਆ।
 
-Supplied comparison ਵਿੱਚ reported results ਵਿੱਚ default 32GB AMD path ਲਈ ਲਗਭਗ **27 tokens per second**, multi-token prediction ਨਾਲ ਲਗਭਗ **46 tokens per second**, ਅਤੇ specialized backend ਉੱਤੇ ਕਾਫ਼ੀ ਵੱਧ results ਸ਼ਾਮਲ ਹਨ। ਇਹ result software headroom ਦਾ evidence ਹੈ। Fresh installation ਲਈ ਇਹ promise ਨਹੀਂ ਹੈ।
+Supplied comparison ਵਿੱਚ reported results ਵਿੱਚ default 32GB AMD ਰਾਹ ਲਈ ਲਗਭਗ **27 ਟੋਕਨ ਪ੍ਰਤੀ second**, multi-ਟੋਕਨ prediction ਨਾਲ ਲਗਭਗ **46 ਟੋਕਨ ਪ੍ਰਤੀ second**, ਅਤੇ specialized ਬੈਕਐਂਡ ਉੱਤੇ ਕਾਫ਼ੀ ਵੱਧ results ਸ਼ਾਮਲ ਹਨ। ਇਹ result ਸਾਫਟਵੇਅਰ headroom ਦਾ evidence ਹੈ। Fresh installation ਲਈ ਇਹ promise ਨਹੀਂ ਹੈ।
 
-**ਹਰ benchmark ਨਾਲ backend, commit, model file, quantization, context length, prompt length, batch size ਅਤੇ power state ਲਿਖੋ।** ਇਨ੍ਹਾਂ fields ਤੋਂ ਬਿਨਾਂ tokens per second advertisement number ਹੈ।
+**ਹਰ benchmark ਨਾਲ ਬੈਕਐਂਡ, commit, ਮਾਡਲ file, quantization, ਕਾਂਟੈਕਸਟ length, ਪ੍ਰੌਂਪਟ length, ਬੈਚ ਦਾ ਆਕਾਰ ਅਤੇ ਬਿਜਲੀ state ਲਿਖੋ।** ਇਨ੍ਹਾਂ fields ਤੋਂ ਬਿਨਾਂ ਟੋਕਨ ਪ੍ਰਤੀ second ਇਸ਼ਤਿਹਾਰ ਦੀ ਗਿਣਤੀ ਹੈ।
 
 ## ਖਰੀਦਣ ਦੀ ਬਜਾਏ ਕਿਰਾਏ ਉੱਤੇ ਲੈਣਾ
 
-Fast GPU ਕਿਰਾਏ ਉੱਤੇ ਲੈਣਾ calculation ਬਦਲਦਾ ਹੈ। ਲਗਭਗ **$0.69 ਪ੍ਰਤੀ ਘੰਟਾ** RTX 5090 rental price ਨਾਲ $4,400 purchase ਬਿਜਲੀ, host hardware, maintenance ਅਤੇ resale value ਜੋੜਨ ਤੋਂ ਪਹਿਲਾਂ ਤਕਰੀਬਨ **6,377 rental hours** ਦੇ ਬਰਾਬਰ ਹੁੰਦੀ ਹੈ।
+Fast GPU ਕਿਰਾਏ ਉੱਤੇ ਲੈਣਾ calculation ਬਦਲਦਾ ਹੈ। ਲਗਭਗ **$0.69 ਪ੍ਰਤੀ ਘੰਟਾ** RTX 5090 ਕਿਰਾਇਆ ਕੀਮਤ ਨਾਲ $4,400 purchase ਬਿਜਲੀ, host ਹਾਰਡਵੇਅਰ, maintenance ਅਤੇ ਮੁੜ-ਵਿਕਰੀ ਮੁੱਲ ਜੋੜਨ ਤੋਂ ਪਹਿਲਾਂ ਤਕਰੀਬਨ **6,377 ਕਿਰਾਇਆ hours** ਦੇ ਬਰਾਬਰ ਹੁੰਦੀ ਹੈ।
 
-ਇਹ ਲਗਾਤਾਰ rental ਦੇ ਲਗਭਗ ਨੌਂ ਮਹੀਨੇ ਜਾਂ ਰੋਜ਼ ਅੱਠ ਘੰਟਿਆਂ ਦੇ ਦੋ ਸਾਲ ਦੇ ਨੇੜੇ ਹੈ। $1,560 ਦੇ ਨੇੜੇ two-card desktop ਉਸੇ rental rate ਉੱਤੇ ਲਗਭਗ 2,261 hours ਦੇ ਬਰਾਬਰ ਹੈ। Rented 5090 local heat, noise, driver setup ਅਤੇ card failure ਤੋਂ ਵੀ ਬਚਾਉਂਦਾ ਹੈ।
+ਇਹ ਲਗਾਤਾਰ ਕਿਰਾਇਆ ਦੇ ਲਗਭਗ ਨੌਂ ਮਹੀਨੇ ਜਾਂ ਰੋਜ਼ ਅੱਠ ਘੰਟਿਆਂ ਦੇ ਦੋ ਸਾਲ ਦੇ ਨੇੜੇ ਹੈ। $1,560 ਦੇ ਨੇੜੇ two-ਕਾਰਡ desktop ਉਸੇ ਕਿਰਾਇਆ rate ਉੱਤੇ ਲਗਭਗ 2,261 hours ਦੇ ਬਰਾਬਰ ਹੈ। Rented 5090 ਸਥਾਨਕ ਤਾਪ, noise, ਡਰਾਈਵਰ setup ਅਤੇ ਕਾਰਡ failure ਤੋਂ ਵੀ ਬਚਾਉਂਦਾ ਹੈ।
 
 | ਵਰਤੋਂ ਦਾ ਢੰਗ | ਪਹਿਲਾ ਵਧੀਆ ਟੈਸਟ |
 |---|---|
-| **ਹਫ਼ਤੇ ਵਿੱਚ ਕੁਝ ਘੰਟੇ** | Hosted model ਜਾਂ rented GPU |
-| **ਛੋਟਾ project** | 5090-class card rent ਕਰਕੇ ਅਸਲ workload ਮਾਪੋ |
-| **ਰੋਜ਼ਾਨਾ interactive use** | Backend ਅਤੇ context target test ਕਰਨ ਤੋਂ ਬਾਅਦ ਹੀ ਖਰੀਦੋ |
-| **ਰਾਤ ਭਰ ਚੱਲਣ ਵਾਲੇ agents** | Owned hardware ਨੂੰ justify ਕਰਨਾ ਸੌਖਾ ਹੁੰਦਾ ਹੈ |
-| **ਨਿੱਜੀ data ਅਤੇ steady load** | Network isolation ਵਾਲਾ owned hardware |
+| **ਹਫ਼ਤੇ ਵਿੱਚ ਕੁਝ ਘੰਟੇ** | ਦੂਰਲੇ ਸਰਵਰ ਉੱਤੇ ਚੱਲਦਾ ਮਾਡਲ ਜਾਂ ਕਿਰਾਏ ਦਾ GPU |
+| **ਛੋਟਾ project** | 5090-class ਕਾਰਡ rent ਕਰਕੇ ਅਸਲ ਕੰਮ ਦਾ ਭਾਰ ਮਾਪੋ |
+| **ਰੋਜ਼ਾਨਾ ਇੰਟਰਐਕਟਿਵ ਵਰਤੋਂ** | ਬੈਕਐਂਡ ਅਤੇ ਕਾਂਟੈਕਸਟ target test ਕਰਨ ਤੋਂ ਬਾਅਦ ਹੀ ਖਰੀਦੋ |
+| **ਰਾਤ ਭਰ ਚੱਲਣ ਵਾਲੇ ਏਜੰਟ** | ਆਪਣਾ ਹਾਰਡਵੇਅਰ ਰੱਖਣ ਦਾ ਤਰਕ ਹੋਰ ਮਜ਼ਬੂਤ ਹੁੰਦਾ ਹੈ |
+| **ਨਿੱਜੀ ਡਾਟਾ ਅਤੇ ਲਗਾਤਾਰ ਕੰਮ ਦਾ ਭਾਰ** | ਨੈੱਟਵਰਕ ਅਲੱਗਾਵ ਵਾਲਾ ਆਪਣਾ ਹਾਰਡਵੇਅਰ |
 
-**Model, backend ਜਾਂ context length ਅਣਿਸ਼ਚਿਤ ਹੋਵੇ ਤਾਂ ਖਰੀਦ ਤੋਂ ਪਹਿਲਾਂ rent ਕਰੋ।** ਇੱਕ weekend ਦਾ measured use ਗਲਤ workstation purchase ਨਾਲੋਂ ਸਸਤਾ ਹੈ।
+**ਮਾਡਲ, ਬੈਕਐਂਡ ਜਾਂ ਕਾਂਟੈਕਸਟ length ਅਣਿਸ਼ਚਿਤ ਹੋਵੇ ਤਾਂ ਖਰੀਦ ਤੋਂ ਪਹਿਲਾਂ rent ਕਰੋ।** ਇੱਕ weekend ਦਾ ਮਾਪਿਆ use ਗਲਤ ਵਰਕਸਟੇਸ਼ਨ ਦੀ ਖਰੀਦ ਨਾਲੋਂ ਸਸਤਾ ਹੈ।
 
 ## ਖਰੀਦ ਸਿਫ਼ਾਰਸ਼ਾਂ
 
 ### ਦੋ RTX 5060 Ti 16GB Cards
 
-ਦੋ 16GB cards ਉਹਨਾਂ buyers ਲਈ practical CUDA path ਦਿੰਦੇ ਹਨ ਜਿਨ੍ਹਾਂ ਨੂੰ 32GB ਅਤੇ common tutorials, drivers ਅਤੇ front ends ਚਾਹੀਦੇ ਹਨ। Model format ਅਤੇ backend ਦੀ ਪੁਸ਼ਟੀ ਤੋਂ ਬਾਅਦ ਹੀ tensor splitting ਵਰਤੋ। Layer splitting ਸੌਖੀ ਹੈ, ਪਰ performance ਦਾ ਕੁਝ ਹਿੱਸਾ ਛੱਡ ਦਿੰਦੀ ਹੈ।
+ਦੋ 16GB cards ਉਹਨਾਂ buyers ਲਈ ਵਿਹਾਰਕ CUDA ਰਾਹ ਦਿੰਦੇ ਹਨ ਜਿਨ੍ਹਾਂ ਨੂੰ 32GB ਅਤੇ ਆਮ ਟਿਊਟੋਰਿਅਲ, drivers ਅਤੇ ਫਰੰਟ ਐਂਡ ਚਾਹੀਦੇ ਹਨ। ਮਾਡਲ format ਅਤੇ ਬੈਕਐਂਡ ਦੀ ਪੁਸ਼ਟੀ ਤੋਂ ਬਾਅਦ ਹੀ ਟੈਂਸਰ ਵੰਡ ਵਰਤੋ। ਪਰਤ ਵੰਡ ਸੌਖੀ ਹੈ, ਪਰ ਕਾਰਗੁਜ਼ਾਰੀ ਦਾ ਕੁਝ ਹਿੱਸਾ ਛੱਡ ਦਿੰਦੀ ਹੈ।
 
-ਇਸ route ਨੂੰ ਦੋ usable slots ਵਾਲਾ motherboard, ਕਾਫ਼ੀ power ਅਤੇ cards ਵਿਚਕਾਰ airflow ਵੀ ਚਾਹੀਦਾ ਹੈ। Platform cost ਸਮੇਤ pair of cards ਛੋਟਾ workstation build ਨਹੀਂ ਰਹਿੰਦਾ।
+ਇਸ route ਨੂੰ ਦੋ ਵਰਤਣਯੋਗ ਸਲਾਟ ਵਾਲਾ motherboard, ਕਾਫ਼ੀ ਬਿਜਲੀ ਅਤੇ cards ਵਿਚਕਾਰ airflow ਵੀ ਚਾਹੀਦਾ ਹੈ। Platform ਖ਼ਰਚ ਸਮੇਤ ਕਾਰਡਾਂ ਦੀ ਜੋੜੀ ਛੋਟਾ ਵਰਕਸਟੇਸ਼ਨ ਬਿਲਡ ਨਹੀਂ ਰਹਿੰਦਾ।
 
-### ਇੱਕ 32GB Card
+{{< centerbutton href="https://www.amazon.com/s?k=RTX+5060+Ti+16GB+graphics+card&tag=sos08d-20" >}}Amazon ਉੱਤੇ RTX 5060 Ti 16GB ਦੀਆਂ ਸੂਚੀਆਂ ਦੀ ਤੁਲਨਾ ਕਰੋ{{< /centerbutton >}}
+### ਇੱਕ 32GB ਕਾਰਡ
 
-ਇੱਕ 32GB card ਚੁਣੋ ਜਦੋਂ reliability, warranty coverage ਅਤੇ simple deployment ਸਭ ਤੋਂ ਘੱਟ memory price ਨਾਲੋਂ ਵੱਧ ਮਹੱਤਵ ਰੱਖਦੇ ਹਨ। R9700 ਅਤੇ RTX 5090 ਇਸ ਚੋਣ ਦੇ ਵੱਖਰੇ ਰੂਪ ਹਨ। AMD path capacity ਅਤੇ price ਨੂੰ ਤਰਜੀਹ ਦਿੰਦਾ ਹੈ। NVIDIA path software breadth ਅਤੇ mature CUDA support ਨੂੰ ਤਰਜੀਹ ਦਿੰਦਾ ਹੈ।
+ਇੱਕ 32GB ਕਾਰਡ ਚੁਣੋ ਜਦੋਂ reliability, ਵਾਰੰਟੀ ਕਵਰੇਜ ਅਤੇ ਸੌਖੀ ਤਾਇਨਾਤੀ ਸਭ ਤੋਂ ਘੱਟ ਮੈਮੋਰੀ ਕੀਮਤ ਨਾਲੋਂ ਵੱਧ ਮਹੱਤਵ ਰੱਖਦੇ ਹਨ। R9700 ਅਤੇ RTX 5090 ਇਸ ਚੋਣ ਦੇ ਵੱਖਰੇ ਰੂਪ ਹਨ। AMD ਰਾਹ ਸਮਰੱਥਾ ਅਤੇ ਕੀਮਤ ਨੂੰ ਤਰਜੀਹ ਦਿੰਦਾ ਹੈ। NVIDIA ਰਾਹ ਸਾਫਟਵੇਅਰ breadth ਅਤੇ ਪੱਕਾ CUDA ਸਹਾਇਤਾ ਨੂੰ ਤਰਜੀਹ ਦਿੰਦਾ ਹੈ।
+[Amazon ਉੱਤੇ RTX 5090 32GB ਦੀਆਂ ਪੇਸ਼ਕਸ਼ਾਂ](https://www.amazon.com/s?k=RTX+5090+32GB&tag=sos08d-20) ਅਤੇ [Radeon AI PRO R9700 32GB ਦੀਆਂ ਪੇਸ਼ਕਸ਼ਾਂ](https://www.amazon.com/s?k=Radeon+AI+PRO+R9700+32GB&tag=sos08d-20) ਦੀ ਤੁਲਨਾ ਕਰੋ। ਖਰੀਦਣ ਤੋਂ ਪਹਿਲਾਂ ਮੌਜੂਦਾ ਕੀਮਤ, ਵਿਕਰੇਤਾ ਅਤੇ ਸਹੀ ਮਾਡਲ ਦੀ ਪੁਸ਼ਟੀ ਕਰੋ।
 
 ### ਵਰਤਿਆ V100 ਜਾਂ MI50
 
-Used data-center hardware ਤਦ ਹੀ ਚੁਣੋ ਜਦੋਂ project ਵਿੱਚ driver testing, cooling work ਅਤੇ backend maintenance ਵੀ ਸ਼ਾਮਲ ਹੋਵੇ। Card price budget ਦੀ ਪਹਿਲੀ line ਹੈ, ਆਖ਼ਰੀ ਨਹੀਂ।
+ਵਰਤਿਆ data-center ਹਾਰਡਵੇਅਰ ਤਦ ਹੀ ਚੁਣੋ ਜਦੋਂ project ਵਿੱਚ ਡਰਾਈਵਰ testing, ਕੂਲਿੰਗ ਦਾ ਕੰਮ ਅਤੇ ਬੈਕਐਂਡ maintenance ਵੀ ਸ਼ਾਮਲ ਹੋਵੇ। ਕਾਰਡ ਕੀਮਤ budget ਦੀ ਪਹਿਲੀ line ਹੈ, ਆਖ਼ਰੀ ਨਹੀਂ।
 
 ### Apple Silicon
 
-32GB Apple silicon system ਤਦ ਚੁਣੋ ਜਦੋਂ silence, low idle power ਅਤੇ compact desktop maximum throughput ਨਾਲੋਂ ਵੱਧ ਮਹੱਤਵ ਰੱਖਦੇ ਹੋਣ। Exact runner ਦੁਆਰਾ ਦੱਸੀ memory allocation ਜਾਂਚੋ। Full 32GB model ਲਈ ਉਪਲਬਧ ਮੰਨੋ ਨਾ।
+32GB Apple silicon ਸਿਸਟਮ ਤਦ ਚੁਣੋ ਜਦੋਂ silence, low ਨਿਸ਼ਕ੍ਰਿਯ ਬਿਜਲੀ ਅਤੇ ਛੋਟਾ ਡੈਸਕਟਾਪ maximum ਥਰੂਪੁੱਟ ਨਾਲੋਂ ਵੱਧ ਮਹੱਤਵ ਰੱਖਦੇ ਹੋਣ। Exact runner ਦੁਆਰਾ ਦੱਸੀ ਮੈਮੋਰੀ ਵੰਡ ਜਾਂਚੋ। Full 32GB ਮਾਡਲ ਲਈ ਉਪਲਬਧ ਮੰਨੋ ਨਾ।
 
 ### ਕਲਾਊਡ ਸਰੋਤ ਕਿਰਾਏ 'ਤੇ ਲੈਣਾ
 
-Rental ਤਦ ਚੁਣੋ ਜਦੋਂ workload ਕਦੇ-ਕਦੇ ਹੁੰਦਾ ਹੈ, model ਬਦਲਦਾ ਰਹਿੰਦਾ ਹੈ ਜਾਂ fast prompt response local ownership ਨਾਲੋਂ ਵੱਧ ਮਹੱਤਵ ਰੱਖਦਾ ਹੈ। Test ਤੋਂ ਬਾਅਦ instance ਬੰਦ ਕਰੋ। Idle time price advantage ਨੂੰ ਜਲਦੀ ਖਤਮ ਕਰਦਾ ਹੈ।
+ਕਿਰਾਇਆ ਤਦ ਚੁਣੋ ਜਦੋਂ ਕੰਮ ਦਾ ਭਾਰ ਕਦੇ-ਕਦੇ ਹੁੰਦਾ ਹੈ, ਮਾਡਲ ਬਦਲਦਾ ਰਹਿੰਦਾ ਹੈ ਜਾਂ fast ਪ੍ਰੌਂਪਟ response ਸਥਾਨਕ ਮਾਲਕੀ ਨਾਲੋਂ ਵੱਧ ਮਹੱਤਵ ਰੱਖਦਾ ਹੈ। Test ਤੋਂ ਬਾਅਦ instance ਬੰਦ ਕਰੋ। ਨਿਸ਼ਕ੍ਰਿਯ ਸਮਾਂ ਕੀਮਤ advantage ਨੂੰ ਜਲਦੀ ਖਤਮ ਕਰਦਾ ਹੈ।
 
-## ਬਿਹਤਰ Comparison Worksheet
+## ਤੁਲਨਾ ਲਈ ਬਿਹਤਰ ਕਾਰਜ-ਪੱਤਰ
 
 ਖਰੀਦ ਤੋਂ ਪਹਿਲਾਂ ਹਰ candidate ਲਈ ਇਹ values ਲਿਖੋ:
 
-- **Usable model memory**, runtime overhead ਤੋਂ ਬਾਅਦ।
-- **Weight format** ਅਤੇ expected model size।
-- **KV-cache size** target context length ਉੱਤੇ।
-- **Prefill speed**, representative prompt ਲਈ।
-- **Decode speed**, context full ਹੋਣ ਤੋਂ ਬਾਅਦ।
-- **Backend ਅਤੇ driver version**, result ਲਈ ਲੋੜੀਂਦੇ।
-- **Idle ਅਤੇ loaded power**, ਤੁਹਾਡੇ local electricity rate ਉੱਤੇ।
-- **Host cost**, cooling, adapters, storage ਅਤੇ warranty ਸਮੇਤ।
-- **Rental equivalent**, expected use hours ਲਈ।
+- **Usable ਮਾਡਲ ਮੈਮੋਰੀ**, ਰਨਟਾਈਮ overhead ਤੋਂ ਬਾਅਦ।
+- **ਵਜ਼ਨ ਦਾ ਫਾਰਮੈਟ** ਅਤੇ expected ਮਾਡਲ size।
+- **KV-ਕੈਸ਼ size** target ਕਾਂਟੈਕਸਟ length ਉੱਤੇ।
+- **Prefill ਗਤੀ**, representative ਪ੍ਰੌਂਪਟ ਲਈ।
+- **Decode ਗਤੀ**, ਕਾਂਟੈਕਸਟ full ਹੋਣ ਤੋਂ ਬਾਅਦ।
+- **ਬੈਕਐਂਡ ਅਤੇ ਡਰਾਈਵਰ version**, result ਲਈ ਲੋੜੀਂਦੇ।
+- **ਨਿਸ਼ਕ੍ਰਿਯ ਅਤੇ loaded ਬਿਜਲੀ**, ਤੁਹਾਡੇ ਸਥਾਨਕ ਬਿਜਲੀ ਦਰ ਉੱਤੇ।
+- **Host ਖ਼ਰਚ**, cooling, adapters, storage ਅਤੇ warranty ਸਮੇਤ।
+- **ਕਿਰਾਇਆ equivalent**, expected use hours ਲਈ।
 
-ਸਭ ਤੋਂ ਲਾਭਦਾਇਕ test ਤੁਹਾਡੇ ਅਸਲ workload ਦਾ prompt ਹੈ। Coding ਲਈ representative codebase ਵਰਤੋ। Research ਲਈ normal retrieval ਜਾਂ paste workflow ਵਾਲਾ long document ਵਰਤੋ। Time to first token, prompt processing time, generation speed, memory use ਅਤੇ output quality ਮਾਪੋ।
+ਸਭ ਤੋਂ ਲਾਭਦਾਇਕ test ਤੁਹਾਡੇ ਅਸਲ ਕੰਮ ਦਾ ਭਾਰ ਦਾ ਪ੍ਰੌਂਪਟ ਹੈ। Coding ਲਈ ਨੁਮਾਇੰਦਾ ਕੋਡਬੇਸ ਵਰਤੋ। Research ਲਈ ਆਮ ਪ੍ਰਾਪਤੀ ਜਾਂ ਪੇਸਟ ਕਾਰਜ-ਵਿਧੀ ਵਾਲਾ ਲੰਮਾ document ਵਰਤੋ। ਸਮਾਂ to ਪਹਿਲਾ ਟੋਕਨ, ਪ੍ਰੌਂਪਟ processing ਸਮਾਂ, generation ਗਤੀ, ਮੈਮੋਰੀ use ਅਤੇ ਆਉਟਪੁੱਟ quality ਮਾਪੋ।
 
 ## ਅੰਤਿਮ ਸਿਫ਼ਾਰਸ਼
 
-**ਸਭ ਤੋਂ ਘੱਟ friction ਵਾਲੇ 32GB CUDA build ਲਈ ਦੋ RTX 5060 Ti 16GB cards ਖਰੀਦੋ।** Backend expected ਤਰੀਕੇ ਨਾਲ ਕੰਮ ਕਰਦਾ ਹੈ, ਇਹ ਛੋਟੇ test ਤੋਂ ਬਾਅਦ ਹੀ tensor-split configuration ਵਰਤੋ।
+**ਸਭ ਤੋਂ ਘੱਟ friction ਵਾਲੇ 32GB CUDA ਬਿਲਡ ਲਈ ਦੋ RTX 5060 Ti 16GB cards ਖਰੀਦੋ।** ਬੈਕਐਂਡ expected ਤਰੀਕੇ ਨਾਲ ਕੰਮ ਕਰਦਾ ਹੈ, ਇਹ ਛੋਟੇ test ਤੋਂ ਬਾਅਦ ਹੀ ਟੈਂਸਰ-ਵੰਡ configuration ਵਰਤੋ।
 
-**Cleaner workstation ਚਾਹੀਦਾ ਹੋਵੇ ਤਾਂ ਇੱਕ 32GB card ਖਰੀਦੋ।** ਆਪਣੇ chosen runner ਲਈ ਮਜ਼ਬੂਤ software path ਵਾਲਾ card ਚੁਣੋ। ਸਭ ਤੋਂ ਘੱਟ dollars-per-gigabyte ਵਾਲਾ card ਨਾ ਚੁਣੋ।
+**Cleaner workstation ਚਾਹੀਦਾ ਹੋਵੇ ਤਾਂ ਇੱਕ 32GB ਕਾਰਡ ਖਰੀਦੋ।** ਆਪਣੇ ਚੁਣਿਆ ਰਨਰ ਲਈ ਮਜ਼ਬੂਤ ਸਾਫਟਵੇਅਰ ਰਾਹ ਵਾਲਾ ਕਾਰਡ ਚੁਣੋ। ਸਭ ਤੋਂ ਘੱਟ dollars-ਪ੍ਰਤੀ-gigabyte ਵਾਲਾ ਕਾਰਡ ਨਾ ਚੁਣੋ।
 
-**V100 ਜਾਂ MI50 ਸਿਰਫ਼ maintenance project ਸਵੀਕਾਰ ਕਰਨ ਉੱਤੇ ਵਰਤੋ।** Weak prefill performance ਵਾਲਾ cheap accelerator ਲੰਮੇ codebase prompts ਲਈ bargain ਨਹੀਂ ਹੈ।
+**V100 ਜਾਂ MI50 ਸਿਰਫ਼ ਰੱਖ-ਰਖਾਅ ਪ੍ਰੋਜੈਕਟ ਸਵੀਕਾਰ ਕਰਨ ਉੱਤੇ ਵਰਤੋ।** ਹੌਲੀ ਪ੍ਰੀਫਿਲ ਕਾਰਗੁਜ਼ਾਰੀ ਵਾਲਾ ਸਸਤਾ ਐਕਸਲੇਰੇਟਰ ਲੰਮੇ ਕੋਡਬੇਸ ਪ੍ਰੌਂਪਟ ਲਈ bargain ਨਹੀਂ ਹੈ।
 
-**Use irregular ਹੋਵੇ ਤਾਂ 5090-class GPU rent ਕਰੋ।** Rental test ਵੱਡੀ ਖਰੀਦ ਤੋਂ ਪਹਿਲਾਂ real memory, speed ਅਤੇ context data ਦਿੰਦਾ ਹੈ।
+**Use irregular ਹੋਵੇ ਤਾਂ 5090-ਸ਼੍ਰੇਣੀ ਦਾ GPU rent ਕਰੋ।** ਕਿਰਾਇਆ test ਵੱਡੀ ਖਰੀਦ ਤੋਂ ਪਹਿਲਾਂ real ਮੈਮੋਰੀ, ਗਤੀ ਅਤੇ ਕਾਂਟੈਕਸਟ data ਦਿੰਦਾ ਹੈ।
 
-32GB ਦਾ ਸਵਾਲ ਇਸ ਲਈ “ਸਭ ਤੋਂ ਸਸਤਾ gigabyte ਕਿਹੜੇ card ਵਿੱਚ ਹੈ?” ਨਹੀਂ ਹੈ। ਸਵਾਲ ਇਹ ਹੈ ਕਿ ਕਿਹੜਾ system ਕਾਫ਼ੀ usable memory ਛੱਡਦਾ ਹੈ, ਮੇਰਾ workload ਤੇਜ਼ੀ ਨਾਲ ਪੜ੍ਹਦਾ ਹੈ, ਮੇਰੇ software ਨਾਲ ਕੰਮ ਕਰਦਾ ਹੈ ਅਤੇ regular use ਰਾਹੀਂ purchase price ਕਮਾਉਂਦਾ ਹੈ।
+32GB ਦਾ ਸਵਾਲ ਇਸ ਲਈ “ਸਭ ਤੋਂ ਸਸਤਾ gigabyte ਕਿਹੜੇ ਕਾਰਡ ਵਿੱਚ ਹੈ?” ਨਹੀਂ ਹੈ। ਸਵਾਲ ਇਹ ਹੈ ਕਿ ਕਿਹੜਾ ਸਿਸਟਮ ਕਾਫ਼ੀ usable ਮੈਮੋਰੀ ਛੱਡਦਾ ਹੈ, ਮੇਰਾ ਕੰਮ ਦਾ ਭਾਰ ਤੇਜ਼ੀ ਨਾਲ ਪੜ੍ਹਦਾ ਹੈ, ਮੇਰੇ ਸਾਫਟਵੇਅਰ ਨਾਲ ਕੰਮ ਕਰਦਾ ਹੈ ਅਤੇ ਨਿਯਮਿਤ ਵਰਤੋਂ ਰਾਹੀਂ purchase ਕੀਮਤ ਕਮਾਉਂਦਾ ਹੈ।
 
 ## ਹਵਾਲੇ
 
-- [ਪੂਰੇ ਕਾਂਟੈਕਸਟ ਲਈ Local AI ਵਾਸਤੇ 32GB VRAM ਹਾਸਲ ਕਰਨ ਦੇ ਹਰ ਤਰੀਕੇ](https://www.youtube.com/watch?v=uavLRbbfM94), ਉੱਪਰ ਚਰਚਿਤ ਮੈਦਾਨੀ ਤੁਲਨਾ ਲਈ ਵੀਡੀਓ ਹਵਾਲਾ।
-- [NVIDIA GeForce RTX 5090 specifications](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/), official VRAM, bandwidth, power ਅਤੇ CUDA capability ਵੇਰਵੇ।
-- [NVIDIA CUDA GPU Compute Capability](https://developer.nvidia.com/cuda/gpus), ਮੌਜੂਦਾ architecture ਅਤੇ compute-capability table।
-- [Apple Mac mini technical specifications](https://www.apple.com/mac-mini/specs/), official unified-memory configurations ਅਤੇ bandwidth ਵੇਰਵੇ।
-- [llama.cpp](https://github.com/ggml-org/llama.cpp), supported inference backends ਅਤੇ multi-GPU documentation।
-- [Qwen3.5 27B model card](https://huggingface.co/Qwen/Qwen3.5-27B), current 27B family ਅਤੇ long-context behavior ਲਈ official Qwen model-card reference।
-- [Local AI in 2026: A 27B Model Beats Sonnet 4.6](/articles/local-ai-2026-build-your-rig-now/), related local-model ਅਤੇ hardware analysis।
-- [Llama 3.1 8B and Qwen3.8 27B GPU Benchmarks on Vast.ai](/articles/qwen38-27b-vast-ai-gpu-benchmark/), related rental-GPU benchmark analysis।
-- [The 64GB DGX Spark Is a Warning Sign for Local AI Hardware Prices](/articles/dgx-spark-64gb-memory-crisis-2027/), related memory-capacity ਅਤੇ supply analysis।
+- [Every Ways to Get 32GB VRAM for Local AI at Full Context](https://www.youtube.com/watch?v=uavLRbbfM94), ਉੱਪਰ ਚਰਚਿਤ ਮੈਦਾਨੀ ਤੁਲਨਾ ਲਈ ਵੀਡੀਓ ਹਵਾਲਾ।
+- [NVIDIA GeForce RTX 5090 ਦੀਆਂ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/), ਅਧਿਕਾਰਕ VRAM, ਬੈਂਡਵਿਡਥ, ਬਿਜਲੀ ਅਤੇ CUDA ਸਮਰੱਥਾ ਵੇਰਵੇ।
+- [NVIDIA CUDA GPU ਦੀ ਕੰਪਿਊਟ ਸਮਰੱਥਾ](https://developer.nvidia.com/cuda/gpus), ਮੌਜੂਦਾ architecture ਅਤੇ ਕੰਪਿਊਟ ਸਮਰੱਥਾ ਸਾਰਣੀ।
+- [Apple Mac mini ਦੀਆਂ ਤਕਨੀਕੀ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ](https://www.apple.com/mac-mini/specs/), official unified-ਮੈਮੋਰੀ configurations ਅਤੇ ਬੈਂਡਵਿਡਥ ਵੇਰਵੇ।
+- [llama.cpp](https://github.com/ggml-org/llama.cpp), supported ਇਨਫਰੈਂਸ backends ਅਤੇ ਮਲਟੀ-GPU ਦਸਤਾਵੇਜ਼।
+- [Qwen3.5 27B ਦਾ ਮਾਡਲ ਕਾਰਡ](https://huggingface.co/Qwen/Qwen3.5-27B), current 27B family ਅਤੇ ਲੰਮਾ-ਕਾਂਟੈਕਸਟ behavior ਲਈ ਅਧਿਕਾਰਕ Qwen ਮਾਡਲ-ਕਾਰਡ reference।
+- [2026 ਵਿੱਚ ਸਥਾਨਕ AI: 27B ਮਾਡਲ Sonnet 4.6 ਤੋਂ ਅੱਗੇ, ਹਾਰਡਵੇਅਰ ਖਰੀਦਣ ਦਾ ਮੌਕਾ ਮੁੱਕ ਰਿਹਾ ਹੈ](/articles/local-ai-2026-build-your-rig-now/), related local-ਮਾਡਲ ਅਤੇ ਹਾਰਡਵੇਅਰ analysis।
+- [Vast.ai ਉੱਤੇ Llama 3.1 8B ਅਤੇ Qwen3.8 27B ਦੇ GPU ਬੈਂਚਮਾਰਕ](/articles/qwen38-27b-vast-ai-gpu-benchmark/), related ਕਿਰਾਇਆ-GPU ਬੈਂਚਮਾਰਕ ਵਿਸ਼ਲੇਸ਼ਣ।
+- [64GB DGX Spark ਸਥਾਨਕ AI ਹਾਰਡਵੇਅਰ ਕੀਮਤਾਂ ਲਈ ਚੇਤਾਵਨੀ ਸੰਕੇਤ ਹੈ](/articles/dgx-spark-64gb-memory-crisis-2027/), related ਮੈਮੋਰੀ-ਸਮਰੱਥਾ ਅਤੇ ਸਪਲਾਈ ਵਿਸ਼ਲੇਸ਼ਣ।
 
 ## ਅਗਲੇ ਕਦਮ
 
-ਖਰੀਦ ਤੋਂ ਪਹਿਲਾਂ representative prompt ਨਾਲ worksheet ਵਰਤੋ। Time to first token, prompt processing, decode speed, memory use, power ਅਤੇ total platform cost ਦੀ ਤੁਲਨਾ ਕਰੋ। ਛੋਟੇ project ਲਈ ਪਹਿਲਾਂ rent ਕਰੋ ਅਤੇ measured result ਨੂੰ purchase decision ਨਾਲ ਸੰਭਾਲੋ।
+ਖਰੀਦ ਤੋਂ ਪਹਿਲਾਂ representative ਪ੍ਰੌਂਪਟ ਨਾਲ worksheet ਵਰਤੋ। ਸਮਾਂ to ਪਹਿਲਾ ਟੋਕਨ, ਪ੍ਰੌਂਪਟ processing, decode ਗਤੀ, ਮੈਮੋਰੀ use, ਬਿਜਲੀ ਅਤੇ ਕੁੱਲ platform ਖ਼ਰਚ ਦੀ ਤੁਲਨਾ ਕਰੋ। ਛੋਟੇ project ਲਈ ਪਹਿਲਾਂ rent ਕਰੋ ਅਤੇ ਮਾਪਿਆ result ਨੂੰ ਖਰੀਦ ਦਾ ਫ਼ੈਸਲਾ ਨਾਲ ਸੰਭਾਲੋ।

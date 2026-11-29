@@ -1,12 +1,12 @@
 ---
 title: "32 Go de VRAM pour Qwen 27B : guide du matériel IA local pour octobre 2026"
 date: 2026-10-03
-lastmod: 2026-10-10
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: "Guide pratique d'octobre 2026 pour exécuter un modèle Qwen 27B avec 32 Go de mémoire d'accélérateur utilisable. Comparez les GPU uniques, les configurations à deux cartes, la mémoire unifiée, les cartes de centre de données d'occasion, le calcul loué, le support logiciel et les limites du contexte complet."
 genre: ["IA locale", "Matériel IA", "Benchmarks GPU", "IA auto-hébergée", "Matériel informatique", "Économie de l'IA"]
-tags: ["32GB VRAM", "Qwen 27B", "Qwen3.8 27B", "IA locale", "guide d'achat GPU", "VRAM", "llama.cpp", "RTX 5090", "RTX 5060 Ti", "Radeon AI PRO R9700", "Intel Arc Pro B70", "Tesla V100", "AMD Instinct MI50", "location de GPU", "long contexte", "KV cache", "multi GPU", "tensor split", "CUDA", "ROCm", "Metal", "mémoire unifiée", "LLM local", "station de travail IA"]
+tags: ["32GB VRAM","Qwen 27B","Qwen3.8 27B","IA locale","guide d'achat GPU","VRAM","llama.cpp","RTX 5090","RTX 5060 Ti","Radeon AI PRO R9700","Intel Arc Pro B70","Tesla V100","AMD Instinct MI50","location de GPU","long contexte","KV cache","plusieurs GPU","partition de tenseurs","CUDA","ROCm","Metal","mémoire unifiée","LLM local","station de travail IA"]
 cover: "/img/cover/local-ai-2026-qwen3-8-bonsai-2-27b-models.webp"
 coverAlt: "Une station de travail moderne avec une carte graphique et des écrans affichant les performances d'un modèle IA local"
 coverCaption: ""
@@ -58,9 +58,9 @@ La méthode de répartition compte aussi. **Le layer splitting** assigne différ
 
 | Méthode de répartition | Avantage principal | Coût principal |
 |---|---|---|
-| **Layer split** | Extension simple de la capacité | Une carte attend souvent pendant que l'autre travaille |
-| **Tensor split** | Calcul parallèle supérieur dans certaines charges | Plus de réglages et de trafic interconnexion |
-| **Offload CPU plus GPU** | Modèles supérieurs à la VRAM totale | Forte pénalité quand le CPU traite des couches fréquentes |
+| **Répartition par couches** | Extension simple de la capacité | Une carte attend souvent pendant que l'autre travaille |
+| **Répartition des tenseurs** | Calcul parallèle supérieur dans certaines charges | Plus de réglages et de trafic interconnexion |
+| **Inférence hybride CPU-GPU** | Permet d’exécuter des modèles qui dépassent la VRAM totale | Forte baisse de vitesse lorsque le CPU traite fréquemment des couches |
 
 **Un projet à deux cartes demande un backend testé avant l'achat.** La génération PCIe, l'espacement des slots, l'alimentation, les pilotes et la quantification exacte influencent le résultat.
 
@@ -84,6 +84,7 @@ L'Arc Pro B70 vise les charges professionnelles avec 32 Go de mémoire. Elle est
 
 **Un prix d'achat inférieur ne compense pas les heures passées à trouver un build fonctionnel.** Pour un bricoleur, ce travail fait partie du projet. Pour une station utilisée chaque jour, le support des pilotes et des applications a une valeur réelle.
 
+{{< button href="https://www.amazon.com/ASRock-Creator-Workstation-Graphics-Honeywell/dp/B0GXHLFV2G?tag=sos08d-20" >}}Voir la carte ASRock Intel Arc Pro B70 32 Go sur Amazon{{< /button >}}
 ## Cartes de centre de données d'occasion
 
 ### Tesla V100
@@ -141,9 +142,11 @@ Deux cartes de 16 Go fournissent une voie CUDA pratique pour les acheteurs qui o
 
 Cette voie demande aussi une carte mère avec deux slots utilisables, assez de puissance et un flux d'air entre les cartes. Une paire de cartes devient une vraie station une fois le coût de la plateforme inclus.
 
+{{< centerbutton href="https://www.amazon.com/s?k=RTX+5060+Ti+16GB+graphics+card&tag=sos08d-20" >}}Comparer les offres de RTX 5060 Ti 16 Go sur Amazon{{< /centerbutton >}}
 ### Une carte de 32 Go
 
 Choisissez une carte unique de 32 Go quand fiabilité, garantie et déploiement simple comptent plus que le prix mémoire minimal. La R9700 et la RTX 5090 représentent deux versions de ce choix. AMD privilégie capacité et prix. NVIDIA privilégie l'étendue logicielle et le support CUDA mature.
+Comparez les offres de la [RTX 5090 32 Go sur Amazon](https://www.amazon.com/s?k=RTX+5090+32GB&tag=sos08d-20) et de la [Radeon AI PRO R9700 32 Go sur Amazon](https://www.amazon.com/s?k=Radeon+AI+PRO+R9700+32GB&tag=sos08d-20). Vérifiez le prix actuel, le vendeur et le modèle exact avant de commander.
 
 ### Une V100 ou MI50 d'occasion
 
@@ -188,14 +191,14 @@ La question des 32 Go n'est donc pas « Quelle carte offre le gigaoctet le moins
 ## Références
 
 - [Every Ways to Get 32GB VRAM for Local AI at Full Context](https://www.youtube.com/watch?v=uavLRbbfM94), référence vidéo pour la comparaison de terrain ci-dessus.
-- [NVIDIA GeForce RTX 5090 specifications](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/), spécifications officielles de VRAM, bande passante, puissance et capacité CUDA.
-- [NVIDIA CUDA GPU Compute Capability](https://developer.nvidia.com/cuda/gpus), tableau actuel des architectures et capacités de calcul.
-- [Apple Mac mini technical specifications](https://www.apple.com/mac-mini/specs/), configurations officielles de mémoire unifiée et détails de bande passante.
+- [Caractéristiques de la NVIDIA GeForce RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/), spécifications officielles de VRAM, bande passante, puissance et capacité CUDA.
+- [Capacité de calcul des GPU CUDA NVIDIA](https://developer.nvidia.com/cuda/gpus), tableau actuel des architectures et capacités de calcul.
+- [Caractéristiques techniques de l’Apple Mac mini](https://www.apple.com/mac-mini/specs/), configurations officielles de mémoire unifiée et détails de bande passante.
 - [llama.cpp](https://github.com/ggml-org/llama.cpp), backends d'inférence pris en charge et documentation multi-GPU.
-- [Qwen3.5 27B model card](https://huggingface.co/Qwen/Qwen3.5-27B), référence officielle du modèle Qwen pour la famille 27B actuelle et le contexte long.
-- [Local AI in 2026: A 27B Model Beats Sonnet 4.6](/articles/local-ai-2026-build-your-rig-now/), analyse associée des modèles locaux et du matériel.
-- [Llama 3.1 8B and Qwen3.8 27B GPU Benchmarks on Vast.ai](/articles/qwen38-27b-vast-ai-gpu-benchmark/), analyse associée des benchmarks de GPU loués.
-- [The 64GB DGX Spark Is a Warning Sign for Local AI Hardware Prices](/articles/dgx-spark-64gb-memory-crisis-2027/), analyse associée de la capacité mémoire et de l'offre.
+- [Fiche du modèle Qwen3.5 27B](https://huggingface.co/Qwen/Qwen3.5-27B), référence officielle du modèle Qwen pour la famille 27B actuelle et le contexte long.
+- [IA locale en 2026 : un modèle 27B dépasse Sonnet 4.6 alors que la fenêtre matérielle se referme](/articles/local-ai-2026-build-your-rig-now/), analyse associée des modèles locaux et du matériel.
+- [Benchmarks GPU de Llama 3.1 8B et Qwen3.8 27B sur Vast.ai](/articles/qwen38-27b-vast-ai-gpu-benchmark/), analyse associée des benchmarks de GPU loués.
+- [Le DGX Spark de 64 Go est un signal d'alerte pour les prix du matériel d'IA locale](/articles/dgx-spark-64gb-memory-crisis-2027/), analyse associée de la capacité mémoire et de l'offre.
 
 ## Prochaines étapes
 

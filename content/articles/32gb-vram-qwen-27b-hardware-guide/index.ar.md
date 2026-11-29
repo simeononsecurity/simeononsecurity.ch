@@ -1,12 +1,12 @@
 ---
 title: "ذاكرة VRAM بسعة 32GB لنموذج Qwen 27B: دليل عتاد الذكاء الاصطناعي المحلي لشهر أكتوبر 2026"
 date: 2026-10-03
-lastmod: 2026-10-10
+lastmod: 2026-11-28
 toc: true
 draft: false
 description: "دليل عملي لشهر أكتوبر 2026 لتشغيل نموذج Qwen 27B مع 32GB من ذاكرة المسرّع القابلة للاستخدام. قارن بين وحدات GPU المنفردة، وبُنى البطاقتين، والذاكرة الموحدة، وبطاقات مراكز البيانات المستعملة، والحوسبة المستأجرة، ودعم البرمجيات، وحدود السياق الكامل."
 genre: ["الذكاء الاصطناعي المحلي", "عتاد الذكاء الاصطناعي", "قياس أداء GPU", "الذكاء الاصطناعي المستضاف ذاتياً", "عتاد الحاسوب", "اقتصاديات الذكاء الاصطناعي"]
-tags: ["32GB VRAM", "Qwen 27B", "Qwen3.8 27B", "الذكاء الاصطناعي المحلي", "دليل شراء GPU", "VRAM", "llama.cpp", "RTX 5090", "RTX 5060 Ti", "Radeon AI PRO R9700", "Intel Arc Pro B70", "Tesla V100", "AMD Instinct MI50", "تأجير GPU", "السياق الطويل", "KV cache", "عدة GPUs", "tensor split", "CUDA", "ROCm", "Metal", "الذاكرة الموحدة", "نموذج لغوي محلي", "محطة عمل للذكاء الاصطناعي"]
+tags: ["32GB VRAM","Qwen 27B","Qwen3.8 27B","الذكاء الاصطناعي المحلي","دليل شراء GPU","VRAM","llama.cpp","RTX 5090","RTX 5060 Ti","Radeon AI PRO R9700","Intel Arc Pro B70","Tesla V100","AMD Instinct MI50","تأجير GPU","السياق الطويل","KV cache","عدة وحدات GPU","تقسيم الموترات","CUDA","ROCm","Metal","الذاكرة الموحدة","نموذج لغوي محلي","محطة عمل للذكاء الاصطناعي"]
 cover: "/img/cover/local-ai-2026-qwen3-8-bonsai-2-27b-models.webp"
 coverAlt: "محطة عمل متقدمة تضم بطاقة رسومات وشاشات تعرض بيانات أداء نموذج ذكاء اصطناعي محلي"
 coverCaption: ""
@@ -84,6 +84,7 @@ ref: ["/articles/local-ai-2026-build-your-rig-now", "/articles/qwen38-27b-vast-a
 
 **لا يعوض انخفاض سعر الشراء الساعات التي تقضيها في البحث عن بنية تعمل.** يمثل هذا العمل جزءاً من المشروع للهاوي. أما محطة العمل اليومية فتمنح دعم التعريفات والتطبيقات قيمة حقيقية.
 
+{{< button href="https://www.amazon.com/ASRock-Creator-Workstation-Graphics-Honeywell/dp/B0GXHLFV2G?tag=sos08d-20" >}}عرض بطاقة ASRock Intel Arc Pro B70 بسعة 32GB على Amazon{{< /button >}}
 ## بطاقات مراكز البيانات المستعملة
 
 ### Tesla V100
@@ -141,9 +142,11 @@ ref: ["/articles/local-ai-2026-build-your-rig-now", "/articles/qwen38-27b-vast-a
 
 يحتاج هذا المسار أيضاً إلى لوحة أم بفتحتين قابلتين للاستخدام، وطاقة كافية، وتدفق هواء بين البطاقتين. لا يعود زوج البطاقات بناء محطة عمل صغيراً عند احتساب تكلفة المنصة.
 
+{{< centerbutton href="https://www.amazon.com/s?k=RTX+5060+Ti+16GB+graphics+card&tag=sos08d-20" >}}قارن عروض بطاقات RTX 5060 Ti بسعة 16GB على Amazon{{< /centerbutton >}}
 ### بطاقة واحدة بسعة 32GB
 
 اختر بطاقة واحدة بسعة 32GB عندما تكون الموثوقية، وتغطية الضمان، وسهولة النشر أهم من أقل سعر للذاكرة. تمثل R9700 وRTX 5090 نسختين مختلفتين من هذا الخيار. يركز مسار AMD على السعة والسعر. ويركز مسار NVIDIA على اتساع البرمجيات ونضج دعم CUDA.
+قارن عروض [RTX 5090 بسعة 32GB على Amazon](https://www.amazon.com/s?k=RTX+5090+32GB&tag=sos08d-20) و[Radeon AI PRO R9700 بسعة 32GB على Amazon](https://www.amazon.com/s?k=Radeon+AI+PRO+R9700+32GB&tag=sos08d-20). تحقق من السعر الحالي والبائع والطراز المحدد قبل الطلب.
 
 ### V100 أو MI50 مستعملة
 
@@ -187,7 +190,7 @@ ref: ["/articles/local-ai-2026-build-your-rig-now", "/articles/qwen38-27b-vast-a
 
 ## المراجع
 
-- [كل طرق الحصول على 32GB VRAM للذكاء الاصطناعي المحلي مع السياق الكامل](https://www.youtube.com/watch?v=uavLRbbfM94)، مرجع فيديو للمقارنة الميدانية المذكورة أعلاه.
+- [Every Ways to Get 32GB VRAM for Local AI at Full Context](https://www.youtube.com/watch?v=uavLRbbfM94)، مرجع فيديو للمقارنة الميدانية المذكورة أعلاه.
 - [مواصفات NVIDIA GeForce RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)، تفاصيل رسمية عن VRAM وعرض النطاق والطاقة وقدرة CUDA.
 - [قدرة حوسبة وحدات NVIDIA CUDA GPU](https://developer.nvidia.com/cuda/gpus)، جدول البنى وقدرات الحوسبة الحالي.
 - [المواصفات التقنية لـ Apple Mac mini](https://www.apple.com/mac-mini/specs/)، تكوينات الذاكرة الموحدة الرسمية وتفاصيل عرض النطاق.

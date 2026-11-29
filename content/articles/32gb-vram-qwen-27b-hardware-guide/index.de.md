@@ -1,12 +1,12 @@
 ---
 title: "32 GB VRAM für Qwen 27B: Der lokale KI-Hardware-Leitfaden für Oktober 2026"
 date: 2026-10-03
-lastmod: 2026-10-10
+lastmod: 2026-11-28
 toc: true
 draft: false
 description: "Ein praktischer Leitfaden für Oktober 2026 zum Betrieb eines Qwen-27B-Modells mit 32 GB nutzbarem Beschleunigerspeicher. Vergleiche einzelne GPUs, Systeme mit zwei Karten, Unified Memory, gebrauchte Rechenzentrumskarten, gemietete Rechenleistung, Softwareunterstützung und Grenzen bei vollem Kontext."
 genre: ["Lokale KI", "KI-Hardware", "GPU-Benchmarking", "Self-Hosted-KI", "Computerhardware", "KI-Ökonomie"]
-tags: ["32GB VRAM", "Qwen 27B", "Qwen3.8 27B", "lokale KI", "GPU-Kaufberatung", "VRAM", "llama.cpp", "RTX 5090", "RTX 5060 Ti", "Radeon AI PRO R9700", "Intel Arc Pro B70", "Tesla V100", "AMD Instinct MI50", "GPU-Miete", "langer Kontext", "KV cache", "Multi-GPU", "tensor split", "CUDA", "ROCm", "Metal", "Unified Memory", "lokales LLM", "KI-Workstation"]
+tags: ["32GB VRAM","Qwen 27B","Qwen3.8 27B","lokale KI","GPU-Kaufberatung","VRAM","llama.cpp","RTX 5090","RTX 5060 Ti","Radeon AI PRO R9700","Intel Arc Pro B70","Tesla V100","AMD Instinct MI50","GPU-Miete","langer Kontext","KV cache","mehrere GPUs","Tensoraufteilung","CUDA","ROCm","Metal","einheitlicher Speicher","lokales LLM","KI-Workstation"]
 cover: "/img/cover/local-ai-2026-qwen3-8-bonsai-2-27b-models.webp"
 coverAlt: "Eine Hightech-Workstation mit einer Grafikkarte und Bildschirmen mit Leistungsdaten eines lokalen KI-Modells"
 coverCaption: ""
@@ -58,9 +58,9 @@ Auch die Aufteilung zählt. **Layer-Splitting** weist verschiedene Modellschicht
 
 | Split-Methode | Hauptvorteil | Hauptkosten |
 |---|---|---|
-| **Layer-Split** | Einfache Kapazitätserweiterung | Eine Karte wartet häufig, während die andere arbeitet |
-| **Tensor-Split** | Bessere parallele Berechnung bei manchen Workloads | Mehr Tuning und mehr Interconnect-Verkehr |
-| **CPU- plus GPU-Offload** | Modelle über dem gesamten VRAM passen hinein | Großer Geschwindigkeitsverlust bei häufigen CPU-Schichten |
+| **Schichtaufteilung** | Einfache Kapazitätserweiterung | Eine Karte wartet häufig, während die andere arbeitet |
+| **Tensoraufteilung** | Bessere parallele Berechnung bei manchen Workloads | Mehr Tuning und mehr Interconnect-Verkehr |
+| **Auslagerung auf CPU und GPU** | Modelle über dem gesamten VRAM passen hinein | Großer Geschwindigkeitsverlust bei häufigen CPU-Schichten |
 
 **Ein Zwei-Karten-Plan braucht vor dem Kauf ein getestetes Backend.** PCIe-Generation, Steckplatzabstand, Stromversorgung, Treibersupport und die genaue Quantisierung beeinflussen das Ergebnis.
 
@@ -84,6 +84,7 @@ Die Arc Pro B70 richtet sich mit 32 GB Speicher an professionelle Workloads. Sie
 
 **Ein niedriger Kaufpreis gleicht keine Stunden bei der Suche nach einem funktionierenden Build aus.** Für Bastler gehört diese Arbeit zum Projekt. Bei einer täglich genutzten Workstation haben Treiber- und Anwendungssupport einen echten Wert.
 
+{{< button href="https://www.amazon.com/ASRock-Creator-Workstation-Graphics-Honeywell/dp/B0GXHLFV2G?tag=sos08d-20" >}}ASRock Intel Arc Pro B70 mit 32 GB auf Amazon ansehen{{< /button >}}
 ## Gebrauchte Rechenzentrumskarten
 
 ### Tesla V100
@@ -141,9 +142,11 @@ Zwei 16-GB-Karten bieten einen praktischen CUDA-Weg für Käufer, die 32 GB und 
 
 Diese Lösung braucht außerdem ein Mainboard mit zwei nutzbaren Steckplätzen, genug Leistung und Luftstrom zwischen den Karten. Mit Plattformkosten ist ein Kartenpaar kein kleiner Workstation-Aufbau mehr.
 
+{{< centerbutton href="https://www.amazon.com/s?k=RTX+5060+Ti+16GB+graphics+card&tag=sos08d-20" >}}Angebote für RTX 5060 Ti mit 16 GB auf Amazon vergleichen{{< /centerbutton >}}
 ### Eine 32-GB-Karte
 
 Wähle eine einzelne 32-GB-Karte, wenn Zuverlässigkeit, Garantie und einfache Bereitstellung wichtiger sind als der niedrigste Speicherpreis. R9700 und RTX 5090 stehen für unterschiedliche Varianten. AMD betont Kapazität und Preis. NVIDIA betont Softwarebreite und ausgereifte CUDA-Unterstützung.
+Vergleiche [RTX 5090 mit 32 GB auf Amazon](https://www.amazon.com/s?k=RTX+5090+32GB&tag=sos08d-20) und [Radeon AI PRO R9700 mit 32 GB auf Amazon](https://www.amazon.com/s?k=Radeon+AI+PRO+R9700+32GB&tag=sos08d-20). Prüfe vor der Bestellung den aktuellen Preis, den Verkäufer und das genaue Modell.
 
 ### Eine gebrauchte V100 oder MI50
 
@@ -187,9 +190,9 @@ Die 32-GB-Frage lautet daher nicht: „Welche Karte hat das billigste Gigabyte?�
 
 ## Quellen
 
-- [Alle Wege zu 32 GB VRAM für lokale KI mit vollem Kontext](https://www.youtube.com/watch?v=uavLRbbfM94), Videoreferenz für den oben beschriebenen Praxisvergleich.
+- [Every Ways to Get 32GB VRAM for Local AI at Full Context](https://www.youtube.com/watch?v=uavLRbbfM94), Videoreferenz für den oben beschriebenen Praxisvergleich.
 - [NVIDIA GeForce RTX 5090 Spezifikationen](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/), offizielle Angaben zu VRAM, Bandbreite, Leistung und CUDA-Fähigkeit.
-- [NVIDIA CUDA GPU Compute Capability](https://developer.nvidia.com/cuda/gpus), aktuelle Architektur- und Compute-Capability-Tabelle.
+- [Compute Capability der NVIDIA CUDA-GPUs](https://developer.nvidia.com/cuda/gpus), aktuelle Architektur- und Compute-Capability-Tabelle.
 - [Technische Daten des Apple Mac mini](https://www.apple.com/mac-mini/specs/), offizielle Unified-Memory-Konfigurationen und Bandbreitendaten.
 - [llama.cpp](https://github.com/ggml-org/llama.cpp), unterstützte Inferenz-Backends und Multi-GPU-Dokumentation.
 - [Qwen3.5-27B-Modellkarte](https://huggingface.co/Qwen/Qwen3.5-27B), offizielle Modellkartenreferenz für die aktuelle 27B-Familie und Verhalten bei langem Kontext.

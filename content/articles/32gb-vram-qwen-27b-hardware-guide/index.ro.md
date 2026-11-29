@@ -1,12 +1,12 @@
 ---
 title: "32 GB VRAM pentru Qwen 27B: ghid de hardware pentru AI local în octombrie 2026"
 date: 2026-10-03
-lastmod: 2026-10-10
+lastmod: 2026-11-28
 toc: true
 draft: false
 description: "Un ghid practic pentru octombrie 2026 despre rularea unui model Qwen 27B cu 32 GB de memorie utilă a acceleratorului. Compară GPU-uri individuale, sisteme cu două plăci, memorie unificată, plăci de centru de date second-hand, calcul închiriat, suport software și limitele contextului complet."
 genre: ["AI local", "Hardware AI", "Benchmarking GPU", "AI auto-găzduit", "Hardware de computer", "Economia AI"]
-tags: ["32GB VRAM", "Qwen 27B", "Qwen3.8 27B", "AI local", "ghid cumpărare GPU", "VRAM", "llama.cpp", "RTX 5090", "RTX 5060 Ti", "Radeon AI PRO R9700", "Intel Arc Pro B70", "Tesla V100", "AMD Instinct MI50", "închiriere GPU", "context lung", "KV cache", "multi GPU", "tensor split", "CUDA", "ROCm", "Metal", "memorie unificată", "LLM local", "stație de lucru AI"]
+tags: ["32GB VRAM","Qwen 27B","Qwen3.8 27B","AI local","ghid cumpărare GPU","VRAM","llama.cpp","RTX 5090","RTX 5060 Ti","Radeon AI PRO R9700","Intel Arc Pro B70","Tesla V100","AMD Instinct MI50","închiriere GPU","context lung","KV cache","mai multe GPU-uri","împărțirea tensorilor","CUDA","ROCm","Metal","memorie unificată","LLM local","stație de lucru AI"]
 cover: "/img/cover/local-ai-2026-qwen3-8-bonsai-2-27b-models.webp"
 coverAlt: "Stație de lucru de înaltă tehnologie cu o placă grafică și ecrane care afișează date despre performanța unui model AI local"
 coverCaption: ""
@@ -27,8 +27,8 @@ Un context de 128K tokeni adaugă o alocare mare. Dimensiunea exactă a cache-ul
 
 | Configurație | Ce suportă |
 |---|---|
-| **24GB discrete GPU** | Greutăți pe 4 biți cu context redus sau offload parțial |
-| **32GB discrete GPU** | Greutăți pe 6 biți cu o țintă utilă de context 128K |
+| **GPU discretă de 24 GB** | Greutăți pe 4 biți cu context redus sau offload parțial |
+| **GPU discretă de 32 GB** | Greutăți pe 6 biți cu o țintă utilă de context 128K |
 | **Două GPU-uri de 16GB** | Model împărțit, cu mai puțin spațiu pentru overhead-ul runtime |
 | **64 GB de memorie unificată** | Context și modele mai mari, în limita alocării memoriei GPU |
 
@@ -38,7 +38,7 @@ Un context de 128K tokeni adaugă o alocare mare. Dimensiunea exactă a cache-ul
 
 Videoclipul de mai jos prezintă o comparație practică a principalelor metode de a ajunge la 32GB pentru AI local. Este util ca referință pentru prețurile raportate, dificultatea configurării și rezultatele runtime. Acest articol face o comparație separată pe baza specificațiilor hardware, comportamentului memoriei modelului, suportului software și costului total de proprietate.
 
-{{< youtube id="uavLRbbfM94" enable="true" title="Toate metodele de a obține 32GB VRAM pentru AI local la context complet" description="Comparație practică între soluții single-GPU, multi-GPU, unified-memory, acceleratoare second-hand și închiriere pentru workload-uri AI locale de 32GB." >}}
+{{< youtube id="uavLRbbfM94" enable="true" title="Every Ways to Get 32GB VRAM for Local AI at Full Context" description="Comparație practică între soluții single-GPU, multi-GPU, unified-memory, acceleratoare second-hand și închiriere pentru workload-uri AI locale de 32GB." >}}
 
 ## Memoria utilizabilă este mai importantă decât memoria de pe cutie
 
@@ -58,9 +58,9 @@ Contează și metoda de împărțire. **Layer splitting** atribuie straturi dife
 
 | Metodă de împărțire | Beneficiu principal | Cost principal |
 |---|---|---|
-| **Layer split** | Extindere simplă a capacității | O placă așteaptă adesea cât timp lucrează cealaltă |
-| **Tensor split** | Calcul paralel mai bun pentru unele workload-uri | Mai mult tuning și trafic între dispozitive |
-| **CPU plus GPU offload** | Încape modele peste VRAM-ul total | Penalizare mare de viteză când CPU gestionează straturi frecvente |
+| **Împărțire pe straturi** | Extindere simplă a capacității | O placă așteaptă adesea cât timp lucrează cealaltă |
+| **Împărțire pe tensori** | Calcul paralel mai bun pentru unele workload-uri | Mai mult tuning și trafic între dispozitive |
+| **Descărcare pe CPU și GPU** | Încape modele peste VRAM-ul total | Penalizare mare de viteză când CPU gestionează straturi frecvente |
 
 **Un plan cu două plăci are nevoie de un backend testat înainte de cumpărare.** Generația PCIe, distanța dintre sloturi, alimentarea, suportul driverelor și cuantizarea exactă afectează rezultatul.
 
@@ -84,6 +84,7 @@ Arc Pro B70 vizează workload-uri profesionale cu 32GB de memorie. Este o opțiu
 
 **Un preț mai mic nu compensează orele petrecute pentru găsirea unui build funcțional.** Pentru un pasionat, această muncă face parte din proiect. Pentru o stație de lucru folosită zilnic, suportul pentru drivere și aplicații are valoare reală.
 
+{{< button href="https://www.amazon.com/ASRock-Creator-Workstation-Graphics-Honeywell/dp/B0GXHLFV2G?tag=sos08d-20" >}}Vezi placa ASRock Intel Arc Pro B70 de 32 GB pe Amazon{{< /button >}}
 ## Plăci de centru de date second-hand
 
 ### Tesla V100
@@ -141,9 +142,11 @@ Două plăci de 16GB oferă o cale CUDA practică pentru cumpărătorii care au 
 
 Această cale are nevoie de o placă de bază cu două sloturi utilizabile, alimentare suficientă și flux de aer între plăci. O pereche de plăci nu mai este o stație mică după includerea costului platformei.
 
+{{< centerbutton href="https://www.amazon.com/s?k=RTX+5060+Ti+16GB+graphics+card&tag=sos08d-20" >}}Compară ofertele RTX 5060 Ti de 16 GB de pe Amazon{{< /centerbutton >}}
 ### O placă de 32GB
 
 Alege o singură placă de 32GB când fiabilitatea, garanția și implementarea simplă contează mai mult decât cel mai mic preț al memoriei. R9700 și RTX 5090 reprezintă versiuni diferite ale acestei alegeri. Calea AMD accentuează capacitatea și prețul. Calea NVIDIA accentuează amploarea software-ului și suportul CUDA matur.
+Compară ofertele pentru [RTX 5090 de 32 GB pe Amazon](https://www.amazon.com/s?k=RTX+5090+32GB&tag=sos08d-20) și [Radeon AI PRO R9700 de 32 GB pe Amazon](https://www.amazon.com/s?k=Radeon+AI+PRO+R9700+32GB&tag=sos08d-20). Verifică prețul actual, vânzătorul și modelul exact înainte de comandă.
 
 ### Un V100 sau MI50 second-hand
 
@@ -187,15 +190,15 @@ Cel mai util test folosește un prompt din workload-ul tău real. Pentru program
 
 ## Referințe
 
-- [Toate metodele de a obține 32GB VRAM pentru AI local la context complet](https://www.youtube.com/watch?v=uavLRbbfM94), referință video pentru comparația practică de mai sus.
-- [NVIDIA GeForce RTX 5090 specifications](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/), detalii oficiale despre VRAM, bandwidth, putere și capacitatea CUDA.
-- [NVIDIA CUDA GPU Compute Capability](https://developer.nvidia.com/cuda/gpus), tabel actual de arhitecturi și compute capability.
-- [Apple Mac mini technical specifications](https://www.apple.com/mac-mini/specs/), configurații oficiale de memorie unificată și date de bandwidth.
+- [Every Ways to Get 32GB VRAM for Local AI at Full Context](https://www.youtube.com/watch?v=uavLRbbfM94), referință video pentru comparația practică de mai sus.
+- [Specificațiile NVIDIA GeForce RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/), detalii oficiale despre VRAM, bandwidth, putere și capacitatea CUDA.
+- [Capacitatea de calcul a GPU-urilor NVIDIA CUDA](https://developer.nvidia.com/cuda/gpus), tabel actual de arhitecturi și compute capability.
+- [Specificațiile tehnice Apple Mac mini](https://www.apple.com/mac-mini/specs/), configurații oficiale de memorie unificată și date de bandwidth.
 - [llama.cpp](https://github.com/ggml-org/llama.cpp), backend-uri de inferență suportate și documentație multi-GPU.
-- [Qwen3.5 27B model card](https://huggingface.co/Qwen/Qwen3.5-27B), referință oficială pentru familia Qwen 27B și comportamentul la context lung.
-- [Local AI in 2026: A 27B Model Beats Sonnet 4.6](/articles/local-ai-2026-build-your-rig-now/), analiză conexă despre modele locale și hardware.
-- [Llama 3.1 8B and Qwen3.8 27B GPU Benchmarks on Vast.ai](/articles/qwen38-27b-vast-ai-gpu-benchmark/), analiză conexă de benchmark pentru GPU închiriat.
-- [The 64GB DGX Spark Is a Warning Sign for Local AI Hardware Prices](/articles/dgx-spark-64gb-memory-crisis-2027/), analiză conexă despre capacitatea memoriei și ofertă.
+- [Fișa modelului Qwen3.5 27B](https://huggingface.co/Qwen/Qwen3.5-27B), referință oficială pentru familia Qwen 27B și comportamentul la context lung.
+- [IA locală în 2026: un model 27B îl depășește pe Sonnet 4.6, iar fereastra de cumpărare a echipamentelor se închide](/articles/local-ai-2026-build-your-rig-now/), analiză conexă despre modele locale și hardware.
+- [Benchmarkuri GPU pentru Llama 3.1 8B și Qwen3.8 27B pe Vast.ai](/articles/qwen38-27b-vast-ai-gpu-benchmark/), analiză conexă de benchmark pentru GPU închiriat.
+- [DGX Spark de 64GB este un semnal de avertizare pentru prețurile hardware-ului AI local](/articles/dgx-spark-64gb-memory-crisis-2027/), analiză conexă despre capacitatea memoriei și ofertă.
 
 ## Pașii următori
 

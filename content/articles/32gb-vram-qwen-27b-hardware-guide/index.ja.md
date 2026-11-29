@@ -1,12 +1,12 @@
 ---
 title: "Qwen 27Bに32GB VRAM: 2026年10月のローカルAIハードウェアガイド"
 date: 2026-10-03
-lastmod: 2026-10-10
+lastmod: 2026-11-28
 toc: true
 draft: false
 description: "32GBの利用可能なアクセラレータメモリでQwen 27Bを実行するための、2026年10月の実用ガイドです。単体GPU、2枚構成、統合メモリ、中古データセンターカード、レンタル計算資源、ソフトウェア対応、フルコンテキストの制限を比較します。"
 genre: ["ローカルAI", "AIハードウェア", "GPUベンチマーク", "セルフホストAI", "コンピュータハードウェア", "AI経済"]
-tags: ["32GB VRAM", "Qwen 27B", "Qwen3.8 27B", "ローカルAI", "GPU購入ガイド", "VRAM", "llama.cpp", "RTX 5090", "RTX 5060 Ti", "Radeon AI PRO R9700", "Intel Arc Pro B70", "Tesla V100", "AMD Instinct MI50", "GPUレンタル", "長いコンテキスト", "KV cache", "マルチGPU", "tensor split", "CUDA", "ROCm", "Metal", "統合メモリ", "ローカルLLM", "AIワークステーション"]
+tags: ["32GB VRAM","Qwen 27B","Qwen3.8 27B","ローカルAI","GPU購入ガイド","VRAM","llama.cpp","RTX 5090","RTX 5060 Ti","Radeon AI PRO R9700","Intel Arc Pro B70","Tesla V100","AMD Instinct MI50","GPUレンタル","長いコンテキスト","KV cache","複数GPU","テンソル分割","CUDA","ROCm","Metal","統合メモリ","ローカルLLM","AIワークステーション"]
 cover: "/img/cover/local-ai-2026-qwen3-8-bonsai-2-27b-models.webp"
 coverAlt: "グラフィックカードとローカルAIモデルの性能データを表示する画面を備えたハイテクワークステーション"
 coverCaption: ""
@@ -68,7 +68,7 @@ Apple siliconは静かなシステムに向いています。llama.cppはMetal�
 
 ### RTX 5090
 
-NVIDIAはRTX 5090について**32GB GDDR7**と**1,792GB/sのメモリ帯域**を示しています。広いCUDA対応、成熟したツール、多数の検証済みフロントエンドがあります。現在のCUDA GPU表ではcompute capability 12.0です。
+NVIDIAはRTX 5090について**32GB GDDR7**と**1,792GB/sのメモリ帯域**を示しています。広いCUDA対応、成熟したツール、多数の検証済みフロントエンドがあります。現在のCUDA GPU表では計算能力 12.0です。
 
 問題は価格です。新品5090は32GBへの明確な道ですが、購入費はレンタルアクセラレータ数か月分に相当します。最大**575Wの総グラフィック電力**も必要なので、強い電源と冷却が必要です。
 
@@ -84,6 +84,7 @@ Arc Pro B70は32GBメモリで業務向け処理を狙います。容量と価�
 
 **低い購入価格は、動くビルドを探す時間を埋め合わせません。** 試行を楽しむ人には作業の一部です。毎日使うワークステーションでは、ドライバとアプリの対応に価値があります。
 
+{{< button href="https://www.amazon.com/ASRock-Creator-Workstation-Graphics-Honeywell/dp/B0GXHLFV2G?tag=sos08d-20" >}}AmazonでASRock Intel Arc Pro B70 32GBを見る{{< /button >}}
 ## 中古データセンターカード
 
 ### Tesla V100
@@ -141,9 +142,11 @@ llama.cppはCUDA、HIP、Metal、Vulkan、SYCLなどを対応します。CPUとG
 
 この構成には、2つの使用可能なスロット、十分な電力、カード間の風量を持つマザーボードも必要です。プラットフォーム費用を含めると、小さなワークステーションではありません。
 
+{{< centerbutton href="https://www.amazon.com/s?k=RTX+5060+Ti+16GB+graphics+card&tag=sos08d-20" >}}AmazonのRTX 5060 Ti 16GBの出品を比較{{< /centerbutton >}}
 ### 32GBカードを1枚
 
 最低のメモリ価格より信頼性、保証、簡単な導入を重視するなら、32GBカードを1枚選びます。R9700とRTX 5090は異なる選択肢です。AMDは容量と価格、NVIDIAはソフトウェアの広さと成熟したCUDA対応を重視します。
+[AmazonのRTX 5090 32GBの出品](https://www.amazon.com/s?k=RTX+5090+32GB&tag=sos08d-20)と[Radeon AI PRO R9700 32GBの出品](https://www.amazon.com/s?k=Radeon+AI+PRO+R9700+32GB&tag=sos08d-20)を比較してください。注文前に現在の価格、販売者、正確なモデルを確認してください。
 
 ### 中古V100またはMI50
 
@@ -188,14 +191,14 @@ llama.cppはCUDA、HIP、Metal、Vulkan、SYCLなどを対応します。CPUとG
 ## 参考資料
 
 - [Every Ways to Get 32GB VRAM for Local AI at Full Context](https://www.youtube.com/watch?v=uavLRbbfM94)、上記の実地比較で参照した動画。
-- [NVIDIA GeForce RTX 5090 specifications](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)、VRAM、帯域、電力、CUDA能力の公式仕様。
-- [NVIDIA CUDA GPU Compute Capability](https://developer.nvidia.com/cuda/gpus)、アーキテクチャと計算能力の現行表。
-- [Apple Mac mini technical specifications](https://www.apple.com/mac-mini/specs/)、統合メモリ構成と帯域の公式仕様。
+- [NVIDIA GeForce RTX 5090の仕様](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)、VRAM、帯域、電力、CUDA能力の公式仕様。
+- [NVIDIA CUDA GPUの計算能力](https://developer.nvidia.com/cuda/gpus)、アーキテクチャと計算能力の現行表。
+- [Apple Mac miniの技術仕様](https://www.apple.com/mac-mini/specs/)、統合メモリ構成と帯域の公式仕様。
 - [llama.cpp](https://github.com/ggml-org/llama.cpp)、対応推論バックエンドとマルチGPU資料。
-- [Qwen3.5 27B model card](https://huggingface.co/Qwen/Qwen3.5-27B)、現行27B系統と長いコンテキストの公式Qwen資料。
-- [Local AI in 2026: A 27B Model Beats Sonnet 4.6](/articles/local-ai-2026-build-your-rig-now/)、ローカルモデルとハードウェアの関連分析。
-- [Llama 3.1 8B and Qwen3.8 27B GPU Benchmarks on Vast.ai](/articles/qwen38-27b-vast-ai-gpu-benchmark/)、レンタルGPUの関連ベンチマーク。
-- [The 64GB DGX Spark Is a Warning Sign for Local AI Hardware Prices](/articles/dgx-spark-64gb-memory-crisis-2027/)、メモリ容量と供給の関連分析。
+- [Qwen3.5 27Bのモデルカード](https://huggingface.co/Qwen/Qwen3.5-27B)、現行27B系統と長いコンテキストの公式Qwen資料。
+- [2026年のローカルAI：27BモデルがSonnet 4.6を上回り、ハードウェア購入の好機が終わる](/articles/local-ai-2026-build-your-rig-now/)、ローカルモデルとハードウェアの関連分析。
+- [Vast.ai における Llama 3.1 8B と Qwen3.8 27B の GPU ベンチマーク](/articles/qwen38-27b-vast-ai-gpu-benchmark/)、レンタルGPUの関連ベンチマーク。
+- [64GBのDGX SparkはローカルAIハードウェア価格への警告サインです](/articles/dgx-spark-64gb-memory-crisis-2027/)、メモリ容量と供給の関連分析。
 
 ## 次の手順
 

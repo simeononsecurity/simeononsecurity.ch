@@ -1,12 +1,12 @@
 ---
 title: "32 GB de VRAM per a Qwen 27B: guia de maquinari d'IA local per a l'octubre de 2026"
 date: 2026-10-03
-lastmod: 2026-10-10
+lastmod: 2026-11-28
 toc: true
 draft: false
 description: "Guia pràctica d'octubre de 2026 per executar un model Qwen 27B amb 32 GB de memòria utilitzable de l'accelerador. Compara GPU individuals, equips amb dues targetes, memòria unificada, targetes usades de centres de dades, còmput llogat, suport de programari i límits de context complet."
 genre: ["IA local", "Maquinari d'IA", "Benchmarking de GPU", "IA autoallotjada", "Maquinari informàtic", "Economia de la IA"]
-tags: ["32GB VRAM", "Qwen 27B", "Qwen3.8 27B", "IA local", "guia de compra de GPU", "VRAM", "llama.cpp", "RTX 5090", "RTX 5060 Ti", "Radeon AI PRO R9700", "Intel Arc Pro B70", "Tesla V100", "AMD Instinct MI50", "lloguer de GPU", "context llarg", "KV cache", "multi GPU", "tensor split", "CUDA", "ROCm", "Metal", "memòria unificada", "LLM local", "estació de treball d'IA"]
+tags: ["32GB VRAM","Qwen 27B","Qwen3.8 27B","IA local","guia de compra de GPU","VRAM","llama.cpp","RTX 5090","RTX 5060 Ti","Radeon AI PRO R9700","Intel Arc Pro B70","Tesla V100","AMD Instinct MI50","lloguer de GPU","context llarg","KV cache","diverses GPU","partició de tensors","CUDA","ROCm","Metal","memòria unificada","LLM local","estació de treball d'IA"]
 cover: "/img/cover/local-ai-2026-qwen3-8-bonsai-2-27b-models.webp"
 coverAlt: "Una estació de treball avançada amb una targeta gràfica i pantalles que mostren dades de rendiment d'un model d'IA local"
 coverCaption: ""
@@ -84,6 +84,7 @@ La Arc Pro B70 s'adreça a càrregues professionals amb 32 GB de memòria. És i
 
 **Un preu de compra més baix no compensa les hores dedicades a trobar una compilació que funcioni.** Per a un aficionat, aquesta feina forma part del projecte. Per a una estació d'ús diari, el suport de controladors i aplicacions té un valor real.
 
+{{< button href="https://www.amazon.com/ASRock-Creator-Workstation-Graphics-Honeywell/dp/B0GXHLFV2G?tag=sos08d-20" >}}Mostra l'ASRock Intel Arc Pro B70 de 32 GB a Amazon{{< /button >}}
 ## Targetes usades de centres de dades
 
 ### Tesla V100
@@ -141,9 +142,11 @@ Dues targetes de 16 GB ofereixen una ruta CUDA pràctica per a qui necessita 32 
 
 Aquesta ruta també necessita una placa base amb dues ranures útils, prou potència i flux d'aire entre les targetes. Una parella de targetes ja no és un muntatge petit quan hi inclous el cost de la plataforma.
 
+{{< centerbutton href="https://www.amazon.com/s?k=RTX+5060+Ti+16GB+graphics+card&tag=sos08d-20" >}}Compara les ofertes de RTX 5060 Ti de 16 GB a Amazon{{< /centerbutton >}}
 ### Una targeta de 32 GB
 
 Tria una targeta única de 32 GB quan la fiabilitat, la garantia i un desplegament senzill importin més que el preu de memòria més baix. La R9700 i la RTX 5090 representen opcions diferents. AMD posa l'accent en capacitat i preu. NVIDIA posa l'accent en l'amplitud del programari i el suport CUDA madur.
+Compara les ofertes de [RTX 5090 de 32 GB a Amazon](https://www.amazon.com/s?k=RTX+5090+32GB&tag=sos08d-20) i [Radeon AI PRO R9700 de 32 GB a Amazon](https://www.amazon.com/s?k=Radeon+AI+PRO+R9700+32GB&tag=sos08d-20). Abans de comprar, comprova el preu actual, el venedor i el model exacte.
 
 ### Una V100 o MI50 usada
 
@@ -187,7 +190,7 @@ La pregunta dels 32 GB no és «quina targeta té el gigabyte més barat?». És
 
 ## Referències
 
-- [Totes les maneres d'obtenir 32 GB de VRAM per a IA local amb context complet](https://www.youtube.com/watch?v=uavLRbbfM94), referència de vídeo per a la comparació de camp anterior.
+- [Every Ways to Get 32GB VRAM for Local AI at Full Context](https://www.youtube.com/watch?v=uavLRbbfM94), referència de vídeo per a la comparació de camp anterior.
 - [Especificacions de NVIDIA GeForce RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/), detalls oficials de VRAM, amplada de banda, potència i capacitat CUDA.
 - [Capacitat de càlcul de GPU CUDA de NVIDIA](https://developer.nvidia.com/cuda/gpus), taula actual d'arquitectures i capacitats.
 - [Especificacions tècniques de l'Apple Mac mini](https://www.apple.com/mac-mini/specs/), configuracions oficials de memòria unificada i dades d'amplada de banda.

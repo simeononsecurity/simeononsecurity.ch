@@ -1,12 +1,12 @@
 ---
 title: "Qwen 27B 的 32GB VRAM：2026 年 10 月本地 AI 硬件指南"
 date: 2026-10-03
-lastmod: 2026-11-07
+lastmod: 2026-11-28
 toc: true
 draft: false
 description: "这份 2026 年 10 月实用指南介绍如何用 32GB 加速器内存运行 Qwen 27B，并比较单卡、多卡、统一内存、二手加速卡、云租用和上下文限制。"
 genre: ["本地 AI", "AI 硬件", "GPU 基准测试", "自托管 AI", "计算机硬件", "AI 成本"]
-tags: ["32GB VRAM", "Qwen 27B", "Qwen3.8 27B", "本地 AI", "GPU 选购指南", "VRAM", "llama.cpp", "RTX 5090", "RTX 5060 Ti", "Radeon AI PRO R9700", "Intel Arc Pro B70", "Tesla V100", "AMD Instinct MI50", "GPU 租用", "长上下文", "KV cache", "多 GPU", "张量切分", "CUDA", "ROCm", "Metal", "统一内存", "本地 LLM", "AI 工作站"]
+tags: ["32GB VRAM","Qwen 27B","Qwen3.8 27B","本地 AI","GPU 选购指南","VRAM","llama.cpp","RTX 5090","RTX 5060 Ti","Radeon AI PRO R9700","Intel Arc Pro B70","Tesla V100","AMD Instinct MI50","GPU 租用","长上下文","KV cache","多张 GPU","张量切分","CUDA","ROCm","Metal","统一内存","本地 LLM","AI 工作站"]
 cover: "/img/cover/local-ai-2026-qwen3-8-bonsai-2-27b-models.webp"
 coverAlt: "一台配有显卡和屏幕的高科技工作站，屏幕显示本地 AI 模型性能数据"
 coverCaption: ""
@@ -84,6 +84,7 @@ Arc Pro B70 面向专业工作负载，配有 32GB 内存。它的容量与价�
 
 **较低的购买价格弥补不了寻找可用构建所花的时间。** 对喜欢折腾的人来说，这些工作属于项目的一部分。对每天使用的工作站来说，驱动和应用支持也有实际价值。
 
+{{< button href="https://www.amazon.com/ASRock-Creator-Workstation-Graphics-Honeywell/dp/B0GXHLFV2G?tag=sos08d-20" >}}在 Amazon 查看 ASRock Intel Arc Pro B70 32GB{{< /button >}}
 ## 二手数据中心显卡
 
 ### Tesla V100
@@ -141,9 +142,11 @@ llama.cpp 支持 CUDA、HIP、Metal、Vulkan、SYCL 等后端，也支持 CPU �
 
 这条路线还需要配有两个可用插槽、足够供电和卡间气流的主板。把平台成本算进去后，双卡方案并不是小型工作站。
 
+{{< centerbutton href="https://www.amazon.com/s?k=RTX+5060+Ti+16GB+graphics+card&tag=sos08d-20" >}}比较 Amazon 上的 RTX 5060 Ti 16GB 商品{{< /centerbutton >}}
 ### 一张 32GB 显卡
 
 如果可靠性、保修和部署简便比最低内存价格更重要，请选一张 32GB 显卡。R9700 和 RTX 5090 代表这类方案的不同取舍。AMD 方案侧重容量和价格，NVIDIA 方案侧重软件广度和成熟的 CUDA 支持。
+比较 [Amazon 上的 RTX 5090 32GB 商品](https://www.amazon.com/s?k=RTX+5090+32GB&tag=sos08d-20)和 [Radeon AI PRO R9700 32GB 商品](https://www.amazon.com/s?k=Radeon+AI+PRO+R9700+32GB&tag=sos08d-20)。下单前请确认当前价格、卖家和具体型号。
 
 ### 二手 V100 或 MI50
 
@@ -188,14 +191,14 @@ llama.cpp 支持 CUDA、HIP、Metal、Vulkan、SYCL 等后端，也支持 CPU �
 ## 参考资料
 
 - [Every Ways to Get 32GB VRAM for Local AI at Full Context](https://www.youtube.com/watch?v=uavLRbbfM94)，本文所述实测对比的视频资料。
-- [NVIDIA GeForce RTX 5090 specifications](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)，NVIDIA 官方 VRAM、带宽、功耗和 CUDA 能力规格。
-- [NVIDIA CUDA GPU Compute Capability](https://developer.nvidia.com/cuda/gpus)，当前架构和计算能力列表。
-- [Apple Mac mini technical specifications](https://www.apple.com/mac-mini/specs/)，Apple 官方统一内存配置和带宽信息。
+- [NVIDIA GeForce RTX 5090 规格](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)，NVIDIA 官方 VRAM、带宽、功耗和 CUDA 能力规格。
+- [NVIDIA CUDA GPU 计算能力](https://developer.nvidia.com/cuda/gpus)，当前架构和计算能力列表。
+- [Apple Mac mini 技术规格](https://www.apple.com/mac-mini/specs/)，Apple 官方统一内存配置和带宽信息。
 - [llama.cpp](https://github.com/ggml-org/llama.cpp)，支持的推理后端和多 GPU 文档。
-- [Qwen3.5 27B model card](https://huggingface.co/Qwen/Qwen3.5-27B)，Qwen 官方当前 27B 系列和长上下文资料。
-- [Local AI in 2026: A 27B Model Beats Sonnet 4.6](/articles/local-ai-2026-build-your-rig-now/)，本地模型和硬件分析相关文章。
-- [Llama 3.1 8B and Qwen3.8 27B GPU Benchmarks on Vast.ai](/articles/qwen38-27b-vast-ai-gpu-benchmark/)，租用 GPU 基准测试相关文章。
-- [The 64GB DGX Spark Is a Warning Sign for Local AI Hardware Prices](/articles/dgx-spark-64gb-memory-crisis-2027/)，内存容量和供应分析相关文章。
+- [Qwen3.5 27B 模型卡](https://huggingface.co/Qwen/Qwen3.5-27B)，Qwen 官方当前 27B 系列和长上下文资料。
+- [2026 年本地 AI：27B 模型超越 Sonnet 4.6，硬件购买窗口正在关闭](/articles/local-ai-2026-build-your-rig-now/)，本地模型和硬件分析相关文章。
+- [Vast.ai 上 Llama 3.1 8B 与 Qwen3.8 27B 的 GPU 基准测试](/articles/qwen38-27b-vast-ai-gpu-benchmark/)，租用 GPU 基准测试相关文章。
+- [64GB DGX Spark 是本地 AI 硬件价格的警示信号](/articles/dgx-spark-64gb-memory-crisis-2027/)，内存容量和供应分析相关文章。
 
 ## 下一步
 

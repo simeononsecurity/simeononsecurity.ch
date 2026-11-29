@@ -1,12 +1,12 @@
 ---
 title: "32 GB VRAM voor Qwen 27B: hardwaregids voor lokale AI in oktober 2026"
 date: 2026-10-03
-lastmod: 2026-10-10
+lastmod: 2026-11-28
 toc: true
 draft: false
 description: "Praktische gids voor oktober 2026 om een Qwen 27B-model te draaien met 32 GB bruikbaar acceleratorgeheugen. Vergelijk losse GPU's, systemen met twee kaarten, unified memory, gebruikte datacenterkaarten, gehuurde rekenkracht, softwareondersteuning en limieten bij volledige context."
 genre: ["Lokale AI", "AI-hardware", "GPU-benchmarking", "Zelf gehoste AI", "Computerhardware", "AI-economie"]
-tags: ["32GB VRAM", "Qwen 27B", "Qwen3.8 27B", "lokale AI", "GPU-koopgids", "VRAM", "llama.cpp", "RTX 5090", "RTX 5060 Ti", "Radeon AI PRO R9700", "Intel Arc Pro B70", "Tesla V100", "AMD Instinct MI50", "GPU huren", "lange context", "KV cache", "multi GPU", "tensor split", "CUDA", "ROCm", "Metal", "unified memory", "lokale LLM", "AI-workstation"]
+tags: ["32GB VRAM","Qwen 27B","Qwen3.8 27B","lokale AI","GPU-koopgids","VRAM","llama.cpp","RTX 5090","RTX 5060 Ti","Radeon AI PRO R9700","Intel Arc Pro B70","Tesla V100","AMD Instinct MI50","GPU huren","lange context","KV cache","meerdere GPU's","tensorsplitsing","CUDA","ROCm","Metal","uniform geheugen","lokale LLM","AI-workstation"]
 cover: "/img/cover/local-ai-2026-qwen3-8-bonsai-2-27b-models.webp"
 coverAlt: "Een moderne workstation met een grafische kaart en schermen met prestatiegegevens van een lokaal AI-model"
 coverCaption: ""
@@ -27,8 +27,8 @@ Een context van 128K tokens vraagt nog een grote allocatie. De exacte KV-cachegr
 
 | Configuratie | Ondersteuning |
 |---|---|
-| **24GB discrete GPU** | 4-bitgewichten met kleinere context, of gedeeltelijke offload |
-| **32GB discrete GPU** | 6-bitgewichten met een bruikbaar 128K-contextdoel |
+| **Afzonderlijke GPU van 24 GB** | 4-bitgewichten met kleinere context, of gedeeltelijke offload |
+| **Afzonderlijke GPU van 32 GB** | 6-bitgewichten met een bruikbaar 128K-contextdoel |
 | **Twee 16GB-GPU's** | Gesplitst model met minder ruimte voor runtime-overhead |
 | **64GB geïntegreerd geheugen** | Grotere context en modellen, binnen de GPU-geheugenlimiet |
 
@@ -58,9 +58,9 @@ Ook de splitsmethode telt. **Layer splitting** wijst verschillende modellagen aa
 
 | Splitsmethode | Belangrijkste voordeel | Belangrijkste kosten |
 |---|---|---|
-| **Layer split** | Eenvoudige capaciteitsuitbreiding | Eén kaart wacht vaak terwijl de andere werkt |
-| **Tensor split** | Betere parallelle berekening bij sommige werklasten | Meer tuning en interconnectverkeer |
-| **CPU plus GPU offload** | Modellen boven totale VRAM passen toch | Grote snelheidsstraf wanneer de CPU vaak lagen verwerkt |
+| **Laagverdeling** | Eenvoudige capaciteitsuitbreiding | Eén kaart wacht vaak terwijl de andere werkt |
+| **Tensorverdeling** | Betere parallelle berekening bij sommige werklasten | Meer tuning en interconnectverkeer |
+| **Offload naar CPU en GPU** | Modellen boven totale VRAM passen toch | Grote snelheidsstraf wanneer de CPU vaak lagen verwerkt |
 
 **Een plan met twee kaarten heeft vóór aankoop een getest backend nodig.** PCIe-generatie, slotafstand, stroomvoorziening, driverondersteuning en exacte quantisatie beïnvloeden het resultaat.
 
@@ -84,6 +84,7 @@ De Arc Pro B70 richt zich met 32 GB geheugen op professionele werklasten. De kaa
 
 **Een lagere aankoopprijs vergoedt geen uren zoeken naar een werkende build.** Voor een hobbybouwer hoort dit werk bij het project. Voor een workstation voor dagelijks gebruik hebben driver- en applicatieondersteuning echte waarde.
 
+{{< button href="https://www.amazon.com/ASRock-Creator-Workstation-Graphics-Honeywell/dp/B0GXHLFV2G?tag=sos08d-20" >}}Bekijk de ASRock Intel Arc Pro B70 32 GB op Amazon{{< /button >}}
 ## Gebruikte datacenterkaarten
 
 ### Tesla V100
@@ -141,9 +142,11 @@ Twee 16GB-kaarten bieden een praktische CUDA-route voor kopers die 32 GB nodig h
 
 Deze route vraagt ook een moederbord met twee bruikbare slots, voldoende vermogen en luchtstroom tussen de kaarten. Twee kaarten vormen geen kleine workstationbouw zodra platformkosten meetellen.
 
+{{< centerbutton href="https://www.amazon.com/s?k=RTX+5060+Ti+16GB+graphics+card&tag=sos08d-20" >}}Aanbiedingen voor RTX 5060 Ti 16 GB op Amazon vergelijken{{< /centerbutton >}}
 ### Eén kaart van 32 GB
 
 Kies één 32GB-kaart wanneer betrouwbaarheid, garantie en eenvoudige inzet zwaarder wegen dan de laagste geheugenprijs. De R9700 en RTX 5090 vertegenwoordigen verschillende versies van deze keuze. AMD legt de nadruk op capaciteit en prijs. NVIDIA legt de nadruk op softwarebreedte en volwassen CUDA-ondersteuning.
+Vergelijk [RTX 5090 32 GB-aanbiedingen op Amazon](https://www.amazon.com/s?k=RTX+5090+32GB&tag=sos08d-20) en [Radeon AI PRO R9700 32 GB-aanbiedingen op Amazon](https://www.amazon.com/s?k=Radeon+AI+PRO+R9700+32GB&tag=sos08d-20). Controleer vóór je bestelt de actuele prijs, verkoper en het exacte model.
 
 ### Een gebruikte V100 of MI50
 
@@ -188,14 +191,14 @@ De vraag over 32 GB is dus niet "Welke kaart heeft de goedkoopste gigabyte?" De 
 ## Referenties
 
 - [Every Ways to Get 32GB VRAM for Local AI at Full Context](https://www.youtube.com/watch?v=uavLRbbfM94), videoreferentie voor de besproken praktijkvergelijking.
-- [NVIDIA GeForce RTX 5090 specifications](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/), officiële gegevens over VRAM, bandbreedte, vermogen en CUDA-capaciteit.
-- [NVIDIA CUDA GPU Compute Capability](https://developer.nvidia.com/cuda/gpus), actuele tabel met architecturen en compute-capability.
-- [Apple Mac mini technical specifications](https://www.apple.com/mac-mini/specs/), officiële unified-memoryconfiguraties en bandbreedte.
+- [Specificaties van de NVIDIA GeForce RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/), officiële gegevens over VRAM, bandbreedte, vermogen en CUDA-capaciteit.
+- [Compute Capability van NVIDIA CUDA-GPU’s](https://developer.nvidia.com/cuda/gpus), actuele tabel met architecturen en compute-capability.
+- [Technische specificaties van Apple Mac mini](https://www.apple.com/mac-mini/specs/), officiële unified-memoryconfiguraties en bandbreedte.
 - [llama.cpp](https://github.com/ggml-org/llama.cpp), ondersteunde inferentiebackends en multi-GPU-documentatie.
-- [Qwen3.5 27B model card](https://huggingface.co/Qwen/Qwen3.5-27B), officiële Qwen-referentie voor de actuele 27B-familie en lange context.
-- [Local AI in 2026: A 27B Model Beats Sonnet 4.6](/articles/local-ai-2026-build-your-rig-now/), verwante analyse van lokale modellen en hardware.
-- [Llama 3.1 8B and Qwen3.8 27B GPU Benchmarks on Vast.ai](/articles/qwen38-27b-vast-ai-gpu-benchmark/), verwante analyse van benchmarks op gehuurde GPU's.
-- [The 64GB DGX Spark Is a Warning Sign for Local AI Hardware Prices](/articles/dgx-spark-64gb-memory-crisis-2027/), verwante analyse van geheugencapaciteit en aanbod.
+- [Modelkaart van Qwen3.5 27B](https://huggingface.co/Qwen/Qwen3.5-27B), officiële Qwen-referentie voor de actuele 27B-familie en lange context.
+- [Lokale AI in 2026: een 27B-model verslaat Sonnet 4.6 terwijl het hardwarevenster sluit](/articles/local-ai-2026-build-your-rig-now/), verwante analyse van lokale modellen en hardware.
+- [GPU-benchmarks van Llama 3.1 8B en Qwen3.8 27B op Vast.ai](/articles/qwen38-27b-vast-ai-gpu-benchmark/), verwante analyse van benchmarks op gehuurde GPU's.
+- [De DGX Spark van 64 GB is een waarschuwingssignaal voor prijzen van lokale AI-hardware](/articles/dgx-spark-64gb-memory-crisis-2027/), verwante analyse van geheugencapaciteit en aanbod.
 
 ## Volgende stappen
 
