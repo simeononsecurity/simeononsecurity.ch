@@ -133,6 +133,8 @@ A mixture-of-experts model offers another placement experiment. Keep attention a
 
 **A phone as a model worker.** PrivateLM’s cluster release uses an Android coordinator and pairs supported phones or tablets as workers. The developer reports roughly 4–5 tokens/s for a 26B model across four devices. Phone RAM, app limits and the particular quantization determine what fits. For a phone with only 1 GB of RAM, start by measuring a voice or camera task on its own. One owner reported those jobs already used nearly all available memory. [PrivateLM cluster release](https://github.com/orailnoor/cross-platform-llm-client/releases/tag/1.0.7-cluster) · [Low-memory phone owner’s report](https://www.youtube.com/watch?v=HacERJp2D9o&lc=Ugy7u4VW2ByjXSTon5t4AaABAg)
 
+To try this with two Android phones, follow the [PrivateLM walkthrough for pairing, loading and checking each phone’s share](/articles/run-one-llm-on-two-android-phones/).
+
 **A phone for faster prompt reading.** Backburner’s specialized fork paired a 24 GB M4 Pro Mac with an iPhone 17 Pro Max over 10 Gb/s USB-C. At 16k saved context, the project measured 18.8 seconds for the Mac to read a 2,000-token addition and 13.1 seconds with the phone. In a separate generation test at 27k–33k context, the rates were 25.0 and 25.1 tokens/s. For someone revising a long document, the shorter wait before the first word is the benefit. [Backburner test conditions and results](https://github.com/StayLameBro/backburner#results)
 
 ## Keep access private and count energy at the wall
