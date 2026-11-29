@@ -408,6 +408,9 @@
   with a narrow regression fixture. For example, `GPS wardriving` is a
   reader-facing capability description. Localize it while preserving fixed
   identifiers such as GPS, Wi-Fi, and product names.
+  In Chinese, translate the generic noun `workforce` in both prose and
+  reader-facing metadata. Retain the complete capitalized official name in
+  references to programs such as the DoD Cyberspace Workforce Framework.
 - When a script splits a Markdown file on `---`, validate the split parts before
   writing. With Python `text.split('---', 2)`, part 0 is the prefix before the
   opening delimiter, part 1 is front matter, and part 2 is the body. Assert the

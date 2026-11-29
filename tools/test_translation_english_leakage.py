@@ -3894,6 +3894,41 @@ print('She said "Continue before saving"')
             any("high_density_copied_english_mixed_phrases" in row["reasons"] for row in rows)
         )
 
+    def test_chinese_workforce_screen_keeps_official_name_and_url(self):
+        source = "The workforce uses the DoD Cyberspace Workforce Framework."
+        self.assertEqual(
+            copied_english_generic_terms(source, "该 workforce 使用这一框架。", "zh"),
+            ["workforce"],
+        )
+        self.assertEqual(
+            copied_english_generic_terms(
+                source,
+                "该人员队伍使用 DoD Cyberspace Workforce Framework。"
+                "[研究](https://example.com/workforce-study)",
+                "zh",
+            ),
+            [],
+        )
+
+    def test_chinese_workforce_screen_checks_reader_facing_metadata(self):
+        with TemporaryDirectory() as directory:
+            bundle = Path(directory)
+            source = bundle / "index.en.md"
+            source.write_text(
+                '---\ntitle: "Personnel program"\ntags: ["cybersecurity workforce"]\n'
+                '---\n\nThe program sets qualifications.\n',
+                encoding="utf-8",
+            )
+            target = bundle / "index.zh.md"
+            target.write_text(
+                '---\ntitle: "人员计划"\ntags: ["网络安全 workforce"]\n'
+                '---\n\n该计划规定了资格要求。\n',
+                encoding="utf-8",
+            )
+            row = audit_bundle(source, ["zh"])[0]
+            self.assertIn("copied_english_generic_term", row["reasons"].split(";"))
+            self.assertEqual(row["copied_english_generic_terms"], "workforce")
+
     def test_generic_descriptor_screen_catches_hardware_controller(self):
         self.assertEqual(
             copied_english_generic_terms(

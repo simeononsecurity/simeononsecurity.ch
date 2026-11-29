@@ -95,6 +95,9 @@ GENERIC_ENGLISH_TECHNICAL_TERMS = {
     "continuous delivery", "devops workflows", "compliance management", "penetration testing",
     "captive portal", "companion raspberry pi",
 }
+LOWERCASE_GENERIC_ENGLISH_TERMS = {
+    "zh": {"workforce"},
+}
 TRANSLITERATED_GENERIC_ENGLISH_TERMS = {
     "bn": {"incident response": {"ইনসিডেন্ট রেসপন্স"}},
     "hi": {"incident response": {"इंसिडेंट रिस्पॉन्स"}},
@@ -2340,11 +2343,21 @@ def copied_english_mixed_phrases(source: str, target: str, locale: str) -> list[
     return sorted(findings)
 
 
+def copied_lowercase_generic_terms(source: str, target: str, locale: str) -> set[str]:
+    """Find source-matched lowercase terms without flagging title-case official names."""
+    findings = set()
+    for term in LOWERCASE_GENERIC_ENGLISH_TERMS.get(locale, ()):
+        pattern = rf"(?<![A-Za-z0-9_]){re.escape(term)}(?![A-Za-z0-9_])"
+        if re.search(pattern, source) and re.search(pattern, target):
+            findings.add(term)
+    return findings
+
+
 def copied_english_generic_terms(source: str, target: str, locale: str) -> list[str]:
     """Find reviewed generic technical descriptors copied verbatim from English."""
     source_text = visible_text(source)
     target_text = visible_text(target)
-    findings = []
+    findings = copied_lowercase_generic_terms(source_text, target_text, locale)
     for term in GENERIC_ENGLISH_TECHNICAL_TERMS:
         pattern = re.escape(term).replace(r"\ ", r"\s+")
         boundary = rf"(?<![A-Za-z0-9]){pattern}(?![A-Za-z0-9])"
@@ -2359,14 +2372,14 @@ def copied_english_generic_terms(source: str, target: str, locale: str) -> list[
         if term == "multi-gigabit" and accepted_compound:
             continue
         if re.search(boundary, source_text, re.I) and re.search(boundary, target_text, re.I):
-            findings.append(term)
+            findings.add(term)
     for term, variants in TRANSLITERATED_GENERIC_ENGLISH_TERMS.get(locale, {}).items():
         source_pattern = re.escape(term).replace(r"\ ", r"\s+")
         source_boundary = rf"(?<![A-Za-z0-9]){source_pattern}(?![A-Za-z0-9])"
         if re.search(source_boundary, source_text, re.I) and any(
             variant in target_text for variant in variants
         ):
-            findings.append(term)
+            findings.add(term)
     return sorted(findings)
 
 
@@ -2612,6 +2625,15 @@ def audit_bundle(source: Path, locales: list[str]) -> list[dict[str, str]]:
         copied_spans = copied_english_prose_spans(source_body, body)
         copied_mixed_phrases = copied_english_mixed_phrases(source_body, body, locale)
         copied_generic_terms = copied_english_generic_terms(source_body, body, locale)
+        if locale in LOWERCASE_GENERIC_ENGLISH_TERMS:
+            metadata_terms = set()
+            for key in ("title", "description", "coverAlt", "coverCaption", "genre", "tags"):
+                metadata_terms.update(copied_lowercase_generic_terms(
+                    visible_text(str(source_meta.get(key, ""))),
+                    visible_text(str(metadata.get(key, ""))),
+                    locale,
+                ))
+            copied_generic_terms = sorted(set(copied_generic_terms) | metadata_terms)
         copied_prose_paragraphs = copied_english_prose_paragraphs(source_body, body)
         copied_list_items = copied_english_list_items(source_body, body)
         english_paragraphs = english_dominant_paragraphs(body, locale)
