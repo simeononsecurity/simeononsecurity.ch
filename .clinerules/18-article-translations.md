@@ -1064,6 +1064,11 @@
   extra path. Do not hand-type a locale list in a copy or `git add` command. A
   strict leakage scan can report a missing translation without making the
   omission obvious in a long manual file list.
+- In a sparse commit checkout, add the approved article directory with
+  `git sparse-checkout add -- <bundle>` before copying candidate files. Check
+  that the checkout stays clean and that the complete configured locale set
+  exists on disk. A successful `git show` reads the commit object even when the
+  sparse checkout omits the corresponding worktree path.
 - Before committing a locale bundle, stage its exact reviewed paths and run
   `git diff --cached --check`. Fix extra blank lines at end of newly created
   translation files before commit. Any edit after peer approval requires a new
