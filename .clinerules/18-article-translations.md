@@ -102,12 +102,23 @@
   snapshot frozen, and a recomputed content digest matches the manifest's exact
   file set. A copied manifest from another batch does not freeze the current
   directory.
+- Record the complete locale delta from the live baseline and the assigned
+  reviewer in each frozen manifest. Record any delta from the previous
+  candidate in a separate field. Ask the reviewer to check every locale
+  changed from the live baseline.
 - Before assigning remaining locales in an unfinished candidate, enumerate its
   actual `index.<code>.md` files and verify their hashes against the candidate
   records. Derive the missing-code set from Hugo's configured locales minus the
   verified files. Do not infer missing locales from a stale ledger or summary.
 - Compare section structure against English. A translation with far fewer
   headings needs inspection for an older or incomplete source revision.
+- If a structure mismatch traces to malformed source Markdown, compare the
+  intended structure with every configured locale. A missing space after a
+  list marker, for example, can turn a list item into plain text. When the
+  repair scope permits a source correction, fix the marker in the source
+  and affected locales while preserving their wording. Record both source
+  hashes, rerun strict checks across the full bundle, and obtain fresh
+  review of the corrected snapshot.
 - Treat a heading-count or heading-level mismatch as a blocking completeness
   defect. The strict leakage gate blocks `markdown_heading_levels_mismatch`;
   do not approve a locale until every source section has a translated
