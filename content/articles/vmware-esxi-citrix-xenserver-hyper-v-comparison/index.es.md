@@ -34,7 +34,7 @@ tags:
 - Características de Virtualización
 - Costos de Virtualización
 - Soluciones de Virtualización
-- VMware vs Citrix vs Microsoft
+- VMware frente a Citrix y Microsoft
 - Virtualización KVM
 - Contenedores Linux
 - Soluciones VDI
@@ -48,10 +48,10 @@ tags:
 cover: /img/cover/virtualization-server-comparison.webp
 coverAlt: Una torre de servidor informático, una nube y una caja de herramientas simbolizando las opciones VMware ESXi, Citrix XenServer y Hyper-V.
 coverCaption: 'Elija con Sabiduría: Su Éxito en Virtualización Comienza Aquí.'
-lastmod: 2026-10-08
+lastmod: 2026-11-29
 ---
 
-**VMware ESXi vs Citrix XenServer vs. Hyper-V vs. Proxmark vs. XCP-NG**
+**VMware ESXi frente a Citrix XenServer, Hyper-V, Proxmox y XCP-NG**
 
 **La virtualización** es una piedra angular de la infraestructura TI moderna, ofreciendo a las empresas la **flexibilidad** y **eficiencia** que necesitan para prosperar en un entorno digital que evoluciona rápidamente. Entre las numerosas soluciones de virtualización disponibles, **VMware ESXi**, **Citrix XenServer**, **Hyper-V**, **Proxmox** y **XCP-NG** son algunas de las opciones más populares. En este artículo, compararemos estas plataformas de virtualización en términos de **características**, **rendimiento** y adecuación para diversos casos de uso.
 
@@ -140,6 +140,45 @@ Al evaluar plataformas de virtualización, el **rendimiento** y la **escalabilid
 
 En resumen, cada plataforma de virtualización sobresale de diferentes maneras en cuanto a rendimiento y escalabilidad, atendiendo a diversas necesidades organizacionales y cargas de trabajo.
 
+## Límites actuales del ciclo de vida
+
+Los nombres de los productos y los modelos de soporte cambiaron desde que se publicó esta comparación. Considera la tabla de funciones anterior como contexto histórico. Antes de tomar una decisión de producción, confirma la versión exacta, la suscripción, la compatibilidad de hardware y el soporte del sistema invitado.
+
+| Plataforma | Evidencia actual consultada | Límite de planificación |
+|---|---|---|
+| **VMware ESXi** | Las referencias de VMware existentes describen las funciones de ESXi y vSphere | Antes de renovar o migrar, confirma el nombre actual del producto Broadcom, los derechos de uso y la matriz de soporte |
+| **XenServer** | La [documentación de XenServer](https://docs.xenserver.com/us/en/xenserver/8/technical-overview/faq.html) identifica XenServer 8.4 y señala soporte hasta noviembre de 2028 | Consulta la HCL y la lista de invitados compatibles. XenServer 8.4 es una rama de actualización, no una LTSR de Citrix Virtual Apps and Desktops |
+| **Hyper-V** | La [documentación de Microsoft Hyper-V](https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/overview?pivots=windows-server) cubre Windows Server 2025, 2022, 2019 y 2016 | Alinea la versión del host, la licencia de Windows Server, el diseño del clúster y los servicios de integración del invitado |
+| **Proxmox VE** | [Proxmox VE 9.2](https://www.proxmox.com/en/about/company-details/press-releases/proxmox-virtual-environment-9-2) es la versión actual citada aquí | Antes de actualizar, revisa la ruta de actualización, el nivel del repositorio, el soporte de hardware y la versión del servidor de copias de seguridad |
+| **XCP-ng** | El artículo conserva el contexto original de XCP-ng y el enlace oficial del proyecto | Antes de trasladar cargas, verifica la versión actual, el soporte de Xen Orchestra y la ruta de conversión |
+
+Estas entradas describen el **estado de la documentación**, no una clasificación del rendimiento. Las páginas de lanzamiento de los proveedores describen las funciones compatibles. No predicen el rendimiento, la latencia ni el tiempo de recuperación de tu carga de trabajo.
+## Límites de migración entre Xen y ESXi
+
+Mover una VM entre hipervisores es un **proyecto de conversión**, no una copia de archivos. La documentación de XenServer describe la importación y exportación OVF para cargas de VMware e Hyper-V. El resultado todavía requiere revisar los controladores del invitado, probar el arranque, la red y la aplicación, y preparar un plan de reversión.
+
+| Aspecto de la migración | Compruébalo antes del cambio |
+|---|---|
+| **Formato del disco** | Convierte los discos virtuales con una herramienta verificada y conserva el origen hasta terminar la validación |
+| **Controladores del invitado** | Elimina las herramientas obsoletas e instala las herramientas del invitado de la plataforma de destino |
+| **Modo de arranque** | Alinea BIOS o UEFI y confirma el orden de los discos de arranque |
+| **Identidad de red** | Prepara una dirección MAC nueva o reserva con cuidado la identidad anterior |
+| **Licencias** | Vuelve a revisar las condiciones de licencia del sistema operativo, las aplicaciones y el hardware virtual |
+| **Copias de seguridad** | Restaura una VM convertida en un entorno aislado antes del cambio en producción |
+
+Las funciones de migración en vivo dependen de la plataforma. El almacenamiento compartido, la compatibilidad de CPU, el diseño de los conmutadores virtuales y las licencias de administración afectan a los límites. Exportar una VM demuestra que el paquete es portable. No demuestra que la aplicación se pueda recuperar.
+## Lista de verificación para elegir virtualización
+
+Registra estos datos antes de elegir una plataforma:
+
+- **Carga de trabajo:** sistemas operativos invitados, bases de datos, dispositivos GPU, contenedores y disponibilidad requerida.
+- **Almacenamiento:** discos locales, NFS, SMB, iSCSI, Fibre Channel, instantáneas y destinos de copia de seguridad.
+- **Operaciones:** interfaz de administración, herramientas de automatización, supervisión, ventana de parches y habilidades del personal.
+- **Soporte:** versión actual, lista de compatibilidad de hardware, soporte de invitados, licencias y vía de escalado.
+- **Recuperación:** método de restauración, tiempo esperado, orden de dependencias y reversión probada.
+
+***Elige la plataforma con la ruta de recuperación probada más clara para tus cargas de trabajo.***
+
 ### **Gestión y Facilidad de Uso**
 
 La gestión eficiente y la facilidad de uso juegan un papel fundamental en el ámbito de la virtualización. Aquí un vistazo más cercano a cómo cada plataforma facilita la administración de entornos virtuales:
@@ -187,6 +226,20 @@ Determinar la plataforma de virtualización adecuada depende de los requisitos y
 - **XCP-NG:** XCP-NG representa una opción atractiva para quienes buscan una **alternativa de código abierto** con rendimiento destacable. Su **compatibilidad con cargas de trabajo de XenServer** asegura una transición fluida para organizaciones que desean migrar sin dependencia del proveedor. XCP-NG es adecuado para despliegues pequeños y medianos que priorizan tanto la rentabilidad como la funcionalidad.
 
 En esencia, la elección de una plataforma de virtualización debe alinearse estrechamente con las necesidades específicas de su organización, ya sea en rendimiento, simplicidad, consideraciones presupuestarias o flexibilidad.
+
+## Lista para elegir plataforma en 2026
+
+La primera decisión es el soporte y las licencias, no el número de funciones. Antes del despliegue, confirma la ruta de versiones actual, la lista de compatibilidad de hardware, la integración de copias de seguridad, el acceso de administración y el plan de salida.
+
+Usa estas preguntas para reducir las opciones:
+
+- ¿Necesitas integración con invitados Windows, flexibilidad de Linux o ambas?
+- ¿La plataforma admite tu CPU, controlador de almacenamiento, adaptador de red y dispositivos de acceso directo?
+- ¿Cómo aplicarás parches a los hosts sin perder el acceso de administración?
+- ¿Cómo restaurarás un invitado en otro hardware?
+- ¿Qué ocurre cuando vence una suscripción, licencia o contrato de soporte del proveedor?
+
+Proxmox VE publica guías de administración para su versión actual. Microsoft mantiene la [documentación de Hyper-V](https://learn.microsoft.com/en-us/virtualization/hyper-v-on-windows/). Consulta la documentación de VMware en el portal de soporte actual de Broadcom, porque los nombres de productos, el acceso a descargas y las vías de licencia cambiaron tras la adquisición. Trata las antiguas tablas de pruebas como históricas, salvo que indiquen el hardware, el invitado, el almacenamiento y la carga de trabajo.
 
 ## **Conclusión**
 

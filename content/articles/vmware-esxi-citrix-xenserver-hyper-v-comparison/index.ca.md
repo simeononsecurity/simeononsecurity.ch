@@ -34,7 +34,7 @@ tags:
 - Característiques de la Virtualització
 - Costos de la Virtualització
 - Solucions de Virtualització
-- VMware vs Citrix vs Microsoft
+- VMware contra Citrix i Microsoft
 - Virtualització KVM
 - Contenidors Linux
 - Solucions VDI
@@ -48,10 +48,10 @@ tags:
 cover: /img/cover/virtualization-server-comparison.webp
 coverAlt: Una torre de servidor informàtic, un núvol i una caixa d'eines simbolitzant les opcions VMware ESXi, Citrix XenServer i Hyper-V.
 coverCaption: 'Tria amb Saviesa: L''èxit de la teva Virtualització Comença Aquí.'
-lastmod: 2026-10-08
+lastmod: 2026-11-29
 ---
 
-**VMware ESXi vs Citrix XenServer vs. Hyper-V vs. Proxmark vs. XCP-NG**
+**VMware ESXi contra Citrix XenServer, Hyper-V, Proxmox i XCP-NG**
 
 **La virtualització** és una pedra angular de la infraestructura IT moderna, oferint a les empreses la **flexibilitat** i **eficiència** que necessiten per prosperar en un entorn digital en ràpida evolució. Entre les nombroses solucions de virtualització disponibles, **VMware ESXi**, **Citrix XenServer**, **Hyper-V**, **Proxmox** i **XCP-NG** són algunes de les opcions més populars. En aquest article, compararem aquestes plataformes de virtualització en termes de **característiques**, **rendiment** i adequació per a diversos casos d'ús.
 
@@ -140,6 +140,45 @@ Quan s'avaluen plataformes de virtualització, el **rendiment** i l'**escalabili
 
 En resum, cada plataforma de virtualització destaca de manera diferent pel que fa a rendiment i escalabilitat, adaptant-se a diverses necessitats i càrregues de treball organitzatives.
 
+## Límits actuals del cicle de vida
+
+Els noms dels productes i els models de suport han canviat des que es va publicar aquesta comparació. Considera la taula antiga de funcions com a context històric. Abans de prendre una decisió de producció, confirma la versió exacta, la subscripció, la compatibilitat del maquinari i el suport dels sistemes convidats.
+
+| Plataforma | Documentació actual comprovada | Límit de planificació |
+|---|---|---|
+| **VMware ESXi** | Les referències VMware existents descriuen les funcions d'ESXi i vSphere | Abans de renovar o migrar, confirma el nom actual del producte Broadcom, els drets d'ús i la matriu de suport |
+| **XenServer** | La [documentació de XenServer](https://docs.xenserver.com/us/en/xenserver/8/technical-overview/faq.html) identifica XenServer 8.4 i indica suport fins al novembre de 2028 | Consulta la HCL i la llista de convidats compatibles. XenServer 8.4 és un flux d'actualització, no una LTSR de Citrix Virtual Apps and Desktops |
+| **Hyper-V** | La [documentació de Microsoft Hyper-V](https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/overview?pivots=windows-server) cobreix Windows Server 2025, 2022, 2019 i 2016 | Alinea la versió de l'amfitrió, la llicència de Windows Server, el disseny del clúster i els serveis d'integració del convidat |
+| **Proxmox VE** | [Proxmox VE 9.2](https://www.proxmox.com/en/about/company-details/press-releases/proxmox-virtual-environment-9-2) és la versió actual esmentada aquí | Abans d'actualitzar, comprova la ruta d'actualització, el nivell del repositori, el suport del maquinari i la versió del servidor de còpies de seguretat |
+| **XCP-ng** | Aquest article manté el context original d'XCP-ng i l'enllaç oficial del projecte | Abans de moure càrregues de treball, verifica la versió actual, el suport de Xen Orchestra i la ruta de conversió |
+
+Aquestes entrades descriuen l'**estat de la documentació**, no una classificació del rendiment. Les pàgines de versió dels proveïdors descriuen les funcions compatibles. No prediuen el rendiment, la latència ni el temps de recuperació de la teva càrrega de treball.
+## Límits de migració entre Xen i ESXi
+
+Moure una VM entre hipervisors és un **projecte de conversió**, no una còpia de fitxers. La documentació de XenServer descriu la importació i exportació OVF per a càrregues VMware i Hyper-V. El resultat encara requereix revisar els controladors del convidat, provar l'arrencada, la xarxa i l'aplicació, i preparar un pla de reversió.
+
+| Aspecte de la migració | Comprova-ho abans del canvi |
+|---|---|
+| **Format del disc** | Converteix els discos virtuals amb una eina verificada i conserva l'origen fins al final de la validació |
+| **Controladors del convidat** | Elimina les eines obsoletes i instal·la les eines de convidat de la plataforma de destinació |
+| **Mode d'arrencada** | Alinea BIOS o UEFI i confirma l'ordre dels discos d'arrencada |
+| **Identitat de xarxa** | Prepara una adreça MAC nova o reserva amb cura la identitat anterior |
+| **Llicències** | Torna a comprovar les condicions de llicència del sistema operatiu, les aplicacions i el maquinari virtual |
+| **Còpies de seguretat** | Restaura una VM convertida en un entorn aïllat abans del canvi a producció |
+
+Les funcions de migració en directe depenen de la plataforma. L'emmagatzematge compartit, la compatibilitat de CPU, el disseny dels commutadors virtuals i les llicències de gestió també afecten els límits. Exportar una VM demostra que el paquet és portable. No demostra que l'aplicació es pugui recuperar.
+## Llista de verificació per decidir la virtualització
+
+Registra aquestes dades abans de triar una plataforma:
+
+- **Càrrega de treball:** sistemes operatius convidats, bases de dades, dispositius GPU, contenidors i disponibilitat necessària.
+- **Emmagatzematge:** discos locals, NFS, SMB, iSCSI, Fibre Channel, instantànies i destinacions de còpia de seguretat.
+- **Operacions:** interfície de gestió, eines d'automatització, supervisió, finestra de pedaços i habilitats dels operadors.
+- **Suport:** versió actual, llista de compatibilitat del maquinari, suport dels convidats, llicències i via d'escalada.
+- **Recuperació:** mètode de restauració, temps previst, ordre de dependències i reversió provada.
+
+***Tria la plataforma amb la ruta de recuperació provada més clara per a les teves càrregues de treball.***
+
 ### **Gestió i Facilitat d'Ús**
 
 La gestió eficient i la facilitat d'ús tenen un paper fonamental en l'àmbit de la virtualització. Aquí teniu una mirada més propera a com cada plataforma facilita l'administració d'entorns virtuals:
@@ -187,6 +226,20 @@ Determinar la plataforma de virtualització adequada depèn dels requisits i obj
 - **XCP-NG:** XCP-NG representa una opció atractiva per a aquells que busquen una **alternativa de codi obert** amb un rendiment notable. La seva **compatibilitat amb càrregues de treball de XenServer** assegura una transició suau per a organitzacions que volen migrar sense quedar lligades a un proveïdor. XCP-NG és adequat per a desplegaments petits i mitjans que prioritzen tant l'eficiència de costos com la funcionalitat.
 
 En essència, l'elecció d'una plataforma de virtualització hauria d'ajustar-se estretament a les necessitats específiques de la vostra organització, ja sigui en rendiment, simplicitat, consideracions pressupostàries o flexibilitat.
+
+## Llista per seleccionar una plataforma el 2026
+
+La primera decisió és el suport i les llicències, no el nombre de funcions. Abans del desplegament, confirma la ruta actual de versions, la llista de compatibilitat del maquinari, la integració de còpies de seguretat, l'accés de gestió i el pla de sortida.
+
+Fes servir aquestes preguntes per reduir les opcions:
+
+- Necessites integració amb convidats Windows, flexibilitat Linux o totes dues coses?
+- La plataforma admet la CPU, el controlador d'emmagatzematge, l'adaptador de xarxa i els dispositius passthrough?
+- Com aplicaràs pedaços als amfitrions sense perdre l'accés de gestió?
+- Com restauraràs un convidat en un altre maquinari?
+- Què passa quan venç una subscripció, una llicència o un contracte de suport del proveïdor?
+
+Proxmox VE publica guies d'administració per a la versió actual. Microsoft manté la [documentació de Hyper-V](https://learn.microsoft.com/en-us/virtualization/hyper-v-on-windows/). Consulta la documentació VMware al portal de suport actual de Broadcom, perquè els noms dels productes, l'accés a les descàrregues i les vies de llicència van canviar després de l'adquisició. Considera històriques les taules antigues de proves si no indiquen el maquinari, el convidat, l'emmagatzematge i la càrrega de treball.
 
 ## **Conclusió**
 

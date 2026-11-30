@@ -34,7 +34,7 @@ tags:
 - Funkcje wirtualizacji
 - Koszty wirtualizacji
 - Rozwiązania wirtualizacyjne
-- VMware vs Citrix vs Microsoft
+- VMware kontra Citrix i Microsoft
 - Wirtualizacja KVM
 - Kontenery Linux
 - Rozwiązania VDI
@@ -48,10 +48,10 @@ tags:
 cover: /img/cover/virtualization-server-comparison.webp
 coverAlt: Wieża serwera komputerowego, chmura i skrzynka narzędziowa symbolizujące wybory VMware ESXi, Citrix XenServer i Hyper-V.
 coverCaption: 'Wybierz mądrze: Twój sukces we wirtualizacji zaczyna się tutaj.'
-lastmod: 2026-10-08
+lastmod: 2026-11-29
 ---
 
-**VMware ESXi vs Citrix XenServer vs. Hyper-V vs. Proxmark vs. XCP-NG**
+**VMware ESXi kontra Citrix XenServer, Hyper-V, Proxmox i XCP-NG**
 
 **Wirtualizacja** to fundament nowoczesnej infrastruktury IT, oferujący firmom **elastyczność** i **wydajność** niezbędne do rozwoju w szybko zmieniającym się cyfrowym środowisku. Spośród licznych dostępnych rozwiązań wirtualizacyjnych, **VMware ESXi**, **Citrix XenServer**, **Hyper-V**, **Proxmox** i **XCP-NG** należą do najpopularniejszych. W tym artykule porównamy te platformy wirtualizacyjne pod kątem **funkcji**, **wydajności** oraz przydatności do różnych zastosowań.
 
@@ -140,6 +140,45 @@ Podczas oceny platform wirtualizacyjnych, **wydajność** i **skalowalność** s
 
 Podsumowując, każda platforma wirtualizacyjna wyróżnia się na różne sposoby pod względem wydajności i skalowalności, odpowiadając na różnorodne potrzeby organizacji i obciążenia.
 
+## Aktualne granice cyklu życia
+
+Nazwy produktów i modele wsparcia zmieniły się od czasu publikacji tego porównania. Starszą tabelę funkcji traktuj jako kontekst historyczny. Przed decyzją produkcyjną potwierdź dokładne wydanie, subskrypcję, zgodność sprzętową i obsługę systemu gościa.
+
+| Platforma | Sprawdzone aktualne źródła | Granica planowania |
+|---|---|---|
+| **VMware ESXi** | Dotychczasowe odnośniki VMware opisują funkcje ESXi i vSphere | Przed odnowieniem umowy lub migracją potwierdź aktualną nazwę produktu Broadcom, uprawnienia i macierz wsparcia |
+| **XenServer** | [Dokumentacja XenServer](https://docs.xenserver.com/us/en/xenserver/8/technical-overview/faq.html) wskazuje XenServer 8.4 i wsparcie do listopada 2028 r. | Sprawdź HCL i listę obsługiwanych systemów gościa. XenServer 8.4 to strumień aktualizacji, a nie LTSR Citrix Virtual Apps and Desktops |
+| **Hyper-V** | [Dokumentacja Microsoft Hyper-V](https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/overview?pivots=windows-server) obejmuje Windows Server 2025, 2022, 2019 i 2016 | Dopasuj wersję hosta, licencję Windows Server, projekt klastra i usługi integracyjne gościa |
+| **Proxmox VE** | [Proxmox VE 9.2](https://www.proxmox.com/en/about/company-details/press-releases/proxmox-virtual-environment-9-2) to bieżące wydanie przywołane w tym tekście | Przed aktualizacją sprawdź ścieżkę aktualizacji, poziom repozytorium, obsługę sprzętu i wersję serwera kopii zapasowych |
+| **XCP-ng** | Artykuł zachowuje pierwotny kontekst XCP-ng i oficjalny odnośnik do projektu | Przed przeniesieniem obciążeń zweryfikuj bieżące wydanie, obsługę Xen Orchestra i ścieżkę konwersji |
+
+Te wpisy opisują **stan dokumentacji**, a nie ranking wydajności. Strony wydań dostawców opisują obsługiwane funkcje. Nie przewidują przepustowości, opóźnień ani czasu odzyskiwania dla Twojego obciążenia.
+## Ograniczenia migracji Xen i ESXi
+
+Przeniesienie maszyny wirtualnej między hypervisorami to **projekt konwersji**, a nie kopiowanie pliku. Dokumentacja XenServer opisuje import i eksport OVF dla obciążeń VMware i Hyper-V. Po konwersji nadal trzeba sprawdzić sterowniki gościa, uruchomienie, sieć i aplikację oraz przygotować plan wycofania.
+
+| Kwestia migracji | Sprawdź przed przełączeniem |
+|---|---|
+| **Format dysku** | Skonwertuj dyski wirtualne zweryfikowanym narzędziem i zachowaj źródło do końca walidacji |
+| **Sterowniki gościa** | Usuń przestarzałe narzędzia i zainstaluj narzędzia gościa platformy docelowej |
+| **Tryb rozruchu** | Dopasuj BIOS lub UEFI i potwierdź kolejność dysków rozruchowych |
+| **Tożsamość sieciowa** | Przygotuj nowy adres MAC lub ostrożnie zarezerwuj starą tożsamość |
+| **Licencje** | Ponownie sprawdź warunki licencji systemu operacyjnego, aplikacji i sprzętu wirtualnego |
+| **Kopie zapasowe** | Odtwórz jedną skonwertowaną maszynę w izolacji przed przełączeniem produkcyjnym |
+
+Funkcje migracji na żywo zależą od platformy. Współdzielony magazyn danych, zgodność procesorów, projekt przełączników wirtualnych i licencje zarządzania wpływają na ograniczenia. Eksport VM potwierdza przenośność pakietu. Nie potwierdza odzyskania aplikacji.
+## Lista kontrolna wyboru wirtualizacji
+
+Przed wyborem platformy zapisz następujące informacje:
+
+- **Obciążenie:** systemy gościa, bazy danych, urządzenia GPU, kontenery i wymagany czas dostępności.
+- **Pamięć masowa:** dyski lokalne, NFS, SMB, iSCSI, Fibre Channel, migawki i cele kopii zapasowych.
+- **Operacje:** interfejs zarządzania, narzędzia automatyzacji, monitoring, okno aktualizacji i umiejętności operatorów.
+- **Wsparcie:** bieżące wydanie, lista zgodności sprzętu, obsługa gości, licencje i ścieżka eskalacji.
+- **Odzyskiwanie:** metoda odtwarzania, oczekiwany czas odzyskania, kolejność zależności i sprawdzony plan wycofania.
+
+***Wybierz platformę z najlepiej przetestowaną ścieżką odzyskiwania dla Twoich obciążeń.***
+
 ### **Zarządzanie i łatwość użycia**
 
 Efektywne zarządzanie i przyjazność dla użytkownika odgrywają kluczową rolę w świecie wirtualizacji. Oto bliższe spojrzenie na to, jak każda platforma ułatwia administrację środowiskami wirtualnymi:
@@ -187,6 +226,20 @@ Wybór odpowiedniej platformy wirtualizacyjnej zależy od unikalnych wymagań i 
 - **XCP-NG:** XCP-NG to atrakcyjna opcja dla tych, którzy szukają **otwartoźródłowej alternatywy** o dobrej wydajności. Jego **zgodność z obciążeniami XenServer** zapewnia płynne przejście dla organizacji chcących migrować bez uzależnienia od dostawcy. XCP-NG sprawdzi się w małych i średnich wdrożeniach, które cenią zarówno efektywność kosztową, jak i funkcjonalność.
 
 W istocie wybór platformy wirtualizacyjnej powinien być ściśle dopasowany do specyficznych potrzeb Twojej organizacji, czy to pod kątem wydajności, prostoty, budżetu, czy elastyczności.
+
+## Lista wyboru platformy na 2026 rok
+
+Najpierw sprawdź wsparcie i licencje, a nie liczbę funkcji. Przed wdrożeniem potwierdź aktualną ścieżkę wydań, listę zgodności sprzętu, integrację kopii zapasowych, dostęp do zarządzania i plan wyjścia.
+
+Zadaj te pytania, tworząc krótką listę:
+
+- Czy potrzebujesz integracji z gośćmi Windows, elastyczności Linuksa czy obu tych rzeczy?
+- Czy platforma obsługuje Twój procesor, kontroler pamięci masowej, kartę sieciową i urządzenia przekazywane do VM?
+- Jak zaktualizujesz hosty bez utraty dostępu do zarządzania?
+- Jak odtworzysz gościa na innym sprzęcie?
+- Co się stanie po wygaśnięciu subskrypcji, licencji lub umowy wsparcia dostawcy?
+
+Proxmox VE publikuje podręczniki administratora dla bieżącego wydania. Microsoft prowadzi [dokumentację Hyper-V](https://learn.microsoft.com/en-us/virtualization/hyper-v-on-windows/). Dokumentacji VMware szukaj w aktualnym portalu pomocy Broadcom, ponieważ po przejęciu zmieniły się nazwy produktów, dostęp do pobierania i ścieżki licencjonowania. Stare tabele testów wydajności traktuj jako historyczne, chyba że podają sprzęt, system gościa, pamięć masową i obciążenie.
 
 ## **Podsumowanie**
 

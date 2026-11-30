@@ -34,7 +34,7 @@ tags:
 - 虚拟化功能
 - 虚拟化成本
 - 虚拟化解决方案
-- VMware vs Citrix vs Microsoft
+- VMware、Citrix 与 Microsoft 的比较
 - KVM 虚拟化
 - Linux 容器
 - VDI 解决方案
@@ -48,10 +48,10 @@ tags:
 cover: /img/cover/virtualization-server-comparison.webp
 coverAlt: 一台计算机服务器塔、一朵云和一个工具箱，象征 VMware ESXi、Citrix XenServer 和 Hyper-V 选项。
 coverCaption: 明智选择：您的虚拟化成功从这里开始。
-lastmod: 2026-10-08
+lastmod: 2026-11-29
 ---
 
-**VMware ESXi vs Citrix XenServer vs. Hyper-V vs. Proxmark vs. XCP-NG**
+**VMware ESXi 与 Citrix XenServer、Hyper-V、Proxmox 和 XCP-NG 对比**
 
 **虚拟化** 是现代 IT 基础设施的基石，为企业提供在快速发展的数字环境中茁壮成长所需的**灵活性**和**效率**。在众多虚拟化解决方案中，**VMware ESXi**、**Citrix XenServer**、**Hyper-V**、**Proxmox** 和 **XCP-NG** 是最受欢迎的选择。本文将从**功能**、**性能**及适用场景等方面对这些虚拟化平台进行比较。
 
@@ -136,9 +136,48 @@ lastmod: 2026-10-08
 
 - **Proxmox VE：** Proxmox VE 以其**强劲的性能**令人印象深刻，尤其是在虚拟机方面。其独特的**KVM 与 LXC 技术结合**，在**灵活性**与**效率**之间实现了良好平衡。这使得 Proxmox VE 成为寻求多样化工作负载虚拟化解决方案的组织的理想选择。
 
-- **XCP-NG：** XCP-NG 在虚拟化领域表现出色。它不仅性能可观，还作为 Citrix XenServer 的**经济实惠替代方案**。它在**中小规模部署**中表现突出，为组织提供了一个开源且预算友好的解决方案，同时不牺牲性能。
+- **XCP-NG：** XCP-NG 在虚拟化领域**表现出色**。它不仅性能可观，还作为 Citrix XenServer 的**经济实惠替代方案**。它在**中小规模部署**中表现突出，为组织提供了一个开源且预算友好的解决方案，同时不牺牲性能。
 
 总之，各虚拟化平台在性能与可扩展性方面各有优势，满足不同组织需求和工作负载。
+
+## 当前生命周期边界
+
+本文发布后，产品名称和支持模式已发生变化。请将旧版功能表视为历史背景。作出生产环境决策前，请确认具体版本、订阅、硬件兼容性和客户机系统支持情况。
+
+| 平台 | 已核对的当前资料 | 规划边界 |
+|---|---|---|
+| **VMware ESXi** | 现有 VMware 资料介绍 ESXi 和 vSphere 功能 | 续订或迁移前，确认 Broadcom 当前产品名称、使用权益和支持矩阵 |
+| **XenServer** | [XenServer 文档](https://docs.xenserver.com/us/en/xenserver/8/technical-overview/faq.html)列出 XenServer 8.4，并说明支持至 2028 年 11 月 | 查看 HCL 和受支持客户机列表。XenServer 8.4 属于更新流，不是 Citrix Virtual Apps and Desktops 的 LTSR |
+| **Hyper-V** | [Microsoft Hyper-V 文档](https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/overview?pivots=windows-server)涵盖 Windows Server 2025、2022、2019 和 2016 | 确保主机版本、Windows Server 许可证、集群设计和客户机集成服务相匹配 |
+| **Proxmox VE** | [Proxmox VE 9.2](https://www.proxmox.com/en/about/company-details/press-releases/proxmox-virtual-environment-9-2)是此处引用的当前版本 | 升级前检查升级路径、软件仓库级别、硬件支持和备份服务器版本 |
+| **XCP-ng** | 本文保留原有 XCP-ng 背景和项目官方链接 | 迁移工作负载前，核实当前版本、Xen Orchestra 支持和转换路径 |
+
+这些条目描述的是**文档状态**，不是性能排名。厂商发布页面说明受支持的功能，但无法预测你的工作负载吞吐量、延迟或恢复时间。
+## Xen 与 ESXi 迁移限制
+
+在不同虚拟机监控程序之间迁移 VM 是**转换项目**，不是复制文件。XenServer 文档介绍了 VMware 和 Hyper-V 工作负载的 OVF 导入与导出。迁移后仍需检查客户机驱动程序，测试启动、网络和应用程序，并准备回滚方案。
+
+| 迁移事项 | 切换前检查 |
+|---|---|
+| **磁盘格式** | 使用经过验证的工具转换虚拟磁盘，并在验证完成前保留源磁盘 |
+| **客户机驱动程序** | 移除过时工具并安装目标平台的客户机工具 |
+| **启动模式** | 统一 BIOS 或 UEFI，并确认启动磁盘顺序 |
+| **网络标识** | 准备新的 MAC 地址，或谨慎保留原有标识 |
+| **许可** | 重新检查操作系统、应用程序和虚拟硬件的许可条款 |
+| **备份** | 在切换生产环境前，在隔离环境中恢复一台转换后的 VM |
+
+实时迁移功能因平台而异。共享存储、CPU 兼容性、虚拟交换机设计和管理许可都会影响迁移边界。导出 VM 只能证明软件包具备可移植性，不能证明应用程序已成功恢复。
+## 虚拟化决策检查清单
+
+选择平台前，请记录以下信息：
+
+- **工作负载：** 客户机操作系统、数据库、GPU 设备、容器和所需可用时间。
+- **存储：** 本地磁盘、NFS、SMB、iSCSI、Fibre Channel、快照和备份目标。
+- **运维：** 管理界面、自动化工具、监控、补丁窗口和运维人员技能。
+- **支持：** 当前版本、硬件兼容性列表、客户机支持、许可和升级求助路径。
+- **恢复：** 恢复方法、预期恢复时间、依赖顺序和经过测试的回滚方案。
+
+***选择对你的工作负载而言恢复路径最清楚、验证最充分的平台。***
 
 ### **管理与易用性**
 
@@ -187,6 +226,20 @@ lastmod: 2026-10-08
 - **XCP-NG：** XCP-NG 是寻求具有良好性能的**开源替代方案**的用户的有力选择。它与 XenServer 工作负载的**兼容性**确保了组织在迁移时不会被供应商锁定。XCP-NG 适合注重成本效益和功能性的小型到中型部署。
 
 本质上，虚拟化平台的选择应紧密结合您组织的具体需求，无论是性能、简便性、预算考虑还是灵活性。
+
+## 2026 年平台选择清单
+
+先评估支持和许可，再看功能数量。部署前，请确认当前版本路线、硬件兼容性列表、备份集成、管理访问和退出方案。
+
+可用以下问题缩小候选范围：
+
+- 你需要 Windows 客户机集成、Linux 灵活性，还是两者都需要？
+- 平台是否支持你的 CPU、存储控制器、网络适配器和直通设备？
+- 如何在不失去管理访问的情况下为主机安装补丁？
+- 如何在其他硬件上恢复客户机？
+- 供应商的订阅、许可证或支持合同到期后会怎样？
+
+Proxmox VE 为当前版本发布管理指南。Microsoft 维护 [Hyper-V 文档](https://learn.microsoft.com/en-us/virtualization/hyper-v-on-windows/)。收购后，VMware 的产品名称、下载访问和许可路径均有变化，请通过 Broadcom 当前支持门户查阅 VMware 文档。除非旧基准测试表注明硬件、客户机、存储和工作负载，否则请将其视为历史资料。
 
 ## **结论**
 
