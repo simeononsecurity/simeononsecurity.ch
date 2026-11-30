@@ -5,13 +5,14 @@ toc: true
 date: 2023-07-18
 description: "Leer hoe je spraakassistenten kunt beveiligen en je privacy kunt beschermen met effectieve strategieën tegen privacyproblemen."
 genre: ["Technologie Nieuws", "Privacy en veiligheid", "Slimme thuisapparaten", "Digitale assistenten", "Privacy van gegevens", "Consumentenelektronica", "Technische gadgets", "Internet der dingen", "Huis Automatisering", "Gegevensbeveiliging"]
-tags: ["spraakassistenten", "privacybelangen", "gegevensbeveiliging", "mitigatiestrategieën", "slimme thuisapparaten", "digitale assistenten", "spraakopdrachten", "datalekken", "privacyrisico's", "ongeautoriseerde toegang", "afluisteren", "gegevensopslag", "privacy-instellingen", "gegevensbescherming", "integraties met derden", "firmware-updates", "sterke wachtwoorden", "twee-factor authenticatie", "stemassistent alternatieven", "gebruikersvoorlichting", "technieuws", "privacybewustzijn", "Veilig stemassistent gebruik", "bescherming van persoonsgegevens", "slimme huisautomatisering", "technologische trends", "digitale privacy", "consumentenelektronica", "regelgeving gegevensbescherming"]
+tags: ["spraakassistenten", "privacybelangen", "gegevensbeveiliging", "mitigatiestrategieën", "slimme thuisapparaten", "digitale assistenten", "spraakopdrachten", "datalekken", "privacyrisico's", "ongeautoriseerde toegang", "afluisteren", "gegevensopslag", "privacy-instellingen", "gegevensbescherming", "integraties met derden", "updates van firmware", "sterke wachtwoorden", "twee-factor authenticatie", "stemassistent alternatieven", "gebruikersvoorlichting", "technieuws", "privacybewustzijn", "Veilig stemassistent gebruik", "bescherming van persoonsgegevens", "slimme huisautomatisering", "technologische trends", "digitale privacy", "consumentenelektronica", "regelgeving gegevensbescherming"]
 cover: "/img/cover/A_cartoon-style_illustration_showing_a_person.webp"
 coverAlt: "Een illustratie in cartoonstijl van een persoon die praat met een spraakassistent, met een hangslot als symbool voor privacy en veiligheid."
+lastmod: 2026-11-30
 ---
- Beveiliging van spraakassistenten: Privacyproblemen en strategieën voor risicobeperking
+## Spraakassistenten beveiligen: privacyproblemen en strategieën om risico’s te beperken
 
-**Spraakassistenten** worden steeds populairder in moderne huizen en op het werk. Ze bieden **handige, handsfree toegang** tot informatie en diensten en kunnen **thuisautomatiseringssystemen** bedienen, taken stroomlijnen en de productiviteit verhogen. Met dit toegenomen gemak komt echter ook een nieuwe reeks **privacyzorgen**. Spraakassistenten staan altijd in de **luistermodus** en er zijn potentiële risico's op **onbevoegde toegang**, **afluisteren**, **datalekken** en **lekken**.
+**Spraakassistenten** worden steeds populairder in moderne huizen en op het werk. Ze bieden **handige, handsfree toegang** tot informatie en diensten en kunnen **thuisautomatiseringssystemen** bedienen, taken stroomlijnen en de productiviteit verhogen. Met dit toegenomen gemak komt echter ook een nieuwe reeks **privacyzorgen**. Spraakassistenten staan altijd in de **luistermodus** en er zijn potentiële risico's op **onbevoegde toegang**, **afluisteren**, **beveiligingsinbreuken** en **datalekken**.
 
 In dit artikel worden de **privacyproblemen** rond spraakassistenten onderzocht en **mitigatiestrategieën** aangeboden om je privacy te beschermen.
 
@@ -27,9 +28,9 @@ Er zijn verschillende soorten spraakassistenten beschikbaar, zoals **Amazon's Al
 
 ### Gegevensverzameling en -opslag
 
-Spraakassistenten **verzamelen en bewaren** een aanzienlijke hoeveelheid **persoonlijke gegevens**, waaronder **spraakcommando's**, **zoekgeschiedenis** en **gebruiksgegevens** van apparaten**. Hoewel deze gegevens kunnen worden gebruikt om gepersonaliseerde diensten aan te bieden, geven ze ook aanleiding tot bezorgdheid over **privacy en beveiliging**. Persoonlijke gegevens kunnen in verkeerde handen vallen als stemassistenten worden gehackt**, als gegevens worden gelekt** of als **insiders misbruik** maken van gegevens.
+Spraakassistenten **verzamelen en bewaren** veel **persoonlijke gegevens**, waaronder **spraakopdrachten**, **zoekgeschiedenis** en **gebruiksgegevens van apparaten**. Hoewel deze gegevens gepersonaliseerde diensten mogelijk maken, roepen ze ook zorgen op over **privacy en beveiliging**. Persoonlijke gegevens kunnen in verkeerde handen vallen als stemassistenten worden **gehackt**, gegevens **lekken** of **insiders gegevens misbruiken**.
 
-Het is belangrijk om te weten dat spraakassistenten gegevens verzamelen, zelfs als ze niet actief worden gebruikt. Dit betekent dat ze voortdurend **luisteren** naar hun wekwoord en onbedoeld gesprekken** of andere geluiden kunnen **opnemen** die niet bedoeld zijn als commando's.
+Het is belangrijk om te weten dat spraakassistenten gegevens verzamelen, zelfs als ze niet actief worden gebruikt. Ze **luisteren** voortdurend naar het wekwoord en kunnen onbedoeld **gesprekken of andere geluiden opnemen** die niet als commando zijn bedoeld.
 
 Sommige spraakassistenten bieden gebruikers de mogelijkheid om hun stemopnames te **verwijderen**, terwijl andere **automatisch** de opnames verwijderen na een bepaalde tijd. Er bestaat echter nog steeds een risico dat persoonlijke gegevens kunnen worden ingezien of misbruikt als ze niet goed beveiligd zijn.
 
@@ -43,7 +44,7 @@ Hieronder volgen enkele van de **privacyrisico's** die stemassistenten met zich 
 
 #### Afluisteren en snuffelen:
 
-Er bestaat een risico dat spraakassistenten per ongeluk of expres gesprekken** opnemen en opslaan die niet bedoeld waren als opdrachten. Deze gesprekken kunnen **gevoelige of privé-informatie** bevatten die misbruikt kan worden. Als je bijvoorbeeld persoonlijke of financiële informatie bespreekt met iemand in dezelfde ruimte als je stemassistent, bestaat het risico dat het apparaat die informatie **opneemt en opslaat**.
+Spraakassistenten kunnen per ongeluk of opzettelijk **gesprekken opnemen en opslaan** die niet als commando bedoeld zijn. Die gesprekken kunnen **gevoelige of privé-informatie** bevatten die misbruikt kan worden. Bespreek je bijvoorbeeld persoonlijke of financiële informatie met iemand in dezelfde ruimte als je stemassistent, dan kan het apparaat die informatie **opnemen en opslaan**.
 
 #### Datalekken en lekken:
 
@@ -71,25 +72,25 @@ Het is ook essentieel om je stemassistent up-to-date te houden met de laatste fi
 
 **Spraakassistenten** luisteren altijd, en er is een potentieel risico dat ze **per ongeluk of expres gesprekken** opnemen die niet bedoeld waren als opdrachten. Deze opgenomen gesprekken kunnen per ongeluk **persoonlijke en vertrouwelijke informatie** bevatten die misbruikt kan worden.
 
-Om dit risico te beperken, moet je de privacy-instellingen** van je stemassistent controleren en functies uitschakelen die je niet gebruikt. Zorg er ook voor dat je stemassistent niet op gevoelige plaatsen staat, omdat het per ongeluk gesprekken kan oppikken die niet bedoeld waren om op te nemen.
+Om dit risico te beperken, moet je de **privacy-instellingen** van je stemassistent controleren en functies uitschakelen die je niet gebruikt. Zorg er ook voor dat je stemassistent niet op gevoelige plaatsen staat, omdat het onbedoeld gesprekken kan opnemen.
 
-Het is ook de moeite waard om te weten dat sommige spraakassistenten een fysieke dempknop** hebben waarmee je de microfoons kunt uitschakelen als je niet wilt dat je apparaat meeluistert.
+Sommige spraakassistenten hebben ook een **fysieke dempknop** waarmee je de microfoon uitschakelt wanneer je niet wilt dat het apparaat meeluistert.
 
 ### Inbreuken op gegevens en lekken
 
 **Inbreuken op en lekken van gegevens** zijn een belangrijk punt van zorg in verband met spraakassistenten. De enorme hoeveelheid gegevens die stemassistenten genereren is kwetsbaar voor **hacking, blootstelling en misbruik**. Ongeoorloofde toegang tot gegevens van stemassistenten kan persoonlijke en privégegevens van gebruikers in gevaar brengen.
 
-Als je stemassistenten gebruikt, zorg er dan voor dat de fabrikant van het apparaat de juiste **gegevensbeveiligingsmaatregelen** neemt, zoals versleuteling en toegangscontroles. Houd daarnaast de **firmware** van je apparaat up-to-date** en schakel waar mogelijk **tweefactorauthenticatie** in.
+Zorg bij gebruik van je stemassistent dat de fabrikant passende **maatregelen voor gegevensbeveiliging** neemt, zoals versleuteling en toegangscontroles. Houd de **firmware van je apparaat up-to-date** en schakel waar mogelijk **tweefactorauthenticatie** in.
 
 Het is ook belangrijk om het **privacybeleid** van je stemassistent te lezen en te begrijpen hoe je gegevens worden gebruikt. Met sommige spraakassistenten kun je **je gegevensgeschiedenis wissen**, wat het risico op datalekken kan verkleinen.
 
 ### Integraties van derden
 
-**Stemassistenten integreren vaak met diensten van derden, zoals muziekstreamingplatforms, apps voor ritdelen en domoticasystemen. Hoewel deze integraties extra diensten en functies bieden, kunnen ze ook **privacyrisico's** met zich meebrengen, omdat ze gegevens delen met derde bedrijven waar je geen controle over hebt.
+**Spraakassistenten** werken vaak samen met **diensten van derden**, zoals muziekstreamingplatforms, ritdeelapps en domoticasystemen. Zulke integraties bieden extra functies, maar kunnen ook **privacyrisico's** meebrengen doordat gegevens worden gedeeld met bedrijven waarover je geen controle hebt.
 
 Om privacyrisico's in verband met integraties met derden te beperken, **beperkt u het aantal integraties** dat u gebruikt, bekijkt u het **privacybeleid** van diensten van derden die u opent via uw spraakassistent en **opt-out het delen van gegevens** waar mogelijk.
 
-Het is ook de moeite waard om op te merken dat je met sommige spraakassistenten integraties** van derden volledig kunt uitschakelen, wat het risico op gegevensdeling met onbekende diensten van derden kan helpen verminderen.
+Bij sommige spraakassistenten kun je **integraties van derden volledig uitschakelen**. Zo verklein je het risico dat gegevens met onbekende diensten worden gedeeld.
 
 Tot slot bieden spraakassistenten een handige manier om je smart home-apparaten te bedienen, herinneringen in te stellen en muziek af te spelen. Het is echter essentieel om je bewust te zijn van de privacyrisico's van deze apparaten en stappen te ondernemen om je persoonlijke en privégegevens te beschermen. Door de tips in dit artikel te volgen, kun je genieten van het gemak van spraakassistenten zonder je privacy en veiligheid in gevaar te brengen.
 
@@ -101,9 +102,9 @@ Spraakassistenten zijn een integraal onderdeel van ons leven geworden en maken t
 
 Een van de meest cruciale stappen die je kan nemen om je stemassistent te beschermen is **de firmware van je toestel up-to-date houden**. Regelmatige firmware-updates zorgen ervoor dat je toestel de laatste beveiligingspatches heeft om te voorkomen dat hackers kwetsbaarheden misbruiken om toegang te krijgen tot je toestellen. Je kunt **automatische firmware-updates** instellen om ervoor te zorgen dat je apparaat altijd up-to-date is.
 
-### Gebruik sterke wachtwoorden en authenticatie met twee factoren
+### Gebruik [sterke wachtwoorden](https://simeononsecurity.com/articles/how-to-create-strong-passwords/) en authenticatie met twee factoren
 
-**Wachtwoorden** zijn een eerste verdedigingslinie tegen **onbevoegde toegang** tot spraakassistenten en online accounts. Zorg ervoor dat u **unieke en sterke wachtwoorden** gebruikt en schakel waar mogelijk **tweefactorauthenticatie (2FA)** in om een extra beveiligingslaag toe te voegen. Bij twee-factor authenticatie moet een gebruiker twee vormen van identificatie opgeven, zoals een wachtwoord en een unieke code die naar een mobiel apparaat wordt gestuurd, om toegang te krijgen tot een account. Dit maakt het veel moeilijker voor hackers om toegang te krijgen tot je voice assistant en persoonlijke gegevens.
+**Wachtwoorden** zijn een eerste verdedigingslinie tegen **onbevoegde toegang** tot spraakassistenten en online accounts. Zorg ervoor dat u [**unieke en sterke wachtwoorden**](https://simeononsecurity.com/articles/how-to-create-strong-passwords/) gebruikt en schakel waar mogelijk **tweefactorauthenticatie (2FA)** in om een extra beveiligingslaag toe te voegen. Bij twee-factor authenticatie moet een gebruiker twee vormen van identificatie opgeven, zoals een wachtwoord en een unieke code die naar een mobiel apparaat wordt gestuurd, om toegang te krijgen tot een account. Dit maakt het veel moeilijker voor hackers om toegang te krijgen tot je voice assistant en persoonlijke gegevens.
 
 ### Integraties van derden beperken
 
@@ -111,7 +112,7 @@ Een van de meest cruciale stappen die je kan nemen om je stemassistent te besche
 
 ### Privacy-instellingen configureren
 
-De meeste spraakassistenten worden geleverd met standaardprivacyinstellingen die mogelijk niet overeenkomen met uw privacyvoorkeuren. Daarom is het essentieel om **de privacy-instellingen** op je stemassistent te controleren en ze te configureren volgens je behoeften. Zorg ervoor dat je alleen functies inschakelt die je vaak gebruikt. Overweeg om functies** uit te schakelen die privacyrisico's met zich meebrengen, zoals **altijd luisteren**. Altijd luisteren zorgt ervoor dat je stemassistent kan meeluisteren met je gesprekken, zelfs als je hem niet actief gebruikt, wat een groot privacyrisico kan inhouden.
+De meeste spraakassistenten worden geleverd met standaardprivacyinstellingen die mogelijk niet overeenkomen met uw privacyvoorkeuren. Controleer daarom de **privacy-instellingen** van je stemassistent en pas ze aan je behoeften aan. Schakel alleen functies in die je vaak gebruikt. Overweeg **functies uit te schakelen** die privacyrisico's opleveren, zoals **altijd luisteren**. Altijd luisteren zorgt ervoor dat je stemassistent kan meeluisteren met je gesprekken, zelfs als je hem niet actief gebruikt, wat een groot privacyrisico kan inhouden.
 
 Door deze **mitigatiestrategieën** toe te passen, kun je de privacy en veiligheid van je stemassistent aanzienlijk verbeteren. Het is echter essentieel om waakzaam te blijven en op de hoogte te blijven van de laatste beveiligingsrisico's en trends om ervoor te zorgen dat je stemassistent veilig blijft.
 
@@ -131,7 +132,7 @@ Bovendien is Mycroft zeer aanpasbaar en kunnen gebruikers nieuwe vaardigheden en
 
 Snips biedt ook een **privacy-by-design benadering**, die ervoor zorgt dat je gegevens niet worden gedeeld met services van derden. Deze aanpak zorgt ervoor dat je gegevens **privé en veilig** blijven, waardoor je **volledige controle hebt over je spraakgegevens**.
 
-### Amandel
+### Almond
 
 **Almond** is een andere **open-source stemassistent** die gebruikers betere **privacycontroles** biedt dan traditionele stemassistenten. Almond biedt gebruikers de mogelijkheid om de stemassistent volledig **aan te passen** en heeft functies die **privacy-preserving data sharing** mogelijk maken. Met Almond kun je **aangepaste vaardigheden en commando's** maken en delen met andere gebruikers zonder je persoonlijke gegevens te delen.
 
@@ -141,11 +142,11 @@ Kortom, deze **alternatieve spraakassistenten** bieden gebruikers betere privacy
 
 ## Gebruikers informeren over de privacy van stemassistenten
 
-Gebruikers informeren over de privacy van stemassistenten is cruciaal om ervoor te zorgen dat ze veilig en betrouwbaar worden gebruikt. Zowel fabrikanten als gebruikers moeten zich bewust zijn van de **privacyrisico's** die gepaard gaan met stemassistenten en manieren om ze te beperken. Spraakassistenten zijn een integraal onderdeel van ons leven geworden en we gebruiken ze voor verschillende taken, zoals het instellen van herinneringen, het afspelen van muziek en zelfs het bedienen van onze slimme huizen. Maar met het gemak dat spraakassistenten bieden, komt ook een potentieel risico voor onze privacy**.
+Gebruikers informeren over de privacy van stemassistenten is cruciaal om ervoor te zorgen dat ze veilig en betrouwbaar worden gebruikt. Zowel fabrikanten als gebruikers moeten zich bewust zijn van de **privacyrisico's** die gepaard gaan met stemassistenten en manieren om ze te beperken. Spraakassistenten zijn een integraal onderdeel van ons leven geworden en we gebruiken ze voor verschillende taken, zoals het instellen van herinneringen, het afspelen van muziek en zelfs het bedienen van onze slimme huizen. Maar het gemak van spraakassistenten brengt ook een **potentieel risico voor onze privacy** met zich mee.
 
 ### Belang van gebruikersbewustzijn
 
-Het is essentieel dat alle gebruikers zich bewust zijn van de mogelijke **privacyrisico's** van spraakassistenten, zoals **afluisteren**, **onbevoegde toegang** en **inbreuk op gegevens**. Spraakassistenten luisteren altijd en dit kan leiden tot onbedoelde opnames van gevoelige informatie. Daarom is het cruciaal om **gebruikers te leren hoe ze spraakassistenten veilig** kunnen gebruiken. Door ervoor te zorgen dat gebruikers weten hoe ze de privacy-instellingen** moeten gebruiken en dat ze verdacht gedrag** kunnen signaleren, kunnen we ervoor zorgen dat spraakassistenten veilig worden gebruikt.
+Het is essentieel dat alle gebruikers zich bewust zijn van de mogelijke **privacyrisico's** van spraakassistenten, zoals **afluisteren**, **onbevoegde toegang** en **inbreuk op gegevens**. Spraakassistenten luisteren altijd en dit kan leiden tot onbedoelde opnames van gevoelige informatie. Daarom is het cruciaal om **gebruikers te leren hoe ze spraakassistenten veilig** kunnen gebruiken. Door ervoor te zorgen dat gebruikers weten hoe ze de **privacy-instellingen** moeten gebruiken en dat ze **verdacht gedrag kunnen signaleren**, kunnen we ervoor zorgen dat spraakassistenten veilig worden gebruikt.
 
 Daarnaast moeten fabrikanten van spraakassistenten **transparant** zijn over hun **gegevensverzamelingspraktijken** en gebruikers duidelijke informatie geven over hoe hun gegevens worden gebruikt. Dit zal gebruikers helpen om weloverwogen beslissingen te nemen over het al dan niet gebruiken van een bepaalde stemassistent.
 
@@ -154,14 +155,14 @@ Daarnaast moeten fabrikanten van spraakassistenten **transparant** zijn over hun
 Hier volgen enkele tips voor veilig stemassistentgebruik:
 
 - **Gebruik altijd sterkere stemverificatie; werk wachtwoorden regelmatig bij**. Dit voorkomt ongeoorloofde toegang tot je stemassistent en beschermt je gegevens.
-- Beperk de gevoelige gegevens die je deelt** met je stemassistent. Vermijd het delen van persoonlijke informatie zoals je **sociale zekerheidsnummer**, **creditcardgegevens** of **wachtwoorden**.
-- Controleer de instellingen van je stemassistent** en zorg ervoor dat ze overeenkomen met je privacyzorgen. Je kan bijvoorbeeld **de microfoon uitschakelen** als je de stemassistent niet gebruikt.
-- Gebruik waar mogelijk **sterke wachtwoorden** en **tweefactorauthenticatie**. Dit voegt een extra beveiligingslaag toe aan je stemassistent en beschermt je gegevens.
-- Update regelmatig de firmware** om je te beschermen tegen de nieuwste kwetsbaarheden. Fabrikanten brengen vaak firmware-updates uit om beveiligingslekken te verhelpen, en het is essentieel om je apparaat up-to-date te houden om beschermd te blijven.
+- **Beperk de gevoelige gegevens die je deelt** met je stemassistent. Vermijd het delen van persoonlijke informatie zoals je **sociale zekerheidsnummer**, **creditcardgegevens** of **wachtwoorden**.
+- **Controleer de instellingen van je stemassistent** en zorg ervoor dat ze overeenkomen met je privacyzorgen. Je kan bijvoorbeeld **de microfoon uitschakelen** als je de stemassistent niet gebruikt.
+- Gebruik waar mogelijk [**sterke wachtwoorden**](https://simeononsecurity.com/articles/how-to-create-strong-passwords/) en **tweefactorauthenticatie**. Dit voegt een extra beveiligingslaag toe aan je stemassistent en beschermt je gegevens.
+- **Werk de firmware regelmatig bij** om je te beschermen tegen de nieuwste kwetsbaarheden. Fabrikanten brengen vaak firmware-updates uit om beveiligingslekken te verhelpen, en het is essentieel om je apparaat up-to-date te houden om beschermd te blijven.
 
 ### Privacygerichte gesprekken aanmoedigen
 
-**Moedig discussies over privacy** met uw vrienden, familie en collega's aan. Het bespreken van privacyzorgen en best practices kan helpen bij het bevorderen van privacygerichte gesprekken in onze steeds meer verbonden wereld. Het is essentieel om anderen** te informeren over de mogelijke risico's van spraakassistenten en manieren om deze risico's te beperken. Door dit te doen, kunnen we er samen voor zorgen dat onze privacy wordt beschermd terwijl we toch kunnen genieten van het gemak dat spraakassistenten bieden.
+**Moedig discussies over privacy** met uw vrienden, familie en collega's aan. Het bespreken van privacyzorgen en goede werkwijzen kan helpen bij het bevorderen van privacygerichte gesprekken in onze steeds meer verbonden wereld. Het is essentieel om **anderen te informeren** over de mogelijke risico's van spraakassistenten en manieren om deze risico's te beperken. Door dit te doen, kunnen we er samen voor zorgen dat onze privacy wordt beschermd terwijl we toch kunnen genieten van het gemak dat spraakassistenten bieden.
 
 Spraakassistenten zijn een fantastische innovatie die ons leven gemakkelijker kunnen maken, maar ze brengen ook potentiële privacyrisico's met zich mee. Door **gebruikers voor te lichten over veilig stemassistentgebruik** en **privacygerichte gesprekken** aan te moedigen, kunnen we er allemaal samen voor zorgen dat onze privacy beschermd is in onze steeds meer verbonden wereld.
 
@@ -171,7 +172,7 @@ Spraakassistenten zijn een integraal onderdeel van ons leven geworden, waardoor 
 
 ### Industrievoorschriften en normen
 
-De overheid en de industrie moeten blijven samenwerken om **regelgeving en normen** op te stellen voor de ontwikkeling en toepassing van spraakassistenten. Dit zal ervoor zorgen dat de **privacy** en **veiligheid** van gebruikers voldoende beschermd zijn terwijl ze de vereiste diensten ontvangen. De regelgeving moet aanbieders van spraakassistenten verplichten om **expliciete toestemming** van gebruikers te verkrijgen voordat ze gegevens verzamelen en ervoor zorgen dat de gegevens niet worden gedeeld met derden zonder toestemming van de gebruiker. Bovendien moet de regelgeving providers verplichten om gebruikers de mogelijkheid te bieden om hun gegevens te verwijderen en hen controle te geven over de verzamelde gegevens.
+De overheid en de industrie moeten blijven samenwerken om **regelgeving en normen** op te stellen voor de ontwikkeling en toepassing van spraakassistenten. Dit zal ervoor zorgen dat de **privacy** en **veiligheid** van gebruikers voldoende beschermd zijn terwijl ze de vereiste diensten ontvangen. De regelgeving moet aanbieders van spraakassistenten verplichten om **expliciete toestemming** van gebruikers te verkrijgen voordat ze gegevens verzamelen en ervoor zorgen dat de gegevens niet worden gedeeld met derden zonder toestemming van de gebruiker. Bovendien moet de regelgeving providers verplichten om gebruikers de mogelijkheid te bieden om **hun gegevens te verwijderen** en hen **controle te geven over de verzamelde gegevens**.
 
 ### Vooruitgang in privacyverbeterende technologieën
 
