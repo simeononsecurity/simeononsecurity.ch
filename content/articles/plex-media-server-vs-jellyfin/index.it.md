@@ -53,7 +53,7 @@ tags:
 cover: /img/cover/plex-vs-jellyfin.webp
 coverAlt: Una coppia di server uno di fronte all'altro. Colori che corrispondono ai temi di Plex, nero e arancione, e Jellyfin, azzurro chiaro e viola.
 coverCaption: 'Scegli il Media Server Perfetto: Plex Media Server vs Jellyfin'
-lastmod: 2026-11-15
+lastmod: 2026-11-29
 ---
 
 **Un Confronto tra Jellyfin e Plex Media Server**
@@ -159,6 +159,52 @@ Jellyfin cammina al fianco di Plex supportando la **transcodifica hardware**. Qu
 **In sostanza**, sia Plex che Jellyfin offrono **app client** per accedere al tuo archivio multimediale, utilizzano robusti **software per media server** per organizzazione e streaming, e adottano la **transcodifica hardware** per migliorare la qualità della riproduzione. Plex guida con una selezione più ampia di app ufficiali e servizi di streaming integrati. Al contrario, la filosofia open-source di Jellyfin favorisce miglioramenti guidati dalla comunità e una gestione multimediale autonoma.
 
 
+
+## Jellyfin è migliore di Plex?
+
+**Jellyfin è più adatto a chi cerca privacy, controllo open source e accesso ospitato in autonomia.** **Plex è più adatto a chi vuole un ecosistema di app client curato, condivisione tramite account e funzioni a pagamento supportate dal servizio Plex.** Nessuno dei due è migliore in ogni situazione.
+
+L'[elenco attuale dei client Jellyfin](https://jellyfin.org/docs/general/clients/) descrive i criteri di inclusione e il ruolo dei client della community. La [documentazione sull'accelerazione hardware](https://jellyfin.org/docs/general/post-install/transcoding/hardware-acceleration/) elenca Intel QSV, NVIDIA NVENC, AMD AMF, VA-API, Apple VideoToolbox e i metodi Rockchip. Il supporto hardware dipende da GPU, sistema operativo, driver, codec e percorso di transcodifica.
+
+La [panoramica delle funzioni Plex Pass](https://support.plex.tv/articles/201751006-plex-pass-feature-overview/) indica che lo streaming accelerato via hardware e quello remoto dipendono dall'abbonamento e da hardware compatibile. Anche i [requisiti di riproduzione remota di Plex](https://support.plex.tv/articles/requirements-for-remote-playback-of-personal-media/) sono cambiati nel 2025 per le app interessate. Consultate le pagine di supporto aggiornate prima dell'acquisto.
+
+| Priorità | Punto di partenza migliore | Cosa verificare |
+|---|---|---|
+| **Self-hosting di base senza abbonamento** | Jellyfin | Provate i client e i codec usati in casa |
+| **Ampio supporto ufficiale dei dispositivi** | Plex | Verificate l'app del televisore, della console o del dispositivo di streaming specifico |
+| **Privacy e controllo locale** | Jellyfin | Mantenete il controllo su metadati, autenticazione e accesso remoto |
+| **Condivisione remota per utenti meno esperti** | Plex | Rivedete le impostazioni di account, abbonamento ed esposizione del server |
+| **Transcodifica GPU** | Entrambi | Provate codec di destinazione, sottotitoli, tone mapping e flussi simultanei |
+
+## Accesso remoto sicuro
+
+L'accesso remoto ai contenuti amplia la superficie di attacco. Aggiornate il server e il sistema operativo. Usate account individuali, password robuste e l'ambito di condivisione minimo necessario. Non pubblicate un'interfaccia di amministrazione o un servizio multimediale senza autenticazione.
+
+La [guida di rete Jellyfin](https://jellyfin.org/docs/general/networking/index.html) indica che esporre direttamente una porta Internet è insicuro e raccomanda di terminare HTTPS su un reverse proxy. La [guida al reverse proxy](https://jellyfin.org/docs/general/post-install/networking/reverse-proxy/) richiede anche una configurazione corretta dei proxy attendibili e avverte che gli URL sensibili possono finire nei log. Usate un certificato attendibile, inoltrate solo le porte necessarie e controllate i log per individuare accessi non riusciti.
+
+| Metodo di accesso | Confine di sicurezza | Verifica pratica |
+|---|---|---|
+| **Solo accesso locale** | Firewall e rete locale | Verificate che le connessioni remote restino disattivate |
+| **VPN privata o rete mesh** | Identità VPN e approvazione del dispositivo | Provate l'accesso da un dispositivo approvato fuori dalla LAN domestica |
+| **Reverse proxy con HTTPS** | Proxy, certificato, autenticazione e impostazioni dell'app | Configurate i proxy attendibili e verificate la riproduzione WebSocket |
+| **Inoltro diretto delle porte** | Endpoint di un servizio pubblico | Evitatelo per l'amministrazione. Usate invece un livello di accesso gestito |
+
+**Provate l'accesso remoto da una rete separata.** Verificate accesso, riproduzione, sottotitoli, disconnessione e revoca dell'account. Un test di riproduzione locale non convalida la sicurezza remota né la larghezza di banda.
+
+## Verifiche per scegliere un media server nel 2026
+
+Plex e Jellyfin differiscono per modello di servizio, copertura dei client, requisiti dell'account e supporto della transcodifica hardware. Provate i client che usate prima di migrare una libreria ampia.
+
+Usate una piccola libreria di prova e misurate:
+
+- Riproduzione diretta su ogni televisore, telefono e browser
+- Transcodifica con sottotitoli attivi
+- Riproduzione remota con una connessione in upload limitata
+- Corrispondenza dei metadati per nomi di file insoliti
+- Log del server e controlli dei permessi degli utenti
+- Ripristino dopo il recupero di un database o di un disco
+
+Se possibile, mantenete il media server su una rete limitata. Non esponete a Internet il pannello di amministrazione senza un piano documentato per aggiornamenti e accessi. Consultate la [documentazione di supporto Plex](https://support.plex.tv/) e la [documentazione Jellyfin](https://jellyfin.org/docs/) per le indicazioni aggiornate su client, codec e hardware.
 
 ## Conclusione:
 

@@ -53,7 +53,7 @@ tags:
 cover: /img/cover/plex-vs-jellyfin.webp
 coverAlt: Een paar servers tegenover elkaar. Kleuren passend bij de thema's van Plex, zwart en oranje, en Jellyfin, lichtblauw en paars.
 coverCaption: 'Kies de Perfecte Media Server: Plex Media Server vs Jellyfin'
-lastmod: 2026-11-15
+lastmod: 2026-11-29
 ---
 
 **Een Vergelijking van Jellyfin vs Plex Media Server**
@@ -159,6 +159,52 @@ Jellyfin loopt ook gelijk op met Plex door **hardware transcoding** te ondersteu
 **In essentie** bieden zowel Plex als Jellyfin **client-apps** om toegang te krijgen tot je mediatroon, gebruiken ze krachtige **mediaserver software** voor organisatie en streaming, en ondersteunen ze **hardware transcoding** om de afspeelkwaliteit te verbeteren. Plex loopt voorop met een breder aanbod aan officiële apps en geïntegreerde streamingdiensten. Daarentegen bouwt Jellyfin met zijn open-source filosofie aan community-gedreven verbeteringen en zelfvoorzienend mediabeheer.
 
 
+
+## Is Jellyfin beter dan Plex?
+
+**Jellyfin past beter bij privacy, open-sourcecontrole en zelf gehoste toegang.** **Plex past beter bij een gepolijst ecosysteem van clientapps, delen via accounts en betaalde functies die door de Plex-dienst worden ondersteund.** Geen van beide is voor elke situatie de beste keuze.
+
+De [actuele clientlijst van Jellyfin](https://jellyfin.org/docs/general/clients/) beschrijft de toelatingseisen en de rol van communityclients. De [documentatie over hardwareversnelling](https://jellyfin.org/docs/general/post-install/transcoding/hardware-acceleration/) noemt Intel QSV, NVIDIA NVENC, AMD AMF, VA-API, Apple VideoToolbox en Rockchip-methoden. Hardwareondersteuning hangt af van de GPU, het besturingssysteem, de driver, codec en transcodeerroute.
+
+Het [overzicht van Plex Pass-functies](https://support.plex.tv/articles/201751006-plex-pass-feature-overview/) vermeldt dat hardwareversneld streamen en streamen op afstand afhankelijk zijn van het abonnement en compatibele hardware. De [vereisten voor Plex-afspelen op afstand](https://support.plex.tv/articles/requirements-for-remote-playback-of-personal-media/) zijn in 2025 ook gewijzigd voor bepaalde apps. Bekijk de actuele ondersteuningspagina's voordat u iets koopt.
+
+| Prioriteit | Beste startpunt | Wat u controleert |
+|---|---|---|
+| **Basiszelfhosting zonder abonnement** | Jellyfin | Test de clients en codecs die uw huishouden gebruikt |
+| **Brede officiële apparaatondersteuning** | Plex | Controleer de app voor uw specifieke tv, console of streamingapparaat |
+| **Privacy en lokale controle** | Jellyfin | Houd metadata, authenticatie en toegang op afstand onder uw beheer |
+| **Delen op afstand met minder technisch vaardige gebruikers** | Plex | Controleer account-, abonnements- en serverblootstellingsinstellingen |
+| **GPU-transcodering** | Beide | Test de doelcodec, ondertiteling, tonemapping en gelijktijdige streams |
+
+## Veilige toegang op afstand
+
+Toegang tot media op afstand vergroot het aanvalsoppervlak. Houd de server en het besturingssysteem bijgewerkt. Gebruik individuele accounts, sterke wachtwoorden en het kleinste benodigde deelbereik. Stel geen beheerinterface of niet-geverifieerde mediaservice openbaar beschikbaar.
+
+De [netwerkgids van Jellyfin](https://jellyfin.org/docs/general/networking/index.html) noemt directe blootstelling van een internetpoort onveilig en raadt aan HTTPS op een reverse proxy te beëindigen. De [gids voor reverse proxies](https://jellyfin.org/docs/general/post-install/networking/reverse-proxy/) vereist ook correcte instellingen voor vertrouwde proxy's en waarschuwt voor gevoelige URL's in logbestanden. Gebruik een vertrouwd certificaat, stuur alleen noodzakelijke poorten door en controleer logbestanden op mislukte aanmeldingen.
+
+| Toegangsmethode | Beveiligingsgrens | Praktische controle |
+|---|---|---|
+| **Alleen lokale toegang** | Firewall en lokaal netwerk | Controleer of externe verbindingen uit blijven |
+| **Privé-VPN of meshnetwerk** | VPN-identiteit en apparaatgoedkeuring | Test toegang vanaf een goedgekeurd apparaat buiten het thuisnetwerk |
+| **Reverse proxy met HTTPS** | Proxy, certificaat, authenticatie en app-instellingen | Stel vertrouwde proxy's in en controleer WebSocket-weergave |
+| **Directe poortdoorschakeling** | Openbaar service-eindpunt | Vermijd dit voor beheer. Gebruik een beheerde toegangslaag |
+
+**Test toegang op afstand vanaf een ander netwerk.** Controleer aanmelden, afspelen, ondertiteling, afmelden en het intrekken van accounts. Een lokale afspeeltest bevestigt de externe beveiliging of bandbreedte niet.
+
+## Keuzechecks voor mediaservers in 2026
+
+Plex en Jellyfin verschillen in servicemodel, clientdekking, accountvereisten en ondersteuning voor hardwaretranscodering. Test de clients die u gebruikt voordat u een grote bibliotheek verplaatst.
+
+Gebruik een kleine testbibliotheek en meet:
+
+- Direct afspelen op elke tv, telefoon en browser
+- Transcoderen met ondertiteling ingeschakeld
+- Afspelen op afstand via een beperkte uploadverbinding
+- Metadatamatching voor ongebruikelijke bestandsnamen
+- Serverlogboeken en gebruikersrechten
+- Herstel na terugzetten van een database of schijf
+
+Houd de mediaserver waar mogelijk op een beperkt netwerk. Stel een beheerpaneel niet bloot aan internet zonder een gedocumenteerd plan voor updates en toegang. Raadpleeg de [Plex-ondersteuningsdocumentatie](https://support.plex.tv/) en de [Jellyfin-documentatie](https://jellyfin.org/docs/) voor actuele richtlijnen over clients, codecs en hardware.
 
 ## Conclusie:
 

@@ -53,7 +53,7 @@ tags:
 cover: /img/cover/plex-vs-jellyfin.webp
 coverAlt: Un cuplu de servere față în față. Culorile corespund temelor plex, negru și portocaliu, și jellyfin, albastru deschis și violet.
 coverCaption: 'Alegeți Serverul Media Perfect: Plex Media Server vs Jellyfin'
-lastmod: 2026-11-15
+lastmod: 2026-11-29
 ---
 
 **O comparație între Jellyfin și Plex Media Server**
@@ -159,6 +159,52 @@ Jellyfin merge alături de Plex prin suportul pentru **transcodare hardware**. A
 **În esență**, atât Plex cât și Jellyfin oferă **aplicații client** pentru accesul la tezaurul tău media, folosesc software robust de **server media** pentru organizare și streaming și adoptă **transcodarea hardware** pentru a îmbunătăți calitatea redării. Plex conduce cu o selecție mai largă de aplicații oficiale și servicii de streaming integrate. În schimb, filosofia open-source a Jellyfin construiește îmbunătățiri conduse de comunitate și gestionare media independentă.
 
 
+
+## Este Jellyfin mai bun decât Plex?
+
+**Jellyfin este mai potrivit pentru cei care prioritizează confidențialitatea, controlul open source și accesul găzduit în regie proprie.** **Plex este mai potrivit pentru cei care vor un ecosistem bine finisat de aplicații client, partajare pe bază de cont și funcții plătite susținute de serviciul Plex.** Niciuna dintre opțiuni nu este mai bună în orice situație.
+
+[Lista actuală de clienți Jellyfin](https://jellyfin.org/docs/general/clients/) descrie condițiile de includere și rolul clienților creați de comunitate. [Documentația de accelerare hardware](https://jellyfin.org/docs/general/post-install/transcoding/hardware-acceleration/) enumeră Intel QSV, NVIDIA NVENC, AMD AMF, VA-API, Apple VideoToolbox și metodele Rockchip. Suportul depinde de GPU, sistemul de operare, driver, codec și traseul de transcodare.
+
+[Prezentarea funcțiilor Plex Pass](https://support.plex.tv/articles/201751006-plex-pass-feature-overview/) precizează că redarea accelerată hardware și redarea la distanță depind de abonament și hardware compatibil. Și [cerințele Plex pentru redare la distanță](https://support.plex.tv/articles/requirements-for-remote-playback-of-personal-media/) s-au schimbat în 2025 pentru aplicațiile afectate. Verificați paginile de asistență actuale înainte de cumpărare.
+
+| Prioritate | Punct de plecare mai bun | Ce trebuie verificat |
+|---|---|---|
+| **Găzduire proprie de bază fără abonament** | Jellyfin | Testați clienții și codecurile folosite în locuință |
+| **Compatibilitate oficială extinsă cu dispozitivele** | Plex | Confirmați aplicația exactă pentru televizorul, consola sau dispozitivul de streaming folosit |
+| **Confidențialitate și control local** | Jellyfin | Păstrați controlul asupra metadatelor, autentificării și accesului la distanță |
+| **Partajare la distanță pentru utilizatorii mai puțin tehnici** | Plex | Verificați setările contului, abonamentului și expunerii serverului |
+| **Transcodare GPU** | Oricare | Testați codecul vizat, subtitrările, maparea tonurilor și fluxurile simultane |
+
+## Acces la distanță securizat
+
+Accesul la media de la distanță mărește suprafața de atac. Mențineți serverul și sistemul de operare actualizate. Folosiți conturi individuale, parole puternice și cel mai restrâns nivel de partajare necesar. Nu publicați o interfață de administrare sau un serviciu media fără autentificare.
+
+[Ghidul de rețea Jellyfin](https://jellyfin.org/docs/general/networking/index.html) spune că expunerea directă a unui port la Internet este nesigură și recomandă terminarea HTTPS la un proxy invers. [Ghidul pentru proxy invers](https://jellyfin.org/docs/general/post-install/networking/reverse-proxy/) cere și configurarea corectă a proxy-urilor de încredere și avertizează asupra înregistrării adreselor URL sensibile în jurnale. Folosiți un certificat de încredere, redirecționați doar porturile necesare și verificați jurnalele pentru autentificări eșuate.
+
+| Metodă de acces | Limită de securitate | Verificare practică |
+|---|---|---|
+| **Numai acces local** | Firewall și rețea locală | Confirmați că accesul la distanță rămâne dezactivat |
+| **VPN privată sau rețea mesh** | Identitatea VPN și aprobarea dispozitivului | Testați de pe un dispozitiv aprobat, în afara rețelei LAN de acasă |
+| **Proxy invers cu HTTPS** | Proxy, certificat, autentificare și setările aplicației | Configurați proxy-uri de încredere și verificați redarea WebSocket |
+| **Redirecționare directă de porturi** | Punct final al unui serviciu public | Evitați această metodă pentru administrare. Folosiți în schimb un nivel de acces gestionat |
+
+**Testați accesul la distanță dintr-o altă rețea.** Verificați autentificarea, redarea, subtitrările, deconectarea și revocarea contului. Un test de redare locală nu validează securitatea la distanță sau lățimea de bandă.
+
+## Verificări pentru alegerea unui server media în 2026
+
+Plex și Jellyfin diferă prin modelul serviciului, acoperirea clienților, cerințele contului și suportul pentru transcodare hardware. Testați clienții folosiți înainte de a muta o bibliotecă mare.
+
+Folosiți o bibliotecă mică de test și măsurați:
+
+- Redarea directă pe fiecare televizor, telefon și browser
+- Transcodarea cu subtitrările activate
+- Redarea la distanță printr-o conexiune cu viteză de încărcare limitată
+- Potrivirea metadatelor pentru nume de fișiere neobișnuite
+- Jurnalele serverului și permisiunile utilizatorilor
+- Recuperarea după restaurarea unei baze de date sau a unui disc
+
+Păstrați serverul media într-o rețea restricționată, dacă este posibil. Nu expuneți pe Internet un panou de administrare fără un plan documentat pentru actualizări și acces. Consultați [documentația de asistență Plex](https://support.plex.tv/) și [documentația Jellyfin](https://jellyfin.org/docs/) pentru recomandări actuale despre clienți, codecuri și hardware.
 
 ## Concluzie:
 
