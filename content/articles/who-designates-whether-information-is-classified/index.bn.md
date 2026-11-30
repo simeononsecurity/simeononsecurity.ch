@@ -1,7 +1,7 @@
 ---
 title: "তথ্যের শ্রেণিবিভাগ ও স্তর কে নির্ধারণ করে"
 date: 2023-06-12
-lastmod: 2026-11-26
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: "শ্রেণিবদ্ধ তথ্য কে নির্ধারণ করে, শ্রেণিবিভাগের স্তর কীভাবে স্থির হয় এবং যুক্তরাষ্ট্রে প্রক্রিয়াটি কীভাবে চলে তা জানুন।"
@@ -228,7 +228,7 @@ ______
 
 ### ন্যাশনাল ইন্ডাস্ট্রিয়াল সিকিউরিটি প্রোগ্রাম অপারেটিং ম্যানুয়াল (NISPOM)
 
-[NISPOM](https://www.dcsa.mil/is/nispom/) (বর্তমানে DoD Manual 5220.22-M, যা 32 CFR Part 117 দ্বারা প্রতিস্থাপিত হচ্ছে) প্রতিরক্ষা ঠিকাদারদের কাছে থাকা শ্রেণিবদ্ধ তথ্য সুরক্ষার বিস্তারিত নির্দেশনা দেয়। এতে রয়েছে:
+[NISPOM](https://www.dcsa.mil/Industrial-Security/National-Industrial-Security-Program-Oversight/32-CFR-Part-117-NISPOM-Rule/) 32 CFR Part 117-এ সংহিতাবদ্ধ। বিধিটি ২৪ ফেব্রুয়ারি ২০২১-এ কার্যকর হয় এবং DoD Manual 5220.22-M-কে প্রতিস্থাপন করে। এটি প্রতিরক্ষা ঠিকাদারদের কাছে থাকা শ্রেণিবদ্ধ তথ্য সুরক্ষার প্রয়োজনীয়তা নির্ধারণ করে। বিধিটি নিম্নলিখিত ক্ষেত্রগুলো অন্তর্ভুক্ত করে:
 
 - **কর্মীদের নিরাপত্তা ছাড়পত্র**: তদন্ত ও সিদ্ধান্তের পদ্ধতি
 - **স্থাপনার নিরাপত্তা**: অনুমোদিত স্থাপনার ভৌত নিরাপত্তার শর্ত
@@ -359,7 +359,7 @@ ______
 
 1. [নির্বাহী আদেশ 13526 - শ্রেণিবদ্ধ জাতীয় নিরাপত্তা তথ্য](https://obamawhitehouse.archives.gov/the-press-office/executive-order-classified-national-security-information)
 2. [তথ্য নিরাপত্তা তদারকি দপ্তর (ISOO)](https://www.archives.gov/isoo)
-3. [ন্যাশনাল ইন্ডাস্ট্রিয়াল সিকিউরিটি প্রোগ্রাম অপারেটিং ম্যানুয়াল (NISPOM)](https://www.dcsa.mil/is/nispom/)
+3. [ন্যাশনাল ইন্ডাস্ট্রিয়াল সিকিউরিটি প্রোগ্রাম অপারেটিং ম্যানুয়াল (NISPOM)](https://www.dcsa.mil/Industrial-Security/National-Industrial-Security-Program-Oversight/32-CFR-Part-117-NISPOM-Rule/)
 4. [প্রতিরক্ষা কাউন্টারইন্টেলিজেন্স অ্যান্ড সিকিউরিটি এজেন্সি (DCSA)](https://www.dcsa.mil/)
 5. [আন্তর্জাতিক অস্ত্র বাণিজ্য বিধি (ITAR)](https://www.pmddtc.state.gov/ddtc_public/ddtc_public?id=ddtc_public_portal_itar_landing)
 6. [নিয়ন্ত্রিত অশ্রেণিবদ্ধ তথ্য (CUI) রেজিস্ট্রি](https://www.archives.gov/cui)

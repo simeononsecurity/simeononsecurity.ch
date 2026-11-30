@@ -1,7 +1,7 @@
 ---
 title: "من يحدد تصنيف المعلومات ومستوى التصنيف؟"
 date: 2023-06-12
-lastmod: 2026-11-26
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: "تعرّف على الجهة التي تصنف المعلومات، وكيفية تحديد مستويات التصنيف، وكيف تعمل الإجراءات في الولايات المتحدة."
@@ -226,7 +226,7 @@ ______
 
 ### الدليل التشغيلي لبرنامج الأمن الصناعي الوطني (NISPOM)
 
-يوفر [NISPOM](https://www.dcsa.mil/is/nispom/) (وهو حالياً دليل وزارة الدفاع 5220.22-M ويجري استبداله بالجزء 117 من الباب 32 من مدونة اللوائح الاتحادية) إرشادات شاملة لحماية المعلومات المصنفة لدى متعاقدي الدفاع. ويغطي ما يلي:
+يُدوَّن [NISPOM](https://www.dcsa.mil/Industrial-Security/National-Industrial-Security-Program-Oversight/32-CFR-Part-117-NISPOM-Rule/) في 32 CFR Part 117. دخلت القاعدة حيز التنفيذ في 24 فبراير 2021، وحلّت محل DoD Manual 5220.22-M. وتحدد متطلبات حماية المعلومات المصنفة التي يحتفظ بها متعاقدو الدفاع. وتشمل القاعدة المجالات التالية:
 
 - **التصاريح الأمنية للموظفين**: إجراءات التحقيقات والبت في الأهلية.
 - **أمن المنشآت**: متطلبات الأمن المادي للمنشآت المصرح لها.
@@ -357,7 +357,7 @@ ______
 
 1. [الأمر التنفيذي 13526 - معلومات الأمن القومي المصنفة](https://obamawhitehouse.archives.gov/the-press-office/executive-order-classified-national-security-information)
 2. [مكتب الإشراف على أمن المعلومات (ISOO)](https://www.archives.gov/isoo)
-3. [الدليل التشغيلي لبرنامج الأمن الصناعي الوطني (NISPOM)](https://www.dcsa.mil/is/nispom/)
+3. [الدليل التشغيلي لبرنامج الأمن الصناعي الوطني (NISPOM)](https://www.dcsa.mil/Industrial-Security/National-Industrial-Security-Program-Oversight/32-CFR-Part-117-NISPOM-Rule/)
 4. [وكالة مكافحة التجسس والأمن الدفاعي (DCSA)](https://www.dcsa.mil/)
 5. [لوائح الاتجار الدولي بالأسلحة (ITAR)](https://www.pmddtc.state.gov/ddtc_public/ddtc_public?id=ddtc_public_portal_itar_landing)
 6. [سجل المعلومات غير المصنفة الخاضعة للرقابة (CUI)](https://www.archives.gov/cui)

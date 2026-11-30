@@ -1,7 +1,7 @@
 ---
 title: "Who Designates and Determines Classification Levels"
 date: 2023-06-12
-lastmod: 2026-05-24
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: "Learn who designates classified information, how classification levels are determined, and how the United States process works."
@@ -228,7 +228,7 @@ The order emphasizes that information shall not be classified to:
 
 ### National Industrial Security Program Operating Manual (NISPOM)
 
-The [NISPOM](https://www.dcsa.mil/is/nispom/) (currently DoD Manual 5220.22-M, being replaced by 32 CFR Part 117) provides comprehensive guidance for protecting classified information held by defense contractors. It covers:
+The [NISPOM](https://www.dcsa.mil/Industrial-Security/National-Industrial-Security-Program-Oversight/32-CFR-Part-117-NISPOM-Rule/) is codified at 32 CFR Part 117. The rule took effect on February 24, 2021, and replaced DoD Manual 5220.22-M. It sets requirements for protecting classified information held by defense contractors. The rule covers the following areas.
 
 - **Personnel security clearances**: Procedures for investigations and adjudications
 - **Facility security**: Physical security requirements for cleared facilities
@@ -361,7 +361,7 @@ For anyone working with classified information, understanding these authorities,
 
 1. [Executive Order 13526 - Classified National Security Information](https://obamawhitehouse.archives.gov/the-press-office/executive-order-classified-national-security-information)
 2. [Information Security Oversight Office (ISOO)](https://www.archives.gov/isoo)
-3. [National Industrial Security Program Operating Manual (NISPOM)](https://www.dcsa.mil/is/nispom/)
+3. [National Industrial Security Program Operating Manual (NISPOM)](https://www.dcsa.mil/Industrial-Security/National-Industrial-Security-Program-Oversight/32-CFR-Part-117-NISPOM-Rule/)
 4. [Defense Counterintelligence and Security Agency (DCSA)](https://www.dcsa.mil/)
 5. [International Traffic in Arms Regulations (ITAR)](https://www.pmddtc.state.gov/ddtc_public/ddtc_public?id=ddtc_public_portal_itar_landing)
 6. [Controlled Unclassified Information (CUI) Registry](https://www.archives.gov/cui)

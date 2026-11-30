@@ -1,7 +1,7 @@
 ---
 title: "谁指定信息是否涉密并确定密级"
 date: 2023-06-12
-lastmod: 2026-11-13
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: "了解谁指定涉密信息、密级如何确定，以及美国的信息分类流程如何运作。"
@@ -18,7 +18,7 @@ coverCaption: "信息分类为何重要"
 
 ### 简介
 
-**信息分类**是根据数据的敏感程度、未经授权披露可能造成的损害，以及所需的保护级别对数据进行分类的系统流程。组织通过指定适当的密级控制信息访问，并采取与风险相称的安全措施。那么，**谁有权指定信息是否涉密，谁又确定其密级？**本文将详细回答这些问题。
+**信息分类**是根据数据的敏感程度、未经授权披露可能造成的损害，以及所需的保护级别对数据进行分类的系统流程。组织通过指定适当的密级控制信息访问，并采取与风险相称的安全措施。那么，**谁有权指定信息是否涉密**，**谁又确定其密级？**本文将详细回答这些问题。
 
 {{< youtube id="6AAb8TXSpi8" >}}
 
@@ -128,7 +128,7 @@ Confidential是机密信息的最低级别，但未经授权披露仍可能对�
 - **行动SAP：**保护敏感军事行动。
 - **情报SAP：**保护独特的情报能力。
 
-根据[国防反情报与安全局（DCSA）](https://www.dcsa.mil/)，国防部约有150个SAP，每个计划都严格控制访问名单。
+根据[国防反情报与安全局（Defense Counterintelligence and Security Agency, DCSA）](https://www.dcsa.mil/)，国防部约有150个SAP，每个计划都严格控制访问名单。
 
 #### 敏感但未分类（SBU）和受控未分类信息（CUI）
 
@@ -228,7 +228,7 @@ ______
 
 ### 国家工业安全计划操作手册（NISPOM）
 
-[NISPOM](https://www.dcsa.mil/is/nispom/)（现为DoD Manual 5220.22-M，正在由32 CFR Part 117取代）为防务承包商所持机密信息的保护提供全面指导。内容包括：
+[NISPOM](https://www.dcsa.mil/Industrial-Security/National-Industrial-Security-Program-Oversight/32-CFR-Part-117-NISPOM-Rule/) 已编入 32 CFR Part 117。该规则于 2021 年 2 月 24 日生效，并取代了 DoD Manual 5220.22-M。它规定了防务承包商所持机密信息的保护要求。该规则涵盖以下领域：
 
 - **人员安全许可：**调查和审批程序。
 - **设施安全：**获得许可的设施须满足的物理安全要求。
@@ -343,7 +343,7 @@ ______
 
 ## 结论
 
-在美国政府各机构中，**指定信息是否涉密并确定其密级**是由原始分类权限人员（OCA）承担的一项严格受控职责。该制度主要由Executive Order 13526管辖，旨在平衡保护正当国家安全利益与通过未来解密促进政府透明度两方面的要求。
+在美国政府各机构中，**指定信息是否涉密**和**确定其密级**是由原始分类权限人员（OCA）承担的严格受控职责。该制度主要由Executive Order 13526管辖，旨在平衡保护正当国家安全利益与通过未来解密促进政府透明度两方面的要求。
 
 要点如下：
 
@@ -359,8 +359,8 @@ ______
 
 1. [第13526号行政命令《机密国家安全信息》](https://obamawhitehouse.archives.gov/the-press-office/executive-order-classified-national-security-information)
 2. [信息安全监督办公室（ISOO）](https://www.archives.gov/isoo)
-3. [国家工业安全计划操作手册（NISPOM）](https://www.dcsa.mil/is/nispom/)
-4. [国防反情报与安全局（DCSA）](https://www.dcsa.mil/)
+3. [国家工业安全计划操作手册（NISPOM）](https://www.dcsa.mil/Industrial-Security/National-Industrial-Security-Program-Oversight/32-CFR-Part-117-NISPOM-Rule/)
+4. [国防反情报与安全局（Defense Counterintelligence and Security Agency, DCSA）](https://www.dcsa.mil/)
 5. [国际武器贸易条例（ITAR）](https://www.pmddtc.state.gov/ddtc_public/ddtc_public?id=ddtc_public_portal_itar_landing)
 6. [受控非密信息（CUI）注册表](https://www.archives.gov/cui)
 7. [国家解密中心](https://www.archives.gov/declassification)

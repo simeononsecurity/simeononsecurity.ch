@@ -1,7 +1,7 @@
 ---
 title: "Quem designa e determina os níveis de classificação"
 date: 2023-06-12
-lastmod: 2026-11-26
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: "Saiba quem designa uma informação como classificada, como os níveis de classificação são determinados e como funciona o processo nos Estados Unidos."
@@ -228,7 +228,7 @@ A ordem determina que informações não devem ser classificadas para:
 
 ### Manual Operacional do Programa Nacional de Segurança Industrial (NISPOM)
 
-O [NISPOM](https://www.dcsa.mil/is/nispom/) (atualmente, o DoD Manual 5220.22-M, que está sendo substituído pelo 32 CFR Part 117) traz orientações abrangentes para proteger informações classificadas mantidas por contratados de defesa. Ele cobre:
+O [NISPOM](https://www.dcsa.mil/Industrial-Security/National-Industrial-Security-Program-Oversight/32-CFR-Part-117-NISPOM-Rule/) está codificado no 32 CFR Part 117. A regra entrou em vigor em 24 de fevereiro de 2021 e substituiu o DoD Manual 5220.22-M. Ela estabelece requisitos para proteger informações classificadas mantidas por contratados de defesa. A regra abrange as seguintes áreas:
 
 - **Credenciais de segurança de pessoal**: Procedimentos de investigação e adjudicação
 - **Segurança de instalações**: Requisitos de segurança física de instalações credenciadas
@@ -359,7 +359,7 @@ Para todos que trabalham com informações classificadas, entender essas autorid
 
 1. [Ordem Executiva 13526 - Informações Classificadas de Segurança Nacional](https://obamawhitehouse.archives.gov/the-press-office/executive-order-classified-national-security-information)
 2. [Information Security Oversight Office (ISOO), Escritório de Supervisão da Segurança da Informação](https://www.archives.gov/isoo)
-3. [Manual Operacional do Programa Nacional de Segurança Industrial (NISPOM)](https://www.dcsa.mil/is/nispom/)
+3. [Manual Operacional do Programa Nacional de Segurança Industrial (NISPOM)](https://www.dcsa.mil/Industrial-Security/National-Industrial-Security-Program-Oversight/32-CFR-Part-117-NISPOM-Rule/)
 4. [Defense Counterintelligence and Security Agency (DCSA), Agência de Contrainteligência e Segurança de Defesa](https://www.dcsa.mil/)
 5. [Regulamentação Internacional sobre o Tráfego de Armas (ITAR)](https://www.pmddtc.state.gov/ddtc_public/ddtc_public?id=ddtc_public_portal_itar_landing)
 6. [Registro de Informações Não Classificadas Controladas (CUI)](https://www.archives.gov/cui)

@@ -1,7 +1,7 @@
 ---
 title: "ਜਾਣਕਾਰੀ ਦਾ ਵਰਗੀਕਰਨ ਅਤੇ ਪੱਧਰ ਕੌਣ ਤੈਅ ਕਰਦਾ ਹੈ"
 date: 2023-06-12
-lastmod: 2026-11-26
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: "ਜਾਣੋ ਕਿ ਵਰਗੀਕ੍ਰਿਤ ਜਾਣਕਾਰੀ ਕੌਣ ਤੈਅ ਕਰਦਾ ਹੈ, ਵਰਗੀਕਰਨ ਦੇ ਪੱਧਰ ਕਿਵੇਂ ਨਿਰਧਾਰਤ ਹੁੰਦੇ ਹਨ ਅਤੇ ਸੰਯੁਕਤ ਰਾਜ ਵਿੱਚ ਇਹ ਪ੍ਰਕਿਰਿਆ ਕਿਵੇਂ ਚੱਲਦੀ ਹੈ।"
@@ -228,7 +228,7 @@ ______
 
 ### ਨੈਸ਼ਨਲ ਇੰਡਸਟਰੀਅਲ ਸਿਕਿਉਰਟੀ ਪ੍ਰੋਗਰਾਮ ਓਪਰੇਟਿੰਗ ਮੈਨੂਅਲ (NISPOM)
 
-[NISPOM](https://www.dcsa.mil/is/nispom/) (ਮੌਜੂਦਾ DoD Manual 5220.22-M, ਜਿਸਦੀ ਥਾਂ 32 CFR Part 117 ਲੈ ਰਿਹਾ ਹੈ) ਰੱਖਿਆ ਠੇਕੇਦਾਰਾਂ ਕੋਲ ਮੌਜੂਦ ਵਰਗੀਕ੍ਰਿਤ ਜਾਣਕਾਰੀ ਦੀ ਰੱਖਿਆ ਲਈ ਵਿਸਤ੍ਰਿਤ ਦਿਸ਼ਾ-ਨਿਰਦੇਸ਼ ਦਿੰਦਾ ਹੈ। ਇਸ ਵਿੱਚ ਸ਼ਾਮਲ ਹੈ:
+[NISPOM](https://www.dcsa.mil/Industrial-Security/National-Industrial-Security-Program-Oversight/32-CFR-Part-117-NISPOM-Rule/) ਨੂੰ 32 CFR Part 117 ਵਿੱਚ ਸੰਹਿਤਾਬੱਧ ਕੀਤਾ ਗਿਆ ਹੈ। ਇਹ ਨਿਯਮ 24 ਫ਼ਰਵਰੀ 2021 ਨੂੰ ਲਾਗੂ ਹੋਇਆ ਅਤੇ ਇਸ ਨੇ DoD Manual 5220.22-M ਦੀ ਥਾਂ ਲਈ। ਇਹ ਰੱਖਿਆ ਠੇਕੇਦਾਰਾਂ ਕੋਲ ਮੌਜੂਦ ਵਰਗੀਕ੍ਰਿਤ ਜਾਣਕਾਰੀ ਦੀ ਰੱਖਿਆ ਲਈ ਲੋੜਾਂ ਨਿਰਧਾਰਤ ਕਰਦਾ ਹੈ। ਨਿਯਮ ਵਿੱਚ ਹੇਠਲੇ ਖੇਤਰ ਸ਼ਾਮਲ ਹਨ:
 
 - **ਕਰਮਚਾਰੀ ਸੁਰੱਖਿਆ ਮਨਜ਼ੂਰੀਆਂ**: ਜਾਂਚ ਅਤੇ ਫੈਸਲੇ ਦੀਆਂ ਪ੍ਰਕਿਰਿਆਵਾਂ
 - **ਸਥਾਨ ਦੀ ਸੁਰੱਖਿਆ**: ਮਨਜ਼ੂਰਸ਼ੁਦਾ ਥਾਵਾਂ ਲਈ ਭੌਤਿਕ ਸੁਰੱਖਿਆ ਦੀਆਂ ਲੋੜਾਂ
@@ -359,7 +359,7 @@ ______
 
 1. [ਕਾਰਜਕਾਰੀ ਹੁਕਮ 13526 - ਵਰਗੀਕ੍ਰਿਤ ਰਾਸ਼ਟਰੀ ਸੁਰੱਖਿਆ ਜਾਣਕਾਰੀ](https://obamawhitehouse.archives.gov/the-press-office/executive-order-classified-national-security-information)
 2. [ਜਾਣਕਾਰੀ ਸੁਰੱਖਿਆ ਨਿਗਰਾਨੀ ਦਫ਼ਤਰ (ISOO)](https://www.archives.gov/isoo)
-3. [ਨੈਸ਼ਨਲ ਇੰਡਸਟਰੀਅਲ ਸਿਕਿਉਰਟੀ ਪ੍ਰੋਗਰਾਮ ਓਪਰੇਟਿੰਗ ਮੈਨੂਅਲ (NISPOM)](https://www.dcsa.mil/is/nispom/)
+3. [ਨੈਸ਼ਨਲ ਇੰਡਸਟਰੀਅਲ ਸਿਕਿਉਰਟੀ ਪ੍ਰੋਗਰਾਮ ਓਪਰੇਟਿੰਗ ਮੈਨੂਅਲ (NISPOM)](https://www.dcsa.mil/Industrial-Security/National-Industrial-Security-Program-Oversight/32-CFR-Part-117-NISPOM-Rule/)
 4. [ਰੱਖਿਆ ਵਿਰੋਧੀ-ਖੁਫੀਆ ਅਤੇ ਸੁਰੱਖਿਆ ਏਜੰਸੀ (DCSA)](https://www.dcsa.mil/)
 5. [ਅੰਤਰਰਾਸ਼ਟਰੀ ਹਥਿਆਰ ਵਪਾਰ ਨਿਯਮ (ITAR)](https://www.pmddtc.state.gov/ddtc_public/ddtc_public?id=ddtc_public_portal_itar_landing)
 6. [ਨਿਯੰਤਰਿਤ ਅਣਵਰਗੀਕ੍ਰਿਤ ਜਾਣਕਾਰੀ (CUI) ਰਜਿਸਟਰੀ](https://www.archives.gov/cui)

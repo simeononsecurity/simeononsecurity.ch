@@ -1,12 +1,12 @@
 ---
 title: "Informatieclassificatie begrijpen: Wie bepaalt en wijst rubriceringsniveaus toe"
 date: 2023-06-12
-lastmod: 2026-11-14
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: "Leer over het proces van informatieclassificatie, inclusief wie rubriceringsniveaus aanwijst en toewijst, en het belang van het naleven van overheidsvoorschriften."
 genre: ["Informatiebeveiliging", "Classificatie van gegevens", "Overheidsvoorschriften", "Nationale Veiligheid", "Gegevensbescherming", "Privacy van gegevens", "Veiligheidsmaatregelen", "Geclassificeerde informatie", "Toegangscontrole", "Gevoeligheid van gegevens"]
-tags: ["informatieclassificatie", "classificatieniveaus aanwijzen", "classificatie-instantie", "informatiebeveiliging", "overheidsvoorschriften", "nationale veiligheid", "gegevensbescherming", "gegevensprivacy", "veiligheidsmaatregelen", "gerubriceerde informatie", "toegangscontrole", "datagevoeligheid", "classificatieproces", "classificatieniveaus", "oorspronkelijke classificatieautoriteit", "topgeheime classificatie", "geheime classificatie", "vertrouwelijke classificatie", "beperkte classificatie", "informatiegevoeligheid", "veiligheidsmachtiging", "need-to-know basis", "classificatiemarkeringen", "derubriceringsproces", "Uitvoeringsbevel 13526", "NISPOM", "ITAR"]
+tags: ["informatieclassificatie", "classificatieniveaus aanwijzen", "classificatie-instantie", "informatiebeveiliging", "overheidsvoorschriften", "nationale veiligheid", "gegevensbescherming", "gegevensprivacy", "veiligheidsmaatregelen", "gerubriceerde informatie", "toegangscontrole", "datagevoeligheid", "classificatieproces", "classificatieniveaus", "oorspronkelijke classificatieautoriteit", "topgeheime classificatie", "geheime classificatie", "vertrouwelijke classificatie", "beperkte classificatie", "informatiegevoeligheid", "veiligheidsmachtiging", "need-to-know basis", "classificatiemarkeringen", "derubriceringsproces", "Uitvoeringsbevel 13526", "NISPOM", "ITAR", "afgeleide rubricering", "OCA-bevoegdheid", "aanwijzing van rubricering"]
 cover: "/img/cover/An_image_depicting_a_person_with_a_magnifying_glass_analyzi.webp"
 coverAlt: "Een afbeelding van een persoon met een vergrootglas die geheime documenten analyseert en een slotsymbool op de achtergrond."
 coverCaption: "De geheimen ontsluieren: Het belang van informatieclassificatie"
@@ -18,81 +18,331 @@ Het rubriceren van informatie speelt een cruciale rol bij het beschermen van gev
 
 ### Inleiding
 
-**Informatieclassificatie** is het proces waarbij gegevens worden gecategoriseerd op basis van de mate van gevoeligheid, de potentiële schade als gevolg van ongeautoriseerde openbaarmaking en het vereiste beschermingsniveau. Door een rubriceringsniveau toe te kennen, kunnen organisaties de toegang tot informatie controleren en de juiste beveiligingsmaatregelen implementeren. Maar wie heeft de bevoegdheid om aan te geven of informatie geclassificeerd is en om de rubriceringsgraad te bepalen? Laten we dat eens uitzoeken.
+**Informatieclassificatie** is het proces waarbij gegevens worden gecategoriseerd op basis van de mate van gevoeligheid, de potentiële schade als gevolg van ongeautoriseerde openbaarmaking en het vereiste beschermingsniveau. Door een rubriceringsniveau toe te kennen, kunnen organisaties de toegang tot informatie controleren en de juiste beveiligingsmaatregelen implementeren. Maar **wie mag bepalen of informatie geclassificeerd is** en **wie stelt de rubriceringsgraad vast**? Laten we dat eens uitzoeken.
 
 {{< youtube id="6AAb8TXSpi8" >}}
 
-### Indelingsautoriteit
+## Wie bepaalt of informatie gerubriceerd is?
 
-De **rubriceringsinstantie** is verantwoordelijk voor het bepalen of informatie gerubriceerd is en voor het vaststellen van de rubriceringsgraad. Deze autoriteit kan variëren afhankelijk van de context en het type informatie. In de Verenigde Staten is de **Original Classification Authority (OCA)** vaak verantwoordelijk voor het rubriceren van informatie met betrekking tot de nationale veiligheid.
+De bevoegdheid om **te bepalen of informatie als geclassificeerd wordt aangewezen** ligt bij specifieke personen die de **Original Classification Authority (OCA)** hebben gekregen. Uitvoeringsbevelen en overheidsrichtlijnen bepalen formeel wie deze bevoegdheid mag uitoefenen.
+
+### Oorspronkelijke classificatiebevoegdheid (OCA)
+
+De rubriceringsinstantie is verantwoordelijk voor het aanwijzen of informatie geclassificeerd is en voor het vaststellen van de rubriceringsgraad. Deze autoriteit kan variëren afhankelijk van de context en het type informatie. In de Verenigde Staten is de **Original Classification Authority (OCA)** vaak verantwoordelijk voor het rubriceren van informatie met betrekking tot de nationale veiligheid.
 
 De OCA is een persoon die gemachtigd is door een uitvoerend bevel of een richtlijn van de overheid om informatie te rubriceren in het belang van de nationale veiligheid. Deze bevoegdheid wordt verleend op basis van hun rol, expertise en de noodzaak om op de hoogte te zijn. Een hoge militaire functionaris kan bijvoorbeeld worden aangewezen als de OCA voor het classificeren van gevoelige militaire inlichtingen.
 
-Als OCA hebben ze de cruciale taak om **classificatiemarkeringen** aan te brengen op documenten of elektronische bestanden om het vereiste beschermingsniveau aan te geven. Deze markeringen kunnen bestaan uit labels zoals **"Top Secret", "Secret", ** of **"Confidential" **. De rubriceringsinstantie zorgt ervoor dat de informatie op de juiste manier wordt beschermd en alleen toegankelijk is voor bevoegde personen met de benodigde veiligheidsmachtiging en need-to-know.
+**Belangrijke kenmerken van OCA's zijn:**
 
-De OCA kan bijvoorbeeld een gedetailleerd militair operatieplan classificeren als **"Top Secret"** om te voorkomen dat het openbaar wordt gemaakt, aangezien ongeoorloofde openbaarmaking ernstige gevolgen kan hebben voor de nationale veiligheid. De rol van de classificatieautoriteit is van vitaal belang bij het beschermen van gevoelige informatie en het voorkomen van potentiële bedreigingen voor het land.
+- **Bevoegdheid van de president:** De president heeft de hoogste rubriceringsbevoegdheid en kan alle informatie rubriceren of derubriceren.
+- **Leiders van instanties:** Directeuren van grote overheidsinstanties, zoals de minister van Defensie, de minister van Buitenlandse Zaken en de CIA-directeur, zijn doorgaans als OCA aangewezen.
+- **Gedelegeerde functionarissen:** Hogere functionarissen aan wie het hoofd van een instantie de OCA-bevoegdheid formeel heeft gedelegeerd.
+- **Opleidingsvereisten:** OCA's volgen gespecialiseerde training over rubriceringsprincipes, procedures en de juiste toepassing van classificatieniveaus.
 
-Om meer te weten te komen over de classificatieautoriteit en haar verantwoordelijkheden, kun je de officiële documentatie raadplegen, zoals **Executive Order 13526** van de Amerikaanse overheid, waarin de principes en richtlijnen voor het classificeren van nationale veiligheidsinformatie staan beschreven.
+OCA's hebben als cruciale taak om rubriceringsmarkeringen op documenten of elektronische bestanden aan te brengen en zo het vereiste beschermingsniveau aan te geven. Die markeringen kunnen labels bevatten zoals "Top Secret", "Secret" of "Confidential". Alleen bevoegde personen met de vereiste veiligheidsmachtiging en need-to-know krijgen toegang.
 
-### Classificatieniveaus
+De OCA kan bijvoorbeeld een gedetailleerd militair operatieplan classificeren als "Top Secret" om te voorkomen dat het openbaar wordt gemaakt, aangezien ongeoorloofde openbaarmaking ernstige gevolgen kan hebben voor de nationale veiligheid. De rol van de classificatieautoriteit is van vitaal belang bij het beschermen van gevoelige informatie en het voorkomen van potentiële bedreigingen voor het land.
 
-De rubricering van informatie wordt gewoonlijk onderverdeeld in verschillende niveaus, die elk de mate van gevoeligheid en bescherming aangeven die vereist is. De specifieke rubriceringsniveaus kunnen per land en organisatie verschillen. Laten we eens kijken naar enkele veelgebruikte rubriceringsniveaus:
+Om meer te weten te komen over de classificatieautoriteit en haar verantwoordelijkheden, kun je de officiële documentatie raadplegen, zoals [Executive Order 13526](https://obamawhitehouse.archives.gov/the-press-office/executive-order-classified-national-security-information) van de Amerikaanse overheid, waarin de principes en richtlijnen voor het classificeren van nationale veiligheidsinformatie staan beschreven.
 
-1. **Top Secret**: Dit is de hoogste rubriceringsgraad en wordt gebruikt voor informatie waarvan openbaarmaking uitzonderlijk ernstige schade kan toebrengen aan de nationale veiligheid of lopende operaties in gevaar kan brengen.
-2. **Secret**: Dit niveau wordt gebruikt voor informatie die, indien onthuld, ernstige schade kan toebrengen aan de nationale veiligheid of lopende operaties in gevaar kan brengen.
-3. **Vertrouwelijk**: Vertrouwelijke informatie waarvan bij onthulling redelijkerwijs kan worden verwacht dat het schade toebrengt aan de nationale veiligheid of overheidsbelangen schaadt.
-4. **Restricted**: Dit rubriceringsniveau wordt gebruikt voor informatie die bescherming vereist vanwege privacy, eigendomsrecht of andere gevoeligheden, maar die niet onder hogere rubriceringsniveaus valt.
+### Afgeleide rubricering
 
-Deze rubriceringsniveaus zijn hiërarchisch, waarbij elk volgend niveau een lagere graad van gevoeligheid en beschermingsvereisten aangeeft.
+Terwijl OCA's **oorspronkelijke** rubriceringsbesluiten nemen, voeren veel meer overheidsmedewerkers en contractanten **afgeleide rubricering** uit. Zij nemen bestaande geheime informatie op in nieuw materiaal, parafraseren of herformuleren die, en brengen de markeringen van de bron aan. Dit proces heet **afgeleide rubricering**.
 
-### Classificatieniveaus
+- **Afgeleide rubriceerders beslissen niet of informatie gerubriceerd moet worden.** Zij passen bestaande rubriceringsbesluiten toe.
+- Zij volgen formele training over afgeleide rubricering.
+- Zij nemen rubriceringsmarkeringen over en vermelden bronnen correct.
 
-Informatieclassificatie houdt in dat gegevens worden ingedeeld in verschillende **classificatieniveaus** op basis van hun gevoeligheid en vereiste bescherming. Hoewel de specifieke rubriceringsniveaus per land en organisatie kunnen verschillen, zijn hier enkele veelgebruikte voorbeelden:
+Volgens het [Information Security Oversight Office (ISOO)](https://www.archives.gov/isoo) zijn er ongeveer 1,3 miljoen afgeleide rubriceerders bij de Amerikaanse overheid, tegenover ongeveer 2.000 OCA's.
 
-1. **Top Secret**: Dit is de hoogste rubriceringsgraad en wordt toegekend aan informatie waarvan openbaarmaking kan leiden tot **uitzonderlijk ernstige schade** aan de nationale veiligheid of lopende operaties. Voorbeelden van topgeheime informatie zijn **kernwapenontwerpen**, **inlichtingenbronnen** en **hooggevoelige militaire plannen**.
+## Wie bepaalt de rubriceringsgraad?
 
-2. **Secret**: De rubriceringsgraad geheim wordt gebruikt voor informatie die, indien onthuld, **ernstige schade** kan toebrengen aan de nationale veiligheid of lopende operaties in gevaar kan brengen. Voorbeelden van geheime informatie zijn **inlichtingenrapporten**, **versleutelingsalgoritmen** en **ontwerpen van geavanceerde wapensystemen**.
+De OCA die informatie als gerubriceerd aanwijst, bepaalt ook de graad. De OCA beoordeelt de **mogelijke schade voor de nationale veiligheid** die redelijkerwijs kan ontstaan door onbevoegde openbaarmaking, volgens Executive Order 13526.
 
-3. **Vertrouwelijk**: Van informatie die als vertrouwelijk is geclassificeerd, kan bij openbaarmaking redelijkerwijs worden verwacht dat deze **schade** toebrengt aan de nationale veiligheid of overheidsbelangen schaadt. Voorbeelden van vertrouwelijke informatie zijn **wetshandhavingstactieken**, **gevoelige diplomatieke kabels** en **financiële gegevens met betrekking tot overheidsoperaties**.
+### Criteria voor de rubriceringsgraad
 
-4. **Gevoelig maar niet geclassificeerd (SBU)**: SBU-informatie verwijst naar gevoelige informatie die niet voldoet aan de criteria voor rubricering maar toch bescherming vereist tegen ongeoorloofde openbaarmaking. Het omvat informatie zoals **persoonlijk identificeerbare informatie (PII)**, **bedrijfsgegevens** of **wetshandhavingstechnieken**.
+Bij het bepalen van het juiste niveau moet de OCA de **mogelijke schade aan de nationale veiligheid** beoordelen die redelijkerwijs door onbevoegde openbaarmaking kan ontstaan. Executive Order 13526 definieert de niveaus als volgt:
 
-5. **Voor officieel gebruik (FOUO)**: FOUO is een aanduiding die gebruikt wordt voor informatie die, hoewel niet-gerubriceerd, bescherming vereist en alleen bedoeld is voor officieel gebruik. Het omvat informatie die, indien vrijgegeven, **schadelijk** kan zijn voor personen, overheidsinstanties of commerciële belangen. Voorbeelden van FOUO-informatie zijn **voorbeslissingsdocumenten**, **aanbestedingsgevoelige gegevens** en **gevoelige onderzoeksresultaten**.
+#### Top Secret
 
-6. **Ongerubriceerd**: Niet-geclassificeerde informatie is niet gerubriceerd en vereist geen specifieke beschermingsmaatregelen vanwege de gevoeligheid. Het is echter nog steeds essentieel om zorgvuldig en discreet om te gaan met niet-gerubriceerde informatie om de privacy te beschermen en ongeautoriseerde openbaarmaking te voorkomen.
+Deze graad geldt wanneer openbaarmaking naar verwachting **uitzonderlijk ernstige schade** aan de nationale veiligheid veroorzaakt. Voorbeelden zijn:
 
-Deze rubriceringsniveaus vormen een hiërarchie, waarbij elk volgend niveau een **lagere graad van gevoeligheid** en bijbehorende beschermingseisen aangeeft. Het is van cruciaal belang dat organisaties en personen de juiste verwerkings- en beschermingsmaatregelen die bij elk rubriceringsniveau horen begrijpen en naleven om de integriteit en veiligheid van de informatie te handhaven.
+- **Ontwerpen en specificaties van kernwapens:** Technische gegevens over kernkoppen, opbrengstberekeningen en inzetsystemen.
+- **Inlichtingenbronnen en -methoden:** Identiteiten van menselijke bronnen in vijandige landen of technische mogelijkheden van satellietverkenning.
+- **Oorlogsplannen:** Operationele plannen voor mogelijke conflicten, met troepenbewegingen, doellijsten en strategische doelen.
+- **Cryptografische systemen:** Geavanceerde versleutelingsalgoritmen voor beveiligde communicatie van militaire en inlichtingendiensten.
+- **Geheime actieprogramma's:** Speciale CIA- of militaire operaties waarvan de betrokkenheid niet wordt bevestigd.
 
-Om meer inzicht te krijgen in de rubriceringsniveaus en de bijbehorende richtlijnen, kunt u de **overheidsverordeningen** en **classificatiehandleidingen** raadplegen die door de respectieve autoriteiten worden verstrekt, zoals de **National Industrial Security Program Operating Manual (NISPOM)** of soortgelijke documenten die relevant zijn voor uw land of organisatie.
+Het compromitteren van Top Secret-informatie heeft in het verleden tot ernstige incidenten geleid. Onbevoegde openbaarmaking van gegevens over kernwapens aan buitenlandse tegenstanders zou bijvoorbeeld het strategisch evenwicht ingrijpend veranderen en proliferatie kunnen veroorzaken.
 
-### Overheidsvoorschriften
+#### Secret
 
-Informatieclassificatie is onderworpen aan verschillende **overheidsvoorschriften en richtlijnen** om consistentie en naleving van beveiligingspraktijken te waarborgen. Deze voorschriften spelen een cruciale rol bij het vaststellen van een kader voor het rubriceren, beveiligen en derubriceren van gevoelige informatie. Hier volgen enkele opmerkelijke voorschriften in deze context:
+Deze graad geldt wanneer openbaarmaking naar verwachting **ernstige schade** veroorzaakt. Voorbeelden zijn:
 
-- **Executive Order 13526**: Dit **uitvoerend bevel**, uitgevaardigd door de president van de Verenigde Staten, stelt het kader vast voor het rubriceren, beveiligen en derubriceren van **nationale veiligheidsinformatie**. Het geeft richtlijnen voor classificatieautoriteiten en schetst de criteria voor het bepalen van de classificatieniveaus.
+- **Inlichtingenrapporten:** Afgeronde beoordelingen van buitenlandse militaire capaciteiten, terroristische organisaties of geopolitieke ontwikkelingen.
+- **Gegevens over militaire paraatheid:** Informatie over de inzetstatus van eenheden, materieelcapaciteiten en operationele paraatheid.
+- **Details van geavanceerde wapensystemen:** Niet-openbare specificaties van gevechtsvliegtuigen, raketafweer of marineschepen.
+- **Diplomatieke berichten:** Gevoelige communicatie tussen Amerikaanse ambassades en het ministerie van Buitenlandse Zaken over onderhandelingen of buitenlandse leiders.
+- **Contraspionageoperaties:** Informatie over lopende onderzoeken naar buitenlandse spionage.
 
-- **National Industrial Security Program Operating Manual (NISPOM)**: Het **NISPOM** biedt uitgebreide richtlijnen voor de bescherming van **gerubriceerde informatie** in het bezit van contractanten die met de Amerikaanse overheid werken. Het behandelt verschillende aspecten zoals personeelsbeveiliging, fysieke beveiliging en informatiebeveiligingsmaatregelen om de juiste behandeling en bescherming van gerubriceerde gegevens te garanderen.
+Openbaarmaking van Secret-informatie kan militaire operaties, inlichtingenverzameling, diplomatieke relaties of contraspionage ernstig schaden.
 
-- **International Traffic in Arms Regulations (ITAR)**: ITAR is een reeks **voorschriften** die de export en tijdelijke import van defensieartikelen en -diensten, waaronder **gerubriceerde gegevens**, controleren om de nationale veiligheid te beschermen. Het legt strenge eisen op aan personen en organisaties die betrokken zijn bij de defensie-industrie om de ongeoorloofde bekendmaking of overdracht van gevoelige informatie aan buitenlandse entiteiten te voorkomen.
+#### Confidential
 
-Door deze voorschriften na te leven, kunnen organisaties en personen die betrokken zijn bij de verwerking van geclassificeerde informatie ervoor zorgen dat de juiste procedures worden gevolgd en dat de nodige beveiligingsmaatregelen worden genomen om gevoelige gegevens te beschermen. Niet-naleving van deze voorschriften kan ernstige gevolgen hebben, waaronder juridische sancties en schade aan de nationale veiligheid.
+Deze graad geldt wanneer openbaarmaking naar verwachting **schade** veroorzaakt. Voorbeelden zijn:
 
-Raadpleeg voor meer informatie over deze voorschriften en de bijbehorende eisen de officiële documentatie en bronnen van de bevoegde instanties. U vindt de **Executive Order 13526** op de website van de [Official Gazette of the United States](https://obamawhitehouse.archives.gov/the-press-office/executive-order-classified-national-security-information), de **NISPOM** op de website van de [Defense Counterintelligence and Security Agency (DCSA)](https://www.dcsa.mil/) en uitgebreide informatie over **ITAR** op de website van het [U.S. Department of State](https://www.pmddtc.state.gov/ddtc_public/ddtc_public?id=ddtc_public_portal_itar_landing).
+- **Tactieken voor wetshandhaving:** Specifieke procedures voor toezicht, arrestaties of onderzoeken door federale instanties.
+- **Begrotingsgegevens:** Gedetailleerde budgetten van geheime programma's die prioriteiten of capaciteiten kunnen onthullen.
+- **Technische handleidingen:** Niet-geclassificeerde apparatuur met geheime gebruiksprocedures of beperkingen.
+- **Personeelsbeveiligingsinformatie:** Dossiers van veiligheidsonderzoeken of resultaten van antecedentenonderzoek.
+- **Diplomatieke onderhandelingsposities:** Vroege onderhandelingsposities over internationale overeenkomsten, voordat ze openbaar zijn.
+
+Confidential is de laagste graad voor geheime informatie, maar onbevoegde openbaarmaking kan nog steeds aantoonbare schade toebrengen aan de nationale veiligheid, wetshandhaving of diplomatieke relaties.
+
+### Aanvullende beschermingscategorieën
+
+#### Sensitive Compartmented Information (SCI)
+
+**SCI** omvat geheime informatie over inlichtingenbronnen, methoden of analyses die binnen formele toegangscontroles moet worden behandeld. SCI is zelf geen rubriceringsgraad, maar een extra controlelaag voor Top Secret-informatie. Voorbeelden zijn:
+
+- SIGINT-compartimenten (inlichtingen uit signalen)
+- HUMINT-compartimenten (inlichtingen uit menselijke bronnen)
+- Analyse van beeldinlichtingen
+- Speciale inlichtingenprogramma's
+
+Toegang vereist een Top Secret-machtiging, aanvullende beoordeling en toelating tot specifieke compartimenten op basis van need-to-know.
+
+#### Special Access Programs (SAP)
+
+**SAP's** voegen beveiligingsmaatregelen toe boven op de vereisten van het rubriceringsniveau. Ze beschermen specifieke programma's en technologieën die uitzonderlijke bescherming nodig hebben. Typen zijn:
+
+- **SAP's voor verwerving:** Beschermen de ontwikkeling van geavanceerde wapensystemen.
+- **Operationele SAP's:** Beschermen gevoelige militaire operaties.
+- **Inlichtingen-SAP's:** Beschermen unieke inlichtingencapaciteiten.
+
+Volgens de [Defense Counterintelligence and Security Agency (DCSA)](https://www.dcsa.mil/) zijn er ongeveer 150 SAP's bij het ministerie van Defensie, elk met strikt beheerde toegangsregisters.
+
+#### Sensitive But Unclassified (SBU) en Controlled Unclassified Information (CUI)
+
+Niet alle gevoelige informatie voldoet aan de criteria voor rubricering. **Controlled Unclassified Information (CUI)** is een gestandaardiseerd kader dat oude markeringen zoals "For Official Use Only (FOUO)" en "Sensitive But Unclassified (SBU)" vervangt.
+
+**CUI-categorieën** omvatten:
+
+- **Gevoelige informatie over wetshandhaving:** Informatie die onderzoeken kan schaden.
+- **Persoonlijk identificeerbare informatie (PII):** Burgerservicenummers, medische dossiers en financiële gegevens.
+- **Aanbestedingsgevoelige informatie:** Bedrijfsinformatie of gegevens voor bronselectie.
+- **Informatie onder exportcontrole:** Technische gegevens die onder exportregels vallen.
+- **Privacy-informatie:** Informatie die door de Privacy Act wordt beschermd.
+
+Het door National Archives beheerde [CUI-register](https://www.archives.gov/cui) bevat de gezaghebbende lijst van CUI-categorieën en de bijbehorende procedures.
+
+## Het rubriceringsproces in vijf stappen
+
+Om te begrijpen **wie informatie als geclassificeerd aanwijst**, bekijken we het volledige rubriceringsproces:
+
+### Stap 1: Informatie ontstaat of wordt ontdekt
+
+Geclassificeerde informatie kan uit verschillende bronnen komen:
+
+- Inlichtingenverzamelingsactiviteiten
+- Militaire operaties en planning
+- Ontwikkeling van wapensystemen
+- Diplomatieke communicatie
+- Wetenschappelijk onderzoek met gevolgen voor de nationale veiligheid
+
+### Stap 2: De rubricering bepalen
+
+Een **Original Classification Authority (OCA)** beoordeelt de informatie en bepaalt:
+
+1. **Moet de informatie worden gerubriceerd?** Zou onbevoegde openbaarmaking schade toebrengen aan de nationale veiligheid?
+2. **Welke rubriceringsgraad past?** Top Secret, Secret of Confidential, afhankelijk van de mogelijke schade.
+3. **Wat is de reden voor rubricering?** Welke categorie uit EO 13526 rechtvaardigt dit, bijvoorbeeld militaire plannen, inlichtingenbronnen en -methoden of informatie van een buitenlandse overheid?
+4. **Hoe lang geldt de rubricering?** Wanneer moet de informatie worden vrijgegeven of opnieuw worden beoordeeld?
+
+### Stap 3: Markeren en verspreiden
+
+Na rubricering moeten gegevens **correct worden gemarkeerd** volgens de procedures in de [gids voor markering van geclassificeerde nationale veiligheidsinformatie](https://www.archives.gov/isoo/policy-documents/cnsi-marking-guide.html).
+
+Belangrijke markeringen zijn:
+
+- **Algemene rubriceringsgraad** (TOP SECRET, SECRET of CONFIDENTIAL)
+- **Rubriceringsbevoegdheid:** Naam en functie van de OCA
+- **Reden voor rubricering:** Verwijzing naar een categorie uit EO 13526
+- **Instructies voor derubricering:** Datum, gebeurtenis of uitzondering
+- **Markeringen per onderdeel:** Rubricering van afzonderlijke alinea's of secties
+- **Verspreidingsbeperkingen:** Beperking van toegang, bijvoorbeeld NOFORN of ORCON
+
+### Stap 4: Toegang beheren
+
+Toegang tot geclassificeerde informatie is uitsluitend toegestaan aan personen die:
+
+- Een passende **veiligheidsmachtiging** op het vereiste of een hoger niveau hebben
+- Een aangetoonde **need-to-know** hebben voor de specifieke informatie
+- De juiste **veiligheidsbriefing** en training hebben gevolgd
+- Werken in een **behoorlijk geaccrediteerde installatie**
+
+Het [need-to-know-principe](https://www.dcsa.mil/is/clearanceprocess/) is fundamenteel. Zelfs personen met een Top Secret-machtiging krijgen niet automatisch toegang tot alle informatie op dat niveau. Toegang blijft beperkt tot wat nodig is voor het werk.
+
+### Stap 5: Declassificatie herzien
+
+Executive Order 13526 vereist periodieke beoordeling van geheime informatie op mogelijke derubricering. De meeste documenten bevatten:
+
+- **Automatische derubriceringsdatums:** Gewoonlijk 25 jaar na de rubriceringsdatum
+- **Derubricering op basis van een gebeurtenis:** Gekoppeld aan een gebeurtenis, zoals het einde van een militaire operatie
+- **Uitzonderingen:** Informatie die door de uitzonderlijke gevoeligheid niet automatisch wordt vrijgegeven
+
+Het [National Declassification Center](https://www.archives.gov/declassification) van National Archives coördineert de derubricering binnen de overheid.
+
+## Overheidsvoorschriften en naleving
+
+Een uitgebreid regelgevend kader moet zorgen voor consistente rubricering, bescherming van gevoelige informatie en passende derubriceringsprocedures.
+
+### Executive Order 13526: Classified National Security Information
+
+[Executive Order 13526](https://obamawhitehouse.archives.gov/the-press-office/executive-order-classified-national-security-information), ondertekend door president Barack Obama op 29 december 2009, is de huidige grondslag voor rubricering van nationale veiligheidsinformatie. Het verving eerdere uitvoeringsbevelen en stelde het volgende vast:
+
+- **Uniforme normen** voor rubricering, bescherming en derubricering
+- Procedures voor het aanwijzen van **Original Classification Authority**
+- **Rubriceringscategorieën:** acht categorieën informatie die kunnen worden gerubriceerd
+- Processen voor **automatische derubricering** van permanente historische documenten
+- Hervormingen tegen **overrubricering**
+
+Het bevel bepaalt dat informatie niet mag worden gerubriceerd om:
+
+- Schendingen van de wet of inefficiëntie te verbergen
+- Schaamte te voorkomen
+- Concurrentie te beperken
+- Openbaarmaking te voorkomen of uit te stellen van informatie die geen bescherming vereist
+
+### National Industrial Security Program Operating Manual (NISPOM)
+
+De [NISPOM](https://www.dcsa.mil/Industrial-Security/National-Industrial-Security-Program-Oversight/32-CFR-Part-117-NISPOM-Rule/) is vastgelegd in 32 CFR Part 117. De regeling trad op 24 februari 2021 in werking en verving DoD Manual 5220.22-M. De regeling stelt eisen aan de bescherming van geheime informatie die defensiecontractanten beheren. De regeling behandelt de volgende gebieden:
+
+- **Veiligheidsmachtigingen voor personeel:** Procedures voor onderzoek en beoordeling
+- **Beveiliging van locaties:** Fysieke beveiligingseisen voor locaties met toegangsbevoegdheid
+- **Beveiliging van informatiesystemen:** Technische maatregelen voor geclassificeerde computernetwerken
+- **Beheer van geclassificeerde contracten:** Procedures voor contracten met geheime informatie
+- **Zelfinspectieprogramma's:** Toezichtseisen voor contractanten
+
+Volgens DCSA-cijfers heeft de NISPOM gevolgen voor ongeveer 13.000 beveiligde locaties van contractanten en meer dan een miljoen medewerkers met een machtiging.
+
+### International Traffic in Arms Regulations (ITAR)
+
+[ITAR](https://www.pmddtc.state.gov/ddtc_public/ddtc_public?id=ddtc_public_portal_itar_landing), beheerd door het Amerikaanse ministerie van Buitenlandse Zaken, regelt de export van defensieartikelen en -diensten. ITAR richt zich niet uitsluitend op geclassificeerde informatie, maar:
+
+- Beperkt de export van technische gegevens, waaronder sommige geclassificeerde informatie
+- Vereist registratie van fabrikanten en exporteurs van defensieartikelen
+- Beperkt de toegang van buitenlandse staatsburgers tot gecontroleerde informatie
+- Stelt sancties vast voor onbevoegde openbaarmaking, waaronder strafrechtelijke vervolging
+
+ITAR-schendingen kunnen leiden tot boetes van maximaal één miljoen dollar per overtreding en maximaal 20 jaar gevangenisstraf voor opzettelijke overtredingen.
+
+### Beheer en toezicht op rubricering
+
+Het [Information Security Oversight Office (ISOO)](https://www.archives.gov/isoo), onderdeel van de National Archives, houdt toezicht op de uitvoering van het rubriceringsbeleid binnen de overheid. ISOO:
+
+- Geeft uitvoeringsrichtlijnen voor Executive Order 13526
+- Houdt toezicht op de rubriceringsprogramma's van instanties
+- Rapporteert jaarlijks aan de president over rubriceringsstatistieken
+- Biedt training en hulpmiddelen voor rubriceringsbeheer
+
+De jaarverslagen van ISOO tonen trends in rubricering en derubricering en maken zichtbaar hoe het systeem werkt.
+
+## Veelvoorkomende misvattingen
+
+Er bestaan verschillende misvattingen over **wie informatie als geclassificeerd aanwijst** en over het rubriceringsproces:
+
+### Misvatting 1: Iedereen kan informatie rubriceren
+
+**Werkelijkheid:** Alleen aangewezen OCA's kunnen oorspronkelijke rubriceringsbesluiten nemen. De aanwijzing wordt formeel verleend en vereist een passende functie en specifieke training.
+
+### Misvatting 2: Alles met het label "classified" is Top Secret
+
+**Werkelijkheid:** "Classified" is een verzamelterm voor Top Secret, Secret en Confidential. De meeste geclassificeerde informatie valt onder Secret of Confidential. Volgens ISOO-rapporten leidt minder dan 10% van de rubriceringsacties tot het niveau Top Secret.
+
+### Misvatting 3: Eenmaal gerubriceerd blijft informatie altijd geheim
+
+**Werkelijkheid:** Executive Order 13526 gaat uit van derubricering. De meeste informatie wordt na 25 jaar automatisch vrijgegeven, tenzij een specifieke uitzondering geldt. De overheid derubriceert jaarlijks miljoenen pagina's historische documenten.
+
+### Misvatting 4: Een veiligheidsmachtiging geeft toegang tot alle informatie op dat niveau
+
+**Werkelijkheid:** Een machtiging is noodzakelijk, maar niet voldoende. Het principe van de noodzaak om te weten beperkt toegang tot informatie die nodig is voor iemands werkzaamheden, ook met een passende machtiging.
+
+### Misvatting 5: Rubriceringsbesluiten kunnen niet worden betwist
+
+**Werkelijkheid:** Executive Order 13526 beschrijft procedures om rubriceringsbesluiten aan te vechten. Medewerkers kunnen vragen stellen over de juistheid van een rubricering en er zijn beschermingen voor meldingen van overrubricering of onjuiste rubricering.
+
+## Goede werkwijzen voor gerubriceerde informatie
+
+### Voor OCA's
+
+- **Training:** Houd de certificering voor OCA-verantwoordelijkheden actueel.
+- **Evenredigheid:** Gebruik het laagste rubriceringsniveau dat bij de beveiligingsbehoefte past.
+- **Specificiteit:** Beschrijf de reden voor rubricering duidelijk en vermeld de toepasselijke categorie uit EO 13526.
+- **Planning van derubricering:** Stel de instructies vast op het moment van de oorspronkelijke rubricering.
+- **Regelmatige beoordeling:** Beoordeel periodiek of een rubricering nog nodig is.
+
+### Voor afgeleide rubriceerders
+
+- **Bronverificatie:** Controleer of bronmateriaal correct is gerubriceerd.
+- **Juiste markering:** Neem algemene en onderdeelmarkeringen nauwkeurig over.
+- **Bronvermelding:** Documenteer de gebruikte bronnen.
+- **Rubriceringsrichtlijnen:** Raadpleeg richtlijnen en OCA's bij twijfel.
+- **Training:** Volg de verplichte training om de twee jaar.
+
+### Voor alle gemachtigde medewerkers
+
+- **Noodzaak om te weten:** Raadpleeg alleen informatie die nodig is voor het werk.
+- **Juiste opslag:** Bewaar materiaal op goedgekeurde locaties.
+- **Melding van blootstelling:** Meld een mogelijke compromittering onmiddellijk.
+- **Melding van buitenlandse contacten:** Meld veiligheidsrelevante contacten met buitenlandse personen.
+- **Jaarlijkse training:** Volg jaarlijks de beveiligingstraining.
+
+## Gevolgen van onbevoegde openbaarmaking
+
+Het is belangrijk te begrijpen **wie informatie als geclassificeerd aanwijst**, omdat onbevoegde openbaarmaking ernstige gevolgen heeft:
+
+### Administratieve gevolgen
+
+- **Opschorting of intrekking van de veiligheidsmachtiging:** Verlies van de machtiging beëindigt doorgaans een dienstverband in een functie waarvoor deze vereist is.
+- **Disciplinaire maatregelen:** Berisping, schorsing of ontslag uit overheidsdienst.
+- **Civiele sancties:** Boetes en vergoeding van veroorzaakte schade.
+
+### Strafrechtelijke gevolgen
+
+Verschillende federale wetten stellen onbevoegde openbaarmaking van geheime informatie strafbaar:
+
+- **Espionage Act (18 U.S.C. § 793, 794):** Spionage kan worden bestraft met levenslange gevangenisstraf.
+- **Intelligence Identities Protection Act (50 U.S.C. § 3121):** Stelt onbevoegde openbaarmaking van identiteiten van inlichtingenmedewerkers strafbaar.
+- **Atomic Energy Act (42 U.S.C. § 2274, 2277):** Bepaalt specifieke straffen voor openbaarmaking van nucleaire geheimen.
+- **Classified Information Procedures Act:** Regelt de behandeling van geclassificeerde informatie in strafzaken.
+
+Bekende zaken zoals die van [Chelsea Manning](https://www.justice.gov/opa/pr/former-army-intelligence-analyst-sentenced-35-years-prison-unauthorized-disclosure-classified), [Edward Snowden](https://www.justice.gov/opa/pr/former-nsa-contractor-charged-unauthorized-disclosure-classified-information) en [Reality Winner](https://www.justice.gov/opa/pr/federal-contractor-pleads-guilty-unauthorized-disclosure-classified-information) tonen dat de overheid onbevoegde openbaarmakingen vervolgt.
+
 
 ______
 
 ## Conclusie
 
-Het **aanwijzen van informatieclassificatie** en het bijbehorende **classificatieniveau** is een cruciaal proces bij het beveiligen van gevoelige gegevens. Door de verantwoordelijkheid toe te vertrouwen aan een **classificatie autoriteit**, kunnen organisaties consistente en gecontroleerde toegang tot gerubriceerde informatie garanderen. De rubriceringsinstantie past gevestigde richtlijnen en voorschriften toe om de juiste rubriceringsgraad te bepalen voor verschillende soorten gegevens.
+De bevoegdheid om **te bepalen of informatie gerubriceerd is** en **de rubriceringsgraad vast te stellen** ligt bij formeel aangewezen OCA's. EO 13526 regelt dit proces en balanceert legitieme nationale veiligheidsbelangen met latere declassificatie en transparantie.
 
-Het classificatieproces dient om de nationale veiligheid te beschermen, ongeautoriseerde openbaarmaking te voorkomen en de juiste behandeling van gevoelige informatie mogelijk te maken. Het houdt in dat de mogelijke impact van openbaarmaking wordt beoordeeld en dienovereenkomstig een rubriceringsniveau wordt toegekend. De **classificatieniveaus** variëren van **Top Secret** en **Secret** tot **Confidential**, **Sensitive But Unclassified (SBU)**, **For Official Use Only (FOUO)** en **Unclassified**.
+Belangrijkste punten:
 
-Het naleven van **overheidsvoorschriften en richtlijnen** is cruciaal voor het handhaven van de integriteit en veiligheid van gerubriceerde informatie. Voorbeelden van dergelijke voorschriften zijn **Executive Order 13526**, dat het kader biedt voor het classificeren van nationale veiligheidsinformatie, het **National Industrial Security Program Operating Manual (NISPOM)**, dat als leidraad dient voor aannemers die samenwerken met de Amerikaanse overheid, en de **International Traffic in Arms Regulations (ITAR)**, die de export van defensieartikelen en -diensten regelt.
+1. **Alleen aangewezen OCA's nemen oorspronkelijke rubriceringsbesluiten,** doorgaans hoofden van instanties en gedelegeerde hogere functionarissen.
+2. **Top Secret, Secret en Confidential worden bepaald op basis van mogelijke schade aan de nationale veiligheid** door onbevoegde openbaarmaking.
+3. **Het rubriceringsproces valt onder Executive Order 13526** en uitvoeringsregels zoals NISPOM en ITAR.
+4. **Afgeleide rubriceerders passen bestaande rubriceringsbesluiten toe,** maar nemen geen oorspronkelijke besluiten.
+5. **Alle rubriceringsbesluiten bevatten instructies voor derubricering,** zodat informatie niet langer dan nodig geclassificeerd blijft.
 
-Samenvattend is het proces van informatieclassificatie en het aanwijzen ervan van vitaal belang voor het beschermen van gevoelige gegevens en het handhaven van de nationale veiligheid. Door de vastgestelde richtlijnen en voorschriften te volgen, kunnen organisaties de juiste behandeling en bescherming van geclassificeerde informatie garanderen en de risico's van ongeautoriseerde openbaarmaking beperken.
+Iedereen die met gerubriceerde informatie werkt, moet bevoegdheden, processen en regels begrijpen om de nationale veiligheid te beschermen en transparantie te ondersteunen.
 
 ## Referenties
 
-- [Executive Order 13526](https://obamawhitehouse.archives.gov/the-press-office/executive-order-classified-national-security-information)
-- [National Industrial Security Program Operating Manual (NISPOM)](https://www.dss.mil/isp/odaa/documents/nispom2006-5220.pdf)
-- [International Traffic in Arms Regulations (ITAR)](https://www.pmddtc.state.gov/ddtc_public/ddtc_public?id=ddtc_public_portal_itar_landing)
+1. [Executive Order 13526 - Classified National Security Information](https://obamawhitehouse.archives.gov/the-press-office/executive-order-classified-national-security-information)
+2. [Information Security Oversight Office (ISOO)](https://www.archives.gov/isoo)
+3. [National Industrial Security Program Operating Manual (NISPOM)](https://www.dcsa.mil/Industrial-Security/National-Industrial-Security-Program-Oversight/32-CFR-Part-117-NISPOM-Rule/)
+4. [Defense Counterintelligence and Security Agency (DCSA)](https://www.dcsa.mil/)
+5. [International Traffic in Arms Regulations (ITAR)](https://www.pmddtc.state.gov/ddtc_public/ddtc_public?id=ddtc_public_portal_itar_landing)
+6. [Controlled Unclassified Information (CUI) Registry](https://www.archives.gov/cui)
+7. [National Declassification Center](https://www.archives.gov/declassification)
+8. [Classified National Security Information Marking Guide](https://www.archives.gov/isoo/policy-documents/cnsi-marking-guide.html)

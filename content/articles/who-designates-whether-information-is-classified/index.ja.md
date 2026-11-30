@@ -1,7 +1,7 @@
 ---
 title: "誰が情報を機密指定し、分類レベルを決めるのか"
 date: 2023-06-12
-lastmod: 2026-11-13
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: "誰が情報を機密指定するのか、分類レベルがどう決まるのか、米国の手続きがどう機能するのかを解説します。"
@@ -18,7 +18,7 @@ coverCaption: "情報分類が重要な理由"
 
 ### はじめに
 
-**情報分類**とは、情報の機密性、不正開示によって生じる可能性のある損害、必要な保護の強さに基づいてデータを区分する手続きです。適切な分類レベルを割り当てることで、組織は情報へのアクセスを管理し、リスクに応じたセキュリティ対策を実施します。では、**誰が情報を機密指定する権限を持ち、誰が分類レベルを決めるのでしょうか。**この記事で詳しく説明します。
+**情報分類**とは、情報の機密性、不正開示によって生じる可能性のある損害、必要な保護の強さに基づいてデータを区分する手続きです。適切な分類レベルを割り当てることで、組織は情報へのアクセスを管理し、リスクに応じたセキュリティ対策を実施します。では、**誰が情報を機密指定する権限を持ち**、**誰が分類レベルを決めるのでしょうか。**この記事で詳しく説明します。
 
 {{< youtube id="6AAb8TXSpi8" >}}
 
@@ -128,7 +128,7 @@ SCIにアクセスするには、Top Secretのクリアランスに加えて、�
 - **作戦SAP：**機微な軍事作戦を保護します。
 - **情報SAP：**固有の情報能力を保護します。
 
-[防諜・安全保障局（DCSA）](https://www.dcsa.mil/)によると、国防総省には約150のSAPがあり、それぞれ厳格に管理されたアクセス一覧を設けています。
+[防諜・安全保障局（Defense Counterintelligence and Security Agency, DCSA）](https://www.dcsa.mil/)によると、国防総省には約150のSAPがあり、それぞれ厳格に管理されたアクセス一覧を設けています。
 
 #### 機密扱いではないが管理対象の情報（SBU）と管理対象未分類情報（CUI）
 
@@ -228,7 +228,7 @@ ______
 
 ### 国防産業セキュリティ計画運用マニュアル（NISPOM）
 
-[NISPOM](https://www.dcsa.mil/is/nispom/)（現在のDoD Manual 5220.22-M。32 CFR Part 117への置き換えが進行中）は、防衛請負業者が保有する機密情報の保護について詳しい指針を示します。対象には次が含まれます。
+[NISPOM](https://www.dcsa.mil/Industrial-Security/National-Industrial-Security-Program-Oversight/32-CFR-Part-117-NISPOM-Rule/)は32 CFR Part 117として法典化されています。この規則は2021年2月24日に発効し、DoD Manual 5220.22-Mに取って代わりました。防衛請負業者が保有する機密情報を保護するための要件を定めています。規則は次の分野を扱います。
 
 - **人員のセキュリティクリアランス：**調査と審査の手続き。
 - **施設のセキュリティ：**認定施設に必要な物理的保護。
@@ -343,7 +343,7 @@ ______
 
 ## まとめ
 
-情報を**機密指定し、分類レベルを決定する権限**は、米国政府全体の原分類権限者（OCA）に付与された、厳格に管理される責務です。主にExecutive Order 13526が定めるこの制度は、正当な国家安全保障上の利益を保護しながら、将来の機密解除を通じて政府の透明性を促進します。
+情報を**機密指定する権限**と**分類レベルを決定する権限**は、米国政府全体の原分類権限者（OCA）に付与された、厳格に管理される責務です。主にExecutive Order 13526が定めるこの制度は、正当な国家安全保障上の利益を保護しながら、将来の機密解除を通じて政府の透明性を促進します。
 
 主なポイント：
 
@@ -359,8 +359,8 @@ ______
 
 1. [大統領令第13526号「国家安全保障情報の分類」](https://obamawhitehouse.archives.gov/the-press-office/executive-order-classified-national-security-information)
 2. [情報セキュリティ監督局（ISOO）](https://www.archives.gov/isoo)
-3. [国防産業セキュリティ計画運用マニュアル（NISPOM）](https://www.dcsa.mil/is/nispom/)
-4. [防諜・安全保障局（DCSA）](https://www.dcsa.mil/)
+3. [国防産業セキュリティ計画運用マニュアル（NISPOM）](https://www.dcsa.mil/Industrial-Security/National-Industrial-Security-Program-Oversight/32-CFR-Part-117-NISPOM-Rule/)
+4. [防諜・安全保障局（Defense Counterintelligence and Security Agency, DCSA）](https://www.dcsa.mil/)
 5. [国際武器取引規則（ITAR）](https://www.pmddtc.state.gov/ddtc_public/ddtc_public?id=ddtc_public_portal_itar_landing)
 6. [管理対象非機密情報（CUI）レジストリ](https://www.archives.gov/cui)
 7. [国立機密解除センター](https://www.archives.gov/declassification)

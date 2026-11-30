@@ -1,7 +1,7 @@
 ---
 title: "Qui designa i determina els nivells de classificació"
 date: 2023-06-12
-lastmod: 2026-11-26
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: "Descobriu qui designa la informació classificada, com es determinen els nivells de classificació i com funciona el procés als Estats Units."
@@ -228,7 +228,7 @@ L'ordre estableix que no es pot classificar informació per:
 
 ### Manual Operatiu del Programa Nacional de Seguretat Industrial (NISPOM)
 
-El [NISPOM](https://www.dcsa.mil/is/nispom/) (actualment el DoD Manual 5220.22-M, substituït pel 32 CFR Part 117) ofereix instruccions completes per protegir la informació classificada que tenen els contractistes de defensa. Cobreix:
+El [NISPOM](https://www.dcsa.mil/Industrial-Security/National-Industrial-Security-Program-Oversight/32-CFR-Part-117-NISPOM-Rule/) està codificat a 32 CFR Part 117. La norma va entrar en vigor el 24 de febrer de 2021 i va substituir el DoD Manual 5220.22-M. Estableix els requisits per protegir la informació classificada que tenen els contractistes de defensa. La norma cobreix els àmbits següents:
 
 - **Autoritzacions de seguretat del personal**: Procediments d'investigació i adjudicació
 - **Seguretat de les instal·lacions**: Requisits de seguretat física per a instal·lacions acreditades
@@ -359,7 +359,7 @@ Per a qualsevol persona que treballi amb informació classificada, entendre aque
 
 1. [Ordre executiva 13526 - Informació Classificada de Seguretat Nacional](https://obamawhitehouse.archives.gov/the-press-office/executive-order-classified-national-security-information)
 2. [Information Security Oversight Office (ISOO), Oficina de Supervisió de la Seguretat de la Informació](https://www.archives.gov/isoo)
-3. [Manual Operatiu del Programa Nacional de Seguretat Industrial (NISPOM)](https://www.dcsa.mil/is/nispom/)
+3. [Manual Operatiu del Programa Nacional de Seguretat Industrial (NISPOM)](https://www.dcsa.mil/Industrial-Security/National-Industrial-Security-Program-Oversight/32-CFR-Part-117-NISPOM-Rule/)
 4. [Defense Counterintelligence and Security Agency (DCSA), Agència de Contraintel·ligència i Seguretat de Defensa](https://www.dcsa.mil/)
 5. [Reglament Internacional sobre el Tràfic d'Armes (ITAR)](https://www.pmddtc.state.gov/ddtc_public/ddtc_public?id=ddtc_public_portal_itar_landing)
 6. [Registre d'Informació No Classificada Controlada (CUI)](https://www.archives.gov/cui)

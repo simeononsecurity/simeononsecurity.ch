@@ -1,7 +1,7 @@
 ---
 title: "सूचना का वर्गीकरण और स्तर कौन तय करता है"
 date: 2023-06-12
-lastmod: 2026-11-26
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: "जानें कि वर्गीकृत सूचना कौन तय करता है, वर्गीकरण के स्तर कैसे निर्धारित होते हैं और संयुक्त राज्य में यह प्रक्रिया कैसे काम करती है।"
@@ -228,7 +228,7 @@ ______
 
 ### राष्ट्रीय औद्योगिक सुरक्षा कार्यक्रम संचालन पुस्तिका (NISPOM)
 
-[NISPOM](https://www.dcsa.mil/is/nispom/) (वर्तमान में DoD Manual 5220.22-M, जिसे 32 CFR Part 117 प्रतिस्थापित कर रहा है) रक्षा ठेकेदारों के पास रखी वर्गीकृत सूचना की सुरक्षा के लिए व्यापक मार्गदर्शन देता है। इसमें शामिल हैं:
+[NISPOM](https://www.dcsa.mil/Industrial-Security/National-Industrial-Security-Program-Oversight/32-CFR-Part-117-NISPOM-Rule/) को 32 CFR Part 117 में संहिताबद्ध किया गया है। यह नियम 24 फ़रवरी 2021 को प्रभावी हुआ और इसने DoD Manual 5220.22-M का स्थान लिया। यह रक्षा ठेकेदारों के पास रखी वर्गीकृत सूचना की सुरक्षा के लिए आवश्यकताएँ निर्धारित करता है। नियम में निम्नलिखित क्षेत्र शामिल हैं:
 
 - **कर्मियों की सुरक्षा मंजूरी**: जाँच और निर्णय प्रक्रियाएँ
 - **सुविधा सुरक्षा**: मंजूरी प्राप्त सुविधाओं की भौतिक सुरक्षा की जरूरतें
@@ -359,7 +359,7 @@ ______
 
 1. [कार्यकारी आदेश 13526 - वर्गीकृत राष्ट्रीय सुरक्षा सूचना](https://obamawhitehouse.archives.gov/the-press-office/executive-order-classified-national-security-information)
 2. [सूचना सुरक्षा निगरानी कार्यालय (ISOO)](https://www.archives.gov/isoo)
-3. [राष्ट्रीय औद्योगिक सुरक्षा कार्यक्रम संचालन पुस्तिका (NISPOM)](https://www.dcsa.mil/is/nispom/)
+3. [राष्ट्रीय औद्योगिक सुरक्षा कार्यक्रम संचालन पुस्तिका (NISPOM)](https://www.dcsa.mil/Industrial-Security/National-Industrial-Security-Program-Oversight/32-CFR-Part-117-NISPOM-Rule/)
 4. [रक्षा प्रति-खुफिया और सुरक्षा एजेंसी (DCSA)](https://www.dcsa.mil/)
 5. [अंतरराष्ट्रीय शस्त्र व्यापार नियम (ITAR)](https://www.pmddtc.state.gov/ddtc_public/ddtc_public?id=ddtc_public_portal_itar_landing)
 6. [नियंत्रित अवर्गीकृत सूचना (CUI) रजिस्ट्री](https://www.archives.gov/cui)
