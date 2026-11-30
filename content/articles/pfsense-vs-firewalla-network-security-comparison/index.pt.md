@@ -1,7 +1,7 @@
 ---
 title: "pfSense vs Firewalla vs OPNsense"
 date: 2023-11-14
-lastmod: 2026-10-08
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: Comparação abrangente de 2026 das soluções de firewall pfSense, Firewalla e OPNsense para segurança de redes domésticas e empresariais. Encontre a melhor opção para suas necessidades.
@@ -132,24 +132,24 @@ ______
 A Firewalla oferece múltiplos modelos de hardware para atender diferentes necessidades:
 
 - **Firewalla Gold**: Modelo de alto desempenho com portas de 2,5 Gbps, adequado para internet gigabit+
-- **Firewalla Gold Plus**: Versão aprimorada com portas 10 Gbps SFP+ para conexões multi-gigabit
+- **Firewalla Gold Plus**: Versão aprimorada com portas 10 Gbps SFP+ para conexões vários gigabits
 - **Firewalla Purple**: Opção intermediária para redes menores
 - **Firewalla Red**: Dispositivo de entrada para redes domésticas básicas
 
 ### Principais Recursos do Firewalla
 
-**Implantação sem toque**: Processo de configuração simples via aplicativo móvel. Não é necessário conhecimento em redes
-**Monitoramento de atividade em tempo real**: Painéis visuais mostram toda a atividade da rede por dispositivo, aplicativo e categoria
-**Análise comportamental com IA**: Aprendizado de máquina detecta padrões de tráfego anômalos e ameaças potenciais
-**Filtragem de conteúdo abrangente**: Bloqueio de categorias de sites, conteúdo adulto, anúncios e rastreadores
-**Servidor e cliente VPN**: Servidor OpenVPN e WireGuard integrados para acesso remoto. Cliente VPN permite rotear tráfego por provedores comerciais
-**Bloqueio de anúncios**: Bloqueio de anúncios e rastreadores em toda a rede sem necessidade de software adicional
-**Segmentação de dispositivos IoT**: Categorização automática de dispositivos com atribuição fácil de VLAN
-**Controles familiares**: Gerenciamento de tempo de tela, aplicação de busca segura e relatórios de atividade
-**Detecção de intrusão**: Monitoramento em tempo real para padrões de ataque conhecidos
-**Fila inteligente**: Priorização inteligente de tráfego sem necessidade de configuração manual
-**Suporte Multi-WAN**: Oferece balanceamento de carga e failover nos modelos Gold/Gold Plus
-**Gerenciamento na nuvem**: Permite gerenciar múltiplos dispositivos Firewalla remotamente via app
+- **Implantação sem toque**: Processo de configuração simples via aplicativo móvel. Não é necessário conhecimento em redes
+- **Monitoramento de atividade em tempo real**: Painéis visuais mostram toda a atividade da rede por dispositivo, aplicativo e categoria
+- **Análise comportamental com IA**: Aprendizado de máquina detecta padrões de tráfego anômalos e ameaças potenciais
+- **Filtragem de conteúdo abrangente**: Bloqueio de categorias de sites, conteúdo adulto, anúncios e rastreadores
+- **Servidor e cliente VPN**: Servidor OpenVPN e WireGuard integrados para acesso remoto. Cliente VPN permite rotear tráfego por provedores comerciais
+- **Bloqueio de anúncios**: Bloqueio de anúncios e rastreadores em toda a rede sem necessidade de software adicional
+- **Segmentação de dispositivos IoT**: Categorização automática de dispositivos com atribuição fácil de VLAN
+- **Controles familiares**: Gerenciamento de tempo de tela, aplicação de busca segura e relatórios de atividade
+- **Detecção de intrusão**: Monitoramento em tempo real para padrões de ataque conhecidos
+- **Fila inteligente**: Priorização inteligente de tráfego sem necessidade de configuração manual
+- **Suporte Multi-WAN**: Oferece balanceamento de carga e failover nos modelos Gold/Gold Plus
+- **Gerenciamento na nuvem**: Permite gerenciar múltiplos dispositivos Firewalla remotamente via app
 
 ### Aplicativo Móvel Firewalla
 
@@ -263,10 +263,9 @@ Baseado em hardware equivalente (Intel i5 4 núcleos, 8GB RAM):
 
 ### Escalabilidade
 
-**pfSense**: Escala desde redes domésticas até implantações empresariais multi-gigabit com hardware adequado
-**OPNsense**: Oferece escalabilidade semelhante ao pfSense e suporta cargas de nível empresarial
-**Firewalla**: Indicado para residências e pequenas ou médias empresas (até 10 Gbps com Gold Plus)
-
+- **pfSense**: escala de redes domésticas a implantações empresariais com vários gigabits, desde que o hardware seja adequado
+- **OPNsense**: oferece escalabilidade semelhante à do pfSense e suporta cargas de nível empresarial
+- **Firewalla**: atende melhor redes domésticas e pequenas ou médias empresas, com até 10 Gbps no Gold Plus
 ______
 
 ## Recomendações de Caso de Uso
@@ -298,7 +297,7 @@ Para quem gosta de mexer e aprender, tanto pfSense quanto OPNsense oferecem incr
 
 **Vencedor: pfSense ou OPNsense**
 
-Ambientes empresariais precisam dos recursos avançados, capacidades de monitoramento e configurações de alta disponibilidade que pfSense e OPNsense oferecem. Ambos escalam para requisitos multi-gigabit.
+Ambientes empresariais precisam dos recursos avançados, capacidades de monitoramento e configurações de alta disponibilidade que pfSense e OPNsense oferecem. Ambos escalam para requisitos vários gigabits.
 
 **Por que não Firewalla?** Falta gerenciamento de nível empresarial, alta disponibilidade e recursos avançados de roteamento.
 
@@ -341,6 +340,32 @@ ______
 | **Flexibilidade de Hardware** | Qualquer x86 | Qualquer x86 | Apenas proprietário |
 | **Alta Disponibilidade** | ✅ | ✅ | ❌ |
 
+## Limites da comparação e verificações atuais
+
+A tabela de recursos é um ponto de partida útil, mas não comprova que a proteção ou o desempenho sejam equivalentes. O resultado depende do produto de firewall, do modelo do equipamento, da versão do software, dos pacotes ativados, da velocidade WAN, da cifra VPN, do tamanho dos pacotes e do método de teste.
+
+Antes de usar os números de throughput acima no planejamento de capacidade, é necessário um registro de teste reproduzível. Anote o hardware exato, a versão do software, as interfaces WAN e LAN, o tamanho dos pacotes, o protocolo VPN, as regras IDS, a direção do tráfego e a duração do teste. Trate os números como ilustrativos enquanto esses detalhes não estiverem disponíveis.
+
+A documentação atual da Firewalla lista as famílias Gold SE, Gold Plus, Gold Pro e Purple SE. O Router Mode é recomendado para o conjunto completo de recursos. Verifique a disponibilidade atual da Firewalla Red e da Purple original antes da compra, pois aparecem em referências antigas. O [guia de compatibilidade de roteadores da Firewalla](https://help.firewalla.com/hc/en-us/articles/360009401874-Router-Compatibility) também explica os limites do Bridge Mode.
+
+| Pergunta de decisão | Evidências a verificar | Por que isso importa |
+|---|---|---|
+| **Quem administra o firewall?** | Fluxo do aplicativo, console web, suporte a funções e processo de recuperação | Uma política complexa falha quando ninguém assume a manutenção. |
+| **O que precisa ser segmentado?** | Suporte a VLAN, redes de convidados e IoT, VPN e regras entre VLANs | O isolamento dos dispositivos depende do roteamento e das políticas, não dos rótulos do produto. |
+| **O que precisa continuar funcionando durante uma falha?** | CARP, backup da configuração, hardware reserva e teste de restauração | Um único equipamento continua sendo um único domínio de falha. |
+| **Qual tráfego precisa de inspeção?** | Limites de visibilidade TLS, regras IDS, DNS criptografado e tratamento de falsos positivos | O tráfego criptografado limita conclusões no nível do aplicativo. |
+
+### Sequência segura de configuração inicial
+
+1. Exporte a configuração do roteador atual e anote os detalhes da conexão do provedor.
+2. Crie uma rede de gerenciamento e limite a administração do firewall a hosts confiáveis.
+3. Crie redes separadas para LAN, convidados e IoT antes de adicionar dispositivos.
+4. Adicione regras de saída para os serviços necessários. Comece com registros e exceções específicas.
+5. Ative VPN e IDS depois que a conectividade básica funcionar.
+6. Salve um backup da configuração e teste a restauração em hardware reserva ou em um ambiente de laboratório.
+
+A OPNsense documenta separadamente a alternância de falha com CARP e o IPS baseado em Suricata. Leia o [guia de alta disponibilidade da OPNsense](https://docs.opnsense.org/manual/hacarp.html) e o [guia de IPS](https://docs.opnsense.org/manual/ips.html) antes de considerar uma instalação padrão como um projeto de alta disponibilidade ou prevenção.
+
 ______
 
 ## Migração e Coexistência
@@ -360,6 +385,14 @@ Os três podem coexistir em várias topologias de rede:
 - **Encadeamento de VPN**: Use um como servidor VPN, outro como cliente para privacidade aprimorada
 
 ______
+
+## Escolha do firewall e verificações de migração
+
+A escolha do firewall afeta o roteamento, as atualizações, os registros, o acesso remoto e a recuperação. Compare o fluxo de administração antes de comparar os números de throughput.
+
+Registre as configurações WAN atuais, VLANs, reservas DHCP, política DNS, pares VPN, encaminhamentos de porta e caminho de acesso de emergência. Exporte a configuração antes da migração e mantenha um equipamento de reversão testado ou uma imagem de restauração. Comece com um segmento de rede, confirme o acesso dos clientes e depois migre o próximo segmento.
+
+Em redes domésticas, a Firewalla costuma reduzir o trabalho de configuração com o equipamento e o aplicativo. pfSense e OPNsense oferecem mais controle se você aceitar mais tarefas administrativas. Consulte a documentação atual de [pfSense](https://docs.netgate.com/pfsense/en/latest/), [OPNsense](https://docs.opnsense.org/) e a [central de ajuda da Firewalla](https://help.firewalla.com/) antes de confiar em uma comparação antiga de recursos.
 
 ## Conclusão: Qual Firewall Você Deve Escolher em 2026?
 
@@ -408,3 +441,6 @@ ______
 5. [Documentação do Netgate pfSense](https://docs.netgate.com/pfsense/en/latest/)
 6. [Documentação do OPNsense](https://docs.opnsense.org/)
 7. [Base de Conhecimento do Firewalla](https://help.firewalla.com/)
+8. [Guias de configuração do Router Mode da Firewalla](https://help.firewalla.com/hc/en-us/articles/4411167832851-Firewalla-Router-Mode-Configuration-Guides)
+9. [Documentação de alta disponibilidade da OPNsense](https://docs.opnsense.org/manual/hacarp.html)
+10. [Documentação de prevenção de intrusão da OPNsense](https://docs.opnsense.org/manual/ips.html)

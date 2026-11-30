@@ -1,7 +1,7 @@
 ---
 title: "pfSense vs Firewalla vs OPNsense"
 date: 2023-11-14
-lastmod: 2026-10-08
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: Uitgebreide vergelijking 2026 van pfSense, Firewalla en OPNsense firewall-oplossingen voor thuis- en bedrijfsnetwerkbeveiliging. Vind de beste optie voor uw behoeften.
@@ -73,7 +73,7 @@ ______
 - **VPN-mogelijkheden**: Uitgebreide VPN-ondersteuning inclusief OpenVPN, IPsec, WireGuard, L2TP en PPTP voor veilige externe toegang en site-to-site connectiviteit
 - **Inbraakdetectie/-preventie (IDS/IPS)**: Integratie met Snort en Suricata voor realtime dreigingsdetectie en blokkering
 - **Traffic shaping (QoS)**: Geavanceerde kwaliteitscontroles om kritisch verkeer te prioriteren en bandbreedtebeheer
-- **Captive portal**: Ingebouwd authenticatiesysteem voor gastnetwerken en openbare wifi-implementaties
+- **Aanmeldportaal**: Ingebouwd authenticatiesysteem voor gastnetwerken en openbare wifi-implementaties
 - **Hoge beschikbaarheid (HA)**: Ondersteuning voor het CARP-protocol voor actieve/passieve failover-configuraties
 - **Uitgebreid pakketsysteem**: Meer dan 100 add-on pakketten waaronder HAProxy, Squid proxy, pfBlockerNG, FreeRADIUS en meer
 - **VLAN-ondersteuning**: Volledige 802.1Q VLAN-tagging voor netwerksegmentatie
@@ -117,7 +117,7 @@ Populaire hardwarekeuzes zijn onder andere:
 
 **SimeonOnSecurity's pfSense-bronnen:**
 - [pfSense installeren op HP t740 Thin Client](https://simeononsecurity.com/guides/installing-pfsense-on-hp-t740-thin-client/)
-- [pfSense Best Practices Gids](https://simeononsecurity.com/)
+- [Gids met aanbevolen werkwijzen voor pfSense](https://simeononsecurity.com/)
 
 ______
 
@@ -186,7 +186,7 @@ De hoeksteen van de gebruikerservaring van Firewalla is de mobiele app (iOS/Andr
 - Firewalla Gold: $499
 - Firewalla Gold Plus: $699
 
-**Meer informatie**: [Firewalla Home Network Security Guide](https://simeononsecurity.com/articles/firewalla-home-network-security-guide)
+**Meer informatie**: [Gids voor thuisnetwerkbeveiliging met Firewalla](https://simeononsecurity.com/articles/firewalla-home-network-security-guide)
 
 ______
 
@@ -341,6 +341,32 @@ ______
 | **Hardwareflexibiliteit** | Elke x86 | Elke x86 | Alleen eigen hardware |
 | **Hoge beschikbaarheid** | ✅ | ✅ | ❌ |
 
+## Grenzen van de vergelijking en actuele controles
+
+De functietabel is een nuttig startpunt, maar bewijst niet dat de bescherming of prestaties gelijkwaardig zijn. De uitkomst hangt af van het firewallproduct, het apparaatmodel, de softwareversie, ingeschakelde pakketten, WAN-snelheid, VPN-cijfer, pakketgrootte en testmethode.
+
+Voor capaciteitsplanning hebt u een reproduceerbaar testverslag nodig bij de bovenstaande doorvoercijfers. Noteer de exacte hardware, softwareversie, WAN- en LAN-interfaces, pakketgrootte, VPN-protocol, IDS-regels, verkeersrichting en testduur. Beschouw de cijfers als indicatief zolang die details ontbreken.
+
+De actuele documentatie van Firewalla vermeldt de Gold SE-, Gold Plus-, Gold Pro- en Purple SE-families. Voor de volledige functieset beveelt Firewalla Router Mode aan. Controleer vóór aankoop of Firewalla Red en de oorspronkelijke Purple nog verkrijgbaar zijn, want die modellen komen in oudere verwijzingen voor. De [routercompatibiliteitsgids van Firewalla](https://help.firewalla.com/hc/en-us/articles/360009401874-Router-Compatibility) beschrijft ook de beperkingen van Bridge Mode.
+
+| Beslisvraag | Te controleren bewijs | Waarom dit ertoe doet |
+|---|---|---|
+| **Wie beheert de firewall?** | App-werkwijze, webconsole, rollen en herstelproces | Een complex beleid faalt wanneer niemand het onderhoud beheert. |
+| **Wat moet worden gesegmenteerd?** | Ondersteuning voor VLAN, gastnetwerk, IoT, VPN en regels tussen VLAN’s | Apparaatisolatie hangt af van routering en beleid, niet van productlabels. |
+| **Wat moet een storing overleven?** | CARP, configuratieback-up, reservehardware en hersteltest | Eén apparaat blijft één storingsdomein. |
+| **Welk verkeer moet worden geïnspecteerd?** | Grenzen van TLS-zichtbaarheid, IDS-regels, versleutelde DNS en afhandeling van fout-positieven | Versleuteld verkeer beperkt conclusies op applicatieniveau. |
+
+### Veilige eerste installatiestappen
+
+1. Exporteer de configuratie van de huidige router en noteer de gegevens voor de ISP-aansluiting.
+2. Maak een beheernetwerk en beperk firewallbeheer tot vertrouwde hosts.
+3. Maak aparte LAN-, gast- en IoT-netwerken voordat u apparaten toevoegt.
+4. Voeg uitgaande regels toe voor vereiste diensten. Begin met logging en beperkte uitzonderingen.
+5. Schakel VPN en IDS in nadat de basisverbinding werkt.
+6. Sla een configuratieback-up op en test herstel op reservehardware of in een labomgeving.
+
+OPNsense documenteert CARP-failover en IPS op basis van Suricata afzonderlijk. Lees de [OPNsense-gids voor hoge beschikbaarheid](https://docs.opnsense.org/manual/hacarp.html) en de [IPS-gids](https://docs.opnsense.org/manual/ips.html) voordat u een standaardinstallatie als ontwerp voor hoge beschikbaarheid of preventie beschouwt.
+
 ______
 
 ## Migratie en gezamenlijk gebruik
@@ -360,6 +386,14 @@ Alle drie kunnen samen bestaan in verschillende netwerktopologieën:
 - **VPN-ketens**: Gebruik de ene als VPN-server en de andere als client voor meer privacy
 
 ______
+
+## Firewall kiezen en migratie controleren
+
+De keuze voor een firewall beïnvloedt routering, updates, logging, externe toegang en herstel. Vergelijk de beheerwerkwijze voordat u doorvoercijfers vergelijkt.
+
+Noteer de huidige WAN-instellingen, VLAN’s, DHCP-reserveringen, DNS-beleid, VPN-peers, poortdoorschakelingen en noodtoegang. Exporteer de configuratie vóór de migratie en houd een getest terugrolapparaat of herstelimage klaar. Begin met één netwerksegment, controleer de toegang van clients en verplaats daarna het volgende segment.
+
+Voor thuisnetwerken vermindert Firewalla vaak het instelwerk met het apparaat en de app. pfSense en OPNsense bieden meer controle als u meer beheerwerk accepteert. Raadpleeg de actuele documentatie van [pfSense](https://docs.netgate.com/pfsense/en/latest/), [OPNsense](https://docs.opnsense.org/) en het [Firewalla-helpcentrum](https://help.firewalla.com/) voordat u op een oude functievergelijking vertrouwt.
 
 ## Conclusie: welke firewall kiest u in 2026?
 
@@ -408,3 +442,6 @@ ______
 5. [Netgate pfSense-documentatie](https://docs.netgate.com/pfsense/en/latest/)
 6. [OPNsense-documentatie](https://docs.opnsense.org/)
 7. [Firewalla-kennisbank](https://help.firewalla.com/)
+8. [Firewalla-configuratiehandleidingen voor Router Mode](https://help.firewalla.com/hc/en-us/articles/4411167832851-Firewalla-Router-Mode-Configuration-Guides)
+9. [OPNsense-documentatie over hoge beschikbaarheid](https://docs.opnsense.org/manual/hacarp.html)
+10. [OPNsense-documentatie over inbraakpreventie](https://docs.opnsense.org/manual/ips.html)

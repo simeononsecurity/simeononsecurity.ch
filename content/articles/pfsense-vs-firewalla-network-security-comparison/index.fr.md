@@ -1,7 +1,7 @@
 ---
 title: "pfSense vs Firewalla vs OPNsense: Comparaison complète de sécurité réseau 2026"
 date: 2023-11-14
-lastmod: 2026-05-24
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: "Comparaison complète 2026 de pfSense, Firewalla et OPNsense pour la sécurité réseau domestique et d'entreprise. Trouvez la meilleure option pour vos besoins."
@@ -148,7 +148,7 @@ La pierre angulaire de l'expérience utilisateur de Firewalla est son applicatio
 - Firewalla Gold : $499
 - Firewalla Gold Plus : $699
 
-**En savoir plus** : [Guide de sécurité réseau domestique Firewalla](https://simeononsecurity.com/articles/firewalla-home-network-security-guide)
+**En savoir plus** : [Firewalla pour le réseau domestique : sécurité et homelab](https://simeononsecurity.com/articles/firewalla-home-network-security-guide)
 
 ______
 
@@ -225,7 +225,7 @@ Basé sur du matériel équivalent (Intel i5 4 cœurs, 8 Go de RAM) :
 
 ### Évolutivité
 
-- **pfSense** : S'adapte des réseaux domestiques aux déploiements enterprise multi-gigabits avec le matériel approprié
+- **pfSense** : S'adapte des réseaux domestiques aux déploiements enterprise plusieurs gigabits avec le matériel approprié
 - **OPNsense** : Évolutivité similaire à pfSense ; gère les charges enterprise
 - **Firewalla** : Idéal pour les réseaux domestiques aux PME (jusqu'à 10 Gbps avec Gold Plus)
 
@@ -260,7 +260,7 @@ Pour ceux qui aiment bidouiller et apprendre, pfSense et OPNsense offrent tous d
 
 **Gagnant : pfSense ou OPNsense**
 
-Les environnements enterprise ont besoin des fonctionnalités avancées, des capacités de surveillance et des configurations HA que pfSense et OPNsense fournissent. Les deux peuvent s'adapter aux exigences multi-gigabits.
+Les environnements enterprise ont besoin des fonctionnalités avancées, des capacités de surveillance et des configurations HA que pfSense et OPNsense fournissent. Les deux peuvent s'adapter aux exigences plusieurs gigabits.
 
 **Pourquoi pas Firewalla ?** Manque de gestion enterprise, de HA et de fonctionnalités de routage avancées.
 
@@ -303,6 +303,32 @@ ______
 | **Flexibilité matérielle** | Tout x86 | Tout x86 | Propriétaire uniquement |
 | **Haute disponibilité** | ✅ | ✅ | ❌ |
 
+## Limites de la comparaison et vérifications actuelles
+
+Le tableau des fonctions constitue un bon point de départ, mais ne démontre pas une protection ou des performances équivalentes. Le résultat dépend du produit de pare-feu, du modèle de l’appareil, de la version logicielle, des paquets activés, du débit WAN, du chiffrement VPN, de la taille des paquets et de la méthode de test.
+
+Avant d’utiliser les chiffres de débit ci-dessus pour dimensionner votre réseau, exigez un relevé de test reproductible. Notez le matériel exact, la version logicielle, les interfaces WAN et LAN, la taille des paquets, le protocole VPN, les règles IDS, le sens du trafic et la durée du test. Considérez ces chiffres comme indicatifs tant que ces détails ne sont pas disponibles.
+
+La documentation actuelle de Firewalla répertorie les gammes Gold SE, Gold Plus, Gold Pro et Purple SE. Router Mode est recommandé pour bénéficier de toutes les fonctions. Vérifiez la disponibilité actuelle de Firewalla Red et du Purple d’origine avant l’achat, car ces modèles apparaissent dans d’anciennes références. Le [guide de compatibilité des routeurs de Firewalla](https://help.firewalla.com/hc/en-us/articles/360009401874-Router-Compatibility) décrit également les limites de Bridge Mode.
+
+| Question de décision | Éléments à vérifier | Pourquoi c’est important |
+|---|---|---|
+| **Qui gère le pare-feu ?** | Parcours de l’application, console Web, gestion des rôles et procédure de récupération | Une politique complexe échoue si personne n’en assure la maintenance. |
+| **Que faut-il segmenter ?** | Prise en charge des VLAN, réseaux invités et IoT, VPN et règles inter-VLAN | L’isolation des appareils dépend du routage et des règles, pas des étiquettes commerciales. |
+| **Que doit-on maintenir en cas de panne ?** | CARP, sauvegarde de la configuration, matériel de secours et test de restauration | Un appareil unique reste un point de défaillance unique. |
+| **Quel trafic faut-il inspecter ?** | Limites de visibilité TLS, règles IDS, DNS chiffré et gestion des faux positifs | Le trafic chiffré limite les conclusions au niveau applicatif. |
+
+### Première configuration sécurisée
+
+1. Exportez la configuration du routeur actuel et notez les paramètres de raccordement du fournisseur d’accès.
+2. Créez un réseau de gestion et limitez l’administration du pare-feu aux hôtes de confiance.
+3. Créez des réseaux LAN, invités et IoT distincts avant d’ajouter des appareils.
+4. Ajoutez des règles de sortie pour les services requis. Commencez par la journalisation et des exceptions ciblées.
+5. Activez le VPN et l’IDS lorsque la connectivité de base fonctionne.
+6. Enregistrez une sauvegarde de la configuration et testez sa restauration sur du matériel de secours ou dans un laboratoire.
+
+OPNsense documente séparément le basculement CARP et l’IPS fondé sur Suricata. Consultez le [guide de haute disponibilité d’OPNsense](https://docs.opnsense.org/manual/hacarp.html) et le [guide IPS](https://docs.opnsense.org/manual/ips.html) avant de considérer l’installation par défaut comme une architecture de haute disponibilité ou de prévention.
+
 ______
 
 ## Migration et coexistence
@@ -322,6 +348,14 @@ Les trois peuvent coexister dans diverses topologies réseau :
 - **Chaînage VPN** : Utilisez l'un comme serveur VPN, l'autre comme client pour une confidentialité améliorée
 
 ______
+
+## Choix du pare-feu et vérifications de migration
+
+Le choix du pare-feu a des effets sur le routage, les mises à jour, les journaux, l’accès à distance et la récupération. Comparez d’abord le processus d’exploitation, puis les chiffres de débit.
+
+Notez les paramètres WAN actuels, les VLAN, les réservations DHCP, la politique DNS, les pairs VPN, les redirections de ports et le chemin d’accès d’urgence. Exportez la configuration avant la migration et prévoyez un appareil de retour arrière testé ou une image de restauration. Commencez par un segment réseau, vérifiez l’accès des clients, puis déplacez le segment suivant.
+
+Pour les réseaux domestiques, l’appareil et l’application Firewalla réduisent souvent le travail d’installation. pfSense et OPNsense offrent davantage de contrôle si vous acceptez plus d’administration. Consultez la documentation actuelle de [pfSense](https://docs.netgate.com/pfsense/en/latest/), d’[OPNsense](https://docs.opnsense.org/) et le [centre d’aide Firewalla](https://help.firewalla.com/) avant de vous fier à une ancienne comparaison des fonctions.
 
 ## Conclusion : Quel pare-feu choisir en 2026 ?
 
@@ -370,3 +404,6 @@ ______
 5. [Documentation pfSense Netgate](https://docs.netgate.com/pfsense/en/latest/)
 6. [Documentation OPNsense](https://docs.opnsense.org/)
 7. [Base de connaissances Firewalla](https://help.firewalla.com/)
+8. [Guides de configuration de Router Mode de Firewalla](https://help.firewalla.com/hc/en-us/articles/4411167832851-Firewalla-Router-Mode-Configuration-Guides)
+9. [Documentation haute disponibilité d’OPNsense](https://docs.opnsense.org/manual/hacarp.html)
+10. [Documentation de prévention des intrusions d’OPNsense](https://docs.opnsense.org/manual/ips.html)
