@@ -1,7 +1,7 @@
 ---
 title: "32 GB de VRAM para Qwen 27B: guia de hardware de IA local para outubro de 2026"
 date: 2026-10-03
-lastmod: 2026-11-28
+lastmod: 2026-11-30
 toc: true
 draft: false
 description: "Um guia prático de outubro de 2026 para executar um modelo Qwen 27B com 32 GB de memória útil do acelerador. Compare GPUs únicas, configurações com duas placas, memória unificada, placas de data center usadas, computação alugada, suporte de software e limites de contexto completo."
@@ -54,7 +54,7 @@ O Apple silicon continua atraente para sistemas silenciosos. O llama.cpp trata M
 
 Duas placas de 16GB fornecem 32GB de VRAM física, mas o runtime ainda precisa de buffers por dispositivo e espaço para comunicação. Uma placa pode informar 13.4GB em uso enquanto a outra informa 14.4GB. A capacidade restante não é uma reserva limpa de 4GB para o contexto.
 
-O método de divisão também importa. **Layer splitting** atribui camadas diferentes do modelo a placas diferentes. Ele aumenta a capacidade, mas as placas percorrem o modelo em turnos. **Tensor splitting** coloca o trabalho da mesma camada nas duas placas. A comunicação aumenta, mas ambos os dispositivos contribuem de forma mais direta.
+O método de divisão também importa. **A divisão por camadas** atribui camadas diferentes do modelo a placas diferentes. Ela aumenta a capacidade, mas as placas percorrem o modelo em turnos. **A divisão de tensores** distribui o trabalho da mesma camada entre as duas placas. A comunicação aumenta, mas ambos os dispositivos contribuem de forma mais direta.
 
 | Método de divisão | Benefício principal | Custo principal |
 |---|---|---|
@@ -105,7 +105,7 @@ A diferença no processamento do prompt importa mais que o preço da etiqueta. U
 
 ## O software faz parte da GPU
 
-O llama.cpp suporta CUDA, HIP, Metal, Vulkan, SYCL e outros backends. Ele também suporta inferência híbrida CPU plus GPU e uso de várias GPUs. Esses recursos não entregam desempenho idêntico entre fornecedores ou formatos de modelo.
+O llama.cpp suporta CUDA, HIP, Metal, Vulkan, SYCL e outros backends. Ele também suporta inferência híbrida com CPU e GPU e uso de várias GPUs. Esses recursos não entregam desempenho idêntico entre fornecedores ou formatos de modelo.
 
 A mesma placa física costuma mostrar grandes diferenças entre:
 
@@ -138,7 +138,7 @@ Isso chega perto de nove meses de aluguel contínuo ou dois anos a oito horas po
 
 ### Duas placas RTX 5060 Ti de 16GB
 
-Duas placas de 16GB fornecem um caminho CUDA prático para quem precisa de 32GB e quer tutoriais, drivers e frontends comuns. Use tensor splitting somente após verificar o formato do modelo e o backend. Layer splitting é mais simples, mas costuma deixar desempenho de lado.
+Duas placas de 16GB fornecem um caminho CUDA prático para quem precisa de 32GB e quer tutoriais, drivers e frontends comuns. Use a divisão de tensores somente após verificar o formato do modelo e o backend. A divisão por camadas é mais simples, mas costuma deixar desempenho de lado.
 
 Esse caminho também exige uma placa-mãe com dois slots utilizáveis, energia suficiente e fluxo de ar entre as placas. Um par de placas não é uma workstation pequena quando o custo da plataforma entra na conta.
 

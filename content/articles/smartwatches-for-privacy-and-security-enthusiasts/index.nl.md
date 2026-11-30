@@ -1,7 +1,7 @@
 ---
 title: "Privacy-eerste Smartwatch-opties voor gegevensbewuste gebruikers"
 date: 2023-05-27
-lastmod: 2026-11-12
+lastmod: 2026-11-30
 toc: true
 draft: false
 description: "Ontdek de beste smartwatchkeuzes op maat van privacyliefhebbers, met de nadruk op gegevensbeveiliging en gebruikerscontrole."
@@ -75,7 +75,7 @@ Vergeet niet dat u altijd de specificaties en functies van elke smartwatch moet 
 | --- | --- | --- | --- | --- | --- |
 | AsteroidOS | Altijd-aan-display, activeren door polsbeweging, telefoonmeldingen | LG G Watch, LG Watch Urbane, Sony Smartwatch 3 | Ja | Beperkt | $150-$200 |
 | PineTime | Fitnesstracking, meldingen | Aanpasbaar met InfiniTime-firmware | Ja | Beperkt | $25-$50 |
-| The Watchy | E-paperdisplay, aanpasbare wijzerplaten, apps | Aanpasbaar | Ja | Uitgebreid | $80-$100 |
+| Watchy | E-paperdisplay, aanpasbare wijzerplaten, apps | Aanpasbaar | Ja | Uitgebreid | $80-$100 |
 | Bangle.js 2 | Hackbaar, open source, gebaseerd op JavaScript | Aanpasbaar | Ja | Uitgebreid | $60-$80 |
 | Door Gadgetbridge ondersteunde apparaten | Verschilt per ondersteund apparaat | Amazfit Bip, Galaxy-apparaten, hoofdtelefoons, Fitbit-modellen | Ja | Beperkt | Verschilt |
 

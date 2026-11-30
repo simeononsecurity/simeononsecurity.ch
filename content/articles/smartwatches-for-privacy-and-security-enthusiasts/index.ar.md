@@ -1,7 +1,7 @@
 ---
 title: "خيارات ساعات ذكية تراعي الخصوصية للمستخدمين المهتمين بالبيانات"
 date: 2023-05-27
-lastmod: 2026-11-12
+lastmod: 2026-11-30
 toc: true
 draft: false
 description: "تعرّف إلى خيارات الساعات الذكية المناسبة للمهتمين بالخصوصية، مع التركيز على أمان البيانات وتحكم المستخدم."
@@ -57,7 +57,7 @@ ______
 
 ### 5. أجهزة متوافقة مع Gadgetbridge
 
-[Gadgetbridge](https://gadgetbridge.org/) تطبيق مرافق مفتوح المصدر لساعات ذكية متعددة. يتيح لك توصيل الساعة وإدارتها بشكل مستقل، مع تقليل الاعتماد على التطبيقات الاحتكارية. يدعم أجهزة تركز على الخصوصية، منها [ساعة Amazfit Bip](https://amzn.to/3MWQpc3) و[أجهزة Galaxy](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/Galaxy-Buds) و[سماعات الرأس](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/Sony-Headphones) وعدة [طرازات Fitbit](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/FitPro). تختلف درجة الدعم بين الأجهزة وتتغير القائمة باستمرار. راجع [قائمة الأجهزة المدعومة على GitHub](https://github.com/Freeyourgadget/Gadgetbridge).
+[Gadgetbridge](https://gadgetbridge.org/) تطبيق مرافق مفتوح المصدر لساعات ذكية متعددة. يتيح لك توصيل الساعة وإدارتها بشكل مستقل، مع تقليل الاعتماد على التطبيقات الاحتكارية. يدعم أجهزة تركز على الخصوصية، منها [ساعة Amazfit Bip](https://amzn.to/3MWQpc3) و[أجهزة Galaxy](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/Galaxy-Buds) و[سماعات الرأس](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/Sony-Headphones) وعدة [طرازات Fitbit](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/FitPro). **تختلف درجة الدعم بين الأجهزة** وتتغير القائمة باستمرار. راجع [**قائمة الأجهزة المدعومة** على GitHub](https://github.com/Freeyourgadget/Gadgetbridge).
 
 {{< youtube id="Nln9euIiQUQ" >}}
 
@@ -73,7 +73,7 @@ ______
 |---------------------|------------------------------------------------|------------------------------------|------------------------|---------------------|----------------|
 | AsteroidOS | عرض دائم، تنبيه بالإمالة، إشعارات الهاتف | LG G Watch، LG Watch Urbane، Sony Smartwatch 3 | نعم | محدودة | $150-$200 |
 | PineTime | تتبع اللياقة، الإشعارات | قابلة للتخصيص ببرنامج InfiniTime الثابت | نعم | محدودة | $25-$50 |
-| The Watchy | شاشة حبر إلكتروني، واجهات قابلة للتخصيص، تطبيقات | قابلة للتخصيص | نعم | واسعة | $80-$100 |
+| Watchy | شاشة حبر إلكتروني، واجهات قابلة للتخصيص، تطبيقات | قابلة للتخصيص | نعم | واسعة | $80-$100 |
 | Bangle.js 2 | قابلة للتعديل، مفتوحة المصدر، تعمل بلغة JavaScript | قابلة للتخصيص | نعم | واسعة | $60-$80 |
 | أجهزة متوافقة مع Gadgetbridge | تختلف باختلاف الأجهزة المدعومة | Amazfit Bip، أجهزة Galaxy، سماعات رأس، طرازات Fitbit | نعم | محدودة | متفاوت |
 

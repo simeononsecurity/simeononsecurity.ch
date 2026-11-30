@@ -1,7 +1,7 @@
 ---
 title: "Datenschutzfreundliche Smartwatch-Optionen für datenbewusste Nutzer"
 date: 2023-05-27
-lastmod: 2026-11-12
+lastmod: 2026-11-30
 toc: true
 draft: false
 description: "Entdecken Sie die besten Smartwatches für Liebhaber des Datenschutzes mit Schwerpunkt auf Datensicherheit und Benutzerkontrolle."
@@ -75,7 +75,7 @@ Denken Sie daran, dass Sie vor dem Kauf immer die Spezifikationen und Funktionen
 | --- | --- | --- | --- | --- | --- |
 | AsteroidOS | Always-on-Display, Tilt-to-Wake, Telefonbenachrichtigungen | LG G Watch, LG Watch Urbane, Sony Smartwatch 3 | Ja | Begrenzt | $150-$200 |
 | PineTime | Fitness-Tracking, Benachrichtigungen | Mit InfiniTime-Firmware anpassbar | Ja | Begrenzt | $25-$50 |
-| The Watchy | E-Paper-Display, anpassbare Zifferblätter, Apps | Anpassbar | Ja | Umfangreich | $80-$100 |
+| Watchy | E-Paper-Display, anpassbare Zifferblätter, Apps | Anpassbar | Ja | Umfangreich | $80-$100 |
 | Bangle.js 2 | Hackbar, Open Source, JavaScript-basiert | Anpassbar | Ja | Umfangreich | $60-$80 |
 | Von Gadgetbridge unterstützte Geräte | Je nach unterstütztem Gerät unterschiedlich | Amazfit Bip, Galaxy-Geräte, Kopfhörer, Fitbit-Modelle | Ja | Begrenzt | Variiert |
 

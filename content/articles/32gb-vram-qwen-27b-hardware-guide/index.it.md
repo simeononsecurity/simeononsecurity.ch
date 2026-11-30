@@ -1,7 +1,7 @@
 ---
 title: "32 GB di VRAM per Qwen 27B: guida all'hardware IA locale per ottobre 2026"
 date: 2026-10-03
-lastmod: 2026-11-29
+lastmod: 2026-11-30
 toc: true
 draft: false
 description: "Guida pratica di ottobre 2026 per eseguire un modello Qwen 27B con 32 GB di memoria dell'acceleratore utilizzabile. Confronta GPU singole, sistemi a due schede, memoria unificata, schede usate da data center, calcolo a noleggio, supporto software e limiti del contesto completo."
@@ -54,7 +54,7 @@ Apple silicon resta interessante per sistemi silenziosi. llama.cpp tratta Metal 
 
 Due schede da 16 GB forniscono 32 GB di VRAM fisica, ma il runtime richiede buffer per dispositivo e spazio di comunicazione. Una scheda può mostrare 13,4 GB usati e l'altra 14,4 GB. La capacità restante non è una riserva pulita di 4 GB per il contesto.
 
-Conta anche il metodo di divisione. **Il layer splitting** assegna livelli diversi a schede diverse. Aumenta la capacità, ma le schede attraversano il modello a turno. **Il tensor splitting** distribuisce il lavoro dello stesso livello su entrambe. Aumenta la comunicazione, ma fa contribuire direttamente entrambi i dispositivi.
+Conta anche il metodo di divisione. **La suddivisione per strati** assegna livelli diversi a schede diverse. Aumenta la capacità, ma le schede attraversano il modello a turno. **La suddivisione tensoriale** distribuisce il lavoro dello stesso livello su entrambe. Aumenta la comunicazione, ma fa contribuire direttamente entrambi i dispositivi.
 
 | Metodo | Vantaggio principale | Costo principale |
 |---|---|---|
@@ -138,7 +138,7 @@ Sono quasi nove mesi di noleggio continuo, oppure circa due anni a otto ore al g
 
 ### Due RTX 5060 Ti da 16 GB
 
-Due schede da 16 GB offrono un percorso CUDA pratico per chi ha bisogno di 32 GB e vuole tutorial, driver e frontend comuni. Usa tensor splitting solo dopo aver verificato formato modello e backend. Layer splitting è più semplice, ma spesso lascia prestazioni inutilizzate.
+Due schede da 16 GB offrono un percorso CUDA pratico per chi ha bisogno di 32 GB e vuole tutorial, driver e frontend comuni. Usa la suddivisione tensoriale solo dopo aver verificato formato modello e backend. La suddivisione per strati è più semplice, ma spesso lascia prestazioni inutilizzate.
 
 Servono anche una scheda madre con due slot utilizzabili, potenza sufficiente e flusso d'aria tra le schede. Una coppia di schede diventa una vera workstation quando si include il costo della piattaforma.
 
@@ -178,7 +178,7 @@ Il test più utile usa un prompt del carico reale. Per il coding, usa una codeba
 
 ## Raccomandazione finale
 
-**Acquista due RTX 5060 Ti da 16 GB per la build CUDA da 32 GB con meno attrito.** Usa tensor split solo dopo un test breve che confermi il backend.
+**Acquista due RTX 5060 Ti da 16 GB per la build CUDA da 32 GB con meno attrito.** Usa la suddivisione tensoriale solo dopo un test breve che confermi il backend.
 
 **Acquista una singola scheda da 32 GB per una workstation più pulita.** Preferisci la scheda con il percorso software migliore per il tuo runner, non quella con meno dollari per gigabyte.
 

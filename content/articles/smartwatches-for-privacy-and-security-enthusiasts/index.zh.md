@@ -1,7 +1,7 @@
 ---
 title: "为精通数据的用户提供隐私至上的智能手表选择"
 date: 2023-05-27
-lastmod: 2026-11-12
+lastmod: 2026-11-30
 toc: true
 draft: false
 description: "发现专为隐私爱好者量身定制的智能手表首选，强调数据安全和用户控制。"
@@ -74,7 +74,7 @@ ______
 | --- | --- | --- | --- | --- | --- |
 | AsteroidOS | 常显屏幕、抬腕唤醒、手机通知 | LG G Watch、LG Watch Urbane、Sony Smartwatch 3 | 是 | 有限 | $150-$200 |
 | PineTime | 健身追踪、通知 | 可通过 InfiniTime 固件定制 | 是 | 有限 | $25-$50 |
-| The Watchy | 电子纸显示屏、可定制表盘、应用 | 可定制 | 是 | 丰富 | $80-$100 |
+| Watchy | 电子纸显示屏、可定制表盘、应用 | 可定制 | 是 | 丰富 | $80-$100 |
 | Bangle.js 2 | 可改造、开源、基于 JavaScript | 可定制 | 是 | 丰富 | $60-$80 |
 | Gadgetbridge 支持的设备 | 因 Gadgetbridge 支持的设备而异 | Amazfit Bip、Galaxy 设备、耳机、Fitbit 型号 | 是 | 有限 | 不定 |
 

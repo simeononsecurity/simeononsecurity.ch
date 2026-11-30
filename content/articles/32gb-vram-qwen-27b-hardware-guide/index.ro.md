@@ -1,7 +1,7 @@
 ---
 title: "32 GB VRAM pentru Qwen 27B: ghid de hardware pentru AI local în octombrie 2026"
 date: 2026-10-03
-lastmod: 2026-11-28
+lastmod: 2026-11-30
 toc: true
 draft: false
 description: "Un ghid practic pentru octombrie 2026 despre rularea unui model Qwen 27B cu 32 GB de memorie utilă a acceleratorului. Compară GPU-uri individuale, sisteme cu două plăci, memorie unificată, plăci de centru de date second-hand, calcul închiriat, suport software și limitele contextului complet."
@@ -54,13 +54,13 @@ Apple silicon rămâne atractiv pentru sisteme silențioase. llama.cpp tratează
 
 Două plăci de 16GB oferă 32GB de VRAM fizică, dar runtime-ul modelului are nevoie și de buffere per dispozitiv și spațiu de comunicare. O placă poate raporta 13.4GB utilizați, iar cealaltă 14.4GB. Capacitatea rămasă nu este o rezervă curată de 4GB pentru context.
 
-Contează și metoda de împărțire. **Layer splitting** atribuie straturi diferite ale modelului unor plăci diferite. Extinde capacitatea, dar plăcile trec pe rând prin model. **Tensor splitting** pune munca aceleiași straturi pe ambele plăci. Comunicarea crește, dar ambele dispozitive contribuie mai direct.
+Contează și metoda de împărțire. **Împărțirea pe straturi** atribuie straturi diferite ale modelului unor plăci diferite. Aceasta mărește capacitatea, dar plăcile parcurg modelul pe rând. **Împărțirea tensorilor** distribuie lucrul aferent aceluiași strat pe ambele plăci. Comunicarea crește, dar ambele dispozitive contribuie mai direct.
 
 | Metodă de împărțire | Beneficiu principal | Cost principal |
 |---|---|---|
 | **Împărțire pe straturi** | Extindere simplă a capacității | O placă așteaptă adesea cât timp lucrează cealaltă |
 | **Împărțire pe tensori** | Calcul paralel mai bun pentru unele workload-uri | Mai mult tuning și trafic între dispozitive |
-| **Descărcare pe CPU și GPU** | Încape modele peste VRAM-ul total | Penalizare mare de viteză când CPU gestionează straturi frecvente |
+| **Descărcare pe CPU și GPU** | Permite rularea modelelor care depășesc memoria VRAM totală | Penalizare mare de viteză când CPU gestionează straturi frecvente |
 
 **Un plan cu două plăci are nevoie de un backend testat înainte de cumpărare.** Generația PCIe, distanța dintre sloturi, alimentarea, suportul driverelor și cuantizarea exactă afectează rezultatul.
 
@@ -105,7 +105,7 @@ Diferența la procesarea promptului contează mai mult decât prețul de pe etic
 
 ## Software-ul face parte din GPU
 
-llama.cpp suportă CUDA, HIP, Metal, Vulkan, SYCL și alte backend-uri. Suportă și inferență hibridă CPU plus GPU, precum și utilizarea mai multor GPU-uri. Aceste funcții nu oferă aceeași performanță între furnizori sau formate de model.
+llama.cpp suportă CUDA, HIP, Metal, Vulkan, SYCL și alte backend-uri. Suportă și inferență hibridă pe CPU și GPU, precum și utilizarea mai multor GPU-uri. Aceste funcții nu oferă aceeași performanță între furnizori sau formate de model.
 
 Aceeași placă fizică arată adesea diferențe mari între:
 
@@ -138,7 +138,7 @@ Este aproape nouă luni de închiriere continuă sau aproximativ doi ani la opt 
 
 ### Două plăci RTX 5060 Ti de 16GB
 
-Două plăci de 16GB oferă o cale CUDA practică pentru cumpărătorii care au nevoie de 32GB și vor tutoriale, drivere și front-end-uri comune. Folosește tensor splitting numai după verificarea formatului modelului și a backend-ului. Layer splitting este mai simplu, dar lasă adesea performanță nefolosită.
+Două plăci de 16GB oferă o cale CUDA practică pentru cumpărătorii care au nevoie de 32GB și vor tutoriale, drivere și front-end-uri comune. Folosește împărțirea tensorilor numai după verificarea formatului modelului și a backend-ului. Împărțirea pe straturi este mai simplă, dar lasă adesea performanță nefolosită.
 
 Această cale are nevoie de o placă de bază cu două sloturi utilizabile, alimentare suficientă și flux de aer între plăci. O pereche de plăci nu mai este o stație mică după includerea costului platformei.
 

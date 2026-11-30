@@ -1,7 +1,7 @@
 ---
 title: "Opcje smartwatcha zapewniające prywatność dla użytkowników dbających o dane"
 date: 2023-05-27
-lastmod: 2026-11-12
+lastmod: 2026-11-30
 toc: true
 draft: false
 description: "Odkryj najlepsze smartwatche dostosowane do potrzeb entuzjastów prywatności, kładące nacisk na bezpieczeństwo danych i kontrolę użytkownika."
@@ -75,7 +75,7 @@ Pamiętaj, aby przed dokonaniem zakupu zawsze zapoznać się ze specyfikacjami i
 | --- | --- | --- | --- | --- | --- |
 | AsteroidOS | Zawsze włączony ekran, wybudzanie ruchem nadgarstka, powiadomienia z telefonu | LG G Watch, LG Watch Urbane, Sony Smartwatch 3 | Tak | Ograniczona | $150-$200 |
 | PineTime | Monitorowanie aktywności, powiadomienia | Możliwość personalizacji z firmware InfiniTime | Tak | Ograniczona | $25-$50 |
-| The Watchy | Ekran e-paper, personalizowane tarcze, aplikacje | Możliwość personalizacji | Tak | Duża | $80-$100 |
+| Watchy | Ekran e-paper, personalizowane tarcze, aplikacje | Możliwość personalizacji | Tak | Duża | $80-$100 |
 | Bangle.js 2 | Możliwość modyfikacji, open source, oparty na JavaScript | Możliwość personalizacji | Tak | Duża | $60-$80 |
 | Urządzenia obsługiwane przez Gadgetbridge | Zależy od urządzeń obsługiwanych przez Gadgetbridge | Amazfit Bip, urządzenia Galaxy, słuchawki, modele Fitbit | Tak | Ograniczona | Różne |
 

@@ -1,7 +1,7 @@
 ---
 title: "32 GB VRAM voor Qwen 27B: hardwaregids voor lokale AI in oktober 2026"
 date: 2026-10-03
-lastmod: 2026-11-28
+lastmod: 2026-11-30
 toc: true
 draft: false
 description: "Praktische gids voor oktober 2026 om een Qwen 27B-model te draaien met 32 GB bruikbaar acceleratorgeheugen. Vergelijk losse GPU's, systemen met twee kaarten, unified memory, gebruikte datacenterkaarten, gehuurde rekenkracht, softwareondersteuning en limieten bij volledige context."
@@ -54,7 +54,7 @@ Apple silicon blijft aantrekkelijk voor stille systemen. llama.cpp behandelt Met
 
 Twee 16GB-kaarten leveren 32 GB fysiek VRAM, maar de runtime heeft per apparaat buffers en communicatieruimte nodig. De ene kaart kan 13,4 GB gebruik melden en de andere 14,4 GB. De resterende capaciteit is geen nette reserve van 4 GB voor context.
 
-Ook de splitsmethode telt. **Layer splitting** wijst verschillende modellagen aan verschillende kaarten toe. Dit vergroot de capaciteit, maar de kaarten doorlopen het model om de beurt. **Tensor splitting** verdeelt werk van dezelfde laag over beide kaarten. De communicatie neemt toe, maar beide apparaten dragen directer bij.
+Ook de splitsmethode telt. **Laagverdeling** wijst verschillende modellagen aan verschillende kaarten toe. Dit vergroot de capaciteit, maar de kaarten doorlopen het model om de beurt. **Tensorverdeling** verdeelt werk van dezelfde laag over beide kaarten. De communicatie neemt toe, maar beide apparaten dragen directer bij.
 
 | Splitsmethode | Belangrijkste voordeel | Belangrijkste kosten |
 |---|---|---|
@@ -138,7 +138,7 @@ Dat is bijna negen maanden continu huren of ongeveer twee jaar bij acht uur per 
 
 ### Twee RTX 5060 Ti-kaarten van 16 GB
 
-Twee 16GB-kaarten bieden een praktische CUDA-route voor kopers die 32 GB nodig hebben en gangbare tutorials, drivers en frontends willen. Gebruik tensor splitting pas na controle van modelindeling en backend. Layer splitting is eenvoudiger, maar laat vaak prestaties liggen.
+Twee 16GB-kaarten bieden een praktische CUDA-route voor kopers die 32 GB nodig hebben en gangbare tutorials, drivers en frontends willen. Gebruik tensorverdeling pas na controle van modelindeling en backend. Laagverdeling is eenvoudiger, maar laat vaak prestaties liggen.
 
 Deze route vraagt ook een moederbord met twee bruikbare slots, voldoende vermogen en luchtstroom tussen de kaarten. Twee kaarten vormen geen kleine workstationbouw zodra platformkosten meetellen.
 
@@ -178,7 +178,7 @@ De nuttigste test gebruikt een prompt uit je echte werklast. Gebruik voor coding
 
 ## Eindadvies
 
-**Koop twee RTX 5060 Ti-kaarten van 16 GB voor de CUDA-build van 32 GB met de minste frictie.** Gebruik tensor split pas nadat een kleine test het backend bevestigt.
+**Koop twee RTX 5060 Ti-kaarten van 16 GB voor de CUDA-build van 32 GB met de minste frictie.** Gebruik tensorverdeling pas nadat een kleine test het backend bevestigt.
 
 **Koop één 32GB-kaart voor een nettere workstation.** Kies de kaart met het sterkste softwarepad voor je runner, niet de kaart met het laagste bedrag per gigabyte.
 

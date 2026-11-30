@@ -1,7 +1,7 @@
 ---
 title: "Des options de smartwatch respectueuses de la vie privée pour les utilisateurs soucieux de leurs données"
 date: 2023-05-27
-lastmod: 2026-11-12
+lastmod: 2026-11-30
 toc: true
 draft: false
 description: "Découvrez les meilleurs choix de smartwatchs conçus pour les adeptes de la protection de la vie privée, qui mettent l'accent sur la sécurité des données et le contrôle de l'utilisateur."
@@ -75,7 +75,7 @@ N'oubliez pas de toujours examiner les spécifications et les caractéristiques 
 | --- | --- | --- | --- | --- | --- |
 | AsteroidOS | Affichage permanent, activation par inclinaison, notifications du téléphone | LG G Watch, LG Watch Urbane, Sony Smartwatch 3 | Oui | Limitée | $150-$200 |
 | PineTime | Suivi de la condition physique, notifications | Personnalisable avec le micrologiciel InfiniTime | Oui | Limitée | $25-$50 |
-| The Watchy | Écran à encre électronique, cadrans personnalisables, applications | Personnalisable | Oui | Étendue | $80-$100 |
+| Watchy | Écran à encre électronique, cadrans personnalisables, applications | Personnalisable | Oui | Étendue | $80-$100 |
 | Bangle.js 2 | Modifiable, open source, basé sur JavaScript | Personnalisable | Oui | Étendue | $60-$80 |
 | Appareils pris en charge par Gadgetbridge | Varie selon les appareils pris en charge par Gadgetbridge | Amazfit Bip, appareils Galaxy, écouteurs, modèles Fitbit | Oui | Limitée | Variable |
 

@@ -1,7 +1,7 @@
 ---
 title: "32 Go de VRAM pour Qwen 27B : guide du matériel IA local pour octobre 2026"
 date: 2026-10-03
-lastmod: 2026-11-29
+lastmod: 2026-11-30
 toc: true
 draft: false
 description: "Guide pratique d'octobre 2026 pour exécuter un modèle Qwen 27B avec 32 Go de mémoire d'accélérateur utilisable. Comparez les GPU uniques, les configurations à deux cartes, la mémoire unifiée, les cartes de centre de données d'occasion, le calcul loué, le support logiciel et les limites du contexte complet."
@@ -54,7 +54,7 @@ Apple silicon reste intéressant pour un système silencieux. llama.cpp traite M
 
 Deux cartes de 16 Go fournissent 32 Go de VRAM physique, mais le runtime a encore besoin de tampons par appareil et d'espace de communication. Une carte peut signaler 13,4 Go utilisés et l'autre 14,4 Go. La capacité restante ne forme pas une réserve nette de 4 Go pour le contexte.
 
-La méthode de répartition compte aussi. **Le layer splitting** assigne différentes couches à différentes cartes. Il augmente la capacité, mais les cartes traversent le modèle à tour de rôle. **Le tensor splitting** place le travail d'une même couche sur les deux cartes. La communication augmente, mais les deux appareils contribuent davantage.
+La méthode de répartition compte aussi. **La répartition par couches** assigne différentes couches à différentes cartes. Elle augmente la capacité, mais les cartes traversent le modèle à tour de rôle. **La répartition tensorielle** place le travail d'une même couche sur les deux cartes. La communication augmente, mais les deux appareils contribuent davantage.
 
 | Méthode de répartition | Avantage principal | Coût principal |
 |---|---|---|
@@ -138,7 +138,7 @@ Cela représente près de neuf mois de location continue, ou environ deux ans à
 
 ### Deux RTX 5060 Ti de 16 Go
 
-Deux cartes de 16 Go fournissent une voie CUDA pratique pour les acheteurs qui ont besoin de 32 Go et veulent des tutoriels, pilotes et frontends courants. Utilisez le tensor splitting après vérification du format et du backend. Le layer splitting est plus simple, mais laisse souvent des performances inutilisées.
+Deux cartes de 16 Go fournissent une voie CUDA pratique pour les acheteurs qui ont besoin de 32 Go et veulent des tutoriels, pilotes et frontends courants. Utilisez la répartition tensorielle après vérification du format et du backend. La répartition par couches est plus simple, mais laisse souvent des performances inutilisées.
 
 Cette voie demande aussi une carte mère avec deux slots utilisables, assez de puissance et un flux d'air entre les cartes. Une paire de cartes devient une vraie station une fois le coût de la plateforme inclus.
 
@@ -178,7 +178,7 @@ Le test le plus utile utilise un prompt de votre charge réelle. Pour le code, u
 
 ## Recommandation finale
 
-**Achetez deux RTX 5060 Ti de 16 Go pour la configuration CUDA 32 Go la plus simple.** N'utilisez le tensor split qu'après un petit test confirmant le fonctionnement du backend.
+**Achetez deux RTX 5060 Ti de 16 Go pour la configuration CUDA 32 Go la plus simple.** N'utilisez la répartition tensorielle qu'après un petit test confirmant le fonctionnement du backend.
 
 **Achetez une carte unique de 32 Go pour une station plus propre.** Préférez la carte avec la meilleure voie logicielle pour votre runner, pas celle qui affiche le moins de dollars par gigaoctet.
 
