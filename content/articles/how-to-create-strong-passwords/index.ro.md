@@ -3,7 +3,7 @@ title: "Cum să creezi parole puternice în 2026: ghid complet"
 draft: false
 toc: true
 date: 2023-05-24
-lastmod: 2026-11-25
+lastmod: 2026-11-29
 description: "Creează parole puternice cu fraze-parolă, date de autentificare unice, manageri de parole și autentificare multifactor."
 tags: ["parole puternice", "securitatea parolelor", "fraze-parolă", "manageri de parole", "Bitwarden", "securitate online", "securitate cibernetică", "puterea parolei", "protecția datelor", "securitate digitală", "bune practici pentru parole", "sfaturi despre parole", "parole sigure", "instrumente de gestionare a parolelor", "confidențialitate online", "protejarea conturilor", "securitatea datelor", "complexitatea parolei", "generator de parole", "autentificare cu doi factori", "crearea parolelor puternice", "ghid de gestionare a parolelor", "sfaturi pentru securitatea parolelor", "crearea unei parole sigure", "protecția parolelor", "gestionarea sigură a parolelor", "avantajele managerilor de parole", "securitatea frazelor-parolă", "recomandări de manageri de parole", "bune practici pentru managerii de parole", "securitatea managerilor de parole", "funcțiile managerilor de parole", "securitatea parolelor în 2026", "spargerea parolelor cu IA", "chei de acces", "autentificare fără parolă", "umplerea automată cu date de autentificare", "încălcări ale securității parolelor", "entropia parolei", "igiena parolelor", "criptare fără cunoaștere", "seif de parole", "autentificare biometrică", "chei de securitate hardware", "politici privind parolele", "securitatea conturilor", "protecția identității", "metode de autentificare"]
 cover: "/img/cover/A_cartoon_character_holding_a_shield_with_a_lock_symbol.webp"
@@ -448,7 +448,7 @@ Servicii importante care acceptă chei de acces:
 - **Chrome, Safari, Edge, Firefox**: suport nativ în browser.
 
 **Primii pași**:
-1. Verifică dacă serviciile acceptă chei de acces (caută „Security Keys” sau „Passkeys” în setările contului).
+1. Verifică dacă serviciile acceptă chei de acces (caută „Security Keys” (chei de securitate) sau „Passkeys” (chei de acces) în setările contului).
 2. Selectează „Add a passkey” (Adaugă o cheie de acces) sau „Create a passkey” (Creează o cheie de acces).
 3. Autentifică-te biometric (Face ID, Touch ID, Windows Hello sau amprentă).
 4. Dispozitivul generează și salvează cheia de acces.
