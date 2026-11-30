@@ -1,7 +1,7 @@
 ---
 title: "32 GB VRAM dla Qwen 27B: przewodnik po sprzęcie lokalnej AI na październik 2026"
 date: 2026-10-03
-lastmod: 2026-11-28
+lastmod: 2026-11-30
 toc: true
 draft: false
 description: "Praktyczny przewodnik na październik 2026 dotyczący uruchamiania modelu Qwen 27B z 32 GB użytecznej pamięci akceleratora. Porównaj pojedyncze GPU, zestawy z dwiema kartami, pamięć współdzieloną, używane karty centrów danych, wynajmowaną moc obliczeniową, obsługę oprogramowania i limity pełnego kontekstu."
@@ -54,7 +54,7 @@ Apple silicon nadal pasuje do cichych systemów. llama.cpp traktuje Metal jako b
 
 Dwie karty 16GB zapewniają 32GB fizycznego VRAM, ale runtime modelu potrzebuje też buforów dla każdego urządzenia i miejsca na komunikację. Jedna karta może raportować 13.4GB użycia, a druga 14.4GB. Pozostała pojemność nie tworzy czystej rezerwy 4GB na kontekst.
 
-Znaczenie ma także metoda podziału. **Layer splitting** przypisuje różne warstwy modelu różnym kartom. Zwiększa pojemność, ale karty przechodzą przez model na zmianę. **Tensor splitting** umieszcza pracę z tej samej warstwy na obu kartach. Zwiększa komunikację, lecz pozwala obu urządzeniom bardziej bezpośrednio uczestniczyć w obliczeniach.
+Znaczenie ma także metoda podziału. **Podział warstw** przypisuje różne warstwy modelu różnym kartom. Zwiększa pojemność, ale karty przechodzą przez model na zmianę. **Podział tensorów** umieszcza pracę z tej samej warstwy na obu kartach. Zwiększa komunikację, lecz pozwala obu urządzeniom bardziej bezpośrednio uczestniczyć w obliczeniach.
 
 | Metoda podziału | Główna korzyść | Główny koszt |
 |---|---|---|
@@ -105,7 +105,7 @@ Różnica w przetwarzaniu promptu jest ważniejsza niż cena na naklejce. Jedno 
 
 ## Oprogramowanie jest częścią GPU
 
-llama.cpp obsługuje CUDA, HIP, Metal, Vulkan, SYCL i inne backendy. Obsługuje także hybrydową inferencję CPU plus GPU oraz użycie wielu GPU. Te funkcje nie zapewniają identycznej wydajności na różnych dostawcach ani formatach modeli.
+llama.cpp obsługuje CUDA, HIP, Metal, Vulkan, SYCL i inne backendy. Obsługuje także hybrydową inferencję CPU i GPU oraz użycie wielu GPU. Te funkcje nie zapewniają identycznej wydajności na różnych dostawcach ani formatach modeli.
 
 Ta sama fizyczna karta często pokazuje duże różnice między:
 
@@ -138,7 +138,7 @@ To prawie dziewięć miesięcy ciągłego wynajmu lub około dwa lata przy ośmi
 
 ### Dwie karty RTX 5060 Ti 16GB
 
-Dwie karty 16GB dają praktyczną ścieżkę CUDA kupującym, którzy potrzebują 32GB oraz popularnych poradników, sterowników i frontendów. Tensor splitting stosuj dopiero po sprawdzeniu formatu modelu i backendu. Layer splitting jest prostszy, lecz często pozostawia niewykorzystaną wydajność.
+Dwie karty 16GB dają praktyczną ścieżkę CUDA kupującym, którzy potrzebują 32GB oraz popularnych poradników, sterowników i frontendów. Podział tensorów stosuj dopiero po sprawdzeniu formatu modelu i backendu. Podział warstw jest prostszy, lecz często pozostawia niewykorzystaną wydajność.
 
 Ta ścieżka wymaga także płyty głównej z dwoma użytecznymi gniazdami, odpowiedniego zasilania i przepływu powietrza między kartami. Para kart nie tworzy małej stacji roboczej po doliczeniu kosztu platformy.
 
@@ -178,7 +178,7 @@ Najlepszy test używa promptu z twojego prawdziwego obciążenia. Do kodowania u
 
 ## Ostateczna rekomendacja
 
-**Kup dwie karty RTX 5060 Ti 16GB jako najmniej kłopotliwy zestaw CUDA 32GB.** Konfiguracji tensor-split użyj dopiero po małym teście potwierdzającym działanie backendu.
+**Kup dwie karty RTX 5060 Ti 16GB jako najmniej kłopotliwy zestaw CUDA 32GB.** Konfiguracji podział tensorów użyj dopiero po małym teście potwierdzającym działanie backendu.
 
 **Kup jedną kartę 32GB, gdy potrzebujesz prostszej stacji roboczej.** Wybierz kartę z lepszą ścieżką oprogramowania dla wybranego runnera, a nie kartę z najniższą liczbą dolarów za gigabajt.
 
