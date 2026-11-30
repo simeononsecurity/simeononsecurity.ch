@@ -3,7 +3,7 @@ title: "Le cinque principali certificazioni di cybersecurity per i professionist
 draft: false
 toc: true
 date: 2023-05-26
-lastmod: 2026-11-14
+lastmod: 2026-11-30
 description: "Confronta le certificazioni di cybersecurity per costo, ambito, valore professionale e responsabilità di protezione."
 tags: ["certificazioni di cybersecurity", "certificazioni non tecniche", "professionisti aziendali", "sicurezza delle informazioni", "gestione della privacy", "competenze di cybersecurity", "protezione dei dati", "programmi di certificazione", "CISSP", "CIPP E", "CIPM", "CISM", "CIPP US", "governance della sicurezza", "normative sulla privacy", "conformità", "gestione dei rischi", "privacy delle informazioni", "sicurezza aziendale", "privacy dei dati", "certificazioni 2026", "leadership della sicurezza", "professionista della privacy", "cybersecurity aziendale", "certificazioni esecutive", "certificazioni manageriali", "conformità della sicurezza", "conformità al GDPR", "conformità al CCPA", "conformità a HIPAA", "responsabile della protezione dei dati", "responsabile della privacy", "responsabile della sicurezza", "governance della cybersecurity", "valutazione dei rischi", "framework di sicurezza", "framework di privacy", "costo della certificazione", "ROI della certificazione", "avanzamento professionale", "aumento salariale", "competenze di sicurezza aziendale", "sicurezza d'impresa", "sicurezza organizzativa", "strategia di sicurezza", "strategia di privacy", "gestione della conformità", "gestione dei programmi di sicurezza", "gestione dei programmi di privacy", "gestione dei rischi aziendali", "politica di sicurezza", "politica sulla privacy"]
 cover: "/img/cover/An_image_featuring_a_group_of_diverse_business_professional.webp"
@@ -568,9 +568,9 @@ Caratteristiche distintive di CISM:
 
 ### I quattro domini CISM (2026)
 
-CISM comprende quattro domini:
+Il [programma dell’esame CISM di ISACA](https://www.isaca.org/credentialing/cism/cism-exam-content-outline) ripartisce le domande in quattro domini. Il programma in vigore dal 3 novembre 2026 aggiunge l’architettura aziendale e l’architettura della sicurezza delle informazioni.
 
-#### Dominio 1: Governance della sicurezza delle informazioni (17%)
+#### Dominio 1: Governance della sicurezza delle informazioni (18%)
 
 Questo dominio riguarda la creazione e il mantenimento di un framework di governance della sicurezza delle informazioni:
 
@@ -687,7 +687,7 @@ Questo è il dominio più ampio e si concentra sulla creazione e gestione dei pr
 - pianificazione del disaster recovery
 - test e manutenzione
 
-#### Dominio 4: Gestione degli incidenti (30%)
+#### Dominio 4: Gestione degli incidenti (29%)
 
 Questo dominio copre la risposta e la gestione degli incidenti di sicurezza:
 
@@ -734,11 +734,11 @@ Questo dominio copre la risposta e la gestione degli incidenti di sicurezza:
 - fino a **due anni** di esperienza nella sicurezza possono essere sostituiti da esperienza generale IT
 
 **Esame**
-- **200 domande**: 150 valutate e 50 di prova non identificate
+- **150 domande**
 - **Durata**: quattro ore
 - **Formato**: scelta multipla
 - **Punteggio minimo**: 450/800 (punteggio scalato)
-- **Modalità**: centri d'esame Pearson VUE o sorveglianza online
+- **Modalità**: centri d'esame [PSI](https://www.isaca.org/en/credentialing/cism) o sorveglianza online
 
 **Formazione professionale continua (CPE)**
 - **120 ore CPE** in un periodo di certificazione triennale

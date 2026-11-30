@@ -3,7 +3,7 @@ title: "Les 5 millors certificacions de ciberseguretat per a professionals dels 
 draft: false
 toc: true
 date: 2023-05-26
-lastmod: 2026-11-13
+lastmod: 2026-11-30
 description: "Compara certificacions de ciberseguretat per a professionals dels negocis pel cost, l'abast, el valor professional i les responsabilitats de protecció."
 tags: ["certificacions de ciberseguretat", "certificacions no tècniques", "professionals dels negocis", "seguretat de la informació", "gestió de la privacitat", "competències de ciberseguretat", "protecció de dades", "programes de certificació", "CISSP", "CIPP E", "CIPM", "CISM", "CIPP US", "governança de la seguretat", "normativa de privacitat", "compliment", "gestió de riscos", "privacitat de la informació", "seguretat empresarial", "privacitat de dades", "certificacions 2026", "lideratge de seguretat", "professional de privacitat", "ciberseguretat empresarial", "certificacions executives", "certificacions de gestió", "compliment de seguretat", "compliment del GDPR", "compliment de la CCPA", "compliment de la HIPAA", "delegat de protecció de dades", "responsable de privacitat", "gestor de seguretat", "governança de ciberseguretat", "avaluació de riscos", "marcs de seguretat", "marcs de privacitat", "cost de certificació", "retorn de la inversió en certificació", "progressió professional", "augment salarial", "competències de seguretat empresarial", "seguretat de les empreses", "seguretat organitzativa", "estratègia de seguretat", "estratègia de privacitat", "gestió del compliment", "gestió de programes de seguretat", "gestió de programes de privacitat", "gestió del risc empresarial", "política de seguretat", "política de privacitat"]
 cover: "/img/cover/An_image_featuring_a_group_of_diverse_business_professional.webp"
@@ -566,9 +566,9 @@ Diferenciadors clau de CISM:
 
 ### Els quatre dominis CISM (2026)
 
-CISM cobreix quatre dominis amplis:
+El [temari de l’examen CISM d’ISACA](https://www.isaca.org/credentialing/cism/cism-exam-content-outline) distribueix les preguntes en quatre dominis. El temari vigent des del 3 de novembre de 2026 incorpora l’arquitectura empresarial i l’arquitectura de la seguretat de la informació.
 
-#### Domini 1: Governança de la seguretat de la informació (17%)
+#### Domini 1: Governança de la seguretat de la informació (18%)
 
 Aquest domini se centra a establir i mantenir un marc de governança de seguretat de la informació:
 
@@ -685,7 +685,7 @@ Aquest és el domini més ampli i se centra a crear i gestionar programes de seg
 - Planificació de la recuperació davant desastres
 - Proves i manteniment
 
-#### Domini 4: Gestió d'incidents (30%)
+#### Domini 4: Gestió d'incidents (29%)
 
 Aquest domini cobreix la resposta i gestió d'incidents de seguretat:
 
@@ -732,11 +732,11 @@ Aquest domini cobreix la resposta i gestió d'incidents de seguretat:
 - Es poden substituir fins a **2 anys** d'experiència en seguretat de la informació per experiència general en TI
 
 **Examen**
-- **200 preguntes**: 150 puntuables i 50 de prova (no identificades)
+- **150 preguntes**
 - **Durada**: 4 hores
 - **Format**: Opció múltiple
 - **Puntuació d'aprovat**: 450/800 (puntuació escalada)
-- **Modalitat**: Centres Pearson VUE o supervisió en línia
+- **Modalitat**: Centres [PSI](https://www.isaca.org/en/credentialing/cism) o supervisió en línia
 
 **Formació professional contínua (CPE)**
 - **120 hores CPE** durant un període de certificació de 3 anys

@@ -3,7 +3,7 @@ title: "5 najważniejszych certyfikatów cyberbezpieczeństwa dla profesjonalist
 draft: false
 toc: true
 date: 2023-05-26
-lastmod: 2026-11-14
+lastmod: 2026-11-30
 description: "Porównaj certyfikaty cyberbezpieczeństwa dla profesjonalistów biznesowych pod względem kosztów, zakresu, wartości dla kariery i odpowiedzialności za ochronę."
 tags: ["certyfikaty cyberbezpieczeństwa", "certyfikaty nietechniczne", "profesjonaliści biznesowi", "bezpieczeństwo informacji", "zarządzanie prywatnością", "umiejętności cyberbezpieczeństwa", "ochrona danych", "programy certyfikacyjne", "CISSP", "CIPP E", "CIPM", "CISM", "CIPP US", "ład bezpieczeństwa", "przepisy dotyczące prywatności", "zgodność", "zarządzanie ryzykiem", "prywatność informacji", "bezpieczeństwo biznesu", "prywatność danych", "certyfikaty 2026", "przywództwo w obszarze bezpieczeństwa", "specjalista ds. prywatności", "cyberbezpieczeństwo biznesowe", "certyfikaty dla kadry kierowniczej", "certyfikaty zarządzania", "zgodność bezpieczeństwa", "zgodność z GDPR", "zgodność z CCPA", "zgodność z HIPAA", "inspektor ochrony danych", "inspektor prywatności", "menedżer bezpieczeństwa", "ład cyberbezpieczeństwa", "ocena ryzyka", "ramy bezpieczeństwa", "ramy prywatności", "koszt certyfikacji", "zwrot z certyfikacji", "rozwój kariery", "wzrost wynagrodzenia", "umiejętności bezpieczeństwa biznesowego", "bezpieczeństwo przedsiębiorstwa", "bezpieczeństwo organizacji", "strategia bezpieczeństwa", "strategia prywatności", "zarządzanie zgodnością", "zarządzanie programem bezpieczeństwa", "zarządzanie programem prywatności", "zarządzanie ryzykiem biznesowym", "polityka bezpieczeństwa", "polityka prywatności"]
 cover: "/img/cover/An_image_featuring_a_group_of_diverse_business_professional.webp"
@@ -568,9 +568,9 @@ Najważniejsze wyróżniki CISM:
 
 ### Cztery domeny CISM (2026)
 
-CISM obejmuje cztery kompleksowe domeny:
+[Zakres egzaminu CISM publikowany przez ISACA](https://www.isaca.org/credentialing/cism/cism-exam-content-outline) dzieli pytania na cztery domeny. Zakres obowiązujący od 3 listopada 2026 r. obejmuje także architekturę przedsiębiorstwa i architekturę bezpieczeństwa informacji.
 
-#### Domena 1: Ład bezpieczeństwa informacji (17%)
+#### Domena 1: Ład bezpieczeństwa informacji (18%)
 
 Domena dotyczy tworzenia i utrzymywania ram ładu bezpieczeństwa informacji.
 
@@ -687,7 +687,7 @@ Największa domena koncentruje się na tworzeniu i prowadzeniu programów bezpie
 - planowanie odtwarzania po awarii
 - testowanie i utrzymanie
 
-#### Domena 4: Zarządzanie incydentami (30%)
+#### Domena 4: Zarządzanie incydentami (29%)
 
 Ta domena obejmuje reagowanie na incydenty bezpieczeństwa i zarządzanie nimi.
 
@@ -734,11 +734,11 @@ Ta domena obejmuje reagowanie na incydenty bezpieczeństwa i zarządzanie nimi.
 - maksymalnie **2 lata** doświadczenia w bezpieczeństwie informacji można zastąpić ogólnym doświadczeniem IT
 
 **Egzamin**
-- **200 pytań**: 150 ocenianych i 50 nieoznaczonych pytań próbnych
+- **150 pytań**
 - **Czas**: 4 godziny
 - **Format**: pytania wielokrotnego wyboru
 - **Wynik zaliczający**: 450/800 (wynik przeskalowany)
-- **Forma**: ośrodki egzaminacyjne Pearson VUE lub egzamin online z nadzorem
+- **Forma**: ośrodki egzaminacyjne [PSI](https://www.isaca.org/en/credentialing/cism) lub egzamin online z nadzorem
 
 **Ustawiczne kształcenie zawodowe (CPE)**
 - **120 godzin CPE** w trzyletnim okresie certyfikacji

@@ -3,7 +3,7 @@ title: "De top 5 cyberbeveiligingscertificeringen voor zakelijke professionals"
 draft: false
 toc: true
 date: 2023-05-26
-lastmod: 2026-11-14
+lastmod: 2026-11-30
 description: "Vergelijk cyberbeveiligingscertificeringen voor zakelijke professionals op kosten, reikwijdte, carrièremogelijkheden en beschermingsverantwoordelijkheden."
 tags: ["cyberbeveiligingscertificeringen", "niet-technische certificeringen", "zakelijke professionals", "informatiebeveiliging", "privacybeheer", "vaardigheden in cyberbeveiliging", "gegevensbescherming", "certificeringsprogramma's", "CISSP", "CIPP E", "CIPM", "CISM", "CIPP US", "beveiligingsgovernance", "privacyregelgeving", "naleving", "risicobeheer", "informatieprivacy", "bedrijfsbeveiliging", "gegevensprivacy", "certificeringen 2026", "beveiligingsleiderschap", "privacyprofessional", "cyberbeveiliging voor bedrijven", "certificeringen voor leidinggevenden", "managementcertificeringen", "beveiligingsnaleving", "GDPR-naleving", "CCPA-naleving", "HIPAA-naleving", "functionaris voor gegevensbescherming", "privacyfunctionaris", "beveiligingsmanager", "governance voor cyberbeveiliging", "risicobeoordeling", "beveiligingsframeworks", "privacyframeworks", "certificeringskosten", "rendement van certificering", "loopbaanontwikkeling", "salarisstijging", "beveiligingsvaardigheden voor bedrijven", "enterprise-beveiliging", "beveiliging van organisaties", "beveiligingsstrategie", "privacystrategie", "compliancemanagement", "beheer van beveiligingsprogramma's", "beheer van privacyprogramma's", "bedrijfsrisicobeheer", "beveiligingsbeleid", "privacybeleid"]
 cover: "/img/cover/An_image_featuring_a_group_of_diverse_business_professional.webp"
@@ -568,9 +568,9 @@ De belangrijkste kenmerken van CISM:
 
 ### De vier CISM-domeinen (2026)
 
-CISM behandelt vier brede domeinen:
+Het [CISM-examenoverzicht van ISACA](https://www.isaca.org/credentialing/cism/cism-exam-content-outline) verdeelt de vragen over vier domeinen. Het overzicht dat sinds 3 november 2026 geldt, voegt enterprise-architectuur en informatiebeveiligingsarchitectuur toe.
 
-#### Domein 1: Governance van informatiebeveiliging (17%)
+#### Domein 1: Governance van informatiebeveiliging (18%)
 
 Dit domein richt zich op het opzetten en onderhouden van een governancekader voor informatiebeveiliging.
 
@@ -687,7 +687,7 @@ Dit grootste domein richt zich op het opbouwen en beheren van beveiligingsprogra
 - plannen voor noodherstel
 - testen en onderhoud
 
-#### Domein 4: Incidentbeheer (30%)
+#### Domein 4: Incidentbeheer (29%)
 
 Dit domein behandelt de respons op beveiligingsincidenten en het beheer daarvan.
 
@@ -734,11 +734,11 @@ Dit domein behandelt de respons op beveiligingsincidenten en het beheer daarvan.
 - maximaal **2 jaar** ervaring in informatiebeveiliging mag worden vervangen door algemene IT-ervaring
 
 **Examen**
-- **200 vragen**: 150 tellen mee voor de score, 50 zijn niet-herkende proefvragen
+- **150 vragen**
 - **Duur**: 4 uur
 - **Vorm**: meerkeuze
 - **Voldoende score**: 450/800 (geschaalde score)
-- **Afname**: Pearson VUE-examencentra of online proctoring
+- **Afname**: [PSI](https://www.isaca.org/en/credentialing/cism)-examencentra of online proctoring
 
 **Voortdurende professionele ontwikkeling (CPE)**
 - **120 CPE-uren** per certificeringsperiode van 3 jaar

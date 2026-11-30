@@ -3,7 +3,7 @@ title: "Top 5 Cybersecurity Certifications for Business Pros"
 draft: false
 toc: true
 date: 2023-05-26
-lastmod: 2026-05-24
+lastmod: 2026-11-30
 description: "Compare cybersecurity certifications for business professionals by cost, scope, career value, and protection responsibilities."
 tags: ["cybersecurity certifications", "non-technical certifications", "business professionals", "information security", "privacy management", "cybersecurity skills", "data protection", "certification programs", "CISSP", "CIPP E", "CIPM", "CISM", "CIPP US", "security governance", "privacy regulations", "compliance", "risk management", "information privacy", "business security", "data privacy", "2026 certifications", "security leadership", "privacy professional", "business cybersecurity", "executive certifications", "management certifications", "security compliance", "GDPR compliance", "CCPA compliance", "HIPAA compliance", "data protection officer", "privacy officer", "security manager", "cybersecurity governance", "risk assessment", "security frameworks", "privacy frameworks", "certification cost", "certification ROI", "career advancement", "salary increase", "business security skills", "enterprise security", "organizational security", "security strategy", "privacy strategy", "compliance management", "security program management", "privacy program management", "business risk management", "security policy", "privacy policy"]
 cover: "/img/cover/An_image_featuring_a_group_of_diverse_business_professional.webp"
@@ -568,9 +568,9 @@ Key differentiators of CISM:
 
 ### The Four CISM Domains (2026)
 
-CISM covers four comprehensive domains:
+[ISACA’s CISM exam outline](https://www.isaca.org/credentialing/cism/cism-exam-content-outline) divides the questions across four domains. The outline effective November 3, 2026, adds enterprise architecture and information security architecture.
 
-#### Domain 1: Information Security Governance (17%)
+#### Domain 1: Information Security Governance (18%)
 
 This domain focuses on establishing and maintaining an information security governance framework:
 
@@ -687,7 +687,7 @@ This is the largest domain, focusing on building and managing security programs:
 - Disaster recovery planning
 - Testing and maintenance
 
-#### Domain 4: Incident Management (30%)
+#### Domain 4: Incident Management (29%)
 
 This domain covers responding to and managing security incidents:
 
@@ -734,11 +734,11 @@ This domain covers responding to and managing security incidents:
 - A maximum of **2 years** of information security experience can be substituted with general IT experience
 
 **Exam**
-- **200 questions**: 150 scored, 50 pretest (not identified)
+- **150 questions**
 - **Duration**: 4 hours
 - **Format**: Multiple-choice
 - **Passing Score**: 450/800 (scaled scoring)
-- **Delivery**: Pearson VUE testing centers or online proctoring
+- **Delivery**: [PSI](https://www.isaca.org/en/credentialing/cism) testing centers or online proctoring
 
 **Continuing Professional Education (CPE)**
 - **120 CPE hours** over a 3-year certification period

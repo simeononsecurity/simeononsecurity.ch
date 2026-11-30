@@ -3,7 +3,7 @@ title: "Die fünf wichtigsten Cybersicherheitszertifizierungen für Geschäftsle
 draft: false
 toc: true
 date: 2023-05-26
-lastmod: 2026-11-14
+lastmod: 2026-11-30
 description: "Vergleichen Sie Cybersicherheitszertifizierungen für Geschäftsleute nach Kosten, Umfang, beruflichem Nutzen und Schutzaufgaben."
 tags: ["Cybersicherheitszertifizierungen", "nichttechnische Zertifizierungen", "Geschäftsleute", "Informationssicherheit", "Datenschutzmanagement", "Cybersicherheitskenntnisse", "Schutz personenbezogener Daten", "Zertifizierungsprogramme", "CISSP", "CIPP E", "CIPM", "CISM", "CIPP US", "Sicherheitsgovernance", "Datenschutzvorschriften", "Regelkonformität", "Risikomanagement", "Informationsdatenschutz", "Unternehmenssicherheit", "Datenschutz", "Zertifizierungen 2026", "Sicherheitsführung", "Datenschutzfachleute", "Cybersicherheit für Unternehmen", "Zertifizierungen für Führungskräfte", "Managementzertifizierungen", "Sicherheitscompliance", "DSGVO-Compliance", "CCPA-Konformität", "HIPAA-Konformität", "Datenschutzbeauftragte", "Datenschutzverantwortliche", "Sicherheitsmanager", "Cybersicherheitsgovernance", "Risikobewertung", "Sicherheitsrahmenwerke", "Datenschutzrahmenwerke", "Zertifizierungskosten", "Zertifizierungsrendite", "beruflicher Aufstieg", "Gehaltserhöhung", "Sicherheitskenntnisse für Unternehmen", "Unternehmenssicherheit", "Organisationssicherheit", "Sicherheitsstrategie", "Datenschutzstrategie", "Regelkonformitätsmanagement", "Management von Sicherheitsprogrammen", "Management von Datenschutzprogrammen", "Unternehmensrisikomanagement", "Sicherheitsrichtlinien", "Datenschutzrichtlinien"]
 cover: "/img/cover/An_image_featuring_a_group_of_diverse_business_professional.webp"
@@ -568,9 +568,9 @@ Wesentliche Merkmale von CISM:
 
 ### Die vier CISM-Domänen (2026)
 
-CISM umfasst vier breite Domänen:
+Der [CISM-Prüfungsplan von ISACA](https://www.isaca.org/credentialing/cism/cism-exam-content-outline) verteilt die Fragen auf vier Domänen. Der seit dem 3. November 2026 gültige Prüfungsplan ergänzt die Themen Unternehmensarchitektur und Informationssicherheitsarchitektur.
 
-#### Domäne 1: Governance der Informationssicherheit (17%)
+#### Domäne 1: Governance der Informationssicherheit (18%)
 
 Diese Domäne behandelt den Aufbau und die Pflege eines Governance-Rahmens für Informationssicherheit:
 
@@ -687,7 +687,7 @@ Diese größte Domäne behandelt den Aufbau und die Verwaltung von Sicherheitspr
 - Notfallwiederherstellung planen
 - Pläne testen und pflegen
 
-#### Domäne 4: Vorfallmanagement (30%)
+#### Domäne 4: Vorfallmanagement (29%)
 
 Diese Domäne behandelt die Reaktion auf Sicherheitsvorfälle und deren Verwaltung:
 
@@ -734,11 +734,11 @@ Diese Domäne behandelt die Reaktion auf Sicherheitsvorfälle und deren Verwaltu
 - Bis zu **zwei Jahre** Erfahrung in der Informationssicherheit können durch allgemeine IT-Erfahrung ersetzt werden.
 
 **Prüfung**
-- **200 Fragen**: 150 gewertete Fragen und 50 nicht gekennzeichnete Testfragen
+- **150 Fragen**
 - **Dauer**: vier Stunden
 - **Format**: Multiple Choice
 - **Bestehensgrenze**: 450/800 (skalierte Bewertung)
-- **Durchführung**: Pearson-VUE-Prüfungszentren oder Online-Aufsicht
+- **Durchführung**: Prüfungszentren von [PSI](https://www.isaca.org/en/credentialing/cism) oder Online-Aufsicht
 
 **Berufliche Weiterbildung (CPE)**
 - **120 CPE-Stunden** innerhalb eines dreijährigen Zertifizierungszeitraums

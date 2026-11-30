@@ -3,7 +3,7 @@ title: "Top 5 certificări de securitate cibernetică pentru profesioniștii din
 draft: false
 toc: true
 date: 2023-05-26
-lastmod: 2026-11-14
+lastmod: 2026-11-30
 description: "Compară certificările de securitate cibernetică pentru profesioniștii din mediul de afaceri după cost, domeniu, valoare profesională și responsabilități de protecție."
 tags: ["certificări de securitate cibernetică", "certificări non-tehnice", "profesioniști din mediul de afaceri", "securitatea informațiilor", "gestionarea confidențialității", "competențe de securitate cibernetică", "protecția datelor", "programe de certificare", "CISSP", "CIPP E", "CIPM", "CISM", "CIPP US", "guvernanța securității", "reglementări privind confidențialitatea", "conformitate", "gestionarea riscurilor", "confidențialitatea informațiilor", "securitatea afacerilor", "confidențialitatea datelor", "certificări 2026", "conducere în securitate", "specialist în confidențialitate", "securitate cibernetică pentru afaceri", "certificări executive", "certificări de management", "conformitate de securitate", "conformitate GDPR", "conformitate CCPA", "conformitate HIPAA", "responsabil cu protecția datelor", "responsabil cu confidențialitatea", "manager de securitate", "guvernanța securității cibernetice", "evaluarea riscurilor", "cadre de securitate", "cadre de confidențialitate", "costul certificării", "randamentul certificării", "dezvoltarea carierei", "creșterea salariului", "competențe de securitate pentru afaceri", "securitatea întreprinderii", "securitatea organizațională", "strategia de securitate", "strategia de confidențialitate", "gestionarea conformității", "gestionarea programului de securitate", "gestionarea programului de confidențialitate", "gestionarea riscurilor de afaceri", "politica de securitate", "politica de confidențialitate"]
 cover: "/img/cover/An_image_featuring_a_group_of_diverse_business_professional.webp"
@@ -568,9 +568,9 @@ Principalele caracteristici distinctive ale CISM:
 
 ### Cele patru domenii CISM (2026)
 
-CISM acoperă patru domenii ample:
+[Programa examenului CISM publicată de ISACA](https://www.isaca.org/credentialing/cism/cism-exam-content-outline) împarte întrebările în patru domenii. Programa în vigoare din 3 noiembrie 2026 adaugă arhitectura întreprinderii și arhitectura securității informațiilor.
 
-#### Domeniul 1: Guvernanța securității informațiilor (17%)
+#### Domeniul 1: Guvernanța securității informațiilor (18%)
 
 Acest domeniu se concentrează pe stabilirea și menținerea unui cadru de guvernanță pentru securitatea informațiilor.
 
@@ -687,7 +687,7 @@ Acesta este cel mai mare domeniu și se concentrează pe construirea și gestion
 - planificarea recuperării în caz de dezastru
 - testare și mentenanță
 
-#### Domeniul 4: Gestionarea incidentelor (30%)
+#### Domeniul 4: Gestionarea incidentelor (29%)
 
 Acest domeniu acoperă răspunsul la incidentele de securitate și gestionarea lor.
 
@@ -734,11 +734,11 @@ Acest domeniu acoperă răspunsul la incidentele de securitate și gestionarea l
 - cel mult **2 ani** de experiență în securitatea informațiilor pot fi înlocuiți cu experiență IT generală
 
 **Examen**
-- **200 de întrebări**: 150 evaluate și 50 întrebări de test neidentificate
+- **150 de întrebări**
 - **Durată**: 4 ore
 - **Format**: alegere multiplă
 - **Punctaj de promovare**: 450/800 (punctaj scalat)
-- **Susținere**: centre Pearson VUE sau examen online supravegheat
+- **Susținere**: centre [PSI](https://www.isaca.org/en/credentialing/cism) sau examen online supravegheat
 
 **Educație profesională continuă (CPE)**
 - **120 de ore CPE** într-o perioadă de certificare de trei ani

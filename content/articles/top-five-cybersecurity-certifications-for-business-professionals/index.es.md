@@ -3,7 +3,7 @@ title: "Las cinco principales certificaciones de ciberseguridad para profesional
 draft: false
 toc: true
 date: 2023-05-26
-lastmod: 2026-11-13
+lastmod: 2026-11-30
 description: "Compare certificaciones de ciberseguridad para profesionales de empresa por costo, alcance, valor profesional y responsabilidades de protección."
 tags: ["certificaciones de ciberseguridad", "certificaciones no técnicas", "profesionales de empresa", "seguridad de la información", "gestión de privacidad", "competencias de ciberseguridad", "protección de datos", "programas de certificación", "CISSP", "CIPP E", "CIPM", "CISM", "CIPP US", "gobernanza de seguridad", "regulaciones de privacidad", "cumplimiento", "gestión de riesgos", "privacidad de la información", "seguridad empresarial", "privacidad de datos", "certificaciones 2026", "liderazgo de seguridad", "profesional de privacidad", "ciberseguridad empresarial", "certificaciones ejecutivas", "certificaciones de gestión", "cumplimiento de seguridad", "cumplimiento del RGPD", "cumplimiento de la CCPA", "cumplimiento de HIPAA", "delegado de protección de datos", "responsable de privacidad", "gerente de seguridad", "gobernanza de ciberseguridad", "evaluación de riesgos", "marcos de seguridad", "marcos de privacidad", "costo de certificación", "retorno de la inversión en certificación", "progresión profesional", "aumento salarial", "competencias de seguridad empresarial", "seguridad corporativa", "seguridad organizativa", "estrategia de seguridad", "estrategia de privacidad", "gestión del cumplimiento", "gestión de programas de seguridad", "gestión de programas de privacidad", "gestión de riesgos empresariales", "política de seguridad", "política de privacidad"]
 cover: "/img/cover/An_image_featuring_a_group_of_diverse_business_professional.webp"
@@ -568,9 +568,9 @@ Diferencias clave de CISM:
 
 ### Los cuatro dominios CISM (2026)
 
-CISM cubre cuatro dominios amplios:
+El [temario del examen CISM de ISACA](https://www.isaca.org/credentialing/cism/cism-exam-content-outline) distribuye las preguntas en cuatro dominios. El temario vigente desde el 3 de noviembre de 2026 incorpora la arquitectura empresarial y la arquitectura de seguridad de la información.
 
-#### Dominio 1: Gobernanza de la seguridad de la información (17%)
+#### Dominio 1: Gobernanza de la seguridad de la información (18%)
 
 Este dominio aborda el establecimiento y mantenimiento de un marco de gobernanza de seguridad de la información:
 
@@ -687,7 +687,7 @@ Este es el dominio más amplio y se centra en crear y gestionar programas de seg
 - Planificación de recuperación ante desastres
 - Pruebas y mantenimiento
 
-#### Dominio 4: Gestión de incidentes (30%)
+#### Dominio 4: Gestión de incidentes (29%)
 
 Este dominio cubre la respuesta y gestión de incidentes de seguridad:
 
@@ -734,11 +734,11 @@ Este dominio cubre la respuesta y gestión de incidentes de seguridad:
 - Se pueden sustituir hasta **dos años** de experiencia en seguridad por experiencia general en TI
 
 **Examen**
-- **200 preguntas**: 150 puntuables y 50 de prueba no identificadas
+- **150 preguntas**
 - **Duración**: cuatro horas
 - **Formato**: opción múltiple
 - **Nota de aprobación**: 450/800 (puntuación escalada)
-- **Modalidad**: centros Pearson VUE o supervisión en línea
+- **Modalidad**: centros [PSI](https://www.isaca.org/en/credentialing/cism) o supervisión en línea
 
 **Formación profesional continua (CPE)**
 - **120 horas CPE** durante un ciclo de certificación de tres años

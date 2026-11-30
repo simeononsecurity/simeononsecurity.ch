@@ -3,7 +3,7 @@ title: "Les cinq principales certifications en cybersécurité pour les professi
 draft: false
 toc: true
 date: 2023-05-26
-lastmod: 2026-11-13
+lastmod: 2026-11-30
 description: "Comparez les certifications en cybersécurité selon leur coût, leur portée, leur valeur professionnelle et les responsabilités de protection."
 tags: ["certifications en cybersécurité", "certifications non techniques", "professionnels de l'entreprise", "sécurité de l'information", "gestion de la confidentialité", "compétences en cybersécurité", "protection des données", "programmes de certification", "CISSP", "CIPP E", "CIPM", "CISM", "CIPP US", "gouvernance de la sécurité", "réglementations sur la confidentialité", "conformité", "gestion des risques", "confidentialité de l'information", "sécurité des entreprises", "confidentialité des données", "certifications 2026", "direction de la sécurité", "professionnel de la confidentialité", "cybersécurité des entreprises", "certifications de direction", "certifications de gestion", "conformité de la sécurité", "conformité au RGPD", "conformité au CCPA", "conformité à HIPAA", "délégué à la protection des données", "responsable de la confidentialité", "responsable de la sécurité", "gouvernance de la cybersécurité", "évaluation des risques", "cadres de sécurité", "cadres de confidentialité", "coût de certification", "retour sur investissement de certification", "évolution de carrière", "augmentation salariale", "compétences en sécurité d'entreprise", "sécurité d'entreprise", "sécurité organisationnelle", "stratégie de sécurité", "stratégie de confidentialité", "gestion de la conformité", "gestion des programmes de sécurité", "gestion des programmes de confidentialité", "gestion des risques d'entreprise", "politique de sécurité", "politique de confidentialité"]
 cover: "/img/cover/An_image_featuring_a_group_of_diverse_business_professional.webp"
@@ -568,9 +568,9 @@ Principales caractéristiques de CISM :
 
 ### Les quatre domaines CISM (2026)
 
-CISM comprend quatre domaines complets :
+Le [programme de l’examen CISM de l’ISACA](https://www.isaca.org/credentialing/cism/cism-exam-content-outline) répartit les questions entre quatre domaines. Le programme en vigueur depuis le 3 novembre 2026 ajoute l’architecture d’entreprise et l’architecture de la sécurité de l’information.
 
-#### Domaine 1 : Gouvernance de la sécurité de l'information (17 %)
+#### Domaine 1 : Gouvernance de la sécurité de l'information (18 %)
 
 Ce domaine porte sur la création et le maintien d'un cadre de gouvernance de la sécurité de l'information :
 
@@ -687,7 +687,7 @@ Il s'agit du domaine le plus vaste. Il porte sur la création et la gestion de p
 - planification de la reprise après sinistre
 - tests et maintenance
 
-#### Domaine 4 : Gestion des incidents (30 %)
+#### Domaine 4 : Gestion des incidents (29 %)
 
 Ce domaine couvre la réponse aux incidents de sécurité et leur gestion :
 
@@ -734,11 +734,11 @@ Ce domaine couvre la réponse aux incidents de sécurité et leur gestion :
 - jusqu'à **deux ans** d'expérience en sécurité peuvent être remplacés par une expérience générale en informatique
 
 **Examen**
-- **200 questions** : 150 notées et 50 questions de prétest non identifiées
+- **150 questions**
 - **Durée** : quatre heures
 - **Format** : choix multiples
 - **Note de passage** : 450/800 (score étalonné)
-- **Modalité** : centres d'examen Pearson VUE ou surveillance en ligne
+- **Modalité** : centres d'examen [PSI](https://www.isaca.org/en/credentialing/cism) ou surveillance en ligne
 
 **Formation professionnelle continue (CPE)**
 - **120 heures CPE** sur une période de certification de trois ans
