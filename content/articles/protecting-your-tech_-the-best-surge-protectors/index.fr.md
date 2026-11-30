@@ -47,7 +47,7 @@ tags:
 - Test du Parafoudre
 - Préparation aux Coupures de Courant
 cover: /img/cover/protecting-your-tech_-the-best-surge-protectors.webp
-lastmod: 2026-10-08
+lastmod: 2026-11-29
 ---
 
 Protéger Votre Technologie : Les Meilleurs Parafoudres
@@ -55,7 +55,7 @@ Protéger Votre Technologie : Les Meilleurs Parafoudres
 
 Les parafoudres sont des dispositifs essentiels pour protéger vos précieux appareils électroniques contre les surtensions. Qu'il s'agisse d'un coup de foudre ou d'un pic de tension soudain, ces surtensions peuvent causer des dommages irréparables à vos appareils. Dans cet article, nous explorerons l'importance des parafoudres et fournirons les points principaux pour vous aider à choisir le meilleur parafoudre adapté à vos besoins.
 
-### points principaux
+### À retenir
 
 * Comprendre ce qu'est un parafoudre et comment il fonctionne
 * Prendre en compte des facteurs tels que la puissance en watts, l'indice en joules, le nombre de prises, la longueur du cordon et les fonctionnalités supplémentaires lors du choix d'un parafoudre
@@ -88,7 +88,15 @@ Un parafoudre est conçu pour protéger vos appareils électroniques contre les 
 
 > Astuce : Notez que les parafoudres ont une durée de vie limitée et peuvent s'user avec le temps. Il est recommandé de remplacer les parafoudres tous les quelques années ou après un événement de surtension majeur.
 
-### Types de Parafoudres
+### Énergie absorbée et tension de limitation
+
+La valeur en joules décrit l'énergie absorbée par un dispositif selon une méthode d'essai donnée. Un chiffre plus élevé ne prouve ni une tension résiduelle plus faible, ni un câblage correct, ni une résistance à la foudre proche. Un modèle de 3 000 joules n'est pas automatiquement meilleur si sa tension, son courant, sa VPR, sa certification ou la disposition de ses prises ne conviennent pas à l'installation.
+
+Les caractéristiques grand public appellent souvent tension résiduelle le résultat de limitation. UL emploie le terme **Voltage Protection Rating (VPR)**. UL cite aussi le courant nominal de décharge et la tension maximale de fonctionnement continu parmi les valeurs importantes d'un SPD. Comparez les VPR dans la même classe de tension et le même mode de protection, par exemple phase-neutre ou phase-terre. [Les explications d'UL sur la protection contre les surtensions](https://www.ul.com/resources/overvoltage-protection) précisent pourquoi ces valeurs doivent correspondre au réseau utilisé.
+
+Le seuil de 1 000 joules proposé précédemment est un point de départ pour les achats, pas une exigence de sécurité ni une garantie de performance. La certification, la tension adaptée, une mise à la terre fonctionnelle, un courant nominal approprié et un indicateur de remplacement comptent davantage qu'un nombre de joules élevé.
+
+### Catégories de Parafoudres
 
 Il existe plusieurs types de parafoudres disponibles, chacun offrant différents niveaux de protection et de fonctionnalités.
 
@@ -102,6 +110,24 @@ Il existe plusieurs types de parafoudres disponibles, chacun offrant différents
     
 
 Lors du choix d'un parafoudre, considérez les besoins spécifiques de vos appareils et le niveau de protection requis.
+
+### Normes de sécurité et marques de certification
+
+Pour un dispositif enfichable vendu aux États-Unis, commencez par vérifier une certification de sécurité indépendante et la correspondance avec le modèle exact. Au 10 octobre 2026, UL indique [UL 1449, la norme pour les dispositifs de protection contre les surtensions](https://www.shopulstandards.com/ProductDetail.aspx?UniqueKey=38366) comme étant à sa cinquième édition en vigueur. Elle couvre les dispositifs de type 3 raccordés par cordon ainsi que les types 1 et 2 raccordés en permanence.
+
+La marque ETL Listed est une autre certification valable. Intertek indique qu'ETL est un laboratoire NRTL reconnu par l'OSHA. Recherchez le fabricant et le modèle exact dans le [répertoire ETL Listed](https://www.intertek.com/directories/etl-listed-mark/). Pour une marque UL, consultez UL Product iQ ou les informations de certification du fabricant. Un logo sur une photo produit ne prouve pas qu'une fiche correspond au modèle.
+
+Comparez l'étiquette à la fiche du répertoire :
+
+| Vérification | Ce qu'elle confirme |
+|---|---|
+| **Marque UL Listed ou ETL Listed** | Un NRTL indépendant a évalué le produit |
+| **Numéro de modèle exact** | La fiche correspond à l'appareil que vous souhaitez acheter |
+| **Référence à UL 1449** | Le dispositif suit la norme de sécurité américaine pertinente |
+| **Valeurs de tension, courant et VPR** | L'appareil convient au réseau et indique sa limite de tension testée |
+| **Indicateur de protection ou arrêt automatique** | L'appareil signale ou interrompt une voie de protection défaillante |
+
+Une affirmation générale comme « testé selon UL » ne remplace pas une fiche de certification. Une marque de sécurité ne répare ni une prise défectueuse, ni un circuit surchargé, ni une installation incorrecte.
 
 Choisir le Parafoudre Adapté
 ----------------------------------
@@ -170,10 +196,26 @@ Lors du choix d'un parasurtenseur, il est important de considérer les fonctionn
 
 N'oubliez pas de prendre en compte ces fonctionnalités supplémentaires lors de la sélection d'un parasurtenseur pour vous assurer qu'il répond à vos besoins et préférences spécifiques.
 
-Installation et emplacement
+### Parafoudres, disjoncteurs et onduleurs
+
+Ces appareils répondent à des besoins différents :
+
+| Appareil | Fonction principale | Limite |
+|---|---|---|
+| **Disjoncteur** | Ouvre le circuit en cas de surintensité ou de court-circuit | Ne limite pas une brève surtension |
+| **Parafoudre** | Limite la tension transitoire à la prise protégée | Ne fournit pas d'électricité pendant une panne |
+| **Onduleur (UPS)** | Fournit une alimentation sur batterie et régule souvent la tension | Ne sécurise pas un câblage défectueux |
+
+Un disjoncteur protège les câbles contre un courant excessif, mais ne remplace pas un dispositif de protection contre les surtensions. Un parafoudre limite les événements brefs, mais ne corrige ni une surcharge prolongée ni un appareil défaillant. [Le guide Eaton sur la protection contre les surtensions](https://www.eaton.com/us/en-us/products/backup-power-ups-surge-it-power-distribution/surge-protection/surge-protection-explained.html) distingue parafoudres, disjoncteurs, protection GFCI et régulation de tension.
+
+Choisissez un onduleur lorsqu'un ordinateur, un appareil réseau, un système de stockage ou une autre charge a besoin de temps pour s'arrêter correctement. Le ministère américain de l'Énergie définit un UPS comme un système d'alimentation doté de convertisseurs, de commutateurs et d'énergie stockée pour assurer la continuité en cas de défaillance de l'entrée. [La comparaison Eaton entre UPS et parafoudre](https://www.eaton.com/us/en-us/support/eaton-answers/ups-vs--surge-suppressor.html) explique aussi la différence entre alimentation sur batterie et protection contre les surtensions.
+
+Lisez le manuel de l'onduleur avant d'y ajouter un autre appareil d'alimentation. De nombreux fabricants interdisent une multiprise parafoudre ou une rallonge à la sortie d'un UPS. Brancher un onduleur sur une multiprise parafoudre présente également des risques de surcharge et de câblage. Utilisez les prises de l'onduleur ou un répartiteur homologué.
+
+Mise en place et emplacement
 --------------------------
 
-### Étapes d'installation appropriées
+### Étapes pour une pose correcte
 
 Une installation correcte d'un parasurtenseur est cruciale pour garantir son efficacité dans la protection de vos appareils. Suivez ces étapes pour installer correctement votre parasurtenseur :
 
@@ -184,6 +226,14 @@ Une installation correcte d'un parasurtenseur est cruciale pour garantir son eff
 5. **Testez le parasurtenseur** : Utilisez un testeur de parasurtenseur ou un voyant indicateur pour vérifier que le parasurtenseur fonctionne correctement.
 
 N'oubliez pas qu'un parasurtenseur n'est efficace que s'il est installé correctement et utilisé comme prévu. Prenez le temps de suivre ces étapes d'installation pour protéger vos appareils électroniques précieux.
+
+### Avertissements sur les prises et le câblage
+
+Un dispositif enfichable a besoin d'une mise à la terre fonctionnelle pour son circuit de protection. Une fiche à trois broches, un voyant de protection ou un testeur de prise ne répare ni une polarité inversée, ni une terre coupée, ni une prise lâche, ni un câblage endommagé. Cessez d'utiliser la prise et contactez un électricien qualifié si un voyant signale un défaut, si la fiche tient mal, si la prise chauffe ou si un disjoncteur se déclenche à répétition.
+
+Branchez le parafoudre directement sur une prise murale adaptée. Ne branchez pas un parafoudre sur un autre. N'ajoutez pas de rallonge sauf si les instructions autorisent cette configuration précise et si le cordon supporte toute la charge. [Les conseils de la CPSC sur les rallonges](https://www.cpsc.gov/Safety-Education/Safety-Guides/Electronics-and-Electrical/Safety-at-Home-Extension-Cords) recommandent de remplacer les cordons fissurés ou usés et de n'utiliser les rallonges que temporairement. Les recommandations de la NFPA préconisent aussi des multiprises homologuées avec protection intégrée contre les surcharges.
+
+Ne placez pas les cordons sous un tapis, dans un passage de porte ou sous un meuble où ils risquent de chauffer ou d'être écrasés. Branchez les appareils puissants comme les radiateurs, climatiseurs de fenêtre, réfrigérateurs et micro-ondes sur une prise murale lorsque leur notice l'exige. Un parafoudre n'augmente pas la capacité électrique du circuit de dérivation.
 
 ### Emplacements idéaux
 
@@ -213,7 +263,7 @@ N'oubliez pas qu'en évitant ces erreurs courantes, vous pouvez garantir que vot
 Entretien du Parasurtenseur
 ---------------------------
 
-### Inspection Régulière
+### Vérification périodique
 
 L'inspection régulière des parasurtenseurs est essentielle pour garantir leur efficacité et leur longévité. Voici quelques points clés à garder à l'esprit :
 
@@ -261,7 +311,11 @@ Pour résumer, voici quelques points clés à considérer lors du remplacement d
 Avantages de l'Utilisation des Parasurtenseurs
 ----------------------------------------------
 
-### Protection Contre les Surtensions
+Il n'existe pas d'intervalle universel de remplacement en années. Suivez la notice et remplacez l'appareil si son voyant de protection tombe en panne, s'il s'arrête automatiquement, si le boîtier fond ou se décolore, s'il se fissure, chauffe, bourdonne, fume ou dégage une odeur, si son cordon est abîmé, après une forte surtension connue, un rappel du modèle ou des déclenchements répétés du disjoncteur. Certains appareils continuent à alimenter les prises après la défaillance des composants de protection. Le passage du courant ne prouve pas que la protection fonctionne.
+
+Ne remplacez pas un appareil fonctionnel uniquement parce qu'un modèle récent affiche davantage de joules. Remplacez-le s'il échoue à l'inspection, si le fabricant le demande ou si l'installation exige des valeurs ou des fonctions absentes de l'ancien modèle. Conservez le numéro de modèle, le reçu et les conditions de garantie. Une indemnisation des équipements connectés exige souvent une certification, un câblage et une installation adaptés, ainsi qu'une preuve d'achat.
+
+### Limiter les surtensions
 
 Les surtensions peuvent causer des dommages importants à vos appareils électroniques et électroménagers. Les parasurtenseurs sont conçus pour protéger votre équipement précieux en détournant l'excès de tension. En utilisant un parasurtenseur, vous pouvez protéger vos appareils contre les pics soudains de courant électrique et assurer leur longévité.
 
@@ -274,7 +328,7 @@ Voici quelques points clés à considérer concernant la protection contre les s
 
 N'oubliez pas qu'investir dans un parasurtenseur de haute qualité est essentiel pour protéger vos appareils coûteux et éviter les dommages potentiels causés par les surtensions.
 
-### Protection des Appareils Électroniques Coûteux
+### Préserver les équipements électroniques coûteux
 
 Les parasurtenseurs jouent un rôle crucial dans la protection de vos appareils électroniques coûteux contre les surtensions. Ces surtensions peuvent survenir à cause de coups de foudre, de coupures de courant ou de défauts électriques. En utilisant un parasurtenseur, vous offrez une couche supplémentaire de protection à vos appareils précieux.
 
@@ -316,23 +370,51 @@ Voici quelques façons clés dont les parasurtenseurs contribuent à prolonger l
 
 N'oubliez pas, investir dans un parasurtenseur de haute qualité est essentiel pour maximiser la durée de vie de vos appareils électroniques précieux.
 
-Conclusion
-----------
+## Guide de sélection adapté à votre configuration
+
+Commencez par vérifier l'installation électrique, pas le nombre de prises. Un appareil enfichable ne répare ni une terre absente, ni une polarité inversée, ni un circuit surchargé, ni une utilisation dangereuse des rallonges. Faites inspecter le câblage du bâtiment par un électricien qualifié.
+
+Vérifiez les éléments suivants sur l'emballage et l'appareil :
+
+1. Recherchez une marque de certification reconnue et une inscription comme dispositif de protection contre les surtensions. UL Solutions présente UL 1449 comme la norme applicable. Consultez [les informations UL sur les essais de multiprises](https://www.ul.com/services/power-strips-testing-and-certification).
+2. Comparez le courant nominal continu à la charge connectée. Le nombre de joules décrit l'absorption d'énergie lors d'un essai. Il ne prédit pas la protection contre tout impact de foudre et ne corrige pas une installation électrique fragile.
+3. Vérifiez la tension de limitation ou la VPR, les affirmations sur la vitesse de réaction, la garantie et l'indicateur de défaillance. Un voyant éteint justifie le remplacement de l'appareil, mais ne prouve pas que tous les équipements connectés sont sûrs.
+4. Utilisez un onduleur si vous avez besoin d'autonomie sur batterie ou d'un arrêt maîtrisé. Un UPS et un parafoudre répondent à des besoins différents. Ne branchez pas de multiprise parafoudre sur un UPS sans autorisation de son fabricant.
+5. Remplacez l'appareil après un dommage visible, un boîtier fondu, un voyant défaillant, des déclenchements répétés ou une forte surtension connue. Suivez la notice : aucune durée de vie universelle ne s'applique à toutes les conceptions.
+6. Vérifiez le modèle exact avec [UL Product iQ](https://www.ul.com/services/material-selection-insights-and-certifications) ou le [répertoire ETL d'Intertek](https://www.intertek.com/directories/etl-listed-mark/). Confirmez que l'inscription couvre un dispositif de protection contre les surtensions, et pas uniquement un composant ou un produit sans rapport.
+7. Adaptez la tension, le courant, la VPR et le type de prise au circuit mural et aux équipements connectés. Ne choisissez pas uniquement selon les joules.
+8. Branchez le dispositif directement sur une prise murale en bon état. Écartez de cette configuration les appareils très puissants et les prises endommagées ou lâches.
+9. Utilisez un onduleur pour l'autonomie sur batterie ou l'arrêt maîtrisé. Suivez sa notice pour les multiprises, les rallonges et les appareils de protection seule.
+
+La protection contre les surtensions nécessite aussi un chemin vers la terre. Une valeur élevée en joules ne compense ni l'absence de mise à la terre, ni une prise lâche, ni un cordon abîmé, ni un parafoudre branché sur une multiprise surchargée.
+
+## Références de sécurité et réglementation
+
+- [UL 1449, norme pour les dispositifs de protection contre les surtensions](https://www.shopulstandards.com/ProductDetail.aspx?UniqueKey=38366), cinquième édition en vigueur et champ d'application pour les SPD de types 1, 2 et 3.
+- [UL Solutions, essais et certification des multiprises](https://www.ul.com/services/power-strips-testing-and-certification), contexte de certification des multiprises et dispositifs de protection contre les surtensions.
+- [UL Solutions, protection contre les surtensions](https://www.ul.com/resources/overvoltage-protection), VPR, MCOV, courant nominal de décharge et consignes sur les conducteurs d'installation.
+- [Intertek, marque ETL Listed](https://www.intertek.com/product-certification-marks/etl/), certification ETL et statut NRTL.
+- [CPSC, sécurité à la maison : rallonges](https://www.cpsc.gov/Safety-Education/Safety-Guides/Electronics-and-Electrical/Safety-at-Home-Extension-Cords), détérioration des cordons, surcharge et utilisation temporaire.
+- [NFPA, référence des messages éducatifs](https://www.nfpa.org/-/media/project/storefront/catalog/files/home-fire-safety/emac/educationalmessagesdeskreference.pdf?rev=967564ad45c84627bb02b5baef0dc12c), multiprises homologuées, protection contre les surcharges et conseils sur les rallonges.
+- [Ministère américain de l'Énergie, alimentations sans interruption](https://www.energy.gov/cmei/buildings/uninterruptible-power-supplies), définition d'un UPS et contexte réglementaire américain actuel.
+
+Bilan
+-----
 
 En résumé, les parasurtenseurs sont essentiels pour protéger vos appareils technologiques précieux contre les surtensions. Comprendre leur fonctionnement et choisir celui qui correspond à vos besoins est crucial. Des facteurs tels que la puissance en watts et la capacité en joules, le nombre de prises, la longueur du câble et les fonctionnalités supplémentaires doivent être pris en compte lors du choix d'un parasurtenseur. Une installation et un emplacement appropriés, ainsi qu'un entretien régulier, sont importants pour maximiser leur efficacité. En utilisant des parasurtenseurs, vous bénéficiez d'une **protection contre les surtensions**, protégez vos appareils coûteux, réduisez les risques d'incendie et prolongez la durée de vie de vos appareils. N'attendez pas qu'il soit trop tard, investissez dès aujourd'hui dans un parasurtenseur fiable et assurez la longévité de vos investissements technologiques.
 
-Questions fréquemment posées
+Réponses aux interrogations courantes
 --------------------------
 
-### Qu'est-ce qu'un parasurtenseur ?
+### Quel appareil limite les surtensions ?
 
 Un parasurtenseur est un dispositif qui protège les appareils électriques contre les pics ou surtensions de tension.
 
-### Comment fonctionne un parasurtenseur ?
+### Comment cet appareil limite-t-il la tension ?
 
 Les parasurtenseurs fonctionnent en détournant l'excès de tension vers le fil de terre, empêchant ainsi qu'il atteigne les appareils connectés.
 
-### Quels sont les types de parasurtenseurs ?
+### Quelles catégories de parafoudres existe-t-il ?
 
 Il existe plusieurs types de parasurtenseurs, notamment les multiprises parasurtenseurs, les parasurtenseurs muraux et les parasurtenseurs pour toute la maison.
 
@@ -347,3 +429,19 @@ Il est recommandé d'inspecter régulièrement votre parasurtenseur, au moins un
 ### Quand dois-je remplacer mon parasurtenseur ?
 
 Les parasurtenseurs doivent être remplacés s'ils sont endommagés, ont dépassé leur durée de vie ou ont subi un événement de surtension important.
+
+### Un disjoncteur limite-t-il les pics de tension ?
+
+Non. Un disjoncteur réagit à un courant excessif. Un parafoudre limite les variations brèves de tension. Chaque risque demande l'appareil adapté.
+
+### Un nombre de joules supérieur garantit-il une meilleure défense ?
+
+Non. Les joules décrivent l'énergie absorbée lors d'un essai. Vérifiez aussi la certification, la tension, la VPR, le courant, la mise à la terre et l'indicateur de remplacement.
+
+### La certification Intertek est-elle valable à la place de UL ?
+
+Les produits ETL Listed sont évalués par Intertek, un laboratoire NRTL reconnu par l'OSHA. Recherchez le modèle exact dans le répertoire Intertek et vérifiez que la certification couvre bien la protection contre les surtensions.
+
+### L'onduleur convient-il mieux qu'un appareil anti-surtension ?
+
+Choisissez un UPS si vous avez besoin d'une alimentation par batterie ou d'un arrêt maîtrisé. Choisissez un parafoudre si votre besoin principal est de limiter les surtensions transitoires. Consultez le manuel de l'UPS avant d'y brancher des multiprises ou des rallonges.

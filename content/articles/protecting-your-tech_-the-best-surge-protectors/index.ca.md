@@ -47,7 +47,7 @@ tags:
 - Prova del Protector contra Sobretensions
 - Preparació per a Talls de Corriente
 cover: /img/cover/protecting-your-tech_-the-best-surge-protectors.webp
-lastmod: 2026-10-08
+lastmod: 2026-11-29
 ---
 
 Protegeix la teva Tecnologia: Els Millors Protectors contra Sobretensions
@@ -88,6 +88,16 @@ Un protector contra sobretensions està dissenyat per protegir els teus disposit
 
 > Consell: Tingues en compte que els protectors tenen una vida útil limitada i es poden desgastar amb el temps. Es recomana substituir-los cada pocs anys o després d'un esdeveniment de sobretensió important.
 
+### Límits de joules i de tensió de tall
+
+La classificació en joules descriu l'energia absorbida segons un mètode d'assaig. Una xifra més alta no demostra una tensió residual menor, un cablejat correcte ni protecció contra un llamp proper. Un model de 3.000 joules no és automàticament millor si la tensió, el corrent, la **classificació de protecció de tensió (VPR)**, la certificació o la disposició de preses no s'adapten a la instal·lació.
+
+Els envasos de consum sovint anomenen tensió residual el resultat de limitació. UL fa servir el terme VPR. UL també considera importants el corrent nominal de descàrrega i la tensió màxima de funcionament continu dels SPD. Compareu VPR de la mateixa classe de tensió i mode de protecció, com ara línia-neutre o línia-terra. [La guia d'UL sobre sobretensions](https://www.ul.com/resources/overvoltage-protection) explica per què les classificacions han de correspondre al sistema.
+
+La recomanació existent de 1.000 joules és una referència de compra, no un requisit de seguretat ni una garantia de rendiment. Abans de prioritzar més joules, valoreu la certificació, la tensió correcta, una presa amb terra funcional, el corrent adequat i un indicador de substitució útil.
+
+
+
 ### Tipus de Protectors contra Sobretensions
 
 Hi ha diversos tipus de protectors contra sobretensions disponibles, cadascun oferint diferents nivells de protecció i funcionalitat.
@@ -102,6 +112,26 @@ Hi ha diversos tipus de protectors contra sobretensions disponibles, cadascun of
     
 
 A l'hora d'escollir un protector, considera les necessitats específiques dels teus dispositius i el nivell de protecció requerit.
+
+### Normes de seguretat i marques de certificació
+
+Per a un protector endollable venut als Estats Units, comenceu per una certificació de seguretat independent i comproveu que coincideixi amb el model exacte. A 10 d'octubre de 2026, UL indica [UL 1449, Standard for Surge Protective Devices](https://www.shopulstandards.com/ProductDetail.aspx?UniqueKey=38366), com a edició 5 vigent. La norma cobreix dispositius Type 3 amb cable i dispositius Type 1 i Type 2 connectats permanentment.
+
+La marca ETL Listed també és vàlida. Intertek identifica ETL com una marca d'un Nationally Recognized Testing Laboratory reconegut per OSHA. Cerqueu fabricant i model exacte al [directori ETL Listed Mark](https://www.intertek.com/directories/etl-listed-mark/). Per a una marca UL, consulteu UL Product iQ o la informació de certificació indicada pel fabricant. Un logotip en una foto del producte és una prova feble si no coincideix amb cap registre del model.
+
+Comproveu conjuntament l'etiqueta i el registre del directori:
+
+| Comprovació | Què indica |
+|---|---|
+| **Marca UL Listed o ETL Listed** | Un NRTL independent ha avaluat el producte |
+| **Número exacte del model** | La certificació correspon a la unitat que voleu comprar |
+| **Referència a UL 1449** | El dispositiu compleix la norma de seguretat dels EUA aplicable |
+| **Tensions, corrent i VPR** | L'aparell s'adapta al sistema i declara el límit de tensió assajat |
+| **Indicador de protecció o desconnexió automàtica** | La unitat avisa d'una fallada de protecció o la interromp |
+
+No tracteu una afirmació genèrica com ara «assajat segons UL» com a substitut d'un registre de certificació. Les marques de seguretat no reparen una presa defectuosa, un circuit sobrecarregat ni una instal·lació incorrecta.
+
+
 
 Escollint el Protector contra Sobretensions Adequat
 ----------------------------------
@@ -170,6 +200,24 @@ Quan trieu un protector contra sobretensions, és important considerar les carac
 
 Recordeu considerar aquestes característiques addicionals quan seleccioneu un protector per assegurar que s'ajusti a les vostres necessitats i preferències específiques.
 
+### Protectors, interruptors i SAI
+
+Aquests dispositius resolen problemes diferents:
+
+| Dispositiu | Funció principal | Limitació |
+|---|---|---|
+| **Interruptor automàtic** | Obre un circuit per sobrecorrent o curtcircuit | No limita una pujada breu de tensió |
+| **Protector contra sobretensions** | Limita la tensió transitòria a la presa protegida | No subministra energia durant una apagada |
+| **SAI** | Proporciona energia de bateria i sovint regula la tensió | No fa segur un cablejat defectuós |
+
+Un interruptor protegeix el cablejat de corrents excessius, però no substitueix un dispositiu de protecció contra sobretensions. El protector limita esdeveniments breus de tensió, però no corregeix una sobrecàrrega sostinguda ni un aparell avariat. [La guia d'Eaton sobre protecció contra sobretensions](https://www.eaton.com/us/en-us/products/backup-power-ups-surge-it-power-distribution/surge-protection/surge-protection-explained.html) explica les diferències amb els interruptors, la protecció GFCI i la regulació de tensió.
+
+Trieu un SAI quan un ordinador, un dispositiu de xarxa, un sistema d'emmagatzematge o una altra càrrega necessiti temps per apagar-se de manera controlada. El Departament d'Energia dels EUA defineix un SAI com un sistema amb convertidors, interruptors i energia emmagatzemada que manté el servei quan falla l'entrada. [La comparació d'Eaton entre SAI i protector](https://www.eaton.com/us/en-us/support/eaton-answers/ups-vs--surge-suppressor.html) també diferencia la bateria de la protecció contra sobretensions.
+
+Consulteu el manual del SAI abans d'afegir-hi un altre dispositiu. Molts fabricants prohibeixen connectar una regleta amb protecció o un allargador a la sortida del SAI. Connectar el SAI a una regleta també crea riscos de sobrecàrrega i cablejat. Feu servir les preses del SAI o una unitat de distribució autoritzada.
+
+
+
 Instal·lació i col·locació
 --------------------------
 
@@ -184,6 +232,16 @@ La instal·lació correcta d'un protector contra sobretensions és crucial per g
 5. **Proveu el protector**: Utilitzeu un provador de protectors o una llum indicadora per verificar que el protector funciona correctament.
 
 Recordeu que un protector només és efectiu si s'instal·la correctament i s'utilitza segons les indicacions. Dediqueu temps a seguir aquests passos per protegir els vostres aparells valuosos.
+
+### Advertiments sobre preses i cablejat
+
+Un protector endollable necessita una connexió a terra funcional per al seu circuit de protecció. Un endoll de tres pins, un llum indicador o un comprovador de preses no reparen una polaritat invertida, una terra oberta, una presa fluixa ni un cablejat de l'edifici malmès. Deixeu d'utilitzar la presa i contacteu un electricista qualificat si l'indicador assenyala un error, l'endoll queda fluix, la presa s'escalfa o l'interruptor es dispara sovint.
+
+Connecteu el protector directament a una presa adequada. No connecteu un protector a un altre. No afegiu un allargador tret que les instruccions permetin exactament aquesta configuració i el cable suporti tota la càrrega. [La guia de la CPSC sobre allargadors](https://www.cpsc.gov/Safety-Education/Safety-Guides/Electronics-and-Electrical/Safety-at-Home-Extension-Cords) recomana substituir els cables esquerdats o gastats i fer-ne un ús temporal. La NFPA també recomana protectors o regletes certificats amb protecció interna contra sobrecàrrega.
+
+No passeu els cables sota catifes, per passadissos ni sota mobles, on la calor o l'aixafament siguin un risc. Connecteu els aparells de gran consum, com ara calefactors, aire condicionat de finestra, neveres i microones, directament a la paret quan ho indiqui el manual. Un protector no augmenta la capacitat de corrent del circuit.
+
+
 
 ### Ubicacions ideals per a la col·locació
 
@@ -316,6 +374,36 @@ Aquí tens algunes maneres clau en què els protectors ajuden a allargar la vida
 
 Recorda, invertir en un protector contra sobretensions d’alta qualitat és essencial per maximitzar la vida útil dels teus aparells valuosos.
 
+## Llista de comprovació per a una instal·lació real
+
+Comenceu pel sistema elèctric, no pel nombre de preses. Un dispositiu endollable no corregeix una manca de terra, una polaritat invertida, circuits sobrecarregats ni l'ús insegur d'allargadors. Feu revisar els defectes del cablejat per un electricista qualificat.
+
+Comproveu aquests punts a l'embalatge i al dispositiu:
+
+1. Busqueu una marca de certificació reconeguda i una certificació de dispositiu de protecció contra sobretensions. UL Solutions identifica UL 1449 com la norma aplicable. Consulteu [la guia d'assaig d'UL per a regletes](https://www.ul.com/services/power-strips-testing-and-certification).
+2. Compareu el corrent continu nominal amb la càrrega connectada. Els joules descriuen la gestió d'energia durant un assaig, no la protecció contra qualsevol llamp ni la reparació d'una instal·lació deficient.
+3. Reviseu la tensió de limitació o protecció, les afirmacions de resposta, la garantia i l'indicador de fallada. Si l'indicador és apagat, substituïu la unitat. Això no demostra que tots els aparells connectats siguin segurs.
+4. Feu servir un SAI quan necessiteu autonomia o un tancament controlat. SAI i protector resolen problemes diferents. No connecteu una regleta al SAI si el fabricant no ho permet.
+5. Substituïu la unitat després de danys visibles, una carcassa fosa, un indicador avariat, dispars repetits o una sobretensió greu coneguda. Seguiu el manual, perquè no hi ha una vida útil universal.
+6. Verifiqueu el model exacte a [UL Product iQ](https://www.ul.com/services/material-selection-insights-and-certifications) o al [directori ETL d'Intertek](https://www.intertek.com/directories/etl-listed-mark/). Confirmeu que la certificació cobreix un protector, no un component o un producte diferent.
+7. Ajusteu tensió, corrent, VPR i tipus de presa al circuit i als aparells. No trieu només pels joules.
+8. Connecteu el protector directament a una presa de paret en bon estat. Eviteu aparells de gran consum i preses fluixes o danyades.
+9. Feu servir un SAI per tenir autonomia o apagar de manera controlada. Seguiu-ne el manual sobre regletes, allargadors i preses només de protecció.
+
+La protecció també necessita un camí cap a terra. Una classificació alta en joules no compensa una presa sense terra o fluixa, un cable malmès ni un protector connectat a una altra regleta sobrecarregada.
+
+## Normes i fonts de seguretat
+
+- [UL 1449, Standard for Surge Protective Devices](https://www.shopulstandards.com/ProductDetail.aspx?UniqueKey=38366), edició 5 vigent i abast actual dels SPD Type 1, 2 i 3.
+- [UL Solutions, assaig i certificació de regletes](https://www.ul.com/services/power-strips-testing-and-certification), informació de certificació per a regletes i protectors.
+- [UL Solutions, protecció contra sobretensions](https://www.ul.com/resources/overvoltage-protection), VPR, MCOV, corrent nominal de descàrrega i conductors d'instal·lació.
+- [Intertek, marca ETL Listed](https://www.intertek.com/product-certification-marks/etl/), certificació ETL i condició NRTL.
+- [CPSC, seguretat a casa: allargadors](https://www.cpsc.gov/Safety-Education/Safety-Guides/Electronics-and-Electrical/Safety-at-Home-Extension-Cords), danys, sobrecàrrega i ús temporal.
+- [NFPA, Educational Messages Desk Reference](https://www.nfpa.org/-/media/project/storefront/catalog/files/home-fire-safety/emac/educationalmessagesdeskreference.pdf?rev=967564ad45c84627bb02b5baef0dc12c), regletes certificades, protecció contra sobrecàrrega i allargadors.
+- [Departament d'Energia dels EUA, fonts d'alimentació ininterrompuda](https://www.energy.gov/cmei/buildings/uninterruptible-power-supplies), definició de SAI i context normatiu actual.
+
+
+
 Conclusió
 ----------
 
@@ -347,3 +435,19 @@ Es recomana inspeccionar el protector regularment, almenys un cop cada sis mesos
 ### Quan he de substituir el meu protector contra sobretensions?
 
 Els protectors s’han de substituir si estan danyats, han superat la seva vida útil o han patit un esdeveniment important de sobretensió.
+
+### Un interruptor automàtic és un protector contra sobretensions?
+
+No. Un interruptor respon a l'excés de corrent. Un protector limita els esdeveniments breus de tensió. Feu servir el dispositiu adequat per a cada risc.
+
+### Una classificació més alta en joules garanteix més protecció?
+
+No. Els joules descriuen la gestió d'energia en condicions d'assaig. Comproveu també certificació, tensió, VPR, corrent, terra i indicador de substitució.
+
+### ETL Listed és acceptable en lloc de UL Listed?
+
+Els productes ETL Listed provenen d'Intertek, un NRTL reconegut per OSHA. Verifiqueu el model exacte al directori d'Intertek i confirmeu que la certificació cobreix l'ús de protecció previst.
+
+### Necessito un SAI en lloc d'un protector?
+
+Feu servir un SAI quan necessiteu autonomia o apagar els equips de manera controlada. Feu servir un protector quan necessiteu limitar sobretensions transitòries. Consulteu el manual del SAI abans d'afegir regletes o allargadors.

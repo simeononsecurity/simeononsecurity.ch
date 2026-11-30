@@ -47,7 +47,7 @@ tags:
 - Test Proteggi Sovratensioni
 - Preparazione a Interruzioni di Corrente
 cover: /img/cover/protecting-your-tech_-the-best-surge-protectors.webp
-lastmod: 2026-10-08
+lastmod: 2026-11-29
 ---
 
 Proteggi la Tua Tecnologia: I Migliori Proteggi Sovratensioni
@@ -88,6 +88,14 @@ Un proteggi sovratensioni è progettato per proteggere i tuoi dispositivi elettr
 
 > Suggerimento: Ricorda che i proteggi sovratensioni hanno una durata limitata e possono usurarsi nel tempo. Si consiglia di sostituirli ogni pochi anni o dopo un evento di sovratensione importante.
 
+### Energia assorbita e tensione di limitazione
+
+Il valore in joule descrive l'energia assorbita secondo un metodo di prova. Un numero più alto non dimostra una tensione passante inferiore, un cablaggio corretto o l'immunità a un fulmine nelle vicinanze. Un dispositivo da 3.000 joule non è automaticamente migliore se tensione, corrente, VPR, certificazione o disposizione delle prese non sono adatte all'impianto.
+
+Sulle confezioni per consumatori il risultato di limitazione è spesso chiamato tensione passante. UL usa il termine **Voltage Protection Rating (VPR)**. UL indica anche la corrente nominale di scarica e la tensione massima di esercizio continuo tra i valori importanti di un SPD. Confronta i valori VPR nella stessa classe di tensione e modalità di protezione, per esempio tra fase e neutro oppure tra fase e terra. [Le indicazioni UL sulla protezione dalle sovratensioni](https://www.ul.com/resources/overvoltage-protection) spiegano perché i valori devono corrispondere al sistema utilizzato.
+
+La precedente indicazione di 1.000 joule è un riferimento per gli acquisti, non un requisito di sicurezza né una garanzia di prestazioni. Prima di considerare un numero di joule più alto contano la certificazione, la tensione corretta, una messa a terra funzionante, la corrente adatta e un indicatore di sostituzione utilizzabile.
+
 ### Tipi di Proteggi Sovratensioni
 
 Esistono diversi tipi di proteggi sovratensioni disponibili, ciascuno con diversi livelli di protezione e funzionalità.
@@ -102,6 +110,24 @@ Esistono diversi tipi di proteggi sovratensioni disponibili, ciascuno con divers
     
 
 Quando scegli un proteggi sovratensioni, considera le esigenze specifiche dei tuoi dispositivi e il livello di protezione richiesto.
+
+### Norme di sicurezza e marchi di certificazione
+
+Per una protezione da presa venduta negli Stati Uniti, verifica prima una certificazione di sicurezza indipendente e la corrispondenza con il modello esatto. Al 10 ottobre 2026 UL indica [UL 1449, lo standard per i dispositivi di protezione dalle sovratensioni](https://www.shopulstandards.com/ProductDetail.aspx?UniqueKey=38366), come quinta edizione attiva. Lo standard copre i dispositivi di tipo 3 collegati con cavo e quelli di tipo 1 e 2 collegati in modo permanente.
+
+Anche il marchio ETL Listed è una certificazione valida. Intertek identifica ETL come un laboratorio NRTL riconosciuto dall'OSHA. Cerca produttore e modello esatto nella [directory ETL Listed Mark](https://www.intertek.com/directories/etl-listed-mark/). Per un marchio UL, usa UL Product iQ o le informazioni di certificazione collegate dal produttore. Un logo nella foto di un prodotto è una prova debole senza un record corrispondente al modello.
+
+Confronta l'etichetta con il record della directory:
+
+| Controllo | Cosa indica |
+|---|---|
+| **Marchio UL Listed o ETL Listed** | Un NRTL indipendente ha valutato il prodotto |
+| **Numero di modello esatto** | La certificazione corrisponde al dispositivo che intendi acquistare |
+| **Riferimento a UL 1449** | Il dispositivo segue lo standard di sicurezza statunitense pertinente |
+| **Valori di tensione, corrente e VPR** | Il dispositivo è adatto all'impianto e dichiara il limite di tensione testato |
+| **Indicatore di protezione o spegnimento automatico** | Il dispositivo segnala o interrompe un percorso di protezione guasto |
+
+Un'affermazione generica come “testato secondo UL” non sostituisce un record di certificazione. I marchi di sicurezza non riparano una presa difettosa, un circuito sovraccarico o un'installazione errata.
 
 Scegliere il Proteggi Sovratensioni Giusto
 ----------------------------------
@@ -121,7 +147,7 @@ Quando scegli un proteggi sovratensioni, ci sono diversi fattori da considerare:
 
 È importante valutare attentamente questi fattori per scegliere il proteggi sovratensioni più adatto ai tuoi dispositivi.
 
-### Valutazioni di Wattaggio e Joule
+### Potenza nominale e capacità energetica
 
 Comprendere le valutazioni di wattaggio e joule di un proteggi sovratensioni è fondamentale per scegliere quello giusto per le tue esigenze.
 
@@ -170,6 +196,22 @@ Quando scegli un proteggi sovratensione, è importante considerare le funzionali
 
 Ricorda di considerare queste funzionalità aggiuntive quando selezioni un proteggi sovratensione per assicurarti che soddisfi le tue esigenze e preferenze specifiche.
 
+### Protezioni da sovratensione, interruttori automatici e alimentazione di riserva
+
+Questi dispositivi risolvono problemi diversi:
+
+| Dispositivo | Funzione principale | Limite |
+|---|---|---|
+| **Interruttore automatico** | Apre il circuito in caso di sovracorrente o cortocircuito | Non limita un breve picco di tensione |
+| **Protezione da sovratensione** | Limita la tensione transitoria alla presa protetta | Non fornisce energia durante un'interruzione |
+| **UPS** | Fornisce energia a batteria e spesso regola la tensione | Non rende sicuro un cablaggio difettoso |
+
+Un interruttore protegge i cavi da una corrente eccessiva, ma non sostituisce un dispositivo di protezione dalle sovratensioni. Una protezione limita i brevi eventi di tensione, ma non corregge un sovraccarico prolungato o un apparecchio guasto. [La guida Eaton alla protezione dalle sovratensioni](https://www.eaton.com/us/en-us/products/backup-power-ups-surge-it-power-distribution/surge-protection/surge-protection-explained.html) illustra le differenze tra protezione dalle sovratensioni, interruttori, protezione GFCI e regolazione della tensione.
+
+Scegli un UPS quando un computer, un dispositivo di rete, un sistema di archiviazione o un altro carico ha bisogno di tempo per uno spegnimento controllato. Il Dipartimento dell'Energia degli Stati Uniti definisce l'UPS come un sistema con convertitori, interruttori ed energia immagazzinata per garantire continuità quando viene a mancare l'alimentazione in ingresso. [Il confronto Eaton tra UPS e protezione dalle sovratensioni](https://www.eaton.com/us/en-us/support/eaton-answers/ups-vs--surge-suppressor.html) spiega anche la differenza tra alimentazione a batteria e protezione dalle sovratensioni.
+
+Consulta il manuale dell'UPS prima di collegare un altro dispositivo di alimentazione. Molti produttori vietano di collegare una ciabatta con protezione dalle sovratensioni o una prolunga all'uscita dell'UPS. Collegare l'UPS a una ciabatta di protezione comporta anche rischi di sovraccarico e cablaggio. Usa le prese dell'UPS o un'unità di distribuzione dell'alimentazione approvata.
+
 Installazione e Posizionamento
 --------------------------
 
@@ -184,6 +226,14 @@ Una corretta installazione di un proteggi sovratensione è fondamentale per gara
 5. **Testa il proteggi sovratensione**: Usa un tester per proteggi sovratensione o una spia indicatrice per verificare che il proteggi sovratensione funzioni correttamente.
 
 Ricorda, un proteggi sovratensione è efficace solo se installato correttamente e usato come previsto. Prenditi il tempo per seguire questi passaggi di installazione per proteggere i tuoi preziosi dispositivi elettronici.
+
+### Avvertenze su prese e cablaggio
+
+Una protezione da presa richiede un percorso di messa a terra funzionante per il circuito di protezione. Una spina a tre poli, una spia di protezione accesa o un tester per prese non correggono polarità invertita, terra interrotta, presa allentata o cablaggio danneggiato dell'edificio. Smetti di usare la presa e contatta un elettricista qualificato quando un indicatore segnala un guasto, la spina è allentata, la presa è calda o l'interruttore scatta ripetutamente.
+
+Collega la protezione direttamente a una presa a muro adatta. Non collegare una protezione a un'altra. Non aggiungere una prolunga a meno che le istruzioni del prodotto consentano quella precisa configurazione e il cavo supporti l'intero carico. [Le indicazioni CPSC sulle prolunghe](https://www.cpsc.gov/Safety-Education/Safety-Guides/Electronics-and-Electrical/Safety-at-Home-Extension-Cords) consigliano di sostituire i cavi crepati o usurati e di usare le prolunghe solo temporaneamente. Anche le indicazioni NFPA raccomandano protezioni o ciabatte certificate con protezione interna contro il sovraccarico.
+
+Non far passare i cavi sotto i tappeti, attraverso i vani delle porte o sotto mobili dove il calore o lo schiacciamento rappresentano un rischio. Collega gli apparecchi ad alto assorbimento, come stufe, condizionatori da finestra, frigoriferi e forni a microonde, a una presa a muro quando lo prescrivono le istruzioni. Una protezione dalle sovratensioni non aumenta la capacità di corrente del circuito.
 
 ### Posizioni Ideali per il Posizionamento
 
@@ -261,6 +311,10 @@ Per riassumere, ecco alcuni punti chiave da considerare quando si sostituiscono 
 Vantaggi dell'Uso dei Dispositivi di Protezione contro le Sovratensioni
 ---------------------------------------------------------------------
 
+Non esiste un intervallo universale di sostituzione basato sul calendario. Segui il manuale e sostituisci l'unità dopo un indicatore di protezione guasto, uno spegnimento automatico, plastica fusa o scolorita, crepe, calore, ronzii, fumo, odori, un cavo danneggiato, una forte sovratensione nota, un modello richiamato o scatti ripetuti dell'interruttore. A volte l'unità continua ad alimentare le prese anche dopo il guasto dei componenti di protezione. La sola presenza di corrente non dimostra che la protezione sia ancora attiva.
+
+Non sostituire una protezione funzionante solo perché un modello più recente dichiara più joule. Sostituiscila quando non supera l'ispezione, il produttore lo richiede o l'impianto necessita di valori e funzioni che il vecchio modello non offre. Conserva numero del modello, ricevuta e condizioni di garanzia. La copertura delle apparecchiature collegate spesso richiede certificazione, cablaggio e installazione corretti, oltre alla prova di acquisto.
+
 ### Protezione Contro le Sovratensioni
 
 Le sovratensioni possono causare danni significativi ai tuoi dispositivi elettronici e agli elettrodomestici. I dispositivi di protezione sono progettati per salvaguardare le tue apparecchiature preziose deviando l'eccesso di tensione lontano da esse. Usando un dispositivo di protezione, puoi proteggere i tuoi dispositivi da improvvisi picchi di corrente elettrica e garantirne la longevità.
@@ -316,6 +370,34 @@ Ecco alcuni modi chiave in cui i dispositivi di protezione da sovratensioni aiut
 
 Ricorda, investire in un dispositivo di protezione da sovratensioni di alta qualità è essenziale per massimizzare la durata dei tuoi preziosi dispositivi elettronici.
 
+## Lista di controllo per un impianto reale
+
+Parti dall'impianto elettrico, non dal numero di prese. Un dispositivo da presa non corregge l'assenza di terra, la polarità invertita, un circuito sovraccarico o l'uso non sicuro di una prolunga. Fai controllare i guasti del cablaggio da un elettricista qualificato.
+
+Controlla questi elementi sulla confezione e sul dispositivo:
+
+1. Cerca un marchio di certificazione riconosciuto e la registrazione come dispositivo di protezione dalle sovratensioni. UL Solutions identifica UL 1449 come standard per questi dispositivi. Consulta le [indicazioni UL per test e certificazione delle ciabatte](https://www.ul.com/services/power-strips-testing-and-certification).
+2. Confronta la corrente nominale continua con il carico collegato. Il valore in joule descrive la gestione dell'energia nel contesto di una prova. Non prevede la protezione da ogni fulmine né corregge un impianto elettrico debole.
+3. Controlla il valore di limitazione o VPR, le dichiarazioni sui tempi di risposta, la garanzia e l'indicatore di guasto della protezione. Considera una spia spenta come motivo per sostituire l'unità, non come prova che tutte le apparecchiature collegate siano sicure.
+4. Usa un UPS quando servono autonomia a batteria o spegnimento controllato. UPS e protezione dalle sovratensioni risolvono problemi diversi. Non collegare una ciabatta a un UPS, salvo autorizzazione del produttore.
+5. Sostituisci un'unità dopo danni visibili, involucro fuso, indicatore guasto, scatti ripetuti dell'interruttore o una forte sovratensione nota. Segui le istruzioni del prodotto perché non esiste una durata universale.
+6. Verifica il modello esatto in [UL Product iQ](https://www.ul.com/services/material-selection-insights-and-certifications) o nella [directory ETL di Intertek](https://www.intertek.com/directories/etl-listed-mark/). Conferma che la registrazione copra un dispositivo di protezione dalle sovratensioni e non solo un componente o un altro prodotto.
+7. Abbina tensione, corrente, VPR e tipo di presa al circuito a muro e alle apparecchiature collegate. Non scegliere solo in base ai joule.
+8. Collega la protezione direttamente a una presa a muro integra. Non includere nella configurazione apparecchi ad alto assorbimento o prese danneggiate o allentate.
+9. Usa un UPS per l'autonomia a batteria o lo spegnimento controllato. Segui il manuale dell'UPS per ciabatte, prolunghe e prese protette solo dalle sovratensioni.
+
+La protezione dalle sovratensioni richiede anche un percorso verso terra. Un valore elevato in joule non compensa una presa senza terra, una presa allentata, un cavo danneggiato o il collegamento a una ciabatta sovraccarica.
+
+## Norme e fonti di sicurezza
+
+- [UL 1449, standard per dispositivi di protezione dalle sovratensioni](https://www.shopulstandards.com/ProductDetail.aspx?UniqueKey=38366), quinta edizione attiva e ambito attuale per SPD di tipo 1, 2 e 3.
+- [UL Solutions, test e certificazione delle ciabatte](https://www.ul.com/services/power-strips-testing-and-certification), informazioni sulla certificazione di ciabatte e dispositivi di protezione dalle sovratensioni.
+- [UL Solutions, protezione dalle sovratensioni](https://www.ul.com/resources/overvoltage-protection), VPR, MCOV, corrente nominale di scarica e conduttori d'installazione.
+- [Intertek, marchio ETL Listed](https://www.intertek.com/product-certification-marks/etl/), certificazione ETL e stato NRTL.
+- [CPSC, sicurezza in casa: prolunghe](https://www.cpsc.gov/Safety-Education/Safety-Guides/Electronics-and-Electrical/Safety-at-Home-Extension-Cords), danni ai cavi, sovraccarico e uso temporaneo.
+- [NFPA, manuale di riferimento dei messaggi educativi](https://www.nfpa.org/-/media/project/storefront/catalog/files/home-fire-safety/emac/educationalmessagesdeskreference.pdf?rev=967564ad45c84627bb02b5baef0dc12c), ciabatte certificate, protezione da sovraccarico e prolunghe.
+- [Dipartimento dell'Energia degli Stati Uniti, gruppi di continuità](https://www.energy.gov/cmei/buildings/uninterruptible-power-supplies), definizione di UPS e contesto normativo statunitense attuale.
+
 Conclusione
 ----------
 
@@ -347,3 +429,19 @@ Si consiglia di ispezionare regolarmente il dispositivo di protezione da sovrate
 ### Quando dovrei sostituire il mio dispositivo di protezione da sovratensioni?
 
 I dispositivi di protezione da sovratensioni devono essere sostituiti se sono danneggiati, hanno superato la loro durata utile o se hanno subito un evento significativo di sovratensione.
+
+### Un interruttore automatico è una protezione dalle sovratensioni?
+
+No. L'interruttore reagisce a una corrente eccessiva. La protezione dalle sovratensioni limita brevi eventi di tensione. Usa il dispositivo corretto per ciascun rischio.
+
+### Un valore energetico maggiore garantisce automaticamente più protezione?
+
+No. I joule descrivono la gestione dell'energia durante una prova. Controlla anche certificazione, tensione, VPR, corrente, messa a terra e indicatore di sostituzione.
+
+### La certificazione Intertek è un’alternativa al marchio UL?
+
+I prodotti ETL Listed sono verificati da Intertek, un laboratorio NRTL riconosciuto dall'OSHA. Cerca il modello esatto nella directory Intertek e conferma che la certificazione copra l'uso previsto per la protezione dalle sovratensioni.
+
+### Serve alimentazione a batteria invece di una protezione dalle sovratensioni?
+
+Usa un UPS quando serve autonomia a batteria o uno spegnimento controllato. Usa una protezione dalle sovratensioni quando il rischio principale è una tensione transitoria. Controlla il manuale dell'UPS prima di collegare ciabatte o prolunghe.
