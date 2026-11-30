@@ -225,6 +225,10 @@
   escape the translation fallback checker. Compare the full body tail of each
   source and new locale before freezing, and remove metadata-only lines from
   translated bodies without changing the source unless source editing is in scope.
+  Match the standalone date line outside fences even when its date differs from
+  the YAML value. Goldmark can treat the line as an extra row after a table.
+  Compare rendered output and verify the removal preserves every real table row
+  and the original front matter.
 - When a script transforms translated prose, operate on the parsed body and keep
   front matter intact. Afterward, reparse every changed file and verify required
   metadata, taxonomy counts, and `lastmod` before freezing.
@@ -378,6 +382,9 @@
   `python security documentation`.
   Preserve exact taxonomy text only for verified product names, acronyms, or
   accepted target-language loanwords, and record the locale-specific reason.
+  When the English tags include `Chocolatey`, preserve the exact source tags
+  `Chocolatey`, `Puppet`, `Chef`, `Ansible`, and `DoD STIG` wherever present.
+  The strict checker detects missing canonical tags in this context.
   Translate reader-facing `description`, `caption`, and `alt` values in shortcode
   arguments. Preserve official video titles, IDs, and other fixed parameters.
   The leakage checker treats an unchanged multiword shortcode description,
@@ -419,7 +426,9 @@
   when the source identifies the corresponding product or feature. Translate
   surrounding headings and prose. A standalone `model` is established in
   Catalan, Dutch, Polish, and Romanian tables; localize longer descriptive cells
-  such as `Model A` and `Fortinet Score`.
+  such as `Model A` and `Fortinet Score`. The exact French header
+  `Description` is valid. Localize longer English labels such as
+  `Service Description`.
   In the OpenRouter routing example, keep endpoint IDs `A` and `B` in the table
   and formulas. The checker exempts those IDs only in a table with the
   `Illustrative endpoint` source header. A standalone `A` elsewhere remains a

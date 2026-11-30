@@ -1,10 +1,11 @@
 ---
 title: "Optimieren Sie die Windows-Paketverwaltung mit Chocolatey: Vereinfachen Sie Updates und verbessern Sie die Sicherheit"
 date: 2023-05-24
+lastmod: 2026-11-30
 toc: true
 draft: false
 description: "Entdecken Sie die Vorteile von Chocolatey für die Windows-Paketverwaltung: Automatisieren Sie Updates, sparen Sie Zeit und gewährleisten Sie die Sicherheit Ihres Systems."
-tags: ["Windows-Paketverwaltung", "Schokoladig", "Software-Aktualisierungen", "Paketmanager", "Befehlszeilenschnittstelle", "automatische Updates", "planmäßige Wartung", "Sicherheit", "Stabilität", "Integration", "staatliche Vorschriften", "Compliance", "Puppe", "Chef", "Ansible", "NuGet-Pakete", "DoD STIG", "Rationalisierung der Paketverwaltung", "Software-Schwachstellen", "Bereitstellungstools", "Windows-Updates", "Windows-Paket-Updates", "Verwaltung von Windows-Software", "Windows-Paketmanager", "Paketmanagement-Tool", "automatische Paket-Updates", "Windows-Sicherheitsupdates", "Installation des Softwarepakets", "Bereitstellung von Windows-Software", "Paketmanagementsystem", "Windows-Software-Repository", "Windows-Software-Cache"]
+tags: ["Windows-Paketverwaltung", "Chocolatey", "Software-Aktualisierungen", "Paketmanager", "Befehlszeilenschnittstelle", "automatische Updates", "planmäßige Wartung", "Sicherheit", "Stabilität", "Integration", "staatliche Vorschriften", "Compliance", "Puppet", "Chef", "Ansible", "NuGet-Pakete", "DoD STIG", "Rationalisierung der Paketverwaltung", "Software-Schwachstellen", "Bereitstellungstools", "Windows-Updates", "Windows-Paket-Updates", "Verwaltung von Windows-Software", "Windows-Paketmanager", "Paketmanagement-Tool", "automatische Paket-Updates", "Windows-Sicherheitsupdates", "Installation des Softwarepakets", "Bereitstellung von Windows-Software", "Paketmanagementsystem", "Windows-Software-Repository", "Windows-Software-Cache"]
 cover: "/img/cover/A_colorful_illustration_depicting_a_Windows_logo_surrounded.webp"
 coverAlt: "Eine farbenfrohe Illustration, die ein Windows-Logo zeigt, das von verschiedenen Software-Symbolen umgeben ist, die eine optimierte Paketverwaltung und Updates darstellen."
 coverCaption: ""
@@ -61,7 +62,7 @@ Chocolatey lässt sich nahtlos in gängige Deployment-Tools und -Workflows integ
 
 ### Integration mit Puppet
 
-Puppet ist ein weit verbreitetes Konfigurationsmanagement-Tool, das die Automatisierung der Softwareverteilung und -verwaltung unterstützt. Chocolatey lässt sich in Puppet integrieren, so dass Sie die Leistungsfähigkeit beider Tools nutzen können. Sie können mit Puppet den gewünschten Zustand Ihres Systems definieren und die Pakete angeben, die Sie mit Chocolatey installieren oder aktualisieren möchten. Diese Integration ermöglicht automatisierte Installationen und Aktualisierungen in Ihrer gesamten Infrastruktur. Weitere Informationen zur Integration von Chocolatey mit Puppet finden Sie in der [Chocolatey documentation on Puppet integration](https://docs.chocolatey.org/en-us/features/integrations#puppet)
+Puppet ist ein weit verbreitetes Konfigurationsmanagement-Tool, das die Automatisierung der Softwareverteilung und -verwaltung unterstützt. Chocolatey lässt sich in Puppet integrieren, so dass Sie die Leistungsfähigkeit beider Tools nutzen können. Sie können mit Puppet den gewünschten Zustand Ihres Systems definieren und die Pakete angeben, die Sie mit Chocolatey installieren oder aktualisieren möchten. Diese Integration ermöglicht automatisierte Installationen und Aktualisierungen in Ihrer gesamten Infrastruktur. Weitere Informationen zur Integration von Chocolatey mit Puppet finden Sie in der [Chocolatey-Dokumentation zur Puppet-Integration](https://docs.chocolatey.org/en-us/features/integrations#puppet)
 
 ### Integration mit Chef
 
@@ -69,11 +70,11 @@ Chef ist ein weiteres beliebtes Konfigurationsmanagement-Tool, das den Prozess d
 
 ### Integration mit Ansible
 
-Ansible ist ein Open-Source-Automatisierungstool, das auf Einfachheit und Benutzerfreundlichkeit ausgerichtet ist. Chocolatey lässt sich nahtlos in Ansible integrieren, so dass Sie Chocolatey-Befehle in Ihre Ansible-Playbooks aufnehmen können. Sie können die Module von Ansible nutzen, um Chocolatey-Befehle, wie die Installation oder Aktualisierung von Paketen, auf Ihren Windows-Systemen auszuführen. Die Website [Chocolatey module documentation for Ansible](https://docs.ansible.com/ansible/latest/collections/chocolatey/chocolatey/index.html) bietet detaillierte Informationen über die Integration von Chocolatey in Ansible.
+Ansible ist ein Open-Source-Automatisierungstool, das auf Einfachheit und Benutzerfreundlichkeit ausgerichtet ist. Chocolatey lässt sich nahtlos in Ansible integrieren, so dass Sie Chocolatey-Befehle in Ihre Ansible-Playbooks aufnehmen können. Sie können die Module von Ansible nutzen, um Chocolatey-Befehle, wie die Installation oder Aktualisierung von Paketen, auf Ihren Windows-Systemen auszuführen. Die Website [Chocolatey-Moduldokumentation für Ansible](https://docs.ansible.com/ansible/latest/collections/chocolatey/chocolatey/index.html) bietet detaillierte Informationen über die Integration von Chocolatey in Ansible.
 
 ### Paketerstellung mit NuGet
 
-Chocolatey unterstützt die Paketerstellung mit **NuGet-Paketen**. NuGet ist ein Paketmanager für die .NET-Entwicklung, mit dem Sie Pakete erstellen, veröffentlichen und konsumieren können. Durch die Nutzung von NuGet können Sie benutzerdefinierte Pakete erstellen, die Ihre Software und Abhängigkeiten kapseln. Diese Pakete können dann mit Chocolatey bereitgestellt und verwaltet werden. Die [Chocolatey documentation on package creation](https://docs.chocolatey.org/en-us/create/create-packages) bietet schrittweise Anleitungen und Beispiele für die Erstellung und Bereitstellung eigener Pakete.
+Chocolatey unterstützt die Paketerstellung mit **NuGet-Paketen**. NuGet ist ein Paketmanager für die .NET-Entwicklung, mit dem Sie Pakete erstellen, veröffentlichen und konsumieren können. Durch die Nutzung von NuGet können Sie benutzerdefinierte Pakete erstellen, die Ihre Software und Abhängigkeiten kapseln. Diese Pakete können dann mit Chocolatey bereitgestellt und verwaltet werden. Die [Chocolatey-Dokumentation zur Paketerstellung](https://docs.chocolatey.org/en-us/create/create-packages) bietet schrittweise Anleitungen und Beispiele für die Erstellung und Bereitstellung eigener Pakete.
 
 Die Integration von Chocolatey in bestehende Tools und Arbeitsabläufe verbessert die Automatisierung, vereinfacht die Softwareverwaltung und ermöglicht es Ihnen, Ihre Paketbereitstellung an die jeweiligen Anforderungen anzupassen. Ganz gleich, ob Sie Puppet, Chef, Ansible verwenden oder eigene NuGet-Pakete erstellen, Chocolatey bietet eine vielseitige Lösung für die Windows-Paketverwaltung.
 
@@ -87,11 +88,11 @@ ______
 
 ## Referenzen
 
-- [Chocolatey Official Website](https://chocolatey.org/)
-- [Chocolatey Documentation](https://docs.chocolatey.org/)
+- [Offizielle Chocolatey-Website](https://chocolatey.org/)
+- [Chocolatey-Dokumentation](https://docs.chocolatey.org/)
 - [Chocolatey Community Repository](https://community.chocolatey.org/packages)
 - [Chocolatey Central Management](https://chocolatey.org/central-management)
 - [Puppet](https://puppet.com/)
 - [Chef](https://www.chef.io/)
 - [Ansible](https://www.ansible.com/)
-- [NuGet Package Manager](https://www.nuget.org/)
+- [NuGet-Paketmanager](https://www.nuget.org/)

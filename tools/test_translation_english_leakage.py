@@ -1174,6 +1174,15 @@ class FencedProseTests(unittest.TestCase):
             ["table 1, row 1, cell 3: plex media server settings"],
         )
 
+    def test_french_description_header_does_not_exempt_copied_phrases(self):
+        table = "| Description | Service Description |\n| --- | --- |\n"
+        english_phrase = "table 1, row 1, cell 2: service description"
+        self.assertEqual(copied_english_table_cells(table, table, "fr"), [english_phrase])
+        self.assertEqual(
+            copied_english_table_cells(table, table, "de"),
+            ["table 1, row 1, cell 1: description", english_phrase],
+        )
+
     def test_model_table_cognate_does_not_exempt_copied_phrases(self):
         table = "| Model | Model A | Fortinet Score | AMP for Networks Settings |\n| --- | --- | --- | --- |\n"
         expected = [
@@ -2011,6 +2020,35 @@ class FencedProseTests(unittest.TestCase):
                 result = checker_main()
 
         self.assertEqual(result, 1)
+
+    def test_strict_gate_requires_canonical_product_tags_in_chocolatey_article(self):
+        with TemporaryDirectory() as temporary_directory:
+            bundle = Path(temporary_directory).resolve()
+            (bundle / "index.en.md").write_text(
+                '---\ntitle: "Windows package management"\n'
+                'tags: ["Chocolatey", "Puppet", "Chef", "Ansible", "DoD STIG", "packages"]\n---\n'
+                "This article explains how to manage and update Windows packages.\n",
+                encoding="utf-8",
+            )
+            for target_tags, expected_exit in (
+                ('["Chocolade", "marionet", "kok", "Ansible", "DoD STIG", "pakketten"]', 1),
+                ('["Chocolatey", "Puppet", "Chef", "Ansible", "DoD STIG", "pakketten"]', 0),
+            ):
+                with self.subTest(target_tags=target_tags):
+                    (bundle / "index.nl.md").write_text(
+                        '---\ntitle: "Pakketbeheer voor Windows"\n'
+                        f"tags: {target_tags}\n---\n"
+                        "Dit artikel beschrijft het beheer en bijwerken van pakketten voor Windows.\n",
+                        encoding="utf-8",
+                    )
+                    stdout = io.StringIO()
+                    with (
+                        patch("check_translation_english_leakage.configured_locales", return_value=["nl"]),
+                        patch.object(sys, "argv", ["checker", "--fail-on-english-fallback", str(bundle)]),
+                        redirect_stdout(stdout),
+                    ):
+                        self.assertEqual(checker_main(), expected_exit)
+                    self.assertEqual("missing_canonical_chocolatey_tags" in stdout.getvalue(), bool(expected_exit))
 
     def test_strict_gate_accepts_localized_python_interpreter_loanword(self):
         with TemporaryDirectory() as temporary_directory:
