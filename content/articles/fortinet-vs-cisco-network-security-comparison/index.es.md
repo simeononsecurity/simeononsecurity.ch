@@ -1,10 +1,10 @@
 ---
 title: "Fortinet frente a Cisco: comparación completa de seguridad de red"
 date: 2026-05-24
-lastmod: 2026-11-15
+lastmod: 2026-11-29
 toc: true
 draft: false
-description: Comparación exhaustiva de las soluciones de seguridad de red de Fortinet y Cisco que incluye firewalls, switches, SD-WAN, precios, benchmarks de rendimiento y recomendaciones de despliegue para 2026.
+description: "Compare Fortinet y Cisco según sus necesidades de firewalls, switches, SD-WAN, costos, evidencia de rendimiento y adecuación del despliegue."
 genre:
 - Seguridad de Red
 - Ciberseguridad
@@ -128,7 +128,7 @@ ______
 
 - **Cisco Secure Firewall (Firepower):** Firewalls de próxima generación (modelos FPR y ASA con FirePOWER)
 - **Cisco ASA:** Firewalls tradicionales stateful (aún ampliamente desplegados)
-- **Switches Cisco Catalyst:** Switching empresarial con Security Group Tags
+- **Conmutadores Cisco Catalyst:** Conmutación para empresas con Security Group Tags
 - **Cisco SD-WAN:** WAN definida por software basada en Viptela
 - **Cisco Secure Endpoint:** Seguridad avanzada para endpoints
 - **Cisco SecureX:** Plataforma de seguridad integrada
@@ -186,7 +186,7 @@ El **Security Fabric** de Fortinet es una plataforma integral de ciberseguridad 
 - Integración limitada con terceros comparado con plataformas abiertas
 - El fabric requiere FortiManager/FortiAnalyzer para capacidades completas (costo adicional)
 
-### Arquitectura Cisco Secure Ecosystem
+### Arquitectura del ecosistema Cisco Secure
 
 El enfoque de Cisco enfatiza la **integración de mejores soluciones** en un ecosistema más amplio que incluye redes, seguridad, colaboración y servicios en la nube. En lugar de requerir todos los componentes Cisco, las plataformas Cisco se integran extensamente con herramientas de seguridad de terceros.
 
@@ -587,15 +587,15 @@ print(f"Estado del despliegue: {deployment}")
 
 ______
 
-## Switching e Infraestructura de Red
+## Conmutación de red e infraestructura
 
-Aunque este artículo se centra en seguridad, la integración de switching de red es crítica para los ecosistemas de ambos proveedores.
+Aunque este artículo se centra en seguridad, la integración de la conmutación de red es crítica para los ecosistemas de ambos proveedores.
 
 ### Integración FortiSwitch
 
 **Arquitectura FortiSwitch:**
 - **Gestionado por FortiGate:** Dispositivos FortiSwitch descubiertos y configurados automáticamente vía FortiGate
-- **Sin controlador separado:** FortiGate actúa como controlador centralizado de switching
+- **Sin controlador separado:** FortiGate actúa como controlador centralizado de conmutación
 - **Integración con Security Fabric:** La telemetría del switch alimenta Security Fabric para detección de amenazas
 - **Licenciamiento simple:** Sin licencias por switch (gestión incluida con FortiGate)
 
@@ -608,14 +608,14 @@ Aunque este artículo se centra en seguridad, la integración de switching de re
 - **Provisionamiento sin intervención:** Conecta el switch a FortiGate, configuración automática
 - **Políticas de seguridad unificadas:** VLAN y políticas de seguridad configuradas en FortiGate
 - **Costo menor:** Modelos FortiSwitch 30-40% más económicos que Cisco Catalyst comparable
-- **Operaciones simplificadas:** Una interfaz de gestión para firewall y switching
+- **Operaciones simplificadas:** Una interfaz de gestión para firewall y conmutación de red
 
 **Desventajas FortiSwitch:**
-- **Funciones avanzadas limitadas:** Carece de algunas funciones empresariales de switching (VSS, StackWise Virtual)
+- **Funciones avanzadas limitadas:** Carece de algunas funciones empresariales de conmutación (VSS, StackWise Virtual)
 - **Dependencia de FortiGate:** Gestión del switch limitada si FortiGate no está disponible
-- **Ecosistema más pequeño:** Menos integraciones de terceros comparado con switching Cisco
+- **Ecosistema más pequeño:** Menos integraciones de terceros frente a los switches Cisco
 
-### Switching Cisco Catalyst
+### Conmutación con Cisco Catalyst
 
 **Arquitectura Cisco Catalyst:**
 - **Estándar de la industria:** Elección predeterminada para redes empresariales de campus
@@ -641,7 +641,7 @@ Aunque este artículo se centra en seguridad, la integración de switching de re
 - **Licenciamiento complejo:** Licencias DNA, funciones de pila de red y seguridad separadas
 - **Gestión separada:** Interfaz diferente a la gestión de seguridad (a menos que sea DNA Center)
 
-**Comparación de Integración de Switching:**
+**Comparación de la integración de la conmutación:**
 
 | Factor | FortiSwitch + FortiGate | Catalyst + Firepower |
 |--------|------------------------|----------------------|
@@ -1160,6 +1160,22 @@ Califique cada factor del 1 al 5 (1=no importante, 5=crítico), luego multipliqu
 - ✅ Requisitos de seguridad diferentes por sitio
 
 {{< figure src="fortinet-vs-cisco-vendor-selection-scorecard-decision-framework.webp" alt="Cuadro de puntuación del marco de decisión que muestra cómo elegir entre Fortinet y Cisco basado en criterios ponderados incluyendo costo, rendimiento, simplicidad de gestión, integración del ecosistema y requisitos de soporte" >}}
+
+______
+
+## Lista de verificación para evaluar firewalls en 2026
+
+Use requisitos medibles en lugar de contar funciones de forma genérica. Anote la velocidad WAN, el rendimiento con cifrado, las sesiones simultáneas, los usuarios de VPN, los perfiles de inspección, el volumen de registros, las ubicaciones de gestión y los requisitos de soporte. Pida a cada proveedor que detalle las condiciones de prueba de sus cifras de rendimiento.
+
+Evalúe también el modelo operativo:
+
+- ¿Quién aprueba y revisa los cambios en las políticas?
+- ¿A dónde se envían los registros y cuánto tiempo se conservan?
+- ¿Cómo recibe la configuración un dispositivo de reemplazo si falla un equipo?
+- ¿Cómo restringen los administradores el acceso de gestión?
+- ¿Qué ocurre cuando vence una licencia o un servicio en la nube?
+
+Consulte la [documentación actual de FortiGate](https://docs.fortinet.com/product/fortigate) y la [documentación de Cisco Secure Firewall](https://www.cisco.com/c/en/us/support/security/secure-firewall-ngfw/series.html). Los nombres de productos, los paquetes de licencias y las funciones de cada versión cambian. Confirme el modelo exacto y la versión del software en el registro de compra.
 
 ______
 

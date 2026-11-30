@@ -1,10 +1,10 @@
 ---
 title: "Fortinet contra Cisco: comparació completa de la seguretat de xarxa"
 date: 2026-05-24
-lastmod: 2026-11-15
+lastmod: 2026-11-29
 toc: true
 draft: false
-description: Comparació exhaustiva de les solucions de seguretat de xarxa de Fortinet i Cisco incloent tallafocs, commutadors, SD-WAN, preus, referències de rendiment i recomanacions de desplegament per al 2026.
+description: "Compara Fortinet i Cisco segons els requisits de tallafocs, commutadors, SD-WAN, cost, rendiment i adequació del desplegament."
 genre:
 - Seguretat de Xarxa
 - Ciberseguretat
@@ -186,7 +186,7 @@ El **Security Fabric** de Fortinet és una plataforma integral de ciberseguretat
 - Integració limitada de tercers comparada amb plataformes obertes
 - El fabric requereix FortiManager/FortiAnalyzer per a totes les capacitats (cost addicional)
 
-### Arquitectura Cisco Secure Ecosystem
+### Arquitectura de l'ecosistema Cisco Secure
 
 L'enfocament de Cisco posa èmfasi en la **integració millor de la seva categoria** dins d'un ecosistema més ampli que inclou xarxes, seguretat, col·laboració i serveis al núvol. En lloc d'exigir tots els components Cisco, les plataformes Cisco s'integren àmpliament amb eines de seguretat de tercers.
 
@@ -1160,6 +1160,22 @@ Valora cada factor de 1 a 5 (1=no important, 5=crític), després multiplica pel
 - ✅ Requisits de seguretat diferents per a diferents llocs
 
 {{< figure src="fortinet-vs-cisco-vendor-selection-scorecard-decision-framework.webp" alt="Marc de decisió amb puntuació que mostra com triar entre Fortinet i Cisco basant-se en criteris ponderats incloent cost, rendiment, simplicitat de gestió, integració d'ecosistema i requisits de suport" >}}
+
+______
+
+## Llista de comprovació per avaluar tallafocs el 2026
+
+Fes servir requisits mesurables en lloc d’un recompte genèric de funcions. Anota la velocitat WAN, el rendiment amb xifratge, les sessions simultànies, els usuaris VPN, els perfils d’inspecció, el volum de registres, les ubicacions de gestió i els requisits de suport. Demana a cada proveïdor les condicions de prova que hi ha darrere de cada xifra de rendiment.
+
+Avalua també el model operatiu:
+
+- Qui aprova i revisa els canvis de les polítiques?
+- On s’envien els registres i durant quant de temps es conserven?
+- Com rep la configuració un dispositiu de substitució quan un aparell falla?
+- Com restringeixen els administradors l’accés de gestió?
+- Què passa quan caduca una llicència o un servei al núvol?
+
+Consulta la [documentació actual de FortiGate](https://docs.fortinet.com/product/fortigate) i la [documentació de Cisco Secure Firewall](https://www.cisco.com/c/en/us/support/security/secure-firewall-ngfw/series.html). Els noms dels productes, els paquets de llicències i les funcions de cada versió canvien. Anota el model exacte i la versió del programari al registre de compra.
 
 ______
 
