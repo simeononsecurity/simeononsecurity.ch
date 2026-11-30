@@ -1,10 +1,11 @@
 ---
 title: "Rationaliser la gestion des paquets Windows avec Chocolatey : simplifier les mises à jour et renforcer la sécurité"
 date: 2023-05-24
+lastmod: 2026-11-30
 toc: true
 draft: false
 description: "Découvrez les avantages de l'utilisation de Chocolatey pour la gestion des paquets Windows : automatisez les mises à jour, gagnez du temps et garantissez la sécurité du système."
-tags: ["Gestion des paquets Windows", "Chocolatée", "mises à jour du logiciel", "gestionnaire de paquets", "interface de ligne de commande", "mises à jour automatisées", "entretien programmé", "sécurité", "stabilité", "l'intégration", "les réglementations gouvernementales", "conformité", "marionnette", "Chef", "Ansible", "Paquets NuGet", "DoD STIG", "rationaliser la gestion des paquets", "vulnérabilités des logiciels", "outils de déploiement", "Mises à jour de Windows", "Mises à jour des paquets Windows", "Gestion des logiciels Windows", "Gestionnaire de paquets Windows", "outil de gestion des paquets", "mises à jour automatisées des paquets", "Mises à jour de sécurité de Windows", "installation du progiciel", "Déploiement de logiciels Windows", "système de gestion des paquets", "Dépôt de logiciels Windows", "Cache logiciel Windows"]
+tags: ["Gestion des paquets Windows", "Chocolatey", "mises à jour du logiciel", "gestionnaire de paquets", "interface de ligne de commande", "mises à jour automatisées", "entretien programmé", "sécurité", "stabilité", "l'intégration", "les réglementations gouvernementales", "conformité", "Puppet", "Chef", "Ansible", "Paquets NuGet", "DoD STIG", "rationaliser la gestion des paquets", "vulnérabilités des logiciels", "outils de déploiement", "Mises à jour de Windows", "Mises à jour des paquets Windows", "Gestion des logiciels Windows", "Gestionnaire de paquets Windows", "outil de gestion des paquets", "mises à jour automatisées des paquets", "Mises à jour de sécurité de Windows", "installation du progiciel", "Déploiement de logiciels Windows", "système de gestion des paquets", "Dépôt de logiciels Windows", "Cache logiciel Windows"]
 cover: "/img/cover/A_colorful_illustration_depicting_a_Windows_logo_surrounded.webp"
 coverAlt: "Illustration colorée représentant un logo Windows entouré de diverses icônes de logiciels représentant la gestion rationalisée des paquets et des mises à jour."
 coverCaption: ""
@@ -61,7 +62,7 @@ Chocolatey s'intègre de façon transparente aux outils de déploiement et aux f
 
 ### Intégration avec Puppet
 
-Puppet est un outil de gestion de configuration largement utilisé qui aide à automatiser le déploiement et la gestion des logiciels. Chocolatey s'intègre à Puppet, ce qui vous permet de tirer parti de la puissance des deux outils. Vous pouvez utiliser Puppet pour définir l'état souhaité de votre système et spécifier les paquets que vous souhaitez installer ou mettre à jour avec Chocolatey. Cette intégration permet d'automatiser les installations et les mises à jour au sein de votre infrastructure. Pour plus d'informations sur l'intégration de Chocolatey avec Puppet, vous pouvez vous référer à la section [Chocolatey documentation on Puppet integration](https://docs.chocolatey.org/en-us/features/integrations#puppet)
+Puppet est un outil de gestion de configuration largement utilisé qui aide à automatiser le déploiement et la gestion des logiciels. Chocolatey s'intègre à Puppet, ce qui vous permet de tirer parti de la puissance des deux outils. Vous pouvez utiliser Puppet pour définir l'état souhaité de votre système et spécifier les paquets que vous souhaitez installer ou mettre à jour avec Chocolatey. Cette intégration permet d'automatiser les installations et les mises à jour au sein de votre infrastructure. Pour plus d'informations sur l'intégration de Chocolatey avec Puppet, vous pouvez vous référer à la section [Documentation Chocolatey sur l’intégration avec Puppet](https://docs.chocolatey.org/en-us/features/integrations#puppet)
 
 ### Intégration avec Chef
 
@@ -69,11 +70,11 @@ Chef est un autre outil populaire de gestion de la configuration qui simplifie l
 
 ### Intégration avec Ansible
 
-Ansible est un outil d'automatisation open-source qui met l'accent sur la simplicité et la facilité d'utilisation. Chocolatey s'intègre parfaitement à Ansible, ce qui vous permet d'inclure des commandes Chocolatey dans vos playbooks Ansible. Vous pouvez utiliser les modules d'Ansible pour exécuter des commandes Chocolatey, telles que l'installation ou la mise à jour de paquets, sur vos systèmes Windows. Les modules [Chocolatey module documentation for Ansible](https://docs.ansible.com/ansible/latest/collections/chocolatey/chocolatey/index.html) offre des informations détaillées sur la manière d'intégrer Chocolatey à Ansible.
+Ansible est un outil d'automatisation open-source qui met l'accent sur la simplicité et la facilité d'utilisation. Chocolatey s'intègre parfaitement à Ansible, ce qui vous permet d'inclure des commandes Chocolatey dans vos playbooks Ansible. Vous pouvez utiliser les modules d'Ansible pour exécuter des commandes Chocolatey, telles que l'installation ou la mise à jour de paquets, sur vos systèmes Windows. Les modules [Documentation du module Chocolatey pour Ansible](https://docs.ansible.com/ansible/latest/collections/chocolatey/chocolatey/index.html) offre des informations détaillées sur la manière d'intégrer Chocolatey à Ansible.
 
 ### Création de paquets avec NuGet
 
-Chocolatey prend en charge la création de paquets à l'aide de **paquets NuGet**. NuGet est un gestionnaire de paquets pour le développement .NET qui vous permet de créer, publier et consommer des paquets. En tirant parti de NuGet, vous pouvez créer des paquets personnalisés qui encapsulent votre logiciel et ses dépendances. Ces paquets peuvent ensuite être déployés et gérés à l'aide de Chocolatey. L'application [Chocolatey documentation on package creation](https://docs.chocolatey.org/en-us/create/create-packages) fournit des instructions et des exemples étape par étape pour créer et déployer vos propres paquets.
+Chocolatey prend en charge la création de paquets à l'aide de **paquets NuGet**. NuGet est un gestionnaire de paquets pour le développement .NET qui vous permet de créer, publier et consommer des paquets. En tirant parti de NuGet, vous pouvez créer des paquets personnalisés qui encapsulent votre logiciel et ses dépendances. Ces paquets peuvent ensuite être déployés et gérés à l'aide de Chocolatey. L'application [Documentation Chocolatey sur la création de paquets](https://docs.chocolatey.org/en-us/create/create-packages) fournit des instructions et des exemples étape par étape pour créer et déployer vos propres paquets.
 
 L'intégration de Chocolatey aux outils et flux de travail existants améliore l'automatisation, simplifie la gestion des logiciels et vous permet d'adapter vos déploiements de paquets à vos besoins spécifiques. Que vous utilisiez Puppet, Chef, Ansible ou que vous créiez vos propres paquets NuGet, Chocolatey offre une solution polyvalente pour la gestion des paquets Windows.
 
@@ -87,11 +88,11 @@ ______
 
 ## Références
 
-- [Chocolatey Official Website](https://chocolatey.org/)
-- [Chocolatey Documentation](https://docs.chocolatey.org/)
+- [Site officiel de Chocolatey](https://chocolatey.org/)
+- [Documentation Chocolatey](https://docs.chocolatey.org/)
 - [Chocolatey Community Repository](https://community.chocolatey.org/packages)
 - [Chocolatey Central Management](https://chocolatey.org/central-management)
 - [Puppet](https://puppet.com/)
 - [Chef](https://www.chef.io/)
 - [Ansible](https://www.ansible.com/)
-- [NuGet Package Manager](https://www.nuget.org/)
+- [Gestionnaire de paquets NuGet](https://www.nuget.org/)

@@ -96,4 +96,3 @@ ______
 - [Chef](https://www.chef.io/)
 - [Ansible](https://www.ansible.com/)
 - [NuGet Package Manager](https://www.nuget.org/)
-lastmod: 2026-10-11

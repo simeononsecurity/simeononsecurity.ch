@@ -1,10 +1,11 @@
 ---
 title: "ChocolateyによるWindowsパッケージ管理の合理化：アップデートの簡素化とセキュリティの強化"
 date: 2023-05-24
+lastmod: 2026-11-30
 toc: true
 draft: false
 description: "Windowsのパッケージ管理にChocolateyを使用する利点をご覧ください：アップデートを自動化し、時間を節約し、システムのセキュリティを確保します。"
-tags: ["Windowsパッケージ管理", "ショコラトリー", "ソフトウェア・アップデート", "パッケージマネージャ", "コマンドラインインタフェース", "自動更新", "定期メンテナンス", "セキュリティ", "安定性", "統合", "政府規制", "コンプライアンス", "人形", "チーフ", "アンシブル", "NuGetパッケージ", "国防総省STIG", "パッケージ管理の合理化", "ソフトウェアの脆弱性", "配備ツール", "ウィンドウズ・アップデート", "Windowsパッケージの更新", "Windowsソフトウェア管理", "Windowsパッケージマネージャ", "パッケージ管理ツール", "パッケージの自動更新", "Windowsのセキュリティ更新プログラム", "ソフトウェアパッケージのインストール", "Windowsソフトウェアの展開", "パッケージ管理システム", "Windowsソフトウェアリポジトリ", "Windowsソフトウェアのキャッシュ"]
+tags: ["Windowsパッケージ管理", "Chocolatey", "ソフトウェア・アップデート", "パッケージマネージャ", "コマンドラインインタフェース", "自動更新", "定期メンテナンス", "セキュリティ", "安定性", "統合", "政府規制", "コンプライアンス", "Puppet", "Chef", "Ansible", "NuGetパッケージ", "DoD STIG", "パッケージ管理の合理化", "ソフトウェアの脆弱性", "配備ツール", "ウィンドウズ・アップデート", "Windowsパッケージの更新", "Windowsソフトウェア管理", "Windowsパッケージマネージャ", "パッケージ管理ツール", "パッケージの自動更新", "Windowsのセキュリティ更新プログラム", "ソフトウェアパッケージのインストール", "Windowsソフトウェアの展開", "パッケージ管理システム", "Windowsソフトウェアリポジトリ", "Windowsソフトウェアのキャッシュ"]
 cover: "/img/cover/A_colorful_illustration_depicting_a_Windows_logo_surrounded.webp"
 coverAlt: "Windowsのロゴを囲むように、パッケージの管理やアップデートを効率化するさまざまなソフトウェアのアイコンが描かれたカラフルなイラスト。"
 coverCaption: ""
@@ -61,7 +62,7 @@ Chocolatey は一般的なデプロイツールやワークフローとシーム
 
 ### Puppet との統合
 
-Puppet は広く使われている構成管理ツールで、ソフトウェアのデプロイと管理を自動化するのに役立ちます。Chocolatey は Puppet と統合して、両方のツールの力を活用することができます。Puppet を使用してシステムの望ましい状態を定義し、Chocolatey を使用してインストールまたは更新するパッケージを指定することができます。この統合により、インフラストラクチャ全体で自動インストールとアップデートが可能になります。Chocolatey と Puppet の統合の詳細については [Chocolatey documentation on Puppet integration](https://docs.chocolatey.org/en-us/features/integrations#puppet)
+Puppet は広く使われている構成管理ツールで、ソフトウェアのデプロイと管理を自動化するのに役立ちます。Chocolatey は Puppet と統合して、両方のツールの力を活用することができます。Puppet を使用してシステムの望ましい状態を定義し、Chocolatey を使用してインストールまたは更新するパッケージを指定することができます。この統合により、インフラストラクチャ全体で自動インストールとアップデートが可能になります。Chocolatey と Puppet の統合の詳細については [Puppet との統合に関する Chocolatey のドキュメント](https://docs.chocolatey.org/en-us/features/integrations#puppet)
 
 ### シェフとの統合
 
@@ -69,11 +70,11 @@ Chef はインフラストラクチャの自動化プロセスを簡素化する
 
 ### Ansible との統合
 
-Ansible はシンプルさと使いやすさを重視したオープンソースの自動化ツールです。Chocolatey は Ansible とシームレスに統合され、Chocolatey コマンドを Ansible プレイブックに含めることができます。Ansible のモジュールを利用して、Windows システム全体でパッケージのインストールや更新などの Chocolatey コマンドを実行できます。その [Chocolatey module documentation for Ansible](https://docs.ansible.com/ansible/latest/collections/chocolatey/chocolatey/index.html)には、ChocolateyとAnsibleの統合方法についての詳細情報があります。
+Ansible はシンプルさと使いやすさを重視したオープンソースの自動化ツールです。Chocolatey は Ansible とシームレスに統合され、Chocolatey コマンドを Ansible プレイブックに含めることができます。Ansible のモジュールを利用して、Windows システム全体でパッケージのインストールや更新などの Chocolatey コマンドを実行できます。その [Ansible 用 Chocolatey モジュールのドキュメント](https://docs.ansible.com/ansible/latest/collections/chocolatey/chocolatey/index.html)には、ChocolateyとAnsibleの統合方法についての詳細情報があります。
 
 ### NuGet によるパッケージ作成
 
-Chocolatey は **NuGet パッケージ** を使ったパッケージ作成をサポートしています。NuGet は .NET 開発用のパッケージマネージャで、パッケージの作成、公開、利用ができます。NuGet を活用することで、ソフトウェアと依存関係をカプセル化したカスタムパッケージを作成できます。これらのパッケージは Chocolatey を使用してデプロイおよび管理できます。NuGet [Chocolatey documentation on package creation](https://docs.chocolatey.org/en-us/create/create-packages)には、独自のパッケージを作成しデプロイするためのステップ・バイ・ステップの手順と例が記載されています。
+Chocolatey は **NuGet パッケージ** を使ったパッケージ作成をサポートしています。NuGet は .NET 開発用のパッケージマネージャで、パッケージの作成、公開、利用ができます。NuGet を活用することで、ソフトウェアと依存関係をカプセル化したカスタムパッケージを作成できます。これらのパッケージは Chocolatey を使用してデプロイおよび管理できます。NuGet [パッケージ作成に関する Chocolatey のドキュメント](https://docs.chocolatey.org/en-us/create/create-packages)には、独自のパッケージを作成しデプロイするためのステップ・バイ・ステップの手順と例が記載されています。
 
 Chocolatey を既存のツールやワークフローと統合することで、自動化を強化し、ソフトウェア管理を簡素化し、特定の要件に合わせてパッケージのデプロイメントを調整することができます。Puppet、Chef、Ansible を使用している場合でも、独自の NuGet パッケージを作成している場合でも、Chocolatey は Windows パッケージ管理のための多目的なソリューションを提供します。
 
@@ -87,11 +88,11 @@ ______
 
 ## 参考文献
 
-- [Chocolatey Official Website](https://chocolatey.org/)
-- [Chocolatey Documentation](https://docs.chocolatey.org/)
+- [Chocolatey 公式サイト](https://chocolatey.org/)
+- [Chocolatey ドキュメント](https://docs.chocolatey.org/)
 - [Chocolatey Community Repository](https://community.chocolatey.org/packages)
 - [Chocolatey Central Management](https://chocolatey.org/central-management)
 - [Puppet](https://puppet.com/)
 - [Chef](https://www.chef.io/)
 - [Ansible](https://www.ansible.com/)
-- [NuGet Package Manager](https://www.nuget.org/)
+- [NuGet パッケージマネージャー](https://www.nuget.org/)
