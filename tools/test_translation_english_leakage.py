@@ -2912,6 +2912,20 @@ class FencedProseTests(unittest.TestCase):
 
         self.assertEqual(findings, [])
 
+    def test_internal_link_gate_preserves_the_startmail_brand_label(self):
+        url = "https://simeononsecurity.com/articles/secure-email-service-startmail/"
+        text = f"[StartMail]({url})\n\n[StartMail review]({url})"
+        with TemporaryDirectory() as temporary_directory:
+            articles = Path(temporary_directory)
+            sibling = articles / "secure-email-service-startmail"
+            sibling.mkdir()
+            (sibling / "index.de.md").write_text(
+                "---\ntitle: 'StartMail im Test'\n---\n", encoding="utf-8"
+            )
+            with patch("check_translation_english_leakage.ARTICLES", articles):
+                findings = copied_english_internal_link_labels(text, text, "de")
+        self.assertEqual(findings, [f"StartMail review => StartMail review => {url}"])
+
     def test_flags_english_and_connector_between_linked_list_items(self):
         text = (
             "Algunos servicios incluyen [A](https://example.com/a), "

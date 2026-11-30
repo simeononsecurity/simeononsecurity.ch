@@ -1393,6 +1393,8 @@ def copied_english_internal_link_labels(source: str, target: str, locale: str) -
         match = re.search(r"(?:^|/)articles/([^/]+)/?$", path)
         if not match:
             continue
+        if match.group(1) == "secure-email-service-startmail" and matched_source == target_label == "StartMail":
+            continue
         translated_page = ARTICLES / match.group(1) / f"index.{locale}.md"
         if not translated_page.is_file():
             continue

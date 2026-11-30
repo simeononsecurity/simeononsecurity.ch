@@ -775,6 +775,9 @@
   When reviewing a link-label finding, confirm the exact label and its paired
   destination in the report. An unrelated first-party link elsewhere on the
   same page does not make an external product label an internal article link.
+  Preserve the exact `StartMail` brand label on links to
+  `/articles/secure-email-service-startmail/`. Translate descriptive labels
+  such as `StartMail review`.
   Acronym glossary entries also need a localized expansion beside the fixed
   acronym key. Keep the canonical English phrase only when it helps readers
   identify the acronym, and pair it with localized wording. The strict checker
