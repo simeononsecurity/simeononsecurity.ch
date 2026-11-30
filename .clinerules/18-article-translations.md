@@ -225,6 +225,10 @@
   escape the translation fallback checker. Compare the full body tail of each
   source and new locale before freezing, and remove metadata-only lines from
   translated bodies without changing the source unless source editing is in scope.
+  Match the standalone date line outside fences even when its date differs from
+  the YAML value. Goldmark can treat the line as an extra row after a table.
+  Compare rendered output and verify the removal preserves every real table row
+  and the original front matter.
 - When a script transforms translated prose, operate on the parsed body and keep
   front matter intact. Afterward, reparse every changed file and verify required
   metadata, taxonomy counts, and `lastmod` before freezing.
