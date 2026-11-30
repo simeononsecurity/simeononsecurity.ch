@@ -1174,6 +1174,15 @@ class FencedProseTests(unittest.TestCase):
             ["table 1, row 1, cell 3: plex media server settings"],
         )
 
+    def test_french_description_header_does_not_exempt_copied_phrases(self):
+        table = "| Description | Service Description |\n| --- | --- |\n"
+        english_phrase = "table 1, row 1, cell 2: service description"
+        self.assertEqual(copied_english_table_cells(table, table, "fr"), [english_phrase])
+        self.assertEqual(
+            copied_english_table_cells(table, table, "de"),
+            ["table 1, row 1, cell 1: description", english_phrase],
+        )
+
     def test_model_table_cognate_does_not_exempt_copied_phrases(self):
         table = "| Model | Model A | Fortinet Score | AMP for Networks Settings |\n| --- | --- | --- | --- |\n"
         expected = [

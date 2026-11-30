@@ -423,7 +423,9 @@
   when the source identifies the corresponding product or feature. Translate
   surrounding headings and prose. A standalone `model` is established in
   Catalan, Dutch, Polish, and Romanian tables; localize longer descriptive cells
-  such as `Model A` and `Fortinet Score`.
+  such as `Model A` and `Fortinet Score`. The exact French header
+  `Description` is valid. Localize longer English labels such as
+  `Service Description`.
   In the OpenRouter routing example, keep endpoint IDs `A` and `B` in the table
   and formulas. The checker exempts those IDs only in a table with the
   `Illustrative endpoint` source header. A standalone `A` elsewhere remains a
