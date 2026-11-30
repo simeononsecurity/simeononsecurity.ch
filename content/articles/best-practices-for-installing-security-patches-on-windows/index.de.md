@@ -1,7 +1,7 @@
 ---
 title: "Kumulative Sicherheitsupdates in Windows installieren"
 date: 2023-03-22
-lastmod: 2026-11-07
+lastmod: 2026-11-30
 toc: true
 draft: false
 description: "Erfahre, wie du kumulative Sicherheitsupdates in Windows installierst und dein System mit bewährten Verfahren vor Cyberangriffen schützt."
@@ -13,7 +13,7 @@ coverCaption: ""
 
 **Kumulative Sicherheitsupdates in Windows installieren**
 
-Cyberangriffe stellen heute eine erhebliche Bedrohung für die Sicherheit von Computersystemen dar. Eine Möglichkeit, das Risiko zu senken, ist die Installation von **Sicherheitspatches**. Microsoft veröffentlicht regelmäßig **kumulative Sicherheitsupdates** für Windows. Diese enthalten alle früheren Sicherheitspatches sowie neue Sicherheitsupdates.
+**Cyberangriffe** stellen heute eine erhebliche Bedrohung für die Sicherheit von Computersystemen dar. Eine Möglichkeit, das Risiko zu senken, ist die Installation von **Sicherheitspatches**. Microsoft veröffentlicht regelmäßig **kumulative Sicherheitsupdates** für Windows. Diese enthalten alle früheren Sicherheitspatches sowie neue Sicherheitsupdates.
 
 ## Warum kumulative Sicherheitsupdates wichtig sind
 

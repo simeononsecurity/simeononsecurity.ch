@@ -1,7 +1,7 @@
 ---
 title: "Cumulatieve beveiligingsupdates installeren in Windows"
 date: 2023-03-22
-lastmod: 2026-11-07
+lastmod: 2026-11-30
 toc: true
 draft: false
 description: "Leer cumulatieve beveiligingsupdates in Windows installeren en volg praktische stappen om je systeem tegen cyberaanvallen te beschermen."
@@ -13,7 +13,7 @@ coverCaption: ""
 
 **Cumulatieve beveiligingsupdates installeren in Windows**
 
-Cyberaanvallen vormen tegenwoordig een belangrijke bedreiging voor de beveiliging van computersystemen. Een manier om het risico te beperken is het installeren van **beveiligingspatches**. Microsoft brengt regelmatig **cumulatieve beveiligingsupdates** voor Windows uit. Deze updates bevatten alle eerdere beveiligingspatches en nieuwe beveiligingsupdates.
+**Cyberaanvallen** vormen tegenwoordig een belangrijke bedreiging voor de beveiliging van computersystemen. Een manier om het risico te beperken is het installeren van **beveiligingspatches**. Microsoft brengt regelmatig **cumulatieve beveiligingsupdates** voor Windows uit. Deze updates bevatten alle eerdere beveiligingspatches en nieuwe beveiligingsupdates.
 
 ## Waarom cumulatieve beveiligingsupdates belangrijk zijn
 
