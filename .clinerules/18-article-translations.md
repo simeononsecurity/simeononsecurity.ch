@@ -382,6 +382,9 @@
   `python security documentation`.
   Preserve exact taxonomy text only for verified product names, acronyms, or
   accepted target-language loanwords, and record the locale-specific reason.
+  When the English tags include `Chocolatey`, preserve the exact source tags
+  `Chocolatey`, `Puppet`, `Chef`, `Ansible`, and `DoD STIG` wherever present.
+  The strict checker detects missing canonical tags in this context.
   Translate reader-facing `description`, `caption`, and `alt` values in shortcode
   arguments. Preserve official video titles, IDs, and other fixed parameters.
   The leakage checker treats an unchanged multiword shortcode description,

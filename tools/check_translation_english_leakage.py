@@ -520,6 +520,18 @@ def copied_generic_english_taxonomy(
     }
 
 
+CHOCOLATEY_CANONICAL_TAGS = frozenset({"Chocolatey", "Puppet", "Chef", "Ansible", "DoD STIG"})
+
+
+def missing_canonical_chocolatey_tags(source: dict, target: dict) -> list[str]:
+    """Find source product and program tags that lost their canonical names."""
+    source_tags = set(source.get("tags", []))
+    if "Chocolatey" not in source_tags:
+        return []
+    expected_tags = source_tags & CHOCOLATEY_CANONICAL_TAGS
+    return sorted(expected_tags.difference(target.get("tags", [])))
+
+
 def english_dominant_title(title: str, locale: str) -> bool:
     """Flag high-confidence English title segments, including mixed titles."""
     high_confidence, _needs_review = english_title_signals(title, locale)
@@ -2771,6 +2783,7 @@ def audit_bundle(source: Path, locales: list[str]) -> list[dict[str, str]]:
             source_meta, metadata, locale
         )
         taxonomy_counts = taxonomy_count_differences(source_meta, metadata)
+        missing_product_tags = missing_canonical_chocolatey_tags(source_meta, metadata)
         metadata_keys = copied_metadata + sorted(copied_taxonomy)
         if len(prose.strip()) < 30:
             reasons.append("empty_or_nearly_empty")
@@ -2839,6 +2852,8 @@ def audit_bundle(source: Path, locales: list[str]) -> list[dict[str, str]]:
             reasons.append("English_reader_metadata_copy:" + ",".join(metadata_keys))
         if copied_generic_taxonomy:
             reasons.append("copied_generic_english_taxonomy")
+        if missing_product_tags:
+            reasons.append("missing_canonical_chocolatey_tags")
         if taxonomy_counts:
             reasons.append("taxonomy_count_mismatch:" + ",".join(sorted(taxonomy_counts)))
         copied_link_labels = copied_english_link_labels(source_body, body)
@@ -2914,7 +2929,11 @@ def audit_bundle(source: Path, locales: list[str]) -> list[dict[str, str]]:
                 "markdown_structure_differences": json.dumps(
                     structure_differences, ensure_ascii=False, sort_keys=True
                 ),
-                "note": "Screening flag. Review prose and metadata manually.",
+                "note": (
+                    "Missing canonical tags: " + ", ".join(missing_product_tags)
+                    if missing_product_tags
+                    else "Screening flag. Review prose and metadata manually."
+                ),
             })
     return findings
 
@@ -3003,6 +3022,7 @@ def main() -> int:
             "copied_english_reader_metadata",
             "English_reader_table_cell_copy",
             "copied_generic_english_taxonomy",
+            "missing_canonical_chocolatey_tags",
             "taxonomy_count_mismatch",
         }
         body_fallback = {

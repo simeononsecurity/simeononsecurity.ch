@@ -2021,6 +2021,35 @@ class FencedProseTests(unittest.TestCase):
 
         self.assertEqual(result, 1)
 
+    def test_strict_gate_requires_canonical_product_tags_in_chocolatey_article(self):
+        with TemporaryDirectory() as temporary_directory:
+            bundle = Path(temporary_directory).resolve()
+            (bundle / "index.en.md").write_text(
+                '---\ntitle: "Windows package management"\n'
+                'tags: ["Chocolatey", "Puppet", "Chef", "Ansible", "DoD STIG", "packages"]\n---\n'
+                "This article explains how to manage and update Windows packages.\n",
+                encoding="utf-8",
+            )
+            for target_tags, expected_exit in (
+                ('["Chocolade", "marionet", "kok", "Ansible", "DoD STIG", "pakketten"]', 1),
+                ('["Chocolatey", "Puppet", "Chef", "Ansible", "DoD STIG", "pakketten"]', 0),
+            ):
+                with self.subTest(target_tags=target_tags):
+                    (bundle / "index.nl.md").write_text(
+                        '---\ntitle: "Pakketbeheer voor Windows"\n'
+                        f"tags: {target_tags}\n---\n"
+                        "Dit artikel beschrijft het beheer en bijwerken van pakketten voor Windows.\n",
+                        encoding="utf-8",
+                    )
+                    stdout = io.StringIO()
+                    with (
+                        patch("check_translation_english_leakage.configured_locales", return_value=["nl"]),
+                        patch.object(sys, "argv", ["checker", "--fail-on-english-fallback", str(bundle)]),
+                        redirect_stdout(stdout),
+                    ):
+                        self.assertEqual(checker_main(), expected_exit)
+                    self.assertEqual("missing_canonical_chocolatey_tags" in stdout.getvalue(), bool(expected_exit))
+
     def test_strict_gate_accepts_localized_python_interpreter_loanword(self):
         with TemporaryDirectory() as temporary_directory:
             bundle = Path(temporary_directory).resolve() / "python-guide"
