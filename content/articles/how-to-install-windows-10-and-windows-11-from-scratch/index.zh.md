@@ -27,7 +27,7 @@ tags:
 cover: /img/cover/A_cartoon_image_of_a_person_holding_a_USB_stick.webp
 coverAlt: 一个卡通形象的人物手持带有 Windows 标志和勾选标记的 USB 设备，站在显示 Windows 标志的电脑屏幕前。
 coverCaption: ''
-lastmod: 2026-10-08
+lastmod: 2026-11-29
 ---
 
 **如何下载干净的 Windows 10 或 11 ISO 并从零安装 Windows**
@@ -121,6 +121,79 @@ lastmod: 2026-10-08
 
 安装完成后，Windows 会重启，随后会提示你设置用户账户。
 
+## 当前全新安装检查
+
+Microsoft 在 [Windows 11 软件下载安装页](https://www.microsoft.com/en-us/software-download/windows11)发布当前下载选项。截至 2026 年 10 月 10 日，该页面列出 Windows 11 2026 Update，即 26H2 版本。[Windows 10 ISO 页面](https://www.microsoft.com/en-us/software-download/windows10iso)仍提供 22H2 安装介质。
+
+Windows 10 支持已于 2025 年 10 月 14 日结束。Microsoft 不再为 Windows 10 提供免费的功能更新或安全修复。新部署时，如果硬件满足要求，请选择 Windows 11。只有在有明确兼容性需求时才使用 Windows 10，并查看 [Windows 10 支持结束说明](https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/windows-10-support-has-ended-on-october-14-2025)和 Consumer Extended Security Updates 选项。
+
+| 检查项 | Windows 10 | Windows 11 |
+|---|---|---|
+| 架构 | 与 CPU 匹配的 32 位或 64 位介质 | 必须使用 64 位 CPU |
+| 固件 | 查看设备厂商要求 | 支持 UEFI 和 Secure Boot |
+| 可信硬件 | 要求因设备而异 | 必须具备 TPM 2.0 |
+| 截至 2026 年 10 月 10 日的支持状态 | 已结束，ESU 选项有限 | 当前版本页列出 26H2 |
+
+清除磁盘前，请确认：
+
+1. 备份文件、浏览器导出数据、恢复密钥和应用许可证。删除分区的自定义安装不会保留旧 Windows 安装。
+2. 确认目标磁盘并记下容量。尽可能断开其他磁盘，降低选错磁盘的风险。
+3. 安装 Windows 11 前，确认 UEFI 固件、Secure Boot 支持、TPM 2.0、至少 4 GB 内存和 64 GB 存储空间。查看 [Windows 11 要求](https://learn.microsoft.com/en-us/windows/whats-new/windows-11-requirements)。
+4. 使用 Microsoft 官方介质创建 USB 安装盘。第三方下载镜像会增加来源完整性风险。
+5. 如果直接下载 ISO，请将 SHA-256 值与同一发布方的可信值比较。在 PowerShell 中运行：
+
+```powershell
+Get-FileHash .\Win.iso -Algorithm SHA256
+```
+
+选择版本和语言后，Microsoft ISO 页面会显示 SHA-256 值。请比较与你下载的架构、语言和版本完全对应的值。哈希能证明文件与已发布文件匹配；没有可信的发布方校验值时，它不能证明真实性。
+
+安装进入桌面后，从设备厂商获取并安装固件和网络驱动，持续运行 Windows Update，直到没有更多更新；确认 Microsoft Defender 已启用，并在版本和硬件支持时开启 BitLocker。将恢复密钥保存在电脑之外的安全位置。Microsoft 还介绍了[使用安装介质重新安装 Windows](https://support.microsoft.com/en-us/windows/deployment/install-upgrade/reinstall-windows-with-the-installation-media)及恢复选项。
+
+### 检查 UEFI、Secure Boot 和 TPM
+
+在现有 Windows 中运行 `msinfo32`。确认 `BIOS Mode` 为 `UEFI`，`Secure Boot State` 为 `On`。运行 `tpm.msc`，确认安全处理器规范版本为 2.0。Microsoft 将 UEFI、Secure Boot 能力和 TPM 2.0 列为 Windows 11 最低要求。
+
+如果固件处于 Legacy 或 CSM 模式，请先备份再更改。切换模式可能导致当前系统无法启动。全新安装 Windows 11 时，在启动菜单中选择以 `UEFI:` 开头的 USB 启动项。如果需要临时更改 Secure Boot，请按设备厂商说明操作，并在安装后重新启用。
+
+### 选择安装方式
+
+Windows 11 下载页提供 Installation Assistant、Media Creation Tool 和 x64 多版本 ISO。创建简单 USB 安装盘时选择 Media Creation Tool。需要保存文件、用 Rufus 创建介质或为虚拟机保留副本时选择 ISO。Windows 11 根据产品密钥或数字许可证从多版本 ISO 中选择匹配版本。
+
+Windows 10 页面提供 Media Creation Tool 和直接下载 ISO。Windows 11 Media Creation Tool 创建 x64 介质，不创建 Arm64 介质。兼容的 Arm 设备应使用 Microsoft Windows 11 页面上的 Arm64 下载选项。
+
+如果 Rufus 或其他 USB 写入工具询问分区方案，现代 Windows 11 系统请选择 GPT 和 UEFI。开始前确认目标 USB 设备。写入过程会清除所选 USB 设备。
+
+### 激活与版本匹配
+
+激活 Windows 需要数字许可证或 25 个字符的产品密钥。重新安装时，如果设备已有数字许可证，请选择 `I don't have a product key`（我没有产品密钥）。安装与许可证相同的版本，例如 Home 或 Pro。其他版本需要单独的有效许可证或产品密钥。安装后，在 Windows 11 打开 `Settings`（设置）> `System`（系统）> `Activation`（激活），或在 Windows 10 打开 `Settings`（设置）> `Update & Security`（更新和安全）> `Activation`（激活） 检查激活。查看 [激活 Windows](https://support.microsoft.com/en-us/windows/activation/activate-windows)说明。
+
+Windows 11 Home 首次设置时需要互联网和 Microsoft 账户。开始前准备好账户登录方式。没有数字许可证的新设备需要有效产品密钥，或在安装后购买许可证。
+
+### 首次启动安全加固
+
+安装常用应用前完成以下检查：
+
+1. 运行 Windows Update，重启并再次检查，直到没有更多更新。
+2. 从电脑或主板厂商获取并安装固件、芯片组、存储、显卡和网络驱动。
+3. 打开 Windows Security（Windows 安全中心）。检查 Virus & threat protection（病毒和威胁防护）、Firewall & network protection（防火墙和网络防护）和 App & browser control（应用和浏览器控制）。查看[设备安全说明](https://support.microsoft.com/en-us/windows/security/windows-security/device-security-in-the-windows-security-app)。
+4. 在 Device security（设备安全性）中确认 Secure Boot（安全启动）和安全处理器状态。检查不兼容驱动后再开启 Memory integrity（内存完整性）。
+5. 如果版本和硬件支持，请开启 Device Encryption 或 BitLocker。Device Encryption 支持更多版本，包括部分 Windows Home 设备。BitLocker Drive Encryption 适用于 Pro、Enterprise 和 Education。将恢复密钥保存在电脑之外，并根据[BitLocker 恢复密钥说明](https://support.microsoft.com/en-us/windows/security/encryption/find-your-bitlocker-recovery-key)确认保存位置。
+6. 如果设备允许单独的管理员访问权限，日常使用标准账户。保留管理员权限用于安装软件和更改系统。
+7. 从 Microsoft 或软件厂商获取应用。删除不用的厂商工具和浏览器扩展。有应用更新选项时请启用。
+
+对于受管理设备，请查看 [Windows 安全文档](https://learn.microsoft.com/en-us/windows/security/)，并在与业务应用完成兼容性测试后应用适当的安全基线。
+
+## 常见问题
+
+| 问题 | 处理方法 |
+|---|---|
+| 看不到 USB | 打开一次性启动菜单，选择 `UEFI:` USB 启动项，并查看设备厂商的固件说明。 |
+| Windows 11 拒绝设备 | 检查 CPU、UEFI 模式、Secure Boot、TPM 2.0、内存和存储。需要 Microsoft 支持和更新资格的设备不要绕过要求。 |
+| 激活失败 | 连接互联网，登录与数字许可证关联的账户，并确认安装版本与许可证匹配。 |
+| SHA-256 值不一致 | 不要使用该 ISO。从 Microsoft 页面重新下载，并比较准确的语言、架构和版本。 |
+| 安装后 Windows 无法联网 | 使用另一台设备从电脑或主板厂商下载网络驱动，再通过可移动介质安装。 |
+
 ## 结论
 
-下载干净的 Windows ISO 并从头安装 Windows 可能看起来很复杂，但这是一个任何人都能完成的简单过程。按照本指南的步骤，你可以确保拥有一个干净的 Windows 系统。
+完成 Windows 全新安装、激活系统并做好首次启动安全设置。使用 Microsoft 官方介质，让许可证与版本匹配，验证 ISO，并在清除磁盘前妥善保护恢复密钥。

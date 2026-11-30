@@ -27,7 +27,7 @@ tags:
 cover: /img/cover/A_cartoon_image_of_a_person_holding_a_USB_stick.webp
 coverAlt: Una imatge de dibuixos animats d'una persona que sosté una memòria USB amb un logotip de Windows i una marca de verificació, davant d'una pantalla d'ordinador amb un logotip de Windows.
 coverCaption: ''
-lastmod: 2026-10-08
+lastmod: 2026-11-29
 ---
 
 **Com descarregar un ISO net de Windows 10 o 11 i instal·lar Windows des de zero**
@@ -121,6 +121,79 @@ A continuació se't demanarà que seleccionis la partició on vols instal·lar W
 
 Un cop finalitzada la instal·lació, Windows es reiniciarà i se't demanarà que configuris el teu compte d'usuari.
 
+## Comprovacions actuals per a una instal·lació neta
+
+Microsoft publica les opcions actuals de descàrrega de Windows 11 a la [pàgina de descàrrega de programari de Windows 11](https://www.microsoft.com/en-us/software-download/windows11). El 10 d’octubre de 2026, la pàgina mostra l’actualització de Windows 11 de 2026, versió 26H2. La [pàgina ISO de Windows 10](https://www.microsoft.com/en-us/software-download/windows10iso) encara ofereix els mitjans de Windows 10 22H2.
+
+El suport de Windows 10 va acabar el 14 d’octubre de 2025. Microsoft ja no ofereix actualitzacions de funcions ni correccions de seguretat gratuïtes per a Windows 10. Per a una instal·lació nova, tria Windows 11 si el maquinari compleix els requisits. Fes servir Windows 10 quan hi hagi una necessitat de compatibilitat concreta i consulta les [indicacions de final de suport de Windows 10](https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/windows-10-support-has-ended-on-october-14-2025) i l’opció Consumer Extended Security Updates (ESU).
+
+| Comprovació | Windows 10 | Windows 11 |
+|---|---|---|
+| Arquitectura | Mitjans de 32 o 64 bits, segons la CPU | Cal una CPU de 64 bits |
+| Microprogramari | Consulta els requisits del fabricant del dispositiu | Compatible amb UEFI i Secure Boot |
+| Maquinari de confiança | Els requisits de Windows 10 varien segons el dispositiu | Cal TPM 2.0 |
+| Suport el 10 d’octubre de 2026 | Finalitzat, amb opcions ESU limitades | La pàgina de la versió actual indica 26H2 |
+
+Abans d’esborrar el disc, comprova aquests punts:
+
+1. Fes una còpia de seguretat dels fitxers, les exportacions del navegador, les claus de recuperació i les llicències d’aplicacions. Una instal·lació personalitzada no conserva l’antic Windows quan n’elimines les particions.
+2. Confirma quin és el disc de destinació i anota’n la capacitat. Si pots, desconnecta els altres discos per reduir el risc de seleccionar-ne un d’incorrecte.
+3. Per a Windows 11, comprova UEFI, compatibilitat amb Secure Boot, TPM 2.0, almenys 4 GB de memòria i 64 GB d’emmagatzematge. Consulta els [requisits de Windows 11](https://learn.microsoft.com/en-us/windows/whats-new/windows-11-requirements).
+4. Crea l’USB d’instal·lació amb mitjans oficials de Microsoft. Les rèpliques de descàrrega de tercers afegeixen un risc per a la integritat de l’origen.
+5. Si descarregues una ISO directament, compara’n el valor SHA-256 amb un valor de confiança del mateix editor. Executa això a PowerShell:
+
+```powershell
+Get-FileHash .\Win.iso -Algorithm SHA256
+```
+
+Les pàgines ISO de Microsoft mostren valors SHA-256 després de triar l’edició i l’idioma. Compara el valor de l’arquitectura, l’idioma i la versió exactes que has descarregat. Un hash demostra que el fitxer coincideix amb el valor publicat; no n’acredita l’autenticitat si no hi ha un valor de confiança de l’editor.
+
+Després de la instal·lació, instal·la els controladors de microprogramari i de xarxa del fabricant del dispositiu, executa Windows Update fins que no apareguin més actualitzacions, comprova que Microsoft Defender estigui actiu i activa BitLocker si l’edició i el maquinari ho admeten. Desa la clau de recuperació en un lloc protegit separat. Microsoft també explica les opcions d’instal·lació neta i recuperació a [Reinstal·lar Windows amb mitjans d’instal·lació](https://support.microsoft.com/en-us/windows/deployment/install-upgrade/reinstall-windows-with-the-installation-media).
+
+### Comprova UEFI, Secure Boot i TPM
+
+En una instal·lació existent de Windows, executa `msinfo32`. Comprova que `BIOS Mode` (mode BIOS) indiqui `UEFI` i que `Secure Boot State` (estat de Secure Boot) indiqui `On` (activat). Executa `tpm.msc` i confirma que el processador de seguretat indiqui la versió 2.0 de l’especificació. Microsoft inclou UEFI, la capacitat Secure Boot i TPM 2.0 entre els requisits mínims de Windows 11.
+
+Si el microprogramari utilitza el mode Legacy o CSM, no canviïs l’opció sense una còpia de seguretat. El canvi pot impedir que arrenqui la instal·lació actual. Per instal·lar Windows 11 des de zero, tria al menú d’arrencada l’entrada USB que comença per `UEFI:`. Si la instal·lació requereix desactivar temporalment Secure Boot, segueix les instruccions del fabricant del dispositiu i torna’l a activar en acabar.
+
+### Tria el mètode d’instal·lació
+
+La pàgina de descàrrega de Windows 11 ofereix Installation Assistant, Media Creation Tool i una ISO x64 amb diverses edicions. Tria Media Creation Tool per crear fàcilment un USB d’instal·lació. Tria la ISO si vols desar el fitxer, crear mitjans amb Rufus o guardar-ne una còpia per a una màquina virtual. La clau de producte o la llicència digital selecciona l’edició corresponent dins la ISO amb diverses edicions.
+
+La pàgina de Windows 10 ofereix Media Creation Tool i una pàgina per descarregar directament la ISO. Media Creation Tool de Windows 11 crea mitjans x64, no Arm64. Per a un dispositiu Arm compatible, fes servir l’opció Arm64 de la pàgina de Windows 11 de Microsoft.
+
+Quan Rufus o una altra eina d’escriptura USB et demani l’esquema de particions, tria GPT i UEFI per a un sistema Windows 11 modern. Confirma la unitat USB de destinació abans de començar. El procés esborra la unitat seleccionada.
+
+### Activació i edició corresponent
+
+L’activació de Windows requereix una llicència digital o una clau de producte de 25 caràcters. En reinstal·lar un dispositiu que ja té una llicència digital, tria `I don't have a product key` (No tinc una clau de producte). Instal·la la mateixa edició de la llicència, com Home o Pro. Una altra edició necessita una llicència vàlida o una clau pròpia. Després de la instal·lació, comprova l’activació a `Settings > System > Activation` a Windows 11 o a `Settings > Update & Security > Activation` a Windows 10. Consulta les indicacions de Microsoft per [activar Windows](https://support.microsoft.com/en-us/windows/activation/activate-windows).
+
+Windows 11 Home requereix accés a Internet i un compte Microsoft durant la primera configuració. Prepara l’accés al compte abans de començar. Un dispositiu nou sense llicència digital necessita una clau de producte vàlida o la compra d’una llicència després de la instal·lació.
+
+### Protecció del primer inici
+
+Completa aquestes comprovacions abans d’instal·lar les aplicacions habituals:
+
+1. Executa Windows Update, reinicia i torna a comprovar-ho fins que no apareguin més actualitzacions.
+2. Instal·la els controladors de microprogramari, chipset, emmagatzematge, gràfics i xarxa del fabricant de l’ordinador o de la placa base.
+3. Obre Windows Security. Comprova Virus & threat protection, Firewall & network protection i App & browser control. Consulta les [indicacions de seguretat del dispositiu](https://support.microsoft.com/en-us/windows/security/windows-security/device-security-in-the-windows-security-app) de Microsoft.
+4. A Device security, confirma l’estat de Secure Boot i del processador de seguretat. Activa Memory integrity després de comprovar si hi ha controladors incompatibles.
+5. Activa Device Encryption o BitLocker quan l’edició i el maquinari ho admetin. Device Encryption està disponible en més edicions, inclosos alguns dispositius Windows Home. BitLocker Drive Encryption és disponible a Pro, Enterprise i Education. Desa la clau de recuperació fora de l’ordinador i consulta les [indicacions de recuperació de BitLocker](https://support.microsoft.com/en-us/windows/security/encryption/find-your-bitlocker-recovery-key) per confirmar-ne la ubicació.
+6. Fes servir un compte estàndard per a la feina diària si el dispositiu permet un accés d’administrador separat. Reserva aquest accés per instal·lar programari i fer canvis al sistema.
+7. Instal·la aplicacions de fonts del fabricant o de Microsoft. Elimina les utilitats del fabricant i les extensions del navegador que no facis servir. Activa les actualitzacions de les aplicacions quan estiguin disponibles.
+
+Per als dispositius gestionats, consulta la [documentació de seguretat de Windows](https://learn.microsoft.com/en-us/windows/security/) de Microsoft i aplica la línia base de seguretat adequada després de provar-la amb les aplicacions de l’empresa.
+
+## Problemes habituals
+
+| Problema | Acció |
+|---|---|
+| L’USB no apareix | Obre el menú d’arrencada d’un sol ús, tria l’entrada USB que comença per `UEFI:` i consulta les instruccions del microprogramari del fabricant. |
+| Windows 11 rebutja el dispositiu | Comprova la CPU, el mode UEFI, Secure Boot, TPM 2.0, la memòria i l’emmagatzematge. No eludis els requisits en un dispositiu que necessiti suport de Microsoft i elegibilitat per rebre actualitzacions. |
+| L’activació falla | Connecta’t a Internet, inicia sessió amb el compte vinculat a la llicència digital i confirma que l’edició instal·lada coincideix amb la llicència. |
+| Els valors SHA-256 no coincideixen | No facis servir la ISO. Torna-la a baixar des de la pàgina ISO de Microsoft i compara el valor de l’idioma, l’arquitectura i la versió exactes. |
+| Windows no té xarxa després de la instal·lació | Fes servir un altre dispositiu per baixar el controlador de xarxa del fabricant de l’ordinador o de la placa base i instal·la’l des d’un mitjà extraïble. |
+
 ## Conclusió
 
-Descarregar una ISO neta de Windows i instal·lar Windows des de zero pot semblar complicat, però és un procés senzill que qualsevol pot fer. Seguint els passos d'aquesta guia, pots assegurar-te que tens un Windows net
+Descarregar una ISO neta de Windows i instal·lar-la des de zero pot semblar complicat, però és un procés senzill. Si segueixes els passos d’aquesta guia, tindràs una instal·lació neta de Windows, el sistema activat i un primer inici més segur. Fes servir mitjans oficials de Microsoft, fes coincidir la llicència i l’edició, verifica la ISO i protegeix la clau de recuperació abans d’esborrar el disc.

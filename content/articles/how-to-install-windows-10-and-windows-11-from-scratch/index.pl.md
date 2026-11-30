@@ -1,6 +1,7 @@
 ---
 title: "Jak pobrać czyste ISO systemu Windows i zainstalować go od podstaw"
 date: 2023-02-20
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: "Dowiedz się, jak pobrać czysty plik ISO systemu Windows i zainstalować system Windows od podstaw dzięki temu przewodnikowi krok po kroku."
@@ -101,7 +102,79 @@ Następnie zostaniesz poproszony o wybranie partycji, na której chcesz zainstal
 
 Po zakończeniu instalacji system Windows zostanie uruchomiony ponownie i pojawi się monit o skonfigurowanie konta użytkownika.
 
+## Aktualne kontrole przed czystą instalacją
+
+Aktualne opcje pobierania Windows 11 znajdziesz na stronie Microsoftu [Pobieranie oprogramowania Windows 11](https://www.microsoft.com/en-us/software-download/windows11). 10 października 2026 r. strona wymienia Windows 11 2026 Update, wersję 26H2. Strona [ISO systemu Windows 10](https://www.microsoft.com/en-us/software-download/windows10iso) nadal udostępnia nośnik Windows 10 22H2.
+
+Wsparcie Windows 10 zakończyło się 14 października 2025 r. Microsoft nie udostępnia już bezpłatnych aktualizacji funkcji ani poprawek zabezpieczeń dla Windows 10. Przy nowym wdrożeniu wybierz Windows 11, jeśli sprzęt spełnia jego wymagania. Windows 10 wybierz w razie znanej potrzeby zgodności, a następnie zapoznaj się z [informacjami Microsoftu o zakończeniu wsparcia Windows 10](https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/windows-10-support-has-ended-on-october-14-2025) i opcją Consumer Extended Security Updates.
+
+| Kontrola | Windows 10 | Windows 11 |
+|---|---|---|
+| Architektura | Nośnik 32- lub 64-bitowy zgodny z procesorem | Wymagany procesor 64-bitowy |
+| Oprogramowanie układowe | Sprawdź wymagania producenta urządzenia | Obsługa UEFI i Secure Boot |
+| Zaufany sprzęt | Wymagania Windows 10 zależą od urządzenia | Wymagany TPM 2.0 |
+| Wsparcie 10 października 2026 r. | Zakończone, ograniczone opcje ESU | Na stronie bieżącego wydania widnieje wersja 26H2 |
+
+Przed wymazaniem dysku potwierdź następujące kwestie:
+
+1. Wykonaj kopię plików, eksportów przeglądarki, kluczy odzyskiwania i licencji aplikacji. Instalacja niestandardowa nie zachowa poprzedniego systemu Windows po usunięciu jego partycji.
+2. Potwierdź dysk docelowy i zapisz jego pojemność. Jeśli to możliwe, odłącz pozostałe dyski, aby zmniejszyć ryzyko wybrania niewłaściwego.
+3. W przypadku Windows 11 potwierdź UEFI, obsługę Secure Boot, TPM 2.0, co najmniej 4 GB pamięci i co najmniej 64 GB miejsca na dane. Zobacz [wymagania Windows 11](https://learn.microsoft.com/en-us/windows/whats-new/windows-11-requirements) Microsoftu.
+4. Utwórz instalator USB z oficjalnych nośników Microsoftu. Kopie z zewnętrznych serwerów pobierania wprowadzają ryzyko dotyczące integralności źródła.
+5. Jeśli pobierasz plik ISO bezpośrednio, porównaj jego wartość SHA-256 z zaufaną wartością tego samego wydawcy. Uruchom to polecenie w PowerShell:
+
+```powershell
+Get-FileHash .\Win.iso -Algorithm SHA256
+```
+
+Strony ISO Microsoftu pokazują wartości SHA-256 po wybraniu edycji i języka. Porównaj wartość dla dokładnie tej architektury, języka i wydania, które pobrano. Skrót potwierdza zgodność z opublikowanym plikiem. Bez zaufanej wartości wydawcy nie potwierdza autentyczności.
+
+Po przejściu konfiguracji do pulpitu zainstaluj oprogramowanie układowe i sterowniki sieciowe producenta urządzenia, uruchamiaj Windows Update aż nie pojawią się kolejne aktualizacje, potwierdź działanie Microsoft Defender i włącz BitLocker, jeśli obsługuje go Twoja edycja i sprzęt. Klucz odzyskiwania przechowuj w osobnym, chronionym miejscu. Microsoft opisuje też czystą instalację i opcje odzyskiwania w przewodniku [Ponowna instalacja systemu Windows przy użyciu nośnika instalacyjnego](https://support.microsoft.com/en-us/windows/deployment/install-upgrade/reinstall-windows-with-the-installation-media).
+
+### Sprawdź UEFI, Secure Boot i TPM
+
+W działającym systemie Windows uruchom `msinfo32`. Sprawdź, czy `BIOS Mode` ma wartość `UEFI`, a `Secure Boot State` — `On`. Uruchom `tpm.msc` i potwierdź, że procesor zabezpieczeń podaje wersję specyfikacji 2.0. Microsoft wymienia UEFI, możliwość użycia Secure Boot i TPM 2.0 wśród minimalnych wymagań Windows 11.
+
+Jeśli oprogramowanie układowe działa w trybie Legacy lub CSM, nie zmieniaj ustawienia bez kopii zapasowej. Zmiana trybu może uniemożliwić uruchomienie obecnego systemu. Przy czystej instalacji Windows 11 wybierz w menu rozruchowym pozycję USB zaczynającą się od `UEFI:`. Jeśli konfiguracja wymaga tymczasowego wyłączenia Secure Boot, postępuj zgodnie z instrukcjami producenta urządzenia i włącz Secure Boot ponownie po instalacji.
+
+### Wybierz ścieżkę instalacji
+
+Strona pobierania Windows 11 oferuje Installation Assistant, Media Creation Tool i wieloedycyjny plik ISO x64. Do prostego instalatora USB wybierz Media Creation Tool. Wybierz ISO, jeśli chcesz zapisać plik, utworzyć nośnik w Rufusie lub zachować kopię dla maszyny wirtualnej. Windows 11 używa klucza produktu lub licencji cyfrowej, aby wybrać właściwą edycję z wieloedycyjnego ISO.
+
+Strona Windows 10 oferuje Media Creation Tool i bezpośrednią stronę ISO. Media Creation Tool dla Windows 11 tworzy nośniki x64, a nie Arm64. Dla zgodnego urządzenia Arm użyj opcji pobierania Arm64 na stronie Windows 11 Microsoftu.
+
+Gdy Rufus lub inny program do zapisu USB zapyta o schemat partycji, wybierz GPT i UEFI dla nowoczesnego systemu Windows 11. Przed rozpoczęciem potwierdź docelowy dysk USB. Zapis skasuje zawartość wybranego nośnika.
+
+### Aktywacja i zgodność edycji
+
+Aktywacja Windows wymaga licencji cyfrowej lub 25-znakowego klucza produktu. Podczas ponownej instalacji wybierz `I don't have a product key`, jeśli urządzenie ma już licencję cyfrową. Zainstaluj tę samą edycję, której dotyczy licencja, na przykład Home lub Pro. Inna edycja wymaga własnej ważnej licencji lub klucza produktu. Po instalacji sprawdź aktywację w `Settings > System > Activation` w Windows 11 albo `Settings > Update & Security > Activation` w Windows 10. Zobacz [aktywację Windows](https://support.microsoft.com/en-us/windows/activation/activate-windows) Microsoftu.
+
+Windows 11 Home wymaga dostępu do internetu i konta Microsoft podczas pierwszej konfiguracji. Przygotuj dostęp do konta przed rozpoczęciem. Nowe urządzenie bez licencji cyfrowej wymaga ważnego klucza produktu albo zakupu licencji po instalacji.
+
+### Zabezpieczenia przy pierwszym uruchomieniu
+
+Przed instalacją zwykłych aplikacji wykonaj te kontrole:
+
+1. Uruchom Windows Update, ponownie uruchom komputer i sprawdzaj ponownie, aż nie pojawią się kolejne aktualizacje.
+2. Zainstaluj oprogramowanie układowe oraz sterowniki chipsetu, pamięci masowej, grafiki i sieci od producenta komputera lub płyty głównej.
+3. Otwórz Zabezpieczenia Windows. Sprawdź Ochronę przed wirusami i zagrożeniami, Zapora i ochrona sieci oraz Kontrolę aplikacji i przeglądarki. Zobacz wskazówki Microsoftu dotyczące [zabezpieczeń urządzenia](https://support.microsoft.com/en-us/windows/security/windows-security/device-security-in-the-windows-security-app).
+4. W obszarze Zabezpieczenia urządzenia potwierdź stan Secure Boot i procesora zabezpieczeń. Włącz integralność pamięci po sprawdzeniu niezgodnych sterowników.
+5. Włącz Szyfrowanie urządzenia lub BitLocker, jeśli obsługuje je edycja i sprzęt. Szyfrowanie urządzenia obejmuje więcej edycji, w tym niektóre urządzenia z Windows Home. Szyfrowanie dysków funkcją BitLocker jest dostępne w edycjach Pro, Enterprise i Education. Zapisz klucz odzyskiwania poza komputerem i skorzystaj ze wskazówek Microsoftu dotyczących [klucza odzyskiwania BitLocker](https://support.microsoft.com/en-us/windows/security/encryption/find-your-bitlocker-recovery-key), aby potwierdzić jego lokalizację.
+6. Do codziennej pracy używaj konta standardowego, jeśli urządzenie umożliwia osobny dostęp administratora. Zachowaj dostęp administratora do instalowania oprogramowania i zmian systemowych.
+7. Instaluj aplikacje ze źródeł producenta lub Microsoftu. Usuń nieużywane narzędzia producenta i rozszerzenia przeglądarki. Włącz aktualizacje aplikacji, jeśli dostępna jest taka opcja.
+
+W przypadku urządzeń zarządzanych zapoznaj się z [dokumentacją zabezpieczeń Windows](https://learn.microsoft.com/en-us/windows/security/) Microsoftu i zastosuj odpowiednią linię bazową zabezpieczeń po przetestowaniu jej z aplikacjami firmowymi.
+
+## Typowe problemy
+
+| Problem | Działanie |
+|---|---|
+| USB nie pojawia się | Otwórz jednorazowe menu rozruchowe, wybierz pozycję USB `UEFI:` i sprawdź instrukcje oprogramowania układowego producenta. |
+| Windows 11 odrzuca urządzenie | Sprawdź procesor, tryb UEFI, Secure Boot, TPM 2.0, pamięć i miejsce na dane. Nie omijaj wymagań na urządzeniu, dla którego potrzebujesz wsparcia Microsoftu i prawa do aktualizacji. |
+| Aktywacja nie działa | Połącz się z internetem, zaloguj na konto powiązane z licencją cyfrową i potwierdź zgodność zainstalowanej edycji z licencją. |
+| Wartości SHA-256 są różne | Nie używaj ISO. Pobierz je ponownie ze strony ISO Microsoftu i porównaj wartość dla dokładnego języka, architektury i wydania. |
+| Po instalacji Windows nie ma sieci | Na innym urządzeniu pobierz sterownik sieciowy od producenta komputera lub płyty głównej, a następnie zainstaluj go z nośnika wymiennego. |
+
 ## Wnioski.
 
-Pobranie czystego ISO systemu Windows i zainstalowanie go od podstaw może wydawać się zniechęcające, ale jest to prosty proces, który może wykonać każdy. Wykonując kroki z tego przewodnika, możesz mieć pewność, że masz czysty system Windows
-
+czystą instalację Windows, aktywowany system i bezpieczniejszy pierwszy rozruch. Korzystaj z oficjalnych nośników Microsoftu, dopasuj licencję i edycję, zweryfikuj ISO oraz zabezpiecz klucz odzyskiwania przed wymazaniem dysku.
