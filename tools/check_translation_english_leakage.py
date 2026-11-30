@@ -1486,8 +1486,54 @@ def copied_english_yaml_descriptions(source: str, target: str) -> list[str]:
     )
 
 
+def normalize_underlined_headings(text: str, *, final_line_only: bool = False) -> str:
+    """Express Setext headings as equivalent ATX headings for structure checks."""
+    underline = re.compile(r"^ {0,3}(=+|-+)[ \t]*\r?$", re.M)
+    if not underline.search(text):
+        return text
+
+    block_start = re.compile(
+        r"^(?: {0,3}(?:(?:#{1,6}|[-+*]|\d{1,9}[.)])(?:[ \t]|$)"
+        r"|[><|]|\{\{[<%]|\[[^\]]+\]:)| {0,3}\t| {4})"
+    )
+    thematic_break = re.compile(r"(?:(?:\*[ \t]*){3,}|(?:-[ \t]*){3,}|(?:_[ \t]*){3,})")
+
+    def normalize_prose(prose: str) -> str:
+        lines = prose.splitlines(keepends=True)
+        paragraph_start = None
+        for index, line in enumerate(lines):
+            marker = underline.fullmatch(line.rstrip("\r\n"))
+            if marker and paragraph_start is not None:
+                label_start = index - 1 if final_line_only else paragraph_start
+                label = " ".join(part.strip() for part in lines[label_start:index])
+                prefix = "#" if marker.group(1).startswith("=") else "##"
+                lines[paragraph_start] = f"{prefix} {label}\n"
+                lines[paragraph_start + 1:index + 1] = [""] * (index - paragraph_start)
+                paragraph_start = None
+            elif (
+                marker
+                or not line.strip()
+                or block_start.match(line)
+                or thematic_break.fullmatch(line.strip())
+            ):
+                paragraph_start = None
+            elif paragraph_start is None:
+                paragraph_start = index
+        return "".join(lines)
+
+    parts = []
+    offset = 0
+    for block in fenced_blocks(text):
+        parts.append(normalize_prose(text[offset:block["start"]]))
+        parts.append(text[block["start"]:block["end"]])
+        offset = block["end"]
+    parts.append(normalize_prose(text[offset:]))
+    return "".join(parts)
+
+
 def markdown_headings(text: str) -> list[tuple[int, str]]:
     """Return Markdown heading levels and normalized visible labels."""
+    text = normalize_underlined_headings(text)
     text = re.sub(r"(?s)(`{3,}|~{3,}).*?\1", " ", text)
     headings = []
     for match in re.finditer(r"(?m)^\s{0,3}(#{1,6})[ \t]+(.+?)\s*#*\s*$", text):
@@ -1498,6 +1544,8 @@ def markdown_headings(text: str) -> list[tuple[int, str]]:
 
 def hugo_github_heading_ids(text: str) -> list[tuple[str, bool]]:
     """Approximate Hugo's configured GitHub heading IDs for source alignment."""
+    # Goldmark derives a multiline Setext heading ID from its final text line.
+    text = normalize_underlined_headings(text, final_line_only=True)
     text = re.sub(r"(?s)(`{3,}|~{3,}).*?\1", " ", text)
     result: list[tuple[str, bool]] = []
     seen: dict[str, int] = {}
@@ -1598,7 +1646,7 @@ def markdown_structure(text: str) -> dict[str, object]:
     fence_char = ""
     fence_length = 0
 
-    lines = text.splitlines()
+    lines = normalize_underlined_headings(text).splitlines()
     line_index = 0
     while line_index < len(lines):
         line = lines[line_index]

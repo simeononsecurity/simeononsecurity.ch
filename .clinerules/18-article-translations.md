@@ -712,6 +712,11 @@
   source. Inspect count differences to distinguish an intentional language
   format change from omitted content, and repair confirmed omissions before
   peer review.
+- Count valid Setext headings when comparing article structure. Underlining
+  with `=` gives heading level 1 and underlining with `-` gives heading
+  level 2. Treat equivalent Setext and ATX headings as the same level.
+  Hugo derives a multiline Setext heading ID from its final text line.
+  Verify fragment links against the rendered IDs when editing this form.
 - After rendering, compare the ordered heading levels in Hugo output with the
   English page. Source checks that require whitespace after a Markdown heading
   marker can miss malformed headings such as `#はじめに`; inspect rendered

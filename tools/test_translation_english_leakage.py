@@ -1714,6 +1714,27 @@ class FencedProseTests(unittest.TestCase):
             },
         )
 
+    def test_markdown_structure_matches_underlined_and_atx_headings(self):
+        source = (
+            "Guide\n=====\n\nSee [setup](#instructions).\n\n"
+            "Setup\ninstructions\n------------------\n\n- Prepare your account.\n"
+        )
+        target = (
+            "# Handleiding\n\nLees [instellen](#instellen).\n\n"
+            "## Instellen\n\n- Bereid je account voor.\n"
+        )
+
+        self.assertEqual(markdown_structure_differences(source, target), {})
+
+    def test_markdown_structure_ignores_underlines_outside_headings(self):
+        page = (
+            "## Setup\n\n---\n\n"
+            "- A list item\n---\n\n"
+            "```text\nExample heading\n===============\n```\n"
+        )
+
+        self.assertEqual(markdown_structure(page)["heading_levels"], [2])
+
     def test_markdown_structure_flags_omitted_sections_and_table_rows(self):
         source = (
             "## First\n\n- One\n- Two\n\n"
