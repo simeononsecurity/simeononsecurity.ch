@@ -90,7 +90,9 @@
 - When running the strict checker on a frozen snapshot, pass the manifest's
   exact bundle directory containing `index.en.md`, not the outer snapshot
   directory. The outer directory fails the checker's article-path preflight and
-  provides no validation evidence.
+  provides no validation evidence. If the checker script comes from a separate
+  checkout, pass the candidate's absolute `index.en.md` path: relative paths are
+  resolved against the checker's repository root, not the active workspace.
 - Read the actual manifest schema before validating it. Snapshot authors may
   name the English source hash `source_sha256`, `english_source_sha256`, or
   `source_english_sha256`; verify the declared path and hash instead of assuming
