@@ -1,7 +1,7 @@
 ---
 title: "10 comprobaciones esenciales de ciberseguridad para tu red doméstica"
 date: 2024-01-12
-lastmod: 2026-10-27
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: "Audita tu red doméstica con diez comprobaciones prácticas que abarcan actualizaciones del router, cifrado Wi-Fi, seguridad DNS, inventario de dispositivos, copias de seguridad y monitorización."
@@ -16,6 +16,10 @@ coverCaption: ""
 =======================================================
 
 Comienza la auditoría de tu red doméstica con el router, la configuración de Wi-Fi, la lista de dispositivos conectados y el estado de las actualizaciones. Estas diez comprobaciones te ayudan a cerrar rutas de acceso comunes, proteger los datos personales y registrar los cambios para la próxima revisión.
+
+{{< youtube id="R1Su2VsHPeE" enable="true" title="10 comprobaciones esenciales de ciberseguridad para tu red doméstica" >}}
+
+[Ver en YouTube](https://www.youtube.com/watch?v=R1Su2VsHPeE)
 
 ### puntos principales
 

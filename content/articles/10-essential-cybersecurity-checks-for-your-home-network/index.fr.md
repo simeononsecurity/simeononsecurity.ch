@@ -1,7 +1,7 @@
 ---
 title: "10 vérifications de cybersécurité essentielles pour votre réseau domestique"
 date: 2024-01-12
-lastmod: 2026-10-27
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: "Auditez votre réseau domestique avec dix vérifications pratiques couvrant les mises à jour du routeur, le chiffrement Wi-Fi, la sécurité DNS, l’inventaire des appareils, les sauvegardes et la surveillance."
@@ -16,6 +16,10 @@ coverCaption: ""
 =======================================================
 
 Commencez l’audit de votre réseau domestique par le routeur, les paramètres Wi-Fi, la liste des appareils connectés et l’état des mises à jour. Ces dix contrôles vous aident à fermer les voies d’accès courantes, à protéger les données personnelles et à consigner les modifications pour le prochain contrôle.
+
+{{< youtube id="R1Su2VsHPeE" enable="true" title="10 vérifications de cybersécurité essentielles pour votre réseau domestique" >}}
+
+[Regarder sur YouTube](https://www.youtube.com/watch?v=R1Su2VsHPeE)
 
 ### points principaux
 

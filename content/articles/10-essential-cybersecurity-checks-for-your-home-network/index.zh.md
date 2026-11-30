@@ -1,7 +1,7 @@
 ---
 title: "家庭网络必备的10项网络安全检查"
 date: 2024-01-12
-lastmod: 2026-10-27
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: "通过十项实用检查审计您的家庭网络，涵盖路由器更新、Wi-Fi 加密、DNS 安全、设备清单、备份和监控。"
@@ -16,6 +16,10 @@ coverCaption: ""
 =======================================================
 
 从路由器、Wi-Fi 设置、已连接设备列表和更新状态开始你的家庭网络审计。这十项检查有助于你关闭常见访问路径、保护个人数据，并为下一次审查记录变更。
+
+{{< youtube id="R1Su2VsHPeE" enable="true" title="家庭网络必备的10项网络安全检查" >}}
+
+[在 YouTube 上观看](https://www.youtube.com/watch?v=R1Su2VsHPeE)
 
 ### 要点
 

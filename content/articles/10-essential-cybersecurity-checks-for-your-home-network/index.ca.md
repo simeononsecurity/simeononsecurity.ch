@@ -1,7 +1,7 @@
 ---
 title: "10 comprovacions essencials de ciberseguretat per a la teva xarxa domèstica"
 date: 2024-01-12
-lastmod: 2026-10-27
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: "Audita la teva xarxa domèstica amb deu comprovacions pràctiques que cobreixen actualitzacions del router, xifratge Wi-Fi, seguretat DNS, inventari de dispositius, còpies de seguretat i monitoratge."
@@ -16,6 +16,10 @@ coverCaption: ""
 =======================================================
 
 Comença l'auditoria de la teva xarxa domèstica amb el router, la configuració del Wi-Fi, la llista de dispositius connectats i l'estat de les actualitzacions. Aquestes deu comprovacions t'ajuden a tancar vies d'accés habituals, protegir les dades personals i registrar els canvis per a la propera revisió.
+
+{{< youtube id="R1Su2VsHPeE" enable="true" title="10 comprovacions essencials de ciberseguretat per a la teva xarxa domèstica" >}}
+
+[Mira a YouTube](https://www.youtube.com/watch?v=R1Su2VsHPeE)
 
 ### punts principals
 

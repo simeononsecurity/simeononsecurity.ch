@@ -1,7 +1,7 @@
 ---
 title: "10 controlli essenziali di cybersicurezza per la tua rete domestica"
 date: 2024-01-12
-lastmod: 2026-10-27
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: "Verifica la tua rete domestica con dieci controlli pratici che coprono aggiornamenti del router, crittografia Wi-Fi, sicurezza DNS, inventario dei dispositivi, backup e monitoraggio."
@@ -16,6 +16,10 @@ coverCaption: ""
 =======================================================
 
 Inizia l'audit della tua rete domestica dal router, dalle impostazioni Wi-Fi, dall'elenco dei dispositivi connessi e dallo stato degli aggiornamenti. Questi dieci controlli ti aiutano a chiudere i percorsi di accesso comuni, proteggere i dati personali e registrare le modifiche per la prossima revisione.
+
+{{< youtube id="R1Su2VsHPeE" enable="true" title="10 controlli essenziali di cybersicurezza per la tua rete domestica" >}}
+
+[Guarda su YouTube](https://www.youtube.com/watch?v=R1Su2VsHPeE)
 
 ### punti principali
 
@@ -43,7 +47,7 @@ Per aiutarti a comprendere meglio i rischi, ecco alcuni punti chiave da consider
 
 > Suggerimento: aggiorna regolarmente le tue password e valuta la possibilità di utilizzare un gestore di password per archiviarle e gestirle in modo sicuro.
 
-* **Dispositivi IoT non protetti**: i dispositivi Internet of Things (IoT), come termostati intelligenti e telecamere di sicurezza, possono essere vulnerabili agli attacchi se non adeguatamente protetti. Assicurati di cambiare le password predefinite, aggiornare regolarmente il firmware e isolare i dispositivi IoT dalla tua rete principale.
+* **Dispositivi IoT non protetti**: i dispositivi Internet delle cose (IoT), come termostati intelligenti e telecamere di sicurezza, possono essere vulnerabili agli attacchi se non adeguatamente protetti. Assicurati di cambiare le password predefinite, aggiornare regolarmente il firmware e isolare i dispositivi IoT dalla tua rete principale.
 
 Comprendendo questi rischi e adottando misure appropriate per mitigarli, puoi migliorare significativamente la sicurezza della tua rete domestica.
 

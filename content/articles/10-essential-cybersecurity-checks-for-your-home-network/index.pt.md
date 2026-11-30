@@ -1,7 +1,7 @@
 ---
 title: "10 Verificações Essenciais de Cibersegurança para Sua Rede Doméstica"
 date: 2024-01-12
-lastmod: 2026-10-27
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: "Audite sua rede doméstica com dez verificações práticas que abrangem atualizações do roteador, criptografia Wi-Fi, segurança de DNS, inventário de dispositivos, backups e monitoramento."
@@ -16,6 +16,10 @@ coverCaption: ""
 =======================================================
 
 Comece sua auditoria da rede doméstica pelo roteador, pelas configurações de Wi-Fi, pela lista de dispositivos conectados e pelo status de atualização. Estas dez verificações ajudam você a fechar caminhos de acesso comuns, proteger dados pessoais e registrar alterações para a próxima revisão.
+
+{{< youtube id="R1Su2VsHPeE" enable="true" title="10 Verificações Essenciais de Cibersegurança para Sua Rede Doméstica" >}}
+
+[Assista no YouTube](https://www.youtube.com/watch?v=R1Su2VsHPeE)
 
 ### pontos principais
 

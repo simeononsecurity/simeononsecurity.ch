@@ -1,7 +1,7 @@
 ---
 title: "10 verificări esențiale de securitate cibernetică pentru rețeaua ta de acasă"
 date: 2024-01-12
-lastmod: 2026-10-27
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: "Auditează-ți rețeaua de acasă cu zece verificări practice care acoperă actualizările routerului, criptarea Wi-Fi, securitatea DNS, inventarul dispozitivelor, copiile de siguranță și monitorizarea."
@@ -16,6 +16,10 @@ coverCaption: ""
 =======================================================
 
 Începe auditul rețelei de acasă cu routerul, setările Wi-Fi, lista dispozitivelor conectate și starea actualizărilor. Aceste zece verificări te ajută să închizi căile de acces comune, să protejezi datele personale și să înregistrezi modificările pentru următoarea revizuire.
+
+{{< youtube id="R1Su2VsHPeE" enable="true" title="10 verificări esențiale de securitate cibernetică pentru rețeaua ta de acasă" >}}
+
+[Urmărește pe YouTube](https://www.youtube.com/watch?v=R1Su2VsHPeE)
 
 ### Puncte principale
 
@@ -43,7 +47,7 @@ Pentru a te ajuta să înțelegi mai bine riscurile, iată câteva puncte cheie 
 
 > Sfat: Actualizați-vă periodic parolele și luați în considerare utilizarea unui manager de parole pentru a le stoca și gestiona în siguranță.
 
-* **Dispozitive IoT nesecurizate**: Dispozitivele Internet of Things (IoT), cum ar fi termostatele inteligente și camerele de securitate, pot fi vulnerabile la atacuri dacă nu sunt securizate corespunzător. Asigurați-vă că schimbați parolele implicite, actualizați firmware-ul în mod regulat și izolați dispozitivele IoT de rețeaua principală.
+* **Dispozitive IoT nesecurizate**: Dispozitivele Internetului Lucrurilor (IoT), cum ar fi termostatele inteligente și camerele de securitate, pot fi vulnerabile la atacuri dacă nu sunt securizate corespunzător. Asigurați-vă că schimbați parolele implicite, actualizați firmware-ul în mod regulat și izolați dispozitivele IoT de rețeaua principală.
 
 Înțelegând aceste riscuri și luând măsuri adecvate pentru a le atenua, puteți îmbunătăți semnificativ securitatea rețelei de acasă.
 
@@ -159,7 +163,7 @@ Izolarea dispozitivelor IoT este un pas crucial în asigurarea securității re�
 
 Există mai multe metode pe care le puteți utiliza pentru a izola dispozitivele IoT:
 
-1. Creați o rețea separată: Configurați o rețea dedicată special pentru dispozitivele dvs. IoT. Acest lucru se poate face prin crearea unei rețele Wi-Fi separate sau prin utilizarea unei VLAN (Virtual Local Area Network).
+1. Creați o rețea separată: Configurați o rețea dedicată special pentru dispozitivele dvs. IoT. Acest lucru se poate face prin crearea unei rețele Wi-Fi separate sau prin utilizarea unei VLAN (rețea locală virtuală).
 2. Utilizați funcționalitatea de rețea pentru oaspeți: Multe routere oferă o funcție de rețea pentru oaspeți, care vă permite să creați o rețea separată pentru vizitatori și dispozitive IoT.
 3. Implementați segmentarea rețelei: Împărțiți rețeaua în segmente sau subrețele diferite, fiecare segment fiind dedicat unor tipuri specifice de dispozitive.
 

@@ -1,7 +1,7 @@
 ---
 title: "10 niezbędnych kontroli cyberbezpieczeństwa w domowej sieci"
 date: 2024-01-12
-lastmod: 2026-10-27
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: "Przeprowadź audyt domowej sieci za pomocą dziesięciu praktycznych kontroli obejmujących aktualizacje routera, szyfrowanie Wi-Fi, bezpieczeństwo DNS, inwentaryzację urządzeń, kopie zapasowe i monitorowanie."
@@ -16,6 +16,10 @@ coverCaption: ""
 =======================================================
 
 Rozpocznij audyt sieci domowej od routera, ustawień Wi-Fi, listy podłączonych urządzeń i stanu aktualizacji. Te dziesięć kontroli pomaga zamknąć typowe ścieżki dostępu, chronić dane osobowe i zapisywać zmiany na potrzeby następnego przeglądu.
+
+{{< youtube id="R1Su2VsHPeE" enable="true" title="10 niezbędnych kontroli cyberbezpieczeństwa w domowej sieci" >}}
+
+[Oglądaj w YouTube](https://www.youtube.com/watch?v=R1Su2VsHPeE)
 
 ### najważniejsze punkty
 
