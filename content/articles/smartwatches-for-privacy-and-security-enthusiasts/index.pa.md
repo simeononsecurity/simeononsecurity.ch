@@ -1,7 +1,7 @@
 ---
 title: "ਡਾਟਾ-ਸਚੇਤ ਵਰਤੋਂਕਾਰਾਂ ਲਈ ਨਿੱਜਤਾ-ਕੇਂਦਰਿਤ ਸਮਾਰਟਵਾਚਾਂ"
 date: 2023-05-27
-lastmod: 2026-11-12
+lastmod: 2026-11-30
 toc: true
 draft: false
 description: "ਨਿੱਜਤਾ ਦੇ ਸ਼ੌਕੀਨਾਂ ਲਈ ਡਾਟਾ ਸੁਰੱਖਿਆ ਅਤੇ ਵਰਤੋਂਕਾਰ ਦੇ ਕਾਬੂ ਉੱਤੇ ਕੇਂਦਰਿਤ ਸਮਾਰਟਵਾਚ ਵਿਕਲਪ ਜਾਣੋ।"
@@ -57,7 +57,7 @@ Squarofumi ਦੀ [The Watchy ਘੜੀ](https://watchy.sqfmi.com/) ਈ-ਪੇ�
 
 ### 5. Gadgetbridge ਨਾਲ ਚੱਲਣ ਵਾਲੇ ਜੰਤਰ
 
-[Gadgetbridge](https://gadgetbridge.org/) ਵੱਖ-ਵੱਖ ਸਮਾਰਟਵਾਚਾਂ ਲਈ ਖੁੱਲ੍ਹੇ ਸਰੋਤ ਵਾਲੀ ਸਾਥੀ ਐਪ ਹੈ। ਇਹ ਮਾਲਕੀ ਵਾਲੀਆਂ ਐਪਾਂ ਉੱਤੇ ਨਿਰਭਰਤਾ ਘਟਾ ਕੇ ਘੜੀਆਂ ਨੂੰ ਜੋੜਨ ਅਤੇ ਸੰਭਾਲਣ ਦਿੰਦੀ ਹੈ। ਇਹ [Amazfit Bip ਘੜੀ](https://amzn.to/3MWQpc3), [Galaxy ਜੰਤਰਾਂ](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/Galaxy-Buds), [ਹੈੱਡਫ਼ੋਨਾਂ](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/Sony-Headphones) ਅਤੇ ਕੁਝ [Fitbit ਮਾਡਲਾਂ](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/FitPro) ਨਾਲ ਚੱਲਦੀ ਹੈ। ਸਾਰੇ ਜੰਤਰਾਂ ਲਈ ਸਹਾਇਤਾ ਇਕੋ ਜਿਹੀ ਨਹੀਂ ਹੁੰਦੀ ਅਤੇ ਸੂਚੀ ਬਦਲਦੀ ਰਹਿੰਦੀ ਹੈ। [GitHub ਉੱਤੇ ਸਮਰਥਿਤ ਜੰਤਰਾਂ ਦੀ ਸੂਚੀ](https://github.com/Freeyourgadget/Gadgetbridge) ਵੇਖੋ।
+[Gadgetbridge](https://gadgetbridge.org/) ਵੱਖ-ਵੱਖ ਸਮਾਰਟਵਾਚਾਂ ਲਈ ਖੁੱਲ੍ਹੇ ਸਰੋਤ ਵਾਲੀ ਸਾਥੀ ਐਪ ਹੈ। ਇਹ ਮਾਲਕੀ ਵਾਲੀਆਂ ਐਪਾਂ ਉੱਤੇ ਨਿਰਭਰਤਾ ਘਟਾ ਕੇ ਘੜੀਆਂ ਨੂੰ ਜੋੜਨ ਅਤੇ ਸੰਭਾਲਣ ਦਿੰਦੀ ਹੈ। ਇਹ [Amazfit Bip ਘੜੀ](https://amzn.to/3MWQpc3), [Galaxy ਜੰਤਰਾਂ](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/Galaxy-Buds), [ਹੈੱਡਫ਼ੋਨਾਂ](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/Sony-Headphones) ਅਤੇ ਕੁਝ [Fitbit ਮਾਡਲਾਂ](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/FitPro) ਨਾਲ ਚੱਲਦੀ ਹੈ। **ਸਾਰੇ ਜੰਤਰਾਂ ਲਈ ਸਹਾਇਤਾ ਇਕੋ ਜਿਹੀ ਨਹੀਂ ਹੁੰਦੀ** ਅਤੇ ਸੂਚੀ ਬਦਲਦੀ ਰਹਿੰਦੀ ਹੈ। [GitHub ਉੱਤੇ **ਸਮਰਥਿਤ ਜੰਤਰਾਂ ਦੀ ਸੂਚੀ**](https://github.com/Freeyourgadget/Gadgetbridge) ਵੇਖੋ।
 
 {{< youtube id="Nln9euIiQUQ" >}}
 
@@ -73,7 +73,7 @@ ______
 |---------------------|------------------------------------------------|------------------------------------|------------------------|---------------------|----------------|
 | AsteroidOS | ਹਮੇਸ਼ਾ ਚਾਲੂ ਡਿਸਪਲੇਅ, ਝੁਕਾਉਣ ਉੱਤੇ ਜਾਗਣਾ, ਫ਼ੋਨ ਸੂਚਨਾਵਾਂ | LG G Watch, LG Watch Urbane, Sony Smartwatch 3 | ਹਾਂ | ਸੀਮਤ | $150-$200 |
 | PineTime | ਫਿਟਨੈੱਸ ਟ੍ਰੈਕਿੰਗ, ਸੂਚਨਾਵਾਂ | InfiniTime ਫਰਮਵੇਅਰ ਨਾਲ ਬਦਲਣਯੋਗ | ਹਾਂ | ਸੀਮਤ | $25-$50 |
-| The Watchy | ਈ-ਪੇਪਰ ਡਿਸਪਲੇਅ, ਬਦਲਣਯੋਗ ਵਾਚ-ਫੇਸ, ਐਪ | ਬਦਲਣਯੋਗ | ਹਾਂ | ਵਿਆਪਕ | $80-$100 |
+| Watchy | ਈ-ਪੇਪਰ ਡਿਸਪਲੇਅ, ਬਦਲਣਯੋਗ ਵਾਚ-ਫੇਸ, ਐਪ | ਬਦਲਣਯੋਗ | ਹਾਂ | ਵਿਆਪਕ | $80-$100 |
 | Bangle.js 2 | ਸੋਧੀ ਜਾ ਸਕਣ ਵਾਲੀ, ਖੁੱਲ੍ਹਾ ਸਰੋਤ, JavaScript ਆਧਾਰਿਤ | ਬਦਲਣਯੋਗ | ਹਾਂ | ਵਿਆਪਕ | $60-$80 |
 | Gadgetbridge ਨਾਲ ਚੱਲਣ ਵਾਲੇ ਜੰਤਰ | ਸਮਰਥਿਤ ਜੰਤਰ ਮੁਤਾਬਕ ਫ਼ਰਕ | Amazfit Bip, Galaxy ਜੰਤਰ, ਹੈੱਡਫ਼ੋਨ, Fitbit ਮਾਡਲ | ਹਾਂ | ਸੀਮਤ | ਵੱਖ-ਵੱਖ |
 

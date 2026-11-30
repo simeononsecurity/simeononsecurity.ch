@@ -74,7 +74,7 @@ Remember, always review the specifications and features of each smartwatch to en
 |---------------------|------------------------------------------------|------------------------------------|------------------------|---------------------|----------------|
 | AsteroidOS | Always-on-Display, Tilt-to-Wake, Phone Notifications | LG G Watch, LG Watch Urbane, Sony Smartwatch 3 | Yes | Limited | $150-$200 |
 | PineTime | Fitness tracking, Notifications | Customizable with InfiniTime firmware | Yes | Limited | $25-$50 |
-| The Watchy | E-paper display, Customizable watch faces, Apps | Customizable | Yes | Extensive | $80-$100 |
+| Watchy | E-paper display, Customizable watch faces, Apps | Customizable | Yes | Extensive | $80-$100 |
 | Bangle.js 2 | Hackable, Open-source, JavaScript-based | Customizable | Yes | Extensive | $60-$80 |
 | Supported Devices with Gadgetbridge | Varies depending on supported devices in Gadgetbridge | Amazfit Bip, Galaxy devices, headphones, Fitbit models | Yes | Limited | Varies |
 

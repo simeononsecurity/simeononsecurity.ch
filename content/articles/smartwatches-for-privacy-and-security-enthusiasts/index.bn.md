@@ -1,7 +1,7 @@
 ---
 title: "ডেটা-সচেতন ব্যবহারকারীদের জন্য গোপনীয়তা-কেন্দ্রিক স্মার্টওয়াচ"
 date: 2023-05-27
-lastmod: 2026-11-12
+lastmod: 2026-11-30
 toc: true
 draft: false
 description: "গোপনীয়তা নিয়ে সচেতন ব্যবহারকারীদের জন্য ডেটা সুরক্ষা ও ব্যবহারকারীর নিয়ন্ত্রণকে গুরুত্ব দেওয়া স্মার্টওয়াচের বিকল্প জানুন।"
@@ -57,7 +57,7 @@ Squarofumi-এর [The Watchy ঘড়ি](https://watchy.sqfmi.com/) হলো
 
 ### 5. Gadgetbridge-সমর্থিত ডিভাইস
 
-[Gadgetbridge](https://gadgetbridge.org/) বিভিন্ন স্মার্টওয়াচের জন্য ওপেন-সোর্স সহচর অ্যাপ। এটি মালিকানাধীন অ্যাপের ওপর নির্ভরতা কমিয়ে ঘড়ি স্বাধীনভাবে সংযোগ ও পরিচালনা করতে দেয়। এটি [Amazfit Bip ঘড়ি](https://amzn.to/3MWQpc3), [Galaxy ডিভাইস](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/Galaxy-Buds), [হেডফোন](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/Sony-Headphones) এবং কয়েকটি [Fitbit মডেল](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/FitPro) সমর্থন করে। সব ডিভাইস সমানভাবে সমর্থিত নয় এবং তালিকাটি বদলায়। [GitHub-এ সমর্থিত ডিভাইসের তালিকা](https://github.com/Freeyourgadget/Gadgetbridge) দেখুন।
+[Gadgetbridge](https://gadgetbridge.org/) বিভিন্ন স্মার্টওয়াচের জন্য ওপেন-সোর্স সহচর অ্যাপ। এটি মালিকানাধীন অ্যাপের ওপর নির্ভরতা কমিয়ে ঘড়ি স্বাধীনভাবে সংযোগ ও পরিচালনা করতে দেয়। এটি [Amazfit Bip ঘড়ি](https://amzn.to/3MWQpc3), [Galaxy ডিভাইস](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/Galaxy-Buds), [হেডফোন](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/Sony-Headphones) এবং কয়েকটি [Fitbit মডেল](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/FitPro) সমর্থন করে। **সব ডিভাইস সমানভাবে সমর্থিত নয়** এবং তালিকাটি বদলায়। [GitHub-এ **সমর্থিত ডিভাইসের তালিকা**](https://github.com/Freeyourgadget/Gadgetbridge) দেখুন।
 
 {{< youtube id="Nln9euIiQUQ" >}}
 
@@ -73,7 +73,7 @@ ______
 |---------------------|------------------------------------------------|------------------------------------|------------------------|---------------------|----------------|
 | AsteroidOS | সবসময় চালু ডিসপ্লে, কাত করলে জাগে, ফোন নোটিফিকেশন | LG G Watch, LG Watch Urbane, Sony Smartwatch 3 | হ্যাঁ | সীমিত | $150-$200 |
 | PineTime | ফিটনেস ট্র্যাকিং, নোটিফিকেশন | InfiniTime ফার্মওয়্যারে কাস্টমাইজযোগ্য | হ্যাঁ | সীমিত | $25-$50 |
-| The Watchy | ই-পেপার ডিসপ্লে, কাস্টমাইজযোগ্য ওয়াচ-ফেস, অ্যাপ | কাস্টমাইজযোগ্য | হ্যাঁ | ব্যাপক | $80-$100 |
+| Watchy | ই-পেপার ডিসপ্লে, কাস্টমাইজযোগ্য ওয়াচ-ফেস, অ্যাপ | কাস্টমাইজযোগ্য | হ্যাঁ | ব্যাপক | $80-$100 |
 | Bangle.js 2 | পরিবর্তনযোগ্য, ওপেন-সোর্স, JavaScript-ভিত্তিক | কাস্টমাইজযোগ্য | হ্যাঁ | ব্যাপক | $60-$80 |
 | Gadgetbridge-সমর্থিত ডিভাইস | সমর্থিত ডিভাইস অনুযায়ী ভিন্ন | Amazfit Bip, Galaxy ডিভাইস, হেডফোন, Fitbit মডেল | হ্যাঁ | সীমিত | ভিন্ন |
 

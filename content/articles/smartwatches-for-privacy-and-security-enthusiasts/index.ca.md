@@ -1,7 +1,7 @@
 ---
 title: "Opcions de rellotges intel·ligents que prioritzen la privadesa"
 date: 2023-05-27
-lastmod: 2026-11-12
+lastmod: 2026-11-30
 toc: true
 draft: false
 description: "Coneix rellotges intel·ligents pensats per a la privadesa, amb èmfasi en la seguretat de les dades i el control de l’usuari."
@@ -57,7 +57,7 @@ ______
 
 ### 5. Dispositius compatibles amb Gadgetbridge
 
-[Gadgetbridge](https://gadgetbridge.org/) és una aplicació complementària de codi obert per a diversos rellotges. Permet connectar-los i gestionar-los de manera independent, amb menys dependència de les aplicacions propietàries. És compatible amb dispositius com [rellotge Amazfit Bip](https://amzn.to/3MWQpc3), [dispositius Galaxy](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/Galaxy-Buds), [auriculars](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/Sony-Headphones) i diversos [models Fitbit](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/FitPro). El nivell de compatibilitat varia i la llista canvia. Consulta la [llista de dispositius compatibles a GitHub](https://github.com/Freeyourgadget/Gadgetbridge).
+[Gadgetbridge](https://gadgetbridge.org/) és una aplicació complementària de codi obert per a diversos rellotges. Permet connectar-los i gestionar-los de manera independent, amb menys dependència de les aplicacions propietàries. És compatible amb dispositius com [rellotge Amazfit Bip](https://amzn.to/3MWQpc3), [dispositius Galaxy](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/Galaxy-Buds), [auriculars](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/Sony-Headphones) i diversos [models Fitbit](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/FitPro). **El nivell de compatibilitat varia** i la llista canvia. Consulta la [**llista de dispositius compatibles** a GitHub](https://github.com/Freeyourgadget/Gadgetbridge).
 
 {{< youtube id="Nln9euIiQUQ" >}}
 
@@ -73,7 +73,7 @@ Abans de comprar, revisa les especificacions i les funcions del rellotge per com
 |---------------------|------------------------------------------------|------------------------------------|------------------------|---------------------|----------------|
 | AsteroidOS | Pantalla sempre activa, activació per inclinació, notificacions del telèfon | LG G Watch, LG Watch Urbane, Sony Smartwatch 3 | Sí | Limitada | $150-$200 |
 | PineTime | Seguiment de l’activitat física, notificacions | Personalitzable amb el microprogramari InfiniTime | Sí | Limitada | $25-$50 |
-| The Watchy | Pantalla de tinta electrònica, esferes personalitzables, aplicacions | Personalitzable | Sí | Àmplia | $80-$100 |
+| Watchy | Pantalla de tinta electrònica, esferes personalitzables, aplicacions | Personalitzable | Sí | Àmplia | $80-$100 |
 | Bangle.js 2 | Modificable, codi obert, basada en JavaScript | Personalitzable | Sí | Àmplia | $60-$80 |
 | Dispositius compatibles amb Gadgetbridge | Varia segons el dispositiu | Amazfit Bip, dispositius Galaxy, auriculars, models Fitbit | Sí | Limitada | Variable |
 

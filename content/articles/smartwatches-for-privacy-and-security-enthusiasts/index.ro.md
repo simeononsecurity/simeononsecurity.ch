@@ -1,7 +1,7 @@
 ---
 title: "Opțiuni de ceasuri inteligente care respectă confidențialitatea pentru utilizatorii care cunosc datele"
 date: 2023-05-27
-lastmod: 2026-11-12
+lastmod: 2026-11-30
 toc: true
 draft: false
 description: "Descoperiți cele mai bune alegeri de smartwatch-uri adaptate pentru pasionații de confidențialitate, punând accentul pe securitatea datelor și controlul utilizatorului."
@@ -74,7 +74,7 @@ Nu uitați, analizați întotdeauna specificațiile și caracteristicile fiecăr
 | --- | --- | --- | --- | --- | --- |
 | AsteroidOS | Afișaj permanent, activare la înclinare, notificări de pe telefon | LG G Watch, LG Watch Urbane, Sony Smartwatch 3 | Da | Limitată | $150-$200 |
 | PineTime | Monitorizarea activității fizice, notificări | Personalizabil cu firmware InfiniTime | Da | Limitată | $25-$50 |
-| The Watchy | Ecran cu cerneală electronică, cadrane personalizabile, aplicații | Personalizabil | Da | Extinsă | $80-$100 |
+| Watchy | Ecran cu cerneală electronică, cadrane personalizabile, aplicații | Personalizabil | Da | Extinsă | $80-$100 |
 | Bangle.js 2 | Modificabil, open source, bazat pe JavaScript | Personalizabil | Da | Extinsă | $60-$80 |
 | Dispozitive acceptate de Gadgetbridge | Variază în funcție de dispozitivele acceptate de Gadgetbridge | Amazfit Bip, dispozitive Galaxy, căști, modele Fitbit | Da | Limitată | Variabil |
 

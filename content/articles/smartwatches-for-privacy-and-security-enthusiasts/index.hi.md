@@ -1,7 +1,7 @@
 ---
 title: "डेटा-सजग उपयोगकर्ताओं के लिए गोपनीयता-केंद्रित स्मार्टवॉच"
 date: 2023-05-27
-lastmod: 2026-11-12
+lastmod: 2026-11-30
 toc: true
 draft: false
 description: "गोपनीयता में रुचि रखने वालों के लिए डेटा सुरक्षा और उपयोगकर्ता नियंत्रण पर केंद्रित स्मार्टवॉच विकल्प जानें।"
@@ -57,7 +57,7 @@ Squarofumi की [The Watchy घड़ी](https://watchy.sqfmi.com/) ई-प�
 
 ### 5. Gadgetbridge द्वारा समर्थित उपकरण
 
-[Gadgetbridge](https://gadgetbridge.org/) अलग-अलग स्मार्टवॉच के लिए ओपन-सोर्स साथी ऐप है। यह मालिकाना ऐप पर निर्भर हुए बिना घड़ियों को जोड़ने और प्रबंधित करने देता है। समर्थित उपकरणों में [Amazfit Bip घड़ी](https://amzn.to/3MWQpc3), [Galaxy उपकरण](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/Galaxy-Buds), [हेडफ़ोन](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/Sony-Headphones) और कुछ [Fitbit मॉडल](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/FitPro) शामिल हैं। सभी उपकरणों के लिए समर्थन समान नहीं है और सूची बदलती रहती है। [GitHub पर समर्थित उपकरणों की सूची](https://github.com/Freeyourgadget/Gadgetbridge) देखें।
+[Gadgetbridge](https://gadgetbridge.org/) अलग-अलग स्मार्टवॉच के लिए ओपन-सोर्स साथी ऐप है। यह मालिकाना ऐप पर निर्भर हुए बिना घड़ियों को जोड़ने और प्रबंधित करने देता है। समर्थित उपकरणों में [Amazfit Bip घड़ी](https://amzn.to/3MWQpc3), [Galaxy उपकरण](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/Galaxy-Buds), [हेडफ़ोन](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/Sony-Headphones) और कुछ [Fitbit मॉडल](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/FitPro) शामिल हैं। **सभी उपकरणों के लिए समर्थन समान नहीं है** और सूची बदलती रहती है। [GitHub पर **समर्थित उपकरणों की सूची**](https://github.com/Freeyourgadget/Gadgetbridge) देखें।
 
 {{< youtube id="Nln9euIiQUQ" >}}
 
@@ -73,7 +73,7 @@ ______
 |---------------------|------------------------------------------------|------------------------------------|------------------------|---------------------|----------------|
 | AsteroidOS | हमेशा चालू डिस्प्ले, झुकाने पर सक्रिय होना, फोन सूचनाएँ | LG G Watch, LG Watch Urbane, Sony Smartwatch 3 | हाँ | सीमित | $150-$200 |
 | PineTime | फिटनेस ट्रैकिंग, सूचनाएँ | InfiniTime फर्मवेयर से अनुकूलन योग्य | हाँ | सीमित | $25-$50 |
-| The Watchy | ई-पेपर डिस्प्ले, अनुकूलन योग्य वॉच फेस, ऐप | अनुकूलन योग्य | हाँ | व्यापक | $80-$100 |
+| Watchy | ई-पेपर डिस्प्ले, अनुकूलन योग्य वॉच फेस, ऐप | अनुकूलन योग्य | हाँ | व्यापक | $80-$100 |
 | Bangle.js 2 | हैक की जा सकने वाली, ओपन-सोर्स, JavaScript आधारित | अनुकूलन योग्य | हाँ | व्यापक | $60-$80 |
 | Gadgetbridge समर्थित उपकरण | समर्थित उपकरण के अनुसार बदलता है | Amazfit Bip, Galaxy उपकरण, हेडफ़ोन, Fitbit मॉडल | हाँ | सीमित | बदलती कीमत |
 

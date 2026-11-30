@@ -1,7 +1,7 @@
 ---
 title: "Smartwatches que priorizam a privacidade para usuários atentos aos dados"
 date: 2023-05-27
-lastmod: 2026-11-12
+lastmod: 2026-11-30
 toc: true
 draft: false
 description: "Conheça smartwatches adequados a quem valoriza a privacidade, com foco na segurança dos dados e no controle do usuário."
@@ -57,7 +57,7 @@ O [smartwatch Bangle.js 2](https://banglejs.com/) é um smartwatch modificável 
 
 ### 5. Dispositivos compatíveis com Gadgetbridge
 
-O [Gadgetbridge](https://gadgetbridge.org/) é um aplicativo complementar de código aberto para diversos smartwatches. Ele permite conectar e gerenciar relógios de forma independente, reduzindo a dependência de aplicativos proprietários. Há suporte para dispositivos como [relógio Amazfit Bip](https://amzn.to/3MWQpc3), [dispositivos Galaxy](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/Galaxy-Buds), [fones de ouvido](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/Sony-Headphones) e vários [modelos Fitbit](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/FitPro). O suporte varia entre aparelhos e a lista muda com o tempo. Consulte a [lista de dispositivos compatíveis no GitHub](https://github.com/Freeyourgadget/Gadgetbridge).
+O [Gadgetbridge](https://gadgetbridge.org/) é um aplicativo complementar de código aberto para diversos smartwatches. Ele permite conectar e gerenciar relógios de forma independente, reduzindo a dependência de aplicativos proprietários. Há suporte para dispositivos como [relógio Amazfit Bip](https://amzn.to/3MWQpc3), [dispositivos Galaxy](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/Galaxy-Buds), [fones de ouvido](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/Sony-Headphones) e vários [modelos Fitbit](https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki/FitPro). **O suporte varia entre aparelhos** e a lista muda com o tempo. Consulte a [**lista de dispositivos compatíveis** no GitHub](https://github.com/Freeyourgadget/Gadgetbridge).
 
 {{< youtube id="Nln9euIiQUQ" >}}
 
@@ -73,7 +73,7 @@ Antes de comprar, sempre confira as especificações e os recursos do relógio p
 |---------------------|------------------------------------------------|------------------------------------|------------------------|---------------------|----------------|
 | AsteroidOS | Tela sempre ativa, ativação ao inclinar, notificações do telefone | LG G Watch, LG Watch Urbane, Sony Smartwatch 3 | Sim | Limitada | $150-$200 |
 | PineTime | Monitoramento de atividades físicas, notificações | Personalizável com o firmware InfiniTime | Sim | Limitada | $25-$50 |
-| The Watchy | Tela de papel eletrônico, mostradores personalizáveis, aplicativos | Personalizável | Sim | Ampla | $80-$100 |
+| Watchy | Tela de papel eletrônico, mostradores personalizáveis, aplicativos | Personalizável | Sim | Ampla | $80-$100 |
 | Bangle.js 2 | Modificável, código aberto, baseado em JavaScript | Personalizável | Sim | Ampla | $60-$80 |
 | Dispositivos compatíveis com Gadgetbridge | Varia conforme o dispositivo compatível | Amazfit Bip, dispositivos Galaxy, fones de ouvido, modelos Fitbit | Sim | Limitada | Varia |
 
