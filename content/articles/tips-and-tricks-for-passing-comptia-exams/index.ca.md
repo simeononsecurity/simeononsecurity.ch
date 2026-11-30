@@ -1,7 +1,7 @@
 ---
 title: "Consells per aprovar els exàmens CompTIA el 2026"
 date: 2023-02-22
-lastmod: 2026-11-26
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: "Prepara't per als exàmens CompTIA comprovant-ne el format i els preus actuals, amb plans d'estudi estructurats, proves pràctiques, exercicis de laboratori i estratègies per al dia de l'examen."
@@ -557,7 +557,7 @@ Molts candidats coneixen el material, però tenen dificultats amb l'ansietat del
 - Fes exàmens pràctics complets amb temps limitat
 - Elimina les distraccions
 - Utilitza només els recursos permesos
--Augmenta la resistència per mantenir la concentració durant 90–165 minuts
+- Augmenta la resistència per mantenir la concentració durant 90–165 minuts
 
 **Construeix una mentalitat d'èxit**
 - Imagina't completant l'examen amb èxit

@@ -1,7 +1,7 @@
 ---
 title: "Dicas para passar nos exames CompTIA em 2026"
 date: 2023-02-22
-lastmod: 2026-11-26
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: "Prepare-se para os exames CompTIA verificando o formato e os preços atuais, criando planos de estudo estruturados, fazendo simulados, praticando em laboratórios e seguindo estratégias para o dia da prova."
@@ -557,7 +557,7 @@ Muitos candidatos conhecem o conteúdo, mas têm dificuldade com a ansiedade da 
 - Faça simulados completos com tempo marcado
 - Elimine distrações
 - Use apenas os recursos permitidos
--Desenvolva resistência para manter a concentração por 90 a 165 minutos
+- Desenvolva resistência para manter a concentração por 90 a 165 minutos
 
 **Desenvolva uma mentalidade de sucesso**
 - Imagine-se concluindo o exame com sucesso

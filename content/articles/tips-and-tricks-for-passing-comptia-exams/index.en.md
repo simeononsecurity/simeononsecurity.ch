@@ -1,7 +1,7 @@
 ---
 title: "Tips for Passing CompTIA Exams in 2026"
 date: 2023-02-22
-lastmod: 2026-10-11
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: "Prepare for CompTIA exams with current format and pricing checks, structured study plans, practice tests, lab work, and test-day strategies."
@@ -557,7 +557,7 @@ Many candidates know the material but struggle with test anxiety. Here's how to 
 - Take full-length practice exams in timed conditions
 - Eliminate distractions
 - Use only allowed resources
--Build stamina for 90-165 minutes of concentration
+- Build stamina for 90-165 minutes of concentration
 
 **Build a Success Mindset**
 - Visualize yourself successfully completing the exam
