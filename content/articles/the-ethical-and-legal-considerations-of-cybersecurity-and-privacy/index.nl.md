@@ -1,11 +1,11 @@
 ---
 title: "Cyberbeveiliging en privacy bij digitale transformatie: Juridische en ethische overwegingen"
 date: 2023-03-11
-lastmod: 2026-11-14
+lastmod: 2026-11-30
 toc: true
 draft: false
 description: "Leer over de juridische en ethische overwegingen van cyberbeveiliging en privacy bij digitale transformatie."
-tags: ["Cyberbeveiliging", "Privacy", "Digitale transformatie", "Privacy van gegevens", "Gegevensbescherming", "Ethiek", "Verantwoordelijkheid", "Transparantie", "Vertrouwen", "Datalekken", "Gegevensverzameling", "Gegevensbeveiliging", "Gegevensverordening", "Verordeningen inzake gegevensbescherming", "Cyberbeveiligingswetten", "Aansprakelijkheid", "Wetten inzake gegevensbescherming", "Verordeningen inzake gegevensbescherming", "Online veiligheid", "Informatiebeveiliging"]
+tags: ["Cyberbeveiliging","Privacy","Digitale transformatie","Privacy van gegevens","Gegevensbescherming","Ethiek","Verantwoordelijkheid","Transparantie","Vertrouwen","Datalekken","Gegevensverzameling","Gegevensbeveiliging","Gegevensverordening","Regels voor gegevensprivacy","Cyberbeveiligingswetten","Aansprakelijkheid","Wetten inzake gegevensbescherming","Regels voor gegevensbescherming","Online veiligheid","Informatiebeveiliging"]
 cover: "/img/cover/A_cartoon_image_of_a_padlock_protecting_a_computer.webp"
 coverAlt: "Een cartoonbeeld van een hangslot dat een computer beschermt of een schild met een sloticoon erop, als symbool voor het belang van cyberveiligheid en privacy in het digitale tijdperk."
 coverCaption: ""

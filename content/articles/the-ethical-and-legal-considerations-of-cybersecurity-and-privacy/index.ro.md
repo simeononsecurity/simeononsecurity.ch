@@ -1,7 +1,7 @@
 ---
 title: "Securitatea cibernetică și confidențialitatea în transformarea digitală: Considerații juridice și etice"
 date: 2023-03-11
-lastmod: 2026-11-14
+lastmod: 2026-11-30
 toc: true
 draft: false
 description: "Aflați despre considerațiile juridice și etice privind securitatea cibernetică și confidențialitatea în transformarea digitală."
@@ -29,7 +29,7 @@ De asemenea, indivizii au responsabilitatea de a fi conștienți de amprenta lor
 
 De asemenea, persoanele fizice au dreptul de a ști ce informații sunt colectate despre ele și în ce scop. Regulamentul general privind protecția datelor ([GDPR](https://ec.europa.eu/info/law/law-topic/data-protection_en)) oferă persoanelor fizice din Uniunea Europeană dreptul de a accesa, corecta și șterge datele cu caracter personal deținute de companii și organizații.
 
-### Trust
+### Încredere
 
 **Încrederea** este crucială în era digitală. Companiile și organizațiile trebuie să câștige încrederea clienților lor prin implementarea unor măsuri solide de securitate cibernetică și prin transparența practicilor lor de colectare a datelor. De exemplu, o companie care își afișează în mod proeminent certificările de securitate pe site-ul său web poate fi considerată mai demnă de încredere de către potențialii clienți.
 
@@ -51,7 +51,7 @@ De asemenea, CCPA, care a intrat în vigoare în 2020, le oferă rezidenților d
 
 CISA, care a fost adoptată în 2015, încurajează schimbul de informații privind amenințările la adresa securității cibernetice între sectorul privat și guvern pentru a contribui la prevenirea atacurilor cibernetice. Legea CFAA, care a fost adoptată în 1986, incriminează activitățile legate de calculatoare, cum ar fi pirateria informatică și frauda informatică.
 
-### Liability
+### Răspundere
 
 **Răspunderea** este un aspect juridic esențial în ceea ce privește securitatea cibernetică și confidențialitatea. În cazul în care o companie sau o organizație nu reușește să implementeze măsuri adecvate de securitate cibernetică sau încalcă reglementările privind confidențialitatea datelor, aceasta poate fi trasă la răspundere pentru orice daune rezultate. De exemplu, Equifax s-a confruntat cu acțiuni în justiție și a fost obligată să plătească o amendă de 575 de milioane de dolari după ce o încălcare a securității datelor din 2017 a compromis informațiile personale a aproximativ 147 de milioane de persoane.
 

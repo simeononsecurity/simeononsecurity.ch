@@ -1,11 +1,11 @@
 ---
 title: "Cybersicherheit und Datenschutz bei der digitalen Transformation: Rechtliche und ethische Erwägungen"
 date: 2023-03-11
-lastmod: 2026-11-14
+lastmod: 2026-11-30
 toc: true
 draft: false
 description: "Erfahren Sie mehr über die rechtlichen und ethischen Aspekte der Cybersicherheit und des Datenschutzes bei der digitalen Transformation."
-tags: ["Cybersecurity", "Datenschutz", "Digitale Transformation", "Datenschutz", "Datenschutz", "Ethik", "Verantwortung", "Transparenz", "Vertrauen", "Datenpanne", "Datenerhebung", "Datensicherheit", "Datenverordnung", "Datenschutzbestimmungen", "Cybersicherheitsgesetze", "Haftung", "Datenschutzgesetze", "Datenschutzbestimmungen", "Online-Sicherheit", "Informationssicherheit"]
+tags: ["Cybersecurity","Privatsphäre","Digitale Transformation","Datenprivatsphäre","Datenschutz","Ethik","Verantwortung","Transparenz","Vertrauen","Datenpanne","Datenerhebung","Datensicherheit","Datenverordnung","Vorschriften zur Datenprivatsphäre","Cybersicherheitsgesetze","Haftung","Datenschutzgesetze","Datenschutzbestimmungen","Online-Sicherheit","Informationssicherheit"]
 cover: "/img/cover/A_cartoon_image_of_a_padlock_protecting_a_computer.webp"
 coverAlt: "Ein Cartoonbild eines Vorhängeschlosses, das einen Computer schützt, oder ein Schild mit einem Schlosssymbol, das die Bedeutung von Cybersicherheit und Datenschutz im digitalen Zeitalter symbolisiert."
 coverCaption: ""

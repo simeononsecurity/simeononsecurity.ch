@@ -1,17 +1,17 @@
 ---
 title: "Cybersecurity e privacy nella trasformazione digitale: Considerazioni legali ed etiche"
 date: 2023-03-11
-lastmod: 2026-11-14
+lastmod: 2026-11-30
 toc: true
 draft: false
 description: "Imparate a conoscere le considerazioni legali ed etiche sulla cybersicurezza e sulla privacy nella trasformazione digitale."
-tags: ["Sicurezza informatica", "Privacy", "Trasformazione digitale", "Data Privacy", "Protezione dei dati", "Etica", "Responsabilità", "Trasparenza", "Fiducia", "Violazione dei dati", "Raccolta dati", "Sicurezza dei dati", "Regolamento sui dati", "Regolamenti sulla privacy dei dati", "Leggi sulla sicurezza informatica", "Responsabilità", "Leggi sulla protezione dei dati", "Regolamento sulla protezione dei dati", "Sicurezza online", "Sicurezza delle informazioni"]
+tags: ["Sicurezza informatica","Privacy","Trasformazione digitale","Privacy dei dati","Protezione dei dati","Etica","Responsabilità","Trasparenza","Fiducia","Violazione dei dati","Raccolta dati","Sicurezza dei dati","Regolamento sui dati","Regolamenti sulla privacy dei dati","Leggi sulla sicurezza informatica","Responsabilità giuridica","Leggi sulla protezione dei dati","Regolamento sulla protezione dei dati","Sicurezza online","Sicurezza delle informazioni"]
 cover: "/img/cover/A_cartoon_image_of_a_padlock_protecting_a_computer.webp"
 coverAlt: "Un'immagine a fumetti di un lucchetto che protegge un computer o uno scudo con l'icona di un lucchetto, che simboleggia l'importanza della sicurezza informatica e della privacy nell'era digitale."
 coverCaption: ""
 ---
 
-Il mondo sta vivendo un rapido spostamento verso la digitalizzazione, con l'integrazione della tecnologia in ogni aspetto della nostra vita. Dal **bancario online** e dallo shopping alla **telemedicina** e al **telecommuting**, il panorama digitale si è ampliato ed evoluto in modo significativo. Con questo progresso, cresce la quantità di dati personali e aziendali sensibili che sono vulnerabili agli attacchi informatici e alle violazioni. Per questo motivo, la sicurezza informatica e la privacy sono diventate preoccupazioni fondamentali per i singoli, le aziende e i governi.
+Il mondo sta vivendo un rapido spostamento verso la digitalizzazione, con l'integrazione della tecnologia in ogni aspetto della nostra vita. Dal **bancario online** e dallo shopping alla **telemedicina** e al **lavoro a distanza**, il panorama digitale si è ampliato ed evoluto in modo significativo. Con questo progresso, cresce la quantità di dati personali e aziendali sensibili che sono vulnerabili agli attacchi informatici e alle violazioni. Per questo motivo, la sicurezza informatica e la privacy sono diventate preoccupazioni fondamentali per i singoli, le aziende e i governi.
 
 ## Considerazioni etiche
 

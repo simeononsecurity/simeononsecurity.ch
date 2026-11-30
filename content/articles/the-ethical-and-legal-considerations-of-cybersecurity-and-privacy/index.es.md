@@ -1,11 +1,11 @@
 ---
 title: "Ciberseguridad y privacidad en la transformación digital: Consideraciones legales y éticas"
 date: 2023-03-11
-lastmod: 2026-11-14
+lastmod: 2026-11-30
 toc: true
 draft: false
 description: "Conozca las consideraciones legales y éticas de la ciberseguridad y la privacidad en la transformación digital."
-tags: ["Ciberseguridad", "Privacidad", "Transformación digital", "Protección de datos", "Protección de datos", "Ética", "Responsabilidad", "Transparencia", "Confíe en", "Filtración de datos", "Recogida de datos", "Seguridad de los datos", "Reglamento sobre datos", "Normativa sobre protección de datos", "Legislación sobre ciberseguridad", "Responsabilidad", "Legislación sobre protección de datos", "Normativa sobre protección de datos", "Seguridad en línea", "Seguridad de la información"]
+tags: ["Ciberseguridad","Privacidad","Transformación digital","Privacidad de datos","Protección de datos","Ética","Responsabilidad","Transparencia","Confianza","Filtración de datos","Recogida de datos","Seguridad de los datos","Reglamento sobre datos","Normativa de privacidad de datos","Legislación sobre ciberseguridad","Responsabilidad legal","Legislación sobre protección de datos","Normativa de protección de datos","Seguridad en línea","Seguridad de la información"]
 cover: "/img/cover/A_cartoon_image_of_a_padlock_protecting_a_computer.webp"
 coverAlt: "Una imagen de dibujos animados de un candado protegiendo un ordenador o un escudo con el icono de un candado, que simboliza la importancia de la ciberseguridad y la privacidad en la era digital."
 coverCaption: ""
@@ -25,13 +25,13 @@ Del mismo modo, los particulares tienen la responsabilidad de ser conscientes de
 
 ### Transparencia
 
-**La transparencia es otra consideración ética esencial en el ámbito de la ciberseguridad y la privacidad. Las empresas y organizaciones deben ser transparentes sobre sus prácticas de recopilación de datos y sobre cómo se utilizan esos datos. Por ejemplo, una plataforma de redes sociales que recopila datos de los usuarios con fines publicitarios debe revelar claramente esta información en sus condiciones de servicio y ofrecer a los usuarios la opción de rechazar la publicidad dirigida.
+**La transparencia** es otra consideración ética esencial en el ámbito de la ciberseguridad y la privacidad. Las empresas y organizaciones deben ser transparentes sobre sus prácticas de recopilación de datos y sobre cómo se utilizan esos datos. Por ejemplo, una plataforma de redes sociales que recopila datos de los usuarios con fines publicitarios debe revelar claramente esta información en sus condiciones de servicio y ofrecer a los usuarios la opción de rechazar la publicidad dirigida.
 
 Del mismo modo, las personas tienen derecho a saber qué información se recoge sobre ellas y con qué fin. El Reglamento General de Protección de Datos ([GDPR](https://ec.europa.eu/info/law/law-topic/data-protection_en)) otorga a los ciudadanos de la Unión Europea el derecho de acceso, rectificación y supresión de sus datos personales en poder de empresas y organizaciones.
 
 ### Confianza
 
-**La confianza es crucial en la era digital. Las empresas y organizaciones deben ganarse la confianza de sus clientes aplicando sólidas medidas de ciberseguridad y siendo transparentes sobre sus prácticas de recopilación de datos. Por ejemplo, una empresa que muestra de forma destacada sus certificaciones de seguridad en su sitio web puede ser vista como más digna de confianza por los clientes potenciales.
+**La confianza** es crucial en la era digital. Las empresas y organizaciones deben ganarse la confianza de sus clientes aplicando sólidas medidas de ciberseguridad y siendo transparentes sobre sus prácticas de recopilación de datos. Por ejemplo, una empresa que muestra de forma destacada sus certificaciones de seguridad en su sitio web puede ser vista como más digna de confianza por los clientes potenciales.
 
 Establecer confianza con los clientes es esencial para construir relaciones duraderas. Una violación de datos o un ciberataque pueden erosionar la confianza de los clientes y dañar la reputación de una empresa u organización. Por ello, las empresas y organizaciones que dan prioridad a la ciberseguridad y la privacidad de los datos tendrán más éxito a largo plazo.
 
@@ -43,7 +43,7 @@ Establecer confianza con los clientes es esencial para construir relaciones dura
 
 Por ejemplo, el GDPR, que entró en vigor en 2018, otorga a las personas el derecho a acceder, corregir y eliminar sus datos personales en poder de empresas y organizaciones. Las empresas y organizaciones que recopilan y procesan datos personales deben cumplir con el GDPR o enfrentar multas significativas y repercusiones legales.
 
-Del mismo modo, la CCPA, que entró en vigor en 2020, proporciona a los residentes de California el derecho a saber qué información personal se está recopilando sobre ellos, el derecho a solicitar que se elimine su información personal y el derecho a optar por la venta de su información personal.
+Del mismo modo, la CCPA, que entró en vigor en 2020, proporciona a los residentes de California el derecho a saber qué información personal se está recopilando sobre ellos, el derecho a solicitar que se elimine su información personal y el derecho a oponerse a la venta de su información personal.
 
 ### Leyes de ciberseguridad
 
