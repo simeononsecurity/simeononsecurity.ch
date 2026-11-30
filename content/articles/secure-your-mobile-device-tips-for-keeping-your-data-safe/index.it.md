@@ -8,6 +8,7 @@ genre: ["Tecnologia", "Sicurezza informatica", "Sicurezza mobile", "Protezione d
 tags: ["Sicurezza mobile", "Sicurezza informatica", "Protezione dei dati", "Dispositivi mobili", "Sicurezza online", "Privacy", "Attacchi di phishing", "Malware", "Sicurezza Wi-Fi", "Dispositivi rubati", "Sicurezza della password", "Autenticazione biometrica", "Autenticazione a due fattori", "Software antivirus", "Autorizzazioni per le app", "Impostazioni sulla privacy", "Crittografia dei dati", "Data Backups", "Sicurezza del Wi-Fi pubblico", "Dispositivi smarriti o rubati", "Suggerimenti per la sicurezza mobile", "Migliori pratiche di sicurezza mobile", "Soluzioni di sicurezza mobile", "Protezione dei dispositivi mobili", "Protezione delle applicazioni mobili", "Gestione dei dispositivi mobili", "Minacce alla sicurezza mobile", "Mobile Privacy Tips", "Sicurezza dei dati mobili", "Cybersicurezza mobile"]
 cover: "/img/cover/secure-your-mobile-device.webp"
 coverAlt: "Illustrazione a fumetti di uno smartphone con il simbolo dello scudo e del lucchetto, che rappresenta la sicurezza dei dispositivi mobili e la protezione dei dati"
+lastmod: 2026-11-30
 ---
 
 ## Proteggere il dispositivo mobile: Consigli per mantenere i dati al sicuro
@@ -22,10 +23,10 @@ I criminali informatici utilizzano varie tecniche per rubare i dati dai disposit
 
 #### Minacce comuni alla sicurezza mobile
 
-- Attacchi di phishing** - in cui gli utenti vengono indotti a condividere le loro informazioni personali attraverso e-mail o siti web falsi. Questi attacchi stanno diventando sempre più sofisticati, rendendo difficile per gli utenti distinguere tra un'e-mail o un sito web legittimo e uno falso.
+- **Attacchi di phishing** - in cui gli utenti vengono indotti a condividere le loro informazioni personali attraverso e-mail o siti web falsi. Questi attacchi stanno diventando sempre più sofisticati, rendendo difficile per gli utenti distinguere tra un'e-mail o un sito web legittimo e uno falso.
 - **Malware e virus** - che possono infettare il dispositivo e rubare i dati dell'utente. Il malware può essere camuffato da app o software legittimo, rendendo difficile per gli utenti identificare la minaccia.
-- Reti Wi-Fi pubbliche non protette** - dove i criminali informatici possono intercettare i dati degli utenti. Le reti Wi-Fi pubbliche sono spesso non criptate, il che rende facile per i criminali informatici accedere ai dati degli utenti.
-- Dispositivi smarriti o rubati** - che possono consentire a utenti non autorizzati di accedere ai dati del dispositivo. Se un dispositivo viene smarrito o rubato, i dati in esso contenuti possono essere facilmente accessibili a chiunque lo trovi.
+- **Reti Wi-Fi pubbliche non protette** - dove i criminali informatici possono intercettare i dati degli utenti. Le reti Wi-Fi pubbliche sono spesso non criptate, il che rende facile per i criminali informatici accedere ai dati degli utenti.
+- **Dispositivi smarriti o rubati** - che possono consentire a utenti non autorizzati di accedere ai dati del dispositivo. Se un dispositivo viene smarrito o rubato, i dati in esso contenuti possono essere facilmente accessibili a chiunque lo trovi.
 
 #### Le conseguenze di un dispositivo compromesso
 
@@ -37,7 +38,7 @@ Ad esempio, se un criminale informatico ha accesso alle vostre informazioni fina
 
 ### Impostazione di password e autenticazione forti
 
-Il primo passo per proteggere il vostro dispositivo mobile è quello di predisporre **password forti** e **metodi di autenticazione**. Questo impedirà agli utenti non autorizzati di accedere al dispositivo e ai dati. Vediamo alcuni suggerimenti per creare password forti e utilizzare diversi metodi di autenticazione:
+Il primo passo per proteggere il vostro dispositivo mobile è quello di predisporre [**password forti**](https://simeononsecurity.com/articles/how-to-create-strong-passwords/) e **metodi di autenticazione**. Questo impedirà agli utenti non autorizzati di accedere al dispositivo e ai dati. Vediamo alcuni suggerimenti per creare [password forti](https://simeononsecurity.com/articles/how-to-create-strong-passwords/) e utilizzare diversi metodi di autenticazione:
 
 #### Creare una password forte
 
@@ -46,7 +47,7 @@ Una **password forte** è il fondamento di un dispositivo mobile sicuro. Ecco al
 - Utilizzare una combinazione di **lettere minuscole e maiuscole, numeri e caratteri speciali**. In questo modo è più difficile per gli hacker indovinare la password con un attacco a forza bruta.
 - Evitate di usare **parole comuni o informazioni personali** che possono essere facilmente indovinate. Ad esempio, il nome, la data di nascita, il nome dell'animale domestico o la squadra sportiva preferita.
 - Utilizzate **password diverse per account diversi**. Se un hacker riesce ad accedere a una delle vostre password, non sarà in grado di accedere a tutti i vostri account.
-- Cambiate regolarmente le password**. In questo modo si riduce il rischio che qualcuno acceda al vostro account utilizzando una vecchia password che potrebbe essere stata compromessa.
+- **Cambiate regolarmente le password**. In questo modo si riduce il rischio che qualcuno acceda al vostro account utilizzando una vecchia password che potrebbe essere stata compromessa.
 
 #### Utilizzo dell'autenticazione biometrica
 
@@ -73,7 +74,7 @@ L'installazione di un **software antivirus** sul dispositivo mobile può protegg
 
 #### Riconoscere ed evitare gli attacchi di phishing
 
-**Gli attacchi di phishing** stanno diventando sempre più sofisticati e può essere difficile distinguere un'e-mail falsa da una legittima. Gli attacchi di phishing sono progettati per indurre l'utente a fornire le proprie informazioni personali o a fare clic su un link dannoso che può infettare il dispositivo con malware o virus. Per evitare di cadere vittima di attacchi di phishing, è necessario essere sempre **cauti quando si aprono e-mail da mittenti sconosciuti** o si fa clic su link in **email o siti web sospetti**. Invece, **sfogliate il link** per vedere se l'URL corrisponde all'indirizzo e-mail del mittente o al nome del sito web. Se non corrisponde, è probabile che si tratti di un tentativo di phishing.
+**Gli attacchi di phishing** stanno diventando sempre più sofisticati e può essere difficile distinguere un'e-mail falsa da una legittima. Gli attacchi di phishing sono progettati per indurre l'utente a fornire le proprie informazioni personali o a fare clic su un link dannoso che può infettare il dispositivo con malware o virus. Per evitare di cadere vittima di attacchi di phishing, è necessario essere sempre **cauti quando si aprono e-mail da mittenti sconosciuti** o si fa clic su link in **email o siti web sospetti**. Invece, **spostate il puntatore del mouse sul link** per vedere se l'URL corrisponde all'indirizzo e-mail del mittente o al nome del sito web. Se non corrisponde, è probabile che si tratti di un tentativo di phishing.
 
 #### Installazione e aggiornamento del software antivirus
 
@@ -99,11 +100,11 @@ Quando si scarica una nuova app, questa richiede l'accesso a determinate funzion
 
 Anche le impostazioni sulla privacy del dispositivo svolgono un ruolo fondamentale nella protezione dei dati. **Controllare e regolare le impostazioni sulla privacy del dispositivo** in modo che vengano condivise solo le informazioni necessarie. In genere si tratta dell'accesso alla posizione, al microfono e alla fotocamera. È inoltre possibile disabilitare le autorizzazioni per applicazioni specifiche accedendo alle impostazioni del dispositivo e selezionando "App" o "Applicazioni". Da qui è possibile selezionare l'applicazione e disabilitare le autorizzazioni che non si desidera concedere.
 
-Inoltre, alcuni dispositivi hanno una sezione **"Privacy" o "Sicurezza" nelle impostazioni** che consente di controllare altri aspetti della privacy del dispositivo. Ad esempio, è possibile impostare una password o un PIN per sbloccare il dispositivo, attivare l'autenticazione a due fattori** o controllare quali app possono accedere alle notifiche.
+Inoltre, alcuni dispositivi hanno una sezione **"Privacy" o "Sicurezza" nelle impostazioni** che consente di controllare altri aspetti della privacy del dispositivo. Ad esempio, è possibile impostare una password o un PIN per sbloccare il dispositivo, attivare **l'autenticazione a due fattori** o controllare quali app possono accedere alle notifiche.
 
 #### Scaricare e aggiornare le app in modo sicuro
 
-Scaricare e aggiornare le applicazioni solo da fonti affidabili** come Google Play o Apple App Store. Evitate di scaricare applicazioni da fonti terze, perché potrebbero contenere malware o virus. Quando si scarica un'applicazione, assicurarsi di **leggere le recensioni e controllare la valutazione dell'applicazione** prima di installarla. In questo modo si può evitare di scaricare applicazioni che possono compromettere la privacy o la sicurezza.
+**Scaricare e aggiornare le applicazioni solo da fonti affidabili** come Google Play o Apple App Store. Evitate di scaricare applicazioni da fonti terze, perché potrebbero contenere malware o virus. Quando si scarica un'applicazione, assicurarsi di **leggere le recensioni e controllare la valutazione dell'applicazione** prima di installarla. In questo modo si può evitare di scaricare applicazioni che possono compromettere la privacy o la sicurezza.
 
 È anche importante **mantenere le app aggiornate**. Gli aggiornamenti delle app spesso includono correzioni di bug e patch di sicurezza che possono proteggere i vostri dati dalla compromissione. È possibile attivare gli aggiornamenti automatici delle app nelle impostazioni del dispositivo per garantire che le app siano sempre aggiornate.
 
@@ -168,4 +169,4 @@ Segnalare lo smarrimento del dispositivo al **carrier** e alle **autorità local
 
 ### Conclusione
 
-La sicurezza del vostro dispositivo mobile è essenziale per proteggere i vostri dati e la vostra privacy. Seguendo questi consigli, è possibile ridurre in modo significativo il rischio di minacce informatiche sul proprio dispositivo mobile. Rimanete vigili e agite immediatamente in caso di violazione. **Ricordate che prevenire è meglio che curare.
+La sicurezza del vostro dispositivo mobile è essenziale per proteggere i vostri dati e la vostra privacy. Seguendo questi consigli, è possibile ridurre in modo significativo il rischio di minacce informatiche sul proprio dispositivo mobile. Rimanete vigili e agite immediatamente in caso di violazione. **Ricordate che prevenire è meglio che curare.**

@@ -3,7 +3,7 @@ title: "Securitatea dispozitivelor mobile: Sfaturi eficiente pentru a vă păstr
 draft: false
 toc: true
 date: 2023-06-15
-lastmod: 2026-11-14
+lastmod: 2026-11-30
 description: "Aflați cum să vă securizați dispozitivul mobil și să vă protejați datele de amenințările cibernetice cu aceste sfaturi eficiente pentru securitatea dispozitivelor mobile."
 genre: ["Tehnologie", "Securitatea cibernetică", "Securitate mobilă", "Protecția datelor", "Siguranța online", "Confidențialitate", "Atacuri de phishing", "Malware", "Securitate Wi-Fi", "Securitatea parolei"]
 tags: ["Securitate mobilă", "Securitatea cibernetică", "Protecția datelor", "Dispozitive mobile", "Siguranța online", "Confidențialitate", "Atacuri de phishing", "Malware", "Securitate Wi-Fi", "Dispozitive furate", "Securitatea parolei", "Autentificarea biometrică", "Autentificare cu doi factori", "Software antivirus", "Permisiunile aplicației", "Setări de confidențialitate", "Criptarea datelor", "Copii de siguranță pentru date", "Siguranța Wi-Fi publică", "Dispozitive pierdute sau furate", "Sfaturi de securitate mobilă", "Cele mai bune practici de securitate mobilă", "Soluții de securitate mobilă", "Protejarea dispozitivelor mobile", "Securizarea aplicațiilor mobile", "Gestionarea dispozitivelor mobile", "Amenințări la adresa securității mobile", "Sfaturi privind confidențialitatea mobilă", "Mobile Data Security", "Securitatea cibernetică mobilă"]
@@ -38,7 +38,7 @@ Este important să înțelegeți riscurile asociate cu dispozitivele mobile și 
 
 ### Configurarea unor parole și autentificare puternice
 
-Primul pas pentru a vă securiza dispozitivul mobil este de a avea **parole puternice** și **metode de autentificare** în vigoare. Acest lucru va împiedica utilizatorii neautorizați să vă acceseze dispozitivul și datele. Să analizăm câteva sfaturi pentru a crea parole puternice și a utiliza diferite metode de autentificare:
+Primul pas pentru a vă securiza dispozitivul mobil este de a avea [**parole puternice**](https://simeononsecurity.com/articles/how-to-create-strong-passwords/) și **metode de autentificare** în vigoare. Acest lucru va împiedica utilizatorii neautorizați să vă acceseze dispozitivul și datele. Să analizăm câteva sfaturi pentru a crea [parole puternice](https://simeononsecurity.com/articles/how-to-create-strong-passwords/) și a utiliza diferite metode de autentificare:
 
 #### Crearea unei parole puternice
 
@@ -74,7 +74,7 @@ Instalarea unui **software antivirus** pe dispozitivul dvs. mobil îl poate prot
 
 #### Recunoașterea și evitarea atacurilor de phishing
 
-**Atacurile de phishing** devin din ce în ce mai sofisticate și poate fi dificil să faceți diferența între un e-mail fals și unul legitim. Atacurile de phishing sunt concepute pentru a vă păcăli să vă oferiți informațiile personale sau să faceți clic pe un link malițios care vă poate infecta dispozitivul cu programe malware sau viruși. Pentru a evita să cădeți victimă a atacurilor de phishing, trebuie să fiți întotdeauna **precauți atunci când deschideți e-mailuri de la expeditori necunoscuți** sau când faceți clic pe linkurile din **suspicious emails sau website-uri**. În schimb, treceți **asupra linkului** pentru a vedea dacă URL-ul se potrivește cu adresa de e-mail a expeditorului sau cu numele site-ului web. Dacă nu se potrivește, este probabil că este vorba de o tentativă de phishing.
+**Atacurile de phishing** devin din ce în ce mai sofisticate și poate fi dificil să faceți diferența între un e-mail fals și unul legitim. Atacurile de phishing sunt concepute pentru a vă păcăli să vă oferiți informațiile personale sau să faceți clic pe un link malițios care vă poate infecta dispozitivul cu programe malware sau viruși. Pentru a evita să cădeți victimă a atacurilor de phishing, trebuie să fiți întotdeauna **precauți atunci când deschideți e-mailuri de la expeditori necunoscuți** sau când faceți clic pe linkurile din **e-mailuri sau site-uri web suspecte**. În schimb, **treceți cursorul peste link** pentru a vedea dacă URL-ul se potrivește cu adresa de e-mail a expeditorului sau cu numele site-ului web. Dacă nu se potrivește, este probabil că este vorba de o tentativă de phishing.
 
 #### Instalarea și actualizarea software-ului antivirus
 
