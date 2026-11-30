@@ -8,6 +8,7 @@ genre: ["Sisteme de control industrial", "Securitatea cibernetică", "Provocări
 tags: ["Sisteme de control industrial", "Securitatea ICS", "Securitatea cibernetică", "Provocări ICS", "Cele mai bune practici ICS", "Sisteme moștenite", "Tehnologii învechite", "Formare de conștientizare", "Complexitatea amenințărilor cibernetice", "Vulnerabilitățile lanțului de aprovizionare", "Amenințări din interior", "Eroare umană", "Cadru de securitate cuprinzător", "Evaluarea ICS", "Formarea angajaților", "Segmentarea rețelei", "Controlul accesului", "Planificarea răspunsului la incidente", "Securitatea sectorului energetic", "Securitatea instalațiilor de producție", "Securitatea stației de tratare a apei", "Inteligența artificială", "Învățare automată", "Tehnologia Blockchain", "Colaborarea dintre sectorul public și cel privat", "Măsuri de securitate ICS", "Consecințele încălcării ICS", "Securitate proactivă ICS", "Implementarea securității ICS", "Tendințe de securitate ICS"]
 cover: "/img/cover/A_symbolic_image_representing_the_concept_of_s.webp"
 coverAlt: "O imagine simbolică reprezentând conceptul de securizare a sistemelor de control industrial împotriva amenințărilor cibernetice, care arată un scut cu un lacăt care protejează o rețea de dispozitive interconectate."
+lastmod: 2026-11-30
 ---
 
 ## Securizarea sistemelor de control industrial (ICS): Provocări și bune practici
@@ -20,12 +21,12 @@ Sistemele de control industrial (ICS) sunt parte integrantă a industriilor mode
 
 ### Componente ale ICS
 
-Componentele primare ale ICS includ **Controlere logice programabile (PLC)**, **Sisteme de control supravegheat și achiziție de date (SCADA)**, **Interfețe om-mașină (HMI)** și **Sisteme de control distribuit (DCS)**. PLC-urile sunt utilizate pentru a controla și gestiona procesele industriale, în timp ce sistemele SCADA sunt utilizate pentru a monitoriza și controla procesele. HMI-urile oferă o interfață grafică pentru ca operatorii să monitorizeze sistemul și să interacționeze cu procesele. DCS este utilizat pentru a controla și gestiona procesele în mai multe locații.
+Componentele primare ale ICS includ **Controlere logice programabile (PLC)**, **Sisteme de supraveghere și control cu achiziție de date (SCADA)**, **Interfețe om-mașină (HMI)** și **Sisteme de control distribuit (DCS)**. PLC-urile sunt utilizate pentru a controla și gestiona procesele industriale, în timp ce sistemele SCADA sunt utilizate pentru a monitoriza și controla procesele. HMI-urile oferă o interfață grafică pentru ca operatorii să monitorizeze sistemul și să interacționeze cu procesele. DCS este utilizat pentru a controla și gestiona procesele în mai multe locații.
 
-Componentă | Descriere | Descriere |
+| Componentă | Descriere |
 |-----------------------------------------------|-----------------------------------------------------------------------------------------------------|
 | Controlere logice programabile (PLC) | Utilizate pentru a controla și gestiona procesele industriale.                                                |
-| Control de supraveghere și achiziție de date (SCADA) | Utilizate pentru monitorizarea și controlul proceselor.                                                          |
+| Supraveghere, control și achiziție de date (SCADA) | Utilizate pentru monitorizarea și controlul proceselor.                                                          |
 | Interfețe om-mașină (HMI) | Oferă o interfață grafică pentru ca operatorii să monitorizeze sistemul și să interacționeze cu procesele.  |
 | Sisteme de control distribuit (DCS) | utilizate pentru a controla și gestiona procesele în mai multe locații.                                 |
 
@@ -36,13 +37,13 @@ Automatizarea proceselor industriale prin **ICS** a îmbunătățit semnificativ
 
 ### Tipuri comune de ICS
 
-Există diverse tipuri de ICS care sunt utilizate în diferite industrii. Unele tipuri comune de ICS includ **Sistemele de gestionare a energiei (EMS)**, **Sistemele de automatizare a clădirilor (BAS)**, **Sistemele de control și achiziție de date (SCADA)** și **Sistemele de control al proceselor (PCS)**. EMS este utilizat pentru a gestiona și controla consumul de energie în clădiri și industrii. BAS este utilizat pentru a controla și gestiona diferitele sisteme dintr-o clădire, cum ar fi încălzirea, ventilația și aerul condiționat. Sistemele SCADA sunt utilizate în industrii precum petrolul și gazele, tratarea apei și producția pentru a monitoriza și controla procesele industriale. PCS este utilizat în industrii precum cea chimică, farmaceutică și alimentară pentru a controla și gestiona procesele de producție.
+Există diverse tipuri de ICS care sunt utilizate în diferite industrii. Unele tipuri comune de ICS includ **Sistemele de gestionare a energiei (EMS)**, **Sistemele de automatizare a clădirilor (BAS)**, **Sistemele de supraveghere, control și achiziție de date (SCADA)** și **Sistemele de control al proceselor (PCS)**. EMS este utilizat pentru a gestiona și controla consumul de energie în clădiri și industrii. BAS este utilizat pentru a controla și gestiona diferitele sisteme dintr-o clădire, cum ar fi încălzirea, ventilația și aerul condiționat. Sistemele SCADA sunt utilizate în industrii precum petrolul și gazele, tratarea apei și producția pentru a monitoriza și controla procesele industriale. PCS este utilizat în industrii precum cea chimică, farmaceutică și alimentară pentru a controla și gestiona procesele de producție.
 
-Tipul de ICS | Descriere | Descrierea |
+| Tip de ICS | Descriere |
 |-------------------------------------------------|--------------------------------------------------------------------------------------------------------------------|
 | Sisteme de gestionare a energiei (EMS) | Utilizate pentru a gestiona și controla consumul de energie în clădiri și industrii.                                           |
 | Sisteme de automatizare a clădirilor (BAS) | Utilizate pentru a controla și gestiona diferite sisteme dintr-o clădire, cum ar fi încălzirea, ventilația și aerul condiționat.        |
-| Sistem de control și achiziție de date (SCADA) | Utilizat în industrii precum cea a petrolului și a gazelor, tratarea apei și producția pentru a monitoriza și controla procesele industriale. |
+| Sistem de supraveghere, control și achiziție de date (SCADA) | Utilizat în industrii precum cea a petrolului și a gazelor, tratarea apei și producția pentru a monitoriza și controla procesele industriale. |
 | Sisteme de control al proceselor (PCS) | utilizate în industrii precum cea chimică, farmaceutică și alimentară pentru a controla și gestiona procesele de producție.  |
 
 
@@ -76,7 +77,7 @@ Complexitatea lanțului de aprovizionare în ICS expune întreprinderile la pote
 
 Prin urmare, întreprinderile trebuie să se asigure că furnizorii lor dispun de **măsuri robuste de securitate cibernetică** și să efectueze periodic **auditări ale lanțului de aprovizionare**. Acest lucru va contribui la reducerea riscului de vulnerabilități ale lanțului de aprovizionare și la asigurarea securității întregului sistem ICS.
 
-### Insider Threats and Human Error (amenințări din interior și erori umane)
+### Amenințări din interior și erori umane
 
 **Amenințările din interior și eroarea umană** reprezintă o altă provocare semnificativă în securizarea ICS. Personalul autorizat poate expune involuntar vulnerabilitățile sistemului prin configurații greșite sau erori umane. În plus, persoanele rău intenționate din interior pot provoca în mod intenționat daune sistemului ICS, punând în pericol întreaga organizație.
 
@@ -160,7 +161,7 @@ Cu toate acestea, AI și ML nu reprezintă un glonț de argint pentru securitate
 
 **Se preconizează, de asemenea, că tehnologia Blockchain** va juca un rol mai important în securitatea ICS în viitor. Natura descentralizată a blockchain-ului o face o soluție ideală pentru securizarea sistemelor ICS și pentru gestionarea lanțului de aprovizionare implicat în componentele ICS.
 
-Blockchain poate oferi o **înregistrare **impermeabilă** și **transparentă** a tuturor tranzacțiilor și modificărilor efectuate în sistemele ICS. Acest lucru poate ajuta la detectarea modificărilor neautorizate și poate împiedica atacatorii să manipuleze sistemele critice. În plus, blockchain poate fi utilizat și pentru a gestiona **lanțul de aprovizionare** implicat în componentele ICS, asigurându-se că sunt implicați doar vânzători și furnizori de încredere.
+Blockchain poate oferi o **înregistrare impermeabilă** și **transparentă** a tuturor tranzacțiilor și modificărilor efectuate în sistemele ICS. Acest lucru poate ajuta la detectarea modificărilor neautorizate și poate împiedica atacatorii să manipuleze sistemele critice. În plus, blockchain poate fi utilizat și pentru a gestiona **lanțul de aprovizionare** implicat în componentele ICS, asigurându-se că sunt implicați doar vânzători și furnizori de încredere.
 
 Cu toate acestea, blockchain are, de asemenea, limitările sale. Necesită resurse de calcul semnificative și este posibil să nu fie potrivit pentru aplicațiile în timp real care necesită o latență scăzută. În plus, blockchain nu este imun la atacuri, iar atacatorii pot exploata vulnerabilitățile din implementare pentru a compromite sistemul.
 
