@@ -1701,6 +1701,7 @@ class FencedProseTests(unittest.TestCase):
             {
                 "heading_levels": [2],
                 "table_shapes": [[2, 2, 2]],
+                "cross_cell_bold_rows": [],
                 "strong_emphasis_markers": 0,
                 "ordered_items": 2,
                 "unordered_items": 2,
@@ -1713,6 +1714,32 @@ class FencedProseTests(unittest.TestCase):
                 "shortcodes": [],
             },
         )
+
+    def test_markdown_structure_detects_bold_markers_crossing_table_cells(self):
+        source = "| Situation | Follow-up |\n| --- | --- |\n| **Review** | This entry |\n"
+        header = "| Situation | Suivi |\n| --- | --- |\n"
+        for row in ("| **Réviser | Cette entrée** |\n", "| Réviser ** | ** Cette entrée |\n"):
+            with self.subTest(row=row):
+                target = header + row
+                self.assertEqual(
+                    markdown_structure_differences(source, target),
+                    {"cross_cell_bold_rows": ([], [(1, 3)])},
+                )
+                self.assertEqual(markdown_structure_differences(target, source), {})
+
+    def test_markdown_structure_leaves_inline_code_and_escaped_pipes_in_their_cells(self):
+        source = (
+            "| Situation | Follow-up |\n| --- | --- |\n"
+            "| `**literal` | `literal**` |\n"
+            "| **Review \\| confirm** | This entry |\n"
+        )
+        target = (
+            "| Situation | Suivi |\n| --- | --- |\n"
+            "| `**literal` | `literal**` |\n"
+            "| **Réviser \\| confirmer** | Cette entrée |\n"
+        )
+
+        self.assertEqual(markdown_structure_differences(source, target), {})
 
     def test_markdown_structure_matches_underlined_and_atx_headings(self):
         source = (

@@ -723,6 +723,11 @@
   source. Inspect count differences to distinguish an intentional language
   format change from omitted content, and repair confirmed omissions before
   peer review.
+- Keep each bold span within a single Markdown table cell. Valid aggregate
+  marker counts still allow an opening delimiter in one cell and a closing
+  delimiter in another. For a `markdown_cross_cell_bold_rows_mismatch`
+  report, inspect the numbered table and row. Row numbering includes the
+  header and separator. Validate the affected cells and rerun strict checks.
 - Count valid Setext headings when comparing article structure. Underlining
   with `=` gives heading level 1 and underlining with `-` gives heading
   level 2. Treat equivalent Setext and ATX headings as the same level.

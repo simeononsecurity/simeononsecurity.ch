@@ -1613,27 +1613,22 @@ def localized_fragment_targets_match(source: str, target: str) -> bool:
 
 def markdown_structure(text: str) -> dict[str, object]:
     """Return source-aligned Markdown shape signals for manual comparison."""
-    def table_cell_count(line: str) -> int | None:
+    def table_cells(line: str) -> list[str]:
         stripped = line.strip()
         if "|" not in stripped:
-            return None
+            return []
         cells = re.split(r"(?<!\\)\|", stripped)
-        if stripped.startswith("|"):
-            cells = cells[1:]
-        if stripped.endswith("|"):
-            cells = cells[:-1]
-        return len(cells) if cells else None
+        start = 1 if stripped.startswith("|") else 0
+        end = -1 if stripped.endswith("|") else None
+        return cells[start:end]
 
-    def is_table_separator(line: str) -> bool:
-        stripped = line.strip()
-        if "|" not in stripped:
-            return False
-        cells = re.split(r"(?<!\\)\|", stripped)
-        if stripped.startswith("|"):
-            cells = cells[1:]
-        if stripped.endswith("|"):
-            cells = cells[:-1]
-        return bool(cells) and all(re.fullmatch(r"\s*:?-{3,}:?\s*", cell) for cell in cells)
+    def crosses_table_cells(cells: list[str]) -> bool:
+        odd_cells = 0
+        for cell in cells:
+            visible = re.sub(r"`+[^`\n]*`+", " ", cell)
+            markers = re.findall(r"(?<!\\)\*\*", visible)
+            odd_cells += len(markers) % 2
+        return odd_cells >= 2
 
     heading_levels: list[int] = []
     fence_languages: list[str] = []
@@ -1641,6 +1636,7 @@ def markdown_structure(text: str) -> dict[str, object]:
     ordered_items = 0
     section_items: list[dict[str, int]] = [{"ordered": 0, "unordered": 0}]
     table_shapes: list[list[int]] = []
+    cross_cell_bold_rows: list[tuple[int, int]] = []
     visible_lines: list[str] = []
     in_fence = False
     fence_char = ""
@@ -1668,24 +1664,29 @@ def markdown_structure(text: str) -> dict[str, object]:
             line_index += 1
             continue
 
-        header_cells = table_cell_count(line)
+        header = table_cells(line)
+        separator = table_cells(lines[line_index + 1]) if header and line_index + 1 < len(lines) else []
         if (
-            header_cells
-            and line_index + 1 < len(lines)
-            and is_table_separator(lines[line_index + 1])
-            and table_cell_count(lines[line_index + 1]) == header_cells
+            header and len(separator) == len(header)
+            and all(re.fullmatch(r"\s*:?-{3,}:?\s*", cell) for cell in separator)
         ):
-            table = [header_cells, header_cells]
+            width = len(header)
+            table_number = len(table_shapes) + 1
+            if crosses_table_cells(header):
+                cross_cell_bold_rows.append((table_number, 1))
+            table = [width, width]
             visible_lines.extend((line, lines[line_index + 1]))
             line_index += 2
             while line_index < len(lines):
                 row = lines[line_index]
                 if re.match(r"^\s*(`{3,}|~{3,})", row):
                     break
-                cells = table_cell_count(row)
-                if cells != header_cells:
+                cells = table_cells(row)
+                if len(cells) != width:
                     break
-                table.append(cells)
+                table.append(width)
+                if crosses_table_cells(cells):
+                    cross_cell_bold_rows.append((table_number, len(table)))
                 visible_lines.append(row)
                 line_index += 1
             table_shapes.append(table)
@@ -1720,6 +1721,7 @@ def markdown_structure(text: str) -> dict[str, object]:
     return {
         "heading_levels": heading_levels,
         "table_shapes": table_shapes,
+        "cross_cell_bold_rows": cross_cell_bold_rows,
         "strong_emphasis_markers": strong_emphasis_markers,
         "ordered_items": ordered_items,
         "unordered_items": unordered_items,
@@ -1734,11 +1736,15 @@ def markdown_structure_differences(source: str, target: str) -> dict[str, tuple[
     """Find Markdown shape differences that need human inspection."""
     source_shape = markdown_structure(source)
     target_shape = markdown_structure(target)
+    source_crossings = source_shape.pop("cross_cell_bold_rows")
+    target_crossings = target_shape.pop("cross_cell_bold_rows")
     differences = {
         key: (source_shape[key], target_shape[key])
         for key in source_shape
         if source_shape[key] != target_shape[key]
     }
+    if any(row not in source_crossings for row in target_crossings):
+        differences["cross_cell_bold_rows"] = (source_crossings, target_crossings)
     if "link_targets" in differences and localized_fragment_targets_match(source, target):
         differences.pop("link_targets")
     return differences
