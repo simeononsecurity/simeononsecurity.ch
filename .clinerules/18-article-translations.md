@@ -505,6 +505,11 @@
   inside the link label, for example `[**localized label**](URL)`. Do not let
   bold markers cross the opening bracket, link label, or closing bracket. Review
   the rendered link text after translation.
+- After repairing rendered emphasis, rerun the strict checker on the exact
+  candidate. The checker compares Markdown strong-marker counts with the source,
+  so raw HTML `<strong>` can render correctly and still fail structure checks.
+  Prefer source-aligned Markdown spans, keep link boundaries intact, and check
+  Japanese and Chinese punctuation in the Hugo render before freezing.
 - Preserve the distinction between multi-factor authentication and two-factor
   authentication. Translate the source term faithfully; do not reduce MFA to
   2FA or expand 2FA to MFA when the source intentionally distinguishes them.
