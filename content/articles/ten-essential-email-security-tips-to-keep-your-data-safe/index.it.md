@@ -3,14 +3,14 @@ title: "10 consigli essenziali per la sicurezza delle e-mail: Proteggere i dati 
 draft: false
 toc: true
 date: 2023-06-14
-lastmod: 2026-11-12
+lastmod: 2026-11-30
 description: "Scoprite 10 consigli fondamentali per la sicurezza delle e-mail, per mantenere i vostri dati al sicuro e protetti da minacce e violazioni informatiche."
 genre: ["Sicurezza delle e-mail", "Protezione dei dati", "Sicurezza informatica", "Privacy online", "Furto d'identità", "Sicurezza della password", "Truffe di phishing", "Sicurezza in Internet", "Sicurezza digitale", "Formazione dei dipendenti"]
-tags: ["sicurezza delle e-mail", "protezione dei dati", "sicurezza informatica", "online privacy", "furto d'identità", "perdita finanziaria", "crittografia delle e-mail", "truffe di phishing", "sicurezza della password", "Wi-Fi pubblico", "VPN", "software di posta elettronica", "autenticazione a due fattori", "e-mail di phishing", "servizi di posta elettronica criptata", "patch di sicurezza", "caricamento automatico delle immagini", "informazioni sensibili", "reti Wi-Fi pubbliche", "rete privata virtuale", "informazioni personali", "formazione sulla sicurezza", "politiche di sicurezza", "comunicazione aperta", "incidenti di sicurezza", "formazione dei dipendenti", "minacce informatiche", "sicurezza dei dati", "digital privacy", "sicurezza online"]
+tags: ["sicurezza delle e-mail", "protezione dei dati", "sicurezza informatica", "privacy online", "furto d'identità", "perdita finanziaria", "crittografia delle e-mail", "truffe di phishing", "sicurezza della password", "Wi-Fi pubblico", "VPN", "software di posta elettronica", "autenticazione a due fattori", "e-mail di phishing", "servizi di posta elettronica criptata", "patch di sicurezza", "caricamento automatico delle immagini", "informazioni sensibili", "reti Wi-Fi pubbliche", "rete privata virtuale", "informazioni personali", "formazione sulla sicurezza", "politiche di sicurezza", "comunicazione aperta", "incidenti di sicurezza", "formazione dei dipendenti", "minacce informatiche", "sicurezza dei dati", "privacy digitale", "sicurezza online"]
 cover: "/img/cover/ten-essential-email-security-tips-to-keep-your-data-safe.webp"
 coverAlt: "Un'illustrazione simbolica di una busta chiusa circondata da strati di protezione simili a uno scudo, che rappresenta la sicurezza delle e-mail e la protezione dei dati"
 ---
- **10 consigli essenziali per la sicurezza delle e-mail per mantenere al sicuro i vostri dati**
+## **10 consigli essenziali per la sicurezza delle e-mail per mantenere al sicuro i vostri dati**
 
 L'e-mail è diventata uno dei metodi di comunicazione più diffusi nel mondo moderno. Tuttavia, con l'uso diffuso della posta elettronica, è sempre più importante garantire che i vostri dati rimangano **sicuri**. Le violazioni della sicurezza delle e-mail possono avere conseguenze disastrose, tra cui **furto di identità**, **perdite finanziarie** e **danni alla reputazione**. In questo articolo, discuteremo dieci consigli essenziali per la sicurezza delle e-mail che vi aiuteranno a mantenere i vostri dati al sicuro.
 
@@ -24,10 +24,10 @@ Senza **proprie misure di sicurezza per le e-mail**, i vostri dati sono vulnerab
 
 Le e-mail non protette possono avere gravi conseguenze e alcune delle più comuni sono le seguenti:
 
-**Furto di identità:** i criminali informatici possono utilizzare le informazioni personali rubate per aprire nuovi conti, richiedere credito o persino presentare dichiarazioni dei redditi fraudolente a vostro nome.
-* Perdita finanziaria: se i criminali informatici accedono ai vostri conti finanziari, possono rubare il vostro denaro o fare acquisti non autorizzati.
-* Se il vostro account di posta elettronica viene violato, i criminali informatici possono usarlo per inviare e-mail di spam o di phishing ai vostri contatti o per accedere ad altri account collegati alla vostra e-mail.
-* Perdita di reputazione:** Se la vostra e-mail viene violata e trapelano informazioni sensibili, ciò può danneggiare la vostra reputazione sia personale che professionale. Questo può portare a una perdita di fiducia e di credibilità.
+* **Furto di identità:** I criminali informatici possono usare le informazioni personali rubate per aprire nuovi conti, richiedere credito o presentare dichiarazioni dei redditi fraudolente a vostro nome.
+* **Perdita finanziaria:** Se i criminali informatici accedono ai vostri conti finanziari, possono rubare denaro o effettuare acquisti non autorizzati.
+* **Violazione dell’account e-mail:** Se il vostro account viene violato, i criminali informatici possono usarlo per inviare spam o e-mail di phishing ai vostri contatti oppure accedere ad altri account collegati al vostro indirizzo.
+* **Perdita di reputazione:** Se il vostro account viene violato e vengono divulgate informazioni sensibili, la vostra reputazione personale e professionale può risentirne. Potreste perdere fiducia e credibilità.
 
 Tenendo conto di questi rischi, esaminiamo dieci consigli essenziali per la sicurezza delle e-mail che potete utilizzare per mantenere i vostri dati al sicuro.
 
@@ -59,23 +59,23 @@ La password è la prima linea di difesa contro le violazioni della sicurezza del
 
 La password deve essere abbastanza complessa da resistere agli attacchi di forza bruta, un metodo comunemente usato dai criminali informatici per rubare le password. Una password forte dovrebbe:
 
-- **essere lunga almeno otto caratteri.
-- Includere numeri, simboli e lettere maiuscole e minuscole.
-- Evitare di usare frasi o nomi comuni.
+- **essere lunga almeno otto caratteri.**
+- **Includere numeri, simboli e lettere maiuscole e minuscole.**
+- **Evitare di usare frasi o nomi comuni.**
 
-Per creare una password forte e memorabile, si consiglia di utilizzare una passphrase. Una passphrase è una combinazione di parole facili da ricordare, ma difficili da indovinare per gli altri. Ad esempio, "**purpleelephantshavebigears**" è una passphrase forte che soddisfa tutti i criteri di una password forte.
+Per creare una password forte e memorabile, si consiglia di utilizzare una **passphrase**. Una passphrase è una combinazione di parole facili da ricordare, ma difficili da indovinare per gli altri. Ad esempio, "**purpleelephantshavebigears**" è una passphrase forte che soddisfa tutti i criteri di una password forte.
 
 Un altro modo per creare una password forte è utilizzare un generatore di password casuale. Molti gestori di password hanno questa funzione integrata e può essere un ottimo modo per creare una password unica e complessa da non ricordare.
 
 #### **Utilizzo di un gestore di password**
 
-I **gestori di password** sono strumenti che generano e memorizzano password complesse in modo sicuro. Inoltre, facilitano l'uso di **password uniche per ogni account**, il che è fondamentale per prevenire le violazioni dei dati. Con un gestore di password, è sufficiente ricordare una **password principale** per accedere a tutte le altre password.
+I [**gestori di password**](https://simeononsecurity.com/articles/how-to-choose-a-password-manager/) sono strumenti che generano e memorizzano password complesse in modo sicuro. Inoltre, facilitano l'uso di **password uniche per ogni account**, il che è fondamentale per prevenire le violazioni dei dati. Con un gestore di password, è sufficiente ricordare una **password principale** per accedere a tutte le altre password.
 
-Quando scegliete un gestore di password, cercatene uno con **crittografia forte** e **autenticazione a due fattori**. In questo modo le vostre password saranno protette anche se il vostro gestore di password viene violato.
+Quando scegliete un [gestore di password](https://simeononsecurity.com/articles/how-to-choose-a-password-manager/), cercatene uno con **crittografia forte** e [**autenticazione a due fattori**](https://simeononsecurity.com/articles/what-are-the-diferent-kinds-of-factors-in-mfa/). In questo modo le vostre password saranno protette anche se il vostro gestore di password viene violato.
 
 #### **Abilitazione dell'autenticazione a due fattori**
 
-**L'autenticazione a due fattori** è un ulteriore livello di sicurezza che richiede una seconda forma di identificazione, come un codice inviato al telefono o all'e-mail, prima di concedere l'accesso all'account e-mail. L'attivazione dell'autenticazione a due fattori può aiutare a prevenire l'accesso non autorizzato al vostro account, anche se la vostra password è stata compromessa.
+[**L'autenticazione a due fattori**](https://simeononsecurity.com/articles/what-are-the-diferent-kinds-of-factors-in-mfa/) è un ulteriore livello di sicurezza che richiede una seconda forma di identificazione, come un codice inviato al telefono o all'e-mail, prima di concedere l'accesso all'account e-mail. L'attivazione dell'autenticazione a due fattori può aiutare a prevenire l'accesso non autorizzato al vostro account, anche se la vostra password è stata compromessa.
 
 Molti provider di posta elettronica, come **Gmail** e **Yahoo**, offrono l'autenticazione a due fattori come opzione. Per attivare l'autenticazione a due fattori, accedere alle impostazioni dell'account e-mail e cercare le opzioni di sicurezza o di autenticazione a due fattori.
 
@@ -83,21 +83,21 @@ Seguendo questi consigli, potrete creare password forti e proteggere il vostro a
 
 ### **Identificare ed evitare le truffe di phishing**
 
-Le **truffe di phishing** sono tattiche utilizzate dai criminali informatici per indurre gli utenti a fornire informazioni sensibili, come credenziali di accesso e dati personali. Queste truffe stanno diventando sempre più sofisticate e possono essere difficili da individuare. È importante rimanere vigili e prendere le precauzioni necessarie per proteggere i propri dati personali. Ecco alcuni consigli per identificare ed evitare le truffe di phishing:
+Le [**truffe di phishing**](https://simeononsecurity.com/articles/what-is-a-common-indicator-of-a-phishing-attempt/) sono tattiche utilizzate dai criminali informatici per indurre gli utenti a fornire informazioni sensibili, come credenziali di accesso e dati personali. Queste truffe stanno diventando sempre più sofisticate e possono essere difficili da individuare. È importante rimanere vigili e prendere le precauzioni necessarie per proteggere i propri dati personali. Ecco alcuni consigli per identificare ed evitare le truffe di phishing:
 
-#### **Riconoscere le e-mail di phishing**
+#### [**Riconoscere le e-mail di phishing**](https://simeononsecurity.com/articles/how-to-identify-phishing/)
 
-**Le e-mail di phishing** sono progettate per sembrare e-mail legittime e spesso includono un senso di urgenza per cercare di ingannare il destinatario e indurlo a intraprendere un'azione immediata. Diffidate delle e-mail che:
+**Le [e-mail di phishing](https://simeononsecurity.com/articles/how-to-identify-phishing/)** sono progettate per sembrare e-mail legittime e spesso includono un senso di urgenza per cercare di ingannare il destinatario e indurlo a intraprendere un'azione immediata. Diffidate delle e-mail che:
 
 - **chiedono informazioni personali**, come credenziali di accesso o dati bancari. Le aziende legittime non chiederanno mai queste informazioni via e-mail.
 - Contengono **collegamenti o allegati sospetti**. Questi link possono portare a siti web falsi che sembrano reali, ma sono progettati per rubare le vostre informazioni.
-- Impersonare un'azienda o un individuo** che conoscete. I criminali informatici spesso utilizzano loghi e marchi di aziende note per far apparire legittime le loro e-mail.
+- **Impersonare un'azienda o un individuo** che conoscete. I criminali informatici spesso utilizzano loghi e marchi di aziende note per far apparire legittime le loro e-mail.
 
 Se ricevete un'e-mail che sospettate possa essere un tentativo di phishing, **non cliccate su alcun link e non fornite alcuna informazione personale**. Invece, **contattate direttamente l'azienda o l'individuo** per confermare la legittimità dell'e-mail.
 
 #### **Verifica dell'identità del mittente**
 
-Verificare sempre l'identità del mittente** prima di fornire informazioni personali o sensibili. È possibile contattare direttamente l'azienda o l'individuo per confermare l'invio dell'e-mail. Cercate le informazioni di contatto sul sito web ufficiale dell'azienda, piuttosto che affidarvi alle informazioni fornite nell'e-mail.
+Verificare sempre **l'identità del mittente** prima di fornire informazioni personali o sensibili. È possibile contattare direttamente l'azienda o l'individuo per confermare l'invio dell'e-mail. Cercate le informazioni di contatto sul sito web ufficiale dell'azienda, piuttosto che affidarvi alle informazioni fornite nell'e-mail.
 
 Un altro modo per verificare l'identità del mittente è osservare l'indirizzo e-mail. I criminali informatici spesso utilizzano indirizzi e-mail simili a quelli legittimi, ma con leggere variazioni. Ad esempio, possono utilizzare "support@bankofamerica1.com" invece di "support@bankofamerica.com". Controllate sempre **due volte l'indirizzo e-mail** prima di rispondere a un'e-mail.
 
