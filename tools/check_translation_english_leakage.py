@@ -1706,6 +1706,7 @@ TABLE_FIXED_NAMES = {
     "azure",
     "server 2019",
     "defender for cloud",
+    "plex media server",
     "pci dss level 1",
     "sql database database for mysql postgresql",
     "cache for redis",

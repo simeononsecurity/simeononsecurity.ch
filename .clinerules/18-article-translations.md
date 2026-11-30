@@ -816,6 +816,8 @@
   exemption. Add an exact value only after comparing its source and target row,
   confirming it is a proper product/standard/literal, and adding a regression
   fixture. Translate generic headers such as `Total certifications`.
+  Keep `Plex Media Server` as the official product name in comparison headers.
+  Localize descriptions such as `Plex Media Server Settings`.
   A standalone `Cost` cell is valid in Catalan and Romanian; the checker exempts
   only that exact word, not longer English labels such as `Cost per user`.
   `Performance` is an established French label; keep the checker exemption exact
