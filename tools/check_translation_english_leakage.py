@@ -1694,8 +1694,15 @@ def markdown_structure_differences(source: str, target: str) -> dict[str, tuple[
     return differences
 
 
-TABLE_SHARED_TERMS = {"ca": {"cost"}, "fr": {"performance"}, "ro": {"cost"}}
+TABLE_SHARED_TERMS = {
+    "ca": {"cost", "model"},
+    "fr": {"performance"},
+    "nl": {"model"},
+    "pl": {"model"},
+    "ro": {"cost", "model"},
+}
 TABLE_FIXED_NAMES = {
+    "amp for networks",
     "azure",
     "server 2019",
     "defender for cloud",

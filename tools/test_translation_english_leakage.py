@@ -1147,6 +1147,7 @@ class FencedProseTests(unittest.TestCase):
 
     def test_accepts_exact_fixed_product_names_in_table_cells(self):
         for name in (
+            "AMP for Networks",
             "Server 2019",
             "Azure",
             "Defender for Cloud",
@@ -1164,6 +1165,21 @@ class FencedProseTests(unittest.TestCase):
                 self.assertEqual(copied_english_table_cells(table, table, "de"), [])
         performance = "| Performance |\n| --- |\n"
         self.assertEqual(copied_english_table_cells(performance, performance, "fr"), [])
+
+    def test_model_table_cognate_does_not_exempt_copied_phrases(self):
+        table = "| Model | Model A | Fortinet Score | AMP for Networks Settings |\n| --- | --- | --- | --- |\n"
+        expected = [
+            "table 1, row 1, cell 2: model a",
+            "table 1, row 1, cell 3: fortinet score",
+            "table 1, row 1, cell 4: amp for networks settings",
+        ]
+        for locale in ("ca", "nl", "pl", "ro"):
+            with self.subTest(locale=locale):
+                self.assertEqual(copied_english_table_cells(table, table, locale), expected)
+        self.assertEqual(
+            copied_english_table_cells(table, table, "de"),
+            ["table 1, row 1, cell 1: model", *expected],
+        )
 
     def test_flags_a_as_a_generic_table_cell(self):
         endpoint = "| A |\n| --- |\n"

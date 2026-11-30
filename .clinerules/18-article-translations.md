@@ -396,10 +396,12 @@
   clean it again. The `--all` summary counts only sources accepted by the same
   `read_page` and `published` filter used for auditing; keep a draft fixture in
   the regression suite when changing that count.
-- The table-cell checker exempts only the exact product-name cells `Azure` and
-  `Server 2019`. Keep these fixed names when the source identifies those
-  products; translate surrounding headings and prose. Do not widen the
-  exemption to generic cells such as `server`, `capacity`, or `description`.
+- The table-cell checker exempts exact fixed names such as `Azure`,
+  `Server 2019`, and the Cisco feature `AMP for Networks`. Keep these names
+  when the source identifies the corresponding product or feature. Translate
+  surrounding headings and prose. A standalone `model` is established in
+  Catalan, Dutch, Polish, and Romanian tables; localize longer descriptive cells
+  such as `Model A` and `Fortinet Score`.
   In the OpenRouter routing example, keep endpoint IDs `A` and `B` in the table
   and formulas. The checker exempts those IDs only in a table with the
   `Illustrative endpoint` source header. A standalone `A` elsewhere remains a
