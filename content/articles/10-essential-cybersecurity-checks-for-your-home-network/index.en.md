@@ -1,7 +1,7 @@
 ---
 title: "10 Essential Cybersecurity Checks for Your Home Network"
 date: 2024-01-12
-lastmod: 2026-10-11
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: "Audit your home network with ten practical checks covering router updates, Wi-Fi encryption, DNS security, device inventory, backups, and monitoring."
@@ -17,6 +17,9 @@ coverCaption: ""
 
 Start your home network audit with the router, Wi-Fi settings, connected-device list, and update status. These ten checks help you close common access paths, protect personal data, and record changes for the next review.
 
+{{< youtube id="R1Su2VsHPeE" enable="true" title="10 Essential Cybersecurity Checks for Your Home Network #HomeNetworkSecurity #WiFiPassword" >}}
+
+[Watch on YouTube](https://www.youtube.com/watch?v=R1Su2VsHPeE)
 ### main points
 
 * Understanding the risks associated with home network security
