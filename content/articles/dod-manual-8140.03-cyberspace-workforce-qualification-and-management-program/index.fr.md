@@ -1,7 +1,7 @@
 ---
 title: "Manuel DoD 8140.03 : Programme de qualification des effectifs du cyberespace"
 date: 2023-02-15
-lastmod: 2026-11-19
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: "Découvrez le programme de qualification et de gestion des effectifs du cyberespace du DoD, présenté dans le manuel 8140.03."
@@ -44,7 +44,7 @@ Le **manuel DoD 8140.03** s’applique à de nombreuses entités du ministère d
 
 Le manuel exige que le personnel du DoD affecté à des postes liés au cyberespace respecte les qualifications et les normes de **DoDI 8140.02**. Cette instruction fournit des consignes précises pour identifier et classer les fonctions de travail dans le cyberespace.
 
-Par exemple, DoDI 8140.02 définit des fonctions comme **analyste en cybersécurité**, **professionnel de la sécurité des systèmes d’information** et **planificateur d’opérations cyber**. Ces fonctions exigent des connaissances, des compétences et des capacités spécifiques pour permettre au personnel d’accomplir efficacement ses tâches.
+Par exemple, DoDI 8140.02 définit des **fonctions de travail dans le cyberespace**, comme **analyste en cybersécurité**, **professionnel de la sécurité des systèmes d’information** et **planificateur d’opérations cyber**. Ces fonctions exigent des **connaissances**, des **compétences** et des **capacités** spécifiques pour permettre au personnel d’accomplir efficacement ses tâches.
 
 En appliquant les directives et exigences du **manuel DoD 8140.03**, le DoD veille à ce que le personnel de ses différents composants et organismes possède les qualifications et les compétences nécessaires aux activités dans le cyberespace. Cela renforce sa posture générale de cybersécurité et contribue à protéger les informations et systèmes critiques.
 
@@ -54,13 +54,13 @@ Pour plus de renseignements sur le champ d’application du **manuel DoD 8140.03
 
 La section 2 du **manuel DoD 8140.03** précise les **responsabilités** des entités chargées de gérer les effectifs du cyberespace au sein du ministère de la Défense (DoD). Elles visent à assurer la qualification et la gestion efficaces du personnel concerné. Les principales responsabilités comprennent :
 
-- Le **Chief Information Officer (CIO) du DoD** collabore avec d’autres entités et soumet à l’approbation du **Cyberspace Workforce Management Board (CWMB)** des recommandations sur l’élaboration de mesures relatives aux effectifs du cyberespace du DoD. Cette collaboration contribue à établir des mesures cohérentes pour évaluer leur compétence et leurs capacités.
+- Le **Chief Information Officer (CIO) du DoD** collabore avec d’autres entités et soumet à l’approbation du **Cyberspace Workforce Management Board (CWMB)** des **recommandations** sur l’élaboration de mesures relatives aux effectifs du cyberespace du DoD. Cette collaboration contribue à établir des mesures cohérentes pour évaluer leur compétence et leurs capacités.
 
-- L’**Under Secretary of Defense for Personnel and Readiness (USD(P&R))** assure la **supervision**, définit les orientations en matière de ressources humaines, formule des recommandations sur la **formation et l’enseignement** et désigne les systèmes de personnel permettant de recueillir des données. Cette supervision contribue à la disponibilité de personnel qualifié, de programmes de formation adaptés et d’une gestion efficace des ressources humaines.
+- L’**Under Secretary of Defense for Personnel and Readiness (USD(P&R))** assure la **supervision**, définit les **orientations en matière de ressources humaines**, formule des recommandations sur la **formation et l’enseignement** et désigne les **systèmes de personnel** permettant de recueillir des données. Cette supervision contribue à la disponibilité de personnel qualifié, de programmes de formation adaptés et d’une gestion efficace des ressources humaines.
 
 - L’**Under Secretary of Defense for Intelligence and Security (USD(I&S))** supervise le développement et la gestion des fonctions de la composante **renseignement (cyberespace)** et coordonne la collecte des données de qualification. Cela permet d’aligner ces fonctions sur les normes établies et de recueillir les données de qualification nécessaires.
 
-- Le **Bureau du secrétaire à la Défense (OSD)** et les responsables des **composants du DoD** soumettent au CWMB, pour approbation, des recommandations relatives aux politiques, procédures et processus de gestion des effectifs du cyberespace. Cette collaboration vise à établir des pratiques cohérentes de qualification et de gestion dans l’ensemble du DoD.
+- Le **Bureau du secrétaire à la Défense (OSD)** et les responsables des **composants du DoD** soumettent au CWMB, pour approbation, des recommandations relatives aux **politiques, procédures et processus** de gestion des effectifs du cyberespace. Cette collaboration vise à établir des pratiques cohérentes de qualification et de gestion dans l’ensemble du DoD.
 
 En définissant clairement ces responsabilités, le DoD favorise une approche coordonnée et efficace de la qualification et de la gestion de ses effectifs du cyberespace. Cela soutient l’élaboration de mesures communes, de programmes adaptés de formation et d’enseignement, ainsi que de politiques et procédures conformes aux objectifs du **Programme de qualification et de gestion des effectifs du cyberespace**.
 
@@ -76,7 +76,7 @@ Parmi les objectifs et procédures mis en avant figurent :
 
 - **Examen et actualisation continus des KSA :** Les KSA des effectifs du cyberespace du DoD sont **régulièrement examinées et actualisées** en fonction de l’évolution des technologies, des menaces et des pratiques recommandées. Les effectifs restent ainsi à jour et capables de répondre aux nouveaux défis du cyberespace.
 
-- **Exigences de qualification fondamentale et de résidence :** Les employés civils du DoD et les militaires affectés à des fonctions du cyberespace doivent satisfaire ces exigences dans des délais précis. Les employés civils disposent de 9 mois et les militaires de 12 mois. Cela leur permet de suivre la formation et l’enseignement nécessaires à leurs fonctions.
+- **Exigences de qualification fondamentale et de résidence :** Les employés civils du DoD et les militaires affectés à des fonctions du cyberespace doivent satisfaire **ces exigences** dans des délais précis. Les employés civils disposent de 9 mois et les militaires de 12 mois. Cela leur permet de suivre la formation et l’enseignement nécessaires à leurs fonctions.
 
 - **Gestion des exigences de qualification :** Le **Bureau du secrétaire à la Défense (OSD)** et les **composants du DoD** gèrent l’élaboration et la mise en œuvre des exigences relatives aux domaines de résidence et de CPD. Ils définissent les connaissances et compétences nécessaires pour chaque fonction, puis établissent des processus d’évaluation et de validation des qualifications.
 
@@ -98,7 +98,7 @@ Le **Programme de qualification et de gestion des effectifs du cyberespace du Do
 
 Les **domaines de qualification fondamentaux** comprennent **l’enseignement, la formation et les certifications du personnel**. Ils fournissent les connaissances et compétences de base nécessaires aux fonctions du cyberespace et permettent de développer une expertise dans des disciplines précises.
 
-Voici quelques points de la **section 3** du **manuel DoD 8140.03** (DoDM 8140.03) sur les qualifications fondamentales :
+Voici quelques **points** de la **section 3** du **manuel DoD 8140.03** (DoDM 8140.03) sur les qualifications fondamentales :
 
 - **Enseignement :** Le programme définit des **exigences en matière d’enseignement** pour les fonctions de travail dans le cyberespace. Elles peuvent inclure des diplômes ou certifications en informatique, cybersécurité ou technologies de l’information.
 
@@ -111,18 +111,18 @@ Ces domaines fondamentaux contribuent à garantir que le personnel possède les 
 #### Enseignement :
 
 - Un **diplôme d’études secondaires ou équivalent** est exigé pour toutes les **fonctions de travail dans le cyberespace du DoD**, quel que soit le niveau de compétence.
-- Les exigences d’**études supérieures** et de spécialité sont évaluées et définies pour chaque fonction, afin que la formation universitaire corresponde au poste.
+- Les exigences d’**études supérieures** et de **spécialité** sont évaluées et définies pour chaque fonction, afin que la formation universitaire corresponde au poste.
 - Dans certains cas, une **expérience professionnelle continue** dans la discipline concernée peut remplacer un diplôme officiel. Cela reconnaît la valeur de l’expérience pratique dans le cyberespace.
 - Les composants du DoD établissent des processus pour **documenter, examiner, valider et approuver les activités continues dans le cyberespace**. Le personnel sans diplôme officiel peut ainsi démontrer son expertise.
-- Pour définir les qualifications liées à l’enseignement, l’OSD et les composants du DoD sont encouragés à s’appuyer sur l’expertise et les recommandations des **Centers of Academic Excellence** du **Department of Homeland Security (DHS)** et de la **National Security Agency (NSA)**. Ces centres promeuvent l’excellence de l’enseignement en cybersécurité et apportent des conseils utiles sur les exigences éducatives.
+- Pour définir les qualifications liées à l’enseignement, l’OSD et les composants du DoD sont encouragés à s’appuyer sur l’expertise et les recommandations des **Centers of Academic Excellence du Department of Homeland Security (DHS) et de la National Security Agency (NSA)**. Ces centres promeuvent l’excellence de l’enseignement en cybersécurité et apportent des conseils utiles sur les exigences éducatives.
 
 Ces exigences garantissent que le personnel dispose des bases scolaires nécessaires à ses fonctions, qu’elles proviennent d’un diplôme ou d’une expérience professionnelle continue. L’enseignement joue un rôle essentiel dans le développement d’effectifs compétents.
 #### Formation :
 
-- Les **programmes de formation** du Programme de qualification et de gestion des effectifs du cyberespace du DoD doivent couvrir **70 %** des tâches essentielles et du contenu KSA de la fonction, au niveau de compétence concerné. La formation correspond ainsi aux responsabilités attribuées.
-- La formation approuvée doit avoir été **achevée au cours des 5 dernières années** afin que le personnel conserve des connaissances et compétences à jour. Une expérience professionnelle continue dans la discipline concernée permet toutefois de démontrer une compétence actuelle sans limite de durée.
-- L’OSD et les composants du DoD recensent les formations acceptables et leur pertinence pour les fonctions et niveaux de compétence. Ils soumettent cette liste au **Cyberspace Workforce Management Board (CWMB)** pour intégration à la matrice de qualification correspondante. Cette approbation centralisée aide à aligner la formation sur les exigences du programme.
-- **Toutes les formations externes**, qu’elles soient élaborées par le gouvernement, financées par un sponsor ou commerciales, nécessitent l’approbation préalable du CWMB.
+- Les **programmes de formation** du Programme de qualification et de gestion des effectifs du cyberespace du DoD doivent couvrir **70 %** des **tâches essentielles et du contenu KSA** de la fonction, au niveau de compétence concerné. La formation correspond ainsi aux responsabilités attribuées.
+- La formation approuvée doit avoir été **achevée au cours des 5 dernières années** afin que le personnel conserve des connaissances et compétences à jour. Une **expérience professionnelle continue** dans la discipline concernée permet toutefois de démontrer une compétence actuelle sans limite de durée.
+- L’OSD et les composants du DoD recensent **les formations acceptables et leur pertinence** pour les fonctions et niveaux de compétence. Ils soumettent cette liste au **Cyberspace Workforce Management Board (CWMB)** pour intégration à la matrice de qualification correspondante. Cette approbation centralisée aide à aligner la formation sur les exigences du programme.
+- **Toutes les formations externes**, qu’elles soient élaborées par le gouvernement, financées par un sponsor ou commerciales, **nécessitent l’approbation préalable du CWMB**.
 
 Ces règles de formation aident le personnel à acquérir les connaissances et compétences nécessaires à ses fonctions du cyberespace. L’apprentissage continu et les formations actualisées maintiennent sa compétence.
 
@@ -156,7 +156,7 @@ Ces systèmes d’information aident le DoD à prendre des décisions éclairée
 
 ## Conclusion
 
-Le **Programme de qualification et de gestion des effectifs du cyberespace du DoD** vise à développer et à maintenir des effectifs compétents et qualifiés, capables de collaborer efficacement avec les combattants, les entreprises et les responsables des systèmes de mission. Il définit les qualifications de chaque **fonction du DCWF** à plusieurs niveaux de compétence.
+Le **Programme de qualification et de gestion des effectifs du cyberespace du DoD** vise à développer et à maintenir des **effectifs compétents et qualifiés**, capables de collaborer efficacement avec les combattants, les entreprises et les responsables des systèmes de mission. Il définit les qualifications de chaque **fonction du DCWF** à plusieurs niveaux de compétence.
 
 Le programme comprend des exigences **fondamentales, de résidence et de développement professionnel continu (CPD)** pour assurer le développement continu des effectifs du cyberespace. Les domaines fondamentaux couvrent **l’enseignement, la formation et les certifications du personnel**, afin que chacun acquière les connaissances et compétences nécessaires à ses fonctions.
 
@@ -166,4 +166,4 @@ En établissant des exigences de qualification et des normes de performance, le 
 
 Le programme souligne aussi l’importance de la **formation continue et du développement professionnel** pour tenir le personnel informé des tendances, technologies et menaces émergentes. Cet apprentissage lui permet de s’adapter aux défis et de conserver une approche proactive de la cybersécurité.
 
-Le **Programme de qualification et de gestion des effectifs du cyberespace du DoD** fournit un cadre pour doter le DoD d’effectifs capables de défendre et de sécuriser ses systèmes d’information et ses réseaux. En promouvant les normes de qualification et le développement professionnel, il renforce la cybersécurité du DoD dans un environnement de menaces en constante évolution.
+Le **Programme de qualification et de gestion des effectifs du cyberespace du DoD** fournit un cadre pour doter le DoD d’**effectifs capables** de défendre et de sécuriser ses systèmes d’information et ses réseaux. En promouvant les normes de qualification et le développement professionnel, il renforce la cybersécurité du DoD dans un environnement de menaces en constante évolution.

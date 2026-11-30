@@ -8,6 +8,7 @@ tags: ["Praktyki bezpiecznego kodowania", "Tworzenie stron internetowych", "Kraj
 cover: "/img/cover/A_cartoon_developer_standing_confidently_in_front_of_a_shield.webp"
 coverAlt: "Deweloper z kreskówki stoi pewnie przed tarczą z symbolem kłódki, trzymając laptopa."
 coverCaption: ""
+lastmod: 2026-11-29
 ---
 
 W dzisiejszej erze cyfrowej tworzenie stron internetowych jest szybko rozwijającą się dziedziną. Strony internetowe i aplikacje są istotnym elementem firm i organizacji, w związku z czym **bezpieczeństwo** ma ogromne znaczenie. W tym przewodniku dla początkujących omówimy kilka podstawowych **bezpiecznych praktyk kodowania**, których należy przestrzegać podczas tworzenia stron internetowych. Pod koniec tego artykułu będziesz miał solidne zrozumienie, jak tworzyć bezpieczne aplikacje internetowe i zmniejszyć ryzyko cyberataków.
@@ -22,28 +23,28 @@ Niektóre typowe rodzaje cyberataków obejmują:
 
 - **Ataki typu SQL injection**: Atakujący wykorzystują SQL injection, aby uzyskać dostęp do poufnych danych z baz danych. Atakowi temu można zapobiec poprzez walidację danych wprowadzanych przez użytkownika i używanie sparametryzowanych zapytań.
 - **Scripting cross-site (XSS)**: Atakujący wstrzykują złośliwe skrypty na strony internetowe w celu kradzieży danych użytkownika lub przejęcia jego sesji. Atakowi temu można zapobiec poprzez oczyszczanie danych wejściowych użytkownika i kodowanie danych wyjściowych.
-- Fałszowanie żądań CSRF (cross-site request forgery)**: Atakujący nakłaniają użytkowników do wykonywania niepożądanych działań w aplikacji internetowej. Atakowi temu można zapobiec, stosując tokeny anty-CSRF i weryfikując pochodzenie żądania.
+- **Fałszowanie żądań między witrynami (CSRF)**: Atakujący nakłaniają użytkowników do wykonywania niepożądanych działań w aplikacji internetowej. Atakowi temu można zapobiec, stosując tokeny anty-CSRF i weryfikując pochodzenie żądania.
 
 ### OWASP Top Ten
 
 Organizacja **Open Web Application Security Project (OWASP)** publikuje listę dziesięciu najbardziej krytycznych zagrożeń dla bezpieczeństwa aplikacji internetowych. Obejmują one:
 
-1. [**Injection flaws**](https://owasp.org/www-community/Injection_Flaws)
-2. [**Broken authentication and session management**](https://owasp.org/www-project-top-ten/2017/A2_2017-Broken_Authentication.html)
-3. [**Cross-site scripting (XSS)**](https://owasp.org/www-project-top-ten/2017/A7_2017-Cross-Site_Scripting_(XSS).html)
-4. [**Broken access controls**](https://owasp.org/www-project-top-ten/2017/A5_2017-Broken_Access_Control.html)
-5. [**Security misconfigurations**](https://owasp.org/www-project-top-ten/2017/A6_2017-Security_Misconfiguration.html)
-6. [**Insecure cryptographic storage**](https://owasp.deteact.com/cheat/cheatsheets/Cryptographic_Storage_Cheat_Sheet.html)
-7. [**Insufficient transport layer protection**](https://owasp.org/www-project-mobile-top-10/2014-risks/m3-insufficient-transport-layer-protection)
-8. [**Improper error handling**](https://owasp.org/www-community/Improper_Error_Handling)
-9. [**Insecure communication between components**](https://owasp.org/www-project-mobile-top-10/2016-risks/m3-insecure-communication)
-10. [**Poor code quality**](https://owasp.org/www-project-mobile-top-10/2016-risks/m7-client-code-quality)
+1. [**Błędy wstrzykiwania**](https://owasp.org/www-community/Injection_Flaws)
+2. [**Błędne uwierzytelnianie i zarządzanie sesją**](https://owasp.org/www-project-top-ten/2017/A2_2017-Broken_Authentication.html)
+3. [**Ataki typu cross-site scripting (XSS)**](https://owasp.org/www-project-top-ten/2017/A7_2017-Cross-Site_Scripting_(XSS).html)
+4. [**Nieprawidłowa kontrola dostępu**](https://owasp.org/www-project-top-ten/2017/A5_2017-Broken_Access_Control.html)
+5. [**Błędne konfiguracje zabezpieczeń**](https://owasp.org/www-project-top-ten/2017/A6_2017-Security_Misconfiguration.html)
+6. [**Niebezpieczne przechowywanie danych kryptograficznych**](https://owasp.deteact.com/cheat/cheatsheets/Cryptographic_Storage_Cheat_Sheet.html)
+7. [**Niewystarczająca ochrona warstwy transportowej**](https://owasp.org/www-project-mobile-top-10/2014-risks/m3-insufficient-transport-layer-protection)
+8. [**Nieprawidłowa obsługa błędów**](https://owasp.org/www-community/Improper_Error_Handling)
+9. [**Niezabezpieczona komunikacja między komponentami**](https://owasp.org/www-project-mobile-top-10/2016-risks/m3-insecure-communication)
+10. [**Niska jakość kodu**](https://owasp.org/www-project-mobile-top-10/2016-risks/m7-client-code-quality)
 
 ## Najlepsze praktyki
 
 ### Korzystanie z bezpiecznego cyklu życia programu (SDLC)
 
-A [**Secure Development Lifecycle (SDLC)**](https://en.wikipedia.org/wiki/Systems_development_life_cycle) to zestaw procesów, które integrują bezpieczeństwo z procesem rozwoju. Pomaga to zidentyfikować i złagodzić zagrożenia bezpieczeństwa na wczesnym etapie cyklu rozwoju. SDLC obejmuje następujące fazy:
+A [**Bezpieczny cykl życia oprogramowania (SDLC)**](https://en.wikipedia.org/wiki/Systems_development_life_cycle) to zestaw procesów, które integrują bezpieczeństwo z procesem rozwoju. Pomaga to zidentyfikować i złagodzić zagrożenia bezpieczeństwa na wczesnym etapie cyklu rozwoju. SDLC obejmuje następujące fazy:
 
 1. **Planowanie**.
 2. **Zbieranie wymagań**
@@ -75,4 +76,4 @@ Podsumowując, bezpieczeństwo aplikacji internetowych ma kluczowe znaczenie, a 
 
 ## Referencje
 
-- OWASP Top Ten Project. (n.d.). Retrieved February 28, 2023, from https://owasp.org/Top10/
+- OWASP Top Ten Project. (b.d.). Dostęp: 28 lutego 2023 r., https://owasp.org/Top10/

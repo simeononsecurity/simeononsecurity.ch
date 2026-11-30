@@ -1030,6 +1030,19 @@ class FencedProseTests(unittest.TestCase):
             ["table 1, row 1, cell 2: mean prefix reuse per trial"],
         )
 
+    def test_accepts_exact_historical_mcse_tracks_but_flags_generic_table_labels(self):
+        table = (
+            "| Credential | Track |\n"
+            "| --- | --- |\n"
+            "| Microsoft MCSE | Cloud Platform and Infrastructure, Data Management and Analytics |\n"
+            "| General note | Total certifications |\n"
+        )
+
+        self.assertEqual(
+            copied_english_table_cells(table, table, "pa"),
+            ["table 1, row 3, cell 2: total certifications"],
+        )
+
     def test_flags_descriptive_table_cells_without_stopwords(self):
         table = "| Average latency |\n| --- |\n| 42 ms |\n"
         self.assertEqual(
@@ -1134,6 +1147,7 @@ class FencedProseTests(unittest.TestCase):
 
     def test_accepts_exact_fixed_product_names_in_table_cells(self):
         for name in (
+            "AMP for Networks",
             "Server 2019",
             "Azure",
             "Defender for Cloud",
@@ -1151,6 +1165,29 @@ class FencedProseTests(unittest.TestCase):
                 self.assertEqual(copied_english_table_cells(table, table, "de"), [])
         performance = "| Performance |\n| --- |\n"
         self.assertEqual(copied_english_table_cells(performance, performance, "fr"), [])
+
+    def test_plex_table_name_does_not_exempt_copied_descriptions(self):
+        source = "| Feature | Plex Media Server | Plex Media Server Settings |\n| --- | --- | --- |\n"
+        target = source.replace("Feature", "Funktion")
+        self.assertEqual(
+            copied_english_table_cells(source, target, "de"),
+            ["table 1, row 1, cell 3: plex media server settings"],
+        )
+
+    def test_model_table_cognate_does_not_exempt_copied_phrases(self):
+        table = "| Model | Model A | Fortinet Score | AMP for Networks Settings |\n| --- | --- | --- | --- |\n"
+        expected = [
+            "table 1, row 1, cell 2: model a",
+            "table 1, row 1, cell 3: fortinet score",
+            "table 1, row 1, cell 4: amp for networks settings",
+        ]
+        for locale in ("ca", "nl", "pl", "ro"):
+            with self.subTest(locale=locale):
+                self.assertEqual(copied_english_table_cells(table, table, locale), expected)
+        self.assertEqual(
+            copied_english_table_cells(table, table, "de"),
+            ["table 1, row 1, cell 1: model", *expected],
+        )
 
     def test_flags_a_as_a_generic_table_cell(self):
         endpoint = "| A |\n| --- |\n"
@@ -1294,6 +1331,23 @@ class FencedProseTests(unittest.TestCase):
             "a păstrat rezultatele, a salvat raportul pentru administrator."
         )
         self.assertEqual(high_confidence_english_paragraphs(romanian, "ro"), [])
+
+    def test_high_confidence_gate_preserves_italian_apostrophes(self):
+        for apostrophe in ("'", "’"):
+            with self.subTest(apostrophe=apostrophe):
+                pricing = (
+                    "**Prezzi (2026)**:\n"
+                    f"- **Individuale**: $36 all{apostrophe}anno\n"
+                    f"- **Famiglie**: $60 all{apostrophe}anno (5 utenti)\n"
+                    f"- **Aziende**: $96 per utente all{apostrophe}anno"
+                )
+                self.assertEqual(high_confidence_english_paragraphs(pricing, "it"), [])
+
+        english = (
+            "The annual subscription is available for all customers who have an "
+            "account, and the provider handles the payment at the end of the year."
+        )
+        self.assertEqual(high_confidence_english_paragraphs(english, "it"), [normalize(english)])
 
     def test_high_confidence_gate_strips_link_labels_but_keeps_english_sentence(self):
         mixed = (
@@ -2750,6 +2804,30 @@ class FencedProseTests(unittest.TestCase):
         self.assertEqual(len(findings), 1)
         self.assertIn("Enable two-factor authentication", findings[0])
 
+    def test_dutch_factor_cognate_does_not_flag_a_translated_internal_link(self):
+        with TemporaryDirectory() as temporary_directory:
+            articles = Path(temporary_directory) / "articles"
+            sibling = articles / "two-factor-authentication"
+            sibling.mkdir(parents=True)
+            (sibling / "index.nl.md").write_text(
+                "---\ntitle: 'Twee-factor-authenticatie'\n---\n", encoding="utf-8"
+            )
+            url = "https://simeononsecurity.com/articles/two-factor-authentication/"
+            source = f"See [Two-factor authentication]({url})."
+            translated = f"Lees [Twee-factor-authenticatie]({url})."
+            english_fallback = f"Lees [Two-factor authentication]({url})."
+
+            with patch("check_translation_english_leakage.ARTICLES", articles):
+                translated_findings = copied_english_internal_link_labels(
+                    source, translated, "nl"
+                )
+                fallback_findings = copied_english_internal_link_labels(
+                    source, english_fallback, "nl"
+                )
+
+        self.assertEqual(translated_findings, [])
+        self.assertEqual(len(fallback_findings), 1)
+
     def test_strict_gate_blocks_copied_internal_link_label(self):
         with TemporaryDirectory() as temporary_directory:
             root = Path(temporary_directory).resolve()
@@ -3740,6 +3818,34 @@ print('She said "Continue before saving"')
         self.assertIn("Relevant context", findings)
         self.assertEqual(copied_english_mixed_phrases(source, target, "fr"), [])
 
+    def test_ignores_mixed_phrase_fragments_inside_exact_dod_titles(self):
+        source = (
+            "**Office of the Chairman of the Joint Chiefs of Staff (CJCS)** oversees readiness.\n"
+            "**Under Secretary of Defense for Personnel and Readiness (USD(P&R))** provides guidance.\n"
+            "**Under Secretary of Defense for Intelligence and Security (USD(I&S))** coordinates standards."
+        )
+        target = (
+            "**Office of the Chairman of the Joint Chiefs of Staff (CJCS)** يشرف على الجاهزية.\n"
+            "**Under Secretary of Defense for Personnel and Readiness (USD(P&R))** يقدم التوجيهات.\n"
+            "**Under Secretary of Defense for Intelligence and Security (USD(I&S))** ينسق المعايير."
+        )
+
+        self.assertEqual(copied_english_mixed_phrases(source, target, "ar"), [])
+
+    def test_still_flags_copied_prose_near_an_exact_dod_title(self):
+        source = (
+            "**Under Secretary of Defense for Intelligence and Security (USD(I&S))** oversees standards.\n"
+            "Please review the network security policy carefully."
+        )
+        target = (
+            "**Under Secretary of Defense for Intelligence and Security (USD(I&S))** يشرف على المعايير.\n"
+            "Please review the network security policy carefully."
+        )
+
+        findings = copied_english_mixed_phrases(source, target, "ar")
+
+        self.assertTrue(any("Please review" in finding for finding in findings))
+
     def test_strict_gate_blocks_generic_technical_descriptors(self):
         with TemporaryDirectory() as temporary_directory:
             bundle = Path(temporary_directory).resolve() / "candidate"
@@ -3828,6 +3934,41 @@ print('She said "Continue before saving"')
         self.assertTrue(
             any("high_density_copied_english_mixed_phrases" in row["reasons"] for row in rows)
         )
+
+    def test_chinese_workforce_screen_keeps_official_name_and_url(self):
+        source = "The workforce uses the DoD Cyberspace Workforce Framework."
+        self.assertEqual(
+            copied_english_generic_terms(source, "该 workforce 使用这一框架。", "zh"),
+            ["workforce"],
+        )
+        self.assertEqual(
+            copied_english_generic_terms(
+                source,
+                "该人员队伍使用 DoD Cyberspace Workforce Framework。"
+                "[研究](https://example.com/workforce-study)",
+                "zh",
+            ),
+            [],
+        )
+
+    def test_chinese_workforce_screen_checks_reader_facing_metadata(self):
+        with TemporaryDirectory() as directory:
+            bundle = Path(directory)
+            source = bundle / "index.en.md"
+            source.write_text(
+                '---\ntitle: "Personnel program"\ntags: ["cybersecurity workforce"]\n'
+                '---\n\nThe program sets qualifications.\n',
+                encoding="utf-8",
+            )
+            target = bundle / "index.zh.md"
+            target.write_text(
+                '---\ntitle: "人员计划"\ntags: ["网络安全 workforce"]\n'
+                '---\n\n该计划规定了资格要求。\n',
+                encoding="utf-8",
+            )
+            row = audit_bundle(source, ["zh"])[0]
+            self.assertIn("copied_english_generic_term", row["reasons"].split(";"))
+            self.assertEqual(row["copied_english_generic_terms"], "workforce")
 
     def test_generic_descriptor_screen_catches_hardware_controller(self):
         self.assertEqual(

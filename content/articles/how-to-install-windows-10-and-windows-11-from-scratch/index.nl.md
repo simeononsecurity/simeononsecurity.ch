@@ -1,6 +1,7 @@
 ---
 title: "Een schone Windows ISO downloaden en vanaf nul installeren"
 date: 2023-02-20
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: "Leer hoe je een schoon Windows ISO-bestand downloadt en Windows vanaf nul installeert met deze stap-voor-stap gids."
@@ -101,7 +102,79 @@ Vervolgens wordt u gevraagd de partitie te selecteren waarop u Windows wilt inst
 
 Zodra de installatie is voltooid, start Windows opnieuw op en wordt u gevraagd uw gebruikersaccount in te stellen.
 
+## Actuele controles voor een schone installatie
+
+Microsoft publiceert de actuele downloadopties voor Windows 11 op de [downloadpagina voor Windows 11-software](https://www.microsoft.com/en-us/software-download/windows11). Op 10 oktober 2026 vermeldt de pagina Windows 11 2026 Update, versie 26H2. De [Windows 10 ISO-pagina](https://www.microsoft.com/en-us/software-download/windows10iso) biedt nog steeds media voor Windows 10 22H2.
+
+De ondersteuning voor Windows 10 eindigde op 14 oktober 2025. Microsoft levert geen gratis functie-updates of beveiligingscorrecties meer voor Windows 10. Kies Windows 11 voor een nieuwe installatie als de hardware aan de eisen voldoet. Gebruik Windows 10 bij een specifieke compatibiliteitsbehoefte en raadpleeg de [informatie over het einde van Windows 10-ondersteuning](https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/windows-10-support-has-ended-on-october-14-2025) en de optie Consumer Extended Security Updates (ESU).
+
+| Controle | Windows 10 | Windows 11 |
+|---|---|---|
+| Architectuur | 32-bits of 64-bits media, passend bij de CPU | 64-bits CPU vereist |
+| Firmware | Controleer de eisen van de apparaatfabrikant | Geschikt voor UEFI en Secure Boot |
+| Vertrouwde hardware | Eisen voor Windows 10 verschillen per apparaat | TPM 2.0 vereist |
+| Ondersteuning op 10 oktober 2026 | Beëindigd, beperkte ESU-opties | Huidige releasepagina vermeldt versie 26H2 |
+
+Controleer het volgende voordat je de schijf wist:
+
+1. Maak een back-up van bestanden, browserexports, herstelsleutels en applicatielicenties. Een aangepaste installatie bewaart de oude Windows-installatie niet wanneer je de partities verwijdert.
+2. Bevestig de doelschijf en noteer de grootte. Koppel andere schijven zo mogelijk los om de kans op selectie van de verkeerde schijf te verkleinen.
+3. Controleer voor Windows 11 UEFI-firmware, Secure Boot-ondersteuning, TPM 2.0, ten minste 4 GB geheugen en ten minste 64 GB opslag. Zie de [Windows 11-vereisten](https://learn.microsoft.com/en-us/windows/whats-new/windows-11-requirements).
+4. Maak het USB-installatiemedium met officiële Microsoft-media. Downloadspiegels van derden voegen een risico voor de integriteit van de bron toe.
+5. Vergelijk een rechtstreeks gedownloade ISO met de betrouwbare SHA-256-waarde van dezelfde uitgever. Voer dit uit in PowerShell:
+
+```powershell
+Get-FileHash .\Win.iso -Algorithm SHA256
+```
+
+De ISO-pagina’s van Microsoft tonen SHA-256-waarden nadat je de editie en taal kiest. Vergelijk de waarde voor de exacte architectuur, taal en release van je download. Een hash bevestigt dat het bestand overeenkomt met de gepubliceerde waarde. Zonder een betrouwbare uitgeverswaarde bewijst de hash niet dat het bestand authentiek is.
+
+Installeer na de installatie firmware- en netwerkdrivers van de apparaatfabrikant, voer Windows Update uit totdat er geen updates meer verschijnen, controleer of Microsoft Defender actief is en schakel BitLocker in als de editie en hardware dit ondersteunen. Bewaar de herstelsleutel op een aparte, beveiligde plek. Microsoft beschrijft opties voor een schone installatie en herstel ook in [Windows opnieuw installeren met installatiemedia](https://support.microsoft.com/en-us/windows/deployment/install-upgrade/reinstall-windows-with-the-installation-media).
+
+### Controleer UEFI, Secure Boot en TPM
+
+Voer op een bestaande Windows-installatie `msinfo32` uit. Controleer of `BIOS Mode` (BIOS-modus) `UEFI` vermeldt en `Secure Boot State` (Secure Boot-status) `On` (aan). Voer `tpm.msc` uit en bevestig dat de beveiligingsprocessor specificatieversie 2.0 meldt. Microsoft noemt UEFI, Secure Boot-ondersteuning en TPM 2.0 als minimumvereisten voor Windows 11.
+
+Gebruik de firmware de Legacy- of CSM-modus, wijzig de instelling dan niet zonder back-up. Een wijziging kan ervoor zorgen dat de huidige installatie niet meer opstart. Kies voor een schone installatie van Windows 11 in het opstartmenu de USB-vermelding die begint met `UEFI:`. Moet Secure Boot tijdens de installatie tijdelijk uit, volg dan de instructies van de apparaatfabrikant en schakel Secure Boot na afloop weer in.
+
+### Kies de installatiemethode
+
+De Windows 11-downloadpagina biedt Installation Assistant, Media Creation Tool en een x64-ISO met meerdere edities. Kies Media Creation Tool voor een eenvoudige USB-installer. Kies de ISO als je het bestand wilt opslaan, met Rufus media wilt maken of een kopie voor een virtuele machine wilt bewaren. De productcode of digitale licentie kiest de bijbehorende editie uit de ISO met meerdere edities.
+
+De Windows 10-pagina biedt Media Creation Tool en een directe ISO-pagina. De Windows 11 Media Creation Tool maakt x64-media, geen Arm64-media. Gebruik de Arm64-downloadoptie op Microsofts Windows 11-pagina voor een geschikt Arm-apparaat.
+
+Vraagt Rufus of een ander USB-schrijfprogramma om een partitieschema, kies dan GPT en UEFI voor een modern Windows 11-systeem. Controleer het USB-doel voordat je begint. Het schrijfproces wist de geselecteerde USB-schijf.
+
+### Activering en editie afstemmen
+
+Voor Windows-activering heb je een digitale licentie of productcode van 25 tekens nodig. Kies bij een herinstallatie op een apparaat met digitale licentie `I don't have a product key` (Ik heb geen productcode). Installeer dezelfde editie als die van de bestaande licentie, zoals Home of Pro. Een andere editie vereist een eigen geldige licentie of productcode. Controleer na de installatie de activering in `Settings > System > Activation` op Windows 11 of `Settings > Update & Security > Activation` op Windows 10. Zie Microsofts informatie over [Windows activeren](https://support.microsoft.com/en-us/windows/activation/activate-windows).
+
+Windows 11 Home vereist internettoegang en een Microsoft-account tijdens de eerste configuratie. Bereid de accounttoegang voor. Een nieuw apparaat zonder digitale licentie heeft een geldige productcode of een na installatie gekochte licentie nodig.
+
+### Beveilig de eerste start
+
+Voer deze controles uit voordat je gewone applicaties installeert:
+
+1. Voer Windows Update uit, start opnieuw op en controleer opnieuw totdat er geen updates meer verschijnen.
+2. Installeer firmware-, chipset-, opslag-, grafische en netwerkdrivers van de computer- of moederbordfabrikant.
+3. Open Windows Security. Controleer Virus & threat protection, Firewall & network protection en App & browser control. Raadpleeg Microsofts [informatie over apparaatbeveiliging](https://support.microsoft.com/en-us/windows/security/windows-security/device-security-in-the-windows-security-app).
+4. Controleer in Device security de status van Secure Boot en de beveiligingsprocessor. Schakel Memory integrity in nadat je op incompatibele drivers hebt gecontroleerd.
+5. Schakel Device Encryption of BitLocker in als de editie en hardware dit ondersteunen. Device Encryption is beschikbaar in meer edities, waaronder sommige Windows Home-apparaten. BitLocker Drive Encryption is beschikbaar in Pro, Enterprise en Education. Bewaar de herstelsleutel buiten de computer en controleer de locatie met Microsofts [informatie over de BitLocker-herstelsleutel](https://support.microsoft.com/en-us/windows/security/encryption/find-your-bitlocker-recovery-key).
+6. Gebruik een standaardaccount voor dagelijks werk als het apparaat aparte beheerderstoegang ondersteunt. Gebruik beheerderstoegang voor software-installaties en systeemwijzigingen.
+7. Installeer applicaties via bronnen van de fabrikant of Microsoft. Verwijder ongebruikte fabrikantprogramma’s en browserextensies. Schakel updatefuncties in applicaties in als die beschikbaar zijn.
+
+Raadpleeg voor beheerde apparaten Microsofts [Windows-beveiligingsdocumentatie](https://learn.microsoft.com/en-us/windows/security/) en pas de juiste beveiligingsbasislijn toe nadat je die met zakelijke applicaties hebt getest.
+
+## Veelvoorkomende problemen
+
+| Probleem | Actie |
+|---|---|
+| USB verschijnt niet | Open het eenmalige opstartmenu, kies de USB-vermelding die met `UEFI:` begint en raadpleeg de firmware-instructies van de fabrikant. |
+| Windows 11 weigert het apparaat | Controleer CPU, UEFI-modus, Secure Boot, TPM 2.0, geheugen en opslag. Omzeil de eisen niet op een apparaat dat Microsoft-ondersteuning en updates moet krijgen. |
+| Activering mislukt | Maak verbinding met internet, meld je aan met het account dat aan de digitale licentie is gekoppeld en controleer of de geïnstalleerde editie overeenkomt met de licentie. |
+| SHA-256-waarden verschillen | Gebruik de ISO niet. Download die opnieuw via de Microsoft ISO-pagina en vergelijk de waarde voor de exacte taal, architectuur en release. |
+| Windows heeft na installatie geen netwerk | Download op een ander apparaat de netwerkdriver van de computer- of moederbordfabrikant en installeer die vanaf verwijderbare media. |
+
 ## Conclusie
 
-Een schone Windows ISO downloaden en Windows vanaf nul installeren lijkt misschien ontmoedigend, maar het is een eenvoudig proces dat iedereen kan doen. Door de stappen in deze gids te volgen, kunt u ervoor zorgen dat u een schone Windows
-
+Een schone Windows-ISO downloaden en Windows vanaf nul installeren lijkt misschien lastig, maar iedereen kan de stappen uitvoeren. Met deze gids krijg je een schone Windows-installatie, een geactiveerd systeem en een veiligere eerste start. Gebruik officiële Microsoft-media, stem licentie en editie op elkaar af, controleer de ISO en bescherm de herstelsleutel voordat je de schijf wist.

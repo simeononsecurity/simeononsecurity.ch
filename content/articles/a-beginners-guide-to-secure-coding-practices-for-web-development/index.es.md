@@ -8,6 +8,7 @@ tags: ["Prácticas de codificación seguras", "Desarrollo web", "Panorama de la 
 cover: "/img/cover/A_cartoon_developer_standing_confidently_in_front_of_a_shield.webp"
 coverAlt: "Un desarrollador de dibujos animados de pie y con confianza delante de un escudo con el símbolo de un candado mientras sostiene un ordenador portátil."
 coverCaption: ""
+lastmod: 2026-11-29
 ---
 
 En la era digital actual, el desarrollo web es un campo en rápido crecimiento. Los sitios web y las aplicaciones son un componente vital de las empresas y organizaciones, y como tal, la **seguridad** es de suma importancia. En esta guía para principiantes, exploraremos algunas **prácticas de codificación seguras** esenciales a seguir en el desarrollo web. Al final de este artículo, usted tendrá una sólida comprensión de cómo construir aplicaciones web seguras y reducir el riesgo de ataques cibernéticos.
@@ -21,41 +22,41 @@ Antes de profundizar en las prácticas de codificación segura, es importante te
 Algunos tipos comunes de ciberataques incluyen:
 
 - **Ataques de inyección SQL**: Los atacantes utilizan la inyección SQL para acceder a datos sensibles de las bases de datos. Este ataque puede prevenirse validando la entrada del usuario y utilizando consultas parametrizadas.
-- Secuencias de comandos en sitios cruzados (XSS)**: Los atacantes inyectan scripts maliciosos en las páginas web para robar datos de los usuarios o secuestrar sus sesiones. Este ataque puede evitarse desinfectando la entrada del usuario y codificando la salida.
-- Falsificación de petición en sitios cruzados (CSRF)**: Los atacantes engañan a los usuarios para que ejecuten acciones no deseadas en una aplicación web. Este ataque puede prevenirse utilizando tokens anti-CSRF y validando el origen de la petición.
+- **Secuencias de comandos en sitios cruzados (XSS)**: Los atacantes inyectan scripts maliciosos en las páginas web para robar datos de los usuarios o secuestrar sus sesiones. Este ataque puede evitarse desinfectando la entrada del usuario y codificando la salida.
+- **Falsificación de petición en sitios cruzados (CSRF)**: Los atacantes engañan a los usuarios para que ejecuten acciones no deseadas en una aplicación web. Este ataque puede prevenirse utilizando tokens anti-CSRF y validando el origen de la petición.
 
 ### OWASP Top Ten
 
 El **Open Web Application Security Project (OWASP)** publica una lista de los diez riesgos más críticos para la seguridad de las aplicaciones web. Estos incluyen:
 
-1. [**Injection flaws**](https://owasp.org/www-community/Injection_Flaws)
-2. [**Broken authentication and session management**](https://owasp.org/www-project-top-ten/2017/A2_2017-Broken_Authentication.html)
-3. [**Cross-site scripting (XSS)**](https://owasp.org/www-project-top-ten/2017/A7_2017-Cross-Site_Scripting_(XSS).html)
-4. [**Broken access controls**](https://owasp.org/www-project-top-ten/2017/A5_2017-Broken_Access_Control.html)
-5. [**Security misconfigurations**](https://owasp.org/www-project-top-ten/2017/A6_2017-Security_Misconfiguration.html)
-6. [**Insecure cryptographic storage**](https://owasp.deteact.com/cheat/cheatsheets/Cryptographic_Storage_Cheat_Sheet.html)
-7. [**Insufficient transport layer protection**](https://owasp.org/www-project-mobile-top-10/2014-risks/m3-insufficient-transport-layer-protection)
-8. [**Improper error handling**](https://owasp.org/www-community/Improper_Error_Handling)
-9. [**Insecure communication between components**](https://owasp.org/www-project-mobile-top-10/2016-risks/m3-insecure-communication)
-10. [**Poor code quality**](https://owasp.org/www-project-mobile-top-10/2016-risks/m7-client-code-quality)
+1. [**Fallos de inyección**](https://owasp.org/www-community/Injection_Flaws)
+2. [**Fallos de autenticación y gestión de sesiones**](https://owasp.org/www-project-top-ten/2017/A2_2017-Broken_Authentication.html)
+3. [**Secuencias de comandos entre sitios (XSS)**](https://owasp.org/www-project-top-ten/2017/A7_2017-Cross-Site_Scripting_(XSS).html)
+4. [**Controles de acceso defectuosos**](https://owasp.org/www-project-top-ten/2017/A5_2017-Broken_Access_Control.html)
+5. [**Configuraciones de seguridad incorrectas**](https://owasp.org/www-project-top-ten/2017/A6_2017-Security_Misconfiguration.html)
+6. [**Almacenamiento criptográfico inseguro**](https://owasp.deteact.com/cheat/cheatsheets/Cryptographic_Storage_Cheat_Sheet.html)
+7. [**Protección insuficiente de la capa de transporte**](https://owasp.org/www-project-mobile-top-10/2014-risks/m3-insufficient-transport-layer-protection)
+8. [**Manejo incorrecto de errores**](https://owasp.org/www-community/Improper_Error_Handling)
+9. [**Comunicación insegura entre componentes**](https://owasp.org/www-project-mobile-top-10/2016-risks/m3-insecure-communication)
+10. [**Calidad deficiente del código**](https://owasp.org/www-project-mobile-top-10/2016-risks/m7-client-code-quality)
 
 ## Mejores prácticas
 
 ### Utilizar un ciclo de vida de desarrollo seguro (SDLC)
 
-A [**Secure Development Lifecycle (SDLC)**](https://en.wikipedia.org/wiki/Systems_development_life_cycle) es un conjunto de procesos que integra la seguridad en el proceso de desarrollo. Esto ayuda a identificar y mitigar los riesgos de seguridad en una fase temprana del ciclo de desarrollo. Un SDLC incluye las siguientes fases:
+A [**Ciclo de vida de desarrollo seguro (SDLC)**](https://en.wikipedia.org/wiki/Systems_development_life_cycle) es un conjunto de procesos que integra la seguridad en el proceso de desarrollo. Esto ayuda a identificar y mitigar los riesgos de seguridad en una fase temprana del ciclo de desarrollo. Un SDLC incluye las siguientes fases:
 
 1. **Planificación**
-2. **Recopilación de requisitos
-3. **3. Diseño
-4. **Implementación
-5. **5. Pruebas
-6. **Despliegue
-7. **Mantenimiento
+2. **Recopilación de requisitos**
+3. **Diseño**
+4. **Implementación**
+5. **Pruebas**
+6. **Despliegue**
+7. **Mantenimiento**
 
 ### Validar Entrada y Escape de Salida
 
-**La validación de la entrada es el proceso de comprobación de la entrada del usuario para asegurar que se ajusta a los formatos y valores de datos esperados. **El escape de salida** es el proceso de codificar los datos para evitar que sean interpretados como código. La validación correcta de la entrada y el escape de la salida pueden evitar inyecciones SQL, XSS y otros tipos de ataques.
+**La validación de la entrada** es el proceso de comprobación de la entrada del usuario para asegurar que se ajusta a los formatos y valores de datos esperados. **El escape de salida** es el proceso de codificar los datos para evitar que sean interpretados como código. La validación correcta de la entrada y el escape de la salida pueden evitar inyecciones SQL, XSS y otros tipos de ataques.
 
 ### Utilizar protocolos de comunicación seguros
 

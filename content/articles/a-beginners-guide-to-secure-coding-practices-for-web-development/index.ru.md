@@ -8,6 +8,7 @@ tags: ["Практика безопасного кодирования", "Веб
 cover: "/img/cover/A_cartoon_developer_standing_confidently_in_front_of_a_shield.webp"
 coverAlt: "Мультяшный разработчик уверенно стоит перед щитом с символом замка, держа в руках ноутбук."
 coverCaption: ""
+lastmod: 2026-11-29
 ---
 
 В современную цифровую эпоху веб-разработка является быстро развивающейся областью. Веб-сайты и приложения являются жизненно важным компонентом бизнеса и организаций, и поэтому **безопасность** имеет первостепенное значение. В этом руководстве для начинающих мы рассмотрим некоторые важные методы **безопасного кодирования**, которых следует придерживаться при веб-разработке. К концу статьи вы будете иметь четкое представление о том, как создавать безопасные веб-приложения и снижать риск кибер-атак.
@@ -28,22 +29,22 @@ coverCaption: ""
 
 Организация **Open Web Application Security Project (OWASP)** публикует список из десяти наиболее критичных рисков безопасности веб-приложений. К ним относятся:
 
-1. [**Injection flaws**](https://owasp.org/www-community/Injection_Flaws)
-2. [**Broken authentication and session management**](https://owasp.org/www-project-top-ten/2017/A2_2017-Broken_Authentication.html)
-3. [**Cross-site scripting (XSS)**](https://owasp.org/www-project-top-ten/2017/A7_2017-Cross-Site_Scripting_(XSS).html)
-4. [**Broken access controls**](https://owasp.org/www-project-top-ten/2017/A5_2017-Broken_Access_Control.html)
-5. [**Security misconfigurations**](https://owasp.org/www-project-top-ten/2017/A6_2017-Security_Misconfiguration.html)
-6. [**Insecure cryptographic storage**](https://owasp.deteact.com/cheat/cheatsheets/Cryptographic_Storage_Cheat_Sheet.html)
-7. [**Insufficient transport layer protection**](https://owasp.org/www-project-mobile-top-10/2014-risks/m3-insufficient-transport-layer-protection)
-8. [**Improper error handling**](https://owasp.org/www-community/Improper_Error_Handling)
-9. [**Insecure communication between components**](https://owasp.org/www-project-mobile-top-10/2016-risks/m3-insecure-communication)
-10. [**Poor code quality**](https://owasp.org/www-project-mobile-top-10/2016-risks/m7-client-code-quality)
+1. [**Ошибки внедрения**](https://owasp.org/www-community/Injection_Flaws)
+2. [**Слабая аутентификация и управление сеансами**](https://owasp.org/www-project-top-ten/2017/A2_2017-Broken_Authentication.html)
+3. [**Межсайтовый скриптинг (XSS)**](https://owasp.org/www-project-top-ten/2017/A7_2017-Cross-Site_Scripting_(XSS).html)
+4. [**Нарушения контроля доступа**](https://owasp.org/www-project-top-ten/2017/A5_2017-Broken_Access_Control.html)
+5. [**Ошибки настройки безопасности**](https://owasp.org/www-project-top-ten/2017/A6_2017-Security_Misconfiguration.html)
+6. [**Небезопасное хранение криптографических данных**](https://owasp.deteact.com/cheat/cheatsheets/Cryptographic_Storage_Cheat_Sheet.html)
+7. [**Недостаточная защита транспортного уровня**](https://owasp.org/www-project-mobile-top-10/2014-risks/m3-insufficient-transport-layer-protection)
+8. [**Неправильная обработка ошибок**](https://owasp.org/www-community/Improper_Error_Handling)
+9. [**Небезопасная связь между компонентами**](https://owasp.org/www-project-mobile-top-10/2016-risks/m3-insecure-communication)
+10. [**Низкое качество кода**](https://owasp.org/www-project-mobile-top-10/2016-risks/m7-client-code-quality)
 
 ## Лучшие практики
 
 ### Использование жизненного цикла безопасной разработки (SDLC)
 
-A [**Secure Development Lifecycle (SDLC)**](https://en.wikipedia.org/wiki/Systems_development_life_cycle) представляет собой набор процессов, интегрирующих безопасность в процесс разработки. Это позволяет выявлять и снижать риски безопасности на ранних этапах цикла разработки. SDLC включает в себя следующие фазы:
+A [**Безопасный жизненный цикл разработки (SDLC)**](https://en.wikipedia.org/wiki/Systems_development_life_cycle) представляет собой набор процессов, интегрирующих безопасность в процесс разработки. Это позволяет выявлять и снижать риски безопасности на ранних этапах цикла разработки. SDLC включает в себя следующие фазы:
 
 1. **Планирование**.
 2. **Сбор требований**.
@@ -75,4 +76,4 @@ ______
 
 ## Ссылки
 
-- Проект OWASP Top Ten. (n.d.). Retrieved 28 February 2023, from https://owasp.org/Top10/
+- Проект OWASP Top Ten. (б. д.). Дата обращения: 28 февраля 2023 г., https://owasp.org/Top10/

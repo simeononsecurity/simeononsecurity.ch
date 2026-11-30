@@ -1,7 +1,7 @@
 ---
 title: "Creación y mantenimiento de un canal DevOps seguro: Mejores prácticas y casos prácticos"
 date: 2023-02-25
-lastmod: 2026-11-13
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: "Aprenda a crear y mantener un canal DevOps seguro utilizando las mejores prácticas y ejemplos reales en esta completa guía."
@@ -20,9 +20,9 @@ DevOps es un enfoque del desarrollo de software que hace hincapié en la colabor
 Antes de sumergirnos en las mejores prácticas para construir y mantener un pipeline DevOps seguro, es importante entender los componentes básicos de un pipeline DevOps. En un nivel alto, una tubería DevOps típica consiste en las siguientes etapas:
 
 1. **Desarrollo de código y control de versiones**
-2. **Integración y pruebas continuas**.
-3. **3. Entrega y despliegue continuos
-4. **Seguimiento y retroalimentación
+2. **Integración y pruebas continuas**
+3. **Entrega y despliegue continuos**
+4. **Seguimiento y retroalimentación**
 
 Estas etapas están muy interconectadas, y cada una de ellas depende de los resultados de la anterior. En un proceso DevOps bien diseñado, los cambios de código pueden probarse y desplegarse en producción con rapidez y eficacia, sin sacrificar la seguridad.
 
@@ -98,32 +98,32 @@ He aquí algunos estudios de casos de éxito en la implantación de canalizacion
 
 Netflix es un servicio de streaming de vídeo que utiliza un canal DevOps para ofrecer rápidamente nuevas funciones y actualizaciones a su plataforma. Para garantizar la seguridad de su pipeline, Netflix utiliza una serie de buenas prácticas, incluyendo:
 
-- Implementación de pruebas de seguridad automatizadas en todo el canal**.
+- **Implementación de pruebas de seguridad automatizadas en todo el canal**.
     - Netflix ha implementado herramientas de pruebas de seguridad automatizadas como Prana y Stethoscope para detectar vulnerabilidades de seguridad.
-- Utilización de contenedores seguros para empaquetar y desplegar aplicaciones**.
+- **Utilización de contenedores seguros para empaquetar y desplegar aplicaciones**.
     - Netflix ha adoptado la contenedorización y utiliza contenedores seguros para empaquetar y desplegar sus aplicaciones. Utilizan contenedores Docker para aislar y proteger las aplicaciones, y también tienen su propia plataforma de gestión de contenedores llamada Titus.
-- Realización periódica de auditorías de seguridad y evaluaciones de vulnerabilidad**.
+- **Realización periódica de auditorías de seguridad y evaluaciones de vulnerabilidad**.
     - Netflix lleva a cabo auditorías de seguridad y evaluaciones de vulnerabilidad periódicas para garantizar que su canal de distribución sea seguro. También trabajan con expertos en seguridad de terceros para identificar y abordar cualquier vulnerabilidad.
-- Implementación de controles de acceso para todos los componentes del canal de distribución**.
+- **Implementación de controles de acceso para todos los componentes del canal de distribución**.
     - Netflix ha implementado controles de acceso para todos los componentes de su canalización, incluidos el control de versiones, los contenedores y las herramientas de supervisión. Utilizan una combinación de controles de acceso basados en funciones, segmentación de la red y supervisión de la seguridad para garantizar que sólo tiene acceso el personal autorizado.
-- Desarrollo de planes de recuperación en caso de desastre y continuidad de la actividad**.
+- **Desarrollo de planes de recuperación en caso de desastre y continuidad de la actividad**.
     - Netflix ha desarrollado planes de recuperación ante desastres y de continuidad del negocio para garantizar la disponibilidad y seguridad de sus servicios. Utilizan una combinación de copias de seguridad, procedimientos de conmutación por error e infraestructura redundante para garantizar que sus canalizaciones sigan estando disponibles incluso en caso de desastre.
 
 ### 2. Capital One
 
 Capital One es una empresa de servicios financieros que utiliza un canal DevOps para ofrecer nuevas actualizaciones y funciones de software a sus clientes. Para garantizar la seguridad de su tubería, Capital One utiliza una serie de mejores prácticas, incluyendo:
 
-- Utilizar prácticas de codificación seguras y realizar revisiones periódicas del código**.
+- **Utilizar prácticas de codificación seguras y realizar revisiones periódicas del código**.
     - Capital One ha desarrollado [normas de programación segura](https://simeononsecurity.com/articles/secure-coding-standards-for-c-sharp/) basadas en las mejores prácticas del sector, como OWASP. También llevan a cabo revisiones periódicas del código para identificar y abordar cualquier vulnerabilidad de seguridad.
-- Implantación de pruebas de seguridad automatizadas en todo el proceso**
+- **Implantación de pruebas de seguridad automatizadas en todo el proceso**
     - Capital One ha implementado una variedad de herramientas de pruebas de seguridad automatizadas a lo largo de su pipeline DevOps, incluyendo escáneres de vulnerabilidad y herramientas de análisis estático. También utilizan pruebas automatizadas para garantizar que todo el código cumple sus [normas de programación segura](https://simeononsecurity.com/articles/secure-coding-standards-for-c-sharp/)
-- Utilización de contenedores seguros para empaquetar y desplegar aplicaciones**.
+- **Utilización de contenedores seguros para empaquetar y desplegar aplicaciones**.
     - Capital One utiliza contenedores para empaquetar y desplegar aplicaciones en su canal de DevOps. Han implementado estrictos controles de seguridad en torno a sus contenedores, incluido el uso exclusivo de fuentes de confianza y la realización periódica de análisis de vulnerabilidades.
-- Realización periódica de auditorías de seguridad y evaluaciones de vulnerabilidades
+- **Realización periódica de auditorías de seguridad y evaluaciones de vulnerabilidades**
     - Capital One lleva a cabo auditorías de seguridad y evaluaciones de vulnerabilidad periódicas para garantizar la seguridad de su canalización. También trabajan con expertos en seguridad externos para identificar y abordar cualquier vulnerabilidad.
-- Implantación de controles de acceso para todos los componentes de la red**.
+- **Implantación de controles de acceso para todos los componentes de la red**.
     - Capital One ha implementado estrictos controles de acceso para todos los componentes de su canalización DevOps, incluidos el control de versiones, los contenedores y las herramientas de supervisión. Utilizan una combinación de segmentación de red, cortafuegos y controles de acceso basados en roles para garantizar que solo el personal autorizado tenga acceso.
-- Desarrollo de planes de recuperación ante desastres y continuidad del negocio**
+- **Desarrollo de planes de recuperación ante desastres y continuidad del negocio**
     - Capital One ha desarrollado planes de recuperación ante desastres y continuidad del negocio para garantizar la disponibilidad y seguridad de su canal DevOps. Han implementado una variedad de procedimientos de redundancia y conmutación por error para garantizar que su canalización siga estando disponible incluso en caso de desastre.
 
 ## Conclusión

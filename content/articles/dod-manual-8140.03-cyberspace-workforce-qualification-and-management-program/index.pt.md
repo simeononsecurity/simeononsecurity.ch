@@ -1,7 +1,7 @@
 ---
 title: "Manual DoD 8140.03: Programa para a força de trabalho do ciberespaço"
 date: 2023-02-15
-lastmod: 2026-11-19
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: "Conheça o Programa de Qualificação e Gestão da Força de Trabalho do Ciberespaço do DoD, descrito no Manual 8140.03."
@@ -44,7 +44,7 @@ O **Manual DoD 8140.03** aplica-se a muitas organizações do Departamento de De
 
 O manual exige que o pessoal do DoD em posições que envolvam trabalho no ciberespaço cumpra as qualificações e os padrões estabelecidos em **DoDI 8140.02**. Essa instrução oferece orientações específicas para identificar e classificar funções de trabalho no ciberespaço.
 
-Por exemplo, DoDI 8140.02 identifica funções como **analistas de cibersegurança**, **profissionais de segurança de sistemas de informação** e **planejadores de operações cibernéticas**. Essas funções exigem conhecimentos, habilidades e capacidades específicos para que os profissionais cumpram suas tarefas com eficácia.
+Por exemplo, DoDI 8140.02 identifica **funções de trabalho no ciberespaço**, como **analistas de cibersegurança**, **profissionais de segurança de sistemas de informação** e **planejadores de operações cibernéticas**. Essas funções exigem **conhecimentos**, **habilidades** e **capacidades** específicos para que os profissionais cumpram suas tarefas com eficácia.
 
 Ao aplicar as diretrizes e os requisitos do **Manual DoD 8140.03**, o DoD ajuda a garantir que as pessoas de seus diversos componentes e entidades tenham as qualificações e competências necessárias para o trabalho no ciberespaço. Isso fortalece a postura geral de cibersegurança do DoD e ajuda a proteger informações e sistemas críticos.
 
@@ -54,13 +54,13 @@ Para obter mais detalhes sobre a aplicabilidade do **Manual DoD 8140.03**, consu
 
 A seção 2 do **Manual DoD 8140.03** descreve as **responsabilidades** das organizações que gerenciam a força de trabalho do ciberespaço no Departamento de Defesa (DoD). Essas responsabilidades apoiam a qualificação e a gestão eficazes dos profissionais que atuam no ciberespaço. Entre as principais estão:
 
-- O **Chief Information Officer (CIO) do DoD** colabora com outras organizações e apresenta recomendações à **Cyberspace Workforce Management Board (CWMB)** para aprovação sobre o desenvolvimento de métricas da força de trabalho do ciberespaço do DoD. A colaboração ajuda a estabelecer métricas padronizadas para avaliar a competência e a capacidade desses profissionais.
+- O **Chief Information Officer (CIO) do DoD** colabora com outras organizações e apresenta **recomendações** à **Cyberspace Workforce Management Board (CWMB)** para aprovação sobre o desenvolvimento de métricas da força de trabalho do ciberespaço do DoD. A colaboração ajuda a estabelecer métricas padronizadas para avaliar a competência e a capacidade desses profissionais.
 
-- O **Under Secretary of Defense for Personnel and Readiness (USD(P&R))** oferece **supervisão**, define orientações de recursos humanos, elabora recomendações sobre **treinamento e educação** e identifica sistemas de pessoal para capturar dados. Essa supervisão ajuda a garantir profissionais qualificados, programas de treinamento adequados e gestão eficaz de recursos humanos.
+- O **Under Secretary of Defense for Personnel and Readiness (USD(P&R))** oferece **supervisão**, define **orientações de recursos humanos**, elabora recomendações sobre **treinamento e educação** e identifica **sistemas de pessoal** para capturar dados. Essa supervisão ajuda a garantir profissionais qualificados, programas de treinamento adequados e gestão eficaz de recursos humanos.
 
 - O **Under Secretary of Defense for Intelligence and Security (USD(I&S))** supervisiona o desenvolvimento e a gestão das funções do elemento de **inteligência (ciberespaço)** e coordena a coleta de dados de qualificação. Isso alinha as funções relacionadas à inteligência com padrões estabelecidos e com a coleta dos dados necessários.
 
-- O **Gabinete do Secretário de Defesa (OSD)** e os responsáveis pelos **componentes do DoD** enviam recomendações à CWMB para aprovação sobre políticas, procedimentos e processos necessários à gestão da força de trabalho do ciberespaço. A colaboração busca estabelecer práticas consistentes de qualificação e gestão de profissionais em todo o DoD.
+- O **Gabinete do Secretário de Defesa (OSD)** e os responsáveis pelos **componentes do DoD** enviam recomendações à CWMB para aprovação sobre **políticas, procedimentos e processos** necessários à gestão da força de trabalho do ciberespaço. A colaboração busca estabelecer práticas consistentes de qualificação e gestão de profissionais em todo o DoD.
 
 Ao definir essas responsabilidades, o DoD promove uma abordagem coordenada e eficaz para qualificar e gerir sua força de trabalho do ciberespaço. Isso permite desenvolver métricas padronizadas, programas adequados de treinamento e educação, além de políticas e procedimentos que apoiam os objetivos do **Programa de Qualificação e Gestão da Força de Trabalho do Ciberespaço**.
 
@@ -76,7 +76,7 @@ Entre os principais objetivos e procedimentos estão:
 
 - **Revisão e atualização contínuas das KSA:** As KSA da força de trabalho do ciberespaço do DoD são **revisadas e atualizadas continuamente** para acompanhar as mudanças em tecnologias, ameaças e boas práticas. Assim, os profissionais permanecem atualizados e preparados para novos desafios.
 
-- **Requisitos fundamentais e de residência:** Funcionários civis do DoD e militares designados para funções no ciberespaço devem cumprir esses requisitos dentro de prazos definidos. Os funcionários civis têm 9 meses e os militares, 12 meses. Isso garante que recebam o treinamento e a educação necessários para suas funções.
+- **Requisitos fundamentais e de residência:** Funcionários civis do DoD e militares designados para funções no ciberespaço devem cumprir **esses requisitos** dentro de prazos definidos. Os funcionários civis têm 9 meses e os militares, 12 meses. Isso garante que recebam o treinamento e a educação necessários para suas funções.
 
 - **Gestão dos requisitos de qualificação:** O **Gabinete do Secretário de Defesa (OSD)** e os **componentes do DoD** gerenciam o desenvolvimento e a implementação dos requisitos das áreas de residência e CPD. Eles definem os conhecimentos e as habilidades necessários para cada função e estabelecem processos para avaliar e validar a qualificação dos profissionais.
 
@@ -98,7 +98,7 @@ O **Programa de Qualificação e Gestão da Força de Trabalho do Ciberespaço d
 
 As **áreas de qualificação fundamental** abrangem **educação, treinamento e certificações de pessoal**. Elas fornecem os conhecimentos e as habilidades básicos para as funções de trabalho no ciberespaço e criam uma base para desenvolver experiência em disciplinas específicas.
 
-Alguns pontos da **seção 3** do **Manual DoD 8140.03** (DoDM 8140.03) sobre qualificação fundamental incluem:
+Alguns **pontos** da **seção 3** do **Manual DoD 8140.03** (DoDM 8140.03) sobre qualificação fundamental incluem:
 
 - **Educação:** O programa define **requisitos educacionais** para as funções de trabalho no ciberespaço. Eles podem incluir diplomas ou certificações em áreas como ciência da computação, cibersegurança ou tecnologia da informação.
 
@@ -111,18 +111,18 @@ Essas áreas fundamentais ajudam a garantir que os profissionais tenham os conhe
 #### Educação:
 
 - É exigido **diploma de ensino secundário ou equivalente** para todas as **funções de trabalho no ciberespaço do DoD** e níveis de proficiência.
-- Requisitos de **ensino superior** e de área de formação são avaliados e estabelecidos para cada função, de modo que a formação acadêmica corresponda ao trabalho.
+- Requisitos de **ensino superior** e de **área de formação** são avaliados e estabelecidos para cada função, de modo que a formação acadêmica corresponda ao trabalho.
 - Em alguns casos, a **experiência profissional contínua** na disciplina relevante pode substituir um diploma formal. Isso reconhece o valor da experiência prática no ciberespaço.
 - Os componentes do DoD definem processos para **documentar, revisar, validar e aprovar o trabalho contínuo no ciberespaço**. Assim, pessoas sem diploma formal podem demonstrar sua experiência.
-- Ao avaliar qualificações educacionais, o OSD e os componentes do DoD são incentivados a aproveitar a experiência e as orientações dos **Centers of Academic Excellence** do **Department of Homeland Security (DHS)** e da **National Security Agency (NSA)**. Esses centros promovem a excelência da educação em cibersegurança e oferecem orientações úteis sobre requisitos para funções no ciberespaço.
+- Ao avaliar qualificações educacionais, o OSD e os componentes do DoD são incentivados a aproveitar a experiência e as orientações dos **Centers of Academic Excellence do Department of Homeland Security (DHS) e da National Security Agency (NSA)**. Esses centros promovem a excelência da educação em cibersegurança e oferecem orientações úteis sobre requisitos para funções no ciberespaço.
 
 Esses requisitos ajudam a garantir que os profissionais tenham a base acadêmica necessária às suas tarefas, por meio de educação formal ou experiência contínua. A educação é importante para desenvolver uma força de trabalho competente no ciberespaço.
 #### Treinamento:
 
-- Os **programas de treinamento** do Programa de Qualificação e Gestão da Força de Trabalho do Ciberespaço do DoD devem cobrir **70%** das tarefas principais e do conteúdo de KSA da função, de acordo com o nível de proficiência aplicável. Assim, o treinamento corresponde às responsabilidades designadas.
-- O treinamento aprovado deve ter sido **concluído nos últimos 5 anos**, para manter atualizados os conhecimentos e as habilidades dos profissionais. A experiência profissional contínua na disciplina relevante, contudo, pode demonstrar competência atual sem limite de tempo.
-- O OSD e os componentes do DoD documentam uma lista de cursos aceitos e sua relevância para funções e níveis de proficiência. Eles a submetem à **Cyberspace Workforce Management Board (CWMB)** para inclusão na matriz de qualificação da função correspondente. Essa aprovação centralizada ajuda a alinhar os cursos aos requisitos do programa.
-- **Todos os treinamentos externos**, desenvolvidos pelo governo, patrocinados ou comerciais, exigem aprovação prévia da CWMB.
+- Os **programas de treinamento** do Programa de Qualificação e Gestão da Força de Trabalho do Ciberespaço do DoD devem cobrir **70%** das **tarefas principais e do conteúdo de KSA** da função, de acordo com o nível de proficiência aplicável. Assim, o treinamento corresponde às responsabilidades designadas.
+- O treinamento aprovado deve ter sido **concluído nos últimos 5 anos**, para manter atualizados os conhecimentos e as habilidades dos profissionais. A **experiência profissional contínua** na disciplina relevante, contudo, pode demonstrar competência atual sem limite de tempo.
+- O OSD e os componentes do DoD documentam **uma lista de cursos aceitos e sua relevância** para funções e níveis de proficiência. Eles a submetem à **Cyberspace Workforce Management Board (CWMB)** para inclusão na matriz de qualificação da função correspondente. Essa aprovação centralizada ajuda a alinhar os cursos aos requisitos do programa.
+- **Todos os treinamentos externos**, desenvolvidos pelo governo, patrocinados ou comerciais, **exigem aprovação prévia da CWMB**.
 
 Essas diretrizes ajudam a garantir que os profissionais recebam os conhecimentos e as habilidades necessários para suas funções no ciberespaço. O aprendizado contínuo e os treinamentos atuais ajudam a manter sua competência.
 
@@ -156,7 +156,7 @@ Com esses sistemas de informação, o DoD pode tomar decisões fundamentadas sob
 
 ## Conclusão
 
-O **Programa de Qualificação e Gestão da Força de Trabalho do Ciberespaço do DoD** busca desenvolver e manter profissionais qualificados e capazes de colaborar com combatentes, empresas e responsáveis por sistemas de missão. O programa define qualificações para cada **função DCWF** em vários níveis de proficiência.
+O **Programa de Qualificação e Gestão da Força de Trabalho do Ciberespaço do DoD** busca desenvolver e manter **profissionais qualificados e capazes** de colaborar com combatentes, empresas e responsáveis por sistemas de missão. O programa define qualificações para cada **função DCWF** em vários níveis de proficiência.
 
 O programa abrange requisitos **fundamentais, de residência e de Desenvolvimento Profissional Contínuo (CPD)** para promover o desenvolvimento contínuo da força de trabalho. As áreas fundamentais incluem **educação, treinamento e certificações de pessoal**, para que os profissionais adquiram os conhecimentos e as habilidades necessários às suas funções.
 
@@ -166,4 +166,4 @@ Ao estabelecer requisitos de qualificação e padrões de desempenho, o **Progra
 
 O programa também enfatiza a importância do **treinamento contínuo e do desenvolvimento profissional**, para que os profissionais acompanhem tendências, tecnologias e ameaças emergentes. O aprendizado contínuo ajuda a força de trabalho a se adaptar e a manter uma postura proativa de cibersegurança.
 
-O **Programa de Qualificação e Gestão da Força de Trabalho do Ciberespaço do DoD** estabelece uma estrutura para que o DoD conte com profissionais capazes de defender e proteger seus sistemas de informação e redes. Ao promover padrões de qualificação e crescimento profissional, o programa fortalece a postura de cibersegurança do DoD diante de ameaças em rápida evolução.
+O **Programa de Qualificação e Gestão da Força de Trabalho do Ciberespaço do DoD** estabelece uma estrutura para que o DoD conte com **profissionais capazes** de defender e proteger seus sistemas de informação e redes. Ao promover padrões de qualificação e crescimento profissional, o programa fortalece a postura de cibersegurança do DoD diante de ameaças em rápida evolução.

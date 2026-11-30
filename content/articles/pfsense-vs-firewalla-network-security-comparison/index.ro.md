@@ -1,7 +1,7 @@
 ---
 title: "pfSense vs Firewalla vs OPNsense"
 date: 2023-11-14
-lastmod: 2026-11-14
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: Comparație cuprinzătoare 2026 a soluțiilor de firewall pfSense, Firewalla și OPNsense pentru securitatea rețelelor de acasă și enterprise. Găsește cea mai bună opțiune pentru nevoile tale.
@@ -132,7 +132,7 @@ ______
 Firewalla oferă mai multe modele hardware pentru a satisface nevoi diferite:
 
 - **Firewalla Gold**: Model de înaltă performanță cu porturi de 2,5 Gbps, potrivit pentru internet gigabit+
-- **Firewalla Gold Plus**: Versiune îmbunătățită cu porturi 10 Gbps SFP+ pentru conexiuni multi-gigabit
+- **Firewalla Gold Plus**: Versiune îmbunătățită cu porturi 10 Gbps SFP+ pentru conexiuni mai mulți gigabiți
 - **Firewalla Purple**: Opțiune medie pentru rețele mai mici
 - **Firewalla Red**: Dispozitiv entry-level pentru rețele de acasă de bază
 
@@ -263,7 +263,7 @@ Bazat pe hardware echivalent (Intel i5 4-core, 8GB RAM):
 
 ### Scalabilitate
 
-- **pfSense**: Se extinde de la rețele casnice la implementări de întreprindere multi-gigabit cu hardware adecvat
+- **pfSense**: Se extinde de la rețele casnice la implementări de întreprindere mai mulți gigabiți cu hardware adecvat
 - **OPNsense**: Scalabilitate similară cu pfSense. Gestionează sarcini de nivel enterprise
 - **Firewalla**: Potrivit pentru locuințe și firme mici sau mijlocii (până la 10 Gbps cu Gold Plus)
 
@@ -298,7 +298,7 @@ Pentru cei cărora le place să experimenteze și să învețe, pfSense și OPNs
 
 **Câștigător: pfSense sau OPNsense**
 
-Mediile de întreprindere au nevoie de funcțiile avansate, monitorizarea și configurațiile HA oferite de pfSense și OPNsense. Ambele se extind pentru a satisface cerințe multi-gigabit.
+Mediile de întreprindere au nevoie de funcțiile avansate, monitorizarea și configurațiile HA oferite de pfSense și OPNsense. Ambele se extind pentru a satisface cerințe mai mulți gigabiți.
 
 **De ce nu Firewalla?** Nu oferă administrare de nivel enterprise, HA și funcții avansate de rutare.
 
@@ -341,6 +341,32 @@ ______
 | **Flexibilitate hardware** | Orice x86 | Orice x86 | Doar hardware propriu |
 | **Disponibilitate ridicată** | ✅ | ✅ | ❌ |
 
+## Limitele comparației și verificări actuale
+
+Tabelul de funcții este un punct de plecare util, dar nu demonstrează că protecția sau performanța sunt echivalente. Rezultatul depinde de produsul firewall, modelul echipamentului, versiunea software, pachetele activate, viteza WAN, cifrul VPN, dimensiunea pachetelor și metoda de testare.
+
+Înainte de a folosi valorile de throughput de mai sus la planificarea capacității, este necesar un raport de test reproductibil. Notează hardware-ul exact, versiunea software, interfețele WAN și LAN, dimensiunea pachetelor, protocolul VPN, regulile IDS, direcția traficului și durata testului. Consideră valorile orientative până când aceste detalii sunt disponibile.
+
+Documentația actuală Firewalla enumeră familiile Gold SE, Gold Plus, Gold Pro și Purple SE și recomandă Router Mode pentru setul complet de funcții. Verifică disponibilitatea actuală înainte de a cumpăra Firewalla Red sau modelul Purple original, menționate în referințe mai vechi. [Ghidul Firewalla de compatibilitate a routerelor](https://help.firewalla.com/hc/en-us/articles/360009401874-Router-Compatibility) descrie și limitele Bridge Mode.
+
+| Întrebare de decizie | Dovezi de verificat | De ce contează |
+|---|---|---|
+| **Cine administrează firewall-ul?** | Fluxul aplicației, consola web, rolurile și procesul de recuperare | O politică complexă eșuează dacă nimeni nu răspunde de întreținere. |
+| **Ce trebuie segmentat?** | Suport pentru VLAN, rețea de oaspeți și IoT, VPN și reguli între VLAN-uri | Izolarea dispozitivelor depinde de rutare și politici, nu de etichetele produsului. |
+| **Ce trebuie să funcționeze după o defecțiune?** | CARP, backup-ul configurației, hardware de rezervă și test de restaurare | Un singur echipament rămâne un singur domeniu de defectare. |
+| **Ce trafic trebuie inspectat?** | Limitele vizibilității TLS, reguli IDS, DNS criptat și gestionarea rezultatelor fals pozitive | Traficul criptat limitează concluziile la nivel de aplicație. |
+
+### Secvență sigură pentru configurarea inițială
+
+1. Exportă configurația routerului actual și notează detaliile de conectare ale ISP-ului.
+2. Creează o rețea de administrare și limitează administrarea firewall-ului la gazde de încredere.
+3. Creează rețele separate pentru LAN, oaspeți și IoT înainte de a adăuga dispozitive.
+4. Adaugă reguli de ieșire pentru serviciile necesare. Începe cu jurnalizarea și excepții restrânse.
+5. Activează VPN și IDS după ce funcționează conectivitatea de bază.
+6. Salvează o copie de rezervă a configurației și testează restaurarea pe hardware de rezervă sau într-un laborator.
+
+OPNsense documentează separat failover-ul CARP și IPS-ul bazat pe Suricata. Citește [ghidul OPNsense pentru disponibilitate ridicată](https://docs.opnsense.org/manual/hacarp.html) și [ghidul IPS](https://docs.opnsense.org/manual/ips.html) înainte de a considera instalarea implicită un proiect de disponibilitate ridicată sau prevenire.
+
 ______
 
 ## Migrare și coexistență
@@ -360,6 +386,14 @@ Toate trei pot coexista în diverse topologii de rețea:
 - **Înlănțuire VPN**: Folosiți una ca server VPN și alta ca client pentru mai multă confidențialitate
 
 ______
+
+## Alegerea firewall-ului și verificări pentru migrare
+
+Alegerea firewall-ului afectează rutarea, actualizările, jurnalizarea, accesul de la distanță și recuperarea. Compară fluxul de administrare înaintea valorilor de throughput.
+
+Notează setările WAN actuale, VLAN-urile, rezervările DHCP, politica DNS, peer-urile VPN, redirecționările de porturi și calea de acces de urgență. Exportă configurația înainte de migrare și păstrează un dispozitiv de revenire testat sau o imagine de restaurare. Începe cu un segment de rețea, confirmă accesul clienților, apoi mută următorul segment.
+
+În rețelele de acasă, Firewalla reduce adesea efortul de configurare prin echipament și aplicație. pfSense și OPNsense oferă control mai larg dacă accepți mai multă administrare. Consultă documentația actuală [pfSense](https://docs.netgate.com/pfsense/en/latest/), [OPNsense](https://docs.opnsense.org/) și [centrul de ajutor Firewalla](https://help.firewalla.com/) înainte să te bazezi pe o comparație veche a funcțiilor.
 
 ## Concluzie: ce firewall să alegeți în 2026?
 
@@ -408,3 +442,6 @@ ______
 5. [Documentația Netgate pfSense](https://docs.netgate.com/pfsense/en/latest/)
 6. [Documentația OPNsense](https://docs.opnsense.org/)
 7. [Baza de cunoștințe Firewalla](https://help.firewalla.com/)
+8. [Ghiduri Firewalla de configurare Router Mode](https://help.firewalla.com/hc/en-us/articles/4411167832851-Firewalla-Router-Mode-Configuration-Guides)
+9. [Documentația OPNsense despre disponibilitate ridicată](https://docs.opnsense.org/manual/hacarp.html)
+10. [Documentația OPNsense pentru prevenirea intruziunilor](https://docs.opnsense.org/manual/ips.html)

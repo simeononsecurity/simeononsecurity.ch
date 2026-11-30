@@ -1,7 +1,7 @@
 ---
 title: "Постройте будущее в кибербезопасности"
 date: 2023-12-12
-lastmod: 2026-11-12
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: "Узнайте о пути сертификации безопасности Microsoft и о том, как сертификаты помогут в карьере в сфере кибербезопасности."
@@ -26,7 +26,7 @@ ______
 
 **Приверженность Microsoft принципам безопасности** отражена в программах сертификации. Они помогают удовлетворить растущий спрос на экспертов по кибербезопасности в разных отраслях. Получив эти сертификаты, вы сможете:
 
-1. **Расширить знания**: Подробно изучить концепции безопасности, рекомендуемые практики и технологии. Эти знания ценны, когда угрозы постоянно меняются. Например, путь сертификации безопасности Microsoft включает курсы вроде [Security Fundamentals](https://docs.microsoft.com/en-us/learn/certifications/exams/sc-900), знакомящие с основами кибербезопасности.
+1. **Расширить знания**: Подробно изучить концепции безопасности, рекомендуемые практики и технологии. Эти знания ценны, когда угрозы постоянно меняются. Например, путь сертификации безопасности Microsoft включает курсы вроде [Основы безопасности](https://docs.microsoft.com/en-us/learn/certifications/exams/sc-900), знакомящие с основами кибербезопасности.
 
 2. **Развивать карьеру**: Подтвердить навыки и стать более привлекательным кандидатом на должности, связанные с безопасностью. Работодатели ценят специалистов с сертификатами Microsoft. Сертификация [Microsoft Certified: Azure Security Engineer Associate](https://learn.microsoft.com/en-us/certifications/azure-security-engineer) подтверждает компетенции по защите сред Microsoft Azure, важные для облачной безопасности.
 
@@ -44,7 +44,7 @@ ______
 
 Подробнее см. на [странице Microsoft Certified: Security, Compliance, and Identity Fundamentals](https://learn.microsoft.com/en-us/credentials/certifications/security-compliance-and-identity-fundamentals/).
 
-{{< figure src="microsoft-certified-fundamentals-badge.svg" alt="Microsoft Certified: Security, Compliance, and Identity Fundamentals" link="https://learn.microsoft.com/en-us/credentials/certifications/security-compliance-and-identity-fundamentals/" >}}
+{{< figure src="microsoft-certified-fundamentals-badge.svg" alt="Значок сертификата Microsoft: Microsoft Certified: Security, Compliance, and Identity Fundamentals" link="https://learn.microsoft.com/en-us/credentials/certifications/security-compliance-and-identity-fundamentals/" >}}
 
 #### Что это?
 
@@ -76,7 +76,7 @@ ______
 
 Подробнее см. на [странице Microsoft Certified: Azure Security Engineer Associate](https://learn.microsoft.com/en-us/credentials/certifications/azure-security-engineer/).
 
-{{< figure src="microsoft-certified-associate-badge.svg" alt="Microsoft Certified: Azure Security Engineer Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/azure-security-engineer/" >}}
+{{< figure src="microsoft-certified-associate-badge.svg" alt="Значок сертификата Microsoft: Microsoft Certified: Azure Security Engineer Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/azure-security-engineer/" >}}
 
 #### Что это?
 
@@ -108,7 +108,7 @@ ______
 
 Подробнее см. на [странице Microsoft Certified: Information Protection and Compliance Administrator Associate](https://learn.microsoft.com/en-us/credentials/certifications/information-protection-and-compliance-administrator/).
 
-{{< figure src="microsoft-certified-associate-badge.svg" alt="Microsoft Certified: Information Protection and Compliance Administrator Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/information-protection-and-compliance-administrator/" >}}
+{{< figure src="microsoft-certified-associate-badge.svg" alt="Значок сертификата Microsoft: Microsoft Certified: Information Protection and Compliance Administrator Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/information-protection-and-compliance-administrator/" >}}
 
 #### Что это?
 
@@ -140,7 +140,7 @@ ______
 
 [Подробнее о Microsoft Certified: Security Operations Analyst Associate](https://learn.microsoft.com/en-us/credentials/certifications/security-operations-analyst/)
 
-{{< figure src="microsoft-certified-associate-badge.svg" alt="Microsoft Certified: Security Operations Analyst Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/security-operations-analyst/" >}}
+{{< figure src="microsoft-certified-associate-badge.svg" alt="Значок сертификата Microsoft: Microsoft Certified: Security Operations Analyst Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/security-operations-analyst/" >}}
 
 #### Что это?
 
@@ -172,7 +172,7 @@ ______
 
 [Подробнее о Microsoft Certified: Identity and Access Administrator Associate](https://learn.microsoft.com/en-us/credentials/certifications/identity-and-access-administrator/)
 
-{{< figure src="microsoft-certified-associate-badge.svg" alt="Microsoft Certified: Identity and Access Administrator Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/identity-and-access-administrator/" >}}
+{{< figure src="microsoft-certified-associate-badge.svg" alt="Значок сертификата Microsoft: Microsoft Certified: Identity and Access Administrator Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/identity-and-access-administrator/" >}}
 
 #### Что это?
 
@@ -204,7 +204,7 @@ ______
 
 [Подробнее о Microsoft Certified: Windows Server Hybrid Administrator Associate](https://learn.microsoft.com/en-us/credentials/certifications/windows-server-hybrid-administrator/)
 
-{{< figure src="microsoft-certified-associate-badge.svg" alt="Microsoft Certified: Windows Server Hybrid Administrator Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/windows-server-hybrid-administrator/" >}}
+{{< figure src="microsoft-certified-associate-badge.svg" alt="Значок сертификата Microsoft: Microsoft Certified: Windows Server Hybrid Administrator Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/windows-server-hybrid-administrator/" >}}
 
 #### Что это?
 
@@ -236,7 +236,7 @@ ______
 
 [Подробнее о Microsoft Certified: Cybersecurity Architect Expert](https://learn.microsoft.com/en-us/credentials/certifications/cybersecurity-architect-expert/)
 
-{{< figure src="microsoft-certified-expert-badge.svg" alt="Microsoft Certified: Cybersecurity Architect Expert" link="https://learn.microsoft.com/en-us/credentials/certifications/cybersecurity-architect-expert/" >}}
+{{< figure src="microsoft-certified-expert-badge.svg" alt="Значок сертификата Microsoft: Microsoft Certified: Cybersecurity Architect Expert" link="https://learn.microsoft.com/en-us/credentials/certifications/cybersecurity-architect-expert/" >}}
 
 #### Что это?
 

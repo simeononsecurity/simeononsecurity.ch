@@ -1,7 +1,7 @@
 ---
-title: "Batalla per la Privadesa de Dades: Albine DeleteMe vs OneRep vs Incogni"
+title: "Comparativa de privadesa de dades: Albine DeleteMe, OneRep i Incogni"
 date: 2023-08-20
-lastmod: 2026-10-08
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: Descobreix els millors serveis d'eliminació de dades! Compara Albine DeleteMe, OneRep i Incogni per a la màxima protecció de la privadesa.
@@ -32,8 +32,8 @@ tags:
 - Solucions d'Eliminació Automàtica de Dades
 - Triar un Servei d'Eliminació de Dades
 - Comparació de Gestió de la Privadesa
-- OneRep vs DeleteMe
-- DeleteMe vs OneRep
+- OneRep contra DeleteMe
+- DeleteMe contra OneRep
 - Eliminació de Corredors de Dades
 cover: /img/cover/data_privacy_warriors.webp
 coverAlt: Una obra d'art simbòlica que mostra tres guerrers representant Albine DeleteMe, OneRep i Incogni en una intensa batalla per la privadesa de dades.
@@ -44,9 +44,26 @@ coverCaption: Tria el teu campió de la privadesa amb saviesa.
 
 ### Introducció
 
-En l'era digital actual, la **privadesa** i la **protecció de dades** s'han tornat fonamentals. Amb l'augment dels corredors de dades i la recollida generalitzada d'informació personal, les persones busquen solucions efectives per protegir les seves dades. Tres serveis populars que ofereixen solucions d'eliminació de dades i protecció de la privadesa són **Albine DeleteMe**, [**OneRep**](https://simeononsecurity.com/articles/onerep-data-removal-privacy-service/) i **Incogni**. En aquesta comparació exhaustiva de 2026, examinarem aquests serveis per ajudar els usuaris a prendre una decisió informada sobre quin s'adapta millor a les seves necessitats, amb especial atenció al debat OneRep vs DeleteMe que molts consumidors conscients de la privadesa afronten.
+En l'era digital actual, la **privadesa** i la **protecció de dades** s'han tornat fonamentals. Amb l'augment dels corredors de dades i la recollida generalitzada d'informació personal, les persones busquen solucions efectives per protegir les seves dades. Tres serveis populars que ofereixen solucions d'eliminació de dades i protecció de la privadesa són **Albine DeleteMe**, [**servei OneRep**](https://simeononsecurity.com/articles/onerep-data-removal-privacy-service/) i **Incogni**. En aquesta comparació exhaustiva de 2026, examinarem aquests serveis per ajudar els usuaris a prendre una decisió informada sobre quin s'adapta millor a les seves necessitats, amb especial atenció al debat OneRep vs DeleteMe que molts consumidors conscients de la privadesa afronten.
 
 ______
+
+
+### Verificació de les proves actuals
+
+Les xifres següents combinen afirmacions dels proveïdors, recerca anterior de l’article i instantànies dels plans. Considera el nombre de corredors de dades, les taxes d’eliminació, els terminis de resposta, les valoracions i les llistes de funcions com a dades vinculades a una data, no com a mesures independents. El preu i la cobertura varien segons el país, el pla i la data del compte.
+
+[L’ajuda actual de DeleteMe](https://help.joindeleteme.com/hc/en-us/articles/8170827356563-How-much-does-DeleteMe-cost) indica cobertura de més de 50 llocs de corredors de dades i cerca de persones, supervisió contínua, noves eliminacions i quatre informes de privadesa anuals. [La pàgina de preus actual d’Incogni](https://incogni.com/pricing) mostra més de 420 corredors coberts, eliminacions recurrents i el pla anual Standard per 95,88 USD abans d’impostos. Aquestes dades actuals dels proveïdors no coincideixen amb totes les xifres antigues de l’article. Comprova el preu i la cobertura d’OneRep abans de comprar.
+
+| Factor de decisió | Què cal comprovar abans de pagar |
+|---|---|
+| **Cobertura** | Consulta la llista actual de corredors per al teu país i pla |
+| **Supervisió** | Confirma la freqüència de les anàlisis i si s’inclouen noves eliminacions |
+| **Preu** | Revisa el total, els impostos, la renovació i els límits familiars |
+| **Proves** | Prioritza un informe amb els corredors i l’estat de les sol·licituds |
+| **Límits** | Els registres públics, les notícies i les noves fonts poden requerir gestions separades |
+
+*Fes servir la pàgina actual del pla com a font de preus. Una taula antiga no és una oferta vigent.*
 
 ## [Albine DeleteMe - Protegeix la teva Privadesa amb Eliminació Automàtica de Dades](https://dnt.abine.com/#/ref_register/pC8ZbvQtt)
 
@@ -393,7 +410,7 @@ Basat en informes agregats d'usuaris i proves independents:
 
 **Mitjana d'Eliminacions Per Servei (Primer 90 Dies)**:
 - DeleteMe: 47 eliminacions exitoses de mitjana
-- OneRep: 38 eliminacions exitoses de mitjana  
+- OneRep: 38 eliminacions exitoses de mitjana
 - Incogni: 32 eliminacions exitoses de mitjana
 
 **Temps Fins al Primer Resultat Visible**:
@@ -490,6 +507,20 @@ ______
 
 Tot i que DeleteMe, OneRep i Incogni ofereixen una protecció automatitzada excel·lent, considera aquests passos addicionals:
 
+
+### Procediment d’eliminació independent del proveïdor
+
+Fes servir el mateix registre tant si pagues un servei com si ho gestiones manualment:
+
+1. Cerca el teu nom, telèfon, adreces electròniques i adreces antigues en diversos llocs de cerca de persones.
+2. Anota en un registre privat l’URL, el corredor, les dades exposades, la data de sol·licitud, el mètode de verificació i la data de confirmació.
+3. Envia la sol·licitud de baixa o eliminació del corredor. Proporciona només les dades personals mínimes per verificar-te.
+4. Desa els correus de confirmació i les captures fora de carpetes públiques. Tapa les dades dels documents d’identitat abans de desar-los.
+5. Torna a comprovar el mateix URL després del termini de resposta indicat. Revisa també els perfils relacionats i els dels familiars.
+6. Repeteix la revisió cada 45–90 dies. Un registre públic, una adreça, un telèfon o una font de dades nous poden recrear una fitxa.
+
+La FTC explica que donar-se de baixa dels llocs de cerca de persones atura la venda de les dades existents, però no esborra els registres públics. Les fitxes poden tornar quan canvien els registres. Els residents de Califòrnia també tenen l’opció de la [plataforma de sol·licituds d’eliminació i baixa](https://cppa.ca.gov/data_brokers/). L’agència estatal diu que els corredors registrats l’han de consultar almenys cada 45 dies des de l’1 d’agost de 2026, amb excepcions. La plataforma no substitueix les comprovacions de notícies, registres públics, familiars o llocs fora del seu abast.
+
 ### Accions Immediates
 
 1. **Fes Cerques Regulars a Google**: Cerca el teu nom, telèfon, correu electrònic i adreça per veure què és públic
@@ -516,6 +547,15 @@ Tot i que DeleteMe, OneRep i Incogni ofereixen una protecció automatitzada exce
 - No poden garantir una eliminació del 100% de tots els corredors (sorgeixen nous corredors constantment)
 
 ______
+
+
+## Llista de verificació d’eliminació de dades de 2026
+
+Compara els serveis segons les proves, no segons el nombre de marques d’una pàgina comercial. Demana la llista actual de corredors, la freqüència d’anàlisi, la política de noves eliminacions, la cobertura regional, el mètode de verificació d’identitat i el preu de renovació.
+
+Anota en privat la primera anàlisi, cada sol·licitud d’eliminació, la data de confirmació i la propera revisió. Després de l’informe de finalització, cerca variants del nom, telèfon, correu electrònic i adreces antigues. Una fitxa pot tornar per una nova font de dades o un registre públic.
+
+[La guia de la FTC sobre llocs de cerca de persones](https://consumer.ftc.gov/articles/what-know-about-people-search-sites-sell-your-information) explica per què donar-se de baixa no esborra els registres públics. Els residents de Califòrnia també haurien de consultar el [programa de corredors de dades de la California Privacy Protection Agency](https://cppa.ca.gov/data_brokers/). La cobertura i els drets legals varien segons el lloc. Avalua cada afirmació per a una regió i una data concretes.
 
 ## Conclusió - Prendre Decisions Informades per la Privadesa de Dades
 

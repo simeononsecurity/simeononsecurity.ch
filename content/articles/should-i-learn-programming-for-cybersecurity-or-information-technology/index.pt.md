@@ -1,12 +1,12 @@
 ---
 title: "Você deve aprender programação para TI e cibersegurança?"
 date: 2023-02-12
-lastmod: 2026-11-07
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: "Escolha habilidades de programação úteis para sua carreira em TI ou cibersegurança e comece com PowerShell, Bash, Python, Ansible, Packer ou Terraform."
-genre: ["IT and Cyber Security", "Programming Skills", "Career Advancement", "Automation", "Command Line", "Scripting", "Infrastructure Deployment", "Data Analysis", "Security Testing", "Professional Development"]
-tags: ["IT and Cyber Security", "Programming Skills", "Career Advancement", "PowerShell", "Bash", "Python", "Ansible", "Packer", "Terraform", "Automation", "Command Line", "Scripting", "Infrastructure Deployment", "Data Analysis", "Security Testing", "IT Careers", "Cyber Security Careers", "IT Professionals", "Cyber Security Professionals", "Network Automation", "Security Analysis", "Scripting Languages", "Configuration Management", "Infrastructure as Code", "IT Automation", "IT Industry", "Cyber Security Industry", "Job Market", "IT Skills"]
+genre: ["TI e cibersegurança", "Habilidades de programação", "Avanço na carreira", "Automação", "Linha de comando", "Criação de scripts", "Implantação de infraestrutura", "Análise de dados", "Testes de segurança", "Desenvolvimento profissional"]
+tags: ["TI e cibersegurança", "Habilidades de programação", "Avanço na carreira", "PowerShell", "Bash", "Python", "Ansible", "Packer", "Terraform", "Automação", "Linha de comando", "Criação de scripts", "Implantação de infraestrutura", "Análise de dados", "Testes de segurança", "Carreiras em TI", "Carreiras em cibersegurança", "Profissionais de TI", "Profissionais de cibersegurança", "Automação de redes", "Análise de segurança", "Linguagens de script", "Gerenciamento de configuração", "Infraestrutura como código", "Automação de TI", "Setor de TI", "Setor de cibersegurança", "Mercado de trabalho", "Competências de TI"]
 cover: "/img/cover/A_person_sitting_in_front_of_a_computer_typing_code.webp"
 coverAlt: "Uma pessoa sentada diante de um computador digita código em uma interface de linha de comando, com linhas de texto rolando na tela."
 coverCaption: "Aproveite o potencial da programação para TI e cibersegurança."

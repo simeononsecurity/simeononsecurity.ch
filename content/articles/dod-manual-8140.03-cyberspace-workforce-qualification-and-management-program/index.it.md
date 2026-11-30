@@ -1,7 +1,7 @@
 ---
 title: "Manuale DoD 8140.03: programma per la forza lavoro del cyberspazio"
 date: 2023-02-15
-lastmod: 2026-11-19
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: "Scopri il programma del DoD per la qualifica e la gestione della forza lavoro del cyberspazio, descritto nel Manuale 8140.03."
@@ -44,7 +44,7 @@ Il **Manuale DoD 8140.03** si applica a numerose entità del Dipartimento della 
 
 Il manuale richiede che il personale del DoD assegnato a posizioni che comportano attività nel cyberspazio rispetti le qualifiche e gli standard indicati in **DoDI 8140.02**. Questa istruzione fornisce indicazioni specifiche per identificare e classificare i ruoli di lavoro nel cyberspazio.
 
-Per esempio, DoDI 8140.02 identifica ruoli quali **analisti della sicurezza informatica**, **professionisti della sicurezza dei sistemi informativi** e **pianificatori delle operazioni informatiche**. Questi ruoli richiedono conoscenze, competenze e capacità specifiche per consentire al personale di svolgere efficacemente i propri compiti.
+Per esempio, DoDI 8140.02 identifica **ruoli di lavoro nel cyberspazio**, quali **analisti della sicurezza informatica**, **professionisti della sicurezza dei sistemi informativi** e **pianificatori delle operazioni informatiche**. Questi ruoli richiedono **conoscenze**, **competenze** e **capacità** specifiche per consentire al personale di svolgere efficacemente i propri compiti.
 
 Applicando le direttive e i requisiti del **Manuale DoD 8140.03**, il DoD fa in modo che il personale dei diversi componenti ed enti disponga delle qualifiche e delle competenze necessarie per il lavoro nel cyberspazio. Questo rafforza la postura di sicurezza informatica del DoD e aiuta a proteggere informazioni e sistemi critici.
 
@@ -54,13 +54,13 @@ Per ulteriori informazioni sull'ambito del **Manuale DoD 8140.03**, consulta il 
 
 La sezione 2 del **Manuale DoD 8140.03** descrive le **responsabilità** delle entità coinvolte nella gestione della forza lavoro del cyberspazio del Dipartimento della Difesa (DoD). Queste responsabilità sostengono la qualifica e la gestione efficace del personale che opera nel cyberspazio. Tra le principali:
 
-- Il **Chief Information Officer (CIO) del DoD** collabora con altre entità e sottopone all'approvazione del **Cyberspace Workforce Management Board (CWMB)** raccomandazioni per sviluppare metriche sulla forza lavoro del cyberspazio del DoD. La collaborazione aiuta a definire metriche uniformi per valutare competenza e capacità del personale.
+- Il **Chief Information Officer (CIO) del DoD** collabora con altre entità e sottopone all'approvazione del **Cyberspace Workforce Management Board (CWMB)** **raccomandazioni** per sviluppare metriche sulla forza lavoro del cyberspazio del DoD. La collaborazione aiuta a definire metriche uniformi per valutare competenza e capacità del personale.
 
-- L'**Under Secretary of Defense for Personnel and Readiness (USD(P&R))** esercita la **supervisione**, definisce indicazioni per le risorse umane, formula raccomandazioni su **formazione e istruzione** e individua i sistemi del personale per la raccolta dei dati. Questa supervisione aiuta a garantire personale qualificato, programmi di formazione adeguati e una gestione efficace delle risorse umane.
+- L'**Under Secretary of Defense for Personnel and Readiness (USD(P&R))** esercita la **supervisione**, definisce **indicazioni per le risorse umane**, formula raccomandazioni su **formazione e istruzione** e individua i **sistemi del personale** per la raccolta dei dati. Questa supervisione aiuta a garantire personale qualificato, programmi di formazione adeguati e una gestione efficace delle risorse umane.
 
 - L'**Under Secretary of Defense for Intelligence and Security (USD(I&S))** supervisiona lo sviluppo e la gestione dei ruoli lavorativi dell'elemento di **intelligence (cyberspazio)** e coordina la raccolta dei dati di qualifica. Ciò allinea i ruoli cyber legati all'intelligence agli standard di qualifica e ai dati necessari.
 
-- L'**Ufficio del Segretario alla Difesa (OSD)** e i responsabili dei **componenti del DoD** sottopongono al CWMB, per l'approvazione, raccomandazioni su politiche, procedure e processi necessari per gestire la forza lavoro del cyberspazio. La collaborazione mira a stabilire pratiche coerenti per qualificare e gestire il personale in tutto il DoD.
+- L'**Ufficio del Segretario alla Difesa (OSD)** e i responsabili dei **componenti del DoD** sottopongono al CWMB, per l'approvazione, raccomandazioni su **politiche, procedure e processi** necessari per gestire la forza lavoro del cyberspazio. La collaborazione mira a stabilire pratiche coerenti per qualificare e gestire il personale in tutto il DoD.
 
 Definendo chiaramente queste responsabilità, il DoD promuove un approccio coordinato ed efficace alla qualifica e alla gestione della propria forza lavoro del cyberspazio. Ciò sostiene metriche standardizzate, programmi adeguati di formazione e istruzione e politiche e procedure che supportano gli obiettivi del **Programma di qualifica e gestione della forza lavoro del cyberspazio**.
 
@@ -76,7 +76,7 @@ Tra gli obiettivi e le procedure principali figurano:
 
 - **Revisione e aggiornamento continui delle KSA:** Le KSA della forza lavoro del cyberspazio del DoD vengono **riesaminate e aggiornate di continuo** per riflettere l'evoluzione delle tecnologie, delle minacce e delle migliori pratiche. Così il personale resta aggiornato e pronto ad affrontare nuove sfide.
 
-- **Requisiti di qualifica fondamentali e di residenza:** I dipendenti civili del DoD e i membri delle Forze armate assegnati a ruoli nel cyberspazio devono soddisfare questi requisiti entro termini specifici. I dipendenti civili hanno 9 mesi, mentre i militari hanno 12 mesi. Ciò garantisce loro la formazione e l'istruzione necessarie per il ruolo.
+- **Requisiti di qualifica fondamentali e di residenza:** I dipendenti civili del DoD e i membri delle Forze armate assegnati a ruoli nel cyberspazio devono soddisfare **questi requisiti** entro termini specifici. I dipendenti civili hanno 9 mesi, mentre i militari hanno 12 mesi. Ciò garantisce loro la formazione e l'istruzione necessarie per il ruolo.
 
 - **Gestione dei requisiti di qualifica:** L'**Ufficio del Segretario alla Difesa (OSD)** e i **componenti del DoD** gestiscono lo sviluppo e l'attuazione dei requisiti nelle aree di residenza e CPD. Definiscono le conoscenze e le competenze richieste per ciascun ruolo e stabiliscono procedure per valutare e convalidare le qualifiche del personale.
 
@@ -98,7 +98,7 @@ Il **Programma di qualifica e gestione della forza lavoro del cyberspazio del Do
 
 Le **aree di qualifica fondamentali** comprendono **istruzione, formazione e certificazioni del personale**. Forniscono le conoscenze e le competenze di base richieste per i ruoli nel cyberspazio e pongono le basi per sviluppare esperienza in discipline specifiche.
 
-Alcuni punti della **sezione 3** del **Manuale DoD 8140.03** (DoDM 8140.03) sulle aree fondamentali sono:
+Alcuni **punti** della **sezione 3** del **Manuale DoD 8140.03** (DoDM 8140.03) sulle aree fondamentali sono:
 
 - **Istruzione:** Il programma definisce specifici **requisiti d'istruzione** per qualificarsi nei ruoli di lavoro nel cyberspazio. Possono includere titoli di studio o certificazioni in informatica, sicurezza informatica o tecnologia dell'informazione.
 
@@ -111,18 +111,18 @@ Queste aree fondamentali aiutano a garantire che il personale disponga delle con
 #### Istruzione:
 
 - Per tutti i **ruoli di lavoro nel cyberspazio del DoD** e a ogni livello di competenza è richiesto un **diploma di scuola secondaria o titolo equivalente**.
-- I requisiti di **istruzione superiore** e di disciplina accademica vengono valutati e stabiliti per ciascun ruolo, così che il personale abbia una preparazione adeguata.
+- I requisiti di **istruzione superiore** e di **disciplina accademica** vengono valutati e stabiliti per ciascun ruolo, così che il personale abbia una preparazione adeguata.
 - In alcuni casi, la **continuità dell'esperienza lavorativa** nella disciplina pertinente può sostituire un titolo formale. Ciò riconosce il valore dell'esperienza pratica nel cyberspazio.
 - I componenti del DoD definiscono procedure per **documentare, esaminare, convalidare e approvare il lavoro continuativo nel cyberspazio**. Così chi non possiede un titolo formale può dimostrare la propria esperienza.
-- Nel definire le qualifiche d'istruzione, l'OSD e i componenti del DoD sono incoraggiati a considerare l'esperienza e le indicazioni dei **Centers of Academic Excellence** del **Department of Homeland Security (DHS)** e della **National Security Agency (NSA)**. Questi centri promuovono l'eccellenza dell'istruzione in sicurezza informatica e offrono indicazioni utili sui requisiti d'istruzione per i ruoli nel cyberspazio.
+- Nel definire le qualifiche d'istruzione, l'OSD e i componenti del DoD sono incoraggiati a considerare l'esperienza e le indicazioni dei **Centers of Academic Excellence del Department of Homeland Security (DHS) e della National Security Agency (NSA)**. Questi centri promuovono l'eccellenza dell'istruzione in sicurezza informatica e offrono indicazioni utili sui requisiti d'istruzione per i ruoli nel cyberspazio.
 
 Questi requisiti aiutano il personale ad acquisire le basi accademiche necessarie per i propri compiti, tramite istruzione formale o esperienza lavorativa continua. L'istruzione svolge un ruolo importante nello sviluppo di una forza lavoro del cyberspazio competente.
 #### Formazione:
 
-- I **programmi di formazione** del Programma di qualifica e gestione della forza lavoro del cyberspazio del DoD devono coprire il **70%** delle attività principali e dei contenuti KSA del ruolo, in linea con il livello di competenza applicabile. Così la formazione corrisponde alle responsabilità assegnate.
-- La formazione approvata deve essere stata **completata negli ultimi 5 anni**, affinché il personale mantenga conoscenze e competenze aggiornate. Tuttavia, chi svolge un'attività lavorativa continua nella disciplina pertinente può dimostrare la propria competenza corrente senza limiti di tempo.
-- L'OSD e i componenti del DoD documentano un elenco delle offerte di formazione accettabili e la loro pertinenza per ruoli e livelli di competenza. Lo sottopongono al **Cyberspace Workforce Management Board (CWMB)** per inserirlo nella matrice di qualifica del ruolo pertinente. Questo processo di approvazione centrale allinea la formazione ai requisiti del programma.
-- **Tutte le offerte di formazione esterne**, sviluppate dal governo, sponsorizzate o commerciali, richiedono l'approvazione preventiva del CWMB.
+- I **programmi di formazione** del Programma di qualifica e gestione della forza lavoro del cyberspazio del DoD devono coprire il **70%** delle **attività principali e dei contenuti KSA** del ruolo, in linea con il livello di competenza applicabile. Così la formazione corrisponde alle responsabilità assegnate.
+- La formazione approvata deve essere stata **completata negli ultimi 5 anni**, affinché il personale mantenga conoscenze e competenze aggiornate. Tuttavia, chi svolge un'**attività lavorativa continua** nella disciplina pertinente può dimostrare la propria competenza corrente senza limiti di tempo.
+- L'OSD e i componenti del DoD documentano **un elenco delle offerte di formazione accettabili e la loro pertinenza** per ruoli e livelli di competenza. Lo sottopongono al **Cyberspace Workforce Management Board (CWMB)** per inserirlo nella matrice di qualifica del ruolo pertinente. Questo processo di approvazione centrale allinea la formazione ai requisiti del programma.
+- **Tutte le offerte di formazione esterne**, sviluppate dal governo, sponsorizzate o commerciali, **richiedono l'approvazione preventiva del CWMB**.
 
 Queste linee guida assicurano che il personale acquisisca le conoscenze e competenze necessarie per svolgere i ruoli nel cyberspazio. L'apprendimento continuo e la formazione aggiornata mantengono il personale preparato.
 
@@ -156,7 +156,7 @@ Questi sistemi informativi consentono al DoD di prendere decisioni informate sul
 
 ## Conclusione
 
-Il **Programma di qualifica e gestione della forza lavoro del cyberspazio del DoD** mira a sviluppare e mantenere personale qualificato e competente, capace di collaborare con combattenti, aziende e proprietari dei sistemi di missione. Il programma definisce le qualifiche per ogni **ruolo DCWF** a più livelli di competenza.
+Il **Programma di qualifica e gestione della forza lavoro del cyberspazio del DoD** mira a sviluppare e mantenere personale **qualificato e competente**, capace di collaborare con combattenti, aziende e proprietari dei sistemi di missione. Il programma definisce le qualifiche per ogni **ruolo DCWF** a più livelli di competenza.
 
 Il programma comprende requisiti **fondamentali, di residenza e di sviluppo professionale continuo (CPD)**, che sostengono lo sviluppo costante della forza lavoro del cyberspazio. Le aree fondamentali comprendono **istruzione, formazione e certificazioni del personale**, affinché ogni persona acquisisca le conoscenze e competenze necessarie per il proprio ruolo.
 
@@ -166,4 +166,4 @@ Stabilendo requisiti di qualifica e standard di prestazione, il **Programma di q
 
 Il programma sottolinea anche l'importanza della **formazione continua e dello sviluppo professionale**, per mantenere il personale aggiornato su tendenze, tecnologie e minacce emergenti. L'apprendimento continuo consente di adattarsi alle sfide in evoluzione e mantenere un approccio proattivo alla sicurezza informatica.
 
-Il **Programma di qualifica e gestione della forza lavoro del cyberspazio del DoD** offre un quadro per assicurare che il DoD disponga di personale capace di difendere e proteggere i propri sistemi informativi e le proprie reti. Promuovendo standard di qualifica e crescita professionale, il programma rafforza la sicurezza informatica del DoD in un panorama delle minacce in rapida evoluzione.
+Il **Programma di qualifica e gestione della forza lavoro del cyberspazio del DoD** offre un quadro per assicurare che il DoD disponga di **personale capace** di difendere e proteggere i propri sistemi informativi e le proprie reti. Promuovendo standard di qualifica e crescita professionale, il programma rafforza la sicurezza informatica del DoD in un panorama delle minacce in rapida evoluzione.

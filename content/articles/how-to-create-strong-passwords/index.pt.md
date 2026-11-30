@@ -3,7 +3,7 @@ title: "Como Criar Senhas Fortes em 2026: Guia Completo"
 draft: false
 toc: true
 date: 2023-05-24
-lastmod: 2026-11-25
+lastmod: 2026-11-29
 description: "Crie senhas fortes com frases secretas, credenciais exclusivas, gerenciadores de senhas e autenticação multifator."
 tags: ["senhas fortes", "segurança de senhas", "frases secretas", "gerenciadores de senhas", "Bitwarden", "segurança online", "cibersegurança", "força da senha", "proteção de dados", "segurança digital", "boas práticas de senha", "dicas de senha", "senhas seguras", "ferramentas de gerenciamento de senhas", "privacidade online", "proteção de contas", "segurança de dados", "complexidade da senha", "gerador de senhas", "autenticação em dois fatores", "criação de senhas fortes", "guia de gerenciamento de senhas", "dicas de segurança de senhas", "criação de senha forte", "proteção por senha", "gerenciamento seguro de senhas", "benefícios do gerenciador de senhas", "segurança de frases secretas", "recomendações de gerenciadores de senhas", "boas práticas para gerenciadores de senhas", "segurança do gerenciador de senhas", "recursos do gerenciador de senhas", "segurança de senhas em 2026", "quebra de senhas com IA", "chaves de acesso", "autenticação sem senha", "preenchimento de credenciais", "vazamentos de senhas", "entropia de senha", "higiene de senhas", "criptografia de conhecimento zero", "cofre de senhas", "autenticação biométrica", "chaves de segurança de hardware", "políticas de senha", "segurança de contas", "proteção de identidade", "métodos de autenticação"]
 cover: "/img/cover/A_cartoon_character_holding_a_shield_with_a_lock_symbol.webp"
@@ -456,8 +456,8 @@ Grandes serviços que aceitam chaves de acesso:
 - **Chrome, Safari, Edge, Firefox**: suporte nativo nos navegadores
 
 **Primeiros passos**:
-1. Confira se suas contas aceitam chaves (procure “Security Keys” ou “Passkeys” nas configurações de conta)
-2. Selecione “Add a passkey” ou “Create a passkey”
+1. Confira se suas contas aceitam chaves (procure “Security Keys” (chaves de segurança) ou “Passkeys” (chaves de acesso) nas configurações da conta).
+2. Selecione “Add a passkey” (Adicionar uma chave de acesso) ou “Create a passkey” (Criar uma chave de acesso).
 3. Autentique com biometria (Face ID, Touch ID, Windows Hello ou impressão digital)
 4. Seu dispositivo gera e armazena a chave de acesso
 5. No próximo login, use biometria em vez de senha

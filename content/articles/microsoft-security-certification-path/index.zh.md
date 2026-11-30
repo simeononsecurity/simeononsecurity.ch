@@ -1,7 +1,7 @@
 ---
 title: "开启你的网络安全职业未来"
 date: 2023-12-12
-lastmod: 2026-11-12
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: "了解 Microsoft 安全认证路径，以及这些认证如何支持你的网络安全职业发展。"
@@ -26,7 +26,7 @@ ______
 
 Microsoft 对**安全的重视**体现在其认证项目中。这些认证旨在满足各行业对网络安全专家日益增长的需求。获得认证后，你可以：
 
-1. **扩展知识**：深入理解安全概念、推荐做法和技术。面对不断变化的威胁，这些知识十分有用。例如，Microsoft 安全认证路径包含 [Security Fundamentals](https://docs.microsoft.com/en-us/learn/certifications/exams/sc-900) 等课程，帮助你了解网络安全基础原则。
+1. **扩展知识**：深入理解安全概念、推荐做法和技术。面对不断变化的威胁，这些知识十分有用。例如，Microsoft 安全认证路径包含 [安全基础](https://docs.microsoft.com/en-us/learn/certifications/exams/sc-900) 等课程，帮助你了解网络安全基础原则。
 
 2. **推动职业发展**：证明自己的技能，提高竞争安全相关职位的优势。雇主看重拥有 Microsoft 安全认证的专业人员。[Microsoft Certified: Azure Security Engineer Associate](https://learn.microsoft.com/en-us/certifications/azure-security-engineer) 认证能够证明你具备保护 Microsoft Azure 环境的能力，这是云安全的重要技能。
 
@@ -44,7 +44,7 @@ ______
 
 更多详情请访问 [Microsoft Certified: Security, Compliance, and Identity Fundamentals 页面](https://learn.microsoft.com/en-us/credentials/certifications/security-compliance-and-identity-fundamentals/)。
 
-{{< figure src="microsoft-certified-fundamentals-badge.svg" alt="Microsoft Certified: Security, Compliance, and Identity Fundamentals" link="https://learn.microsoft.com/en-us/credentials/certifications/security-compliance-and-identity-fundamentals/" >}}
+{{< figure src="microsoft-certified-fundamentals-badge.svg" alt="Microsoft 认证徽章：Microsoft Certified: Security, Compliance, and Identity Fundamentals" link="https://learn.microsoft.com/en-us/credentials/certifications/security-compliance-and-identity-fundamentals/" >}}
 
 #### 这是什么认证？
 
@@ -76,7 +76,7 @@ ______
 
 更多信息请访问 [Microsoft Certified: Azure Security Engineer Associate 页面](https://learn.microsoft.com/en-us/credentials/certifications/azure-security-engineer/)。
 
-{{< figure src="microsoft-certified-associate-badge.svg" alt="Microsoft Certified: Azure Security Engineer Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/azure-security-engineer/" >}}
+{{< figure src="microsoft-certified-associate-badge.svg" alt="Microsoft 认证徽章：Microsoft Certified: Azure Security Engineer Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/azure-security-engineer/" >}}
 
 #### 这是什么认证？
 
@@ -108,7 +108,7 @@ ______
 
 更多信息请访问 [Microsoft Certified: Information Protection and Compliance Administrator Associate 页面](https://learn.microsoft.com/en-us/credentials/certifications/information-protection-and-compliance-administrator/)。
 
-{{< figure src="microsoft-certified-associate-badge.svg" alt="Microsoft Certified: Information Protection and Compliance Administrator Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/information-protection-and-compliance-administrator/" >}}
+{{< figure src="microsoft-certified-associate-badge.svg" alt="Microsoft 认证徽章：Microsoft Certified: Information Protection and Compliance Administrator Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/information-protection-and-compliance-administrator/" >}}
 
 #### 这是什么认证？
 
@@ -140,7 +140,7 @@ ______
 
 [了解 Microsoft Certified: Security Operations Analyst Associate](https://learn.microsoft.com/en-us/credentials/certifications/security-operations-analyst/)
 
-{{< figure src="microsoft-certified-associate-badge.svg" alt="Microsoft Certified: Security Operations Analyst Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/security-operations-analyst/" >}}
+{{< figure src="microsoft-certified-associate-badge.svg" alt="Microsoft 认证徽章：Microsoft Certified: Security Operations Analyst Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/security-operations-analyst/" >}}
 
 #### 这是什么认证？
 
@@ -172,7 +172,7 @@ ______
 
 [了解 Microsoft Certified: Identity and Access Administrator Associate](https://learn.microsoft.com/en-us/credentials/certifications/identity-and-access-administrator/)
 
-{{< figure src="microsoft-certified-associate-badge.svg" alt="Microsoft Certified: Identity and Access Administrator Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/identity-and-access-administrator/" >}}
+{{< figure src="microsoft-certified-associate-badge.svg" alt="Microsoft 认证徽章：Microsoft Certified: Identity and Access Administrator Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/identity-and-access-administrator/" >}}
 
 #### 这是什么认证？
 
@@ -204,7 +204,7 @@ ______
 
 [了解 Microsoft Certified: Windows Server Hybrid Administrator Associate](https://learn.microsoft.com/en-us/credentials/certifications/windows-server-hybrid-administrator/)
 
-{{< figure src="microsoft-certified-associate-badge.svg" alt="Microsoft Certified: Windows Server Hybrid Administrator Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/windows-server-hybrid-administrator/" >}}
+{{< figure src="microsoft-certified-associate-badge.svg" alt="Microsoft 认证徽章：Microsoft Certified: Windows Server Hybrid Administrator Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/windows-server-hybrid-administrator/" >}}
 
 #### 这是什么认证？
 
@@ -236,7 +236,7 @@ ______
 
 [了解 Microsoft Certified: Cybersecurity Architect Expert](https://learn.microsoft.com/en-us/credentials/certifications/cybersecurity-architect-expert/)
 
-{{< figure src="microsoft-certified-expert-badge.svg" alt="Microsoft Certified: Cybersecurity Architect Expert" link="https://learn.microsoft.com/en-us/credentials/certifications/cybersecurity-architect-expert/" >}}
+{{< figure src="microsoft-certified-expert-badge.svg" alt="Microsoft 认证徽章：Microsoft Certified: Cybersecurity Architect Expert" link="https://learn.microsoft.com/en-us/credentials/certifications/cybersecurity-architect-expert/" >}}
 
 #### 这是什么认证？
 

@@ -1,7 +1,7 @@
 ---
 title: "Como passar nos exames A+ da CompTIA: dicas e estratégias"
 date: 2023-02-24
-lastmod: 2026-11-24
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: "Veja dicas e estratégias para passar nos exames A+ da CompTIA, com siglas essenciais, conhecimentos sobre equipamentos e procedimentos comuns de solução de problemas."
@@ -88,7 +88,7 @@ A prática reforça os conceitos dos exames e facilita lembrar o conteúdo duran
 
 As provas práticas ajudam a encontrar pontos fracos, desenvolver técnicas para fazer provas e conhecer o formato do exame. Alguns recursos conhecidos são:
 
-- [**SimeonOnSecurity's A Plus Practice Test**](https://simeononsecurity.com/a-plus-practice-test)
+- [**Teste prático de A Plus da SimeonOnSecurity**](https://simeononsecurity.com/a-plus-practice-test)
 - [**CertMaster Practice da CompTIA**](https://www.comptia.org/training/certmaster-practice/a): oferece provas e questionários para ajudar na preparação para o exame real.
 - [**ExamCompass**](https://www.examcompass.com/): oferece provas práticas gratuitas da CompTIA A+ e de outras certificações de TI.
 - [**Udemy**](https://www.udemy.com/): oferece cursos pagos e provas práticas para os exames CompTIA A+.

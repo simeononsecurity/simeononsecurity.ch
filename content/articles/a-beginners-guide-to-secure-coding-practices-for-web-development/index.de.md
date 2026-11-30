@@ -8,6 +8,7 @@ tags: ["Sichere Kodierungspraktiken", "Web-Entwicklung", "Cybersecurity-Landscha
 cover: "/img/cover/A_cartoon_developer_standing_confidently_in_front_of_a_shield.webp"
 coverAlt: "Ein Cartoon-Entwickler steht selbstbewusst vor einem Schild mit einem Schloss-Symbol und hält einen Laptop in der Hand."
 coverCaption: ""
+lastmod: 2026-11-29
 ---
 
 Im heutigen digitalen Zeitalter ist die Webentwicklung ein schnell wachsender Bereich. Websites und Anwendungen sind ein wichtiger Bestandteil von Unternehmen und Organisationen, und als solcher ist **Sicherheit** von größter Bedeutung. In diesem Leitfaden für Einsteiger werden wir einige wesentliche **sichere Codierungspraktiken** erkunden, die bei der Webentwicklung zu beachten sind. Am Ende dieses Artikels werden Sie ein solides Verständnis dafür haben, wie man sichere Webanwendungen erstellt und das Risiko von Cyberangriffen reduziert.
@@ -28,22 +29,22 @@ Einige gängige Arten von Cyberangriffen sind:
 
 Das **Open Web Application Security Project (OWASP)** veröffentlicht eine Liste der zehn wichtigsten Sicherheitsrisiken für Webanwendungen. Dazu gehören:
 
-1. [**Injection flaws**](https://owasp.org/www-community/Injection_Flaws)
-2. [**Broken authentication and session management**](https://owasp.org/www-project-top-ten/2017/A2_2017-Broken_Authentication.html)
-3. [**Cross-site scripting (XSS)**](https://owasp.org/www-project-top-ten/2017/A7_2017-Cross-Site_Scripting_(XSS).html)
-4. [**Broken access controls**](https://owasp.org/www-project-top-ten/2017/A5_2017-Broken_Access_Control.html)
-5. [**Security misconfigurations**](https://owasp.org/www-project-top-ten/2017/A6_2017-Security_Misconfiguration.html)
-6. [**Insecure cryptographic storage**](https://owasp.deteact.com/cheat/cheatsheets/Cryptographic_Storage_Cheat_Sheet.html)
-7. [**Insufficient transport layer protection**](https://owasp.org/www-project-mobile-top-10/2014-risks/m3-insufficient-transport-layer-protection)
-8. [**Improper error handling**](https://owasp.org/www-community/Improper_Error_Handling)
-9. [**Insecure communication between components**](https://owasp.org/www-project-mobile-top-10/2016-risks/m3-insecure-communication)
-10. [**Poor code quality**](https://owasp.org/www-project-mobile-top-10/2016-risks/m7-client-code-quality)
+1. [**Injection-Schwachstellen**](https://owasp.org/www-community/Injection_Flaws)
+2. [**Fehler bei Authentifizierung und Sitzungsverwaltung**](https://owasp.org/www-project-top-ten/2017/A2_2017-Broken_Authentication.html)
+3. [**Cross-Site-Scripting (XSS)**](https://owasp.org/www-project-top-ten/2017/A7_2017-Cross-Site_Scripting_(XSS).html)
+4. [**Fehlerhafte Zugriffskontrollen**](https://owasp.org/www-project-top-ten/2017/A5_2017-Broken_Access_Control.html)
+5. [**Fehlkonfigurationen der Sicherheit**](https://owasp.org/www-project-top-ten/2017/A6_2017-Security_Misconfiguration.html)
+6. [**Unsichere kryptografische Speicherung**](https://owasp.deteact.com/cheat/cheatsheets/Cryptographic_Storage_Cheat_Sheet.html)
+7. [**Unzureichender Schutz der Transportschicht**](https://owasp.org/www-project-mobile-top-10/2014-risks/m3-insufficient-transport-layer-protection)
+8. [**Fehlerhafte Fehlerbehandlung**](https://owasp.org/www-community/Improper_Error_Handling)
+9. [**Unsichere Kommunikation zwischen Komponenten**](https://owasp.org/www-project-mobile-top-10/2016-risks/m3-insecure-communication)
+10. [**Mangelhafte Codequalität**](https://owasp.org/www-project-mobile-top-10/2016-risks/m7-client-code-quality)
 
 ## Bewährte Praktiken
 
 ### Verwenden Sie einen sicheren Entwicklungslebenszyklus (SDLC).
 
-A [**Secure Development Lifecycle (SDLC)**](https://en.wikipedia.org/wiki/Systems_development_life_cycle) ist eine Reihe von Prozessen, die die Sicherheit in den Entwicklungsprozess integrieren. Auf diese Weise können Sicherheitsrisiken bereits in einem frühen Stadium des Entwicklungszyklus erkannt und gemindert werden. Ein SDLC umfasst die folgenden Phasen:
+A [**Sicherer Softwareentwicklungszyklus (SDLC)**](https://en.wikipedia.org/wiki/Systems_development_life_cycle) ist eine Reihe von Prozessen, die die Sicherheit in den Entwicklungsprozess integrieren. Auf diese Weise können Sicherheitsrisiken bereits in einem frühen Stadium des Entwicklungszyklus erkannt und gemindert werden. Ein SDLC umfasst die folgenden Phasen:
 
 1. **Planung**
 2. **Anforderungserhebung**

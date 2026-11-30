@@ -1,7 +1,7 @@
 ---
 title: "Pràctiques de codificació segura per al desenvolupament web: guia per a principiants"
 date: 2023-03-14
-lastmod: 2026-11-07
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: "Aprèn les pràctiques essencials de codificació segura per crear aplicacions web protegides i reduir el risc d'atacs cibernètics."
@@ -29,10 +29,10 @@ Alguns tipus habituals d'atacs cibernètics són:
 
 L'**Open Web Application Security Project (OWASP)** publica una llista dels deu riscos més greus per a la seguretat de les aplicacions web. Alguns són:
 
-1. [**Errors d'injecció**](https://owasp.org/www-community/Injection_Flaws)
+1. [**Errors d’injecció**](https://owasp.org/www-community/Injection_Flaws)
 2. [**Autenticació i gestió de sessions deficient**](https://owasp.org/www-project-top-ten/2017/A2_2017-Broken_Authentication.html)
-3. [**Cross-site scripting (XSS)**](https://owasp.org/www-project-top-ten/2017/A7_2017-Cross-Site_Scripting_(XSS).html)
-4. [**Controls d'accés insuficients**](https://owasp.org/www-project-top-ten/2017/A5_2017-Broken_Access_Control.html)
+3. [**Scripts entre llocs (XSS)**](https://owasp.org/www-project-top-ten/2017/A7_2017-Cross-Site_Scripting_(XSS).html)
+4. [**Controls d’accés insuficients**](https://owasp.org/www-project-top-ten/2017/A5_2017-Broken_Access_Control.html)
 5. [**Configuració de seguretat incorrecta**](https://owasp.org/www-project-top-ten/2017/A6_2017-Security_Misconfiguration.html)
 6. [**Emmagatzematge criptogràfic insegur**](https://owasp.deteact.com/cheat/cheatsheets/Cryptographic_Storage_Cheat_Sheet.html)
 7. [**Protecció insuficient de la capa de transport**](https://owasp.org/www-project-mobile-top-10/2014-risks/m3-insufficient-transport-layer-protection)
@@ -44,15 +44,15 @@ L'**Open Web Application Security Project (OWASP)** publica una llista dels deu 
 
 ### Segueix un cicle de desenvolupament segur
 
-Un [**cicle de desenvolupament segur (SDLC)**](https://en.wikipedia.org/wiki/Systems_development_life_cycle) és un conjunt de processos que integra la seguretat en el desenvolupament. Això ajuda a identificar i reduir els riscos de seguretat en una fase inicial del cicle. Un SDLC inclou les fases següents:
+Un [**Cicle de desenvolupament segur (SDLC)**](https://en.wikipedia.org/wiki/Systems_development_life_cycle) és un conjunt de processos que integra la seguretat en el desenvolupament. Això ajuda a identificar i reduir els riscos de seguretat en una fase inicial del cicle. Un SDLC inclou les fases següents:
 
-1. Planificació
-2. Recollida de requisits
-3. Disseny
-4. Implementació
-5. Proves
-6. Desplegament
-7. Manteniment
+1. **Planificació**
+2. **Recollida de requisits**
+3. **Disseny**
+4. **Implementació**
+5. **Proves**
+6. **Desplegament**
+7. **Manteniment**
 
 ### Valida les entrades i escapa les sortides
 

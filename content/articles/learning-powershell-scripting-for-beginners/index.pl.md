@@ -3,7 +3,7 @@ title: "Skrypty PowerShell: Przewodnik krok po kroku dla początkujących, jak z
 draft: false
 toc: true
 date: 2023-02-25
-lastmod: 2026-11-14
+lastmod: 2026-11-29
 description: "Poznaj podstawy skryptów PowerShell i zautomatyzuj zadania dzięki temu przewodnikowi krok po kroku dla początkujących, obejmującemu polecenia cmdlet, pętle, funkcje i nie tylko."
 genre: ["Technologia", "Programowanie", "Automatyzacja", "Windows", "Skrypty", "IT", "Zadania administracyjne", "Zarządzanie komputerami", "Rozwój oprogramowania", "Kodowanie"]
 tags: ["Skrypty PowerShell", "Automatyzacja PowerShell", "Skrypty Windows", "Polecenia cmdlet PowerShell", "Moduły PowerShell", "Pętle PowerShell", "Instrukcje warunkowe PowerShell", "Funkcje PowerShell", "Najlepsze praktyki PowerShell", "Debugowanie PowerShell", "Testowanie PowerShell", "Zmienne PowerShell", "PowerShell ISE", "Remoting PowerShell", "Technologie Microsoft", "Automatyzacja IT", "zarządzanie komputerem", "Kodowanie dla początkujących", "zadania administracyjne", "Pomysły na skrypty PowerShell", "automatyczne kopie zapasowe", "zarządzanie plikami", "informacje o systemie", "zarządzanie użytkownikami", "instalacja oprogramowania", "konfiguracja sieci", "automatyzacja zabezpieczeń", "planowanie zadań", "manipulacja rejestrem", "zdalna administracja"]
@@ -11,7 +11,7 @@ cover: "/img/cover/A_cartoon_character_holding_a_script_and_standing.webp"
 coverAlt: "Postać z kreskówki trzymająca skrypt i stojąca przed komputerem z monitem PowerShell, wskazująca na łatwość tworzenia skryptów PowerShell dla początkujących"
 coverCaption: ""
 ---
- Skrypty PowerShell dla początkujących**
+** Skrypty PowerShell dla początkujących**
 
 PowerShell to potężna powłoka wiersza poleceń i język skryptowy opracowany przez firmę Microsoft. Zapewnia on szeroką gamę poleceń i funkcji do zarządzania i automatyzacji różnych aspektów systemu operacyjnego Windows i innych technologii Microsoft. W tym artykule omówimy podstawy skryptów PowerShell dla początkujących i przedstawimy przewodnik krok po kroku, aby rozpocząć.
 
@@ -37,6 +37,22 @@ Po zainstalowaniu PowerShell można go uruchomić, wykonując następujące krok
 2. Wybierz "Windows PowerShell" z wyników wyszukiwania.
 3. PowerShell otworzy się w nowym oknie.
 
+### Skrypty PowerShell w Visual Studio Code
+
+Aby wygodniej tworzyć skrypty, możesz użyć Visual Studio Code (VS Code), popularnego zintegrowanego środowiska programistycznego (IDE). VS Code oferuje podświetlanie składni, uzupełnianie kodu, debugowanie i zintegrowany terminal. Aby rozpocząć pracę nad skryptami PowerShell w VS Code:
+
+1. Zainstaluj Visual Studio Code z [oficjalnej witryny](https://code.visualstudio.com/).
+2. Zainstaluj rozszerzenie „PowerShell” firmy Microsoft z marketplace’u rozszerzeń w VS Code.
+3. Otwórz w VS Code plik skryptu PowerShell (.ps1), aby rozpocząć.
+
+### PowerShell do administracji systemem
+
+PowerShell jest wszechstronnym narzędziem do zadań związanych z administracją systemem. Od jednolinijkowych poleceń po złożone przepływy automatyzacji, upraszcza zadania, które w przeciwnym razie wymagałyby ręcznej pracy. Zapewnia wspólną platformę skryptową dla systemów Windows, Linux i macOS, dzięki czemu administratorzy mogą używać spójnego zestawu narzędzi w różnych środowiskach.
+
+### Przejście z wiersza polecenia do Windows PowerShell
+
+Jeśli znasz wiersz polecenia i chcesz przejść na Windows PowerShell, nauka będzie płynna. Skrypty Windows PowerShell bazują na koncepcjach wiersza polecenia, ale oferują bardziej zaawansowane możliwości. Możesz wykorzystać dotychczasową wiedzę i stopniowo poznawać dodatkowe funkcje oraz polecenia cmdlet PowerShell.
+
 ### Podstawy PowerShell
 
 PowerShell zapewnia interfejs wiersza poleceń, który pozwala użytkownikom na interakcję z systemem operacyjnym. Polecenia w PowerShell nazywane są cmdletami i są zorganizowane w moduły. Aby wyświetlić listę dostępnych modułów, należy użyć polecenia Get-Module:
@@ -58,6 +74,19 @@ Get-Help <cmdlet name>
 PowerShell obsługuje również aliasy, które są krótszymi nazwami poleceń cmdlet. Aby wyświetlić listę dostępnych aliasów, należy użyć polecenia Get-Alias:
 ```powershell
 Get-Alias
+```
+
+## Pliki skryptów i zasady wykonywania
+Pliki skryptów PowerShell mają rozszerzenie .ps1. Przed ich uruchomieniem może być konieczne ustawienie zasad wykonywania, które określają, czy skrypty mogą być uruchamiane i jakie ich typy są dozwolone. Do ustawienia tych zasad służy Set-ExecutionPolicy. Aby na przykład zezwolić na uruchamianie skryptów, użyj:
+
+```powershell
+Set-ExecutionPolicy RemoteSigned
+```
+
+lub (wyłącznie do testów):
+
+```powershell
+Set-ExecutionPolicy Undefined
 ```
 
 ### Skrypty PowerShell
@@ -109,7 +138,7 @@ if ($number -gt 5) {
 Funkcje to bloki kodu wielokrotnego użytku, które wykonują określone zadanie. Funkcje przyjmują parametry wejściowe i zwracają wartości wyjściowe. PowerShell obsługuje następujące typy funkcji:
 
 - **Blok skryptu**: blok kodu, który można wykonać.
-- Funkcja zaawansowana**: funkcja zawierająca metadane i walidację parametrów.
+- **Funkcja zaawansowana**: funkcja zawierająca metadane i walidację parametrów.
 
 Na przykład poniższy kod definiuje funkcję, która dodaje dwie liczby:
 ```powershell
@@ -171,7 +200,7 @@ Get-InstalledModule
 Podczas pisania **skryptów PowerShell** ważne jest, aby przestrzegać najlepszych praktyk w celu zapewnienia, że skrypty są **bezpieczne**, **niezawodne** i **możliwe do utrzymania**. Oto kilka najlepszych praktyk, o których należy pamiętać:
 
 - **Używaj opisowych nazw zmiennych**: Używaj nazw zmiennych, które jasno wskazują ich cel.
-- Używaj komentarzy**: Używaj komentarzy, aby wyjaśnić cel kodu.
+- **Używaj komentarzy**: Używaj komentarzy, aby wyjaśnić cel kodu.
 - **Używaj obsługi błędów**: Używaj obsługi błędów, aby z wdziękiem obsługiwać błędy i wyjątki. The `Try...Catch...Finally` w PowerShell umożliwia obsługę wyjątków i podejmowanie odpowiednich działań. [Dokumentacja Microsoft](https://docs.microsoft.com/en-us/powershell/scripting/learn/deep-dives/everything-about-try-catch-finally?view=powershell-7.1)
 - **Dokładne testowanie skryptów**: Dokładnie testuj skrypty, aby upewnić się, że działają zgodnie z oczekiwaniami. Możesz użyć **Pester**, frameworka testowego dla PowerShell, aby napisać i uruchomić testy jednostkowe dla swoich skryptów. [Dokumentacja Pester](https://pester.dev/)
 - **Używaj funkcji i modułów**: Używaj funkcji i modułów do organizowania kodu i poprawy możliwości jego ponownego wykorzystania. Funkcje pozwalają podzielić kod na mniejsze, łatwe w zarządzaniu fragmenty, podczas gdy moduły zapewniają sposób na pakowanie i dystrybucję kodu. [Informacje o funkcjach](https://docs.microsoft.com/en-us/powershell/scripting/learn/deep-dives/everything-about-functions?view=powershell-7.1), [Informacje o modułach](https://docs.microsoft.com/en-us/powershell/scripting/learn/deep-dives/everything-about-modules?view=powershell-7.1)
@@ -275,7 +304,7 @@ Jeśli jesteś początkującym użytkownikiem skryptów PowerShell, oto dziesię
 
 - **Manipulacja rejestrem**: Tworzenie skryptu, który modyfikuje lub pobiera wartości rejestru dla określonych kluczy lub wartości. Można użyć funkcji `Get-ItemProperty` i `Set-ItemProperty` do interakcji z rejestrem. [Dokumentacja Microsoft](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.management/get-itemproperty?view=powershell-7.1), [Dokumentacja Microsoft](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.management/set-itemproperty?view=powershell-7.1)
 
-- Zdalna administracja**: Utwórz skrypt, który umożliwia zdalną administrację komputerami z systemem Windows, pozwalając użytkownikom na wykonywanie poleceń i skryptów na zdalnych maszynach. Można użyć funkcji `Enter-PSSession` cmdlet lub `Invoke-Command` do uruchamiania poleceń na komputerach zdalnych. [Dokumentacja Microsoft](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.core/enter-pssession?view=powershell-7.1), [Dokumentacja Microsoft](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.core/invoke-command?view=powershell-7.1)
+- **Zdalna administracja**: Utwórz skrypt, który umożliwia zdalną administrację komputerami z systemem Windows, pozwalając użytkownikom na wykonywanie poleceń i skryptów na zdalnych maszynach. Można użyć funkcji `Enter-PSSession` cmdlet lub `Invoke-Command` do uruchamiania poleceń na komputerach zdalnych. [Dokumentacja Microsoft](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.core/enter-pssession?view=powershell-7.1), [Dokumentacja Microsoft](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.core/invoke-command?view=powershell-7.1)
 
 Zacznij odkrywać te pomysły na skrypty, aby zdobyć praktyczne doświadczenie i rozwinąć swoje umiejętności PowerShell.
 

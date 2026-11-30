@@ -1,7 +1,7 @@
 ---
 title: "サイバーセキュリティの未来を築く"
 date: 2023-12-12
-lastmod: 2026-11-12
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: "Microsoft のセキュリティ認定資格の道筋と、資格がサイバーセキュリティ分野のキャリアにどう役立つかを紹介します。"
@@ -26,7 +26,7 @@ ______
 
 Microsoft の**セキュリティへの取り組み**は認定資格プログラムに反映されています。これらの資格は、さまざまな業界で高まるサイバーセキュリティ専門家の需要に応えるために設計されています。資格を取得すると、次のことに役立ちます。
 
-1. **知識を深める**: セキュリティの概念、推奨される実践方法、テクノロジーを深く理解できます。脅威が変化する中で、こうした知識は役立ちます。たとえば、Microsoft のセキュリティ認定資格の道筋には、サイバーセキュリティの基本原則を学べる [Security Fundamentals](https://docs.microsoft.com/en-us/learn/certifications/exams/sc-900) などのコースがあります。
+1. **知識を深める**: セキュリティの概念、推奨される実践方法、テクノロジーを深く理解できます。脅威が変化する中で、こうした知識は役立ちます。たとえば、Microsoft のセキュリティ認定資格の道筋には、サイバーセキュリティの基本原則を学べる [セキュリティの基礎](https://docs.microsoft.com/en-us/learn/certifications/exams/sc-900) などのコースがあります。
 
 2. **キャリアを発展させる**: スキルを証明し、セキュリティ関連職の候補者としての評価を高めます。雇用主は Microsoft のセキュリティ認定資格を持つ人材を評価します。[Microsoft Certified: Azure Security Engineer Associate](https://learn.microsoft.com/en-us/certifications/azure-security-engineer) は、クラウドセキュリティに重要な Microsoft Azure 環境の保護能力を示します。
 
@@ -44,7 +44,7 @@ ______
 
 詳しくは、[Microsoft Certified: Security, Compliance, and Identity Fundamentals のページ](https://learn.microsoft.com/en-us/credentials/certifications/security-compliance-and-identity-fundamentals/)を参照してください。
 
-{{< figure src="microsoft-certified-fundamentals-badge.svg" alt="Microsoft Certified: Security, Compliance, and Identity Fundamentals" link="https://learn.microsoft.com/en-us/credentials/certifications/security-compliance-and-identity-fundamentals/" >}}
+{{< figure src="microsoft-certified-fundamentals-badge.svg" alt="Microsoft 認定資格バッジ: Microsoft Certified: Security, Compliance, and Identity Fundamentals" link="https://learn.microsoft.com/en-us/credentials/certifications/security-compliance-and-identity-fundamentals/" >}}
 
 #### どのような資格ですか？
 
@@ -76,7 +76,7 @@ ______
 
 詳しくは、[Microsoft Certified: Azure Security Engineer Associate のページ](https://learn.microsoft.com/en-us/credentials/certifications/azure-security-engineer/)を参照してください。
 
-{{< figure src="microsoft-certified-associate-badge.svg" alt="Microsoft Certified: Azure Security Engineer Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/azure-security-engineer/" >}}
+{{< figure src="microsoft-certified-associate-badge.svg" alt="Microsoft 認定資格バッジ: Microsoft Certified: Azure Security Engineer Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/azure-security-engineer/" >}}
 
 #### どのような資格ですか？
 
@@ -108,7 +108,7 @@ ______
 
 詳しくは、[Microsoft Certified: Information Protection and Compliance Administrator Associate のページ](https://learn.microsoft.com/en-us/credentials/certifications/information-protection-and-compliance-administrator/)を参照してください。
 
-{{< figure src="microsoft-certified-associate-badge.svg" alt="Microsoft Certified: Information Protection and Compliance Administrator Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/information-protection-and-compliance-administrator/" >}}
+{{< figure src="microsoft-certified-associate-badge.svg" alt="Microsoft 認定資格バッジ: Microsoft Certified: Information Protection and Compliance Administrator Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/information-protection-and-compliance-administrator/" >}}
 
 #### どのような資格ですか？
 
@@ -140,7 +140,7 @@ ______
 
 [Microsoft Certified: Security Operations Analyst Associate の詳細](https://learn.microsoft.com/en-us/credentials/certifications/security-operations-analyst/)
 
-{{< figure src="microsoft-certified-associate-badge.svg" alt="Microsoft Certified: Security Operations Analyst Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/security-operations-analyst/" >}}
+{{< figure src="microsoft-certified-associate-badge.svg" alt="Microsoft 認定資格バッジ: Microsoft Certified: Security Operations Analyst Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/security-operations-analyst/" >}}
 
 #### どのような資格ですか？
 
@@ -172,7 +172,7 @@ ______
 
 [Microsoft Certified: Identity and Access Administrator Associate の詳細](https://learn.microsoft.com/en-us/credentials/certifications/identity-and-access-administrator/)
 
-{{< figure src="microsoft-certified-associate-badge.svg" alt="Microsoft Certified: Identity and Access Administrator Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/identity-and-access-administrator/" >}}
+{{< figure src="microsoft-certified-associate-badge.svg" alt="Microsoft 認定資格バッジ: Microsoft Certified: Identity and Access Administrator Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/identity-and-access-administrator/" >}}
 
 #### どのような資格ですか？
 
@@ -204,7 +204,7 @@ ______
 
 [Microsoft Certified: Windows Server Hybrid Administrator Associate の詳細](https://learn.microsoft.com/en-us/credentials/certifications/windows-server-hybrid-administrator/)
 
-{{< figure src="microsoft-certified-associate-badge.svg" alt="Microsoft Certified: Windows Server Hybrid Administrator Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/windows-server-hybrid-administrator/" >}}
+{{< figure src="microsoft-certified-associate-badge.svg" alt="Microsoft 認定資格バッジ: Microsoft Certified: Windows Server Hybrid Administrator Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/windows-server-hybrid-administrator/" >}}
 
 #### どのような資格ですか？
 
@@ -236,7 +236,7 @@ ______
 
 [Microsoft Certified: Cybersecurity Architect Expert の詳細](https://learn.microsoft.com/en-us/credentials/certifications/cybersecurity-architect-expert/)
 
-{{< figure src="microsoft-certified-expert-badge.svg" alt="Microsoft Certified: Cybersecurity Architect Expert" link="https://learn.microsoft.com/en-us/credentials/certifications/cybersecurity-architect-expert/" >}}
+{{< figure src="microsoft-certified-expert-badge.svg" alt="Microsoft 認定資格バッジ: Microsoft Certified: Cybersecurity Architect Expert" link="https://learn.microsoft.com/en-us/credentials/certifications/cybersecurity-architect-expert/" >}}
 
 #### どのような資格ですか？
 

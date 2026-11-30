@@ -53,7 +53,7 @@ tags:
 cover: /img/cover/plex-vs-jellyfin.webp
 coverAlt: Un parell de servidors cara a cara. Colors que coincideixen amb els temes de Plex, negre i taronja, i Jellyfin, blau clar i porpra.
 coverCaption: 'Tria el servidor multimèdia perfecte: Plex Media Server vs Jellyfin'
-lastmod: 2026-11-15
+lastmod: 2026-11-29
 ---
 
 **Una comparació de Jellyfin vs Plex Media Server**
@@ -159,6 +159,52 @@ Jellyfin també acompanya Plex donant suport a la **transcodificació per maquin
 **En essència**, tant Plex com Jellyfin ofereixen **aplicacions clients** per accedir al teu tresor multimèdia, utilitzen un potent **programari de servidor multimèdia** per a l’organització i transmissió, i incorporen **transcodificació per maquinari** per millorar la qualitat de reproducció. Plex lidera amb una selecció més àmplia d’aplicacions oficials i serveis de transmissió integrats. En canvi, la filosofia de codi obert de Jellyfin fomenta millores impulsades per la comunitat i una gestió multimèdia autònoma.
 
 
+
+## Jellyfin és millor que Plex?
+
+**Jellyfin és més adequat si prioritzeu la privadesa, el control de codi obert i l'accés allotjat per vosaltres.** **Plex és més adequat si voleu un ecosistema d'aplicacions client polit, compartició basada en comptes i funcions de pagament sostingudes pel servei Plex.** Cap opció guanya en tots els casos.
+
+La [llista actual de clients de Jellyfin](https://jellyfin.org/docs/general/clients/) descriu els requisits per incloure-hi una aplicació i el paper dels clients comunitaris. La [documentació d'acceleració per maquinari](https://jellyfin.org/docs/general/post-install/transcoding/hardware-acceleration/) enumera Intel QSV, NVIDIA NVENC, AMD AMF, VA-API, Apple VideoToolbox i els mètodes de Rockchip. El suport depèn de la GPU, el sistema operatiu, el controlador, el còdec i la ruta de transcodificació.
+
+La [visió general de Plex Pass](https://support.plex.tv/articles/201751006-plex-pass-feature-overview/) indica que la reproducció accelerada per maquinari i la reproducció remota depenen de la subscripció i del maquinari compatible. Els [requisits de reproducció remota de Plex](https://support.plex.tv/articles/requirements-for-remote-playback-of-personal-media/) també van canviar el 2025 per a les aplicacions afectades. Consulteu les pàgines d'assistència actuals abans de comprar.
+
+| Prioritat | Millor punt de partida | Què cal verificar |
+|---|---|---|
+| **Allotjament propi bàsic sense subscripció** | Jellyfin | Proveu els clients i còdecs que utilitza la família |
+| **Àmplia compatibilitat oficial amb dispositius** | Plex | Confirmeu l'aplicació exacta del televisor, la consola o el dispositiu de reproducció |
+| **Privadesa i control local** | Jellyfin | Manteniu sota el vostre control les metadades, l'autenticació i l'accés remot |
+| **Compartició remota per a usuaris amb menys coneixements tècnics** | Plex | Reviseu el compte, la subscripció i l'exposició del servidor |
+| **Transcodificació amb GPU** | Qualsevol dels dos | Proveu el còdec, els subtítols, el mapatge de tons i les reproduccions simultànies |
+
+## Accés remot segur
+
+L'accés remot als continguts amplia la superfície d'atac. Manteniu actualitzats el servidor i el sistema operatiu. Utilitzeu comptes individuals, contrasenyes robustes i el mínim abast de compartició necessari. No publiqueu una interfície d'administració ni un servei multimèdia sense autenticació.
+
+La [guia de xarxa de Jellyfin](https://jellyfin.org/docs/general/networking/index.html) diu que exposar directament un port a Internet és insegur i recomana acabar HTTPS en un servidor intermediari invers. La [guia del servidor intermediari invers](https://jellyfin.org/docs/general/post-install/networking/reverse-proxy/) també exigeix configurar correctament els servidors intermediaris de confiança i adverteix del registre d'URL sensibles. Feu servir un certificat de confiança, reenvieu només els ports necessaris i reviseu els registres per detectar inicis de sessió fallits.
+
+| Mètode d'accés | Límit de seguretat | Comprovació pràctica |
+|---|---|---|
+| **Només accés local** | Tallafoc i xarxa local | Confirmeu que l'accés remot continua desactivat |
+| **VPN privada o xarxa mallada** | Identitat de la VPN i aprovació del dispositiu | Proveu l'accés des d'un dispositiu aprovat fora de la LAN domèstica |
+| **Servidor intermediari invers amb HTTPS** | Servidor intermediari, certificat, autenticació i configuració de l'aplicació | Configureu els servidors de confiança i verifiqueu la reproducció WebSocket |
+| **Reenviament directe de ports** | Punt final d'un servei públic | Eviteu aquest patró per administrar. Feu servir una capa d'accés gestionada |
+
+**Proveu l'accés remot des d'una xarxa separada.** Verifiqueu l'inici de sessió, la reproducció, els subtítols, el tancament de sessió i la revocació del compte. Una prova de reproducció local no valida la seguretat remota ni l'amplada de banda.
+
+## Comprovacions per triar servidor multimèdia el 2026
+
+Plex i Jellyfin difereixen en el model de servei, els clients disponibles, els requisits de compte i el suport de transcodificació per maquinari. Proveu els clients que feu servir abans de migrar una biblioteca gran.
+
+Feu servir una biblioteca de mostra petita i mesureu:
+
+- Reproducció directa a cada televisor, telèfon i navegador
+- Transcodificació amb els subtítols activats
+- Reproducció remota amb una connexió de pujada limitada
+- Coincidència de metadades amb noms de fitxer poc habituals
+- Registres del servidor i permisos dels usuaris
+- Recuperació després de restaurar una base de dades o un disc
+
+Quan sigui possible, manteniu el servidor multimèdia en una xarxa restringida. No exposeu un tauler d'administració a Internet sense un pla documentat d'actualitzacions i accés. Consulteu la [documentació d'assistència de Plex](https://support.plex.tv/) i la [documentació de Jellyfin](https://jellyfin.org/docs/) per obtenir les indicacions actuals sobre clients, còdecs i maquinari.
 
 ## Conclusió:
 

@@ -1,7 +1,7 @@
 ---
-title: "Strijd om Gegevensprivacy: Albine DeleteMe vs OneRep vs Incogni"
+title: "Vergelijking van gegevensprivacy: Albine DeleteMe, OneRep en Incogni"
 date: 2023-08-20
-lastmod: 2026-10-08
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: Ontdek de beste diensten voor gegevensverwijdering! Vergelijk Albine DeleteMe, OneRep en Incogni voor ultieme privacybescherming.
@@ -32,8 +32,8 @@ tags:
 - Oplossingen voor Geautomatiseerde Gegevensverwijdering
 - Een Dienst voor Gegevensverwijdering Kiezen
 - Vergelijking van Privacybeheer
-- OneRep vs DeleteMe
-- DeleteMe vs OneRep
+- OneRep vergeleken met DeleteMe
+- DeleteMe vergeleken met OneRep
 - Verwijdering bij Gegevenshandelaren
 cover: /img/cover/data_privacy_warriors.webp
 coverAlt: Een symbolisch kunstwerk met drie krijgers die Albine DeleteMe, OneRep en Incogni vertegenwoordigen in een felle strijd om gegevensprivacy.
@@ -44,9 +44,26 @@ coverCaption: Kies je privacykampioen verstandig.
 
 ### Inleiding
 
-In het digitale tijdperk van vandaag zijn **privacy** en **gegevensbescherming** van het grootste belang. Met de opkomst van gegevenshandelaren en de wijdverspreide verzameling van persoonlijke informatie zoeken mensen naar effectieve oplossingen om hun gegevens te beschermen. Drie populaire diensten die oplossingen bieden voor gegevensverwijdering en privacybescherming zijn **Albine DeleteMe**, [**OneRep**](https://simeononsecurity.com/articles/onerep-data-removal-privacy-service/) en **Incogni**. In deze uitgebreide vergelijking van 2026 onderzoeken we deze diensten om gebruikers te helpen een weloverwogen keuze te maken welke het beste bij hun behoeften past, met speciale aandacht voor het OneRep vs DeleteMe debat waar veel privacybewuste consumenten mee te maken hebben.
+In het digitale tijdperk van vandaag zijn **privacy** en **gegevensbescherming** van het grootste belang. Met de opkomst van gegevenshandelaren en de wijdverspreide verzameling van persoonlijke informatie zoeken mensen naar effectieve oplossingen om hun gegevens te beschermen. Drie populaire diensten die oplossingen bieden voor gegevensverwijdering en privacybescherming zijn **Albine DeleteMe**, [**OneRep-dienst**](https://simeononsecurity.com/articles/onerep-data-removal-privacy-service/) en **Incogni**. In deze uitgebreide vergelijking van 2026 onderzoeken we deze diensten om gebruikers te helpen een weloverwogen keuze te maken welke het beste bij hun behoeften past, met speciale aandacht voor het OneRep vs DeleteMe debat waar veel privacybewuste consumenten mee te maken hebben.
 
 ______
+
+
+### Huidige controle van het bewijs
+
+De cijfers hieronder combineren claims van aanbieders, ouder artikelonderzoek en momentopnamen van abonnementen. Behandel aantallen databrokers, verwijderingspercentages, reactietijden, beoordelingen en functielijsten als tijdgebonden claims, niet als onafhankelijke metingen. Prijs en dekking verschillen per land, abonnement en accountdatum.
+
+[De actuele helpinformatie van DeleteMe](https://help.joindeleteme.com/hc/en-us/articles/8170827356563-How-much-does-DeleteMe-cost) noemt dekking van meer dan 50 databrokersites en people-searchsites, doorlopende controle, herhaalde verwijderingen en vier privacyrapporten per jaar. [De actuele prijspagina van Incogni](https://incogni.com/pricing) noemt meer dan 420 gedekte databrokers, terugkerende verwijderingen en een Standard-jaarabonnement van $95,88 vóór belasting. Deze actuele cijfers van de aanbieders zelf komen niet overeen met alle oudere cijfers in dit artikel. Controleer de prijs en dekking van OneRep bij het afrekenen.
+
+| Beslispunt | Wat u controleert vóór betaling |
+|---|---|
+| **Dekking** | Bekijk de actuele lijst met databrokers voor uw land en abonnement |
+| **Controle** | Bevestig hoe vaak er wordt gezocht en of herhaalde verwijdering is inbegrepen |
+| **Prijs** | Controleer het actuele afrekentotaal, belasting, verlengingsprijs en gezinslimieten |
+| **Bewijs** | Geef de voorkeur aan een verwijderingsrapport met databroker en verzoekstatus |
+| **Grenzen** | Voor openbare registers, nieuwsartikelen en nieuwe gegevensbronnen is soms apart optreden nodig |
+
+*Gebruik de actuele abonnementspagina als prijsbron. Beschouw een oudere tabel niet als een actuele offerte.*
 
 ## [Albine DeleteMe - Bescherm Je Privacy met Geautomatiseerde Gegevensverwijdering](https://dnt.abine.com/#/ref_register/pC8ZbvQtt)
 
@@ -393,7 +410,7 @@ Gebaseerd op geaggregeerde gebruikersrapporten en onafhankelijke tests:
 
 **Gemiddeld Aantal Verwijderingen Per Dienst (Eerste 90 Dagen)**:
 - DeleteMe: gemiddeld 47 succesvolle verwijderingen
-- OneRep: gemiddeld 38 succesvolle verwijderingen  
+- OneRep: gemiddeld 38 succesvolle verwijderingen
 - Incogni: gemiddeld 32 succesvolle verwijderingen
 
 **Tijd Tot Eerste Zichtbare Resultaat**:
@@ -490,6 +507,20 @@ ______
 
 Hoewel DeleteMe, OneRep en Incogni uitstekende geautomatiseerde bescherming bieden, overweeg ook deze aanvullende stappen:
 
+
+### Aanbiedersneutrale verwijderingsworkflow
+
+Gebruik steeds hetzelfde logboek, of u nu een dienst betaalt of alles zelf doet:
+
+1. Zoek op uw naam, telefoonnummer, e-mailadressen en oude adressen op verschillende people-searchsites.
+2. Noteer in een privélogboek de pagina-URL, databroker, zichtbare gegevens, aanvraagdatum, verificatiemethode en bevestigingsdatum.
+3. Dien het afmeld- of verwijderingsverzoek van de databroker in. Verstrek alleen de persoonsgegevens die nodig zijn voor verificatie.
+4. Bewaar bevestigingsmails en schermafbeeldingen buiten een openbare map. Maak identiteitsdocumenten onleesbaar voordat u ze opslaat.
+5. Controleer dezelfde URL opnieuw na de opgegeven reactietermijn. Controleer ook verwante profielen en profielen van familieleden.
+6. Herhaal de controle elke 45 tot 90 dagen. Een nieuw openbaar register, adres, telefoonnummer of gegevensfeed kan een vermelding opnieuw aanmaken.
+
+De FTC zegt dat afmelden bij people-searchsites de verkoop van bestaande gegevens stopt, maar openbare registers niet verwijdert. Vermeldingen kunnen terugkeren nadat registers veranderen. Inwoners van Californië hebben ook toegang tot het [Delete Request and Opt-Out Platform](https://cppa.ca.gov/data_brokers/). Volgens de Californische toezichthouder moeten geregistreerde databrokers dit platform vanaf 1 augustus 2026 minstens elke 45 dagen raadplegen, behoudens uitzonderingen. Het platform vervangt geen controle van nieuws, openbare registers, familieleden of sites buiten het bereik ervan.
+
 ### Directe Acties
 
 1. **Google Jezelf Regelmatig**: Zoek je naam, telefoonnummer, e-mail en adres om te zien wat openbaar zichtbaar is
@@ -516,6 +547,15 @@ Het is belangrijk de beperkingen te begrijpen:
 - Kunnen geen 100% verwijdering garanderen bij alle brokers (er komen voortdurend nieuwe brokers bij)
 
 ______
+
+
+## Controlelijst voor gegevensverwijdering in 2026
+
+Vergelijk diensten voor gegevensverwijdering op basis van bewijs, niet op het aantal merken op een verkooppagina. Vraag elke aanbieder naar de actuele lijst met databrokers, zoekfrequentie, beleid voor herhaalde verwijdering, regionale dekking, identiteitscontrole en verlengingsprijs.
+
+Houd privé bij wanneer de eerste scan plaatsvond, welke verwijderingsverzoeken u indiende, wanneer u bevestiging kreeg en wanneer u opnieuw controleert. Zoek na een voltooiingsmelding op varianten van uw naam, telefoonnummer, e-mailadres en oude adressen. Een vermelding kan terugkomen via een nieuwe gegevensfeed of een openbaar register.
+
+De [FTC-uitleg over people-searchsites](https://consumer.ftc.gov/articles/what-know-about-people-search-sites-sell-your-information) legt uit waarom afmelden openbare registers niet wist. Inwoners van Californië kunnen ook het [programma voor databrokers van het California Privacy Protection Agency](https://cppa.ca.gov/data_brokers/) bekijken. Dekking en wettelijke rechten verschillen per locatie. Beoordeel claims van een dienst daarom altijd voor een bepaalde regio en datum.
 
 ## Conclusie - Weloverwogen Keuzes Maken voor Gegevensprivacy
 

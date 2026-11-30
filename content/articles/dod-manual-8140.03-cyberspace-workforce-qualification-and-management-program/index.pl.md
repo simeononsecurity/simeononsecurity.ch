@@ -1,7 +1,7 @@
 ---
 title: "Podręcznik DoD 8140.03: program dla kadry cyberprzestrzeni"
 date: 2023-02-15
-lastmod: 2026-11-19
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: "Poznaj program kwalifikacji i zarządzania kadrą cyberprzestrzeni DoD opisany w podręczniku 8140.03."
@@ -44,7 +44,7 @@ Więcej informacji o celu i wdrażaniu **Podręcznika DoD 8140.03** zawiera sam 
 
 Podręcznik wymaga, aby personel DoD na stanowiskach związanych z cyberprzestrzenią spełniał kwalifikacje i standardy określone w **DoDI 8140.02**. Instrukcja ta zawiera szczegółowe wytyczne dotyczące identyfikowania i klasyfikowania ról związanych z cyberprzestrzenią.
 
-DoDI 8140.02 wskazuje na przykład **analityków cyberbezpieczeństwa**, **specjalistów ds. bezpieczeństwa systemów informacyjnych** i **planistów operacji cybernetycznych**. Osoby pełniące te role potrzebują określonej **wiedzy**, **umiejętności** i **zdolności**, by skutecznie wykonywać zadania.
+DoDI 8140.02 wskazuje na przykład **role cyberprzestrzenne**, takie jak **analityków cyberbezpieczeństwa**, **specjalistów ds. bezpieczeństwa systemów informacyjnych** i **planistów operacji cybernetycznych**. Osoby pełniące te role potrzebują określonej **wiedzy**, **umiejętności** i **zdolności**, by skutecznie wykonywać zadania.
 
 Wdrażając wytyczne i wymagania z **Podręcznika DoD 8140.03**, DoD dba o to, by personel różnych komponentów i jednostek organizacyjnych miał kwalifikacje i kompetencje potrzebne do pracy w cyberprzestrzeni. Wzmacnia to cyberbezpieczeństwo DoD i pomaga chronić kluczowe informacje oraz systemy.
 
@@ -54,13 +54,13 @@ Więcej informacji o zakresie **Podręcznika DoD 8140.03** znajduje się w samym
 
 Sekcja 2 **Podręcznika DoD 8140.03** opisuje **odpowiedzialność** różnych podmiotów za zarządzanie kadrą cyberprzestrzeni Departamentu Obrony (DoD). Podział obowiązków ma zapewnić skuteczne kwalifikowanie i zarządzanie personelem wykonującym pracę w cyberprzestrzeni. Najważniejsze obowiązki obejmują:
 
-- **Chief Information Officer (CIO) DoD** współpracuje z innymi podmiotami i przedstawia **Cyberspace Workforce Management Board (CWMB)** do zatwierdzenia zalecenia dotyczące opracowania mierników kadry cyberprzestrzeni DoD. Współpraca pomaga ustalić jednolite wskaźniki oceny kompetencji i zdolności tej kadry.
+- **Chief Information Officer (CIO) DoD** współpracuje z innymi podmiotami i przedstawia **Cyberspace Workforce Management Board (CWMB)** do zatwierdzenia **zalecenia** dotyczące opracowania mierników kadry cyberprzestrzeni DoD. Współpraca pomaga ustalić jednolite wskaźniki oceny kompetencji i zdolności tej kadry.
 
-- **Under Secretary of Defense for Personnel and Readiness (USD(P&R))** sprawuje **nadzór**, określa wytyczne dotyczące zasobów ludzkich, opracowuje zalecenia w sprawie **szkoleń i edukacji** oraz wskazuje systemy kadrowe do gromadzenia danych. Nadzór ten wspiera dostępność wykwalifikowanego personelu, odpowiednich szkoleń i skutecznego zarządzania zasobami ludzkimi.
+- **Under Secretary of Defense for Personnel and Readiness (USD(P&R))** sprawuje **nadzór**, określa **wytyczne dotyczące zasobów ludzkich**, opracowuje zalecenia w sprawie **szkoleń i edukacji** oraz wskazuje **systemy kadrowe** do gromadzenia danych. Nadzór ten wspiera dostępność wykwalifikowanego personelu, odpowiednich szkoleń i skutecznego zarządzania zasobami ludzkimi.
 
 - **Podsekretarz Obrony ds. Wywiadu i Bezpieczeństwa (USD(I&S))** nadzoruje rozwój i zarządzanie rolami elementu **wywiadowczego (cyberprzestrzeń)** oraz koordynuje gromadzenie danych o kwalifikacjach. Zapewnia to zgodność ról cyberprzestrzeni związanych z wywiadem z ustalonymi standardami i wymaganymi danymi.
 
-- **Biuro Sekretarza Obrony (OSD)** oraz kierownicy **komponentów DoD** przedstawiają CWMB do zatwierdzenia zalecenia dotyczące polityk, procedur i procesów potrzebnych do zarządzania kadrą cyberprzestrzeni. Współpraca ta ma ustanowić spójne zasady kwalifikowania i zarządzania personelem w całym DoD.
+- **Biuro Sekretarza Obrony (OSD)** oraz kierownicy **komponentów DoD** przedstawiają CWMB do zatwierdzenia zalecenia dotyczące **polityk, procedur i procesów** potrzebnych do zarządzania kadrą cyberprzestrzeni. Współpraca ta ma ustanowić spójne zasady kwalifikowania i zarządzania personelem w całym DoD.
 
 Jasny podział obowiązków wspiera skoordynowane i skuteczne kwalifikowanie oraz zarządzanie kadrą cyberprzestrzeni. Umożliwia opracowywanie jednolitych mierników, odpowiednich programów szkoleń i edukacji oraz polityk i procedur wspierających cele **Programu kwalifikacji i zarządzania kadrą cyberprzestrzeni**.
 
@@ -76,7 +76,7 @@ Do najważniejszych celów i procedur należą:
 
 - **Ciągły przegląd i aktualizacja KSA:** KSA kadry cyberprzestrzeni DoD są **regularnie sprawdzane i aktualizowane** w związku ze zmianami technologii, zagrożeń i dobrych praktyk. Pozwala to utrzymać aktualne kompetencje i przygotowanie do nowych wyzwań.
 
-- **Podstawowe i stanowiskowe wymagania kwalifikacyjne:** Cywilni pracownicy DoD i żołnierze przydzieleni do ról cyberprzestrzeni muszą spełnić te wymagania w określonych terminach. Pracownicy cywilni mają 9 miesięcy, a żołnierze 12 miesięcy. W tym czasie otrzymują szkolenie i edukację potrzebne do pracy.
+- **Podstawowe i stanowiskowe wymagania kwalifikacyjne:** Cywilni pracownicy DoD i żołnierze przydzieleni do ról cyberprzestrzeni muszą spełnić **te wymagania** w określonych terminach. Pracownicy cywilni mają 9 miesięcy, a żołnierze 12 miesięcy. W tym czasie otrzymują szkolenie i edukację potrzebne do pracy.
 
 - **Zarządzanie wymaganiami kwalifikacyjnymi:** **Biuro Sekretarza Obrony (OSD)** i **komponenty DoD** zarządzają opracowywaniem i wdrażaniem wymagań w obszarach stanowiskowych i CPD. Określają wiedzę i umiejętności potrzebne dla każdej roli oraz procedury oceny i potwierdzania kwalifikacji.
 
@@ -98,7 +98,7 @@ Sekcja 3 podręcznika opisuje obszary kwalifikacji kadry cyberprzestrzeni DoD. P
 
 **Podstawowe obszary kwalifikacji** obejmują **edukację, szkolenia i certyfikaty personelu**. Zapewniają podstawową wiedzę i umiejętności potrzebne w rolach cyberprzestrzeni oraz tworzą bazę do rozwijania wiedzy specjalistycznej.
 
-Wybrane punkty z **sekcji 3** **Podręcznika DoD 8140.03** (DoDM 8140.03) dotyczące kwalifikacji podstawowych:
+Wybrane **punkty** z **sekcji 3** **Podręcznika DoD 8140.03** (DoDM 8140.03) dotyczące kwalifikacji podstawowych:
 
 - **Edukacja:** Program określa **wymagania edukacyjne** dla kwalifikacji w rolach cyberprzestrzeni. Mogą one obejmować stopnie naukowe lub certyfikaty z informatyki, cyberbezpieczeństwa albo technologii informacyjnych.
 
@@ -111,18 +111,18 @@ Podstawowe obszary kwalifikacji pomagają zapewnić personelowi wiedzę i umiej�
 #### Edukacja:
 
 - **Dyplom ukończenia szkoły średniej lub równoważny** jest wymagany dla wszystkich **ról związanych z cyberprzestrzenią DoD** i poziomów biegłości.
-- Wymagania dotyczące **wykształcenia wyższego** i kierunku studiów ocenia się oraz ustala dla każdej roli osobno, aby przygotowanie akademickie odpowiadało stanowisku.
+- Wymagania dotyczące **wykształcenia wyższego** i **kierunku studiów** ocenia się oraz ustala dla każdej roli osobno, aby przygotowanie akademickie odpowiadało stanowisku.
 - W niektórych przypadkach **ciągłe doświadczenie zawodowe** w odpowiedniej dziedzinie może zastąpić formalny dyplom. Uznaje to wartość praktyki w cyberprzestrzeni.
 - Komponenty DoD określają procedury **dokumentowania, przeglądu, weryfikacji i zatwierdzania ciągłej pracy w cyberprzestrzeni**. Dzięki temu osoby bez formalnego dyplomu mogą wykazać się doświadczeniem.
-- Przy ustalaniu kwalifikacji edukacyjnych OSD i komponenty DoD są zachęcane do korzystania z wiedzy i wskazówek **Centers of Academic Excellence** prowadzonych przez **Department of Homeland Security (DHS)** oraz **National Security Agency (NSA)**. Ośrodki te wspierają wysoką jakość edukacji cyberbezpieczeństwa i dostarczają wskazówek dotyczących wymagań edukacyjnych.
+- Przy ustalaniu kwalifikacji edukacyjnych OSD i komponenty DoD są zachęcane do korzystania z wiedzy i wskazówek **Centers of Academic Excellence prowadzonych przez Department of Homeland Security (DHS) oraz National Security Agency (NSA)**. Ośrodki te wspierają wysoką jakość edukacji cyberbezpieczeństwa i dostarczają wskazówek dotyczących wymagań edukacyjnych.
 
 Wymagania edukacyjne pomagają zapewnić podstawę akademicką niezbędną do wykonywania zadań, uzyskaną przez formalne wykształcenie lub ciągłe doświadczenie zawodowe. Edukacja odgrywa ważną rolę w rozwoju kompetentnej kadry cyberprzestrzeni.
 #### Szkolenia:
 
-- **Programy szkoleniowe** w ramach Programu kwalifikacji i zarządzania kadrą cyberprzestrzeni DoD muszą obejmować **70%** podstawowych zadań i treści KSA dla danej roli, odpowiednio do poziomu biegłości. Dzięki temu szkolenie odpowiada przydzielonym obowiązkom.
-- Zatwierdzone szkolenie musi być **ukończone w ciągu ostatnich 5 lat**, aby personel miał aktualną wiedzę i umiejętności. Ciągłe doświadczenie w danej dziedzinie może jednak potwierdzać bieżące kompetencje bez ograniczenia czasu.
-- OSD i komponenty DoD dokumentują wykaz akceptowanych szkoleń oraz ich przydatność dla ról i poziomów biegłości. Przedstawiają go **Cyberspace Workforce Management Board (CWMB)** do umieszczenia w odpowiedniej macierzy kwalifikacji. Centralne zatwierdzanie pomaga powiązać szkolenia z wymaganiami programu.
-- **Wszystkie szkolenia zewnętrzne**, opracowane przez rząd, sponsorowane lub komercyjne, wymagają wcześniejszej zgody CWMB.
+- **Programy szkoleniowe** w ramach Programu kwalifikacji i zarządzania kadrą cyberprzestrzeni DoD muszą obejmować **70%** **podstawowych zadań i treści KSA** dla danej roli, odpowiednio do poziomu biegłości. Dzięki temu szkolenie odpowiada przydzielonym obowiązkom.
+- Zatwierdzone szkolenie musi być **ukończone w ciągu ostatnich 5 lat**, aby personel miał aktualną wiedzę i umiejętności. **Ciągłe doświadczenie** w danej dziedzinie może jednak potwierdzać bieżące kompetencje bez ograniczenia czasu.
+- OSD i komponenty DoD dokumentują **wykaz akceptowanych szkoleń oraz ich przydatność** dla ról i poziomów biegłości. Przedstawiają go **Cyberspace Workforce Management Board (CWMB)** do umieszczenia w odpowiedniej macierzy kwalifikacji. Centralne zatwierdzanie pomaga powiązać szkolenia z wymaganiami programu.
+- **Wszystkie szkolenia zewnętrzne**, opracowane przez rząd, sponsorowane lub komercyjne, **wymagają wcześniejszej zgody CWMB**.
 
 Wytyczne szkoleniowe zapewniają personelowi wiedzę i umiejętności potrzebne do wykonywania ról cyberprzestrzeni. Ciągła nauka i aktualne szkolenia pomagają utrzymać kompetencje.
 
@@ -156,7 +156,7 @@ Dzięki tym systemom informacyjnym DoD może podejmować świadome decyzje o prz
 
 ## Podsumowanie
 
-**Program kwalifikacji i zarządzania kadrą cyberprzestrzeni DoD** ma rozwijać i utrzymywać kompetentny, wykwalifikowany personel zdolny do współpracy z żołnierzami, firmami i właścicielami systemów misyjnych. Ustanawia kwalifikacje dla każdej **roli DCWF** na wielu poziomach biegłości.
+**Program kwalifikacji i zarządzania kadrą cyberprzestrzeni DoD** ma rozwijać i utrzymywać **kompetentny, wykwalifikowany personel** zdolny do współpracy z żołnierzami, firmami i właścicielami systemów misyjnych. Ustanawia kwalifikacje dla każdej **roli DCWF** na wielu poziomach biegłości.
 
 Program obejmuje wymagania **podstawowe, stanowiskowe i dotyczące ciągłego rozwoju zawodowego (CPD)**, wspierając dalszy rozwój kadry cyberprzestrzeni. Podstawowe obszary obejmują **edukację, szkolenia i certyfikaty personelu**, które zapewniają wiedzę i umiejętności potrzebne na danym stanowisku.
 
@@ -166,4 +166,4 @@ Ustanawiając wymagania kwalifikacyjne i standardy działania, **Program kwalifi
 
 Program podkreśla również znaczenie **ciągłych szkoleń i rozwoju zawodowego**, które pomagają personelowi śledzić nowe trendy, technologie i zagrożenia. Ciągła nauka umożliwia dostosowanie się do zmieniających się wyzwań i proaktywne podejście do cyberbezpieczeństwa.
 
-**Program kwalifikacji i zarządzania kadrą cyberprzestrzeni DoD** zapewnia ramy, dzięki którym DoD dysponuje personelem zdolnym bronić i zabezpieczać swoje systemy informacyjne oraz sieci. Promując standardy kwalifikacji i rozwój zawodowy, program wzmacnia cyberbezpieczeństwo DoD w szybko zmieniającym się środowisku zagrożeń.
+**Program kwalifikacji i zarządzania kadrą cyberprzestrzeni DoD** zapewnia ramy, dzięki którym DoD dysponuje **personelem zdolnym** bronić i zabezpieczać swoje systemy informacyjne oraz sieci. Promując standardy kwalifikacji i rozwój zawodowy, program wzmacnia cyberbezpieczeństwo DoD w szybko zmieniającym się środowisku zagrożeń.

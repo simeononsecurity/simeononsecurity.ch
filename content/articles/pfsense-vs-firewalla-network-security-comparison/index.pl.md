@@ -1,7 +1,7 @@
 ---
 title: "pfSense vs Firewalla vs OPNsense"
 date: 2023-11-14
-lastmod: 2026-10-08
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: Kompleksowe porównanie rozwiązań zaporowych pfSense, Firewalla i OPNsense na rok 2026 dla bezpieczeństwa sieci domowych i korporacyjnych. Znajdź najlepszą opcję dla swoich potrzeb.
@@ -341,6 +341,32 @@ ______
 | **Elastyczność sprzętowa** | Dowolny x86 | Dowolny x86 | Tylko własny sprzęt producenta |
 | **Wysoka dostępność** | ✅ | ✅ | ❌ |
 
+## Ograniczenia porównania i bieżące kontrole
+
+Tabela funkcji stanowi dobry punkt wyjścia, ale nie potwierdza równoważnego poziomu ochrony ani wydajności. Wynik zależy od produktu, modelu urządzenia, wersji oprogramowania, włączonych pakietów, szybkości WAN, szyfru VPN, rozmiaru pakietów i metody testu.
+
+Przed wykorzystaniem powyższych wartości przepustowości do planowania wydajności potrzebny jest powtarzalny zapis testu. Zapisz dokładny sprzęt, wersję oprogramowania, interfejsy WAN i LAN, rozmiar pakietów, protokół VPN, reguły IDS, kierunek ruchu i czas trwania testu. Dopóki tych danych brakuje, traktuj liczby jako orientacyjne.
+
+Aktualna dokumentacja Firewalla wymienia rodziny Gold SE, Gold Plus, Gold Pro i Purple SE. Dla pełnego zestawu funkcji zaleca Router Mode. Przed zakupem sprawdź dostępność Firewalla Red i pierwotnego Purple, które pojawiają się w starszych materiałach. [Przewodnik zgodności routerów Firewalla](https://help.firewalla.com/hc/en-us/articles/360009401874-Router-Compatibility) opisuje także ograniczenia Bridge Mode.
+
+| Pytanie decyzyjne | Co sprawdzić | Dlaczego to ważne |
+|---|---|---|
+| **Kto zarządza firewallem?** | Obsługa w aplikacji, konsola internetowa, role i procedura odzyskiwania | Złożona polityka zawodzi, gdy nikt nie odpowiada za utrzymanie. |
+| **Co należy odseparować?** | Obsługa VLAN, sieci gościnnej i IoT, VPN oraz reguł między VLAN-ami | Izolacja urządzeń zależy od routingu i polityki, a nie etykiety produktu. |
+| **Co ma działać po awarii?** | CARP, kopia konfiguracji, sprzęt zapasowy i test przywracania | Pojedyncze urządzenie nadal stanowi pojedynczą domenę awarii. |
+| **Jaki ruch wymaga inspekcji?** | Ograniczenia widoczności TLS, reguły IDS, szyfrowany DNS i obsługa fałszywych alarmów | Szyfrowany ruch ogranicza wnioski na poziomie aplikacji. |
+
+### Bezpieczna kolejność pierwszej konfiguracji
+
+1. Wyeksportuj konfigurację obecnego routera i zapisz szczegóły połączenia od dostawcy internetu.
+2. Utwórz sieć zarządzającą i ogranicz administrację firewallem do zaufanych hostów.
+3. Przed dodaniem urządzeń utwórz oddzielne sieci LAN, gościnną i IoT.
+4. Dodaj reguły ruchu wychodzącego dla wymaganych usług. Zacznij od rejestrowania i wąskich wyjątków.
+5. Włącz VPN i IDS po sprawdzeniu podstawowej łączności.
+6. Zapisz kopię konfiguracji i przetestuj jej przywracanie na zapasowym sprzęcie lub w laboratorium.
+
+OPNsense opisuje osobno przełączanie awaryjne CARP i IPS oparte na Suricata. Przeczytaj [przewodnik OPNsense o wysokiej dostępności](https://docs.opnsense.org/manual/hacarp.html) i [przewodnik IPS](https://docs.opnsense.org/manual/ips.html), zanim uznasz domyślną instalację za projekt wysokiej dostępności lub zapobiegania atakom.
+
 ______
 
 ## Migracja i współistnienie
@@ -360,6 +386,14 @@ Wszystkie trzy mogą współistnieć w różnych topologiach sieci:
 - **Łączenie VPN w łańcuch**: Użyj jednego rozwiązania jako serwera VPN, a drugiego jako klienta dla większej prywatności
 
 ______
+
+## Wybór firewalla i kontrole migracji
+
+Wybór firewalla wpływa na routing, aktualizacje, rejestrowanie, dostęp zdalny i odzyskiwanie. Najpierw porównaj sposób obsługi, a dopiero potem wartości przepustowości.
+
+Zapisz bieżące ustawienia WAN, VLAN-y, rezerwacje DHCP, politykę DNS, peerów VPN, przekierowania portów i awaryjną ścieżkę dostępu. Przed migracją wyeksportuj konfigurację i przygotuj sprawdzone urządzenie do wycofania zmian lub obraz przywracania. Zacznij od jednego segmentu sieci, potwierdź dostęp klientów, a potem przenieś kolejny segment.
+
+W sieciach domowych Firewalla często ogranicza pracę konfiguracyjną dzięki urządzeniu i aplikacji. pfSense i OPNsense oferują szerszą kontrolę, jeśli akceptujesz większy nakład administracyjny. Przed poleganiem na starym porównaniu funkcji sprawdź aktualną dokumentację [pfSense](https://docs.netgate.com/pfsense/en/latest/), [OPNsense](https://docs.opnsense.org/) oraz [centrum pomocy Firewalla](https://help.firewalla.com/).
 
 ## Podsumowanie: którą zaporę wybrać w 2026 roku?
 
@@ -408,3 +442,6 @@ ______
 5. [Dokumentacja Netgate pfSense](https://docs.netgate.com/pfsense/en/latest/)
 6. [Dokumentacja OPNsense](https://docs.opnsense.org/)
 7. [Baza wiedzy Firewalla](https://help.firewalla.com/)
+8. [Przewodniki konfiguracji Firewalla Router Mode](https://help.firewalla.com/hc/en-us/articles/4411167832851-Firewalla-Router-Mode-Configuration-Guides)
+9. [Dokumentacja OPNsense o wysokiej dostępności](https://docs.opnsense.org/manual/hacarp.html)
+10. [Dokumentacja OPNsense o zapobieganiu włamaniom](https://docs.opnsense.org/manual/ips.html)

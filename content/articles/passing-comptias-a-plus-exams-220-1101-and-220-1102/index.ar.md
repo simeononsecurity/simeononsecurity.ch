@@ -1,7 +1,7 @@
 ---
 title: "اجتياز اختبارات CompTIA A+: نصائح واستراتيجيات"
 date: 2023-02-24
-lastmod: 2026-11-24
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: "نصائح واستراتيجيات لاجتياز اختبارات CompTIA A+، تشمل الاختصارات الأساسية ومعرفة المعدات وإجراءات استكشاف الأخطاء الشائعة."
@@ -88,7 +88,7 @@ CompTIA A+ شهادة مستقلة عن الشركات المصنّعة، وتغ
 
 تساعد الاختبارات التجريبية على تحديد نقاط الضعف وتطوير مهارات أداء الاختبار والتعرف على تنسيقه. ومن الموارد المعروفة:
 
-- [**SimeonOnSecurity's A Plus Practice Test**](https://simeononsecurity.com/a-plus-practice-test)
+- [**اختبار تدريبي A Plus من SimeonOnSecurity**](https://simeononsecurity.com/a-plus-practice-test)
 - [**تدريبات CertMaster من CompTIA**](https://www.comptia.org/training/certmaster-practice/a): يقدم اختبارات وتمارين تساعدك على الاستعداد للاختبار الفعلي.
 - [**ExamCompass**](https://www.examcompass.com/): يقدم اختبارات مجانية لشهادة CompTIA A+ وشهادات تقنية معلومات أخرى.
 - [**Udemy**](https://www.udemy.com/): يقدم دورات مدفوعة واختبارات تدريبية لاختبارات CompTIA A+.

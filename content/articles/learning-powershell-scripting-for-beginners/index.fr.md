@@ -3,7 +3,7 @@ title: "PowerShell Scripting : Un guide pas à pas pour les débutants afin d'au
 draft: false
 toc: true
 date: 2023-02-25
-lastmod: 2026-11-14
+lastmod: 2026-11-29
 description: "Apprenez les bases de l'écriture de scripts PowerShell et automatisez des tâches grâce à ce guide pas à pas pour les débutants, qui couvre les cmdlets, les boucles, les fonctions et bien plus encore."
 genre: ["Technologie", "Programmation", "Automatisation", "Fenêtres", "Scripting", "IT", "Tâches administratives", "Gestion informatique", "Développement de logiciels", "Codage"]
 tags: ["Scripting PowerShell", "Automatisation PowerShell", "Scripting Windows", "Les cmdlets PowerShell", "Modules PowerShell", "Boucles PowerShell", "Instructions conditionnelles PowerShell", "Fonctions PowerShell", "Meilleures pratiques PowerShell", "Débogage de PowerShell", "Tests PowerShell", "Variables PowerShell", "PowerShell ISE", "Remoting PowerShell", "Technologies Microsoft", "Automatisation des technologies de l'information", "gestion informatique", "codage pour les débutants", "les tâches administratives", "Idées de scripts PowerShell", "sauvegardes automatisées", "gestion des fichiers", "informations sur le système", "gestion des utilisateurs", "installation du logiciel", "configuration du réseau", "automatisation de la sécurité", "planification des tâches", "manipulation du registre", "administration à distance"]
@@ -11,7 +11,7 @@ cover: "/img/cover/A_cartoon_character_holding_a_script_and_standing.webp"
 coverAlt: "Un personnage de bande dessinée tenant un script et se tenant devant un ordinateur avec une invite PowerShell, indiquant la facilité d'utilisation des scripts PowerShell pour les débutants"
 coverCaption: ""
 ---
- Les scripts PowerShell pour les débutants**
+** Les scripts PowerShell pour les débutants**
 
 PowerShell est un puissant shell de ligne de commande et un langage de script développé par Microsoft. Il offre un large éventail de commandes et de fonctionnalités permettant de gérer et d'automatiser divers aspects du système d'exploitation Windows et d'autres technologies Microsoft. Dans cet article, nous aborderons les bases de l'écriture de scripts PowerShell pour les débutants et fournirons un guide étape par étape pour commencer.
 
@@ -37,6 +37,22 @@ Une fois PowerShell installé, vous pouvez le démarrer en suivant les étapes s
 2. Sélectionnez "Windows PowerShell" dans les résultats de la recherche.
 3. PowerShell s'ouvre dans une nouvelle fenêtre.
 
+### Écrire des scripts PowerShell dans Visual Studio Code
+
+Pour profiter d’un environnement de script plus complet, vous pouvez utiliser Visual Studio Code (VS Code), un environnement de développement intégré (IDE) populaire. VS Code propose la coloration syntaxique, la complétion de code, le débogage et un terminal intégré. Pour commencer à écrire des scripts PowerShell dans VS Code, suivez ces étapes :
+
+1. Installez Visual Studio Code depuis le [site officiel](https://code.visualstudio.com/).
+2. Installez l’extension « PowerShell » de Microsoft depuis le magasin d’extensions de VS Code.
+3. Ouvrez un fichier de script PowerShell (.ps1) dans VS Code pour commencer.
+
+### PowerShell pour l’administration système
+
+PowerShell est un outil polyvalent pour l’administration système. Des commandes sur une seule ligne aux flux d’automatisation complexes, il simplifie les tâches qui demanderaient autrement une intervention manuelle. Sa plateforme de script unifiée fonctionne sous Windows, Linux et macOS et fournit aux administrateurs des outils cohérents pour gérer différents environnements.
+
+### Passer de l’invite de commandes à Windows PowerShell
+
+Si vous connaissez l’invite de commandes et souhaitez passer à Windows PowerShell, la transition est simple. Les scripts Windows PowerShell reposent sur les concepts de l’invite de commandes, tout en offrant des possibilités plus avancées. Vous pouvez vous appuyer sur vos connaissances et découvrir progressivement les fonctionnalités et les cmdlets de PowerShell.
+
 ### Les bases de PowerShell
 
 PowerShell fournit une interface de ligne de commande qui permet aux utilisateurs d'interagir avec le système d'exploitation. Les commandes de PowerShell sont appelées cmdlets et sont organisées en modules. Pour afficher la liste des modules disponibles, utilisez la commande Get-Module :
@@ -60,6 +76,19 @@ PowerShell prend également en charge les alias, qui sont des noms plus courts p
 Get-Alias
 ```
 
+## Fichiers de script et stratégie d’exécution
+Les fichiers de script PowerShell portent l’extension .ps1. Avant de les exécuter, vous devrez peut-être définir la stratégie d’exécution, qui détermine si les scripts peuvent être exécutés et quels types sont autorisés. Utilisez Set-ExecutionPolicy pour la définir. Par exemple, pour autoriser l’exécution de scripts, vous pouvez utiliser :
+
+```powershell
+Set-ExecutionPolicy RemoteSigned
+```
+
+ou (uniquement pour les tests) :
+
+```powershell
+Set-ExecutionPolicy Undefined
+```
+
 ### PowerShell Scripting
 L'écriture de scripts PowerShell est une fonction puissante qui permet aux utilisateurs d'automatiser diverses tâches administratives. Les scripts PowerShell prennent en charge les variables, les boucles, les instructions conditionnelles et les fonctions, ce qui en fait un outil puissant pour l'automatisation.
 
@@ -76,9 +105,9 @@ $name = "John"
 Les boucles sont utilisées pour répéter un bloc de code un certain nombre de fois. PowerShell prend en charge les types de boucles suivants :
 
 - **For loop** : répète un bloc de code un certain nombre de fois.
-- Boucle While** : répète un bloc de code tant qu'une condition est remplie.
-- Boucle Do-While** : répète un bloc de code au moins une fois et ensuite tant qu'une condition est vraie.
-- Boucle orEach** : répète un bloc de code pour chaque élément d'une collection.
+- **Boucle While** : répète un bloc de code tant qu'une condition est remplie.
+- **Boucle Do-While** : répète un bloc de code au moins une fois et ensuite tant qu'une condition est vraie.
+- **Boucle orEach** : répète un bloc de code pour chaque élément d'une collection.
 
 Par exemple, le code suivant utilise une boucle For pour imprimer les nombres 1 à 5 :
 ```powershell
@@ -94,8 +123,8 @@ Déclarations conditionnelles
 Les instructions conditionnelles sont utilisées pour exécuter un bloc de code si une certaine condition est vraie. PowerShell prend en charge les types d'instructions conditionnelles suivants :
 
 - **If statement** : exécute un bloc de code si une condition est vraie.
-- Instruction If-Else** : exécute un bloc de code si une condition est vraie, et un autre bloc de code si la condition est fausse.
-- L'instruction Switch** : compare une valeur à un ensemble de correspondances possibles et exécute un bloc de code pour la première correspondance trouvée.
+- **Instruction If-Else** : exécute un bloc de code si une condition est vraie, et un autre bloc de code si la condition est fausse.
+- **L'instruction Switch** : compare une valeur à un ensemble de correspondances possibles et exécute un bloc de code pour la première correspondance trouvée.
 
 Par exemple, le code suivant utilise une instruction If pour vérifier si un nombre est supérieur à 5 :
 
@@ -108,8 +137,8 @@ if ($number -gt 5) {
 #### Fonctions
 Les fonctions sont des blocs de code réutilisables qui exécutent une tâche spécifique. Les fonctions prennent des paramètres en entrée et renvoient des valeurs en sortie. PowerShell prend en charge les types de fonctions suivants :
 
-- Bloc de script** : bloc de code pouvant être exécuté.
-- Fonction avancée : une fonction qui inclut des métadonnées et une validation des paramètres.
+- **Bloc de script** : bloc de code pouvant être exécuté.
+- **Fonction avancée** : une fonction qui inclut des métadonnées et une validation des paramètres.
 
 Par exemple, le code suivant définit une fonction qui additionne deux nombres :
 ```powershell
@@ -171,10 +200,10 @@ Get-InstalledModule
 Lorsque vous écrivez des **scripts PowerShell**, il est important de suivre les meilleures pratiques pour garantir que les scripts sont **sécurisés**, **fiables** et **maintenables**. Voici quelques bonnes pratiques à garder à l'esprit :
 
 - **Utiliser des noms de variables descriptifs** : Utilisez des noms de variables qui indiquent clairement leur objectif.
-- Utilisez des commentaires** : Utilisez des commentaires pour expliquer l'objectif du code.
-- Utiliser la gestion des erreurs** : Utilisez la gestion des erreurs pour traiter les erreurs et les exceptions de manière élégante. Les `Try...Catch...Finally` de PowerShell vous permet de gérer les exceptions et de prendre les mesures qui s'imposent. [Documentation Microsoft](https://docs.microsoft.com/en-us/powershell/scripting/learn/deep-dives/everything-about-try-catch-finally?view=powershell-7.1)
+- **Utilisez des commentaires** : Utilisez des commentaires pour expliquer l'objectif du code.
+- **Utiliser la gestion des erreurs** : Utilisez la gestion des erreurs pour traiter les erreurs et les exceptions de manière élégante. Les `Try...Catch...Finally` de PowerShell vous permet de gérer les exceptions et de prendre les mesures qui s'imposent. [Documentation Microsoft](https://docs.microsoft.com/en-us/powershell/scripting/learn/deep-dives/everything-about-try-catch-finally?view=powershell-7.1)
 - **Tester les scripts de manière approfondie** : Testez soigneusement les scripts pour vous assurer qu'ils fonctionnent comme prévu. Vous pouvez utiliser **Pester**, un cadre de test pour PowerShell, pour écrire et exécuter des tests unitaires pour vos scripts. [Documentation de Pester](https://pester.dev/)
-- Utiliser des fonctions et des modules** : Utilisez les fonctions et les modules pour organiser le code et améliorer sa réutilisation. Les fonctions vous permettent de décomposer votre code en éléments plus petits et plus faciles à gérer, tandis que les modules fournissent un moyen d'empaqueter et de distribuer votre code. [À propos des fonctions](https://docs.microsoft.com/en-us/powershell/scripting/learn/deep-dives/everything-about-functions?view=powershell-7.1), [À propos des modules](https://docs.microsoft.com/en-us/powershell/scripting/learn/deep-dives/everything-about-modules?view=powershell-7.1)
+- **Utiliser des fonctions et des modules** : Utilisez les fonctions et les modules pour organiser le code et améliorer sa réutilisation. Les fonctions vous permettent de décomposer votre code en éléments plus petits et plus faciles à gérer, tandis que les modules fournissent un moyen d'empaqueter et de distribuer votre code. [À propos des fonctions](https://docs.microsoft.com/en-us/powershell/scripting/learn/deep-dives/everything-about-functions?view=powershell-7.1), [À propos des modules](https://docs.microsoft.com/en-us/powershell/scripting/learn/deep-dives/everything-about-modules?view=powershell-7.1)
 - **Éviter le codage en dur des valeurs** : Évitez de coder des valeurs en dur dans le script et utilisez plutôt des paramètres ou des variables. Cela rend vos scripts plus flexibles et réutilisables. Vous pouvez passer des paramètres à vos scripts à l'aide de la fonction `param` mot-clé. [Documentation Microsoft](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_functions_advanced_parameters?view=powershell-7.1)
 - **Utiliser la sortie verbeuse** : Utilisez la sortie verbeuse pour fournir des informations supplémentaires sur la progression du script. Vous pouvez utiliser l'option `Write-Verbose` cmdlet pour afficher des messages verbeux lors de l'exécution du script. [Documentation Microsoft](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/write-verbose?view=powershell-7.1)
 

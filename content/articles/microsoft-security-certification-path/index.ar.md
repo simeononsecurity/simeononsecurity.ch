@@ -1,7 +1,7 @@
 ---
 title: "ابنِ مستقبلك في الأمن السيبراني"
 date: 2023-12-12
-lastmod: 2026-11-12
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: "تعرّف على مسار شهادات الأمان من Microsoft وكيف تدعم هذه الشهادات مسيرتك المهنية في الأمن السيبراني."
@@ -26,7 +26,7 @@ ______
 
 يتجلى **التزام Microsoft بالأمان** في برامج الشهادات لديها. وتلبي هذه الشهادات الطلب المتزايد على خبراء الأمن السيبراني في قطاعات مختلفة. عند الحصول عليها، تستطيع:
 
-1. **توسيع معرفتك**: فهم مفاهيم الأمان والممارسات الموصى بها والتقنيات بعمق. تكتسب هذه المعرفة قيمة مع تغير التهديدات. على سبيل المثال، يتضمن مسار شهادات أمان Microsoft دورات مثل [Security Fundamentals](https://docs.microsoft.com/en-us/learn/certifications/exams/sc-900) للتعريف بالمبادئ الأساسية للأمن السيبراني.
+1. **توسيع معرفتك**: فهم مفاهيم الأمان والممارسات الموصى بها والتقنيات بعمق. تكتسب هذه المعرفة قيمة مع تغير التهديدات. على سبيل المثال، يتضمن مسار شهادات أمان Microsoft دورات مثل [أساسيات الأمان](https://docs.microsoft.com/en-us/learn/certifications/exams/sc-900) للتعريف بالمبادئ الأساسية للأمن السيبراني.
 
 2. **تطوير مسيرتك المهنية**: إثبات مهاراتك لتصبح مرشحاً أقوى للأدوار المرتبطة بالأمان. يقدّر أصحاب العمل المتخصصين الحاصلين على شهادات أمان Microsoft. وتثبت شهادة [Microsoft Certified: Azure Security Engineer Associate](https://learn.microsoft.com/en-us/certifications/azure-security-engineer) خبرتك في تأمين بيئات Microsoft Azure، وهي مهارة مهمة لأمان السحابة.
 
@@ -44,7 +44,7 @@ ______
 
 لمزيد من التفاصيل، راجع [صفحة Microsoft Certified: Security, Compliance, and Identity Fundamentals](https://learn.microsoft.com/en-us/credentials/certifications/security-compliance-and-identity-fundamentals/).
 
-{{< figure src="microsoft-certified-fundamentals-badge.svg" alt="Microsoft Certified: Security, Compliance, and Identity Fundamentals" link="https://learn.microsoft.com/en-us/credentials/certifications/security-compliance-and-identity-fundamentals/" >}}
+{{< figure src="microsoft-certified-fundamentals-badge.svg" alt="شارة اعتماد Microsoft: Microsoft Certified: Security, Compliance, and Identity Fundamentals" link="https://learn.microsoft.com/en-us/credentials/certifications/security-compliance-and-identity-fundamentals/" >}}
 
 #### ما هي هذه الشهادة؟
 
@@ -76,7 +76,7 @@ ______
 
 لمزيد من المعلومات، راجع [صفحة Microsoft Certified: Azure Security Engineer Associate](https://learn.microsoft.com/en-us/credentials/certifications/azure-security-engineer/).
 
-{{< figure src="microsoft-certified-associate-badge.svg" alt="Microsoft Certified: Azure Security Engineer Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/azure-security-engineer/" >}}
+{{< figure src="microsoft-certified-associate-badge.svg" alt="شارة اعتماد Microsoft: Microsoft Certified: Azure Security Engineer Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/azure-security-engineer/" >}}
 
 #### ما هي هذه الشهادة؟
 
@@ -108,7 +108,7 @@ ______
 
 لمزيد من المعلومات، راجع [صفحة Microsoft Certified: Information Protection and Compliance Administrator Associate](https://learn.microsoft.com/en-us/credentials/certifications/information-protection-and-compliance-administrator/).
 
-{{< figure src="microsoft-certified-associate-badge.svg" alt="Microsoft Certified: Information Protection and Compliance Administrator Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/information-protection-and-compliance-administrator/" >}}
+{{< figure src="microsoft-certified-associate-badge.svg" alt="شارة اعتماد Microsoft: Microsoft Certified: Information Protection and Compliance Administrator Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/information-protection-and-compliance-administrator/" >}}
 
 #### ما هي هذه الشهادة؟
 
@@ -140,7 +140,7 @@ ______
 
 [اعرف المزيد عن Microsoft Certified: Security Operations Analyst Associate](https://learn.microsoft.com/en-us/credentials/certifications/security-operations-analyst/)
 
-{{< figure src="microsoft-certified-associate-badge.svg" alt="Microsoft Certified: Security Operations Analyst Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/security-operations-analyst/" >}}
+{{< figure src="microsoft-certified-associate-badge.svg" alt="شارة اعتماد Microsoft: Microsoft Certified: Security Operations Analyst Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/security-operations-analyst/" >}}
 
 #### ما هي هذه الشهادة؟
 
@@ -172,7 +172,7 @@ ______
 
 [اعرف المزيد عن Microsoft Certified: Identity and Access Administrator Associate](https://learn.microsoft.com/en-us/credentials/certifications/identity-and-access-administrator/)
 
-{{< figure src="microsoft-certified-associate-badge.svg" alt="Microsoft Certified: Identity and Access Administrator Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/identity-and-access-administrator/" >}}
+{{< figure src="microsoft-certified-associate-badge.svg" alt="شارة اعتماد Microsoft: Microsoft Certified: Identity and Access Administrator Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/identity-and-access-administrator/" >}}
 
 #### ما هي هذه الشهادة؟
 
@@ -204,7 +204,7 @@ ______
 
 [اعرف المزيد عن Microsoft Certified: Windows Server Hybrid Administrator Associate](https://learn.microsoft.com/en-us/credentials/certifications/windows-server-hybrid-administrator/)
 
-{{< figure src="microsoft-certified-associate-badge.svg" alt="Microsoft Certified: Windows Server Hybrid Administrator Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/windows-server-hybrid-administrator/" >}}
+{{< figure src="microsoft-certified-associate-badge.svg" alt="شارة اعتماد Microsoft: Microsoft Certified: Windows Server Hybrid Administrator Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/windows-server-hybrid-administrator/" >}}
 
 #### ما هي هذه الشهادة؟
 
@@ -236,7 +236,7 @@ ______
 
 [اعرف المزيد عن Microsoft Certified: Cybersecurity Architect Expert](https://learn.microsoft.com/en-us/credentials/certifications/cybersecurity-architect-expert/)
 
-{{< figure src="microsoft-certified-expert-badge.svg" alt="Microsoft Certified: Cybersecurity Architect Expert" link="https://learn.microsoft.com/en-us/credentials/certifications/cybersecurity-architect-expert/" >}}
+{{< figure src="microsoft-certified-expert-badge.svg" alt="شارة اعتماد Microsoft: Microsoft Certified: Cybersecurity Architect Expert" link="https://learn.microsoft.com/en-us/credentials/certifications/cybersecurity-architect-expert/" >}}
 
 #### ما هي هذه الشهادة؟
 

@@ -1,12 +1,12 @@
 ---
 title: "هل ينبغي أن تتعلم البرمجة للعمل في تقنية المعلومات والأمن السيبراني؟"
 date: 2023-02-12
-lastmod: 2026-11-07
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: "حدّد مهارات البرمجة التي تدعم مسارك في تقنية المعلومات أو الأمن السيبراني، ثم ابدأ بـ PowerShell أو Bash أو Python أو Ansible أو Packer أو Terraform."
-genre: ["IT and Cyber Security", "Programming Skills", "Career Advancement", "Automation", "Command Line", "Scripting", "Infrastructure Deployment", "Data Analysis", "Security Testing", "Professional Development"]
-tags: ["IT and Cyber Security", "Programming Skills", "Career Advancement", "PowerShell", "Bash", "Python", "Ansible", "Packer", "Terraform", "Automation", "Command Line", "Scripting", "Infrastructure Deployment", "Data Analysis", "Security Testing", "IT Careers", "Cyber Security Careers", "IT Professionals", "Cyber Security Professionals", "Network Automation", "Security Analysis", "Scripting Languages", "Configuration Management", "Infrastructure as Code", "IT Automation", "IT Industry", "Cyber Security Industry", "Job Market", "IT Skills"]
+genre: ["تقنية المعلومات والأمن السيبراني", "مهارات البرمجة", "التقدم المهني", "الأتمتة", "سطر الأوامر", "كتابة السكربتات", "نشر البنية التحتية", "تحليل البيانات", "اختبار الأمان", "التطوير المهني"]
+tags: ["تقنية المعلومات والأمن السيبراني", "مهارات البرمجة", "التقدم المهني", "PowerShell", "Bash", "Python", "Ansible", "Packer", "Terraform", "الأتمتة", "سطر الأوامر", "كتابة السكربتات", "نشر البنية التحتية", "تحليل البيانات", "اختبار الأمان", "وظائف تقنية المعلومات", "وظائف الأمن السيبراني", "متخصصو تقنية المعلومات", "متخصصو الأمن السيبراني", "أتمتة الشبكات", "تحليل الأمان", "لغات السكربت", "إدارة التكوين", "البنية التحتية كرمز", "أتمتة تقنية المعلومات", "قطاع تقنية المعلومات", "قطاع الأمن السيبراني", "سوق العمل", "مهارات تقنية المعلومات"]
 cover: "/img/cover/A_person_sitting_in_front_of_a_computer_typing_code.webp"
 coverAlt: "شخص يجلس أمام حاسوب ويكتب التعليمات البرمجية في واجهة سطر الأوامر، مع ظهور أسطر نصية على الشاشة."
 coverCaption: "أطلق العنان لقوة البرمجة في تقنية المعلومات والأمن السيبراني."

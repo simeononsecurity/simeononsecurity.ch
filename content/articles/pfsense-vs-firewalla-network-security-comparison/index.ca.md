@@ -1,7 +1,7 @@
 ---
 title: "pfSense vs Firewalla vs OPNsense"
 date: 2023-11-14
-lastmod: 2026-10-08
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: Comparació exhaustiva 2026 de les solucions de tallafocs pfSense, Firewalla i OPNsense per a la seguretat de xarxes domèstiques i empresarials. Troba l'opció millor per a les teves necessitats.
@@ -132,25 +132,24 @@ ______
 Firewalla ofereix diversos models de maquinari per adaptar-se a diferents necessitats:
 
 - **Firewalla Gold**: Model d'alt rendiment amb ports de 2,5 Gbps, adequat per internet gigabit+
-- **Firewalla Gold Plus**: Versió millorada amb ports SFP+ de 10 Gbps per connexions multi-gigabit
+- **Firewalla Gold Plus**: Versió millorada amb ports SFP+ de 10 Gbps per connexions diversos gigabits
 - **Firewalla Purple**: Opció de nivell mitjà per a xarxes més petites
 - **Firewalla Red**: Dispositiu d'entrada per a xarxes domèstiques bàsiques
 
 ### Funcions Clau de Firewalla
 
-**Desplegament sense contacte**: Procés de configuració senzill mitjançant aplicació mòbil. No es requereix experiència en xarxes
-**Monitoratge d'activitat en temps real**: Panells visuals que mostren tota l'activitat de la xarxa per dispositiu, aplicació i categoria
-**Anàlisi de comportament amb IA**: L'aprenentatge automàtic detecta patrons de trànsit anòmals i amenaces potencials
-**Filtrat de contingut complet**: Bloqueja categories de webs, contingut per a adults, anuncis i rastrejadors
-**Servidor i client VPN**: Servidor OpenVPN i WireGuard integrat per accés remot. Client VPN per enrutar trànsit a través de proveïdors VPN comercials
-**Bloqueig d'anuncis**: Bloqueig d'anuncis i rastrejadors a tota la xarxa sense programari addicional
-**Segmentació de dispositius IoT**: Categorizació automàtica de dispositius amb assignació fàcil de VLAN
-**Controls familiars**: Gestió del temps de pantalla, aplicació de cerca segura i informes d'activitat
-**Detecció d'intrusions**: Monitoratge en temps real de patrons d'atac coneguts
-**Cua intel·ligent**: Priorització intel·ligent del trànsit sense configuració manual
-**Suport Multi-WAN**: Equilibri de càrrega i failover en models Gold/Gold Plus
-**Gestió al núvol**: Gestió remota de múltiples dispositius Firewalla via aplicació
-
+- **Desplegament sense contacte**: Procés de configuració senzill mitjançant aplicació mòbil. No es requereix experiència en xarxes
+- **Monitoratge d'activitat en temps real**: Panells visuals que mostren tota l'activitat de la xarxa per dispositiu, aplicació i categoria
+- **Anàlisi de comportament amb IA**: L'aprenentatge automàtic detecta patrons de trànsit anòmals i amenaces potencials
+- **Filtrat de contingut complet**: Bloqueja categories de webs, contingut per a adults, anuncis i rastrejadors
+- **Servidor i client VPN**: Servidor OpenVPN i WireGuard integrat per accés remot. Client VPN per enrutar trànsit a través de proveïdors VPN comercials
+- **Bloqueig d'anuncis**: Bloqueig d'anuncis i rastrejadors a tota la xarxa sense programari addicional
+- **Segmentació de dispositius IoT**: Categorizació automàtica de dispositius amb assignació fàcil de VLAN
+- **Controls familiars**: Gestió del temps de pantalla, aplicació de cerca segura i informes d'activitat
+- **Detecció d'intrusions**: Monitoratge en temps real de patrons d'atac coneguts
+- **Cua intel·ligent**: Priorització intel·ligent del trànsit sense configuració manual
+- **Suport Multi-WAN**: Equilibri de càrrega i failover en models Gold/Gold Plus
+- **Gestió al núvol**: Gestió remota de múltiples dispositius Firewalla via aplicació
 ### Aplicació mòbil Firewalla
 
 La pedra angular de l'experiència d'usuari de Firewalla és la seva aplicació mòbil (iOS/Android):
@@ -263,10 +262,9 @@ Basat en maquinari equivalent (Intel i5 de 4 nuclis, 8GB RAM):
 
 ### Escalabilitat
 
-**pfSense**: Escala des de xarxes domèstiques fins a desplegaments empresarials de multi-gigabit amb maquinari adequat
-**OPNsense**: Escalabilitat similar a pfSense. Gestiona càrregues de nivell empresarial
-**Firewalla**: Millor per a llars i petites/mitjanes empreses (fins a 10 Gbps amb Gold Plus)
-
+- **pfSense**: Escala des de xarxes domèstiques fins a desplegaments empresarials de diversos gigabits amb maquinari adequat
+- **OPNsense**: Escalabilitat similar a pfSense. Gestiona càrregues de nivell empresarial
+- **Firewalla**: Millor per a llars i petites/mitjanes empreses (fins a 10 Gbps amb Gold Plus)
 ______
 
 ## Recomanacions per Casos d'Ús
@@ -298,7 +296,7 @@ Per a qui gaudeix de manipular i aprendre, tant pfSense com OPNsense ofereixen u
 
 **Guanyador: pfSense o OPNsense**
 
-Els entorns empresarials necessiten les funcionalitats avançades, capacitats de monitoratge i configuracions HA que ofereixen pfSense i OPNsense. Ambdós poden escalar a requisits multi-gigabit.
+Els entorns empresarials necessiten les funcionalitats avançades, capacitats de monitoratge i configuracions HA que ofereixen pfSense i OPNsense. Ambdós poden escalar a requisits diversos gigabits.
 
 **Per què no Firewalla?** Li falten gestió de nivell empresarial, HA i funcions avançades de routing.
 
@@ -341,6 +339,32 @@ ______
 | **Flexibilitat de Maquinari** | Qualsevol x86 | Qualsevol x86 | Només propietari |
 | **Alta Disponibilitat** | ✅ | ✅ | ❌ |
 
+
+## Límits de la comparació i comprovacions actuals
+
+La taula de funcions és un bon punt de partida. No demostra que la protecció ni el rendiment siguin equivalents. El resultat depèn del producte de tallafoc, del model de l’aparell, de la versió del programari, dels paquets activats, de la velocitat WAN, del xifratge VPN, de la mida dels paquets i del mètode de prova.
+
+Abans d’utilitzar les xifres de rendiment per planificar capacitat, cal un registre de prova reproduïble. Anota el maquinari i la versió del programari exactes, les interfícies WAN i LAN, la mida dels paquets, el protocol VPN, les regles IDS, el sentit del trànsit i la durada de la prova. Considera les xifres orientatives fins que disposis d’aquestes dades.
+
+La documentació actual de Firewalla enumera les famílies Gold SE, Gold Plus, Gold Pro i Purple SE, i recomana Router Mode per aprofitar totes les funcions. Comprova la disponibilitat actual abans de comprar Firewalla Red o el Purple original, esmentats en referències antigues. La [guia de compatibilitat d’encaminadors de Firewalla](https://help.firewalla.com/hc/en-us/articles/360009401874-Router-Compatibility) també explica els límits de Bridge Mode.
+
+| Pregunta per decidir | Evidència que cal comprovar | Per què és important |
+|---|---|---|
+| **Qui gestiona el tallafoc?** | Flux de l’aplicació, consola web, gestió de rols i procés de recuperació | Una política complexa falla si ningú n’assumeix el manteniment. |
+| **Què cal segmentar?** | Suport de VLAN, xarxes de convidats i IoT, VPN i regles entre VLAN | L’aïllament dels dispositius depèn de l’encaminament i les polítiques, no de les etiquetes comercials. |
+| **Què ha de continuar funcionant si hi ha una avaria?** | CARP, còpia de seguretat de la configuració, maquinari de reserva i prova de restauració | Un únic aparell continua sent un únic domini de fallada. |
+| **Quin trànsit s’ha d’inspeccionar?** | Límits de visibilitat TLS, regles IDS, DNS xifrat i gestió dels falsos positius | El trànsit xifrat limita les conclusions a nivell d’aplicació. |
+
+### Seqüència inicial d’instal·lació segura
+
+1. Exporta la configuració de l’encaminador actual i anota les dades de connexió de l’ISP.
+2. Crea una xarxa de gestió i limita l’administració del tallafoc als hosts de confiança.
+3. Crea xarxes separades per a LAN, convidats i IoT abans d’afegir dispositius.
+4. Afegeix regles de sortida per als serveis necessaris. Comença amb el registre i excepcions concretes.
+5. Activa VPN i IDS quan la connectivitat bàsica funcioni.
+6. Desa una còpia de seguretat de la configuració i prova’n la restauració en maquinari de reserva o en un entorn de laboratori.
+
+OPNsense documenta per separat la commutació per error amb CARP i l’IPS basat en Suricata. Llegeix la [guia d’alta disponibilitat d’OPNsense](https://docs.opnsense.org/manual/hacarp.html) i la [guia d’IPS](https://docs.opnsense.org/manual/ips.html) abans de considerar una instal·lació predeterminada un disseny d’alta disponibilitat o de prevenció.
 ______
 
 ## Migració i Convivència
@@ -360,6 +384,14 @@ Els tres poden coexistir en diverses topologies de xarxa:
 - **Encadenament VPN**: Usa un com a servidor VPN i un altre com a client per a més privadesa
 
 ______
+
+## Selecció del tallafoc i comprovacions de migració
+
+L’elecció del tallafoc afecta l’encaminament, les actualitzacions, els registres, l’accés remot i la recuperació. Compara el flux de gestió abans de comparar les xifres de rendiment.
+
+Anota la configuració WAN actual, les VLAN, les reserves DHCP, la política DNS, els peers VPN, els reenviaments de ports i la via d’accés d’emergència. Exporta la configuració abans de migrar i conserva un dispositiu de reversió o una imatge de restauració provada. Comença amb un segment de xarxa, confirma l’accés dels clients i després mou el següent segment.
+
+A les xarxes domèstiques, Firewalla sovint redueix la feina de configuració amb el seu aparell i l’aplicació. pfSense i OPNsense ofereixen més control si acceptes més administració. Consulta la documentació actual de [pfSense](https://docs.netgate.com/pfsense/en/latest/), [OPNsense](https://docs.opnsense.org/) i el [centre d’ajuda de Firewalla](https://help.firewalla.com/) abans de confiar en una comparació antiga de funcions.
 
 ## Conclusió: Quin Tallafocs Has d'Escollir el 2026?
 
@@ -408,3 +440,6 @@ ______
 5. [Documentació de Netgate pfSense](https://docs.netgate.com/pfsense/en/latest/)
 6. [Documentació d'OPNsense](https://docs.opnsense.org/)
 7. [Base de Coneixement de Firewalla](https://help.firewalla.com/)
+8. [Guies de configuració de Router Mode de Firewalla](https://help.firewalla.com/hc/en-us/articles/4411167832851-Firewalla-Router-Mode-Configuration-Guides)
+9. [Documentació d’alta disponibilitat d’OPNsense](https://docs.opnsense.org/manual/hacarp.html)
+10. [Documentació de prevenció d’intrusions d’OPNsense](https://docs.opnsense.org/manual/ips.html)

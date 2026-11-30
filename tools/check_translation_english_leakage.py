@@ -95,6 +95,9 @@ GENERIC_ENGLISH_TECHNICAL_TERMS = {
     "continuous delivery", "devops workflows", "compliance management", "penetration testing",
     "captive portal", "companion raspberry pi",
 }
+LOWERCASE_GENERIC_ENGLISH_TERMS = {
+    "zh": {"workforce"},
+}
 TRANSLITERATED_GENERIC_ENGLISH_TERMS = {
     "bn": {"incident response": {"ইনসিডেন্ট রেসপন্স"}},
     "hi": {"incident response": {"इंसिडेंट रिस्पॉन्स"}},
@@ -105,6 +108,11 @@ TRANSLITERATED_GENERIC_ENGLISH_TERMS = {
     "pa": {"incident response": {"ਇਨਸਿਡੈਂਟ ਰਿਸਪਾਂਸ"}},
 }
 MIXED_PHRASE_FIXED_VALUES = {"astra max", "glm-5 max", "opus max"}
+MIXED_PHRASE_FIXED_TITLES = {
+    "office of the chairman of the joint chiefs of staff",
+    "under secretary of defense for personnel and readiness",
+    "under secretary of defense for intelligence and security",
+}
 MIXED_PHRASE_STRICT_BLOCKER_THRESHOLD = 20
 LOCALE_ACCEPTED_TAXONOMY_LOANWORDS = {
     "de": {"cloud computing", "python interpreter"},
@@ -164,6 +172,8 @@ LOCALIZED_TECHNICAL_LOANWORDS = {
     # Italian uses "password" in standard phrases such as "gestore di password".
     # Exact copied labels still fail the equality check below.
     "it": {"password"},
+    # Dutch uses the cognate "factor" in "Twee-factor-authenticatie".
+    "nl": {"factor"},
 }
 UNLABELED_FENCE_SINGLE_WORD_LABELS = {
     "additional", "category", "common", "description", "device", "done",
@@ -1684,11 +1694,19 @@ def markdown_structure_differences(source: str, target: str) -> dict[str, tuple[
     return differences
 
 
-TABLE_SHARED_TERMS = {"ca": {"cost"}, "fr": {"performance"}, "ro": {"cost"}}
+TABLE_SHARED_TERMS = {
+    "ca": {"cost", "model"},
+    "fr": {"performance"},
+    "nl": {"model"},
+    "pl": {"model"},
+    "ro": {"cost", "model"},
+}
 TABLE_FIXED_NAMES = {
+    "amp for networks",
     "azure",
     "server 2019",
     "defender for cloud",
+    "plex media server",
     "pci dss level 1",
     "sql database database for mysql postgresql",
     "cache for redis",
@@ -1697,6 +1715,7 @@ TABLE_FIXED_NAMES = {
     "migrate for compute engine",
     "n a",
     "n a bigquery dataplex",
+    "cloud platform and infrastructure data management and analytics",
 }
 
 
@@ -2246,12 +2265,30 @@ def copied_english_mixed_phrases(source: str, target: str, locale: str) -> list[
         return []
 
     word_pattern = re.compile(r"[A-Za-z][A-Za-z0-9'-]*")
+    title_patterns = [
+        re.compile(
+            r"(?<![A-Za-z])"
+            + r"\s+".join(re.escape(word) for word in title.split())
+            + r"(?![A-Za-z])",
+            re.I,
+        )
+        for title in MIXED_PHRASE_FIXED_TITLES
+    ]
 
-    def phrases(text: str) -> dict[tuple[tuple[str, ...], tuple[bool, ...]], str]:
-        found: dict[tuple[tuple[str, ...], tuple[bool, ...]], str] = {}
+    def phrases(
+        text: str,
+    ) -> dict[tuple[tuple[str, ...], tuple[bool, ...]], list[tuple[str, bool]]]:
+        found: dict[
+            tuple[tuple[str, ...], tuple[bool, ...]], list[tuple[str, bool]]
+        ] = {}
         for line in visible_text(text).splitlines():
             matches = list(word_pattern.finditer(line))
             words = [match.group() for match in matches]
+            official_title_spans = [
+                match.span()
+                for pattern in title_patterns
+                for match in pattern.finditer(line)
+            ]
             letter_counts = [
                 sum(char.isascii() and char.isalpha() for char in word)
                 for word in words
@@ -2281,24 +2318,54 @@ def copied_english_mixed_phrases(source: str, target: str, locale: str) -> list[
                         tuple(word.lower() for word in original),
                         tuple(word[:1].isupper() for word in original),
                     )
-                    found.setdefault(key, " ".join(original))
+                    window_start = matches[start].start()
+                    window_end = matches[start + size - 1].end()
+                    inside_official_title = any(
+                        title_start <= window_start and window_end <= title_end
+                        for title_start, title_end in official_title_spans
+                    )
+                    found.setdefault(key, []).append(
+                        (" ".join(original), inside_official_title)
+                    )
         return found
 
     source_phrases = phrases(source)
     target_phrases = phrases(target)
     matches = source_phrases.keys() & target_phrases.keys()
-    return sorted(
-        source_phrases[key]
-        for key in matches
-        if " ".join(key[0]) not in MIXED_PHRASE_FIXED_VALUES
-    )
+    findings = []
+    for key in matches:
+        phrase = " ".join(key[0])
+        if phrase in MIXED_PHRASE_FIXED_VALUES:
+            continue
+        phrase_is_title_fragment = any(
+            f" {phrase} " in f" {title} "
+            for title in MIXED_PHRASE_FIXED_TITLES
+        )
+        if (
+            phrase_is_title_fragment
+            and all(in_title for _, in_title in source_phrases[key])
+            and all(in_title for _, in_title in target_phrases[key])
+        ):
+            continue
+        findings.append(source_phrases[key][0][0])
+    return sorted(findings)
+
+
+def copied_lowercase_generic_terms(source: str, target: str, locale: str) -> set[str]:
+    """Find source-matched lowercase terms without flagging title-case official names."""
+    findings = set()
+    for term in LOWERCASE_GENERIC_ENGLISH_TERMS.get(locale, ()):
+        pattern = rf"(?<![A-Za-z0-9_]){re.escape(term)}(?![A-Za-z0-9_])"
+        if re.search(pattern, source) and re.search(pattern, target):
+            findings.add(term)
+    return findings
 
 
 def copied_english_generic_terms(source: str, target: str, locale: str) -> list[str]:
     """Find reviewed generic technical descriptors copied verbatim from English."""
     source_text = visible_text(source)
     target_text = visible_text(target)
-    findings = []
+    findings = copied_lowercase_generic_terms(source_text, target_text, locale)
     for term in GENERIC_ENGLISH_TECHNICAL_TERMS:
         pattern = re.escape(term).replace(r"\ ", r"\s+")
         boundary = rf"(?<![A-Za-z0-9]){pattern}(?![A-Za-z0-9])"
@@ -2313,14 +2380,14 @@ def copied_english_generic_terms(source: str, target: str, locale: str) -> list[
         if term == "multi-gigabit" and accepted_compound:
             continue
         if re.search(boundary, source_text, re.I) and re.search(boundary, target_text, re.I):
-            findings.append(term)
+            findings.add(term)
     for term, variants in TRANSLITERATED_GENERIC_ENGLISH_TERMS.get(locale, {}).items():
         source_pattern = re.escape(term).replace(r"\ ", r"\s+")
         source_boundary = rf"(?<![A-Za-z0-9]){source_pattern}(?![A-Za-z0-9])"
         if re.search(source_boundary, source_text, re.I) and any(
             variant in target_text for variant in variants
         ):
-            findings.append(term)
+            findings.add(term)
     return sorted(findings)
 
 
@@ -2411,11 +2478,15 @@ def high_confidence_english_paragraphs(text: str, locale: str) -> list[str]:
             capitalized = sum(word[0].isupper() for word in title_words)
             if title_words and capitalized / len(title_words) >= 0.6:
                 continue
-        paragraph = normalize(visible_text(raw, include_link_labels=False))
+        visible = visible_text(raw, include_link_labels=False)
+        paragraph = normalize(visible)
         # Keep accented Latin words intact. Dropping them makes some localized
         # prose look English-heavy because short words overlap with English
         # stopwords.
-        tokens = re.findall(r"[^\W\d_]+(?:'[^\W\d_]+)?", paragraph.lower())
+        # Italian elisions such as all'anno are single words. Normalizing the
+        # apostrophe to a space would count "all" as an English signal.
+        token_text = visible.replace("’", "'") if locale == "it" else paragraph
+        tokens = re.findall(r"[^\W\d_]+(?:'[^\W\d_]+)?", token_text.lower())
         if len(tokens) < 12:
             continue
         english_signals = sum(word in ENGLISH_STOPWORDS for word in tokens)
@@ -2566,6 +2637,15 @@ def audit_bundle(source: Path, locales: list[str]) -> list[dict[str, str]]:
         copied_spans = copied_english_prose_spans(source_body, body)
         copied_mixed_phrases = copied_english_mixed_phrases(source_body, body, locale)
         copied_generic_terms = copied_english_generic_terms(source_body, body, locale)
+        if locale in LOWERCASE_GENERIC_ENGLISH_TERMS:
+            metadata_terms = set()
+            for key in ("title", "description", "coverAlt", "coverCaption", "genre", "tags"):
+                metadata_terms.update(copied_lowercase_generic_terms(
+                    visible_text(str(source_meta.get(key, ""))),
+                    visible_text(str(metadata.get(key, ""))),
+                    locale,
+                ))
+            copied_generic_terms = sorted(set(copied_generic_terms) | metadata_terms)
         copied_prose_paragraphs = copied_english_prose_paragraphs(source_body, body)
         copied_list_items = copied_english_list_items(source_body, body)
         english_paragraphs = english_dominant_paragraphs(body, locale)

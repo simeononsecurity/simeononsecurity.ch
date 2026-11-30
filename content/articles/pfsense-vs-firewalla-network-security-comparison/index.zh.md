@@ -1,7 +1,7 @@
 ---
 title: "pfSense vs Firewalla vs OPNsense"
 date: 2023-11-14
-lastmod: 2026-10-08
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: 2026年pfSense、Firewalla和OPNsense防火墙解决方案的全面比较，适用于家庭和企业网络安全。为您的需求找到最佳选择。
@@ -341,6 +341,32 @@ ______
 | **硬件灵活性** | 任何x86 | 任何x86 | 专有硬件 |
 | **高可用性** | ✅ | ✅ | ❌ |
 
+
+## 对比限制与当前检查
+
+功能表可作为有用的起点，但不能证明保护能力或性能相同。结果会受到防火墙产品、设备型号、软件版本、启用的软件包、WAN 速度、VPN 密码套件、数据包大小和测试方法影响。
+
+在使用上文吞吐量数据进行容量规划前，需要可重复的测试记录。记录确切的硬件、软件版本、WAN 和 LAN 接口、数据包大小、VPN 协议、IDS 规则、流量方向和测试时长。获得这些信息前，请将数据视为示例。
+
+Firewalla 当前文档列出 Gold SE、Gold Plus、Gold Pro 和 Purple SE 系列，并建议使用 Router Mode 获得完整功能。旧资料中提到的 Firewalla Red 和初代 Purple，购买前应核实当前是否仍有供应。[Firewalla 路由器兼容性指南](https://help.firewalla.com/hc/en-us/articles/360009401874-Router-Compatibility)也说明了 Bridge Mode 的限制。
+
+| 决策问题 | 需要核实的证据 | 重要原因 |
+|---|---|---|
+| **由谁管理防火墙？** | 应用操作流程、Web 控制台、角色支持和恢复流程 | 无人负责维护时，复杂策略会失效。 |
+| **需要隔离哪些网络？** | VLAN、访客、IoT、VPN 和 VLAN 间规则支持 | 设备隔离取决于路由和策略，而非产品标签。 |
+| **发生故障后哪些功能必须继续运行？** | CARP、配置备份、备用硬件和恢复测试 | 单台设备仍是单一故障点。 |
+| **需要检查哪些流量？** | TLS 可见性限制、IDS 规则、加密 DNS 和误报处理 | 加密流量限制了应用层判断。 |
+
+### 安全的首次设置顺序
+
+1. 导出现有路由器配置，并记录 ISP 接入信息。
+2. 建立管理网络，并将防火墙管理权限限制为可信主机。
+3. 添加设备前，先创建彼此独立的 LAN、访客和 IoT 网络。
+4. 为所需服务添加出站规则。先启用日志记录和范围明确的例外。
+5. 基本连接正常后，再启用 VPN 和 IDS。
+6. 保存配置备份，并在备用硬件或实验环境中测试恢复。
+
+OPNsense 分别记录了 CARP 故障切换和基于 Suricata 的 IPS。不要将默认安装视为高可用或入侵防御设计，请先阅读 [OPNsense 高可用指南](https://docs.opnsense.org/manual/hacarp.html)和 [IPS 指南](https://docs.opnsense.org/manual/ips.html)。
 ______
 
 ## 迁移与共存
@@ -360,6 +386,14 @@ ______
 - **VPN链路**：一端作VPN服务器，另一端作客户端以增强隐私
 
 ______
+
+## 防火墙选择与迁移检查
+
+防火墙选择会影响路由、更新、日志、远程访问和恢复。比较吞吐量数字前，先比较日常管理流程。
+
+记录当前 WAN 设置、VLAN、DHCP 保留、DNS 策略、VPN 对端、端口转发和紧急访问路径。迁移前导出配置，并准备经过测试的回滚设备或恢复镜像。先迁移一个网络分段，确认客户端访问正常，再迁移下一个分段。
+
+对于家庭网络，Firewalla 的设备和应用通常能减少设置工作。如果愿意承担更多管理工作，pfSense 和 OPNsense 提供更广泛的控制能力。依赖旧版功能对比前，请查阅当前的 [pfSense 文档](https://docs.netgate.com/pfsense/en/latest/)、[OPNsense 文档](https://docs.opnsense.org/)和 [Firewalla 帮助中心](https://help.firewalla.com/)。
 
 ## 结论：2026年你该选择哪个防火墙？
 
@@ -411,3 +445,6 @@ ______
 5. [Netgate pfSense文档](https://docs.netgate.com/pfsense/en/latest/)
 6. [OPNsense文档](https://docs.opnsense.org/)
 7. [Firewalla知识库](https://help.firewalla.com/)
+8. [Firewalla Router Mode 配置指南](https://help.firewalla.com/hc/en-us/articles/4411167832851-Firewalla-Router-Mode-Configuration-Guides)
+9. [OPNsense 高可用文档](https://docs.opnsense.org/manual/hacarp.html)
+10. [OPNsense 入侵防御文档](https://docs.opnsense.org/manual/ips.html)

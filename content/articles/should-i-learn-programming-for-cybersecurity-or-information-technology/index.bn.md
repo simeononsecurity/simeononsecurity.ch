@@ -1,12 +1,12 @@
 ---
 title: "আইটি ও সাইবার নিরাপত্তার জন্য কি প্রোগ্রামিং শেখা উচিত?"
 date: 2023-02-12
-lastmod: 2026-11-07
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: "আইটি বা সাইবার নিরাপত্তায় আপনার কর্মপথে সহায়ক প্রোগ্রামিং দক্ষতা বেছে নিন, তারপর PowerShell, Bash, Python, Ansible, Packer বা Terraform দিয়ে শুরু করুন।"
-genre: ["IT and Cyber Security", "Programming Skills", "Career Advancement", "Automation", "Command Line", "Scripting", "Infrastructure Deployment", "Data Analysis", "Security Testing", "Professional Development"]
-tags: ["IT and Cyber Security", "Programming Skills", "Career Advancement", "PowerShell", "Bash", "Python", "Ansible", "Packer", "Terraform", "Automation", "Command Line", "Scripting", "Infrastructure Deployment", "Data Analysis", "Security Testing", "IT Careers", "Cyber Security Careers", "IT Professionals", "Cyber Security Professionals", "Network Automation", "Security Analysis", "Scripting Languages", "Configuration Management", "Infrastructure as Code", "IT Automation", "IT Industry", "Cyber Security Industry", "Job Market", "IT Skills"]
+genre: ["তথ্যপ্রযুক্তি ও সাইবার নিরাপত্তা", "প্রোগ্রামিং দক্ষতা", "কর্মজীবনে অগ্রগতি", "স্বয়ংক্রিয়করণ", "কমান্ড লাইন", "লিপি লেখা", "অবকাঠামো স্থাপন", "তথ্য বিশ্লেষণ", "নিরাপত্তা পরীক্ষা", "পেশাগত উন্নয়ন"]
+tags: ["তথ্যপ্রযুক্তি ও সাইবার নিরাপত্তা", "প্রোগ্রামিং দক্ষতা", "কর্মজীবনে অগ্রগতি", "PowerShell", "Bash", "Python", "Ansible", "Packer", "Terraform", "স্বয়ংক্রিয়করণ", "কমান্ড লাইন", "লিপি লেখা", "অবকাঠামো স্থাপন", "তথ্য বিশ্লেষণ", "নিরাপত্তা পরীক্ষা", "তথ্যপ্রযুক্তিতে পেশা", "সাইবার নিরাপত্তায় পেশা", "তথ্যপ্রযুক্তি পেশাজীবী", "সাইবার নিরাপত্তা পেশাজীবী", "নেটওয়ার্ক স্বয়ংক্রিয়করণ", "নিরাপত্তা বিশ্লেষণ", "স্ক্রিপ্টিং ভাষা", "কনফিগারেশন ব্যবস্থাপনা", "কোড হিসেবে অবকাঠামো", "তথ্যপ্রযুক্তি স্বয়ংক্রিয়করণ", "তথ্যপ্রযুক্তি শিল্প", "সাইবার নিরাপত্তা শিল্প", "চাকরির বাজার", "তথ্যপ্রযুক্তির দক্ষতা"]
 cover: "/img/cover/A_person_sitting_in_front_of_a_computer_typing_code.webp"
 coverAlt: "কম্পিউটারের সামনে বসে কমান্ড-লাইন ইন্টারফেসে কোড লিখছেন একজন ব্যক্তি, পর্দায় লেখা স্ক্রল করছে।"
 coverCaption: "আইটি ও সাইবার নিরাপত্তায় প্রোগ্রামিংয়ের শক্তি কাজে লাগান।"

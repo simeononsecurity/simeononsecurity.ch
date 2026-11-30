@@ -90,11 +90,18 @@
 - When running the strict checker on a frozen snapshot, pass the manifest's
   exact bundle directory containing `index.en.md`, not the outer snapshot
   directory. The outer directory fails the checker's article-path preflight and
-  provides no validation evidence.
+  provides no validation evidence. If the checker script comes from a separate
+  checkout, pass the candidate's absolute `index.en.md` path: relative paths are
+  resolved against the checker's repository root, not the active workspace.
 - Read the actual manifest schema before validating it. Snapshot authors may
   name the English source hash `source_sha256`, `english_source_sha256`, or
   `source_english_sha256`; verify the declared path and hash instead of assuming
   one field name or treating an absent guessed key as source drift.
+  Before marking a snapshot frozen or sending it for review, verify that
+  `snapshot_path` resolves to the candidate directory, the manifest marks the
+  snapshot frozen, and a recomputed content digest matches the manifest's exact
+  file set. A copied manifest from another batch does not freeze the current
+  directory.
 - Before assigning remaining locales in an unfinished candidate, enumerate its
   actual `index.<code>.md` files and verify their hashes against the candidate
   records. Derive the missing-code set from Hugo's configured locales minus the
@@ -391,10 +398,12 @@
   clean it again. The `--all` summary counts only sources accepted by the same
   `read_page` and `published` filter used for auditing; keep a draft fixture in
   the regression suite when changing that count.
-- The table-cell checker exempts only the exact product-name cells `Azure` and
-  `Server 2019`. Keep these fixed names when the source identifies those
-  products; translate surrounding headings and prose. Do not widen the
-  exemption to generic cells such as `server`, `capacity`, or `description`.
+- The table-cell checker exempts exact fixed names such as `Azure`,
+  `Server 2019`, and the Cisco feature `AMP for Networks`. Keep these names
+  when the source identifies the corresponding product or feature. Translate
+  surrounding headings and prose. A standalone `model` is established in
+  Catalan, Dutch, Polish, and Romanian tables; localize longer descriptive cells
+  such as `Model A` and `Fortinet Score`.
   In the OpenRouter routing example, keep endpoint IDs `A` and `B` in the table
   and formulas. The checker exempts those IDs only in a table with the
   `Illustrative endpoint` source header. A standalone `A` elsewhere remains a
@@ -403,6 +412,9 @@
   with a narrow regression fixture. For example, `GPS wardriving` is a
   reader-facing capability description. Localize it while preserving fixed
   identifiers such as GPS, Wi-Fi, and product names.
+  In Chinese, translate the generic noun `workforce` in both prose and
+  reader-facing metadata. Retain the complete capitalized official name in
+  references to programs such as the DoD Cyberspace Workforce Framework.
 - When a script splits a Markdown file on `---`, validate the split parts before
   writing. With Python `text.split('---', 2)`, part 0 is the prefix before the
   opening delimiter, part 1 is front matter, and part 2 is the body. Assert the
@@ -520,6 +532,9 @@
   fixed identifiers when context supports them.
   Review each flag in context, then translate copied reader-facing prose before
   freezing the hash snapshot.
+  The Dutch link label `Twee-factor-authenticatie` correctly translates
+  `Two-factor authentication`; the checker treats `factor` as a Dutch cognate
+  only for this shared-word comparison. An unchanged English label still blocks.
   After the segment scan, read the complete article prose once in each target
   language against the English source. If a localized sentence repeatedly uses
   ordinary English words such as `single-user`, `trials`, `median`, `default`,
@@ -530,6 +545,13 @@
   and accepted technical terms only; translate generic descriptions and
   connective wording. Require the peer reviewer to perform the same whole-file
   language read and record any retained English term with a specific reason.
+  Mixed-script phrase fragments inside the exact DoD titles `Office of the
+  Chairman of the Joint Chiefs of Staff`, `Under Secretary of Defense for
+  Personnel and Readiness`, and `Under Secretary of Defense for Intelligence
+  and Security` are proper-name matches when the complete source title appears
+  in the same target line. Preserve those canonical titles and translate the
+  surrounding prose. The checker suppresses only fragments contained in those
+  complete source-matched titles; it still flags copied prose elsewhere.
   Treat every unexplained `English_reader_heading_copy` finding as an approval
   blocker. An official English term does not make a descriptive heading
   translated: localize the heading wording and retain the acronym or fixed
@@ -557,6 +579,10 @@
   identifier, or fixed value. After editing, rerun
   `tools/check_translation_english_leakage.py` on the affected article bundles
   and recheck the `copied_english_table_cells` report column before approval.
+  The exact combined MCSE track cell `Cloud Platform and Infrastructure, Data
+  Management and Analytics` is a historical credential-title pair. Retain the
+  exact source value in that table; do not exempt either track name by itself
+  or generic table wording such as `Total certifications`.
   A locale filename, nonempty body, expected-script sample, or low file-wide
   English ratio does not establish translated coverage. Before approval, inspect
   the title, description, opening, every section, and reader-facing examples in
@@ -716,7 +742,9 @@
   citations do not look like reader prose. The strict paragraph screen skips
   Markdown table rows because copied descriptive cells have their own check,
   and counts accented Latin words as whole tokens before comparing English and
-  locale stopwords.
+  locale stopwords. In Italian paragraph scoring, keep the apostrophe inside
+  elisions such as `all’anno` so the preposition does not count as the
+  English word `all`.
   Run it on the temporary
   candidate before integration and again on the frozen in-tree bundle. Do not
   count code fences, tables, headings, shortcodes, linked list entries that
@@ -790,6 +818,8 @@
   exemption. Add an exact value only after comparing its source and target row,
   confirming it is a proper product/standard/literal, and adding a regression
   fixture. Translate generic headers such as `Total certifications`.
+  Keep `Plex Media Server` as the official product name in comparison headers.
+  Localize descriptions such as `Plex Media Server Settings`.
   A standalone `Cost` cell is valid in Catalan and Romanian; the checker exempts
   only that exact word, not longer English labels such as `Cost per user`.
   `Performance` is an established French label; keep the checker exemption exact
@@ -922,6 +952,9 @@
   not expand a multi-locale scalar as one command argument, which can build an
   invalid combined locale name and destination. Record one exit status and
   expected article path per locale.
+  Use `hugo list all --config <build-config-list>` to map each locale source
+  path to its rendered permalink. A front matter `slug` or `url` can make the
+  output path differ from the article bundle directory.
   Hugo 0.169 does not accept `--resourceDir`. When a copied render needs an
   isolated resource directory, set `resourceDir` in a task-scoped TOML overlay
   and include that overlay after the locale config in `--config`.
@@ -965,6 +998,10 @@
   find the control, add a concise target-language gloss beside it in every
   instruction where the label appears. Translate the surrounding sentence and
   record the literal label and gloss as the reason for retaining English.
+  After adding a gloss, compare the complete localized instruction with the
+  source. Keep its action verb, surrounding text, and matching punctuation.
+  Reject duplicated opening quotes or parentheses left open by a clipped
+  replacement, even when the strict checker passes.
   For release-specific walkthroughs, verify exact UI strings against the
   official localization resources for the named release. General support pages
   can retain older wording. Update the English source and every locale when the

@@ -1,7 +1,7 @@
 ---
 title: "通过 CompTIA 的 A+ 考试：技巧和策略"
 date: 2023-02-24
-lastmod: 2026-11-24
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: "获取通过 CompTIA A+ 考试的专业技巧和策略，包括基本缩写词、设备知识和常见故障排除程序。"
@@ -93,7 +93,7 @@ CompTIA CertMaster 官方在线学习平台是学习 CompTIA A+ 考试的最佳�
 
 有多种在线资源提供 CompTIA A+ 考试的模拟考试。其中比较受欢迎的包括
 
-- [**SimeonOnSecurity's A Plus Practice Test**](https://simeononsecurity.com/a-plus-practice-test)
+- [**SimeonOnSecurity 的 A Plus 练习测试**](https://simeononsecurity.com/a-plus-practice-test)
 - [**CompTIA 的 CertMaster 练习**](https://www.comptia.org/training/certmaster-practice/a)CertMaster Practice 提供一系列练习考试和测验，旨在帮助您为实际考试做好准备。
 - [**ExamCompass**](https://www.examcompass.com/)ExamCompass 提供一系列 CompTIA A+ 考试及其他 IT 认证的免费模拟考试。
 - [**Udemy**](https://www.udemy.com/)Udemy 为 CompTIA A+ 考试提供各种付费课程和模拟考试。

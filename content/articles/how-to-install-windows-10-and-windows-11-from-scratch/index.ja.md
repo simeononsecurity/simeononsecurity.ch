@@ -1,6 +1,7 @@
 ---
 title: "クリーンなWindows ISOをダウンロードし、スクラッチからインストールする方法"
 date: 2023-02-20
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: "このステップバイステップガイドで、クリーンなWindows ISOファイルをダウンロードし、ゼロからWindowsをインストールする方法を学びましょう。"
@@ -22,10 +23,10 @@ coverCaption: ""
 
 Windows 10 でシステムの種類を確認するには、次の手順に従います：
 
-1.スタートメニューを開き、"設定 "をクリックします。
-2."システム "をクリックします。
-3."バージョン情報 "をクリックします。
-4.デバイスの仕様」の「システムタイプ」の項目を確認します。
+1. スタートメニューを開き、"設定 "をクリックします。
+2. "システム "をクリックします。
+3. "バージョン情報 "をクリックします。
+4. デバイスの仕様」の「システムタイプ」の項目を確認します。
 
 32ビットシステムの場合、Windowsの32ビット版をダウンロードする必要があります。64ビットシステムの場合、32ビット版と64ビット版のどちらをダウンロードしても構いませんが、より良いパフォーマンスを得るために64ビット版をお勧めします。
 
@@ -33,11 +34,11 @@ Windows 10 でシステムの種類を確認するには、次の手順に従い
 
 クリーンなWindows ISOをダウンロードするために、MicrosoftのMedia Creation Toolを使用します。以下の手順でMicrosoftのウェブサイトから直接ダウンロードすることができます：
 
-1.にアクセスします。[Microsoft Windows 10 download page](https://www.microsoft.com/en-us/software-download/windows10)
-2."Windows10インストールメディアの作成 "の項目までスクロールし、"今すぐツールをダウンロード "をクリックします。
-3.ファイルをパソコンに保存してください。
+1. にアクセスします。[Microsoft Windows 10 のダウンロードページ](https://www.microsoft.com/en-us/software-download/windows10)
+2. "Windows10インストールメディアの作成 "の項目までスクロールし、"今すぐツールをダウンロード "をクリックします。
+3. ファイルをパソコンに保存してください。
 
-Windows 11をダウンロードする場合も、手順は同様です。メディア作成ツールは、以下のサイトからダウンロードできます。[Microsoft Windows 11 download page](https://www.microsoft.com/en-us/software-download/windows11)をクリックし、同じ手順で操作してください。
+Windows 11をダウンロードする場合も、手順は同様です。メディア作成ツールは、以下のサイトからダウンロードできます。[Microsoft Windows 11 のダウンロードページ](https://www.microsoft.com/en-us/software-download/windows11)をクリックし、同じ手順で操作してください。
 
 ### ステップ3：メディア作成ツールの実行
 
@@ -79,7 +80,7 @@ ISOファイルの検証は、ダウンロードしたファイルがクリー�
 
 ISOファイルからWindowsをインストールする前に、インストールメディアを作成する必要があります。ブート可能なUSBドライブまたはDVDを使用することでこれを行うことができます。
 
-ブート可能なUSBドライブを作成するには、以下のようなツールを使用します。[Rufus](https://rufus.ie/) or [Windows USB/DVD Download Tool](https://www.microsoft.com/en-us/download/windows-usb-dvd-download-tool)USBドライブを接続し、ツールを開き、指示に従って起動可能なドライブを作成するだけです。
+起動可能なUSBドライブを作成するには、[Rufus](https://rufus.ie/) または [Windows USB/DVD Download Tool](https://www.microsoft.com/en-us/download/windows-usb-dvd-download-tool) を使います。USBドライブを接続し、ツールを開いて、画面の指示に従ってください。
 
 DVDを使用したい場合は、以下のようなツールを使用することができます。[ImgBurn](https://www.imgburn.com/) or [CDBurnerXP](https://cdburnerxp.se/en/home)DVDを挿入し、ツールを開き、指示に従ってISOファイルをDVDに書き込みます。
 
@@ -101,7 +102,79 @@ BIOSまたはUEFIファームウェアに入るには、コンピュータを再
 
 インストールが完了すると、Windowsが再起動し、ユーザーアカウントを設定するように指示されます。
 
+## 現在のクリーンインストール確認事項
+
+Microsoft は、現在の Windows 11 ダウンロード方法を[Windows 11 ソフトウェア ダウンロード ページ](https://www.microsoft.com/en-us/software-download/windows11)で公開しています。2026年10月10日時点で、ページには Windows 11 2026 Update、バージョン 26H2 が掲載されています。[Windows 10 ISO ページ](https://www.microsoft.com/en-us/software-download/windows10iso)では、Windows 10 22H2 のメディアも引き続き提供されています。
+
+Windows 10 のサポートは2025年10月14日に終了しました。Microsoft は Windows 10 に無料の機能更新やセキュリティ修正を提供していません。新規導入では、ハードウェアが要件を満たす場合は Windows 11 を選んでください。互換性のために Windows 10 が必要なら、[Windows 10 のサポート終了案内](https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/windows-10-support-has-ended-on-october-14-2025)と Consumer Extended Security Updates (ESU) の選択肢を確認してください。
+
+| 確認項目 | Windows 10 | Windows 11 |
+|---|---|---|
+| アーキテクチャ | CPU に合わせて32ビットまたは64ビットのメディア | 64ビット CPU が必要 |
+| ファームウェア | デバイスメーカーの要件を確認 | UEFI と Secure Boot に対応 |
+| 信頼できるハードウェア | Windows 10 の要件はデバイスによって異なる | TPM 2.0 が必要 |
+| 2026年10月10日時点のサポート | 終了、ESU は限定的 | 現行リリースページには 26H2 と記載 |
+
+ディスクを消去する前に、次を確認してください。
+
+1. ファイル、ブラウザーのエクスポート、回復キー、アプリのライセンスをバックアップします。カスタムインストールでパーティションを削除すると、以前の Windows は残りません。
+2. 対象ディスクを確認し、容量を記録します。誤ったディスクを選ぶ危険を減らすため、可能であれば他のディスクを取り外します。
+3. Windows 11 では UEFI ファームウェア、Secure Boot 対応、TPM 2.0、4 GB 以上のメモリ、64 GB 以上のストレージを確認します。[Windows 11 の要件](https://learn.microsoft.com/en-us/windows/whats-new/windows-11-requirements)を参照してください。
+4. Microsoft の公式メディアから USB インストーラーを作成します。第三者のダウンロードミラーを使うと、入手元の完全性に関するリスクが増えます。
+5. ISO を直接ダウンロードした場合は、同じ発行元の信頼できる SHA-256 値と照合します。PowerShell で次を実行します。
+
+```powershell
+Get-FileHash .\Win.iso -Algorithm SHA256
+```
+
+Microsoft の ISO ページでは、エディションと言語を選ぶと SHA-256 値が表示されます。ダウンロードしたファイルと同じアーキテクチャ、言語、リリースの値を照合してください。ハッシュは公開値との一致を確認します。発行元の信頼できる値がなければ、真正性は証明できません。
+
+セットアップ後、デバイスメーカーのファームウェアとネットワークのドライバーをインストールし、更新がなくなるまで Windows Update を実行します。Microsoft Defender が有効であることを確認し、エディションとハードウェアが対応していれば BitLocker を有効にします。回復キーは別の保護された場所に保管してください。Microsoft の[インストールメディアを使った Windows の再インストール](https://support.microsoft.com/en-us/windows/deployment/install-upgrade/reinstall-windows-with-the-installation-media)にも、クリーンインストールと回復の選択肢が記載されています。
+
+### UEFI、Secure Boot、TPM を確認する
+
+既存の Windows で `msinfo32` を実行します。`BIOS Mode` が `UEFI`、`Secure Boot State` が `On` であることを確認します。`tpm.msc` を実行し、セキュリティプロセッサーの仕様バージョンが 2.0 であることを確認してください。Microsoft は UEFI、Secure Boot 対応、TPM 2.0 を Windows 11 の最小要件に含めています。
+
+ファームウェアが Legacy または CSM モードなら、バックアップなしに設定を変えないでください。モード変更で現在の Windows が起動しなくなる場合があります。Windows 11 をクリーンインストールする場合は、ブートメニューで `UEFI:` から始まる USB の項目を選びます。セットアップ中に Secure Boot を一時的に無効にする必要がある場合は、デバイスメーカーの手順に従い、セットアップ後に再び有効にしてください。
+
+### インストール方法を選ぶ
+
+Windows 11 のダウンロードページには Installation Assistant、Media Creation Tool、x64 の複数エディション ISO があります。手軽に USB インストーラーを作るなら Media Creation Tool を選びます。ファイルを保存する、Rufus でメディアを作る、仮想マシン用のコピーを保管する場合は ISO を選びます。複数エディション ISO では、プロダクトキーまたはデジタルライセンスに合うエディションが選ばれます。
+
+Windows 10 のページには Media Creation Tool と ISO の直接ダウンロードがあります。Windows 11 の Media Creation Tool が作成するのは x64 メディアで、Arm64 ではありません。対応する Arm デバイスでは、Microsoft の Windows 11 ページにある Arm64 のダウンロードを使います。
+
+Rufus などの USB 書き込みツールでパーティション方式を選ぶときは、最新の Windows 11 システムでは GPT と UEFI を選びます。開始前に USB の対象を確認してください。書き込み処理で選択した USB ドライブは消去されます。
+
+### ライセンス認証とエディションの一致
+
+Windows のライセンス認証には、デジタルライセンスまたは25文字のプロダクトキーが必要です。デジタルライセンスがあるデバイスを再インストールする場合は、`I don't have a product key`（プロダクトキーがありません）を選びます。Home や Pro など、既存ライセンスと同じエディションをインストールしてください。別のエディションには、そのエディション用の有効なライセンスまたはキーが必要です。セットアップ後、Windows 11 では `Settings`（設定）> `System`（システム）> `Activation`（ライセンス認証）、Windows 10 では `Settings`（設定）> `Update & Security`（更新とセキュリティ）> `Activation`（ライセンス認証） で認証状態を確認します。Microsoft の[Windows のライセンス認証](https://support.microsoft.com/en-us/windows/activation/activate-windows)を参照してください。
+
+Windows 11 Home の初回セットアップにはインターネット接続と Microsoft アカウントが必要です。開始前にアカウントへアクセスできることを確認してください。デジタルライセンスのない新しいデバイスには、有効なプロダクトキーか、インストール後のライセンス購入が必要です。
+
+### 初回起動を保護する
+
+通常のアプリをインストールする前に、次を完了してください。
+
+1. Windows Update を実行して再起動し、更新がなくなるまで再確認します。
+2. PC またはマザーボードのメーカーから、ファームウェア、チップセット、ストレージ、グラフィックス、ネットワークのドライバーをインストールします。
+3. Windows Security（Windows セキュリティ）を開きます。Virus & threat protection（ウイルスと脅威の防止）、Firewall & network protection（ファイアウォールとネットワーク保護）、App & browser control（アプリとブラウザーの制御）を確認します。Microsoft の[デバイスセキュリティ案内](https://support.microsoft.com/en-us/windows/security/windows-security/device-security-in-the-windows-security-app)を参照してください。
+4. Device security（デバイス セキュリティ）で Secure Boot（セキュア ブート）とセキュリティプロセッサーの状態を確認します。互換性のないドライバーを確認してから Memory integrity（メモリ整合性）を有効にします。
+5. エディションとハードウェアが対応していれば Device Encryption または BitLocker を有効にします。Device Encryption は一部の Windows Home デバイスを含む、より多くのエディションで使えます。BitLocker Drive Encryption は Pro、Enterprise、Education で利用できます。回復キーを PC の外に保存し、Microsoft の[BitLocker 回復キー案内](https://support.microsoft.com/en-us/windows/security/encryption/find-your-bitlocker-recovery-key)で保存先を確認します。
+6. デバイスで管理者アクセスを分けられる場合、普段の作業には標準アカウントを使います。管理者アクセスはソフトウェアの導入やシステム変更に限ります。
+7. メーカーまたは Microsoft の提供元からアプリをインストールします。使っていないメーカー製ユーティリティやブラウザー拡張機能を削除します。アプリに更新機能があれば有効にします。
+
+管理対象デバイスでは Microsoft の[Windows セキュリティ ドキュメント](https://learn.microsoft.com/en-us/windows/security/)を参照し、業務アプリでテストしたうえで適切なセキュリティベースラインを適用します。
+
+## よくある問題
+
+| 問題 | 対処 |
+|---|---|
+| USB が表示されない | 一時ブートメニューを開き、`UEFI:` から始まる USB 項目を選び、メーカーのファームウェア手順を確認します。 |
+| Windows 11 がデバイスを拒否する | CPU、UEFI モード、Secure Boot、TPM 2.0、メモリ、ストレージを確認します。Microsoft のサポートと更新対象である必要があるデバイスでは、要件を回避しないでください。 |
+| ライセンス認証に失敗する | インターネットに接続し、デジタルライセンスに紐付いたアカウントでサインインし、インストールしたエディションがライセンスと一致することを確認します。 |
+| SHA-256 値が異なる | ISO を使わないでください。Microsoft の ISO ページから再ダウンロードし、言語、アーキテクチャ、リリースが一致する値を照合します。 |
+| セットアップ後にネットワークが使えない | 別のデバイスで PC またはマザーボードメーカーのネットワークドライバーをダウンロードし、リムーバブルメディアからインストールします。 |
+
 ## まとめ
 
-クリーンな Windows ISO をダウンロードし、ゼロから Windows をインストールするのは大変に思えるかもしれませんが、誰でもできる簡単なプロセスです。このガイドのステップに従うことで、クリーンなWindowsを確実に手に入れることができます。
-
+クリーンなWindows ISOのダウンロードと最初からのインストールは難しそうに見えますが、手順に沿って進められます。このガイドに従えば、Windowsをクリーンインストールし、ライセンスを認証して、初回起動時の安全性を高められます。ディスクを消去する前に、Microsoftの公式メディアを使い、ライセンスとエディションを合わせ、ISOを検証し、回復キーを保護してください。

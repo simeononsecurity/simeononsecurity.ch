@@ -8,6 +8,7 @@ tags: ["Practici de codificare securizată", "Dezvoltare Web", "Peisajul securit
 cover: "/img/cover/A_cartoon_developer_standing_confidently_in_front_of_a_shield.webp"
 coverAlt: "Un dezvoltator de desene animate care stă încrezător în fața unui scut cu un simbol de blocare în timp ce ține în mână un laptop."
 coverCaption: ""
+lastmod: 2026-11-29
 ---
 
 În era digitală de astăzi, dezvoltarea web este un domeniu în plină dezvoltare. Site-urile web și aplicațiile sunt o componentă vitală a întreprinderilor și organizațiilor și, ca atare, **securitatea** este extrem de importantă. În acest ghid pentru începători, vom explora câteva **practici de codare securizată** esențiale care trebuie urmate în dezvoltarea web. Până la sfârșitul acestui articol, veți avea o înțelegere solidă a modului în care să construiți aplicații web sigure și să reduceți riscul de atacuri cibernetice.
@@ -28,22 +29,22 @@ Unele tipuri comune de atacuri cibernetice includ:
 
 Proiectul **Open Web Application Security Project (OWASP)** publică o listă cu primele zece cele mai critice riscuri de securitate pentru aplicațiile web. Printre acestea se numără:
 
-1. [**Injection flaws**](https://owasp.org/www-community/Injection_Flaws)
-2. [**Broken authentication and session management**](https://owasp.org/www-project-top-ten/2017/A2_2017-Broken_Authentication.html)
-3. [**Cross-site scripting (XSS)**](https://owasp.org/www-project-top-ten/2017/A7_2017-Cross-Site_Scripting_(XSS).html)
-4. [**Broken access controls**](https://owasp.org/www-project-top-ten/2017/A5_2017-Broken_Access_Control.html)
-5. [**Security misconfigurations**](https://owasp.org/www-project-top-ten/2017/A6_2017-Security_Misconfiguration.html)
-6. [**Insecure cryptographic storage**](https://owasp.deteact.com/cheat/cheatsheets/Cryptographic_Storage_Cheat_Sheet.html)
-7. [**Insufficient transport layer protection**](https://owasp.org/www-project-mobile-top-10/2014-risks/m3-insufficient-transport-layer-protection)
-8. [**Improper error handling**](https://owasp.org/www-community/Improper_Error_Handling)
-9. [**Insecure communication between components**](https://owasp.org/www-project-mobile-top-10/2016-risks/m3-insecure-communication)
-10. [**Poor code quality**](https://owasp.org/www-project-mobile-top-10/2016-risks/m7-client-code-quality)
+1. [**Erori de injecție**](https://owasp.org/www-community/Injection_Flaws)
+2. [**Autentificare și gestionare defectuoasă a sesiunilor**](https://owasp.org/www-project-top-ten/2017/A2_2017-Broken_Authentication.html)
+3. [**Scripturi între site-uri (XSS)**](https://owasp.org/www-project-top-ten/2017/A7_2017-Cross-Site_Scripting_(XSS).html)
+4. [**Controale de acces necorespunzătoare**](https://owasp.org/www-project-top-ten/2017/A5_2017-Broken_Access_Control.html)
+5. [**Configurări de securitate greșite**](https://owasp.org/www-project-top-ten/2017/A6_2017-Security_Misconfiguration.html)
+6. [**Stocare criptografică nesigură**](https://owasp.deteact.com/cheat/cheatsheets/Cryptographic_Storage_Cheat_Sheet.html)
+7. [**Protecție insuficientă a nivelului de transport**](https://owasp.org/www-project-mobile-top-10/2014-risks/m3-insufficient-transport-layer-protection)
+8. [**Gestionare incorectă a erorilor**](https://owasp.org/www-community/Improper_Error_Handling)
+9. [**Comunicare nesigură între componente**](https://owasp.org/www-project-mobile-top-10/2016-risks/m3-insecure-communication)
+10. [**Calitate slabă a codului**](https://owasp.org/www-project-mobile-top-10/2016-risks/m7-client-code-quality)
 
 ## Cele mai bune practici
 
 ### Folosiți un ciclu de dezvoltare securizat (SDLC)
 
-A [**Secure Development Lifecycle (SDLC)**](https://en.wikipedia.org/wiki/Systems_development_life_cycle) este un set de procese care integrează securitatea în procesul de dezvoltare. Acest lucru ajută la identificarea și atenuarea riscurilor de securitate încă de la începutul ciclului de dezvoltare. Un SDLC include următoarele faze:
+A [**Ciclul de viață al dezvoltării securizate (SDLC)**](https://en.wikipedia.org/wiki/Systems_development_life_cycle) este un set de procese care integrează securitatea în procesul de dezvoltare. Acest lucru ajută la identificarea și atenuarea riscurilor de securitate încă de la începutul ciclului de dezvoltare. Un SDLC include următoarele faze:
 
 1. **Planificare**
 2. **Recoltarea cerințelor**
