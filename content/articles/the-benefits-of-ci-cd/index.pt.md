@@ -55,4 +55,3 @@ Referências:
 - [JUnit](https://junit.org/junit5/)
 - [Selenium](https://www.selenium.dev/)
 - [Cucumber](https://cucumber.io/)
-lastmod: 2026-10-11
