@@ -349,6 +349,11 @@ To add a new ad partial to the rotation, add its path to the `$ads` slice in
 | `cybersentinelsclub.html` | Cyber Sentinels Club promo block |
 | `blocks/image.html` | Reusable image block used inside other partials |
 
+In `authorblock.html`, limit the bio with `strings.Substr . 0 500` inside
+`with .Params.description`. Hugo's `first 500` on a string slices bytes and can
+split a multibyte character. Verify the result by decoding rendered Japanese
+article HTML as strict UTF-8 and checking the author bio against its source.
+
 ### Curated free-course CTAs
 
 Set `course_landing: true` and a curated `course_keywords` list on each English course landing
