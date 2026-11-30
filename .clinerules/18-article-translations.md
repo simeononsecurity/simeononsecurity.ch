@@ -87,6 +87,11 @@
   Reviewers
   must verify the manifest before and after review; stop and report a hash
   mismatch instead of reading a candidate that the author is still changing.
+- Pin only immutable supporting evidence in a frozen manifest. If the evidence
+  includes an ownership claim, copy the bundle's claim and base commit into a
+  separate read-only receipt inside the snapshot. Verify its digest and compare
+  its writer, reviewer, source hash, and scope with the live registry. Never pin
+  the live shared registry itself. An unrelated claim update changes its hash.
 - When running the strict checker on a frozen snapshot, pass the manifest's
   exact bundle directory containing `index.en.md`, not the outer snapshot
   directory. The outer directory fails the checker's article-path preflight and
