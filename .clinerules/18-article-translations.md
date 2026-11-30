@@ -952,6 +952,9 @@
   not expand a multi-locale scalar as one command argument, which can build an
   invalid combined locale name and destination. Record one exit status and
   expected article path per locale.
+  Use `hugo list all --config <build-config-list>` to map each locale source
+  path to its rendered permalink. A front matter `slug` or `url` can make the
+  output path differ from the article bundle directory.
   Hugo 0.169 does not accept `--resourceDir`. When a copied render needs an
   isolated resource directory, set `resourceDir` in a task-scoped TOML overlay
   and include that overlay after the locale config in `--config`.
