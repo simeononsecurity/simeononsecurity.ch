@@ -1,7 +1,7 @@
 ---
 title: "Vânătoarea de amenințări: Apărare proactivă împotriva atacurilor cibernetice"
 date: 2023-03-11
-lastmod: 2026-11-14
+lastmod: 2026-11-30
 toc: true
 draft: false
 description: "Aflați cum vânătoarea de amenințări poate preveni atacurile cibernetice și care sunt beneficiile și provocările implementării acesteia ca măsură proactivă de securitate cibernetică."
@@ -10,9 +10,9 @@ cover: "/img/cover/A_cartoon_security_analyst_holding_a_magnifying_glass.webp"
 coverAlt: "Un analist de securitate din desene animate cu o lupă în mână, căutând amenințări cibernetice ascunse pe ecranul unui computer."
 coverCaption: ""
 ---
- Rolul vânătorii de amenințări în apărarea proactivă a securității cibernetice**
+**Rolul vânătorii de amenințări în apărarea proactivă a securității cibernetice**
 
-În lumea de astăzi, în care **atacurile cibernetice** devin din ce în ce mai sofisticate și mai frecvente, este esențial ca organizațiile să implementeze măsuri **proactive de securitate cibernetică**. Una dintre aceste măsuri este **threat hunting**.
+În lumea de astăzi, în care **atacurile cibernetice** devin din ce în ce mai sofisticate și mai frecvente, este esențial ca organizațiile să implementeze măsuri **proactive de securitate cibernetică**. Una dintre aceste măsuri este **vânătoarea de amenințări**.
 
 ## De ce este importantă vânătoarea de amenințări?
 
@@ -39,14 +39,14 @@ Vânătorii de amenințări utilizează o serie de instrumente și tehnici pentr
 - **Analiza traficului de rețea**: Examinarea modelelor de trafic de rețea, a capturilor de pachete și a jurnalelor pentru a identifica anomalii și comportamente suspecte care pot indica o amenințare.
 - **Analiza punctelor terminale**: Analiza dispozitivelor endpoint, cum ar fi stațiile de lucru și serverele, pentru a detecta semne de compromitere sau activități rău intenționate prin tehnici precum analiza fișierelor, analiza memoriei și corelarea evenimentelor de sistem.
 - **Analiză de jurnal**: Parsarea și analizarea diferitelor jurnale, cum ar fi jurnalele de evenimente de securitate și jurnalele de sistem, pentru a identifica potențiali indicatori de compromitere (IoC) și pentru a descoperi amenințări ascunse.
-- **Threat intelligence**: Folosirea surselor externe de informații despre amenințări, cum ar fi furnizorii de securitate, rapoartele din industrie și organizațiile de cercetare, pentru a fi la curent cu cele mai recente tendințe și tactici de amenințare.
+- **Informații despre amenințări**: Folosirea surselor externe de informații despre amenințări, cum ar fi furnizorii de securitate, rapoartele din industrie și organizațiile de cercetare, pentru a fi la curent cu cele mai recente tendințe și tactici de amenințare.
 - **Analiză comportamentală**: Monitorizarea și analiza comportamentului utilizatorului și al sistemului pentru a detecta abaterile de la tiparele normale, care pot indica acces neautorizat sau activitate suspectă.
 
 Odată ce o potențială amenințare este identificată și investigată, pot fi luate măsuri adecvate pentru a reduce riscul. Acestea ar putea implica blocarea unui anumit trafic de rețea, izolarea sistemelor afectate, remedierea vulnerabilităților sau îmbunătățirea controalelor de securitate.
 
-Pentru a-și sprijini eforturile de vânătoare de amenințări, organizațiile pot utiliza diverse **tehnologii** și platforme de securitate, cum ar fi **Security Information and Event Management (SIEM)**, **Security Information and Event Management (SIEM)**, **Endpoint Detection and Response (EDR)** și **threat intelligence platforms**. Aceste instrumente oferă informații valoroase și capacități de automatizare pentru a spori eficacitatea și eficiența activităților de vânătoare de amenințări.
+Pentru a-și sprijini eforturile de vânătoare de amenințări, organizațiile pot utiliza diverse **tehnologii** și platforme de securitate, cum ar fi **sisteme de gestionare a informațiilor și evenimentelor de securitate (SIEM)**, **detectarea și răspunsul la nivelul endpointurilor (EDR)** și **platforme de informații despre amenințări**. Aceste instrumente oferă informații valoroase și capacități de automatizare pentru a spori eficacitatea și eficiența activităților de vânătoare de amenințări.
 
-Pentru a pătrunde mai adânc în lumea vânătorii de amenințări și pentru a explora tehnici și metodologii practice, resurse precum **MITRE ATT&CK framework** și **SANS Institute** oferă cunoștințe și îndrumări complete.
+Pentru a pătrunde mai adânc în lumea vânătorii de amenințări și pentru a explora tehnici și metodologii practice, resurse precum **cadrul MITRE ATT&CK** și **SANS Institute** oferă cunoștințe și îndrumări complete.
 
 Adoptând o abordare proactivă prin intermediul vânătorii de amenințări, organizațiile își pot consolida în mod semnificativ poziția de securitate, pot detecta amenințările într-un stadiu incipient și pot preveni sau minimiza daunele potențiale cauzate de atacurile cibernetice.
 
@@ -96,7 +96,7 @@ ______
 
 Implementarea **vânătorii de amenințări** ca **strategie proactivă de securitate cibernetică** este esențială în peisajul actual al amenințărilor în continuă evoluție. Prin combinarea tehnicilor manuale și automatizate, organizațiile pot identifica în mod proactiv și răspunde amenințărilor **înainte ca acestea să provoace vreun rău**.
 
-Pentru a vă îmbunătăți și mai mult înțelegerea vânătorii de amenințări, puteți explora resurse precum [MITRE ATT&CK framework](https://attack.mitre.org/), care oferă o bază de cunoștințe cuprinzătoare despre tacticile, tehnicile și procedurile adversarilor (TTPs). Acest cadru poate ajuta organizațiile să dezvolte strategii și metodologii eficiente de vânătoare de amenințări. În plus, există diverse **instrumente de vânătoare de amenințări** disponibile, cum ar fi Sysmon de la Sysinternals, Elastic Security și Falcon X, care pot ajuta în procesul de vânătoare de amenințări.
+Pentru a vă îmbunătăți și mai mult înțelegerea vânătorii de amenințări, puteți explora resurse precum [cadrul MITRE ATT&CK](https://attack.mitre.org/), care oferă o bază de cunoștințe cuprinzătoare despre tacticile, tehnicile și procedurile adversarilor (TTPs). Acest cadru poate ajuta organizațiile să dezvolte strategii și metodologii eficiente de vânătoare de amenințări. În plus, există diverse **instrumente de vânătoare de amenințări** disponibile, cum ar fi Sysmon de la Sysinternals, Elastic Security și Falcon X, care pot ajuta în procesul de vânătoare de amenințări.
 
 Este esențial să recunoaștem că vânătoarea de amenințări ar trebui să fie un proces continuu. Amenințările la adresa securității cibernetice evoluează în mod constant, iar organizațiile trebuie să rămână vigilente și proactive în ceea ce privește identificarea și atenuarea acestor amenințări.
 
