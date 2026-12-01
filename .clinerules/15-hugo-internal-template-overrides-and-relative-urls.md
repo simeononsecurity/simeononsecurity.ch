@@ -356,3 +356,13 @@ directory. A directory symlink to the original bundle was skipped by Hugo
 0.163.3, producing a successful build without the article. Verify the expected
 article HTML exists before checking embeds, metadata, or images. Refresh the
 bundle copy after media generation or source edits.
+
+## Check Localized Prose When Heading Anchors Match
+
+Some English and translated article bundles use bold lead-ins instead of
+Markdown headings. When a release sample has no distinct localized heading,
+verify a substantial opening-prose prefix from the exact locale Markdown in
+a paragraph inside rendered `articleBody`. Compare the expected prefix with
+the English source before using it. Exclude the page title, table of contents,
+and template callouts from the evidence. Keep checking all expected headings
+when the article has them.
