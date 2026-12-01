@@ -65,7 +65,3 @@ Wrapping up, open source security tools offer many benefits, including cost savi
 - [Benefits of Open Source Software](https://opensource.com/resources/what-open-source)
 - [National Institute of Standards and Technology (NIST)](https://www.nist.gov/)
 - [Open Web Application Security Project (OWASP)](https://owasp.org/)
-
-
-
-lastmod: 2026-10-11
