@@ -1,7 +1,7 @@
 ---
 title: "Coder avec une IA locale sur un GPU de 16 Go : Strata, OpenCode et Qwen3.8"
 date: 2026-10-06
-lastmod: 2026-10-10
+lastmod: 2026-11-30
 toc: true
 draft: false
 description: "Exécutez un agent de codage local avec Strata et OpenCode. Examinez les résultats rapportés sur RTX 4060 Ti, les besoins en RAM, la réutilisation des prompts, les budgets de raisonnement et les limites du remplacement d'un abonnement payant."
@@ -54,7 +54,7 @@ coverCaption: ""
 
 **La mémoire GPU a plusieurs usages concurrents.** Les allocations d'exécution, l'état d'attention et le cache d'experts se partagent une ressource limitée. Donner plus de place au contexte modifie la capacité restante du cache d'experts. Les versions actuelles de Strata prennent aussi en charge le streaming du cache KV, donc le placement exact diffère d'une ancienne configuration. Consultez la [documentation technique](https://github.com/Niko1221/Strata/blob/main/docs/DETAILS.md) correspondant à votre version du moteur.
 
-{{< figure src="local-agent-gpu-ram-expert-cache.webp" alt="Illustration of a local workstation distributing model execution across a graphics card, system memory, and solid-state storage" caption="The GPU is one part of the inference system, alongside CPU execution, system RAM, and storage" >}}
+{{< figure src="local-agent-gpu-ram-expert-cache.webp" alt="Illustration d’un poste de travail local répartissant l’exécution du modèle entre une carte graphique, la mémoire système et un stockage SSD" caption="Le GPU constitue une partie du système d’inférence, aux côtés du traitement par le CPU, de la RAM système et du stockage." >}}
 
 ## La réutilisation des prompts modifie la vitesse
 
@@ -198,7 +198,7 @@ npm install -g opencode-ai
 
 ## Démonstration et prochaines étapes
 
-{{< youtube id="QBPbvMaHkJc" enable="true" title="Local coding agent test with Strata, OpenCode, and a 16GB GPU" >}}
+{{< youtube id="QBPbvMaHkJc" enable="true" title="Tester un agent de programmation local avec Strata, OpenCode et un GPU de 16 Go" >}}
 
 **À voir ensuite :** [La démonstration d'un agent de codage local 125B](https://www.youtube.com/watch?v=QBPbvMaHkJc). Les mesures rapportées ci-dessus appartiennent au test publié et non à un benchmark indépendant réalisé pour cet article.
 

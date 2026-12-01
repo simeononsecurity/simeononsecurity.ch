@@ -47,7 +47,7 @@ tags:
 - Técnico de Redes
 - Avanço em Credenciais Tecnológicas
 cover: /img/cover/the-ultimate-guide-to-network-certifications.webp
-lastmod: 2026-10-08
+lastmod: 2026-11-30
 ---
 
 O Guia Definitivo para Certificações de Redes
@@ -123,7 +123,7 @@ Seguindo essas dicas, você pode aprimorar sua preparação para os exames de ce
 Principais Certificações de Rede na Indústria
 ------------------------------------------
 
-{{< figure src="preparing-for-network-certification-exams.webp" alt="Illustration: Preparing for Network Certification Exams" >}}
+{{< figure src="preparing-for-network-certification-exams.webp" alt="Ilustração: preparação para exames de certificação de redes" >}}
 
 ### Cisco Certified Network Associate (CCNA)
 
@@ -186,7 +186,7 @@ Como especialista em cibersegurança, a certificação Microsoft Certified: Azur
 Oportunidades de Carreira com Certificações de Rede
 ------------------------------------------------
 
-{{< figure src="microsoft-certified-azure-administrator-associate.webp" alt="Illustration: Microsoft Certified: Azure Administrator Associate" >}}
+{{< figure src="microsoft-certified-azure-administrator-associate.webp" alt="Ilustração: certificação Microsoft Certified: Azure Administrator Associate" >}}
 
 ### Administrador de Rede
 
@@ -278,7 +278,7 @@ Como especialista em cibersegurança, o papel do Arquiteto de Redes em Nuvem é 
 Dicas para Sucesso em Certificações de Redes
 ------------------------------------------
 
-{{< figure src="cloud-network-architect.webp" alt="Illustration: Cloud Network Architect" >}}
+{{< figure src="cloud-network-architect.webp" alt="Ilustração: arquiteto de redes em nuvem" >}}
 
 ### Crie um Plano de Estudos
 

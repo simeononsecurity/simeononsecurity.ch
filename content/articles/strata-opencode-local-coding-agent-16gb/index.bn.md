@@ -1,97 +1,97 @@
 ---
 title: "16GB GPU-তে লোকাল AI কোডিং: Strata, OpenCode এবং Qwen3.8"
 date: 2026-10-06
-lastmod: 2026-11-13
+lastmod: 2026-11-30
 toc: true
 draft: false
 description: "Strata এবং OpenCode দিয়ে একটি লোকাল কোডিং এজেন্ট চালান। প্রকাশিত RTX 4060 Ti ফলাফল, RAM প্রয়োজনীয়তা, প্রম্পট পুনর্ব্যবহার, reasoning বাজেট এবং পেইড সাবস্ক্রিপশন বদলানোর সীমা পরীক্ষা করুন।"
 genre: ["লোকাল AI", "ডেভেলপার টুল", "স্ব-হোস্টেড AI", "AI হার্ডওয়্যার"]
-tags: ["লোকাল AI কোডিং এজেন্ট", "Strata", "OpenCode", "Qwen3.8 Flash Next", "125B মডেল", "RTX 4060 Ti", "16GB GPU", "64GB RAM", "IQ3_S", "mixture of experts", "expert cache", "prompt caching", "prefix reuse", "reasoning budget", "coding assistant", "local inference", "AI subscriptions", "GPU offload", "Docker", "automated tests", "OpenAI compatible API", "context window", "NVMe SSD", "self hosted AI"]
+tags: ["লোকাল AI কোডিং এজেন্ট", "Strata", "OpenCode", "Qwen3.8 Flash Next", "125B মডেল", "RTX 4060 Ti", "16GB GPU", "64GB RAM", "IQ3_S", "বিশেষজ্ঞ নেটওয়ার্কের মিশ্রণ", "এক্সপার্ট ক্যাশে", "প্রম্পট ক্যাশিং", "প্রিফিক্স পুনর্ব্যবহার", "যুক্তি-বাজেট", "কোডিং সহকারী", "স্থানীয় ইনফারেন্স", "AI সাবস্ক্রিপশন", "GPU অফলোড", "Docker", "স্বয়ংক্রিয় পরীক্ষা", "OpenAI-সামঞ্জস্যপূর্ণ API", "কনটেক্সট উইন্ডো", "NVMe SSD", "স্ব-হোস্টেড AI"]
 cover: "/img/cover/local-ai-coding-16gb-gpu-nvidia-rtx-4060-ti.webp"
 coverAlt: "একটি লোকাল AI কোডিং পরিবেশের চিত্র, যেখানে অন্ধকার পটভূমিতে আলোকিত ডেটা প্রবাহ ও কোডের অংশে ঘেরা NVIDIA RTX 4060 Ti GPU দেখা যাচ্ছে।"
 coverCaption: ""
 ---
 
-**16GB GPU-তে লোকাল কোডিং এজেন্ট সীমিত উন্নয়ন কাজের জন্য ব্যবহারযোগ্য বিকল্প।** Strata এবং OpenCode লোকাল inference-এর সঙ্গে ফাইল সম্পাদনা, shell command এবং test execution যুক্ত করে। RTX 4060 Ti-তে চালানো প্রকাশিত Qwen3.8-Flash-Next একটি application, পরের পরিবর্তন এবং racing-game prototype paid inference call ছাড়াই সম্পূর্ণ করেছে।
+**16GB GPU-তে লোকাল কোডিং এজেন্ট সীমিত উন্নয়ন কাজের জন্য ব্যবহারযোগ্য বিকল্প।** Strata এবং OpenCode লোকাল ইনফারেন্স-এর সঙ্গে ফাইল সম্পাদনা, শেল কমান্ড এবং পরীক্ষা চালানো যুক্ত করে। RTX 4060 Ti-তে চালানো প্রকাশিত Qwen3.8-Flash-Next একটি অ্যাপ্লিকেশন, পরের পরিবর্তন এবং রেসিং গেমের প্রোটোটাইপ অর্থপ্রদত্ত ইনফারেন্স কল ছাড়াই সম্পূর্ণ করেছে।
 
-**সাবস্ক্রিপশন বদলাতে আরও বিস্তৃত পরীক্ষা দরকার।** প্রকাশিত ফলাফল একটি মেশিনে কাজ করা setup দেখায়। এগুলো ভাষা, repository বা কঠিন debugging task জুড়ে paid coding service-এর সমতা প্রমাণ করে না। হার্ডওয়্যারে 64GB system RAM-ও আছে, যা model-এর বড় অংশ বহন করে।
+**সাবস্ক্রিপশন বদলাতে আরও বিস্তৃত পরীক্ষা দরকার।** প্রকাশিত ফলাফল একটি মেশিনে কাজ করা সেটআপ দেখায়। এগুলো ভাষা, রিপোজিটরি বা কঠিন ডিবাগিং কাজ জুড়ে অর্থপ্রদত্ত কোডিং সেবা-এর সমতা প্রমাণ করে না। হার্ডওয়্যারে 64GB সিস্টেম RAM-ও আছে, যা মডেল-এর বড় অংশ বহন করে।
 
 ## মূল বিষয়
 
-- **16GB GPU memory বোঝায়**, প্রকাশিত configuration-এর জন্য দরকারি মোট memory নয়।
-- **Prompt reuse গুরুত্বপূর্ণ**, কারণ coding agent বারবার overlap করা conversation history পাঠায়।
-- **Reasoning-এর বাজেট দরকার**, যাতে planning code ও tool call-এর জন্য জায়গা রাখে।
-- **Generated test পাস করা আংশিক প্রমাণ**, Docker ও gameplay-এর জন্য আলাদা check দরকার।
-- **শূন্য API খরচ ownership cost বাদ দেয়**, electricity ও maintenance time-সহ।
+- **16GB GPU মেমরি বোঝায়**, প্রকাশিত কনফিগারেশন-এর জন্য দরকারি মোট মেমরি নয়।
+- **প্রম্পট পুনর্ব্যবহার গুরুত্বপূর্ণ**, কারণ কোডিং এজেন্ট বারবার overlap করা কথোপকথনের ইতিহাস পাঠায়।
+- **যুক্তি-এর বাজেট দরকার**, যাতে পরিকল্পনা কোড ও টুল কল-এর জন্য জায়গা রাখে।
+- **তৈরি পরীক্ষা পাস করা আংশিক প্রমাণ**, Docker ও গেমপ্লে-এর জন্য আলাদা যাচাই দরকার।
+- **শূন্য API খরচ মালিকানা ব্যয় বাদ দেয়**, বিদ্যুৎ ও রক্ষণাবেক্ষণের সময়-সহ।
 
-**প্রয়োজনীয়তা:** একটি compatible computer, নির্বাচিত model-এর জন্য যথেষ্ট free storage, Git, npm-সহ Node.js এবং terminal tool-এর পরিচিতি। প্রকাশিত IQ3_S setup-এর সঙ্গে 64GB RAM মিলিয়ে নিন। অন্য configuration পরীক্ষা করতে বর্তমান Strata installer ব্যবহার করুন।
+**প্রয়োজনীয়তা:** একটি সামঞ্জস্যপূর্ণ কম্পিউটার, নির্বাচিত মডেল-এর জন্য যথেষ্ট ফাঁকা স্টোরেজ, Git, npm-সহ Node.js এবং টার্মিনাল টুল-এর পরিচিতি। প্রকাশিত IQ3_S সেটআপ-এর সঙ্গে 64GB RAM মিলিয়ে নিন। অন্য কনফিগারেশন পরীক্ষা করতে বর্তমান Strata ইনস্টলার ব্যবহার করুন।
 
-**সময় ও কঠিনতা:** Intermediate। task completion speed মূল্যায়নের আগে বড় model download ও installation-এর জন্য সময় রাখুন। প্রকাশিত task timing setup বাদ দেয়।
+**সময় ও কঠিনতা:** মধ্যবর্তী। কাজ সম্পন্নের গতি মূল্যায়নের আগে বড় মডেল ডাউনলোড ও ইনস্টলেশন-এর জন্য সময় রাখুন। প্রকাশিত কাজ সময়-পরিমাপ সেটআপ বাদ দেয়।
 
 ## পরীক্ষিত কনফিগারেশন
 
-| উপাদান | প্রকাশিত configuration |
+| উপাদান | প্রকাশিত কনফিগারেশন |
 |---|---|
 | **GPU** | NVIDIA RTX 4060 Ti, 16GB VRAM |
 | **CPU** | Intel Core i5-11600K |
 | **সিস্টেম মেমরি** | 64GB RAM |
-| **Storage** | NVMe SSD |
+| **স্টোরেজ** | NVMe SSD |
 | **মডেল** | Qwen3.8-Flash-Next, 125B MoE, IQ3_S |
-| **Inference engine** | Strata |
-| **Coding agent** | OpenCode |
-| **Configured context** | 65,536 token |
-| **কনফিগার করা আউটপুট সীমা** | 16,384 token |
+| **ইনফারেন্স ইঞ্জিন** | Strata |
+| **কোডিং এজেন্ট** | OpenCode |
+| **নির্ধারিত কনটেক্সট** | 65,536 টোকেন |
+| **কনফিগার করা আউটপুট সীমা** | 16,384 টোকেন |
 
-**NetworkCoder-এর প্রকাশিত configuration ও result** এই সংখ্যাগুলো দেয়। [পরীক্ষার রিপোজিটরি](https://github.com/network-tocoder/Free-Local-AI-Coding-Agent-125B-on-16GB-GPU) 28 second-এ 46.84GiB expert weight load করার কথা বলে, যেখানে 4,431 expert GPU memory-এর 8.45GiB দখল করে। এই measurement পরীক্ষিত run বর্ণনা করে, অন্য engine version-এ একই allocation নিশ্চিত করে না।
+**NetworkCoder-এর প্রকাশিত কনফিগারেশন ও ফলাফল** এই সংখ্যাগুলো দেয়। [পরীক্ষার রিপোজিটরি](https://github.com/network-tocoder/Free-Local-AI-Coding-Agent-125B-on-16GB-GPU) 28 সেকেন্ড-এ 46.84GiB এক্সপার্ট ওয়েট load করার কথা বলে, যেখানে 4,431 এক্সপার্ট GPU মেমরি-এর 8.45GiB দখল করে। এই পরিমাপ পরীক্ষিত রান বর্ণনা করে, অন্য ইঞ্জিন সংস্করণ-এ একই বরাদ্দ নিশ্চিত করে না।
 
-**বর্তমান সামঞ্জস্যতার পরিধি এই পরীক্ষার চেয়ে বড়।** ৬ অক্টোবর ২০২৬-এ যাচাই করা [Strata প্রকল্প](https://github.com/Niko1221/Strata)-এ অন্তত 12GB VRAM-সহ নির্বাচিত NVIDIA ও AMD কার্ড এবং 32GB RAM সিস্টেমের জন্য ছোট মডেলের বিকল্প নথিবদ্ধ আছে। এগুলো 16GB GPU, 64GB RAM ও IQ3_S-সহ পরীক্ষাটি পুনরুৎপাদন করে না। হার্ডওয়্যার কেনার আগে নির্দিষ্ট GPU, model variant এবং runtime support যাচাই করুন।
+**বর্তমান সামঞ্জস্যতার পরিধি এই পরীক্ষার চেয়ে বড়।** ৬ অক্টোবর ২০২৬-এ যাচাই করা [Strata প্রকল্প](https://github.com/Niko1221/Strata)-এ অন্তত 12GB VRAM-সহ নির্বাচিত NVIDIA ও AMD কার্ড এবং 32GB RAM সিস্টেমের জন্য ছোট মডেলের বিকল্প নথিবদ্ধ আছে। এগুলো 16GB GPU, 64GB RAM ও IQ3_S-সহ পরীক্ষাটি পুনরুৎপাদন করে না। হার্ডওয়্যার কেনার আগে নির্দিষ্ট GPU, মডেল ভ্যারিয়েন্ট এবং রানটাইম সহায়তা যাচাই করুন।
 
-## Model কোথায় থাকে
+## মডেল কোথায় থাকে
 
-**Mixture of experts**, বা MoE, প্রতিটি token-এর জন্য model-এর expert network-এর একটি subset সক্রিয় করে। প্রতি step-এ প্রতিটি parameter ব্যবহার করার তুলনায় এতে active computation কমে। বাকি weight-এর জন্য storage এবং computation-এ যাওয়ার পথ দরকার।
+**বিশেষজ্ঞ নেটওয়ার্কের মিশ্রণ**, বা MoE, প্রতিটি টোকেন-এর জন্য মডেল-এর বিশেষজ্ঞ নেটওয়ার্ক-এর একটি উপসেট সক্রিয় করে। প্রতি ধাপ-এ প্রতিটি প্যারামিটার ব্যবহার করার তুলনায় এতে সক্রিয় গণনা কমে। বাকি ওয়েট-এর জন্য স্টোরেজ এবং গণনা-এ যাওয়ার পথ দরকার।
 
-**Strata-এর hybrid execution** ঘনঘন ব্যবহৃত expert GPU-তে রাখে এবং expert collection system RAM-এ ধরে। CPU uncached expert-এর calculation করে, GPU cached expert সামলায়। Storage model file ও lookup data-ও রাখে। system পুরো 125B model 16GB VRAM-এ ঢোকায় না।
+**Strata-এর হাইব্রিড চালানো** ঘনঘন ব্যবহৃত এক্সপার্ট GPU-তে রাখে এবং এক্সপার্ট collection সিস্টেম RAM-এ ধরে। CPU ক্যাশে না থাকা এক্সপার্ট-এর গণনা করে, GPU ক্যাশে থাকা এক্সপার্ট সামলায়। স্টোরেজ মডেল ফাইল ও অনুসন্ধান ডেটা-ও রাখে। সিস্টেম পুরো 125B মডেল 16GB VRAM-এ ঢোকায় না।
 
-**GPU memory একাধিক কাজের মধ্যে ভাগ হয়।** Runtime allocation, attention state এবং expert cache একই সীমিত সম্পদ ব্যবহার করে। Context-এর জন্য বেশি memory দিলে expert cache-এর অবশিষ্ট capacity কমে। Strata-র বর্তমান সংস্করণগুলো KV-cache streaming-ও সমর্থন করে, তাই পুরোনো configuration-এর তুলনায় data placement ভিন্ন। আপনার engine version-এর [কারিগরি নথি](https://github.com/Niko1221/Strata/blob/main/docs/DETAILS.md) দেখুন।
+**GPU মেমরি একাধিক কাজের মধ্যে ভাগ হয়।** রানটাইম বরাদ্দ, মনোযোগ অবস্থা এবং এক্সপার্ট ক্যাশে একই সীমিত সম্পদ ব্যবহার করে। কনটেক্সট-এর জন্য বেশি মেমরি দিলে এক্সপার্ট ক্যাশে-এর অবশিষ্ট ধারণক্ষমতা কমে। Strata-র বর্তমান সংস্করণগুলো KV-cache স্ট্রিমিং-ও সমর্থন করে, তাই পুরোনো কনফিগারেশন-এর তুলনায় ডেটা স্থানবিন্যাস ভিন্ন। আপনার ইঞ্জিন সংস্করণ-এর [কারিগরি নথি](https://github.com/Niko1221/Strata/blob/main/docs/DETAILS.md) দেখুন।
 
-{{< figure src="local-agent-gpu-ram-expert-cache.webp" alt="একটি লোকাল workstation GPU, system memory ও solid-state storage-এর মধ্যে model execution ভাগ করছে এমন চিত্র" caption="GPU inference system-এর একটি অংশ, যার সঙ্গে CPU execution, system RAM ও storage যুক্ত" >}}
+{{< figure src="local-agent-gpu-ram-expert-cache.webp" alt="একটি স্থানীয় ওয়ার্কস্টেশন GPU, সিস্টেম মেমরি ও সলিড-স্টেট স্টোরেজের মধ্যে মডেল চালনা ভাগ করছে এমন চিত্র" caption="GPU হলো ইনফারেন্স সিস্টেমের একটি অংশ, এর সঙ্গে CPU চালনা, সিস্টেম RAM ও স্টোরেজও যুক্ত" >}}
 
 ## প্রম্পট পুনর্ব্যবহারে গতি বদলায়
 
-**একটি coding agent loop চালায়:** task পড়ে, tool action চায়, result পায় এবং পরের action ঠিক করে। File content, error ও test output conversation-এ জমে। Agent context compact বা select-ও করে, তাই প্রতিটি implementation-এ অপরিবর্তিত পুরো history চিরকাল resend হয় না।
+**একটি কোডিং এজেন্ট চক্র চালায়:** কাজ পড়ে, টুল অনুরোধ চায়, ফলাফল পায় এবং পরের অনুরোধ ঠিক করে। ফাইল বিষয়বস্তু, ত্রুটি ও পরীক্ষার আউটপুট conversation-এ জমে। এজেন্ট কনটেক্সট সংক্ষিপ্ত বা নির্বাচন-ও করে, তাই প্রতিটি বাস্তবায়ন-এ অপরিবর্তিত পুরো ইতিহাস চিরকাল আবার পাঠানো হয় না।
 
-**Prefill** generation-এর আগে input token process করে। **Decode** response তৈরি করে। দ্রুত decode কিন্তু ধীর repeated prefill থাকা system-এ tool call-এর মাঝেও অপেক্ষা থাকে।
+**প্রিফিল** জেনারেশন-এর আগে ইনপুট টোকেন প্রক্রিয়াজাত করে। **Decode** প্রতিক্রিয়া তৈরি করে। দ্রুত decode কিন্তু ধীর পুনরাবৃত্ত প্রিফিল থাকা সিস্টেম-এ টুল কল-এর মাঝেও অপেক্ষা থাকে।
 
-**প্রকাশিত 44K-token timing prefix reuse ব্যবহার করেছে।** Strata আগে process করা conversation content পুনরায় ব্যবহার করেছে এবং growing prompt প্রায় এক থেকে তিন second-এ প্রস্তুত হয়েছে। এটি চলমান agent session-এর জন্য উপযোগী evidence। এক second-এ 44,000 সম্পূর্ণ নতুন token শূন্য থেকে process করার প্রমাণ এটি নয়।
+**প্রকাশিত 44K-টোকেন সময়-পরিমাপ প্রিফিক্স পুনর্ব্যবহার ব্যবহার করেছে।** Strata আগে প্রক্রিয়াজাত করা কথোপকথনের বিষয়বস্তু পুনরায় ব্যবহার করেছে এবং বাড়তে থাকা প্রম্পট প্রায় এক থেকে তিন সেকেন্ড-এ প্রস্তুত হয়েছে। এটি চলমান এজেন্ট সেশন-এর জন্য উপযোগী প্রমাণ। এক সেকেন্ড-এ 44,000 সম্পূর্ণ নতুন টোকেন শূন্য থেকে প্রক্রিয়াজাত করার প্রমাণ এটি নয়।
 
-| Measurement | কী record করবেন |
+| পরিমাপ | কী record করবেন |
 |---|---|
-| **Cold prompt** | reusable prefix state ছাড়া নতুন content-এর সময় |
-| **Warm continuation** | existing context-এ tool result যোগ করার পরের সময় |
-| **Generation speed** | response চলাকালে প্রতি second-এ token |
-| **কাজের সময়কাল** | planning, generation, tool, test ও retry একসঙ্গে |
+| **নতুন প্রম্পট** | পুনর্ব্যবহারযোগ্য প্রিফিক্স অবস্থা ছাড়া নতুন বিষয়বস্তু-এর সময় |
+| **চলমান কনটেক্সট** | বিদ্যমান কনটেক্সট-এ টুলের ফলাফল যোগ করার পরের সময় |
+| **জেনারেশনের গতি** | প্রতিক্রিয়া চলাকালে প্রতি সেকেন্ড-এ টোকেন |
+| **কাজের সময়কাল** | পরিকল্পনা, জেনারেশন, টুল, পরীক্ষা ও পুনঃচেষ্টা একসঙ্গে |
 
-**দুটি cache আলাদা কাজ করে।** Expert cache ঘনঘন ব্যবহৃত weight GPU computation-এর কাছে রাখে। Prefix reuse আগের input-এর কাজ পুনরায় করা এড়ায়। উচ্চ expert-cache hit rate prompt-cache hit প্রমাণ করে না।
+**দুটি cache আলাদা কাজ করে।** এক্সপার্ট ক্যাশে ঘনঘন ব্যবহৃত ওয়েট GPU গণনা-এর কাছে রাখে। প্রিফিক্স পুনর্ব্যবহার আগের ইনপুট-এর কাজ পুনরায় করা এড়ায়। উচ্চ এক্সপার্ট ক্যাশে ব্যবহারের হার প্রম্পট-cache hit প্রমাণ করে না।
 
-## Task কী দেখিয়েছে
+## কাজ কী দেখিয়েছে
 
-| Task | প্রকাশিত সময় | প্রকাশিত ফলাফল |
+| কাজ | প্রকাশিত সময় | প্রকাশিত ফলাফল |
 |---|---|---|
-| **Build task manager** | 3m 38s | Express API, interface, 5/5 test |
-| **Editing ঠিক করা ও date যোগ** | 4m 58s | change সম্পূর্ণ, 6/6 test |
-| **Export/import ও packaging যোগ** | 3m 48s | 7/7 test, Docker build অনিশ্চিত |
-| **Racing game, প্রথম চেষ্টা** | 6m 35s | reasoning-এর সময় output শেষ, code নেই |
-| **Racing game, budgeted retry** | 4m 51s | game generated, JavaScript syntax checked |
+| **কাজ ব্যবস্থাপক তৈরি** | 3m 38s | Express API, interface, 5/5 পরীক্ষা |
+| **সম্পাদনা ঠিক করা ও তারিখ যোগ** | 4m 58s | change সম্পূর্ণ, 6/6 পরীক্ষা |
+| **রপ্তানি/আমদানি ও প্যাকেজিং যোগ** | 3m 48s | 7/7 পরীক্ষা, Docker তৈরি অনিশ্চিত |
+| **রেসিং গেম, প্রথম চেষ্টা** | 6m 35s | যুক্তি-এর সময় আউটপুট শেষ, কোড নেই |
+| **রেসিং গেম, বাজেট-সীমিত পুনঃচেষ্টা** | 4m 51s | গেম তৈরি, JavaScript সিনট্যাক্স যাচাই করা |
 
-**[প্রকাশিত ফলাফলের ফাইল](https://raw.githubusercontent.com/network-tocoder/Free-Local-AI-Coding-Agent-125B-on-16GB-GPU/main/results.csv)** প্রথম task-এ প্রতি সেকেন্ডে 48–52 token, দ্বিতীয়টিতে 40–43 এবং তৃতীয়টিতে 37–44 token-এর গতি জানায়। “Up to 52” পর্যবেক্ষণ করা সর্বোচ্চ গতি, প্রতিটি task-এর স্থায়ী গতি নয়।
+**[প্রকাশিত ফলাফলের ফাইল](https://raw.githubusercontent.com/network-tocoder/Free-Local-AI-Coding-Agent-125B-on-16GB-GPU/main/results.csv)** প্রথম কাজ-এ প্রতি সেকেন্ডে 48–52 টোকেন, দ্বিতীয়টিতে 40–43 এবং তৃতীয়টিতে 37–44 টোকেন-এর গতি জানায়। “Up to 52” পর্যবেক্ষণ করা সর্বোচ্চ গতি, প্রতিটি কাজ-এর স্থায়ী গতি নয়।
 
-**প্রথম তিনটি task একটি application বাড়ায়।** 5/5, 6/6 ও 7/7 count পরপর test suite বোঝায়। এগুলো যোগ করলে 18টি independent capability প্রমাণ হয় না। একই agent লেখা test coverage ও meaningful assertion-এর জন্য review দরকার।
+**প্রথম তিনটি কাজ একটি অ্যাপ্লিকেশন বাড়ায়।** 5/5, 6/6 ও 7/7 সংখ্যা পরপর পরীক্ষার সমষ্টি বোঝায়। এগুলো যোগ করলে 18টি স্বতন্ত্র সক্ষমতা প্রমাণ হয় না। একই এজেন্ট লেখা পরীক্ষা পরিধি ও অর্থবহ assertion-এর জন্য পর্যালোচনা দরকার।
 
-**Environmental recovery কাজের অংশ ছিল।** Agent একটি অনুপযুক্ত shell command থেকে recover করেছে এবং testing-এর সময় stale application server শনাক্ত করেছে। এগুলো useful behavior, তবে shared development environment-এ existing process terminate করার জন্য deliberate permission দরকার।
+**পরিবেশগত সমস্যা থেকে পুনরুদ্ধার কাজের অংশ ছিল।** এজেন্ট একটি অনুপযুক্ত শেল কমান্ড থেকে recover করেছে এবং পরীক্ষা-এর সময় পুরোনো অ্যাপ্লিকেশন সার্ভার শনাক্ত করেছে। এগুলো উপযোগী আচরণ, তবে যৌথ উন্নয়ন পরিবেশ-এ চলমান প্রক্রিয়া বন্ধ করা করার জন্য সচেতন অনুমতি দরকার।
 
-**Docker verify হয়নি।** Agent Dockerfile লিখেছে, কিন্তু build-এর জন্য running Docker engine পায়নি। Container-এর বাইরে application test pass করা working image প্রমাণ করে না। Game retry syntax check করেছে ও browser খুলেছে, কিন্তু gameplay-এর direct visual confirmation agent-এর ছিল না।
+**Docker যাচাই হয়নি।** এজেন্ট Dockerfile লিখেছে, কিন্তু তৈরি-এর জন্য চালু Docker ইঞ্জিন পায়নি। কনটেইনার-এর বাইরে অ্যাপ্লিকেশন পরীক্ষা pass করা কার্যকর কনটেইনার ইমেজ প্রমাণ করে না। গেম পুনঃচেষ্টা সিনট্যাক্স যাচাই করেছে ও ব্রাউজার খুলেছে, কিন্তু গেমপ্লে-এর সরাসরি দৃশ্যমান নিশ্চিতকরণ এজেন্ট-এর ছিল না।
 
-## Output-এর জন্য জায়গা রাখুন
+## আউটপুট-এর জন্য জায়গা রাখুন
 
 ```json
 {
@@ -99,15 +99,15 @@ coverCaption: ""
 }
 ```
 
-**এই setting বিদ্যমান `strata-iq3_s.json` configuration-এ merge করুন**, অন্য field রেখে, তারপর নির্বাচিত Strata model restart করুন। এটি Strata setting, replacement OpenCode configuration file নয়। Startup output-এ active budget verify করুন।
+**এই সেটিং বিদ্যমান `strata-iq3_s.json` কনফিগারেশন-এ একীভূত করুন**, অন্য ঘর রেখে, তারপর নির্বাচিত Strata মডেল পুনরায় চালু করুন। এটি Strata সেটিং, OpenCode-এর বিকল্প কনফিগারেশন ফাইল নয়। শুরু আউটপুট-এ সক্রিয় বাজেট যাচাই করুন।
 
-**Strata একটি hard reasoning budget document করে**, যা thinking phase শেষ করে answer-এর দিকে যায়। Request-level value configured default override করে। এই setting low বা high-এর মতো general reasoning-effort instruction থেকে আলাদা।
+**Strata একটি নির্দিষ্ট যুক্তি-বাজেট নথিভুক্ত করে**, যা চিন্তা পর্ব শেষ করে উত্তর-এর দিকে যায়। অনুরোধ-level মান নির্ধারিত ডিফল্ট বদলে করে। এই সেটিং low বা উচ্চ-এর মতো সাধারণ যুক্তি-প্রচেষ্টার নির্দেশনা থেকে আলাদা।
 
-**প্রথম game attempt planning-এর সময় 16,384-token allowance শেষ করেছে।** Retry 8,000-token thinking budget প্রয়োগ করে code দিয়েছে। এই workload-এ bounded reasoning phase ব্যবহার করার পক্ষে এটি evidence। প্রতিটি task-এর জন্য 8,000 সেরা setting প্রমাণিত নয়।
+**প্রথম গেম চেষ্টা পরিকল্পনা-এর সময় 16,384-টোকেন বরাদ্দ শেষ করেছে।** পুনঃচেষ্টা 8,000-টোকেন চিন্তার বাজেট প্রয়োগ করে কোড দিয়েছে। এই কাজের চাপ-এ সীমিত যুক্তি-পর্ব ব্যবহার করার পক্ষে এটি প্রমাণ। প্রতিটি কাজ-এর জন্য 8,000 সেরা সেটিং প্রমাণিত নয়।
 
-**Remaining output allowance maximum, reservation guarantee নয়।** 16,384 total limit-এর মধ্যে 8,000-token cap পুরো খরচ হলে other overhead-এর আগে প্রায় 8,384 token থাকে। Result log retry-তে 11,054 token লেখা দেখায়, reasoning বনাম code-এর complete breakdown ছাড়া। একে একই limit-এর মধ্যে 8,000 reasoning token plus 11,054 code token ভাববেন না।
+**অবশিষ্ট আউটপুট বরাদ্দ সর্বোচ্চ, সংরক্ষণের নিশ্চয়তা নয়।** 16,384 মোট সীমা-এর মধ্যে 8,000-টোকেন সীমা পুরো খরচ হলে other অতিরিক্ত ব্যয়-এর আগে প্রায় 8,384 টোকেন থাকে। ফলাফল log পুনঃচেষ্টা-তে 11,054 টোকেন লেখা দেখায়, যুক্তি বনাম কোড-এর সম্পূর্ণ বিভাজন ছাড়া। একে একই সীমা-এর মধ্যে 8,000 যুক্তি টোকেন এবং 11,054 কোড টোকেন ভাববেন না।
 
-**Narrow edit-এর জন্য ছোট budget ব্যবহার করুন**, তারপর বেশি analysis দরকার এমন task-এ বড় budget পরীক্ষা করুন। Complete file output, finish status ও test result দেখুন। বেশি planning time কেবল delivered change উন্নত করলে useful।
+**সীমিত সম্পাদনা-এর জন্য ছোট বাজেট ব্যবহার করুন**, তারপর বেশি বিশ্লেষণ দরকার এমন কাজ-এ বড় বাজেট পরীক্ষা করুন। সম্পূর্ণ ফাইল আউটপুট, সমাপ্তির অবস্থা ও পরীক্ষা ফলাফল দেখুন। বেশি পরিকল্পনা সময় কেবল সম্পন্ন করা পরিবর্তন উন্নত করলে উপযোগী।
 
 ## Strata ও OpenCode যুক্ত করুন
 
@@ -117,13 +117,13 @@ cd Strata
 ./setup.sh
 ```
 
-**এটি Linux setup entry point।** বর্তমান installation instruction review করুন এবং documented Windows path-এর জন্য **`START-HERE.bat`** ব্যবহার করুন। Reported configuration-এর কাছাকাছি যেতে original Qwen3.8-Flash-Next IQ3_S variant এবং 65,536-token context select করুন। Benchmark note-এর সঙ্গে engine version ও selected model file সংরক্ষণ করুন।
+**এটি Linux সেটআপের প্রবেশপথ।** বর্তমান ইনস্টলেশন নির্দেশ পর্যালোচনা করুন এবং নথিভুক্ত Windows পথ-এর জন্য **`START-HERE.bat`** ব্যবহার করুন। প্রতিবেদিত কনফিগারেশন-এর কাছাকাছি যেতে মূল Qwen3.8-Flash-Next IQ3_S ভ্যারিয়েন্ট এবং 65,536-টোকেন কনটেক্সট নির্বাচন করুন। বেঞ্চমার্ক নোট-এর সঙ্গে ইঞ্জিন সংস্করণ ও নির্বাচিত মডেল ফাইল সংরক্ষণ করুন।
 
 ```bash
 npm install -g opencode-ai
 ```
 
-**OpenCode ইনস্টল করুন** এর [অফিসিয়াল নির্দেশিকা](https://opencode.ai/docs/) মেনে। অন্য terminal-এ **`STRATA_BASE_URL`**-কে Strata-র দেওয়া local API address-এ সেট করুন এবং শেষে **`/v1`** যোগ করুন। এই সেটআপে inference local machine-এ রাখুন।
+**OpenCode ইনস্টল করুন** এর [অফিসিয়াল নির্দেশিকা](https://opencode.ai/docs/) মেনে। অন্য টার্মিনাল-এ **`STRATA_BASE_URL`**-কে Strata-র দেওয়া স্থানীয় API ঠিকানা-এ সেট করুন এবং শেষে **`/v1`** যোগ করুন। এই সেটআপে ইনফারেন্স স্থানীয় machine-এ রাখুন।
 
 ```json
 {
@@ -147,13 +147,13 @@ npm install -g opencode-ai
 }
 ```
 
-**`~/.config/opencode/opencode.json` ফাইলে provider block যোগ করুন**, বিদ্যমান settings রেখে। [প্রকাশিত নমুনা কনফিগারেশন](https://raw.githubusercontent.com/network-tocoder/Free-Local-AI-Coding-Agent-125B-on-16GB-GPU/main/config/opencode.json) environment variable থেকে local endpoint-এর ঠিকানা নেয়। OpenCode [কাস্টম provider](https://opencode.ai/docs/providers/) এবং [পরিবেশ ভেরিয়েবল প্রতিস্থাপন](https://opencode.ai/docs/config/) সমর্থন করে।
+**`~/.config/opencode/opencode.json` ফাইলে প্রোভাইডার ব্লক যোগ করুন**, বিদ্যমান সেটিংস রেখে। [প্রকাশিত নমুনা কনফিগারেশন](https://raw.githubusercontent.com/network-tocoder/Free-Local-AI-Coding-Agent-125B-on-16GB-GPU/main/config/opencode.json) পরিবেশ ভেরিয়েবল থেকে স্থানীয় এন্ডপয়েন্ট-এর ঠিকানা নেয়। OpenCode [কাস্টম প্রোভাইডার](https://opencode.ai/docs/providers/) এবং [পরিবেশ ভেরিয়েবল প্রতিস্থাপন](https://opencode.ai/docs/config/) সমর্থন করে।
 
-**`local` একটি placeholder credential**, example-এর unauthenticated local setup-এর মতো। এটি server secure করে না। আপনার Strata instance authentication enable করলে উপযুক্ত local secret mechanism দিয়ে configured credential দিন।
+**`local` একটি নমুনা পরিচয়-তথ্য**, উদাহরণ-এর প্রমাণীকরণহীন স্থানীয় সেটআপ-এর মতো। এটি সার্ভার সুরক্ষিত করে না। আপনার Strata ইনস্ট্যান্স প্রমাণীকরণ সক্রিয় করলে উপযুক্ত স্থানীয় গোপন কী ব্যবস্থাপনা দিয়ে নির্ধারিত পরিচয়-তথ্য দিন।
 
-**Disposable project copy-তে `opencode` শুরু করুন** এবং configured model select করুন। Code পাঠানোর আগে selected provider verify করুন। Client-side context declaration server-এর configured context বাড়ায় না, এবং output-এর জন্য জায়গা দরকার হলে 65,536-token window input-এর জন্য 65,536 token ছাড়ে না।
+**সাময়িক প্রকল্প অনুলিপি-তে `opencode` শুরু করুন** এবং নির্ধারিত মডেল নির্বাচন করুন। কোড পাঠানোর আগে নির্বাচিত প্রোভাইডার যাচাই করুন। ক্লায়েন্ট-দিক কনটেক্সট ঘোষণা সার্ভার-এর নির্ধারিত কনটেক্সট বাড়ায় না, এবং আউটপুট-এর জন্য জায়গা দরকার হলে 65,536-টোকেন সীমা ইনপুট-এর জন্য 65,536 টোকেন ছাড়ে না।
 
-## Local inference ও permission
+## স্থানীয় ইনফারেন্স ও অনুমতি
 
 ```json
 {
@@ -164,48 +164,48 @@ npm install -g opencode-ai
 }
 ```
 
-**Agent-এর কার্যকারিতা মূল্যায়নের আগে OpenCode configuration-এ প্রাথমিক permissions যোগ করুন।** [অনুমতি-সংক্রান্ত নথি](https://opencode.ai/docs/permissions/)-তে উপলভ্য নিয়ন্ত্রণগুলো ব্যাখ্যা করা আছে। Inference যেখানেই চলুক, file পরিবর্তন ও shell command আপনার machine-এ প্রভাব ফেলবে।
+**এজেন্ট-এর কার্যকারিতা মূল্যায়নের আগে OpenCode কনফিগারেশন-এ প্রাথমিক অনুমতিগুলো যোগ করুন।** [অনুমতি-সংক্রান্ত নথি](https://opencode.ai/docs/permissions/)-তে উপলভ্য নিয়ন্ত্রণগুলো ব্যাখ্যা করা আছে। ইনফারেন্স যেখানেই চলুক, ফাইল পরিবর্তন ও শেল কমান্ড আপনার machine-এ প্রভাব ফেলবে।
 
-**Local inference প্রতিটি tool-কে local করে না।** Package download, web tool, external integration ও optional sharing network service জড়িত করে। Private repository সামলানোর আগে enabled tool review করুন। “Model locally runs” claim “nothing leaves the computer”-এর চেয়ে সংকীর্ণ।
+**স্থানীয় ইনফারেন্স প্রতিটি টুলকে স্থানীয় করে না।** প্যাকেজ ডাউনলোড, ওয়েব টুল, বাহ্যিক সংযোগ ও ঐচ্ছিক শেয়ারিংয়ে নেটওয়ার্ক সেবা জড়িত থাকে। ব্যক্তিগত রিপোজিটরি ব্যবহারের আগে সক্রিয় টুলগুলো পর্যালোচনা করুন। “মডেল স্থানীয়ভাবে চলে” কথাটি “কম্পিউটার থেকে কিছুই বাইরে যায় না” দাবির চেয়ে সীমিত।
 
-## প্রথম run-এর সমস্যা সমাধান
+## প্রথম রান-এর সমস্যা সমাধান
 
-| Symptom | আগে কী check করবেন |
+| লক্ষণ | আগে কী যাচাই করবেন |
 |---|---|
-| **Provider unavailable** | Strata চলছে এবং environment variable OpenCode process-এ পৌঁছায় |
-| **Selection-এ model নেই** | Provider ID ও model ID saved configuration-এর সঙ্গে মেলে |
-| **Context-limit error** | Prompt length plus requested output server-এর active window-এ fit করে |
-| **Code ছাড়া planning** | Reasoning budget, total output limit ও finish status |
-| **Slow continuation** | Prefix reuse, memory pressure, expert-cache behavior ও competing process |
-| **Docker command fail** | শুধু command-line client নয়, functioning engine available |
+| **প্রোভাইডার অনুপলব্ধ** | Strata চলছে এবং পরিবেশ ভেরিয়েবল OpenCode প্রক্রিয়াজাত-এ পৌঁছায় |
+| **মডেল নির্বাচন তালিকায় নেই** | প্রোভাইডার ID ও মডেল ID সংরক্ষিত কনফিগারেশন-এর সঙ্গে মেলে |
+| **কনটেক্সট-সীমার ত্রুটি** | প্রম্পটের দৈর্ঘ্য ও অনুরোধ করা আউটপুট সার্ভারের সক্রিয় প্রসঙ্গ-সীমার মধ্যে রয়েছে কি না |
+| **কোড ছাড়া পরিকল্পনা** | যুক্তি-বাজেট, মোট আউটপুট সীমা ও সমাপ্তির অবস্থা |
+| **ধীর ধারাবাহিকতা** | প্রিফিক্স পুনর্ব্যবহার, মেমরি চাপ, এক্সপার্ট-cache আচরণ ও প্রতিদ্বন্দ্বী প্রক্রিয়াজাত |
+| **Docker কমান্ড কাজ না করলে** | কমান্ড-লাইন ক্লায়েন্টের পাশাপাশি একটি সচল ইঞ্জিনও আছে কি না যাচাই করুন |
 
-**একবারে একটি setting বদলান** এবং saved starting state থেকে একই task repeat করুন। এতে configuration improvement-কে আলাদা prompt বা সহজ test থেকে পৃথক করা যায়।
+**একবারে একটি সেটিং বদলান** এবং সংরক্ষিত প্রাথমিক অবস্থা থেকে একই কাজ পুনরাবৃত্তি করুন। এতে কনফিগারেশন উন্নতি-কে আলাদা প্রম্পট বা সহজ পরীক্ষা থেকে পৃথক করা যায়।
 
-## এটি কি Subscription বদলায়?
+## এটি কি সাবস্ক্রিপশন বদলায়?
 
-| Local setup test করার মূল্য আছে | অন্য option available রাখুন |
+| স্থানীয় সেটআপ পরীক্ষা করার মূল্য আছে | অন্য বিকল্প উপলভ্য রাখুন |
 |---|---|
-| **বিদ্যমান compatible hardware** | Untested workload-এর জন্য hardware কেনা |
-| **Bounded application change** | বড় unfamiliar repository ও কঠিন migration |
-| **Repeatable acceptance test** | Correctness check করার reliable উপায়হীন task |
-| **Runtime maintenance-এর সময়** | কম setup ও support overhead দরকার এমন কাজ |
+| **বিদ্যমান সামঞ্জস্যপূর্ণ হার্ডওয়্যার** | অপরীক্ষিত কাজের চাপ-এর জন্য হার্ডওয়্যার কেনা |
+| **সীমিত অ্যাপ্লিকেশন পরিবর্তন** | বড় অপরিচিত রিপোজিটরি ও কঠিন মাইগ্রেশন |
+| **পুনরাবৃত্তিযোগ্য গ্রহণযোগ্যতা পরীক্ষা** | সঠিকতা যাচাই করার নির্ভরযোগ্য উপায়হীন কাজ |
+| **রানটাইম রক্ষণাবেক্ষণ-এর সময়** | কম সেটআপ ও সহায়তা-সংক্রান্ত অতিরিক্ত ব্যয় দরকার এমন কাজ |
 
-**Zero API spend meaningful**, বিশেষ করে hardware আগে থেকেই থাকলে। এটি electricity, hardware depreciation, storage ও environment maintenance time বাদ দেয়। Displayed zero-cost field-ও এই খরচ মাপে না।
+**শূন্য API খরচ অর্থবহ**, বিশেষ করে হার্ডওয়্যার আগে থেকেই থাকলে। এটি বিদ্যুৎ, হার্ডওয়্যারের অবচয়, স্টোরেজ ও পরিবেশ রক্ষণাবেক্ষণের সময় বাদ দেয়। দেখানো শূন্য-খরচ ঘর-ও এই খরচ মাপে না।
 
-**Subscription comparison-এর জন্য matched task দরকার।** একই starting repository, instruction ও acceptance check দুই system-এ চালান। Elapsed time-এর পাশে retry ও human correction record করুন। Successful retry মাত্র report না করে full workflow evaluate করার সময় failed first game attempt রাখুন।
+**সাবস্ক্রিপশন তুলনা-এর জন্য একই ধরনের কাজ দরকার।** একই প্রাথমিক রিপোজিটরি, নির্দেশ ও acceptance যাচাই দুই সিস্টেম-এ চালান। অতিবাহিত সময়-এর পাশে পুনঃচেষ্টা ও মানবীয় সংশোধন record করুন। সফল পুনঃচেষ্টা মাত্র প্রতিবেদন না করে full কর্মপ্রবাহ মূল্যায়ন করার সময় গেমের প্রথম ব্যর্থ চেষ্টা রাখুন।
 
-**Useful local agent-এর universal superiority দরকার নেই।** এটি যদি routine edit নির্ভরযোগ্যভাবে সামলায় এবং কঠিন task-এর ছোট set অন্য tool-এর জন্য রাখে, তবে আপনার দরকারি paid service ইতিমধ্যে বদলে যায়। নিজের project-এ accepted work দেখে সিদ্ধান্ত নিন।
+**উপযোগী স্থানীয় এজেন্ট-এর সর্বজনীন শ্রেষ্ঠত্ব দরকার নেই।** এটি যদি নিয়মিত সম্পাদনা নির্ভরযোগ্যভাবে সামলায় এবং কঠিন কাজ-এর ছোট সমষ্টি অন্য টুল-এর জন্য রাখে, তবে আপনার দরকারি অর্থপ্রদত্ত সেবা ইতিমধ্যে বদলে যায়। নিজের প্রকল্প-এ গৃহীত কাজ দেখে সিদ্ধান্ত নিন।
 
 ## প্রদর্শনী ও পরবর্তী ধাপ
 
-{{< youtube id="QBPbvMaHkJc" enable="true" title="Strata, OpenCode এবং 16GB GPU দিয়ে local coding agent test" >}}
+{{< youtube id="QBPbvMaHkJc" enable="true" title="Strata, OpenCode এবং 16GB GPU দিয়ে স্থানীয় কোডিং এজেন্ট পরীক্ষা" >}}
 
-**আরও দেখুন:** [125B local coding agent-এর প্রদর্শনী](https://www.youtube.com/watch?v=QBPbvMaHkJc)। উপরের পরিমাপগুলো প্রকাশিত পরীক্ষার ফল, এই নিবন্ধের জন্য আলাদাভাবে চালানো benchmark নয়।
+**আরও দেখুন:** [125B স্থানীয় কোডিং এজেন্ট-এর প্রদর্শনী](https://www.youtube.com/watch?v=QBPbvMaHkJc)। উপরের পরিমাপগুলো প্রকাশিত পরীক্ষার ফল, এই নিবন্ধের জন্য আলাদাভাবে চালানো বেঞ্চমার্ক নয়।
 
-1. **একটি ছোট task পুনরায় চালান** fixed acceptance criteria ও saved starting revision দিয়ে।
-2. **Cold ও warm turn measure করুন** এবং prefix reuse-কে cold prefill speed ভাববেন না।
-3. **Packaging আলাদাভাবে verify করুন** successful image build, startup ও container-level check দিয়ে।
-4. **Generated test inspect করুন** এবং implementation যে case ভাবেনি সেগুলো যোগ করুন।
-5. **Completed work compare করুন** subscription বদলানোর আগে current coding tool-এর সঙ্গে।
+1. **একটি ছোট কাজ পুনরায় চালান** নির্দিষ্ট গ্রহণযোগ্যতার মানদণ্ড ও সংরক্ষিত প্রাথমিক রিভিশন দিয়ে।
+2. **Cold ও warm turn পরিমাপ করুন** এবং প্রিফিক্স পুনর্ব্যবহার-কে নতুন প্রিফিলের গতি ভাববেন না।
+3. **প্যাকেজিং আলাদাভাবে যাচাই করুন** সফল কনটেইনার ইমেজ তৈরি, শুরু ও কনটেইনার-level যাচাই দিয়ে।
+4. **তৈরি পরীক্ষা inspect করুন** এবং বাস্তবায়ন যে case ভাবেনি সেগুলো যোগ করুন।
+5. **Completed work তুলনা করুন** সাবস্ক্রিপশন বদলানোর আগে বর্তমান কোডিং টুল-এর সঙ্গে।
 
-**হার্ডওয়্যার পরিকল্পনার জন্য**, [স্থানীয় AI মডেল ও GPU প্রসঙ্গ নির্দেশিকা](/articles/local-ai-model-gpu-context-guide/) পড়ুন। Hosted model-এর আচরণ ও খরচ সম্পর্কে [OpenRouter provider routing নির্দেশিকা](/articles/openrouter-provider-routing-quality-cost/) দেখুন।
+**হার্ডওয়্যার পরিকল্পনার জন্য**, [স্থানীয় AI মডেল ও GPU প্রসঙ্গ নির্দেশিকা](/articles/local-ai-model-gpu-context-guide/) পড়ুন। হোস্টেড মডেল-এর আচরণ ও খরচ সম্পর্কে [OpenRouter প্রোভাইডার রাউটিং নির্দেশিকা](/articles/openrouter-provider-routing-quality-cost/) দেখুন।

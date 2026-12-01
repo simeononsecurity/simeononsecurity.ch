@@ -91,4 +91,3 @@ ______
 7. [Amazfit](https://www.amazfit.com/)
 8. [Garmin](https://www.garmin.com/)
 9. [Fitbit](https://www.fitbit.com/)
-lastmod: 2026-10-11

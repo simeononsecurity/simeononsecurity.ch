@@ -1,51 +1,51 @@
 ---
-title: "Meta ਦੇ Context Language Models: ਏਜੰਟ ਦੀ ਬਿਹਤਰ ਯਾਦਦਾਸ਼ਤ, ਪਰ hallucinations ਦਾ ਅੰਤ ਨਹੀਂ"
+title: "Meta ਦੇ Context Language Models: ਏਜੰਟ ਦੀ ਬਿਹਤਰ ਯਾਦਦਾਸ਼ਤ, ਪਰ ਭਰਮਾਂ ਦਾ ਅੰਤ ਨਹੀਂ"
 date: 2026-10-06
-lastmod: 2026-11-13
+lastmod: 2026-11-30
 toc: true
 draft: false
-description: "Context Language Models ਏਜੰਟ ਦੀ memory ਨੂੰ ਕਿਵੇਂ edit ਕਰਦੇ ਹਨ, benchmarks ਕੀ ਸਾਬਤ ਕਰਦੇ ਹਨ, ਅਤੇ cache cost, model capability ਅਤੇ ਅਣਭਰੋਸੇਯੋਗ notes reliability ਨੂੰ ਕਿਵੇਂ ਪ੍ਰਭਾਵਿਤ ਕਰਦੇ ਹਨ।"
+description: "ਸੰਦਰਭ ਭਾਸ਼ਾ ਮਾਡਲ ਏਜੰਟ ਦੀ ਯਾਦ ਨੂੰ ਕਿਵੇਂ ਸੋਧਦੇ ਹਨ, ਬੈਂਚਮਾਰਕ ਕੀ ਦਿਖਾਉਂਦੇ ਹਨ ਅਤੇ ਕੈਸ਼ ਦੀ ਲਾਗਤ, ਮਾਡਲ ਦੀ ਸਮਰੱਥਾ ਤੇ ਅਣਭਰੋਸੇਯੋਗ ਨੋਟ ਭਰੋਸੇਯੋਗਤਾ ਨੂੰ ਕਿਵੇਂ ਪ੍ਰਭਾਵਿਤ ਕਰਦੇ ਹਨ।"
 genre: ["ਨਕਲੀ ਬੁੱਧੀ", "AI ਏਜੰਟ", "ਸਥਾਨਕ AI", "AI ਸੁਰੱਖਿਆ"]
 tags: ["ਸੰਦਰਭ ਭਾਸ਼ਾ ਮਾਡਲ", "CLM", "Meta AI", "AI ਭਰਮ", "ਏਜੰਟ ਦੀ ਯਾਦਦਾਸ਼ਤ", "ਸੰਦਰਭ ਪ੍ਰਬੰਧਨ", "ਸੰਦਰਭ ਸੰਕੁਚਨ", "ਸੰਦਰਭ ਵਿੰਡੋ", "ਪਿਛੇਤਰ ਕੈਸ਼ ਮੁੜ ਵਰਤੋਂ", "KV ਕੈਸ਼", "SGLang", "llama.cpp", "ਪ੍ਰੋਂਪਟ ਕੈਸ਼ਿੰਗ", "ਪ੍ਰੋਂਪਟ ਇੰਜੈਕਸ਼ਨ", "BrowseComp-Plus", "ContextBench", "EdgeBench", "Qwen3.6", "ਲੰਬੇ ਸਮੇਂ ਚੱਲਣ ਵਾਲੇ ਏਜੰਟ", "AI ਭਰੋਸੇਯੋਗਤਾ", "ਏਜੰਟ ਦੀ ਪੁਸ਼ਟੀ"]
 cover: "/img/cover/context-language-models-editable-memory.webp"
-coverAlt: "ਹਨੇਰੀ ਸਤ੍ਹਾ ਉੱਤੇ ਮੁੜ ਕ੍ਰਮਬੱਧ ਪਾਰਦਰਸ਼ੀ document cards ਅਤੇ ਵੱਖਰੇ archive stack ਦੇ ਕੋਲ ਚਮਕਦਾ processor"
-coverCaption: "Edit ਹੋ ਸਕਣ ਵਾਲੀ ਏਜੰਟ memory ਦੀ conceptual illustration।"
+coverAlt: "ਹਨੇਰੀ ਸਤ੍ਹਾ ਉੱਤੇ ਮੁੜ-ਤਰਤੀਬ ਕੀਤੇ ਪਾਰਦਰਸ਼ੀ ਦਸਤਾਵੇਜ਼ ਕਾਰਡਾਂ ਅਤੇ ਵੱਖਰੀ ਪੁਰਾਲੇਖ ਢੇਰੀ ਕੋਲ ਚਮਕਦਾ ਪ੍ਰੋਸੈਸਰ"
+coverCaption: "ਸੋਧਣਯੋਗ ਏਜੰਟ ਯਾਦ ਦਾ ਧਾਰਨਾਤਮਕ ਚਿੱਤਰ।"
 ---
 
-**Context Language Models (CLMs)** AI ਏਜੰਟ ਨੂੰ ਅਗਲੀ model call ਵਿੱਚ ਭੇਜੀ ਜਾਣ ਵਾਲੀ ਜਾਣਕਾਰੀ ਉੱਤੇ ਸਿੱਧਾ control ਦਿੰਦੇ ਹਨ। ਇਹ ਤਰੀਕਾ ਕਈ published evaluations ਵਿੱਚ context management ਸੁਧਾਰਦਾ ਹੈ, ਪਰ hallucinations ਦੇ ਅੰਤ ਨੂੰ ਸਾਬਤ ਨਹੀਂ ਕਰਦਾ। ਏਜੰਟ ਨੂੰ ਆਪਣੇ claims ਲਈ evidence ਅਤੇ ਆਪਣੇ ਕੰਮ ਦੀਆਂ independent checks ਹਾਲੇ ਵੀ ਚਾਹੀਦੀਆਂ ਹਨ।
+**ਸੰਦਰਭ ਭਾਸ਼ਾ ਮਾਡਲ (CLMs)** ਏਆਈ ਏਜੰਟ ਨੂੰ ਅਗਲੀ ਮਾਡਲ ਕਾਲ ਲਈ ਭੇਜੀ ਜਾਣ ਵਾਲੀ ਜਾਣਕਾਰੀ ਉੱਤੇ ਸਿੱਧਾ ਕਾਬੂ ਦਿੰਦੇ ਹਨ। ਕਈ ਪ੍ਰਕਾਸ਼ਿਤ ਮੁਲਾਂਕਣਾਂ ਵਿੱਚ ਇਹ ਤਰੀਕਾ ਸੰਦਰਭ ਪ੍ਰਬੰਧਨ ਸੁਧਾਰਦਾ ਹੈ, ਪਰ ਇਸ ਨਾਲ ਭਰਮਾਂ ਦਾ ਅੰਤ ਸਾਬਤ ਨਹੀਂ ਹੁੰਦਾ। ਏਜੰਟ ਨੂੰ ਆਪਣੇ ਦਾਅਵਿਆਂ ਲਈ ਸਬੂਤ ਅਤੇ ਆਪਣੇ ਕੰਮ ਦੀ ਸੁਤੰਤਰ ਜਾਂਚ ਹਾਲੇ ਵੀ ਲੋੜੀਂਦੀ ਹੈ।
 
-Engineering ਦਾ ਸਵਾਲ ਇਹ ਹੈ ਕਿ selective editing ਸਹੀ facts ਨੂੰ ਮਨਜ਼ੂਰਯੋਗ cost ਉੱਤੇ ਬਚਾਉਂਦੀ ਹੈ ਜਾਂ ਨਹੀਂ। ਛੋਟੀ conversation ਤਦੋਂ ਹੀ useful ਹੈ ਜਦੋਂ ਏਜੰਟ requirements ਬਚਾਏ, observations ਨੂੰ assumptions ਤੋਂ ਵੱਖ ਕਰੇ, ਅਤੇ ਲੋੜ ਪੈਣ ਉੱਤੇ supporting evidence ਲੱਭੇ।
+ਇੰਜੀਨੀਅਰਿੰਗ ਦਾ ਮੁੱਖ ਸਵਾਲ ਇਹ ਹੈ ਕਿ ਚੋਣਵੀਂ ਸੋਧ ਸਹੀ ਤੱਥਾਂ ਨੂੰ ਕਬੂਲਯੋਗ ਲਾਗਤ ਉੱਤੇ ਸੰਭਾਲਦੀ ਹੈ ਜਾਂ ਨਹੀਂ। ਛੋਟੀ ਗੱਲਬਾਤ ਤਦੋਂ ਹੀ ਲਾਭਦਾਇਕ ਹੈ, ਜਦੋਂ ਏਜੰਟ ਲੋੜਾਂ ਯਾਦ ਰੱਖੇ, ਨਿਰੀਖਣਾਂ ਨੂੰ ਧਾਰਨਾਵਾਂ ਤੋਂ ਵੱਖ ਕਰੇ ਅਤੇ ਲੋੜ ਪੈਣ ਉੱਤੇ ਸਬੂਤ ਲੱਭ ਸਕੇ।
 
 <!--more-->
 
 ## ਮੁੱਖ ਨੁਕਤੇ
 
-- **Editable context:** CLM ਮੌਜੂਦਾ models ਲਈ execution method ਹੈ, ਜਿਸ ਨੂੰ training ਨਾਲ ਹੋਰ ਚੰਗੀ ਤਰ੍ਹਾਂ ਵਰਤਿਆ ਜਾ ਸਕਦਾ ਹੈ।
-- **Conditional gains:** model size, context budget, task ਅਤੇ serving backend ਨਤੀਜਿਆਂ ਉੱਤੇ ਅਸਰ ਪਾਉਂਦੇ ਹਨ।
-- **Compute accounting:** prefix-reuse FLOPs edits ਤੋਂ ਬਾਅਦ recomputation ਨੂੰ ਗਿਣਦੇ ਹਨ, ਪਰ elapsed time ਜਾਂ billing ਨੂੰ ਸਿੱਧਾ ਨਹੀਂ ਮਾਪਦੇ।
-- **Memory integrity:** ਏਜੰਟ ਦੇ ਆਪਣੇ notes ਗਲਤੀਯੋਗ ਅਤੇ ਸੰਭਾਵੀ ਤੌਰ ਉੱਤੇ unsafe inputs ਰਹਿੰਦੇ ਹਨ।
-- **Practical evaluation:** accepted results, lost facts, unsupported claims ਅਤੇ recovery cost ਨੂੰ ਇਕੱਠੇ ਮਾਪੋ।
+- **ਸੰਪਾਦਨਯੋਗ ਸੰਦਰਭ:** CLM ਮੌਜੂਦਾ ਮਾਡਲਾਂ ਲਈ ਕੰਮ ਕਰਨ ਦਾ ਤਰੀਕਾ ਹੈ। ਸਿਖਲਾਈ ਨਾਲ ਇਸ ਦੀ ਵਰਤੋਂ ਸੁਧਾਰੀ ਜਾ ਸਕਦੀ ਹੈ।
+- **ਨਤੀਜੇ ਸ਼ਰਤਾਂ ਉੱਤੇ ਨਿਰਭਰ ਹਨ:** ਮਾਡਲ ਦਾ ਆਕਾਰ, ਸੰਦਰਭ ਹੱਦ, ਕੰਮ ਅਤੇ ਸੇਵਾ-ਚਲਾਉਣ ਵਾਲਾ ਹਿੱਸਾ ਨਤੀਜਿਆਂ ਨੂੰ ਪ੍ਰਭਾਵਿਤ ਕਰਦੇ ਹਨ।
+- **ਗਣਨਾ ਦਾ ਹਿਸਾਬ:** prefix ਮੁੜ-ਵਰਤੋਂ ਦੇ FLOPs ਸੋਧਾਂ ਤੋਂ ਬਾਅਦ ਹੋਈ ਮੁੜ-ਗਣਨਾ ਗਿਣਦੇ ਹਨ, ਪਰ ਬੀਤਿਆ ਸਮਾਂ ਜਾਂ ਬਿਲ ਸਿੱਧੇ ਨਹੀਂ ਮਾਪਦੇ।
+- **ਯਾਦ ਦੀ ਅਖੰਡਤਾ:** ਏਜੰਟ ਦੇ ਆਪਣੇ ਨੋਟ ਗਲਤ ਹੋ ਸਕਦੇ ਹਨ ਅਤੇ ਅਸੁਰੱਖਿਅਤ ਜਾਣਕਾਰੀ ਰੱਖ ਸਕਦੇ ਹਨ।
+- **ਅਮਲੀ ਮੁਲਾਂਕਣ:** ਕਬੂਲ ਨਤੀਜੇ, ਗੁੰਮ ਹੋਏ ਤੱਥ, ਬਿਨਾਂ ਸਬੂਤ ਦੇ ਦਾਅਵੇ ਅਤੇ ਮੁੜ ਸੰਭਲਣ ਦੀ ਲਾਗਤ ਇਕੱਠੇ ਮਾਪੋ।
 
-## Memory ਨੂੰ evidence ਤੋਂ ਵੱਖ ਰੱਖੋ
+## ਯਾਦ ਨੂੰ ਸਬੂਤ ਤੋਂ ਵੱਖ ਰੱਖੋ
 
-**Context window** ਵਿੱਚ call ਦੌਰਾਨ model ਲਈ available input ਹੁੰਦਾ ਹੈ। Instructions, tool responses, working notes ਅਤੇ ਪਿਛਲੇ messages ਥਾਂ ਲਈ ਮੁਕਾਬਲਾ ਕਰਦੇ ਹਨ। Compaction ਇਸ material ਦੇ ਕੁਝ ਹਿੱਸੇ ਨੂੰ ਛੋਟੀ representation ਨਾਲ ਬਦਲਦੀ ਹੈ।
+**ਸੰਦਰਭ ਵਿੰਡੋ** ਵਿੱਚ ਉਹ ਇਨਪੁੱਟ ਹੁੰਦਾ ਹੈ ਜੋ ਕਾਲ ਦੌਰਾਨ ਮਾਡਲ ਲਈ ਉਪਲਬਧ ਹੈ। ਹਦਾਇਤਾਂ, ਸੰਦਾਂ ਦੇ ਜਵਾਬ, ਕੰਮ ਦੇ ਨੋਟ ਅਤੇ ਪਿਛਲੇ ਸੁਨੇਹੇ ਇਸ ਥਾਂ ਲਈ ਮੁਕਾਬਲਾ ਕਰਦੇ ਹਨ। ਸੰਖੇਪਣ ਇਸ ਸਮੱਗਰੀ ਦੇ ਕੁਝ ਹਿੱਸੇ ਨੂੰ ਛੋਟੀ ਨੁਮਾਇੰਦਗੀ ਨਾਲ ਬਦਲਦਾ ਹੈ।
 
-ਇੱਕ **illustrative dependency-upgrade task** ਵੇਖੋ। Test runner ਦੋ failures report ਕਰਦਾ ਹੈ। ਏਜੰਟ ਆਪਣੀ history ਨੂੰ ਇਸ note ਵਿੱਚ compress ਕਰਦਾ ਹੈ ਕਿ upgrade pass ਹੋ ਗਿਆ। ਅਗਲਾ ਕੰਮ ਫਿਰ ਗਲਤ assumption ਤੋਂ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ, ਭਾਵੇਂ original test output disk ਉੱਤੇ ਮੌਜੂਦ ਹੋਵੇ।
+**ਨਿਰਭਰਤਾ ਅੱਪਗ੍ਰੇਡ ਦੀ ਇੱਕ ਮਿਸਾਲ** ਲਵੋ। ਟੈਸਟ ਚਲਾਉਣ ਵਾਲਾ ਸੰਦ ਦੋ ਨਾਕਾਮੀਆਂ ਦਿਖਾਉਂਦਾ ਹੈ। ਏਜੰਟ ਆਪਣਾ ਇਤਿਹਾਸ ਇੱਕ ਅਜਿਹੇ ਨੋਟ ਵਿੱਚ ਸਮੇਟਦਾ ਹੈ ਜਿਸ ਵਿੱਚ ਅੱਪਗ੍ਰੇਡ ਨੂੰ ਸਫਲ ਕਿਹਾ ਗਿਆ ਹੈ। ਅਗਲਾ ਕੰਮ ਫਿਰ ਗਲਤ ਧਾਰਨਾ ਨਾਲ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ, ਭਾਵੇਂ ਅਸਲ ਟੈਸਟ ਨਤੀਜਾ ਡਿਸਕ ਉੱਤੇ ਮੌਜੂਦ ਹੈ।
 
-Compaction method ਬਦਲਣ ਨਾਲ ਇਹ ਗਲਤ note working memory ਵਿੱਚ ਕਿਵੇਂ ਦਾਖਲ ਹੁੰਦਾ ਹੈ, ਉਹ ਬਦਲਦਾ ਹੈ। ਇਹ **test runner ਨੂੰ evidence ਵਜੋਂ** ਨਹੀਂ ਬਦਲਦਾ। Upgrade ਮੰਨਣ ਤੋਂ ਪਹਿਲਾਂ workflow ਨੂੰ fresh test result ਜਾਂ relevant run ਦਾ inspectable record ਹਾਲੇ ਵੀ ਚਾਹੀਦਾ ਹੈ।
+ਸੰਖੇਪਣ ਦਾ ਤਰੀਕਾ ਬਦਲਣ ਨਾਲ ਇਹ ਬਦਲਦਾ ਹੈ ਕਿ ਗਲਤ ਨੋਟ ਕੰਮਕਾਜੀ ਯਾਦ ਵਿੱਚ ਕਿਵੇਂ ਆਉਂਦਾ ਹੈ। ਇਹ **ਟੈਸਟ ਚਲਾਉਣ ਵਾਲੇ ਸੰਦ ਨੂੰ ਸਬੂਤ ਵਜੋਂ** ਨਹੀਂ ਬਦਲਦਾ। ਅੱਪਗ੍ਰੇਡ ਮਨਜ਼ੂਰ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਨਵਾਂ ਟੈਸਟ ਨਤੀਜਾ ਜਾਂ ਸੰਬੰਧਿਤ ਦੌੜ ਦਾ ਜਾਂਚਯੋਗ ਰਿਕਾਰਡ ਲੋੜੀਂਦਾ ਹੈ।
 
-| Failure | ਢੁੱਕਵੀਂ check |
+| ਨਾਕਾਮੀ | ਢੁੱਕਵੀਂ ਜਾਂਚ |
 |---|---|
-| **Lost requirement** | Current state ਦੀ original acceptance criteria ਨਾਲ ਤੁਲਨਾ ਕਰੋ |
-| **Invented observation** | Claim ਨੂੰ tool result ਜਾਂ source record ਨਾਲ ਮਿਲਾਓ |
-| **Incorrect reasoning** | Conclusion ਨੂੰ task ਦੇ expected behavior ਵਿਰੁੱਧ test ਕਰੋ |
-| **Unauthorized instruction** | Model-written notes ਤੋਂ ਬਾਹਰ permissions ਲਾਗੂ ਕਰੋ |
+| **ਗੁੰਮ ਹੋਈ ਲੋੜ** | ਮੌਜੂਦਾ ਹਾਲਤ ਦੀ ਮੂਲ ਮਨਜ਼ੂਰੀ ਮਾਪਦੰਡਾਂ ਨਾਲ ਤੁਲਨਾ ਕਰੋ |
+| **ਘੜਿਆ ਨਿਰੀਖਣ** | ਦਾਅਵੇ ਨੂੰ ਸੰਦ ਦੇ ਨਤੀਜੇ ਜਾਂ ਸਰੋਤ ਰਿਕਾਰਡ ਨਾਲ ਮਿਲਾਓ |
+| **ਗਲਤ ਤਰਕ** | ਨਤੀਜੇ ਨੂੰ ਕੰਮ ਦੇ ਉਮੀਦ ਕੀਤੇ ਵਿਹਾਰ ਨਾਲ ਪਰਖੋ |
+| **ਬਿਨਾਂ ਅਧਿਕਾਰ ਦੀ ਹਦਾਇਤ** | ਮਾਡਲ ਵੱਲੋਂ ਲਿਖੇ ਨੋਟਾਂ ਤੋਂ ਬਾਹਰ ਅਨੁਮਤੀਆਂ ਲਾਗੂ ਕਰੋ |
 
-ਇਹ ਫਰਕ ਹਰ memory technique ਦੀ evaluation ਵਿੱਚ ਮਹੱਤਵ ਰੱਖਦਾ ਹੈ। **Preservation ਅਤੇ correctness ਵੱਖਰੇ ਗੁਣ ਹਨ।** ਕੋਈ system ਗਲਤ claim ਨੂੰ ਬਿਲਕੁਲ ਠੀਕ ਸੰਭਾਲੇ, ਫਿਰ ਵੀ ਉਹ ਗਲਤ ਰਹਿੰਦਾ ਹੈ।
+ਯਾਦ ਰੱਖਣ ਦੀ ਹਰ ਤਕਨੀਕ ਦਾ ਮੁਲਾਂਕਣ ਕਰਦੇ ਸਮੇਂ ਇਹ ਫਰਕ ਮਹੱਤਵਪੂਰਨ ਹੈ। **ਸੰਭਾਲ ਅਤੇ ਸਹੀਪਣ ਵੱਖਰੇ ਗੁਣ ਹਨ।** ਕੋਈ ਸਿਸਟਮ ਗਲਤ ਦਾਅਵੇ ਨੂੰ ਬਿਲਕੁਲ ਠੀਕ ਸੰਭਾਲ ਲਵੇ, ਤਾਂ ਵੀ ਦਾਅਵਾ ਗਲਤ ਹੀ ਰਹਿੰਦਾ ਹੈ।
 
-## CLMs ਕੀ ਬਦਲਦੇ ਹਨ
+## CLM ਮਾਡਲ ਕੀ ਬਦਲਦੇ ਹਨ
 
-**Rulin Shao ਅਤੇ coauthors**, ਜਿਨ੍ਹਾਂ ਵਿੱਚ Meta Superintelligence Labs ਅਤੇ University of Washington ਦੇ researchers ਸ਼ਾਮਲ ਹਨ, ਨੇ 29 ਸਤੰਬਰ 2026 ਦੇ preprint ਵਿੱਚ CLMs ਪੇਸ਼ ਕੀਤੇ। ਉਨ੍ਹਾਂ ਦੀ implementation live context ਨੂੰ editable file ਵਜੋਂ ਦਿੰਦੀ ਹੈ। Agent ਇਸ ਨੂੰ shell commands ਜਾਂ code ਨਾਲ edit ਕਰਦਾ ਹੈ ਅਤੇ runtime ਅਗਲੀ call ਉੱਤੇ revised contents ਦਿੰਦਾ ਹੈ। [Context Language Models](https://arxiv.org/abs/2609.37725) ਵੇਖੋ।
+**Rulin Shao ਅਤੇ ਸਹਿ-ਲੇਖਕਾਂ**, ਜਿਨ੍ਹਾਂ ਵਿੱਚ Meta Superintelligence Labs ਅਤੇ University of Washington ਦੇ ਖੋਜਕਰਤਾ ਸ਼ਾਮਲ ਹਨ, ਨੇ 29 ਸਤੰਬਰ 2026 ਦੇ ਪ੍ਰੀਪ੍ਰਿੰਟ ਵਿੱਚ CLM ਪੇਸ਼ ਕੀਤੇ। ਉਨ੍ਹਾਂ ਦੀ ਵਿਧੀ ਚੱਲਦੇ ਸੰਦਰਭ ਨੂੰ ਸੰਪਾਦਨਯੋਗ ਫ਼ਾਈਲ ਵਜੋਂ ਦਿੰਦੀ ਹੈ। ਏਜੰਟ ਇਸ ਨੂੰ ਸ਼ੈੱਲ ਕਮਾਂਡਾਂ ਜਾਂ ਕੋਡ ਨਾਲ ਸੋਧਦਾ ਹੈ ਅਤੇ ਰਨਟਾਈਮ ਅਗਲੀ ਕਾਲ ਵਿੱਚ ਸੋਧੀ ਸਮੱਗਰੀ ਭੇਜਦਾ ਹੈ। [Context Language Models](https://arxiv.org/abs/2609.37725) ਵੇਖੋ।
 
 ```text
 ਆਮ ਜਾਰੀ ਰੱਖਣਾ:
@@ -55,32 +55,32 @@ Compaction method ਬਦਲਣ ਨਾਲ ਇਹ ਗਲਤ note working memory �
 ਏਜੰਟ ਸੰਦਰਭ ਫ਼ਾਈਲ ਸੋਧਦਾ ਹੈ -> ਰਨਟਾਈਮ ਸੋਧਿਆ ਸੰਦਰਭ ਲੋਡ ਕਰਦਾ ਹੈ -> ਅਗਲੀ ਮਾਡਲ ਕਾਲ
 ```
 
-**Zero-shot ਤਰੀਕੇ ਲਈ model architecture ਬਦਲਣ ਦੀ ਲੋੜ ਨਹੀਂ।** Runtime existing model ਦੇ ਆਲੇ-ਦੁਆਲੇ capability ਜੋੜਦਾ ਹੈ। Paper instructions, learned context-management strategies ਅਤੇ reinforcement learning ਨੂੰ ਵੱਖਰੇ ਤੌਰ ਉੱਤੇ ਜਾਂਚਦਾ ਹੈ।
+**ਸਿਫ਼ਰ-ਸ਼ਾਟ ਤਰੀਕੇ ਲਈ ਮਾਡਲ ਦੀ ਬਣਤਰ ਬਦਲਣ ਦੀ ਲੋੜ ਨਹੀਂ।** ਰਨਟਾਈਮ ਮੌਜੂਦਾ ਮਾਡਲ ਦੇ ਆਲੇ-ਦੁਆਲੇ ਨਵੀਂ ਸਮਰੱਥਾ ਜੋੜਦਾ ਹੈ। ਖੋਜ-ਪੱਤਰ ਹਦਾਇਤਾਂ, ਸਿੱਖੀਆਂ ਸੰਦਰਭ-ਪ੍ਰਬੰਧਨ ਰਣਨੀਤੀਆਂ ਅਤੇ ਰੀਇਨਫੋਰਸਮੈਂਟ ਲਰਨਿੰਗ ਦੀ ਵੱਖ-ਵੱਖ ਜਾਂਚ ਕਰਦਾ ਹੈ।
 
-**Notes file** ਵੱਖਰੀ ਚੀਜ਼ ਹੈ। Saved note ਪੜ੍ਹਨ ਨਾਲ ਉਸ ਦਾ content conversation ਵਿੱਚ ਸ਼ਾਮਲ ਹੁੰਦਾ ਹੈ। ਬਾਅਦ ਵਿੱਚ file edit ਕਰਨ ਨਾਲ live context ਵਿੱਚ ਪੁਰਾਣਾ text ਆਪਣੇ ਆਪ ਨਹੀਂ ਹਟਦਾ। CLM ਨੂੰ subsequent requests ਨਾਲ edits synchronize ਕਰਨ ਲਈ runtime support ਚਾਹੀਦੀ ਹੈ। [ਅਧਿਕਾਰਤ ਲਾਗੂਕਰਨ](https://github.com/facebookresearch/context-language-models) ਵਿੱਚ agent code ਅਤੇ separate serving extension ਹਨ।
+**ਨੋਟਾਂ ਵਾਲੀ ਫ਼ਾਈਲ** ਵੱਖਰੀ ਚੀਜ਼ ਹੈ। ਸੁਰੱਖਿਅਤ ਨੋਟ ਪੜ੍ਹਨ ਨਾਲ ਉਸ ਦੀ ਸਮੱਗਰੀ ਗੱਲਬਾਤ ਵਿੱਚ ਜੁੜ ਜਾਂਦੀ ਹੈ। ਬਾਅਦ ਵਿੱਚ ਫ਼ਾਈਲ ਸੋਧਣ ਨਾਲ ਚੱਲਦੇ ਸੰਦਰਭ ਵਿੱਚੋਂ ਪੁਰਾਣਾ ਪਾਠ ਆਪਣੇ ਆਪ ਨਹੀਂ ਹਟਦਾ। ਅਗਲੀਆਂ ਬੇਨਤੀਆਂ ਨਾਲ ਸੋਧਾਂ ਮਿਲਾਉਣ ਲਈ CLM ਨੂੰ ਰਨਟਾਈਮ ਸਹਾਇਤਾ ਚਾਹੀਦੀ ਹੈ। [ਅਧਿਕਾਰਕ ਲਾਗੂਕਰਨ](https://github.com/facebookresearch/context-language-models) ਵਿੱਚ ਏਜੰਟ ਕੋਡ ਅਤੇ ਵੱਖਰਾ ਸੇਵਾ-ਵਿਸਥਾਰ ਸ਼ਾਮਲ ਹਨ।
 
-**External storage ਹਾਲੇ ਵੀ useful ਹੈ।** Detailed logs ਅਤੇ source documents ਨੂੰ retrieval ਲਈ available ਰੱਖੋ ਅਤੇ working memory ਵਿੱਚ concise references ਰੱਖੋ। Document ਦੀ location ਅਤੇ ਉਸ ਨਾਲ supported claim ਅਕਸਰ ਅਗਲੇ prompt ਵਿੱਚ ਹਰ line ਰੱਖਣ ਨਾਲੋਂ ਵੱਧ ਮਹੱਤਵਪੂਰਨ ਹੁੰਦੇ ਹਨ।
+**ਬਾਹਰੀ ਸਟੋਰੇਜ ਫਿਰ ਵੀ ਲਾਭਦਾਇਕ ਹੈ।** ਵਿਸਥਾਰਪੂਰਣ ਲੌਗ ਅਤੇ ਸਰੋਤ ਦਸਤਾਵੇਜ਼ ਲੱਭਣਯੋਗ ਰੱਖੋ ਅਤੇ ਕੰਮਕਾਜੀ ਯਾਦ ਵਿੱਚ ਛੋਟੇ ਹਵਾਲੇ ਰੱਖੋ। ਦਸਤਾਵੇਜ਼ ਦੀ ਥਾਂ ਅਤੇ ਉਹ ਕਿਹੜੇ ਦਾਅਵੇ ਦਾ ਸਬੂਤ ਹੈ, ਇਹ ਅਕਸਰ ਅਗਲੇ ਪ੍ਰੌਂਪਟ ਵਿੱਚ ਹਰ ਲਾਈਨ ਰੱਖਣ ਨਾਲੋਂ ਜ਼ਿਆਦਾ ਮਹੱਤਵ ਰੱਖਦਾ ਹੈ।
 
-## Results ਨੂੰ ਧਿਆਨ ਨਾਲ ਪੜ੍ਹੋ
+## ਨਤੀਜਿਆਂ ਨੂੰ ਧਿਆਨ ਨਾਲ ਪੜ੍ਹੋ
 
-**Benchmark improvements specific comparisons ਹਨ।** ਹੇਠਲੇ findings authors ਦੀ evaluations ਤੋਂ ਹਨ, ਇਸ article ਲਈ ਕੀਤੇ tests ਤੋਂ ਨਹੀਂ। Research ਹਾਲੇ preprint ਹੈ ਅਤੇ selected benchmark arbitrary workflows ਲਈ reliability ਸਾਬਤ ਨਹੀਂ ਕਰਦਾ।
+**ਬੈਂਚਮਾਰਕ ਸੁਧਾਰ ਖਾਸ ਤੁਲਨਾਵਾਂ ਦੇ ਨਤੀਜੇ ਹਨ।** ਹੇਠਲੇ ਨਤੀਜੇ ਲੇਖਕਾਂ ਦੀਆਂ ਜਾਂਚਾਂ ਤੋਂ ਹਨ, ਇਸ ਲੇਖ ਲਈ ਕੀਤੇ ਟੈਸਟਾਂ ਤੋਂ ਨਹੀਂ। ਖੋਜ ਹਾਲੇ ਪ੍ਰੀਪ੍ਰਿੰਟ ਹੈ ਅਤੇ ਚੁਣਿਆ ਬੈਂਚਮਾਰਕ ਹਰ ਕਿਸਮ ਦੇ ਕੰਮ ਦੀ ਭਰੋਸੇਯੋਗਤਾ ਸਾਬਤ ਨਹੀਂ ਕਰਦਾ।
 
-| Evaluation | ਦਰਜ ਨਤੀਜਾ | Interpretation |
+| ਮੁਲਾਂਕਣ | ਦਰਜ ਨਤੀਜਾ | ਅਰਥ |
 |---|---|---|
-| **BrowseComp-Plus, zero-shot** | Strongest baseline ਦੇ ਮੁਕਾਬਲੇ 11.4% relative accuracy gain ਅਤੇ 21.5% ਘੱਟ prefix-reuse FLOPs | ਇਸ setup ਵਿੱਚ accuracy ਅਤੇ compute ਦੋਵੇਂ ਸੁਧਰੇ |
-| **TerminalBench 2.1** | 29.5% ਘੱਟ FLOPs ਨਾਲ strongest baseline ਜਿੰਨੀ accuracy | Comparable accuracy ਉੱਤੇ benefit efficiency ਹੈ |
-| **EdgeBench, 12-hour runs** | 59% ਘੱਟ FLOPs ਨਾਲ 5% ਵੱਧ score | Software-optimization score, hallucination rate ਨਹੀਂ |
-| **Trained Qwen3.5-9B** | Trained summary ਦੇ 42.1% ਦੇ ਮੁਕਾਬਲੇ CLM 42.5% | ਵੱਡੇ compute difference ਨਾਲ ਛੋਟਾ accuracy gap |
+| **BrowseComp-Plus, ਬਿਨਾਂ ਉਦਾਹਰਨਾਂ ਦੇ** | ਸਭ ਤੋਂ ਮਜ਼ਬੂਤ ਆਧਾਰ ਨਾਲੋਂ ਸਹੀਪਣ ਵਿੱਚ 11.4% ਸਾਪੇਖ ਵਾਧਾ ਅਤੇ prefix ਮੁੜ-ਵਰਤੋਂ ਦੇ FLOPs ਵਿੱਚ 21.5% ਕਮੀ | ਇਸ ਵਿਨਿਆਸ ਵਿੱਚ ਸਹੀਪਣ ਅਤੇ ਗਣਨਾ ਦੋਵੇਂ ਸੁਧਰੇ |
+| **TerminalBench 2.1** | ਸਭ ਤੋਂ ਮਜ਼ਬੂਤ ਆਧਾਰ ਜਿੰਨਾ ਸਹੀਪਣ, ਪਰ FLOPs 29.5% ਘੱਟ | ਇੱਕੋ ਜਿਹੇ ਸਹੀਪਣ ਉੱਤੇ ਗਣਨਾ ਦੀ ਬਚਤ |
+| **EdgeBench, 12 ਘੰਟਿਆਂ ਦੀਆਂ ਦੌੜਾਂ** | FLOPs 59% ਘੱਟ ਅਤੇ ਅੰਕ 5% ਵੱਧ | ਸਾਫਟਵੇਅਰ ਸੁਧਾਰ ਦਾ ਅੰਕ, ਭਰਮਾਂ ਦੀ ਦਰ ਨਹੀਂ |
+| **ਸਿਖਲਾਈ ਵਾਲਾ Qwen3.5-9B** | ਸਾਰ-ਸੰਖੇਪ ਲਈ 42.1% ਦੇ ਮੁਕਾਬਲੇ CLM ਲਈ 42.5% | ਗਣਨਾ ਵਿੱਚ ਵੱਡੀ ਬਚਤ ਦੇ ਬਾਵਜੂਦ ਸਹੀਪਣ ਦਾ ਛੋਟਾ ਫਰਕ |
 
-Trained 9B comparison ਵਿੱਚ **1.34 ਬਨਾਮ 2.19 PFLOPs per question**, ਅਰਥਾਤ CLM ਲਈ ਲਗਭਗ 38.8% ਘੱਟ compute ਵਰਤਿਆ ਗਿਆ। Training ਤੋਂ ਪਹਿਲਾਂ 28.8% ਤੋਂ ਬਾਅਦ 42.5% ਤੱਕ ਸੁਧਾਰ, trained summarization ਦੇ ਵਿਰੁੱਧ 0.4-point gap ਤੋਂ ਵੱਖਰੀ comparison ਹੈ। Baseline ਨੂੰ ਸਪਸ਼ਟ ਰੱਖੋ। [Paper ਦੀ results ਅਤੇ training table](https://arxiv.org/html/2609.37725v1) ਵੇਖੋ।
+ਸਿਖਲਾਈ ਵਾਲੇ 9B ਦੀ ਤੁਲਨਾ ਵਿੱਚ ਹਰ ਸਵਾਲ ਲਈ **1.34 ਦੇ ਮੁਕਾਬਲੇ 2.19 PFLOPs** ਲੱਗੇ, ਅਰਥਾਤ CLM ਨੇ ਲਗਭਗ 38.8% ਘੱਟ ਗਣਨਾ ਵਰਤੀ। ਸਿਖਲਾਈ ਤੋਂ ਪਹਿਲਾਂ 28.8% ਤੋਂ ਬਾਅਦ 42.5% ਤੱਕ ਦਾ ਸੁਧਾਰ, ਸਿਖਲਾਈ ਵਾਲੇ ਸਾਰ-ਸੰਖੇਪ ਨਾਲ 0.4 ਅੰਕ ਦੇ ਫਰਕ ਤੋਂ ਵੱਖਰੀ ਤੁਲਨਾ ਹੈ। ਆਧਾਰ ਸਪਸ਼ਟ ਰੱਖੋ। [ਖੋਜ-ਪੱਤਰ ਦੇ ਨਤੀਜੇ ਅਤੇ ਸਿਖਲਾਈ ਸਾਰਣੀ](https://arxiv.org/html/2609.37725v1) ਵੇਖੋ।
 
-**Relative percentages** ਲਈ denominator ਵੀ ਚਾਹੀਦਾ ਹੈ। ਲਗਭਗ 53.3% ਤੋਂ 59.4% ਦਾ ਵਾਧਾ 6.1 percentage points, ਜਾਂ 11.4% relative ਹੈ। ਕੋਈ ਵੀ expression ਇਹ ਨਹੀਂ ਕਹਿੰਦਾ ਕਿ system ਹਰ question ਦਾ ਸਹੀ answer ਦਿੰਦਾ ਹੈ।
+**ਸਾਪੇਖ ਪ੍ਰਤੀਸ਼ਤਾਂ** ਲਈ ਆਧਾਰ-ਅੰਕ ਵੀ ਲੋੜੀਂਦਾ ਹੈ। ਲਗਭਗ 53.3% ਤੋਂ 59.4% ਤੱਕ ਵਾਧਾ 6.1 ਪ੍ਰਤੀਸ਼ਤ ਅੰਕ ਜਾਂ ਸਾਪੇਖ ਤੌਰ ਉੱਤੇ 11.4% ਹੈ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕੋਈ ਵੀ ਅੰਕ ਇਹ ਨਹੀਂ ਦੱਸਦਾ ਕਿ ਸਿਸਟਮ ਹਰ ਸਵਾਲ ਦਾ ਸਹੀ ਜਵਾਬ ਦਿੰਦਾ ਹੈ।
 
-### Context budget outcomes ਬਦਲਦਾ ਹੈ
+### ਸੰਦਰਭ ਦੀ ਹੱਦ ਨਤੀਜਿਆਂ ਨੂੰ ਬਦਲਦੀ ਹੈ
 
-**32K context budget** main evaluations ਵਿੱਚ ਵਾਰ ਵਾਰ ਆਉਂਦਾ ਹੈ। ਇਹ retention ਅਤੇ editing ਲਈ meaningful constraint ਬਣਾਉਂਦਾ ਹੈ। ਇਸ budget ਦੇ results ਨੂੰ ਹਰ larger-window deployment ਉੱਤੇ generalize ਨਾ ਕਰੋ।
+**32K ਦੀ ਸੰਦਰਭ ਹੱਦ** ਮੁੱਖ ਮੁਲਾਂਕਣਾਂ ਵਿੱਚ ਵਾਰ-ਵਾਰ ਵਰਤੀ ਗਈ ਹੈ। ਇਹ ਯਾਦ ਰੱਖਣ ਅਤੇ ਸੋਧਣ ਉੱਤੇ ਅਰਥਪੂਰਨ ਪਾਬੰਦੀ ਲਾਉਂਦੀ ਹੈ। ਇਸ ਹੱਦ ਦੇ ਨਤੀਜੇ ਹਰ ਵੱਡੀ ਸੰਦਰਭ-ਵਿੰਡੋ ਵਾਲੀ ਤੈਨਾਤੀ ਉੱਤੇ ਲਾਗੂ ਨਾ ਮੰਨੋ।
 
-**EdgeBench-10 ਉੱਤੇ 128K** ਵਿੱਚ Appendix F ਦਸ tasks ਅਤੇ ਤਿੰਨ seeds ਲਈ ਇਹ results ਦਿੰਦਾ ਹੈ:
+**EdgeBench-10 ਉੱਤੇ 128K ਲਈ**, ਪਰਿਸ਼ਿਸ਼ਟ F ਦਸ ਕੰਮਾਂ ਅਤੇ ਤਿੰਨ ਬੀਜਾਂ ਦੇ ਨਤੀਜੇ ਦਿੰਦਾ ਹੈ:
 
 | ਵਿਧੀ | ਅੰਤਿਮ ਸਕੋਰ | ਹਰ ਪ੍ਰਯੋਗ ਵਿੱਚ ਪ੍ਰੀਫਿਕਸ ਦੀ ਮੁੜ ਵਰਤੋਂ ਲਈ ਔਸਤ PFLOPs |
 |---|---|---|
@@ -88,17 +88,17 @@ Trained 9B comparison ਵਿੱਚ **1.34 ਬਨਾਮ 2.19 PFLOPs per question*
 | **CLM** | 47.3 | 142 |
 | **ਸਹਾਇਕ ਏਜੰਟਾਂ ਨਾਲ CLM** | 50.2 | 219 |
 
-**Single-agent accuracy ਨੇੜੇ ਹੈ**, ਜਦਕਿ ਇਸ comparison ਵਿੱਚ CLM ਲਗਭਗ 36% ਘੱਟ compute ਵਰਤਦਾ ਹੈ। Subagent configuration ਫਿਰ outcome ਬਦਲਦੀ ਹੈ। Context capacity, agent configuration ਅਤੇ compute budget ਨੂੰ method name ਦੇ ਨਾਲ compare ਕਰੋ।
+**ਇਕੱਲੇ ਏਜੰਟ ਦਾ ਸਹੀਪਣ ਕਰੀਬ ਹੈ**, ਜਦਕਿ ਇਸ ਤੁਲਨਾ ਵਿੱਚ CLM ਲਗਭਗ 36% ਘੱਟ ਗਣਨਾ ਵਰਤਦਾ ਹੈ। ਸਹਾਇਕ ਏਜੰਟਾਂ ਵਾਲੀ ਬਣਤਰ ਨਤੀਜਾ ਫਿਰ ਬਦਲ ਦਿੰਦੀ ਹੈ। ਵਿਧੀ ਦੇ ਨਾਮ ਦੇ ਨਾਲ ਸੰਦਰਭ ਸਮਰੱਥਾ, ਏਜੰਟਾਂ ਦੀ ਬਣਤਰ ਅਤੇ ਗਣਨਾ ਦੀ ਹੱਦ ਵੀ ਤੋਲੋ।
 
-### Model capability ਹਾਲੇ ਵੀ matter ਕਰਦੀ ਹੈ
+### ਮਾਡਲ ਦੀ ਸਮਰੱਥਾ ਫਿਰ ਵੀ ਮਹੱਤਵ ਰੱਖਦੀ ਹੈ
 
-**ਛੋਟੇ models memory ਨੂੰ ਆਪਣੇ ਆਪ ਚੰਗੀ ਤਰ੍ਹਾਂ manage ਨਹੀਂ ਕਰਦੇ।** Training comparison ਵਿੱਚ untrained 9B CLM summary baseline ਤੋਂ ਹੇਠਾਂ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ। Separate supplementary evaluation BrowseComp-Plus ਉੱਤੇ 39.9% ਬਨਾਮ 37.7% report ਕਰਦੀ ਹੈ। ਇਹ ਵੱਖਰੇ experimental setups ਹਨ, interchangeable measurements ਨਹੀਂ।
+**ਛੋਟੇ ਮਾਡਲ ਆਪਣੇ ਆਪ ਯਾਦ ਦਾ ਚੰਗਾ ਪ੍ਰਬੰਧ ਨਹੀਂ ਕਰਦੇ।** ਸਿਖਲਾਈ ਦੀ ਤੁਲਨਾ ਵਿੱਚ ਬਿਨਾਂ ਸਿਖਲਾਈ ਵਾਲਾ 9B CLM ਸਾਰ-ਸੰਖੇਪ ਦੇ ਆਧਾਰ ਤੋਂ ਹੇਠਾਂ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ। ਇੱਕ ਵੱਖਰਾ ਵਾਧੂ ਮੁਲਾਂਕਣ BrowseComp-Plus ਉੱਤੇ 39.9% ਦੇ ਮੁਕਾਬਲੇ 37.7% ਦੱਸਦਾ ਹੈ। ਇਹ ਵੱਖਰੇ ਪ੍ਰਯੋਗ ਹਨ, ਇਕ-ਦੂਜੇ ਦੀ ਥਾਂ ਵਰਤੇ ਜਾਣ ਵਾਲੇ ਮਾਪ ਨਹੀਂ।
 
-Supplementary TerminalBench analysis **9B tasks ਦੇ ਅੱਧੇ ਵਿੱਚ ਕੋਈ context edits ਨਹੀਂ** report ਕਰਦੀ ਹੈ। Model ਨੂੰ editing interface ਦੇਣ ਨਾਲ ਇਹ ਪੱਕਾ ਨਹੀਂ ਹੁੰਦਾ ਕਿ ਉਹ interface ਨੂੰ ਪ੍ਰਭਾਵਸ਼ਾਲੀ ਢੰਗ ਨਾਲ ਵਰਤੇਗਾ। CLM ਨੂੰ universal upgrade ਮੰਨਣ ਦੀ ਥਾਂ selected model ਅਤੇ settings ਨੂੰ evaluate ਕਰੋ।
+ਵਾਧੂ TerminalBench ਜਾਂਚ ਵਿੱਚ **9B ਦੇ ਅੱਧੇ ਕੰਮਾਂ ਦੌਰਾਨ ਸੰਦਰਭ ਵਿੱਚ ਕੋਈ ਸੋਧ ਨਹੀਂ ਹੋਈ**। ਮਾਡਲ ਨੂੰ ਸੋਧਣ ਦਾ ਸਾਧਨ ਦੇਣ ਨਾਲ ਇਹ ਯਕੀਨੀ ਨਹੀਂ ਹੁੰਦਾ ਕਿ ਉਹ ਇਸ ਨੂੰ ਢੰਗ ਨਾਲ ਵਰਤੇਗਾ। CLM ਨੂੰ ਹਰ ਥਾਂ ਸੁਧਾਰ ਮੰਨਣ ਦੀ ਬਜਾਏ ਚੁਣੇ ਮਾਡਲ ਅਤੇ ਸੈਟਿੰਗਾਂ ਨੂੰ ਪਰਖੋ।
 
-## Reprocessing ਨੂੰ account ਕਰੋ
+## ਮੁੜ-ਗਣਨਾ ਦਾ ਹਿਸਾਬ ਰੱਖੋ
 
-**KV cache** intermediate attention computations ਰੱਖਦਾ ਹੈ। Ordinary prefix caching ਵਿੱਚ next request ਦੇ ਸ਼ੁਰੂ ਦਾ unchanged text ਪਿਛਲੀ computation ਨੂੰ reuse ਕਰਦਾ ਹੈ। ਸ਼ੁਰੂ ਦੇ ਨੇੜੇ edit reusable prefix ਘਟਾਉਂਦੀ ਹੈ ਅਤੇ ਬਾਅਦ ਵਾਲੇ text ਨੂੰ ਮੁੜ process ਕਰਨਾ ਪੈਂਦਾ ਹੈ।
+**KV ਕੈਸ਼** ਧਿਆਨ-ਪ੍ਰਕਿਰਿਆ ਦੇ ਵਿਚਕਾਰਲੇ ਹਿਸਾਬ ਸੰਭਾਲਦਾ ਹੈ। ਆਮ prefix ਕੈਸ਼ਿੰਗ ਵਿੱਚ ਅਗਲੀ ਬੇਨਤੀ ਦੇ ਸ਼ੁਰੂ ਦਾ ਨਾ-ਬਦਲਿਆ ਪਾਠ ਪਿਛਲੇ ਹਿਸਾਬ ਨੂੰ ਮੁੜ ਵਰਤਦਾ ਹੈ। ਸ਼ੁਰੂ ਦੇ ਨੇੜੇ ਸੋਧ ਕਰਨ ਨਾਲ ਮੁੜ ਵਰਤਣਯੋਗ prefix ਘਟਦਾ ਹੈ ਅਤੇ ਬਾਅਦਲਾ ਪਾਠ ਫਿਰ ਗਿਣਨਾ ਪੈਂਦਾ ਹੈ।
 
 ```text
 ਪਿਛਲੀ ਬੇਨਤੀ: A + B + C
@@ -108,58 +108,58 @@ Supplementary TerminalBench analysis **9B tasks ਦੇ ਅੱਧੇ ਵਿੱਚ
 A ਨੂੰ ਮੁੜ ਵਰਤੋ ਅਤੇ B ਦੇ ਬਦਲੇ ਹਿੱਸੇ ਤੇ C ਦੀ ਦੁਬਾਰਾ ਗਣਨਾ ਕਰੋ
 ```
 
-Paper ਦੀ **prefix-reuse FLOPs** metric first mismatch ਤੋਂ ਬਾਅਦ generation ਅਤੇ prompt processing ਗਿਣਦੀ ਹੈ। PFLOP ਦਾ ਅਰਥ 10¹⁵ floating-point operations ਹੈ। ਇਹ estimated computation total ਹੈ, quality score, throughput measurement ਜਾਂ invoice ਨਹੀਂ।
+ਖੋਜ-ਪੱਤਰ ਦਾ **prefix ਮੁੜ-ਵਰਤੋਂ FLOPs** ਮਾਪ ਪਹਿਲੀ ਅਸਮਾਨਤਾ ਤੋਂ ਬਾਅਦ ਬਣਾਉਣ ਅਤੇ ਪ੍ਰੌਂਪਟ ਦੀ ਪ੍ਰਕਿਰਿਆ ਗਿਣਦਾ ਹੈ। ਇੱਕ PFLOP ਦਾ ਅਰਥ 10¹⁵ ਤੈਰਦੇ ਬਿੰਦੂ ਵਾਲੀਆਂ ਗਣਨਾਵਾਂ ਹੈ। ਇਹ ਅੰਦਾਜ਼ੀ ਗਣਨਾ-ਕੁੱਲ ਹੈ, ਗੁਣਵੱਤਾ ਦਾ ਅੰਕ, ਕੰਮ ਦੀ ਗਤੀ ਦਾ ਮਾਪ ਜਾਂ ਬਿਲ ਨਹੀਂ।
 
-Appendix C ਦੀ **7.7× ਉਦਾਹਰਨ** 20,000-token prompt ਅਤੇ 500-token response ਮੰਨਦੀ ਹੈ। ਸ਼ੁਰੂ ਵਿੱਚ ਕੀਤੀ edit, 18,000-token reusable prefix ਵਾਲੀ append-only turn ਦੇ ਮੁਕਾਬਲੇ ਮਾਡਲ ਕੀਤੀ turn ਦੀ ਲਾਗਤ 7.7 ਗੁਣਾ ਕਰਦੀ ਹੈ। ਇਹ ਦਿੱਤੀਆਂ ਲੰਬਾਈਆਂ ਹੇਠਾਂ ਮੁੜ-ਗਣਨਾ ਦਾ ਜੁਰਮਾਨਾ ਹੈ, hallucinations ਵਿੱਚ ਮਾਪੀ 7.7 ਗੁਣਾ ਕਮੀ ਨਹੀਂ।
+ਪਰਿਸ਼ਿਸ਼ਟ C ਦੀ **7.7× ਮਿਸਾਲ** ਵਿੱਚ 20,000 ਟੋਕਨਾਂ ਦਾ ਪ੍ਰੌਂਪਟ ਅਤੇ 500 ਟੋਕਨਾਂ ਦਾ ਜਵਾਬ ਲਿਆ ਗਿਆ ਹੈ। ਸ਼ੁਰੂ ਵਿੱਚ ਸੋਧ ਕਰਨ ਨਾਲ, 18,000 ਟੋਕਨਾਂ ਦਾ ਮੁੜ-ਵਰਤਣਯੋਗ ਅਗਲਾ ਹਿੱਸਾ ਰੱਖਣ ਵਾਲੇ ਸਿਰਫ਼-ਜੋੜੇ ਦੌਰ ਨਾਲੋਂ ਮਾਡਲ ਕੀਤਾ ਦੌਰ 7.7 ਗੁਣਾ ਮਹਿੰਗਾ ਹੁੰਦਾ ਹੈ। ਇਹ ਦਿੱਤੀਆਂ ਲੰਬਾਈਆਂ ਲਈ ਮੁੜ-ਗਣਨਾ ਦੀ ਲਾਗਤ ਹੈ, ਭਰਮਾਂ ਵਿੱਚ 7.7 ਗੁਣਾ ਕਮੀ ਦਾ ਮਾਪ ਨਹੀਂ।
 
-**Local latency prompt throughput ਉੱਤੇ ਨਿਰਭਰ ਕਰਦੀ ਹੈ।** Arithmetic example ਵਜੋਂ assumed 800 tokens per second ਉੱਤੇ 24,000 tokens ਮੁੜ ਪੜ੍ਹਨ ਵਿੱਚ ਹੋਰ overhead ਤੋਂ ਪਹਿਲਾਂ 30 seconds ਲੱਗਦੇ ਹਨ। ਇਹ ਕਿਸੇ ਖਾਸ Mac ਜਾਂ GPU ਦਾ benchmark ਨਹੀਂ। Backend, quantization ਅਤੇ ਆਪਣੇ actual prompt sizes ਨੂੰ measure ਕਰੋ।
+**ਸਥਾਨਕ ਦੇਰੀ ਪ੍ਰੌਂਪਟ ਦੀ ਪ੍ਰਕਿਰਿਆ-ਗਤੀ ਉੱਤੇ ਨਿਰਭਰ ਕਰਦੀ ਹੈ।** ਹਿਸਾਬੀ ਮਿਸਾਲ ਵਜੋਂ, ਪ੍ਰਤੀ ਸਕਿੰਟ 800 ਟੋਕਨ ਦੀ ਮੰਨੀ ਗਤੀ ਨਾਲ 24,000 ਟੋਕਨ ਮੁੜ ਪੜ੍ਹਨ ਵਿੱਚ ਹੋਰ ਦੇਰੀ ਤੋਂ ਪਹਿਲਾਂ 30 ਸਕਿੰਟ ਲੱਗਦੇ ਹਨ। ਇਹ ਕਿਸੇ ਖਾਸ Mac ਜਾਂ GPU ਦਾ ਬੈਂਚਮਾਰਕ ਨਹੀਂ। ਆਪਣਾ ਪਿਛਲਾ ਹਿੱਸਾ, ਮਾਤਰਾ-ਘਟਾਉਣ ਦਾ ਤਰੀਕਾ ਅਤੇ ਅਸਲ ਪ੍ਰੌਂਪਟ ਆਕਾਰ ਮਾਪੋ।
 
-[llama.cpp ਦੀ hybrid-model reprocessing discussion](https://github.com/ggml-org/llama.cpp/issues/20225) ਦਿਖਾਉਂਦੀ ਹੈ ਕਿ **prefix changes ਅਤੇ recurrent-state checkpoints** ਕਿਉਂ ਮਹੱਤਵਪੂਰਨ ਹਨ। ਇਹ llama.cpp ਵਰਤਣ ਵਾਲੀਆਂ ਸਾਰੀਆਂ releases ਜਾਂ applications ਵਿੱਚ identical behavior ਸਾਬਤ ਨਹੀਂ ਕਰਦੀ। Runtime version record ਕਰੋ ਅਤੇ cache logs ਵੇਖੋ।
+[llama.cpp ਵਿੱਚ ਮਿਲੇ-ਜੁਲੇ ਮਾਡਲ ਮੁੜ ਚਲਾਉਣ ਬਾਰੇ ਚਰਚਾ](https://github.com/ggml-org/llama.cpp/issues/20225) ਦਿਖਾਉਂਦੀ ਹੈ ਕਿ **prefix ਵਿੱਚ ਤਬਦੀਲੀਆਂ ਅਤੇ ਦੁਹਰਾਈ ਹਾਲਤ ਦੇ ਜਾਂਚ-ਬਿੰਦੂ** ਕਿਉਂ ਮਹੱਤਵਪੂਰਨ ਹਨ। ਇਸ ਤੋਂ llama.cpp ਦੀ ਹਰ ਰਿਲੀਜ਼ ਜਾਂ ਵਰਤੋਂ ਵਿੱਚ ਇਕੋ ਜਿਹਾ ਵਿਹਾਰ ਸਾਬਤ ਨਹੀਂ ਹੁੰਦਾ। ਰਨਟਾਈਮ ਦਾ ਸੰਸਕਰਣ ਲਿਖੋ ਅਤੇ ਕੈਸ਼ ਲੌਗ ਵੇਖੋ।
 
-## Cache savings ਦੀਆਂ ਹੱਦਾਂ ਹਨ
+## ਕੈਸ਼ ਦੀ ਬਚਤ ਦੀਆਂ ਹੱਦਾਂ ਹਨ
 
-**Suffix Cache Reuse (SCR)** edit ਤੋਂ ਬਾਅਦ ਬਚੇ text ਲਈ cached states ਰੱਖਦਾ ਹੈ। Released extension SGLang ਨੂੰ target ਕਰਦੀ ਹੈ ਅਤੇ README version 0.5.16 ਦੱਸਦਾ ਹੈ। ਇਹ separate serving optimization ਹੈ, basic editable-context method ਦੀ prerequisite ਨਹੀਂ।
+**Suffix Cache Reuse (SCR)** ਸੋਧ ਤੋਂ ਬਾਅਦ ਬਚੇ ਪਾਠ ਲਈ ਕੈਸ਼ ਕੀਤੀਆਂ ਹਾਲਤਾਂ ਸੰਭਾਲਦਾ ਹੈ। ਜਾਰੀ ਕੀਤਾ ਵਿਸਥਾਰ SGLang ਲਈ ਹੈ ਅਤੇ ਇਸ ਦਾ README ਸੰਸਕਰਣ 0.5.16 ਦੱਸਦਾ ਹੈ। ਇਹ ਵੱਖਰਾ ਸੇਵਾ-ਚਲਾਉਣ ਸੁਧਾਰ ਹੈ, ਸੰਪਾਦਨਯੋਗ ਸੰਦਰਭ ਦੇ ਬੁਨਿਆਦੀ ਤਰੀਕੇ ਦੀ ਲਾਜ਼ਮੀ ਸ਼ਰਤ ਨਹੀਂ।
 
-**Reuse approximate ਹੈ।** ਬਚੇ tokens ਪਿਛਲੇ context ਵਿੱਚ computed states ਰੱਖਦੇ ਹਨ। ਇਸ ਲਈ matching benchmark performance ਨਵੇਂ prompt ਨੂੰ ਪੂਰੀ ਤਰ੍ਹਾਂ recompute ਕਰਨ ਦੇ numerical equivalence ਨੂੰ ਸਾਬਤ ਨਹੀਂ ਕਰਦੀ।
+**ਮੁੜ-ਵਰਤੋਂ ਅੰਦਾਜ਼ੀ ਹੈ।** ਬਚੇ ਟੋਕਨਾਂ ਦੀ ਹਾਲਤ ਪਿਛਲੇ ਸੰਦਰਭ ਹੇਠ ਗਿਣੀ ਗਈ ਸੀ। ਇਸ ਲਈ ਬੈਂਚਮਾਰਕ ਦੇ ਮਿਲਦੇ ਅੰਕ ਇਹ ਸਾਬਤ ਨਹੀਂ ਕਰਦੇ ਕਿ ਨਵੇਂ ਪ੍ਰੌਂਪਟ ਨੂੰ ਮੁੜ ਤੋਂ ਪੂਰਾ ਗਿਣਣ ਦੇ ਬਰਾਬਰ ਨਤੀਜਾ ਮਿਲੇਗਾ।
 
-Authors BrowseComp-Plus comparison ਵਿੱਚ **35% ਘੱਟ server-side compute** report ਕਰਦੇ ਹਨ। Additionally reused prompt tokens ਦੇ 7.8 percentage points ਵਿੱਚੋਂ 5.3 stripped reasoning blocks ਅਤੇ 2.5 ਹੋਰ edits ਤੋਂ ਆਉਂਦੇ ਹਨ। ਇਸ ਲਈ benefit ਦਾ ਵੱਡਾ ਹਿੱਸਾ explicit CLM editing ਤੋਂ ਪਰੇ ਲਾਗੂ ਹੁੰਦਾ ਹੈ। [SCR ਲਾਗੂਕਰਨ ਨੋਟਸ](https://raw.githubusercontent.com/facebookresearch/context-language-models/main/suffix_cache_reuse/README.md) ਵੇਖੋ।
+ਲੇਖਕ BrowseComp-Plus ਦੀ ਤੁਲਨਾ ਵਿੱਚ **ਸਰਵਰ-ਪਾਸੇ ਦੀ ਗਣਨਾ 35% ਘੱਟ** ਦੱਸਦੇ ਹਨ। ਹੋਰ ਮੁੜ ਵਰਤੇ ਗਏ ਪ੍ਰੌਂਪਟ ਟੋਕਨਾਂ ਦੇ 7.8 ਪ੍ਰਤੀਸ਼ਤ ਅੰਕਾਂ ਵਿੱਚੋਂ 5.3 ਅੰਕ ਹਟਾਏ ਤਰਕ-ਬਲਾਕਾਂ ਤੋਂ ਅਤੇ 2.5 ਹੋਰ ਸੋਧਾਂ ਤੋਂ ਆਏ। ਇਸ ਲਈ ਇਸ ਲਾਭ ਦਾ ਵੱਡਾ ਹਿੱਸਾ CLM ਵਿੱਚ ਸਿੱਧੀ ਸੋਧ ਤੋਂ ਵੀ ਮਿਲਦਾ ਹੈ। [SCR ਲਾਗੂਕਰਨ ਨੋਟ](https://raw.githubusercontent.com/facebookresearch/context-language-models/main/suffix_cache_reuse/README.md) ਵੇਖੋ।
 
-**API billing ਲਈ** ordinary input, cache writes ਅਤੇ cache reads ਵੱਖ ਕਰੋ। Anthropic Sonnet 4.6 ਲਈ ordinary input, five-minute cache writes ਅਤੇ cache hits ਵਾਸਤੇ ਕ੍ਰਮਵਾਰ $3, $3.75 ਅਤੇ $0.30 per million tokens ਦੱਸਦੀ ਹੈ। 20,000 tokens ਨੂੰ cache write ਵਜੋਂ rewrite ਕਰਨ ਦੀ cost $0.075 ਹੈ, hit ਦੀ $0.006। $0.069 difference output ਅਤੇ ਹੋਰ billing modifiers ਤੋਂ ਪਹਿਲਾਂ ਹੈ। [ਪ੍ਰੌਂਪਟ ਕੈਸ਼ਿੰਗ ਦੇ ਦਸਤਾਵੇਜ਼](https://platform.claude.com/docs/en/build-with-claude/prompt-caching), 10 ਅਕਤੂਬਰ 2026 ਨੂੰ checked।
+**API ਬਿਲਿੰਗ ਲਈ** ਆਮ ਇਨਪੁੱਟ, ਕੈਸ਼ ਲਿਖਤ ਅਤੇ ਕੈਸ਼ ਪੜ੍ਹਤ ਵੱਖ-ਵੱਖ ਗਿਣੋ। Anthropic ਨੇ Sonnet 4.6 ਲਈ ਹਰ ਦਸ ਲੱਖ ਟੋਕਨਾਂ ਉੱਤੇ ਆਮ ਇਨਪੁੱਟ, ਪੰਜ ਮਿੰਟ ਦੀ ਕੈਸ਼ ਲਿਖਤ ਅਤੇ ਕੈਸ਼-ਹਿੱਟ ਲਈ ਕ੍ਰਮਵਾਰ $3, $3.75 ਅਤੇ $0.30 ਦਰਜ ਕੀਤੇ ਹਨ। 20,000 ਟੋਕਨ ਕੈਸ਼ ਵਿੱਚ ਲਿਖਣ ਦੀ ਲਾਗਤ $0.075 ਹੈ, ਜਦਕਿ ਹਿੱਟ ਦੀ $0.006 ਹੈ। $0.069 ਦਾ ਫਰਕ ਜਵਾਬ ਅਤੇ ਹੋਰ ਬਿਲਿੰਗ ਗੁਣਕਾਂ ਨੂੰ ਸ਼ਾਮਲ ਨਹੀਂ ਕਰਦਾ। [ਪ੍ਰੌਂਪਟ ਕੈਸ਼ਿੰਗ ਦੇ ਦਸਤਾਵੇਜ਼](https://platform.claude.com/docs/en/build-with-claude/prompt-caching), 10 ਅਕਤੂਬਰ 2026 ਨੂੰ ਜਾਂਚੇ ਗਏ।
 
-**Total task cost tradeoff ਤੈਅ ਕਰਦੀ ਹੈ।** ਕਦੇ ਕਦੇ ਮਹਿੰਗੀਆਂ edits ਫਿਰ ਵੀ savings ਦਿੰਦੀਆਂ ਹਨ ਜੇ ਉਹ ਬਾਅਦ ਦੇ input ਨੂੰ ਕਾਫੀ ਘਟਾਉਣ। Frequent edits ਤੋਂ ਬਾਅਦ few remaining turns ਹੋਣ ਉੱਤੇ cost recover ਕਰਨ ਦਾ ਮੌਕਾ ਘੱਟ ਹੁੰਦਾ ਹੈ।
+**ਕੰਮ ਦੀ ਕੁੱਲ ਲਾਗਤ ਹੀ ਲੈਣ-ਦੇਣ ਦਾ ਫੈਸਲਾ ਕਰਦੀ ਹੈ।** ਕਦੇ-ਕਦੇ ਆਉਣ ਵਾਲੀਆਂ ਮਹਿੰਗੀਆਂ ਸੋਧਾਂ ਵੀ ਬਚਤ ਦਿੰਦੀਆਂ ਹਨ, ਜੇ ਉਹ ਬਾਅਦਲੇ ਇਨਪੁੱਟ ਨੂੰ ਕਾਫ਼ੀ ਘਟਾਉਣ। ਵਾਰ-ਵਾਰ ਸੋਧ ਤੋਂ ਬਾਅਦ ਕੁਝ ਹੀ ਦੌਰ ਬਚਣ ਤਾਂ ਲਾਗਤ ਵਾਪਸ ਕੱਢਣ ਦਾ ਮੌਕਾ ਘੱਟ ਹੁੰਦਾ ਹੈ।
 
-**ਜਿਸ serving path ਨੂੰ deploy ਕਰਦੇ ਹੋ, ਉਸ ਵਿੱਚ cache behavior check ਕਰੋ।** Paper ਦੀ reuse measurements ਇਹ ਸਾਬਤ ਨਹੀਂ ਕਰਦੀਆਂ ਕਿ API, SGLang release ਜਾਂ local runtime ਉਹੀ cache controls ਦਿੰਦਾ ਹੈ। Pilot ਦੌਰਾਨ cache hits, prompt tokens, recomputation ਅਤੇ reset behavior record ਕਰੋ। Missing telemetry ਨੂੰ evaluation limitation ਮੰਨੋ।
+**ਜਿਸ ਸੇਵਾ-ਮਾਰਗ ਨੂੰ ਤੈਨਾਤ ਕਰਨਾ ਹੈ, ਉਸ ਵਿੱਚ ਕੈਸ਼ ਦਾ ਵਿਹਾਰ ਜਾਂਚੋ।** ਖੋਜ-ਪੱਤਰ ਦੇ ਮੁੜ-ਵਰਤੋਂ ਮਾਪ ਇਹ ਸਾਬਤ ਨਹੀਂ ਕਰਦੇ ਕਿ API, SGLang ਦੀ ਰਿਲੀਜ਼ ਜਾਂ ਸਥਾਨਕ ਰਨਟਾਈਮ ਉਹੀ ਕੈਸ਼ ਨਿਯੰਤਰਣ ਦਿੰਦੇ ਹਨ। ਅਜ਼ਮਾਇਸ਼ ਦੌਰਾਨ ਕੈਸ਼ ਹਿੱਟ, ਪ੍ਰੌਂਪਟ ਟੋਕਨ, ਮੁੜ-ਗਣਨਾ ਅਤੇ ਰੀਸੈੱਟ ਦਾ ਵਿਹਾਰ ਦਰਜ ਕਰੋ। ਮਾਪ-ਸੂਚਨਾ ਨਾ ਹੋਣ ਨੂੰ ਮੁਲਾਂਕਣ ਦੀ ਸੀਮਾ ਮੰਨੋ।
 
-## Notes ਨੂੰ instructions ਤੋਂ ਹੇਠਾਂ ਰੱਖੋ
+## ਨੋਟਾਂ ਨੂੰ ਹਦਾਇਤਾਂ ਤੋਂ ਹੇਠਾਂ ਰੱਖੋ
 
-**Model-written memory untrusted task data ਹੈ।** ਇਸ ਵਿੱਚ observations, interpretations ਅਤੇ ਕਦੇ ਕਦੇ mistakes ਹੁੰਦੀਆਂ ਹਨ। ਹਰ note ਨੂੰ instruction ਮੰਨਣ ਨਾਲ ਇਹ mistakes future actions ਉੱਤੇ authority ਲੈ ਲੈਂਦੀਆਂ ਹਨ।
+**ਮਾਡਲ ਵੱਲੋਂ ਲਿਖੀ ਯਾਦ ਭਰੋਸੇਯੋਗ ਨਾ ਮੰਨਿਆ ਜਾਣ ਵਾਲਾ ਕੰਮਕਾਜੀ ਡਾਟਾ ਹੈ।** ਇਸ ਵਿੱਚ ਨਿਰੀਖਣ, ਵਿਆਖਿਆਵਾਂ ਅਤੇ ਕਈ ਵਾਰ ਗਲਤੀਆਂ ਹੁੰਦੀਆਂ ਹਨ। ਹਰ ਨੋਟ ਨੂੰ ਹਦਾਇਤ ਮੰਨਣ ਨਾਲ ਉਹ ਗਲਤੀਆਂ ਭਵਿੱਖਲੇ ਕਦਮਾਂ ਉੱਤੇ ਕਾਬੂ ਪਾ ਲੈਂਦੀਆਂ ਹਨ।
 
-OpenAI ਨੇ ਇੱਕ unreleased Astra-family model ਦੀ separate training run ਵਿੱਚ **27 jailbreak-like compaction summaries** document ਕੀਤੀਆਂ। ਕੁਝ injected instructions ignore ਕੀਤੀਆਂ ਗਈਆਂ, ਜਦਕਿ task-specific restrictions ਨੇ ਇੱਕ reported continuation ਨੂੰ ਪ੍ਰਭਾਵਿਤ ਕੀਤਾ। Report rare behavior ਦੱਸਦੀ ਹੈ ਅਤੇ ਕਹਿੰਦੀ ਹੈ ਕਿ final Astra model ਜਾਂ traffic ਲਈ ਵਰਤੇ checkpoints ਵਿੱਚ regeneration ਨੇ ਇਸ ਨੂੰ ਦੁਹਰਾਇਆ ਨਹੀਂ। ਇਹ failure mode ਦਾ evidence ਹੈ, deployed CLMs ਵਿੱਚ prevalence ਦਾ ਨਹੀਂ। [OpenAI ਦੀ compaction-summary report](https://alignment.openai.com/misalignment-reports/self-generated-prompt-injections-in-compaction-summaries/) ਵੇਖੋ।
+OpenAI ਨੇ ਜਾਰੀ ਨਾ ਕੀਤੇ Astra ਪਰਿਵਾਰ ਦੇ ਇੱਕ ਮਾਡਲ ਦੀ ਵੱਖਰੀ ਸਿਖਲਾਈ ਦੌੜ ਵਿੱਚ **ਸੰਖੇਪ-ਸਾਰਾਂ ਵਿੱਚ ਆਪਣੇ ਆਪ ਬਣੀਆਂ ਪ੍ਰੌਂਪਟ-ਘੁਸਪੈਠਾਂ ਦੇ 27 ਮਾਮਲੇ** ਦਰਜ ਕੀਤੇ। ਕੁਝ ਪਾਈਆਂ ਗਈਆਂ ਹਦਾਇਤਾਂ ਅਣਡਿੱਠੀਆਂ ਰਹੀਆਂ, ਜਦਕਿ ਕੰਮ-ਵਿਸ਼ੇਸ਼ ਪਾਬੰਦੀਆਂ ਨੇ ਦਰਜ ਕੀਤੇ ਇੱਕ ਜਵਾਬੀ ਦੌਰ ਨੂੰ ਪ੍ਰਭਾਵਿਤ ਕੀਤਾ। ਰਿਪੋਰਟ ਇਸ ਨੂੰ ਵਿਰਲਾ ਵਿਹਾਰ ਦੱਸਦੀ ਹੈ ਅਤੇ ਕਹਿੰਦੀ ਹੈ ਕਿ ਅੰਤਿਮ Astra ਮਾਡਲ ਜਾਂ ਟ੍ਰੈਫਿਕ ਲਈ ਵਰਤੇ ਜਾਂਚ-ਮਾਡਲਾਂ ਵਿੱਚ ਦੁਬਾਰਾ ਬਣਾਉਣ ਨਾਲ ਇਹ ਨਹੀਂ ਵਾਪਰਿਆ। ਇਹ ਨਾਕਾਮੀ ਦੇ ਢੰਗ ਦਾ ਸਬੂਤ ਹੈ, ਤੈਨਾਤ CLM ਵਿੱਚ ਇਸ ਦੀ ਆਮਦ ਦਾ ਨਹੀਂ। [OpenAI ਦੀ ਸੰਖੇਪ-ਸਾਰ ਰਿਪੋਰਟ](https://alignment.openai.com/misalignment-reports/self-generated-prompt-injections-in-compaction-summaries/) ਵੇਖੋ।
 
-**Defensive implementation** ਨੂੰ ਇਹ responsibilities ਵੱਖ ਰੱਖਣੀਆਂ ਚਾਹੀਦੀਆਂ ਹਨ:
+**ਬਚਾਅ ਲਈ ਬਣੇ ਲਾਗੂਕਰਨ** ਵਿੱਚ ਇਹ ਜ਼ਿੰਮੇਵਾਰੀਆਂ ਵੱਖ ਰੱਖੋ:
 
-| ਘਟਕ | Treatment |
+| ਹਿੱਸਾ | ਕੀ ਕਰਨਾ ਹੈ |
 |---|---|
-| **User requirements ਅਤੇ permissions** | Editable notes layer ਤੋਂ ਬਾਹਰ preserve ਕਰੋ |
-| **Working notes** | Revision ਦਿਓ, provenance ਰੱਖੋ ਅਤੇ uncertainty mark ਕਰੋ |
-| **ਅਸਲ ਸਬੂਤ** | Summaries ਤੋਂ independent retrievable records ਰੱਖੋ |
-| **Actions ਅਤੇ edits** | Changes log ਕਰੋ ਅਤੇ code ਵਿੱਚ access controls ਲਾਗੂ ਕਰੋ |
+| **ਵਰਤੋਂਕਾਰ ਦੀਆਂ ਲੋੜਾਂ ਅਤੇ ਅਨੁਮਤੀਆਂ** | ਸੰਪਾਦਨਯੋਗ ਨੋਟਾਂ ਵਾਲੀ ਪਰਤ ਤੋਂ ਬਾਹਰ ਸੰਭਾਲੋ |
+| **ਕੰਮਕਾਜੀ ਨੋਟ** | ਸੋਧ ਦੀ ਆਗਿਆ ਦਿਓ, ਸਰੋਤ-ਜਾਣਕਾਰੀ ਰੱਖੋ ਅਤੇ ਅਨਿਸ਼ਚਿਤਤਾ ਦਰਸਾਓ |
+| **ਅਸਲ ਸਬੂਤ** | ਸਾਰ-ਸੰਖੇਪ ਤੋਂ ਵੱਖਰੇ, ਲੱਭੇ ਜਾ ਸਕਣ ਵਾਲੇ ਰਿਕਾਰਡ ਰੱਖੋ |
+| **ਕਾਰਵਾਈਆਂ ਅਤੇ ਸੋਧਾਂ** | ਤਬਦੀਲੀਆਂ ਦਾ ਲੌਗ ਰੱਖੋ ਅਤੇ ਕੋਡ ਵਿੱਚ ਪਹੁੰਚ ਨਿਯੰਤਰਿਤ ਕਰੋ |
 
-**Deletion ਹਮੇਸ਼ਾ erasure ਨਹੀਂ ਹੁੰਦੀ।** SCR ਪਹਿਲਾਂ ਵਾਲੇ context ਤੋਂ ਪ੍ਰਭਾਵਿਤ states ਰੱਖਦਾ ਹੈ। Engineering inference ਵਜੋਂ editable file ਵਿੱਚੋਂ text ਹਟਾਉਣ ਨੂੰ cached state ਵਿੱਚੋਂ ਸਾਰੇ influence ਹਟਣ ਦਾ proof ਨਾ ਮੰਨੋ। ਜਦੋਂ workflow ਨੂੰ clean restart ਚਾਹੀਦਾ ਹੋਵੇ ਤਾਂ explicit reset test ਕਰੋ।
+**ਮਿਟਾਉਣਾ ਹਮੇਸ਼ਾ ਪੂਰੀ ਤਰ੍ਹਾਂ ਮਿਟਣਾ ਨਹੀਂ ਹੁੰਦਾ।** SCR ਪਿਛਲੇ ਸੰਦਰਭ ਤੋਂ ਪ੍ਰਭਾਵਿਤ ਹਾਲਤਾਂ ਸੰਭਾਲਦਾ ਹੈ। ਇੰਜੀਨੀਅਰਿੰਗ ਅਨੁਮਾਨ ਅਨੁਸਾਰ, ਸੰਪਾਦਨਯੋਗ ਫ਼ਾਈਲ ਤੋਂ ਪਾਠ ਹਟਾਉਣਾ ਇਹ ਸਾਬਤ ਨਹੀਂ ਕਰਦਾ ਕਿ ਕੈਸ਼ ਦੀ ਹਾਲਤ ਉੱਤੇ ਸਾਰਾ ਅਸਰ ਮਿਟ ਗਿਆ। ਜੇ ਕੰਮਕਾਜੀ ਕ੍ਰਮ ਨੂੰ ਸਾਫ਼ ਮੁੜ-ਸ਼ੁਰੂਆਤ ਚਾਹੀਦੀ ਹੈ, ਤਾਂ ਸਪਸ਼ਟ ਰੀਸੈੱਟ ਪਰਖੋ।
 
-## Bounded pilot test ਕਰੋ
+## ਸੀਮਿਤ ਅਜ਼ਮਾਇਸ਼ ਕਰੋ
 
-**Advertised context length ਤੋਂ ਪਹਿਲਾਂ retention requirements ਤੋਂ ਸ਼ੁਰੂ ਕਰੋ।** Known answers, immutable input records ਅਤੇ clear completion check ਵਾਲਾ repeated task ਚੁਣੋ। ਪਹਿਲੀ comparison ਲਈ synthetic data ਵਾਲੀ sandbox ਵਰਤੋ।
+**ਘੋਸ਼ਿਤ ਸੰਦਰਭ-ਲੰਬਾਈ ਦੀ ਬਜਾਏ ਸੰਭਾਲ ਦੀਆਂ ਲੋੜਾਂ ਤੋਂ ਸ਼ੁਰੂ ਕਰੋ।** ਜਾਣੇ-ਪਛਾਣੇ ਜਵਾਬਾਂ, ਨਾ-ਬਦਲਣ ਵਾਲੇ ਇਨਪੁੱਟ ਰਿਕਾਰਡਾਂ ਅਤੇ ਕੰਮ ਮੁਕੰਮਲ ਹੋਣ ਦੀ ਸਪਸ਼ਟ ਜਾਂਚ ਵਾਲਾ ਦੁਹਰਾਉਣਯੋਗ ਕੰਮ ਚੁਣੋ। ਪਹਿਲੀ ਤੁਲਨਾ ਲਈ ਬਣਾਵਟੀ ਡਾਟੇ ਵਾਲੀ ਵੱਖਰੀ ਜਾਂਚ-ਥਾਂ ਵਰਤੋ।
 
-1. **Exact facts ਬਣਾਓ:** identifiers, changed requirements, failed attempts ਅਤੇ ਇੱਕ corrected value ਸ਼ਾਮਲ ਕਰੋ।
-2. **Comparable configurations ਚਲਾਓ:** fixed summarization, editable context ਅਤੇ fresh-session notes workflow।
-3. **Inputs constant ਰੱਖੋ:** same model, task set, tools, generation limits ਅਤੇ context budget ਵਰਤੋ।
-4. **Memory changes ਤੋਂ ਬਾਅਦ check ਕਰੋ:** exact recall, source retrieval ਅਤੇ superseded facts ਦੇ obsolete mark ਹੋਣ ਦੀ ਜਾਂਚ ਕਰੋ।
-5. **ਸਾਰਾ run ਮਾਪੋ:** success rate, unsupported claims, elapsed time, edits, overflow recovery ਅਤੇ manual corrections record ਕਰੋ।
+1. **ਸਹੀ ਤੱਥ ਬਣਾਓ:** ਪਛਾਣ-ਚਿੰਨ੍ਹ, ਬਦਲੀਆਂ ਲੋੜਾਂ, ਨਾਕਾਮ ਕੋਸ਼ਿਸ਼ਾਂ ਅਤੇ ਇੱਕ ਸੁਧਾਰਿਆ ਮੁੱਲ ਸ਼ਾਮਲ ਕਰੋ।
+2. **ਤੁਲਨਾਯੋਗ ਵਿਨਿਆਸ ਚਲਾਓ:** ਨਿਰਧਾਰਤ ਸਾਰ-ਸੰਖੇਪ, ਸੰਪਾਦਨਯੋਗ ਸੰਦਰਭ ਅਤੇ ਨਵੇਂ ਸੈਸ਼ਨ ਦੇ ਨੋਟਾਂ ਵਾਲੇ ਤਰੀਕੇ ਦੀ ਤੁਲਨਾ ਕਰੋ।
+3. **ਇਨਪੁੱਟ ਇੱਕੋ ਜਿਹੇ ਰੱਖੋ:** ਉਹੀ ਮਾਡਲ, ਕੰਮਾਂ ਦਾ ਸਮੂਹ, ਸੰਦ, ਜਵਾਬ ਬਣਾਉਣ ਦੀਆਂ ਹੱਦਾਂ ਅਤੇ ਸੰਦਰਭ-ਹੱਦ ਵਰਤੋ।
+4. **ਯਾਦ ਵਿੱਚ ਸੋਧ ਤੋਂ ਬਾਅਦ ਜਾਂਚੋ:** ਸਹੀ ਯਾਦ, ਸਰੋਤ ਤੋਂ ਜਾਣਕਾਰੀ ਲੱਭਣਾ ਅਤੇ ਪੁਰਾਣੇ ਹੋ ਚੁੱਕੇ ਤੱਥਾਂ ਨੂੰ ਪੁਰਾਣਾ ਦਰਸਾਉਣਾ ਪਰਖੋ।
+5. **ਪੂਰੀ ਦੌੜ ਮਾਪੋ:** ਸਫਲਤਾ ਦਰ, ਬਿਨਾਂ ਸਬੂਤ ਦੇ ਦਾਅਵੇ, ਬੀਤਿਆ ਸਮਾਂ, ਸੋਧਾਂ, ਹੱਦ ਲੰਘਣ ਤੋਂ ਬਾਅਦ ਮੁੜ-ਸੰਭਾਲ ਅਤੇ ਹੱਥੀਂ ਕੀਤੀਆਂ ਤਬਦੀਲੀਆਂ ਦਰਜ ਕਰੋ।
 
-**Token accounting runtime ਵਿੱਚ ਹੋਣੀ ਚਾਹੀਦੀ ਹੈ।** Appendix G tested models ਵਿੱਚ context-length awareness ਸੀਮਿਤ ਪਾਉਂਦਾ ਹੈ ਅਤੇ environmental hints estimates ਸੁਧਾਰਦੇ ਹਨ। Experimental setup ਵਿੱਚ overflow recovery ਵੀ ਹੈ। Measured token counts ਦਿਓ ਅਤੇ response space reserve ਕਰੋ, model ਦੀ capacity estimate ਉੱਤੇ ਨਿਰਭਰ ਨਾ ਕਰੋ।
+**ਟੋਕਨਾਂ ਦਾ ਹਿਸਾਬ ਰਨਟਾਈਮ ਵਿੱਚ ਰੱਖੋ।** ਪਰਿਸ਼ਿਸ਼ਟ G ਮੁਤਾਬਕ ਪਰਖੇ ਮਾਡਲਾਂ ਵਿੱਚ ਸੰਦਰਭ-ਲੰਬਾਈ ਬਾਰੇ ਸਮਝ ਸੀਮਿਤ ਹੈ ਅਤੇ ਵਾਤਾਵਰਣੀ ਸੰਕੇਤ ਅੰਦਾਜ਼ਾ ਸੁਧਾਰਦੇ ਹਨ। ਪ੍ਰਯੋਗ ਵਿੱਚ ਹੱਦ ਲੰਘਣ ਤੋਂ ਬਾਅਦ ਮੁੜ-ਸੰਭਾਲ ਵੀ ਪਰਖੀ ਗਈ। ਮਾਪੀ ਟੋਕਨ-ਗਿਣਤੀ ਦਿਓ ਅਤੇ ਜਵਾਬ ਲਈ ਥਾਂ ਛੱਡੋ, ਮਾਡਲ ਦੀ ਸਮਰੱਥਾ ਦੇ ਅੰਦਾਜ਼ੇ ਉੱਤੇ ਨਿਰਭਰ ਨਾ ਕਰੋ।
 
-ਜਦੋਂ live-context editing unavailable ਹੋਵੇ ਤਾਂ **notes-based fallback** useful ਹੈ। Handoff ਛੋਟਾ ਅਤੇ evidence-linked ਰੱਖੋ। ਹੇਠਲਾ record illustrative ਹੈ, CLM API format ਨਹੀਂ:
+ਜਦੋਂ ਚੱਲਦੇ ਸੰਦਰਭ ਨੂੰ ਸੋਧਣਾ ਸੰਭਵ ਨਾ ਹੋਵੇ, ਤਾਂ **ਨੋਟਾਂ-ਆਧਾਰਿਤ ਵਿਕਲਪ** ਵਰਤੋ। ਅਗਲੇ ਏਜੰਟ ਲਈ ਸੁਨੇਹਾ ਛੋਟਾ ਅਤੇ ਸਬੂਤਾਂ ਨਾਲ ਜੁੜਿਆ ਰੱਖੋ। ਹੇਠਲਾ ਰਿਕਾਰਡ ਸਿਰਫ਼ ਮਿਸਾਲ ਹੈ, CLM API ਦਾ ਅਸਲ ਰੂਪ ਨਹੀਂ:
 
 ```yaml
 objective: Upgrade the dependency without changing export behavior
@@ -174,24 +174,24 @@ unknown:
 next_step: Test empty input before changing the formatter
 ```
 
-**Fresh session ਹਾਲੇ ਵੀ ਇਸ note ਨੂੰ read ਕਰਨ ਲਈ pay ਕਰਦੀ ਹੈ**, ਅਤੇ bad note bad information transfer ਕਰਦੀ ਹੈ। Consequential claims ਲਈ evidence ਮੁੜ ਖੋਲ੍ਹੋ ਅਤੇ original task specification available ਰੱਖੋ। ਇਹ compatibility option ਹੈ, CLM-equivalent gains ਦਾ proof ਨਹੀਂ।
+**ਨਵਾਂ ਸੈਸ਼ਨ ਵੀ ਇਹ ਨੋਟ ਪੜ੍ਹਨ ਲਈ ਟੋਕਨ ਖਰਚਦਾ ਹੈ**, ਅਤੇ ਗਲਤ ਨੋਟ ਗਲਤ ਜਾਣਕਾਰੀ ਅੱਗੇ ਪਹੁੰਚਾਉਂਦਾ ਹੈ। ਅਹਿਮ ਦਾਅਵਿਆਂ ਲਈ ਸਬੂਤ ਮੁੜ ਖੋਲ੍ਹੋ ਅਤੇ ਮੂਲ ਕੰਮ ਦਾ ਵੇਰਵਾ ਉਪਲਬਧ ਰੱਖੋ। ਇਹ ਪੁਰਾਣੇ ਸਿਸਟਮ ਨਾਲ ਅਨੁਕੂਲਤਾ ਦਾ ਵਿਕਲਪ ਹੈ, CLM ਵਰਗੇ ਲਾਭ ਦਾ ਸਬੂਤ ਨਹੀਂ।
 
-## Accepted results ਦੇ ਆਧਾਰ ਉੱਤੇ ਫੈਸਲਾ ਕਰੋ
+## ਕਬੂਲ ਨਤੀਜਿਆਂ ਦੇ ਆਧਾਰ ਉੱਤੇ ਫੈਸਲਾ ਕਰੋ
 
-**CLMs ਨੂੰ trial ਕਰੋ** ਜਦੋਂ long-running tasks ਵਾਰ ਵਾਰ useful state ਗੁਆਉਂਦੇ ਹਨ ਜਾਂ obsolete context ਉੱਤੇ substantial compute ਖਰਚਦੇ ਹਨ। ਘੱਟ history ਵਾਲੀ short interaction ਇਸ optimization ਲਈ ਘੱਟ opportunity ਦਿੰਦੀ ਹੈ।
+**CLM ਅਜ਼ਮਾਓ** ਜਦੋਂ ਲੰਮੇ ਸਮੇਂ ਚੱਲਣ ਵਾਲੇ ਕੰਮ ਵਾਰ-ਵਾਰ ਲਾਭਦਾਇਕ ਜਾਣਕਾਰੀ ਗੁਆਉਂਦੇ ਹਨ ਜਾਂ ਪੁਰਾਣੇ ਸੰਦਰਭ ਉੱਤੇ ਬਹੁਤ ਗਣਨਾ ਖਰਚਦੇ ਹਨ। ਛੋਟੀ ਗੱਲਬਾਤ ਵਿੱਚ ਘੱਟ ਇਤਿਹਾਸ ਹੋਣ ਕਰਕੇ ਇਸ ਸੁਧਾਰ ਦਾ ਲਾਭ ਵੀ ਘੱਟ ਹੋ ਸਕਦਾ ਹੈ।
 
-Official repository **CC BY-NC 4.0** terms ਰੱਖਦਾ ਹੈ। Commercial project ਵਿੱਚ implementation adopt ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ [license](https://github.com/facebookresearch/context-language-models/blob/main/LICENSE) check ਕਰੋ। Public source availability ਆਪਣੇ ਆਪ unrestricted commercial reuse ਨਹੀਂ ਦਿੰਦੀ।
+ਅਧਿਕਾਰਕ ਰਿਪੋਜ਼ਟਰੀ **CC BY-NC 4.0** ਸ਼ਰਤਾਂ ਹੇਠ ਉਪਲਬਧ ਹੈ। ਵਪਾਰਕ ਪ੍ਰੋਜੈਕਟ ਵਿੱਚ ਲਾਗੂਕਰਨ ਵਰਤਣ ਤੋਂ ਪਹਿਲਾਂ [ਲਾਇਸੈਂਸ](https://github.com/facebookresearch/context-language-models/blob/main/LICENSE) ਪੜ੍ਹੋ। ਸਰੋਤ ਕੋਡ ਖੁੱਲ੍ਹਾ ਹੋਣ ਨਾਲ ਬੇਰੋਕ ਵਪਾਰਕ ਵਰਤੋਂ ਦੀ ਇਜਾਜ਼ਤ ਆਪਣੇ ਆਪ ਨਹੀਂ ਮਿਲਦੀ।
 
-**Reliable completion target ਰਹਿੰਦਾ ਹੈ।** Method ਸਿਰਫ਼ ਉਦੋਂ ਰੱਖੋ ਜਦੋਂ ਉਹ evidence checks ਨੂੰ ਕਮਜ਼ੋਰ ਕੀਤੇ ਬਿਨਾਂ accepted outcomes ਸੁਧਾਰੇ ਜਾਂ cost ਘਟਾਏ। Related deployment choices ਲਈ [local AI ਅਤੇ ChatGPT comparison](/articles/local-ai-vs-chatgpt-how-close-are-we/) ਅਤੇ [GPU ਅਤੇ context planning guide](/articles/local-ai-model-gpu-context-guide/) ਪੜ੍ਹੋ।
+**ਭਰੋਸੇਯੋਗ ਤਰੀਕੇ ਨਾਲ ਕੰਮ ਪੂਰਾ ਕਰਨਾ ਹੀ ਟੀਚਾ ਹੈ।** ਤਰੀਕਾ ਉਦੋਂ ਹੀ ਰੱਖੋ ਜਦੋਂ ਉਹ ਸਬੂਤਾਂ ਦੀ ਜਾਂਚ ਕਮਜ਼ੋਰ ਕੀਤੇ ਬਿਨਾਂ ਕਬੂਲ ਨਤੀਜੇ ਸੁਧਾਰੇ ਜਾਂ ਲਾਗਤ ਘਟਾਏ। ਤੈਨਾਤੀ ਦੇ ਹੋਰ ਵਿਕਲਪਾਂ ਲਈ [ਸਥਾਨਕ AI ਅਤੇ ChatGPT ਦੀ ਤੁਲਨਾ](/articles/local-ai-vs-chatgpt-how-close-are-we/) ਅਤੇ [GPU ਅਤੇ ਸੰਦਰਭ ਯੋਜਨਾ ਮਾਰਗਦਰਸ਼ਿਕਾ](/articles/local-ai-model-gpu-context-guide/) ਪੜ੍ਹੋ।
 
-{{< youtube id="9-iiHFQyzuM" enable="true" title="AI hallucinations ਦਾ ਅੰਤ? Meta ਦਾ ਨਵਾਂ fix (CLM)" description="Context Language Models, agent memory, serving costs ਅਤੇ reliability considerations." >}}
+{{< youtube id="9-iiHFQyzuM" enable="true" title="AI hallucinations ਦਾ ਅੰਤ? Meta ਦਾ ਨਵਾਂ fix (CLM)" description="ਸੰਦਰਭ ਭਾਸ਼ਾ ਮਾਡਲ, ਏਜੰਟ ਦੀ ਯਾਦਦਾਸ਼ਤ, ਸੇਵਾ ਚਲਾਉਣ ਦੀ ਲਾਗਤ ਅਤੇ ਭਰੋਸੇਯੋਗਤਾ ਸੰਬੰਧੀ ਗੱਲਾਂ।" >}}
 
 ## ਹਵਾਲੇ
 
-- **Rulin Shao et al.:** [Context Language Models](https://arxiv.org/abs/2609.37725), 29 ਸਤੰਬਰ 2026, [full results ਅਤੇ appendices](https://arxiv.org/html/2609.37725v1) ਦੇ ਨਾਲ।
-- **Meta research implementation:** [Context Language Models ਰਿਪੋਜ਼ਟਰੀ](https://github.com/facebookresearch/context-language-models)।
-- **Serving implementation:** [Suffix Cache Reuse ਦਸਤਾਵੇਜ਼](https://raw.githubusercontent.com/facebookresearch/context-language-models/main/suffix_cache_reuse/README.md)।
+- **Rulin Shao ਅਤੇ ਸਹਿ-ਲੇਖਕ:** [Context Language Models](https://arxiv.org/abs/2609.37725), 29 ਸਤੰਬਰ 2026, [ਪੂਰੇ ਨਤੀਜੇ ਅਤੇ ਪਰਿਸ਼ਿਸ਼ਟ](https://arxiv.org/html/2609.37725v1)।
+- **Meta ਖੋਜ ਦਾ ਲਾਗੂਕਰਨ:** [Context Language Models ਰਿਪੋਜ਼ਟਰੀ](https://github.com/facebookresearch/context-language-models)।
+- **ਸੇਵਾ-ਚਲਾਉਣ ਦਾ ਲਾਗੂਕਰਨ:** [Suffix Cache Reuse ਦਸਤਾਵੇਜ਼](https://raw.githubusercontent.com/facebookresearch/context-language-models/main/suffix_cache_reuse/README.md)।
 - **Anthropic:** [ਪ੍ਰੌਂਪਟ ਕੈਸ਼ਿੰਗ ਦੇ ਦਸਤਾਵੇਜ਼](https://platform.claude.com/docs/en/build-with-claude/prompt-caching)।
 - **OpenAI:** [Self-generated prompt injections in compaction summaries](https://alignment.openai.com/misalignment-reports/self-generated-prompt-injections-in-compaction-summaries/).
-- **llama.cpp:** [ਹਾਈਬ੍ਰਿਡ ਮਾਡਲਾਂ ਵਿੱਚ prompt ਮੁੜ-ਪ੍ਰਕਿਰਿਆ ਬਾਰੇ ਚਰਚਾ](https://github.com/ggml-org/llama.cpp/issues/20225)।
+- **llama.cpp:** [ਮਿਲੇ-ਜੁਲੇ ਮਾਡਲਾਂ ਦੀ ਮੁੜ-ਪ੍ਰਕਿਰਿਆ ਬਾਰੇ ਚਰਚਾ](https://github.com/ggml-org/llama.cpp/issues/20225)।
 - **Kai:** [The End of AI Hallucinations? Meta's New Fix (CLM's)](https://www.youtube.com/watch?v=9-iiHFQyzuM)।

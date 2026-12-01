@@ -1,7 +1,7 @@
 ---
 title: "توجيه مزودي OpenRouter: جودة النماذج وحدود الرموز والتكاليف الفعلية"
 date: 2026-10-05
-lastmod: 2026-11-13
+lastmod: 2026-11-30
 toc: true
 draft: false
 description: "شخّص إجابات OpenRouter غير المتسقة، وقارن حدود نقاط النهاية وتكاليف التخزين المؤقت، واضبط توجيه المزودين دون تعطيل ضوابط الجودة بالخطأ."
@@ -92,7 +92,7 @@ curl --fail --silent --show-error \
 
 **يعطي `max_tokens` الصريح** الموجّه طول مخرج مطلوبا لمطابقته مع دعم المزود. اختره من احتياجات المهام المقاسة والسياق المتاح. تضيق قيمة مفرطة الأهلية، ولا تضمن إجابة أطول أو أفضل.
 
-{{< figure src="context-reasoning-output-token-budget.webp" alt="Illustration of a divided token pool flowing through a model into an output stream" caption="Conceptual token allocation, with reasoning and visible output sharing the completion allowance on supported providers" >}}
+{{< figure src="context-reasoning-output-token-budget.webp" alt="رسم توضيحي لمجموعة رموز مقسّمة تمر عبر نموذج لتكوين تدفق من المخرجات" caption="توزيع توضيحي للرموز، حيث تتقاسم رموز الاستدلال والمخرجات الظاهرة الحد المخصص للإكمال لدى المزوّدين الذين يدعمون ذلك" >}}
 
 ## اطلب معاملاتك
 

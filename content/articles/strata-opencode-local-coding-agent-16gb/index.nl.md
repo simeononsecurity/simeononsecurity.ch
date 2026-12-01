@@ -1,7 +1,7 @@
 ---
 title: "Lokale AI-programmering op een 16GB-GPU: Strata, OpenCode en Qwen3.8"
 date: 2026-10-06
-lastmod: 2026-11-14
+lastmod: 2026-11-30
 toc: true
 draft: false
 description: "Draai een lokale codeeragent met Strata en OpenCode. Bekijk gemelde RTX 4060 Ti-resultaten, RAM-vereisten, prompthergebruik, redeneerbudgetten en de grenzen van het vervangen van een betaald abonnement."
@@ -54,7 +54,7 @@ coverCaption: ""
 
 **GPU-geheugen heeft concurrerende toepassingen.** Runtime-toewijzingen, attentionstatus en expertcache delen een beperkte bron. Meer ruimte voor context verandert de resterende capaciteit van de expertcache. Huidige Strata-versies ondersteunen ook KV-cache-streaming, waardoor de exacte plaatsing verschilt van een oudere configuratie. Raadpleeg de [technische documentatie](https://github.com/Niko1221/Strata/blob/main/docs/DETAILS.md) voor jouw engineversie.
 
-{{< figure src="local-agent-gpu-ram-expert-cache.webp" alt="Illustration of a local workstation distributing model execution across a graphics card, system memory, and solid-state storage" caption="The GPU is one part of the inference system, alongside CPU execution, system RAM, and storage" >}}
+{{< figure src="local-agent-gpu-ram-expert-cache.webp" alt="Illustratie van een lokaal werkstation dat de modeluitvoering verdeelt over een grafische kaart, systeemgeheugen en solid-stateopslag" caption="De GPU is één onderdeel van het inferentiesysteem, naast CPU-verwerking, systeem-RAM en opslag." >}}
 
 ## Prompthergebruik verandert de snelheid
 
@@ -198,7 +198,7 @@ npm install -g opencode-ai
 
 ## Demonstratie en volgende stappen
 
-{{< youtube id="QBPbvMaHkJc" enable="true" title="Local coding agent test with Strata, OpenCode, and a 16GB GPU" >}}
+{{< youtube id="QBPbvMaHkJc" enable="true" title="Een lokale codeeragent testen met Strata, OpenCode en een GPU van 16 GB" >}}
 
 **Bekijk ook:** [De demonstratie van de 125B lokale codeeragent](https://www.youtube.com/watch?v=QBPbvMaHkJc). De hierboven gemelde metingen horen bij de gepubliceerde test, niet bij een onafhankelijke benchmark die voor dit artikel is uitgevoerd.
 

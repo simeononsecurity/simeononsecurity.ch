@@ -47,7 +47,7 @@ tags:
 - 网络技术员
 - 技术资质提升
 cover: /img/cover/the-ultimate-guide-to-network-certifications.webp
-lastmod: 2026-10-08
+lastmod: 2026-11-30
 ---
 
 网络认证终极指南
@@ -123,7 +123,7 @@ lastmod: 2026-10-08
 行业顶级网络认证
 ------------------------------------------
 
-{{< figure src="preparing-for-network-certification-exams.webp" alt="Illustration: Preparing for Network Certification Exams" >}}
+{{< figure src="preparing-for-network-certification-exams.webp" alt="插图：网络认证考试准备" >}}
 
 ### 思科认证网络工程师（CCNA）
 
@@ -186,7 +186,7 @@ CISSP认证涵盖多个主题，包括**安全与风险管理**、**资产安全
 网络认证带来的职业机会
 ------------------------------------------------
 
-{{< figure src="microsoft-certified-azure-administrator-associate.webp" alt="Illustration: Microsoft Certified: Azure Administrator Associate" >}}
+{{< figure src="microsoft-certified-azure-administrator-associate.webp" alt="插图：Microsoft Certified: Azure Administrator Associate 认证" >}}
 
 ### 网络管理员
 
@@ -278,7 +278,7 @@ CISSP认证涵盖多个主题，包括**安全与风险管理**、**资产安全
 网络认证成功技巧
 ------------------------------------------
 
-{{< figure src="cloud-network-architect.webp" alt="Illustration: Cloud Network Architect" >}}
+{{< figure src="cloud-network-architect.webp" alt="插图：云网络架构师" >}}
 
 ### 制定学习计划
 

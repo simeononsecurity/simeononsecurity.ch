@@ -1,7 +1,7 @@
 ---
 title: "نماذج لغة السياق لدى Meta: ذاكرة أفضل للوكلاء، وليست نهاية الهلوسة"
 date: 2026-10-06
-lastmod: 2026-11-13
+lastmod: 2026-11-30
 toc: true
 draft: false
 description: "كيف تعدل نماذج لغة السياق ذاكرة الوكيل، وما الذي تثبته المعايير، وكيف تؤثر تكاليف التخزين المؤقت وقدرة النموذج والملاحظات غير الموثوقة في الاعتمادية."
@@ -184,7 +184,7 @@ next_step: Test empty input before changing the formatter
 
 **يبقى الإكمال الموثوق هو الهدف.** احتفظ بالطريقة فقط إذا حسنت النتائج المقبولة أو خفضت التكلفة دون إضعاف فحوص الأدلة. لخيارات النشر ذات الصلة، اقرأ [مقارنة الذكاء الاصطناعي المحلي والنماذج المستضافة](/articles/local-ai-vs-chatgpt-how-close-are-we/) و[دليل تخطيط GPU والسياق](/articles/local-ai-model-gpu-context-guide/).
 
-{{< youtube id="9-iiHFQyzuM" enable="true" title="The End of AI Hallucinations? Meta's New Fix (CLM's)" description="Context Language Models, agent memory, serving costs, and reliability considerations." >}}
+{{< youtube id="9-iiHFQyzuM" enable="true" title="The End of AI Hallucinations? Meta's New Fix (CLM's)" description="نماذج اللغة السياقية، وذاكرة الوكلاء، وتكاليف تقديم الخدمة، واعتبارات الموثوقية." >}}
 
 ## المراجع
 

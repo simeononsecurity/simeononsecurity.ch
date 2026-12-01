@@ -99,5 +99,3 @@ ______
 3. **Federal Trade Commission (FTC)**. (n.d.). Cybersecurity for Small Business. [https://www.ftc.gov/tips-advice/business-center/small-businesses/cybersecurity](https://www.ftc.gov/tips-advice/business-center/small-businesses/cybersecurity)
    
 4. United Nations Human Rights Council. (2014). The right to privacy in the digital age. [https://www.ohchr.org/en/issues/digitalage/pages/digitalageindex.aspx](https://www.ohchr.org/en/issues/digitalage/pages/digitalageindex.aspx)
-   
-lastmod: 2026-10-11

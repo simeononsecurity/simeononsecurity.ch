@@ -1,7 +1,7 @@
 ---
 title: "Metas Context Language Models: Besseres Agentengedächtnis, kein Ende der Halluzinationen"
 date: 2026-10-06
-lastmod: 2026-11-13
+lastmod: 2026-11-30
 toc: true
 draft: false
 description: "Wie Context Language Models das Agentengedächtnis bearbeiten, was die Benchmarks belegen und wie Cachekosten, Modellfähigkeit und nicht vertrauenswürdige Notizen die Zuverlässigkeit beeinflussen."
@@ -55,7 +55,7 @@ Fortsetzung mit bearbeitbarem Kontext:
 Agent überarbeitet die Kontextdatei -> Laufzeit lädt den überarbeiteten Kontext -> nächster Modellaufruf
 ```
 
-**Die Modellarchitektur muss** für den Zero-Shot-Ansatz **nicht ersetzt werden**. Die Laufzeit ergänzt eine Fähigkeit um ein vorhandenes Modell. Die Arbeit untersucht außerdem Anweisungen, erlernte Kontextverwaltung und Reinforcement Learning.
+**Die Modellarchitektur muss für den Zero-Shot-Ansatz nicht ersetzt werden**. Die Laufzeit ergänzt eine Fähigkeit um ein vorhandenes Modell. Die Arbeit untersucht außerdem Anweisungen, erlernte Kontextverwaltung und Reinforcement Learning.
 
 Eine **Notizdatei** ist etwas anderes. Das Lesen einer gespeicherten Notiz fügt ihren Inhalt einer Unterhaltung hinzu. Späteres Bearbeiten der Datei entfernt den alten Text nicht automatisch aus dem laufenden Kontext. CLM braucht Laufzeitunterstützung, um Änderungen mit späteren Anfragen zu synchronisieren. Die [offizielle Implementierung](https://github.com/facebookresearch/context-language-models) enthält den Agentencode und eine getrennte Serving-Erweiterung.
 
@@ -184,7 +184,7 @@ Das offizielle Repository steht unter **CC BY-NC 4.0**. Prüfe die [Lizenz](http
 
 **Zuverlässige Fertigstellung bleibt das Ziel.** Behalte die Methode nur, wenn sie akzeptierte Ergebnisse verbessert oder Kosten senkt, ohne Belegprüfungen zu schwächen. Für verwandte Bereitstellungsentscheidungen lies den [Vergleich lokaler KI und gehosteter Modelle](/articles/local-ai-vs-chatgpt-how-close-are-we/) und den [Leitfaden zur GPU- und Kontextplanung](/articles/local-ai-model-gpu-context-guide/).
 
-{{< youtube id="9-iiHFQyzuM" enable="true" title="The End of AI Hallucinations? Meta's New Fix (CLM's)" description="Context Language Models, agent memory, serving costs, and reliability considerations." >}}
+{{< youtube id="9-iiHFQyzuM" enable="true" title="The End of AI Hallucinations? Meta's New Fix (CLM's)" description="Kontextsprachmodelle, Agentengedächtnis, Bereitstellungskosten und Aspekte der Zuverlässigkeit." >}}
 
 ## Quellen
 

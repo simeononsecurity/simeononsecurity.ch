@@ -47,7 +47,7 @@ tags:
 - Tècnic de xarxa
 - Avançament de credencials tecnològiques
 cover: /img/cover/the-ultimate-guide-to-network-certifications.webp
-lastmod: 2026-10-08
+lastmod: 2026-11-30
 ---
 
 La guia definitiva de certificacions de xarxa
@@ -123,7 +123,7 @@ Seguint aquests consells, podràs millorar la teva preparació per als exàmens 
 Principals Certificacions de Xarxa a la Indústria
 ------------------------------------------
 
-{{< figure src="preparing-for-network-certification-exams.webp" alt="Illustration: Preparing for Network Certification Exams" >}}
+{{< figure src="preparing-for-network-certification-exams.webp" alt="Il·lustració: preparació dels exàmens de certificació de xarxes" >}}
 
 ### Cisco Certified Network Associate (CCNA)
 
@@ -186,7 +186,7 @@ Com a expert en ciberseguretat, la certificació Microsoft Certified: Azure Admi
 Oportunitats professionals amb certificacions de xarxa
 ------------------------------------------------
 
-{{< figure src="microsoft-certified-azure-administrator-associate.webp" alt="Illustration: Microsoft Certified: Azure Administrator Associate" >}}
+{{< figure src="microsoft-certified-azure-administrator-associate.webp" alt="Il·lustració: certificació Microsoft Certified: Azure Administrator Associate" >}}
 
 ### Administrador de Xarxa
 
@@ -278,7 +278,7 @@ Com a expert en ciberseguretat, el paper de l’Arquitecte de Xarxes al Núvol �
 Consells per Triomfar en les Certificacions de Xarxa
 ------------------------------------------
 
-{{< figure src="cloud-network-architect.webp" alt="Illustration: Cloud Network Architect" >}}
+{{< figure src="cloud-network-architect.webp" alt="Il·lustració: arquitecte de xarxes al núvol" >}}
 
 ### Crea un Pla d’Estudi
 

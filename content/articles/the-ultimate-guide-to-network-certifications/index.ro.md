@@ -47,7 +47,7 @@ tags:
 - Tehnician de rețea
 - Avansarea acreditărilor tehnologice
 cover: /img/cover/the-ultimate-guide-to-network-certifications.webp
-lastmod: 2026-10-08
+lastmod: 2026-11-30
 ---
 
 Ghidul suprem pentru certificările de rețea
@@ -123,7 +123,7 @@ Urmând aceste sfaturi, vă puteți îmbunătăți pregătirea pentru examenele 
 Cele Mai Bune Certificări de Rețea din Industrie
 ------------------------------------------
 
-{{< figure src="preparing-for-network-certification-exams.webp" alt="Illustration: Preparing for Network Certification Exams" >}}
+{{< figure src="preparing-for-network-certification-exams.webp" alt="Ilustrație: pregătire pentru examenele de certificare în rețelistică" >}}
 
 ### Cisco Certified Network Associate (CCNA)
 
@@ -186,7 +186,7 @@ Ca expert în securitate cibernetică, certificarea Microsoft Certified: Azure A
 Oportunități de carieră cu certificări în rețelistică
 ------------------------------------------------
 
-{{< figure src="microsoft-certified-azure-administrator-associate.webp" alt="Illustration: Microsoft Certified: Azure Administrator Associate" >}}
+{{< figure src="microsoft-certified-azure-administrator-associate.webp" alt="Ilustrație: certificarea Microsoft Certified: Azure Administrator Associate" >}}
 
 ### Administrator de rețea
 
@@ -278,7 +278,7 @@ Ca expert în securitate cibernetică, rolul unui Arhitect de Rețea Cloud este 
 Sfaturi pentru Succes în Certificările de Rețea
 ------------------------------------------
 
-{{< figure src="cloud-network-architect.webp" alt="Illustration: Cloud Network Architect" >}}
+{{< figure src="cloud-network-architect.webp" alt="Ilustrație: arhitect de rețea cloud" >}}
 
 ### Creează un Plan de Studiu
 

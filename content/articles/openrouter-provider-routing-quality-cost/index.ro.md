@@ -1,7 +1,7 @@
 ---
 title: "Rutarea furnizorilor OpenRouter: calitatea modelului, limitele tokenurilor și costurile reale"
 date: 2026-10-05
-lastmod: 2026-11-13
+lastmod: 2026-11-30
 toc: true
 draft: false
 description: "Diagnostichează răspunsurile inconsistente OpenRouter, compară limitele endpointurilor și costurile cache-ului și configurează rutarea furnizorilor fără să dezactivezi accidental controalele de calitate."
@@ -92,7 +92,7 @@ curl --fail --silent --show-error \
 
 **Un `max_tokens` explicit** oferă routerului lungimea cerută a ieșirii pentru compararea cu suportul furnizorului. Alege-l din necesarul măsurat al sarcinii și contextul disponibil. O valoare excesivă restrânge eligibilitatea și nu garantează un răspuns mai lung sau mai bun.
 
-{{< figure src="context-reasoning-output-token-budget.webp" alt="Illustration of a divided token pool flowing through a model into an output stream" caption="Conceptual token allocation, with reasoning and visible output sharing the completion allowance on supported providers" >}}
+{{< figure src="context-reasoning-output-token-budget.webp" alt="Ilustrație cu un grup de tokenuri împărțit, care trece printr-un model și formează un flux de ieșire" caption="Alocare conceptuală a tokenurilor: la furnizorii compatibili, raționamentul și răspunsul vizibil împart limita de generare" >}}
 
 ## Impune parametrii
 
@@ -224,4 +224,4 @@ B =  $3.84 / 7 = $0.55
 4. **Notează costul rezultatului acceptat** împreună cu latența, utilizarea cache-ului și categoriile de eșec.
 5. **Verifică din nou după schimbări** ale versiunilor modelului, comportamentului serviciului sau prețurilor furnizorului.
 
-Pentru fundamente AI mai largi, continuă cu [Concepte de bază despre AI](/secai-plus/basic-ai-concepts/). Pentru permisiunile agenților și controalele de validare, citește [Securizarea sistemelor AI](/secai-plus/securing-ai-systems/).
+**Pentru fundamente AI mai largi**, continuă cu [Concepte de bază despre AI](/secai-plus/basic-ai-concepts/). Pentru permisiunile agenților și controalele de validare, citește [Securizarea sistemelor AI](/secai-plus/securing-ai-systems/).

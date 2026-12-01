@@ -93,4 +93,3 @@ ______
 2. Oracle Database - [https://www.oracle.com/database/](https://www.oracle.com/database/)
 3. Microsoft SQL Server - [https://www.microsoft.com/en-us/sql-server/](https://www.microsoft.com/en-us/sql-server/)
 4. MongoDB - [https://www.mongodb.com/](https://www.mongodb.com/)
-lastmod: 2026-10-11

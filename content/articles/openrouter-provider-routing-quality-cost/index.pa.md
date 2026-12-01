@@ -1,34 +1,34 @@
 ---
 title: "OpenRouter ਪ੍ਰੋਵਾਈਡਰ ਰਾਊਟਿੰਗ: ਮਾਡਲ ਗੁਣਵੱਤਾ, ਟੋਕਨ ਸੀਮਾਵਾਂ ਅਤੇ ਅਸਲ ਲਾਗਤਾਂ"
 date: 2026-10-05
-lastmod: 2026-11-13
+lastmod: 2026-11-30
 toc: true
 draft: false
-description: "OpenRouter ਦੇ ਅਸੰਗਤ ਜਵਾਬਾਂ ਦੀ ਜਾਂਚ ਕਰੋ, endpoint ਸੀਮਾਵਾਂ ਅਤੇ cache ਲਾਗਤਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ, ਅਤੇ ਗੁਣਵੱਤਾ ਨਿਯੰਤਰਣ ਅਣਜਾਣੇ ਵਿੱਚ ਬੰਦ ਕੀਤੇ ਬਿਨਾਂ ਪ੍ਰੋਵਾਈਡਰ ਰਾਊਟਿੰਗ ਕੌਂਫਿਗਰ ਕਰੋ।"
+description: "OpenRouter ਦੇ ਜਵਾਬਾਂ ਵਿੱਚ ਫ਼ਰਕ ਦੀ ਜਾਂਚ ਕਰੋ, endpoint ਦੀਆਂ ਹੱਦਾਂ ਅਤੇ cache ਦੇ ਖ਼ਰਚੇ ਮਿਲਾਓ, ਅਤੇ ਗੁਣਵੱਤਾ ਦੀਆਂ ਸ਼ਰਤਾਂ ਗ਼ਲਤੀ ਨਾਲ ਬੰਦ ਕੀਤੇ ਬਿਨਾਂ provider routing ਸੈੱਟ ਕਰੋ।"
 genre: ["ਕ੍ਰਿਤ੍ਰਿਮ ਬੁੱਧੀ", "ਇਨਫ੍ਰਾਸਟਰਕਚਰ", "ਖੁੱਲ੍ਹਾ ਸਰੋਤ"]
 tags: ["OpenRouter", "ਪ੍ਰੋਵਾਈਡਰ ਰਾਊਟਿੰਗ", "OpenRouter ਦੇ ਐਂਡਪੌਇੰਟ", "AI ਮਾਡਲ ਗੁਣਵੱਤਾ", "LLM ਇਨਫਰੈਂਸ", "ਕੁਆਂਟਾਈਜ਼ੇਸ਼ਨ", "FP4", "MXFP4", "BF16", "gpt-oss-120b", "Auto Exacto", "Exacto", "ਟੂਲ ਕਾਲਿੰਗ", "ਕਾਨਟੈਕਸਟ ਵਿੰਡੋ", "ਵੱਧ ਤੋਂ ਵੱਧ ਟੋਕਨ", "ਤਰਕ ਟੋਕਨ", "ਪ੍ਰੌਮਪਟ ਕੈਸ਼ਿੰਗ", "API ਖਰਚੇ", "ਪ੍ਰੋਵਾਈਡਰ ਫਾਲਬੈਕ", "require_parameters", "AI ਏਜੰਟ", "ਇਨਫਰੈਂਸ ਬੈਂਚਮਾਰਕ", "ਐਂਡਪੌਇੰਟ ਟੈਸਟਿੰਗ", "ਖੁੱਲ੍ਹੇ-ਵੇਟ ਮਾਡਲ"]
 cover: "/img/cover/openrouter-provider-routing-inference-services.webp"
-coverAlt: "AI inference ਸੇਵਾਵਾਂ ਨੂੰ ਦਰਸਾਉਂਦੇ ਆਪਸ ਵਿੱਚ ਜੁੜੇ ਨੋਡਾਂ ਦੀ ਅਬਸਟ੍ਰੈਕਟ ਡਿਜ਼ਿਟਲ ਤਸਵੀਰ, ਗੂੜ੍ਹੇ ਪਿਛੋਕੜ ਵਿੱਚ data flow ਦਿਖਾਉਂਦੀਆਂ ਚਮਕਦਾਰ ਲਾਈਨਾਂ ਨਾਲ।"
+coverAlt: "ਗੂੜ੍ਹੇ ਪਿਛੋਕੜ ਉੱਤੇ ਚਮਕਦਾਰ ਲਕੀਰਾਂ ਰਾਹੀਂ ਡੇਟਾ ਦਾ ਵਹਾਅ ਦਿਖਾਉਂਦੇ ਜੁੜੇ ਨੋਡਾਂ ਦਾ ਅਮੂਰਤ ਚਿੱਤਰ, ਜੋ AI inference ਸੇਵਾਵਾਂ ਨੂੰ ਦਰਸਾਉਂਦਾ ਹੈ।"
 coverCaption: ""
 ---
 
-**OpenRouter ਪ੍ਰੋਵਾਈਡਰ ਰਾਊਟਿੰਗ** ਇਹ ਤੈਅ ਕਰਦੀ ਹੈ ਕਿ ਤੁਹਾਡੀ request ਦਾ ਜਵਾਬ ਕਿਹੜੀ inference service ਦੇਵੇਗੀ। ਇੱਕੋ model name ਵਾਲੀਆਂ ਦੋ calls ਵੀ endpoint limits, supported parameters, serving software ਅਤੇ routing preferences ਉੱਤੇ ਨਿਰਭਰ ਕਰਦੀਆਂ ਹਨ। ਜਦੋਂ ਜਵਾਬ ਛੋਟੇ ਹੋ ਜਾਣ ਜਾਂ tool calls fail ਹੋਣ, quantization ਨੂੰ ਦੋਸ਼ ਦੇਣ ਤੋਂ ਪਹਿਲਾਂ ਇਹ ਫਰਕ ਜਾਂਚੋ।
+**OpenRouter ਦੀ ਪ੍ਰੋਵਾਈਡਰ-ਚੋਣ ਰਾਹ-ਵਿਵਸਥਾ** ਤੈਅ ਕਰਦੀ ਹੈ ਕਿ ਤੁਹਾਡੀ ਬੇਨਤੀ ਦਾ ਜਵਾਬ ਕਿਹੜੀ inference ਸੇਵਾ ਦੇਵੇਗੀ। ਇੱਕੋ model ਪਛਾਣ ਵਾਲੀਆਂ ਦੋ ਬੇਨਤੀਆਂ ਵੀ endpoint ਦੀਆਂ ਹੱਦਾਂ, ਮਨਜ਼ੂਰ parameters, model ਚਲਾਉਣ ਵਾਲੇ software ਅਤੇ routing ਦੀਆਂ ਤਰਜੀਹਾਂ ਉੱਤੇ ਨਿਰਭਰ ਕਰਦੀਆਂ ਹਨ। ਜਵਾਬ ਛੋਟਾ ਹੋਵੇ ਜਾਂ ਟੂਲ-ਕਾਲ ਫੇਲ੍ਹ ਹੋਵੇ ਤਾਂ quantization ਨੂੰ ਦੋਸ਼ ਦੇਣ ਤੋਂ ਪਹਿਲਾਂ ਇਹ ਫ਼ਰਕ ਜਾਂਚੋ।
 
 ## ਮੁੱਖ ਗੱਲਾਂ
 
-- **Precision labels** numerical format ਦੱਸਦੇ ਹਨ, accuracy score ਨਹੀਂ।
-- **Endpoint limits** context, output length ਅਤੇ feature support ਤੈਅ ਕਰਦੇ ਹਨ।
-- **Explicit routing** ਨੂੰ provider preference ਦੇ ਨਾਲ fallback policy ਵੀ ਚਾਹੀਦੀ ਹੈ।
-- **Auto Exacto** quality signals ਨਾਲ provider selection ਸੁਧਾਰਦਾ ਹੈ। Tools ਤੋਂ ਬਿਨਾਂ requests ਲਈ opt-in route ਵੀ ਹੈ।
-- **Effective cost** ਵਿੱਚ output, cache behavior, retries ਅਤੇ ਸਫਲ task completion ਸ਼ਾਮਲ ਹਨ।
+- **Precision ਦੇ ਲੇਬਲ** ਅੰਕਾਂ ਦੀ ਨੁਮਾਇੰਦਗੀ ਦਾ ਢੰਗ ਦੱਸਦੇ ਹਨ, ਜਵਾਬ ਦੀ ਸਹੀਤਾ ਦਾ ਅੰਕ ਨਹੀਂ।
+- **Endpoint ਦੀਆਂ ਹੱਦਾਂ** ਸੰਦਰਭ, ਜਵਾਬ ਦੀ ਲੰਬਾਈ ਅਤੇ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਲਈ ਸਹਿਯੋਗ ਤੈਅ ਕਰਦੀਆਂ ਹਨ।
+- **ਸਪਸ਼ਟ routing** ਲਈ provider ਦੀ ਤਰਜੀਹ ਦੇ ਨਾਲ ਵਿਕਲਪੀ ਰਾਹ ਦੀ ਨੀਤੀ ਵੀ ਚਾਹੀਦੀ ਹੈ।
+- **Auto Exacto** ਗੁਣਵੱਤਾ ਦੇ ਸੰਕੇਤਾਂ ਨਾਲ provider ਦੀ ਚੋਣ ਸੁਧਾਰਦਾ ਹੈ। ਬਿਨਾਂ tools ਵਾਲੀਆਂ ਬੇਨਤੀਆਂ ਲਈ ਵੀ ਇਸਨੂੰ ਚਾਲੂ ਕਰਨ ਦਾ ਰਾਹ ਹੈ।
+- **ਅਸਲ ਖ਼ਰਚੇ ਵਿੱਚ** ਜਵਾਬ, cache ਦੀ ਵਰਤੋਂ, ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ਾਂ ਅਤੇ ਕੰਮ ਦੀ ਸਫਲ ਪੂਰਤੀ ਸ਼ਾਮਲ ਹਨ।
 
-**ਲੋੜਾਂ:** JSON requests ਦੀ ਜਾਣਕਾਰੀ ਅਤੇ ਆਪਣੀ application ਦੀ OpenRouter configuration ਤੱਕ ਪਹੁੰਚ। Endpoint inspection public API ਵਰਤਦੀ ਹੈ। Model requests ਭੇਜਣ ਲਈ API key ਅਤੇ usage charges ਲੋੜੀਂਦੇ ਹਨ। ਕਿਸੇ dated example ਨੂੰ ਦੁਬਾਰਾ ਵਰਤਣ ਤੋਂ ਪਹਿਲਾਂ endpoint metadata ਫਿਰ ਜਾਂਚੋ।
+**ਲੋੜੀਂਦੀ ਜਾਣਕਾਰੀ:** JSON ਬੇਨਤੀਆਂ ਦੀ ਸਮਝ ਅਤੇ ਆਪਣੀ application ਦੀ OpenRouter ਸੈਟਿੰਗ ਤੱਕ ਪਹੁੰਚ। Endpoint ਦੀ ਜਾਂਚ ਲਈ ਜਨਤਕ API ਵਰਤੀ ਜਾਂਦੀ ਹੈ। Model ਨੂੰ ਬੇਨਤੀ ਭੇਜਣ ਲਈ API ਕੁੰਜੀ ਅਤੇ ਵਰਤੋਂ ਦਾ ਖ਼ਰਚਾ ਲੱਗਦਾ ਹੈ। ਤਾਰੀਖ ਵਾਲੀ ਮਿਸਾਲ ਮੁੜ ਵਰਤਣ ਤੋਂ ਪਹਿਲਾਂ endpoint ਦੀ ਜਾਣਕਾਰੀ ਜਾਂਚੋ।
 
-**ਸਮਾਂ ਅਤੇ ਮੁਸ਼ਕਲ:** ਪਹਿਲੀ configuration review ਲਈ ਲਗਭਗ 20 ਮਿੰਟ। ਦਰਮਿਆਨਾ ਪੱਧਰ। Providers ਦੀ ਚੰਗੀ ਤੁਲਨਾ ਲਈ representative prompts ਨਾਲ ਹੋਰ testing ਲੋੜੀਂਦੀ ਹੈ।
+**ਸਮਾਂ ਅਤੇ ਔਖਿਆਈ:** ਪਹਿਲੀ ਸੈਟਿੰਗ ਦੀ ਜਾਂਚ ਲਈ ਲਗਭਗ 20 ਮਿੰਟ। ਦਰਮਿਆਨਾ ਪੱਧਰ। Providers ਦੀ ਢੰਗ ਨਾਲ ਤੁਲਨਾ ਲਈ ਅਸਲ ਵਰਤੋਂ ਨਾਲ ਮਿਲਦੀਆਂ prompts ਉੱਤੇ ਹੋਰ ਜਾਂਚ ਚਾਹੀਦੀ ਹੈ।
 
 ## ਮਾਡਲ ਦਾ ਨਾਮ ਕੀ ਨਹੀਂ ਦੱਸਦਾ
 
-**Model identifier** ਮੰਗਿਆ ਹੋਇਆ model ਚੁਣਦਾ ਹੈ। Provider inference service ਚਲਾਉਂਦਾ ਹੈ, ਜਿਸ ਵਿੱਚ model implementation, token limits ਅਤੇ tool-call parser ਸ਼ਾਮਲ ਹਨ। Model-level benchmark ਹਰ service ਨੂੰ validate ਨਹੀਂ ਕਰਦਾ ਜੋ ਇਹ weights host ਕਰਦੀ ਹੈ।
+**Model ਦੀ ਪਛਾਣ** ਮੰਗਿਆ ਹੋਇਆ model ਚੁਣਦੀ ਹੈ। Provider inference ਸੇਵਾ ਚਲਾਉਂਦਾ ਹੈ, ਜਿਸ ਵਿੱਚ model ਨੂੰ ਲਾਗੂ ਕਰਨ ਦਾ ਢੰਗ, token ਦੀਆਂ ਹੱਦਾਂ ਅਤੇ ਟੂਲ-ਕਾਲ ਨੂੰ ਪੜ੍ਹਨ ਵਾਲਾ parser ਸ਼ਾਮਲ ਹੈ। Model-ਪੱਧਰ ਦਾ benchmark ਉਹ weights ਵਰਤਣ ਵਾਲੀ ਹਰ ਸੇਵਾ ਦੀ ਜਾਂਚ ਨਹੀਂ ਕਰਦਾ।
 
 | ਐਂਡਪੌਇੰਟ ਦੀ ਵਿਸ਼ੇਸ਼ਤਾ | ਕੀ ਜਾਂਚਣਾ ਹੈ |
 |---|---|
@@ -39,17 +39,17 @@ coverCaption: ""
 | **ਕੀਮਤ** | ਇਨਪੁੱਟ, ਆਉਟਪੁੱਟ, ਕੈਸ਼ ਤੋਂ ਪੜ੍ਹਨਾ ਅਤੇ ਲਾਗੂ ਵਾਧੂ ਖਰਚੇ |
 | **ਮਾਡਲ ਸੇਵਾ ਦਾ ਵਿਹਾਰ** | ਜਵਾਬ ਦੀ ਗੁਣਵੱਤਾ, ਪਾਰਸਿੰਗ ਦੀਆਂ ਗਲਤੀਆਂ, ਦੇਰੀ ਅਤੇ ਮੁੜ ਕੋਸ਼ਿਸ਼ਾਂ |
 
-**Baseline routing** healthy candidates ਵਿੱਚ ਘੱਟ ਕੀਮਤਾਂ ਨੂੰ ਤਰਜੀਹ ਦਿੰਦੀ ਹੈ। OpenRouter inverse-square price weighting document ਕਰਦਾ ਹੈ। ਇਸਦੇ simplified example ਵਿੱਚ $1 candidate ਨੂੰ $3 candidate ਨਾਲੋਂ ਨੌਂ ਗੁਣਾ selection weight ਮਿਲਦਾ ਹੈ। ਇਹ relative weights ਹਨ, ਅਗਲੀ request ਦੀ guarantee ਨਹੀਂ। Explicit ordering, sorting, caching ਅਤੇ quality routing ਵੀ selection ਨੂੰ ਪ੍ਰਭਾਵਿਤ ਕਰਦੇ ਹਨ। [ਪ੍ਰੋਵਾਈਡਰ ਰਾਊਟਿੰਗ ਦਸਤਾਵੇਜ਼](https://openrouter.ai/docs/guides/routing/provider-selection) ਵੇਖੋ।
+**ਮੁੱਢਲੀ routing** ਚੱਲ ਰਹੇ ਵਿਕਲਪਾਂ ਵਿੱਚੋਂ ਘੱਟ ਕੀਮਤ ਵਾਲਿਆਂ ਨੂੰ ਪਹਿਲ ਦਿੰਦੀ ਹੈ। OpenRouter ਕੀਮਤ ਦੇ ਉਲਟੇ ਵਰਗ ਅਨੁਸਾਰ ਭਾਰ ਦੇਣ ਦਾ ਵੇਰਵਾ ਦਿੰਦਾ ਹੈ। ਸੌਖੀ ਮਿਸਾਲ ਵਿੱਚ, $1 ਵਾਲੇ ਵਿਕਲਪ ਨੂੰ $3 ਵਾਲੇ ਨਾਲੋਂ ਨੌਂ ਗੁਣਾ ਚੋਣ-ਭਾਰ ਮਿਲਦਾ ਹੈ। ਇਹ ਸਾਪੇਖ ਭਾਰ ਹੈ, ਅਗਲੀ ਬੇਨਤੀ ਲਈ ਚੋਣ ਦੀ ਗਾਰੰਟੀ ਨਹੀਂ। ਤੈਅ ਕੀਤਾ ਕ੍ਰਮ, ਛਾਂਟ, cache ਅਤੇ ਗੁਣਵੱਤਾ-ਆਧਾਰਿਤ routing ਵੀ ਚੋਣ ਬਦਲਦੇ ਹਨ। [Provider routing ਦੀ ਜਾਣਕਾਰੀ](https://openrouter.ai/docs/guides/routing/provider-selection) ਵੇਖੋ।
 
-**Price weighting** ਤੁਹਾਡੇ workload ਦਾ ਸਭ ਤੋਂ ਸਸਤਾ bill ਸਾਬਤ ਨਹੀਂ ਕਰਦੀ। Documented example input/output mixture ਦੀ universal definition ਨਹੀਂ ਦਿੰਦਾ। Provider ਦੀ selection probability ਸਿਰਫ input price ਤੋਂ ਨਾ ਕੱਢੋ।
+**ਕੀਮਤ ਦਾ ਭਾਰ** ਤੁਹਾਡੇ ਕੰਮ ਲਈ ਸਭ ਤੋਂ ਘੱਟ ਬਿੱਲ ਸਾਬਤ ਨਹੀਂ ਕਰਦਾ। ਦਸਤਾਵੇਜ਼ੀ ਮਿਸਾਲ input ਅਤੇ output ਦਾ ਕੋਈ ਸਾਂਝਾ ਅਨੁਪਾਤ ਤੈਅ ਨਹੀਂ ਕਰਦੀ। ਸਿਰਫ਼ input ਦੀ ਕੀਮਤ ਤੋਂ provider ਚੁਣੇ ਜਾਣ ਦੀ ਸੰਭਾਵਨਾ ਨਾ ਕੱਢੋ।
 
 ## ਸੰਦਰਭ ਵਿੱਚ ਅੰਕਾਂ ਦੀ ਸਟੀਕਤਾ ਸਮਝੋ
 
-**Quantization** numerical values ਨੂੰ reduced representation ਵਿੱਚ store ਕਰਦੀ ਹੈ। ਇਸਦਾ ਪ੍ਰਭਾਵ model, method ਅਤੇ inference implementation ਉੱਤੇ ਨਿਰਭਰ ਹੁੰਦਾ ਹੈ। Lower precision testing ਦੀ ਮੰਗ ਕਰਦੀ ਹੈ, ਪਰ label ਇਕੱਲਾ ਇਹ ਨਹੀਂ ਦਿਖਾਉਂਦਾ ਕਿ provider ਨੇ original weights ਬਦਲੇ ਹਨ।
+**Quantization** ਅੰਕੀ ਮੁੱਲਾਂ ਨੂੰ ਘੱਟ ਵਿਸਥਾਰ ਵਾਲੇ ਰੂਪ ਵਿੱਚ ਸੰਭਾਲਦੀ ਹੈ। ਇਸਦਾ ਅਸਰ model, ਢੰਗ ਅਤੇ inference ਲਾਗੂ ਕਰਨ ਉੱਤੇ ਨਿਰਭਰ ਕਰਦਾ ਹੈ। ਘੱਟ precision ਦੀ ਜਾਂਚ ਕਰਨੀ ਚਾਹੀਦੀ ਹੈ, ਪਰ ਲੇਬਲ ਇਕੱਲਾ ਇਹ ਨਹੀਂ ਦੱਸਦਾ ਕਿ provider ਨੇ ਮੂਲ weights ਬਦਲੇ ਹਨ।
 
-**GPT-OSS ਇੱਕ ਸਾਫ਼ ਉਦਾਹਰਨ ਹੈ।** OpenAI ਦੀ [gpt-oss-120b ਰਿਲੀਜ਼ ਦਸਤਾਵੇਜ਼](https://huggingface.co/openai/gpt-oss-120b/raw/main/README.md) ਦੱਸਦੀ ਹੈ ਕਿ mixture-of-experts weights MXFP4 ਵਰਤਦੇ ਹਨ ਅਤੇ evaluations ਨੇ ਉਹੀ quantization ਵਰਤੀ। ਇਨ੍ਹਾਂ weights ਲਈ four-bit label published release ਨਾਲ ਮਿਲਦਾ ਹੈ। ਇਹ provider ਦੀ ਵਾਧੂ downgrade ਦਾ ਸਬੂਤ ਨਹੀਂ।
+**GPT-OSS ਦੀ ਮਿਸਾਲ ਸਪਸ਼ਟ ਹੈ।** OpenAI ਦੀ [gpt-oss-120b ਜਾਰੀ ਕਰਨ ਦੀ ਜਾਣਕਾਰੀ](https://huggingface.co/openai/gpt-oss-120b/raw/main/README.md) ਦੱਸਦੀ ਹੈ ਕਿ ਇਸਦੇ ਮਿਸ਼ਰਤ-ਮਾਹਿਰ ਮਾਡਲ ਦੇ ਅੰਕੀ ਮੁੱਲ MXFP4 ਵਰਤਦੇ ਹਨ ਅਤੇ ਮੁਲਾਂਕਣ ਵੀ ਇਸੇ quantization ਨਾਲ ਹੋਇਆ ਸੀ। ਇਸ ਲਈ ਇਨ੍ਹਾਂ weights ਦਾ ਚਾਰ-bit ਲੇਬਲ ਜਾਰੀ ਕੀਤੀ ਜਾਣਕਾਰੀ ਨਾਲ ਮੇਲ ਖਾਂਦਾ ਹੈ। ਇਹ provider ਵੱਲੋਂ ਹੋਰ ਘਟਾਅ ਦਾ ਸਬੂਤ ਨਹੀਂ।
 
-**Upcasting** stored values ਨੂੰ wider representation ਵਿੱਚ ਬਦਲਦਾ ਹੈ। ਪਹਿਲਾਂ ਹੀ quantized checkpoint ਨੂੰ BF16 ਵਿੱਚ ਬਦਲਣ ਨਾਲ quantization ਵਿੱਚ ਗੁਆਚੀ ਜਾਣਕਾਰੀ ਵਾਪਸ ਨਹੀਂ ਆਉਂਦੀ। Higher-precision checkpoint ਨੂੰ four bits ਵਿੱਚ ਬਦਲਣਾ ਵੱਖਰਾ ਬਦਲਾਅ ਹੈ, ਜਿਸਦੀ evaluation ਕਰਨੀ ਚਾਹੀਦੀ ਹੈ।
+**Upcasting** ਸੰਭਾਲੇ ਅੰਕਾਂ ਨੂੰ ਵਧੇਰੇ ਵਿਸਥਾਰ ਵਾਲੇ ਰੂਪ ਵਿੱਚ ਬਦਲਦੀ ਹੈ। ਪਹਿਲਾਂ ਹੀ ਪਹਿਲਾਂ ਘੱਟ ਕੀਤੀ precision ਵਾਲੀ ਮੂਲ ਫ਼ਾਈਲ ਨੂੰ BF16 ਵਿੱਚ ਬਦਲਣ ਨਾਲ quantization ਦੌਰਾਨ ਗੁੰਮ ਹੋਈ ਜਾਣਕਾਰੀ ਵਾਪਸ ਨਹੀਂ ਮਿਲਦੀ। ਇਸਦੇ ਉਲਟ, ਵਧੇਰੇ precision ਵਾਲੇ checkpoint ਨੂੰ ਚਾਰ bits ਵਿੱਚ ਬਦਲਣਾ ਵੱਖਰਾ ਬਦਲਾਅ ਹੈ, ਜਿਸਦੀ ਜਾਂਚ ਹੋਣੀ ਚਾਹੀਦੀ ਹੈ।
 
 | ਨਿਰੀਖਣ | ਸਮਰਥਿਤ ਨਤੀਜਾ |
 |---|---|
@@ -58,7 +58,7 @@ coverCaption: ""
 | **ਅਣਜਾਣ ਅੰਕਾਤਮਕ ਸਟੀਕਤਾ** | ਮੈਟਾਡੇਟਾ ਦੀ ਕਮੀ, ਪਰ ਲੁਕਵੇਂ ਗੁਣਵੱਤਾ-ਘਾਟ ਦਾ ਸਬੂਤ ਨਹੀਂ |
 | **ਇੱਕੋ ਜਿਹੇ ਸਟੀਕਤਾ ਲੇਬਲ** | ਸਮਾਨ ਮਾਡਲ-ਸੇਵਾ ਵਿਹਾਰ ਦਾ ਸਬੂਤ ਦੇਣ ਲਈ ਕਾਫ਼ੀ ਨਹੀਂ |
 
-**Matching labels quantization differences ਨੂੰ ਵੀ rule out ਨਹੀਂ ਕਰਦੇ।** ਉਹ ਇਹ ਵੇਰਵੇ ਛੱਡ ਦਿੰਦੇ ਹਨ ਕਿ ਕਿਹੜੇ tensors quantized ਸਨ, calibration choices ਕੀ ਸਨ ਅਤੇ execution kernels ਕਿਹੜੇ ਸਨ। Bit depth ਨੂੰ quality ranking ਸਮਝਣ ਦੀ ਥਾਂ ਪੂਰੇ endpoint ਦੀ testing ਕਰੋ।
+**ਇੱਕੋ ਜਿਹੇ ਲੇਬਲ quantization ਦੇ ਫ਼ਰਕਾਂ ਨੂੰ ਰੱਦ ਨਹੀਂ ਕਰਦੇ।** ਲੇਬਲ ਇਹ ਨਹੀਂ ਦੱਸਦੇ ਕਿ ਕਿਹੜੇ tensors ਬਦਲੇ ਗਏ, ਕਿਹੜੇ calibration ਢੰਗ ਵਰਤੇ ਗਏ ਜਾਂ ਕਿਹੜੇ ਗਣਨਾ ਚਲਾਉਣ ਵਾਲੇ ਸਾਧਨ ਵਰਤੇ ਗਏ। Bit ਦੀ ਡੂੰਘਾਈ ਨੂੰ ਗੁਣਵੱਤਾ ਦੀ ਦਰਜਾਬੰਦੀ ਸਮਝਣ ਦੀ ਥਾਂ ਪੂਰੇ endpoint ਦੀ ਜਾਂਚ ਕਰੋ।
 
 ## ਟੋਕਨਾਂ ਦੀ ਸੀਮਾ ਜਾਂਚੋ
 
@@ -76,9 +76,9 @@ curl --fail --silent --show-error \
     }'
 ```
 
-**Endpoints API** ਇੱਕ model ਲਈ provider-level metadata ਦਿੰਦੀ ਹੈ। ਇਹ command **`curl`** ਅਤੇ **`jq`** ਮੰਗਦੀ ਹੈ। Service ਚੁਣਨ ਤੋਂ ਪਹਿਲਾਂ [gpt-oss-120b endpoint ਦਾ ਮੌਜੂਦਾ ਜਵਾਬ](https://openrouter.ai/api/v1/models/openai/gpt-oss-120b/endpoints) inspect ਕਰੋ। Missing ਜਾਂ null fields ਨੂੰ unknown ਮੰਨੋ, unlimited ਨਹੀਂ। Results compare ਕਰਦੇ ਸਮੇਂ dated local snapshot save ਕਰੋ।
+**Endpoints API** ਇੱਕ model ਦੇ provider-ਸੰਬੰਧੀ ਵੇਰਵੇ ਦਿੰਦੀ ਹੈ। ਇਸ ਹੁਕਮ ਲਈ **`curl`** ਅਤੇ **`jq`** ਚਾਹੀਦੇ ਹਨ। ਸੇਵਾ ਚੁਣਨ ਤੋਂ ਪਹਿਲਾਂ [gpt-oss-120b ਸੇਵਾ ਦਾ ਮੌਜੂਦਾ ਜਵਾਬ](https://openrouter.ai/api/v1/models/openai/gpt-oss-120b/endpoints) ਵੇਖੋ। ਗੁੰਮ ਜਾਂ null ਮੁੱਲਾਂ ਨੂੰ ਅਣਜਾਣ ਮੰਨੋ, ਬੇਹੱਦ ਨਹੀਂ। ਤੁਲਨਾ ਵੇਲੇ ਤਾਰੀਖ ਸਮੇਤ ਸਥਾਨਕ ਨਕਲ ਸੰਭਾਲੋ।
 
-**5 October 2026 ਦੀ check** ਨੇ gpt-oss-120b ਲਈ ਇਹ advertised limits ਵਾਪਸ ਕੀਤੀਆਂ। ਇਹ metadata values ਹਨ, measured completion lengths ਨਹੀਂ। Providers ਸਮੇਂ ਨਾਲ ਇਹਨਾਂ ਨੂੰ ਬਦਲਦੇ ਹਨ।
+**5 ਅਕਤੂਬਰ 2026 ਦੀ ਜਾਂਚ** ਨੇ gpt-oss-120b ਲਈ ਇਹ ਐਲਾਨੀਆਂ ਹੱਦਾਂ ਦਿਖਾਈਆਂ। ਇਹ metadata ਦੇ ਮੁੱਲ ਹਨ, ਮਾਪੀ ਹੋਈ ਜਵਾਬ-ਲੰਬਾਈ ਨਹੀਂ। Provider ਬਾਅਦ ਵਿੱਚ ਇਹ ਬਦਲ ਸਕਦਾ ਹੈ।
 
 | ਪ੍ਰੋਵਾਈਡਰ | ਸੰਦਰਭ ਟੋਕਨਾਂ ਦੀ ਗਿਣਤੀ | ਜਵਾਬ ਲਈ ਵੱਧ ਤੋਂ ਵੱਧ ਟੋਕਨ |
 |---|---:|---:|
@@ -86,13 +86,13 @@ curl --fail --silent --show-error \
 | **Novita** | 131,072 | 32,768 |
 | **Together** | 131,072 | 117,964 |
 
-**Context length ਅਤੇ output length ਵੱਖਰੀਆਂ limits ਹਨ।** Long-context model ਨੂੰ ਵੀ answer ਲਈ ਥਾਂ ਚਾਹੀਦੀ ਹੈ। Conversation history, system instructions ਅਤੇ tool definitions user document ਨਾਲ ਥਾਂ ਸਾਂਝੀ ਕਰਦੇ ਹਨ।
+**ਸੰਦਰਭ ਦੀ ਲੰਬਾਈ ਅਤੇ ਜਵਾਬ ਦੀ ਲੰਬਾਈ ਵੱਖਰੀਆਂ ਹੱਦਾਂ ਹਨ।** ਵੱਡੇ ਸੰਦਰਭ ਵਾਲੇ model ਨੂੰ ਵੀ ਜਵਾਬ ਲਈ ਥਾਂ ਚਾਹੀਦੀ ਹੈ। ਗੱਲਬਾਤ ਦਾ ਪਿਛੋਕੜ, system ਹਦਾਇਤਾਂ ਅਤੇ tool ਦੀਆਂ ਪਰਿਭਾਸ਼ਾਵਾਂ ਵਰਤੋਂਕਾਰ ਦੇ ਦਸਤਾਵੇਜ਼ ਨਾਲ ਥਾਂ ਸਾਂਝੀ ਕਰਦੀਆਂ ਹਨ।
 
-**Reasoning tokens** supported reasoning models ਵਿੱਚ generation budget ਵਰਤਦੇ ਹਨ। ਛੋਟਾ allowance incomplete reasoning, ਘੱਟ visible output ਜਾਂ final answer ਤੋਂ ਪਹਿਲਾਂ termination ਕਰ ਸਕਦਾ ਹੈ। Usage ਅਤੇ finish reason inspect ਕਰੋ। ਹਰ short answer ਨੂੰ weaker weights ਨਾਲ ਨਾ ਜੋੜੋ। OpenRouter ਇਸ budget ਨੂੰ [reasoning-token ਦਸਤਾਵੇਜ਼](https://openrouter.ai/docs/guides/best-practices/reasoning-tokens) ਵਿੱਚ ਸਮਝਾਉਂਦਾ ਹੈ।
+**ਤਰਕ ਲਈ tokens** ਸਹਿਯੋਗੀ ਤਰਕ ਕਰਨ ਵਾਲੇ ਮਾਡਲ ਵਿੱਚ ਜਵਾਬ ਬਣਾਉਣ ਦੀ ਹੱਦ ਵਰਤਦੇ ਹਨ। ਘੱਟ ਛੂਟ ਨਾਲ ਤਰਕ ਅਧੂਰਾ ਰਹਿ ਸਕਦਾ ਹੈ, ਦਿਖਣ ਵਾਲਾ ਜਵਾਬ ਛੋਟਾ ਹੋ ਸਕਦਾ ਹੈ ਜਾਂ ਅੰਤਿਮ ਜਵਾਬ ਤੋਂ ਪਹਿਲਾਂ ਕੰਮ ਰੁਕ ਸਕਦਾ ਹੈ। ਵਰਤੋਂ ਅਤੇ ਰੁਕਣ ਦਾ ਕਾਰਨ ਵੇਖੋ। ਹਰ ਛੋਟੇ ਜਵਾਬ ਦਾ ਦੋਸ਼ ਕਮਜ਼ੋਰ weights ਨੂੰ ਨਾ ਦਿਓ। OpenRouter [reasoning tokens ਬਾਰੇ ਜਾਣਕਾਰੀ](https://openrouter.ai/docs/guides/best-practices/reasoning-tokens) ਵਿੱਚ ਇਹ ਹੱਦ ਸਮਝਾਉਂਦਾ ਹੈ।
 
-**Explicit `max_tokens`** router ਨੂੰ requested output length ਦਿੰਦਾ ਹੈ, ਜਿਸਦੀ provider support ਨਾਲ ਤੁਲਨਾ ਕੀਤੀ ਜਾਂਦੀ ਹੈ। Measured task needs ਅਤੇ available context ਤੋਂ value ਚੁਣੋ। ਬਹੁਤ ਵੱਡੀ value eligibility ਘਟਾਉਂਦੀ ਹੈ ਅਤੇ ਲੰਬੇ ਜਾਂ ਚੰਗੇ answer ਦੀ guarantee ਨਹੀਂ ਦਿੰਦੀ।
+**`max_tokens` ਸਪਸ਼ਟ ਦੇਣ ਨਾਲ** router ਨੂੰ ਉਹ ਜਵਾਬ-ਲੰਬਾਈ ਪਤਾ ਲੱਗਦੀ ਹੈ ਜਿਸਨੂੰ provider ਦੇ ਸਹਿਯੋਗ ਨਾਲ ਮਿਲਾਉਣਾ ਹੈ। ਕੰਮ ਦੀ ਮਾਪੀ ਲੋੜ ਅਤੇ ਉਪਲਬਧ ਸੰਦਰਭ ਦੇ ਆਧਾਰ ਉੱਤੇ ਮੁੱਲ ਚੁਣੋ। ਬਹੁਤ ਵੱਡਾ ਮੁੱਲ ਯੋਗ providers ਦੀ ਗਿਣਤੀ ਘਟਾਉਂਦਾ ਹੈ, ਪਰ ਲੰਮਾ ਜਾਂ ਚੰਗਾ ਜਵਾਬ ਪੱਕਾ ਨਹੀਂ ਕਰਦਾ।
 
-{{< figure src="context-reasoning-output-token-budget.webp" alt="Illustration of a divided token pool flowing through a model into an output stream" caption="Conceptual token allocation, with reasoning and visible output sharing the completion allowance on supported providers" >}}
+{{< figure src="context-reasoning-output-token-budget.webp" alt="ਵੰਡੇ ਹੋਏ ਟੋਕਨਾਂ ਦਾ ਭੰਡਾਰ ਇੱਕ ਮਾਡਲ ਵਿੱਚੋਂ ਲੰਘ ਕੇ ਜਵਾਬ ਦੇ ਰੂਪ ਵਿੱਚ ਨਿਕਲਦਾ ਦਿਖਾਉਂਦਾ ਚਿੱਤਰ" caption="ਟੋਕਨਾਂ ਦੀ ਵੰਡ ਦਾ ਸੰਕਲਪਕ ਚਿੱਤਰ। ਸਮਰਥਿਤ ਪ੍ਰੋਵਾਈਡਰਾਂ ਵਿੱਚ ਤਰਕ ਅਤੇ ਦਿਖਾਈ ਦੇਣ ਵਾਲਾ ਜਵਾਬ ਇੱਕੋ completion ਹੱਦ ਸਾਂਝੀ ਕਰਦੇ ਹਨ" >}}
 
 ## ਲੋੜੀਂਦੇ ਪੈਰਾਮੀਟਰ ਲਾਜ਼ਮੀ ਕਰੋ
 
@@ -109,9 +109,9 @@ curl --fail --silent --show-error \
 }
 ```
 
-**`require_parameters`** ਦੀ default value false ਹੈ। Default routing ਵਿੱਚ unsupported parameters endpoint ਨੂੰ ਹਮੇਸ਼ਾ exclude ਨਹੀਂ ਕਰਦੇ। OpenRouter unknown parameters ignore ਕਰਨ ਵਾਲੇ providers document ਕਰਦਾ ਹੈ। ਇਸ field ਨੂੰ true ਕਰਨ ਨਾਲ declared support ਅਨੁਸਾਰ routing filter ਹੁੰਦੀ ਹੈ।
+**`require_parameters`** ਦਾ ਸ਼ੁਰੂਆਤੀ ਮੁੱਲ false ਹੈ। ਆਮ routing ਵਿੱਚ ਅਣਸਹਿਯੋਗੀ parameters ਹੋਣ ਨਾਲ endpoint ਲਾਜ਼ਮੀ ਤੌਰ ਉੱਤੇ ਬਾਹਰ ਨਹੀਂ ਹੁੰਦਾ। OpenRouter ਦੱਸਦਾ ਹੈ ਕਿ ਕੁਝ providers ਅਣਜਾਣ parameters ਨੂੰ ਅਣਡਿੱਠਾ ਕਰਦੇ ਹਨ। ਇਸਨੂੰ true ਕਰਨ ਨਾਲ ਐਲਾਨੇ ਸਹਿਯੋਗ ਅਨੁਸਾਰ ਚੋਣ ਛਣਦੀ ਹੈ।
 
-**Support metadata behavior guarantee ਨਹੀਂ ਹੈ।** Seed support ਦੱਸਣ ਵਾਲੇ endpoint ਨੂੰ reproducibility testing ਦੀ ਫਿਰ ਵੀ ਲੋੜ ਹੈ। Tool-capable endpoint ਨੂੰ schema validation ਅਤੇ application-level tests ਦੀ ਲੋੜ ਹੈ। Filter known incompatibilities ਨੂੰ candidate set ਵਿੱਚ ਆਉਣ ਤੋਂ ਰੋਕਦਾ ਹੈ।
+**ਸਹਿਯੋਗ ਬਾਰੇ ਜਾਣਕਾਰੀ ਵਿਹਾਰ ਦੀ ਗਾਰੰਟੀ ਨਹੀਂ।** seed ਸਹਿਯੋਗ ਦੱਸਣ ਵਾਲੇ endpoint ਦੀ ਵੀ ਦੁਹਰਾਈ ਜਾ ਸਕਣ ਵਾਲੀ ਜਾਂਚ ਲੋੜੀਂਦੀ ਹੈ। Tool ਵਰਤ ਸਕਣ ਵਾਲੇ endpoint ਲਈ schema ਦੀ ਜਾਂਚ ਅਤੇ application-ਪੱਧਰ ਦੇ ਟੈਸਟ ਵੀ ਚਾਹੀਦੇ ਹਨ। ਇਹ ਛਾਂਟ ਜਾਣੀਆਂ ਅਣਮਿਲਤਾਂ ਨੂੰ ਚੋਣ-ਸੂਚੀ ਵਿੱਚ ਆਉਣ ਤੋਂ ਰੋਕਦੀ ਹੈ।
 
 ## ਪ੍ਰੋਵਾਈਡਰਾਂ ਨੂੰ ਸੋਚ-ਸਮਝ ਕੇ ਨਿਰਧਾਰਤ ਕਰੋ
 
@@ -130,13 +130,13 @@ curl --fail --silent --show-error \
 }
 ```
 
-**Placeholder ਨੂੰ ਬਦਲੋ** model ਦੀ provider listing ਤੋਂ copy ਕੀਤੇ provider slug ਨਾਲ। ਆਪਣੀ real request ਵਿੱਚ report ਭੇਜੋ। ਇਹ template configuration review ਲਈ ਹੈ। Placeholder ਬਦਲੇ ਬਿਨਾਂ ਇਹ runnable request ਨਹੀਂ।
+**ਨਮੂਨੇ ਵਾਲਾ ਮੁੱਲ ਬਦਲੋ** model ਦੀ provider ਸੂਚੀ ਤੋਂ ਪੁਸ਼ਟੀ ਕੀਤਾ ਪ੍ਰੋਵਾਈਡਰ ਦਾ ਪਛਾਣ-ਕੋਡ ਲੈ ਕੇ। ਅਸਲ ਬੇਨਤੀ ਵਿੱਚ ਰਿਪੋਰਟ ਭੇਜੋ। ਮੁੱਲ ਬਦਲੇ ਬਿਨਾਂ ਇਹ ਖਾਕਾ ਚਲਾਉਣ ਯੋਗ ਬੇਨਤੀ ਨਹੀਂ।
 
-**`order`** preference ਤੈਅ ਕਰਦਾ ਹੈ। ਇਕੱਲਾ ਵਰਤਿਆਂ ਹੋਰ providers ਲਈ fallback enabled ਰਹਿੰਦਾ ਹੈ। **`allow_fallbacks: false`** ਨਾਲ routing listed providers ਤੱਕ ਸੀਮਤ ਹੁੰਦੀ ਹੈ। ਜਦੋਂ ਕੋਈ provider request satisfy ਨਾ ਕਰੇ ਜਾਂ available ਨਾ ਰਹੇ, request fail ਹੋਣ ਦੀ ਉਮੀਦ ਰੱਖੋ।
+**`order`** ਪਹਿਲ ਦੱਸਦਾ ਹੈ। ਇਕੱਲਾ ਹੋਣ ਉੱਤੇ ਹੋਰ providers ਵੱਲ fallback ਚਾਲੂ ਰਹਿੰਦਾ ਹੈ। **`allow_fallbacks: false`** ਜੋੜਨ ਨਾਲ routing ਸੂਚੀਬੱਧ providers ਤੱਕ ਰਹਿੰਦੀ ਹੈ। ਜੇ ਕੋਈ provider ਬੇਨਤੀ ਪੂਰੀ ਨਾ ਕਰ ਸਕੇ ਜਾਂ ਉਪਲਬਧ ਨਾ ਹੋਵੇ ਤਾਂ ਬੇਨਤੀ ਫੇਲ੍ਹ ਹੋ ਸਕਦੀ ਹੈ।
 
-**Endpoint variants ਵੱਲ ਧਿਆਨ ਦਿਓ।** Base provider slug documented matching rules ਅਨੁਸਾਰ ਕਈ variants ਨਾਲ match ਕਰਦਾ ਹੈ। ਖਾਸ service configuration test ਕਰਦੇ ਸਮੇਂ specific variant slug ਵਰਤੋ। ਹਰ response ਵਿੱਚ reported provider ਫਿਰ ਜਾਂਚੋ।
+**Endpoint ਦੇ ਰੂਪਾਂ ਵੱਲ ਧਿਆਨ ਦਿਓ।** ਦਸਤਾਵੇਜ਼ੀ ਮੇਲ-ਨਿਯਮਾਂ ਅਨੁਸਾਰ ਮੁੱਖ ਪ੍ਰੋਵਾਈਡਰ ਦਾ ਪਛਾਣ-ਕੋਡ ਕਈ ਰੂਪਾਂ ਨਾਲ ਮੇਲ ਖਾ ਸਕਦਾ ਹੈ। ਕਿਸੇ ਖਾਸ ਸੇਵਾ ਦੀ ਸੈਟਿੰਗ ਜਾਂਚਣ ਲਈ ਉਸ ਰੂਪ ਦਾ ਖਾਸ slug ਵਰਤੋ। ਹਰ ਜਵਾਬ ਵਿੱਚ ਦੱਸੇ provider ਦੀ ਮੁੜ ਜਾਂਚ ਕਰੋ।
 
-**`quantizations`** named formats ਦੀ allowlist ਹੈ, numerical minimum ਨਹੀਂ। **`"fp8"`** ਵਾਲਾ array matching FP8 endpoints ਚੁਣਦਾ ਹੈ। ਇਹ BF16 ਜਾਂ ਵੱਧ bits ਵਾਲੇ ਸਾਰੇ formats ਨੂੰ ਆਪਣੇ ਆਪ ਸ਼ਾਮਲ ਨਹੀਂ ਕਰਦਾ। ਪਹਿਲਾਂ original checkpoint compare ਕਰੋ, ਫਿਰ evaluation support ਕਰੇ ਤਾਂ filter ਲਗਾਓ।
+**`quantizations`** ਨਾਮ ਵਾਲੇ ਰੂਪਾਂ ਦੀ ਮਨਜ਼ੂਰ ਸੂਚੀ ਹੈ, ਘੱਟੋ-ਘੱਟ ਅੰਕੀ ਪੱਧਰ ਨਹੀਂ। **`"fp8"`** ਵਾਲੀ ਸੂਚੀ ਮੇਲ ਖਾਂਦੇ FP8 endpoints ਚੁਣਦੀ ਹੈ। ਇਸ ਨਾਲ BF16 ਜਾਂ ਵਧੇਰੇ bits ਵਾਲੇ ਸਾਰੇ ਰੂਪ ਆਪਣੇ ਆਪ ਸ਼ਾਮਲ ਨਹੀਂ ਹੁੰਦੇ। ਪਹਿਲਾਂ ਮੂਲ checkpoint ਨਾਲ ਤੁਲਨਾ ਕਰੋ, ਫਿਰ ਜਾਂਚ ਦੇ ਨਤੀਜੇ ਠੀਕ ਹੋਣ ਉੱਤੇ ਇਹ ਛਾਂਟ ਲਗਾਓ।
 
 ## ਗੁਣਵੱਤਾ-ਆਧਾਰਿਤ ਰਾਊਟਿੰਗ ਚਾਲੂ ਰੱਖੋ
 
@@ -153,17 +153,17 @@ curl --fail --silent --show-error \
 }
 ```
 
-**Auto Exacto** throughput, tool-call telemetry ਅਤੇ benchmarks ਵਰਤ ਕੇ ਘੱਟ performance ਵਾਲੇ providers ਨੂੰ ਹੇਠਾਂ ਕਰਦਾ ਹੈ। OpenRouter ਦੀ [ਮਾਰਚ 2026 ਦੀ ਘੋਸ਼ਣਾ](https://openrouter.ai/blog/announcements/auto-exacto/) GLM-5 tool-call errors ਵਿੱਚ 88% ਕਮੀ ਦੱਸਦੀ ਹੈ, ਲਗਭਗ 8% ਤੋਂ 1% ਤੱਕ। ਇਹ gpt-oss-120b ਲਈ 5.6% ਤੋਂ 3.5% ਦੀ ਤਬਦੀਲੀ ਵੀ ਦੱਸਦੀ ਹੈ।
+**Auto Exacto** ਕੰਮ ਦੀ ਰਫ਼ਤਾਰ, ਟੂਲ-ਕਾਲ ਦੇ ਅੰਕੜੇ ਅਤੇ benchmarks ਦੇ ਆਧਾਰ ਉੱਤੇ ਮਾੜੇ ਨਤੀਜੇ ਦੇਣ ਵਾਲੇ providers ਨੂੰ ਘੱਟ ਪਹਿਲ ਦਿੰਦਾ ਹੈ। OpenRouter ਦੀ [ਮਾਰਚ 2026 ਦੀ ਘੋਸ਼ਣਾ](https://openrouter.ai/blog/announcements/auto-exacto/) ਮੁਤਾਬਕ GLM-5 ਦੀਆਂ ਟੂਲ-ਕਾਲ ਗ਼ਲਤੀਆਂ ਲਗਭਗ 8% ਤੋਂ 1% ਹੋਏ, ਜੋ 88% ਕਮੀ ਹੈ। gpt-oss-120b ਲਈ 5.6% ਤੋਂ 3.5% ਹੋਣ ਦੀ ਗੱਲ ਵੀ ਕੀਤੀ ਗਈ ਹੈ।
 
-**ਇਹ provider ਵੱਲੋਂ report ਕੀਤੇ ਨਤੀਜੇ ਹਨ**, ਤੁਹਾਡੀ application ਲਈ promise ਨਹੀਂ। Tool-call validity JSON, names ਅਤੇ schemas ਮਾਪਦੀ ਹੈ। Syntactically valid call ਨੂੰ ਵੀ user task ਲਈ ਸਹੀ arguments ਅਤੇ action ਦੀ ਲੋੜ ਹੁੰਦੀ ਹੈ।
+**ਇਹ provider ਵੱਲੋਂ ਦੱਸੇ ਨਤੀਜੇ ਹਨ**, ਤੁਹਾਡੀ application ਲਈ ਵਾਅਦਾ ਨਹੀਂ। ਟੂਲ-ਕਾਲ ਦੀ ਵੈਧਤਾ JSON, ਨਾਂ ਅਤੇ schema ਮਾਪਦੀ ਹੈ। ਢਾਂਚੇ ਪੱਖੋਂ ਸਹੀ call ਵਿੱਚ ਵੀ ਵਰਤੋਂਕਾਰ ਦੇ ਕੰਮ ਲਈ ਠੀਕ ਜਾਣਕਾਰੀ ਅਤੇ ਕਦਮ ਚਾਹੀਦੇ ਹਨ।
 
-**Tools ਵਾਲੀਆਂ requests** ਨੂੰ model ਦੀ provider coverage ਕਾਫ਼ੀ ਹੋਣ ਉੱਤੇ default ਤੌਰ ਤੇ Auto Exacto ਮਿਲਦਾ ਹੈ। ਹੋਰ requests ਲਈ **`:exacto`** quality routing opt in ਕਰਦਾ ਹੈ। Current documentation summarization ਅਤੇ chat ਦੇ ਨਾਲ tool use ਲਈ ਵੀ quality routing support ਕਰਦੀ ਹੈ।
+**Tools ਵਾਲੀਆਂ ਬੇਨਤੀਆਂ** ਨੂੰ model ਕੋਲ ਕਾਫ਼ੀ provider ਸਹਿਯੋਗ ਹੋਣ ਉੱਤੇ ਆਮ ਤੌਰ ਉੱਤੇ Auto Exacto ਮਿਲਦਾ ਹੈ। ਹੋਰ ਬੇਨਤੀਆਂ ਵਿੱਚ **`:exacto`** ਜੋੜ ਕੇ ਗੁਣਵੱਤਾ-ਆਧਾਰਿਤ routing ਚਾਲੂ ਹੁੰਦੀ ਹੈ। ਮੌਜੂਦਾ ਦਸਤਾਵੇਜ਼ ਅਨੁਸਾਰ, tools ਤੋਂ ਬਿਨਾਂ ਸਾਰ ਲਿਖਣ ਅਤੇ ਗੱਲਬਾਤ ਲਈ ਵੀ ਇਹ ਮਿਲਦੀ ਹੈ।
 
-**`sort: "price"`**, **`:floor`** suffix ਅਤੇ account-level default price sort Auto Exacto opt out ਕਰਦੇ ਹਨ। Application settings ਅਤੇ account preferences ਇਕੱਠੇ check ਕਰੋ। Routing controls ਜੋੜਨ ਤੋਂ ਪਹਿਲਾਂ [Auto Exacto ਦਸਤਾਵੇਜ਼](https://openrouter.ai/docs/guides/routing/auto-exacto) ਪੜ੍ਹੋ।
+**`sort: "price"`**, **`:floor`** ਪਿਛੇਤਰ ਅਤੇ account ਦੀ ਸ਼ੁਰੂਆਤੀ ਕੀਮਤ-ਛਾਂਟ Auto Exacto ਨੂੰ ਬੰਦ ਕਰਦੇ ਹਨ। Application ਦੀਆਂ ਸੈਟਿੰਗਾਂ ਅਤੇ account ਦੀਆਂ ਤਰਜੀਹਾਂ ਇਕੱਠੀਆਂ ਵੇਖੋ। Routing ਦੇ ਕਈ ਨਿਯਮ ਜੋੜਨ ਤੋਂ ਪਹਿਲਾਂ [Auto Exacto ਦੀ ਜਾਣਕਾਰੀ](https://openrouter.ai/docs/guides/routing/auto-exacto) ਪੜ੍ਹੋ।
 
 ## ਕੰਮ ਦੇ ਭਾਰ ਦੀ ਲਾਗਤ ਕੱਢੋ
 
-**Input price ਇਕੱਲੀ** ਅਧੂਰੀ comparison ਹੈ। ਹੇਠਾਂ dollars per million tokens ਵਿੱਚ illustrative rates ਹਨ। ਇਹ arithmetic ਦਿਖਾਉਂਦੀਆਂ ਹਨ, current provider quotes ਨਹੀਂ।
+**ਸਿਰਫ਼ input ਦੀ ਕੀਮਤ** ਨਾਲ ਪੂਰੀ ਤੁਲਨਾ ਨਹੀਂ ਹੁੰਦੀ। ਹੇਠਾਂ ਹਰ ਦਸ ਲੱਖ tokens ਪਿੱਛੇ ਡਾਲਰਾਂ ਵਿੱਚ ਮਿਸਾਲੀ ਦਰਾਂ ਹਨ। ਇਹ ਹਿਸਾਬ ਸਮਝਾਉਂਦੀਆਂ ਹਨ, ਮੌਜੂਦਾ provider ਦੇ ਭਾਅ ਨਹੀਂ।
 
 | ਉਦਾਹਰਨ ਵਾਲਾ ਐਂਡਪੌਇੰਟ | ਇਨਪੁੱਟ ਦੀ ਕੀਮਤ | ਆਉਟਪੁੱਟ ਦੀ ਕੀਮਤ |
 |---|---:|---:|
@@ -181,15 +181,15 @@ A = $16.18 / 7 = $2.31
 B =  $3.84 / 7 = $0.55
 ```
 
-**ਇਸ mixture ਲਈ Endpoint A ਲਗਭਗ 4.2 ਗੁਣਾ ਮਹਿੰਗਾ ਹੈ**, ਭਾਵੇਂ input price ਘੱਟ ਹੈ। A ਦਾ 533-to-1 output/input ratio ਦੋ rates ਵਿਚਕਾਰ ratio ਹੈ, user ਦੇ total cost ਦਾ multiplier ਨਹੀਂ। ਵੱਖਰੀ input/output proportion comparison ਬਦਲ ਦਿੰਦੀ ਹੈ।
+**ਇਸ ਮਿਲਾਵਟ ਲਈ Endpoint A ਦਾ ਖ਼ਰਚ ਲਗਭਗ 4.2 ਗੁਣਾ ਹੈ**, ਭਾਵੇਂ input ਦੀ ਕੀਮਤ ਘੱਟ ਹੈ। A ਲਈ output ਅਤੇ input ਦਰਾਂ ਦਾ 533-ਤੋਂ-1 ਅਨੁਪਾਤ ਦੋ ਦਰਾਂ ਦੀ ਤੁਲਨਾ ਹੈ, ਵਰਤੋਂਕਾਰ ਦੇ ਕੁੱਲ ਖ਼ਰਚ ਦਾ ਗੁਣਕ ਨਹੀਂ। input ਅਤੇ output ਦੇ ਅਨੁਪਾਤ ਬਦਲਣ ਨਾਲ ਤੁਲਨਾ ਵੀ ਬਦਲੇਗੀ।
 
-**API pricing units comparison tables ਤੋਂ ਵੱਖਰੀਆਂ ਹਨ।** Endpoint API token prices per token ਦਿੰਦੀ ਹੈ। ਉੱਪਰਲੀਆਂ rates ਨਾਲ compare ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਇੱਕ million ਨਾਲ ਗੁਣਾ ਕਰੋ।
+**API ਦੀਆਂ ਕੀਮਤ ਇਕਾਈਆਂ ਤੁਲਨਾਤਮਕ ਸਾਰਣੀ ਤੋਂ ਵੱਖਰੀਆਂ ਹਨ।** Endpoint API ਹਰੇਕ token ਦੀ ਕੀਮਤ ਦਿੰਦੀ ਹੈ। ਉੱਪਰਲੀਆਂ ਦਰਾਂ ਨਾਲ ਤੁਲਨਾ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਇਸਨੂੰ ਦਸ ਲੱਖ ਨਾਲ ਗੁਣਾ ਕਰੋ।
 
-**Prompt caching** ਇੱਕ ਹੋਰ variable ਲਿਆਉਂਦੀ ਹੈ। Cached reads, cache writes ਅਤੇ uncached input ਨੂੰ provider billing rules ਅਨੁਸਾਰ ਵੱਖਰਾ account ਕਰੋ। Repeated text cache hit ਦੀ guarantee ਨਹੀਂ। [ਪ੍ਰੌਮਪਟ ਕੈਸ਼ਿੰਗ ਦਸਤਾਵੇਜ਼](https://openrouter.ai/docs/guides/best-practices/prompt-caching) ਵਿੱਚ reported cached-token counts ਅਤੇ costs ਵੇਖੋ।
+**ਪ੍ਰੌਮਪਟ ਨੂੰ cache ਵਿੱਚ ਸੰਭਾਲਣਾ** ਖ਼ਰਚ ਦਾ ਇੱਕ ਹੋਰ ਪੱਖ ਹੈ। Provider ਦੇ ਬਿਲ ਦੇ ਨਿਯਮਾਂ ਅਨੁਸਾਰ cache ਤੋਂ ਪੜ੍ਹੇ tokens, cache ਵਿੱਚ ਲਿਖੇ tokens ਅਤੇ ਬਿਨਾਂ cache ਵਾਲੇ input ਦਾ ਵੱਖਰਾ ਹਿਸਾਬ ਰੱਖੋ। ਇੱਕੋ ਲਿਖਤ ਮੁੜ ਭੇਜਣ ਨਾਲ ਪਹਿਲਾਂ ਸੰਭਾਲਿਆ ਲਿਖਤ ਮਿਲਣਾ ਪੱਕਾ ਨਹੀਂ ਹੁੰਦਾ। [ਪ੍ਰੌਮਪਟ ਨੂੰ cache ਵਿੱਚ ਸੰਭਾਲਣ ਦੀ ਜਾਣਕਾਰੀ](https://openrouter.ai/docs/guides/best-practices/prompt-caching) ਵਿੱਚ cache ਹੋਏ tokens ਅਤੇ ਖ਼ਰਚੇ ਵੇਖੋ।
 
-**Routing cache continuity ਨੂੰ ਪ੍ਰਭਾਵਿਤ ਕਰਦੀ ਹੈ।** OpenRouter caching ਲਈ sticky routing document ਕਰਦਾ ਹੈ, ਜਦਕਿ manual provider order ਨੂੰ priority ਮਿਲਦੀ ਹੈ। Auto Exacto providers ਨੂੰ reorder ਕਰਦਾ ਹੈ ਅਤੇ ਕਈ ਵਾਰ warm cache ਤੋੜਦਾ ਹੈ। Policy ਬਦਲਣ ਤੋਂ ਪਹਿਲਾਂ observed cache savings ਨੂੰ quality ਅਤੇ retry costs ਨਾਲ compare ਕਰੋ।
+**Routing cache ਦੇ ਲਗਾਤਾਰ ਵਰਤੋਂ ਨੂੰ ਅਸਰ ਕਰਦੀ ਹੈ।** OpenRouter cache ਲਈ ਇੱਕੋ provider ਵੱਲ ਟਿਕੇ ਰਹਿਣ ਦਾ ਵੇਰਵਾ ਦਿੰਦਾ ਹੈ, ਪਰ ਹੱਥੀਂ ਦਿੱਤਾ provider ਕ੍ਰਮ ਪਹਿਲਾਂ ਲਾਗੂ ਹੁੰਦਾ ਹੈ। Auto Exacto providers ਦਾ ਕ੍ਰਮ ਬਦਲ ਸਕਦਾ ਹੈ ਅਤੇ ਕਈ ਵਾਰ ਪਹਿਲਾਂ ਗਰਮ ਕੀਤੀ cache ਦਾ ਲਾਭ ਟੁੱਟ ਜਾਂਦਾ ਹੈ। ਨੀਤੀ ਬਦਲਣ ਤੋਂ ਪਹਿਲਾਂ cache ਦੀ ਬਚਤ ਦੀ ਤੁਲਨਾ ਗੁਣਵੱਤਾ ਅਤੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਦੇ ਖ਼ਰਚ ਨਾਲ ਕਰੋ।
 
-**Cost per accepted result** application ਦੀ useful metric ਹੈ। Total spend, retries ਅਤੇ failed attempts ਸਮੇਤ, acceptance criteria ਪੂਰੇ ਕਰਨ ਵਾਲੇ results ਨਾਲ divide ਕਰੋ। Applicable non-token charges ਵੱਖਰੇ ਸ਼ਾਮਲ ਕਰੋ। Low token rate repeatedly unsuccessful tasks ਦੀ ਭਰਪਾਈ ਨਹੀਂ ਕਰਦੀ।
+**ਸਵੀਕਾਰ ਕੀਤੇ ਨਤੀਜੇ ਪਿੱਛੇ ਖ਼ਰਚਾ** application ਲਈ ਲਾਭਦਾਇਕ ਮਾਪ ਹੈ। ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ਾਂ ਅਤੇ ਫੇਲ੍ਹ ਹੋਏ ਯਤਨਾਂ ਸਮੇਤ ਕੁੱਲ ਖ਼ਰਚ ਨੂੰ ਕਬੂਲੀਅਤ ਦੀਆਂ ਸ਼ਰਤਾਂ ਪੂਰੀਆਂ ਕਰਨ ਵਾਲੇ ਨਤੀਜਿਆਂ ਦੀ ਗਿਣਤੀ ਨਾਲ ਵੰਡੋ। Tokens ਤੋਂ ਇਲਾਵਾ ਹੋਰ ਲਾਗੂ ਖ਼ਰਚ ਵੱਖਰੇ ਜੋੜੋ। ਘੱਟ token ਦਰ ਵਾਰ-ਵਾਰ ਨਾਕਾਮ ਕੰਮਾਂ ਦਾ ਖ਼ਰਚ ਪੂਰਾ ਨਹੀਂ ਕਰਦੀ।
 
 ## ਅਸੰਗਤ ਜਵਾਬ ਦੀ ਜਾਂਚ ਕਰੋ
 
@@ -202,26 +202,26 @@ B =  $3.84 / 7 = $0.55
 | **ਅਣਉਮੀਦ ਖਰਚ** | ਆਉਟਪੁੱਟ ਦੀ ਮਾਤਰਾ, ਕੈਸ਼ ਤੋਂ ਪੜ੍ਹਨਾ, ਮੁੜ ਕੋਸ਼ਿਸ਼ਾਂ, ਪ੍ਰੋਵਾਈਡਰ ਵਿੱਚ ਬਦਲਾਅ |
 | **ਕੋਈ ਯੋਗ ਪ੍ਰੋਵਾਈਡਰ ਨਹੀਂ** | ਟਕਰਾਉਂਦੀਆਂ ਹੱਦਾਂ, ਮਨਜ਼ੂਰ-ਸੂਚੀਆਂ ਅਤੇ ਵਿਕਲਪੀ ਪ੍ਰੋਵਾਈਡਰ ਦੀਆਂ ਪਾਬੰਦੀਆਂ |
 
-**Response ਨਾਲ ਮਿਲਿਆ generation ID ਸੰਭਾਲੋ।** OpenRouter ਦੀ [ਜਨਰੇਸ਼ਨ ਮੈਟਾਡੇਟਾ API](https://openrouter.ai/docs/api/api-reference/generations/get-request-&-usage-metadata-for-a-generation) provider identity, usage, cost ਅਤੇ finish information ਦਿੰਦੀ ਹੈ। Session ID related work group ਕਰਦੀ ਹੈ, ਪਰ single request lookup ਲਈ generation ID ਦੀ ਥਾਂ ਨਹੀਂ ਲੈਂਦੀ।
+**ਜਵਾਬ ਨਾਲ ਮਿਲਿਆ generation ID ਸੰਭਾਲੋ।** OpenRouter ਦੀ [ਜਵਾਬ-ਤਿਆਰੀ ਦੇ ਵੇਰਵਿਆਂ ਵਾਲੀ API](https://openrouter.ai/docs/api/api-reference/generations/get-request-&-usage-metadata-for-a-generation) ਸੇਵਾ ਦੇਣ ਵਾਲੇ ਦੀ ਪਛਾਣ, ਵਰਤੋਂ, ਖ਼ਰਚ ਅਤੇ ਮੁਕੰਮਲ ਹੋਣ ਦੀ ਜਾਣਕਾਰੀ ਦਿੰਦੀ ਹੈ। Session ID ਸਬੰਧਤ ਕੰਮ ਜੋੜਦੀ ਹੈ, ਪਰ ਇੱਕ ਬੇਨਤੀ ਲੱਭਣ ਲਈ generation ID ਦੀ ਥਾਂ ਨਹੀਂ ਲੈਂਦੀ।
 
-**Generation ID ਦੇ ਨਾਲ request save ਕਰੋ।** Model, provider preferences, requested parameters, timestamp ਅਤੇ response usage ਰੱਖੋ। Routing, prices ਜਾਂ endpoint metadata ਬਦਲਣ ਉੱਤੇ ਬਾਅਦ ਦੀ quality ਜਾਂ cost comparison reproducible ਰਹੇਗੀ।
+**generation ID ਨਾਲ ਬੇਨਤੀ ਵੀ ਸੰਭਾਲੋ।** Model, provider ਦੀਆਂ ਤਰਜੀਹਾਂ, ਮੰਗੇ parameters, ਸਮਾਂ ਅਤੇ ਜਵਾਬ ਦੀ ਵਰਤੋਂ ਦਾ ਵੇਰਵਾ ਇਕੱਠਾ ਰੱਖੋ। Routing, ਕੀਮਤ ਜਾਂ endpoint ਦੀ ਜਾਣਕਾਰੀ ਬਦਲਣ ਪਿੱਛੋਂ ਵੀ ਗੁਣਵੱਤਾ ਅਤੇ ਖ਼ਰਚ ਦੀ ਤੁਲਨਾ ਦੁਹਰਾਈ ਜਾ ਸਕੇਗੀ।
 
-**Matching conditions ਹੇਠ endpoints compare ਕਰੋ।** ਇੱਕੋ prompt, tools, reasoning settings ਅਤੇ token budget ਵਰਤੋ। ਕਈ representative tasks ਉੱਤੇ repeat ਕਰੋ। Incomplete responses, invalid tool calls ਅਤੇ wrong answers ਨੂੰ ਇੱਕ unexplained quality score ਵਿੱਚ ਨਾ ਮਿਲਾਓ।
+**ਇੱਕੋ ਜਿਹੀਆਂ ਹਾਲਤਾਂ ਵਿੱਚ endpoints ਦੀ ਤੁਲਨਾ ਕਰੋ।** ਇੱਕੋ prompt, tools, ਤਰਕ ਦੀਆਂ ਸੈਟਿੰਗਾਂ ਅਤੇ token ਹੱਦ ਵਰਤੋ। ਅਸਲ ਵਰਤੋਂ ਨਾਲ ਮਿਲਦੇ ਕਈ ਕੰਮਾਂ ਉੱਤੇ ਮੁੜ ਜਾਂਚੋ। ਅਧੂਰੇ ਜਵਾਬਾਂ, ਗ਼ਲਤ ਟੂਲ-ਕਾਲਾਂ ਅਤੇ ਗ਼ਲਤ ਉੱਤਰਾਂ ਨੂੰ ਬਿਨਾਂ ਵਿਆਖਿਆ ਇੱਕੋ ਗੁਣਵੱਤਾ ਅੰਕ ਵਿੱਚ ਨਾ ਜੋੜੋ।
 
-**Benchmark uncertainty ਮਹੱਤਵ ਰੱਖਦੀ ਹੈ।** Epoch AI ਦੀ [ਬੈਂਚਮਾਰਕ ਵਿਸ਼ਲੇਸ਼ਣ](https://epoch.ai/gradient-updates/why-benchmarking-is-hard) implementations, sampling ਅਤੇ agent scaffolds ਤੋਂ variation ਦੱਸਦੀ ਹੈ। ਇੱਕ disappointing answer persistent provider defect ਜਾਂ ਉਸਦੀ cause ਸਾਬਤ ਨਹੀਂ ਕਰਦਾ।
+**Benchmark ਦੇ ਨਤੀਜਿਆਂ ਵਿੱਚ ਅਨਿਸ਼ਚਿਤਤਾ ਹੁੰਦੀ ਹੈ।** Epoch AI ਦਾ [benchmark ਵਿਸ਼ਲੇਸ਼ਣ](https://epoch.ai/gradient-updates/why-benchmarking-is-hard) ਦੱਸਦਾ ਹੈ ਕਿ implementation, ਨਮੂਨਾ ਚੋਣ ਅਤੇ agent ਦੀ ਬਣਤਰ ਕਾਰਨ ਨਤੀਜੇ ਬਦਲ ਸਕਦੇ ਹਨ। ਇੱਕ ਨਿਰਾਸ਼ਾਜਨਕ ਜਵਾਬ ਸਥਾਈ provider ਖ਼ਾਮੀ ਜਾਂ ਉਸਦਾ ਕਾਰਨ ਸਾਬਤ ਨਹੀਂ ਕਰਦਾ।
 
 ## ਐਂਡਪੌਇੰਟ ਰਾਊਟਿੰਗ ਬਾਰੇ ਕਦਮ-ਦਰ-ਕਦਮ ਜਾਣਕਾਰੀ
 
 {{< youtube id="ZsnFX5mEJ4s" enable="true" title="OpenRouter endpoint routing, precision, and pricing" >}}
 
-**ਹੋਰ ਵੇਖੋ:** [OpenRouter endpoint ਦੀ ਗੁਣਵੱਤਾ ਅਤੇ routing ਬਾਰੇ ਚਰਚਾ](https://www.youtube.com/watch?v=ZsnFX5mEJ4s)। Specific prices, limits ਜਾਂ provider comparisons ਲਾਗੂ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ endpoint listings ਫਿਰ check ਕਰੋ।
+**ਹੋਰ ਵੇਖਣ ਲਈ:** [OpenRouter ਦੀ ਸੇਵਾ ਦੇ endpoint ਦੀ ਗੁਣਵੱਤਾ ਅਤੇ routing ਬਾਰੇ ਗੱਲਬਾਤ](https://www.youtube.com/watch?v=ZsnFX5mEJ4s)। ਖਾਸ ਕੀਮਤਾਂ, ਹੱਦਾਂ ਜਾਂ providers ਦੀ ਤੁਲਨਾ ਲਾਗੂ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ endpoints ਦੀਆਂ ਸੂਚੀਆਂ ਮੁੜ ਵੇਖੋ।
 
 ## ਅਗਲੇ ਕਦਮ
 
 1. **ਇੱਕ model ਦੇ endpoints inspect ਕਰੋ** ਅਤੇ ਆਪਣੇ workload ਲਈ relevant limits record ਕਰੋ।
-2. **Routing policy ਚੁਣੋ** ਜਿਸ ਵਿੱਚ explicit parameter requirements ਅਤੇ fallback behavior ਹੋਵੇ।
-3. **Representative tasks test ਕਰੋ** candidate endpoints ਅਤੇ quality routing ਦੇ ਖ਼ਿਲਾਫ਼।
-4. **Accepted-result cost record ਕਰੋ** latency, cache usage ਅਤੇ failure categories ਦੇ ਨਾਲ।
-5. **Changes ਤੋਂ ਬਾਅਦ ਫਿਰ check ਕਰੋ** model versions, serving behavior ਜਾਂ provider prices ਵਿੱਚ।
+2. **Routing ਦੀ ਨੀਤੀ ਚੁਣੋ**, ਜਿਸ ਵਿੱਚ parameters ਦੀਆਂ ਸ਼ਰਤਾਂ ਅਤੇ fallback ਦਾ ਵਿਹਾਰ ਸਪਸ਼ਟ ਹੋਵੇ।
+3. **ਅਸਲ ਵਰਤੋਂ ਨਾਲ ਮਿਲਦੇ ਕੰਮ ਜਾਂਚੋ** ਸੰਭਾਵੀ endpoints ਅਤੇ ਗੁਣਵੱਤਾ-ਆਧਾਰਿਤ routing ਨਾਲ।
+4. **ਸਵੀਕਾਰ ਕੀਤੇ ਨਤੀਜੇ ਪਿੱਛੇ ਖ਼ਰਚ ਲਿਖੋ**, ਨਾਲੇ ਦੇਰੀ, cache ਦੀ ਵਰਤੋਂ ਅਤੇ ਨਾਕਾਮੀ ਦੀਆਂ ਕਿਸਮਾਂ ਵੀ।
+5. **ਬਦਲਾਅ ਪਿੱਛੋਂ ਮੁੜ ਜਾਂਚੋ**, ਜਿਵੇਂ model ਦਾ ਰੂਪ, ਸੇਵਾ ਦਾ ਵਿਹਾਰ ਜਾਂ provider ਦੀ ਕੀਮਤ ਬਦਲੇ।
 
-ਵਿਆਪਕ AI fundamentals ਲਈ [AI ਦੇ ਬੁਨਿਆਦੀ ਸੰਕਲਪ](/secai-plus/basic-ai-concepts/) ਪੜ੍ਹੋ। Agent permissions ਅਤੇ validation controls ਲਈ [AI ਸਿਸਟਮਾਂ ਦੀ ਸੁਰੱਖਿਆ](/secai-plus/securing-ai-systems/) ਪੜ੍ਹੋ।
+**AI ਦੇ ਹੋਰ ਬੁਨਿਆਦੀ ਸੰਕਲਪਾਂ ਲਈ**, [AI ਦੇ ਬੁਨਿਆਦੀ ਸੰਕਲਪ](/secai-plus/basic-ai-concepts/) ਪੜ੍ਹੋ। Agent ਦੀਆਂ ਇਜਾਜ਼ਤਾਂ ਅਤੇ ਜਾਂਚ ਦੇ ਨਿਯੰਤਰਣਾਂ ਲਈ [AI ਸਿਸਟਮਾਂ ਦੀ ਸੁਰੱਖਿਆ](/secai-plus/securing-ai-systems/) ਪੜ੍ਹੋ।

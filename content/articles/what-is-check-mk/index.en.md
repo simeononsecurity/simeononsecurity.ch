@@ -98,5 +98,3 @@ Take your monitoring efforts to the next level with CheckMK and experience the b
 6. [Google Cloud Platform (GCP)](https://cloud.google.com)
 7. [General Data Protection Regulation (GDPR)](https://gdpr.eu)
 8. [Payment Card Industry Data Security Standard (PCI DSS)](https://pcisecuritystandards.org)
-
-lastmod: 2026-10-11

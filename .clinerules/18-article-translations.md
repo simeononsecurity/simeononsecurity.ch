@@ -386,11 +386,16 @@
   `Chocolatey`, `Puppet`, `Chef`, `Ansible`, and `DoD STIG` wherever present.
   The strict checker detects missing canonical tags in this context.
   Translate reader-facing `description`, `caption`, and `alt` values in shortcode
-  arguments. Preserve official video titles, IDs, and other fixed parameters.
+  arguments, plus author-written `title` labels. Preserve official video titles,
+  IDs, argument keys, and fixed parameter values.
   The leakage checker treats an unchanged multiword shortcode description,
-  caption, or alt value as a blocking English fallback; inspect other translated
-  values against their source because exact-copy checks do not detect every
-  incomplete translation.
+  caption, or alt value as a blocking English fallback. Compare translated titles
+  and other reader-facing values against the source to catch partial carryover.
+  When the source uses `youtube enable="true"`, preserve the literal key and
+  value in every locale. Render the edited shortcodes with
+  `privacy.youtube.disable = true`. Check the expected player ID, localized
+  accessible title, and matching VideoObject name. Hugo rejects translated
+  keys containing characters it interprets as positional arguments.
   Review `high_confidence_english_title` and `english_dominant_title_review`
   separately. The strict gate blocks clear English title fallbacks. The `VS Code`
   product name is not a comparison. Comparator matches remain in the manual-review queue because
