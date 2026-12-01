@@ -1984,6 +1984,31 @@ class FencedProseTests(unittest.TestCase):
             },
         )
 
+    def test_copied_tag_list_flags_reviewed_descriptors_but_not_acronyms(self):
+        source = {
+            "tags": [
+                "Zero Trust", "Network Security", "Cloud Security",
+                "Authentication", "HIPAA", "GDPR", "PCI DSS",
+            ],
+        }
+        self.assertEqual(
+            copied_generic_english_taxonomy(source, source, "pt"),
+            {"tags": ["Cloud Security", "Network Security"]},
+        )
+        localized = {
+            "tags": [
+                "Zero Trust", "Segurança de rede", "Segurança na nuvem",
+                "Autenticação", "HIPAA", "GDPR", "PCI DSS",
+            ],
+        }
+        self.assertEqual(copied_generic_english_taxonomy(source, localized, "pt"), {})
+
+    def test_copied_tag_list_requires_two_distinct_reviewed_descriptors(self):
+        source = {"tags": ["Raspberry Pi", "Network Security", "Network Security", "PCI DSS"]}
+        self.assertEqual(copied_generic_english_taxonomy(source, source, "it"), {})
+        source = {"tags": ["Visual Studio", "VS Code", "IntelliSense"]}
+        self.assertEqual(copied_generic_english_taxonomy(source, source, "it"), {})
+
     def test_cloud_computing_is_an_accepted_taxonomy_loanword_in_de_it_ro(self):
         self.assertEqual(
             copied_generic_english_taxonomy(

@@ -88,6 +88,29 @@ GENERIC_ENGLISH_TAXONOMY_LABELS = {
     "python interpreter",
     "python security documentation",
 }
+GENERIC_ENGLISH_TAGS_IN_COPIED_LISTS = {
+    "asymmetric encryption",
+    "cloud security",
+    "data protection",
+    "data storage and handling",
+    "incident response",
+    "information security",
+    "network security",
+    "password protection",
+    "professional development",
+    "remote employees",
+    "risk assessment",
+    "risk management",
+    "security awareness",
+    "security breaches",
+    "security posture",
+    "sensitive data",
+    "symmetric encryption",
+    "user experience",
+    "vulnerability assessment",
+    "web application security",
+    "web development guidelines",
+}
 GENERIC_ENGLISH_TECHNICAL_TERMS = {
     "gps wardriving", "hardware controller", "multi-gigabit", "open source security platform",
     "use prepared statements", "incident response", "best practices", "supply chain",
@@ -514,7 +537,7 @@ def copied_generic_english_taxonomy(
     """Find unchanged generic English genre/tag values that must be localized."""
     copied = copied_english_taxonomy(source, target)
     accepted_loanwords = LOCALE_ACCEPTED_TAXONOMY_LOANWORDS.get(locale, set())
-    return {
+    generic = {
         key: [
             value for value in values
             if normalize(value) in GENERIC_ENGLISH_TAXONOMY_LABELS
@@ -527,6 +550,17 @@ def copied_generic_english_taxonomy(
             for value in values
         )
     }
+    source_tags = source.get("tags")
+    if isinstance(source_tags, list) and source_tags == target.get("tags"):
+        evidence = {
+            normalize(value): value for value in source_tags
+            if isinstance(value, str)
+            and normalize(value) in GENERIC_ENGLISH_TAGS_IN_COPIED_LISTS
+            and normalize(value) not in accepted_loanwords
+        }
+        if len(evidence) >= 2:
+            generic["tags"] = sorted(set(generic.get("tags", [])).union(evidence.values()))
+    return generic
 
 
 CHOCOLATEY_CANONICAL_TAGS = frozenset({"Chocolatey", "Puppet", "Chef", "Ansible", "DoD STIG"})

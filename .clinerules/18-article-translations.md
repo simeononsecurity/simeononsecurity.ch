@@ -154,6 +154,10 @@
   A clean strict fallback scan still does not approve taxonomy: compare every
   tag and genre against the source, translate generic English values, preserve
   canonical product names and acronyms, and verify order and count before review.
+- The strict checker also flags a complete source-identical tag array when it
+  contains two or more distinct reviewed English descriptors. Localize the
+  generic tags, preserve canonical names and acronyms, and rerun the strict
+  checker on the exact candidate before review.
 - Matching taxonomy counts do not prove meaning. Compare each translated `genre`
   and `tag` with its exact English source value; do not substitute categories
   borrowed from another article or topic.
