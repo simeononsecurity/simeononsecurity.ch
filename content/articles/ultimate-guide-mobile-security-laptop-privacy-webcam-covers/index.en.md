@@ -130,4 +130,3 @@ ______
 3. [How to Choose the Right Laptop Privacy Screen](https://www.lifewire.com/choose-the-right-privacy-filter-2377503)
 4. [Webcam Cover Installation Guide](https://www.howtogeek.com/361415/how-to-secure-your-laptop-from-prying-eyes-with-a-webcam-cover/)
 5. [Guide to USB Drive Encryption](https://www.varonis.com/blog/usb-drive-encryption-guide/)
-lastmod: 2026-10-11
