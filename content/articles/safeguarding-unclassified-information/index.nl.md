@@ -1,7 +1,7 @@
 ---
 title: "De waarheid over niet-gerubriceerde informatie: Kenmerken, beveiliging en regelgeving"
 date: 2023-06-10
-lastmod: 2026-11-13
+lastmod: 2026-12-01
 toc: true
 draft: false
 description: "Ontdek de ware aard van niet-gerubriceerde informatie, de belangrijkste kenmerken, beschermingsmaatregelen en relevante regelgeving voor effectieve bescherming."
@@ -60,7 +60,7 @@ Hoewel **ongerubriceerde informatie** niet hetzelfde beschermingsniveau nodig he
 
 **3. Training van werknemers**: Voer regelmatig **trainingen en bewustwordingsprogramma's** uit om werknemers te informeren over het belang van het beschermen van niet-gerubriceerde informatie. Dit omvat de beste praktijken voor het veilig behandelen, opslaan en delen van informatie.
 
-**4. Respons bij incidenten**: Ontwikkel en onderhoud een **incident response plan** om inbreuken of incidenten met niet-gerubriceerde informatie direct aan te pakken. Dit plan moet de stappen beschrijven die genomen moeten worden in geval van **onbevoegde toegang**, **verlies** of **openbaring** van gevoelige informatie.
+**4. Respons bij incidenten**: Ontwikkel en onderhoud een **incidentresponsplan** om inbreuken of incidenten met niet-gerubriceerde informatie direct aan te pakken. Dit plan moet de stappen beschrijven die genomen moeten worden in geval van **onbevoegde toegang**, **verlies** of **openbaring** van gevoelige informatie.
 
 **5. Fysieke beveiliging**: Zorg ervoor dat er **fysieke veiligheidsmaatregelen** zijn getroffen om fysieke documenten, opslagapparaten of apparatuur met niet-gerubriceerde gegevens te beschermen. Dit kan onder meer bestaan uit **gesloten kasten**, **veilige serverruimtes** of **bewakingssystemen**.
 
