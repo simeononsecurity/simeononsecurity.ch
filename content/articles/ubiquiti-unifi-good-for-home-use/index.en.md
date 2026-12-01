@@ -69,5 +69,3 @@ In a world where connectivity is crucial, Ubiquiti UniFi offers a robust foundat
 1. [Ubiquiti UniFi Official Website](https://www.ui.com/)
 2. [Ubiquiti Community](https://community.ui.com/)
 3. [Federal Communications Commission (FCC)](https://www.fcc.gov/)
-
-lastmod: 2026-10-11
