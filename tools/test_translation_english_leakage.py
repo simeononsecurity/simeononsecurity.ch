@@ -3026,6 +3026,44 @@ class FencedProseTests(unittest.TestCase):
                     [f"GPU and context planning guide => GPU and context planning guide => {url}"],
                 )
 
+    def test_internal_link_gate_preserves_formatted_fixed_names_on_matching_routes(self):
+        titles = {
+            "ansible-for-beginners": ("Ansible", "Ansible für Einsteiger"),
+            "learning-powershell-scripting-for-beginners": ("PowerShell", "PowerShell-Skripte für Einsteiger"),
+            "secure-coding-standards-for-python": ("Python", "Sichere Programmierung mit Python"),
+        }
+        with TemporaryDirectory() as temporary_directory:
+            articles = Path(temporary_directory)
+            source_links = []
+            expected = []
+            for slug, (brand, title) in titles.items():
+                sibling = articles / slug
+                sibling.mkdir()
+                (sibling / "index.de.md").write_text(f"---\ntitle: {title}\n---\n", encoding="utf-8")
+                url = f"/articles/{slug}/"
+                source_links.append(f"[**{brand}**]({url})\n\n[{brand} guide]({url})")
+                expected.append(f"{brand} guide => {brand} guide => {url}")
+
+            text = "\n\n".join(source_links)
+            with patch("check_translation_english_leakage.ARTICLES", articles):
+                self.assertEqual(copied_english_internal_link_labels(text, text, "de"), expected)
+
+    def test_german_setup_loanword_preserves_localized_link_but_flags_copied_label(self):
+        slug = "the-ideal-ubiquiti-unifi-networking-setup-both-simple-and-advanced"
+        url = f"/articles/{slug}/"
+        source = f"[the Ultimate Ubiquiti Unifi Setup]({url})"
+        localized = f"[ultimativen Ubiquiti-Unifi-Setup]({url})"
+        with TemporaryDirectory() as temporary_directory:
+            articles = Path(temporary_directory)
+            sibling = articles / slug
+            sibling.mkdir()
+            (sibling / "index.de.md").write_text(
+                "---\ntitle: Das ideale UniFi-Netzwerk\n---\n", encoding="utf-8"
+            )
+            with patch("check_translation_english_leakage.ARTICLES", articles):
+                self.assertEqual(copied_english_internal_link_labels(source, localized, "de"), [])
+                self.assertEqual(len(copied_english_internal_link_labels(source, source, "de")), 1)
+
     def test_internal_link_gate_preserves_the_startmail_brand_label(self):
         url = "https://simeononsecurity.com/articles/secure-email-service-startmail/"
         text = f"[StartMail]({url})\n\n[StartMail review]({url})"
