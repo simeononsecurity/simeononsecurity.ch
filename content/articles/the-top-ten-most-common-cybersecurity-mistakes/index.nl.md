@@ -1,7 +1,7 @@
 ---
 title: "10 veelvoorkomende cyberbeveiligingsfouten en hoe ze te vermijden"
 date: 2023-03-09
-lastmod: 2026-11-15
+lastmod: 2026-12-01
 toc: true
 draft: false
 description: "Leer hoe u uzelf kunt beschermen tegen cyberdreigingen door deze 10 veelvoorkomende cyberbeveiligingsfouten te vermijden."
@@ -109,7 +109,7 @@ ____
 
 ## Conclusie
 
-Cybersecurity is een kritieke kwestie in het huidige digitale tijdperk, en het is belangrijk om stappen te ondernemen om uw persoonlijke informatie en apparaten te beschermen tegen cyberdreigingen. Door deze veelgemaakte cyberbeveiligingsfouten te vermijden en best practices voor online beveiliging te volgen, kunt u het risico om slachtoffer te worden van cybercriminaliteit verkleinen. Gebruik sterke wachtwoorden, wees op uw hoede voor phishing-zwendel, vermijd onbeveiligd openbaar Wi-Fi, houd uw software up-to-date, gebruik antivirussoftware, wees voorzichtig met wat u deelt op sociale media, maak regelmatig een back-up van uw gegevens, vermijd het gebruik van openbare computers voor gevoelige taken, let op beveiligingswaarschuwingen en wees voorzichtig bij het gebruik van openbare oplaadpunten.
+Cybersecurity is een kritieke kwestie in het huidige digitale tijdperk, en het is belangrijk om stappen te ondernemen om uw persoonlijke informatie en apparaten te beschermen tegen cyberdreigingen. Door deze veelgemaakte cyberbeveiligingsfouten te vermijden en aanbevolen werkwijzen voor online beveiliging te volgen, kunt u het risico om slachtoffer te worden van cybercriminaliteit verkleinen. Gebruik sterke wachtwoorden, wees op uw hoede voor phishing-zwendel, vermijd onbeveiligd openbaar Wi-Fi, houd uw software up-to-date, gebruik antivirussoftware, wees voorzichtig met wat u deelt op sociale media, maak regelmatig een back-up van uw gegevens, vermijd het gebruik van openbare computers voor gevoelige taken, let op beveiligingswaarschuwingen en wees voorzichtig bij het gebruik van openbare oplaadpunten.
 
 ## Referenties
 
