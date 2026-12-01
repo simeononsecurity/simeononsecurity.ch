@@ -121,4 +121,3 @@ ______
 14. [Fluke Networks CableIQ](https://amzn.to/3rI2zxz)
 
 As IT professionals continue to play a pivotal role in shaping the digital landscape, equipping themselves with the right tools and gadgets ensures they're always prepared to meet the challenges of the modern IT world.
-lastmod: 2026-10-11
