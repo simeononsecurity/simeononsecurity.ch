@@ -64,5 +64,3 @@ ______
 
 1. [NIST - IoT Security](https://www.nist.gov/topics/internet-things-iot)
 2. [ISO/IEC 27400:2022 - IoT Security and Privacy Guidelines](https://www.iso.org/standard/44373.html)
-
-lastmod: 2026-10-11
