@@ -82,5 +82,3 @@ ___________________________
 2. Zorin OS - Official Website: [https://zorinos.com/](https://zorinos.com/)
 3. Manjaro - Official Website: [https://manjaro.org/](https://manjaro.org/)
 4. SteamOS - Official Website: [https://store.steampowered.com/steamos/](https://store.steampowered.com/steamos/)
-
-lastmod: 2026-10-11
