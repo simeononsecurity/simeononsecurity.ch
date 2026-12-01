@@ -89,4 +89,3 @@ As we work through a landscape marked by burgeoning digital interactions, the GD
 2. [European Data Protection Board](https://edpb.europa.eu/)
 3. [Information Commissioner's Office (UK)](https://ico.org.uk/)
 4. [GDPR Compliance Guide](https://www.privacyshield.gov/EU-US-Framework)
-lastmod: 2026-10-11
