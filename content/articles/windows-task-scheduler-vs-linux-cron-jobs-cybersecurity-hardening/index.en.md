@@ -100,4 +100,3 @@ However, you need to emphasize that a comprehensive security strategy should enc
 3. [Local Security Policy](https://learn.microsoft.com/en-us/windows/security/threat-protection/security-policy-settings/how-to-configure-security-policy-settings)
 
 4. [Principle of Least Privilege](https://csrc.nist.gov/glossary/term/least_privilege)
-lastmod: 2026-10-11
