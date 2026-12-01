@@ -47,7 +47,7 @@ tags:
 - ネットワーク技術者
 - 技術資格の向上
 cover: /img/cover/the-ultimate-guide-to-network-certifications.webp
-lastmod: 2026-10-08
+lastmod: 2026-11-30
 ---
 
 ネットワーク認定資格の究極ガイド
@@ -123,7 +123,7 @@ lastmod: 2026-10-08
 業界で注目される主要なネットワーク認定
 ------------------------------------------
 
-{{< figure src="preparing-for-network-certification-exams.webp" alt="Illustration: Preparing for Network Certification Exams" >}}
+{{< figure src="preparing-for-network-certification-exams.webp" alt="イラスト：ネットワーク認定試験の準備" >}}
 
 ### Cisco Certified Network Associate (CCNA)
 
@@ -186,7 +186,7 @@ JNCIA認定について知っておくべき主なポイントは以下の通り
 ネットワーク認定によるキャリア機会
 ------------------------------------------------
 
-{{< figure src="microsoft-certified-azure-administrator-associate.webp" alt="Illustration: Microsoft Certified: Azure Administrator Associate" >}}
+{{< figure src="microsoft-certified-azure-administrator-associate.webp" alt="イラスト：Microsoft Certified: Azure Administrator Associate 認定資格" >}}
 
 ### ネットワーク管理者
 
@@ -265,7 +265,7 @@ JNCIA認定について知っておくべき主なポイントは以下の通り
 * WPA2やWPA3などの異なる**ワイヤレス暗号化**方式を理解し、データの機密性を確保するために実装方法を習得する。
 * 不正アクセスを検知・防止するための**ワイヤレス侵入検知システム**（WIDS）および**ワイヤレス侵入防止システム**（WIPS）に精通する。
 * **ワイヤレスネットワーク設計の原則**を学び、ネットワークの性能とカバレッジを最適化する方法を理解する。
-* ワイヤレスネットワークの問題解決や接続障害のトラブルシューティングスキルを身につける。
+* ワイヤレスネットワークの問題解決や接続障害の**トラブルシューティング**スキルを身につける。
 
 > **ヒント:** 定期的に**ワイヤレスネットワークセキュリティ**のワークショップやカンファレンスに参加し、知識を広げ業界の専門家と交流しましょう。
 
@@ -278,7 +278,7 @@ JNCIA認定について知っておくべき主なポイントは以下の通り
 ネットワーク認定試験成功のためのヒント
 ------------------------------------------
 
-{{< figure src="cloud-network-architect.webp" alt="Illustration: Cloud Network Architect" >}}
+{{< figure src="cloud-network-architect.webp" alt="イラスト：クラウドネットワークアーキテクト" >}}
 
 ### 学習計画を立てる
 

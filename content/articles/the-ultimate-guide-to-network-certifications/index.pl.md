@@ -47,7 +47,7 @@ tags:
 - Technik sieciowy
 - Rozwój kwalifikacji technologicznych
 cover: /img/cover/the-ultimate-guide-to-network-certifications.webp
-lastmod: 2026-10-08
+lastmod: 2026-11-30
 ---
 
 Kompletny przewodnik po certyfikatach sieciowych
@@ -123,7 +123,7 @@ Stosując się do tych wskazówek, możesz usprawnić przygotowania do egzaminó
 Najważniejsze certyfikaty sieciowe w branży
 ------------------------------------------
 
-{{< figure src="preparing-for-network-certification-exams.webp" alt="Illustration: Preparing for Network Certification Exams" >}}
+{{< figure src="preparing-for-network-certification-exams.webp" alt="Ilustracja: przygotowanie do egzaminów certyfikacyjnych z sieci" >}}
 
 ### Cisco Certified Network Associate (CCNA)
 
@@ -186,7 +186,7 @@ Jako ekspert ds. cyberbezpieczeństwa, certyfikat Microsoft Certified: Azure Adm
 Możliwości kariery z certyfikatami sieciowymi
 ------------------------------------------------
 
-{{< figure src="microsoft-certified-azure-administrator-associate.webp" alt="Illustration: Microsoft Certified: Azure Administrator Associate" >}}
+{{< figure src="microsoft-certified-azure-administrator-associate.webp" alt="Ilustracja: certyfikat Microsoft Certified: Azure Administrator Associate" >}}
 
 ### Administrator sieci
 
@@ -278,7 +278,7 @@ Jako ekspert ds. cyberbezpieczeństwa, rola Architekta Sieci w Chmurze jest kluc
 Wskazówki dotyczące sukcesu w certyfikacjach sieciowych
 ------------------------------------------
 
-{{< figure src="cloud-network-architect.webp" alt="Illustration: Cloud Network Architect" >}}
+{{< figure src="cloud-network-architect.webp" alt="Ilustracja: architekt sieci chmurowych" >}}
 
 ### Stwórz Plan Nauki
 

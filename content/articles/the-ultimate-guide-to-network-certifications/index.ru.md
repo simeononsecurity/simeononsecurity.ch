@@ -47,7 +47,7 @@ tags:
 - Сетевой техник
 - Продвижение технологических сертификатов
 cover: /img/cover/the-ultimate-guide-to-network-certifications.webp
-lastmod: 2026-10-08
+lastmod: 2026-11-30
 ---
 
 Полный гид по сетевым сертификатам
@@ -123,7 +123,7 @@ lastmod: 2026-10-08
 Лучшие сетевые сертификаты в отрасли
 ------------------------------------
 
-{{< figure src="preparing-for-network-certification-exams.webp" alt="Illustration: Preparing for Network Certification Exams" >}}
+{{< figure src="preparing-for-network-certification-exams.webp" alt="Иллюстрация: подготовка к экзаменам по сетевой сертификации" >}}
 
 ### Cisco Certified Network Associate (CCNA)
 
@@ -186,7 +186,7 @@ lastmod: 2026-10-08
 Карьерные возможности с сетевыми сертификатами
 ------------------------------------------------
 
-{{< figure src="microsoft-certified-azure-administrator-associate.webp" alt="Illustration: Microsoft Certified: Azure Administrator Associate" >}}
+{{< figure src="microsoft-certified-azure-administrator-associate.webp" alt="Иллюстрация: сертификация Microsoft Certified: Azure Administrator Associate" >}}
 
 ### Сетевой администратор
 
@@ -278,7 +278,7 @@ lastmod: 2026-10-08
 Советы для успешной сдачи сетевых сертификатов
 ------------------------------------------
 
-{{< figure src="cloud-network-architect.webp" alt="Illustration: Cloud Network Architect" >}}
+{{< figure src="cloud-network-architect.webp" alt="Иллюстрация: архитектор облачных сетей" >}}
 
 ### Создайте план обучения
 

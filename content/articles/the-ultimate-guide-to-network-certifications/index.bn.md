@@ -47,7 +47,7 @@ tags:
 - নেটওয়ার্ক টেকনিশিয়ান
 - প্রযুক্তি ক্রেডেনশিয়াল উন্নয়ন
 cover: /img/cover/the-ultimate-guide-to-network-certifications.webp
-lastmod: 2026-10-08
+lastmod: 2026-11-30
 ---
 
 নেটওয়ার্ক সার্টিফিকেশনের চূড়ান্ত গাইড
@@ -123,7 +123,7 @@ lastmod: 2026-10-08
 শিল্পে শীর্ষ নেটওয়ার্ক সার্টিফিকেশনসমূহ
 ------------------------------------------
 
-{{< figure src="preparing-for-network-certification-exams.webp" alt="Illustration: Preparing for Network Certification Exams" >}}
+{{< figure src="preparing-for-network-certification-exams.webp" alt="চিত্র: নেটওয়ার্ক সার্টিফিকেশন পরীক্ষার প্রস্তুতি" >}}
 
 ### সিসকো সার্টিফাইড নেটওয়ার্ক অ্যাসোসিয়েট (CCNA)
 
@@ -186,7 +186,7 @@ JNCIA সার্টিফিকেশন সম্পর্কে কিছু
 নেটওয়ার্ক সার্টিফিকেশন সহ ক্যারিয়ার সুযোগসমূহ
 ------------------------------------------------
 
-{{< figure src="microsoft-certified-azure-administrator-associate.webp" alt="Illustration: Microsoft Certified: Azure Administrator Associate" >}}
+{{< figure src="microsoft-certified-azure-administrator-associate.webp" alt="চিত্র: Microsoft Certified: Azure Administrator Associate সার্টিফিকেশন" >}}
 
 ### নেটওয়ার্ক অ্যাডমিনিস্ট্রেটর
 
@@ -278,7 +278,7 @@ JNCIA সার্টিফিকেশন সম্পর্কে কিছু
 নেটওয়ার্ক সার্টিফিকেশনে সফলতার টিপস
 ------------------------------------------
 
-{{< figure src="cloud-network-architect.webp" alt="Illustration: Cloud Network Architect" >}}
+{{< figure src="cloud-network-architect.webp" alt="চিত্র: ক্লাউড নেটওয়ার্ক স্থপতি" >}}
 
 ### একটি স্টাডি প্ল্যান তৈরি করুন
 

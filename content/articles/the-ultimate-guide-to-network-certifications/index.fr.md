@@ -47,7 +47,7 @@ tags:
 - Technicien réseau
 - Avancement des certifications technologiques
 cover: /img/cover/the-ultimate-guide-to-network-certifications.webp
-lastmod: 2026-10-08
+lastmod: 2026-11-30
 ---
 
 Le guide ultime des certifications réseau
@@ -123,7 +123,7 @@ En suivant ces conseils, vous pouvez améliorer votre préparation aux examens d
 Principales certifications réseau dans l'industrie
 ------------------------------------------
 
-{{< figure src="preparing-for-network-certification-exams.webp" alt="Illustration: Preparing for Network Certification Exams" >}}
+{{< figure src="preparing-for-network-certification-exams.webp" alt="Illustration : préparation aux examens de certification réseau" >}}
 
 ### Cisco Certified Network Associate (CCNA)
 
@@ -186,7 +186,7 @@ En tant qu'expert en cybersécurité, la certification Microsoft Certified : Az
 Opportunités de carrière avec les certifications réseau
 ------------------------------------------------
 
-{{< figure src="microsoft-certified-azure-administrator-associate.webp" alt="Illustration: Microsoft Certified: Azure Administrator Associate" >}}
+{{< figure src="microsoft-certified-azure-administrator-associate.webp" alt="Illustration : certification Microsoft Certified: Azure Administrator Associate" >}}
 
 ### Administrateur réseau
 
@@ -278,7 +278,7 @@ En tant qu'expert en cybersécurité, le rôle d'un architecte réseau cloud est
 Conseils pour réussir les certifications réseau
 ------------------------------------------
 
-{{< figure src="cloud-network-architect.webp" alt="Illustration: Cloud Network Architect" >}}
+{{< figure src="cloud-network-architect.webp" alt="Illustration : architecte réseau cloud" >}}
 
 ### Créer un Plan d'Étude
 

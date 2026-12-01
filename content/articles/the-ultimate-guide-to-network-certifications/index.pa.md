@@ -47,7 +47,7 @@ tags:
 - ਨੈੱਟਵਰਕ ਟੈਕਨੀਸ਼ੀਅਨ
 - ਟੈਕ ਪ੍ਰਮਾਣ ਪੱਤਰ ਅੱਗੇ ਵਧਾਉਣਾ
 cover: /img/cover/the-ultimate-guide-to-network-certifications.webp
-lastmod: 2026-10-08
+lastmod: 2026-11-30
 ---
 
 ਨੈੱਟਵਰਕ ਸਰਟੀਫਿਕੇਸ਼ਨਾਂ ਲਈ ਅਲਟੀਮੇਟ ਗਾਈਡ
@@ -123,7 +123,7 @@ lastmod: 2026-10-08
 ਉਦਯੋਗ ਵਿੱਚ ਸਿਖਰਲੇ ਨੈੱਟਵਰਕ ਸਰਟੀਫਿਕੇਸ਼ਨ
 ------------------------------------------
 
-{{< figure src="preparing-for-network-certification-exams.webp" alt="Illustration: Preparing for Network Certification Exams" >}}
+{{< figure src="preparing-for-network-certification-exams.webp" alt="ਚਿੱਤਰ: ਨੈੱਟਵਰਕ ਸਰਟੀਫਿਕੇਸ਼ਨ ਪ੍ਰੀਖਿਆਵਾਂ ਦੀ ਤਿਆਰੀ" >}}
 
 ### ਸਿਸਕੋ ਸਰਟੀਫਾਈਡ ਨੈੱਟਵਰਕ ਅਸੋਸੀਏਟ (CCNA)
 
@@ -186,7 +186,7 @@ JNCIA ਸਰਟੀਫਿਕੇਸ਼ਨ ਬਾਰੇ ਕੁਝ ਮੁੱਖ ਬ�
 ਨੈੱਟਵਰਕ ਸਰਟੀਫਿਕੇਸ਼ਨਾਂ ਨਾਲ ਕਰੀਅਰ ਮੌਕੇ
 ------------------------------------------------
 
-{{< figure src="microsoft-certified-azure-administrator-associate.webp" alt="Illustration: Microsoft Certified: Azure Administrator Associate" >}}
+{{< figure src="microsoft-certified-azure-administrator-associate.webp" alt="ਚਿੱਤਰ: Microsoft Certified: Azure Administrator Associate ਸਰਟੀਫਿਕੇਸ਼ਨ" >}}
 
 ### ਨੈੱਟਵਰਕ ਪ੍ਰਸ਼ਾਸਕ
 
@@ -278,7 +278,7 @@ JNCIA ਸਰਟੀਫਿਕੇਸ਼ਨ ਬਾਰੇ ਕੁਝ ਮੁੱਖ ਬ�
 ਨੈੱਟਵਰਕ ਪ੍ਰਮਾਣਪੱਤਰਾਂ ਵਿੱਚ ਸਫਲਤਾ ਲਈ ਸੁਝਾਅ
 ------------------------------------------
 
-{{< figure src="cloud-network-architect.webp" alt="Illustration: Cloud Network Architect" >}}
+{{< figure src="cloud-network-architect.webp" alt="ਚਿੱਤਰ: ਕਲਾਉਡ ਨੈੱਟਵਰਕ ਆਰਕੀਟੈਕਟ" >}}
 
 ### ਅਧਿਐਨ ਯੋਜਨਾ ਬਣਾਓ
 

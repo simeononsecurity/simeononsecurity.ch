@@ -47,7 +47,7 @@ tags:
 - नेटवर्क तकनीशियन
 - टेक प्रमाणपत्र उन्नति
 cover: /img/cover/the-ultimate-guide-to-network-certifications.webp
-lastmod: 2026-10-08
+lastmod: 2026-11-30
 ---
 
 नेटवर्क प्रमाणपत्रों के लिए अंतिम मार्गदर्शक
@@ -123,7 +123,7 @@ lastmod: 2026-10-08
 उद्योग में शीर्ष नेटवर्क प्रमाणपत्र
 ------------------------------------------
 
-{{< figure src="preparing-for-network-certification-exams.webp" alt="Illustration: Preparing for Network Certification Exams" >}}
+{{< figure src="preparing-for-network-certification-exams.webp" alt="चित्र: नेटवर्क प्रमाणन परीक्षाओं की तैयारी" >}}
 
 ### Cisco Certified Network Associate (CCNA)
 
@@ -186,7 +186,7 @@ JNCIA प्रमाणन के बारे में जानने के
 नेटवर्क प्रमाणनों के साथ करियर के अवसर
 ------------------------------------------------
 
-{{< figure src="microsoft-certified-azure-administrator-associate.webp" alt="Illustration: Microsoft Certified: Azure Administrator Associate" >}}
+{{< figure src="microsoft-certified-azure-administrator-associate.webp" alt="चित्र: Microsoft Certified: Azure Administrator Associate प्रमाणन" >}}
 
 ### नेटवर्क प्रशासक
 
@@ -278,7 +278,7 @@ JNCIA प्रमाणन के बारे में जानने के
 नेटवर्क प्रमाणपत्रों में सफलता के लिए सुझाव
 ------------------------------------------
 
-{{< figure src="cloud-network-architect.webp" alt="Illustration: Cloud Network Architect" >}}
+{{< figure src="cloud-network-architect.webp" alt="चित्र: क्लाउड नेटवर्क आर्किटेक्ट" >}}
 
 ### अध्ययन योजना बनाएं
 
