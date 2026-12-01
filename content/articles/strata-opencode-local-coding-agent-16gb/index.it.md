@@ -1,7 +1,7 @@
 ---
 title: "Programmazione IA locale su una GPU da 16 GB: Strata, OpenCode e Qwen3.8"
 date: 2026-10-06
-lastmod: 2026-10-10
+lastmod: 2026-11-30
 toc: true
 draft: false
 description: "Esegui un agente di programmazione locale con Strata e OpenCode. Esamina i risultati riportati su RTX 4060 Ti, i requisiti RAM, il riuso dei prompt, i budget di ragionamento e i limiti della sostituzione di un abbonamento a pagamento."
@@ -54,7 +54,7 @@ coverCaption: ""
 
 **La memoria GPU ha usi concorrenti.** Le allocazioni del runtime, lo stato dell'attenzione e la cache degli esperti condividono una risorsa limitata. Più spazio per il contesto cambia la capacità residua della cache degli esperti. Le versioni correnti di Strata supportano anche lo streaming della cache KV, quindi il posizionamento esatto differisce da una configurazione precedente. Consulta la [documentazione tecnica](https://github.com/Niko1221/Strata/blob/main/docs/DETAILS.md) per la tua versione del motore.
 
-{{< figure src="local-agent-gpu-ram-expert-cache.webp" alt="Illustration of a local workstation distributing model execution across a graphics card, system memory, and solid-state storage" caption="The GPU is one part of the inference system, alongside CPU execution, system RAM, and storage" >}}
+{{< figure src="local-agent-gpu-ram-expert-cache.webp" alt="Illustrazione di una workstation locale che distribuisce l’esecuzione del modello tra una scheda grafica, la memoria di sistema e l’archiviazione a stato solido" caption="La GPU è una parte del sistema di inferenza, insieme all’esecuzione sulla CPU, alla RAM di sistema e allo storage." >}}
 
 ## Il riuso dei prompt cambia la velocità
 
@@ -198,7 +198,7 @@ npm install -g opencode-ai
 
 ## Dimostrazione e prossimi passi
 
-{{< youtube id="QBPbvMaHkJc" enable="true" title="Local coding agent test with Strata, OpenCode, and a 16GB GPU" >}}
+{{< youtube id="QBPbvMaHkJc" enable="true" title="Test di un agente di programmazione locale con Strata, OpenCode e una GPU da 16 GB" >}}
 
 **Per approfondire:** [La dimostrazione dell'agente di programmazione locale 125B](https://www.youtube.com/watch?v=QBPbvMaHkJc). Le misure riportate appartengono al test pubblicato, non a un benchmark indipendente eseguito per questo articolo.
 

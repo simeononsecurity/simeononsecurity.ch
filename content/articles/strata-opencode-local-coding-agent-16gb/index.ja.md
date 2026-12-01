@@ -1,7 +1,7 @@
 ---
 title: "16GB GPUでのローカルAIコーディング: Strata、OpenCode、Qwen3.8"
 date: 2026-10-06
-lastmod: 2026-10-10
+lastmod: 2026-11-30
 toc: true
 draft: false
 description: "StrataとOpenCodeでローカルコーディングエージェントを実行します。報告されたRTX 4060 Tiの結果、RAM要件、プロンプト再利用、推論予算、有料サブスクリプション置き換えの限界を確認します。"
@@ -48,13 +48,13 @@ coverCaption: ""
 
 ## モデルの配置
 
-**Mixture of experts、略してMoE**は、各トークンでモデルのエキスパートネットワークの一部を有効にします。全パラメーターを毎回使うより、アクティブな計算量を減らします。残りの重みには保存領域と計算経路が必要です。
+**エキスパート混合方式（MoE）**は、各トークンでモデルのエキスパートネットワークの一部を有効にします。全パラメーターを毎回使うより、アクティブな計算量を減らします。残りの重みには保存領域と計算経路が必要です。
 
 **Strataのハイブリッド実行**は、頻繁に使うエキスパートをGPUに置き、エキスパート全体をシステムRAMに保持します。CPUはキャッシュされていないエキスパートを処理し、GPUはキャッシュ済みエキスパートを処理します。ストレージにはモデルファイルと検索データもあります。システムは125Bモデル全体を16GB VRAMに収めません。
 
 **GPUメモリには競合する用途があります。** ランタイム割り当て、アテンション状態、エキスパートキャッシュが限られた資源を共有します。コンテキストに多くの領域を割くと、残りのエキスパートキャッシュ容量が変わります。現在のStrataはKVキャッシュストリーミングにも対応するため、正確な配置は古い構成と異なります。エンジンのバージョンに対応する[技術文書](https://github.com/Niko1221/Strata/blob/main/docs/DETAILS.md)を確認します。
 
-{{< figure src="local-agent-gpu-ram-expert-cache.webp" alt="Illustration of a local workstation distributing model execution across a graphics card, system memory, and solid-state storage" caption="The GPU is one part of the inference system, alongside CPU execution, system RAM, and storage" >}}
+{{< figure src="local-agent-gpu-ram-expert-cache.webp" alt="モデルの実行をGPU、システムメモリ、ソリッドステートストレージに分散するローカルワークステーションの図" caption="GPUは、CPUによる処理、システムRAM、ストレージとともに、推論システムを構成する要素の一つです。" >}}
 
 ## プロンプト再利用が速度を変える
 
@@ -198,7 +198,7 @@ npm install -g opencode-ai
 
 ## デモと次の手順
 
-{{< youtube id="QBPbvMaHkJc" enable="true" title="Local coding agent test with Strata, OpenCode, and a 16GB GPU" >}}
+{{< youtube id="QBPbvMaHkJc" enable="true" title="Strata、OpenCode、16GB GPUを使ったローカルコーディングエージェントのテスト" >}}
 
 **関連動画:** [125Bローカルコーディングエージェントのデモ](https://www.youtube.com/watch?v=QBPbvMaHkJc)。上記の測定値は公開テストのものであり、この記事用に実施した独立ベンチマークではありません。
 
