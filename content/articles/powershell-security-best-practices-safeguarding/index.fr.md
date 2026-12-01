@@ -1,10 +1,10 @@
 ---
 title: "10 bonnes pratiques de sécurité PowerShell pour protéger les scripts"
 date: 2023-07-25
-lastmod: 2026-10-21
+lastmod: 2026-11-30
 toc: true
 draft: false
-description: "Découvrez les 10 meilleures pratiques de sécurité PowerShell essentielles pour protéger vos scripts, vos mots de passe et vos informations sensibles. Renforcez la sécurité de votre environnement PowerShell et protégez-vous contre les accès non autorisés et les failles de sécurité potentielles."
+description: "Sécurisez les scripts et les sessions PowerShell à l’aide de contrôles d’exécution, de la signature du code, de la gestion des secrets, de restrictions d’accès et de la journalisation."
 genre: ["Meilleures pratiques en matière de sécurité PowerShell", "Sécurité des scripts", "Sécurité du mot de passe", "Sécurité informatique", "Cybersécurité", "Administration de Windows", "Automatisation", "Codage sécurisé", "Sécurité des réseaux", "Protection des données"]
 tags: ["Meilleures pratiques en matière de sécurité PowerShell", "Meilleures pratiques en matière de sécurité des mots de passe PowerShell", "les meilleures pratiques pour sécuriser et utiliser PowerShell", "politique d'exécution des scripts", "signature du code", "le contrôle de l'accès des utilisateurs", "sécurité du mot de passe", "codage en dur des mots de passe", "des mots de passe forts", "politiques de rotation des mots de passe", "sauvegarde des scripts PowerShell", "protéger les mots de passe dans PowerShell", "gérer l'exécution des scripts dans PowerShell", "sécuriser les informations sensibles avec PowerShell", "renforcer la sécurité de PowerShell"]
 cover: "/img/cover/A_symbolic_illustration_showing_a_shield_prot.webp"
@@ -16,7 +16,7 @@ coverCaption: "Sécurisez vos scripts PowerShell grâce à des pratiques de séc
 
 PowerShell est un puissant langage de script et un cadre d'automatisation développé par Microsoft. Il offre aux administrateurs et aux développeurs un large éventail de possibilités pour gérer et automatiser les environnements Windows. Cependant, comme pour tout outil puissant, il est essentiel de suivre les **meilleures pratiques de sécurité PowerShell** pour empêcher les accès non autorisés, protéger les informations sensibles et minimiser le risque de failles de sécurité.
 
-Dans cet article, nous allons explorer les **meilleures pratiques de sécurité PowerShell**, en nous concentrant sur la sécurité des scripts et des mots de passe. En mettant en œuvre ces pratiques, vous pouvez vous assurer que vos scripts et mots de passe PowerShell restent sécurisés, réduisant ainsi le risque d'activités malveillantes et d'atteintes à la protection des données.
+Dans cet article, nous allons explorer les [**meilleures pratiques de sécurité PowerShell**](https://simeononsecurity.com/articles/secure-coding-standards-for-powershell/), en nous concentrant sur la sécurité des scripts et des mots de passe. En mettant en œuvre ces pratiques, vous pouvez vous assurer que vos scripts et mots de passe PowerShell restent sécurisés, réduisant ainsi le risque d'activités malveillantes et d'atteintes à la protection des données.
 
 ## Comprendre la sécurité de PowerShell
 
@@ -64,7 +64,7 @@ Les mots de passe sont un aspect critique de la sécurité de PowerShell, en par
 
 1. **Évitez de coder les mots de passe en dur** : Au lieu de coder les mots de passe en dur dans les scripts, envisagez d'utiliser des méthodes d'authentification alternatives telles que **Windows Credential Manager** ou **Azure Key Vault**. Ces solutions vous permettent de stocker et de récupérer les mots de passe en toute sécurité sans les exposer en texte clair. Par exemple, vous pouvez utiliser les **Credential Manager cmdlets** dans PowerShell pour interagir avec le Windows Credential Manager.
 
-2. **Utilisez des mots de passe forts et complexes : Veillez à ce que les mots de passe utilisés pour les comptes d'administration ou de service soient forts et complexes. Encouragez l'utilisation d'une combinaison de lettres majuscules et minuscules, de chiffres et de caractères spéciaux. Évitez les mots de passe courants et les modèles de mots de passe. Envisagez d'utiliser un **gestionnaire de mots de passe** pour générer et stocker des mots de passe forts en toute sécurité.
+2. **Utilisez des mots de passe forts et complexes** : Veillez à ce que les mots de passe utilisés pour les comptes d'administration ou de service soient forts et complexes. Encouragez l'utilisation d'une combinaison de lettres majuscules et minuscules, de chiffres et de caractères spéciaux. Évitez les mots de passe courants et les modèles de mots de passe. Envisagez d'utiliser un **gestionnaire de mots de passe** pour générer et stocker des mots de passe forts en toute sécurité.
 
 3. **Mettre en œuvre des politiques de rotation des mots de passe** : Appliquez une rotation régulière des mots de passe pour les comptes de service et les utilisateurs privilégiés. Le changement régulier des mots de passe réduit le risque de compromission des informations d'identification et d'accès non autorisé. Par exemple, établissez une politique qui exige un changement de mot de passe tous les 90 jours pour les comptes privilégiés.
 
@@ -76,7 +76,7 @@ ______
 
 La sécurisation de vos scripts et mots de passe PowerShell est cruciale pour maintenir l'intégrité et la confidentialité de vos systèmes. En suivant les **meilleures pratiques pour la sécurité de PowerShell**, telles que l'activation de la politique d'exécution des scripts, la signature du code, le contrôle d'accès des utilisateurs et les mesures de sécurité des mots de passe, vous pouvez améliorer de manière significative la sécurité de votre environnement PowerShell.
 
-N'oubliez pas que la sécurité de PowerShell est un processus continu et qu'il est essentiel de se tenir au courant des dernières recommandations et directives de sécurité fournies par Microsoft et des réglementations gouvernementales pertinentes, telles que le **NIST Cybersecurity Framework** et la ** norme ISO/IEC 27001**. Ces cadres fournissent des conseils précieux aux organisations pour établir et maintenir des pratiques de cybersécurité efficaces.
+N'oubliez pas que la sécurité de PowerShell est un processus continu et qu'il est essentiel de se tenir au courant des dernières recommandations et directives de sécurité fournies par Microsoft et des réglementations gouvernementales pertinentes, telles que le **NIST Cybersecurity Framework** et la **norme ISO/IEC 27001**. Ces cadres fournissent des conseils précieux aux organisations pour établir et maintenir des pratiques de cybersécurité efficaces.
 
 En mettant en œuvre ces bonnes pratiques et en restant vigilant, vous pouvez atténuer les risques associés aux scripts PowerShell et garantir la sécurité de vos systèmes et de vos informations sensibles. Restez informé, revoyez et mettez à jour régulièrement vos mesures de sécurité, et soyez proactif dans la protection de votre environnement PowerShell.
 

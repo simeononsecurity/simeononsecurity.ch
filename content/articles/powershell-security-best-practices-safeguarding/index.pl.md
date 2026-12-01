@@ -1,10 +1,10 @@
 ---
 title: "10 najlepszych praktyk bezpieczeństwa PowerShell dla ochrony skryptów"
 date: 2023-07-25
-lastmod: 2026-10-21
+lastmod: 2026-11-30
 toc: true
 draft: false
-description: "Poznaj 10 najważniejszych najlepszych praktyk bezpieczeństwa PowerShell w celu ochrony skryptów, haseł i poufnych informacji. Zwiększ bezpieczeństwo swojego środowiska PowerShell i chroń się przed nieautoryzowanym dostępem i potencjalnymi naruszeniami bezpieczeństwa."
+description: "Zabezpiecz skrypty i sesje PowerShell za pomocą kontroli wykonywania, podpisywania kodu, bezpiecznej obsługi sekretów, ograniczeń dostępu i rejestrowania zdarzeń."
 genre: ["Najlepsze praktyki bezpieczeństwa PowerShell", "Bezpieczeństwo skryptów", "Bezpieczeństwo haseł", "Bezpieczeństwo IT", "Cyberbezpieczeństwo", "Administracja systemem Windows", "Automatyzacja", "Bezpieczne kodowanie", "Bezpieczeństwo sieci", "Ochrona danych"]
 tags: ["Najlepsze praktyki bezpieczeństwa PowerShell", "Najlepsze praktyki dotyczące bezpieczeństwa haseł PowerShell", "najlepsze praktyki dotyczące zabezpieczania i korzystania z PowerShell", "zasady wykonywania skryptów", "podpisywanie kodu", "kontrola dostępu użytkowników", "bezpieczeństwo hasła", "zakodowane hasła", "silne hasła", "zasady rotacji haseł", "Zabezpieczanie skryptów PowerShell", "ochrona haseł w PowerShell", "zarządzanie wykonywaniem skryptów w PowerShell", "zabezpieczanie poufnych informacji w PowerShell", "Zwiększanie bezpieczeństwa PowerShell"]
 cover: "/img/cover/A_symbolic_illustration_showing_a_shield_prot.webp"
@@ -16,7 +16,7 @@ coverCaption: "Zabezpiecz swoje skrypty PowerShell za pomocą skutecznych prakty
 
 PowerShell to potężny język skryptowy i framework automatyzacji opracowany przez firmę Microsoft. Zapewnia administratorom i programistom szeroki zakres możliwości zarządzania i automatyzacji środowisk Windows. Jednak, jak w przypadku każdego potężnego narzędzia, kluczowe jest przestrzeganie **najlepszych praktyk dotyczących bezpieczeństwa PowerShell**, aby zapobiec nieautoryzowanemu dostępowi, chronić poufne informacje i zminimalizować ryzyko naruszenia bezpieczeństwa.
 
-W tym artykule omówimy **najlepsze praktyki bezpieczeństwa PowerShell**, koncentrując się na bezpieczeństwie skryptów i haseł. Wdrażając te praktyki, można zapewnić, że skrypty i hasła PowerShell pozostaną bezpieczne, zmniejszając ryzyko złośliwej aktywności i naruszenia danych.
+W tym artykule omówimy [**najlepsze praktyki bezpieczeństwa PowerShell**](https://simeononsecurity.com/articles/secure-coding-standards-for-powershell/), koncentrując się na bezpieczeństwie skryptów i haseł. Wdrażając te praktyki, można zapewnić, że skrypty i hasła PowerShell pozostaną bezpieczne, zmniejszając ryzyko złośliwej aktywności i naruszenia danych.
 
 ## Zrozumienie bezpieczeństwa PowerShell
 
