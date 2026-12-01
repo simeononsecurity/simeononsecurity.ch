@@ -101,4 +101,3 @@ ______
 - [General Data Protection Regulation (GDPR)](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679)
 - [Health Insurance Portability and Accountability Act (HIPAA)](https://www.hhs.gov/hipaa/index.html)
 - [Personal Data Protection Act (PDPA)](https://sso.agc.gov.sg/Act/PDPA2012)
-lastmod: 2026-10-11
