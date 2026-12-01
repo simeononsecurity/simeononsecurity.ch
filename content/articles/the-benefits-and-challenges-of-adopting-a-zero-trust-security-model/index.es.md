@@ -8,6 +8,7 @@ tags: ["Seguridad de confianza cero", "Ciberseguridad", "Seguridad de las redes"
 cover: "/img/cover/A_padlock_and_a_key_standing_on_a_network_cable.webp"
 coverAlt: "Un candado y una llave sobre un cable de red representan simbólicamente la Seguridad de Confianza Cero."
 coverCaption: ""
+lastmod: 2026-12-01
 ---
 
 En la era digital actual, las brechas de seguridad y los ciberataques son cada vez más frecuentes. Los modelos de seguridad tradicionales, como la seguridad perimetral, ya no son eficaces para prevenir estos ataques. Como resultado, ha surgido un nuevo modelo de seguridad conocido como **Cero Confianza**. Zero Trust es un enfoque de la seguridad que asume que cada solicitud realizada a una red es un riesgo potencial para la seguridad, independientemente de si se origina dentro o fuera de la red. En este artículo exploraremos las ventajas y los retos de adoptar un modelo de seguridad de Confianza Cero.
@@ -48,7 +49,7 @@ ______
 
 La seguridad de confianza cero es un modelo de seguridad prometedor que puede mejorar enormemente la postura de seguridad de una organización. Ofrece mayor seguridad, mejor visibilidad, mejor cumplimiento y flexibilidad. Sin embargo, también conlleva retos como la complejidad, el coste y el impacto en la experiencia del usuario. Las organizaciones deben sopesar cuidadosamente las ventajas y los retos de adoptar un modelo de seguridad de Confianza Cero antes de tomar una decisión. De este modo, podrán implantar el modelo de seguridad que mejor se adapte a sus necesidades y mitigar los posibles riesgos de seguridad.
 
-**Recursos adicionales
+**Recursos adicionales**
 - [NIST Special Publication 800-207: Zero Trust Architecture](https://csrc.nist.gov/publications/detail/sp/800-207/final)
 - [Microsoft: Zero Trust](https://www.microsoft.com/en-us/security/business/zero-trust)
 

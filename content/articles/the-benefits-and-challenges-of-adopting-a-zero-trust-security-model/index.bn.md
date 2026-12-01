@@ -1,11 +1,11 @@
 ---
 title: "জিরো ট্রাস্ট নিরাপত্তা: সুবিধা ও চ্যালেঞ্জ"
 date: 2023-03-12
-lastmod: 2026-11-07
+lastmod: 2026-12-01
 toc: true
 draft: false
 description: "বর্তমান ডিজিটাল যুগে জিরো ট্রাস্ট নিরাপত্তা মডেল গ্রহণের সুবিধা ও চ্যালেঞ্জ জানুন।"
-tags: ["Zero Trust Security", "Cybersecurity", "Network Security", "Cloud Security", "Data Protection", "Security Model", "Authentication", "Authorization", "Encryption", "Compliance", "HIPAA", "GDPR", "PCI DSS", "User Experience", "Cost", "Complexity", "Multi-Layered Security", "Visibility", "Flexibility", "Security Breaches"]
+tags: ["Zero Trust নিরাপত্তা", "সাইবার নিরাপত্তা", "নেটওয়ার্ক নিরাপত্তা", "ক্লাউড নিরাপত্তা", "ডেটা সুরক্ষা", "নিরাপত্তা মডেল", "প্রমাণীকরণ", "অনুমোদন", "এনক্রিপশন", "নিয়ম-অনুবর্তিতা", "HIPAA", "GDPR", "PCI DSS", "ব্যবহারকারীর অভিজ্ঞতা", "ব্যয়", "জটিলতা", "বহুস্তরীয় নিরাপত্তা", "দৃশ্যমানতা", "নমনীয়তা", "নিরাপত্তা লঙ্ঘন"]
 cover: "/img/cover/A_padlock_and_a_key_standing_on_a_network_cable.webp"
 coverAlt: "নেটওয়ার্ক কেবলের ওপর রাখা একটি তালা ও চাবির প্রতীকী ছবি, যা জিরো ট্রাস্ট নিরাপত্তাকে বোঝায়।"
 coverCaption: ""

@@ -1,11 +1,11 @@
 ---
 title: "ज़ीरो ट्रस्ट सुरक्षा: लाभ और चुनौतियाँ"
 date: 2023-03-12
-lastmod: 2026-11-07
+lastmod: 2026-12-01
 toc: true
 draft: false
 description: "आज के डिजिटल युग में ज़ीरो ट्रस्ट सुरक्षा मॉडल अपनाने के लाभों और चुनौतियों को जानें।"
-tags: ["Zero Trust Security", "Cybersecurity", "Network Security", "Cloud Security", "Data Protection", "Security Model", "Authentication", "Authorization", "Encryption", "Compliance", "HIPAA", "GDPR", "PCI DSS", "User Experience", "Cost", "Complexity", "Multi-Layered Security", "Visibility", "Flexibility", "Security Breaches"]
+tags: ["Zero Trust सुरक्षा", "साइबर सुरक्षा", "नेटवर्क सुरक्षा", "क्लाउड सुरक्षा", "डेटा संरक्षण", "सुरक्षा मॉडल", "प्रमाणीकरण", "प्राधिकरण", "एन्क्रिप्शन", "अनुपालन", "HIPAA", "GDPR", "PCI DSS", "उपयोगकर्ता अनुभव", "लागत", "जटिलता", "बहुस्तरीय सुरक्षा", "दृश्यता", "लचीलापन", "सुरक्षा उल्लंघन"]
 cover: "/img/cover/A_padlock_and_a_key_standing_on_a_network_cable.webp"
 coverAlt: "नेटवर्क केबल पर खड़ा ताला और चाबी, जो प्रतीकात्मक रूप से ज़ीरो ट्रस्ट सुरक्षा दर्शाते हैं।"
 coverCaption: ""
