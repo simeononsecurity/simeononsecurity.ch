@@ -88,5 +88,3 @@ ______
 3. [Higher Education Information Security Council (HEISC)](https://www.educause.edu/focus-areas-and-initiatives/policy-and-security/cybersecurity-program)
 4. [Internet2](https://www.internet2.edu/)
 5. [SANS Institute - Securing the Human](https://www.sans.org/security-awareness-training)
-
-lastmod: 2026-10-11
