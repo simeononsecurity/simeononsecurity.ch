@@ -168,4 +168,3 @@ Here are some useful resources to learn more about secure coding practices in C 
 - [Security Code Scan - .NET Security Guard](https://security-code-scan.github.io/#NET-Security-Guard)
 
 By following these resources, developers can learn more about secure coding practices in C Sharp and how to implement them in their projects.
-lastmod: 2026-10-11
