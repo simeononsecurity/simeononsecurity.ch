@@ -1,6 +1,7 @@
 ---
 title: "Backup și recuperare în cloud securizate și conforme: Un ghid cuprinzător"
 date: 2023-04-11
+lastmod: 2026-11-30
 toc: true
 draft: false
 description: "Descoperiți cum să creați o soluție de backup în cloud sigură și conformă pentru protecția datelor."
@@ -9,7 +10,7 @@ cover: "/img/cover/A_3D_animated_image_of_a_secure_vault_in_the_clouds.webp"
 coverAlt: "O imagine animată 3D a unui seif securizat în nori, cu diverse pictograme de reglementare (GDPR, HIPAA, FISMA) plutind în jurul său și un scut care simbolizează protecția datelor."
 coverCaption: ""
 ---
- Ghid pentru crearea unei soluții de backup și recuperare în cloud sigure și conforme**
+**Ghid pentru crearea unei soluții de backup și recuperare în cloud sigure și conforme**
 
 Securitatea și conformitatea datelor au devenit din ce în ce mai importante în mediul de afaceri actual. În acest articol, vom oferi un ghid cuprinzător pentru **construirea unei soluții de backup și recuperare bazate pe cloud sigure și conforme**. Vom aborda elementele de bază ale copiilor de rezervă în cloud, importanța protecției datelor, diversele reglementări și standarde, precum și pașii pentru a construi o soluție sigură și conformă.
 
