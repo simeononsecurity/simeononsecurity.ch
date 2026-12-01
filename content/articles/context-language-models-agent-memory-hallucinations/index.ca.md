@@ -1,7 +1,7 @@
 ---
 title: "Els Context Language Models de Meta: millor memòria per als agents, no la fi de les al·lucinacions"
 date: 2026-10-06
-lastmod: 2026-11-13
+lastmod: 2026-11-30
 toc: true
 draft: false
 description: "Com els Context Language Models editen la memòria dels agents, què demostren els benchmarks i com afecten la fiabilitat els costos de la memòria cau, la capacitat del model i les notes no fiables."
@@ -184,7 +184,7 @@ El repositori oficial porta els termes **CC BY-NC 4.0**. Consulta la seva [llic�
 
 **L'objectiu continua sent una finalització fiable.** Conserva el mètode només si millora els resultats acceptats o redueix el cost sense debilitar les comprovacions de proves. Per a decisions de desplegament relacionades, llegeix la [comparació entre IA local i models allotjats](/articles/local-ai-vs-chatgpt-how-close-are-we/) i la [guia de planificació de GPU i context](/articles/local-ai-model-gpu-context-guide/).
 
-{{< youtube id="9-iiHFQyzuM" enable="true" title="The End of AI Hallucinations? Meta's New Fix (CLM's)" description="Context Language Models, agent memory, serving costs, and reliability considerations." >}}
+{{< youtube id="9-iiHFQyzuM" enable="true" title="The End of AI Hallucinations? Meta's New Fix (CLM's)" description="Models de llenguatge de context, memòria d’agents, costos de servei i aspectes de fiabilitat." >}}
 
 ## Referències
 
