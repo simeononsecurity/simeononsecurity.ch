@@ -1,7 +1,7 @@
 ---
 title: "OpenRouter-Provider-Routing: Modellqualität, Tokenlimits und reale Kosten"
 date: 2026-10-05
-lastmod: 2026-11-13
+lastmod: 2026-11-30
 toc: true
 draft: false
 description: "Analysieren Sie uneinheitliche OpenRouter-Antworten, vergleichen Sie Endpoint-Limits und Cache-Kosten und konfigurieren Sie Provider-Routing, ohne Qualitätskontrollen versehentlich zu deaktivieren."
@@ -92,7 +92,7 @@ curl --fail --silent --show-error \
 
 **Ein explizites `max_tokens`** gibt dem Router eine gewünschte Ausgabelänge für den Abgleich mit Provider-Support. Wählen Sie den Wert nach gemessenem Bedarf und verfügbarem Kontext. Ein zu hoher Wert verengt die Auswahl, garantiert aber keine längere oder bessere Antwort.
 
-{{< figure src="context-reasoning-output-token-budget.webp" alt="Illustration of a divided token pool flowing through a model into an output stream" caption="Conceptual token allocation, with reasoning and visible output sharing the completion allowance on supported providers" >}}
+{{< figure src="context-reasoning-output-token-budget.webp" alt="Darstellung eines aufgeteilten Tokenvorrats, der durch ein Modell in einen Ausgabestrom fließt" caption="Konzeptionelle Tokenverteilung: Bei unterstützten Anbietern teilen sich Reasoning und sichtbare Ausgabe das Completion-Limit" >}}
 
 ## Ihre Parameter erzwingen
 

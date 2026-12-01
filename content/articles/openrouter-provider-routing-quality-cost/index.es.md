@@ -1,7 +1,7 @@
 ---
 title: "Enrutamiento de proveedores de OpenRouter: calidad del modelo, límites de tokens y costes reales"
 date: 2026-10-05
-lastmod: 2026-11-13
+lastmod: 2026-11-30
 toc: true
 draft: false
 description: "Diagnostica respuestas inconsistentes de OpenRouter, compara límites de endpoints y costes de caché, y configura el enrutamiento sin desactivar controles de calidad por accidente."
@@ -92,7 +92,7 @@ curl --fail --silent --show-error \
 
 **Un `max_tokens` explícito** ofrece al router una longitud solicitada para compararla con el soporte del proveedor. Elígelo según las necesidades medidas y el contexto disponible. Un valor excesivo reduce la elegibilidad y no garantiza una respuesta más larga o mejor.
 
-{{< figure src="context-reasoning-output-token-budget.webp" alt="Illustration of a divided token pool flowing through a model into an output stream" caption="Conceptual token allocation, with reasoning and visible output sharing the completion allowance on supported providers" >}}
+{{< figure src="context-reasoning-output-token-budget.webp" alt="Ilustración de un conjunto de tokens dividido que atraviesa un modelo y llega a un flujo de salida" caption="Distribución conceptual de tokens: en los proveedores compatibles, el razonamiento y la salida visible comparten el límite de finalización" >}}
 
 ## Exige tus parámetros
 

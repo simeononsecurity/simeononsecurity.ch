@@ -1,7 +1,7 @@
 ---
 title: "Routing dostawców OpenRouter: jakość modeli, limity tokenów i rzeczywiste koszty"
 date: 2026-10-05
-lastmod: 2026-11-13
+lastmod: 2026-11-30
 toc: true
 draft: false
 description: "Diagnozuj niespójne odpowiedzi OpenRouter, porównuj limity endpointów i koszty buforowania oraz konfiguruj routing dostawców bez przypadkowego wyłączania kontroli jakości."
@@ -92,7 +92,7 @@ curl --fail --silent --show-error \
 
 **Jawne `max_tokens`** daje routerowi żądaną długość wyniku do porównania z obsługą dostawcy. Wybierz ją na podstawie zmierzonych potrzeb zadania i dostępnego kontekstu. Nadmierna wartość zawęża kwalifikację i nie gwarantuje dłuższej ani lepszej odpowiedzi.
 
-{{< figure src="context-reasoning-output-token-budget.webp" alt="Illustration of a divided token pool flowing through a model into an output stream" caption="Conceptual token allocation, with reasoning and visible output sharing the completion allowance on supported providers" >}}
+{{< figure src="context-reasoning-output-token-budget.webp" alt="Ilustracja podzielonej puli tokenów przepływającej przez model do strumienia wyjściowego" caption="Poglądowy podział tokenów: u obsługiwanych dostawców rozumowanie i widoczna odpowiedź korzystają z tego samego limitu generowania" >}}
 
 ## Wymuś swoje parametry
 

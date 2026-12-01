@@ -1,7 +1,7 @@
 ---
 title: "Roteamento de provedores no OpenRouter: qualidade do modelo, limites de tokens e custos reais"
 date: 2026-10-05
-lastmod: 2026-11-13
+lastmod: 2026-11-30
 toc: true
 draft: false
 description: "Diagnostique respostas inconsistentes do OpenRouter, compare limites de endpoints e custos de cache, e configure o roteamento de provedores sem desativar controles de qualidade por acidente."
@@ -92,7 +92,7 @@ curl --fail --silent --show-error \
 
 **Um `max_tokens` explícito** fornece ao roteador um tamanho de saída solicitado para comparar com o suporte do provedor. Escolha esse valor a partir das necessidades medidas da tarefa e do contexto disponível. Definir um valor excessivo reduz a elegibilidade e não garante uma resposta mais longa ou melhor.
 
-{{< figure src="context-reasoning-output-token-budget.webp" alt="Illustration of a divided token pool flowing through a model into an output stream" caption="Conceptual token allocation, with reasoning and visible output sharing the completion allowance on supported providers" >}}
+{{< figure src="context-reasoning-output-token-budget.webp" alt="Ilustração de um conjunto dividido de tokens que atravessa um modelo e chega ao fluxo de saída" caption="Distribuição conceitual de tokens: nos provedores compatíveis, o raciocínio e a saída visível compartilham o limite de conclusão" >}}
 
 ## Exija seus parâmetros
 
@@ -224,4 +224,4 @@ B =  $3.84 / 7 = $0.55
 4. **Registre o custo do resultado aceito** junto com latência, uso de cache e categorias de falha.
 5. **Verifique novamente após mudanças** nas versões do modelo, no comportamento do serviço ou nos preços do provedor.
 
-Para fundamentos mais amplos de IA, continue com [Conceitos básicos de IA](/secai-plus/basic-ai-concepts/). Para permissões de agentes e controles de validação, leia [Protegendo sistemas de IA](/secai-plus/securing-ai-systems/).
+**Para fundamentos mais amplos de IA**, continue com [Conceitos básicos de IA](/secai-plus/basic-ai-concepts/). Para permissões de agentes e controles de validação, leia [Protegendo sistemas de IA](/secai-plus/securing-ai-systems/).
