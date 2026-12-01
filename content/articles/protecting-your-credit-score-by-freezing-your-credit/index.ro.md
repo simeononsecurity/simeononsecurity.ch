@@ -9,11 +9,12 @@ tags: ["înghețarea creditului", "scor de credit", "protecția împotriva furtu
 cover: "/img/cover/A_lock_with_a_chain_wrapped_around_a_credit_score_report.webp"
 coverAlt: "Un lacăt cu un lanț înfășurat în jurul unui raport de scor de credit, simbolizând protecția și securitatea pe care înghețarea creditului dvs. le oferă împotriva furtului de identitate și a fraudei"
 coverCaption: ""
+lastmod: 2026-11-30
 ---
 
 ## Protejați-vă scorul de credit: Protecție împotriva fraudei și a furtului de identitate
 
-Scorul de credit** este un aspect esențial al bunăstării dumneavoastră financiare. Acesta are un impact semnificativ asupra capacității dumneavoastră de a obține împrumuturi, de a obține carduri de credit de la **emitenții de carduri de credit bancare** și chiar de a închiria o locuință. Având în vedere rolul crucial pe care scorul de credit îl joacă în viața dvs. financiară, este vital să luați măsuri pentru a-l proteja de **fraudă** și **furt de identitate**.
+**Scorul de credit** este un aspect esențial al bunăstării dumneavoastră financiare. Acesta influențează semnificativ capacitatea dumneavoastră de a obține împrumuturi, carduri de credit de la **emitenții de carduri bancare** și chiar de a închiria o locuință. Având în vedere rolul important al scorului de credit în viața dumneavoastră financiară, este esențial să îl protejați împotriva **fraudei** și a **furtului de identitate**.
 
 ## Ce este o înghețare a creditului?
 
@@ -43,7 +44,7 @@ Pentru a vă îngheța creditul la cele trei birouri de credit majore, urmați a
 
 - **Online**: Puteți să vă înghețați creditul online cu TransUnion, vizitând [https://service.transunion.com/dss/orderStep1_form.page](https://service.transunion.com/dss/orderStep1_form.page)
 - **Pe telefon**: Pentru a vă îngheța creditul prin telefon cu TransUnion, sunați la 888-909-8872.
-- Prin poștă**: Pentru a vă îngheța creditul prin poștă cu TransUnion, trimiteți o cerere la TransUnion LLC, PO Box 2000, Chester, PA 19016.
+- **Prin poștă**: Pentru a vă îngheța creditul prin poștă cu TransUnion, trimiteți o cerere la TransUnion LLC, PO Box 2000, Chester, PA 19016.
 
 ## Pași suplimentari pentru a vă proteja creditul
 
@@ -53,13 +54,13 @@ Pentru a vă îngheța creditul la cele trei birouri de credit majore, urmați a
 
 În plus față de **înghețarea creditului**, există mai multe alte măsuri pe care le puteți lua pentru a vă proteja **scorul de credit** și pentru a preveni **furatul de identitate**:
 
-1. **Supravegheați raportul de credit:** Revizuiți în mod regulat raportul de credit pentru a identifica orice activitate neautorizată sau erori. Puteți obține un raport de credit gratuit de la fiecare dintre cele trei birouri de credit majore o dată la 12 luni. Vizitați [www.annualcreditreport.com](http://www.annualcreditreport.com) pentru a vă solicita rapoartele.
+1. **Supravegheați raportul de credit:** Revizuiți în mod regulat raportul de credit pentru a identifica orice activitate neautorizată sau erori. Puteți obține un raport de credit gratuit de la fiecare dintre cele trei birouri de credit majore o dată la 12 luni. Vizitați [Solicitați rapoartele de credit](http://www.annualcreditreport.com) pentru a vă solicita rapoartele.
 
-2. [**Use strong passwords:**](https://simeononsecurity.com/articles/how-to-create-strong-passwords/) Creați parole puternice și unice pentru toate conturile dvs. financiare. Evitați să folosiți aceeași parolă pentru mai multe conturi. Luați în considerare utilizarea unui instrument de gestionare a parolelor pentru a genera și stoca în siguranță parolele.
+2. [**Folosiți parole puternice:**](https://simeononsecurity.com/articles/how-to-create-strong-passwords/) Creați parole puternice și unice pentru toate conturile dvs. financiare. Evitați să folosiți aceeași parolă pentru mai multe conturi. Luați în considerare utilizarea unui instrument de gestionare a parolelor pentru a genera și stoca în siguranță parolele.
 
-3. [**Be cautious with personal information:**](https://simeononsecurity.com/articles/tips-for-secure-e-commerce-transactions-and-safe-online-shopping/) Fiți prudenți atunci când împărtășiți informații personale, atât online, cât și offline. Furnizați detalii sensibile, cum ar fi numărul de asigurare socială sau informații despre contul bancar, numai atunci când este necesar și numai entităților de încredere.
+3. [**Fiți prudent când distribuiți informații personale:**](https://simeononsecurity.com/articles/tips-for-secure-e-commerce-transactions-and-safe-online-shopping/) Fiți prudenți atunci când împărtășiți informații personale, atât online, cât și offline. Furnizați detalii sensibile, cum ar fi numărul de asigurare socială sau informații despre contul bancar, numai atunci când este necesar și numai entităților de încredere.
 
-4. [**Beware of phishing scams:**](https://simeononsecurity.com/articles/what-is-a-common-indicator-of-a-phishing-attempt/) Rămâneți vigilenți față de escrocheriile de tip phishing, care implică adesea e-mailuri nesolicitate sau apeluri telefonice care încearcă să extragă informații personale sau să vă convingă să faceți clic pe linkuri malițioase sau să descărcați fișiere atașate. Fiți sceptici și verificați legitimitatea oricărei solicitări înainte de a împărtăși informații sau de a întreprinde acțiuni.
+4. [**Atenție la escrocheriile de phishing:**](https://simeononsecurity.com/articles/what-is-a-common-indicator-of-a-phishing-attempt/) Rămâneți vigilenți față de escrocheriile de tip phishing, care implică adesea e-mailuri nesolicitate sau apeluri telefonice care încearcă să extragă informații personale sau să vă convingă să faceți clic pe linkuri malițioase sau să descărcați fișiere atașate. Fiți sceptici și verificați legitimitatea oricărei solicitări înainte de a împărtăși informații sau de a întreprinde acțiuni.
 
 5. **Protejați-vă dispozitivele:** Păstrați-vă dispozitivele, inclusiv computerele și smartphone-urile, actualizate cu cele mai recente patch-uri de securitate și software antivirus. Evitați utilizarea rețelelor Wi-Fi publice pentru tranzacții sensibile și abțineți-vă să introduceți informații personale pe site-uri web nesecurizate.
 
@@ -73,7 +74,7 @@ Protejarea **scurturii de credit** este crucială pentru menținerea unui viitor
 
 Cu toate acestea, înghețarea creditului dvs. la birourile majore este doar începutul. Pentru a asigura o protecție maximă, se recomandă să vă înghețați creditul la birouri suplimentare, **bazele mai puțin cunoscute**. Resurse precum [inteltechniques.com](https://inteltechniques.com/freeze.html) oferă liste complete și instrucțiuni pentru înghețarea creditului la aceste birouri.
 
-Pe lângă înghețarea creditului, există și alte măsuri importante pe care le puteți lua pentru a vă proteja scorul de credit. **Monitorizarea regulată a raportului de credit**, utilizarea de parole puternice și unice**, precauția cu privire la informațiile personale**, vigilența față de escrocheriile de tip phishing**, protecția dispozitivelor** și luarea în considerare a serviciilor de protecție împotriva furtului de identitate** contribuie la o apărare solidă împotriva fraudei de credit și a furtului de identitate.
+Pe lângă înghețarea creditului, există și alte măsuri importante pe care le puteți lua pentru a vă proteja scorul de credit. **Verificarea regulată a raportului de credit**, **folosirea unor parole puternice și unice**, **prudența în privința informațiilor personale**, **vigilența față de escrocheriile de phishing**, **protejarea dispozitivelor** și **luarea în considerare a serviciilor de protecție împotriva furtului de identitate** contribuie la o apărare solidă împotriva fraudei de credit și a furtului de identitate.
 
 Prin implementarea acestor măsuri, puteți **reduce riscul de activitate neautorizată**, **menține controlul asupra viitorului dvs. financiar** și **proteja scorul dvs. de credit împotriva abuzurilor**.
 

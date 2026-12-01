@@ -9,6 +9,7 @@ tags: ["congelamento del credito", "punteggio di credito", "protezione dal furto
 cover: "/img/cover/A_lock_with_a_chain_wrapped_around_a_credit_score_report.webp"
 coverAlt: "Un lucchetto con una catena avvolto intorno a un rapporto di credito, che simboleggia la protezione e la sicurezza che il congelamento del credito offre contro il furto di identità e le frodi"
 coverCaption: ""
+lastmod: 2026-11-30
 ---
 
 ## Proteggete il vostro punteggio di credito: Proteggersi dalle frodi e dai furti d'identità
@@ -29,21 +30,21 @@ Per congelare il vostro credito presso i tre principali istituti di credito, seg
 
 ## Equifax
 
-- Online**: È possibile congelare il credito online visitando [https://www.equifax.com/personal/credit-report-services/credit-freeze/](https://www.equifax.com/personal/credit-report-services/credit-freeze/)
-- Per telefono**: Se preferite congelare il vostro credito per telefono, potete chiamare Equifax al numero 800-685-1111.
-- Per posta: È possibile congelare il credito anche per posta, inviando una richiesta a Equifax Security Freeze, PO Box 105788, Atlanta, Georgia 30348-5788.
+- **Online**: È possibile congelare il credito online visitando [https://www.equifax.com/personal/credit-report-services/credit-freeze/](https://www.equifax.com/personal/credit-report-services/credit-freeze/)
+- **Per telefono**: Se preferite congelare il vostro credito per telefono, potete chiamare Equifax al numero 800-685-1111.
+- **Per posta**: È possibile congelare il credito anche per posta, inviando una richiesta a Equifax Security Freeze, PO Box 105788, Atlanta, Georgia 30348-5788.
 
 ## Experian
 
-- Online**: Per congelare il vostro credito online con Experian, visitate il sito [https://www.experian.com/freeze/center.html](https://www.experian.com/freeze/center.html)
-- Per telefono**: Se preferite congelare il vostro credito per telefono, potete chiamare Experian al numero 888-397-3742.
-- Per posta: Per congelare il credito per posta, inviate una richiesta a Experian Security Freeze, PO Box 9554, Allen, TX 75013.
+- **Online**: Per congelare il vostro credito con Experian online, visitate [https://www.experian.com/freeze/center.html](https://www.experian.com/freeze/center.html).
+- **Per telefono**: Se preferite congelare il vostro credito per telefono, potete chiamare Experian al numero 888-397-3742.
+- **Per posta**: Per congelare il credito per posta, inviate una richiesta a Experian Security Freeze, PO Box 9554, Allen, TX 75013.
 
 ## TransUnion
 
-- Online**: È possibile congelare il proprio credito online con TransUnion visitando il sito [https://service.transunion.com/dss/orderStep1_form.page](https://service.transunion.com/dss/orderStep1_form.page)
-- Per telefono: Per congelare il credito per telefono con TransUnion, chiamare il numero 888-909-8872.
-- Per posta: Per congelare il credito per posta con TransUnion, inviate una richiesta a TransUnion LLC, PO Box 2000, Chester, PA 19016.
+- **Online**: È possibile congelare il credito online con TransUnion visitando [https://service.transunion.com/dss/orderStep1_form.page](https://service.transunion.com/dss/orderStep1_form.page).
+- **Per telefono**: Per congelare il credito per telefono con TransUnion, chiamare il numero 888-909-8872.
+- **Per posta**: Per congelare il credito per posta con TransUnion, inviate una richiesta a TransUnion LLC, PO Box 2000, Chester, PA 19016.
 
 ## Ulteriori passi per proteggere il vostro credito
 
@@ -53,13 +54,13 @@ Il **congelamento del credito** presso i tre principali istituti di credito è u
 
 Oltre al **congelamento del credito**, ci sono diversi altri accorgimenti che potete adottare per salvaguardare il vostro **punteggio di credito** e prevenire il **furto di identità**:
 
-1. **Controllate il vostro rapporto di credito**: controllate regolarmente il vostro rapporto di credito per identificare eventuali attività non autorizzate o errori. È possibile ottenere un rapporto di credito gratuito da ciascuno dei tre principali istituti di credito una volta ogni 12 mesi. Visitate [www.annualcreditreport.com](http://www.annualcreditreport.com) per richiedere i vostri rapporti.
+1. **Controllate il vostro rapporto di credito**: controllate regolarmente il vostro rapporto di credito per identificare eventuali attività non autorizzate o errori. È possibile ottenere un rapporto di credito gratuito da ciascuno dei tre principali istituti di credito una volta ogni 12 mesi. Visitate [Richiedi i tuoi rapporti di credito](http://www.annualcreditreport.com) per richiedere i vostri rapporti.
 
-2. [**Use strong passwords:**](https://simeononsecurity.com/articles/how-to-create-strong-passwords/) Create password forti e uniche per tutti i vostri conti finanziari. Evitate di usare la stessa password per più conti. Considerate l'utilizzo di uno strumento di gestione delle password per generare e archiviare in modo sicuro le vostre password.
+2. [**Usa password sicure:**](https://simeononsecurity.com/articles/how-to-create-strong-passwords/) Create password forti e uniche per tutti i vostri conti finanziari. Evitate di usare la stessa password per più conti. Considerate l'utilizzo di uno strumento di gestione delle password per generare e archiviare in modo sicuro le vostre password.
 
-3. [**Be cautious with personal information:**](https://simeononsecurity.com/articles/tips-for-secure-e-commerce-transactions-and-safe-online-shopping/) Fate attenzione quando condividete informazioni personali, sia online che offline. Fornite dati sensibili come il numero di previdenza sociale o le informazioni sul conto corrente bancario solo quando è necessario e a soggetti fidati.
+3. [**Fai attenzione quando condividi informazioni personali:**](https://simeononsecurity.com/articles/tips-for-secure-e-commerce-transactions-and-safe-online-shopping/) Fate attenzione quando condividete informazioni personali, sia online che offline. Fornite dati sensibili come il numero di previdenza sociale o le informazioni sul conto corrente bancario solo quando è necessario e a soggetti fidati.
 
-4. [**Beware of phishing scams:**](https://simeononsecurity.com/articles/what-is-a-common-indicator-of-a-phishing-attempt/) Rimanete vigili contro le truffe di phishing, che spesso consistono in e-mail o telefonate non richieste che tentano di estrarre informazioni personali o di indurvi a cliccare su link dannosi o a scaricare allegati. Siate scettici e verificate la legittimità di qualsiasi richiesta prima di condividere informazioni o intraprendere azioni.
+4. [**Attenzione alle truffe di phishing:**](https://simeononsecurity.com/articles/what-is-a-common-indicator-of-a-phishing-attempt/) Rimanete vigili contro le truffe di phishing, che spesso consistono in e-mail o telefonate non richieste che tentano di estrarre informazioni personali o di indurvi a cliccare su link dannosi o a scaricare allegati. Siate scettici e verificate la legittimità di qualsiasi richiesta prima di condividere informazioni o intraprendere azioni.
 
 5. **Proteggete i vostri dispositivi:** Mantenete i vostri dispositivi, compresi computer e smartphone, aggiornati con le ultime patch di sicurezza e software antivirus. Evitate di utilizzare le reti Wi-Fi pubbliche per le transazioni sensibili e astenetevi dall'inserire informazioni personali su siti web non protetti.
 
