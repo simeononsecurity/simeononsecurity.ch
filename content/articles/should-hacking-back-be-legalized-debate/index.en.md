@@ -88,4 +88,3 @@ The question of whether hacking back should be legalized is a complex one. While
 1. [Computer Fraud and Abuse Act (CFAA)](https://www.law.cornell.edu/uscode/text/18/1030)
 2. [Electronic Communications Privacy Act (ECPA)](https://www.law.cornell.edu/uscode/text/18/2511)
 3. [Budapest Convention on Cybercrime](https://coe.int/en/web/cybercrime/the-budapest-convention)
-lastmod: 2026-10-11
