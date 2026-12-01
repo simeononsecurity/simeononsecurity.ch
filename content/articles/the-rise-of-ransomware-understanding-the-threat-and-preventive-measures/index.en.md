@@ -60,4 +60,3 @@ By implementing preventive measures, individuals and organizations can reduce th
 - [cybersecurityventures.com - Global Ransomware Damage Costs Predicted To Reach $20 Billion (USD) By 2021](https://cybersecurityventures.com/global-ransomware-damage-costs-predicted-to-reach-20-billion-usd-by-2021/#:~:text=The%20damages%20for%202018%20were,fastest%20growing%20type%20of%20cybercrime.)
 - [NCCIC - WHAT IS WANNACRY/WANACRYPT0R?](https://www.cisa.gov/sites/default/files/FactSheets/NCCIC%20ICS_FactSheet_WannaCry_Ransomware_S508C.pdf)
 - [Wikipedia - Colonial Pipeline ransomware attack](https://en.wikipedia.org/wiki/Colonial_Pipeline_ransomware_attack)
-lastmod: 2026-10-11
