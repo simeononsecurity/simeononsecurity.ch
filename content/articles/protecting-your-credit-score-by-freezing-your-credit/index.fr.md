@@ -9,6 +9,7 @@ tags: ["gel du crédit", "score de crédit", "protection contre l'usurpation d'i
 cover: "/img/cover/A_lock_with_a_chain_wrapped_around_a_credit_score_report.webp"
 coverAlt: "Un cadenas avec une chaîne enroulée autour d'un rapport de score de crédit, symbolisant la protection et la sécurité que le gel de votre crédit apporte contre le vol d'identité et la fraude"
 coverCaption: ""
+lastmod: 2026-11-30
 ---
 
 ## Protégez votre score de crédit : Protection contre la fraude et l'usurpation d'identité
@@ -29,21 +30,21 @@ Pour geler votre crédit auprès des trois principaux bureaux de crédit, suivez
 
 ## Equifax
 
-- En ligne** : Vous pouvez geler votre crédit en ligne en visitant [https://www.equifax.com/personal/credit-report-services/credit-freeze/](https://www.equifax.com/personal/credit-report-services/credit-freeze/)
-- Par téléphone** : Si vous préférez geler votre crédit par téléphone, vous pouvez appeler Equifax au 800-685-1111.
-- Par courrier** : Vous pouvez également geler votre crédit par courrier en envoyant une demande à Equifax Security Freeze, PO Box 105788, Atlanta, Georgia 30348-5788.
+- **En ligne** : Vous pouvez geler votre crédit en ligne en visitant [https://www.equifax.com/personal/credit-report-services/credit-freeze/](https://www.equifax.com/personal/credit-report-services/credit-freeze/)
+- **Par téléphone** : Si vous préférez geler votre crédit par téléphone, appelez Equifax au 800-685-1111.
+- **Par courrier** : Vous pouvez aussi geler votre crédit par courrier en envoyant une demande à Equifax Security Freeze, PO Box 105788, Atlanta, Georgia 30348-5788.
 
 ## Experian
 
-- En ligne** : Pour geler votre crédit en ligne avec Experian, visitez le site [https://www.experian.com/freeze/center.html](https://www.experian.com/freeze/center.html)
-- Par téléphone** : Si vous préférez geler votre crédit par téléphone, vous pouvez appeler Experian au 888-397-3742.
-- Par courrier** : Pour geler votre crédit par courrier, envoyez une demande à Experian Security Freeze, PO Box 9554, Allen, TX 75013.
+- **En ligne** : Pour geler votre crédit auprès d’Experian, visitez [https://www.experian.com/freeze/center.html](https://www.experian.com/freeze/center.html).
+- **Par téléphone** : Si vous préférez geler votre crédit par téléphone, appelez Experian au 888-397-3742.
+- **Par courrier** : Pour geler votre crédit par courrier, envoyez une demande à Experian Security Freeze, PO Box 9554, Allen, TX 75013.
 
 ## TransUnion
 
-- En ligne** : Vous pouvez geler votre crédit en ligne avec TransUnion en visitant [https://service.transunion.com/dss/orderStep1_form.page](https://service.transunion.com/dss/orderStep1_form.page)
-- Par téléphone** : Pour geler votre crédit par téléphone avec TransUnion, appelez le 888-909-8872.
-- Par courrier** : Pour geler votre crédit par courrier avec TransUnion, envoyez une demande à TransUnion LLC, PO Box 2000, Chester, PA 19016.
+- **En ligne** : Vous pouvez geler votre crédit auprès de TransUnion sur [https://service.transunion.com/dss/orderStep1_form.page](https://service.transunion.com/dss/orderStep1_form.page).
+- **Par téléphone** : Pour geler votre crédit auprès de TransUnion par téléphone, appelez le 888-909-8872.
+- **Par courrier** : Pour geler votre crédit auprès de TransUnion par courrier, envoyez une demande à TransUnion LLC, PO Box 2000, Chester, PA 19016.
 
 ## Mesures supplémentaires pour protéger votre crédit
 
@@ -53,13 +54,13 @@ Bien que le **gel de votre crédit** auprès des trois principaux bureaux de cr�
 
 Outre le **gel de votre crédit**, il existe plusieurs autres mesures que vous pouvez prendre pour protéger votre **crédit score** et prévenir le **vol d'identité** :
 
-1. **Surveillez votre dossier de crédit:** Consultez régulièrement votre dossier de crédit pour repérer toute activité non autorisée ou toute erreur. Vous pouvez obtenir un rapport de crédit gratuit auprès de chacun des trois principaux bureaux de crédit une fois tous les 12 mois. Visitez le site [www.annualcreditreport.com](http://www.annualcreditreport.com) pour demander vos rapports.
+1. **Surveillez votre dossier de crédit:** Consultez régulièrement votre dossier de crédit pour repérer toute activité non autorisée ou toute erreur. Vous pouvez obtenir un rapport de crédit gratuit auprès de chacun des trois principaux bureaux de crédit une fois tous les 12 mois. Visitez le site [Demandez vos rapports de solvabilité](http://www.annualcreditreport.com) pour demander vos rapports.
 
-2. [**Use strong passwords:**](https://simeononsecurity.com/articles/how-to-create-strong-passwords/) Créez des mots de passe forts et uniques pour tous vos comptes financiers. Évitez d'utiliser le même mot de passe pour plusieurs comptes. Envisagez d'utiliser un gestionnaire de mots de passe pour générer et stocker vos mots de passe en toute sécurité.
+2. [**Utilisez des mots de passe robustes :**](https://simeononsecurity.com/articles/how-to-create-strong-passwords/) Créez des mots de passe forts et uniques pour tous vos comptes financiers. Évitez d'utiliser le même mot de passe pour plusieurs comptes. Envisagez d'utiliser un gestionnaire de mots de passe pour générer et stocker vos mots de passe en toute sécurité.
 
-3. [**Be cautious with personal information:**](https://simeononsecurity.com/articles/tips-for-secure-e-commerce-transactions-and-safe-online-shopping/) Faites preuve de prudence lorsque vous communiquez des informations personnelles, en ligne et hors ligne. Ne fournissez des informations sensibles telles que votre numéro de sécurité sociale ou vos informations bancaires qu'en cas de nécessité et à des entités de confiance.
+3. [**Soyez prudent lorsque vous partagez des renseignements personnels :**](https://simeononsecurity.com/articles/tips-for-secure-e-commerce-transactions-and-safe-online-shopping/) Faites preuve de prudence lorsque vous communiquez des informations personnelles, en ligne et hors ligne. Ne fournissez des informations sensibles telles que votre numéro de sécurité sociale ou vos informations bancaires qu'en cas de nécessité et à des entités de confiance.
 
-4. [**Beware of phishing scams:**](https://simeononsecurity.com/articles/what-is-a-common-indicator-of-a-phishing-attempt/) Restez vigilant face aux escroqueries par hameçonnage, qui consistent souvent en des courriels ou des appels téléphoniques non sollicités visant à vous soutirer des informations personnelles ou à vous inciter à cliquer sur des liens malveillants ou à télécharger des pièces jointes. Soyez sceptique et vérifiez la légitimité de toute demande avant de partager des informations ou d'agir.
+4. [**Méfiez-vous des tentatives d’hameçonnage :**](https://simeononsecurity.com/articles/what-is-a-common-indicator-of-a-phishing-attempt/) Restez vigilant face aux escroqueries par hameçonnage, qui consistent souvent en des courriels ou des appels téléphoniques non sollicités visant à vous soutirer des informations personnelles ou à vous inciter à cliquer sur des liens malveillants ou à télécharger des pièces jointes. Soyez sceptique et vérifiez la légitimité de toute demande avant de partager des informations ou d'agir.
 
 5. **Protégez vos appareils:** Gardez vos appareils, y compris les ordinateurs et les smartphones, à jour avec les derniers correctifs de sécurité et les logiciels antivirus. Évitez d'utiliser les réseaux Wi-Fi publics pour des transactions sensibles et ne saisissez pas d'informations personnelles sur des sites web non sécurisés.
 

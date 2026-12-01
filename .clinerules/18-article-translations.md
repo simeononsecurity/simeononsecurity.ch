@@ -863,10 +863,16 @@
   fixture. Translate generic headers such as `Total certifications`.
   Keep `Plex Media Server` as the official product name in comparison headers.
   Localize descriptions such as `Plex Media Server Settings`.
+  Catalan uses `Component` as a standalone table heading. Keep the exception
+  restricted to the exact Catalan cell. Translate longer English labels such as
+  `Component description`.
   A standalone `Cost` cell is valid in Catalan and Romanian; the checker exempts
   only that exact word, not longer English labels such as `Cost per user`.
   `Performance` is an established French label; keep the checker exemption exact
   to that standalone French word.
+  French uses `guide` in localized internal link labels. Accept the shared word
+  within otherwise localized labels. The checker still flags a copied complete
+  label or shared English wording that independently triggers the detector.
   Translate common English prose verbs when they appear inside localized
   paragraphs. The checker blocks source-matching verbs such as `offers`,
   `provides`, `includes`, and `supports`, even when the rest of the paragraph

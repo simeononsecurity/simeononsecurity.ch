@@ -9,6 +9,7 @@ tags: ["zamrożenie kredytu", "ocena kredytowa", "Ochrona przed kradzieżą toż
 cover: "/img/cover/A_lock_with_a_chain_wrapped_around_a_credit_score_report.webp"
 coverAlt: "Zamek z łańcuchem owiniętym wokół raportu oceny kredytowej, symbolizujący ochronę i bezpieczeństwo, jakie zamrożenie kredytu zapewnia przed kradzieżą tożsamości i oszustwami"
 coverCaption: ""
+lastmod: 2026-11-30
 ---
 
 ## Chroń swoją zdolność kredytową: Ochrona przed oszustwami i kradzieżą tożsamości
@@ -29,21 +30,21 @@ Aby zamrozić swój kredyt w trzech głównych biurach kredytowych, wykonaj nast
 
 ## Equifax
 
-- Online**: Możesz zamrozić swój kredyt online, odwiedzając stronę [https://www.equifax.com/personal/credit-report-services/credit-freeze/](https://www.equifax.com/personal/credit-report-services/credit-freeze/)
-- Telefonicznie**: Jeśli wolisz zamrozić swój kredyt telefonicznie, możesz zadzwonić do Equifax pod numer 800-685-1111.
-- Pocztą**: Możesz również zamrozić swój kredyt pocztą, wysyłając wniosek na adres Equifax Security Freeze, PO Box 105788, Atlanta, Georgia 30348-5788.
+- **Online**: Możesz zamrozić swój kredyt online, odwiedzając stronę [https://www.equifax.com/personal/credit-report-services/credit-freeze/](https://www.equifax.com/personal/credit-report-services/credit-freeze/)
+- **Telefonicznie**: Jeśli wolisz zamrozić swój kredyt telefonicznie, możesz zadzwonić do Equifax pod numer 800-685-1111.
+- **Pocztą**: Możesz również zamrozić swój kredyt pocztą, wysyłając wniosek na adres Equifax Security Freeze, PO Box 105788, Atlanta, Georgia 30348-5788.
 
 ## Experian
 
-- Online**: Aby zamrozić swój kredyt online w Experian, odwiedź stronę [https://www.experian.com/freeze/center.html](https://www.experian.com/freeze/center.html)
-- Telefonicznie**: Jeśli wolisz zamrozić swój kredyt telefonicznie, możesz zadzwonić do Experian pod numer 888-397-3742.
-- Pocztą**: Aby zamrozić swój kredyt pocztą, wyślij wniosek na adres Experian Security Freeze, PO Box 9554, Allen, TX 75013.
+- **Online**: Aby zamrozić swój kredyt online w Experian, odwiedź stronę [https://www.experian.com/freeze/center.html](https://www.experian.com/freeze/center.html)
+- **Telefonicznie**: Jeśli wolisz zamrozić swój kredyt telefonicznie, możesz zadzwonić do Experian pod numer 888-397-3742.
+- **Pocztą**: Aby zamrozić swój kredyt pocztą, wyślij wniosek na adres Experian Security Freeze, PO Box 9554, Allen, TX 75013.
 
 ## TransUnion
 
-- Online**: Możesz zamrozić swój kredyt online w TransUnion, odwiedzając stronę [https://service.transunion.com/dss/orderStep1_form.page](https://service.transunion.com/dss/orderStep1_form.page)
-- Przez telefon**: Aby zamrozić kredyt przez telefon z TransUnion, zadzwoń pod numer 888-909-8872.
-- Pocztą**: Aby zamrozić swój kredyt pocztą z TransUnion, wyślij wniosek do TransUnion LLC, PO Box 2000, Chester, PA 19016.
+- **Online**: Możesz zamrozić swój kredyt online w TransUnion, odwiedzając stronę [https://service.transunion.com/dss/orderStep1_form.page](https://service.transunion.com/dss/orderStep1_form.page)
+- **Telefonicznie**: Aby zamrozić kredyt przez telefon w TransUnion, zadzwoń pod numer 888-909-8872.
+- **Pocztą**: Aby zamrozić swój kredyt pocztą z TransUnion, wyślij wniosek do TransUnion LLC, PO Box 2000, Chester, PA 19016.
 
 ## Dodatkowe kroki w celu ochrony kredytu
 
@@ -53,13 +54,13 @@ Chociaż **zamrożenie kredytu** w trzech głównych biurach jest ważnym pierws
 
 Oprócz **zamrożenia kredytu**, istnieje kilka innych kroków, które możesz podjąć, aby zabezpieczyć swój **wynik kredytowy** i zapobiec **kradzieży tożsamości**:
 
-1. **Monitoruj swój raport kredytowy:** Regularnie przeglądaj swój raport kredytowy, aby zidentyfikować wszelkie nieautoryzowane działania lub błędy. Możesz uzyskać bezpłatny raport kredytowy z każdego z trzech głównych biur kredytowych raz na 12 miesięcy. Odwiedź [www.annualcreditreport.com](http://www.annualcreditreport.com) aby poprosić o raporty.
+1. **Monitoruj swój raport kredytowy:** Regularnie przeglądaj swój raport kredytowy, aby zidentyfikować wszelkie nieautoryzowane działania lub błędy. Możesz uzyskać bezpłatny raport kredytowy z każdego z trzech głównych biur kredytowych raz na 12 miesięcy. Odwiedź [Poproś o raporty kredytowe](http://www.annualcreditreport.com) aby poprosić o raporty.
 
-2. [**Use strong passwords:**](https://simeononsecurity.com/articles/how-to-create-strong-passwords/) Twórz silne i unikalne hasła do wszystkich swoich kont finansowych. Unikaj używania tego samego hasła do wielu kont. Rozważ użycie menedżera haseł do generowania i bezpiecznego przechowywania haseł.
+2. [**Używaj silnych haseł:**](https://simeononsecurity.com/articles/how-to-create-strong-passwords/) Twórz silne i unikalne hasła do wszystkich swoich kont finansowych. Unikaj używania tego samego hasła do wielu kont. Rozważ użycie menedżera haseł do generowania i bezpiecznego przechowywania haseł.
 
-3. [**Be cautious with personal information:**](https://simeononsecurity.com/articles/tips-for-secure-e-commerce-transactions-and-safe-online-shopping/) Zachowaj ostrożność podczas udostępniania danych osobowych, zarówno online, jak i offline. Dane wrażliwe, takie jak numer ubezpieczenia społecznego lub informacje o koncie bankowym, należy podawać tylko wtedy, gdy jest to konieczne i zaufanym podmiotom.
+3. [**Ostrożnie udostępniaj dane osobowe:**](https://simeononsecurity.com/articles/tips-for-secure-e-commerce-transactions-and-safe-online-shopping/) Zachowaj ostrożność podczas udostępniania danych osobowych, zarówno online, jak i offline. Dane wrażliwe, takie jak numer ubezpieczenia społecznego lub informacje o koncie bankowym, należy podawać tylko wtedy, gdy jest to konieczne i zaufanym podmiotom.
 
-4. [**Beware of phishing scams:**](https://simeononsecurity.com/articles/what-is-a-common-indicator-of-a-phishing-attempt/) Zachowaj czujność przed oszustwami typu phishing, które często obejmują niechciane wiadomości e-mail lub połączenia telefoniczne próbujące wyłudzić dane osobowe lub nakłonić do kliknięcia złośliwych linków lub pobrania załączników. Bądź sceptyczny i weryfikuj zasadność wszelkich próśb przed udostępnieniem informacji lub podjęciem działań.
+4. [**Uważaj na oszustwa phishingowe:**](https://simeononsecurity.com/articles/what-is-a-common-indicator-of-a-phishing-attempt/) Zachowaj czujność przed oszustwami typu phishing, które często obejmują niechciane wiadomości e-mail lub połączenia telefoniczne próbujące wyłudzić dane osobowe lub nakłonić do kliknięcia złośliwych linków lub pobrania załączników. Bądź sceptyczny i weryfikuj zasadność wszelkich próśb przed udostępnieniem informacji lub podjęciem działań.
 
 5. **Chroń swoje urządzenia:** Aktualizuj swoje urządzenia, w tym komputery i smartfony, najnowszymi poprawkami bezpieczeństwa i oprogramowaniem antywirusowym. Unikaj korzystania z publicznych sieci Wi-Fi do poufnych transakcji i powstrzymaj się od wprowadzania danych osobowych na niezabezpieczonych stronach internetowych.
 

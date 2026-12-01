@@ -1,10 +1,10 @@
 ---
 title: "10 bune practici de securitate PowerShell pentru protejarea scripturilor"
 date: 2023-07-25
-lastmod: 2026-10-21
+lastmod: 2026-11-30
 toc: true
 draft: false
-description: "Aflați cele mai bune 10 practici esențiale de securitate PowerShell pentru a vă proteja scripturile, parolele și informațiile sensibile. Îmbunătățiți securitatea mediului dumneavoastră PowerShell și protejați-vă împotriva accesului neautorizat și a potențialelor breșe de securitate."
+description: "Protejați scripturile și sesiunile PowerShell prin controale de execuție, semnarea codului, gestionarea secretelor, restricții de acces și înregistrarea activităților."
 genre: ["Cele mai bune practici de securitate PowerShell", "Securitatea scripturilor", "Securitatea parolei", "Securitate IT", "Securitatea cibernetică", "Administrare Windows", "Automatizare", "Codare securizată", "Securitatea rețelei", "Protecția datelor"]
 tags: ["Cele mai bune practici de securitate PowerShell", "Cele mai bune practici de securitate a parolelor PowerShell", "cele mai bune practici pentru securizarea și utilizarea PowerShell", "politica de execuție a scripturilor", "semnarea codului", "controlul accesului utilizatorilor", "securitatea parolei", "parolele hardcoding", "parole puternice", "politici de rotație a parolelor", "protejarea scripturilor PowerShell", "protejarea parolelor în PowerShell", "gestionarea executării scripturilor în PowerShell", "securizarea informațiilor sensibile în PowerShell", "îmbunătățirea securității PowerShell"]
 cover: "/img/cover/A_symbolic_illustration_showing_a_shield_prot.webp"
@@ -16,7 +16,7 @@ coverCaption: "Protejați-vă scripturile PowerShell cu practici de securitate e
 
 PowerShell este un limbaj de scripting puternic și un cadru de automatizare dezvoltat de Microsoft. Acesta oferă administratorilor și dezvoltatorilor o gamă largă de capabilități pentru gestionarea și automatizarea mediilor Windows. Cu toate acestea, ca în cazul oricărui instrument puternic, este esențial să se respecte **cele mai bune practici pentru securitatea PowerShell** pentru a preveni accesul neautorizat, a proteja informațiile sensibile și a minimiza riscul de breșe de securitate.
 
-În acest articol, vom explora **cele mai bune practici de securitate pentru PowerShell**, concentrându-ne pe securitatea scripturilor și a parolelor. Prin implementarea acestor practici, vă puteți asigura că scripturile și parolele PowerShell rămân securizate, reducând potențialul de activitate malițioasă și de încălcare a datelor.
+În acest articol, vom explora [**cele mai bune practici de securitate pentru PowerShell**](https://simeononsecurity.com/articles/secure-coding-standards-for-powershell/), concentrându-ne pe securitatea scripturilor și a parolelor. Prin implementarea acestor practici, vă puteți asigura că scripturile și parolele PowerShell rămân securizate, reducând potențialul de activitate malițioasă și de încălcare a datelor.
 
 ## Înțelegerea securității PowerShell
 

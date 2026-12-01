@@ -9,6 +9,7 @@ tags: ["congelación del crédito", "puntuación de crédito", "protección fren
 cover: "/img/cover/A_lock_with_a_chain_wrapped_around_a_credit_score_report.webp"
 coverAlt: "Un candado con una cadena que rodea un informe de solvencia, símbolo de la protección y la seguridad que ofrece la congelación del crédito contra el robo de identidad y el fraude"
 coverCaption: ""
+lastmod: 2026-11-30
 ---
 
 ## Proteja su puntuación de crédito: Protección contra el fraude y el robo de identidad
@@ -29,21 +30,21 @@ Para congelar su crédito en las tres principales agencias de crédito, siga est
 
 ## Equifax
 
-- En línea**: Puede congelar su crédito en línea visitando [https://www.equifax.com/personal/credit-report-services/credit-freeze/](https://www.equifax.com/personal/credit-report-services/credit-freeze/)
-- Por teléfono**: Si prefiere congelar su crédito por teléfono, puede llamar a Equifax al 800-685-1111.
-- Por correo**: También puede congelar su crédito por correo enviando una solicitud a Equifax Security Freeze, PO Box 105788, Atlanta, Georgia 30348-5788.
+- **En línea**: Puede congelar su crédito en línea visitando [https://www.equifax.com/personal/credit-report-services/credit-freeze/](https://www.equifax.com/personal/credit-report-services/credit-freeze/)
+- **Por teléfono**: Si prefiere congelar su crédito por teléfono, puede llamar a Equifax al 800-685-1111.
+- **Por correo**: También puede congelar su crédito por correo enviando una solicitud a Equifax Security Freeze, PO Box 105788, Atlanta, Georgia 30348-5788.
 
 ## Experian
 
-- En línea**: Para congelar su crédito en línea con Experian, visite [https://www.experian.com/freeze/center.html](https://www.experian.com/freeze/center.html)
-- Por teléfono**: Si prefiere congelar su crédito por teléfono, puede llamar a Experian al 888-397-3742.
-- Por correo**: Para congelar su crédito por correo, envíe una solicitud a Experian Security Freeze, PO Box 9554, Allen, TX 75013.
+- **En línea**: Para congelar su crédito en línea con Experian, visite [https://www.experian.com/freeze/center.html](https://www.experian.com/freeze/center.html).
+- **Por teléfono**: Si prefiere congelar su crédito por teléfono, puede llamar a Experian al 888-397-3742.
+- **Por correo**: Para congelar su crédito por correo, envíe una solicitud a Experian Security Freeze, PO Box 9554, Allen, TX 75013.
 
 ## TransUnion
 
-- En línea**: Usted puede congelar su crédito en línea con TransUnion visitando [https://service.transunion.com/dss/orderStep1_form.page](https://service.transunion.com/dss/orderStep1_form.page)
-- Por teléfono**: Para congelar su crédito por teléfono con TransUnion, llame al 888-909-8872.
-- Por Correo**: Para congelar su crédito por correo con TransUnion, envíe una solicitud a TransUnion LLC, PO Box 2000, Chester, PA 19016.
+- **En línea**: Puede congelar su crédito por Internet con TransUnion en [https://service.transunion.com/dss/orderStep1_form.page](https://service.transunion.com/dss/orderStep1_form.page).
+- **Por teléfono**: Para congelar su crédito por teléfono con TransUnion, llame al 888-909-8872.
+- **Por correo**: Para congelar su crédito por correo con TransUnion, envíe una solicitud a TransUnion LLC, PO Box 2000, Chester, PA 19016.
 
 ## Pasos adicionales para proteger su crédito
 
@@ -53,13 +54,13 @@ Si bien **congelar su crédito** en las tres principales agencias es un primer p
 
 Además de **congelar tu crédito**, hay otras medidas que puedes tomar para proteger tu **puntuación crediticia** y evitar el **robo de identidad**:
 
-1. **Revise regularmente su informe crediticio para identificar cualquier actividad no autorizada o error. Puede obtener un informe de crédito gratuito de cada una de las tres principales agencias de crédito una vez cada 12 meses. Visite [www.annualcreditreport.com](http://www.annualcreditreport.com) para solicitar sus informes.
+1. **Revise su informe de crédito:** Consulte periódicamente su informe para detectar actividades no autorizadas o errores. Puede obtener gratis un informe de cada una de las tres principales agencias cada 12 meses. Visite [www.annualcreditreport.com](http://www.annualcreditreport.com) para solicitar sus informes.
 
-2. [**Use strong passwords:**](https://simeononsecurity.com/articles/how-to-create-strong-passwords/) Cree contraseñas fuertes y únicas para todas sus cuentas financieras. Evite utilizar la misma contraseña para varias cuentas. Considera la posibilidad de utilizar una herramienta de gestión de contraseñas para generarlas y almacenarlas de forma segura.
+2. [**Usa contraseñas seguras:**](https://simeononsecurity.com/articles/how-to-create-strong-passwords/) Cree contraseñas fuertes y únicas para todas sus cuentas financieras. Evite utilizar la misma contraseña para varias cuentas. Considera la posibilidad de utilizar una herramienta de gestión de contraseñas para generarlas y almacenarlas de forma segura.
 
-3. [**Be cautious with personal information:**](https://simeononsecurity.com/articles/tips-for-secure-e-commerce-transactions-and-safe-online-shopping/) Tenga cuidado al compartir información personal, tanto en línea como fuera de ella. Solo facilite datos confidenciales, como su número de la Seguridad Social o información sobre cuentas bancarias, cuando sea necesario y a entidades de confianza.
+3. [**Ten cuidado al compartir información personal:**](https://simeononsecurity.com/articles/tips-for-secure-e-commerce-transactions-and-safe-online-shopping/) Tenga cuidado al compartir información personal, tanto en línea como fuera de ella. Solo facilite datos confidenciales, como su número de la Seguridad Social o información sobre cuentas bancarias, cuando sea necesario y a entidades de confianza.
 
-4. [**Beware of phishing scams:**](https://simeononsecurity.com/articles/what-is-a-common-indicator-of-a-phishing-attempt/) Manténgase alerta ante las estafas de phishing, que suelen consistir en correos electrónicos o llamadas telefónicas no solicitados con los que intentan sonsacarle información personal o engañarle para que haga clic en enlaces maliciosos o descargue archivos adjuntos. Sé escéptico y verifica la legitimidad de cualquier solicitud antes de compartir información o actuar.
+4. [**Cuidado con las estafas de phishing:**](https://simeononsecurity.com/articles/what-is-a-common-indicator-of-a-phishing-attempt/) Manténgase alerta ante las estafas de phishing, que suelen consistir en correos electrónicos o llamadas telefónicas no solicitados con los que intentan sonsacarle información personal o engañarle para que haga clic en enlaces maliciosos o descargue archivos adjuntos. Sé escéptico y verifica la legitimidad de cualquier solicitud antes de compartir información o actuar.
 
 5. **Proteja sus dispositivos:** Mantenga sus dispositivos, incluidos ordenadores y teléfonos inteligentes, actualizados con los últimos parches de seguridad y software antivirus. Evite utilizar redes Wi-Fi públicas para transacciones sensibles y absténgase de introducir información personal en sitios web no seguros.
 
