@@ -1183,6 +1183,15 @@ class FencedProseTests(unittest.TestCase):
             ["table 1, row 1, cell 1: description", english_phrase],
         )
 
+    def test_catalan_component_header_does_not_exempt_copied_phrases(self):
+        table = "| Component | Component description |\n| --- | --- |\n"
+        english_phrase = "table 1, row 1, cell 2: component description"
+        self.assertEqual(copied_english_table_cells(table, table, "ca"), [english_phrase])
+        self.assertEqual(
+            copied_english_table_cells(table, table, "de"),
+            ["table 1, row 1, cell 1: component", english_phrase],
+        )
+
     def test_model_table_cognate_does_not_exempt_copied_phrases(self):
         table = "| Model | Model A | Fortinet Score | AMP for Networks Settings |\n| --- | --- | --- | --- |\n"
         expected = [
@@ -2997,6 +3006,25 @@ class FencedProseTests(unittest.TestCase):
                 findings = copied_english_internal_link_labels(source, target, "fr")
 
         self.assertEqual(findings, [])
+
+    def test_french_guide_cognate_still_blocks_english_internal_link_labels(self):
+        url = "/articles/local-ai-model-gpu-context-guide/"
+        source = f"[GPU and context planning guide]({url})"
+        localized = f"[guide de planification GPU et contexte]({url})"
+        with TemporaryDirectory() as temporary_directory:
+            articles = Path(temporary_directory)
+            sibling = articles / "local-ai-model-gpu-context-guide"
+            sibling.mkdir()
+            (sibling / "index.fr.md").write_text(
+                "---\ntitle: 'Planifier un modèle local et son contexte'\n---\n",
+                encoding="utf-8",
+            )
+            with patch("check_translation_english_leakage.ARTICLES", articles):
+                self.assertEqual(copied_english_internal_link_labels(source, localized, "fr"), [])
+                self.assertEqual(
+                    copied_english_internal_link_labels(source, source, "fr"),
+                    [f"GPU and context planning guide => GPU and context planning guide => {url}"],
+                )
 
     def test_internal_link_gate_preserves_the_startmail_brand_label(self):
         url = "https://simeononsecurity.com/articles/secure-email-service-startmail/"

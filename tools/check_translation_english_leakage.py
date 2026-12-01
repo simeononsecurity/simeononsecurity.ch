@@ -169,6 +169,7 @@ ENGLISH_INTERNAL_LINK_DESCRIPTIVE_WORDS = {
     "protect", "privacy", "security", "what", "think", "your", "how", "read",
 }
 LOCALIZED_TECHNICAL_LOANWORDS = {
+    "fr": {"guide"},
     # Italian uses "password" in standard phrases such as "gestore di password".
     # Exact copied labels still fail the equality check below.
     "it": {"password"},
@@ -1763,7 +1764,7 @@ def markdown_structure_differences(source: str, target: str) -> dict[str, tuple[
 
 
 TABLE_SHARED_TERMS = {
-    "ca": {"cost", "model"},
+    "ca": {"component", "cost", "model"},
     "fr": {"description", "performance"},
     "nl": {"model"},
     "pl": {"model"},
