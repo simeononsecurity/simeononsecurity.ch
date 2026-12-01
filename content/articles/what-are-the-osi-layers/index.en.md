@@ -116,4 +116,3 @@ References:
 - [FTP](https://en.wikipedia.org/wiki/File_Transfer_Protocol)
 - [SMTP](https://en.wikipedia.org/wiki/Simple_Mail_Transfer_Protocol)
 - [DNS](https://www.cloudflare.com/learning/dns/what-is-dns/)
-lastmod: 2026-10-11
