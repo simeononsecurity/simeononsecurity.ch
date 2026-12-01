@@ -93,4 +93,3 @@ ______
 
 - [Open-source security tools](https://en.wikipedia.org/wiki/Open-source_software_security)
 - [Commercial security tools](https://en.wikipedia.org/wiki/Computer_security_software)
-lastmod: 2026-10-11
