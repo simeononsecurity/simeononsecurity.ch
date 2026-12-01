@@ -62,5 +62,3 @@ By understanding the differences and capabilities of each version, developers ca
 - [Azure](https://azure.microsoft.com/)
 - [SQL Server](https://www.microsoft.com/en-us/sql-server/)
 - [Azure DevOps](https://azure.microsoft.com/services/devops/)
-
-lastmod: 2026-10-11
