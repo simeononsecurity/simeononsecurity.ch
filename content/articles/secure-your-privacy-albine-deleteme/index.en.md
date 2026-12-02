@@ -1,7 +1,7 @@
 ---
 title: "Secure Your Privacy with Albine DeleteMe"
 date: 2023-08-21
-lastmod: 2026-10-11
+lastmod: 2026-12-02
 toc: true
 draft: false
 description: "Discover the power of Albine DeleteMe, a data privacy service that helps you to protect your personal information, ensuring online safety and peace of mind."
@@ -102,8 +102,3 @@ ______
 3. California Consumer Privacy Act (CCPA): [https://oag.ca.gov/privacy/ccpa](https://oag.ca.gov/privacy/ccpa)
 
 This article was written with the goal of providing accurate, informative, and SEO-optimized content to help readers understand the importance of data privacy and the role [**Albine DeleteMe**](https://dnt.abine.com/#/ref_register/pC8ZbvQtt) plays in safeguarding personal information.
-
-
-
-
-lastmod: 2026-10-11
