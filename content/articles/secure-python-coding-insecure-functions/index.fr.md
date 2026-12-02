@@ -1,7 +1,7 @@
 ---
 title: "Coder en Python de manière sécurisée"
 date: 2023-09-26
-lastmod: 2026-11-14
+lastmod: 2026-12-02
 toc: true
 draft: false
 description: "Apprenez à écrire du code Python sûr en évitant les fonctions risquées et en adoptant des pratiques pour créer des applications robustes et fiables."
@@ -149,7 +149,7 @@ hashed_password = bcrypt.hashpw(password.encode('utf-8'), bcrypt.gensalt())
 
 ## **Alternatives plus sûres et bonnes pratiques**
 
-### Préférez **`requests`** à **`urllib`**
+### Préférez **`requests`** à `urllib`
 
 Pour envoyer des requêtes HTTP, privilégiez la bibliothèque **`requests`** plutôt que `urllib`, qui est dépassée. `requests` fournit une interface plus simple et sûre pour envoyer des requêtes HTTP et traiter les réponses.
 

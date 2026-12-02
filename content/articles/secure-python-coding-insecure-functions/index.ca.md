@@ -1,7 +1,7 @@
 ---
 title: "Programació segura amb Python"
 date: 2023-09-26
-lastmod: 2026-11-14
+lastmod: 2026-12-02
 toc: true
 draft: false
 description: "Aprèn a escriure codi Python segur, evitar funcions insegures i aplicar bones pràctiques per crear aplicacions robustes i fiables."
@@ -149,7 +149,7 @@ hashed_password = bcrypt.hashpw(password.encode('utf-8'), bcrypt.gensalt())
 
 ## **Alternatives més segures i bones pràctiques**
 
-### Fes servir **`requests`** en lloc de **`urllib`**
+### Fes servir **`requests`** en lloc de `urllib`
 
 Per a les peticions HTTP, prefereix **`requests`** a l'antic `urllib`. Ofereix una interfície més còmoda i segura per enviar peticions i gestionar respostes.
 

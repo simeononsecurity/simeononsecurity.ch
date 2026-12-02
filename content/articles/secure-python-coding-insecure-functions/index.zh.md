@@ -1,7 +1,7 @@
 ---
 title: "Python 安全编码"
 date: 2023-09-26
-lastmod: 2026-11-14
+lastmod: 2026-12-02
 toc: true
 draft: false
 description: "学习如何编写安全的 Python 代码，避免不安全函数，并采用最佳实践构建稳健可靠的应用程序。"
@@ -149,7 +149,7 @@ hashed_password = bcrypt.hashpw(password.encode('utf-8'), bcrypt.gensalt())
 
 ## **更安全的替代方案和最佳实践**
 
-### 使用 **`requests`** 代替 **`urllib`**
+### 使用 **`requests`** 代替 `urllib`
 
 发送 HTTP 请求时，优先使用 **`requests`**，而不是已过时的 `urllib`。`requests` 提供了更易用、更安全的请求发送与响应处理接口。
 

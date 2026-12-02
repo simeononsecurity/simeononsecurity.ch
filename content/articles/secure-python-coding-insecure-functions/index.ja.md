@@ -1,7 +1,7 @@
 ---
 title: "Pythonの安全なコーディング"
 date: 2023-09-26
-lastmod: 2026-11-14
+lastmod: 2026-12-02
 toc: true
 draft: false
 description: "危険な関数を避け、堅牢で信頼できるアプリケーションを作るための実践方法を学び、安全なPythonコードを書きましょう。"
@@ -149,7 +149,7 @@ hashed_password = bcrypt.hashpw(password.encode('utf-8'), bcrypt.gensalt())
 
 ## **より安全な代替手段とベストプラクティス**
 
-### **`urllib`** の代わりに **`requests`** を使う
+### `urllib` の代わりに **`requests`** を使う
 
 HTTPリクエストには、古くなった `urllib` より **`requests`** を推奨します。リクエストの送信や応答の処理に、使いやすく安全なインターフェースを提供します。
 
