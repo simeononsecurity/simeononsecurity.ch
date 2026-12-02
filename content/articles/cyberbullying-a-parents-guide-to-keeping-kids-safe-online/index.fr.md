@@ -8,7 +8,7 @@ tags: ["Cyberharcèlement", "Sécurité en ligne", "Parentalité", "Enfants", "S
 cover: "/img/cover/A_cartoon_of_a_parent_and_child_using_a_computer_together.webp"
 coverAlt: "Dessin humoristique d'un parent et d'un enfant utilisant ensemble un ordinateur, avec une bulle au-dessus de l'ordinateur indiquant un message positif."
 coverCaption: ""
-lastmod: 2026-11-09
+lastmod: 2026-12-02
 ---
 
 **La cyberintimidation : Guide des parents pour la sécurité des enfants en ligne**
@@ -69,11 +69,11 @@ Si votre enfant est victime de cyberintimidation, prenez la chose au sérieux et
 
 Voici quelques ressources permettant aux parents d'en savoir plus sur la cyberintimidation et sur les moyens de la prévenir :
 
-- Le National Crime Prevention Council donne des conseils aux parents sur la manière de prévenir la cyberintimidation et sur ce qu'il faut faire si elle se produit.[Link](https://www.ncpc.org/resources/cyberbullying/)
+- Le National Crime Prevention Council donne des conseils aux parents sur la manière de prévenir la cyberintimidation et sur ce qu'il faut faire si elle se produit. [Source](https://www.ncpc.org/resources/cyberbullying/)
 
-- Le centre de recherche sur la cyberintimidation propose des recherches, des conseils et des ressources sur la cyberintimidation à l'intention des parents, des éducateurs et des élèves.[Link](https://cyberbullying.org/parents)
+- Le centre de recherche sur la cyberintimidation propose des recherches, des conseils et des ressources sur la cyberintimidation à l'intention des parents, des éducateurs et des élèves. [Source](https://cyberbullying.org/parents)
 
-- La Commission fédérale du commerce propose un guide à l'intention des parents sur la manière de parler à leurs enfants de la sécurité en ligne et de la protection de la vie privée.[Link](https://consumer.ftc.gov/articles/talk-your-kids)
+- La Commission fédérale du commerce propose un guide à l'intention des parents sur la manière de parler à leurs enfants de la sécurité en ligne et de la protection de la vie privée. [Source](https://consumer.ftc.gov/articles/talk-your-kids)
 
 ## Réglementation gouvernementale
 

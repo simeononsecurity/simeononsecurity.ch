@@ -1,7 +1,7 @@
 ---
 title: "Proteja as crianças on-line: guia para pais sobre cyberbullying"
 date: 2023-05-12
-lastmod: 2026-11-09
+lastmod: 2026-12-02
 toc: true
 draft: false
 description: "Saiba como proteger seus filhos do cyberbullying com este guia completo para pais."
@@ -69,11 +69,11 @@ Se seu filho sofrer cyberbullying, leve o caso a sério. Guarde provas, como cap
 
 Estes recursos ajudam pais a saber mais sobre cyberbullying e sua prevenção:
 
-- O National Crime Prevention Council oferece dicas para pais sobre prevenção e o que fazer se ocorrer cyberbullying. [Link](https://www.ncpc.org/resources/cyberbullying/)
+- O National Crime Prevention Council oferece dicas para pais sobre prevenção e o que fazer se ocorrer cyberbullying. [Fonte](https://www.ncpc.org/resources/cyberbullying/)
 
-- O Cyberbullying Research Center oferece pesquisas, dicas e recursos para pais, educadores e estudantes. [Link](https://cyberbullying.org/parents)
+- O Cyberbullying Research Center oferece pesquisas, dicas e recursos para pais, educadores e estudantes. [Fonte](https://cyberbullying.org/parents)
 
-- A Federal Trade Commission oferece um guia para conversar com as crianças sobre segurança e privacidade on-line. [Link](https://consumer.ftc.gov/articles/talk-your-kids)
+- A Federal Trade Commission oferece um guia para conversar com as crianças sobre segurança e privacidade on-line. [Fonte](https://consumer.ftc.gov/articles/talk-your-kids)
 
 ## Regulamentações governamentais
 

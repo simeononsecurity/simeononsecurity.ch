@@ -1,7 +1,7 @@
 ---
 title: "Protejarea copiilor online: ghid pentru părinți despre hărțuirea cibernetică"
 date: 2023-05-12
-lastmod: 2026-11-09
+lastmod: 2026-12-02
 toc: true
 draft: false
 description: "Află cum să-ți protejezi copiii de hărțuirea cibernetică cu acest ghid cuprinzător pentru părinți."
@@ -69,11 +69,11 @@ Dacă un copil este hărțuit online, tratează situația cu seriozitate. Păstr
 
 Aceste resurse îi ajută pe părinți să afle mai multe despre hărțuirea cibernetică și prevenirea ei:
 
-- National Crime Prevention Council oferă părinților sfaturi despre prevenire și despre ce pot face dacă fenomenul apare. [Link](https://www.ncpc.org/resources/cyberbullying/)
+- National Crime Prevention Council oferă părinților sfaturi despre prevenire și despre ce pot face dacă fenomenul apare. [Sursă](https://www.ncpc.org/resources/cyberbullying/)
 
-- Cyberbullying Research Center oferă cercetări, sfaturi și resurse pentru părinți, educatori și elevi. [Link](https://cyberbullying.org/parents)
+- Cyberbullying Research Center oferă cercetări, sfaturi și resurse pentru părinți, educatori și elevi. [Sursă](https://cyberbullying.org/parents)
 
-- Federal Trade Commission oferă un ghid pentru părinți despre discuțiile cu copiii privind siguranța și confidențialitatea online. [Link](https://consumer.ftc.gov/articles/talk-your-kids)
+- Federal Trade Commission oferă un ghid pentru părinți despre discuțiile cu copiii privind siguranța și confidențialitatea online. [Sursă](https://consumer.ftc.gov/articles/talk-your-kids)
 
 ## Reglementări guvernamentale
 

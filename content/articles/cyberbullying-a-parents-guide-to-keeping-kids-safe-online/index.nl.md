@@ -8,7 +8,7 @@ tags: ["Cyberpesten", "Onlineveiligheid", "Opvoeding", "Kinderen", "Mentale gezo
 cover: "/img/cover/A_cartoon_of_a_parent_and_child_using_a_computer_together.webp"
 coverAlt: "Een cartoon van een ouder en een kind die samen een computer gebruiken, met een tekstballon boven de computer met een positieve boodschap."
 coverCaption: ""
-lastmod: 2026-11-09
+lastmod: 2026-12-02
 ---
 
 **Cyberpesten: een gids voor ouders om kinderen online veilig te houden**
@@ -69,11 +69,11 @@ Als uw kind te maken krijgt met cyberpesten, neem dit dan serieus en onderneem a
 
 Hier zijn enkele bronnen voor ouders om meer te weten te komen over cyberpesten en hoe het te voorkomen:
 
-- De National Crime Prevention Council geeft tips voor ouders over hoe cyberpesten te voorkomen en wat te doen als het zich voordoet.[Link](https://www.ncpc.org/resources/cyberbullying/)
+- De National Crime Prevention Council geeft tips voor ouders over hoe cyberpesten te voorkomen en wat te doen als het zich voordoet. [Bron](https://www.ncpc.org/resources/cyberbullying/)
 
-- Het Cyberbullying Research Center biedt onderzoek, tips en hulpmiddelen voor ouders, opvoeders en leerlingen over cyberpesten.[Link](https://cyberbullying.org/parents)
+- Het Cyberbullying Research Center biedt onderzoek, tips en hulpmiddelen voor ouders, opvoeders en leerlingen over cyberpesten. [Bron](https://cyberbullying.org/parents)
 
-- De Federal Trade Commission geeft een gids voor ouders over hoe zij met hun kinderen kunnen praten over online veiligheid en privacy.[Link](https://consumer.ftc.gov/articles/talk-your-kids)
+- De Federal Trade Commission geeft een gids voor ouders over hoe zij met hun kinderen kunnen praten over online veiligheid en privacy. [Bron](https://consumer.ftc.gov/articles/talk-your-kids)
 
 ## Overheidsregelgeving
 

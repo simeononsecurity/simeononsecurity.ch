@@ -8,7 +8,7 @@ tags: ["Cyberprzemoc", "Bezpieczeństwo w sieci", "Rodzicielstwo", "Dzieci", "Zd
 cover: "/img/cover/A_cartoon_of_a_parent_and_child_using_a_computer_together.webp"
 coverAlt: "Kreskówka przedstawiająca rodzica i dziecko wspólnie korzystających z komputera, nad komputerem znajduje się dymek z napisem speech bubble przedstawiający pozytywny przekaz."
 coverCaption: ""
-lastmod: 2026-11-09
+lastmod: 2026-12-02
 ---
 
 **Cyberprzemoc: poradnik dla rodziców, jak zapewnić dzieciom bezpieczeństwo w internecie**
@@ -69,11 +69,11 @@ Jeśli Twoje dziecko doświadcza cyberprzemocy, potraktuj to poważnie i podejmi
 
 Oto kilka materiałów dla rodziców, z których mogą dowiedzieć się więcej o cyberprzemocy i jak jej zapobiegać:
 
-- Krajowa Rada Zapobiegania Przestępczości dostarcza wskazówek dla rodziców, jak zapobiegać cyberprzemocy i co robić, gdy do niej dojdzie.[Link](https://www.ncpc.org/resources/cyberbullying/)
+- Krajowa Rada Zapobiegania Przestępczości dostarcza wskazówek dla rodziców, jak zapobiegać cyberprzemocy i co robić, gdy do niej dojdzie. [Źródło](https://www.ncpc.org/resources/cyberbullying/)
 
-- Centrum Badań nad Cyberprzemocą oferuje badania, wskazówki i zasoby dla rodziców, wychowawców i uczniów dotyczące cyberprzemocy.[Link](https://cyberbullying.org/parents)
+- Centrum Badań nad Cyberprzemocą oferuje badania, wskazówki i zasoby dla rodziców, wychowawców i uczniów dotyczące cyberprzemocy. [Źródło](https://cyberbullying.org/parents)
 
-- Federalna Komisja Handlu udostępnia przewodnik dla rodziców, jak rozmawiać z dziećmi o bezpieczeństwie i prywatności w sieci.[Link](https://consumer.ftc.gov/articles/talk-your-kids)
+- Federalna Komisja Handlu udostępnia przewodnik dla rodziców, jak rozmawiać z dziećmi o bezpieczeństwie i prywatności w sieci. [Źródło](https://consumer.ftc.gov/articles/talk-your-kids)
 
 ## Przepisy rządowe
 
