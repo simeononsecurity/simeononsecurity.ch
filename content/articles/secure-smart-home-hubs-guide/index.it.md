@@ -1,7 +1,7 @@
 ---
 title: "Hub domestici intelligenti sicuri"
 date: 2023-09-16
-lastmod: 2026-11-16
+lastmod: 2026-12-02
 toc: true
 draft: false
 description: "Scopri gli hub domestici intelligenti sicuri per un’automazione domestica protetta e comoda."
@@ -61,7 +61,7 @@ Il [**kit Ring Alarm da 5 pezzi**](https://amzn.to/3OFKRU0) è un sistema di sic
 
 [**Hubitat Home Automation Hub**](https://amzn.to/47aa14B) ti permette di gestire la casa intelligente senza rinunciare alla sicurezza. Elaborazione locale e attenzione alla privacy lo distinguono.
 
-{{< figure src="hubitat.webp" alt="Hubitat Home Automation Hub" link="https://amzn.to/47aa14B" >}}
+{{< figure src="hubitat.webp" alt="Hubitat, hub per l’automazione domestica" link="https://amzn.to/47aa14B" >}}
 
 #### Caratteristiche principali:
 - Elaborazione locale per una maggiore privacy e minore dipendenza dal cloud

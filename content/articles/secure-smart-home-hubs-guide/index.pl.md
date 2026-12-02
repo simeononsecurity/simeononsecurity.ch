@@ -1,7 +1,7 @@
 ---
 title: "Bezpieczne huby inteligentnego domu"
 date: 2023-09-16
-lastmod: 2026-11-16
+lastmod: 2026-12-02
 toc: true
 draft: false
 description: "Poznaj bezpieczne huby inteligentnego domu, które zapewniają wygodną i chronioną automatyzację."
@@ -61,7 +61,7 @@ SimeonOnSecurity przedstawia wybrane huby i kontrolery, które kładą nacisk na
 
 [**Hubitat Home Automation Hub**](https://amzn.to/47aa14B) daje kontrolę nad inteligentnym domem bez rezygnacji z bezpieczeństwa. Wyróżniają go lokalne przetwarzanie i dbałość o prywatność.
 
-{{< figure src="hubitat.webp" alt="Hubitat Home Automation Hub" link="https://amzn.to/47aa14B" >}}
+{{< figure src="hubitat.webp" alt="Hubitat, centrum automatyki domowej" link="https://amzn.to/47aa14B" >}}
 
 #### Najważniejsze cechy:
 - Lokalne przetwarzanie poprawiające prywatność i ograniczające zależność od usług chmurowych
