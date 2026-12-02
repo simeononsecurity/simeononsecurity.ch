@@ -1,7 +1,7 @@
 ---
 title: "Karrierewege und Berufsaussichten im Bereich Cybersicherheit: Ein wachsendes Feld"
 date: 2023-05-29
-lastmod: 2026-11-09
+lastmod: 2026-12-02
 toc: true
 draft: false
 description: "Informieren Sie sich über die verschiedenen Karrierewege in der Cybersicherheit, die Berufsaussichten und die Vorteile in diesem schnell wachsenden Bereich."
@@ -73,24 +73,24 @@ _____________
 
 Wenn Sie mehr über Karrieren im Bereich der Cybersicherheit erfahren möchten, sollten Sie sich diese Ressourcen ansehen:
 
-- Die [National Institute of Standards and Technology (NIST) Cybersecurity Framework](https://www.nist.gov/cyberframework)
+- Das [National Institute of Standards and Technology (NIST) Cybersecurity Framework](https://www.nist.gov/cyberframework)
 
-- Die [SANS Institute](https://www.sans.org/)
+- Das [SANS Institute](https://www.sans.org/)
 
 - Die [Information Systems Security Association (ISSA)](https://www.issa.org/)
 
-- Die [Cybersecurity Workforce Development Center](https://www.cwdc.us/)
+- Das [Cybersecurity Workforce Development Center](https://www.cwdc.us/)
 
 ## Einschlägige staatliche Vorschriften
 _____________
 
 Staatliche Vorschriften spielen eine entscheidende Rolle bei der Gestaltung der Cybersicherheitslandschaft. Hier sind einige relevante Vorschriften und Behörden:
 
-- Die [Cybersecurity Act of 2015](https://www.congress.gov/bill/114th-congress/senate-bill/754/text)
+- Der [Cybersecurity Act of 2015](https://www.congress.gov/bill/114th-congress/senate-bill/754/text)
 
 - Die [Cybersecurity and Infrastructure Security Agency (CISA)](https://www.cisa.gov/)
 
-- Die [National Institute of Standards and Technology (NIST)](https://www.nist.gov/)
+- Das [National Institute of Standards and Technology (NIST)](https://www.nist.gov/)
 
 - Die [Federal Information Security Management Act (FISMA)](https://en.wikipedia.org/wiki/Federal_Information_Security_Management_Act_of_2002)
 
@@ -102,15 +102,15 @@ Cybersicherheit ist ein schnell wachsender Bereich mit einer glänzenden Zukunft
 ## Referenzen
 _____________
 
-- Bureau of Labor Statistics, U.S. Department of Labor, "Occupational Outlook Handbook: Information Security Analysts". [Link](https://www.bls.gov/ooh/computer-and-information-technology/information-security-analysts.htm)
+- Bureau of Labor Statistics, U.S. Department of Labor, "Occupational Outlook Handbook: Information Security Analysts". [Quelle](https://www.bls.gov/ooh/computer-and-information-technology/information-security-analysts.htm)
 
-- Cybersecurity Ventures, "Cybersecurity Jobs Report 2024". [Link](https://cybersecurityventures.com/jobs/)
+- Cybersecurity Ventures, "Cybersecurity Jobs Report 2024". [Quelle](https://cybersecurityventures.com/jobs/)
 
-- SANS Institute, "Cybersecurity-Karrieren". [Link](https://www.sans.org/careers/)
+- SANS Institute, "Cybersecurity-Karrieren". [Quelle](https://www.sans.org/careers/)
 
-- Vereinigung für die Sicherheit von Informationssystemen (ISSA), "Cybersecurity-Karrieren". [Link](https://www.issa.org/careers/)
+- Vereinigung für die Sicherheit von Informationssystemen (ISSA), "Cybersecurity-Karrieren". [Quelle](https://www.issa.org/careers/)
 
-- Cybersecurity Workforce Development Center, "Cybersecurity-Karrieren". [Link](https://www.cwdc.us/careers)
+- Cybersecurity Workforce Development Center, "Cybersecurity-Karrieren". [Quelle](https://www.cwdc.us/careers)
 
 - [Cybersecurity Act of 2015](https://www.congress.gov/bill/114th-congress/senate-bill/754/text)
 

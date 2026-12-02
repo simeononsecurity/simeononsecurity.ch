@@ -1,7 +1,7 @@
 ---
 title: "Cybersecurity carrièrepaden en baanvooruitzichten: Een groeiend veld"
 date: 2023-05-29
-lastmod: 2026-11-09
+lastmod: 2026-12-02
 toc: true
 draft: false
 description: "Verken de verschillende cyberbeveiligingsbanen, de vooruitzichten op werk en de voordelen in dit snel groeiende veld."
@@ -102,15 +102,15 @@ Cyberbeveiliging is een snel groeiend vakgebied met een mooie toekomst. Met de j
 ## Referenties
 _____________
 
-- Bureau of Labor Statistics, U.S. Department of Labor, "Occupational Outlook Handbook: Information Security Analysts." [Link](https://www.bls.gov/ooh/computer-and-information-technology/information-security-analysts.htm)
+- Bureau of Labor Statistics, U.S. Department of Labor, "Occupational Outlook Handbook: Information Security Analysts." [Bron](https://www.bls.gov/ooh/computer-and-information-technology/information-security-analysts.htm)
 
-- Cybersecurity Ventures, "Cybersecurity Jobs Report 2024." [Link](https://cybersecurityventures.com/jobs/)
+- Cybersecurity Ventures, "Cybersecurity Jobs Report 2024." [Bron](https://cybersecurityventures.com/jobs/)
 
-- SANS Institute, "Cybersecurity carrières." [Link](https://www.sans.org/careers/)
+- SANS Institute, "Cybersecurity carrières." [Bron](https://www.sans.org/careers/)
 
-- Information Systems Security Association (ISSA), "Cybersecurity Careers". [Link](https://www.issa.org/careers/)
+- Information Systems Security Association (ISSA), "Cybersecurity Careers". [Bron](https://www.issa.org/careers/)
 
-- Cybersecurity Workforce Development Center, "Cybersecurity Careers". [Link](https://www.cwdc.us/careers)
+- Cybersecurity Workforce Development Center, "Cybersecurity Careers". [Bron](https://www.cwdc.us/careers)
 
 - [Cybersecurity Act of 2015](https://www.congress.gov/bill/114th-congress/senate-bill/754/text)
 
