@@ -1,7 +1,7 @@
 ---
 title: "Registrul Windows și fișierele de configurare Linux"
 date: 2023-11-24
-lastmod: 2026-11-12
+lastmod: 2026-12-02
 toc: true
 draft: false
 description: "Compară securitatea Registrului Windows cu cea a fișierelor de configurare Linux și aplică măsuri practice de întărire pentru ambele sisteme."
@@ -32,7 +32,7 @@ ______
 
 1. **Controlul accesului**: Un **model robust de control al accesului** permite modificarea cheilor și valorilor Registrului numai de către **utilizatori sau procese autorizate**. Acest control protejează împotriva **modificărilor neautorizate**.
 
-2. **Validarea datelor**: Un **proces strict de validare a datelor** împiedică introducerea unor date malformate care ar putea afecta **stabilitatea sistemului**. Validarea contribuie la **securitate**.
+2. **Validarea datelor**: Un **proces strict de validare a datelor** împiedică introducerea unor **date malformate** care ar putea afecta **stabilitatea sistemului**. Validarea contribuie la **securitate**.
 
 3. **Criptarea**: Registrul oferă opțiunea de **criptare a informațiilor sensibile** stocate în el. Această **funcție de criptare îmbunătățește protecția datelor** împotriva **tentativelor de acces neautorizat**.
 

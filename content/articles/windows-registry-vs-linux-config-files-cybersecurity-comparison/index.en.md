@@ -1,7 +1,7 @@
 ---
 title: "Windows Registry vs. Linux Config Files"
 date: 2023-11-24
-lastmod: 2026-10-11
+lastmod: 2026-12-02
 toc: true
 draft: false
 description: "Discover the effortless ways to secure your system with Windows Registry and Linux Config Files, ensuring top-notch cybersecurity."
@@ -98,8 +98,3 @@ Ultimately, the path to robust cybersecurity lies in understanding the strengths
 2. [RHEL Security Guide](https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/7/html/security_guide/index)
 
 3. [Ubuntu Security Guide](https://ubuntu.com/security/certifications/docs/usg)
-
-
-
-
-lastmod: 2026-10-11

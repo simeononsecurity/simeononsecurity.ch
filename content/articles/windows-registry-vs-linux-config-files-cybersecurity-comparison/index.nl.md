@@ -1,7 +1,7 @@
 ---
 title: "Windows-register versus Linux-configuratiebestanden"
 date: 2023-11-24
-lastmod: 2026-11-12
+lastmod: 2026-12-02
 toc: true
 draft: false
 description: "Vergelijk de beveiliging van het Windows-register en Linux-configuratiebestanden en bekijk praktische maatregelen om beide systemen te beveiligen."
@@ -32,7 +32,7 @@ Het **Windows-register** is een centrale opslagplaats voor configuratiegegevens 
 
 1. **Toegangsbeheer**: Een **robuust model voor toegangsbeheer** staat wijzigingen aan registersleutels en -waarden alleen toe aan **bevoegde gebruikers of processen**. Deze strikte controle voorkomt **ongeoorloofde wijzigingen**.
 
-2. **Gegevensvalidatie**: Een **strikte gegevensvalidatie** voorkomt ongeldige gegevens die de **systeemstabiliteit** kunnen aantasten. Deze validatie draagt bij aan de **beveiliging**.
+2. **Gegevensvalidatie**: Een **strikte gegevensvalidatie** voorkomt **ongeldige gegevens** die de **systeemstabiliteit** kunnen aantasten. Deze validatie draagt bij aan de **beveiliging**.
 
 3. **Versleuteling**: Het register biedt de mogelijkheid om gevoelige gegevens erin te **versleutelen**. Deze **versleutelingsfunctie verbetert gegevensbescherming** tegen **ongeoorloofde toegang**.
 

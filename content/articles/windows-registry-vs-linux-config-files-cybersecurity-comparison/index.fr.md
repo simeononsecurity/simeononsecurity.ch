@@ -1,7 +1,7 @@
 ---
 title: "Registre Windows et fichiers de configuration Linux"
 date: 2023-11-24
-lastmod: 2026-11-12
+lastmod: 2026-12-02
 toc: true
 draft: false
 description: "Comparez la sécurité du Registre Windows et des fichiers de configuration Linux, puis appliquez des mesures concrètes de durcissement."
@@ -32,7 +32,7 @@ Le **Registre Windows** est un référentiel central qui stocke les données de 
 
 1. **Contrôle d’accès** : Un **modèle robuste de contrôle d’accès** réserve la modification des clés et valeurs du Registre aux **utilisateurs ou processus autorisés**. Ce contrôle protège contre les **modifications non autorisées**.
 
-2. **Validation des données** : Un **processus rigoureux de validation des données** empêche l’ajout de données mal formées susceptibles de compromettre la **stabilité du système**. Cette validation contribue à sa **sécurité**.
+2. **Validation des données** : Un **processus rigoureux de validation des données** empêche l’ajout de **données mal formées** susceptibles de compromettre la **stabilité du système**. Cette validation contribue à sa **sécurité**.
 
 3. **Chiffrement** : Le Registre permet de **chiffrer les informations sensibles** qu’il contient. Cette **fonction de chiffrement renforce la protection des données** contre les **tentatives d’accès non autorisé**.
 

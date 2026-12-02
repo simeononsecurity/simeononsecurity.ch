@@ -1,7 +1,7 @@
 ---
 title: "Registre de Windows i fitxers de configuració de Linux"
 date: 2023-11-24
-lastmod: 2026-11-12
+lastmod: 2026-12-02
 toc: true
 draft: false
 description: "Compara la seguretat del Registre de Windows i dels fitxers de configuració de Linux i aplica mesures pràctiques per reforçar tots dos sistemes."
@@ -32,7 +32,7 @@ El **Registre de Windows** és un repositori central que emmagatzema les dades d
 
 1. **Control d'accés**: Un **model sòlid de control d'accés** permet modificar les claus i els valors del Registre només a **usuaris o processos autoritzats**. Aquest control protegeix contra **canvis no autoritzats**.
 
-2. **Validació de dades**: Un **procés estricte de validació de dades** impedeix incloure dades malformades que podrien perjudicar l'**estabilitat del sistema**. Aquesta validació contribueix a la **seguretat**.
+2. **Validació de dades**: Un **procés estricte de validació de dades** impedeix incloure **dades malformades** que podrien perjudicar l'**estabilitat del sistema**. Aquesta validació contribueix a la **seguretat**.
 
 3. **Xifratge**: El Registre ofereix l'opció de **xifrar la informació confidencial** que conté. Aquesta **funció de xifratge millora la protecció de les dades** davant **intents d'accés no autoritzat**.
 
