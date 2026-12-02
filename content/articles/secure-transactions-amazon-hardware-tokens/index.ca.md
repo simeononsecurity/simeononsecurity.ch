@@ -1,7 +1,7 @@
 ---
 title: "Protegiu les vostres transaccions"
 date: 2023-09-15
-lastmod: 2026-11-12
+lastmod: 2026-12-02
 toc: true
 draft: false
 description: "Coneixeu les claus de seguretat físiques recomanades per Amazon i com reforcen l'autenticació dels vostres comptes en línia."
@@ -87,4 +87,3 @@ ______
 4. [Clau física RSA SecurID](https://www.rsa.com/en-us/products/securid-hardware-tokens)
 5. [Reglament general de protecció de dades (GDPR)](https://gdpr.eu/)
 6. [Llei de portabilitat i responsabilitat de les assegurances mèdiques (HIPAA)](https://www.hhs.gov/hipaa/index.html)
-lastmod: 2026-10-11

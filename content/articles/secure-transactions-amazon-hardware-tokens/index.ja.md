@@ -1,7 +1,7 @@
 ---
 title: "取引を安全に保護する"
 date: 2023-09-15
-lastmod: 2026-11-12
+lastmod: 2026-12-02
 toc: true
 draft: false
 description: "Amazonが推奨するハードウェアセキュリティトークンを紹介し、オンラインアカウントの認証を強化する方法を説明します。"
@@ -24,7 +24,7 @@ ___________
 
 ## 二要素認証（2FA）の役割
 
-**二要素認証（2FA）**は、ユーザー名とパスワードに加えて、もう一段階の確認を求めます。通常は、所有しているデバイスや生体情報など、2つ目の証明を提示します。この手順により、基本の認証情報が漏えいした場合も不正アクセスのリスクを抑えます。
+**二要素認証**（2FA）は、ユーザー名とパスワードに加えて、もう一段階の確認を求めます。通常は、所有しているデバイスや生体情報など、2つ目の証明を提示します。この手順により、基本の認証情報が漏えいした場合も不正アクセスのリスクを抑えます。
 
 2FAはサイバー攻撃を防ぐ有効な方法として広く使われています。認証にハードウェアキーを加えると、デジタル取引の安全性が高まります。
 
@@ -48,15 +48,15 @@ Amazonでは、デジタル取引を保護するさまざまなセキュリテ�
 
 {{< centerbutton href="https://www.amazon.com/s?k=Yubico+YubiKey+5+Series&tag=sos08d-20" >}}AmazonでYubiKey 5 Seriesの選択肢を比較{{< /centerbutton >}}
 
-### 2. Thetis FIDO U2F Security Key
-{{< figure src="Thetis.webp" alt="Thetis FIDO U2F Security Key" >}}
+### 2. Thetis FIDO U2F セキュリティキー
+{{< figure src="Thetis.webp" alt="Thetis FIDO U2F セキュリティキー" >}}
 
-**Thetis FIDO U2F Security Key**は折りたたみ式のUSB-Aデザインです。キーを選ぶ前に、U2F対応がアカウントの要件を満たすか確認してください。
+**Thetis FIDO U2F セキュリティキー**は折りたたみ式のUSB-Aデザインです。キーを選ぶ前に、U2F対応がアカウントの要件を満たすか確認してください。
 
 {{< centerbutton href="https://www.amazon.com/s?k=Thetis+FIDO+U2F+Security+Key&tag=sos08d-20" >}}AmazonでThetis FIDOの最新商品を確認{{< /centerbutton >}}
 
-### 3. Feitian MultiPass FIDO Security Key
-{{< figure src="FEITIAN.webp" alt="Feitian MultiPass FIDO Security Key" >}}
+### 3. Feitian MultiPass FIDO セキュリティキー
+{{< figure src="FEITIAN.webp" alt="Feitian MultiPass FIDO セキュリティキー" >}}
 
 **Feitian MultiPass**シリーズには、コネクターとプロトコルの組み合わせが異なるキーがあります。選ぶ前に、対象モデルと現在の販売状況を確認してください。
 
@@ -71,7 +71,7 @@ Amazonでは、デジタル取引を保護するさまざまなセキュリテ�
 
 ## 規制への準拠
 
-一部の業界では、**政府規制**により厳格なセキュリティ対策が義務付けられています。たとえば、欧州連合の**一般データ保護規則（GDPR）**と米国の**医療保険の携行性と責任に関する法律（HIPAA）**は、厳格なデータ保護基準を定めています。ハードウェアキーの使用はこれらの規制に沿っており、機密情報の保護に取り組む姿勢を示します。
+一部の業界では、**政府規制**により厳格なセキュリティ対策が義務付けられています。たとえば、欧州連合の**一般データ保護規則**（GDPR）と米国の**医療保険の携行性と責任に関する法律**（HIPAA）は、厳格なデータ保護基準を定めています。ハードウェアキーの使用はこれらの規制に沿っており、機密情報の保護に取り組む姿勢を示します。
 
 ## まとめ: デジタルセキュリティを強化する
 
@@ -87,4 +87,3 @@ ______
 4. [RSA SecurID Hardware Token](https://www.rsa.com/en-us/products/securid-hardware-tokens)
 5. [一般データ保護規則（GDPR）](https://gdpr.eu/)
 6. [医療保険の携行性と責任に関する法律（HIPAA）](https://www.hhs.gov/hipaa/index.html)
-lastmod: 2026-10-11

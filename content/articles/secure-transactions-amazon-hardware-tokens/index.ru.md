@@ -1,7 +1,7 @@
 ---
 title: "Защитите свои транзакции"
 date: 2023-09-15
-lastmod: 2026-11-12
+lastmod: 2026-12-02
 toc: true
 draft: false
 description: "Узнайте о физических аппаратных токенах, рекомендованных Amazon, и о том, как они усиливают проверку учетных записей."
@@ -51,7 +51,7 @@ Amazon предлагает разные ключи для защиты цифр
 ### 2. Ключ безопасности Thetis FIDO U2F
 {{< figure src="Thetis.webp" alt="Ключ безопасности Thetis FIDO U2F" >}}
 
-**Thetis FIDO U2F Security Key** имеет складную конструкцию USB-A. Перед выбором ключа убедитесь, что поддержка U2F соответствует требованиям учетной записи.
+**Ключ безопасности Thetis FIDO U2F** имеет складную конструкцию USB-A. Перед выбором ключа убедитесь, что поддержка U2F соответствует требованиям учетной записи.
 
 {{< centerbutton href="https://www.amazon.com/s?k=Thetis+FIDO+U2F+Security+Key&tag=sos08d-20" >}}Проверить актуальные предложения Thetis FIDO на Amazon{{< /centerbutton >}}
 
@@ -87,4 +87,3 @@ ______
 4. [Аппаратный токен RSA SecurID](https://www.rsa.com/en-us/products/securid-hardware-tokens)
 5. [Общий регламент по защите данных (GDPR)](https://gdpr.eu/)
 6. [Health Insurance Portability and Accountability Act (HIPAA)](https://www.hhs.gov/hipaa/index.html)
-lastmod: 2026-10-11

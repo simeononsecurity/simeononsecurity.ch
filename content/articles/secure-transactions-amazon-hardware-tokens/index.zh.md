@@ -1,7 +1,7 @@
 ---
 title: "保护你的交易"
 date: 2023-09-15
-lastmod: 2026-11-12
+lastmod: 2026-12-02
 toc: true
 draft: false
 description: "了解 Amazon 推荐的硬件安全令牌，以及如何用它们强化在线账户的身份验证。"
@@ -24,7 +24,7 @@ ___________
 
 ## 双因素身份验证（2FA）的作用
 
-**双因素身份验证（2FA）**在用户名和密码之外增加一道验证。用户需要提供第二项证明，通常是持有的设备或生物特征数据。即使主要登录凭据遭到泄露，这一步也能降低未经授权访问的风险。
+**双因素身份验证**（2FA）在用户名和密码之外增加一道验证。用户需要提供第二项证明，通常是持有的设备或生物特征数据。即使主要登录凭据遭到泄露，这一步也能降低未经授权访问的风险。
 
 2FA 因能有效阻止网络攻击而广泛应用。在身份验证过程中加入硬件令牌，会进一步加强数字交易的安全性。
 
@@ -48,15 +48,15 @@ Amazon 提供多种可用于保护数字交易的安全密钥。这些设备结�
 
 {{< centerbutton href="https://www.amazon.com/s?k=Yubico+YubiKey+5+Series&tag=sos08d-20" >}}在 Amazon 比较 YubiKey 5 Series 选项{{< /centerbutton >}}
 
-### 2. Thetis FIDO U2F Security Key
-{{< figure src="Thetis.webp" alt="Thetis FIDO U2F Security Key" >}}
+### 2. Thetis FIDO U2F 安全密钥
+{{< figure src="Thetis.webp" alt="Thetis FIDO U2F 安全密钥" >}}
 
-**Thetis FIDO U2F Security Key**采用可折叠的 USB-A 设计。选择前，请确认 U2F 支持符合账户要求。
+**Thetis FIDO U2F 安全密钥**采用可折叠的 USB-A 设计。选择前，请确认 U2F 支持符合账户要求。
 
 {{< centerbutton href="https://www.amazon.com/s?k=Thetis+FIDO+U2F+Security+Key&tag=sos08d-20" >}}在 Amazon 查看 Thetis FIDO 的当前商品{{< /centerbutton >}}
 
-### 3. Feitian MultiPass FIDO Security Key
-{{< figure src="FEITIAN.webp" alt="Feitian MultiPass FIDO Security Key" >}}
+### 3. Feitian MultiPass FIDO 安全密钥
+{{< figure src="FEITIAN.webp" alt="Feitian MultiPass FIDO 安全密钥" >}}
 
 **Feitian MultiPass** 系列提供多种接口与协议组合。选择前，请核对具体型号和当前库存情况。
 
@@ -71,7 +71,7 @@ Amazon 提供多种可用于保护数字交易的安全密钥。这些设备结�
 
 ## 法规合规
 
-一些行业的**政府法规**要求采取严格的安全措施。例如，欧盟的**通用数据保护条例（GDPR）**和美国的**健康保险流通与责任法案（HIPAA）**都规定了严格的数据保护标准。使用硬件令牌符合这些法规的要求，也体现了保护敏感信息的承诺。
+一些行业的**政府法规**要求采取严格的安全措施。例如，欧盟的**通用数据保护条例**（GDPR）和美国的**健康保险流通与责任法案**（HIPAA）都规定了严格的数据保护标准。使用硬件令牌符合这些法规的要求，也体现了保护敏感信息的承诺。
 
 ## 结论：加强数字安全
 
@@ -87,4 +87,3 @@ ______
 4. [RSA SecurID Hardware Token](https://www.rsa.com/en-us/products/securid-hardware-tokens)
 5. [通用数据保护条例（GDPR）](https://gdpr.eu/)
 6. [健康保险流通与责任法案（HIPAA）](https://www.hhs.gov/hipaa/index.html)
-lastmod: 2026-10-11

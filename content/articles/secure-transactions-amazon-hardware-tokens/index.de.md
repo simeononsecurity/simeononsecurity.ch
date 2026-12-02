@@ -1,7 +1,7 @@
 ---
 title: "Sichern Sie Ihre Transaktionen"
 date: 2023-09-15
-lastmod: 2026-11-12
+lastmod: 2026-12-02
 toc: true
 draft: false
 description: "Erfahren Sie mehr über die von Amazon empfohlenen physischen Sicherheitsschlüssel und deren Einsatz zur Absicherung Ihrer Onlinekonten."
@@ -48,15 +48,15 @@ Die **Yubico YubiKey 5 Series** umfasst verschiedene Anschluss- und NFC-Optionen
 
 {{< centerbutton href="https://www.amazon.com/s?k=Yubico+YubiKey+5+Series&tag=sos08d-20" >}}YubiKey-5-Series-Optionen auf Amazon vergleichen{{< /centerbutton >}}
 
-### 2. Thetis FIDO U2F Security Key
-{{< figure src="Thetis.webp" alt="Thetis FIDO U2F Security Key" >}}
+### 2. Sicherheitsschlüssel Thetis FIDO U2F
+{{< figure src="Thetis.webp" alt="Sicherheitsschlüssel Thetis FIDO U2F" >}}
 
-Der **Thetis FIDO U2F Security Key** nutzt ein faltbares USB-A-Design. Prüfen Sie vor der Auswahl, ob die U2F-Unterstützung die Anforderungen Ihres Kontos erfüllt.
+Der **Sicherheitsschlüssel Thetis FIDO U2F** nutzt ein faltbares USB-A-Design. Prüfen Sie vor der Auswahl, ob die U2F-Unterstützung die Anforderungen Ihres Kontos erfüllt.
 
 {{< centerbutton href="https://www.amazon.com/s?k=Thetis+FIDO+U2F+Security+Key&tag=sos08d-20" >}}Aktuelle Angebote für Thetis FIDO auf Amazon prüfen{{< /centerbutton >}}
 
-### 3. Feitian MultiPass FIDO Security Key
-{{< figure src="FEITIAN.webp" alt="Feitian MultiPass FIDO Security Key" >}}
+### 3. Sicherheitsschlüssel Feitian MultiPass FIDO
+{{< figure src="FEITIAN.webp" alt="Sicherheitsschlüssel Feitian MultiPass FIDO" >}}
 
 Die Produktreihe **Feitian MultiPass** umfasst Schlüssel mit verschiedenen Kombinationen aus Anschlüssen und Protokollen. Prüfen Sie vor der Wahl das genaue Modell und die aktuelle Verfügbarkeit.
 
@@ -87,4 +87,3 @@ ______
 4. [RSA SecurID Hardware Token](https://www.rsa.com/en-us/products/securid-hardware-tokens)
 5. [Datenschutz-Grundverordnung (GDPR)](https://gdpr.eu/)
 6. [Health Insurance Portability and Accountability Act (HIPAA)](https://www.hhs.gov/hipaa/index.html)
-lastmod: 2026-10-11
