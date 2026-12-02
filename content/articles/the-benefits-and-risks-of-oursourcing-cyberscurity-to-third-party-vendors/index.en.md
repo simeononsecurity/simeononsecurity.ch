@@ -48,4 +48,3 @@ ______
 
 1. [Nordlayer: Outsourced vs. In-House Cybersecurity: Pros and Cons](https://nordlayer.com/blog/outsourced-vs-in-house-cybersecurity-pros-and-cons/)
 2. [Identity Management Institute: The Cybersecurity Risks of Outsourcing to Third Parties](https://identitymanagementinstitute.org/the-cybersecurity-risks-of-outsourcing-to-third-parties/)
-lastmod: 2026-10-11

@@ -199,5 +199,3 @@ La supervisió i la revisió regulars protegeixen la informació sensible. Fes a
 ### Conclusió
 
 La seguretat del correu és essencial per protegir les dades personals i sensibles. Aquests deu consells redueixen el risc de filtracions i ajuden a mantenir les dades segures. Pren avui mesures per protegir el compte de correu.
-
-lastmod: 2026-10-11

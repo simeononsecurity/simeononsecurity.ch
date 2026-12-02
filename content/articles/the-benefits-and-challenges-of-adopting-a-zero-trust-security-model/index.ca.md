@@ -1,11 +1,11 @@
 ---
 title: "Seguretat Zero Trust: avantatges i reptes"
 date: 2023-03-12
-lastmod: 2026-11-07
+lastmod: 2026-12-01
 toc: true
 draft: false
 description: "Descobreix els avantatges i els reptes d'adoptar un model de seguretat Zero Trust en l'era digital actual."
-tags: ["Zero Trust Security", "Cybersecurity", "Network Security", "Cloud Security", "Data Protection", "Security Model", "Authentication", "Authorization", "Encryption", "Compliance", "HIPAA", "GDPR", "PCI DSS", "User Experience", "Cost", "Complexity", "Multi-Layered Security", "Visibility", "Flexibility", "Security Breaches"]
+tags: ["Seguretat Zero Trust", "Ciberseguretat", "Seguretat de xarxes", "Seguretat al núvol", "Protecció de dades", "Model de seguretat", "Autenticació", "Autorització", "Xifratge", "Compliment normatiu", "HIPAA", "GDPR", "PCI DSS", "Experiència d'usuari", "Cost", "Complexitat", "Seguretat multicapa", "Visibilitat", "Flexibilitat", "Bretxes de seguretat"]
 cover: "/img/cover/A_padlock_and_a_key_standing_on_a_network_cable.webp"
 coverAlt: "Un cadenat i una clau sobre un cable de xarxa, com a representació simbòlica de la seguretat Zero Trust."
 coverCaption: ""

@@ -79,5 +79,3 @@ ______
 
 1. [GDPR - General Data Protection Regulation](https://gdpr.eu/)
 2. [HIPAA - Health Insurance Portability and Accountability Act](https://www.hhs.gov/hipaa/index.html)
-
-lastmod: 2026-10-11

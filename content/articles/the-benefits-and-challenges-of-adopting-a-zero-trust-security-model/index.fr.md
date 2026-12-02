@@ -8,6 +8,7 @@ tags: ["Sécurité zéro confiance", "Cybersécurité", "Sécurité des réseaux
 cover: "/img/cover/A_padlock_and_a_key_standing_on_a_network_cable.webp"
 coverAlt: "Un cadenas et une clé posés sur un câble de réseau, représentant symboliquement la sécurité zéro confiance."
 coverCaption: ""
+lastmod: 2026-12-01
 ---
 
 À l'ère du numérique, les failles de sécurité et les cyberattaques sont de plus en plus fréquentes. Les modèles de sécurité traditionnels, tels que la sécurité périmétrique, ne sont plus efficaces pour prévenir ces attaques. C'est pourquoi un nouveau modèle de sécurité connu sous le nom de **Zero Trust** a vu le jour. La confiance zéro est une approche de la sécurité qui part du principe que toute demande adressée à un réseau présente un risque potentiel pour la sécurité, qu'elle provienne de l'intérieur ou de l'extérieur du réseau. Dans cet article, nous allons explorer les avantages et les défis liés à l'adoption d'un modèle de sécurité Zero Trust.
@@ -42,7 +43,7 @@ La mise en œuvre d'un modèle de sécurité "Zero Trust" peut être **coûteuse
 
 ### Expérience de l'utilisateur
 
-La confiance zéro peut également avoir un impact sur l'expérience de l'utilisateur. Les processus d'authentification et d'autorisation peuvent être longs et fastidieux, ce qui peut engendrer de la frustration chez les employés. Cela peut s'avérer particulièrement difficile pour les organisations qui emploient des travailleurs à distance ou qui utilisent des services basés sur le cloud.
+La confiance zéro peut également avoir un impact sur l'**expérience de l'utilisateur**. Les processus d'authentification et d'autorisation peuvent être longs et fastidieux, ce qui peut engendrer de la frustration chez les employés. Cela peut s'avérer particulièrement difficile pour les organisations qui emploient des travailleurs à distance ou qui utilisent des services basés sur le cloud.
 
 ______
 

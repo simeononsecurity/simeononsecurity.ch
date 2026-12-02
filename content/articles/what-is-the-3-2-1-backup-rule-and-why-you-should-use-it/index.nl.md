@@ -1,7 +1,7 @@
 ---
 title: "Beveilig uw gegevens met de 3-2-1 back-upregel."
 date: 2023-03-21
-lastmod: 2023-03-21
+lastmod: 2026-12-01
 toc: true
 draft: false
 description: "Leer hoe u uw waardevolle gegevens kunt beschermen tegen cyberaanvallen, natuurrampen en hardwarestoringen."
@@ -36,9 +36,9 @@ Er zijn verschillende redenen waarom u zou moeten overwegen de 3-2-1 back-uprege
 
 - **Bescherming tegen gegevensverlies**: Gegevensverlies kan om verschillende redenen optreden, waaronder hardwarestoringen, cyberaanvallen en natuurrampen. Door drie kopieën van uw gegevens op meerdere locaties op te slaan, verkleint u het risico dat al uw gegevens in één keer verloren gaan.
 - **Redundantie**: De 3-2-1 back-upregel biedt redundantie door meerdere kopieën van uw gegevens op verschillende locaties en opslagtypes op te slaan. Als één kopie uitvalt of beschadigd raakt, kunt u nog steeds vertrouwen op de andere kopieën om uw gegevens te herstellen.
-- Snel en eenvoudig herstel**: Met meerdere kopieën van uw gegevens is het ook gemakkelijker om deze te herstellen in geval van gegevensverlies. U kunt uw gegevens snel herstellen vanaf een back-up zonder het tijdrovende proces van het herstellen van verloren bestanden te hoeven doorlopen.
-- Kosteneffectief**: Hoewel het misschien duur lijkt om drie kopieën van uw gegevens te maken, kan de 3-2-1 back-upregel op de lange termijn kosteneffectief zijn. Door gegevensverlies te voorkomen en de behoefte aan dure gegevensherstelservices te verminderen, kunt u op de lange termijn geld besparen.
-- Conformiteit**: In bepaalde sectoren moeten bedrijven een back-upstrategie hebben om aan de voorschriften te voldoen. De 3-2-1 back-upregel is een algemeen aanvaarde norm waarmee u aan deze eisen kunt voldoen.
+- **Snel en eenvoudig herstel**: Met meerdere kopieën van uw gegevens is het ook gemakkelijker om deze te herstellen in geval van gegevensverlies. U kunt uw gegevens snel herstellen vanaf een back-up zonder het tijdrovende proces van het herstellen van verloren bestanden te hoeven doorlopen.
+- **Kosteneffectief**: Hoewel het misschien duur lijkt om drie kopieën van uw gegevens te maken, kan de 3-2-1 back-upregel op de lange termijn kosteneffectief zijn. Door gegevensverlies te voorkomen en de behoefte aan dure gegevensherstelservices te verminderen, kunt u op de lange termijn geld besparen.
+- **Conformiteit**: In bepaalde sectoren moeten bedrijven een back-upstrategie hebben om aan de voorschriften te voldoen. De 3-2-1 back-upregel is een algemeen aanvaarde norm waarmee u aan deze eisen kunt voldoen.
 
 ______
 
@@ -49,15 +49,15 @@ Nu u de voordelen van de 3-2-1 back-upregel begrijpt, is het tijd om deze te imp
 
 - **Kies uw opslagtypes**: Om de 3-2-1 back-upregel toe te passen, moet u twee verschillende opslagtypes kiezen. Enkele populaire opties zijn externe harde schijven, cloudopslagdiensten en NAS-apparaten (Network Attached Storage). Bedenk hoeveel gegevens u wilt back-uppen en kies opslagtypes die aan uw behoeften kunnen voldoen.
 
-- Automatiseer uw back-ups**: Handmatig back-ups maken kan tijdrovend en foutgevoelig zijn. Overweeg in plaats daarvan uw back-ups te automatiseren met behulp van back-upsoftware. Er is veel back-upsoftware beschikbaar, zowel gratis als betaald. Enkele populaire opties zijn [Acronis](https://www.acronis.com/), [Backblaze](https://www.backblaze.com/), en [Carbonite](https://www.carbonite.com/).
+- **Automatiseer uw back-ups**: Handmatig back-ups maken kan tijdrovend en foutgevoelig zijn. Overweeg in plaats daarvan uw back-ups te automatiseren met behulp van back-upsoftware. Er is veel back-upsoftware beschikbaar, zowel gratis als betaald. Enkele populaire opties zijn [Acronis](https://www.acronis.com/), [Backblaze](https://www.backblaze.com/), en [Carbonite](https://www.carbonite.com/).
 
-- Test uw back-ups**: Het maken van back-ups is slechts de eerste stap. Het is essentieel om uw back-ups regelmatig te testen om ervoor te zorgen dat uw gegevens kunnen worden hersteld in geval van gegevensverlies. Zorg ervoor dat u een plan hebt voor het testen van uw back-ups, of dit nu een handmatig of een geautomatiseerd proces is.
+- **Test uw back-ups**: Het maken van back-ups is slechts de eerste stap. Het is essentieel om uw back-ups regelmatig te testen om ervoor te zorgen dat uw gegevens kunnen worden hersteld in geval van gegevensverlies. Zorg ervoor dat u een plan hebt voor het testen van uw back-ups, of dit nu een handmatig of een geautomatiseerd proces is.
 
-- Sla uw back-ups offsite op**: Ten minste één kopie van uw back-up extern opslaan is een essentieel onderdeel van de 3-2-1 back-upregel. Overweeg het gebruik van een cloudopslagdienst of het opslaan van een fysieke back-up op een andere locatie dan uw primaire back-ups.
+- **Sla uw back-ups offsite op**: Ten minste één kopie van uw back-up extern opslaan is een essentieel onderdeel van de 3-2-1 back-upregel. Overweeg het gebruik van een cloudopslagdienst of het opslaan van een fysieke back-up op een andere locatie dan uw primaire back-ups.
 
-- Versleutel uw back-ups**: Het is belangrijk om ervoor te zorgen dat uw back-ups beveiligd zijn tegen nieuwsgierige ogen. Overweeg het gebruik van versleuteling om uw back-ups te beschermen tegen ongeoorloofde toegang. Veel back-upsoftware bevat versleutelingsfuncties, maar zorg ervoor dat u de gebruikte versleutelingsmethode onderzoekt en begrijpt.
+- **Versleutel uw back-ups**: Het is belangrijk om ervoor te zorgen dat uw back-ups beveiligd zijn tegen nieuwsgierige ogen. Overweeg het gebruik van versleuteling om uw back-ups te beschermen tegen ongeoorloofde toegang. Veel back-upsoftware bevat versleutelingsfuncties, maar zorg ervoor dat u de gebruikte versleutelingsmethode onderzoekt en begrijpt.
 
-- Werk uw back-ups regelmatig bij**: Het is essentieel om uw back-ups regelmatig bij te werken om ervoor te zorgen dat u over de meest actuele versie van uw gegevens beschikt. Overweeg het gebruik van incrementele back-ups, die alleen een back-up maken van de wijzigingen die zijn aangebracht sinds de laatste back-up, om de back-uptijd en -ruimte te beperken.
+- **Werk uw back-ups regelmatig bij**: Het is essentieel om uw back-ups regelmatig bij te werken om ervoor te zorgen dat u over de meest actuele versie van uw gegevens beschikt. Overweeg het gebruik van incrementele back-ups, die alleen een back-up maken van de wijzigingen die zijn aangebracht sinds de laatste back-up, om de back-uptijd en -ruimte te beperken.
 
 ______
 

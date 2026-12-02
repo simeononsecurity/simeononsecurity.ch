@@ -146,4 +146,3 @@ By implementing these practices, developers can reduce the risk of security brea
 - [Top 25 Series - Software Errors](https://www.sans.org/top25-software-errors/)
 - [Input Validation Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html)
 - [Guide to General Server Security](https://nvlpubs.nist.gov/nistpubs/legacy/sp/nistspecialpublication800-123.pdf)
-lastmod: 2026-10-11

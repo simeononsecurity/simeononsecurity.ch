@@ -61,5 +61,3 @@ Remember, protecting your data and systems is an ongoing process that requires c
 - [NIST Cybersecurity Framework](https://www.nist.gov/cyberframework)
 - [What is zero trust?](https://www.csoonline.com/article/3247848/what-is-zero-trust-a-model-for-more-effective-security.html)
 - [Ways to avoid social engineering attacks](https://usa.kaspersky.com/resource-center/threats/how-to-avoid-social-engineering-attacks)
-
-lastmod: 2026-10-11

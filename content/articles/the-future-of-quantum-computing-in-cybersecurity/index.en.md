@@ -49,7 +49,7 @@ ______
 
 ## Post-Quantum Cryptography
 
-The vulnerabilities of classical cryptographic algorithms to quantum computing have led to the development of **post-quantum cryptography**, a branch of cryptography that aims to create algorithms that are resistant to quantum attacks. Post-quantum cryptography uses mathematical problems that are believed to be hard for both classical and quantum computers to solve, such as the** learning with errors** (LWE) problem and the **code-based cryptography** (CBC) problem.
+The vulnerabilities of classical cryptographic algorithms to quantum computing have led to the development of **post-quantum cryptography**, a branch of cryptography that aims to create algorithms that are resistant to quantum attacks. Post-quantum cryptography uses mathematical problems that are believed to be hard for both classical and quantum computers to solve, such as the **learning with errors** (LWE) problem and the **code-based cryptography** (CBC) problem.
 
 Several post-quantum cryptographic algorithms have been proposed, including the **NIST Post-Quantum Cryptography Standardization Project**, which aims to identify and standardize quantum-resistant cryptographic algorithms. The project is currently in its third round of evaluations, and the final standard is expected to be released in 2024.
 
@@ -64,4 +64,3 @@ As quantum computing continues to evolve, it will be important to stay informed 
 
 1. IBM Research. (n.d.). Quantum Computing. Retrieved March 4, 2023, from https://www.research.ibm.com/quantum-computing/
 2. National Institute of Standards and Technology. (n.d.). Post-Quantum Cryptography Standardization. Retrieved March 4, 2023, from https://csrc.nist.gov/projects/post-quantum-cryptography
-lastmod: 2026-10-11

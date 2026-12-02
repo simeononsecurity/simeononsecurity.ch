@@ -426,6 +426,11 @@
   clean it again. The `--all` summary counts only sources accepted by the same
   `read_page` and `published` filter used for auditing; keep a draft fixture in
   the regression suite when changing that count.
+- Preserve standalone fixed names in first-party link labels, including bold
+  `Ansible`, `PowerShell`, and `Python` when the destination article covers that
+  exact subject. Translate descriptive wording around the name. German
+  `Setup` is an accepted technical loanword in a translated label. The checker
+  still flags copied descriptive phrases on those links.
 - The table-cell checker exempts exact fixed names such as `Azure`,
   `Server 2019`, and the Cisco feature `AMP for Networks`. Keep these names
   when the source identifies the corresponding product or feature. Translate

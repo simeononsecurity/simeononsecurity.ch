@@ -1,11 +1,11 @@
 ---
 title: "Segurança Zero Trust: benefícios e desafios"
 date: 2023-03-12
-lastmod: 2026-11-07
+lastmod: 2026-12-01
 toc: true
 draft: false
 description: "Conheça os benefícios e os desafios de adotar um modelo de segurança Zero Trust na era digital atual."
-tags: ["Zero Trust Security", "Cybersecurity", "Network Security", "Cloud Security", "Data Protection", "Security Model", "Authentication", "Authorization", "Encryption", "Compliance", "HIPAA", "GDPR", "PCI DSS", "User Experience", "Cost", "Complexity", "Multi-Layered Security", "Visibility", "Flexibility", "Security Breaches"]
+tags: ["Segurança Zero Trust", "Cibersegurança", "Segurança de rede", "Segurança na nuvem", "Proteção de dados", "Modelo de segurança", "Autenticação", "Autorização", "Criptografia", "Conformidade", "HIPAA", "GDPR", "PCI DSS", "Experiência do usuário", "Custo", "Complexidade", "Segurança em camadas", "Visibilidade", "Flexibilidade", "Violações de segurança"]
 cover: "/img/cover/A_padlock_and_a_key_standing_on_a_network_cable.webp"
 coverAlt: "Um cadeado e uma chave sobre um cabo de rede, representando simbolicamente a segurança Zero Trust."
 coverCaption: ""

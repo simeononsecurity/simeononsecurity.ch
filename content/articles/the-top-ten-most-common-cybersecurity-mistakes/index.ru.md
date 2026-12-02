@@ -1,7 +1,7 @@
 ---
 title: "10 распространенных ошибок в области кибербезопасности и как их избежать"
 date: 2023-03-09
-lastmod: 2026-11-15
+lastmod: 2026-12-01
 toc: true
 draft: false
 description: "Узнайте, как защитить себя от киберугроз, избегая этих 10 распространенных ошибок в области кибербезопасности."
@@ -113,7 +113,7 @@ ____
 
 ## Ссылки
 
-- Национальный альянс по кибербезопасности. (n.d.). **Stay Safe Online**. Retrieved from https://staysafeonline.org/.
+- Национальный альянс по кибербезопасности. (n.d.). **Stay Safe Online**. Получено с сайта https://staysafeonline.org/.
 - U.S. Department of Homeland Security. (2021). **Cybersecurity & Infrastructure Security Agency**. Загл. с https://www.cisa.gov/cybersecurity.
 - Federal Trade Commission. (n.d.). **Identity Theft**. Получено с сайта https://www.consumer.ftc.gov/features/identity-theft.
 - KnowBe4. (n.d.). **Самая большая в мире библиотека тренингов по безопасности**. Получено с сайта https://www.knowbe4.com/.
