@@ -1418,6 +1418,11 @@ def copied_english_shortcode_descriptions(
     }
     copied = []
     for source_name, key, source_value in source_values:
+        if source_name == "figure" and key == "alt" and source_value in {
+            "OnlyKey FIDO2 U2F",
+            "Yubico YubiKey 5 Series",
+        }:
+            continue
         normalized = normalize(source_value)
         if len(normalized.split()) < 2:
             continue

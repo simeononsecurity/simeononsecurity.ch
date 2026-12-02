@@ -449,6 +449,11 @@
   and formulas. The checker exempts those IDs only in a table with the
   `Illustrative endpoint` source header. A standalone `A` elsewhere remains a
   table-cell finding.
+- Preserve exact figure alt values that contain only the fixed names
+  `OnlyKey FIDO2 U2F` and `Yubico YubiKey 5 Series`. Translate surrounding
+  reader-facing descriptors such as `Security Key` and keep the model and
+  protocol identifiers. The exception applies only to those complete figure
+  alt values.
 - Add a confirmed generic English phrase to the strict fallback checker only
   with a narrow regression fixture. For example, `GPS wardriving` is a
   reader-facing capability description. Localize it while preserving fixed
