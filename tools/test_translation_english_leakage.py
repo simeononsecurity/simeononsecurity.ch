@@ -2869,6 +2869,24 @@ class FencedProseTests(unittest.TestCase):
             ["figure.alt: Secure network icon"],
         )
 
+    def test_accepts_exact_dutch_home_assistant_figure_alt_only(self):
+        source = (
+            '{{< figure alt="Home Assistant Hub" caption="Home Assistant Hub" >}}\n'
+            '{{< figure alt="Ring Alarm 5-Piece Kit" >}}'
+        )
+        localized_alt = source.replace('alt="Home Assistant Hub"', 'alt="Home Assistant-hub"')
+        self.assertEqual(
+            copied_english_shortcode_descriptions(source, localized_alt, "nl"),
+            ["figure.caption: Home Assistant Hub", "figure.alt: Ring Alarm 5-Piece Kit"],
+        )
+        unchanged = [
+            "figure.alt: Home Assistant Hub",
+            "figure.caption: Home Assistant Hub",
+            "figure.alt: Ring Alarm 5-Piece Kit",
+        ]
+        self.assertEqual(copied_english_shortcode_descriptions(source, source, "nl"), unchanged)
+        self.assertEqual(copied_english_shortcode_descriptions(source, localized_alt, "de"), unchanged)
+
     def test_flags_copied_source_link_phrase_with_attached_cjk_suffix(self):
         source = "[Cybersecurity framework](https://example.com/framework)"
         targets = [

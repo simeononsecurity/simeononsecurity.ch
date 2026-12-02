@@ -395,6 +395,8 @@
   The leakage checker treats an unchanged multiword shortcode description,
   caption, or alt value as a blocking English fallback. Compare translated titles
   and other reader-facing values against the source to catch partial carryover.
+  The checker accepts Dutch `Home Assistant-hub` for the exact English figure
+  alt `Home Assistant Hub`. Translate generic descriptions in other figure fields.
   When the source uses `youtube enable="true"`, preserve the literal key and
   value in every locale. Render the edited shortcodes with
   `privacy.youtube.disable = true`. Check the expected player ID, localized

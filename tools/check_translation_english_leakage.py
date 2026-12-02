@@ -1388,7 +1388,9 @@ def copied_english_generic_link_labels(source: str, target: str, locale: str) ->
     return copied
 
 
-def copied_english_shortcode_descriptions(source: str, target: str) -> list[str]:
+def copied_english_shortcode_descriptions(
+    source: str, target: str, locale: str = ""
+) -> list[str]:
     """Find unchanged reader-facing descriptions/captions/alts in shortcodes."""
     shortcode_pattern = re.compile(r"\{\{[<%]\s*([\w-]+)(?P<attrs>.*?)\s*[>%]\}\}", re.S)
     attr_pattern = re.compile(
@@ -1406,7 +1408,14 @@ def copied_english_shortcode_descriptions(source: str, target: str) -> list[str]
 
     source_values = values(source)
     target_values = values(target)
-    target_fields = {(name, key, normalize(value)) for name, key, value in target_values}
+    localized_home_assistant_alt = (
+        locale == "nl" and ("figure", "alt", "Home Assistant Hub") in source_values
+    )
+    target_fields = {
+        (name, key, normalize(value))
+        for name, key, value in target_values
+        if not (localized_home_assistant_alt and (name, key, value) == ("figure", "alt", "Home Assistant-hub"))
+    }
     copied = []
     for source_name, key, source_value in source_values:
         normalized = normalize(source_value)
@@ -2908,7 +2917,9 @@ def audit_bundle(source: Path, locales: list[str]) -> list[dict[str, str]]:
             reasons.append("English_reader_link_label_copy")
         if copied_generic_link_labels:
             reasons.append("copied_english_generic_link_label")
-        copied_shortcode_descriptions = copied_english_shortcode_descriptions(source_body, body)
+        copied_shortcode_descriptions = copied_english_shortcode_descriptions(
+            source_body, body, locale
+        )
         if copied_shortcode_descriptions:
             reasons.append("copied_english_shortcode_description")
         copied_internal_link_labels = copied_english_internal_link_labels(
