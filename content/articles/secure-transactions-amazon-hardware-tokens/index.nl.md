@@ -1,7 +1,7 @@
 ---
 title: "Beveilig je transacties"
 date: 2023-09-15
-lastmod: 2026-11-12
+lastmod: 2026-12-02
 toc: true
 draft: false
 description: "Lees meer over de fysieke beveiligingssleutels die Amazon aanbeveelt en hoe deze de verificatie van online accounts versterken."
@@ -48,15 +48,15 @@ De **Yubico YubiKey 5 Series** omvat verschillende aansluitingen en NFC-opties. 
 
 {{< centerbutton href="https://www.amazon.com/s?k=Yubico+YubiKey+5+Series&tag=sos08d-20" >}}Vergelijk YubiKey 5 Series-opties op Amazon{{< /centerbutton >}}
 
-### 2. Thetis FIDO U2F Security Key
-{{< figure src="Thetis.webp" alt="Thetis FIDO U2F Security Key" >}}
+### 2. Thetis FIDO U2F-beveiligingssleutel
+{{< figure src="Thetis.webp" alt="Thetis FIDO U2F-beveiligingssleutel" >}}
 
-De **Thetis FIDO U2F Security Key** heeft een opvouwbaar USB-A-ontwerp. Controleer vóór je een sleutel kiest of U2F aan de vereisten van je account voldoet.
+De **Thetis FIDO U2F-beveiligingssleutel** heeft een opvouwbaar USB-A-ontwerp. Controleer vóór je een sleutel kiest of U2F aan de vereisten van je account voldoet.
 
 {{< centerbutton href="https://www.amazon.com/s?k=Thetis+FIDO+U2F+Security+Key&tag=sos08d-20" >}}Bekijk het actuele aanbod Thetis FIDO op Amazon{{< /centerbutton >}}
 
-### 3. Feitian MultiPass FIDO Security Key
-{{< figure src="FEITIAN.webp" alt="Feitian MultiPass FIDO Security Key" >}}
+### 3. Feitian MultiPass FIDO-beveiligingssleutel
+{{< figure src="FEITIAN.webp" alt="Feitian MultiPass FIDO-beveiligingssleutel" >}}
 
 De **Feitian MultiPass**-lijn omvat sleutels met verschillende combinaties van aansluitingen en protocollen. Controleer vóór je een keuze maakt het specifieke model en de actuele beschikbaarheid.
 
@@ -87,4 +87,3 @@ ______
 4. [RSA SecurID Hardware Token](https://www.rsa.com/en-us/products/securid-hardware-tokens)
 5. [Algemene verordening gegevensbescherming (GDPR)](https://gdpr.eu/)
 6. [Health Insurance Portability and Accountability Act (HIPAA)](https://www.hhs.gov/hipaa/index.html)
-lastmod: 2026-10-11

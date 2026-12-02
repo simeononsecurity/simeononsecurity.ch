@@ -4162,6 +4162,27 @@ print('She said "Continue before saving"')
             any("high_density_copied_english_mixed_phrases" in row["reasons"] for row in rows)
         )
 
+    def test_arabic_hardware_metrics_are_localized_in_prose(self):
+        source = "Measure tokens-per-second and check the draft-token settings."
+        self.assertEqual(
+            copied_english_generic_terms(
+                source,
+                "قِس tokens-per-second وتحقق من إعدادات draft-token.",
+                "ar",
+            ),
+            ["draft-token", "tokens-per-second"],
+        )
+        self.assertEqual(
+            copied_english_generic_terms(
+                source,
+                "قِس عدد الرموز في الثانية وتحقق من إعدادات الرموز المسوّدة. "
+                "[الدليل](https://example.com/tokens-per-second) "
+                "يعرض المعرّف `draft-token`.",
+                "ar",
+            ),
+            [],
+        )
+
     def test_chinese_workforce_screen_keeps_official_name_and_url(self):
         source = "The workforce uses the DoD Cyberspace Workforce Framework."
         self.assertEqual(

@@ -1,7 +1,7 @@
 ---
 title: "अपने लेन-देन सुरक्षित करें"
 date: 2023-09-15
-lastmod: 2026-11-12
+lastmod: 2026-12-02
 toc: true
 draft: false
 description: "Amazon के सुझाए गए हार्डवेयर सुरक्षा टोकन जानें और अपने ऑनलाइन खातों के प्रमाणीकरण को मजबूत करें।"
@@ -48,15 +48,15 @@ Amazon डिजिटल लेन-देन सुरक्षित करन
 
 {{< centerbutton href="https://www.amazon.com/s?k=Yubico+YubiKey+5+Series&tag=sos08d-20" >}}Amazon पर YubiKey 5 Series विकल्पों की तुलना करें{{< /centerbutton >}}
 
-### 2. Thetis FIDO U2F Security Key
-{{< figure src="Thetis.webp" alt="Thetis FIDO U2F Security Key" >}}
+### 2. Thetis FIDO U2F सुरक्षा कुंजी
+{{< figure src="Thetis.webp" alt="Thetis FIDO U2F सुरक्षा कुंजी" >}}
 
-**Thetis FIDO U2F Security Key** में मोड़ने योग्य USB-A डिज़ाइन है। कुंजी चुनने से पहले पुष्टि करें कि U2F समर्थन आपके खाते की आवश्यकताओं को पूरा करता है।
+**Thetis FIDO U2F सुरक्षा कुंजी** में मोड़ने योग्य USB-A डिज़ाइन है। कुंजी चुनने से पहले पुष्टि करें कि U2F समर्थन आपके खाते की आवश्यकताओं को पूरा करता है।
 
 {{< centerbutton href="https://www.amazon.com/s?k=Thetis+FIDO+U2F+Security+Key&tag=sos08d-20" >}}Amazon पर Thetis FIDO की मौजूदा लिस्टिंग देखें{{< /centerbutton >}}
 
-### 3. Feitian MultiPass FIDO Security Key
-{{< figure src="FEITIAN.webp" alt="Feitian MultiPass FIDO Security Key" >}}
+### 3. Feitian MultiPass FIDO सुरक्षा कुंजी
+{{< figure src="FEITIAN.webp" alt="Feitian MultiPass FIDO सुरक्षा कुंजी" >}}
 
 **Feitian MultiPass** श्रृंखला में अलग-अलग कनेक्टर और प्रोटोकॉल संयोजन वाली कुंजियाँ हैं। चुनने से पहले खास मॉडल और मौजूदा उपलब्धता जाँचें।
 
@@ -87,4 +87,3 @@ ______
 4. [RSA SecurID Hardware Token](https://www.rsa.com/en-us/products/securid-hardware-tokens)
 5. [General Data Protection Regulation (GDPR)](https://gdpr.eu/)
 6. [Health Insurance Portability and Accountability Act (HIPAA)](https://www.hhs.gov/hipaa/index.html)
-lastmod: 2026-10-11

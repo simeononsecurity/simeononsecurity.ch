@@ -1,7 +1,7 @@
 ---
 title: "Protejează-ți tranzacțiile"
 date: 2023-09-15
-lastmod: 2026-11-12
+lastmod: 2026-12-02
 toc: true
 draft: false
 description: "Află despre cheile fizice de securitate recomandate de Amazon și despre rolul lor în autentificarea conturilor online."
@@ -87,4 +87,3 @@ ______
 4. [Token hardware RSA SecurID](https://www.rsa.com/en-us/products/securid-hardware-tokens)
 5. [Regulamentul general privind protecția datelor (GDPR)](https://gdpr.eu/)
 6. [Health Insurance Portability and Accountability Act (HIPAA)](https://www.hhs.gov/hipaa/index.html)
-lastmod: 2026-10-11

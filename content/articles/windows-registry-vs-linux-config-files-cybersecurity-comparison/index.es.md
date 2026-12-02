@@ -1,7 +1,7 @@
 ---
 title: "Registro de Windows frente a archivos de configuración de Linux"
 date: 2023-11-24
-lastmod: 2026-11-12
+lastmod: 2026-12-02
 toc: true
 draft: false
 description: "Compara la seguridad del Registro de Windows y los archivos de configuración de Linux, junto con medidas prácticas para reforzar ambos sistemas."
@@ -32,7 +32,7 @@ El **Registro de Windows** es un repositorio central que almacena datos de confi
 
 1. **Control de acceso**: Un **modelo sólido de control de acceso** permite modificar claves y valores del Registro solo a **usuarios o procesos autorizados**. Este control estricto protege frente a **cambios no autorizados**.
 
-2. **Validación de datos**: Un **proceso estricto de validación de datos** evita la inclusión de datos malformados que podrían afectar a la **estabilidad del sistema**. Esta validación cuidadosa contribuye a la **seguridad**.
+2. **Validación de datos**: Un **proceso estricto de validación de datos** evita la inclusión de **datos malformados** que podrían afectar a la **estabilidad del sistema**. Esta validación cuidadosa contribuye a la **seguridad**.
 
 3. **Cifrado**: El Registro ofrece la opción de **cifrar información confidencial** almacenada en él. Esta **capacidad de cifrado refuerza la protección de los datos** frente a **intentos de acceso no autorizado**.
 

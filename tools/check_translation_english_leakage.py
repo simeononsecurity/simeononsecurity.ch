@@ -119,6 +119,7 @@ GENERIC_ENGLISH_TECHNICAL_TERMS = {
     "captive portal", "companion raspberry pi",
 }
 LOWERCASE_GENERIC_ENGLISH_TERMS = {
+    "ar": {"draft-token", "tokens-per-second"},
     "zh": {"workforce"},
 }
 TRANSLITERATED_GENERIC_ENGLISH_TERMS = {

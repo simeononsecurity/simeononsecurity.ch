@@ -1,7 +1,7 @@
 ---
 title: "Windows-Registrierung vs. Linux-Konfigurationsdateien"
 date: 2023-11-24
-lastmod: 2026-11-12
+lastmod: 2026-12-02
 toc: true
 draft: false
 description: "Vergleiche die Sicherheitsmerkmale der Windows-Registrierung und der Linux-Konfigurationsdateien sowie bewährte Maßnahmen zur Absicherung beider Systeme."
@@ -32,7 +32,7 @@ Die **Windows-Registrierung** ist ein zentrales Repository für Konfigurationsda
 
 1. **Zugriffskontrolle**: Ein **robustes Zugriffskontrollmodell** erlaubt Änderungen an Registrierungsschlüsseln und -werten nur **autorisierten Benutzern oder Prozessen**. Diese strenge Kontrolle schützt vor **unbefugten Änderungen**.
 
-2. **Datenvalidierung**: Ein **strenges Datenprüfverfahren** verhindert fehlerhafte Daten, die die **Systemstabilität** gefährden könnten. Diese sorgfältige Validierung trägt zur **Sicherheit** bei.
+2. **Datenvalidierung**: Ein **strenges Datenprüfverfahren** verhindert **fehlerhafte Daten**, die die **Systemstabilität** gefährden könnten. Diese sorgfältige Validierung trägt zur **Sicherheit** bei.
 
 3. **Verschlüsselung**: Die Registrierung bietet die Möglichkeit, darin gespeicherte vertrauliche Informationen zu **verschlüsseln**. Diese **Verschlüsselungsfunktion verbessert den Datenschutz** und erschwert **unbefugte Zugriffsversuche**.
 

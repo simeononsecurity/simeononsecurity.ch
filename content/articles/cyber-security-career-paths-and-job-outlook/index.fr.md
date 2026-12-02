@@ -1,7 +1,7 @@
 ---
 title: "Parcours professionnels et perspectives d'emploi dans le domaine de la cybersécurité : Un domaine en pleine expansion"
 date: 2023-05-29
-lastmod: 2026-11-09
+lastmod: 2026-12-02
 toc: true
 draft: false
 description: "Découvrez les différentes carrières en cybersécurité, les perspectives d'emploi et les avantages offerts par ce domaine en pleine expansion."
@@ -75,11 +75,11 @@ Pour en savoir plus sur les carrières en cybersécurité et commencer à travai
 
 - Le [National Institute of Standards and Technology (NIST) Cybersecurity Framework](https://www.nist.gov/cyberframework)
 
-- Les [SANS Institute](https://www.sans.org/)
+- Le [SANS Institute](https://www.sans.org/)
 
-- Les [Information Systems Security Association (ISSA)](https://www.issa.org/)
+- L’[Information Systems Security Association (ISSA)](https://www.issa.org/)
 
-- Les [Cybersecurity Workforce Development Center](https://www.cwdc.us/)
+- Le [Cybersecurity Workforce Development Center](https://www.cwdc.us/)
 
 ## Réglementations gouvernementales pertinentes
 _____________
@@ -88,9 +88,9 @@ Les réglementations gouvernementales jouent un rôle crucial dans l'élaboratio
 
 - La [Cybersecurity Act of 2015](https://www.congress.gov/bill/114th-congress/senate-bill/754/text)
 
-- Les [Cybersecurity and Infrastructure Security Agency (CISA)](https://www.cisa.gov/)
+- La [Cybersecurity and Infrastructure Security Agency (CISA)](https://www.cisa.gov/)
 
-- Les [National Institute of Standards and Technology (NIST)](https://www.nist.gov/)
+- Le [National Institute of Standards and Technology (NIST)](https://www.nist.gov/)
 
 - Les [Federal Information Security Management Act (FISMA)](https://en.wikipedia.org/wiki/Federal_Information_Security_Management_Act_of_2002)
 
@@ -102,15 +102,15 @@ La cybersécurité est un domaine en pleine expansion et promis à un bel avenir
 ## Références
 _____________
 
-- Bureau of Labor Statistics, U.S. Department of Labor, "Occupational Outlook Handbook : Information Security Analysts". [Link](https://www.bls.gov/ooh/computer-and-information-technology/information-security-analysts.htm)
+- Bureau of Labor Statistics, U.S. Department of Labor, "Occupational Outlook Handbook : Information Security Analysts". [Source](https://www.bls.gov/ooh/computer-and-information-technology/information-security-analysts.htm)
 
-- Cybersecurity Ventures, "Cybersecurity Jobs Report 2024". [Link](https://cybersecurityventures.com/jobs/)
+- Cybersecurity Ventures, "Cybersecurity Jobs Report 2024". [Source](https://cybersecurityventures.com/jobs/)
 
-- SANS Institute, "Cybersecurity Careers" (Carrières en cybersécurité). [Link](https://www.sans.org/careers/)
+- SANS Institute, "Cybersecurity Careers" (Carrières en cybersécurité). [Source](https://www.sans.org/careers/)
 
-- Information Systems Security Association (ISSA), "Cybersecurity Careers". [Link](https://www.issa.org/careers/)
+- Information Systems Security Association (ISSA), "Cybersecurity Careers". [Source](https://www.issa.org/careers/)
 
-- Cybersecurity Workforce Development Center, "Cybersecurity Careers". [Link](https://www.cwdc.us/careers)
+- Cybersecurity Workforce Development Center, "Cybersecurity Careers". [Source](https://www.cwdc.us/careers)
 
 - [Cybersecurity Act of 2015](https://www.congress.gov/bill/114th-congress/senate-bill/754/text)
 

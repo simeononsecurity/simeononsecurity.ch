@@ -1,7 +1,7 @@
 ---
 title: "Cariere în securitate cibernetică și perspective de angajare: un domeniu în creștere"
 date: 2023-05-29
-lastmod: 2026-11-09
+lastmod: 2026-12-02
 toc: true
 draft: false
 description: "Află despre carierele în securitate cibernetică, perspectivele de angajare și avantajele acestui domeniu aflat în creștere rapidă."
@@ -102,15 +102,15 @@ Securitatea cibernetică este un domeniu în creștere rapidă, cu un viitor pro
 ## Referințe
 _____________
 
-- Bureau of Labor Statistics, Departamentul Muncii al SUA, „Occupational Outlook Handbook: Information Security Analysts”. [Link](https://www.bls.gov/ooh/computer-and-information-technology/information-security-analysts.htm)
+- Bureau of Labor Statistics, Departamentul Muncii al SUA, „Occupational Outlook Handbook: Information Security Analysts”. [Sursă](https://www.bls.gov/ooh/computer-and-information-technology/information-security-analysts.htm)
 
-- Cybersecurity Ventures, „Cybersecurity Jobs Report 2024”. [Link](https://cybersecurityventures.com/jobs/)
+- Cybersecurity Ventures, „Cybersecurity Jobs Report 2024”. [Sursă](https://cybersecurityventures.com/jobs/)
 
-- SANS Institute, „Cybersecurity Careers”. [Link](https://www.sans.org/careers/)
+- SANS Institute, „Cybersecurity Careers”. [Sursă](https://www.sans.org/careers/)
 
-- Information Systems Security Association (ISSA), „Cybersecurity Careers”. [Link](https://www.issa.org/careers/)
+- Information Systems Security Association (ISSA), „Cybersecurity Careers”. [Sursă](https://www.issa.org/careers/)
 
-- Cybersecurity Workforce Development Center, „Cybersecurity Careers”. [Link](https://www.cwdc.us/careers)
+- Cybersecurity Workforce Development Center, „Cybersecurity Careers”. [Sursă](https://www.cwdc.us/careers)
 
 - [Cybersecurity Act of 2015](https://www.congress.gov/bill/114th-congress/senate-bill/754/text)
 

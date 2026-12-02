@@ -8,7 +8,7 @@ tags: ["Ciberacoso", "Seguridad en línea", "Crianza", "Niños", "Salud mental",
 cover: "/img/cover/A_cartoon_of_a_parent_and_child_using_a_computer_together.webp"
 coverAlt: "Dibujo animado de un padre y su hijo usando juntos un ordenador, con un globo de diálogo sobre la pantalla que muestra un mensaje positivo."
 coverCaption: ""
-lastmod: 2026-11-09
+lastmod: 2026-12-02
 ---
 
 **Ciberacoso: Guía para padres sobre la seguridad de los niños en Internet**.
@@ -69,11 +69,11 @@ Si su hijo sufre ciberacoso, tómeselo en serio y actúe. Guarde cualquier prueb
 
 Aquí tienes algunos recursos para que los padres aprendan más sobre el ciberacoso y cómo prevenirlo:
 
-- El Consejo Nacional de Prevención del Delito ofrece consejos a los padres sobre cómo prevenir el ciberacoso y qué hacer si se produce.[Link](https://www.ncpc.org/resources/cyberbullying/)
+- El Consejo Nacional de Prevención del Delito ofrece consejos a los padres sobre cómo prevenir el ciberacoso y qué hacer si se produce. [Fuente](https://www.ncpc.org/resources/cyberbullying/)
 
-- El Cyberbullying Research Center ofrece investigaciones, consejos y recursos para padres, educadores y alumnos sobre el ciberacoso.[Link](https://cyberbullying.org/parents)
+- El Cyberbullying Research Center ofrece investigaciones, consejos y recursos para padres, educadores y alumnos sobre el ciberacoso. [Fuente](https://cyberbullying.org/parents)
 
-- La Comisión Federal de Comercio ofrece a los padres una guía sobre cómo hablar con sus hijos acerca de la seguridad y la privacidad en Internet.[Link](https://consumer.ftc.gov/articles/talk-your-kids)
+- La Comisión Federal de Comercio ofrece a los padres una guía sobre cómo hablar con sus hijos acerca de la seguridad y la privacidad en Internet. [Fuente](https://consumer.ftc.gov/articles/talk-your-kids)
 
 ## Normativa gubernamental
 

@@ -8,7 +8,7 @@ tags: ["ネットいじめ", "オンラインの安全", "子育て", "子ども
 cover: "/img/cover/A_cartoon_of_a_parent_and_child_using_a_computer_together.webp"
 coverAlt: "親子が一緒にパソコンを使っている漫画で、パソコンの上にはポジティブなメッセージを示す吹き出しがあります。"
 coverCaption: ""
-lastmod: 2026-11-09
+lastmod: 2026-12-02
 ---
 
 **ネットいじめ：子どもの安全を守るための保護者向けガイド**。
@@ -69,11 +69,11 @@ lastmod: 2026-11-09
 
 ネットいじめとその防止策について、保護者がより詳しく知るための資料を以下に紹介します：
 
-- 全米犯罪防止協議会は、保護者向けに、ネットいじめを防止する方法と、いじめが発生した場合の対処法に関するヒントを提供しています。[Link](https://www.ncpc.org/resources/cyberbullying/)
+- 全米犯罪防止協議会は、保護者向けに、ネットいじめを防止する方法と、いじめが発生した場合の対処法に関するヒントを提供しています。[参考資料](https://www.ncpc.org/resources/cyberbullying/)
 
-- ネットいじめ研究センターは、保護者、教育者、生徒のために、ネットいじめに関する研究、ヒント、リソースを提供しています。[Link](https://cyberbullying.org/parents)
+- ネットいじめ研究センターは、保護者、教育者、生徒のために、ネットいじめに関する研究、ヒント、リソースを提供しています。[参考資料](https://cyberbullying.org/parents)
 
-- 連邦取引委員会は、保護者の方向けに、オンライン上の安全やプライバシーについてお子様にどのようにお話したらよいかのガイドを提供しています。[Link](https://consumer.ftc.gov/articles/talk-your-kids)
+- 連邦取引委員会は、保護者の方向けに、オンライン上の安全やプライバシーについてお子様にどのようにお話したらよいかのガイドを提供しています。[参考資料](https://consumer.ftc.gov/articles/talk-your-kids)
 
 ## 政府規制
 

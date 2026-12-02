@@ -1,7 +1,7 @@
 ---
 title: "Ścieżki kariery w obszarze cyberbezpieczeństwa i perspektywy zatrudnienia: Rozwijająca się dziedzina"
 date: 2023-05-29
-lastmod: 2026-11-09
+lastmod: 2026-12-02
 toc: true
 draft: false
 description: "Poznaj różne ścieżki kariery w obszarze cyberbezpieczeństwa, perspektywy zatrudnienia i korzyści w tej szybko rozwijającej się dziedzinie."
@@ -102,15 +102,15 @@ Cyberbezpieczeństwo to szybko rozwijająca się dziedzina o świetlanej przysz�
 ## Referencje
 _____________
 
-- Biuro Statystyki Pracy, Departament Pracy Stanów Zjednoczonych, "Occupational Outlook Handbook: Analitycy bezpieczeństwa informacji". [Link](https://www.bls.gov/ooh/computer-and-information-technology/information-security-analysts.htm)
+- Biuro Statystyki Pracy, Departament Pracy Stanów Zjednoczonych, "Occupational Outlook Handbook: Analitycy bezpieczeństwa informacji". [Źródło](https://www.bls.gov/ooh/computer-and-information-technology/information-security-analysts.htm)
 
-- Cybersecurity Ventures, "Cybersecurity Jobs Report 2024". [Link](https://cybersecurityventures.com/jobs/)
+- Cybersecurity Ventures, "Cybersecurity Jobs Report 2024". [Źródło](https://cybersecurityventures.com/jobs/)
 
-- SANS Institute, "Cybersecurity Careers". [Link](https://www.sans.org/careers/)
+- SANS Institute, "Cybersecurity Careers". [Źródło](https://www.sans.org/careers/)
 
-- Stowarzyszenie Bezpieczeństwa Systemów Informacyjnych (ISSA), "Cybersecurity Careers". [Link](https://www.issa.org/careers/)
+- Stowarzyszenie Bezpieczeństwa Systemów Informacyjnych (ISSA), "Cybersecurity Careers". [Źródło](https://www.issa.org/careers/)
 
-- Centrum Rozwoju Pracowników Cyberbezpieczeństwa, "Cybersecurity Careers". [Link](https://www.cwdc.us/careers)
+- Centrum Rozwoju Pracowników Cyberbezpieczeństwa, "Cybersecurity Careers". [Źródło](https://www.cwdc.us/careers)
 
 - [Cybersecurity Act of 2015](https://www.congress.gov/bill/114th-congress/senate-bill/754/text)
 

@@ -8,7 +8,7 @@ tags: ["Cybermobbing", "Online-Sicherheit", "Elternschaft", "Kinder", "psychisch
 cover: "/img/cover/A_cartoon_of_a_parent_and_child_using_a_computer_together.webp"
 coverAlt: "Eine Karikatur eines Elternteils und eines Kindes, die gemeinsam einen Computer benutzen, mit einer Sprechblase über dem Computer, die eine positive Botschaft vermittelt."
 coverCaption: ""
-lastmod: 2026-11-09
+lastmod: 2026-12-02
 ---
 
 **Cybermobbing: Ein Leitfaden für Eltern zum Schutz ihrer Kinder im Internet**
@@ -69,11 +69,11 @@ Wenn Ihr Kind von Cybermobbing betroffen ist, nehmen Sie es ernst und ergreifen 
 
 Hier finden Sie einige Ressourcen für Eltern, um mehr über Cybermobbing zu erfahren und wie man es verhindern kann:
 
-- Der National Crime Prevention Council (Nationaler Rat für Verbrechensverhütung) gibt Eltern Tipps, wie sie Cybermobbing verhindern können und was zu tun ist, wenn es auftritt.[Link](https://www.ncpc.org/resources/cyberbullying/)
+- Der National Crime Prevention Council (Nationaler Rat für Verbrechensverhütung) gibt Eltern Tipps, wie sie Cybermobbing verhindern können und was zu tun ist, wenn es auftritt. [Quelle](https://www.ncpc.org/resources/cyberbullying/)
 
-- Das Cyberbullying Research Center bietet Forschung, Tipps und Ressourcen für Eltern, Pädagogen und Schüler zum Thema Cyberbullying.[Link](https://cyberbullying.org/parents)
+- Das Cyberbullying Research Center bietet Forschung, Tipps und Ressourcen für Eltern, Pädagogen und Schüler zum Thema Cyberbullying. [Quelle](https://cyberbullying.org/parents)
 
-- Die Federal Trade Commission bietet einen Leitfaden für Eltern, wie sie mit ihren Kindern über Online-Sicherheit und Datenschutz sprechen können.[Link](https://consumer.ftc.gov/articles/talk-your-kids)
+- Die Federal Trade Commission bietet einen Leitfaden für Eltern, wie sie mit ihren Kindern über Online-Sicherheit und Datenschutz sprechen können. [Quelle](https://consumer.ftc.gov/articles/talk-your-kids)
 
 ## Staatliche Vorschriften
 

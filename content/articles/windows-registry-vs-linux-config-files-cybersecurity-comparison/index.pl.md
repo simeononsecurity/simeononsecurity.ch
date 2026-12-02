@@ -1,7 +1,7 @@
 ---
 title: "Rejestr Windows a pliki konfiguracyjne Linux"
 date: 2023-11-24
-lastmod: 2026-11-12
+lastmod: 2026-12-02
 toc: true
 draft: false
 description: "Porównaj zabezpieczenia Rejestru Windows i plików konfiguracyjnych Linux oraz poznaj praktyczne sposoby wzmacniania obu systemów."
@@ -32,7 +32,7 @@ ______
 
 1. **Kontrola dostępu**: **Solidny model kontroli dostępu** pozwala zmieniać klucze i wartości Rejestru wyłącznie **autoryzowanym użytkownikom lub procesom**. Ogranicza to **nieautoryzowane zmiany**.
 
-2. **Weryfikacja danych**: **Rygorystyczny proces weryfikacji danych** zapobiega wprowadzaniu nieprawidłowych danych, które mogłyby naruszyć **stabilność systemu**. Weryfikacja wspiera **bezpieczeństwo**.
+2. **Weryfikacja danych**: **Rygorystyczny proces weryfikacji danych** zapobiega wprowadzaniu **nieprawidłowych danych**, które mogłyby naruszyć **stabilność systemu**. Weryfikacja wspiera **bezpieczeństwo**.
 
 3. **Szyfrowanie**: Rejestr pozwala **szyfrować poufne informacje**, które zawiera. Ta **funkcja szyfrowania zwiększa ochronę danych** przed **próbami nieautoryzowanego dostępu**.
 

@@ -8,7 +8,7 @@ tags: ["Cyberbullismo", "Sicurezza online", "Genitorialità", "Bambini", "Salute
 cover: "/img/cover/A_cartoon_of_a_parent_and_child_using_a_computer_together.webp"
 coverAlt: "Vignetta di un genitore e di un bambino che usano il computer insieme, con una bolla di testo sopra il computer che mostra un messaggio positivo."
 coverCaption: ""
-lastmod: 2026-11-09
+lastmod: 2026-12-02
 ---
 
 **Cyberbullismo: Guida per i genitori per mantenere i bambini al sicuro online**
@@ -69,11 +69,11 @@ Se vostro figlio è vittima di cyberbullismo, prendetelo sul serio e agite. Cons
 
 Ecco alcune risorse per i genitori per saperne di più sul cyberbullismo e su come prevenirlo:
 
-- Il National Crime Prevention Council fornisce suggerimenti ai genitori su come prevenire il cyberbullismo e su cosa fare se si verifica.[Link](https://www.ncpc.org/resources/cyberbullying/)
+- Il National Crime Prevention Council fornisce suggerimenti ai genitori su come prevenire il cyberbullismo e su cosa fare se si verifica. [Fonte](https://www.ncpc.org/resources/cyberbullying/)
 
-- Il Centro di ricerca sul cyberbullismo offre ricerche, suggerimenti e risorse per genitori, educatori e studenti sul cyberbullismo.[Link](https://cyberbullying.org/parents)
+- Il Centro di ricerca sul cyberbullismo offre ricerche, suggerimenti e risorse per genitori, educatori e studenti sul cyberbullismo. [Fonte](https://cyberbullying.org/parents)
 
-- La Federal Trade Commission fornisce una guida per i genitori su come parlare ai propri figli di sicurezza e privacy online.[Link](https://consumer.ftc.gov/articles/talk-your-kids)
+- La Federal Trade Commission fornisce una guida per i genitori su come parlare ai propri figli di sicurezza e privacy online. [Fonte](https://consumer.ftc.gov/articles/talk-your-kids)
 
 ## Regolamenti governativi
 

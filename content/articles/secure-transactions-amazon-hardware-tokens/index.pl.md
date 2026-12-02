@@ -1,7 +1,7 @@
 ---
 title: "Zabezpiecz swoje transakcje"
 date: 2023-09-15
-lastmod: 2026-11-12
+lastmod: 2026-12-02
 toc: true
 draft: false
 description: "Poznaj fizyczne klucze sprzętowe polecane przez Amazon i dowiedz się, jak wzmacniają uwierzytelnianie kont internetowych."
@@ -48,15 +48,15 @@ Amazon oferuje różne klucze bezpieczeństwa do ochrony transakcji cyfrowych. U
 
 {{< centerbutton href="https://www.amazon.com/s?k=Yubico+YubiKey+5+Series&tag=sos08d-20" >}}Porównaj warianty YubiKey 5 w Amazon{{< /centerbutton >}}
 
-### 2. Thetis FIDO U2F Security Key
-{{< figure src="Thetis.webp" alt="Thetis FIDO U2F Security Key" >}}
+### 2. Klucz bezpieczeństwa Thetis FIDO U2F
+{{< figure src="Thetis.webp" alt="Klucz bezpieczeństwa Thetis FIDO U2F" >}}
 
-**Thetis FIDO U2F Security Key** ma składany format USB-A. Przed wyborem klucza sprawdź, czy obsługa U2F spełnia wymagania twojego konta.
+**Klucz bezpieczeństwa Thetis FIDO U2F** ma składany format USB-A. Przed wyborem klucza sprawdź, czy obsługa U2F spełnia wymagania twojego konta.
 
 {{< centerbutton href="https://www.amazon.com/s?k=Thetis+FIDO+U2F+Security+Key&tag=sos08d-20" >}}Sprawdź aktualne oferty Thetis FIDO w Amazon{{< /centerbutton >}}
 
-### 3. Feitian MultiPass FIDO Security Key
-{{< figure src="FEITIAN.webp" alt="Feitian MultiPass FIDO Security Key" >}}
+### 3. Klucz bezpieczeństwa Feitian MultiPass FIDO
+{{< figure src="FEITIAN.webp" alt="Klucz bezpieczeństwa Feitian MultiPass FIDO" >}}
 
 Linia **Feitian MultiPass** obejmuje klucze z różnymi kombinacjami złączy i protokołów. Przed wyborem sprawdź dokładny model i bieżącą dostępność.
 
@@ -87,4 +87,3 @@ ______
 4. [RSA SecurID Hardware Token](https://www.rsa.com/en-us/products/securid-hardware-tokens)
 5. [Ogólne rozporządzenie o ochronie danych (GDPR)](https://gdpr.eu/)
 6. [Health Insurance Portability and Accountability Act (HIPAA)](https://www.hhs.gov/hipaa/index.html)
-lastmod: 2026-10-11

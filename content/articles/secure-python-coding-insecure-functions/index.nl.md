@@ -1,7 +1,7 @@
 ---
 title: "Veilig programmeren in Python"
 date: 2023-09-26
-lastmod: 2026-11-14
+lastmod: 2026-12-02
 toc: true
 draft: false
 description: "Leer veilige Python-code schrijven door onveilige functies te vermijden en goede praktijken voor robuuste, betrouwbare toepassingen te volgen."
@@ -149,7 +149,7 @@ hashed_password = bcrypt.hashpw(password.encode('utf-8'), bcrypt.gensalt())
 
 ## **Veiligere alternatieven en goede praktijken**
 
-### Gebruik **`requests`** in plaats van **`urllib`**
+### Gebruik **`requests`** in plaats van `urllib`
 
 Geef voor HTTP-verzoeken de voorkeur aan **`requests`** boven het verouderde `urllib`. `requests` biedt een gebruiksvriendelijkere en veiligere interface om verzoeken te versturen en reacties te verwerken.
 

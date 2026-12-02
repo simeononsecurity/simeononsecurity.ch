@@ -1,7 +1,7 @@
 ---
 title: "Protege tus transacciones"
 date: 2023-09-15
-lastmod: 2026-11-12
+lastmod: 2026-12-02
 toc: true
 draft: false
 description: "Conoce las llaves de seguridad físicas recomendadas por Amazon y cómo reforzar la autenticación de tus cuentas en línea."
@@ -87,4 +87,3 @@ ______
 4. [Token físico RSA SecurID](https://www.rsa.com/en-us/products/securid-hardware-tokens)
 5. [Reglamento General de Protección de Datos (GDPR)](https://gdpr.eu/)
 6. [Ley de Portabilidad y Responsabilidad de Seguros Médicos (HIPAA)](https://www.hhs.gov/hipaa/index.html)
-lastmod: 2026-10-11

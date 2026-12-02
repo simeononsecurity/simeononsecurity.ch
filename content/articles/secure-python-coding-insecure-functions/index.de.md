@@ -1,7 +1,7 @@
 ---
 title: "Sicheres Programmieren mit Python"
 date: 2023-09-26
-lastmod: 2026-11-14
+lastmod: 2026-12-02
 toc: true
 draft: false
 description: "Erfahren Sie, wie Sie sicheren Python-Code schreiben, unsichere Funktionen vermeiden und robuste, zuverlässige Anwendungen entwickeln."
@@ -149,7 +149,7 @@ hashed_password = bcrypt.hashpw(password.encode('utf-8'), bcrypt.gensalt())
 
 ## **Sicherere Alternativen und bewährte Praktiken**
 
-### **`requests`** statt **`urllib`** verwenden
+### **`requests`** statt `urllib` verwenden
 
 Verwenden Sie für HTTP-Anfragen bevorzugt die Bibliothek **`requests`** statt des veralteten `urllib`. `requests` bietet eine benutzerfreundlichere und sicherere Schnittstelle zum Senden von HTTP-Anfragen und Verarbeiten von Antworten.
 

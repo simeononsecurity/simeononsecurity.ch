@@ -1,7 +1,7 @@
 ---
 title: "Python ਦੀ ਸੁਰੱਖਿਅਤ ਕੋਡਿੰਗ"
 date: 2023-09-26
-lastmod: 2026-11-14
+lastmod: 2026-12-02
 toc: true
 draft: false
 description: "ਅਸੁਰੱਖਿਅਤ ਫੰਕਸ਼ਨਾਂ ਤੋਂ ਬਚ ਕੇ ਅਤੇ ਮਜ਼ਬੂਤ, ਭਰੋਸੇਯੋਗ ਐਪਲੀਕੇਸ਼ਨਾਂ ਲਈ ਵਧੀਆ ਅਮਲ ਅਪਣਾ ਕੇ ਸੁਰੱਖਿਅਤ Python ਕੋਡ ਲਿਖਣਾ ਸਿੱਖੋ।"
@@ -149,7 +149,7 @@ hashed_password = bcrypt.hashpw(password.encode('utf-8'), bcrypt.gensalt())
 
 ## **ਹੋਰ ਸੁਰੱਖਿਅਤ ਵਿਕਲਪ ਅਤੇ ਵਧੀਆ ਅਮਲ**
 
-### **`urllib`** ਦੀ ਥਾਂ **`requests`** ਵਰਤੋ
+### `urllib` ਦੀ ਥਾਂ **`requests`** ਵਰਤੋ
 
 HTTP ਬੇਨਤੀਆਂ ਲਈ ਪੁਰਾਣੇ `urllib` ਦੀ ਥਾਂ **`requests`** ਚੁਣੋ। ਇਹ ਬੇਨਤੀਆਂ ਭੇਜਣ ਅਤੇ ਜਵਾਬ ਸੰਭਾਲਣ ਲਈ ਸੌਖਾ ਤੇ ਸੁਰੱਖਿਅਤ ਇੰਟਰਫੇਸ ਦਿੰਦਾ ਹੈ।
 

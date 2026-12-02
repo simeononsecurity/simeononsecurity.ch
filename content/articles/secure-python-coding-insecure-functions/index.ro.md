@@ -1,7 +1,7 @@
 ---
 title: "Programare sigură în Python"
 date: 2023-09-26
-lastmod: 2026-11-14
+lastmod: 2026-12-02
 toc: true
 draft: false
 description: "Învață să scrii cod Python sigur, să eviți funcțiile riscante și să aplici bune practici pentru aplicații robuste și fiabile."
@@ -149,7 +149,7 @@ hashed_password = bcrypt.hashpw(password.encode('utf-8'), bcrypt.gensalt())
 
 ## **Alternative mai sigure și bune practici**
 
-### Folosește **`requests`** în loc de **`urllib`**
+### Folosește **`requests`** în loc de `urllib`
 
 Pentru solicitări HTTP, preferă **`requests`** în locul bibliotecii învechite `urllib`. Oferă o interfață mai comodă și mai sigură pentru trimiterea solicitărilor și procesarea răspunsurilor.
 

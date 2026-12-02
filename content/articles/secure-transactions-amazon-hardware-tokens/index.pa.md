@@ -1,7 +1,7 @@
 ---
 title: "ਆਪਣੇ ਲੈਣ-ਦੇਣ ਸੁਰੱਖਿਅਤ ਕਰੋ"
 date: 2023-09-15
-lastmod: 2026-11-12
+lastmod: 2026-12-02
 toc: true
 draft: false
 description: "Amazon ਵੱਲੋਂ ਸਿਫ਼ਾਰਸ਼ ਕੀਤੀਆਂ ਹਾਰਡਵੇਅਰ ਸੁਰੱਖਿਆ ਕੁੰਜੀਆਂ ਬਾਰੇ ਜਾਣੋ ਅਤੇ ਆਪਣੇ ਆਨਲਾਈਨ ਖਾਤਿਆਂ ਦੀ ਪ੍ਰਮਾਣਿਕਤਾ ਮਜ਼ਬੂਤ ਕਰੋ।"
@@ -48,15 +48,15 @@ Amazon ਡਿਜ਼ਿਟਲ ਲੈਣ-ਦੇਣ ਸੁਰੱਖਿਅਤ ਕਰ
 
 {{< centerbutton href="https://www.amazon.com/s?k=Yubico+YubiKey+5+Series&tag=sos08d-20" >}}Amazon 'ਤੇ YubiKey 5 Series ਦੇ ਵਿਕਲਪਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ{{< /centerbutton >}}
 
-### 2. Thetis FIDO U2F Security Key
-{{< figure src="Thetis.webp" alt="Thetis FIDO U2F Security Key" >}}
+### 2. Thetis FIDO U2F ਸੁਰੱਖਿਆ ਕੁੰਜੀ
+{{< figure src="Thetis.webp" alt="Thetis FIDO U2F ਸੁਰੱਖਿਆ ਕੁੰਜੀ" >}}
 
-**Thetis FIDO U2F Security Key** ਮੁੜਨ ਵਾਲਾ USB-A ਡਿਜ਼ਾਈਨ ਵਰਤਦੀ ਹੈ। ਕੁੰਜੀ ਚੁਣਨ ਤੋਂ ਪਹਿਲਾਂ ਪੁਸ਼ਟੀ ਕਰੋ ਕਿ U2F ਸਹਾਇਤਾ ਤੁਹਾਡੇ ਖਾਤੇ ਦੀਆਂ ਲੋੜਾਂ ਪੂਰੀ ਕਰਦੀ ਹੈ।
+**Thetis FIDO U2F ਸੁਰੱਖਿਆ ਕੁੰਜੀ** ਮੁੜਨ ਵਾਲਾ USB-A ਡਿਜ਼ਾਈਨ ਵਰਤਦੀ ਹੈ। ਕੁੰਜੀ ਚੁਣਨ ਤੋਂ ਪਹਿਲਾਂ ਪੁਸ਼ਟੀ ਕਰੋ ਕਿ U2F ਸਹਾਇਤਾ ਤੁਹਾਡੇ ਖਾਤੇ ਦੀਆਂ ਲੋੜਾਂ ਪੂਰੀ ਕਰਦੀ ਹੈ।
 
 {{< centerbutton href="https://www.amazon.com/s?k=Thetis+FIDO+U2F+Security+Key&tag=sos08d-20" >}}Amazon 'ਤੇ Thetis FIDO ਦੀਆਂ ਮੌਜੂਦਾ ਸੂਚੀਆਂ ਵੇਖੋ{{< /centerbutton >}}
 
-### 3. Feitian MultiPass FIDO Security Key
-{{< figure src="FEITIAN.webp" alt="Feitian MultiPass FIDO Security Key" >}}
+### 3. Feitian MultiPass FIDO ਸੁਰੱਖਿਆ ਕੁੰਜੀ
+{{< figure src="FEITIAN.webp" alt="Feitian MultiPass FIDO ਸੁਰੱਖਿਆ ਕੁੰਜੀ" >}}
 
 **Feitian MultiPass** ਲੜੀ ਵਿੱਚ ਕਨੈਕਟਰਾਂ ਅਤੇ ਪ੍ਰੋਟੋਕੋਲਾਂ ਦੇ ਵੱਖ-ਵੱਖ ਜੋੜਾਂ ਵਾਲੀਆਂ ਕੁੰਜੀਆਂ ਹਨ। ਚੋਣ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਖ਼ਾਸ ਮਾਡਲ ਅਤੇ ਮੌਜੂਦਾ ਉਪਲਬਧਤਾ ਦੀ ਜਾਂਚ ਕਰੋ।
 
@@ -87,4 +87,3 @@ ______
 4. [RSA SecurID Hardware Token](https://www.rsa.com/en-us/products/securid-hardware-tokens)
 5. [General Data Protection Regulation (GDPR)](https://gdpr.eu/)
 6. [Health Insurance Portability and Accountability Act (HIPAA)](https://www.hhs.gov/hipaa/index.html)
-lastmod: 2026-10-11

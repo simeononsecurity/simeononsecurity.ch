@@ -1,7 +1,7 @@
 ---
 title: "নিরাপদ Python কোডিং"
 date: 2023-09-26
-lastmod: 2026-11-14
+lastmod: 2026-12-02
 toc: true
 draft: false
 description: "অনিরাপদ ফাংশন এড়িয়ে এবং নির্ভরযোগ্য অ্যাপ তৈরির ভালো অনুশীলন মেনে নিরাপদ Python কোড লিখতে শিখুন।"
@@ -149,7 +149,7 @@ hashed_password = bcrypt.hashpw(password.encode('utf-8'), bcrypt.gensalt())
 
 ## **নিরাপদ বিকল্প ও ভালো অনুশীলন**
 
-### **`urllib`**-এর বদলে **`requests`** ব্যবহার
+### `urllib`-এর বদলে **`requests`** ব্যবহার
 
 HTTP অনুরোধে পুরোনো `urllib`-এর বদলে **`requests`** পছন্দ করুন। এটি অনুরোধ পাঠানো ও উত্তর সামলানোর সহজ এবং নিরাপদ ইন্টারফেস দেয়।
 

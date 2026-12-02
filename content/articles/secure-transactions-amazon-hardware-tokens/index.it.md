@@ -1,7 +1,7 @@
 ---
 title: "Proteggi le tue transazioni"
 date: 2023-09-15
-lastmod: 2026-11-12
+lastmod: 2026-12-02
 toc: true
 draft: false
 description: "Scopri le chiavi di sicurezza hardware consigliate da Amazon e come rafforzano l'autenticazione dei tuoi account online."
@@ -48,15 +48,15 @@ La **serie Yubico YubiKey 5** include diverse opzioni di connettore e NFC. Prima
 
 {{< centerbutton href="https://www.amazon.com/s?k=Yubico+YubiKey+5+Series&tag=sos08d-20" >}}Confronta le opzioni YubiKey 5 su Amazon{{< /centerbutton >}}
 
-### 2. Thetis FIDO U2F Security Key
-{{< figure src="Thetis.webp" alt="Thetis FIDO U2F Security Key" >}}
+### 2. Chiave di sicurezza Thetis FIDO U2F
+{{< figure src="Thetis.webp" alt="Chiave di sicurezza Thetis FIDO U2F" >}}
 
-La **Thetis FIDO U2F Security Key** usa un design pieghevole USB-A. Prima di scegliere una chiave, verifica che il supporto U2F soddisfi i requisiti del tuo account.
+La **chiave di sicurezza Thetis FIDO U2F** usa un design pieghevole USB-A. Prima di scegliere una chiave, verifica che il supporto U2F soddisfi i requisiti del tuo account.
 
 {{< centerbutton href="https://www.amazon.com/s?k=Thetis+FIDO+U2F+Security+Key&tag=sos08d-20" >}}Controlla le offerte attuali Thetis FIDO su Amazon{{< /centerbutton >}}
 
-### 3. Feitian MultiPass FIDO Security Key
-{{< figure src="FEITIAN.webp" alt="Feitian MultiPass FIDO Security Key" >}}
+### 3. Chiave di sicurezza Feitian MultiPass FIDO
+{{< figure src="FEITIAN.webp" alt="Chiave di sicurezza Feitian MultiPass FIDO" >}}
 
 La linea **Feitian MultiPass** comprende chiavi con diverse combinazioni di connettori e protocolli. Prima di scegliere, controlla il modello esatto e la disponibilità attuale.
 
@@ -87,4 +87,3 @@ ______
 4. [Token hardware RSA SecurID](https://www.rsa.com/en-us/products/securid-hardware-tokens)
 5. [Regolamento generale sulla protezione dei dati (GDPR)](https://gdpr.eu/)
 6. [Health Insurance Portability and Accountability Act (HIPAA)](https://www.hhs.gov/hipaa/index.html)
-lastmod: 2026-10-11

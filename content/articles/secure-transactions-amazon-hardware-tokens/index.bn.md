@@ -1,7 +1,7 @@
 ---
 title: "আপনার লেনদেন সুরক্ষিত রাখুন"
 date: 2023-09-15
-lastmod: 2026-11-12
+lastmod: 2026-12-02
 toc: true
 draft: false
 description: "Amazon-এর প্রস্তাবিত হার্ডওয়্যার নিরাপত্তা কী সম্পর্কে জানুন এবং অনলাইন অ্যাকাউন্টে শক্তিশালী প্রমাণীকরণ ব্যবহার করুন।"
@@ -48,15 +48,15 @@ Amazon-এ বিভিন্ন ধরনের নিরাপত্তা ক
 
 {{< centerbutton href="https://www.amazon.com/s?k=Yubico+YubiKey+5+Series&tag=sos08d-20" >}}Amazon-এ YubiKey 5 Series-এর বিকল্প তুলনা করুন{{< /centerbutton >}}
 
-### 2. Thetis FIDO U2F Security Key
-{{< figure src="Thetis.webp" alt="Thetis FIDO U2F Security Key" >}}
+### 2. Thetis FIDO U2F নিরাপত্তা কী
+{{< figure src="Thetis.webp" alt="Thetis FIDO U2F নিরাপত্তা কী" >}}
 
-**Thetis FIDO U2F Security Key** ভাঁজ করা যায় এমন USB-A নকশা ব্যবহার করে। কী বাছার আগে U2F সমর্থন আপনার অ্যাকাউন্টের শর্ত পূরণ করে কিনা যাচাই করুন।
+**Thetis FIDO U2F নিরাপত্তা কী** ভাঁজ করা যায় এমন USB-A নকশা ব্যবহার করে। কী বাছার আগে U2F সমর্থন আপনার অ্যাকাউন্টের শর্ত পূরণ করে কিনা যাচাই করুন।
 
 {{< centerbutton href="https://www.amazon.com/s?k=Thetis+FIDO+U2F+Security+Key&tag=sos08d-20" >}}Amazon-এ Thetis FIDO কী-এর বর্তমান তালিকা দেখুন{{< /centerbutton >}}
 
-### 3. Feitian MultiPass FIDO Security Key
-{{< figure src="FEITIAN.webp" alt="Feitian MultiPass FIDO Security Key" >}}
+### 3. Feitian MultiPass FIDO নিরাপত্তা কী
+{{< figure src="FEITIAN.webp" alt="Feitian MultiPass FIDO নিরাপত্তা কী" >}}
 
 **Feitian MultiPass** সিরিজে সংযোগকারী ও প্রোটোকলের বিভিন্ন সমন্বয়ে কী রয়েছে। কেনার আগে নির্দিষ্ট মডেল ও বর্তমান প্রাপ্যতা যাচাই করুন।
 
@@ -87,4 +87,3 @@ ______
 4. [RSA SecurID Hardware Token](https://www.rsa.com/en-us/products/securid-hardware-tokens)
 5. [General Data Protection Regulation (GDPR)](https://gdpr.eu/)
 6. [Health Insurance Portability and Accountability Act (HIPAA)](https://www.hhs.gov/hipaa/index.html)
-lastmod: 2026-10-11

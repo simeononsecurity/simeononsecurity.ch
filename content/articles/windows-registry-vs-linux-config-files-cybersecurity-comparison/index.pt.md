@@ -1,7 +1,7 @@
 ---
 title: "Registro do Windows e arquivos de configuração do Linux"
 date: 2023-11-24
-lastmod: 2026-11-12
+lastmod: 2026-12-02
 toc: true
 draft: false
 description: "Compare a segurança do Registro do Windows e dos arquivos de configuração do Linux e aplique medidas práticas de proteção nos dois sistemas."
@@ -32,7 +32,7 @@ O **Registro do Windows** é um repositório central de dados de configuração 
 
 1. **Controle de acesso**: Um **modelo robusto de controle de acesso** permite modificar chaves e valores do Registro apenas a **usuários ou processos autorizados**. Esse controle protege contra **alterações não autorizadas**.
 
-2. **Validação de dados**: Um **processo rigoroso de validação de dados** impede a inclusão de dados malformados que poderiam prejudicar a **estabilidade do sistema**. Essa validação contribui para a **segurança**.
+2. **Validação de dados**: Um **processo rigoroso de validação de dados** impede a inclusão de **dados malformados** que poderiam prejudicar a **estabilidade do sistema**. Essa validação contribui para a **segurança**.
 
 3. **Criptografia**: O Registro oferece a opção de **criptografar informações confidenciais** armazenadas nele. Esse **recurso de criptografia melhora a proteção dos dados** contra **tentativas de acesso não autorizado**.
 
