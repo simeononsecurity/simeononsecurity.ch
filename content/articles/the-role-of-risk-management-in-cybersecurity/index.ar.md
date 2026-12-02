@@ -1,11 +1,11 @@
 ---
 title: "إنشاء برنامج قوي لإدارة مخاطر الأمن السيبراني"
 date: 2023-03-17
-lastmod: 2026-11-07
+lastmod: 2026-12-02
 toc: true
 draft: false
 description: "تعرّف على أهمية إدارة المخاطر في الأمن السيبراني وكيفية إنشاء برنامج يناسب مؤسستك."
-tags: ["cybersecurity", "risk management", "security posture", "risk assessment", "risk mitigation", "risk monitoring", "threats", "vulnerabilities", "information security", "data protection", "compliance", "cyber attacks", "decision making", "cost reduction", "business continuity", "risk analysis", "risk identification", "risk control", "risk treatment", "continuous improvement"]
+tags: ["الأمن السيبراني", "إدارة المخاطر", "الوضع الأمني", "تقييم المخاطر", "تخفيف المخاطر", "رصد المخاطر", "التهديدات", "الثغرات", "أمن المعلومات", "حماية البيانات", "الامتثال", "الهجمات السيبرانية", "صنع القرار", "خفض التكاليف", "استمرارية الأعمال", "تحليل المخاطر", "تحديد المخاطر", "ضوابط المخاطر", "معالجة المخاطر", "التحسين المستمر"]
 cover: "/img/cover/A_shield_with_a_lock_and_key_symbolizes_cybersecurity.webp"
 coverAlt: "درع وقفل ومفتاح يرمزون إلى الأمن السيبراني، وفوقها عدسة مكبرة تمثل إدارة المخاطر."
 coverCaption: ""

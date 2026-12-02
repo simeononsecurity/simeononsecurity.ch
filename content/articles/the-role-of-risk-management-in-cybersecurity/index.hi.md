@@ -1,11 +1,11 @@
 ---
 title: "साइबर सुरक्षा के लिए मजबूत जोखिम प्रबंधन कार्यक्रम बनाना"
 date: 2023-03-17
-lastmod: 2026-11-07
+lastmod: 2026-12-02
 toc: true
 draft: false
 description: "साइबर सुरक्षा में जोखिम प्रबंधन का महत्व जानें और अपने व्यवसाय के लिए उपयुक्त कार्यक्रम बनाने का तरीका सीखें।"
-tags: ["cybersecurity", "risk management", "security posture", "risk assessment", "risk mitigation", "risk monitoring", "threats", "vulnerabilities", "information security", "data protection", "compliance", "cyber attacks", "decision making", "cost reduction", "business continuity", "risk analysis", "risk identification", "risk control", "risk treatment", "continuous improvement"]
+tags: ["साइबर सुरक्षा", "जोखिम प्रबंधन", "सुरक्षा स्थिति", "जोखिम आकलन", "जोखिम न्यूनीकरण", "जोखिम निगरानी", "खतरे", "कमजोरियाँ", "सूचना सुरक्षा", "डेटा संरक्षण", "अनुपालन", "साइबर हमले", "निर्णय लेना", "लागत में कमी", "व्यावसायिक निरंतरता", "जोखिम विश्लेषण", "जोखिम पहचान", "जोखिम नियंत्रण", "जोखिम उपचार", "निरंतर सुधार"]
 cover: "/img/cover/A_shield_with_a_lock_and_key_symbolizes_cybersecurity.webp"
 coverAlt: "ताला और चाबी वाला ढाल साइबर सुरक्षा का प्रतीक है, और उस पर रखा आवर्धक काँच जोखिम प्रबंधन दर्शाता है।"
 coverCaption: ""
