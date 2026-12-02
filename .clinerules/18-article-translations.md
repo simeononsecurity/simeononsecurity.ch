@@ -538,6 +538,10 @@
   so raw HTML `<strong>` can render correctly and still fail structure checks.
   Prefer source-aligned Markdown spans, keep link boundaries intact, and check
   Japanese and Chinese punctuation in the Hugo render before freezing.
+  When adjacent Japanese text leaves `**楕円曲線暗号（ECC）**です` literal in the
+  CI Hugo render, place the parenthetical acronym outside the emphasis as
+  `**楕円曲線暗号**（ECC）です`. Verify the rendered strong span and keep natural
+  Japanese spacing.
 - Preserve the distinction between multi-factor authentication and two-factor
   authentication. Translate the source term faithfully; do not reduce MFA to
   2FA or expand 2FA to MFA when the source intentionally distinguishes them.
