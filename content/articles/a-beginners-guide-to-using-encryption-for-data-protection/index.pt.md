@@ -1,11 +1,11 @@
 ---
 title: "Guia de Criptografia para Proteção de Dados para Iniciantes"
 date: 2023-03-20
-lastmod: 2026-11-07
+lastmod: 2026-12-02
 toc: true
 draft: false
 description: "Aprenda os conceitos básicos de criptografia e como usá-la para proteger seus dados confidenciais neste guia para iniciantes."
-tags: ["encryption", "data protection", "cybersecurity", "privacy", "technology", "online security", "symmetric encryption", "asymmetric encryption", "security", "internet privacy", "cryptography", "encrypted messaging", "digital security", "data privacy", "encrypted data", "encryption software", "data encryption", "computer security", "network security", "password protection"]
+tags: ["criptografia", "proteção de dados", "cibersegurança", "privacidade", "tecnologia", "segurança online", "criptografia simétrica", "criptografia assimétrica", "segurança", "privacidade na internet", "criptografia", "mensagens criptografadas", "segurança digital", "privacidade de dados", "dados criptografados", "software de criptografia", "criptografia de dados", "segurança de computadores", "segurança de redes", "proteção por senha"]
 cover: "/img/cover/a-beginners-guide-to-using-encryption-for-data-protection.webp"
 coverAlt: "Ilustração de um cadeado digital feito de código binário, cercado por pastas iluminadas e fluxos de código. A cena tem fundo azul-marinho escuro com detalhes vibrantes em azul e verde."
 coverCaption: ""

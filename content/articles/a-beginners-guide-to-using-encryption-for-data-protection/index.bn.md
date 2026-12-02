@@ -1,11 +1,11 @@
 ---
 title: "ডেটা সুরক্ষায় এনক্রিপশন: নতুনদের জন্য নির্দেশিকা"
 date: 2023-03-20
-lastmod: 2026-11-07
+lastmod: 2026-12-02
 toc: true
 draft: false
 description: "এই প্রাথমিক নির্দেশিকায় এনক্রিপশনের মূল বিষয় এবং সংবেদনশীল ডেটা সুরক্ষায় এর ব্যবহার শিখুন।"
-tags: ["encryption", "data protection", "cybersecurity", "privacy", "technology", "online security", "symmetric encryption", "asymmetric encryption", "security", "internet privacy", "cryptography", "encrypted messaging", "digital security", "data privacy", "encrypted data", "encryption software", "data encryption", "computer security", "network security", "password protection"]
+tags: ["এনক্রিপশন", "ডেটা সুরক্ষা", "সাইবার নিরাপত্তা", "গোপনীয়তা", "প্রযুক্তি", "অনলাইন নিরাপত্তা", "সিমেট্রিক এনক্রিপশন", "অ্যাসিমেট্রিক এনক্রিপশন", "নিরাপত্তা", "ইন্টারনেট গোপনীয়তা", "ক্রিপ্টোগ্রাফি", "এনক্রিপ্ট করা বার্তা", "ডিজিটাল নিরাপত্তা", "ডেটা গোপনীয়তা", "এনক্রিপ্ট করা ডেটা", "এনক্রিপশন সফটওয়্যার", "ডেটা এনক্রিপশন", "কম্পিউটার নিরাপত্তা", "নেটওয়ার্ক নিরাপত্তা", "পাসওয়ার্ড সুরক্ষা"]
 cover: "/img/cover/a-beginners-guide-to-using-encryption-for-data-protection.webp"
 coverAlt: "গাঢ় নেভি নীল পটভূমিতে বাইনারি কোড দিয়ে তৈরি একটি ডিজিটাল তালা, চারপাশে উজ্জ্বল ফোল্ডার ও কোডের প্রবাহ। নীল ও সবুজ রঙের আভা রয়েছে।"
 coverCaption: ""
