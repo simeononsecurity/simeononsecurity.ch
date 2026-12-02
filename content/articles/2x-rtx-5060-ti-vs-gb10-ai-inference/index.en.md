@@ -1,7 +1,7 @@
 ---
 title: "2x RTX 5060 Ti vs GB10: Five-Model Local AI Benchmark at 256K Context"
 date: 2026-10-10
-lastmod: 2026-10-15
+lastmod: 2026-12-01
 toc: true
 draft: false
 description: "A five-model RTX 5060 Ti versus GB10 comparison, plus a same-host Qwen3.8 Flash-Next Strata benchmark through 256K context."
@@ -14,6 +14,9 @@ coverCaption: "Local model performance depends on memory architecture, model cho
 
 **Two RTX 5060 Ti 16 GB cards provide 32 GB of aggregate VRAM.** An NVIDIA GB10 system provides 128 GB of coherent unified memory. The new five-model benchmark shows a more balanced result than the earlier Qwen-only test.
 
+{{< youtube id="ACVMDJRuJww" enable="true" title="RTX 5060 Ti vs GB10 at 256K #RTX5060Ti #GB10 #256K" >}}
+
+[Watch on YouTube](https://www.youtube.com/watch?v=ACVMDJRuJww)
 The dual-card system leads on generation speed for four of the five models at the 256K setting. The GB10 leads clearly on Qwen3.8 27B and keeps a larger memory reserve for models, context, and runtime allocations. The best choice depends on the model and workload.
 
 A separate same-host run compared Qwen3.8-Flash-Next IQ2_XS on Strata with dense Qwen3.8 27B Q4_K_M on Ollama. The post-warmup generation median was 92.8 tokens per second for Flash-Next with a 260,446-token prompt. Dense Qwen3.8 reached 0.939 tokens per second with a 260,444-token prompt.
