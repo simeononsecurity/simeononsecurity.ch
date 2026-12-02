@@ -8,7 +8,7 @@ tags: ["criptare", "protecția datelor", "securitate cibernetică", "confidenți
 cover: "/img/cover/A_cartoon_padlock_with_a_keyhole_representing_data_protection.webp"
 coverAlt: "Un lacăt din desene animate cu o gaură de cheie, reprezentând protecția datelor prin criptare."
 coverCaption: ""
-lastmod: 2026-11-07
+lastmod: 2026-12-02
 ---
  **Ghid pentru începători privind criptarea pentru protecția datelor**
 
@@ -51,15 +51,14 @@ Utilizarea criptării pentru a vă proteja datele este relativ simplă. Iată c�
 Iată câteva dintre cele mai bune practici de utilizare a criptării pentru a vă proteja datele:
 
 - **Utilizați un instrument de criptare puternic care este adecvat nevoilor și nivelului de cunoștințe pe care îl aveți.**
-- Folosiți o parolă puternică și unică pentru instrumentul de criptare.
-- Criptați toate datele sensibile, atât atunci când sunt transmise, cât și atunci când sunt stocate.
+- **Folosiți o parolă puternică și unică pentru instrumentul de criptare.**
+- **Criptați toate datele sensibile, atât atunci când sunt transmise, cât și atunci când sunt stocate.**
 - **Actualizați instrumentul de criptare și parola pentru a vă asigura că datele dumneavoastră sunt protejate împotriva noilor amenințări.**
 - **Realizați în mod regulat o copie de siguranță a datelor criptate pentru a preveni pierderea datelor în cazul unei defecțiuni a dispozitivului sau a altor probleme.**
--
 ## Concluzie
 
 **Criptarea** este un instrument esențial pentru protejarea datelor sensibile de accesul neautorizat. Înțelegând elementele de bază ale criptării și urmând cele mai bune practici de criptare, vă puteți asigura că datele dvs. sunt protejate împotriva noilor amenințări. Alegeți instrumentul de criptare potrivit pentru **Windows**, **Linux** sau **MacOS**, creați o parolă puternică, criptați-vă datele și efectuați o copie de rezervă a datelor în mod regulat pentru a vă păstra informațiile sensibile în siguranță.
 
 ______
 
-Pentru a afla mai multe despre criptare, consultați [What is encryption?](https://www.cloudflare.com/learning/ssl/what-is-encryption/) un ghid cuprinzător pentru criptare de la Cloud Flare.
+Pentru mai multe informații despre criptare, consultați ghidul cuprinzător de la Cloudflare [Ce este criptarea?](https://www.cloudflare.com/learning/ssl/what-is-encryption/), care explică elementele de bază ale criptării.

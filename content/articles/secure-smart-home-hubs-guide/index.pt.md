@@ -1,7 +1,7 @@
 ---
 title: "Hubs domésticos inteligentes seguros"
 date: 2023-09-16
-lastmod: 2026-11-16
+lastmod: 2026-12-02
 toc: true
 draft: false
 description: "Conheça hubs domésticos inteligentes seguros para uma automação residencial prática e protegida."
@@ -61,7 +61,7 @@ O [**Samsung SmartThings**](https://amzn.to/4576RN0) reúne vários dispositivos
 
 O [**Hubitat Home Automation Hub**](https://amzn.to/47aa14B) permite controlar sua casa inteligente sem abrir mão da segurança. O processamento local e o foco na privacidade o diferenciam.
 
-{{< figure src="hubitat.webp" alt="Hubitat Home Automation Hub" link="https://amzn.to/47aa14B" >}}
+{{< figure src="hubitat.webp" alt="Hubitat, central de automação residencial" link="https://amzn.to/47aa14B" >}}
 
 #### Principais características:
 - Processamento local para ampliar a privacidade e reduzir a dependência da nuvem

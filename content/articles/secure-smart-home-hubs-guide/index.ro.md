@@ -1,7 +1,7 @@
 ---
 title: "Huburi inteligente sigure pentru locuință"
 date: 2023-09-16
-lastmod: 2026-11-16
+lastmod: 2026-12-02
 toc: true
 draft: false
 description: "Descoperă huburi inteligente sigure pentru o experiență de automatizare a locuinței comodă și protejată."
@@ -61,7 +61,7 @@ SimeonOnSecurity prezintă o selecție de huburi și controlere care pun accent 
 
 [**Hubitat Home Automation Hub**](https://amzn.to/47aa14B) îți oferă controlul asupra casei inteligente fără a compromite securitatea. Procesarea locală și accentul pus pe confidențialitate îl diferențiază.
 
-{{< figure src="hubitat.webp" alt="Hubitat Home Automation Hub" link="https://amzn.to/47aa14B" >}}
+{{< figure src="hubitat.webp" alt="Hubitat, centru de automatizare a locuinței" link="https://amzn.to/47aa14B" >}}
 
 #### Caracteristici principale:
 - Procesare locală pentru confidențialitate mai bună și dependență redusă de cloud

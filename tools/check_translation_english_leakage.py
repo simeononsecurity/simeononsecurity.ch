@@ -88,6 +88,29 @@ GENERIC_ENGLISH_TAXONOMY_LABELS = {
     "python interpreter",
     "python security documentation",
 }
+GENERIC_ENGLISH_TAGS_IN_COPIED_LISTS = {
+    "asymmetric encryption",
+    "cloud security",
+    "data protection",
+    "data storage and handling",
+    "incident response",
+    "information security",
+    "network security",
+    "password protection",
+    "professional development",
+    "remote employees",
+    "risk assessment",
+    "risk management",
+    "security awareness",
+    "security breaches",
+    "security posture",
+    "sensitive data",
+    "symmetric encryption",
+    "user experience",
+    "vulnerability assessment",
+    "web application security",
+    "web development guidelines",
+}
 GENERIC_ENGLISH_TECHNICAL_TERMS = {
     "gps wardriving", "hardware controller", "multi-gigabit", "open source security platform",
     "use prepared statements", "incident response", "best practices", "supply chain",
@@ -514,7 +537,7 @@ def copied_generic_english_taxonomy(
     """Find unchanged generic English genre/tag values that must be localized."""
     copied = copied_english_taxonomy(source, target)
     accepted_loanwords = LOCALE_ACCEPTED_TAXONOMY_LOANWORDS.get(locale, set())
-    return {
+    generic = {
         key: [
             value for value in values
             if normalize(value) in GENERIC_ENGLISH_TAXONOMY_LABELS
@@ -527,6 +550,17 @@ def copied_generic_english_taxonomy(
             for value in values
         )
     }
+    source_tags = source.get("tags")
+    if isinstance(source_tags, list) and source_tags == target.get("tags"):
+        evidence = {
+            normalize(value): value for value in source_tags
+            if isinstance(value, str)
+            and normalize(value) in GENERIC_ENGLISH_TAGS_IN_COPIED_LISTS
+            and normalize(value) not in accepted_loanwords
+        }
+        if len(evidence) >= 2:
+            generic["tags"] = sorted(set(generic.get("tags", [])).union(evidence.values()))
+    return generic
 
 
 CHOCOLATEY_CANONICAL_TAGS = frozenset({"Chocolatey", "Puppet", "Chef", "Ansible", "DoD STIG"})
@@ -1354,7 +1388,9 @@ def copied_english_generic_link_labels(source: str, target: str, locale: str) ->
     return copied
 
 
-def copied_english_shortcode_descriptions(source: str, target: str) -> list[str]:
+def copied_english_shortcode_descriptions(
+    source: str, target: str, locale: str = ""
+) -> list[str]:
     """Find unchanged reader-facing descriptions/captions/alts in shortcodes."""
     shortcode_pattern = re.compile(r"\{\{[<%]\s*([\w-]+)(?P<attrs>.*?)\s*[>%]\}\}", re.S)
     attr_pattern = re.compile(
@@ -1372,9 +1408,21 @@ def copied_english_shortcode_descriptions(source: str, target: str) -> list[str]
 
     source_values = values(source)
     target_values = values(target)
-    target_fields = {(name, key, normalize(value)) for name, key, value in target_values}
+    localized_home_assistant_alt = (
+        locale == "nl" and ("figure", "alt", "Home Assistant Hub") in source_values
+    )
+    target_fields = {
+        (name, key, normalize(value))
+        for name, key, value in target_values
+        if not (localized_home_assistant_alt and (name, key, value) == ("figure", "alt", "Home Assistant-hub"))
+    }
     copied = []
     for source_name, key, source_value in source_values:
+        if source_name == "figure" and key == "alt" and source_value in {
+            "OnlyKey FIDO2 U2F",
+            "Yubico YubiKey 5 Series",
+        }:
+            continue
         normalized = normalize(source_value)
         if len(normalized.split()) < 2:
             continue
@@ -2874,7 +2922,9 @@ def audit_bundle(source: Path, locales: list[str]) -> list[dict[str, str]]:
             reasons.append("English_reader_link_label_copy")
         if copied_generic_link_labels:
             reasons.append("copied_english_generic_link_label")
-        copied_shortcode_descriptions = copied_english_shortcode_descriptions(source_body, body)
+        copied_shortcode_descriptions = copied_english_shortcode_descriptions(
+            source_body, body, locale
+        )
         if copied_shortcode_descriptions:
             reasons.append("copied_english_shortcode_description")
         copied_internal_link_labels = copied_english_internal_link_labels(

@@ -1,7 +1,7 @@
 ---
 title: "Sicherer E-Mail-Dienst: Verbesserter Datenschutz mit StartMail"
 date: 2023-09-10
-lastmod: 2026-11-29
+lastmod: 2026-12-02
 toc: true
 draft: false
 description: "Erfahren Sie mehr über StartMail-Aliase, PGP-Verschlüsselung, passwortgeschützte Nachrichten und die Grenzen verschlüsselter E-Mails."
@@ -169,7 +169,7 @@ Im Gegensatz dazu bietet [**StartMail**](https://www.startmail.com/en/partner/?r
 - Verwenden Sie ein einzigartiges Kontopasswort und einen Passwortmanager.
 - Aktivieren Sie jede Kontoschutzoption, die in Ihren aktuellen Kontoeinstellungen angezeigt wird.
 - Verwenden Sie für jeden neuen Dienst einen eigenen Alias und deaktivieren Sie ihn, sobald Missbrauch beginnt.
-- Senden Sie sensible Nachrichten von der Hauptadresse, wenn PGP verfügbar ist. Ein Alias verschlüsselt Nachrichten nicht automatisch.
+- Senden Sie sensible Nachrichten von der Hauptadresse, wenn PGP verfügbar ist. Gehen Sie nicht davon aus, dass ein Alias Nachrichtenverschlüsselung bietet.
 - Teilen Sie das Passwort für eine passwortgeschützte Nachricht über einen zweiten Kanal.
 - Halten Sie Wiederherstellungsdaten aktuell und prüfen Sie aktive Sitzungen nach einem vermuteten Kontozugriff.
 

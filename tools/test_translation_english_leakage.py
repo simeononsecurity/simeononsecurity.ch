@@ -1984,6 +1984,31 @@ class FencedProseTests(unittest.TestCase):
             },
         )
 
+    def test_copied_tag_list_flags_reviewed_descriptors_but_not_acronyms(self):
+        source = {
+            "tags": [
+                "Zero Trust", "Network Security", "Cloud Security",
+                "Authentication", "HIPAA", "GDPR", "PCI DSS",
+            ],
+        }
+        self.assertEqual(
+            copied_generic_english_taxonomy(source, source, "pt"),
+            {"tags": ["Cloud Security", "Network Security"]},
+        )
+        localized = {
+            "tags": [
+                "Zero Trust", "Segurança de rede", "Segurança na nuvem",
+                "Autenticação", "HIPAA", "GDPR", "PCI DSS",
+            ],
+        }
+        self.assertEqual(copied_generic_english_taxonomy(source, localized, "pt"), {})
+
+    def test_copied_tag_list_requires_two_distinct_reviewed_descriptors(self):
+        source = {"tags": ["Raspberry Pi", "Network Security", "Network Security", "PCI DSS"]}
+        self.assertEqual(copied_generic_english_taxonomy(source, source, "it"), {})
+        source = {"tags": ["Visual Studio", "VS Code", "IntelliSense"]}
+        self.assertEqual(copied_generic_english_taxonomy(source, source, "it"), {})
+
     def test_cloud_computing_is_an_accepted_taxonomy_loanword_in_de_it_ro(self):
         self.assertEqual(
             copied_generic_english_taxonomy(
@@ -2842,6 +2867,42 @@ class FencedProseTests(unittest.TestCase):
         self.assertEqual(
             copied_english_shortcode_descriptions(short_alt, short_alt),
             ["figure.alt: Secure network icon"],
+        )
+
+    def test_accepts_exact_dutch_home_assistant_figure_alt_only(self):
+        source = (
+            '{{< figure alt="Home Assistant Hub" caption="Home Assistant Hub" >}}\n'
+            '{{< figure alt="Ring Alarm 5-Piece Kit" >}}'
+        )
+        localized_alt = source.replace('alt="Home Assistant Hub"', 'alt="Home Assistant-hub"')
+        self.assertEqual(
+            copied_english_shortcode_descriptions(source, localized_alt, "nl"),
+            ["figure.caption: Home Assistant Hub", "figure.alt: Ring Alarm 5-Piece Kit"],
+        )
+        unchanged = [
+            "figure.alt: Home Assistant Hub",
+            "figure.caption: Home Assistant Hub",
+            "figure.alt: Ring Alarm 5-Piece Kit",
+        ]
+        self.assertEqual(copied_english_shortcode_descriptions(source, source, "nl"), unchanged)
+        self.assertEqual(copied_english_shortcode_descriptions(source, localized_alt, "de"), unchanged)
+
+    def test_accepts_fixed_security_key_names_in_figure_alt_only(self):
+        source = (
+            '{{< figure alt="OnlyKey FIDO2 U2F" caption="OnlyKey FIDO2 U2F" >}}\n'
+            '{{< figure alt="Yubico YubiKey 5 Series" >}}\n'
+            '{{< figure alt="Thetis Fido U2F Security Key" >}}\n'
+            '{{< figure alt="OnlyKey FIDO2 U2F hardware key" >}}\n'
+            '{{< youtube description="Yubico YubiKey 5 Series" >}}'
+        )
+        self.assertEqual(
+            copied_english_shortcode_descriptions(source, source, "de"),
+            [
+                "figure.caption: OnlyKey FIDO2 U2F",
+                "figure.alt: Thetis Fido U2F Security Key",
+                "figure.alt: OnlyKey FIDO2 U2F hardware key",
+                "youtube.description: Yubico YubiKey 5 Series",
+            ],
         )
 
     def test_flags_copied_source_link_phrase_with_attached_cjk_suffix(self):

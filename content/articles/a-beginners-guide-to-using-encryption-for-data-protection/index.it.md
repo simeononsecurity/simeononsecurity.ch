@@ -4,11 +4,11 @@ date: 2023-03-20
 toc: true
 draft: false
 description: "Imparate le basi della crittografia e come usarla per proteggere i vostri dati sensibili con questa guida alla crittografia per principianti."
-tags: ["crittografia", "protezione dei dati", "sicurezza informatica", "privacy", "tecnologia", "sicurezza online", "crittografia simmetrica", "crittografia asimmetrica", "sicurezza", "privacy in internet", "crittografia", "messaggistica criptata", "sicurezza digitale", "data privacy", "dati criptati", "software di crittografia", "crittografia dei dati", "sicurezza informatica", "sicurezza della rete", "protezione con password"]
+tags: ["crittografia", "protezione dei dati", "sicurezza informatica", "privacy", "tecnologia", "sicurezza online", "crittografia simmetrica", "crittografia asimmetrica", "sicurezza", "privacy in internet", "crittografia", "messaggistica criptata", "sicurezza digitale", "privacy dei dati", "dati criptati", "software di crittografia", "crittografia dei dati", "sicurezza informatica", "sicurezza della rete", "protezione con password"]
 cover: "/img/cover/A_cartoon_padlock_with_a_keyhole_representing_data_protection.webp"
 coverAlt: "Un lucchetto a fumetti con il buco della serratura, che rappresenta la protezione dei dati attraverso la crittografia."
 coverCaption: ""
-lastmod: 2026-11-07
+lastmod: 2026-12-02
 ---
  **Guida per principianti alla crittografia per la protezione dei dati**
 
@@ -20,7 +20,7 @@ La crittografia è il processo di conversione del testo in chiaro in un messaggi
 
 ## Perché la crittografia è importante?
 
-La crittografia è importante per proteggere i dati sensibili da accessi non autorizzati. Ad esempio, se si invia un'e-mail contenente informazioni personali come il numero di previdenza sociale o i dati della carta di credito, la crittografia garantisce che solo il destinatario possa leggere le informazioni. La crittografia è essenziale anche per proteggere i dati memorizzati sul computer o su altri dispositivi, soprattutto in caso di smarrimento o furto.
+**La crittografia** è importante per proteggere i dati sensibili da accessi non autorizzati. Ad esempio, se si invia un'e-mail contenente informazioni personali come il numero di previdenza sociale o i dati della carta di credito, la crittografia garantisce che solo il destinatario possa leggere le informazioni. La crittografia è essenziale anche per proteggere i dati memorizzati sul computer o su altri dispositivi, soprattutto in caso di smarrimento o furto.
 
 ## Tipi di crittografia
 
@@ -53,13 +53,12 @@ Ecco alcune buone pratiche per l'utilizzo della crittografia per la protezione d
 - **Utilizzare uno strumento di crittografia forte e adeguato alle proprie esigenze e al proprio livello di competenza.**
 - **Utilizzare una password forte e unica per il proprio strumento di crittografia.**
 - **Cifrare tutti i dati sensibili, sia quando vengono trasmessi che quando vengono archiviati.**
-- Mantenere aggiornati lo strumento di crittografia e la password per garantire la protezione dei dati da nuove minacce.
-- Eseguire regolarmente il backup dei dati crittografati per evitare la perdita dei dati in caso di guasto del dispositivo o di altri problemi.
--
+- **Mantenere aggiornati lo strumento di crittografia e la password per garantire la protezione dei dati da nuove minacce.**
+- **Eseguire regolarmente il backup dei dati crittografati per evitare la perdita dei dati in caso di guasto del dispositivo o di altri problemi.**
 ## Conclusione
 
 La **crittografia** è uno strumento essenziale per proteggere i dati sensibili da accessi non autorizzati. Comprendendo le basi della crittografia e seguendo le best practice per la crittografia, potete assicurarvi che i vostri dati siano protetti dalle nuove minacce. Scegliete il giusto strumento di crittografia per **Windows**, **Linux** o **MacOS**, create una password forte, crittografate i dati ed eseguite regolarmente il backup dei dati per mantenere al sicuro le vostre informazioni sensibili.
 
 ______
 
-Per saperne di più sulla crittografia, visitate il sito [What is encryption?](https://www.cloudflare.com/learning/ssl/what-is-encryption/) una guida completa alla crittografia di Cloud Flare.
+Per saperne di più sulla crittografia, consulta la guida completa di Cloudflare [Che cos’è la crittografia?](https://www.cloudflare.com/learning/ssl/what-is-encryption/), che ne illustra i principi di base.

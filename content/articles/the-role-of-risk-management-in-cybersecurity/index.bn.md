@@ -1,11 +1,11 @@
 ---
 title: "সাইবার নিরাপত্তার জন্য শক্তিশালী ঝুঁকি ব্যবস্থাপনা কর্মসূচি তৈরি"
 date: 2023-03-17
-lastmod: 2026-11-07
+lastmod: 2026-12-02
 toc: true
 draft: false
 description: "সাইবার নিরাপত্তায় ঝুঁকি ব্যবস্থাপনার গুরুত্ব এবং আপনার প্রতিষ্ঠানের উপযোগী কর্মসূচি তৈরির পদ্ধতি জানুন।"
-tags: ["cybersecurity", "risk management", "security posture", "risk assessment", "risk mitigation", "risk monitoring", "threats", "vulnerabilities", "information security", "data protection", "compliance", "cyber attacks", "decision making", "cost reduction", "business continuity", "risk analysis", "risk identification", "risk control", "risk treatment", "continuous improvement"]
+tags: ["সাইবার নিরাপত্তা", "ঝুঁকি ব্যবস্থাপনা", "নিরাপত্তার অবস্থা", "ঝুঁকি মূল্যায়ন", "ঝুঁকি প্রশমন", "ঝুঁকি পর্যবেক্ষণ", "হুমকি", "দুর্বলতা", "তথ্য নিরাপত্তা", "তথ্য সুরক্ষা", "নিয়ম মেনে চলা", "সাইবার হামলা", "সিদ্ধান্ত গ্রহণ", "খরচ কমানো", "ব্যবসার ধারাবাহিকতা", "ঝুঁকি বিশ্লেষণ", "ঝুঁকি শনাক্তকরণ", "ঝুঁকি নিয়ন্ত্রণ", "ঝুঁকি মোকাবিলা", "ক্রমাগত উন্নতি"]
 cover: "/img/cover/A_shield_with_a_lock_and_key_symbolizes_cybersecurity.webp"
 coverAlt: "তালা ও চাবিসহ একটি ঢাল সাইবার নিরাপত্তার প্রতীক, যার ওপরের বিবর্ধক কাচ ঝুঁকি ব্যবস্থাপনাকে বোঝায়।"
 coverCaption: ""

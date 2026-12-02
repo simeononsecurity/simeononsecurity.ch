@@ -1,11 +1,11 @@
 ---
 title: "ਡਾਟਾ ਸੁਰੱਖਿਆ ਲਈ ਐਨਕ੍ਰਿਪਸ਼ਨ: ਸ਼ੁਰੂਆਤ ਕਰਨ ਵਾਲਿਆਂ ਲਈ ਮਾਰਗਦਰਸ਼ਨ"
 date: 2023-03-20
-lastmod: 2026-11-07
+lastmod: 2026-12-02
 toc: true
 draft: false
 description: "ਇਸ ਸ਼ੁਰੂਆਤੀ ਮਾਰਗਦਰਸ਼ਨ ਰਾਹੀਂ ਐਨਕ੍ਰਿਪਸ਼ਨ ਦੀਆਂ ਬੁਨਿਆਦੀ ਗੱਲਾਂ ਜਾਣੋ ਅਤੇ ਸੰਵੇਦਨਸ਼ੀਲ ਡਾਟੇ ਦੀ ਰੱਖਿਆ ਲਈ ਇਸ ਦੀ ਵਰਤੋਂ ਸਿੱਖੋ।"
-tags: ["encryption", "data protection", "cybersecurity", "privacy", "technology", "online security", "symmetric encryption", "asymmetric encryption", "security", "internet privacy", "cryptography", "encrypted messaging", "digital security", "data privacy", "encrypted data", "encryption software", "data encryption", "computer security", "network security", "password protection"]
+tags: ["ਇਨਕ੍ਰਿਪਸ਼ਨ", "ਡਾਟਾ ਸੁਰੱਖਿਆ", "ਸਾਈਬਰ ਸੁਰੱਖਿਆ", "ਨਿੱਜਤਾ", "ਤਕਨਾਲੋਜੀ", "ਆਨਲਾਈਨ ਸੁਰੱਖਿਆ", "ਸਿਮੈਟ੍ਰਿਕ ਇਨਕ੍ਰਿਪਸ਼ਨ", "ਅਸਿਮੈਟ੍ਰਿਕ ਇਨਕ੍ਰਿਪਸ਼ਨ", "ਸੁਰੱਖਿਆ", "ਇੰਟਰਨੈੱਟ ਨਿੱਜਤਾ", "ਕ੍ਰਿਪਟੋਗ੍ਰਾਫੀ", "ਇਨਕ੍ਰਿਪਟ ਕੀਤੇ ਸੁਨੇਹੇ", "ਡਿਜ਼ਿਟਲ ਸੁਰੱਖਿਆ", "ਡਾਟਾ ਨਿੱਜਤਾ", "ਇਨਕ੍ਰਿਪਟ ਕੀਤਾ ਡਾਟਾ", "ਇਨਕ੍ਰਿਪਸ਼ਨ ਸੌਫਟਵੇਅਰ", "ਡਾਟਾ ਇਨਕ੍ਰਿਪਸ਼ਨ", "ਕੰਪਿਊਟਰ ਸੁਰੱਖਿਆ", "ਨੈੱਟਵਰਕ ਸੁਰੱਖਿਆ", "ਪਾਸਵਰਡ ਸੁਰੱਖਿਆ"]
 cover: "/img/cover/a-beginners-guide-to-using-encryption-for-data-protection.webp"
 coverAlt: "ਗੂੜ੍ਹੇ ਨੇਵੀ ਨੀਲੇ ਪਿਛੋਕੜ ਉੱਤੇ ਬਾਈਨਰੀ ਕੋਡ ਨਾਲ ਬਣਿਆ ਡਿਜੀਟਲ ਤਾਲਾ ਹੈ, ਜਿਸ ਦੇ ਆਲੇ-ਦੁਆਲੇ ਚਮਕਦੀਆਂ ਫੋਲਡਰਾਂ ਅਤੇ ਕੋਡ ਦੀਆਂ ਧਾਰਾਵਾਂ ਹਨ। ਨੀਲੇ ਅਤੇ ਹਰੇ ਰੰਗਾਂ ਦੀ ਚਮਕ ਦਿਖਾਈ ਦਿੰਦੀ ਹੈ।"
 coverCaption: ""

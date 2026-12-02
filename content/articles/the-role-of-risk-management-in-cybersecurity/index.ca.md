@@ -1,11 +1,11 @@
 ---
 title: "Crear un programa sòlid de gestió de riscos de ciberseguretat"
 date: 2023-03-17
-lastmod: 2026-11-07
+lastmod: 2026-12-02
 toc: true
 draft: false
 description: "Aprèn per què la gestió de riscos és important en ciberseguretat i com crear un programa adequat per a la teva empresa."
-tags: ["cybersecurity", "risk management", "security posture", "risk assessment", "risk mitigation", "risk monitoring", "threats", "vulnerabilities", "information security", "data protection", "compliance", "cyber attacks", "decision making", "cost reduction", "business continuity", "risk analysis", "risk identification", "risk control", "risk treatment", "continuous improvement"]
+tags: ["ciberseguretat", "gestió de riscos", "postura de seguretat", "avaluació de riscos", "mitigació de riscos", "seguiment de riscos", "amenaces", "vulnerabilitats", "seguretat de la informació", "protecció de dades", "compliment normatiu", "ciberatacs", "presa de decisions", "reducció de costos", "continuïtat del negoci", "anàlisi de riscos", "identificació de riscos", "control de riscos", "tractament dels riscos", "millora contínua"]
 cover: "/img/cover/A_shield_with_a_lock_and_key_symbolizes_cybersecurity.webp"
 coverAlt: "Un escut amb un cadenat i una clau simbolitza la ciberseguretat, amb una lupa al damunt que representa la gestió de riscos."
 coverCaption: ""

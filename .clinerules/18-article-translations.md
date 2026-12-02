@@ -154,6 +154,10 @@
   A clean strict fallback scan still does not approve taxonomy: compare every
   tag and genre against the source, translate generic English values, preserve
   canonical product names and acronyms, and verify order and count before review.
+- The strict checker also flags a complete source-identical tag array when it
+  contains two or more distinct reviewed English descriptors. Localize the
+  generic tags, preserve canonical names and acronyms, and rerun the strict
+  checker on the exact candidate before review.
 - Matching taxonomy counts do not prove meaning. Compare each translated `genre`
   and `tag` with its exact English source value; do not substitute categories
   borrowed from another article or topic.
@@ -391,6 +395,8 @@
   The leakage checker treats an unchanged multiword shortcode description,
   caption, or alt value as a blocking English fallback. Compare translated titles
   and other reader-facing values against the source to catch partial carryover.
+  The checker accepts Dutch `Home Assistant-hub` for the exact English figure
+  alt `Home Assistant Hub`. Translate generic descriptions in other figure fields.
   When the source uses `youtube enable="true"`, preserve the literal key and
   value in every locale. Render the edited shortcodes with
   `privacy.youtube.disable = true`. Check the expected player ID, localized
@@ -443,6 +449,11 @@
   and formulas. The checker exempts those IDs only in a table with the
   `Illustrative endpoint` source header. A standalone `A` elsewhere remains a
   table-cell finding.
+- Preserve exact figure alt values that contain only the fixed names
+  `OnlyKey FIDO2 U2F` and `Yubico YubiKey 5 Series`. Translate surrounding
+  reader-facing descriptors such as `Security Key` and keep the model and
+  protocol identifiers. The exception applies only to those complete figure
+  alt values.
 - Add a confirmed generic English phrase to the strict fallback checker only
   with a narrow regression fixture. For example, `GPS wardriving` is a
   reader-facing capability description. Localize it while preserving fixed
@@ -534,6 +545,10 @@
   so raw HTML `<strong>` can render correctly and still fail structure checks.
   Prefer source-aligned Markdown spans, keep link boundaries intact, and check
   Japanese and Chinese punctuation in the Hugo render before freezing.
+  When adjacent Japanese text leaves `**楕円曲線暗号（ECC）**です` literal in the
+  CI Hugo render, place the parenthetical acronym outside the emphasis as
+  `**楕円曲線暗号**（ECC）です`. Verify the rendered strong span and keep natural
+  Japanese spacing.
 - Preserve the distinction between multi-factor authentication and two-factor
   authentication. Translate the source term faithfully; do not reduce MFA to
   2FA or expand 2FA to MFA when the source intentionally distinguishes them.

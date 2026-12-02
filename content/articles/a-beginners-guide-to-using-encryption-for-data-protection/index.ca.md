@@ -1,11 +1,11 @@
 ---
 title: "Guia per a principiants sobre el xifratge per protegir les dades"
 date: 2023-03-20
-lastmod: 2026-11-07
+lastmod: 2026-12-02
 toc: true
 draft: false
 description: "Aprèn els conceptes bàsics del xifratge i com utilitzar-lo per protegir les teves dades sensibles amb aquesta guia per a principiants."
-tags: ["encryption", "data protection", "cybersecurity", "privacy", "technology", "online security", "symmetric encryption", "asymmetric encryption", "security", "internet privacy", "cryptography", "encrypted messaging", "digital security", "data privacy", "encrypted data", "encryption software", "data encryption", "computer security", "network security", "password protection"]
+tags: ["xifratge", "protecció de dades", "ciberseguretat", "privadesa", "tecnologia", "seguretat en línia", "xifratge simètric", "xifratge asimètric", "seguretat", "privadesa a Internet", "criptografia", "missatgeria xifrada", "seguretat digital", "privadesa de les dades", "dades xifrades", "programari de xifratge", "xifratge de dades", "seguretat informàtica", "seguretat de xarxa", "protecció amb contrasenya"]
 cover: "/img/cover/a-beginners-guide-to-using-encryption-for-data-protection.webp"
 coverAlt: "Il·lustració d'un cadenat digital fet de codi binari, envoltat de carpetes lluminoses i fluxos de codi. Tot plegat sobre un fons blau marí fosc amb accents vius de blau i verd."
 coverCaption: ""

@@ -1,11 +1,11 @@
 ---
 title: "Criar um programa sólido de gestão de riscos de cibersegurança"
 date: 2023-03-17
-lastmod: 2026-11-07
+lastmod: 2026-12-02
 toc: true
 draft: false
 description: "Entenda a importância da gestão de riscos em cibersegurança e como criar um programa adequado para a sua empresa."
-tags: ["cybersecurity", "risk management", "security posture", "risk assessment", "risk mitigation", "risk monitoring", "threats", "vulnerabilities", "information security", "data protection", "compliance", "cyber attacks", "decision making", "cost reduction", "business continuity", "risk analysis", "risk identification", "risk control", "risk treatment", "continuous improvement"]
+tags: ["cibersegurança", "gestão de riscos", "postura de segurança", "avaliação de riscos", "mitigação de riscos", "monitoramento de riscos", "ameaças", "vulnerabilidades", "segurança da informação", "proteção de dados", "conformidade", "ataques cibernéticos", "tomada de decisões", "redução de custos", "continuidade dos negócios", "análise de riscos", "identificação de riscos", "controle de riscos", "tratamento de riscos", "melhoria contínua"]
 cover: "/img/cover/A_shield_with_a_lock_and_key_symbolizes_cybersecurity.webp"
 coverAlt: "Um escudo com cadeado e chave simboliza a cibersegurança, com uma lupa sobre ele representando a gestão de riscos."
 coverCaption: ""

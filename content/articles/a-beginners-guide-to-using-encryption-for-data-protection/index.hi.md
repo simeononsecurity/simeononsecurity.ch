@@ -1,11 +1,11 @@
 ---
 title: "डेटा सुरक्षा के लिए एन्क्रिप्शन: शुरुआती लोगों के लिए मार्गदर्शिका"
 date: 2023-03-20
-lastmod: 2026-11-07
+lastmod: 2026-12-02
 toc: true
 draft: false
 description: "इस शुरुआती मार्गदर्शिका से एन्क्रिप्शन की मूल बातें और संवेदनशील डेटा सुरक्षित रखने में इसका उपयोग जानें।"
-tags: ["encryption", "data protection", "cybersecurity", "privacy", "technology", "online security", "symmetric encryption", "asymmetric encryption", "security", "internet privacy", "cryptography", "encrypted messaging", "digital security", "data privacy", "encrypted data", "encryption software", "data encryption", "computer security", "network security", "password protection"]
+tags: ["एन्क्रिप्शन", "डेटा सुरक्षा", "साइबर सुरक्षा", "गोपनीयता", "प्रौद्योगिकी", "ऑनलाइन सुरक्षा", "सममित एन्क्रिप्शन", "असममित एन्क्रिप्शन", "सुरक्षा", "इंटरनेट गोपनीयता", "क्रिप्टोग्राफी", "एन्क्रिप्टेड संदेश", "डिजिटल सुरक्षा", "डेटा गोपनीयता", "एन्क्रिप्टेड डेटा", "एन्क्रिप्शन सॉफ़्टवेयर", "डेटा एन्क्रिप्शन", "कंप्यूटर सुरक्षा", "नेटवर्क सुरक्षा", "पासवर्ड सुरक्षा"]
 cover: "/img/cover/a-beginners-guide-to-using-encryption-for-data-protection.webp"
 coverAlt: "गहरे नेवी रंग की पृष्ठभूमि पर बाइनरी कोड से बना डिजिटल ताला है। उसके चारों ओर चमकते फ़ोल्डर और कोड की धाराएँ हैं, जिनमें नीले और हरे रंग की आभा है।"
 coverCaption: ""
