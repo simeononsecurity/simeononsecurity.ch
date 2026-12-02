@@ -110,4 +110,3 @@ Investing in the best homelab hardware won't only enhance your technical skills 
 - [Synology NAS](https://www.synology.com/)
 - [QNAP NAS](https://www.qnap.com/)
 - [Ansible](https://www.ansible.com/)
-lastmod: 2026-10-11

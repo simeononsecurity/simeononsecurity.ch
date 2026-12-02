@@ -1,7 +1,7 @@
 ---
 title: "Maximale efficiëntie in hybride clouds: Het volledige potentieel van Ansible benutten"
 date: 2023-03-26
-lastmod: 2026-11-13
+lastmod: 2026-12-01
 toc: true
 draft: false
 description: "Ontdek hoe de automatiseringsmogelijkheden van Ansible hybride cloudomgevingen kunnen stroomlijnen, beveiligen en optimaliseren voor een hogere productiviteit."
@@ -10,7 +10,7 @@ cover: "/img/cover/A_vibrant_3D_animated_illustration_of_a_cloud_with_gears.webp
 coverAlt: "Een levendige 3D-geanimeerde illustratie van een wolk met tandwielen erin, die een hybride cloudomgeving voorstelt, en het efficiënte en geautomatiseerde beheer van de cloudinfrastructuur laat zien."
 coverCaption: ""
 ---
- Voordelen van het gebruik van Ansible in een hybride cloudomgeving**
+ **Voordelen van het gebruik van Ansible in een hybride cloudomgeving**
 
 ## Inleiding
 

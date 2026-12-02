@@ -1,11 +1,11 @@
 ---
 title: "ਜ਼ੀਰੋ ਟਰੱਸਟ ਸੁਰੱਖਿਆ: ਲਾਭ ਅਤੇ ਚੁਣੌਤੀਆਂ"
 date: 2023-03-12
-lastmod: 2026-11-07
+lastmod: 2026-12-01
 toc: true
 draft: false
 description: "ਅੱਜ ਦੇ ਡਿਜੀਟਲ ਯੁੱਗ ਵਿੱਚ ਜ਼ੀਰੋ ਟਰੱਸਟ ਸੁਰੱਖਿਆ ਮਾਡਲ ਅਪਣਾਉਣ ਦੇ ਲਾਭਾਂ ਅਤੇ ਚੁਣੌਤੀਆਂ ਬਾਰੇ ਜਾਣੋ।"
-tags: ["Zero Trust Security", "Cybersecurity", "Network Security", "Cloud Security", "Data Protection", "Security Model", "Authentication", "Authorization", "Encryption", "Compliance", "HIPAA", "GDPR", "PCI DSS", "User Experience", "Cost", "Complexity", "Multi-Layered Security", "Visibility", "Flexibility", "Security Breaches"]
+tags: ["Zero Trust ਸੁਰੱਖਿਆ", "ਸਾਈਬਰ ਸੁਰੱਖਿਆ", "ਨੈੱਟਵਰਕ ਸੁਰੱਖਿਆ", "ਕਲਾਉਡ ਸੁਰੱਖਿਆ", "ਡਾਟਾ ਸੁਰੱਖਿਆ", "ਸੁਰੱਖਿਆ ਮਾਡਲ", "ਪ੍ਰਮਾਣਿਕਤਾ", "ਪਹੁੰਚ ਅਧਿਕਾਰ", "ਇਨਕ੍ਰਿਪਸ਼ਨ", "ਨਿਯਮਾਂ ਦੀ ਪਾਲਣਾ", "HIPAA", "GDPR", "PCI DSS", "ਵਰਤੋਂਕਾਰ ਅਨੁਭਵ", "ਲਾਗਤ", "ਜਟਿਲਤਾ", "ਬਹੁ-ਪਰਤੀ ਸੁਰੱਖਿਆ", "ਦਿੱਖ", "ਲਚਕਦਾਰਤਾ", "ਸੁਰੱਖਿਆ ਉਲੰਘਣਾਂ"]
 cover: "/img/cover/A_padlock_and_a_key_standing_on_a_network_cable.webp"
 coverAlt: "ਨੈੱਟਵਰਕ ਕੇਬਲ ਉੱਤੇ ਖੜ੍ਹਾ ਤਾਲਾ ਅਤੇ ਚਾਬੀ, ਜੋ ਪ੍ਰਤੀਕਾਤਮਕ ਤੌਰ ਉੱਤੇ ਜ਼ੀਰੋ ਟਰੱਸਟ ਸੁਰੱਖਿਆ ਦਰਸਾਉਂਦੇ ਹਨ।"
 coverCaption: ""

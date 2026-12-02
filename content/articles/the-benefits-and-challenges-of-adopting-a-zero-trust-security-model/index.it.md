@@ -8,6 +8,7 @@ tags: ["Sicurezza a fiducia zero", "Sicurezza informatica", "Sicurezza di rete",
 cover: "/img/cover/A_padlock_and_a_key_standing_on_a_network_cable.webp"
 coverAlt: "Un lucchetto e una chiave in piedi su un cavo di rete, a rappresentare simbolicamente la Zero Trust Security."
 coverCaption: ""
+lastmod: 2026-12-01
 ---
 
 Nell'era digitale di oggi, le violazioni della sicurezza e gli attacchi informatici sono diventati sempre più comuni. I modelli di sicurezza tradizionali, come la sicurezza perimetrale, non sono più efficaci nel prevenire questi attacchi. Di conseguenza, è emerso un nuovo modello di sicurezza noto come **Zero Trust**. Zero Trust è un approccio alla sicurezza che presuppone che ogni richiesta fatta a una rete sia un potenziale rischio per la sicurezza, indipendentemente dal fatto che provenga dall'interno o dall'esterno della rete. In questo articolo esploreremo i vantaggi e le sfide dell'adozione di un modello di sicurezza Zero Trust.
@@ -48,9 +49,9 @@ ______
 
 La sicurezza Zero Trust è un modello di sicurezza promettente che può migliorare notevolmente la posizione di sicurezza di un'organizzazione. Offre maggiore sicurezza, migliore visibilità, maggiore conformità e flessibilità. Tuttavia, comporta anche sfide quali la complessità, il costo e l'impatto sull'esperienza dell'utente. Prima di prendere una decisione, le organizzazioni devono valutare attentamente i vantaggi e le sfide dell'adozione di un modello di sicurezza Zero Trust. In questo modo, possono implementare un modello di sicurezza che si adatta meglio alle loro esigenze e riduce i potenziali rischi per la sicurezza.
 
-**Risorse aggiuntive
--[NIST Special Publication 800-207: Zero Trust Architecture](https://csrc.nist.gov/publications/detail/sp/800-207/final)
--[Microsoft: Zero Trust](https://www.microsoft.com/en-us/security/business/zero-trust)
+**Risorse aggiuntive**
+- [NIST Special Publication 800-207: Zero Trust Architecture](https://csrc.nist.gov/publications/detail/sp/800-207/final)
+- [Microsoft: Zero Trust](https://www.microsoft.com/en-us/security/business/zero-trust)
 
 ## Conclusione
 

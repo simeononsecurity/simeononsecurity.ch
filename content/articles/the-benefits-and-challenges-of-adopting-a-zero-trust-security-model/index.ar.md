@@ -1,11 +1,11 @@
 ---
 title: "أمن انعدام الثقة: الفوائد والتحديات"
 date: 2023-03-12
-lastmod: 2026-11-07
+lastmod: 2026-12-01
 toc: true
 draft: false
 description: "تعرّف على فوائد وتحديات اعتماد نموذج أمن انعدام الثقة في العصر الرقمي الحالي."
-tags: ["Zero Trust Security", "Cybersecurity", "Network Security", "Cloud Security", "Data Protection", "Security Model", "Authentication", "Authorization", "Encryption", "Compliance", "HIPAA", "GDPR", "PCI DSS", "User Experience", "Cost", "Complexity", "Multi-Layered Security", "Visibility", "Flexibility", "Security Breaches"]
+tags: ["أمن Zero Trust", "الأمن السيبراني", "أمن الشبكات", "أمن السحابة", "حماية البيانات", "نموذج الأمان", "المصادقة", "التفويض", "التشفير", "الامتثال", "HIPAA", "GDPR", "PCI DSS", "تجربة المستخدم", "التكلفة", "التعقيد", "الأمن متعدد الطبقات", "الرؤية", "المرونة", "الاختراقات الأمنية"]
 cover: "/img/cover/A_padlock_and_a_key_standing_on_a_network_cable.webp"
 coverAlt: "قفل ومفتاح يقفان على كابل شبكة، في صورة رمزية تمثل أمن انعدام الثقة."
 coverCaption: ""

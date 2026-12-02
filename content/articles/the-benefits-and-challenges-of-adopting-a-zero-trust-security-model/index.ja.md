@@ -8,6 +8,7 @@ tags: ["ゼロ・トラスト・セキュリティ", "サイバーセキュリ�
 cover: "/img/cover/A_padlock_and_a_key_standing_on_a_network_cable.webp"
 coverAlt: "ネットワークケーブルの上に立つ南京錠と鍵は、Zero Trust Securityを象徴的に表現しています。"
 coverCaption: ""
+lastmod: 2026-12-01
 ---
 
 今日のデジタル時代において、セキュリティ侵害やサイバー攻撃はますます一般的になってきています。これらの攻撃を防ぐには、境界線ベースのセキュリティなどの従来のセキュリティモデルはもはや有効ではありません。その結果、**Zero Trust**と呼ばれる新しいセキュリティモデルが出現しました。ゼロ・トラストとは、ネットワークの内外を問わず、ネットワークへのあらゆるリクエストを潜在的なセキュリティ・リスクとみなすセキュリティのアプローチです。この記事では、ゼロトラスト・セキュリティ・モデルを採用することの利点と課題を探ります。
@@ -24,7 +25,7 @@ coverCaption: ""
 
 ### コンプライアンス強化
 
-Zero Trustは、HIPAA、GDPR、PCI DSSなどの業界規制**や標準に準拠することも支援します。すべてのリクエストが認証され、許可されていることを確認することで、組織は機密データを保護するために適切なセキュリティ対策を行っていることを証明できます。
+Zero Trustは、HIPAA、GDPR、PCI DSSなどの**業界規制や標準に準拠する**ことも支援します。すべてのリクエストが認証され、許可されていることを確認することで、組織は機密データを保護するために適切なセキュリティ対策を行っていることを証明できます。
 
 ### 柔軟性
 
@@ -48,9 +49,9 @@ ______
 
 ゼロトラスト・セキュリティは、組織のセキュリティ体制を大幅に強化することができる有望なセキュリティモデルです。セキュリティの向上、可視性の向上、コンプライアンスの強化、柔軟性を提供します。しかし、複雑さ、コスト、ユーザーエクスペリエンスへの影響など、課題もあります。組織は、ゼロ・トラスト・セキュリティ・モデルを採用することの利点と課題を慎重に検討した上で、決定を下す必要があります。そうすることで、自社のニーズに最も適したセキュリティモデルを導入し、潜在的なセキュリティリスクを軽減することができます。
 
-**追加リソース：**1
--[NIST Special Publication 800-207: Zero Trust Architecture](https://csrc.nist.gov/publications/detail/sp/800-207/final)
--[Microsoft: Zero Trust](https://www.microsoft.com/en-us/security/business/zero-trust)
+**追加リソース：**
+- [NIST Special Publication 800-207: Zero Trust Architecture](https://csrc.nist.gov/publications/detail/sp/800-207/final)
+- [Microsoft: Zero Trust](https://www.microsoft.com/en-us/security/business/zero-trust)
 
 ## 結論
 

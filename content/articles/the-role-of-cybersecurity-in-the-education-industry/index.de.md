@@ -1,7 +1,7 @@
 ---
 title: "Sicherheit im Bildungswesen: Die Rolle der Cybersicherheit beim Schutz von Schülerdaten"
 date: 2023-03-28
-lastmod: 2026-11-11
+lastmod: 2026-12-01
 toc: true
 draft: false
 description: "Entdecken Sie die Bedeutung der Cybersicherheit in der Bildungsbranche und erfahren Sie, wie Sie sensible Schülerdaten schützen können."
@@ -43,7 +43,7 @@ Die **Cyber-Bedrohungslandschaft** entwickelt sich ständig weiter, wobei Cyberk
 
 ______
 
-## Best Practices für den Schutz von Schülerdaten
+## Bewährte Verfahren zum Schutz von Schülerdaten
 
 ### Strenge Sicherheitsrichtlinien einführen
 
@@ -88,5 +88,3 @@ ______
 3. [Higher Education Information Security Council (HEISC)](https://www.educause.edu/focus-areas-and-initiatives/policy-and-security/cybersecurity-program)
 4. [Internet2](https://www.internet2.edu/)
 5. [SANS Institute - Securing the Human](https://www.sans.org/security-awareness-training)
-
-lastmod: 2026-10-11

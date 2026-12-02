@@ -168,7 +168,15 @@ ENGLISH_INTERNAL_LINK_DESCRIPTIVE_WORDS = {
     "flash", "download", "setup", "guide", "create", "strong", "password",
     "protect", "privacy", "security", "what", "think", "your", "how", "read",
 }
+# These labels name the subject of the destination article, rather than its title.
+FIXED_INTERNAL_LINK_LABELS = {
+    "ansible-for-beginners": "ansible",
+    "learning-powershell-scripting-for-beginners": "powershell",
+    "secure-coding-standards-for-python": "python",
+    "secure-email-service-startmail": "startmail",
+}
 LOCALIZED_TECHNICAL_LOANWORDS = {
+    "de": {"setup"},
     "fr": {"guide"},
     # Italian uses "password" in standard phrases such as "gestore di password".
     # Exact copied labels still fail the equality check below.
@@ -1406,7 +1414,8 @@ def copied_english_internal_link_labels(source: str, target: str, locale: str) -
         match = re.search(r"(?:^|/)articles/([^/]+)/?$", path)
         if not match:
             continue
-        if match.group(1) == "secure-email-service-startmail" and matched_source == target_label == "StartMail":
+        fixed_label = FIXED_INTERNAL_LINK_LABELS.get(match.group(1))
+        if fixed_label is not None and normalize(matched_source) == normalize(target_label) == fixed_label:
             continue
         translated_page = ARTICLES / match.group(1) / f"index.{locale}.md"
         if not translated_page.is_file():

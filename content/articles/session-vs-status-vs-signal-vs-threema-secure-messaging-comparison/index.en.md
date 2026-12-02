@@ -167,4 +167,3 @@ ______
 2. [Status Official Website](https://status.im/)
 3. [Signal Official Website](https://signal.org/)
 4. [Threema Official Website](https://threema.ch/)
-lastmod: 2026-10-11

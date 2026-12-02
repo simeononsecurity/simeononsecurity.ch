@@ -98,6 +98,3 @@ ______
 7. [Jenkins Integration with Ansible](https://plugins.jenkins.io/ansible/)
 8. [GitLab CI/CD with Ansible](https://docs.gitlab.com/ee/ci/examples/ansible/)
 9. [Travis CI and Ansible](https://docs.travis-ci.com/user/deployment/ansible/)
-
-
-lastmod: 2026-10-11

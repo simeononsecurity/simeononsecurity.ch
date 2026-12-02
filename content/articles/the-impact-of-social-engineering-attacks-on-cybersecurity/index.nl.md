@@ -1,7 +1,7 @@
 ---
 title: "Verdediging tegen social engineering-aanvallen en fraude"
 date: 2023-03-05
-lastmod: 2026-11-15
+lastmod: 2026-12-01
 toc: true
 draft: false
 description: "Leer in dit informatieve artikel hoe je je kunt verdedigen tegen social engineering-aanvallen en je gegevens kunt beschermen tegen cybercriminelen."
@@ -54,7 +54,7 @@ ______
 
 Social engineering-aanvallen vormen een aanzienlijke bedreiging voor cyberbeveiliging en de gevolgen van een succesvolle aanval kunnen ernstig zijn. Verdediging tegen social engineering-aanvallen vereist een veelzijdige aanpak die educatie, bewustzijn, technische maatregelen en fysieke beveiliging omvat. Door deze stappen te nemen, kunnen individuen en organisaties zichzelf beschermen tegen de gevaren van social engineering-aanvallen en de integriteit van hun systemen en gegevens behouden.
 
-Vergeet niet dat het beschermen van uw gegevens en systemen een continu proces is dat constante waakzaamheid en inspanning vereist. Door op de hoogte te blijven en de best practices voor de verdediging tegen social engineering-aanvallen te implementeren, kunt u helpen uw organisatie en persoonlijke gegevens te beschermen tegen cybercriminelen.
+Vergeet niet dat het beschermen van uw gegevens en systemen een continu proces is dat constante waakzaamheid en inspanning vereist. Door op de hoogte te blijven en de aanbevolen werkwijzen voor de verdediging tegen social engineering-aanvallen te implementeren, kunt u helpen uw organisatie en persoonlijke gegevens te beschermen tegen cybercriminelen.
 
 **Blijf veilig!**
 
