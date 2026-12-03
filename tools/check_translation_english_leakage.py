@@ -1822,10 +1822,10 @@ def markdown_structure_differences(source: str, target: str) -> dict[str, tuple[
 
 TABLE_SHARED_TERMS = {
     "ca": {"component", "cost", "model"},
-    "fr": {"description", "performance"},
+    "fr": {"description", "performance", "test"},
     "nl": {"model"},
-    "pl": {"model"},
-    "ro": {"cost", "model"},
+    "pl": {"model", "test"},
+    "ro": {"cost", "model", "test"},
 }
 TABLE_FIXED_NAMES = {
     "amp for networks",

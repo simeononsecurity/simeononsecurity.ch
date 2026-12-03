@@ -1145,6 +1145,24 @@ class FencedProseTests(unittest.TestCase):
             ["table 1, row 1, cell 1: cost per user"],
         )
 
+    def test_accepts_test_as_an_exact_shared_table_word_in_fr_pl_ro(self):
+        table = "| Test |\n| --- |\n"
+        for locale in ("fr", "pl", "ro"):
+            with self.subTest(locale=locale):
+                self.assertEqual(copied_english_table_cells(table, table, locale), [])
+
+    def test_shared_test_word_does_not_exempt_longer_cells_or_unlisted_locales(self):
+        test_result = "| Test result |\n| --- |\n"
+        expected = ["table 1, row 1, cell 1: test result"]
+        for locale in ("fr", "pl", "ro"):
+            with self.subTest(label="Test result", locale=locale):
+                self.assertEqual(copied_english_table_cells(test_result, test_result, locale), expected)
+        table = "| Test |\n| --- |\n"
+        self.assertEqual(
+            copied_english_table_cells(table, table, "hi"),
+            ["table 1, row 1, cell 1: test"],
+        )
+
     def test_accepts_exact_fixed_product_names_in_table_cells(self):
         for name in (
             "AMP for Networks",
