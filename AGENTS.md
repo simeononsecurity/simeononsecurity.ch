@@ -35,7 +35,7 @@ If the tool does not discover repository skills automatically, open the linked
 | Write or revise an article, guide, comparison, or video-based article | [sos-write-article](.agents/skills/sos-write-article/SKILL.md) |
 | Audit article media, repair paths, convert images or handle mixed image batches | [sos-content-media](.agents/skills/sos-content-media/SKILL.md) |
 | Choose site colors, type and logos or review a branded asset set | [sos-visual-design](.agents/skills/sos-visual-design/SKILL.md) |
-| Compare categories, shares, ranges or distributions | [sos-charts](.agents/skills/sos-charts/SKILL.md) |
+| Create a comparison chart, table image or single-data-point graphic | [sos-charts](.agents/skills/sos-charts/SKILL.md) |
 | Plot trends, functions or XY data, or draw a network or dependency graph | [sos-graphs](.agents/skills/sos-graphs/SKILL.md) |
 | Create or revise an editorial article cover | [sos-cover-images](.agents/skills/sos-cover-images/SKILL.md) |
 | Illustrate the idea behind a section with a conceptual scene | [sos-inline-concepts](.agents/skills/sos-inline-concepts/SKILL.md) |

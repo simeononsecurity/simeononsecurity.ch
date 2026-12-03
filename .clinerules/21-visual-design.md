@@ -27,6 +27,16 @@ The site selects `soshellofriend` and defaults to dark mode in [the site configu
 | Print handouts | Start with the light text/background pair and economical fills. Use headings, rules or outlines to carry structure. | Print or preview at actual size and in grayscale. |
 | Sponsor ads | Follow the sponsor's palette and approved CTA treatment in [rule 07](07-ad-cta-guidelines.md). | Check the selected sponsor and placement. |
 
+## Copyright on generated data images
+
+Put the exact text `© SimeonOnSecurity` in small, legible type inside every newly generated chart, graph, table image or single-data-point graphic. This includes topology diagrams, KPI cards and data graphics embedded in covers, thumbnails, PDFs and slides. Keep the original data source or third-party attribution separately. For a third-party figure, preserve its own credit and add the site credit only to the new site-authored composition.
+
+Prefer reserving a lower corner or footer in the native renderer. Typeset the exact string after image generation. Keep the credit inside the final crop, clear of labels, legends and plotted values. For an editable diagram, group the credit with its figure before exporting. For an existing visible site credit, verify the wording and position before adding another. Zoom the final export to its actual display size and confirm the notice is legible. [Raster helper and usage](../.agents/skills/sos-visual-design/SKILL.md)
+
+## Document the production route
+
+For each visual production skill, document the user's matching script, its inputs, its invocation and its output. Identify companion checkouts and temporary scripts explicitly. When a generator is unavailable or unsuitable, give Codex a complete prompt to carry out the same deliverable and verify the result. Name supplemental skills with the specific condition for loading each one. Keep one-off scratch paths out of required dependencies.
+
 ## Check legibility
 
 For web text, check for at least 4.5:1 contrast for normal text and 3:1 for large text (18 pt regular or 14 pt bold). Meaningful graphical marks need at least 3:1 against adjacent colors when the mark is necessary to understand the content. Use these as design targets for exported figures and documents. Pair each chart color with a label, marker, dash or other cue. [Text contrast](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html) · [Non-text contrast](https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html)

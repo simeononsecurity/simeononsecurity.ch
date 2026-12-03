@@ -115,6 +115,8 @@ Always use the site shortcode. Never use raw `![alt](src)` or `<img>` tags.
 
 ## Generating Missing Images
 
+For a generated chart, graph, table image or data-point graphic, use the data workflow in [the visual design rule](21-visual-design.md). Render the actual values or relationships, typeset the copyright inside the image, and check its readability at article width.
+
 When you add a `{{< figure src="new-image.webp" ... >}}` and the file does not
 exist on disk, the AI pipeline in `tools/generate_cover_images.py` will generate
 it automatically.
