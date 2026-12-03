@@ -1,7 +1,7 @@
 ---
 title: "L'avenir de la cybersécurité dans un monde post-pandémique"
 date: 2023-03-04
-lastmod: 2026-11-12
+lastmod: 2026-12-03
 toc: true
 draft: false
 description: "Découvrez comment vous préparer à l'avenir de la cybersécurité dans un monde post-pandémique et réduire le risque d'être victime de cyberattaques."
@@ -35,7 +35,7 @@ Les menaces en matière de cybersécurité sont de plus en plus avancées et fr�
 
 1. **Maintenez vos logiciels à jour** : Les attaquants profitent souvent des logiciels obsolètes pour exploiter les vulnérabilités. Les mises à jour de logiciels comprennent souvent des correctifs de sécurité qui permettent de remédier aux failles. Veillez à installer les mises à jour dès qu'elles sont disponibles.
 
-2. [**Utilisez des mots de passe forts**](https://simeononsecurity.com/articles/the-importance-of-password-security-and-best-practices/) : Les mots de passe constituent souvent la première ligne de défense contre les cyberattaques. Utilisez des mots de passe forts et uniques pour chacun de vos comptes et envisagez d'utiliser un gestionnaire de mots de passe pour en assurer le suivi. Un gestionnaire de mots de passe peut vous aider à générer et à stocker des mots de passe forts pour tous vos comptes.
+2. [**Utilisez des mots de passe forts**](https://simeononsecurity.com/articles/the-importance-of-password-security-and-best-practices/) : Les mots de passe constituent souvent la première ligne de défense contre les cyberattaques. Utilisez des mots de passe forts et uniques pour chacun de vos comptes et envisagez d'utiliser un gestionnaire de mots de passe pour en assurer le suivi. Un gestionnaire de mots de passe peut vous aider à générer et à stocker [des mots de passe forts pour tous vos comptes](https://simeononsecurity.com/articles/how-to-create-strong-passwords/).
 
 3. [**Activez l’authentification à deux facteurs**](https://simeononsecurity.com/articles/what-are-the-diferent-kinds-of-factors-in-mfa/) : L'authentification à deux facteurs ajoute une couche de sécurité supplémentaire à vos comptes. Veillez à l'activer dans la mesure du possible. L'authentification à deux facteurs requiert une deuxième forme de vérification, telle qu'une empreinte digitale ou un code à usage unique envoyé à votre téléphone, en plus de votre mot de passe.
 

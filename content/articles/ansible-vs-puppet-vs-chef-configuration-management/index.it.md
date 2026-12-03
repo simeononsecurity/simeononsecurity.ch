@@ -1,7 +1,7 @@
 ---
 title: "Ansible vs Puppet vs Chef 2026: gestione della configurazione"
 date: 2026-05-24
-lastmod: 2026-11-13
+lastmod: 2026-12-03
 toc: true
 draft: false
 description: "Confronto 2026 tra Ansible, Puppet e Chef per architettura, funzionalità, curva di apprendimento, prestazioni, prezzi e casi d'uso."
@@ -126,7 +126,6 @@ Questa guida confronta **Ansible**, **Puppet** e **Chef** per architettura, funz
 
 **Vantaggi**:
 ✅ **Ruby DSL flessibile**: linguaggio di programmazione completo per la logica complessa
-✅ **Flessibilità**: Ruby consente di realizzare qualsiasi operazione
 ✅ **Infrastruttura test-driven**: ChefSpec e Test Kitchen supportano i test
 ✅ **Scalabilità**: gestisce in modo efficiente migliaia di nodi
 ✅ **Orchestrazione avanzata**: Chef Automate offre funzionalità di workflow

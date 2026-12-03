@@ -1,7 +1,7 @@
 ---
 title: "Viitorul securității cibernetice într-o lume post-pandemică"
 date: 2023-03-04
-lastmod: 2026-11-12
+lastmod: 2026-12-03
 toc: true
 draft: false
 description: "Descoperiți cum să vă pregătiți pentru viitorul securității cibernetice într-o lume post-pandemică și cum să vă reduceți riscul de a deveni victime ale atacurilor cibernetice."
@@ -35,7 +35,7 @@ Amenințările la adresa securității cibernetice devin din ce în ce mai avans
 
 1. **Mențineți software-ul la zi**: Atacatorii profită deseori de software învechit pentru a exploata vulnerabilitățile. Actualizările de software includ adesea patch-uri de securitate care pot remedia vulnerabilitățile. Asigurați-vă că instalați actualizările imediat ce sunt disponibile.
 
-2. [**Folosiți parole puternice**](https://simeononsecurity.com/articles/the-importance-of-password-security-and-best-practices/): Parolele sunt adesea prima linie de apărare împotriva atacurilor cibernetice. Folosiți parole puternice și unice pentru fiecare dintre conturile dumneavoastră și luați în considerare utilizarea unui manager de parole pentru a le ține evidența. Un manager de parole vă poate ajuta să generați și să stocați parole puternice pentru toate conturile dumneavoastră.
+2. [**Folosiți parole puternice**](https://simeononsecurity.com/articles/the-importance-of-password-security-and-best-practices/): Parolele sunt adesea prima linie de apărare împotriva atacurilor cibernetice. Folosiți parole puternice și unice pentru fiecare dintre conturile dumneavoastră și luați în considerare utilizarea unui manager de parole pentru a le ține evidența. Un manager de parole vă poate ajuta să generați și să stocați [parole puternice pentru toate conturile dumneavoastră](https://simeononsecurity.com/articles/how-to-create-strong-passwords/).
 
 3. [**Activați autentificarea cu doi factori**](https://simeononsecurity.com/articles/what-are-the-diferent-kinds-of-factors-in-mfa/): Autentificarea cu doi factori adaugă un nivel suplimentar de securitate la conturile dvs. Asigurați-vă că o activați ori de câte ori este posibil. Autentificarea cu doi factori necesită o a doua formă de verificare, cum ar fi o amprentă digitală sau un cod unic trimis pe telefon, în plus față de parolă.
 

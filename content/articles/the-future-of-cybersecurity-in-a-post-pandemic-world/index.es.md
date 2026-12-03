@@ -1,7 +1,7 @@
 ---
 title: "El futuro de la ciberseguridad en un mundo pospandémico"
 date: 2023-03-04
-lastmod: 2026-11-12
+lastmod: 2026-12-03
 toc: true
 draft: false
 description: "Descubra cómo prepararse para el futuro de la ciberseguridad en un mundo pospandémico y reduzca el riesgo de ser víctima de ciberataques."
@@ -35,7 +35,7 @@ Las amenazas a la ciberseguridad son cada vez más avanzadas y frecuentes, por l
 
 1. **Mantenga su software actualizado**: Los atacantes suelen aprovecharse de software obsoleto para explotar vulnerabilidades. Las actualizaciones de software suelen incluir parches de seguridad que pueden corregir vulnerabilidades. Asegúrese de instalar las actualizaciones en cuanto estén disponibles.
 
-2. [**Utilice contraseñas seguras**](https://simeononsecurity.com/articles/the-importance-of-password-security-and-best-practices/): Las contraseñas suelen ser la primera línea de defensa contra los ciberataques. Utilice contraseñas seguras y únicas para cada una de sus cuentas, y considere la posibilidad de utilizar un gestor de contraseñas para realizar un seguimiento de las mismas. Un gestor de contraseñas puede ayudarte a generar y almacenar contraseñas seguras para todas tus cuentas.
+2. [**Utilice contraseñas seguras**](https://simeononsecurity.com/articles/the-importance-of-password-security-and-best-practices/): Las contraseñas suelen ser la primera línea de defensa contra los ciberataques. Utilice contraseñas seguras y únicas para cada una de sus cuentas, y considere la posibilidad de utilizar un gestor de contraseñas para realizar un seguimiento de las mismas. Un gestor de contraseñas puede ayudarte a generar y almacenar [contraseñas seguras para todas tus cuentas](https://simeononsecurity.com/articles/how-to-create-strong-passwords/).
 
 3. [**Active la autenticación de dos factores**](https://simeononsecurity.com/articles/what-are-the-diferent-kinds-of-factors-in-mfa/): La autenticación de dos factores añade una capa adicional de seguridad a tus cuentas. Asegúrate de activarla siempre que sea posible. La autenticación de dos factores requiere una segunda forma de verificación, como una huella dactilar o un código de un solo uso enviado a tu teléfono, además de tu contraseña.
 
