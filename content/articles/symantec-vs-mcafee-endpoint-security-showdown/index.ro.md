@@ -3,12 +3,13 @@ title: "Înfruntarea pentru securitate Endpoint: Symantec vs. McAfee - O compara
 draft: false
 toc: true
 date: 2023-07-19
-lastmod: 2026-11-13
+lastmod: 2026-12-03
 description: "Descoperiți care dintre soluțiile de securitate pentru endpoint-uri, Symantec sau McAfee, este cea mai potrivită pentru a proteja activele digitale ale organizației dvs. împotriva amenințărilor cibernetice."
 genre: ["Tehnologie", "Securitatea cibernetică", "Securitate Endpoint", "Antivirus", "Firewall", "Detectarea intruziunilor", "Prevenirea pierderilor de date", "Protecția împotriva amenințărilor", "Soluții de securitate", "Comparație"]
 tags: ["securitate endpoint", "Symantec", "McAfee", "securitate cibernetică", "antivirus", "firewall", "detectarea intruziunilor", "prevenirea pierderilor de date", "protecția împotriva amenințărilor", "soluții de securitate", "comparație", "malware", "ransomware", "atacuri de phishing", "atacuri de tip zero-day", "învățare automată", "analiză bazată pe comportament", "consola de gestionare a cloud-ului", "vizibilitate în timp real", "management centralizat", "capacități de integrare", "recenzii ale clienților", "suport tehnic", "continuitatea afacerilor", "Mediul IT", "implementarea la distanță", "criptarea datelor", "controlul accesului la rețea"]
 cover: "/img/cover/An_image_depicting_a_shield_with_the_logos_of.webp"
 coverAlt: "O imagine care reprezintă un scut cu logo-urile Symantec și McAfee, simbolizând capacitățile de securitate pentru puncte terminale ale acestora."
+coverCaption: "Consolidați securitatea organizației dumneavoastră cu cea mai bună protecție a endpointurilor disponibilă."
 ---
 
 ## Confruntarea soluțiilor de securitate endpoint: Symantec vs. McAfee
@@ -33,7 +34,7 @@ Soluțiile de securitate pentru endpoint-uri oferă organizațiilor o serie de b
 - **Protecție împotriva amenințărilor cibernetice** și a vulnerabilităților
 - **Prevenirea încălcărilor și a pierderilor de date**.
 - **Conformitatea cu cerințele de reglementare**
-- Îmbunătățirea posturii generale de securitate**.
+- Îmbunătățirea posturii generale de securitate.
 
 ### Componente cheie ale soluțiilor de securitate a punctelor finale
 
@@ -45,7 +46,7 @@ Soluțiile de securitate pentru puncte finale constau, de obicei, din mai multe 
 
 De asemenea, soluțiile de securitate pentru endpoint-uri includ, de obicei, **capacități de gestionare și monitorizare a endpoint-urilor**, permițând organizațiilor să gestioneze și să monitorizeze endpoint-urile dintr-o locație centrală. Acest lucru oferă organizațiilor o mai mare vizibilitate asupra activităților endpoint-urilor și le permite să răspundă rapid la amenințări și vulnerabilități.
 
-În concluzie, **securitatea **endpoint-urilor** este un aspect critic al **securității cibernetice** pentru toate organizațiile. Odată cu creșterea numărului de puncte finale conectate la rețele, potențialul pentru **atacuri cibernetice** a crescut semnificativ. Soluțiile de securitate a punctelor finale oferă organizațiilor o protecție cuprinzătoare împotriva **amenințărilor cibernetice** și a vulnerabilităților, asigurându-se că datele sensibile și rețelele rămân în siguranță.
+În concluzie, **securitatea endpoint-urilor** este un aspect critic al **securității cibernetice** pentru toate organizațiile. Odată cu creșterea numărului de puncte finale conectate la rețele, potențialul pentru **atacuri cibernetice** a crescut semnificativ. Soluțiile de securitate a punctelor finale oferă organizațiilor o protecție cuprinzătoare împotriva **amenințărilor cibernetice** și a vulnerabilităților, asigurându-se că datele sensibile și rețelele rămân în siguranță.
 
 ## Symantec Endpoint Security
 
@@ -105,7 +106,7 @@ Motorul de analiză al **McAfee Endpoint Security** a fost optimizat pentru a of
 
 ### Management și utilizare
 
-**Symantec** și **McAfee** oferă **consule de gestionare centralizată** care simplifică procesul de configurare și gestionare a soluțiilor de securitate pentru endpoint dintr-o singură locație. **Consola de gestionare în cloud a **Symantec** este ușor de utilizat și intuitivă, permițând administratorilor să gestioneze cu ușurință politicile pentru endpoint-uri, actualizările și evenimentele de securitate. Consola oferă, de asemenea, vizibilitate în timp real asupra poziției de securitate a mediului, permițând administratorilor să identifice rapid și să răspundă la amenințări.
+**Symantec** și **McAfee** oferă **consule de gestionare centralizată** care simplifică procesul de configurare și gestionare a soluțiilor de securitate pentru endpoint dintr-o singură locație. **Consola de gestionare în cloud a **Symantec** este ușor de utilizat și intuitivă, permițând administratorilor să gestioneze cu ușurință politicile pentru endpoint-uri, actualizările și evenimentele de securitate. Consola oferă, de asemenea, vizibilitate în timp real asupra poziției de securitate a mediului, permițând administratorilor să identifice rapid și să răspundă la amenințări.**
 
 **Consola de gestionare a securității McCAfee** este, de asemenea, ușor de utilizat, dar oferă o gamă mai largă de opțiuni de raportare și setări ale politicilor. Cu toate acestea, unii utilizatori au raportat că interfața McAfee este mai puțin intuitivă și necesită un sprijin mai semnificativ la fața locului pentru implementare și configurare. Acest lucru poate fi o provocare pentru organizațiile cu resurse IT limitate sau pentru cele care au nevoie de o experiență de gestionare mai simplificată.
 
@@ -161,18 +162,18 @@ De exemplu, **Symantec** are un istoric de investiții în **inteligență artif
 
 Atât **Symantec**, cât și **McAfee** oferă soluții de securitate endpoint solide și complete, care asigură o protecție cuprinzătoare împotriva amenințărilor și vulnerabilităților cibernetice avansate. Acestea sunt foarte bine cotate de utilizatori și au puncte forte semnificative în ceea ce privește performanța, capacitățile și integrările. Atunci când faceți o alegere între cele două, este esențial să evaluați nevoile organizației dvs., să evaluați nivelul de asistență și servicii pe care le veți primi și să luați în considerare modul în care furnizorul intenționează să abordeze tendințele viitoare în materie de securitate. În cele din urmă, alegerea corectă depinde de securitatea specifică a punctului final al organizației dumneavoastră și de cerințele bugetare.
 
-Caracteristică | Symantec Endpoint Security | McAfee Endpoint Security | McAfee Endpoint Security |
-|------------------------------------|----------------------------------|---------------------------------|
-Protecție avansată împotriva amenințărilor | ✔️ | ✔️ | ✔️ |
-Învățare automată | ✔️ | ✔️ | ✔️ |
-Analiza bazată pe comportament | ✔️ | ✔️ | ✔️ |
+| Caracteristică | Symantec Endpoint Security | McAfee Endpoint Security |
+| --- | --- | --- |
+| Protecție avansată împotriva amenințărilor | ✔️ | ✔️ |
+| Învățare automată | ✔️ | ✔️ |
+| Analiză bazată pe comportament | ✔️ | ✔️ |
 | Prevenirea amenințărilor de tip zero-day | ✔️ | ✔️ |
-Consola de gestionare a cloud-ului | ✔️ | ❌ | ❌ |
-Prevenirea pierderilor de date | ✔️ | ❌ | ❌ |
-Integrare cu alte soluții | ✔️ | ✔️ | ✔️ |
-Ușurința implementării | ✔️ | ✔️ | ✔️ |
+| Consolă de administrare în cloud | ✔️ | ❌ |
+| Prevenirea pierderii de date | ✔️ | ❌ |
+| Integrare cu alte soluții | ✔️ | ✔️ |
+| Ușurința implementării | ✔️ | ✔️ |
 | Actualizări automate | ✔️ | ✔️ |
-Consola de gestionare centralizată | ✔️ | ✔️ | ✔️ |
-Interfață ușor de utilizat | ✔️ | ✔️ | ✔️ |
-Asistență și servicii | ✔️ | ✔️ | ✔️ |
-Tendințe viitoare în materie de securitate | ✔️ | ✔️ | ✔️ |
+| Consolă de administrare centralizată | ✔️ | ✔️ |
+| Interfață ușor de utilizat | ✔️ | ✔️ |
+| Asistență și servicii | ✔️ | ✔️ |
+| Tendințe viitoare în securitate | ✔️ | ✔️ |
