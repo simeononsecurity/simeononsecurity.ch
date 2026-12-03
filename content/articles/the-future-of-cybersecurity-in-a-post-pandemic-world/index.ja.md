@@ -1,7 +1,7 @@
 ---
 title: "パンデミック後の世界におけるサイバーセキュリティの未来"
 date: 2023-03-04
-lastmod: 2026-11-12
+lastmod: 2026-12-03
 toc: true
 draft: false
 description: "パンデミック後の世界におけるサイバーセキュリティの未来に備え、サイバー攻撃の被害に遭うリスクを低減する方法をご紹介します。"
@@ -25,7 +25,7 @@ ______
 
 注意すべきトレンドの1つは、サイバーセキュリティにおける**人工知能（AI）および機械学習**の台頭です。攻撃者がより巧妙になるにつれて、防御者はゲームの先を行くために高度な技術に頼る必要があります。AIは異常や潜在的な脅威の検知に役立ち、機械学習はパターンを特定し、時間をかけて防御を改善することができます。
 
-また、**モノのインターネット（IoT）**も注目される分野です。より多くの機器がインターネットに接続されるようになると、サイバー犯罪者が脆弱性を悪用する機会が増えるでしょう。個人や企業にとって、IoTデバイスを保護し、機密データへのゲートウェイとして使用されないようにすることが重要です。
+また、**モノのインターネット**（IoT）も注目される分野です。より多くの機器がインターネットに接続されるようになると、サイバー犯罪者が脆弱性を悪用する機会が増えるでしょう。個人や企業にとって、IoTデバイスを保護し、機密データへのゲートウェイとして使用されないようにすることが重要です。
 
 ______
 
@@ -33,17 +33,17 @@ ______
 
 サイバーセキュリティの脅威は、より高度で頻繁になってきており、将来に備えて必要な措置を講じることが不可欠です。ここでは、サイバーセキュリティの未来に備えるためのヒントを紹介します：
 
-1.**ソフトウェアを最新の状態に保つ**：攻撃者は、脆弱性を突くために、古いソフトウェアを利用することがよくあります。ソフトウェアのアップデートには、脆弱性を修正するためのセキュリティパッチが含まれていることが多いです。更新プログラムが提供されたら、すぐにインストールするようにしてください。
+1. **ソフトウェアを最新の状態に保つ**：攻撃者は、脆弱性を突くために、古いソフトウェアを利用することがよくあります。ソフトウェアのアップデートには、脆弱性を修正するためのセキュリティパッチが含まれていることが多いです。更新プログラムが提供されたら、すぐにインストールするようにしてください。
 
-2.[**強いパスワードを使う**](https://simeononsecurity.com/articles/the-importance-of-password-security-and-best-practices/)：パスワードは、サイバー攻撃に対する最初の防御手段であることが多いものです。アカウントごとに強力でユニークなパスワードを使用し、それを管理するためにパスワードマネージャーを使用することを検討してください。パスワードマネージャーは、すべてのアカウントの強力なパスワードを生成し、保存するのに役立ちます。
+2. [**強いパスワードを使う**](https://simeononsecurity.com/articles/the-importance-of-password-security-and-best-practices/)：パスワードは、サイバー攻撃に対する最初の防御手段であることが多いものです。アカウントごとに強力でユニークなパスワードを使用し、それを管理するためにパスワードマネージャーを使用することを検討してください。パスワードマネージャーは、[すべてのアカウントの強力なパスワード](https://simeononsecurity.com/articles/how-to-create-strong-passwords/)を生成し、保存するのに役立ちます。
 
-3.[**二要素認証を有効にする**](https://simeononsecurity.com/articles/what-are-the-diferent-kinds-of-factors-in-mfa/)：二要素認証は、お客様のアカウントにさらなるセキュリティ層を追加します。可能な限り有効にしてください。二要素認証では、パスワードに加えて、指紋や携帯電話に送信されるワンタイムコードなど、2つ目の認証形式が必要です。
+3. [**二要素認証を有効にする**](https://simeononsecurity.com/articles/what-are-the-diferent-kinds-of-factors-in-mfa/)：二要素認証は、お客様のアカウントにさらなるセキュリティ層を追加します。可能な限り有効にしてください。二要素認証では、パスワードに加えて、指紋や携帯電話に送信されるワンタイムコードなど、2つ目の認証形式が必要です。
 
-4.[**自分と従業員の知識を深める**](https://simeononsecurity.com/articles/how-to-build-and-manage-an-effective-cybersecurity-awareness-training-program/)：サイバー攻撃を防ぐには、教育が重要です。一般的な脅威とそれを回避する方法について、自分自身と従業員を教育することを忘れないようにしましょう。これには、定期的なトレーニングセッション、フィッシングシミュレーション、サイバーセキュリティのベストプラクティスが含まれます。
+4. [**自分と従業員の知識を深める**](https://simeononsecurity.com/articles/how-to-build-and-manage-an-effective-cybersecurity-awareness-training-program/)：サイバー攻撃を防ぐには、教育が重要です。一般的な脅威とそれを回避する方法について、自分自身と従業員を教育することを忘れないようにしましょう。これには、定期的なトレーニングセッション、フィッシングシミュレーション、サイバーセキュリティのベストプラクティスが含まれます。
 
-5. [**VPNを利用する**](https://simeononsecurity.com/recommendations/vpns/)：リモートで作業している場合は、インターネット接続を暗号化してデータを保護するために、**仮想プライベートネットワーク（VPN）**の利用を検討してください。VPNは端末とインターネットの間に安全な接続を確立し、第三者がデータを傍受するのを防ぎます。
+5. [**VPNを利用する**](https://simeononsecurity.com/recommendations/vpns/)：リモートで作業している場合は、インターネット接続を暗号化してデータを保護するために、**仮想プライベートネットワーク**（VPN）の利用を検討してください。VPNは端末とインターネットの間に安全な接続を確立し、第三者がデータを傍受するのを防ぎます。
 
-6.**IoTデバイスの安全性を高める**：スマートサーモスタットや防犯カメラなどのモノのインターネット（IoT）デバイスは、サイバー攻撃に対して脆弱である可能性があります。IoTデバイスのデフォルトパスワードを変更し、最新のファームウェアに更新しておくようにしましょう。また、これらの機器と共有する個人情報の量を制限するのもよい方法です。
+6. **IoTデバイスの安全性を高める**：スマートサーモスタットや防犯カメラなどのモノのインターネット（IoT）デバイスは、サイバー攻撃に対して脆弱である可能性があります。IoTデバイスのデフォルトパスワードを変更し、最新のファームウェアに更新しておくようにしましょう。また、これらの機器と共有する個人情報の量を制限するのもよい方法です。
 
 ______
 
@@ -55,10 +55,10 @@ ______
 
 サイバーセキュリティについてより詳しく学ぶための追加リソースをご紹介します：
 
--[Cybersecurity and Infrastructure Security Agency (CISA)](https://www.cisa.gov/cybersecurity)
--[National Cyber Security Alliance](https://staysafeonline.org/cybersecurity-awareness-month/)
--[The Open Web Application Security Project (OWASP)](https://owasp.org/)
--[Center for Internet Security (CIS)](https://www.cisecurity.org/)
--[National Institute of Standards and Technology (NIST)](https://www.nist.gov/cyberframework)
--[SANS Institute](https://www.sans.org/)
--[Google's Security Blog](https://security.googleblog.com/)
+- [Cybersecurity and Infrastructure Security Agency (CISA)](https://www.cisa.gov/cybersecurity)
+- [National Cyber Security Alliance](https://staysafeonline.org/cybersecurity-awareness-month/)
+- [The Open Web Application Security Project (OWASP)](https://owasp.org/)
+- [Center for Internet Security (CIS)](https://www.cisecurity.org/)
+- [National Institute of Standards and Technology (NIST)](https://www.nist.gov/cyberframework)
+- [SANS Institute](https://www.sans.org/)
+- [Google's Security Blog](https://security.googleblog.com/)

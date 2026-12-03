@@ -1,7 +1,7 @@
 ---
 title: "Die Zukunft der Cybersicherheit in einer Welt nach der Pandemie"
 date: 2023-03-04
-lastmod: 2026-11-12
+lastmod: 2026-12-03
 toc: true
 draft: false
 description: "Entdecken Sie, wie Sie sich auf die Zukunft der Cybersicherheit in einer Welt nach der Pandemie vorbereiten und Ihr Risiko, Opfer von Cyberangriffen zu werden, verringern können."
@@ -35,7 +35,7 @@ Die Bedrohungen für die Cybersicherheit werden immer fortschrittlicher und häu
 
 1. **Halten Sie Ihre Software auf dem neuesten Stand**: Angreifer nutzen häufig veraltete Software aus, um Schwachstellen auszunutzen. Software-Updates enthalten oft Sicherheits-Patches, die Schwachstellen beheben können. Installieren Sie die Updates, sobald sie verfügbar sind.
 
-2. [**Verwenden Sie starke Passwörter**](https://simeononsecurity.com/articles/the-importance-of-password-security-and-best-practices/): Passwörter sind oft die erste Verteidigungslinie gegen Cyberangriffe. Verwenden Sie sichere, eindeutige Passwörter für jedes Ihrer Konten und erwägen Sie die Verwendung eines Passwortmanagers, um den Überblick zu behalten. Ein Passwort-Manager kann Ihnen helfen, sichere Passwörter für alle Ihre Konten zu erstellen und zu speichern.
+2. [**Verwenden Sie starke Passwörter**](https://simeononsecurity.com/articles/the-importance-of-password-security-and-best-practices/): Passwörter sind oft die erste Verteidigungslinie gegen Cyberangriffe. Verwenden Sie sichere, eindeutige Passwörter für jedes Ihrer Konten und erwägen Sie die Verwendung eines Passwortmanagers, um den Überblick zu behalten. Ein Passwort-Manager kann Ihnen helfen, [sichere Passwörter für alle Ihre Konten](https://simeononsecurity.com/articles/how-to-create-strong-passwords/) zu erstellen und zu speichern.
 
 3. [**Aktivieren Sie die Zwei-Faktor-Authentifizierung**](https://simeononsecurity.com/articles/what-are-the-diferent-kinds-of-factors-in-mfa/): Die Zwei-Faktor-Authentifizierung bietet eine zusätzliche Sicherheitsebene für Ihre Konten. Achten Sie darauf, sie zu aktivieren, wo immer dies möglich ist. Die Zwei-Faktor-Authentifizierung erfordert eine zweite Form der Verifizierung, z. B. einen Fingerabdruck oder einen einmaligen Code, der an Ihr Telefon gesendet wird, zusätzlich zu Ihrem Passwort.
 
