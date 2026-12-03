@@ -1,0 +1,4 @@
+interface:
+  display_name: "SimeonOnSecurity Graphs"
+  short_description: "Plot measured trends or draw verified relationships"
+  default_prompt: "Use $sos-graphs to draw a branded dependency graph from these documented relationships."

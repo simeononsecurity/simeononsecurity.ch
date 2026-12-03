@@ -1,0 +1,4 @@
+interface:
+  display_name: "SimeonOnSecurity PDFs"
+  short_description: "Produce branded PDF handouts and printable guides"
+  default_prompt: "Use $sos-pdfs to turn this SimeonOnSecurity lesson into a printable field checklist."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "SimeonOnSecurity Charts"
+  short_description: "Compare categories and distributions from source data"
+  default_prompt: "Use $sos-charts to turn this benchmark table into a branded comparison chart with units and accessible text."

@@ -33,7 +33,17 @@ If the tool does not discover repository skills automatically, open the linked
 | Task | Skill |
 |---|---|
 | Write or revise an article, guide, comparison, or video-based article | [sos-write-article](.agents/skills/sos-write-article/SKILL.md) |
-| Generate, replace, convert, or verify article covers and inline images | [sos-content-media](.agents/skills/sos-content-media/SKILL.md) |
+| Audit article media, repair paths, convert images or handle mixed image batches | [sos-content-media](.agents/skills/sos-content-media/SKILL.md) |
+| Choose site colors, type and logos or review a branded asset set | [sos-visual-design](.agents/skills/sos-visual-design/SKILL.md) |
+| Compare categories, shares, ranges or distributions | [sos-charts](.agents/skills/sos-charts/SKILL.md) |
+| Plot trends, functions or XY data, or draw a network or dependency graph | [sos-graphs](.agents/skills/sos-graphs/SKILL.md) |
+| Create or revise an editorial article cover | [sos-cover-images](.agents/skills/sos-cover-images/SKILL.md) |
+| Illustrate the idea behind a section with a conceptual scene | [sos-inline-concepts](.agents/skills/sos-inline-concepts/SKILL.md) |
+| Show the exact device, interface, procedure or observation described in a section | [sos-inline-evidence](.agents/skills/sos-inline-evidence/SKILL.md) |
+| Design a thumbnail for a YouTube video or Short | [sos-youtube-thumbnails](.agents/skills/sos-youtube-thumbnails/SKILL.md) |
+| Produce a printable guide, checklist or PDF handout | [sos-pdfs](.agents/skills/sos-pdfs/SKILL.md) |
+| Produce an editable PowerPoint lesson or briefing | [sos-powerpoints](.agents/skills/sos-powerpoints/SKILL.md) |
+| Prepare or check an article's Open Graph and X sharing preview | [sos-link-previews](.agents/skills/sos-link-previews/SKILL.md) |
 | Use the repository's bundled media-generation and validation scripts | [sos-repo-media-generation](.agents/skills/sos-repo-media-generation/SKILL.md) |
 | Build or extend a course, certification treatment, quiz bank, or course lab | [sos-build-course](.agents/skills/sos-build-course/SKILL.md) |
 | Turn a supplied CTF, HackTheBox, or Sherlock solve into a writeup | [sos-write-writeup](.agents/skills/sos-write-writeup/SKILL.md) |
