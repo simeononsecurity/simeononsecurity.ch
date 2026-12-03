@@ -16,7 +16,7 @@ coverCaption: "Stärken Sie Ihre digitale Abwehr mit RMF"
 
 In der Cybersicherheit ist das Management von Risiken entscheidend. Ein wichtiger Ansatz für robuste Schutzmaßnahmen ist das **Rahmenwerk zum Risikomanagement (RMF)**. Es bietet Organisationen eine strukturierte, umfassende Methode, um Risiken für ihre Informationssysteme zu bewerten, zu mindern und zu überwachen. Dieser Artikel erläutert die Grundlagen des RMF, seine wichtigsten Bestandteile und seine Bedeutung für moderne Cybersicherheit.
 
-__
+___
 
 ## Einführung in RMF
 
@@ -147,7 +147,7 @@ Das RMF bietet mehrere wichtige Vorteile:
 - **Kontinuierliche Verbesserung**: Die laufende Überwachung ermöglicht Anpassungen an sich entwickelnde Bedrohungen.
 - **Dokumentation und Verantwortlichkeit**: Das RMF betont eine sorgfältige Dokumentation von Entscheidungen, Bewertungen und Maßnahmen und stärkt dadurch die Verantwortlichkeit.
 
-__
+___
 
 ## Fazit: Cybersicherheit sicher angehen
 

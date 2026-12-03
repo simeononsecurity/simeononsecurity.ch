@@ -16,7 +16,7 @@ coverCaption: "Enfortiu la vostra defensa digital amb RMF"
 
 En ciberseguretat, gestionar els riscos és fonamental. El **marc de gestió de riscos (RMF)** és un enfocament destacat per garantir mesures de seguretat sòlides. Ofereix a les organitzacions una metodologia estructurada i completa per avaluar, mitigar i supervisar els riscos dels seus sistemes d’informació. Aquest article presenta els conceptes fonamentals de l’RMF, els seus components principals i la seva importància en les pràctiques modernes de ciberseguretat.
 
-__
+___
 
 ## Introducció a l’RMF
 
@@ -147,7 +147,7 @@ L’RMF ofereix diversos avantatges importants:
 - **Millora contínua**: La supervisió contínua permet ajustar les mesures de seguretat a mesura que canvien les amenaces.
 - **Documentació i responsabilitat**: El marc posa èmfasi en documentar les decisions, les avaluacions i les accions, i així reforça la responsabilitat.
 
-__
+___
 
 ## Conclusió: avançar en ciberseguretat amb confiança
 

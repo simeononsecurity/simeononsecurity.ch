@@ -16,7 +16,7 @@ coverCaption: "Versterk uw digitale verdediging met RMF"
 
 Risicobeheer is van groot belang voor cyberbeveiliging. Het **kader voor risicobeheer (RMF)** is een belangrijke aanpak om robuuste beveiligingsmaatregelen te waarborgen. Het biedt organisaties een gestructureerde, uitgebreide methode om risico’s voor hun informatiesystemen te beoordelen, te beperken en te bewaken. Dit artikel behandelt de basisbegrippen van RMF, de belangrijkste onderdelen en de betekenis voor moderne cyberbeveiligingspraktijken.
 
-__
+___
 
 ## Inleiding op RMF
 
@@ -147,7 +147,7 @@ RMF biedt verschillende belangrijke voordelen:
 - **Voortdurende verbetering**: Doorlopende bewaking maakt aanpassingen mogelijk wanneer dreigingen veranderen.
 - **Documentatie en verantwoording**: Het kader benadrukt documentatie van besluiten, beoordelingen en acties, wat de verantwoording versterkt.
 
-__
+___
 
 ## Conclusie: met vertrouwen werken aan cyberbeveiliging
 

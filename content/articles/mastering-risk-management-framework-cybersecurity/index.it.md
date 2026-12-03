@@ -16,7 +16,7 @@ coverCaption: "Rafforza la tua difesa digitale con RMF"
 
 Nella cybersicurezza, la gestione dei rischi è fondamentale. Il **Quadro di gestione dei rischi (RMF)** è un approccio importante per garantire misure di sicurezza solide. Offre alle organizzazioni una metodologia strutturata e completa per valutare, mitigare e monitorare i rischi dei sistemi informativi. Questo articolo illustra i concetti fondamentali dell’RMF, i suoi componenti principali e la sua importanza nelle moderne pratiche di cybersicurezza.
 
-__
+___
 
 ## Introduzione all’RMF
 
@@ -147,7 +147,7 @@ L’RMF offre diversi vantaggi importanti:
 - **Miglioramento continuo**: Il monitoraggio continuo permette di adeguare le misure di sicurezza alle minacce in evoluzione.
 - **Documentazione e responsabilità**: Il quadro pone l’accento sulla documentazione di decisioni, valutazioni e azioni, rafforzando la responsabilità.
 
-__
+___
 
 ## Conclusione: affrontare la cybersicurezza con fiducia
 
