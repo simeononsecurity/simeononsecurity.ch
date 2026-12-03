@@ -4320,7 +4320,26 @@ print('She said "Continue before saving"')
                 "インシデントレスポンスとサプライチェーン",
                 "ja",
             ),
-            ["incident response", "supply chain"],
+            ["incident response"],
+        )
+
+    def test_japanese_supply_chain_katakana_is_accepted_but_literal_english_blocks(self):
+        source = "Supply Chain Management includes traceable goods movement."
+        self.assertEqual(
+            copied_english_generic_terms(
+                source, "サプライチェーン管理では商品の流れを追跡します。", "ja"
+            ),
+            [],
+        )
+        self.assertEqual(
+            copied_english_generic_terms("supply chain", "supply chain", "ja"),
+            ["supply chain"],
+        )
+        self.assertEqual(
+            copied_english_generic_terms(
+                "incident response", "インシデントレスポンス", "ja"
+            ),
+            ["incident response"],
         )
 
 

@@ -127,7 +127,6 @@ TRANSLITERATED_GENERIC_ENGLISH_TERMS = {
     "hi": {"incident response": {"इंसिडेंट रिस्पॉन्स"}},
     "ja": {
         "incident response": {"インシデントレスポンス"},
-        "supply chain": {"サプライチェーン"},
     },
     "pa": {"incident response": {"ਇਨਸਿਡੈਂਟ ਰਿਸਪਾਂਸ"}},
 }
