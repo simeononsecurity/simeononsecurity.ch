@@ -1,7 +1,7 @@
 ---
 title: "NextDNS vs AdGuard vs Quad9 vs Cloudflare: DNS in 2026"
 date: 2023-08-30
-lastmod: 2026-11-15
+lastmod: 2026-12-03
 toc: true
 draft: false
 description: "Vergelijking uit 2026 van NextDNS, AdGuard DNS, Quad9, Cloudflare DNS en Pi-hole op beveiliging, privacy en prestaties."
@@ -105,7 +105,7 @@ ______
 - **Malwareblokkering in realtime**: blokkeert automatisch domeinen voor malware, phishing en botnet-command-and-controlservers.
 - **DNSSEC-validatie**: ingebouwde controle bewaakt de integriteit van DNS.
 - **Geen beleid voor IP-logging**: slaat geen persoonlijk identificeerbare gegevens op en volgt Zwitserse en EU-privacyregels.
-- **Privacy voor ECS (EDNS Client Subnet)**: stuurt geen subnetgegevens van clients naar gezaghebbende servers.
+- **Privacy voor ECS (EDNS Client Subnet, clientsubnet in EDNS)**: stuurt geen subnetgegevens van clients naar gezaghebbende servers.
 - **Meerdere diensten**: standaard 9.9.9.9, beveiligd met ECS 9.9.9.11 en onbeveiligd 9.9.9.10.
 - **Anycast-netwerk**: meer dan 150 serverlocaties wereldwijd.
 
@@ -178,7 +178,7 @@ ______
 - **Webinterface**: dashboard voor controle en configuratie.
 - **API-toegang**: programmacontrole voor automatisering en integraties.
 - **Regex-ondersteuning**: geavanceerde filtering met reguliere expressies.
-- **Meerdere upstream-DNS-opties**: stuur door naar elke resolver, zoals Cloudflare of Quad9.
+- **Meerdere DNS-resolvers als doorstuurdoel**: stuur door naar elke resolver, zoals Cloudflare of Quad9.
 
 ### Voordelen van Pi-hole
 
@@ -217,7 +217,7 @@ Prestaties zijn belangrijk voor DNS-resolvers. In 2026 bieden alle vijf diensten
 | **Quad9** | 13.1ms | 24ms | 150+ |
 | **Pi-hole** | Verschilt* | Verschilt* | N.v.t. |
 
-*De prestaties van Pi-hole hangen af van upstream-DNS en hardware.
+*De prestaties van Pi-hole hangen af van de DNS-resolver waarnaar het doorstuurt en de hardware.
 
 ### Welke is het snelst? Het oordeel voor 2026
 
@@ -356,7 +356,7 @@ Voor organisaties met **OPNsense**-firewalls is de keuze van een DNS-dienst bela
 - **NextDNS**: officiële OPNsense-plug-in beschikbaar.
 - **Cloudflare DNS**: native DoH- en DoT-ondersteuning.
 - **Quad9**: eenvoudige configuratie via forwarderinstellingen.
-- **Pi-hole**: kan upstream of downstream van OPNsense werken.
+- **Pi-hole**: kan vóór of achter OPNsense in de DNS-keten werken.
 - **AdGuard DNS**: werkt via standaard DNS-instellingen.
 
 Lees meer over OPNsense-beveiliging in onze [vergelijking van pfSense, Firewalla en OPNsense](https://simeononsecurity.com/articles/pfsense-vs-firewalla-network-security-comparison/).
@@ -373,7 +373,7 @@ Noteer vóór een wijziging aan router of apparaat de huidige resolver, DHCP-ins
 - DNS-over-HTTPS of DNS-over-TLS vanaf elk apparaattype.
 - Lokale namen voor printers, opslag en huisautomatisering.
 - Blokpagina's en fout-positieven bij werk- en bankwebsites.
-- Gedrag bij uitval van een upstreamresolver.
+- Gedrag bij uitval van een DNS-resolver waarnaar wordt doorgestuurd.
 - Of gast- en IoT-netwerken het bedoelde beleid krijgen.
 
 Gebruik de [servicedocumentatie van Quad9](https://docs.quad9.net/), [documentatie voor Cloudflare 1.1.1.1](https://developers.cloudflare.com/1.1.1.1/), [installatiehandleiding van AdGuard DNS](https://adguard-dns.io/public-dns.html) en [documentatie van Pi-hole](https://docs.pi-hole.net/) voor productspecifieke instellingen. Een wijziging op routerniveau geeft overal dezelfde dekking. Een profiel op apparaatniveau biedt fijnere controle. Kies de primaire route en leg de fallback vast om problemen te kunnen oplossen.
@@ -384,7 +384,7 @@ Gebruik de [servicedocumentatie van Quad9](https://docs.quad9.net/), [documentat
 
 **Het huidige beleid van Cloudflares publieke resolver** stelt dat bron-IP-gegevens niet op niet-vluchtige opslag worden bewaard, behalve bij beperkt bemonsterde pakketten. Afgekorte IP-gegevens worden na 25 uur verwijderd; resolverlogboeken worden binnen 25 uur verwijderd. Cloudflare stelt ook dat de standaardresolver 1.1.1.1 geen inhoud filtert. [Lees het beleid voor de publieke DNS-resolver](https://developers.cloudflare.com/1.1.1.1/privacy/public-dns-resolver/).
 
-**De Quad9-adressen hebben verschillend gedrag.** De aanbevolen dienst 9.9.9.9 blokkeert malware en valideert DNSSEC. 9.9.9.11 schakelt EDNS Client Subnet in. 9.9.9.10 blokkeert geen malware. Kies een adres op basis van beleid, niet van een algemene snelheidsclaim. [Bekijk de adressentabel van Quad9](https://quad9.net/service/service-addresses-and-features/).
+**De Quad9-adressen hebben verschillend gedrag.** De aanbevolen dienst 9.9.9.9 blokkeert malware en valideert DNSSEC. 9.9.9.11 schakelt ECS in. 9.9.9.10 blokkeert geen malware. Kies een adres op basis van beleid, niet van een algemene snelheidsclaim. [Bekijk de adressentabel van Quad9](https://quad9.net/service/service-addresses-and-features/).
 
 **Controleer de prijzen en limieten van NextDNS opnieuw.** De prijspagina noemt 300.000 query's per maand voor het gratis abonnement. Na het quotum blijven query's doorgaan als een klassieke DNS-dienst zonder blokkering. De pagina toont de huidige prijs in GBP; oudere dollarbedragen in dit artikel zijn historisch. [Controleer de actuele prijzen van NextDNS](https://nextdns.io/pricing).
 

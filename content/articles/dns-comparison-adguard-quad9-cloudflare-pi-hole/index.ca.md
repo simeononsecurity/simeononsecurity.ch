@@ -1,7 +1,7 @@
 ---
 title: "NextDNS vs AdGuard DNS vs Quad9 vs Cloudflare: DNS el 2026"
 date: 2023-08-30
-lastmod: 2026-11-15
+lastmod: 2026-12-03
 toc: true
 draft: false
 description: "Comparativa del 2026 de NextDNS, AdGuard DNS, Quad9, Cloudflare DNS i Pi-hole quant a seguretat, privadesa i rendiment."
@@ -105,7 +105,7 @@ ______
 - **Bloqueig de programari maliciós en temps real**: bloqueja automàticament dominis associats amb programari maliciós, pesca electrònica i servidors de comandament i control de botnets
 - **Validació DNSSEC**: validació integrada per garantir la integritat DNS
 - **Política sense registres**: no registra informació d'identificació personal i compleix les lleis suïsses i europees de privadesa
-- **Privadesa ECS (EDNS Client Subnet)**: no envia informació de la subxarxa del client als servidors autoritatius
+- **Privadesa ECS (EDNS Client Subnet, subxarxa de client EDNS)**: no envia informació de la subxarxa del client als servidors autoritatius
 - **Diverses opcions de servei**: estàndard (9.9.9.9), segur amb ECS (9.9.9.11) i sense protecció (9.9.9.10)
 - **Xarxa Anycast**: més de 150 ubicacions de servidors arreu del món
 
@@ -178,7 +178,7 @@ ______
 - **Interfície web**: tauler fàcil d'utilitzar per al monitoratge i la configuració
 - **Accés API**: control programàtic per a automatitzacions i integracions
 - **Suport d'expressions regulars**: filtratge avançat amb patrons regex
-- **Diverses opcions DNS upstream**: pot reenviar consultes a qualsevol resolutor, com Cloudflare o Quad9
+- **Diverses opcions de resolució DNS de destinació**: pot reenviar consultes a qualsevol resolutor, com Cloudflare o Quad9
 
 ### Avantatges de Pi-hole
 
@@ -217,7 +217,7 @@ El rendiment és important per als resolutors DNS. El 2026, els cinc serveis ofe
 | **Quad9** | 13.1ms | 24ms | 150+ |
 | **Pi-hole** | Variable* | Variable* | No aplicable |
 
-*El rendiment de Pi-hole depèn del DNS upstream i del maquinari.
+*El rendiment de Pi-hole depèn del resolutor DNS de destinació i del maquinari.
 
 ### Quin és el més ràpid? El veredicte del 2026
 
@@ -318,7 +318,7 @@ ______
 
 ### Millor rendiment
 
-**Guanyador: Cloudflare DNS **
+**Guanyador: Cloudflare DNS**
 - Resolutor global més ràpid
 - Infraestructura àmplia
 
@@ -373,7 +373,7 @@ Abans de canviar un encaminador o dispositiu, anota el resolutor actual, els par
 - DNS-over-HTTPS o DNS-over-TLS des de cada tipus de client
 - Noms locals utilitzats per impressores, emmagatzematge i domòtica
 - Pàgines de bloqueig i falsos positius en llocs de feina i banca
-- Comportament quan falla el servei upstream
+- Comportament quan falla el servei DNS de destinació
 - Si les xarxes de convidats i IoT reben la política prevista
 
 Consulta la [documentació de Quad9](https://docs.quad9.net/), la [documentació de Cloudflare 1.1.1.1](https://developers.cloudflare.com/1.1.1.1/), les [instruccions de configuració d'AdGuard DNS](https://adguard-dns.io/public-dns.html) i la [documentació de Pi-hole](https://docs.pi-hole.net/) per als paràmetres de cada producte. Un canvi a l'encaminador dona cobertura uniforme. Un perfil al dispositiu permet un control més fi. Tria una via principal i documenta l'alternativa per facilitar el diagnòstic.
@@ -384,7 +384,7 @@ Consulta la [documentació de Quad9](https://docs.quad9.net/), la [documentació
 
 **La política actual de Cloudflare per al resolutor públic** diu que les IP d'origen no es desen en emmagatzematge no volàtil, excepte alguns paquets mostrejats de manera limitada. Les dades IP truncades i els registres del resolutor s'eliminen en un termini de 25 hores. Cloudflare també diu que el servei estàndard 1.1.1.1 no filtra contingut. [Llegeix la política dels resolutors DNS públics](https://developers.cloudflare.com/1.1.1.1/privacy/public-dns-resolver/).
 
-**Les adreces del servei Quad9 tenen comportaments diferents.** El servei recomanat 9.9.9.9 bloqueja programari maliciós i valida DNSSEC. 9.9.9.11 activa EDNS Client Subnet. 9.9.9.10 no bloqueja programari maliciós. Tria l'adreça segons la política, no segons una afirmació general de velocitat. [Consulta la taula d'adreces de Quad9](https://quad9.net/service/service-addresses-and-features/).
+**Les adreces del servei Quad9 tenen comportaments diferents.** El servei recomanat 9.9.9.9 bloqueja programari maliciós i valida DNSSEC. 9.9.9.11 activa ECS. 9.9.9.10 no bloqueja programari maliciós. Tria l'adreça segons la política, no segons una afirmació general de velocitat. [Consulta la taula d'adreces de Quad9](https://quad9.net/service/service-addresses-and-features/).
 
 **Comprova els preus i límits actuals de NextDNS.** La pàgina de preus indica 300.000 consultes al mes en el pla gratuït. Quan s'arriba al límit, les consultes continuen com a DNS clàssic sense filtratge. El preu actual del pla de pagament apareix en GBP, així que les xifres antigues en dòlars són històriques. [Consulta els preus actuals de NextDNS](https://nextdns.io/pricing).
 

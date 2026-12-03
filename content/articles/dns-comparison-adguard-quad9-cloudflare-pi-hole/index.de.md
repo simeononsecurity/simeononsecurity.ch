@@ -1,7 +1,7 @@
 ---
 title: "NextDNS vs AdGuard DNS vs Quad9 vs Cloudflare DNS vs Pi-hole: Der ultimative DNS-Sicherheitsvergleich 2026"
 date: 2023-08-30
-lastmod: 2026-11-15
+lastmod: 2026-12-03
 toc: true
 draft: false
 description: "Umfassender Vergleich von NextDNS, AdGuard DNS, Quad9, Cloudflare DNS und Pi-hole für Sicherheit, Datenschutz und Leistung im Jahr 2026. Finden Sie den besten DNS-Resolver für Ihre Bedürfnisse."
@@ -105,7 +105,7 @@ ______
 - **Echtzeit-Malware-Blockierung**: Blockiert automatisch Domains, die mit Malware, Phishing und Botnet-C&C-Servern verbunden sind
 - **DNSSEC-Validierung**: Eingebaute Validierung gewährleistet DNS-Integrität
 - **No-Logging-Richtlinie**: Protokolliert keine personenbezogenen Daten; entspricht dem Schweizer und EU-Datenschutzrecht
-- **ECS-Datenschutz (EDNS Client Subnet)**: Sendet keine Client-Subnetzinformationen an autoritative Server
+- **ECS-Datenschutz (EDNS Client Subnet, EDNS-Client-Subnetz)**: Sendet keine Client-Subnetzinformationen an autoritative Server
 - **Mehrere Dienstoptionen**: Standard (9.9.9.9), gesichert mit ECS (9.9.9.11), ungesichert (9.9.9.10)
 - **Anycast-Netzwerk**: Über 150 Serverstandorte weltweit
 
@@ -178,7 +178,7 @@ ______
 - **Web-Oberfläche**: Benutzerfreundliches Dashboard zur Überwachung und Konfiguration
 - **API-Zugang**: Programmatische Steuerung für Automatisierung und Integrationen
 - **Regulärer Ausdrucks-Unterstützung**: Erweiterte Filterung mit Regex-Mustern
-- **Mehrere Upstream-DNS-Optionen**: Kann an jeden DNS-Resolver weiterleiten (Cloudflare, Quad9 usw.)
+- **Mehrere DNS-Resolver als Weiterleitungsziele**: Kann an jeden DNS-Resolver weiterleiten (Cloudflare, Quad9 usw.)
 
 ### Vorteile von Pi-hole
 
@@ -217,7 +217,7 @@ Leistung ist entscheidend für DNS-Resolver. Im Jahr 2026 bieten alle fünf Dien
 | **Quad9** | 13.1ms | 24 ms | 150+ |
 | **Pi-hole** | Variiert* | Variiert* | Nicht zutreffend |
 
-*Pi-hole-Leistung hängt vom Upstream-DNS und der Hardware ab
+*Die Leistung von Pi-hole hängt vom Ziel-DNS-Resolver und der Hardware ab
 
 ### Was ist am schnellsten? Das Urteil für 2026
 
@@ -373,7 +373,7 @@ Notieren Sie vor einer Änderung am Router oder Gerät den aktuellen Resolver, d
 - DNS-over-HTTPS oder DNS-over-TLS für jeden Clienttyp
 - lokale Namen für Drucker, Speicher und Heimautomatisierung
 - Sperrseiten und Fehlalarme bei Arbeits- und Banking-Websites
-- das Verhalten bei einem Ausfall des Upstream-Dienstes
+- das Verhalten bei einem Ausfall des Ziel-DNS-Dienstes
 - ob Gast- und IoT-Netzwerke die vorgesehene Richtlinie erhalten
 
 Nutzen Sie die [Quad9-Dokumentation](https://docs.quad9.net/), die [Cloudflare-1.1.1.1-Dokumentation](https://developers.cloudflare.com/1.1.1.1/), die [Einrichtungshinweise für AdGuard DNS](https://adguard-dns.io/public-dns.html) und die [Pi-hole-Dokumentation](https://docs.pi-hole.net/) für produktspezifische Einstellungen. Eine Änderung am Router gilt einheitlich für das Netzwerk. Ein Geräteprofil bietet feinere Kontrolle. Legen Sie einen primären Weg fest und dokumentieren Sie den Ausweichweg für die Fehlersuche.
@@ -384,7 +384,7 @@ Nutzen Sie die [Quad9-Dokumentation](https://docs.quad9.net/), die [Cloudflare-1
 
 **Die aktuelle Richtlinie von Cloudflare für öffentliche Resolver** besagt, dass Quell-IP-Adressen nicht dauerhaft gespeichert werden, abgesehen von begrenzten Stichprobenpaketen. Gekürzte IP-Daten und Resolver-Protokolle werden innerhalb von 25 Stunden gelöscht. Laut Cloudflare filtert das reguläre 1.1.1.1 außerdem keine Inhalte. [Lesen Sie die Richtlinie für öffentliche DNS-Resolver](https://developers.cloudflare.com/1.1.1.1/privacy/public-dns-resolver/).
 
-**Die Quad9-Dienstadressen verhalten sich unterschiedlich.** Der empfohlene Dienst 9.9.9.9 blockiert Malware und validiert DNSSEC. 9.9.9.11 aktiviert EDNS Client Subnet. 9.9.9.10 blockiert keine Malware. Wählen Sie die Adresse nach der Richtlinie und nicht aufgrund einer allgemeinen Geschwindigkeitsangabe. [Prüfen Sie die Adresstabelle von Quad9](https://quad9.net/service/service-addresses-and-features/).
+**Die Quad9-Dienstadressen verhalten sich unterschiedlich.** Der empfohlene Dienst 9.9.9.9 blockiert Malware und validiert DNSSEC. 9.9.9.11 aktiviert ECS. 9.9.9.10 blockiert keine Malware. Wählen Sie die Adresse nach der Richtlinie und nicht aufgrund einer allgemeinen Geschwindigkeitsangabe. [Prüfen Sie die Adresstabelle von Quad9](https://quad9.net/service/service-addresses-and-features/).
 
 **Prüfen Sie die aktuellen Preise und Limits von NextDNS.** Die Preisseite nennt 300.000 Anfragen pro Monat im kostenlosen Tarif. Nach Erreichen des Limits werden Anfragen als klassischer DNS-Dienst ohne Filterung weitergeleitet. Der aktuelle Preis des kostenpflichtigen Tarifs ist in GBP angegeben, ältere Dollarangaben im Artikel sind daher historisch. [Aktuelle NextDNS-Preise ansehen](https://nextdns.io/pricing).
 

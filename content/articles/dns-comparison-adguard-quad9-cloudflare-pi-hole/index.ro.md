@@ -1,7 +1,7 @@
 ---
 title: "NextDNS vs AdGuard vs Quad9 vs Cloudflare: DNS în 2026"
 date: 2023-08-30
-lastmod: 2026-11-15
+lastmod: 2026-12-03
 toc: true
 draft: false
 description: "Comparație din 2026 între NextDNS, AdGuard DNS, Quad9, Cloudflare DNS și Pi-hole privind securitatea, confidențialitatea și performanța."
@@ -105,7 +105,7 @@ ______
 - **Blocarea malware în timp real**: blochează automat domenii asociate cu malware, phishing și servere de comandă și control pentru botneturi
 - **Validare DNSSEC**: validarea integrată protejează integritatea DNS
 - **Politică fără jurnale**: nu înregistrează informații de identificare personală și respectă legile elvețiene și europene privind confidențialitatea
-- **Confidențialitate ECS (EDNS Client Subnet)**: nu trimite informațiile despre subrețeaua clientului către serverele autoritare
+- **Confidențialitate ECS (EDNS Client Subnet, subrețeaua clientului pentru EDNS)**: nu trimite informațiile despre subrețeaua clientului către serverele autoritare
 - **Opțiuni multiple de serviciu**: standard (9.9.9.9), securizat cu ECS (9.9.9.11) și nesecurizat (9.9.9.10)
 - **Rețea Anycast**: peste 150 de locații de servere la nivel global
 
@@ -178,7 +178,7 @@ ______
 - **Interfață web**: panou ușor de utilizat pentru monitorizare și configurare
 - **Acces API**: control programatic pentru automatizări și integrări
 - **Suport pentru expresii regulate**: filtrare avansată cu tipare regex
-- **Mai multe opțiuni DNS upstream**: poate redirecționa către orice resolver, precum Cloudflare sau Quad9
+- **Mai multe opțiuni de servere DNS de destinație**: poate redirecționa către orice rezolvator DNS, precum Cloudflare sau Quad9
 
 ### Avantajele Pi-hole
 
@@ -217,7 +217,7 @@ Performanța contează pentru resolvere DNS. În 2026, toate cele cinci servicii
 | **Quad9** | 13.1ms | 24ms | 150+ |
 | **Pi-hole** | Variază* | Variază* | Nu se aplică |
 
-*Performanța Pi-hole depinde de DNS-ul upstream și de hardware.
+*Performanța Pi-hole depinde de serverul DNS de destinație și de hardware.
 
 ### Care este cel mai rapid? Verdictul pentru 2026
 
@@ -318,7 +318,7 @@ ______
 
 ### Cea mai bună performanță
 
-**Câștigător: Cloudflare DNS **
+**Câștigător: Cloudflare DNS**
 - Cel mai rapid resolver global
 - Infrastructură extinsă
 
@@ -373,7 +373,7 @@ Filtrarea DNS și transportul criptat rezolvă probleme diferite. Un resolver pr
 - DNS-over-HTTPS sau DNS-over-TLS pentru fiecare tip de client
 - Numele locale folosite de imprimante, stocare și automatizarea casei
 - Pagini de blocare și rezultate fals pozitive pentru site-urile de serviciu și bancare
-- Comportamentul când serviciul upstream nu este disponibil
+- Comportamentul când serverul DNS de destinație nu este disponibil
 - Dacă rețelele de oaspeți și IoT primesc politica dorită
 
 Consultă [documentația Quad9](https://docs.quad9.net/), [documentația Cloudflare 1.1.1.1](https://developers.cloudflare.com/1.1.1.1/), [instrucțiunile de configurare AdGuard DNS](https://adguard-dns.io/public-dns.html) și [documentația Pi-hole](https://docs.pi-hole.net/) pentru setările fiecărui produs. O modificare a routerului oferă acoperire uniformă. Un profil pe dispozitiv oferă control mai fin. Alege metoda principală și notează alternativa pentru depanare.
@@ -384,7 +384,7 @@ Consultă [documentația Quad9](https://docs.quad9.net/), [documentația Cloudfl
 
 **Politica actuală Cloudflare pentru resolverul public** spune că IP-ul sursă nu este stocat în memorie nevolatilă, cu excepția unui număr limitat de pachete eșantionate. Datele IP trunchiate și jurnalele resolverului se șterg în cel mult 25 de ore. Cloudflare mai precizează că 1.1.1.1 standard nu filtrează conținutul. [Citește politica resolverului DNS public](https://developers.cloudflare.com/1.1.1.1/privacy/public-dns-resolver/).
 
-**Adresele serviciului Quad9 au comportamente diferite.** Serviciul recomandat 9.9.9.9 blochează malware și validează DNSSEC. 9.9.9.11 activează EDNS Client Subnet. 9.9.9.10 nu blochează malware. Alege adresa potrivită politicii, nu unei afirmații generale despre viteză. [Consultă tabelul adreselor Quad9](https://quad9.net/service/service-addresses-and-features/).
+**Adresele serviciului Quad9 au comportamente diferite.** Serviciul recomandat 9.9.9.9 blochează malware și validează DNSSEC. 9.9.9.11 activează ECS. 9.9.9.10 nu blochează malware. Alege adresa potrivită politicii, nu unei afirmații generale despre viteză. [Consultă tabelul adreselor Quad9](https://quad9.net/service/service-addresses-and-features/).
 
 **Verifică prețurile și limitele actuale NextDNS.** Pagina de prețuri indică 300.000 de interogări pe lună pentru planul gratuit. După depășirea cotei, interogările continuă ca serviciu DNS clasic, fără blocare. Prețul curent al planului plătit este afișat în GBP, așa că valorile vechi în dolari sunt istorice. [Verifică prețurile actuale NextDNS](https://nextdns.io/pricing).
 
