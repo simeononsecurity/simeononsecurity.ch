@@ -1,7 +1,7 @@
 ---
 title: "Prova l’aïllament de convidats i IoT en una xarxa Wi-Fi de malla"
 date: 2026-10-11
-lastmod: 2026-11-12
+lastmod: 2026-12-02
 toc: true
 draft: false
 description: "Comprova si les xarxes de convidats i IoT de la teva Wi-Fi de malla bloquegen l’accés als dispositius de casa. Prova cada xarxa amb un servei actiu i registra’n els límits."
@@ -53,8 +53,8 @@ Busca la funció que controla el límit que vols provar. Els noms dels menús i 
 
 | Paràmetre de malla | Què cal comprovar |
 |---|---|
-| **Xarxa de convidats TP-Link Deco** | El [mode encaminador aïlla convidats de la xarxa principal](https://www.tp-link.com/us/support/faq/1460/). En mode punt d’accés, comprova **Allow Local Access**. |
-| **Perfil de convidats ASUS** | [Access Intranet](https://www.asus.com/uk/support/faq/1009857/) controla l’accés a la xarxa principal en perfils compatibles. |
+| **Xarxa de convidats TP-Link Deco** | El [mode encaminador aïlla convidats de la xarxa principal](https://www.tp-link.com/us/support/faq/1460/). En mode punt d’accés, comprova **Allow Local Access** (Permet l’accés local). |
+| **Perfil de convidats ASUS** | [Access Intranet](https://www.asus.com/uk/support/faq/1009857/) (accés a la xarxa principal) controla l’accés a la xarxa principal en perfils compatibles. |
 | **Wi-Fi de convidats Google Nest** | Revisa la llista de [dispositius compartits](https://support.google.com/googlehome/answer/6327302?hl=en) abans d’esperar que una impressora o pantalla quedi oculta. |
 | **Xarxa IoT o aïllament de dispositius** | Comprova si el producte ofereix un control d’aïllament separat. Un nom de Wi-Fi IoT no defineix la regla d’accés. |
 
@@ -98,7 +98,7 @@ Un **ping** fallit no resol la qüestió TCP. El tallafoc d’un host pot bloque
 
 ## Corregeix i registra el resultat
 
-Canvia un sol control cada vegada. En un Deco en mode punt d’accés, revisa **Allow Local Access**. En un perfil de convidats ASUS, revisa **Access Intranet**. A Google Nest Wifi, elimina un element no previst de **Shared devices**. Si necessites control local de la llar intel·ligent, decideix quin dispositiu ha d’accedir a quin servei abans d’afegir una excepció. Una **VLAN** és una xarxa lògica transportada sobre maquinari compartit. El [pla de segmentació VLAN](/articles/homelab-vlan-segmentation-plan/) del lloc tracta les xarxes gestionades quan una malla de consum no ofereix la regla d’accés necessària.
+Canvia un sol control cada vegada. En un Deco en mode punt d’accés, revisa **Allow Local Access** (Permet l’accés local). En un perfil de convidats ASUS, revisa **Access Intranet** (accés a la xarxa principal). A Google Nest Wifi, elimina un element no previst de **Shared devices** (dispositius compartits). Si necessites control local de la llar intel·ligent, decideix quin dispositiu ha d’accedir a quin servei abans d’afegir una excepció. Una **VLAN** és una xarxa lògica transportada sobre maquinari compartit. El [pla de segmentació VLAN](/articles/homelab-vlan-segmentation-plan/) del lloc tracta les xarxes gestionades quan una malla de consum no ofereix la regla d’accés necessària.
 
 Registra el model de malla, el microprogramari, el mode, el node, el nom Wi-Fi, el dispositiu d’origen, el servei de destinació, la família d’adreces, el resultat previst i l’obtingut, i l’únic canvi efectuat. No publiquis adreces privades ni contrasenyes de xarxa. Repeteix les proves després d’actualitzar el microprogramari, canviar de node o passar entre els modes encaminador i punt d’accés.
 

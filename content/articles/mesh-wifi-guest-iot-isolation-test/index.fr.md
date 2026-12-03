@@ -1,7 +1,7 @@
 ---
 title: "Tester l’isolation des réseaux invité et IoT sur un réseau Wi-Fi maillé"
 date: 2026-10-11
-lastmod: 2026-11-12
+lastmod: 2026-12-02
 toc: true
 draft: false
 description: "Vérifiez si les réseaux invité et IoT de votre Wi-Fi maillé bloquent l’accès à vos appareils domestiques. Testez chaque réseau avec un service disponible et consignez les limites."
@@ -53,8 +53,8 @@ Repérez la fonction qui contrôle la frontière à tester. Les noms et la dispo
 
 | Paramètre du système maillé | Élément à vérifier |
 |---|---|
-| **Réseau invité TP-Link Deco** | Le [mode routeur isole le réseau invité du réseau principal](https://www.tp-link.com/us/support/faq/1460/). En mode point d’accès, vérifiez **Allow Local Access**. |
-| **Profil invité ASUS** | [Access Intranet](https://www.asus.com/uk/support/faq/1009857/) contrôle l’accès au réseau principal dans les profils compatibles. |
+| **Réseau invité TP-Link Deco** | Le [mode routeur isole le réseau invité du réseau principal](https://www.tp-link.com/us/support/faq/1460/). En mode point d’accès, vérifiez **Allow Local Access** (Autoriser l’accès local). |
+| **Profil invité ASUS** | [Access Intranet](https://www.asus.com/uk/support/faq/1009857/) (accès au réseau principal) contrôle l’accès au réseau principal dans les profils compatibles. |
 | **Wi-Fi invité Google Nest** | Vérifiez la liste des [appareils partagés](https://support.google.com/googlehome/answer/6327302?hl=en) avant de supposer qu’une imprimante ou un écran est masqué. |
 | **Réseau IoT ou isolation des appareils** | Vérifiez si le produit offre un contrôle d’isolation distinct. Un nom Wi-Fi IoT ne définit pas à lui seul la règle d’accès. |
 
@@ -98,7 +98,7 @@ Un **ping** en échec ne répond pas à la question TCP. Le pare-feu d’un hôt
 
 ## Corriger et consigner le résultat
 
-Ne modifiez qu’un contrôle à la fois. Sur un Deco en mode point d’accès, vérifiez **Allow Local Access**. Sur un profil invité ASUS, vérifiez **Access Intranet**. Sur Google Nest Wifi, retirez tout élément inattendu de **Shared devices**. Si vous avez besoin du contrôle local de la maison connectée, décidez quels appareils doivent accéder à quels services avant d’ajouter une exception. Un **VLAN** est un réseau logique transporté par du matériel partagé. Le [plan de segmentation VLAN](/articles/homelab-vlan-segmentation-plan/) du site décrit un réseau administré si un système maillé grand public ne propose pas la règle d’accès nécessaire.
+Ne modifiez qu’un contrôle à la fois. Sur un Deco en mode point d’accès, vérifiez **Allow Local Access** (Autoriser l’accès local). Sur un profil invité ASUS, vérifiez **Access Intranet** (accès au réseau principal). Sur Google Nest Wifi, retirez tout élément inattendu de **Shared devices** (appareils partagés). Si vous avez besoin du contrôle local de la maison connectée, décidez quels appareils doivent accéder à quels services avant d’ajouter une exception. Un **VLAN** est un réseau logique transporté par du matériel partagé. Le [plan de segmentation VLAN](/articles/homelab-vlan-segmentation-plan/) du site décrit un réseau administré si un système maillé grand public ne propose pas la règle d’accès nécessaire.
 
 Consignez le modèle maillé, le micrologiciel, le mode, le nœud, le nom Wi-Fi, l’appareil source, le service cible, la famille d’adresses, le résultat attendu, le résultat réel et le seul changement effectué. Ne publiez pas d’adresses privées ni de mots de passe réseau. Répétez les mêmes tests après une mise à jour du micrologiciel, un changement de nœud ou le passage du mode routeur au mode point d’accès, ou inversement.
 

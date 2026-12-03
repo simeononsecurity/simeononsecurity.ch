@@ -1,7 +1,7 @@
 ---
 title: "Prueba el aislamiento de invitados e IoT en una red Wi-Fi en malla"
 date: 2026-10-11
-lastmod: 2026-11-12
+lastmod: 2026-12-02
 toc: true
 draft: false
 description: "Comprueba si las redes de invitados e IoT de tu sistema Wi-Fi en malla bloquean el acceso a tus dispositivos domésticos. Prueba cada red con un servicio activo y registra los límites."
@@ -53,8 +53,8 @@ Busca la función que controla el límite que quieres probar. Los nombres y la d
 
 | Configuración de malla | Qué verificar |
 |---|---|
-| **Red de invitados TP-Link Deco** | El [modo router aísla la red de invitados de la principal](https://www.tp-link.com/us/support/faq/1460/). En modo punto de acceso, revisa **Allow Local Access**. |
-| **Perfil de invitados ASUS** | [Access Intranet](https://www.asus.com/uk/support/faq/1009857/) controla el acceso a la red principal en los perfiles compatibles. |
+| **Red de invitados TP-Link Deco** | El [modo router aísla la red de invitados de la principal](https://www.tp-link.com/us/support/faq/1460/). En modo punto de acceso, revisa **Allow Local Access** (Permitir acceso local). |
+| **Perfil de invitados ASUS** | [Access Intranet](https://www.asus.com/uk/support/faq/1009857/) (acceso a la red principal) controla el acceso a la red principal en los perfiles compatibles. |
 | **Wi-Fi de invitados Google Nest** | Revisa la lista de [dispositivos compartidos](https://support.google.com/googlehome/answer/6327302?hl=en) antes de esperar que una impresora o pantalla quede oculta. |
 | **Red IoT o aislamiento de dispositivos** | Comprueba si el producto ofrece un control de aislamiento independiente. Un nombre de Wi-Fi IoT no establece por sí solo una regla de acceso. |
 
@@ -98,7 +98,7 @@ Un **ping** fallido no resuelve la pregunta sobre TCP. El firewall de un host po
 
 ## Corrige y registra el resultado
 
-Cambia un solo control cada vez. En un Deco en modo punto de acceso, revisa **Allow Local Access**. En un perfil de invitados ASUS, revisa **Access Intranet**. En Google Nest Wifi, quita cualquier elemento no previsto de **Shared devices**. Si necesitas control local del hogar inteligente, decide qué dispositivo debe acceder a qué servicio antes de añadir una excepción. Una **VLAN** es una red lógica que se transporta sobre hardware compartido. El [plan de segmentación VLAN](/articles/homelab-vlan-segmentation-plan/) del sitio explica las redes administradas cuando una malla de consumo no ofrece la regla de acceso necesaria.
+Cambia un solo control cada vez. En un Deco en modo punto de acceso, revisa **Allow Local Access** (Permitir acceso local). En un perfil de invitados ASUS, revisa **Access Intranet** (acceso a la red principal). En Google Nest Wifi, quita cualquier elemento no previsto de **Shared devices** (dispositivos compartidos). Si necesitas control local del hogar inteligente, decide qué dispositivo debe acceder a qué servicio antes de añadir una excepción. Una **VLAN** es una red lógica que se transporta sobre hardware compartido. El [plan de segmentación VLAN](/articles/homelab-vlan-segmentation-plan/) del sitio explica las redes administradas cuando una malla de consumo no ofrece la regla de acceso necesaria.
 
 Registra el modelo de malla, firmware, modo de funcionamiento, nodo, nombre de Wi-Fi, dispositivo de origen, servicio de destino, familia de direcciones, resultado esperado, resultado real y el único cambio realizado. No publiques direcciones privadas ni contraseñas de red. Repite las mismas pruebas después de actualizar el firmware, cambiar nodos o alternar entre los modos router y punto de acceso.
 

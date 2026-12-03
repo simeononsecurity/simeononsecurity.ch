@@ -1,7 +1,7 @@
 ---
 title: "Testowanie izolacji sieci gościnnej i IoT w sieci Wi-Fi mesh"
 date: 2026-10-11
-lastmod: 2026-11-12
+lastmod: 2026-12-02
 toc: true
 draft: false
 description: "Sprawdź, czy sieci gościnna i IoT w systemie Wi-Fi mesh blokują dostęp do domowych urządzeń. Przetestuj każdą sieć przy użyciu działającej usługi i zapisz ograniczenia."
@@ -53,8 +53,8 @@ Znajdź funkcję, która kontroluje testowaną granicę. Nazwy menu i dostępno�
 
 | Ustawienie mesh | Co sprawdzić |
 |---|---|
-| **Sieć gościnna TP-Link Deco** | [Tryb routera izoluje sieć gościnną od głównej](https://www.tp-link.com/us/support/faq/1460/). W trybie punktu dostępowego sprawdź **Allow Local Access**. |
-| **Profil gościnny ASUS** | [Access Intranet](https://www.asus.com/uk/support/faq/1009857/) kontroluje dostęp do sieci głównej w obsługiwanych profilach. |
+| **Sieć gościnna TP-Link Deco** | [Tryb routera izoluje sieć gościnną od głównej](https://www.tp-link.com/us/support/faq/1460/). W trybie punktu dostępowego sprawdź **Allow Local Access** (Zezwalaj na dostęp lokalny). |
+| **Profil gościnny ASUS** | [Access Intranet](https://www.asus.com/uk/support/faq/1009857/) (dostęp do sieci głównej) kontroluje dostęp do sieci głównej w obsługiwanych profilach. |
 | **Gościnna sieć Wi-Fi Google Nest** | Sprawdź listę [udostępnionych urządzeń](https://support.google.com/googlehome/answer/6327302?hl=en), zanim uznasz, że drukarka lub ekran są ukryte. |
 | **Sieć IoT lub izolacja urządzeń** | Sprawdź, czy produkt udostępnia osobne ustawienie izolacji. Sama nazwa Wi-Fi IoT nie określa reguły dostępu. |
 
@@ -98,7 +98,7 @@ Nieudany **ping** nie rozstrzyga kwestii TCP. Zapora hosta może blokować ping,
 
 ## Popraw i zapisz wynik
 
-Zmieniaj po jednej kontroli naraz. W Deco działającym w trybie punktu dostępowego sprawdź **Allow Local Access**. W profilu gościnnym ASUS sprawdź **Access Intranet**. W Google Nest Wifi usuń niezamierzoną pozycję z **Shared devices**. Jeśli potrzebujesz lokalnego sterowania inteligentnym domem, przed dodaniem wyjątku zdecyduj, które urządzenie ma uzyskiwać dostęp do której usługi. **VLAN** to logiczna sieć przenoszona przez współdzielony sprzęt. [Plan segmentacji VLAN](/articles/homelab-vlan-segmentation-plan/) opisuje zarządzaną sieć na wypadek, gdy konsumencki system mesh nie oferuje potrzebnej reguły dostępu.
+Zmieniaj po jednej kontroli naraz. W Deco działającym w trybie punktu dostępowego sprawdź **Allow Local Access** (Zezwalaj na dostęp lokalny). W profilu gościnnym ASUS sprawdź **Access Intranet** (dostęp do sieci głównej). W Google Nest Wifi usuń niezamierzoną pozycję z **Shared devices** (udostępnione urządzenia). Jeśli potrzebujesz lokalnego sterowania inteligentnym domem, przed dodaniem wyjątku zdecyduj, które urządzenie ma uzyskiwać dostęp do której usługi. **VLAN** to logiczna sieć przenoszona przez współdzielony sprzęt. [Plan segmentacji VLAN](/articles/homelab-vlan-segmentation-plan/) opisuje zarządzaną sieć na wypadek, gdy konsumencki system mesh nie oferuje potrzebnej reguły dostępu.
 
 Zapisz model mesh, firmware, tryb pracy, węzeł, nazwę Wi-Fi, urządzenie źródłowe, usługę docelową, rodzinę adresów, oczekiwany i rzeczywisty wynik oraz jedyną wprowadzoną zmianę. Nie publikuj prywatnych adresów ani haseł sieciowych. Powtórz te same testy po aktualizacji firmware, zmianie węzła lub przełączeniu między trybem routera i punktu dostępowego.
 

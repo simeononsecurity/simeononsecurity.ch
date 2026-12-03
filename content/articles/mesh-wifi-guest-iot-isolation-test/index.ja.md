@@ -53,8 +53,8 @@ Wi-Fi名を分けても、どの機器同士が通信できるかは分かりま
 
 | メッシュ設定 | 確認内容 |
 |---|---|
-| **TP-Link Decoのゲストネットワーク** | [ルーターモードではゲストをメインから分離します](https://www.tp-link.com/us/support/faq/1460/)。アクセスポイントモードでは **Allow Local Access** を確認します。 |
-| **ASUSのゲストプロファイル** | 対応プロファイルでは [Access Intranet](https://www.asus.com/uk/support/faq/1009857/) がメインネットワークへのアクセスを制御します。 |
+| **TP-Link Decoのゲストネットワーク** | [ルーターモードではゲストをメインから分離します](https://www.tp-link.com/us/support/faq/1460/)。アクセスポイントモードでは **Allow Local Access**（ローカルアクセスを許可）を確認します。 |
+| **ASUSのゲストプロファイル** | 対応プロファイルでは [Access Intranet](https://www.asus.com/uk/support/faq/1009857/)（メインネットワークへのアクセス）がメインネットワークへのアクセスを制御します。 |
 | **Google NestのゲストWi-Fi** | プリンターやディスプレイを隠す想定なら、先に[共有デバイス](https://support.google.com/googlehome/answer/6327302?hl=en)の一覧を確認します。 |
 | **IoTネットワークまたはデバイス分離** | 製品に個別の分離設定があるか確認します。IoT用Wi-Fi名だけではアクセスルールは決まりません。 |
 
@@ -98,7 +98,7 @@ Microsoftの[Test-NetConnectionの説明](https://learn.microsoft.com/powershell
 
 ## 修正して結果を記録する
 
-一度に変更する制御は1つにします。アクセスポイントモードのDecoでは **Allow Local Access** を確認します。ASUSのゲストプロファイルでは **Access Intranet** を確認します。Google Nest Wifiでは意図しない項目を **Shared devices** から削除します。スマートホームのローカル制御が必要なら、例外を追加する前に、どの機器がどのサービスへ接続する必要があるか決めます。**VLAN**は共有ハードウェア上に構成する論理ネットワークです。一般向けメッシュに必要なアクセスルールがない場合は、サイトの[VLANセグメント化計画](/articles/homelab-vlan-segmentation-plan/)を参照してください。
+一度に変更する制御は1つにします。アクセスポイントモードのDecoでは **Allow Local Access**（ローカルアクセスを許可）を確認します。ASUSのゲストプロファイルでは **Access Intranet**（メインネットワークへのアクセス）を確認します。Google Nest Wifiでは意図しない項目を **Shared devices**（共有デバイス）から削除します。スマートホームのローカル制御が必要なら、例外を追加する前に、どの機器がどのサービスへ接続する必要があるか決めます。**VLAN**は共有ハードウェア上に構成する論理ネットワークです。一般向けメッシュに必要なアクセスルールがない場合は、サイトの[VLANセグメント化計画](/articles/homelab-vlan-segmentation-plan/)を参照してください。
 
 メッシュのモデル、ファームウェア、動作モード、ノード、Wi-Fi名、送信元機器、接続先サービス、アドレスファミリー、期待結果、実際の結果、変更した設定1つを記録します。プライベートアドレスやネットワークパスワードは公開しないでください。ファームウェア更新、ノード変更、ルーターモードとアクセスポイントモードの切り替え後に、同じテストを繰り返します。
 

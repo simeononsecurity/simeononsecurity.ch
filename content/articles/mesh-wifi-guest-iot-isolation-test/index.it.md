@@ -1,7 +1,7 @@
 ---
 title: "Verifica l’isolamento di ospiti e dispositivi IoT su una rete Wi-Fi mesh"
 date: 2026-10-11
-lastmod: 2026-11-12
+lastmod: 2026-12-02
 toc: true
 draft: false
 description: "Verifica se le reti ospiti e IoT del tuo Wi-Fi mesh bloccano l’accesso ai dispositivi domestici. Prova ogni rete con un servizio funzionante e registra i limiti."
@@ -53,8 +53,8 @@ Individua la funzione che controlla il confine da provare. I nomi dei menu e la 
 
 | Impostazione mesh | Che cosa verificare |
 |---|---|
-| **Rete ospiti TP-Link Deco** | La [modalità router isola gli ospiti dalla rete principale](https://www.tp-link.com/us/support/faq/1460/). In modalità access point, controlla **Allow Local Access**. |
-| **Profilo ospiti ASUS** | [Access Intranet](https://www.asus.com/uk/support/faq/1009857/) controlla l’accesso alla rete principale nei profili supportati. |
+| **Rete ospiti TP-Link Deco** | La [modalità router isola gli ospiti dalla rete principale](https://www.tp-link.com/us/support/faq/1460/). In modalità access point, controlla **Allow Local Access** (Consenti l’accesso locale). |
+| **Profilo ospiti ASUS** | [Access Intranet](https://www.asus.com/uk/support/faq/1009857/) (accesso alla rete principale) controlla l’accesso alla rete principale nei profili supportati. |
 | **Wi-Fi ospiti Google Nest** | Controlla l’elenco dei [dispositivi condivisi](https://support.google.com/googlehome/answer/6327302?hl=en) prima di aspettarti che una stampante o uno schermo siano nascosti. |
 | **Rete IoT o isolamento dispositivi** | Verifica se il prodotto offre un controllo di isolamento separato. Un nome Wi-Fi IoT da solo non definisce la regola di accesso. |
 
@@ -98,7 +98,7 @@ Un **ping** fallito non risponde alla domanda TCP. Il firewall di un host potreb
 
 ## Correggi e registra il risultato
 
-Modifica un solo controllo alla volta. Su Deco in modalità access point, controlla **Allow Local Access**. Su un profilo ospiti ASUS, controlla **Access Intranet**. Su Google Nest Wifi, rimuovi un elemento non previsto da **Shared devices**. Se ti serve il controllo locale della casa intelligente, decidi quale dispositivo deve raggiungere quale servizio prima di aggiungere un’eccezione. Una **VLAN** è una rete logica trasportata su hardware condiviso. Il [piano di segmentazione VLAN](/articles/homelab-vlan-segmentation-plan/) del sito descrive una rete gestita quando un mesh consumer non offre la regola di accesso necessaria.
+Modifica un solo controllo alla volta. Su Deco in modalità access point, controlla **Allow Local Access** (Consenti l’accesso locale). Su un profilo ospiti ASUS, controlla **Access Intranet** (accesso alla rete principale). Su Google Nest Wifi, rimuovi un elemento non previsto da **Shared devices** (dispositivi condivisi). Se ti serve il controllo locale della casa intelligente, decidi quale dispositivo deve raggiungere quale servizio prima di aggiungere un’eccezione. Una **VLAN** è una rete logica trasportata su hardware condiviso. Il [piano di segmentazione VLAN](/articles/homelab-vlan-segmentation-plan/) del sito descrive una rete gestita quando un mesh consumer non offre la regola di accesso necessaria.
 
 Registra modello mesh, firmware, modalità operativa, nodo, nome Wi-Fi, dispositivo di origine, servizio di destinazione, famiglia di indirizzi, risultato previsto, risultato effettivo e singola modifica effettuata. Non pubblicare indirizzi privati o password di rete. Ripeti le stesse prove dopo aggiornamenti firmware, cambi di nodo o passaggi tra modalità router e access point.
 
