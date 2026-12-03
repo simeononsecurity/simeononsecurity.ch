@@ -3187,6 +3187,34 @@ class FencedProseTests(unittest.TestCase):
         self.assertEqual(translated_findings, [])
         self.assertEqual(len(fallback_findings), 1)
 
+    def test_privacy_loanword_in_italian_and_dutch_internal_links(self):
+        slug = "safe-social-media-practices-and-protecting-your-privacy-online"
+        url = f"/articles/{slug}/"
+        source = f"[Social Media Privacy]({url})"
+        source_with_guide = f"[Social Media Privacy Guide]({url})"
+        labels = {
+            "it": ("Privacy sui social media", "Proteggere la privacy online"),
+            "nl": ("Privacy op sociale media", "Uw privacy online beschermen"),
+        }
+        with TemporaryDirectory() as temporary_directory:
+            articles = Path(temporary_directory)
+            sibling = articles / slug
+            sibling.mkdir()
+            for locale, (label, title) in labels.items():
+                with self.subTest(locale=locale):
+                    (sibling / f"index.{locale}.md").write_text(
+                        f"---\ntitle: '{title}'\n---\n", encoding="utf-8"
+                    )
+                    with patch("check_translation_english_leakage.ARTICLES", articles):
+                        self.assertEqual(
+                            copied_english_internal_link_labels(source, f"[{label}]({url})", locale),
+                            [],
+                        )
+                        self.assertTrue(copied_english_internal_link_labels(source, source, locale))
+                        self.assertTrue(copied_english_internal_link_labels(
+                            source_with_guide, f"[{label} guide]({url})", locale
+                        ))
+
     def test_strict_gate_blocks_copied_internal_link_label(self):
         with TemporaryDirectory() as temporary_directory:
             root = Path(temporary_directory).resolve()
@@ -3536,6 +3564,63 @@ class FencedProseTests(unittest.TestCase):
         )
 
         self.assertEqual(copied_english_link_connectors(text), [])
+
+    def test_flags_source_matched_english_connectors_between_two_links(self):
+        source = (
+            "Choose [Key A](https://example.com/a) or the [Key B](https://example.com/b).\n"
+            "Choose [App A](https://example.com/c) or [App B](https://example.com/d)."
+        )
+        target = (
+            "Wählen Sie [Schlüssel A](https://example.com/a) or the "
+            "[Schlüssel B](https://example.com/b).\n"
+            "Wählen Sie [App A](https://example.com/c) or [App B](https://example.com/d)."
+        )
+
+        self.assertEqual(
+            copied_english_link_connectors(target, source),
+            ["line 1: or the before Schlüssel B", "line 2: or before App B"],
+        )
+
+    def test_source_matched_pair_excludes_code_comments_and_other_pairs(self):
+        source = "[A](https://example.com/a) or the [B](https://example.com/b)."
+        target = (
+            "[A](https://example.com/a) oder [B](https://example.com/b).\n"
+            "[A](https://example.com/a) or the [C](https://example.com/c).\n"
+            "[B](https://example.com/b) or the [A](https://example.com/a).\n"
+            "[A](https://example.com/a) OR [B](https://example.com/b).\n"
+            "`[A](https://example.com/a) or the [B](https://example.com/b).`\n"
+            "<!-- [A](https://example.com/a) or the [B](https://example.com/b). -->"
+        )
+
+        self.assertEqual(copied_english_link_connectors(target, source), [])
+
+    def test_strict_gate_blocks_source_matched_two_link_connector(self):
+        with TemporaryDirectory() as temporary_directory:
+            bundle = Path(temporary_directory).resolve() / "candidate"
+            bundle.mkdir()
+            (bundle / "index.en.md").write_text(
+                "---\ntitle: 'Security keys'\n---\n"
+                "## Devices\n\nCompare [Key A](https://example.com/a) or the "
+                "[Key B](https://example.com/b) before configuring authentication.\n",
+                encoding="utf-8",
+            )
+            (bundle / "index.es.md").write_text(
+                "---\ntitle: 'Llaves de seguridad'\n---\n"
+                "## Dispositivos\n\nCompara [Llave A](https://example.com/a) or the "
+                "[Llave B](https://example.com/b) antes de configurar la autenticación.\n",
+                encoding="utf-8",
+            )
+            stdout = io.StringIO()
+            with (
+                patch("check_translation_english_leakage.configured_locales", return_value=["es"]),
+                patch.object(sys, "argv", ["checker", "--fail-on-english-fallback", str(bundle)]),
+                redirect_stdout(stdout),
+            ):
+                result = checker_main()
+
+        self.assertEqual(result, 1)
+        self.assertIn("strict blockers: 1", stdout.getvalue())
+        self.assertIn("copied_english_link_connector", stdout.getvalue())
 
     def test_strict_gate_blocks_english_link_list_connector(self):
         with TemporaryDirectory() as temporary_directory:

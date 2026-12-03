@@ -226,11 +226,10 @@ FIXED_INTERNAL_LINK_LABELS = {
 LOCALIZED_TECHNICAL_LOANWORDS = {
     "de": {"setup"},
     "fr": {"guide"},
-    # Italian uses "password" in standard phrases such as "gestore di password".
-    # Exact copied labels still fail the equality check below.
-    "it": {"password"},
-    # Dutch uses the cognate "factor" in "Twee-factor-authenticatie".
-    "nl": {"factor"},
+    # "Privacy" is a loanword in Italian and Dutch. Exact copied labels
+    # still fail the equality check below.
+    "it": {"password", "privacy"},
+    "nl": {"factor", "privacy"},
 }
 UNLABELED_FENCE_SINGLE_WORD_LABELS = {
     "additional", "category", "common", "description", "device", "done",
@@ -1365,12 +1364,15 @@ def normalize(text: str) -> str:
     return " ".join(re.findall(r"\w+", text, flags=re.UNICODE))
 
 
+MARKDOWN_LINK_PATTERN = re.compile(r"(?<!!)\[([^\]]+)\]\(([^)\n]+)\)")
+
+
 def markdown_links(text: str) -> list[tuple[str, str]]:
     """Return reader-facing Markdown link labels and targets outside code."""
     text = re.sub(r"(?s)```.*?```|~~~.*?~~~", " ", text)
     text = re.sub(r"`[^`]*`", " ", text)
     links = []
-    for match in re.finditer(r"(?<!!)\[([^\]]+)\]\(([^)\n]+)\)", text):
+    for match in MARKDOWN_LINK_PATTERN.finditer(text):
         label = match.group(1).strip()
         target = match.group(2).strip().split(maxsplit=1)[0].strip("<>")
         links.append((label, target))
@@ -1558,23 +1560,44 @@ def copied_english_internal_link_labels(source: str, target: str, locale: str) -
     return copied
 
 
-def copied_english_link_connectors(text: str) -> list[str]:
-    """Find English `and` or `or` left as a connector in a linked item list."""
+def copied_english_link_connectors(text: str, source: str = "") -> list[str]:
+    """Find untranslated connectors in link lists and source-matched link pairs."""
+    def visible_prose(markdown: str) -> str:
+        def blank_code_span(match: re.Match[str]) -> str:
+            return "".join("\n" if char == "\n" else " " for char in match.group())
+
+        prose = strip_fenced_blocks(markdown)
+        return re.sub(r"<!--.*?-->|(`+)(.+?)\1", blank_code_span, prose, flags=re.S)
+
+    def adjacent_connectors(line: str):
+        links = list(MARKDOWN_LINK_PATTERN.finditer(line))
+        for previous, current in zip(links, links[1:]):
+            gap = line[previous.end():current.start()]
+            connector = re.fullmatch(r",?\s+(and|or)(?:\s+(the))?\s+", gap)
+            if connector is None:
+                continue
+            phrase = " ".join(group for group in connector.groups() if group)
+            previous_url = previous.group(2).strip().split(maxsplit=1)[0].strip("<>")
+            current_url = current.group(2).strip().split(maxsplit=1)[0].strip("<>")
+            yield (previous_url, phrase, current_url), current.group(1).strip()
+
+    source_pairs = {
+        pair
+        for line in visible_prose(source).splitlines()
+        for pair, _ in adjacent_connectors(line)
+    }
     findings = []
-    visible = strip_fenced_blocks(text)
-
-    def blank_code_span(match: re.Match[str]) -> str:
-        return "".join("\n" if char == "\n" else " " for char in match.group())
-
-    visible = re.sub(r"(`+)(.+?)\1", blank_code_span, visible, flags=re.S)
-    for line_number, line in enumerate(visible.splitlines(), start=1):
+    for line_number, line in enumerate(visible_prose(text).splitlines(), start=1):
         for match in re.finditer(r"(?i)\b(and|or)\s+(?=\[)", line):
             if len(markdown_links(line[:match.start()])) < 2:
                 continue
             next_link = re.match(r"\[([^\]]+)\]", line[match.end():])
             label = next_link.group(1).strip() if next_link else "linked item"
             findings.append(f"line {line_number}: {match.group(1).lower()} before {label}")
-    return findings
+        for pair, label in adjacent_connectors(line):
+            if pair in source_pairs:
+                findings.append(f"line {line_number}: {pair[1]} before {label}")
+    return list(dict.fromkeys(findings))
 
 
 def reader_fenced_yaml_descriptions(text: str) -> set[str]:
@@ -3219,7 +3242,7 @@ def audit_bundle(
         )
         if copied_internal_link_labels:
             reasons.append("copied_english_internal_link_label")
-        copied_link_connectors = copied_english_link_connectors(body)
+        copied_link_connectors = copied_english_link_connectors(body, source_body)
         if copied_link_connectors:
             reasons.append("copied_english_link_connector")
         for key in structure_differences:

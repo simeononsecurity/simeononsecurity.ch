@@ -344,6 +344,12 @@
   The English-dominant title screen blocks descriptive English titles that
   differ from the source title. An unchanged source title stays a manual-review
   finding because official product or publication names can remain in English.
+  For adjacent Markdown links, translate the reader-facing connector even
+  when both labels are fixed product or publication names. The strict gate
+  checks exact English connectors, including `or the`, between the same
+  ordered destinations in English and the locale. The gate excludes fenced
+  code, inline code, HTML comments, and unmatched destinations from this
+  source-aligned check.
   Review title, description, tags, alt text, and captions against the source. For
   acronym expansions, strict mode blocks unchanged lowercase expansions in
   reader prose, including lists and blockquotes, when the target adds no
@@ -1137,6 +1143,12 @@
   retain locale-level manual-review rows even when strict mode reports zero
   blockers; do not count CSV rows as blockers. Track screening findings and
   documented dispositions separately from strict blockers.
+
+- In Italian and Dutch first-party link labels, allow the loanword
+  `privacy` in otherwise translated text. Keep the exact-copy check and
+  check other shared English descriptors, such as `guide`. For example,
+  `Privacy sui social media` and `Privacy op sociale media` are localized
+  versions of `Social Media Privacy`.
 
 ## Commit and Integrate Reviewed Bundles
 
