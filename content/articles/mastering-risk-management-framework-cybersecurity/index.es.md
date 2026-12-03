@@ -16,7 +16,7 @@ coverCaption: "Refuerce su defensa digital con RMF"
 
 En ciberseguridad, gestionar los riesgos es fundamental. Un enfoque destacado para garantizar medidas de seguridad sólidas es el **Marco de Gestión de Riesgos (RMF)**. Este marco ofrece una metodología estructurada e integral para que las organizaciones evalúen, mitiguen y supervisen los riesgos de sus sistemas de información. En este artículo se explican los conceptos fundamentales del RMF, sus componentes principales y su importancia en las prácticas modernas de ciberseguridad.
 
-__
+___
 
 ## Introducción al RMF
 
@@ -147,7 +147,7 @@ El RMF ofrece varios beneficios importantes:
 - **Mejora continua**: El componente de supervisión continua del RMF permite ajustar las medidas de seguridad según evolucionan las amenazas.
 - **Documentación y rendición de cuentas**: El marco hace hincapié en la documentación de decisiones, evaluaciones y acciones, lo cual refuerza la rendición de cuentas.
 
-__
+___
 
 ## Conclusión: avanzar en ciberseguridad con confianza
 

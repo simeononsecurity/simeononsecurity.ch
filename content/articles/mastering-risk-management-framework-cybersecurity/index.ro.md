@@ -16,7 +16,7 @@ coverCaption: "Întăriți apărarea digitală cu RMF"
 
 Gestionarea riscurilor este esențială în securitatea cibernetică. **Cadrul de gestionare a riscurilor (RMF)** oferă o abordare importantă pentru instituirea unor măsuri solide de securitate. Acesta pune la dispoziția organizațiilor o metodă structurată și cuprinzătoare pentru evaluarea, reducerea și monitorizarea riscurilor asociate sistemelor informatice. Articolul prezintă conceptele de bază ale RMF, componentele sale principale și importanța sa pentru practicile moderne de securitate cibernetică.
 
-__
+___
 
 ## Introducere în RMF
 
@@ -147,7 +147,7 @@ RMF oferă mai multe beneficii importante:
 - **Îmbunătățire continuă**: Monitorizarea continuă permite ajustarea măsurilor de securitate pe măsură ce amenințările se schimbă.
 - **Documentare și responsabilitate**: Cadrul pune accent pe documentarea deciziilor, evaluărilor și acțiunilor, ceea ce consolidează responsabilitatea.
 
-__
+___
 
 ## Concluzie: abordarea securității cibernetice cu încredere
 

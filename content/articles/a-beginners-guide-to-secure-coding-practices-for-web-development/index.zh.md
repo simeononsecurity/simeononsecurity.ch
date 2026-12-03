@@ -1,7 +1,7 @@
 ---
 title: "Web 开发安全编码实践：新手指南"
 date: 2023-03-14
-lastmod: 2026-11-29
+lastmod: 2026-12-02
 toc: true
 draft: false
 description: "了解 Web 开发中的基本安全编码实践，构建安全的 Web 应用并降低网络攻击风险。"
@@ -27,7 +27,7 @@ coverCaption: ""
 
 ### OWASP Top Ten
 
-**开放式 Web 应用安全项目（OWASP）**会发布 Web 应用中最严重的十类安全风险，包括：
+**开放式 Web 应用安全项目**（OWASP）会发布 Web 应用中最严重的十类安全风险，包括：
 
 1. [**注入漏洞**](https://owasp.org/www-community/Injection_Flaws)
 2. [**身份验证和会话管理失效**](https://owasp.org/www-project-top-ten/2017/A2_2017-Broken_Authentication.html)

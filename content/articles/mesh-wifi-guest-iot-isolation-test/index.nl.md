@@ -1,7 +1,7 @@
 ---
 title: "Gast- en IoT-isolatie op een mesh-wifi-netwerk testen"
 date: 2026-10-11
-lastmod: 2026-11-12
+lastmod: 2026-12-02
 toc: true
 draft: false
 description: "Controleer of de gast- en IoT-netwerken van je mesh-wifi toegang tot je thuisapparaten blokkeren. Test elk netwerk met een werkende dienst en leg de grenzen vast."
@@ -53,8 +53,8 @@ Zoek de functie die de te testen grens beheert. Menunamen en beschikbaarheid ver
 
 | Mesh-instelling | Wat je controleert |
 |---|---|
-| **TP-Link Deco-gastnetwerk** | De [routermodus isoleert gasten van het hoofdnetwerk](https://www.tp-link.com/us/support/faq/1460/). Controleer in accesspointmodus **Allow Local Access**. |
-| **ASUS-gastprofiel** | [Access Intranet](https://www.asus.com/uk/support/faq/1009857/) beheert toegang tot het hoofdnetwerk in ondersteunde profielen. |
+| **TP-Link Deco-gastnetwerk** | De [routermodus isoleert gasten van het hoofdnetwerk](https://www.tp-link.com/us/support/faq/1460/). Controleer in accesspointmodus **Allow Local Access** (Lokale toegang toestaan). |
+| **ASUS-gastprofiel** | [Access Intranet](https://www.asus.com/uk/support/faq/1009857/) (toegang tot het hoofdnetwerk) beheert toegang tot het hoofdnetwerk in ondersteunde profielen. |
 | **Google Nest-gast-wifi** | Controleer de lijst met [gedeelde apparaten](https://support.google.com/googlehome/answer/6327302?hl=en) voordat je verwacht dat een printer of display verborgen blijft. |
 | **IoT-netwerk of apparaatisolatie** | Controleer of het product een afzonderlijke isolatie-instelling biedt. Een IoT-wifi-naam bepaalt de toegangsregel niet. |
 
@@ -98,7 +98,7 @@ Een mislukte **ping** beantwoordt de TCP-vraag niet. Een hostfirewall blokkeert 
 
 ## Het resultaat herstellen en vastleggen
 
-Wijzig telkens één instelling. Controleer op een Deco in accesspointmodus **Allow Local Access**. Controleer bij een ASUS-gastprofiel **Access Intranet**. Verwijder op Google Nest Wifi een onbedoeld item uit **Shared devices**. Bepaal bij lokale smart-homebediening eerst welk apparaat welke dienst moet bereiken voordat je een uitzondering toevoegt. Een **VLAN** is een logisch netwerk dat via gedeelde hardware wordt vervoerd. Het [VLAN-segmentatieplan](/articles/homelab-vlan-segmentation-plan/) van de site behandelt beheerde netwerken wanneer een mesh voor consumenten niet de benodigde toegangsregel biedt.
+Wijzig telkens één instelling. Controleer op een Deco in accesspointmodus **Allow Local Access** (Lokale toegang toestaan). Controleer bij een ASUS-gastprofiel **Access Intranet** (toegang tot het hoofdnetwerk). Verwijder op Google Nest Wifi een onbedoeld item uit **Shared devices** (gedeelde apparaten). Bepaal bij lokale smart-homebediening eerst welk apparaat welke dienst moet bereiken voordat je een uitzondering toevoegt. Een **VLAN** is een logisch netwerk dat via gedeelde hardware wordt vervoerd. Het [VLAN-segmentatieplan](/articles/homelab-vlan-segmentation-plan/) van de site behandelt beheerde netwerken wanneer een mesh voor consumenten niet de benodigde toegangsregel biedt.
 
 Leg mesh-model, firmware, bedrijfsmodus, node, wifinaam, bronapparaat, doeldienst, adresfamilie, verwacht resultaat, werkelijk resultaat en de ene wijziging vast. Publiceer geen privéadressen of netwerkwachtwoorden. Herhaal dezelfde tests na firmware-updates, nodewijzigingen of een wissel tussen router- en accesspointmodus.
 

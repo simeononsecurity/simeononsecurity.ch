@@ -1,7 +1,7 @@
 ---
 title: "Testează izolarea rețelelor pentru oaspeți și IoT pe o rețea Wi-Fi mesh"
 date: 2026-10-11
-lastmod: 2026-11-12
+lastmod: 2026-12-02
 toc: true
 draft: false
 description: "Verifică dacă rețelele pentru oaspeți și IoT ale sistemului Wi-Fi mesh blochează accesul la dispozitivele de acasă. Testează fiecare rețea cu un serviciu funcțional și notează limitele."
@@ -53,8 +53,8 @@ Găsește funcția care controlează limita pe care vrei să o testezi. Numele m
 
 | Setare mesh | Ce trebuie verificat |
 |---|---|
-| **Rețea pentru oaspeți TP-Link Deco** | În [modul router, rețeaua pentru oaspeți este izolată de cea principală](https://www.tp-link.com/us/support/faq/1460/). În modul punct de acces, verifică **Allow Local Access**. |
-| **Profil pentru oaspeți ASUS** | [Access Intranet](https://www.asus.com/uk/support/faq/1009857/) controlează accesul la rețeaua principală în profilurile acceptate. |
+| **Rețea pentru oaspeți TP-Link Deco** | În [modul router, rețeaua pentru oaspeți este izolată de cea principală](https://www.tp-link.com/us/support/faq/1460/). În modul punct de acces, verifică **Allow Local Access** (Permite accesul local). |
+| **Profil pentru oaspeți ASUS** | [Access Intranet](https://www.asus.com/uk/support/faq/1009857/) (acces la rețeaua principală) controlează accesul la rețeaua principală în profilurile acceptate. |
 | **Wi-Fi pentru oaspeți Google Nest** | Verifică lista de [dispozitive partajate](https://support.google.com/googlehome/answer/6327302?hl=en) înainte să presupui că o imprimantă sau un ecran este ascuns. |
 | **Rețea IoT sau izolare dispozitive** | Verifică dacă produsul oferă o setare separată de izolare. Numele unei rețele Wi-Fi IoT nu stabilește regula de acces. |
 
@@ -98,7 +98,7 @@ Un **ping** eșuat nu răspunde la întrebarea despre TCP. Firewall-ul unei gazd
 
 ## Corectează și notează rezultatul
 
-Schimbă un singur control odată. Pe un Deco în modul punct de acces, verifică **Allow Local Access**. Într-un profil pentru oaspeți ASUS, verifică **Access Intranet**. În Google Nest Wifi, elimină un element nedorit din **Shared devices**. Dacă ai nevoie de control local pentru casa inteligentă, decide ce dispozitiv trebuie să acceseze ce serviciu înainte să adaugi o excepție. Un **VLAN** este o rețea logică transportată prin hardware partajat. [Planul de segmentare VLAN](/articles/homelab-vlan-segmentation-plan/) al site-ului descrie o rețea administrată atunci când un sistem mesh pentru consumatori nu oferă regula de acces necesară.
+Schimbă un singur control odată. Pe un Deco în modul punct de acces, verifică **Allow Local Access** (Permite accesul local). Într-un profil pentru oaspeți ASUS, verifică **Access Intranet** (acces la rețeaua principală). În Google Nest Wifi, elimină un element nedorit din **Shared devices** (dispozitive partajate). Dacă ai nevoie de control local pentru casa inteligentă, decide ce dispozitiv trebuie să acceseze ce serviciu înainte să adaugi o excepție. Un **VLAN** este o rețea logică transportată prin hardware partajat. [Planul de segmentare VLAN](/articles/homelab-vlan-segmentation-plan/) al site-ului descrie o rețea administrată atunci când un sistem mesh pentru consumatori nu oferă regula de acces necesară.
 
 Notează modelul mesh, firmware-ul, modul de operare, nodul, numele Wi-Fi, dispozitivul sursă, serviciul țintă, familia de adrese, rezultatul așteptat, rezultatul real și singura modificare făcută. Nu publica adrese private sau parole de rețea. Repetă aceleași teste după actualizări de firmware, schimbări de nod sau trecerea între modul router și punct de acces.
 

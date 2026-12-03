@@ -16,7 +16,7 @@ coverCaption: "Reforce sua defesa digital com o RMF"
 
 Na cibersegurança, gerenciar riscos é essencial. A **Estrutura de Gestão de Riscos (RMF)** se destaca como uma abordagem para garantir medidas robustas de segurança. Ela oferece às organizações uma metodologia estruturada e abrangente para avaliar, mitigar e monitorar os riscos de seus sistemas de informação. Este artigo apresenta os conceitos fundamentais do RMF, seus principais componentes e sua importância nas práticas modernas de cibersegurança.
 
-__
+___
 
 ## Introdução ao RMF
 
@@ -147,7 +147,7 @@ O RMF oferece vários benefícios importantes:
 - **Melhoria contínua**: O monitoramento contínuo permite ajustar as medidas de segurança à medida que as ameaças evoluem.
 - **Documentação e responsabilização**: A estrutura enfatiza o registro de decisões, avaliações e ações, reforçando a responsabilização.
 
-__
+___
 
 ## Conclusão: lidar com a cibersegurança com confiança
 

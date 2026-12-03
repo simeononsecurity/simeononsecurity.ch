@@ -16,7 +16,7 @@ coverCaption: "Wzmocnij swoją cyfrową obronę dzięki RMF"
 
 Zarządzanie ryzykiem ma kluczowe znaczenie dla cyberbezpieczeństwa. **Ramy zarządzania ryzykiem (RMF)** stanowią ważne podejście do zapewniania solidnych zabezpieczeń. Dają organizacjom uporządkowaną i kompleksową metodę oceny, ograniczania i monitorowania ryzyka dotyczącego systemów informacyjnych. Ten artykuł wyjaśnia podstawowe pojęcia RMF, jej najważniejsze elementy i znaczenie we współczesnych praktykach cyberbezpieczeństwa.
 
-__
+___
 
 ## Wprowadzenie do RMF
 
@@ -147,7 +147,7 @@ RMF zapewnia kilka ważnych korzyści:
 - **Ciągłe doskonalenie**: Monitorowanie pozwala dostosowywać zabezpieczenia do zmieniających się zagrożeń.
 - **Dokumentacja i rozliczalność**: Ramy podkreślają dokumentowanie decyzji, ocen i działań, co zwiększa rozliczalność.
 
-__
+___
 
 ## Podsumowanie: pewne działania w cyberbezpieczeństwie
 

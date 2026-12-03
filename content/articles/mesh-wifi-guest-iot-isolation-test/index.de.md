@@ -1,7 +1,7 @@
 ---
 title: "Gast- und IoT-Isolierung in einem Mesh-WLAN testen"
 date: 2026-10-11
-lastmod: 2026-11-12
+lastmod: 2026-12-02
 toc: true
 draft: false
 description: "Prüfen Sie, ob Gast- und IoT-Netze Ihres Mesh-WLANs den Zugriff auf Ihre Heimgeräte blockieren. Testen Sie jedes Netz mit einem funktionierenden Dienst und halten Sie die Grenzen fest."
@@ -53,8 +53,8 @@ Suchen Sie die Funktion, die die zu testende Grenze kontrolliert. Menünamen und
 
 | Mesh-Einstellung | Zu prüfen |
 |---|---|
-| **TP-Link-Deco-Gastnetz** | Im [Routermodus wird das Gastnetz vom Hauptnetz isoliert](https://www.tp-link.com/us/support/faq/1460/). Prüfen Sie im Access-Point-Modus **Allow Local Access**. |
-| **ASUS-Gastprofil** | [Access Intranet](https://www.asus.com/uk/support/faq/1009857/) steuert bei unterstützten Profilen den Zugriff auf das Hauptnetz. |
+| **TP-Link-Deco-Gastnetz** | Im [Routermodus wird das Gastnetz vom Hauptnetz isoliert](https://www.tp-link.com/us/support/faq/1460/). Prüfen Sie im Access-Point-Modus **Allow Local Access** (Lokalen Zugriff zulassen). |
+| **ASUS-Gastprofil** | [Access Intranet](https://www.asus.com/uk/support/faq/1009857/) (Zugriff auf das Hauptnetz) steuert bei unterstützten Profilen den Zugriff auf das Hauptnetz. |
 | **Google-Nest-Gast-WLAN** | Prüfen Sie die Liste [freigegebener Geräte](https://support.google.com/googlehome/answer/6327302?hl=en), bevor Sie davon ausgehen, dass ein Drucker oder Bildschirm verborgen bleibt. |
 | **IoT-Netz oder Geräteisolierung** | Prüfen Sie, ob das Produkt eine eigene Isolierungskontrolle bietet. Ein IoT-WLAN-Name legt die Zugriffsregel nicht fest. |
 
@@ -98,7 +98,7 @@ Ein fehlgeschlagener **Ping** beantwortet die TCP-Frage nicht. Eine Host-Firewal
 
 ## Ergebnis korrigieren und festhalten
 
-Ändern Sie jeweils nur eine Kontrolle. Prüfen Sie bei einem Deco im Access-Point-Modus **Allow Local Access**. Prüfen Sie bei einem ASUS-Gastprofil **Access Intranet**. Entfernen Sie bei Google Nest Wifi einen unbeabsichtigten Eintrag aus **Shared devices**. Wenn Sie lokale Smart-Home-Steuerung benötigen, legen Sie vor einer Ausnahme fest, welches Gerät auf welchen Dienst zugreifen muss. Ein **VLAN** ist ein logisches Netzwerk, das über gemeinsam genutzte Hardware übertragen wird. Der [VLAN-Segmentierungsplan](/articles/homelab-vlan-segmentation-plan/) der Website beschreibt ein verwaltetes Netzwerk, wenn einem Mesh-System für Privathaushalte die erforderliche Zugriffsregel fehlt.
+Ändern Sie jeweils nur eine Kontrolle. Prüfen Sie bei einem Deco im Access-Point-Modus **Allow Local Access** (Lokalen Zugriff zulassen). Prüfen Sie bei einem ASUS-Gastprofil **Access Intranet** (Zugriff auf das Hauptnetz). Entfernen Sie bei Google Nest Wifi einen unbeabsichtigten Eintrag aus **Shared devices** (freigegebene Geräte). Wenn Sie lokale Smart-Home-Steuerung benötigen, legen Sie vor einer Ausnahme fest, welches Gerät auf welchen Dienst zugreifen muss. Ein **VLAN** ist ein logisches Netzwerk, das über gemeinsam genutzte Hardware übertragen wird. Der [VLAN-Segmentierungsplan](/articles/homelab-vlan-segmentation-plan/) der Website beschreibt ein verwaltetes Netzwerk, wenn einem Mesh-System für Privathaushalte die erforderliche Zugriffsregel fehlt.
 
 Notieren Sie Mesh-Modell, Firmware, Betriebsmodus, Knoten, WLAN-Name, Quellgerät, Zieldienst, Adressfamilie, erwartetes und tatsächliches Ergebnis sowie die einzelne Änderung. Veröffentlichen Sie keine privaten Adressen oder Netzwerkkennwörter. Wiederholen Sie dieselben Tests nach Firmware-Updates, Knotenwechseln oder einem Wechsel zwischen Router- und Access-Point-Modus.
 

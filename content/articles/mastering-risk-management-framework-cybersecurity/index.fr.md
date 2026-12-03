@@ -16,7 +16,7 @@ coverCaption: "Renforcez votre défense numérique grâce au RMF"
 
 En cybersécurité, la gestion des risques est primordiale. Le **cadre de gestion des risques (RMF)** constitue une approche importante pour assurer des mesures de sécurité robustes. Il fournit aux organisations une méthode structurée et complète pour évaluer, atténuer et surveiller les risques liés à leurs systèmes d’information. Cet article présente les notions fondamentales du RMF, ses principaux composants et son importance dans les pratiques modernes de cybersécurité.
 
-__
+___
 
 ## Introduction au RMF
 
@@ -147,7 +147,7 @@ Le RMF présente plusieurs avantages importants :
 - **Amélioration continue** : La surveillance continue permet d’ajuster les mesures de sécurité à mesure que les menaces évoluent.
 - **Documentation et responsabilisation** : Le cadre insiste sur la documentation des décisions, évaluations et actions, ce qui renforce la responsabilisation.
 
-__
+___
 
 ## Conclusion : agir en cybersécurité avec confiance
 

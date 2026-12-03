@@ -1,7 +1,7 @@
 ---
 title: "ホームラボとは？ITプロフェッショナルのための構築ガイド"
 date: 2023-02-14
-lastmod: 2026-11-29
+lastmod: 2026-12-02
 toc: true
 draft: false
 description: "ホームラボの目的、ハードウェア、ネットワーク、サービス、費用、保守、安全性のトレードオフを解説する実践ガイドです。"
@@ -62,7 +62,7 @@ ______
 
 - **自動化**：**Ansible**、**Puppet**、**Chef**などのツールで、ホームラボのタスクや作業手順を自動化します。
 
-- **ストレージ**：さまざまな方式を試します。例として、**Network Attached Storage (NAS)**、**Storage Area Networks (SAN)**、**Direct Attached Storage (DAS)**があります。
+- **ストレージ**：さまざまな方式を試します。例として、**Network Attached Storage (NAS)**、**Storage Area Networks (SAN)**、**Direct Attached Storage** (DAS)があります。
 
 - **クラウドコンピューティング**：クラウド技術を試します。例として、**Amazon Web Services (AWS)**、**Microsoft Azure**、**Google Cloud Platform**があります。
 
@@ -76,7 +76,7 @@ ______
 
 - **データをバックアップする**：ハードウェア障害やデータ損失に備えて定期的にバックアップします。自動化には**Veeam Backup & Replication**や**rsync**などを使えます。
 
-- **別のネットワークを使う**：ホームラボを家庭内ネットワークから分離して、セキュリティ問題や競合を防ぎます。**仮想LAN（VLAN）**または物理的な分離を使ってください。
+- **別のネットワークを使う**：ホームラボを家庭内ネットワークから分離して、セキュリティ問題や競合を防ぎます。**仮想LAN**（VLAN）または物理的な分離を使ってください。
 
 - **整理整頓を保つ**：機器や作業場所を整理し、問題を見つけて解決しやすくします。
 
