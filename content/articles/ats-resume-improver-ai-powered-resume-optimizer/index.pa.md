@@ -1,7 +1,7 @@
 ---
 title: "ATS Resume Improver: ਮੁਫ਼ਤ AI-ਚਲਿਤ ਰਿਜ਼ਿਊਮੇ ਓਪਟੀਮਾਈਜ਼ਰ"
 date: 2026-07-22
-lastmod: 2026-11-13
+lastmod: 2026-12-03
 toc: true
 draft: false
 description: "ATS Resume Improver ਮੁਫ਼ਤ, ਓਪਨ-ਸੋਰਸ ਅਤੇ ਕਲਾਇੰਟ-ਸਾਈਡ ਟੂਲ ਹੈ। ਇਹ ਕਲਾਉਡ ਜਾਂ ਸਥਾਨਕ ਮਾਡਲਾਂ ਨਾਲ ਰਿਜ਼ਿਊਮੇ ਦੀ ਜਾਂਚ, ਸਕੋਰਿੰਗ, ਮੇਲ, ਸੁਧਾਰ ਅਤੇ ਨਿਰਯਾਤ ਕਰਦਾ ਹੈ।"
@@ -17,7 +17,7 @@ canonical: "https://simeononsecurity.com/articles/ats-resume-improver-ai-powered
 
 ## ATS Resume Improver ਕੀ ਹੈ?
 
-**[ATS Resume Improver](https://atsresumeimprover.netlify.app/)** ਬ੍ਰਾਊਜ਼ਰ ਵਿੱਚ ਚੱਲਣ ਵਾਲਾ ਓਪਨ-ਸੋਰਸ ਰਿਜ਼ਿਊਮੇ ਓਪਟੀਮਾਈਜ਼ਰ ਹੈ। ਇਹ ਤੁਹਾਡੇ ਰਿਜ਼ਿਊਮੇ ਦੀ ਨੌਕਰੀ ਦੇ ਵੇਰਵੇ ਨਾਲ ਤੁਲਨਾ ਕਰਦਾ ਹੈ ਅਤੇ ਤੁਹਾਡੇ ਤਜਰਬੇ ਤੇ applicant tracking systems (ATS) ਦੇ ਮੁਲਾਂਕਣ ਵਿਚਕਾਰਲਾ ਫ਼ਰਕ ਘਟਾਉਣ ਵਿੱਚ ਮਦਦ ਕਰਦਾ ਹੈ। ਇਹ React 19, Vite ਅਤੇ TypeScript ਨਾਲ ਬਣਿਆ ਹੈ। **ਪਾਰਸਿੰਗ ਅਤੇ ਸਕੋਰਿੰਗ ਦੀ ਪੂਰੀ ਪ੍ਰਕਿਰਿਆ ਬ੍ਰਾਊਜ਼ਰ ਵਿੱਚ ਚੱਲਦੀ ਹੈ**, ਕੋਈ ਬੈਕਐਂਡ ਸਰਵਰ ਨਹੀਂ ਹੈ।
+**[ATS Resume Improver](https://atsresumeimprover.netlify.app/)** ਬ੍ਰਾਊਜ਼ਰ ਵਿੱਚ ਚੱਲਣ ਵਾਲਾ ਓਪਨ-ਸੋਰਸ ਰਿਜ਼ਿਊਮੇ ਓਪਟੀਮਾਈਜ਼ਰ ਹੈ। ਇਹ ਤੁਹਾਡੇ ਰਿਜ਼ਿਊਮੇ ਦੀ ਨੌਕਰੀ ਦੇ ਵੇਰਵੇ ਨਾਲ ਤੁਲਨਾ ਕਰਦਾ ਹੈ ਅਤੇ ਤੁਹਾਡੇ ਤਜਰਬੇ ਤੇ ਬਿਨੈਕਾਰ ਟ੍ਰੈਕਿੰਗ ਸਿਸਟਮ (ATS) ਦੇ ਮੁਲਾਂਕਣ ਵਿਚਕਾਰਲਾ ਫ਼ਰਕ ਘਟਾਉਣ ਵਿੱਚ ਮਦਦ ਕਰਦਾ ਹੈ। ਇਹ React 19, Vite ਅਤੇ TypeScript ਨਾਲ ਬਣਿਆ ਹੈ। **ਪਾਰਸਿੰਗ ਅਤੇ ਸਕੋਰਿੰਗ ਦੀ ਪੂਰੀ ਪ੍ਰਕਿਰਿਆ ਬ੍ਰਾਊਜ਼ਰ ਵਿੱਚ ਚੱਲਦੀ ਹੈ**, ਕੋਈ ਬੈਕਐਂਡ ਸਰਵਰ ਨਹੀਂ ਹੈ।
 
 ਸਰੋਤ ਕੋਡ **[GitHub ਉੱਤੇ ATS Resume Improver ਰਿਪੋਜ਼ਟਰੀ](https://github.com/simeononsecurity/ats-resume-improver)** ਉੱਤੇ ਹੈ। ਹੋਸਟ ਕੀਤਾ ਰੂਪ ਵਰਤੋ, Vercel, Netlify, Cloudflare ਜਾਂ GitHub Pages ਉੱਤੇ ਇੱਕ ਕਲਿੱਕ ਨਾਲ ਆਪਣੀ ਕਾਪੀ ਤੈਨਾਤ ਕਰੋ, ਜਾਂ Docker ਨਾਲ ਸਥਾਨਕ ਤੌਰ ਉੱਤੇ ਚਲਾਓ।
 
@@ -246,7 +246,7 @@ ______
 | **AI** | OpenAI · Anthropic Claude · Ollama |
 | **ਕੰਟੇਨਰ** | Docker + nginx (multi-stage) + Ollama ਸੇਵਾ |
 
-ਸਕੋਰਿੰਗ ਅਤੇ ਪਾਰਸਿੰਗ ਦੀ ਪੂਰੀ ਪ੍ਰਕਿਰਿਆ (`atsAnalyzer.ts`, `keywordMatcher.ts`, `resumeTypeDetector.ts`) ਬ੍ਰਾਊਜ਼ਰ ਵਿੱਚ ਚੱਲਦੀ ਹੈ। `aiProvider.ts` ਵਿੱਚ AI ਇੰਟੀਗ੍ਰੇਸ਼ਨ ਕਲਾਇੰਟ ਤੋਂ ਸਿੱਧਾ ਪ੍ਰਦਾਤਾ API ਨੂੰ ਕਾਲ ਕਰਦੇ ਹਨ, ਕੋਈ proxy ਸਰਵਰ ਨਹੀਂ ਹੈ।
+ਸਕੋਰਿੰਗ ਅਤੇ ਪਾਰਸਿੰਗ ਦੀ ਪੂਰੀ ਪ੍ਰਕਿਰਿਆ (`atsAnalyzer.ts`, `keywordMatcher.ts`, `resumeTypeDetector.ts`) ਬ੍ਰਾਊਜ਼ਰ ਵਿੱਚ ਚੱਲਦੀ ਹੈ। `aiProvider.ts` ਵਿੱਚ AI ਇੰਟੀਗ੍ਰੇਸ਼ਨ ਕਲਾਇੰਟ ਤੋਂ ਸਿੱਧਾ ਪ੍ਰਦਾਤਾ API ਨੂੰ ਕਾਲ ਕਰਦੇ ਹਨ, ਕੋਈ ਪ੍ਰੌਕਸੀ ਸਰਵਰ ਨਹੀਂ ਹੈ।
 
 ______
 
