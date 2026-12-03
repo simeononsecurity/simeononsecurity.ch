@@ -1,7 +1,7 @@
 ---
 title: "OWASP ASVSによるWebアプリケーションの安全性確保"
 date: 2023-04-03
-lastmod: 2026-11-11
+lastmod: 2026-12-02
 toc: true
 draft: false
 description: "OWASP ASVSを使って、Webアプリケーションのセキュリティ要件、テスト、検証証跡を整理する方法を説明します。"
@@ -11,13 +11,13 @@ coverAlt: "ASVSの文字を太字で描いた装甲の盾が、その背後に�
 coverCaption: ""
 ---
 
-**OWASP Application Security Verification Standard (ASVS)**でWebアプリケーションを保護する方法。
+**OWASP Application Security Verification Standard** (ASVS)でWebアプリケーションを保護する方法。
 
 ______
 
 ## 序章
 
-**OWASP Application Security Verification Standard (ASVS)**は、ウェブアプリケーションを保護するための包括的なフレームワークです。ベストプラクティスを概説し、開発者とセキュリティ専門家が安全なWebアプリケーションを構築し維持するための明確なロードマップを提供します。この記事では、アプリケーションのセキュリティを強化するために、ASVSを実装するためのプロセスを説明します。
+**OWASP Application Security Verification Standard** (ASVS)は、ウェブアプリケーションを保護するための包括的なフレームワークです。ベストプラクティスを概説し、開発者とセキュリティ専門家が安全なWebアプリケーションを構築し維持するための明確なロードマップを提供します。この記事では、アプリケーションのセキュリティを強化するために、ASVSを実装するためのプロセスを説明します。
 
 ______
 
