@@ -520,7 +520,11 @@
 - Check bold and italic markup against the English source. Compare emphasis
   placement and verify paired markers line by line. A matching total marker
   count can still hide an unpaired delimiter in a translated line.
-  Do not count underscore-only horizontal-rule lines as emphasis.
+  Do not count rendered thematic breaks as emphasis. Hugo renders a standalone
+  `__` line as visible text. When the source and translations share a malformed
+  separator, correct each affected edition to `___`. Compare paired body renders
+  and confirm each literal paragraph becomes one `<hr>` without changing
+  surrounding prose or markup.
 - Treat source-level marker counts as insufficient. After rendering each changed
   locale, inspect the generated article prose outside `pre` and `code` elements
   for literal Markdown emphasis delimiters: `*`, `**`, and `__`. Valid emphasis
