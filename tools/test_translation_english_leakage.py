@@ -8,6 +8,7 @@ from contextlib import redirect_stdout
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from unittest.mock import patch
+from urllib.parse import urlsplit
 
 from check_translation_english_leakage import (
     CSV_FIELDS,
@@ -2729,6 +2730,22 @@ class FencedProseTests(unittest.TestCase):
             ["here => here => https://example.com/help"],
         )
 
+    def test_generic_link_gate_accepts_exact_locale_dictionary_words(self):
+        url = "https://example.com/reference"
+        for locale, source_label, target_label in (
+            ("de", "website", "Website"),
+            ("nl", "website", "website"),
+            ("fr", "documentation", "documentation"),
+        ):
+            with self.subTest(locale=locale):
+                source = f"[{source_label}]({url})"
+                target = f"[{target_label}]({url})"
+                self.assertEqual(copied_english_generic_link_labels(source, target, locale), [])
+                self.assertEqual(
+                    copied_english_generic_link_labels(source, target, "bn"),
+                    [f"{source_label} => {target_label} => {url}"],
+                )
+
     def test_strict_gate_blocks_unchanged_generic_bibliography_link_label(self):
         source = "[Link](https://example.com/documentation)"
         target = "[Link](https://example.com/documentation)"
@@ -3108,6 +3125,165 @@ class FencedProseTests(unittest.TestCase):
                 findings = copied_english_internal_link_labels(source, target, "fr")
 
         self.assertEqual(findings, [])
+
+    def test_privacy_com_brand_exclusion_is_route_specific_and_preserves_generic_words(self):
+        with TemporaryDirectory() as temporary_directory:
+            articles = Path(temporary_directory) / "articles"
+            privacy_slug = "privacy-com-virtual-debit-cards-security-privacy"
+            unrelated_slug = "unrelated-payment-guide"
+            for slug in (privacy_slug, unrelated_slug):
+                sibling = articles / slug
+                sibling.mkdir(parents=True)
+                (sibling / "index.es.md").write_text(
+                    "---\ntitle: 'Tarjetas y pagos'\n---\n", encoding="utf-8"
+                )
+            (articles / privacy_slug / "index.ja.md").write_text(
+                "---\ntitle: '支払いカード'\n---\n", encoding="utf-8"
+            )
+            with patch("check_translation_english_leakage.ARTICLES", articles):
+                source = (
+                    f"[Privacy.com virtual cards guide](/articles/{privacy_slug}/)."
+                )
+                localized = (
+                    f"[guía de tarjetas virtuales de Privacy.com](/articles/{privacy_slug}/)."
+                )
+                cjk_adjacent = (
+                    f"[Privacy.com仮想カードガイド](/articles/{privacy_slug}/)."
+                )
+                exact_english = source
+                copied_guide = (
+                    f"[Privacy.com guía de tarjetas guide](/articles/{privacy_slug}/)."
+                )
+                generic_privacy_outside_brand = (
+                    f"[Privacy.com privacy guía](/articles/{privacy_slug}/)."
+                )
+                near_match_source = (
+                    f"[Privacy.commerce virtual cards guide](/articles/{privacy_slug}/)."
+                )
+                near_match = (
+                    f"[Privacy.commerce tarjetas](/articles/{privacy_slug}/)."
+                )
+                unrelated_source = (
+                    f"[Privacy.com virtual cards](/articles/{unrelated_slug}/)."
+                )
+                unrelated_target = (
+                    f"[tarjetas virtuales Privacy.com](/articles/{unrelated_slug}/)."
+                )
+
+                self.assertEqual(
+                    copied_english_internal_link_labels(source, localized, "es"), []
+                )
+                self.assertEqual(
+                    copied_english_internal_link_labels(source, cjk_adjacent, "ja"), []
+                )
+                self.assertEqual(
+                    len(copied_english_internal_link_labels(source, exact_english, "es")),
+                    1,
+                )
+                self.assertEqual(
+                    len(copied_english_internal_link_labels(source, copied_guide, "es")),
+                    1,
+                )
+                self.assertEqual(
+                    len(
+                        copied_english_internal_link_labels(
+                            f"[Privacy.com privacy guide](/articles/{privacy_slug}/).",
+                            generic_privacy_outside_brand,
+                            "es",
+                        )
+                    ),
+                    1,
+                )
+                self.assertEqual(
+                    len(
+                        copied_english_internal_link_labels(
+                            near_match_source, near_match, "es"
+                        )
+                    ),
+                    1,
+                )
+                self.assertEqual(
+                    len(
+                        copied_english_internal_link_labels(
+                            unrelated_source, unrelated_target, "es"
+                        )
+                    ),
+                    1,
+                )
+
+    def test_privacy_com_brand_only_label_on_guide_route_is_not_copied_prose(self):
+        with TemporaryDirectory() as temporary_directory:
+            articles = Path(temporary_directory)
+            slug = "privacy-com-virtual-debit-cards-security-privacy"
+            sibling = articles / slug
+            sibling.mkdir()
+            (sibling / "index.es.md").write_text(
+                "---\ntitle: 'Tarjetas virtuales y pagos'\n---\n",
+                encoding="utf-8",
+            )
+            label = f"[Privacy.com](/articles/{slug}/)."
+            with patch("check_translation_english_leakage.ARTICLES", articles):
+                self.assertEqual(
+                    copied_english_internal_link_labels(label, label, "es"), []
+                )
+
+    def test_internal_link_gate_skips_unmatched_malformed_target_before_parsing(self):
+        source = "Read [our security guide](/articles/security-guide/)."
+        target = "Lea [guía de seguridad](http://[)."
+        with patch(
+            "check_translation_english_leakage.urlsplit", wraps=urlsplit
+        ) as parse_url:
+            self.assertEqual(
+                copied_english_internal_link_labels(source, target, "es"), []
+            )
+
+        parse_url.assert_not_called()
+
+    def test_internal_link_gate_parses_matched_target_url_once(self):
+        with TemporaryDirectory() as temporary_directory:
+            articles = Path(temporary_directory)
+            slug = "privacy-com-virtual-debit-cards-security-privacy"
+            sibling = articles / slug
+            sibling.mkdir()
+            (sibling / "index.es.md").write_text(
+                "---\ntitle: 'Tarjetas virtuales y pagos'\n---\n",
+                encoding="utf-8",
+            )
+            link = (
+                f"[Privacy.com virtual cards guide](/articles/{slug}/)."
+            )
+            with patch("check_translation_english_leakage.ARTICLES", articles):
+                with patch(
+                    "check_translation_english_leakage.urlsplit", wraps=urlsplit
+                ) as parse_url:
+                    findings = copied_english_internal_link_labels(link, link, "es")
+
+        self.assertEqual(len(findings), 1)
+        parse_url.assert_called_once_with(f"/articles/{slug}/")
+
+    def test_internal_link_gate_keeps_first_qualified_label_for_shared_destination(self):
+        with TemporaryDirectory() as temporary_directory:
+            articles = Path(temporary_directory)
+            slug = "maintenance-history"
+            sibling = articles / slug
+            sibling.mkdir()
+            (sibling / "index.es.md").write_text(
+                "---\ntitle: 'Historial de mantenimiento'\n---\n",
+                encoding="utf-8",
+            )
+            url = f"/articles/{slug}/"
+            source = (
+                f"[Maintenance notes]({url}) followed by "
+                f"[Release gallery]({url})."
+            )
+            target = f"[Maintenance notes]({url})."
+            with patch("check_translation_english_leakage.ARTICLES", articles):
+                findings = copied_english_internal_link_labels(source, target, "es")
+
+        self.assertEqual(
+            findings,
+            [f"Maintenance notes => Maintenance notes => {url}"],
+        )
 
     def test_french_guide_cognate_still_blocks_english_internal_link_labels(self):
         url = "/articles/local-ai-model-gpu-context-guide/"
@@ -4307,6 +4483,22 @@ print('She said "Continue before saving"')
             [],
         )
         self.assertEqual(copied_english_mixed_phrases("Astra max", "Astra max", "bn"), [])
+
+    def test_dynamics_product_name_does_not_exempt_generic_supply_chain(self):
+        source = "Use Dynamics 365 Supply Chain Management to manage the supply chain."
+        product = "Gebruik Dynamics 365 Supply Chain Management voor de toeleveringsketen."
+        self.assertEqual(copied_english_generic_terms(source, product, "nl"), [])
+        generic = product.replace("toeleveringsketen", "supply chain")
+        self.assertEqual(copied_english_generic_terms(source, generic, "nl"), ["supply chain"])
+
+    def test_dynamics_short_module_name_requires_the_named_module_list(self):
+        modules = ("Supply Chain Management", "Finance", "Commerce", "Human Resources", "Project Operations")
+        source = "The exam covers " + ", ".join(modules) + ". The supply chain needs review."
+        for separator in (", ", "،", "、", "，", " و"):
+            with self.subTest(separator=separator):
+                target = separator.join(modules) + "."
+                self.assertEqual(copied_english_generic_terms(source, target, "nl"), [])
+        self.assertEqual(copied_english_generic_terms(source, modules[0], "nl"), ["supply chain"])
 
     def test_generic_descriptor_screen_catches_mixed_dutch_fallbacks(self):
         source = "Incident response needs best practices across the supply chain."
