@@ -81,7 +81,8 @@ jobs:
             exit 0
           fi
 
-          python3 tools/check_translation_english_leakage.py --fail-on-english-fallback "${bundles[@]}"
+          python3 tools/check_translation_english_leakage.py --fail-on-english-fallback \
+            --cover-metadata-base "$base_sha" "${bundles[@]}"
 
       - name: Block copied or English-dominant translation bodies
         run: python3 tools/check_translation_english_leakage.py --all --fail-on-english-body-fallback

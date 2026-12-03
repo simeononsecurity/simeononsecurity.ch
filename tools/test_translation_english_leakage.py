@@ -2,6 +2,7 @@
 
 import csv
 import io
+import subprocess
 import sys
 import unittest
 from contextlib import redirect_stdout
@@ -30,6 +31,7 @@ from check_translation_english_leakage import (
     copied_english_prose_paragraphs,
     copied_english_list_items,
     copied_english_yaml_descriptions,
+    copied_english_yaml_evaluation_record_slots,
     copied_english_taxonomy,
     copied_generic_english_taxonomy,
     copied_english_table_cells,
@@ -43,6 +45,7 @@ from check_translation_english_leakage import (
     english_dominant_paragraphs,
     high_confidence_english_paragraphs,
     copied_english_reader_verbs,
+    cover_metadata_regressions,
     english_dominant_body,
     english_dominant_title,
     english_dominant_title_review,
@@ -223,6 +226,78 @@ class FencedProseTests(unittest.TestCase):
             findings[0]["copied_english_metadata"],
             "description: Overview | coverAlt: Access review | coverCaption: Request workflow",
         )
+
+    def test_cover_metadata_compares_source_fields_individually(self):
+        source = {"coverAlt": "A guarded bridge", "coverCaption": "A bridge at sunset"}
+        translated = {"cover": "puente.webp", "coverAlt": "Un puente vigilado"}
+        self.assertEqual(
+            cover_metadata_regressions(source, translated, {"coverAlt": "A guarded bridge"}, translated),
+            ["missing_localized_cover_caption"],
+        )
+        self.assertEqual(
+            cover_metadata_regressions(source, translated, source, translated),
+            [],
+        )
+        self.assertEqual(
+            cover_metadata_regressions({"coverAlt": source["coverAlt"]}, translated, {}, None),
+            [],
+        )
+
+    def test_cover_metadata_git_gate_reports_losses_and_new_locale_omissions(self):
+        with TemporaryDirectory() as temporary_directory:
+            root = Path(temporary_directory).resolve()
+            bundle = root / "content" / "articles" / "bridge"
+            bundle.mkdir(parents=True)
+
+            def write_locale(code, title, cover_metadata, body):
+                (bundle / f"index.{code}.md").write_text(
+                    f"---\ntitle: {title}\n{cover_metadata}---\n\n{body}\n",
+                    encoding="utf-8",
+                )
+
+            write_locale("en", "Crossing the guarded bridge",
+                         "coverAlt: A guarded bridge\ncoverCaption: A bridge at sunset\n",
+                         "Cross the bridge slowly and look for the pedestrian signs.")
+            write_locale("nl", "De bewaakte brug oversteken",
+                         "coverAlt: Een bewaakte brug\ncoverCaption: Een brug bij zonsondergang\n",
+                         "Steek de brug langzaam over en let op de borden voor voetgangers.")
+            write_locale("es", "Cruzar el puente vigilado", "",
+                         "Cruza el puente despacio y presta atención a las señales para peatones.")
+            subprocess.run(["git", "init", "-q"], cwd=root, check=True)
+            subprocess.run(["git", "add", "content"], cwd=root, check=True)
+            subprocess.run(
+                ["git", "-c", "user.name=Test", "-c", "user.email=test@example.com",
+                 "commit", "-qm", "Seed article and translations"],
+                cwd=root, check=True,
+            )
+            write_locale("nl", "De bewaakte brug oversteken",
+                         'cover: brug-lokaal.webp\ncoverAlt: "  "\ncoverCaption: null\n',
+                         "Steek de brug langzaam over en let op de borden voor voetgangers.")
+            write_locale("es", "Cruzar el puente vigilado", "",
+                         "Cruza el puente con calma y sigue las señales para peatones.")
+            write_locale("fr", "Traverser le pont gardé",
+                         "cover: pont-local.webp\ncoverAlt: Un pont gardé\n",
+                         "Traversez le pont lentement et repérez les panneaux pour les piétons.")
+            report = root / "findings.csv"
+            with (
+                patch("check_translation_english_leakage.configured_locales", return_value=["nl", "es", "fr"]),
+                patch("check_translation_english_leakage.ROOT", root),
+                patch.object(sys, "argv", ["checker", "--fail-on-english-fallback",
+                    "--cover-metadata-base", "HEAD", "--csv", str(report), str(bundle)]),
+                redirect_stdout(io.StringIO()),
+            ):
+                self.assertEqual(checker_main(), 1)
+            with report.open(encoding="utf-8", newline="") as stream:
+                cover_reasons = {
+                    row["locale"]: [reason for reason in row["reasons"].split(";")
+                                    if reason.startswith("missing_localized_cover_")]
+                    for row in csv.DictReader(stream)
+                }
+            self.assertEqual(
+                cover_reasons["nl"], ["missing_localized_cover_alt", "missing_localized_cover_caption"]
+            )
+            self.assertEqual(cover_reasons["fr"], ["missing_localized_cover_caption"])
+            self.assertFalse(cover_reasons.get("es"))
 
     def test_non_strict_summary_excludes_drafts_from_published_count(self):
         with TemporaryDirectory() as temporary_directory:
@@ -1045,6 +1120,40 @@ class FencedProseTests(unittest.TestCase):
             ["table 1, row 1, cell 2: mean prefix reuse per trial"],
         )
 
+    def test_skips_windows_path_only_table_cells(self):
+        source = (
+            "| Directory | Notes |\n| --- | --- |\n"
+            "| **AppData\\Local\\** | Local application data (non-roaming) |\n"
+            "| **C:\\Users\\username\\AppData\\Local\\Temp\\** | User-specific temp files |\n"
+        )
+        target = (
+            "| Répertoire | Remarques |\n| --- | --- |\n"
+            "| **AppData\\Local\\** | Données d'application locales (non itinérantes) |\n"
+            "| **C:\\Users\\username\\AppData\\Local\\Temp\\** | Fichiers temporaires propres à l'utilisateur |\n"
+        )
+        self.assertEqual(copied_english_table_cells(source, target, "fr"), [])
+
+    def test_path_exemption_does_not_hide_prose_in_the_same_cell(self):
+        table = (
+            "| Directory |\n| --- |\n"
+            "| **AppData\\Local\\** Local application data |\n"
+        )
+        findings = copied_english_table_cells(table, table, "fr")
+        self.assertEqual(
+            findings,
+            [
+                "table 1, row 2, cell 1: appdata local local application data",
+            ],
+        )
+
+    def test_accepts_french_action_cognate_without_suppressing_phrases(self):
+        source = "| Shortcut | Action |\n| --- | --- |\n| Open | Action required |\n"
+        target = "| Raccourci | Action |\n| --- | --- |\n| Ouvrir | Action required |\n"
+        self.assertEqual(
+            copied_english_table_cells(source, target, "fr"),
+            ["table 1, row 2, cell 2: action required"],
+        )
+
     def test_accepts_exact_historical_mcse_tracks_but_flags_generic_table_labels(self):
         table = (
             "| Credential | Track |\n"
@@ -1548,6 +1657,42 @@ class FencedProseTests(unittest.TestCase):
 
         self.assertEqual(result, 1)
         self.assertIn("copied_english_prose_paragraph", stdout.getvalue())
+
+    def test_strict_gate_preserves_a_manual_summary_divider(self):
+        intro = "Une méthode claire facilite la vérification des accès."
+        rest = "Le texte présente ensuite la procédure et ses résultats."
+        with TemporaryDirectory() as temporary_directory:
+            bundle = Path(temporary_directory).resolve()
+            (bundle / "index.en.md").write_text(
+                "---\ntitle: 'Access review'\n---\n"
+                "A clear approach helps with the access review.\n\n"
+                "<!--more-->\n\nThe article describes the process and its results.\n",
+                encoding="utf-8",
+            )
+            for marker, expected in {
+                "<!--more-->": 0,
+                "<!-- more -->": 1,
+                "<!--suite-->": 1,
+            }.items():
+                with self.subTest(marker=marker):
+                    (bundle / "index.fr.md").write_text(
+                        f"---\ntitle: 'Vérification des accès'\n---\n{intro}\n\n{marker}\n\n{rest}\n",
+                        encoding="utf-8",
+                    )
+                    stdout = io.StringIO()
+                    with (
+                        patch("check_translation_english_leakage.configured_locales", return_value=["fr"]),
+                        patch.object(sys, "argv", ["checker", "--fail-on-english-fallback", str(bundle)]),
+                        redirect_stdout(stdout),
+                    ):
+                        result = checker_main()
+                    self.assertEqual(result, expected)
+                    self.assertEqual("markdown_summary_dividers_mismatch" in stdout.getvalue(), bool(expected))
+
+    def test_summary_divider_sample_inside_a_fence_is_not_a_manual_summary(self):
+        source = "```markdown\n<!--more-->\n```"
+        translated = "```markdown\n<!--suite-->\n```"
+        self.assertEqual(markdown_structure_differences(source, translated), {})
 
     def test_strict_gate_blocks_missing_source_headings(self):
         with TemporaryDirectory() as temporary_directory:
@@ -3799,6 +3944,210 @@ class FencedProseTests(unittest.TestCase):
         self.assertEqual(result, 1)
         self.assertIn("copied_english_yaml_description", stdout.getvalue())
 
+    def test_extracts_copied_values_from_evaluation_record_slots(self):
+        fence = chr(96) * 3
+        source = (
+            "## Test Before Customizing\n\n"
+            "Use a saved task to compare the skill behavior.\n\n"
+            f"{fence}yaml\n"
+            "# Illustrative evaluation record, not a skill configuration schema\n"
+            'job: "review a settings page"\n'
+            'input: "same source revision and test data"\n'
+            "variants:\n"
+            '  - "agent without the selected skill"\n'
+            '  - "same agent with the selected skill"\n'
+            "acceptance:\n"
+            '  - "required actions remain visible"\n'
+            '  - "keyboard navigation works"\n'
+            '  - "mobile layout remains usable"\n'
+            "record:\n"
+            '  - "skill source and revision"\n'
+            '  - "model and enabled tools"\n'
+            '  - "completed checks and retained evidence"\n'
+            '  - "elapsed time and manual corrections"\n'
+            '  - "external service usage"\n'
+            f"{fence}\n"
+        )
+        localized = (
+            source.replace("Test Before Customizing", "Test avant personnalisation")
+            .replace(
+                "Use a saved task to compare the skill behavior.",
+                "Utilisez une tâche existante pour comparer le comportement.",
+            )
+            .replace(
+                "# Illustrative evaluation record, not a skill configuration schema",
+                "# Exemple de fiche d’évaluation, pas un schéma de configuration",
+            )
+        )
+        expected = [
+            "yaml[1].acceptance[0]: required actions remain visible",
+            "yaml[1].acceptance[1]: keyboard navigation works",
+            "yaml[1].acceptance[2]: mobile layout remains usable",
+            "yaml[1].input: same source revision and test data",
+            "yaml[1].job: review a settings page",
+            "yaml[1].record[0]: skill source and revision",
+            "yaml[1].record[1]: model and enabled tools",
+            "yaml[1].record[2]: completed checks and retained evidence",
+            "yaml[1].record[3]: elapsed time and manual corrections",
+            "yaml[1].record[4]: external service usage",
+            "yaml[1].variants[0]: agent without the selected skill",
+            "yaml[1].variants[1]: same agent with the selected skill",
+        ]
+        self.assertEqual(
+            copied_english_yaml_evaluation_record_slots(source, localized),
+            expected,
+        )
+
+    def test_evaluation_record_slot_matching_clears_partial_and_full_translation(self):
+        fence = chr(96) * 3
+        source = (
+            f"{fence}yaml\n"
+            'job: "review a settings page"\n'
+            'input: "same source revision and test data"\n'
+            "variants:\n"
+            '  - "agent without the selected skill"\n'
+            '  - "same agent with the selected skill"\n'
+            "acceptance:\n"
+            '  - "required actions remain visible"\n'
+            '  - "keyboard navigation works"\n'
+            '  - "mobile layout remains usable"\n'
+            "record:\n"
+            '  - "skill source and revision"\n'
+            '  - "model and enabled tools"\n'
+            '  - "completed checks and retained evidence"\n'
+            '  - "elapsed time and manual corrections"\n'
+            '  - "external service usage"\n'
+            f"{fence}"
+        )
+        partial = (
+            source.replace("review a settings page", "examiner une page de réglages")
+            .replace("keyboard navigation works", "la navigation au clavier fonctionne")
+        )
+        copied_partial = copied_english_yaml_evaluation_record_slots(source, partial)
+        self.assertEqual(len(copied_partial), 10)
+        self.assertNotIn("yaml[1].job: review a settings page", copied_partial)
+        self.assertNotIn(
+            "yaml[1].acceptance[1]: keyboard navigation works",
+            copied_partial,
+        )
+
+        localized = source
+        replacements = {
+            "review a settings page": "examiner une page de réglages",
+            "same source revision and test data": "même révision source et mêmes données de test",
+            "agent without the selected skill": "agent sans la compétence choisie",
+            "same agent with the selected skill": "même agent avec la compétence choisie",
+            "required actions remain visible": "les actions requises restent visibles",
+            "keyboard navigation works": "la navigation au clavier fonctionne",
+            "mobile layout remains usable": "la mise en page mobile reste utilisable",
+            "skill source and revision": "source et révision de la compétence",
+            "model and enabled tools": "modèle et outils activés",
+            "completed checks and retained evidence": "vérifications terminées et preuves conservées",
+            "elapsed time and manual corrections": "temps écoulé et corrections manuelles",
+            "external service usage": "utilisation des services externes",
+        }
+        for original, translation in replacements.items():
+            localized = localized.replace(original, translation)
+        self.assertEqual(
+            copied_english_yaml_evaluation_record_slots(source, localized),
+            [],
+        )
+
+    def test_evaluation_record_detector_ignores_unrelated_config_and_machine_values(self):
+        fence = chr(96) * 3
+        unrelated = (
+            f"{fence}yaml\n"
+            'task_id: "job-review-42"\n'
+            'input_path: "job/input/variants/acceptance/record.json"\n'
+            "variants:\n"
+            '  - "variant_a"\n'
+            "acceptance: {exit_code: 0, status: ready}\n"
+            "record: {sha256: deadbeef}\n"
+            f"{fence}"
+        )
+        machine_values = (
+            f"{fence}yml\n"
+            'job: "job-review-42"\n'
+            'input: "{{ input_path }}"\n'
+            "variants:\n"
+            '  - "{{ variant_a }}"\n'
+            '  - "sha256=deadbeef"\n'
+            "acceptance:\n"
+            '  - "status: ready"\n'
+            '  - "exit_code: 0"\n'
+            "record:\n"
+            '  - "ready"\n'
+            '  - "/tmp/output.json"\n'
+            f"{fence}"
+        )
+        self.assertEqual(
+            copied_english_yaml_evaluation_record_slots(unrelated, unrelated),
+            [],
+        )
+        self.assertEqual(
+            copied_english_yaml_evaluation_record_slots(machine_values, machine_values),
+            [],
+        )
+
+    def test_strict_gate_reports_copied_yaml_evaluation_record_slots(self):
+        fence = chr(96) * 3
+        yaml_sample = (
+            f"{fence}yaml\n"
+            'job: "review a settings page"\n'
+            'input: "same source revision and test data"\n'
+            "variants:\n"
+            '  - "agent without the selected skill"\n'
+            "acceptance:\n"
+            '  - "required actions remain visible"\n'
+            "record:\n"
+            '  - "skill source and revision"\n'
+            f"{fence}\n"
+        )
+        with TemporaryDirectory() as temporary_directory:
+            bundle = Path(temporary_directory).resolve() / "candidate"
+            bundle.mkdir()
+            source = (
+                "---\ntitle: 'Evaluation record'\ndraft: false\n---\n"
+                "A saved evaluation record compares a skill before and after customization.\n\n"
+                + yaml_sample
+            )
+            target = (
+                "---\ntitle: 'Fiche d’évaluation'\ndraft: false\n---\n"
+                "Une fiche existante compare une compétence avant et après sa personnalisation.\n\n"
+                + yaml_sample
+            )
+            source_path = bundle / "index.en.md"
+            target_path = bundle / "index.fr.md"
+            report_path = bundle / "strict.csv"
+            source_path.write_text(source, encoding="utf-8")
+            target_path.write_text(target, encoding="utf-8")
+            stdout = io.StringIO()
+            with (
+                patch("check_translation_english_leakage.configured_locales", return_value=["fr"]),
+                patch.object(
+                    sys,
+                    "argv",
+                    [
+                        "checker",
+                        "--fail-on-english-fallback",
+                        "--csv",
+                        str(report_path),
+                        str(bundle),
+                    ],
+                ),
+                redirect_stdout(stdout),
+            ):
+                result = checker_main()
+            with report_path.open(encoding="utf-8", newline="") as handle:
+                row = next(csv.DictReader(handle))
+
+        self.assertEqual(result, 1)
+        self.assertIn("copied_english_yaml_evaluation_record", stdout.getvalue())
+        self.assertIn(
+            "yaml[1].job: review a settings page",
+            row["copied_english_yaml_evaluation_records"],
+        )
+
     def test_strict_gate_blocks_unchanged_english_yaml_sample_value(self):
         with TemporaryDirectory() as temporary_directory:
             bundle = Path(temporary_directory).resolve() / "candidate"
@@ -3999,6 +4348,15 @@ print('She said "Continue before saving"')
 
         self.assertEqual(split_word_emphasis(japanese, "ja"), [])
         self.assertEqual(split_word_emphasis(chinese, "zh"), [])
+
+    def test_list_marker_does_not_consume_the_first_emphasis_span(self):
+        japanese = "* [**ウイルス対策ソフト**](https://example.com/)と**ファイアウォール**を使う。"
+        self.assertEqual(split_word_emphasis(japanese, "ja"), [])
+
+        particle_only = "  * **概要**: 内容**は**次の通りです。"
+        findings = split_word_emphasis(particle_only, "ja")
+        self.assertEqual(len(findings), 1)
+        self.assertIn("内容**は**次の通り", findings[0])
 
     def test_flags_a_japanese_particle_bolded_by_itself(self):
         self.assertEqual(len(split_word_emphasis("内容**は**次の通りです。", "ja")), 1)
@@ -4289,6 +4647,45 @@ print('She said "Continue before saving"')
         findings = copied_english_mixed_phrases(source, target, "ar")
 
         self.assertTrue(any("Please review" in finding for finding in findings))
+
+    def test_resume_filter_examples_do_not_mask_copied_reader_prose(self):
+        examples = (
+            "leverage, utilize, dive deep, delve, embark, game-changer, groundbreaking, "
+            "cutting-edge, pivotal, tapestry, harness, moreover, in conclusion, "
+            "it's worth noting, ever-evolving, landscape, testament, not only...but also"
+        )
+        source_text = (
+            "---\ntitle: 'Writing guidance for résumés'\n---\n"
+            f"- **Banned words and phrases**: {examples}\n"
+            "- **No filler openers**: \"It's important to note that X\" means use X directly.\n\n"
+        )
+        target_text = (
+            "---\ntitle: 'إرشادات كتابة السيرة الذاتية'\n---\n"
+            f"- **كلمات وعبارات محظورة**: {examples.replace(', ', ' و')}\n"
+            "- **مقدمة خالية من الحشو**: استخدم \"X\" بدلاً من \"It's important to note that X\".\n\n"
+        )
+        with TemporaryDirectory() as temporary_directory:
+            root = Path(temporary_directory)
+            for name in ("ats-resume-improver-ai-powered-resume-optimizer", "other-article"):
+                with self.subTest(bundle=name):
+                    bundle = root / name
+                    bundle.mkdir()
+                    source = bundle / "index.en.md"
+                    target = bundle / "index.ar.md"
+                    source.write_text(source_text, encoding="utf-8")
+                    target.write_text(target_text, encoding="utf-8")
+                    examples_only = audit_bundle(source, ["ar"])[0]["copied_english_mixed_phrases"]
+                    if name == "other-article":
+                        self.assertIn("It's important to note that", examples_only.split(" | "))
+                        continue
+                    self.assertNotIn("dive deep", examples_only)
+                    self.assertNotIn("It's important to note that", examples_only.split(" | "))
+                    sentence = "The review will dive deep into this topic. It's important to note that X."
+                    source.write_text(source_text + sentence, encoding="utf-8")
+                    target.write_text(target_text + "يوضح هذا المثال التعليمات. " + sentence, encoding="utf-8")
+                    with_reader_prose = audit_bundle(source, ["ar"])[0]["copied_english_mixed_phrases"]
+                    self.assertIn("dive deep", with_reader_prose)
+                    self.assertIn("It's important to note that", with_reader_prose.split(" | "))
 
     def test_strict_gate_blocks_generic_technical_descriptors(self):
         with TemporaryDirectory() as temporary_directory:

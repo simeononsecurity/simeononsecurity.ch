@@ -26,6 +26,9 @@
   can miss bundles or count drafts as published.
 - Check existing files for valid YAML, published status, nonempty translated
   bodies, and missing sections. File existence alone does not establish coverage.
+- Preserve an existing `<!--more-->` summary divider as an exact standalone
+  marker at the corresponding point in the translation. A translated comment,
+  changed case, or added spaces inside the marker bypasses Hugo's manual summary.
 - Before recording bundle claims, run the strict English-fallback and structure
   checker on each selected bundle. Record absent locale files separately from
   present but incomplete files, and assign repairs for both sets. A present
@@ -154,6 +157,10 @@
 
 - Translate the full body and reader-facing metadata, including image alt text
   and captions. Keep technical names accurate and use Gurmukhi for Punjabi.
+- Run strict checks with `--cover-metadata-base <review-base>` on changed bundles.
+  The check catches newly missing source-backed `coverAlt` and `coverCaption`
+  fields in changed or new locale files. Unchanged legacy gaps stay in the
+  repair queue. Describe the locale's actual cover when it uses different art.
 - Translate reader-facing `genre` and `tags` values while preserving array order
   and count. Retain product names, model identifiers, and other proper nouns where
   translation would change the reference. Screen every identical source tag and
@@ -554,6 +561,9 @@
   phrase rather than a long sentence. Review Japanese and Chinese boundaries
   manually; the automated split-word check skips those scripts because they do
   not use spaces between words.
+  Ignore the leading unordered-list marker when pairing emphasis delimiters
+  for the Japanese particle check. Verify linked and adjacent bold terms in
+  rendered prose before treating the finding as an emphasized particle.
 - Do not align emphasis by applying document-wide character offsets or marker
   count substitutions. Use exact source-matched spans or parsed Markdown tokens,
   then inspect each changed sentence for duplicated text, broken words, and
@@ -751,6 +761,11 @@
   keep those literal strings identical in every locale and translate the
   surrounding instructions. Compare any quoted removal or matching rule with
   the corresponding text in the example; preserve order and duplicate entries.
+  Keep the exact banned-word list and quoted filler-opener example in the ATS
+  Resume Improver article. The mixed-phrase screen skips those literal examples
+  in this bundle and still checks the same words when they appear in prose.
+  Translate explanatory terms such as applicant tracking systems and context
+  window while preserving the abbreviation ATS.
   An unlabeled code fence can still contain reader-facing labels or explanatory
   placeholders alongside literal data. The checker reports unchanged prose lines
   from unlabeled fences as `copied_unlabeled_fence_line`; translate those labels
@@ -1006,6 +1021,11 @@
   `description:` fields when the example allows localization. Preserve the key
   and interface identifiers. For example, localize `description: Uplink to Core`
   while keeping the interface name intact.
+  In an evaluation-record sample, translate natural-language strings at the
+  top-level `job` and `input` fields and in the `variants`, `acceptance`, and
+  `record` string lists. Keep the keys and schema. Preserve placeholders, paths,
+  identifiers, status values, and other machine data. The strict gate reports
+  copied text at these slots as `copied_english_yaml_evaluation_record`.
   The checker also flags unchanged prose in executable-fence comments or
   natural-language command strings, and Markdown emphasis that splits a word.
   Preserve command syntax and classify fixed output separately.
@@ -1086,6 +1106,13 @@
   English-fallback gate does not detect text copied from another locale, so
   inspect parallel German, French, Italian, and other language files for
   cross-language carryover before freezing the candidate.
+- Treat a source-matched Windows path that fills an entire table cell as a
+  literal identifier, such as `AppData\\Local\\` or
+  `C:\\Users\\username\\AppData\\Local\\Temp\\`. Exempt only the path-only
+  cell. Keep a cell eligible for English-fallback review when reader-facing
+  wording appears beside the path. Accept identical words only when the exact
+  full cell is valid target-language vocabulary, such as French `Action`, and
+  keep longer English phrases such as `Action required` eligible for review.
 - The repository-wide CI regression gate uses
   `--fail-on-english-body-fallback` to block copied English bodies or prose
   paragraphs and English-dominant bodies without failing on unrelated legacy

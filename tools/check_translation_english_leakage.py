@@ -20,6 +20,7 @@ import csv
 import datetime as dt
 import json
 import re
+import subprocess
 import sys
 import tomllib
 import unicodedata
@@ -146,6 +147,18 @@ MIXED_PHRASE_FIXED_TITLES = {
     "under secretary of defense for intelligence and security",
 }
 MIXED_PHRASE_STRICT_BLOCKER_THRESHOLD = 20
+ATS_FILTER_EXAMPLE_TERMS = (
+    "leverage", "utilize", "dive deep", "delve", "embark", "game-changer",
+    "groundbreaking", "cutting-edge", "pivotal", "tapestry", "harness",
+    "moreover", "in conclusion", "it's worth noting", "ever-evolving",
+    "landscape", "testament", "not only...but also",
+)
+ATS_FILTER_EXAMPLES = re.compile(
+    r"(?<![\w-])"
+    + r"(?:(?:,|،)[ \t]*|[ \t]+و[ \t]*)".join(re.escape(term) for term in ATS_FILTER_EXAMPLE_TERMS)
+    + r"(?![\w-])"
+    + r'|"It\'s important to note that X"|“It\'s important to note that X”'
+)
 LOCALE_ACCEPTED_TAXONOMY_LOANWORDS = {
     "de": {"cloud computing", "python interpreter"},
     "it": {"cloud computing"},
@@ -265,7 +278,7 @@ CSV_FIELDS = [
     "exact_english_sentences", "copied_reader_fenced_lines",
     "copied_english_fenced_formulas",
     "copied_reader_code_prose", "copied_unlabeled_fence_lines", "copied_english_spans",
-    "copied_english_yaml_descriptions",
+    "copied_english_yaml_descriptions", "copied_english_yaml_evaluation_records",
     "split_word_emphasis", "english_dominant_paragraphs",
     "copied_english_table_cells", "copied_english_headings",
     "copied_english_metadata", "taxonomy_count_differences",
@@ -497,7 +510,10 @@ def yaml_front_matter_lists(header: str, key: str) -> list[str]:
 
 
 def read_page(path: Path) -> tuple[dict, str]:
-    text = path.read_text(encoding="utf-8", errors="replace")
+    return parse_page(path.read_text(encoding="utf-8", errors="replace"))
+
+
+def parse_page(text: str) -> tuple[dict, str]:
     match = re.match(r"\A---\s*\n(.*?)\n---\s*\n(.*)\Z", text, re.S)
     if not match:
         return {}, text
@@ -1293,6 +1309,10 @@ def english_reader_code_prose_fallback(source: str, target: str) -> list[str]:
 def split_word_emphasis(text: str, locale: str | None = None) -> list[str]:
     """Find emphasis spans embedded in words or isolated Japanese particles."""
     visible = visible_text(strip_fenced_blocks(text))
+    japanese = locale is not None and locale.lower() == "ja"
+    if japanese:
+        # Keep a list marker from shifting the pairs tested for isolated particles.
+        visible = re.sub(r"(?m)^([ 	]*)\*(?=[ 	])", r"\1 ", visible)
     findings = []
     spans = re.finditer(r"(?<!\\)(\*\*|__|\*|_)(.+?)(?<!\\)(\*\*|__|\*|_)", visible)
     japanese_particles = {
@@ -1318,7 +1338,7 @@ def split_word_emphasis(text: str, locale: str | None = None) -> list[str]:
         )
         isolates_particle = (
             start_marker.startswith("*")
-            and locale and locale.lower() == "ja" and span_text in japanese_particles
+            and japanese and span_text in japanese_particles
         )
         if not (splits_word or isolates_particle):
             continue
@@ -1615,6 +1635,111 @@ def copied_english_yaml_descriptions(source: str, target: str) -> list[str]:
     )
 
 
+def _yaml_evaluation_reader_text(value: str) -> bool:
+    """Accept natural-language values, not identifiers or machine syntax."""
+    if not re.fullmatch(r"[A-Za-z][A-Za-z'’ ,.!?()-]*", value.strip()):
+        return False
+    words = re.findall(r"[A-Za-z]+(?:'[A-Za-z]+)?", value)
+    return len(words) >= 3 and bool(re.search(r"\s", value))
+
+
+def _quoted_yaml_string(value: str) -> str | None:
+    """Read the JSON-compatible double-quoted strings used in this sample."""
+    if not re.fullmatch(r'"(?:\\.|[^"\\])*"', value.strip()):
+        return None
+    try:
+        parsed = json.loads(value.strip())
+    except json.JSONDecodeError:
+        return None
+    return parsed if isinstance(parsed, str) else None
+
+
+def _yaml_evaluation_record_fields(body: str) -> dict[str, list[str] | str] | None:
+    """Parse only the confirmed evaluation-record mapping and sequence shape."""
+    expected = {"job", "input", "variants", "acceptance", "record"}
+    fields: dict[str, list[str] | str] = {}
+    lines = body.splitlines()
+    index = 0
+    while index < len(lines):
+        line = lines[index]
+        if not line.strip() or line.lstrip().startswith("#"):
+            index += 1
+            continue
+        top_level = re.fullmatch(
+            r"([A-Za-z_][A-Za-z0-9_-]*):(?:[ \t]+(.*?))?[ \t]*",
+            line,
+        )
+        if not top_level:
+            return None
+        key, raw_value = top_level.group(1), (top_level.group(2) or "").strip()
+        if key not in expected or key in fields:
+            return None
+        index += 1
+        if key in {"job", "input"}:
+            value = _quoted_yaml_string(raw_value)
+            if value is None:
+                return None
+            fields[key] = value
+            continue
+        if raw_value:
+            return None
+        items = []
+        while index < len(lines):
+            item_line = lines[index]
+            if not item_line.strip() or item_line.lstrip().startswith("#"):
+                index += 1
+                continue
+            if re.match(r"^[A-Za-z_][A-Za-z0-9_-]*:", item_line):
+                break
+            item = re.fullmatch(r' {2}-[ \t]+("(?:\\.|[^"\\])*")[ \t]*', item_line)
+            if not item:
+                return None
+            value = _quoted_yaml_string(item.group(1))
+            if value is None:
+                return None
+            items.append(value)
+            index += 1
+        if not items:
+            return None
+        fields[key] = items
+    return fields if set(fields) == expected else None
+
+
+def reader_fenced_yaml_evaluation_record_slots(text: str) -> dict[str, str]:
+    """Extract prose from the source-confirmed job/input/list evaluation sample."""
+    slots: dict[str, str] = {}
+    yaml_index = 0
+    for block in fenced_blocks(text):
+        if block["language"] not in {"yaml", "yml"}:
+            continue
+        yaml_index += 1
+        fields = _yaml_evaluation_record_fields(str(block["body"]))
+        if fields is None:
+            continue
+        for key in ("job", "input"):
+            value = fields[key]
+            if isinstance(value, str) and _yaml_evaluation_reader_text(value):
+                slots[f"yaml[{yaml_index}].{key}"] = normalize(value)
+        for key in ("variants", "acceptance", "record"):
+            values = fields[key]
+            if isinstance(values, list):
+                for item_index, value in enumerate(values):
+                    if _yaml_evaluation_reader_text(value):
+                        slots[f"yaml[{yaml_index}].{key}[{item_index}]"] = normalize(value)
+    return slots
+
+
+def copied_english_yaml_evaluation_record_slots(source: str, target: str) -> list[str]:
+    """Find source-identical reader text at matching evaluation-record slots."""
+    source_slots = reader_fenced_yaml_evaluation_record_slots(source)
+    target_slots = reader_fenced_yaml_evaluation_record_slots(target)
+    return [
+        f"{slot}: {source_slots[slot]}"
+        for slot in sorted(source_slots.keys() & target_slots.keys())
+        if source_slots[slot] == target_slots[slot]
+    ]
+
+
 def normalize_underlined_headings(text: str, *, final_line_only: bool = False) -> str:
     """Express Setext headings as equivalent ATX headings for structure checks."""
     underline = re.compile(r"^ {0,3}(=+|-+)[ \t]*\r?$", re.M)
@@ -1872,6 +1997,15 @@ def markdown_structure_differences(source: str, target: str) -> dict[str, tuple[
         for key in source_shape
         if source_shape[key] != target_shape[key]
     }
+    if "<!--more-->" in source:
+        source_dividers = sum(
+            line.strip() == "<!--more-->" for line in strip_fenced_blocks(source).splitlines()
+        )
+        target_dividers = sum(
+            line.strip() == "<!--more-->" for line in strip_fenced_blocks(target).splitlines()
+        )
+        if source_dividers and source_dividers != target_dividers:
+            differences["summary_dividers"] = (source_dividers, target_dividers)
     if any(row not in source_crossings for row in target_crossings):
         differences["cross_cell_bold_rows"] = (source_crossings, target_crossings)
     if "link_targets" in differences and localized_fragment_targets_match(source, target):
@@ -1881,7 +2015,7 @@ def markdown_structure_differences(source: str, target: str) -> dict[str, tuple[
 
 TABLE_SHARED_TERMS = {
     "ca": {"component", "cost", "model"},
-    "fr": {"description", "performance", "test"},
+    "fr": {"action", "description", "performance", "test"},
     "nl": {"model"},
     "pl": {"model", "test"},
     "ro": {"cost", "model", "test"},
@@ -1903,6 +2037,25 @@ TABLE_FIXED_NAMES = {
     "n a bigquery dataplex",
     "cloud platform and infrastructure data management and analytics",
 }
+
+
+def windows_path_only_table_cell(cell: str) -> bool:
+    """Recognize a Windows path identifier without suppressing adjacent prose."""
+    candidate = cell.strip().strip("*_`").strip()
+    if re.fullmatch(r"%[A-Za-z_][A-Za-z0-9_]*%", candidate):
+        return True
+
+    drive_rooted = bool(re.match(r"^[A-Za-z]:[\\/]", candidate))
+    if not drive_rooted and "\\" not in candidate:
+        return False
+    path = candidate[3:] if drive_rooted else candidate
+    segments = [part for part in re.split(r"[\\/]", path) if part]
+    allowed_component = re.compile(r"[A-Za-z0-9_.%<>-]+")
+    spaced_path_components = {"Common Files", "Program Files", "Program Files (x86)"}
+    return all(
+        allowed_component.fullmatch(part) or part in spaced_path_components
+        for part in segments
+    ) and (bool(segments) or drive_rooted)
 
 
 def copied_english_table_cells(
@@ -1982,6 +2135,8 @@ def copied_english_table_cells(
     for table_index, target_table in enumerate(target_tables, start=1):
         for row_index, target_row in enumerate(target_table, start=1):
             for cell_index, target_cell in enumerate(target_row, start=1):
+                if windows_path_only_table_cell(target_cell):
+                    continue
                 normalized = normalize(target_cell)
                 words = normalized.split()
                 openrouter_endpoint_id = (
@@ -2759,10 +2914,58 @@ def published(metadata: dict) -> bool:
         return True
 
 
-def audit_bundle(source: Path, locales: list[str]) -> list[dict[str, str]]:
+COVER_METADATA_REASONS = {
+    "coverAlt": "missing_localized_cover_alt",
+    "coverCaption": "missing_localized_cover_caption",
+}
+
+
+def populated_cover_field(metadata: dict, key: str) -> bool:
+    value = metadata.get(key)
+    return isinstance(value, str) and value.strip().casefold() not in {"", "null", "~"}
+
+
+def cover_metadata_regressions(
+    source: dict, target: dict, previous_source: dict, previous_target: dict | None
+) -> list[str]:
+    """Find source-backed cover fields lost or omitted since the baseline."""
+    return [
+        reason for key, reason in COVER_METADATA_REASONS.items()
+        if populated_cover_field(source, key)
+        and not populated_cover_field(target, key)
+        and (
+            previous_target is None
+            or populated_cover_field(previous_target, key)
+            or not populated_cover_field(previous_source, key)
+        )
+    ]
+
+
+def git_page_metadata(commit: str, path: str) -> dict:
+    data = subprocess.check_output(["git", "show", f"{commit}:{path}"], cwd=ROOT)
+    return parse_page(data.decode("utf-8", errors="replace"))[0]
+
+
+def audit_bundle(
+    source: Path, locales: list[str], *, cover_metadata_base: str | None = None
+) -> list[dict[str, str]]:
     source_meta, source_body = read_page(source)
     if not published(source_meta):
         return []
+    previous_paths: set[str] = set()
+    previous_source: dict = {}
+    check_cover_metadata = cover_metadata_base is not None and any(
+        populated_cover_field(source_meta, key) for key in COVER_METADATA_REASONS
+    )
+    if check_cover_metadata:
+        source_path = source.relative_to(ROOT)
+        old_paths = subprocess.check_output(
+            ["git", "ls-tree", "-r", "--name-only", "-z", cover_metadata_base, "--",
+             source_path.parent.as_posix()], cwd=ROOT,
+        )
+        previous_paths = set(old_paths.decode("utf-8").split("\0"))
+        if source_path.as_posix() in previous_paths:
+            previous_source = git_page_metadata(cover_metadata_base, source_path.as_posix())
     source_paragraphs = {
         normalize(part)
         for part in re.split(r"\n\s*\n", visible_text(source_body))
@@ -2821,7 +3024,14 @@ def audit_bundle(source: Path, locales: list[str]) -> list[dict[str, str]]:
             if sum(word in ENGLISH_STOPWORDS for word in sentence.split()) >= 2
         ]
         copied_spans = copied_english_prose_spans(source_body, body)
-        copied_mixed_phrases = copied_english_mixed_phrases(source_body, body, locale)
+        if source.parent.name == "ats-resume-improver-ai-powered-resume-optimizer":
+            # The documented filter evaluates these exact English examples.
+            # Keep equivalent words elsewhere subject to the prose screen.
+            mixed_source = ATS_FILTER_EXAMPLES.sub(" | ", source_body)
+            mixed_target = ATS_FILTER_EXAMPLES.sub(" | ", body)
+        else:
+            mixed_source, mixed_target = source_body, body
+        copied_mixed_phrases = copied_english_mixed_phrases(mixed_source, mixed_target, locale)
         copied_generic_terms = copied_english_generic_terms(source_body, body, locale)
         if locale in LOWERCASE_GENERIC_ENGLISH_TERMS:
             metadata_terms = set()
@@ -2896,6 +3106,18 @@ def audit_bundle(source: Path, locales: list[str]) -> list[dict[str, str]]:
             reasons.append("copied_english_metadata")
         if any(key in copied_metadata for key in ("description", "coverAlt", "coverCaption")):
             reasons.append("copied_english_reader_metadata")
+        if check_cover_metadata and any(
+            not populated_cover_field(metadata, key) for key in COVER_METADATA_REASONS
+            if populated_cover_field(source_meta, key)
+        ):
+            target_path = target.relative_to(ROOT).as_posix()
+            previous_target = (
+                git_page_metadata(cover_metadata_base, target_path)
+                if target_path in previous_paths else None
+            )
+            reasons.extend(cover_metadata_regressions(
+                source_meta, metadata, previous_source, previous_target
+            ))
         copied_taxonomy = copied_english_taxonomy(source_meta, metadata)
         copied_generic_taxonomy = copied_generic_english_taxonomy(
             source_meta, metadata, locale
@@ -2924,6 +3146,11 @@ def audit_bundle(source: Path, locales: list[str]) -> list[dict[str, str]]:
         copied_yaml_descriptions = copied_english_yaml_descriptions(source_body, body)
         if copied_yaml_descriptions:
             reasons.append("copied_english_yaml_description")
+        copied_yaml_evaluation_records = copied_english_yaml_evaluation_record_slots(
+            source_body, body
+        )
+        if copied_yaml_evaluation_records:
+            reasons.append("copied_english_yaml_evaluation_record")
         english_code_fallback = english_reader_code_prose_fallback(source_body, body)
         if english_code_fallback:
             reasons.append("English_reader_code_prose_fallback")
@@ -3011,6 +3238,9 @@ def audit_bundle(source: Path, locales: list[str]) -> list[dict[str, str]]:
                 "copied_english_fenced_formulas": " | ".join(copied_fence_formulas),
                 "copied_reader_code_prose": " | ".join(copied_code_prose),
                 "copied_english_yaml_descriptions": " | ".join(copied_yaml_descriptions),
+                "copied_english_yaml_evaluation_records": " | ".join(
+                    copied_yaml_evaluation_records
+                ),
                 "english_reader_code_prose_fallback": " | ".join(english_code_fallback),
                 "copied_unlabeled_fence_lines": " | ".join(copied_unlabeled_fence),
                 "copied_english_spans": " | ".join(sorted(copied_spans)),
@@ -3063,6 +3293,10 @@ def main() -> int:
     parser.add_argument("paths", nargs="*", type=Path, help="article bundle directories or index.en.md files")
     parser.add_argument("--all", action="store_true", help="scan all published article bundles")
     parser.add_argument("--csv", type=Path, help="write findings to this CSV path")
+    parser.add_argument(
+        "--cover-metadata-base", metavar="GIT_REF",
+        help="in strict mode, compare localized cover metadata against this Git baseline",
+    )
     gate_modes = parser.add_mutually_exclusive_group()
     gate_modes.add_argument(
         "--fail-on-english-fallback",
@@ -3094,7 +3328,16 @@ def main() -> int:
     args = parser.parse_args()
     if not args.all and not args.paths:
         parser.error("provide article paths or --all")
+    if args.cover_metadata_base is not None and not args.fail_on_english_fallback:
+        parser.error("--cover-metadata-base requires --fail-on-english-fallback")
     try:
+        cover_metadata_base = None
+        if args.cover_metadata_base is not None:
+            cover_metadata_base = subprocess.check_output(
+                ["git", "rev-parse", "--verify", "--end-of-options",
+                 f"{args.cover_metadata_base}^{{commit}}"], cwd=ROOT, text=True,
+                stderr=subprocess.DEVNULL,
+            ).strip()
         locales = configured_locales()
         sources: set[Path] = set()
         if args.all:
@@ -3106,8 +3349,11 @@ def main() -> int:
             if path.name != "index.en.md" or not path.is_file():
                 raise ValueError(f"expected an existing index.en.md or article directory: {item}")
             sources.add(path)
-        findings = [row for source in sorted(sources) for row in audit_bundle(source, locales)]
-    except (OSError, ValueError, tomllib.TOMLDecodeError) as exc:
+        findings = [
+            row for source in sorted(sources)
+            for row in audit_bundle(source, locales, cover_metadata_base=cover_metadata_base)
+        ]
+    except (OSError, ValueError, tomllib.TOMLDecodeError, subprocess.CalledProcessError) as exc:
         print(f"translation leakage screen failed: {exc}", file=sys.stderr)
         return 2
 
@@ -3132,6 +3378,7 @@ def main() -> int:
             "copied_english_generic_link_label",
             "English_reader_code_prose_fallback",
             "copied_english_yaml_description",
+            "copied_english_yaml_evaluation_record",
             "copied_english_acronym_expansion",
             "missing_acronym_key",
             "copied_english_internal_link_label",
@@ -3140,6 +3387,7 @@ def main() -> int:
             "high_density_copied_english_mixed_phrases",
             "copied_english_generic_term",
             "copied_english_reader_metadata",
+            *COVER_METADATA_REASONS.values(),
             "English_reader_table_cell_copy",
             "copied_generic_english_taxonomy",
             "missing_canonical_chocolatey_tags",
