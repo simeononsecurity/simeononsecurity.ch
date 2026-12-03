@@ -4,7 +4,7 @@ date: 2026-12-03
 lastmod: 2026-12-03
 toc: true
 draft: false
-description: "Compare post-quantum cryptography with RSA and ECC, measure TLS and signature size costs, and plan deployment around FIPS 140-3 and vendor limits."
+description: "Compare quantum risks for RSA and AES, read RSA-2048 attack estimates, and plan a post-quantum migration around TLS, vendor support, and FIPS 140-3."
 genre: ["Cryptography", "Cybersecurity"]
 tags: ["post-quantum cryptography", "RSA", "ML-KEM", "ML-DSA", "TLS 1.3", "FIPS 140-3", "cryptographic migration"]
 cover: "/img/cover/post-quantum-cryptography-rsa-migration.webp"
@@ -14,11 +14,14 @@ coverCaption: ""
 
 **Post-quantum cryptography (PQC)** replaces public-key algorithms whose underlying math a sufficiently capable quantum computer would defeat. The security improvement comes from changing the hard problem. RSA relies on the difficulty of factoring a large integer. **ML-KEM**, the NIST standard for post-quantum key establishment, relies on a lattice problem with no known practical attack at its standardized parameters. Modern symmetric encryption such as AES serves a different purpose and remains part of the design. [NIST overview of post-quantum cryptography](https://www.nist.gov/cybersecurity/what-post-quantum-cryptography) · [NIST transition roadmap](https://csrc.nist.gov/pubs/ir/8547/final)
 
+**RSA-2048 is vulnerable in theory. As of December 3, 2026, there is no publicly verified break of a properly generated RSA-2048 modulus.** The quantum algorithm exists. Public hardware demonstrations are still far short of the error-corrected computation a full attack would require. AI-assisted research has reduced some estimates of the work involved, and these advances deserve attention even before suitable hardware exists. [NIST transition roadmap](https://csrc.nist.gov/pubs/ir/8547/final) · [BSI December 2026 assessment](https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/261203_Umstieg_quantensichere_Kryptografie.html) · [AI-assisted RSA-2048 circuit research](https://arxiv.org/abs/2611.31158)
+
 Start with **connections carrying information worth stealing now and decrypting later**. Upgrade key establishment on every relevant network leg, then move authentication and signing along their own paths. Standards and software support already exist for some deployments. The gap appears when an application hides the setting, one peer cannot negotiate the group, or the required **FIPS 140-3 module** lacks an approved service for the operation.
 
 ## Key takeaways
 
 - **RSA and elliptic curves share a quantum weakness.** Larger RSA keys increase classical security margins but leave the factoring problem in place. Shor's algorithm also applies to the discrete logarithm problems behind common Diffie-Hellman and elliptic-curve schemes.
+- **A future RSA-2048 break would still take time.** Published estimates for some hypothetical machines range from hours to days, with large differences in architecture and resource assumptions. AES faces a different quantum threat, a generic speedup for searching keys.
 - **A secure connection has multiple cryptographic jobs.** A TLS connection might use hybrid ML-KEM key establishment, an RSA or ECDSA certificate, and AES-GCM for data in transit. Each choice answers a different security question.
 - **FIPS 203 and FIPS 140-3 answer different questions.** The first defines ML-KEM. The second covers validation requirements for a specific cryptographic module. Confirm the approved operation in the exact version, platform, and mode under consideration.
 - **Use negotiation evidence.** A browser, load balancer, VPN, application, or server supporting PQC in a release note tells you little about a session until you check both endpoints and the selected algorithm.
@@ -34,11 +37,39 @@ Moving from RSA-2048 to **RSA-3072** improves the classical margin. NIST's key-m
 
 **ML-KEM** changes the underlying problem to Module Learning With Errors. A useful way to read the name is to picture a large collection of structured equations with small errors added. Recovering the hidden information from the public data requires solving a different problem from factoring RSA or computing an elliptic-curve discrete logarithm. **ML-DSA** also draws on structured lattices, with a different cryptographic job. **SLH-DSA** builds signatures from hash functions and supplies an approved signing alternative from a different mathematical family. [FIPS 203](https://csrc.nist.gov/pubs/fips/203/final) · [FIPS 204](https://csrc.nist.gov/pubs/fips/204/final) · [FIPS 205](https://csrc.nist.gov/pubs/fips/205/final)
 
+### What today's quantum processors have demonstrated
+
+A **physical qubit** is a hardware element subject to noise. A **logical qubit** encodes quantum information across physical qubits so the machine detects and corrects errors as it runs. The relevant measure is how many reliable logical operations the machine sustains across a large computation. A raw qubit count leaves out error rates, the supported operations, and the time needed to finish a circuit. [NIST research on fault-tolerant neutral-atom computing](https://www.nist.gov/publications/fault-tolerant-neutral-atom-architecture-universal-quantum-computation)
+
+In December 2026, Quantinuum researchers reported **real-time error decoding and universal logical operations** on Helios using a code that encodes eight logical qubits in 30 physical qubits. The experiment demonstrates a way to correct errors during useful operations on a small encoded block. A full-size Shor run would need a much larger system able to sustain the required logical operations and error correction through the entire computation. Experiments on small integers or circuits with known answers do not establish this capability. [Quantinuum hardware report](https://www.quantinuum.com/blog/quantinuum-demonstrates-real-time-decoding-with-universal-logic) · [Experimental paper](https://arxiv.org/abs/2612.02257)
+
+### How long would a quantum RSA-2048 attack take?
+
+**Polynomial time describes how the work scales with input size.** At a specific key size, the machine still runs a large circuit. The time depends on how quickly it runs error correction, executes logical operations, and responds to measurements. Extra hardware lets a design run some work in parallel. Different designs produce different estimates for the same key size. [Shor's factoring paper](https://arxiv.org/abs/quant-ph/9508027) · [Google's RSA-2048 resource estimate](https://research.google/pubs/how-to-factor-2048-bit-rsa-integers-with-less-than-a-million-noisy-qubits/)
+
+| Published estimate for one RSA-2048 modulus | Modeled physical qubits | Projected run time |
+|---|---:|---:|
+| Craig Gidney, Google Quantum AI, 2025 | Under 1 million noisy qubits | Under 1 week |
+| Pappalardo and colleagues, 2026, compact cat-qubit design | About 23,000 cat qubits | 3.14 days |
+| Pappalardo and colleagues, 2026, faster cat-qubit design | About 611,000 cat qubits | 1.25 hours |
+
+These are **resource estimates for proposed machines**. Both studies assume a 1-microsecond error-correction cycle and 10-microsecond control reaction time. Gidney uses a surface code and a 0.1% gate error rate. The quoted cat-qubit configurations assume a circuit-level phase-flip probability of 0.05% and no bit flips. Raw qubit counts across designs do not measure equivalent capability. The estimates address how long a run might take once suitable hardware exists. They give no date for when such hardware will be ready. [Google resource estimate](https://research.google/pubs/how-to-factor-2048-bit-rsa-integers-with-less-than-a-million-noisy-qubits/) · [Cat-qubit resource estimates](https://arxiv.org/abs/2610.37839v2)
+
+**One successful run targets one modulus.** Recovering the private key for a reused RSA certificate would affect every system relying on the same key. Other independently generated keys would still need separate attacks, and prior forward-secret TLS sessions have their own ephemeral exchanges. This distinction matters when you inventory shared certificate keys and older RSA key transport. [NIST SP 800-56B Rev. 2](https://csrc.nist.gov/pubs/sp/800/56/b/r2/final) · [TLS 1.3, RFC 9846](https://www.rfc-editor.org/rfc/rfc9846.html)
+
 ### Why AES remains in the stack
 
-**AES** protects bulk data using a secret key shared by both parties. Grover's algorithm offers a theoretical quadratic speedup for unstructured key search under an idealized model. Real costs depend on the quantum resources needed for the search, including circuit depth and error correction. [NIST AES standard](https://csrc.nist.gov/pubs/fips/197/final) · [NIST transition roadmap](https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8547.pdf)
+**AES** protects bulk data using a secret key shared by both parties. Shor exploits factoring and discrete logarithms, the math behind traditional public-key schemes. For AES, the generic quantum threat is **Grover's algorithm**, which reduces the number of trials in an idealized key search from roughly `2^k` to `2^(k/2)` for a `k`-bit key. This is a quadratic speedup. The search cost still grows exponentially with key length. [NIST AES standard](https://csrc.nist.gov/pubs/fips/197/final) · [NIST PQC FAQ on Grover's algorithm](https://csrc.nist.gov/projects/post-quantum-cryptography/faqs)
 
-For long-lived sensitive data, choose a **symmetric profile** with an appropriate margin and follow your applicable policy. Check **how each AES key is exchanged or wrapped** before treating a system as quantum-resistant.
+| Symmetric cipher | Classical exhaustive search, order of trials | Idealized Grover search, order of queries |
+|---|---:|---:|
+| AES-128 | `2^128` | `2^64` |
+| AES-192 | `2^192` | `2^96` |
+| AES-256 | `2^256` | `2^128` |
+
+The right column counts **idealized quantum queries** under the assumption of a randomly chosen key and enough known plaintext and ciphertext to identify it. To estimate elapsed time, account for a reversible AES circuit and many sequential iterations with error correction. NIST also notes how parallelizing large searches reduces Grover's advantage relative to parallel classical search. AES-256 offers more key-search margin where your profile supports or requires it. [NIST PQC FAQ on practical quantum search](https://csrc.nist.gov/projects/post-quantum-cryptography/faqs) · [FIPS 197](https://csrc.nist.gov/pubs/fips/197/final)
+
+**Example:** An archive encrypted with AES-256 still depends on how the service protects its AES key. If the archive ships with an RSA-wrapped key, a future RSA break might expose the key and allow normal AES decryption. Keep the bulk cipher and prioritize the vulnerable **key exchange or wrapping** on each path. [NIST SP 800-56B Rev. 2, RSA key transport](https://csrc.nist.gov/pubs/sp/800/56/b/r2/final)
 
 | Cryptographic job | Current example | Post-quantum migration |
 |---|---|---|
@@ -195,7 +226,19 @@ Section 6 of the order also directs NIST to **revise CMVP processes to accelerat
 
 ## What the recent research means for wider security
 
-**Cryptanalytic research changes estimates of attack feasibility.** The UK NCSC assessed recent theoretical quantum research into a problem relevant to lattice-based PQC. NCSC found no practical threat to standardized **ML-KEM or ML-DSA** from those results and kept its migration advice. Look for the affected parameters, computing model, realistic resource requirements, and deployed primitives when assessing the operational impact of a new result. [UK NCSC statement](https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research) · [UK NCSC migration timelines](https://www.ncsc.gov.uk/guidance/pqc-migration-timelines)
+### What AI has changed about the RSA threat
+
+**AI is already helping researchers search for better circuits.** A November 2026 preprint by Li and colleagues uses an LLM to search for improved designs for the quantum arithmetic in Shor's algorithm. The team reports a projected RSA-2048 circuit requiring fewer than one billion Toffoli operations, a type of quantum gate they use to account for circuit cost. The work verifies design components and estimates logical work. It does not report executing the full circuit or recovering a real RSA-2048 key. [Li and colleagues, RSA-2048 quantum compilation](https://arxiv.org/abs/2611.31158)
+
+**AI-assisted research might reduce quantum resource requirements or help find a classical shortcut.** The second outcome would change the threat even without a quantum computer. In its December 3 assessment, Germany's BSI found no immediate, widespread threat to normally deployed cryptography based on the information available. The agency warned advances in AI-assisted mathematics might shorten existing migration timetables. For an RSA break claim, look for a representative 2,048-bit modulus, independently verified factors or a valid equivalent demonstration, and a stated cost. Weakly generated keys and reduced test cases answer narrower questions. [BSI risk assessment](https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/261203_Umstieg_quantensichere_Kryptografie.html)
+
+The same evidence boundary applies to other primitives. Anthropic reported an improved attack on **seven of ten rounds of AES-128** in July 2026. Full AES-128 uses all ten. Separately, the UK NCSC found no practical threat to standardized **ML-KEM or ML-DSA** from recent theoretical work on lattice problems and kept its migration advice. Read the affected algorithm, parameters, and computing model before changing a production decision. [Anthropic's reduced-round AES research](https://www.anthropic.com/research/discovering-cryptographic-weaknesses) · [UK NCSC assessment of post-quantum research](https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research)
+
+### What if P equals NP?
+
+**P vs. NP is an open question about classical computation.** In broad terms, P contains decision problems with polynomial-time solutions. NP contains decision problems whose proposed solutions have polynomial-time verification. The factoring decision problem asks whether a number has a nontrivial factor up to a given bound. A proposed factor is easy to check by division. An efficient method for answering those yes-or-no questions would also let you narrow the bounds until you found a factor. [Clay Mathematics Institute, P vs. NP](https://www.claymath.org/millennium/p-vs-np/) · [Stephen Cook's formal problem statement](https://www.claymath.org/wp-content/uploads/2022/06/pvsnp.pdf)
+
+**A constructive, practical P = NP result would have consequences beyond RSA.** A general efficient search would also threaten other public-key assumptions and symmetric keys, since a candidate key is easy to check against known plaintext and ciphertext. Polynomial time alone gives no practical runtime at common parameter sizes. A proof of P ≠ NP would establish a worst-case separation and still leave room for efficient factoring or attacks on particular cryptographic problems. Shor's algorithm already shows why the quantum threat to RSA requires no resolution of this classical question. [Clay Mathematics Institute, P vs. NP](https://www.claymath.org/millennium/p-vs-np/) · [Goldreich on complexity in cryptography](https://www.wisdom.weizmann.ac.il/~oded/PDF/cc-cry.pdf) · [Shor's original paper](https://arxiv.org/abs/quant-ph/9508027)
 
 **Security depends on inventory across organizational boundaries.** A business transaction might pass through browsers, managed gateways, third-party SaaS, and storage. Browser releases, managed services, and network appliances ship on separate schedules. Record the owner and evidence at each boundary, and put renewal and replacement milestones into supplier contracts.
 
@@ -258,6 +301,15 @@ For background on the hardware and computing model, read the [quantum computing 
 - [RFC 9881, ML-DSA in X.509](https://www.rfc-editor.org/rfc/rfc9881.html)
 - [RFC 9909, SLH-DSA in X.509](https://www.rfc-editor.org/rfc/rfc9909.html)
 - [RFC 9935, ML-KEM in X.509](https://www.rfc-editor.org/rfc/rfc9935.html)
+
+### Quantum hardware and cryptanalysis
+
+- [Shor's polynomial-time quantum algorithms for factoring and discrete logarithms](https://arxiv.org/abs/quant-ph/9508027)
+- [Gidney's estimate for factoring RSA-2048](https://research.google/pubs/how-to-factor-2048-bit-rsa-integers-with-less-than-a-million-noisy-qubits/)
+- [Pappalardo and colleagues, RSA-2048 resource estimates on cat qubits](https://arxiv.org/abs/2610.37839v2)
+- [Brown and colleagues, real-time error decoding on a quantum processor](https://arxiv.org/abs/2612.02257)
+- [Li and colleagues, AI-assisted compilation for RSA-2048 factoring](https://arxiv.org/abs/2611.31158)
+- [Clay Mathematics Institute, P vs. NP](https://www.claymath.org/millennium/p-vs-np/)
 
 ### Further viewing
 
