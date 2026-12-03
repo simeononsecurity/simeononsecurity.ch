@@ -1,7 +1,7 @@
 ---
 title: "Docker versus virtuele machines in 2026"
 date: 2023-02-02
-lastmod: 2026-11-15
+lastmod: 2026-12-02
 toc: true
 draft: false
 description: "Een vergelijking van Docker-containers en virtuele machines in 2026 op prestaties, beveiliging, kosten, gebruikssituaties en inzetbaarheid."
@@ -1020,7 +1020,7 @@ ______
 - [Microsoft Hyper-V-documentatie](https://docs.microsoft.com/en-us/virtualization/hyper-v-on-windows/)
 - [KVM-virtualisatie](https://www.linux-kvm.org/)
 - [CNCF Cloud Native Landscape](https://landscape.cncf.io/)
-- [Best practices voor Docker-beveiliging](https://docs.docker.com/engine/security/)
+- [Aanbevolen beveiligingsmaatregelen voor Docker](https://docs.docker.com/engine/security/)
 - [NIST-gids voor containerbeveiliging van applicaties](https://www.nist.gov/publications/application-container-security-guide)
 - [Proxmox VE](https://www.proxmox.com/en/proxmox-ve)
 - [Containerdiensten van AWS](https://aws.amazon.com/containers/)

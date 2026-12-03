@@ -1,7 +1,7 @@
 ---
 title: "PowerShell DSC：スタートガイド"
 date: 2023-04-02
-lastmod: 2026-11-12
+lastmod: 2026-12-02
 toc: true
 draft: false
 description: "PowerShell Desired State Configuration (DSC)を使用して、安全でコンプライアンスに準拠した環境のためのシステム構成を自動化および管理する方法を説明します。"
@@ -29,7 +29,7 @@ PowerShell Desired State Configuration (**DSC**) は、PowerShell に組み込�
 
 ### PowerShell DSCのインストール
 
-PowerShell DSCを使い始めるには、**Windows Management Framework (WMF)**をインストールする必要があります。WMFは、PowerShell、DSC、その他の必須管理ツールを含むパッケージです。WMFの最新版は、以下のサイトからダウンロードできます。 [Microsoft Download Center](https://www.microsoft.com/en-us/download/details.aspx?id=54616)
+PowerShell DSCを使い始めるには、**Windows Management Framework** (WMF)をインストールする必要があります。WMFは、PowerShell、DSC、その他の必須管理ツールを含むパッケージです。WMFの最新版は、以下のサイトからダウンロードできます。 [Microsoft Download Center](https://www.microsoft.com/en-us/download/details.aspx?id=54616)
 
 ______
 

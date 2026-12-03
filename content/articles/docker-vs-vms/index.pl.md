@@ -1,7 +1,7 @@
 ---
 title: "Docker a maszyny wirtualne: porównanie w 2026 roku"
 date: 2023-02-02
-lastmod: 2026-11-15
+lastmod: 2026-12-02
 toc: true
 draft: false
 description: "Porównanie kontenerów Docker i maszyn wirtualnych w 2026 roku pod względem wydajności, bezpieczeństwa, kosztów, zastosowań i wdrażania."
@@ -562,7 +562,7 @@ docker-compose up
 
 Nowoczesne aplikacje chmurowe są tworzone z myślą o:
 - Orkiestracji Kubernetes.
-- Architekturze service mesh.
+- Architekturze siatki usług (service mesh).
 - Funkcjach bezserwerowe.
 - Projektowaniu sterowanym zdarzeniami.
 

@@ -1,7 +1,7 @@
 ---
 title: "Sichere dein Heimnetzwerk"
 date: 2023-06-27
-lastmod: 2026-11-09
+lastmod: 2026-12-02
 toc: true
 draft: false
 description: "Erfahre, wie du dein Heimnetzwerk und verbundene Geräte mit diesen wichtigen Tipps und Werkzeugen vor Cyberbedrohungen schützt."
@@ -80,9 +80,9 @@ Mit diesen Tipps und einer soliden Grundlage für dein Heimnetzwerk schützt du 
 
 Die Sicherheit deines Heimnetzwerks ist im digitalen Zeitalter entscheidend. Angesichts zunehmender **Cyberbedrohungen** solltest du proaktive Maßnahmen ergreifen, um deine Online-Privatsphäre und vertraulichen Informationen zu schützen. Hier sind einige erweiterte Maßnahmen für dein Heimnetzwerk.
 
-#### Ein Virtual Private Network (VPN) verwenden
+#### Ein virtuelles privates Netzwerk (VPN) verwenden
 
-Ein **Virtual Private Network** oder **VPN** bietet deinem Heimnetzwerk eine zusätzliche Schutzebene, indem es **deinen gesamten Internetverkehr verschlüsselt**. Ein VPN schützt deine Online-Aktivitäten vor neugierigen Blicken, hilft gegen Hacker und ermöglicht die Umgehung geografischer Beschränkungen und Zensur. Wähle einen vertrauenswürdigen VPN-Anbieter, der keine Aktivitätsprotokolle speichert, **starke Verschlüsselung** verwendet und zusätzliche Sicherheitsfunktionen wie einen **Kill Switch** gegen Datenlecks anbietet.
+Ein **virtuelles privates Netzwerk** oder **VPN** bietet deinem Heimnetzwerk eine zusätzliche Schutzebene, indem es **deinen gesamten Internetverkehr verschlüsselt**. Ein VPN schützt deine Online-Aktivitäten vor neugierigen Blicken, hilft gegen Hacker und ermöglicht die Umgehung geografischer Beschränkungen und Zensur. Wähle einen vertrauenswürdigen VPN-Anbieter, der keine Aktivitätsprotokolle speichert, **starke Verschlüsselung** verwendet und zusätzliche Sicherheitsfunktionen wie einen **Kill Switch** gegen Datenlecks anbietet.
 
 Achte bei der Auswahl eines VPN-Anbieters auf die angebotene Verschlüsselung. Die besten Anbieter verwenden **AES-256-Verschlüsselung**, derzeit den stärksten verfügbaren Standard. Einige VPN-Anbieter bieten auch **Split Tunneling** an. Damit kannst du einen Teil deines Internetverkehrs durch das VPN leiten und anderen Verkehr daran vorbeiführen. Das ist nützlich, wenn du nur bestimmte Arten von Datenverkehr, etwa beim Surfen, verschlüsseln und andere, etwa Online-Spiele, unverschlüsselt lassen möchtest.
 
@@ -163,7 +163,7 @@ Viele Cyberbedrohungen gehen von bösartigen Websites und Pop-ups aus. Bringe de
 
 Manche Websites wirken legitim, sind aber gefälscht. Sie sollen **Nutzer zur Preisgabe persönlicher Daten verleiten**. Zeige deiner Familie typische Anzeichen einer gefälschten Website, etwa **schlechte Grammatik**, **Rechtschreibfehler** und eine **URL, die nicht** zum angeblichen Unternehmen oder zur Organisation passt.
 
-Eine weitere Möglichkeit für sicheres Surfen ist die Nutzung eines **Virtual Private Network (VPN)**. Ein VPN verschlüsselt deine Internetverbindung und erschwert es Hackern, deine Daten abzufangen. Es gibt kostenlose und kostenpflichtige VPN-Dienste. Informiere dich und wähle einen Dienst, der zu deinen Anforderungen passt.
+Eine weitere Möglichkeit für sicheres Surfen ist die Nutzung eines **virtuellen privaten Netzwerks (VPN)**. Ein VPN verschlüsselt deine Internetverbindung und erschwert es Hackern, deine Daten abzufangen. Es gibt kostenlose und kostenpflichtige VPN-Dienste. Informiere dich und wähle einen Dienst, der zu deinen Anforderungen passt.
 
 #### Phishing-Angriffe erkennen und vermeiden
 

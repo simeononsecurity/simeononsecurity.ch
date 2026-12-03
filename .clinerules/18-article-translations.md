@@ -87,6 +87,9 @@
   Reviewers
   must verify the manifest before and after review; stop and report a hash
   mismatch instead of reading a candidate that the author is still changing.
+  Wait for the reviewer to finish and provide the final report's SHA-256 before
+  pinning the verdict or using the report as revision evidence. Compare the
+  complete final file with the supplied digest, then preserve that version.
 - Pin only immutable supporting evidence in a frozen manifest. If the evidence
   includes an ownership claim, copy the bundle's claim and base commit into a
   separate read-only receipt inside the snapshot. Verify its digest and compare
@@ -517,7 +520,11 @@
 - Check bold and italic markup against the English source. Compare emphasis
   placement and verify paired markers line by line. A matching total marker
   count can still hide an unpaired delimiter in a translated line.
-  Do not count underscore-only horizontal-rule lines as emphasis.
+  Do not count rendered thematic breaks as emphasis. Hugo renders a standalone
+  `__` line as visible text. When the source and translations share a malformed
+  separator, correct each affected edition to `___`. Compare paired body renders
+  and confirm each literal paragraph becomes one `<hr>` without changing
+  surrounding prose or markup.
 - Treat source-level marker counts as insufficient. After rendering each changed
   locale, inspect the generated article prose outside `pre` and `code` elements
   for literal Markdown emphasis delimiters: `*`, `**`, and `__`. Valid emphasis
@@ -526,7 +533,11 @@
   intentional escaped literal asterisks separately. Compare the rendered
   `<strong>` and `<em>` spans within the article body with the source meaning,
   excluding theme-generated translation/edit controls, then record this check
-  per locale in the review report.
+  per locale in the review report. Inspect the complete rendered body for each
+  changed locale, including paragraphs outside the edited lines. When generated
+  HTML exposes literal markers, find the matching passage in the pinned Markdown.
+  Report the rendered HTML line and the pinned Markdown line. Verify the Markdown
+  line before editing and record the disposition of each remaining marker.
 - Inspect emphasis boundaries in the target script. Do not split a word, compound,
   grammatical particle, or grapheme cluster with Markdown markers. Never place
   delimiters between a base character and its combining marks. Compare every
