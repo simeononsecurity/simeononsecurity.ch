@@ -156,7 +156,7 @@ Webアプリケーションのテストでは、攻撃者がログイン情報�
 
 #### 必要なスキルと資格
 
-**ペネトレーションテスト**には、**プログラミング**、**ネットワーク**、**Webアプリケーション開発**など、多様な技術スキルが必要です。テスター向けの資格には、**Certified Ethical Hacker（CEH）**や**Offensive Security Certified Professional（OSCP）**などがあります。
+**ペネトレーションテスト**には、**プログラミング**、**ネットワーク**、**Webアプリケーション開発**など、多様な技術スキルが必要です。テスター向けの資格には、**Certified Ethical Hacker**（CEH）や**Offensive Security Certified Professional**（OSCP）などがあります。
 
 #### 職種と責任
 
