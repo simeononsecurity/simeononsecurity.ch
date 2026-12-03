@@ -87,6 +87,9 @@
   Reviewers
   must verify the manifest before and after review; stop and report a hash
   mismatch instead of reading a candidate that the author is still changing.
+  Wait for the reviewer to finish and provide the final report's SHA-256 before
+  pinning the verdict or using the report as revision evidence. Compare the
+  complete final file with the supplied digest, then preserve that version.
 - Pin only immutable supporting evidence in a frozen manifest. If the evidence
   includes an ownership claim, copy the bundle's claim and base commit into a
   separate read-only receipt inside the snapshot. Verify its digest and compare
@@ -526,7 +529,11 @@
   intentional escaped literal asterisks separately. Compare the rendered
   `<strong>` and `<em>` spans within the article body with the source meaning,
   excluding theme-generated translation/edit controls, then record this check
-  per locale in the review report.
+  per locale in the review report. Inspect the complete rendered body for each
+  changed locale, including paragraphs outside the edited lines. When generated
+  HTML exposes literal markers, find the matching passage in the pinned Markdown.
+  Report the rendered HTML line and the pinned Markdown line. Verify the Markdown
+  line before editing and record the disposition of each remaining marker.
 - Inspect emphasis boundaries in the target script. Do not split a word, compound,
   grammatical particle, or grapheme cluster with Markdown markers. Never place
   delimiters between a base character and its combining marks. Compare every
