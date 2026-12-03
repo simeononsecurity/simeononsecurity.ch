@@ -33,6 +33,7 @@ If the tool does not discover repository skills automatically, open the linked
 | Task | Skill |
 |---|---|
 | Write or revise an article, guide, comparison, or video-based article | [sos-write-article](.agents/skills/sos-write-article/SKILL.md) |
+| Add, audit or repair article links, citations, downloads and section anchors | [sos-article-links](.agents/skills/sos-article-links/SKILL.md) |
 | Audit article media, repair paths, convert images or handle mixed image batches | [sos-content-media](.agents/skills/sos-content-media/SKILL.md) |
 | Choose site colors, type and logos or review a branded asset set | [sos-visual-design](.agents/skills/sos-visual-design/SKILL.md) |
 | Create a comparison chart, table image or single-data-point graphic | [sos-charts](.agents/skills/sos-charts/SKILL.md) |

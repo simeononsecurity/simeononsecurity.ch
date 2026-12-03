@@ -54,6 +54,8 @@ Before delegation or editing, record the current commit, working-tree status, ta
 
 ## Workflow
 
+Use [article links](../sos-article-links/SKILL.md) for citation placement, destination checks, internal permalinks and fragment verification.
+
 1. Inspect nearby articles and search existing coverage before selecting a slug. Choose one main reader question, intended audience, goal, useful outcome, and primary search phrase. Keep the new page distinct from existing coverage. For comparisons, state the exact products, interfaces, workload, and evaluation date. Apply rule 03's CLI/GUI grouping boundaries.
 2. Build a claim evidence matrix outside committed content. Record each material claim, source URL, source title or H1, source date or version, verification method, and status. Classify claims as measured result, external measurement, observed behavior, expected behavior, estimate, calculation, or recommendation. Recheck time-sensitive claims near completion.
 3. Verify claims against current primary sources. Visit each new external link and read its actual topic, not only its HTTP status. Use available browsing tools when historical tool names in rule 06 are unavailable. Verify internal links against content files and explicit slugs. Treat redirects to error pages, soft 404s, login walls, and automated 403 responses as verification failures until an approved alternate method confirms the target.

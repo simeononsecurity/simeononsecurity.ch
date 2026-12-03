@@ -17,7 +17,7 @@ editing a file.
 
 ### Step 1 — Confirm the URL resolves (no 404 / no redirect to an error page)
 
-Use `cIv3Kr0mcp0visit_page` to fetch the URL. A valid page must:
+Open the exact public URL with an available browser or public web reader. Inspect the final destination after redirects. A valid page must:
 
 - Return rendered content (not a browser error, Cloudflare block page, or "Page not
   found" message).
@@ -66,9 +66,7 @@ social media posts) as primary references.
 
 ## How to Use the Web Research Tool
 
-```
-cIv3Kr0mcp0visit_page(url="https://example.com/target-page")
-```
+For a public destination, use the workspace's Aperture Exa fetch or Jina reader. Use a browser when the reader cannot show the target section. A cached extract does not establish a current HTTP response.
 
 Read the returned text for:
 - HTTP status signals (look for "404", "not found", "error" in the body or title).
@@ -78,9 +76,7 @@ Read the returned text for:
 If the page content is ambiguous, use `cIv3Kr0mcp0search_google` to find the
 canonical URL for the resource before visiting it.
 
-```
-cIv3Kr0mcp0search_google(query="NIST SP 800-53 Rev 5 official PDF site:nist.gov")
-```
+For example, search Aperture Exa for `NIST SP 800-53 Rev 5 official PDF site:nist.gov`, open the candidate, and verify its title and revision.
 
 ## Local AI Benchmark Sources
 
@@ -111,7 +107,7 @@ replaced it, note the original URL in your commit message so the change is trace
 
 Before committing any file that contains new or changed URLs:
 
-1. [ ] Visited each external URL with `cIv3Kr0mcp0visit_page`.
+1. [ ] Opened each new or changed external URL and read the destination.
 2. [ ] Confirmed HTTP 200 (no 404, no error page, no unrelated redirect).
 3. [ ] Confirmed page title / H1 matches the anchor text topic.
 4. [ ] Confirmed page description or opening content is topically consistent.
