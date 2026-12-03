@@ -2,13 +2,14 @@
 title: "10 sfaturi esențiale pentru siguranța pe internet: Protejați-vă pe dumneavoastră și familia dumneavoastră online"
 draft: false
 toc: true
-lastmod: 2026-11-12
+lastmod: 2026-12-03
 date: 2023-06-12
 description: "Aflați 10 sfaturi vitale de siguranță pe internet pentru a vă proteja confidențialitatea, securitatea și finanțele online și pentru a vă proteja familia de amenințările cibernetice."
 genre: ["Siguranța pe internet", "Securitate online", "Sfaturi de securitate cibernetică", "Protecția vieții private", "Siguranța digitală", "Amenințări online", "Securitatea datelor", "Practici sigure pe internet", "Protejarea informațiilor personale", "Confidențialitatea online"]
 tags: ["sfaturi de siguranță pe internet", "securitate online", "amenințări cibernetice", "protecția vieții private", "siguranța digitală", "amenințări online", "securitatea datelor", "practici sigure pe internet", "protejarea informațiilor personale", "confidențialitatea online", "sfaturi de securitate cibernetică", "confidențialitatea pe internet", "escrocherii online", "atacuri de phishing", "protecție împotriva malware-ului", "parole sigure", "autentificare cu doi factori", "Wi-Fi securizat", "monitorizarea rețelei", "securitate e-mail", "confidențialitatea în social media", "securitatea informațiilor financiare", "site-uri web sigure", "monitorizarea extraselor de cont bancar", "parole puternice", "manageri de parole", "educație online", "conștientizarea securității cibernetice", "software de securitate fiabil"]
 cover: "/img/cover/10-essential-internet-safety-tips-for-everyone.webp"
 coverAlt: "O imagine simbolică reprezentând siguranța pe internet, cu un scut care protejează ecranul unui computer de amenințările cibernetice."
+coverCaption: "Rămâneți în siguranță online: protejați-vă pe dumneavoastră și familia de amenințările cibernetice"
 ---
 
 ## 10 Sfaturi esențiale de siguranță pe Internet pentru toată lumea
@@ -75,7 +76,7 @@ Monitorizând activitatea din rețeaua dumneavoastră, puteți identifica rapid 
 
 #### [identificarea înșelătoriilor de tip phishing](https://simeononsecurity.com/articles/what-is-a-common-indicator-of-a-phishing-attempt/)
 
-[înșelătorii de phishing](https://simeononsecurity.com/articles/what-is-a-common-indicator-of-a-phishing-attempt/) poate fi dificil de identificat, dar există câteva lucruri pe care le puteți face pentru a vă proteja. În primul rând, verificați adresa de e-mail a expeditorului. Dacă pare **suspicioasă sau necunoscută**, nu răspundeți la e-mail. În al doilea rând, treceți peste orice link din e-mail pentru a vedea unde duce înainte de a da clic. Dacă linkul pare suspect, nu faceți clic pe el. În cele din urmă, dacă nu sunteți sigur de legitimitatea unui e-mail sau a unui mesaj, contactați direct organizația sau persoana în cauză pentru a confirma dacă aceasta a trimis e-mailul.
+[înșelătorii de phishing](https://simeononsecurity.com/articles/what-is-a-common-indicator-of-a-phishing-attempt/) poate fi dificil de identificat, dar există câteva lucruri pe care le puteți face pentru a vă proteja. În primul rând, verificați adresa de e-mail a expeditorului. Dacă pare **suspicioasă sau necunoscută**, nu răspundeți la e-mail. În al doilea rând, **treceți peste orice link din e-mail** pentru a vedea unde duce înainte de a da clic. Dacă linkul pare suspect, nu faceți clic pe el. În cele din urmă, dacă nu sunteți sigur de legitimitatea unui e-mail sau a unui mesaj, contactați direct organizația sau persoana în cauză pentru a confirma dacă aceasta a trimis e-mailul.
 
 #### Evitați să dați clic pe linkuri suspecte
 
@@ -180,7 +181,7 @@ Unele programe software antivirus și anti-malware populare includ **Norton, McA
 
 Un **firewall** și [**rețea privată virtuală (VPN)**](https://simeononsecurity.com/recommendations/vpns) protejați-vă rețeaua împotriva programelor malware și a accesului neautorizat prin crearea unei rețele private securizate în cadrul unei rețele publice. Firewall-urile monitorizează și controlează traficul de intrare și de ieșire din rețea, în timp ce VPN-urile criptează conexiunea la internet și ascund adresa IP, ceea ce face dificilă interceptarea datelor de către hackeri.
 
-Există multe **firewall-uri** și [**servicii VPN**](https://simeononsecurity.com/recommendations/vpns), atât gratuite, cât și cu plată. Printre programele firewall populare se numără ZoneAlarm și Comodo Firewall. Printre serviciile VPN populare se numără [**NordVPN and ExpressVPN**](https://simeononsecurity.com/recommendations/vpns).
+Există multe **firewall-uri** și [**servicii VPN**](https://simeononsecurity.com/recommendations/vpns), atât gratuite, cât și cu plată. Printre programele firewall populare se numără **ZoneAlarm și Comodo Firewall**. Printre serviciile VPN populare se numără [**NordVPN și ExpressVPN**](https://simeononsecurity.com/recommendations/vpns).
 
 Prin utilizarea unui **software de securitate fiabil**, vă puteți proteja dispozitivele și rețelele de amenințările cibernetice și vă puteți asigura că informațiile personale și sensibile rămân în siguranță.
 

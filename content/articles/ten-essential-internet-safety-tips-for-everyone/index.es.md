@@ -2,13 +2,14 @@
 title: "10 consejos esenciales de seguridad en Internet: Protéjase y proteja a su familia en Internet"
 draft: false
 toc: true
-lastmod: 2026-11-12
+lastmod: 2026-12-03
 date: 2023-06-12
 description: "Aprenda 10 consejos vitales de seguridad en Internet para proteger su privacidad, seguridad y finanzas en línea y mantener a su familia a salvo de las ciberamenazas."
 genre: ["Seguridad en Internet", "Seguridad en línea", "Consejos de ciberseguridad", "Protección de la intimidad", "Seguridad digital", "Amenazas en línea", "Seguridad de los datos", "Prácticas seguras en Internet", "Protección de datos personales", "Privacidad en línea"]
 tags: ["consejos de seguridad en internet", "seguridad en línea", "amenazas cibernéticas", "protección de la intimidad", "seguridad digital", "amenazas en línea", "seguridad de los datos", "prácticas seguras en internet", "protección de datos personales", "privacidad en línea", "consejos de ciberseguridad", "privacidad en internet", "estafas en línea", "ataques de phishing", "protección antimalware", "contraseñas seguras", "autenticación de dos factores", "Wi-Fi seguro", "supervisión de redes", "seguridad del correo electrónico", "privacidad en las redes sociales", "seguridad de la información financiera", "sitios web seguros", "control de extractos bancarios", "contraseñas seguras", "gestores de contraseñas", "educación en línea", "concienciación sobre ciberseguridad", "software de seguridad fiable"]
 cover: "/img/cover/10-essential-internet-safety-tips-for-everyone.webp"
 coverAlt: "Imagen simbólica que representa la seguridad en Internet, con un escudo que protege la pantalla de un ordenador de las ciberamenazas."
+coverCaption: "Mantente a salvo en línea: protege a tu familia y a ti de las ciberamenazas"
 ---
 
 ## 10 consejos esenciales de seguridad en Internet para todos
@@ -113,7 +114,7 @@ He aquí algunos consejos que le ayudarán a proteger su información financiera
 
 Una de las formas más sencillas de proteger su información financiera es comprar en **sitios web seguros**. Antes de compartir cualquier información financiera, compruebe que el sitio web tiene un **certificado SSL**. SSL (Secure Sockets Layer) es un protocolo de seguridad que cifra los datos y garantiza su privacidad. Puede saber si un sitio web tiene un certificado SSL buscando el prefijo "https" en la URL. La "s" significa seguro, e indica que el sitio web tiene una conexión segura.
 
-Cuando compre en Internet, busque el icono del candado en la barra de direcciones de su navegador. Este icono indica que el sitio web es seguro y que su información financiera está a salvo.
+Cuando compre en Internet, busque el **icono del candado** en la barra de direcciones de su navegador. Este icono indica que el sitio web es seguro y que su información financiera está a salvo.
 
 #### Controle sus extractos bancarios y de tarjeta de crédito
 
@@ -155,9 +156,9 @@ Los niños son especialmente vulnerables a las amenazas online, ya que pueden no
 
 Puedes empezar por **establecer controles parentales** en sus dispositivos, restringir su acceso a Internet y **vigilar su actividad en línea**. También deberías enseñarles a:
 
-**No compartir nunca información personal en Internet**
-* Ser cautelosos con los desconocidos en Internet.
-* Informar de cualquier actividad sospechosa a un adulto de confianza.
+* **No compartir nunca información personal en Internet**
+* Ser **cautelosos con los desconocidos** en Internet.
+* **Informar de cualquier actividad sospechosa** a un adulto de confianza.
 * **Evitar hacer clic en enlaces sospechosos** o descargar archivos desconocidos
 
 Si sigues estos consejos, podrás protegerte a ti y a tu familia de las amenazas online y disfrutar de una experiencia online **más segura**.
@@ -180,7 +181,7 @@ Algunos programas antivirus y antimalware populares son **Norton, McAfee y Avast
 
 Un **cortafuegos** y [**Red privada virtual (VPN)**](https://simeononsecurity.com/recommendations/vpns) Proteja su red de programas maliciosos y accesos no autorizados creando una red segura y privada dentro de otra pública. Los cortafuegos supervisan y controlan el tráfico de red entrante y saliente, mientras que las VPN cifran tu conexión a Internet y ocultan tu dirección IP, lo que dificulta a los piratas informáticos interceptar tus datos.
 
-Hay muchos **cortafuegos** y [**servicios VPN**](https://simeononsecurity.com/recommendations/vpns), tanto gratuitos como de pago. Algunos programas de cortafuegos populares son ZoneAlarm y Comodo Firewall. Entre los servicios VPN populares están [**NordVPN and ExpressVPN**](https://simeononsecurity.com/recommendations/vpns).
+Hay muchos **cortafuegos** y [**servicios VPN**](https://simeononsecurity.com/recommendations/vpns), tanto gratuitos como de pago. Algunos programas de cortafuegos populares son **ZoneAlarm y Comodo Firewall**. Entre los servicios VPN populares están [**NordVPN y ExpressVPN**](https://simeononsecurity.com/recommendations/vpns).
 
 Mediante el uso de **software de seguridad fiable**, puede proteger sus dispositivos y redes de las ciberamenazas y garantizar que su información personal y confidencial permanezca a salvo y segura.
 
