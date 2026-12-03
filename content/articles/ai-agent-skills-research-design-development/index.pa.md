@@ -1,7 +1,7 @@
 ---
 title: "ਖੋਜ, ਡਿਜ਼ਾਈਨ ਅਤੇ ਵਿਕਾਸ ਲਈ 9 AI Agent Skill ਪ੍ਰੋਜੈਕਟ"
 date: 2026-10-06
-lastmod: 2026-11-14
+lastmod: 2026-12-03
 toc: true
 draft: false
 description: "ਵਰਕਫਲੋ, ਹੋਸਟ ਸਹਾਇਤਾ, ਨਿਰਭਰਤਾਵਾਂ ਅਤੇ ਲਾਗਤ ਦੇ ਆਧਾਰ ਤੇ ਨੌਂ agent skill ਪ੍ਰੋਜੈਕਟਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ। ਆਪਣੀ ਲੋੜ ਵਾਲੀਆਂ skills ਨੂੰ ਇੰਸਟਾਲ, ਜਾਂਚ ਅਤੇ ਟੈਸਟ ਕਰਨਾ ਸਿੱਖੋ।"
@@ -9,130 +9,130 @@ genre: ["ਕ੍ਰਿਤ੍ਰਿਮ ਬੁੱਧੀ", "ਡਿਵੈਲਪਰ �
 tags: ["AI agent skills", "Codex skills", "Claude Code skills", "last30days", "Impeccable", "gstack", "Superpowers", "Claude Video", "Humanizer", "NVIDIA SkillSpector", "HyperFrames", "Remotion", "SKILL.md", "agent workflows", "skill installation", "skill security", "AI research", "frontend design", "video generation", "development workflows", "agent customization"]
 cover: "/img/cover/agent-skill-workflow-library.webp"
 coverAlt: "ਹਨੇਰੇ ਡੈਸਕ ਉੱਤੇ ਮੈਗਨੀਫਾਇੰਗ ਲੈਂਸ, ਰੰਗਾਂ ਦੇ ਨਮੂਨਿਆਂ ਅਤੇ ਛੋਟੀ ਫਿਲਮ ਰੀਲ ਦੇ ਕੋਲ ਟਰੇ ਵਿੱਚ ਹਾਥੀਦਾਂਤ ਰੰਗ ਦੇ ਹਦਾਇਤੀ ਕਾਰਡ"
-coverCaption: "ਕੰਮ-ਵਿਸ਼ੇਸ਼ agent skill ਲਾਇਬ੍ਰੇਰੀ ਦੀ ਧਾਰਣਾਤਮਕ ਤਸਵੀਰ।"
+coverCaption: "ਖਾਸ ਕੰਮਾਂ ਲਈ ਏਜੰਟ-ਹੁਨਰਾਂ ਦੀ ਲਾਇਬ੍ਰੇਰੀ ਦਾ ਧਾਰਣਾਤਮਕ ਚਿੱਤਰ।"
 ---
 
-**ਦੁਹਰਾਏ ਜਾਣ ਵਾਲੇ ਕੰਮ ਨੂੰ ਸੁਧਾਰਨ ਲਈ agent skill ਇੰਸਟਾਲ ਕਰੋ।** ਮੌਜੂਦਾ ਚਰਚਾਵਾਂ ਦੀ ਖੋਜ, ਇੰਟਰਫੇਸ ਡਿਜ਼ਾਈਨ ਦੀ ਸਮੀਖਿਆ ਅਤੇ ਵੀਡੀਓ ਰੈਂਡਰ ਕਰਨ ਲਈ ਵੱਖਰੀਆਂ ਪ੍ਰਕਿਰਿਆਵਾਂ ਅਤੇ ਨਿਰਭਰਤਾਵਾਂ ਲੋੜੀਂਦੀਆਂ ਹਨ। ਇੱਕ ਉਪਯੋਗੀ skill ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿਸੇ ਇੱਕ ਕੰਮ ਲਈ ਗੁੰਮ ਹਦਾਇਤਾਂ, ਸੰਦਰਭ ਸਮੱਗਰੀ ਜਾਂ ਸਕ੍ਰਿਪਟਾਂ ਦਿੰਦੀ ਹੈ।
+**ਦੁਹਰਾਏ ਜਾਣ ਵਾਲੇ ਕੰਮ ਨੂੰ ਸੁਧਾਰਨ ਲਈ ਏਜੰਟ-ਹੁਨਰ ਇੰਸਟਾਲ ਕਰੋ।** ਨਵੀਆਂ ਚਰਚਾਵਾਂ ਦੀ ਖੋਜ, ਇੰਟਰਫੇਸ ਡਿਜ਼ਾਈਨ ਦੀ ਸਮੀਖਿਆ ਅਤੇ ਵੀਡੀਓ ਰੈਂਡਰ ਕਰਨ ਲਈ ਵੱਖਰੀਆਂ ਪ੍ਰਕਿਰਿਆਵਾਂ ਤੇ ਨਿਰਭਰਤਾਵਾਂ ਚਾਹੀਦੀਆਂ ਹਨ। ਲਾਭਦਾਇਕ ਹੁਨਰ ਇਨ੍ਹਾਂ ਵਿਚੋਂ ਕਿਸੇ ਕੰਮ ਲਈ ਲੋੜੀਂਦੀਆਂ ਹਦਾਇਤਾਂ, ਹਵਾਲਾ ਸਮੱਗਰੀ ਜਾਂ ਸਕ੍ਰਿਪਟਾਂ ਦਿੰਦੀ ਹੈ।
 
-**ਨੌਂ ਪ੍ਰੋਜੈਕਟਾਂ ਤੇ ਵਿਚਾਰ ਕਰੋ:** last30days, Humanizer, Impeccable, Superpowers, gstack, Claude Video, Remotion, HyperFrames ਅਤੇ NVIDIA SkillSpector। ਕੁਝ ਹਦਾਇਤੀ ਬੰਡਲ ਹਨ, ਕੁਝ executable tools ਰੱਖਦੇ ਹਨ ਅਤੇ ਕੁਝ companion skills ਵਾਲੇ frameworks ਹਨ। ਇਹ ਗਾਈਡ ਉਨ੍ਹਾਂ ਦੀ ਦਸਤਾਵੇਜ਼ੀ ਭੂਮਿਕਾ ਦੀ ਤੁਲਨਾ ਕਰਦੀ ਹੈ ਅਤੇ skill ਚੁਣਨ, ਇੰਸਟਾਲ ਕਰਨ ਅਤੇ ਮੁਲਾਂਕਣ ਲਈ ਵਰਤੋਂਯੋਗ ਤਰੀਕਾ ਦਿੰਦੀ ਹੈ।
+**ਇਨ੍ਹਾਂ ਨੌਂ ਪ੍ਰੋਜੈਕਟਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:** last30days, Humanizer, Impeccable, Superpowers, gstack, Claude Video, Remotion, HyperFrames ਅਤੇ NVIDIA SkillSpector। ਕੁਝ ਹਦਾਇਤਾਂ ਦੇ ਸਮੂਹ ਹਨ, ਕੁਝ ਵਿਚ ਚਲਾਉਣਯੋਗ ਸਾਧਨ ਹਨ ਅਤੇ ਕੁਝ ਫਰੇਮਵਰਕ ਦੇ ਨਾਲ ਸਹਾਇਕ ਹੁਨਰ ਦਿੰਦੇ ਹਨ। ਇਹ ਗਾਈਡ ਉਨ੍ਹਾਂ ਦੀਆਂ ਦਰਜ ਭੂਮਿਕਾਵਾਂ ਦੀ ਤੁਲਨਾ ਕਰਦੀ ਹੈ ਅਤੇ ਹੁਨਰ ਚੁਣਨ, ਇੰਸਟਾਲ ਕਰਨ ਤੇ ਪਰਖਣ ਦਾ ਵਰਤੋਂਯੋਗ ਤਰੀਕਾ ਦਿੰਦੀ ਹੈ।
 
-**ਦਸਤਾਵੇਜ਼ੀ ਸਨੈਪਸ਼ਾਟ: 10 ਅਕਤੂਬਰ 2026।** ਸਿਫ਼ਾਰਸ਼ਾਂ ਪ੍ਰੋਜੈਕਟ ਦਸਤਾਵੇਜ਼ਾਂ ਅਤੇ source inspection ਉੱਤੇ ਆਧਾਰਿਤ ਹਨ, output quality ਦੇ comparative benchmark ਉੱਤੇ ਨਹੀਂ। ਮੁਫ਼ਤ ਇੰਸਟਾਲੇਸ਼ਨ ਨਾਲ inference, rendering, data access ਜਾਂ commercial use ਮੁਫ਼ਤ ਸਾਬਤ ਨਹੀਂ ਹੁੰਦਾ।
+**ਦਸਤਾਵੇਜ਼ਾਂ ਦੀ ਸਥਿਤੀ: 10 ਅਕਤੂਬਰ 2026।** ਸਿਫ਼ਾਰਸ਼ਾਂ ਪ੍ਰੋਜੈਕਟਾਂ ਦੀਆਂ ਦਸਤਾਵੇਜ਼ਾਂ ਅਤੇ ਸਰੋਤ ਕੋਡ ਦੀ ਜਾਂਚ ਉੱਤੇ ਆਧਾਰਿਤ ਹਨ। ਇਹ ਨਤੀਜਿਆਂ ਦੀ ਗੁਣਵੱਤਾ ਬਾਰੇ ਤੁਲਨਾਤਮਕ ਮਾਪ ਨਹੀਂ। ਮੁਫ਼ਤ ਇੰਸਟਾਲੇਸ਼ਨ ਦਾ ਮਤਲਬ ਇਹ ਨਹੀਂ ਕਿ ਮਾਡਲ-ਗਣਨਾ, ਰੈਂਡਰਿੰਗ, ਡਾਟਾ ਪਹੁੰਚ ਜਾਂ ਵਪਾਰਕ ਵਰਤੋਂ ਵੀ ਮੁਫ਼ਤ ਹੈ।
 
 <!--more-->
 
 ## ਮੁੱਖ ਨਤੀਜੇ
 
-- **ਦੁਹਰਾਏ ਜਾਣ ਵਾਲੇ ਕੰਮ ਨਾਲ ਸ਼ੁਰੂ ਕਰੋ:** ਸਪਸ਼ਟ output ਅਤੇ acceptance check ਵਾਲੀ skill ਚੁਣੋ।
-- **Skills ਨੂੰ runtimes ਤੋਂ ਵੱਖ ਰੱਖੋ:** ਹਦਾਇਤਾਂ ਇੰਸਟਾਲ ਕਰਨ ਨਾਲ ਹਰ ਲੋੜੀਂਦਾ executable ਇੰਸਟਾਲ ਨਹੀਂ ਹੁੰਦਾ।
-- **ਹੋਸਟ ਜਾਂਚੋ:** ਚੱਲਦਾ Claude Code integration ਇਕੋ ਜਿਹਾ Codex ਜਾਂ Cowork behavior ਸਾਬਤ ਨਹੀਂ ਕਰਦਾ।
-- **Permissions ਅਤੇ dependencies ਦੀ ਜਾਂਚ ਕਰੋ:** package commands, hooks, external services ਅਤੇ credentials ਲਈ ਵੱਖਰੀ ਜਾਂਚ ਲੋੜੀਂਦੀ ਹੈ।
-- **ਟੈਸਟ ਤੋਂ ਬਾਅਦ customize ਕਰੋ:** project policy ਨੂੰ ਅਧਿਕਾਰਤ ਰੱਖੋ ਅਤੇ upstream versions ਦਾ record ਸੰਭਾਲੋ।
+- **ਦੁਹਰਾਏ ਜਾਣ ਵਾਲੇ ਕੰਮ ਨਾਲ ਸ਼ੁਰੂ ਕਰੋ:** ਸਪਸ਼ਟ ਨਤੀਜਾ ਅਤੇ ਸਵੀਕ੍ਰਿਤੀ ਜਾਂਚ ਵਾਲੀ ਹੁਨਰ ਚੁਣੋ।
+- **ਹੁਨਰ ਨੂੰ runtimes ਤੋਂ ਵੱਖ ਰੱਖੋ:** ਹਦਾਇਤਾਂ ਇੰਸਟਾਲ ਕਰਨ ਨਾਲ ਹਰ ਲੋੜੀਂਦਾ ਚਲਾਉਣਯੋਗ ਫ਼ਾਈਲ ਇੰਸਟਾਲ ਨਹੀਂ ਹੁੰਦਾ।
+- **ਹੋਸਟ ਜਾਂਚੋ:** ਚੱਲਦਾ Claude Code ਏਕੀਕਰਨ ਇਕੋ ਜਿਹਾ Codex ਜਾਂ Cowork ਵਿਹਾਰ ਸਾਬਤ ਨਹੀਂ ਕਰਦਾ।
+- **ਇਜਾਜ਼ਤਾਂ ਅਤੇ ਨਿਰਭਰਤਾਵਾਂ ਦੀ ਜਾਂਚ ਕਰੋ:** ਪੈਕੇਜ ਕਮਾਂਡਾਂ, ਹੁੱਕ, ਬਾਹਰੀ ਸੇਵਾਵਾਂ ਅਤੇ ਪ੍ਰਮਾਣ-ਪੱਤਰ ਲਈ ਵੱਖਰੀ ਜਾਂਚ ਲੋੜੀਂਦੀ ਹੈ।
+- **ਜਾਂਚ ਤੋਂ ਬਾਅਦ ਆਪਣੇ ਅਨੁਸਾਰ ਬਦਲੋ:** ਪ੍ਰੋਜੈਕਟ ਦੀ ਨੀਤੀ ਮੰਨੋ ਅਤੇ ਮੂਲ ਸਰੋਤ ਦਾ ਸੰਸਕਰਣ ਦਰਜ ਕਰੋ।
 
-## Deliverable ਦੇ ਆਧਾਰ ਤੇ ਚੋਣ
+## ਨਤੀਜੇ ਦੇ ਆਧਾਰ ਉੱਤੇ ਚੋਣ
 
-| ਲੋੜੀਂਦਾ output | ਮੁਲਾਂਕਣ ਲਈ project | ਪਹਿਲੀ ਜਾਂਚ |
+| ਲੋੜੀਂਦਾ ਨਤੀਜਾ | ਮੁਲਾਂਕਣ ਲਈ ਪ੍ਰੋਜੈਕਟ | ਪਹਿਲੀ ਜਾਂਚ |
 |---|---|---|
-| **ਮੌਜੂਦਾ ਚਰਚਾ brief** | last30days | ਕਿਹੜੇ sources ਨੇ ਵਰਤੋਂਯੋਗ evidence ਦਿੱਤਾ? |
-| **ਸੰਪਾਦਿਤ prose** | Humanizer | ਕੀ meaning ਅਤੇ attribution ਬਚੇ? |
-| **ਸੁਧਰਿਆ interface** | Impeccable | ਕੀ ਬਦਲਿਆ interaction ਕੰਮ ਕਰਦਾ ਹੈ? |
-| **ਯੋਜਨਾਬੱਧ ਅਤੇ ਟੈਸਟ ਕੀਤਾ change** | Superpowers | ਕੀ process task complexity ਨਾਲ ਮੇਲ ਖਾਂਦਾ ਹੈ? |
-| **Review ਅਤੇ QA workflow** | gstack | ਤੁਹਾਡੇ agent host ਉੱਤੇ ਕਿਹੜੇ features ਕੰਮ ਕਰਦੇ ਹਨ? |
-| **Video observations** | Claude Video / Watch | ਕੀ claims frames ਜਾਂ audio ਨਾਲ supported ਹਨ? |
-| **React video composition** | Remotion skills | ਕੀ exported video preview ਨਾਲ ਮੇਲ ਖਾਂਦੀ ਹੈ? |
-| **HTML video composition** | HyperFrames skills | ਕੀ seeking ਵੇਲੇ animation deterministic ਰਹਿੰਦੀ ਹੈ? |
-| **Skill inspection report** | SkillSpector | ਕੀ analysis ਪੂਰੀ ਹੋਈ ਅਤੇ ਕੀ flag ਕੀਤਾ ਗਿਆ? |
+| **ਮੌਜੂਦਾ ਚਰਚਾ ਦਾ ਸੰਖੇਪ** | last30days | ਕਿਹੜੇ ਸਰੋਤ ਨੇ ਲਾਭਦਾਇਕ ਸਬੂਤ ਦਿੱਤਾ? |
+| **ਸੰਪਾਦਿਤ ਲਿਖਤ** | Humanizer | ਕੀ ਅਰਥ ਅਤੇ ਸਰੋਤ-ਹਵਾਲਾ ਬਚੇ? |
+| **ਸੁਧਰਿਆ ਇੰਟਰਫੇਸ** | Impeccable | ਕੀ ਬਦਲੀ ਹੋਈ ਵਰਤੋਂ-ਕਿਰਿਆ ਕੰਮ ਕਰਦੀ ਹੈ? |
+| **ਯੋਜਨਾਬੱਧ ਅਤੇ ਜਾਂਚਿਆ ਬਦਲਾਅ** | Superpowers | ਕੀ ਪ੍ਰਕਿਰਿਆ ਕੰਮ ਦੀ ਜਟਿਲਤਾ ਨਾਲ ਮੇਲ ਖਾਂਦੀ ਹੈ? |
+| **ਸਮੀਖਿਆ ਅਤੇ ਗੁਣਵੱਤਾ ਜਾਂਚ ਦਾ ਕਾਰਜ-ਪ੍ਰਵਾਹ** | gstack | ਤੁਹਾਡੇ ਏਜੰਟ ਹੋਸਟ ਉੱਤੇ ਕਿਹੜੀਆਂ ਸਹੂਲਤਾਂ ਕੰਮ ਕਰਦੀਆਂ ਹਨ? |
+| **ਵੀਡੀਓ ਨਿਰੀਖਣ** | Claude Video / Watch | ਕੀ ਦਾਅਵਿਆਂ ਨੂੰ ਫਰੇਮ ਜਾਂ ਆਡੀਓ ਦਾ ਸਹਾਰਾ ਹੈ? |
+| **React ਨਾਲ ਵੀਡੀਓ ਬਣਾਉਣਾ** | Remotion ਹੁਨਰ | ਕੀ ਨਿਰਯਾਤ ਕੀਤੀ ਵੀਡੀਓ ਪੂਰਵਦਰਸ਼ਨ ਨਾਲ ਮੇਲ ਖਾਂਦੀ ਹੈ? |
+| **HTML ਨਾਲ ਵੀਡੀਓ ਬਣਾਉਣਾ** | HyperFrames ਹੁਨਰ | ਕੀ ਫਰੇਮ ਤੱਕ ਜਾਣ ਵੇਲੇ ਐਨੀਮੇਸ਼ਨ ਠੀਕ ਰਹਿੰਦੀ ਹੈ? |
+| **ਹੁਨਰ ਜਾਂਚ ਦੀ ਰਿਪੋਰਟ** | SkillSpector | ਕੀ ਜਾਂਚ ਪੂਰੀ ਹੋਈ ਅਤੇ ਕੀ ਸਾਹਮਣੇ ਆਇਆ? |
 
-**Skill agent harness ਤੋਂ ਵੱਖ ਹੁੰਦੀ ਹੈ।** Skill task-specific guidance ਅਤੇ ਕਈ ਵਾਰ scripts ਦਿੰਦੀ ਹੈ। Harness ਨਿਰਧਾਰਤ ਕਰਦਾ ਹੈ ਕਿ agent instructions ਕਿਵੇਂ load ਕਰਦਾ ਹੈ, tools ਕਿਵੇਂ call ਕਰਦਾ ਹੈ ਅਤੇ permissions ਕਿਵੇਂ ਲਾਗੂ ਕਰਦਾ ਹੈ। ਸਾਡੀ [agent-harness comparison](/articles/best-ai-agent-harnesses/) ਇਨ੍ਹਾਂ surrounding systems ਨੂੰ cover ਕਰਦੀ ਹੈ।
+**ਹੁਨਰ ਅਤੇ ਏਜੰਟ ਚਲਾਉਣ ਦਾ ਵਾਤਾਵਰਣ ਵੱਖਰੇ ਹਨ।** ਹੁਨਰ ਕਿਸੇ ਖਾਸ ਕੰਮ ਲਈ ਹਦਾਇਤਾਂ ਅਤੇ ਕਈ ਵਾਰ ਸਕ੍ਰਿਪਟਾਂ ਦਿੰਦੀ ਹੈ। ਏਜੰਟ ਦਾ ਵਾਤਾਵਰਣ ਤੈਅ ਕਰਦਾ ਹੈ ਕਿ ਉਹ ਹਦਾਇਤਾਂ ਕਿਵੇਂ ਪੜ੍ਹੇਗਾ, ਸਾਧਨ ਕਿਵੇਂ ਵਰਤੇਗਾ ਅਤੇ ਇਜਾਜ਼ਤਾਂ ਕਿਵੇਂ ਲਾਗੂ ਕਰੇਗਾ। ਸਾਡੀ [ਏਜੰਟ-ਵਾਤਾਵਰਣਾਂ ਦੀ ਤੁਲਨਾ](/articles/best-ai-agent-harnesses/) ਇਨ੍ਹਾਂ ਸਹਾਇਕ ਪ੍ਰਣਾਲੀਆਂ ਬਾਰੇ ਦੱਸਦੀ ਹੈ।
 
-**Skill folder plugin installation ਵੀ ਨਹੀਂ ਹੁੰਦਾ।** Plugins hooks ਜਾਂ additional tools register ਕਰਦੇ ਹਨ, ਜੋ manual folder copy ਵਿੱਚ ਨਹੀਂ ਆਉਂਦੇ। Equivalent behavior ਮੰਨਣ ਤੋਂ ਪਹਿਲਾਂ ਆਪਣੇ host ਅਤੇ installation mode ਦੀਆਂ ਹਦਾਇਤਾਂ ਪੜ੍ਹੋ।
+**ਹੁਨਰ ਦਾ ਫੋਲਡਰ ਪਲੱਗਇਨ ਇੰਸਟਾਲੇਸ਼ਨ ਦੇ ਬਰਾਬਰ ਨਹੀਂ।** ਪਲੱਗਇਨ ਹੂਕ ਜਾਂ ਵਾਧੂ ਸਾਧਨ ਦਰਜ ਕਰ ਸਕਦੇ ਹਨ, ਜੋ ਫੋਲਡਰ ਦੀ ਨਕਲ ਵਿਚ ਨਹੀਂ ਆਉਂਦੇ। ਇੱਕੋ ਜਿਹਾ ਵਿਹਾਰ ਮੰਨਣ ਤੋਂ ਪਹਿਲਾਂ ਆਪਣੇ ਹੋਸਟ ਅਤੇ ਇੰਸਟਾਲੇਸ਼ਨ-ਵਿਧੀ ਦੀਆਂ ਹਦਾਇਤਾਂ ਪੜ੍ਹੋ।
 
-## Research ਅਤੇ Writing
+## ਖੋਜ ਅਤੇ ਲਿਖਤ
 
 ### last30days
 
-**ਹਾਲੀਆ ਚਰਚਾ research ਲਈ last30days ਵਰਤੋ।** [Project](https://github.com/mvanhorn/last30days-skill) Reddit, Hacker News, YouTube, X ਅਤੇ web ਵਰਗੇ sources ਨੂੰ ਜੋੜਦਾ ਹੈ। Available coverage ਚੁਣੇ sources, installed tools, authentication ਅਤੇ provider access ਉੱਤੇ ਨਿਰਭਰ ਕਰਦੀ ਹੈ। ਇਸ ਦਾ preflight mode planned access ਦੱਸਦਾ ਹੈ ਅਤੇ research ਸ਼ੁਰੂ ਕੀਤੇ ਬਿਨਾਂ writes ਕਰਦਾ ਹੈ।
+**ਹਾਲੀਆ ਚਰਚਾਵਾਂ ਬਾਰੇ ਖੋਜ ਲਈ last30days ਵਰਤੋ।** [ਇਹ ਪ੍ਰੋਜੈਕਟ](https://github.com/mvanhorn/last30days-skill) Reddit, Hacker News, YouTube, X ਅਤੇ ਵੈੱਬ ਵਰਗੇ ਸਰੋਤ ਇਕੱਠੇ ਕਰਦਾ ਹੈ। ਕਿਹੜੇ ਸਰੋਤਾਂ ਤੋਂ ਕਿੰਨੀ ਜਾਣਕਾਰੀ ਮਿਲੇਗੀ, ਇਹ ਚੁਣੇ ਸਰੋਤਾਂ, ਸਥਾਪਿਤ ਔਜ਼ਾਰਾਂ, ਪ੍ਰਮਾਣੀਕਰਨ ਅਤੇ ਸੇਵਾ-ਪ੍ਰਦਾਤਾ ਤੱਕ ਪਹੁੰਚ ਉੱਤੇ ਨਿਰਭਰ ਕਰਦਾ ਹੈ। ਸ਼ੁਰੂਆਤੀ ਜਾਂਚ ਮੋਡ ਖੋਜ ਸ਼ੁਰੂ ਕੀਤੇ ਬਿਨਾਂ ਯੋਜਿਤ ਪਹੁੰਚ ਅਤੇ ਤਿਆਰ ਹੋਣ ਵਾਲੀ ਲਿਖਤ ਦਾ ਵੇਰਵਾ ਦਿੰਦਾ ਹੈ।
 
-**Evidence trail ਮੰਗੋ।** ਉਪਯੋਗੀ ਨਤੀਜੇ ਵਿੱਚ dates, links, recurring complaints ਅਤੇ disagreements ਸ਼ਾਮਲ ਹੁੰਦੇ ਹਨ। Unavailable source ਨੂੰ coverage gap ਵਜੋਂ ਦਿਖਣਾ ਚਾਹੀਦਾ ਹੈ। Engagement counts collected posts ਵਿੱਚ activity ਦੱਸਦੇ ਹਨ, ਹਰ user ਦਾ representative survey ਨਹੀਂ।
+**ਸਬੂਤਾਂ ਦੀ ਲੜੀ ਮੰਗੋ।** ਲਾਭਦਾਇਕ ਨਤੀਜੇ ਵਿਚ ਤਾਰੀਖਾਂ, ਲਿੰਕ, ਵਾਰ-ਵਾਰ ਆਉਂਦੀਆਂ ਸ਼ਿਕਾਇਤਾਂ ਅਤੇ ਅਸਹਿਮਤੀਆਂ ਸ਼ਾਮਲ ਹੁੰਦੀਆਂ ਹਨ। ਨਾ ਮਿਲ ਸਕੇ ਸਰੋਤ ਨੂੰ ਜਾਣਕਾਰੀ ਦੀ ਕਵਰੇਜ ਵਿਚ ਕਮੀ ਵਜੋਂ ਦਿਖਾਉਣਾ ਚਾਹੀਦਾ ਹੈ। ਸਰਗਰਮੀ ਦੀ ਗਿਣਤੀ ਇਕੱਠੀਆਂ ਪੋਸਟਾਂ ਬਾਰੇ ਦੱਸਦੀ ਹੈ, ਸਾਰੇ ਵਰਤੋਂਕਾਰਾਂ ਦਾ ਪ੍ਰਤੀਨਿਧੀ ਸਰਵੇਖਣ ਨਹੀਂ।
 
-**Illustrative task:** ਹਾਲ ਹੀ ਵਿੱਚ ਜਾਰੀ ਹੋਈ library ਲਈ recurring installation failures ਦੀ ਜਾਂਚ ਕਰੋ। Reports ਨੂੰ version ਅਤੇ operating system ਅਨੁਸਾਰ group ਕਰੋ। ਫਿਰ proposed fixes ਨੂੰ library ਦੇ issue tracker ਜਾਂ documentation ਨਾਲ verify ਕਰੋ। Popular workaround ਨੂੰ upstream-supported solution ਨਾ ਮੰਨੋ।
+**ਮਿਸਾਲੀ ਕੰਮ:** ਹਾਲ ਹੀ ਵਿਚ ਜਾਰੀ ਲਾਇਬ੍ਰੇਰੀ ਦੀਆਂ ਵਾਰ-ਵਾਰ ਇੰਸਟਾਲੇਸ਼ਨ ਨਾਕਾਮੀਆਂ ਦੀ ਜਾਂਚ ਕਰੋ। ਰਿਪੋਰਟਾਂ ਨੂੰ ਸੰਸਕਰਣ ਅਤੇ ਓਪਰੇਟਿੰਗ ਸਿਸਟਮ ਅਨੁਸਾਰ ਵੰਡੋ। ਫਿਰ ਲਾਇਬ੍ਰੇਰੀ ਦੀ ਸਮੱਸਿਆ-ਸੂਚੀ ਜਾਂ ਦਸਤਾਵੇਜ਼ਾਂ ਵਿਚ ਸੁਝਾਏ ਹੱਲਾਂ ਦੀ ਪੁਸ਼ਟੀ ਕਰੋ। ਲੋਕਪ੍ਰਿਯ ਬਦਲਵੇਂ ਤਰੀਕੇ ਨੂੰ ਮੂਲ ਪ੍ਰੋਜੈਕਟ ਵੱਲੋਂ ਸਮਰਥਿਤ ਹੱਲ ਨਾ ਮੰਨੋ।
 
 ### Humanizer
 
-**Humanizer ਨੂੰ editing pass ਵਜੋਂ ਵਰਤੋ।** [Skill](https://github.com/blader/humanizer) repetitive contrasts, staged introductions, inflated claims ਅਤੇ ਹੋਰ writing habits ਨੂੰ target ਕਰਦੀ ਹੈ। ਇਹ voice samples ਲੈਂਦੀ ਹੈ ਅਤੇ underlying meaning ਬਚਾਉਣ ਦਾ ਉਦੇਸ਼ ਰੱਖਦੀ ਹੈ।
+**Humanizer ਨੂੰ ਸੰਪਾਦਨ ਦੇ ਇੱਕ ਪੜਾਅ ਵਜੋਂ ਵਰਤੋ।** [ਹੁਨਰ](https://github.com/blader/humanizer) ਵਾਰ-ਵਾਰ ਆਉਂਦੇ ਵਿਰੋਧ, ਬਣਾਵਟੀ ਸ਼ੁਰੂਆਤਾਂ, ਵਧਾ-ਚੜ੍ਹਾ ਕੇ ਕੀਤੇ ਦਾਅਵਿਆਂ ਅਤੇ ਲਿਖਣ ਦੀਆਂ ਹੋਰ ਆਦਤਾਂ ਨੂੰ ਸੁਧਾਰਨ ਲਈ ਹੈ। ਇਹ ਭਾਸ਼ਾ ਦੇ ਨਮੂਨੇ ਲੈਂਦੀ ਹੈ ਅਤੇ ਅਸਲ ਅਰਥ ਬਚਾਉਣ ਦੀ ਕੋਸ਼ਿਸ਼ ਕਰਦੀ ਹੈ।
 
-**Draft ਨਾਲ constraints ਦਿਓ।** Audience, ਬਚੇ ਰਹਿਣ ਵਾਲੇ facts ਅਤੇ ਨਾਲ ਰਹਿਣ ਵਾਲੇ citations ਦੱਸੋ। Editing ਤੋਂ ਬਾਅਦ factual claims ਦੀ original ਨਾਲ ਤੁਲਨਾ ਕਰੋ। Better rhythm unsupported statistic ਨੂੰ validate ਨਹੀਂ ਕਰਦੀ।
+**ਖਰੜੇ ਦੇ ਨਾਲ ਲੋੜੀਂਦੀਆਂ ਹਦਾਇਤਾਂ ਵੀ ਦਿਓ।** ਪਾਠਕਾਂ ਦਾ ਵਰਗ, ਜਿਉਂ ਦੇ ਤਿਉਂ ਰੱਖਣ ਵਾਲੇ ਤੱਥ ਅਤੇ ਸੰਬੰਧਿਤ ਜਾਣਕਾਰੀ ਕੋਲ ਹੀ ਰਹਿਣ ਵਾਲੇ ਹਵਾਲੇ ਸਪਸ਼ਟ ਕਰੋ। ਸੋਧ ਮਗਰੋਂ ਤੱਥਾਂ ਵਾਲੇ ਦਾਅਵਿਆਂ ਨੂੰ ਮੂਲ ਲਿਖਤ ਨਾਲ ਮਿਲਾਓ। ਲਿਖਤ ਦਾ ਵਹਾਅ ਸੁਧਾਰਨਾ ਚੰਗਾ ਹੈ, ਪਰ ਇਸ ਨਾਲ ਬਿਨਾਂ ਸਬੂਤ ਵਾਲੇ ਅੰਕੜੇ ਦੀ ਪੁਸ਼ਟੀ ਨਹੀਂ ਹੁੰਦੀ।
 
 | ਲਿਖਤ ਦੀ ਜਾਂਚ | ਸਫਲ ਨਤੀਜਾ |
 |---|---|
-| **Meaning** | ਉਹੀ claims, qualifications ਅਤੇ scope |
-| **Sources** | Attribution borrowed findings ਦੇ ਨੇੜੇ ਰਹਿੰਦੀ ਹੈ |
-| **Voice** | Intended reader ਅਤੇ supplied examples ਨਾਲ ਮੇਲ |
-| **Originality** | Copied prose ਨੂੰ disguise ਕਰਨ ਦੀ ਥਾਂ independent reasoning ਜੋੜਦੀ ਹੈ |
+| **ਅਰਥ** | ਉਹੀ ਦਾਅਵੇ, ਸ਼ਰਤਾਂ ਅਤੇ ਦਾਇਰਾ |
+| **ਸਰੋਤ** | ਹਵਾਲਾ ਵਰਤੇ ਹੋਏ ਨਤੀਜੇ ਦੇ ਨੇੜੇ ਰਹਿੰਦਾ ਹੈ |
+| **ਲਹਿਜ਼ਾ** | ਨਿਰਧਾਰਤ ਪਾਠਕਾਂ ਅਤੇ ਦਿੱਤੀਆਂ ਮਿਸਾਲਾਂ ਨਾਲ ਮੇਲ ਖਾਂਦਾ ਹੈ |
+| **ਮੌਲਿਕਤਾ** | ਨਕਲ ਕੀਤੀ ਲਿਖਤ ਛੁਪਾਉਣ ਦੀ ਥਾਂ ਸੁਤੰਤਰ ਤਰਕ ਜੋੜਦੀ ਹੈ |
 
-**ਇਨ੍ਹਾਂ projects ਨੂੰ ਵੱਖਰੇ stages ਉੱਤੇ ਵਰਤੋ।** last30days investigation ਲਈ material ਇਕੱਠਾ ਕਰਦਾ ਹੈ। Humanizer expression edit ਕਰਦਾ ਹੈ। ਦੋਵੇਂ source verification ਜਾਂ independent authorship ਦੀ ਥਾਂ ਨਹੀਂ ਲੈਂਦੇ।
+**ਇਨ੍ਹਾਂ ਪ੍ਰੋਜੈਕਟਾਂ ਨੂੰ ਵੱਖ-ਵੱਖ ਪੜਾਵਾਂ ਉੱਤੇ ਵਰਤੋ।** last30days ਖੋਜ ਲਈ ਸਮੱਗਰੀ ਇਕੱਠੀ ਕਰਦਾ ਹੈ। Humanizer ਲਿਖਤ ਦੀ ਭਾਸ਼ਾ ਸੁਧਾਰਦਾ ਹੈ। ਦੋਵੇਂ ਸਰੋਤਾਂ ਦੀ ਪੁਸ਼ਟੀ ਜਾਂ ਸੁਤੰਤਰ ਲੇਖਕਤਾ ਦੀ ਥਾਂ ਨਹੀਂ ਲੈਂਦੇ।
 
-## Interface ਅਤੇ Development Work
+## ਇੰਟਰਫੇਸ ਅਤੇ ਵਿਕਾਸ ਕਾਰਜ
 
 ### Impeccable
 
-**Focused design work ਲਈ Impeccable ਵਰਤੋ।** ਇਸ ਦੀ [website](https://impeccable.style/) ਅਤੇ [repository](https://github.com/pbakaus/impeccable) critique, typography, layout, clarity, motion ਅਤੇ polish ਵਾਲਾ design workflow ਦੱਸਦੇ ਹਨ। Vaguely more impressive page ਮੰਗਣ ਦੀ ਥਾਂ specific user problem ਨਾਲ ਸ਼ੁਰੂ ਕਰੋ।
+**ਖਾਸ ਡਿਜ਼ਾਈਨ ਕੰਮ ਲਈ Impeccable ਵਰਤੋ।** ਇਸ ਦੀ [ਵੈੱਬਸਾਈਟ](https://impeccable.style/) ਅਤੇ [ਰਿਪੋਜ਼ਟਰੀ](https://github.com/pbakaus/impeccable) ਡਿਜ਼ਾਈਨ ਦੀ ਸਮੀਖਿਆ, ਅੱਖਰ-ਰੂਪ, ਲੇਆਉਟ, ਸਪਸ਼ਟਤਾ, ਗਤੀ ਅਤੇ ਨਿਖਾਰ ਵਾਲਾ ਕਾਰਜ-ਪ੍ਰਵਾਹ ਦੱਸਦੀਆਂ ਹਨ। ਅਸਪਸ਼ਟ ਤੌਰ ਤੇ ਹੋਰ ਪ੍ਰਭਾਵਸ਼ਾਲੀ ਸਫ਼ਾ ਮੰਗਣ ਦੀ ਥਾਂ ਵਰਤੋਂਕਾਰ ਦੀ ਖਾਸ ਸਮੱਸਿਆ ਨਾਲ ਸ਼ੁਰੂ ਕਰੋ।
 
-**Illustrative brief:** subscription settings page ਨੂੰ scan ਕਰਨਾ ਸੌਖਾ ਬਣਾਓ, cancellation ਲੁਕਾਏ ਬਿਨਾਂ ਅਤੇ keyboard navigation ਬਦਲੇ ਬਿਨਾਂ। ਪਹਿਲਾਂ critique ਮੰਗੋ, ਫਿਰ ਚੁਣੇ changes ਲਾਗੂ ਕਰੋ। ਬਾਅਦ ਵਿੱਚ mobile layout, focus order, contrast ਅਤੇ original task ਦੇ ਪੂਰਾ ਹੋਣ ਦੀ ਜਾਂਚ ਕਰੋ।
+**ਮਿਸਾਲੀ ਹਦਾਇਤ:** ਰੱਦ ਕਰਨ ਦਾ ਵਿਕਲਪ ਲੁਕਾਏ ਜਾਂ ਕੀਬੋਰਡ ਨੇਵੀਗੇਸ਼ਨ ਬਦਲੇ ਬਿਨਾਂ ਗਾਹਕੀ ਸੈਟਿੰਗਾਂ ਵਾਲੇ ਸਫ਼ੇ ਨੂੰ ਆਸਾਨੀ ਨਾਲ ਪੜ੍ਹਨਯੋਗ ਬਣਾਓ। ਪਹਿਲਾਂ ਸਮੀਖਿਆ ਮੰਗੋ, ਫਿਰ ਚੁਣੇ ਬਦਲਾਅ ਲਾਗੂ ਕਰੋ। ਬਾਅਦ ਵਿਚ ਮੋਬਾਈਲ ਲੇਆਉਟ, ਫੋਕਸ ਦਾ ਕ੍ਰਮ, ਰੰਗਾਂ ਦਾ ਵਿਰੋਧ ਅਤੇ ਅਸਲ ਕੰਮ ਪੂਰਾ ਹੋਣਾ ਜਾਂਚੋ।
 
-**Installation mode ਮਹੱਤਵ ਰੱਖਦਾ ਹੈ।** ਮੌਜੂਦਾ Codex instructions skill ਨੂੰ project-local design hook ਤੋਂ ਵੱਖ ਕਰਦੀਆਂ ਹਨ। Hook trust ਲਈ Codex ਵਿੱਚ ਆਪਣੀ approval ਲੋੜੀਂਦੀ ਹੈ। Copied skill folder active hook ਸਾਬਤ ਨਹੀਂ ਕਰਦਾ।
+**ਇੰਸਟਾਲੇਸ਼ਨ ਦਾ ਢੰਗ ਮਹੱਤਵ ਰੱਖਦਾ ਹੈ।** ਮੌਜੂਦਾ Codex ਹਦਾਇਤਾਂ ਹੁਨਰ ਅਤੇ ਪ੍ਰੋਜੈਕਟ ਦੇ ਸਥਾਨਕ ਡਿਜ਼ਾਈਨ-ਹੁੱਕ ਵਿਚ ਫ਼ਰਕ ਕਰਦੀਆਂ ਹਨ। ਹੁੱਕ ਨੂੰ ਭਰੋਸੇਯੋਗ ਮੰਨਣ ਲਈ Codex ਵਿਚ ਵੱਖਰੀ ਮਨਜ਼ੂਰੀ ਚਾਹੀਦੀ ਹੈ। ਹੁਨਰ ਫੋਲਡਰ ਦੀ ਨਕਲ ਇਸ ਗੱਲ ਦਾ ਸਬੂਤ ਨਹੀਂ ਕਿ ਹੁੱਕ ਚਾਲੂ ਹੈ।
 
 ### Superpowers
 
-**Structured development process ਲਈ Superpowers ਵਰਤੋ।** ਇਸ ਦੀ [repository](https://github.com/obra/superpowers) brainstorming, planning, testing, debugging ਅਤੇ review ਲਈ workflows package ਕਰਦੀ ਹੈ। ਇਹ Codex ਸਮੇਤ host-specific plugin installation ਵੀ ਦੱਸਦੀ ਹੈ।
+**ਸੁਚੱਜੀ ਸਾਫਟਵੇਅਰ ਵਿਕਾਸ ਪ੍ਰਕਿਰਿਆ ਲਈ Superpowers ਵਰਤੋ।** ਇਸ ਦੀ [ਰਿਪੋਜ਼ਟਰੀ](https://github.com/obra/superpowers) ਵਿਚਾਰ-ਵਟਾਂਦਰੇ, ਯੋਜਨਾਬੰਦੀ, ਜਾਂਚ, ਤਰੁੱਟੀ-ਨਿਪਟਾਰੇ ਅਤੇ ਸਮੀਖਿਆ ਦੇ ਕਾਰਜ-ਪ੍ਰਵਾਹ ਦਿੰਦੀ ਹੈ। ਇਸ ਵਿਚ Codex ਸਮੇਤ ਵੱਖ-ਵੱਖ ਹੋਸਟਾਂ ਲਈ ਪਲੱਗਇਨ ਇੰਸਟਾਲ ਕਰਨ ਦੇ ਤਰੀਕੇ ਵੀ ਹਨ।
 
-**Process ਨੂੰ assignment ਨਾਲ ਮਿਲਾਓ।** Data storage, UI ਅਤੇ tests ਵਾਲਾ feature explicit plan ਤੋਂ ਲਾਭ ਲੈਂਦਾ ਹੈ। Spelling correction ਲਈ ਘੱਟ ceremony ਲੋੜੀਂਦੀ ਹੈ। Authorized scope define ਕਰੋ ਤਾਂ general development workflow ਛੋਟੇ request ਨੂੰ adjacent work ਵਿੱਚ ਨਾ ਫੈਲਾਏ।
+**ਪ੍ਰਕਿਰਿਆ ਨੂੰ ਕੰਮ ਦੇ ਅਨੁਕੂਲ ਚੁਣੋ।** ਡਾਟਾ ਸਟੋਰੇਜ, ਵਰਤੋਂਕਾਰ ਇੰਟਰਫੇਸ ਅਤੇ ਜਾਂਚਾਂ ਵਾਲੀ ਵਿਸ਼ੇਸ਼ਤਾ ਲਈ ਸਪਸ਼ਟ ਯੋਜਨਾ ਲਾਭਦਾਇਕ ਹੈ। ਸ਼ਬਦ-ਜੋੜ ਠੀਕ ਕਰਨ ਲਈ ਘੱਟ ਰਸਮੀ ਕਾਰਵਾਈ ਚਾਹੀਦੀ ਹੈ। ਮਨਜ਼ੂਰਸ਼ੁਦਾ ਦਾਇਰਾ ਨਿਰਧਾਰਤ ਕਰੋ, ਤਾਂ ਜੋ ਆਮ ਵਿਕਾਸ ਕਾਰਜ-ਪ੍ਰਵਾਹ ਛੋਟੀ ਬੇਨਤੀ ਨੂੰ ਨੇੜਲੇ ਹੋਰ ਕੰਮ ਤੱਕ ਨਾ ਫੈਲਾਏ।
 
-**Project instructions ਲਾਗੂ ਰਹਿੰਦੀਆਂ ਹਨ।** Skill ਦੀ preferred testing method, worktree approach ਜਾਂ delegation pattern repository ਅਤੇ user request ਨਾਲ fit ਹੋਣੀ ਚਾਹੀਦੀ ਹੈ। Methodology ਇੰਸਟਾਲ ਕਰਨ ਨਾਲ ਉਸ ਵਿੱਚ ਦਿੱਤੀ ਹਰ action ਲਈ authorization ਨਹੀਂ ਮਿਲਦੀ।
+**ਪ੍ਰੋਜੈਕਟ ਦੀਆਂ ਹਦਾਇਤਾਂ ਲਾਗੂ ਰਹਿੰਦੀਆਂ ਹਨ।** ਹੁਨਰ ਦੀ ਪਸੰਦੀਦਾ ਜਾਂਚ-ਵਿਧੀ, ਵਰਕਟ੍ਰੀ ਦਾ ਤਰੀਕਾ ਅਤੇ ਕੰਮ ਵੰਡਣ ਦਾ ਢੰਗ ਰਿਪੋਜ਼ਟਰੀ ਅਤੇ ਵਰਤੋਂਕਾਰ ਦੀ ਬੇਨਤੀ ਨਾਲ ਮੇਲ ਖਾਣੇ ਚਾਹੀਦੇ ਹਨ। ਕੋਈ ਵਿਧੀ ਇੰਸਟਾਲ ਕਰਨ ਨਾਲ ਉਸ ਵਿਚ ਦੱਸੀ ਹਰ ਕਾਰਵਾਈ ਦੀ ਮਨਜ਼ੂਰੀ ਨਹੀਂ ਮਿਲਦੀ।
 
 ### gstack
 
-**Executable tooling ਵਾਲੇ broader engineering workflow ਲਈ gstack ਵਰਤੋ।** ਇਸ ਦੀ [documentation](https://github.com/garrytan/gstack) planning, review, browser QA, investigation ਅਤੇ release-oriented skills ਸ਼ਾਮਲ ਕਰਦੀ ਹੈ। Installation supporting tools ਬਣਾਉਂਦੀ ਹੈ, ਸਿਰਫ਼ prose copy ਨਹੀਂ ਕਰਦੀ।
+**ਚਲਾਉਣਯੋਗ ਸਾਧਨਾਂ ਵਾਲੇ ਵਿਆਪਕ ਇੰਜੀਨੀਅਰਿੰਗ ਕਾਰਜ-ਪ੍ਰਵਾਹ ਲਈ gstack ਵਰਤੋ।** ਇਸ ਦੀ [ਦਸਤਾਵੇਜ਼ੀ ਜਾਣਕਾਰੀ](https://github.com/garrytan/gstack) ਯੋਜਨਾਬੰਦੀ, ਸਮੀਖਿਆ, ਬ੍ਰਾਊਜ਼ਰ ਜਾਂਚ, ਪੜਤਾਲ ਅਤੇ ਰਿਲੀਜ਼ ਲਈ ਹੁਨਰ ਦੱਸਦੀ ਹੈ। ਇੰਸਟਾਲੇਸ਼ਨ ਸਿਰਫ਼ ਗੱਦ ਦੀ ਨਕਲ ਨਹੀਂ ਕਰਦੀ, ਸਹਾਇਕ ਸਾਧਨ ਵੀ ਬਣਾਉਂਦੀ ਹੈ।
 
-**Codex support ਇਸ ਵੇਲੇ experimental ਹੈ।** Project Claude Code ਦੀ hook-enforced safety ਨੂੰ Codex ਦੇ advisory behavior ਤੋਂ ਵੱਖ ਕਰਦਾ ਹੈ। ਇੱਕੋ ਨਾਮ ਵਾਲਾ command hosts ਉੱਤੇ ਇੱਕੋ enforcement ਨਹੀਂ ਦਿੰਦਾ।
+**Codex ਲਈ ਸਹਾਇਤਾ ਹਾਲੇ ਅਜ਼ਮਾਇਸ਼ੀ ਹੈ।** ਪ੍ਰੋਜੈਕਟ Claude Code ਵਿਚ ਹੁੱਕ ਰਾਹੀਂ ਲਾਗੂ ਹੋਣ ਵਾਲੀ ਸੁਰੱਖਿਆ ਨੂੰ Codex ਦੀ ਸਲਾਹਕਾਰੀ ਵਿਧੀ ਤੋਂ ਵੱਖ ਦੱਸਦਾ ਹੈ। ਇੱਕੋ ਨਾਂ ਵਾਲੀ ਕਮਾਂਡ ਹਰ ਹੋਸਟ ਉੱਤੇ ਇੱਕੋ ਜਿਹੇ ਨਿਯਮ ਲਾਗੂ ਨਹੀਂ ਕਰਦੀ।
 
-**ਮੇਰਾ selection rule:** ਜਦੋਂ missing piece repeatable development process ਹੋਵੇ ਤਾਂ Superpowers trial ਕਰੋ। ਜਦੋਂ specific review ਜਾਂ browser tools ਮੌਜੂਦਾ need ਹੱਲ ਕਰਨ ਤਾਂ gstack trial ਕਰੋ। ਦੋਵੇਂ installed ਹੋਣ ਤਾਂ ਹਰ task ਲਈ ਇੱਕ primary workflow ਚੁਣੋ ਅਤੇ ਦੂਜੇ ਨੂੰ named contribution ਲਈ ਵਰਤੋ।
+**ਮੇਰਾ ਚੋਣ-ਨਿਯਮ:** ਜੇ ਤੁਹਾਨੂੰ ਦੁਹਰਾਈ ਜਾ ਸਕਣ ਵਾਲੀ ਵਿਕਾਸ ਪ੍ਰਕਿਰਿਆ ਚਾਹੀਦੀ ਹੈ ਤਾਂ Superpowers ਅਜ਼ਮਾਓ। ਜੇ ਖਾਸ ਸਮੀਖਿਆ ਜਾਂ ਬ੍ਰਾਊਜ਼ਰ ਸਾਧਨ ਮੌਜੂਦਾ ਲੋੜ ਪੂਰੀ ਕਰਦੇ ਹਨ ਤਾਂ gstack ਅਜ਼ਮਾਓ। ਦੋਵੇਂ ਇੰਸਟਾਲ ਹੋਣ ਤੇ ਹਰ ਕੰਮ ਲਈ ਇੱਕ ਮੁੱਖ ਕਾਰਜ-ਪ੍ਰਵਾਹ ਚੁਣੋ ਅਤੇ ਦੂਜੇ ਨੂੰ ਨਿਰਧਾਰਤ ਸਹਾਇਕ ਭੂਮਿਕਾ ਦਿਓ।
 
-| Development problem | Useful evaluation task |
+| ਵਿਕਾਸ ਦੀ ਸਮੱਸਿਆ | ਲਾਭਦਾਇਕ ਮੁਲਾਂਕਣ ਕੰਮ |
 |---|---|
-| **ਅਸਪਸ਼ਟ scope** | Acceptance criteria ਵਾਲਾ bounded plan ਬਣਾਓ |
-| **Fragile implementation** | Seeded regression fix ਕਰੋ ਅਤੇ existing behavior ਬਚਾਓ |
-| **Broken interaction** | Browser failure reproduce ਕਰੋ ਅਤੇ evidence ਰੱਖੋ |
-| **Conflicting workflows** | Confirm ਕਰੋ ਕਿ ਸਿਰਫ਼ ਚੁਣਿਆ process task direct ਕਰਦਾ ਹੈ |
+| **ਅਸਪਸ਼ਟ ਦਾਇਰਾ** | ਸਵੀਕ੍ਰਿਤੀ ਦੇ ਮਾਪਦੰਡਾਂ ਨਾਲ ਸੀਮਿਤ ਯੋਜਨਾ ਬਣਾਓ |
+| **ਕਮਜ਼ੋਰ ਲਾਗੂਕਰਨ** | ਪਹਿਲਾਂ ਤੋਂ ਤਿਆਰ ਰਿਗ੍ਰੈਸ਼ਨ ਠੀਕ ਕਰੋ ਅਤੇ ਮੌਜੂਦਾ ਵਿਹਾਰ ਬਚਾਓ |
+| **ਟੁੱਟੀ ਵਰਤੋਂਕਾਰ-ਕਿਰਿਆ** | ਬ੍ਰਾਊਜ਼ਰ ਦੀ ਨਾਕਾਮੀ ਦੁਹਰਾਓ ਅਤੇ ਸਬੂਤ ਸੰਭਾਲੋ |
+| **ਟਕਰਾਉਂਦੇ ਕਾਰਜ-ਪ੍ਰਵਾਹ** | ਪੱਕਾ ਕਰੋ ਕਿ ਕੰਮ ਸਿਰਫ਼ ਚੁਣਿਆ ਹੋਇਆ ਕਾਰਜ-ਪ੍ਰਵਾਹ ਚਲਾ ਰਿਹਾ ਹੈ |
 
-## Video Evidence ਅਤੇ Production
+## ਵੀਡੀਓ ਸਬੂਤ ਅਤੇ ਨਿਰਮਾਣ
 
 ### Claude Video / Watch
 
-**Video ਤੋਂ evidence ਇਕੱਠਾ ਕਰਨ ਲਈ Claude Video ਵਰਤੋ।** Repository name ਦੇ ਬਾਵਜੂਦ ਇਸ ਦੀ [Watch skill](https://github.com/bradautomates/claude-video) Codex ਸਮੇਤ local agents support ਕਰਦੀ ਹੈ। Local route downloads, sampled frames ਅਤੇ captions ਜਾਂ transcription ਵਰਤਦੀ ਹੈ। ਵੱਖਰਾ Gemini route configured ਹੋਣ ਤੇ video model analysis ਲਈ ਭੇਜਦਾ ਹੈ।
+**ਵੀਡੀਓ ਤੋਂ ਸਬੂਤ ਇਕੱਠਾ ਕਰਨ ਲਈ Claude Video ਵਰਤੋ।** ਰਿਪੋਜ਼ਟਰੀ ਦੇ ਨਾਂ ਦੇ ਬਾਵਜੂਦ ਇਸ ਦੀ [Watch ਹੁਨਰ](https://github.com/bradautomates/claude-video) Codex ਸਮੇਤ ਸਥਾਨਕ ਏਜੰਟਾਂ ਨਾਲ ਕੰਮ ਕਰਦੀ ਹੈ। ਸਥਾਨਕ ਢੰਗ ਵਿਚ ਡਾਊਨਲੋਡ, ਚੁਣੇ ਹੋਏ ਫਰੇਮ ਅਤੇ ਸੁਰਖੀਆਂ ਜਾਂ ਬੋਲੀ ਦੀ ਲਿਖਤੀ ਨਕਲ ਵਰਤੀ ਜਾਂਦੀ ਹੈ। ਵੱਖਰਾ Gemini ਢੰਗ ਚਾਲੂ ਹੋਵੇ ਤਾਂ ਵੀਡੀਓ ਵਿਸ਼ਲੇਸ਼ਣ ਲਈ ਮਾਡਲ ਨੂੰ ਭੇਜੀ ਜਾਂਦੀ ਹੈ।
 
-**ਮੌਜੂਦਾ host support ਜਾਂਚੋ।** README Claude Chat ਅਤੇ Cowork ਨੂੰ unsupported ਦੱਸਦੀ ਹੈ। Local execution ਲਈ FFmpeg ਅਤੇ yt-dlp ਵਰਗੇ media tools ਲੋੜੀਂਦੇ ਹਨ। ਹਰ website ਆਪਣੀਆਂ access limits ਵੀ ਲਗਾਉਂਦੀ ਹੈ।
+**ਮੌਜੂਦਾ ਹੋਸਟ ਲਈ ਸਹਾਇਤਾ ਜਾਂਚੋ।** README ਅਨੁਸਾਰ Claude Chat ਅਤੇ Cowork ਸਮਰਥਿਤ ਨਹੀਂ ਹਨ। ਸਥਾਨਕ ਤੌਰ ਤੇ ਚਲਾਉਣ ਲਈ FFmpeg ਅਤੇ yt-dlp ਵਰਗੇ ਮੀਡੀਆ ਸਾਧਨ ਲੋੜੀਂਦੇ ਹਨ। ਹਰ ਵੈੱਬਸਾਈਟ ਪਹੁੰਚ ਉੱਤੇ ਆਪਣੀਆਂ ਪਾਬੰਦੀਆਂ ਵੀ ਲਾ ਸਕਦੀ ਹੈ।
 
-**Visual ਅਤੇ audio claims ਵੱਖ ਰੱਖੋ।** Transcript spoken words ਨੂੰ support ਕਰਦਾ ਹੈ। Frames sampled times ਉੱਤੇ visible details ਨੂੰ support ਕਰਦੇ ਹਨ। ਦੋਵੇਂ samples ਦੇ ਵਿਚਕਾਰ ਹੋਈ unseen event ਨੂੰ ਸਾਬਤ ਨਹੀਂ ਕਰਦੇ। Timestamps ਅਤੇ unresolved observations ਮੰਗੋ, ਪੂਰੀ recording ਸਮਝਣ ਦਾ unqualified claim ਨਾ ਕਰੋ।
+**ਦ੍ਰਿਸ਼ ਅਤੇ ਆਡੀਓ ਦੇ ਦਾਅਵੇ ਵੱਖ ਰੱਖੋ।** ਬੋਲੀ ਦੀ ਲਿਖਤੀ ਨਕਲ ਕਹੇ ਗਏ ਸ਼ਬਦਾਂ ਦਾ ਸਬੂਤ ਦਿੰਦੀ ਹੈ। ਫਰੇਮ ਚੁਣੇ ਸਮਿਆਂ ਦੀਆਂ ਦਿੱਖਣ ਵਾਲੀਆਂ ਗੱਲਾਂ ਦਿਖਾਉਂਦੇ ਹਨ। ਦੋਵੇਂ ਨਮੂਨਿਆਂ ਵਿਚਕਾਰ ਵਾਪਰੀ ਅਣਦੇਖੀ ਘਟਨਾ ਨੂੰ ਸਾਬਤ ਨਹੀਂ ਕਰਦੇ। ਸਮਾਂ-ਮੋਹਰਾਂ ਅਤੇ ਅਣਸੁਲਝੇ ਨਿਰੀਖਣ ਮੰਗੋ। ਇਹ ਦਾਅਵਾ ਨਾ ਕਰੋ ਕਿ ਤੁਸੀਂ ਪੂਰੀ ਰਿਕਾਰਡਿੰਗ ਸਮਝ ਲਈ ਹੈ।
 
 ### Remotion
 
-**React ਵਿੱਚ ਲਿਖੀਆਂ video compositions ਲਈ Remotion ਵਰਤੋ।** [Framework repository](https://github.com/remotion-dev/remotion) ਵੱਖਰੇ [agent-skills collection](https://www.remotion.dev/docs/ai/skills) ਵੱਲ point ਕਰਦੀ ਹੈ। Collection project creation, markup, maps, captions, Studio ਅਤੇ rendering cover ਕਰਦੀ ਹੈ। Collection ਇੰਸਟਾਲ ਕਰਨ ਨਾਲ video project ਜਾਂ ਸਾਰੀਆਂ project dependencies install ਨਹੀਂ ਹੁੰਦੀਆਂ।
+**React ਨਾਲ ਵੀਡੀਓ ਬਣਾਉਣ ਲਈ Remotion ਵਰਤੋ।** [ਫਰੇਮਵਰਕ ਰਿਪੋਜ਼ਟਰੀ](https://github.com/remotion-dev/remotion) ਵੱਖਰੇ [ਏਜੰਟ-ਹੁਨਰ ਸੰਗ੍ਰਹਿ](https://www.remotion.dev/docs/ai/skills) ਦਾ ਲਿੰਕ ਦਿੰਦੀ ਹੈ। ਇਸ ਸੰਗ੍ਰਹਿ ਵਿਚ ਪ੍ਰੋਜੈਕਟ ਬਣਾਉਣ, ਮਾਰਕਅੱਪ, ਨਕਸ਼ਿਆਂ, ਸੁਰਖੀਆਂ, Studio ਅਤੇ ਰੈਂਡਰਿੰਗ ਦੀਆਂ ਹਦਾਇਤਾਂ ਹਨ। ਸੰਗ੍ਰਹਿ ਇੰਸਟਾਲ ਕਰਨ ਨਾਲ ਵੀਡੀਓ ਪ੍ਰੋਜੈਕਟ ਜਾਂ ਉਸ ਦੀਆਂ ਸਾਰੀਆਂ ਨਿਰਭਰਤਾਵਾਂ ਇੰਸਟਾਲ ਨਹੀਂ ਹੁੰਦੀਆਂ।
 
-**Licensing ਵੱਖਰੇ ਤੌਰ ਤੇ ਜਾਂਚੋ।** Remotion ਦੀ [pricing page](https://www.remotion.dev/docs/license/pricing) ਤਿੰਨ ਲੋਕਾਂ ਤੱਕ ਦੇ individuals ਅਤੇ companies ਲਈ free license ਦੱਸਦੀ ਹੈ। ਵੱਡੀਆਂ companies ਅਤੇ specified collaborations ਲਈ company licensing ਦਿੱਤੀ ਗਈ ਹੈ। ਆਪਣੇ use case ਲਈ current terms ਪੜ੍ਹੋ।
+**ਲਾਇਸੈਂਸ ਵੱਖਰੇ ਤੌਰ ਤੇ ਜਾਂਚੋ।** Remotion ਦੀ [ਕੀਮਤ-ਸੂਚੀ](https://www.remotion.dev/docs/license/pricing) ਤਿੰਨ ਮੈਂਬਰਾਂ ਤੱਕ ਵਾਲੇ ਵਿਅਕਤੀਆਂ ਅਤੇ ਕੰਪਨੀਆਂ ਲਈ ਮੁਫ਼ਤ ਲਾਇਸੈਂਸ ਦੱਸਦੀ ਹੈ। ਵੱਡੀਆਂ ਕੰਪਨੀਆਂ ਅਤੇ ਕੁਝ ਸਹਿਯੋਗੀ ਕੰਮਾਂ ਲਈ ਵਪਾਰਕ ਲਾਇਸੈਂਸ ਲੋੜੀਂਦਾ ਹੈ। ਆਪਣੇ ਵਰਤੋਂ ਦੇ ਮਾਮਲੇ ਲਈ ਮੌਜੂਦਾ ਸ਼ਰਤਾਂ ਪੜ੍ਹੋ।
 
 ### HyperFrames
 
-**HTML-based video composition ਲਈ HyperFrames ਵਰਤੋ।** ਇਸ ਦੀ [repository](https://github.com/heygen-com/hyperframes) HTML, CSS, media ਅਤੇ seekable animation ਨੂੰ MP4 ਵਿੱਚ render ਕਰਨ ਬਾਰੇ ਦੱਸਦੀ ਹੈ। Published skills composition, preview, validation ਅਤੇ rendering guide ਕਰਦੀਆਂ ਹਨ।
+**HTML-ਆਧਾਰਿਤ ਵੀਡੀਓ ਬਣਾਉਣ ਲਈ HyperFrames ਵਰਤੋ।** ਇਸ ਦੀ [ਰਿਪੋਜ਼ਟਰੀ](https://github.com/heygen-com/hyperframes) HTML, CSS, ਮੀਡੀਆ ਅਤੇ ਅੱਗੇ-ਪਿੱਛੇ ਚਲਾਈ ਜਾ ਸਕਣ ਵਾਲੀ ਐਨੀਮੇਸ਼ਨ ਨੂੰ MP4 ਵਿਚ ਰੈਂਡਰ ਕਰਨ ਬਾਰੇ ਦੱਸਦੀ ਹੈ। ਪ੍ਰਕਾਸ਼ਿਤ ਹੁਨਰ ਵੀਡੀਓ ਬਣਾਉਣ, ਪੂਰਵਦਰਸ਼ਨ, ਜਾਂਚ ਅਤੇ ਰੈਂਡਰਿੰਗ ਵਿਚ ਮਦਦ ਕਰਦੀਆਂ ਹਨ।
 
-**Documented core set ਨਾਲ ਸ਼ੁਰੂ ਕਰੋ।** Current installation guidance core skills ਨੂੰ larger published collection ਅਤੇ repository-internal skills ਤੋਂ ਵੱਖ ਕਰਦੀ ਹੈ। ਹਰ folder indiscriminately install ਕਰਨ ਨਾਲ unrelated instructions ਅਤੇ maintenance burden ਵਧਦਾ ਹੈ।
+**ਦਸਤਾਵੇਜ਼ਾਂ ਵਿਚ ਦਿੱਤੇ ਮੁੱਖ ਸਮੂਹ ਨਾਲ ਸ਼ੁਰੂ ਕਰੋ।** ਮੌਜੂਦਾ ਇੰਸਟਾਲੇਸ਼ਨ ਹਦਾਇਤਾਂ ਮੁੱਖ ਹੁਨਰਾਂ ਨੂੰ ਵੱਡੇ ਪ੍ਰਕਾਸ਼ਿਤ ਸੰਗ੍ਰਹਿ ਅਤੇ ਰਿਪੋਜ਼ਟਰੀ ਦੇ ਅੰਦਰੂਨੀ ਹੁਨਰਾਂ ਤੋਂ ਵੱਖ ਕਰਦੀਆਂ ਹਨ। ਬਿਨਾਂ ਚੋਣ ਹਰ ਫੋਲਡਰ ਇੰਸਟਾਲ ਕਰਨ ਨਾਲ ਗੈਰ-ਸੰਬੰਧਿਤ ਹਦਾਇਤਾਂ ਵਧਦੀਆਂ ਹਨ ਅਤੇ ਸਾਂਭ-ਸੰਭਾਲ ਔਖੀ ਹੁੰਦੀ ਹੈ।
 
-| Video workflow | ਮਹੱਤਵਪੂਰਨ ਸਵੀਕਾਰਤਾ ਜਾਂਚ |
+| ਵੀਡੀਓ ਕਾਰਜ-ਪ੍ਰਵਾਹ | ਮਹੱਤਵਪੂਰਨ ਸਵੀਕਾਰਤਾ ਜਾਂਚ |
 |---|---|
-| **Watch** | Timestamped observations inspected media ਨਾਲ agree ਕਰਦੇ ਹਨ |
-| **Remotion** | Final export timing, fonts, audio ਅਤੇ layout ਬਚਾਉਂਦਾ ਹੈ |
-| **HyperFrames** | Frame seek ਕਰਨ ਤੇ intended visual state ਮਿਲਦੀ ਹੈ |
+| **Watch** | ਸਮਾਂ-ਮੋਹਰ ਵਾਲੇ ਨਿਰੀਖਣ ਵੇਖੇ ਮੀਡੀਆ ਨਾਲ ਮੇਲ ਖਾਂਦੇ ਹਨ |
+| **Remotion** | ਅੰਤਿਮ ਵੀਡੀਓ ਸਮਾਂ-ਬੰਨ੍ਹ, ਅੱਖਰ-ਰੂਪ, ਆਡੀਓ ਅਤੇ ਲੇਆਉਟ ਬਚਾਉਂਦੀ ਹੈ |
+| **HyperFrames** | ਫਰੇਮ seek ਕਰਨ ਤੇ ਨਿਰਧਾਰਤ ਦ੍ਰਿਸ਼ ਹਾਲਤ ਮਿਲਦੀ ਹੈ |
 
-**Controlled sample ਰਾਹੀਂ ਚੋਣ ਕਰੋ।** Remotion ਅਤੇ HyperFrames ਨੂੰ same brief, assets, duration ਅਤੇ output dimensions ਦਿਓ। ਉਦਾਹਰਨ ਲਈ captions ਅਤੇ ਇੱਕ diagram ਨਾਲ three-step maintenance procedure animate ਕਰੋ। Exported files, editing effort ਅਤੇ render failures compare ਕਰੋ। ਇੱਕ ਸੁੰਦਰ demo general winner ਸਾਬਤ ਨਹੀਂ ਕਰਦਾ।
+**ਨਿਯੰਤਰਿਤ ਨਮੂਨੇ ਨਾਲ ਚੋਣ ਕਰੋ।** Remotion ਅਤੇ HyperFrames ਨੂੰ ਇੱਕੋ ਹਦਾਇਤ, ਸਰੋਤ, ਸਮਾਂ-ਮਿਆਦ ਅਤੇ ਨਤੀਜੇ ਦੇ ਮਾਪਦੰਡ ਦਿਓ। ਉਦਾਹਰਨ ਵਜੋਂ ਸੁਰਖੀਆਂ ਅਤੇ ਇੱਕ ਚਿੱਤਰ ਨਾਲ ਤਿੰਨ-ਕਦਮੀ ਰੱਖ-ਰਖਾਅ ਵਿਧੀ ਨੂੰ ਐਨੀਮੇਟ ਕਰੋ। ਨਿਰਯਾਤ ਕੀਤੀਆਂ ਫ਼ਾਈਲਾਂ, ਸੋਧ ਦੀ ਮਿਹਨਤ ਅਤੇ ਰੈਂਡਰਿੰਗ ਦੀਆਂ ਨਾਕਾਮੀਆਂ ਦੀ ਤੁਲਨਾ ਕਰੋ। ਇੱਕ ਸੋਹਣਾ ਨਮੂਨਾ ਹਰ ਹਾਲਤ ਵਿਚ ਸਰਬੋਤਮ ਹੋਣਾ ਸਾਬਤ ਨਹੀਂ ਕਰਦਾ।
 
 ## SkillSpector ਨਾਲ ਜਾਂਚ
 
@@ -140,19 +140,19 @@ coverCaption: "ਕੰਮ-ਵਿਸ਼ੇਸ਼ agent skill ਲਾਇਬ੍ਰੇ
 skillspector scan ./downloaded-skill --no-llm --format json --output report.json
 ```
 
-**NVIDIA SkillSpector scanner ਹੈ, video ਜਾਂ writing skill ਨਹੀਂ।** [Project](https://github.com/NVIDIA/SkillSpector) agent skill packages ਲਈ static checks ਅਤੇ optional model-assisted analysis ਦੱਸਦਾ ਹੈ। ਉਪਰੋਕਤ command ਮੰਨਦੀ ਹੈ ਕਿ CLI ਪਹਿਲਾਂ installed ਹੈ ਅਤੇ target skill ਨੂੰ execute ਕੀਤੇ ਬਿਨਾਂ local folder scan ਕਰਦੀ ਹੈ।
+**NVIDIA SkillSpector ਸਕੈਨਰ ਹੈ, ਵੀਡੀਓ ਜਾਂ ਲਿਖਤ ਦਾ ਹੁਨਰ ਨਹੀਂ।** [ਪ੍ਰੋਜੈਕਟ](https://github.com/NVIDIA/SkillSpector) ਏਜੰਟ-ਹੁਨਰ ਪੈਕੇਜਾਂ ਦੀਆਂ ਸਥਿਰ ਜਾਂਚਾਂ ਅਤੇ ਵਿਕਲਪੀ ਮਾਡਲ-ਸਹਾਇਤ ਵਿਸ਼ਲੇਸ਼ਣ ਦੱਸਦਾ ਹੈ। ਉਪਰਲੀ ਕਮਾਂਡ ਮੰਨਦੀ ਹੈ ਕਿ CLI ਪਹਿਲਾਂ ਇੰਸਟਾਲ ਹੈ। ਇਹ ਸਥਾਨਕ ਫੋਲਡਰ ਸਕੈਨ ਕਰਦੀ ਹੈ, ਪਰ ਜਾਂਚਿਆ ਜਾ ਰਿਹਾ ਹੁਨਰ ਚਲਾਉਂਦੀ ਨਹੀਂ।
 
-**Findings ਅਤੇ coverage ਇਕੱਠੇ ਪੜ੍ਹੋ।** Flagged files ਅਤੇ surrounding code inspect ਕਰੋ, ਫਿਰ record ਕਰੋ ਕਿ ਕਿਹੜੇ checks ਪੂਰੇ ਹੋਏ। Incomplete scan ਨੂੰ clean verdict ਨਾ ਬਣਾਓ। Keyword hit ਨੂੰ context ਚਾਹੀਦਾ ਹੈ। Provider ਦਾ documented public map token unrelated credentials collect ਕਰਨ ਵਾਲੇ code ਤੋਂ ਵੱਖ ਹੈ।
+**ਖੋਜ-ਨਤੀਜੇ ਅਤੇ ਜਾਂਚ ਦਾ ਦਾਇਰਾ ਇਕੱਠੇ ਪੜ੍ਹੋ।** ਚਿੰਨ੍ਹਿਤ ਫ਼ਾਈਲਾਂ ਅਤੇ ਨੇੜਲੇ ਕੋਡ ਦੀ ਜਾਂਚ ਕਰੋ, ਫਿਰ ਲਿਖੋ ਕਿ ਕਿਹੜੀਆਂ ਜਾਂਚਾਂ ਪੂਰੀਆਂ ਹੋਈਆਂ। ਅਧੂਰੇ ਸਕੈਨ ਨੂੰ ਸਾਫ਼ ਨਤੀਜਾ ਨਾ ਮੰਨੋ। ਕੀਵਰਡ ਮਿਲਣ ਦਾ ਅਰਥ ਸੰਦਰਭ ਨਾਲ ਸਮਝੋ। ਸੇਵਾ-ਦਾਤਾ ਦਾ ਦਸਤਾਵੇਜ਼ੀਕ੍ਰਿਤ ਜਨਤਕ ਨਕਸ਼ਾ-ਟੋਕਨ, ਬੇਸੰਬੰਧ ਪ੍ਰਮਾਣ-ਪੱਤਰ ਇਕੱਠੇ ਕਰਨ ਵਾਲੇ ਕੋਡ ਵਰਗਾ ਨਹੀਂ।
 
-**Static-only ਦਾ ਅਰਥ fully offline ਨਹੀਂ।** Project ਅਨੁਸਾਰ dependency names ਅਤੇ versions vulnerability lookup ਲਈ OSV ਨੂੰ ਫਿਰ ਵੀ ਜਾਂਦੇ ਹਨ, **`--no-llm`** ਨਾਲ ਵੀ। Model analysis enable ਕਰਨ ਤੇ eligible file contents configured provider ਨੂੰ ਭੇਜੇ ਜਾਂਦੇ ਹਨ। Material ਲਈ ਉਚਿਤ mode ਚੁਣੋ।
+**ਸਿਰਫ਼ ਸਥਿਰ ਜਾਂਚ ਹੋਣ ਦਾ ਮਤਲਬ ਪੂਰੀ ਤਰ੍ਹਾਂ ਆਫ਼ਲਾਈਨ ਹੋਣਾ ਨਹੀਂ।** ਪ੍ਰੋਜੈਕਟ ਅਨੁਸਾਰ **`--no-llm`** ਵਰਤਣ ਤੇ ਵੀ ਕਮਜ਼ੋਰੀਆਂ ਲੱਭਣ ਲਈ ਨਿਰਭਰਤਾਵਾਂ ਦੇ ਨਾਂ ਅਤੇ ਸੰਸਕਰਣ OSV ਨੂੰ ਭੇਜੇ ਜਾਂਦੇ ਹਨ। ਮਾਡਲ-ਸਹਾਇਤ ਵਿਸ਼ਲੇਸ਼ਣ ਚਾਲੂ ਕਰਨ ਤੇ ਯੋਗ ਫ਼ਾਈਲਾਂ ਦੀ ਸਮੱਗਰੀ ਸੰਰਚਿਤ ਸੇਵਾ-ਦਾਤਾ ਨੂੰ ਭੇਜੀ ਜਾਂਦੀ ਹੈ। ਸਮੱਗਰੀ ਦੇ ਅਨੁਕੂਲ ਢੰਗ ਚੁਣੋ।
 
-**Report ਨੂੰ decision ਲਈ evidence ਵਜੋਂ ਵਰਤੋ।** ਦੱਸੋ ਕਿ ਹਰ finding stated task ਲਈ ਲੋੜੀਂਦੀ ਹੈ ਜਾਂ ਨਹੀਂ, ਕਿਹੜਾ data machine ਤੋਂ ਬਾਹਰ ਜਾਂਦਾ ਹੈ ਅਤੇ runtime ਕਿਹੜੀ authority ਦਿੰਦਾ ਹੈ। Low score safety ਦਾ proof ਨਹੀਂ। Reputation unexplained finding ਹੱਲ ਨਹੀਂ ਕਰਦੀ।
+**ਰਿਪੋਰਟ ਨੂੰ ਫ਼ੈਸਲੇ ਲਈ ਸਬੂਤ ਵਜੋਂ ਵਰਤੋ।** ਦੱਸੋ ਕਿ ਹਰ ਨਤੀਜਾ ਦੱਸੇ ਕੰਮ ਲਈ ਲੋੜੀਂਦਾ ਹੈ ਜਾਂ ਨਹੀਂ, ਕਿਹੜਾ ਡਾਟਾ ਕੰਪਿਊਟਰ ਤੋਂ ਬਾਹਰ ਜਾਂਦਾ ਹੈ ਅਤੇ ਚੱਲਦੇ ਸਮੇਂ ਕਿਹੜੇ ਅਧਿਕਾਰ ਮਿਲਦੇ ਹਨ। ਘੱਟ ਅੰਕ ਸੁਰੱਖਿਆ ਸਾਬਤ ਨਹੀਂ ਕਰਦੇ। ਸਾਖ ਵੀ ਬਿਨਾਂ ਵਿਆਖਿਆ ਦੇ ਖੋਜ-ਨਤੀਜੇ ਨੂੰ ਰੱਦ ਨਹੀਂ ਕਰਦੀ।
 
-## ਸਹੀ Package ਇੰਸਟਾਲ ਕਰੋ
+## ਸਹੀ ਪੈਕੇਜ ਇੰਸਟਾਲ ਕਰੋ
 
-**ਪਹਿਲਾਂ canonical skill distribution ਪਛਾਣੋ।** Remotion framework ਅਤੇ ਇਸ ਦੀਆਂ skills ਵੱਖ repositories ਵਿੱਚ ਹਨ। Claude Video Watch ਨਾਮ ਦੀ skill ਦਿੰਦਾ ਹੈ। SkillSpector CLI ਵਜੋਂ install ਹੁੰਦਾ ਹੈ ਅਤੇ agent integration ਵੱਖਰੇ handle ਹੁੰਦਾ ਹੈ। ਇਸ ਲਈ project clone ਕਰਨਾ ਹਮੇਸ਼ਾ ਕਾਫ਼ੀ ਨਹੀਂ।
+**ਪਹਿਲਾਂ ਹੁਨਰ ਹਾਸਲ ਕਰਨ ਦਾ ਅਧਿਕਾਰਤ ਸਰੋਤ ਲੱਭੋ।** Remotion ਫਰੇਮਵਰਕ ਅਤੇ ਇਸ ਦੇ ਹੁਨਰ ਵੱਖਰੀਆਂ ਰਿਪੋਜ਼ਟਰੀਆਂ ਵਿਚ ਹਨ। Claude Video Watch ਨਾਂ ਦਾ ਹੁਨਰ ਦਿੰਦਾ ਹੈ। SkillSpector CLI ਵਜੋਂ ਇੰਸਟਾਲ ਹੁੰਦਾ ਹੈ ਅਤੇ ਏਜੰਟ ਨਾਲ ਜੁੜਾਅ ਵੱਖਰੇ ਤੌਰ ਤੇ ਸੈੱਟ ਕਰਨਾ ਪੈਂਦਾ ਹੈ। ਇਸ ਲਈ ਸਿਰਫ਼ ਪ੍ਰੋਜੈਕਟ ਕਲੋਨ ਕਰਨਾ ਕਾਫ਼ੀ ਨਹੀਂ ਹੁੰਦਾ।
 
-**ਹੇਠਲੇ example commands projects ਦੀ current installation documentation ਤੋਂ ਹਨ।** Selected project ਲਈ ਸਿਰਫ਼ command ਚਲਾਓ। Package runner installer code download ਅਤੇ execute ਕਰਦਾ ਹੈ। Upstream project inspect ਕਰੋ ਅਤੇ installation scope ਚੁਣੋ।
+**ਹੇਠਲੀਆਂ ਉਦਾਹਰਣ ਕਮਾਂਡਾਂ ਪ੍ਰੋਜੈਕਟਾਂ ਦੀਆਂ ਮੌਜੂਦਾ ਇੰਸਟਾਲੇਸ਼ਨ ਹਦਾਇਤਾਂ ਤੋਂ ਹਨ।** ਚੁਣੇ ਪ੍ਰੋਜੈਕਟ ਦੀ ਹੀ ਕਮਾਂਡ ਚਲਾਓ। ਪੈਕੇਜ ਚਲਾਉਣ ਵਾਲਾ ਸਾਧਨ ਇੰਸਟਾਲਰ ਕੋਡ ਡਾਊਨਲੋਡ ਕਰਕੇ ਚਲਾਉਂਦਾ ਹੈ। ਪਹਿਲਾਂ ਮੂਲ ਪ੍ਰੋਜੈਕਟ ਦੀ ਜਾਂਚ ਕਰੋ ਅਤੇ ਇੰਸਟਾਲੇਸ਼ਨ ਦਾ ਦਾਇਰਾ ਚੁਣੋ।
 
 ```bash
 # Humanizer: ਵਰਤੋਂਕਾਰ-ਪੱਧਰ ’ਤੇ Codex ਇੰਸਟਾਲੇਸ਼ਨ
@@ -165,59 +165,59 @@ npx skills add mvanhorn/last30days-skill -g -a codex
 npx skills add remotion-dev/skills
 ```
 
-**ਤੀਜਾ command installer workflow ਖੋਲ੍ਹਦਾ ਹੈ।** Intended agent ਅਤੇ scope ਚੁਣੋ। ਇਸ ਦੇ defaults ਨੂੰ ਉਪਰੋਕਤ explicitly scoped commands ਨਾਲ ਇਕੋ ਜਿਹਾ ਨਾ ਮੰਨੋ। Plugin installers ਅਤੇ standalone folder installs ਦੇ update mechanisms ਵੀ ਵੱਖਰੇ ਹੁੰਦੇ ਹਨ।
+**ਤੀਜੀ ਕਮਾਂਡ ਇੰਸਟਾਲੇਸ਼ਨ ਪ੍ਰਕਿਰਿਆ ਖੋਲ੍ਹਦੀ ਹੈ।** ਮਨਚਾਹਾ ਏਜੰਟ ਅਤੇ ਦਾਇਰਾ ਚੁਣੋ। ਇਸ ਦੀਆਂ ਮੂਲ ਸੈਟਿੰਗਾਂ ਨੂੰ ਉੱਪਰਲੀਆਂ ਸਪਸ਼ਟ ਤੌਰ ਤੇ ਸੀਮਿਤ ਕਮਾਂਡਾਂ ਵਰਗਾ ਨਾ ਮੰਨੋ। ਪਲੱਗਇਨ ਇੰਸਟਾਲਰ ਅਤੇ ਵੱਖਰੇ ਫੋਲਡਰਾਂ ਦੇ ਅੱਪਡੇਟ ਤਰੀਕੇ ਵੀ ਵੱਖਰੇ ਹਨ।
 
-**Existing installations ਬਚਾਓ।** Skill replace ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਇਸ ਦਾ version, local changes ਅਤੇ manager check ਕਰੋ। User, project ਅਤੇ plugin locations ਵਿੱਚ competing copies ਨਾ ਰੱਖੋ, ਜਦ ਤੱਕ host resolution method document ਨਾ ਕਰੇ।
+**ਮੌਜੂਦਾ ਇੰਸਟਾਲੇਸ਼ਨ ਬਚਾਈ ਰੱਖੋ।** ਹੁਨਰ ਬਦਲਣ ਤੋਂ ਪਹਿਲਾਂ ਇਸ ਦਾ ਸੰਸਕਰਣ, ਸਥਾਨਕ ਤਬਦੀਲੀਆਂ ਅਤੇ ਪ੍ਰਬੰਧਕ ਜਾਂਚੋ। ਵਰਤੋਂਕਾਰ, ਪ੍ਰੋਜੈਕਟ ਅਤੇ ਪਲੱਗਇਨ ਵਾਲੀਆਂ ਥਾਵਾਂ ਉੱਤੇ ਇਕ-ਦੂਜੇ ਨਾਲ ਮੁਕਾਬਲਾ ਕਰਨ ਵਾਲੀਆਂ ਨਕਲਾਂ ਨਾ ਰੱਖੋ, ਜਦ ਤੱਕ ਹੋਸਟ ਉਨ੍ਹਾਂ ਦੀ ਚੋਣ ਦਾ ਢੰਗ ਨਾ ਦੱਸੇ।
 
 | ਇੰਸਟਾਲੇਸ਼ਨ ਦੀ ਸਥਿਤੀ | ਇਹ ਕੀ ਸਥਾਪਿਤ ਕਰਦਾ ਹੈ |
 |---|---|
-| **Files present** | Instructions ਅਤੇ referenced assets ਮੌਜੂਦ ਹਨ |
-| **Host discovers skill** | Agent ਇਸ ਦਾ name ਅਤੇ description ਪਛਾਣਦਾ ਹੈ |
-| **Dependencies ready** | Required executables ਅਤੇ packages available ਹਨ |
-| **Task verified** | Representative result independent checks pass ਕਰਦਾ ਹੈ |
+| **ਫ਼ਾਈਲਾਂ ਮੌਜੂਦ ਹਨ** | ਹਦਾਇਤਾਂ ਅਤੇ ਦੱਸੇ ਸਰੋਤ ਮੌਜੂਦ ਹਨ |
+| **ਹੋਸਟ ਹੁਨਰ ਪਛਾਣਦਾ ਹੈ** | ਏਜੰਟ ਇਸ ਦਾ ਨਾਂ ਅਤੇ ਵੇਰਵਾ ਪਛਾਣਦਾ ਹੈ |
+| **ਨਿਰਭਰਤਾਵਾਂ ਤਿਆਰ ਹਨ** | ਲੋੜੀਂਦੀਆਂ ਚਲਾਉਣਯੋਗ ਫ਼ਾਈਲਾਂ ਅਤੇ ਪੈਕੇਜ ਉਪਲਬਧ ਹਨ |
+| **ਕੰਮ ਦੀ ਪੁਸ਼ਟੀ ਕੀਤੀ ਗਈ** | ਪ੍ਰਤੀਨਿਧੀ ਨਤੀਜਾ ਸੁਤੰਤਰ ਜਾਂਚਾਂ ਵਿੱਚ ਸਫਲ ਹੁੰਦਾ ਹੈ |
 
-**ਹਰ stage ਨੂੰ ਕ੍ਰਮ ਵਿੱਚ verify ਕਰੋ।** Folder copy successful ਹੋਣਾ installation check ਹੈ, working browser, download, transcription ਜਾਂ render ਦਾ evidence ਨਹੀਂ। Optional provider setup ਨੂੰ basic installation ਤੋਂ ਵੱਖ ਰੱਖੋ ਅਤੇ credentials skill files ਵਿੱਚ ਨਾ ਰੱਖੋ।
+**ਹਰ ਪੜਾਅ ਦੀ ਕ੍ਰਮਵਾਰ ਜਾਂਚ ਕਰੋ।** ਫੋਲਡਰ ਦੀ ਨਕਲ ਸਫਲ ਹੋਣਾ ਸਿਰਫ਼ ਇੰਸਟਾਲੇਸ਼ਨ ਦੀ ਜਾਂਚ ਹੈ। ਇਹ ਕੰਮ ਕਰਦੇ ਬ੍ਰਾਊਜ਼ਰ, ਡਾਊਨਲੋਡ, ਬੋਲੀ ਦੀ ਲਿਖਤੀ ਨਕਲ ਜਾਂ ਰੈਂਡਰਿੰਗ ਦਾ ਸਬੂਤ ਨਹੀਂ। ਵਿਕਲਪੀ ਸੇਵਾ ਦੀ ਸੈਟਿੰਗ ਮੁੱਢਲੀ ਇੰਸਟਾਲੇਸ਼ਨ ਤੋਂ ਵੱਖ ਰੱਖੋ ਅਤੇ ਹੁਨਰ ਦੀਆਂ ਫ਼ਾਈਲਾਂ ਵਿਚ ਪ੍ਰਮਾਣ-ਪੱਤਰ ਨਾ ਰੱਖੋ।
 
-**ਹਰ trial ਲਈ host ਅਤੇ revision record ਕਰੋ।** Skill Claude Code, Codex, Cowork ਜਾਂ ਹੋਰ host ਰਾਹੀਂ ਚੱਲਦੀ ਹੈ, ਇਹ ਲਿਖੋ। Acceptance result ਨਾਲ upstream commit ਜਾਂ package version save ਕਰੋ। ਮਿਲਦੇ skill names identical discovery, hooks, permissions ਜਾਂ tool access ਸਾਬਤ ਨਹੀਂ ਕਰਦੇ।
+**ਹਰ ਅਜ਼ਮਾਇਸ਼ ਲਈ ਹੋਸਟ ਅਤੇ ਸੰਸਕਰਣ ਲਿਖੋ।** ਦੱਸੋ ਕਿ ਹੁਨਰ Claude Code, Codex, Cowork ਜਾਂ ਕਿਸੇ ਹੋਰ ਹੋਸਟ ਉੱਤੇ ਚੱਲਦੀ ਹੈ। ਸਵੀਕ੍ਰਿਤੀ ਦੇ ਨਤੀਜੇ ਨਾਲ ਮੂਲ ਪ੍ਰੋਜੈਕਟ ਦਾ ਕਮਿਟ ਜਾਂ ਪੈਕੇਜ ਸੰਸਕਰਣ ਸੰਭਾਲੋ। ਮਿਲਦੇ-ਜੁਲਦੇ ਹੁਨਰ-ਨਾਂ ਇੱਕੋ ਜਿਹੀ ਪਛਾਣ, ਹੁੱਕ, ਇਜਾਜ਼ਤ ਜਾਂ ਸਾਧਨਾਂ ਤੱਕ ਪਹੁੰਚ ਸਾਬਤ ਨਹੀਂ ਕਰਦੇ।
 
-## Customize ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਟੈਸਟ ਕਰੋ
+## ਆਪਣੇ ਅਨੁਕੂਲ ਬਣਾਉਣ ਤੋਂ ਪਹਿਲਾਂ ਜਾਂਚੋ
 
-**ਇੱਕ saved task ਨੂੰ baseline ਬਣਾਓ।** ਪਹਿਲਾਂ new skill ਤੋਂ ਬਿਨਾਂ ਚਲਾਓ। ਫਿਰ skill ਨਾਲ ਚਲਾਓ ਅਤੇ ਜਿੱਥੇ ਸੰਭਵ ਹੋਵੇ model, input, tools ਅਤੇ acceptance criteria steady ਰੱਖੋ। Failures ਅਤੇ human corrections ਨੂੰ final result ਨਾਲ record ਕਰੋ।
+**ਇੱਕ ਸੰਭਾਲੇ ਕੰਮ ਨੂੰ ਤੁਲਨਾ ਦਾ ਆਧਾਰ ਬਣਾਓ।** ਪਹਿਲਾਂ ਨਵੀਂ ਹੁਨਰ ਤੋਂ ਬਿਨਾਂ ਕੰਮ ਕਰੋ, ਫਿਰ ਹੁਨਰ ਨਾਲ। ਜਿੱਥੇ ਸੰਭਵ ਹੋਵੇ ਮਾਡਲ, ਇਨਪੁੱਟ, ਸਾਧਨ ਅਤੇ ਸਵੀਕ੍ਰਿਤੀ ਦੇ ਮਾਪਦੰਡ ਇੱਕੋ ਰੱਖੋ। ਨਾਕਾਮੀਆਂ ਅਤੇ ਮਨੁੱਖੀ ਸੋਧਾਂ ਸਮੇਤ ਅੰਤਿਮ ਨਤੀਜਾ ਦਰਜ ਕਰੋ।
 
 ```yaml
 # ਉਦਾਹਰਨਾਤਮਕ ਮੁਲਾਂਕਣ ਰਿਕਾਰਡ, ਸਕਿੱਲ ਸੰਰਚਨਾ ਸਕੀਮਾ ਨਹੀਂ
-job: "review a settings page"
-input: "same source revision and test data"
+job: "ਸੈਟਿੰਗਾਂ ਵਾਲੇ ਸਫ਼ੇ ਦੀ ਸਮੀਖਿਆ"
+input: "ਇੱਕੋ ਸਰੋਤ ਕੋਡ ਦਾ ਸੰਸਕਰਣ ਅਤੇ ਜਾਂਚ ਦਾ ਡਾਟਾ"
 variants:
-  - "agent without the selected skill"
-  - "same agent with the selected skill"
+  - "ਚੁਣੇ ਹੁਨਰ ਤੋਂ ਬਿਨਾਂ ਏਜੰਟ"
+  - "ਚੁਣੇ ਹੁਨਰ ਵਾਲਾ ਉਹੀ ਏਜੰਟ"
 acceptance:
-  - "required actions remain visible"
-  - "keyboard navigation works"
-  - "mobile layout remains usable"
+  - "ਲੋੜੀਂਦੀਆਂ ਕਾਰਵਾਈਆਂ ਦਿਖਾਈ ਦਿੰਦੀਆਂ ਰਹਿਣ"
+  - "ਕੀ-ਬੋਰਡ ਨਾਲ ਨੈਵੀਗੇਸ਼ਨ ਕੰਮ ਕਰੇ"
+  - "ਮੋਬਾਈਲ ਖਾਕਾ ਵਰਤਣਯੋਗ ਰਹੇ"
 record:
-  - "skill source and revision"
-  - "model and enabled tools"
-  - "completed checks and retained evidence"
-  - "elapsed time and manual corrections"
-  - "external service usage"
+  - "ਹੁਨਰ ਦਾ ਸਰੋਤ ਅਤੇ ਸੰਸਕਰਣ"
+  - "ਮਾਡਲ ਅਤੇ ਸਰਗਰਮ ਸਾਧਨ"
+  - "ਪੂਰੀਆਂ ਕੀਤੀਆਂ ਜਾਂਚਾਂ ਅਤੇ ਸੰਭਾਲੇ ਸਬੂਤ"
+  - "ਬੀਤਿਆ ਸਮਾਂ ਅਤੇ ਹੱਥੀਂ ਕੀਤੀਆਂ ਸੋਧਾਂ"
+  - "ਬਾਹਰੀ ਸੇਵਾਵਾਂ ਦੀ ਵਰਤੋਂ"
 ```
 
-**ਦੁਹਰਾਈ failure ਨੂੰ customize ਕਰੋ, ਪੂਰੇ package ਨੂੰ ਨਹੀਂ।** ਜੇ research summaries conflicting evidence ਗੁਆਉਂਦੀਆਂ ਹਨ ਤਾਂ dissenting sources ਬਚਾਉਣ ਦੀ requirement ਜੋੜੋ। ਜੇ design pass established colors ਬਦਲਦਾ ਹੈ ਤਾਂ design tokens ਦਿਖਾਓ। ਜੇ video captions overflow ਹੁੰਦੀਆਂ ਹਨ ਤਾਂ export-resolution check ਜੋੜੋ।
+**ਪੂਰੇ ਪੈਕੇਜ ਦੀ ਬਜਾਏ ਵਾਰ-ਵਾਰ ਹੋਣ ਵਾਲੀ ਨਾਕਾਮੀ ਠੀਕ ਕਰੋ।** ਜੇ ਖੋਜ-ਸਾਰ ਵਿਚ ਵਿਰੋਧੀ ਸਬੂਤ ਗੁੰਮ ਹੁੰਦੇ ਹਨ ਤਾਂ ਅਸਹਿਮਤ ਸਰੋਤ ਸੰਭਾਲਣ ਦੀ ਸ਼ਰਤ ਜੋੜੋ। ਜੇ ਨਕਸ਼ਾ-ਸੋਧ ਦੌਰਾਨ ਮਨਜ਼ੂਰਸ਼ੁਦਾ ਰੰਗ ਬਦਲ ਜਾਂਦੇ ਹਨ ਤਾਂ ਨਕਸ਼ਾ-ਟੋਕਨ ਦਿਓ। ਜੇ ਵੀਡੀਓ ਦੀਆਂ ਸੁਰਖੀਆਂ ਹੱਦ ਤੋਂ ਬਾਹਰ ਜਾਂਦੀਆਂ ਹਨ ਤਾਂ ਨਿਰਯਾਤ-ਰੈਜ਼ੋਲੂਸ਼ਨ ਦੀ ਜਾਂਚ ਜੋੜੋ।
 
-**Local additions traceable ਰੱਖੋ।** Upstream revision, ਆਪਣੇ changes ਅਤੇ motivating task record ਕਰੋ। ਨਵੇਂ triggers, scripts ਜਾਂ dependencies workflow ਬਦਲਦੇ ਹਨ, ਇਸ ਲਈ updates ਨੂੰ ਫਿਰ trial ਕਰੋ।
+**ਸਥਾਨਕ ਜੋੜਾਂ ਦਾ ਲੇਖਾ ਰੱਖੋ।** ਮੂਲ ਸਰੋਤ ਦਾ ਸੰਸਕਰਣ, ਆਪਣੀਆਂ ਤਬਦੀਲੀਆਂ ਅਤੇ ਉਨ੍ਹਾਂ ਲਈ ਪ੍ਰੇਰਕ ਕੰਮ ਦਰਜ ਕਰੋ। ਨਵੇਂ ਸ਼ੁਰੂਆਤੀ ਨਿਯਮ, ਸਕ੍ਰਿਪਟਾਂ ਜਾਂ ਨਿਰਭਰਤਾਵਾਂ ਕਾਰਜ-ਪ੍ਰਵਾਹ ਬਦਲਦੀਆਂ ਹਨ, ਇਸ ਲਈ ਅੱਪਡੇਟ ਤੋਂ ਬਾਅਦ ਮੁੜ ਜਾਂਚ ਕਰੋ।
 
-**Overlapping instructions ਉੱਤੇ ਨਜ਼ਰ ਰੱਖੋ।** Development suites, design skills ਅਤੇ prose editors preferences ਦੱਸਦੇ ਹਨ। Repository rules ਅਤੇ current user request conflicts ਹੱਲ ਕਰਦੇ ਹਨ। Style skill ਨੂੰ accessibility labels ਹਟਾਉਣ, citations ਕੱਢਣ ਜਾਂ technical terms ਬਦਲਣ ਨਾ ਦਿਓ।
+**ਇਕ-ਦੂਜੇ ਨਾਲ ਟਕਰਾਉਂਦੀਆਂ ਹਦਾਇਤਾਂ ਉੱਤੇ ਨਜ਼ਰ ਰੱਖੋ।** ਵਿਕਾਸ-ਸਾਧਨ, ਨਕਸ਼ਾ-ਹੁਨਰ ਅਤੇ ਲਿਖਤ ਸੰਪਾਦਕ ਵੱਖਰੀਆਂ ਤਰਜੀਹਾਂ ਦੱਸ ਸਕਦੇ ਹਨ। ਟਕਰਾਅ ਹੋਵੇ ਤਾਂ ਰਿਪੋਜ਼ਟਰੀ ਦੇ ਨਿਯਮ ਅਤੇ ਵਰਤੋਂਕਾਰ ਦੀ ਮੌਜੂਦਾ ਬੇਨਤੀ ਮੰਨੋ। ਸਿਰਫ਼ ਸ਼ਬਦਾਵਲੀ ਬਦਲਣ ਲਈ ਲਿਖਤ-ਹੁਨਰ ਨੂੰ ਪਹੁੰਚਯੋਗਤਾ ਲੇਬਲ, ਹਵਾਲੇ ਜਾਂ ਤਕਨੀਕੀ ਸ਼ਰਤਾਂ ਹਟਾਉਣ ਨਾ ਦਿਓ।
 
-## Useful Library ਬਣਾਓ
+## ਕੰਮ ਆਉਣ ਵਾਲਾ ਹੁਨਰ-ਸੰਗ੍ਰਹਿ ਬਣਾਓ
 
-**ਉਹ ਕੰਮ ਪਹਿਲਾਂ ਚੁਣੋ ਜੋ ਤੁਸੀਂ ਵਾਰ ਵਾਰ ਕਰਦੇ ਹੋ।** Writer last30days ਅਤੇ Humanizer trial ਕਰ ਸਕਦਾ ਹੈ। Frontend developer Impeccable ਅਤੇ ਇੱਕ development workflow ਨਾਲ ਸ਼ੁਰੂ ਕਰ ਸਕਦਾ ਹੈ। Video producer production framework ਚੁਣੇ ਅਤੇ source-video analysis ਲੋੜ ਹੋਣ ਤੇ Watch ਜੋੜੇ।
+**ਉਹ ਕੰਮ ਪਹਿਲਾਂ ਚੁਣੋ ਜੋ ਤੁਸੀਂ ਵਾਰ-ਵਾਰ ਕਰਦੇ ਹੋ।** ਲੇਖਕ last30days ਅਤੇ Humanizer ਅਜ਼ਮਾ ਸਕਦਾ ਹੈ। ਫਰੰਟਐਂਡ ਵਿਕਾਸਕਾਰ Impeccable ਅਤੇ ਇੱਕ ਵਿਕਾਸ-ਕਾਰਜ-ਪ੍ਰਵਾਹ ਨਾਲ ਸ਼ੁਰੂ ਕਰ ਸਕਦਾ ਹੈ। ਵੀਡੀਓ ਨਿਰਮਾਤਾ ਕੋਈ ਉਤਪਾਦਨ-ਫਰੇਮਵਰਕ ਚੁਣੇ ਅਤੇ ਸਰੋਤ ਵੀਡੀਓ ਦਾ ਵਿਸ਼ਲੇਸ਼ਣ ਲੋੜੀਂਦਾ ਹੋਵੇ ਤਾਂ Watch ਜੋੜੇ।
 
-**Operation ਦਾ budget installation ਤੋਂ ਵੱਖ ਰੱਖੋ।** Model calls, optional search providers, transcription, media generation, rendering infrastructure ਅਤੇ applicable licenses ਲਈ ਲਾਗਤ ਗਿਣੋ। Free repository cost ਦਾ ਸਿਰਫ਼ ਇੱਕ ਹਿੱਸਾ ਦੱਸਦੀ ਹੈ।
+**ਚਲਾਉਣ ਦਾ ਬਜਟ ਇੰਸਟਾਲੇਸ਼ਨ ਤੋਂ ਵੱਖ ਰੱਖੋ।** ਮਾਡਲ ਕਾਲਾਂ, ਵਿਕਲਪੀ ਖੋਜ-ਸੇਵਾਵਾਂ, ਬੋਲੀ ਦੀ ਲਿਖਤੀ ਨਕਲ, ਮੀਡੀਆ ਬਣਾਉਣ, ਰੈਂਡਰਿੰਗ ਢਾਂਚੇ ਅਤੇ ਲਾਗੂ ਲਾਇਸੈਂਸਾਂ ਦੀ ਲਾਗਤ ਗਿਣੋ। ਮੁਫ਼ਤ ਰਿਪੋਜ਼ਟਰੀ ਕੁੱਲ ਲਾਗਤ ਦੇ ਸਿਰਫ਼ ਇੱਕ ਹਿੱਸੇ ਦਾ ਜਵਾਬ ਦਿੰਦੀ ਹੈ।
 
-**ਪਹਿਲੇ trial ਤੋਂ ਪਹਿਲਾਂ:** approved model access, disposable project ਜਾਂ sample input ਅਤੇ written acceptance criteria ਤਿਆਰ ਕਰੋ। Basic instruction skills beginners ਲਈ accessible ਹਨ। Browser tooling, media dependencies ਅਤੇ cloud rendering ਲਈ ਹੋਰ setup ਲੋੜੀਂਦਾ ਹੈ। Bounded trial ਲਈ ਪਹਿਲਾ ਘੰਟਾ ਰੱਖੋ ਅਤੇ workflow routine ਬਣਾਉਣ ਤੋਂ ਪਹਿਲਾਂ representative inputs ਨਾਲ ਦੁਬਾਰਾ ਚਲਾਓ।
+**ਪਹਿਲੀ ਅਜ਼ਮਾਇਸ਼ ਤੋਂ ਪਹਿਲਾਂ:** ਮਾਡਲ ਤੱਕ ਮਨਜ਼ੂਰਸ਼ੁਦਾ ਪਹੁੰਚ, ਇੱਕ ਅਸਥਾਈ ਪ੍ਰੋਜੈਕਟ ਜਾਂ ਨਮੂਨਾ ਇਨਪੁੱਟ ਅਤੇ ਲਿਖਤੀ ਸਵੀਕ੍ਰਿਤੀ-ਮਾਪਦੰਡ ਤਿਆਰ ਕਰੋ। ਸ਼ੁਰੂਆਤੀ ਵਰਤੋਂਕਾਰਾਂ ਲਈ ਬੁਨਿਆਦੀ ਹਦਾਇਤਾਂ ਲਿਖਣੀਆਂ ਸੌਖੀਆਂ ਹਨ। ਬ੍ਰਾਊਜ਼ਰ ਸਾਧਨਾਂ, ਮੀਡੀਆ ਨਿਰਭਰਤਾਵਾਂ ਅਤੇ ਕਲਾਉਡ ਰੈਂਡਰਿੰਗ ਲਈ ਵੱਧ ਤਿਆਰੀ ਚਾਹੀਦੀ ਹੈ। ਪਹਿਲੀ ਸੀਮਿਤ ਅਜ਼ਮਾਇਸ਼ ਲਈ ਇੱਕ ਘੰਟਾ ਰੱਖੋ, ਫਿਰ ਇਸ ਕੰਮ ਨੂੰ ਰੋਜ਼ਾਨਾ ਦੇ ਕਾਰਜ-ਪ੍ਰਵਾਹ ਵਿਚ ਲਿਆਉਣ ਤੋਂ ਪਹਿਲਾਂ ਨੁਮਾਇੰਦਾ ਇਨਪੁੱਟ ਨਾਲ ਦੁਬਾਰਾ ਜਾਂਚੋ।
 
-**Demonstrated value ਵਾਲੀਆਂ skills ਰੱਖੋ।** ਜਿਹੜੀਆਂ missed steps ਜਾਂ review effort ਘਟਾਉਂਦੀਆਂ ਹਨ, ਉਨ੍ਹਾਂ ਨੂੰ ਰੱਖੋ। Conflicting behavior ਵਾਲੀਆਂ duplicates ਹਟਾਓ। Agent environment ਬਦਲਣ ਤੇ host compatibility ਅਤੇ dependencies ਫਿਰ ਦੇਖੋ।
+**ਸਾਬਤ ਲਾਭ ਵਾਲੀਆਂ ਹੁਨਰ ਰੱਖੋ।** ਜਿਹੜੀਆਂ ਛੁੱਟੇ ਕਦਮ ਜਾਂ ਸਮੀਖਿਆ ਦੀ ਮਿਹਨਤ ਘਟਾਉਂਦੀਆਂ ਹਨ, ਉਹ ਰੱਖੋ। ਟਕਰਾਉਂਦਾ ਵਿਹਾਰ ਪੈਦਾ ਕਰਨ ਵਾਲੀਆਂ ਨਕਲਾਂ ਹਟਾਓ। ਏਜੰਟ ਦਾ ਵਾਤਾਵਰਣ ਬਦਲੇ ਤਾਂ ਹੋਸਟ ਨਾਲ ਅਨੁਕੂਲਤਾ ਅਤੇ ਨਿਰਭਰਤਾਵਾਂ ਮੁੜ ਜਾਂਚੋ।
 
 {{< youtube id="3fdb_giOrLo" enable="true" title="9 Free AI Agent Skills You NEED to Install Now" >}}
 
