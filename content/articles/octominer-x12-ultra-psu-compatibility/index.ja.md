@@ -1,7 +1,7 @@
 ---
 title: "Octominer X12 Ultraの電源互換性：ChiconyとLiteOnの実機テスト"
 date: 2026-11-12
-lastmod: 2026-11-12
+lastmod: 2026-12-02
 toc: true
 draft: false
 description: "5基のファンと3台の電源を備えたOctominer X12 Ultraでテストしたところ、Chicony電源は起動し、テストしたLiteOn電源は橙色を示して起動しませんでした。"
@@ -42,7 +42,7 @@ coverCaption: ""
 
 手元のPS-2142-2Lは挿入後に**緑色から橙色**へ変わり、機器は起動しませんでした。出力ブレードの形状が似ていても、起動、状態表示、通信の動作が同じとは限りません。LEDの点灯パターンだけでは、どの違いが起動失敗を引き起こしたか判断できません。
 
-同じ[Parallel Minerの表](https://parallelminer.com/uncategorized/breakout-board-compatibility-list/)は、**Dell/Delta D1200E-S0**、**LiteOn PS-2142-2L**、**Chicony R12-1K6P2A**を8ピンアダプター系列に分類しています。**HP HSTNS-PD30**と複数の750 W HP Common Slot電源は、別の6ピンアダプター系列に記載されています。テストしたHP電源はいずれもこの機器を起動できませんでした。この表が説明するのはParallel Minerのボードであり、**OCTOMINER (12PIN)**バックプレーン用の交換電源一覧ではありません。
+同じ[Parallel Minerの表](https://parallelminer.com/uncategorized/breakout-board-compatibility-list/)は、**Dell/Delta D1200E-S0**、**LiteOn PS-2142-2L**、**Chicony R12-1K6P2A**を8ピンアダプター系列に分類しています。**HP HSTNS-PD30**と複数の750 W HP Common Slot電源は、別の6ピンアダプター系列に記載されています。テストしたHP電源はいずれもこの機器を起動できませんでした。この表が説明するのはParallel Minerのボードであり、**OCTOMINER** (12PIN)バックプレーン用の交換電源一覧ではありません。
 
 ## 電源と配線を確認する
 
