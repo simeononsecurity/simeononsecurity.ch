@@ -1,7 +1,7 @@
 ---
 title: "Windows-directorystructuur"
 date: 2023-07-26
-lastmod: 2026-11-15
+lastmod: 2026-12-03
 toc: true
 draft: false
 description: Volledige gids 2026 voor de Windows-directorystructuur inclusief visuele diagrammen, Windows 11-updates, beveiligingsoverwegingen en deskundige navigatietechnieken voor efficiënt bestandbeheer.
@@ -430,7 +430,7 @@ Windows gebruikt **NTFS-machtigingen** om toegang tot mappen en bestanden te reg
 | **Lezen** | Bestandsinhoud bekijken |
 | **Schrijven** | Nieuwe bestanden en mappen aanmaken |
 
-**Beveiligingsbest practices (2026):**
+**Beproefde beveiligingspraktijken (2026):**
 
 1. **Principe van Minst Mogelijke Machtiging:** Verleen alleen de minimaal noodzakelijke rechten
 2. **Vermijd wijzigen van System32:** Verwijder of wijzig nooit systeembestanden
@@ -534,7 +534,7 @@ Get-ChildItem "$env:LOCALAPPDATA" -Directory |
 
 ______
 
-## Best Practices voor Bestandsorganisatie (2026)
+## Beproefde werkwijzen voor bestandsorganisatie (2026)
 
 ### 1. Hanteer een Consistente Naamgevingsconventie
 
@@ -703,7 +703,7 @@ De groottebereiken en adoptiepercentages in de oorspronkelijke secties zijn illu
 
 ## Conclusie
 
-De **Windows-mapstructuur** is een fundamenteel aspect van bestandsorganisatie en -beheer in het Windows-besturingssysteem. Het begrijpen van de belangrijkste mappen en hoe je erdoorheen navigeert is essentieel voor efficiënte bestands toegang en systeemwerking. Door vertrouwd te raken met de mapstructuur, moderne tools zoals PowerShell en Windows Terminal te gebruiken, beveiligingsbest practices toe te passen en cloud-first opslagstrategieën te hanteren, kun je je bestanden effectief beheren, programma's uitvoeren en systeemtaken uitvoeren in Windows.
+De **Windows-mapstructuur** is een fundamenteel aspect van bestandsorganisatie en -beheer in het Windows-besturingssysteem. Het begrijpen van de belangrijkste mappen en hoe je erdoorheen navigeert is essentieel voor efficiënte bestands toegang en systeemwerking. Door vertrouwd te raken met de mapstructuur, moderne tools zoals PowerShell en Windows Terminal te gebruiken, beproefde beveiligingspraktijken toe te passen en cloud-first opslagstrategieën te hanteren, kun je je bestanden effectief beheren, programma's uitvoeren en systeemtaken uitvoeren in Windows.
 
 **Belangrijkste punten voor 2026:**
 1. **Cloudintegratie:** OneDrive en cloudopslag worden steeds centraler in Windows-bestandsbeheer
