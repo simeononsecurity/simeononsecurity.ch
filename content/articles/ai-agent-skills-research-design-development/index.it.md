@@ -1,7 +1,7 @@
 ---
 title: "9 progetti di skill per agenti IA per ricerca, design e sviluppo"
 date: 2026-10-06
-lastmod: 2026-11-14
+lastmod: 2026-12-03
 toc: true
 draft: false
 description: "Confronta nove progetti di skill per agenti in base a flusso di lavoro, supporto dell'host, dipendenze e costi. Impara a installare, ispezionare e testare le skill che ti servono."
@@ -186,21 +186,21 @@ npx skills add remotion-dev/skills
 
 ```yaml
 # Esempio di scheda di valutazione, non uno schema di configurazione delle skill
-job: "review a settings page"
-input: "same source revision and test data"
+job: "esaminare una pagina delle impostazioni"
+input: "stessa revisione del sorgente e stessi dati di test"
 variants:
-  - "agent without the selected skill"
-  - "same agent with the selected skill"
+  - "agente senza la competenza selezionata"
+  - "stesso agente con la competenza selezionata"
 acceptance:
-  - "required actions remain visible"
-  - "keyboard navigation works"
-  - "mobile layout remains usable"
+  - "le azioni richieste restano visibili"
+  - "la navigazione da tastiera funziona"
+  - "il layout per dispositivi mobili resta utilizzabile"
 record:
-  - "skill source and revision"
-  - "model and enabled tools"
-  - "completed checks and retained evidence"
-  - "elapsed time and manual corrections"
-  - "external service usage"
+  - "sorgente e revisione della competenza"
+  - "modello e strumenti abilitati"
+  - "controlli completati e prove conservate"
+  - "tempo trascorso e correzioni manuali"
+  - "utilizzo di servizi esterni"
 ```
 
 **Personalizza il fallimento ricorrente, non l'intero pacchetto.** Se i riepiloghi di ricerca perdono prove discordanti, aggiungi l'obbligo di conservare le fonti dissenzienti. Se una fase di design cambia colori stabiliti, indirizzala ai token di design. Se le didascalie video traboccano, aggiungi un controllo della risoluzione di export.

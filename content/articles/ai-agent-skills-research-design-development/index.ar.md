@@ -1,7 +1,7 @@
 ---
 title: "9 مشاريع لمهارات وكلاء الذكاء الاصطناعي للبحث والتصميم والتطوير"
 date: 2026-10-06
-lastmod: 2026-11-14
+lastmod: 2026-12-03
 toc: true
 draft: false
 description: "قارن تسعة مشاريع لمهارات الوكلاء حسب سير العمل ودعم المضيف والاعتماديات والتكلفة. تعلّم تثبيت المهارات التي تحتاج إليها وفحصها واختبارها."
@@ -186,21 +186,21 @@ npx skills add remotion-dev/skills
 
 ```yaml
 # سجل تقييم توضيحي، وليس مخططًا لإعداد المهارات
-job: "review a settings page"
-input: "same source revision and test data"
+job: "مراجعة صفحة إعدادات"
+input: "إصدار المصدر نفسه وبيانات الاختبار نفسها"
 variants:
-  - "agent without the selected skill"
-  - "same agent with the selected skill"
+  - "وكيل من دون المهارة المحددة"
+  - "الوكيل نفسه مع المهارة المحددة"
 acceptance:
-  - "required actions remain visible"
-  - "keyboard navigation works"
-  - "mobile layout remains usable"
+  - "تظل الإجراءات المطلوبة ظاهرة"
+  - "يعمل التنقل بلوحة المفاتيح"
+  - "يظل التخطيط على الهاتف قابلاً للاستخدام"
 record:
-  - "skill source and revision"
-  - "model and enabled tools"
-  - "completed checks and retained evidence"
-  - "elapsed time and manual corrections"
-  - "external service usage"
+  - "مصدر المهارة وإصدارها"
+  - "النموذج والأدوات المفعّلة"
+  - "الفحوص المكتملة والأدلة المحفوظة"
+  - "الوقت المنقضي والتصحيحات اليدوية"
+  - "استخدام الخدمات الخارجية"
 ```
 
 **خصص الإخفاق المتكرر، لا الحزمة كلها.** إذا فقدت ملخصات البحث الأدلة المتعارضة، أضف شرطاً لحفظ المصادر المخالفة. إذا غيرت مرحلة التصميم الألوان المعتمدة، وجهها إلى رموز التصميم. إذا فاضت التعليقات التوضيحية، أضف فحصاً لدقة التصدير.

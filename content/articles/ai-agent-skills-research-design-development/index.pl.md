@@ -1,7 +1,7 @@
 ---
 title: "9 projektów AI Agent Skill do badań, projektowania i programowania"
 date: 2026-10-06
-lastmod: 2026-11-14
+lastmod: 2026-12-03
 toc: true
 draft: false
 description: "Porównaj dziewięć projektów agent skills według przepływu pracy, obsługi hosta, zależności i kosztu. Dowiedz się, jak instalować, sprawdzać i testować potrzebne skills."
@@ -186,21 +186,21 @@ npx skills add remotion-dev/skills
 
 ```yaml
 # Przykładowy zapis oceny, a nie schemat konfiguracji skills
-job: "review a settings page"
-input: "same source revision and test data"
+job: "ocenić stronę ustawień"
+input: "ta sama wersja źródła i te same dane testowe"
 variants:
-  - "agent without the selected skill"
-  - "same agent with the selected skill"
+  - "agent bez wybranej umiejętności"
+  - "ten sam agent z wybraną umiejętnością"
 acceptance:
-  - "required actions remain visible"
-  - "keyboard navigation works"
-  - "mobile layout remains usable"
+  - "wymagane działania pozostają widoczne"
+  - "nawigacja za pomocą klawiatury działa"
+  - "układ mobilny pozostaje użyteczny"
 record:
-  - "skill source and revision"
-  - "model and enabled tools"
-  - "completed checks and retained evidence"
-  - "elapsed time and manual corrections"
-  - "external service usage"
+  - "źródło i wersja umiejętności"
+  - "model i włączone narzędzia"
+  - "wykonane kontrole i zachowane dowody"
+  - "czas i poprawki ręczne"
+  - "korzystanie z usług zewnętrznych"
 ```
 
 **Dostosuj powtarzającą się awarię, nie cały pakiet.** Jeśli podsumowania badań tracą sprzeczne dowody, dodaj wymóg zachowania niezgadzających się źródeł. Jeśli etap design zmienia ustalone kolory, wskaż design tokens. Jeśli napisy wideo wychodzą poza obszar, dodaj kontrolę rozdzielczości eksportu.

@@ -1,7 +1,7 @@
 ---
 title: "9 proiecte AI Agent Skill pentru cercetare, design și dezvoltare"
 date: 2026-10-06
-lastmod: 2026-11-14
+lastmod: 2026-12-03
 toc: true
 draft: false
 description: "Compară nouă proiecte de agent skills după fluxul de lucru, suportul pentru host, dependențe și cost. Învață să instalezi, inspectezi și testezi skills de care ai nevoie."
@@ -186,21 +186,21 @@ npx skills add remotion-dev/skills
 
 ```yaml
 # Exemplu de înregistrare a evaluării, nu o schemă de configurare a skill-urilor
-job: "review a settings page"
-input: "same source revision and test data"
+job: "revizuirea unei pagini de setări"
+input: "aceeași revizie a sursei și aceleași date de testare"
 variants:
-  - "agent without the selected skill"
-  - "same agent with the selected skill"
+  - "agent fără abilitatea selectată"
+  - "același agent cu abilitatea selectată"
 acceptance:
-  - "required actions remain visible"
-  - "keyboard navigation works"
-  - "mobile layout remains usable"
+  - "acțiunile necesare rămân vizibile"
+  - "navigarea cu tastatura funcționează"
+  - "aspectul pentru mobil rămâne utilizabil"
 record:
-  - "skill source and revision"
-  - "model and enabled tools"
-  - "completed checks and retained evidence"
-  - "elapsed time and manual corrections"
-  - "external service usage"
+  - "sursa și revizia abilității"
+  - "modelul și instrumentele activate"
+  - "verificări efectuate și dovezi păstrate"
+  - "timpul scurs și corecții manuale"
+  - "utilizarea serviciilor externe"
 ```
 
 **Personalizează eșecul repetat, nu întregul pachet.** Dacă rezumatele de cercetare pierd dovezi contradictorii, adaugă cerința de a păstra sursele care nu sunt de acord. Dacă etapa de design schimbă culorile stabilite, indică design tokens. Dacă subtitrările video ies din cadru, adaugă o verificare a rezoluției de export.

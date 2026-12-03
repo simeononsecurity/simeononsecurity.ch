@@ -1,7 +1,7 @@
 ---
 title: "調査、デザイン、開発のためのAIエージェントスキルプロジェクト9選"
 date: 2026-10-06
-lastmod: 2026-11-14
+lastmod: 2026-12-03
 toc: true
 draft: false
 description: "ワークフロー、ホスト対応、依存関係、コストを基準に9つのエージェントスキルプロジェクトを比較します。必要なスキルをインストールし、調査してテストする方法を学べます。"
@@ -186,21 +186,21 @@ npx skills add remotion-dev/skills
 
 ```yaml
 # 評価記録の例。スキル設定スキーマではない
-job: "review a settings page"
-input: "same source revision and test data"
+job: "設定ページを確認する"
+input: "同じソースリビジョンとテストデータ"
 variants:
-  - "agent without the selected skill"
-  - "same agent with the selected skill"
+  - "選択したスキルを使わないエージェント"
+  - "選択したスキルを使う同じエージェント"
 acceptance:
-  - "required actions remain visible"
-  - "keyboard navigation works"
-  - "mobile layout remains usable"
+  - "必要な操作が表示されたままになる"
+  - "キーボード操作が機能する"
+  - "モバイルレイアウトが引き続き使いやすい"
 record:
-  - "skill source and revision"
-  - "model and enabled tools"
-  - "completed checks and retained evidence"
-  - "elapsed time and manual corrections"
-  - "external service usage"
+  - "スキルのソースとリビジョン"
+  - "モデルと有効にしたツール"
+  - "実施した確認と保存した証拠"
+  - "経過時間と手動修正"
+  - "外部サービスの利用状況"
 ```
 
 **繰り返す失敗をカスタマイズし、パッケージ全体は変えません。** 調査の要約から相反する証拠が消えるなら、異論のあるソースを残す要件を追加します。デザイン工程で既存の色が変わるなら、デザインのトークンを参照させます。動画キャプションがはみ出すなら、出力解像度の確認を追加します。

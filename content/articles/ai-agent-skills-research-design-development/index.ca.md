@@ -1,7 +1,7 @@
 ---
 title: "9 projectes de skills d'agents d'IA per a recerca, disseny i desenvolupament"
 date: 2026-10-06
-lastmod: 2026-11-14
+lastmod: 2026-12-03
 toc: true
 draft: false
 description: "Compara nou projectes de skills d'agents segons el flux de treball, el suport de l'amfitrió, les dependències i el cost. Aprèn a instal·lar, inspeccionar i provar les skills que necessites."
@@ -186,21 +186,21 @@ npx skills add remotion-dev/skills
 
 ```yaml
 # Registre d’avaluació il·lustratiu, no un esquema de configuració de skills
-job: "review a settings page"
-input: "same source revision and test data"
+job: "revisar una pàgina de configuració"
+input: "la mateixa revisió del codi font i les mateixes dades de prova"
 variants:
-  - "agent without the selected skill"
-  - "same agent with the selected skill"
+  - "agent sense l’habilitat seleccionada"
+  - "el mateix agent amb l’habilitat seleccionada"
 acceptance:
-  - "required actions remain visible"
-  - "keyboard navigation works"
-  - "mobile layout remains usable"
+  - "les accions necessàries continuen visibles"
+  - "la navegació amb teclat funciona"
+  - "el disseny mòbil continua sent útil"
 record:
-  - "skill source and revision"
-  - "model and enabled tools"
-  - "completed checks and retained evidence"
-  - "elapsed time and manual corrections"
-  - "external service usage"
+  - "font i revisió de l’habilitat"
+  - "model i eines activades"
+  - "comprovacions fetes i proves conservades"
+  - "temps transcorregut i correccions manuals"
+  - "ús de serveis externs"
 ```
 
 **Personalitza l'error repetit, no tot el paquet.** Si els resums de recerca perden proves discrepants, afegeix un requisit per conservar les fonts dissidents. Si un pas de disseny canvia colors establerts, apunta'l als tokens de disseny. Si els subtítols desborden, afegeix una comprovació de resolució d'exportació.

@@ -1,7 +1,7 @@
 ---
 title: "9 个用于研究、设计和开发的 AI 代理技能项目"
 date: 2026-10-06
-lastmod: 2026-11-14
+lastmod: 2026-12-03
 toc: true
 draft: false
 description: "按工作流、宿主支持、依赖项和成本比较九个代理技能项目。了解如何安装、检查和测试所需技能。"
@@ -185,21 +185,21 @@ npx skills add remotion-dev/skills
 
 ```yaml
 # 示例评估记录，不是技能配置架构
-job: "review a settings page"
-input: "same source revision and test data"
+job: "检查设置页面"
+input: "相同的源代码修订版本和测试数据"
 variants:
-  - "agent without the selected skill"
-  - "same agent with the selected skill"
+  - "未使用所选技能的代理"
+  - "使用所选技能的同一代理"
 acceptance:
-  - "required actions remain visible"
-  - "keyboard navigation works"
-  - "mobile layout remains usable"
+  - "必需的操作保持可见"
+  - "键盘导航正常工作"
+  - "移动端布局仍然易用"
 record:
-  - "skill source and revision"
-  - "model and enabled tools"
-  - "completed checks and retained evidence"
-  - "elapsed time and manual corrections"
-  - "external service usage"
+  - "技能来源和修订版本"
+  - "模型和已启用的工具"
+  - "已完成的检查和保留的证据"
+  - "耗时和手动修正"
+  - "外部服务使用情况"
 ```
 
 **针对反复出现的问题定制，不要改造整个软件包。**如果研究摘要遗漏相互冲突的证据，就增加保留异议来源的要求。如果设计流程更改了既有颜色，就让它参考设计令牌。如果视频字幕溢出，就增加导出分辨率检查。

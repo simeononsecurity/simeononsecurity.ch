@@ -1,7 +1,7 @@
 ---
 title: "9 projetos de AI Agent Skill para pesquisa, design e desenvolvimento"
 date: 2026-10-06
-lastmod: 2026-11-14
+lastmod: 2026-12-03
 toc: true
 draft: false
 description: "Compare nove projetos de agent skills por fluxo de trabalho, suporte ao host, dependências e custo. Aprenda a instalar, inspecionar e testar as skills de que precisa."
@@ -186,21 +186,21 @@ npx skills add remotion-dev/skills
 
 ```yaml
 # Registro ilustrativo de avaliação, não um esquema de configuração de skills
-job: "review a settings page"
-input: "same source revision and test data"
+job: "revisar uma página de configurações"
+input: "a mesma revisão do código-fonte e os mesmos dados de teste"
 variants:
-  - "agent without the selected skill"
-  - "same agent with the selected skill"
+  - "agente sem a habilidade selecionada"
+  - "o mesmo agente com a habilidade selecionada"
 acceptance:
-  - "required actions remain visible"
-  - "keyboard navigation works"
-  - "mobile layout remains usable"
+  - "as ações necessárias continuam visíveis"
+  - "a navegação pelo teclado funciona"
+  - "o layout móvel continua utilizável"
 record:
-  - "skill source and revision"
-  - "model and enabled tools"
-  - "completed checks and retained evidence"
-  - "elapsed time and manual corrections"
-  - "external service usage"
+  - "origem e revisão da habilidade"
+  - "modelo e ferramentas ativadas"
+  - "verificações concluídas e evidências preservadas"
+  - "tempo decorrido e correções manuais"
+  - "uso de serviços externos"
 ```
 
 **Personalize a falha repetida, não o pacote inteiro.** Se resumos de pesquisa perdem evidências conflitantes, adicione uma exigência para preservar fontes discordantes. Se o design pass muda cores estabelecidas, aponte para os design tokens. Se legendas de vídeo transbordam, adicione uma verificação da resolução de exportação.

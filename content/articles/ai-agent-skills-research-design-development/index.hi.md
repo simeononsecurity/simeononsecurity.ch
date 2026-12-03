@@ -1,7 +1,7 @@
 ---
 title: "अनुसंधान, डिज़ाइन और विकास के लिए 9 AI एजेंट स्किल प्रोजेक्ट"
 date: 2026-10-06
-lastmod: 2026-11-14
+lastmod: 2026-12-03
 toc: true
 draft: false
 description: "वर्कफ़्लो, होस्ट सपोर्ट, निर्भरताओं और लागत के आधार पर नौ एजेंट स्किल प्रोजेक्ट की तुलना करें। अपनी ज़रूरत की स्किल इंस्टॉल, निरीक्षण और परीक्षण करना सीखें।"
@@ -186,21 +186,21 @@ npx skills add remotion-dev/skills
 
 ```yaml
 # उदाहरणात्मक मूल्यांकन रिकॉर्ड, स्किल कॉन्फ़िगरेशन स्कीमा नहीं
-job: "review a settings page"
-input: "same source revision and test data"
+job: "सेटिंग पेज की समीक्षा करना"
+input: "वही स्रोत संशोधन और वही परीक्षण डेटा"
 variants:
-  - "agent without the selected skill"
-  - "same agent with the selected skill"
+  - "चुने गए कौशल के बिना एजेंट"
+  - "चुने गए कौशल वाला वही एजेंट"
 acceptance:
-  - "required actions remain visible"
-  - "keyboard navigation works"
-  - "mobile layout remains usable"
+  - "ज़रूरी कार्रवाइयाँ दिखाई देती रहें"
+  - "कीबोर्ड नेविगेशन काम करे"
+  - "मोबाइल लेआउट उपयोग योग्य बना रहे"
 record:
-  - "skill source and revision"
-  - "model and enabled tools"
-  - "completed checks and retained evidence"
-  - "elapsed time and manual corrections"
-  - "external service usage"
+  - "कौशल का स्रोत और संशोधन"
+  - "मॉडल और सक्षम किए गए टूल"
+  - "पूरी की गई जाँच और सुरक्षित रखे गए साक्ष्य"
+  - "बिता हुआ समय और मैन्युअल सुधार"
+  - "बाहरी सेवाओं का उपयोग"
 ```
 
 **बार-बार होने वाली विफलता कस्टमाइज़ करें, पूरा पैकेज नहीं।** यदि शोध संक्षेप विरोधी प्रमाण खोते हैं, असहमति वाले स्रोत सुरक्षित रखने की आवश्यकता जोड़ें। यदि डिज़ाइन पास स्थापित रंग बदलता है, उसे डिज़ाइन टोकन की ओर निर्देशित करें। यदि वीडियो कैप्शन बाहर निकलते हैं, निर्यात रिज़ॉल्यूशन जाँच जोड़ें।

@@ -1,7 +1,7 @@
 ---
 title: "9 projets de compétences d'agents IA pour la recherche, le design et le développement"
 date: 2026-10-06
-lastmod: 2026-11-14
+lastmod: 2026-12-03
 toc: true
 draft: false
 description: "Comparez neuf projets de compétences d'agents selon leur flux de travail, leur prise en charge des hôtes, leurs dépendances et leur coût. Apprenez à installer, inspecter et tester les compétences dont vous avez besoin."
@@ -186,21 +186,21 @@ npx skills add remotion-dev/skills
 
 ```yaml
 # Exemple de fiche d’évaluation, pas un schéma de configuration des skills
-job: "review a settings page"
-input: "same source revision and test data"
+job: "examiner une page de paramètres"
+input: "même révision source et mêmes données de test"
 variants:
-  - "agent without the selected skill"
-  - "same agent with the selected skill"
+  - "agent sans la compétence sélectionnée"
+  - "même agent avec la compétence sélectionnée"
 acceptance:
-  - "required actions remain visible"
-  - "keyboard navigation works"
-  - "mobile layout remains usable"
+  - "les actions requises restent visibles"
+  - "la navigation au clavier fonctionne"
+  - "la mise en page mobile reste utilisable"
 record:
-  - "skill source and revision"
-  - "model and enabled tools"
-  - "completed checks and retained evidence"
-  - "elapsed time and manual corrections"
-  - "external service usage"
+  - "source et révision de la compétence"
+  - "modèle et outils activés"
+  - "vérifications effectuées et preuves conservées"
+  - "temps écoulé et corrections manuelles"
+  - "utilisation de services externes"
 ```
 
 **Personnalisez l'échec récurrent, pas tout le paquet.** Si les synthèses de recherche perdent les éléments contradictoires, ajoutez l'obligation de conserver les sources dissidentes. Si une passe de design change les couleurs établies, renvoyez-la vers les tokens de design. Si les sous-titres vidéo débordent, ajoutez un contrôle de résolution d'export.

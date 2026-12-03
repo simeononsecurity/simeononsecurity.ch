@@ -1,7 +1,7 @@
 ---
 title: "9 AI-Agent-Skill-Projekte für Forschung, Design und Entwicklung"
 date: 2026-10-06
-lastmod: 2026-11-14
+lastmod: 2026-12-03
 toc: true
 draft: false
 description: "Vergleiche neun Agent-Skill-Projekte nach Arbeitsablauf, Host-Unterstützung, Abhängigkeiten und Kosten. Lerne, die benötigten Skills zu installieren, zu prüfen und zu testen."
@@ -186,21 +186,21 @@ npx skills add remotion-dev/skills
 
 ```yaml
 # Beispielhafter Bewertungsdatensatz, kein Schema für die Skill-Konfiguration
-job: "review a settings page"
-input: "same source revision and test data"
+job: "eine Einstellungsseite prüfen"
+input: "dieselbe Quellrevision und dieselben Testdaten"
 variants:
-  - "agent without the selected skill"
-  - "same agent with the selected skill"
+  - "Agent ohne die ausgewählte Fähigkeit"
+  - "derselbe Agent mit der ausgewählten Fähigkeit"
 acceptance:
-  - "required actions remain visible"
-  - "keyboard navigation works"
-  - "mobile layout remains usable"
+  - "erforderliche Aktionen bleiben sichtbar"
+  - "Tastaturnavigation funktioniert"
+  - "das mobile Layout bleibt nutzbar"
 record:
-  - "skill source and revision"
-  - "model and enabled tools"
-  - "completed checks and retained evidence"
-  - "elapsed time and manual corrections"
-  - "external service usage"
+  - "Quelle und Revision der Fähigkeit"
+  - "Modell und aktivierte Werkzeuge"
+  - "abgeschlossene Prüfungen und aufbewahrte Nachweise"
+  - "verstrichene Zeit und manuelle Korrekturen"
+  - "Nutzung externer Dienste"
 ```
 
 **Passe den wiederkehrenden Fehler an, nicht das ganze Paket.** Wenn Recherche-Zusammenfassungen widersprüchliche Belege verlieren, ergänze eine Anforderung für abweichende Quellen. Wenn ein Design-Durchgang etablierte Farben ändert, verweise auf Design-Tokens. Wenn Untertitel überlaufen, ergänze eine Prüfung der Exportauflösung.

@@ -1,7 +1,7 @@
 ---
 title: "9 AI-agentvaardigheidsprojecten voor onderzoek, ontwerp en ontwikkeling"
 date: 2026-10-06
-lastmod: 2026-11-14
+lastmod: 2026-12-03
 toc: true
 draft: false
 description: "Vergelijk negen agentvaardigheidsprojecten op workflow, hostondersteuning, afhankelijkheden en kosten. Leer hoe je de benodigde vaardigheden installeert, inspecteert en test."
@@ -186,21 +186,21 @@ npx skills add remotion-dev/skills
 
 ```yaml
 # Voorbeeld van een evaluatierecord, geen schema voor skillconfiguratie
-job: "review a settings page"
-input: "same source revision and test data"
+job: "een instellingenpagina beoordelen"
+input: "dezelfde bronrevisie en testgegevens"
 variants:
-  - "agent without the selected skill"
-  - "same agent with the selected skill"
+  - "agent zonder de geselecteerde vaardigheid"
+  - "dezelfde agent met de geselecteerde vaardigheid"
 acceptance:
-  - "required actions remain visible"
-  - "keyboard navigation works"
-  - "mobile layout remains usable"
+  - "vereiste acties blijven zichtbaar"
+  - "toetsenbordnavigatie werkt"
+  - "mobiele lay-out blijft bruikbaar"
 record:
-  - "skill source and revision"
-  - "model and enabled tools"
-  - "completed checks and retained evidence"
-  - "elapsed time and manual corrections"
-  - "external service usage"
+  - "bron en revisie van de vaardigheid"
+  - "model en ingeschakelde tools"
+  - "uitgevoerde controles en bewaard bewijsmateriaal"
+  - "verstreken tijd en handmatige correcties"
+  - "gebruik van externe diensten"
 ```
 
 **Pas de terugkerende fout aan, niet het hele pakket.** Als onderzoekssamenvattingen tegenstrijdig bewijs verliezen, voeg dan de eis toe om afwijkende bronnen te behouden. Als een ontwerpaanpassing bestaande kleuren verandert, verwijs dan naar de designtokens. Als videocaptions overlopen, voeg dan een controle van de uitvoerresolutie toe.
