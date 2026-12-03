@@ -1,7 +1,7 @@
 ---
 title: "Gratis Microsoft-certificeringen voor studenten en afgestudeerden"
 date: 2023-02-20
-lastmod: 2026-11-13
+lastmod: 2026-12-03
 toc: true
 draft: false
 description: "Bekijk gratis Microsoft-certificeringen voor studenten, met informatie over toelating, beschikbare examens en inschrijving."
@@ -113,7 +113,7 @@ Meer informatie vind je in de officiële Microsoft-documentatie: [Microsoft Dyna
 
 De certificering **Microsoft Security, Compliance, and Identity Fundamentals (SC-900)** is bedoeld voor studenten die een basis willen leggen in cybersecurity en identiteitsbeheer met Microsoft-technologieën. Onderwerpen zijn cloudconcepten, Microsoft 365-services, beveiliging, compliance, privacy en vertrouwen.
 
-Met SC-900 leer je principes en best practices voor gegevensbeveiliging, identiteitsbescherming en compliance binnen het Microsoft-ecosysteem. Je verkent de beveiligings- en compliancefuncties van Microsoft 365, Azure en andere Microsoft-services.
+Met SC-900 leer je de principes en beproefde werkwijzen voor gegevensbeveiliging, identiteitsbescherming en naleving binnen het Microsoft-ecosysteem. Je maakt kennis met de beveiligings- en nalevingsfuncties van Microsoft 365, Azure en andere Microsoft-services.
 
 Je maakt kennis met functies voor dreigingsbescherming, informatiebescherming en beveiligingsbeheer in Microsoft 365. Je leert oplossingen voor identiteits- en toegangsbeheer toepassen met Azure Active Directory en Azure AD Identity Protection. Ook leer je waarom privacy- en complianceregels belangrijk zijn en hoe Microsoft-oplossingen organisaties kunnen ondersteunen.
 
