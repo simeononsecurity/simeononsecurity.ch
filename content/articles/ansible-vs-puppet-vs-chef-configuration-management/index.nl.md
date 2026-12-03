@@ -1,11 +1,11 @@
 ---
 title: "Ansible vs Puppet vs Chef 2026: configuratiebeheer"
 date: 2026-05-24
-lastmod: 2026-11-13
+lastmod: 2026-12-03
 toc: true
 draft: false
 description: "Een vergelijking uit 2026 van Ansible, Puppet en Chef op basis van architectuur, functies, leercurve, prestaties, prijzen en toepassingen."
-genre: ["DevOps", "Infrastructuurautomatisering", "Configuratiebeheer", "IT-beheer", "Cloud computing", "Systeembeheer", "Enterprise-IT", "Softwareontwikkeling", "IT-infrastructuur", "Automatiseringstools"]
+genre: ["DevOps", "Infrastructuurautomatisering", "Configuratiebeheer", "IT-beheer", "Cloudcomputing", "Systeembeheer", "Enterprise-IT", "Softwareontwikkeling", "IT-infrastructuur", "Automatiseringstools"]
 tags: ["Ansible versus Puppet", "Ansible versus Chef", "Puppet versus Chef", "configuratiebeheer", "infrastructuur als code", "devops-tools", "automatiseringsvergelijking", "ansible", "puppet", "chef", "infrastructuurautomatisering", "configuratiebeheertools 2026", "devops-automatisering", "serverconfiguratie", "infrastructuurbeheer", "ansible-functies", "puppet-functies", "chef-functies", "tools voor configuratiebeheer", "it-automatisering", "infrastructuurorkestratie", "declaratieve configuratie", "procedurele configuratie", "agentloze automatisering", "agentgebaseerde automatisering", "ansible-playbooks", "puppet-manifests", "chef-recepten", "devops-best practices", "infrastructuurimplementatie", "configuratiedrift", "idempotente configuratie", "ansible tower", "puppet enterprise", "chef automate", "vergelijking van automatiseringsplatforms", "vergelijking leercurve", "devops-tool kiezen", "enterprise-automatisering"]
 cover: "/img/cover/ansible-vs-puppet-vs-chef-configuration-management.webp"
 coverAlt: "Een illustratie van een futuristisch datacenter met drie delen voor Ansible, Puppet en Chef. Elk deel toont een eigen systeemarchitectuur met lichtgevende verbindingen tegen een donkere achtergrond."
@@ -126,7 +126,6 @@ Deze gids vergelijkt **Ansible**, **Puppet** en **Chef** op architectuur, functi
 
 **Voordelen**:
 ✅ **Flexibele Ruby DSL**: een volledige programmeertaal voor complexe logica
-✅ **Flexibel**: Ruby biedt veel vrijheid
 ✅ **Testgestuurde infrastructuur**: ChefSpec en Test Kitchen ondersteunen testen
 ✅ **Schaalbaar**: beheert duizenden nodes efficiënt
 ✅ **Geavanceerde orkestratie**: Chef Automate biedt workflowfuncties

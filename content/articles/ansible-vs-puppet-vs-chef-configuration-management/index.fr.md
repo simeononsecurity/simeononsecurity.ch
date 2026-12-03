@@ -1,11 +1,11 @@
 ---
 title: "Ansible vs Puppet vs Chef 2026 : gestion de la configuration"
 date: 2026-05-24
-lastmod: 2026-11-13
+lastmod: 2026-12-03
 toc: true
 draft: false
 description: "Comparatif 2026 d’Ansible, Puppet et Chef portant sur l’architecture, les fonctionnalités, la courbe d’apprentissage, les performances, les prix et les usages."
-genre: ["DevOps", "Automatisation des infrastructures", "Gestion de la configuration", "Opérations IT", "Cloud computing", "Administration système", "IT d’entreprise", "Développement logiciel", "Infrastructure IT", "Outils d’automatisation"]
+genre: ["DevOps", "Automatisation des infrastructures", "Gestion de la configuration", "Opérations IT", "Informatique en nuage", "Administration système", "IT d’entreprise", "Développement logiciel", "Infrastructure IT", "Outils d’automatisation"]
 tags: ["Ansible face à Puppet", "Ansible face à Chef", "Puppet face à Chef", "gestion de la configuration", "infrastructure en tant que code", "outils devops", "comparatif d’automatisation", "ansible", "puppet", "chef", "automatisation des infrastructures", "outils de gestion de configuration 2026", "automatisation devops", "configuration de serveurs", "gestion d’infrastructure", "fonctionnalités ansible", "fonctionnalités puppet", "fonctionnalités chef", "outils de gestion de configuration", "automatisation IT", "orchestration d’infrastructure", "configuration déclarative", "configuration procédurale", "automatisation sans agent", "automatisation avec agents", "playbooks ansible", "manifestes puppet", "recettes chef", "bonnes pratiques devops", "déploiement d’infrastructure", "dérive de configuration", "configuration idempotente", "ansible tower", "puppet enterprise", "chef automate", "comparatif des plateformes d’automatisation", "comparatif des courbes d’apprentissage", "choix d’outils devops", "automatisation d’entreprise"]
 cover: "/img/cover/ansible-vs-puppet-vs-chef-configuration-management.webp"
 coverAlt: "Illustration d’un centre de données futuriste divisé en trois zones représentant Ansible, Puppet et Chef. Chaque zone présente une architecture système différente et des connexions lumineuses sur un fond sombre."
@@ -126,7 +126,6 @@ Ce guide compare **Ansible**, **Puppet** et **Chef** sur l’architecture, les f
 
 **Avantages** :
 ✅ **Ruby DSL flexible** : langage complet pour la logique complexe
-✅ **Flexibilité** : Ruby permet de réaliser tout ce qu’il prend en charge
 ✅ **Infrastructure testée** : ChefSpec et Test Kitchen facilitent les tests
 ✅ **Évolutivité** : gère efficacement des milliers de nœuds
 ✅ **Orchestration avancée** : Chef Automate fournit des fonctions de workflow
