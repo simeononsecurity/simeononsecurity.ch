@@ -1,7 +1,7 @@
 ---
 title: "Web開発のためのセキュアコーディングプラクティス：初心者のためのガイド"
 date: 2023-03-14
-lastmod: 2026-11-29
+lastmod: 2026-12-02
 toc: true
 draft: false
 description: "安全なWebアプリケーションを構築し、サイバー攻撃のリスクを低減するために、Web開発に不可欠なセキュアコーディングの実践を学びます。"
@@ -27,7 +27,7 @@ coverCaption: ""
 
 ### OWASP Top Ten
 
-**Open Web Application Security Project（OWASP）**は、Webアプリケーションにとって特に重大な10のセキュリティリスクを公開しています。主なリスクは次のとおりです。
+**Open Web Application Security Project**（OWASP）は、Webアプリケーションにとって特に重大な10のセキュリティリスクを公開しています。主なリスクは次のとおりです。
 
 1. [**インジェクションの欠陥**](https://owasp.org/www-community/Injection_Flaws)
 2. [**認証とセッション管理の不備**](https://owasp.org/www-project-top-ten/2017/A2_2017-Broken_Authentication.html)
