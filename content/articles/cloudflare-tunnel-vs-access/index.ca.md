@@ -1,7 +1,7 @@
 ---
 title: "Cloudflare Tunnel i Access: necessites tots dos?"
 date: 2026-09-11
-lastmod: 2026-11-12
+lastmod: 2026-12-03
 toc: true
 draft: false
 description: "Entén les diferències entre Cloudflare Tunnel i Access, tria la protecció d'un tauler domèstic i evita publicar una aplicació privada sense autenticació."
@@ -38,7 +38,7 @@ L'**origen** és el servidor que executa l'aplicació. El connector **`cloudflar
 | **Què configuro?** | Connector i ruta de l'aplicació | Aplicació, proveïdor d'identitat i polítiques |
 | **Què demostra l'èxit?** | Es pot arribar a l'origen per la ruta | Una petició ha complert la política configurada |
 
-Un **proveïdor d'identitat (IdP)** autentica el visitant. Una **política d'Access** defineix una acció i els criteris de coincidència. Allow admet els usuaris coincidents. Bypass desactiva l'aplicació d'Access per al trànsit coincident. [Referència de polítiques d'Access](https://developers.cloudflare.com/cloudflare-one/access-controls/policies/).
+Un **proveïdor d'identitat (IdP)** autentica el visitant. Una **política d'Access** defineix una acció i els criteris de coincidència. Allow (permetre) admet els usuaris coincidents. Bypass (ometre) desactiva l'aplicació d'Access per al trànsit coincident. [Referència de polítiques d'Access](https://developers.cloudflare.com/cloudflare-one/access-controls/policies/).
 
 ## Segueix una petició del navegador
 
@@ -65,7 +65,7 @@ Per exemple, **un familiar amb accés de consulta** ha de poder veure l'estat de
 | **Qualsevol persona que llegeixi un lloc públic** | Tunnel si cal per connectar amb l'origen | L'exposició pública és intencionada |
 | **Tu i alguns familiars** | Tunnel i Access | Permet només les identitats previstes |
 | **Un origen públic existent** | Access amb protecció separada de l'origen | L'accés directe a l'origen no ha d'evitar la comprovació |
-| **Un script programat** | Tunnel i una política Service Auth | El client admet el mètode d'autenticació |
+| **Un script programat** | Tunnel i una política Service Auth (autenticació del servei) | El client admet el mètode d'autenticació |
 
 **Access sense Tunnel** funciona amb un origen que ja és accessible. Protegeix també les rutes alternatives al servidor. Cloudflare recomana crear primer l'aplicació d'Access quan publiques una ruta de túnel nova. [Requisits d'aplicacions autoallotjades](https://developers.cloudflare.com/cloudflare-one/access-controls/applications/http-apps/self-hosted-public-app/).
 
@@ -75,10 +75,10 @@ Per exemple, **un familiar amb accés de consulta** ha de poder veure l'estat de
 
 Fes servir aquesta **configuració guiada** per a dos visitants previstos. Substitueix les dues adreces d'exemple per identitats que controlis. Crea l'aplicació d'Access abans d'afegir la ruta pública del túnel.
 
-1. **Aplicació:** obre Zero Trust → Access controls → Applications i crea una aplicació autoallotjada amb un nom d'amfitrió públic.
+1. **Aplicació:** obre Zero Trust → Access controls (controls d'accés) → Applications (aplicacions) i crea una aplicació autoallotjada amb un nom d'amfitrió públic.
 2. **Nom d'amfitrió:** introdueix el nom dedicat al tauler. Deixa la ruta sense restriccions en aquest exemple per a tot el nom d'amfitrió.
-3. **Política:** crea una política Allow anomenada `Dashboard viewers`.
-4. **Selector d'identitat:** afegeix una regla Include amb Emails. Substitueix `alice@example.com` i `bob@example.com` per les dues adreces previstes.
+3. **Política:** crea una política Allow (permetre) anomenada `Dashboard viewers`.
+4. **Selector d'identitat:** afegeix una regla Include (incloure) amb Emails (adreces electròniques). Substitueix `alice@example.com` i `bob@example.com` per les dues adreces previstes.
 5. **Inici de sessió:** selecciona el proveïdor d'identitat que fan servir els visitants i tria una durada de sessió deliberada.
 6. **Ruta:** desa l'aplicació i connecta el nom d'amfitrió al tauler mitjançant el túnel.
 
@@ -86,19 +86,19 @@ El [flux oficial de configuració d'aplicacions](https://developers.cloudflare.c
 
 ## Interpreta la lògica de les regles
 
-**Include** combina alternatives amb OR. **Require** afegeix condicions obligatòries amb AND. **Exclude** elimina els usuaris coincidents. Afegir una altra condició Include amplia el grup admès. [Semàntica de les regles d'Access](https://developers.cloudflare.com/cloudflare-one/access-controls/policies/).
+**Include (incloure)** combina alternatives amb OR. **Require (exigir)** afegeix condicions obligatòries amb AND. **Exclude (excloure)** elimina els usuaris coincidents. Afegir una altra condició Include (incloure) amplia el grup admès. [Semàntica de les regles d'Access](https://developers.cloudflare.com/cloudflare-one/access-controls/policies/).
 
 | Fragment de política | Efecte lògic |
 |---|---|
-| **Include Alice or Bob** | Una de les identitats indicades és suficient |
-| **Include Alice, Include a country** | També s'admeten persones del país coincident |
-| **Include Alice, Require a country** | Alice també ha de complir la condició del país |
+| **Include (incloure) Alice o Bob** | Una de les identitats indicades és suficient |
+| **Include (incloure) Alice, Include (incloure) un país** | També s'admeten persones del país coincident |
+| **Include (incloure) Alice, Require (exigir) un país** | Alice també ha de complir la condició del país |
 
-**Exercici de revisió:** el requisit només anomena Alice i Bob, però un company afegeix un país com a altra condició Include. Rebutja el canvi perquè admet un grup addicional. La geografia no demostra que algú formi part de la teva llar.
+**Exercici de revisió:** el requisit només anomena Alice i Bob, però un company afegeix un país com a altra condició Include (incloure). Rebutja el canvi perquè admet un grup addicional. La geografia no demostra que algú formi part de la teva llar.
 
 ## Autentica scripts programats
 
-Un **token de servei** conté un Client ID i un Client Secret per a peticions automatitzades. Configura la política de l'aplicació perquè accepti el token mitjançant **Service Auth**. Crear un token sense la política corresponent no dona accés a l'aplicació. [Tokens de servei de Cloudflare](https://developers.cloudflare.com/cloudflare-one/access-controls/service-credentials/service-tokens/).
+Un **token de servei** conté un Client ID i un Client Secret per a peticions automatitzades. Configura la política de l'aplicació perquè accepti el token mitjançant **Service Auth (autenticació del servei)**. Crear un token sense la política corresponent no dona accés a l'aplicació. [Tokens de servei de Cloudflare](https://developers.cloudflare.com/cloudflare-one/access-controls/service-credentials/service-tokens/).
 
 Per a un script de còpia de seguretat o una comprovació de monitoratge, desa el **secret** a l'emmagatzematge protegit de credencials de l'eina. Assigna a cada integració un nom de token diferent i una data de caducitat deliberada. Rota o revoca el token quan retiris la integració. La documentació dels tokens de servei descriu aquestes operacions del cicle de vida.
 
@@ -132,9 +132,9 @@ Un **JSON Web Token (JWT)** conté afirmacions signades. Quan integris la identi
 
 | Observació | Comprovació següent |
 |---|---|
-| **Un visitant inesperat hi accedeix** | Revisa les condicions Include, les polítiques Bypass i la cobertura del nom d'amfitrió |
+| **Un visitant inesperat hi accedeix** | Revisa les condicions Include (incloure), les polítiques Bypass (ometre) i la cobertura del nom d'amfitrió |
 | **Es denega l'accés a un visitant previst** | Compara la identitat autenticada amb els valors exactes del selector |
-| **Un script rep una pàgina d'inici de sessió** | Revisa la credencial i la política Service Auth |
+| **Un script rep una pàgina d'inici de sessió** | Revisa la credencial i la política Service Auth (autenticació del servei) |
 | **Un visitant admès canvia la configuració** | Revisa els rols assignats per la mateixa aplicació |
 
 **El comportament de les sessions** també afecta les proves repetides. Access té diverses durades de sessió, incloses les sessions d'aplicació i les globals. Anota la configuració i fes servir una sessió nova quan provis una identitat diferent. [Gestió de sessions d'Access](https://developers.cloudflare.com/cloudflare-one/access-controls/access-settings/session-management/).

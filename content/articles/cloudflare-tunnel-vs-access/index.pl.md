@@ -1,7 +1,7 @@
 ---
 title: "Cloudflare Tunnel a Access: czy potrzebujesz obu usług?"
 date: 2026-09-11
-lastmod: 2026-11-13
+lastmod: 2026-12-03
 toc: true
 draft: false
 description: "Poznaj różnice między Cloudflare Tunnel i Access, wybierz ochronę dla domowego panelu i uniknij udostępnienia prywatnej aplikacji bez uwierzytelniania."
@@ -38,7 +38,7 @@ coverCaption: ""
 | **Co konfiguruję?** | Łącznik i trasę aplikacji | Aplikację, dostawcę tożsamości i zasady |
 | **Co potwierdza powodzenie?** | Origin jest osiągalny przez tę trasę | Żądanie spełniło skonfigurowaną zasadę |
 
-**Dostawca tożsamości (IdP)** uwierzytelnia odwiedzającego. **Zasada Access** określa działanie i kryteria dopasowania. Allow zezwala dopasowanym użytkownikom na dostęp. Bypass wyłącza egzekwowanie zasad Access dla pasującego ruchu. [Dokumentacja zasad Access](https://developers.cloudflare.com/cloudflare-one/access-controls/policies/).
+**Dostawca tożsamości (IdP)** uwierzytelnia odwiedzającego. **Zasada Access** określa działanie i kryteria dopasowania. Allow (zezwolić) zezwala dopasowanym użytkownikom na dostęp. Bypass (pominąć) wyłącza egzekwowanie zasad Access dla pasującego ruchu. [Dokumentacja zasad Access](https://developers.cloudflare.com/cloudflare-one/access-controls/policies/).
 
 ## Prześledź jedno żądanie z przeglądarki
 
@@ -65,7 +65,7 @@ Na przykład **członek rodziny z prawami podglądu** potrzebuje wglądu w stan 
 | **Każda osoba czytająca publiczną witrynę** | Tunnel, jeśli jest potrzebny do łączności z originem | Publiczny dostęp jest zamierzony |
 | **Ty i kilku członków rodziny** | Tunnel i Access | Zezwól tylko wskazanym tożsamościom |
 | **Istniejący publiczny origin** | Access i osobna ochrona origina | Bezpośredni dostęp do origina nie może omijać kontroli |
-| **Zaplanowany skrypt** | Tunnel i zasada Service Auth | Klient obsługuje metodę uwierzytelniania |
+| **Zaplanowany skrypt** | Tunnel i zasada Service Auth (uwierzytelnianie usługi) | Klient obsługuje metodę uwierzytelniania |
 
 **Access bez Tunnel** jest obsługiwany w przypadku już osiągalnego origina. Zabezpiecz również alternatywne trasy do serwera. Cloudflare zaleca utworzenie aplikacji Access przed opublikowaniem nowej trasy tunelowej. [Wymagania dotyczące aplikacji hostowanych samodzielnie](https://developers.cloudflare.com/cloudflare-one/access-controls/applications/http-apps/self-hosted-public-app/).
 
@@ -75,10 +75,10 @@ Na przykład **członek rodziny z prawami podglądu** potrzebuje wglądu w stan 
 
 Użyj tej **przykładowej konfiguracji** dla dwóch zaplanowanych odwiedzających. Zastąp oba przykładowe adresy tożsamościami, które kontrolujesz. Utwórz aplikację Access przed dodaniem publicznej trasy tunelowej.
 
-1. **Aplikacja:** otwórz Zero Trust → Access controls → Applications i utwórz aplikację hostowaną samodzielnie z publiczną nazwą hosta.
+1. **Aplikacja:** otwórz Zero Trust → Access controls (kontrole dostępu) → Applications (aplikacje) i utwórz aplikację hostowaną samodzielnie z publiczną nazwą hosta.
 2. **Nazwa hosta:** wpisz osobną nazwę hosta panelu. W tym przykładzie obejmującym całą nazwę hosta pozostaw ścieżkę bez ograniczeń.
-3. **Zasada:** utwórz zasadę Allow o nazwie `Dashboard viewers`.
-4. **Selektor tożsamości:** dodaj regułę Include opartą na Emails. Zastąp `alice@example.com` i `bob@example.com` adresami dwóch wybranych osób.
+3. **Zasada:** utwórz zasadę Allow (zezwolić) o nazwie `Dashboard viewers`.
+4. **Selektor tożsamości:** dodaj regułę Include (uwzględnić) opartą na Emails (adresy e-mail). Zastąp `alice@example.com` i `bob@example.com` adresami dwóch wybranych osób.
 5. **Logowanie:** wybierz dostawcę tożsamości używanego przez te osoby i określ odpowiedni czas trwania sesji.
 6. **Trasa:** zapisz aplikację, a następnie połącz nazwę hosta z panelem przez tunel.
 
@@ -86,19 +86,19 @@ Użyj tej **przykładowej konfiguracji** dla dwóch zaplanowanych odwiedzającyc
 
 ## Interpretuj logikę zasad
 
-**Include** łączy alternatywy operatorem OR. **Require** dodaje obowiązkowe warunki operatorem AND. **Exclude** usuwa pasujących użytkowników. Dodanie kolejnego warunku Include rozszerza grupę uprawnioną do dostępu. [Semantyka reguł Access](https://developers.cloudflare.com/cloudflare-one/access-controls/policies/).
+**Include (uwzględnić)** łączy alternatywy operatorem OR. **Require (wymagać)** dodaje obowiązkowe warunki operatorem AND. **Exclude (wykluczyć)** usuwa pasujących użytkowników. Dodanie kolejnego warunku Include (uwzględnić) rozszerza grupę uprawnioną do dostępu. [Semantyka reguł Access](https://developers.cloudflare.com/cloudflare-one/access-controls/policies/).
 
 | Fragment zasady | Efekt logiczny |
 |---|---|
-| **Include Alice or Bob** | Wystarczy jedna z nazwanych tożsamości |
-| **Include Alice, Include a country** | Dostęp uzyskują również osoby pasujące do kraju |
-| **Include Alice, Require a country** | Alice musi dodatkowo spełniać warunek kraju |
+| **Include (uwzględnić) Alice lub Bob** | Wystarczy jedna z nazwanych tożsamości |
+| **Include (uwzględnić) Alice, Include (uwzględnić) jakiś kraj** | Dostęp uzyskują również osoby pasujące do kraju |
+| **Include (uwzględnić) Alice, Require (wymagać) jakiś kraj** | Alice musi dodatkowo spełniać warunek kraju |
 
-**Ćwiczenie z przeglądu zasady:** wymaganie wskazuje wyłącznie Alice i Boba, ale współpracownik dodaje kraj jako kolejny warunek Include. Odrzuć zmianę, ponieważ dopuszcza kolejną grupę osób. Lokalizacja nie potwierdza przynależności do twojego gospodarstwa domowego.
+**Ćwiczenie z przeglądu zasady:** wymaganie wskazuje wyłącznie Alice i Boba, ale współpracownik dodaje kraj jako kolejny warunek Include (uwzględnić). Odrzuć zmianę, ponieważ dopuszcza kolejną grupę osób. Lokalizacja nie potwierdza przynależności do twojego gospodarstwa domowego.
 
 ## Uwierzytelniaj zaplanowane skrypty
 
-**Token usługi** zawiera Client ID i Client Secret do zautomatyzowanych żądań. Skonfiguruj zasadę aplikacji tak, aby akceptowała token przez **Service Auth**. Utworzenie tokenu bez odpowiadającej mu zasady nie zapewnia dostępu do aplikacji. [Tokeny usług Cloudflare](https://developers.cloudflare.com/cloudflare-one/access-controls/service-credentials/service-tokens/).
+**Token usługi** zawiera Client ID i Client Secret do zautomatyzowanych żądań. Skonfiguruj zasadę aplikacji tak, aby akceptowała token przez **Service Auth (uwierzytelnianie usługi)**. Utworzenie tokenu bez odpowiadającej mu zasady nie zapewnia dostępu do aplikacji. [Tokeny usług Cloudflare](https://developers.cloudflare.com/cloudflare-one/access-controls/service-credentials/service-tokens/).
 
 W przypadku skryptu kopii zapasowej lub kontroli monitorującej przechowuj **sekret** w chronionym magazynie poświadczeń narzędzia. Nadaj każdej integracji osobną nazwę tokenu i określ rozsądną datę wygaśnięcia. Gdy wycofasz integrację, wymień lub unieważnij token. Dokumentacja tokenów usług opisuje te operacje w całym cyklu życia.
 
@@ -132,9 +132,9 @@ Potraktuj te pozycje jako **testy akceptacyjne** wdrożenia:
 
 | Obserwacja | Następna kontrola |
 |---|---|
-| **Nieoczekiwany odwiedzający uzyskuje dostęp** | Sprawdź warunki Include, zasady Bypass i zakres nazw hostów |
+| **Nieoczekiwany odwiedzający uzyskuje dostęp** | Sprawdź warunki Include (uwzględnić), zasady Bypass (pominąć) i zakres nazw hostów |
 | **Odmowa dla zamierzonego odwiedzającego** | Porównaj zalogowaną tożsamość z dokładnymi wartościami selektora |
-| **Skrypt otrzymuje stronę logowania** | Sprawdź poświadczenie i zasadę Service Auth |
+| **Skrypt otrzymuje stronę logowania** | Sprawdź poświadczenie i zasadę Service Auth (uwierzytelnianie usługi) |
 | **Dopuszczony obserwator zmienia ustawienia** | Sprawdź role przypisane w samej aplikacji |
 
 **Zachowanie sesji** wpływa również na ponowne testy. Access oferuje kilka czasów trwania sesji, w tym sesje aplikacji i sesje globalne. Zapisz ustawienie sesji i używaj nowej sesji podczas sprawdzania nowej tożsamości. [Zarządzanie sesjami Access](https://developers.cloudflare.com/cloudflare-one/access-controls/access-settings/session-management/).

@@ -1,7 +1,7 @@
 ---
 title: "Cloudflare Tunnel 与 Access：两者都需要吗？"
 date: 2026-09-11
-lastmod: 2026-11-12
+lastmod: 2026-12-03
 toc: true
 draft: false
 description: "了解 Cloudflare Tunnel 与 Access 的区别，为家庭仪表板选择保护方式，并避免在没有身份验证时公开私有应用。"
@@ -38,7 +38,7 @@ coverCaption: ""
 | **需要配置什么？** | 连接器和应用路由 | 应用、身份提供商和策略 |
 | **成功证明什么？** | 能通过该路由访问源站 | 请求符合已配置的策略 |
 
-**身份提供商（IdP）**负责验证访客身份。**Access 策略**定义采取的操作和匹配条件。Allow 允许符合条件的用户访问。Bypass 会对符合条件的流量停用 Access 强制执行。[Access 策略参考](https://developers.cloudflare.com/cloudflare-one/access-controls/policies/)。
+**身份提供商（IdP）**负责验证访客身份。**Access 策略**定义采取的操作和匹配条件。Allow (允许) 允许符合条件的用户访问。Bypass (绕过) 会对符合条件的流量停用 Access 强制执行。[Access 策略参考](https://developers.cloudflare.com/cloudflare-one/access-controls/policies/)。
 
 ## 跟踪一次浏览器请求
 
@@ -65,7 +65,7 @@ coverCaption: ""
 | **任何公共网站读者** | 若需连接源站，则使用 Tunnel | 公开访问是有意安排的 |
 | **你和少数家庭成员** | Tunnel 加 Access | 只允许指定身份 |
 | **已有公共源站** | Access 并单独保护源站 | 直接访问源站不能绕过检查 |
-| **定时脚本** | Tunnel 加 Service Auth 策略 | 客户端支持该身份验证方式 |
+| **定时脚本** | Tunnel 加 Service Auth (服务身份验证) 策略 | 客户端支持该身份验证方式 |
 
 **没有 Tunnel 也能使用 Access**，前提是源站本来就可访问。也要保护通往服务器的其他路径。Cloudflare 建议在发布新的隧道路由时先创建 Access 应用。[自托管应用要求](https://developers.cloudflare.com/cloudflare-one/access-controls/applications/http-apps/self-hosted-public-app/)。
 
@@ -75,10 +75,10 @@ coverCaption: ""
 
 下面的**配置示例**适用于两名指定访客。请将示例地址替换为你控制的身份。添加公共隧道路由之前，先创建 Access 应用。
 
-1. **应用：** 打开 Zero Trust → Access controls → Applications，创建一个使用公共主机名的自托管应用。
+1. **应用：** 打开 Zero Trust → Access controls (访问控制) → Applications (应用程序)，创建一个使用公共主机名的自托管应用。
 2. **主机名：** 输入专用的仪表板主机名。本例覆盖整个主机名，因此不限制路径。
-3. **策略：** 创建一条名为 `Dashboard viewers` 的 Allow 策略。
-4. **身份选择器：** 使用 Emails 添加 Include 规则，并将 `alice@example.com` 和 `bob@example.com` 替换成两名目标用户的地址。
+3. **策略：** 创建一条名为 `Dashboard viewers` 的 Allow (允许) 策略。
+4. **身份选择器：** 使用 Emails (电子邮件地址) 添加 Include (包含) 规则，并将 `alice@example.com` 和 `bob@example.com` 替换成两名目标用户的地址。
 5. **登录：** 选择访客使用的身份提供商，并谨慎设置会话时长。
 6. **路由：** 保存应用，然后通过隧道将主机名连接到仪表板。
 
@@ -86,19 +86,19 @@ coverCaption: ""
 
 ## 理解规则逻辑
 
-**Include** 使用 OR 组合备选条件。**Require** 使用 AND 添加必需条件。**Exclude** 会排除匹配用户。增加另一项 Include 条件会扩大符合条件的群体。[Access 规则语义](https://developers.cloudflare.com/cloudflare-one/access-controls/policies/)。
+**Include (包含)** 使用 OR 组合备选条件。**Require (必须满足)** 使用 AND 添加必需条件。**Exclude (排除)** 会排除匹配用户。增加另一项 Include (包含) 条件会扩大符合条件的群体。[Access 规则语义](https://developers.cloudflare.com/cloudflare-one/access-controls/policies/)。
 
 | 策略片段 | 逻辑效果 |
 |---|---|
-| **Include Alice or Bob** | 两个指定身份中任意一个符合条件 |
-| **Include Alice, Include a country** | 符合国家条件的人也会获准访问 |
-| **Include Alice, Require a country** | Alice 还必须符合国家条件 |
+| **Include (包含) Alice 或 Bob** | 两个指定身份中任意一个符合条件 |
+| **Include (包含) Alice, Include (包含) 一个国家** | 符合国家条件的人也会获准访问 |
+| **Include (包含) Alice, Require (必须满足) 一个国家** | Alice 还必须符合国家条件 |
 
-**策略审查练习：** 你的要求只包含 Alice 和 Bob，但同事又添加一个国家作为 Include 条件。应拒绝这项更改，因为它会额外允许一类人访问。地理位置无法证明某人属于你的家庭。
+**策略审查练习：** 你的要求只包含 Alice 和 Bob，但同事又添加一个国家作为 Include (包含) 条件。应拒绝这项更改，因为它会额外允许一类人访问。地理位置无法证明某人属于你的家庭。
 
 ## 验证定时脚本
 
-**服务令牌**包含用于自动请求的 Client ID 和 Client Secret。配置应用策略，通过 **Service Auth** 接受该令牌。只创建令牌但没有对应策略，并不会授予应用访问权限。[Cloudflare 服务令牌](https://developers.cloudflare.com/cloudflare-one/access-controls/service-credentials/service-tokens/)。
+**服务令牌**包含用于自动请求的 Client ID 和 Client Secret。配置应用策略，通过 **Service Auth (服务身份验证)** 接受该令牌。只创建令牌但没有对应策略，并不会授予应用访问权限。[Cloudflare 服务令牌](https://developers.cloudflare.com/cloudflare-one/access-controls/service-credentials/service-tokens/)。
 
 对于备份脚本或监控检查，将**密钥**存放在工具的受保护凭据库中。为每个集成指定单独的令牌名称和合理的到期日。停用集成时轮换或撤销令牌。服务令牌文档介绍了这些生命周期操作。
 
@@ -132,9 +132,9 @@ coverCaption: ""
 
 | 现象 | 下一项检查 |
 |---|---|
-| **意外访客成功进入** | 检查 Include 条件、Bypass 策略和主机名覆盖范围 |
+| **意外访客成功进入** | 检查 Include (包含) 条件、Bypass (绕过) 策略和主机名覆盖范围 |
 | **目标访客遭到拒绝** | 将登录身份与选择器中的准确值进行比较 |
-| **脚本收到登录页面** | 检查其凭据和 Service Auth 策略 |
+| **脚本收到登录页面** | 检查其凭据和 Service Auth (服务身份验证) 策略 |
 | **获准的查看者能修改设置** | 检查应用自身的角色分配 |
 
 **会话行为**也会影响重测。Access 有多种会话时长，包括应用会话和全局会话。记录当前设置，并在测试新身份时使用新会话。[Access 会话管理](https://developers.cloudflare.com/cloudflare-one/access-controls/access-settings/session-management/)。

@@ -1,7 +1,7 @@
 ---
 title: "Cloudflare Tunnel versus Access: heb je beide nodig?"
 date: 2026-09-11
-lastmod: 2026-11-13
+lastmod: 2026-12-03
 toc: true
 draft: false
 description: "Leer het verschil tussen Cloudflare Tunnel en Access, kies bescherming voor een thuisdashboard en voorkom dat je een privéapp zonder authenticatie publiceert."
@@ -38,7 +38,7 @@ De **origin** is de server waarop je applicatie draait. De connector **`cloudfla
 | **Wat configureer ik?** | Connector en applicatieroute | Applicatie, identiteitsprovider en beleidsregels |
 | **Wat bewijst succes?** | De origin is via de route bereikbaar | Een aanvraag voldeed aan het ingestelde beleid |
 
-Een **identiteitsprovider (IdP)** verifieert de bezoeker. Een **Access-beleidsregel** bepaalt een actie en de voorwaarden waaraan moet worden voldaan. Allow geeft passende gebruikers toegang. Bypass schakelt Access-handhaving uit voor passend verkeer. [Naslag voor Access-beleid](https://developers.cloudflare.com/cloudflare-one/access-controls/policies/).
+Een **identiteitsprovider (IdP)** verifieert de bezoeker. Een **Access-beleidsregel** bepaalt een actie en de voorwaarden waaraan moet worden voldaan. Allow (toestaan) geeft passende gebruikers toegang. Bypass (omzeilen) schakelt Access-handhaving uit voor passend verkeer. [Naslag voor Access-beleid](https://developers.cloudflare.com/cloudflare-one/access-controls/policies/).
 
 ## Volg één browseraanvraag
 
@@ -65,7 +65,7 @@ Een **gezinslid met alleen kijkrechten** moet bijvoorbeeld de back-upstatus kunn
 | **Iedereen die een openbare website leest** | Tunnel indien nodig voor verbinding met de origin | Openbare toegang is bewust gekozen |
 | **Jij en enkele gezinsleden** | Tunnel plus Access | Sta alleen de bedoelde identiteiten toe |
 | **Een bestaande openbare origin** | Access met afzonderlijke originbescherming | Directe toegang tot de origin mag de controle niet omzeilen |
-| **Een gepland script** | Tunnel plus een Service Auth-beleidsregel | De client ondersteunt de authenticatiemethode |
+| **Een gepland script** | Tunnel plus een Service Auth-beleidsregel (authenticatie van de service) | De client ondersteunt de authenticatiemethode |
 
 **Access zonder Tunnel** werkt ook met een origin die al bereikbaar is. Beveilig ook alternatieve routes naar de server. Cloudflare adviseert om eerst de Access-applicatie te maken wanneer je een nieuwe tunnelroute publiceert. [Vereisten voor zelf gehoste applicaties](https://developers.cloudflare.com/cloudflare-one/access-controls/applications/http-apps/self-hosted-public-app/).
 
@@ -75,10 +75,10 @@ Een **gezinslid met alleen kijkrechten** moet bijvoorbeeld de back-upstatus kunn
 
 Gebruik deze **uitgewerkte configuratie** voor twee beoogde bezoekers. Vervang beide voorbeeldadressen door identiteiten die je beheert. Maak de Access-applicatie voordat je de publieke tunnelroute toevoegt.
 
-1. **Applicatie:** open Zero Trust → Access controls → Applications en maak een zelf gehoste applicatie met een publieke hostnaam.
+1. **Applicatie:** open Zero Trust → Access controls (toegangsbeheer) → Applications (applicaties) en maak een zelf gehoste applicatie met een publieke hostnaam.
 2. **Hostnaam:** voer de aparte dashboardhostnaam in. Laat het pad onbeperkt voor dit voorbeeld dat de hele hostnaam gebruikt.
-3. **Beleid:** maak een Allow-beleid met de naam `Dashboard viewers`.
-4. **Identiteitsselector:** voeg een Include-regel toe met Emails. Vervang `alice@example.com` en `bob@example.com` door de twee bedoelde adressen.
+3. **Beleid:** maak een Allow-beleid (toestaan) met de naam `Dashboard viewers`.
+4. **Identiteitsselector:** voeg een Include-regel (opnemen) toe met Emails (e-mailadressen). Vervang `alice@example.com` en `bob@example.com` door de twee bedoelde adressen.
 5. **Aanmelding:** selecteer de identiteitsprovider die deze bezoekers gebruiken en kies bewust de sessieduur.
 6. **Route:** sla de applicatie op en verbind daarna de hostnaam via je tunnel met het dashboard.
 
@@ -86,19 +86,19 @@ De [officiële applicatieworkflow](https://developers.cloudflare.com/cloudflare-
 
 ## Begrijp de beleidslogica
 
-**Include** combineert alternatieven met OR. **Require** voegt verplichte voorwaarden toe met AND. **Exclude** verwijdert overeenkomende gebruikers. Een extra Include-voorwaarde vergroot de groep die toegang krijgt. [Semantiek van Access-regels](https://developers.cloudflare.com/cloudflare-one/access-controls/policies/).
+**Include (opnemen)** combineert alternatieven met OR. **Require (vereisen)** voegt verplichte voorwaarden toe met AND. **Exclude (uitsluiten)** verwijdert overeenkomende gebruikers. Een extra Include-voorwaarde (opnemen) vergroot de groep die toegang krijgt. [Semantiek van Access-regels](https://developers.cloudflare.com/cloudflare-one/access-controls/policies/).
 
 | Beleidsfragment | Logisch effect |
 |---|---|
-| **Include Alice or Bob** | Een van beide genoemde identiteiten voldoet |
-| **Include Alice, Include a country** | Ook mensen uit dat land voldoen |
-| **Include Alice, Require a country** | Alice moet ook aan de landvoorwaarde voldoen |
+| **Include (opnemen) Alice of Bob** | Een van beide genoemde identiteiten voldoet |
+| **Include (opnemen) Alice, Include (opnemen) een land** | Ook mensen uit dat land voldoen |
+| **Include (opnemen) Alice, Require (vereisen) een land** | Alice moet ook aan de landvoorwaarde voldoen |
 
-**Oefening in beleidscontrole:** je eis noemt alleen Alice en Bob, maar een collega voegt een land toe als extra Include-voorwaarde. Wijs de wijziging af, want hierdoor krijgt een grotere groep toegang. Een locatie bewijst niet dat iemand bij je huishouden hoort.
+**Oefening in beleidscontrole:** je eis noemt alleen Alice en Bob, maar een collega voegt een land toe als extra Include-voorwaarde (opnemen). Wijs de wijziging af, want hierdoor krijgt een grotere groep toegang. Een locatie bewijst niet dat iemand bij je huishouden hoort.
 
 ## Authenticeer geplande scripts
 
-Een **servicetoken** bevat een Client ID en Client Secret voor geautomatiseerde aanvragen. Stel het applicatiebeleid in om het token via **Service Auth** te accepteren. Een token aanmaken zonder het bijbehorende beleid geeft geen toegang tot de applicatie. [Cloudflare-servicetokens](https://developers.cloudflare.com/cloudflare-one/access-controls/service-credentials/service-tokens/).
+Een **servicetoken** bevat een Client ID en Client Secret voor geautomatiseerde aanvragen. Stel het applicatiebeleid in om het token via **Service Auth (authenticatie van de service)** te accepteren. Een token aanmaken zonder het bijbehorende beleid geeft geen toegang tot de applicatie. [Cloudflare-servicetokens](https://developers.cloudflare.com/cloudflare-one/access-controls/service-credentials/service-tokens/).
 
 Bewaar het **geheim** voor een back-upscript of controle in de beveiligde opslag voor inloggegevens van de tool. Geef elke integratie een eigen tokennaam en een bewuste vervaldatum. Roteer of trek het token in wanneer je de integratie buiten gebruik stelt. De documentatie over servicetokens beschrijft deze levenscyclusstappen.
 
@@ -132,9 +132,9 @@ Een **JSON Web Token (JWT)** bevat ondertekende claims. Gebruik de gedocumenteer
 
 | Waarneming | Volgende controle |
 |---|---|
-| **Een onverwachte bezoeker krijgt toegang** | Controleer Include-voorwaarden, Bypass-beleid en dekking van de hostnaam |
+| **Een onverwachte bezoeker krijgt toegang** | Controleer Include-voorwaarden (opnemen), Bypass-beleid (omzeilen) en dekking van de hostnaam |
 | **Een bedoelde bezoeker wordt geweigerd** | Vergelijk de aangemelde identiteit met de exacte selectorwaarden |
-| **Een script ontvangt een aanmeldpagina** | Controleer de inloggegevens en het Service Auth-beleid |
+| **Een script ontvangt een aanmeldpagina** | Controleer de inloggegevens en het Service Auth-beleid (authenticatie van de service) |
 | **Een toegelaten kijker kan instellingen wijzigen** | Controleer de eigen roltoewijzingen van de applicatie |
 
 **Sessies** beïnvloeden ook hertests. Access heeft verschillende sessieduren, waaronder sessies voor applicaties en globale sessies. Noteer de sessie-instelling en gebruik een nieuwe sessie wanneer je een nieuwe identiteit controleert. [Sessiebeheer van Access](https://developers.cloudflare.com/cloudflare-one/access-controls/access-settings/session-management/).

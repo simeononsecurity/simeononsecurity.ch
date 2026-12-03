@@ -1,7 +1,7 @@
 ---
 title: "Cloudflare Tunnel und Access: Brauchst du beides?"
 date: 2026-09-11
-lastmod: 2026-11-13
+lastmod: 2026-12-03
 toc: true
 draft: false
 description: "Verstehe den Unterschied zwischen Cloudflare Tunnel und Access, wähle den Schutz für ein Heim-Dashboard und veröffentliche keine private Anwendung ohne Authentifizierung."
@@ -38,7 +38,7 @@ Der **Ursprung** ist der Server, auf dem deine Anwendung läuft. Der Connector *
 | **Was richte ich ein?** | Connector und Anwendungsroute | Anwendung, Identitätsanbieter und Richtlinien |
 | **Was belegt der Erfolg?** | Der Ursprung ist über die Route erreichbar | Eine Anfrage hat die Richtlinie erfüllt |
 
-Ein **Identitätsanbieter (IdP)** authentifiziert den Besucher. Eine **Access-Richtlinie** legt eine Aktion und passende Bedingungen fest. Allow lässt passende Benutzer zu. Bypass setzt die Access-Durchsetzung für passenden Datenverkehr aus. [Referenz zu Access-Richtlinien](https://developers.cloudflare.com/cloudflare-one/access-controls/policies/).
+Ein **Identitätsanbieter (IdP)** authentifiziert den Besucher. Eine **Access-Richtlinie** legt eine Aktion und passende Bedingungen fest. Allow (zulassen) lässt passende Benutzer zu. Bypass (umgehen) setzt die Access-Durchsetzung für passenden Datenverkehr aus. [Referenz zu Access-Richtlinien](https://developers.cloudflare.com/cloudflare-one/access-controls/policies/).
 
 ## Verfolge eine Browseranfrage
 
@@ -65,7 +65,7 @@ Zum Beispiel benötigt **ein Familienmitglied mit Leserechten** Zugriff auf den 
 | **Alle Besucher einer öffentlichen Website** | Tunnel, falls er für die Verbindung zum Ursprung nötig ist | Die öffentliche Erreichbarkeit ist beabsichtigt |
 | **Du und einige Familienmitglieder** | Tunnel plus Access | Nur die vorgesehenen Identitäten zulassen |
 | **Ein bereits öffentlicher Ursprung** | Access mit getrenntem Ursprungsschutz | Direkter Ursprungszugriff darf die Prüfung nicht umgehen |
-| **Ein geplanter Skriptlauf** | Tunnel plus eine Service-Auth-Richtlinie | Der Client unterstützt die Authentifizierungsmethode |
+| **Ein geplanter Skriptlauf** | Tunnel plus eine „Service Auth“-Richtlinie (Dienstauthentifizierung) | Der Client unterstützt die Authentifizierungsmethode |
 
 **Access ohne Tunnel** wird für einen bereits erreichbaren Ursprung unterstützt. Schütze auch alternative Wege zum Server. Cloudflare empfiehlt, zuerst die Access-Anwendung zu erstellen, wenn du eine neue Tunnelroute veröffentlichst. [Anforderungen für selbst gehostete Anwendungen](https://developers.cloudflare.com/cloudflare-one/access-controls/applications/http-apps/self-hosted-public-app/).
 
@@ -75,10 +75,10 @@ Zum Beispiel benötigt **ein Familienmitglied mit Leserechten** Zugriff auf den 
 
 Verwende diese **Beispielkonfiguration** für zwei vorgesehene Besucher. Ersetze beide Beispieladressen durch Identitäten, die du kontrollierst. Erstelle die Access-Anwendung, bevor du die öffentliche Tunnelroute hinzufügst.
 
-1. **Anwendung:** Öffne Zero Trust → Access controls → Applications und erstelle eine selbst gehostete Anwendung mit öffentlichem Hostnamen.
+1. **Anwendung:** Öffne Zero Trust → Access controls (Zugriffskontrollen) → Applications (Anwendungen) und erstelle eine selbst gehostete Anwendung mit öffentlichem Hostnamen.
 2. **Hostname:** Gib den dedizierten Dashboard-Hostnamen ein. Lasse den Pfad für dieses Beispiel mit dem gesamten Hostnamen uneingeschränkt.
-3. **Richtlinie:** Erstelle eine Allow-Richtlinie namens `Dashboard viewers`.
-4. **Identitätsauswahl:** Füge eine Include-Regel mit Emails hinzu. Ersetze `alice@example.com` und `bob@example.com` durch die beiden vorgesehenen Adressen.
+3. **Richtlinie:** Erstelle eine Allow-Richtlinie (Richtlinie „Zulassen“) namens `Dashboard viewers`.
+4. **Identitätsauswahl:** Füge eine Include-Regel (Regel „einschließen“) mit Emails (E-Mail-Adressen) hinzu. Ersetze `alice@example.com` und `bob@example.com` durch die beiden vorgesehenen Adressen.
 5. **Anmeldung:** Wähle den von den Besuchern verwendeten Identitätsanbieter und lege bewusst eine Sitzungsdauer fest.
 6. **Route:** Speichere die Anwendung und verbinde den Hostnamen anschließend über deinen Tunnel mit dem Dashboard.
 
@@ -86,19 +86,19 @@ Der [offizielle Anwendungsablauf](https://developers.cloudflare.com/cloudflare-o
 
 ## Verstehe die Richtlinienlogik
 
-**Include** verbindet Alternativen mit OR. **Require** fügt notwendige Bedingungen mit AND hinzu. **Exclude** entfernt passende Benutzer. Eine weitere Include-Bedingung vergrößert die zugelassene Gruppe. [Semantik von Access-Regeln](https://developers.cloudflare.com/cloudflare-one/access-controls/policies/).
+**Include (einschließen)** verbindet Alternativen mit OR. **Require (verlangen)** fügt notwendige Bedingungen mit AND hinzu. **Exclude (ausschließen)** entfernt passende Benutzer. Eine weitere Include-Bedingung (einschließen) vergrößert die zugelassene Gruppe. [Semantik von Access-Regeln](https://developers.cloudflare.com/cloudflare-one/access-controls/policies/).
 
 | Richtlinienfragment | Logische Wirkung |
 |---|---|
-| **Include Alice or Bob** | Eine der genannten Identitäten genügt |
-| **Include Alice, Include a country** | Auch Personen aus dem passenden Land erhalten Zugriff |
-| **Include Alice, Require a country** | Alice muss zusätzlich die Länderbedingung erfüllen |
+| **Include (einschließen) Alice oder Bob** | Eine der genannten Identitäten genügt |
+| **Include (einschließen) Alice, Include (einschließen) ein Land** | Auch Personen aus dem passenden Land erhalten Zugriff |
+| **Include (einschließen) Alice, Require (verlangen) ein Land** | Alice muss zusätzlich die Länderbedingung erfüllen |
 
-**Übung zur Richtlinienprüfung:** Deine Anforderung nennt nur Alice und Bob, doch ein Kollege fügt ein Land als weitere Include-Bedingung hinzu. Lehne die Änderung ab, weil dadurch eine zusätzliche Personengruppe zugelassen wird. Der geografische Standort belegt nicht, dass jemand zu deinem Haushalt gehört.
+**Übung zur Richtlinienprüfung:** Deine Anforderung nennt nur Alice und Bob, doch ein Kollege fügt ein Land als weitere Include-Bedingung (einschließen) hinzu. Lehne die Änderung ab, weil dadurch eine zusätzliche Personengruppe zugelassen wird. Der geografische Standort belegt nicht, dass jemand zu deinem Haushalt gehört.
 
 ## Authentifiziere geplante Skripte
 
-Ein **Servicetoken** enthält eine Client ID und ein Client Secret für automatisierte Anfragen. Konfiguriere die Anwendungsrichtlinie so, dass sie das Token über **Service Auth** akzeptiert. Ein Token ohne die passende Richtlinie gewährt keinen Anwendungszugriff. [Cloudflare-Servicetoken](https://developers.cloudflare.com/cloudflare-one/access-controls/service-credentials/service-tokens/).
+Ein **Servicetoken** enthält eine Client ID und ein Client Secret für automatisierte Anfragen. Konfiguriere die Anwendungsrichtlinie so, dass sie das Token über **Service Auth (Dienstauthentifizierung)** akzeptiert. Ein Token ohne die passende Richtlinie gewährt keinen Anwendungszugriff. [Cloudflare-Servicetoken](https://developers.cloudflare.com/cloudflare-one/access-controls/service-credentials/service-tokens/).
 
 Bewahre das **Secret** für ein Sicherungsskript oder eine Überwachungsprüfung im geschützten Zugangsdatenspeicher des Tools auf. Verwende für jede Integration einen eigenen Tokennamen und ein bewusst gewähltes Ablaufdatum. Erneuere oder widerrufe das Token, wenn du die Integration stilllegst. Die Dokumentation zu Servicetoken beschreibt diese Schritte im Lebenszyklus.
 
@@ -132,9 +132,9 @@ Ein **JSON Web Token (JWT)** enthält signierte Angaben. Verwende beim Einbinden
 
 | Beobachtung | Nächste Prüfung |
 |---|---|
-| **Ein unerwarteter Besucher kommt durch** | Include-Bedingungen, Bypass-Richtlinien und Hostname-Abdeckung prüfen |
+| **Ein unerwarteter Besucher kommt durch** | Include-Bedingungen (einschließen), Bypass-Richtlinien (zum Umgehen) und Hostname-Abdeckung prüfen |
 | **Ein vorgesehener Besucher wird abgelehnt** | Angemeldete Identität mit den genauen Auswahlwerten vergleichen |
-| **Ein Skript erhält eine Anmeldeseite** | Zugangsdaten und Service-Auth-Richtlinie prüfen |
+| **Ein Skript erhält eine Anmeldeseite** | Zugangsdaten und „Service Auth“-Richtlinie (Dienstauthentifizierung) prüfen |
 | **Ein zugelassener Betrachter ändert Einstellungen** | Rollenvergabe in der Anwendung prüfen |
 
 **Das Sitzungsverhalten** beeinflusst auch Wiederholungstests. Access bietet mehrere Sitzungsdauern, darunter Anwendungs- und globale Sitzungen. Notiere die Einstellung und verwende beim Test einer neuen Identität eine neue Sitzung. [Access-Sitzungsverwaltung](https://developers.cloudflare.com/cloudflare-one/access-controls/access-settings/session-management/).

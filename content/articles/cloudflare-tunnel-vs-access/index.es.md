@@ -1,7 +1,7 @@
 ---
 title: "Cloudflare Tunnel y Access: ¿necesitas ambos?"
 date: 2026-09-11
-lastmod: 2026-11-12
+lastmod: 2026-12-03
 toc: true
 draft: false
 description: "Entiende la diferencia entre Cloudflare Tunnel y Access, elige protección para un panel doméstico y evita publicar una aplicación privada sin autenticación."
@@ -38,7 +38,7 @@ El **origen** es el servidor que ejecuta tu aplicación. El conector **`cloudfla
 | **¿Qué configuro?** | Conector y ruta de la aplicación | Aplicación, proveedor de identidad y políticas |
 | **¿Qué demuestra el éxito?** | El origen se alcanza mediante la ruta | Una solicitud cumplió la política configurada |
 
-Un **proveedor de identidad (IdP)** autentica al visitante. Una **política de Access** define una acción y los criterios de coincidencia. Allow admite a los usuarios que coinciden. Bypass desactiva la aplicación de Access para el tráfico coincidente. [Referencia de políticas de Access](https://developers.cloudflare.com/cloudflare-one/access-controls/policies/).
+Un **proveedor de identidad (IdP)** autentica al visitante. Una **política de Access** define una acción y los criterios de coincidencia. Allow (permitir) admite a los usuarios que coinciden. Bypass (omitir) desactiva la aplicación de Access para el tráfico coincidente. [Referencia de políticas de Access](https://developers.cloudflare.com/cloudflare-one/access-controls/policies/).
 
 ## Sigue una solicitud del navegador
 
@@ -65,7 +65,7 @@ Por ejemplo, **un familiar con acceso de consulta** necesita ver el estado de la
 | **Cualquier persona que lea un sitio público** | Tunnel si hace falta para conectarse al origen | La exposición pública es intencionada |
 | **Tú y algunos familiares** | Tunnel más Access | Permite solo las identidades previstas |
 | **Un origen público existente** | Access con protección independiente del origen | El acceso directo al origen no debe omitir la comprobación |
-| **Un script programado** | Tunnel más una política Service Auth | El cliente admite el método de autenticación |
+| **Un script programado** | Tunnel más una política Service Auth (autenticación del servicio) | El cliente admite el método de autenticación |
 
 **Access sin Tunnel** funciona con un origen que ya sea accesible. Protege también las rutas alternativas al servidor. Cloudflare recomienda crear primero la aplicación Access al publicar una nueva ruta de túnel. [Requisitos de aplicaciones autoalojadas](https://developers.cloudflare.com/cloudflare-one/access-controls/applications/http-apps/self-hosted-public-app/).
 
@@ -75,10 +75,10 @@ Por ejemplo, **un familiar con acceso de consulta** necesita ver el estado de la
 
 Usa esta **configuración guiada** para dos visitantes previstos. Sustituye las dos direcciones de ejemplo por identidades que controles. Crea la aplicación de Access antes de añadir la ruta pública del túnel.
 
-1. **Aplicación:** abre Zero Trust → Access controls → Applications y crea una aplicación autoalojada con un nombre de host público.
+1. **Aplicación:** abre Zero Trust → Access controls (controles de acceso) → Applications (aplicaciones) y crea una aplicación autoalojada con un nombre de host público.
 2. **Nombre de host:** introduce el nombre dedicado al panel. Deja la ruta sin restricciones para este ejemplo que abarca todo el nombre de host.
-3. **Política:** crea una política Allow llamada `Dashboard viewers`.
-4. **Selector de identidad:** añade una regla Include con Emails. Sustituye `alice@example.com` y `bob@example.com` por las dos direcciones previstas.
+3. **Política:** crea una política Allow (permitir) llamada `Dashboard viewers`.
+4. **Selector de identidad:** añade una regla Include (incluir) con Emails (direcciones de correo). Sustituye `alice@example.com` y `bob@example.com` por las dos direcciones previstas.
 5. **Inicio de sesión:** selecciona el proveedor de identidad que usan los visitantes y elige de forma deliberada la duración de la sesión.
 6. **Ruta:** guarda la aplicación y conecta después el nombre de host con el panel mediante tu túnel.
 
@@ -86,19 +86,19 @@ El [flujo oficial de configuración de aplicaciones](https://developers.cloudfla
 
 ## Interpreta la lógica de las reglas
 
-**Include** combina alternativas con OR. **Require** añade condiciones obligatorias con AND. **Exclude** elimina a los usuarios coincidentes. Añadir otra condición Include amplía el grupo que puede acceder. [Semántica de las reglas de Access](https://developers.cloudflare.com/cloudflare-one/access-controls/policies/).
+**Include (incluir)** combina alternativas con OR. **Require (exigir)** añade condiciones obligatorias con AND. **Exclude (excluir)** elimina a los usuarios coincidentes. Añadir otra condición Include (incluir) amplía el grupo que puede acceder. [Semántica de las reglas de Access](https://developers.cloudflare.com/cloudflare-one/access-controls/policies/).
 
 | Fragmento de política | Efecto lógico |
 |---|---|
-| **Include Alice or Bob** | Cualquiera de las identidades nombradas cumple los requisitos |
-| **Include Alice, Include a country** | También pueden acceder las personas que coinciden con el país |
-| **Include Alice, Require a country** | Alice también debe cumplir la condición del país |
+| **Include (incluir) Alice o Bob** | Cualquiera de las identidades nombradas cumple los requisitos |
+| **Include (incluir) Alice, Include (incluir) un país** | También pueden acceder las personas que coinciden con el país |
+| **Include (incluir) Alice, Require (exigir) un país** | Alice también debe cumplir la condición del país |
 
-**Ejercicio de revisión de políticas:** el requisito solo incluye a Alice y Bob, pero un compañero añade un país como otra condición Include. Rechaza el cambio porque admite a un grupo adicional. La ubicación geográfica no demuestra que alguien pertenezca a tu hogar.
+**Ejercicio de revisión de políticas:** el requisito solo incluye a Alice y Bob, pero un compañero añade un país como otra condición Include (incluir). Rechaza el cambio porque admite a un grupo adicional. La ubicación geográfica no demuestra que alguien pertenezca a tu hogar.
 
 ## Autentica scripts programados
 
-Un **token de servicio** contiene un Client ID y un Client Secret para solicitudes automatizadas. Configura la política de la aplicación para aceptar el token mediante **Service Auth**. Crear un token sin la política correspondiente no concede acceso a la aplicación. [Tokens de servicio de Cloudflare](https://developers.cloudflare.com/cloudflare-one/access-controls/service-credentials/service-tokens/).
+Un **token de servicio** contiene un Client ID y un Client Secret para solicitudes automatizadas. Configura la política de la aplicación para aceptar el token mediante **Service Auth (autenticación del servicio)**. Crear un token sin la política correspondiente no concede acceso a la aplicación. [Tokens de servicio de Cloudflare](https://developers.cloudflare.com/cloudflare-one/access-controls/service-credentials/service-tokens/).
 
 Para un script de copias de seguridad o una comprobación de monitorización, guarda el **secreto** en el almacén protegido de credenciales de la herramienta. Usa un nombre de token distinto y una fecha de caducidad deliberada para cada integración. Rota o revoca su token al retirar la integración. La documentación de tokens de servicio explica estas operaciones del ciclo de vida.
 
@@ -132,9 +132,9 @@ Un **JSON Web Token (JWT)** transporta afirmaciones firmadas. Al integrar la ide
 
 | Observación | Siguiente comprobación |
 |---|---|
-| **Un visitante inesperado accede** | Revisa las condiciones Include, las políticas Bypass y la cobertura del nombre de host |
+| **Un visitante inesperado accede** | Revisa las condiciones Include (incluir), las políticas Bypass (omitir) y la cobertura del nombre de host |
 | **Se deniega a un visitante previsto** | Compara la identidad autenticada con los valores exactos del selector |
-| **Un script recibe una página de inicio de sesión** | Revisa sus credenciales y la política Service Auth |
+| **Un script recibe una página de inicio de sesión** | Revisa sus credenciales y la política Service Auth (autenticación del servicio) |
 | **Un usuario admitido modifica la configuración** | Revisa los roles asignados por la propia aplicación |
 
 **El comportamiento de las sesiones** también afecta a las nuevas pruebas. Access ofrece varias duraciones de sesión, incluidas las de aplicación y globales. Anota el ajuste y usa una sesión nueva al comprobar otra identidad. [Administración de sesiones de Access](https://developers.cloudflare.com/cloudflare-one/access-controls/access-settings/session-management/).

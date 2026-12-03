@@ -1,7 +1,7 @@
 ---
 title: "Cloudflare Tunnel と Access は両方必要？"
 date: 2026-09-11
-lastmod: 2026-11-12
+lastmod: 2026-12-03
 toc: true
 draft: false
 description: "Cloudflare Tunnel と Access の違いを理解し、自宅のダッシュボードを保護する方法を選び、認証なしで非公開アプリを公開する事態を防ぎます。"
@@ -38,7 +38,7 @@ coverCaption: ""
 | **何を設定する？** | コネクターとアプリのルート | アプリ、ID プロバイダー、ポリシー |
 | **成功によって何が分かる？** | ルート経由でオリジンに到達できる | リクエストが設定済みポリシーを満たした |
 
-**ID プロバイダー（IdP）**は訪問者を認証します。**Access ポリシー**はアクションと一致条件を定義します。Allow は条件に合うユーザーを許可します。Bypass は条件に合うトラフィックについて Access の適用を無効にします。[Access ポリシーのリファレンス](https://developers.cloudflare.com/cloudflare-one/access-controls/policies/)。
+**ID プロバイダー（IdP）**は訪問者を認証します。**Access ポリシー**はアクションと一致条件を定義します。Allow (許可) は条件に合うユーザーを許可します。Bypass (Access の適用をスキップ) は条件に合うトラフィックについて Access の適用を無効にします。[Access ポリシーのリファレンス](https://developers.cloudflare.com/cloudflare-one/access-controls/policies/)。
 
 ## ブラウザーのリクエストを追う
 
@@ -65,7 +65,7 @@ coverCaption: ""
 | **公開サイトの読者全員** | オリジン接続に必要な場合は Tunnel | 公開が意図した設定である |
 | **あなたと数人の家族** | Tunnel と Access | 想定した ID だけを許可する |
 | **すでに公開されているオリジン** | オリジン保護を別に用意して Access を使う | オリジンへの直接アクセスでチェックを回避できない |
-| **定期実行スクリプト** | Tunnel と Service Auth ポリシー | クライアントが認証方式に対応している |
+| **定期実行スクリプト** | Tunnel と Service Auth (サービス認証) ポリシー | クライアントが認証方式に対応している |
 
 **Tunnel を使わない Access**は、すでに到達可能なオリジンで利用できます。サーバーへの別経路も保護します。新しいトンネルルートを公開するときは、先に Access アプリを作成するよう Cloudflare は勧めています。[セルフホスト型アプリの要件](https://developers.cloudflare.com/cloudflare-one/access-controls/applications/http-apps/self-hosted-public-app/)。
 
@@ -75,10 +75,10 @@ coverCaption: ""
 
 2 人の訪問者を想定した**設定例**を使います。サンプルのアドレスは、自分が管理する ID に置き換えます。公開トンネルルートを追加する前に Access アプリを作成します。
 
-1. **アプリ:** Zero Trust → Access controls → Applications を開き、公開ホスト名を指定したセルフホスト型アプリを作成します。
+1. **アプリ:** Zero Trust → Access controls (アクセス制御) → Applications (アプリケーション) を開き、公開ホスト名を指定したセルフホスト型アプリを作成します。
 2. **ホスト名:** ダッシュボード専用のホスト名を入力します。ホスト名全体を対象とする例なので、パスに制限を設けません。
-3. **ポリシー:** `Dashboard viewers` という名前の Allow ポリシーを作成します。
-4. **ID セレクター:** Emails を使う Include ルールを追加します。`alice@example.com` と `bob@example.com` を、対象の 2 人のアドレスに置き換えます。
+3. **ポリシー:** `Dashboard viewers` という名前の Allow (許可) ポリシーを作成します。
+4. **ID セレクター:** Emails (メールアドレス) を使う Include (含める) ルールを追加します。`alice@example.com` と `bob@example.com` を、対象の 2 人のアドレスに置き換えます。
 5. **ログイン:** 訪問者が使う ID プロバイダーを選び、セッション期間を適切に設定します。
 6. **ルート:** アプリを保存し、トンネル経由でホスト名をダッシュボードに接続します。
 
@@ -86,19 +86,19 @@ coverCaption: ""
 
 ## ルールのロジックを理解する
 
-**Include** は OR で条件のいずれかを満たせば許可します。**Require** は AND で必須条件を追加します。**Exclude** は条件に一致するユーザーを除外します。Include 条件を追加すると、アクセス可能なグループが広がります。[Access ルールの意味](https://developers.cloudflare.com/cloudflare-one/access-controls/policies/)。
+**Include (含める)** は OR で条件のいずれかを満たせば許可します。**Require (必須にする)** は AND で必須条件を追加します。**Exclude (除外)** は条件に一致するユーザーを除外します。Include (含める) 条件を追加すると、アクセス可能なグループが広がります。[Access ルールの意味](https://developers.cloudflare.com/cloudflare-one/access-controls/policies/)。
 
 | ポリシーの断片 | 論理的な動作 |
 |---|---|
-| **Include Alice or Bob** | 指定した 2 つの ID のどちらかで条件を満たす |
-| **Include Alice, Include a country** | 国の条件に合う人もアクセスできる |
-| **Include Alice, Require a country** | Alice は国の条件も満たす必要がある |
+| **Include (含める) Alice または Bob** | 指定した 2 つの ID のどちらかで条件を満たす |
+| **Include (含める) Alice, Include (含める) 国** | 国の条件に合う人もアクセスできる |
+| **Include (含める) Alice, Require (必須にする) 国** | Alice は国の条件も満たす必要がある |
 
-**ポリシー確認の演習:** 要件では Alice と Bob のみを指定していますが、同僚が別の Include 条件として国を追加しました。別の利用者集団が許可されるため、変更を拒否します。地理的な場所は、利用者が家庭の一員である証拠になりません。
+**ポリシー確認の演習:** 要件では Alice と Bob のみを指定していますが、同僚が別の Include (含める) 条件として国を追加しました。別の利用者集団が許可されるため、変更を拒否します。地理的な場所は、利用者が家庭の一員である証拠になりません。
 
 ## 定期実行スクリプトを認証する
 
-**サービストークン**には、自動リクエスト用の Client ID と Client Secret が含まれます。トークンを **Service Auth** で受け入れるようアプリのポリシーを設定します。対応するポリシーなしでトークンを作成しても、アプリへのアクセスは許可されません。[Cloudflare のサービストークン](https://developers.cloudflare.com/cloudflare-one/access-controls/service-credentials/service-tokens/)。
+**サービストークン**には、自動リクエスト用の Client ID と Client Secret が含まれます。トークンを **Service Auth (サービス認証)** で受け入れるようアプリのポリシーを設定します。対応するポリシーなしでトークンを作成しても、アプリへのアクセスは許可されません。[Cloudflare のサービストークン](https://developers.cloudflare.com/cloudflare-one/access-controls/service-credentials/service-tokens/)。
 
 バックアップスクリプトや監視チェックでは、**シークレット**をツールの保護された認証情報ストレージに保存します。各統合に別々のトークン名と適切な有効期限を設定します。統合を廃止するときは、トークンをローテーションまたは失効させます。サービストークンのドキュメントに、ライフサイクルの操作が記載されています。
 
@@ -132,9 +132,9 @@ Access の ID を信頼する**オリジンは、署名済みのアプリトー�
 
 | 状況 | 次に確認すること |
 |---|---|
-| **想定外の訪問者が通過する** | Include 条件、Bypass ポリシー、ホスト名の適用範囲 |
+| **想定外の訪問者が通過する** | Include (含める) 条件、Bypass (Access の適用をスキップ) ポリシー、ホスト名の適用範囲 |
 | **想定した訪問者が拒否される** | サインイン中の ID と正確なセレクター値 |
-| **スクリプトにログインページが返る** | 認証情報と Service Auth ポリシー |
+| **スクリプトにログインページが返る** | 認証情報と Service Auth (サービス認証) ポリシー |
 | **閲覧者が設定を変更できる** | アプリ独自のロール割り当て |
 
 **セッションの動作**も再テストに影響します。Access にはアプリ単位やグローバルなど複数のセッション期間があります。設定を記録し、新しい ID をテストするときは新しいセッションを使います。[Access のセッション管理](https://developers.cloudflare.com/cloudflare-one/access-controls/access-settings/session-management/)。

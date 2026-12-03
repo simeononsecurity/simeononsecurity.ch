@@ -1,7 +1,7 @@
 ---
 title: "Cloudflare Tunnel și Access: ai nevoie de ambele?"
 date: 2026-09-11
-lastmod: 2026-11-12
+lastmod: 2026-12-03
 toc: true
 draft: false
 description: "Înțelege diferența dintre Cloudflare Tunnel și Access, alege protecția pentru un panou de acasă și evită publicarea unei aplicații private fără autentificare."
@@ -38,7 +38,7 @@ coverCaption: ""
 | **Ce configurez?** | Conectorul și ruta aplicației | Aplicația, furnizorul de identitate și politicile |
 | **Ce dovedește succesul?** | Originea este accesibilă prin rută | O solicitare a respectat politica configurată |
 
-Un **furnizor de identitate (IdP)** autentifică vizitatorul. O **politică Access** definește o acțiune și criterii de potrivire. Allow permite accesul utilizatorilor potriviți. Bypass dezactivează aplicarea Access pentru traficul potrivit. [Referință pentru politicile Access](https://developers.cloudflare.com/cloudflare-one/access-controls/policies/).
+Un **furnizor de identitate (IdP)** autentifică vizitatorul. O **politică Access** definește o acțiune și criterii de potrivire. Allow (permite) permite accesul utilizatorilor potriviți. Bypass (ocolire) dezactivează aplicarea Access pentru traficul potrivit. [Referință pentru politicile Access](https://developers.cloudflare.com/cloudflare-one/access-controls/policies/).
 
 ## Urmărește o solicitare din browser
 
@@ -65,7 +65,7 @@ De exemplu, **un membru al familiei cu acces de vizualizare** trebuie să poată
 | **Oricine citește un site public** | Tunnel dacă este necesar pentru conectarea la origine | Expunerea publică este intenționată |
 | **Tu și câțiva membri ai familiei** | Tunnel și Access | Permite doar identitățile vizate |
 | **O origine publică existentă** | Access cu protecție separată a originii | Accesul direct la origine nu ocolește verificarea |
-| **Un script programat** | Tunnel și o politică Service Auth | Clientul acceptă metoda de autentificare |
+| **Un script programat** | Tunnel și o politică Service Auth (autentificarea serviciului) | Clientul acceptă metoda de autentificare |
 
 **Access fără Tunnel** este disponibil pentru o origine deja accesibilă. Protejează și rutele alternative către server. Cloudflare recomandă crearea aplicației Access înainte de publicarea unei rute noi de tunel. [Cerințe pentru aplicațiile găzduite propriu](https://developers.cloudflare.com/cloudflare-one/access-controls/applications/http-apps/self-hosted-public-app/).
 
@@ -75,10 +75,10 @@ De exemplu, **un membru al familiei cu acces de vizualizare** trebuie să poată
 
 Folosește această **configurație demonstrativă** pentru doi vizitatori vizați. Înlocuiește ambele adrese de exemplu cu identități pe care le controlezi. Creează aplicația Access înainte să adaugi ruta publică a tunelului.
 
-1. **Aplicație:** deschide Zero Trust → Access controls → Applications și creează o aplicație găzduită propriu, cu un nume de gazdă public.
+1. **Aplicație:** deschide Zero Trust → Access controls (controale de acces) → Applications (aplicații) și creează o aplicație găzduită propriu, cu un nume de gazdă public.
 2. **Nume de gazdă:** introdu numele de gazdă dedicat panoului. Lasă calea fără restricții pentru acest exemplu care acoperă întregul nume de gazdă.
-3. **Politică:** creează o politică Allow numită `Dashboard viewers`.
-4. **Selector de identitate:** adaugă o regulă Include folosind Emails și înlocuiește `alice@example.com` și `bob@example.com` cu cele două adrese vizate.
+3. **Politică:** creează o politică Allow (permite) numită `Dashboard viewers`.
+4. **Selector de identitate:** adaugă o regulă Include (includere) folosind Emails (adrese de e-mail) și înlocuiește `alice@example.com` și `bob@example.com` cu cele două adrese vizate.
 5. **Autentificare:** selectează furnizorul de identitate folosit de vizitatori și alege atent durata sesiunii.
 6. **Rută:** salvează aplicația, apoi conectează numele de gazdă la panou prin tunel.
 
@@ -86,19 +86,19 @@ Folosește această **configurație demonstrativă** pentru doi vizitatori viza�
 
 ## Interpretează logica regulilor
 
-**Include** combină alternativele cu OR. **Require** adaugă condiții obligatorii cu AND. **Exclude** elimină utilizatorii potriviți. O condiție Include suplimentară mărește grupul eligibil. [Semantica regulilor Access](https://developers.cloudflare.com/cloudflare-one/access-controls/policies/).
+**Include (includere)** combină alternativele cu OR. **Require (solicită)** adaugă condiții obligatorii cu AND. **Exclude (elimină)** elimină utilizatorii potriviți. O condiție Include (includere) suplimentară mărește grupul eligibil. [Semantica regulilor Access](https://developers.cloudflare.com/cloudflare-one/access-controls/policies/).
 
 | Fragment de politică | Efect logic |
 |---|---|
-| **Include Alice or Bob** | Este suficientă una dintre identitățile numite |
-| **Include Alice, Include a country** | Sunt acceptați și oamenii potriviți cu țara |
-| **Include Alice, Require a country** | Alice trebuie să respecte și condiția privind țara |
+| **Include (includere) Alice sau Bob** | Este suficientă una dintre identitățile numite |
+| **Include (includere) Alice, Include (includere) o țară** | Sunt acceptați și oamenii potriviți cu țara |
+| **Include (includere) Alice, Require (solicită) o țară** | Alice trebuie să respecte și condiția privind țara |
 
-**Exercițiu de revizuire a politicii:** cerința numește doar Alice și Bob, dar un coleg adaugă o țară ca altă condiție Include. Respinge schimbarea, deoarece permite accesul unui grup suplimentar. Geografia nu dovedește că o persoană face parte din familia ta.
+**Exercițiu de revizuire a politicii:** cerința numește doar Alice și Bob, dar un coleg adaugă o țară ca altă condiție Include (includere). Respinge schimbarea, deoarece permite accesul unui grup suplimentar. Geografia nu dovedește că o persoană face parte din familia ta.
 
 ## Autentifică scripturile programate
 
-Un **token de serviciu** conține un Client ID și un Client Secret pentru solicitări automate. Configurează politica aplicației să accepte tokenul prin **Service Auth**. Crearea unui token fără politica asociată nu oferă acces la aplicație. [Tokenuri de serviciu Cloudflare](https://developers.cloudflare.com/cloudflare-one/access-controls/service-credentials/service-tokens/).
+Un **token de serviciu** conține un Client ID și un Client Secret pentru solicitări automate. Configurează politica aplicației să accepte tokenul prin **Service Auth (autentificarea serviciului)**. Crearea unui token fără politica asociată nu oferă acces la aplicație. [Tokenuri de serviciu Cloudflare](https://developers.cloudflare.com/cloudflare-one/access-controls/service-credentials/service-tokens/).
 
 Pentru un script de backup sau o verificare de monitorizare, păstrează **secretul** în stocarea protejată a acreditărilor instrumentului. Alege pentru fiecare integrare un nume distinct de token și o dată de expirare justificată. Rotește sau revocă tokenul când dezactivezi integrarea. Documentația tokenurilor de serviciu descrie aceste operații.
 
@@ -132,9 +132,9 @@ Un **JSON Web Token (JWT)** conține afirmații semnate. Când integrezi identit
 
 | Observație | Următoarea verificare |
 |---|---|
-| **Un vizitator neașteptat obține acces** | Verifică condițiile Include, politicile Bypass și acoperirea numelui de gazdă |
+| **Un vizitator neașteptat obține acces** | Verifică condițiile Include (includere), politicile Bypass (ocolire) și acoperirea numelui de gazdă |
 | **Un vizitator vizat este respins** | Compară identitatea autentificată cu valorile exacte ale selectorului |
-| **Un script primește o pagină de autentificare** | Verifică acreditarea și politica Service Auth |
+| **Un script primește o pagină de autentificare** | Verifică acreditarea și politica Service Auth (autentificarea serviciului) |
 | **Un vizitator admis schimbă setările** | Verifică rolurile atribuite în aplicație |
 
 **Comportamentul sesiunii** influențează și retestarea. Access oferă mai multe durate ale sesiunii, inclusiv sesiuni la nivel de aplicație și globale. Înregistrează setarea și folosește o sesiune nouă când verifici o identitate nouă. [Gestionarea sesiunilor Access](https://developers.cloudflare.com/cloudflare-one/access-controls/access-settings/session-management/).
