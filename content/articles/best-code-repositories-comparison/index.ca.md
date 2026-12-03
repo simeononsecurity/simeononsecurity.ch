@@ -1,7 +1,7 @@
 ---
 title: "Azure DevOps enfront de GitHub, GitLab i Bitbucket"
 date: 2023-12-08
-lastmod: 2026-11-15
+lastmod: 2026-12-03
 toc: true
 draft: false
 description: "Compara Azure DevOps, GitHub, GitLab i Bitbucket per funcions, compliment normatiu, preus i casos d'ús per triar la plataforma adequada."
@@ -20,17 +20,17 @@ ______
 
 ## Azure DevOps: la solució integral de Microsoft per als repositoris
 
-**Azure DevOps**, desenvolupat per Microsoft, és un conjunt complet d'eines de desenvolupament de programari. Reuneix el control de versions, l'automatització de compilacions, la gestió de versions i altres funcions. És adequat per a equips petits i grans.
+**Azure DevOps**, desenvolupat per Microsoft, és un conjunt complet d'eines de desenvolupament de programari. Reuneix el control de versions, l'automatització de compilacions, la gestió de versions i altres funcions, i això el converteix en **una de les millors plataformes de repositoris de codi per a equips petits i grans**.
 
 {{< youtube id="JhqpF-5E10I" >}}
 
 ### Funcions principals d'Azure DevOps
 
-- **Azure Repos**: ofereix repositoris Git per gestionar el codi font i també admet Team Foundation Version Control (TFVC). El 2026 va afegir compatibilitat nativa amb Git LFS, una gestió millor dels fitxers grans i polítiques de branques millorades.
-- **Azure Pipelines**: ofereix integració i lliurament contínues (CI/CD) per compilar, provar i desplegar codi en diverses plataformes. L'actualització del 2026 va afegir pipelines YAML de diverses etapes, més anàlisi de seguretat i una execució paral·lela millorada.
-- **Azure Boards**: agrupa eines de seguiment de tasques i gestió de projectes, inclosos taulers Agile i backlogs. L'actualització del 2026 va afegir planificació de sprints amb IA i seguiment automàtic de dependències.
-- **Azure Test Plans**: ofereix funcions de planificació i execució de proves per garantir la qualitat. Les millores recents inclouen proves exploratòries automatitzades i generació de casos de prova amb IA.
-- **Azure Artifacts**: simplifica la gestió de dependències dels paquets. Admet paquets universals, npm, NuGet, Maven, Python i Cargo, amb mecanismes de memòria cau millorats.
+- **Azure Repos**: ofereix **repositoris Git** per gestionar el codi font i també admet Team Foundation Version Control (TFVC). El 2026 va afegir compatibilitat nativa amb Git LFS, una gestió millor dels fitxers grans i polítiques de branques millorades.
+- **Azure Pipelines**: ofereix **integració i lliurament contínues (CI/CD)** per compilar, provar i desplegar codi en diverses plataformes. L'actualització del 2026 va afegir pipelines YAML de diverses etapes, més anàlisi de seguretat i una execució paral·lela millorada.
+- **Azure Boards**: agrupa **eines de seguiment de tasques i gestió de projectes**, inclosos taulers Agile i backlogs. L'actualització del 2026 va afegir planificació de sprints amb IA i seguiment automàtic de dependències.
+- **Azure Test Plans**: ofereix funcions de **planificació i execució de proves** per garantir la qualitat. Les millores recents inclouen proves exploratòries automatitzades i generació de casos de prova amb IA.
+- **Azure Artifacts**: simplifica la **gestió de dependències dels paquets**. Admet paquets universals, npm, NuGet, Maven, Python i Cargo, amb mecanismes de memòria cau millorats.
 
 ### Millores d'Azure DevOps el 2026
 
@@ -72,11 +72,11 @@ ______
 
 ### Funcions principals de GitHub
 
-- **GitHub Repositories**: els repositoris Git són la base del control de versions i de la gestió del codi font. GitHub també és compatible amb sistemes alternatius com Subversion. Ha millorat el rendiment dels monorepositoris i dels repositoris grans.
-- **GitHub Actions**: sistema CI/CD per automatitzar fluxos de treball. L'actualització del 2026 inclou fluxos reutilitzables, compilacions en matriu i una gestió millor dels runners autoallotjats.
-- **GitHub Issues**: sistema de seguiment de problemes senzill i eficaç per a la gestió de projectes. Les novetats inclouen triatge automàtic, taulers Projects v2 i visualització de fulls de ruta.
-- **GitHub Discussions**: facilita les converses de la comunitat i la participació dels usuaris. Ara inclou formats de preguntes i respostes, enquestes i canals d'anuncis.
-- **GitHub Packages**: allotja paquets i contenidors per distribuir-los. Admet contenidors Docker, npm, Maven, NuGet i RubyGems, amb més amplada de banda.
+- **GitHub Repositories**: **els repositoris Git són la base del control de versions i de la gestió del codi font**. GitHub també és compatible amb sistemes alternatius com Subversion. GitHub ara també admet arquitectures de monorepo amb un rendiment millorat en repositoris grans, i per això és **una de les millors plataformes de repositoris de codi**.
+- **GitHub Actions**: **sistema CI/CD** per automatitzar fluxos de treball. L'actualització del 2026 inclou fluxos reutilitzables, compilacions en matriu i una gestió millor dels runners autoallotjats.
+- **GitHub Issues**: **sistema de seguiment de problemes** senzill i eficaç per a la gestió de projectes. Les novetats inclouen triatge automàtic, taulers Projects v2 i visualització de fulls de ruta.
+- **GitHub Discussions**: **facilita les converses de la comunitat i la participació dels usuaris**. Ara inclou formats de preguntes i respostes, enquestes i canals d'anuncis.
+- **GitHub Packages**: allotja **paquets i contenidors** per distribuir-los. Admet contenidors Docker, npm, Maven, NuGet i RubyGems, amb més amplada de banda.
 - **GitHub Copilot**: eina d'IA que completa i suggereix codi. La versió del 2026 té en compte el context de l'espai de treball i detecta vulnerabilitats de seguretat.
 
 ### Millores de GitHub el 2026
@@ -88,12 +88,12 @@ ______
 
 ### GitHub i el compliment normatiu
 
-GitHub no ofereix certificacions específiques per a tots els serveis de manera predeterminada. **GitHub Enterprise Cloud** compleix **SOC 2 Type 2, FedRAMP Moderate i GDPR**. Les organitzacions també poden aplicar processos propis per complir altres normes. Consulta la [informació de compliment de GitHub](https://github.com/enterprise/compliance).
+GitHub no ofereix certificacions específiques per a tots els serveis de manera predeterminada. GitHub Enterprise Cloud compleix **SOC 2 Type 2, FedRAMP Moderate i GDPR**. Les organitzacions també poden aplicar processos propis per complir altres normes. Consulta la [informació de compliment de GitHub](https://github.com/enterprise/compliance).
 
 ### Avantatges i inconvenients de GitHub
 
 **Avantatges**:
-- Comunitat de codi obert activa, amb més de 120 milions de desenvolupadors
+- GitHub compta amb una comunitat activa de codi obert amb més de 120 milions de desenvolupadors. Per als projectes de codi obert, GitHub és **el millor repositori de codi**.
 - Integració senzilla amb milers d'**eines de tercers** mitjançant Marketplace
 - Interfície fàcil d'utilitzar per a desenvolupadors de tots els nivells
 - Documentació i suport comunitari excel·lents
@@ -108,17 +108,17 @@ ______
 
 ## GitLab: una solució integral per als repositoris de codi
 
-**GitLab** és una plataforma DevOps web amb un conjunt complet d'eines per al cicle de vida del desenvolupament de programari. Està disponible autoallotjada i al núvol. La seva filosofia d'“aplicació única” la diferencia dels competidors que necessiten integrar diverses eines.
+**GitLab** és una plataforma DevOps web amb un **conjunt complet d'eines per al cicle de vida del desenvolupament de programari**. Està disponible autoallotjada i al núvol. La seva filosofia d'“aplicació única” la diferencia dels competidors que necessiten integrar diverses eines. **i una de les millors plataformes de repositoris de codi.**
 
 {{< youtube id="0pOvg8QkKiw" >}}
 
 ### Funcions principals de GitLab
 
-- **GitLab Repository**: gestiona repositoris Git i codi font, i també és compatible amb altres sistemes de control de versions. El pla gratuït inclou regles de push, aprovacions de merge requests i Code Owners.
-- **GitLab CI/CD**: solució CI/CD integrada i adaptable que simplifica el pipeline de desenvolupament. Auto DevOps detecta, compila, prova i desplega aplicacions amb poca configuració.
-- **GitLab Issues**: admet epics, fulls de ruta i gestió d'incidents. La versió del 2026 inclou classificació d'issues amb IA i seguiment automàtic de fites.
-- **GitLab Wiki**: sistema wiki integrat per a la documentació del projecte, amb suport per a Markdown, AsciiDoc i RDoc.
-- **GitLab Container Registry**: facilita empaquetar i distribuir aplicacions en contenidors. Inclou escaneig de vulnerabilitats i polítiques de neteja.
+- **GitLab Repository**: **gestiona repositoris Git i codi font**, i també és compatible amb altres sistemes de control de versions. El pla gratuït inclou regles de push, aprovacions de merge requests i Code Owners.
+- **GitLab CI/CD**: **solució CI/CD integrada i adaptable** que simplifica el pipeline de desenvolupament. Auto DevOps detecta, compila, prova i desplega aplicacions amb poca configuració.
+- **GitLab Issues**: admet **epics, fulls de ruta i gestió d'incidents**. La versió del 2026 inclou classificació d'issues amb IA i seguiment automàtic de fites.
+- **GitLab Wiki**: **sistema wiki integrat** per a la documentació del projecte, amb suport per a Markdown, AsciiDoc i RDoc.
+- **GitLab Container Registry**: facilita **empaquetar i distribuir aplicacions en contenidors**. Inclou escaneig de vulnerabilitats i polítiques de neteja.
 - **GitLab Security Dashboard**: integra SAST, DAST, escaneig de contenidors i dependències i compliment de llicències al pipeline CI/CD.
 
 ### Millores de GitLab el 2026
@@ -136,7 +136,7 @@ GitLab ofereix una guia per alinear els processos amb **HIPAA, GDPR, SOC 2 i Fed
 ### Avantatges i inconvenients de GitLab
 
 **Avantatges**:
-- Plataforma DevOps completa en una sola aplicació
+- **una de les millors plataformes de repositoris de codi amb un DevOps complet**
 - Funcions CI/CD potents i flexibles
 - Pla gratuït generós, amb col·laboradors il·limitats en projectes públics i privats
 - Opció autoallotjada amb control total de les dades i la infraestructura
@@ -153,17 +153,17 @@ ______
 
 ## Bitbucket: l'oferta d'Atlassian per als repositoris de codi
 
-**Bitbucket**, un producte d'Atlassian, s'adreça als desenvolupadors i equips que volen un sistema de control de versions basat en Git. El seu punt fort és la integració amb l'ecosistema Atlassian, inclosos Jira, Confluence i Trello.
+**Bitbucket**, un producte d'Atlassian, s'adreça als desenvolupadors i equips que volen un **sistema de control de versions basat en Git**. El seu punt fort és la integració amb l'ecosistema Atlassian, inclosos Jira, Confluence i Trello.
 
 {{< youtube id="AOnMg50-ttE" >}}
 
 ### Funcions principals de Bitbucket
 
-- **Bitbucket Repositories**: repositoris Git robustos amb suport integrat per a Git LFS, que facilita gestionar fitxers grans. Inclou comprovacions de merge millorades i aprovacions obligatòries.
-- **Bitbucket Pipelines**: sistema CI/CD integrat per automatitzar els fluxos de desenvolupament. La versió del 2026 admet passos paral·lels, controls de desplegament i memòria cau millorada.
-- **Bitbucket Issues**: ofereix funcions bàsiques de seguiment de problemes. Molts equips fan servir Jira per a la gestió avançada de projectes.
-- **Bitbucket Wiki**: wiki integrada que manté accessible la documentació del projecte.
-- **Bitbucket Deployments**: simplifica els desplegaments amb taulers i seguiment d'entorns.
+- **Bitbucket Repositories**: **repositoris Git robustos** amb suport integrat per a Git LFS, que facilita gestionar fitxers grans. Inclou comprovacions de merge millorades i aprovacions obligatòries.
+- **Bitbucket Pipelines**: **sistema CI/CD integrat** per automatitzar els fluxos de desenvolupament. La versió del 2026 admet passos paral·lels, controls de desplegament i memòria cau millorada.
+- **Bitbucket Issues**: ofereix **funcions bàsiques de seguiment de problemes**. Molts equips fan servir Jira per a la gestió avançada de projectes.
+- **Bitbucket Wiki**: **wiki integrada** que manté accessible la documentació del projecte.
+- **Bitbucket Deployments**: **simplifica els desplegaments** amb taulers i seguiment d'entorns.
 
 ### Millores de Bitbucket el 2026
 

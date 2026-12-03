@@ -1,7 +1,7 @@
 ---
 title: "Prevenirea scurgerii de informații: Cele mai bune practici și strategii pentru o securitate sporită"
 date: 2023-06-19
-lastmod: 2026-11-08
+lastmod: 2026-12-03
 toc: true
 draft: false
 description: "Aflați cele mai bune practici și strategii pentru a preveni scurgerea informațiilor și pentru a proteja datele sensibile, asigurând o securitate și o protecție sporită."
@@ -81,7 +81,7 @@ Prevenirea divulgării neautorizate de informații, inclusiv a celor clasificate
 ## Referințe
 
 1. [NIST Special Publication 800-53](https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final)
-2. [SimeonOnSecurity - What Are the Different Kinds of Factors in MFA?](https://simeononsecurity.com/articles/what-are-the-diferent-kinds-of-factors-in-mfa/)
-3. [SimeonOnSecurity - How to Build and Manage an Effective Cybersecurity Awareness Training Program](https://simeononsecurity.com/articles/how-to-build-and-manage-an-effective-cybersecurity-awareness-training-program/)
-4. [SimeonOnSecurity - Understanding Tactics Used by Phishing Scammers](https://simeononsecurity.com/articles/understanding-tactics-used-by-phising-scammers/)
-5. [SimeonOnSecurity - A Beginner's Guide to Encryption for Data Protection](https://simeononsecurity.com/articles/a-beginners-guide-to-using-encryption-for-data-protection/)
+2. [SimeonOnSecurity - Care sunt diferitele tipuri de factori MFA?](https://simeononsecurity.com/articles/what-are-the-diferent-kinds-of-factors-in-mfa/)
+3. [SimeonOnSecurity - Cum să creezi și să gestionezi un program eficient de instruire privind conștientizarea securității cibernetice](https://simeononsecurity.com/articles/how-to-build-and-manage-an-effective-cybersecurity-awareness-training-program/)
+4. [SimeonOnSecurity - Înțelegerea tacticilor folosite de escrocii care practică phishingul](https://simeononsecurity.com/articles/understanding-tactics-used-by-phising-scammers/)
+5. [SimeonOnSecurity - Ghidul începătorului privind criptarea pentru protecția datelor](https://simeononsecurity.com/articles/a-beginners-guide-to-using-encryption-for-data-protection/)

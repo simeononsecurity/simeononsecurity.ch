@@ -1,7 +1,7 @@
 ---
 title: "सूचना रिसाव रोकना: सुरक्षा मजबूत करने की सर्वोत्तम विधियाँ और रणनीतियाँ"
 date: 2023-06-19
-lastmod: 2026-11-08
+lastmod: 2026-12-03
 toc: true
 draft: false
 description: "संवेदनशील डेटा की सुरक्षा और सुरक्षा व्यवस्था मजबूत करने के लिए सूचना रिसाव रोकने की सर्वोत्तम विधियाँ और रणनीतियाँ जानें।"
@@ -81,7 +81,7 @@ ______
 ## संदर्भ
 
 1. [NIST Special Publication 800-53](https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final)
-2. [SimeonOnSecurity - What Are the Different Kinds of Factors in MFA?](https://simeononsecurity.com/articles/what-are-the-diferent-kinds-of-factors-in-mfa/)
-3. [SimeonOnSecurity - How to Build and Manage an Effective Cybersecurity Awareness Training Program](https://simeononsecurity.com/articles/how-to-build-and-manage-an-effective-cybersecurity-awareness-training-program/)
-4. [SimeonOnSecurity - Understanding Tactics Used by Phishing Scammers](https://simeononsecurity.com/articles/understanding-tactics-used-by-phising-scammers/)
-5. [SimeonOnSecurity - A Beginner's Guide to Encryption for Data Protection](https://simeononsecurity.com/articles/a-beginners-guide-to-using-encryption-for-data-protection/)
+2. [SimeonOnSecurity - MFA में अलग-अलग प्रकार के कारक कौन से हैं?](https://simeononsecurity.com/articles/what-are-the-diferent-kinds-of-factors-in-mfa/)
+3. [SimeonOnSecurity - साइबर सुरक्षा जागरूकता प्रशिक्षण का प्रभावी कार्यक्रम कैसे बनाएँ और प्रबंधित करें](https://simeononsecurity.com/articles/how-to-build-and-manage-an-effective-cybersecurity-awareness-training-program/)
+4. [SimeonOnSecurity - फ़िशिंग घोटालेबाज़ों की रणनीतियाँ समझें](https://simeononsecurity.com/articles/understanding-tactics-used-by-phising-scammers/)
+5. [SimeonOnSecurity - डेटा सुरक्षा के लिए एन्क्रिप्शन: शुरुआती लोगों के लिए मार्गदर्शिका](https://simeononsecurity.com/articles/a-beginners-guide-to-using-encryption-for-data-protection/)

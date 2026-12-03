@@ -1,7 +1,7 @@
 ---
 title: "情報漏えいを防ぐ：セキュリティを高めるベストプラクティス"
 date: 2023-06-19
-lastmod: 2026-11-08
+lastmod: 2026-12-03
 toc: true
 draft: false
 description: "情報漏えいを防ぎ、機密データを守るためのベストプラクティスと戦略を紹介します。"
@@ -81,7 +81,7 @@ ______
 ## 参考資料
 
 1. [NIST Special Publication 800-53](https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final)
-2. [SimeonOnSecurity - What Are the Different Kinds of Factors in MFA?](https://simeononsecurity.com/articles/what-are-the-diferent-kinds-of-factors-in-mfa/)
-3. [SimeonOnSecurity - How to Build and Manage an Effective Cybersecurity Awareness Training Program](https://simeononsecurity.com/articles/how-to-build-and-manage-an-effective-cybersecurity-awareness-training-program/)
-4. [SimeonOnSecurity - Understanding Tactics Used by Phishing Scammers](https://simeononsecurity.com/articles/understanding-tactics-used-by-phising-scammers/)
-5. [SimeonOnSecurity - A Beginner's Guide to Encryption for Data Protection](https://simeononsecurity.com/articles/a-beginners-guide-to-using-encryption-for-data-protection/)
+2. [SimeonOnSecurity - MFAで使われるさまざまな認証要素](https://simeononsecurity.com/articles/what-are-the-diferent-kinds-of-factors-in-mfa/)
+3. [SimeonOnSecurity - 効果的なサイバーセキュリティ啓発トレーニングプログラムの作成と運営方法](https://simeononsecurity.com/articles/how-to-build-and-manage-an-effective-cybersecurity-awareness-training-program/)
+4. [SimeonOnSecurity - フィッシング詐欺師が使う手口を理解する](https://simeononsecurity.com/articles/understanding-tactics-used-by-phising-scammers/)
+5. [SimeonOnSecurity - データ保護のための暗号化入門ガイド](https://simeononsecurity.com/articles/a-beginners-guide-to-using-encryption-for-data-protection/)

@@ -1,7 +1,7 @@
 ---
 title: "Schutz vor dem Abfluss sensibler Informationen: Bewährte Praktiken und Strategien für mehr Sicherheit"
 date: 2023-06-19
-lastmod: 2026-11-08
+lastmod: 2026-12-03
 toc: true
 draft: false
 description: "Lernen Sie bewährte Praktiken und Strategien kennen, um den unbefugten Abfluss sensibler Informationen zu verhindern und Daten besser zu schützen."
@@ -81,7 +81,7 @@ Zusammenfassend lässt sich sagen, dass die Verhinderung der Weitergabe von Info
 ## Referenzen
 
 1. [NIST Special Publication 800-53](https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final)
-2. [SimeonOnSecurity - What Are the Different Kinds of Factors in MFA?](https://simeononsecurity.com/articles/what-are-the-diferent-kinds-of-factors-in-mfa/)
-3. [SimeonOnSecurity - How to Build and Manage an Effective Cybersecurity Awareness Training Program](https://simeononsecurity.com/articles/how-to-build-and-manage-an-effective-cybersecurity-awareness-training-program/)
-4. [SimeonOnSecurity - Understanding Tactics Used by Phishing Scammers](https://simeononsecurity.com/articles/understanding-tactics-used-by-phising-scammers/)
-5. [SimeonOnSecurity - A Beginner's Guide to Encryption for Data Protection](https://simeononsecurity.com/articles/a-beginners-guide-to-using-encryption-for-data-protection/)
+2. [SimeonOnSecurity - Welche verschiedenen MFA-Faktoren gibt es?](https://simeononsecurity.com/articles/what-are-the-diferent-kinds-of-factors-in-mfa/)
+3. [SimeonOnSecurity - Ein wirksames Cybersicherheits-Schulungsprogramm zur Sensibilisierung aufbauen und verwalten](https://simeononsecurity.com/articles/how-to-build-and-manage-an-effective-cybersecurity-awareness-training-program/)
+4. [SimeonOnSecurity - Die Taktiken von Phishing-Betrügern verstehen](https://simeononsecurity.com/articles/understanding-tactics-used-by-phising-scammers/)
+5. [SimeonOnSecurity - Ein Leitfaden für Anfänger zur Verschlüsselung zum Schutz von Daten](https://simeononsecurity.com/articles/a-beginners-guide-to-using-encryption-for-data-protection/)

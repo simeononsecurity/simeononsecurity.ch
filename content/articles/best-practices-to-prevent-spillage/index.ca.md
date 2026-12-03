@@ -1,7 +1,7 @@
 ---
 title: "Prevenir les filtracions d'informació: bones pràctiques i estratègies per reforçar la seguretat"
 date: 2023-06-19
-lastmod: 2026-11-08
+lastmod: 2026-12-03
 toc: true
 draft: false
 description: "Apreneu les millors pràctiques i estratègies per prevenir les filtracions d'informació i protegir les dades sensibles, amb més seguretat i protecció."
@@ -81,7 +81,7 @@ Prevenir filtracions d'informació o d'informació classificada requereix combin
 ## Referències
 
 1. [NIST Special Publication 800-53](https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final)
-2. [SimeonOnSecurity - What Are the Different Kinds of Factors in MFA?](https://simeononsecurity.com/articles/what-are-the-diferent-kinds-of-factors-in-mfa/)
-3. [SimeonOnSecurity - How to Build and Manage an Effective Cybersecurity Awareness Training Program](https://simeononsecurity.com/articles/how-to-build-and-manage-an-effective-cybersecurity-awareness-training-program/)
-4. [SimeonOnSecurity - Understanding Tactics Used by Phishing Scammers](https://simeononsecurity.com/articles/understanding-tactics-used-by-phising-scammers/)
-5. [SimeonOnSecurity - A Beginner's Guide to Encryption for Data Protection](https://simeononsecurity.com/articles/a-beginners-guide-to-using-encryption-for-data-protection/)
+2. [SimeonOnSecurity - Quins són els diferents tipus de factors d'autenticació multifactor (MFA)?](https://simeononsecurity.com/articles/what-are-the-diferent-kinds-of-factors-in-mfa/)
+3. [SimeonOnSecurity - Com crear i gestionar un programa eficaç de formació i conscienciació sobre ciberseguretat](https://simeononsecurity.com/articles/how-to-build-and-manage-an-effective-cybersecurity-awareness-training-program/)
+4. [SimeonOnSecurity - Entendre les tàctiques dels estafadors de phishing](https://simeononsecurity.com/articles/understanding-tactics-used-by-phising-scammers/)
+5. [SimeonOnSecurity - Guia per a principiants sobre el xifratge per protegir les dades](https://simeononsecurity.com/articles/a-beginners-guide-to-using-encryption-for-data-protection/)

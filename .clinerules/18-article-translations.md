@@ -101,6 +101,14 @@
   provides no validation evidence. If the checker script comes from a separate
   checkout, pass the candidate's absolute `index.en.md` path: relative paths are
   resolved against the checker's repository root, not the active workspace.
+- Run the exact-snapshot checker with the matching release configuration and
+  complete published article tree at the checker's repository root. Passing an
+  absolute candidate path only locates the candidate. A scratch or sparse
+  checker root that omits localized destination bundles suppresses copied
+  internal link-label checks. Use the full release checkout as the checker
+  context, or link its configuration and content into an isolated copy of
+  the approved checker. Confirm a known copied link label is detected on
+  the baseline before using the candidate result.
 - Read the actual manifest schema before validating it. Snapshot authors may
   name the English source hash `source_sha256`, `english_source_sha256`, or
   `source_english_sha256`; verify the declared path and hash instead of assuming
@@ -900,8 +908,9 @@
   exemption. Add an exact value only after comparing its source and target row,
   confirming it is a proper product/standard/literal, and adding a regression
   fixture. Translate generic headers such as `Total certifications`.
-  Keep `Plex Media Server` as the official product name in comparison headers.
-  Localize descriptions such as `Plex Media Server Settings`.
+  Keep exact product names such as `GitHub Enterprise Server` and
+  `Plex Media Server` in comparison tables. Localize descriptions such as
+  `GitHub Enterprise Server Settings` and `Plex Media Server Settings`.
   Catalan uses `Component` as a standalone table heading. Keep the exception
   restricted to the exact Catalan cell. Translate longer English labels such as
   `Component description`.

@@ -337,7 +337,7 @@ def yaml_sequence_values(raw: str) -> list[str]:
             quote = None
         elif quote:
             current.append(char)
-        elif char in {"'", '"'}:
+        elif char in {"'", '"'} and not "".join(current).strip():
             quote = char
             current.append(char)
         elif char == ",":
@@ -664,7 +664,9 @@ def copied_english_inline_acronym_expansions(
             visible = visible_text(paragraph, include_link_labels=False)
             for match in pattern.finditer(visible):
                 expansion = normalize(match.group("expansion"))
-                if len(expansion.split()) >= 2:
+                if len(expansion.split()) >= 2 and any(
+                    char.isalpha() for char in expansion
+                ):
                     pairs.add((normalize(match.group("key")), expansion))
         return pairs
 
@@ -1832,6 +1834,7 @@ TABLE_FIXED_NAMES = {
     "azure",
     "server 2019",
     "defender for cloud",
+    "github enterprise server",
     "plex media server",
     "pci dss level 1",
     "sql database database for mysql postgresql",
