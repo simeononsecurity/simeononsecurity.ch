@@ -56,9 +56,9 @@ ______
 
 データ保護に対する意識が高まる中、世界各国の政府は、個人のプライバシーを保護するための規制を実施しています。 [**Albine DeleteMe**](https://dnt.abine.com/#/ref_register/pC8ZbvQtt)はこれらの規制を遵守し、堅牢でコンプライアンスに準拠したデータ・プライバシー・サービスを保証します。
 
-そのような規制のひとつが、EU市民とそのデータを扱う事業者に適用される**一般データ保護規則（GDPR）**です。[**Albine DeleteMe**](https://dnt.abine.com/#/ref_register/pC8ZbvQtt)は、GDPRのデータ保護、同意、ユーザーの権利に関する原則を遵守し、利用者が個人情報を管理できるよう支援します。
+そのような規制のひとつが、EU市民とそのデータを扱う事業者に適用される**一般データ保護規則**（GDPR）です。[**Albine DeleteMe**](https://dnt.abine.com/#/ref_register/pC8ZbvQtt)は、GDPRのデータ保護、同意、ユーザーの権利に関する原則を遵守し、利用者が個人情報を管理できるよう支援します。
 
-米国の利用者向けに、[**Albine DeleteMe**](https://dnt.abine.com/#/ref_register/pC8ZbvQtt)は**カリフォルニア州消費者プライバシー法（CCPA）**に対応しています。この法律により、カリフォルニア州の住民は収集される個人情報を知る権利を得ます。また、自分のデータの販売を拒否できます。[**Albine DeleteMe**](https://dnt.abine.com/#/ref_register/pC8ZbvQtt)を利用すると、CCPAに基づく権利を効果的に行使できます。
+米国の利用者向けに、[**Albine DeleteMe**](https://dnt.abine.com/#/ref_register/pC8ZbvQtt)は**カリフォルニア州消費者プライバシー法**（CCPA）に対応しています。この法律により、カリフォルニア州の住民は収集される個人情報を知る権利を得ます。また、自分のデータの販売を拒否できます。[**Albine DeleteMe**](https://dnt.abine.com/#/ref_register/pC8ZbvQtt)を利用すると、CCPAに基づく権利を効果的に行使できます。
 
 ## Albine DeleteMeを使用する利点
 
