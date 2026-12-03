@@ -1,7 +1,7 @@
 ---
 title: "Proteção da privacidade: a CCPA e os seus direitos"
 date: 2023-11-08
-lastmod: 2026-11-09
+lastmod: 2026-12-03
 toc: true
 draft: false
 description: "Conheça a California Consumer Privacy Act (CCPA) e saiba como a lei ajuda os consumidores a controlar a privacidade dos seus dados."
@@ -38,7 +38,7 @@ Os direitos previstos na CCPA representam uma mudança significativa na privacid
 
 ## **Como funciona a CCPA?**
 
-A **California Consumer Privacy Act (CCPA)** estabelece um quadro abrangente com um âmbito definido. Aplica-se sobretudo a entidades com fins lucrativos que cumpram critérios específicos. Estes incluem receitas brutas anuais superiores a 25 milhões de dólares, a recolha de dados pessoais de pelo menos 50.000 consumidores, agregados familiares ou dispositivos, ou a obtenção de pelo menos metade das receitas anuais através da venda de informações pessoais dos consumidores.
+A **California Consumer Privacy Act (CCPA)** estabelece um quadro abrangente com um âmbito definido. Aplica-se sobretudo a **entidades com fins lucrativos** que cumpram critérios específicos. Estes incluem receitas brutas anuais superiores a 25 milhões de dólares, a recolha de dados pessoais de pelo menos 50.000 consumidores, agregados familiares ou dispositivos, ou a obtenção de pelo menos metade das receitas anuais através da venda de informações pessoais dos consumidores.
 
 ### **Categorias de dados e conformidade**
 

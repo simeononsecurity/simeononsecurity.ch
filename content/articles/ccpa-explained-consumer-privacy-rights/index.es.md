@@ -1,7 +1,7 @@
 ---
 title: "Proteger la privacidad: la CCPA y tus derechos"
 date: 2023-11-08
-lastmod: 2026-11-09
+lastmod: 2026-12-03
 toc: true
 draft: false
 description: "Conoce la California Consumer Privacy Act (CCPA) y cómo ayuda a los consumidores a controlar la privacidad de sus datos."
@@ -58,6 +58,8 @@ Las empresas sujetas a la CCPA deben adoptar varias medidas importantes para aju
 
 Con estos pasos concretos, la CCPA orienta a las empresas hacia un futuro en el que coinciden la privacidad de datos y los derechos del consumidor, y los usuarios tienen más poder en las interacciones digitales.
 
+______
+
 ## **Impacto de la CCPA y lo que vino después**
 
 La **California Consumer Privacy Act (CCPA)** ha transformado la evolución de la privacidad de datos en Estados Unidos y en el mundo. Su importancia supera la legislación y ha impulsado nuevos marcos de protección de datos. Otras jurisdicciones siguieron el ejemplo con leyes similares, como la Virginia Consumer Data Protection Act (VCDPA) y la Colorado Privacy Act. También ha impulsado conversaciones sobre una posible ley federal de privacidad de datos que establezca un marco coherente para todo el país.
@@ -71,6 +73,8 @@ La influencia de la CCPA ha cambiado las prácticas empresariales y ha impulsado
 ## Conclusión
 
 En una economía digital impulsada por los datos, la **California Consumer Privacy Act (CCPA)** es un avance importante para proteger los derechos individuales y devolver a las personas el control de su información personal. La ley establece un alto estándar de privacidad, ha transformado la forma de operar de las empresas y ha iniciado un diálogo mundial sobre la importancia de proteger los datos personales.
+
+______
 
 ### Referencias
 

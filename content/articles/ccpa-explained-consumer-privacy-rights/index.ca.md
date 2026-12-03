@@ -1,7 +1,7 @@
 ---
 title: "Protegir la privadesa: la CCPA i els teus drets"
 date: 2023-11-08
-lastmod: 2026-11-09
+lastmod: 2026-12-03
 toc: true
 draft: false
 description: "Coneix la California Consumer Privacy Act (CCPA) i com ajuda els consumidors a controlar la privadesa de les seves dades."
@@ -38,7 +38,7 @@ Els drets de la CCPA representen un canvi important en la privadesa de les dades
 
 ## **Com funciona la CCPA?**
 
-La **California Consumer Privacy Act (CCPA)** estableix un marc ampli amb un àmbit d'aplicació concret. S'adreça sobretot a empreses amb ànim de lucre que compleixen uns criteris determinats. Aquests criteris inclouen uns ingressos bruts anuals superiors als 25 milions de dòlars, la recollida de dades personals d'almenys 50.000 consumidors, llars o dispositius, o l'obtenció d'almenys la meitat dels ingressos anuals amb la venda d'informació personal dels consumidors.
+La **California Consumer Privacy Act (CCPA)** estableix un marc ampli amb un àmbit d'aplicació concret. S'adreça sobretot a **empreses amb ànim de lucre** que compleixen uns criteris determinats. Aquests criteris inclouen uns ingressos bruts anuals superiors als 25 milions de dòlars, la recollida de dades personals d'almenys 50.000 consumidors, llars o dispositius, o l'obtenció d'almenys la meitat dels ingressos anuals amb la venda d'informació personal dels consumidors.
 
 ### **Categories de dades i compliment**
 
