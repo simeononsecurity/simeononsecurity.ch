@@ -48,7 +48,7 @@ tags:
 cover: /img/cover/virtualization-server-comparison.webp
 coverAlt: VMware ESXi、Citrix XenServer、Hyper-Vの選択肢を象徴するコンピューターサーバータワー、クラウド、ツールボックス。
 coverCaption: 賢く選ぼう：あなたの仮想化成功はここから始まる。
-lastmod: 2026-11-29
+lastmod: 2026-12-02
 ---
 
 **VMware ESXi と Citrix XenServer、Hyper-V、Proxmox、XCP-NG の比較**
@@ -61,7 +61,7 @@ lastmod: 2026-11-29
 
 ### **VMware ESXi**
 
-**VMware ESXi**は[VMware](https://www.vmware.com/products/esxi.html)によって開発された卓越した仮想化プラットフォームで、その安定したパフォーマンスと豊富な機能で高く評価されています。エンタープライズ環境で知られ、スムーズなライブVM移行を実現する革新的な**vMotion**、リソース最適化のための**Distributed Resource Scheduler (DRS)**、重要環境での障害耐性を保証する**High Availability (HA)**など、多彩な機能を備えています。
+**VMware ESXi**は[VMware](https://www.vmware.com/products/esxi.html)によって開発された卓越した仮想化プラットフォームで、その安定したパフォーマンスと豊富な機能で高く評価されています。エンタープライズ環境で知られ、スムーズなライブVM移行を実現する革新的な**vMotion**、リソース最適化のための**Distributed Resource Scheduler (DRS)**、重要環境での障害耐性を保証する**High Availability** (HA)など、多彩な機能を備えています。
 
 {{< youtube id="B_H3TJlbEiw" >}}
 
