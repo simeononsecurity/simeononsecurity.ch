@@ -8,6 +8,7 @@ tags: ["autentificare multifactor", "securitate online", "securitatea parolei", 
 cover: "/img/cover/A_cartoon_person_standing_in_front_of_a_computer.webp"
 coverAlt: "O persoană din desene animate care stă în fața unui computer, cu un simbol de lacăt deasupra capului și diferite tipuri de factori de autentificare, cum ar fi o cheie, un telefon, o amprentă etc., plutind în jurul lor"
 coverCaption: ""
+lastmod: 2026-12-03
 ---
 
 Odată cu creșterea încălcărilor de securitate online, a devenit necesar să se utilizeze mai mult decât o parolă pentru a securiza accesul la informațiile sensibile. Aici intervine **autentificarea cu mai mulți factori**, care oferă un nivel suplimentar de securitate, solicitând utilizatorilor să furnizeze doi sau mai mulți factori de autentificare pentru a avea acces la conturile lor.
@@ -66,13 +67,13 @@ Iată avantajele și dezavantajele fiecărui tip de autentificare multi-factor (
 
 ### Cea mai bună metodă de autentificare cu mai mulți factori pentru securitate
 
-În timp ce toate tipurile de autentificare cu mai mulți factori oferă o securitate mai bună decât utilizarea doar a unei parole, unele metode sunt mai sigure decât altele. Autentificare bazată pe hardware, cum ar fi utilizarea unui token fizic precum [Yubico's YubiKey](https://amzn.to/3kPk1wy) or the [OnlyKey](https://amzn.to/3Zi5SXM) sunt considerate cele mai sigure deoarece necesită posesia fizică a jetonului, generează un cod unic pentru fiecare încercare de conectare și nu sunt susceptibile la atacuri de phishing sau hacking.
+Deși toate tipurile de autentificare cu mai mulți factori oferă o securitate mai bună decât folosirea unei singure parole, unele metode sunt mai sigure decât altele. Metodele de autentificare hardware care folosesc un token fizic, precum [Yubico's YubiKey](https://amzn.to/3kPk1wy) sau [OnlyKey](https://amzn.to/3Zi5SXM), sunt considerate cele mai sigure deoarece necesită deținerea fizică a tokenului, generează un cod unic pentru fiecare încercare de conectare și nu sunt vulnerabile la atacuri de phishing sau hacking.
 
 Autentificarea pe bază de SMS și autentificarea pe bază de e-mail sunt considerate cele mai puțin sigure metode, deoarece sunt vulnerabile la interceptare și falsificare.
 
 ### O metodă bună de compromis între securitate și ușurință în utilizare
 
-Generarea de token 2FA bazată pe software este un compromis bun între ușurința în utilizare și securitate. În loc să se bazeze pe jetoane hardware fizice, jetoanele 2FA bazate pe software sunt generate de o aplicație pe smartphone-ul sau computerul utilizatorului.
+**Generarea de token 2FA bazată pe software** este un compromis bun între ușurința în utilizare și securitate. În loc să se bazeze pe jetoane hardware fizice, jetoanele 2FA bazate pe software sunt generate de o aplicație pe smartphone-ul sau computerul utilizatorului.
 
 Aceste aplicații generează de obicei un cod unic pentru fiecare încercare de conectare, oferind un nivel suplimentar de securitate, dincolo de o parolă. Acest tip de 2FA este mai sigur decât autentificarea pe bază de SMS și autentificarea pe bază de e-mail, care sunt vulnerabile la interceptare și falsificare.
 
@@ -95,23 +96,33 @@ ______
 
 ## Merită folosirea a mai mult de doi factori?
 
-Decizia de a utiliza mai mult de doi factori în autentificarea cu mai mulți factori depinde în cele din urmă de nivelul de securitate necesar pentru cont. Pentru majoritatea conturilor, autentificarea cu doi factori este suficientă. Cu toate acestea, pentru conturile extrem de sensibile, cum ar fi cele care conțin informații financiare sau medicale, utilizarea a mai mult de doi factori, cum ar fi o combinație între ceva ce cunoașteți, ceva ce aveți și ceva ce sunteți, poate oferi un nivel suplimentar de securitate.
+Decizia de a utiliza mai mult de doi factori în autentificarea cu mai mulți factori depinde în cele din urmă de nivelul de securitate necesar pentru cont. Pentru majoritatea conturilor, autentificarea cu doi factori este suficientă. Cu toate acestea, pentru conturile extrem de sensibile, cum ar fi cele care conțin informații financiare sau medicale, **utilizarea a mai mult de doi factori**, cum ar fi o combinație între ceva ce cunoașteți, ceva ce aveți și ceva ce sunteți, poate oferi un nivel suplimentar de securitate.
 
 ______
 
+Pentru majoritatea conturilor, **autentificarea cu doi factori** este suficientă. Servicii precum [Google](https://www.google.com/landing/2step/) și [Microsoft](https://www.microsoft.com/en-us/account/security/) oferă opțiuni pentru activarea acesteia.
+
+Pentru conturile foarte sensibile se pot combina mai mulți factori. Servicii precum [Authy](https://authy.com/) și [Okta](https://www.okta.com/) oferă **soluții MFA** care acceptă mai mulți factori.
+
 ## Probleme cu jetoanele hardware
 
-În timp ce autentificarea bazată pe hardware este considerată cea mai sigură metodă de autentificare cu mai mulți factori, există probleme cu utilizarea token-urilor hardware. Pentru a asigura securitatea maximă, ar trebui să utilizați un singur token hardware pentru toate conturile dvs. și să îl păstrați într-o locație sigură despre care doar puțini oameni îl cunosc. În plus, dacă vă îmbolnăviți grav sau decedați, este posibil ca cei dragi să nu vă poată accesa conturile dacă aveți un singur token hardware.
+În timp ce autentificarea bazată pe hardware este considerată cea mai sigură metodă de autentificare cu mai mulți factori, există probleme cu utilizarea token-urilor hardware. Pentru a asigura securitatea maximă, ar trebui să utilizați **un singur token hardware** pentru toate conturile dvs. și să îl păstrați într-o locație sigură despre care doar puțini oameni îl cunosc. În plus, dacă vă îmbolnăviți grav sau decedați, este posibil ca cei dragi să nu vă poată accesa conturile dacă aveți un singur token hardware.
 
-Ca rezervă, se recomandă să utilizați o metodă de autentificare secundară, cum ar fi o aplicație de autentificare bazată pe software, pentru a vă asigura că vă puteți accesa conturile dacă pierdeți sau pierdeți simbolul hardware. Cu toate acestea, acest lucru nu este recomandabil în toate situațiile. Și depinde de tine să iei decizia asupra a ceea ce este o prioritate. Securitate sau conviețuire.
+Ca metodă de rezervă, este recomandat să utilizați o metodă secundară de autentificare, cum ar fi **o aplicație de autentificare software**, pentru a vă putea accesa conturile dacă pierdeți sau rătăciți tokenul hardware. Totuși, aceasta nu este recomandată în toate situațiile. Dumneavoastră decideți ce are prioritate: securitatea sau comoditatea.
+
+Companii precum [Yubico](https://www.yubico.com/products/yubikey-hardware/) și [RSA Security](https://www.rsa.com/multi-factor-authentication/what-is-mfa/) oferă tokenuri hardware pentru autentificare sigură.
+
+Ca metodă de rezervă, [Google Authenticator](https://www.google.com/landing/2step/) sau [Authy](https://authy.com/) oferă o altă cale de acces dacă pierdeți tokenul hardware.
+
+Aplicații precum [Google Authenticator](https://www.google.com/landing/2step/) și [Authy](https://authy.com/) generează coduri unice la fiecare autentificare. Tokenurile software sunt mai ușor de salvat și transferat pe un dispozitiv nou.
 
 ## Concluzie
 
 În lumea digitală de astăzi, nevoia de măsuri solide de securitate online a devenit mai importantă decât oricând. Autentificarea cu mai mulți factori este o componentă critică a securității online, oferind un nivel suplimentar de protecție care face mult mai dificil pentru atacatori să obțină acces neautorizat la informații sensibile.
 
-Cerând utilizatorilor să furnizeze mai mulți factori de autentificare, cum ar fi ceva pe care îl cunosc, ceva pe care îl au sau ceva ce sunt, MFA ajută la prevenirea metodelor obișnuite de atac, cum ar fi phishingul, atacurile cu forță brută și ghicirea parolelor. În timp ce autentificarea bazată pe hardware este considerată cea mai sigură metodă, tokenurile 2FA bazate pe software oferă un echilibru bun între securitate și ușurință în utilizare.
+Cerând utilizatorilor să furnizeze mai mulți factori de autentificare, cum ar fi **ceva pe care îl cunosc**, **ceva pe care îl au** sau **ceva ce sunt**, MFA ajută la prevenirea metodelor obișnuite de atac, cum ar fi phishingul, atacurile cu forță brută și ghicirea parolelor. În timp ce autentificarea bazată pe hardware este considerată cea mai sigură metodă, tokenurile 2FA bazate pe software oferă **un echilibru bun între securitate și ușurință în utilizare**.
 
-În cele din urmă, decizia de a utiliza mai mult de doi factori în MFA depinde de nivelul de securitate necesar pentru cont. Pentru majoritatea conturilor, autentificarea cu doi factori este suficientă, dar pentru conturile extrem de sensibile, utilizarea a mai mult de doi factori poate oferi un nivel suplimentar de securitate.
+În cele din urmă, decizia de a utiliza mai mult de doi factori în MFA depinde de nivelul de securitate necesar pentru cont. Pentru majoritatea conturilor, **autentificarea cu doi factori** este suficientă, dar pentru **conturile extrem de sensibile**, utilizarea a mai mult de doi factori poate oferi un nivel suplimentar de securitate.
 
 În concluzie, implementarea autentificării multifactoriale este un pas important în securizarea conturilor dvs. online și protejarea informațiilor sensibile împotriva amenințărilor cibernetice.
 

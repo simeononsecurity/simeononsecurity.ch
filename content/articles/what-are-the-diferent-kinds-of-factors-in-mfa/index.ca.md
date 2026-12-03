@@ -8,6 +8,7 @@ tags: ["autenticació multifactor", "seguretat en línia", "seguretat de contras
 cover: "/img/cover/A_cartoon_person_standing_in_front_of_a_computer.webp"
 coverAlt: "Una persona de dibuixos animats davant d'un ordinador, amb un símbol de pany a sobre del seu cap i diferents tipus de factors d'autenticació, com ara una clau, un telèfon, una empremta digital, etc., flotant al seu voltant"
 coverCaption: ""
+lastmod: 2026-12-03
 ---
 
 Amb l'augment de les infraccions de seguretat en línia, s'ha fet necessari utilitzar més que una contrasenya per assegurar l'accés a la informació sensible. Aquí és on entra l'**autenticació multifactor**, que proporciona una capa addicional de seguretat en requerir als usuaris que proporcionin dos o més factors d'autenticació per accedir als seus comptes.
@@ -50,7 +51,7 @@ Aquests són els avantatges i els contres de cada tipus d'autenticació multifac
   
   - Contres: es pot veure afectat pels canvis en l'aparença de l'usuari, pot ser difícil d'implementar per a grans grups d'usuaris i es pot veure com a invasiu.
 
-- ** En algun lloc ets:**
+- **On et trobes:**
 
   - Avantatges: pot proporcionar un context addicional per a l'autenticació, com ara assegurar-se que l'usuari es troba a la ubicació geogràfica correcta.
   
@@ -66,13 +67,13 @@ Si bé l'autenticació basada en maquinari, com l'ús d'un testimoni físic com 
 
 ### Millor mètode d'autenticació multifactor per a la seguretat
 
-Tot i que tots els tipus d'autenticació multifactor ofereixen una millor seguretat que utilitzar només una contrasenya, alguns mètodes són més segurs que d'altres. Autenticació basada en maquinari, com ara l'ús d'un testimoni físic com el [Yubico's YubiKey](https://amzn.to/3kPk1wy) or the [OnlyKey](https://amzn.to/3Zi5SXM) es consideren els més segurs, ja que requereixen la possessió física del testimoni, generen un codi únic per a cada intent d'inici de sessió i no són susceptibles a atacs de phishing o pirateria informàtica.
+Tot i que tots els tipus d'autenticació multifactor ofereixen més seguretat que l'ús d'una contrasenya, alguns mètodes són més segurs que d'altres. Els mètodes d'autenticació basats en maquinari que fan servir un testimoni físic, com ara [Yubico's YubiKey](https://amzn.to/3kPk1wy) o [OnlyKey](https://amzn.to/3Zi5SXM), es consideren els més segurs perquè requereixen tenir físicament el testimoni, generen un codi únic per a cada inici de sessió i no són vulnerables al phishing ni als atacs de pirateria informàtica.
 
 L'autenticació basada en SMS i l'autenticació basada en correu electrònic es consideren els mètodes menys segurs, ja que són vulnerables a la intercepció i la falsificació.
 
 ### Un bon mètode de compromís entre la seguretat i la facilitat d'ús
 
-La generació de testimonis 2FA basada en programari és un bon compromís entre la facilitat d'ús i la seguretat. En lloc de confiar en fitxes de maquinari físic, els testimonis 2FA basats en programari es generen mitjançant una aplicació al telèfon intel·ligent o a l'ordinador de l'usuari.
+**La generació de testimonis 2FA basada en programari** és un bon compromís entre la facilitat d'ús i la seguretat. En lloc de confiar en fitxes de maquinari físic, els testimonis 2FA basats en programari es generen mitjançant una aplicació al telèfon intel·ligent o a l'ordinador de l'usuari.
 
 Aquestes aplicacions solen generar un codi únic per a cada intent d'inici de sessió, proporcionant una capa addicional de seguretat més enllà d'una contrasenya. Aquest tipus de 2FA és més segur que l'autenticació basada en SMS i l'autenticació basada en correu electrònic, que són vulnerables a la intercepció i la falsificació.
 
@@ -95,23 +96,33 @@ ______
 
 ## Val la pena utilitzar més de dos factors?
 
-La decisió d'utilitzar més de dos factors en l'autenticació multifactorial depèn en última instància del nivell de seguretat necessari per al compte. Per a la majoria de comptes, l'autenticació de dos factors és suficient. Tanmateix, per als comptes molt sensibles, com els que contenen informació financera o mèdica, l'ús de més de dos factors, com ara una combinació d'alguna cosa que coneixeu, quelcom que teniu i quelcom que sou, pot proporcionar una capa addicional de seguretat.
+La decisió d'**utilitzar més de dos factors** en l'autenticació multifactorial depèn en última instància del nivell de seguretat necessari per al compte. Per a la majoria de comptes, l'autenticació de dos factors és suficient. Tanmateix, per als comptes molt sensibles, com els que contenen informació financera o mèdica, l'ús de més de dos factors, com ara una combinació d'alguna cosa que coneixeu, quelcom que teniu i quelcom que sou, pot proporcionar una capa addicional de seguretat.
 
 ______
 
+Per a la majoria de comptes, **l’autenticació de dos factors** és suficient. Serveis com [Google](https://www.google.com/landing/2step/) i [Microsoft](https://www.microsoft.com/en-us/account/security/) ofereixen opcions per activar-la.
+
+En comptes d’alta sensibilitat, es poden combinar diversos factors. [Authy](https://authy.com/) i [Okta](https://www.okta.com/) ofereixen **solucions MFA compatibles amb diversos factors**.
+
 ## Problemes amb fitxes de maquinari
 
-Tot i que l'autenticació basada en maquinari es considera el mètode més segur d'autenticació multifactor, hi ha problemes amb l'ús de fitxes de maquinari. Per garantir la màxima seguretat, només hauríeu d'utilitzar un testimoni de maquinari per a tots els vostres comptes i mantenir-lo en una ubicació segura que només coneixen poques persones. A més, si alguna vegada et poses greument malalt o mors, és possible que els teus éssers estimats no puguin accedir als teus comptes si només tens un testimoni de maquinari.
+Tot i que l'autenticació basada en maquinari es considera el mètode més segur d'autenticació multifactor, hi ha problemes amb l'ús de fitxes de maquinari. Per garantir la màxima seguretat, **només hauríeu d'utilitzar un testimoni de maquinari** per a tots els vostres comptes i mantenir-lo en una ubicació segura que només coneixen poques persones. A més, si alguna vegada et poses greument malalt o mors, és possible que els teus éssers estimats no puguin accedir als teus comptes si només tens un testimoni de maquinari.
 
-Com a còpia de seguretat, es recomana que utilitzeu un mètode d'autenticació secundari, com ara una aplicació d'autenticació basada en programari, per assegurar-vos que podeu accedir als vostres comptes si perdeu o perdeu el testimoni de maquinari. No obstant això, això no és aconsellable en totes les situacions. I depèn de vosaltres decidir què és una prioritat. Seguretat o convivència.
+Com a còpia de seguretat, és recomanable utilitzar un mètode d'autenticació secundari, com ara **una aplicació d'autenticació basada en programari**, per poder accedir als comptes si perdeu o extravieu el testimoni de maquinari. Tot i això, no és recomanable en totes les situacions. La prioritat, seguretat o comoditat, la decidiu vosaltres.
+
+Empreses com [Yubico](https://www.yubico.com/products/yubikey-hardware/) i [RSA Security](https://www.rsa.com/multi-factor-authentication/what-is-mfa/) ofereixen tokens de maquinari per a l’autenticació segura.
+
+Com a còpia de seguretat, [Google Authenticator](https://www.google.com/landing/2step/) o [Authy](https://authy.com/) ofereixen una altra manera d’accedir als comptes si es perd el token.
+
+Les aplicacions com [Google Authenticator](https://www.google.com/landing/2step/) o [Authy](https://authy.com/) generen codis únics per a cada inici de sessió i faciliten les còpies de seguretat i el trasllat a un dispositiu nou.
 
 ## Conclusió
 
 En el món digital actual, la necessitat de mesures de seguretat en línia sòlides ha esdevingut més important que mai. L'autenticació multifactor és un component crític de la seguretat en línia, ja que proporciona una capa addicional de protecció que fa que sigui molt més difícil que els atacants tinguin accés no autoritzat a informació sensible.
 
-En exigir als usuaris que proporcionin diversos factors d'autenticació, com ara alguna cosa que saben, alguna cosa que tenen o alguna cosa que són, l'MFA ajuda a prevenir mètodes d'atac habituals, com ara la pesca, els atacs de força bruta i l'endevinació de contrasenyes. Tot i que l'autenticació basada en maquinari es considera el mètode més segur, els testimonis 2FA basats en programari ofereixen un bon equilibri entre seguretat i facilitat d'ús.
+En exigir als usuaris que proporcionin diversos factors d'autenticació, com ara **alguna cosa que saben**, **alguna cosa que tenen** o **alguna cosa que són**, l'MFA ajuda a prevenir mètodes d'atac habituals, com ara la pesca, els atacs de força bruta i l'endevinació de contrasenyes. Tot i que l'autenticació basada en maquinari es considera el mètode més segur, els testimonis 2FA basats en programari ofereixen **un bon equilibri entre seguretat i facilitat d'ús**.
 
-En definitiva, la decisió d'utilitzar més de dos factors a MFA depèn del nivell de seguretat necessari per al compte. Per a la majoria de comptes, l'autenticació de dos factors és suficient, però per als comptes molt sensibles, l'ús de més de dos factors pot proporcionar una capa addicional de seguretat.
+En definitiva, la decisió d'utilitzar més de dos factors a MFA depèn del nivell de seguretat necessari per al compte. Per a la majoria de comptes, **l'autenticació de dos factors** és suficient, però per als **comptes molt sensibles**, l'ús de més de dos factors pot proporcionar una capa addicional de seguretat.
 
 En conclusió, la implementació de l'autenticació multifactorial és un pas important per protegir els vostres comptes en línia i protegir la informació sensible de les amenaces cibernètiques.
 
