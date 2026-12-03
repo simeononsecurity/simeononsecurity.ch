@@ -516,6 +516,20 @@ class FencedProseTests(unittest.TestCase):
             (["https: hypertext transfer protocol secure"], []),
         )
 
+    def test_inline_acronym_screen_ignores_numeric_parentheticals(self):
+        source = (
+            "The service is secured with ECS (9.9.9.11).\n\n"
+            "The connection uses HTTPS (hypertext transfer protocol secure)."
+        )
+        target = (
+            "Le service est sécurisé avec ECS (9.9.9.11).\n\n"
+            "La connexion utilise HTTPS (hypertext transfer protocol secure)."
+        )
+        self.assertEqual(
+            copied_english_inline_acronym_expansions(source, target, "fr"),
+            (["https: hypertext transfer protocol secure"], []),
+        )
+
     def test_inline_acronym_screen_ignores_glossary_and_translated_expansions(self):
         entry = "- **HTTPS**: Hypertext Transfer Protocol Secure\n"
         self.assertEqual(
@@ -1184,13 +1198,15 @@ class FencedProseTests(unittest.TestCase):
         performance = "| Performance |\n| --- |\n"
         self.assertEqual(copied_english_table_cells(performance, performance, "fr"), [])
 
-    def test_plex_table_name_does_not_exempt_copied_descriptions(self):
-        source = "| Feature | Plex Media Server | Plex Media Server Settings |\n| --- | --- | --- |\n"
-        target = source.replace("Feature", "Funktion")
-        self.assertEqual(
-            copied_english_table_cells(source, target, "de"),
-            ["table 1, row 1, cell 3: plex media server settings"],
-        )
+    def test_fixed_table_names_do_not_exempt_copied_descriptions(self):
+        for product in ("Plex Media Server", "GitHub Enterprise Server"):
+            with self.subTest(product=product):
+                source = f"| Feature | {product} | {product} Settings |\n| --- | --- | --- |\n"
+                target = source.replace("Feature", "Funktion")
+                self.assertEqual(
+                    copied_english_table_cells(source, target, "de"),
+                    [f"table 1, row 1, cell 3: {product.lower()} settings"],
+                )
 
     def test_french_description_header_does_not_exempt_copied_phrases(self):
         table = "| Description | Service Description |\n| --- | --- |\n"
@@ -1938,6 +1954,13 @@ class FencedProseTests(unittest.TestCase):
         self.assertEqual(
             yaml_front_matter_lists(header, "genre"),
             ["Digital Safety", "Online Security"],
+        )
+
+    def test_parses_plain_flow_taxonomy_items_containing_quotes(self):
+        header = 'genre: [Technology", "Network Storage", "Storage, local", reader\'s guide]'
+        self.assertEqual(
+            yaml_front_matter_lists(header, "genre"),
+            ['Technology"', "Network Storage", "Storage, local", "reader's guide"],
         )
 
     def test_flags_identical_taxonomy_values_including_single_words(self):

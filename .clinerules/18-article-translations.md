@@ -900,8 +900,9 @@
   exemption. Add an exact value only after comparing its source and target row,
   confirming it is a proper product/standard/literal, and adding a regression
   fixture. Translate generic headers such as `Total certifications`.
-  Keep `Plex Media Server` as the official product name in comparison headers.
-  Localize descriptions such as `Plex Media Server Settings`.
+  Keep exact product names such as `GitHub Enterprise Server` and
+  `Plex Media Server` in comparison tables. Localize descriptions such as
+  `GitHub Enterprise Server Settings` and `Plex Media Server Settings`.
   Catalan uses `Component` as a standalone table heading. Keep the exception
   restricted to the exact Catalan cell. Translate longer English labels such as
   `Component description`.
