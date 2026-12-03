@@ -1,7 +1,7 @@
 ---
-title: "NextDNS vs AdGuard vs Quad9 vs Cloudflare: DNS nel 2026"
+title: "NextDNS contro AdGuard DNS, Quad9, Cloudflare DNS e Pi-hole: confronto definitivo sulla sicurezza DNS nel 2026"
 date: 2023-08-30
-lastmod: 2026-11-15
+lastmod: 2026-12-03
 toc: true
 draft: false
 description: "Confronto 2026 tra NextDNS, AdGuard DNS, Quad9, Cloudflare DNS e Pi-hole per sicurezza, privacy e prestazioni."
@@ -12,7 +12,7 @@ coverAlt: "Immagine simbolica di un nome di dominio protetto da uno scudo contro
 coverCaption: "Resta al sicuro e protetto"
 ---
 
-**NextDNS vs AdGuard DNS vs Quad9 vs Cloudflare DNS vs Pi-hole: il confronto completo del 2026**
+**NextDNS contro AdGuard DNS, Quad9, Cloudflare DNS e Pi-hole: il confronto definitivo sulla sicurezza DNS nel 2026**
 
 ## Introduzione
 
@@ -105,7 +105,7 @@ ______
 - **Blocco dei malware in tempo reale**: blocca automaticamente domini associati a malware, phishing e server C&C di botnet.
 - **Convalida DNSSEC**: il controllo integrato protegge l'integrità DNS.
 - **Policy senza log degli IP**: non registra informazioni personali identificabili e rispetta le norme sulla privacy svizzere e UE.
-- **Privacy ECS (EDNS Client Subnet)**: non invia ai server autorevoli le informazioni sulla subnet del client.
+- **Privacy ECS (sottorete client EDNS)**: non invia ai server autorevoli le informazioni sulla subnet del client.
 - **Più varianti del servizio**: standard (9.9.9.9), sicura con ECS (9.9.9.11), non sicura (9.9.9.10).
 - **Rete Anycast**: oltre 150 sedi server nel mondo.
 
@@ -164,7 +164,7 @@ ______
 
 ## Pi-hole: la soluzione DNS self-hosted completa
 
-[**Pi-hole**](https://pi-hole.net) è un DNS sinkhole self-hosted che blocca annunci e tracker nell'intera rete. Nel 2026 resta un riferimento per chi vuole controllare completamente il proprio DNS.
+[**Pi-hole**](https://pi-hole.net) si distingue come un filtro DNS auto-ospitato che blocca annunci e tracker in tutta la rete. Nel 2026 resta un punto di riferimento per chi vuole controllare completamente il proprio DNS.
 
 {{< youtube id="KBXTnrD_Zs4" >}}
 
@@ -178,7 +178,7 @@ ______
 - **Interfaccia web**: dashboard semplice per monitoraggio e configurazione.
 - **Accesso API**: controllo programmatico per automazioni e integrazioni.
 - **Supporto regex**: filtraggio avanzato con espressioni regolari.
-- **Più DNS upstream**: inoltra le query a qualsiasi resolver, per esempio Cloudflare o Quad9.
+- **Più server DNS a cui inoltrare le richieste**: puoi inoltrarle a qualsiasi resolver, per esempio Cloudflare o Quad9.
 
 ### Vantaggi di Pi-hole
 
@@ -217,7 +217,7 @@ Le prestazioni contano per i resolver DNS. Nel 2026 tutti e cinque i servizi ris
 | **Quad9** | 13.1ms | 24ms | 150+ |
 | **Pi-hole** | Variabile* | Variabile* | N/D |
 
-*Le prestazioni di Pi-hole dipendono dal DNS upstream e dall'hardware.
+*Le prestazioni di Pi-hole dipendono dai server DNS a cui vengono inoltrate le richieste e dall'hardware.
 
 ### Qual è il più veloce? Il verdetto del 2026
 
@@ -373,7 +373,7 @@ Prima di cambiare router o dispositivo, annota resolver corrente, impostazioni D
 - DNS-over-HTTPS o DNS-over-TLS da ogni tipo di client.
 - Nomi locali usati da stampanti, storage e domotica.
 - Pagine di blocco e falsi positivi sui siti di lavoro e banca.
-- Comportamento durante un'interruzione del resolver upstream.
+- Comportamento in caso di indisponibilità del resolver DNS a monte.
 - Se le reti guest e IoT ricevono la policy prevista.
 
 Per le impostazioni specifiche, consulta la [documentazione Quad9](https://docs.quad9.net/), la [documentazione Cloudflare 1.1.1.1](https://developers.cloudflare.com/1.1.1.1/), la [guida di configurazione AdGuard DNS](https://adguard-dns.io/public-dns.html) e la [documentazione Pi-hole](https://docs.pi-hole.net/). Una modifica al router offre copertura uniforme. Un profilo sul dispositivo permette un controllo più preciso. Scegli il percorso primario e documenta il fallback per semplificare la diagnosi.
@@ -384,7 +384,7 @@ Per le impostazioni specifiche, consulta la [documentazione Quad9](https://docs.
 
 **La policy attuale del resolver pubblico Cloudflare** dichiara che gli IP sorgente non vengono conservati su memoria non volatile, salvo pacchetti campionati in misura limitata; gli IP troncati vengono eliminati dopo 25 ore e i log del resolver entro 25 ore. Cloudflare afferma inoltre che 1.1.1.1 standard non filtra i contenuti. [Leggi la policy del resolver DNS pubblico](https://developers.cloudflare.com/1.1.1.1/privacy/public-dns-resolver/).
 
-**Gli indirizzi Quad9 hanno comportamenti diversi.** Il servizio consigliato 9.9.9.9 blocca malware e convalida DNSSEC. 9.9.9.11 abilita EDNS Client Subnet. 9.9.9.10 non blocca malware. Scegli l'indirizzo in base alla policy, non a una generica affermazione sulla velocità. [Consulta la tabella degli indirizzi Quad9](https://quad9.net/service/service-addresses-and-features/).
+**Gli indirizzi Quad9 hanno comportamenti diversi.** Il servizio consigliato 9.9.9.9 blocca malware e convalida DNSSEC. 9.9.9.11 abilita sottorete client EDNS. 9.9.9.10 non blocca malware. Scegli l'indirizzo in base alla policy, non a una generica affermazione sulla velocità. [Consulta la tabella degli indirizzi Quad9](https://quad9.net/service/service-addresses-and-features/).
 
 **Prezzi e limiti NextDNS richiedono una verifica aggiornata.** La pagina dei prezzi indica 300.000 query al mese per il piano gratuito. Dopo la quota, le query continuano come servizio DNS classico senza blocco. La pagina riporta il prezzo corrente in GBP, quindi i vecchi importi in dollari sono storici. [Controlla i prezzi correnti di NextDNS](https://nextdns.io/pricing).
 
