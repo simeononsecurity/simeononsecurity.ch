@@ -602,11 +602,12 @@
   The checker also flags an unchanged multiword source label embedded inside a
   longer target label. It also flags generic unchanged one-word English labels
   such as `here`, `click`, `download`, and `documentation` for manual review.
-  Translate generic link wording in the target language; retain a one-word label
-  only when context confirms a product, organization, fixed identifier, or
-  official name. Inspect these matches in context and translate copied
-  descriptive wording, while retaining official titles, product names, and
-  fixed identifiers when context supports them.
+  Translate generic link wording in the target language. Retain one-word labels
+  when the context confirms a proper name, fixed identifier, or established
+  target-language word. German `Website`, Dutch `website`, and French
+  `documentation` are accepted as complete labels in those locales. Inspect
+  multiword labels in context and translate copied descriptive wording while
+  retaining verified official titles, product names, and fixed identifiers.
   Review each flag in context, then translate copied reader-facing prose before
   freezing the hash snapshot.
   The Dutch link label `Twee-factor-authenticatie` correctly translates

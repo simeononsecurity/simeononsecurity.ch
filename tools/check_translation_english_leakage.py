@@ -118,6 +118,15 @@ GENERIC_ENGLISH_TECHNICAL_TERMS = {
     "continuous delivery", "devops workflows", "compliance management", "penetration testing",
     "captive portal", "companion raspberry pi",
 }
+DYNAMICS_MODULE_SEPARATOR = r"\s*[,،、，و]\s*"
+DYNAMICS_SUPPLY_CHAIN_PRODUCT_NAME = re.compile(
+    r"(?<![A-Za-z0-9])(?:Dynamics\s+365\s+Supply\s+Chain\s+Management(?![A-Za-z0-9])"
+    r"|Supply\s+Chain\s+Management(?="
+    rf"{DYNAMICS_MODULE_SEPARATOR}Finance{DYNAMICS_MODULE_SEPARATOR}Commerce"
+    rf"{DYNAMICS_MODULE_SEPARATOR}Human\s+Resources{DYNAMICS_MODULE_SEPARATOR}Project\s+Operations"
+    r"(?![A-Za-z0-9])))",
+    re.I,
+)
 LOWERCASE_GENERIC_ENGLISH_TERMS = {
     "ar": {"draft-token", "tokens-per-second"},
     "zh": {"workforce"},
@@ -181,7 +190,10 @@ ACCEPTED_GENERIC_LINK_LABELS = {
     "de": {
         ("python website", "python-website"),
         ("python website - downloads", "python-website – downloads"),
+        ("website", "website"),
     },
+    "fr": {("documentation", "documentation")},
+    "nl": {("website", "website")},
 }
 ACCEPTED_GENERIC_TECHNICAL_COMPOUNDS = {
     "de": {"multi-gigabit-fähig"},
@@ -1441,26 +1453,71 @@ def copied_english_internal_link_labels(source: str, target: str, locale: str) -
         source_links_by_target.setdefault(source_target, []).append(source_label)
     for target_label, target_target in markdown_links(target):
         source_labels = source_links_by_target.get(target_target, [])
+        if not source_labels:
+            continue
+
         target_words = set(normalize(target_label).split())
-        matched_source = None
+        candidates = []
         for source_label in source_labels:
             source_words = set(normalize(source_label).split())
             shared_words = source_words & target_words
             shared_descriptive_words = shared_words & ENGLISH_INTERNAL_LINK_DESCRIPTIVE_WORDS
             shared_descriptive_words -= LOCALIZED_TECHNICAL_LOANWORDS.get(locale, set())
-            if (
-                source_words == target_words
-                or bool(shared_descriptive_words)
-            ):
-                matched_source = source_label
-                break
-        if matched_source is None:
+            if source_words == target_words or shared_descriptive_words:
+                candidates.append(source_label)
+        if not candidates:
             continue
+
         parsed = urlsplit(target_target)
         host = (parsed.hostname or "").lower()
+        path = unquote(parsed.path)
+        is_privacy_com_guide = (
+            (
+                not host
+                or host == "simeononsecurity.com"
+                or host.endswith(".simeononsecurity.com")
+            )
+            and re.fullmatch(
+                r"/articles/privacy-com-virtual-debit-cards-security-privacy/?", path
+            )
+        )
+
         if host and host != "simeononsecurity.com" and not host.endswith(".simeononsecurity.com"):
             continue
-        path = unquote(parsed.path)
+
+        def descriptive_words(label: str) -> set[str]:
+            if is_privacy_com_guide:
+                # Privacy.com is a fixed brand only on its own first-party route.
+                # ASCII boundaries still allow the brand next to CJK characters.
+                label = re.sub(
+                    r"(?<![A-Za-z0-9])Privacy\.com(?![A-Za-z0-9])",
+                    " ",
+                    label,
+                    flags=re.I,
+                )
+            return set(normalize(label).split())
+
+        if not is_privacy_com_guide:
+            # The baseline matcher reports the first source label that qualifies.
+            matched_source = candidates[0]
+        else:
+            matched_source = None
+            for source_label in candidates:
+                source_descriptive_words = descriptive_words(source_label)
+                target_descriptive_words = descriptive_words(target_label)
+                shared_words = source_descriptive_words & target_descriptive_words
+                shared_descriptive_words = shared_words & ENGLISH_INTERNAL_LINK_DESCRIPTIVE_WORDS
+                shared_descriptive_words -= LOCALIZED_TECHNICAL_LOANWORDS.get(locale, set())
+                exact_descriptive_copy = (
+                    bool(source_descriptive_words)
+                    and source_descriptive_words == target_descriptive_words
+                )
+                if exact_descriptive_copy or shared_descriptive_words:
+                    matched_source = source_label
+                    break
+        if matched_source is None:
+            continue
+
         match = re.search(r"(?:^|/)articles/([^/]+)/?$", path)
         if not match:
             continue
@@ -2492,8 +2549,8 @@ def copied_lowercase_generic_terms(source: str, target: str, locale: str) -> set
 
 def copied_english_generic_terms(source: str, target: str, locale: str) -> list[str]:
     """Find reviewed generic technical descriptors copied verbatim from English."""
-    source_text = visible_text(source)
-    target_text = visible_text(target)
+    source_text = DYNAMICS_SUPPLY_CHAIN_PRODUCT_NAME.sub(" ", visible_text(source))
+    target_text = DYNAMICS_SUPPLY_CHAIN_PRODUCT_NAME.sub(" ", visible_text(target))
     findings = copied_lowercase_generic_terms(source_text, target_text, locale)
     for term in GENERIC_ENGLISH_TECHNICAL_TERMS:
         pattern = re.escape(term).replace(r"\ ", r"\s+")

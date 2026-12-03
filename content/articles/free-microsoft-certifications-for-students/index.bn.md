@@ -1,7 +1,7 @@
 ---
 title: "শিক্ষার্থী ও স্নাতকদের জন্য বিনামূল্যের Microsoft সার্টিফিকেশন"
 date: 2023-02-20
-lastmod: 2026-11-13
+lastmod: 2026-12-03
 toc: true
 draft: false
 description: "শিক্ষার্থীদের জন্য বিনামূল্যের Microsoft সার্টিফিকেশন, যোগ্যতা, পরীক্ষা এবং নিবন্ধনের ধাপগুলো জানুন।"
@@ -41,15 +41,15 @@ AZ-900 Azure এবং ক্লাউড কম্পিউটিংয়ে �
 
 ### AI Fundamentals (AI-900)
 
-**AI Fundamentals (AI-900) সার্টিফিকেশন** কৃত্রিম বুদ্ধিমত্তার (AI) ধারণা ও প্রযুক্তির পরিচিতি দেয়। পরীক্ষায় বিভিন্ন ধরনের AI workload এবং সেগুলোর বিবেচ্য বিষয় থাকে।
+**AI Fundamentals (AI-900) সার্টিফিকেশন** কৃত্রিম বুদ্ধিমত্তার (AI) ধারণা ও প্রযুক্তির পরিচিতি দেয়। পরীক্ষায় AI-এর বিভিন্ন কর্মভার ও সেগুলোর সঙ্গে সম্পর্কিত বিবেচ্য বিষয় অন্তর্ভুক্ত থাকে।
 
-আপনি AI-এর মূলনীতি, Azure-এ machine learning, computer vision workload, natural language processing (NLP) এবং Azure-এর conversational AI workload সম্পর্কে শিখবেন।
+আপনি AI-এর মূলনীতি, Azure-এ মেশিন লার্নিং, Azure-এ কম্পিউটার ভিশন কর্মভার, Azure-এ স্বাভাবিক ভাষা প্রক্রিয়াকরণ (NLP) কর্মভার এবং Azure-এ কথোপকথনভিত্তিক AI কর্মভার সম্পর্কে ভিত্তিগত জ্ঞান অর্জন করবেন।
 
 AI-900 সেই শিক্ষার্থীদের জন্য উপযোগী, যারা AI-তে আগ্রহী এবং এর মৌলিক ধারণা ও প্রয়োগ বুঝতে চান। এটি উন্নত AI সার্টিফিকেশন বা AI-সম্পর্কিত পেশার দিকে যাওয়ার প্রথম ধাপ হতে পারে।
 
-এই সার্টিফিকেশন AI workload, machine learning algorithm, computer vision কৌশল, NLP প্রয়োগ এবং conversational AI প্রযুক্তি সম্পর্কে জ্ঞান প্রদর্শনের সুযোগ দেয়।
+এই সার্টিফিকেশন AI কর্মভার, মেশিন লার্নিং অ্যালগরিদম, কম্পিউটার ভিশন কৌশল, NLP-এর প্রয়োগ এবং কথোপকথনভিত্তিক AI প্রযুক্তি সম্পর্কে জ্ঞান প্রদর্শনের সুযোগ দেয়।
 
-Microsoft Azure AI তৈরি ও স্থাপনের জন্য একটি প্ল্যাটফর্ম। AI Fundamentals Azure-এর প্রেক্ষাপটে AI ধারণা এবং workload-এর জন্য প্ল্যাটফর্মের সক্ষমতা ব্যাখ্যা করে।
+Microsoft Azure AI তৈরি ও স্থাপনের জন্য একটি শক্তিশালী প্ল্যাটফর্ম। AI Fundamentals Azure-এর প্রেক্ষাপটে AI-এর ধারণাগুলো শেখায় এবং Azure-এ AI কর্মভার সামলানোর নির্দিষ্ট বৈশিষ্ট্য ও সক্ষমতার সঙ্গে পরিচয় করায়।
 
 বিস্তারিত জানতে Microsoft-এর সরকারি নথি দেখুন: [AI Fundamentals (AI-900)](https://docs.microsoft.com/learn/certifications/azure-ai-fundamentals/)
 
@@ -83,9 +83,9 @@ Power Platform প্রক্রিয়ার ডিজিটাল রূপ
 
 ### Microsoft Dynamics 365 Fundamentals CRM (MB-910)
 
-**Microsoft Dynamics 365 Fundamentals CRM (MB-910) সার্টিফিকেশন** Dynamics 365 দিয়ে customer relationship management (CRM) শিখতে আগ্রহী শিক্ষার্থীদের জন্য। পরীক্ষায় Marketing, Sales, Customer Service, Field Service, Project Operations এবং সাধারণ বৈশিষ্ট্য রয়েছে।
+**Microsoft Dynamics 365 Fundamentals CRM (MB-910) সার্টিফিকেশন** Dynamics 365 দিয়ে গ্রাহক সম্পর্ক ব্যবস্থাপনা (CRM) শিখতে আগ্রহী শিক্ষার্থীদের জন্য। পরীক্ষায় Marketing, Sales, Customer Service, Field Service, Project Operations এবং সাধারণ বৈশিষ্ট্য রয়েছে।
 
-MB-910-এ আপনি শিখবেন কীভাবে Dynamics 365 প্রতিষ্ঠানকে গ্রাহক সম্পর্ক পরিচালনা ও উন্নত করতে সাহায্য করে। বিষয়গুলোর মধ্যে বিক্রয় প্রক্রিয়া, marketing campaign স্বয়ংক্রিয় করা, গ্রাহক পরিষেবা, field service এবং প্রকল্প ব্যবস্থাপনা রয়েছে।
+MB-910-এ আপনি শিখবেন কীভাবে Dynamics 365 প্রতিষ্ঠানকে গ্রাহক সম্পর্ক পরিচালনা ও উন্নত করতে সাহায্য করে। বিষয়গুলোর মধ্যে বিক্রয় প্রক্রিয়া, বিপণন প্রচারাভিযান স্বয়ংক্রিয় করা, গ্রাহক পরিষেবা, ক্ষেত্রসেবা এবং প্রকল্প ব্যবস্থাপনা রয়েছে।
 
 Dynamics 365 Marketing লক্ষ্যভিত্তিক campaign তৈরি এবং গ্রাহকের সঙ্গে যোগাযোগ অনুসরণ করতে দেয়। Dynamics 365 Sales বিক্রয় দলকে lead, opportunity এবং pipeline পরিচালনায় সাহায্য করে। Dynamics 365 Customer Service সময়মতো ব্যক্তিগত সহায়তা দিতে সহায়তা করে।
 
@@ -97,7 +97,7 @@ Dynamics 365 একটি CRM ও ERP সমাধান, যা Microsoft-এ�
 
 ### Microsoft Dynamics 365 Fundamentals ERP (MB-920)
 
-**Microsoft Dynamics 365 Fundamentals ERP (MB-920) সার্টিফিকেশন** Dynamics 365 দিয়ে enterprise resource planning (ERP) শিখতে আগ্রহী শিক্ষার্থীদের জন্য। পরীক্ষায় Supply Chain Management, Finance, Commerce, Human Resources, Project Operations এবং সাধারণ বৈশিষ্ট্য রয়েছে।
+**Microsoft Dynamics 365 Fundamentals ERP (MB-920) সার্টিফিকেশন** Dynamics 365 দিয়ে এন্টারপ্রাইজ রিসোর্স পরিকল্পনা (ERP) শিখতে আগ্রহী শিক্ষার্থীদের জন্য। পরীক্ষায় Supply Chain Management, Finance, Commerce, Human Resources, Project Operations এবং সাধারণ বৈশিষ্ট্য রয়েছে।
 
 MB-920-এ আপনি শিখবেন কীভাবে Dynamics 365 কার্যক্রম সহজ করে, অর্থব্যবস্থা পরিচালনা করে, সরবরাহ শৃঙ্খল উন্নত করে এবং মানবসম্পদ ব্যবস্থাপনায় সহায়তা করে। বিষয়গুলোর মধ্যে মজুত ব্যবস্থাপনা, আর্থিক প্রক্রিয়া, বিক্রয় ও গ্রাহক সম্পৃক্ততা, প্রতিভা নিয়োগ ও পরিচালনা এবং প্রকল্প পরিকল্পনা ও বাস্তবায়ন রয়েছে।
 
@@ -115,7 +115,7 @@ Dynamics 365 একটি সমন্বিত ব্যবসায়িক �
 
 SC-900-এ Microsoft পরিবেশে তথ্য ও পরিচয় সুরক্ষা এবং নিয়ম মানার নীতি ও উত্তম পদ্ধতি শেখানো হয়। Microsoft 365, Azure এবং অন্যান্য Microsoft পরিষেবার নিরাপত্তা ও compliance বৈশিষ্ট্যও এতে রয়েছে।
 
-আপনি Microsoft 365-এর threat protection, information protection এবং security management বৈশিষ্ট্য দেখবেন। Azure Active Directory এবং Azure AD Identity Protection-এর মতো প্রযুক্তি দিয়ে পরিচয় ও প্রবেশাধিকার ব্যবস্থাপনার সমাধান প্রয়োগ শিখবেন। গোপনীয়তা ও compliance বিধির গুরুত্ব এবং Microsoft সমাধানের ব্যবহারও বুঝবেন।
+আপনি Microsoft 365-এর হুমকি সুরক্ষা, তথ্য সুরক্ষা এবং নিরাপত্তা ব্যবস্থাপনার বৈশিষ্ট্য দেখবেন। Azure Active Directory এবং Azure AD Identity Protection-এর মতো প্রযুক্তি দিয়ে পরিচয় ও প্রবেশাধিকার ব্যবস্থাপনার সমাধান প্রয়োগ শিখবেন। গোপনীয়তা ও বিধি-অনুবর্তিতার গুরুত্ব এবং Microsoft সমাধানের ব্যবহারও বুঝবেন।
 
 SC-900 cybersecurity ধারণা, নিরাপত্তা ব্যবস্থা এবং পরিচয় ব্যবস্থাপনা বোঝার প্রমাণ দেয়। অর্থ, স্বাস্থ্যসেবা, সরকার এবং প্রযুক্তির মতো ক্ষেত্রে এটি সুযোগ তৈরি করতে পারে, যেখানে নিরাপত্তা ও compliance গুরুত্বপূর্ণ।
 
@@ -133,7 +133,7 @@ ______
 
 প্রোগ্রামটি প্রযুক্তি খাতে মূল্যবান সার্টিফিকেশন বিনামূল্যে দেয়। এগুলো **Azure ক্লাউড কম্পিউটিং** এবং **AI উন্নয়ন**-এর মতো বিষয়ে দক্ষতা যাচাই করে। সার্টিফিকেশন দিয়ে সম্ভাব্য নিয়োগকর্তাকে দক্ষতা দেখানো এবং অন্য প্রার্থীদের থেকে আলাদা হওয়া যায়।
 
-**Microsoft Azure Fundamentals** Azure ক্লাউড পরিষেবা এবং সেগুলো স্থাপনের ভিত্তি শেখায়। এটি cloud administrator, solutions architect বা DevOps engineer-এর মতো পদের জন্য প্রস্তুতিতে সহায়ক হতে পারে।
+**Microsoft Azure Fundamentals** Azure ক্লাউড পরিষেবা এবং সেগুলো স্থাপনের ভিত্তি শেখায়। এটি ক্লাউড প্রশাসক, সমাধান স্থপতি বা DevOps প্রকৌশলীর মতো পদের জন্য প্রস্তুতিতে সহায়ক হতে পারে।
 
 ### **২. সব স্তরের শিক্ষার্থীর জন্য উপযোগী**
 

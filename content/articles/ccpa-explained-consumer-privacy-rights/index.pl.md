@@ -1,7 +1,7 @@
 ---
 title: "Ochrona prywatności: CCPA i Twoje prawa"
 date: 2023-11-08
-lastmod: 2026-11-09
+lastmod: 2026-12-03
 toc: true
 draft: false
 description: "Poznaj California Consumer Privacy Act (CCPA) i dowiedz się, jak pomaga konsumentom kontrolować prywatność ich danych."
@@ -38,7 +38,7 @@ Prawa przyznane przez CCPA stanowią dużą zmianę w ochronie danych. Przenosz�
 
 ## **Jak działa CCPA?**
 
-**California Consumer Privacy Act (CCPA)** wprowadza kompleksowe ramy o określonym zakresie. Dotyczy przede wszystkim podmiotów nastawionych na zysk, które spełniają konkretne kryteria. Obejmują one roczny przychód brutto powyżej 25 milionów dolarów, gromadzenie danych osobowych co najmniej 50 000 konsumentów, gospodarstw domowych lub urządzeń albo uzyskiwanie co najmniej połowy rocznych przychodów ze sprzedaży danych osobowych konsumentów.
+**California Consumer Privacy Act (CCPA)** wprowadza kompleksowe ramy o określonym zakresie. Dotyczy przede wszystkim **podmiotów nastawionych na zysk**, które spełniają konkretne kryteria. Obejmują one roczny przychód brutto powyżej 25 milionów dolarów, gromadzenie danych osobowych co najmniej 50 000 konsumentów, gospodarstw domowych lub urządzeń albo uzyskiwanie co najmniej połowy rocznych przychodów ze sprzedaży danych osobowych konsumentów.
 
 ### **Kategorie danych i zgodność**
 
@@ -58,6 +58,8 @@ Firmy objęte CCPA muszą wdrożyć kilka ważnych działań, aby spełnić jej 
 
 Dzięki tym konkretnym krokom CCPA kieruje firmy ku przyszłości, w której prywatność danych i prawa konsumentów idą w parze, a użytkownicy mają większy wpływ na cyfrowe interakcje.
 
+______
+
 ## **Wpływ CCPA i dalsze zmiany**
 
 **California Consumer Privacy Act (CCPA)** wywarła znaczący wpływ na rozwój prywatności danych w Stanach Zjednoczonych i na świecie. Jej znaczenie wykracza poza samą ustawę i przyczyniło się do rozwoju globalnych ram ochrony danych. Inne jurysdykcje poszły w jej ślady, przyjmując podobne przepisy, takie jak Virginia Consumer Data Protection Act (VCDPA) i Colorado Privacy Act. CCPA pobudziła też dyskusje o możliwej federalnej ustawie o prywatności danych, która mogłaby stworzyć spójne zasady dla całego kraju.
@@ -71,6 +73,8 @@ Wpływ CCPA zmienił praktyki firm i wywołał ważne rozmowy o podstawowym praw
 ## Podsumowanie
 
 W gospodarce cyfrowej opartej na danych **California Consumer Privacy Act (CCPA)** stanowi ważny krok w stronę ochrony praw ludzi i przywrócenia im kontroli nad danymi osobowymi. Ustawa wyznaczyła wysoką normę prywatności danych, zmieniła sposób działania firm i rozpoczęła globalną rozmowę o znaczeniu ochrony danych osobowych.
+
+______
 
 ### Źródła
 

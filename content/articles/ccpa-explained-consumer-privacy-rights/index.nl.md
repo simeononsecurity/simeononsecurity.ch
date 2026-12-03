@@ -1,7 +1,7 @@
 ---
 title: "Privacy beschermen: de CCPA en uw rechten begrijpen"
 date: 2023-11-08
-lastmod: 2026-11-09
+lastmod: 2026-12-03
 toc: true
 draft: false
 description: "Ontdek de California Consumer Privacy Act (CCPA) en hoe deze consumenten helpt hun gegevensprivacy te beheren."
@@ -38,7 +38,7 @@ Deze rechten in de CCPA vormen een grote verandering in gegevensprivacy. Ze vers
 
 ## **Hoe werkt de CCPA?**
 
-De **California Consumer Privacy Act (CCPA)** introduceert een uitgebreid kader met een afgebakend toepassingsgebied. De wet geldt vooral voor commerciële entiteiten die aan specifieke criteria voldoen. Daaronder vallen een jaarlijkse bruto-omzet van meer dan $25 miljoen, het verzamelen van persoonsgegevens van ten minste 50.000 consumenten, huishoudens of apparaten, of het behalen van minstens de helft van de jaarlijkse omzet uit de verkoop van persoonsgegevens van consumenten.
+De **California Consumer Privacy Act (CCPA)** introduceert een uitgebreid kader met een afgebakend toepassingsgebied. De wet geldt vooral voor **commerciële entiteiten** die aan specifieke criteria voldoen. Daaronder vallen een jaarlijkse bruto-omzet van meer dan $25 miljoen, het verzamelen van persoonsgegevens van ten minste 50.000 consumenten, huishoudens of apparaten, of het behalen van minstens de helft van de jaarlijkse omzet uit de verkoop van persoonsgegevens van consumenten.
 
 ### **Gegevenscategorieën en naleving**
 
@@ -58,6 +58,8 @@ Bedrijven die onder de CCPA vallen, moeten verschillende belangrijke maatregelen
 
 Met deze concrete stappen stuurt de CCPA bedrijven naar een toekomst waarin gegevensprivacy en consumentenrechten samengaan en gebruikers meer zeggenschap hebben over digitale interacties.
 
+______
+
 ## **De impact van de CCPA en de gevolgen**
 
 De **California Consumer Privacy Act (CCPA)** heeft de ontwikkeling van gegevensprivacy in de Verenigde Staten en wereldwijd beïnvloed. De betekenis ervan gaat verder dan de wet zelf en heeft geleid tot nieuwe kaders voor gegevensbescherming. Andere rechtsgebieden volgden dit voorbeeld met vergelijkbare regels, zoals de Virginia Consumer Data Protection Act (VCDPA) en de Colorado Privacy Act. De wet heeft ook discussies aangewakkerd over een mogelijke federale privacywet voor een samenhangend kader voor het hele land.
@@ -71,6 +73,8 @@ De invloed van de CCPA heeft zo niet alleen bedrijfspraktijken veranderd, maar o
 ## Conclusie
 
 In een digitale economie die op gegevens draait, is de **California Consumer Privacy Act (CCPA)** een belangrijke stap om individuele rechten te beschermen en consumenten weer controle over hun persoonsgegevens te geven. De wet stelt een hoge norm voor gegevensprivacy. Ze heeft bedrijfsvoering veranderd en wereldwijd het gesprek over de bescherming van persoonsgegevens aangezwengeld.
+
+______
 
 ### Bronnen
 

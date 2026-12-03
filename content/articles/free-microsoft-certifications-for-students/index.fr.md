@@ -1,11 +1,11 @@
 ---
 title: "Certifications Microsoft gratuites pour les étudiants et les diplômés"
 date: 2023-02-20
-lastmod: 2026-11-13
+lastmod: 2026-12-03
 toc: true
 draft: false
 description: "Découvrez les certifications Microsoft gratuites pour les étudiants, les conditions d’éligibilité, les examens et l’inscription."
-tags: ["Certifications Microsoft", "Cloud computing", "Intelligence artificielle", "MSFT Student Cert", "Azure Fundamentals", "AI Fundamentals", "Microsoft 365 Fundamentals", "Power Platform Fundamentals", "Dynamics 365 Fundamentals CRM", "Dynamics 365 Fundamentals ERP", "Security, Compliance and Identity", "CloudReadySkills", "Formation en ligne", "Évolution professionnelle", "Certification informatique", "Formation gratuite", "Apprentissage en ligne", "Compétences techniques", "Avancement professionnel"]
+tags: ["Certifications Microsoft", "Informatique en nuage", "Intelligence artificielle", "MSFT Student Cert", "Azure Fundamentals", "AI Fundamentals", "Microsoft 365 Fundamentals", "Power Platform Fundamentals", "Dynamics 365 Fundamentals CRM", "Dynamics 365 Fundamentals ERP", "Security, Compliance and Identity", "CloudReadySkills", "Formation en ligne", "Évolution professionnelle", "Certification informatique", "Formation gratuite", "Apprentissage en ligne", "Compétences techniques", "Avancement professionnel"]
 cover: "/img/cover/A_cartoon-style_image_of_a_smiling_graduate_holding_a_laptop.webp"
 coverAlt: "Illustration d’une diplômée souriante avec un ordinateur portable et un certificat devant un serveur et des nuages, évoquant le cloud computing et la carrière."
 coverCaption: ""

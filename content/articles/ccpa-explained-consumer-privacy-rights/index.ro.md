@@ -1,7 +1,7 @@
 ---
 title: "Protejarea confidențialității: CCPA și drepturile tale"
 date: 2023-11-08
-lastmod: 2026-11-09
+lastmod: 2026-12-03
 toc: true
 draft: false
 description: "Află ce este California Consumer Privacy Act (CCPA) și cum îi ajută legea pe consumatori să controleze confidențialitatea datelor lor."
@@ -38,7 +38,7 @@ Drepturile prevăzute de CCPA reprezintă o schimbare importantă în privința 
 
 ## **Cum funcționează CCPA?**
 
-**California Consumer Privacy Act (CCPA)** introduce un cadru cuprinzător și un domeniu de aplicare bine definit. Legea se aplică în principal entităților cu scop lucrativ care îndeplinesc anumite criterii. Acestea includ venituri brute anuale de peste 25 de milioane de dolari, colectarea datelor personale a cel puțin 50.000 de consumatori, gospodării sau dispozitive ori obținerea a cel puțin jumătate din veniturile anuale din vânzarea informațiilor personale ale consumatorilor.
+**California Consumer Privacy Act (CCPA)** introduce un cadru cuprinzător și un domeniu de aplicare bine definit. Legea se aplică în principal **entităților cu scop lucrativ** care îndeplinesc anumite criterii. Acestea includ venituri brute anuale de peste 25 de milioane de dolari, colectarea datelor personale a cel puțin 50.000 de consumatori, gospodării sau dispozitive ori obținerea a cel puțin jumătate din veniturile anuale din vânzarea informațiilor personale ale consumatorilor.
 
 ### **Categorii de date și conformitate**
 

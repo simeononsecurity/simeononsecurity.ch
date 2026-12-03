@@ -1,7 +1,7 @@
 ---
 title: "DevSecOps: affrontare le sfide, cogliere le opportunità."
 date: 2023-04-15
-lastmod: 2026-11-15
+lastmod: 2026-12-03
 toc: true
 draft: false
 description: "Questo articolo esplora le sfide e le opportunità di DevSecOps nelle organizzazioni, tra cui una migliore collaborazione, una maggiore scalabilità, l'integrazione con le normative governative e altro ancora."
@@ -63,7 +63,7 @@ La metodologia incorpora anche la modularità nella progettazione dell'architett
 
 ### 3. Integrazione con le normative governative
 
-La maggior parte delle normative governative richiede determinati standard di sicurezza delle informazioni. DevSecOps prevede misure e procedure sufficienti per soddisfare questi standard. Il National Institute of Standards and Technology (NIST) ha elaborato delle linee guida per la sicurezza delle informazioni.[integrating security into the DevOps model](https://csrc.nist.gov/Projects/devsecops) Un approccio DevSecOps può migliorare la conformità normativa, aumentando la fiducia degli investitori, la reputazione aziendale e la qualità.
+La maggior parte delle normative governative richiede determinati standard di sicurezza delle informazioni. DevSecOps prevede misure e procedure sufficienti per soddisfare questi standard. Il National Institute of Standards and Technology (NIST) ha elaborato linee guida per [integrare la sicurezza nel modello DevOps](https://csrc.nist.gov/Projects/devsecops). Un approccio DevSecOps può migliorare la conformità normativa, aumentando la fiducia degli investitori, la reputazione aziendale e la qualità.
 
 ### 4. Miglioramento dei cicli di feedback
 

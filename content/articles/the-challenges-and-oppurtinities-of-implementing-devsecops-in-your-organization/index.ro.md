@@ -1,7 +1,7 @@
 ---
 title: "DevSecOps: Abordarea provocărilor și valorificarea oportunităților."
 date: 2023-04-15
-lastmod: 2026-11-15
+lastmod: 2026-12-03
 toc: true
 draft: false
 description: "Acest articol explorează provocările și oportunitățile DevSecOps în organizații, inclusiv o mai bună colaborare, o mai bună scalabilitate, integrarea cu reglementările guvernamentale și multe altele."
@@ -63,7 +63,7 @@ Metodologia încorporează, de asemenea, modularitatea în proiectarea arhitectu
 
 ### 3. Integrarea cu reglementările guvernamentale
 
-Majoritatea reglementărilor guvernamentale impun anumite standarde în domeniul securității informațiilor. DevSecOps aduce măsuri și proceduri suficiente pentru a îndeplini aceste standarde. Institutul Național de Standarde și Tehnologie (NIST) a venit cu orientări spre [integrating security into the DevOps model](https://csrc.nist.gov/Projects/devsecops) O abordare DevSecOps poate îmbunătăți conformitatea cu reglementările, ceea ce sporește încrederea investitorilor, îmbunătățește reputația și calitatea afacerii.
+Majoritatea reglementărilor guvernamentale impun anumite standarde de securitate a informațiilor. DevSecOps oferă măsuri și proceduri suficiente pentru a respecta aceste standarde. Institutul Național de Standarde și Tehnologie (NIST) a elaborat îndrumări pentru [integrarea securității în modelul DevOps](https://csrc.nist.gov/Projects/devsecops). O abordare DevSecOps poate îmbunătăți conformitatea cu reglementările, sporind încrederea investitorilor, reputația companiei și calitatea.
 
 ### 4. Bucle de feedback îmbunătățite
 
