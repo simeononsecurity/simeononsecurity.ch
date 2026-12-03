@@ -1,7 +1,7 @@
 ---
 title: "ਜਾਣਕਾਰੀ ਲੀਕ ਹੋਣ ਤੋਂ ਬਚਾਅ: ਸੁਰੱਖਿਆ ਮਜ਼ਬੂਤ ਕਰਨ ਦੇ ਵਧੀਆ ਤਰੀਕੇ ਅਤੇ ਰਣਨੀਤੀਆਂ"
 date: 2023-06-19
-lastmod: 2026-11-08
+lastmod: 2026-12-03
 toc: true
 draft: false
 description: "ਸੰਵੇਦਨਸ਼ੀਲ ਡੇਟਾ ਦੀ ਰੱਖਿਆ ਅਤੇ ਸੁਰੱਖਿਆ ਮਜ਼ਬੂਤ ਕਰਨ ਲਈ ਜਾਣਕਾਰੀ ਲੀਕ ਹੋਣ ਤੋਂ ਬਚਾਅ ਦੇ ਵਧੀਆ ਤਰੀਕੇ ਅਤੇ ਰਣਨੀਤੀਆਂ ਜਾਣੋ।"
@@ -81,7 +81,7 @@ ______
 ## ਹਵਾਲੇ
 
 1. [NIST Special Publication 800-53](https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final)
-2. [SimeonOnSecurity - What Are the Different Kinds of Factors in MFA?](https://simeononsecurity.com/articles/what-are-the-diferent-kinds-of-factors-in-mfa/)
-3. [SimeonOnSecurity - How to Build and Manage an Effective Cybersecurity Awareness Training Program](https://simeononsecurity.com/articles/how-to-build-and-manage-an-effective-cybersecurity-awareness-training-program/)
-4. [SimeonOnSecurity - Understanding Tactics Used by Phishing Scammers](https://simeononsecurity.com/articles/understanding-tactics-used-by-phising-scammers/)
-5. [SimeonOnSecurity - A Beginner's Guide to Encryption for Data Protection](https://simeononsecurity.com/articles/a-beginners-guide-to-using-encryption-for-data-protection/)
+2. [SimeonOnSecurity - MFA ਵਿੱਚ ਵੱਖ-ਵੱਖ ਕਿਸਮਾਂ ਦੇ ਕਾਰਕ ਕਿਹੜੇ ਹਨ?](https://simeononsecurity.com/articles/what-are-the-diferent-kinds-of-factors-in-mfa/)
+3. [SimeonOnSecurity - ਸਾਈਬਰ ਸੁਰੱਖਿਆ ਜਾਗਰੂਕਤਾ ਸਿਖਲਾਈ ਦਾ ਪ੍ਰਭਾਵਸ਼ਾਲੀ ਪ੍ਰੋਗਰਾਮ ਕਿਵੇਂ ਬਣਾਈਏ ਅਤੇ ਚਲਾਈਏ](https://simeononsecurity.com/articles/how-to-build-and-manage-an-effective-cybersecurity-awareness-training-program/)
+4. [SimeonOnSecurity - ਫਿਸ਼ਿੰਗ ਧੋਖੇਬਾਜ਼ਾਂ ਦੀਆਂ ਵਰਤੀਆਂ ਚਾਲਾਂ ਨੂੰ ਸਮਝਣਾ](https://simeononsecurity.com/articles/understanding-tactics-used-by-phising-scammers/)
+5. [SimeonOnSecurity - ਡਾਟਾ ਸੁਰੱਖਿਆ ਲਈ ਐਨਕ੍ਰਿਪਸ਼ਨ: ਸ਼ੁਰੂਆਤ ਕਰਨ ਵਾਲਿਆਂ ਲਈ ਮਾਰਗਦਰਸ਼ਨ](https://simeononsecurity.com/articles/a-beginners-guide-to-using-encryption-for-data-protection/)

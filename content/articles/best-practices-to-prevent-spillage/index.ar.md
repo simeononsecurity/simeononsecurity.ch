@@ -1,7 +1,7 @@
 ---
 title: "منع تسرب المعلومات: أفضل الممارسات والاستراتيجيات لتعزيز الأمان"
 date: 2023-06-19
-lastmod: 2026-11-08
+lastmod: 2026-12-03
 toc: true
 draft: false
 description: "تعرّف على أفضل الممارسات والاستراتيجيات لمنع تسرب المعلومات وحماية البيانات الحساسة، وتعزيز الأمن والحماية."
@@ -81,7 +81,7 @@ ______
 ## المراجع
 
 1. [NIST Special Publication 800-53](https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final)
-2. [SimeonOnSecurity - What Are the Different Kinds of Factors in MFA?](https://simeononsecurity.com/articles/what-are-the-diferent-kinds-of-factors-in-mfa/)
-3. [SimeonOnSecurity - How to Build and Manage an Effective Cybersecurity Awareness Training Program](https://simeononsecurity.com/articles/how-to-build-and-manage-an-effective-cybersecurity-awareness-training-program/)
-4. [SimeonOnSecurity - Understanding Tactics Used by Phishing Scammers](https://simeononsecurity.com/articles/understanding-tactics-used-by-phising-scammers/)
-5. [SimeonOnSecurity - A Beginner's Guide to Encryption for Data Protection](https://simeononsecurity.com/articles/a-beginners-guide-to-using-encryption-for-data-protection/)
+2. [SimeonOnSecurity - ما أنواع عوامل المصادقة متعددة العوامل (MFA)؟](https://simeononsecurity.com/articles/what-are-the-diferent-kinds-of-factors-in-mfa/)
+3. [SimeonOnSecurity - كيفية إنشاء برنامج فعّال للتوعية بالأمن السيبراني والتدريب عليه وإدارته](https://simeononsecurity.com/articles/how-to-build-and-manage-an-effective-cybersecurity-awareness-training-program/)
+4. [SimeonOnSecurity - فهم الأساليب التي يستخدمها محتالو التصيد الاحتيالي](https://simeononsecurity.com/articles/understanding-tactics-used-by-phising-scammers/)
+5. [SimeonOnSecurity - دليل المبتدئين إلى التشفير لحماية البيانات](https://simeononsecurity.com/articles/a-beginners-guide-to-using-encryption-for-data-protection/)

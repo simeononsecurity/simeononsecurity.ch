@@ -1,7 +1,7 @@
 ---
 title: "Zapobieganie wyciekom informacji: Najlepsze praktyki i strategie zwiększania bezpieczeństwa"
 date: 2023-06-19
-lastmod: 2026-11-08
+lastmod: 2026-12-03
 toc: true
 draft: false
 description: "Poznaj najlepsze praktyki i strategie zapobiegania wyciekom informacji i ochrony wrażliwych danych, zapewniając zwiększone bezpieczeństwo i ochronę."
@@ -52,7 +52,7 @@ Inwestowanie w szkolenia i świadomość pracowników ma kluczowe znaczenie dla 
 
 ### 4. Wdrożenie rozwiązań zapobiegających utracie danych (DLP)
 
-Rozwiązania Data Loss Prevention (DLP) pomagają monitorować i kontrolować przepływ poufnych informacji w organizacji. Rozważ następujące kroki:
+Rozwiązania zapobiegające utracie danych (DLP) pomagają monitorować i kontrolować przepływ poufnych informacji w organizacji. Rozważ następujące kroki:
 
 - **Inspekcja treści**: Wdrożenie mechanizmów skanowania i inspekcji komunikacji wychodzącej, takiej jak wiadomości e-mail i transfery plików, aby zapobiec nieautoryzowanemu ujawnieniu.
 - **Ochrona punktów końcowych**: Wdrożenie rozwiązań zabezpieczających punkty końcowe, które wykrywają i zapobiegają nieautoryzowanemu przesyłaniu lub przechowywaniu poufnych informacji na punktach końcowych.
@@ -81,7 +81,7 @@ Zapobieganie nieuprawnionemu ujawnieniu informacji, w tym informacji niejawnych,
 ## Referencje
 
 1. [NIST Special Publication 800-53](https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final)
-2. [SimeonOnSecurity - What Are the Different Kinds of Factors in MFA?](https://simeononsecurity.com/articles/what-are-the-diferent-kinds-of-factors-in-mfa/)
-3. [SimeonOnSecurity - How to Build and Manage an Effective Cybersecurity Awareness Training Program](https://simeononsecurity.com/articles/how-to-build-and-manage-an-effective-cybersecurity-awareness-training-program/)
-4. [SimeonOnSecurity - Understanding Tactics Used by Phishing Scammers](https://simeononsecurity.com/articles/understanding-tactics-used-by-phising-scammers/)
-5. [SimeonOnSecurity - A Beginner's Guide to Encryption for Data Protection](https://simeononsecurity.com/articles/a-beginners-guide-to-using-encryption-for-data-protection/)
+2. [SimeonOnSecurity - Jakie są różne rodzaje składników uwierzytelniania MFA?](https://simeononsecurity.com/articles/what-are-the-diferent-kinds-of-factors-in-mfa/)
+3. [SimeonOnSecurity - Jak stworzyć i prowadzić skuteczny program szkolenia ze świadomości cyberbezpieczeństwa](https://simeononsecurity.com/articles/how-to-build-and-manage-an-effective-cybersecurity-awareness-training-program/)
+4. [SimeonOnSecurity - Zrozumieć metody stosowane przez oszustów phishingowych](https://simeononsecurity.com/articles/understanding-tactics-used-by-phising-scammers/)
+5. [SimeonOnSecurity - Przewodnik dla początkujących po szyfrowaniu w celu ochrony danych](https://simeononsecurity.com/articles/a-beginners-guide-to-using-encryption-for-data-protection/)

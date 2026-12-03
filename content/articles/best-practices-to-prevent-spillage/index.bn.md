@@ -1,7 +1,7 @@
 ---
 title: "তথ্য ফাঁস রোধ: নিরাপত্তা জোরদারের সেরা পদ্ধতি ও কৌশল"
 date: 2023-06-19
-lastmod: 2026-11-08
+lastmod: 2026-12-03
 toc: true
 draft: false
 description: "সংবেদনশীল তথ্য সুরক্ষিত রাখতে এবং নিরাপত্তা জোরদার করতে তথ্য ফাঁস রোধের সেরা পদ্ধতি ও কৌশল জানুন।"
@@ -81,7 +81,7 @@ ______
 ## তথ্যসূত্র
 
 1. [NIST Special Publication 800-53](https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final)
-2. [SimeonOnSecurity - What Are the Different Kinds of Factors in MFA?](https://simeononsecurity.com/articles/what-are-the-diferent-kinds-of-factors-in-mfa/)
-3. [SimeonOnSecurity - How to Build and Manage an Effective Cybersecurity Awareness Training Program](https://simeononsecurity.com/articles/how-to-build-and-manage-an-effective-cybersecurity-awareness-training-program/)
-4. [SimeonOnSecurity - Understanding Tactics Used by Phishing Scammers](https://simeononsecurity.com/articles/understanding-tactics-used-by-phising-scammers/)
-5. [SimeonOnSecurity - A Beginner's Guide to Encryption for Data Protection](https://simeononsecurity.com/articles/a-beginners-guide-to-using-encryption-for-data-protection/)
+2. [SimeonOnSecurity - এমএফএ-তে বিভিন্ন ধরনের ফ্যাক্টর কী কী?](https://simeononsecurity.com/articles/what-are-the-diferent-kinds-of-factors-in-mfa/)
+3. [SimeonOnSecurity - কার্যকর সাইবার নিরাপত্তা সচেতনতা প্রশিক্ষণ কর্মসূচি কীভাবে তৈরি ও পরিচালনা করবেন](https://simeononsecurity.com/articles/how-to-build-and-manage-an-effective-cybersecurity-awareness-training-program/)
+4. [SimeonOnSecurity - ফিশিং প্রতারকদের ব্যবহৃত কৌশল বোঝা](https://simeononsecurity.com/articles/understanding-tactics-used-by-phising-scammers/)
+5. [SimeonOnSecurity - ডেটা সুরক্ষায় এনক্রিপশন: নতুনদের জন্য নির্দেশিকা](https://simeononsecurity.com/articles/a-beginners-guide-to-using-encryption-for-data-protection/)

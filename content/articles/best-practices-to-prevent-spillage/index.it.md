@@ -1,7 +1,7 @@
 ---
 title: "Prevenire la fuoriuscita di informazioni: Migliori pratiche e strategie per una maggiore sicurezza"
 date: 2023-06-19
-lastmod: 2026-11-08
+lastmod: 2026-12-03
 toc: true
 draft: false
 description: "Imparate le migliori pratiche e strategie per prevenire la fuoriuscita di informazioni e salvaguardare i dati sensibili, garantendo una maggiore sicurezza e protezione."
@@ -52,7 +52,7 @@ Investire nella formazione e nella consapevolezza dei dipendenti è fondamentale
 
 ### 4. Implementare soluzioni di prevenzione della perdita di dati (DLP).
 
-Le soluzioni di Data Loss Prevention (DLP) aiutano a monitorare e controllare il movimento di informazioni sensibili all'interno di un'organizzazione. Considerate le seguenti fasi:
+Le soluzioni di prevenzione della perdita di dati (DLP) aiutano a monitorare e controllare il movimento di informazioni sensibili all'interno di un'organizzazione. Considerate le seguenti fasi:
 
 - **Ispezione dei contenuti**: Implementare meccanismi di scansione e ispezione delle comunicazioni in uscita, come e-mail e trasferimenti di file, per prevenire la divulgazione non autorizzata.
 - **Protezione degli endpoint**: Implementare soluzioni di sicurezza per gli endpoint che rilevino e impediscano il trasferimento o l'archiviazione non autorizzati di informazioni sensibili sugli endpoint.
@@ -81,7 +81,7 @@ Prevenire la divulgazione non autorizzata di informazioni, comprese quelle class
 ## Riferimenti
 
 1. [NIST Special Publication 800-53](https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final)
-2. [SimeonOnSecurity - What Are the Different Kinds of Factors in MFA?](https://simeononsecurity.com/articles/what-are-the-diferent-kinds-of-factors-in-mfa/)
-3. [SimeonOnSecurity - How to Build and Manage an Effective Cybersecurity Awareness Training Program](https://simeononsecurity.com/articles/how-to-build-and-manage-an-effective-cybersecurity-awareness-training-program/)
-4. [SimeonOnSecurity - Understanding Tactics Used by Phishing Scammers](https://simeononsecurity.com/articles/understanding-tactics-used-by-phising-scammers/)
-5. [SimeonOnSecurity - A Beginner's Guide to Encryption for Data Protection](https://simeononsecurity.com/articles/a-beginners-guide-to-using-encryption-for-data-protection/)
+2. [SimeonOnSecurity - Quali sono i diversi tipi di fattori MFA?](https://simeononsecurity.com/articles/what-are-the-diferent-kinds-of-factors-in-mfa/)
+3. [SimeonOnSecurity - Come creare e gestire un programma efficace di formazione sulla consapevolezza della sicurezza informatica](https://simeononsecurity.com/articles/how-to-build-and-manage-an-effective-cybersecurity-awareness-training-program/)
+4. [SimeonOnSecurity - Capire le tattiche usate dai truffatori di phishing](https://simeononsecurity.com/articles/understanding-tactics-used-by-phising-scammers/)
+5. [SimeonOnSecurity - Guida per principianti alla crittografia per la protezione dei dati](https://simeononsecurity.com/articles/a-beginners-guide-to-using-encryption-for-data-protection/)

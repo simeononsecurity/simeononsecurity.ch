@@ -1,7 +1,7 @@
 ---
 title: "Prevención de la fuga de información: Buenas prácticas y estrategias para mejorar la seguridad"
 date: 2023-06-19
-lastmod: 2026-11-08
+lastmod: 2026-12-03
 toc: true
 draft: false
 description: "Conozca las mejores prácticas y estrategias para evitar la fuga de información y salvaguardar los datos confidenciales, garantizando una mayor seguridad y protección."
@@ -81,7 +81,7 @@ La prevención de la divulgación no autorizada de información, incluida la cla
 ## Referencias
 
 1. [NIST Special Publication 800-53](https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final)
-2. [SimeonOnSecurity - What Are the Different Kinds of Factors in MFA?](https://simeononsecurity.com/articles/what-are-the-diferent-kinds-of-factors-in-mfa/)
-3. [SimeonOnSecurity - How to Build and Manage an Effective Cybersecurity Awareness Training Program](https://simeononsecurity.com/articles/how-to-build-and-manage-an-effective-cybersecurity-awareness-training-program/)
-4. [SimeonOnSecurity - Understanding Tactics Used by Phishing Scammers](https://simeononsecurity.com/articles/understanding-tactics-used-by-phising-scammers/)
-5. [SimeonOnSecurity - A Beginner's Guide to Encryption for Data Protection](https://simeononsecurity.com/articles/a-beginners-guide-to-using-encryption-for-data-protection/)
+2. [SimeonOnSecurity - ¿Qué tipos de factores de MFA existen?](https://simeononsecurity.com/articles/what-are-the-diferent-kinds-of-factors-in-mfa/)
+3. [SimeonOnSecurity - Cómo crear y gestionar un programa eficaz de formación en concienciación sobre ciberseguridad](https://simeononsecurity.com/articles/how-to-build-and-manage-an-effective-cybersecurity-awareness-training-program/)
+4. [SimeonOnSecurity - Comprender las tácticas de los estafadores de phishing](https://simeononsecurity.com/articles/understanding-tactics-used-by-phising-scammers/)
+5. [SimeonOnSecurity - Guía de iniciación al cifrado para la protección de datos](https://simeononsecurity.com/articles/a-beginners-guide-to-using-encryption-for-data-protection/)

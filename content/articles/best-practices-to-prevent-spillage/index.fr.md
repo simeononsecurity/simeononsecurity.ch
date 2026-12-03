@@ -1,7 +1,7 @@
 ---
 title: "Prévenir la fuite d'informations : Meilleures pratiques et stratégies pour une sécurité renforcée"
 date: 2023-06-19
-lastmod: 2026-11-08
+lastmod: 2026-12-03
 toc: true
 draft: false
 description: "Apprenez les meilleures pratiques et stratégies pour prévenir la fuite d'informations et sauvegarder les données sensibles, afin de garantir une sécurité et une protection accrues."
@@ -81,7 +81,7 @@ La prévention de la divulgation non autorisée d'informations, y compris des in
 ## Références
 
 1. [NIST Special Publication 800-53](https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final)
-2. [SimeonOnSecurity - What Are the Different Kinds of Factors in MFA?](https://simeononsecurity.com/articles/what-are-the-diferent-kinds-of-factors-in-mfa/)
-3. [SimeonOnSecurity - How to Build and Manage an Effective Cybersecurity Awareness Training Program](https://simeononsecurity.com/articles/how-to-build-and-manage-an-effective-cybersecurity-awareness-training-program/)
-4. [SimeonOnSecurity - Understanding Tactics Used by Phishing Scammers](https://simeononsecurity.com/articles/understanding-tactics-used-by-phising-scammers/)
-5. [SimeonOnSecurity - A Beginner's Guide to Encryption for Data Protection](https://simeononsecurity.com/articles/a-beginners-guide-to-using-encryption-for-data-protection/)
+2. [SimeonOnSecurity - Quels sont les différents types de facteurs d’authentification multifacteur (MFA) ?](https://simeononsecurity.com/articles/what-are-the-diferent-kinds-of-factors-in-mfa/)
+3. [SimeonOnSecurity - Comment créer et gérer un programme efficace de formation à la sensibilisation à la cybersécurité](https://simeononsecurity.com/articles/how-to-build-and-manage-an-effective-cybersecurity-awareness-training-program/)
+4. [SimeonOnSecurity - Comprendre les tactiques des escrocs par hameçonnage](https://simeononsecurity.com/articles/understanding-tactics-used-by-phising-scammers/)
+5. [SimeonOnSecurity - Guide du chiffrement pour la protection des données à l'intention des débutants](https://simeononsecurity.com/articles/a-beginners-guide-to-using-encryption-for-data-protection/)
