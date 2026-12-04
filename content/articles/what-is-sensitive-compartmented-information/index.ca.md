@@ -22,7 +22,7 @@ La informació compartimentada sensible (**SCI**) és un nivell de classificaci�
 
 ### Comprendre la informació compartimentada sensible
 
-{{< figure src="sci-classification-levels-intelligence-sources.webp" alt="Diagrama dels nivells de classificació de la informació compartimentada sensible vinculats a fonts, mètodes i operacions d'intel·ligència" >}}
+{{< figure src="sci-classification-levels-intelligence-sources.webp" alt="Diagrama que distingeix els nivells de classificació dels controls d’accés SCI per a fonts, mètodes i processos analítics d’intel·ligència" >}}
 
 La informació compartimentada sensible inclou informació classificada més sensible i restringida que la informació classificada estàndard. Normalment està relacionada amb fonts, mètodes i operacions d'intel·ligència, així com amb informació obtinguda de governs o entitats estrangeres. La SCI es classifica en diferents nivells segons la seva sensibilitat i el dany potencial que la divulgació podria causar a la seguretat nacional.
 

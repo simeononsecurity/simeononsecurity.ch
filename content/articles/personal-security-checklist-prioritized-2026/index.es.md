@@ -85,7 +85,7 @@ Los segundos factores no son intercambiables. Difieren mucho en los ataques que 
 | **Códigos SMS** | Sí | Parcialmente, mediante intercambio de SIM | No |
 | **Códigos de aplicación autenticadora** | Sí | Parcialmente, mediante retransmisión en tiempo real | No |
 | **Aprobación push** | Sí | Débilmente, mediante bombardeo de avisos | No |
-| **Claves de acceso o llave física** | Sí | **Sí** | Sí |
+| **Claves de acceso o llave física** | Sí | **Sí** | No |
 
 **Las claves de acceso y las llaves físicas FIDO2 son las únicas opciones de la lista que vencen al phishing.** La razón es estructural, no gradual: la credencial está vinculada al origen, así que un dominio parecido no recibe nada útil. La víctima no tiene ningún código que leerle en voz alta al atacante.
 
@@ -93,7 +93,7 @@ También hay que nombrar una amenaza relacionada porque invalida métodos que pa
 
 *Orden de prioridad en este punto: claves de acceso cuando se ofrezcan, llave física para correo y finanzas, aplicación autenticadora para lo demás, SMS solo si no hay una opción mejor.*
 
-{{< figure src="phishing-resistant-second-factor-comparison.webp" alt="Diagrama que compara códigos SMS, aplicaciones autenticadoras, aprobación push y claves de acceso frente al relleno de credenciales, phishing y robo de tokens de sesión. Las claves de acceso vencen a los tres." >}}
+{{< figure src="phishing-resistant-second-factor-comparison.webp" alt="Diagrama que compara códigos SMS, aplicaciones autenticadoras, aprobación push y claves de acceso frente al relleno de credenciales, phishing y robo de tokens de sesión." >}}
 
 Genera y verifica códigos temporales localmente con nuestro **[Generador TOTP y HOTP](/totp-generator/)**. Lee un secreto Base32 o un URI `otpauth://` y funciona por completo en tu navegador.
 

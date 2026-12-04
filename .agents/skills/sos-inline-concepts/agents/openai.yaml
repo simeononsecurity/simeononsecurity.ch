@@ -1,0 +1,4 @@
+interface:
+  display_name: "SimeonOnSecurity Concept Illustrations"
+  short_description: "Illustrate concepts within article sections"
+  default_prompt: "Use $sos-inline-concepts to illustrate the abstract concept in this section."

@@ -3,7 +3,7 @@ title: "Advanced RayHunter 2026: Techniques and Troubleshooting"
 draft: false
 toc: true
 date: 2026-03-10
-lastmod: 2026-10-11
+lastmod: 2026-12-03
 description: "A technical guide to advanced RayHunter techniques, troubleshooting, custom configurations, API integration, and IMSI catcher detection workflows."
 tags: ["Rayhunter", "advanced techniques", "troubleshooting", "expert configuration", "IMSI catcher", "surveillance detection", "heuristic optimization", "API integration", "analysis workflows", "threat modeling", "cellular security", "wireless forensics", "detection optimization", "custom configurations", "advanced deployment", "security research", "network analysis", "RF analysis", "surveillance countermeasures", "privacy tools"]
 cover: "/img/cover/advanced-rayhunter-techniques-troubleshooting-2026.webp"
@@ -1490,6 +1490,8 @@ Running these advanced configurations on hardware that is not already on hand? *
 {{< centerbutton href="https://stscollective.com/discount/SIMEONONSECURITY" >}}
   Shop RayHunter Devices, Save 20%
 {{< /centerbutton >}}
+
+If Rayhunter runs alongside RayScout or DagShell on an Orbic RC400L, use the [three-dashboard checks](/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/#check-the-services-under-a-small-workload) to check which data path stalls. The [RayScout setup guide](/articles/install-rayscout-orbic-rc400l/) shows how to verify the hub over a private USB link.
 
 ## References
 

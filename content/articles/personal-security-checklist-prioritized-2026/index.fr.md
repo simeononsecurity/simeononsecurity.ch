@@ -85,7 +85,7 @@ Les seconds facteurs ne sont pas interchangeables. Leur résistance aux attaques
 | **Codes SMS** | Oui | En partie, via le détournement de SIM | Non |
 | **Codes d'application d'authentification** | Oui | En partie, via un relais en temps réel | Non |
 | **Approbation par notification push** | Oui | Faiblement, via le bombardement de notifications | Non |
-| **Clés d'accès ou clé matérielle** | Oui | **Oui** | Oui |
+| **Clés d'accès ou clé matérielle** | Oui | **Oui** | Non |
 
 **Les clés d'accès et les clés matérielles FIDO2 sont les seules options de la liste qui déjouent l'hameçonnage.** La raison est structurelle, et non progressive : l'identifiant est lié à l'origine, donc un domaine qui lui ressemble ne reçoit rien d'utilisable. La victime n'a aucun code à lire à voix haute à l'attaquant.
 
@@ -93,7 +93,7 @@ Il faut nommer une menace connexe, car elle neutralise des méthodes que l'on cr
 
 *Priorité dans cet élément : clés d'accès si elles sont proposées, clé matérielle pour les comptes e-mail et financiers, application d'authentification pour les autres, SMS uniquement si aucune meilleure option n'existe.*
 
-{{< figure src="phishing-resistant-second-factor-comparison.webp" alt="Diagramme comparant codes SMS, applications d'authentification, approbation push et clés d'accès face au remplissage d'identifiants, à l'hameçonnage et au vol de jetons de session. Les clés d'accès contrent les trois." >}}
+{{< figure src="phishing-resistant-second-factor-comparison.webp" alt="Diagramme comparant codes SMS, applications d'authentification, approbation push et clés d'accès face au remplissage d'identifiants, à l'hameçonnage et au vol de jetons de session." >}}
 
 Générez et vérifiez localement des codes temporels avec notre **[Générateur TOTP et HOTP](/totp-generator/)**. Il lit un secret Base32 ou un URI `otpauth://` et fonctionne entièrement dans votre navigateur.
 

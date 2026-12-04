@@ -85,7 +85,7 @@ Els segons factors no són intercanviables. La protecció que ofereixen varia mo
 | **Codis SMS** | Sí | Parcialment, mitjançant canvi de SIM | No |
 | **Codis d'aplicació autenticadora** | Sí | Parcialment, mitjançant retransmissió en temps real | No |
 | **Aprovació push** | Sí | Feblement, mitjançant bombardeig de sol·licituds | No |
-| **Claus d'accés o clau física** | Sí | **Sí** | Sí |
+| **Claus d'accés o clau física** | Sí | **Sí** | No |
 
 **Les claus d'accés i les claus físiques FIDO2 són les úniques opcions de la llista que vencen el phishing.** La raó és estructural: la credencial està vinculada a l'origen, de manera que un domini que s'hi assembla no obté res que pugui fer servir. No hi ha cap codi que la víctima pugui llegir a l'atacant.
 
@@ -93,7 +93,7 @@ Cal esmentar una amenaça relacionada que invalida els mètodes que molta gent c
 
 *Ordre de prioritat: claus d'accés quan s'ofereixin, clau física per al correu i les finances, aplicació autenticadora per a la resta i SMS només quan no hi hagi res millor.*
 
-{{< figure src="phishing-resistant-second-factor-comparison.webp" alt="Diagrama que compara codis SMS, aplicacions autenticadores, aprovació push i claus d'accés davant l'emplenament de credencials, el phishing i el robatori de tokens de sessió. Les claus d'accés vencen els tres" >}}
+{{< figure src="phishing-resistant-second-factor-comparison.webp" alt="Diagrama que compara codis SMS, aplicacions autenticadores, aprovació push i claus d'accés davant l'emplenament de credencials, el phishing i el robatori de tokens de sessió." >}}
 
 Genera i verifica codis temporals localment amb el nostre **[Generador TOTP i HOTP](/totp-generator/)**, que llegeix un secret Base32 o un URI `otpauth://` i funciona del tot al navegador.
 

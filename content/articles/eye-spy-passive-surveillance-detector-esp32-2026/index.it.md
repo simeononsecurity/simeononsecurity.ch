@@ -88,7 +88,7 @@ Insieme, questi meccanismi significano che:
 
 ## Motori di rilevamento
 
-{{< figure src="eye-spy-ble-wifi-detection-engines-overview.webp" alt="Diagramma dei motori BLE e WiFi paralleli di Eye Spy, che cercano AirTag, bodycam, sistemi ALPR e droni e inviano i risultati al modello di minaccia basato sul punteggio di confidenza" >}}
+{{< figure src="eye-spy-ble-wifi-detection-engines-overview.webp" alt="Eye Spy combina i risultati delle scansioni successive di Bluetooth, dei punti di accesso Wi-Fi e del Wi-Fi in modalità monitor in un unico punteggio di confidenza." >}}
 
 Eye Spy alterna continuamente tre fasi di scansione:
 

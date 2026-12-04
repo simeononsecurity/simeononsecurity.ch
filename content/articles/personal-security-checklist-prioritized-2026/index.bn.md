@@ -85,7 +85,7 @@ ref: ["/articles/how-to-form-your-own-personal-threat-model-safeguard-online-sec
 | **SMS code** | হ্যাঁ | আংশিক, SIM swap দিয়ে | না |
 | **Authenticator app code** | হ্যাঁ | আংশিক, রিয়েল-টাইম relay দিয়ে | না |
 | **Push approval** | হ্যাঁ | দুর্বলভাবে, prompt bombing দিয়ে | না |
-| **Passkey বা hardware key** | হ্যাঁ | **হ্যাঁ** | হ্যাঁ |
+| **Passkey বা hardware key** | হ্যাঁ | **হ্যাঁ** | না |
 
 **তালিকার মধ্যে passkey ও FIDO2 hardware key-ই একমাত্র বিকল্প যা phishing হারায়।** কারণটি গঠনগত: credential origin-এর সঙ্গে বাঁধা, তাই একই রকম দেখতে domain কোনো ব্যবহারযোগ্য তথ্য পায় না। ভুক্তভোগীকে আক্রমণকারীকে পড়ে শোনানোর মতো কোনো code থাকে না।
 
@@ -93,7 +93,7 @@ ref: ["/articles/how-to-form-your-own-personal-threat-model-safeguard-online-sec
 
 *এই কাজের অগ্রাধিকার: যেখানে আছে passkey, ইমেইল ও অর্থের অ্যাকাউন্টে hardware key, অন্য ক্ষেত্রে authenticator app, আর ভালো বিকল্প না থাকলে SMS।*
 
-{{< figure src="phishing-resistant-second-factor-comparison.webp" alt="SMS code, authenticator app, push approval ও passkey-এর তুলনা credential stuffing, phishing ও session token চুরির বিরুদ্ধে। Passkey তিনটিই হারায়" >}}
+{{< figure src="phishing-resistant-second-factor-comparison.webp" alt="SMS code, authenticator app, push approval ও passkey-এর তুলনা credential stuffing, phishing ও session token চুরির বিরুদ্ধে।" >}}
 
 আমাদের **[TOTP ও HOTP Generator](/totp-generator/)** দিয়ে time-based code তৈরি ও যাচাই করুন। এটি Base32 secret বা `otpauth://` URI পড়ে এবং সম্পূর্ণ browser-এ চলে।
 

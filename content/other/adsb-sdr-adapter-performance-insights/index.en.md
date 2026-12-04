@@ -1,6 +1,7 @@
 ---
 title: "ADSB SDR Adapter Performance in Flight Tracking"
 date: 2023-12-29
+lastmod: 2026-12-03
 toc: true
 draft: false
 description: "Discover the Best ADS-B Receiver and Surprising SDR Insights. Make Informed Choices for SDR Technology. Click for Expert Recommendations!"
@@ -106,44 +107,31 @@ As SDR technology evolves and adapters continue to improve, staying informed abo
 ______
 ## Performance Metrics: Decoding the Nuances of ADS-B SDR Adapters
 
-While evaluating the performance of ADS-B SDR adapters, we delved into specific metrics that highlighted nuanced differences between leading dongles, including the AirNav RadarBox FlightStick, FlightAware Pro Stick Plus, and ADSBexchange.com Blue. Surprisingly, each of the dongles with built-in LNA and filters performed remarkably equivalently, with differences within a margin of error of less than 3% in all categories.
-
+The AirNav RadarBox FlightStick led this test with 1,250 aircraft detected and 49,000 messages. The FlightAware Pro Stick Plus and ADSBexchange.com Blue were both within 2% of the RadarBox on each count.
 
 ### Metrics Table
-| Dongle                                            | Range (nautical miles) | Aircraft Detected | Total Messages | % Difference Aircraft | % Difference Messages |
-|---------------------------------------------------|------------------------|-------------------|----------------|-----------------------|------------------------|
-| [AirNav RadarBox FlightStick](https://amzn.to/3FSSql1) | 200                    | 1250              | 49000          | 0%                    | 0%                     |
-| [FlightAware Pro Stick Plus](https://flightaware.store/products/pro-stick-plus) | 198                    | 1245              | 48500          | 1.60%                 | 1.02%                   |
-| [ADSBexchange.com Blue](https://amzn.to/40vnv85)    | 199                    | 1230              | 48800          | 3%                    | 0.41%                   |
-| [RTL-SDR v3](https://amzn.to/3MDcNq9)               | 195                    | 800               | 36000          | 4.80%                 | 26.53%                  |
-| [Nooelec v5](https://amzn.to/40ApW9d)               | 197                    | 820               | 35000          | 6%                    | 28.57%                  |
-| [NESDR SMArTee XTR (E4000)](https://amzn.to/3uf51g8) | 190                    | 625               | 32500          | 8.00%                 | 33.67%                  |
+| Receiver | Range (nautical miles) | Aircraft detected | Total messages | Fewer aircraft vs. RadarBox | Fewer messages vs. RadarBox |
+|---|---:|---:|---:|---:|---:|
+| **[AirNav RadarBox FlightStick](https://amzn.to/3FSSql1)** | 200 | 1,250 | 49,000 | 0.00% | 0.00% |
+| **[FlightAware Pro Stick Plus](https://flightaware.store/products/pro-stick-plus)** | 198 | 1,245 | 48,500 | 0.40% | 1.02% |
+| **[ADSBexchange.com Blue](https://amzn.to/40vnv85)** | 199 | 1,230 | 48,800 | 1.60% | 0.41% |
+| **[RTL-SDR v3](https://amzn.to/3MDcNq9)** | 195 | 800 | 36,000 | 36.00% | 26.53% |
+| **[Nooelec v5](https://amzn.to/40ApW9d)** | 197 | 820 | 35,000 | 34.40% | 28.57% |
+| **[NESDR SMArTee XTR (E4000)](https://amzn.to/3uf51g8)** | 190 | 625 | 32,500 | 50.00% | 33.67% |
 
-
-> **Note**: *For simplicity, we rounded these numbers to the nearest hole number or nearest multiple of 100.*
-> **Note**: *Differences were calculated against our highest performing achiever, the AirNav RadarBox FlightStick*
+> **Note:** Percentages show how far each receiver fell below the RadarBox on each count. They are calculated from the rounded counts shown in the table: subtract the receiver's count from the RadarBox count, then divide by the RadarBox count and multiply by 100.
 
 ### Metrics Breakdown:
 
-1. **Consistent Range Performance:**
-   - Across all tested dongles, including those equipped with built-in LNA and filters, the range performance remained practically indistinguishable. The AirNav RadarBox FlightStick maintained a consistent range comparable to other premium options.
-
-2. **Aircraft Detection and Total Messages:**
-   - Notably, the AirNav RadarBox FlightStick showcased a marginal lead, with less than a 3% difference in messages received and aircraft detected during the testing window. While other dongles performed almost equivalently, the RadarBox exhibited a slight edge in these crucial metrics.
-
-3. **Comparisons with RTL-SDR v3 and Nooelec v5:**
-   - In direct comparisons against widely used options like the RTL-SDR v3 and Nooelec v5, all dongles with LNA and filters built in demonstrated a substantial improvement. The RadarBox, in particular, exhibited a over 30% total enhancement in detected aircraft and total messages, showcasing its prowess in real-world scenarios.
-
-4. **Performance Against NESDR SMArTee XTR:**
-   - The AirNav RadarBox FlightStick's performance stood out significantly when compared to the NESDR SMArTee XTR, which utilized the older E4000 tuner. In this context, the RadarBox demonstrated an over 40% collective improvement in both detected aircraft and total messages, emphasizing its superiority in challenging conditions.
+1. **Range:** The three purpose-built ADS-B receivers reached 198 to 200 nautical miles. Across all six receivers, the observed range was 190 to 200 nautical miles.
+2. **Aircraft detection and messages:** The FlightAware detected slightly more aircraft than the ADSBexchange Blue, while the Blue received slightly more messages than the FlightAware.
+3. **RTL-SDR v3 and Nooelec v5:** Both detected 34% to 36% fewer aircraft and received about 27% to 29% fewer messages than the RadarBox.
+4. **NESDR SMArTee XTR:** It detected 50% fewer aircraft and received 33.67% fewer messages than the RadarBox.
 
 ### Additional Considerations:
 
-- **Range Equivalence:** Despite variations in specifications, all tested dongles, including the RadarBox, exhibited practically identical range capabilities.
-  
-- **Consistent Equivalency:** Dongles with built-in LNA and filters maintained remarkable equivalency, with differences well within a margin of error of less than 3% across all categories.
-
-- **Impressive Advantages Over Older Tuners:** The RadarBox's superiority in detected aircraft and total messages was particularly pronounced when compared to the NESDR SMArTee XTR, showcasing the impact of advancements in tuner technology.
+- The observed range was close across the six receivers, but the counts differed much more. Range alone did not tell us how much traffic each receiver would capture.
+- These are results from this test, not a margin of error or proof that the receivers perform equivalently. The comparison does not isolate the effect of any one component, such as the tuner or filter.
 
 ## The Outstanding Performer
 
@@ -166,7 +154,7 @@ ______
 
 ### Conclusion:
 
-While the tested dongles with LNA and filters demonstrated remarkable equivalency, the [**AirNav RadarBox FlightStick's**](https://amzn.to/3FSSql1) marginal lead in aircraft detection and total messages underscores its position as a reliable performer in the realm of ADS-B SDR adapters. Understanding these nuanced metrics provides users with valuable insights for making informed choices based on their specific needs and preferences.
+The [**AirNav RadarBox FlightStick**](https://amzn.to/3FSSql1) is our pick based on this test. It led on both aircraft and messages, though the FlightAware Pro Stick Plus and ADSBexchange.com Blue were within 2% on both counts. The larger differences were between those three purpose-built receivers and the other adapters in this setup.
 
 {{< centerbutton href="https://amzn.to/3FSSql1" >}}Get the AirNav RadarBox FlightStick Today!{{< /centerbutton >}}
 ______

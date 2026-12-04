@@ -86,7 +86,7 @@ Second factors are not interchangeable. They differ enormously in what they resi
 | **SMS codes** | Yes | Partially, via SIM swap | No |
 | **Authenticator app codes** | Yes | Partially, via real-time relay | No |
 | **Push approval** | Yes | Weakly, via prompt bombing | No |
-| **Passkeys or hardware key** | Yes | **Yes** | Yes |
+| **Passkeys or hardware key** | Yes | **Yes** | No |
 
 **Passkeys and FIDO2 hardware keys are the only options on the list which defeat phishing.** The reason is structural rather than incremental: the credential is bound to the origin, so a lookalike domain receives nothing usable. There is no code for a victim to read aloud to an attacker.
 
@@ -94,7 +94,7 @@ A related threat deserves naming, because it defeats methods people assume are s
 
 *Priority order inside this item: passkeys where offered, hardware key for email and finance, authenticator app for everything else, SMS only where nothing better exists.*
 
-{{< figure src="phishing-resistant-second-factor-comparison.webp" alt="Diagram comparing SMS codes, authenticator apps, push approval, and passkeys against credential stuffing, phishing, and session token theft, with passkeys defeating all three" >}}
+{{< figure src="phishing-resistant-second-factor-comparison.webp" alt="Diagram comparing SMS codes, authenticator apps, push approval, and passkeys against credential stuffing, phishing, and session token theft" >}}
 
 Generate and verify time-based codes locally with our **[TOTP and HOTP Generator](/totp-generator/)**, which reads a Base32 secret or an `otpauth://` URI and runs entirely in your browser.
 

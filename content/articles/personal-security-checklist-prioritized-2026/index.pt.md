@@ -85,7 +85,7 @@ Segundos fatores não são intercambiáveis. A proteção de cada um varia muito
 | **Códigos SMS** | Sim | Parcialmente, por troca de SIM | Não |
 | **Códigos de aplicativo autenticador** | Sim | Parcialmente, por retransmissão em tempo real | Não |
 | **Aprovação push** | Sim | Fracamente, por bombardeio de prompts | Não |
-| **Passkeys ou chave de hardware** | Sim | **Sim** | Sim |
+| **Passkeys ou chave de hardware** | Sim | **Sim** | Não |
 
 **Passkeys e chaves de hardware FIDO2 são as únicas opções da lista que vencem phishing.** A razão é estrutural: a credencial é vinculada à origem, então um domínio parecido não recebe nada que possa usar. Não há um código para a vítima ler em voz alta ao atacante.
 
@@ -93,7 +93,7 @@ Uma ameaça relacionada merece ser mencionada, pois derrota métodos que as pess
 
 *Ordem de prioridade: passkeys quando disponíveis, chave de hardware para email e finanças, aplicativo autenticador para o restante e SMS só quando não houver opção melhor.*
 
-{{< figure src="phishing-resistant-second-factor-comparison.webp" alt="Diagrama que compara códigos SMS, aplicativos autenticadores, aprovação push e passkeys frente a preenchimento de credenciais, phishing e roubo de tokens de sessão. Passkeys vencem os três" >}}
+{{< figure src="phishing-resistant-second-factor-comparison.webp" alt="Diagrama que compara códigos SMS, aplicativos autenticadores, aprovação push e passkeys frente a preenchimento de credenciais, phishing e roubo de tokens de sessão." >}}
 
 Gere e valide códigos temporários localmente com nosso **[Gerador TOTP e HOTP](/totp-generator/)**, que lê um segredo Base32 ou um URI `otpauth://` e funciona inteiramente no navegador.
 

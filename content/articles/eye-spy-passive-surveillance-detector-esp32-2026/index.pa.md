@@ -88,7 +88,7 @@ Eye Spy ਸਾਰੇ ਖੋਜ ਇੰਜਣਾਂ ਦੇ ਸੰਕੇਤਾਂ �
 
 ## ਖੋਜ ਇੰਜਣ
 
-{{< figure src="eye-spy-ble-wifi-detection-engines-overview.webp" alt="Eye Spy ਦੇ ਸਮਾਂਤਰ BLE ਅਤੇ WiFi ਖੋਜ ਇੰਜਣਾਂ ਦਾ ਚਿੱਤਰ, ਜੋ AirTag, ਬਾਡੀ ਕੈਮਰੇ, ALPR ਸਿਸਟਮ ਅਤੇ ਡਰੋਨ ਲੱਭ ਕੇ ਭਰੋਸਾ-ਅੰਕ ਖ਼ਤਰਾ ਮਾਡਲ ਨੂੰ ਸੰਕੇਤ ਦਿੰਦੇ ਹਨ" >}}
+{{< figure src="eye-spy-ble-wifi-detection-engines-overview.webp" alt="Eye Spy ਵਾਰੀ-ਵਾਰੀ Bluetooth, Wi-Fi ਐਕਸੈੱਸ ਪੁਆਇੰਟ ਅਤੇ Wi-Fi ਮਾਨੀਟਰ ਮੋਡ ਸਕੈਨ ਕਰਦਾ ਹੈ ਅਤੇ ਨਤੀਜਿਆਂ ਤੋਂ ਇੱਕ ਭਰੋਸਾ ਸਕੋਰ ਬਣਾਉਂਦਾ ਹੈ।" >}}
 
 Eye Spy ਲਗਾਤਾਰ ਚੱਕਰ ਵਿੱਚ ਤਿੰਨ ਵੱਖਰੇ ਸਕੈਨ ਪੜਾਅ ਚਲਾਉਂਦਾ ਹੈ:
 

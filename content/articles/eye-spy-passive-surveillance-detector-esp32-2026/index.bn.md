@@ -88,7 +88,7 @@ Eye Spy একটি **আস্থার স্কোর মডেল** ব্�
 
 ## শনাক্তকরণ ইঞ্জিন
 
-{{< figure src="eye-spy-ble-wifi-detection-engines-overview.webp" alt="Eye Spy-এর সমান্তরাল BLE ও WiFi শনাক্তকরণ ইঞ্জিনের চিত্র। এগুলো AirTag, বডি ক্যামেরা, ALPR সিস্টেম ও ড্রোন খোঁজে এবং ফলাফল আস্থার স্কোরভিত্তিক হুমকি মডেলে পাঠায়" >}}
+{{< figure src="eye-spy-ble-wifi-detection-engines-overview.webp" alt="Eye Spy পর্যায়ক্রমে Bluetooth, Wi-Fi অ্যাক্সেস পয়েন্ট ও Wi-Fi মনিটর স্ক্যানের ফল মিলিয়ে একটি আস্থার স্কোর তৈরি করে।" >}}
 
 Eye Spy একটানা তিনটি স্ক্যান পর্যায় ঘুরিয়ে চালায়:
 

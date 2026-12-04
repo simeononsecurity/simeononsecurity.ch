@@ -129,7 +129,7 @@ C0:49:EF - Espressif Inc. (ESP32-C6)
 
 ______
 
-{{< figure src="flockyou-oui-detection-methodology-overview.webp" alt="رسم يوضح مسار كشف Flock-You: يطابق ESP32 في وضع Wi-Fi غير المقيّد عناوين MAC للإطارات مع مُعرّفات OUI المعروفة لكاميرات Flock، ويفحص طلبات البحث العامة، ويقيّم RSSI لتأكيد الكشف" >}}
+{{< figure src="flockyou-oui-detection-methodology-overview.webp" alt="يقارن FlockYou العناوين المرصودة مع 31 بادئة OUI مدرجة، ويفحص أنماط طلبات البحث العامة ويستخدم قوة الإشارة لتقييم الرصد." >}}
 
 {{< stscollective-ad "flockyou" >}}
 

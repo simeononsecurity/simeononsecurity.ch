@@ -85,7 +85,7 @@ Tweede factoren zijn niet onderling uitwisselbaar. Ze verschillen sterk in de aa
 | **Sms-codes** | Ja | Gedeeltelijk, via simwissel | Nee |
 | **Codes uit een authenticator-app** | Ja | Gedeeltelijk, via realtime doorsturen | Nee |
 | **Pushgoedkeuring** | Ja | Zwak, via meldingsbombardementen | Nee |
-| **Passkeys of hardwarebeveiligingssleutel** | Ja | **Ja** | Ja |
+| **Passkeys of hardwarebeveiligingssleutel** | Ja | **Ja** | Nee |
 
 **Passkeys en FIDO2-hardwarebeveiligingssleutels zijn de enige opties op de lijst die phishing tegenhouden.** Dat komt door de opzet, niet door een kleine verbetering: het aanmeldgegeven is aan de oorsprong gebonden, zodat een lookalike-domein niets bruikbaars ontvangt. Het slachtoffer krijgt geen code die het aan een aanvaller kan voorlezen.
 
@@ -93,7 +93,7 @@ Een verwante dreiging verdient een naam, omdat die methoden ondermijnt die mense
 
 *Prioriteit binnen dit punt: gebruik passkeys als ze beschikbaar zijn, een hardwarebeveiligingssleutel voor e-mail en financiën, een authenticator-app voor de rest en sms alleen als niets beters beschikbaar is.*
 
-{{< figure src="phishing-resistant-second-factor-comparison.webp" alt="Diagram dat sms-codes, authenticator-apps, pushgoedkeuring en passkeys vergelijkt voor credential stuffing, phishing en diefstal van sessietokens. Passkeys houden alle drie tegen." >}}
+{{< figure src="phishing-resistant-second-factor-comparison.webp" alt="Diagram dat sms-codes, authenticator-apps, pushgoedkeuring en passkeys vergelijkt voor credential stuffing, phishing en diefstal van sessietokens." >}}
 
 Genereer en controleer tijdgebaseerde codes lokaal met onze **[TOTP- en HOTP-generator](/totp-generator/)**. De tool leest een Base32-geheim of een `otpauth://`-URI en draait volledig in je browser.
 

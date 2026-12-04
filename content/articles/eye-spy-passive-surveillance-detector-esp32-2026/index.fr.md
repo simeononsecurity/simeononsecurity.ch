@@ -88,7 +88,7 @@ Ces mécanismes impliquent que :
 
 ## Moteurs de détection
 
-{{< figure src="eye-spy-ble-wifi-detection-engines-overview.webp" alt="Schéma des moteurs parallèles BLE et WiFi d’Eye Spy, qui recherchent AirTag, caméras-piétons, systèmes ALPR et drones, puis transmettent les signaux au modèle de menace fondé sur un score de confiance" >}}
+{{< figure src="eye-spy-ble-wifi-detection-engines-overview.webp" alt="Eye Spy combine les résultats de scans successifs du Bluetooth, des points d’accès Wi-Fi et du Wi-Fi en mode moniteur en un score de confiance." >}}
 
 Eye Spy alterne en continu entre trois phases de scan :
 

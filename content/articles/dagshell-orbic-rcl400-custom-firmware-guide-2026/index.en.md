@@ -1,7 +1,7 @@
 ---
 title: "DagShell Custom Firmware for Orbic RCL400: 2026 Guide"
 date: 2026-05-28
-lastmod: 2026-10-11
+lastmod: 2026-12-03
 toc: true
 draft: false
 description: "A technical guide to DagShell firmware for the Orbic RCL400, covering installation, privacy tools, wardriving, and research limits."
@@ -1022,30 +1022,11 @@ ______
 
 ### Installation Together
 
-**Pre-Flashed Option** (Easiest):
-- Purchase from **STS Collective**: [Pre-flashed Orbic RCL400 with RayHunter + DagShell](https://stscollective.com/products/orbic-rcl400-rayhunter-dagshell-hotspot)
-- **Ready to use** out of box
-- Both firmware versions **tested and verified**
-- **No installation hassle**
+On a prepared Orbic RC400L, join the hotspot's Wi-Fi and open Rayhunter at `http://192.168.1.1:8080` and DagShell at `https://192.168.1.1:8443/`. These are separate web listeners. Check that the Rayhunter recording and the DagShell status views both update on your unit. [EFF web UI documentation](https://efforg.github.io/rayhunter/using-rayhunter.html#the-web-ui) · [DagShell dashboard access](https://github.com/dagnazty/DagShell#accessing)
 
-**DIY Installation**:
-1. **Flash RayHunter first** (see our [How to Flash RayHunter Devices guide](/articles/how-to-flash-rayhunter-devices-complete-guide/))
-2. **Then flash DagShell** (both can coexist)
-3. **RayHunter** runs on default ports
-4. **DagShell** runs on port 8443
-5. Access both via different browser tabs
+STS Collective offers a [prepared Orbic RC400L with Rayhunter and DagShell](https://stscollective.com/discount/SIMEONONSECURITY?redirect=%2Fproducts%2Forbic-rcl400-rayhunter-dagshell-hotspot). Use **SIMEONONSECURITY** for up to 20% off eligible items.
 
-**No Conflicts**:
-- RayHunter uses port **80/443**
-- DagShell uses port **8443**
-- They don't interfere with each other
-- Run **simultaneously**
-
-Skipping the DIY route? The pre-flashed **[Orbic RCL400 with RayHunter and DagShell](https://stscollective.com/products/orbic-rcl400-rayhunter-dagshell-hotspot)** ships ready to use, and reader code **SIMEONONSECURITY** takes up to 20% off at STS Collective.
-
-{{< centerbutton href="https://stscollective.com/discount/SIMEONONSECURITY" >}}
-  Shop the Pre-Flashed RCL400, Save 20%
-{{< /centerbutton >}}
+The [three-dashboard Orbic privacy lab](/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/) covers RayScout and a baseline check for all three services. Read the [RayScout overview](/articles/rayscout-orbic-rc400l-rf-monitoring/) before adding Wi-Fi observations and optional sensors.
 
 ______
 

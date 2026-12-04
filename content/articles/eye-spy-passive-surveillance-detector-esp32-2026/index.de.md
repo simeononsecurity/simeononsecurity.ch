@@ -88,7 +88,7 @@ Zusammen bedeuten diese beiden Mechanismen:
 
 ## Erkennungs-Engines
 
-{{< figure src="eye-spy-ble-wifi-detection-engines-overview.webp" alt="Diagramm der parallelen BLE- und WiFi-Erkennungs-Engines von Eye Spy, die nach AirTags, Bodycams, ALPR-Systemen und Drohnen suchen und Signale in das Bedrohungsmodell mit Konfidenzbewertung einspeisen" >}}
+{{< figure src="eye-spy-ble-wifi-detection-engines-overview.webp" alt="Eye Spy berechnet einen gemeinsamen Konfidenzwert aus aufeinanderfolgenden Scans von Bluetooth, WLAN-Zugangspunkten und WLAN im Monitormodus." >}}
 
 Eye Spy durchläuft fortlaufend drei unterschiedliche Scanphasen:
 

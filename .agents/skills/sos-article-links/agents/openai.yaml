@@ -1,0 +1,4 @@
+interface:
+  display_name: "SimeonOnSecurity Article Links"
+  short_description: "Verify article links and place citations near claims"
+  default_prompt: "Use $sos-article-links to verify this article’s sources and repair its internal links."

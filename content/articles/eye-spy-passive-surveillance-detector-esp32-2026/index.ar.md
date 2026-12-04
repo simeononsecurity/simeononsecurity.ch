@@ -88,7 +88,7 @@ Atom Lite منصة مستقلة ومتكاملة. **لا حاجة إلى الل�
 
 ## محركات الرصد
 
-{{< figure src="eye-spy-ble-wifi-detection-engines-overview.webp" alt="رسم لمحركي BLE وWiFi المتوازيين في Eye Spy وهما يبحثان عن AirTag وكاميرات الجسم وأنظمة ALPR والطائرات المسيّرة، ثم يرسلان النتائج إلى نموذج التهديد القائم على درجات الثقة" >}}
+{{< figure src="eye-spy-ble-wifi-detection-engines-overview.webp" alt="يجمع Eye Spy نتائج المسح المتتابع عبر Bluetooth ونقاط وصول Wi-Fi ووضع مراقبة Wi-Fi في درجة ثقة واحدة." >}}
 
 ينتقل Eye Spy باستمرار بين ثلاث مراحل للفحص:
 

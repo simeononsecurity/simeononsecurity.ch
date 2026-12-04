@@ -3,7 +3,7 @@ title: "How to Flash Rayhunter Devices: Complete Guide"
 draft: false
 toc: true
 date: 2026-03-09
-lastmod: 2026-10-11
+lastmod: 2026-12-03
 description: "Flash and configure Rayhunter for IMSI catcher detection. Check supported devices, install firmware, verify operation, and troubleshoot common failures."
 tags: ["Rayhunter", "IMSI catcher", "cell site simulator", "mobile security", "surveillance detection", "privacy protection", "Orbic RC400L", "TP-Link M7350", "mobile hotspot", "device flashing", "cybersecurity", "wireless security", "surveillance countermeasures", "EFF", "privacy tools", "Rayhunter for sale", "installation guide", "configuration", "supported devices", "network security"]
 cover: "/img/cover/rayhunter.webp"
@@ -701,6 +701,8 @@ Whether you're a journalist, activist, security professional, or privacy-conscio
 {{< centerbutton href="https://stscollective.com/discount/SIMEONONSECURITY" >}}
   Shop Rayhunter Devices, Save 20%
 {{< /centerbutton >}}
+
+If you already run Rayhunter on an Orbic RC400L, follow the [RayScout setup guide](/articles/install-rayscout-orbic-rc400l/) for the Wi-Fi and cellular observation dashboard. The [Orbic privacy lab](/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/) covers all three local dashboards and checks to run after a reboot.
 
 ## References
 

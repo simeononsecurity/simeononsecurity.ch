@@ -22,7 +22,7 @@ As Informações Compartimentadas Sensíveis (**SCI**) são um nível de classif
 
 ### Entendendo as Informações Compartimentadas Sensíveis
 
-{{< figure src="sci-classification-levels-intelligence-sources.webp" alt="Diagrama que mostra os níveis de classificação das Informações Compartimentadas Sensíveis vinculados a fontes, métodos e operações de inteligência" >}}
+{{< figure src="sci-classification-levels-intelligence-sources.webp" alt="Diagrama que distingue os níveis de classificação dos controles de acesso SCI para fontes, métodos e processos analíticos de inteligência" >}}
 
 As Informações Compartimentadas Sensíveis abrangem informações classificadas mais sensíveis e restritas do que as informações classificadas padrão. Em geral, relacionam-se a fontes, métodos e operações de inteligência, além de informações obtidas de governos ou entidades estrangeiras. A SCI recebe diferentes níveis de classificação conforme sua sensibilidade e o possível dano que sua divulgação causaria à segurança nacional.
 

@@ -85,7 +85,7 @@ I fattori aggiuntivi non sono intercambiabili. Differiscono molto negli attacchi
 | **Codici SMS** | Sì | In parte, tramite SIM swap | No |
 | **Codici delle app di autenticazione** | Sì | In parte, tramite relay in tempo reale | No |
 | **Approvazione push** | Sì | Debolmente, tramite bombardamento di richieste | No |
-| **Passkey o chiave hardware** | Sì | **Sì** | Sì |
+| **Passkey o chiave hardware** | Sì | **Sì** | No |
 
 **Passkey e chiavi hardware FIDO2 sono le uniche opzioni nell'elenco che sconfiggono il phishing.** La ragione è strutturale, non incrementale: la credenziale è associata all'origine, quindi un dominio simile non riceve nulla di utilizzabile. Non c'è un codice che la vittima possa leggere ad alta voce all'aggressore.
 
@@ -93,7 +93,7 @@ Va nominata anche una minaccia correlata, perché neutralizza metodi che molti c
 
 *Ordine di priorità: passkey quando disponibili, chiave hardware per e-mail e finanze, app di autenticazione per il resto, SMS solo quando non esiste un'opzione migliore.*
 
-{{< figure src="phishing-resistant-second-factor-comparison.webp" alt="Diagramma che confronta codici SMS, app di autenticazione, approvazione push e passkey rispetto a credential stuffing, phishing e furto di token di sessione. Le passkey li contrastano tutti." >}}
+{{< figure src="phishing-resistant-second-factor-comparison.webp" alt="Diagramma che confronta codici SMS, app di autenticazione, approvazione push e passkey rispetto a credential stuffing, phishing e furto di token di sessione." >}}
 
 Genera e verifica localmente codici basati sul tempo con il nostro **[Generatore TOTP e HOTP](/totp-generator/)**, che legge un segreto Base32 o un URI `otpauth://` e funziona interamente nel browser.
 

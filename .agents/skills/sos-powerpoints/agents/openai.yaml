@@ -1,0 +1,4 @@
+interface:
+  display_name: "SimeonOnSecurity PowerPoint"
+  short_description: "Build and verify editable teaching and briefing decks"
+  default_prompt: "Use $sos-powerpoints to build an editable briefing deck from this SimeonOnSecurity article."

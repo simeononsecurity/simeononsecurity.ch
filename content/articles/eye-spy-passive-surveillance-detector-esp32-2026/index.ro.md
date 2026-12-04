@@ -88,7 +88,7 @@ Fiecare *tip* de detecție are o **pauză de 120 de secunde** înainte ca aceea�
 
 ## Motoare de detecție
 
-{{< figure src="eye-spy-ble-wifi-detection-engines-overview.webp" alt="Diagramă a motoarelor BLE și WiFi paralele din Eye Spy, care caută AirTaguri, camere corporale, sisteme ALPR și drone și trimit rezultatele către modelul de amenințare bazat pe scorul de încredere" >}}
+{{< figure src="eye-spy-ble-wifi-detection-engines-overview.webp" alt="Eye Spy combină rezultatele scanărilor succesive Bluetooth, ale punctelor de acces Wi-Fi și ale rețelelor Wi-Fi în modul monitor într-un singur scor de încredere." >}}
 
 Eye Spy alternează continuu între trei faze de scanare:
 

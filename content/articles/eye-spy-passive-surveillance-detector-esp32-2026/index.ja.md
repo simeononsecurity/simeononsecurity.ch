@@ -88,7 +88,7 @@ Eye Spyは、各検出エンジンからの信号を1つの整数にまとめる
 
 ## 検出エンジン
 
-{{< figure src="eye-spy-ble-wifi-detection-engines-overview.webp" alt="Eye Spyの並列BLE・WiFi検出エンジンの図です。AirTag、ボディカメラ、ALPRシステム、ドローンを探し、信頼度スコアの脅威モデルに結果を送ります" >}}
+{{< figure src="eye-spy-ble-wifi-detection-engines-overview.webp" alt="Eye SpyがBluetooth、Wi-Fiアクセスポイント、Wi-Fiモニターモードを順にスキャンし、観測結果を1つの信頼度スコアにまとめる図。" >}}
 
 Eye Spyは、次の3段階のスキャンを継続的に切り替えます。
 

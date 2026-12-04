@@ -1,0 +1,4 @@
+interface:
+  display_name: "SimeonOnSecurity Link Previews"
+  short_description: "Prepare and verify article sharing cards"
+  default_prompt: "Use $sos-link-previews to verify the sharing image and description for this article."
