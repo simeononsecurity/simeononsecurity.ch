@@ -368,6 +368,12 @@
   catches heavily code-mixed files that paragraph-level language detection
   misses. Translate reader-facing phrases, then rerun the strict checker and
   inspect the remaining phrase report manually.
+  Keep product names such as `OneDrive` and `eDiscovery` intact and translate
+  generic terms such as `delegation` and `hold` in prose and figure alt text.
+  A product name does not make an adjoining generic phrase an official label.
+  Verify exact interface labels against the product documentation before
+  retaining English. Check each taxonomy value independently: the strict
+  checker also blocks an unchanged `online scams` tag within a translated list.
   For German, Dutch, and Portuguese bilingual expansions, the checker uses
   locale markers, including recognized compound stems, to decide whether added
   wording enters manual review. An unrecognized suffix does not clear a strict

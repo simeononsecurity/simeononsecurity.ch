@@ -2215,6 +2215,17 @@ class FencedProseTests(unittest.TestCase):
                 {},
             )
 
+    def test_flags_one_copied_generic_tag_in_a_translated_tag_list(self):
+        source = {"tags": ["phishing", "common indicators", "online scams"]}
+        partially_translated = {"tags": ["phishing", "indicatori comuni", "online scams"]}
+        localized = {"tags": ["phishing", "indicatori comuni", "truffe online"]}
+
+        self.assertEqual(
+            copied_generic_english_taxonomy(source, partially_translated, "it"),
+            {"tags": ["online scams"]},
+        )
+        self.assertEqual(copied_generic_english_taxonomy(source, localized, "it"), {})
+
     def test_strict_gate_blocks_unchanged_generic_english_taxonomy(self):
         with TemporaryDirectory() as temporary_directory:
             bundle = Path(temporary_directory).resolve() / "browser-guide"

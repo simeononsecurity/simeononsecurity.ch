@@ -85,6 +85,7 @@ GENERIC_ENGLISH_TAXONOMY_LABELS = {
     "cross platform",
     "data privacy",
     "internet privacy",
+    "online scams",
     "open source",
     "python interpreter",
     "python security documentation",
