@@ -3,7 +3,7 @@ title: "RayHunter 2026: Sicherheitsanalyse und bewährte Vorgehensweisen"
 draft: false
 toc: true
 date: 2026-03-10
-lastmod: 2026-11-20
+lastmod: 2026-12-04
 description: "Bewerte RayHunter-Sicherheitsrisiken, Bereitstellungskontrollen, Compliance-Anforderungen und Betriebsabläufe für Erkennungssysteme."
 tags: ["RayHunter-Gerät", "Sicherheitsanalyse", "bewährte Vorgehensweisen", "Risikobewertung", "Regelkonformität", "IMSI-Abfanggerät", "Überwachungserkennung", "Sicherheitsarchitektur", "Bedrohungsmodellierung", "Datenschutz", "Unternehmenssicherheit", "professionelle Bereitstellung", "Sicherheitsstandards", "Datenschutzrahmen", "Betriebssicherheit", "Bedrohungsinformationen", "Sicherheitsgovernance", "Datenschutz", "Gegenmaßnahmen gegen Überwachung", "Sicherheitskontrollen"]
 cover: "/img/cover/rayhunter-security-analysis-best-practices-2026.webp"
@@ -1281,6 +1281,8 @@ Suchst du passende Hardware für eine Bereitstellung wie oben beschrieben? **[Ra
 {{< centerbutton href="https://stscollective.com/discount/SIMEONONSECURITY" >}}
   RayHunter-Geräte kaufen und 20 % sparen
 {{< /centerbutton >}}
+
+Lesen Sie für einen Orbic RC400L die [RayScout-Übersicht](/articles/rayscout-orbic-rc400l-rf-monitoring/), um WLAN-Beobachtungen und Beobachtungen der versorgenden Mobilfunkzelle von einem heuristischen Rayhunter-Alarm zu unterscheiden. Das [Orbic-Datenschutzlabor](/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/) enthält eine Ausgangsprüfung für alle drei Dashboards.
 
 ## Quellen
 

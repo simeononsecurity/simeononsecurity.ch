@@ -3,7 +3,7 @@ title: "RayHunter 2026：安全分析与最佳实践"
 draft: false
 toc: true
 date: 2026-03-10
-lastmod: 2026-11-20
+lastmod: 2026-12-04
 description: "评估 RayHunter 检测系统的安全风险、部署控制、合规要求和运维实践。"
 tags: ["RayHunter 设备", "安全分析", "最佳实践", "风险评估", "法规遵从", "IMSI 捕获设备", "监控信号检测", "安全架构", "威胁建模", "隐私保护", "企业安全", "专业部署", "安全标准", "隐私框架", "运营安全", "威胁情报", "安全治理", "隐私工程", "反监控措施", "安全控制"]
 cover: "/img/cover/rayhunter-security-analysis-best-practices-2026.webp"
@@ -1258,7 +1258,7 @@ class RayHunterAuditFramework:
 - **5G 网络安全**影响及检测能力
 - **人工智能和机器学习**的整合
 - **量子计算**对加密和安全的影响
-- **物联网（IoT）**和联网设备监控
+- **物联网**（IoT）和联网设备监控
 
 **法规发展**：
 - 新兴隐私法规及其执法方式
@@ -1276,11 +1276,13 @@ class RayHunterAuditFramework:
 
 *投资于全面的安全架构、专业培训和持续改进计划，可帮助组织建立可靠的监控信号检测能力，同时降低隐私及安全事件带来的法律、运营和声誉风险。*
 
-需要为上述部署寻找合规硬件？STS Collective 提供 **[兼容 RayHunter 的设备](https://stscollective.com/collections/rayhunter)**，使用读者优惠码 **SIMEONONSECURITY** 可享最高 20% 折扣。
+需要为上述部署寻找合规硬件？STS Collective 提供 [**兼容 RayHunter 的设备**](https://stscollective.com/collections/rayhunter)，使用读者优惠码 **SIMEONONSECURITY** 可享最高 20% 折扣。
 
 {{< centerbutton href="https://stscollective.com/discount/SIMEONONSECURITY" >}}
   选购 RayHunter 设备，立省 20%
 {{< /centerbutton >}}
+
+对于 Orbic RC400L，请阅读 [RayScout 概览](/articles/rayscout-orbic-rc400l-rf-monitoring/)，区分 Wi‑Fi 和服务小区观测结果与 Rayhunter 的启发式告警。[Orbic 隐私实验室](/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/)包含针对全部三个仪表板的基线检查。
 
 ## 参考资料
 

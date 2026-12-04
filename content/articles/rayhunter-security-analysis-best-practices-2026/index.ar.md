@@ -3,7 +3,7 @@ title: "RayHunter 2026: تحليل الأمان وأفضل الممارسات"
 draft: false
 toc: true
 date: 2026-03-10
-lastmod: 2026-11-20
+lastmod: 2026-12-04
 description: "قيّم مخاطر RayHunter الأمنية، وضوابط النشر، ومتطلبات الامتثال، وممارسات تشغيل أنظمة الكشف."
 tags: ["جهاز رايهانتر", "تحليل الأمان", "أفضل الممارسات", "تقييم المخاطر", "الامتثال", "كاشف IMSI", "كشف المراقبة", "بنية الأمان", "نمذجة التهديدات", "حماية الخصوصية", "أمن المؤسسات", "النشر الاحترافي", "معايير الأمان", "أطر الخصوصية", "الأمن التشغيلي", "استخبارات التهديدات", "حوكمة الأمان", "هندسة الخصوصية", "تدابير مضادة للمراقبة", "ضوابط الأمان"]
 cover: "/img/cover/rayhunter-security-analysis-best-practices-2026.webp"
@@ -1281,6 +1281,8 @@ class RayHunterAuditFramework:
 {{< centerbutton href="https://stscollective.com/discount/SIMEONONSECURITY" >}}
   اشترِ أجهزة RayHunter ووفر 20%
 {{< /centerbutton >}}
+
+لجهاز Orbic RC400L، اقرأ [نظرة عامة على RayScout](/articles/rayscout-orbic-rc400l-rf-monitoring/) للتمييز بين ملاحظات Wi‑Fi وملاحظات الخلية الخادمة وتنبيه Rayhunter الاستدلالي. يتضمن [مختبر الخصوصية لـ Orbic](/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/) فحصًا أساسيًا للوحات المعلومات الثلاث.
 
 ## المراجع
 

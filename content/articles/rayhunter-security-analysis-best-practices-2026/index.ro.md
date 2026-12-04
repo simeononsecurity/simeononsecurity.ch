@@ -3,7 +3,7 @@ title: "RayHunter 2026: analiză de securitate și bune practici"
 draft: false
 toc: true
 date: 2026-03-10
-lastmod: 2026-11-20
+lastmod: 2026-12-04
 description: "Evaluează riscurile de securitate RayHunter, controalele de implementare, cerințele de conformitate și practicile operaționale ale sistemelor de detectare."
 tags: ["dispozitiv RayHunter", "analiză de securitate", "bune practici", "evaluarea riscurilor", "conformitate", "captator IMSI", "detectarea supravegherii", "arhitectură de securitate", "modelarea amenințărilor", "protecția vieții private", "securitate enterprise", "implementare profesională", "standarde de securitate", "cadre de confidențialitate", "securitate operațională", "informații despre amenințări", "guvernanță de securitate", "ingineria confidențialității", "contramăsuri de supraveghere", "controale de securitate"]
 cover: "/img/cover/rayhunter-security-analysis-best-practices-2026.webp"
@@ -1281,6 +1281,8 @@ Ai nevoie de hardware compatibil cu implementarea descrisă? **[Dispozitive comp
 {{< centerbutton href="https://stscollective.com/discount/SIMEONONSECURITY" >}}
   Cumpără dispozitive RayHunter și economisește 20%
 {{< /centerbutton >}}
+
+Pentru Orbic RC400L, consultați [prezentarea RayScout](/articles/rayscout-orbic-rc400l-rf-monitoring/) pentru a deosebi observațiile Wi-Fi și ale celulei care deservește dispozitivul de o alertă euristică Rayhunter. [Laboratorul de confidențialitate Orbic](/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/) include o verificare de referință pentru toate cele trei tablouri de bord.
 
 ## Referințe
 

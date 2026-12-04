@@ -3,7 +3,7 @@ title: "RayHunter 2026: anàlisi de seguretat i bones pràctiques"
 draft: false
 toc: true
 date: 2026-03-10
-lastmod: 2026-11-20
+lastmod: 2026-12-04
 description: "Avalua els riscos de seguretat de RayHunter, els controls de desplegament, els requisits de compliment i les pràctiques operatives dels sistemes de detecció."
 tags: ["dispositiu RayHunter", "anàlisi de seguretat", "bones pràctiques", "avaluació de riscos", "compliment", "capturador IMSI", "detecció de vigilància", "arquitectura de seguretat", "modelatge d'amenaces", "protecció de la privadesa", "seguretat empresarial", "desplegament professional", "estàndards de seguretat", "marcs de privadesa", "seguretat operativa", "intel·ligència d'amenaces", "governança de seguretat", "enginyeria de privadesa", "contramesures de vigilància", "controls de seguretat"]
 cover: "/img/cover/rayhunter-security-analysis-best-practices-2026.webp"
@@ -1281,6 +1281,8 @@ Necessites maquinari compatible amb el desplegament descrit? **[Dispositius comp
 {{< centerbutton href="https://stscollective.com/discount/SIMEONONSECURITY" >}}
   Compra dispositius RayHunter i estalvia un 20%
 {{< /centerbutton >}}
+
+Per a l'Orbic RC400L, llegiu la [visió general de RayScout](/articles/rayscout-orbic-rc400l-rf-monitoring/) per distingir les observacions de Wi-Fi i de la cel·la que dona servei d'una alerta heurística de Rayhunter. El [laboratori de privadesa d'Orbic](/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/) inclou una comprovació de referència dels tres taulers.
 
 ## Referències
 

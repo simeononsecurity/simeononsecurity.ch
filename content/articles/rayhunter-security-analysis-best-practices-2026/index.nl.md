@@ -3,7 +3,7 @@ title: "RayHunter 2026: beveiligingsanalyse en aanbevolen werkwijzen"
 draft: false
 toc: true
 date: 2026-03-10
-lastmod: 2026-11-20
+lastmod: 2026-12-04
 description: "Beoordeel beveiligingsrisico’s, implementatiecontroles, nalevingsvereisten en operationele werkwijzen voor RayHunter-detectiesystemen."
 tags: ["RayHunter-apparaat", "beveiligingsanalyse", "aanbevolen werkwijzen", "risicobeoordeling", "naleving", "IMSI-afluisterapparaat", "surveillancedetectie", "beveiligingsarchitectuur", "dreigingsmodellering", "privacybescherming", "bedrijfsbeveiliging", "professionele implementatie", "beveiligingsnormen", "privacykaders", "operationele beveiliging", "dreigingsinformatie", "beveiligingsbestuur", "privacytechniek", "maatregelen tegen surveillance", "beveiligingsmaatregelen"]
 cover: "/img/cover/rayhunter-security-analysis-best-practices-2026.webp"
@@ -1281,6 +1281,8 @@ Hardware die aan de eisen hierboven voldoet nodig? **[RayHunter-compatibele appa
 {{< centerbutton href="https://stscollective.com/discount/SIMEONONSECURITY" >}}
   RayHunter-apparaten kopen, 20% besparen
 {{< /centerbutton >}}
+
+Lees voor een Orbic RC400L het [RayScout-overzicht](/articles/rayscout-orbic-rc400l-rf-monitoring/) om waarnemingen van wifi en de verbonden mobiele cel te onderscheiden van een heuristische waarschuwing van Rayhunter. Het [Orbic-privacylab](/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/) bevat een nulmeting voor alle drie de dashboards.
 
 ## Bronnen
 

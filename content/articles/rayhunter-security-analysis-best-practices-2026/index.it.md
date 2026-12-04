@@ -3,7 +3,7 @@ title: "RayHunter 2026: analisi della sicurezza e buone pratiche"
 draft: false
 toc: true
 date: 2026-03-10
-lastmod: 2026-11-20
+lastmod: 2026-12-04
 description: "Valuta i rischi di sicurezza di RayHunter, i controlli di distribuzione, i requisiti di conformità e le pratiche operative dei sistemi di rilevamento."
 tags: ["dispositivo RayHunter", "analisi della sicurezza", "buone pratiche", "valutazione dei rischi", "conformità", "dispositivo di intercettazione IMSI", "rilevamento della sorveglianza", "architettura di sicurezza", "modellazione delle minacce", "tutela della privacy", "sicurezza aziendale", "distribuzione professionale", "standard di sicurezza", "quadri per la privacy", "sicurezza operativa", "intelligence sulle minacce", "governance della sicurezza", "tutela dei dati fin dalla progettazione", "contromisure alla sorveglianza", "controlli di sicurezza"]
 cover: "/img/cover/rayhunter-security-analysis-best-practices-2026.webp"
@@ -1281,6 +1281,8 @@ Ti serve hardware conforme alla distribuzione descritta? **[Dispositivi compatib
 {{< centerbutton href="https://stscollective.com/discount/SIMEONONSECURITY" >}}
   Acquista i dispositivi RayHunter e risparmia il 20%
 {{< /centerbutton >}}
+
+Per un Orbic RC400L, leggi la [panoramica di RayScout](/articles/rayscout-orbic-rc400l-rf-monitoring/) per distinguere le osservazioni Wi-Fi e della cella servente da un avviso euristico di Rayhunter. Il [laboratorio Orbic per la tutela della riservatezza](/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/) include una verifica di riferimento per tutte e tre le dashboard.
 
 ## Riferimenti
 
