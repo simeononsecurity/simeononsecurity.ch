@@ -38,7 +38,7 @@ coverCaption: ""
 | **需要配置什么？** | 连接器和应用路由 | 应用、身份提供商和策略 |
 | **成功证明什么？** | 能通过该路由访问源站 | 请求符合已配置的策略 |
 
-**身份提供商（IdP）**负责验证访客身份。**Access 策略**定义采取的操作和匹配条件。Allow (允许) 允许符合条件的用户访问。Bypass (绕过) 会对符合条件的流量停用 Access 强制执行。[Access 策略参考](https://developers.cloudflare.com/cloudflare-one/access-controls/policies/)。
+**身份提供商（IdP**）负责验证访客身份。**Access 策略**定义采取的操作和匹配条件。Allow (允许) 允许符合条件的用户访问。Bypass (绕过) 会对符合条件的流量停用 Access 强制执行。[Access 策略参考](https://developers.cloudflare.com/cloudflare-one/access-controls/policies/)。
 
 ## 跟踪一次浏览器请求
 
@@ -122,7 +122,7 @@ coverCaption: ""
 
 **信任 Access 身份的源站**应验证已签名的应用令牌。Cloudflare 会在 **`Cf-Access-Jwt-Assertion`** 标头中转发令牌。标头存在本身不能证明令牌真实。[Cloudflare JWT 验证](https://developers.cloudflare.com/cloudflare-one/access-controls/applications/http-apps/authorization-cookie/validating-json/)。
 
-**JSON Web Token（JWT）**包含已签名的声明。将 Access 身份集成到源站时，应使用文档指定的验证方法，包括预期的签发者和应用受众。解码令牌并读取其中的邮箱字段不足以完成验证。
+**JSON Web Token（JWT**）包含已签名的声明。将 Access 身份集成到源站时，应使用文档指定的验证方法，包括预期的签发者和应用受众。解码令牌并读取其中的邮箱字段不足以完成验证。
 
 **Issuer** 标明令牌的签发机构。**Audience** 标明令牌对应的应用。使用受支持的验证库检查令牌是否有效以及是否过期，避免自行实现签名检查。
 

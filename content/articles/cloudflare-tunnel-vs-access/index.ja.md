@@ -38,7 +38,7 @@ coverCaption: ""
 | **何を設定する？** | コネクターとアプリのルート | アプリ、ID プロバイダー、ポリシー |
 | **成功によって何が分かる？** | ルート経由でオリジンに到達できる | リクエストが設定済みポリシーを満たした |
 
-**ID プロバイダー（IdP）**は訪問者を認証します。**Access ポリシー**はアクションと一致条件を定義します。Allow (許可) は条件に合うユーザーを許可します。Bypass (Access の適用をスキップ) は条件に合うトラフィックについて Access の適用を無効にします。[Access ポリシーのリファレンス](https://developers.cloudflare.com/cloudflare-one/access-controls/policies/)。
+**ID プロバイダー（IdP**）は訪問者を認証します。**Access ポリシー**はアクションと一致条件を定義します。Allow (許可) は条件に合うユーザーを許可します。Bypass (Access の適用をスキップ) は条件に合うトラフィックについて Access の適用を無効にします。[Access ポリシーのリファレンス](https://developers.cloudflare.com/cloudflare-one/access-controls/policies/)。
 
 ## ブラウザーのリクエストを追う
 
@@ -122,7 +122,7 @@ coverCaption: ""
 
 Access の ID を信頼する**オリジンは、署名済みのアプリトークンを検証する必要があります。** Cloudflare は **`Cf-Access-Jwt-Assertion`** ヘッダーでトークンを転送します。ヘッダーがあるだけでは真正性を証明できません。[Cloudflare の JWT 検証](https://developers.cloudflare.com/cloudflare-one/access-controls/applications/http-apps/authorization-cookie/validating-json/)。
 
-**JSON Web Token（JWT）**には署名済みのクレームが含まれます。Access の ID をオリジンに統合する場合は、想定する issuer とアプリの audience を含む、ドキュメント化された検証方法を使います。トークンをデコードしてメールアドレスを読むだけでは、十分な検証になりません。
+**JSON Web Token（JWT**）には署名済みのクレームが含まれます。Access の ID をオリジンに統合する場合は、想定する issuer とアプリの audience を含む、ドキュメント化された検証方法を使います。トークンをデコードしてメールアドレスを読むだけでは、十分な検証になりません。
 
 **Issuer** はトークンを発行する機関を示します。**Audience** は対象のアプリを示します。署名検証を一から実装するのではなく、サポート対象ライブラリでトークンの有効性と有効期限を確認します。
 
