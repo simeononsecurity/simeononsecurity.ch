@@ -2074,6 +2074,166 @@ class FencedProseTests(unittest.TestCase):
 
         self.assertIn("link_targets", markdown_structure_differences(source, translated))
 
+    def test_localized_fragment_match_accepts_published_canonical_article_target(self):
+        with TemporaryDirectory() as temporary_directory:
+            articles = Path(temporary_directory) / "content" / "articles"
+            bundle = articles / "storage-guide-2026"
+            bundle.mkdir(parents=True)
+            (bundle / "index.en.md").write_text(
+                "---\ntitle: Storage guide\ndate: 2026-11-22\ndraft: false\n---\n\n"
+                "## Storage basics\n\n### Cache behavior\n",
+                encoding="utf-8",
+            )
+            (bundle / "index.es.md").write_text(
+                "---\ntitle: Guía de almacenamiento\ndate: 2026-11-22\ndraft: false\n---\n\n"
+                "## Conceptos de almacenamiento\n\n### Comportamiento de caché\n",
+                encoding="utf-8",
+            )
+            source = "Read [Storage basics section](/articles/storage-guide-2026/#storage-basics).\n"
+            translated = "Consulta [Storage basics section](/articles/storage-guide-2026/#conceptos-de-almacenamiento).\n"
+
+            self.assertEqual(
+                markdown_structure_differences(
+                    source, translated, destination_articles=articles, locale="es"
+                ),
+                {},
+            )
+            # The translated heading fragment must not hide a copied English label.
+            with patch("check_translation_english_leakage.ARTICLES", articles):
+                self.assertTrue(
+                    copied_english_internal_link_labels(source, translated, "es")
+                )
+
+    def test_localized_cross_article_fragment_rejects_bad_destination_evidence(self):
+        with TemporaryDirectory() as temporary_directory:
+            articles = Path(temporary_directory) / "content" / "articles"
+            bundle = articles / "storage-guide-2026"
+            bundle.mkdir(parents=True)
+            source_page = (
+                "---\ntitle: Storage guide\ndate: 2026-11-22\ndraft: false\n---\n\n"
+                "## Storage basics\n\n### Cache behavior\n"
+            )
+            target_page = (
+                "---\ntitle: Guía de almacenamiento\ndate: 2026-11-22\ndraft: false\n---\n\n"
+                "## Conceptos de almacenamiento\n\n### Comportamiento de caché\n"
+            )
+            source_link = "See [the section](/articles/storage-guide-2026/#storage-basics).\n"
+            translated_link = "Consulta [la sección](/articles/storage-guide-2026/#conceptos-de-almacenamiento).\n"
+            (bundle / "index.en.md").write_text(source_page, encoding="utf-8")
+            target_path = bundle / "index.es.md"
+            target_path.write_text(target_page, encoding="utf-8")
+
+            def rejected(target=translated_link, context=articles):
+                self.assertIn(
+                    "link_targets",
+                    markdown_structure_differences(
+                        source_link, target, destination_articles=context, locale="es"
+                    ),
+                )
+
+            wrong_heading = target_page.replace(
+                "## Conceptos de almacenamiento", "## Otra sección"
+            )
+            target_path.write_text(wrong_heading, encoding="utf-8")
+            rejected()
+            target_path.write_text(target_page.replace("## Conceptos", "### Conceptos"), encoding="utf-8")
+            rejected()
+            target_path.write_text(target_page.replace("\n### Comportamiento de caché\n", "\n"), encoding="utf-8")
+            rejected()
+            target_path.write_text(target_page.replace("draft: false", "draft: true"), encoding="utf-8")
+            rejected()
+            target_path.write_text(
+                target_page.replace(
+                    "title: Guía de almacenamiento",
+                    "title: Guía de almacenamiento\nslug: other-storage-guide",
+                ),
+                encoding="utf-8",
+            )
+            rejected()
+            target_path.write_text(
+                target_page.replace(
+                    "title: Guía de almacenamiento",
+                    "title: Guía de almacenamiento\nurl: /articles/other-storage-guide/",
+                ),
+                encoding="utf-8",
+            )
+            rejected()
+            target_path.unlink()
+            rejected()
+            target_path.write_text("title: missing front matter\n", encoding="utf-8")
+            rejected()
+            target_path.write_text(target_page, encoding="utf-8")
+            (bundle / "index.en.md").write_text(source_page.replace("draft: false", "draft: true"), encoding="utf-8")
+            rejected()
+
+    def test_localized_cross_article_fragment_rejects_changed_routes_and_explicit_ids(self):
+        with TemporaryDirectory() as temporary_directory:
+            articles = Path(temporary_directory) / "content" / "articles"
+            bundle = articles / "storage-guide-2026"
+            bundle.mkdir(parents=True)
+            (bundle / "index.en.md").write_text(
+                "---\ntitle: Storage guide\ndate: 2026-11-22\ndraft: false\n---\n\n"
+                "## Storage basics\n",
+                encoding="utf-8",
+            )
+            (bundle / "index.es.md").write_text(
+                "---\ntitle: Guía de almacenamiento\ndate: 2026-11-22\ndraft: false\n---\n\n"
+                "## Conceptos\n",
+                encoding="utf-8",
+            )
+            source = "See [the section](/articles/storage-guide-2026/?view=full#storage-basics).\n"
+            valid_route = "Consulta [la sección](/articles/storage-guide-2026/?view=full#conceptos).\n"
+
+            self.assertEqual(
+                markdown_structure_differences(
+                    source, valid_route, destination_articles=articles, locale="es"
+                ),
+                {},
+            )
+            for changed in (
+                valid_route.replace("view=full", "view=compact"),
+                valid_route.replace("storage-guide-2026", "other-guide-2026"),
+                "Consulta [la sección](///articles/storage-guide-2026/#conceptos).\n",
+                "Consulta [la sección](//articles/storage-guide-2026/#conceptos).\n",
+                "Consulta [la sección](guide.md?view=full#conceptos).\n",
+                "Consulta [la sección](https://example.com/articles/storage-guide-2026/?view=full#conceptos).\n",
+            ):
+                with self.subTest(target=changed):
+                    self.assertIn(
+                        "link_targets",
+                        markdown_structure_differences(
+                            source, changed, destination_articles=articles, locale="es"
+                        ),
+                    )
+
+            (bundle / "index.en.md").write_text(
+                "---\ntitle: Storage guide\ndate: 2026-11-22\ndraft: false\n---\n\n"
+                "## Storage basics {#stable-storage}\n",
+                encoding="utf-8",
+            )
+            (bundle / "index.es.md").write_text(
+                "---\ntitle: Guía de almacenamiento\ndate: 2026-11-22\ndraft: false\n---\n\n"
+                "## Conceptos {#conceptos}\n",
+                encoding="utf-8",
+            )
+            explicit_source = "See [the section](/articles/storage-guide-2026/#stable-storage).\n"
+            changed_explicit_id = "Consulta [la sección](/articles/storage-guide-2026/#conceptos).\n"
+            self.assertIn(
+                "link_targets",
+                markdown_structure_differences(
+                    explicit_source,
+                    changed_explicit_id,
+                    destination_articles=articles,
+                    locale="es",
+                ),
+            )
+
+    def test_localized_cross_article_fragment_requires_context(self):
+        source = "See [the section](/articles/storage-guide-2026/#storage-basics).\n"
+        translated = "Consulta [la sección](/articles/storage-guide-2026/#conceptos-de-almacenamiento).\n"
+
+        self.assertIn("link_targets", markdown_structure_differences(source, translated))
+
     def test_hugo_github_heading_ids_drop_combining_script_marks(self):
         source = "## Step-by-Step Setup Instructions"
         translated = "## ধাপে ধাপে সেটআপ নির্দেশাবলী"

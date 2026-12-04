@@ -1468,14 +1468,32 @@ def copied_english_shortcode_descriptions(
     return copied
 
 
+def canonical_root_article_slug(path: str) -> str | None:
+    """Return a slug only for a canonical root-relative article route."""
+    match = re.fullmatch(r"/articles/([a-z0-9]+(?:-[a-z0-9]+)*)/", path)
+    return match.group(1) if match else None
+
+
+def internal_link_label_key(target: str) -> tuple[str, ...]:
+    """Pair labels on a canonical article route despite a localized fragment."""
+    # Keep this lexical so unmatched links do not parse malformed destinations.
+    match = re.fullmatch(
+        r"(/articles/[a-z0-9]+(?:-[a-z0-9]+)*/)(?:\?([^#]*))?(?:#.*)?",
+        target,
+    )
+    if match:
+        return ("article", match.group(1), match.group(2) or "")
+    return ("exact", target)
+
+
 def copied_english_internal_link_labels(source: str, target: str, locale: str) -> list[str]:
     """Block copied labels for first-party articles with a localized sibling title."""
     copied = []
-    source_links_by_target: dict[str, list[str]] = {}
+    source_links_by_target: dict[tuple[str, ...], list[str]] = {}
     for source_label, source_target in markdown_links(source):
-        source_links_by_target.setdefault(source_target, []).append(source_label)
+        source_links_by_target.setdefault(internal_link_label_key(source_target), []).append(source_label)
     for target_label, target_target in markdown_links(target):
-        source_labels = source_links_by_target.get(target_target, [])
+        source_labels = source_links_by_target.get(internal_link_label_key(target_target), [])
         if not source_labels:
             continue
 
@@ -1851,17 +1869,113 @@ def hugo_github_heading_ids(text: str) -> list[tuple[str, bool]]:
     return result
 
 
-def localized_fragment_targets_match(source: str, target: str) -> bool:
-    """Accept changed relative fragments only when they target aligned headings."""
+def published_article_leaf_body(path: Path, slug: str) -> str | None:
+    """Read a direct published article leaf, failing closed on malformed metadata."""
+    try:
+        if path.is_symlink() or not path.is_file():
+            return None
+        text = path.read_text(encoding="utf-8")
+    except (OSError, UnicodeError):
+        return None
+    match = re.fullmatch(r"---\r?\n(.*?)\r?\n---\r?\n(.*)", text, re.S)
+    if not match:
+        return None
+    header = match.group(1)
+    for key in ("title", "date", "draft"):
+        if len(re.findall(rf"(?m)^{re.escape(key)}\s*:", header)) != 1:
+            return None
+    for key in ("slug", "url"):
+        if len(re.findall(rf"(?m)^{re.escape(key)}\s*:", header)) > 1:
+            return None
+    metadata, body = parse_page(text)
+    title = metadata.get("title")
+    if not isinstance(title, str) or not title.strip():
+        return None
+    if metadata.get("draft") is not False:
+        return None
+    if not isinstance(metadata.get("date"), dt.date) or not published(metadata):
+        return None
+    custom_slug = yaml_front_matter_scalar(header, "slug")
+    custom_url = yaml_front_matter_scalar(header, "url")
+    if custom_slug is not None and custom_slug != slug:
+        return None
+    if custom_url is not None and custom_url.rstrip("/") != f"/articles/{slug}":
+        return None
+    if not body.strip():
+        return None
+    return body
+
+
+def cross_article_fragment_targets_match(
+    source_parts,
+    target_parts,
+    locale: str,
+    destination_articles: Path,
+) -> bool:
+    """Confirm a canonical cross-article fragment against published locale leaves."""
+    if (
+        not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", locale)
+        or source_parts.scheme or source_parts.netloc
+        or target_parts.scheme or target_parts.netloc
+        or not source_parts.path
+        or source_parts.path != target_parts.path
+        or source_parts.query != target_parts.query
+        or not source_parts.fragment or not target_parts.fragment
+    ):
+        return False
+    slug = canonical_root_article_slug(source_parts.path)
+    if not slug:
+        return False
+    try:
+        articles = destination_articles.resolve(strict=True)
+        bundle = destination_articles / slug
+        if bundle.is_symlink() or not bundle.is_dir() or bundle.resolve(strict=True).parent != articles:
+            return False
+    except OSError:
+        return False
+    source_path = bundle / "index.en.md"
+    target_path = bundle / f"index.{locale}.md"
+    if any(path.is_symlink() for path in (source_path, target_path)):
+        return False
+    source_body = published_article_leaf_body(source_path, slug)
+    target_body = published_article_leaf_body(target_path, slug)
+    if source_body is None or target_body is None:
+        return False
+
+    source_ids = hugo_github_heading_ids(source_body)
+    target_ids = hugo_github_heading_ids(target_body)
+    source_headings = markdown_headings(source_body)
+    target_headings = markdown_headings(target_body)
+    if (
+        len(source_ids) != len(target_ids)
+        or len(source_headings) != len(target_headings)
+        or [level for level, _ in source_headings] != [level for level, _ in target_headings]
+    ):
+        return False
+    wanted_source = unquote(source_parts.fragment)
+    wanted_target = unquote(target_parts.fragment)
+    for (source_id, source_explicit), (target_id, target_explicit) in zip(source_ids, target_ids):
+        if source_id != wanted_source:
+            continue
+        # Changed IDs are accepted only for auto-generated, ordinally aligned headings.
+        return not source_explicit and not target_explicit and target_id == wanted_target
+    return False
+
+
+def localized_fragment_targets_match(
+    source: str,
+    target: str,
+    destination_articles: Path | None = None,
+    locale: str | None = None,
+) -> bool:
+    """Accept only changed fragments resolved to source-aligned headings."""
     source_links = markdown_links(source)
     target_links = markdown_links(target)
     if len(source_links) != len(target_links):
         return False
     source_headings = hugo_github_heading_ids(source)
     target_headings = hugo_github_heading_ids(target)
-    if (
-        len(source_headings) != len(target_headings)
-    ):
+    if len(source_headings) != len(target_headings):
         return False
     target_by_source_id = {
         source_id: target_id
@@ -1872,20 +1986,36 @@ def localized_fragment_targets_match(source: str, target: str) -> bool:
     for (_, source_url), (_, target_url) in zip(source_links, target_links):
         if source_url == target_url:
             continue
-        source_parts = urlsplit(source_url)
-        target_parts = urlsplit(target_url)
+        try:
+            source_parts = urlsplit(source_url)
+            target_parts = urlsplit(target_url)
+        except ValueError:
+            return False
         if (
             source_parts.scheme or source_parts.netloc
             or target_parts.scheme or target_parts.netloc
-            or source_parts.path or target_parts.path
             or source_parts.query != target_parts.query
             or not source_parts.fragment or not target_parts.fragment
         ):
             return False
         source_fragment = unquote(source_parts.fragment)
         target_fragment = unquote(target_parts.fragment)
-        if target_by_source_id.get(source_fragment) != target_fragment:
+        if not source_parts.path and not target_parts.path:
+            if target_by_source_id.get(source_fragment) == target_fragment:
+                continue
             return False
+        if (
+            destination_articles is not None
+            and locale is not None
+            and source_url.startswith("/articles/")
+            and target_url.startswith("/articles/")
+            and source_parts.path == target_parts.path
+            and cross_article_fragment_targets_match(
+                source_parts, target_parts, locale, destination_articles
+            )
+        ):
+            continue
+        return False
     return True
 
 
@@ -2010,7 +2140,12 @@ def markdown_structure(text: str) -> dict[str, object]:
     }
 
 
-def markdown_structure_differences(source: str, target: str) -> dict[str, tuple[object, object]]:
+def markdown_structure_differences(
+    source: str,
+    target: str,
+    destination_articles: Path | None = None,
+    locale: str | None = None,
+) -> dict[str, tuple[object, object]]:
     """Find Markdown shape differences that need human inspection."""
     source_shape = markdown_structure(source)
     target_shape = markdown_structure(target)
@@ -2032,7 +2167,9 @@ def markdown_structure_differences(source: str, target: str) -> dict[str, tuple[
             differences["summary_dividers"] = (source_dividers, target_dividers)
     if any(row not in source_crossings for row in target_crossings):
         differences["cross_cell_bold_rows"] = (source_crossings, target_crossings)
-    if "link_targets" in differences and localized_fragment_targets_match(source, target):
+    if "link_targets" in differences and localized_fragment_targets_match(
+        source, target, destination_articles=destination_articles, locale=locale
+    ):
         differences.pop("link_targets")
     return differences
 
@@ -3087,7 +3224,9 @@ def audit_bundle(
         missing_acronym_keys_found = missing_acronym_keys(
             source_body, body, glossary_page=is_glossary_page
         )
-        structure_differences = markdown_structure_differences(source_body, body)
+        structure_differences = markdown_structure_differences(
+            source_body, body, destination_articles=ARTICLES, locale=locale
+        )
         ratio = script_ratio(prose, locale)
         reasons = []
         copied_opening = copied_english_opening(source_body, body)

@@ -1059,16 +1059,17 @@
   `markdown_*_mismatch` as well as taxonomy-count mismatches. Do not waive a
   structural blocker from a clean prose scan; inspect the source-aligned item
   or section, restore it, and rerun the strict gate.
-  Same-page heading fragments may change when the target heading is translated.
-  Preserve the link path and query, then point the fragment at the Hugo-generated
-  ID for the matching translated heading. Verify the target heading at the same
-  source-aligned ordinal and inspect rendered HTML for each configured locale.
-  The checker accepts changed fragments only when the link path is empty and
-  the fragment resolves to the translated heading at that ordinal. Keep fragments
-  on relative links to another page unchanged unless you resolve the destination
-  page's headings. The checker blocks changed paths, cross-page fragments,
-  external URLs, queries, unmatched fragments, and changed explicit heading IDs. Repeated generated
-  heading IDs use Hugo's numeric suffix and remain aligned by heading order. Hugo's
+  Translate heading fragments for same-page links and canonical root-relative
+  `/articles/<slug>/` links when the destination heading is localized. Preserve
+  the link path and query. Verify the target heading at the same ordinal in the
+  English and destination-locale pages, then confirm the actual ID in pinned
+  Hugo output for each changed locale. The strict checker accepts a changed
+  cross-article fragment only when the canonical destination has published
+  English and requested-locale leaf files with an aligned generated heading.
+  Keep the destination articles in the checkout used for the strict check.
+  The checker still blocks changed paths and queries, unresolved destinations,
+  changed external or noncanonical links, and changed explicit heading IDs.
+  Repeated generated heading IDs use Hugo's numeric suffix. Hugo's
   `markup.goldmark.parser.autoHeadingIDType = 'github'` preserves non-ASCII
   letters, drops combining marks, converts spaces to hyphens, and suffixes
   duplicate IDs. Verify anchor behavior with the repository's Hugo version.
