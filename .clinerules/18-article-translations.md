@@ -584,6 +584,11 @@
   put Japanese quotation marks outside the bold delimiters, as in
   `「**Negativo17**」`. Check the exact article with pinned Hugo and confirm
   the intended `<strong>` span renders.
+- In Arabic prose, a conjunction attached directly to bolded inline code can
+  leave visible `**` markers. Rephrase the surrounding words to put a space
+  before the opening delimiter while keeping the conjunction with an Arabic
+  word. Preserve the command and its emphasis. Verify the pinned Hugo output
+  contains `<strong><code>…</code></strong>` and rerun the strict checker.
 - Do not align emphasis by applying document-wide character offsets or marker
   count substitutions. Use exact source-matched spans or parsed Markdown tokens,
   then inspect each changed sentence for duplicated text, broken words, and
