@@ -19,7 +19,9 @@ Front matter is always **YAML**, delimited by `---` ... `---`. Never use TOML (`
 - `toc` — boolean, almost always `true`.
 - `draft` — boolean, effectively always `false`.
 - `description` — a unique, concise meta description naming the topic and what the finished page
-  covers. Do not promise advice, results, or coverage missing from the article.
+  covers. Put the complete main point within 120 characters. The site truncates
+  Open Graph and X descriptions at 120 characters and the search description at 155.
+  Do not promise advice, results, or coverage missing from the article.
 - `genre` — array of broad topic categories. Optional (some older articles omit it). Include it on
   new content.
 - `tags` — array of specific terms relevant to the article. Do not add search variants solely

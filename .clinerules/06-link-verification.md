@@ -99,6 +99,13 @@ For links to other pages on this site (relative paths like `/secot-plus/` or
 
 ## Verification Record
 
+For an in-article STS Collective coupon link to a named product, use the code
+and offer wording from the matching ad partial. Set the Shopify discount URL's
+`redirect` query parameter to the percent-encoded storefront product path.
+Verify the redirect ends on the intended product page and inspect the rendered
+link for `sponsored` among its `rel` tokens. Reaching the listing verifies the
+destination. Checkout redemption requires a separate check.
+
 You do not need to add a comment or annotation to the markdown file. The verification
 is a pre-commit check, not a runtime artifact. If a link fails verification and you
 replaced it, note the original URL in your commit message so the change is traceable.

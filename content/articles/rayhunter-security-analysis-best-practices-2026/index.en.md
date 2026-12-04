@@ -3,7 +3,7 @@ title: "RayHunter 2026: Security Analysis and Best Practices"
 draft: false
 toc: true
 date: 2026-03-10
-lastmod: 2026-10-11
+lastmod: 2026-12-03
 description: "Review RayHunter security risks, deployment controls, compliance considerations, and operating practices for detection systems."
 tags: ["Rayhunter", "security analysis", "best practices", "risk assessment", "compliance", "IMSI catcher", "surveillance detection", "security architecture", "threat modeling", "privacy protection", "enterprise security", "professional deployment", "security standards", "privacy frameworks", "operational security", "threat intelligence", "security governance", "privacy engineering", "surveillance countermeasures", "security controls"]
 cover: "/img/cover/rayhunter-security-analysis-best-practices-2026.webp"
@@ -1281,6 +1281,8 @@ Sourcing compliant hardware for a deployment described above? **[RayHunter-compa
 {{< centerbutton href="https://stscollective.com/discount/SIMEONONSECURITY" >}}
   Shop RayHunter Devices, Save 20%
 {{< /centerbutton >}}
+
+For an Orbic RC400L, read the [RayScout overview](/articles/rayscout-orbic-rc400l-rf-monitoring/) to distinguish Wi-Fi and serving-cell observations from a Rayhunter heuristic alert. The [Orbic privacy lab](/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/) includes a baseline check for all three dashboards.
 
 ## References
 
