@@ -1,0 +1,204 @@
+
+
+
+
+
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Monitorowanie Pracowników on simeononsecurity</title>
+    
+    
+    <image>
+      <url>https://pl.simeononsecurity.com/img/banner.webp</url>
+      <title>Monitorowanie Pracowników on simeononsecurity</title>
+      <link>https://pl.simeononsecurity.com/tags/monitorowanie-pracownik%C3%B3w/</link>
+    </image>
+    
+    
+    <link>https://pl.simeononsecurity.com/tags/monitorowanie-pracownik%C3%B3w/</link>
+
+    <description>Recent content in Monitorowanie Pracowników on simeononsecurity</description>
+    <generator>1337 H4X0R RSS GENERATOR</generator>
+    
+    <language>pl</language>
+    
+    
+
+    
+
+    
+
+    
+    <lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0000</lastBuildDate>
+    
+
+    
+        <atom:link href="https://pl.simeononsecurity.com/tags/monitorowanie-pracownik%C3%B3w/index.xml" rel="self" type="application/rss+xml" />
+    
+
+    
+      
+      
+      
+        
+        
+      
+      
+      
+      <item>
+        <title>Co pracodawca widzi w Microsoft 365: Teams, pliki i Copilot</title>
+        
+          <link>https://pl.simeononsecurity.com/articles/microsoft-365-employee-monitoring/</link>
+        
+        <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+        
+          
+            
+          
+        
+        <category>
+          
+            
+              "Prywatność"
+            
+              , "Cyberbezpieczeństwo"
+            
+          
+        </category>
+        <guid>https://pl.simeononsecurity.com/articles/microsoft-365-employee-monitoring/</guid>
+        <comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments>
+        <description>
+        
+          Sprawdź, kto widzi obecność w Teams, pliki służbowe, usunięte czaty i prompty Copilot w Microsoft 365 oraz co zmienia się na zarządzanym urządzeniu.
+          
+        
+        </description>
+          
+          
+            
+              
+            
+          
+          
+            
+            
+              
+              
+              
+              <enclosure url="https://pl.simeononsecurity.com/img/cover/microsoft-365-employee-monitoring.webp" length="30420" type="image/webp" />
+            
+          
+        </item>
+      
+      
+      
+      
+        
+        
+      
+      
+      
+      <item>
+        <title>Oznaki zagrożeń wewnętrznych: rozpoznawanie ryzyka</title>
+        
+          <link>https://pl.simeononsecurity.com/articles/insider-threat-indicators-and-identifying-potential-risk/</link>
+        
+        <pubDate>Tue, 20 Jun 2023 00:00:00 +0000</pubDate>
+        
+          
+            
+          
+        
+        <category>
+          
+            
+              "oznaki zagrożeń wewnętrznych"
+            
+              , "ograniczanie zagrożeń wewnętrznych"
+            
+              , "potencjalne ryzyko"
+            
+              , "cyberbezpieczeństwo"
+            
+              , "bezpieczeństwo danych"
+            
+              , "monitorowanie pracowników"
+            
+              , "kontrola dostępu"
+            
+              , "analiza zachowań użytkowników"
+            
+              , "szkolenia z bezpieczeństwa"
+            
+              , "zgodność z przepisami"
+            
+              , "ochrona danych"
+            
+              , "monitorowanie sieci"
+            
+              , "zachowania pracowników"
+            
+              , "dostęp do danych"
+            
+              , "nietypowa aktywność sieciowa"
+            
+              , "zmiana wzorców pracy"
+            
+              , "problemy finansowe"
+            
+              , "niezadowolenie"
+            
+              , "zachowania w sieci"
+            
+              , "polityki bezpieczeństwa"
+            
+              , "plan reagowania na incydenty"
+            
+              , "NISPOM"
+            
+              , "HIPAA"
+            
+              , "GDPR"
+            
+              , "zarządzanie ryzykiem"
+            
+              , "wykrywanie zagrożeń"
+            
+              , "dostęp uprzywilejowany"
+            
+              , "strategie ograniczania zagrożeń wewnętrznych"
+            
+              , "podejrzane zachowania"
+            
+              , "zapobieganie zagrożeniom wewnętrznym"
+            
+          
+        </category>
+        <guid>https://pl.simeononsecurity.com/articles/insider-threat-indicators-and-identifying-potential-risk/</guid>
+        <comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments>
+        <description>
+        
+          Poznaj możliwe oznaki zagrożeń wewnętrznych i skuteczne sposoby ochrony bezpieczeństwa organizacji.
+          
+        
+        </description>
+          
+          
+            
+              
+            
+          
+          
+            
+            
+              
+              
+              
+              <enclosure url="https://pl.simeononsecurity.com/img/cover/An_animated_illustration_showing_a_team_of_diverse.webp" length="107600" type="image/webp" />
+            
+          
+        </item>
+      
+  </channel>
+</rss>
