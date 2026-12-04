@@ -53,7 +53,7 @@ Teamsレポートの**音声時間**には注意が必要です。Microsoftは�
 
 **Viva Insights**は、有効化されたマネージャーやリーダーに、会議時間などの集計済みの共同作業パターンを表示します。Microsoftは、マネージャーが利用対象になるかを判断する**チームの最小人数**と、対象ビューでしきい値を下回るグループの結果を抑制する**グループの最小人数**を区別しています。これらの設定では5人が最小値として文書化されており、より高いしきい値も指定できます。マネージャーのアクセス権は構成にも左右されます。[Viva Insightsのマネージャー設定](https://learn.microsoft.com/en-us/viva/insights/advanced/setup-maint/manager-settings) · [Viva Insightsのプライバシー保護](https://learn.microsoft.com/en-us/viva/insights/advanced/privacy/privacy)
 
-**例：**組織がグループの最小人数を8人に設定し、1週間にOutlookとTeamsを使った人がグループ内で6人だけだった場合、そのしきい値を使うビューではVivaが組織向けの分析結果を表示しません。より大きなアクティブグループの集計結果は、定例会議について話し合うきっかけになります。個人の貢献は、**仕事の成果と従業員との対話**をもとに評価してください。
+**例**：組織がグループの最小人数を8人に設定し、1週間にOutlookとTeamsを使った人がグループ内で6人だけだった場合、そのしきい値を使うビューではVivaが組織向けの分析結果を表示しません。より大きなアクティブグループの集計結果は、定例会議について話し合うきっかけになります。個人の貢献は、**仕事の成果と従業員との対話**をもとに評価してください。
 
 ## ファイルや削除したメッセージはどうなる？
 
@@ -61,7 +61,7 @@ Teamsレポートの**音声時間**には注意が必要です。Microsoftは�
 
 **Microsoft Purview Audit**は、対応している操作を記録します。たとえば、監査権限を持つ調査担当者はSharePointからのダウンロードを検索し、記録された操作、ユーザー、時刻、項目を確認できます。**eDiscovery**は、対応する場所にあるメッセージやドキュメントなどを検索します。アクセス権は割り当てられた権限と案件の範囲によって異なります。[監査アクティビティ](https://learn.microsoft.com/en-us/purview/audit-log-activities#file-and-page-activities) · [監査記録のプロパティ](https://learn.microsoft.com/en-us/purview/audit-log-detailed-properties) · [eDiscoveryの権限](https://learn.microsoft.com/en-us/purview/edisc-permissions)
 
-**Audit (Standard)**の既定の保存期間は180日です。**Audit (Premium)**では、対象ユーザーのExchange Online、SharePoint、OneDrive、Microsoft Entraの監査記録は既定で1年間保存されます。その他のアクティビティは通常、既定で180日間保存されます。該当する場合は、カスタム監査保持ポリシーが優先されます。[Purview監査保持ポリシー](https://learn.microsoft.com/en-us/purview/audit-log-retention-policies)
+**Audit (Standard)** の既定の保存期間は180日です。**Audit (Premium)** では、対象ユーザーのExchange Online、SharePoint、OneDrive、Microsoft Entraの監査記録は既定で1年間保存されます。その他のアクティビティは通常、既定で180日間保存されます。該当する場合は、カスタム監査保持ポリシーが優先されます。[Purview監査保持ポリシー](https://learn.microsoft.com/en-us/purview/audit-log-retention-policies)
 
 これらの期間は**イベントの記録**に適用されます。元のドキュメントやチャットには、それぞれ別の保持ルールがあります。
 
@@ -97,10 +97,10 @@ Teamsレポートの**音声時間**には注意が必要です。Microsoftは�
 
 ## ITや人事に確認すること
 
-1. **職場のプライバシー通知を確認します。**どのMicrosoft 365サービスや端末ツールがデータを収集するか、組織が何に利用するか、個人名付きの記録を誰が見られるかを尋ねます。
-2. **具体的な操作について確認します。**Teams会議なら出席ポリシーと開催者のアクセス権を調べます。削除したチャットやCopilotとのやり取りなら、保持や保全措置について尋ねます。
-3. **端末登録は別に確認します。**Intuneに登録されている場合、**Company Portal → Device Details**を開き、組織が端末をどう分類しているか確認します。適用されるセキュリティツールや業務プロファイルもITに尋ねます。
-4. **マネージャーは意思決定から始めます。**問題の判断に必要な範囲で、最も詳細度の低いビューを使います。個人名付きの出席記録を求める前に、定例会議がチームの時間を予想以上に使っていないか確認します。
+1. **職場のプライバシー通知を確認します**。どのMicrosoft 365サービスや端末ツールがデータを収集するか、組織が何に利用するか、個人名付きの記録を誰が見られるかを尋ねます。
+2. **具体的な操作について確認します**。Teams会議なら出席ポリシーと開催者のアクセス権を調べます。削除したチャットやCopilotとのやり取りなら、保持や保全措置について尋ねます。
+3. **端末登録は別に確認します**。Intuneに登録されている場合、**Company Portal → Device Details**を開き、組織が端末をどう分類しているか確認します。適用されるセキュリティツールや業務プロファイルもITに尋ねます。
+4. **マネージャーは意思決定から始めます**。問題の判断に必要な範囲で、最も詳細度の低いビューを使います。個人名付きの出席記録を求める前に、定例会議がチームの時間を予想以上に使っていないか確認します。
 
 英国の職場について、**Information Commissioner’s Office**は従業員監視の指針で、法的根拠、透明性、必要性、比例性を説明しています。Microsoftも、Office 365の導入や利用方法を評価する組織向けに、**データ保護影響評価の指針**を提供しています。まずは自分の職場に適用される規則や通知を確認してください。[従業員監視に関するICOの指針](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/employment/monitoring-workers/data-protection-and-monitoring-workers/) · [Office 365のデータ管理者向けMicrosoftガイダンス](https://learn.microsoft.com/en-us/compliance/regulatory/gdpr-dpia-office365)
 

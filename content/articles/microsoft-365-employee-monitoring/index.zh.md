@@ -97,10 +97,10 @@ Microsoft 默认会在使用情况报告中隐藏**用户、群组和站点标�
 
 ## 可以问 IT 或 HR 什么？
 
-1. **找到工作场所的隐私通知。**询问哪些 Microsoft 365 服务和设备工具会收集数据、组织为何使用这些数据，以及谁能看到带姓名的记录。
-2. **询问具体操作。**针对 Teams 会议，查看出席策略和组织者的访问权限。针对已删除聊天或 Copilot 交互，询问保留策略和保全措施。
-3. **单独检查设备注册情况。**如果设备已注册 Intune，请打开 **Company Portal → Device Details**，查看组织如何分类该设备。也要询问 IT 适用哪些安全工具或工作配置。
-4. **如果你是经理，先明确要做的决定。**使用足以解决问题的最少详细视图。例如，先检查重复会议是否占用了过多团队时间，再索取带姓名的出席记录。
+1. **找到工作场所的隐私通知**。询问哪些 Microsoft 365 服务和设备工具会收集数据、组织为何使用这些数据，以及谁能看到带姓名的记录。
+2. **询问具体操作**。针对 Teams 会议，查看出席策略和组织者的访问权限。针对已删除聊天或 Copilot 交互，询问保留策略和保全措施。
+3. **单独检查设备注册情况**。如果设备已注册 Intune，请打开 **Company Portal → Device Details**，查看组织如何分类该设备。也要询问 IT 适用哪些安全工具或工作配置。
+4. **如果你是经理，先明确要做的决定**。使用足以解决问题的最少详细视图。例如，先检查重复会议是否占用了过多团队时间，再索取带姓名的出席记录。
 
 对于英国的工作场所，**Information Commissioner’s Office** 在员工监控指南中讨论了合法依据、透明度、必要性和比例原则。Microsoft 也为评估如何部署和使用 Office 365 的组织提供**数据保护影响评估指南**。请从适用于你工作场所的规则和通知开始。[ICO 员工监控指南](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/employment/monitoring-workers/data-protection-and-monitoring-workers/) · [Microsoft Office 365 数据控制者指南](https://learn.microsoft.com/en-us/compliance/regulatory/gdpr-dpia-office365)
 
