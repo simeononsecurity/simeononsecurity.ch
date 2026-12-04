@@ -3,7 +3,7 @@ title: "Cum instalezi Rayhunter pe dispozitive: ghid complet"
 draft: false
 toc: true
 date: 2026-03-09
-lastmod: 2026-11-15
+lastmod: 2026-12-03
 description: "Instalează și configurează Rayhunter pentru detectarea captatoarelor IMSI. Verifică dispozitivele compatibile, instalează firmware-ul, testează funcționarea și rezolvă problemele frecvente."
 tags: ["Rayhunter", "captator IMSI", "simulator de stație celulară", "securitate mobilă", "detectarea supravegherii", "protecția confidențialității", "Orbic RC400L", "TP-Link M7350", "hotspot mobil", "instalarea dispozitivelor", "securitate cibernetică", "securitate wireless", "contramăsuri de supraveghere", "EFF", "instrumente de confidențialitate", "cumpără Rayhunter", "ghid de instalare", "configurare", "dispozitive compatibile", "securitatea rețelei"]
 cover: "/img/cover/rayhunter.webp"
@@ -616,7 +616,7 @@ API-ul REST **Rayhunter** se poate integra cu diverse platforme de monitorizare 
 
 **Probleme de conexiune USB:** Încearcă alte cabluri sau porturi USB. Conexiunile USB defectuoase provoacă frecvent erori de instalare. *Aceasta este cea mai frecventă cauză a instalărilor nereușite.*
 
-**Probleme de securitate macOS:** Dacă apare mesajul „No Orbic device found”, schimbă temporar „Allow accessories to connect” în „Always” din setările de securitate.
+**Probleme de securitate macOS:** Dacă apare mesajul „No Orbic device found” (Nu a fost găsit niciun dispozitiv Orbic), schimbă temporar „Allow accessories to connect” (Permite conectarea accesoriilor) în „Always” (Întotdeauna) din setările de securitate.
 
 **Detectarea dispozitivului:** După instalare, activează euristica de test pentru a verifica funcționarea **Rayhunter**.
 
@@ -737,6 +737,8 @@ Indiferent dacă ești jurnalist, activist, specialist în securitate sau preocu
 {{< centerbutton href="https://stscollective.com/discount/SIMEONONSECURITY" >}}
   Cumpără dispozitive Rayhunter și economisește 20%
 {{< /centerbutton >}}
+
+Dacă folosești deja Rayhunter pe un Orbic RC400L, urmează [ghidul de configurare RayScout](/articles/install-rayscout-orbic-rc400l/) pentru tabloul de observație Wi-Fi și celulară. [Laboratorul de confidențialitate Orbic](/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/) prezintă toate cele trei tablouri locale și verificările de făcut după repornire.
 
 ## Referințe
 

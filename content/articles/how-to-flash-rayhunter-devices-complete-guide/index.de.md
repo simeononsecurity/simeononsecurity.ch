@@ -3,7 +3,7 @@ title: "Rayhunter-Geräte flashen: vollständige Anleitung"
 draft: false
 toc: true
 date: 2026-03-09
-lastmod: 2026-11-15
+lastmod: 2026-12-03
 description: "Installiere und konfiguriere Rayhunter zur Erkennung von IMSI-Catchern. Prüfe unterstützte Geräte, installiere die Firmware, verifiziere den Betrieb und behebe häufige Fehler."
 tags: ["Rayhunter", "IMSI-Catcher", "Mobilfunkzellen-Simulator", "mobile Sicherheit", "Überwachungserkennung", "Datenschutz", "Orbic RC400L", "TP-Link M7350", "mobiler Hotspot", "Geräte flashen", "Cybersicherheit", "WLAN-Sicherheit", "Maßnahmen gegen Überwachung", "EFF", "Datenschutz-Tools", "Rayhunter kaufen", "Installationsanleitung", "Konfiguration", "unterstützte Geräte", "Netzwerksicherheit"]
 cover: "/img/cover/rayhunter.webp"
@@ -601,7 +601,7 @@ Die **Rayhunter**-REST-API lässt sich in verschiedene Sicherheitsüberwachungsp
 
 **Probleme mit der USB-Verbindung**: Probiere andere USB-Kabel oder Anschlüsse. Fehlerhafte USB-Verbindungen verursachen häufig Installationsfehler. *Das ist die häufigste Ursache für fehlgeschlagene Installationen.*
 
-**macOS-Sicherheitsprobleme**: Wenn die Meldung "No Orbic device found" erscheint, ändere vorübergehend die Einstellung "Allow accessories to connect" in den Sicherheitseinstellungen auf "Always".
+**macOS-Sicherheitsprobleme**: Wenn die Meldung "No Orbic device found" (Kein Orbic-Gerät gefunden) erscheint, ändere vorübergehend die Einstellung "Allow accessories to connect" (Zubehör verbinden lassen) in den Sicherheitseinstellungen auf "Always" (Immer).
 
 **Geräteerkennung**: Aktiviere nach der Installation die Testheuristik, um zu prüfen, ob **Rayhunter** ordnungsgemäß funktioniert.
 
@@ -701,6 +701,8 @@ Ob du Journalist, Aktivist, Sicherheitsfachkraft oder datenschutzbewusst bist: *
 {{< centerbutton href="https://stscollective.com/discount/SIMEONONSECURITY" >}}
   Kaufe Rayhunter-Geräte und spare 20 %
 {{< /centerbutton >}}
+
+Wenn du Rayhunter bereits auf einem Orbic RC400L ausführst, folge der [RayScout-Einrichtungsanleitung](/articles/install-rayscout-orbic-rc400l/) für das WLAN- und Mobilfunk-Beobachtungsdashboard. Das [Orbic-Datenschutzlabor](/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/) behandelt alle drei lokalen Dashboards und die Prüfungen nach einem Neustart.
 
 ## Quellen
 

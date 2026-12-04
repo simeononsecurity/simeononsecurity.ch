@@ -3,7 +3,7 @@ title: "Cómo flashear dispositivos Rayhunter: guía completa"
 draft: false
 toc: true
 date: 2026-03-09
-lastmod: 2026-11-15
+lastmod: 2026-12-03
 description: "Flashea y configura Rayhunter para detectar captadores IMSI. Comprueba qué dispositivos son compatibles, instala el firmware, verifica que funcione y resuelve problemas habituales."
 tags: ["Rayhunter", "captador de IMSI", "simulador de estación celular", "seguridad móvil", "detección de vigilancia", "protección de la privacidad", "Orbic RC400L", "TP-Link M7350", "punto de acceso móvil", "flasheo de dispositivos", "ciberseguridad", "seguridad inalámbrica", "contramedidas de vigilancia", "EFF", "herramientas de privacidad", "comprar Rayhunter", "guía de instalación", "configuración", "dispositivos compatibles", "seguridad de red"]
 cover: "/img/cover/rayhunter.webp"
@@ -600,7 +600,7 @@ La API REST de **Rayhunter** puede integrarse con varias plataformas de supervis
 
 **Problemas de conexión USB**: prueba otros cables o puertos USB. Las conexiones USB defectuosas suelen provocar fallos de instalación. *Es la causa más habitual de instalaciones fallidas.*
 
-**Problemas de seguridad en macOS**: si aparece «No Orbic device found», cambia temporalmente a «Always» la opción «Allow accessories to connect» en los ajustes de seguridad.
+**Problemas de seguridad en macOS**: si aparece «No Orbic device found» (No se encontró ningún dispositivo Orbic), cambia temporalmente a «Always» (Siempre) la opción «Allow accessories to connect» (Permitir que los accesorios se conecten) en los ajustes de seguridad.
 
 **Detección del dispositivo**: después de la instalación, activa la heurística de prueba para verificar que **Rayhunter** funciona correctamente.
 
@@ -700,6 +700,8 @@ Tanto si eres periodista, activista, profesional de seguridad o una persona preo
 {{< centerbutton href="https://stscollective.com/discount/SIMEONONSECURITY" >}}
   Compra dispositivos Rayhunter y ahorra un 20 %
 {{< /centerbutton >}}
+
+Si ya usas Rayhunter en un Orbic RC400L, sigue la [guía de configuración de RayScout](/articles/install-rayscout-orbic-rc400l/) para usar el panel de observación de Wi-Fi y redes móviles. El [laboratorio de privacidad de Orbic](/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/) cubre los tres paneles locales y las comprobaciones que debes hacer después de reiniciar.
 
 ## Referencias
 

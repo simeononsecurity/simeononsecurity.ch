@@ -3,7 +3,7 @@ title: "Rayhunter デバイスのフラッシュ方法: 完全ガイド"
 draft: false
 toc: true
 date: 2026-03-09
-lastmod: 2026-11-15
+lastmod: 2026-12-03
 description: "IMSI キャッチャーを検出する Rayhunter のフラッシュと設定方法を解説します。対応デバイスの確認、ファームウェアの導入、動作確認、よくある問題の解決方法を紹介します。"
 tags: ["Rayhunter", "IMSI キャッチャー", "携帯基地局シミュレーター", "モバイルセキュリティ", "監視検出", "プライバシー保護", "Orbic RC400L", "TP-Link M7350", "モバイルホットスポット", "デバイスのフラッシュ", "サイバーセキュリティ", "無線セキュリティ", "監視対策", "EFF", "プライバシーツール", "Rayhunter の購入", "インストールガイド", "設定", "対応デバイス", "ネットワークセキュリティ"]
 cover: "/img/cover/rayhunter.webp"
@@ -36,7 +36,7 @@ coverCaption: "監視からモバイル通信を保護する Rayhunter IMSI キ�
 **Rayhunter** は、コミュニティの支援を受けるオープンソースプロジェクトです。継続的な開発には、次の方法で貢献できます。
 
 - **STS Collective から購入する:** 販売された各 Rayhunter デバイスの利益の一部を STS Collective が EFF に寄付し、**Rayhunter** の開発とプライバシー研究を支援しています。
-- **直接寄付する:** EFF のプライバシー保護活動と **Rayhunter** の開発を、**[EFF への寄付](https://supporters.eff.org/donate/donate)**で直接支援できます。
+- **直接寄付する:** EFF のプライバシー保護活動と **Rayhunter** の開発を、[**EFF への寄付**](https://supporters.eff.org/donate/donate)で直接支援できます。
 - **コミュニティに参加する:** 公式 GitHub リポジトリで議論、ドキュメント、テストに貢献できます。
 
 支援によって、**Rayhunter** を無料のオープンソースとして維持し、変化する監視の脅威に対応しながら改善できます。
@@ -60,7 +60,7 @@ coverCaption: "監視からモバイル通信を保護する Rayhunter IMSI キ�
 
 ### Rayhunter デバイスの動作を確認するには?
 
-**Rayhunter** の設定で Test Heuristic を有効にします。デバイスが携帯基地局を検出するたびに警告が表示されるため、システムの動作を確認できます。このテストモードでは警告が大量に出るので、確認後は無効にしてください。
+**Rayhunter** の設定で Test Heuristic（テスト用ヒューリスティック）を有効にします。デバイスが携帯基地局を検出するたびに警告が表示されるため、システムの動作を確認できます。このテストモードでは警告が大量に出るので、確認後は無効にしてください。
 
 ### ロック済みと SIM フリーのどちらを選ぶべきですか?
 
@@ -600,7 +600,7 @@ API へのアクセスには Web インターフェースと同じ認証を使�
 
 **USB 接続の問題:** USB ケーブルやポートを変えてみてください。USB 接続の不具合はインストール失敗の原因になることがよくあります。*インストール失敗の最も一般的な原因です。*
 
-**macOS のセキュリティ問題:** 「No Orbic device found」と表示された場合は、セキュリティ設定で「Allow accessories to connect」を一時的に「Always」に変更します。
+**macOS のセキュリティ問題:** 「No Orbic device found」（Orbicデバイスが見つかりません）と表示された場合は、セキュリティ設定で「Allow accessories to connect」（アクセサリの接続を許可）を一時的に「Always」（常に）に変更します。
 
 **デバイス検出:** インストール後にテストヒューリスティックを有効にし、**Rayhunter** が正常に動作することを確認します。
 
@@ -656,7 +656,7 @@ SIM カードには International Mobile Subscriber Identity (IMSI) があり、
 ### 使用方法と設定に関する質問
 
 #### Rayhunter デバイスが正常に動作しているか確認するには?
-**Rayhunter** の設定で Test Heuristic を有効にします。デバイスが基地局を検出するたびに警告が出て、システムが動作していることを確認できます。通常の動作中は画面に緑色の線が表示されます。大量の警告が出るため、確認後はテストヒューリスティックを無効にしてください。
+**Rayhunter** の設定で Test Heuristic（テスト用ヒューリスティック）を有効にします。デバイスが基地局を検出するたびに警告が出て、システムが動作していることを確認できます。通常の動作中は画面に緑色の線が表示されます。大量の警告が出るため、確認後はテストヒューリスティックを無効にしてください。
 
 #### Rayhunter が警告を出したらどうすればよいですか?
 **Rayhunter** が疑わしい活動を検出したら、まず場所と状況を記録します。ネットワーク最適化や機器の問題で誤検知が起きる場合があります。同じ場所や機微な活動中に警告が続く場合は、場所の変更を検討し、Web インターフェースで警告の詳細を見て何が検出されたか確認してください。
@@ -700,6 +700,8 @@ ______
 {{< centerbutton href="https://stscollective.com/discount/SIMEONONSECURITY" >}}
   Rayhunter デバイスを購入して 20% 割引
 {{< /centerbutton >}}
+
+Orbic RC400LでRayhunterをすでに使っている場合は、Wi-Fiとモバイル通信の観測ダッシュボードについて[RayScoutのセットアップガイド](/articles/install-rayscout-orbic-rc400l/)を参照してください。[Orbicプライバシーラボ](/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/)では、3つのローカルダッシュボードと再起動後に行う確認を取り上げています。
 
 ## 参考資料
 

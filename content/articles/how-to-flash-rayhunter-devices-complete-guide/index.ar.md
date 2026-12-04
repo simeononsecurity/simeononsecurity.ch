@@ -3,7 +3,7 @@ title: "دليل كامل لتفليش أجهزة Rayhunter"
 draft: false
 toc: true
 date: 2026-03-09
-lastmod: 2026-11-15
+lastmod: 2026-12-03
 description: "فلّش Rayhunter وهيّئه لاكتشاف أجهزة محاكاة أبراج الاتصالات. تعرّف إلى الأجهزة المدعومة، وثبّت البرنامج الثابت، وتحقق من عمله، واستكشف أعطال التثبيت الشائعة."
 tags: ["Rayhunter", "أجهزة التقاط IMSI", "محاكي موقع خلوي", "أمن الأجهزة المحمولة", "كشف المراقبة", "حماية الخصوصية", "Orbic RC400L", "TP-Link M7350", "نقطة اتصال محمولة", "تفليش الأجهزة", "الأمن السيبراني", "الأمن اللاسلكي", "مواجهة المراقبة", "EFF", "أدوات الخصوصية", "شراء Rayhunter", "دليل التثبيت", "التهيئة", "الأجهزة المدعومة", "أمن الشبكات"]
 cover: "/img/cover/rayhunter.webp"
@@ -603,7 +603,7 @@ rayhunter-check -d -p ~/Downloads/myfile.qmdl  # وضع التصحيح
 
 **مشكلات اتصال USB**: جرّب كابلات أو منافذ USB مختلفة. فكثيرًا ما تتسبب توصيلات USB المعيبة بفشل التثبيت. *وهذا أكثر أسباب فشل التثبيت شيوعًا.*
 
-**مشكلات أمان macOS**: إذا ظهرت رسالة "No Orbic device found"، غيّر مؤقتًا خيار "Allow accessories to connect" إلى "Always" في إعدادات الأمان.
+**مشكلات أمان macOS**: إذا ظهرت رسالة "No Orbic device found" (لم يتم العثور على جهاز Orbic)، غيّر مؤقتًا خيار "Allow accessories to connect" (السماح بتوصيل الملحقات) إلى "Always" (دائمًا) في إعدادات الأمان.
 
 **التأكد من اكتشاف الجهاز**: فعّل استدلال الاختبار بعد التثبيت للتحقق من أن **Rayhunter** يعمل على النحو الصحيح.
 
@@ -703,6 +703,8 @@ ______
 {{< centerbutton href="https://stscollective.com/discount/SIMEONONSECURITY" >}}
   تسوّق أجهزة Rayhunter ووفر 20%
 {{< /centerbutton >}}
+
+إذا كنت تستخدم Rayhunter بالفعل على Orbic RC400L، فاتبع [دليل إعداد RayScout](/articles/install-rayscout-orbic-rc400l/) لاستخدام لوحة مراقبة Wi-Fi والاتصالات الخلوية. ويعرض [مختبر خصوصية Orbic](/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/) لوحات المعلومات المحلية الثلاث والفحوصات التي ينبغي إجراؤها بعد إعادة التشغيل.
 
 ## المراجع
 

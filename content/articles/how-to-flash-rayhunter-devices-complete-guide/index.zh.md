@@ -3,7 +3,7 @@ title: "Rayhunter 设备刷写完整指南"
 draft: false
 toc: true
 date: 2026-03-09
-lastmod: 2026-11-15
+lastmod: 2026-12-03
 description: "刷写并配置 Rayhunter 以检测 IMSI 捕获器。了解兼容设备、安装固件、验证运行状态并排查常见故障。"
 tags: ["Rayhunter", "IMSI 捕获器", "蜂窝基站模拟器", "移动安全", "监控检测", "隐私保护", "Orbic RC400L", "TP-Link M7350", "移动热点", "设备刷写", "网络安全", "无线安全", "反监控措施", "EFF", "隐私工具", "购买 Rayhunter", "安装指南", "配置", "兼容设备", "网络安全"]
 cover: "/img/cover/rayhunter.webp"
@@ -684,7 +684,7 @@ SIM 卡提供国际移动用户识别码（IMSI），设备需要该识别码才
 
 #### 如何确认 Rayhunter 设备运行正常？
 
-在 **Rayhunter** 配置中启用 Test Heuristic。每次设备检测到蜂窝基站时都会触发告警，以确认系统运行正常。正常情况下设备屏幕应显示绿色线条。验证后请记得关闭测试启发式，因为它会产生大量告警。
+在 **Rayhunter** 配置中启用 Test Heuristic（测试启发式）。每次设备检测到蜂窝基站时都会触发告警，以确认系统运行正常。正常情况下设备屏幕应显示绿色线条。验证后请记得关闭测试启发式，因为它会产生大量告警。
 
 #### Rayhunter 发出告警时，我应该怎么做？
 
@@ -737,6 +737,8 @@ ______
 {{< centerbutton href="https://stscollective.com/discount/SIMEONONSECURITY" >}}
   购买 Rayhunter 设备，享受 20% 折扣
 {{< /centerbutton >}}
+
+如果你已在 Orbic RC400L 上运行 Rayhunter，请参阅 [RayScout 设置指南](/articles/install-rayscout-orbic-rc400l/)，了解 Wi-Fi 和蜂窝网络观测仪表板。[Orbic 隐私实验室](/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/)介绍了三个本地仪表板，以及重启后应进行的检查。
 
 ## 参考资料
 

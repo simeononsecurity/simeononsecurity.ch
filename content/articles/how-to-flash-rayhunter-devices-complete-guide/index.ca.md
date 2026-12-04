@@ -3,7 +3,7 @@ title: "Com flashejar dispositius Rayhunter: guia completa"
 draft: false
 toc: true
 date: 2026-03-09
-lastmod: 2026-11-15
+lastmod: 2026-12-03
 description: "Flasheja i configura Rayhunter per detectar IMSI catchers. Comprova quins dispositius són compatibles, instal·la el microprogramari, verifica que funcioni i resol els problemes habituals."
 tags: ["Rayhunter", "captador d'IMSI", "simulador de cel·la mòbil", "seguretat mòbil", "detecció de vigilància", "protecció de la privadesa", "Orbic RC400L", "TP-Link M7350", "punt d'accés mòbil", "flasheig de dispositius", "ciberseguretat", "seguretat sense fil", "mesures contra la vigilància", "EFF", "eines de privadesa", "comprar Rayhunter", "guia d'instal·lació", "configuració", "dispositius compatibles", "seguretat de xarxa"]
 cover: "/img/cover/rayhunter.webp"
@@ -600,7 +600,7 @@ L'API REST de **Rayhunter** es pot integrar amb diverses plataformes de supervis
 
 **Problemes de connexió USB**: prova altres cables o ports USB. Les connexions USB defectuoses sovint fan que falli la instal·lació. *És la causa més habitual de les instal·lacions fallides.*
 
-**Problemes de seguretat a macOS**: si veus «No Orbic device found», canvia temporalment a «Always» l'opció «Allow accessories to connect» dels paràmetres de seguretat.
+**Problemes de seguretat a macOS**: si veus «No Orbic device found» (No s'ha trobat cap dispositiu Orbic), canvia temporalment a «Always» (Sempre) l'opció «Allow accessories to connect» (Permet que els accessoris es connectin) dels paràmetres de seguretat.
 
 **Detecció del dispositiu**: després de la instal·lació, activa la heurística de prova per comprovar que **Rayhunter** funciona correctament.
 
@@ -700,6 +700,8 @@ Tant si ets periodista, activista, professional de la seguretat o una persona qu
 {{< centerbutton href="https://stscollective.com/discount/SIMEONONSECURITY" >}}
   Compra dispositius Rayhunter i estalvia un 20%
 {{< /centerbutton >}}
+
+Si ja fas servir Rayhunter en un Orbic RC400L, segueix la [guia de configuració de RayScout](/articles/install-rayscout-orbic-rc400l/) per al tauler d’observació de Wi-Fi i xarxes mòbils. El [laboratori de privadesa d’Orbic](/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/) descriu els tres taulers locals i les comprovacions que cal fer després d’un reinici.
 
 ## Referències
 

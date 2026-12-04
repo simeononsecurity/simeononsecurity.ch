@@ -3,7 +3,7 @@ title: "Rayhunter-apparaten flashen: complete handleiding"
 draft: false
 toc: true
 date: 2026-03-09
-lastmod: 2026-11-15
+lastmod: 2026-12-03
 description: "Flash en configureer Rayhunter voor detectie van IMSI-catchers. Bekijk ondersteunde apparaten, installeer de firmware, controleer de werking en los veelvoorkomende problemen op."
 tags: ["Rayhunter", "IMSI-catcher", "celsitesimulator", "mobiele beveiliging", "surveillancedetectie", "privacybescherming", "Orbic RC400L", "TP-Link M7350", "mobiele hotspot", "apparaten flashen", "cyberbeveiliging", "draadloze beveiliging", "maatregelen tegen surveillance", "EFF", "privacytools", "Rayhunter kopen", "installatiehandleiding", "configuratie", "ondersteunde apparaten", "netwerkbeveiliging"]
 cover: "/img/cover/rayhunter.webp"
@@ -601,7 +601,7 @@ Je kunt de **Rayhunter REST API** integreren met verschillende platforms voor be
 
 **USB-verbindingsproblemen**: probeer andere USB-kabels of poorten. Defecte USB-verbindingen veroorzaken vaak installatieproblemen. *Dit is de meest voorkomende oorzaak van mislukte installaties.*
 
-**Beveiligingsproblemen in macOS**: als je "No Orbic device found" ziet, wijzig dan tijdelijk de instelling "Allow accessories to connect" in de beveiligingsinstellingen naar "Always".
+**Beveiligingsproblemen in macOS**: als je "No Orbic device found" (Geen Orbic-apparaat gevonden) ziet, wijzig dan tijdelijk de instelling "Allow accessories to connect" (Sta toe dat accessoires verbinding maken) in de beveiligingsinstellingen naar "Always" (Altijd).
 
 **Apparaatdetectie**: schakel na installatie de testheuristiek in om te controleren of **Rayhunter** goed werkt.
 
@@ -701,6 +701,8 @@ Of je nu journalist, activist, beveiligingsprofessional of privacybewust bent, *
 {{< centerbutton href="https://stscollective.com/discount/SIMEONONSECURITY" >}}
   Koop Rayhunter-apparaten en bespaar 20%
 {{< /centerbutton >}}
+
+Gebruik je Rayhunter al op een Orbic RC400L, volg dan de [RayScout-installatiehandleiding](/articles/install-rayscout-orbic-rc400l/) voor het dashboard voor observatie van wifi en mobiele netwerken. Het [Orbic-privacylab](/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/) behandelt alle drie lokale dashboards en de controles na een herstart.
 
 ## Bronnen
 
