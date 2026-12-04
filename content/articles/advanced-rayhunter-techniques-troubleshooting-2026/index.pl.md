@@ -3,7 +3,7 @@ title: "Zaawansowany RayHunter 2026: techniki i diagnostyka"
 draft: false
 toc: true
 date: 2026-03-10
-lastmod: 2026-11-14
+lastmod: 2026-12-03
 description: "Techniczny przewodnik po zaawansowanych technikach RayHunter, diagnostyce, własnych konfiguracjach, integracji API i przepływach wykrywania IMSI-catcherów."
 tags: ["Rayhunter", "zaawansowane techniki", "diagnostyka", "konfiguracja ekspercka", "IMSI-catcher", "wykrywanie inwigilacji", "optymalizacja heurystyk", "integracja API", "przepływy analizy", "modelowanie zagrożeń", "bezpieczeństwo sieci komórkowych", "analiza śledcza sieci bezprzewodowych", "optymalizacja wykrywania", "własne konfiguracje", "zaawansowane wdrożenie", "badania bezpieczeństwa", "analiza sieci", "analiza RF", "przeciwdziałanie inwigilacji", "narzędzia ochrony prywatności"]
 cover: "/img/cover/advanced-rayhunter-techniques-troubleshooting-2026.webp"
@@ -1489,6 +1489,8 @@ Chcesz korzystać z tych zaawansowanych konfiguracji, ale nie masz jeszcze sprz�
 {{< centerbutton href="https://stscollective.com/discount/SIMEONONSECURITY" >}}
   Kup urządzenia RayHunter i oszczędź 20%
 {{< /centerbutton >}}
+
+Jeśli Rayhunter działa na Orbic RC400L razem z RayScout lub DagShell, skorzystaj z [kontroli w trzech panelach](/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/#sprawdź-usługi-przy-niewielkim-obciążeniu), aby sprawdzić, który tor danych się zatrzymuje. [Instrukcja konfiguracji RayScout](/articles/install-rayscout-orbic-rc400l/) pokazuje, jak sprawdzić hub przez prywatne połączenie USB.
 
 ## Źródła
 

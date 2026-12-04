@@ -3,7 +3,7 @@ title: "Geavanceerde RayHunter 2026: Technieken en probleemoplossing"
 draft: false
 toc: true
 date: 2026-03-10
-lastmod: 2026-11-14
+lastmod: 2026-12-03
 description: "Technische handleiding voor geavanceerde RayHunter-technieken, probleemoplossing, aangepaste configuraties, API-integratie en workflows voor detectie van IMSI-catchers."
 tags: ["Rayhunter", "geavanceerde technieken", "probleemoplossing", "configuratie voor experts", "IMSI-catcher", "surveillancedetectie", "heuristische optimalisatie", "API-integratie", "analyseworkflows", "dreigingsmodellering", "beveiliging van mobiele netwerken", "draadloze forensische analyse", "detectieoptimalisatie", "aangepaste configuraties", "geavanceerde implementatie", "beveiligingsonderzoek", "netwerkanalyse", "RF-analyse", "maatregelen tegen surveillance", "privacytools"]
 cover: "/img/cover/advanced-rayhunter-techniques-troubleshooting-2026.webp"
@@ -1491,6 +1491,8 @@ Wil je deze geavanceerde configuraties gebruiken, maar heb je de hardware nog ni
   RayHunter-apparaten kopen, 20% besparen
 {{< /centerbutton >}}
 
+Als Rayhunter samen met RayScout of DagShell op een Orbic RC400L draait, gebruik dan [de controles in de drie dashboards](/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/#controleer-de-diensten-met-een-kleine-belasting) om te zien welk datapad vastloopt. De [RayScout-installatiehandleiding](/articles/install-rayscout-orbic-rc400l/) laat zien hoe je de hub via een privé-USB-verbinding controleert.
+
 ## Bronnen
 
 - [Officiële RayHunter-documentatie](https://efforg.github.io/rayhunter/introduction.html)
@@ -1499,4 +1501,4 @@ Wil je deze geavanceerde configuraties gebruiken, maar heb je de hardware nog ni
 - [RayHunter GitHub-repository](https://github.com/EFForg/rayhunter)
 - [Bronnen over analyse van mobiele netwerkprotocollen](https://www.sharetechnote.com/)
 - [Bronnen over RF-analyse en SDR](https://greatscottgadgets.com/sdr/)
-- [Best practices voor integratie met enterprise-beveiliging](https://www.sans.org/white-papers/)
+- [Aanbevolen werkwijzen voor integratie met bedrijfsbeveiliging](https://www.sans.org/white-papers/)

@@ -3,7 +3,7 @@ title: "RayHunter المتقدم 2026: التقنيات واستكشاف الأ�
 draft: false
 toc: true
 date: 2026-03-10
-lastmod: 2026-11-14
+lastmod: 2026-12-03
 description: "دليل تقني لتقنيات RayHunter المتقدمة واستكشاف الأعطال والإعدادات المخصصة وتكامل API وسير عمل كشف IMSI catcher."
 tags: ["Rayhunter", "تقنيات متقدمة", "استكشاف الأعطال", "إعداد الخبراء", "IMSI catcher", "كشف المراقبة", "تحسين الاستدلالات", "تكامل API", "سير عمل التحليل", "نمذجة التهديدات", "أمن الاتصالات الخلوية", "التحليل الجنائي اللاسلكي", "تحسين الكشف", "إعدادات مخصصة", "نشر متقدم", "أبحاث الأمن", "تحليل الشبكات", "تحليل الترددات اللاسلكية", "مكافحة المراقبة", "أدوات الخصوصية"]
 cover: "/img/cover/advanced-rayhunter-techniques-troubleshooting-2026.webp"
@@ -1490,6 +1490,8 @@ class RayHunterResearchPlatform:
 {{< centerbutton href="https://stscollective.com/discount/SIMEONONSECURITY" >}}
   اشترِ أجهزة RayHunter ووفر 20%
 {{< /centerbutton >}}
+
+إذا شُغّل Rayhunter إلى جانب RayScout أو DagShell على Orbic RC400L، فاستخدم [فحوصات لوحات المعلومات الثلاثة](/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/#افحص-الخدمات-بحمل-منخفض) لمعرفة مسار البيانات الذي يتوقف. يوضح [دليل إعداد RayScout](/articles/install-rayscout-orbic-rc400l/) كيفية التحقق من الموزّع عبر وصلة USB خاصة.
 
 ## المراجع
 

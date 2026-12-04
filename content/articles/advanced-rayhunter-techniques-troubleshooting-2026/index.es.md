@@ -3,7 +3,7 @@ title: "RayHunter avanzado 2026: técnicas y solución de problemas"
 draft: false
 toc: true
 date: 2026-03-10
-lastmod: 2026-11-14
+lastmod: 2026-12-03
 description: "Guía técnica sobre técnicas avanzadas de RayHunter, solución de problemas, configuraciones personalizadas, integración de API y flujos de detección de IMSI catchers."
 tags: ["Rayhunter", "técnicas avanzadas", "solución de problemas", "configuración experta", "IMSI catcher", "detección de vigilancia", "optimización de heurísticas", "integración de API", "flujos de análisis", "modelado de amenazas", "seguridad celular", "análisis forense inalámbrico", "optimización de detección", "configuraciones personalizadas", "despliegue avanzado", "investigación de seguridad", "análisis de redes", "análisis de RF", "contramedidas de vigilancia", "herramientas de privacidad"]
 cover: "/img/cover/advanced-rayhunter-techniques-troubleshooting-2026.webp"
@@ -1489,6 +1489,8 @@ Las organizaciones que despliegan **RayHunter** en operaciones de seguridad prof
 {{< centerbutton href="https://stscollective.com/discount/SIMEONONSECURITY" >}}
   Compra dispositivos RayHunter y ahorra un 20 %
 {{< /centerbutton >}}
+
+Si Rayhunter se ejecuta junto con RayScout o DagShell en un Orbic RC400L, usa [las comprobaciones de los tres paneles](/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/#comprueba-los-servicios-con-poca-carga) para ver qué ruta de datos se atasca. La [guía de configuración de RayScout](/articles/install-rayscout-orbic-rc400l/) muestra cómo verificar el concentrador mediante un enlace USB privado.
 
 ## Referencias
 

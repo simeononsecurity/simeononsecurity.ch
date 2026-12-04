@@ -3,7 +3,7 @@ title: "高级 RayHunter 2026：技术与故障排查"
 draft: false
 toc: true
 date: 2026-03-10
-lastmod: 2026-11-14
+lastmod: 2026-12-03
 description: "介绍 RayHunter 高级技术、故障排查、自定义配置、API 集成和 IMSI 捕获器检测工作流的技术指南。"
 tags: ["Rayhunter", "高级技术", "故障排查", "专家配置", "IMSI 捕获器", "监控检测", "启发式优化", "API 集成", "分析工作流", "威胁建模", "蜂窝安全", "无线取证", "检测优化", "自定义配置", "高级部署", "安全研究", "网络分析", "RF 分析", "反监控措施", "隐私工具"]
 cover: "/img/cover/advanced-rayhunter-techniques-troubleshooting-2026.webp"
@@ -1484,11 +1484,13 @@ class RayHunterResearchPlatform:
 
 在专业安全运营中部署 **RayHunter** 的组织，应考虑与专门的**安全运营中心**集成，为运营人员安排定期培训，并与更广泛的 **RayHunter** 社区持续协作，分享威胁情报和检测改进。
 
-如果你还没有运行这些高级配置所需的硬件，STS Collective 提供**[经过验证、兼容 RayHunter 的设备](https://stscollective.com/collections/rayhunter)**，使用读者优惠码 **SIMEONONSECURITY** 可享受最高 20% 的折扣。
+如果你还没有运行这些高级配置所需的硬件，STS Collective 提供[**经过验证、兼容 RayHunter 的设备**](https://stscollective.com/collections/rayhunter)，使用读者优惠码 **SIMEONONSECURITY** 可享受最高 20% 的折扣。
 
 {{< centerbutton href="https://stscollective.com/discount/SIMEONONSECURITY" >}}
   选购 RayHunter 设备，立省 20%
 {{< /centerbutton >}}
+
+如果 Rayhunter 与 RayScout 或 DagShell 一起运行在 Orbic RC400L 上，请使用[三个仪表板检查](/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/#在低负载下检查服务)来判断哪条数据路径停滞。[RayScout 设置指南](/articles/install-rayscout-orbic-rc400l/)说明如何通过专用 USB 连接验证集线器。
 
 ## 参考资料
 

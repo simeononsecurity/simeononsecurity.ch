@@ -3,7 +3,7 @@ title: "উন্নত RayHunter ২০২৬: কৌশল ও সমস্য
 draft: false
 toc: true
 date: 2026-03-10
-lastmod: 2026-11-14
+lastmod: 2026-12-03
 description: "উন্নত RayHunter কৌশল, সমস্যা সমাধান, কাস্টম কনফিগারেশন, API সংযোগ এবং IMSI catcher শনাক্তকরণ কর্মপ্রবাহের প্রযুক্তিগত নির্দেশিকা।"
 tags: ["Rayhunter", "উন্নত কৌশল", "সমস্যা সমাধান", "বিশেষজ্ঞ কনফিগারেশন", "IMSI catcher", "নজরদারি শনাক্তকরণ", "হিউরিস্টিক অপ্টিমাইজেশন", "API সংযোগ", "বিশ্লেষণ কর্মপ্রবাহ", "হুমকি মডেলিং", "সেলুলার নিরাপত্তা", "ওয়্যারলেস ফরেনসিকস", "শনাক্তকরণ অপ্টিমাইজেশন", "কাস্টম কনফিগারেশন", "উন্নত মোতায়েন", "নিরাপত্তা গবেষণা", "নেটওয়ার্ক বিশ্লেষণ", "RF বিশ্লেষণ", "নজরদারি প্রতিরোধ", "গোপনীয়তা সরঞ্জাম"]
 cover: "/img/cover/advanced-rayhunter-techniques-troubleshooting-2026.webp"
@@ -1490,6 +1490,8 @@ class RayHunterResearchPlatform:
 {{< centerbutton href="https://stscollective.com/discount/SIMEONONSECURITY" >}}
   RayHunter ডিভাইস কিনুন, ২০% সাশ্রয় করুন
 {{< /centerbutton >}}
+
+Orbic RC400L-এ RayScout বা DagShell-এর পাশাপাশি Rayhunter চালালে, কোন ডেটা পথটি আটকে যাচ্ছে তা দেখতে [তিনটি ড্যাশবোর্ডের পরীক্ষা](/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/#কম-কজর-চপ-পরষবগল-পরকষ-করন) ব্যবহার করুন। [RayScout সেটআপ নির্দেশিকা](/articles/install-rayscout-orbic-rc400l/) ব্যক্তিগত USB সংযোগের মাধ্যমে হাবটি কীভাবে যাচাই করতে হয় তা দেখায়।
 
 ## সূত্র
 

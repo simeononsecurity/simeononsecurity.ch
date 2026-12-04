@@ -3,7 +3,7 @@ title: "RayHunter 2026: 高度な手法とトラブルシューティング"
 draft: false
 toc: true
 date: 2026-03-10
-lastmod: 2026-11-14
+lastmod: 2026-12-03
 description: "RayHunterの高度な技術、トラブルシューティング、独自設定、API連携、IMSIキャッチャー検出ワークフローを扱う技術ガイド。"
 tags: ["Rayhunter", "高度な技術", "トラブルシューティング", "専門家向け設定", "IMSIキャッチャー", "監視検知", "ヒューリスティック最適化", "API連携", "分析ワークフロー", "脅威モデリング", "携帯電話通信セキュリティ", "無線フォレンジック", "検知最適化", "独自設定", "高度な導入", "セキュリティ研究", "ネットワーク分析", "RF分析", "監視対策", "プライバシーツール"]
 cover: "/img/cover/advanced-rayhunter-techniques-troubleshooting-2026.webp"
@@ -1485,11 +1485,13 @@ class RayHunterResearchPlatform:
 
 **RayHunter**を専門的なセキュリティ運用に導入する組織は、専用の**セキュリティ運用センター**との連携、担当者への定期的なトレーニング、**RayHunter**コミュニティとの継続的な協力を検討してください。脅威情報や検出方法の改善を共有できます。
 
-高度な設定に使う機器をまだお持ちでない方へ。**[RayHunter対応を確認済みの機器](https://stscollective.com/collections/rayhunter)**はSTS Collectiveで販売しています。読者コード **SIMEONONSECURITY** で最大20%割引になります。
+高度な設定に使う機器をまだお持ちでない方へ。[**RayHunter対応を確認済みの機器**](https://stscollective.com/collections/rayhunter)はSTS Collectiveで販売しています。読者コード **SIMEONONSECURITY** で最大20%割引になります。
 
 {{< centerbutton href="https://stscollective.com/discount/SIMEONONSECURITY" >}}
   RayHunter対応機器を購入して20%割引
 {{< /centerbutton >}}
+
+Orbic RC400LでRayScoutまたはDagShellとRayhunterを併用している場合は、[3つのダッシュボードでの確認](/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/#軽い負荷でサービスを確認する)を使い、どのデータ経路が停止しているかを確認してください。[RayScoutのセットアップガイド](/articles/install-rayscout-orbic-rc400l/)では、プライベートUSB接続でハブを確認する方法を説明しています。
 
 ## 参考資料
 

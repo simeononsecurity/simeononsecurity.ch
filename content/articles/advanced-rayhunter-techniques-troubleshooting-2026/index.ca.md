@@ -3,7 +3,7 @@ title: "RayHunter avançat 2026: tècniques i resolució de problemes"
 draft: false
 toc: true
 date: 2026-03-10
-lastmod: 2026-11-14
+lastmod: 2026-12-03
 description: "Guia tècnica sobre tècniques avançades de RayHunter, resolució de problemes, configuracions personalitzades, integració d’API i fluxos de detecció d’IMSI catchers."
 tags: ["Rayhunter", "tècniques avançades", "resolució de problemes", "configuració experta", "IMSI catcher", "detecció de vigilància", "optimització d’heurístiques", "integració d’API", "fluxos d’anàlisi", "modelatge d’amenaces", "seguretat cel·lular", "anàlisi forense sense fil", "optimització de detecció", "configuracions personalitzades", "desplegament avançat", "recerca de seguretat", "anàlisi de xarxa", "anàlisi RF", "contramesures de vigilància", "eines de privadesa"]
 cover: "/img/cover/advanced-rayhunter-techniques-troubleshooting-2026.webp"
@@ -1490,6 +1490,8 @@ Encara no tens el maquinari per a aquestes configuracions avançades? **[Disposi
 {{< centerbutton href="https://stscollective.com/discount/SIMEONONSECURITY" >}}
   Compra dispositius RayHunter i estalvia un 20%
 {{< /centerbutton >}}
+
+Si Rayhunter funciona alhora que RayScout o DagShell en un Orbic RC400L, fes servir [les comprovacions dels tres quadres de comandament](/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/#comprova-els-serveis-amb-poca-càrrega) per saber quin flux de dades s’encalla. La [guia de configuració de RayScout](/articles/install-rayscout-orbic-rc400l/) mostra com verificar el concentrador mitjançant una connexió USB privada.
 
 ## Referències
 

@@ -3,7 +3,7 @@ title: "RayHunter avansat 2026: tehnici și depanare"
 draft: false
 toc: true
 date: 2026-03-10
-lastmod: 2026-11-14
+lastmod: 2026-12-03
 description: "Ghid tehnic despre tehnici avansate RayHunter, depanare, configurări personalizate, integrare API și fluxuri de detectare a IMSI catcherelor."
 tags: ["Rayhunter", "tehnici avansate", "depanare", "configurare expertă", "IMSI catcher", "detectarea supravegherii", "optimizarea euristicilor", "integrare API", "fluxuri de analiză", "modelarea amenințărilor", "securitate celulară", "criminalistică wireless", "optimizarea detectării", "configurări personalizate", "implementare avansată", "cercetare de securitate", "analiză de rețea", "analiză RF", "contramăsuri împotriva supravegherii", "instrumente de confidențialitate"]
 cover: "/img/cover/advanced-rayhunter-techniques-troubleshooting-2026.webp"
@@ -1489,6 +1489,8 @@ Nu ai încă echipamentul necesar pentru aceste configurări avansate? **[Dispoz
 {{< centerbutton href="https://stscollective.com/discount/SIMEONONSECURITY" >}}
   Cumpără dispozitive RayHunter și economisește 20%
 {{< /centerbutton >}}
+
+Dacă Rayhunter rulează alături de RayScout sau DagShell pe un Orbic RC400L, folosește [verificările din cele trei tablouri de bord](/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/#verifică-serviciile-la-o-încărcare-redusă) pentru a vedea ce flux de date se blochează. [Ghidul de configurare RayScout](/articles/install-rayscout-orbic-rc400l/) arată cum verifici hubul printr-o conexiune USB privată.
 
 ## Referințe
 

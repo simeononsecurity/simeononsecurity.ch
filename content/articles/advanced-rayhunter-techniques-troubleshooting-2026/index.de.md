@@ -3,7 +3,7 @@ title: "Fortgeschrittener RayHunter 2026: Techniken und Fehlerbehebung"
 draft: false
 toc: true
 date: 2026-03-10
-lastmod: 2026-11-14
+lastmod: 2026-12-03
 description: "Technischer Leitfaden zu fortgeschrittenen RayHunter-Techniken, Fehlerbehebung, eigenen Konfigurationen, API-Integration und Abläufen zur Erkennung von IMSI-Catchern."
 tags: ["Rayhunter", "fortgeschrittene Techniken", "Fehlerbehebung", "Expertenkonfiguration", "IMSI-Catcher", "Überwachungserkennung", "Heuristikoptimierung", "API-Integration", "Analyseabläufe", "Bedrohungsmodellierung", "Mobilfunksicherheit", "Funkforensik", "Erkennungsoptimierung", "eigene Konfigurationen", "fortgeschrittener Einsatz", "Sicherheitsforschung", "Netzwerkanalyse", "HF-Analyse", "Maßnahmen gegen Überwachung", "Datenschutztools"]
 cover: "/img/cover/advanced-rayhunter-techniques-troubleshooting-2026.webp"
@@ -1491,6 +1491,8 @@ Du hast die Hardware für diese erweiterten Konfigurationen noch nicht? **[Gepr�
   RayHunter-Geräte kaufen und 20 % sparen
 {{< /centerbutton >}}
 
+Wenn Rayhunter auf einem Orbic RC400L zusammen mit RayScout oder DagShell läuft, zeigen dir [die Prüfungen in den drei Dashboards](/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/#prüfe-die-dienste-unter-geringer-last), welcher Datenpfad stockt. Die [RayScout-Einrichtungsanleitung](/articles/install-rayscout-orbic-rc400l/) erklärt, wie du den Hub über eine private USB-Verbindung überprüfst.
+
 ## Quellen
 
 - [Offizielle RayHunter-Dokumentation](https://efforg.github.io/rayhunter/introduction.html)
@@ -1499,4 +1501,4 @@ Du hast die Hardware für diese erweiterten Konfigurationen noch nicht? **[Gepr�
 - [RayHunter-Repository auf GitHub](https://github.com/EFForg/rayhunter)
 - [Ressourcen zur Analyse von Mobilfunkprotokollen](https://www.sharetechnote.com/)
 - [Ressourcen zu HF-Analyse und SDR](https://greatscottgadgets.com/sdr/)
-- [Best Practices für die Integration von Unternehmenssicherheit](https://www.sans.org/white-papers/)
+- [Bewährte Vorgehensweisen für die Integration der Unternehmenssicherheit](https://www.sans.org/white-papers/)
