@@ -576,6 +576,12 @@
   Ignore the leading unordered-list marker when pairing emphasis delimiters
   for the Japanese particle check. Verify linked and adjacent bold terms in
   rendered prose before treating the finding as an emphasized particle.
+- Goldmark sometimes prints literal `**` when a Japanese particle immediately
+  follows a bold span around inline code or ending in a closing parenthesis.
+  Add a space after the closing delimiter or rephrase the sentence. Keep the
+  particle outside the bold span. For a quoted name, put the Japanese quotation
+  marks outside the bold delimiters, as in `「**Negativo17**」`. Check the exact
+  article with pinned Hugo and confirm the intended `<strong>` span renders.
 - Do not align emphasis by applying document-wide character offsets or marker
   count substitutions. Use exact source-matched spans or parsed Markdown tokens,
   then inspect each changed sentence for duplicated text, broken words, and
