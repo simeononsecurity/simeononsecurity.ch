@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>স্থানীয় ইনফারেন্স on simeononsecurity</title><image><url>https://bn.simeononsecurity.com/img/banner.webp</url><title>স্থানীয় ইনফারেন্স on simeononsecurity</title><link>https://bn.simeononsecurity.com/tags/%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BE%E0%A6%A8%E0%A7%80%E0%A6%AF%E0%A6%BC-%E0%A6%87%E0%A6%A8%E0%A6%AB%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%B8/</link></image><link>https://bn.simeononsecurity.com/tags/%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BE%E0%A6%A8%E0%A7%80%E0%A6%AF%E0%A6%BC-%E0%A6%87%E0%A6%A8%E0%A6%AB%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%B8/</link><description>Recent content in স্থানীয় ইনফারেন্স on simeononsecurity</description><generator>1337 H4X0R RSS GENERATOR</generator><language>bn</language><lastBuildDate>Sat, 28 Nov 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://bn.simeononsecurity.com/tags/%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BE%E0%A6%A8%E0%A7%80%E0%A6%AF%E0%A6%BC-%E0%A6%87%E0%A6%A8%E0%A6%AB%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%B8/index.xml" rel="self" type="application/rss+xml"/><item><title>গোপনীয়তা বজায় রেখে AI চালাতে কোন পুরোনো ল্যাপটপ, পিসি ও ফোন কাজে লাগানো সার্থক?</title><link>https://bn.simeononsecurity.com/articles/private-ai-server-old-laptops-phones/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><category>
+"স্থানীয় AI"
+, "ঘরোয়া ল্যাব"</category><guid>https://bn.simeononsecurity.com/articles/private-ai-server-old-laptops-phones/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+llama.cpp RPC দিয়ে একটি মডেল দুই কম্পিউটারের মেমরিতে ভাগ করে চালান, Ollama-র বিকল্প সেটআপগুলোর তুলনা করুন এবং বাড়তি হার্ডওয়্যারে প্রম্পট পড়ার গতি, অবশিষ্ট মেমরি ও বিদ্যুৎ ব্যবহারের হার মাপুন।</description><enclosure url="https://bn.simeononsecurity.com/img/cover/private-ai-spare-device-roles.webp" length="90258" type="image/webp"/></item><item><title>2টি RTX 5060 Ti বনাম GB10: 256K কনটেক্সটে পাঁচটি মডেলের স্থানীয় AI বেঞ্চমার্ক</title><link>https://bn.simeononsecurity.com/articles/2x-rtx-5060-ti-vs-gb10-ai-inference/</link><pubDate>Sat, 10 Oct 2026 00:00:00 +0000</pubDate><category>
+"কৃত্রিম বুদ্ধিমত্তা"
+, "স্থানীয় AI"
+, "GPU হার্ডওয়্যার"
+, "বেঞ্চমার্ক"
+, "কম্পিউটার হার্ডওয়্যার"</category><guid>https://bn.simeononsecurity.com/articles/2x-rtx-5060-ti-vs-gb10-ai-inference/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+পাঁচটি মডেলে RTX 5060 Ti ও GB10-এর তুলনা, সঙ্গে একই হোস্টে 256K কনটেক্সট পর্যন্ত Qwen3.8 Flash-Next Strata বেঞ্চমার্ক।</description><enclosure url="https://bn.simeononsecurity.com/img/cover/nvidia-rtx-5060-ti-vs-gb10-memory-performance-comparison.webp" length="280494" type="image/webp"/></item><item><title>16GB GPU-তে লোকাল AI কোডিং: Strata, OpenCode এবং Qwen3.8</title><link>https://bn.simeononsecurity.com/articles/strata-opencode-local-coding-agent-16gb/</link><pubDate>Tue, 06 Oct 2026 00:00:00 +0000</pubDate><category>
+"লোকাল AI"
+, "ডেভেলপার টুল"
+, "স্ব-হোস্টেড AI"
+, "AI হার্ডওয়্যার"</category><guid>https://bn.simeononsecurity.com/articles/strata-opencode-local-coding-agent-16gb/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+Strata এবং OpenCode দিয়ে একটি লোকাল কোডিং এজেন্ট চালান। প্রকাশিত RTX 4060 Ti ফলাফল, RAM প্রয়োজনীয়তা, প্রম্পট পুনর্ব্যবহার, reasoning বাজেট এবং পেইড সাবস্ক্রিপশন বদলানোর সীমা পরীক্ষা করুন।</description><enclosure url="https://bn.simeononsecurity.com/img/cover/local-ai-coding-16gb-gpu-nvidia-rtx-4060-ti.webp" length="246172" type="image/webp"/></item><item><title>স্থানীয় AI বনাম ChatGPT: আমরা আসলে কতটা কাছাকাছি?</title><link>https://bn.simeononsecurity.com/articles/local-ai-vs-chatgpt-how-close-are-we/</link><pubDate>Tue, 06 Oct 2026 00:00:00 +0000</pubDate><category>
+"স্থানীয় AI"
+, "কৃত্রিম বুদ্ধিমত্তা"
+, "AI হার্ডওয়্যার"
+, "ডেভেলপার টুল"</category><guid>https://bn.simeononsecurity.com/articles/local-ai-vs-chatgpt-how-close-are-we/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+বেঞ্চমার্ক স্কোর, মেমরি অনুমান, সার্ভিং গতি এবং এজেন্ট যাচাইয়ের মাধ্যমে স্থানীয় AI-এর সঙ্গে ChatGPT ও Claude-এর তুলনা করুন। RTX 5090, DGX Spark এবং Mac Studio-এর পরিস্থিতিও অন্তর্ভুক্ত।</description><enclosure url="https://bn.simeononsecurity.com/img/cover/local-ai-vs-chatgpt-comparison-illustration.webp" length="83276" type="image/webp"/></item><item><title>২০২৬ সালের স্থানীয় AI: 27B মডেল Sonnet 4.6-কে ছাড়িয়েছে, আর হার্ডওয়্যার কেনার সুযোগ শেষ হচ্ছে</title><link>https://bn.simeononsecurity.com/articles/local-ai-2026-build-your-rig-now/</link><pubDate>Tue, 22 Sep 2026 00:00:00 +0000</pubDate><category>
+"স্থানীয় AI"
+, "স্ব-হোস্টেড AI"
+, "ওপেন-সোর্স মডেল"
+, "AI হার্ডওয়্যার"
+, "মেশিন লার্নিং"
+, "কোয়ান্টাইজেশন"
+, "হোম ল্যাব"
+, "গোপনীয়তা"
+, "AI অর্থনীতি"
+, "ভোক্তা হার্ডওয়্যার"</category><guid>https://bn.simeononsecurity.com/articles/local-ai-2026-build-your-rig-now/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+মডেলের আকার, VRAM, মেমরি ব্যান্ডউইথ, বিদ্যুৎ, খরচ এবং আপগ্রেডের সুযোগ ধরে ২০২৬ সালের স্থানীয় AI কম্পিউটার পরিকল্পনা করুন।</description><enclosure url="https://bn.simeononsecurity.com/img/cover/local-ai-2026-qwen3-8-bonsai-2-27b-models.webp" length="269104" type="image/webp"/></item></channel></rss>

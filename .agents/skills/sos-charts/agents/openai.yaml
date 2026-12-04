@@ -1,4 +1,0 @@
-interface:
-  display_name: "SimeonOnSecurity Charts"
-  short_description: "Create charts, table images and single-metric graphics"
-  default_prompt: "Use $sos-charts to turn this benchmark table into a branded comparison chart with units and accessible text."
