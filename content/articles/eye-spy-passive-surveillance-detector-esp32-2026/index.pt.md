@@ -88,7 +88,7 @@ Em conjunto, esses mecanismos significam que:
 
 ## Mecanismos de detecção
 
-{{< figure src="eye-spy-ble-wifi-detection-engines-overview.webp" alt="Diagrama dos mecanismos paralelos de BLE e WiFi do Eye Spy, que procuram AirTags, câmeras corporais, sistemas ALPR e drones e enviam os resultados ao modelo de ameaça com pontuação de confiança" >}}
+{{< figure src="eye-spy-ble-wifi-detection-engines-overview.webp" alt="O Eye Spy combina os resultados de varreduras sucessivas de Bluetooth, pontos de acesso Wi-Fi e Wi-Fi em modo monitor em uma pontuação de confiança." >}}
 
 O Eye Spy alterna continuamente entre três fases de varredura:
 

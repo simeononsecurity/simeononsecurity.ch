@@ -85,7 +85,7 @@ Factorii suplimentari nu sunt interschimbabili. Protecțiile diferă mult:
 | **Coduri SMS** | Da | Parțial, prin schimbarea SIM-ului | Nu |
 | **Coduri din aplicația de autentificare** | Da | Parțial, prin retransmitere în timp real | Nu |
 | **Aprobare push** | Da | Slab, prin bombardarea cu solicitări | Nu |
-| **Chei de acces sau cheie hardware** | Da | **Da** | Da |
+| **Chei de acces sau cheie hardware** | Da | **Da** | Nu |
 
 **Cheile de acces și cheile hardware FIDO2 sunt singurele opțiuni din listă care înving phishingul.** Motivul ține de structură: acreditarea este legată de origine, așa că un domeniu asemănător nu primește nimic utilizabil. Victima nu are niciun cod de citit cu voce tare atacatorului.
 
@@ -93,7 +93,7 @@ Merită numită o amenințare apropiată, fiindcă învinge metode considerate s
 
 *Ordinea priorităților: chei de acces când sunt oferite, cheie hardware pentru email și finanțe, aplicație de autentificare pentru restul și SMS doar când nu există ceva mai bun.*
 
-{{< figure src="phishing-resistant-second-factor-comparison.webp" alt="Diagramă care compară codurile SMS, aplicațiile de autentificare, aprobarea push și cheile de acces față de completarea acreditărilor, phishing și furtul tokenurilor de sesiune. Cheile de acces le înving pe toate trei" >}}
+{{< figure src="phishing-resistant-second-factor-comparison.webp" alt="Diagramă care compară codurile SMS, aplicațiile de autentificare, aprobarea push și cheile de acces față de completarea acreditărilor, phishing și furtul tokenurilor de sesiune." >}}
 
 Generează și verifică local coduri temporare cu **[Generatorul TOTP și HOTP](/totp-generator/)**, care citește un secret Base32 sau URI-ul `otpauth://` și rulează complet în browser.
 

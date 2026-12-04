@@ -85,7 +85,7 @@ ref: ["/articles/how-to-form-your-own-personal-threat-model-safeguard-online-sec
 | **短信验证码** | 是 | 部分有效，可防SIM卡交换攻击 | 否 |
 | **验证器应用验证码** | 是 | 部分有效，可能遭实时中继攻击 | 否 |
 | **推送审批** | 是 | 效果较弱，可能遭提示轰炸 | 否 |
-| **通行密钥或硬件密钥** | 是 | **是** | 是 |
+| **通行密钥或硬件密钥** | 是 | **是** | 否 |
 
 **通行密钥和FIDO2硬件密钥是清单中唯一能够抵抗钓鱼的选项。**这是结构上的差别：凭据绑定到来源域名，相似域名得不到可用凭据，受害者也没有验证码可以读给攻击者。
 
@@ -93,7 +93,7 @@ ref: ["/articles/how-to-form-your-own-personal-threat-model-safeguard-online-sec
 
 *这项措施的优先顺序：有通行密钥时优先使用，邮箱和金融账户使用硬件密钥，其他情况使用验证器应用，没有更好选择时才用短信。*
 
-{{< figure src="phishing-resistant-second-factor-comparison.webp" alt="比较短信验证码、验证器应用、推送审批和通行密钥对凭据填充、钓鱼及会话令牌盗窃的抵御能力。通行密钥能抵抗三者" >}}
+{{< figure src="phishing-resistant-second-factor-comparison.webp" alt="比较短信验证码、验证器应用、推送审批和通行密钥对凭据填充、钓鱼及会话令牌盗窃的抵御能力。" >}}
 
 使用我们的**[TOTP和HOTP生成器](/totp-generator/)**在本地生成和验证时效验证码。它读取Base32密钥或`otpauth://` URI，并完全在浏览器中运行。
 

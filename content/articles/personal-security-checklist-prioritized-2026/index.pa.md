@@ -85,7 +85,7 @@ ref: ["/articles/how-to-form-your-own-personal-threat-model-safeguard-online-sec
 | **SMS ਕੋਡ** | ਹਾਂ | ਕੁਝ ਹੱਦ ਤੱਕ, SIM-swap ਰਾਹੀਂ | ਨਹੀਂ |
 | **Authenticator ਐਪ ਕੋਡ** | ਹਾਂ | ਕੁਝ ਹੱਦ ਤੱਕ, ਰੀਅਲ-ਟਾਈਮ ਰੀਲੇਅ ਰਾਹੀਂ | ਨਹੀਂ |
 | **Push ਮਨਜ਼ੂਰੀ** | ਹਾਂ | ਕਮਜ਼ੋਰ ਤਰੀਕੇ ਨਾਲ, prompt bombing ਰਾਹੀਂ | ਨਹੀਂ |
-| **Passkey ਜਾਂ hardware key** | ਹਾਂ | **ਹਾਂ** | ਹਾਂ |
+| **Passkey ਜਾਂ hardware key** | ਹਾਂ | **ਹਾਂ** | ਨਹੀਂ |
 
 **Passkey ਅਤੇ FIDO2 hardware key ਹੀ ਸੂਚੀ ਦੇ ਇਕੱਲੇ ਵਿਕਲਪ ਹਨ ਜੋ ਫ਼ਿਸ਼ਿੰਗ ਨੂੰ ਹਰਾਉਂਦੇ ਹਨ।** ਕਾਰਨ ਢਾਂਚਾਗਤ ਹੈ: ਪ੍ਰਮਾਣਿਕਤਾ ਜਾਣਕਾਰੀ origin ਨਾਲ ਜੁੜੀ ਹੁੰਦੀ ਹੈ, ਇਸ ਲਈ ਮਿਲਦੇ-ਜੁਲਦੇ domain ਨੂੰ ਵਰਤਣਯੋਗ ਕੁਝ ਨਹੀਂ ਮਿਲਦਾ। ਪੀੜਤ ਕੋਲ ਹਮਲਾਵਰ ਨੂੰ ਪੜ੍ਹ ਕੇ ਸੁਣਾਉਣ ਲਈ ਕੋਈ ਕੋਡ ਨਹੀਂ ਹੁੰਦਾ।
 
@@ -93,7 +93,7 @@ ref: ["/articles/how-to-form-your-own-personal-threat-model-safeguard-online-sec
 
 *ਇਸ ਕੰਮ ਦੀ ਤਰਜੀਹ: ਜਿੱਥੇ ਮਿਲੇ passkey, ਈਮੇਲ ਅਤੇ ਵਿੱਤ ਲਈ hardware key, ਬਾਕੀ ਲਈ authenticator ਐਪ, ਅਤੇ SMS ਸਿਰਫ਼ ਉਦੋਂ ਜਦੋਂ ਹੋਰ ਚੰਗਾ ਤਰੀਕਾ ਨਾ ਹੋਵੇ।*
 
-{{< figure src="phishing-resistant-second-factor-comparison.webp" alt="SMS ਕੋਡ, authenticator ਐਪਾਂ, push ਮਨਜ਼ੂਰੀ ਅਤੇ passkey ਦੀ credential stuffing, ਫ਼ਿਸ਼ਿੰਗ ਅਤੇ ਸੈਸ਼ਨ ਟੋਕਨ ਚੋਰੀ ਵਿਰੁੱਧ ਤੁਲਨਾ। Passkey ਤਿੰਨੇ ਰੋਕਦਾ ਹੈ" >}}
+{{< figure src="phishing-resistant-second-factor-comparison.webp" alt="SMS ਕੋਡ, authenticator ਐਪਾਂ, push ਮਨਜ਼ੂਰੀ ਅਤੇ passkey ਦੀ credential stuffing, ਫ਼ਿਸ਼ਿੰਗ ਅਤੇ ਸੈਸ਼ਨ ਟੋਕਨ ਚੋਰੀ ਵਿਰੁੱਧ ਤੁਲਨਾ।" >}}
 
 ਸਾਡੇ **[TOTP ਅਤੇ HOTP Generator](/totp-generator/)** ਨਾਲ ਸਮਾਂ-ਅਧਾਰਿਤ ਕੋਡ ਸਥਾਨਕ ਤੌਰ ਉੱਤੇ ਬਣਾਓ ਅਤੇ ਜਾਂਚੋ। ਇਹ Base32 secret ਜਾਂ `otpauth://` URI ਪੜ੍ਹਦਾ ਹੈ ਅਤੇ ਪੂਰੀ ਤਰ੍ਹਾਂ ਤੁਹਾਡੇ ਬ੍ਰਾਊਜ਼ਰ ਵਿੱਚ ਚੱਲਦਾ ਹੈ।
 

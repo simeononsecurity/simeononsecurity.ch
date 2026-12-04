@@ -88,7 +88,7 @@ Aquests dos mecanismes junts volen dir que:
 
 ## Motors de detecció
 
-{{< figure src="eye-spy-ble-wifi-detection-engines-overview.webp" alt="Diagrama dels motors BLE i WiFi paral·lels d’Eye Spy: cerquen AirTag, càmeres corporals, sistemes ALPR i drons, i envien els resultats al model d’amenaça amb puntuació de confiança" >}}
+{{< figure src="eye-spy-ble-wifi-detection-engines-overview.webp" alt="Eye Spy combina les observacions de les exploracions successives de Bluetooth, de punts d’accés Wi-Fi i de Wi-Fi en mode monitor en una puntuació de confiança." >}}
 
 Eye Spy alterna contínuament tres fases d’exploració:
 

@@ -85,7 +85,7 @@ Zweite Faktoren sind nicht austauschbar. Sie unterscheiden sich erheblich darin,
 | **SMS-Codes** | Ja | Teilweise, durch SIM-Tausch | Nein |
 | **Codes aus Authenticator-Apps** | Ja | Teilweise, durch Echtzeit-Weiterleitung | Nein |
 | **Push-Freigabe** | Ja | Schwach, durch überflutende Anfragen | Nein |
-| **Passkeys oder Hardware-Schlüssel** | Ja | **Ja** | Ja |
+| **Passkeys oder Hardware-Schlüssel** | Ja | **Ja** | Nein |
 
 **Passkeys und FIDO2-Hardware-Schlüssel sind die einzigen Optionen auf der Liste, die Phishing verhindern.** Das liegt an ihrer Konstruktion, nicht an einer kleinen Verbesserung: Die Zugangsdaten sind an den Ursprung gebunden, sodass eine ähnlich aussehende Domain nichts Verwendbares erhält. Es gibt keinen Code, den ein Opfer einem Angreifer vorlesen könnte.
 
@@ -93,7 +93,7 @@ Eine verwandte Bedrohung verdient Erwähnung, weil sie Methoden umgeht, die viel
 
 *Priorität in diesem Punkt: Passkeys, wenn verfügbar, ein Hardware-Schlüssel für E-Mail und Finanzen, eine Authenticator-App für alles andere und SMS nur, wenn nichts Besseres angeboten wird.*
 
-{{< figure src="phishing-resistant-second-factor-comparison.webp" alt="Diagramm zum Vergleich von SMS-Codes, Authenticator-Apps, Push-Freigaben und Passkeys bei Credential Stuffing, Phishing und Sitzungstoken-Diebstahl. Passkeys verhindern alle drei." >}}
+{{< figure src="phishing-resistant-second-factor-comparison.webp" alt="Diagramm zum Vergleich von SMS-Codes, Authenticator-Apps, Push-Freigaben und Passkeys bei Credential Stuffing, Phishing und Sitzungstoken-Diebstahl." >}}
 
 Erzeuge und prüfe zeitbasierte Codes lokal mit unserem **[TOTP- und HOTP-Generator](/totp-generator/)**. Er liest ein Base32-Geheimnis oder eine `otpauth://`-URI und läuft vollständig im Browser.
 

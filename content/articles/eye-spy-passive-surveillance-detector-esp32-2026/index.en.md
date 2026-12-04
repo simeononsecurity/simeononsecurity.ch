@@ -88,7 +88,7 @@ These two mechanisms together mean:
 
 ## Detection Engines
 
-{{< figure src="eye-spy-ble-wifi-detection-engines-overview.webp" alt="Diagram showing Eye Spy's parallel BLE and WiFi detection engines scanning for AirTags, body cameras, ALPR systems, and drones, each feeding into the confidence-score threat model" >}}
+{{< figure src="eye-spy-ble-wifi-detection-engines-overview.webp" alt="Eye Spy combines observations from successive Bluetooth, Wi-Fi access point and Wi-Fi monitor scans into one confidence score." >}}
 
 Eye Spy operates three distinct scanning phases in a continuous rotation:
 

@@ -88,7 +88,7 @@ Eye Spy采用**置信度评分模型**，将所有检测引擎的信号汇总为
 
 ## 检测引擎
 
-{{< figure src="eye-spy-ble-wifi-detection-engines-overview.webp" alt="Eye Spy并行BLE与WiFi检测引擎示意图。它们扫描AirTag、执法记录仪、ALPR系统和无人机，并将结果送入置信度评分威胁模型" >}}
+{{< figure src="eye-spy-ble-wifi-detection-engines-overview.webp" alt="Eye Spy 依次执行蓝牙扫描、Wi-Fi 接入点扫描和 Wi-Fi 监听模式扫描，将观测结果汇总为一个置信度分数。" >}}
 
 Eye Spy持续轮换三个扫描阶段：
 

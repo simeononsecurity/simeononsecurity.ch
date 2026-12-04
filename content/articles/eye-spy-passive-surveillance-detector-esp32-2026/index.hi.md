@@ -88,7 +88,7 @@ Eye Spy **विश्वास-स्कोर मॉडल** का उपय�
 
 ## पहचान इंजन
 
-{{< figure src="eye-spy-ble-wifi-detection-engines-overview.webp" alt="Eye Spy के समानांतर BLE और WiFi पहचान इंजनों का चित्र। ये AirTag, बॉडी कैमरे, ALPR प्रणालियाँ और ड्रोन खोजकर परिणाम विश्वास-स्कोर वाले खतरा मॉडल को भेजते हैं" >}}
+{{< figure src="eye-spy-ble-wifi-detection-engines-overview.webp" alt="Eye Spy क्रम से Bluetooth, Wi-Fi एक्सेस पॉइंट और Wi-Fi मॉनिटर मोड को स्कैन करता है और नतीजों से एक भरोसा स्कोर बनाता है।" >}}
 
 Eye Spy लगातार तीन स्कैन चरणों में घूमता है:
 

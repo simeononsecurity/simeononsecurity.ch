@@ -85,7 +85,7 @@ Dodatkowe czynniki nie są równoważne. Różnią się znacznie zakresem atakó
 | **Kody SMS** | Tak | Częściowo, przez wymianę karty SIM | Nie |
 | **Kody z aplikacji uwierzytelniającej** | Tak | Częściowo, przez przechwycenie w czasie rzeczywistym | Nie |
 | **Zatwierdzanie powiadomień push** | Tak | Słabo, przez bombardowanie monitami | Nie |
-| **Klucze dostępu lub klucz sprzętowy** | Tak | **Tak** | Tak |
+| **Klucze dostępu lub klucz sprzętowy** | Tak | **Tak** | Nie |
 
 **Klucze dostępu i sprzętowe klucze FIDO2 to jedyne opcje z listy, które pokonują phishing.** Wynika to z konstrukcji, a nie drobnej poprawy: dane logowania są powiązane z pochodzeniem, więc podobna domena nie otrzyma niczego użytecznego. Ofiara nie ma kodu, który mogłaby odczytać napastnikowi.
 
@@ -93,7 +93,7 @@ Warto nazwać powiązane zagrożenie, bo obala metody uznawane za bezpieczne. **
 
 *Kolejność priorytetów w tym punkcie: klucze dostępu tam, gdzie są dostępne, sprzętowy klucz do poczty i finansów, aplikacja uwierzytelniająca do reszty, a SMS tylko wtedy, gdy nie ma lepszej opcji.*
 
-{{< figure src="phishing-resistant-second-factor-comparison.webp" alt="Diagram porównujący kody SMS, aplikacje uwierzytelniające, zatwierdzanie push i klucze dostępu wobec credential stuffing, phishingu i kradzieży tokenów sesji. Klucze dostępu blokują wszystkie trzy." >}}
+{{< figure src="phishing-resistant-second-factor-comparison.webp" alt="Diagram porównujący kody SMS, aplikacje uwierzytelniające, zatwierdzanie push i klucze dostępu wobec credential stuffing, phishingu i kradzieży tokenów sesji." >}}
 
 Generuj i weryfikuj kody czasowe lokalnie za pomocą **[Generatora TOTP i HOTP](/totp-generator/)**. Narzędzie odczytuje sekret Base32 lub URI `otpauth://` i działa w całości w przeglądarce.
 

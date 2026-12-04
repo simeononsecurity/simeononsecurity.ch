@@ -88,7 +88,7 @@ Oba mechanizmy razem oznaczają, że:
 
 ## Silniki wykrywania
 
-{{< figure src="eye-spy-ble-wifi-detection-engines-overview.webp" alt="Diagram równoległych silników BLE i WiFi Eye Spy, które szukają AirTagów, kamer nasobnych, systemów ALPR i dronów, a następnie przekazują wyniki do modelu zagrożeń opartego na ocenie pewności" >}}
+{{< figure src="eye-spy-ble-wifi-detection-engines-overview.webp" alt="Eye Spy łączy wyniki kolejnych skanów Bluetooth, punktów dostępowych Wi-Fi i sieci Wi-Fi w trybie monitorowania w jeden wskaźnik pewności." >}}
 
 Eye Spy stale przełącza się między trzema fazami skanowania:
 

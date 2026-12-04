@@ -35,6 +35,8 @@ Prefer reserving a lower corner or footer in the native renderer. Typeset the ex
 
 ## Document the production route
 
+When replacing a published data image, keep its source path and format. Match the article's dataset revision and classification rules before redrawing bars or series. If the available rows disagree with a published subtotal, use explicitly reported values for a labeled comparison. Preserve the original plot geometry for series whose values you cannot reproduce. Record the discrepancy and inspect the credit on the exported figure and its smallest article derivative.
+
 For each visual production skill, document the user's matching script, its inputs, its invocation and its output. Identify companion checkouts and temporary scripts explicitly. When a generator is unavailable or unsuitable, give Codex a complete prompt to carry out the same deliverable and verify the result. Name supplemental skills with the specific condition for loading each one. Keep one-off scratch paths out of required dependencies.
 
 ## Check legibility

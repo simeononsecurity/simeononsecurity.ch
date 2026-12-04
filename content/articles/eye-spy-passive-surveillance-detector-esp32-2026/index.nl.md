@@ -88,7 +88,7 @@ Deze twee mechanismen betekenen samen:
 
 ## Detectie-engines
 
-{{< figure src="eye-spy-ble-wifi-detection-engines-overview.webp" alt="Diagram van Eye Spy's parallelle BLE- en WiFi-detectie-engines die naar AirTags, bodycams, ALPR-systemen en drones zoeken en signalen doorgeven aan het dreigingsmodel met betrouwbaarheidsscores" >}}
+{{< figure src="eye-spy-ble-wifi-detection-engines-overview.webp" alt="Eye Spy combineert de resultaten van opeenvolgende scans van Bluetooth, wifi-toegangspunten en wifi in monitormodus tot één betrouwbaarheidsscore." >}}
 
 Eye Spy doorloopt voortdurend drie verschillende scanfasen:
 

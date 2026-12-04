@@ -125,7 +125,7 @@ Accuracy depends heavily on environment, but one documented field test gives a c
 - **Visual confirmation**: Physical inspection after electronic detection
 - **Community database**: Crowdsourced validation of detections
 
-{{< figure src="flockyou-oui-detection-methodology-overview.webp" alt="Diagram showing the Flock-You detection pipeline: an ESP32 in WiFi promiscuous mode matching captured frame MAC addresses against 31 known Flock camera OUIs, cross-checking wildcard probe requests, and scoring RSSI to confirm a detection" >}}
+{{< figure src="flockyou-oui-detection-methodology-overview.webp" alt="FlockYou compares captured addresses with 31 listed OUI prefixes, checks wildcard probe patterns and uses signal strength to score the observation." >}}
 
 ______
 
