@@ -1,7 +1,7 @@
 ---
 title: "Comment télécharger une ISO Windows propre et l'installer à partir de zéro ?"
 date: 2023-02-20
-lastmod: 2026-11-29
+lastmod: 2026-12-03
 toc: true
 draft: false
 description: "Apprenez à télécharger un fichier ISO Windows propre et à installer Windows à partir de zéro grâce à ce guide étape par étape."
@@ -68,7 +68,7 @@ Une fois le téléchargement terminé, l'outil vérifie le fichier pour s'assure
 
 ### Étape 7 : Vérification du fichier ISO
 
-La vérification du fichier ISO est une étape essentielle pour s'assurer que le fichier que vous avez téléchargé est propre et n'a pas été modifié. Pour vérifier le fichier, vous pouvez utiliser un outil tel que [HashCalc](https://www.slavasoft.com/hashcalc/) or [MD5 & SHA Checksum Utility](https://raylin.wordpress.com/downloads/md5-sha-1-checksum-utility/)
+La vérification du fichier ISO est une étape essentielle pour s'assurer que le fichier que vous avez téléchargé est propre et n'a pas été modifié. Pour vérifier le fichier, vous pouvez utiliser un outil tel que [HashCalc](https://www.slavasoft.com/hashcalc/) ou [MD5 & SHA Checksum Utility](https://raylin.wordpress.com/downloads/md5-sha-1-checksum-utility/).
 
 Une fois l'outil de vérification téléchargé et installé, ouvrez-le et sélectionnez le fichier ISO que vous avez téléchargé. L'outil calcule la valeur de hachage du fichier et la compare à la valeur de hachage fournie par Microsoft sur la page de téléchargement de Windows. Si les valeurs de hachage correspondent, le fichier ISO est propre et peut être utilisé pour installer Windows.
 
@@ -80,9 +80,9 @@ Une fois que vous disposez d'un fichier ISO Windows propre, vous pouvez l'utilis
 
 Avant d'installer Windows à partir du fichier ISO, vous devez créer un support d'installation. Pour ce faire, vous pouvez utiliser une clé USB amorçable ou un DVD.
 
-Pour créer une clé USB amorçable, vous pouvez utiliser un outil tel que [Rufus](https://rufus.ie/) or [Windows USB/DVD Download Tool](https://www.microsoft.com/en-us/download/windows-usb-dvd-download-tool) Il suffit de brancher la clé USB, d'ouvrir l'outil et de suivre les instructions pour créer le disque amorçable.
+Pour créer une clé USB amorçable, vous pouvez utiliser un outil tel que [Rufus](https://rufus.ie/) ou [Windows USB/DVD Download Tool](https://www.microsoft.com/en-us/download/windows-usb-dvd-download-tool). Il suffit de brancher la clé USB, d'ouvrir l'outil et de suivre les instructions pour créer le disque amorçable.
 
-Si vous préférez utiliser un DVD, vous pouvez utiliser un outil tel que [ImgBurn](https://www.imgburn.com/) or [CDBurnerXP](https://cdburnerxp.se/en/home) Insérez le DVD, ouvrez l'outil et suivez les instructions pour graver le fichier ISO sur le DVD.
+Si vous préférez utiliser un DVD, vous pouvez utiliser un outil tel que [ImgBurn](https://www.imgburn.com/) ou [CDBurnerXP](https://cdburnerxp.se/en/home). Insérez le DVD, ouvrez l'outil et suivez les instructions pour graver le fichier ISO sur le DVD.
 
 ### Étape 2 : Démarrage à partir du support d'installation
 

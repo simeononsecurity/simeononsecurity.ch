@@ -1,7 +1,7 @@
 ---
 title: "Jak pobrać czyste ISO systemu Windows i zainstalować go od podstaw"
 date: 2023-02-20
-lastmod: 2026-11-29
+lastmod: 2026-12-03
 toc: true
 draft: false
 description: "Dowiedz się, jak pobrać czysty plik ISO systemu Windows i zainstalować system Windows od podstaw dzięki temu przewodnikowi krok po kroku."
@@ -68,7 +68,7 @@ Po zakończeniu pobierania narzędzie zweryfikuje plik, aby upewnić się, że j
 
 ### Krok 7: Weryfikacja pliku ISO
 
-Weryfikacja pliku ISO jest niezbędnym krokiem, aby upewnić się, że pobrany plik jest czysty i nie został zmodyfikowany. Aby zweryfikować plik, możesz użyć narzędzia takiego jak[HashCalc](https://www.slavasoft.com/hashcalc/) or [MD5 & SHA Checksum Utility](https://raylin.wordpress.com/downloads/md5-sha-1-checksum-utility/)
+Weryfikacja pliku ISO jest niezbędnym krokiem, aby upewnić się, że pobrany plik jest czysty i nie został zmodyfikowany. Aby zweryfikować plik, możesz użyć narzędzia takiego jak [HashCalc](https://www.slavasoft.com/hashcalc/) lub [MD5 & SHA Checksum Utility](https://raylin.wordpress.com/downloads/md5-sha-1-checksum-utility/).
 
 Po pobraniu i zainstalowaniu narzędzia do weryfikacji, otwórz je i wybierz pobrany plik ISO. Narzędzie obliczy wartość hash pliku i porówna ją z wartością hash podaną przez Microsoft na stronie pobierania systemu Windows. Jeśli wartości hash się zgadzają, plik ISO jest czysty i można go użyć do zainstalowania systemu Windows.
 
@@ -80,9 +80,9 @@ Gdy masz już czysty plik ISO systemu Windows, możesz go użyć do zainstalowan
 
 Zanim będziesz mógł zainstalować system Windows z pliku ISO, musisz stworzyć nośnik instalacyjny. Możesz to zrobić za pomocą bootowalnego dysku USB lub płyty DVD.
 
-Aby utworzyć bootowalny dysk USB, możesz użyć narzędzia takiego jak[Rufus](https://rufus.ie/) or [Windows USB/DVD Download Tool](https://www.microsoft.com/en-us/download/windows-usb-dvd-download-tool) Wystarczy podłączyć dysk USB, otworzyć narzędzie i postępować zgodnie z instrukcjami, aby utworzyć dysk startowy.
+Aby utworzyć bootowalny dysk USB, możesz użyć narzędzia takiego jak [Rufus](https://rufus.ie/) lub [Windows USB/DVD Download Tool](https://www.microsoft.com/en-us/download/windows-usb-dvd-download-tool). Wystarczy podłączyć dysk USB, otworzyć narzędzie i postępować zgodnie z instrukcjami, aby utworzyć dysk startowy.
 
-Jeśli wolisz używać DVD, możesz użyć narzędzia takiego jak[ImgBurn](https://www.imgburn.com/) or [CDBurnerXP](https://cdburnerxp.se/en/home) Włóż płytę DVD, otwórz narzędzie i postępuj zgodnie z instrukcjami, aby nagrać plik ISO na płytę DVD.
+Jeśli wolisz używać DVD, możesz użyć narzędzia takiego jak [ImgBurn](https://www.imgburn.com/) lub [CDBurnerXP](https://cdburnerxp.se/en/home). Włóż płytę DVD, otwórz narzędzie i postępuj zgodnie z instrukcjami, aby nagrać plik ISO na płytę DVD.
 
 ### Krok 2: Uruchomienie z nośnika instalacyjnego
 

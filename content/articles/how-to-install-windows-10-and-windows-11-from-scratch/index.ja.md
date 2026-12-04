@@ -1,7 +1,7 @@
 ---
 title: "クリーンなWindows ISOをダウンロードし、スクラッチからインストールする方法"
 date: 2023-02-20
-lastmod: 2026-11-29
+lastmod: 2026-12-03
 toc: true
 draft: false
 description: "このステップバイステップガイドで、クリーンなWindows ISOファイルをダウンロードし、ゼロからWindowsをインストールする方法を学びましょう。"
@@ -68,7 +68,7 @@ ISOファイルのダウンロードを選択した場合、メディアクリ�
 
 ### ステップ7：ISOファイルを検証する
 
-ISOファイルの検証は、ダウンロードしたファイルがクリーンで変更されていないことを確認するために不可欠なステップです。ファイルを検証するには、次のようなツールを使用します。[HashCalc](https://www.slavasoft.com/hashcalc/) or [MD5 & SHA Checksum Utility](https://raylin.wordpress.com/downloads/md5-sha-1-checksum-utility/)
+ISOファイルの検証は、ダウンロードしたファイルがクリーンで変更されていないことを確認するために不可欠なステップです。ファイルを検証するには、次のようなツールを使用します。[HashCalc](https://www.slavasoft.com/hashcalc/) または [MD5 & SHA Checksum Utility](https://raylin.wordpress.com/downloads/md5-sha-1-checksum-utility/)。
 
 検証ツールのダウンロードとインストールが完了したら、検証ツールを開き、ダウンロードしたISOファイルを選択します。ツールはファイルのハッシュ値を計算し、WindowsのダウンロードページでMicrosoftが提供するハッシュ値と比較します。ハッシュ値が一致すれば、そのISOファイルはクリーンであり、Windowsのインストールに使用することができます。
 
@@ -82,7 +82,7 @@ ISOファイルからWindowsをインストールする前に、インストー�
 
 起動可能なUSBドライブを作成するには、[Rufus](https://rufus.ie/) または [Windows USB/DVD Download Tool](https://www.microsoft.com/en-us/download/windows-usb-dvd-download-tool) を使います。USBドライブを接続し、ツールを開いて、画面の指示に従ってください。
 
-DVDを使用したい場合は、以下のようなツールを使用することができます。[ImgBurn](https://www.imgburn.com/) or [CDBurnerXP](https://cdburnerxp.se/en/home)DVDを挿入し、ツールを開き、指示に従ってISOファイルをDVDに書き込みます。
+DVDを使用したい場合は、以下のようなツールを使用することができます。[ImgBurn](https://www.imgburn.com/) または [CDBurnerXP](https://cdburnerxp.se/en/home)。DVDを挿入し、ツールを開き、指示に従ってISOファイルをDVDに書き込みます。
 
 ### ステップ2：インストールメディアから起動する
 

@@ -1,7 +1,7 @@
 ---
 title: "So laden Sie eine saubere Windows-ISO herunter und installieren sie von Grund auf neu"
 date: 2023-02-20
-lastmod: 2026-11-29
+lastmod: 2026-12-03
 toc: true
 draft: false
 description: "In dieser Schritt-für-Schritt-Anleitung erfahren Sie, wie Sie eine saubere Windows-ISO-Datei herunterladen und Windows von Grund auf installieren."
@@ -68,7 +68,7 @@ Sobald der Download abgeschlossen ist, prüft das Tool die Datei, um sicherzuste
 
 ### Schritt 7: Überprüfen der ISO-Datei
 
-Die Überprüfung der ISO-Datei ist ein wichtiger Schritt, um sicherzustellen, dass die heruntergeladene Datei sauber ist und nicht verändert wurde. Um die Datei zu überprüfen, können Sie ein Tool wie [HashCalc](https://www.slavasoft.com/hashcalc/) or [MD5 & SHA Checksum Utility](https://raylin.wordpress.com/downloads/md5-sha-1-checksum-utility/)
+Die Überprüfung der ISO-Datei ist ein wichtiger Schritt, um sicherzustellen, dass die heruntergeladene Datei sauber ist und nicht verändert wurde. Um die Datei zu überprüfen, können Sie ein Tool wie [HashCalc](https://www.slavasoft.com/hashcalc/) oder [MD5 & SHA Checksum Utility](https://raylin.wordpress.com/downloads/md5-sha-1-checksum-utility/).
 
 Sobald Sie das Verifizierungstool heruntergeladen und installiert haben, öffnen Sie es und wählen Sie die heruntergeladene ISO-Datei aus. Das Tool berechnet den Hash-Wert der Datei und vergleicht ihn mit dem von Microsoft auf der Windows-Download-Seite angegebenen Hash-Wert. Wenn die Hash-Werte übereinstimmen, ist die ISO-Datei sauber und kann zur Installation von Windows verwendet werden.
 
@@ -80,9 +80,9 @@ Sobald Sie eine saubere Windows-ISO-Datei haben, können Sie diese verwenden, um
 
 Bevor Sie Windows aus der ISO-Datei installieren können, müssen Sie ein Installationsmedium erstellen. Dazu können Sie ein bootfähiges USB-Laufwerk oder eine DVD verwenden.
 
-Um ein bootfähiges USB-Laufwerk zu erstellen, können Sie ein Tool wie [Rufus](https://rufus.ie/) or [Windows USB/DVD Download Tool](https://www.microsoft.com/en-us/download/windows-usb-dvd-download-tool) Schließen Sie einfach das USB-Laufwerk an, öffnen Sie das Tool, und folgen Sie den Anweisungen, um das bootfähige Laufwerk zu erstellen.
+Um ein bootfähiges USB-Laufwerk zu erstellen, können Sie ein Tool wie [Rufus](https://rufus.ie/) oder [Windows USB/DVD Download Tool](https://www.microsoft.com/en-us/download/windows-usb-dvd-download-tool). Schließen Sie einfach das USB-Laufwerk an, öffnen Sie das Tool, und folgen Sie den Anweisungen, um das bootfähige Laufwerk zu erstellen.
 
-Wenn Sie lieber eine DVD verwenden möchten, können Sie ein Tool wie [ImgBurn](https://www.imgburn.com/) or [CDBurnerXP](https://cdburnerxp.se/en/home) Legen Sie die DVD ein, öffnen Sie das Programm und folgen Sie den Anweisungen, um die ISO-Datei auf die DVD zu brennen.
+Wenn Sie lieber eine DVD verwenden möchten, können Sie ein Tool wie [ImgBurn](https://www.imgburn.com/) oder [CDBurnerXP](https://cdburnerxp.se/en/home). Legen Sie die DVD ein, öffnen Sie das Programm und folgen Sie den Anweisungen, um die ISO-Datei auf die DVD zu brennen.
 
 ### Schritt 2: Booten vom Installationsmedium
 

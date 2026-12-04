@@ -1,7 +1,7 @@
 ---
 title: "Cómo descargar una ISO limpia de Windows e instalarla desde cero"
 date: 2023-02-20
-lastmod: 2026-11-29
+lastmod: 2026-12-03
 toc: true
 draft: false
 description: "Aprenda a descargar un archivo ISO de Windows limpio y a instalar Windows desde cero con esta guía paso a paso."
@@ -68,7 +68,7 @@ Una vez finalizada la descarga, la herramienta verificará el archivo para asegu
 
 ### Paso 7: Verificar el archivo ISO
 
-Verificar el archivo ISO es un paso esencial para asegurarse de que el archivo descargado está limpio y no ha sido modificado. Para verificar el archivo, puede utilizar una herramienta como [HashCalc](https://www.slavasoft.com/hashcalc/) or [MD5 & SHA Checksum Utility](https://raylin.wordpress.com/downloads/md5-sha-1-checksum-utility/)
+Verificar el archivo ISO es un paso esencial para asegurarse de que el archivo descargado está limpio y no ha sido modificado. Para verificar el archivo, puede utilizar una herramienta como [HashCalc](https://www.slavasoft.com/hashcalc/) o [MD5 & SHA Checksum Utility](https://raylin.wordpress.com/downloads/md5-sha-1-checksum-utility/).
 
 Una vez descargada e instalada la herramienta de verificación, ábrala y seleccione el archivo ISO descargado. La herramienta calculará el valor hash del archivo y lo comparará con el valor hash proporcionado por Microsoft en la página de descarga de Windows. Si los valores hash coinciden, el archivo ISO está limpio y puede utilizarse para instalar Windows.
 
@@ -80,9 +80,9 @@ Una vez que tenga un archivo ISO de Windows limpio, puede utilizarlo para instal
 
 Antes de poder instalar Windows desde el archivo ISO, debe crear un medio de instalación. Puede hacerlo utilizando una unidad USB de arranque o un DVD.
 
-Para crear una unidad USB de arranque, puede utilizar una herramienta como [Rufus](https://rufus.ie/) or [Windows USB/DVD Download Tool](https://www.microsoft.com/en-us/download/windows-usb-dvd-download-tool) Sólo tienes que conectar la unidad USB, abrir la herramienta y seguir las instrucciones para crear la unidad de arranque.
+Para crear una unidad USB de arranque, puede utilizar una herramienta como [Rufus](https://rufus.ie/) o [Windows USB/DVD Download Tool](https://www.microsoft.com/en-us/download/windows-usb-dvd-download-tool). Sólo tienes que conectar la unidad USB, abrir la herramienta y seguir las instrucciones para crear la unidad de arranque.
 
-Si prefieres utilizar un DVD, puedes usar una herramienta como [ImgBurn](https://www.imgburn.com/) or [CDBurnerXP](https://cdburnerxp.se/en/home) Inserta el DVD, abre la herramienta y sigue las instrucciones para grabar el archivo ISO en el DVD.
+Si prefieres utilizar un DVD, puedes usar una herramienta como [ImgBurn](https://www.imgburn.com/) o [CDBurnerXP](https://cdburnerxp.se/en/home). Inserta el DVD, abre la herramienta y sigue las instrucciones para grabar el archivo ISO en el DVD.
 
 ### Paso 2: Arrancar desde el medio de instalación
 

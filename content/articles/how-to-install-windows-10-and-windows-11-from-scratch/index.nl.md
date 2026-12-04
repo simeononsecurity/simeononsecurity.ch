@@ -1,7 +1,7 @@
 ---
 title: "Een schone Windows ISO downloaden en vanaf nul installeren"
 date: 2023-02-20
-lastmod: 2026-11-29
+lastmod: 2026-12-03
 toc: true
 draft: false
 description: "Leer hoe je een schoon Windows ISO-bestand downloadt en Windows vanaf nul installeert met deze stap-voor-stap gids."
@@ -68,7 +68,7 @@ Zodra het downloaden is voltooid, zal het hulpprogramma het bestand controleren 
 
 ### Stap 7: Controleer het ISO-bestand
 
-Het verifiëren van het ISO-bestand is een essentiële stap om ervoor te zorgen dat het bestand dat u hebt gedownload schoon is en niet is gewijzigd. Om het bestand te controleren, kunt u een tool gebruiken zoals[HashCalc](https://www.slavasoft.com/hashcalc/) or [MD5 & SHA Checksum Utility](https://raylin.wordpress.com/downloads/md5-sha-1-checksum-utility/)
+Het verifiëren van het ISO-bestand is een essentiële stap om ervoor te zorgen dat het bestand dat u hebt gedownload schoon is en niet is gewijzigd. Om het bestand te controleren, kunt u een tool gebruiken zoals [HashCalc](https://www.slavasoft.com/hashcalc/) of [MD5 & SHA Checksum Utility](https://raylin.wordpress.com/downloads/md5-sha-1-checksum-utility/).
 
 Zodra u het verificatieprogramma hebt gedownload en geïnstalleerd, opent u het en selecteert u het ISO-bestand dat u hebt gedownload. De tool berekent de hash-waarde van het bestand en vergelijkt deze met de hash-waarde die Microsoft op de downloadpagina van Windows heeft opgegeven. Als de hashwaarden overeenkomen, is het ISO-bestand schoon en kan het worden gebruikt om Windows te installeren.
 
@@ -80,9 +80,9 @@ Zodra u een schoon Windows ISO-bestand hebt, kunt u het gebruiken om Windows op 
 
 Voordat u Windows vanaf het ISO-bestand kunt installeren, moet u installatiemedia maken. U kunt dit doen door een opstartbaar USB-station of een DVD te gebruiken.
 
-Om een opstartbaar USB-station te maken, kunt u een tool gebruiken zoals[Rufus](https://rufus.ie/) or [Windows USB/DVD Download Tool](https://www.microsoft.com/en-us/download/windows-usb-dvd-download-tool) Sluit het USB-station aan, open het programma en volg de instructies om het opstartbare station te maken.
+Om een opstartbaar USB-station te maken, kunt u een tool gebruiken zoals [Rufus](https://rufus.ie/) of [Windows USB/DVD Download Tool](https://www.microsoft.com/en-us/download/windows-usb-dvd-download-tool). Sluit het USB-station aan, open het programma en volg de instructies om het opstartbare station te maken.
 
-Als u liever een DVD gebruikt, kunt u een programma als[ImgBurn](https://www.imgburn.com/) or [CDBurnerXP](https://cdburnerxp.se/en/home) Plaats de DVD, open het programma en volg de instructies om het ISO-bestand op de DVD te branden.
+Als u liever een DVD gebruikt, kunt u een programma als [ImgBurn](https://www.imgburn.com/) of [CDBurnerXP](https://cdburnerxp.se/en/home). Plaats de DVD, open het programma en volg de instructies om het ISO-bestand op de DVD te branden.
 
 ### Stap 2: Opstarten vanaf het installatiemedium
 

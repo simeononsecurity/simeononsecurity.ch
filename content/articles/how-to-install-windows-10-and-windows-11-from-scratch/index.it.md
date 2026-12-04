@@ -1,7 +1,7 @@
 ---
 title: "Come scaricare una ISO pulita di Windows e installarla da zero"
 date: 2023-02-20
-lastmod: 2026-11-29
+lastmod: 2026-12-03
 toc: true
 draft: false
 description: "Scoprite come scaricare un file ISO di Windows pulito e installare Windows da zero con questa guida passo passo."
@@ -68,7 +68,7 @@ Una volta completato il download, lo strumento verificherà il file per assicura
 
 ### Passo 7: Verifica del file ISO
 
-La verifica del file ISO è un passaggio essenziale per assicurarsi che il file scaricato sia pulito e non sia stato modificato. Per verificare il file, è possibile utilizzare uno strumento come[HashCalc](https://www.slavasoft.com/hashcalc/) or [MD5 & SHA Checksum Utility](https://raylin.wordpress.com/downloads/md5-sha-1-checksum-utility/)
+La verifica del file ISO è un passaggio essenziale per assicurarsi che il file scaricato sia pulito e non sia stato modificato. Per verificare il file, è possibile utilizzare uno strumento come [HashCalc](https://www.slavasoft.com/hashcalc/) o [MD5 & SHA Checksum Utility](https://raylin.wordpress.com/downloads/md5-sha-1-checksum-utility/).
 
 Una volta scaricato e installato lo strumento di verifica, apritelo e selezionate il file ISO scaricato. Lo strumento calcolerà il valore hash del file e lo confronterà con il valore hash fornito da Microsoft nella pagina di download di Windows. Se i valori hash corrispondono, il file ISO è pulito e può essere utilizzato per installare Windows.
 
@@ -80,9 +80,9 @@ Una volta ottenuto un file ISO di Windows pulito, è possibile utilizzarlo per i
 
 Prima di poter installare Windows dal file ISO, è necessario creare un supporto di installazione. È possibile farlo utilizzando un'unità USB avviabile o un DVD.
 
-Per creare un'unità USB avviabile, è possibile utilizzare uno strumento come[Rufus](https://rufus.ie/) or [Windows USB/DVD Download Tool](https://www.microsoft.com/en-us/download/windows-usb-dvd-download-tool) È sufficiente collegare l'unità USB, aprire lo strumento e seguire le istruzioni per creare l'unità avviabile.
+Per creare un'unità USB avviabile, è possibile utilizzare uno strumento come [Rufus](https://rufus.ie/) o [Windows USB/DVD Download Tool](https://www.microsoft.com/en-us/download/windows-usb-dvd-download-tool). È sufficiente collegare l'unità USB, aprire lo strumento e seguire le istruzioni per creare l'unità avviabile.
 
-Se si preferisce usare un DVD, si può usare uno strumento come[ImgBurn](https://www.imgburn.com/) or [CDBurnerXP](https://cdburnerxp.se/en/home) Inserite il DVD, aprite lo strumento e seguite le istruzioni per masterizzare il file ISO sul DVD.
+Se si preferisce usare un DVD, si può usare uno strumento come [ImgBurn](https://www.imgburn.com/) o [CDBurnerXP](https://cdburnerxp.se/en/home). Inserite il DVD, aprite lo strumento e seguite le istruzioni per masterizzare il file ISO sul DVD.
 
 ### Fase 2: avvio dal supporto di installazione
 
