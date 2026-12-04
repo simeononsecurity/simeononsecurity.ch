@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Seguridad Inalámbrica on simeononsecurity</title><image><url>https://es.simeononsecurity.com/img/banner.webp</url><title>Seguridad Inalámbrica on simeononsecurity</title><link>https://es.simeononsecurity.com/genre/seguridad-inal%C3%A1mbrica/</link></image><link>https://es.simeononsecurity.com/genre/seguridad-inal%C3%A1mbrica/</link><description>Recent content in Seguridad Inalámbrica on simeononsecurity</description><generator>1337 H4X0R RSS GENERATOR</generator><language>es</language><lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://es.simeononsecurity.com/genre/seguridad-inal%C3%A1mbrica/index.xml" rel="self" type="application/rss+xml"/><item><title>Instalar RayScout en un Orbic RC400L con acceso USB autorizado</title><link>https://es.simeononsecurity.com/articles/install-rayscout-orbic-rc400l/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><category>
+"Seguridad inalámbrica"
+, "Privacidad"
+, "Diagnóstico de red"</category><guid>https://es.simeononsecurity.com/articles/install-rayscout-orbic-rc400l/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+Ejecuta la demo de RayScout o instala el hub en un Orbic RC400L con acceso administrativo USB autorizado.</description><enclosure url="https://es.simeononsecurity.com/img/cover/install-rayscout-orbic-rc400l.webp" length="34404" type="image/webp"/></item><item><title>Laboratorio de privacidad Orbic RC400L con Rayhunter, DagShell y RayScout</title><link>https://es.simeononsecurity.com/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><category>
+"Seguridad inalámbrica"
+, "Privacidad"
+, "Diagnóstico de redes"</category><guid>https://es.simeononsecurity.com/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+Configura un laboratorio de privacidad con Orbic RC400L y prueba los paneles locales de Rayhunter, DagShell y RayScout.</description><enclosure url="https://es.simeononsecurity.com/img/cover/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab.webp" length="46566" type="image/webp"/></item><item><title>RayScout en Orbic RC400L: monitoreo de Wi-Fi y redes móviles</title><link>https://es.simeononsecurity.com/articles/rayscout-orbic-rc400l-rf-monitoring/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><category>
+"Seguridad inalámbrica"
+, "Privacidad"
+, "Diagnóstico de redes"</category><guid>https://es.simeononsecurity.com/articles/rayscout-orbic-rc400l-rf-monitoring/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+Conoce cómo RayScout combina observaciones de Wi-Fi y redes móviles con alertas de EFF Rayhunter.</description><enclosure url="https://es.simeononsecurity.com/img/cover/rayscout-orbic-rc400l-rf-monitoring.webp" length="42974" type="image/webp"/></item><item><title>ESP32 WiFi Canary: detección pasiva de amenazas en 2,4 GHz</title><link>https://es.simeononsecurity.com/articles/esp32-wifi-canary-passive-wifi-threat-detection-2026/</link><pubDate>Sat, 06 Jun 2026 00:00:00 +0000</pubDate><category>
+"Seguridad de redes"
+, "Seguridad WiFi"
+, "Seguridad IoT"
+, "Investigación de seguridad"
+, "Sistemas embebidos"
+, "Herramientas de privacidad"
+, "Proyectos ESP32"
+, "Seguridad de hardware"
+, "Seguridad inalámbrica"
+, "Seguridad de código abierto"</category><guid>https://es.simeononsecurity.com/articles/esp32-wifi-canary-passive-wifi-threat-detection-2026/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+Análisis técnico de ESP32 WiFi Canary, un sensor pasivo de 2,4 GHz que detecta evil twins, desautenticación, degradaciones de seguridad e inundaciones de beacons.</description><enclosure url="https://es.simeononsecurity.com/img/cover/esp32-wifi-canary-passive-wifi-threat-detection-2026.webp" length="123466" type="image/webp"/></item><item><title>Curso Network Plus: Seguridad inalámbrica y acceso IoT</title><link>https://es.simeononsecurity.com/network-plus/network-plus-course-wireless-security-iot-access/</link><pubDate>Mon, 24 Jul 2023 00:00:00 +0000</pubDate><category>
+"Examen de certificación CompTIA Network Plus"
+, "Seguridad inalámbrica"
+, "Acceso IoT"
+, "Filtrado MAC"
+, "Colocación de la antena"
+, "Niveles de potencia"
+, "Aislamiento de clientes"
+, "Aislamiento de la red de invitados"
+, "Claves compartidas"
+, "EAP"
+, "Geofencing"
+, "Portal cautivo"
+, "Seguridad IoT"
+, "Redes inalámbricas"
+, "Ciberseguridad"
+, "Certificación informática"
+, "Fundamentos de las redes"
+, "Tecnologías de la información"
+, "Aprendizaje en línea"
+, "Desarrollo profesional"</category><guid>https://es.simeononsecurity.com/network-plus/network-plus-course-wireless-security-iot-access/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+Mejore sus conocimientos sobre seguridad inalámbrica y acceso IoT con este completo curso Network+. Aprenda sobre filtrado MAC, colocación de antenas, configuración del nivel de potencia, claves precompartidas, EAP, geofencing y seguridad de dispositivos IoT.</description><enclosure url="https://es.simeononsecurity.com/img/cover/A_cartoon_illustration_of_a_lock_securing_a_wi.webp" length="47096" type="image/webp"/></item><item><title>Dominar las pruebas de penetración: técnicas avanzadas</title><link>https://es.simeononsecurity.com/articles/mastering-penetration-testing-advanced-techniques/</link><pubDate>Thu, 22 Jun 2023 00:00:00 +0000</pubDate><category>
+"Ciberseguridad"
+, "Pruebas de penetración"
+, "Hacking ético"
+, "Seguridad de redes"
+, "Seguridad de aplicaciones web"
+, "Seguridad inalámbrica"
+, "Ingeniería social"
+, "Seguridad de aplicaciones móviles"
+, "Seguridad en la nube"
+, "Desarrollo profesional"</category><guid>https://es.simeononsecurity.com/articles/mastering-penetration-testing-advanced-techniques/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+Conoce técnicas avanzadas, herramientas y ejemplos reales de pruebas de penetración para desarrollar tus habilidades de ciberseguridad y tu carrera profesional.</description><enclosure url="https://es.simeononsecurity.com/img/cover/A_symbolic_illustration_of_a_hacker_wearing_a_hoodie_sittin.webp" length="204116" type="image/webp"/></item></channel></rss>
