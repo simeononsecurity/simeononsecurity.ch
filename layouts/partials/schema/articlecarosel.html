@@ -3,13 +3,13 @@
 {{ $isntDefault := not (or (eq (trim $.Site.Params.contentTypeName " ") "posts") (eq (trim $.Site.Params.contentTypeName " ") "")) }}
 {{ $contentTypeName := cond $isntDefault (string $.Site.Params.contentTypeName) "posts" }}
 
-{{ $PageContext := . }}
-{{ if .IsHome }}
-  {{ $PageContext = .Site }}
-{{ end }}
-
-{{ if or (eq .Kind "section") (eq .Kind "home") }}
-  {{ $paginator := .Paginate (where $PageContext.RegularPages "Type" $contentTypeName) }}
+{{ if or .IsHome .IsSection }}
+  {{ $paginator := false }}
+  {{ if .IsHome }}
+    {{ $paginator = .Paginate (where .Site.RegularPages "Type" $contentTypeName) }}
+  {{ else }}
+    {{ $paginator = .Paginator }}
+  {{ end }}
   {{ if $paginator }}
     <script type="application/ld+json">
     {
