@@ -1,7 +1,7 @@
 ---
 title: "Structura Directorului Windows"
 date: 2023-07-26
-lastmod: 2026-11-15
+lastmod: 2026-12-04
 toc: true
 draft: false
 description: Ghid complet 2026 pentru structura directorului Windows, inclusiv diagrame vizuale, actualizări Windows 11, considerații de securitate și tehnici avansate de navigare pentru gestionarea eficientă a fișierelor.
@@ -189,7 +189,7 @@ Directorul **Program Files** este locația implicită unde sunt instalate aplica
 
 ### 4. Directorul Windows (C:\Windows)
 
-**Directorul Windows** conține fișierele de sistem și resursele necesare sistemului de operare Windows. Include fișiere importante precum fișiere de configurare a sistemului, drivere de dispozitiv și DLL-uri (Dynamic Link Libraries). Directorul Windows se găsește de obicei la **C:\Windows**.
+**Directorul Windows** conține fișierele de sistem și resursele necesare sistemului de operare Windows. Include fișiere importante precum fișiere de configurare a sistemului, drivere de dispozitiv și DLL-uri (biblioteci legate dinamic). Directorul Windows se găsește de obicei la **C:\Windows**.
 
 **Subdirectoare Critice Windows:**
 

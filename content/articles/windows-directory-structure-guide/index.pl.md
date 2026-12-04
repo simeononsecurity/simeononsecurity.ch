@@ -1,7 +1,7 @@
 ---
 title: "Struktura katalogów Windows"
 date: 2023-07-26
-lastmod: 2026-11-15
+lastmod: 2026-12-04
 toc: true
 draft: false
 description: Kompletny przewodnik na 2026 rok po strukturze katalogów Windows, zawierający diagramy wizualne, aktualizacje Windows 11, kwestie bezpieczeństwa oraz zaawansowane techniki nawigacji dla efektywnego zarządzania plikami.
@@ -189,7 +189,7 @@ ______
 
 ### 4. Katalog Windows (C:\Windows)
 
-**Katalog Windows** zawiera pliki systemowe i zasoby niezbędne dla systemu operacyjnego Windows. Obejmuje ważne pliki, takie jak pliki konfiguracyjne systemu, sterowniki urządzeń oraz biblioteki DLL (Dynamic Link Libraries). Katalog Windows zazwyczaj znajduje się pod ścieżką **C:\Windows**.
+**Katalog Windows** zawiera pliki systemowe i zasoby niezbędne dla systemu operacyjnego Windows. Obejmuje ważne pliki, takie jak pliki konfiguracyjne systemu, sterowniki urządzeń oraz biblioteki DLL (biblioteki dołączane dynamicznie). Katalog Windows zazwyczaj znajduje się pod ścieżką **C:\Windows**.
 
 **Krytyczne podkatalogi Windows:**
 

@@ -1,7 +1,7 @@
 ---
 title: "Struttura delle Directory di Windows"
 date: 2023-07-26
-lastmod: 2026-11-15
+lastmod: 2026-12-04
 toc: true
 draft: false
 description: Guida completa 2026 alla struttura delle directory di Windows, inclusi diagrammi visivi, aggiornamenti di Windows 11, considerazioni sulla sicurezza e tecniche esperte di navigazione per una gestione efficiente dei file.
@@ -189,7 +189,7 @@ La **Directory Program Files** è la posizione predefinita in cui vengono instal
 
 ### 4. Directory di Windows (C:\Windows)
 
-La **Directory di Windows** contiene file di sistema e risorse necessarie al sistema operativo Windows. Include file importanti come file di configurazione di sistema, driver di dispositivo e DLL (Dynamic Link Libraries). La Directory di Windows si trova tipicamente in **C:\Windows**.
+La **Directory di Windows** contiene file di sistema e risorse necessarie al sistema operativo Windows. Include file importanti come file di configurazione di sistema, driver di dispositivo e DLL (librerie collegate dinamicamente). La Directory di Windows si trova tipicamente in **C:\Windows**.
 
 **Sottodirectory Critiche di Windows:**
 

@@ -1,7 +1,7 @@
 ---
 title: "Windows-Verzeichnisstruktur"
 date: 2023-07-26
-lastmod: 2026-12-03
+lastmod: 2026-12-04
 toc: true
 draft: false
 description: Vollständiger Leitfaden 2026 zur Windows-Verzeichnisstruktur einschließlich visueller Diagramme, Windows 11-Updates, Sicherheitsaspekten und Expertennavigationstechniken für effizientes Dateimanagement.
@@ -189,7 +189,7 @@ Das **Programmdateien-Verzeichnis** ist der Standardort, an dem Anwendungen und 
 
 ### 4. Windows-Verzeichnis (C:\Windows)
 
-Das **Windows-Verzeichnis** enthält Systemdateien und Ressourcen, die vom Windows-Betriebssystem benötigt werden. Es umfasst wichtige Dateien wie Systemkonfigurationsdateien, Gerätetreiber und DLLs (Dynamic Link Libraries). Das Windows-Verzeichnis befindet sich typischerweise unter **C:\Windows**.
+Das **Windows-Verzeichnis** enthält Systemdateien und Ressourcen, die vom Windows-Betriebssystem benötigt werden. Es umfasst wichtige Dateien wie Systemkonfigurationsdateien, Gerätetreiber und DLLs (dynamisch verknüpfte Bibliotheken). Das Windows-Verzeichnis befindet sich typischerweise unter **C:\Windows**.
 
 **Kritische Windows-Unterverzeichnisse:**
 

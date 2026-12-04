@@ -1,7 +1,7 @@
 ---
 title: "Estructura de directoris de Windows"
 date: 2023-07-26
-lastmod: 2026-11-15
+lastmod: 2026-12-04
 toc: true
 draft: false
 description: Guia completa 2026 sobre l'estructura de directoris de Windows incloent diagrames visuals, actualitzacions de Windows 11, consideracions de seguretat i tècniques expertes de navegació per a una gestió eficient de fitxers.
@@ -189,7 +189,7 @@ El **Directori de Fitxers de Programa** és la ubicació per defecte on s'instal
 
 ### 4. Directori de Windows (C:\Windows)
 
-El **Directori de Windows** conté fitxers i recursos del sistema necessaris per al sistema operatiu Windows. Inclou fitxers importants com ara fitxers de configuració del sistema, controladors de dispositius i DLLs (Dynamic Link Libraries). El directori de Windows normalment es troba a **C:\Windows**.
+El **Directori de Windows** conté fitxers i recursos del sistema necessaris per al sistema operatiu Windows. Inclou fitxers importants com ara fitxers de configuració del sistema, controladors de dispositius i DLLs (biblioteques d'enllaç dinàmic). El directori de Windows normalment es troba a **C:\Windows**.
 
 **Subdirectoris Crítics de Windows:**
 

@@ -1,7 +1,7 @@
 ---
 title: "Windows-directorystructuur"
 date: 2023-07-26
-lastmod: 2026-12-03
+lastmod: 2026-12-04
 toc: true
 draft: false
 description: Volledige gids 2026 voor de Windows-directorystructuur inclusief visuele diagrammen, Windows 11-updates, beveiligingsoverwegingen en deskundige navigatietechnieken voor efficiënt bestandbeheer.
@@ -189,7 +189,7 @@ De **map Program Files** is de standaardlocatie waar applicaties en programma's 
 
 ### 4. Windows-map (C:\Windows)
 
-De **Windows-map** bevat systeembestanden en bronnen die nodig zijn voor het Windows-besturingssysteem. Het bevat belangrijke bestanden zoals systeemconfiguratiebestanden, apparaatstuurprogramma's en DLL's (Dynamic Link Libraries). De Windows-map bevindt zich meestal op **C:\Windows**.
+De **Windows-map** bevat systeembestanden en bronnen die nodig zijn voor het Windows-besturingssysteem. Het bevat belangrijke bestanden zoals systeemconfiguratiebestanden, apparaatstuurprogramma's en DLL's (dynamisch gekoppelde bibliotheken). De Windows-map bevindt zich meestal op **C:\Windows**.
 
 **Kritieke Windows-submappen:**
 
