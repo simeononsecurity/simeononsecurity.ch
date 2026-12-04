@@ -112,7 +112,7 @@ Pentru a vă proteja de astfel de riscuri, rețineți următoarele orientări:
 
 - **Exercitați prudență cu atașamentele neașteptate**: Dacă un atașament sosește în mod neașteptat, în special de la un expeditor necunoscut, fiți prudent cu privire la conținutul său și la riscurile potențiale. Cel mai bine este să fiți precaut și să evitați să deschideți atașamentul dacă nu puteți verifica cu încredere legitimitatea acestuia.
 
-- ** Rămâneți vigilent la semnalele de phishing**: Fiți atenți la semnele unei tentative de phishing, cum ar fi adrese de e-mail suspecte, erori gramaticale sau solicitări de informații personale. Menținând o mentalitate sceptică și fiind conștient de tehnicile comune de phishing, vă puteți proteja mai bine pentru a nu cădea victime ale acestor atacuri.
+- **Rămâneți vigilent la semnalele de phishing**: Fiți atenți la semnele unei tentative de phishing, cum ar fi adrese de e-mail suspecte, erori gramaticale sau solicitări de informații personale. Menținând o mentalitate sceptică și fiind conștient de tehnicile comune de phishing, vă puteți proteja mai bine pentru a nu cădea victime ale acestor atacuri.
 
 - **Utilizați un software antivirus de încredere**: Utilizați un **software antivirus** de încredere care include funcții de detectare și blocare a atașamentelor malițioase. Actualizați în mod regulat software-ul antivirus pentru a vă asigura că acesta rămâne eficient împotriva celor mai recente amenințări.
 
