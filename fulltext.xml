@@ -1,0 +1,3089 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>simeononsecurity</title><link>https://hi.simeononsecurity.com/</link><description>Recent content on simeononsecurity</description><generator>1337 H4X0R Generator</generator><language>hi</language><lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://hi.simeononsecurity.com/fulltext.xml" rel="self" type="application/rss"/><item><title>Microsoft 365 में आपका नियोक्ता क्या देख सकता है: Teams, फ़ाइलें और Copilot</title><link>https://hi.simeononsecurity.com/articles/microsoft-365-employee-monitoring/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://hi.simeononsecurity.com/articles/microsoft-365-employee-monitoring/</guid><description>जानें कि Microsoft 365 में Teams की उपस्थिति, काम की फ़ाइलें, हटाई गई चैट और Copilot प्रॉम्प्ट कौन देख सकता है, और प्रबंधित डिवाइस पर क्या बदलता है।</description><content:encoded><![CDATA[
+        
+            <img src="https://hi.simeononsecurity.com/img/cover/microsoft-365-employee-monitoring.webp">
+            
+        
+
+        <br>
+        <a href="https://hi.simeononsecurity.com/articles/microsoft-365-employee-monitoring/">Read the full article at https://hi.simeononsecurity.com/</a>
+
+        <p>आपके नियोक्ता के पास <strong>आपके Microsoft 365 कार्य खाते की गतिविधि और सामग्री</strong> देखने के कई तरीके हैं। Teams मीटिंग का आयोजक देख सकता है कि आप कब शामिल हुए। रिपोर्टिंग भूमिका वाला व्यक्ति आपके संदेशों की संख्या देख सकता है, और उचित अनुमतियों वाला अनुपालन जाँचकर्ता अवधारण नीति के तहत सुरक्षित संदेश प्राप्त कर सकता है। हर दृश्य का उद्देश्य अलग है। क्या दिखेगा, यह <strong>किसे पहुँच मिली है, कौन-सी सेटिंग लागू है और कौन-सा डेटा अभी मौजूद है</strong> इस पर निर्भर करता है। 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Microsoft 365 उपयोग रिपोर्ट">
+    <meta itemprop="url" content="https://learn.microsoft.com/en-us/microsoft-365/admin/activity-reports/activity-reports">
+    <a href="https://learn.microsoft.com/en-us/microsoft-365/admin/activity-reports/activity-reports"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >Microsoft 365 उपयोग रिपोर्ट</a>
+</span>
+ · 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="
+
+        <br>
+        <a href="https://hi.simeononsecurity.com/articles/microsoft-365-employee-monitoring/">Read More at https://hi.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Orbic RC400L पर RayScout: Wi-Fi और सेलुलर निगरानी</title><link>https://hi.simeononsecurity.com/articles/rayscout-orbic-rc400l-rf-monitoring/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://hi.simeononsecurity.com/articles/rayscout-orbic-rc400l-rf-monitoring/</guid><description>जानें कि RayScout, Orbic RC400L के Wi-Fi और सेलुलर अवलोकनों को EFF Rayhunter अलर्ट के साथ कैसे जोड़ता है।</description><content:encoded><![CDATA[
+        
+            <img src="https://hi.simeononsecurity.com/img/cover/rayscout-orbic-rc400l-rf-monitoring.webp">
+            
+        
+
+        <br>
+        <a href="https://hi.simeononsecurity.com/articles/rayscout-orbic-rc400l-rf-monitoring/">Read the full article at https://hi.simeononsecurity.com/</a>
+
+        <p>RayScout, Orbic RC400L को Wi-Fi और सेलुलर अवलोकनों के लिए स्थानीय डैशबोर्ड में बदलता है। AnubisDarkwatch का स्वतंत्र Go प्रोजेक्ट EFF Rayhunter के साथ चलता है और Rayhunter के चुने हुए अलर्ट लाता है। इसका मुख्य लाभ संदर्भ है। आप पास के वायरलेस वातावरण और Rayhunter के निष्कर्ष एक जगह देखते हैं, फिर मूल सेलुलर रिकॉर्डिंग देखने के लिए Rayhunter खोलते हैं। 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="RayScout प्रोजेक्ट">
+    <meta itemprop="url" content="https://github.com/anubisdarkwatch/RayScout">
+    <a href="https://github.com/anubisdarkwatch/RayScout"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >RayScout प्रोजेक्ट</a>
+</span>
+</p>
+<p>यदि आप केवल सेलुलर निगरानी का अध्ययन कर रहे हैं, तो Rayhunter से शुरू करें। जब Wi-Fi अवलोकन, स्थान से जुड़े निर्यात या वैकल्पिक Bluetooth सेंसर किसी खास सवाल का उत्तर देने में मदद करें, तब RayScout जोड़ें। यह परिचय 2 दिसंबर 2026 को जारी RayScout संस्करण 1.0.1 पर आधारित है। नीचे दी गई सुविधाएँ टैग किए गए स्रोत कोड और प्रोजेक्ट दस्तावेज़ों से ली गई हैं। 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+  
+
+        <br>
+        <a href="https://hi.simeononsecurity.com/articles/rayscout-orbic-rc400l-rf-monitoring/">Read More at https://hi.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Rayhunter, DagShell और RayScout के साथ Orbic RC400L गोपनीयता लैब</title><link>https://hi.simeononsecurity.com/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://hi.simeononsecurity.com/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/</guid><description>Orbic RC400L पर गोपनीयता लैब तैयार करें और Rayhunter, DagShell तथा RayScout के स्थानीय डैशबोर्ड जाँचें।</description><content:encoded><![CDATA[
+        
+            <img src="https://hi.simeononsecurity.com/img/cover/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab.webp">
+            
+        
+
+        <br>
+        <a href="https://hi.simeononsecurity.com/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/">Read the full article at https://hi.simeononsecurity.com/</a>
+
+        <p>Orbic RC400L जेब में आने वाले LTE हॉटस्पॉट में तीन काम जोड़ता है। <strong>EFF Rayhunter</strong> असामान्य सेलुलर सिग्नलिंग को चिह्नित करता है। <strong>DagShell</strong> हॉटस्पॉट के इंटरफ़ेस, रूट और कनेक्शन की स्थिति दिखाता है। <strong>RayScout</strong> Wi-Fi और सेवा देने वाले सेल के अवलोकन जोड़ता है और Rayhunter अलर्ट का सार देता है। निजी पेनिट्रेशन-टेस्ट बेंच पर ये तीनों दृश्य आपके उपकरणों का रिकॉर्ड रखने और निष्कर्ष का स्रोत समझने में मदद करते हैं।</p>
+<p>तैयार यूनिट या पहले से अधिकृत पहुँच से शुरू करें। एक समय में एक सेवा जाँचें और रीबूट के बाद काम करने वाली चीज़ें दर्ज करें। RayScout का अनुरक्षक Rayhunter और वैकल्पिक DagShell के साथ-साथ चलाने की विधि बताता है। यहाँ वर्णित तीनों टूल का सेटअप परियोजनाओं के दस्तावेज़ों और स्रोत कोड से मिलाकर जाँचा गया है। एक ही यूनिट पर प्रदर्शन और स्थिरता के लिए हार्डवेयर परीक्षण अभी आवश्यक है। 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="RayScout v1.0.1 दस्तावेज़">
+    <meta itemprop="url" content="https://gith
+
+        <br>
+        <a href="https://hi.simeononsecurity.com/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/">Read More at https://hi.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>अगर आज RSA टूट जाए तो क्या होगा?</title><link>https://hi.simeononsecurity.com/articles/what-if-rsa-were-broken-today/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://hi.simeononsecurity.com/articles/what-if-rsa-were-broken-today/</guid><description>जानें कि RSA पर व्यावहारिक हमला क्या उजागर कर सकता है, कौन से TLS सत्र गोपनीय रहेंगे, और प्रमाणपत्र, टोकन तथा हस्ताक्षर प्रणालियाँ कैसे बहाल करें।</description><content:encoded><![CDATA[
+        
+            <img src="https://hi.simeononsecurity.com/img/cover/what-if-rsa-were-broken-today.webp">
+            
+        
+
+        <br>
+        <a href="https://hi.simeononsecurity.com/articles/what-if-rsa-were-broken-today/">Read the full article at https://hi.simeononsecurity.com/</a>
+
+        <p>अगर कोई साधारण सार्वजनिक कुंजियों से RSA निजी कुंजियाँ निकालने का भरोसेमंद और किफ़ायती तरीका दिखाए, तो दो बातों पर तुरंत ध्यान देना होगा। <strong>RSA कुंजी परिवहन से सुरक्षित रिकॉर्ड किया गया डेटा पढ़ा जा सकता है। RSA हस्ताक्षरों पर निर्भर प्रणालियाँ नकली पहचान, टोकन या अपडेट स्वीकार कर सकती हैं।</strong> अस्थायी Diffie-Hellman इस्तेमाल करने वाले पुराने TLS सत्र केवल RSA कुंजी निकालने से गोपनीय रहेंगे, बशर्ते आदान-प्रदान सुरक्षित रहा हो और सत्र के रहस्य निजी हों। 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="RFC 10015, पुराने TLS का कुंजी परिवहन">
+    <meta itemprop="url" content="https://www.rfc-editor.org/rfc/rfc10015.html">
+    <a href="https://www.rfc-editor.org/rfc/rfc10015.html"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >RFC 10015, पुराने TLS का कुंजी परिवहन</a>
+</span>
+ · 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" 
+
+        <br>
+        <a href="https://hi.simeononsecurity.com/articles/what-if-rsa-were-broken-today/">Read More at https://hi.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>अनुमति प्राप्त USB एक्सेस के साथ Orbic RC400L पर RayScout इंस्टॉल करें</title><link>https://hi.simeononsecurity.com/articles/install-rayscout-orbic-rc400l/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://hi.simeononsecurity.com/articles/install-rayscout-orbic-rc400l/</guid><description>RayScout डेमो चलाएँ या अनुमति प्राप्त USB व्यवस्थापक एक्सेस वाले Orbic RC400L पर हब इंस्टॉल करें।</description><content:encoded><![CDATA[
+        
+            <img src="https://hi.simeononsecurity.com/img/cover/install-rayscout-orbic-rc400l.webp">
+            
+        
+
+        <br>
+        <a href="https://hi.simeononsecurity.com/articles/install-rayscout-orbic-rc400l/">Read the full article at https://hi.simeononsecurity.com/</a>
+
+        <p>प्रोजेक्ट का ARMv7 हब Orbic RC400L पर कॉपी करके RayScout इंस्टॉल करें। <strong>मौजूदा USB डिबगिंग सत्र में पहले से व्यवस्थापक एक्सेस होना चाहिए</strong>। हब को अग्रभूमि में चलाएँ और USB के ज़रिए अग्रेषण से डैशबोर्ड खोलें। स्टॉक Orbic या पहले से व्यवस्थापक एक्सेस न रखने वाले डिवाइस पर नीचे दिए डेस्कटॉप डेमो से शुरुआत करें। इसमें नकली अवलोकनों वाला वही इंटरफ़ेस दिखेगा।</p>
+<p>यह गाइड <strong>v1.0.1</strong> रिलीज़ के लिए है। डेस्कटॉप चलाने योग्य फ़ाइल अपने-अपने ऑपरेटिंग सिस्टम के इंस्टॉलर हैं। अलग <code>rayscout-linux-armv7</code> फ़ाइल यहाँ इस्तेमाल होने वाला हब बाइनरी है। इंस्टॉलर और टैग से चिह्नित README में मेनू विकल्प अलग हैं, और नेटवर्क स्थापना प्रोग्राम डिवाइस के विशेषाधिकार वाली पहुँच मार्ग पर निर्भर करता है। नीचे दी गई सीधे कॉपी करने की प्रक्रिया आपके मौजूदा USB सत्र का उपयोग करती है। इसे टैगयुक्त स्रोत से मिलाकर जाँचा गया। डिवाइस पर चलाकर जाँचना अभी बाकी है। 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.
+
+        <br>
+        <a href="https://hi.simeononsecurity.com/articles/install-rayscout-orbic-rc400l/">Read More at https://hi.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>पोस्ट-क्वांटम क्रिप्टोग्राफी और RSA: क्या माइग्रेट करें और क्या तैनाती को अब भी रोकता है</title><link>https://hi.simeononsecurity.com/articles/post-quantum-cryptography-rsa-migration/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://hi.simeononsecurity.com/articles/post-quantum-cryptography-rsa-migration/</guid><description>RSA और AES के क्वांटम जोखिमों की तुलना करें, RSA-2048 पर हमले के अनुमानों को समझें, और TLS, विक्रेता समर्थन तथा FIPS 140-3 को ध्यान में रखकर पोस्ट-क्वांटम माइग्रेशन की योजना बनाएं।</description><content:encoded><![CDATA[
+        
+            <img src="https://hi.simeononsecurity.com/img/cover/post-quantum-cryptography-rsa-migration.webp">
+            
+        
+
+        <br>
+        <a href="https://hi.simeononsecurity.com/articles/post-quantum-cryptography-rsa-migration/">Read the full article at https://hi.simeononsecurity.com/</a>
+
+        <p><strong>पोस्ट-क्वांटम क्रिप्टोग्राफी (PQC)</strong> उन सार्वजनिक-कुंजी एल्गोरिदम की जगह लेती है जिनके गणितीय आधार को पर्याप्त शक्तिशाली क्वांटम कंप्यूटर तोड़ सकता है। सुरक्षा में सुधार कठिन समस्या बदलने से आता है। RSA एक बड़ी पूर्णांक संख्या को गुणनखंडों में बाँटने की कठिनाई पर निर्भर करता है। <strong>ML-KEM</strong>, पोस्ट-क्वांटम कुंजी स्थापना का NIST मानक, एक जालिका समस्या पर निर्भर करता है जिसके मानकीकृत पैरामीटर पर कोई व्यावहारिक हमला ज्ञात नहीं है। AES जैसे आधुनिक सममित एन्क्रिप्शन की भूमिका अलग है और वह डिज़ाइन का हिस्सा बना रहता है। 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="पोस्ट-क्वांटम क्रिप्टोग्राफी पर NIST का परिचय">
+    <meta itemprop="url" content="https://www.nist.gov/cybersecurity/what-post-quantum-cryptography">
+    <a href="https://www.nist.gov/cybersecurity/what-post-quantum-cryptography"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >पोस्ट-क्वांटम क्रिप्टोग्राफी पर NIST का परिचय</a>
+</span>
+ · 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+        <br>
+        <a href="https://hi.simeononsecurity.com/articles/post-quantum-cryptography-rsa-migration/">Read More at https://hi.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>स्थानीय AI के लिए NVIDIA RTX PRO Blackwell बेंचमार्क: 16 से 96 GB</title><link>https://hi.simeononsecurity.com/articles/rtx-pro-blackwell-local-ai-benchmarks/</link><pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate><guid>https://hi.simeononsecurity.com/articles/rtx-pro-blackwell-local-ai-benchmarks/</guid><description>स्थानीय चैट, वीडियो निर्माण और एक साथ चलने वाले कोडिंग एजेंटों के लिए पाँच RTX PRO Blackwell GPU की तुलना। देखें कि 24, 32, 48 और 96 GB VRAM से नतीजों में कहाँ फ़र्क पड़ता है।</description><content:encoded><![CDATA[
+        
+            <img src="https://hi.simeononsecurity.com/img/cover/rtx-pro-blackwell-local-ai-benchmarks.webp">
+            
+        
+
+        <br>
+        <a href="https://hi.simeononsecurity.com/articles/rtx-pro-blackwell-local-ai-benchmarks/">Read the full article at https://hi.simeononsecurity.com/</a>
+
+        <p>स्थानीय चैट और वीडियो निर्माण वाले वर्कस्टेशन के लिए मैं <strong>32 GB वाले RTX PRO 4500</strong> से आगे नहीं जाऊँगा। 24 GB कार्ड ने 27 अरब पैरामीटर का मॉडल 4-बिट प्रिसीजन पर चला लिया। 32 GB कार्ड की मेमोरी में उसका 8-बिट संस्करण भी समा गया और कार्ड ने वीडियो के सभी नौ काम पूरे किए। 48 GB पर जाने के बाद भी परीक्षण के आठ मॉडलों में से कोई अतिरिक्त मॉडल पूरी तरह GPU की मेमोरी में नहीं समाया, लेकिन एक साथ चलने वाले कोडिंग एजेंटों की संख्या <strong>नौ से बढ़कर 16</strong> हो गई। 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Alex Ziskind के बेंचमार्क">
+    <meta itemprop="url" content="#references">
+    <a href="#references"
+    
+        rel="follow me"
+    >Alex Ziskind के बेंचमार्क</a>
+</span>
+</p>
+<p>खरीद का फ़ैसला इस पर निर्भर है कि एक ही समय में मेमोरी में क्या-क्या समाना चाहिए। अगर आप अकेले इस्तेमाल करेंगे, तो अपने मॉडल या सबसे भारी रेंडर के हिसाब से कार्ड चुनें। साझा सर्वर के लिए मॉडल के वेट्स के साथ-साथ बातचीत के लिए भी मेमोरी रखें। एक मॉडल सर्वर सभी उपयोगकर्ताओं के ल�
+
+        <br>
+        <a href="https://hi.simeononsecurity.com/articles/rtx-pro-blackwell-local-ai-benchmarks/">Read More at https://hi.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>2 पुराने Android फ़ोन पर एक ही भाषा मॉडल कैसे चलाएँ</title><link>https://hi.simeononsecurity.com/articles/run-one-llm-on-two-android-phones/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://hi.simeononsecurity.com/articles/run-one-llm-on-two-android-phones/</guid><description>PrivateLM से दो Android फ़ोन जोड़ें। फिर फ़ोन पर मापी गई बैंडविड्थ और गीगाबिट लिंक की गति के आधार पर llama.cpp RPC का लोड समय और प्रति सेकंड बनने वाले टोकनों की संख्या का अनुमान लगाएँ।</description><content:encoded><![CDATA[
+        
+            <img src="https://hi.simeononsecurity.com/img/cover/two-android-phones-one-model.webp">
+            
+        
+
+        <br>
+        <a href="https://hi.simeononsecurity.com/articles/run-one-llm-on-two-android-phones/">Read the full article at https://hi.simeononsecurity.com/</a>
+
+        <p><strong>2 पुराने Android फ़ोन मिलकर एक ही भाषा मॉडल चला सकते हैं।</strong> PrivateLM में एक फ़ोन मॉडल की फ़ाइल खोलता है और चैट चलाता है। दूसरा फ़ोन मॉडल के कुछ वेट अपनी RAM में रखता है और अपने CPU से गणना करता है। शुरुआत ऐसे छोटे मॉडल से करें जो पहले फ़ोन की मेमोरी में समा जाए। दूसरे फ़ोन के साथ और उसके बिना वही प्रॉम्प्ट चलाएँ। फिर जवाब मिलने का समय और मेमोरी का बँटवारा जाँचें। अगर आपके पास कोई अतिरिक्त लैपटॉप या डेस्कटॉप है, या आप किसी फ़ोन को सिर्फ़ चैट की स्क्रीन के तौर पर इस्तेमाल करना चाहते हैं, तो देखें कि 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="निजी एआई सेटअप में पुराने हार्डवेयर की भूमिका कैसे चुनें">
+    <meta itemprop="url" content="/articles/private-ai-server-old-laptops-phones/">
+    <a href="/articles/private-ai-server-old-laptops-phones/"
+    
+        rel="follow me"
+    >निजी एआई सेटअप में पुराने हार्डवेयर की भूमिका कैसे चुनें</a>
+</span>
+।</p>
+<h2 id="दन-फन-तयर-कर">
+  <a href="#%e0%a4%a6%e0%a4%a8-%e0%a4%ab%e0%a4%a8-%e0%a4%a4%e0%a4%af%e0%a4%b0-%e0%a4%95%e0%a4%b0" title="दोनों फ़ोन तैयार करें">दोनों फ़ोन तैयार करें</a>
+  <a href="#%e
+
+        <br>
+        <a href="https://hi.simeononsecurity.com/articles/run-one-llm-on-two-android-phones/">Read More at https://hi.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Linux पर NVIDIA GPU और Suprnova से NEB की माइनिंग कैसे करें</title><link>https://hi.simeononsecurity.com/articles/how-to-mine-neb/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://hi.simeononsecurity.com/articles/how-to-mine-neb/</guid><description>NEB वॉलेट सेट अप करें, Suprminer सत्यापित करें, NVIDIA GPU को TLS के ज़रिए Suprnova से जोड़ें और पहले स्वीकृत शेयर से भुगतान तक की प्रगति देखें।</description><content:encoded><![CDATA[
+        
+            <img src="https://hi.simeononsecurity.com/img/cover/neb-gpu-pool-payout.webp">
+            
+        
+
+        <br>
+        <a href="https://hi.simeononsecurity.com/articles/how-to-mine-neb/">Read the full article at https://hi.simeononsecurity.com/</a>
+
+        <p><strong>Linux पर Neural Engine Byte (NEB) की माइनिंग के लिए Suprminer को अपना सार्वजनिक NEB प्राप्ति पता दें और Suprnova की पूल माइनिंग के TLS पोर्ट 7806 से जुड़ें।</strong> पहला उपयोगी संकेत माइनर में किसी शेयर का स्वीकृत दिखना है। दूसरा संकेत पूल में उसी पते के तहत किसी वर्कर का दिखना है। नवंबर 2026 के हमारे परीक्षण में तीनों GeForce RTX 3070 कार्ड इन दोनों जाँचों में सफल रहे। 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Suprnova सेटअप गाइड">
+    <meta itemprop="url" content="https://neb.suprnova.cc/StartMining.html">
+    <a href="https://neb.suprnova.cc/StartMining.html"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >Suprnova सेटअप गाइड</a>
+</span>
+</p>
+<h2 id="मखय-बत">
+  <a href="#%e0%a4%ae%e0%a4%96%e0%a4%af-%e0%a4%ac%e0%a4%a4" title="मुख्य बातें">मुख्य बातें</a>
+  <a href="#%e0%a4%ae%e0%a4%96%e0%a4%af-%e0%a4%ac%e0%a4%a4" class="h-anchor" aria-hidden="true" title="मुख्य बातें">#</a>
+</h2>
+<ul>
+<li>पूल को केवल अपना <strong>सार्वजनिक प्राप्ति पता</strong> दें। एन्क्रिप्ट की गई वॉलेट फ़ाइल और उसका पासवर्ड अपने भरोसेमंद कंप्यूटर पर रखें।</li>
+<li>जाँचें कि <strong>हर चुने हुए GPU पर कोई शेयर स्वीकृत हुआ है</strong> और Suprnova पर व�
+
+        <br>
+        <a href="https://hi.simeononsecurity.com/articles/how-to-mine-neb/">Read More at https://hi.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>क्या NEB का प्रशिक्षण प्रमाण विज्ञान के लिए उपयोगी नतीजे देता है?</title><link>https://hi.simeononsecurity.com/articles/neb-blockchain-proof-of-training/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://hi.simeononsecurity.com/articles/neb-blockchain-proof-of-training/</guid><description>NEB की ब्लॉकचेन का आकलन उसके Kepler और TESS मॉडलों, कम चमक वाले तारों पर विफल रहे नियंत्रण परीक्षण और दीर्घकालीन वैज्ञानिक उपयोग के लिए ज़रूरी साक्ष्यों के आधार पर करें।</description><content:encoded><![CDATA[
+        
+            <img src="https://hi.simeononsecurity.com/img/cover/neb-tess-eclipse-control.webp">
+            
+        
+
+        <br>
+        <a href="https://hi.simeononsecurity.com/articles/neb-blockchain-proof-of-training/">Read the full article at https://hi.simeononsecurity.com/</a>
+
+        <p>Neural Engine Byte (NEB) <strong>स्वतंत्र जाँच के लिए उपलब्ध मॉडल</strong> तैयार करता है। इसका सबसे ठोस प्रकाशित परीक्षण यह भी दिखाता है कि मॉडल कहाँ उपयोगी नहीं रहता। प्रशिक्षण से अलग रखे गए दूरबीन के संकेतों में NEB के ट्रांज़िटिंग एक्सोप्लैनेट सर्वे सैटेलाइट (TESS) मॉडल ने 250 में से 223 ग्रहण पहचाने। कम चमक वाले तारों के एक नमूने पर उसी मॉडल ने वास्तविक प्रेक्षणों की तुलना में शोर वाले नियंत्रण नमूने में ज़्यादा संकेतों को ग्रहण बताया। किसी खगोलविद के लिए ये नतीजे मुफ़्त मॉडल आज़माने का आधार देते हैं। वर्षों की बिजली खपत का हिसाब लगा रहे माइनर के लिए इनसे मॉडल की माँग साबित नहीं होती। 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="परियोजना का TESS प्रयोग और नियंत्रण परीक्षण">
+    <meta itemprop="url" content="https://github.com/SilasEigen/neb/blob/v1.0.11/science/tess-faint/README.md">
+    <a href="https://github.com/SilasEigen/neb/blob/v1.0.11/science/tess-faint/README.md"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >परियोजना का TESS प्रयोग और नियंत्रण परीक्षण</a>
+</span>
+
+
+        <br>
+        <a href="https://hi.simeononsecurity.com/articles/neb-blockchain-proof-of-training/">Read More at https://hi.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>तीन RTX 3070 कार्डों पर NEB और Pearl माइनिंग की लाभप्रदता</title><link>https://hi.simeononsecurity.com/articles/neb-vs-pearl-rtx-3070-mining-profitability/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://hi.simeononsecurity.com/articles/neb-vs-pearl-rtx-3070-mining-profitability/</guid><description>$0.115/kWh की बिजली दर पर NEB पूल में जमा कमाई की तुलना उन्हीं कार्डों पर Pearl के अनुमान से करें। जानें कि किस NEB भाव पर बिजली की लागत पूरी होती है और Pearl के FP8 प्रस्ताव का RTX 30 और 40 के लिए क्या मतलब है।</description><content:encoded><![CDATA[
+        
+            <img src="https://hi.simeononsecurity.com/img/cover/neb-pearl-3070-daily-margin.webp">
+            
+        
+
+        <br>
+        <a href="https://hi.simeononsecurity.com/articles/neb-vs-pearl-rtx-3070-mining-profitability/">Read the full article at https://hi.simeononsecurity.com/</a>
+
+        <p>हमारे तीन RTX 3070 कार्डों पर <strong>GPU की बिजली लागत घटाने के बाद Pearl की अनुमानित दैनिक कमाई ज़्यादा थी</strong>। $0.115/kWh की दर पर Neural Engine Byte (NEB) के परीक्षण में GPU की बिजली लागत घटाने के बाद <strong>$1.01 प्रति दिन</strong> बचे। अगर सभी अपुष्ट पुरस्कारों की पुष्टि हो जाती, तो यह रकम <strong>$1.25</strong> होती। उन्हीं कार्डों पर Pearl (PRL) के लिए अनुमान <strong>$2.81 प्रति दिन</strong> था। इस परीक्षण में NEB की कमाई से GPU बोर्ड की बिजली लागत पूरी हुई। अगर Pearl की माइनिंग फ़ायदेमंद नहीं रहती, तो NEB पर दोबारा विचार करने का आधार है। इस शुद्ध कमाई में कार्डों की खरीद लागत शामिल नहीं है।</p>
+<h2 id="तन-rtx-3070-करड-न-neb-पर-कतन-कमई-क">
+  <a href="#%e0%a4%a4%e0%a4%a8-rtx-3070-%e0%a4%95%e0%a4%b0%e0%a4%a1-%e0%a4%a8-neb-%e0%a4%aa%e0%a4%b0-%e0%a4%95%e0%a4%a4%e0%a4%a8-%e0%a4%95%e0%a4%ae%e0%a4%88-%e0%a4%95" title="तीन RTX 3070 कार्डों ने NEB पर कितनी कमाई की">तीन RTX 3070 कार्डों ने NEB पर कितनी कमाई की</a>
+  <a href="#%e0%a4%a4%e0%a4%a8-rtx-3070-%e0%a4%95%e0%a4%b0%e0%a4%a1-%e0%a4%a8-neb-%e0%a4%aa%e0%a4%b0-%e0%a4%95%e0%a4%a4%e0%a4%a8-%e0%a4%95%e0%a4%ae%e0%a4%88-%e0%a4%95" class="h-anchor" aria-hidden="true" title="तीन RTX 3070 कार्डों ने NEB पर कितनी कमाई की">#</a>
+</h2>
+<p><strong>28 नवंबर 2026 को शाम 7:38 बजे, केंद्रीय समय के अनुसार</strong>, Suprnova परीक्षण शुरू हुए लगभग 22.13 घंटे हो चुके थे। तीनों कार्ड एक ही वर्कर के तहत दर्ज थे। Suprnova के खाता API में <strong>3.17454 NEB �
+
+        <br>
+        <a href="https://hi.simeononsecurity.com/articles/neb-vs-pearl-rtx-3070-mining-profitability/">Read More at https://hi.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>निजी AI के लिए कौन-से पुराने लैपटॉप, पीसी और फ़ोन इस्तेमाल करने लायक हैं?</title><link>https://hi.simeononsecurity.com/articles/private-ai-server-old-laptops-phones/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://hi.simeononsecurity.com/articles/private-ai-server-old-laptops-phones/</guid><description>llama.cpp RPC की मदद से एक मॉडल को दो कंप्यूटरों में बाँटकर चलाएँ, Ollama के विकल्पों की तुलना करें और अतिरिक्त हार्डवेयर पर प्रॉम्प्ट पढ़ने की दर, बची हुई मेमोरी और बिजली की खपत मापें।</description><content:encoded><![CDATA[
+        
+            <img src="https://hi.simeononsecurity.com/img/cover/private-ai-spare-device-roles.webp">
+            
+        
+
+        <br>
+        <a href="https://hi.simeononsecurity.com/articles/private-ai-server-old-laptops-phones/">Read the full article at https://hi.simeononsecurity.com/</a>
+
+        <p><strong>एक मॉडल, दो कंप्यूटर?</strong> जिस कंप्यूटर पर मॉडल फ़ाइल है, उस पर <code>llama-server</code> चलाएँ और दूसरे पर llama.cpp RPC वर्कर चलाएँ। वर्कर मॉडल का एक हिस्सा अपनी मेमोरी में रखता है और उसकी गणना अपने हार्डवेयर पर करता है। मानक Ollama में दूसरा सर्वर एक पूरा अनुरोध भेजने के लिए अलग जगह देता है। चुनाव इस आधार पर करें कि किस चीज़ की कमी है: एक मॉडल के लिए मेमोरी, लंबा प्रॉम्प्ट पढ़ने का समय या दूसरे उपयोगकर्ता को संभालने की क्षमता।</p>
+<p><strong>अपने पास मौजूद सबसे तेज़ कंप्यूटर से शुरुआत करें।</strong> स्थानीय मॉडल पर एक वास्तविक प्रॉम्प्ट चलाएँ, फिर तय करें कि दूसरा डिवाइस किस समस्या को हल करेगा। अगर डेस्कटॉप चैट सँभाल रहा हो और अतिरिक्त लैपटॉप ऑडियो को लिखित पाठ में बदलने का काम पूरा कर दे, तो उस लैपटॉप पर बिजली खर्च करना सार्थक है। मॉडल को दोनों कंप्यूटरों में बाँटना तब उचित है जब किसी एक में पर्याप्त इस्तेमाल योग्य मेमोरी न हो और बाँटने के बाद भी आपके काम के लिए जवाब पर्याप्त तेज़ी से मिले। पुराना फ़ोन अक्सर क्लाइंट के रूप में काम आता है।</p>
+<h2 id="जच-क-एक-डवइस-पर-कय-चल-पएग">
+  <a href="#%e0%a4%9c%e0%a4%9a-%e0%a4%95-%e0%a4%8f%e0%a4%9
+
+        <br>
+        <a href="https://hi.simeononsecurity.com/articles/private-ai-server-old-laptops-phones/">Read More at https://hi.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Home Assistant Core 2026.11 से 2026.10.4 पर रोलबैक: HTTP स्टोरेज संस्करण 3 की मरम्मत</title><link>https://hi.simeononsecurity.com/articles/home-assistant-yellow-core-rollback-http-recovery/</link><pubDate>Sun, 15 Nov 2026 00:00:00 +0000</pubDate><guid>https://hi.simeononsecurity.com/articles/home-assistant-yellow-core-rollback-http-recovery/</guid><description>Yellow पर Home Assistant Core 2026.11 के 2026.10.4 पर लौटने के बाद HTTP स्टोरेज संस्करण 3 की त्रुटि ठीक करें। इसमें सुरक्षित कमांड और सत्यापित आउटपुट शामिल हैं।</description><content:encoded><![CDATA[
+        
+            <img src="https://hi.simeononsecurity.com/img/cover/home-assistant-yellow-core-rollback-http-recovery.webp">
+            
+        
+
+        <br>
+        <a href="https://hi.simeononsecurity.com/articles/home-assistant-yellow-core-rollback-http-recovery/">Read the full article at https://hi.simeononsecurity.com/</a>
+
+        <p>Home Assistant Core 2026.11 का अपडेट विफल हुआ और मेरे Yellow CM4 को 2026.10.4 पर वापस ले गया। Yellow नेटवर्क पर उपलब्ध रहा, लेकिन डैशबोर्ड दिखाना बंद कर दिया। रोलबैक के बाद HTTP सेटिंग्स फ़ाइल स्टोरेज संस्करण 3.1 में थी, जबकि Core 2026.10.4 संस्करण 2.2 का समर्थन करता है। मैंने फ़ाइल सुरक्षित रखी, सख्त जाँच के तहत उसकी एक प्रति बदली, HTTP पहुँच बहाल की, फिर Core को 2026.11.1 पर अपडेट किया।</p>
+<h2 id="मखय-बत">
+  <a href="#%e0%a4%ae%e0%a4%96%e0%a4%af-%e0%a4%ac%e0%a4%a4" title="मुख्य बातें">मुख्य बातें</a>
+  <a href="#%e0%a4%ae%e0%a4%96%e0%a4%af-%e0%a4%ac%e0%a4%a4" class="h-anchor" aria-hidden="true" title="मुख्य बातें">#</a>
+</h2>
+<ul>
+<li><strong>असंगति की पुष्टि करें।</strong> Core लॉग की त्रुटि को इंस्टॉल किए गए रिलीज़ और HTTP स्टोरेज संस्करण से मिलाएँ।</li>
+<li><strong>फ़ाइल सुरक्षित रखें।</strong> रिकवरी से पहले एक अपरिवर्तित प्रति और डिवाइस से बाहर बैकअप रखें।</li>
+<li><strong>परिणाम जाँचें।</strong> Core की स्थिति, सुरक्षित श्रोता-पोर्ट, डैशबोर्ड और इंस्टॉल किए गए संस्करण की जाँच करें।</li>
+</ul>
+<p><strong>इसी मामले के लिए समाधान:</strong> 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <me
+
+        <br>
+        <a href="https://hi.simeononsecurity.com/articles/home-assistant-yellow-core-rollback-http-recovery/">Read More at https://hi.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>बिना सेंसर वाला स्थानीय AI मॉडल कैसे चुनें</title><link>https://hi.simeononsecurity.com/articles/choosing-uncensored-local-llm-models/</link><pubDate>Sun, 15 Nov 2026 00:00:00 +0000</pubDate><guid>https://hi.simeononsecurity.com/articles/choosing-uncensored-local-llm-models/</guid><description>पूरे उत्तर, बची हुई क्षमताएँ, संदर्भ का उपयोग, क्वांटाइज़ेशन और VRAM की ज़रूरत के आधार पर स्थानीय मॉडल संस्करणों की तुलना करें।</description><content:encoded><![CDATA[
+        
+            <img src="https://hi.simeononsecurity.com/img/cover/local-ai-2026-qwen3-8-bonsai-2-27b-models.webp">
+            
+        
+
+        <br>
+        <a href="https://hi.simeononsecurity.com/articles/choosing-uncensored-local-llm-models/">Read the full article at https://hi.simeononsecurity.com/</a>
+
+        <p><strong>मॉडल चुनना:</strong> हर संस्करण को इस आधार पर परखें कि वह कितने उपयोगी उत्तर पूरे करता है, कितनी गुणवत्ता बनाए रखता है और आपके काम के लिए कितनी मेमोरी चाहिए। कम अस्वीकार या लोकप्रिय मॉडल कार्ड इन नतीजों का प्रमाण नहीं है।</p>
+<p><strong>बिना सेंसर</strong> लेबल का कोई मानक प्रदर्शन पैमाना नहीं है। मॉडल प्रकाशित करने वाले इस शब्द का उपयोग वज़न में अलग-अलग बदलाव, फ़ाइन-ट्यून और चैट टेम्पलेट के लिए करते हैं। हर विकल्प की तुलना उसके मूल मॉडल से करें और उन कामों पर जाँचें जिन्हें आप चलाना चाहते हैं।</p>
+<script>
+
+function loadLiteYouTubeScript() {
+  
+  if (document.querySelector('script[src^="/p/jsdelivr/npm/@justinribeiro/lite-youtube@1.5.0/lite-youtube.js"]')) {
+      console.log('Lite YouTube script is already loaded.');
+      return; 
+  }
+
+  
+  var scriptTag = document.createElement('script');
+  scriptTag.src = '/p/jsdelivr/npm/@justinribeiro/lite-youtube@1.5.0/lite-youtube.js';
+  scriptTag.setAttribute('defer', '');
+  scriptTag.setAttribute('type', 'module');
+  scriptTag.setAttribute('fetchpriority', 'low');
+
+  
+  document.body.appendChild(scriptTag);
+}
+
+
+document.addEventListener('DOMContentLoaded', function () {
+  
+  if (typeof yieldToMain === 'function') {
+    yieldToMain(loadLiteYouTubeScript, "user-visible");
+  } else {
+    loadLiteYouTubeScript();
+  }
+});
+</script>
+<style scoped>
+  .lite-youtube-fallback {
+    aspect-ratio: 16 / 9;  
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 1em;
+    padding: 1em;
+    background-color: #000;
+    color: #fff;
+    text-decoration: none;
+  }
+  
+   
+  .lite-youtube-fallback::before {
+    display: block;
+    content: '';
+    border: solid transparent;
+    border-width: 2em 0 2em 3em;
+    border-left-color: red;
+  }
+ 
+
+        <br>
+        <a href="https://hi.simeononsecurity.com/articles/choosing-uncensored-local-llm-models/">Read More at https://hi.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Octominer X12 Ultra PSU संगतता: Chicony और LiteOn का फील्ड टेस्ट</title><link>https://hi.simeononsecurity.com/articles/octominer-x12-ultra-psu-compatibility/</link><pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate><guid>https://hi.simeononsecurity.com/articles/octominer-x12-ultra-psu-compatibility/</guid><description>पाँच पंखों और तीन PSU वाले Octominer X12 Ultra पर किए गए परीक्षण में Chicony PSU ने सिस्टम चालू किया, जबकि जाँचे गए LiteOn यूनिट एम्बर रंग दिखाकर चालू नहीं हुए।</description><content:encoded><![CDATA[
+        
+            <img src="https://hi.simeononsecurity.com/img/cover/octominer-x12-ultra-psu-compatibility.webp">
+            
+        
+
+        <br>
+        <a href="https://hi.simeononsecurity.com/articles/octominer-x12-ultra-psu-compatibility/">Read the full article at https://hi.simeononsecurity.com/</a>
+
+        <p><strong>Chicony R12-1K6P2A ने मेरे पाँच-पंखों और तीन-PSU वाले Octominer X12 Ultra को चालू किया।</strong> मेरे द्वारा जाँची गई LiteOn PS-2142-2L सप्लाई पहले हरी दिखीं, फिर एम्बर हुईं और सिस्टम चालू नहीं हुआ। यह परिणाम मेरी उस यूनिट पर लागू है जिसमें <strong>OCTOMINER (12PIN) 3x DPS1200 rev. 20</strong> पावर बैकप्लेन लगा है। समान वाट क्षमता या किसी अलग X12 ब्रेकआउट बोर्ड की सूची, Octominer बैकप्लेन के साथ संगतता साबित नहीं करती।</p>
+<p>चेसिस को तीन PSU बे के साथ <strong>3,600 W कॉन्फ़िगरेशन</strong> के रूप में बेचा गया था। 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Octominer, X12 Ultra के लिए तीन 1,200 W सप्लाई का विकल्प सूचीबद्ध करता है">
+    <meta itemprop="url" content="https://octominer.eu/product/octominer-x12-ultra-used/">
+    <a href="https://octominer.eu/product/octominer-x12-ultra-used/"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >Octominer, X12 Ultra के लिए तीन 1,200 W सप्लाई का विकल्प सूचीबद्ध करता है</a>
+</span>
+, साथ में दूसरे कॉन्फ़िगरेशन भी हैं। इन नतीजों को अपने सिस्टम पर लागू करने से पहले उसका लेबल और पावर बोर्ड जाँचें।</p>
+<h2 id="परकषण-क-नतज">
+  <a href="#%e0%a4
+
+        <br>
+        <a href="https://hi.simeononsecurity.com/articles/octominer-x12-ultra-psu-compatibility/">Read More at https://hi.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Proxmox VE 9: वर्चुअल डिस्क का उपयोग घटाएँ और जगह वापस पाएँ</title><link>https://hi.simeononsecurity.com/articles/proxmox-ve-9-virtual-disk-space-reclamation/</link><pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate><guid>https://hi.simeononsecurity.com/articles/proxmox-ve-9-virtual-disk-space-reclamation/</guid><description>Proxmox VE 9 में VM और LXC कंटेनरों की स्टोरेज खपत घटाएँ। फ़ॉर्मैट और बैकएंड की तुलना करें, discard सक्षम करें, trim चलाएँ और जगह वापस पाने से पहले snapshots जाँचें।</description><content:encoded><![CDATA[
+        
+            <img src="https://hi.simeononsecurity.com/img/cover/proxmox-ve-9-virtual-disk-space-reclamation.webp">
+            
+        
+
+        <br>
+        <a href="https://hi.simeononsecurity.com/articles/proxmox-ve-9-virtual-disk-space-reclamation/">Read the full article at https://hi.simeononsecurity.com/</a>
+
+        <p><strong>गेस्ट फ़ाइल सिस्टम छोटा होने से Proxmox पर स्टोरेज उपयोग हमेशा कम नहीं होता।</strong> होस्ट पर जगह खाली करने के लिए पतला आवंटन समर्थित डिस्क, VM के लिए काम करने वाला discard पथ और स्नैपशॉट द्वारा रोके गए ब्लॉकों से मुक्त बैकएंड चाहिए। यह मार्गदर्शिका Proxmox VE 9 VM और LXC कंटेनरों की सेटिंग और जाँच बताती है।</p>
+<h2 id="मखय-बत">
+  <a href="#%e0%a4%ae%e0%a4%96%e0%a4%af-%e0%a4%ac%e0%a4%a4" title="मुख्य बातें">मुख्य बातें</a>
+  <a href="#%e0%a4%ae%e0%a4%96%e0%a4%af-%e0%a4%ac%e0%a4%a4" class="h-anchor" aria-hidden="true" title="मुख्य बातें">#</a>
+</h2>
+<ul>
+<li><strong>पहले बैकिंग स्टोरेज चुनें।</strong> वर्चुअल डिस्क का बताया गया आकार होस्ट पर आवंटित जगह से तभी अलग होता है, जब इमेज फ़ॉर्मैट या बैकएंड पतला आवंटन समर्थित करे।</li>
+<li><strong>VM पर discard चालू करें, फिर गेस्ट के भीतर trim चलाएँ।</strong> Windows ReTrim और Linux <code>fstrim</code> वर्चुअल डिस्क के ज़रिए खाली ब्लॉकों के अनुरोध भेजते हैं।</li>
+<li><strong>स्नैपशॉट और बैकअप अलग-अलग जाँचें।</strong> किसी स्नैपशॉट में संदर्भित पुराने ब्लॉक तब तक आवंटित रहते हैं। बैकअप फ़ाइलें और PBS डेटा खंड अपनी retention नीति से चलते हैं।</li>
+<li><strong>LXC माउंट को उनके प्रकार के अनुसार देखें।</strong> प्रबंधित rootfs और माउंट-point वॉल्यूम, bind माउंट और device मा�
+
+        <br>
+        <a href="https://hi.simeononsecurity.com/articles/proxmox-ve-9-virtual-disk-space-reclamation/">Read More at https://hi.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Tailscale Aperture: 2026 में इन्फ़रेंस और MCP के लिए AI क्लाइंट कॉन्फ़िगर करें</title><link>https://hi.simeononsecurity.com/articles/tailscale-aperture-client-setup-guide/</link><pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate><guid>https://hi.simeononsecurity.com/articles/tailscale-aperture-client-setup-guide/</guid><description>Tailscale Aperture के ज़रिए मॉडल अनुरोध और MCP टूल रूट करें। किसी दूसरे डिवाइस या गेटवे पर Codex, Claude Code, Claude Desktop, OpenCode और Hermes सेट अप करें।</description><content:encoded><![CDATA[
+        
+            <img src="https://hi.simeononsecurity.com/img/cover/tailscale-aperture-agent-setup.webp">
+            
+        
+
+        <br>
+        <a href="https://hi.simeononsecurity.com/articles/tailscale-aperture-client-setup-guide/">Read the full article at https://hi.simeononsecurity.com/</a>
+
+        <h2 id="परचय">
+  <a href="#%e0%a4%aa%e0%a4%b0%e0%a4%9a%e0%a4%af" title="परिचय">परिचय</a>
+  <a href="#%e0%a4%aa%e0%a4%b0%e0%a4%9a%e0%a4%af" class="h-anchor" aria-hidden="true" title="परिचय">#</a>
+</h2>
+<p>Tailscale Aperture मॉडल इन्फ़रेंस और मॉडल Context प्रोटोकॉल (MCP) टूल के लिए AI क्लाइंट को tailnet से जुड़ा एक गेटवे देता है। हर क्लाइंट को अपने API प्रोटोकॉल से मेल खाने वाला मार्ग इस्तेमाल करना चाहिए। MCP टूल अलग एंडपॉइंट का उपयोग करते हैं। Aperture के अनुदान तय करते हैं कि हर Tailscale पहचान किन मॉडल और कनेक्टर तक पहुँच सकती है।</p>
+<p>यह गाइड macOS, Linux और Windows पर Codex, Claude Code, Claude Desktop, OpenCode और Hermes सेट अप करने का तरीका बताती है। इसमें CLI और डेस्कटॉप सेटिंग, अपनी पहचान के लिए उपलब्ध मॉडल ID ढूँढ़ने के चरण और किसी दूसरे डिवाइस या Aperture इंस्टेंस को सेट अप करने के लिए दोबारा उपयोग करने योग्य अनाम प्रॉम्प्ट शामिल हैं।</p>
+<p><strong>मार्ग चुनें:</strong> एंडपॉइंट पथ गेटवे और API प्रोटोकॉल पर निर्भर करते हैं। <code>/codex</code> जैसा Responses मार्ग Anthropic Messages या MCP ट्रैफ़िक नहीं संभालता। गेटवे का hostname और हर क्लाइंट का इन्फ़रेंस मार्ग जाँचें। क्लाइंट सेटिंग बदलने से पहले अपने Aperture एक्सेस से मॉडल ID ढूँढ़ें।</p>
+<h2 id="मखय-बत">
+  <a href="#%e0%a4%ae%e0%a4%96%e0%a4%af-%e0%a4%ac%e0%a4%a4" title="मुख्य बातें">मुख्य बातें</a>
+  <a
+
+        <br>
+        <a href="https://hi.simeononsecurity.com/articles/tailscale-aperture-client-setup-guide/">Read More at https://hi.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>स्व-होस्टेड Hindsight: एजेंटों की स्थानीय स्मृति और निजी मॉडल रूटिंग</title><link>https://hi.simeononsecurity.com/articles/self-hosted-hindsight/</link><pubDate>Sun, 08 Nov 2026 00:00:00 +0000</pubDate><guid>https://hi.simeononsecurity.com/articles/self-hosted-hindsight/</guid><description>स्व-होस्टेड Hindsight, देखे गए स्थानीय Qwen मार्गों और जाँचे गए मार्गों पर होस्टेड मॉडल सदस्यता के बिना प्रति-अनुरोध GPU कार्य का केस अध्ययन।</description><content:encoded><![CDATA[
+        
+            <img src="https://hi.simeononsecurity.com/img/cover/self-hosted-hindsight-local-model-routing.webp">
+            
+        
+
+        <br>
+        <a href="https://hi.simeononsecurity.com/articles/self-hosted-hindsight/">Read the full article at https://hi.simeononsecurity.com/</a>
+
+        <p><strong>हमारी Hindsight मेमोरी सेवा उस हार्डवेयर पर चलती है जिसे हम नियंत्रित करते हैं।</strong> मेमोरी इंजन, डेटाबेस, एम्बेडिंग मॉडल और री-रैंकर एक स्व-होस्टेड डिप्लॉयमेंट में चलते हैं। Hindsight जनरेशन अनुरोध निजी गेटवे को भेजता है। जाँचा गया साझा Qwen बैकएंड और परीक्षण किया गया पृष्ठ-रिफ्रेश मार्ग स्थानीय मॉडल सर्वर उपयोग करते हैं, बिना होस्टेड इन्फरेंस सदस्यता के।</p>
+<p>यह एक काम कर रहे डिप्लॉयमेंट का विवरण है। <strong>स्व-होस्टेड का अर्थ ऑफ़लाइन नहीं है।</strong> VPN बाहरी समन्वय सेवा उपयोग करता है, और सॉफ़्टवेयर इमेज तथा मॉडल वज़न डाउनलोड करने पड़ते हैं। यह दावा मेमोरी प्रसंस्करण और मॉडल इन्फरेंस तक सीमित है, हमारे उपकरणों या अन्य एजेंट टूल के हर नेटवर्क कनेक्शन तक नहीं।</p>
+<h2 id="मखय-बत">
+  <a href="#%e0%a4%ae%e0%a4%96%e0%a4%af-%e0%a4%ac%e0%a4%a4" title="मुख्य बातें">मुख्य बातें</a>
+  <a href="#%e0%a4%ae%e0%a4%96%e0%a4%af-%e0%a4%ac%e0%a4%a4" class="h-anchor" aria-hidden="true" title="मुख्य बातें">#</a>
+</h2>
+<ul>
+<li><strong>Hindsight मेमोरी कार्यप्रवाह संभालता है।</strong> Docker कंटेनर API, वर्कर और कंट्रोल प्लेन चलाता है। स्थायी वॉल्यूम बैंक डेटा रखता है।</li>
+<li><strong>छोटे पुनर्प्राप्ति मॉडल स्थानीय रहते हैं।</strong> एम्बेडिं
+
+        <br>
+        <a href="https://hi.simeononsecurity.com/articles/self-hosted-hindsight/">Read More at https://hi.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Chrome 156 सुरक्षा अपडेट: अक्टूबर पैच की पुष्टि करें</title><link>https://hi.simeononsecurity.com/articles/chrome-156-patch-verification-guide/</link><pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate><guid>https://hi.simeononsecurity.com/articles/chrome-156-patch-verification-guide/</guid><description>Windows, macOS, Linux और Android पर 27 अक्टूबर का Chrome 156 सुरक्षा रिलीज़ जाँचें। इंस्टॉल किए गए बिल्ड की तुलना करें, लंबित रीस्टार्ट पूरा करें और प्रबंधित डिवाइस अलग से जाँचें।</description><content:encoded><![CDATA[
+        
+            <img src="https://hi.simeononsecurity.com/img/cover/cybersecurity-padlock-shield.webp">
+            
+        
+
+        <br>
+        <a href="https://hi.simeononsecurity.com/articles/chrome-156-patch-verification-guide/">Read the full article at https://hi.simeononsecurity.com/</a>
+
+        <p><strong>27 अक्टूबर 2026 के Chrome सुरक्षा रिलीज़</strong> में 52 सुधार शामिल हैं। अपने इंस्टॉलेशन की जाँच के लिए पूरा संस्करण नंबर अपने ऑपरेटिंग सिस्टम के रिलीज़ से मिलाएँ। फिर लंबित अपडेट पूरा करने के लिए Chrome रीस्टार्ट करें। किसी संस्करण की घोषणा यह साबित नहीं करती कि आपके डिवाइस को अपडेट मिल चुका है। (
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="डेस्कटॉप Chrome रिलीज़">
+    <meta itemprop="url" content="https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_0562499947.html">
+    <a href="https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_0562499947.html"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >डेस्कटॉप Chrome रिलीज़</a>
+</span>
+)</p>
+<h2 id="कन-स-ससकरण-दखन-चहए">
+  <a href="#%e0%a4%95%e0%a4%a8-%e0%a4%b8-%e0%a4%b8%e0%a4%b8%e0%a4%95%e0%a4%b0%e0%a4%a3-%e0%a4%a6%e0%a4%96%e0%a4%a8-%e0%a4%9a%e0%a4%b9%e0%a4%8f" title="कौन सा संस्करण दिखना चाहिए?">कौन सा संस्करण दिखना चाहिए?</a>
+  <a href="#%e0%a4%95%e0%a4%a8-%e0%a4%b8-%e0%a4%b8%e0%a4%b8%e0%a4%95%e0%a4%b0%e0%a4%a3-%e0%a4%a6%e0%a4%96%e0%a4%a8-%e0%a4%9a%e0%a4%b9%e0%a4%8f" class="h-anchor" aria-hidden="true" title="कौन सा संस्करण दिखना चाहिए?">#</a>
+</h2>
+<p>Google ने 27 अक्टूबर 2026 को Stable चैनल के ये संस्करण प्रकाशित किए। डेस्कट�
+
+        <br>
+        <a href="https://hi.simeononsecurity.com/articles/chrome-156-patch-verification-guide/">Read More at https://hi.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Open WebUI v0.12.4: अपग्रेड और पहुँच नियंत्रण जाँच-सूची 2026</title><link>https://hi.simeononsecurity.com/articles/open-webui-v0-12-4-upgrade-access-control-checklist/</link><pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate><guid>https://hi.simeononsecurity.com/articles/open-webui-v0-12-4-upgrade-access-control-checklist/</guid><description>Open WebUI का बैकअप लें और उसे v0.12.4 पर अपग्रेड करें। फिर चैट साझा करना, निर्यात अनुमतियाँ, संसाधन पहुँच, खाते और नेटवर्क पहुँच जाँचें।</description><content:encoded><![CDATA[
+        
+            
+            
+            
+        
+
+        <br>
+        <a href="https://hi.simeononsecurity.com/articles/open-webui-v0-12-4-upgrade-access-control-checklist/">Read the full article at https://hi.simeononsecurity.com/</a>
+
+        <p><strong>Open WebUI v0.12.4 में सुरक्षा सुधार हैं, जिनकी रखरखावकर्ताओं ने अभी पूरी सूची नहीं दी है।</strong> रिलीज़ नोट जल्द अपडेट करने की सलाह देते हैं और कहते हैं कि CVE मिलने के बाद सलाह जारी की जाएगी। नीचे नामित चैट-साझाकरण और अनुमति बदलाव रिलीज़ नोट में दिखने वाले बिंदु हैं। ये अप्रकाशित सुरक्षा सुधारों की पूरी सूची नहीं हैं। 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Open WebUI v0.12.4 रिलीज़ नोट">
+    <meta itemprop="url" content="https://github.com/open-webui/open-webui/releases/tag/v0.12.4">
+    <a href="https://github.com/open-webui/open-webui/releases/tag/v0.12.4"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >Open WebUI v0.12.4 रिलीज़ नोट</a>
+</span>
+</p>
+<h2 id="मखय-बत">
+  <a href="#%e0%a4%ae%e0%a4%96%e0%a4%af-%e0%a4%ac%e0%a4%a4" title="मुख्य बातें">मुख्य बातें</a>
+  <a href="#%e0%a4%ae%e0%a4%96%e0%a4%af-%e0%a4%ac%e0%a4%a4" class="h-anchor" aria-hidden="true" title="मुख्य बातें">#</a>
+</h2>
+<ul>
+<li><strong>पहले बैकअप लें।</strong> ऐप बदलने से पहले डेटा वॉल्यूम या डेटाबेस और अपलोड की पुनर्स्थापित की जा सकने वाली प्रति रखें।</li>
+<li><strong>आधिकारिक रिलीज़ पिन करें।</strong> मानक Docker इमेज के लिए <code>ghcr.io/open-webui/open-webui:v0
+
+        <br>
+        <a href="https://hi.simeononsecurity.com/articles/open-webui-v0-12-4-upgrade-access-control-checklist/">Read More at https://hi.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Thunderbird 153.6: Windows में NTLM क्रेडेंशियल उजागर होना और अपडेट करने का तरीका (2026)</title><link>https://hi.simeononsecurity.com/articles/thunderbird-153-6-windows-credential-exposure/</link><pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate><guid>https://hi.simeononsecurity.com/articles/thunderbird-153-6-windows-credential-exposure/</guid><description>विशेष रूप से तैयार ईमेल दिखाने पर Thunderbird की दो गंभीर खामियाँ Windows में NTLM प्रमाणीकरण डेटा उजागर करती हैं। दोनों तरीकों को समझें, संस्करण जाँचें और अपडेट के दौरान बाहर जाने वाले SMB को सीमित करें।</description><content:encoded><![CDATA[
+        
+            
+            
+            
+        
+
+        <br>
+        <a href="https://hi.simeononsecurity.com/articles/thunderbird-153-6-windows-credential-exposure/">Read the full article at https://hi.simeononsecurity.com/</a>
+
+        <p>Mozilla ने Thunderbird 153.6 में Windows क्रेडेंशियल उजागर करने वाली दो <strong>गंभीर खामियाँ</strong> ठीक कीं। 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="MFSA 2026-122">
+    <meta itemprop="url" content="https://www.mozilla.org/en-US/security/advisories/mfsa2026-122/">
+    <a href="https://www.mozilla.org/en-US/security/advisories/mfsa2026-122/"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >MFSA 2026-122</a>
+</span>
+ में बताए गए नेटवर्क अनुरोधों में से किसी एक को शुरू करने के लिए दुर्भावनापूर्ण ईमेल दिखाना ही पर्याप्त था। एडवाइजरी NTLM डेटा के संभावित खुलासे की बात करती है, हर प्राप्तकर्ता के क्रेडेंशियल चोरी होने की पुष्टि नहीं।</p>
+<h2 id="मखय-बत">
+  <a href="#%e0%a4%ae%e0%a4%96%e0%a4%af-%e0%a4%ac%e0%a4%a4" title="मुख्य बातें">मुख्य बातें</a>
+  <a href="#%e0%a4%ae%e0%a4%96%e0%a4%af-%e0%a4%ac%e0%a4%a4" class="h-anchor" aria-hidden="true" title="मुख्य बातें">#</a>
+</h2>
+<ul>
+<li><strong>CVE-2026-118174</strong> में बाहरी होस्ट पर रखा OpenPGP कुंजी अटैचमेंट शामिल था। दूरस्थ सामग्री अवरुद्ध होने पर भी संदेश दिखाने से बिना उपयोगकर्ता कार्रवाई अनुरोध जाता था।</li>
+<li><strong>CVE-2026-118176</strong> में विस्तारित UNC पथ वाला विशेष रूप से बनाया गया <code>m
+
+        <br>
+        <a href="https://hi.simeononsecurity.com/articles/thunderbird-153-6-windows-credential-exposure/">Read More at https://hi.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Pi-hole से स्थानीय AI तक, 10 स्तरों में होम लैब बनाएँ</title><link>https://hi.simeononsecurity.com/articles/build-home-lab-10-levels/</link><pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate><guid>https://hi.simeononsecurity.com/articles/build-home-lab-10-levels/</guid><description>पूरे नेटवर्क की DNS फ़िल्टरिंग से स्थानीय AI तक, दस व्यावहारिक चरणों में होम लैब बनाएँ। हर स्तर के हार्डवेयर, लागत, कौशल और समझौतों को जानें।</description><content:encoded><![CDATA[
+        
+            <img src="https://hi.simeononsecurity.com/img/cover/build-home-lab-10-levels.webp">
+            
+        
+
+        <br>
+        <a href="https://hi.simeononsecurity.com/articles/build-home-lab-10-levels/">Read the full article at https://hi.simeononsecurity.com/</a>
+
+        <h1 id="pi-hole-स-सथनय-ai-तक-10-सतर-म-हम-लब-बनए">
+  <a href="#pi-hole-%e0%a4%b8-%e0%a4%b8%e0%a4%a5%e0%a4%a8%e0%a4%af-ai-%e0%a4%a4%e0%a4%95-10-%e0%a4%b8%e0%a4%a4%e0%a4%b0-%e0%a4%ae-%e0%a4%b9%e0%a4%ae-%e0%a4%b2%e0%a4%ac-%e0%a4%ac%e0%a4%a8%e0%a4%8f" title="Pi-hole से स्थानीय AI तक, 10 स्तरों में होम लैब बनाएँ">Pi-hole से स्थानीय AI तक, 10 स्तरों में होम लैब बनाएँ</a>
+  <a href="#pi-hole-%e0%a4%b8-%e0%a4%b8%e0%a4%a5%e0%a4%a8%e0%a4%af-ai-%e0%a4%a4%e0%a4%95-10-%e0%a4%b8%e0%a4%a4%e0%a4%b0-%e0%a4%ae-%e0%a4%b9%e0%a4%ae-%e0%a4%b2%e0%a4%ac-%e0%a4%ac%e0%a4%a8%e0%a4%8f" class="h-anchor" aria-hidden="true" title="Pi-hole से स्थानीय AI तक, 10 स्तरों में होम लैब बनाएँ">#</a>
+</h1>
+<p><strong>होम लैब</strong> कंप्यूटर और सेवाओं का ऐसा समूह है जिसे आप रोज़मर्रा की समस्याएँ हल करने और वास्तविक सिस्टम चलाना सीखने के लिए संचालित करते हैं। आप विज्ञापन रोक सकते हैं, लाइटें स्वचालित कर सकते हैं, परिवार की मीडिया फ़ाइलें रख सकते हैं या वर्चुअल मशीनें जाँच सकते हैं। <strong>एक उपयोगी काम से शुरुआत करें।</strong> वास्तविक सीमा दिखने पर हार्डवेयर बढ़ाएँ।</p>
+<p>यह गाइड Pi-hole चलाने वाले छोटे Raspberry Pi से स्थानीय AI मॉडल चलाने वाले सर्वर तक जाती है। <strong>हर स्तर नई क्षमता और नई ज़िम्मेदारी जोड़ता है।</strong> नीचे की लागत के अनुमान उदाहरण के बिजली उपयोग और $0.15 प्रति किलोवाट-घंटे की दर पर आधारित हैं। और खरीदने से पहले स्थानीय दर जाँचें और उपकर
+
+        <br>
+        <a href="https://hi.simeononsecurity.com/articles/build-home-lab-10-levels/">Read More at https://hi.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Hermes स्थानीय मॉडल बेंचमार्क: मैं GPU और मॉडल के कौन से संयोजन चुनूँगा</title><link>https://hi.simeononsecurity.com/articles/hermes-local-model-gpu-qualification-2026/</link><pubDate>Sat, 24 Oct 2026 00:00:00 +0000</pubDate><guid>https://hi.simeononsecurity.com/articles/hermes-local-model-gpu-qualification-2026/</guid><description>RTX 5060 Ti, RTX 2000E Ada, RTX 3060 Ti और RTX 3070 सिस्टम पर लंबा संदर्भ, टूल, स्ट्रीमिंग और विज़न परीक्षणों से मिली मेरी Hermes मॉडल सिफ़ारिशें।</description><content:encoded><![CDATA[
+        
+            <img src="https://hi.simeononsecurity.com/img/cover/hermes-local-model-gpu-benchmarks.webp">
+            
+        
+
+        <br>
+        <a href="https://hi.simeononsecurity.com/articles/hermes-local-model-gpu-qualification-2026/">Read the full article at https://hi.simeononsecurity.com/</a>
+
+        <p>लंबे संदर्भ वाले Hermes काम के लिए मैं दो 16GB RTX 5060 Ti कार्ड पर Qwen3.5 35B से शुरुआत करूँगा। परीक्षण किए गए रूट ने LiteLLM के माध्यम से 239,153 इनपुट टोकन बनाए रखे और टूल, स्ट्रीमिंग, विज़न, कतार में लगे अनुरोधों तथा रद्दीकरण की अलग-अलग जाँचें पास कीं। एक कार्ड के विकल्प के रूप में Qwen3.6 मेरी पसंद है। RTX 3060 Ti और RTX 3070 सिस्टम पर मैं Qwen3.5 2B या 4B से शुरुआत करूँगा।</p>
+<p>ये विकल्प एजेंट द्वारा इस्तेमाल किए जाने वाले इन्फ़रेंस पथों पर मॉडल चलाने से मिले। मैंने लंबे इनपुट को बनाए रखना, टूल के साथ राउंड ट्रिप, स्ट्रीम किए गए जवाब, छवियों पर सवाल और मॉडल को मुक्त करना जाँचा। मैंने रूट के पीछे के मोड और मेमरी सेटिंग्स भी जाँचीं, क्योंकि मॉडल का सफलतापूर्वक लोड होना लंबे एजेंट अनुरोध के दौरान उसकी उपयोगिता के बारे में कम बताता है।</p>
+<p>टूल वाले एजेंट उपयोग के लिए Hermes को कम से कम 64,000 टोकन संदर्भ चाहिए। लंबे संदर्भ की योग्यता के लिए मैंने 65,536 वास्तविक इनपुट टोकन की सीमा रखी। सर्वर द्वारा घोषित संदर्भ आकार से इनपुट टोकन की संख्या अधिक मायने रखती है। (
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+  
+
+        <br>
+        <a href="https://hi.simeononsecurity.com/articles/hermes-local-model-gpu-qualification-2026/">Read More at https://hi.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>हमारे हाइब्रिड एजेंटिक AI फ्लीट के भीतर: Hermes, LiteLLM और Tailscale</title><link>https://hi.simeononsecurity.com/articles/hybrid-agentic-ai-fleet-tailscale-litellm-hermes/</link><pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate><guid>https://hi.simeononsecurity.com/articles/hybrid-agentic-ai-fleet-tailscale-litellm-hermes/</guid><description>Hermes, LiteLLM, Tailscale Aperture और Pearl माइनिंग वाला सत्यापित lazy-loaded स्थानीय AI फ्लीट और उसका T0 से T4 नियंत्रण तल देखें।</description><content:encoded><![CDATA[
+        
+            <img src="https://hi.simeononsecurity.com/img/cover/hybrid-agentic-ai-fleet-tailscale-litellm-hermes.webp">
+            
+        
+
+        <br>
+        <a href="https://hi.simeononsecurity.com/articles/hybrid-agentic-ai-fleet-tailscale-litellm-hermes/">Read the full article at https://hi.simeononsecurity.com/</a>
+
+        <p><strong>हमने अनुरोध के अनुसार स्थानीय GPU संसाधन देने वाला फ्लीट तैनात किया और उसका हाइब्रिड नियंत्रण तल बनाया।</strong> सत्यापित मार्ग LiteLLM से शुरू होता है, मॉडल पूल चुनता है और एक समय में एक GPU पर स्थानीय मॉडल लोड करता है। Hermes की tier policy प्रस्तावित है और Tailscale Aperture का configuration artifact अगले integration test के लिए तैयार है। दोनों में से किसी को भी एक संपूर्ण end-to-end मार्ग का हिस्सा होने के रूप में सत्यापित नहीं किया गया।</p>
+<p>निष्क्रिय कार्ड Pearl माइन करते हैं। AI अनुरोध केवल lease पर लिए गए कार्ड की माइनिंग रोकता है, अनुरोध पूरा करता है, मॉडल unload करता है और कार्ड को miner में वापस कर देता है।</p>
+<h2 id="मखय-बत">
+  <a href="#%e0%a4%ae%e0%a4%96%e0%a4%af-%e0%a4%ac%e0%a4%a4" title="मुख्य बातें">मुख्य बातें</a>
+  <a href="#%e0%a4%ae%e0%a4%96%e0%a4%af-%e0%a4%ac%e0%a4%a4" class="h-anchor" aria-hidden="true" title="मुख्य बातें">#</a>
+</h2>
+<ul>
+<li><strong>T0 से T2 महंगे या कठिन काम संभालते हैं।</strong> ये मार्ग hosted frontier मॉडल और क्रमबद्ध fallback chain को प्राथमिकता देते हैं।</li>
+<li><strong>T3 बड़े स्थानीय काम संभालता है।</strong> फ्लीट planning, coding, review और vision को 4B से 12B मॉडल पर भेजता है।</li>
+<li><strong>T4 अधिक मात्रा वाले स्थानीय काम संभालता है।</strong> छोटे मॉडल routing, classification, extraction, embedding और सीमित code task करते हैं।</li>
+<l
+
+        <br>
+        <a href="https://hi.simeononsecurity.com/articles/hybrid-agentic-ai-fleet-tailscale-litellm-hermes/">Read More at https://hi.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>1Password SSH Agent और CLI: AI एजेंटों के लिए केवल-पठन पहुँच</title><link>https://hi.simeononsecurity.com/articles/1password-cli-ssh-keys-mcp-agent-administration/</link><pubDate>Sun, 11 Oct 2026 00:00:00 +0000</pubDate><guid>https://hi.simeononsecurity.com/articles/1password-cli-ssh-keys-mcp-agent-administration/</guid><description>1Password CLI, SSH Agent और MCP के साथ read-only SSH वर्कफ़्लो डिज़ाइन करें। लाइव टेस्टिंग से पहले सिंथेटिक कमांड्स, संकीर्ण अनुमतियाँ और मानवीय अनुमोदन का उपयोग करें।</description><content:encoded><![CDATA[
+        
+            <img src="https://hi.simeononsecurity.com/img/cover/1password-cli-ssh-keys-mcp-agent-administration.webp">
+            
+        
+
+        <br>
+        <a href="https://hi.simeononsecurity.com/articles/1password-cli-ssh-keys-mcp-agent-administration/">Read the full article at https://hi.simeononsecurity.com/</a>
+
+        <p><strong>कमांड-लाइन एजेंट को उपयोगी एक्सेस की आवश्यकता होती है, हर क्रेडेंशियल की कॉपी की नहीं।</strong> यह गाइड 1Password CLI, 1Password SSH Agent, Bitbucket Git एक्सेस, और Model Context Protocol (MCP) के लिए एक सीमित डिज़ाइन प्रस्तुत करती है। पहला वर्कफ्लो सिंथेटिक नाम, रीड-ओनली एक्शन, और SSH बाउंड्री पर मानव स्वीकृति का उपयोग करता है।</p>
+<p>मुख्य भेद सरल है। <strong>इंटरैक्टिव SSH 1Password SSH Agent के माध्यम से सहमति का उपयोग करता है। अनटेंडेड ऑटोमेशन को एक अलग पहचान, संकीर्ण एक्सेस, और एक अलग की लाइफसाइकिल की आवश्यकता होती है।</strong> MCP कनेक्शन को किसी भी वर्कफ्लो को चलाने की अनुमति के रूप में न मानें।</p>
+<h2 id="मखय-बत">
+  <a href="#%e0%a4%ae%e0%a4%96%e0%a4%af-%e0%a4%ac%e0%a4%a4" title="मुख्य बातें">मुख्य बातें</a>
+  <a href="#%e0%a4%ae%e0%a4%96%e0%a4%af-%e0%a4%ac%e0%a4%a4" class="h-anchor" aria-hidden="true" title="मुख्य बातें">#</a>
+</h2>
+<ul>
+<li><strong>प्राइवेट-की सुरक्षा:</strong> 1Password SSH Agent SSH प्रमाणीकरण करता है, जबकि प्राइवेट की 1Password ऐप के अंदर ही रहती हैं।</li>
+<li><strong>पब्लिक-की प्रबंधन:</strong> Bitbucket या रिमोट अकाउंट केवल एक पब्लिक की प्रकाशित करें। प्राइवेट आधा हिस्सा एक SSH Key आइटम में रखें।</li>
+<li><strong>इंटरैक्टिव सहमति:</strong> SSH Agent की का उपयोग करने से पहले एक व्यक्ति क्लाइंट या टर्मिन
+
+        <br>
+        <a href="https://hi.simeononsecurity.com/articles/1password-cli-ssh-keys-mcp-agent-administration/">Read More at https://hi.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item></channel></rss>
