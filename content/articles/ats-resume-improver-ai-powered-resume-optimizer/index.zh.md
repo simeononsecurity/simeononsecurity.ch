@@ -1,7 +1,7 @@
 ---
 title: "ATS Resume Improver：免费的 AI 简历优化工具"
 date: 2026-07-22
-lastmod: 2026-11-13
+lastmod: 2026-12-04
 toc: true
 draft: false
 description: "ATS Resume Improver 是一款免费的开源客户端工具，可借助云端或本地模型分析、评分、匹配、优化并导出简历。"
@@ -172,7 +172,7 @@ ______
 | **TXT** | 间距统一的纯文本，适合 ATS |
 | **Markdown** | 带标题和项目列表的 `.md` 结构化文件 |
 
-配置 AI 提供商后，AI 会在下载前排版导出文件，并添加 ✨ AI 增强徽标。
+配置 AI 提供商后，AI 会在下载前排版导出文件，并添加 ✨ AI-Enhanced（AI 增强）徽标。
 
 ______
 
@@ -227,7 +227,7 @@ make ollama-pull MODEL=llama3.2
 make docker-dev-with-ollama
 ```
 
-打开应用，进入 API 密钥面板，选择 **Ollama (Local)**，将 URL 设为 `http://localhost:11434`，然后选择模型。没有数据会离开你的计算机。
+打开应用，进入 API 密钥面板，选择 **Ollama (Local)**（本地），将 URL 设为 `http://localhost:11434`，然后选择模型。没有数据会离开你的计算机。
 
 ______
 
@@ -254,11 +254,11 @@ ______
 
 ### 第 1 步：上传简历
 
-上传 PDF、DOCX、TXT 或 Markdown 文件。切换到 **“What the ATS Sees”** 标签，检查解析器是否正确提取了内容。如果此视图中有章节缺失或文本混乱，招聘人员使用的 ATS 也会遇到同样的问题。
+上传 PDF、DOCX、TXT 或 Markdown 文件。切换到 **“What the ATS Sees”**（ATS 看到的内容）标签，检查解析器是否正确提取了内容。如果此视图中有章节缺失或文本混乱，招聘人员使用的 ATS 也会遇到同样的问题。
 
 ### 第 2 步：粘贴职位描述
 
-将完整招聘信息粘贴到 Job Description 面板。职位描述越完整，关键词分析效果越好。不要删掉要求部分。
+将完整招聘信息粘贴到 Job Description（职位描述）面板。职位描述越完整，关键词分析效果越好。不要删掉要求部分。
 
 ### 第 3 步：查看 ATS 评分
 

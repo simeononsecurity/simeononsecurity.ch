@@ -1,7 +1,7 @@
 ---
 title: "ATS Resume Improver: 無料のAI履歴書最適化ツール"
 date: 2026-07-22
-lastmod: 2026-11-13
+lastmod: 2026-12-04
 toc: true
 draft: false
 description: "ATS Resume Improverは、ブラウザー内で動作する無料のオープンソースツールです。クラウドまたはローカルモデルを使って、履歴書の解析、採点、照合、最適化、書き出しを行います。"
@@ -17,9 +17,9 @@ canonical: "https://simeononsecurity.com/articles/ats-resume-improver-ai-powered
 
 ## ATS Resume Improverとは
 
-**[ATS Resume Improver](https://atsresumeimprover.netlify.app/)**は、ブラウザーで動作するオープンソースの履歴書最適化ツールです。履歴書を求人票と照合し、あなたの経験と応募者追跡システム（ATS）の評価基準とのギャップを埋める支援をします。React 19、Vite、TypeScriptで構築され、すべての**解析と採点処理がブラウザー内で完結**します。バックエンドサーバーはありません。
+[**ATS Resume Improver**](https://atsresumeimprover.netlify.app/)は、ブラウザーで動作するオープンソースの履歴書最適化ツールです。履歴書を求人票と照合し、あなたの経験と応募者追跡システム（ATS）の評価基準とのギャップを埋める支援をします。React 19、Vite、TypeScriptで構築され、すべての**解析と採点処理がブラウザー内で完結**します。バックエンドサーバーはありません。
 
-ソースコードは**[GitHub上のATS Resume Improverリポジトリ](https://github.com/simeononsecurity/ats-resume-improver)**にあります。ホスト版を使うか、Vercel/Netlify/Cloudflare/GitHub Pagesにワンクリックで自分の環境をデプロイするか、Dockerでローカル起動できます。
+ソースコードは[**GitHub上のATS Resume Improverリポジトリ**](https://github.com/simeononsecurity/ats-resume-improver)にあります。ホスト版を使うか、Vercel/Netlify/Cloudflare/GitHub Pagesにワンクリックで自分の環境をデプロイするか、Dockerでローカル起動できます。
 
 ### 解決するプライバシーの問題
 
@@ -45,7 +45,7 @@ ______
 - **ATSテキスト抽出**: 書式によって失われる情報も含め、ATSがファイルから読み取る内容を正確に表示
 - **履歴書タイプ判定**: 7つのプロフィールから該当するものを自動判定し、セクションの順序を調整
 - **セクション判定と書式の警告**: 不足セクションやパーサーが扱いにくい形式を通知
-- **ATSスコア（0～100）**と5つの評価項目
+- **ATSスコア**（0～100）と5つの評価項目
 - **キーワード不足分析**: 求人票とのルールベースの文字列照合
 - **決定論的なATS最適化**: ローカルでルールに基づき構成を調整
 - **変更前後の差分表示**: 変更内容を正確に確認
@@ -172,7 +172,7 @@ ______
 | **TXT** | ATSで読み取りやすい、余白が整ったプレーンテキスト |
 | **Markdown** | 見出しと箇条書きを含む構造化された`.md` |
 
-AIプロバイダーを設定すると、ダウンロード前にAIが書き出しを整形し、✨ AI-Enhancedバッジを付けます。
+AIプロバイダーを設定すると、ダウンロード前にAIが書き出しを整形し、✨ AI-Enhanced（AIで強化済み）のバッジを付けます。
 
 ______
 
@@ -180,7 +180,7 @@ ______
 
 ### ホスト版（設定不要）
 
-**[ATS Resume Improverのライブ版](https://atsresumeimprover.netlify.app/)**で公開中のアプリを使えます。アカウント登録やクレジットカードは不要です。
+[**ATS Resume Improverのライブ版**](https://atsresumeimprover.netlify.app/)で公開中のアプリを使えます。アカウント登録やクレジットカードは不要です。
 
 ### ワンクリックでクラウドにデプロイ
 
@@ -227,7 +227,7 @@ make ollama-pull MODEL=llama3.2
 make docker-dev-with-ollama
 ```
 
-アプリを開き、APIキーのパネルで**Ollama (Local)**を選び、URLに`http://localhost:11434`を設定してモデルを選択します。データはデバイスから出ません。
+アプリを開き、APIキーのパネルで**Ollama (Local)**（ローカル）を選び、URLに`http://localhost:11434`を設定してモデルを選択します。データはデバイスから出ません。
 
 ______
 
@@ -254,11 +254,11 @@ ______
 
 ### 手順1: 履歴書をアップロード
 
-PDF、DOCX、TXT、Markdownファイルをアップロードします。**"What the ATS Sees"**タブで、パーサーが内容を正しく抽出したか確認してください。この画面でセクションが欠けたり崩れたりしていれば、採用担当者のATSでも同じ問題が起きます。
+PDF、DOCX、TXT、Markdownファイルをアップロードします。**"What the ATS Sees"**（ATSが見る内容）タブで、パーサーが内容を正しく抽出したか確認してください。この画面でセクションが欠けたり崩れたりしていれば、採用担当者のATSでも同じ問題が起きます。
 
 ### 手順2: 求人票を貼り付け
 
-求人票全体をJob Descriptionパネルに貼り付けます。内容が充実しているほどキーワード分析の精度が上がるため、応募条件のセクションを削らないでください。
+求人票全体をJob Description（職務内容）パネルに貼り付けます。内容が充実しているほどキーワード分析の精度が上がるため、応募条件のセクションを削らないでください。
 
 ### 手順3: ATSスコアを確認
 
@@ -337,7 +337,7 @@ ______
 
 **ATS Resume Improver**は、データを第三者に預けずに本格的な履歴書分析を行うというニーズに応えます。キーなしモードでも、書式やキーワードの網羅性についてすぐに実用的なフィードバックが得られます。AIキーを追加すれば、意味的な推論、カバーレター作成、面接準備も使えます。分析1回あたり数セント、Ollamaなら完全無料です。
 
-ホスト版は**[ATS Resume Improverのライブ版](https://atsresumeimprover.netlify.app/)**で利用できます。全ソースコードは**[GitHub上のATS Resume Improverリポジトリ](https://github.com/simeononsecurity/ats-resume-improver)**にあります。
+ホスト版は[**ATS Resume Improverのライブ版**](https://atsresumeimprover.netlify.app/)で利用できます。全ソースコードは[**GitHub上のATS Resume Improverリポジトリ**](https://github.com/simeononsecurity/ats-resume-improver)にあります。
 
 自分の就職活動向けにセルフホストする場合も、特定の業界に合わせて採点の重みやプロンプトを変更する場合も、Dockerの設定と整理されたプロジェクト構成により、フォークして調整しやすくなっています。
 
