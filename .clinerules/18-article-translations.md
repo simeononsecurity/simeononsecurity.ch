@@ -552,6 +552,9 @@
 - Check bold and italic markup against the English source. Compare emphasis
   placement and verify paired markers line by line. A matching total marker
   count can still hide an unpaired delimiter in a translated line.
+  Keep whitespace outside the emphasis delimiters. Goldmark leaves `** label**`
+  and `**label **` literal when the space prevents the delimiter from opening
+  or closing the span. Verify the corrected `<strong>` span in Hugo output.
   Do not count rendered thematic breaks as emphasis. Hugo renders a standalone
   `__` line as visible text. When the source and translations share a malformed
   separator, correct each affected edition to `___`. Compare paired body renders
