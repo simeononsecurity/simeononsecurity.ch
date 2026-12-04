@@ -25,6 +25,17 @@ Hugo is a static site generator. Key rules that affect content authoring:
 - Embedded HTML in Markdown is only passed through if `markup.goldmark.renderer.unsafe = true`
   is set in the site config. Use shortcodes instead of raw HTML to avoid this requirement.
 
+### Section pagination and article list schema
+
+Hugo caches the first `.Paginator` or `.Paginate` call for each list page.
+`layouts/partials/schema/articlecarosel.html` runs in the head and uses `.Paginator`
+for sections, matching the list template and cover preloads. Apply the configured
+`contentTypeName` filter only on the homepage. The project preload override skips
+the theme preload partial, so the schema partial can initialize section pagination.
+A guide-only filter there empties `/articles/` and `/writeups/`. Verify article
+cards and the next page in the `config/language/en/config_alt.toml` build for
+`simeononsecurity.com`.
+
 ---
 
 ## Shortcodes Available to Content Authors
