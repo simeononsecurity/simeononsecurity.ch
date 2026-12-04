@@ -335,6 +335,11 @@
   only. To audit frozen or temporary snapshots under `.translation-work/` or
   `/private/tmp`, pass each exact candidate bundle directory as a positional
   path. Do not report a candidate audit from `--all` alone.
+  Keep the canonical article slug as the candidate bundle directory name.
+  Article-specific checks use this name. For example, the ATS Resume Improver
+  checker preserves the filter's exact English teaching examples only when the
+  source file sits under `ats-resume-improver-ai-powered-resume-optimizer`.
+  Put candidate versions above the bundle directory and rerun the exact scan.
   In the batch ledger, count a locale as complete only after checking the exact
   candidate file with the strict gate and reading its reader-facing sections.
   A filename, front matter, writer coverage claim, or translated opening does
