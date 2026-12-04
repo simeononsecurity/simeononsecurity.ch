@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Cryptografie on simeononsecurity</title><image><url>https://nl.simeononsecurity.com/img/banner.webp</url><title>Cryptografie on simeononsecurity</title><link>https://nl.simeononsecurity.com/genre/cryptografie/</link></image><link>https://nl.simeononsecurity.com/genre/cryptografie/</link><description>Recent content in Cryptografie on simeononsecurity</description><generator>1337 H4X0R RSS GENERATOR</generator><language>nl</language><lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://nl.simeononsecurity.com/genre/cryptografie/index.xml" rel="self" type="application/rss+xml"/><item><title>Postkwantumcryptografie versus RSA: wat moet je migreren en wat blokkeert de invoering?</title><link>https://nl.simeononsecurity.com/articles/post-quantum-cryptography-rsa-migration/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><category>
+"Cryptografie"
+, "Cyberbeveiliging"</category><guid>https://nl.simeononsecurity.com/articles/post-quantum-cryptography-rsa-migration/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+Vergelijk kwantumrisico's voor RSA en AES, bekijk schattingen voor een aanval op RSA-2048 en plan een postkwantummigratie rond TLS, leveranciersondersteuning en FIPS 140-3.</description><enclosure url="https://nl.simeononsecurity.com/img/cover/post-quantum-cryptography-rsa-migration.webp" length="107862" type="image/webp"/></item><item><title>Wat als RSA vandaag werd gebroken?</title><link>https://nl.simeononsecurity.com/articles/what-if-rsa-were-broken-today/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><category>
+"Cryptografie"
+, "Incidentrespons"</category><guid>https://nl.simeononsecurity.com/articles/what-if-rsa-were-broken-today/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+Bekijk welke gegevens een praktische RSA-kraak blootlegt, welke TLS-sessies vertrouwelijk blijven en hoe u certificaten, tokens en ondertekeningssystemen herstelt.</description><enclosure url="https://nl.simeononsecurity.com/img/cover/what-if-rsa-were-broken-today.webp" length="55404" type="image/webp"/></item><item><title>Onveilige C#-functies: veilig programmeren</title><link>https://nl.simeononsecurity.com/articles/unsafe-c-sharp-functions-secure-coding-practices/</link><pubDate>Mon, 25 Sep 2023 00:00:00 +0000</pubDate><category>
+"Softwareontwikkeling"
+, "C#-programmering"
+, "Cyberbeveiliging"
+, "Codebeveiliging"
+, "Veilig programmeren"
+, "Aanbevolen programmeerpraktijken"
+, "Softwarekwetsbaarheden"
+, "Cryptografie"
+, "Webontwikkeling"
+, "Applicatiebeveiliging"</category><guid>https://nl.simeononsecurity.com/articles/unsafe-c-sharp-functions-secure-coding-practices/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+Veilige alternatieven voor onveilige C#-functies. Leer risico’s voor geheugenveiligheid herkennen en onveilige bewerkingen vervangen.</description><enclosure url="https://nl.simeononsecurity.com/img/cover/secure-coding-shield.webp" length="94088" type="image/webp"/></item></channel></rss>
