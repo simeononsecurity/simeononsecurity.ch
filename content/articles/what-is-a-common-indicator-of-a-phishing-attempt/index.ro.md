@@ -1,7 +1,7 @@
 ---
 title: "Recunoașterea tentativelor de phishing: Indicatori comuni și sfaturi de siguranță"
 date: 2023-06-18
-lastmod: 2026-11-18
+lastmod: 2026-12-03
 toc: true
 draft: false
 description: "Aflați cum să recunoașteți indicatorii comuni ai tentativelor de phishing și cum să vă protejați online cu sfaturi practice pentru o mai bună securitate cibernetică."
@@ -13,6 +13,8 @@ coverCaption: "Rămâneți vigilenți, rămâneți în siguranță."
 ---
 
 **Ce este un indicator comun al unei tentative de phishing?**
+
+{{< figure src="phishing-email-common-red-flags-overview.webp" alt="Diagramă cu semnale de avertizare frecvente în e-mailurile de phishing, inclusiv adrese suspecte ale expeditorilor, limbaj urgent, greșeli de ortografie și atașamente neașteptate." >}}
 
 Încercările de phishing au devenit din ce în ce mai frecvente în peisajul digital actual. Infractorii cibernetici folosesc diverse tactici pentru a înșela persoanele și a obține acces neautorizat la informații sensibile. Recunoașterea semnelor unei tentative de phishing este crucială pentru a vă proteja pe dumneavoastră și datele dumneavoastră. În acest articol, vom explora indicatorii comuni ai tentativelor de phishing și vom oferi sfaturi despre cum să rămâneți în siguranță online.
 
@@ -60,9 +62,9 @@ Pentru a vă proteja, **nu faceți niciodată clic pe linkurile** din e-mailuril
 
 Nu uitați că este esențial să rămâneți precaut și sceptic față de limbajul urgent sau amenințător folosit în e-mailuri pentru a evita să cădeți victime ale tentativelor de phishing.
 
-### **3. Greșeli gramaticale și de ortografie slabe**.
+### **3. Greșeli de gramatică și ortografie**
 
-Încercările de phishing prezintă adesea **greșeli gramaticale și ortografice slabe**. Organizațiile legitime au, de obicei, corectori și procese de control al calității pentru a se asigura că comunicările lor nu conțin erori. Cu toate acestea, e-mailurile de phishing pot conține mai multe greșeli gramaticale sau cuvinte scrise greșit, care pot servi drept semnale de alarmă.
+Încercările de phishing prezintă adesea **greșeli de gramatică și ortografie**. Organizațiile legitime au, de obicei, corectori și procese de control al calității pentru a se asigura că comunicările lor nu conțin erori. Cu toate acestea, e-mailurile de phishing pot conține mai multe greșeli gramaticale sau cuvinte scrise greșit, care pot servi drept semnale de alarmă.
 
 De exemplu, un e-mail care pretinde că provine de la un comerciant online de renume poate avea propoziții cu formulări ciudate sau greșeli de ortografie evidente. Aceste erori pot indica faptul că e-mailul este o tentativă de phishing și nu o comunicare legitimă din partea companiei reale.
 
@@ -76,7 +78,7 @@ Nu uitați, dacă sunteți vigilent la greșelile gramaticale și ortografice di
 
 E-mailurile sau mesajele de phishing includ adesea **URL-uri și link-uri suspecte** care pot duce la site-uri web frauduloase. Aceste site-uri web sunt create pentru a semăna cu site-ul organizației legitime, dar sunt concepute pentru a vă **fura informațiile personale**. Prin urmare, este esențial să dați dovadă de prudență atunci când interacționați cu linkurile din e-mailuri sau mesaje.
 
-Pentru a verifica legitimitatea unui link, treceți cu mouse-ul peste el** pentru a previzualiza URL-ul real. De exemplu, un e-mail care pretinde că provine de la o platformă populară de plăți online poate conține un link care pare legitim, dar, la trecerea mouse-ului, puteți observa un URL diferit, cum ar fi "phishingsite.com" în loc de domeniul oficial.
+Pentru a verifica legitimitatea unui link, **treceți cu mouse-ul peste el** pentru a previzualiza URL-ul real. De exemplu, un e-mail care pretinde că provine de la o platformă populară de plăți online poate conține un link care pare legitim, dar, la trecerea mouse-ului, puteți observa un URL diferit, cum ar fi "phishingsite.com" în loc de domeniul oficial.
 
 **Exemplu**: Să presupunem că primiți un e-mail care se presupune că provine de la o platformă de socializare bine cunoscută și care vă cere să faceți clic pe un link pentru a vă verifica contul. După ce treceți peste link, observați că acesta duce la o adresă URL suspectă, cum ar fi "socialmediaphishingsite.com", în loc de domeniul platformei de socializare autentice. Acest lucru indică faptul că e-mailul este o tentativă de phishing, deoarece link-ul vă redirecționează către un site web fraudulos conceput pentru a vă colecta informații personale.
 
@@ -86,7 +88,7 @@ Nu uitați, fiți întotdeauna precauți atunci când întâlniți URL-uri și l
 
 ### **5. Solicitări de informații personale**
 
-Unul dintre semnele revelatoare ale unei tentative de phishing este o **cerere de informații personale**. Adesea, e-mailurile sau mesajele de phishing cer destinatarilor să furnizeze date sensibile, cum ar fi **parole, numere de securitate socială sau detalii ale cărților de credit**. Este important de reținut că **organizațiile legitime** de obicei **nu** cer astfel de informații prin **curriouri sau mesaje text nesolicitate**.
+Unul dintre semnele revelatoare ale unei tentative de phishing este o **cerere de informații personale**. Adesea, e-mailurile sau mesajele de phishing cer destinatarilor să furnizeze date sensibile, cum ar fi **parole, numere de securitate socială sau detalii ale cărților de credit**. Este important de reținut că **organizațiile legitime** de obicei **nu** cer astfel de informații prin **e-mailuri sau mesaje text nesolicitate**.
 
 **Exemplu**: Să presupunem că primiți un e-mail care pretinde că provine de la o instituție financiară de renume și care vă cere să faceți clic pe un link și să furnizați datele de autentificare pentru a evita suspendarea contului. Acest e-mail ar putea crea un sentiment de urgență și ar putea preciza că dacă nu furnizați informațiile cerute s-ar putea ajunge la închiderea contului. Cu toate acestea, o **instituție financiară autentică** nu ar solicita detalii sensibile prin e-mail, mai ales cu amenințări de închidere a contului.
 
@@ -94,7 +96,7 @@ Dacă întâlniți un astfel de e-mail sau un mesaj care solicită informații p
 
 - **Sursa**: Verificați autenticitatea expeditorului. Verificați de două ori adresa de e-mail și domeniul pentru a vă asigura că acestea corespund canalelor oficiale de comunicare ale organizației în cauză. De exemplu, dacă primiți un e-mail care pretinde că provine de la un retailer online bine cunoscut, dar adresa de e-mail pare suspectă sau nu se aliniază cu domeniul oficial al acestuia, ar putea fi vorba de o tentativă de phishing.
 
-- **Context**: Evaluați **necesitatea și relevanța** informațiilor solicitate. Dacă un e-mail vă solicită informații personale care par **necesare sau neașteptate**, cum ar fi solicitarea datelor cardului dumneavoastră de credit fără un motiv valabil, ar trebui să trezească suspiciuni.
+- **Context**: Evaluați **necesitatea și relevanța** informațiilor solicitate. Dacă un e-mail vă solicită informații personale care par **inutile sau neașteptate**, cum ar fi solicitarea datelor cardului dumneavoastră de credit fără un motiv valabil, ar trebui să trezească suspiciuni.
 
 - **Canale securizate**: Rețineți că organizațiile de renume folosesc adesea **metode sigure** pentru a colecta informații sensibile. Este posibil ca acestea să fi stabilit **portale online securizate** sau canale de comunicare criptate pentru a asigura confidențialitatea și protecția datelor dumneavoastră. Dacă nu sunteți sigur de legitimitatea unei solicitări, se recomandă să **contactați direct organizația** folosind informațiile oficiale de contact ale acesteia, mai degrabă decât să furnizați informații printr-un e-mail sau mesaj.
 
@@ -116,7 +118,7 @@ Pentru a vă proteja de astfel de riscuri, rețineți următoarele orientări:
 
 Nu uitați că este suficient un singur clic pentru a vă compromite potențial securitatea. Prin urmare, este esențial să dați dovadă de prudență și să verificați fiabilitatea oricăror atașamente de e-mail neașteptate înainte de a le deschide.
 
-Pentru mai multe informații despre cum să rămâneți în siguranță online și să vă protejați de tentativele de phishing, consultați surse de încredere precum [**National Cyber Security Centre**](https://www.ncsc.gov.uk/guidance/phishing) or [**Stay Smart Online**](https://www.staysmartonline.gov.au/protect-yourself/recover-hacked-email-account)
+Pentru mai multe informații despre cum să rămâneți în siguranță online și să vă protejați de tentativele de phishing, consultați surse de încredere precum [**National Cyber Security Centre**](https://www.ncsc.gov.uk/guidance/phishing) sau [**Stay Smart Online**](https://www.staysmartonline.gov.au/protect-yourself/recover-hacked-email-account)
 
 ## Sfaturi pentru a fi în siguranță online
 
@@ -130,7 +132,7 @@ Pentru a vă spori securitatea online și pentru a vă proteja de tentativele de
 
 - **Exercitați prudență cu privire la informațiile personale**: Fiți prudenți atunci când partajați informații sensibile online. Furnizați informații personale numai pe site-uri web sau servicii în care aveți încredere și care au fost verificate ca fiind legitime și sigure. Evitați să împărtășiți detalii sensibile prin e-mail sau prin alte canale nesecurizate. Nu uitați că organizațiile cu reputație au, de obicei, sisteme securizate pentru a gestiona datele sensibile și nu le-ar solicita prin e-mail sau text.
 
-- [**Use strong and unique passwords**](https://simeononsecurity.com/articles/how-to-create-strong-passwords/) Creați parole puternice, complexe și unice pentru fiecare dintre conturile dvs. online. O parolă puternică include o combinație de litere majuscule și minuscule, numere și caractere speciale. Evitați să folosiți informații ușor de ghicit, cum ar fi numele dumneavoastră, data nașterii sau cuvinte comune. Prin utilizarea unor parole unice pentru fiecare cont, împiedicați atacatorii să obțină acces la mai multe conturi în cazul în care o parolă este compromisă.
+- [**Folosiți parole puternice și unice**](https://simeononsecurity.com/articles/how-to-create-strong-passwords/) Creați parole puternice, complexe și unice pentru fiecare dintre conturile dvs. online. O parolă puternică include o combinație de litere majuscule și minuscule, numere și caractere speciale. Evitați să folosiți informații ușor de ghicit, cum ar fi numele dumneavoastră, data nașterii sau cuvinte comune. Prin utilizarea unor parole unice pentru fiecare cont, împiedicați atacatorii să obțină acces la mai multe conturi în cazul în care o parolă este compromisă.
 
 Punerea în aplicare a acestor practici de securitate vă poate spori semnificativ siguranța online și poate reduce riscul de a deveni victima atacurilor de phishing. Nu uitați, **să rămâneți informat, să fiți precaut și să folosiți măsuri de securitate solide** sunt esențiale pentru a vă proteja identitatea digitală și informațiile personale.
 
@@ -139,9 +141,9 @@ ______
 
 ## Concluzie
 
-Recunoașterea indicatorilor unei tentative de phishing este vitală pentru a vă proteja informațiile personale și pentru a vă proteja de amenințările cibernetice. Fiind **conștient** de adresele de e-mail ale expeditorilor suspecți, de limbajul **urgent**, de greșelile de gramatică și ortografie**, de URL-urile suspecte**, de cererile **de informații personale** și de atașamentele **neașteptate**, puteți fi cu un pas înaintea atacurilor de phishing.
+Recunoașterea indicatorilor unei tentative de phishing este vitală pentru a vă proteja informațiile personale și pentru a vă proteja de amenințările cibernetice. Fiind **conștient** de adresele de e-mail ale expeditorilor suspecți, de limbajul **urgent**, de **greșelile de gramatică și ortografie**, de **URL-urile suspecte**, de cererile **de informații personale** și de atașamentele **neașteptate**, puteți fi cu un pas înaintea atacurilor de phishing.
 
-Nu uitați să **să rămâneți informat**, să vă **instruiți** cu privire la cele mai recente tehnici de phishing și să urmați **cele mai bune practici de securitate online**. Prin punerea în aplicare a acestor sfaturi și prin menținerea unei mentalități prudente, vă puteți spori siguranța online și puteți reduce la minimum riscul de a cădea victimă tentativelor de phishing.
+Nu uitați să **rămâneți informat**, să vă **instruiți** cu privire la cele mai recente tehnici de phishing și să urmați **cele mai bune practici de securitate online**. Prin punerea în aplicare a acestor sfaturi și prin menținerea unei mentalități prudente, vă puteți spori siguranța online și puteți reduce la minimum riscul de a cădea victimă tentativelor de phishing.
 
 Pentru îndrumări suplimentare cu privire la ce trebuie să faceți dacă bănuiți că e-mailul sau telefonul dvs. este compromis, puteți consulta articolul [Ce trebuie să faceți dacă credeți că e-mailul sau telefonul dvs. este compromis](https://simeononsecurity.com/articles/what-to-do-if-you-suspect-your-computer-phone-or-email-is-compromised/) Această resursă oferă informații valoroase despre măsurile care trebuie luate în cazul unei potențiale compromiteri.
 
@@ -155,4 +157,3 @@ ______
 
 - [Federal Trade Commission: How to Recognize and Avoid Phishing Scams](https://www.consumer.ftc.gov/articles/how-recognize-and-avoid-phishing-scams)
 - [National Cyber Security Centre: Phishing Attacks](https://www.ncsc.gov.uk/phishing)
-
