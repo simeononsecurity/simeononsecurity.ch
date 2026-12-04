@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>暗号技術 on simeononsecurity</title><image><url>https://ja.simeononsecurity.com/img/banner.webp</url><title>暗号技術 on simeononsecurity</title><link>https://ja.simeononsecurity.com/genre/%E6%9A%97%E5%8F%B7%E6%8A%80%E8%A1%93/</link></image><link>https://ja.simeononsecurity.com/genre/%E6%9A%97%E5%8F%B7%E6%8A%80%E8%A1%93/</link><description>Recent content in 暗号技術 on simeononsecurity</description><generator>1337 H4X0R RSS GENERATOR</generator><language>ja</language><lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://ja.simeononsecurity.com/genre/%E6%9A%97%E5%8F%B7%E6%8A%80%E8%A1%93/index.xml" rel="self" type="application/rss+xml"/><item><title>今日RSAが破られたら何が起きるのか</title><link>https://ja.simeononsecurity.com/articles/what-if-rsa-were-broken-today/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><category>
+"暗号技術"
+, "インシデント対応"</category><guid>https://ja.simeononsecurity.com/articles/what-if-rsa-were-broken-today/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+RSAが実用的に破られた場合に何が漏えいするか、どのTLSセッションが機密性を保つか、証明書・トークン・署名システムをどう復旧するかを解説します。</description><enclosure url="https://ja.simeononsecurity.com/img/cover/what-if-rsa-were-broken-today.webp" length="55404" type="image/webp"/></item><item><title>耐量子暗号とRSA:移行すべきものと導入を妨げる要因</title><link>https://ja.simeononsecurity.com/articles/post-quantum-cryptography-rsa-migration/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><category>
+"暗号技術"
+, "サイバーセキュリティ"</category><guid>https://ja.simeononsecurity.com/articles/post-quantum-cryptography-rsa-migration/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+RSAとAESの量子リスクを比較し、RSA-2048への攻撃に関する推定を確認して、TLS、ベンダーサポート、FIPS 140-3を考慮した耐量子移行を計画します。</description><enclosure url="https://ja.simeononsecurity.com/img/cover/post-quantum-cryptography-rsa-migration.webp" length="107862" type="image/webp"/></item><item><title>安全でないC#関数と安全なコーディングの実践</title><link>https://ja.simeononsecurity.com/articles/unsafe-c-sharp-functions-secure-coding-practices/</link><pubDate>Mon, 25 Sep 2023 00:00:00 +0000</pubDate><category>
+"ソフトウェア開発"
+, "C#プログラミング"
+, "サイバーセキュリティ"
+, "コードセキュリティ"
+, "安全なプログラミング"
+, "プログラミングのベストプラクティス"
+, "ソフトウェアの脆弱性"
+, "暗号技術"
+, "Web開発"
+, "アプリケーションセキュリティ"</category><guid>https://ja.simeononsecurity.com/articles/unsafe-c-sharp-functions-secure-coding-practices/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+安全でないC#関数の安全な代替方法を紹介します。メモリ安全性のリスクを見つけ、危険な操作を置き換える方法を学びましょう。</description><enclosure url="https://ja.simeononsecurity.com/img/cover/secure-coding-shield.webp" length="94088" type="image/webp"/></item></channel></rss>

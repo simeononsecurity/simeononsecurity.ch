@@ -1,0 +1,4040 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>simeononsecurity</title><link>https://ja.simeononsecurity.com/</link><description>Recent content on simeononsecurity</description><generator>1337 H4X0R Generator</generator><language>ja</language><lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://ja.simeononsecurity.com/fulltext.xml" rel="self" type="application/rss"/><item><title>Microsoft 365で雇用主に見える情報：Teams、ファイル、Copilot</title><link>https://ja.simeononsecurity.com/articles/microsoft-365-employee-monitoring/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://ja.simeononsecurity.com/articles/microsoft-365-employee-monitoring/</guid><description>Microsoft 365でTeamsの出席、業務ファイル、削除済みチャット、Copilotのプロンプトを誰が確認できるか、管理対象デバイスで何が変わるかを説明します。</description><content:encoded><![CDATA[
+        
+            <img src="https://ja.simeononsecurity.com/img/cover/microsoft-365-employee-monitoring.webp">
+            
+        
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/microsoft-365-employee-monitoring/">Read the full article at https://ja.simeononsecurity.com/</a>
+
+        <p>雇用主は、<strong>Microsoft 365の業務アカウントでの操作やコンテンツ</strong>を確認する方法をいくつも持っています。Teams会議の開催者は、あなたが参加した時刻を確認できる場合があります。レポート作成ロールを割り当てられた人はメッセージ数を確認でき、必要な権限を持つコンプライアンス調査担当者は、保持ポリシーに従って保存されたメッセージを取得できる場合があります。それぞれ目的が異なり、<strong>アクセスできる人、適用される設定、現在も残っているデータ</strong>によって確認できる内容が変わります。
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Microsoft 365の利用状況レポート">
+    <meta itemprop="url" content="https://learn.microsoft.com/en-us/microsoft-365/admin/activity-reports/activity-reports">
+    <a href="https://learn.microsoft.com/en-us/microsoft-365/admin/activity-reports/activity-reports"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >Microsoft 365の利用状況レポート</a>
+</span>
+ · 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Teamsの出席レポートポリシー">
+    <meta itemprop="url" content="https://learn.microsoft.com/en-us/microsoftteams/teams-analytics-and-reports/meeting-attendance-report">
+    <a href="https://learn.microsoft.com/en-us/microsoftteams/teams-analytics-and-reports/meeting-attendance-report"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+               
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/microsoft-365-employee-monitoring/">Read More at https://ja.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Orbic RC400L上のRayScout：Wi-Fiと携帯網の監視</title><link>https://ja.simeononsecurity.com/articles/rayscout-orbic-rc400l-rf-monitoring/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://ja.simeononsecurity.com/articles/rayscout-orbic-rc400l-rf-monitoring/</guid><description>RayScoutがOrbic RC400LのWi-Fi・携帯網の観測とEFF Rayhunterのアラートをどうまとめるかを説明します。</description><content:encoded><![CDATA[
+        
+            <img src="https://ja.simeononsecurity.com/img/cover/rayscout-orbic-rc400l-rf-monitoring.webp">
+            
+        
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/rayscout-orbic-rc400l-rf-monitoring/">Read the full article at https://ja.simeononsecurity.com/</a>
+
+        <p>RayScoutはOrbic RC400Lを、Wi-Fiと携帯網の観測を確認するローカルダッシュボードにします。AnubisDarkwatchが開発する独立したGoプロジェクトで、EFF Rayhunterと並行して動き、選択したRayhunterアラートを取り込みます。主な利点は状況を一か所で把握できることです。近くの無線環境とRayhunterの検出結果を確認した後、Rayhunterを開いて元の携帯網記録を調べられます。
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="RayScoutプロジェクト">
+    <meta itemprop="url" content="https://github.com/anubisdarkwatch/RayScout">
+    <a href="https://github.com/anubisdarkwatch/RayScout"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >RayScoutプロジェクト</a>
+</span>
+</p>
+<p>携帯網の監視だけを調べる場合は、まずRayhunterを使ってください。Wi-Fiの観測、位置情報付きのエクスポート、または任意のBluetoothセンサーが具体的な疑問への回答に役立つ場合は、RayScoutを追加します。この記事は2026年12月2日に公開されたRayScout 1.0.1を扱います。機能の説明は、タグ付けされたソースとプロジェクト文書に基づきます。
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="RayScout 1.0.1">
+    <meta itemprop="url" content="https://github.com/anubisdarkwatch/RayScout/releases/tag/v1.0.1">
+    <a href="https://github.com/anubisdarkwatch/RayScout/releases/tag/v1.0.1"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+   
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/rayscout-orbic-rc400l-rf-monitoring/">Read More at https://ja.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Rayhunter、DagShell、RayScoutを使うOrbic RC400Lプライバシーラボ</title><link>https://ja.simeononsecurity.com/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://ja.simeononsecurity.com/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/</guid><description>Orbic RC400Lのプライバシーラボを構成し、Rayhunter、DagShell、RayScoutのローカルダッシュボードをテストします。</description><content:encoded><![CDATA[
+        
+            <img src="https://ja.simeononsecurity.com/img/cover/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab.webp">
+            
+        
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/">Read the full article at https://ja.simeononsecurity.com/</a>
+
+        <p>Orbic RC400Lは、ポケットサイズのLTEホットスポットに3つの役割をまとめます。<strong>EFF Rayhunter</strong>は異常なセルラー信号を検出します。<strong>DagShell</strong>はホットスポットのインターフェース、ルート、接続状態を表示します。<strong>RayScout</strong>はWi-Fiと接続中の基地局の観測情報を加え、Rayhunterのアラートを要約します。プライベートなペネトレーションテスト環境では、3つの画面を使って自分の機器を記録し、どの層が結果を出したかを把握できます。</p>
+<p>準備済みの端末、またはすでに許可を得たアクセスから始めます。サービスを一つずつ確認し、再起動後に動作したものを記録してください。RayScoutのメンテナーは、Rayhunterおよび任意のDagShellと同時に使う方法を説明しています。ここで説明する3ツール構成は、各プロジェクトのドキュメントとソースコードに照らして確認しました。1台での性能と安定性は、ハードウェア上でのテストが必要です。
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="RayScout v1.0.1のドキュメント">
+    <meta itemprop="url" content="https://github.com/anubisdarkwatch/RayScout/tree/v1.0.1">
+    <a href="https://github.com/anubisdarkwatch/RayScout/tree/v1.0.1"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >RayScout v1.0.1のドキュメント</a>
+</span>
+</p>
+<h2 id="3つのツールと3つのローカルダッシュボード">
+  <a href="#3%e3%81%a4%e3%81%ae%e3%83%84%e3%83%bc%e3%83%ab%e3%81%a83%e3%81%a4%e3%81%ae%e3%83%ad%e3%83%bc%e3%82%ab%e3%83%ab%e3%83%80%e3%83%83%e3%82%b7%e3%83%a5%e3%83%9c%e3%83%bc%e3%83%89" title="3つのツールと3つのローカルダッシュボード">3つのツールと3つのローカルダッシュボード</a>
+  <a href="#3%e3%81%a4%e3%81%ae%e3%83%84%e3%83%bc%e3%83%ab%e3%81%a83%e3%81%a4%e3%81%ae%e3%
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/">Read More at https://ja.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>今日RSAが破られたら何が起きるのか</title><link>https://ja.simeononsecurity.com/articles/what-if-rsa-were-broken-today/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://ja.simeononsecurity.com/articles/what-if-rsa-were-broken-today/</guid><description>RSAが実用的に破られた場合に何が漏えいするか、どのTLSセッションが機密性を保つか、証明書・トークン・署名システムをどう復旧するかを解説します。</description><content:encoded><![CDATA[
+        
+            <img src="https://ja.simeononsecurity.com/img/cover/what-if-rsa-were-broken-today.webp">
+            
+        
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/what-if-rsa-were-broken-today/">Read the full article at https://ja.simeononsecurity.com/</a>
+
+        <p>通常の公開鍵からRSA秘密鍵を確実かつ低コストで復元する方法が実証された場合、すぐに対応すべき点が二つあります。 <strong>RSA鍵配送で保護された記録済みデータが読める可能性があります。RSA署名を信頼するシステムが、偽のID、トークン、更新ファイルを受け入れるおそれがあります。</strong> エフェメラルDiffie-Hellmanを使った過去のTLSセッションは、RSA鍵の復元だけでは機密性を失いません。ただし、鍵交換が安全で、セッションシークレットが漏れていないことが前提です。
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="RFC 10015、旧式TLS鍵配送">
+    <meta itemprop="url" content="https://www.rfc-editor.org/rfc/rfc10015.html">
+    <a href="https://www.rfc-editor.org/rfc/rfc10015.html"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >RFC 10015、旧式TLS鍵配送</a>
+</span>
+ · 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="RFC 9846、TLS 1.3">
+    <meta itemprop="url" content="https://www.rfc-editor.org/rfc/rfc9846.html">
+    <a href="https://www.rfc-editor.org/rfc/rfc9846.html"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >RFC 9846、TLS 1.3</a>
+</span>
+</p>
+<p>これは仮定のインシデントです。ドイツのBSIは2026年12月3日の評価で、入手可能な情報に基づき、通常運用されている暗号に差し迫った広範な脅威はないと判断しました。以下
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/what-if-rsa-were-broken-today/">Read More at https://ja.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>耐量子暗号とRSA:移行すべきものと導入を妨げる要因</title><link>https://ja.simeononsecurity.com/articles/post-quantum-cryptography-rsa-migration/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://ja.simeononsecurity.com/articles/post-quantum-cryptography-rsa-migration/</guid><description>RSAとAESの量子リスクを比較し、RSA-2048への攻撃に関する推定を確認して、TLS、ベンダーサポート、FIPS 140-3を考慮した耐量子移行を計画します。</description><content:encoded><![CDATA[
+        
+            <img src="https://ja.simeononsecurity.com/img/cover/post-quantum-cryptography-rsa-migration.webp">
+            
+        
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/post-quantum-cryptography-rsa-migration/">Read the full article at https://ja.simeononsecurity.com/</a>
+
+        <p><strong>耐量子暗号（PQC）</strong> は、十分な性能を持つ量子コンピューターが実用化されたときに数学的基盤を破られる公開鍵アルゴリズムを置き換えます。安全性の向上は、困難な数学問題を変更することで得られます。RSAは大きな整数の素因数分解の困難さに依存します。<strong>ML-KEM</strong>は耐量子鍵確立に関するNIST標準で、標準化されたパラメーターに対する実用的な攻撃が知られていない格子問題に依存します。AESのような現代の共通鍵暗号は別の役割を担い、設計の一部として引き続き使われます。
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="NISTの耐量子暗号概要">
+    <meta itemprop="url" content="https://www.nist.gov/cybersecurity/what-post-quantum-cryptography">
+    <a href="https://www.nist.gov/cybersecurity/what-post-quantum-cryptography"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >NISTの耐量子暗号概要</a>
+</span>
+ · 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="NIST移行ロードマップ">
+    <meta itemprop="url" content="https://csrc.nist.gov/pubs/ir/8547/final">
+    <a href="https://csrc.nist.gov/pubs/ir/8547/final"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >NIST移行ロードマップ</a>
+</span>
+</p>
+<p><strong>RSA-2048は理論上、脆弱です。2026年12月3日時点で、正しく生成されたRSA-2048モジュラスを破ったという公開�
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/post-quantum-cryptography-rsa-migration/">Read More at https://ja.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>認証済みUSBアクセスでOrbic RC400LにRayScoutをインストールする</title><link>https://ja.simeononsecurity.com/articles/install-rayscout-orbic-rc400l/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://ja.simeononsecurity.com/articles/install-rayscout-orbic-rc400l/</guid><description>RayScoutのデモを実行するか、USB経由の管理者アクセスが認証されたOrbic RC400Lにハブをインストールします。</description><content:encoded><![CDATA[
+        
+            <img src="https://ja.simeononsecurity.com/img/cover/install-rayscout-orbic-rc400l.webp">
+            
+        
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/install-rayscout-orbic-rc400l/">Read the full article at https://ja.simeononsecurity.com/</a>
+
+        <p>プロジェクトのARMv7ハブをOrbic RC400LにコピーしてRayScoutをインストールします。<strong>既存のUSBデバッグセッションに管理者アクセス権があること</strong>を確認してください。ハブをフォアグラウンドで起動し、USB転送経由でダッシュボードを開きます。標準状態のOrbicや、管理者アクセスが設定されていない端末では、下記のデスクトップデモから始めてください。模擬観測データを表示する同じインターフェースを利用できます。</p>
+<p>このガイドは<strong>v1.0.1</strong>リリースに基づいています。デスクトップ実行ファイルは各OS向けのインストーラーです。別ファイルの<code>rayscout-linux-armv7</code>は、ここで使用するハブのバイナリです。インストーラーとタグ付きREADMEではメニュー項目が異なり、ネットワークインストーラーはデバイスへの特権アクセス経路に依存します。以下の直接コピー手順では既存のUSBセッションを使用します。タグ付きソースを基に手順を確認しました。実機での実行は未検証です。
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="RayScout v1.0.1リリース">
+    <meta itemprop="url" content="https://github.com/anubisdarkwatch/RayScout/releases/tag/v1.0.1">
+    <a href="https://github.com/anubisdarkwatch/RayScout/releases/tag/v1.0.1"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >RayScout v1.0.1リリース</a>
+</span>
+</p>
+<h2 id="端末を確認してファイルをダウンロードする">
+  <a href="#%e7%ab%af%e6%9c%ab%e3%82%92%e7%a2%ba%e8%aa%8d%e3%81%97%e3%81%a6%e3%83%95%e3%82%a1%e3%82%a4%e3%83%ab%e3%82%92%e3%83%80%e3%82%a6%e3%83%b3%e3%83%ad%e3%83%bc%e3%83%89%e3%81%99%e3%82%8b" title="端末を確認してファイルをダウンロードする">端末を確認してファイルをダウンロードする</a>
+  <a href="#%e7%ab%
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/install-rayscout-orbic-rc400l/">Read More at https://ja.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>ローカルAI向けNVIDIA RTX PRO Blackwellベンチマーク：16～96 GB</title><link>https://ja.simeononsecurity.com/articles/rtx-pro-blackwell-local-ai-benchmarks/</link><pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate><guid>https://ja.simeononsecurity.com/articles/rtx-pro-blackwell-local-ai-benchmarks/</guid><description>RTX PRO Blackwell GPU 5製品を、ローカルチャット、動画生成、コーディングエージェントの同時実行で比較します。VRAMが24、32、48、96 GBになると、どのタスクで差が出るかを確認します。</description><content:encoded><![CDATA[
+        
+            <img src="https://ja.simeononsecurity.com/img/cover/rtx-pro-blackwell-local-ai-benchmarks.webp">
+            
+        
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/rtx-pro-blackwell-local-ai-benchmarks/">Read the full article at https://ja.simeononsecurity.com/</a>
+
+        <p>ローカルチャットと動画生成に使うワークステーションなら、私なら<strong>32 GBのRTX PRO 4500</strong>までにします。24 GBのカードでも、4ビット精度なら270億パラメータのモデルを実行できました。32 GBのカードには8ビット版も収まり、動画生成ジョブは9件すべて完了しました。48 GBに増やしても、テスト対象の8モデルのうち新たに収まるものはありませんでしたが、同時に実行できるコーディングエージェントは<strong>9から16</strong>に増えました。
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Alex Ziskindによるベンチマーク">
+    <meta itemprop="url" content="#references">
+    <a href="#references"
+    
+        rel="follow me"
+    >Alex Ziskindによるベンチマーク</a>
+</span>
+</p>
+<p>カード選びは、何を同時にメモリに収める必要があるかで決まります。1人で使うなら、実行したいモデルや最も負荷の高いレンダリングを基準に容量を選びます。共有サーバーでは、モデルの重みだけでなく、会話に必要なメモリも見込みます。1つのモデルサーバーでは、複数のユーザーが1組のモデルの重みを共有します。一方、処理中の会話ごとに、入力と応答を保持するメモリが必要です。</p>
+<h2 id="コーディングエージェントにはどれだけのメモリが必要か">
+  <a href="#%e3%82%b3%e3%83%bc%e3%83%87%e3%82%a3%e3%83%b3%e3%82%b0%e3%82%a8%e3%83%bc%e3%82%b8%e3%82%a7%e3%83%b3%e3%83%88%e3%81%ab%e3%81%af%e3%81%a9%e3%82%8c%e3%81%a0%e3%81%91%e3%81%ae%e3%83%a1%e3%83%a2%e3%83%aa%e3%81%8c%e5%bf%85%e8%a6%81%e3%81%8b" title="コーディングエージェントにはどれだけのメモリが必要か">コーディングエージェントにはどれだけのメモリが必要か</a>
+  <a href="#%e3%82%b3%e3%83%bc%e3%83%87%e3%82%a3%e3%83%b3%e3%82%b0%e3%82%a8%e3%83%bc%e3%82%b8%e3%82%a7%e3%83%b3%e3%83%88%e3%81%ab%e3%81%af%e3%81%a9%e3%82%8c%e3%81%a0%e3%81%91%e3%81%ae%e3%83%a1%e
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/rtx-pro-blackwell-local-ai-benchmarks/">Read More at https://ja.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>LinuxでNVIDIA GPUとSuprnovaを使ってNEBをマイニングする方法</title><link>https://ja.simeononsecurity.com/articles/how-to-mine-neb/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://ja.simeononsecurity.com/articles/how-to-mine-neb/</guid><description>NEBウォレットを用意し、Suprminerを検証して、NVIDIA GPUをTLS経由でSuprnovaに接続します。最初のシェアが承認されてから報酬が支払われるまでの流れを確認します。</description><content:encoded><![CDATA[
+        
+            <img src="https://ja.simeononsecurity.com/img/cover/neb-gpu-pool-payout.webp">
+            
+        
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/how-to-mine-neb/">Read the full article at https://ja.simeononsecurity.com/</a>
+
+        <p><strong>LinuxでNeural Engine Byte (NEB) をマイニングするには、SuprminerにNEBの公開受取アドレスを指定し、Suprnovaのプールマイニング用TLSポート (7806) に接続します。</strong> まず、マイニングソフトでシェアが承認されたことを確認します。次に、プールで同じアドレスの下にワーカーが表示されることを確認します。2026年11月のテストでは、GeForce RTX 3070の3枚すべてで両方を確認できました。
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Suprnovaの設定ガイド">
+    <meta itemprop="url" content="https://neb.suprnova.cc/StartMining.html">
+    <a href="https://neb.suprnova.cc/StartMining.html"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >Suprnovaの設定ガイド</a>
+</span>
+</p>
+<h2 id="要点">
+  <a href="#%e8%a6%81%e7%82%b9" title="要点">要点</a>
+  <a href="#%e8%a6%81%e7%82%b9" class="h-anchor" aria-hidden="true" title="要点">#</a>
+</h2>
+<ul>
+<li>プールに渡すのは <strong>公開受取アドレス</strong> だけです。暗号化したウォレットファイルとパスワードは、信頼できるコンピューターに保管します。</li>
+<li><strong>選択した各GPUでシェアが承認されたこと</strong> と、Suprnova上のワーカー名を確認します。</li>
+<li>報酬が <strong>未確認から支払い可能に変わるまで</strong> を追跡してから、使えるコインとして数えます。</li>
+</ul>
+<h2 id="始める前に">
+  <a href="#%e5%a7%8b%e3%82%81%e3%82%8b%e5%89%8d%e3%81%ab" title="始める前に">始める前に</a>
+  <a href="#%e5%a7%8b%e3%82%81%e3%82%8b%e5%89%8d%e3%81%ab" class="h-anchor" aria-hidden="true" title="始める前に">#</a>
+</h2>
+<ul>
+<li><strong>ハードウェアと所要時間</strong>。この手順では、x86-64 LinuxとNVIDIA RTX 3070を使います。ここで指定するマイニングソフトのバージョンは、GTX 16シリーズとRTX 20〜50�
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/how-to-mine-neb/">Read More at https://ja.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>NEBの学習証明は科学研究に役立つ成果を生むか？</title><link>https://ja.simeononsecurity.com/articles/neb-blockchain-proof-of-training/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://ja.simeononsecurity.com/articles/neb-blockchain-proof-of-training/</guid><description>NEBのブロックチェーンを、KeplerとTESSのモデル、暗い恒星の対照試験で明らかになった失敗、継続的な科学利用に必要な証拠から評価する。</description><content:encoded><![CDATA[
+        
+            <img src="https://ja.simeononsecurity.com/img/cover/neb-tess-eclipse-control.webp">
+            
+        
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/neb-blockchain-proof-of-training/">Read the full article at https://ja.simeononsecurity.com/</a>
+
+        <p>Neural Engine Byte（NEB）は、 <strong>第三者が独立に検証できるモデル</strong> を生成する。公表された試験のうち、最も強い裏付けを示すものは、モデルがどこで役に立たなくなるかも示している。学習に使わず取り分けた望遠鏡の観測信号では、NEBのトランジット系外惑星探査衛星（TESS）用モデルが250件の食のうち223件を検出した。一方、より暗い恒星のサンプルでは、同じモデルが実際の観測データよりもノイズ対照データで多くの信号を食と判定した。天文学者にとっては、無料のモデルを試す根拠になる。何年分もの電気代を見込むマイナーにとっては、モデルの需要を裏付けるには至らない。
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="プロジェクトによるTESSの実験と対照試験">
+    <meta itemprop="url" content="https://github.com/SilasEigen/neb/blob/v1.0.11/science/tess-faint/README.md">
+    <a href="https://github.com/SilasEigen/neb/blob/v1.0.11/science/tess-faint/README.md"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >プロジェクトによるTESSの実験と対照試験</a>
+</span>
+</p>
+<h2 id="ブロック生成後にnebの学習証明が残すもの">
+  <a href="#%e3%83%96%e3%83%ad%e3%83%83%e3%82%af%e7%94%9f%e6%88%90%e5%be%8c%e3%81%abneb%e3%81%ae%e5%ad%a6%e7%bf%92%e8%a8%bc%e6%98%8e%e3%81%8c%e6%ae%8b%e3%81%99%e3%82%82%e3%81%ae" title="ブロック生成後にNEBの学習証明が残すもの">ブロック生成後にNEBの学習証明が残すもの</a>
+  <a href="#%e3%83%96%e3%83%ad%e3%83%83%e3%82%af%e7%94%9f%e6%88%90%e5%be%8c%e3%81%abneb%e3%81%ae%e5%ad%a6%e7%bf%92%e8%a8%bc%e6%98%8e%e3%81%8c%e6%ae%8b%e3%81%99%e3%82%82%e3%81%ae" class="h-anchor" aria-hidden="true" title="ブロック生成後にNEBの学習証明が残すもの">#</a>
+</h2>
+<p><strong>学習証明</strong> では、学習データを使った計算に基づいて、
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/neb-blockchain-proof-of-training/">Read More at https://ja.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>RTX 3070 3枚で比較するNEBとPearlのマイニング収益性</title><link>https://ja.simeononsecurity.com/articles/neb-vs-pearl-rtx-3070-mining-profitability/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://ja.simeononsecurity.com/articles/neb-vs-pearl-rtx-3070-mining-profitability/</guid><description>電気料金を$0.115/kWhとして、NEBのプール計上報酬と、同じGPUでのPearlの推計収益を比較します。NEBの損益分岐価格と、PearlのFP8移行案がRTX 30および40シリーズに与える影響を解説します。</description><content:encoded><![CDATA[
+        
+            <img src="https://ja.simeononsecurity.com/img/cover/neb-pearl-3070-daily-margin.webp">
+            
+        
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/neb-vs-pearl-rtx-3070-mining-profitability/">Read the full article at https://ja.simeononsecurity.com/</a>
+
+        <p>RTX 3070 3枚で比較すると、 <strong>GPU電気代差し引き後の日次推計利益はPearlの方が高くなりました</strong> 。電気料金を$0.115/kWhとすると、Neural Engine Byte（NEB）の試験では、 <strong>GPU電気代を引いて1日あたり$1.01</strong> 、未確定報酬がすべて確定すれば <strong>$1.25</strong> でした。同じカードでPearl（PRL）を採掘した場合の推計は <strong>1日あたり$2.81</strong> でした。今回の試験ではNEBの報酬がGPUボードの電気代を上回ったため、Pearlの採掘が採算割れした場合にはNEBを再検討する余地があります。利益にはカードの購入費を含めていません。</p>
+<h2 id="rtx-3070-3枚で得たneb報酬">
+  <a href="#rtx-3070-3%e6%9e%9a%e3%81%a7%e5%be%97%e3%81%9fneb%e5%a0%b1%e9%85%ac" title="RTX 3070 3枚で得たNEB報酬">RTX 3070 3枚で得たNEB報酬</a>
+  <a href="#rtx-3070-3%e6%9e%9a%e3%81%a7%e5%be%97%e3%81%9fneb%e5%a0%b1%e9%85%ac" class="h-anchor" aria-hidden="true" title="RTX 3070 3枚で得たNEB報酬">#</a>
+</h2>
+<p><strong>2026年11月28日午後7:38（米国中部時間）</strong> の時点で、Suprnovaでの試験開始から約22.13時間が経過していました。3枚のカードはまとめて1つのワーカーとして登録しました。SuprnovaのアカウントAPIでは、 <strong>支払い済みが3.17454 NEB、確定済みで支払い待ちが0.86145 NEB、未確定が0.51558 NEB</strong> でした。</p>
+<p>プールAPIの <code>totalBalance</code> が示す4.03599 NEBには、過去の支払い分も含まれます。未確定分を加えると、プールアカウントに計上された累計報酬は4.55157 NEBです。この報酬には、計測開始直前にセットアップのため短時間稼働させた2回分も含まれます。
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Suprnovaの支払い条件">
+    <meta itemprop="url" content="https://neb.suprnova.cc/">
+    <a href="https://neb.suprnova.cc/"
+    
+        
+            
+                
+                    
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/neb-vs-pearl-rtx-3070-mining-profitability/">Read More at https://ja.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>プライベートなAI環境に活用するなら、どの古いノートPC・デスクトップPC・スマホが向いている？</title><link>https://ja.simeononsecurity.com/articles/private-ai-server-old-laptops-phones/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://ja.simeononsecurity.com/articles/private-ai-server-old-laptops-phones/</guid><description>llama.cpp RPCで1つのモデルを2台のコンピューターに分けて載せ、Ollamaで選べる構成と比較し、余っている機材でプロンプトの処理速度、メモリの余裕、消費電力を測ります。</description><content:encoded><![CDATA[
+        
+            <img src="https://ja.simeononsecurity.com/img/cover/private-ai-spare-device-roles.webp">
+            
+        
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/private-ai-server-old-laptops-phones/">Read the full article at https://ja.simeononsecurity.com/</a>
+
+        <p><strong>1つのモデルを2台のコンピューターで動かすには？</strong> モデルファイルがあるマシンで <code>llama-server</code> を、もう一方で llama.cpp RPC ワーカーを動かします。ワーカーはモデルの一部を保持し、自分のハードウェアで計算します。標準版の Ollama では、2台目のサーバーを用意すると、リクエスト全体を送れる先がもう1つ増えます。構成を選ぶときは、1つのモデルを載せるメモリ、長いプロンプトを読み込む時間、2人目のユーザーを処理する余力のうち、どれが足りないかを考えます。</p>
+<p><strong>まずは手持ちで最も速いPCを使いましょう。</strong> ローカルモデルに実際に使うプロンプトを1つ送り、次に、もう1台で何を解決したいかを考えます。デスクトップPCがチャットを処理する間に、余っているノートPCで文字起こしを終えられるなら、そのノートPCを動かす電力に見合う価値があります。どちらのPCも単体では使えるメモリが足りず、モデルを分割しても用途に必要な応答速度を確保できるなら、2台に分けて動かす意味があります。古いスマホは、クライアントとして役立つことがよくあります。</p>
+<h2 id="1台で動かせるモデルを確認する">
+  <a href="#1%e5%8f%b0%e3%81%a7%e5%8b%95%e3%81%8b%e3%81%9b%e3%82%8b%e3%83%a2%e3%83%87%e3%83%ab%e3%82%92%e7%a2%ba%e8%aa%8d%e3%81%99%e3%82%8b" title="1台で動かせるモデルを確認する">1台で動かせるモデルを確認する</a>
+  <a href="#1%e5%8f%b0%e3%81%a7%e5%8b%95%e3%81%8b%e3%81%9b%e3%82%8b%e3%83%a2%e3%83%87%e3%83%ab%e3%82%92%e7%a2%ba%e8%aa%8d%e3%81%99%e3%82%8b" class="h-anchor" aria-hidden="true" title="1台で動かせるモデルを確認する">#</a>
+</h2>
+<p>8 GBのスマホ3台と16 GBのノートPCを合わせると、<strong>搭載RAMの合計は40 GB</strong> です。ノートPC上のアプリケーションから見えるのは、そのPCのメモリだけです。OSやほかのプログラムもその一部を使います。モデルのランタイムには、重み、一時バッファ、先行トークンの情報を保持するキー・バリューキャッシュを格納する領域が必要です。会話が長くなったり、同時利用者が増えたりすると、必要なメモリも増えます。モデルファ�
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/private-ai-server-old-laptops-phones/">Read More at https://ja.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>古いAndroidスマホ2台で1つの言語モデルを動かす方法</title><link>https://ja.simeononsecurity.com/articles/run-one-llm-on-two-android-phones/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://ja.simeononsecurity.com/articles/run-one-llm-on-two-android-phones/</guid><description>PrivateLM で Android スマートフォン 2 台を接続し、端末で測定した処理帯域とギガビット回線の想定速度から、llama.cpp RPC のロード時間と 1 秒あたりの出力トークン数を見積もります。</description><content:encoded><![CDATA[
+        
+            <img src="https://ja.simeononsecurity.com/img/cover/two-android-phones-one-model.webp">
+            
+        
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/run-one-llm-on-two-android-phones/">Read the full article at https://ja.simeononsecurity.com/</a>
+
+        <p><strong>古いAndroidスマホ2台で、1つの言語モデルを分担して動かせます。</strong> PrivateLMでは、片方がモデルファイルを開いてチャットを実行します。もう片方は重みの一部をRAMに保持し、CPUで計算を担当します。まずは1台目に収まる小さなモデルから始めます。2台目を使う場合と使わない場合で同じプロンプトを実行し、応答時間とメモリの分担を確認します。余ったノートPCやデスクトップPC、チャット画面専用にしたいスマホについては、
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="プライベートなAI環境で古い機器に役割を割り当てる方法">
+    <meta itemprop="url" content="/articles/private-ai-server-old-laptops-phones/">
+    <a href="/articles/private-ai-server-old-laptops-phones/"
+    
+        rel="follow me"
+    >プライベートなAI環境で古い機器に役割を割り当てる方法</a>
+</span>
+を参照してください。</p>
+<h2 id="スマホ2台を準備する">
+  <a href="#%e3%82%b9%e3%83%9e%e3%83%9b2%e5%8f%b0%e3%82%92%e6%ba%96%e5%82%99%e3%81%99%e3%82%8b" title="スマホ2台を準備する">スマホ2台を準備する</a>
+  <a href="#%e3%82%b9%e3%83%9e%e3%83%9b2%e5%8f%b0%e3%82%92%e6%ba%96%e5%82%99%e3%81%99%e3%82%8b" class="h-anchor" aria-hidden="true" title="スマホ2台を準備する">#</a>
+</h2>
+<p>両方の端末で、64ビットARM向けのAndroid 9以降が動作している必要があります。処理が速く、空きメモリの多い端末をコーディネーターにします。初回の実行中は両端末がスリープに入らないようにしてください。以下の手順は、PrivateLMのAndroid向けクラスター版とそのソースコードに基づいています。後述の速度は、別のプロジェクトが機種を明示して測定した値です。
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+   
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/run-one-llm-on-two-android-phones/">Read More at https://ja.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Home Assistant Core 2026.11 から 2026.10.4 へのロールバック後に HTTP ストレージバージョン 3 を修復する</title><link>https://ja.simeononsecurity.com/articles/home-assistant-yellow-core-rollback-http-recovery/</link><pubDate>Sun, 15 Nov 2026 00:00:00 +0000</pubDate><guid>https://ja.simeononsecurity.com/articles/home-assistant-yellow-core-rollback-http-recovery/</guid><description>Yellow で Home Assistant Core 2026.11 が 2026.10.4 に戻った後に発生する HTTP ストレージバージョン 3 のエラーを修復します。安全策を組み込んだコマンドと検証済みの出力を示します。</description><content:encoded><![CDATA[
+        
+            <img src="https://ja.simeononsecurity.com/img/cover/home-assistant-yellow-core-rollback-http-recovery.webp">
+            
+        
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/home-assistant-yellow-core-rollback-http-recovery/">Read the full article at https://ja.simeononsecurity.com/</a>
+
+        <p>Home Assistant Core 2026.11 の更新に失敗し、手元の Yellow CM4 は 2026.10.4 に戻りました。Yellow はネットワーク上で到達可能でしたが、ダッシュボードを表示しなくなりました。ロールバック後の HTTP 設定ファイルはストレージバージョン 3.1 でしたが、Core 2026.10.4 が対応するのはバージョン 2.2 です。ファイルを保全し、厳密な検査を通したコピーを変換して HTTP アクセスを復旧した後、Core を 2026.11.1 に更新しました。</p>
+<h2 id="要点">
+  <a href="#%e8%a6%81%e7%82%b9" title="要点">要点</a>
+  <a href="#%e8%a6%81%e7%82%b9" class="h-anchor" aria-hidden="true" title="要点">#</a>
+</h2>
+<ul>
+<li><strong>不一致を確認します。</strong> Core のログエラーを、インストール済みリリースと HTTP ストレージバージョンに照らして確認します。</li>
+<li><strong>ファイルを保全します。</strong> 復旧前に未変更のコピーと、デバイス外のバックアップを確保します。</li>
+<li><strong>結果を検証します。</strong> Core の状態、保存済みリスナーポート、ダッシュボード、インストール済みバージョンを確認します。</li>
+</ul>
+<p><strong>この事例に対する修復手順:</strong> 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="HTTP ファイルを保全し">
+    <meta itemprop="url" content="#preserve-recovery-options">
+    <a href="#preserve-recovery-options"
+    
+        rel="follow me"
+    >HTTP ファイルを保全し</a>
+</span>
+、
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="バージョン 2.2 の候補を作成して
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/home-assistant-yellow-core-rollback-http-recovery/">Read More at https://ja.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>無検閲のローカルAIモデルを選ぶ方法</title><link>https://ja.simeononsecurity.com/articles/choosing-uncensored-local-llm-models/</link><pubDate>Sun, 15 Nov 2026 00:00:00 +0000</pubDate><guid>https://ja.simeononsecurity.com/articles/choosing-uncensored-local-llm-models/</guid><description>回答の完了率、維持された能力、コンテキストの使用量、量子化、必要なVRAMを基準にローカルモデルの派生版を比較します。</description><content:encoded><![CDATA[
+        
+            <img src="https://ja.simeononsecurity.com/img/cover/local-ai-2026-qwen3-8-bonsai-2-27b-models.webp">
+            
+        
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/choosing-uncensored-local-llm-models/">Read the full article at https://ja.simeononsecurity.com/</a>
+
+        <p><strong>モデルの選び方:</strong> 各派生版について、役立つ回答をどれだけ完了できるか、品質をどれだけ維持するか、ワークロードにどれだけのメモリが必要かを評価します。拒否が少ないことや人気のモデルカードだけでは、そうした結果を確認できません。</p>
+<p><strong>無検閲</strong>というラベルには、標準化された性能指標がありません。モデルの公開者は、異なる重みの編集、ファインチューニング、チャットテンプレートにこの言葉を使います。各候補を元のモデルと比べ、実際に行う予定のタスクでテストしてください。</p>
+<script>
+
+function loadLiteYouTubeScript() {
+  
+  if (document.querySelector('script[src^="/p/jsdelivr/npm/@justinribeiro/lite-youtube@1.5.0/lite-youtube.js"]')) {
+      console.log('Lite YouTube script is already loaded.');
+      return; 
+  }
+
+  
+  var scriptTag = document.createElement('script');
+  scriptTag.src = '/p/jsdelivr/npm/@justinribeiro/lite-youtube@1.5.0/lite-youtube.js';
+  scriptTag.setAttribute('defer', '');
+  scriptTag.setAttribute('type', 'module');
+  scriptTag.setAttribute('fetchpriority', 'low');
+
+  
+  document.body.appendChild(scriptTag);
+}
+
+
+document.addEventListener('DOMContentLoaded', function () {
+  
+  if (typeof yieldToMain === 'function') {
+    yieldToMain(loadLiteYouTubeScript, "user-visible");
+  } else {
+    loadLiteYouTubeScript();
+  }
+});
+</script>
+<style scoped>
+  .lite-youtube-fallback {
+    aspect-ratio: 16 / 9;  
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 1em;
+    padding: 1em;
+    background-color: #000;
+    color: #fff;
+    text-decoration: none;
+  }
+  
+   
+  .lite-youtube-fallback::before {
+    display: block;
+    content: '';
+    border: solid transparent;
+    border-width: 2em 0 2em 3em;
+    border-left-color: red;
+  }
+  
+  .lite-youtube-fallback:hover::before {
+    border-left-color: #fff;
+  }
+  
+  .lite-youtube-fallback:focus {
+    outline: 2px solid red;
+  }
+</style><div itemscope itemtype="http://schema.org/VideoObject http://schema.org/LearningResource" style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
+  <meta itemprop="name" content="無検閲のローカルAIモデルをすべてテストしました（VRAM 8GBから32GB）">
+  <meta itemprop="description" content="ローカルモデルの派生版、回�
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/choosing-uncensored-local-llm-models/">Read More at https://ja.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Octominer X12 Ultraの電源互換性：ChiconyとLiteOnの実機テスト</title><link>https://ja.simeononsecurity.com/articles/octominer-x12-ultra-psu-compatibility/</link><pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate><guid>https://ja.simeononsecurity.com/articles/octominer-x12-ultra-psu-compatibility/</guid><description>5基のファンと3台の電源を備えたOctominer X12 Ultraでテストしたところ、Chicony電源は起動し、テストしたLiteOn電源は橙色を示して起動しませんでした。</description><content:encoded><![CDATA[
+        
+            <img src="https://ja.simeononsecurity.com/img/cover/octominer-x12-ultra-psu-compatibility.webp">
+            
+        
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/octominer-x12-ultra-psu-compatibility/">Read the full article at https://ja.simeononsecurity.com/</a>
+
+        <p><strong>Chicony R12-1K6P2Aは、ファン5基、電源3台のOctominer X12 Ultraを起動しました。</strong> テストしたLiteOn PS-2142-2Lは緑色に点灯した後、橙色に変わり、システムは起動しませんでした。この結果は、<strong>OCTOMINER (12PIN) 3x DPS1200 rev. 20</strong>電源バックプレーンを搭載した私の個体に限ります。同じワット数や、別売りX12ブレークアウトボードの一覧掲載だけでは、Octominerバックプレーンとの互換性を証明できません。</p>
+<p>このシャーシは、電源ベイ3基を備えた<strong>3,600 W構成</strong>として販売されました。
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="OctominerはX12 Ultra向けに1,200 W電源を3台搭載する構成">
+    <meta itemprop="url" content="https://octominer.eu/product/octominer-x12-ultra-used/">
+    <a href="https://octominer.eu/product/octominer-x12-ultra-used/"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >OctominerはX12 Ultra向けに1,200 W電源を3台搭載する構成</a>
+</span>
+を掲載しており、ほかの構成もあります。テスト結果を自分の機器に当てはめる前に、機器のラベルと電源ボードを確認してください。</p>
+<h2 id="テスト結果">
+  <a href="#%e3%83%86%e3%82%b9%e3%83%88%e7%b5%90%e6%9e%9c" title="テスト結果">テスト結果</a>
+  <a href="#%e3%83%86%e3%82%b9%e3%83%88%e7%b5%90%e6%9e%9c" class="h-anchor" aria-hidden="true" title="テスト結果">#</a>
+</h2>
+<table>
+	<thead>
+			<tr>
+					<th>電源</th>
+					<th>この機器での結果</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td><strong>Chicony R12-1K6P2A、1,600 W</strong></td>
+					<td>私のテストではシステムが起動しました。この記事では連続負荷や全ベイでの動作を測定していません。</td>
+			</tr>
+			<tr>
+					<td><strong>LiteOn PS-2142-2L、1,400 W</strong></td>
+					<td>テストした個体は緑色から橙色
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/octominer-x12-ultra-psu-compatibility/">Read More at https://ja.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Proxmox VE 9: 仮想ディスクの使用量を抑え、空き領域を回収する</title><link>https://ja.simeononsecurity.com/articles/proxmox-ve-9-virtual-disk-space-reclamation/</link><pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate><guid>https://ja.simeononsecurity.com/articles/proxmox-ve-9-virtual-disk-space-reclamation/</guid><description>Proxmox VE 9 の VM と LXC のストレージ使用量を減らします。ディスク形式とストレージバックエンドを比較し、discard を有効にして、Windows と Linux のゲストで trim を実行し、領域回収前にスナップショットを確認します。</description><content:encoded><![CDATA[
+        
+            <img src="https://ja.simeononsecurity.com/img/cover/proxmox-ve-9-virtual-disk-space-reclamation.webp">
+            
+        
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/proxmox-ve-9-virtual-disk-space-reclamation/">Read the full article at https://ja.simeononsecurity.com/</a>
+
+        <p><strong>ゲストのファイルシステムが小さくなっても、Proxmox のストレージ使用量が減るとは限りません。</strong> ホストの領域を空けるには、シンプロビジョニングに対応したディスク、VM で機能する discard 経路、スナップショットが保持するブロックのないバックエンドが必要です。このガイドでは Proxmox VE 9 の VM と LXC コンテナーの設定と確認方法を説明します。</p>
+<h2 id="要点">
+  <a href="#%e8%a6%81%e7%82%b9" title="要点">要点</a>
+  <a href="#%e8%a6%81%e7%82%b9" class="h-anchor" aria-hidden="true" title="要点">#</a>
+</h2>
+<ul>
+<li><strong>まずバックエンドを選びます。</strong> 仮想ディスクの公称サイズとホストで割り当てられた領域が異なるのは、イメージ形式またはストレージバックエンドがシンプロビジョニングに対応する場合だけです。</li>
+<li><strong>VM の discard を有効にし、ゲスト内で trim を実行します。</strong> Windows の ReTrim と Linux の <code>fstrim</code> は、未使用ブロックの要求を仮想ディスク経由で送ります。</li>
+<li><strong>スナップショットとバックアップを別々に確認します。</strong> スナップショットが参照する古いブロックは割り当てられたままです。バックアップファイルと PBS チャンクには、それぞれ独自の保持ルールがあります。</li>
+<li><strong>LXC のマウントは種類ごとに扱います。</strong> 管理対象の rootfs とマウントポイント、バインドマウント、デバイスマウントでは、所有者とバックアップ動作が異なります。</li>
+</ul>
+<h2 id="作業前の確認">
+  <a href="#%e4%bd%9c%e6%a5%ad%e5%89%8d%e3%81%ae%e7%a2%ba%e8%aa%8d" title="作業前の確認">作業前の確認</a>
+  <a href="#%e4%bd%9c%e6%a5%ad%e5%89%8d%e3%81%ae%e7%a2%ba%e8%aa%8d" class="h-anchor" aria-hidden="true" title="作業前の確認">#</a>
+</h2>
+<p><strong>Proxmox VE 9 の管理者アクセス権</strong>、対象ゲストの検証済みバックアップ、処理に必要な空きプール容量を用意します。設定を変える前に、各ゲストの ID、ディスクバス、ボリューム ID、ストレージ ID、スナップショット、現在の割り当て量を記録します。復元手順は
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+  
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/proxmox-ve-9-virtual-disk-space-reclamation/">Read More at https://ja.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Tailscale Aperture：2026年にAIクライアントの推論とMCPを設定する</title><link>https://ja.simeononsecurity.com/articles/tailscale-aperture-client-setup-guide/</link><pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate><guid>https://ja.simeononsecurity.com/articles/tailscale-aperture-client-setup-guide/</guid><description>モデルリクエストとMCPツールをTailscale Aperture経由でルーティングします。別のデバイスやゲートウェイでCodex、Claude Code、Claude Desktop、OpenCode、Hermesを設定します。</description><content:encoded><![CDATA[
+        
+            <img src="https://ja.simeononsecurity.com/img/cover/tailscale-aperture-agent-setup.webp">
+            
+        
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/tailscale-aperture-client-setup-guide/">Read the full article at https://ja.simeononsecurity.com/</a>
+
+        <h2 id="はじめに">
+  <a href="#%e3%81%af%e3%81%98%e3%82%81%e3%81%ab" title="はじめに">はじめに</a>
+  <a href="#%e3%81%af%e3%81%98%e3%82%81%e3%81%ab" class="h-anchor" aria-hidden="true" title="はじめに">#</a>
+</h2>
+<p>Tailscale Apertureは、モデル推論とModel Context Protocol（MCP）ツール向けにtailnetへ接続する単一のゲートウェイをAIクライアントに提供します。各クライアントは、使用するAPIプロトコルに合ったルートを使う必要があります。MCPツールには専用のエンドポイントがあり、Apertureのgrantは各Tailscale IDが利用できるモデルとコネクタを制御します。</p>
+<p>このガイドでは、macOS、Linux、WindowsでCodex、Claude Code、Claude Desktop、OpenCode、Hermesを設定します。CLIとデスクトップの設定を説明し、自分のIDで利用できるモデルIDを確認する方法を示します。また、別のデバイスやApertureインスタンスを設定するときに再利用できる匿名化済みプロンプトも含みます。</p>
+<p><strong>ルートの選択：</strong> エンドポイントのパスはゲートウェイとAPIプロトコルによって異なります。<code>/codex</code>のようなResponsesルートはAnthropic MessagesやMCPのトラフィックを処理しません。ゲートウェイのホスト名と各クライアントの推論ルートを確認してください。クライアント設定を変更する前に、自分のApertureアクセスでモデルIDを確認してください。</p>
+<h2 id="要点">
+  <a href="#%e8%a6%81%e7%82%b9" title="要点">要点</a>
+  <a href="#%e8%a6%81%e7%82%b9" class="h-anchor" aria-hidden="true" title="要点">#</a>
+</h2>
+<ul>
+<li><strong>モデルのトラフィック</strong>には、クライアントのプロトコルに対応するAPIルートが必要です。</li>
+<li><strong>MCPのトラフィック</strong>は専用の<code>/v1/mcp</code>エンドポイントを使います。</li>
+<li><strong>ゲートウェイ権限</strong>は、自分のTailscale IDに各モデルとコネクタの使用を許可する必要があります。</li>
+<li><strong>クライアント設定</strong>は設定が保存されたことしか証明しません。実際のリクエストとMCPツール呼び出しを確認してください。</li>
+</ul>
+<h2 id="ルートの関係">
+  <a href="#%e3%83%ab%e3%83%bc%e3%83%88%e3%81%ae%e9%96%a2%e4%bf%82" title="ル�
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/tailscale-aperture-client-setup-guide/">Read More at https://ja.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>セルフホスト Hindsight: エージェントのローカルメモリとプライベートなモデルルーティング</title><link>https://ja.simeononsecurity.com/articles/self-hosted-hindsight/</link><pubDate>Sun, 08 Nov 2026 00:00:00 +0000</pubDate><guid>https://ja.simeononsecurity.com/articles/self-hosted-hindsight/</guid><description>セルフホスト Hindsight、観測したローカル Qwen 経路、確認した経路でホスト型モデルの契約なしに行うリクエスト単位の GPU 処理を紹介する事例です。</description><content:encoded><![CDATA[
+        
+            <img src="https://ja.simeononsecurity.com/img/cover/self-hosted-hindsight-local-model-routing.webp">
+            
+        
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/self-hosted-hindsight/">Read the full article at https://ja.simeononsecurity.com/</a>
+
+        <p><strong>私たちの Hindsight メモリサービスは、管理下のハードウェアで動作します。</strong> メモリエンジン、データベース、埋め込みモデル、リランカーを 1 つのセルフホスト環境で実行します。Hindsight は生成リクエストをプライベートゲートウェイへ送ります。確認した共有 Qwen バックエンドとテスト済みのページ更新経路は、ホスト型推論の契約を使わず、ローカルモデルサーバーを利用します。</p>
+<p>これは稼働中の 1 つの環境についての説明です。<strong>セルフホストはオフラインを意味しません。</strong> VPN は外部の調整サービスを使い、ソフトウェアイメージとモデルウェイトのダウンロードも必要です。ここでの主張はメモリ処理とモデル推論に限られ、端末や他のエージェントツールが行うすべてのネットワーク接続を対象にしません。</p>
+<h2 id="要点">
+  <a href="#%e8%a6%81%e7%82%b9" title="要点">要点</a>
+  <a href="#%e8%a6%81%e7%82%b9" class="h-anchor" aria-hidden="true" title="要点">#</a>
+</h2>
+<ul>
+<li><strong>Hindsight がメモリ処理を担います。</strong> Docker コンテナが API、ワーカー、制御プレーンを提供し、永続ボリュームがバンクデータを保存します。</li>
+<li><strong>小規模な検索モデルはローカルで動きます。</strong> 埋め込みとリランキングは Hindsight プロセス内で CPU 実行します。</li>
+<li><strong>Qwen がテキストを生成します。</strong> Retain、Reflect、Consolidation は推論を無効にし、出力を制限したプライベート Qwen3.5-4B エイリアスを呼び出します。確認したバックエンドはローカルで提供します。</li>
+<li><strong>時間のかかるページ更新には GPU を割り当てます。</strong> 別のモデルエイリアスがバックグラウンドリクエストに GPU カードを 1 枚借り、完了後に解放します。</li>
+<li><strong>ゲートウェイは物理的な配置を隠します。</strong> Hindsight がモデルエイリアスを選び、プライベートルーティングサービスが配信先を選びます。</li>
+</ul>
+<h2 id="モデルを選ぶ前に境界を決める">
+  <a href="#%e3%83%a2%e3%83%87%e3%83%ab%e3%82%92%e9%81%b8%e3%81%b6%e5%89%8d%e3%81%ab%e5%a2%83%e7%95%8c%e3%82%92%e6%b1%ba%e3%82%
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/self-hosted-hindsight/">Read More at https://ja.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Chrome 156 セキュリティ更新: 10月の修正を確認する</title><link>https://ja.simeononsecurity.com/articles/chrome-156-patch-verification-guide/</link><pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate><guid>https://ja.simeononsecurity.com/articles/chrome-156-patch-verification-guide/</guid><description>Windows、macOS、Linux、Android で10月27日の Chrome 156 セキュリティリリースを確認します。インストール済みのビルドを比較し、保留中の再起動を完了して、管理対象端末を個別に確認します。</description><content:encoded><![CDATA[
+        
+            <img src="https://ja.simeononsecurity.com/img/cover/cybersecurity-padlock-shield.webp">
+            
+        
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/chrome-156-patch-verification-guide/">Read the full article at https://ja.simeononsecurity.com/</a>
+
+        <p><strong>2026年10月27日の Chrome セキュリティリリース</strong>には52件の修正が含まれます。インストールを確認するには、完全なバージョン番号をお使いの OS 向けリリースと比較し、Chrome を再起動して保留中の更新を完了します。バージョンが発表されても、端末に更新が届いた証拠にはなりません。(
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Chrome デスクトップ版リリース">
+    <meta itemprop="url" content="https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_0562499947.html">
+    <a href="https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_0562499947.html"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >Chrome デスクトップ版リリース</a>
+</span>
+)</p>
+<h2 id="表示されるべきバージョン">
+  <a href="#%e8%a1%a8%e7%a4%ba%e3%81%95%e3%82%8c%e3%82%8b%e3%81%b9%e3%81%8d%e3%83%90%e3%83%bc%e3%82%b8%e3%83%a7%e3%83%b3" title="表示されるべきバージョン">表示されるべきバージョン</a>
+  <a href="#%e8%a1%a8%e7%a4%ba%e3%81%95%e3%82%8c%e3%82%8b%e3%81%b9%e3%81%8d%e3%83%90%e3%83%bc%e3%82%b8%e3%83%a7%e3%83%b3" class="h-anchor" aria-hidden="true" title="表示されるべきバージョン">#</a>
+</h2>
+<p>Google は2026年10月27日に、次の Stable チャネル版を公開しました。デスクトップ版リリースには Windows と macOS 用のビルド、および Linux 用のビルドが記載されています。
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Android �
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/chrome-156-patch-verification-guide/">Read More at https://ja.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Open WebUI v0.12.4：アップグレードとアクセス制御チェックリスト 2026</title><link>https://ja.simeononsecurity.com/articles/open-webui-v0-12-4-upgrade-access-control-checklist/</link><pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate><guid>https://ja.simeononsecurity.com/articles/open-webui-v0-12-4-upgrade-access-control-checklist/</guid><description>Open WebUI をバックアップして v0.12.4 にアップグレードし、チャット共有、エクスポート権限、リソースへの許可、アカウント、ネットワークアクセスをテストします。</description><content:encoded><![CDATA[
+        
+            
+            
+            
+        
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/open-webui-v0-12-4-upgrade-access-control-checklist/">Read the full article at https://ja.simeononsecurity.com/</a>
+
+        <p>**Open WebUI v0.12.4 には、メンテナーがまだ詳細を列挙していないセキュリティ修正が含まれています。**リリースノートは早急な更新を推奨し、CVE の割り当て後にアドバイザリーを公開するとしています。以下で名前を挙げるチャット共有と権限の変更は、リリースノートで確認できる項目です。未公開のセキュリティ修正をすべて示すものではありません。
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Open WebUI v0.12.4 リリースノート">
+    <meta itemprop="url" content="https://github.com/open-webui/open-webui/releases/tag/v0.12.4">
+    <a href="https://github.com/open-webui/open-webui/releases/tag/v0.12.4"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >Open WebUI v0.12.4 リリースノート</a>
+</span>
+</p>
+<h2 id="要点">
+  <a href="#%e8%a6%81%e7%82%b9" title="要点">要点</a>
+  <a href="#%e8%a6%81%e7%82%b9" class="h-anchor" aria-hidden="true" title="要点">#</a>
+</h2>
+<ul>
+<li>**最初にバックアップします。**アプリケーションを変更する前に、データボリュームまたはデータベースとアップロードの復元可能なコピーを保管します。</li>
+<li>**公式リリースのバージョンを固定します。**標準 Docker イメージには <code>ghcr.io/open-webui/open-webui:v0.12.4</code>、pip には <code>open-webui==0.12.4</code> を使用します。</li>
+<li>**実際のユーザーロールで権限をテストします。**ボタンが非表示でも、API 側で認可チェックが行われている証明にはなりません。</li>
+<li>**アクセスを非公開に保ちます。**アプリケーション認証を必須にし、VPN または認証済みリバースプロキシでネットワークアクセスを制限します。</li>
+</ul>
+<h2 id="アップグレード前">
+  <a href="#%e3%82%a2%e3%83%83%e3%83%97%e3%82%b0%e3%83%ac%e3%83%bc%e3%83%89%e5%89%8d" title="�
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/open-webui-v0-12-4-upgrade-access-control-checklist/">Read More at https://ja.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Thunderbird 153.6: WindowsでのNTLM認証情報漏えいと更新方法 (2026)</title><link>https://ja.simeononsecurity.com/articles/thunderbird-153-6-windows-credential-exposure/</link><pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate><guid>https://ja.simeononsecurity.com/articles/thunderbird-153-6-windows-credential-exposure/</guid><description>細工されたメールを表示すると、2つの重大なThunderbirdの脆弱性によりWindowsのNTLM認証データが漏えいするおそれがあります。2つの仕組み、バージョンの確認方法、更新中に送信SMBを制限する方法を説明します。</description><content:encoded><![CDATA[
+        
+            
+            
+            
+        
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/thunderbird-153-6-windows-credential-exposure/">Read the full article at https://ja.simeononsecurity.com/</a>
+
+        <p>MozillaはThunderbird 153.6で、<strong>Windowsの認証情報を漏えいさせる重大な脆弱性</strong>を2件修正しました。細工されたメールを表示するだけで、
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="MFSA 2026-122">
+    <meta itemprop="url" content="https://www.mozilla.org/en-US/security/advisories/mfsa2026-122/">
+    <a href="https://www.mozilla.org/en-US/security/advisories/mfsa2026-122/"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >MFSA 2026-122</a>
+</span>
+に記載されたネットワークリクエストのいずれかが発生する可能性がありました。この勧告が述べているのはNTLMデータが漏えいする可能性であり、すべての受信者の認証情報が侵害されたという確認ではありません。</p>
+<h2 id="要点">
+  <a href="#%e8%a6%81%e7%82%b9" title="要点">要点</a>
+  <a href="#%e8%a6%81%e7%82%b9" class="h-anchor" aria-hidden="true" title="要点">#</a>
+</h2>
+<ul>
+<li><strong>CVE-2026-118174</strong>は、外部ホストされたOpenPGP鍵の添付ファイルに関する問題です。リモートコンテンツをブロックしていても、メッセージを表示するとユーザー操作なしでリクエストが発生しました。</li>
+<li><strong>CVE-2026-118176</strong>は、拡張長UNCパスを使う特殊な<code>mailbox:</code> URLに関する問題です。メッセージを表示すると、送信者が指定したサーバーへのSMB接続が発生しました。</li>
+<li><strong>Windows版Thunderbirdを更新</strong>し、インストール済みのバージョンを確認してください。勧告は修正済みバージョンとしてThunderbird 153.6を挙げています。Thunderbirdのリリースノートには対応する153.6.0esrビルドが記載されています。</li>
+</ul>
+<h2 id="メールを表示すると何が起きるか">
+  <a href="#%e3%83%a1%e3%83%bc%e3%83%ab%e3%82%92%e8%a1%a8%e7%a4%ba%e3%81%99%e3%82%8b%e3%81%a8%e4%
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/thunderbird-153-6-windows-credential-exposure/">Read More at https://ja.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Pi-holeからローカルAIまで、10段階でホームラボを構築する</title><link>https://ja.simeononsecurity.com/articles/build-home-lab-10-levels/</link><pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate><guid>https://ja.simeononsecurity.com/articles/build-home-lab-10-levels/</guid><description>ネットワーク全体のDNSフィルタリングからローカルAIまで、10段階でホームラボを構築します。各段階のハードウェア、費用、スキル、トレードオフを説明します。</description><content:encoded><![CDATA[
+        
+            <img src="https://ja.simeononsecurity.com/img/cover/build-home-lab-10-levels.webp">
+            
+        
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/build-home-lab-10-levels/">Read the full article at https://ja.simeononsecurity.com/</a>
+
+        <h1 id="pi-holeからローカルaiまで10段階でホームラボを構築する">
+  <a href="#pi-hole%e3%81%8b%e3%82%89%e3%83%ad%e3%83%bc%e3%82%ab%e3%83%abai%e3%81%be%e3%81%a710%e6%ae%b5%e9%9a%8e%e3%81%a7%e3%83%9b%e3%83%bc%e3%83%a0%e3%83%a9%e3%83%9c%e3%82%92%e6%a7%8b%e7%af%89%e3%81%99%e3%82%8b" title="Pi-holeからローカルAIまで、10段階でホームラボを構築する">Pi-holeからローカルAIまで、10段階でホームラボを構築する</a>
+  <a href="#pi-hole%e3%81%8b%e3%82%89%e3%83%ad%e3%83%bc%e3%82%ab%e3%83%abai%e3%81%be%e3%81%a710%e6%ae%b5%e9%9a%8e%e3%81%a7%e3%83%9b%e3%83%bc%e3%83%a0%e3%83%a9%e3%83%9c%e3%82%92%e6%a7%8b%e7%af%89%e3%81%99%e3%82%8b" class="h-anchor" aria-hidden="true" title="Pi-holeからローカルAIまで、10段階でホームラボを構築する">#</a>
+</h1>
+<p><strong>ホームラボ</strong>とは、日常の問題を解決し、実際のシステムの運用を学ぶために自分で動かすコンピューターとサービスの集まりです。広告をブロックしたり、照明を自動化したり、家族のメディアを保存したり、仮想マシンを試したりできます。<strong>まず役立つ用途を1つ選びましょう。</strong> 実際の限界が見えてから機器を追加します。</p>
+<p>このガイドは、Pi-holeを動かす小型のRaspberry Piから、ローカルAIモデルを実行するサーバーまでを扱います。<strong>各段階で機能と新たな責任が増えます。</strong> 以下の費用は、参考電力と1キロワット時あたり$0.15という例の電気料金を使った推定です。機器を追加する前に、地域の料金を確認し、実際の消費電力を測定してください。</p>
+<h2 id="レベル1家庭内ネットワーク全体の広告をブロックする">
+  <a href="#%e3%83%ac%e3%83%99%e3%83%ab1%e5%ae%b6%e5%ba%ad%e5%86%85%e3%83%8d%e3%83%83%e3%83%88%e3%83%af%e3%83%bc%e3%82%af%e5%85%a8%e4%bd%93%e3%81%ae%e5%ba%83%e5%91%8a%e3%82%92%e3%83%96%e3%83%ad%e3%83%83%e3%82%af%e3%81%99%e3%82%8b" title="レベル1：家庭内ネットワーク全体の広告をブロックする">レベル1：家庭内ネットワーク全体の広告をブロックする</a>
+  <a href="#%e3%83%ac%e3%83%99%e3%83%ab1%e5%ae%b6%e5%ba%ad%e5%86%85%e3%83%8d%e3%83%83%e3%83%88%e3%83%af%e3%83%bc%e3%82%af%e5%85%a8%e4%bd%93%e3%81%ae%e5%ba%83%e5%91%8a%e3%82%92%e3%83%96%e3%83%ad%e3%83%83%e3%82%af%e3%81%99%e3%82%8b" class="h-anchor" aria-hidden="true" 
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/build-home-lab-10-levels/">Read More at https://ja.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Hermes向けローカルモデル検証：選びたいGPUとモデルの組み合わせ</title><link>https://ja.simeononsecurity.com/articles/hermes-local-model-gpu-qualification-2026/</link><pubDate>Sat, 24 Oct 2026 00:00:00 +0000</pubDate><guid>https://ja.simeononsecurity.com/articles/hermes-local-model-gpu-qualification-2026/</guid><description>RTX 5060 Ti、RTX 2000E Ada、RTX 3060 Ti、RTX 3070での長いコンテキスト、ツール、ストリーミング、画像認識の検証に基づくHermes向けモデルの推奨です。</description><content:encoded><![CDATA[
+        
+            <img src="https://ja.simeononsecurity.com/img/cover/hermes-local-model-gpu-benchmarks.webp">
+            
+        
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/hermes-local-model-gpu-qualification-2026/">Read the full article at https://ja.simeononsecurity.com/</a>
+
+        <p>長いコンテキストを使うHermesの作業なら、16GBのRTX 5060 Tiを2枚使ったQwen3.5 35Bから始めます。検証した経路はLiteLLM経由で239,153個の入力トークンを保持し、ツール、ストリーミング、画像認識、キュー処理、キャンセルを個別に通過しました。1枚で使う代替候補はQwen3.6です。RTX 3060 TiやRTX 3070のシステムではQwen3.5 2Bまたは4Bから始めます。</p>
+<p>この選択は、エージェントが使う推論経路でモデルを実行して得たものです。長い入力の保持、ツールの往復、ストリーミング応答、画像への質問、モデルの解放を検証しました。経路に関わるモードとメモリー設定もテストしました。モデルを読み込めても、長いエージェント要求で役立つとは限らないためです。</p>
+<p>ツールを使うエージェントには、Hermesは少なくとも64,000個のコンテキストトークンを必要とします。長いコンテキストの合格基準には、実際に処理した65,536個の入力トークンを使いました。サーバーが宣伝するコンテキスト長より、入力トークン数のほうが重要です。(
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Hermes Agentプロバイダーのドキュメント">
+    <meta itemprop="url" content="https://github.com/NousResearch/hermes-agent/blob/main/website/docs/integrations/providers.md">
+    <a href="https://github.com/NousResearch/hermes-agent/blob/main/website/docs/integrations/providers.md"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >Hermes Agentプロバイダーのドキュメント</a>
+</span>
+)</p>
+<h2 id="各システムで使ったgpu">
+  <a href="#%e5%90%84%e3%82%b7%e3%82%b9%e3%83%86%e3%83%a0%e3%81%a7%e4%bd%bf%e3%81%a3%e3%81%9fgpu" title="各システムで使ったGPU">各システムで使ったGPU</a>
+  <a href="#%e5%90%84%e3%82%b7%e3%82%b9%e3%83%86%e3%83%a0%e3%81%a7%e4%
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/hermes-local-model-gpu-qualification-2026/">Read More at https://ja.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>ハイブリッドAIエージェントフリートの内部：Hermes、LiteLLM、Tailscale</title><link>https://ja.simeononsecurity.com/articles/hybrid-agentic-ai-fleet-tailscale-litellm-hermes/</link><pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate><guid>https://ja.simeononsecurity.com/articles/hybrid-agentic-ai-fleet-tailscale-litellm-hermes/</guid><description>Hermes、LiteLLM、Tailscale Aperture、Pearlマイニングを使った、検証済みのオンデマンド型ローカルAIフリートとT0〜T4の制御プレーンを紹介します。</description><content:encoded><![CDATA[
+        
+            <img src="https://ja.simeononsecurity.com/img/cover/hybrid-agentic-ai-fleet-tailscale-litellm-hermes.webp">
+            
+        
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/hybrid-agentic-ai-fleet-tailscale-litellm-hermes/">Read the full article at https://ja.simeononsecurity.com/</a>
+
+        <p><strong>リクエスト単位でローカルGPUを割り当てるフリートを展開し、ハイブリッド制御プレーンを設計しました。</strong> 検証済みの経路はLiteLLMから始まり、モデルグループを選択し、一度に1台のGPUへローカルモデルをロードします。Hermesの階層ポリシーは提案段階です。Tailscale Apertureの設定成果物は次の統合テストに向けて準備済みです。どちらも単一のエンドツーエンド経路の一部としては検証されていません。</p>
+<p>アイドル状態のカードはPearlをマイニングします。AIリクエストは貸し出されたカードだけでマイニングを一時停止し、リクエストに応答し、モデルをアンロードしてカードをマイナーに戻します。</p>
+<h2 id="要点">
+  <a href="#%e8%a6%81%e7%82%b9" title="要点">要点</a>
+  <a href="#%e8%a6%81%e7%82%b9" class="h-anchor" aria-hidden="true" title="要点">#</a>
+</h2>
+<ul>
+<li><strong>T0〜T2は高コストまたは難度の高い作業を担当します。</strong> これらの経路では、ホスト型フロンティアモデルと順序付けされたフォールバックチェーンを優先します。</li>
+<li><strong>T3は大規模なローカル作業を担当します。</strong> 計画、コーディング、レビュー、ビジョンを4B〜12Bモデルに割り当てます。</li>
+<li><strong>T4は頻度の高いローカル作業を担当します。</strong> 小型モデルがルーティング、分類、抽出、埋め込み、範囲を限定したコードタスクを処理します。</li>
+<li><strong>各GPUは独立したリソースです。</strong> 1枚のカードがAIを処理し、ほかのカードはマイニングを続けます。</li>
+<li><strong>ローカルモデルはアイドル時にアンロードされます。</strong> リクエスト時間帯の間、モデルがGPUメモリを占有しません。</li>
+<li><strong>すべてのゲートウェイが同じ論理カタログを公開します。</strong> 共有エイリアスは適格なシステムへ作業を分散します。ノード接頭辞付きエイリアスは必要に応じて配置先を固定します。</li>
+<li><strong>実験用ブローカーは本番に入りませんでした。</strong> Canaryはリクエストを処理しましたが、正常停止テストに失敗しました。LiteLLMは検証済みのリクエスト�
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/hybrid-agentic-ai-fleet-tailscale-litellm-hermes/">Read More at https://ja.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>1Password SSH AgentとCLI: AIエージェント向け読み取り専用アクセス</title><link>https://ja.simeononsecurity.com/articles/1password-cli-ssh-keys-mcp-agent-administration/</link><pubDate>Sun, 11 Oct 2026 00:00:00 +0000</pubDate><guid>https://ja.simeononsecurity.com/articles/1password-cli-ssh-keys-mcp-agent-administration/</guid><description>1Password CLI、SSH Agent、MCPを使用して、読み取り専用のSSHワークフローを設計します。ライブテストの前に、合成コマンド、権限の制限、人間の承認を使用します。</description><content:encoded><![CDATA[
+        
+            <img src="https://ja.simeononsecurity.com/img/cover/1password-cli-ssh-keys-mcp-agent-administration.webp">
+            
+        
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/1password-cli-ssh-keys-mcp-agent-administration/">Read the full article at https://ja.simeononsecurity.com/</a>
+
+        <p><strong>コマンドラインエージェントには、すべての認証情報のコピーではなく、有用なアクセス権限が必要です。</strong> このガイドでは、1Password CLI、1Password SSH Agent、Bitbucket Git アクセス、および Model Context Protocol (MCP) 向けの限定された設計を提示します。最初のワークフローでは、合成名、読み取り専用アクション、および SSH 境界での人間による承認を使用します。</p>
+<p>重要な区別は単純です。<strong>対話型 SSH は、1Password SSH Agent を通じた同意を使用します。無人自動化には、独立したアイデンティティ、狭いアクセス権限、および異なる鍵のライフサイクルが必要です。</strong> MCP 接続を、どちらかのワークフローを実行するための許可として扱わないでください。</p>
+<h2 id="要点">
+  <a href="#%e8%a6%81%e7%82%b9" title="要点">要点</a>
+  <a href="#%e8%a6%81%e7%82%b9" class="h-anchor" aria-hidden="true" title="要点">#</a>
+</h2>
+<ul>
+<li><strong>秘密鍵の保護:</strong> 1Password SSH Agent は、秘密鍵を 1Password アプリ内に保持したまま SSH 認証を実行します。</li>
+<li><strong>公開鍵の処理:</strong> Bitbucket またはリモートアカウントには公開鍵のみを公開します。秘密鍵の半分は SSH Key アイテム内に保持します。</li>
+<li><strong>対話型同意:</strong> SSH Agent が鍵を使用する前に、人がクライアントまたはターミナルセッションを承認します。</li>
+<li><strong>無人分離:</strong> スケジュールされたジョブには、専用のサービスアカウントと狭い Vault スコープが必要です。対話型 SSH Agent の承認はこのニーズを満たしません。</li>
+<li><strong>MCP の境界:</strong> MCP はエージェントをツールやリソースに接続します。クライアント、サーバー、オペレーティングシステム、および 1Password ポリシーが引き続きアクセスを制御します。</li>
+</ul>
+<h2 id="開始前">
+  <a href="#%e9%96%8b%e5%a7%8b%e5%89%8d" title="開始前">開始前</a>
+  <a href="#%e9%96%8b%e5%a7%8b%e5%89%8d" class="h-anchor" aria-hidden="true" title="開始前">#</a>
+</h2>
+<p><strong>前提条件:</strong> 1Password 8 と 1Password CLI 2.20.0 以降をインストールしてください。サポートされている 1Password アカウ�
+
+        <br>
+        <a href="https://ja.simeononsecurity.com/articles/1password-cli-ssh-keys-mcp-agent-administration/">Read More at https://ja.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item></channel></rss>
