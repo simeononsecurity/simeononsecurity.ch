@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>TLS on simeononsecurity</title><image><url>https://it.simeononsecurity.com/img/banner.webp</url><title>TLS on simeononsecurity</title><link>https://it.simeononsecurity.com/tags/tls/</link></image><link>https://it.simeononsecurity.com/tags/tls/</link><description>Recent content in TLS on simeononsecurity</description><generator>1337 H4X0R RSS GENERATOR</generator><language>it</language><lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://it.simeononsecurity.com/tags/tls/index.xml" rel="self" type="application/rss+xml"/><item><title>Cosa succederebbe se RSA venisse violato oggi?</title><link>https://it.simeononsecurity.com/articles/what-if-rsa-were-broken-today/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><category>
+"Crittografia"
+, "Risposta agli incidenti"</category><guid>https://it.simeononsecurity.com/articles/what-if-rsa-were-broken-today/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+Scopri cosa esporrebbe una violazione pratica di RSA, quali sessioni TLS manterrebbero la riservatezza e come ripristinare certificati, token e sistemi di firma.</description><enclosure url="https://it.simeononsecurity.com/img/cover/what-if-rsa-were-broken-today.webp" length="55404" type="image/webp"/></item><item><title>Come proteggere l’ambiente Docker e Kubernetes</title><link>https://it.simeononsecurity.com/articles/how-to-secure-your-docker-and-kubernetes-environment/</link><pubDate>Tue, 04 Apr 2023 00:00:00 +0000</pubDate><category>
+"Docker"
+, "Kubernetes"
+, "Sicurezza"
+, "Contenitori"
+, "Sicurezza di rete"
+, "RBAC"
+, "Server API"
+, "Vulnerabilità"
+, "Monitoraggio"
+, "Registrazione"
+, "Firewall"
+, "TLS"
+, "Anchore"
+, "Clair"
+, "Aqua Security"
+, "ELK Stack"
+, "Splunk"
+, "Prometheus"
+, "Sicurezza informatica"
+, "Migliori pratiche"</category><guid>https://it.simeononsecurity.com/articles/how-to-secure-your-docker-and-kubernetes-environment/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+Imparare le migliori pratiche per proteggere l'ambiente Docker e Kubernetes, tra cui l'uso di immagini ufficiali, la limitazione dei permessi e l'implementazione della sicurezza di rete.</description><enclosure url="https://it.simeononsecurity.com/img/cover/A_cartoon_docker_container_and_a_cartoon_kubernetes_pod.webp" length="126938" type="image/webp"/></item></channel></rss>
