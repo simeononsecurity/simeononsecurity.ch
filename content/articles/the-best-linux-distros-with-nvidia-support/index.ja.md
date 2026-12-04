@@ -30,7 +30,7 @@ ______
 
 {{< youtube id="aCI5LzHPKn0" >}}
 
-[**Fedora**](https://getfedora.org/)は、**NVIDIAグラフィックスカードのサポートを優先するもう一つのLinuxディストロです**。RPM Fusionリポジトリを通じてNVIDIA GPUとのシームレスな統合を提供し、最新のNVIDIAドライバを簡単にインストールすることができます。また、Fedoraは、NVIDIAドライバのインストールを簡素化し、グラフィックスカードの全体的なパフォーマンスを最適化する、**"Negativo17"**というオープンソースのツールも提供しています。最先端技術へのコミットメントにより、Fedoraは、あなたのNVIDIA GPUがLinuxプラットフォーム上でスムーズに機能することを保証します。
+[**Fedora**](https://getfedora.org/)は、**NVIDIAグラフィックスカードのサポートを優先するもう一つのLinuxディストロです**。RPM Fusionリポジトリを通じてNVIDIA GPUとのシームレスな統合を提供し、最新のNVIDIAドライバを簡単にインストールすることができます。また、Fedoraは、NVIDIAドライバのインストールを簡素化し、グラフィックスカードの全体的なパフォーマンスを最適化する、"**Negativo17**"というオープンソースのツールも提供しています。最先端技術へのコミットメントにより、Fedoraは、あなたのNVIDIA GPUがLinuxプラットフォーム上でスムーズに機能することを保証します。
 
 Fedoraをダウンロードする： [https://getfedora.org/](https://getfedora.org/)
 
@@ -60,7 +60,7 @@ ______
 
 {{< youtube id="wpF0WsVswp4" >}}
 
-[**OpenSUSE**](https://www.opensuse.org/)は、NVIDIAグラフィックスカードに優れたサポートを提供する、安定性と信頼性の高いLinuxディストロです。NVIDIAドライバの**"One-Click Install "**オプションを提供しており、ユーザーは必要なドライバを簡単にインストールし、GPUパフォーマンスを最適化することができるようになります。また、OpenSUSEは、包括的なドキュメントと強力なコミュニティ・サポート・システムを提供しており、ユーザーが遭遇する可能性のあるNVIDIA関連の問題に対するサポートを容易に見つけることができます。
+[**OpenSUSE**](https://www.opensuse.org/)は、NVIDIAグラフィックスカードに優れたサポートを提供する、安定性と信頼性の高いLinuxディストロです。NVIDIAドライバの"**One-Click Install**"オプションを提供しており、ユーザーは必要なドライバを簡単にインストールし、GPUパフォーマンスを最適化することができるようになります。また、OpenSUSEは、包括的なドキュメントと強力なコミュニティ・サポート・システムを提供しており、ユーザーが遭遇する可能性のあるNVIDIA関連の問題に対するサポートを容易に見つけることができます。
 
 OpenSUSEをダウンロードする： [https://www.opensuse.org/](https://www.opensuse.org/)
 

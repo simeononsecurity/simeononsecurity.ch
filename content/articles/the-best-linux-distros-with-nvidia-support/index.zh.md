@@ -30,7 +30,7 @@ ______
 
 {{< youtube id="aCI5LzHPKn0" >}}
 
-[**Fedora**](https://getfedora.org/)是另一款优先支持**英伟达™（NVIDIA®）显卡**的 Linux 发行版。它通过 RPM Fusion 存储库与英伟达™（NVIDIA®）GPU 无缝集成，让您可以轻松安装最新的英伟达™（NVIDIA®）驱动程序。Fedora 还提供了一个名为**"Negativo17"**的开源工具，可简化英伟达驱动程序的安装并优化显卡的整体性能。凭借对尖端技术的承诺，Fedora 可确保您的英伟达™（NVIDIA®）GPU 在 Linux 平台上顺利运行。
+[**Fedora**](https://getfedora.org/)是另一款优先支持**英伟达™（NVIDIA®）显卡**的 Linux 发行版。它通过 RPM Fusion 存储库与英伟达™（NVIDIA®）GPU 无缝集成，让您可以轻松安装最新的英伟达™（NVIDIA®）驱动程序。Fedora 还提供了一个名为"**Negativo17**"的开源工具，可简化英伟达驱动程序的安装并优化显卡的整体性能。凭借对尖端技术的承诺，Fedora 可确保您的英伟达™（NVIDIA®）GPU 在 Linux 平台上顺利运行。
 
 下载 Fedora： [https://getfedora.org/](https://getfedora.org/)
 
@@ -60,7 +60,7 @@ ______
 
 {{< youtube id="wpF0WsVswp4" >}}
 
-[**OpenSUSE**](https://www.opensuse.org/)是一款稳定可靠的 Linux 发行版，可为英伟达™（NVIDIA®）显卡提供出色的支持。它为英伟达™（NVIDIA®）驱动程序提供了**"一键安装 "**选项，允许用户轻松安装必要的驱动程序并优化 GPU 性能。OpenSUSE 还提供全面的文档和强大的社区支持系统，确保用户在遇到任何英伟达相关问题时都能轻松找到帮助。
+[**OpenSUSE**](https://www.opensuse.org/)是一款稳定可靠的 Linux 发行版，可为英伟达™（NVIDIA®）显卡提供出色的支持。它为英伟达™（NVIDIA®）驱动程序提供了"**一键安装**"选项，允许用户轻松安装必要的驱动程序并优化 GPU 性能。OpenSUSE 还提供全面的文档和强大的社区支持系统，确保用户在遇到任何英伟达相关问题时都能轻松找到帮助。
 
 下载 OpenSUSE： [https://www.opensuse.org/](https://www.opensuse.org/)
 
