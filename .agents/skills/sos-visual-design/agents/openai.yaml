@@ -1,4 +1,0 @@
-interface:
-  display_name: "SimeonOnSecurity Visual Design"
-  short_description: "Apply site colors, type, logo and contrast rules"
-  default_prompt: "Use $sos-visual-design to select colors and type for this SimeonOnSecurity asset."
