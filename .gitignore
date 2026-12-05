@@ -37,6 +37,9 @@ __pycache__/
 # PlatformIO MCP server workspace (audit logs, command history, local state)
 .pio-mcp-workspace/
 
+# OpenCode local project context (agent state, sessions, caches)
+.opencode/
+
 # Other files and folders
 /reports/
 # Local course review records are validation output, not Hugo data.
