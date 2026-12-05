@@ -26,15 +26,23 @@ A UniFi gateway exposes three surfaces worth checking: the **SSH management port
 
 ## Check 1: SSH key exchange
 
-Enable SSH on the console under **Settings > Control Plane > Console**. Then point an SSH client at the gateway. The verbose handshake prints the server's key exchange list before authentication.
+Enable SSH on the console under **Settings > Control Plane > Console**. Then point an SSH client at the gateway. The verbose handshake prints the server's key exchange list before authentication. *These commands read state and change nothing. Disable SSH after the audit if you enabled the service only for this check.*
 
 ```bash
 ssh -vv -o BatchMode=yes -o ConnectTimeout=5 root@GATEWAY-IP exit 2>&1 | grep "KEX algorithms"
 ```
 
+Windows PowerShell uses the same client with a different filter:
+
+```powershell
+ssh -vv -o BatchMode=yes -o ConnectTimeout=5 root@GATEWAY-IP exit 2>&1 | Select-String "KEX algorithms"
+```
+
+The output carries one `KEX algorithms` line for your client and one for the gateway. **Read the gateway line.** A client line without the hybrid groups describes your workstation, not the gateway.
+
 The **`BatchMode=yes`** flag stops the password prompt. A failed login still completes algorithm negotiation, so the command works without a key on the gateway.
 
-A passing result lists **`mlkem768x25519-sha256`** or **`sntrup761x25519-sha512`**. Both names indicate a hybrid post-quantum key exchange.
+A passing result lists **`mlkem768x25519-sha256`** or **`sntrup761x25519-sha512`**. Both names indicate a hybrid post-quantum key exchange. Record the server build with **`ssh -V`** on the gateway. Current builds such as OpenSSH 10.0 ship the hybrid groups.
 
 ```text
 debug1: kex: server->client cipher: chacha20-poly1305@openssh.com MAC: <implicit> compression: none
@@ -105,7 +113,9 @@ Manual WireGuard client connections do support a PSK. A UniFi Gateway accepts a 
 
 ## What a pass does not cover
 
-**Key exchange is one job.** Hybrid ML-KEM protects session confidentiality. The certificate chain still uses RSA or ECDSA, and a future quantum attacker would forge those signatures. Plan a separate migration for certificates, firmware validation, and hardware roots of trust. The NSA guidance calls out firmware signatures as a long-lived exposure.
+**Key exchange is one job.** Hybrid ML-KEM protects session confidentiality. The certificate chain still uses RSA or ECDSA, and a future quantum attacker would forge those signatures. Post-quantum certificate chains are not in general use, so this gap stays open across the industry. Plan a separate migration for certificates, firmware validation, and hardware roots of trust. The NSA guidance calls out firmware signatures as a long-lived exposure.
+
+**Tunnel payloads often carry a second encryption layer.** HTTPS, SSH, and TLS-based applications re-encrypt traffic inside WireGuard. The exposure sits in cleartext protocols on the tunnel, such as unencrypted file shares or HTTP admin pages.
 
 **The checks cover the management plane.** SSH and HTTPS protect admin access. Site-to-site traffic needs its own inspection, which is why the WireGuard check belongs in the same pass.
 
@@ -114,11 +124,12 @@ Manual WireGuard client connections do support a PSK. A UniFi Gateway accepts a 
 ## Do this next
 
 1. **Record a baseline.** Save the three command outputs with the gateway model, UniFi OS version, and date.
-2. **Update the gateway.** Install the current UniFi OS release before buying replacement hardware.
-3. **Update admin clients.** Move SSH access to PuTTY 0.83 or newer, OpenSSH 10.0 or newer, or a current Linux distribution.
-4. **Add PSKs to manual tunnels.** Set the same key on both WireGuard peers and confirm the `preshared key` line appears.
-5. **Track the Site Magic gap.** Open a request with Ubiquiti and record the missing PSK option in your risk register.
-6. **Recheck on a schedule.** Run the three commands after every firmware change and at least once a quarter.
+2. **Update the gateway.** Install the current UniFi OS release before buying replacement hardware. Some older releases fail the SSH check.
+3. **Disable SSH when finished.** Turn the service off if you enabled it only for this audit.
+4. **Update admin clients.** Move SSH access to PuTTY 0.83 or newer, OpenSSH 10.0 or newer, or a current Linux distribution.
+5. **Add PSKs to manual tunnels.** Set the same key on both WireGuard peers and confirm the `preshared key` line appears.
+6. **Track the Site Magic gap.** Open a request with Ubiquiti and record the missing PSK option in your risk register.
+7. **Recheck on a schedule.** Run the three commands after every firmware change and at least once a quarter.
 
 The gateway either negotiates a hybrid group or it does not. The commands give a direct answer, and the answer fits in a change record.
 
