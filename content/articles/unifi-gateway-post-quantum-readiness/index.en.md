@@ -1,7 +1,7 @@
 ---
 title: "Check Your UniFi Gateway for Post-Quantum Readiness"
 date: 2026-12-04
-lastmod: 2026-12-04
+lastmod: 2026-12-05
 toc: true
 draft: false
 description: "Check SSH, TLS 1.3, and WireGuard on a UniFi gateway for post-quantum readiness and fix what fails."
@@ -22,7 +22,7 @@ A UniFi gateway exposes three surfaces worth checking: the **SSH management port
 
 **Post-quantum cryptography (PQC)** replaces public-key math a large quantum computer would break. **ML-KEM** is the NIST standard for key encapsulation. A **hybrid** handshake combines ML-KEM with a classical algorithm such as X25519. An attacker must break both halves to recover the session key. The classical half still blocks conventional attacks.
 
-**Record now, decrypt later** describes the near-term risk. An adversary stores encrypted traffic today and waits for hardware. Key exchange is the first target. Symmetric ciphers such as **AES-256** lose less margin to Grover's algorithm, so the handshake carries most of the urgency.
+**Record now, decrypt later** describes the near-term risk. An adversary stores encrypted traffic today and waits for hardware. Key exchange is the first target. Symmetric ciphers such as **AES-256** lose less margin to Grover's algorithm, so the handshake carries most of the urgency. The hardware model behind the threat is covered in [the quantum computing overview](/articles/the-future-of-quantum-computing-in-cybersecurity/).
 
 ## Check 1: SSH key exchange
 
@@ -113,7 +113,7 @@ Manual WireGuard client connections do support a PSK. A UniFi Gateway accepts a 
 
 ## What a pass does not cover
 
-**Key exchange is one job.** Hybrid ML-KEM protects session confidentiality. The certificate chain still uses RSA or ECDSA, and a future quantum attacker would forge those signatures. Post-quantum certificate chains are not in general use, so this gap stays open across the industry. Plan a separate migration for certificates, firmware validation, and hardware roots of trust. The NSA guidance calls out firmware signatures as a long-lived exposure.
+**Key exchange is one job.** Hybrid ML-KEM protects session confidentiality. The certificate chain still uses RSA or ECDSA, and a future quantum attacker would forge those signatures. Post-quantum certificate chains are not in general use, so this gap stays open across the industry. The [post-quantum migration guide](/articles/post-quantum-cryptography-rsa-migration/) covers FIPS 203, FIPS 140-3 validation, and certificate migration. Plan a separate migration for certificates, firmware validation, and hardware roots of trust. The NSA guidance calls out firmware signatures as a long-lived exposure.
 
 **Tunnel payloads often carry a second encryption layer.** HTTPS, SSH, and TLS-based applications re-encrypt traffic inside WireGuard. The exposure sits in cleartext protocols on the tunnel, such as unencrypted file shares or HTTP admin pages.
 
