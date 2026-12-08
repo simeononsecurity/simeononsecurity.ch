@@ -1,6 +1,7 @@
 ---
 title: "CompTIA SecAI+ (CY0-001): protegir els sistemes d'IA"
 date: 2025-01-01
+lastmod: 2026-12-08
 toc: true
 draft: false
 description: "Domineu la protecció dels sistemes d'IA per a l'examen CompTIA SecAI+ CY0-001. Apreneu marcs de modelització d'amenaces d'IA, controls de model i de passarel·la, controls d'accés, protecció de dades, monitoratge i auditoria, i defenses contra atacs adversaris com la injecció de prompts i l'enverinament de models."

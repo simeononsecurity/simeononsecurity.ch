@@ -1,7 +1,7 @@
 ---
 title: "Lição 1: Hermes Agent para segurança e automação: perfis, skills e bots explicados"
 date: 2026-10-21
-lastmod: 2026-10-21
+lastmod: 2026-12-08
 toc: true
 draft: false
 description: "Entenda o Hermes Agent e suas partes, perfis, skills, memória, bots, o gateway e o quadro kanban, e aprenda quando o modelo persistente supera um agente de codificação CLI por projeto."

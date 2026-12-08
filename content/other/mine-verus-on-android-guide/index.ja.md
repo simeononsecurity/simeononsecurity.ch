@@ -1,6 +1,7 @@
 ---
 title: "AndroidでVerusをマイニング: スマートフォン採掘のやさしいガイド"
 date: 2023-11-16
+lastmod: 2026-12-08
 toc: true
 draft: false
 description: "ステップバイステップのガイドで、Android端末を使ってVerusCoinを効率よくマイニングする方法を学びましょう。"

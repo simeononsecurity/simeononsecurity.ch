@@ -1,6 +1,7 @@
 ---
 title: "CompTIA SecAI+ (CY0-001)"
 date: 2025-01-01
+lastmod: 2026-12-08
 toc: true
 draft: false
 description: "Stăpâniți conceptele de bază ale IA pentru examenul CompTIA SecAI+ CY0-001. Învățați învățarea automată, învățarea profundă, transformerele, modelele de limbaj, ingineria prompturilor, optimizarea modelelor, securitatea datelor, RAG și ciclul de viață securizat al IA."

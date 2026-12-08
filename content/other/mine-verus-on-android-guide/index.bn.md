@@ -1,6 +1,7 @@
 ---
 title: "Android-এ Verus মাইনিং: স্মার্টফোন মাইনিংয়ের সহজ নির্দেশিকা"
 date: 2023-11-16
+lastmod: 2026-12-08
 toc: true
 draft: false
 description: "ধাপে ধাপে নির্দেশিকা অনুসরণ করে আপনার Android ডিভাইসে কীভাবে দক্ষভাবে VerusCoin মাইন করবেন তা জানুন।"

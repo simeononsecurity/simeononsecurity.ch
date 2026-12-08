@@ -1,6 +1,7 @@
 ---
 title: "Android 'ਤੇ Verus ਮਾਈਨਿੰਗ: ਸਮਾਰਟਫ਼ੋਨ ਮਾਈਨਿੰਗ ਦੀ ਆਸਾਨ ਗਾਈਡ"
 date: 2023-11-16
+lastmod: 2026-12-08
 toc: true
 draft: false
 description: "ਕਦਮ-ਦਰ-ਕਦਮ ਗਾਈਡ ਨਾਲ ਜਾਣੋ ਕਿ ਆਪਣੇ Android ਡਿਵਾਈਸ 'ਤੇ VerusCoin ਕੁਸ਼ਲਤਾ ਨਾਲ ਕਿਵੇਂ ਮਾਈਨ ਕਰਨਾ ਹੈ।"

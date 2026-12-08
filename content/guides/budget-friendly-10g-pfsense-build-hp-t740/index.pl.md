@@ -1,6 +1,7 @@
 ---
 title: "Niedrogi zestaw pfSense 10g z HP t740 do..."
 date: 2023-11-21
+lastmod: 2026-12-08
 toc: true
 draft: false
 description: "Poznaj sposób na łatwe zbudowanie routera i firewalla pfSense obsługującego 10 gigabitów w rozsądnej cenie z HP t740, zapewniając wysoką wydajność sieci."

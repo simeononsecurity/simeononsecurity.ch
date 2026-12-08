@@ -1,7 +1,7 @@
 ---
 title: "レッスン2: Ollama vs vLLM vs llama.cpp vs Strata: 2026年にローカル推論バックエンドを選ぶ"
 date: 2026-10-21
-lastmod: 2026-10-21
+lastmod: 2026-12-08
 toc: true
 draft: false
 description: "OpenAI互換ブローカーの背後にある推論バックエンドとして、Ollama、vLLM、llama.cpp、Strataを比較します。読み込みライフサイクル、ヘルスチェック、マルチGPU、そして2026年向けの判断表を扱います。"

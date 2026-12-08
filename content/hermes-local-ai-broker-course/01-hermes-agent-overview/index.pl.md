@@ -1,7 +1,7 @@
 ---
 title: "Lekcja 1: Hermes Agent do bezpieczeństwa i automatyzacji: profile, umiejętności i boty wyjaśnione"
 date: 2026-10-21
-lastmod: 2026-10-21
+lastmod: 2026-12-08
 toc: true
 draft: false
 description: "Poznaj Hermes Agent i jego części, takie jak profile, umiejętności, pamięć, boty, brama i tablica kanban, i dowiedz się, kiedy trwały model bije agenta CLI dla pojedynczego projektu."

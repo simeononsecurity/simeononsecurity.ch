@@ -1,6 +1,7 @@
 ---
 title: "CompTIA SecAI+ (CY0-001)"
 date: 2025-01-01
+lastmod: 2026-12-08
 toc: true
 draft: false
 description: "Beheers de basisconcepten van AI voor het CompTIA SecAI+ CY0-001-examen. Leer machine learning, deep learning, transformers, taalmodellen, prompt engineering, modeloptimalisatie, gegevensbeveiliging, RAG en de veilige AI-levenscyclus."

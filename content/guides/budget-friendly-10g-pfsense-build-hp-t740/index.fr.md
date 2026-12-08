@@ -1,6 +1,7 @@
 ---
 title: "Routeur pfSense 10 Gbit à petit budget avec le HP t740 pour..."
 date: 2023-11-21
+lastmod: 2026-12-08
 toc: true
 draft: false
 description: "Découvrez comment monter sans effort un routeur et pare-feu pfSense compatible 10 gigabit à petit budget avec le HP t740, pour des performances réseau élevées adaptées à vos besoins."

@@ -1,6 +1,7 @@
 ---
 title: "Android पर Verus माइन करें: स्मार्टफोन माइनिंग की आसान गाइड"
 date: 2023-11-16
+lastmod: 2026-12-08
 toc: true
 draft: false
 description: "चरण-दर-चरण गाइड की मदद से जानें कि अपने Android डिवाइस पर VerusCoin कुशलता से कैसे माइन करें।"

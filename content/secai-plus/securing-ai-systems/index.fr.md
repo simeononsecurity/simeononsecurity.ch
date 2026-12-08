@@ -1,6 +1,7 @@
 ---
 title: "CompTIA SecAI+ (CY0-001) : sécuriser les systèmes d'IA"
 date: 2025-01-01
+lastmod: 2026-12-08
 toc: true
 draft: false
 description: "Maîtrisez la sécurisation des systèmes d'IA pour l'examen CompTIA SecAI+ CY0-001. Apprenez les cadres de modélisation des menaces liées à l'IA, les contrôles des modèles et des passerelles, les contrôles d'accès, la protection des données, la surveillance et l'audit, ainsi que les défenses contre les attaques adverses comme l'injection d'invites et l'empoisonnement de modèles."

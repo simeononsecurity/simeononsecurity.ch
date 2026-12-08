@@ -1,6 +1,7 @@
 ---
 title: "预算友好的 10g pfSense 方案：采用 HP t740..."
 date: 2023-11-21
+lastmod: 2026-12-08
 toc: true
 draft: false
 description: "了解如何用 HP t740 以低成本搭建支持 10 千兆的 pfSense 路由器和防火墙，满足高性能网络需求。"

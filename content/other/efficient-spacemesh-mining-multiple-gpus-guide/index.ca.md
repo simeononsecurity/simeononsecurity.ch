@@ -233,7 +233,7 @@ done
 #!/bin/bash
 
 # Variables configurables
-desiredSizeGiB=1024 # 1TIB
+desiredSizeGiB=1024 # 1 TiB
 datadir="/root/post/data"
 commitmentAtxId=""
 nodeId=""

@@ -1,6 +1,7 @@
 ---
 title: "CompTIA SecAI+ (CY0-001): AIシステムの保護"
 date: 2025-01-01
+lastmod: 2026-12-08
 toc: true
 draft: false
 description: "CompTIA SecAI+ CY0-001試験に向けてAIシステムの保護を習得します。AI脅威モデリングのフレームワーク、モデルとゲートウェイの制御、アクセス制御、データ保護、監視と監査、プロンプトインジェクションやモデルポイズニングなどの敵対的攻撃への防御を学びます。"

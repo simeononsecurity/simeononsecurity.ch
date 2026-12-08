@@ -6,7 +6,7 @@ toc: true
 draft: false
 description: "Aprenda a otimizar sua mineração de Spacemesh com várias GPUs usando o algoritmo PoST ecológico e a maximizar suas recompensas."
 genre: ["Criptomoeda", "Cadeia de blocos", "Mineração", "Tecnologia", "Descentralizado", "Mineração com GPU", "Prova de espaço e tempo", "Ecológico", "Dicas de criptomoedas", "Ativos digitais"]
-tags: ["Spacemesh", "Mineração", "GPUs", "Prova de espaço e tempo", "Criptomoeda", "Cadeia de blocos", "Ecológico", "Descentralizado", "Algoritmo PoST", "Guia de mineração", "Dicas de criptomoedas", "Recompensas", "Otimização", "Eficiente em energia", "Mineração com GPU", "Ativos digitais", "Tecnologia", "Descentralização", "Prova de espaço", "Mineração de espaço e tempo", "Maximizar a eficiência da mineração", "Criptomoeda ecológica", "Rede Spacemesh", "Configuração de mineração com GPU", "Mineração com várias GPUs", "Mineração descentralizada em cadeia de blocos", "Dicas de mineração de criptomoedas", "Mineração eficiente com GPU", "Algoritmo de prova de espaço e tempo", "Recompensas de criptomoedas"]
+tags: ["Spacemesh", "Mineração", "GPU", "Prova de espaço e tempo", "Criptomoeda", "Cadeia de blocos", "Ecológico", "Descentralizado", "Algoritmo PoST", "Guia de mineração", "Dicas de criptomoedas", "Recompensas", "Otimização", "Eficiente em energia", "Mineração com GPU", "Ativos digitais", "Tecnologia", "Descentralização", "Prova de espaço", "Mineração de espaço e tempo", "Maximizar a eficiência da mineração", "Criptomoeda ecológica", "Rede Spacemesh", "Configuração de mineração com GPU", "Mineração com várias GPUs", "Mineração descentralizada em cadeia de blocos", "Dicas de mineração de criptomoedas", "Mineração eficiente com GPU", "Algoritmo de prova de espaço e tempo", "Recompensas de criptomoedas"]
 cover: "/img/cover/spacemesh-mining-gpus.webp"
 coverAlt: "Uma ilustração em estilo de desenho animado mostrando várias GPUs trabalhando juntas para minerar Spacemesh."
 coverCaption: "Minere com inteligência, minere mais verde!"
@@ -233,7 +233,7 @@ done
 #!/bin/bash
 
 # Variáveis configuráveis
-desiredSizeGiB=1024 # 1TIB
+desiredSizeGiB=1024 # 1 TiB
 datadir="/root/post/data"
 commitmentAtxId=""
 nodeId=""

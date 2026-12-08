@@ -1,6 +1,7 @@
 ---
 title: "CompTIA SecAI+ (CY0-001): zabezpieczanie systemów AI"
 date: 2025-01-01
+lastmod: 2026-12-08
 toc: true
 draft: false
 description: "Opanuj zabezpieczanie systemów AI do egzaminu CompTIA SecAI+ CY0-001. Poznaj frameworki modelowania zagrożeń AI, kontrolę modeli i bram, kontrole dostępu, ochronę danych, monitorowanie i audyt oraz obronę przed atakami przeciwstawnymi, takimi jak wstrzykiwanie promptów i zatruwanie modeli."

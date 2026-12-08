@@ -1,6 +1,7 @@
 ---
 title: "Kopanie Verus na Androidzie: prosty przewodnik po kopaniu na smartfonie"
 date: 2023-11-16
+lastmod: 2026-12-08
 toc: true
 draft: false
 description: "Dowiedz się, jak wydajnie kopać VerusCoin na urządzeniu z Androidem, korzystając z przewodnika krok po kroku."

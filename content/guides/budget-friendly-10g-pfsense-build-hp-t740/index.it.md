@@ -1,6 +1,7 @@
 ---
 title: "Costruzione economica di un pfSense da 10 Gb con l'HP t740 per..."
 date: 2023-11-21
+lastmod: 2026-12-08
 toc: true
 draft: false
 description: "Scopri come costruire senza sforzo un router e firewall pfSense con capacità da 10 gigabit a basso costo usando l'HP t740, per reti ad alte prestazioni adatte alle tue esigenze."

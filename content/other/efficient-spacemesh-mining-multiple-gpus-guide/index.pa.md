@@ -191,7 +191,7 @@ foreach ($gpuIndex in 0..($numGpus - 1)) {
 ਰੇਂਜ 2 fromFile = 512, toFile = 1023                                                                     
 ```   
 
-ਫਿਰ ਤੁਸੀਂ foreach ਲੂਪ ਵਿੱਚ start-process ਕਮਾਂਡ ਲੈ ਸਕਦੇ ਹੋ ਅਤੇ ਇਸਨੂੰ for each ਬਲਾਕ ਵਿੱਚੋਂ ਕੱਟ ਸਕਦੇ ਹੋ, 
+ਫਿਰ ਤੁਸੀਂ foreach ਲੂਪ ਵਿੱਚ start-process ਕਮਾਂਡ ਲੈ ਸਕਦੇ ਹੋ ਅਤੇ ਇਸਨੂੰ foreach ਬਲਾਕ ਵਿੱਚੋਂ ਕੱਟ ਸਕਦੇ ਹੋ, 
 ਲੋੜੀਂਦੀ `provider` ਸੰਖਿਆ ਅਤੇ `fromFile` ਤੇ `toFile` ਮੁੱਲ ਹੱਥੀਂ ਸੈੱਟ ਕਰਕੇ ਵੱਖ-ਵੱਖ ਟਰਮੀਨਲਾਂ ਵਿੱਚ ਹੱਥੀਂ ਪੇਸਟ ਕਰ ਸਕਦੇ ਹੋ।
 ਇਹ ਤੁਹਾਨੂੰ ਨੈੱਟਵਰਕ ਸਟੋਰੇਜ ਦਾ ਲਾਭ ਲੈਂਦਿਆਂ ਕਈ ਸਿਸਟਮਾਂ 'ਤੇ ਇੱਕ ਪਲਾਟ ਪਲਾਟ ਕਰਨ ਦੀ ਵੀ ਸਹੂਲਤ ਦਿੰਦਾ ਹੈ।
 
@@ -233,7 +233,7 @@ done
 #!/bin/bash
 
 # ਕਨਫਿਗਰ ਕਰਨ ਯੋਗ ਵੇਰੀਏਬਲ
-desiredSizeGiB=1024 # 1TIB
+desiredSizeGiB=1024 # 1 TiB
 datadir="/root/post/data"
 commitmentAtxId=""
 nodeId=""

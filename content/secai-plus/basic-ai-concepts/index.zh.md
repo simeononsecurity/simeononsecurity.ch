@@ -1,6 +1,7 @@
 ---
 title: "CompTIA SecAI+ (CY0-001)"
 date: 2025-01-01
+lastmod: 2026-12-08
 toc: true
 draft: false
 description: "为 CompTIA SecAI+ CY0-001 考试掌握基础 AI 概念。学习机器学习、深度学习、Transformer、语言模型、提示工程、模型优化、数据安全、RAG 以及安全 AI 生命周期。"

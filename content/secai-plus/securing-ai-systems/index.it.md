@@ -1,6 +1,7 @@
 ---
 title: "CompTIA SecAI+ (CY0-001): proteggere i sistemi di IA"
 date: 2025-01-01
+lastmod: 2026-12-08
 toc: true
 draft: false
 description: "Padroneggia la protezione dei sistemi di IA per l'esame CompTIA SecAI+ CY0-001. Impara i framework di modellazione delle minacce all'IA, i controlli del modello e del gateway, i controlli di accesso, la protezione dei dati, il monitoraggio e la verifica, e le difese contro attacchi avversariali come l'iniezione di prompt e l'avvelenamento del modello."

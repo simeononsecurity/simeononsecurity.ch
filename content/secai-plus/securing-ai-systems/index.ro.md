@@ -1,6 +1,7 @@
 ---
 title: "CompTIA SecAI+ (CY0-001): Securizarea sistemelor de IA"
 date: 2025-01-01
+lastmod: 2026-12-08
 toc: true
 draft: false
 description: "Stăpâniți securizarea sistemelor de IA pentru examenul CompTIA SecAI+ CY0-001. Învățați cadre de modelare a amenințărilor IA, controale de model și gateway, controale de acces, protecția datelor, monitorizare și audit și apărarea împotriva atacurilor adversariale precum injecția de prompt și otrăvirea modelului."

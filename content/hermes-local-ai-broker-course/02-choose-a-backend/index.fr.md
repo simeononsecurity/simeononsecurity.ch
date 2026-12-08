@@ -1,7 +1,7 @@
 ---
 title: "Leçon 2 : Ollama vs vLLM vs llama.cpp vs Strata : choisir un backend d'inférence local en 2026"
 date: 2026-10-21
-lastmod: 2026-10-21
+lastmod: 2026-12-08
 toc: true
 draft: false
 description: "Comparez Ollama, vLLM, llama.cpp et Strata comme backend d'inférence derrière un courtier compatible OpenAI. Cycle de chargement, contrôles de santé, multi-GPU et un tableau de décision pour 2026."

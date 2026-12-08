@@ -1,7 +1,7 @@
 ---
 title: "Les 1: Hermes Agent voor beveiliging en automatisering: profielen, skills en bots uitgelegd"
 date: 2026-10-21
-lastmod: 2026-10-21
+lastmod: 2026-12-08
 toc: true
 draft: false
 description: "Begrijp Hermes Agent en zijn onderdelen: profielen, skills, geheugen, bots, de gateway en het kanbanbord. Leer wanneer het persistente model beter werkt dan een CLI-codeeragent per project."

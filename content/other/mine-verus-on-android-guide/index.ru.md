@@ -1,6 +1,7 @@
 ---
 title: "Майнинг Verus на Android: простое руководство по добыче на смартфоне"
 date: 2023-11-16
+lastmod: 2026-12-08
 toc: true
 draft: false
 description: "Узнайте, как эффективно майнить VerusCoin на устройстве Android, по пошаговому руководству."

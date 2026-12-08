@@ -1,6 +1,7 @@
 ---
 title: "Compilación de pfSense de 10 Gb Económica con el HP t740 para..."
 date: 2023-11-21
+lastmod: 2026-12-08
 toc: true
 draft: false
 description: "Descubre cómo compilar sin esfuerzo un enrutador y firewall pfSense con capacidad de 10 gigabits y presupuesto ajustado usando el HP t740, para lograr redes de alto rendimiento según tus necesidades."

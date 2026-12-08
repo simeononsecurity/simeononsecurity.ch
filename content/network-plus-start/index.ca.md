@@ -252,10 +252,10 @@ coverCaption: "Impulsa la teva carrera en xarxes"
 - Comprensió dels cables blindats i no blindats, dels cables de ple num i dels de muntant vertical
 - Exploració d'aplicacions de cable: cables rollover i de consola, cables creuats i Power over Ethernet
 - Resolució de problemes habituals de cable: atenuació, interferència, pinout incorrecte, ports defectuosos, circuit obert o curt i més
-- Eines essencials per diagnosticar cables: tenalla de crimpar, eina de punxar, generador de to, comprovador de cables i més
+- Eines essencials per diagnosticar cables: alicates de crimpar, eina de punxar, generador de to, comprovador de cables i més
 
 ### [Eines i comandes de programari de xarxa](/network-plus/network-plus-course-network-software-tools-commands/)
-- Exploració d'eines essencials de programari de xarxa: analitzador de WiFi, analitzador de protocols, provador de velocitat d'amplada de banda i més
+- Exploració d'eines essencials de programari de xarxa: analitzador de Wi-Fi, analitzador de protocols, provador de velocitat d'amplada de banda i més
 - Comprensió d'eines de línia de comandes: ping, ipconfig/ifconfig/ip, nslookup/dig, traceroute/tracert i més
 - Comandes bàsiques de plataformes de xarxa per diagnosticar: show interface, show config, show route i més
 - Consideracions en fer servir eines i comandes de programari de xarxa: revisió de la configuració del dispositiu, taules d'encaminament i més

@@ -1,6 +1,7 @@
 ---
 title: "HP t740で作る低予算の10ギガ対応pfSense構築..."
 date: 2023-11-21
+lastmod: 2026-12-08
 toc: true
 draft: false
 description: "HP t740を使って、低予算で10ギガビット対応のpfSenseルーターとファイアウォールを手軽に構築する方法を学び、ニーズに合った高性能ネットワーキングを実現しましょう。"

@@ -1,6 +1,7 @@
 ---
 title: "Verus auf Android schürfen: Einfache Anleitung zum Mining auf dem Smartphone"
 date: 2023-11-16
+lastmod: 2026-12-08
 toc: true
 draft: false
 description: "Lerne, wie du VerusCoin auf deinem Android-Gerät mit einer Schritt-für-Schritt-Anleitung effizient schürfst."
@@ -108,7 +109,7 @@ Beim Verus-Mining mögen wir normalerweise Packungen hochwertiger Ladekabel von 
 | {{< centerbutton href="https://amzn.to/3RympGb" >}}AC Infinity 120-mm-USB-Lüfter{{< /centerbutton >}}                   | Du willst etwas Kühles, Schickes und Leises? Das ist deine beste Wahl.                                       |
 ______
 
-## Best Practices für das Mining von Verus auf Android
+## Bewährte Verfahren für das Mining von Verus auf Android
 
 - **Nutze eine niedrigere Thread-Anzahl**: **Mining ist CPU-intensiv und erzeugt Wärme**. Um dein Gerät nicht zu beschädigen, **wähle eine niedrigere Anzahl an Threads**. Ohne aktive Kühlung **solltest du nicht mehr als 2 weniger als deine maximalen Kerne wählen**. Überwache die Temperatur deines Geräts während des Minings.
 
@@ -227,7 +228,7 @@ Das erfordert etwas Erfahrung mit der Linux-Kommandozeile und ist nur für fortg
 
 ### Optionale erweiterte ADB-Konfigurationsschritte:
 
-Diese gelten nur für die fortgeschrittensten Nutzer. Wenn du mit ADB (Android-Debugging) nicht vertraut bist, überspringe diesen Schritt.
+Diese gelten nur für die fortgeschrittensten Nutzer. Wenn du mit ADB (Fehlersuche unter Android) nicht vertraut bist, überspringe diesen Schritt.
 
 ```bash
 # Für alle Android-Geräte
@@ -255,7 +256,7 @@ adb uninstall --user 0 com.sec.android.smartfpsadjuster #(FPS Adjuster deinstall
 #adb shell settings put global restricted_device_performance 0,0 #(Achtung Hitze! bessere Leistung, mehr Wärme Standard= 1,0)
 #adb shell settings put global sem_low_heat_mode 0 #(Achtung Hitze! Drosselung deaktivieren)
 
-# Extras
+# Zusätzliches
 ## Animationen deaktivieren
 adb shell settings put global window_animation_scale 0
 adb shell settings put global transition_animation_scale 0

@@ -1,6 +1,7 @@
 ---
 title: "CompTIA SecAI+ (CY0-001): AI-systemen beveiligen"
 date: 2025-01-01
+lastmod: 2026-12-08
 toc: true
 draft: false
 description: "Beheers het beveiligen van AI-systemen voor het CompTIA SecAI+ CY0-001-examen. Leer kaders voor AI-dreigingsmodellering, model- en gatewaycontroles, toegangscontroles, gegevensbescherming, monitoring en auditing, en verdediging tegen adversariële aanvallen zoals promptinjectie en modelvergiftiging."

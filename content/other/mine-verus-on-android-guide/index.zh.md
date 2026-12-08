@@ -1,6 +1,7 @@
 ---
 title: "在 Android 上挖掘 Verus：智能手机挖矿简易指南"
 date: 2023-11-16
+lastmod: 2026-12-08
 toc: true
 draft: false
 description: "通过分步指南，学习如何在 Android 设备上高效挖掘 VerusCoin。"

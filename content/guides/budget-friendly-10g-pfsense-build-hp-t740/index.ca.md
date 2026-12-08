@@ -1,6 +1,7 @@
 ---
 title: "Construcció assequible d'un pfSense de 10g amb l'HP t740 per a..."
 date: 2023-11-21
+lastmod: 2026-12-08
 toc: true
 draft: false
 description: "Descobriu com construir fàcilment un encaminador i tallafocs pfSense de 10 gigabits amb pressupost ajustat gràcies a l'HP t740, per aconseguir una xarxa d'alt rendiment segons les vostres necessitats."

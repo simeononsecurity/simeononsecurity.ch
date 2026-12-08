@@ -1,6 +1,7 @@
 ---
 title: "Minerit Verus pe Android: ghid ușor pentru minerit pe smartphone"
 date: 2023-11-16
+lastmod: 2026-12-08
 toc: true
 draft: false
 description: "Aflați cum să mineriți eficient VerusCoin pe dispozitivul Android folosind un ghid pas cu pas."

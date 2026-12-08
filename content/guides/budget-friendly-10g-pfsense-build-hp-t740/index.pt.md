@@ -1,6 +1,7 @@
 ---
 title: "Montagem pfSense de 10g Econômica com o HP t740 para..."
 date: 2023-11-21
+lastmod: 2026-12-08
 toc: true
 draft: false
 description: "Descubra como montar sem esforço um roteador e firewall pfSense com capacidade de 10 gigabits e orçamento limitado usando o HP t740, garantindo rede de alto desempenho para suas necessidades."

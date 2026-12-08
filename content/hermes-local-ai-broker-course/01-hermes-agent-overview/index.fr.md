@@ -1,7 +1,7 @@
 ---
 title: "Leçon 1 : Hermes Agent pour la sécurité et l'automatisation : profils, compétences et bots expliqués"
 date: 2026-10-21
-lastmod: 2026-10-21
+lastmod: 2026-12-08
 toc: true
 draft: false
 description: "Comprenez Hermes Agent et ses composants (profils, compétences, mémoire, bots, la passerelle et le tableau kanban) et apprenez quand le modèle persistant surpasse un agent de codage CLI par projet."
@@ -187,10 +187,10 @@ model_overrides:
 Ces commandes sont des exemples illustratifs non testés. Remplacez chaque espace réservé et ne collez jamais un hôte, une clé ou un chemin utilisateur réel dans une carte.
 
 ```bash
-hermes kanban create "Research: retrieval corpus sources" \
+hermes kanban create "Recherche : sources du corpus de récupération" \
   --assignee researcher
 
-hermes kanban create "Draft: corpus ingestion guide" \
+hermes kanban create "Rédaction : guide d'ingestion du corpus" \
   --assignee writer \
   --parents <PARENT_TASK_ID>
 ```

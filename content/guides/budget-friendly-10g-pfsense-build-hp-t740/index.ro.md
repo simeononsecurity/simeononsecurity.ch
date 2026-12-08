@@ -1,6 +1,7 @@
 ---
 title: "Construcție pfSense de 10g la buget redus cu HP t740 pentru..."
 date: 2023-11-21
+lastmod: 2026-12-08
 toc: true
 draft: false
 description: "Descoperiți cum să construiți fără efort un router și firewall pfSense capabil de 10 gigabit la buget redus folosind HP t740, asigurând rețelistică de înaltă performanță pentru nevoile dumneavoastră."

@@ -1,7 +1,7 @@
 ---
 title: "第 2 课：Ollama vs vLLM vs llama.cpp vs Strata：2026 年如何选择本地推理后端"
 date: 2026-10-21
-lastmod: 2026-10-21
+lastmod: 2026-12-08
 toc: true
 draft: false
 description: "比较作为 OpenAI 兼容代理服务后端的 Ollama、vLLM、llama.cpp 和 Strata。涵盖模型加载生命周期、健康检查、多 GPU，以及 2026 年的决策表。"

@@ -1,7 +1,7 @@
 ---
 title: "Lliçó 1: Hermes Agent per a seguretat i automatització: perfils, skills i bots explicats"
 date: 2026-10-21
-lastmod: 2026-10-21
+lastmod: 2026-12-08
 toc: true
 draft: false
 description: "Enteneu Hermes Agent i les seves parts, perfils, skills, memòria, bots, la passarel·la i el tauler kanban, i apreneu quan el model persistent supera un agent de codi CLI per projecte."

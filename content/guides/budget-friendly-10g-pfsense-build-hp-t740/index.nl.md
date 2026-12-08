@@ -1,6 +1,7 @@
 ---
 title: "Voordelige 10g pfSense-build met HP t740 voor..."
 date: 2023-11-21
+lastmod: 2026-12-08
 toc: true
 draft: false
 description: "Ontdek hoe u met de HP t740 moeiteloos een pfSense-router en firewall met 10 gigabit bouwt voor een laag budget, met hoogwaardige netwerkprestaties voor uw behoeften."

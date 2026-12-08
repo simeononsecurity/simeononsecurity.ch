@@ -1,7 +1,7 @@
 ---
 title: "Lecția 1: Hermes Agent pentru securitate și automatizare: profiluri, skilluri și boți explicați"
 date: 2026-10-21
-lastmod: 2026-10-21
+lastmod: 2026-12-08
 toc: true
 draft: false
 description: "Înțelegeți Hermes Agent și componentele sale: profiluri, skilluri, memorie, boți, gateway-ul și board-ul kanban. Aflați când modelul persistent depășește un agent CLI de codare per proiect."

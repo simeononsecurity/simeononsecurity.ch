@@ -1,6 +1,7 @@
 ---
 title: "Minare Verus su Android: guida semplice al mining da smartphone"
 date: 2023-11-16
+lastmod: 2026-12-08
 toc: true
 draft: false
 description: "Scopri come minare VerusCoin in modo efficiente sul tuo dispositivo Android con una guida passo dopo passo."

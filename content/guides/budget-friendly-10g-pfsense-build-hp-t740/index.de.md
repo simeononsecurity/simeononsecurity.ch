@@ -1,6 +1,7 @@
 ---
 title: "Budgetfreundlicher 10-Gbit-pfSense-Build mit dem HP t740 für..."
 date: 2023-11-21
+lastmod: 2026-12-08
 toc: true
 draft: false
 description: "Erfahre, wie du mit dem HP t740 mühelos einen 10-Gigabit-fähigen pfSense-Router und eine Firewall zu geringen Kosten baust und so Hochleistungsnetzwerke für deine Anforderungen sicherst."

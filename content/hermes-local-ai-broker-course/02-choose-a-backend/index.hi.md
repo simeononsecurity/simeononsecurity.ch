@@ -1,7 +1,7 @@
 ---
 title: "पाठ 2: Ollama बनाम vLLM बनाम llama.cpp बनाम Strata: 2026 में स्थानीय इन्फ़रेंस बैकएंड चुनना"
 date: 2026-10-21
-lastmod: 2026-10-21
+lastmod: 2026-12-08
 toc: true
 draft: false
 description: "OpenAI-संगत ब्रोकर के पीछे इन्फ़रेंस बैकएंड के रूप में Ollama, vLLM, llama.cpp और Strata की तुलना करें। लोड जीवनचक्र, स्वास्थ्य जांच, मल्टी-GPU, और 2026 के लिए निर्णय तालिका।"

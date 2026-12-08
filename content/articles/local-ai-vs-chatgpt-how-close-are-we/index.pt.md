@@ -82,8 +82,8 @@ Bytes de KV por token com atenção completa:
 16 camadas × 4 cabeças KV × 256 dimensões × 2 (K e V) × 2 bytes
 = 65.536 bytes
 
-8.192 tokens  = 0,5 GiB
-32.768 tokens = 2,0 GiB
+8.192 tokens de contexto  = 0,5 GiB
+32.768 tokens de contexto = 2,0 GiB
 ```
 
 Este **componente de cache calculado** assume chaves e valores de 16 bits para uma sequência. Ele exclui estado de atenção linear, buffers do runtime, sobrecarga do alocador e componentes opcionais de visão ou decodificação especulativa. Essas alocações ainda precisam de reserva.

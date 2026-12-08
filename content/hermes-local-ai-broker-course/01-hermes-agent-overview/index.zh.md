@@ -1,7 +1,7 @@
 ---
 title: "第 1 课：面向安全与自动化的 Hermes Agent：配置文件、技能和机器人详解"
 date: 2026-10-21
-lastmod: 2026-10-21
+lastmod: 2026-12-08
 toc: true
 draft: false
 description: "了解 Hermes Agent 及其各部分：配置文件、技能、记忆、机器人、网关和看板，并了解持久化模式何时优于按项目的 CLI 编码代理。"

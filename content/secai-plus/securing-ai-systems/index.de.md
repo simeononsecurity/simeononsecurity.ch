@@ -1,11 +1,12 @@
 ---
 title: "CompTIA SecAI+ (CY0-001): KI-Systeme absichern"
 date: 2025-01-01
+lastmod: 2026-12-08
 toc: true
 draft: false
-description: "Meistere das Absichern von KI-Systemen für die Prüfung CompTIA SecAI+ CY0-001. Lerne Bedrohungsmodellierungs-Rahmenwerke für KI, Modell- und Gateway-Kontrollen, Zugriffskontrollen, Datenschutz, Überwachung und Auditing sowie Abwehr gegen gegnerische Angriffe wie Prompt-Injection und Modellvergiftung."
+description: "Meistere das Absichern von KI-Systemen für die Prüfung CompTIA SecAI+ CY0-001. Lerne Bedrohungsmodellierungs-Rahmenwerke für KI, Modell- und Gateway-Kontrollen, Zugriffskontrollen, Datenschutz, Überwachung und Auditierung sowie Abwehr gegen gegnerische Angriffe wie Prompt-Injection und Modellvergiftung."
 genre: ["CompTIA SecAI+ Kurs", "KI-Systeme absichern", "Gegnerisches maschinelles Lernen", "LLM-Sicherheit", "KI-Bedrohungen", "MITRE ATLAS", "OWASP", "KI-Sicherheit", "CY0-001", "Cybersicherheit"]
-tags: ["CompTIA SecAI+", "CY0-001", "OWASP LLM Top 10", "OWASP ML Security Top 10", "MITRE ATLAS", "MIT AI Risk Repository", "Prompt-Injection", "Jailbreaking", "Modellvergiftung", "Datenvergiftung", "Backdoor-Angriff", "Trojaner-Angriff", "Modellinversion", "Modell Diebstahl", "Membership-Inferenz", "Modellverzerrung", "Transfer-Learning-Angriff", "Angriff auf die Ausgabeintegrität", "unsichere Ausgabeverarbeitung", "übermäßige Handlungsvollmacht", "Übervertrauen", "Modell-Leitplanken", "Prompt-Firewall", "KI-Lieferkette", "geringste Rechte"]
+tags: ["CompTIA SecAI+", "CY0-001", "OWASP LLM Top 10", "OWASP ML Security Top 10", "MITRE ATLAS", "MIT AI Risk Repository", "Prompt-Injection", "Jailbreaking", "Modellvergiftung", "Datenvergiftung", "Backdoor-Angriff", "Trojaner-Angriff", "Modellinversion", "Modelldiebstahl", "Membership-Inferenz", "Modellverzerrung", "Transfer-Learning-Angriff", "Angriff auf die Ausgabeintegrität", "unsichere Ausgabeverarbeitung", "übermäßige Handlungsvollmacht", "Übervertrauen", "Modell-Leitplanken", "Prompt-Firewall", "KI-Lieferkette", "geringste Rechte"]
 cover: "/img/cover/comptia-secai-plus-securing-ai-systems.webp"
 coverAlt: "Eine Illustration eines sicheren KI-Systems mit Schutzschichten um ein KI-Modell, mit visuellen Elementen wie Verschlüsselung, Zugriffskontrolle und Überwachungssystemen vor dunklem Hintergrund."
 coverCaption: "Verteidige KI-Systeme gegen gegnerische Angriffe für die Prüfung CY0-001"
@@ -24,7 +25,7 @@ KI-Risiken erfindest du nicht neu. Du ordnest deine Abwehr veröffentlichten Rah
 | Ressource | Was sie bietet |
 |----------|------------------|
 | **OWASP LLM Top 10** | Die kritischsten Sicherheitsrisiken für LLM-Anwendungen, etwa Prompt-Injection und unsichere Ausgabeverarbeitung |
-| **OWASP ML Security Top 10** | Die größten Risiken für Systeme des maschinellen Lernens, etwa Datenvergiftung und Modell Diebstahl |
+| **OWASP ML Security Top 10** | Die größten Risiken für Systeme des maschinellen Lernens, etwa Datenvergiftung und Modelldiebstahl |
 | **MITRE ATLAS** | Reale gegnerische Taktiken und Techniken gegen KI-Systeme |
 | **MIT AI Risk Repository** | Ein großer, durchsuchbarer Katalog dokumentierter KI-Risiken und Schäden |
 | **CVE AI Working Group** | Eine Initiative zur Standardisierung, wie KI-Schwachstellen als CVEs katalogisiert werden |
@@ -90,7 +91,7 @@ Außerdem entschärfst du die Daten selbst, bevor sie das Modell erreichen:
 
 *Minimierung ist die günstigste Kontrolle. Sensible Daten, die du nie erfasst hast, können nicht abfließen, nicht abgeleitet und nicht gestohlen werden.*
 
-## Überwachung und Auditing
+## Überwachung und Auditierung
 
 Du beobachtest das System laufend, schützt die entstehenden Beweise und prüfst ihre Qualität.
 
@@ -114,8 +115,8 @@ Außerdem prüfst du das Modell auf Qualität und Compliance:
 
 - **Halluzinationen** sind selbstsichere, aber falsche Ausgaben, die du markierst und korrigierst.
 - **Genauigkeit** misst, wie oft Ausgaben im Vergleich zur Grundwahrheit korrekt sind.
-- **Auditing von Verzerrung und Fairness** prüft Ausgaben auf unfaires oder diskriminierendes Verhalten.
-- **Zugriffs-Auditing** prüft, wer das Modell abgefragt hat und auf welche Daten diese Person zugegriffen hat.
+- **Prüfung von Verzerrung und Fairness** prüft Ausgaben auf unfaires oder diskriminierendes Verhalten.
+- **Zugriffsprüfung** prüft, wer das Modell abgefragt hat und auf welche Daten diese Person zugegriffen hat.
 
 *Kostenüberwachung ist eine Sicherheitskontrolle, nicht nur eine Finanzkontrolle. Ein plötzlicher Ausgabenausschlag ist oft das erste sichtbare Zeichen eines Denial-of-Service-Angriffs auf ein Modell oder eines abgeflossenen API-Schlüssels.*
 
@@ -151,7 +152,7 @@ Das ist das Herz dieses Bereichs. Du musst jeden Angriff und die Schicht erkenne
 | Angriff | Was der Angreifer tut |
 |--------|------------------------|
 | **Modellinversion** | Rekonstruiert sensible Trainingsdaten aus Modellausgaben |
-| **Modell Diebstahl** | Extrahiert oder klont ein proprietäres Modell durch wiederholte Abfragen |
+| **Modelldiebstahl** | Extrahiert oder klont ein proprietäres Modell durch wiederholte Abfragen |
 | **Membership-Inferenz** | Bestimmt, ob ein bestimmter Datensatz in den Trainingsdaten war |
 | **Angriff auf die Ausgabeintegrität** | Manipuliert die Modellausgabe bei der Übertragung, damit Konsumenten auf gefälschte Ergebnisse reagieren |
 | **Modell-Denial-of-Service (DoS)** | Überflutet das Modell mit teuren Anfragen, um Rechenleistung und Budget zu erschöpfen |
@@ -179,11 +180,11 @@ Wenn du die Beweise eines Angriffs auswertest, wählst du kompensierende Kontrol
 | **Prompt-Firewall** | Prompt-Injection, Jailbreaking, Umgehen von Leitplanken |
 | **Modell-Leitplanken** | Jailbreaking, Offenlegung sensibler Informationen, verzerrte Ausgaben |
 | **Prompt-Vorlagen** | Verbessern die Eingabestruktur, erzwingen aber keinen Schutz gegen Prompt-Injection |
-| **Zugriffskontrollen** | Modell Diebstahl, unbefugter Datenzugriff, Agentenmissbrauch |
+| **Zugriffskontrollen** | Modelldiebstahl, unbefugter Datenzugriff, Agentenmissbrauch |
 | **Geringste Rechte** | Übermäßige Handlungsvollmacht, Manipulation von Anwendungsintegrationen |
 | **Datenintegritätskontrollen** | Datenvergiftung, Modellverzerrung, Manipulation der Lieferkette |
 | **Verschlüsselung** | Abhören oder Manipulation bei der Übertragung und Offenlegung gespeicherter Daten. Sie verhindert keine Rückschlüsse aus autorisierten Ausgaben. |
-| **Ratenbegrenzung** | Modell-Denial-of-Service, Modell Diebstahl, Membership-Inferenz |
+| **Ratenbegrenzung** | Modell-Denial-of-Service, Modelldiebstahl, Membership-Inferenz |
 
 *Prüfungsszenarien liefern Symptome und verlangen die Lösung. Lies die Beweise, benenne den Angriff und wähle dann die Kontrolle aus dieser Tabelle, die ihn stoppt. Die beste einzelne Antwort zielt auf die beschriebene Technik.*
 

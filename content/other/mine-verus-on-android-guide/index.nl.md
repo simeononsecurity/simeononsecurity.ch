@@ -1,6 +1,7 @@
 ---
 title: "Verus minen op Android: eenvoudige gids voor minen op een smartphone"
 date: 2023-11-16
+lastmod: 2026-12-08
 toc: true
 draft: false
 description: "Leer hoe u VerusCoin efficiënt mineet op uw Android-apparaat met een stapsgewijze handleiding."

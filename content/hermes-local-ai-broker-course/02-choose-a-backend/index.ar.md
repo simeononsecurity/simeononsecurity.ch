@@ -1,7 +1,7 @@
 ---
 title: "الدرس 2: Ollama مقابل vLLM مقابل llama.cpp مقابل Strata: اختيار خلفية استدلال محلية في 2026"
 date: 2026-10-21
-lastmod: 2026-10-21
+lastmod: 2026-12-08
 toc: true
 draft: false
 description: "قارن بين Ollama و vLLM و llama.cpp و Strata كخلفية استدلال خلف وسيط متوافق مع OpenAI. دورة حياة التحميل وفحوص السلامة وتعدد وحدات GPU وجدول قرار لعام 2026."

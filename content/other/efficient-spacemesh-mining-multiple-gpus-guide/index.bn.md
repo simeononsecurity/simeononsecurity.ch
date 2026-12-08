@@ -191,7 +191,7 @@ foreach ($gpuIndex in 0..($numGpus - 1)) {
 রেঞ্জ 2 fromFile = 512, toFile = 1023                                                                     
 ```   
 
-এরপর আপনি foreach লুপের start-process কমান্ডটি নিয়ে for each ব্লক থেকে কেটে নিতে পারেন, 
+এরপর আপনি foreach লুপের start-process কমান্ডটি নিয়ে foreach ব্লক থেকে কেটে নিতে পারেন, 
 প্রয়োজনীয় `provider` নম্বর এবং `fromFile` ও `toFile` মান হাতে সেট করে বিভিন্ন টার্মিনালে হাতে পেস্ট করতে পারেন।
 এছাড়া নেটওয়ার্ক স্টোরেজ ব্যবহার করলে এটি আপনাকে একাধিক সিস্টেমে একটি প্লট প্লট করার সুযোগ দেয়।
 
@@ -233,7 +233,7 @@ done
 #!/bin/bash
 
 # কনফিগারযোগ্য ভেরিয়েবল
-desiredSizeGiB=1024 # 1TIB
+desiredSizeGiB=1024 # 1 TiB
 datadir="/root/post/data"
 commitmentAtxId=""
 nodeId=""

@@ -1,7 +1,7 @@
 ---
 title: "Lekcja 2: Ollama vs vLLM vs llama.cpp vs Strata: wybór lokalnego backendu wnioskowania w 2026 roku"
 date: 2026-10-21
-lastmod: 2026-10-21
+lastmod: 2026-12-08
 toc: true
 draft: false
 description: "Porównaj Ollama, vLLM, llama.cpp i Strata jako backend wnioskowania za brokerem zgodnym z OpenAI. Cykl ładowania, kontrole kondycji, wiele GPU i tabela decyzyjna na 2026 rok."

@@ -1,6 +1,7 @@
 ---
 title: "CompTIA SecAI+ (CY0-001)"
 date: 2025-01-01
+lastmod: 2026-12-08
 toc: true
 draft: false
 description: "Meistere die grundlegenden KI-Konzepte für die Prüfung CompTIA SecAI+ CY0-001. Lerne maschinelles Lernen, Deep Learning, Transformer, Sprachmodelle, Prompt-Engineering, Modelloptimierung, Datensicherheit, RAG und den sicheren KI-Lebenszyklus."
