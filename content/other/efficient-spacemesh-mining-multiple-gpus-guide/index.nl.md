@@ -1,7 +1,6 @@
 ---
 title: "Efficiënt Spacemesh-minen met meerdere GPU's - Maximaliseer uw beloning"
 date: 2023-08-18
-lastmod: 2026-12-08
 toc: true
 draft: false
 description: "Leer hoe je Spacemesh mining kunt optimaliseren met behulp van meerdere GPU's met het milieuvriendelijke PoST-algoritme en maximaliseer je beloningen."

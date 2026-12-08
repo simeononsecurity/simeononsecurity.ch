@@ -1,0 +1,156 @@
+---
+title: "CompTIA SecAI+ (CY0-001)"
+date: 2025-01-01
+toc: true
+draft: false
+description: "Domine os conceitos básicos de IA para o exame CompTIA SecAI+ CY0-001. Aprenda aprendizado de máquina, aprendizado profundo, transformers, modelos de linguagem, engenharia de prompt, otimização de modelo, segurança de dados, RAG e o ciclo de vida seguro da IA."
+genre: ["Curso CompTIA SecAI+", "Conceitos de IA", "Aprendizado de Máquina", "Aprendizado Profundo", "Grandes Modelos de Linguagem", "IA Generativa", "Gestão de Dados", "Segurança de IA", "CY0-001", "Inteligência Artificial"]
+tags: ["CompTIA SecAI+", "CY0-001", "aprendizado de máquina", "aprendizado profundo", "transformers", "IA generativa", "grandes modelos de linguagem", "pequenos modelos de linguagem", "engenharia de prompt", "prompts de sistema", "ajuste fino", "quantização", "poda", "geração aumentada por recuperação", "embeddings", "armazenamento vetorial", "linhagem de dados", "procedência de dados", "integridade de dados", "ciclo de vida de IA", "humano no circuito", "fundamentos de IA"]
+cover: "/img/cover/futuristic-data-center-cloud-computing-illustration.webp"
+coverAlt: "Um data center futurista repleto de fileiras de racks de servidores brilhantes e telas holográficas, sobre um fundo escuro com detalhes vibrantes em azul e verde."
+coverCaption: "Domine os fundamentos de IA por trás do exame CY0-001"
+---
+
+[Clique aqui para voltar à página do curso CompTIA SecAI+](/secai-plus-start/)
+
+**Conceitos básicos de IA relacionados à segurança cibernética** representam **17%** do exame **CompTIA SecAI+ (CY0-001)**. Este domínio constrói o vocabulário comum que você precisa antes de proteger a IA ou usá-la para defender uma rede. *Você não protege um sistema que não entende, então domine estes termos primeiro. Todos os domínios seguintes dependem deles.*
+
+A IA não é mágica. É estatística, dados e poder computacional trabalhando juntos. Quando você vê como os modelos aprendem, como os prompts os conduzem, como a qualidade dos dados molda o comportamento e como um modelo percorre seu ciclo de vida, os riscos de segurança ficam óbvios e as defesas fazem sentido. Este domínio tem três objetivos: comparar tipos e técnicas de IA, explicar a segurança de dados para IA e explicar a segurança em todo o ciclo de vida da IA.
+
+## Fundamentos de IA e aprendizado de máquina
+
+O campo se organiza em camadas. Cada camada interna é uma abordagem mais específica para construir sistemas que imitam o raciocínio humano.
+
+| Termo | O que significa |
+|------|---------------|
+| **Inteligência artificial (IA)** | Qualquer sistema que imita o raciocínio ou a tomada de decisão humana |
+| **Aprendizado de máquina (ML)** | Sistemas que aprendem padrões a partir de dados em vez de seguir regras explícitas |
+| **Aprendizado profundo** | Aprendizado de máquina que usa redes neurais de muitas camadas para modelar padrões complexos |
+| **IA generativa** | IA que cria conteúdo novo, como texto, imagens, áudio ou código |
+| **Aprendizado estatístico** | Extrair inferências de dados com métodos estatísticos em vez de lógica escrita à mão |
+
+*O aprendizado estatístico sustenta todo o aprendizado de máquina. Quando você vê uma pergunta sobre como um modelo "aprende", a resposta quase sempre é extração de padrões dos dados, não regras programadas.*
+
+## Principais arquiteturas de modelo
+
+Alguns designs específicos alimentam a IA moderna, e o exame espera que você saiba diferenciá-los.
+
+- Um **transformer** é a arquitetura de rede neural por trás dos modelos de linguagem modernos. Ele usa um mecanismo de atenção para ponderar como as partes da entrada se relacionam, o que permite lidar bem com contexto longo.
+- Uma **rede adversária generativa (GAN)** combina duas redes concorrentes. Um gerador cria dados falsos e um discriminador os julga, e o gerador melhora até que o discriminador não consiga mais distinguir sua saída de dados reais.
+- **Processamento de linguagem natural (NLP)** é o conjunto de técnicas que permite às máquinas entender, interpretar e produzir linguagem humana.
+- Um **grande modelo de linguagem (LLM)** é um modelo de NLP treinado em enormes corpora de texto para gerar e raciocinar sobre linguagem.
+- Um **pequeno modelo de linguagem (SLM)** é um modelo compacto ajustado para eficiência e uso no dispositivo, onde custo, latência e privacidade importam.
+
+*As GANs são o motor por trás dos deepfakes, que voltam no Domínio 3. Lembre-se do par gerador contra discriminador.*
+
+## Técnicas de treinamento de modelo
+
+Como um modelo aprende determina quais dados ele precisa e onde pode falhar.
+
+| Método | Como treina |
+|--------|---------------|
+| **Aprendizado supervisionado** | Aprende com pares rotulados de entrada e saída |
+| **Aprendizado não supervisionado** | Encontra estrutura e agrupamentos em dados não rotulados |
+| **Aprendizado por reforço** | Aprende com recompensas e penalidades enquanto interage com um ambiente |
+| **Aprendizado federado** | Treina localmente e compartilha atualizações de modelo para agregação em vez de reunir rotineiramente registros brutos de treinamento |
+
+O aprendizado federado reduz transferências rotineiras de dados brutos, mas não garante privacidade. Atualizações de modelo e o modelo treinado podem revelar informações sobre os participantes. Avalie o fluxo de dados, aplique proteções adequadas, como agregação segura quando necessário, e teste o risco de privacidade. Veja a [análise do NIST sobre ataques de privacidade em aprendizado federado](https://www.nist.gov/blogs/cybersecurity-insights/privacy-attacks-federated-learning).
+
+Depois do treinamento base, você adapta e reduz o modelo para produção:
+
+- **Ajuste fino** adiciona treinamento extra para adaptar um modelo pré-treinado a uma tarefa ou domínio específico.
+- **Poda** remove pesos desnecessários para reduzir um modelo sem grande perda de precisão.
+- **Quantização** reduz a precisão numérica dos pesos para economizar memória e executar mais rápido.
+- **Validação de modelo** testa um modelo treinado em dados reservados para confirmar que ele generaliza em vez de memorizar.
+- Um **epoch** é uma passagem completa de todo o conjunto de dados de treinamento pelo modelo.
+
+## Engenharia de prompt
+
+Você conduz o comportamento do modelo pelos prompts e papéis que fornece, sem retreiná-lo.
+
+- Um **prompt de sistema** define o papel, as regras e as restrições do modelo antes de qualquer entrada do usuário.
+- Um **prompt de usuário** é a entrada que uma pessoa fornece durante a conversa.
+- Um **papel de sistema** atribui a persona ou a função que o modelo deve adotar, como revisor de segurança rigoroso ou tutor prestativo.
+- Um **template de prompt** é uma estrutura reutilizável e parametrizada para entradas e saídas consistentes. Ele não é uma fronteira de autorização.
+
+O número de exemplos incluído no prompt também molda a resposta:
+
+| Técnica | Exemplos fornecidos |
+|-----------|----------------|
+| **Prompt zero-shot** | Nenhum, o modelo depende do treinamento anterior |
+| **Prompt one-shot** | Um único exemplo a seguir |
+| **Prompt multi-shot** | Vários exemplos para estabelecer o padrão |
+
+Templates de prompt e prompts de sistema orientam o comportamento. Aplique permissões de acesso e de ferramentas fora do modelo. Teste entradas não confiáveis em busca de substituição de instruções.
+
+## Processamento de dados para IA
+
+Modelos são tão bons quanto seus dados, então você os gerencia e verifica em cada etapa.
+
+- **Limpeza de dados** corrige ou remove registros imprecisos, incompletos e duplicados.
+- **Verificação de dados** confirma que os dados estão corretos e adequados ao propósito antes do treinamento.
+- **Linhagem de dados** documenta o caminho dos dados desde a origem por todas as transformações.
+- **Procedência de dados** estabelece de onde os dados vieram originalmente e como foram produzidos.
+- **Integridade de dados** garante que os dados estejam precisos e inalterados durante toda a vida.
+- **Aumento de dados** expande um conjunto de dados criando cópias modificadas de registros existentes.
+- **Balanceamento de dados** ajusta as proporções das classes para que o modelo não fique enviesado para as classes majoritárias.
+
+*Linhagem versus procedência confunde muita gente. Procedência é a origem, linhagem é a jornada completa, incluindo cada mudança no caminho.*
+
+## Tipos de dados
+
+Os dados vêm em três formas, e a forma determina como você os armazena e processa.
+
+| Tipo | Estrutura | Exemplo |
+|------|-----------|---------|
+| **Estruturado** | Esquema rígido de linhas e colunas | Uma tabela de banco de dados relacional |
+| **Semiestruturado** | Tags ou chaves, mas sem esquema fixo | JSON, XML ou arquivos de log |
+| **Não estruturado** | Sem modelo predefinido | Texto livre, imagens, áudio ou vídeo |
+
+## Fundamentação com RAG
+
+Para manter as saídas precisas e atuais, você fundamenta um modelo em conhecimento externo confiável em vez de depender apenas do que ele memorizou no treinamento.
+
+- **Geração aumentada por recuperação (RAG)** recupera documentos relevantes no momento da consulta e os entrega ao modelo, para que a resposta se baseie nas suas fontes confiáveis.
+- **Embeddings** são representações vetoriais numéricas de dados que capturam significado, então itens semelhantes ficam próximos no espaço vetorial.
+- **Armazenamento vetorial** é um banco de dados de embeddings que permite busca rápida por similaridade para encontrar o conteúdo mais relevante para uma consulta.
+- **Marca d'água** insere um marcador oculto e detectável para identificar conteúdo gerado por IA ou criar uma impressão digital de um modelo.
+
+*O RAG reduz alucinações ao dar fatos ao modelo para citar, mas os documentos recuperados viram uma nova superfície de ataque. Documentos de origem envenenados entram direto na resposta.*
+
+## O ciclo de vida seguro da IA
+
+Segurança não é uma etapa que você adiciona no final. Você a constrói em cada estágio do ciclo de vida de desenvolvimento do modelo, da primeira pergunta de negócio à manutenção contínua.
+
+| Estágio | O que acontece | Foco de segurança |
+|-------|--------------|----------------|
+| **Caso de uso de negócio** | Defina o problema e confirme que ele atende a necessidades reais | Alinhe o projeto aos objetivos corporativos antes de gastar |
+| **Coleta de dados** | Reúna os dados com os quais o modelo aprenderá | Verifique a confiabilidade e a autenticidade de cada fonte |
+| **Preparação de dados** | Limpe, rotule, balance e transforme os dados | Proteja a integridade e remova campos sensíveis cedo |
+| **Desenvolvimento/seleção do modelo** | Construa ou escolha o modelo | Avalie modelos e bibliotecas de terceiros quanto a risco de cadeia de suprimentos |
+| **Avaliação do modelo** | Meça precisão, viés e robustez | Teste com entradas adversariais, não apenas dados limpos |
+| **Implantação** | Libere o modelo em produção | Aplique controles de acesso, guardrails e criptografia |
+| **Validação** | Confirme que o modelo implantado se comporta como esperado | Verifique se ele generaliza e atende aos requisitos em produção |
+| **Monitoramento e manutenção** | Acompanhe o modelo em produção ao longo do tempo | Detecte deriva, abuso, picos de custo e precisão degradada |
+| **Feedback e iteração** | Leve resultados do mundo real de volta para a melhoria | Proteja o ciclo de feedback contra envenenamento e distorção |
+
+*O exame formula muitas questões como "em qual estágio este controle deve ser aplicado?". Ancore cada controle no seu estágio do ciclo de vida em vez de memorizar controles isolados.*
+
+Quando você escolhe suas fontes de dados, duas qualidades importam mais:
+
+- **Confiabilidade** significa que a fonte é confiável e livre de registros maliciosos ou de baixa qualidade.
+- **Autenticidade** significa que os dados são genuínos e não foram forjados ou adulterados em trânsito.
+
+## Design de IA centrado nas pessoas
+
+A IA responsável mantém as pessoas no controle de decisões relevantes. Os objetivos listam três níveis de envolvimento humano.
+
+- **Humano no circuito** coloca uma pessoa no caminho da decisão para revisar ou aprovar saídas específicas da IA antes que tenham efeito.
+- **Supervisão humana** é o acompanhamento mais amplo e contínuo do comportamento e dos resultados gerais do sistema.
+- **Validação humana** faz uma pessoa confirmar que a saída de um modelo está correta antes de confiar nela ou agir com base nela.
+
+*Use humano no circuito quando uma decisão individual precisa de aprovação, e supervisão humana quando você governa o sistema como um todo. A distinção aparece neste domínio e no Domínio 4.*
+
+## Próximos passos
+
+Com os fundamentos estabelecidos, continue para [Protegendo sistemas de IA](/secai-plus/securing-ai-systems/) para defender modelos contra ataques adversariais, depois [Segurança assistida por IA](/secai-plus/ai-assisted-security/) para colocar a IA a serviço da defesa. Volte ao [Curso CompTIA SecAI+](/secai-plus-start/) e reveja as [dicas para passar nos exames CompTIA](/articles/tips-and-tricks-for-passing-comptia-exams/).

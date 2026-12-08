@@ -137,7 +137,7 @@ coverCaption: "Rozwijaj swoją karierę w sieciach komputerowych"
 - Zrozumienie metryk wydajności urządzeń i obudów
 - Monitorowanie temperatury, użycia procesora i pamięci
 - Metryki sieci: przepustowość, opóźnienie i jitter
-- Omówienie SNMP (Simple Network Management Protocol)
+- Omówienie SNMP (protokół zarządzania siecią)
 - Wykorzystanie trapów, OID i MIB do monitorowania
 
 ### [Logi sieciowe i rejestrowanie zdarzeń](/network-plus/network-plus-course-understanding-importance-network-logs-logging/)
@@ -190,7 +190,7 @@ coverCaption: "Rozwijaj swoją karierę w sieciach komputerowych"
 ### [Techniki utwardzania sieci](/network-plus/network-plus-course-network-hardening-techniques/)
 - Wprowadzenie do utwardzania sieci
 - Najlepsze praktyki utwardzania sieci
-- Zabezpieczanie SNMP (Simple Network Management Protocol)
+- Zabezpieczanie SNMP (protokół zarządzania siecią)
 - Wdrażanie RA Guard
 - Konfiguracja bezpieczeństwa portów i dynamicznej inspekcji ARP
 - Ograniczanie ruchu płaszczyzny sterowania i prywatne sieci VLAN
@@ -213,7 +213,7 @@ coverCaption: "Rozwijaj swoją karierę w sieciach komputerowych"
 - Wdrażanie filtrowania MAC i właściwego rozmieszczenia anten
 - Ustawianie odpowiednich poziomów mocy dla sieci bezprzewodowych
 - Konfiguracja izolacji klientów bezprzewodowych i izolacji sieci gościnnej
-- Zrozumienie kluczy współdzielonych (PSK) i protokołu EAP (Extensible Authentication Protocol)
+- Zrozumienie kluczy współdzielonych (PSK) i protokołu EAP (rozszerzalny protokół uwierzytelniania)
 - Poznanie geofencingu i portalu przechwytującego dla lepszego bezpieczeństwa sieci bezprzewodowej
 - Zagadnienia dostępu IoT i zabezpieczania urządzeń IoT
 

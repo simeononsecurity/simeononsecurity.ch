@@ -137,7 +137,7 @@ coverCaption: "Versterk je netwerkcarrière"
 - Prestatiegegevens van apparaten en chassis
 - Temperatuur, CPU-gebruik en geheugen bewaken
 - Netwerkgegevens: bandbreedte, latentie en jitter
-- Overzicht van SNMP (Simple Network Management Protocol)
+- Overzicht van SNMP (Simple Network Management Protocol), het standaardprotocol voor netwerkbeheer
 - Traps, OID's en MIB's gebruiken voor monitoring
 
 ### [Netwerklogboeken en logging](/network-plus/network-plus-course-understanding-importance-network-logs-logging/)
@@ -189,31 +189,31 @@ coverCaption: "Versterk je netwerkcarrière"
 
 ### [Technieken voor netwerkhardening](/network-plus/network-plus-course-network-hardening-techniques/)
 - Inleiding tot netwerkhardening
-- Best practices voor netwerkhardening
-- SNMP (Simple Network Management Protocol) beveiligen
+- Aanbevolen werkwijzen voor netwerkhardening
+- SNMP (Simple Network Management Protocol), het standaardprotocol voor netwerkbeheer, beveiligen
 - Router Advertisement (RA) Guard toepassen
 - Poortbeveiliging en dynamic ARP inspection configureren
 - Control plane policing en private VLAN's
 
 ### [Fysieke beveiliging en het belang ervan](/network-plus/network-plus-course-importance-of-physical-security/)
 - Het belang van fysieke beveiliging
-- Best practices voor fysieke beveiliging toepassen
+- Aanbevolen werkwijzen voor fysieke beveiliging toepassen
 - Switchpoorten beveiligen en overbodige diensten uitschakelen
 - Standaardwachtwoorden wijzigen en wachtwoordcomplexiteit afdwingen
 - DHCP snooping toepassen en de standaard-VLAN wijzigen
 
 ### [Patch- en firmwarebeheer](/network-plus/network-plus-course-firmware-and-patch-management/)
 - Het belang van patch- en firmwarebeheer voor netwerkbeveiliging
-- Best practices voor patches en firmware-updates
+- Aanbevolen werkwijzen voor patches en firmware-updates
 - Access control lists en rolgebaseerde toegang configureren
 - Firewallregels en impliciete en expliciete deny begrijpen
-- Draadloze beveiliging en best practices
+- Draadloze beveiliging en aanbevolen werkwijzen
 
 ### [Draadloze beveiliging en IoT-toegang](/network-plus/network-plus-course-wireless-security-iot-access/)
 - MAC-filtering en een juiste antenneplaatsing toepassen
 - Geschikte zendvermogens instellen voor draadloze netwerken
 - Cliëntisolatie en gastnetwerkscheiding configureren
-- Preshared keys (PSK's) en EAP (Extensible Authentication Protocol) begrijpen
+- Preshared keys (PSK's) en EAP (Extensible Authentication Protocol), het protocol voor uitbreidbare authenticatie, begrijpen
 - Geofencing en captive portal voor betere draadloze beveiliging
 - Aandachtspunten voor IoT-toegang en het beveiligen van IoT-apparaten
 
@@ -226,7 +226,7 @@ coverCaption: "Versterk je netwerkcarrière"
 - Het belang van afgesloten racks, kasten en toegangssluiizen
 
 ### [Afvoer en opschoning van assets](/network-plus/network-plus-course-asset-disposal-sanitization-network-security/)
-- Best practices voor het afvoeren van assets in netwerkbeveiliging
+- Aanbevolen werkwijzen voor het afvoeren van assets in netwerkbeveiliging
 - Fabrieksinstellingen herstellen en configuraties wissen
 - Apparaten opschonen voor afvoer om gegevens te beschermen
 - Juiste methoden om netwerkassets veilig af te voeren

@@ -1,7 +1,6 @@
 ---
 title: "Minería Spacemesh eficiente con varias GPU: maximiza tu recompensa"
 date: 2023-08-18
-lastmod: 2026-12-08
 toc: true
 draft: false
 description: "Aprende a optimizar tu minería Spacemesh usando múltiples GPUs con el algoritmo PoST ecológico y maximiza tus recompensas."

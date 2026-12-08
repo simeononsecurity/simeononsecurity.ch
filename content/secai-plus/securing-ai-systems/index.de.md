@@ -1,0 +1,192 @@
+---
+title: "CompTIA SecAI+ (CY0-001): KI-Systeme absichern"
+date: 2025-01-01
+toc: true
+draft: false
+description: "Meistere das Absichern von KI-Systemen für die Prüfung CompTIA SecAI+ CY0-001. Lerne Bedrohungsmodellierungs-Rahmenwerke für KI, Modell- und Gateway-Kontrollen, Zugriffskontrollen, Datenschutz, Überwachung und Auditing sowie Abwehr gegen gegnerische Angriffe wie Prompt-Injection und Modellvergiftung."
+genre: ["CompTIA SecAI+ Kurs", "KI-Systeme absichern", "Gegnerisches maschinelles Lernen", "LLM-Sicherheit", "KI-Bedrohungen", "MITRE ATLAS", "OWASP", "KI-Sicherheit", "CY0-001", "Cybersicherheit"]
+tags: ["CompTIA SecAI+", "CY0-001", "OWASP LLM Top 10", "OWASP ML Security Top 10", "MITRE ATLAS", "MIT AI Risk Repository", "Prompt-Injection", "Jailbreaking", "Modellvergiftung", "Datenvergiftung", "Backdoor-Angriff", "Trojaner-Angriff", "Modellinversion", "Modell Diebstahl", "Membership-Inferenz", "Modellverzerrung", "Transfer-Learning-Angriff", "Angriff auf die Ausgabeintegrität", "unsichere Ausgabeverarbeitung", "übermäßige Handlungsvollmacht", "Übervertrauen", "Modell-Leitplanken", "Prompt-Firewall", "KI-Lieferkette", "geringste Rechte"]
+cover: "/img/cover/comptia-secai-plus-securing-ai-systems.webp"
+coverAlt: "Eine Illustration eines sicheren KI-Systems mit Schutzschichten um ein KI-Modell, mit visuellen Elementen wie Verschlüsselung, Zugriffskontrolle und Überwachungssystemen vor dunklem Hintergrund."
+coverCaption: "Verteidige KI-Systeme gegen gegnerische Angriffe für die Prüfung CY0-001"
+---
+
+[Klicke hier, um zur Kursseite des CompTIA SecAI+ zurückzukehren](/secai-plus-start/)
+
+**KI-Systeme absichern** macht **40 %** der Prüfung **CompTIA SecAI+ (CY0-001)** aus und ist damit der mit Abstand am stärksten gewichtete Bereich. Dieser Bereich behandelt, wie du KI-Systeme mit Bedrohungsmodellen analysierst, kontrollierst und überwachst und wie du Angriffe untersuchst und kompensierende Kontrollen auswählst. *Verbringe den größten Teil deiner Lernzeit hier. Beherrsche die Namen der Bedrohungen und die eine Kontrolle, die jede davon stoppt.*
+
+KI-Systeme vergrößern die Angriffsfläche. Das Modell, die Trainingsdaten, die Prompts, die Ausgaben, die Agenten, die auf diese Ausgaben reagieren, und die Lieferkette, die das Modell geliefert hat, sind alle Ziele. Jede Schicht verteidigst du mit Kontrollen, die für KI gebaut sind, nicht nur mit den Netzwerkkontrollen, die du bereits kennst. Dieser Bereich hat sechs Ziele, und die meisten Prüfungsfragen sind Szenarien, in denen du die richtige Kontrolle wählen oder den beobachteten Angriff benennen sollst.
+
+## Ressourcen zur Bedrohungsmodellierung für KI
+
+KI-Risiken erfindest du nicht neu. Du ordnest deine Abwehr veröffentlichten Rahmenwerken und Repositories zu, um bekannte Bedrohungen systematisch abzudecken.
+
+| Ressource | Was sie bietet |
+|----------|------------------|
+| **OWASP LLM Top 10** | Die kritischsten Sicherheitsrisiken für LLM-Anwendungen, etwa Prompt-Injection und unsichere Ausgabeverarbeitung |
+| **OWASP ML Security Top 10** | Die größten Risiken für Systeme des maschinellen Lernens, etwa Datenvergiftung und Modell Diebstahl |
+| **MITRE ATLAS** | Reale gegnerische Taktiken und Techniken gegen KI-Systeme |
+| **MIT AI Risk Repository** | Ein großer, durchsuchbarer Katalog dokumentierter KI-Risiken und Schäden |
+| **CVE AI Working Group** | Eine Initiative zur Standardisierung, wie KI-Schwachstellen als CVEs katalogisiert werden |
+| **Rahmenwerke zur Bedrohungsmodellierung** | Strukturierte Methoden wie STRIDE, angewendet auf KI-Datenflüsse und -Komponenten |
+
+*MITRE ATLAS spiegelt ATT&CK, aber für KI. Deine Denkweise zu Taktiken und Techniken überträgt sich also direkt. Greife zu ATLAS, wenn ein Szenario fragt, wie ein realer Gegner ein Modell angreifen würde.*
+
+Wenn du ein KI-System mit einem Bedrohungsmodell analysierst, ordnest du die Datenflüsse genauso zu wie bei jeder Anwendung. Identifiziere die Vertrauensgrenzen um das Modell, die Trainingsdaten, die Prompt-Schnittstelle, die Ausgabekonsumenten und die Agentenaktionen. Frage dann, was ein Angreifer an jeder Grenze tun könnte.
+
+## Modell- und Gateway-Kontrollen
+
+Du härtest das Modell selbst und setzt dann ein Gateway davor, das jede Anfrage prüft und begrenzt.
+
+**Modellkontrollen** steuern das Verhalten des Modells selbst:
+
+- **Modellbewertung** testet das Modell gegen Benchmarks und gegnerische Eingaben, um vor und nach der Bereitstellung ein sicheres Verhalten zu bestätigen.
+- **Modell-Leitplanken** halten Ein- und Ausgaben in sicheren Grenzen, indem sie unerlaubte Themen, Formate oder Aktionen blockieren.
+- **Prompt-Vorlagen** trennen Anweisungen und Nutzerdaten zur Klarheit. Sie verhindern nicht, dass nicht vertrauenswürdiger Text ein Modell beeinflusst. Erzwinge sensible Aktionen mit externen Autorisierungsprüfungen.
+
+**Gateway-Kontrollen** sitzen vor dem Modell und regeln den Datenverkehr:
+
+| Kontrolle | Was sie begrenzt |
+|---------|----------------|
+| **Prompt-Firewall** | Prüft und filtert Prompts, bevor sie das Modell erreichen |
+| **Ratenbegrenzung** | Wie viele Anfragen ein Client in einem Zeitfenster senden darf |
+| **Token-Limit** | Die Anzahl der Tokens pro Anfrage oder Antwort |
+| **Eingabekontingent** | Datengröße und Menge, die ein Client einreichen darf |
+| **Modalitätslimit** | Welche Eingabetypen wie Text, Bild oder Audio akzeptiert werden |
+| **Endpunkt-Zugriffskontrolle** | Welche Clients den Endpunkt des KI-Dienstes überhaupt erreichen |
+
+Nach der Bereitstellung von Leitplanken musst du belegen, dass sie wirken. **Tests und Validierung von Leitplanken** prüfen das Modell gezielt mit bösartigen Prompts und Grenzfällen, um zu bestätigen, dass die Leitplanken blockieren, was sie sollen, und legitime Nutzung durchlassen.
+
+*Eine Leitplanke, die du nie getestet hast, ist eine Leitplanke, der du nicht trauen kannst. Prüfe deine Prompt-Firewall im Red-Team, bevor es ein Angreifer tut.*
+
+## Zugriffskontrolle für KI
+
+Du beschränkst, wer und was auf jeden Teil des Systems zugreifen darf. Die Lernziele nennen vier getrennte Flächen, und jede braucht ihre eigene Richtlinie.
+
+- **Modellzugriff** beschränkt, wer ein Modell abfragen, feinabstimmen, exportieren oder herunterladen darf.
+- **Datenzugriff** beschränkt, wer die Trainingsdaten und die Daten lesen oder ändern darf, die ein Modell zur Laufzeit abruft.
+- **Agentenzugriff** beschränkt, welche Aktionen ein autonomer Agent ausführen und welche Systeme er berühren darf.
+- **Netzwerk-/API-Zugriff** authentifiziert und autorisiert jeden Aufruf der KI-Anwendungsschnittstelle und segmentiert das Netzwerk darum herum.
+
+*Wende die geringsten Rechte auf alle vier Flächen an. Ein Agent, der nur einen Kalender lesen muss, sollte niemals Schreibzugriff auf Produktivsysteme haben.*
+
+## Datensicherheitskontrollen
+
+Du schützt Daten in allen drei Zuständen und verringerst, wie viele sensible Daten das Modell überhaupt sieht.
+
+| Zustand | Kontrolle |
+|-------|---------|
+| **Bei der Übertragung** | Verschlüsselung, während Daten über ein Netzwerk wandern, etwa TLS |
+| **Im Ruhezustand** | Verschlüsselung für gespeicherte Trainingsdaten, Embeddings und Protokolle |
+| **In Verwendung** | Verschlüsselung oder vertrauliche Berechnung, während Daten im Speicher verarbeitet werden |
+
+Außerdem entschärfst du die Daten selbst, bevor sie das Modell erreichen:
+
+- **Datenanonymisierung** soll Bezüge zu einer Person verringern. Das Entfernen direkter Identifikatoren allein beseitigt das Risiko der Re-Identifikation nicht. Bewerte indirekte Identifikatoren und den geplanten Veröffentlichungskontext. Siehe [NIST IR 8053](https://csrc.nist.gov/Pubs/ir/8053/Final).
+- **Datenklassifizierungs-Labels** markieren Daten nach Sensibilität, damit Kontrollen automatisch greifen.
+- **Datenredaktion** entfernt sensible Inhalte dauerhaft aus einem Datensatz.
+- **Datenmaskierung** verbirgt sensible Werte mit Ersatzzeichen und behält das Format bei.
+- **Datenminimierung** erfasst und behält nur die Daten, die unbedingt nötig sind.
+
+*Minimierung ist die günstigste Kontrolle. Sensible Daten, die du nie erfasst hast, können nicht abfließen, nicht abgeleitet und nicht gestohlen werden.*
+
+## Überwachung und Auditing
+
+Du beobachtest das System laufend, schützt die entstehenden Beweise und prüfst ihre Qualität.
+
+- **Prompt-Überwachung** prüft sowohl die Abfrage eines Nutzers als auch die Antwort des Modells auf Missbrauch oder Richtlinienverstöße.
+- **Protokollüberwachung** prüft System- und Zugriffsprotokolle auf Anomalien und Angriffsmuster.
+- **Protokollbereinigung** entfernt sensible Daten wie Prompts oder Geheimnisse aus Protokollen, bevor sie gespeichert werden.
+- **Protokollschutz** sichert Protokolle gegen Manipulation und unbefugten Zugriff, damit sie als Beweis taugen.
+- Ein **Antwort-Konfidenzniveau** zeigt, wie sicher das Modell bei einer Antwort ist. Das hilft, Ausgaben mit geringer Konfidenz zu erkennen, die falsch sein können.
+- **Ratenüberwachung** beobachtet das Anfragevolumen pro Client, um Missbrauch, Scraping und Denial-of-Service-Versuche zu erkennen.
+
+**Kostenüberwachung für KI** verfolgt Ausgaben, damit ein Angriff oder ein außer Kontrolle geratener Agent nicht still eine riesige Rechnung erzeugt. Du verfolgst vier Kostentreiber:
+
+| Kostentreiber | Was du misst |
+|-------------|------------------|
+| **Prompts** | Volumen und Größe eingehender Abfragen |
+| **Speicher** | Kosten für Embeddings, Vektoren und Protokolle |
+| **Antwort** | Tokens, die an Clients zurückgehen |
+| **Verarbeitung** | Rechenleistung während der Inferenz |
+
+Außerdem prüfst du das Modell auf Qualität und Compliance:
+
+- **Halluzinationen** sind selbstsichere, aber falsche Ausgaben, die du markierst und korrigierst.
+- **Genauigkeit** misst, wie oft Ausgaben im Vergleich zur Grundwahrheit korrekt sind.
+- **Auditing von Verzerrung und Fairness** prüft Ausgaben auf unfaires oder diskriminierendes Verhalten.
+- **Zugriffs-Auditing** prüft, wer das Modell abgefragt hat und auf welche Daten diese Person zugegriffen hat.
+
+*Kostenüberwachung ist eine Sicherheitskontrolle, nicht nur eine Finanzkontrolle. Ein plötzlicher Ausgabenausschlag ist oft das erste sichtbare Zeichen eines Denial-of-Service-Angriffs auf ein Modell oder eines abgeflossenen API-Schlüssels.*
+
+## Gegnerische Angriffe
+
+Das ist das Herz dieses Bereichs. Du musst jeden Angriff und die Schicht erkennen, die er anvisiert. Ordne sie danach, was der Angreifer erreichen will.
+
+**Angriffe auf das Modell und sein Training:**
+
+| Angriff | Was der Angreifer tut |
+|--------|------------------------|
+| **Datenvergiftung** | Verfälscht Trainingsdaten, um das Modell zu verzerren oder zu sabotieren |
+| **Modellvergiftung** | Manipuliert Modellparameter oder den Trainingsprozess, um das Verhalten zu verfälschen |
+| **Backdoor-Angriff** | Versteckt einen Auslöser, der das Modell zu einem vom Angreifer gewählten Verhalten bringt |
+| **Trojaner-Angriff** | Bettet bösartiges Verhalten in ein ansonsten normal wirkendes Modell ein |
+| **Transfer-Learning-Angriff** | Verändert oder missbraucht ein vortrainiertes Modell, sodass nachgelagertes Fine-Tuning schädliches Verhalten erben kann. Teste jedes abgeleitete Modell. |
+| **Modellverzerrung** | Verschiebt das Verhalten eines Modells über die Zeit langsam, indem er ihm verzerrte Feedbackdaten zuführt |
+| **KI-Lieferkettenangriff** | Kompromittiert Fremdmodelle, Datensätze oder Bibliotheken, bevor du sie überhaupt nutzt |
+
+**Angriffe über Prompts und Eingaben:**
+
+| Angriff | Was der Angreifer tut |
+|--------|------------------------|
+| **Prompt-Injection** | Formuliert eine Eingabe, die die beabsichtigten Anweisungen des Modells überschreibt |
+| **Jailbreaking** | Umgeht Sicherheitsleitplanken, um verbotene Ausgaben zu erzwingen |
+| **Eingabemanipulation** | Stört eine Eingabe gerade so weit, dass eine falsche Klassifizierung erzwungen wird |
+| **Einbringen von Verzerrungen** | Lenkt das Modell zu verzerrten oder unfairen Ausgaben |
+| **Umgehen von KI-Leitplanken** | Findet Formulierungen oder Kodierungen, die die Sicherheitsfilter umgehen |
+| **Manipulation von Anwendungsintegrationen** | Missbraucht die verbundenen Werkzeuge und Plug-ins eines Modells, um auf andere Systeme zu wirken |
+
+**Angriffe, die das Modell stehlen oder brechen:**
+
+| Angriff | Was der Angreifer tut |
+|--------|------------------------|
+| **Modellinversion** | Rekonstruiert sensible Trainingsdaten aus Modellausgaben |
+| **Modell Diebstahl** | Extrahiert oder klont ein proprietäres Modell durch wiederholte Abfragen |
+| **Membership-Inferenz** | Bestimmt, ob ein bestimmter Datensatz in den Trainingsdaten war |
+| **Angriff auf die Ausgabeintegrität** | Manipuliert die Modellausgabe bei der Übertragung, damit Konsumenten auf gefälschte Ergebnisse reagieren |
+| **Modell-Denial-of-Service (DoS)** | Überflutet das Modell mit teuren Anfragen, um Rechenleistung und Budget zu erschöpfen |
+| **Offenlegung sensibler Informationen** | Lockt dem Modell Geheimnisse, PII oder System-Prompts ab |
+
+Modellinversion sucht Informationen über Trainingsbeispiele oder deren Merkmale. Membership-Inferenz testet, ob ein Datensatz im Trainingssatz war. Verschlüsselung schützt Daten bei der Übertragung und im Ruhezustand, verhindert aber keine Rückschlüsse aus autorisierten Modellausgaben. Begrenze Abfragen, miss Datenabfluss und erwäge datenschutzwahrende Trainingsmethoden wie differenzielle Privatsphäre.
+
+## Risiken auf Anwendungsebene
+
+Die Anwendung und die Agenten um das Modell bringen eigene Risiken mit, entnommen aus den OWASP LLM Top 10.
+
+- **Unsichere Ausgabeverarbeitung** vertraut Modellausgaben ohne Validierung und ermöglicht nachgelagerte Angriffe wie Cross-Site-Scripting oder Befehlsinjektion.
+- **Unsicheres Plug-in-Design** stellt die Plug-ins eines Modells mit schwacher Eingabevalidierung oder übermäßigen Berechtigungen bereit.
+- **Übermäßige Handlungsvollmacht** gibt einem Agenten mehr Autonomie, Berechtigungen oder Werkzeugzugriff, als seine Aufgabe verlangt.
+- **Übervertrauen** liegt vor, wenn Menschen KI-Ausgaben ohne Prüfung vertrauen und auf Halluzinationen oder Fehler reagieren.
+
+*Behandle jede Modellausgabe als nicht vertrauenswürdige Eingabe für das nächste System. Diese eine Gewohnheit schließt einen großen Teil der Schwachstellen von LLM-Anwendungen, einschließlich unsicherer Ausgabeverarbeitung und Missbrauch von Integrationen.*
+
+## Kompensierende Kontrollen
+
+Wenn du die Beweise eines Angriffs auswertest, wählst du kompensierende Kontrollen, die dem Beobachteten direkt entgegenwirken. Ordne die Kontrolle dem Angriff zu.
+
+| Kontrolle | Angriffe, die sie abwehrt |
+|---------|---------------------|
+| **Prompt-Firewall** | Prompt-Injection, Jailbreaking, Umgehen von Leitplanken |
+| **Modell-Leitplanken** | Jailbreaking, Offenlegung sensibler Informationen, verzerrte Ausgaben |
+| **Prompt-Vorlagen** | Verbessern die Eingabestruktur, erzwingen aber keinen Schutz gegen Prompt-Injection |
+| **Zugriffskontrollen** | Modell Diebstahl, unbefugter Datenzugriff, Agentenmissbrauch |
+| **Geringste Rechte** | Übermäßige Handlungsvollmacht, Manipulation von Anwendungsintegrationen |
+| **Datenintegritätskontrollen** | Datenvergiftung, Modellverzerrung, Manipulation der Lieferkette |
+| **Verschlüsselung** | Abhören oder Manipulation bei der Übertragung und Offenlegung gespeicherter Daten. Sie verhindert keine Rückschlüsse aus autorisierten Ausgaben. |
+| **Ratenbegrenzung** | Modell-Denial-of-Service, Modell Diebstahl, Membership-Inferenz |
+
+*Prüfungsszenarien liefern Symptome und verlangen die Lösung. Lies die Beweise, benenne den Angriff und wähle dann die Kontrolle aus dieser Tabelle, die ihn stoppt. Die beste einzelne Antwort zielt auf die beschriebene Technik.*
+
+## Nächste Schritte
+
+Mit verteidigten KI-Systemen geht es weiter zu [KI-gestützter Sicherheit](/secai-plus/ai-assisted-security/), um KI zum Verteidigungswerkzeug zu machen, dann zu [KI-Governance, Risiko und Compliance](/secai-plus/ai-governance-risk-compliance/), um sie verantwortungsvoll zu steuern. Wiederhole die Grundlagen in [Grundlegende KI-Konzepte](/secai-plus/basic-ai-concepts/) und kehre zum [CompTIA SecAI+ Kurs](/secai-plus-start/) zurück.

@@ -61,7 +61,7 @@ coverCaption: "Stärke deine Netzwerk-Karriere"
 
 - Gängige Ports und Protokolle und ihre Anwendungen erklären
 - Verschlüsselte Alternativen für sichere Kommunikation vorstellen
-- IP-Protokolltypen verstehen und verbindungsorientiert gegenüber verbindungslos
+- IP-Protokolltypen verstehen und verbindungsorientierte von verbindungslosen Verfahren unterscheiden
 
 ### [Netzwerkdienste, Konnektivitätsoptionen und Architektur](/network-plus/network-services-connectivity-options-architecture/)
 
@@ -214,7 +214,7 @@ coverCaption: "Stärke deine Netzwerk-Karriere"
 - Geeignete Sendeleistungen für Funknetze einstellen
 - Client-Isolierung im Funknetz und Gastnetz-Isolierung konfigurieren
 - Preshared Keys (PSKs) und EAP (Extensible Authentication Protocol) verstehen
-- Geofencing und Captive Portal für mehr Funksicherheit erkunden
+- Geofencing und Anmeldeportal für mehr Funksicherheit erkunden
 - Aspekte für IoT-Zugriff und Absicherung von IoT-Geräten
 
 ### [Erkennungs- und Präventionsmethoden](/network-plus/network-plus-course-detection-prevention-methods/)
@@ -287,7 +287,7 @@ Internet cloud
     SW1 ===== SW2 ---- SRV1
      |         | \
    PC-A      PC-B AP1 )) LAP1
-                   AP2 )) IOT1
+                  AP2 )) IOT1
 ```
 
 - **R1** leitet die Campus-VLANs und ist über `10.255.0.0/30` mit R2 verbunden.
@@ -593,7 +593,7 @@ Setze jeweils einen Fehler um, ohne die Reparaturschritte weiter unten zu lesen.
 
 **Reparaturprüfung:** Stelle die erlaubte Liste auf SW2 auf `10,20,30,40,99` zurück, das Gateway von PC-A auf `10.10.10.1`, entferne die Null0-Route auf R2 und stelle `ip route 10.10.0.0 255.255.0.0 10.255.0.1` wieder her. Wiederhole die Basisbefehle und vergleiche die Ausgabe mit `00-connectivity.txt`.
 
-**Bestehensgrenze:** Identifiziere alle drei Fehler, vermeide unabhängige Änderungen, bewahre Nachweise vor und nach der Änderung, stelle jeden erforderlichen Dienst wieder her, erkläre jeden Paketpfad und kehre in den exakten Basisstand zurück.
+**Bestehenskriterium:** Identifiziere alle drei Fehler, vermeide sachfremde Änderungen, bewahre Nachweise vor und nach der Änderung, stelle jeden erforderlichen Dienst wieder her, erkläre jeden Paketpfad und kehre in den exakten Basisstand zurück.
 
 ## Aktueller Prüfungsumfang
 

@@ -1,7 +1,6 @@
 ---
 title: "Estrazione efficiente di Spacemesh con più GPU - massimizzate i vostri guadagni"
 date: 2023-08-18
-lastmod: 2026-12-08
 toc: true
 draft: false
 description: "Scoprite come ottimizzare il mining di Spacemesh utilizzando più GPU con l'algoritmo ecologico PoST e massimizzare i vostri guadagni."

@@ -191,16 +191,16 @@ coverCaption: "Propulsez votre carrière réseau"
 - Introduction au durcissement réseau
 - Bonnes pratiques de durcissement réseau
 - Sécurisation de SNMP (protocole simple de gestion de réseau)
-- Mise en œuvre du garde d'annonces de routeur (RA Guard)
+- Mise en œuvre de la protection contre les annonces de routeur (RA Guard)
 - Configuration de la sécurité des ports et de l'inspection ARP dynamique
-- Police du plan de contrôle et VLAN privés
+- Limitation du débit du plan de contrôle et VLAN privés
 
 ### [Sécurité physique et son importance](/network-plus/network-plus-course-importance-of-physical-security/)
 - Compréhension de l'importance de la sécurité physique
 - Mise en œuvre des bonnes pratiques de sécurité physique
 - Sécurisation des ports de commutation et désactivation des services inutiles
 - Changement des mots de passe par défaut et application de la complexité des mots de passe
-- Mise en œuvre de l'écoute DHCP et changement du VLAN par défaut
+- Mise en œuvre de l'inspection DHCP (DHCP snooping) et changement du VLAN par défaut
 
 ### [Gestion des correctifs et des micrologiciels](/network-plus/network-plus-course-firmware-and-patch-management/)
 - Importance de la gestion des correctifs et des micrologiciels dans la sécurité réseau
@@ -213,7 +213,7 @@ coverCaption: "Propulsez votre carrière réseau"
 - Mise en œuvre du filtrage MAC et d'un emplacement d'antenne approprié
 - Réglage des niveaux de puissance adaptés aux réseaux sans fil
 - Configuration de l'isolement des clients sans fil et de l'isolement du réseau invité
-- Compréhension des clés prépartagées (PSK) et d'EAP (protocole d'authentification extensible)
+- Compréhension des clés pré-partagées (PSK) et d'EAP (protocole d'authentification extensible)
 - Exploration du géorepérage et du portail captif pour renforcer la sécurité sans fil
 - Considérations sur l'accès IoT et la sécurisation des appareils IoT
 

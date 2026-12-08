@@ -1,0 +1,156 @@
+---
+title: "CompTIA SecAI+ (CY0-001)"
+date: 2025-01-01
+toc: true
+draft: false
+description: "Beheers de basisconcepten van AI voor het CompTIA SecAI+ CY0-001-examen. Leer machine learning, deep learning, transformers, taalmodellen, prompt engineering, modeloptimalisatie, gegevensbeveiliging, RAG en de veilige AI-levenscyclus."
+genre: ["CompTIA SecAI+ cursus", "AI-concepten", "Machine learning", "Deep learning", "Grote taalmodellen", "Generatieve AI", "Gegevensbeheer", "AI-beveiliging", "CY0-001", "Kunstmatige intelligentie"]
+tags: ["CompTIA SecAI+", "CY0-001", "machine learning", "deep learning", "transformers", "generatieve AI", "grote taalmodellen", "kleine taalmodellen", "prompt engineering", "systeemprompts", "fine-tuning", "quantisatie", "pruning", "retrieval-augmented generation", "embeddings", "vectoropslag", "data-herkomst", "data-provenance", "gegevensintegriteit", "AI-levenscyclus", "human-in-the-loop", "AI-grondbeginselen"]
+cover: "/img/cover/futuristic-data-center-cloud-computing-illustration.webp"
+coverAlt: "Een futuristisch datacenter gevuld met rijen gloeiende serverracks en holografische displays, tegen een donkere achtergrond met levendige blauwe en groene accenten."
+coverCaption: "Beheers de AI-grondbeginselen achter het CY0-001-examen"
+---
+
+[Klik hier om terug te gaan naar de CompTIA SecAI+ cursuspagina](/secai-plus-start/)
+
+**Basisconcepten van AI voor cyberbeveiliging** vormt **17%** van het **CompTIA SecAI+ (CY0-001)**-examen. Dit domein bouwt de gedeelde woordenschat op die u nodig hebt voordat u AI kunt beveiligen of inzetten om een netwerk te verdedigen. *U kunt een systeem niet beschermen dat u niet begrijpt, dus beheers eerst deze begrippen. Elk later domein gaat ervan uit.*
+
+AI is geen magie. Het is statistiek, data en rekenkracht die samenwerken. Zodra u ziet hoe modellen leren, hoe prompts ze sturen, hoe datakwaliteit hun gedrag bepaalt en hoe een model door zijn levenscyclus beweegt, worden de beveiligingsrisico's duidelijk en de verdedigingsmaatregelen logisch. Dit domein heeft drie doelstellingen: AI-typen en -technieken vergelijken, gegevensbeveiliging voor AI uitleggen en beveiliging gedurende de hele AI-levenscyclus uitleggen.
+
+## Grondslagen van AI en machine learning
+
+Het vakgebied is in lagen opgebouwd. Elke binnenlaag is een specifiekere benadering om systemen te bouwen die menselijk redeneren nabootsen.
+
+| Begrip | Wat het betekent |
+|------|---------------|
+| **Kunstmatige intelligentie (AI)** | Elk systeem dat menselijk redeneren of besluitvorming nabootst |
+| **Machine learning (ML)** | Systemen die patronen uit data leren in plaats van expliciete regels te volgen |
+| **Deep learning** | Machine learning met neurale netwerken van vele lagen om complexe patronen te modelleren |
+| **Generatieve AI** | AI die nieuwe inhoud maakt, zoals tekst, afbeeldingen, audio of code |
+| **Statistisch leren** | Conclusies trekken uit data met statistische methoden in plaats van handgeschreven logica |
+
+*Statistisch leren vormt de basis van alle machine learning. Bij een vraag over hoe een model "leert", is het antwoord bijna altijd patroonextractie uit data, niet geprogrammeerde regels.*
+
+## Belangrijke modelarchitecturen
+
+Een paar specifieke ontwerpen drijven moderne AI aan, en het examen verwacht dat u ze uit elkaar houdt.
+
+- Een **transformer** is de neurale-netwerkarchitectuur achter moderne taalmodellen. Hij gebruikt een attention-mechanisme om te wegen hoe delen van de invoer zich tot elkaar verhouden, waardoor hij lange context goed aankan.
+- Een **generative adversarial network (GAN)** koppelt twee concurrerende netwerken. Een generator maakt nepdata en een discriminator beoordeelt die, en de generator verbetert tot de discriminator zijn uitvoer niet meer van echte data kan onderscheiden.
+- **Natural language processing (NLP)** is het geheel van technieken waarmee machines menselijke taal begrijpen, interpreteren en produceren.
+- Een **large language model (LLM)** is een NLP-model dat op enorme tekstcorpora is getraind om taal te genereren en erover te redeneren.
+- Een **small language model (SLM)** is een compact model dat is afgestemd op efficiëntie en gebruik op het apparaat zelf, waar kosten, latentie en privacy belangrijk zijn.
+
+*GAN's zijn de motor achter deepfakes, die terugkomen in domein 3. Onthoud de combinatie generator tegen discriminator.*
+
+## Technieken voor modeltraining
+
+Hoe een model leert, bepaalt welke data het nodig heeft en waar het mis kan gaan.
+
+| Methode | Hoe het traint |
+|--------|---------------|
+| **Supervised learning** | Leert van gelabelde paren van invoer en uitvoer |
+| **Unsupervised learning** | Vindt structuur en clusters in ongelabelde data |
+| **Reinforcement learning** | Leert van beloningen en straffen tijdens interactie met een omgeving |
+| **Federated learning** | Traint lokaal en deelt modelupdates voor aggregatie in plaats van routinematig ruwe trainingsgegevens te bundelen |
+
+Federated learning vermindert routinematige overdracht van ruwe data, maar garandeert geen privacy. Modelupdates en het getrainde model kunnen informatie over deelnemers onthullen. Beoordeel de datastroom, pas passende bescherming toe zoals veilige aggregatie waar nodig, en test het privacyrisico. Zie [de analyse van NIST over privacyaanvallen op federated learning](https://www.nist.gov/blogs/cybersecurity-insights/privacy-attacks-federated-learning).
+
+Na de basistraining past u het model aan en verkleint u het voor productie:
+
+- **Fine-tuning** voegt extra training toe om een vooraf getraind model aan te passen aan een specifieke taak of domein.
+- **Pruning** verwijdert onnodige gewichten om een model te verkleinen zonder groot nauwkeurigheidsverlies.
+- **Quantisatie** verlaagt de numerieke precisie van gewichten om geheugen te besparen en sneller te draaien.
+- **Modelvalidatie** test een getraind model op achtergehouden data om te bevestigen dat het generaliseert in plaats van memoriseert.
+- Een **epoch** is één volledige doorgang van de hele trainingsdataset door het model.
+
+## Prompt engineering
+
+U stuurt het gedrag van een model via de prompts en rollen die u het geeft, zonder het opnieuw te trainen.
+
+- Een **systeemprompt** legt de rol, regels en beperkingen van het model vast voordat er gebruikersinvoer binnenkomt.
+- Een **gebruikersprompt** is de invoer die een persoon tijdens het gesprek levert.
+- Een **systeemrol** wijst de persona of functie toe die het model moet aannemen, zoals een strenge beveiligingsreviewer of een behulpzame docent.
+- Een **prompttemplate** is een herbruikbare, geparameteriseerde structuur voor consistente invoer en uitvoer. Het is geen autorisatiegrens.
+
+Het aantal voorbeelden dat u in de prompt opneemt, bepaalt ook het antwoord:
+
+| Techniek | Gegeven voorbeelden |
+|-----------|----------------|
+| **Zero-shot prompting** | Geen, het model vertrouwt op eerdere training |
+| **One-shot prompting** | Eén voorbeeld om te volgen |
+| **Multi-shot prompting** | Meerdere voorbeelden om het patroon vast te leggen |
+
+Prompttemplates en systeemprompts sturen gedrag. Handhaaf toegangs- en toolmachtigingen buiten het model. Test niet-vertrouwde invoer op het overschrijven van instructies.
+
+## Gegevensverwerking voor AI
+
+Modellen zijn alleen zo goed als hun data, dus u beheert en verifieert die bij elke stap.
+
+- **Gegevensopschoning** corrigeert of verwijdert onnauwkeurige, onvolledige en dubbele records.
+- **Gegevensverificatie** bevestigt dat data correct en geschikt is voor het doel voordat er wordt getraind.
+- **Data-herkomst (lineage)** documenteert het pad van data vanaf de oorsprong door elke transformatie.
+- **Data-provenance** stelt vast waar data oorspronkelijk vandaan kwam en hoe die is geproduceerd.
+- **Gegevensintegriteit** waarborgt dat data gedurende de hele levensduur nauwkeurig en ongewijzigd is.
+- **Gegevensaugmentatie** breidt een dataset uit door gewijzigde kopieën van bestaande records te maken.
+- **Gegevensbalancering** past klasseverhoudingen aan zodat het model niet bevooroordeeld raakt richting meerderheidsklassen.
+
+*Lineage versus provenance brengt mensen in de war. Provenance is de oorsprong, lineage is de volledige reis inclusief elke wijziging onderweg.*
+
+## Gegevenstypen
+
+Data komt in drie vormen, en de vorm bepaalt hoe u die opslaat en verwerkt.
+
+| Type | Structuur | Voorbeeld |
+|------|-----------|---------|
+| **Gestructureerd** | Strak schema van rijen en kolommen | Een relationele databasetabel |
+| **Semigestructureerd** | Tags of sleutels maar geen vast schema | JSON, XML of logbestanden |
+| **Ongestructureerd** | Geen vooraf bepaald model | Vrije tekst, afbeeldingen, audio of video |
+
+## Gronding met RAG
+
+Om uitvoer nauwkeurig en actueel te houden, grondt u een model in betrouwbare externe kennis in plaats van alleen te vertrouwen op wat het tijdens de training heeft gememoriseerd.
+
+- **Retrieval-augmented generation (RAG)** haalt relevante documenten op tijdens de query en voert ze aan het model, zodat het antwoord is gegrond in uw betrouwbare bronnen.
+- **Embeddings** zijn numerieke vectorrepresentaties van data die betekenis vastleggen, zodat vergelijkbare items dicht bij elkaar liggen in de vectorruimte.
+- **Vectoropslag** is een database van embeddings die snel gelijkeniszoeken ondersteunt om de meest relevante inhoud voor een query te vinden.
+- **Watermerken** voegen een verborgen, detecteerbare markering toe om AI-gegenereerde inhoud te identificeren of een model te vingerafdrukken.
+
+*RAG vermindert hallucinaties door het model feiten te geven om te citeren, maar de opgehaalde documenten worden een nieuw aanvalsoppervlak. Vergiftigde brondocumenten stromen rechtstreeks het antwoord in.*
+
+## De veilige AI-levenscyclus
+
+Beveiliging is geen stap die u achteraf toevoegt. U bouwt die in elke fase van de levenscyclus van modelontwikkeling in, van de eerste bedrijfsvraag tot doorlopend onderhoud.
+
+| Fase | Wat er gebeurt | Beveiligingsfocus |
+|-------|--------------|----------------|
+| **Bedrijfsscenario** | Definieer het probleem en bevestig dat het bij echte behoeften past | Stem het project af op bedrijfsdoelen voordat u uitgeeft |
+| **Gegevensverzameling** | Verzamel de data waarvan het model leert | Verifieer de betrouwbaarheid en echtheid van elke bron |
+| **Gegevensvoorbereiding** | Reinig, label, balanceer en transformeer de data | Bescherm de integriteit en verwijder gevoelige velden vroeg |
+| **Modelontwikkeling/-selectie** | Bouw of kies het model | Beoordeel modellen en bibliotheken van derden op toeleveringsrisico |
+| **Modelevaluatie** | Meet nauwkeurigheid, bias en robuustheid | Test tegen adversariële invoer, niet alleen schone data |
+| **Implementatie** | Breng het model in productie | Pas toegangscontroles, guardrails en versleuteling toe |
+| **Validatie** | Bevestig dat het geïmplementeerde model zich gedraagt zoals bedoeld | Controleer of het generaliseert en aan de eisen voldoet in productie |
+| **Monitoring en onderhoud** | Volg het live model in de tijd | Detecteer drift, misbruik, kostenpieken en verslechterde nauwkeurigheid |
+| **Feedback en iteratie** | Voer resultaten uit de praktijk terug naar verbetering | Bescherm de feedbacklus tegen vergiftiging en vertekening |
+
+*Het examen formuleert veel vragen als "in welke fase moet deze controle worden toegepast?" Koppel elke controle aan de fase in de levenscyclus in plaats van controles los te memoriseren.*
+
+Wanneer u uw databronnen kiest, zijn twee eigenschappen het belangrijkst:
+
+- **Betrouwbaarheid** betekent dat de bron degelijk is en vrij van kwaadaardige of laagwaardige records.
+- **Echtheid** betekent dat de data oprecht is en niet is vervalst of onderweg is gemanipuleerd.
+
+## Mensgericht AI-ontwerp
+
+Verantwoorde AI houdt mensen de controle over ingrijpende beslissingen. De doelstellingen noemen drie niveaus van menselijke betrokkenheid.
+
+- **Human-in-the-loop** plaatst een persoon in het beslispad om specifieke AI-uitvoer te beoordelen of goed te keuren voordat die ingaat.
+- **Menselijk toezicht** is de bredere, doorlopende supervisie op het gedrag en de uitkomsten van het hele systeem.
+- **Menselijke validatie** houdt in dat een persoon bevestigt dat de uitvoer van een model correct is voordat erop wordt vertrouwd of gehandeld.
+
+*Gebruik human-in-the-loop wanneer een individuele beslissing goedkeuring nodig heeft, en menselijk toezicht wanneer u het systeem als geheel bestuurt. Het onderscheid komt terug in zowel dit domein als domein 4.*
+
+## Volgende stappen
+
+Nu de grondbeginselen staan, gaat u verder naar [AI-systemen beveiligen](/secai-plus/securing-ai-systems/) om modellen tegen adversariële aanvallen te verdedigen, en daarna naar [AI-ondersteunde beveiliging](/secai-plus/ai-assisted-security/) om AI in te zetten voor verdediging. Ga terug naar de [CompTIA SecAI+ cursus](/secai-plus-start/) en bekijk [tips om CompTIA-examens te halen](/articles/tips-and-tricks-for-passing-comptia-exams/).

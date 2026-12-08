@@ -1,7 +1,6 @@
 ---
 title: "Exploitation efficace de Spacemesh avec plusieurs GPU - Maximisez vos gains"
 date: 2023-08-18
-lastmod: 2026-12-08
 toc: true
 draft: false
 description: "Apprenez à optimiser votre exploitation minière de Spacemesh en utilisant plusieurs GPU avec l'algorithme PoST respectueux de l'environnement et maximisez vos récompenses."

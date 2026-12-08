@@ -1,0 +1,156 @@
+---
+title: "CompTIA SecAI+ (CY0-001)"
+date: 2025-01-01
+toc: true
+draft: false
+description: "Stăpâniți conceptele de bază ale IA pentru examenul CompTIA SecAI+ CY0-001. Învățați învățarea automată, învățarea profundă, transformerele, modelele de limbaj, ingineria prompturilor, optimizarea modelelor, securitatea datelor, RAG și ciclul de viață securizat al IA."
+genre: ["Curs CompTIA SecAI+", "Concepte de IA", "Învățare automată", "Învățare profundă", "Modele de limbaj mari", "IA generativă", "Gestionarea datelor", "Securitatea IA", "CY0-001", "Inteligență artificială"]
+tags: ["CompTIA SecAI+", "CY0-001", "învățare automată", "învățare profundă", "transformere", "IA generativă", "modele de limbaj mari", "modele de limbaj mici", "ingineria prompturilor", "prompturi de sistem", "ajustare fină", "cuantizare", "tăiere", "generare augmentată prin recuperare", "embeddinguri", "stocare vectorială", "proveniența datelor", "originea datelor", "integritatea datelor", "ciclul de viață al IA", "om în buclă", "fundamentele IA"]
+cover: "/img/cover/futuristic-data-center-cloud-computing-illustration.webp"
+coverAlt: "Un centru de date futurist plin cu rânduri de rackuri de servere strălucitoare și afișaje holografice, pe un fundal întunecat cu accente vibrante de albastru și verde."
+coverCaption: "Stăpâniți fundamentele IA din spatele examenului CY0-001"
+---
+
+[Faceți clic aici pentru a reveni la pagina cursului CompTIA SecAI+](/secai-plus-start/)
+
+**Conceptele de bază ale IA legate de securitatea cibernetică** reprezintă **17%** din examenul **CompTIA SecAI+ (CY0-001)**. Acest domeniu construiește vocabularul comun de care aveți nevoie înainte de a putea securiza IA sau de a o folosi pentru a apăra o rețea. *Nu puteți proteja un sistem pe care nu îl înțelegeți, așa că stăpâniți mai întâi acești termeni. Fiecare domeniu ulterior îi presupune.*
+
+IA nu este magie. Este statistică, date și putere de calcul care lucrează împreună. Odată ce vedeți cum învață modelele, cum prompturile le direcționează, cum calitatea datelor le modelează comportamentul și cum un model parcurge ciclul de viață, riscurile de securitate devin evidente, iar apărarea capătă sens. Acest domeniu are trei obiective: compararea tipurilor și tehnicilor de IA, explicarea securității datelor pentru IA și explicarea securității de-a lungul ciclului de viață al IA.
+
+## Fundamentele IA și ale învățării automate
+
+Domeniul se organizează în straturi. Fiecare strat interior este o abordare mai specifică de construire a sistemelor care imită raționamentul uman.
+
+| Termen | Ce înseamnă |
+|------|---------------|
+| **Inteligență artificială (IA)** | Orice sistem care imită raționamentul sau luarea deciziilor umane |
+| **Învățare automată (ML)** | Sisteme care învață tipare din date în loc să urmeze reguli explicite |
+| **Învățare profundă** | Învățare automată care folosește rețele neuronale cu multe straturi pentru a modela tipare complexe |
+| **IA generativă** | IA care creează conținut nou, precum text, imagini, audio sau cod |
+| **Învățare statistică** | Extragerea de inferențe din date cu metode statistice, în loc de logică scrisă manual |
+
+*Învățarea statistică stă la baza întregii învățări automate. Când vedeți o întrebare despre modul în care un model „învață”, răspunsul este aproape întotdeauna extragerea de tipare din date, nu reguli programate.*
+
+## Arhitecturi cheie de modele
+
+Câteva modele specifice alimentează IA modernă, iar examenul așteaptă să le distingeți.
+
+- Un **transformer** este arhitectura de rețea neuronală din spatele modelelor de limbaj moderne. Folosește un mecanism de atenție pentru a cântări modul în care părțile intrării se raportează între ele, ceea ce îi permite să gestioneze bine contexte lungi.
+- O **rețea generativă adversarială (GAN)** împerechează două rețele concurente. Un generator creează date false, iar un discriminator le judecă, iar generatorul se îmbunătățește până când discriminatorul nu mai poate distinge rezultatul său de datele reale.
+- **Procesarea limbajului natural (NLP)** este ansamblul de tehnici care permit mașinilor să înțeleagă, să interpreteze și să producă limbaj uman.
+- Un **model de limbaj mare (LLM)** este un model NLP antrenat pe corpusuri uriașe de text pentru a genera și a raționa asupra limbajului.
+- Un **model de limbaj mic (SLM)** este un model compact ajustat pentru eficiență și utilizare pe dispozitiv, acolo unde contează costul, latența și confidențialitatea.
+
+*GAN-urile sunt motorul din spatele deepfake-urilor, care revin în domeniul 3. Rețineți împerecherea generator contra discriminator.*
+
+## Tehnici de antrenare a modelelor
+
+Modul în care învață un model determină ce date are nevoie și unde poate greși.
+
+| Metodă | Cum se antrenează |
+|--------|---------------|
+| **Învățare supervizată** | Învață din perechi de intrare și ieșire etichetate |
+| **Învățare nesupervizată** | Găsește structură și grupuri în date neetichetate |
+| **Învățare prin întărire** | Învață din recompense și penalizări pe măsură ce interacționează cu un mediu |
+| **Învățare federată** | Antrenează local și partajează actualizările modelului pentru agregare, în loc să adune în mod obișnuit înregistrări brute de antrenament |
+
+Învățarea federată reduce transferurile obișnuite de date brute, dar nu garantează confidențialitatea. Actualizările modelului și modelul antrenat pot dezvălui informații despre participanți. Evaluați fluxul de date, aplicați protecții adecvate, precum agregarea securizată, acolo unde este nevoie, și testați riscul de confidențialitate. Consultați [analiza NIST asupra atacurilor de confidențialitate în învățarea federată](https://www.nist.gov/blogs/cybersecurity-insights/privacy-attacks-federated-learning).
+
+După antrenarea de bază, adaptați și reduceți modelul pentru producție:
+
+- **Ajustarea fină** adaugă antrenare suplimentară pentru a adapta un model preantrenat la o sarcină sau un domeniu specific.
+- **Tăierea (pruning)** elimină ponderi inutile pentru a reduce un model fără pierderi majore de acuratețe.
+- **Cuantizarea** reduce precizia numerică a ponderilor pentru a economisi memorie și a rula mai rapid.
+- **Validarea modelului** testează un model antrenat pe date reținute separat pentru a confirma că generalizează, în loc să memoreze.
+- O **epocă** este o trecere completă a întregului set de date de antrenament prin model.
+
+## Ingineria prompturilor
+
+Direcționați comportamentul unui model prin prompturile și rolurile pe care i le oferiți, fără a-l reantrena.
+
+- Un **prompt de sistem** stabilește rolul, regulile și constrângerile modelului înainte să sosească orice intrare de la utilizator.
+- Un **prompt de utilizator** este intrarea pe care o furnizează o persoană în timpul conversației.
+- Un **rol de sistem** atribuie persona sau funcția pe care modelul trebuie să o adopte, precum un revizor de securitate strict sau un tutor util.
+- Un **șablon de prompt** este o structură reutilizabilă și parametrizată pentru intrări și ieșiri consecvente. Nu este o graniță de autorizare.
+
+Numărul de exemple incluse în prompt modelează și el răspunsul:
+
+| Tehnică | Exemple oferite |
+|-----------|----------------|
+| **Promptare zero-shot** | Niciunul, modelul se bazează pe antrenarea anterioară |
+| **Promptare one-shot** | Un singur exemplu de urmat |
+| **Promptare multi-shot** | Mai multe exemple pentru a stabili tiparul |
+
+Șabloanele de prompt și prompturile de sistem ghidează comportamentul. Impuneți permisiunile de acces și de utilizare a instrumentelor în afara modelului. Testați intrările nesigure pentru suprascrierea instrucțiunilor.
+
+## Procesarea datelor pentru IA
+
+Modelele sunt la fel de bune ca datele lor, așa că gestionați și verificați datele la fiecare pas.
+
+- **Curățarea datelor** corectează sau elimină înregistrările inexacte, incomplete și duplicate.
+- **Verificarea datelor** confirmă că datele sunt corecte și potrivite scopului înainte de antrenare.
+- **Proveniența datelor (lineage)** documentează traseul datelor de la origine prin fiecare transformare.
+- **Originea datelor (provenance)** stabilește de unde provin inițial datele și cum au fost produse.
+- **Integritatea datelor** asigură că datele sunt exacte și nemodificate pe durata vieții lor.
+- **Augmentarea datelor** extinde un set de date prin crearea de copii modificate ale înregistrărilor existente.
+- **Echilibrarea datelor** ajustează proporțiile claselor, astfel încât modelul să nu fie părtinitor față de clasele majoritare.
+
+*Confuzia între lineage și provenance îi încurcă pe mulți. Provenance este originea, lineage este călătoria completă, inclusiv fiecare schimbare pe parcurs.*
+
+## Tipuri de date
+
+Datele vin în trei forme, iar forma determină modul în care le stocați și le procesați.
+
+| Tip | Structură | Exemplu |
+|------|-----------|---------|
+| **Structurate** | Schemă rigidă de rânduri și coloane | Un tabel de bază de date relaționale |
+| **Semistructurate** | Etichete sau chei, dar fără schemă fixă | Fișiere JSON, XML sau jurnale |
+| **Nestructurate** | Fără model predefinit | Text liber, imagini, audio sau video |
+
+## Fundamentarea cu RAG
+
+Pentru a menține rezultatele exacte și actuale, fundamentați un model pe cunoștințe externe de încredere, în loc să vă bazați doar pe ce a memorat în timpul antrenării.
+
+- **Generarea augmentată prin recuperare (RAG)** recuperează documente relevante în momentul interogării și le oferă modelului, astfel încât răspunsul său să se bazeze pe sursele dumneavoastră de încredere.
+- **Embeddingurile** sunt reprezentări vectoriale numerice ale datelor care capturează sensul, astfel încât elementele similare stau aproape în spațiul vectorial.
+- **Stocarea vectorială** este o bază de date de embeddinguri care permite căutarea rapidă a similarității pentru a găsi conținutul cel mai relevant pentru o interogare.
+- **Marcarea cu watermark** încorporează un marcaj ascuns și detectabil pentru a identifica conținutul generat de IA sau pentru a lua amprenta unui model.
+
+*RAG reduce halucinațiile oferind modelului fapte pe care să le citeze, dar documentele recuperate devin o nouă suprafață de atac. Documentele sursă otrăvite ajung direct în răspuns.*
+
+## Ciclul de viață securizat al IA
+
+Securitatea nu este un pas adăugat la final. O integrați în fiecare etapă a ciclului de viață al dezvoltării modelului, de la prima întrebare de business până la întreținerea continuă.
+
+| Etapă | Ce se întâmplă | Focus de securitate |
+|-------|--------------|----------------|
+| **Caz de utilizare de business** | Definiți problema și confirmați că se potrivește nevoilor reale | Aliniați proiectul la obiectivele corporative înainte de a cheltui |
+| **Colectarea datelor** | Adunați datele din care modelul va învăța | Verificați fiabilitatea și autenticitatea fiecărei surse |
+| **Pregătirea datelor** | Curățați, etichetați, echilibrați și transformați datele | Protejați integritatea și eliminați devreme câmpurile sensibile |
+| **Dezvoltarea/selectarea modelului** | Construiți sau alegeți modelul | Verificați modelele și bibliotecile terțe pentru riscul din lanțul de aprovizionare |
+| **Evaluarea modelului** | Măsurați acuratețea, biasul și robustețea | Testați cu intrări adversariale, nu doar cu date curate |
+| **Implementarea** | Lansarea modelului în producție | Aplicați controale de acces, garduri de protecție și criptare |
+| **Validarea** | Confirmați că modelul implementat se comportă conform intenției | Verificați că generalizează și îndeplinește cerințele în producție |
+| **Monitorizare și întreținere** | Urmăriți modelul live în timp | Detectați derivă, abuz, creșteri de cost și scăderea acurateței |
+| **Feedback și iterație** | Reintroduce rezultatele din lumea reală în îmbunătățire | Protejați bucla de feedback împotriva otrăvirii și denaturării |
+
+*Examenul formulează multe întrebări ca „în ce etapă ar trebui aplicat acest control?”. Legați fiecare control de etapa sa din ciclul de viață, în loc să memorați controalele izolat.*
+
+Când alegeți sursele de date, două calități contează cel mai mult:
+
+- **Fiabilitatea** înseamnă că sursa este de încredere și lipsită de înregistrări malițioase sau de calitate scăzută.
+- **Autenticitatea** înseamnă că datele sunt autentice și nu au fost falsificate sau modificate în tranzit.
+
+## Proiectare IA centrată pe om
+
+IA responsabilă menține oamenii în controlul deciziilor importante. Obiectivele listează trei niveluri de implicare umană.
+
+- **Omul în buclă (human-in-the-loop)** plasează o persoană în traseul deciziei pentru a revizui sau aproba anumite rezultate ale IA înainte de a produce efecte.
+- **Supravegherea umană** este supravegherea mai largă și continuă a comportamentului și rezultatelor generale ale sistemului.
+- **Validarea umană** presupune ca o persoană să confirme că rezultatul unui model este corect înainte de a fi acceptat sau folosit.
+
+*Folosiți human-in-the-loop când o decizie individuală are nevoie de aprobare și supraveghere umană când guvernați sistemul în ansamblu. Distincția apare atât în acest domeniu, cât și în domeniul 4.*
+
+## Pașii următori
+
+Cu fundamentele stabilite, continuați cu [Securizarea sistemelor de IA](/secai-plus/securing-ai-systems/) pentru a apăra modelele împotriva atacurilor adversariale, apoi cu [Securitatea asistată de IA](/secai-plus/ai-assisted-security/) pentru a pune IA la lucru în apărare. Reveniți la [Cursul CompTIA SecAI+](/secai-plus-start/) și recapitulați [sfaturi pentru promovarea examenelor CompTIA](/articles/tips-and-tricks-for-passing-comptia-exams/).

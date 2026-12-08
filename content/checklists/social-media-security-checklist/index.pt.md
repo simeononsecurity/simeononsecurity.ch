@@ -47,7 +47,7 @@ Para orientações adicionais sobre a gestão de configurações de privacidade 
 ### 2. **Reconhecimento e prevenção de golpes em redes sociais:**
 Proteger você e seus funcionários contra golpes em redes sociais, tentativas de phishing e outras ameaças online é fundamental. Ao seguir estas boas práticas de conscientização em segurança, você pode mitigar os riscos associados ao uso das redes sociais:
 
-- [ ] **Eduque você e seus funcionários** sobre golpes comuns em redes sociais e tentativas de phishing. Mantenha-se informado sobre as táticas mais recentes usadas por criminosos cibernéticos para enganar usuários e obter acesso não autorizado a informações pessoais ou redes corporativas. Ofereça treinamento ou programas de conscientização para garantir que os funcionários entendam os riscos e saibam como identificar e responder a possíveis ameaças.
+- [ ] **Eduque a si mesmo e seus funcionários** sobre golpes comuns em redes sociais e tentativas de phishing. Mantenha-se informado sobre as táticas mais recentes usadas por criminosos cibernéticos para enganar usuários e obter acesso não autorizado a informações pessoais ou redes corporativas. Ofereça treinamento ou programas de conscientização para garantir que os funcionários entendam os riscos e saibam como identificar e responder a possíveis ameaças.
 
 - [ ] **Tenha cautela ao clicar em links suspeitos** ou interagir com pessoas ou grupos desconhecidos nas plataformas de redes sociais. Criminosos cibernéticos costumam usar mensagens atraentes ou táticas enganosas para induzir os usuários a clicar em links maliciosos ou compartilhar informações sensíveis. Evite clicar em links de fontes não confiáveis e tenha cuidado ao interagir com contas ou mensagens desconhecidas.
 
@@ -65,7 +65,7 @@ Gerenciar sua reputação pessoal e profissional nas redes sociais é essencial 
 
 - [ ] **Mantenha um tom e uma imagem profissionais** nas redes sociais que estejam alinhados com as diretrizes da sua organização. Sua presença nas redes sociais deve refletir sua identidade profissional e promover uma imagem positiva. Tenha cuidado com a linguagem e o conteúdo que compartilha, garantindo que sejam apropriados e respeitosos. Revise a política de redes sociais da sua organização para entender as expectativas e diretrizes para representar a empresa online.
 
-- [ ] **Participe de conversas positivas e construtivas** evitando conflitos ou discussões polêmicas. As plataformas de redes sociais oferecem oportunidades de networking e troca de ideias. Contribua para conversas significativas, compartilhe insights valiosos e apoie outras pessoas na sua comunidade profissional. No entanto, evite entrar em debates acalorados ou discussões que possam prejudicar sua reputação pessoal ou profissional.
+- [ ] **Participe de conversas positivas e construtivas** evitando conflitos ou discussões polêmicas. As plataformas de redes sociais oferecem oportunidades de networking e troca de ideias. Contribua para conversas significativas, compartilhe percepções valiosas e apoie outras pessoas na sua comunidade profissional. No entanto, evite entrar em debates acalorados ou discussões que possam prejudicar sua reputação pessoal ou profissional.
 
 
 
@@ -137,11 +137,11 @@ A segurança em redes sociais se refere às medidas e práticas adotadas para pr
 
 ### Por que a segurança em redes sociais é importante?
 
-A segurança em redes sociais é importante porque ajuda a resguardar informações pessoais, evita o roubo de identidade, protege contra cyberbullying e assédio e reduz o risco de ser vítima de golpes e ataques de phishing.
+A segurança em redes sociais é importante porque ajuda a resguardar informações pessoais, evita o roubo de identidade, protege contra ciberbullying e assédio e reduz o risco de ser vítima de golpes e ataques de phishing.
 
 ### Quais são os riscos das redes sociais?
 
-Os riscos das redes sociais incluem violações de privacidade, roubo de identidade, cyberbullying, assédio online, exposição a golpes e ataques de phishing, danos à reputação e disseminação de desinformação.
+Os riscos das redes sociais incluem violações de privacidade, roubo de identidade, ciberbullying, assédio online, exposição a golpes e ataques de phishing, danos à reputação e disseminação de desinformação.
 
 ### Como posso proteger minhas contas de redes sociais?
 

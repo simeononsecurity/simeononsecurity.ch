@@ -1,7 +1,6 @@
 ---
 title: "マルチGPUによる効率的なSpacemeshマイニング - 報酬を最大化する"
 date: 2023-08-18
-lastmod: 2026-12-08
 toc: true
 draft: false
 description: "環境に優しいPoSTアルゴリズムで複数のGPUを使用してSpacemeshマイニングを最適化し、報酬を最大化する方法を学びましょう。"

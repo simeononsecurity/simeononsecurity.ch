@@ -1,7 +1,6 @@
 ---
 title: "Exploatarea eficientă a Spacemesh cu mai multe GPU-uri - Maximizează-ți recompensa"
 date: 2023-08-18
-lastmod: 2026-12-08
 toc: true
 draft: false
 description: "Aflați cum să vă optimizați mineritul Spacemesh folosind mai multe GPU-uri cu ajutorul algoritmului PoST ecologic și să vă maximizați recompensele."

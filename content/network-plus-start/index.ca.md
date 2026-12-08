@@ -172,7 +172,7 @@ coverCaption: "Impulsa la teva carrera en xarxes"
 ### [Disponibilitat i resiliència de la xarxa](/network-plus/network-availability-resilience-enhancement/)
 - Explicació dels conceptes d'alta disponibilitat (HA) i de recuperació davant de desastres (DR)
 - Equilibri de càrrega i el seu paper per garantir la disponibilitat de la xarxa
-- Multipath i agrupació de NIC per a la redundància
+- Multicamí i agrupació de NIC per a la redundància
 - Maquinari redundant i clústers per millorar la resiliència de la xarxa
 - Suport d'instal·lacions i d'infraestructura per al temps de funcionament de la xarxa
 
@@ -249,7 +249,7 @@ coverCaption: "Impulsa la teva carrera en xarxes"
 
 ### [Resolució de problemes de connectivitat de cables](/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/)
 - Consideracions habituals sobre cables: rendiment, velocitat i distància
-- Comprensió dels cables blindats i no blindats, dels cables per a ple·num i per a muntants
+- Comprensió dels cables blindats i no blindats, dels cables de ple num i dels de muntant vertical
 - Exploració d'aplicacions de cable: cables rollover i de consola, cables creuats i Power over Ethernet
 - Resolució de problemes habituals de cable: atenuació, interferència, pinout incorrecte, ports defectuosos, circuit obert o curt i més
 - Eines essencials per diagnosticar cables: tenalla de crimpar, eina de punxar, generador de to, comprovador de cables i més
@@ -287,7 +287,7 @@ Internet cloud
     SW1 ===== SW2 ---- SRV1
      |         | \
    PC-A      PC-B AP1 )) LAP1
-                   AP2 )) IOT1
+                  AP2 )) IOT1
 ```
 
 - **R1** encamina les VLAN del campus i es connecta amb R2 a través de `10.255.0.0/30`.
