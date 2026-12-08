@@ -10,7 +10,7 @@ coverAlt: "Иллюстрация щита с увеличительным ст�
 coverCaption: "Защищать и открывать: Воспользуйтесь знаниями в области кибербезопасности."
 ---
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Как узнать о новейших CVE и агентах угроз?
 

@@ -12,7 +12,7 @@ coverAlt: "Illustration de professionnels examinant un projet partagé dans un e
 coverCaption: ""
 ---
 
-[Retour au cours de collaboration IA](https://simeononsecurity.com/ai-collaboration-course-start/)
+[Retour au cours de collaboration IA](/ai-collaboration-course-start/)
 
 **Reliez les agents de codage à des sources vérifiées**, et non à une identité de publication. Le contributeur charge POL-01, capture la base protégée et rédige PROP-042 dans une branche. Le mainteneur installe les contrôles de cohérence avant le début des propositions courantes. Cette leçon montre comment préserver les preuves et détecter une implémentation incohérente.
 

@@ -12,7 +12,7 @@ coverAlt: "サイバーセキュリティの作業環境で、専門家が共有
 coverCaption: ""
 ---
 
-[AI コラボレーションコースに戻る](https://simeononsecurity.com/ai-collaboration-course-start/)
+[AI コラボレーションコースに戻る](/ai-collaboration-course-start/)
 
 **管理者はチャットツールを接続する前に、職場での権限関係を設定します。** 製品と運用の責任者は、要件と手順書を Confluence Cloud で公開します。Jira Cloud はデリバリーを調整します。実装は GitHub が管理します。基盤を整えた後に専用のサンドボックスを構築します。権限の誤設定は、モデルの動作とは無関係に情報を露出させるためです。
 

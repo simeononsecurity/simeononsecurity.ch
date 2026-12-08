@@ -12,7 +12,7 @@ coverCaption: "Über die Hürden steigen: Navigieren durch sich verändernde Rah
 
 **Navigieren in der sich wandelnden Landschaft der Arbeitskraftrahmen: Auswirkungen für Cybersecurity-Fachleute**
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Einleitung
 

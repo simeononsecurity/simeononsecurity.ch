@@ -12,7 +12,7 @@ coverAlt: "Illustration von Fachleuten, die gemeinsame Projektarbeit in einem Cy
 coverCaption: ""
 ---
 
-[Zurück zum KI-Zusammenarbeitskurs](https://simeononsecurity.com/ai-collaboration-course-start/)
+[Zurück zum KI-Zusammenarbeitskurs](/ai-collaboration-course-start/)
 
 **Nicht programmierende Mitwirkende verwenden dieselben Autoritätsregeln im Browser.** Du liest GitHub-Quellen, erstellst mit einem genehmigten Chat-Tool einen Entwurf und reichst ein Issue oder eine Änderung in einem Branch ein. Der Maintainer führt die Prüfungen aus und veröffentlicht nach der Prüfung. Nutze diesen Workflow erst, wenn der Repository-Schutz aktiv ist, damit der Browserzugriff die Kontrollen des Coding-Agenten nicht umgeht.
 

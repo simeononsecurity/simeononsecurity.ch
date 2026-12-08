@@ -12,7 +12,7 @@ coverCaption: ""
 
 Nośniki wymienne, takie jak dyski twarde, dyski półprzewodnikowe (SSD), pamięci flash USB, płyty CD, DVD i Blu-ray, są integralną częścią dzisiejszego cyfrowego świata. Urządzenia te są powszechnie wykorzystywane do przechowywania i przesyłania poufnych danych, a kluczowe znaczenie ma zapewnienie, że zawarte w nich informacje nie wyciekną lub nie zostaną udostępnione osobom nieupoważnionym. W tym artykule omówimy zatwierdzone przez NIST sposoby sanityzacji wszystkich typów nośników wymiennych.
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Dlaczego dezynfekować nośniki wymienne?
 

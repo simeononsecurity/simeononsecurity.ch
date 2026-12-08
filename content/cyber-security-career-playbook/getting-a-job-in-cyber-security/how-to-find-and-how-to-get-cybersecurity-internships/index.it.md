@@ -10,7 +10,7 @@ coverAlt: "Un'immagine in stile cartone animato raffigurante uno studente che in
 coverCaption: "Sbloccate il vostro futuro nella cybersecurity con preziosi stage!"
 ---
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Stage di cybersecurity: Dove trovarli e come ottenerli
 

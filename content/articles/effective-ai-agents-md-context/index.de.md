@@ -20,7 +20,7 @@ coverAlt: Ein kleines Code-Repository mit einer Anweisungsdatei, die auf Anforde
 coverCaption: ''
 ---
 
-[Zurück zum praktischen KI-Workflow-Kurs](https://simeononsecurity.com/effective-ai-course-start/)
+[Zurück zum praktischen KI-Workflow-Kurs](/effective-ai-course-start/)
 
 **Gib einem Programmieragenten vor Änderungen eine kurze Übersicht.** Die Anweisungsdatei nennt maßgebliche Quelle, relevante Dateien, Testbefehl und Grenzen. Sie kopiert weder das ganze Projekt noch enthält sie Geheimnisse.
 
@@ -120,4 +120,4 @@ Bearbeite die Dateien noch nicht.
 
 **Lies danach [Aufgabenpakete für KI-Agenten](/articles/effective-ai-task-packets/)**, um die genehmigte Anforderung in einen begrenzten Auftrag umzuwandeln.
 
-**Kursnavigation:** [Zurück: Chat-Projekte](/articles/effective-ai-chat-projects/), [Kursübersicht](https://simeononsecurity.com/effective-ai-course-start/).
+**Kursnavigation:** [Zurück: Chat-Projekte](/articles/effective-ai-chat-projects/), [Kursübersicht](/effective-ai-course-start/).

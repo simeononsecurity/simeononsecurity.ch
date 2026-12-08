@@ -11,7 +11,7 @@ cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.w
 coverAlt: "Ilustrație cu profesioniști care revizuiesc împreună munca unui proiect într-un spațiu de lucru pentru securitate cibernetică"
 coverCaption: ""
 ---
-[Înapoi la cursul de colaborare AI](https://simeononsecurity.com/ai-collaboration-course-start/)
+[Înapoi la cursul de colaborare AI](/ai-collaboration-course-start/)
 
 **Verifică deriva înaintea sarcinilor și după o publicare întreruptă.** Compară versiunile surselor, versiunile adaptoarelor și starea livrării în depozit sau în sandboxul de lucru. Fă acest lucru după finalizarea unei piste. Astfel, rezumatele vechi nu devin autoritate actuală și păstrezi un istoric de recuperare care poate fi revizuit.
 

@@ -59,7 +59,7 @@ W kompaktowych systemach edge dominują dwa podejścia. Wybór jednego z nich z 
 
 Sprzęt do kompaktowych wdrożeń edge różni się od serwera w szafie kolokacyjnej. **Objętość, pobór mocy i emisja ciepła są ważniejsze niż sama liczba rdzeni.**
 
-- **Thin klient** przerobiony na firewall lub lekki host hypervisora, taki jak [HP t740](https://amzn.to/3Td6xJE) opisany w naszym [budżetowym przewodniku budowy 10G pfSense](https://simeononsecurity.com/guides/budget-friendly-10g-pfsense-build-hp-t740/), pobiera najwyżej 50 W i zajmuje około litra.
+- **Thin klient** przerobiony na firewall lub lekki host hypervisora, taki jak [HP t740](https://amzn.to/3Td6xJE) opisany w naszym [budżetowym przewodniku budowy 10G pfSense](/guides/budget-friendly-10g-pfsense-build-hp-t740/), pobiera najwyżej 50 W i zajmuje około litra.
 - **Bezwiatrakowe urządzenie firewall w formacie mini PC**, na przykład [Protectli Vault](https://www.protectli.com/), ogranicza możliwość rozbudowy, ale ma zamkniętą obudowę odporną na kurz i nie zawiera ruchomych części, które mogłyby się zepsuć.
 - **Serwer w małej obudowie** (Dell OptiPlex Micro, Lenovo ThinkCentre Tiny lub podobny) mieści więcej pamięci RAM i danych niż thin klient, a nadal pasuje do walizki transportowej.
 - **Klaster komputerów jednopłytkowych** (Raspberry Pi 4/5 lub podobne) ogranicza wagę i pobór mocy dla zadań bez zależności od x86.
@@ -161,4 +161,4 @@ Sprzęt i obudowa rozwiązują tylko połowę problemu. Druga połowa to zasilan
 
 Informacje o łączności i bezpieczeństwie tej samej konfiguracji zawiera [część trzecia: łączność i ochrona danych w węzłach edge](/articles/field-deployable-connectivity-and-data-security-for-edge-nodes/). Mniejsze, łatwe do przeoczenia szczegóły opisuje [część czwarta: krótkie wskazówki IT do pracy w terenie](/articles/field-it-tidbits-beyond-the-mini-datacenter/).
 
-Jeśli potrzebujesz konkretnego, niedrogiego punktu wyjścia dla warstwy komputerowej i firewalla, nasz przewodnik [budowy budżetowego 10G pfSense z HP t740](https://simeononsecurity.com/guides/budget-friendly-10g-pfsense-build-hp-t740/) przedstawia rzeczywisty przykład.
+Jeśli potrzebujesz konkretnego, niedrogiego punktu wyjścia dla warstwy komputerowej i firewalla, nasz przewodnik [budowy budżetowego 10G pfSense z HP t740](/guides/budget-friendly-10g-pfsense-build-hp-t740/) przedstawia rzeczywisty przykład.

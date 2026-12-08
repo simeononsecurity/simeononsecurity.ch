@@ -277,8 +277,8 @@ ______
 Commencez par une catégorie et un exercice. Ajoutez une deuxième catégorie après avoir terminé et documenté la première. L'objectif est d'approfondir une enquête, pas de créer une liste d'outils.
 
 - **[Tutoriel de laboratoire SOC Microsoft à domicile](/articles/microsoft-soc-home-lab-2026/)** construit l'environnement nécessaire à ces exercices.
-- **[Créer un laboratoire informatique à domicile](https://simeononsecurity.com/it-career-playbook/getting-started-in-it/building-an-it-home-lab/)** décrit l'infrastructure sous-jacente à un laboratoire de sécurité.
-- **[Conseils pour rédiger un CV informatique](https://simeononsecurity.com/it-career-playbook/getting-a-job-in-it/it-resume-writing-tips/)** montre comment présenter un laboratoire documenté comme une expérience pratique.
+- **[Créer un laboratoire informatique à domicile](/it-career-playbook/getting-started-in-it/building-an-it-home-lab/)** décrit l'infrastructure sous-jacente à un laboratoire de sécurité.
+- **[Conseils pour rédiger un CV informatique](/it-career-playbook/getting-a-job-in-it/it-resume-writing-tips/)** montre comment présenter un laboratoire documenté comme une expérience pratique.
 - **[Les cinq principaux vecteurs de cyberattaque et leurs mesures d'atténuation](/articles/the-top-five-cyber-attack-vectors-and-mitigations/)** réduit la liste aux vecteurs les plus fréquents.
 
 **Sources :** les catégories d'attaque et leurs sous-types suivent l'[aperçu CrowdStrike des cyberattaques courantes](https://www.crowdstrike.com/en-us/cybersecurity-101/cyberattacks/common-cyberattacks/) de Kurt Baker. Les liens vers les produits et les références renvoient à la documentation Microsoft.

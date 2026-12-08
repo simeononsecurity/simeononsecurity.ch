@@ -20,7 +20,7 @@ coverAlt: Un petit dépôt de code avec un fichier d’instructions pointant ver
 coverCaption: ''
 ---
 
-[Retour au cours pratique sur les flux de travail IA](https://simeononsecurity.com/effective-ai-course-start/)
+[Retour au cours pratique sur les flux de travail IA](/effective-ai-course-start/)
 
 **Donnez une courte carte à l’agent de codage avant de lui demander des modifications.** Le fichier d’instructions doit indiquer la source de référence, les fichiers utiles, la commande de test et les limites. Ne copiez pas tout le projet et n’y placez aucun secret.
 
@@ -120,4 +120,4 @@ Ne modifie pas encore les fichiers.
 
 **Continuez avec [Paquets de tâches pour agents IA](/articles/effective-ai-task-packets/)** pour transformer l’exigence approuvée en demande de modification délimitée.
 
-**Navigation du cours :** [Précédent : Projets de chat](/articles/effective-ai-chat-projects/), [Plan du cours](https://simeononsecurity.com/effective-ai-course-start/).
+**Navigation du cours :** [Précédent : Projets de chat](/articles/effective-ai-chat-projects/), [Plan du cours](/effective-ai-course-start/).

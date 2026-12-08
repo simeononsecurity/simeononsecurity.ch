@@ -10,7 +10,7 @@ coverAlt: "サイバーセキュリティ・プロジェクトに協力する多
 coverCaption: "可能性を解き放つ：サイバーセキュリティのプロフェッショナルを成功に導く"
 ---
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 #はじめに
 

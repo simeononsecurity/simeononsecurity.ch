@@ -11,7 +11,7 @@ coverAlt: "Illustration de bande dessinée présentant différents dispositifs e
 coverCaption: "Libérer la puissance des réseaux sans fil"
 ---
 
-#### [Click Here to Return To the Network Plus Course Page](https://simeononsecurity.com/network-plus-start)
+#### [Click Here to Return To the Network Plus Course Page](/network-plus-start)
 
 Les réseaux sans fil jouent un rôle crucial dans notre monde interconnecté, en permettant une communication et un accès à l'internet sans faille. Dans le cadre de l'examen de certification **CompTIA Network+**, il est essentiel de comprendre les différentes normes et technologies sans fil. Dans cet article, nous allons explorer les **normes 802.11**, les fréquences, la portée, la liaison des canaux, les types d'antennes, les normes de cryptage et les configurations SSID couramment utilisées dans les réseaux sans fil.
 

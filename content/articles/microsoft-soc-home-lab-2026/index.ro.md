@@ -196,4 +196,4 @@ Un laborator demonstrează practică individuală. **Munca într-un SOC de produ
 
 **Finalizează o investigație documentată** înainte să adaugi o altă sarcină. Apoi adaugă un server, un exercițiu de identitate sau o regulă de detectare cu o condiție clară de testare. Notează ce înveți din componentă și cât costă.
 
-Folosește [ghidul de laborator IT](https://simeononsecurity.com/it-career-playbook/getting-started-in-it/building-an-it-home-lab/) pentru practica de infrastructură și [ghidul de CV IT](https://simeononsecurity.com/it-career-playbook/getting-a-job-in-it/it-resume-writing-tips/) pentru a-ți prezenta munca. Păstrează următorul proiect suficient de restrâns pentru a explica configurarea, dovezile și curățarea.
+Folosește [ghidul de laborator IT](/it-career-playbook/getting-started-in-it/building-an-it-home-lab/) pentru practica de infrastructură și [ghidul de CV IT](/it-career-playbook/getting-a-job-in-it/it-resume-writing-tips/) pentru a-ți prezenta munca. Păstrează următorul proiect suficient de restrâns pentru a explica configurarea, dovezile și curățarea.

@@ -187,7 +187,7 @@ O [guia do agente de programação local Strata](/articles/strata-opencode-local
 6. **Meça o sistema.** Registre potência na tomada, velocidade de saída, velocidade de entrada, tamanho do contexto e tentativas.
 7. **Teste o trabalho aceito.** Compare tarefas concluídas e esforço de revisão, não somente tokens por segundo.
 
-O [guia que compara IA local e ChatGPT](https://simeononsecurity.com/articles/local-ai-vs-chatgpt-how-close-are-we/) aborda os compromissos de capacidade dos modelos. Use esta lista de privacidade junto com o teste de qualidade.
+O [guia que compara IA local e ChatGPT](/articles/local-ai-vs-chatgpt-how-close-are-we/) aborda os compromissos de capacidade dos modelos. Use esta lista de privacidade junto com o teste de qualidade.
 
 ## Referências
 

@@ -12,7 +12,7 @@ coverAlt: "Un agente principal asigna tareas separadas de investigación y revis
 coverCaption: ""
 ---
 
-[Volver al curso de flujos de trabajo prácticos de IA](https://simeononsecurity.com/effective-ai-course-start/)
+[Volver al curso de flujos de trabajo prácticos de IA](/effective-ai-course-start/)
 
 **Delega una pregunta independiente cuando requiera suficiente trabajo para justificar una sesión separada.** Un agente de trabajo inspecciona fuentes, revisa pruebas o prepara un cambio acotado desde su propio contexto. El agente principal comprueba e integra el resultado. Esta lección usa una comparación de documentación como ejemplo mientras la sesión principal mantiene la pequeña tarea de laboratorio.
 
@@ -114,6 +114,6 @@ Decisión: conserva un mapa compartido breve y una importación de Claude.
 
 ## Próximos pasos
 
-**Continúa con [Ciclos de objetivos acotados](/articles/effective-ai-bounded-agent-loops/)**. Para gobernanza de equipos más amplia que este pequeño laboratorio, sigue el [Curso de implementación de colaboración con IA](https://simeononsecurity.com/ai-collaboration-course-start/).
+**Continúa con [Ciclos de objetivos acotados](/articles/effective-ai-bounded-agent-loops/)**. Para gobernanza de equipos más amplia que este pequeño laboratorio, sigue el [Curso de implementación de colaboración con IA](/ai-collaboration-course-start/).
 
-**Navegación del curso:** [Anterior: Verificación de resultados](/articles/effective-ai-output-verification/), [Índice del curso](https://simeononsecurity.com/effective-ai-course-start/).
+**Navegación del curso:** [Anterior: Verificación de resultados](/articles/effective-ai-output-verification/), [Índice del curso](/effective-ai-course-start/).

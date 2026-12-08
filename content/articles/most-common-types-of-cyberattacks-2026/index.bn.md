@@ -277,8 +277,8 @@ ______
 একটি শ্রেণি ও একটি অনুশীলন দিয়ে শুরু করুন। প্রথমটি শেষ করে নথিবদ্ধ করার পর দ্বিতীয় শ্রেণি যোগ করুন। লক্ষ্য একটি তদন্ত গভীরভাবে বোঝা, টুলের তালিকা তৈরি করা নয়।
 
 - **[Microsoft SOC Home Lab গাইড](/articles/microsoft-soc-home-lab-2026/)** এসব অনুশীলনের পরিবেশ তৈরি করে।
-- **[ঘরোয়া IT ল্যাব তৈরি](https://simeononsecurity.com/it-career-playbook/getting-started-in-it/building-an-it-home-lab/)** নিরাপত্তা ল্যাবের পেছনের অবকাঠামো ব্যাখ্যা করে।
-- **[IT রিজিউমে লেখার পরামর্শ](https://simeononsecurity.com/it-career-playbook/getting-a-job-in-it/it-resume-writing-tips/)** নথিবদ্ধ ল্যাবকে ব্যবহারিক অভিজ্ঞতা হিসেবে দেখানোর উপায় জানায়।
+- **[ঘরোয়া IT ল্যাব তৈরি](/it-career-playbook/getting-started-in-it/building-an-it-home-lab/)** নিরাপত্তা ল্যাবের পেছনের অবকাঠামো ব্যাখ্যা করে।
+- **[IT রিজিউমে লেখার পরামর্শ](/it-career-playbook/getting-a-job-in-it/it-resume-writing-tips/)** নথিবদ্ধ ল্যাবকে ব্যবহারিক অভিজ্ঞতা হিসেবে দেখানোর উপায় জানায়।
 - **[শীর্ষ পাঁচ সাইবার আক্রমণ ভেক্টর ও প্রতিরোধের উপায়](/articles/the-top-five-cyber-attack-vectors-and-mitigations/)** তালিকাকে সবচেয়ে বেশি দেখা ভেক্টরগুলোতে সীমিত করে।
 
 **তথ্যসূত্র:** আক্রমণের শ্রেণি ও উপধরন Kurt Baker-এর [সাধারণ সাইবার আক্রমণ সম্পর্কে CrowdStrike-এর পর্যালোচনা](https://www.crowdstrike.com/en-us/cybersecurity-101/cyberattacks/common-cyberattacks/) অনুসরণ করে। পণ্য ও রেফারেন্স লিংক Microsoft নথিতে যায়।

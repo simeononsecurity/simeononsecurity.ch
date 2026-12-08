@@ -20,7 +20,7 @@ coverAlt: Un piccolo repository di codice con un file di istruzioni che indica r
 coverCaption: ''
 ---
 
-[Torna al corso pratico sui flussi di lavoro IA](https://simeononsecurity.com/effective-ai-course-start/)
+[Torna al corso pratico sui flussi di lavoro IA](/effective-ai-course-start/)
 
 **Dai all’agente di programmazione una breve mappa prima di chiedere modifiche.** Il file di istruzioni deve indicare la fonte attendibile, i file pertinenti, il comando di test e i limiti. Non duplicare il progetto e non includere segreti.
 
@@ -120,4 +120,4 @@ Non modificare ancora i file.
 
 **Continua con [Pacchetti di attività per agenti IA](/articles/effective-ai-task-packets/)** per trasformare il requisito approvato in una richiesta di modifica circoscritta.
 
-**Navigazione del corso:** [Precedente: Progetti di chat](/articles/effective-ai-chat-projects/), [Schema del corso](https://simeononsecurity.com/effective-ai-course-start/).
+**Navigazione del corso:** [Precedente: Progetti di chat](/articles/effective-ai-chat-projects/), [Schema del corso](/effective-ai-course-start/).

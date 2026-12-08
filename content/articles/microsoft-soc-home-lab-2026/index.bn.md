@@ -196,4 +196,4 @@ Intune-এ **Endpoint security > Defender for Endpoint** (এন্ডপয়�
 
 আরেকটি কাজের চাপ যোগ করার আগে **একটি নথিভুক্ত তদন্ত শেষ করুন**। তারপর স্পষ্ট পরীক্ষার শর্তসহ সার্ভার, পরিচয় অনুশীলন বা শনাক্তকরণ নিয়ম যোগ করুন। নতুন উপাদান কী শেখায় ও কত খরচ করে লিখুন।
 
-ইনফ্রাস্ট্রাকচার অনুশীলনে [আইটি হোম ল্যাব নির্দেশিকা](https://simeononsecurity.com/it-career-playbook/getting-started-in-it/building-an-it-home-lab/) এবং কাজ উপস্থাপনে [IT resume নির্দেশিকা](https://simeononsecurity.com/it-career-playbook/getting-a-job-in-it/it-resume-writing-tips/) ব্যবহার করুন। পরের প্রকল্প ছোট রাখুন, যেন সেটআপ, প্রমাণ ও পরিষ্কার করার ধাপ ব্যাখ্যা করা যায়।
+ইনফ্রাস্ট্রাকচার অনুশীলনে [আইটি হোম ল্যাব নির্দেশিকা](/it-career-playbook/getting-started-in-it/building-an-it-home-lab/) এবং কাজ উপস্থাপনে [IT resume নির্দেশিকা](/it-career-playbook/getting-a-job-in-it/it-resume-writing-tips/) ব্যবহার করুন। পরের প্রকল্প ছোট রাখুন, যেন সেটআপ, প্রমাণ ও পরিষ্কার করার ধাপ ব্যাখ্যা করা যায়।

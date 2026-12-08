@@ -12,7 +12,7 @@ coverAlt: "একটি ছোট এজেন্ট লুপ সম্পা�
 coverCaption: ""
 ---
 
-[ব্যবহারিক AI কর্মপ্রবাহ কোর্সে ফিরে যান](https://simeononsecurity.com/effective-ai-course-start/)
+[ব্যবহারিক AI কর্মপ্রবাহ কোর্সে ফিরে যান](/effective-ai-course-start/)
 
 **একটি লক্ষ্য লুপ কাজ পুনরাবৃত্তি করে, যতক্ষণ না নির্ধারিত ফল যাচাইয়ে উত্তীর্ণ হয় বা থামার নিয়ম কার্যকর হয়।** কার্যকর লুপ বর্তমান অবস্থা পড়ে, একটি সীমিত পদক্ষেপ নেয়, ফল যাচাই করে এবং কী ঘটেছে তা লিখে রাখে। “চেষ্টা চালিয়ে যাও” ধরনের খোলা নির্দেশের নির্ভরযোগ্য সমাপ্তির নিয়ম নেই।
 
@@ -148,4 +148,4 @@ if __name__ == "__main__":
 
 ঐচ্ছিক [বিশেষায়িত এজেন্ট মূল্যায়ন](/articles/effective-ai-specialized-agent-evaluation/) চালিয়ে যান, অথবা সরাসরি [AI কর্মপ্রবাহ কোর্সের সমাপনী প্রকল্পে](/articles/effective-ai-capstone/) যান। রানটাইমের বিকল্প জানতে [এজেন্ট হারনেস নির্দেশিকা](/articles/best-ai-agent-harnesses/) পড়ুন।
 
-**কোর্স নেভিগেশন:** [আগের পাঠ: এজেন্ট দায়িত্ব বণ্টন](/articles/effective-ai-agent-delegation/), [কোর্সের রূপরেখা](https://simeononsecurity.com/effective-ai-course-start/).
+**কোর্স নেভিগেশন:** [আগের পাঠ: এজেন্ট দায়িত্ব বণ্টন](/articles/effective-ai-agent-delegation/), [কোর্সের রূপরেখা](/effective-ai-course-start/).

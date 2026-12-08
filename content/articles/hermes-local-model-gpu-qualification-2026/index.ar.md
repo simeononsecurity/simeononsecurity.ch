@@ -584,5 +584,5 @@ coverCaption: ""
 - [إعداد موفري Hermes Agent ومتطلبات السياق](https://github.com/NousResearch/hermes-agent/blob/main/website/docs/integrations/providers.md)
 - [مواصفات NVIDIA GeForce RTX 3060 Ti](https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3060-3060ti/)
 - [مواصفات NVIDIA GeForce RTX 5060 Ti](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5060-family/)
-- [نظرة عامة على Hermes Agent](https://simeononsecurity.com/hermes-local-ai-broker-course/01-hermes-agent-overview/)
-- [اختيار واجهة خلفية لنموذج محلي](https://simeononsecurity.com/hermes-local-ai-broker-course/02-choose-a-backend/)
+- [نظرة عامة على Hermes Agent](/hermes-local-ai-broker-course/01-hermes-agent-overview/)
+- [اختيار واجهة خلفية لنموذج محلي](/hermes-local-ai-broker-course/02-choose-a-backend/)

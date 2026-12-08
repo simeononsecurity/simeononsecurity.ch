@@ -12,7 +12,7 @@ coverAlt: "プロジェクト概要、参照ファイル、個別の会話を整
 coverCaption: ""
 ---
 
-[実践AIワークフローコースに戻る](https://simeononsecurity.com/effective-ai-course-start/)
+[実践AIワークフローコースに戻る](/effective-ai-course-start/)
 
 複数の会話で目的を共有する場合は、**プロジェクトを作成します**。安定した指示と承認済みの参照ファイルを1か所にまとめます。会話ごとに1つのタスクを扱います。このレッスンでは、個人データを使わずに練習できる架空の地域ワークショップを使います。
 
@@ -140,4 +140,4 @@ approved-schedule.md、改訂1
 
 **[AGENTS.mdリポジトリコンテキスト](/articles/effective-ai-agents-md-context/)に進みます。**次のレッスンでは、チャットプロジェクトからローカルコードリポジトリへ移ります。
 
-**コース案内:** [前へ: ワークフローの基礎](/articles/effective-ai-workflow-foundations/)、[コース概要](https://simeononsecurity.com/effective-ai-course-start/)。
+**コース案内:** [前へ: ワークフローの基礎](/articles/effective-ai-workflow-foundations/)、[コース概要](/effective-ai-course-start/)。

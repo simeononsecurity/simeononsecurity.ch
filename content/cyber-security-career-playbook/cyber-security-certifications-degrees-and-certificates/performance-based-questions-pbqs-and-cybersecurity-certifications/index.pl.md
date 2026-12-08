@@ -10,7 +10,7 @@ coverAlt: "Profesjonalista w pelerynie superbohatera z tarczą reprezentującą 
 coverCaption: "Zdobądź certyfikaty cyberbezpieczeństwa i uwolnij swój potencjał superbohatera!"
 ---
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Wzrost liczby pytań opartych na wynikach (PBQ) i certyfikatów cyberbezpieczeństwa
 

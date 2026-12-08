@@ -10,7 +10,7 @@ coverAlt: "Een cartoonillustratie van een persoon die van de IT-wereld naar de w
 coverCaption: "Verhoog je carrière: Ga de uitdaging aan op het gebied van cyberbeveiliging!"
 ---
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 **Hoe over te stappen van IT naar Cyberbeveiliging**
 

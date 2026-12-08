@@ -10,7 +10,7 @@ coverAlt: "Un professionista con un mantello da supereroe, in piedi davanti allo
 coverCaption: "Un professionista della cybersecurity, il guardiano della sicurezza digitale, dotato dello scudo di protezione contro le minacce informatiche."
 ---
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## La sicurezza informatica è una buona carriera? Tutto quello che c'è da sapere
 

@@ -12,7 +12,7 @@ coverAlt: "स्रोत फ़ाइलों, परीक्षण नत�
 coverCaption: ""
 ---
 
-[व्यावहारिक AI कार्यप्रवाह पाठ्यक्रम पर लौटें](https://simeononsecurity.com/effective-ai-course-start/)
+[व्यावहारिक AI कार्यप्रवाह पाठ्यक्रम पर लौटें](/effective-ai-course-start/)
 
 **नया आउटपुट फ़ॉर्मेट बनाएँ और उसका व्यवहार प्रमाणित करें।** पहले आपने स्टेटस फ़िल्टर जोड़ा था। यह कैपस्टोन नई लैब से शुरू होता है और दूसरे प्रोग्राम के पढ़ने के लिए JSON रिपोर्ट जोड़ता है। नई आवश्यकता जाँचती है कि आप अपने कार्यप्रवाह को किसी दूसरे फ़ीचर पर लागू करते हैं।
 
@@ -271,6 +271,6 @@ if __name__ == "__main__":
 
 ## आगे के कदम
 
-**पूरा प्रमाण रिकॉर्ड सहेजें।** उन्नत टीम प्रकाशन और सिस्टमों के बीच अधिकार के लिए [AI सहयोग कार्यान्वयन पाठ्यक्रम](https://simeononsecurity.com/ai-collaboration-course-start/) जारी रखें।
+**पूरा प्रमाण रिकॉर्ड सहेजें।** उन्नत टीम प्रकाशन और सिस्टमों के बीच अधिकार के लिए [AI सहयोग कार्यान्वयन पाठ्यक्रम](/ai-collaboration-course-start/) जारी रखें।
 
-**पाठ्यक्रम नेविगेशन:** [पिछला अनिवार्य: सीमित लूप](/articles/effective-ai-bounded-agent-loops/), [वैकल्पिक: विशिष्ट एजेंट मूल्यांकन](/articles/effective-ai-specialized-agent-evaluation/), [पाठ्यक्रम रूपरेखा](https://simeononsecurity.com/effective-ai-course-start/).
+**पाठ्यक्रम नेविगेशन:** [पिछला अनिवार्य: सीमित लूप](/articles/effective-ai-bounded-agent-loops/), [वैकल्पिक: विशिष्ट एजेंट मूल्यांकन](/articles/effective-ai-specialized-agent-evaluation/), [पाठ्यक्रम रूपरेखा](/effective-ai-course-start/).

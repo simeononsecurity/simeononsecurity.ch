@@ -11,7 +11,7 @@ coverAlt: "Eine Gruppe von Fachleuten, die zusammenarbeiten, um ein Schild zu sc
 coverCaption: "Entfesseln Sie die Kraft des gemeinschaftlichen Cybersecurity-Schutzes."
 ---
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Sollte ich einen Teil der Cybersicherheit auslagern?
 

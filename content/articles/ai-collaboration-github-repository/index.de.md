@@ -12,7 +12,7 @@ coverAlt: "Illustration von Fachleuten, die gemeinsame Projektarbeit in einer Cy
 coverCaption: ""
 ---
 
-[Zurück zum KI-Zusammenarbeitskurs](https://simeononsecurity.com/ai-collaboration-course-start/)
+[Zurück zum KI-Zusammenarbeitskurs](/ai-collaboration-course-start/)
 
 **Der Maintainer baut nach der Charter-Genehmigung die GitHub-zentrierte Veröffentlichungsgrenze.** Anforderungen, Konfiguration, Richtlinie und Runbooks liegen in einem Wegwerf-Repository. Mitwirkende schlagen Änderungen über Issues und Pull Requests vor. Du legst fest, wo genehmigte Fakten liegen, und blockierst ungeprüfte Änderungen, bevor du Agenten anschließt.
 

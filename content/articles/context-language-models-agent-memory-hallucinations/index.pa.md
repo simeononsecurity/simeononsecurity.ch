@@ -182,7 +182,7 @@ next_step: Test empty input before changing the formatter
 
 ਅਧਿਕਾਰਕ ਰਿਪੋਜ਼ਟਰੀ **CC BY-NC 4.0** ਸ਼ਰਤਾਂ ਹੇਠ ਉਪਲਬਧ ਹੈ। ਵਪਾਰਕ ਪ੍ਰੋਜੈਕਟ ਵਿੱਚ ਲਾਗੂਕਰਨ ਵਰਤਣ ਤੋਂ ਪਹਿਲਾਂ [ਲਾਇਸੈਂਸ](https://github.com/facebookresearch/context-language-models/blob/main/LICENSE) ਪੜ੍ਹੋ। ਸਰੋਤ ਕੋਡ ਖੁੱਲ੍ਹਾ ਹੋਣ ਨਾਲ ਬੇਰੋਕ ਵਪਾਰਕ ਵਰਤੋਂ ਦੀ ਇਜਾਜ਼ਤ ਆਪਣੇ ਆਪ ਨਹੀਂ ਮਿਲਦੀ।
 
-**ਭਰੋਸੇਯੋਗ ਤਰੀਕੇ ਨਾਲ ਕੰਮ ਪੂਰਾ ਕਰਨਾ ਹੀ ਟੀਚਾ ਹੈ।** ਤਰੀਕਾ ਉਦੋਂ ਹੀ ਰੱਖੋ ਜਦੋਂ ਉਹ ਸਬੂਤਾਂ ਦੀ ਜਾਂਚ ਕਮਜ਼ੋਰ ਕੀਤੇ ਬਿਨਾਂ ਕਬੂਲ ਨਤੀਜੇ ਸੁਧਾਰੇ ਜਾਂ ਲਾਗਤ ਘਟਾਏ। ਤੈਨਾਤੀ ਦੇ ਹੋਰ ਵਿਕਲਪਾਂ ਲਈ [ਸਥਾਨਕ AI ਅਤੇ ChatGPT ਦੀ ਤੁਲਨਾ](https://simeononsecurity.com/articles/local-ai-vs-chatgpt-how-close-are-we/) ਅਤੇ [GPU ਅਤੇ ਸੰਦਰਭ ਯੋਜਨਾ ਮਾਰਗਦਰਸ਼ਿਕਾ](/articles/local-ai-model-gpu-context-guide/) ਪੜ੍ਹੋ।
+**ਭਰੋਸੇਯੋਗ ਤਰੀਕੇ ਨਾਲ ਕੰਮ ਪੂਰਾ ਕਰਨਾ ਹੀ ਟੀਚਾ ਹੈ।** ਤਰੀਕਾ ਉਦੋਂ ਹੀ ਰੱਖੋ ਜਦੋਂ ਉਹ ਸਬੂਤਾਂ ਦੀ ਜਾਂਚ ਕਮਜ਼ੋਰ ਕੀਤੇ ਬਿਨਾਂ ਕਬੂਲ ਨਤੀਜੇ ਸੁਧਾਰੇ ਜਾਂ ਲਾਗਤ ਘਟਾਏ। ਤੈਨਾਤੀ ਦੇ ਹੋਰ ਵਿਕਲਪਾਂ ਲਈ [ਸਥਾਨਕ AI ਅਤੇ ChatGPT ਦੀ ਤੁਲਨਾ](/articles/local-ai-vs-chatgpt-how-close-are-we/) ਅਤੇ [GPU ਅਤੇ ਸੰਦਰਭ ਯੋਜਨਾ ਮਾਰਗਦਰਸ਼ਿਕਾ](/articles/local-ai-model-gpu-context-guide/) ਪੜ੍ਹੋ।
 
 {{< youtube id="9-iiHFQyzuM" enable="true" title="AI hallucinations ਦਾ ਅੰਤ? Meta ਦਾ ਨਵਾਂ fix (CLM)" description="ਸੰਦਰਭ ਭਾਸ਼ਾ ਮਾਡਲ, ਏਜੰਟ ਦੀ ਯਾਦਦਾਸ਼ਤ, ਸੇਵਾ ਚਲਾਉਣ ਦੀ ਲਾਗਤ ਅਤੇ ਭਰੋਸੇਯੋਗਤਾ ਸੰਬੰਧੀ ਗੱਲਾਂ।" >}}
 

@@ -12,7 +12,7 @@ coverAlt: "Illustratie van professionals die gedeeld projectwerk in een cybersec
 coverCaption: ""
 ---
 
-[Terug naar de AI-samenwerkingscursus](https://simeononsecurity.com/ai-collaboration-course-start/)
+[Terug naar de AI-samenwerkingscursus](/ai-collaboration-course-start/)
 
 **Voeg bronophaling toe nadat de publicatiecontroles werken.** Begin met MAP-01 en exacte bron-ID's. Gebruik daarna native zoeken voor onbekende records. Retrieval-augmented generation, of RAG, blijft een optionele ontdekkingslaag. De broneigenaar bepaalt de autoriteit. De publicist controleert live bronnen vóór schrijfacties met gevolgen. Deze les geldt voor beide labtrajecten.
 

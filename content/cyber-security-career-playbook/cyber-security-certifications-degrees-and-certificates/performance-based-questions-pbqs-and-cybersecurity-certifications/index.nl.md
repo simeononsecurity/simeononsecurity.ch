@@ -10,7 +10,7 @@ coverAlt: "Een professional in een superheldencape, met een schild dat staat voo
 coverCaption: "Versterk jezelf met cyberbeveiligingscertificaten en ontketen je superheldenpotentieel!"
 ---
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## De opkomst van prestatiegerichte vragen (PBQ's) en cyberbeveiligingscertificaten
 

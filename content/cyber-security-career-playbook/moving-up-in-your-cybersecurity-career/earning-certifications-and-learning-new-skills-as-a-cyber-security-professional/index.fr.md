@@ -10,7 +10,7 @@ coverAlt: " Un personnage de dessin animé surmontant les cybermenaces à l'aide
 coverCaption: "Se donner les moyens d'agir, vaincre les cybermenaces !"
 ---
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 **Apprendre de nouvelles compétences et obtenir des certifications en tant que professionnel de la cybersécurité**
 

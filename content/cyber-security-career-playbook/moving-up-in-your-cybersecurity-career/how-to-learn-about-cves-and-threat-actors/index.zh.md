@@ -10,7 +10,7 @@ coverAlt: "带有放大镜的盾牌插图，象征网络安全。"
 coverCaption: "防御与发现：用网络安全领域的知识增强自己的能力。"
 ---
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## 如何了解最新的 CVE 和威胁行为者？
 

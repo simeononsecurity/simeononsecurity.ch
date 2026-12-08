@@ -12,7 +12,7 @@ coverAlt: "Il·lustració de professionals que revisen treball compartit en un e
 coverCaption: ""
 ---
 
-[Torna al curs de col·laboració amb IA](https://simeononsecurity.com/ai-collaboration-course-start/)
+[Torna al curs de col·laboració amb IA](/ai-collaboration-course-start/)
 
 **Lliura PROP-042 dues vegades**, primer amb GitHub-first i després amb GitHub, Confluence i Jira. Tu contribueixes, propietaris separats revisen i els editors autoritzats apliquen el canvi. Fes servir sandbox sintètics aïllats després de les lliçons anteriors. El capstone prova el procediment complet, incloent-hi el rebuig, la recuperació i el traspàs independent. No prova només la qualitat de la prosa de l’assistent.
 
@@ -25,7 +25,7 @@ coverCaption: ""
 
 ## Abans de començar
 
-**Prerequisits:** [mòduls anteriors del curs](https://simeononsecurity.com/ai-collaboration-course-start/), accés aprovat al sandbox i revisors separats. **Temps previst:** de vuit a dotze hores en diverses sessions, més la revisió independent. El temps real depèn de la configuració del compte i de les reparacions. **Dificultat:** avançada.
+**Prerequisits:** [mòduls anteriors del curs](/ai-collaboration-course-start/), accés aprovat al sandbox i revisors separats. **Temps previst:** de vuit a dotze hores en diverses sessions, més la revisió independent. El temps real depèn de la configuració del compte i de les reparacions. **Dificultat:** avançada.
 
 **Artefactes requerits:** carta, mapa, política, adaptadors, línia base, manifest, proposta fixada, revisions dels propietaris, llibre major, registre de recuperació i traspàs. Les permisos que depenen del pla i no existeixen bloquegen el completament. No es converteixen en aprovacions assumides.
 
@@ -296,4 +296,4 @@ Data de revisió: assignada pels responsables del pilot
 
 ## Passos següents
 
-**Torna al [centre del curs](https://simeononsecurity.com/ai-collaboration-course-start/)** per revisar els controls absents. Compara la teva implementació amb l’[article del marc](/articles/one-source-many-tools-ai-collaboration-framework/) abans de triar un altre pilot.
+**Torna al [centre del curs](/ai-collaboration-course-start/)** per revisar els controls absents. Compara la teva implementació amb l’[article del marc](/articles/one-source-many-tools-ai-collaboration-framework/) abans de triar un altre pilot.

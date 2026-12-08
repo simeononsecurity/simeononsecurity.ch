@@ -12,7 +12,7 @@ coverCaption: "S'élever au-dessus des obstacles : Naviguer dans les cadres chan
 
 **Naviguer dans le paysage changeant des cadres de travail : Implications pour les professionnels de la cybersécurité**
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Introduction
 

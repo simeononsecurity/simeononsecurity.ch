@@ -12,7 +12,7 @@ coverCaption: ""
 
 I supporti rimovibili, come dischi rigidi, unità a stato solido (SSD), unità flash USB, CD, DVD e dischi Blu-ray, sono parte integrante del mondo digitale di oggi. Questi dispositivi sono ampiamente utilizzati per archiviare e trasferire dati sensibili ed è fondamentale garantire che le informazioni in essi contenute non vengano divulgate o accessibili a persone non autorizzate. In questo articolo discuteremo i metodi approvati dal NIST per sanificare tutti i tipi di supporti rimovibili.
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Perché sanificare i supporti rimovibili?
 

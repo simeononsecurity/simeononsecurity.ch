@@ -277,8 +277,8 @@ ______
 ابدأ بفئة واحدة وتمرين واحد. أضف فئة ثانية بعد إكمال الأولى وتوثيقها. الهدف هو التعمق في تحقيق واحد، لا إعداد قائمة بالأدوات.
 
 - **[دليل Microsoft SOC Home Lab](/articles/microsoft-soc-home-lab-2026/)** ينشئ البيئة اللازمة لهذه التمارين.
-- **[إنشاء مختبر تقنية معلومات منزلي](https://simeononsecurity.com/it-career-playbook/getting-started-in-it/building-an-it-home-lab/)** يشرح البنية التحتية التي يقوم عليها مختبر الأمن.
-- **[نصائح لكتابة سيرة ذاتية في تقنية المعلومات](https://simeononsecurity.com/it-career-playbook/getting-a-job-in-it/it-resume-writing-tips/)** توضح كيفية عرض المختبر الموثق بوصفه خبرة عملية.
+- **[إنشاء مختبر تقنية معلومات منزلي](/it-career-playbook/getting-started-in-it/building-an-it-home-lab/)** يشرح البنية التحتية التي يقوم عليها مختبر الأمن.
+- **[نصائح لكتابة سيرة ذاتية في تقنية المعلومات](/it-career-playbook/getting-a-job-in-it/it-resume-writing-tips/)** توضح كيفية عرض المختبر الموثق بوصفه خبرة عملية.
 - **[أهم خمسة مسارات للهجوم السيبراني ووسائل الحد منها](/articles/the-top-five-cyber-attack-vectors-and-mitigations/)** تحصر القائمة في المسارات الأكثر شيوعًا.
 
 **المصادر:** تتبع فئات الهجمات وأنواعها الفرعية [نظرة CrowdStrike العامة على الهجمات السيبرانية الشائعة](https://www.crowdstrike.com/en-us/cybersecurity-101/cyberattacks/common-cyberattacks/) بقلم Kurt Baker. وتشير روابط المنتجات والمراجع إلى وثائق Microsoft.

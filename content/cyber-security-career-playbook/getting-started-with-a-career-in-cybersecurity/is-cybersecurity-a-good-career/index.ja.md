@@ -10,7 +10,7 @@ coverAlt: "スーパーヒーローのマントを着たプロフェッショナ
 coverCaption: "サイバーセキュリティのプロフェッショナル、デジタルセキュリティの守護者であり、サイバー脅威から身を守る盾を備えています。"
 ---
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## サイバーセキュリティは良いキャリアか？知っておきたいこと
 

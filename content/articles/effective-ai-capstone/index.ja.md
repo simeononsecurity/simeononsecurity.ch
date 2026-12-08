@@ -12,7 +12,7 @@ coverAlt: "ソースファイル、テスト結果、エージェントレビュ
 coverCaption: ""
 ---
 
-[実践的なAIワークフローコースに戻る](https://simeononsecurity.com/effective-ai-course-start/)
+[実践的なAIワークフローコースに戻る](/effective-ai-course-start/)
 
 **新しい出力形式を追加し、その動作を証明します。** 前の課題ではステータスフィルターを追加しました。この実践課題は新しいラボから始め、別のプログラムが読み取るJSONレポートを追加します。新しい要件では、別の機能にもワークフローを適用できるかを確認します。
 
@@ -271,6 +271,6 @@ if __name__ == "__main__":
 
 ## 次のステップ
 
-**完成した証拠記録を保存します。** チームでの高度な公開とシステム間の権限については、[AIコラボレーション実装コース](https://simeononsecurity.com/ai-collaboration-course-start/)に進んでください。
+**完成した証拠記録を保存します。** チームでの高度な公開とシステム間の権限については、[AIコラボレーション実装コース](/ai-collaboration-course-start/)に進んでください。
 
-**コース内の移動:** [前の必須レッスン: 範囲を限定したループ](/articles/effective-ai-bounded-agent-loops/)、[任意: 専門エージェントの評価](/articles/effective-ai-specialized-agent-evaluation/)、[コース概要](https://simeononsecurity.com/effective-ai-course-start/)。
+**コース内の移動:** [前の必須レッスン: 範囲を限定したループ](/articles/effective-ai-bounded-agent-loops/)、[任意: 専門エージェントの評価](/articles/effective-ai-specialized-agent-evaluation/)、[コース概要](/effective-ai-course-start/)。

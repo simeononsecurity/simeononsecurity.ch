@@ -12,7 +12,7 @@ coverCaption: "Una rappresentazione a fumetti di un analista di cybersecurity ch
 
 **Stipendi degli analisti di cybersecurity: Dal livello base al professionista**
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Introduzione
 

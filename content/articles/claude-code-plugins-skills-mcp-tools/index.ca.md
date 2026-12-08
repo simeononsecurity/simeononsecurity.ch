@@ -286,7 +286,7 @@ record:
 
 **Tria un error recurrent i una prova d'acceptació.** Prova l'extensió corresponent en un projecte d'un sol ús i conserva la combinació més petita que millori el resultat. Afegeix gestió del coneixement, generació multimèdia o automatització només quan la feina necessiti aquests resultats.
 
-**Per a orientació relacionada**, llegeix la [comparació d'agents de codi CLI](/articles/cli-coding-agents-comparison/) en triar l'agent. Usa el [curs de col·laboració amb IA](https://simeononsecurity.com/ai-collaboration-course-start/) per treballar requisits, proves i responsabilitats de revisió.
+**Per a orientació relacionada**, llegeix la [comparació d'agents de codi CLI](/articles/cli-coding-agents-comparison/) en triar l'agent. Usa el [curs de col·laboració amb IA](/ai-collaboration-course-start/) per treballar requisits, proves i responsabilitats de revisió.
 
 {{< centerbutton href="/ai-collaboration-course-start/" >}}
 Llegeix el curs de col·laboració amb IA

@@ -12,7 +12,7 @@ coverAlt: "শুধু-পঠনযোগ্য ডকুমেন্টেশ�
 coverCaption: ""
 ---
 
-[ব্যবহারিক AI কর্মপ্রবাহ কোর্সে ফিরুন](https://simeononsecurity.com/effective-ai-course-start/)
+[ব্যবহারিক AI কর্মপ্রবাহ কোর্সে ফিরুন](/effective-ai-course-start/)
 
 **কোনো কাজে পুনর্ব্যবহারযোগ্য টুল বা প্রকল্পের বাইরের হালনাগাদ তথ্য দরকার হলে MCP সার্ভার ব্যবহার করুন।** Model Context Protocol, বা MCP, ক্লায়েন্ট ও সার্ভারের মধ্যে টুল, রিসোর্স এবং প্রম্পটের তথ্য আদান-প্রদানের নিয়ম নির্ধারণ করে। সার্ভারের একটি কনফিগারেশন থাকলেই টুল কাজ করছে প্রমাণ হয় না। এই পাঠে শুধু-পঠনযোগ্য একটি ডকুমেন্টেশন সংযোগ পরীক্ষা করা হবে।
 
@@ -112,4 +112,4 @@ codex mcp list
 
 **[AI আউটপুট যাচাই](/articles/effective-ai-output-verification/) দিয়ে এগিয়ে যান।** আরও বিস্তৃত সংযোগের জন্য [Claude Code প্লাগইন ও MCP টুল নিয়ে সাইটের নির্দেশিকা](/articles/claude-code-plugins-skills-mcp-tools/) পড়ুন।
 
-**কোর্স নেভিগেশন:** [আগের পাঠ: প্রসঙ্গ ব্যবস্থাপনা](/articles/effective-ai-context-window-management/), [কোর্সের রূপরেখা](https://simeononsecurity.com/effective-ai-course-start/).
+**কোর্স নেভিগেশন:** [আগের পাঠ: প্রসঙ্গ ব্যবস্থাপনা](/articles/effective-ai-context-window-management/), [কোর্সের রূপরেখা](/effective-ai-course-start/).

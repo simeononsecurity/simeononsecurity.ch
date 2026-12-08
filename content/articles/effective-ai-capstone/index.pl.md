@@ -12,7 +12,7 @@ coverAlt: "Zakończone warsztatowe zadanie programistyczne z plikami źródłowy
 coverCaption: ""
 ---
 
-[Wróć do kursu Praktyczny przepływ pracy z AI](https://simeononsecurity.com/effective-ai-course-start/)
+[Wróć do kursu Praktyczny przepływ pracy z AI](/effective-ai-course-start/)
 
 **Zbuduj nowy format wyjściowy i potwierdź jego działanie.** Wcześniej dodano filtr stanu. Ten projekt końcowy zaczyna się od nowego laboratorium i dodaje raport JSON przeznaczony do odczytu przez inny program. Nowe wymaganie sprawdza, czy przeniesiesz swój przepływ pracy na inną funkcję.
 
@@ -271,6 +271,6 @@ if __name__ == "__main__":
 
 ## Następne kroki
 
-**Zachowaj ukończony zapis dowodów.** Aby przejść do zaawansowanej publikacji zespołowej i autorytetu między systemami, kontynuuj [Kurs wdrażania współpracy z AI](https://simeononsecurity.com/ai-collaboration-course-start/).
+**Zachowaj ukończony zapis dowodów.** Aby przejść do zaawansowanej publikacji zespołowej i autorytetu między systemami, kontynuuj [Kurs wdrażania współpracy z AI](/ai-collaboration-course-start/).
 
-**Nawigacja kursu:** [Poprzednia wymagana: ograniczone pętle](/articles/effective-ai-bounded-agent-loops/), [Opcjonalna: ocena wyspecjalizowanych agentów](/articles/effective-ai-specialized-agent-evaluation/), [Plan kursu](https://simeononsecurity.com/effective-ai-course-start/).
+**Nawigacja kursu:** [Poprzednia wymagana: ograniczone pętle](/articles/effective-ai-bounded-agent-loops/), [Opcjonalna: ocena wyspecjalizowanych agentów](/articles/effective-ai-specialized-agent-evaluation/), [Plan kursu](/effective-ai-course-start/).

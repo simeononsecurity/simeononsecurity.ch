@@ -20,7 +20,7 @@ coverAlt: مستودع برمجي صغير يشير فيه ملف تعليمات
 coverCaption: ''
 ---
 
-[العودة إلى دورة سير عمل الذكاء الاصطناعي العملية](https://simeononsecurity.com/effective-ai-course-start/)
+[العودة إلى دورة سير عمل الذكاء الاصطناعي العملية](/effective-ai-course-start/)
 
 **امنح وكيل البرمجة خريطة قصيرة قبل طلب التعديلات.** اذكر في ملف التعليمات مصدر الحقيقة والملفات المعنية وأمر الاختبار والحدود. لا تكرر المشروع كله ولا تضع أسرارًا فيه.
 
@@ -120,4 +120,4 @@ git status --short
 
 **تابع مع [حزم المهام لوكلاء الذكاء الاصطناعي](/articles/effective-ai-task-packets/)** لتحويل المتطلب إلى طلب تعديل محدود.
 
-**التنقل:** [السابق: مشاريع المحادثة](/articles/effective-ai-chat-projects/)، [مخطط الدورة](https://simeononsecurity.com/effective-ai-course-start/).
+**التنقل:** [السابق: مشاريع المحادثة](/articles/effective-ai-chat-projects/)، [مخطط الدورة](/effective-ai-course-start/).

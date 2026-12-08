@@ -12,7 +12,7 @@ coverCaption: "ハードルを越えて立ち上がる：変化する労働力�
 
 **変化する労働力の枠組み：サイバーセキュリティ専門家への示唆
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 #はじめに
 

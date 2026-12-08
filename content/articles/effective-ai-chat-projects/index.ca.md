@@ -12,7 +12,7 @@ coverAlt: "Dos espais de treball de projectes d’IA organitzats amb una fitxa d
 coverCaption: ""
 ---
 
-[Torna al curs de flux de treball pràctic amb IA](https://simeononsecurity.com/effective-ai-course-start/)
+[Torna al curs de flux de treball pràctic amb IA](/effective-ai-course-start/)
 
 **Crea un projecte quan diverses converses comparteixin el mateix propòsit.** Desa les instruccions estables i els fitxers de referència aprovats en un sol lloc. Mantén cada conversa centrada en una tasca. Aquesta lliçó utilitza un taller comunitari fictici per practicar sense dades privades.
 
@@ -140,4 +140,4 @@ Indica el canvi factual, el fitxer font i el marcador. No enviïs el missatge.
 
 **Continua amb [Context del repositori AGENTS.md](/articles/effective-ai-agents-md-context/)**. La lliçó següent passa d’un projecte de xat a un repositori de codi local.
 
-**Navegació del curs:** [Anterior: Fonaments del flux de treball](/articles/effective-ai-workflow-foundations/), [Esquema del curs](https://simeononsecurity.com/effective-ai-course-start/).
+**Navegació del curs:** [Anterior: Fonaments del flux de treball](/articles/effective-ai-workflow-foundations/), [Esquema del curs](/effective-ai-course-start/).

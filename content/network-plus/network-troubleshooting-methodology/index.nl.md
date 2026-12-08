@@ -11,7 +11,7 @@ coverAlt: "Een illustratie van een netwerktechnicus die een vergrootglas gebruik
 coverCaption: "Laat uw vaardigheden in het oplossen van netwerkproblemen de vrije loop"
 ---
 
-#### [Click Here to Return To the Network Plus Course Page](https://simeononsecurity.com/network-plus-start)
+#### [Click Here to Return To the Network Plus Course Page](/network-plus-start)
 
 ## Introductie
 

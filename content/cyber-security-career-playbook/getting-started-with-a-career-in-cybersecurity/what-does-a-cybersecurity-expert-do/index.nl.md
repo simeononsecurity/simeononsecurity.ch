@@ -14,7 +14,7 @@ coverCaption: "Een symbolische weergave van een cyberbeveiligingsdeskundige die,
 
 In het huidige digitale tijdperk, waarin bedreigingen voor gevoelige informatie en online infrastructuur voortdurend in ontwikkeling zijn, is cyberbeveiliging een belangrijk aandachtspunt geworden. Om deze bedreigingen te bestrijden, vertrouwen organisaties op cyberbeveiligingsdeskundigen** die over de kennis en vaardigheden beschikken om systemen, netwerken en gegevens te beschermen tegen ongeautoriseerde toegang, inbreuken en aanvallen. In deze uitgebreide gids gaan we in op de rol van een cyberbeveiligingsdeskundige, hun verantwoordelijkheden en de vaardigheden die nodig zijn om op dit gebied uit te blinken.
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Introductie
 

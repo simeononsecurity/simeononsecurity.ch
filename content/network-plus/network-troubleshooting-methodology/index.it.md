@@ -11,7 +11,7 @@ coverAlt: "Un'illustrazione che raffigura un ingegnere di rete che utilizza una 
 coverCaption: "Liberate le vostre capacità di risoluzione dei problemi di rete"
 ---
 
-#### [Click Here to Return To the Network Plus Course Page](https://simeononsecurity.com/network-plus-start)
+#### [Click Here to Return To the Network Plus Course Page](/network-plus-start)
 
 ## Introduzione
 

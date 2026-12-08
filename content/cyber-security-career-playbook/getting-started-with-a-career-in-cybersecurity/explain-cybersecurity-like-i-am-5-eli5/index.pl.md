@@ -14,7 +14,7 @@ coverCaption: ""
 
 Cyberbezpieczeństwo jest jak superbohater, który chroni nasz cyfrowy świat przed złymi ludźmi, którzy chcą ukraść lub uszkodzić nasze informacje. Chroni nasze dane osobowe, takie jak wiadomości, zdjęcia i pieniądze, przed złymi ludźmi. Tak jak musimy zamykać drzwi do sypialni, by chronić swoje zabawki i skarby, tak musimy używać specjalnych umiejętności i technik komputerowych, by chronić nasze cyfrowe rzeczy przed złymi ludźmi w Internecie.
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Dlaczego cyberbezpieczeństwo jest ważne?
 

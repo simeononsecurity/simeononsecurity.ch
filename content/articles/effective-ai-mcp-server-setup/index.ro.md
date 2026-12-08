@@ -12,7 +12,7 @@ coverAlt: "Un client IA conectat la un server de documentație doar pentru citir
 coverCaption: ""
 ---
 
-[Înapoi la cursul Flux de lucru practic cu IA](https://simeononsecurity.com/effective-ai-course-start/)
+[Înapoi la cursul Flux de lucru practic cu IA](/effective-ai-course-start/)
 
 **Folosiți un server MCP când o sarcină necesită un instrument reutilizabil sau informații actualizate din afara proiectului.** Model Context Protocol, sau MCP, definește schimbul de informații despre instrumente, resurse și prompturi dintre client și server. O intrare de server nu dovedește că instrumentul funcționează. Lecția testează o conexiune la documentație, doar pentru citire.
 
@@ -112,4 +112,4 @@ codex mcp list
 
 **Continuați cu [Verificarea rezultatelor IA](/articles/effective-ai-output-verification/).** Pentru extensii mai ample, citiți [ghidul site-ului despre pluginurile Claude Code și instrumentele MCP](/articles/claude-code-plugins-skills-mcp-tools/).
 
-**Navigarea cursului:** [Anterior: Gestionarea contextului](/articles/effective-ai-context-window-management/), [Planul cursului](https://simeononsecurity.com/effective-ai-course-start/).
+**Navigarea cursului:** [Anterior: Gestionarea contextului](/articles/effective-ai-context-window-management/), [Planul cursului](/effective-ai-course-start/).

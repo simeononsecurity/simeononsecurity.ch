@@ -12,7 +12,7 @@ coverAlt: "Ilustrație cu profesioniști care verifică lucrări comune de proie
 coverCaption: ""
 ---
 
-[Revino la cursul de colaborare AI](https://simeononsecurity.com/ai-collaboration-course-start/)
+[Revino la cursul de colaborare AI](/ai-collaboration-course-start/)
 
 **Începe cu o cartă aprobată pentru pilot**, nu cu instalarea unui conector. Tu, un product owner, un operations owner și un repository maintainer stabiliți un serviciu fictiv de export. Fă acest lucru înaintea oricărei piste de implementare, într-un repository temporar și într-un sandbox de lucru. Scopul este să separi cerințele aprobate de sugestii și de comportamentul implementat.
 

@@ -11,7 +11,7 @@ coverAlt: "拡大鏡を使ってネットワーク接続を分析し、問題の
 coverCaption: "ネットワーク・トラブルシューティングのスキルを磨く"
 ---
 
-#### [Click Here to Return To the Network Plus Course Page](https://simeononsecurity.com/network-plus-start)
+#### [Click Here to Return To the Network Plus Course Page](/network-plus-start)
 
 #はじめに
 

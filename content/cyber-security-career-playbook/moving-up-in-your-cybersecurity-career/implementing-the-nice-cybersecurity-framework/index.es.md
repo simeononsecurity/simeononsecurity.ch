@@ -12,7 +12,7 @@ coverCaption: "Defender, Proteger, Asegurar: Refuerce su ciberdefensa con el mar
 
 **Implantación del Marco de Ciberseguridad de NICE: Guía completa**
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Introducción
 

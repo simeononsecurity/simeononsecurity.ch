@@ -12,7 +12,7 @@ coverAlt: "Fiche répertoriant les outils, la mémoire stockée, les déclencheu
 coverCaption: ""
 ---
 
-[Retour au cours pratique sur les flux de travail avec l’IA](https://simeononsecurity.com/effective-ai-course-start/)
+[Retour au cours pratique sur les flux de travail avec l’IA](/effective-ai-course-start/)
 
 **Choisissez un agent spécialisé selon la tâche et les accès nécessaires.** Un agent de travail qui examine un fichier diffère d’un système persistant qui reçoit des messages, stocke une mémoire et exécute des actions planifiées. Cette leçon facultative prend OpenClaw et Hermes Agent comme exemples, puis propose une fiche d’évaluation à remplir avant l’installation.
 
@@ -105,4 +105,4 @@ Ce tableau présente des points à examiner, pas des paramètres de sécurité �
 
 **Poursuivez avec le [projet de synthèse du flux de travail avec l’IA](/articles/effective-ai-capstone/)**. Pour une comparaison plus large des environnements d’exécution, consultez le [guide des environnements d’agents](/articles/best-ai-agent-harnesses/).
 
-**Navigation du cours :** [Précédent : Boucles délimitées](/articles/effective-ai-bounded-agent-loops/), [Plan du cours](https://simeononsecurity.com/effective-ai-course-start/).
+**Navigation du cours :** [Précédent : Boucles délimitées](/articles/effective-ai-bounded-agent-loops/), [Plan du cours](/effective-ai-course-start/).

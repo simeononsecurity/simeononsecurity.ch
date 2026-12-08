@@ -10,7 +10,7 @@ coverAlt: "Un profesional con capa de superhéroe, frente a una pantalla de orde
 coverCaption: "Un profesional de la ciberseguridad, el guardián de la seguridad digital, equipado con el escudo de protección contra las ciberamenazas."
 ---
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## ¿Es la ciberseguridad una buena carrera? Todo lo que necesitas saber
 

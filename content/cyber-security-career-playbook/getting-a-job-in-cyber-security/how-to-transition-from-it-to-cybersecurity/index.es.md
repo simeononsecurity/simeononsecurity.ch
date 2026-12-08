@@ -10,7 +10,7 @@ coverAlt: "Una ilustración de dibujos animados que representa a una persona que
 coverCaption: "Mejora tu carrera profesional: Acepte el reto de la ciberseguridad"
 ---
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 **Cómo pasar de las TI a la ciberseguridad**
 

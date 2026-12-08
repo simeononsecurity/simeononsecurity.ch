@@ -12,7 +12,7 @@ coverCaption: "Verdedig en verover het digitale rijk met continu leren."
 
 **CEU's voor cyberbeveiliging: Wat zijn ze en waarom heb je ze nodig**
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Introductie
 

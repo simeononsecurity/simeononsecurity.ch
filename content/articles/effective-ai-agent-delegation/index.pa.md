@@ -12,7 +12,7 @@ coverAlt: "ਇੱਕ ਮੁੱਖ ਏਜੰਟ ਵੱਖਰੇ ਖੋਜ ਅਤ�
 coverCaption: ""
 ---
 
-[ਵਿਹਾਰਕ AI ਵਰਕਫਲੋ ਕੋਰਸ ਵੱਲ ਵਾਪਸ ਜਾਓ](https://simeononsecurity.com/effective-ai-course-start/)
+[ਵਿਹਾਰਕ AI ਵਰਕਫਲੋ ਕੋਰਸ ਵੱਲ ਵਾਪਸ ਜਾਓ](/effective-ai-course-start/)
 
 **ਜਦੋਂ ਕਿਸੇ ਸੁਤੰਤਰ ਸਵਾਲ ਲਈ ਵੱਖਰੇ ਸੈਸ਼ਨ ਜਿਤਨਾ ਕੰਮ ਹੋਵੇ, ਤਦ ਕੰਮ ਸੌਂਪੋ।** ਕਰਮਚਾਰੀ ਏਜੰਟ ਆਪਣੇ ਸੰਦਰਭ ਵਿੱਚ ਸਰੋਤ ਜਾਂਚਦਾ, ਟੈਸਟ ਸਮੀਖਿਆ ਕਰਦਾ ਜਾਂ ਸੀਮਤ ਤਬਦੀਲੀ ਦਾ ਖਾਕਾ ਬਣਾਉਂਦਾ ਹੈ। ਮੁੱਖ ਏਜੰਟ ਨਤੀਜਾ ਜਾਂਚ ਕੇ ਜੋੜਦਾ ਹੈ। ਇਹ ਪਾਠ ਦਸਤਾਵੇਜ਼ਾਂ ਦੀ ਤੁਲਨਾ ਕਰਦਾ ਹੈ, ਜਦਕਿ ਤੁਹਾਡਾ ਮੁੱਖ ਸੈਸ਼ਨ ਛੋਟਾ ਲੈਬ ਕੰਮ ਕਰਦਾ ਰਹਿੰਦਾ ਹੈ।
 
@@ -114,6 +114,6 @@ coverCaption: ""
 
 ## ਅਗਲੇ ਕਦਮ
 
-**[ਸੀਮਿਤ ਟੀਚਾ ਚੱਕਰਾਂ](/articles/effective-ai-bounded-agent-loops/) ਨਾਲ ਜਾਰੀ ਰੱਖੋ।** ਇਸ ਛੋਟੀ ਲੈਬ ਤੋਂ ਅੱਗੇ ਟੀਮ ਪ੍ਰਬੰਧ ਲਈ [AI ਸਹਿਯੋਗ ਲਾਗੂਕਰਨ ਕੋਰਸ](https://simeononsecurity.com/ai-collaboration-course-start/) ਵਰਤੋ।
+**[ਸੀਮਿਤ ਟੀਚਾ ਚੱਕਰਾਂ](/articles/effective-ai-bounded-agent-loops/) ਨਾਲ ਜਾਰੀ ਰੱਖੋ।** ਇਸ ਛੋਟੀ ਲੈਬ ਤੋਂ ਅੱਗੇ ਟੀਮ ਪ੍ਰਬੰਧ ਲਈ [AI ਸਹਿਯੋਗ ਲਾਗੂਕਰਨ ਕੋਰਸ](/ai-collaboration-course-start/) ਵਰਤੋ।
 
-**ਕੋਰਸ ਨੈਵੀਗੇਸ਼ਨ:** [ਪਿਛਲਾ: ਆਉਟਪੁੱਟ ਤਸਦੀਕ](/articles/effective-ai-output-verification/), [ਕੋਰਸ ਰੂਪਰੇਖਾ](https://simeononsecurity.com/effective-ai-course-start/).
+**ਕੋਰਸ ਨੈਵੀਗੇਸ਼ਨ:** [ਪਿਛਲਾ: ਆਉਟਪੁੱਟ ਤਸਦੀਕ](/articles/effective-ai-output-verification/), [ਕੋਰਸ ਰੂਪਰੇਖਾ](/effective-ai-course-start/).

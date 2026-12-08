@@ -12,7 +12,7 @@ coverAlt: "O buclă mică de agent trece de la o editare la un test, o decizie d
 coverCaption: ""
 ---
 
-[Înapoi la cursul practic despre fluxuri de lucru AI](https://simeononsecurity.com/effective-ai-course-start/)
+[Înapoi la cursul practic despre fluxuri de lucru AI](/effective-ai-course-start/)
 
 **O buclă orientată spre un obiectiv repetă lucrul până când un rezultat definit trece o verificare sau se declanșează o regulă de oprire.** O buclă utilă citește starea curentă, execută o acțiune limitată, verifică rezultatul și înregistrează ce s-a întâmplat. O instrucțiune deschisă precum „continuă să încerci” nu are o regulă sigură de finalizare.
 
@@ -148,4 +148,4 @@ if __name__ == "__main__":
 
 Continuă cu [Evaluarea agenților specializați](/articles/effective-ai-specialized-agent-evaluation/), lecție opțională, sau treci direct la [proiectul final al cursului despre fluxuri de lucru AI](/articles/effective-ai-capstone/). Pentru alte opțiuni de runtime, consultă [ghidul mediilor pentru agenți](/articles/best-ai-agent-harnesses/).
 
-**Navigarea cursului:** [Anterioară: Delegarea agenților](/articles/effective-ai-agent-delegation/), [Programa cursului](https://simeononsecurity.com/effective-ai-course-start/).
+**Navigarea cursului:** [Anterioară: Delegarea agenților](/articles/effective-ai-agent-delegation/), [Programa cursului](/effective-ai-course-start/).

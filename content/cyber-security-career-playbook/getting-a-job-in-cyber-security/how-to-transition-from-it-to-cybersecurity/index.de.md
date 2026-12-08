@@ -10,7 +10,7 @@ coverAlt: "Eine Cartoon-Illustration, die eine Person zeigt, die von der IT-Welt
 coverCaption: "Steigern Sie Ihre Karriere: Nehmen Sie die Herausforderung Cybersecurity an!"
 ---
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 **Wie man von der IT zur Cybersicherheit wechselt**
 

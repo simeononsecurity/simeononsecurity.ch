@@ -12,7 +12,7 @@ coverAlt: "Tasca de programari del taller completada amb fitxers de codi font, r
 coverCaption: ""
 ---
 
-[Torna al curs de flux de treball pràctic amb IA](https://simeononsecurity.com/effective-ai-course-start/)
+[Torna al curs de flux de treball pràctic amb IA](/effective-ai-course-start/)
 
 **Crea un format de sortida nou i demostra com funciona.** Abans vas afegir un filtre d’estat. Aquest projecte final comença en un laboratori nou i afegeix un informe JSON perquè el llegeixi un altre programa. El requisit nou comprova si trasllades el teu flux de treball a una funció diferent.
 
@@ -271,6 +271,6 @@ if __name__ == "__main__":
 
 ## Passos següents
 
-**Desa el registre de proves complet.** Per a la publicació avançada d’equip i l’autoritat entre sistemes, continua amb el [Curs d’implementació de la col·laboració amb IA](https://simeononsecurity.com/ai-collaboration-course-start/).
+**Desa el registre de proves complet.** Per a la publicació avançada d’equip i l’autoritat entre sistemes, continua amb el [Curs d’implementació de la col·laboració amb IA](/ai-collaboration-course-start/).
 
-**Navegació del curs:** [Anterior obligatòria: cicles acotats](/articles/effective-ai-bounded-agent-loops/), [Opcional: avaluació d’agents especialitzats](/articles/effective-ai-specialized-agent-evaluation/), [Esquema del curs](https://simeononsecurity.com/effective-ai-course-start/).
+**Navegació del curs:** [Anterior obligatòria: cicles acotats](/articles/effective-ai-bounded-agent-loops/), [Opcional: avaluació d’agents especialitzats](/articles/effective-ai-specialized-agent-evaluation/), [Esquema del curs](/effective-ai-course-start/).

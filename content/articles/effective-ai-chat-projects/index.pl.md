@@ -12,7 +12,7 @@ coverAlt: "Dwie uporządkowane przestrzenie projektów AI z opisem projektu, pli
 coverCaption: ""
 ---
 
-[Wróć do kursu Praktyczny przepływ pracy z AI](https://simeononsecurity.com/effective-ai-course-start/)
+[Wróć do kursu Praktyczny przepływ pracy z AI](/effective-ai-course-start/)
 
 **Utwórz projekt, gdy kilka rozmów ma ten sam cel.** Umieść stałe instrukcje i zatwierdzone pliki referencyjne w jednym miejscu. Każdą rozmowę skup na jednym zadaniu. Ta lekcja wykorzystuje fikcyjny warsztat społecznościowy do ćwiczeń bez prywatnych danych.
 
@@ -140,4 +140,4 @@ Podaj zmianę faktograficzną, plik źródłowy i znacznik. Nie wysyłaj wiadomo
 
 **Przejdź do [Kontekstu repozytorium AGENTS.md](/articles/effective-ai-agents-md-context/)**. Następna lekcja przechodzi od projektu czatu do lokalnego repozytorium kodu.
 
-**Nawigacja kursu:** [Wstecz: Podstawy przepływu pracy](/articles/effective-ai-workflow-foundations/), [Plan kursu](https://simeononsecurity.com/effective-ai-course-start/).
+**Nawigacja kursu:** [Wstecz: Podstawy przepływu pracy](/articles/effective-ai-workflow-foundations/), [Plan kursu](/effective-ai-course-start/).

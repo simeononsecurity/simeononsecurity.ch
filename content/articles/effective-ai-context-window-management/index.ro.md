@@ -12,7 +12,7 @@ coverAlt: "O notă concisă de predare lângă fișiere de proiect selectate și
 coverCaption: ""
 ---
 
-[Înapoi la cursul practic de fluxuri de lucru cu AI](https://simeononsecurity.com/effective-ai-course-start/)
+[Înapoi la cursul practic de fluxuri de lucru cu AI](/effective-ai-course-start/)
 
 **Fereastra de context conține textul și alte materiale pe care un model le procesează în tura curentă.** Instrucțiunile, definițiile instrumentelor, fragmentele de fișiere, rezultatele instrumentelor și istoricul conversației ocupă spațiu. Lecția arată cum să păstrezi următoarea sarcină concentrată și să lași o predare de lucru de încredere.
 
@@ -111,4 +111,4 @@ Dacă predarea contrazice o sursă curentă, raportează conflictul.
 
 **Continuă cu [Configurarea serverului MCP](/articles/effective-ai-mcp-server-setup/)**. Vei adăuga un instrument extern cu acces doar la citire și îi vei limita rezultatul.
 
-**Navigarea cursului:** [Anterior: Prima sarcină de programare](/articles/effective-ai-coding-agent-first-task/), [Structura cursului](https://simeononsecurity.com/effective-ai-course-start/).
+**Navigarea cursului:** [Anterior: Prima sarcină de programare](/articles/effective-ai-coding-agent-first-task/), [Structura cursului](/effective-ai-course-start/).

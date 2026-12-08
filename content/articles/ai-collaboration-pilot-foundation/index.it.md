@@ -12,7 +12,7 @@ coverAlt: "Illustrazione di professionisti che esaminano un progetto condiviso i
 coverCaption: ""
 ---
 
-[Torna al corso sulla collaborazione IA](https://simeononsecurity.com/ai-collaboration-course-start/)
+[Torna al corso sulla collaborazione IA](/ai-collaboration-course-start/)
 
 **Inizia con una carta del pilota approvata**, non con l’installazione di un connettore. Tu, un responsabile prodotto, un responsabile operativo e un manutentore del repository stabilite un servizio di esportazione fittizio. Fatelo prima di uno dei due percorsi di implementazione, in un repository usa e getta e in una sandbox aziendale. Lo scopo è separare i requisiti approvati dai suggerimenti e dal comportamento implementato.
 

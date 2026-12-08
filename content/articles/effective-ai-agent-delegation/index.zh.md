@@ -12,7 +12,7 @@ coverAlt: "主代理分配独立的研究和测试审查任务，然后汇总简
 coverCaption: ""
 ---
 
-[返回实用 AI 工作流课程](https://simeononsecurity.com/effective-ai-course-start/)
+[返回实用 AI 工作流课程](/effective-ai-course-start/)
 
 **当一个独立问题的工作量足以单独开启会话时，再进行委派。** 工作代理在自己的上下文中检查来源、审查测试，或起草范围明确的改动。主代理检查并整合结果。本课比较文档，同时让主会话继续处理小型实验任务。
 
@@ -114,6 +114,6 @@ CLAUDE.md，以维护稳定的共享索引。
 
 ## 后续步骤
 
-**继续学习[有界目标循环](/articles/effective-ai-bounded-agent-loops/)。**如需了解这个小实验之外的团队治理，请使用 [AI 协作实施课程](https://simeononsecurity.com/ai-collaboration-course-start/)。
+**继续学习[有界目标循环](/articles/effective-ai-bounded-agent-loops/)。**如需了解这个小实验之外的团队治理，请使用 [AI 协作实施课程](/ai-collaboration-course-start/)。
 
-**课程导航：**[上一课：输出验证](/articles/effective-ai-output-verification/)、[课程大纲](https://simeononsecurity.com/effective-ai-course-start/)。
+**课程导航：**[上一课：输出验证](/articles/effective-ai-output-verification/)、[课程大纲](/effective-ai-course-start/)。

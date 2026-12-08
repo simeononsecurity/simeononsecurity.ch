@@ -12,7 +12,7 @@ coverCaption: "Una caricatura de un analista de ciberseguridad velando por la se
 
 **Sueldos de los analistas de ciberseguridad: De principiante a profesional
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Introducción
 

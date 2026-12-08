@@ -277,8 +277,8 @@ ______
 Începe cu o categorie și un exercițiu. Adaugă o a doua categorie după ce ai terminat și documentat prima. Scopul este să aprofundezi o investigație, nu să alcătuiești o listă de instrumente.
 
 - **[Ghidul Microsoft SOC Home Lab](/articles/microsoft-soc-home-lab-2026/)** construiește mediul pentru aceste exerciții.
-- **[Construirea unui laborator IT acasă](https://simeononsecurity.com/it-career-playbook/getting-started-in-it/building-an-it-home-lab/)** prezintă infrastructura de bază a unui laborator de securitate.
-- **[Sfaturi pentru redactarea unui CV IT](https://simeononsecurity.com/it-career-playbook/getting-a-job-in-it/it-resume-writing-tips/)** arată cum să prezinți un laborator documentat drept experiență practică.
+- **[Construirea unui laborator IT acasă](/it-career-playbook/getting-started-in-it/building-an-it-home-lab/)** prezintă infrastructura de bază a unui laborator de securitate.
+- **[Sfaturi pentru redactarea unui CV IT](/it-career-playbook/getting-a-job-in-it/it-resume-writing-tips/)** arată cum să prezinți un laborator documentat drept experiență practică.
 - **[Principalii cinci vectori de atac cibernetic și măsurile de atenuare](/articles/the-top-five-cyber-attack-vectors-and-mitigations/)** restrânge lista la cei mai frecvenți vectori.
 
 **Materiale-sursă:** categoriile de atac și subtipurile lor urmează [prezentarea CrowdStrike a atacurilor cibernetice comune](https://www.crowdstrike.com/en-us/cybersecurity-101/cyberattacks/common-cyberattacks/) de Kurt Baker. Linkurile despre produse și referințe duc la documentația Microsoft.

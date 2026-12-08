@@ -498,7 +498,7 @@ Vier claims, gerangschikt op zekerheid:
 | **[Efficiënt Spacemesh minen met meerdere GPU’s](/other/efficient-spacemesh-mining-multiple-gpus-guide/)** | Tuning van meerdere GPU’s en stroombeheer op een andere blockchain met nuttig werk |
 | **[Een winstgevende box voor passief inkomen bouwen](/other/creating-profitable-low-powered-crypto-miners/)** | Miningapparatuur afstemmen op de stroomkosten voordat je iets koopt |
 | **[Lokale AI in 2026: een 27B-model verslaat Sonnet 4.6](/articles/local-ai-2026-build-your-rig-now/)** | Wat dezelfde GPU’s doen als je ze voor lokale inferentie inzet in plaats van mining |
-| **[Verus minen op Android: een eenvoudige gids voor smartphonemining](https://simeononsecurity.com/other/mine-verus-on-android-guide/)** | CPU-mining op apparatuur die je al bezit |
+| **[Verus minen op Android: een eenvoudige gids voor smartphonemining](/other/mine-verus-on-android-guide/)** | CPU-mining op apparatuur die je al bezit |
 
 ## Bronnen
 

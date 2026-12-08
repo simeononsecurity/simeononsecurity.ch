@@ -12,7 +12,7 @@ coverAlt: "Une petite boucle d’agent passe d’une modification à un test, à
 coverCaption: ""
 ---
 
-[Retour au cours pratique sur les flux de travail avec l’IA](https://simeononsecurity.com/effective-ai-course-start/)
+[Retour au cours pratique sur les flux de travail avec l’IA](/effective-ai-course-start/)
 
 **Une boucle d’objectif répète le travail jusqu’à ce qu’un résultat défini réussisse un contrôle ou qu’une règle d’arrêt se déclenche.** Une boucle utile lit l’état actuel, effectue une action limitée, vérifie le résultat et consigne ce qui s’est passé. Une consigne ouverte comme « continuez d’essayer » ne définit aucune règle d’achèvement fiable.
 
@@ -148,4 +148,4 @@ if __name__ == "__main__":
 
 Poursuivez avec l’optionnelle [Évaluation des agents spécialisés](/articles/effective-ai-specialized-agent-evaluation/) ou passez directement au [projet final du cours sur les flux de travail avec l’IA](/articles/effective-ai-capstone/). Pour comparer les environnements d’exécution, consultez le [guide des environnements d’agents](/articles/best-ai-agent-harnesses/).
 
-**Navigation du cours :** [Précédent : délégation d’agents](/articles/effective-ai-agent-delegation/), [Plan du cours](https://simeononsecurity.com/effective-ai-course-start/).
+**Navigation du cours :** [Précédent : délégation d’agents](/articles/effective-ai-agent-delegation/), [Plan du cours](/effective-ai-course-start/).

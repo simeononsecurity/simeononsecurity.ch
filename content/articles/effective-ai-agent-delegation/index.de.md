@@ -12,7 +12,7 @@ coverAlt: "Ein Hauptagent verteilt getrennte Recherche- und Prüftätigkeiten, b
 coverCaption: ""
 ---
 
-[Zurück zum Kurs Praktische KI-Workflows](https://simeononsecurity.com/effective-ai-course-start/)
+[Zurück zum Kurs Praktische KI-Workflows](/effective-ai-course-start/)
 
 **Delegiere eine unabhängige Frage, wenn genug Arbeit anfällt, um eine separate Sitzung zu rechtfertigen.** Ein Arbeitsagent prüft Quellen, untersucht Tests oder entwirft eine klar begrenzte Änderung in seinem eigenen Kontext. Der Hauptagent prüft und integriert das Ergebnis. In dieser Lektion dient ein Dokumentationsvergleich als Beispiel, während die Hauptsitzung die kleine Laboraufgabe fortsetzt.
 
@@ -114,6 +114,6 @@ Entscheidung: Behalte eine kurze gemeinsame Karte und eine Claude-Importdatei.
 
 ## Nächste Schritte
 
-**Fahre mit [Begrenzten Zielschleifen](/articles/effective-ai-bounded-agent-loops/)** fort. Für Teamregeln über dieses kleine Labor hinaus gibt es den [Kurs zur Umsetzung von KI-Zusammenarbeit](https://simeononsecurity.com/ai-collaboration-course-start/).
+**Fahre mit [Begrenzten Zielschleifen](/articles/effective-ai-bounded-agent-loops/)** fort. Für Teamregeln über dieses kleine Labor hinaus gibt es den [Kurs zur Umsetzung von KI-Zusammenarbeit](/ai-collaboration-course-start/).
 
-**Kursnavigation:** [Zurück: Ergebnisprüfung](/articles/effective-ai-output-verification/), [Kursübersicht](https://simeononsecurity.com/effective-ai-course-start/).
+**Kursnavigation:** [Zurück: Ergebnisprüfung](/articles/effective-ai-output-verification/), [Kursübersicht](/effective-ai-course-start/).

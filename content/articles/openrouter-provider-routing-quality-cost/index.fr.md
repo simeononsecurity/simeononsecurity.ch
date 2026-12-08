@@ -224,4 +224,4 @@ B =  $3.84 / 7 = $0.55
 4. **Notez le coût par résultat accepté** avec la latence, l'utilisation du cache et les catégories d'échec.
 5. **Vérifiez à nouveau après les changements** de version du modèle, de comportement du service ou de prix du fournisseur.
 
-**Pour les fondamentaux de l'IA**, poursuivez avec [Concepts de base de l'IA](https://simeononsecurity.com/secai-plus/basic-ai-concepts/). Pour les permissions des agents et les contrôles de validation, lisez [Sécuriser les systèmes d'IA](https://simeononsecurity.com/secai-plus/securing-ai-systems/).
+**Pour les fondamentaux de l'IA**, poursuivez avec [Concepts de base de l'IA](/secai-plus/basic-ai-concepts/). Pour les permissions des agents et les contrôles de validation, lisez [Sécuriser les systèmes d'IA](/secai-plus/securing-ai-systems/).

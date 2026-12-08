@@ -187,7 +187,7 @@ $549 GPU 价格 / $0.10 = 约 55 亿个输出词元
 6. **测量系统。** 记录墙上功耗、输出速度、输入速度、上下文长度和重试次数。
 7. **测试已接受的工作。** 比较已完成的任务和审查工作量，不要只比较每秒 token 数。
 
-[本地 AI 与 ChatGPT 对比指南](https://simeononsecurity.com/articles/local-ai-vs-chatgpt-how-close-are-we/)介绍模型能力方面的权衡。将这份隐私清单与质量测试一起使用。
+[本地 AI 与 ChatGPT 对比指南](/articles/local-ai-vs-chatgpt-how-close-are-we/)介绍模型能力方面的权衡。将这份隐私清单与质量测试一起使用。
 
 ## 参考资料
 

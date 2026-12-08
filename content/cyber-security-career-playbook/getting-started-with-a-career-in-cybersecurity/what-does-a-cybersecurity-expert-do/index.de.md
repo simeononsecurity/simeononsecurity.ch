@@ -14,7 +14,7 @@ coverCaption: "Eine symbolische Darstellung eines Cybersicherheitsexperten, der 
 
 Cybersicherheit ist im heutigen digitalen Zeitalter, in dem sich die Bedrohungen für sensible Informationen und Online-Infrastrukturen ständig weiterentwickeln, zu einem wichtigen Thema geworden. Um diese Bedrohungen zu bekämpfen, verlassen sich Unternehmen auf **Cybersicherheitsexperten**, die über das Wissen und die Fähigkeiten verfügen, Systeme, Netzwerke und Daten vor unbefugtem Zugriff, Verstößen und Angriffen zu schützen. In diesem umfassenden Leitfaden gehen wir auf die Rolle eines Cybersecurity-Experten, seine Aufgaben und die Fähigkeiten ein, die für eine herausragende Tätigkeit in diesem Bereich erforderlich sind.
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Einleitung
 

@@ -11,7 +11,7 @@ coverAlt: "一幅卡通插图，描绘了保护网络服务器免受网络威胁
 coverCaption: "确保网络安全：利用有效政策抵御网络威胁"
 ---
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## 网络安全政策与程序：如何制定
 

@@ -583,5 +583,5 @@ I test supportano queste scelte per flussi specifici. Conservazione dell'input, 
 - [Configurazione provider e requisiti di contesto Hermes Agent](https://github.com/NousResearch/hermes-agent/blob/main/website/docs/integrations/providers.md)
 - [Specifiche NVIDIA GeForce RTX 3060 Ti](https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3060-3060ti/)
 - [Specifiche NVIDIA GeForce RTX 5060 Ti](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5060-family/)
-- [Panoramica Hermes Agent](https://simeononsecurity.com/hermes-local-ai-broker-course/01-hermes-agent-overview/)
-- [Scegliere un backend locale](https://simeononsecurity.com/hermes-local-ai-broker-course/02-choose-a-backend/)
+- [Panoramica Hermes Agent](/hermes-local-ai-broker-course/01-hermes-agent-overview/)
+- [Scegliere un backend locale](/hermes-local-ai-broker-course/02-choose-a-backend/)

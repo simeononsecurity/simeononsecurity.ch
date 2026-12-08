@@ -583,5 +583,5 @@ Les tests appuient ces choix de modèles et de systèmes pour des flux de travai
 - [Configuration fournisseur et exigences de contexte Hermes Agent](https://github.com/NousResearch/hermes-agent/blob/main/website/docs/integrations/providers.md)
 - [Caractéristiques de la NVIDIA GeForce RTX 3060 Ti](https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3060-3060ti/)
 - [Caractéristiques de la NVIDIA GeForce RTX 5060 Ti](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5060-family/)
-- [Présentation de Hermes Agent](https://simeononsecurity.com/hermes-local-ai-broker-course/01-hermes-agent-overview/)
-- [Choisir un backend de modèle local](https://simeononsecurity.com/hermes-local-ai-broker-course/02-choose-a-backend/)
+- [Présentation de Hermes Agent](/hermes-local-ai-broker-course/01-hermes-agent-overview/)
+- [Choisir un backend de modèle local](/hermes-local-ai-broker-course/02-choose-a-backend/)

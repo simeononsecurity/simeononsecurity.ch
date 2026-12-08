@@ -12,7 +12,7 @@ coverAlt: "Un pequeño bucle de agente que pasa de una edición a una prueba, un
 coverCaption: ""
 ---
 
-[Volver al curso práctico de flujos de trabajo con IA](https://simeononsecurity.com/effective-ai-course-start/)
+[Volver al curso práctico de flujos de trabajo con IA](/effective-ai-course-start/)
 
 **Un bucle de objetivos repite el trabajo hasta que un resultado definido supera la comprobación o se activa una regla de parada.** El bucle útil lee el estado actual, realiza una acción acotada, comprueba el resultado y registra lo ocurrido. Una instrucción abierta como «sigue intentándolo» no tiene una regla de finalización fiable.
 
@@ -148,4 +148,4 @@ if __name__ == "__main__":
 
 Continúa con la optativa [Evaluación de agentes especializados](/articles/effective-ai-specialized-agent-evaluation/) o ve directamente al [proyecto final del curso de flujos de trabajo con IA](/articles/effective-ai-capstone/). Para conocer opciones de entornos de ejecución, consulta la [guía de entornos de agentes](/articles/best-ai-agent-harnesses/).
 
-**Navegación del curso:** [Anterior: Delegación de agentes](/articles/effective-ai-agent-delegation/), [Índice del curso](https://simeononsecurity.com/effective-ai-course-start/).
+**Navegación del curso:** [Anterior: Delegación de agentes](/articles/effective-ai-agent-delegation/), [Índice del curso](/effective-ai-course-start/).

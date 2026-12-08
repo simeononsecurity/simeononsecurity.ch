@@ -12,7 +12,7 @@ coverAlt: "Een beknopte overdrachtsnotitie naast geselecteerde projectbestanden 
 coverCaption: ""
 ---
 
-[Terug naar de Praktische AI-werkwijzecursus](https://simeononsecurity.com/effective-ai-course-start/)
+[Terug naar de Praktische AI-werkwijzecursus](/effective-ai-course-start/)
 
 **Het contextvenster bevat de tekst en andere inhoud die een model tijdens de huidige beurt verwerkt.** Prompts, instructies, tooldefinities, bestandsfragmenten, tooluitvoer en gesprekshistorie nemen ruimte in. Deze les laat zien hoe je de volgende taak gericht houdt en een betrouwbare overdracht achterlaat.
 
@@ -111,4 +111,4 @@ Meld het conflict als de overdracht afwijkt van een huidige bron.
 
 **Ga verder met [MCP-server instellen](/articles/effective-ai-mcp-server-setup/)**. Je voegt een externe tool met alleen-lezen-toegang toe en beperkt de uitvoer.
 
-**Cursusnavigatie:** [Vorige: Eerste codeertaak](/articles/effective-ai-coding-agent-first-task/), [Cursusoverzicht](https://simeononsecurity.com/effective-ai-course-start/).
+**Cursusnavigatie:** [Vorige: Eerste codeertaak](/articles/effective-ai-coding-agent-first-task/), [Cursusoverzicht](/effective-ai-course-start/).

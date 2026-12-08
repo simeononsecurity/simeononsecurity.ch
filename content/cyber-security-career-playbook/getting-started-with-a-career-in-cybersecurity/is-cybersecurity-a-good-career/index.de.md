@@ -10,7 +10,7 @@ coverAlt: "Ein Fachmann in einem Superheldenumhang, der vor einem Computerbildsc
 coverCaption: "Ein Fachmann für Cybersicherheit, der Hüter der digitalen Sicherheit, ausgestattet mit einem Schutzschild gegen Cyberbedrohungen."
 ---
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Ist Cybersecurity eine gute Karriere? Alles, was Sie wissen müssen
 

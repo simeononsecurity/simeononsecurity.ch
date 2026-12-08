@@ -12,7 +12,7 @@ coverAlt: "小さなエージェントループが編集、テスト、再試行
 coverCaption: ""
 ---
 
-[実践AIワークフローコースに戻る](https://simeononsecurity.com/effective-ai-course-start/)
+[実践AIワークフローコースに戻る](/effective-ai-course-start/)
 
 **目標ループは、定義した結果がチェックに合格するか、停止ルールが発動するまで作業を繰り返します。** 有用なループは現在の状態を読み取り、範囲を限定した操作を1つ実行し、結果を確認して、起きたことを記録します。「成功するまで試し続ける」といった曖昧な指示には、信頼できる完了条件がありません。
 
@@ -148,4 +148,4 @@ if __name__ == "__main__":
 
 任意の[専門エージェント評価](/articles/effective-ai-specialized-agent-evaluation/)に進むか、[AIワークフローコースの最終プロジェクト](/articles/effective-ai-capstone/)に進みます。実行環境については[エージェントハーネスガイド](/articles/best-ai-agent-harnesses/)を参照してください。
 
-**コースナビゲーション:** [前へ: エージェントへの委任](/articles/effective-ai-agent-delegation/)、[コース概要](https://simeononsecurity.com/effective-ai-course-start/)。
+**コースナビゲーション:** [前へ: エージェントへの委任](/articles/effective-ai-agent-delegation/)、[コース概要](/effective-ai-course-start/)。

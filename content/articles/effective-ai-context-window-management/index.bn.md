@@ -12,7 +12,7 @@ coverAlt: "নির্বাচিত প্রকল্প ফাইলের 
 coverCaption: ""
 ---
 
-[ব্যবহারিক AI কর্মপ্রবাহ কোর্সে ফিরে যান](https://simeononsecurity.com/effective-ai-course-start/)
+[ব্যবহারিক AI কর্মপ্রবাহ কোর্সে ফিরে যান](/effective-ai-course-start/)
 
 **কনটেক্সট উইন্ডো হলো বর্তমান ধাপে মডেল যে লেখা ও অন্যান্য উপাদান প্রক্রিয়া করে।** প্রম্পট, নির্দেশনা, টুলের সংজ্ঞা, ফাইলের অংশ, টুলের আউটপুট এবং কথোপকথনের ইতিহাস এতে জায়গা নেয়। এই পাঠে দেখানো হয়েছে কীভাবে পরের কাজটিকে কেন্দ্রীভূত রাখতে হয় এবং নির্ভরযোগ্য হস্তান্তর রেখে যেতে হয়।
 
@@ -111,4 +111,4 @@ coverCaption: ""
 
 **[MCP সার্ভার সেটআপ](/articles/effective-ai-mcp-server-setup/)** দিয়ে এগিয়ে যান। আপনি এর আউটপুট সীমিত রেখে একটি কেবল-পঠন বহিরাগত টুল যোগ করবেন।
 
-**কোর্সে চলাচল:** [আগেরটি: প্রথম কোডিং কাজ](/articles/effective-ai-coding-agent-first-task/), [কোর্সের সূচি](https://simeononsecurity.com/effective-ai-course-start/).
+**কোর্সে চলাচল:** [আগেরটি: প্রথম কোডিং কাজ](/articles/effective-ai-coding-agent-first-task/), [কোর্সের সূচি](/effective-ai-course-start/).

@@ -12,7 +12,7 @@ coverAlt: "Ein Prüfblatt vergleicht eine KI-Aussage mit einer Quelldatei, einem
 coverCaption: ""
 ---
 
-[Zurück zum Kurs Praktischer KI-Workflow](https://simeononsecurity.com/effective-ai-course-start/)
+[Zurück zum Kurs Praktischer KI-Workflow](/effective-ai-course-start/)
 
 **Akzeptiere ein KI-Ergebnis erst, nachdem du die für die Aufgabe passenden Belege geprüft hast.** Eine ausgefeilte Erklärung, ein konfiguriertes Werkzeug und ein grünes Testbanner beantworten unterschiedliche Fragen. Diese Lektion erstellt einen gemeinsamen Prüfdatensatz für das Workshop-Labor.
 
@@ -125,4 +125,4 @@ Gesamt = Eingabekosten + Ausgabekosten + separate Werkzeuggebühren
 
 **Weiter geht es mit [Agentendelegation](/articles/effective-ai-agent-delegation/)**. Einzelheiten zu Kosten und Datenschutz findest du unter [Anbieterrouting](/articles/openrouter-provider-routing-quality-cost/) und [Datenschutzgrenze lokaler KI](/articles/local-ai-privacy-boundary/).
 
-**Kursnavigation:** [Zurück: MCP-Einrichtung](/articles/effective-ai-mcp-server-setup/), [Kursübersicht](https://simeononsecurity.com/effective-ai-course-start/).
+**Kursnavigation:** [Zurück: MCP-Einrichtung](/articles/effective-ai-mcp-server-setup/), [Kursübersicht](/effective-ai-course-start/).

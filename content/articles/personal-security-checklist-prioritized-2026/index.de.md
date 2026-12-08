@@ -95,7 +95,7 @@ Eine verwandte Bedrohung verdient Erwähnung, weil sie Methoden umgeht, die viel
 
 {{< figure src="phishing-resistant-second-factor-comparison.webp" alt="Diagramm zum Vergleich von SMS-Codes, Authenticator-Apps, Push-Freigaben und Passkeys bei Credential Stuffing, Phishing und Sitzungstoken-Diebstahl." >}}
 
-Erzeuge und prüfe zeitbasierte Codes lokal mit unserem **[TOTP- und HOTP-Generator](https://simeononsecurity.com/totp-generator/)**. Er liest ein Base32-Geheimnis oder eine `otpauth://`-URI und läuft vollständig im Browser.
+Erzeuge und prüfe zeitbasierte Codes lokal mit unserem **[TOTP- und HOTP-Generator](/totp-generator/)**. Er liest ein Base32-Geheimnis oder eine `otpauth://`-URI und läuft vollständig im Browser.
 
 ### 3. Überall automatische Aktualisierungen
 
@@ -234,7 +234,7 @@ Zwei ehrliche Einschränkungen:
 
 **Bei Dokumenten ist das wichtiger als bei Fotos.** Ein geteiltes PDF oder Office-Dokument behält oft Autorennamen, Bearbeitungsverlauf und interne Dateipfade. So geben interne Dokumente Informationen über eine Organisation preis.
 
-Unser **[EXIF-Betrachter](https://simeononsecurity.com/exif-viewer/)** liest Bildmetadaten lokal aus, damit du siehst, was ein Foto preisgibt, ohne es hochzuladen. Der **[URL-Analyse](https://simeononsecurity.com/url-parser/)** erledigt dasselbe für Links und zeigt Trackingparameter sowie Zugangsdaten im Authority-Teil, bevor du die URL in einen Chat einfügst.
+Unser **[EXIF-Betrachter](/exif-viewer/)** liest Bildmetadaten lokal aus, damit du siehst, was ein Foto preisgibt, ohne es hochzuladen. Der **[URL-Analyse](/url-parser/)** erledigt dasselbe für Links und zeigt Trackingparameter sowie Zugangsdaten im Authority-Teil, bevor du die URL in einen Chat einfügst.
 
 ## Stufe 4: Physische und menschliche Ebene
 
@@ -267,7 +267,7 @@ Prüfe über einen anderen Kanal:
 - **Dich von Personen-Suchseiten abmelden** und mit Wiederholungen rechnen, weil Einträge wieder auftauchen.
 - **Öffentliche Register prüfen** und, wo möglich, die Entfernung beantragen.
 
-*Unsere **[Checkliste zur physischen Sicherheit](https://simeononsecurity.com/checklists/physical-security-checklist/)** behandelt diese Ebene ausführlicher.*
+*Unsere **[Checkliste zur physischen Sicherheit](/checklists/physical-security-checklist/)** behandelt diese Ebene ausführlicher.*
 
 ## Was die meisten falsch machen
 
@@ -300,17 +300,17 @@ Ein Passwortstärke-Prüfer, der dein Passwort an einen Server sendet, ist ein R
 
 | Aufgabe | Werkzeug | Funktion |
 |---|---|---|
-| **Ein starkes Passwort erstellen** | **[Passwortgenerator](https://simeononsecurity.com/password-generator/)** | `crypto.getRandomValues` mit Rejection Sampling gegen Modulo-Verzerrung sowie die Entropie deiner Einstellungen |
-| **Passwortstärke prüfen** | **[Passwortstärke-Prüfer](https://simeononsecurity.com/password-checker/)** | Bewertet Kandidaten lokal, einschließlich Muster- und Wiederverwendungserkennung |
-| **Einen zweiten Faktor einrichten** | **[TOTP- und HOTP-Generator](https://simeononsecurity.com/totp-generator/)** | Liest ein Base32-Geheimnis oder eine `otpauth://`-URI und prüft Codes über Zeitfenster hinweg |
-| **Das Zertifikat einer Website prüfen** | **[SSL-Zertifikatinformationen](https://simeononsecurity.com/ssl-certificate-info/)** | Subject, Gültigkeit, Schlüsselstärke, SANs und Warnungen vor schwachen Algorithmen |
-| **Eine Zertifikatskette prüfen** | **[SSL-Kettentester](https://simeononsecurity.com/ssl-chain-tester/)** | Ordnet die Kette und prüft jede Signatur, um fehlende Zwischenzertifikate zu finden |
-| **Einen Download oder eine Datei überprüfen** | **[Hash-Rechner](https://simeononsecurity.com/hash-calculator/)** | MD5 bis SHA-512 zur Integritätsprüfung anhand eines veröffentlichten Hashwerts |
-| **Eindeutige Kennungen erzeugen** | **[UUID-Erzeuger](https://simeononsecurity.com/uuid-generator/)** | UUIDs der Version 4 mit den korrekten Versions- und Variantenbits |
-| **Einen verdächtigen Link prüfen** | **[URL-Analyse](https://simeononsecurity.com/url-parser/)** | Dekodiert den Pfad, listet Parameter auf und markiert Anmeldedaten im Authority-Teil |
-| **Fotometadaten prüfen** | **[EXIF-Betrachter](https://simeononsecurity.com/exif-viewer/)** | Zeigt GPS-, Zeitstempel- und Gerätedaten im Foto |
-| **Kodierung oder Verschlüsselung messen** | **[Entropie-Analysator](https://simeononsecurity.com/entropy-analyzer/)** | Shannon-Entropie unterscheidet wiederholte von kodierten oder verschlüsselten Daten |
-| **Einen Indikator sicher neutralisieren** | **[IOC entschärfen und zurückwandeln](https://simeononsecurity.com/ioc-defang-refang/)** | Macht URLs und Adressen beim Teilen unwirksam |
+| **Ein starkes Passwort erstellen** | **[Passwortgenerator](/password-generator/)** | `crypto.getRandomValues` mit Rejection Sampling gegen Modulo-Verzerrung sowie die Entropie deiner Einstellungen |
+| **Passwortstärke prüfen** | **[Passwortstärke-Prüfer](/password-checker/)** | Bewertet Kandidaten lokal, einschließlich Muster- und Wiederverwendungserkennung |
+| **Einen zweiten Faktor einrichten** | **[TOTP- und HOTP-Generator](/totp-generator/)** | Liest ein Base32-Geheimnis oder eine `otpauth://`-URI und prüft Codes über Zeitfenster hinweg |
+| **Das Zertifikat einer Website prüfen** | **[SSL-Zertifikatinformationen](/ssl-certificate-info/)** | Subject, Gültigkeit, Schlüsselstärke, SANs und Warnungen vor schwachen Algorithmen |
+| **Eine Zertifikatskette prüfen** | **[SSL-Kettentester](/ssl-chain-tester/)** | Ordnet die Kette und prüft jede Signatur, um fehlende Zwischenzertifikate zu finden |
+| **Einen Download oder eine Datei überprüfen** | **[Hash-Rechner](/hash-calculator/)** | MD5 bis SHA-512 zur Integritätsprüfung anhand eines veröffentlichten Hashwerts |
+| **Eindeutige Kennungen erzeugen** | **[UUID-Erzeuger](/uuid-generator/)** | UUIDs der Version 4 mit den korrekten Versions- und Variantenbits |
+| **Einen verdächtigen Link prüfen** | **[URL-Analyse](/url-parser/)** | Dekodiert den Pfad, listet Parameter auf und markiert Anmeldedaten im Authority-Teil |
+| **Fotometadaten prüfen** | **[EXIF-Betrachter](/exif-viewer/)** | Zeigt GPS-, Zeitstempel- und Gerätedaten im Foto |
+| **Kodierung oder Verschlüsselung messen** | **[Entropie-Analysator](/entropy-analyzer/)** | Shannon-Entropie unterscheidet wiederholte von kodierten oder verschlüsselten Daten |
+| **Einen Indikator sicher neutralisieren** | **[IOC entschärfen und zurückwandeln](/ioc-defang-refang/)** | Macht URLs und Adressen beim Teilen unwirksam |
 
 *Das Prinzip hinter der Tabelle: Wenn ein Werkzeug das Geheimnis benötigt, sollte es dort laufen, wo das Geheimnis liegt. Unter **[Alle Werkzeuge](/tools/)** findest du die vollständige Liste sowie Informationen zu den wenigen Werkzeugen mit Netzwerkzugriff.*
 
@@ -347,11 +347,11 @@ Ein Passwortstärke-Prüfer, der dein Passwort an einen Server sendet, ist ein R
 1. **Setze heute Stufe 1 um.** Das dauert etwa zwei Stunden: Passwortmanager, phishingresistenter zweiter Faktor, automatische Updates, Geräteverschlüsselung und ein getestetes Backup.
 2. **Nutze eine Community-Checkliste** mit Hunderten Maßnahmen in etwa zwölf Kategorien: **[Checkliste zur persönlichen Sicherheit](https://github.com/Lissy93/personal-security-checklist)**.
 3. **Verwende die interaktive Version**, um nach Bedrohungsmodell zu filtern und Fortschritt zu verfolgen: **[Digitale Verteidigung](https://digital-defense.io)**.
-4. **Nutze die organisatorischen Checklisten der Website** für die beruflichen Entsprechungen: **[Passwortsicherheit](https://simeononsecurity.com/checklists/password-security-checklist/)**, **[Phishing-Aufklärung](https://simeononsecurity.com/checklists/phishing-awareness-checklist/)**, **[Datensicherung und Wiederherstellung](https://simeononsecurity.com/checklists/data-backup-recovery-checklist/)**, **[Sicherheit mobiler Geräte](https://simeononsecurity.com/checklists/mobile-device-security-checklist/)** und **[Sicherheit sozialer Medien](https://simeononsecurity.com/checklists/social-media-security-checklist/)**.
+4. **Nutze die organisatorischen Checklisten der Website** für die beruflichen Entsprechungen: **[Passwortsicherheit](/checklists/password-security-checklist/)**, **[Phishing-Aufklärung](/checklists/phishing-awareness-checklist/)**, **[Datensicherung und Wiederherstellung](/checklists/data-backup-recovery-checklist/)**, **[Sicherheit mobiler Geräte](/checklists/mobile-device-security-checklist/)** und **[Sicherheit sozialer Medien](/checklists/social-media-security-checklist/)**.
 5. **Wähle deinen Passwortmanager** mit dem Architekturvergleich **[Bitwarden gegen KeePassXC](/articles/bitwarden-and-keepassxc-vs-the-rest/)**.
 6. **Wechsle zu einem besseren Browser**, statt einen schwächeren zu optimieren: **[LibreWolf vs. Brave und Tor](/articles/best-privacy-browsers-librewolf-brave-firefox-tor/)**.
 7. **Schütze Zahlungsdaten** mit virtuellen Kartennummern: **[Virtuelle Privacy.com-Karten](/articles/privacy-com-virtual-debit-cards-security-privacy/)**.
-8. **Nutze die Werkzeuge lokal**, angefangen mit dem **[Passwortgenerator](https://simeononsecurity.com/password-generator/)** und dem **[TOTP-Erzeuger](https://simeononsecurity.com/totp-generator/)**.
+8. **Nutze die Werkzeuge lokal**, angefangen mit dem **[Passwortgenerator](/password-generator/)** und dem **[TOTP-Erzeuger](/totp-generator/)**.
 
 ## Verwandte Artikel
 

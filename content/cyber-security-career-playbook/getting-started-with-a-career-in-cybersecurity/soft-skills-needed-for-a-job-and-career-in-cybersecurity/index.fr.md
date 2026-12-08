@@ -12,7 +12,7 @@ coverCaption: "Assurez votre avenir : Maîtriser les compétences non techniques
 
 **Compétences logicielles nécessaires pour un emploi et une carrière dans le domaine de la cybersécurité**
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Introduction
 

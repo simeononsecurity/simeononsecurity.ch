@@ -12,7 +12,7 @@ coverCaption: "Wznieść się ponad przeszkody: Navigating Changing Workforce Fr
 
 **Nawigacja w zmieniającym się krajobrazie ram kadrowych: Implikacje dla specjalistów ds. cyberbezpieczeństwa**
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Wprowadzenie
 

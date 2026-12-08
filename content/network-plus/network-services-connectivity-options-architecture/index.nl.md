@@ -11,7 +11,7 @@ coverAlt: "Een cartoonillustratie die verschillende netwerkcomponenten en cloudc
 coverCaption: "Ontsluit de kracht van netwerkservices en cloudconnectiviteit"
 ---
 
-#### [Click Here to Return To the Network Plus Course Page](https://simeononsecurity.com/network-plus-start)
+#### [Click Here to Return To the Network Plus Course Page](/network-plus-start)
 
 ## Introductie
 

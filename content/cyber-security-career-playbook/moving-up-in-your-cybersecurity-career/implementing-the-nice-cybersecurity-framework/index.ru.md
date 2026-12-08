@@ -12,7 +12,7 @@ coverCaption: "Defend, Protect, Secure: Укрепление киберзащи�
 
 **Внедрение системы кибербезопасности NICE Cybersecurity Framework: Исчерпывающее руководство**
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Введение
 

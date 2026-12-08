@@ -12,7 +12,7 @@ coverAlt: "AI क्लाइंट केवल-पठन दस्तावे
 coverCaption: ""
 ---
 
-[व्यावहारिक AI कार्यप्रवाह पाठ्यक्रम पर लौटें](https://simeononsecurity.com/effective-ai-course-start/)
+[व्यावहारिक AI कार्यप्रवाह पाठ्यक्रम पर लौटें](/effective-ai-course-start/)
 
 **जब किसी काम के लिए बार-बार इस्तेमाल होने वाला टूल या परियोजना से बाहर की नई जानकारी चाहिए, तब MCP सर्वर का उपयोग करें।** Model Context Protocol, या MCP, बताता है कि क्लाइंट और सर्वर टूल, संसाधन और प्रॉम्प्ट की जानकारी कैसे साझा करते हैं। सर्वर प्रविष्टि मौजूद होना टूल के काम करने का प्रमाण नहीं है। यह पाठ केवल-पठन दस्तावेज़ कनेक्शन की जाँच करता है।
 
@@ -112,4 +112,4 @@ codex mcp list
 
 **[AI आउटपुट सत्यापन](/articles/effective-ai-output-verification/) जारी रखें।** व्यापक विस्तार के लिए साइट की [Claude Code प्लग-इन और MCP टूल मार्गदर्शिका](/articles/claude-code-plugins-skills-mcp-tools/) पढ़ें।
 
-**पाठ्यक्रम नेविगेशन:** [पिछला: संदर्भ प्रबंधन](/articles/effective-ai-context-window-management/), [पाठ्यक्रम रूपरेखा](https://simeononsecurity.com/effective-ai-course-start/).
+**पाठ्यक्रम नेविगेशन:** [पिछला: संदर्भ प्रबंधन](/articles/effective-ai-context-window-management/), [पाठ्यक्रम रूपरेखा](/effective-ai-course-start/).

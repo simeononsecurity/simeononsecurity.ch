@@ -12,7 +12,7 @@ coverCaption: ""
 
 **联邦信息安全现代化法案 101：联邦信息安全现代化法案概览**
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## 简介
 

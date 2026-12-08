@@ -11,7 +11,7 @@ coverAlt: "Dessin humoristique représentant un bouclier protégeant un serveur 
 coverCaption: "Sécurisez votre réseau : Se défendre contre les cybermenaces grâce à des politiques efficaces"
 ---
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Politiques et procédures de cybersécurité : Comment en élaborer une
 

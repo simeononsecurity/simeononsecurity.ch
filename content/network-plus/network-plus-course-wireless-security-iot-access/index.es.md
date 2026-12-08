@@ -11,7 +11,7 @@ coverAlt: "Ilustración animada de un candado que asegura una conexión de red i
 coverCaption: "Libere el poder de las redes inalámbricas seguras y el acceso IoT"
 ---
 
-#### [Click Here to Return To the Network Plus Course Page](https://simeononsecurity.com/network-plus-start)
+#### [Click Here to Return To the Network Plus Course Page](/network-plus-start)
 
 Las redes inalámbricas se han convertido en una parte integral de nuestras vidas, proporcionando una conectividad conveniente y permitiendo el Internet de las Cosas (IoT). Sin embargo, con la creciente prevalencia de la tecnología inalámbrica, garantizar la **seguridad inalámbrica** se ha convertido en algo primordial. En este artículo, exploraremos las consideraciones clave para proteger las redes inalámbricas y gestionar el acceso a IoT.
 

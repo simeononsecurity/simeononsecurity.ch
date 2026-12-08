@@ -143,4 +143,4 @@ Przenośne mini centrum danych to system, nie pojedynczy zakup. **Dobierz obudow
 - [Część trzecia: łączność i bezpieczeństwo danych w węzłach edge](/articles/field-deployable-connectivity-and-data-security-for-edge-nodes/)
 - [Część czwarta: terenowe IT poza mini centrum danych](/articles/field-it-tidbits-beyond-the-mini-datacenter/) (ta strona)
 
-Jeśli kolejnym krokiem jest mobilna zapora pfSense, nasz [budżetowy zestaw pfSense 10G z HP t740](https://simeononsecurity.com/guides/budget-friendly-10g-pfsense-build-hp-t740/) to konkretny, przetestowany punkt wyjścia. Informacje o wyborze sprzętu do homelabu na stanowisko testowe lub do zestawu terenowego znajdziesz w artykule [Najlepszy sprzęt do homelabu](/articles/ultimate-tech-homelab-guide/).
+Jeśli kolejnym krokiem jest mobilna zapora pfSense, nasz [budżetowy zestaw pfSense 10G z HP t740](/guides/budget-friendly-10g-pfsense-build-hp-t740/) to konkretny, przetestowany punkt wyjścia. Informacje o wyborze sprzętu do homelabu na stanowisko testowe lub do zestawu terenowego znajdziesz w artykule [Najlepszy sprzęt do homelabu](/articles/ultimate-tech-homelab-guide/).

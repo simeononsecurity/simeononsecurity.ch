@@ -11,7 +11,7 @@ coverAlt: "Rysunkowa ilustracja przedstawiająca różne komponenty sieci i opcj
 coverCaption: "Odblokuj moc usług sieciowych i łączności w chmurze"
 ---
 
-#### [Click Here to Return To the Network Plus Course Page](https://simeononsecurity.com/network-plus-start)
+#### [Click Here to Return To the Network Plus Course Page](/network-plus-start)
 
 ## Wprowadzenie
 

@@ -286,7 +286,7 @@ record:
 
 **एक recurring failure और एक acceptance test चुनें।** Matching extension को disposable project पर trial करें। फिर वह सबसे छोटा combination रखें जो result सुधारता है। Knowledge management, media generation या automation तभी जोड़ें जब work को ये outputs चाहिए।
 
-**संबंधित मार्गदर्शन के लिए** agent चुनते समय [CLI कोडिंग एजेंटों की तुलना](/articles/cli-coding-agents-comparison/) पढ़ें। Requirements, evidence और review responsibilities के practical work के लिए [AI collaboration course](https://simeononsecurity.com/ai-collaboration-course-start/) लें।
+**संबंधित मार्गदर्शन के लिए** agent चुनते समय [CLI कोडिंग एजेंटों की तुलना](/articles/cli-coding-agents-comparison/) पढ़ें। Requirements, evidence और review responsibilities के practical work के लिए [AI collaboration course](/ai-collaboration-course-start/) लें।
 
 {{< centerbutton href="/ai-collaboration-course-start/" >}}
 AI Collaboration Course पढ़ें

@@ -11,7 +11,7 @@ coverAlt: "一幅卡通插图展示了不同的无线网络设备和信号。"
 coverCaption: "释放无线网络的力量"
 ---
 
-#### [Click Here to Return To the Network Plus Course Page](https://simeononsecurity.com/network-plus-start)
+#### [Click Here to Return To the Network Plus Course Page](/network-plus-start)
 
 无线网络在我们的互联世界中发挥着至关重要的作用，它允许无缝通信和互联网访问。作为**CompTIA Network+ 认证考试**的一部分，了解各种无线标准和技术至关重要。在本文中，我们将探讨无线网络中常用的**802.11 标准**、频率、范围、信道绑定、天线类型、加密标准和 SSID 配置。
 

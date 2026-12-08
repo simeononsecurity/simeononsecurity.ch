@@ -12,7 +12,7 @@ coverAlt: "Una persona revisa un plan de trabajo de IA junto a unos pocos archiv
 coverCaption: ""
 ---
 
-[Volver al curso de flujo de trabajo práctico con IA](https://simeononsecurity.com/effective-ai-course-start/)
+[Volver al curso de flujo de trabajo práctico con IA](/effective-ai-course-start/)
 
 **Usa la IA como un asistente cuyo resultado requiere revisión.** Empieza por definir el resultado, proporciona solo material pertinente y contrasta la respuesta con la fuente. Esta lección presenta un flujo de trabajo para tareas de conversación, investigación y código.
 
@@ -132,4 +132,4 @@ Cambio factual: se corrigió la hora de inicio de las 18:00 a las 19:00.
 
 **Continúa con [Proyectos de ChatGPT y Claude](/articles/effective-ai-chat-projects/)** para mantener juntas las instrucciones y los archivos relacionados.
 
-**Navegación del curso:** [Anterior: Configuración del curso](/articles/effective-ai-course-setup/), [Esquema del curso](https://simeononsecurity.com/effective-ai-course-start/).
+**Navegación del curso:** [Anterior: Configuración del curso](/articles/effective-ai-course-setup/), [Esquema del curso](/effective-ai-course-start/).

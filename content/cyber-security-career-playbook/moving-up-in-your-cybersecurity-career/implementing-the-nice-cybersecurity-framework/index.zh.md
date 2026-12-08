@@ -12,7 +12,7 @@ coverCaption: "防御、保护、安全：利用 NICE 框架加强网络防御"
 
 **实施 NICE 网络安全框架：综合指南**
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## 简介
 

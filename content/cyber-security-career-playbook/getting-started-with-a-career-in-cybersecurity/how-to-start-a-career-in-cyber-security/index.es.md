@@ -10,7 +10,7 @@ coverAlt: "Un grupo de diversos profesionales de la ciberseguridad que colaboran
 coverCaption: "Un equipo unido de profesionales de la ciberseguridad que trabajan juntos para proteger los sistemas digitales de las ciberamenazas."
 ---
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Cómo empezar una carrera en ciberseguridad
 

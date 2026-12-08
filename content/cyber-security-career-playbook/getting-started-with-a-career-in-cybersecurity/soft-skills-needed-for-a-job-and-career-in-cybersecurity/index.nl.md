@@ -12,7 +12,7 @@ coverCaption: "Beveilig je toekomst: Beheers de zachte vaardigheden voor succes 
 
 **Soft Skills Nodig voor een baan en carrière in cyberbeveiliging**
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Introductie
 

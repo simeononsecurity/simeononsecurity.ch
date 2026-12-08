@@ -12,7 +12,7 @@ coverAlt: "Illustratie van professionals die gedeeld projectwerk beoordelen in e
 coverCaption: ""
 ---
 
-[Terug naar de AI-samenwerkingscursus](https://simeononsecurity.com/ai-collaboration-course-start/)
+[Terug naar de AI-samenwerkingscursus](/ai-collaboration-course-start/)
 
 **De beheerder stelt eerst de bevoegdheden op de werkplek vast en koppelt daarna chattools.** Product- en operationele eigenaren publiceren eisen en draaiboeken in Confluence Cloud. Jira Cloud coördineert de uitvoering. GitHub beheert de implementatie. Je bouwt pas na de basis aparte testomgevingen, omdat een onjuiste machtiging informatie blootlegt, ongeacht het gedrag van een model.
 

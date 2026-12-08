@@ -10,7 +10,7 @@ coverAlt: "ノートパソコンで作業する人の周りにサイバーセキ
 coverCaption: "リモートサイバーセキュリティジョブで未来を切り開く"
 ---
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## リモートサイバーセキュリティジョブ：最高の仕事を見つけ、手に入れる方法
 

@@ -100,4 +100,4 @@ Ces témoignages décrivent des cartes individuelles. Ils n'établissent pas un 
 
 Si vous avez besoin d'une carte de paiement dans une coque de téléphone, commencez par une carte sans contact approuvée par l'émetteur ou par un étui séparé. Si vous modifiez une carte de secours, testez tous les moyens de paiement restants avant de la transporter comme seule carte de secours.
 
-Pour des informations connexes sur les cartes de paiement, lisez le [guide des cartes virtuelles Privacy.com](/articles/privacy-com-virtual-debit-cards-security-privacy/) et utilisez le [décodeur de bande magnétique](https://simeononsecurity.com/magnetic-stripe-decoder/) pour étudier les données stockées sur les pistes 1 et 2.
+Pour des informations connexes sur les cartes de paiement, lisez le [guide des cartes virtuelles Privacy.com](/articles/privacy-com-virtual-debit-cards-security-privacy/) et utilisez le [décodeur de bande magnétique](/magnetic-stripe-decoder/) pour étudier les données stockées sur les pistes 1 et 2.

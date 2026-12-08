@@ -10,7 +10,7 @@ coverAlt: "Een illustratie van een schild met een vergrootglas dat cyberbeveilig
 coverCaption: "Verdedigen en ontdekken: Versterk jezelf met kennis op het gebied van cyberbeveiliging."
 ---
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Hoe kom je meer te weten over de nieuwste CVE's en bedreigers?
 

@@ -11,7 +11,7 @@ cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.w
 coverAlt: "ਸਾਇਬਰ ਸੁਰੱਖਿਆ ਦੇ ਕਾਰਜ-ਸਥਾਨ ਵਿੱਚ ਪੇਸ਼ੇਵਰਾਂ ਵੱਲੋਂ ਸਾਂਝੇ ਪ੍ਰੋਜੈਕਟ ਕੰਮ ਦੀ ਸਮੀਖਿਆ ਦਾ ਚਿੱਤਰ"
 coverCaption: ""
 ---
-[AI ਸਹਿਯੋਗ ਕੋਰਸ ਵੱਲ ਵਾਪਸ ਜਾਓ](https://simeononsecurity.com/ai-collaboration-course-start/)
+[AI ਸਹਿਯੋਗ ਕੋਰਸ ਵੱਲ ਵਾਪਸ ਜਾਓ](/ai-collaboration-course-start/)
 
 **ਚਾਰਟਰ ਮਨਜ਼ੂਰ ਹੋਣ ਮਗਰੋਂ ਰੱਖ-ਰਖਾਅਕਾਰ GitHub-ਪਹਿਲੀ ਪ੍ਰਕਾਸ਼ਨ ਹੱਦ ਬਣਾਉਂਦਾ ਹੈ।** ਲੋੜਾਂ, ਕਨਫਿਗਰੇਸ਼ਨ, ਨੀਤੀ ਅਤੇ ਰਨਬੁੱਕ ਇੱਕ ਅਸਥਾਈ ਰਿਪੋਜ਼ਟਰੀ ਵਿੱਚ ਰਹਿੰਦੇ ਹਨ। ਯੋਗਦਾਨਕਰਤਾ Issues ਅਤੇ pull request ਰਾਹੀਂ ਪ੍ਰਸਤਾਵ ਦਿੰਦੇ ਹਨ। ਮਨਜ਼ੂਰ ਤੱਥ ਕਿੱਥੇ ਰਹਿੰਦੇ ਹਨ ਇਹ ਤੈਅ ਕਰੋ ਅਤੇ ਏਜੰਟ ਜੋੜਨ ਤੋਂ ਪਹਿਲਾਂ ਬਿਨਾਂ ਸਮੀਖਿਆ ਦੇ ਬਦਲਾਅ ਰੋਕੋ।
 

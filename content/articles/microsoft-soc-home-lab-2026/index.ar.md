@@ -196,4 +196,4 @@ SigninLogs
 
 **أكمل تحقيقاً موثقاً واحداً** قبل إضافة عبء عمل آخر. ثم أضف خادماً أو تمرين هوية أو قاعدة كشف بشرط اختبار واضح. سجّل ما يعلّمه المكوّن الجديد وتكلفته.
 
-استخدم [دليل مختبر تقنية المعلومات المنزلي](https://simeononsecurity.com/it-career-playbook/getting-started-in-it/building-an-it-home-lab/) لتمارين البنية التحتية و[دليل السيرة الذاتية لتقنية المعلومات](https://simeononsecurity.com/it-career-playbook/getting-a-job-in-it/it-resume-writing-tips/) لعرض العمل. اجعل المشروع التالي صغيراً بما يكفي لشرح الإعداد والأدلة والتنظيف.
+استخدم [دليل مختبر تقنية المعلومات المنزلي](/it-career-playbook/getting-started-in-it/building-an-it-home-lab/) لتمارين البنية التحتية و[دليل السيرة الذاتية لتقنية المعلومات](/it-career-playbook/getting-a-job-in-it/it-resume-writing-tips/) لعرض العمل. اجعل المشروع التالي صغيراً بما يكفي لشرح الإعداد والأدلة والتنظيف.

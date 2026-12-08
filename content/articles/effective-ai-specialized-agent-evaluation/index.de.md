@@ -12,7 +12,7 @@ coverAlt: "Arbeitsblatt mit den Werkzeugen, dem gespeicherten Speicher, den Ausl
 coverCaption: ""
 ---
 
-[Zurück zum Kurs „Praktische KI-Workflows“](https://simeononsecurity.com/effective-ai-course-start/)
+[Zurück zum Kurs „Praktische KI-Workflows“](/effective-ai-course-start/)
 
 **Wähle einen spezialisierten Agenten anhand der Aufgabe und seiner Zugriffsanforderungen.** Ein Worker, der eine einzelne Datei prüft, unterscheidet sich von einem dauerhaft aktiven System, das Nachrichten empfängt, Erinnerungen speichert und geplante Aktionen ausführt. Diese optionale Lektion verwendet OpenClaw und Hermes Agent als Beispiele und stellt anschließend ein Bewertungsarbeitsblatt für die Zeit vor der Installation bereit.
 
@@ -105,4 +105,4 @@ Diese Tabelle nennt Prüfpunkte, keine gleichwertigen Sicherheitsstandards. Noti
 
 **Fahre mit dem [KI-Workflow-Abschlussprojekt](/articles/effective-ai-capstone/) fort.** Für einen breiteren Laufzeitvergleich nutze den [Leitfaden zu Agenten-Laufzeitumgebungen](/articles/best-ai-agent-harnesses/).
 
-**Kursnavigation:** [Zurück: Begrenzte Schleifen](/articles/effective-ai-bounded-agent-loops/), [Kursübersicht](https://simeononsecurity.com/effective-ai-course-start/).
+**Kursnavigation:** [Zurück: Begrenzte Schleifen](/articles/effective-ai-bounded-agent-loops/), [Kursübersicht](/effective-ai-course-start/).

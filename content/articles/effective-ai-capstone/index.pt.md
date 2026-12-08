@@ -12,7 +12,7 @@ coverAlt: "Tarefa de software do workshop concluída com arquivos-fonte, resulta
 coverCaption: ""
 ---
 
-[Voltar ao curso Fluxo de Trabalho Prático com IA](https://simeononsecurity.com/effective-ai-course-start/)
+[Voltar ao curso Fluxo de Trabalho Prático com IA](/effective-ai-course-start/)
 
 **Crie um novo formato de saída e comprove seu comportamento.** Antes, você adicionou um filtro de status. Este projeto final começa com um laboratório novo e adiciona um relatório JSON para outro programa ler. O novo requisito verifica se você transfere seu fluxo de trabalho para outro recurso.
 
@@ -271,6 +271,6 @@ if __name__ == "__main__":
 
 ## Próximos passos
 
-**Salve seu registro de evidências concluído.** Para publicação avançada em equipe e autoridade entre sistemas, continue com o [Curso de Implementação da Colaboração com IA](https://simeononsecurity.com/ai-collaboration-course-start/).
+**Salve seu registro de evidências concluído.** Para publicação avançada em equipe e autoridade entre sistemas, continue com o [Curso de Implementação da Colaboração com IA](/ai-collaboration-course-start/).
 
-**Navegação do curso:** [Anterior obrigatória: ciclos delimitados](/articles/effective-ai-bounded-agent-loops/), [Opcional: avaliação de agentes especializados](/articles/effective-ai-specialized-agent-evaluation/), [Visão geral do curso](https://simeononsecurity.com/effective-ai-course-start/).
+**Navegação do curso:** [Anterior obrigatória: ciclos delimitados](/articles/effective-ai-bounded-agent-loops/), [Opcional: avaliação de agentes especializados](/articles/effective-ai-specialized-agent-evaluation/), [Visão geral do curso](/effective-ai-course-start/).

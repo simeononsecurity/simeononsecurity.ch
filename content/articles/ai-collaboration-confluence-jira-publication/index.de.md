@@ -12,7 +12,7 @@ coverAlt: "Illustration von Fachleuten, die gemeinsam Projektarbeit in einem Arb
 coverCaption: ""
 ---
 
-[Zurück zum KI-Zusammenarbeitskurs](https://simeononsecurity.com/ai-collaboration-course-start/)
+[Zurück zum KI-Zusammenarbeitskurs](/ai-collaboration-course-start/)
 
 **Der Beitragende friert PROP-042 ein, bevor die Verantwortlichen den Vorschlag genehmigen.** Eine für Confluence zuständige veröffentlichende Person aktualisiert die Anforderungen, ein GitHub-Maintainer führt die Implementierung zusammen und der Betrieb veröffentlicht das Runbook. Jira dokumentiert jeden Schritt. Führe dies erst nach der Berechtigungsprüfung aus, denn die drei Systeme bilden keine gemeinsame atomare Transaktion. Dein Veröffentlichungsprotokoll macht eine unvollständige Bereitstellung sichtbar.
 

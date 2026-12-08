@@ -12,7 +12,7 @@ coverAlt: "Ilustrație cu profesioniști care evaluează munca partajată a unui
 coverCaption: ""
 ---
 
-[Revino la cursul de colaborare AI](https://simeononsecurity.com/ai-collaboration-course-start/)
+[Revino la cursul de colaborare AI](/ai-collaboration-course-start/)
 
 **Livrează PROP-042 de două ori**, prin GitHub-first și prin GitHub cu Confluence/Jira. Tu contribui, proprietari separați evaluează, iar editorii autorizați aplică modificarea. Folosește sandbox-uri sintetice izolate după lecțiile anterioare. Capstone-ul testează procedura completă, inclusiv respingerea, recuperarea și predarea independentă, nu calitatea textului asistentului.
 
@@ -25,7 +25,7 @@ coverCaption: ""
 
 ## Înainte de a începe
 
-**Cerințe:** [modulele anterioare ale cursului](https://simeononsecurity.com/ai-collaboration-course-start/), acces aprobat la sandbox și evaluatori separați. **Timp pentru planificare:** opt până la douăsprezece ore în mai multe sesiuni, plus evaluare independentă. Timpul real depinde de configurarea contului și de lucrările de reparare. **Dificultate:** avansată.
+**Cerințe:** [modulele anterioare ale cursului](/ai-collaboration-course-start/), acces aprobat la sandbox și evaluatori separați. **Timp pentru planificare:** opt până la douăsprezece ore în mai multe sesiuni, plus evaluare independentă. Timpul real depinde de configurarea contului și de lucrările de reparare. **Dificultate:** avansată.
 
 **Artefacte necesare:** cartă, hartă, politică, adaptoare, baseline, manifest, propunere fixată, evaluări ale proprietarilor, registru, înregistrare de recuperare și handoff. Permisiunile dependente de plan care lipsesc blochează finalizarea. Nu le considera aprobări presupuse.
 
@@ -296,4 +296,4 @@ Data revizuirii: stabilită de responsabilii pilotului
 
 ## Pașii următori
 
-**Revino la [hub-ul cursului](https://simeononsecurity.com/ai-collaboration-course-start/)** pentru a revedea controalele lipsă. Compară implementarea cu [articolul despre framework](/articles/one-source-many-tools-ai-collaboration-framework/) înainte de a selecta alt pilot.
+**Revino la [hub-ul cursului](/ai-collaboration-course-start/)** pentru a revedea controalele lipsă. Compară implementarea cu [articolul despre framework](/articles/one-source-many-tools-ai-collaboration-framework/) înainte de a selecta alt pilot.

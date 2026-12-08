@@ -10,7 +10,7 @@ coverAlt: "ITの世界からサイバーセキュリティの世界へ足を踏�
 coverCaption: "あなたのキャリアをレベルアップさせる：サイバーセキュリティへの挑戦を受け入れる！"
 ---
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 **ITからサイバーセキュリティへ移行する方法**について
 

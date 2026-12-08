@@ -12,7 +12,7 @@ coverAlt: "ਕੋਡ ਰਿਪੋਜ਼ਟਰੀ ਵਿੱਚ ਟਰਮੀਨਲ
 coverCaption: ""
 ---
 
-[ਵਿਹਾਰਕ AI ਵਰਕਫ਼ਲੋ ਕੋਰਸ ਵੱਲ ਵਾਪਸ ਜਾਓ](https://simeononsecurity.com/effective-ai-course-start/)
+[ਵਿਹਾਰਕ AI ਵਰਕਫ਼ਲੋ ਕੋਰਸ ਵੱਲ ਵਾਪਸ ਜਾਓ](/effective-ai-course-start/)
 
 **ਕੋਡਿੰਗ ਏਜੰਟ ਵਰਕਸਪੇਸ ਵਿੱਚ ਫ਼ਾਈਲਾਂ ਪੜ੍ਹਦਾ, ਤਬਦੀਲੀਆਂ ਸੁਝਾਉਂਦਾ ਅਤੇ ਟੂਲ ਚਲਾਉਂਦਾ ਹੈ।** ਇਸ ਪਾਠ ਵਿੱਚ ਤੁਸੀਂ ਰਿਪੋਜ਼ਟਰੀ ਦਾ ਇੱਕ ਛੋਟਾ ਕੰਮ ਕਰੋਗੇ। ChatGPT ਡੈਸਕਟਾਪ ਐਪ ਜਾਂ CLI ਵਿੱਚ Codex, Claude Code CLI ਜਾਂ OpenCode TUI ਚੁਣੋ। ਫਿਰ ਤਬਦੀਲੀ ਸਵੀਕਾਰ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਉਸਦੀ ਸਮੀਖਿਆ ਕਰੋ।
 
@@ -255,4 +255,4 @@ if __name__ == "__main__":
 
 **[ਸੰਦਰਭ ਵਿੰਡੋ ਅਤੇ ਕੰਮ ਸੌਂਪਣਾ](/articles/effective-ai-context-window-management/)** ਨਾਲ ਜਾਰੀ ਰੱਖੋ। ਤੁਸੀਂ ਨਵੇਂ ਸੈਸ਼ਨ ਲਈ ਲਾਭਦਾਇਕ ਰਿਕਾਰਡ ਰੱਖੋਗੇ।
 
-**ਕੋਰਸ ਨੈਵੀਗੇਸ਼ਨ:** [ਪਿਛਲਾ: ਟਾਸਕ ਪੈਕਟ](/articles/effective-ai-task-packets/), [ਕੋਰਸ ਰੂਪਰੇਖਾ](https://simeononsecurity.com/effective-ai-course-start/).
+**ਕੋਰਸ ਨੈਵੀਗੇਸ਼ਨ:** [ਪਿਛਲਾ: ਟਾਸਕ ਪੈਕਟ](/articles/effective-ai-task-packets/), [ਕੋਰਸ ਰੂਪਰੇਖਾ](/effective-ai-course-start/).

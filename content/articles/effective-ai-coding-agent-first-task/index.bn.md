@@ -12,7 +12,7 @@ coverAlt: "কোড রিপোজিটরিতে টার্মিনা�
 coverCaption: ""
 ---
 
-[ব্যবহারিক AI কর্মপ্রবাহ কোর্সে ফিরুন](https://simeononsecurity.com/effective-ai-course-start/)
+[ব্যবহারিক AI কর্মপ্রবাহ কোর্সে ফিরুন](/effective-ai-course-start/)
 
 **কোডিং এজেন্ট একটি কর্মক্ষেত্রে ফাইল পড়ে, সম্পাদনার প্রস্তাব দেয় এবং টুল চালায়।** এই পাঠে আপনি একটি ছোট রিপোজিটরি কাজ করবেন। ChatGPT ডেস্কটপ অ্যাপ বা CLI-এর Codex, Claude Code CLI, অথবা OpenCode TUI বেছে নিন। পরিবর্তন গ্রহণের আগে সেটি পর্যালোচনা করুন।
 
@@ -255,4 +255,4 @@ if __name__ == "__main__":
 
 **[কনটেক্সট উইন্ডো ও কাজ হস্তান্তর](/articles/effective-ai-context-window-management/)** চালিয়ে যান। নতুন সেশনের জন্য উপযোগী রেকর্ড রাখবেন।
 
-**কোর্স নেভিগেশন:** [আগের পাঠ: কাজের প্যাকেট](/articles/effective-ai-task-packets/), [কোর্সের রূপরেখা](https://simeononsecurity.com/effective-ai-course-start/).
+**কোর্স নেভিগেশন:** [আগের পাঠ: কাজের প্যাকেট](/articles/effective-ai-task-packets/), [কোর্সের রূপরেখা](/effective-ai-course-start/).

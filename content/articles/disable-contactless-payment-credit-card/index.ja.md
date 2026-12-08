@@ -100,4 +100,4 @@ EMV接触チップは、カード表面に露出した金属接点を使いま�
 
 スマートフォンのケースに入れる決済カードが必要なら、発行会社が承認した非接触機能なしのカードか、別のスリーブから始めてください。予備カードを変更した場合は、唯一の予備カードとして持ち歩く前に、残りの決済方法をすべて確認してください。
 
-決済カードについて詳しく知りたい場合は、[Privacy.com仮想カードガイド](/articles/privacy-com-virtual-debit-cards-security-privacy/)を読み、Tracks 1と2に保存されたデータを調べるために[磁気ストライプデコーダー](https://simeononsecurity.com/magnetic-stripe-decoder/)を使ってください。
+決済カードについて詳しく知りたい場合は、[Privacy.com仮想カードガイド](/articles/privacy-com-virtual-debit-cards-security-privacy/)を読み、Tracks 1と2に保存されたデータを調べるために[磁気ストライプデコーダー](/magnetic-stripe-decoder/)を使ってください。

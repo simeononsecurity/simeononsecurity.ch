@@ -10,7 +10,7 @@ coverAlt: "Ein Fachmann mit einem Superheldenumhang und einem Schild, das für C
 coverCaption: "Ermächtigen Sie sich selbst mit Cybersecurity-Zertifizierungen und entfesseln Sie Ihr Superheldenpotenzial!"
 ---
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 **Der Aufstieg der leistungsbasierten Fragen (PBQs) und Cybersecurity-Zertifizierungen**
 

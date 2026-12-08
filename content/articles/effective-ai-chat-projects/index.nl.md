@@ -12,7 +12,7 @@ coverAlt: "Twee geordende AI-projectwerkruimten met een projectbrief, referentie
 coverCaption: ""
 ---
 
-[Terug naar de cursus Praktische AI-werkwijze](https://simeononsecurity.com/effective-ai-course-start/)
+[Terug naar de cursus Praktische AI-werkwijze](/effective-ai-course-start/)
 
 **Maak een project wanneer meerdere gesprekken hetzelfde doel hebben.** Bewaar vaste instructies en goedgekeurde referentiebestanden op één plek. Houd elk gesprek gericht op één taak. Deze les gebruikt een fictieve buurtworkshop om te oefenen zonder privégegevens.
 
@@ -140,4 +140,4 @@ Noem de feitelijke wijziging, het bronbestand en de markering. Verstuur het beri
 
 **Ga verder met [AGENTS.md-repositorycontext](/articles/effective-ai-agents-md-context/)**. De volgende les gaat van een chatproject naar een lokale coderepository.
 
-**Cursusnavigatie:** [Vorige: Workflowfundamenten](/articles/effective-ai-workflow-foundations/), [Cursusoverzicht](https://simeononsecurity.com/effective-ai-course-start/).
+**Cursusnavigatie:** [Vorige: Workflowfundamenten](/articles/effective-ai-workflow-foundations/), [Cursusoverzicht](/effective-ai-course-start/).

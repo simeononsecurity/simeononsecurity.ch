@@ -59,7 +59,7 @@ ______
 
 紧凑型边缘设备使用的硬件与托管机房机架服务器不同。**体积、功耗和发热量比单纯的核心数量更重要。**
 
-- 将**瘦客户机**改作防火墙或轻量级虚拟机监控程序主机，例如 [HP t740](https://amzn.to/3Td6xJE)，我们的[经济型 10G pfSense 组装指南](https://simeononsecurity.com/guides/budget-friendly-10g-pfsense-build-hp-t740/)中介绍了这款设备，功耗不超过 50 瓦，体积约为一升。
+- 将**瘦客户机**改作防火墙或轻量级虚拟机监控程序主机，例如 [HP t740](https://amzn.to/3Td6xJE)，我们的[经济型 10G pfSense 组装指南](/guides/budget-friendly-10g-pfsense-build-hp-t740/)中介绍了这款设备，功耗不超过 50 瓦，体积约为一升。
 - [Protectli Vault](https://www.protectli.com/) 这类**无风扇迷你 PC 防火墙设备**牺牲了扩展能力，换来密闭、防尘且没有易损活动部件的机箱。
 - **小型服务器**（Dell OptiPlex Micro、Lenovo ThinkCentre Tiny 或类似设备）比瘦客户机提供更多内存和存储空间，同时仍能装进运输箱。
 - **单板计算机集群**（Raspberry Pi 4/5 或类似设备）适用于不依赖 x86 的工作负载，可降低重量和功耗。
@@ -161,4 +161,4 @@ ______
 
 同一套设备的连接和安全内容见[第三篇：边缘节点连接与数据安全](/articles/field-deployable-connectivity-and-data-security-for-edge-nodes/)。容易忽略的小细节见[第四篇：现场 IT 小技巧](/articles/field-it-tidbits-beyond-the-mini-datacenter/)。
 
-如果你想为计算和防火墙层寻找具体且经济的起点，我们的 [HP t740 经济型 10G pfSense 组装指南](https://simeononsecurity.com/guides/budget-friendly-10g-pfsense-build-hp-t740/)提供了实际示例。
+如果你想为计算和防火墙层寻找具体且经济的起点，我们的 [HP t740 经济型 10G pfSense 组装指南](/guides/budget-friendly-10g-pfsense-build-hp-t740/)提供了实际示例。

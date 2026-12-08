@@ -13,7 +13,7 @@ coverCaption: "Donnez de l'autonomie à votre parcours en matière de cybersécu
 
 Dans le paysage numérique actuel, la cybersécurité joue un rôle crucial dans la protection des individus, des organisations et des gouvernements contre les cybermenaces. La demande de professionnels de la cybersécurité ne cessant de croître, il est devenu essentiel d'obtenir une formation adéquate dans ce domaine. Les programmes en ligne et les cours vidéo sont devenus des moyens pratiques et efficaces d'acquérir des compétences et des connaissances en matière de cybersécurité. Cet article explore les avantages de la formation à la cybersécurité par le biais de programmes en ligne et de cours vidéo, en mettant l'accent sur les principales ressources et plates-formes disponibles.
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Introduction
 

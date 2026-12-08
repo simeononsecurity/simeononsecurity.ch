@@ -11,7 +11,7 @@ coverAlt: "Een symbolische illustratie van onderling verbonden knooppunten die e
 coverCaption: "De kracht van netwerkgrondbeginselen ontketenen."
 ---
 
-#### [Click Here to Return To the Network Plus Course Page](https://simeononsecurity.com/network-plus-start)
+#### [Click Here to Return To the Network Plus Course Page](/network-plus-start)
 
 Netwerkfundamenten spelen een cruciale rol in de onderling verbonden wereld van vandaag. Of je nu op het internet surft, e-mails verstuurt of video's streamt, al deze activiteiten zijn afhankelijk van een robuuste netwerkinfrastructuur. In dit artikel geven we een overzicht van **netwerkbeginselen**, te beginnen met het **OSI-model** en **inkapseling** concepten. We zullen ook verschillende **netwerk topologieën** en hun kenmerken onderzoeken.
 

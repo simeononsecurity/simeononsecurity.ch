@@ -12,7 +12,7 @@ coverAlt: "Illustration von Fachleuten, die gemeinsame Projektarbeit in einem Cy
 coverCaption: ""
 ---
 
-[Zurück zum KI-Kollaborationskurs](https://simeononsecurity.com/ai-collaboration-course-start/)
+[Zurück zum KI-Kollaborationskurs](/ai-collaboration-course-start/)
 
 **Beginne mit einer genehmigten Pilot-Charta**, nicht mit der Installation eines Connectors. Du und ein Produktverantwortlicher, ein Betriebsverantwortlicher sowie ein Repository-Maintainer richten einen fiktiven Exportdienst ein. Erledige dies vor jedem Implementierungspfad in einem wegwerfbaren Repository und einer isolierten Arbeitsumgebung. So trennst du genehmigte Anforderungen von Vorschlägen und implementiertem Verhalten.
 

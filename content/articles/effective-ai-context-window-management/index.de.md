@@ -12,7 +12,7 @@ coverAlt: "Eine kompakte Übergabenotiz neben ausgewählten Projektdateien und e
 coverCaption: ""
 ---
 
-[Zurück zum praktischen KI-Workflow-Kurs](https://simeononsecurity.com/effective-ai-course-start/)
+[Zurück zum praktischen KI-Workflow-Kurs](/effective-ai-course-start/)
 
 **Das Kontextfenster enthält den Text und weitere Inhalte, die ein Modell im aktuellen Schritt verarbeitet.** Prompts, Anweisungen, Werkzeugdefinitionen, Dateiausschnitte, Werkzeugausgaben und Gesprächsverlauf belegen Kontext. Diese Lektion zeigt, wie du die nächste Aufgabe fokussierst und eine verlässliche Übergabe hinterlässt.
 
@@ -111,4 +111,4 @@ Melde einen Widerspruch, falls die Übergabe einer aktuellen Quelle widerspricht
 
 **Fahre mit der [MCP-Server-Einrichtung](/articles/effective-ai-mcp-server-setup/) fort.** Du fügst ein externes Nur-Lese-Werkzeug hinzu und begrenzt seine Ausgabe.
 
-**Kursnavigation:** [Zurück: Erste Coding-Aufgabe](/articles/effective-ai-coding-agent-first-task/), [Kursübersicht](https://simeononsecurity.com/effective-ai-course-start/).
+**Kursnavigation:** [Zurück: Erste Coding-Aufgabe](/articles/effective-ai-coding-agent-first-task/), [Kursübersicht](/effective-ai-course-start/).

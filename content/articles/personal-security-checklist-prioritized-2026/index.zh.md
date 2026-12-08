@@ -95,7 +95,7 @@ ref: ["/articles/how-to-form-your-own-personal-threat-model-safeguard-online-sec
 
 {{< figure src="phishing-resistant-second-factor-comparison.webp" alt="比较短信验证码、验证器应用、推送审批和通行密钥对凭据填充、钓鱼及会话令牌盗窃的抵御能力。" >}}
 
-使用我们的**[TOTP和HOTP生成器](https://simeononsecurity.com/totp-generator/)**在本地生成和验证时效验证码。它读取Base32密钥或`otpauth://` URI，并完全在浏览器中运行。
+使用我们的**[TOTP和HOTP生成器](/totp-generator/)**在本地生成和验证时效验证码。它读取Base32密钥或`otpauth://` URI，并完全在浏览器中运行。
 
 ### 3. 在所有设备上启用自动更新
 
@@ -234,7 +234,7 @@ ref: ["/articles/how-to-form-your-own-personal-threat-model-safeguard-online-sec
 
 **相比照片，这一点对文档更重要。**分享的PDF或办公文档往往会保留作者姓名、编辑历史和内部文件路径，可能泄露组织信息。
 
-我们的**[EXIF查看器](https://simeononsecurity.com/exif-viewer/)**会在本地读取图片元数据，让你无需上传就能查看照片暴露了什么。**[URL解析器](https://simeononsecurity.com/url-parser/)**也能检查链接，在你把地址贴进聊天前显示跟踪参数和authority中的凭据。
+我们的**[EXIF查看器](/exif-viewer/)**会在本地读取图片元数据，让你无需上传就能查看照片暴露了什么。**[URL解析器](/url-parser/)**也能检查链接，在你把地址贴进聊天前显示跟踪参数和authority中的凭据。
 
 ## 第4级：物理与人为安全
 
@@ -267,7 +267,7 @@ ref: ["/articles/how-to-form-your-own-personal-threat-model-safeguard-online-sec
 - **申请退出个人信息搜索网站**，并做好重复申请的准备，因为列表会重新出现。
 - **查看公开记录**，在可能时申请删除。
 
-*我们的**[物理安全清单](https://simeononsecurity.com/checklists/physical-security-checklist/)**会更深入地介绍这一层。*
+*我们的**[物理安全清单](/checklists/physical-security-checklist/)**会更深入地介绍这一层。*
 
 ## 大多数人做反了什么
 
@@ -300,17 +300,17 @@ ref: ["/articles/how-to-form-your-own-personal-threat-model-safeguard-online-sec
 
 | 任务 | 工具 | 功能 |
 |---|---|---|
-| **生成强密码** | **[密码生成器](https://simeononsecurity.com/password-generator/)** | 使用带拒绝采样的`crypto.getRandomValues`避免取模偏差，并计算所选设置的熵 |
-| **检查密码强度** | **[密码强度检查器](https://simeononsecurity.com/password-checker/)** | 在本地评估候选密码，包括模式和重复使用情况 |
-| **设置第二因素** | **[TOTP和HOTP生成器](https://simeononsecurity.com/totp-generator/)** | 读取Base32密钥或`otpauth://` URI，并在不同时间窗口验证代码 |
-| **检查网站证书** | **[SSL证书信息](https://simeononsecurity.com/ssl-certificate-info/)** | 显示主体、有效期、密钥强度、SAN和弱算法标记 |
-| **检查证书链** | **[SSL链测试器](https://simeononsecurity.com/ssl-chain-tester/)** | 排列证书链并验证每个签名，发现缺失的中间证书 |
-| **验证下载或文件** | **[哈希计算器](https://simeononsecurity.com/hash-calculator/)** | 计算MD5到SHA-512，与公开摘要比对文件完整性 |
-| **生成唯一标识符** | **[UUID生成器](https://simeononsecurity.com/uuid-generator/)** | 生成版本位和变体位正确的Version 4标识符 |
-| **检查可疑链接** | **[URL解析器](https://simeononsecurity.com/url-parser/)** | 解码路径、列出参数，并标出authority中的凭据 |
-| **检查照片元数据** | **[EXIF查看器](https://simeononsecurity.com/exif-viewer/)** | 显示照片包含的GPS、时间戳和设备数据 |
-| **测量编码或加密** | **[熵分析器](https://simeononsecurity.com/entropy-analyzer/)** | 使用香农熵区分重复数据与编码或加密内容 |
-| **安全地处理指标** | **[IOC去活与恢复](https://simeononsecurity.com/ioc-defang-refang/)** | 将URL和地址去活化，便于安全分享 |
+| **生成强密码** | **[密码生成器](/password-generator/)** | 使用带拒绝采样的`crypto.getRandomValues`避免取模偏差，并计算所选设置的熵 |
+| **检查密码强度** | **[密码强度检查器](/password-checker/)** | 在本地评估候选密码，包括模式和重复使用情况 |
+| **设置第二因素** | **[TOTP和HOTP生成器](/totp-generator/)** | 读取Base32密钥或`otpauth://` URI，并在不同时间窗口验证代码 |
+| **检查网站证书** | **[SSL证书信息](/ssl-certificate-info/)** | 显示主体、有效期、密钥强度、SAN和弱算法标记 |
+| **检查证书链** | **[SSL链测试器](/ssl-chain-tester/)** | 排列证书链并验证每个签名，发现缺失的中间证书 |
+| **验证下载或文件** | **[哈希计算器](/hash-calculator/)** | 计算MD5到SHA-512，与公开摘要比对文件完整性 |
+| **生成唯一标识符** | **[UUID生成器](/uuid-generator/)** | 生成版本位和变体位正确的Version 4标识符 |
+| **检查可疑链接** | **[URL解析器](/url-parser/)** | 解码路径、列出参数，并标出authority中的凭据 |
+| **检查照片元数据** | **[EXIF查看器](/exif-viewer/)** | 显示照片包含的GPS、时间戳和设备数据 |
+| **测量编码或加密** | **[熵分析器](/entropy-analyzer/)** | 使用香农熵区分重复数据与编码或加密内容 |
+| **安全地处理指标** | **[IOC去活与恢复](/ioc-defang-refang/)** | 将URL和地址去活化，便于安全分享 |
 
 *表格背后的原则：如果工具需要秘密，就应在秘密所在的位置运行。查看**[所有工具](/tools/)**了解完整清单，以及少数会发出网络请求的工具及其原因。*
 
@@ -347,11 +347,11 @@ ref: ["/articles/how-to-form-your-own-personal-threat-model-safeguard-online-sec
 1. **今天完成第1级**，大约两小时：密码管理器、抗钓鱼的第二因素、自动更新、设备加密，以及一份测试过的备份。
 2. **参考覆盖十多个类别、数百项内容的社区清单**：**[个人安全清单](https://github.com/Lissy93/personal-security-checklist)**
 3. **使用交互版按威胁模型筛选并记录进度**：**[Digital Defense](https://digital-defense.io)**
-4. **参考本站面向组织的对应清单**：**[密码安全](https://simeononsecurity.com/checklists/password-security-checklist/)**、**[钓鱼意识](https://simeononsecurity.com/checklists/phishing-awareness-checklist/)**、**[数据备份与恢复](https://simeononsecurity.com/checklists/data-backup-recovery-checklist/)**、**[移动设备安全](https://simeononsecurity.com/checklists/mobile-device-security-checklist/)**和**[社交媒体安全](https://simeononsecurity.com/checklists/social-media-security-checklist/)**
+4. **参考本站面向组织的对应清单**：**[密码安全](/checklists/password-security-checklist/)**、**[钓鱼意识](/checklists/phishing-awareness-checklist/)**、**[数据备份与恢复](/checklists/data-backup-recovery-checklist/)**、**[移动设备安全](/checklists/mobile-device-security-checklist/)**和**[社交媒体安全](/checklists/social-media-security-checklist/)**
 5. 通过架构比较**选择密码管理器**：**[Bitwarden与KeePassXC对比](/articles/bitwarden-and-keepassxc-vs-the-rest/)**
 6. **换用更好的浏览器**，不要在较弱的浏览器上继续优化：**[LibreWolf、Brave与Tor对比](/articles/best-privacy-browsers-librewolf-brave-firefox-tor/)**
 7. 使用虚拟卡号**保护付款信息**：**[Privacy.com虚拟卡](/articles/privacy-com-virtual-debit-cards-security-privacy/)**
-8. **在本地使用工具**，从**[密码生成器](https://simeononsecurity.com/password-generator/)**和**[TOTP生成器](https://simeononsecurity.com/totp-generator/)**开始。
+8. **在本地使用工具**，从**[密码生成器](/password-generator/)**和**[TOTP生成器](/totp-generator/)**开始。
 
 ## 相关文章
 

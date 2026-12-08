@@ -12,7 +12,7 @@ coverAlt: "Una persona controlla un piano di lavoro IA accanto a pochi file sorg
 coverCaption: ""
 ---
 
-[Torna al corso Flusso di lavoro pratico con l’IA](https://simeononsecurity.com/effective-ai-course-start/)
+[Torna al corso Flusso di lavoro pratico con l’IA](/effective-ai-course-start/)
 
 **Usa l’IA come un collaboratore il cui risultato va controllato.** Parti dal risultato desiderato, fornisci solo il materiale pertinente e confronta la risposta con la fonte. Questa lezione presenta un flusso di lavoro per chat, ricerca e codice.
 
@@ -132,4 +132,4 @@ Modifica fattuale: l’orario di inizio è stato corretto dalle 18:00 alle 19:00
 
 **Continua con [Progetti ChatGPT e Claude](/articles/effective-ai-chat-projects/)** per tenere insieme istruzioni e file correlati.
 
-**Navigazione del corso:** [Precedente: Configurazione del corso](/articles/effective-ai-course-setup/), [Indice del corso](https://simeononsecurity.com/effective-ai-course-start/).
+**Navigazione del corso:** [Precedente: Configurazione del corso](/articles/effective-ai-course-setup/), [Indice del corso](/effective-ai-course-start/).

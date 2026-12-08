@@ -347,7 +347,7 @@ ______
 
 Wil je een gestructureerde handleiding om alles toe te passen wat deze tool beoordeelt? Volg dan de bijbehorende cursus:
 
-**[Cursus cv-optimalisatie: omzeil ATS-systemen en krijg meer gesprekken](https://simeononsecurity.com/resume-optimization-course-start/)**: 9 modules over ATS-scores, opmaak, opsommingen, zoekwoorden, afstemming, sollicitatiebrieven en de checklist vóór verzending. Gebruik de tool samen met de cursus voor directe feedback bij elke stap.
+**[Cursus cv-optimalisatie: omzeil ATS-systemen en krijg meer gesprekken](/resume-optimization-course-start/)**: 9 modules over ATS-scores, opmaak, opsommingen, zoekwoorden, afstemming, sollicitatiebrieven en de checklist vóór verzending. Gebruik de tool samen met de cursus voor directe feedback bij elke stap.
 
 ______
 

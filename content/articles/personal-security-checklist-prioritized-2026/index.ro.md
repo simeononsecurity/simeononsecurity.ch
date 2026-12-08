@@ -95,7 +95,7 @@ Merită numită o amenințare apropiată, fiindcă învinge metode considerate s
 
 {{< figure src="phishing-resistant-second-factor-comparison.webp" alt="Diagramă care compară codurile SMS, aplicațiile de autentificare, aprobarea push și cheile de acces față de completarea acreditărilor, phishing și furtul tokenurilor de sesiune." >}}
 
-Generează și verifică local coduri temporare cu **[Generatorul TOTP și HOTP](https://simeononsecurity.com/totp-generator/)**, care citește un secret Base32 sau URI-ul `otpauth://` și rulează complet în browser.
+Generează și verifică local coduri temporare cu **[Generatorul TOTP și HOTP](/totp-generator/)**, care citește un secret Base32 sau URI-ul `otpauth://` și rulează complet în browser.
 
 ### 3. Actualizări automate peste tot
 
@@ -234,7 +234,7 @@ Două rezerve oneste:
 
 **Acest lucru contează mai mult pentru documente decât pentru fotografii.** Un PDF sau fișier de birou partajat păstrează deseori numele autorilor, istoricul editării și căile interne, ceea ce poate dezvălui detalii despre o organizație.
 
-**[Vizualizatorul EXIF](https://simeononsecurity.com/exif-viewer/)** citește local metadatele imaginii, ca să vezi ce dezvăluie o fotografie fără s-o încarci. **[Analizatorul URL](https://simeononsecurity.com/url-parser/)** face echivalentul pentru linkuri, arătând parametrii de urmărire și acreditările din autoritate înainte să lipești adresa într-un chat.
+**[Vizualizatorul EXIF](/exif-viewer/)** citește local metadatele imaginii, ca să vezi ce dezvăluie o fotografie fără s-o încarci. **[Analizatorul URL](/url-parser/)** face echivalentul pentru linkuri, arătând parametrii de urmărire și acreditările din autoritate înainte să lipești adresa într-un chat.
 
 ## Nivelul 4: Fizic și uman
 
@@ -267,7 +267,7 @@ Contramăsura folosește un canal separat:
 - **Solicită eliminarea de pe site-urile de căutare a persoanelor** și așteaptă-te să repeți procesul, fiindcă listările reapar.
 - **Verifică registrele publice** și cere eliminarea informațiilor unde se poate.
 
-*Lista noastră **[Listă de verificare pentru securitate fizică](https://simeononsecurity.com/checklists/physical-security-checklist/)** explică această parte mai detaliat.*
+*Lista noastră **[Listă de verificare pentru securitate fizică](/checklists/physical-security-checklist/)** explică această parte mai detaliat.*
 
 ## Ce face majoritatea pe dos
 
@@ -300,17 +300,17 @@ Un verificator de parole care trimite parola la un server este un risc. Un calcu
 
 | Sarcină | Instrument | Ce face |
 |---|---|---|
-| **Crearea unei parole puternice** | **[Generator de parole](https://simeononsecurity.com/password-generator/)** | `crypto.getRandomValues` cu eșantionare prin respingere pentru a evita părtinirea modulo, plus entropia setărilor alese |
-| **Verificarea forței parolei** | **[Verificator de parole](https://simeononsecurity.com/password-checker/)** | Evaluează local o parolă, inclusiv tipare și reutilizare |
-| **Configurarea celui de-al doilea factor** | **[Generator TOTP și HOTP](https://simeononsecurity.com/totp-generator/)** | Citește un secret Base32 sau URI `otpauth://` și verifică coduri în ferestre de timp |
-| **Inspectarea certificatului unui site** | **[Informații despre certificatul SSL](https://simeononsecurity.com/ssl-certificate-info/)** | Subiect, valabilitate, rezistența cheii, SAN-uri și indicatoare pentru algoritmi slabi |
-| **Verificarea unui lanț de certificate** | **[Tester de lanț SSL](https://simeononsecurity.com/ssl-chain-tester/)** | Ordonează lanțul și verifică fiecare semnătură, detectând intermediari lipsă |
-| **Verificarea unei descărcări sau a unui fișier** | **[Calculator de hash](https://simeononsecurity.com/hash-calculator/)** | Calculează de la MD5 la SHA-512 pentru a confirma integritatea față de o amprentă publicată |
-| **Generarea identificatorilor unici** | **[Generator UUID](https://simeononsecurity.com/uuid-generator/)** | Identificatori versiunea 4 cu biți de versiune și variantă corecți |
-| **Inspectarea unui link suspect** | **[Analizator URL](https://simeononsecurity.com/url-parser/)** | Decodifică calea, listează parametrii și semnalează acreditările din autoritate |
-| **Verificarea metadatelor fotografiilor** | **[Vizualizator EXIF](https://simeononsecurity.com/exif-viewer/)** | Afișează datele GPS, ora și dispozitivul încorporate într-o fotografie |
-| **Măsurarea codificării sau criptării** | **[Analizator de entropie](https://simeononsecurity.com/entropy-analyzer/)** | Entropie Shannon pentru a distinge date repetitive de conținut codificat sau criptat |
-| **Neutralizarea sigură a unui indicator** | **[Dezactivare și reactivare IOC](https://simeononsecurity.com/ioc-defang-refang/)** | Dezactivează URL-uri și adrese, astfel încât să fie inerte când le partajezi |
+| **Crearea unei parole puternice** | **[Generator de parole](/password-generator/)** | `crypto.getRandomValues` cu eșantionare prin respingere pentru a evita părtinirea modulo, plus entropia setărilor alese |
+| **Verificarea forței parolei** | **[Verificator de parole](/password-checker/)** | Evaluează local o parolă, inclusiv tipare și reutilizare |
+| **Configurarea celui de-al doilea factor** | **[Generator TOTP și HOTP](/totp-generator/)** | Citește un secret Base32 sau URI `otpauth://` și verifică coduri în ferestre de timp |
+| **Inspectarea certificatului unui site** | **[Informații despre certificatul SSL](/ssl-certificate-info/)** | Subiect, valabilitate, rezistența cheii, SAN-uri și indicatoare pentru algoritmi slabi |
+| **Verificarea unui lanț de certificate** | **[Tester de lanț SSL](/ssl-chain-tester/)** | Ordonează lanțul și verifică fiecare semnătură, detectând intermediari lipsă |
+| **Verificarea unei descărcări sau a unui fișier** | **[Calculator de hash](/hash-calculator/)** | Calculează de la MD5 la SHA-512 pentru a confirma integritatea față de o amprentă publicată |
+| **Generarea identificatorilor unici** | **[Generator UUID](/uuid-generator/)** | Identificatori versiunea 4 cu biți de versiune și variantă corecți |
+| **Inspectarea unui link suspect** | **[Analizator URL](/url-parser/)** | Decodifică calea, listează parametrii și semnalează acreditările din autoritate |
+| **Verificarea metadatelor fotografiilor** | **[Vizualizator EXIF](/exif-viewer/)** | Afișează datele GPS, ora și dispozitivul încorporate într-o fotografie |
+| **Măsurarea codificării sau criptării** | **[Analizator de entropie](/entropy-analyzer/)** | Entropie Shannon pentru a distinge date repetitive de conținut codificat sau criptat |
+| **Neutralizarea sigură a unui indicator** | **[Dezactivare și reactivare IOC](/ioc-defang-refang/)** | Dezactivează URL-uri și adrese, astfel încât să fie inerte când le partajezi |
 
 *Principiul tabelului: dacă un instrument are nevoie de secret, ar trebui să ruleze acolo unde se află secretul. Vezi **[Toate instrumentele](/tools/)** pentru lista completă, inclusiv cele câteva care fac cereri de rețea și motivul.*
 
@@ -347,11 +347,11 @@ Un verificator de parole care trimite parola la un server este un risc. Un calcu
 1. **Fă azi nivelul 1**, în aproximativ două ore: manager de parole, factor rezistent la phishing, actualizări automate, criptarea dispozitivului și o copie de rezervă testată.
 2. **Aprofundează cu o listă comunitară** de câteva sute de elemente dintr-o duzină de categorii: **[Listă de securitate personală](https://github.com/Lissy93/personal-security-checklist)**
 3. **Folosește versiunea interactivă** pentru filtrare după modelul de amenințare și urmărirea progresului: **[Digital Defense](https://digital-defense.io)**
-4. **Aplică listele organizaționale ale site-ului** pentru echivalentele profesionale: **[Securitatea parolelor](https://simeononsecurity.com/checklists/password-security-checklist/)**, **[Conștientizarea phishingului](https://simeononsecurity.com/checklists/phishing-awareness-checklist/)**, **[Backup și recuperarea datelor](https://simeononsecurity.com/checklists/data-backup-recovery-checklist/)**, **[Securitatea dispozitivelor mobile](https://simeononsecurity.com/checklists/mobile-device-security-checklist/)** și **[Securitatea rețelelor sociale](https://simeononsecurity.com/checklists/social-media-security-checklist/)**
+4. **Aplică listele organizaționale ale site-ului** pentru echivalentele profesionale: **[Securitatea parolelor](/checklists/password-security-checklist/)**, **[Conștientizarea phishingului](/checklists/phishing-awareness-checklist/)**, **[Backup și recuperarea datelor](/checklists/data-backup-recovery-checklist/)**, **[Securitatea dispozitivelor mobile](/checklists/mobile-device-security-checklist/)** și **[Securitatea rețelelor sociale](/checklists/social-media-security-checklist/)**
 5. **Alege managerul de parole** folosind comparația arhitecturilor: **[Bitwarden față de KeePassXC](/articles/bitwarden-and-keepassxc-vs-the-rest/)**
 6. **Treci la un browser mai bun** în loc să-l optimizezi pe unul mai slab: **[LibreWolf vs Brave și Tor](/articles/best-privacy-browsers-librewolf-brave-firefox-tor/)**
 7. **Protejează datele de plată** cu numere virtuale de card: **[Carduri virtuale Privacy.com](/articles/privacy-com-virtual-debit-cards-security-privacy/)**
-8. **Folosește instrumentele local**, începând cu **[Generatorul de parole](https://simeononsecurity.com/password-generator/)** și **[Generatorul TOTP](https://simeononsecurity.com/totp-generator/)**
+8. **Folosește instrumentele local**, începând cu **[Generatorul de parole](/password-generator/)** și **[Generatorul TOTP](/totp-generator/)**
 
 ## Articole similare
 

@@ -95,7 +95,7 @@ ref: ["/articles/how-to-form-your-own-personal-threat-model-safeguard-online-sec
 
 {{< figure src="phishing-resistant-second-factor-comparison.webp" alt="SMS code, authenticator app, push approval ও passkey-এর তুলনা credential stuffing, phishing ও session token চুরির বিরুদ্ধে।" >}}
 
-আমাদের **[TOTP ও HOTP Generator](https://simeononsecurity.com/totp-generator/)** দিয়ে time-based code তৈরি ও যাচাই করুন। এটি Base32 secret বা `otpauth://` URI পড়ে এবং সম্পূর্ণ browser-এ চলে।
+আমাদের **[TOTP ও HOTP Generator](/totp-generator/)** দিয়ে time-based code তৈরি ও যাচাই করুন। এটি Base32 secret বা `otpauth://` URI পড়ে এবং সম্পূর্ণ browser-এ চলে।
 
 ### 3. সর্বত্র স্বয়ংক্রিয় আপডেট
 
@@ -234,7 +234,7 @@ ref: ["/articles/how-to-form-your-own-personal-threat-model-safeguard-online-sec
 
 **ছবির চেয়ে নথিতে বিষয়টি বেশি গুরুত্বপূর্ণ।** শেয়ার করা PDF বা office file-এ প্রায়ই লেখকের নাম, সম্পাদনার ইতিহাস এবং অভ্যন্তরীণ file path থাকে, যা প্রতিষ্ঠানের তথ্য ফাঁস করে।
 
-আমাদের **[EXIF ভিউয়ার](https://simeononsecurity.com/exif-viewer/)** ছবি আপলোড না করেই স্থানীয়ভাবে metadata পড়ে, যাতে ছবিতে কী প্রকাশ পায় দেখেন। **[URL পার্সার](https://simeononsecurity.com/url-parser/)** লিংকের জন্য একই কাজ করে: চ্যাটে URL দেওয়ার আগে tracking parameter ও authority-তে থাকা credential দেখায়।
+আমাদের **[EXIF ভিউয়ার](/exif-viewer/)** ছবি আপলোড না করেই স্থানীয়ভাবে metadata পড়ে, যাতে ছবিতে কী প্রকাশ পায় দেখেন। **[URL পার্সার](/url-parser/)** লিংকের জন্য একই কাজ করে: চ্যাটে URL দেওয়ার আগে tracking parameter ও authority-তে থাকা credential দেখায়।
 
 ## স্তর 4: শারীরিক ও মানবিক নিরাপত্তা
 
@@ -267,7 +267,7 @@ ref: ["/articles/how-to-form-your-own-personal-threat-model-safeguard-online-sec
 - **People-search site থেকে নাম বাদ দেওয়ার আবেদন করুন** এবং প্রক্রিয়াটি আবার করতে হবে ধরে নিন, কারণ তালিকা ফিরে আসে।
 - **প্রকাশ্য রেকর্ড দেখুন** এবং সম্ভব হলে অপসারণের অনুরোধ করুন।
 
-*আমাদের **[শারীরিক নিরাপত্তা তালিকা](https://simeononsecurity.com/checklists/physical-security-checklist/)** এই স্তর আরও বিস্তারিতভাবে ব্যাখ্যা করে।*
+*আমাদের **[শারীরিক নিরাপত্তা তালিকা](/checklists/physical-security-checklist/)** এই স্তর আরও বিস্তারিতভাবে ব্যাখ্যা করে।*
 
 ## অধিকাংশ মানুষ যা উল্টো করে
 
@@ -300,17 +300,17 @@ ref: ["/articles/how-to-form-your-own-personal-threat-model-safeguard-online-sec
 
 | কাজ | Tool | কী সামলায় |
 |---|---|---|
-| **শক্তিশালী পাসওয়ার্ড তৈরি** | **[পাসওয়ার্ড জেনারেটর](https://simeononsecurity.com/password-generator/)** | modulo bias এড়াতে rejection sampling-সহ `crypto.getRandomValues`, পাশাপাশি পছন্দের সেটিংসের entropy |
-| **পাসওয়ার্ডের শক্তি যাচাই** | **[পাসওয়ার্ড শক্তি পরীক্ষক](https://simeononsecurity.com/password-checker/)** | pattern ও পুনর্ব্যবহারসহ প্রার্থী পাসওয়ার্ড স্থানীয়ভাবে যাচাই করে |
-| **দ্বিতীয় factor সেটআপ** | **[TOTP এবং HOTP Generator](https://simeononsecurity.com/totp-generator/)** | Base32 secret বা `otpauth://` URI পড়ে, একাধিক সময়-উইন্ডোতে code যাচাই করে |
-| **সাইটের certificate পরীক্ষা** | **[SSL সার্টিফিকেট তথ্য](https://simeononsecurity.com/ssl-certificate-info/)** | subject, validity, key strength, SAN ও দুর্বল algorithm-এর সংকেত |
-| **certificate chain যাচাই** | **[SSL চেইন পরীক্ষক](https://simeononsecurity.com/ssl-chain-tester/)** | chain সাজায় ও প্রতিটি signature যাচাই করে, অনুপস্থিত intermediate ধরে |
-| **download বা file যাচাই** | **[হ্যাশ ক্যালকুলেটর](https://simeononsecurity.com/hash-calculator/)** | MD5 থেকে SHA-512 পর্যন্ত hash করে, প্রকাশিত digest-এর সঙ্গে অখণ্ডতা মেলায় |
-| **অনন্য শনাক্তকারী তৈরি** | **[UUID জেনারেটর](https://simeononsecurity.com/uuid-generator/)** | সঠিক version ও variant bit-সহ version 4 identifier তৈরি করে |
-| **সন্দেহজনক link পরীক্ষা** | **[URL পার্সার](https://simeononsecurity.com/url-parser/)** | path decode করে, parameter দেখায়, authority-তে credential চিহ্নিত করে |
-| **ছবির metadata পরীক্ষা** | **[EXIF ভিউয়ার](https://simeononsecurity.com/exif-viewer/)** | ছবির GPS, সময় ও device data দেখায় |
-| **encoding বা encryption মাপা** | **[এনট্রপি বিশ্লেষক](https://simeononsecurity.com/entropy-analyzer/)** | Shannon entropy দিয়ে পুনরাবৃত্ত তথ্যকে encoded বা encrypted তথ্য থেকে আলাদা করে |
-| **indicator নিরাপদে নিষ্ক্রিয় করা** | **[IOC নিষ্ক্রিয় ও পুনরায় সক্রিয়করণ](https://simeononsecurity.com/ioc-defang-refang/)** | URL ও address নিষ্ক্রিয় করে শেয়ারযোগ্য করে |
+| **শক্তিশালী পাসওয়ার্ড তৈরি** | **[পাসওয়ার্ড জেনারেটর](/password-generator/)** | modulo bias এড়াতে rejection sampling-সহ `crypto.getRandomValues`, পাশাপাশি পছন্দের সেটিংসের entropy |
+| **পাসওয়ার্ডের শক্তি যাচাই** | **[পাসওয়ার্ড শক্তি পরীক্ষক](/password-checker/)** | pattern ও পুনর্ব্যবহারসহ প্রার্থী পাসওয়ার্ড স্থানীয়ভাবে যাচাই করে |
+| **দ্বিতীয় factor সেটআপ** | **[TOTP এবং HOTP Generator](/totp-generator/)** | Base32 secret বা `otpauth://` URI পড়ে, একাধিক সময়-উইন্ডোতে code যাচাই করে |
+| **সাইটের certificate পরীক্ষা** | **[SSL সার্টিফিকেট তথ্য](/ssl-certificate-info/)** | subject, validity, key strength, SAN ও দুর্বল algorithm-এর সংকেত |
+| **certificate chain যাচাই** | **[SSL চেইন পরীক্ষক](/ssl-chain-tester/)** | chain সাজায় ও প্রতিটি signature যাচাই করে, অনুপস্থিত intermediate ধরে |
+| **download বা file যাচাই** | **[হ্যাশ ক্যালকুলেটর](/hash-calculator/)** | MD5 থেকে SHA-512 পর্যন্ত hash করে, প্রকাশিত digest-এর সঙ্গে অখণ্ডতা মেলায় |
+| **অনন্য শনাক্তকারী তৈরি** | **[UUID জেনারেটর](/uuid-generator/)** | সঠিক version ও variant bit-সহ version 4 identifier তৈরি করে |
+| **সন্দেহজনক link পরীক্ষা** | **[URL পার্সার](/url-parser/)** | path decode করে, parameter দেখায়, authority-তে credential চিহ্নিত করে |
+| **ছবির metadata পরীক্ষা** | **[EXIF ভিউয়ার](/exif-viewer/)** | ছবির GPS, সময় ও device data দেখায় |
+| **encoding বা encryption মাপা** | **[এনট্রপি বিশ্লেষক](/entropy-analyzer/)** | Shannon entropy দিয়ে পুনরাবৃত্ত তথ্যকে encoded বা encrypted তথ্য থেকে আলাদা করে |
+| **indicator নিরাপদে নিষ্ক্রিয় করা** | **[IOC নিষ্ক্রিয় ও পুনরায় সক্রিয়করণ](/ioc-defang-refang/)** | URL ও address নিষ্ক্রিয় করে শেয়ারযোগ্য করে |
 
 *টেবিলের নীতি: tool-এর secret দরকার হলে secret যেখানে আছে সেখানেই tool চালানো উচিত। **[সব Tool](/tools/)** পৃষ্ঠায় সম্পূর্ণ তালিকা ও নেটওয়ার্ক-অনুরোধ করা কয়েকটি tool-এর কারণ দেখুন।*
 
@@ -347,11 +347,11 @@ ref: ["/articles/how-to-form-your-own-personal-threat-model-safeguard-online-sec
 1. **আজ স্তর 1 করুন**, সময় লাগবে প্রায় দুই ঘণ্টা: password manager, phishing-প্রতিরোধী দ্বিতীয় factor, স্বয়ংক্রিয় update, device encryption এবং পরীক্ষা করা backup।
 2. **এক ডজন বিভাগের কয়েকশ কাজের community checklist দেখুন**: **[Personal Security Checklist](https://github.com/Lissy93/personal-security-checklist)**
 3. **হুমকি মডেল অনুযায়ী ছাঁকতে ও অগ্রগতি নথিভুক্ত করতে interactive সংস্করণ ব্যবহার করুন**: **[Digital Defense](https://digital-defense.io)**
-4. **পেশাগত সমতুল্য বিষয়ে সাইটের সাংগঠনিক তালিকা ব্যবহার করুন**: **[পাসওয়ার্ড নিরাপত্তা](https://simeononsecurity.com/checklists/password-security-checklist/)**, **[ফিশিং সচেতনতা](https://simeononsecurity.com/checklists/phishing-awareness-checklist/)**, **[ডেটা ব্যাকআপ ও পুনরুদ্ধার](https://simeononsecurity.com/checklists/data-backup-recovery-checklist/)**, **[মোবাইল ডিভাইস নিরাপত্তা](https://simeononsecurity.com/checklists/mobile-device-security-checklist/)** এবং **[সোশ্যাল মিডিয়া নিরাপত্তা](https://simeononsecurity.com/checklists/social-media-security-checklist/)**
+4. **পেশাগত সমতুল্য বিষয়ে সাইটের সাংগঠনিক তালিকা ব্যবহার করুন**: **[পাসওয়ার্ড নিরাপত্তা](/checklists/password-security-checklist/)**, **[ফিশিং সচেতনতা](/checklists/phishing-awareness-checklist/)**, **[ডেটা ব্যাকআপ ও পুনরুদ্ধার](/checklists/data-backup-recovery-checklist/)**, **[মোবাইল ডিভাইস নিরাপত্তা](/checklists/mobile-device-security-checklist/)** এবং **[সোশ্যাল মিডিয়া নিরাপত্তা](/checklists/social-media-security-checklist/)**
 5. **স্থাপত্য তুলনা দিয়ে password manager বাছুন**: **[Bitwarden বনাম KeePassXC](/articles/bitwarden-and-keepassxc-vs-the-rest/)**
 6. **দুর্বল browser-কে optimize না করে browser বদলান**: **[LibreWolf বনাম Brave ও Tor](/articles/best-privacy-browsers-librewolf-brave-firefox-tor/)**
 7. **virtual card number দিয়ে payment তথ্য রক্ষা করুন**: **[Privacy.com ভার্চুয়াল কার্ড](/articles/privacy-com-virtual-debit-cards-security-privacy/)**
-8. **স্থানীয়ভাবে tool ব্যবহার করুন**, শুরু করুন **[পাসওয়ার্ড জেনারেটর](https://simeononsecurity.com/password-generator/)** ও **[TOTP জেনারেটর](https://simeononsecurity.com/totp-generator/)** দিয়ে।
+8. **স্থানীয়ভাবে tool ব্যবহার করুন**, শুরু করুন **[পাসওয়ার্ড জেনারেটর](/password-generator/)** ও **[TOTP জেনারেটর](/totp-generator/)** দিয়ে।
 
 ## সম্পর্কিত নিবন্ধ
 

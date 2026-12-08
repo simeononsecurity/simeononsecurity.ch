@@ -12,7 +12,7 @@ coverAlt: "Il·lustració de professionals que revisen treball compartit d'un pr
 coverCaption: ""
 ---
 
-[Torna al curs de col·laboració amb IA](https://simeononsecurity.com/ai-collaboration-course-start/)
+[Torna al curs de col·laboració amb IA](/ai-collaboration-course-start/)
 
 **Afegeix recuperació després que funcionin els controls de publicació.** Comença amb MAP-01 i els ID exactes de les fonts, i després fes servir la cerca nativa per als registres desconeguts. La generació augmentada per recuperació, o RAG, continua sent una capa opcional de descoberta. El propietari de la font determina l'autoritat i l'editor comprova les fonts en viu abans de fer canvis importants. Aquesta lliçó s'aplica a qualsevol de les dues rutes del laboratori.
 

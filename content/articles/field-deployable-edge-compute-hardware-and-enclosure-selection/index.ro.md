@@ -59,7 +59,7 @@ Două abordări predomină în configurațiile edge compacte. Alegerea potrivit�
 
 Echipamentele pentru configurații edge compacte diferă de un server dintr-un rack de colocare. **Volumul, consumul de energie și căldura produsă contează mai mult decât numărul brut de nuclee.**
 
-- Un **thin client** reutilizat ca firewall sau gazdă ușoară de hypervisor, precum [HP t740](https://amzn.to/3Td6xJE), prezentat în [ghidul nostru accesibil de construire pfSense 10G](https://simeononsecurity.com/guides/budget-friendly-10g-pfsense-build-hp-t740/), consumă cel mult 50 de wați și ocupă aproximativ un litru.
+- Un **thin client** reutilizat ca firewall sau gazdă ușoară de hypervisor, precum [HP t740](https://amzn.to/3Td6xJE), prezentat în [ghidul nostru accesibil de construire pfSense 10G](/guides/budget-friendly-10g-pfsense-build-hp-t740/), consumă cel mult 50 de wați și ocupă aproximativ un litru.
 - Un **aparat firewall mini PC fără ventilator**, precum [Protectli Vault](https://www.protectli.com/), renunță la posibilitățile de extindere în favoarea unei carcase închise, rezistente la praf și fără piese mobile care se pot defecta.
 - Un **server cu factor de formă redus** (Dell OptiPlex Micro, Lenovo ThinkCentre Tiny sau similar) oferă mai mult spațiu pentru RAM și stocare decât un thin client și încape totuși într-o carcasă de transport.
 - Un **cluster de computere cu o singură placă** (Raspberry Pi 4/5 sau similar) reduce greutatea și consumul pentru sarcini fără dependență de x86.
@@ -161,4 +161,4 @@ Hardware-ul și carcasele rezolvă doar jumătate din problemă. Cealaltă jumă
 
 Pentru conectivitatea și securitatea aceleiași configurații, vezi [partea a treia: conectivitate și securitatea datelor pentru noduri edge](/articles/field-deployable-connectivity-and-data-security-for-edge-nodes/). Detaliile mici, ușor de uitat, sunt în [partea a patra: sfaturi IT de teren](/articles/field-it-tidbits-beyond-the-mini-datacenter/).
 
-Dacă vrei un punct de plecare concret și accesibil pentru nivelul de calcul și firewall, [ghidul nostru de construire pfSense 10G cu HP t740](https://simeononsecurity.com/guides/budget-friendly-10g-pfsense-build-hp-t740/) oferă un exemplu real.
+Dacă vrei un punct de plecare concret și accesibil pentru nivelul de calcul și firewall, [ghidul nostru de construire pfSense 10G cu HP t740](/guides/budget-friendly-10g-pfsense-build-hp-t740/) oferă un exemplu real.

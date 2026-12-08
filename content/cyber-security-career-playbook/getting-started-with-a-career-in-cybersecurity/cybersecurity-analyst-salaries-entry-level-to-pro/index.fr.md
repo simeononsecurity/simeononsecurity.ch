@@ -12,7 +12,7 @@ coverCaption: "Dessin humoristique d'un analyste en cybersécurité veillant à 
 
 **Salaires des analystes en cybersécurité : du débutant au professionnel**
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Introduction
 

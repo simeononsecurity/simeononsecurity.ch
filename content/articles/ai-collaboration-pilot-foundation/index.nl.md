@@ -12,7 +12,7 @@ coverAlt: "Illustratie van professionals die gedeeld projectwerk bekijken in een
 coverCaption: ""
 ---
 
-[Terug naar de cursus AI-samenwerking](https://simeononsecurity.com/ai-collaboration-course-start/)
+[Terug naar de cursus AI-samenwerking](/ai-collaboration-course-start/)
 
 **Begin met een goedgekeurd pilotcharter**, niet met de installatie van een connector. Jij, een producteigenaar, een operationeel eigenaar en een repositorybeheerder stellen één fictieve exportservice vast. Doe dit vóór beide implementatietrajecten, in een wegwerp-repository en een werksandbox. Het doel is om goedgekeurde vereisten te scheiden van suggesties en geïmplementeerd gedrag.
 

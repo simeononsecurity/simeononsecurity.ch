@@ -12,7 +12,7 @@ coverAlt: "Full de treball amb les eines, la memòria desada, els activadors, el
 coverCaption: ""
 ---
 
-[Torna al curs pràctic sobre fluxos de treball amb IA](https://simeononsecurity.com/effective-ai-course-start/)
+[Torna al curs pràctic sobre fluxos de treball amb IA](/effective-ai-course-start/)
 
 **Tria un agent especialitzat segons la tasca i els accessos que necessita.** Un agent de treball que revisa un fitxer és diferent d’un sistema persistent que rep missatges, desa memòria i executa accions programades. Aquesta lliçó opcional utilitza OpenClaw i Hermes Agent com a exemples i després ofereix un full d’avaluació previ a la instal·lació.
 
@@ -105,4 +105,4 @@ La taula enumera punts de revisió, no pas valors de seguretat equivalents. Anot
 
 **Continua amb el [projecte final del flux de treball amb IA](/articles/effective-ai-capstone/)**. Per comparar més entorns d’execució, consulta la [guia d’entorns d’agents](/articles/best-ai-agent-harnesses/).
 
-**Navegació del curs:** [Anterior: Bucles delimitats](/articles/effective-ai-bounded-agent-loops/), [Esquema del curs](https://simeononsecurity.com/effective-ai-course-start/).
+**Navegació del curs:** [Anterior: Bucles delimitats](/articles/effective-ai-bounded-agent-loops/), [Esquema del curs](/effective-ai-course-start/).

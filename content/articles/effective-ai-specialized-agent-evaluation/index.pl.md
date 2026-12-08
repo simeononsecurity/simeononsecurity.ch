@@ -12,7 +12,7 @@ coverAlt: "Arkusz z narzędziami agenta, zapisaną pamięcią, wyzwalaczami, dzi
 coverCaption: ""
 ---
 
-[Wróć do praktycznego kursu przepływów pracy z AI](https://simeononsecurity.com/effective-ai-course-start/)
+[Wróć do praktycznego kursu przepływów pracy z AI](/effective-ai-course-start/)
 
 **Wybierz wyspecjalizowanego agenta na podstawie zadania i wymaganych uprawnień dostępu.** Agent roboczy sprawdzający jeden plik różni się od trwałego systemu, który odbiera wiadomości, zapisuje pamięć i wykonuje zaplanowane działania. Ta opcjonalna lekcja wykorzystuje OpenClaw i Hermes Agent jako przykłady, a następnie przedstawia arkusz oceny przed instalacją.
 
@@ -105,4 +105,4 @@ Tabela przedstawia punkty kontroli, a nie równoważne domyślne ustawienia bezp
 
 **Przejdź do [projektu końcowego przepływu pracy z AI](/articles/effective-ai-capstone/)**. Szersze porównanie środowisk uruchomieniowych znajdziesz w [przewodniku po środowiskach agentów](/articles/best-ai-agent-harnesses/).
 
-**Nawigacja kursu:** [Wstecz: Ograniczone pętle](/articles/effective-ai-bounded-agent-loops/), [Plan kursu](https://simeononsecurity.com/effective-ai-course-start/).
+**Nawigacja kursu:** [Wstecz: Ograniczone pętle](/articles/effective-ai-bounded-agent-loops/), [Plan kursu](/effective-ai-course-start/).

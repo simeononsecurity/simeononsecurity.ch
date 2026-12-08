@@ -12,7 +12,7 @@ coverAlt: "Scheda che elenca gli strumenti, la memoria salvata, i trigger, i log
 coverCaption: ""
 ---
 
-[Torna al corso pratico sui flussi di lavoro con l’IA](https://simeononsecurity.com/effective-ai-course-start/)
+[Torna al corso pratico sui flussi di lavoro con l’IA](/effective-ai-course-start/)
 
 **Scegli un agente specializzato in base all’attività e agli accessi necessari.** Un agente operativo che esamina un file è diverso da un sistema persistente che riceve messaggi, conserva memoria ed esegue azioni pianificate. Questa lezione facoltativa usa OpenClaw e Hermes Agent come esempi e poi propone una scheda di valutazione da compilare prima dell’installazione.
 
@@ -105,4 +105,4 @@ La tabella indica cosa controllare, non impostazioni di sicurezza equivalenti. R
 
 **Continua con il [progetto conclusivo del flusso di lavoro IA](/articles/effective-ai-capstone/)**. Per un confronto più ampio degli ambienti di esecuzione, consulta la [guida agli ambienti degli agenti](/articles/best-ai-agent-harnesses/).
 
-**Navigazione del corso:** [Precedente: Cicli delimitati](/articles/effective-ai-bounded-agent-loops/), [Indice del corso](https://simeononsecurity.com/effective-ai-course-start/).
+**Navigazione del corso:** [Precedente: Cicli delimitati](/articles/effective-ai-bounded-agent-loops/), [Indice del corso](/effective-ai-course-start/).

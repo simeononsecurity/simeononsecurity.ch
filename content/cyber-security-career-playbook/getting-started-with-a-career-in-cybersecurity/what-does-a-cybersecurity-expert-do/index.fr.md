@@ -14,7 +14,7 @@ coverCaption: "Représentation symbolique d'un expert en cybersécurité, armé 
 
 La cybersécurité est devenue une préoccupation essentielle à l'ère numérique actuelle, où les menaces pesant sur les informations sensibles et les infrastructures en ligne sont en constante évolution. Pour lutter contre ces menaces, les organisations font appel à des **experts en cybersécurité** qui possèdent les connaissances et les compétences nécessaires pour protéger les systèmes, les réseaux et les données contre les accès non autorisés, les violations et les attaques. Dans ce guide complet, nous allons explorer le rôle d'un expert en cybersécurité, ses responsabilités et les compétences requises pour exceller dans ce domaine.
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Introduction
 

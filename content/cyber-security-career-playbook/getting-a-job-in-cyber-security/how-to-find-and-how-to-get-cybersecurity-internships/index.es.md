@@ -10,7 +10,7 @@ coverAlt: "Una imagen de dibujos animados que representa a un estudiante con una
 coverCaption: "¡Desbloquea tu futuro en ciberseguridad con unas valiosas prácticas!"
 ---
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Prácticas en ciberseguridad: Dónde encontrarlas y cómo conseguirlas
 

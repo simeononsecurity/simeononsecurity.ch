@@ -12,7 +12,7 @@ coverCaption: "Asegure su futuro: Domine las habilidades interpersonales para tr
 
 **Habilidades sociales necesarias para trabajar en ciberseguridad**.
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Introducción
 

@@ -12,7 +12,7 @@ coverAlt: "Un agente principale assegna attività separate di ricerca e revision
 coverCaption: ""
 ---
 
-[Torna al corso pratico sui flussi di lavoro IA](https://simeononsecurity.com/effective-ai-course-start/)
+[Torna al corso pratico sui flussi di lavoro IA](/effective-ai-course-start/)
 
 **Delega quando una domanda indipendente richiede una sessione separata.** Un agente lavoratore esamina le fonti, rivede i test o prepara una modifica circoscritta nel proprio contesto. L’agente principale controlla e integra il risultato. Questa lezione confronta documentazione mentre la sessione principale conserva la piccola attività di laboratorio.
 
@@ -114,6 +114,6 @@ Decisione: mantieni una mappa condivisa breve e un’importazione per Claude.
 
 ## Prossimi passi
 
-**Continua con i [cicli di obiettivi delimitati](/articles/effective-ai-bounded-agent-loops/).** Per la governance del team oltre questo piccolo laboratorio, usa il [corso di implementazione della collaborazione IA](https://simeononsecurity.com/ai-collaboration-course-start/).
+**Continua con i [cicli di obiettivi delimitati](/articles/effective-ai-bounded-agent-loops/).** Per la governance del team oltre questo piccolo laboratorio, usa il [corso di implementazione della collaborazione IA](/ai-collaboration-course-start/).
 
-**Navigazione del corso:** [Precedente: verifica dell’output](/articles/effective-ai-output-verification/), [Schema del corso](https://simeononsecurity.com/effective-ai-course-start/).
+**Navigazione del corso:** [Precedente: verifica dell’output](/articles/effective-ai-output-verification/), [Schema del corso](/effective-ai-course-start/).

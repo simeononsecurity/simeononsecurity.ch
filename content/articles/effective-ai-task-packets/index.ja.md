@@ -12,7 +12,7 @@ coverAlt: "曖昧な依頼を、情報源、範囲、確認項目、停止条件
 coverCaption: ""
 ---
 
-[実践的なAIワークフロー講座に戻る](https://simeononsecurity.com/effective-ai-course-start/)
+[実践的なAIワークフロー講座に戻る](/effective-ai-course-start/)
 
 **よい指示は、作業内容と評価方法を説明します。** 文章を増やしても、範囲の不足は解消しません。このレッスンでは、曖昧な依頼を講座の演習用タスクパケットに変えます。
 
@@ -116,4 +116,4 @@ coverCaption: ""
 
 **[初めてのコーディングエージェントタスク](/articles/effective-ai-coding-agent-first-task/)に進みましょう。** パケットを使い、演習で小さな編集を行います。
 
-**講座ナビゲーション：** [前へ：リポジトリコンテキスト](/articles/effective-ai-agents-md-context/)、[講座の概要](https://simeononsecurity.com/effective-ai-course-start/)。
+**講座ナビゲーション：** [前へ：リポジトリコンテキスト](/articles/effective-ai-agents-md-context/)、[講座の概要](/effective-ai-course-start/)。

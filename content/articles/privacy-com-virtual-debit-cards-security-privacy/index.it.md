@@ -80,7 +80,7 @@ La maggior parte delle trattazioni considera le carte virtuali come uno strument
 
 **Il CVV dimostra che qualcuno ha fisicamente posseduto la carta** quando è stata emessa. Non è memorizzato sulla banda magnetica, ed è proprio per questo che uno skimmer che copia la banda non lo ottiene mai.
 
-*Esamina tutto questo da solo con il **[Decodificatore e Codificatore di Bande Magnetiche](https://simeononsecurity.com/magnetic-stripe-decoder/)**, che analizza la Traccia 1 e la Traccia 2, decodifica i codici di servizio e ricodifica il risultato. Funziona interamente nel tuo browser, il che è importante perché questo è il contenuto completo di una carta di pagamento.*
+*Esamina tutto questo da solo con il **[Decodificatore e Codificatore di Bande Magnetiche](/magnetic-stripe-decoder/)**, che analizza la Traccia 1 e la Traccia 2, decodifica i codici di servizio e ricodifica il risultato. Funziona interamente nel tuo browser, il che è importante perché questo è il contenuto completo di una carta di pagamento.*
 
 {{< figure src="payment-card-data-anatomy-pan-cvv-tracks.webp" alt="Diagramma che mostra gli elementi di una carta di pagamento inclusi il numero di conto principale, la data di scadenza, il CVV e le tre tracce della banda magnetica con cosa contiene ciascuna" >}}
 
@@ -102,7 +102,7 @@ Due sviluppi stanno ponendo fine a questa tecnologia:
 | **Europa** | Le bande hanno iniziato a sparire dalle carte Mastercard nel 2024 |
 | **Stati Uniti** | Le banche smetteranno di emetterle a partire dal 2027 |
 
-*La banda è stata sostituita da chip e pagamenti contactless perché copiarla non richiede abilità oltre al possesso di un lettore. Il nostro **[strumento per bande magnetiche](https://simeononsecurity.com/magnetic-stripe-decoder/)** mostra quanto pochi dati servano per ricostruire una traccia funzionante.*
+*La banda è stata sostituita da chip e pagamenti contactless perché copiarla non richiede abilità oltre al possesso di un lettore. Il nostro **[strumento per bande magnetiche](/magnetic-stripe-decoder/)** mostra quanto pochi dati servano per ricostruire una traccia funzionante.*
 
 {{< figure src="magnetic-stripe-track-layout-track1-track2.webp" alt="Diagramma di una banda magnetica che mostra la posizione fisica delle tracce uno, due e tre, con la disposizione dei campi di ogni traccia inclusi sentinelle, PAN, nome, scadenza e codice di servizio" >}}
 
@@ -220,7 +220,7 @@ L’opzione **Includi LRC calcolato** del decodificatore aggiunge il carattere L
 
 **Usa il decodificatore per scrivere stringhe di test, non carte di pagamento reali.** Lo strumento accetta i campi, ricostruisce Traccia 1 e Traccia 2, aggiunge sentinelle opzionali e calcola l’LRC. Funziona localmente nel browser.
 
-1. Apri il **[Decodificatore e Codificatore di Strisce Magnetiche](https://simeononsecurity.com/magnetic-stripe-decoder/)**.
+1. Apri il **[Decodificatore e Codificatore di Strisce Magnetiche](/magnetic-stripe-decoder/)**.
 2. Seleziona **Carica Carta di Test**. Questo riempie lo strumento con il PAN sintetico `4111111111111111`, il nome `TEST/USER`, la scadenza `2912`, il codice di servizio `201` e i dati discrezionali di test.
 3. Abilita **Includi sentinelle di inizio e fine** per mostrare i confini fisici del record.
 4. Abilita **Includi LRC calcolato** per aggiungere il carattere di controllo calcolato.
@@ -326,7 +326,7 @@ Due dettagli operativi da conoscere:
 
 **Imposta sia un limite per transazione sia un limite mensile su qualsiasi carta legata a un abbonamento.** Un commerciante che aumenta silenziosamente il prezzo colpisce il limite anziché il tuo saldo, e te ne accorgi da un addebito fallito invece che da una riga mancante nell'estratto conto.
 
-*Il nostro modulo **[Sicurezza Finanziaria Personale](https://simeononsecurity.com/personal-security-course/personal-finance/)** colloca questo insieme a blocchi di credito e tokenizzazione della carta come i tre controlli che limitano ciò a cui un singolo commerciante compromesso può accedere.*
+*Il nostro modulo **[Sicurezza Finanziaria Personale](/personal-security-course/personal-finance/)** colloca questo insieme a blocchi di credito e tokenizzazione della carta come i tre controlli che limitano ciò a cui un singolo commerciante compromesso può accedere.*
 
 ## Addebiti ricorrenti e autorizzazioni
 
@@ -400,7 +400,7 @@ Due certificazioni meritano di essere citate perché sono verificabili indipende
 
 *La ragione pratica per verificare la banca emittente è la conferma. Chiunque può dichiarare di gestire un programma carte, e il nome dell’emittente sulla carta è ciò che confermi rispetto alla banca indicata nei documenti.*
 
-Controlla il circuito e la banca dal prefisso PAN usando il **[Decodificatore di banda magnetica](https://simeononsecurity.com/magnetic-stripe-decoder/)**, che riporta l’intervallo del circuito principale e valida la cifra di controllo Luhn.
+Controlla il circuito e la banca dal prefisso PAN usando il **[Decodificatore di banda magnetica](/magnetic-stripe-decoder/)**, che riporta l’intervallo del circuito principale e valida la cifra di controllo Luhn.
 
 ## Recupero dell'account e dipendenza dal fornitore
 
@@ -462,12 +462,12 @@ Esamina conto di finanziamento, metodi di recupero dell'account, avvisi ed elenc
 
 ## Passi Successivi
 
-1. **Ispeziona i dati della traccia della tua carta** e verifica esattamente cosa contiene la banda magnetica: **[Decodificatore e Codificatore di Bande Magnetiche](https://simeononsecurity.com/magnetic-stripe-decoder/)**
-2. **Blocca il tuo credito** se non l'hai già fatto, è il controllo più efficace contro le frodi da nuovi account: **[Sicurezza Finanziaria Personale](https://simeononsecurity.com/personal-security-course/personal-finance/)**
+1. **Ispeziona i dati della traccia della tua carta** e verifica esattamente cosa contiene la banda magnetica: **[Decodificatore e Codificatore di Bande Magnetiche](/magnetic-stripe-decoder/)**
+2. **Blocca il tuo credito** se non l'hai già fatto, è il controllo più efficace contro le frodi da nuovi account: **[Sicurezza Finanziaria Personale](/personal-security-course/personal-finance/)**
 3. **Applica la disciplina di classificazione** per decidere quanto impegno dedicare a questa situazione: **[Lista di Controllo Prioritaria per la Sicurezza Personale](/articles/personal-security-checklist-prioritized-2026/)**
 4. **Esamina i piani e i termini attuali di Privacy.com** prima di sottoscrivere: **[Privacy.com](https://www.privacy.com/virtual-card)**
 5. **Verifica se i tuoi dati sono già comparsi in una violazione** prima di presumere di non essere stato coinvolto: **[Have I Been Pwned](https://haveibeenpwned.com)**
-6. **Leggi la lista di controllo per la sicurezza dei pagamenti** per la controparte organizzativa: **[Lista di Controllo per la Risposta agli Incidenti](https://simeononsecurity.com/checklists/incident-response-checklist/)**
+6. **Leggi la lista di controllo per la sicurezza dei pagamenti** per la controparte organizzativa: **[Lista di Controllo per la Risposta agli Incidenti](/checklists/incident-response-checklist/)**
 
 ## Riferimenti
 

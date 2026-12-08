@@ -14,7 +14,7 @@ coverCaption: ""
 
 国防部（DoD）最近发布了《国防部手册 8140.03》，其中概述了网络空间劳动力资格和管理计划。该计划旨在培养和维持一支技术熟练、素质过硬的网络空间人才队伍，使其能够与作战人员、企业和任务系统所有者协调运作。该手册包括五个部分，每个部分都详细介绍了该计划的不同方面。
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## 目的
 

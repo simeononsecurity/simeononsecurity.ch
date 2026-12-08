@@ -182,7 +182,7 @@ next_step: Test empty input before changing the formatter
 
 官方仓库采用 **CC BY-NC 4.0** 条款。在商业项目中采用实现前，请查看其[许可证](https://github.com/facebookresearch/context-language-models/blob/main/LICENSE)。源代码公开并不自动授予不受限制的商业复用权。
 
-**目标仍是可靠完成任务**。只有在不削弱证据检查的情况下，方法能提高已接受结果或降低成本，才保留它。有关部署选择，请阅读[本地 AI 与托管模型比较](https://simeononsecurity.com/articles/local-ai-vs-chatgpt-how-close-are-we/)和 [GPU 与上下文规划指南](/articles/local-ai-model-gpu-context-guide/)。
+**目标仍是可靠完成任务**。只有在不削弱证据检查的情况下，方法能提高已接受结果或降低成本，才保留它。有关部署选择，请阅读[本地 AI 与托管模型比较](/articles/local-ai-vs-chatgpt-how-close-are-we/)和 [GPU 与上下文规划指南](/articles/local-ai-model-gpu-context-guide/)。
 
 {{< youtube id="9-iiHFQyzuM" enable="true" title="The End of AI Hallucinations? Meta's New Fix (CLM's)" description="Context Language Models、智能体记忆、服务成本和可靠性注意事项。" >}}
 

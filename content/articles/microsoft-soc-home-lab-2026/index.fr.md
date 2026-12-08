@@ -196,4 +196,4 @@ Avant de supprimer le groupe de ressources du laboratoire, exportez les preuves 
 
 **Terminez une enquête documentée** avant d’ajouter une autre charge. Ajoutez ensuite un serveur, un exercice d’identité ou une règle de détection avec une condition de test claire. Notez ce que le composant apporte et son coût.
 
-Utilisez le [guide du laboratoire informatique](https://simeononsecurity.com/it-career-playbook/getting-started-in-it/building-an-it-home-lab/) pour pratiquer l’infrastructure et le [guide du CV informatique](https://simeononsecurity.com/it-career-playbook/getting-a-job-in-it/it-resume-writing-tips/) pour présenter votre travail. Gardez le prochain projet assez restreint pour expliquer la configuration, les preuves et le nettoyage.
+Utilisez le [guide du laboratoire informatique](/it-career-playbook/getting-started-in-it/building-an-it-home-lab/) pour pratiquer l’infrastructure et le [guide du CV informatique](/it-career-playbook/getting-a-job-in-it/it-resume-writing-tips/) pour présenter votre travail. Gardez le prochain projet assez restreint pour expliquer la configuration, les preuves et le nettoyage.

@@ -10,7 +10,7 @@ coverAlt: "Un professionnel portant une cape de super-héros, avec un bouclier r
 coverCaption: "Obtenez des certifications en cybersécurité et libérez votre potentiel de super-héros !"
 ---
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## L'essor des questions basées sur la performance (QBP) et des certifications en matière de cybersécurité
 

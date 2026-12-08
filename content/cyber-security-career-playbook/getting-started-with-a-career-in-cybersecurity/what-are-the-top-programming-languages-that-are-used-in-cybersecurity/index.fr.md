@@ -12,7 +12,7 @@ coverCaption: "Représentation symbolique du lien vital entre les langages de pr
 
 **Quels sont les principaux langages de programmation utilisés dans le domaine de la cybersécurité ?
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Introduction :
 --------------

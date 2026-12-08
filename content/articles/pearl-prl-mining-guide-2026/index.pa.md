@@ -489,16 +489,16 @@ grep -aE 'Hashrate|accepted|Pool:' /var/log/pearl-miner.log | tail -20
 3. **ਮਾਪੇ ਹੈਸ਼ਰੇਟ ਨਾਲ ਮਿਲਦਾ ਪੂਲ ਪੋਰਟ ਚੁਣੋ:** **[Pearl ਲਈ LuckyPool](https://pearl.luckypool.io)**
 4. **ਫ਼ੈਸਲੇ ਤੋਂ ਪਹਿਲਾਂ ਪੂਲਾਂ ਦੇ ਹੈਸ਼ਰੇਟ ਦੀ ਵੰਡ ਵੇਖੋ:** **[Pearl ਮਾਈਨਿੰਗ ਪੂਲ ਅੰਕੜੇ](https://miningpoolstats.stream/pearl)**
 5. **ਪਹਿਲਾਂ ਆਪਣੀ ਬਿਜਲੀ ਲਾਗਤ ਕੱਢੋ**, ਕਿਉਂਕਿ ਲਾਭਕਾਰੀਤਾ ਇਸ ਉੱਤੇ ਨਿਰਭਰ ਹੈ: **[ਘੱਟ ਬਿਜਲੀ ਵਾਲਾ ਲਾਭਕਾਰੀ ਆਮਦਨ ਬਾਕਸ ਬਣਾਓ](/other/creating-profitable-low-powered-crypto-miners/)**
-6. **ਕਈ GPU ਟਿਊਨ ਕਰਨ ਦੇ ਨਿਯਮ ਸਾਡੀ ਹੋਰ ਲਾਭਦਾਇਕ-ਕੰਮ ਮਾਈਨਿੰਗ ਗਾਈਡ ਤੋਂ ਲਵੋ:** **[ਕਈ GPU ਨਾਲ Spacemesh ਕੁਸ਼ਲਤਾ ਨਾਲ ਮਾਈਨ ਕਰੋ](https://simeononsecurity.com/other/efficient-spacemesh-mining-multiple-gpus-guide/)**
+6. **ਕਈ GPU ਟਿਊਨ ਕਰਨ ਦੇ ਨਿਯਮ ਸਾਡੀ ਹੋਰ ਲਾਭਦਾਇਕ-ਕੰਮ ਮਾਈਨਿੰਗ ਗਾਈਡ ਤੋਂ ਲਵੋ:** **[ਕਈ GPU ਨਾਲ Spacemesh ਕੁਸ਼ਲਤਾ ਨਾਲ ਮਾਈਨ ਕਰੋ](/other/efficient-spacemesh-mining-multiple-gpus-guide/)**
 
 ## ਸਬੰਧਤ ਲੇਖ
 
 | ਲੇਖ | ਇਸ ਵਿੱਚ ਕੀ ਹੈ |
 |---|---|
-| **[ਕਈ GPU ਨਾਲ Spacemesh ਕੁਸ਼ਲਤਾ ਨਾਲ ਮਾਈਨ ਕਰੋ](https://simeononsecurity.com/other/efficient-spacemesh-mining-multiple-gpus-guide/)** | ਹੋਰ ਲਾਭਦਾਇਕ-ਕੰਮ ਚੇਨ ਉੱਤੇ ਕਈ GPU ਟਿਊਨਿੰਗ ਅਤੇ ਬਿਜਲੀ ਪ੍ਰਬੰਧ |
+| **[ਕਈ GPU ਨਾਲ Spacemesh ਕੁਸ਼ਲਤਾ ਨਾਲ ਮਾਈਨ ਕਰੋ](/other/efficient-spacemesh-mining-multiple-gpus-guide/)** | ਹੋਰ ਲਾਭਦਾਇਕ-ਕੰਮ ਚੇਨ ਉੱਤੇ ਕਈ GPU ਟਿਊਨਿੰਗ ਅਤੇ ਬਿਜਲੀ ਪ੍ਰਬੰਧ |
 | **[ਘੱਟ ਬਿਜਲੀ ਵਾਲਾ ਲਾਭਕਾਰੀ ਆਮਦਨ ਬਾਕਸ ਬਣਾਓ](/other/creating-profitable-low-powered-crypto-miners/)** | ਖਰੀਦ ਤੋਂ ਪਹਿਲਾਂ ਬਿਜਲੀ ਖਰਚ ਅਨੁਸਾਰ ਮਾਈਨਿੰਗ ਹਾਰਡਵੇਅਰ ਚੁਣੋ |
 | **[2026 ਵਿੱਚ ਸਥਾਨਕ AI: 27B ਮਾਡਲ Sonnet 4.6 ਤੋਂ ਬਿਹਤਰ](/articles/local-ai-2026-build-your-rig-now/)** | ਉਹੀ GPU ਮਾਈਨਿੰਗ ਦੀ ਥਾਂ ਸਥਾਨਕ ਅਨੁਮਾਨ ਲਈ ਵਰਤਣ ਉੱਤੇ ਕੀ ਕਰਦੇ ਹਨ |
-| **[Android ਉੱਤੇ Verus ਮਾਈਨ ਕਰੋ: ਫ਼ੋਨ ਮਾਈਨਿੰਗ ਦੀ ਸੌਖੀ ਗਾਈਡ](https://simeononsecurity.com/other/mine-verus-on-android-guide/)** | ਪਹਿਲਾਂ ਤੋਂ ਮੌਜੂਦ ਸਾਜ਼ੋ-ਸਾਮਾਨ ਉੱਤੇ CPU ਮਾਈਨਿੰਗ |
+| **[Android ਉੱਤੇ Verus ਮਾਈਨ ਕਰੋ: ਫ਼ੋਨ ਮਾਈਨਿੰਗ ਦੀ ਸੌਖੀ ਗਾਈਡ](/other/mine-verus-on-android-guide/)** | ਪਹਿਲਾਂ ਤੋਂ ਮੌਜੂਦ ਸਾਜ਼ੋ-ਸਾਮਾਨ ਉੱਤੇ CPU ਮਾਈਨਿੰਗ |
 
 ## ਹਵਾਲੇ
 

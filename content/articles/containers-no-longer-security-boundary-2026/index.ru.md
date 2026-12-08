@@ -328,7 +328,7 @@ echo 1 | tee /proc/sys/vm/drop_caches
 2. **Проверьте официальную рекомендацию и меры для семейства Copy Fail:** **[CERT/CC VU#260001](https://www.kb.cert.org/vuls/id/260001/)**
 3. **Прочитайте технический разбор Dirty Frag**, чтобы понять цепочку и несостоятельность меры с `algif_aead`: **[Технический разбор Dirty Frag](https://github.com/V4bel/dirtyfrag)**
 4. **Изучите правила и уровни вознаграждений kvmCTF**, чтобы оценить поверхность атаки гипервизора: **[Обзор kvmCTF](https://google.github.io/security-research/kvmctf/rules.html)**
-5. **Оцените эти CVE в своей среде** с помощью нашей клиентской утилиты: **[Калькулятор CVSS v3.1](https://simeononsecurity.com/cvss-calculator/)**
+5. **Оцените эти CVE в своей среде** с помощью нашей клиентской утилиты: **[Калькулятор CVSS v3.1](/cvss-calculator/)**
 6. **Усильте защиту текущих систем:** **[Как защитить среды Docker и Kubernetes](/articles/how-to-secure-your-docker-and-kubernetes-environment/)**
 7. **Разберитесь в компромиссах изоляции:** **[Docker и виртуальные машины 2026](/articles/docker-vs-vms/)**
 8. **Сократите привилегии там, где невозможно добавить новую границу:** **[Управление доступом с минимальными привилегиями в Linux](/articles/mastering-least-privilege-access-control-linux/)**

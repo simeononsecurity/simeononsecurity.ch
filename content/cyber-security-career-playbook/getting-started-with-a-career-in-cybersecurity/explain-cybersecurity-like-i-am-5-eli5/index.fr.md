@@ -14,7 +14,7 @@ coverCaption: ""
 
 La cybersécurité est comme un super-héros qui protège notre monde numérique contre les malfaiteurs qui veulent voler ou endommager nos informations. Elle met nos données personnelles, comme nos messages, nos photos et notre argent, à l'abri des malfaiteurs. Tout comme vous devez verrouiller la porte de votre chambre pour protéger vos jouets et vos trésors, nous devons utiliser des compétences et des techniques informatiques spéciales pour protéger nos objets numériques contre les malfaiteurs sur l'internet.
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Pourquoi la cybersécurité est-elle importante ?
 

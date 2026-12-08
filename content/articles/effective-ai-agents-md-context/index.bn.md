@@ -20,7 +20,7 @@ coverAlt: একটি ছোট কোড রিপোজিটরি, যে�
 coverCaption: ''
 ---
 
-[ব্যবহারিক AI কর্মপ্রবাহ কোর্সে ফিরুন](https://simeononsecurity.com/effective-ai-course-start/)
+[ব্যবহারিক AI কর্মপ্রবাহ কোর্সে ফিরুন](/effective-ai-course-start/)
 
 **সম্পাদনার অনুরোধের আগে কোডিং এজেন্টকে একটি ছোট মানচিত্র দিন।** নির্দেশনা ফাইলে সত্যের উৎস, প্রাসঙ্গিক ফাইল, পরীক্ষার কমান্ড ও সীমা লিখুন। পুরো প্রকল্প নকল করবেন না, গোপন তথ্যও রাখবেন না।
 
@@ -120,4 +120,4 @@ AGENTS.md এবং docs/requirements.md পড়ুন।
 
 **এরপর [AI এজেন্টের কাজের প্যাকেট](/articles/effective-ai-task-packets/)** পড়ে অনুমোদিত প্রয়োজনকে সীমিত সম্পাদনার অনুরোধে রূপ দিন।
 
-**কোর্স নেভিগেশন:** [আগের: চ্যাট প্রকল্প](/articles/effective-ai-chat-projects/), [কোর্সের রূপরেখা](https://simeononsecurity.com/effective-ai-course-start/).
+**কোর্স নেভিগেশন:** [আগের: চ্যাট প্রকল্প](/articles/effective-ai-chat-projects/), [কোর্সের রূপরেখা](/effective-ai-course-start/).

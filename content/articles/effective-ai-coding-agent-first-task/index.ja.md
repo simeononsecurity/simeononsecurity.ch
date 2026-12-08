@@ -12,7 +12,7 @@ coverAlt: "確認済みのファイル差分の横に、ターミナルとデス
 coverCaption: ""
 ---
 
-[実践的な AI ワークフローコースに戻る](https://simeononsecurity.com/effective-ai-course-start/)
+[実践的な AI ワークフローコースに戻る](/effective-ai-course-start/)
 
 **コーディングエージェントは、作業領域内のファイルを読み、変更を提案し、ツールを実行します。** このレッスンでは、小さなリポジトリ作業を行います。ChatGPT デスクトップアプリまたは CLI の Codex、Claude Code CLI、OpenCode TUI から選びます。変更を受け入れる前に、その内容を確認します。
 
@@ -255,4 +255,4 @@ if __name__ == "__main__":
 
 **[コンテキストウィンドウと引き継ぎ](/articles/effective-ai-context-window-management/)**に進みます。新しいセッションで役立つ記録を残します。
 
-**コースナビゲーション:** [前へ: タスクパケット](/articles/effective-ai-task-packets/)、[コース概要](https://simeononsecurity.com/effective-ai-course-start/)。
+**コースナビゲーション:** [前へ: タスクパケット](/articles/effective-ai-task-packets/)、[コース概要](/effective-ai-course-start/)。

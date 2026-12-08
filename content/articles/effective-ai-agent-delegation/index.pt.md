@@ -12,7 +12,7 @@ coverAlt: "Um agente principal atribui tarefas independentes de pesquisa e revis
 coverCaption: ""
 ---
 
-[Volte ao curso prático de fluxo de trabalho com IA](https://simeononsecurity.com/effective-ai-course-start/)
+[Volte ao curso prático de fluxo de trabalho com IA](/effective-ai-course-start/)
 
 **Delegue quando uma pergunta independente justificar uma sessão separada.** Um agente trabalhador examina fontes, revisa testes ou prepara uma alteração delimitada em seu próprio contexto. O agente principal verifica e integra o resultado. Esta lição compara documentações enquanto sua sessão principal mantém a pequena tarefa do laboratório.
 
@@ -114,6 +114,6 @@ Decisão: mantenha um mapa compartilhado curto e uma importação para Claude.
 
 ## Próximos passos
 
-**Continue com os [ciclos de objetivo delimitados](/articles/effective-ai-bounded-agent-loops/).** Para governança de equipe além deste pequeno laboratório, use o [curso de implementação de colaboração em IA](https://simeononsecurity.com/ai-collaboration-course-start/).
+**Continue com os [ciclos de objetivo delimitados](/articles/effective-ai-bounded-agent-loops/).** Para governança de equipe além deste pequeno laboratório, use o [curso de implementação de colaboração em IA](/ai-collaboration-course-start/).
 
-**Navegação do curso:** [Anterior: verificação de saída](/articles/effective-ai-output-verification/), [Visão geral do curso](https://simeononsecurity.com/effective-ai-course-start/).
+**Navegação do curso:** [Anterior: verificação de saída](/articles/effective-ai-output-verification/), [Visão geral do curso](/effective-ai-course-start/).

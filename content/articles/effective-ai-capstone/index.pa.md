@@ -12,7 +12,7 @@ coverAlt: "ਸਰੋਤ ਫ਼ਾਈਲਾਂ, ਟੈਸਟ ਨਤੀਜਿਆ�
 coverCaption: ""
 ---
 
-[ਵਿਹਾਰਕ AI ਵਰਕਫ਼ਲੋ ਕੋਰਸ ’ਤੇ ਵਾਪਸ ਜਾਓ](https://simeononsecurity.com/effective-ai-course-start/)
+[ਵਿਹਾਰਕ AI ਵਰਕਫ਼ਲੋ ਕੋਰਸ ’ਤੇ ਵਾਪਸ ਜਾਓ](/effective-ai-course-start/)
 
 **ਨਵਾਂ ਆਉਟਪੁੱਟ ਫ਼ਾਰਮੈਟ ਬਣਾਓ ਅਤੇ ਇਸ ਦੇ ਵਿਹਾਰ ਦਾ ਸਬੂਤ ਦਿਓ।** ਪਹਿਲਾਂ ਤੁਸੀਂ ਸਟੇਟਸ ਫ਼ਿਲਟਰ ਜੋੜਿਆ ਸੀ। ਇਹ ਕੈਪਸਟੋਨ ਨਵੀਂ ਲੈਬ ਤੋਂ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ ਅਤੇ ਕਿਸੇ ਹੋਰ ਪ੍ਰੋਗਰਾਮ ਵੱਲੋਂ ਪੜ੍ਹੀ ਜਾਣ ਵਾਲੀ JSON ਰਿਪੋਰਟ ਜੋੜਦਾ ਹੈ। ਨਵੀਂ ਲੋੜ ਜਾਂਚਦੀ ਹੈ ਕਿ ਤੁਸੀਂ ਆਪਣਾ ਵਰਕਫ਼ਲੋ ਹੋਰ ਫੀਚਰ ’ਤੇ ਲਾਗੂ ਕਰਦੇ ਹੋ ਜਾਂ ਨਹੀਂ।
 
@@ -271,6 +271,6 @@ if __name__ == "__main__":
 
 ## ਅਗਲੇ ਕਦਮ
 
-**ਪੂਰਾ ਸਬੂਤ ਰਿਕਾਰਡ ਸੰਭਾਲੋ।** ਉੱਨਤ ਟੀਮ ਪ੍ਰਕਾਸ਼ਨ ਅਤੇ ਕਈ ਸਿਸਟਮਾਂ ਵਿੱਚ ਅਧਿਕਾਰ ਲਈ [AI ਸਹਿਯੋਗ ਲਾਗੂਕਰਨ ਕੋਰਸ](https://simeononsecurity.com/ai-collaboration-course-start/) ਜਾਰੀ ਰੱਖੋ।
+**ਪੂਰਾ ਸਬੂਤ ਰਿਕਾਰਡ ਸੰਭਾਲੋ।** ਉੱਨਤ ਟੀਮ ਪ੍ਰਕਾਸ਼ਨ ਅਤੇ ਕਈ ਸਿਸਟਮਾਂ ਵਿੱਚ ਅਧਿਕਾਰ ਲਈ [AI ਸਹਿਯੋਗ ਲਾਗੂਕਰਨ ਕੋਰਸ](/ai-collaboration-course-start/) ਜਾਰੀ ਰੱਖੋ।
 
-**ਕੋਰਸ ਨੈਵੀਗੇਸ਼ਨ:** [ਪਿਛਲਾ ਲਾਜ਼ਮੀ ਪਾਠ: ਸੀਮਿਤ ਚੱਕਰ](/articles/effective-ai-bounded-agent-loops/), [ਵਿਕਲਪਿਕ: ਵਿਸ਼ੇਸ਼ ਏਜੰਟ ਮੁਲਾਂਕਣ](/articles/effective-ai-specialized-agent-evaluation/), [ਕੋਰਸ ਰੂਪਰੇਖਾ](https://simeononsecurity.com/effective-ai-course-start/).
+**ਕੋਰਸ ਨੈਵੀਗੇਸ਼ਨ:** [ਪਿਛਲਾ ਲਾਜ਼ਮੀ ਪਾਠ: ਸੀਮਿਤ ਚੱਕਰ](/articles/effective-ai-bounded-agent-loops/), [ਵਿਕਲਪਿਕ: ਵਿਸ਼ੇਸ਼ ਏਜੰਟ ਮੁਲਾਂਕਣ](/articles/effective-ai-specialized-agent-evaluation/), [ਕੋਰਸ ਰੂਪਰੇਖਾ](/effective-ai-course-start/).

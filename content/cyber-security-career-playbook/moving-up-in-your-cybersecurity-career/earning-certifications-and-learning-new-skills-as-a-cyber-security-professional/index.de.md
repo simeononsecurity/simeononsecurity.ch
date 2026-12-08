@@ -10,7 +10,7 @@ coverAlt: " Eine Zeichentrickfigur, die Cyber-Bedrohungen mit einem Schild und e
 coverCaption: "Befähigen Sie sich selbst, besiegen Sie Cyber-Bedrohungen!"
 ---
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 **Neue Fähigkeiten erlernen und Zertifizierungen als Cybersecurity Professional erwerben**
 

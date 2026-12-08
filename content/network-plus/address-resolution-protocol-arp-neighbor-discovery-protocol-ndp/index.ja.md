@@ -60,7 +60,7 @@ coverCaption: ARP と NDP の力を解き放つ：信頼性の高いネットワ
 lastmod: 2026-10-08
 ---
 
-#### [Network Plus コースページに戻るにはここをクリック](https://simeononsecurity.com/network-plus-start)
+#### [Network Plus コースページに戻るにはここをクリック](/network-plus-start)
 
 ## はじめに
 

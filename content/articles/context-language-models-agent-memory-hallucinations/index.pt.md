@@ -182,7 +182,7 @@ next_step: Test empty input before changing the formatter
 
 O repositório oficial usa a licença **CC BY-NC 4.0**. Verifique a [licença](https://github.com/facebookresearch/context-language-models/blob/main/LICENSE) antes de adotar a implementação em um projeto comercial. Disponibilidade pública do código não concede por si só reutilização comercial irrestrita.
 
-**Conclusão confiável continua sendo o objetivo.** Mantenha o método somente se ele melhorar resultados aceitos ou reduzir custos sem enfraquecer as verificações de evidência. Para decisões relacionadas de implantação, leia a [comparação entre IA local e ChatGPT](https://simeononsecurity.com/articles/local-ai-vs-chatgpt-how-close-are-we/) e o [guia de GPU e planejamento de contexto](/articles/local-ai-model-gpu-context-guide/).
+**Conclusão confiável continua sendo o objetivo.** Mantenha o método somente se ele melhorar resultados aceitos ou reduzir custos sem enfraquecer as verificações de evidência. Para decisões relacionadas de implantação, leia a [comparação entre IA local e ChatGPT](/articles/local-ai-vs-chatgpt-how-close-are-we/) e o [guia de GPU e planejamento de contexto](/articles/local-ai-model-gpu-context-guide/).
 
 {{< youtube id="9-iiHFQyzuM" enable="true" title="O fim das alucinações de IA? A nova correção da Meta (CLM)" description="Context Language Models, memória de agentes, custos de serviço e considerações de confiabilidade." >}}
 

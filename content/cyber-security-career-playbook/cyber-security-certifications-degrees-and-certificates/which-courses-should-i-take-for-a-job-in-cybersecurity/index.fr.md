@@ -10,7 +10,7 @@ coverAlt: "Illustration représentant un professionnel de la cybersécurité bra
 coverCaption: "Assurez votre avenir grâce à des cours essentiels en cybersécurité."
 ---
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Quels cours dois-je suivre pour obtenir un emploi dans le domaine de la cybersécurité ?
 

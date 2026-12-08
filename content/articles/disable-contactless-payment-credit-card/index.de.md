@@ -100,4 +100,4 @@ Diese Berichte beschreiben einzelne Karten. Sie belegen weder ein allgemeines An
 
 Wenn du eine Zahlungskarte für eine Handyhülle brauchst, beginne mit einer vom Aussteller genehmigten kontaktlosen Karte oder einer separaten Hülle. Wenn du eine Ersatzkarte veränderst, teste jede verbleibende Zahlungsart, bevor du sie als einzige Reserve mitnimmst.
 
-Weitere Informationen zu Zahlungskarten findest du im [Leitfaden zu virtuellen Karten von Privacy.com](/articles/privacy-com-virtual-debit-cards-security-privacy/) und mit dem [Magnetstreifen-Decoder](https://simeononsecurity.com/magnetic-stripe-decoder/) kannst du die auf Spur 1 und 2 gespeicherten Daten untersuchen.
+Weitere Informationen zu Zahlungskarten findest du im [Leitfaden zu virtuellen Karten von Privacy.com](/articles/privacy-com-virtual-debit-cards-security-privacy/) und mit dem [Magnetstreifen-Decoder](/magnetic-stripe-decoder/) kannst du die auf Spur 1 und 2 gespeicherten Daten untersuchen.

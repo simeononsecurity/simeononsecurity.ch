@@ -12,7 +12,7 @@ coverCaption: "Proteger la fortaleza digital: Reforzar las defensas de cibersegu
 
 **Formación sobre ciberseguridad del Ejército: Lo que hay que saber**
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Introducción:
 

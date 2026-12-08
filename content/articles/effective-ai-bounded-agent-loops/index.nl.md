@@ -12,7 +12,7 @@ coverAlt: "Een kleine agentlus gaat van een wijziging naar een test, een besliss
 coverCaption: ""
 ---
 
-[Terug naar de praktische cursus AI-workflows](https://simeononsecurity.com/effective-ai-course-start/)
+[Terug naar de praktische cursus AI-workflows](/effective-ai-course-start/)
 
 **Een doellus herhaalt werk totdat een vastgelegd resultaat slaagt voor een controle of een stopregel wordt geactiveerd.** Een nuttige lus leest de huidige status, voert één begrensde actie uit, controleert het resultaat en legt vast wat er gebeurde. Een open opdracht als “blijf het proberen” heeft geen betrouwbare voltooiingsregel.
 
@@ -148,4 +148,4 @@ if __name__ == "__main__":
 
 Ga verder met de optionele [Evaluatie van gespecialiseerde agents](/articles/effective-ai-specialized-agent-evaluation/) of ga direct naar het [eindproject voor de AI-workflowcursus](/articles/effective-ai-capstone/). Lees voor meer runtime-opties de [gids voor agentharnassen](/articles/best-ai-agent-harnesses/).
 
-**Cursusnavigatie:** [Vorige: Agentdelegering](/articles/effective-ai-agent-delegation/), [Cursusoverzicht](https://simeononsecurity.com/effective-ai-course-start/).
+**Cursusnavigatie:** [Vorige: Agentdelegering](/articles/effective-ai-agent-delegation/), [Cursusoverzicht](/effective-ai-course-start/).

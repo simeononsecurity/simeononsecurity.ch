@@ -12,7 +12,7 @@ coverAlt: "Illustratie van professionals die gedeeld projectwerk bekijken in een
 coverCaption: ""
 ---
 
-[Terug naar de cursus AI-samenwerking](https://simeononsecurity.com/ai-collaboration-course-start/)
+[Terug naar de cursus AI-samenwerking](/ai-collaboration-course-start/)
 
 **Verbind codeeragents met gecontroleerde bronnen**, niet met een publicatie-identiteit. De bijdrager laadt POL-01, legt de beschermde baseline vast en maakt PROP-042 in een branch. De maintainer installeert consistentiecontroles voordat gewone voorstellen beginnen. Deze les laat zien hoe je bewijs bewaart en afwijkende implementaties herkent.
 

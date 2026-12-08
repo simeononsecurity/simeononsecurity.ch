@@ -11,7 +11,7 @@ coverAlt: "O imagine animată care prezintă o echipă de profesioniști în dom
 coverCaption: "Eliberați puterea echipei dumneavoastră de securitate cibernetică! Împreună, suntem mai puternici."
 ---
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Gestionați o echipă de securitate cibernetică - Tot ce trebuie să faceți și să știți
 

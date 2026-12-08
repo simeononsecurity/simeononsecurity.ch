@@ -196,4 +196,4 @@ Intuneで**Endpoint security > Defender for Endpoint** (エンドポイント �
 
 別のワークロードを追加する前に、**記録を残した調査を1つ完了**します。その後、明確なテスト条件を持つサーバー、ID演習、検知ルールを追加します。追加要素から学べることと費用を記録します。
 
-インフラ演習には[ITホームラボガイド](https://simeononsecurity.com/it-career-playbook/getting-started-in-it/building-an-it-home-lab/)を、学んだ作業の紹介には[IT履歴書ガイド](https://simeononsecurity.com/it-career-playbook/getting-a-job-in-it/it-resume-writing-tips/)を使います。構築、証拠、クリーンアップまで説明できる規模に次のプロジェクトを保ちます。
+インフラ演習には[ITホームラボガイド](/it-career-playbook/getting-started-in-it/building-an-it-home-lab/)を、学んだ作業の紹介には[IT履歴書ガイド](/it-career-playbook/getting-a-job-in-it/it-resume-writing-tips/)を使います。構築、証拠、クリーンアップまで説明できる規模に次のプロジェクトを保ちます。

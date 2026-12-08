@@ -14,7 +14,7 @@ coverCaption: "Representación simbólica de un experto en ciberseguridad, armad
 
 La ciberseguridad se ha convertido en una preocupación crítica en la era digital actual, en la que las amenazas a la información sensible y a la infraestructura en línea evolucionan constantemente. Para combatir estas amenazas, las organizaciones confían en **expertos en ciberseguridad** que poseen los conocimientos y habilidades para proteger los sistemas, redes y datos de accesos no autorizados, brechas y ataques. En esta completa guía, exploraremos el papel de un experto en ciberseguridad, sus responsabilidades y las habilidades necesarias para destacar en este campo.
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Introducción
 

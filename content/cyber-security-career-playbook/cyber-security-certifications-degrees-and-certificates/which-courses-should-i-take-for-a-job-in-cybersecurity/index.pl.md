@@ -10,7 +10,7 @@ coverAlt: "Ilustracja przedstawiająca specjalistę ds. cyberbezpieczeństwa z t
 coverCaption: "Zabezpiecz swoją przyszłość dzięki niezbędnym kursom z zakresu cyberbezpieczeństwa."
 ---
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Jakie kursy powinienem odbyć, aby dostać pracę w dziedzinie cyberbezpieczeństwa?
 

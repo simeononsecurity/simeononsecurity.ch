@@ -12,7 +12,7 @@ coverCaption: "Verteidigen, schützen, sichern: Stärkung Ihrer Cyber-Verteidigu
 
 **Implementierung des NICE Cybersecurity Framework: Ein umfassender Leitfaden**
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Einleitung
 

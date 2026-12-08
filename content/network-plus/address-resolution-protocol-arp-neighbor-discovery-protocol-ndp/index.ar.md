@@ -60,7 +60,7 @@ coverCaption: 'افتح قوة ARP وNDP: بناء اتصال شبكي موثو�
 lastmod: 2026-10-08
 ---
 
-#### [انقر هنا للعودة إلى صفحة دورة Network Plus](https://simeononsecurity.com/network-plus-start)
+#### [انقر هنا للعودة إلى صفحة دورة Network Plus](/network-plus-start)
 
 ## المقدمة
 

@@ -12,7 +12,7 @@ coverCaption: "Défendre, protéger, sécuriser : Renforcer votre cyberdéfense 
 
 **Mise en œuvre du cadre de cybersécurité NICE : Un guide complet**
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Introduction
 

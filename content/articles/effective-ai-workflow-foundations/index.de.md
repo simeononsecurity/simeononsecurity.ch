@@ -12,7 +12,7 @@ coverAlt: "Eine Person prüft einen KI-Arbeitsplan neben wenigen Quelldateien un
 coverCaption: ""
 ---
 
-[Zurück zum Kurs Praktischer KI-Workflow](https://simeononsecurity.com/effective-ai-course-start/)
+[Zurück zum Kurs Praktischer KI-Workflow](/effective-ai-course-start/)
 
 **Behandeln Sie KI wie einen Mitarbeiter, dessen Ergebnis geprüft werden muss.** Legen Sie zuerst das gewünschte Ergebnis fest, geben Sie nur passende Materialien weiter und vergleichen Sie die Antwort mit Ihrer Quelle. Diese Lektion zeigt einen Ablauf für Chat-, Recherche- und Programmieraufgaben.
 
@@ -132,4 +132,4 @@ Sachliche Änderung: Beginn von 18 Uhr auf 19 Uhr korrigiert.
 
 **Fahren Sie mit [ChatGPT- und Claude-Projekten](/articles/effective-ai-chat-projects/) fort,** um zusammengehörige Anweisungen und Dateien zu bündeln.
 
-**Kursnavigation:** [Zurück: Kurseinrichtung](/articles/effective-ai-course-setup/), [Kursübersicht](https://simeononsecurity.com/effective-ai-course-start/).
+**Kursnavigation:** [Zurück: Kurseinrichtung](/articles/effective-ai-course-setup/), [Kursübersicht](/effective-ai-course-start/).

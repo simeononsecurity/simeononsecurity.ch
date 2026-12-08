@@ -12,7 +12,7 @@ coverCaption: "Difendere, proteggere, proteggere: Rafforzare la difesa informati
 
 **Implementazione del NICE Cybersecurity Framework: Una guida completa**
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Introduzione
 

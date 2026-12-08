@@ -196,4 +196,4 @@ Intune ਵਿੱਚ **Endpoint security > Defender for Endpoint** (ਐਂਡਪ�
 
 ਹੋਰ ਕੰਮਕਾਜ ਜੋੜਨ ਤੋਂ ਪਹਿਲਾਂ **ਇੱਕ ਦਰਜ ਜਾਂਚ ਪੂਰੀ ਕਰੋ**। ਫਿਰ ਸਪੱਸ਼ਟ ਪਰਖ ਸ਼ਰਤ ਵਾਲਾ ਸਰਵਰ, ਪਛਾਣ ਕਸਰਤ ਜਾਂ detection ਨਿਯਮ ਜੋੜੋ। ਲਿਖੋ ਕਿ ਨਵਾਂ ਹਿੱਸਾ ਕੀ ਸਿਖਾਉਂਦਾ ਅਤੇ ਕਿੰਨਾ ਖਰਚ ਕਰਦਾ ਹੈ।
 
-ਇਨਫਰਾਸਟਰਕਚਰ ਅਭਿਆਸ ਲਈ [ਆਈਟੀ ਘਰੇਲੂ ਲੈਬ ਗਾਈਡ](https://simeononsecurity.com/it-career-playbook/getting-started-in-it/building-an-it-home-lab/) ਅਤੇ ਕੰਮ ਪੇਸ਼ ਕਰਨ ਲਈ [IT resume ਗਾਈਡ](https://simeononsecurity.com/it-career-playbook/getting-a-job-in-it/it-resume-writing-tips/) ਵਰਤੋ। ਅਗਲਾ ਪ੍ਰੋਜੈਕਟ ਇੰਨਾ ਛੋਟਾ ਰੱਖੋ ਕਿ ਸੈੱਟਅੱਪ, ਸਬੂਤ ਅਤੇ ਸਫ਼ਾਈ ਸਮਝਾ ਸਕੋ।
+ਇਨਫਰਾਸਟਰਕਚਰ ਅਭਿਆਸ ਲਈ [ਆਈਟੀ ਘਰੇਲੂ ਲੈਬ ਗਾਈਡ](/it-career-playbook/getting-started-in-it/building-an-it-home-lab/) ਅਤੇ ਕੰਮ ਪੇਸ਼ ਕਰਨ ਲਈ [IT resume ਗਾਈਡ](/it-career-playbook/getting-a-job-in-it/it-resume-writing-tips/) ਵਰਤੋ। ਅਗਲਾ ਪ੍ਰੋਜੈਕਟ ਇੰਨਾ ਛੋਟਾ ਰੱਖੋ ਕਿ ਸੈੱਟਅੱਪ, ਸਬੂਤ ਅਤੇ ਸਫ਼ਾਈ ਸਮਝਾ ਸਕੋ।

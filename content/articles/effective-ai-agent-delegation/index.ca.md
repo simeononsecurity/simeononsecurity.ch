@@ -12,7 +12,7 @@ coverAlt: "Un agent principal assigna tasques independents de recerca i revisió
 coverCaption: ""
 ---
 
-[Torna al curs pràctic de flux de treball amb IA](https://simeononsecurity.com/effective-ai-course-start/)
+[Torna al curs pràctic de flux de treball amb IA](/effective-ai-course-start/)
 
 **Delega quan una pregunta independent justifica una sessió separada.** Un agent treballador inspecciona fonts, revisa proves o prepara un canvi delimitat dins del seu context. L’agent principal comprova i integra el resultat. Aquesta lliçó compara documentació mentre la sessió principal conserva la tasca petita del laboratori.
 
@@ -114,6 +114,6 @@ Decisió: conserva un mapa compartit breu i una importació de Claude.
 
 ## Passos següents
 
-**Continua amb [bucles d’objectius delimitats](/articles/effective-ai-bounded-agent-loops/).** Per a la governança d’equip més enllà d’aquest laboratori, utilitza el [curs d’implementació de col·laboració amb IA](https://simeononsecurity.com/ai-collaboration-course-start/).
+**Continua amb [bucles d’objectius delimitats](/articles/effective-ai-bounded-agent-loops/).** Per a la governança d’equip més enllà d’aquest laboratori, utilitza el [curs d’implementació de col·laboració amb IA](/ai-collaboration-course-start/).
 
-**Navegació del curs:** [Anterior: verificació de sortida](/articles/effective-ai-output-verification/), [Esquema del curs](https://simeononsecurity.com/effective-ai-course-start/).
+**Navegació del curs:** [Anterior: verificació de sortida](/articles/effective-ai-output-verification/), [Esquema del curs](/effective-ai-course-start/).

@@ -12,7 +12,7 @@ coverAlt: "Illustratie van professionals die gedeeld projectwerk beoordelen in e
 coverCaption: ""
 ---
 
-[Terug naar de cursus AI-samenwerking](https://simeononsecurity.com/ai-collaboration-course-start/)
+[Terug naar de cursus AI-samenwerking](/ai-collaboration-course-start/)
 
 **Lever PROP-042 twee keer**, via GitHub-first en via GitHub met Confluence/Jira. Jij draagt bij, afzonderlijke eigenaren beoordelen en geautoriseerde publiceerders passen de wijziging toe. Gebruik geïsoleerde synthetische sandboxes na de eerdere lessen. De capstone toetst de volledige procedure, inclusief afwijzing, herstel en onafhankelijke overdracht, niet de prozakwaliteit van de assistent.
 
@@ -25,7 +25,7 @@ coverCaption: ""
 
 ## Voordat je begint
 
-**Vereisten:** eerdere [cursusmodules](https://simeononsecurity.com/ai-collaboration-course-start/), goedgekeurde sandbox-toegang en afzonderlijke beoordelaars. **Planningsruimte:** acht tot twaalf uur over meerdere sessies, plus onafhankelijke beoordeling. De werkelijke tijd hangt af van accountinstellingen en herstelwerk. **Moeilijkheid:** gevorderd.
+**Vereisten:** eerdere [cursusmodules](/ai-collaboration-course-start/), goedgekeurde sandbox-toegang en afzonderlijke beoordelaars. **Planningsruimte:** acht tot twaalf uur over meerdere sessies, plus onafhankelijke beoordeling. De werkelijke tijd hangt af van accountinstellingen en herstelwerk. **Moeilijkheid:** gevorderd.
 
 **Vereiste artefacten:** charter, kaart, beleid, adapters, baseline, manifest, vastgezet voorstel, eigenaarbeoordelingen, logboek, herstelrecord en overdracht. Ontbrekende plangebonden machtigingen blokkeren de voltooiing. Ze worden geen veronderstelde goedkeuringen.
 
@@ -296,4 +296,4 @@ Beoordelingsdatum: vastgesteld door piloteigenaren
 
 ## Volgende stappen
 
-**Ga terug naar de [cursushub](https://simeononsecurity.com/ai-collaboration-course-start/)** om ontbrekende controles te bekijken. Vergelijk je implementatie met [het frameworkartikel](/articles/one-source-many-tools-ai-collaboration-framework/) voordat je een volgende pilot kiest.
+**Ga terug naar de [cursushub](/ai-collaboration-course-start/)** om ontbrekende controles te bekijken. Vergelijk je implementatie met [het frameworkartikel](/articles/one-source-many-tools-ai-collaboration-framework/) voordat je een volgende pilot kiest.

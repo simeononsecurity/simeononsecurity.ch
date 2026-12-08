@@ -10,7 +10,7 @@ coverAlt: "Profesjonalista w pelerynie superbohatera, stojący przed ekranem kom
 coverCaption: "Specjalista ds. cyberbezpieczeństwa, strażnik bezpieczeństwa cyfrowego, wyposażony w tarczę ochronną przed cyberzagrożeniami."
 ---
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Czy cyberbezpieczeństwo to dobra kariera? Wszystko, co musisz wiedzieć
 

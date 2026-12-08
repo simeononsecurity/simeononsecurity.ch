@@ -60,7 +60,7 @@ coverCaption: 'ARP ਅਤੇ NDP ਦੀ ਤਾਕਤ ਖੋਲ੍ਹੋ: ਭਰ�
 lastmod: 2026-10-08
 ---
 
-#### [ਨੈੱਟਵਰਕ ਪਲੱਸ ਕੋਰਸ ਪੇਜ਼ 'ਤੇ ਵਾਪਸ ਜਾਣ ਲਈ ਇੱਥੇ ਕਲਿੱਕ ਕਰੋ](https://simeononsecurity.com/network-plus-start)
+#### [ਨੈੱਟਵਰਕ ਪਲੱਸ ਕੋਰਸ ਪੇਜ਼ 'ਤੇ ਵਾਪਸ ਜਾਣ ਲਈ ਇੱਥੇ ਕਲਿੱਕ ਕਰੋ](/network-plus-start)
 
 ## ਪਰਿਚਯ
 

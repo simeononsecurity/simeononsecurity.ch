@@ -12,7 +12,7 @@ coverAlt: "Un repository de cod cu vizualizări separate ale agentului în termi
 coverCaption: ""
 ---
 
-[Înapoi la cursul Flux de lucru practic cu AI](https://simeononsecurity.com/effective-ai-course-start/)
+[Înapoi la cursul Flux de lucru practic cu AI](/effective-ai-course-start/)
 
 **Un agent de programare citește fișiere, propune modificări și rulează instrumente într-un spațiu de lucru.** În această lecție vei rezolva o sarcină mică într-un repository. Alege Codex din aplicația desktop ChatGPT sau din CLI, Claude Code CLI ori OpenCode TUI. Apoi examinează modificarea înainte să o accepți.
 
@@ -255,4 +255,4 @@ if __name__ == "__main__":
 
 **Continuă cu [Ferestre de context și predări](/articles/effective-ai-context-window-management/)**. Vei păstra o înregistrare utilă pentru o sesiune nouă.
 
-**Navigarea cursului:** [Anterior: Pachete de sarcini](/articles/effective-ai-task-packets/), [Programa cursului](https://simeononsecurity.com/effective-ai-course-start/).
+**Navigarea cursului:** [Anterior: Pachete de sarcini](/articles/effective-ai-task-packets/), [Programa cursului](/effective-ai-course-start/).

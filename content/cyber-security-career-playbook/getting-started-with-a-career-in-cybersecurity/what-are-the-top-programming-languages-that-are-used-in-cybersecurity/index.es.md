@@ -12,7 +12,7 @@ coverCaption: "Representación simbólica de la conexión vital entre los lengua
 
 **¿Cuáles son los principales lenguajes de programación que utiliza la ciberseguridad?**
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Introducción:
 --------------

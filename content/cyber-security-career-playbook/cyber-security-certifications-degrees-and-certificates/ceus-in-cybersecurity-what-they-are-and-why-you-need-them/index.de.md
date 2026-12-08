@@ -12,7 +12,7 @@ coverCaption: "Verteidigen und erobern Sie die digitale Welt mit kontinuierliche
 
 **Cybersecurity CEUs: Was sind sie und warum brauchen Sie sie**
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Einleitung
 

@@ -12,7 +12,7 @@ coverAlt: "Ilustrație cu profesioniști care revizuiesc munca comună la un pro
 coverCaption: ""
 ---
 
-[Înapoi la cursul de colaborare AI](https://simeononsecurity.com/ai-collaboration-course-start/)
+[Înapoi la cursul de colaborare AI](/ai-collaboration-course-start/)
 
 **Contribuitorii care nu programează respectă aceleași reguli de autoritate și în browser.** Citești sursele GitHub, redactezi cu un instrument de chat aprobat și trimiți un Issue sau o modificare pe o ramură. Responsabilul de mentenanță execută verificările și publică după revizuire. Folosește acest flux după activarea protecției depozitului, astfel încât accesul din browser să nu ocolească regulile agentului de programare.
 

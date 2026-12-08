@@ -12,7 +12,7 @@ coverAlt: "Hoja de trabajo que enumera las herramientas, la memoria almacenada, 
 coverCaption: ""
 ---
 
-[Volver al Curso práctico de flujos de trabajo con IA](https://simeononsecurity.com/effective-ai-course-start/)
+[Volver al Curso práctico de flujos de trabajo con IA](/effective-ai-course-start/)
 
 **Elige un agente especializado según la tarea y los accesos que necesita.** Un agente trabajador que revisa un archivo difiere de un sistema persistente que recibe mensajes, guarda memoria y ejecuta acciones programadas. Esta lección opcional usa OpenClaw y Hermes Agent como ejemplos y después ofrece una hoja de evaluación previa a la instalación.
 
@@ -105,4 +105,4 @@ La tabla describe puntos de revisión, no valores predeterminados de seguridad e
 
 **Continúa con el [proyecto final del flujo de trabajo con IA](/articles/effective-ai-capstone/)**. Para una comparación más amplia de entornos de ejecución, consulta la [guía de entornos para agentes](/articles/best-ai-agent-harnesses/).
 
-**Navegación del curso:** [Anterior: Ciclos acotados](/articles/effective-ai-bounded-agent-loops/), [Índice del curso](https://simeononsecurity.com/effective-ai-course-start/).
+**Navegación del curso:** [Anterior: Ciclos acotados](/articles/effective-ai-bounded-agent-loops/), [Índice del curso](/effective-ai-course-start/).

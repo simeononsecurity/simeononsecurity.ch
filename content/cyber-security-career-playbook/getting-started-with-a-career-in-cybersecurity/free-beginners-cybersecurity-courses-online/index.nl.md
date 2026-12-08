@@ -12,7 +12,7 @@ coverCaption: "Ontgrendel je cyberbeveiligingspotentieel met gratis beginnerscur
 
 **Gratis online cursussen voor beginners in cyberbeveiliging**
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Inleiding:
 Cyberbeveiliging is een cruciaal vakgebied in het huidige digitale tijdperk, en voor beginners kan het een uitdaging zijn om de juiste bronnen te vinden om aan de slag te gaan. Gelukkig zijn er verschillende gratis online platforms en cursussen beschikbaar die uitstekende mogelijkheden bieden voor beginners om de grondbeginselen van cyberbeveiliging te leren. In dit artikel verkennen we enkele van de beste platforms en cursussen die gratis cyberbeveiligingstrainingen voor beginners bieden.

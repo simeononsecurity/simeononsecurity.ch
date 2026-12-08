@@ -12,7 +12,7 @@ coverAlt: "Клиент ИИ подключен к серверу докумен
 coverCaption: ""
 ---
 
-[Вернуться к курсу «Практический рабочий процесс с ИИ»](https://simeononsecurity.com/effective-ai-course-start/)
+[Вернуться к курсу «Практический рабочий процесс с ИИ»](/effective-ai-course-start/)
 
 **Используйте MCP-сервер, когда задаче нужен повторно используемый инструмент или актуальная информация за пределами проекта.** Model Context Protocol, или MCP, описывает обмен сведениями об инструментах, ресурсах и промптах между клиентом и сервером. Запись сервера сама по себе не доказывает, что инструмент работает. В этом уроке проверяется подключение к документации только для чтения.
 
@@ -112,4 +112,4 @@ codex mcp list
 
 **Продолжите уроком [Проверка результатов ИИ](/articles/effective-ai-output-verification/).** Дополнительные расширения описаны в [руководстве по плагинам Claude Code и инструментам MCP](/articles/claude-code-plugins-skills-mcp-tools/).
 
-**Навигация по курсу:** [Предыдущий урок: Управление контекстом](/articles/effective-ai-context-window-management/), [План курса](https://simeononsecurity.com/effective-ai-course-start/).
+**Навигация по курсу:** [Предыдущий урок: Управление контекстом](/articles/effective-ai-context-window-management/), [План курса](/effective-ai-course-start/).

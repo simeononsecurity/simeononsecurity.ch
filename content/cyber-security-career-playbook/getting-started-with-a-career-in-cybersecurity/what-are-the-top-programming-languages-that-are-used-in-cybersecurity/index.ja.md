@@ -12,7 +12,7 @@ coverCaption: "プログラミング言語とサイバーセキュリティの�
 
 **サイバーセキュリティが使用するプログラミング言語のトップは何ですか？
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## はじめに
 --------------

@@ -12,7 +12,7 @@ coverAlt: "एक व्यक्ति कुछ स्रोत फ़ाइ�
 coverCaption: ""
 ---
 
-[व्यावहारिक AI कार्यप्रवाह पाठ्यक्रम पर लौटें](https://simeononsecurity.com/effective-ai-course-start/)
+[व्यावहारिक AI कार्यप्रवाह पाठ्यक्रम पर लौटें](/effective-ai-course-start/)
 
 **AI को ऐसे सहायक की तरह इस्तेमाल करें जिसके परिणाम की जाँच जरूरी है।** पहले स्पष्ट परिणाम तय करें, केवल उपयोगी सामग्री दें और उत्तर की तुलना स्रोत से करें। यह पाठ चैट, शोध और कोड के कामों के लिए कार्यप्रवाह बताता है।
 
@@ -132,4 +132,4 @@ coverCaption: ""
 
 **[ChatGPT और Claude प्रोजेक्ट](/articles/effective-ai-chat-projects/) जारी रखें,** ताकि संबंधित निर्देश और फ़ाइलें साथ रहें।
 
-**पाठ्यक्रम नेविगेशन:** [पिछला: पाठ्यक्रम सेटअप](/articles/effective-ai-course-setup/), [पाठ्यक्रम रूपरेखा](https://simeononsecurity.com/effective-ai-course-start/).
+**पाठ्यक्रम नेविगेशन:** [पिछला: पाठ्यक्रम सेटअप](/articles/effective-ai-course-setup/), [पाठ्यक्रम रूपरेखा](/effective-ai-course-start/).

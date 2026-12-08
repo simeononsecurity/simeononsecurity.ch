@@ -11,7 +11,7 @@ coverAlt: "Illustration symbolique de nœuds interconnectés formant un réseau.
 coverCaption: "Libérer la puissance des fondamentaux de la mise en réseau."
 ---
 
-#### [Click Here to Return To the Network Plus Course Page](https://simeononsecurity.com/network-plus-start)
+#### [Click Here to Return To the Network Plus Course Page](/network-plus-start)
 
 Les principes fondamentaux de la mise en réseau jouent un rôle crucial dans le monde interconnecté d'aujourd'hui. Qu'il s'agisse de naviguer sur Internet, d'envoyer des courriers électroniques ou de diffuser des vidéos, toutes ces activités reposent sur une infrastructure réseau solide. Dans cet article, nous allons donner un aperçu des **fondamentaux des réseaux**, en commençant par le **modèle OSI** et les concepts d'**encapsulation**. Nous explorerons également les différentes **topologies de réseau** et leurs caractéristiques.
 

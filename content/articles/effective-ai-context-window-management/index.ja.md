@@ -12,7 +12,7 @@ coverAlt: "選択したプロジェクトファイルの横にある簡潔な引
 coverCaption: ""
 ---
 
-[実践AIワークフローコースに戻る](https://simeononsecurity.com/effective-ai-course-start/)
+[実践AIワークフローコースに戻る](/effective-ai-course-start/)
 
 **コンテキストウィンドウは、モデルが現在のターンで処理するテキストやその他の情報です。**プロンプト、指示、ツール定義、ファイルの抜粋、ツール出力、会話履歴が領域を使います。このレッスンでは、次のタスクに集中し、信頼できる引き継ぎを残す方法を説明します。
 
@@ -111,4 +111,4 @@ coverCaption: ""
 
 **[MCPサーバーの設定](/articles/effective-ai-mcp-server-setup/)に進みます。**読み取り専用の外部ツールを追加し、出力範囲を限定します。
 
-**コースナビゲーション：**[前へ：最初のコーディングタスク](/articles/effective-ai-coding-agent-first-task/)、[コース概要](https://simeononsecurity.com/effective-ai-course-start/)。
+**コースナビゲーション：**[前へ：最初のコーディングタスク](/articles/effective-ai-coding-agent-first-task/)、[コース概要](/effective-ai-course-start/)。

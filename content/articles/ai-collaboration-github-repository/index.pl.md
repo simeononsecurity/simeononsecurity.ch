@@ -11,7 +11,7 @@ cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.w
 coverAlt: "Ilustracja przedstawiająca specjalistów wspólnie przeglądających pracę projektową w środowisku cyberbezpieczeństwa"
 coverCaption: ""
 ---
-[Powrót do kursu współpracy AI](https://simeononsecurity.com/ai-collaboration-course-start/)
+[Powrót do kursu współpracy AI](/ai-collaboration-course-start/)
 
 **Po zatwierdzeniu karty projektu opiekun tworzy granicę publikacji opartą na GitHubie.** Wymagania, konfiguracja, polityka i runbook znajdują się w jednym tymczasowym repozytorium. Współpracownicy proponują zmiany przez Issues i pull requesty. Ustalasz, gdzie znajdują się zatwierdzone fakty, i blokujesz nieprzejrzane zmiany przed podłączeniem agentów.
 

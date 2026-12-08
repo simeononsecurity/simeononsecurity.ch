@@ -12,7 +12,7 @@ coverAlt: "وكيل رئيسي يوزع مهام بحث ومراجعة اختب�
 coverCaption: ""
 ---
 
-[العودة إلى دورة سير العمل العملي للذكاء الاصطناعي](https://simeononsecurity.com/effective-ai-course-start/)
+[العودة إلى دورة سير العمل العملي للذكاء الاصطناعي](/effective-ai-course-start/)
 
 **فوّض المهمة عندما يستحق سؤال مستقل جلسة منفصلة.** يفحص الوكيل المصادر، أو يراجع الاختبارات، أو يعدّ تغييراً محدوداً ضمن سياقه الخاص. يتحقق الوكيل الرئيسي من النتيجة ويدمجها. يستخدم هذا الدرس مقارنةً للوثائق بينما تحتفظ جلستك الرئيسية بمهمة المختبر الصغيرة.
 
@@ -114,6 +114,6 @@ CLAUDE.md مع استيراد @AGENTS.md للحفاظ على خريطة مشتر
 
 ## الخطوات التالية
 
-**تابع إلى [حلقات الأهداف المحدودة](/articles/effective-ai-bounded-agent-loops/).** ولحوكمة الفرق خارج هذا المختبر الصغير، استخدم [دورة تنفيذ تعاون الذكاء الاصطناعي](https://simeononsecurity.com/ai-collaboration-course-start/).
+**تابع إلى [حلقات الأهداف المحدودة](/articles/effective-ai-bounded-agent-loops/).** ولحوكمة الفرق خارج هذا المختبر الصغير، استخدم [دورة تنفيذ تعاون الذكاء الاصطناعي](/ai-collaboration-course-start/).
 
-**تنقل الدورة:** [السابق: التحقق من المخرجات](/articles/effective-ai-output-verification/)، [مخطط الدورة](https://simeononsecurity.com/effective-ai-course-start/).
+**تنقل الدورة:** [السابق: التحقق من المخرجات](/articles/effective-ai-output-verification/)، [مخطط الدورة](/effective-ai-course-start/).

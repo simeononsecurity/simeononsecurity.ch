@@ -12,7 +12,7 @@ coverAlt: "Fișă cu instrumentele agentului, memoria stocată, declanșatoarele
 coverCaption: ""
 ---
 
-[Revino la cursul practic despre fluxuri de lucru cu IA](https://simeononsecurity.com/effective-ai-course-start/)
+[Revino la cursul practic despre fluxuri de lucru cu IA](/effective-ai-course-start/)
 
 **Alege un agent specializat în funcție de sarcină și de accesul necesar.** Un agent de lucru care verifică un fișier diferă de un sistem persistent care primește mesaje, păstrează memorie și execută acțiuni programate. Această lecție opțională folosește OpenClaw și Hermes Agent ca exemple, apoi oferă o fișă de evaluare înainte de instalare.
 
@@ -105,4 +105,4 @@ Tabelul descrie puncte de verificare, nu valori implicite de securitate echivale
 
 **Continuă cu [proiectul final al fluxului de lucru cu IA](/articles/effective-ai-capstone/)**. Pentru o comparație mai amplă a mediilor de execuție, consultă [ghidul mediilor pentru agenți](/articles/best-ai-agent-harnesses/).
 
-**Navigarea cursului:** [Anterior: Bucle limitate](/articles/effective-ai-bounded-agent-loops/), [Planul cursului](https://simeononsecurity.com/effective-ai-course-start/).
+**Navigarea cursului:** [Anterior: Bucle limitate](/articles/effective-ai-bounded-agent-loops/), [Planul cursului](/effective-ai-course-start/).

@@ -11,7 +11,7 @@ coverAlt: "Иллюстрация, изображающая сетевого и�
 coverCaption: "Раскройте свои навыки поиска и устранения неисправностей в сети"
 ---
 
-#### [Click Here to Return To the Network Plus Course Page](https://simeononsecurity.com/network-plus-start)
+#### [Click Here to Return To the Network Plus Course Page](/network-plus-start)
 
 ## Введение
 

@@ -14,7 +14,7 @@ coverCaption: ""
 
 Cyberbeveiliging is als een superheld die onze digitale wereld beschermt tegen slechteriken die onze informatie willen stelen of beschadigen. Het houdt onze persoonlijke gegevens, zoals berichten, foto's en geld, veilig voor de slechteriken. Net zoals je de deur van je slaapkamer op slot moet doen om je speelgoed en schatten veilig te houden, moeten we speciale computervaardigheden en technieken gebruiken om onze digitale dingen veilig te houden van de slechteriken op het internet.
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Waarom is cyberbeveiliging belangrijk?
 

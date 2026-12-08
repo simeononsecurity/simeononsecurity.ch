@@ -143,4 +143,4 @@ ______
 - [第三篇：边缘节点的连接与数据安全](/articles/field-deployable-connectivity-and-data-security-for-edge-nodes/)
 - [第四篇：超越迷你数据中心的现场 IT 小贴士](/articles/field-it-tidbits-beyond-the-mini-datacenter/)（本文）
 
-如果下一步要构建移动 pfSense 防火墙，[使用 HP t740 的经济型 10g pfSense 构建方案](https://simeononsecurity.com/guides/budget-friendly-10g-pfsense-build-hp-t740/)是经过测试的具体起点。若要为工作台或现场工具包选择通用家庭实验室硬件，请参阅[最佳家庭实验室硬件](/articles/ultimate-tech-homelab-guide/)。
+如果下一步要构建移动 pfSense 防火墙，[使用 HP t740 的经济型 10g pfSense 构建方案](/guides/budget-friendly-10g-pfsense-build-hp-t740/)是经过测试的具体起点。若要为工作台或现场工具包选择通用家庭实验室硬件，请参阅[最佳家庭实验室硬件](/articles/ultimate-tech-homelab-guide/)。

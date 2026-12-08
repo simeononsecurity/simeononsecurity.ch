@@ -12,7 +12,7 @@ coverAlt: "読み取り専用のドキュメントサーバーに接続するAI�
 coverCaption: ""
 ---
 
-[実践的なAIワークフローコースに戻る](https://simeononsecurity.com/effective-ai-course-start/)
+[実践的なAIワークフローコースに戻る](/effective-ai-course-start/)
 
 **プロジェクト外の最新情報や繰り返し使えるツールが必要なタスクでは、MCPサーバーを使います。** Model Context Protocol（MCP）は、クライアントとサーバーがツール、リソース、プロンプトの情報を交換する方法を定めます。サーバー設定が存在するだけでは、ツールが動く証拠になりません。このレッスンでは読み取り専用のドキュメント接続を検証します。
 
@@ -112,4 +112,4 @@ codex mcp list
 
 **[AI出力の検証](/articles/effective-ai-output-verification/)に進みます。**広範な拡張については、[Claude CodeのプラグインとMCPツールに関するサイトガイド](/articles/claude-code-plugins-skills-mcp-tools/)を参照してください。
 
-**コースの移動：**[前へ：コンテキスト管理](/articles/effective-ai-context-window-management/)、[コース概要](https://simeononsecurity.com/effective-ai-course-start/)。
+**コースの移動：**[前へ：コンテキスト管理](/articles/effective-ai-context-window-management/)、[コース概要](/effective-ai-course-start/)。

@@ -12,7 +12,7 @@ coverCaption: "あなたの未来を守る：サイバーセキュリティの�
 
 **サイバーセキュリティの仕事とキャリアに必要なソフトスキル**」。
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## はじめに
 

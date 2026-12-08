@@ -11,7 +11,7 @@ coverAlt: "Ilustración de dibujos animados que representa un escudo que protege
 coverCaption: "Proteja su red: Defiéndase contra las ciberamenazas con políticas eficaces"
 ---
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Políticas y procedimientos de ciberseguridad: Cómo elaborar una
 

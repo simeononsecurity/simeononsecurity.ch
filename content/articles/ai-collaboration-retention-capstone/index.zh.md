@@ -12,7 +12,7 @@ coverAlt: "专业人士在网络安全工作环境中共同审查项目工作内
 coverCaption: ""
 ---
 
-[返回 AI 协作课程](https://simeononsecurity.com/ai-collaboration-course-start/)
+[返回 AI 协作课程](/ai-collaboration-course-start/)
 
 **通过两种方式交付 PROP-042**：使用以 GitHub 为先的流程，以及使用 GitHub 配合 Confluence/Jira 的流程。你负责提交，独立负责人负责审查，获授权的发布者负责应用变更。完成前置课程后，请在隔离的合成数据沙箱中操作。本综合实践会检验完整流程，包括拒绝、恢复和独立交接，而不只是助手生成文本的质量。
 
@@ -25,7 +25,7 @@ coverCaption: ""
 
 ## 开始之前
 
-**先决条件：**完成前置[课程模块](https://simeononsecurity.com/ai-collaboration-course-start/)，获得已批准的沙箱访问权限，并安排不同的审查者。**计划用时：**分多次完成，预计八至十二小时，另加独立审查时间。实际用时取决于账户设置和修复工作。**难度：**高级。
+**先决条件：**完成前置[课程模块](/ai-collaboration-course-start/)，获得已批准的沙箱访问权限，并安排不同的审查者。**计划用时：**分多次完成，预计八至十二小时，另加独立审查时间。实际用时取决于账户设置和修复工作。**难度：**高级。
 
 **所需产物：**章程、映射、策略、适配器、基线、清单、固定提案、负责人审查、台账、恢复记录和交接记录。若缺少计划所需的权限，应阻止完成，不得假定检查已通过。
 
@@ -296,4 +296,4 @@ GitHub config.json 将 retention_days 从 7 改为 30。RUN-04 v3 记为 30 天�
 
 ## 下一步
 
-**返回[课程主页](https://simeononsecurity.com/ai-collaboration-course-start/)**查看缺少的控制措施。在选择另一个试点前，请将你的实施与[框架文章](/articles/one-source-many-tools-ai-collaboration-framework/)进行比较。
+**返回[课程主页](/ai-collaboration-course-start/)**查看缺少的控制措施。在选择另一个试点前，请将你的实施与[框架文章](/articles/one-source-many-tools-ai-collaboration-framework/)进行比较。

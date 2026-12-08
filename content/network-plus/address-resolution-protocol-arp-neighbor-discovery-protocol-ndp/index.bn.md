@@ -60,7 +60,7 @@ coverCaption: 'ARP এবং NDP এর শক্তি উন্মোচন �
 lastmod: 2026-10-08
 ---
 
-#### [নেটওয়ার্ক প্লাস কোর্স পৃষ্ঠায় ফিরে যেতে এখানে ক্লিক করুন](https://simeononsecurity.com/network-plus-start)
+#### [নেটওয়ার্ক প্লাস কোর্স পৃষ্ঠায় ফিরে যেতে এখানে ক্লিক করুন](/network-plus-start)
 
 ## পরিচিতি
 

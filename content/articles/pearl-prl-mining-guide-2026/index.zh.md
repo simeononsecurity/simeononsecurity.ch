@@ -498,7 +498,7 @@ grep -aE 'Hashrate|accepted|Pool:' /var/log/pearl-miner.log | tail -20
 | **[高效使用多 GPU 挖 Spacemesh](/other/efficient-spacemesh-mining-multiple-gpus-guide/)** | 另一种有用工作量区块链的多 GPU 调优和功耗管理 |
 | **[搭建有利可图的低功耗被动收入设备](/other/creating-profitable-low-powered-crypto-miners/)** | 购买前根据电费确定挖矿设备规格 |
 | **[2026 年本地 AI：27B 模型击败 Sonnet 4.6](/articles/local-ai-2026-build-your-rig-now/)** | 同一批 GPU 用于本地推理而非挖矿时能做什么 |
-| **[在 Android 上挖 Verus：手机挖矿入门指南](https://simeononsecurity.com/other/mine-verus-on-android-guide/)** | 使用已有设备进行 CPU 挖矿 |
+| **[在 Android 上挖 Verus：手机挖矿入门指南](/other/mine-verus-on-android-guide/)** | 使用已有设备进行 CPU 挖矿 |
 
 ## 参考资料
 

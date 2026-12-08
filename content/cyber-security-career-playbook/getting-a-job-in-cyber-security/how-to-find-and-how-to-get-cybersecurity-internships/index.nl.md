@@ -10,7 +10,7 @@ coverAlt: "Een cartoonachtige afbeelding van een student met een superheldencape
 coverCaption: "Ontsluit je toekomst in cyberbeveiliging met waardevolle stages!"
 ---
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Cyberbeveiligingsstages: Waar en hoe vind je ze?
 

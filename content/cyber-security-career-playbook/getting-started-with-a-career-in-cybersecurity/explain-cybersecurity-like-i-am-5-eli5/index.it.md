@@ -14,7 +14,7 @@ coverCaption: ""
 
 La sicurezza informatica è come un supereroe che protegge il nostro mondo digitale dai malintenzionati che vogliono rubare o danneggiare le nostre informazioni. Mette i nostri dati personali, come messaggi, foto e denaro, al sicuro dai malintenzionati. Proprio come si deve chiudere a chiave la porta della propria camera da letto per tenere al sicuro i propri giocattoli e tesori, dobbiamo usare abilità e tecniche informatiche speciali per tenere al sicuro i nostri oggetti digitali dai malintenzionati su Internet.
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Perché la sicurezza informatica è importante?
 

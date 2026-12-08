@@ -10,7 +10,7 @@ coverAlt: "Ein Bild im Cartoon-Stil, das einen Studenten zeigt, der einen Superh
 coverCaption: "Erschließen Sie sich Ihre Zukunft in der Cybersicherheit mit wertvollen Praktika!"
 ---
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Praktika im Bereich Cybersicherheit: Wo man sie findet und wie man sie bekommt
 

@@ -10,7 +10,7 @@ coverAlt: "Illustration d'un bouclier avec une loupe symbolisant la cybersécuri
 coverCaption: "Défendre et découvrir : Se donner les moyens d'acquérir des connaissances dans le domaine de la cybersécurité."
 ---
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Comment s'informer sur les derniers CVE et acteurs de la menace ?
 

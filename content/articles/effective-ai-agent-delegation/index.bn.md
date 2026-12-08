@@ -12,7 +12,7 @@ coverAlt: "একটি প্রধান এজেন্ট পৃথক গ�
 coverCaption: ""
 ---
 
-[ব্যবহারিক AI কর্মপ্রবাহ কোর্সে ফিরুন](https://simeononsecurity.com/effective-ai-course-start/)
+[ব্যবহারিক AI কর্মপ্রবাহ কোর্সে ফিরুন](/effective-ai-course-start/)
 
 **স্বতন্ত্র কোনো প্রশ্নের জন্য আলাদা সেশন দেওয়ার মতো কাজ থাকলে সেটি অর্পণ করুন।** একজন কর্মী এজেন্ট নিজের প্রসঙ্গে উৎস পরীক্ষা করে, পরীক্ষা পর্যালোচনা করে, অথবা সীমিত পরিবর্তনের খসড়া তৈরি করে। প্রধান এজেন্ট ফল যাচাই করে এবং একীভূত করে। এই পাঠে ডকুমেন্টেশন তুলনা করা হবে, আর আপনার প্রধান সেশনে ছোট ল্যাবের কাজটি থাকবে।
 
@@ -114,6 +114,6 @@ coverCaption: ""
 
 ## পরবর্তী ধাপ
 
-**[সীমাবদ্ধ লক্ষ্য-চক্র](/articles/effective-ai-bounded-agent-loops/) চালিয়ে যান।** এই ছোট ল্যাবের বাইরে দলের শাসনব্যবস্থার জন্য [AI সহযোগিতা বাস্তবায়ন কোর্স](https://simeononsecurity.com/ai-collaboration-course-start/) দেখুন।
+**[সীমাবদ্ধ লক্ষ্য-চক্র](/articles/effective-ai-bounded-agent-loops/) চালিয়ে যান।** এই ছোট ল্যাবের বাইরে দলের শাসনব্যবস্থার জন্য [AI সহযোগিতা বাস্তবায়ন কোর্স](/ai-collaboration-course-start/) দেখুন।
 
-**কোর্স নেভিগেশন:** [আগের পাঠ: আউটপুট যাচাই](/articles/effective-ai-output-verification/), [কোর্সের রূপরেখা](https://simeononsecurity.com/effective-ai-course-start/).
+**কোর্স নেভিগেশন:** [আগের পাঠ: আউটপুট যাচাই](/articles/effective-ai-output-verification/), [কোর্সের রূপরেখা](/effective-ai-course-start/).

@@ -80,7 +80,7 @@ La majoria de cobertures tracten les targetes virtuals com una eina general de p
 
 **El CVV és el que demostra que algú va tenir físicament la targeta** quan es va emetre. No s’emmagatzema a la banda magnètica, que és precisament per què un dispositiu que copia la banda mai no l’obté.
 
-*Inspecciona tot això tu mateix amb el **[Decodificador i Codificador de Banda Magnètica](https://simeononsecurity.com/magnetic-stripe-decoder/)**, que analitza la Pista 1 i la Pista 2, decodifica els dígits del codi de servei i torna a codificar el resultat. Funciona completament al navegador, cosa important perquè aquest és el contingut complet d’una targeta de pagament.*
+*Inspecciona tot això tu mateix amb el **[Decodificador i Codificador de Banda Magnètica](/magnetic-stripe-decoder/)**, que analitza la Pista 1 i la Pista 2, decodifica els dígits del codi de servei i torna a codificar el resultat. Funciona completament al navegador, cosa important perquè aquest és el contingut complet d’una targeta de pagament.*
 
 {{< figure src="payment-card-data-anatomy-pan-cvv-tracks.webp" alt="Diagrama que mostra els elements d’una targeta de pagament incloent el número principal de compte, data de caducitat, CVV, i les tres pistes de la banda magnètica amb què conté cadascuna" >}}
 
@@ -102,7 +102,7 @@ Dos fets estan posant fi a això:
 | **Europa** | Les bandes van començar a desaparèixer de les targetes Mastercard el 2024 |
 | **Estats Units** | Els bancs deixaran d’emetre-les a partir del 2027 |
 
-*La banda va ser substituïda per la xip i el pagament sense contacte perquè copiar-la no requereix cap habilitat més que tenir un lector. La nostra **[eina de banda magnètica](https://simeononsecurity.com/magnetic-stripe-decoder/)** mostra quina poca dada cal per reconstruir una pista funcional.*
+*La banda va ser substituïda per la xip i el pagament sense contacte perquè copiar-la no requereix cap habilitat més que tenir un lector. La nostra **[eina de banda magnètica](/magnetic-stripe-decoder/)** mostra quina poca dada cal per reconstruir una pista funcional.*
 
 {{< figure src="magnetic-stripe-track-layout-track1-track2.webp" alt="Diagrama d’una banda magnètica que mostra la posició física de les pistes u, dos i tres, amb la disposició dels camps de cada pista incloent sentinelles, PAN, nom, caducitat i codi de servei" >}}
 
@@ -220,7 +220,7 @@ L'opció del decodificador **Incloure LRC calculat** afegeix el caràcter LRC im
 
 **Utilitza el decodificador per escriure cadenes de prova, no targetes de pagament reals.** L'eina accepta camps, reconstrueix la Pista 1 i la Pista 2, afegeix sentinelles opcionals i calcula el LRC. Funciona localment al navegador.
 
-1. Obriu el **[Decodificador i Codificador de Banda Magnètica](https://simeononsecurity.com/magnetic-stripe-decoder/)**.
+1. Obriu el **[Decodificador i Codificador de Banda Magnètica](/magnetic-stripe-decoder/)**.
 2. Seleccioneu **Carregar Targeta de Prova**. Això omple l'eina amb el PAN sintètic `4111111111111111`, el nom `TEST/USER`, la data de caducitat `2912`, el codi de servei `201` i dades discrecionals de prova.
 3. Activeu **Incloure sentinelles d'inici i final** per mostrar els límits físics del registre.
 4. Activeu **Incloure LRC calculat** per afegir el caràcter de verificació calculat.
@@ -326,7 +326,7 @@ Dos detalls operatius que val la pena conèixer:
 
 **Establiu tant un límit per transacció com un límit mensual en qualsevol targeta vinculada a una subscripció.** Un comerciant que augmenta el preu silenciosament arriba al límit en lloc del vostre saldo, i ho noteu per un càrrec fallit en lloc d'una línia que falta a l'extracte.
 
-*El nostre **[Mòdul de Seguretat Financera Personal](https://simeononsecurity.com/personal-security-course/personal-finance/)** situa això al costat de les congelacions de crèdit i la tokenització de targetes com els tres controls que limiten què pot accedir un comerciant compromès.*
+*El nostre **[Mòdul de Seguretat Financera Personal](/personal-security-course/personal-finance/)** situa això al costat de les congelacions de crèdit i la tokenització de targetes com els tres controls que limiten què pot accedir un comerciant compromès.*
 
 ## Càrrecs recurrents i autoritzacions
 
@@ -400,7 +400,7 @@ Val la pena esmentar dues certificacions perquè són verificables de manera ind
 
 *La raó pràctica per comprovar el banc emissor és la verificació. Qualsevol pot afirmar que gestiona un programa de targetes, i el nom de l’emissor a la targeta és el que confirmes amb el banc indicat en la documentació.*
 
-Inspecciona el sistema i el banc pel prefix PAN amb el **[Descodificador de banda magnètica](https://simeononsecurity.com/magnetic-stripe-decoder/)**, que informa del rang principal del sistema i valida el dígit de control Luhn.
+Inspecciona el sistema i el banc pel prefix PAN amb el **[Descodificador de banda magnètica](/magnetic-stripe-decoder/)**, que informa del rang principal del sistema i valida el dígit de control Luhn.
 
 ## Recuperació del compte i dependència del proveïdor
 
@@ -462,12 +462,12 @@ Revisa el compte de finançament, els mètodes de recuperació del compte, les a
 
 ## Passos Següents
 
-1. **Inspeccioneu les dades de la pista de la vostra pròpia targeta** i vegeu exactament què conté una banda magnètica: **[Decodificador i codificador de banda magnètica](https://simeononsecurity.com/magnetic-stripe-decoder/)**
-2. **Congeleu el vostre crèdit** si encara no ho heu fet, que és el control més fort contra el frau en comptes nous: **[Seguretat financera personal](https://simeononsecurity.com/personal-security-course/personal-finance/)**
+1. **Inspeccioneu les dades de la pista de la vostra pròpia targeta** i vegeu exactament què conté una banda magnètica: **[Decodificador i codificador de banda magnètica](/magnetic-stripe-decoder/)**
+2. **Congeleu el vostre crèdit** si encara no ho heu fet, que és el control més fort contra el frau en comptes nous: **[Seguretat financera personal](/personal-security-course/personal-finance/)**
 3. **Apliqueu la disciplina de classificació per nivells** per decidir quant esforç mereix segons la vostra situació: **[Llista de control prioritzada de seguretat personal](/articles/personal-security-checklist-prioritized-2026/)**
 4. **Reviseu els plans i termes actuals de Privacy.com** abans de subscriure-us: **[Privacy.com](https://www.privacy.com/virtual-card)**
 5. **Comproveu si les vostres dades ja apareixen en una filtració** abans de suposar que no us afecta: **[Have I Been Pwned](https://haveibeenpwned.com)**
-6. **Llegiu la llista de control de seguretat de pagaments** per a la contraparte organitzativa: **[Llista de control de resposta a incidents](https://simeononsecurity.com/checklists/incident-response-checklist/)**
+6. **Llegiu la llista de control de seguretat de pagaments** per a la contraparte organitzativa: **[Llista de control de resposta a incidents](/checklists/incident-response-checklist/)**
 
 ## Referències
 

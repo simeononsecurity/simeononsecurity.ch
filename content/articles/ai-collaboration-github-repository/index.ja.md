@@ -12,7 +12,7 @@ coverAlt: "サイバーセキュリティの作業環境で共有プロジェク
 coverCaption: ""
 ---
 
-[AI コラボレーション講座に戻る](https://simeononsecurity.com/ai-collaboration-course-start/)
+[AI コラボレーション講座に戻る](/ai-collaboration-course-start/)
 
 **メンテナーはチャーター承認後に GitHub 中心の公開境界を構築します。** 要件、設定、ポリシー、ランブックを一つの使い捨てリポジトリに置きます。コントリビューターは Issue とプルリクエストで提案します。承認済みの事実を置く場所を定め、エージェントを接続する前に未レビューの変更をブロックします。
 

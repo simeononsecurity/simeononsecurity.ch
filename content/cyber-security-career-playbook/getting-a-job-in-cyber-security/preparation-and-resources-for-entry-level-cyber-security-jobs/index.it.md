@@ -10,7 +10,7 @@ coverAlt: "Illustrazione a fumetti di una persona che indossa un mantello da sup
 coverCaption: "Liberate il vostro potenziale nella cybersecurity e diventate un cyber defender."
 ---
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 **Lavoro di cybersecurity di livello iniziale: Preparazione e risorse**
 

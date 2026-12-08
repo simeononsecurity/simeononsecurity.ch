@@ -11,7 +11,7 @@ coverAlt: "さまざまなワイヤレス・ネットワーク機器と信号を
 coverCaption: "ワイヤレスネットワークの力を解き放つ"
 ---
 
-#### [Click Here to Return To the Network Plus Course Page](https://simeononsecurity.com/network-plus-start)
+#### [Click Here to Return To the Network Plus Course Page](/network-plus-start)
 
 ワイヤレスネットワークは、シームレスな通信とインターネットアクセスを可能にし、相互接続された世界で重要な役割を果たしています。CompTIA Network+認定試験**の一環として、さまざまなワイヤレス規格や技術を理解することは不可欠です。この記事では、ワイヤレスネットワークで一般的に使用されている**802.11規格**、周波数、範囲、チャネルボンディング、アンテナタイプ、暗号化規格、SSID設定について説明します。
 

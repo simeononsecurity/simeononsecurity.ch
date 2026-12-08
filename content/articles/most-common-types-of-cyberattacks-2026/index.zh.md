@@ -277,8 +277,8 @@ ______
 从一个类别和一个练习开始。完成并记录第一个练习后，再加入第二个类别。目标是深入开展一次调查，而不是列出一份工具清单。
 
 - **[Microsoft SOC Home Lab 指南](/articles/microsoft-soc-home-lab-2026/)** 为这些练习搭建环境。
-- **[搭建家庭 IT 实验室](https://simeononsecurity.com/it-career-playbook/getting-started-in-it/building-an-it-home-lab/)** 介绍安全实验室所需的底层基础设施。
-- **[IT 简历写作建议](https://simeononsecurity.com/it-career-playbook/getting-a-job-in-it/it-resume-writing-tips/)** 展示如何把有记录的实验室作为实践经验写进简历。
+- **[搭建家庭 IT 实验室](/it-career-playbook/getting-started-in-it/building-an-it-home-lab/)** 介绍安全实验室所需的底层基础设施。
+- **[IT 简历写作建议](/it-career-playbook/getting-a-job-in-it/it-resume-writing-tips/)** 展示如何把有记录的实验室作为实践经验写进简历。
 - **[五大网络攻击途径及其缓解措施](/articles/the-top-five-cyber-attack-vectors-and-mitigations/)** 将范围缩小到最常见的攻击途径。
 
 **参考资料：** 攻击类别及其子类型参考了 Kurt Baker 撰写的 [CrowdStrike 常见网络攻击概述](https://www.crowdstrike.com/en-us/cybersecurity-101/cyberattacks/common-cyberattacks/)。产品和参考链接指向 Microsoft 文档。

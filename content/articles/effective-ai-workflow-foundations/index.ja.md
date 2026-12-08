@@ -12,7 +12,7 @@ coverAlt: "少数のソースファイルとテスト結果の横で、AIの作�
 coverCaption: ""
 ---
 
-[実践的なAIワークフローコースに戻る](https://simeononsecurity.com/effective-ai-course-start/)
+[実践的なAIワークフローコースに戻る](/effective-ai-course-start/)
 
 **AIは、出力を確認する必要がある作業者として使います**。最初に必要な成果を明確にし、関係する資料だけを渡して、回答を情報源と照合します。このレッスンでは、チャット、調査、コード作業の流れを学びます。
 
@@ -132,4 +132,4 @@ coverCaption: ""
 
 **[ChatGPTとClaudeのプロジェクト](/articles/effective-ai-chat-projects/)に進み**、関連する指示とファイルをまとめて管理します。
 
-**コースナビゲーション：**[前へ：コースの設定](/articles/effective-ai-course-setup/)、[コース概要](https://simeononsecurity.com/effective-ai-course-start/)。
+**コースナビゲーション：**[前へ：コースの設定](/articles/effective-ai-course-setup/)、[コース概要](/effective-ai-course-start/)。

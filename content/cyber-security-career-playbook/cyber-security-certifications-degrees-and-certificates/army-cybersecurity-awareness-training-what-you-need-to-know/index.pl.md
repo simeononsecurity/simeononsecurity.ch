@@ -12,7 +12,7 @@ coverCaption: "Ochrona cyfrowej twierdzy: Wzmocnienie obrony cyberbezpieczeństw
 
 **Szkolenie świadomości cyberbezpieczeństwa w armii: Co musisz wiedzieć**
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Wprowadzenie:
 

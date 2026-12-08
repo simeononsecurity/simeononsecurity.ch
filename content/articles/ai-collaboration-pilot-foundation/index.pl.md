@@ -12,7 +12,7 @@ coverAlt: "Ilustracja przedstawiająca specjalistów przeglądających wspólną
 coverCaption: ""
 ---
 
-[Wróć do kursu współpracy z AI](https://simeononsecurity.com/ai-collaboration-course-start/)
+[Wróć do kursu współpracy z AI](/ai-collaboration-course-start/)
 
 **Zacznij od zatwierdzonej karty pilota**, a nie od instalacji konektora. Razem z właścicielem produktu, właścicielem operacji i opiekunem repozytorium ustanawiasz jedną fikcyjną usługę eksportu. Zrób to przed każdym torem implementacji, w jednorazowym repozytorium i roboczym sandboxie. Celem jest oddzielenie zatwierdzonych wymagań od sugestii i zaimplementowanego zachowania.
 

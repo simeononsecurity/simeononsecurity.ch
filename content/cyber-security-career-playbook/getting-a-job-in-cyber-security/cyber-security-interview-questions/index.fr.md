@@ -10,7 +10,7 @@ coverAlt: "Un personnage de bande dessinée portant une cape de super-héros et 
 coverCaption: "Libérez votre potentiel lors des entretiens sur la cybersécurité."
 ---
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Questions d'entretien sur la cybersécurité : Réponses et conseils
 

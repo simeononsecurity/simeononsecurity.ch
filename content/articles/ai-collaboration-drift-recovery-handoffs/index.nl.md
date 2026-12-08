@@ -11,7 +11,7 @@ cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.w
 coverAlt: "Illustratie van professionals die gezamenlijk projectwerk beoordelen in een cybersecuritywerkruimte"
 coverCaption: ""
 ---
-[Terug naar de AI-samenwerkingscursus](https://simeononsecurity.com/ai-collaboration-course-start/)
+[Terug naar de AI-samenwerkingscursus](/ai-collaboration-course-start/)
 
 **Controleer afwijkingen vóór taken en na een onderbroken publicatie.** Vergelijk bronversies, adapterversies en de afleverstatus in de repository of werkomgevingssandbox. Doe dit na afronding van één traject. Zo voorkom je dat oude samenvattingen als actuele autoriteit gelden en behoud je een controleerbare herstelgeschiedenis.
 

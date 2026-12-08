@@ -95,7 +95,7 @@ Cal esmentar una amenaça relacionada que invalida els mètodes que molta gent c
 
 {{< figure src="phishing-resistant-second-factor-comparison.webp" alt="Diagrama que compara codis SMS, aplicacions autenticadores, aprovació push i claus d'accés davant l'emplenament de credencials, el phishing i el robatori de tokens de sessió." >}}
 
-Genera i verifica codis temporals localment amb el nostre **[Generador TOTP i HOTP](https://simeononsecurity.com/totp-generator/)**, que llegeix un secret Base32 o un URI `otpauth://` i funciona del tot al navegador.
+Genera i verifica codis temporals localment amb el nostre **[Generador TOTP i HOTP](/totp-generator/)**, que llegeix un secret Base32 o un URI `otpauth://` i funciona del tot al navegador.
 
 ### 3. Actualitzacions automàtiques a tot arreu
 
@@ -234,7 +234,7 @@ Dues salvetats honestes:
 
 **Això importa encara més per als documents que per a les fotos.** Un PDF o fitxer d'oficina compartit sovint conserva noms d'autor, historial d'edició i rutes internes, i així pot revelar detalls de l'organització.
 
-El nostre **[Visor EXIF](https://simeononsecurity.com/exif-viewer/)** llegeix les metadades d'una imatge localment, de manera que veus què revela la foto sense pujar-la. **[Analitzador d'URL](https://simeononsecurity.com/url-parser/)** fa el mateix amb els enllaços: mostra paràmetres de seguiment i credencials dins l'autoritat abans que enganxis una URL en un xat.
+El nostre **[Visor EXIF](/exif-viewer/)** llegeix les metadades d'una imatge localment, de manera que veus què revela la foto sense pujar-la. **[Analitzador d'URL](/url-parser/)** fa el mateix amb els enllaços: mostra paràmetres de seguiment i credencials dins l'autoritat abans que enganxis una URL en un xat.
 
 ## Nivell 4: Física i humana
 
@@ -267,7 +267,7 @@ La contramesura és fer servir un altre canal:
 - **Sol·licita sortir dels llocs de cerca de persones** i compta que ho hauràs de repetir, perquè els llistats tornen a aparèixer.
 - **Revisa els registres públics** i demana que retirin la informació quan sigui possible.
 
-*La nostra **[Llista de seguretat física](https://simeononsecurity.com/checklists/physical-security-checklist/)** aprofundeix més en aquesta capa.*
+*La nostra **[Llista de seguretat física](/checklists/physical-security-checklist/)** aprofundeix més en aquesta capa.*
 
 ## El que la majoria fa a l'inrevés
 
@@ -300,17 +300,17 @@ Un comprovador de contrasenyes que envia la teva contrasenya a un servidor és u
 
 | Tasca | Eina | Què gestiona |
 |---|---|---|
-| **Crear una contrasenya forta** | **[Generador de contrasenyes](https://simeononsecurity.com/password-generator/)** | `crypto.getRandomValues` amb mostreig per rebuig per evitar biaix de mòdul, a més de l'entropia de la configuració triada |
-| **Comprovar la força d'una contrasenya** | **[Comprovador de força de contrasenyes](https://simeononsecurity.com/password-checker/)** | Avalua una contrasenya localment, incloent-hi patrons i reutilització |
-| **Configurar un segon factor** | **[Generador TOTP i HOTP](https://simeononsecurity.com/totp-generator/)** | Llegeix secrets Base32 o URI `otpauth://` i verifica codis en diverses finestres de temps |
-| **Inspeccionar el certificat d'un lloc** | **[Informació del certificat SSL](https://simeononsecurity.com/ssl-certificate-info/)** | Assumpte, validesa, força de la clau, SAN i avisos d'algoritmes febles |
-| **Comprovar una cadena de certificats** | **[Comprovador de cadena SSL](https://simeononsecurity.com/ssl-chain-tester/)** | Ordena la cadena i verifica cada signatura per detectar intermediaris absents |
-| **Verificar una descàrrega o un fitxer** | **[Calculadora de hash](https://simeononsecurity.com/hash-calculator/)** | Calcula des de MD5 fins a SHA-512 i confirma la integritat amb un resum publicat |
-| **Generar identificadors únics** | **[Generador UUID](https://simeononsecurity.com/uuid-generator/)** | Identificadors de versió 4 amb bits de versió i variant correctes |
-| **Inspeccionar un enllaç sospitós** | **[Analitzador d'URL](https://simeononsecurity.com/url-parser/)** | Descobreix el camí, enumera paràmetres i assenyala credencials a l'autoritat |
-| **Comprovar metadades de fotos** | **[Visor EXIF](https://simeononsecurity.com/exif-viewer/)** | Mostra les dades GPS, l'hora i el dispositiu que conté una foto |
-| **Mesurar codificació o xifratge** | **[Analitzador d'entropia](https://simeononsecurity.com/entropy-analyzer/)** | Calcula l'entropia de Shannon per distingir dades repetitives de dades codificades o xifrades |
-| **Neutralitzar un indicador de manera segura** | **[Desactivar i reactivar IOC](https://simeononsecurity.com/ioc-defang-refang/)** | Desactiva URL i adreces perquè no es puguin obrir quan es comparteixen |
+| **Crear una contrasenya forta** | **[Generador de contrasenyes](/password-generator/)** | `crypto.getRandomValues` amb mostreig per rebuig per evitar biaix de mòdul, a més de l'entropia de la configuració triada |
+| **Comprovar la força d'una contrasenya** | **[Comprovador de força de contrasenyes](/password-checker/)** | Avalua una contrasenya localment, incloent-hi patrons i reutilització |
+| **Configurar un segon factor** | **[Generador TOTP i HOTP](/totp-generator/)** | Llegeix secrets Base32 o URI `otpauth://` i verifica codis en diverses finestres de temps |
+| **Inspeccionar el certificat d'un lloc** | **[Informació del certificat SSL](/ssl-certificate-info/)** | Assumpte, validesa, força de la clau, SAN i avisos d'algoritmes febles |
+| **Comprovar una cadena de certificats** | **[Comprovador de cadena SSL](/ssl-chain-tester/)** | Ordena la cadena i verifica cada signatura per detectar intermediaris absents |
+| **Verificar una descàrrega o un fitxer** | **[Calculadora de hash](/hash-calculator/)** | Calcula des de MD5 fins a SHA-512 i confirma la integritat amb un resum publicat |
+| **Generar identificadors únics** | **[Generador UUID](/uuid-generator/)** | Identificadors de versió 4 amb bits de versió i variant correctes |
+| **Inspeccionar un enllaç sospitós** | **[Analitzador d'URL](/url-parser/)** | Descobreix el camí, enumera paràmetres i assenyala credencials a l'autoritat |
+| **Comprovar metadades de fotos** | **[Visor EXIF](/exif-viewer/)** | Mostra les dades GPS, l'hora i el dispositiu que conté una foto |
+| **Mesurar codificació o xifratge** | **[Analitzador d'entropia](/entropy-analyzer/)** | Calcula l'entropia de Shannon per distingir dades repetitives de dades codificades o xifrades |
+| **Neutralitzar un indicador de manera segura** | **[Desactivar i reactivar IOC](/ioc-defang-refang/)** | Desactiva URL i adreces perquè no es puguin obrir quan es comparteixen |
 
 *El principi de la taula: si una eina necessita el secret, s'ha d'executar allà on és el secret. Consulta **[Totes les eines](/tools/)** per veure la llista completa, incloses les poques que fan peticions de xarxa i el motiu.*
 
@@ -347,11 +347,11 @@ Un comprovador de contrasenyes que envia la teva contrasenya a un servidor és u
 1. **Fes avui el nivell 1**, que triga unes dues hores: gestor de contrasenyes, segon factor resistent al phishing, actualitzacions automàtiques, xifratge del dispositiu i una còpia de seguretat provada.
 2. **Aprofundeix amb una llista comunitària** de diversos centenars de punts en una dotzena de categories: **[Llista de seguretat personal](https://github.com/Lissy93/personal-security-checklist)**
 3. **Fes servir la versió interactiva** per filtrar segons el model d'amenaces i seguir el progrés: **[Digital Defense](https://digital-defense.io)**
-4. **Aplica les llistes organitzatives del lloc** per als equivalents professionals: **[Seguretat de contrasenyes](https://simeononsecurity.com/checklists/password-security-checklist/)**, **[Sensibilització sobre phishing](https://simeononsecurity.com/checklists/phishing-awareness-checklist/)**, **[Còpia de seguretat i recuperació de dades](https://simeononsecurity.com/checklists/data-backup-recovery-checklist/)**, **[Seguretat de dispositius mòbils](https://simeononsecurity.com/checklists/mobile-device-security-checklist/)** i **[Seguretat de xarxes socials](https://simeononsecurity.com/checklists/social-media-security-checklist/)**
+4. **Aplica les llistes organitzatives del lloc** per als equivalents professionals: **[Seguretat de contrasenyes](/checklists/password-security-checklist/)**, **[Sensibilització sobre phishing](/checklists/phishing-awareness-checklist/)**, **[Còpia de seguretat i recuperació de dades](/checklists/data-backup-recovery-checklist/)**, **[Seguretat de dispositius mòbils](/checklists/mobile-device-security-checklist/)** i **[Seguretat de xarxes socials](/checklists/social-media-security-checklist/)**
 5. **Tria un gestor de contrasenyes** amb la comparació d'arquitectures: **[Bitwarden contra KeePassXC](/articles/bitwarden-and-keepassxc-vs-the-rest/)**
 6. **Canvia a un navegador millor** en comptes d'optimitzar-ne un de més feble: **[LibreWolf contra Brave i Tor](/articles/best-privacy-browsers-librewolf-brave-firefox-tor/)**
 7. **Protegeix les dades de pagament** amb números de targeta virtuals: **[Targetes virtuals Privacy.com](/articles/privacy-com-virtual-debit-cards-security-privacy/)**
-8. **Fes servir les eines localment**, començant pel **[Generador de contrasenyes](https://simeononsecurity.com/password-generator/)** i el **[Generador TOTP](https://simeononsecurity.com/totp-generator/)**
+8. **Fes servir les eines localment**, començant pel **[Generador de contrasenyes](/password-generator/)** i el **[Generador TOTP](/totp-generator/)**
 
 ## Articles relacionats
 

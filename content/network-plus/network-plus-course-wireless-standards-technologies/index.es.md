@@ -11,7 +11,7 @@ coverAlt: "Ilustración de dibujos animados que muestra diferentes dispositivos 
 coverCaption: "Libere el poder de las redes inalámbricas"
 ---
 
-#### [Click Here to Return To the Network Plus Course Page](https://simeononsecurity.com/network-plus-start)
+#### [Click Here to Return To the Network Plus Course Page](/network-plus-start)
 
 Las redes inalámbricas juegan un papel crucial en nuestro mundo interconectado, permitiendo una comunicación y acceso a Internet sin interrupciones. Como parte del **Examen de Certificación CompTIA Network+**, es esencial entender varios estándares y tecnologías inalámbricas. En este artículo, exploraremos los **estándares 802.11**, frecuencias, rango, enlace de canales, tipos de antenas, estándares de encriptación y configuraciones SSID comúnmente utilizadas en redes inalámbricas.
 

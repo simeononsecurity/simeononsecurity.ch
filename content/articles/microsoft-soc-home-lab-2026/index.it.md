@@ -196,4 +196,4 @@ Prima di eliminare il gruppo di risorse del laboratorio, esporta le prove da con
 
 **Completa un’indagine documentata** prima di aggiungere un altro carico. Poi aggiungi un server, un esercizio d’identità o una regola di rilevamento con una condizione di test chiara. Registra cosa insegna il nuovo componente e quanto costa.
 
-Usa la [guida al laboratorio IT](https://simeononsecurity.com/it-career-playbook/getting-started-in-it/building-an-it-home-lab/) per esercitarti con l’infrastruttura e la [guida al curriculum IT](https://simeononsecurity.com/it-career-playbook/getting-a-job-in-it/it-resume-writing-tips/) per presentare il lavoro. Mantieni il progetto successivo abbastanza piccolo da poter spiegare configurazione, prove e pulizia.
+Usa la [guida al laboratorio IT](/it-career-playbook/getting-started-in-it/building-an-it-home-lab/) per esercitarti con l’infrastruttura e la [guida al curriculum IT](/it-career-playbook/getting-a-job-in-it/it-resume-writing-tips/) per presentare il lavoro. Mantieni il progetto successivo abbastanza piccolo da poter spiegare configurazione, prove e pulizia.

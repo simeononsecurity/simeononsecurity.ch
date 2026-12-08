@@ -20,7 +20,7 @@ coverAlt: ਇੱਕ ਛੋਟਾ ਕੋਡ ਰਿਪੋਜ਼ਿਟਰੀ ਜਿ
 coverCaption: ''
 ---
 
-[ਵਿਹਾਰਕ AI ਵਰਕਫਲੋ ਕੋਰਸ ’ਤੇ ਵਾਪਸ ਜਾਓ](https://simeononsecurity.com/effective-ai-course-start/)
+[ਵਿਹਾਰਕ AI ਵਰਕਫਲੋ ਕੋਰਸ ’ਤੇ ਵਾਪਸ ਜਾਓ](/effective-ai-course-start/)
 
 **ਕੋਡਿੰਗ ਏਜੰਟ ਤੋਂ ਤਬਦੀਲੀਆਂ ਮੰਗਣ ਤੋਂ ਪਹਿਲਾਂ ਉਸ ਨੂੰ ਛੋਟਾ ਨਕਸ਼ਾ ਦਿਓ।** ਰਿਪੋਜ਼ਿਟਰੀ ਦੀ ਹਦਾਇਤ ਫਾਈਲ ਵਿੱਚ ਸੱਚ ਦਾ ਸਰੋਤ, ਲੋੜੀਂਦੀਆਂ ਫਾਈਲਾਂ, ਟੈਸਟ ਕਮਾਂਡ ਅਤੇ ਹੱਦਾਂ ਦੱਸੋ। ਪੂਰਾ ਪ੍ਰੋਜੈਕਟ ਨਕਲ ਨਾ ਕਰੋ ਅਤੇ ਰਾਜ਼ ਨਾ ਰੱਖੋ।
 
@@ -120,4 +120,4 @@ AGENTS.md ਅਤੇ docs/requirements.md ਪੜ੍ਹੋ।
 
 **ਮਨਜ਼ੂਰ ਲੋੜ ਨੂੰ ਸੀਮਿਤ ਤਬਦੀਲੀ ਬੇਨਤੀ ਬਣਾਉਣ ਲਈ [AI ਏਜੰਟ ਕੰਮ ਪੈਕੇਟ](/articles/effective-ai-task-packets/)** ਪੜ੍ਹੋ।
 
-**ਕੋਰਸ ਨੈਵੀਗੇਸ਼ਨ:** [ਪਿਛਲਾ: ਚੈਟ ਪ੍ਰੋਜੈਕਟ](/articles/effective-ai-chat-projects/), [ਕੋਰਸ ਰੂਪਰੇਖਾ](https://simeononsecurity.com/effective-ai-course-start/).
+**ਕੋਰਸ ਨੈਵੀਗੇਸ਼ਨ:** [ਪਿਛਲਾ: ਚੈਟ ਪ੍ਰੋਜੈਕਟ](/articles/effective-ai-chat-projects/), [ਕੋਰਸ ਰੂਪਰੇਖਾ](/effective-ai-course-start/).

@@ -12,7 +12,7 @@ coverAlt: "サイバーセキュリティの作業空間で共有プロジェク
 coverCaption: ""
 ---
 
-[AIコラボレーションコースに戻る](https://simeononsecurity.com/ai-collaboration-course-start/)
+[AIコラボレーションコースに戻る](/ai-collaboration-course-start/)
 
 **PROP-042 を2回実施します。** 1回目は GitHub-first、2回目は GitHub と Confluence/Jira を使います。あなたが変更を提案し、別の担当者がレビューし、権限を持つ公開担当者が適用します。前のレッスン後に分離した合成サンドボックスを使います。キャップストーンでは、アシスタントの文章品質ではなく、却下、復旧、独立した引き継ぎを含む手順全体をテストします。
 
@@ -25,7 +25,7 @@ coverCaption: ""
 
 ## 始める前に
 
-**前提条件:** 先行する[コースモジュール](https://simeononsecurity.com/ai-collaboration-course-start/)、承認済みのサンドボックスアクセス、別々のレビュー担当者。**計画時間:** 複数セッションで8から12時間。独立レビューの時間は別です。実時間はアカウント設定と修復作業に左右されます。**難易度:** 上級。
+**前提条件:** 先行する[コースモジュール](/ai-collaboration-course-start/)、承認済みのサンドボックスアクセス、別々のレビュー担当者。**計画時間:** 複数セッションで8から12時間。独立レビューの時間は別です。実時間はアカウント設定と修復作業に左右されます。**難易度:** 上級。
 
 **必要な成果物:** 憲章、マップ、ポリシー、アダプター、ベースライン、マニフェスト、固定した提案、所有者レビュー、台帳、復旧記録、引き継ぎ。計画に依存する権限が欠けている場合は完了をブロックします。合格と仮定してはいけません。
 
@@ -296,4 +296,4 @@ GitHub config.json の retention_days を7から30に変更。RUN-04 v3 は30日
 
 ## 次のステップ
 
-**[コースハブ](https://simeononsecurity.com/ai-collaboration-course-start/)に戻り、欠けている制御を確認します。** 次のパイロットを選ぶ前に、実装を[フレームワーク記事](/articles/one-source-many-tools-ai-collaboration-framework/)と比較します。
+**[コースハブ](/ai-collaboration-course-start/)に戻り、欠けている制御を確認します。** 次のパイロットを選ぶ前に、実装を[フレームワーク記事](/articles/one-source-many-tools-ai-collaboration-framework/)と比較します。

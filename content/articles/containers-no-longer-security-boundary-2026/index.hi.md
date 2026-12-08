@@ -328,7 +328,7 @@ echo 1 | tee /proc/sys/vm/drop_caches
 2. **Copy Fail परिवार की आधिकारिक सलाह और शमन देखें:** **[CERT/CC VU#260001](https://www.kb.cert.org/vuls/id/260001/)**
 3. **Dirty Frag की chaining और `algif_aead` शमन क्यों विफल है, समझने के लिए तकनीकी लेख पढ़ें:** **[Dirty Frag तकनीकी लेख](https://github.com/V4bel/dirtyfrag)**
 4. **हाइपरवाइजर की हमले की सतह का आकार देखने के लिए kvmCTF नियम और पुरस्कार स्तर देखें:** **[kvmCTF जानकारी](https://google.github.io/security-research/kvmctf/rules.html)**
-5. **हमारे client-side टूल से अपने वातावरण में इन CVE का स्कोर निकालें:** **[CVSS v3.1 कैलकुलेटर](https://simeononsecurity.com/cvss-calculator/)**
+5. **हमारे client-side टूल से अपने वातावरण में इन CVE का स्कोर निकालें:** **[CVSS v3.1 कैलकुलेटर](/cvss-calculator/)**
 6. **अभी चल रही चीजों को मजबूत करें:** **[Docker और Kubernetes वातावरण को कैसे सुरक्षित करें](/articles/how-to-secure-your-docker-and-kubernetes-environment/)**
 7. **आइसोलेशन के trade-off को विस्तार से समझें:** **[Docker बनाम वर्चुअल मशीन 2026](/articles/docker-vs-vms/)**
 8. **जहाँ सीमा नहीं जोड़ सकते, वहाँ privilege घटाएँ:** **[Linux पर न्यूनतम-विशेषाधिकार एक्सेस नियंत्रण](/articles/mastering-least-privilege-access-control-linux/)**

@@ -12,7 +12,7 @@ coverAlt: "Una persona revisa un pla de treball d’IA al costat d’uns quants 
 coverCaption: ""
 ---
 
-[Torna al curs Flux de treball pràctic amb IA](https://simeononsecurity.com/effective-ai-course-start/)
+[Torna al curs Flux de treball pràctic amb IA](/effective-ai-course-start/)
 
 **Fes servir la IA com un col·laborador del qual cal revisar els resultats.** Comença per definir el resultat, aporta només el material pertinent i compara la resposta amb la font. Aquesta lliçó presenta un flux de treball per a converses, recerca i codi.
 
@@ -132,4 +132,4 @@ Canvi factual: hora d’inici corregida de les 18 h a les 19 h.
 
 **Continua amb [Projectes de ChatGPT i Claude](/articles/effective-ai-chat-projects/)** per mantenir juntes les instruccions i els fitxers relacionats.
 
-**Navegació del curs:** [Anterior: Configuració del curs](/articles/effective-ai-course-setup/), [Esquema del curs](https://simeononsecurity.com/effective-ai-course-start/).
+**Navegació del curs:** [Anterior: Configuració del curs](/articles/effective-ai-course-setup/), [Esquema del curs](/effective-ai-course-start/).

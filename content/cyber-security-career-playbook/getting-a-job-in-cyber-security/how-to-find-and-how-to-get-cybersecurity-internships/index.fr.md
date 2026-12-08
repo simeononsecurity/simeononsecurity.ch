@@ -10,7 +10,7 @@ coverAlt: "Image de style bande dessinée représentant un étudiant portant une
 coverCaption: "Débloquez votre avenir dans le domaine de la cybersécurité grâce à des stages de grande valeur !"
 ---
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Stages en cybersécurité : Où trouver et comment obtenir un stage
 

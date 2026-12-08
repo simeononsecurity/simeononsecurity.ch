@@ -12,7 +12,7 @@ coverCaption: "防御、保護、安全：NICEフレームワークによるサ�
 
 **NICE サイバーセキュリティフレームワークの実施：包括的ガイド
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 #はじめに
 

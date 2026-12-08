@@ -10,7 +10,7 @@ coverAlt: " Мультяшный персонаж, преодолевающий 
 coverCaption: "Расширяйте свои возможности, побеждайте киберугрозы!"
 ---
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 **Обучение новым навыкам и получение сертификатов в качестве специалиста по кибербезопасности**
 
@@ -26,7 +26,7 @@ coverCaption: "Расширяйте свои возможности, побеж�
 
 Более подробную информацию об учебных ресурсах и платформах для обучения можно найти в следующих статьях:
 
-- [Cybersecurity Training: Online Programs and Video Courses for Skill Development](https://simeononsecurity.com/cyber-security-career-playbook/getting-started-with-a-career-in-cybersecurity/cybersecurity-training-online-programs-video-courses-and-books/)
+- [Cybersecurity Training: Online Programs and Video Courses for Skill Development](/cyber-security-career-playbook/getting-started-with-a-career-in-cybersecurity/cybersecurity-training-online-programs-video-courses-and-books/)
 - [SimeonOnSecurity's Recommended Books](/recommendations/books)
 - [SimeonOnSecurity's Recommended Learning Resources](/recommendations/learning_resources)
 ## Популярные сертификаты по кибербезопасности:

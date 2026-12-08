@@ -12,7 +12,7 @@ coverAlt: "Ilustrație cu profesioniști care revizuiesc lucrul comun la un proi
 coverCaption: ""
 ---
 
-[Reveniți la cursul de colaborare AI](https://simeononsecurity.com/ai-collaboration-course-start/)
+[Reveniți la cursul de colaborare AI](/ai-collaboration-course-start/)
 
 **Administratorul stabilește autoritatea la locul de muncă înainte să conecteze instrumentele de chat.** Proprietarii de produs și operațiuni publică cerințe și proceduri în Confluence Cloud. Jira Cloud coordonează livrarea. GitHub gestionează implementarea. Creați medii de testare dedicate după ce pregătiți baza, deoarece o permisiune acordată greșit expune informații indiferent de comportamentul modelului.
 

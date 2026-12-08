@@ -11,7 +11,7 @@ cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.w
 coverAlt: "サイバーセキュリティの作業環境で、専門家たちがプロジェクト作業を一緒に確認しているイラスト"
 coverCaption: ""
 ---
-[AI連携コースに戻る](https://simeononsecurity.com/ai-collaboration-course-start/)
+[AI連携コースに戻る](/ai-collaboration-course-start/)
 
 **タスクの前と公開が中断した後にドリフトを確認します。**リポジトリまたは作業用サンドボックスで、ソース、アダプターの各バージョンと配信状況を比較してください。1つのトラックを完了した後に行います。古い要約が現在の正式な情報源として扱われるのを防ぎ、確認可能な復旧履歴を残すためです。
 

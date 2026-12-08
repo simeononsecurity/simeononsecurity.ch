@@ -10,7 +10,7 @@ coverAlt: "Eine Gruppe von Fachleuten für Cybersicherheit, die gemeinsam an der
 coverCaption: "Ein vereintes Team von Cybersicherheitsexperten arbeitet zusammen, um digitale Systeme vor Cyberbedrohungen zu schützen."
 ---
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Wie man eine Karriere in der Cybersicherheit beginnt
 

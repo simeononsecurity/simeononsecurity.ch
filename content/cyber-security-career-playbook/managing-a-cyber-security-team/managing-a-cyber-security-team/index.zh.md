@@ -11,7 +11,7 @@ coverAlt: "一张动画图片，显示一个网络安全专业团队正在共同
 coverCaption: "释放网络安全团队的力量！团结起来，我们更强大。"
 ---
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## 管理网络安全团队--你需要做的和知道的一切
 

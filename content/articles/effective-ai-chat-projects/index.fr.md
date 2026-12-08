@@ -12,7 +12,7 @@ coverAlt: "Deux espaces de projet IA organisés avec un brief, des fichiers de r
 coverCaption: ""
 ---
 
-[Retour au cours sur les workflows pratiques avec l’IA](https://simeononsecurity.com/effective-ai-course-start/)
+[Retour au cours sur les workflows pratiques avec l’IA](/effective-ai-course-start/)
 
 **Créez un projet lorsque plusieurs conversations partagent le même objectif.** Regroupez les consignes stables et les fichiers de référence approuvés. Gardez chaque conversation centrée sur une tâche. Cette leçon propose un atelier communautaire fictif pour vous entraîner sans données privées.
 
@@ -140,4 +140,4 @@ Indique le changement factuel, le fichier source et son marqueur. N’envoie pas
 
 **Passez à [Contexte de dépôt avec AGENTS.md](/articles/effective-ai-agents-md-context/)**. La leçon suivante passe d’un projet de conversation à un dépôt de code local.
 
-**Navigation du cours :** [Précédent : Fondements du workflow](/articles/effective-ai-workflow-foundations/), [Plan du cours](https://simeononsecurity.com/effective-ai-course-start/).
+**Navigation du cours :** [Précédent : Fondements du workflow](/articles/effective-ai-workflow-foundations/), [Plan du cours](/effective-ai-course-start/).

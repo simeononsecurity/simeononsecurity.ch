@@ -12,7 +12,7 @@ coverAlt: "شخص يراجع خطة عمل للذكاء الاصطناعي بج�
 coverCaption: ""
 ---
 
-[العودة إلى دورة سير العمل العملي للذكاء الاصطناعي](https://simeononsecurity.com/effective-ai-course-start/)
+[العودة إلى دورة سير العمل العملي للذكاء الاصطناعي](/effective-ai-course-start/)
 
 **استخدم الذكاء الاصطناعي كعامل تحتاج إلى فحص مخرجاته.** ابدأ بنتيجة واضحة، وقدّم المواد ذات الصلة فقط، وقارن الإجابة بمصدرك. يشرح هذا الدرس سير عمل للمحادثة والبحث والبرمجة.
 
@@ -132,4 +132,4 @@ coverCaption: ""
 
 **تابع إلى [مشروعات ChatGPT وClaude](/articles/effective-ai-chat-projects/)** لجمع التعليمات والملفات ذات الصلة.
 
-**التنقل في الدورة:** [السابق: إعداد الدورة](/articles/effective-ai-course-setup/)، [مخطط الدورة](https://simeononsecurity.com/effective-ai-course-start/).
+**التنقل في الدورة:** [السابق: إعداد الدورة](/articles/effective-ai-course-setup/)، [مخطط الدورة](/effective-ai-course-start/).

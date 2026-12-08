@@ -11,7 +11,7 @@ coverAlt: "Symboliczna ilustracja połączonych węzłów tworzących sieć."
 coverCaption: "Uwolnienie mocy podstaw sieci."
 ---
 
-#### [Click Here to Return To the Network Plus Course Page](https://simeononsecurity.com/network-plus-start)
+#### [Click Here to Return To the Network Plus Course Page](/network-plus-start)
 
 Podstawy sieci odgrywają kluczową rolę w dzisiejszym połączonym świecie. Niezależnie od tego, czy chodzi o przeglądanie Internetu, wysyłanie wiadomości e-mail czy strumieniowe przesyłanie filmów, wszystkie te czynności opierają się na solidnej infrastrukturze sieciowej. W tym artykule przedstawimy przegląd **podstaw sieci**, zaczynając od **modelu OSI** i **koncepcji enkapsulacji**. Zbadamy również różne ** topologie sieciowe** i ich charakterystykę.
 

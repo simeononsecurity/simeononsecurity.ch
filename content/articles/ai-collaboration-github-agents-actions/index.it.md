@@ -12,7 +12,7 @@ coverAlt: "Illustrazione di professionisti che esaminano un progetto condiviso i
 coverCaption: ""
 ---
 
-[Torna al corso sulla collaborazione IA](https://simeononsecurity.com/ai-collaboration-course-start/)
+[Torna al corso sulla collaborazione IA](/ai-collaboration-course-start/)
 
 **Collega gli agenti di coding a fonti sottoposte a revisione**, non a un'identità di pubblicazione. Il contributore carica POL-01, cattura la baseline protetta e prepara PROP-042 in un branch. Il maintainer installa i controlli di coerenza prima dell'avvio delle proposte ordinarie. Questa lezione mostra come conservare le prove e rilevare implementazioni non corrispondenti.
 

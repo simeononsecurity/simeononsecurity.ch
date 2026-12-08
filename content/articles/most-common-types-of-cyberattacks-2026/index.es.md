@@ -277,8 +277,8 @@ ______
 Empieza con una categoría y un ejercicio. Añade una segunda categoría cuando hayas completado y documentado la primera. El objetivo es profundizar en una investigación, no crear una lista de herramientas.
 
 - **[Guía Microsoft SOC Home Lab](/articles/microsoft-soc-home-lab-2026/)** prepara el entorno para estos ejercicios.
-- **[Crear un laboratorio de TI doméstico](https://simeononsecurity.com/it-career-playbook/getting-started-in-it/building-an-it-home-lab/)** cubre la infraestructura de base para un laboratorio de seguridad.
-- **[Consejos para redactar un currículum de TI](https://simeononsecurity.com/it-career-playbook/getting-a-job-in-it/it-resume-writing-tips/)** muestra cómo presentar un laboratorio documentado como experiencia práctica.
+- **[Crear un laboratorio de TI doméstico](/it-career-playbook/getting-started-in-it/building-an-it-home-lab/)** cubre la infraestructura de base para un laboratorio de seguridad.
+- **[Consejos para redactar un currículum de TI](/it-career-playbook/getting-a-job-in-it/it-resume-writing-tips/)** muestra cómo presentar un laboratorio documentado como experiencia práctica.
 - **[Los cinco principales vectores de ciberataque y sus mitigaciones](/articles/the-top-five-cyber-attack-vectors-and-mitigations/)** reduce la lista a los vectores más frecuentes.
 
 **Material de referencia:** las categorías de ataque y sus subtipos siguen la [guía de CrowdStrike sobre ciberataques comunes](https://www.crowdstrike.com/en-us/cybersecurity-101/cyberattacks/common-cyberattacks/) de Kurt Baker. Los enlaces de productos y referencias apuntan a documentación de Microsoft.

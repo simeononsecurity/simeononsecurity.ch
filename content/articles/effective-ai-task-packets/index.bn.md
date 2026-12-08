@@ -12,7 +12,7 @@ coverAlt: "একটি অস্পষ্ট অনুরোধকে উৎস
 coverCaption: ""
 ---
 
-[ব্যবহারিক এআই কর্মপ্রবাহ কোর্সে ফিরে যান](https://simeononsecurity.com/effective-ai-course-start/)
+[ব্যবহারিক এআই কর্মপ্রবাহ কোর্সে ফিরে যান](/effective-ai-course-start/)
 
 **ভালো নির্দেশনায় কাজ এবং ফল যাচাইয়ের পদ্ধতি থাকে।** বেশি শব্দ যোগ করলে কাজের পরিধির ঘাটতি পূরণ হয় না। এই পাঠে কোর্সের ল্যাবের জন্য অস্পষ্ট অনুরোধকে কাজের প্যাকেটে রূপ দেওয়া হয়েছে।
 
@@ -116,4 +116,4 @@ coverCaption: ""
 
 **[কোডিং এজেন্টের সঙ্গে আপনার প্রথম কাজ](/articles/effective-ai-coding-agent-first-task/)** পাঠে এগিয়ে যান। ল্যাবে ছোট পরিবর্তনের নির্দেশনা দিতে প্যাকেটটি ব্যবহার করুন।
 
-**কোর্স নেভিগেশন:** [আগের পাঠ: রিপোজিটরি প্রসঙ্গ](/articles/effective-ai-agents-md-context/), [কোর্সের রূপরেখা](https://simeononsecurity.com/effective-ai-course-start/).
+**কোর্স নেভিগেশন:** [আগের পাঠ: রিপোজিটরি প্রসঙ্গ](/articles/effective-ai-agents-md-context/), [কোর্সের রূপরেখা](/effective-ai-course-start/).

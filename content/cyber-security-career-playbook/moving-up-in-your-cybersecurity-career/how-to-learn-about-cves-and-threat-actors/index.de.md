@@ -10,7 +10,7 @@ coverAlt: "Eine Illustration eines Schildes mit einem Vergrößerungsglas als Sy
 coverCaption: "Verteidigen und Entdecken: Erweitern Sie Ihr Wissen im Bereich der Cybersicherheit."
 ---
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Wie kann man sich über die neuesten CVEs und Bedrohungsakteure informieren?
 

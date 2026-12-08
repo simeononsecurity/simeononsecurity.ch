@@ -583,5 +583,5 @@ Les proves avalen aquests models i sistemes per a fluxos concrets. Retenció d'e
 - [Configuració de proveïdor i requisits de context de Hermes Agent](https://github.com/NousResearch/hermes-agent/blob/main/website/docs/integrations/providers.md)
 - [Especificacions de NVIDIA GeForce RTX 3060 Ti](https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3060-3060ti/)
 - [Especificacions de NVIDIA GeForce RTX 5060 Ti](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5060-family/)
-- [Introducció a Hermes Agent](https://simeononsecurity.com/hermes-local-ai-broker-course/01-hermes-agent-overview/)
-- [Com triar un backend local de models](https://simeononsecurity.com/hermes-local-ai-broker-course/02-choose-a-backend/)
+- [Introducció a Hermes Agent](/hermes-local-ai-broker-course/01-hermes-agent-overview/)
+- [Com triar un backend local de models](/hermes-local-ai-broker-course/02-choose-a-backend/)

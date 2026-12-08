@@ -20,7 +20,7 @@ coverAlt: Małe repozytorium kodu z plikiem instrukcji wskazującym wymagania, k
 coverCaption: ''
 ---
 
-[Wróć do praktycznego kursu pracy z AI](https://simeononsecurity.com/effective-ai-course-start/)
+[Wróć do praktycznego kursu pracy z AI](/effective-ai-course-start/)
 
 **Przed zleceniem zmian daj agentowi kodującemu krótką mapę.** Plik instrukcji repozytorium powinien wskazywać źródło prawdy, istotne pliki, polecenie testów i ograniczenia. Nie kopiuj całego projektu ani nie umieszczaj tam sekretów.
 
@@ -120,4 +120,4 @@ Na razie nie edytuj plików.
 
 **Przejdź do [Pakietów zadań dla agentów AI](/articles/effective-ai-task-packets/)**, aby zamienić zatwierdzone wymaganie na ograniczone polecenie edycji.
 
-**Nawigacja kursu:** [Wstecz: Projekty czatu](/articles/effective-ai-chat-projects/), [Plan kursu](https://simeononsecurity.com/effective-ai-course-start/).
+**Nawigacja kursu:** [Wstecz: Projekty czatu](/articles/effective-ai-chat-projects/), [Plan kursu](/effective-ai-course-start/).

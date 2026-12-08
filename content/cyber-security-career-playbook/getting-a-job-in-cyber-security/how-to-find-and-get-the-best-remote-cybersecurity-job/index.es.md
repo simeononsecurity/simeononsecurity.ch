@@ -10,7 +10,7 @@ coverAlt: "Ilustración de dibujos animados de una persona trabajando en un orde
 coverCaption: "Desbloquea tu futuro en empleos remotos de ciberseguridad"
 ---
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Remote Cybersecurity Jobs: Cómo encontrar y conseguir los mejores
 

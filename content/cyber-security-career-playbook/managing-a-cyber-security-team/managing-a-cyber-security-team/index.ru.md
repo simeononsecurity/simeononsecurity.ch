@@ -11,7 +11,7 @@ coverAlt: "Анимированное изображение команды сп
 coverCaption: "Раскройте мощь своей команды кибербезопасности! Вместе мы сильнее."
 ---
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Управление командой кибербезопасности - все, что нужно делать и знать
 

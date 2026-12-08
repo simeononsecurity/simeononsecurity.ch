@@ -286,7 +286,7 @@ record:
 
 **Wybierz jeden powtarzalny problem i jeden test akceptacyjny.** Przetestuj pasujące rozszerzenie na projekcie przeznaczonym do bezpiecznych prób, a potem zachowaj najmniejszy zestaw poprawiający wynik. Dodawaj zarządzanie wiedzą, generowanie mediów lub automatyzację tylko wtedy, gdy praca potrzebuje tych wyników.
 
-**Powiązane wskazówki:** przeczytaj [porównanie agentów kodujących CLI](/articles/cli-coding-agents-comparison/), gdy wybierasz samego agenta. Użyj [kursu współpracy z AI](https://simeononsecurity.com/ai-collaboration-course-start/) do praktycznej pracy nad wymaganiami, dowodami i odpowiedzialnością za przegląd.
+**Powiązane wskazówki:** przeczytaj [porównanie agentów kodujących CLI](/articles/cli-coding-agents-comparison/), gdy wybierasz samego agenta. Użyj [kursu współpracy z AI](/ai-collaboration-course-start/) do praktycznej pracy nad wymaganiami, dowodami i odpowiedzialnością za przegląd.
 
 {{< centerbutton href="/ai-collaboration-course-start/" >}}
 Czytaj kurs współpracy z AI

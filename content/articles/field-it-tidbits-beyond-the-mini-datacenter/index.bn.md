@@ -143,4 +143,4 @@ ______
 - [তৃতীয় পর্ব: এজ নোডের সংযোগ ও ডেটা নিরাপত্তা](/articles/field-deployable-connectivity-and-data-security-for-edge-nodes/)
 - [চতুর্থ পর্ব: ছোট ডেটা সেন্টারের বাইরেও মাঠপর্যায়ের আইটি পরামর্শ](/articles/field-it-tidbits-beyond-the-mini-datacenter/) (এই পৃষ্ঠা)
 
-আপনার কিটের পরের ধাপ যদি চলমান pfSense ফায়ারওয়াল তৈরি হয়, আমাদের [HP t740-সহ সাশ্রয়ী 10G pfSense নির্মাণ](https://simeononsecurity.com/guides/budget-friendly-10g-pfsense-build-hp-t740/) একটি নির্দিষ্ট, পরীক্ষিত সূচনা। বেঞ্চ বা মাঠের কিট—দুইয়ের জন্যই হোমল্যাব হার্ডওয়্যার বাছাই করতে [সেরা হোমল্যাব হার্ডওয়্যার](/articles/ultimate-tech-homelab-guide/) দেখুন।
+আপনার কিটের পরের ধাপ যদি চলমান pfSense ফায়ারওয়াল তৈরি হয়, আমাদের [HP t740-সহ সাশ্রয়ী 10G pfSense নির্মাণ](/guides/budget-friendly-10g-pfsense-build-hp-t740/) একটি নির্দিষ্ট, পরীক্ষিত সূচনা। বেঞ্চ বা মাঠের কিট—দুইয়ের জন্যই হোমল্যাব হার্ডওয়্যার বাছাই করতে [সেরা হোমল্যাব হার্ডওয়্যার](/articles/ultimate-tech-homelab-guide/) দেখুন।

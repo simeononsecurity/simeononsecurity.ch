@@ -10,7 +10,7 @@ coverAlt: "Un'illustrazione di uno scudo con una lente d'ingrandimento che simbo
 coverCaption: "Difendere e scoprire: Potenziate le vostre conoscenze nel campo della cybersecurity."
 ---
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Come conoscere le ultime CVE e gli attori delle minacce?
 

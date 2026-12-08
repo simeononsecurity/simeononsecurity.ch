@@ -12,7 +12,7 @@ coverCaption: "Een cartoonvoorstelling van een cyberbeveiligingsanalist die zorg
 
 **Salarissen cyberbeveiligingsanalisten: Instapniveau tot Pro**
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Introductie
 

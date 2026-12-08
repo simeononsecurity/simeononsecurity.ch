@@ -12,7 +12,7 @@ coverAlt: "Illustrazione di professionisti che revisionano il lavoro condiviso d
 coverCaption: ""
 ---
 
-[Torna al corso sulla collaborazione IA](https://simeononsecurity.com/ai-collaboration-course-start/)
+[Torna al corso sulla collaborazione IA](/ai-collaboration-course-start/)
 
 **Il maintainer costruisce il confine di pubblicazione centrato su GitHub** dopo l'approvazione della carta. Requisiti, configurazione, policy e runbook vivono in un repository usa e getta. I collaboratori propongono il lavoro tramite Issues e pull request. Stabilisci dove vivono i fatti approvati e blocca le modifiche non revisionate prima di collegare gli agenti.
 

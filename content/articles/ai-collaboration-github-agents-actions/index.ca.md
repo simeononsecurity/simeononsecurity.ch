@@ -12,7 +12,7 @@ coverAlt: "Il·lustració de professionals que revisen plegats el treball d’un
 coverCaption: ""
 ---
 
-[Torna al curs de col·laboració amb IA](https://simeononsecurity.com/ai-collaboration-course-start/)
+[Torna al curs de col·laboració amb IA](/ai-collaboration-course-start/)
 
 **Connecta els agents de programació amb fonts revisades**, no amb una identitat de publicació. La persona col·laboradora carrega POL-01, captura la base protegida i prepara PROP-042 en una branca. La persona mantenidora configura les comprovacions de coherència abans de començar les propostes habituals. Aquesta lliçó explica com conservar proves i detectar implementacions que no coincideixen.
 

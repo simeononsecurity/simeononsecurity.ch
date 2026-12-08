@@ -328,7 +328,7 @@ Tres afirmaciones, ordenadas por confianza:
 2. **Consulta el aviso oficial y las medidas para Copy Fail:** **[CERT/CC VU#260001](https://www.kb.cert.org/vuls/id/260001/)**
 3. **Lee el análisis técnico de Dirty Frag** para entender el encadenamiento y por qué falla la mitigación de `algif_aead`: **[Análisis técnico de Dirty Frag](https://github.com/V4bel/dirtyfrag)**
 4. **Consulta las reglas y recompensas de kvmCTF** para ver la superficie de ataque del hipervisor: **[Descripción de kvmCTF](https://google.github.io/security-research/kvmctf/rules.html)**
-5. **Evalúa estas CVE en tu entorno** con nuestra herramienta en el navegador: **[Calculadora CVSS v3.1](https://simeononsecurity.com/cvss-calculator/)**
+5. **Evalúa estas CVE en tu entorno** con nuestra herramienta en el navegador: **[Calculadora CVSS v3.1](/cvss-calculator/)**
 6. **Refuerza lo que ejecutas ahora:** **[Cómo proteger tu entorno Docker y Kubernetes](/articles/how-to-secure-your-docker-and-kubernetes-environment/)**
 7. **Entiende a fondo las compensaciones de aislamiento:** **[Docker frente a máquinas virtuales 2026](/articles/docker-vs-vms/)**
 8. **Reduce privilegios cuando no puedas añadir un límite:** **[Control de acceso de mínimo privilegio en Linux](/articles/mastering-least-privilege-access-control-linux/)**

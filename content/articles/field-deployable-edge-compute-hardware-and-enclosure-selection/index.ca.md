@@ -59,7 +59,7 @@ Dues filosofies dominen les configuracions edge compactes. Tria la correcta d'en
 
 El maquinari per a configuracions edge compactes no és el mateix que un servidor de bastidor de col·locació. **El volum, el consum elèctric i la calor generada importen més que el nombre brut de nuclis.**
 
-- Un **thin client** reutilitzat com a tallafoc o host d'hipervisor lleuger, com el [HP t740](https://amzn.to/3Td6xJE) de la nostra [guia econòmica de muntatge pfSense 10G](https://simeononsecurity.com/guides/budget-friendly-10g-pfsense-build-hp-t740/), consumeix 50 watts o menys i ocupa aproximadament un litre.
+- Un **thin client** reutilitzat com a tallafoc o host d'hipervisor lleuger, com el [HP t740](https://amzn.to/3Td6xJE) de la nostra [guia econòmica de muntatge pfSense 10G](/guides/budget-friendly-10g-pfsense-build-hp-t740/), consumeix 50 watts o menys i ocupa aproximadament un litre.
 - Un **aparell tallafoc mini PC sense ventilador**, com el [Protectli Vault](https://www.protectli.com/), renuncia a l'ampliació a canvi d'una carcassa tancada resistent a la pols i sense peces mòbils que es puguin espatllar.
 - Un **servidor de format petit** (Dell OptiPlex Micro, Lenovo ThinkCentre Tiny o similar) ofereix més marge per a RAM i emmagatzematge que un thin client i continua cabent en una maleta de transport.
 - Un **clúster d'ordinadors d'una sola placa** (Raspberry Pi 4/5 o similar) redueix pes i consum per a càrregues sense dependència d'x86.
@@ -161,4 +161,4 @@ El maquinari i les carcasses resolen només la meitat del problema. L'altra meit
 
 Per a la connectivitat i la seguretat de la mateixa configuració, consulta [la tercera part: connectivitat i seguretat de dades per a nodes edge](/articles/field-deployable-connectivity-and-data-security-for-edge-nodes/). Per als detalls petits que és fàcil oblidar, llegeix [la quarta part: consells breus de TI de camp](/articles/field-it-tidbits-beyond-the-mini-datacenter/).
 
-Si vols un punt de partida concret i econòmic per a les capes de càlcul i tallafoc, la nostra [guia econòmica de muntatge pfSense 10G amb HP t740](https://simeononsecurity.com/guides/budget-friendly-10g-pfsense-build-hp-t740/) presenta un exemple real.
+Si vols un punt de partida concret i econòmic per a les capes de càlcul i tallafoc, la nostra [guia econòmica de muntatge pfSense 10G amb HP t740](/guides/budget-friendly-10g-pfsense-build-hp-t740/) presenta un exemple real.

@@ -12,7 +12,7 @@ coverAlt: "Un dépôt de code avec des vues distinctes de l’agent dans le term
 coverCaption: ""
 ---
 
-[Retour au cours sur le flux de travail pratique avec l’IA](https://simeononsecurity.com/effective-ai-course-start/)
+[Retour au cours sur le flux de travail pratique avec l’IA](/effective-ai-course-start/)
 
 **Un agent de programmation lit les fichiers, propose des modifications et exécute des outils dans un espace de travail.** Cette leçon vous guide dans une petite tâche sur un dépôt. Choisissez Codex dans l’application de bureau ChatGPT ou en CLI, Claude Code CLI ou OpenCode TUI. Examinez ensuite une modification avant de l’accepter.
 
@@ -255,4 +255,4 @@ if __name__ == "__main__":
 
 **Continuez avec [Fenêtres de contexte et transferts](/articles/effective-ai-context-window-management/)**. Vous conserverez une note utile pour une nouvelle session.
 
-**Navigation du cours :** [Précédent : Paquets de tâches](/articles/effective-ai-task-packets/), [Plan du cours](https://simeononsecurity.com/effective-ai-course-start/).
+**Navigation du cours :** [Précédent : Paquets de tâches](/articles/effective-ai-task-packets/), [Plan du cours](/effective-ai-course-start/).

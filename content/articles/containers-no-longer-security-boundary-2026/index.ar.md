@@ -328,7 +328,7 @@ echo 1 | tee /proc/sys/vm/drop_caches
 2. **راجع الإشعار الرسمي وإرشادات التخفيف لعائلة Copy Fail:** **[CERT/CC VU#260001](https://www.kb.cert.org/vuls/id/260001/)**
 3. **اقرأ شرح Dirty Frag** لفهم ترابط الثغرتين وسبب فشل التخفيف عبر `algif_aead`: **[الشرح التقني لـ Dirty Frag](https://github.com/V4bel/dirtyfrag)**
 4. **راجع قواعد ومستويات مكافآت kvmCTF** لمعرفة حجم سطح هجوم الهايبرفايزر: **[نظرة عامة على kvmCTF](https://google.github.io/security-research/kvmctf/rules.html)**
-5. **قيّم CVE في بيئتك** باستخدام أداتنا المحلية: **[حاسبة CVSS v3.1](https://simeononsecurity.com/cvss-calculator/)**
+5. **قيّم CVE في بيئتك** باستخدام أداتنا المحلية: **[حاسبة CVSS v3.1](/cvss-calculator/)**
 6. **قوِّ ما تشغّله الآن:** **[كيفية تأمين بيئة Docker وKubernetes](/articles/how-to-secure-your-docker-and-kubernetes-environment/)**
 7. **افهم مفاضلة العزل بالتفصيل:** **[Docker مقابل الآلات الافتراضية 2026](/articles/docker-vs-vms/)**
 8. **قلّل الامتيازات حيثما تعذر إضافة حد عزل:** **[إدارة الوصول بأقل امتياز على Linux](/articles/mastering-least-privilege-access-control-linux/)**

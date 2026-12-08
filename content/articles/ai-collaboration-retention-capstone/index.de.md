@@ -12,7 +12,7 @@ coverAlt: "Illustration von Fachleuten, die gemeinsame Projektarbeit in einem Cy
 coverCaption: ""
 ---
 
-[Zurück zum KI-Zusammenarbeitskurs](https://simeononsecurity.com/ai-collaboration-course-start/)
+[Zurück zum KI-Zusammenarbeitskurs](/ai-collaboration-course-start/)
 
 **Liefere PROP-042 zweimal**, einmal über GitHub-first und einmal über GitHub mit Confluence und Jira. Du trägst bei, getrennte Verantwortliche prüfen und autorisierte Veröffentlichende wenden die Änderung an. Verwende nach den vorherigen Lektionen isolierte synthetische Sandboxes. Das Capstone prüft den vollständigen Ablauf einschließlich Ablehnung, Wiederherstellung und unabhängiger Übergabe, nicht nur die Textqualität des Assistenten.
 
@@ -25,7 +25,7 @@ coverCaption: ""
 
 ## Vor dem Start
 
-**Voraussetzungen:** vorherige [Kursmodule](https://simeononsecurity.com/ai-collaboration-course-start/), genehmigter Sandbox-Zugriff und getrennte Prüfende. **Zeitplanung:** acht bis zwölf Stunden über mehrere Sitzungen plus unabhängige Prüfung. Die tatsächliche Zeit hängt von Kontoeinrichtung und Reparaturen ab. **Schwierigkeit:** fortgeschritten.
+**Voraussetzungen:** vorherige [Kursmodule](/ai-collaboration-course-start/), genehmigter Sandbox-Zugriff und getrennte Prüfende. **Zeitplanung:** acht bis zwölf Stunden über mehrere Sitzungen plus unabhängige Prüfung. Die tatsächliche Zeit hängt von Kontoeinrichtung und Reparaturen ab. **Schwierigkeit:** fortgeschritten.
 
 **Erforderliche Artefakte:** Charta, Karte, Richtlinie, Adapter, Baseline, Manifest, korrigierter Vorschlag, Eigentümerprüfungen, Ledger, Wiederherstellungsprotokoll und Übergabe. Fehlende planabhängige Berechtigungen blockieren den Abschluss. Sie werden nicht als angenommene Erfolge behandelt.
 
@@ -296,4 +296,4 @@ Prüfdatum: von den Pilotverantwortlichen festgelegt
 
 ## Nächste Schritte
 
-**Kehre zum [Kurs-Hub](https://simeononsecurity.com/ai-collaboration-course-start/)** zurück, um fehlende Kontrollen zu prüfen. Vergleiche deine Umsetzung mit dem [Framework-Artikel](/articles/one-source-many-tools-ai-collaboration-framework/), bevor du einen weiteren Pilot auswählst.
+**Kehre zum [Kurs-Hub](/ai-collaboration-course-start/)** zurück, um fehlende Kontrollen zu prüfen. Vergleiche deine Umsetzung mit dem [Framework-Artikel](/articles/one-source-many-tools-ai-collaboration-framework/), bevor du einen weiteren Pilot auswählst.

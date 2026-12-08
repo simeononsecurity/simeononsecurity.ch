@@ -11,7 +11,7 @@ cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.w
 coverAlt: "Ilustrație cu profesioniști care revizuiesc împreună munca unui proiect într-un spațiu de lucru pentru securitate cibernetică"
 coverCaption: ""
 ---
-[Înapoi la cursul de colaborare AI](https://simeononsecurity.com/ai-collaboration-course-start/)
+[Înapoi la cursul de colaborare AI](/ai-collaboration-course-start/)
 
 **După aprobarea statutului, responsabilul creează limita de publicare cu prioritate pentru GitHub.** Cerințele, configurația, politica și runbookurile se află într-un singur depozit temporar. Colaboratorii propun modificări prin Issues și pull requesturi. Stabilește unde se găsesc faptele aprobate și blochează schimbările neverificate înainte de conectarea agenților.
 

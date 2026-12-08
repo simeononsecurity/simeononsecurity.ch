@@ -10,7 +10,7 @@ coverAlt: "スーパーヒーローのマントを着たアニメキャラクタ
 coverCaption: "サイバーセキュリティの面接で潜在能力を引き出す。"
 ---
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Cybersecurity Interview Questions：その答えとアドバイス
 

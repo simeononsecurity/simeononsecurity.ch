@@ -12,7 +12,7 @@ coverCaption: "Superar los obstáculos: Navegar por los marcos cambiantes de la 
 
 **Navegar por el cambiante panorama de los marcos de trabajo: Implicaciones para los profesionales de la ciberseguridad**.
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Introducción
 

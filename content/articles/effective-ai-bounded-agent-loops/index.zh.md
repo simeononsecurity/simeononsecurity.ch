@@ -12,7 +12,7 @@ coverAlt: "一个小型代理循环从编辑进入测试、重试决策，再将
 coverCaption: ""
 ---
 
-[返回实用 AI 工作流课程](https://simeononsecurity.com/effective-ai-course-start/)
+[返回实用 AI 工作流课程](/effective-ai-course-start/)
 
 **目标循环会重复执行，直到明确的结果通过检查或触发停止规则。** 有用的循环会读取当前状态，执行一个范围明确的操作，检查结果，并记录发生的情况。“继续尝试”这样的开放式指令没有可靠的完成规则。
 
@@ -148,4 +148,4 @@ if __name__ == "__main__":
 
 继续学习可选的[专业代理评估](/articles/effective-ai-specialized-agent-evaluation/)，或直接进入[AI 工作流课程结业项目](/articles/effective-ai-capstone/)。如需了解运行时选项，请阅读[代理运行框架指南](/articles/best-ai-agent-harnesses/)。
 
-**课程导航：**[上一课：代理委派](/articles/effective-ai-agent-delegation/)，[课程大纲](https://simeononsecurity.com/effective-ai-course-start/)。
+**课程导航：**[上一课：代理委派](/articles/effective-ai-agent-delegation/)，[课程大纲](/effective-ai-course-start/)。

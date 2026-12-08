@@ -11,7 +11,7 @@ coverAlt: "Een groep professionals die samenwerken om een schild te beschermen d
 coverCaption: "Ontketen de kracht van gezamenlijke bescherming tegen cyberbeveiliging."
 ---
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Moet ik een deel van de cyberbeveiliging uitbesteden?
 

@@ -59,7 +59,7 @@ Duas abordagens dominam as montagens edge compactas. Escolher a certa desde o in
 
 O hardware de montagens edge compactas difere de um servidor em rack de colocation. **Volume, consumo de energia e calor gerado importam mais que a contagem bruta de núcleos.**
 
-- Um **thin client** reaproveitado como firewall ou host leve de hipervisor, como o [HP t740](https://amzn.to/3Td6xJE) abordado em nosso [guia econômico de montagem pfSense 10G](https://simeononsecurity.com/guides/budget-friendly-10g-pfsense-build-hp-t740/), consome 50 watts ou menos e ocupa cerca de um litro.
+- Um **thin client** reaproveitado como firewall ou host leve de hipervisor, como o [HP t740](https://amzn.to/3Td6xJE) abordado em nosso [guia econômico de montagem pfSense 10G](/guides/budget-friendly-10g-pfsense-build-hp-t740/), consome 50 watts ou menos e ocupa cerca de um litro.
 - Um **appliance de firewall mini PC sem ventoinha**, como o [Protectli Vault](https://www.protectli.com/), troca capacidade de expansão por um gabinete fechado, resistente à poeira e sem peças móveis que possam falhar.
 - Um **servidor de formato pequeno** (Dell OptiPlex Micro, Lenovo ThinkCentre Tiny ou similar) oferece mais espaço para RAM e armazenamento que um thin client, mas ainda cabe numa maleta.
 - Um **cluster de computadores de placa única** (Raspberry Pi 4/5 ou similar) reduz peso e consumo para cargas sem dependência de x86.
@@ -161,4 +161,4 @@ Hardware e gabinetes resolvem apenas metade do problema. A outra metade é mante
 
 Para conectividade e segurança da mesma montagem, leia [a terceira parte: conectividade e segurança de dados para nós edge](/articles/field-deployable-connectivity-and-data-security-for-edge-nodes/). Os detalhes menores que passam despercebidos estão em [a quarta parte: dicas rápidas de TI de campo](/articles/field-it-tidbits-beyond-the-mini-datacenter/).
 
-Se você busca um ponto de partida concreto e econômico para as camadas de computação e firewall, nosso [guia econômico de montagem pfSense 10G com HP t740](https://simeononsecurity.com/guides/budget-friendly-10g-pfsense-build-hp-t740/) apresenta um exemplo real.
+Se você busca um ponto de partida concreto e econômico para as camadas de computação e firewall, nosso [guia econômico de montagem pfSense 10G com HP t740](/guides/budget-friendly-10g-pfsense-build-hp-t740/) apresenta um exemplo real.

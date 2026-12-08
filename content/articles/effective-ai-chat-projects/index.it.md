@@ -12,7 +12,7 @@ coverAlt: "Due spazi di lavoro IA organizzati con un brief di progetto, file di 
 coverCaption: ""
 ---
 
-[Torna al corso sul flusso di lavoro pratico con l’IA](https://simeononsecurity.com/effective-ai-course-start/)
+[Torna al corso sul flusso di lavoro pratico con l’IA](/effective-ai-course-start/)
 
 **Crea un progetto quando più conversazioni hanno lo stesso scopo.** Raccogli in un unico posto le istruzioni stabili e i file di riferimento approvati. Mantieni ogni conversazione concentrata su un’attività. Questa lezione usa un laboratorio comunitario fittizio per esercitarti senza dati privati.
 
@@ -140,4 +140,4 @@ Indica la modifica fattuale, il file fonte e il marcatore. Non inviare il messag
 
 **Continua con [Contesto del repository in AGENTS.md](/articles/effective-ai-agents-md-context/)**. La lezione successiva passa da un progetto di chat a un repository di codice locale.
 
-**Navigazione del corso:** [Precedente: Fondamenti del flusso di lavoro](/articles/effective-ai-workflow-foundations/), [Indice del corso](https://simeononsecurity.com/effective-ai-course-start/).
+**Navigazione del corso:** [Precedente: Fondamenti del flusso di lavoro](/articles/effective-ai-workflow-foundations/), [Indice del corso](/effective-ai-course-start/).

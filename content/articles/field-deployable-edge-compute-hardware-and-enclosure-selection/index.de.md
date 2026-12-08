@@ -59,7 +59,7 @@ Bei kompakten Edge-Systemen gibt es zwei vorherrschende Konzepte. Die frühzeiti
 
 Hardware für kompakte Edge-Systeme unterscheidet sich von einem Server in einem Colocation-Rack. **Volumen, Leistungsaufnahme und Wärmeabgabe sind wichtiger als die reine Kernzahl.**
 
-- Ein **Thin Client**, der als Firewall oder leichter Hypervisor-Host dient, etwa der [HP t740](https://amzn.to/3Td6xJE) aus unserem [preisgünstigen Leitfaden für einen 10G-pfSense-Aufbau](https://simeononsecurity.com/guides/budget-friendly-10g-pfsense-build-hp-t740/), verbraucht höchstens 50 Watt und nimmt ungefähr einen Liter Volumen ein.
+- Ein **Thin Client**, der als Firewall oder leichter Hypervisor-Host dient, etwa der [HP t740](https://amzn.to/3Td6xJE) aus unserem [preisgünstigen Leitfaden für einen 10G-pfSense-Aufbau](/guides/budget-friendly-10g-pfsense-build-hp-t740/), verbraucht höchstens 50 Watt und nimmt ungefähr einen Liter Volumen ein.
 - Ein **lüfterloses Mini-PC-Firewallgerät**, etwa der [Protectli Vault](https://www.protectli.com/), bietet weniger Erweiterungsmöglichkeiten, hat dafür ein geschlossenes, staubbeständiges Gehäuse ohne bewegliche Teile, die ausfallen können.
 - Ein **Small-Form-Factor-Server** (Dell OptiPlex Micro, Lenovo ThinkCentre Tiny oder vergleichbar) bietet mehr Spielraum für RAM und Speicher als ein Thin Client und passt dennoch in einen Transportkoffer.
 - Ein **Cluster aus Einplatinencomputern** (Raspberry Pi 4/5 oder ähnlich) verringert Gewicht und Leistungsaufnahme bei Arbeitslasten ohne x86-Abhängigkeit.
@@ -161,4 +161,4 @@ Hardware und Gehäuse lösen nur die halbe Aufgabe. Die andere Hälfte besteht d
 
 Für Vernetzung und Sicherheit desselben Systems siehe [Teil drei: Konnektivität und Datensicherheit für Edge-Knoten](/articles/field-deployable-connectivity-and-data-security-for-edge-nodes/). Die kleineren, leicht zu vergessenden Details stehen in [Teil vier: IT-Tipps für den Feldeinsatz](/articles/field-it-tidbits-beyond-the-mini-datacenter/).
 
-Wenn du einen konkreten, preisgünstigen Einstieg für die Rechen- und Firewall-Schicht suchst, zeigt unser [preiswerter 10G-pfSense-Aufbau mit dem HP t740](https://simeononsecurity.com/guides/budget-friendly-10g-pfsense-build-hp-t740/) ein reales Beispiel.
+Wenn du einen konkreten, preisgünstigen Einstieg für die Rechen- und Firewall-Schicht suchst, zeigt unser [preiswerter 10G-pfSense-Aufbau mit dem HP t740](/guides/budget-friendly-10g-pfsense-build-hp-t740/) ein reales Beispiel.

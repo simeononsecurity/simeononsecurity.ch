@@ -12,7 +12,7 @@ coverAlt: "Illustration de professionnels qui examinent un projet partagé dans 
 coverCaption: ""
 ---
 
-[Retour au cours de collaboration avec l’IA](https://simeononsecurity.com/ai-collaboration-course-start/)
+[Retour au cours de collaboration avec l’IA](/ai-collaboration-course-start/)
 
 **L’administrateur définit les responsabilités au travail avant de connecter les outils de discussion.** Les responsables produit et opérations publient les exigences et les procédures dans Confluence Cloud. Jira Cloud coordonne la livraison. GitHub gère l’implémentation. Créez des environnements de test dédiés après avoir établi les bases, car une autorisation erronée expose des informations indépendamment du comportement du modèle.
 

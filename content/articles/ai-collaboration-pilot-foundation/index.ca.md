@@ -12,7 +12,7 @@ coverAlt: "Il·lustració de professionals que revisen el treball compartit d'un
 coverCaption: ""
 ---
 
-[Torna al curs de col·laboració amb IA](https://simeononsecurity.com/ai-collaboration-course-start/)
+[Torna al curs de col·laboració amb IA](/ai-collaboration-course-start/)
 
 **Comença amb una carta de pilot aprovada**, no amb la instal·lació d'un connector. Tu, el propietari del producte, el propietari d'operacions i el mantenidor del repositori establiu un servei d'exportació fictici. Fes-ho abans de qualsevol dels dos recorreguts d'implementació, en un repositori d'un sol ús i un entorn de treball aïllat. L'objectiu és separar els requisits aprovats de les propostes i del comportament implementat.
 

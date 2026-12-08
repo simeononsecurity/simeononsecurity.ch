@@ -14,7 +14,7 @@ coverCaption: "Desbloquee su potencial profesional en ciberseguridad con formaci
 
 En el panorama digital actual, la ciberseguridad se ha convertido en una preocupación fundamental tanto para las personas como para las organizaciones. A medida que las amenazas cibernéticas siguen evolucionando, la demanda de profesionales cualificados en ciberseguridad va en aumento. Una pregunta común entre los aspirantes a profesionales es si es necesario un título para seguir una carrera en ciberseguridad y qué especialidad sería la más beneficiosa. En este artículo, analizaremos la importancia de una titulación en ciberseguridad, hablaremos de las especializaciones pertinentes y ofreceremos información sobre vías alternativas para entrar en este campo.
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Introducción
 

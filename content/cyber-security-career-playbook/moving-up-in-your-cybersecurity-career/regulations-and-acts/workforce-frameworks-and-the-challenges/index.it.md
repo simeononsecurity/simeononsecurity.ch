@@ -12,7 +12,7 @@ coverCaption: "Superare gli ostacoli: Come muoversi in un contesto lavorativo in
 
 **Navigare nel mutevole panorama dei quadri della forza lavoro: Implicazioni per i professionisti della sicurezza informatica**
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Introduzione
 

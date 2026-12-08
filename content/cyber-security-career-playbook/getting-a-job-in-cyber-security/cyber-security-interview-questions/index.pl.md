@@ -10,7 +10,7 @@ coverAlt: "Postać z kreskówki ubrana w pelerynę superbohatera, trzymająca ta
 coverCaption: "Uwolnij swój potencjał podczas rozmów kwalifikacyjnych dotyczących cyberbezpieczeństwa."
 ---
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Pytania na rozmowę kwalifikacyjną dotyczącą cyberbezpieczeństwa: Odpowiedzi i porady
 

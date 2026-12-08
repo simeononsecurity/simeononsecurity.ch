@@ -12,7 +12,7 @@ coverAlt: "Ilustrație cu profesioniști care revizuiesc împreună munca unui p
 coverCaption: ""
 ---
 
-[Înapoi la cursul de colaborare AI](https://simeononsecurity.com/ai-collaboration-course-start/)
+[Înapoi la cursul de colaborare AI](/ai-collaboration-course-start/)
 
 **Adaugă recuperarea informațiilor după ce funcționează controalele de publicare.** Începe cu MAP-01 și ID-uri exacte ale surselor, apoi folosește căutarea nativă pentru înregistrări necunoscute. Generarea augmentată prin regăsire, sau RAG, rămâne un nivel opțional de descoperire. Proprietarul sursei îi stabilește autoritatea, iar editorul verifică sursele actuale înaintea scrierilor cu consecințe. Lecția se aplică ambelor trasee de laborator.
 

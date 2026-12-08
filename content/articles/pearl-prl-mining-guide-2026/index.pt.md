@@ -489,16 +489,16 @@ Quatro afirmações, em ordem de confiança:
 3. **Escolha uma porta do pool** adequada ao seu hashrate real: **[LuckyPool Pearl](https://pearl.luckypool.io)**
 4. **Compare a distribuição de hashrate dos pools** antes de decidir: **[Estatísticas dos pools de mineração de Pearl](https://miningpoolstats.stream/pearl)**
 5. **Calcule primeiro o custo de energia**, pois a eletricidade determina se a mineração é rentável: **[Monte um equipamento de renda passiva rentável](/other/creating-profitable-low-powered-crypto-miners/)**
-6. **Aplique as práticas de ajuste para várias GPUs** do nosso outro guia de mineração por trabalho útil: **[Mineração eficiente de Spacemesh com várias GPUs](https://simeononsecurity.com/other/efficient-spacemesh-mining-multiple-gpus-guide/)**
+6. **Aplique as práticas de ajuste para várias GPUs** do nosso outro guia de mineração por trabalho útil: **[Mineração eficiente de Spacemesh com várias GPUs](/other/efficient-spacemesh-mining-multiple-gpus-guide/)**
 
 ## Artigos relacionados
 
 | Artigo | Conteúdo |
 |---|---|
-| **[Mineração eficiente de Spacemesh com várias GPUs](https://simeononsecurity.com/other/efficient-spacemesh-mining-multiple-gpus-guide/)** | Ajustes para várias GPUs e gerenciamento de energia em outra rede de trabalho útil |
+| **[Mineração eficiente de Spacemesh com várias GPUs](/other/efficient-spacemesh-mining-multiple-gpus-guide/)** | Ajustes para várias GPUs e gerenciamento de energia em outra rede de trabalho útil |
 | **[Monte um equipamento de renda passiva rentável](/other/creating-profitable-low-powered-crypto-miners/)** | Dimensionamento do hardware de mineração segundo o custo de eletricidade antes da compra |
 | **[IA local em 2026: um modelo 27B supera o Sonnet 4.6](/articles/local-ai-2026-build-your-rig-now/)** | O que as mesmas GPUs fazem ao executar inferência local em vez de mineração |
-| **[Minere Verus no Android: guia simples para mineração no celular](https://simeononsecurity.com/other/mine-verus-on-android-guide/)** | Mineração com CPU em hardware que você já possui |
+| **[Minere Verus no Android: guia simples para mineração no celular](/other/mine-verus-on-android-guide/)** | Mineração com CPU em hardware que você já possui |
 
 ## Referências
 

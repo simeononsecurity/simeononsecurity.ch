@@ -12,7 +12,7 @@ coverAlt: "Cliente de IA ligado a um servidor de documentação só de leitura, 
 coverCaption: ""
 ---
 
-[Voltar ao curso Fluxo de trabalho prático com IA](https://simeononsecurity.com/effective-ai-course-start/)
+[Voltar ao curso Fluxo de trabalho prático com IA](/effective-ai-course-start/)
 
 **Use um servidor MCP quando uma tarefa precisar de uma ferramenta reutilizável ou de informação atualizada fora do projeto.** O Model Context Protocol, ou MCP, define como cliente e servidor trocam informações sobre ferramentas, recursos e prompts. Uma entrada de servidor não prova que a ferramenta funciona. Esta lição testa uma ligação de documentação só de leitura.
 
@@ -112,4 +112,4 @@ codex mcp list
 
 **Continue com [Verificação dos resultados da IA](/articles/effective-ai-output-verification/).** Para extensões mais amplas, leia o [guia do site sobre extensões do Claude Code e ferramentas MCP](/articles/claude-code-plugins-skills-mcp-tools/).
 
-**Navegação do curso:** [Anterior: Gestão do contexto](/articles/effective-ai-context-window-management/), [Índice do curso](https://simeononsecurity.com/effective-ai-course-start/).
+**Navegação do curso:** [Anterior: Gestão do contexto](/articles/effective-ai-context-window-management/), [Índice do curso](/effective-ai-course-start/).

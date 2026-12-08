@@ -12,7 +12,7 @@ coverAlt: "Übungsbereich für Einsteiger mit Terminal-, Python- und Git-Symbole
 coverCaption: ""
 ---
 
-[Zurück zum praktischen KI-Workflow-Kurs](https://simeononsecurity.com/effective-ai-course-start/)
+[Zurück zum praktischen KI-Workflow-Kurs](/effective-ai-course-start/)
 
 **Richte einen sicheren Übungsbereich ein, bevor du einen Agenten verwendest.** Lektion 1 und 2 funktionieren ohne dieses Labor im Browser. Kehre vor Lektion 3 hierher zurück, wenn du den vollständigen Kurs absolvieren möchtest. Für die praktischen Programmierlektionen brauchst du Git, Python 3.10 oder neuer und einen Coding-Agenten. Im Studienpfad ersetzen gekennzeichnete manuelle Aufgaben nicht verfügbare Agentenaktionen.
 
@@ -146,4 +146,4 @@ git status --short
 
 **Fahre mit dem [zuverlässigen KI-Workflow](/articles/effective-ai-workflow-foundations/) fort.** Die erste Übung verwendet dieselbe synthetische Werkstatt, bevor ein Werkzeug echte Dateien erhält.
 
-**Kursnavigation:** [Kursübersicht](https://simeononsecurity.com/effective-ai-course-start/).
+**Kursnavigation:** [Kursübersicht](/effective-ai-course-start/).

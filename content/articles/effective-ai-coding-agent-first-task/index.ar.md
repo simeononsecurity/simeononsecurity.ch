@@ -12,7 +12,7 @@ coverAlt: "مستودع برمجي يعرض الوكيل في الطرفية و�
 coverCaption: ""
 ---
 
-[العودة إلى دورة سير العمل العملي للذكاء الاصطناعي](https://simeononsecurity.com/effective-ai-course-start/)
+[العودة إلى دورة سير العمل العملي للذكاء الاصطناعي](/effective-ai-course-start/)
 
 **يقرأ وكيل البرمجة الملفات، ويقترح تعديلات، ويشغّل الأدوات داخل مساحة عمل.** في هذا الدرس، ستنفّذ مهمة صغيرة في مستودع. اختر Codex في تطبيق ChatGPT لسطح المكتب أو في CLI، أو Claude Code CLI، أو OpenCode TUI. ثم راجع التغيير قبل قبوله.
 
@@ -255,4 +255,4 @@ if __name__ == "__main__":
 
 **تابع إلى [نوافذ السياق وتسليم العمل](/articles/effective-ai-context-window-management/)**. ستحتفظ بسجل مفيد لجلسة جديدة.
 
-**التنقل في الدورة:** [السابق: حزم المهام](/articles/effective-ai-task-packets/)، [مخطط الدورة](https://simeononsecurity.com/effective-ai-course-start/).
+**التنقل في الدورة:** [السابق: حزم المهام](/articles/effective-ai-task-packets/)، [مخطط الدورة](/effective-ai-course-start/).

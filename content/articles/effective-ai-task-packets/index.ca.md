@@ -12,7 +12,7 @@ coverAlt: "Una petició vaga reformulada com un paquet breu de tasques amb font,
 coverCaption: ""
 ---
 
-[Torna al curs pràctic de fluxos de treball amb IA](https://simeononsecurity.com/effective-ai-course-start/)
+[Torna al curs pràctic de fluxos de treball amb IA](/effective-ai-course-start/)
 
 **Una bona instrucció descriu la feina i com n’avaluaràs el resultat.** Afegir paraules no resol la manca d’àmbit. Aquesta lliçó converteix una petició vaga en un paquet de tasques per al laboratori del curs.
 
@@ -116,4 +116,4 @@ Informe: fitxers modificats, ordres, resultats observats i qüestions pendents.
 
 **Continua amb [La teva primera tasca amb un agent de programació](/articles/effective-ai-coding-agent-first-task/)**. Utilitza el paquet per guiar un petit canvi al laboratori.
 
-**Navegació del curs:** [Anterior: Context del repositori](/articles/effective-ai-agents-md-context/), [Esquema del curs](https://simeononsecurity.com/effective-ai-course-start/).
+**Navegació del curs:** [Anterior: Context del repositori](/articles/effective-ai-agents-md-context/), [Esquema del curs](/effective-ai-course-start/).

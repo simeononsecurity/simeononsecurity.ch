@@ -12,7 +12,7 @@ coverCaption: ""
 
 Specyfikacja **Departamentu Obrony (DoD) 5220.22-M** to standard sanityzacji danych, który określa proces bezpiecznego usuwania danych z cyfrowych nośników pamięci. Został on zaprojektowany w celu zapewnienia, że poufne informacje nie są możliwe do odzyskania przez osoby nieupoważnione. Specyfikacja obejmuje szeroki zakres cyfrowych nośników danych, w tym **dyski twarde, dyski półprzewodnikowe i nośniki wymienne, takie jak dyski USB i dyskietki**.
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Czym jest specyfikacja DoD 5220.22-M?
 

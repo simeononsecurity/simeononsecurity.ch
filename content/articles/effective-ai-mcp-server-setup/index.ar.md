@@ -12,7 +12,7 @@ coverAlt: "عميل ذكاء اصطناعي متصل بخادم توثيق لل�
 coverCaption: ""
 ---
 
-[العودة إلى دورة سير العمل العملي للذكاء الاصطناعي](https://simeononsecurity.com/effective-ai-course-start/)
+[العودة إلى دورة سير العمل العملي للذكاء الاصطناعي](/effective-ai-course-start/)
 
 **استخدم خادم MCP عندما تحتاج المهمة إلى أداة قابلة لإعادة الاستخدام أو معلومات حديثة خارج المشروع.** يحدد Model Context Protocol، أو MCP، كيفية تبادل العميل والخادم معلومات الأدوات والموارد والمطالبات. وجود إدخال للخادم لا يثبت أن الأداة تعمل. يختبر هذا الدرس اتصالًا واحدًا بتوثيق للقراءة فقط.
 
@@ -112,4 +112,4 @@ codex mcp list
 
 **تابع إلى [التحقق من مخرجات الذكاء الاصطناعي](/articles/effective-ai-output-verification/).** ولمزيد من الإضافات، اقرأ [دليل الموقع حول إضافات Claude Code وأدوات MCP](/articles/claude-code-plugins-skills-mcp-tools/).
 
-**التنقل في الدورة:** [السابق: إدارة السياق](/articles/effective-ai-context-window-management/)، [مخطط الدورة](https://simeononsecurity.com/effective-ai-course-start/).
+**التنقل في الدورة:** [السابق: إدارة السياق](/articles/effective-ai-context-window-management/)، [مخطط الدورة](/effective-ai-course-start/).

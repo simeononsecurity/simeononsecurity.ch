@@ -12,7 +12,7 @@ coverCaption: "Stijg boven de hindernissen uit: Navigeren door veranderende kade
 
 **Het veranderende landschap van personeelskaders navigeren: Gevolgen voor cyberbeveiligingsprofessionals**
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Introductie
 

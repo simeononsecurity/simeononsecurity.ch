@@ -12,7 +12,7 @@ coverAlt: "Illustrazione di professionisti che esaminano insieme il lavoro di pr
 coverCaption: ""
 ---
 
-[Torna al corso sulla collaborazione AI](https://simeononsecurity.com/ai-collaboration-course-start/)
+[Torna al corso sulla collaborazione AI](/ai-collaboration-course-start/)
 
 **Il collaboratore blocca PROP-042 prima dell'approvazione dei responsabili.** Un responsabile della pubblicazione su Confluence aggiorna i requisiti, un manutentore di GitHub integra l'implementazione e il team operativo pubblica il runbook. Jira registra ogni passaggio. Esegui queste attività dopo aver verificato le autorizzazioni, perché i tre sistemi non formano un'unica transazione atomica. Il registro di pubblicazione rende visibili le consegne incomplete.
 

@@ -12,7 +12,7 @@ coverAlt: "Illustration von Fachleuten, die gemeinsam an einem Projekt in einer 
 coverCaption: ""
 ---
 
-[Zurück zum Kurs für KI-Zusammenarbeit](https://simeononsecurity.com/ai-collaboration-course-start/)
+[Zurück zum Kurs für KI-Zusammenarbeit](/ai-collaboration-course-start/)
 
 **Die Administration legt zuerst die Zuständigkeiten am Arbeitsplatz fest und verbindet danach Chattools.** Produkt- und Betriebsverantwortliche veröffentlichen Anforderungen und Runbooks in Confluence Cloud. Jira Cloud koordiniert die Auslieferung. GitHub verwaltet die Implementierung. Richte dedizierte Testumgebungen erst nach dem Fundament ein, denn eine falsche Berechtigung legt Informationen unabhängig vom Modellverhalten offen.
 

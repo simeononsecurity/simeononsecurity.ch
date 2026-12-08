@@ -12,7 +12,7 @@ coverAlt: "网络安全工作空间中，专业人员共同审查项目工作的
 coverCaption: ""
 ---
 
-[返回 AI 协作课程](https://simeononsecurity.com/ai-collaboration-course-start/)
+[返回 AI 协作课程](/ai-collaboration-course-start/)
 
 **发布控制有效后，再添加检索。**从 MAP-01 和准确的来源 ID 开始，使用原生搜索查找未知记录。检索增强生成（RAG）仍是可选的发现层。来源所有者决定权威性，发布者在执行重要写入前检查当前来源。本课适用于两种实验流程。
 

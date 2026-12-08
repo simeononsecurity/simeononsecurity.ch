@@ -12,7 +12,7 @@ coverCaption: "デジタルセキュリティを確保するサイバーセキ�
 
 **サイバーセキュリティ・アナリストの給与：エントリーレベル～プロ**まで
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## はじめに
 

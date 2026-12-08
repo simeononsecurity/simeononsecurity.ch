@@ -12,7 +12,7 @@ coverAlt: "ਇੱਕ ਸਮੀਖਿਆ-ਪੱਤਰ AI ਦਾਅਵੇ ਦੀ �
 coverCaption: ""
 ---
 
-[ਵਿਹਾਰਕ AI ਕਾਰਜ-ਪ੍ਰਵਾਹ ਕੋਰਸ ਵੱਲ ਵਾਪਸ ਜਾਓ](https://simeononsecurity.com/effective-ai-course-start/)
+[ਵਿਹਾਰਕ AI ਕਾਰਜ-ਪ੍ਰਵਾਹ ਕੋਰਸ ਵੱਲ ਵਾਪਸ ਜਾਓ](/effective-ai-course-start/)
 
 **AI ਨਤੀਜਾ ਤਦ ਹੀ ਮਨਜ਼ੂਰ ਕਰੋ ਜਦੋਂ ਕੰਮ ਲਈ ਢੁੱਕਵੇਂ ਸਬੂਤ ਦੀ ਜਾਂਚ ਕਰ ਲਵੋ।** ਸਾਫ਼-ਸੁਥਰੀ ਵਿਆਖਿਆ, ਸੰਰਚਿਤ ਟੂਲ ਅਤੇ ਹਰਾ ਟੈਸਟ ਸੁਨੇਹਾ ਵੱਖ-ਵੱਖ ਸਵਾਲਾਂ ਦੇ ਜਵਾਬ ਦਿੰਦੇ ਹਨ। ਇਹ ਪਾਠ ਵਰਕਸ਼ਾਪ ਲੈਬ ਲਈ ਇੱਕ ਸਾਂਝਾ ਸਮੀਖਿਆ ਰਿਕਾਰਡ ਬਣਾਉਂਦਾ ਹੈ।
 
@@ -125,4 +125,4 @@ python3 task_report.py tasks.json --status invalid
 
 **[ਏਜੰਟ ਸੌਂਪਣ](/articles/effective-ai-agent-delegation/) ਨਾਲ ਅੱਗੇ ਵਧੋ।** ਖਰਚੇ ਅਤੇ ਨਿੱਜਤਾ ਲਈ [ਪ੍ਰਦਾਤਾ ਰੂਟਿੰਗ](/articles/openrouter-provider-routing-quality-cost/) ਅਤੇ [ਸਥਾਨਕ AI ਦੀ ਨਿੱਜਤਾ ਹੱਦ](/articles/local-ai-privacy-boundary/) ਪੜ੍ਹੋ।
 
-**ਕੋਰਸ ਨੈਵੀਗੇਸ਼ਨ:** [ਪਿਛਲਾ: MCP ਸੈੱਟਅੱਪ](/articles/effective-ai-mcp-server-setup/), [ਕੋਰਸ ਰੂਪਰੇਖਾ](https://simeononsecurity.com/effective-ai-course-start/).
+**ਕੋਰਸ ਨੈਵੀਗੇਸ਼ਨ:** [ਪਿਛਲਾ: MCP ਸੈੱਟਅੱਪ](/articles/effective-ai-mcp-server-setup/), [ਕੋਰਸ ਰੂਪਰੇਖਾ](/effective-ai-course-start/).

@@ -10,7 +10,7 @@ coverAlt: "Eine Gruppe verschiedener Fachleute arbeitet gemeinsam an einem Cyber
 coverCaption: "Potenzial freisetzen: Befähigung von Cybersecurity-Fachleuten zum Erfolg"
 ---
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Einleitung
 

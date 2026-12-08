@@ -14,7 +14,7 @@ coverCaption: ""
 
 Das Verteidigungsministerium (DoD) hat kürzlich das DoD-Handbuch 8140.03 veröffentlicht, in dem das Programm zur Qualifizierung und Verwaltung von Cyberspace-Personal beschrieben wird. Das Programm zielt auf die Entwicklung und Aufrechterhaltung eines qualifizierten Cyberspace-Personals ab, das in Abstimmung mit den Streitkräften, Unternehmen und Betreibern von Missionssystemen arbeiten kann. Das Handbuch umfasst fünf Abschnitte, wobei jeder Abschnitt Einzelheiten zu verschiedenen Aspekten des Programms enthält.
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Zweck
 

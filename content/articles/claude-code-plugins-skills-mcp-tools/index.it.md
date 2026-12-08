@@ -286,7 +286,7 @@ record:
 
 **Scegli un problema ricorrente e un test di accettazione.** Prova l'estensione su un progetto usa-e-getta, poi conserva la combinazione più piccola che migliora il risultato. Aggiungi gestione della conoscenza, generazione media o automazione quando il lavoro richiede quegli output.
 
-**Per indicazioni collegate**, leggi il [confronto degli agenti di coding CLI](/articles/cli-coding-agents-comparison/) per scegliere l'agente. Usa il [corso sulla collaborazione con l'IA](https://simeononsecurity.com/ai-collaboration-course-start/) per requisiti, prove e responsabilità di revisione.
+**Per indicazioni collegate**, leggi il [confronto degli agenti di coding CLI](/articles/cli-coding-agents-comparison/) per scegliere l'agente. Usa il [corso sulla collaborazione con l'IA](/ai-collaboration-course-start/) per requisiti, prove e responsabilità di revisione.
 
 {{< centerbutton href="/ai-collaboration-course-start/" >}}
 Leggi il corso sulla collaborazione con l'IA

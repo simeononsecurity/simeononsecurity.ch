@@ -12,7 +12,7 @@ coverCaption: ""
 
 De **Department of Defense (DoD) 5220.22-M specificatie** is een standaard voor het opschonen van gegevens die het proces beschrijft voor het veilig wissen van gegevens van digitale opslagmedia. Het is ontworpen om ervoor te zorgen dat gevoelige informatie niet kan worden hersteld door onbevoegde personen. De specificatie heeft betrekking op een breed scala aan digitale opslagmedia, waaronder **harde schijven, solid-state drives en verwijderbare media zoals USB-stations en diskettes**.
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Wat is de DoD 5220.22-M specificatie?
 

@@ -20,7 +20,7 @@ coverAlt: Een kleine coderepository met een instructiebestand dat naar eisen, br
 coverCaption: ''
 ---
 
-[Terug naar de praktische AI-workflowcursus](https://simeononsecurity.com/effective-ai-course-start/)
+[Terug naar de praktische AI-workflowcursus](/effective-ai-course-start/)
 
 **Geef een codeeragent eerst een korte kaart voordat je wijzigingen vraagt.** Het instructiebestand noemt de gezaghebbende bron, relevante bestanden, testopdracht en grenzen. Kopieer niet het hele project en zet er geen geheimen in.
 
@@ -120,4 +120,4 @@ Bewerk de bestanden nog niet.
 
 **Ga verder met [Taakpakketten voor AI-agenten](/articles/effective-ai-task-packets/)** en zet de goedgekeurde eis om in een afgebakend wijzigingsverzoek.
 
-**Cursusnavigatie:** [Vorige: Chatprojecten](/articles/effective-ai-chat-projects/), [Cursusoverzicht](https://simeononsecurity.com/effective-ai-course-start/).
+**Cursusnavigatie:** [Vorige: Chatprojecten](/articles/effective-ai-chat-projects/), [Cursusoverzicht](/effective-ai-course-start/).

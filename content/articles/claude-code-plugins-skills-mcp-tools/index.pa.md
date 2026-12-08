@@ -286,7 +286,7 @@ record:
 
 **ਇੱਕ ਦੁਹਰਾਉਂਦੀ ਸਮੱਸਿਆ ਅਤੇ ਇੱਕ acceptance test ਚੁਣੋ।** disposable project ਉੱਤੇ matching extension ਟ੍ਰਾਇਲ ਕਰੋ, ਫਿਰ ਨਤੀਜਾ ਸੁਧਾਰਨ ਵਾਲਾ ਸਭ ਤੋਂ ਛੋਟਾ combination ਰੱਖੋ। knowledge management, media generation ਜਾਂ automation ਤਦੋਂ ਹੀ ਜੋੜੋ ਜਦੋਂ ਕੰਮ ਨੂੰ ਉਹ outputs ਚਾਹੀਦੇ ਹੋਣ।
 
-**ਸੰਬੰਧਿਤ ਮਾਰਗਦਰਸ਼ਨ ਲਈ**, agent ਚੁਣਦੇ ਸਮੇਂ [CLI ਕੋਡਿੰਗ ਏਜੰਟਾਂ ਦੀ ਤੁਲਨਾ](/articles/cli-coding-agents-comparison/) ਪੜ੍ਹੋ। requirements, evidence ਅਤੇ review responsibilities ਲਈ [AI collaboration course](https://simeononsecurity.com/ai-collaboration-course-start/) ਵਰਤੋ।
+**ਸੰਬੰਧਿਤ ਮਾਰਗਦਰਸ਼ਨ ਲਈ**, agent ਚੁਣਦੇ ਸਮੇਂ [CLI ਕੋਡਿੰਗ ਏਜੰਟਾਂ ਦੀ ਤੁਲਨਾ](/articles/cli-coding-agents-comparison/) ਪੜ੍ਹੋ। requirements, evidence ਅਤੇ review responsibilities ਲਈ [AI collaboration course](/ai-collaboration-course-start/) ਵਰਤੋ।
 
 {{< centerbutton href="/ai-collaboration-course-start/" >}}
 AI Collaboration Course ਪੜ੍ਹੋ

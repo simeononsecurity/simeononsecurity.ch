@@ -12,7 +12,7 @@ coverCaption: "¡Libere su potencial en ciberseguridad con cursos gratuitos para
 
 **Cursos de ciberseguridad en línea para principiantes**
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Introducción:
 La ciberseguridad es un campo crítico en la era digital actual, y para los principiantes, encontrar los recursos adecuados para empezar puede ser un desafío. Afortunadamente, existen varias plataformas y cursos gratuitos en línea que ofrecen excelentes oportunidades para que los principiantes aprendan los fundamentos de la ciberseguridad. En este artículo, exploraremos algunas de las principales plataformas y cursos que ofrecen formación gratuita en ciberseguridad para principiantes.

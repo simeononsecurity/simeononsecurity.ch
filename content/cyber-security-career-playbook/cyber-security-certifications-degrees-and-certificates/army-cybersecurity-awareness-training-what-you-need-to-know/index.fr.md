@@ -12,7 +12,7 @@ coverCaption: "Protéger la forteresse numérique : Renforcer les défenses de l
 
 **Formation de sensibilisation à la cybersécurité de l'armée : Ce qu'il faut savoir**
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Introduction :
 

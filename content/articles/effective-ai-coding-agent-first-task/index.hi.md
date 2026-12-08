@@ -12,7 +12,7 @@ coverAlt: "कोड रिपॉज़िटरी में टर्मिन
 coverCaption: ""
 ---
 
-[व्यावहारिक AI कार्यप्रवाह पाठ्यक्रम पर लौटें](https://simeononsecurity.com/effective-ai-course-start/)
+[व्यावहारिक AI कार्यप्रवाह पाठ्यक्रम पर लौटें](/effective-ai-course-start/)
 
 **कोडिंग एजेंट कार्यक्षेत्र में फ़ाइलें पढ़ता है, बदलाव सुझाता है और उपकरण चलाता है।** इस पाठ में आप रिपॉज़िटरी का एक छोटा काम करेंगे। ChatGPT डेस्कटॉप ऐप या CLI में Codex, Claude Code CLI अथवा OpenCode TUI चुनें। बदलाव स्वीकार करने से पहले उसकी समीक्षा करें।
 
@@ -255,4 +255,4 @@ if __name__ == "__main__":
 
 **[संदर्भ विंडो और हस्तांतरण](/articles/effective-ai-context-window-management/)** जारी रखें। आप नए सत्र के लिए उपयोगी रिकॉर्ड रखेंगे।
 
-**पाठ्यक्रम नेविगेशन:** [पिछला: कार्य पैकेट](/articles/effective-ai-task-packets/), [पाठ्यक्रम रूपरेखा](https://simeononsecurity.com/effective-ai-course-start/).
+**पाठ्यक्रम नेविगेशन:** [पिछला: कार्य पैकेट](/articles/effective-ai-task-packets/), [पाठ्यक्रम रूपरेखा](/effective-ai-course-start/).

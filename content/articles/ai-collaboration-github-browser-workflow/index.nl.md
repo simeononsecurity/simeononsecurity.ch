@@ -12,7 +12,7 @@ coverAlt: "Illustratie van professionals die gedeeld projectwerk in een cybersec
 coverCaption: ""
 ---
 
-[Terug naar de cursus over AI-samenwerking](https://simeononsecurity.com/ai-collaboration-course-start/)
+[Terug naar de cursus over AI-samenwerking](/ai-collaboration-course-start/)
 
 **Niet-programmerende bijdragers gebruiken dezelfde autoriteitsregels via de browser.** Je leest GitHub-bronnen, maakt met een goedgekeurde chattool een concept en dient een Issue of branchbewerking in. De maintainer voert controles uit en publiceert na beoordeling. Gebruik deze workflow nadat repositorybescherming actief is, zodat browsertoegang de controles van de coding-agent niet omzeilt.
 

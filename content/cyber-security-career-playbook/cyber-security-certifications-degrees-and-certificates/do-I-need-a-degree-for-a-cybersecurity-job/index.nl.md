@@ -14,7 +14,7 @@ coverCaption: "Ontgrendel het potentieel van uw cyberbeveiligingscarrière met o
 
 In het huidige digitale landschap is cyberbeveiliging een belangrijk aandachtspunt geworden voor zowel individuen als organisaties. Omdat cyberbedreigingen zich blijven ontwikkelen, neemt de vraag naar bekwame cyberbeveiligingsprofessionals toe. Een veelgestelde vraag onder aspirant-professionals is of een diploma nodig is voor een carrière in cyberbeveiliging en welke hoofdrichting het beste zou zijn. In dit artikel gaan we in op het belang van een graad in cyberbeveiliging, bespreken we relevante afstudeerrichtingen en geven we inzicht in alternatieve paden om dit vakgebied te betreden.
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Introductie
 

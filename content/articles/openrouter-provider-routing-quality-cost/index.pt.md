@@ -224,4 +224,4 @@ B =  $3.84 / 7 = $0.55
 4. **Registre o custo do resultado aceito** junto com latência, uso de cache e categorias de falha.
 5. **Verifique novamente após mudanças** nas versões do modelo, no comportamento do serviço ou nos preços do provedor.
 
-**Para fundamentos mais amplos de IA**, continue com [Conceitos básicos de IA](https://simeononsecurity.com/secai-plus/basic-ai-concepts/). Para permissões de agentes e controles de validação, leia [Protegendo sistemas de IA](https://simeononsecurity.com/secai-plus/securing-ai-systems/).
+**Para fundamentos mais amplos de IA**, continue com [Conceitos básicos de IA](/secai-plus/basic-ai-concepts/). Para permissões de agentes e controles de validação, leia [Protegendo sistemas de IA](/secai-plus/securing-ai-systems/).

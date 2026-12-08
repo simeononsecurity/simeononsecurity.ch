@@ -60,7 +60,7 @@ coverCaption: 'ARP और NDP की शक्ति को अनलॉक क�
 lastmod: 2026-10-08
 ---
 
-#### [नेटवर्क प्लस कोर्स पेज पर वापस जाने के लिए यहां क्लिक करें](https://simeononsecurity.com/network-plus-start)
+#### [नेटवर्क प्लस कोर्स पेज पर वापस जाने के लिए यहां क्लिक करें](/network-plus-start)
 
 ## परिचय
 

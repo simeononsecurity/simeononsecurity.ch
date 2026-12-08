@@ -12,7 +12,7 @@ coverAlt: "Репозиторий кода с отдельными предст�
 coverCaption: ""
 ---
 
-[Вернуться к курсу «Практический рабочий процесс с ИИ»](https://simeononsecurity.com/effective-ai-course-start/)
+[Вернуться к курсу «Практический рабочий процесс с ИИ»](/effective-ai-course-start/)
 
 **Агент для программирования читает файлы, предлагает изменения и запускает инструменты в рабочей области.** В этом уроке вы выполните небольшую задачу в репозитории. Выберите Codex в настольном приложении ChatGPT или CLI, Claude Code CLI либо OpenCode TUI. Затем проверьте изменение, прежде чем принимать его.
 
@@ -255,4 +255,4 @@ if __name__ == "__main__":
 
 **Продолжите с урока [Контекстные окна и передача работы](/articles/effective-ai-context-window-management/)**. Вы сохраните полезную запись для нового сеанса.
 
-**Навигация по курсу:** [Назад: Пакеты задач](/articles/effective-ai-task-packets/), [План курса](https://simeononsecurity.com/effective-ai-course-start/).
+**Навигация по курсу:** [Назад: Пакеты задач](/articles/effective-ai-task-packets/), [План курса](/effective-ai-course-start/).

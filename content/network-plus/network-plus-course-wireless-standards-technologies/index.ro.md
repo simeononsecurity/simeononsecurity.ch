@@ -11,7 +11,7 @@ coverAlt: "O ilustrație de desen animat care prezintă diferite dispozitive și
 coverCaption: "Eliberați puterea rețelelor fără fir"
 ---
 
-#### [Click Here to Return To the Network Plus Course Page](https://simeononsecurity.com/network-plus-start)
+#### [Click Here to Return To the Network Plus Course Page](/network-plus-start)
 
 Rețelele fără fir joacă un rol crucial în lumea noastră interconectată, permițând comunicarea și accesul la internet fără întreruperi. Ca parte a **Examenului de certificare CompTIA Network+**, este esențial să înțelegeți diverse standarde și tehnologii wireless. În acest articol, vom explora **standardele 802.11**, frecvențele, raza de acțiune, legarea canalelor, tipurile de antene, standardele de criptare și configurațiile SSID utilizate în mod obișnuit în rețelele wireless.
 

@@ -12,7 +12,7 @@ coverAlt: "Illustration de professionnels examinant un projet partagé dans un e
 coverCaption: ""
 ---
 
-[Retour au cours sur la collaboration IA](https://simeononsecurity.com/ai-collaboration-course-start/)
+[Retour au cours sur la collaboration IA](/ai-collaboration-course-start/)
 
 **Commencez par une charte de pilote approuvée**, pas par l’installation d’un connecteur. Vous, un responsable produit, un responsable des opérations et un responsable du dépôt établissez un service d’exportation fictif. Faites-le avant l’une ou l’autre piste d’implémentation, dans un dépôt jetable et un bac à sable professionnel. Le but consiste à séparer les exigences approuvées des suggestions et du comportement implémenté.
 

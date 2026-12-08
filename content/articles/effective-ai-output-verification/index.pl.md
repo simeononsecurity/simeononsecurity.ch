@@ -12,7 +12,7 @@ coverAlt: "Arkusz kontroli porównuje twierdzenie AI z plikiem źródłowym, dif
 coverCaption: ""
 ---
 
-[Wróć do kursu Praktyczny przepływ pracy z AI](https://simeononsecurity.com/effective-ai-course-start/)
+[Wróć do kursu Praktyczny przepływ pracy z AI](/effective-ai-course-start/)
 
 **Zaakceptuj wynik AI dopiero po sprawdzeniu dowodów odpowiednich do zadania.** Dopracowane wyjaśnienie, skonfigurowane narzędzie i zielony komunikat o testach odpowiadają na różne pytania. Ta lekcja tworzy jeden zapis przeglądu dla warsztatowego laboratorium.
 
@@ -125,4 +125,4 @@ razem = koszt wejścia + koszt wyjścia + oddzielne opłaty za narzędzia
 
 **Przejdź do [delegowania agentów](/articles/effective-ai-agent-delegation/)**. Szczegóły kosztów i prywatności znajdziesz w artykule o [kierowaniu do dostawców](/articles/openrouter-provider-routing-quality-cost/) oraz [granicy prywatności lokalnej AI](/articles/local-ai-privacy-boundary/).
 
-**Nawigacja kursu:** [Wstecz: konfiguracja MCP](/articles/effective-ai-mcp-server-setup/), [Plan kursu](https://simeononsecurity.com/effective-ai-course-start/).
+**Nawigacja kursu:** [Wstecz: konfiguracja MCP](/articles/effective-ai-mcp-server-setup/), [Plan kursu](/effective-ai-course-start/).

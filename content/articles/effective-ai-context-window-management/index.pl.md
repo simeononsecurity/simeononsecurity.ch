@@ -12,7 +12,7 @@ coverAlt: "Zwięzła notatka przekazania obok wybranych plików projektu i znacz
 coverCaption: ""
 ---
 
-[Wróć do praktycznego kursu pracy z AI](https://simeononsecurity.com/effective-ai-course-start/)
+[Wróć do praktycznego kursu pracy z AI](/effective-ai-course-start/)
 
 **Okno kontekstu obejmuje tekst i inne materiały przetwarzane przez model w bieżącej turze.** Miejsce zajmują prompty, instrukcje, definicje narzędzi, fragmenty plików, wyniki narzędzi i historia rozmowy. Ta lekcja pokazuje, jak skupić kolejne zadanie i zostawić rzetelne przekazanie pracy.
 
@@ -111,4 +111,4 @@ Jeśli przekazanie jest sprzeczne z aktualnym źródłem, zgłoś konflikt.
 
 **Przejdź do [konfiguracji serwera MCP](/articles/effective-ai-mcp-server-setup/)**. Dodasz zewnętrzne narzędzie tylko do odczytu i ograniczysz jego wyjście.
 
-**Nawigacja kursu:** [Wstecz: pierwsze zadanie programistyczne](/articles/effective-ai-coding-agent-first-task/), [Plan kursu](https://simeononsecurity.com/effective-ai-course-start/).
+**Nawigacja kursu:** [Wstecz: pierwsze zadanie programistyczne](/articles/effective-ai-coding-agent-first-task/), [Plan kursu](/effective-ai-course-start/).

@@ -12,7 +12,7 @@ coverAlt: "Ilustração de profissionais revisando o trabalho compartilhado de u
 coverCaption: ""
 ---
 
-[Volte ao curso de colaboração com IA](https://simeononsecurity.com/ai-collaboration-course-start/)
+[Volte ao curso de colaboração com IA](/ai-collaboration-course-start/)
 
 **O administrador define a autoridade no local de trabalho antes de conectar as ferramentas de chat.** Os responsáveis por produto e operações publicam requisitos e manuais no Confluence Cloud. O Jira Cloud coordena a entrega. O GitHub controla a implementação. Crie ambientes de teste dedicados depois de estabelecer a base, pois uma permissão incorreta expõe informações independentemente do comportamento do modelo.
 

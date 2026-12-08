@@ -59,7 +59,7 @@ Deux approches dominent les installations edge compactes. Choisissez la bonne d�
 
 Le matériel des installations edge compactes diffère d'un serveur de rack en colocation. **Le volume, la consommation électrique et la chaleur produite comptent davantage que le nombre brut de cœurs.**
 
-- Un **client léger** reconverti en pare-feu ou en hôte d'hyperviseur léger, comme le [HP t740](https://amzn.to/3Td6xJE) présenté dans notre [guide de configuration pfSense 10G à petit budget](https://simeononsecurity.com/guides/budget-friendly-10g-pfsense-build-hp-t740/), consomme 50 watts ou moins et occupe environ un litre.
+- Un **client léger** reconverti en pare-feu ou en hôte d'hyperviseur léger, comme le [HP t740](https://amzn.to/3Td6xJE) présenté dans notre [guide de configuration pfSense 10G à petit budget](/guides/budget-friendly-10g-pfsense-build-hp-t740/), consomme 50 watts ou moins et occupe environ un litre.
 - Un **pare-feu mini-PC sans ventilateur**, comme le [Protectli Vault](https://www.protectli.com/), sacrifie l'évolutivité au profit d'un châssis fermé résistant à la poussière et dépourvu de pièces mobiles susceptibles de tomber en panne.
 - Un **serveur de petit format** (Dell OptiPlex Micro, Lenovo ThinkCentre Tiny ou équivalent) offre plus de marge en RAM et en stockage qu'un client léger tout en tenant dans une mallette.
 - Un **cluster d'ordinateurs monocarte** (Raspberry Pi 4/5 ou équivalent) réduit poids et consommation pour les charges sans dépendance à x86.
@@ -161,4 +161,4 @@ Le matériel et les boîtiers ne règlent que la moitié du problème. L'autre m
 
 Pour la connectivité et la sécurité de la même configuration, consultez [la troisième partie : connectivité et sécurité des données pour les nœuds edge](/articles/field-deployable-connectivity-and-data-security-for-edge-nodes/). Pour les petits détails faciles à oublier, lisez [la quatrième partie : conseils IT de terrain](/articles/field-it-tidbits-beyond-the-mini-datacenter/).
 
-Pour un point de départ concret et abordable sur les couches de calcul et de pare-feu, notre [configuration pfSense 10G économique avec le HP t740](https://simeononsecurity.com/guides/budget-friendly-10g-pfsense-build-hp-t740/) présente un exemple réel.
+Pour un point de départ concret et abordable sur les couches de calcul et de pare-feu, notre [configuration pfSense 10G économique avec le HP t740](/guides/budget-friendly-10g-pfsense-build-hp-t740/) présente un exemple réel.

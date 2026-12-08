@@ -12,7 +12,7 @@ coverAlt: "Eine abgeschlossene Softwareaufgabe mit Quelldateien, Testergebnissen
 coverCaption: ""
 ---
 
-[Zurück zum Kurs „Praktischer KI-Workflow“](https://simeononsecurity.com/effective-ai-course-start/)
+[Zurück zum Kurs „Praktischer KI-Workflow“](/effective-ai-course-start/)
 
 **Erstelle ein neues Ausgabeformat und belege sein Verhalten.** Zuvor hast du einen Statusfilter ergänzt. Dieses Capstone beginnt mit einem neuen Lab und ergänzt einen JSON-Bericht, den ein anderes Programm einlesen soll. Die neue Anforderung prüft, ob du deinen Workflow auf ein anderes Feature übertragen kannst.
 
@@ -271,6 +271,6 @@ if __name__ == "__main__":
 
 ## Nächste Schritte
 
-**Sichere dein fertiges Belegprotokoll.** Für fortgeschrittene Teamveröffentlichung und systemübergreifende Autorität fahre mit dem [Kurs zur Umsetzung von KI-Kollaboration](https://simeononsecurity.com/ai-collaboration-course-start/) fort.
+**Sichere dein fertiges Belegprotokoll.** Für fortgeschrittene Teamveröffentlichung und systemübergreifende Autorität fahre mit dem [Kurs zur Umsetzung von KI-Kollaboration](/ai-collaboration-course-start/) fort.
 
-**Kursnavigation:** [Vorherige Pflichtlektion: Begrenzte Schleifen](/articles/effective-ai-bounded-agent-loops/), [Optional: Spezialisierte Agenten](/articles/effective-ai-specialized-agent-evaluation/), [Kursübersicht](https://simeononsecurity.com/effective-ai-course-start/).
+**Kursnavigation:** [Vorherige Pflichtlektion: Begrenzte Schleifen](/articles/effective-ai-bounded-agent-loops/), [Optional: Spezialisierte Agenten](/articles/effective-ai-specialized-agent-evaluation/), [Kursübersicht](/effective-ai-course-start/).

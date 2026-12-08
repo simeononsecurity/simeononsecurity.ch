@@ -12,7 +12,7 @@ coverAlt: "Eine kleine Agentenschleife führt von einer Bearbeitung über einen 
 coverCaption: ""
 ---
 
-[Zurück zum praktischen KI-Workflow-Kurs](https://simeononsecurity.com/effective-ai-course-start/)
+[Zurück zum praktischen KI-Workflow-Kurs](/effective-ai-course-start/)
 
 **Eine Zielschleife wiederholt Arbeit, bis ein festgelegtes Ergebnis die Prüfung besteht oder eine Stoppregel greift.** Eine nützliche Schleife liest den aktuellen Zustand, führt eine begrenzte Aktion aus, prüft das Ergebnis und hält fest, was passiert ist. Eine offene Anweisung wie „Versuche es weiter“ hat keine zuverlässige Abschlussregel.
 
@@ -148,4 +148,4 @@ if __name__ == "__main__":
 
 Arbeiten Sie mit der optionalen [Bewertung spezialisierter Agenten](/articles/effective-ai-specialized-agent-evaluation/) weiter oder gehen Sie direkt zum [Abschlussprojekt des KI-Workflow-Kurses](/articles/effective-ai-capstone/). Weitere Optionen für Laufzeitumgebungen finden Sie im [Leitfaden zu Agenten-Frameworks](/articles/best-ai-agent-harnesses/).
 
-**Kursnavigation:** [Zurück: Agentendelegation](/articles/effective-ai-agent-delegation/), [Kursübersicht](https://simeononsecurity.com/effective-ai-course-start/).
+**Kursnavigation:** [Zurück: Agentendelegation](/articles/effective-ai-agent-delegation/), [Kursübersicht](/effective-ai-course-start/).

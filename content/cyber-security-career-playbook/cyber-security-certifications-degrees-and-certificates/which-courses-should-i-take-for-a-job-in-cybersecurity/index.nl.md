@@ -10,7 +10,7 @@ coverAlt: "Een illustratie met een cyberbeveiligingsprofessional met een schild 
 coverCaption: "Stel je toekomst veilig met essentiële cyberbeveiligingscursussen."
 ---
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Welke cursussen moet ik volgen voor een baan in cyberbeveiliging?
 

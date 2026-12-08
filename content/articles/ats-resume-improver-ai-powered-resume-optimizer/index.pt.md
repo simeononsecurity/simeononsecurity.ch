@@ -347,7 +347,7 @@ ______
 
 Para um guia estruturado e passo a passo sobre como aplicar o que a ferramenta avalia, leia o curso complementar:
 
-**[Curso de otimização de currículos: supere os sistemas ATS e consiga mais entrevistas](https://simeononsecurity.com/resume-optimization-course-start/)**. São 9 módulos sobre pontuação ATS, formatação, marcadores, palavras-chave, personalização, cartas de apresentação e lista de verificação antes do envio. Use a ferramenta junto com o curso para receber comentários imediatos em cada etapa.
+**[Curso de otimização de currículos: supere os sistemas ATS e consiga mais entrevistas](/resume-optimization-course-start/)**. São 9 módulos sobre pontuação ATS, formatação, marcadores, palavras-chave, personalização, cartas de apresentação e lista de verificação antes do envio. Use a ferramenta junto com o curso para receber comentários imediatos em cada etapa.
 
 ______
 

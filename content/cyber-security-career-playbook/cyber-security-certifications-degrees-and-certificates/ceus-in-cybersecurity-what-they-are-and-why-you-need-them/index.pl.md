@@ -12,7 +12,7 @@ coverCaption: "Obrona i podbój cyfrowego świata dzięki ciągłemu uczeniu si�
 
 **Cybersecurity CEUs: Czym są i dlaczego są potrzebne**
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Wprowadzenie
 

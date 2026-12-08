@@ -10,7 +10,7 @@ coverAlt: "Grupa zróżnicowanych specjalistów współpracujących nad projekte
 coverCaption: "Uwalnianie potencjału: Wzmacnianie pozycji specjalistów ds. cyberbezpieczeństwa w celu osiągnięcia sukcesu"
 ---
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Wprowadzenie
 

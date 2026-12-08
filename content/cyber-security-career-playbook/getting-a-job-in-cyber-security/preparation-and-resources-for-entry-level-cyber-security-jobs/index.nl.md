@@ -10,7 +10,7 @@ coverAlt: "Een cartoonillustratie van een persoon die een superheldencape draagt
 coverCaption: "Ontgrendel je potentieel in cyberbeveiliging en word een cyberverdediger."
 ---
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 **Instapbanen in cyberbeveiliging: Voorbereiding & Hulpmiddelen**
 

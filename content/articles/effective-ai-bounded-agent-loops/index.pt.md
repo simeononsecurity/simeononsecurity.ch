@@ -12,7 +12,7 @@ coverAlt: "Um pequeno loop de agente passa de uma edição para um teste, uma de
 coverCaption: ""
 ---
 
-[Voltar ao curso prático de fluxos de trabalho com IA](https://simeononsecurity.com/effective-ai-course-start/)
+[Voltar ao curso prático de fluxos de trabalho com IA](/effective-ai-course-start/)
 
 **Um loop de objetivo repete o trabalho até um resultado definido passar por uma verificação ou uma regra de parada ser acionada.** Um loop útil lê o estado atual, executa uma ação limitada, verifica o resultado e registra o que aconteceu. Uma instrução aberta como “continue tentando” não tem uma regra confiável de conclusão.
 
@@ -148,4 +148,4 @@ if __name__ == "__main__":
 
 Continue com a [Avaliação de agentes especializados](/articles/effective-ai-specialized-agent-evaluation/), que é opcional, ou vá direto ao [projeto final do curso de fluxos de trabalho com IA](/articles/effective-ai-capstone/). Para outras opções de runtime, leia o [guia de ambientes de agentes](/articles/best-ai-agent-harnesses/).
 
-**Navegação do curso:** [Anterior: Delegação de agentes](/articles/effective-ai-agent-delegation/), [Visão geral do curso](https://simeononsecurity.com/effective-ai-course-start/).
+**Navegação do curso:** [Anterior: Delegação de agentes](/articles/effective-ai-agent-delegation/), [Visão geral do curso](/effective-ai-course-start/).

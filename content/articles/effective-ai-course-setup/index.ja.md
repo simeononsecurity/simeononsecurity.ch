@@ -12,7 +12,7 @@ coverAlt: "ターミナル、Python、Gitの記号、チェック済みのラボ
 coverCaption: ""
 ---
 
-[実践AIワークフローコースに戻る](https://simeononsecurity.com/effective-ai-course-start/)
+[実践AIワークフローコースに戻る](/effective-ai-course-start/)
 
 **エージェントを使う前に、安全な練習場所を用意してください。** レッスン1と2は、このラボがなくてもブラウザーで受講できます。コース全体に取り組む場合は、レッスン3の前にここへ戻ってください。コーディングの実習では、Git、Python 3.10以降、コーディングエージェント1つを使います。学習ルートでは、利用できないエージェント操作を、明示した手動作業に置き換えます。
 
@@ -146,4 +146,4 @@ git status --short
 
 **[信頼できるAIワークフロー](/articles/effective-ai-workflow-foundations/)に進みます。**最初の演習では、ツールに実際のファイルを渡す前に同じ合成ワークショップを使います。
 
-**コース案内：**[コース概要](https://simeononsecurity.com/effective-ai-course-start/)。
+**コース案内：**[コース概要](/effective-ai-course-start/)。

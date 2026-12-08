@@ -10,7 +10,7 @@ coverAlt: "一群不同的专业人员合作开展网络安全项目。"
 coverCaption: "释放潜能：增强网络安全专业人员的成功能力"
 ---
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## 简介
 

@@ -10,7 +10,7 @@ coverAlt: "Eine Zeichentrickfigur, die einen Superheldenumhang trägt und ein Sc
 coverCaption: "Entfalten Sie Ihr Potenzial bei Vorstellungsgesprächen im Bereich Cybersicherheit."
 ---
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Cybersecurity Interview Fragen: Antworten & Ratschläge
 

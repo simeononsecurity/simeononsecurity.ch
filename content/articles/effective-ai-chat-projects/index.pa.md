@@ -12,7 +12,7 @@ coverAlt: "ਪ੍ਰੋਜੈਕਟ ਸੰਖੇਪ, ਹਵਾਲਾ ਫਾਈ�
 coverCaption: ""
 ---
 
-[ਵਿਹਾਰਕ AI ਕਾਰਜ-ਪ੍ਰਵਾਹ ਕੋਰਸ ਵੱਲ ਵਾਪਸ ਜਾਓ](https://simeononsecurity.com/effective-ai-course-start/)
+[ਵਿਹਾਰਕ AI ਕਾਰਜ-ਪ੍ਰਵਾਹ ਕੋਰਸ ਵੱਲ ਵਾਪਸ ਜਾਓ](/effective-ai-course-start/)
 
 ਜਦੋਂ ਕਈ ਗੱਲਬਾਤਾਂ ਦਾ ਮਕਸਦ ਇੱਕੋ ਹੋਵੇ, **ਪ੍ਰੋਜੈਕਟ ਬਣਾਓ**। ਪੱਕੀਆਂ ਹਦਾਇਤਾਂ ਅਤੇ ਮਨਜ਼ੂਰਸ਼ੁਦਾ ਹਵਾਲਾ ਫਾਈਲਾਂ ਇੱਕ ਥਾਂ ਰੱਖੋ। ਹਰ ਗੱਲਬਾਤ ਨੂੰ ਇੱਕ ਕੰਮ ਤੱਕ ਸੀਮਤ ਰੱਖੋ। ਇਹ ਪਾਠ ਨਿੱਜੀ ਡਾਟੇ ਤੋਂ ਬਿਨਾਂ ਅਭਿਆਸ ਲਈ ਇੱਕ ਕਾਲਪਨਿਕ ਭਾਈਚਾਰਕ ਵਰਕਸ਼ਾਪ ਵਰਤਦਾ ਹੈ।
 
@@ -140,4 +140,4 @@ approved-schedule.md, ਸੋਧ 1
 
 **[AGENTS.md ਰਿਪੋਜ਼ਟਰੀ ਸੰਦਰਭ](/articles/effective-ai-agents-md-context/) ਨਾਲ ਅੱਗੇ ਵਧੋ।** ਅਗਲਾ ਪਾਠ ਚੈਟ ਪ੍ਰੋਜੈਕਟ ਤੋਂ ਸਥਾਨਕ ਕੋਡ ਰਿਪੋਜ਼ਟਰੀ ਵੱਲ ਜਾਂਦਾ ਹੈ।
 
-**ਕੋਰਸ ਨੈਵੀਗੇਸ਼ਨ:** [ਪਿਛਲਾ: ਕਾਰਜ-ਪ੍ਰਵਾਹ ਦੀ ਬੁਨਿਆਦ](/articles/effective-ai-workflow-foundations/), [ਕੋਰਸ ਰੂਪਰੇਖਾ](https://simeononsecurity.com/effective-ai-course-start/)।
+**ਕੋਰਸ ਨੈਵੀਗੇਸ਼ਨ:** [ਪਿਛਲਾ: ਕਾਰਜ-ਪ੍ਰਵਾਹ ਦੀ ਬੁਨਿਆਦ](/articles/effective-ai-workflow-foundations/), [ਕੋਰਸ ਰੂਪਰੇਖਾ](/effective-ai-course-start/)।

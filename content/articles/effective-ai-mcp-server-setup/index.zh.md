@@ -12,7 +12,7 @@ coverAlt: "AI 客户端连接到只读文档服务器，工具和访问边界清
 coverCaption: ""
 ---
 
-[返回实用 AI 工作流课程](https://simeononsecurity.com/effective-ai-course-start/)
+[返回实用 AI 工作流课程](/effective-ai-course-start/)
 
 **当任务需要可重复使用的工具，或需要项目之外的最新信息时，使用 MCP 服务器。**Model Context Protocol（MCP）规定客户端与服务器如何交换工具、资源和提示信息。服务器配置项本身不能证明工具可用。本课将测试一个只读文档连接。
 
@@ -112,4 +112,4 @@ codex mcp list
 
 **继续学习[验证 AI 输出](/articles/effective-ai-output-verification/)。**有关更广泛扩展，请阅读本站的 [Claude Code 插件与 MCP 工具指南](/articles/claude-code-plugins-skills-mcp-tools/)。
 
-**课程导航：**[上一课：上下文管理](/articles/effective-ai-context-window-management/)，[课程大纲](https://simeononsecurity.com/effective-ai-course-start/)。
+**课程导航：**[上一课：上下文管理](/articles/effective-ai-context-window-management/)，[课程大纲](/effective-ai-course-start/)。

@@ -44,7 +44,7 @@ lastmod: 2026-10-08
 
 El Departament de Defensa (DoD) ha publicat recentment el Manual DoD 8140.03, que descriu el Programa de Qualificació i Gestió de la Força Laboral del Ciberespai. El programa està dissenyat per desenvolupar i mantenir una força laboral del ciberespai qualificada i capacitada que pugui operar en coordinació amb combatents, empreses i propietaris de sistemes de missió. El manual inclou cinc seccions, cadascuna proporcionant detalls sobre diferents aspectes del programa.
 
-## [Inici](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Inici](/cyber-security-career-playbook-start/)
 
 ## Propòsit
 

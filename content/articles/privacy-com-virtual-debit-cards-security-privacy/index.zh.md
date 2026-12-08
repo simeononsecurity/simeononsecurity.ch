@@ -80,7 +80,7 @@ ref:
 
 **CVV 证明持卡人在发卡时实际持有该卡。** 它不存储在磁条上，这正是盗刷器复制磁条时无法获得 CVV 的原因。
 
-*您可以使用 **[磁条解码器和编码器](https://simeononsecurity.com/magnetic-stripe-decoder/)** 自行检查所有这些内容，它能解析轨道1和轨道2，解码服务代码数字，并重新编码结果。该工具完全在浏览器中运行，这很重要，因为它展示了支付卡的完整内容。*
+*您可以使用 **[磁条解码器和编码器](/magnetic-stripe-decoder/)** 自行检查所有这些内容，它能解析轨道1和轨道2，解码服务代码数字，并重新编码结果。该工具完全在浏览器中运行，这很重要，因为它展示了支付卡的完整内容。*
 
 {{< figure src="payment-card-data-anatomy-pan-cvv-tracks.webp" alt="展示支付卡元素的图示，包括主账号、有效期、CVV，以及三个磁条轨道及其各自携带的信息" >}}
 
@@ -102,7 +102,7 @@ ref:
 | **欧洲** | 2024年起，万事达卡开始逐步取消磁条 |
 | **美国** | 银行将从2027年起停止发放带磁条的卡 |
 
-*磁条被芯片和非接触支付取代，因为复制磁条不需要除拥有读卡器外的任何技能。我们的 **[磁条工具](https://simeononsecurity.com/magnetic-stripe-decoder/)** 展示了重建有效轨道所需的数据之少。*
+*磁条被芯片和非接触支付取代，因为复制磁条不需要除拥有读卡器外的任何技能。我们的 **[磁条工具](/magnetic-stripe-decoder/)** 展示了重建有效轨道所需的数据之少。*
 
 {{< figure src="magnetic-stripe-track-layout-track1-track2.webp" alt="磁条示意图，显示轨道一、二、三的物理位置，以及每个轨道的字段布局，包括起始符、主账号、姓名、有效期和服务代码" >}}
 
@@ -220,7 +220,7 @@ ref:
 
 **使用解码器编写测试字符串，不要用于真实支付卡。** 该工具接受字段，重建轨道 1 和轨道 2，添加可选哨兵，并计算 LRC。它在浏览器本地运行。
 
-1. 打开 **[磁条解码器和编码器](https://simeononsecurity.com/magnetic-stripe-decoder/)**。
+1. 打开 **[磁条解码器和编码器](/magnetic-stripe-decoder/)**。
 2. 选择 **加载测试卡**。这会填充工具中的合成主账号（PAN）`4111111111111111`、姓名`TEST/USER`、有效期`2912`、服务代码`201`和测试专用数据。
 3. 启用 **包含起始和结束哨兵** 以显示物理记录边界。
 4. 启用 **包含计算的LRC** 以附加计算出的校验字符。
@@ -326,7 +326,7 @@ Privacy 的支持文档列出了与商户共享的卡片数据：16 位卡号、
 
 **对任何绑定订阅的卡设置单笔和月度限额。** 商户悄悄涨价时触及限额而非余额，您会通过失败的收费而非缺失账单行察觉。
 
-*我们的**[个人理财安全](https://simeononsecurity.com/personal-security-course/personal-finance/)**模块将此与信用冻结和卡令牌化并列，作为限制单一受损商户风险的三大控制措施。*
+*我们的**[个人理财安全](/personal-security-course/personal-finance/)**模块将此与信用冻结和卡令牌化并列，作为限制单一受损商户风险的三大控制措施。*
 
 ## 定期扣款和授权
 
@@ -400,7 +400,7 @@ Privacy.com 提供一个免费套餐和三个付费套餐。价格和功能边�
 
 *实际检查发行银行的原因是验证。任何人都可以声称运营卡计划，卡上的发行银行名称是您与文件中银行名称核对的依据。*
 
-使用 **[磁条解码器](https://simeononsecurity.com/magnetic-stripe-decoder/)** 检查卡号前缀，报告主要卡组织范围并验证 Luhn 校验位。
+使用 **[磁条解码器](/magnetic-stripe-decoder/)** 检查卡号前缀，报告主要卡组织范围并验证 Luhn 校验位。
 
 ## 账户恢复和对服务提供商的依赖
 
@@ -462,12 +462,12 @@ Privacy.com 当前支持文档说明，单卡消费限额会阻止超过限额�
 
 ## 下一步
 
-1. **检查您自己的卡片磁道数据**，准确了解磁条携带的信息：**[磁条解码器和编码器](https://simeononsecurity.com/magnetic-stripe-decoder/)**
-2. **如果尚未冻结信用，立即冻结信用**，这是防止新账户欺诈的更有效措施：**[个人财务安全](https://simeononsecurity.com/personal-security-course/personal-finance/)**
+1. **检查您自己的卡片磁道数据**，准确了解磁条携带的信息：**[磁条解码器和编码器](/magnetic-stripe-decoder/)**
+2. **如果尚未冻结信用，立即冻结信用**，这是防止新账户欺诈的更有效措施：**[个人财务安全](/personal-security-course/personal-finance/)**
 3. **应用分级原则**，根据您的情况决定投入多少精力：**[优先级个人安全检查清单](/articles/personal-security-checklist-prioritized-2026/)**
 4. **在订阅前审查 Privacy.com 的计划和当前条款**：**[Privacy.com](https://www.privacy.com/virtual-card)**
 5. **在假设未受影响之前，检查您的信息是否已出现在数据泄露中**：**[我是否被泄露](https://haveibeenpwned.com)**
-6. **阅读支付安全检查清单**，了解组织层面的对应措施：**[事件响应检查清单](https://simeononsecurity.com/checklists/incident-response-checklist/)**
+6. **阅读支付安全检查清单**，了解组织层面的对应措施：**[事件响应检查清单](/checklists/incident-response-checklist/)**
 
 ## 参考文献
 

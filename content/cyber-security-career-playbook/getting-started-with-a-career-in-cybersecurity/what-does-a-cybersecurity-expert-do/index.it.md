@@ -14,7 +14,7 @@ coverCaption: "Una rappresentazione simbolica di un esperto di cybersecurity, ar
 
 La sicurezza informatica è diventata un problema critico nell'era digitale di oggi, dove le minacce alle informazioni sensibili e alle infrastrutture online sono in continua evoluzione. Per combattere queste minacce, le organizzazioni si affidano a **esperti di cybersecurity** che possiedono le conoscenze e le competenze necessarie per proteggere sistemi, reti e dati da accessi non autorizzati, violazioni e attacchi. In questa guida completa, esploreremo il ruolo di un esperto di cybersecurity, le sue responsabilità e le competenze necessarie per eccellere in questo campo.
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Introduzione
 

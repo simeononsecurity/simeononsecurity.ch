@@ -95,7 +95,7 @@ ref: ["/articles/how-to-form-your-own-personal-threat-model-safeguard-online-sec
 
 {{< figure src="phishing-resistant-second-factor-comparison.webp" alt="SMS ਕੋਡ, authenticator ਐਪਾਂ, push ਮਨਜ਼ੂਰੀ ਅਤੇ passkey ਦੀ credential stuffing, ਫ਼ਿਸ਼ਿੰਗ ਅਤੇ ਸੈਸ਼ਨ ਟੋਕਨ ਚੋਰੀ ਵਿਰੁੱਧ ਤੁਲਨਾ।" >}}
 
-ਸਾਡੇ **[TOTP ਅਤੇ HOTP Generator](https://simeononsecurity.com/totp-generator/)** ਨਾਲ ਸਮਾਂ-ਅਧਾਰਿਤ ਕੋਡ ਸਥਾਨਕ ਤੌਰ ਉੱਤੇ ਬਣਾਓ ਅਤੇ ਜਾਂਚੋ। ਇਹ Base32 secret ਜਾਂ `otpauth://` URI ਪੜ੍ਹਦਾ ਹੈ ਅਤੇ ਪੂਰੀ ਤਰ੍ਹਾਂ ਤੁਹਾਡੇ ਬ੍ਰਾਊਜ਼ਰ ਵਿੱਚ ਚੱਲਦਾ ਹੈ।
+ਸਾਡੇ **[TOTP ਅਤੇ HOTP Generator](/totp-generator/)** ਨਾਲ ਸਮਾਂ-ਅਧਾਰਿਤ ਕੋਡ ਸਥਾਨਕ ਤੌਰ ਉੱਤੇ ਬਣਾਓ ਅਤੇ ਜਾਂਚੋ। ਇਹ Base32 secret ਜਾਂ `otpauth://` URI ਪੜ੍ਹਦਾ ਹੈ ਅਤੇ ਪੂਰੀ ਤਰ੍ਹਾਂ ਤੁਹਾਡੇ ਬ੍ਰਾਊਜ਼ਰ ਵਿੱਚ ਚੱਲਦਾ ਹੈ।
 
 ### 3. ਹਰ ਥਾਂ ਆਟੋਮੈਟਿਕ ਅੱਪਡੇਟ
 
@@ -234,7 +234,7 @@ ref: ["/articles/how-to-form-your-own-personal-threat-model-safeguard-online-sec
 
 **ਇਹ ਫ਼ੋਟੋਆਂ ਨਾਲੋਂ ਦਸਤਾਵੇਜ਼ਾਂ ਲਈ ਵੱਧ ਮਹੱਤਵਪੂਰਨ ਹੈ।** ਸਾਂਝੀ ਕੀਤੀ PDF ਜਾਂ office ਫ਼ਾਈਲ ਲੇਖਕ ਦੇ ਨਾਂ, ਸੋਧ ਇਤਿਹਾਸ ਅਤੇ ਅੰਦਰੂਨੀ file path ਰੱਖ ਸਕਦੀ ਹੈ, ਜਿਸ ਨਾਲ ਸੰਸਥਾ ਦੀ ਜਾਣਕਾਰੀ ਖੁਲ੍ਹ ਸਕਦੀ ਹੈ।
 
-ਸਾਡਾ **[EXIF ਦਰਸ਼ਕ](https://simeononsecurity.com/exif-viewer/)** ਚਿੱਤਰ ਦਾ metadata ਸਥਾਨਕ ਤੌਰ ਉੱਤੇ ਪੜ੍ਹਦਾ ਹੈ, ਤਾਂ ਜੋ upload ਬਿਨਾਂ ਪਤਾ ਲੱਗੇ ਕਿ ਫ਼ੋਟੋ ਕੀ ਦਿਖਾਉਂਦੀ ਹੈ। **[URL ਵਿਸ਼ਲੇਸ਼ਕ](https://simeononsecurity.com/url-parser/)** ਲਿੰਕ ਲਈ ਇਹੋ ਕਰਦਾ ਹੈ, ਚੈਟ ਵਿੱਚ URL ਪਾਉਣ ਤੋਂ ਪਹਿਲਾਂ tracking parameters ਅਤੇ authority ਵਿੱਚ ਲੁਕੀਆਂ credentials ਦਿਖਾਉਂਦਾ ਹੈ।
+ਸਾਡਾ **[EXIF ਦਰਸ਼ਕ](/exif-viewer/)** ਚਿੱਤਰ ਦਾ metadata ਸਥਾਨਕ ਤੌਰ ਉੱਤੇ ਪੜ੍ਹਦਾ ਹੈ, ਤਾਂ ਜੋ upload ਬਿਨਾਂ ਪਤਾ ਲੱਗੇ ਕਿ ਫ਼ੋਟੋ ਕੀ ਦਿਖਾਉਂਦੀ ਹੈ। **[URL ਵਿਸ਼ਲੇਸ਼ਕ](/url-parser/)** ਲਿੰਕ ਲਈ ਇਹੋ ਕਰਦਾ ਹੈ, ਚੈਟ ਵਿੱਚ URL ਪਾਉਣ ਤੋਂ ਪਹਿਲਾਂ tracking parameters ਅਤੇ authority ਵਿੱਚ ਲੁਕੀਆਂ credentials ਦਿਖਾਉਂਦਾ ਹੈ।
 
 ## ਪੱਧਰ 4: ਭੌਤਿਕ ਅਤੇ ਮਨੁੱਖੀ
 
@@ -267,7 +267,7 @@ ref: ["/articles/how-to-form-your-own-personal-threat-model-safeguard-online-sec
 - **ਲੋਕ-ਖੋਜ ਸਾਈਟਾਂ ਤੋਂ ਬਾਹਰ ਹੋਣ ਦੀ ਬੇਨਤੀ ਕਰੋ**, ਅਤੇ ਦੁਹਰਾਉਣ ਲਈ ਤਿਆਰ ਰਹੋ, ਕਿਉਂਕਿ ਸੂਚੀਆਂ ਮੁੜ ਆਉਂਦੀਆਂ ਹਨ।
 - **ਜਨਤਕ ਰਿਕਾਰਡ ਵੇਖੋ** ਅਤੇ ਜਿੱਥੇ ਹੋ ਸਕੇ ਹਟਾਉਣ ਦੀ ਬੇਨਤੀ ਕਰੋ।
 
-*ਸਾਡੀ **[ਭੌਤਿਕ ਸੁਰੱਖਿਆ ਚੈੱਕਲਿਸਟ](https://simeononsecurity.com/checklists/physical-security-checklist/)** ਇਸ ਪਰਤ ਨੂੰ ਹੋਰ ਵਿਸਥਾਰ ਨਾਲ ਸਮਝਾਉਂਦੀ ਹੈ।*
+*ਸਾਡੀ **[ਭੌਤਿਕ ਸੁਰੱਖਿਆ ਚੈੱਕਲਿਸਟ](/checklists/physical-security-checklist/)** ਇਸ ਪਰਤ ਨੂੰ ਹੋਰ ਵਿਸਥਾਰ ਨਾਲ ਸਮਝਾਉਂਦੀ ਹੈ।*
 
 ## ਜ਼ਿਆਦਾਤਰ ਲੋਕ ਕੀ ਉਲਟ ਕਰਦੇ ਹਨ
 
@@ -300,17 +300,17 @@ ref: ["/articles/how-to-form-your-own-personal-threat-model-safeguard-online-sec
 
 | ਕੰਮ | ਟੂਲ | ਇਹ ਕੀ ਕਰਦਾ ਹੈ |
 |---|---|---|
-| **ਮਜ਼ਬੂਤ ਪਾਸਵਰਡ ਬਣਾਉਣਾ** | **[ਪਾਸਵਰਡ ਜਨਰੇਟਰ](https://simeononsecurity.com/password-generator/)** | modulo bias ਤੋਂ ਬਚਣ ਲਈ rejection sampling ਵਾਲਾ `crypto.getRandomValues`, ਨਾਲ ਹੀ ਚੁਣੀਆਂ ਸੈਟਿੰਗਾਂ ਦੀ entropy |
-| **ਪਾਸਵਰਡ ਦੀ ਮਜ਼ਬੂਤੀ ਜਾਂਚਣਾ** | **[ਪਾਸਵਰਡ ਮਜ਼ਬੂਤੀ ਜਾਂਚਕਰਤਾ](https://simeononsecurity.com/password-checker/)** | ਪੈਟਰਨ ਅਤੇ ਮੁੜ ਵਰਤੋਂ ਸਮੇਤ ਸੰਭਾਵੀ ਪਾਸਵਰਡ ਸਥਾਨਕ ਤੌਰ ਉੱਤੇ ਅੰਕਦਾ ਹੈ |
-| **ਦੂਜਾ ਫੈਕਟਰ ਸੈੱਟ ਕਰਨਾ** | **[TOTP ਅਤੇ HOTP Generator](https://simeononsecurity.com/totp-generator/)** | Base32 secret ਜਾਂ `otpauth://` URI ਪੜ੍ਹਦਾ ਹੈ, ਸਮੇਂ ਦੀਆਂ ਖਿੜਕੀਆਂ ਵਿੱਚ ਕੋਡ ਜਾਂਚਦਾ ਹੈ |
-| **ਸਾਈਟ ਦਾ certificate ਵੇਖਣਾ** | **[SSL ਸਰਟੀਫਿਕੇਟ ਜਾਣਕਾਰੀ](https://simeononsecurity.com/ssl-certificate-info/)** | Subject, ਮਿਆਦ, key strength, SAN ਅਤੇ ਕਮਜ਼ੋਰ algorithm ਦੇ ਨਿਸ਼ਾਨ |
-| **certificate chain ਜਾਂਚਣਾ** | **[SSL ਚੇਨ ਜਾਂਚਕਰਤਾ](https://simeononsecurity.com/ssl-chain-tester/)** | chain ਕ੍ਰਮ ਵਿੱਚ ਲਾਉਂਦਾ ਅਤੇ ਹਰ signature ਜਾਂਚਦਾ ਹੈ, ਗੁੰਮ intermediate ਲੱਭਦਾ ਹੈ |
-| **ਡਾਊਨਲੋਡ ਜਾਂ ਫ਼ਾਈਲ ਦੀ ਤਸਦੀਕ** | **[ਹੈਸ਼ ਕੈਲਕੁਲੇਟਰ](https://simeononsecurity.com/hash-calculator/)** | MD5 ਤੋਂ SHA-512 ਤੱਕ hash ਕੱਢ ਕੇ ਪ੍ਰਕਾਸ਼ਿਤ digest ਨਾਲ ਅਖੰਡਤਾ ਜਾਂਚਦਾ ਹੈ |
-| **ਵਿਲੱਖਣ ਪਛਾਣ-ਚਿੰਨ੍ਹ ਬਣਾਉਣਾ** | **[UUID ਜਨਰੇਟਰ](https://simeononsecurity.com/uuid-generator/)** | ਸਹੀ version ਅਤੇ variant bits ਵਾਲੇ version 4 ਪਛਾਣ-ਚਿੰਨ੍ਹ |
-| **ਸ਼ੱਕੀ ਲਿੰਕ ਵੇਖਣਾ** | **[URL ਵਿਸ਼ਲੇਸ਼ਕ](https://simeononsecurity.com/url-parser/)** | path ਖੋਲ੍ਹਦਾ, parameters ਗਿਣਦਾ ਅਤੇ authority ਵਿੱਚ credentials ਦਿਖਾਉਂਦਾ ਹੈ |
-| **ਫ਼ੋਟੋ metadata ਵੇਖਣਾ** | **[EXIF ਦਰਸ਼ਕ](https://simeononsecurity.com/exif-viewer/)** | ਫ਼ੋਟੋ ਦੇ GPS, ਸਮੇਂ ਅਤੇ ਡਿਵਾਈਸ ਡਾਟੇ ਨੂੰ ਦਿਖਾਉਂਦਾ ਹੈ |
-| **encoding ਜਾਂ encryption ਮਾਪਣਾ** | **[ਐਂਟਰੋਪੀ ਵਿਸ਼ਲੇਸ਼ਕ](https://simeononsecurity.com/entropy-analyzer/)** | Shannon entropy ਨਾਲ ਦੁਹਰਾਉਂਦੇ ਡਾਟੇ ਨੂੰ encoded ਜਾਂ encrypted ਸਮੱਗਰੀ ਤੋਂ ਵੱਖ ਕਰਦਾ ਹੈ |
-| **indicator ਨੂੰ ਸੁਰੱਖਿਅਤ ਤੌਰ ਉੱਤੇ ਬੇਅਸਰ ਕਰਨਾ** | **[IOC ਬੇਅਸਰ ਅਤੇ ਮੁੜ ਸਰਗਰਮ](https://simeononsecurity.com/ioc-defang-refang/)** | URL ਅਤੇ ਪਤਿਆਂ ਨੂੰ ਸਾਂਝਾ ਕਰਦਿਆਂ ਨਿਸ਼ਕ੍ਰਿਆ ਬਣਾਉਂਦਾ ਹੈ |
+| **ਮਜ਼ਬੂਤ ਪਾਸਵਰਡ ਬਣਾਉਣਾ** | **[ਪਾਸਵਰਡ ਜਨਰੇਟਰ](/password-generator/)** | modulo bias ਤੋਂ ਬਚਣ ਲਈ rejection sampling ਵਾਲਾ `crypto.getRandomValues`, ਨਾਲ ਹੀ ਚੁਣੀਆਂ ਸੈਟਿੰਗਾਂ ਦੀ entropy |
+| **ਪਾਸਵਰਡ ਦੀ ਮਜ਼ਬੂਤੀ ਜਾਂਚਣਾ** | **[ਪਾਸਵਰਡ ਮਜ਼ਬੂਤੀ ਜਾਂਚਕਰਤਾ](/password-checker/)** | ਪੈਟਰਨ ਅਤੇ ਮੁੜ ਵਰਤੋਂ ਸਮੇਤ ਸੰਭਾਵੀ ਪਾਸਵਰਡ ਸਥਾਨਕ ਤੌਰ ਉੱਤੇ ਅੰਕਦਾ ਹੈ |
+| **ਦੂਜਾ ਫੈਕਟਰ ਸੈੱਟ ਕਰਨਾ** | **[TOTP ਅਤੇ HOTP Generator](/totp-generator/)** | Base32 secret ਜਾਂ `otpauth://` URI ਪੜ੍ਹਦਾ ਹੈ, ਸਮੇਂ ਦੀਆਂ ਖਿੜਕੀਆਂ ਵਿੱਚ ਕੋਡ ਜਾਂਚਦਾ ਹੈ |
+| **ਸਾਈਟ ਦਾ certificate ਵੇਖਣਾ** | **[SSL ਸਰਟੀਫਿਕੇਟ ਜਾਣਕਾਰੀ](/ssl-certificate-info/)** | Subject, ਮਿਆਦ, key strength, SAN ਅਤੇ ਕਮਜ਼ੋਰ algorithm ਦੇ ਨਿਸ਼ਾਨ |
+| **certificate chain ਜਾਂਚਣਾ** | **[SSL ਚੇਨ ਜਾਂਚਕਰਤਾ](/ssl-chain-tester/)** | chain ਕ੍ਰਮ ਵਿੱਚ ਲਾਉਂਦਾ ਅਤੇ ਹਰ signature ਜਾਂਚਦਾ ਹੈ, ਗੁੰਮ intermediate ਲੱਭਦਾ ਹੈ |
+| **ਡਾਊਨਲੋਡ ਜਾਂ ਫ਼ਾਈਲ ਦੀ ਤਸਦੀਕ** | **[ਹੈਸ਼ ਕੈਲਕੁਲੇਟਰ](/hash-calculator/)** | MD5 ਤੋਂ SHA-512 ਤੱਕ hash ਕੱਢ ਕੇ ਪ੍ਰਕਾਸ਼ਿਤ digest ਨਾਲ ਅਖੰਡਤਾ ਜਾਂਚਦਾ ਹੈ |
+| **ਵਿਲੱਖਣ ਪਛਾਣ-ਚਿੰਨ੍ਹ ਬਣਾਉਣਾ** | **[UUID ਜਨਰੇਟਰ](/uuid-generator/)** | ਸਹੀ version ਅਤੇ variant bits ਵਾਲੇ version 4 ਪਛਾਣ-ਚਿੰਨ੍ਹ |
+| **ਸ਼ੱਕੀ ਲਿੰਕ ਵੇਖਣਾ** | **[URL ਵਿਸ਼ਲੇਸ਼ਕ](/url-parser/)** | path ਖੋਲ੍ਹਦਾ, parameters ਗਿਣਦਾ ਅਤੇ authority ਵਿੱਚ credentials ਦਿਖਾਉਂਦਾ ਹੈ |
+| **ਫ਼ੋਟੋ metadata ਵੇਖਣਾ** | **[EXIF ਦਰਸ਼ਕ](/exif-viewer/)** | ਫ਼ੋਟੋ ਦੇ GPS, ਸਮੇਂ ਅਤੇ ਡਿਵਾਈਸ ਡਾਟੇ ਨੂੰ ਦਿਖਾਉਂਦਾ ਹੈ |
+| **encoding ਜਾਂ encryption ਮਾਪਣਾ** | **[ਐਂਟਰੋਪੀ ਵਿਸ਼ਲੇਸ਼ਕ](/entropy-analyzer/)** | Shannon entropy ਨਾਲ ਦੁਹਰਾਉਂਦੇ ਡਾਟੇ ਨੂੰ encoded ਜਾਂ encrypted ਸਮੱਗਰੀ ਤੋਂ ਵੱਖ ਕਰਦਾ ਹੈ |
+| **indicator ਨੂੰ ਸੁਰੱਖਿਅਤ ਤੌਰ ਉੱਤੇ ਬੇਅਸਰ ਕਰਨਾ** | **[IOC ਬੇਅਸਰ ਅਤੇ ਮੁੜ ਸਰਗਰਮ](/ioc-defang-refang/)** | URL ਅਤੇ ਪਤਿਆਂ ਨੂੰ ਸਾਂਝਾ ਕਰਦਿਆਂ ਨਿਸ਼ਕ੍ਰਿਆ ਬਣਾਉਂਦਾ ਹੈ |
 
 *ਟੇਬਲ ਦਾ ਅਸੂਲ: ਟੂਲ ਨੂੰ secret ਚਾਹੀਦਾ ਹੋਵੇ ਤਾਂ ਇਹ ਉੱਥੇ ਚੱਲਣਾ ਚਾਹੀਦਾ ਹੈ ਜਿੱਥੇ secret ਹੈ। ਪੂਰੀ ਸੂਚੀ ਅਤੇ ਨੈੱਟਵਰਕ ਬੇਨਤੀ ਕਰਨ ਵਾਲੇ ਕੁਝ ਟੂਲਾਂ ਦੇ ਕਾਰਨ **[ਸਾਰੇ ਟੂਲ](/tools/)** ਵੇਖੋ।*
 
@@ -347,11 +347,11 @@ ref: ["/articles/how-to-form-your-own-personal-threat-model-safeguard-online-sec
 1. **ਅੱਜ ਪੱਧਰ 1 ਕਰੋ**, ਇਸ ਵਿੱਚ ਲਗਭਗ ਦੋ ਘੰਟੇ ਲੱਗਦੇ ਹਨ: ਪਾਸਵਰਡ ਮੈਨੇਜਰ, ਫ਼ਿਸ਼ਿੰਗ-ਰੋਧੀ ਦੂਜਾ ਫੈਕਟਰ, ਆਟੋਮੈਟਿਕ ਅੱਪਡੇਟ, ਡਿਵਾਈਸ ਇਨਕ੍ਰਿਪਸ਼ਨ ਅਤੇ ਜਾਂਚਿਆ ਹੋਇਆ ਬੈਕਅੱਪ।
 2. **ਦਰਜਨ ਭਾਗਾਂ ਵਿੱਚ ਸੈਂਕੜੇ ਕੰਮਾਂ ਵਾਲੀ ਕਮਿਊਨਿਟੀ ਚੈੱਕਲਿਸਟ ਵੇਖੋ**: **[ਨਿੱਜੀ ਸੁਰੱਖਿਆ ਚੈੱਕਲਿਸਟ](https://github.com/Lissy93/personal-security-checklist)**
 3. **ਖ਼ਤਰਾ ਮਾਡਲ ਅਨੁਸਾਰ ਛਾਂਟਣ ਅਤੇ ਤਰੱਕੀ ਦਰਜ ਕਰਨ ਲਈ interactive ਰੂਪ ਵਰਤੋ**: **[Digital Defense](https://digital-defense.io)**
-4. **ਪੇਸ਼ਾਵਰ ਸਮਕੱਖ ਲਈ ਸਾਈਟ ਦੀਆਂ ਸੰਸਥਾਗਤ ਚੈੱਕਲਿਸਟਾਂ ਵਰਤੋ**: **[ਪਾਸਵਰਡ ਸੁਰੱਖਿਆ](https://simeononsecurity.com/checklists/password-security-checklist/)**, **[ਫ਼ਿਸ਼ਿੰਗ ਜਾਗਰੂਕਤਾ](https://simeononsecurity.com/checklists/phishing-awareness-checklist/)**, **[ਡਾਟਾ ਬੈਕਅੱਪ ਅਤੇ ਰਿਕਵਰੀ](https://simeononsecurity.com/checklists/data-backup-recovery-checklist/)**, **[ਮੋਬਾਈਲ ਡਿਵਾਈਸ ਸੁਰੱਖਿਆ](https://simeononsecurity.com/checklists/mobile-device-security-checklist/)** ਅਤੇ **[ਸੋਸ਼ਲ ਮੀਡੀਆ ਸੁਰੱਖਿਆ](https://simeononsecurity.com/checklists/social-media-security-checklist/)**
+4. **ਪੇਸ਼ਾਵਰ ਸਮਕੱਖ ਲਈ ਸਾਈਟ ਦੀਆਂ ਸੰਸਥਾਗਤ ਚੈੱਕਲਿਸਟਾਂ ਵਰਤੋ**: **[ਪਾਸਵਰਡ ਸੁਰੱਖਿਆ](/checklists/password-security-checklist/)**, **[ਫ਼ਿਸ਼ਿੰਗ ਜਾਗਰੂਕਤਾ](/checklists/phishing-awareness-checklist/)**, **[ਡਾਟਾ ਬੈਕਅੱਪ ਅਤੇ ਰਿਕਵਰੀ](/checklists/data-backup-recovery-checklist/)**, **[ਮੋਬਾਈਲ ਡਿਵਾਈਸ ਸੁਰੱਖਿਆ](/checklists/mobile-device-security-checklist/)** ਅਤੇ **[ਸੋਸ਼ਲ ਮੀਡੀਆ ਸੁਰੱਖਿਆ](/checklists/social-media-security-checklist/)**
 5. **ਆਰਕੀਟੈਕਚਰ ਤੁਲਨਾ ਰਾਹੀਂ ਪਾਸਵਰਡ ਮੈਨੇਜਰ ਚੁਣੋ**: **[Bitwarden ਵਿਰੁੱਧ KeePassXC](/articles/bitwarden-and-keepassxc-vs-the-rest/)**
 6. **ਕਮਜ਼ੋਰ ਬ੍ਰਾਊਜ਼ਰ ਸੁਧਾਰਨ ਦੀ ਬਜਾਏ ਵਧੀਆ ਬ੍ਰਾਊਜ਼ਰ ਚੁਣੋ**: **[LibreWolf ਵਿਰੁੱਧ Brave ਅਤੇ Tor](/articles/best-privacy-browsers-librewolf-brave-firefox-tor/)**
 7. **virtual card number ਨਾਲ ਭੁਗਤਾਨ ਜਾਣਕਾਰੀ ਬਚਾਓ**: **[Privacy.com ਵਰਚੁਅਲ ਕਾਰਡ](/articles/privacy-com-virtual-debit-cards-security-privacy/)**
-8. **ਟੂਲ ਸਥਾਨਕ ਤੌਰ ਉੱਤੇ ਵਰਤੋ**, ਸ਼ੁਰੂ ਕਰੋ **[ਪਾਸਵਰਡ ਜਨਰੇਟਰ](https://simeononsecurity.com/password-generator/)** ਅਤੇ **[TOTP ਜਨਰੇਟਰ](https://simeononsecurity.com/totp-generator/)** ਨਾਲ।
+8. **ਟੂਲ ਸਥਾਨਕ ਤੌਰ ਉੱਤੇ ਵਰਤੋ**, ਸ਼ੁਰੂ ਕਰੋ **[ਪਾਸਵਰਡ ਜਨਰੇਟਰ](/password-generator/)** ਅਤੇ **[TOTP ਜਨਰੇਟਰ](/totp-generator/)** ਨਾਲ।
 
 ## ਸੰਬੰਧਿਤ ਲੇਖ
 

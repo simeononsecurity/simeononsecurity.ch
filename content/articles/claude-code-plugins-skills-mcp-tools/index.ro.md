@@ -286,7 +286,7 @@ record:
 
 **Alege o problemă recurentă și un test de acceptare.** Testează extensia potrivită într-un proiect de unică folosință, apoi păstrează combinația minimă care îmbunătățește rezultatul. Adaugă gestionarea cunoștințelor, generarea media sau automatizarea numai când munca are nevoie de aceste rezultate.
 
-**Pentru îndrumare asociată,** citește [comparația agenților de codare CLI](/articles/cli-coding-agents-comparison/) când alegi agentul. Folosește [cursul de colaborare AI](https://simeononsecurity.com/ai-collaboration-course-start/) pentru cerințe, dovezi și responsabilități de revizuire.
+**Pentru îndrumare asociată,** citește [comparația agenților de codare CLI](/articles/cli-coding-agents-comparison/) când alegi agentul. Folosește [cursul de colaborare AI](/ai-collaboration-course-start/) pentru cerințe, dovezi și responsabilități de revizuire.
 
 {{< centerbutton href="/ai-collaboration-course-start/" >}}
 Citește cursul de colaborare AI

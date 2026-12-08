@@ -12,7 +12,7 @@ coverAlt: "مساحتا عمل منظمتان لمشروعات الذكاء ال
 coverCaption: ""
 ---
 
-[العودة إلى دورة سير العمل العملي للذكاء الاصطناعي](https://simeononsecurity.com/effective-ai-course-start/)
+[العودة إلى دورة سير العمل العملي للذكاء الاصطناعي](/effective-ai-course-start/)
 
 **أنشئ مشروعاً عندما تشترك عدة محادثات في الغرض نفسه.** ضع التعليمات الثابتة والملفات المرجعية المعتمدة في مكان واحد. خصص كل محادثة لمهمة واحدة. يستخدم هذا الدرس ورشة مجتمعية خيالية للتدرب من دون بيانات خاصة.
 
@@ -140,4 +140,4 @@ approved-schedule.md، المراجعة 1
 
 **تابع إلى [سياق المستودع في AGENTS.md](/articles/effective-ai-agents-md-context/)**. ينتقل الدرس التالي من مشروع محادثة إلى مستودع شيفرة محلي.
 
-**التنقل في الدورة:** [السابق: أساسيات سير العمل](/articles/effective-ai-workflow-foundations/)، [مخطط الدورة](https://simeononsecurity.com/effective-ai-course-start/).
+**التنقل في الدورة:** [السابق: أساسيات سير العمل](/articles/effective-ai-workflow-foundations/)، [مخطط الدورة](/effective-ai-course-start/).

@@ -143,4 +143,4 @@ Un mini data center trasportabile è un sistema, non un singolo acquisto. **Sceg
 - [Parte tre: connettività e sicurezza dei dati per nodi edge](/articles/field-deployable-connectivity-and-data-security-for-edge-nodes/)
 - [Parte quattro: consigli per l'IT sul campo oltre il mini data center](/articles/field-it-tidbits-beyond-the-mini-datacenter/) (questa pagina)
 
-Se il prossimo passo per il kit è una build pfSense mobile, la nostra [build pfSense 10G economica con HP t740](https://simeononsecurity.com/guides/budget-friendly-10g-pfsense-build-hp-t740/) offre un punto di partenza concreto e testato. Per scegliere hardware da homelab, utile sia su un banco sia in un kit da campo, consulta [Il miglior hardware per homelab](/articles/ultimate-tech-homelab-guide/).
+Se il prossimo passo per il kit è una build pfSense mobile, la nostra [build pfSense 10G economica con HP t740](/guides/budget-friendly-10g-pfsense-build-hp-t740/) offre un punto di partenza concreto e testato. Per scegliere hardware da homelab, utile sia su un banco sia in un kit da campo, consulta [Il miglior hardware per homelab](/articles/ultimate-tech-homelab-guide/).

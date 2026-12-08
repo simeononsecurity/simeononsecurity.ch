@@ -10,7 +10,7 @@ coverAlt: "Ilustración de un escudo con una lupa que simboliza la cibersegurida
 coverCaption: "Defiende y descubre: Empodérate con conocimientos en el ámbito de la ciberseguridad."
 ---
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## ¿Cómo conocer las últimas CVE y los actores de amenazas?
 

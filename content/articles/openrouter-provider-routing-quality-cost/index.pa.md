@@ -224,4 +224,4 @@ B =  $3.84 / 7 = $0.55
 4. **ਸਵੀਕਾਰ ਕੀਤੇ ਨਤੀਜੇ ਪਿੱਛੇ ਖ਼ਰਚ ਲਿਖੋ**, ਨਾਲੇ ਦੇਰੀ, cache ਦੀ ਵਰਤੋਂ ਅਤੇ ਨਾਕਾਮੀ ਦੀਆਂ ਕਿਸਮਾਂ ਵੀ।
 5. **ਬਦਲਾਅ ਪਿੱਛੋਂ ਮੁੜ ਜਾਂਚੋ**, ਜਿਵੇਂ model ਦਾ ਰੂਪ, ਸੇਵਾ ਦਾ ਵਿਹਾਰ ਜਾਂ provider ਦੀ ਕੀਮਤ ਬਦਲੇ।
 
-**AI ਦੇ ਹੋਰ ਬੁਨਿਆਦੀ ਸੰਕਲਪਾਂ ਲਈ**, [AI ਦੇ ਬੁਨਿਆਦੀ ਸੰਕਲਪ](https://simeononsecurity.com/secai-plus/basic-ai-concepts/) ਪੜ੍ਹੋ। Agent ਦੀਆਂ ਇਜਾਜ਼ਤਾਂ ਅਤੇ ਜਾਂਚ ਦੇ ਨਿਯੰਤਰਣਾਂ ਲਈ [AI ਸਿਸਟਮਾਂ ਦੀ ਸੁਰੱਖਿਆ](https://simeononsecurity.com/secai-plus/securing-ai-systems/) ਪੜ੍ਹੋ।
+**AI ਦੇ ਹੋਰ ਬੁਨਿਆਦੀ ਸੰਕਲਪਾਂ ਲਈ**, [AI ਦੇ ਬੁਨਿਆਦੀ ਸੰਕਲਪ](/secai-plus/basic-ai-concepts/) ਪੜ੍ਹੋ। Agent ਦੀਆਂ ਇਜਾਜ਼ਤਾਂ ਅਤੇ ਜਾਂਚ ਦੇ ਨਿਯੰਤਰਣਾਂ ਲਈ [AI ਸਿਸਟਮਾਂ ਦੀ ਸੁਰੱਖਿਆ](/secai-plus/securing-ai-systems/) ਪੜ੍ਹੋ।

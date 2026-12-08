@@ -12,7 +12,7 @@ coverAlt: "レビューシートで、AIの主張とソースファイル、コ�
 coverCaption: ""
 ---
 
-[実践的なAIワークフローコースに戻る](https://simeononsecurity.com/effective-ai-course-start/)
+[実践的なAIワークフローコースに戻る](/effective-ai-course-start/)
 
 **タスクに適した証拠を確認してから、AIの結果を受け入れます。** 洗練された説明、設定済みのツール、緑色のテスト表示は、それぞれ別の問いに答えます。このレッスンでは、ワークショップのラボ用に1つのレビュー記録を作成します。
 
@@ -125,4 +125,4 @@ python3 task_report.py tasks.json --status invalid
 
 **[エージェントへの委任](/articles/effective-ai-agent-delegation/)に進みます。**コストとプライバシーについては、[プロバイダールーティング](/articles/openrouter-provider-routing-quality-cost/)と[ローカルAIのプライバシー境界](/articles/local-ai-privacy-boundary/)を読んでください。
 
-**コースナビゲーション：**[前へ：MCPの設定](/articles/effective-ai-mcp-server-setup/)、[コース概要](https://simeononsecurity.com/effective-ai-course-start/)。
+**コースナビゲーション：**[前へ：MCPの設定](/articles/effective-ai-mcp-server-setup/)、[コース概要](/effective-ai-course-start/)。

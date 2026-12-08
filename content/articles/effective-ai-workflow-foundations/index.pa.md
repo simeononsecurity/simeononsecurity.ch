@@ -12,7 +12,7 @@ coverAlt: "ਇੱਕ ਵਿਅਕਤੀ ਕੁਝ ਸਰੋਤ ਫ਼ਾਈਲ�
 coverCaption: ""
 ---
 
-[ਵਿਹਾਰਕ AI ਵਰਕਫਲੋ ਕੋਰਸ ਵੱਲ ਵਾਪਸ ਜਾਓ](https://simeononsecurity.com/effective-ai-course-start/)
+[ਵਿਹਾਰਕ AI ਵਰਕਫਲੋ ਕੋਰਸ ਵੱਲ ਵਾਪਸ ਜਾਓ](/effective-ai-course-start/)
 
 **AI ਨੂੰ ਅਜਿਹੇ ਸਹਾਇਕ ਵਜੋਂ ਵਰਤੋ ਜਿਸਦੇ ਨਤੀਜੇ ਦੀ ਜਾਂਚ ਲੋੜੀਂਦੀ ਹੈ।** ਪਹਿਲਾਂ ਸਪਸ਼ਟ ਨਤੀਜਾ ਤੈਅ ਕਰੋ, ਸਿਰਫ਼ ਸੰਬੰਧਿਤ ਸਮੱਗਰੀ ਦਿਓ ਅਤੇ ਜਵਾਬ ਦੀ ਸਰੋਤ ਨਾਲ ਤੁਲਨਾ ਕਰੋ। ਇਹ ਪਾਠ ਚੈਟ, ਖੋਜ ਅਤੇ ਕੋਡ ਦੇ ਕੰਮਾਂ ਲਈ ਕਾਰਜ-ਵਿਧੀ ਦਿੰਦਾ ਹੈ।
 
@@ -132,4 +132,4 @@ coverCaption: ""
 
 **[ChatGPT ਅਤੇ Claude ਪ੍ਰੋਜੈਕਟਾਂ](/articles/effective-ai-chat-projects/) ਨਾਲ ਅੱਗੇ ਵਧੋ,** ਤਾਂ ਜੋ ਸੰਬੰਧਿਤ ਹਦਾਇਤਾਂ ਅਤੇ ਫ਼ਾਈਲਾਂ ਇਕੱਠੀਆਂ ਰਹਿਣ।
 
-**ਕੋਰਸ ਨੈਵੀਗੇਸ਼ਨ:** [ਪਿਛਲਾ: ਕੋਰਸ ਸੈੱਟਅੱਪ](/articles/effective-ai-course-setup/), [ਕੋਰਸ ਰੂਪਰੇਖਾ](https://simeononsecurity.com/effective-ai-course-start/).
+**ਕੋਰਸ ਨੈਵੀਗੇਸ਼ਨ:** [ਪਿਛਲਾ: ਕੋਰਸ ਸੈੱਟਅੱਪ](/articles/effective-ai-course-setup/), [ਕੋਰਸ ਰੂਪਰੇਖਾ](/effective-ai-course-start/).

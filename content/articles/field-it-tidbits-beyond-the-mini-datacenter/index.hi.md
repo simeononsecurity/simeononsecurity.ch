@@ -143,4 +143,4 @@ ______
 - [तीसरा भाग: एज नोड के लिए कनेक्टिविटी और डेटा सुरक्षा](/articles/field-deployable-connectivity-and-data-security-for-edge-nodes/)
 - [चौथा भाग: मिनी डेटा सेंटर से आगे फील्ड आईटी सुझाव](/articles/field-it-tidbits-beyond-the-mini-datacenter/) (यह पृष्ठ)
 
-यदि किट का अगला कदम मोबाइल pfSense फ़ायरवॉल बनाना है, तो [HP t740 के साथ किफायती 10G pfSense बिल्ड](https://simeononsecurity.com/guides/budget-friendly-10g-pfsense-build-hp-t740/) ठोस और परीक्षित शुरुआत है। बेंच या फील्ड किट, दोनों के लिए होमलैब हार्डवेयर चुनने हेतु [सर्वश्रेष्ठ होमलैब हार्डवेयर](/articles/ultimate-tech-homelab-guide/) देखें।
+यदि किट का अगला कदम मोबाइल pfSense फ़ायरवॉल बनाना है, तो [HP t740 के साथ किफायती 10G pfSense बिल्ड](/guides/budget-friendly-10g-pfsense-build-hp-t740/) ठोस और परीक्षित शुरुआत है। बेंच या फील्ड किट, दोनों के लिए होमलैब हार्डवेयर चुनने हेतु [सर्वश्रेष्ठ होमलैब हार्डवेयर](/articles/ultimate-tech-homelab-guide/) देखें।

@@ -12,7 +12,7 @@ coverAlt: "Una nota breu de traspàs al costat de fitxers seleccionats del proje
 coverCaption: ""
 ---
 
-[Torna al Curs pràctic de fluxos de treball amb IA](https://simeononsecurity.com/effective-ai-course-start/)
+[Torna al Curs pràctic de fluxos de treball amb IA](/effective-ai-course-start/)
 
 **La finestra de context és el text i la resta de material que un model processa durant el torn actual.** Les instruccions, les definicions d’eines, els fragments de fitxers, les sortides de les eines i l’historial del xat consumeixen espai. Aquesta lliçó t’ajuda a centrar la tasca següent i a deixar un traspàs fiable.
 
@@ -111,4 +111,4 @@ Si el traspàs contradiu una font actual, informa’n.
 
 **Continua amb [Configuració del servidor MCP](/articles/effective-ai-mcp-server-setup/)**. Afegiràs una eina externa de només lectura i limitaràs l’abast de la seva sortida.
 
-**Navegació del curs:** [Anterior: Primera tasca de programació](/articles/effective-ai-coding-agent-first-task/), [Índex del curs](https://simeononsecurity.com/effective-ai-course-start/).
+**Navegació del curs:** [Anterior: Primera tasca de programació](/articles/effective-ai-coding-agent-first-task/), [Índex del curs](/effective-ai-course-start/).

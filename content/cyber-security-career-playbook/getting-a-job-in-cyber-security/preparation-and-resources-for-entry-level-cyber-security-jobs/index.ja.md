@@ -10,7 +10,7 @@ coverAlt: "スーパーヒーローのマントを着て盾を持ち、周囲に
 coverCaption: "サイバーセキュリティの可能性を引き出し、サイバーディフェンダーを目指します。"
 ---
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 **Entry Level Cybersecurity Jobs：準備とリソース**について
 

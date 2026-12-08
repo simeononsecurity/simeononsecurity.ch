@@ -14,7 +14,7 @@ coverCaption: ""
 
 Die Cybersicherheit ist wie ein Superheld, der unsere digitale Welt vor Bösewichten schützt, die unsere Daten stehlen oder schädigen wollen. Sie sorgt dafür, dass unsere persönlichen Daten wie Nachrichten, Fotos und Geld vor den Bösewichten sicher sind. So wie du deine Schlafzimmertür abschließen musst, um deine Spielsachen und Schätze sicher zu verwahren, müssen wir spezielle Computerkenntnisse und -techniken anwenden, um unsere digitalen Dinge vor den Bösewichten im Internet zu schützen.
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Warum ist Cybersicherheit wichtig?
 

@@ -12,7 +12,7 @@ coverAlt: "Un piccolo ciclo di agente passa da una modifica a un test, a una dec
 coverCaption: ""
 ---
 
-[Torna al corso pratico sui flussi di lavoro IA](https://simeononsecurity.com/effective-ai-course-start/)
+[Torna al corso pratico sui flussi di lavoro IA](/effective-ai-course-start/)
 
 **Un ciclo orientato a un obiettivo ripete il lavoro finché un risultato definito supera un controllo o scatta una regola di arresto.** Un ciclo utile legge lo stato corrente, esegue un'azione delimitata, controlla il risultato e registra ciò che è accaduto. Un'istruzione aperta come «continua a provare» non ha una regola di completamento affidabile.
 
@@ -148,4 +148,4 @@ if __name__ == "__main__":
 
 Continua con la lezione opzionale [Valutazione degli agenti specializzati](/articles/effective-ai-specialized-agent-evaluation/) oppure passa direttamente al [progetto finale del corso sui flussi di lavoro IA](/articles/effective-ai-capstone/). Per altre opzioni di runtime, leggi la [guida agli ambienti per agenti](/articles/best-ai-agent-harnesses/).
 
-**Navigazione del corso:** [Precedente: delega degli agenti](/articles/effective-ai-agent-delegation/), [Programma del corso](https://simeononsecurity.com/effective-ai-course-start/).
+**Navigazione del corso:** [Precedente: delega degli agenti](/articles/effective-ai-agent-delegation/), [Programma del corso](/effective-ai-course-start/).

@@ -11,7 +11,7 @@ cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.w
 coverAlt: "Illustration de professionnels qui examinent ensemble un projet dans un espace de travail consacré à la cybersécurité"
 coverCaption: ""
 ---
-[Retour au cours sur la collaboration IA](https://simeononsecurity.com/ai-collaboration-course-start/)
+[Retour au cours sur la collaboration IA](/ai-collaboration-course-start/)
 
 **Vérifiez les écarts avant les tâches et après une publication interrompue.** Comparez les versions des sources, celles des adaptateurs et l’état de livraison dans le dépôt ou le bac à sable de travail. Faites-le après avoir terminé un parcours. Vous éviterez ainsi que d’anciens résumés deviennent la référence actuelle et conserverez un historique de récupération vérifiable.
 

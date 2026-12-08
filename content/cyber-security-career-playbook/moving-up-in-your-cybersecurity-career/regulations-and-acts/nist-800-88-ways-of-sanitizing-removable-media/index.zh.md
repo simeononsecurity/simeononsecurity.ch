@@ -12,7 +12,7 @@ coverCaption: ""
 
 硬盘、固态硬盘 (SSD)、USB 闪存驱动器、CD、DVD 和蓝光光盘等可移动媒体是当今数字世界不可或缺的一部分。这些设备被广泛用于存储和传输敏感数据，确保其中包含的信息不被泄露或被未经授权的人员访问至关重要。在本文中，我们将讨论经 NIST 批准的各类可移动媒体的消毒方法。
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## 为什么要对可移动媒体进行消毒？
 

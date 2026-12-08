@@ -224,4 +224,4 @@ B =  $3.84 / 7 = $0.55
 4. **Kosten akzeptierter Ergebnisse erfassen** zusammen mit Latenz, Cache-Nutzung und Fehlerkategorien.
 5. **Nach Änderungen erneut prüfen**, etwa bei Modellversionen, Serving-Verhalten oder Providerpreisen.
 
-**Für weitere KI-Grundlagen** lesen Sie [Grundlegende KI-Konzepte](https://simeononsecurity.com/secai-plus/basic-ai-concepts/). Für Agentenberechtigungen und Validierungskontrollen lesen Sie [KI-Systeme absichern](https://simeononsecurity.com/secai-plus/securing-ai-systems/).
+**Für weitere KI-Grundlagen** lesen Sie [Grundlegende KI-Konzepte](/secai-plus/basic-ai-concepts/). Für Agentenberechtigungen und Validierungskontrollen lesen Sie [KI-Systeme absichern](/secai-plus/securing-ai-systems/).

@@ -14,7 +14,7 @@ coverCaption: ""
 
 Il Dipartimento della Difesa (DoD) ha recentemente pubblicato il Manuale DoD 8140.03, che delinea il Programma di Qualificazione e Gestione della Forza Lavoro nel Cyberspazio. Il programma è progettato per sviluppare e mantenere una forza lavoro competente e qualificata nel cyberspazio, in grado di operare in coordinamento con i combattenti, le aziende e i proprietari dei sistemi di missione. Il manuale comprende cinque sezioni, ognuna delle quali fornisce dettagli su diversi aspetti del programma.
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Scopo
 

@@ -14,7 +14,7 @@ coverCaption: "Symboliczne przedstawienie eksperta ds. cyberbezpieczeństwa, uzb
 
 Cyberbezpieczeństwo stało się kluczową kwestią w dzisiejszej erze cyfrowej, w której zagrożenia dla wrażliwych informacji i infrastruktury internetowej stale ewoluują. Aby zwalczać te zagrożenia, organizacje polegają na **ekspertach ds. cyberbezpieczeństwa**, którzy posiadają wiedzę i umiejętności w zakresie ochrony systemów, sieci i danych przed nieautoryzowanym dostępem, naruszeniami i atakami. W tym kompleksowym przewodniku zbadamy rolę eksperta ds. cyberbezpieczeństwa, jego obowiązki i umiejętności wymagane do osiągnięcia doskonałości w tej dziedzinie.
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Wprowadzenie
 

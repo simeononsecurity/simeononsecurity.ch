@@ -12,7 +12,7 @@ coverAlt: "Ilustración de profesionales que revisan juntos el trabajo de un pro
 coverCaption: ""
 ---
 
-[Volver al curso de colaboración con IA](https://simeononsecurity.com/ai-collaboration-course-start/)
+[Volver al curso de colaboración con IA](/ai-collaboration-course-start/)
 
 **Conecta los agentes de programación con fuentes revisadas**, no con una identidad que publique. La persona colaboradora carga POL-01, captura la base protegida y prepara PROP-042 en una rama. La persona mantenedora instala comprobaciones de coherencia antes de iniciar las propuestas rutinarias. Esta lección explica cómo conservar pruebas y detectar implementaciones que no coinciden.
 

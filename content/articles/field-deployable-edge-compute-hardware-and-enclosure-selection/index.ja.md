@@ -59,7 +59,7 @@ ______
 
 コンパクトなエッジ構成に使う機器は、コロケーション用ラックサーバーとは異なります。**コア数より、体積、消費電力、発熱が重要です。**
 
-- ファイアウォールや軽量なハイパーバイザーホストとして再利用する**シンクライアント**は、[HP t740](https://amzn.to/3Td6xJE)などが候補です。[手頃な10G pfSense構築ガイド](https://simeononsecurity.com/guides/budget-friendly-10g-pfsense-build-hp-t740/)で紹介するt740は、消費電力が50ワット以下で、体積は約1リットルです。
+- ファイアウォールや軽量なハイパーバイザーホストとして再利用する**シンクライアント**は、[HP t740](https://amzn.to/3Td6xJE)などが候補です。[手頃な10G pfSense構築ガイド](/guides/budget-friendly-10g-pfsense-build-hp-t740/)で紹介するt740は、消費電力が50ワット以下で、体積は約1リットルです。
 - [Protectli Vault](https://www.protectli.com/)のような**ファンレスミニPCファイアウォール機器**は、拡張性を抑える代わりに、防塵性のある密閉筐体と故障する可動部のない構造を備えます。
 - **スモールフォームファクターサーバー** (Dell OptiPlex Micro、Lenovo ThinkCentre Tinyなど) は、シンクライアントよりRAMとストレージの余裕がありながら、輸送ケースに収まります。
 - **シングルボードコンピューターのクラスター** (Raspberry Pi 4/5など) は、x86に依存しないワークロードのために重量と消費電力を抑えます。
@@ -161,4 +161,4 @@ ______
 
 同じ構成の接続性とセキュリティは、[第3回: エッジノードの接続性とデータ保護](/articles/field-deployable-connectivity-and-data-security-for-edge-nodes/)で扱います。忘れやすい細部については、[第4回: 現場ITの小さなヒント](/articles/field-it-tidbits-beyond-the-mini-datacenter/)を参照してください。
 
-計算機器とファイアウォール層の具体的で手頃な出発点を探している場合は、[HP t740を使った低予算10G pfSense構築](https://simeononsecurity.com/guides/budget-friendly-10g-pfsense-build-hp-t740/)で実例を紹介しています。
+計算機器とファイアウォール層の具体的で手頃な出発点を探している場合は、[HP t740を使った低予算10G pfSense構築](/guides/budget-friendly-10g-pfsense-build-hp-t740/)で実例を紹介しています。

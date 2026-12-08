@@ -10,7 +10,7 @@ coverAlt: "O ilustrație a unui scut cu o lupă care simbolizează securitatea c
 coverCaption: "Apărați-vă și descoperiți: Împuternicește-te cu cunoștințe în domeniul securității cibernetice."
 ---
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Cum să aflați despre cele mai recente CVE-uri și actori de amenințare?
 

@@ -11,7 +11,7 @@ coverAlt: "Een cartoonillustratie van een schild dat een netwerkserver beschermt
 coverCaption: "Beveilig uw netwerk: Verdedig u tegen cyberbedreigingen met effectief beleid"
 ---
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Beleid en procedures voor cyberbeveiliging: Hoe ontwikkel je er een?
 

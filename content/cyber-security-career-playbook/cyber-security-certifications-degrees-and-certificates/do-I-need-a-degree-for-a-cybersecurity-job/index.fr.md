@@ -14,7 +14,7 @@ coverCaption: "Débloquez votre potentiel de carrière en cybersécurité grâce
 
 Dans le paysage numérique d'aujourd'hui, la cybersécurité est devenue une préoccupation essentielle pour les individus comme pour les organisations. Les cybermenaces ne cessant d'évoluer, la demande de professionnels compétents en matière de cybersécurité est en hausse. Les professionnels en herbe se demandent souvent s'il est nécessaire d'obtenir un diplôme pour faire carrière dans le domaine de la cybersécurité et quelle est la matière principale qui leur serait la plus utile. Dans cet article, nous examinerons l'importance d'un diplôme en cybersécurité, nous parlerons des filières pertinentes et nous donnerons un aperçu des autres voies possibles pour entrer dans ce domaine.
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Introduction
 

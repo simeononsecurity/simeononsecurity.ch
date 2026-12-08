@@ -12,7 +12,7 @@ coverCaption: ""
 
 La specifica **Department of Defense (DoD) 5220.22-M** è uno standard di sanificazione dei dati che delinea il processo di cancellazione sicura dei dati dai supporti di memorizzazione digitale. È progettata per garantire che le informazioni sensibili non siano recuperabili da persone non autorizzate. La specifica copre un'ampia gamma di supporti di archiviazione digitale, tra cui **dischi rigidi, unità a stato solido e supporti rimovibili come unità USB e dischetti**.
 
-## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
+## [Home](/cyber-security-career-playbook-start/)
 
 ## Cos'è la specifica DoD 5220.22-M?
 

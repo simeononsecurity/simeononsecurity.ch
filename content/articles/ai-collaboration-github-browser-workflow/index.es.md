@@ -12,7 +12,7 @@ coverAlt: "Ilustración de profesionales revisando trabajo compartido en un espa
 coverCaption: ""
 ---
 
-[Volver al curso de colaboración con IA](https://simeononsecurity.com/ai-collaboration-course-start/)
+[Volver al curso de colaboración con IA](/ai-collaboration-course-start/)
 
 **Los colaboradores que no programan usan las mismas reglas de autoridad desde el navegador.** Lees fuentes de GitHub, redactas con una herramienta de chat aprobada y envías un Issue o una edición de rama. El mantenedor ejecuta las comprobaciones y publica después de revisar. Usa este flujo después de activar la protección del repositorio, para que el acceso desde el navegador no omita los controles del agente de código.
 

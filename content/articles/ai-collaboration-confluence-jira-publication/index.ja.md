@@ -12,7 +12,7 @@ coverAlt: "サイバーセキュリティの作業空間で、専門家が共有
 coverCaption: ""
 ---
 
-[AIコラボレーションコースに戻る](https://simeononsecurity.com/ai-collaboration-course-start/)
+[AIコラボレーションコースに戻る](/ai-collaboration-course-start/)
 
 **担当者は、オーナーの承認前にPROP-042を固定します。** Confluenceの公開担当者が要件を更新し、GitHubのメンテナーが実装をマージし、運用担当者がランブックを公開します。Jiraには各手順を記録します。3つのシステムは1つのアトミックなトランザクションを構成しないため、権限を確認してから実施してください。公開台帳を使うと、未完了の配信を把握できます。
 

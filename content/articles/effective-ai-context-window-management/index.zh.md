@@ -12,7 +12,7 @@ coverAlt: "一份简洁的交接便笺放在选定的项目文件旁，旁边是
 coverCaption: ""
 ---
 
-[返回实用 AI 工作流课程](https://simeononsecurity.com/effective-ai-course-start/)
+[返回实用 AI 工作流课程](/effective-ai-course-start/)
 
 **上下文窗口是模型在当前轮次处理的文本和其他材料。** 提示词、指令、工具定义、文件摘录、工具输出和对话历史都会占用空间。本课介绍如何让下一项任务保持聚焦，并留下可靠的交接记录。
 
@@ -111,4 +111,4 @@ coverCaption: ""
 
 **继续学习[MCP 服务器设置](/articles/effective-ai-mcp-server-setup/)**。你将添加一个只读外部工具，并限制其输出范围。
 
-**课程导航：**[上一课：第一个编码任务](/articles/effective-ai-coding-agent-first-task/)，[课程大纲](https://simeononsecurity.com/effective-ai-course-start/)。
+**课程导航：**[上一课：第一个编码任务](/articles/effective-ai-coding-agent-first-task/)，[课程大纲](/effective-ai-course-start/)。

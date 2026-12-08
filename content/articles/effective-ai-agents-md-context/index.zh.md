@@ -20,7 +20,7 @@ coverAlt: 一个小型代码仓库，指令文件指向需求、源代码和测�
 coverCaption: ''
 ---
 
-[返回实用 AI 工作流课程](https://simeononsecurity.com/effective-ai-course-start/)
+[返回实用 AI 工作流课程](/effective-ai-course-start/)
 
 **要求编程代理修改代码前，先给它一份简短地图。** 仓库指令文件应注明权威来源、相关文件、测试命令和限制。不要复制整个项目，也不要放入秘密信息。
 
@@ -120,4 +120,4 @@ git status --short
 
 **接着阅读 [AI 代理任务包](/articles/effective-ai-task-packets/)**，将已批准需求转成范围明确的编辑请求。
 
-**课程导航：**[上一课：聊天项目](/articles/effective-ai-chat-projects/)，[课程大纲](https://simeononsecurity.com/effective-ai-course-start/)。
+**课程导航：**[上一课：聊天项目](/articles/effective-ai-chat-projects/)，[课程大纲](/effective-ai-course-start/)。

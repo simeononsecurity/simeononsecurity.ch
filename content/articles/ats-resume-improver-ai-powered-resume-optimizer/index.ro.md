@@ -347,7 +347,7 @@ ______
 
 Dacă vrei un ghid structurat, pas cu pas, despre aplicarea elementelor evaluate de acest instrument, citește cursul asociat:
 
-**[Curs de optimizare a CV-urilor: depășește sistemele ATS și obține mai multe interviuri](https://simeononsecurity.com/resume-optimization-course-start/)**. Include 9 module despre evaluarea ATS, formatare, marcatori, cuvinte-cheie, adaptare, scrisori de intenție și lista de verificare înainte de trimitere. Folosește instrumentul împreună cu acest curs pentru feedback imediat la fiecare etapă.
+**[Curs de optimizare a CV-urilor: depășește sistemele ATS și obține mai multe interviuri](/resume-optimization-course-start/)**. Include 9 module despre evaluarea ATS, formatare, marcatori, cuvinte-cheie, adaptare, scrisori de intenție și lista de verificare înainte de trimitere. Folosește instrumentul împreună cu acest curs pentru feedback imediat la fiecare etapă.
 
 ______
 

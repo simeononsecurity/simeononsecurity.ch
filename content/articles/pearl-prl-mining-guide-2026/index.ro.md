@@ -498,7 +498,7 @@ Patru afirmații, în ordinea încrederii:
 | **[minare Spacemesh eficient cu mai multe GPU-uri](/other/efficient-spacemesh-mining-multiple-gpus-guide/)** | Tuning pentru mai multe GPU-uri și gestionarea energiei pe alt blockchain de lucru util |
 | **[Construiește un sistem profitabil de venit pasiv](/other/creating-profitable-low-powered-crypto-miners/)** | Dimensionarea hardware-ului de minare în funcție de costul electricității, înainte de achiziție |
 | **[AI local în 2026: un model 27B îl depășește pe Sonnet 4.6](/articles/local-ai-2026-build-your-rig-now/)** | Ce fac aceleași GPU-uri când rulează inferență locală în loc de minare |
-| **[Minează Verus pe Android: ghid simplu pentru minare pe telefon](https://simeononsecurity.com/other/mine-verus-on-android-guide/)** | minare CPU cu hardware-ul pe care îl deții deja |
+| **[Minează Verus pe Android: ghid simplu pentru minare pe telefon](/other/mine-verus-on-android-guide/)** | minare CPU cu hardware-ul pe care îl deții deja |
 
 ## Referințe
 

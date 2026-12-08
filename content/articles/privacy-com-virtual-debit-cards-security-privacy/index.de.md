@@ -80,7 +80,7 @@ Die meisten Berichte behandeln virtuelle Karten als allgemeines Datenschutzwerkz
 
 **Der CVV beweist, dass jemand die Karte physisch besaß**, als sie ausgestellt wurde. Er wird nicht auf dem Magnetstreifen gespeichert, weshalb ein Skimmer, der den Streifen kopiert, ihn nie erhält.
 
-*Untersuchen Sie das alles selbst mit dem **[Magnetstreifen-Decoder und -Encoder](https://simeononsecurity.com/magnetic-stripe-decoder/)**, der Spur 1 und Spur 2 analysiert, die Servicecode-Ziffern dekodiert und das Ergebnis neu kodiert. Er läuft vollständig in Ihrem Browser, was wichtig ist, da dies der vollständige Inhalt einer Zahlungskarte ist.*
+*Untersuchen Sie das alles selbst mit dem **[Magnetstreifen-Decoder und -Encoder](/magnetic-stripe-decoder/)**, der Spur 1 und Spur 2 analysiert, die Servicecode-Ziffern dekodiert und das Ergebnis neu kodiert. Er läuft vollständig in Ihrem Browser, was wichtig ist, da dies der vollständige Inhalt einer Zahlungskarte ist.*
 
 {{< figure src="payment-card-data-anatomy-pan-cvv-tracks.webp" alt="Diagramm zeigt die Elemente einer Zahlungskarte einschließlich der primären Kontonummer, des Ablaufdatums, CVV und der drei Magnetstreifenspuren mit deren Inhalten" >}}
 
@@ -102,7 +102,7 @@ Zwei Entwicklungen beenden das:
 | **Europa** | Streifen verschwinden seit 2024 von Mastercard-Karten |
 | **USA** | Banken stellen ab 2027 die Ausgabe ein |
 
-*Der Streifen wurde durch Chip- und kontaktloses Bezahlen ersetzt, weil das Kopieren keine besondere Fähigkeit außer einem Leser erfordert. Unser **[Magnetstreifen-Tool](https://simeononsecurity.com/magnetic-stripe-decoder/)** zeigt, wie wenig Daten nötig sind, um eine funktionierende Spur zu rekonstruieren.*
+*Der Streifen wurde durch Chip- und kontaktloses Bezahlen ersetzt, weil das Kopieren keine besondere Fähigkeit außer einem Leser erfordert. Unser **[Magnetstreifen-Tool](/magnetic-stripe-decoder/)** zeigt, wie wenig Daten nötig sind, um eine funktionierende Spur zu rekonstruieren.*
 
 {{< figure src="magnetic-stripe-track-layout-track1-track2.webp" alt="Diagramm eines Magnetstreifens zeigt die physische Position der Spuren eins, zwei und drei mit dem Feldlayout jeder Spur einschließlich Start- und Endzeichen, PAN, Name, Ablaufdatum und Servicecode" >}}
 
@@ -220,7 +220,7 @@ Die Decoder-Option **Berechneten LRC einschließen** fügt das druckbare LRC-Zei
 
 **Verwenden Sie den Decoder, um Teststrings zu schreiben, nicht echte Zahlungskarten.** Das Tool akzeptiert Felder, baut Spur 1 und Spur 2 neu auf, fügt optionale Begrenzungszeichen hinzu und berechnet den LRC. Es läuft lokal im Browser.
 
-1. Öffnen Sie den **[Magnetstreifen-Decoder und -Encoder](https://simeononsecurity.com/magnetic-stripe-decoder/)**.
+1. Öffnen Sie den **[Magnetstreifen-Decoder und -Encoder](/magnetic-stripe-decoder/)**.
 2. Wählen Sie **Load Test Card**. Dadurch wird das Tool mit der synthetischen PAN `4111111111111111`, dem Namen `TEST/USER`, dem Ablaufdatum `2912`, dem Servicecode `201` und Test-Diskretionärdaten gefüllt.
 3. Aktivieren Sie **Include start and end sentinels**, um die physischen Datensatzgrenzen anzuzeigen.
 4. Aktivieren Sie **Include calculated LRC**, um das berechnete Prüfzeichen anzuhängen.
@@ -326,7 +326,7 @@ Zwei betriebliche Details, die es wert sind, bekannt zu sein:
 
 **Setzen Sie sowohl ein Limit pro Transaktion als auch ein monatliches Limit auf jede Karte, die an ein Abonnement gebunden ist.** Eine stillschweigende Preiserhöhung des Händlers trifft das Limit statt Ihr Guthaben, und Sie bemerken es an einer fehlgeschlagenen Belastung statt an einer fehlenden Kontoauszugszeile.
 
-*Unser **[Sicherheit persönlicher Finanzen](https://simeononsecurity.com/personal-security-course/personal-finance/)**-Modul stellt dies neben Kredit-Sperren und Kartentokenisierung als die drei Kontrollen dar, die begrenzen, was ein einzelner kompromittierter Händler erreicht.*
+*Unser **[Sicherheit persönlicher Finanzen](/personal-security-course/personal-finance/)**-Modul stellt dies neben Kredit-Sperren und Kartentokenisierung als die drei Kontrollen dar, die begrenzen, was ein einzelner kompromittierter Händler erreicht.*
 
 ## Wiederkehrende Abbuchungen und Autorisierungen
 
@@ -400,7 +400,7 @@ Zwei Zertifizierungen sind erwähnenswert, da sie unabhängig überprüfbar sind
 
 *Der praktische Grund, die ausgebende Bank zu prüfen, ist die Verifikation. Jeder kann behaupten, ein Kartenprogramm zu betreiben, und der Ausstellername auf der Karte ist das, was Sie mit der Bank im Papierkram abgleichen.*
 
-Prüfen Sie das Schema und die Bank anhand des PAN-Präfixes mit dem **[Magnetstreifen-Decoder](https://simeononsecurity.com/magnetic-stripe-decoder/)**, der den Hauptschemabereich meldet und die Luhn-Prüfziffer validiert.
+Prüfen Sie das Schema und die Bank anhand des PAN-Präfixes mit dem **[Magnetstreifen-Decoder](/magnetic-stripe-decoder/)**, der den Hauptschemabereich meldet und die Luhn-Prüfziffer validiert.
 
 ## Kontowiederherstellung und Abhängigkeit vom Anbieter
 
@@ -462,12 +462,12 @@ Betrachte Finanzierungskonto, Kontowiederherstellung, Warnungen und Kartenliste 
 
 ## Nächste Schritte
 
-1. **Untersuchen Sie die Track-Daten Ihrer eigenen Karte** und sehen Sie genau, was ein Magnetstreifen enthält: **[Magnetstreifen-Decoder und -Encoder](https://simeononsecurity.com/magnetic-stripe-decoder/)**
-2. **Frieren Sie Ihre Kreditwürdigkeit ein**, falls noch nicht geschehen, da dies die stärkere Kontrolle gegen Betrug bei Neuanmeldungen ist: **[Sicherheit persönlicher Finanzen](https://simeononsecurity.com/personal-security-course/personal-finance/)**
+1. **Untersuchen Sie die Track-Daten Ihrer eigenen Karte** und sehen Sie genau, was ein Magnetstreifen enthält: **[Magnetstreifen-Decoder und -Encoder](/magnetic-stripe-decoder/)**
+2. **Frieren Sie Ihre Kreditwürdigkeit ein**, falls noch nicht geschehen, da dies die stärkere Kontrolle gegen Betrug bei Neuanmeldungen ist: **[Sicherheit persönlicher Finanzen](/personal-security-course/personal-finance/)**
 3. **Wenden Sie die Priorisierungsmethode an**, um zu entscheiden, wie viel Aufwand Ihre Situation erfordert: **[Priorisierte Checkliste für persönliche Sicherheit](/articles/personal-security-checklist-prioritized-2026/)**
 4. **Überprüfen Sie die Pläne und aktuellen Bedingungen von Privacy.com**, bevor Sie ein Abonnement abschließen: **[Privacy.com](https://www.privacy.com/virtual-card)**
 5. **Prüfen Sie, ob Ihre Daten bereits in einem Datenleck aufgetaucht sind**, bevor Sie davon ausgehen, dass Sie nicht betroffen sind: **[Have I Been Pwned](https://haveibeenpwned.com)**
-6. **Lesen Sie die Checkliste zur Zahlungssicherheit** für die organisatorische Gegenpartei: **[Checkliste zur Reaktion auf Sicherheitsvorfälle](https://simeononsecurity.com/checklists/incident-response-checklist/)**
+6. **Lesen Sie die Checkliste zur Zahlungssicherheit** für die organisatorische Gegenpartei: **[Checkliste zur Reaktion auf Sicherheitsvorfälle](/checklists/incident-response-checklist/)**
 
 ## Quellen
 

@@ -100,4 +100,4 @@ Aquests informes descriuen targetes individuals. No estableixen una disposició 
 
 Si necessites una targeta de pagament per a una funda de telèfon, comença amb una targeta sense contacte aprovada per l'emissor o amb una funda separada. Si modifiques una targeta de reserva, prova tots els mètodes de pagament restants abans de portar-la com a única reserva.
 
-Per obtenir detalls relacionats amb les targetes de pagament, llegeix la [guia de targetes virtuals de Privacy.com](/articles/privacy-com-virtual-debit-cards-security-privacy/) i utilitza el [descodificador de banda magnètica](https://simeononsecurity.com/magnetic-stripe-decoder/) per estudiar les dades desades a les pistes 1 i 2.
+Per obtenir detalls relacionats amb les targetes de pagament, llegeix la [guia de targetes virtuals de Privacy.com](/articles/privacy-com-virtual-debit-cards-security-privacy/) i utilitza el [descodificador de banda magnètica](/magnetic-stripe-decoder/) per estudiar les dades desades a les pistes 1 i 2.

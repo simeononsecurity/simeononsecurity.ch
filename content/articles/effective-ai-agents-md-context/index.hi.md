@@ -20,7 +20,7 @@ coverAlt: एक छोटा कोड रिपॉजिटरी जिसम
 coverCaption: ''
 ---
 
-[व्यावहारिक AI कार्यप्रवाह पाठ्यक्रम पर लौटें](https://simeononsecurity.com/effective-ai-course-start/)
+[व्यावहारिक AI कार्यप्रवाह पाठ्यक्रम पर लौटें](/effective-ai-course-start/)
 
 **कोडिंग एजेंट से बदलाव माँगने से पहले उसे छोटा मानचित्र दें।** रिपॉजिटरी निर्देश फ़ाइल में सत्य का स्रोत, संबंधित फ़ाइलें, परीक्षण कमांड और सीमाएँ लिखें। पूरा प्रोजेक्ट न दोहराएँ और कोई रहस्य न रखें।
 
@@ -120,4 +120,4 @@ AGENTS.md और docs/requirements.md पढ़ें।
 
 **स्वीकृत आवश्यकता को सीमित संपादन अनुरोध में बदलने के लिए [AI एजेंट कार्य पैकेट](/articles/effective-ai-task-packets/)** जारी रखें।
 
-**कोर्स नेविगेशन:** [पिछला: चैट प्रोजेक्ट](/articles/effective-ai-chat-projects/), [कोर्स रूपरेखा](https://simeononsecurity.com/effective-ai-course-start/).
+**कोर्स नेविगेशन:** [पिछला: चैट प्रोजेक्ट](/articles/effective-ai-chat-projects/), [कोर्स रूपरेखा](/effective-ai-course-start/).

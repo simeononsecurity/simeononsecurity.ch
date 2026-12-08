@@ -12,7 +12,7 @@ coverAlt: "Il·lustració de professionals que revisen treball compartit en un e
 coverCaption: ""
 ---
 
-[Torna al curs de col·laboració amb IA](https://simeononsecurity.com/ai-collaboration-course-start/)
+[Torna al curs de col·laboració amb IA](/ai-collaboration-course-start/)
 
 **Els col·laboradors que no programen fan servir les mateixes regles d'autoritat des del navegador.** Llegeixes fonts de GitHub, redactes amb una eina de xat aprovada i envies un Issue o una edició de branca. El mantenidor executa les comprovacions i publica després de revisar. Fes servir aquest flux després d'activar la protecció del repositori, perquè l'accés des del navegador no eviti els controls de l'agent de codi.
 

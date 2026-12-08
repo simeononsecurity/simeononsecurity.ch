@@ -12,7 +12,7 @@ coverAlt: "Une fiche de revue comparant une affirmation de l’IA à un fichier 
 coverCaption: ""
 ---
 
-[Retour au cours Pratique des flux de travail avec l’IA](https://simeononsecurity.com/effective-ai-course-start/)
+[Retour au cours Pratique des flux de travail avec l’IA](/effective-ai-course-start/)
 
 **N’acceptez un résultat d’IA qu’après avoir vérifié les preuves adaptées à la tâche.** Une explication soignée, un outil configuré et une bannière de tests réussis répondent à des questions différentes. Cette leçon crée un seul dossier de revue pour le laboratoire de l’atelier.
 
@@ -125,4 +125,4 @@ total = coût d’entrée + coût de sortie + frais d’outils distincts
 
 **Continuez avec [Délégation d’agents](/articles/effective-ai-agent-delegation/)**. Pour les détails sur les coûts et la confidentialité, consultez le [routage des fournisseurs](/articles/openrouter-provider-routing-quality-cost/) et la [limite de confidentialité de l’IA locale](/articles/local-ai-privacy-boundary/).
 
-**Navigation du cours :** [Précédent : Configuration MCP](/articles/effective-ai-mcp-server-setup/), [Plan du cours](https://simeononsecurity.com/effective-ai-course-start/).
+**Navigation du cours :** [Précédent : Configuration MCP](/articles/effective-ai-mcp-server-setup/), [Plan du cours](/effective-ai-course-start/).

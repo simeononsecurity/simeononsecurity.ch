@@ -12,7 +12,7 @@ coverAlt: "Лист проверки сопоставляет утвержден
 coverCaption: ""
 ---
 
-[Вернуться к курсу «Практический рабочий процесс с ИИ»](https://simeononsecurity.com/effective-ai-course-start/)
+[Вернуться к курсу «Практический рабочий процесс с ИИ»](/effective-ai-course-start/)
 
 **Принимайте результат ИИ только после проверки доказательств, подходящих для задачи.** Хорошо оформленное объяснение, настроенный инструмент и зеленый индикатор тестов отвечают на разные вопросы. В этом уроке создается единая запись проверки для практической лабораторной работы.
 
@@ -125,4 +125,4 @@ python3 task_report.py tasks.json --status invalid
 
 **Продолжите уроком о [делегировании агентам](/articles/effective-ai-agent-delegation/)**. Подробности о расходах и конфиденциальности см. в статьях о [маршрутизации поставщиков](/articles/openrouter-provider-routing-quality-cost/) и [границе конфиденциальности локального ИИ](/articles/local-ai-privacy-boundary/).
 
-**Навигация по курсу:** [Назад: настройка MCP](/articles/effective-ai-mcp-server-setup/), [План курса](https://simeononsecurity.com/effective-ai-course-start/).
+**Навигация по курсу:** [Назад: настройка MCP](/articles/effective-ai-mcp-server-setup/), [План курса](/effective-ai-course-start/).

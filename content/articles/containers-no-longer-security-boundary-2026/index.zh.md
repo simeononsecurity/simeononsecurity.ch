@@ -328,7 +328,7 @@ echo 1 | tee /proc/sys/vm/drop_caches
 2. **查看 Copy Fail 系列的权威公告和缓解指导：** **[CERT/CC VU#260001](https://www.kb.cert.org/vuls/id/260001/)**
 3. **阅读 Dirty Frag 技术分析**，了解漏洞链及 `algif_aead` 缓解为何失效：**[Dirty Frag 技术分析](https://github.com/V4bel/dirtyfrag)**
 4. **查看 kvmCTF 规则和奖励等级**，了解虚拟机监控程序的攻击面：**[kvmCTF 概览](https://google.github.io/security-research/kvmctf/rules.html)**
-5. **使用我们的浏览器端工具评估这些 CVE：** **[CVSS v3.1 计算器](https://simeononsecurity.com/cvss-calculator/)**
+5. **使用我们的浏览器端工具评估这些 CVE：** **[CVSS v3.1 计算器](/cvss-calculator/)**
 6. **加固当前运行环境：** **[如何保护 Docker 和 Kubernetes 环境](/articles/how-to-secure-your-docker-and-kubernetes-environment/)**
 7. **深入了解隔离取舍：** **[Docker 与虚拟机 2026](/articles/docker-vs-vms/)**
 8. **无法添加边界时，降低权限：** **[Linux 最小权限访问控制](/articles/mastering-least-privilege-access-control-linux/)**
