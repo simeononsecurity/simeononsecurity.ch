@@ -1,6 +1,7 @@
 ---
 title: "Wydajne wydobywanie Spacemesh przy użyciu wielu układów GPU - zmaksymalizuj swoją nagrodę"
 date: 2023-08-18
+lastmod: 2026-12-08
 toc: true
 draft: false
 description: "Dowiedz się, jak zoptymalizować wydobywanie Spacemesh przy użyciu wielu procesorów graficznych z przyjaznym dla środowiska algorytmem PoST i zmaksymalizować swoje nagrody."

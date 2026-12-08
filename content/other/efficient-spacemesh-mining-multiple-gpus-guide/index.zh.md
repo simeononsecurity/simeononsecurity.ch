@@ -1,6 +1,7 @@
 ---
 title: "使用多 GPU 高效进行 Spacemesh 挖矿--最大化您的回报"
 date: 2023-08-18
+lastmod: 2026-12-08
 toc: true
 draft: false
 description: "了解如何利用生态友好型 PoST 算法优化使用多个 GPU 的 Spacemesh 挖矿，并最大限度地提高您的回报。"
