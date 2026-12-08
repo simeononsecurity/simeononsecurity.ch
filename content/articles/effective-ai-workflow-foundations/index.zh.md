@@ -12,7 +12,7 @@ coverAlt: "一位用户在少量源文件和测试结果旁检查 AI 工作计�
 coverCaption: ""
 ---
 
-[返回实用 AI 工作流课程](/effective-ai-course-start/)
+[返回实用 AI 工作流课程](https://simeononsecurity.com/effective-ai-course-start/)
 
 **把 AI 当作需要检查结果的协作者**。先明确目标，只提供相关材料，并将回答与来源进行比较。本课介绍适用于聊天、研究和代码任务的工作流程。
 
@@ -132,4 +132,4 @@ coverCaption: ""
 
 **继续阅读[ChatGPT 与 Claude 项目](/articles/effective-ai-chat-projects/)**，以便集中保存相关指令和文件。
 
-**课程导航：**[上一课：课程设置](/articles/effective-ai-course-setup/)，[课程大纲](/effective-ai-course-start/)。
+**课程导航：**[上一课：课程设置](/articles/effective-ai-course-setup/)，[课程大纲](https://simeononsecurity.com/effective-ai-course-start/)。

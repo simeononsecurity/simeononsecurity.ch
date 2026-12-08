@@ -14,7 +14,7 @@ coverCaption: ""
 
 Het Ministerie van Defensie (DoD) heeft onlangs DoD Manual 8140.03 uitgebracht, waarin het kwalificatie- en beheerprogramma voor Cyberspace-personeel wordt beschreven. Het programma is ontworpen om een bekwaam en gekwalificeerd cyberspace-personeel te ontwikkelen en te onderhouden dat kan werken in coördinatie met strijders, bedrijven en eigenaren van missiesystemen. De handleiding bestaat uit vijf delen, waarbij elk deel details geeft over verschillende aspecten van het programma.
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## Doel
 

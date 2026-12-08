@@ -12,7 +12,7 @@ coverAlt: "प्रोजेक्ट संक्षेप, संदर्भ
 coverCaption: ""
 ---
 
-[व्यावहारिक AI कार्यप्रवाह पाठ्यक्रम पर लौटें](/effective-ai-course-start/)
+[व्यावहारिक AI कार्यप्रवाह पाठ्यक्रम पर लौटें](https://simeononsecurity.com/effective-ai-course-start/)
 
 जब कई बातचीत का उद्देश्य एक हो, तब **एक प्रोजेक्ट बनाएँ**। स्थिर निर्देश और स्वीकृत संदर्भ फ़ाइलें एक जगह रखें। हर बातचीत को एक काम तक सीमित रखें। इस पाठ में निजी डेटा के बिना अभ्यास के लिए एक काल्पनिक सामुदायिक कार्यशाला है।
 
@@ -140,4 +140,4 @@ approved-schedule.md, संशोधन 1
 
 **[AGENTS.md रिपॉज़िटरी संदर्भ](/articles/effective-ai-agents-md-context/) के साथ जारी रखें।** अगला पाठ चैट प्रोजेक्ट से स्थानीय कोड रिपॉज़िटरी पर जाता है।
 
-**पाठ्यक्रम नेविगेशन:** [पिछला: कार्यप्रवाह की बुनियाद](/articles/effective-ai-workflow-foundations/), [पाठ्यक्रम रूपरेखा](/effective-ai-course-start/)।
+**पाठ्यक्रम नेविगेशन:** [पिछला: कार्यप्रवाह की बुनियाद](/articles/effective-ai-workflow-foundations/), [पाठ्यक्रम रूपरेखा](https://simeononsecurity.com/effective-ai-course-start/)।

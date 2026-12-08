@@ -12,7 +12,7 @@ coverCaption: ""
 
 Die Spezifikation **Department of Defense (DoD) 5220.22-M** ist ein Datenbereinigungsstandard, der den Prozess des sicheren Löschens von Daten auf digitalen Speichermedien beschreibt. Sie soll sicherstellen, dass sensible Informationen nicht von Unbefugten wiederhergestellt werden können. Die Spezifikation deckt ein breites Spektrum an digitalen Speichermedien ab, darunter **Festplattenlaufwerke, Solid-State-Laufwerke und Wechselmedien wie USB-Laufwerke und Disketten**.
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## Was ist die DoD 5220.22-M Spezifikation?
 

@@ -196,4 +196,4 @@ SigninLogs
 
 增加其他工作负载前，**先完成并记录一次调查**。然后添加服务器、身份练习或检测规则，并设定清晰的测试条件。记录新增组件带来的学习内容和成本。
 
-使用[IT 家庭实验室指南](/it-career-playbook/getting-started-in-it/building-an-it-home-lab/)练习基础设施，用[IT 简历指南](/it-career-playbook/getting-a-job-in-it/it-resume-writing-tips/)展示成果。下一个项目应保持足够小，便于说明配置、证据和清理过程。
+使用[IT 家庭实验室指南](https://simeononsecurity.com/it-career-playbook/getting-started-in-it/building-an-it-home-lab/)练习基础设施，用[IT 简历指南](https://simeononsecurity.com/it-career-playbook/getting-a-job-in-it/it-resume-writing-tips/)展示成果。下一个项目应保持足够小，便于说明配置、证据和清理过程。

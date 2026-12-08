@@ -277,8 +277,8 @@ ______
 एक श्रेणी और एक अभ्यास से शुरू करें। पहला अभ्यास पूरा करके दस्तावेज़ करने के बाद दूसरी श्रेणी जोड़ें। लक्ष्य किसी एक जाँच को गहराई से समझना है, टूल की सूची बनाना नहीं।
 
 - **[Microsoft SOC Home Lab गाइड](/articles/microsoft-soc-home-lab-2026/)** इन अभ्यासों के लिए परिवेश बनाती है।
-- **[घरेलू IT लैब बनाना](/it-career-playbook/getting-started-in-it/building-an-it-home-lab/)** सुरक्षा लैब के नीचे की बुनियादी संरचना बताता है।
-- **[IT रिज़्यूमे लिखने की सलाह](/it-career-playbook/getting-a-job-in-it/it-resume-writing-tips/)** दर्ज की गई लैब को व्यावहारिक अनुभव के रूप में दिखाने का तरीका बताती है।
+- **[घरेलू IT लैब बनाना](https://simeononsecurity.com/it-career-playbook/getting-started-in-it/building-an-it-home-lab/)** सुरक्षा लैब के नीचे की बुनियादी संरचना बताता है।
+- **[IT रिज़्यूमे लिखने की सलाह](https://simeononsecurity.com/it-career-playbook/getting-a-job-in-it/it-resume-writing-tips/)** दर्ज की गई लैब को व्यावहारिक अनुभव के रूप में दिखाने का तरीका बताती है।
 - **[शीर्ष पाँच साइबर हमले के रास्ते और उनके उपाय](/articles/the-top-five-cyber-attack-vectors-and-mitigations/)** सूची को सबसे अधिक दिखने वाले रास्तों तक सीमित करता है।
 
 **स्रोत सामग्री:** हमले की श्रेणियाँ और उपप्रकार Kurt Baker के [आम साइबर हमलों पर CrowdStrike के अवलोकन](https://www.crowdstrike.com/en-us/cybersecurity-101/cyberattacks/common-cyberattacks/) पर आधारित हैं। उत्पाद और संदर्भ लिंक Microsoft दस्तावेज़ों पर जाते हैं।

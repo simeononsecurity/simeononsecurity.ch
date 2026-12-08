@@ -12,7 +12,7 @@ coverAlt: "Une demande vague reformulée en un court dossier de tâche avec sour
 coverCaption: ""
 ---
 
-[Retour au cours sur les flux de travail pratiques avec l’IA](/effective-ai-course-start/)
+[Retour au cours sur les flux de travail pratiques avec l’IA](https://simeononsecurity.com/effective-ai-course-start/)
 
 **Une bonne consigne décrit le travail et la façon de l’évaluer.** Ajouter des mots ne compense pas un périmètre manquant. Cette leçon transforme une demande vague en dossier de tâche destiné au laboratoire du cours.
 
@@ -116,4 +116,4 @@ Compte rendu : fichiers modifiés, commandes, résultats observés et points non
 
 **Poursuivez avec [Votre première tâche avec un agent de programmation](/articles/effective-ai-coding-agent-first-task/)**. Utilisez le dossier pour guider une petite modification du laboratoire.
 
-**Navigation du cours :** [Précédent : Contexte du dépôt](/articles/effective-ai-agents-md-context/), [Plan du cours](/effective-ai-course-start/).
+**Navigation du cours :** [Précédent : Contexte du dépôt](/articles/effective-ai-agents-md-context/), [Plan du cours](https://simeononsecurity.com/effective-ai-course-start/).

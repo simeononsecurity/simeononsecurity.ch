@@ -12,7 +12,7 @@ coverCaption: "継続的な学習で、デジタル領域を守り抜く。"
 
 **サイバーセキュリティCEUs：サイバーセキュリティCEUとは何か、なぜ必要なのか？
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## はじめに
 

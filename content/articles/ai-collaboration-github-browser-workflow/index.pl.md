@@ -12,7 +12,7 @@ coverAlt: "Ilustracja przedstawiająca specjalistów sprawdzających wspólną p
 coverCaption: ""
 ---
 
-[Powrót do kursu współpracy AI](/ai-collaboration-course-start/)
+[Powrót do kursu współpracy AI](https://simeononsecurity.com/ai-collaboration-course-start/)
 
 **Współtwórcy, którzy nie programują, stosują te same zasady autorytetu w przeglądarce.** Czytasz źródła w GitHub, przygotowujesz szkic zatwierdzonym narzędziem czatu i wysyłasz Issue albo edycję gałęzi. Opiekun repozytorium uruchamia kontrole i publikuje po przeglądzie. Stosuj ten workflow po włączeniu ochrony repozytorium, aby dostęp z przeglądarki nie omijał zabezpieczeń agentów programistycznych.
 

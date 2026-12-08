@@ -12,7 +12,7 @@ coverAlt: "Il·lustració de professionals que revisen treball compartit en un e
 coverCaption: ""
 ---
 
-[Torna al curs de col·laboració d'IA](/ai-collaboration-course-start/)
+[Torna al curs de col·laboració d'IA](https://simeononsecurity.com/ai-collaboration-course-start/)
 
 **El mantenidor construeix el límit de publicació basat en GitHub** després d'aprovar l'acta. Els requisits, la configuració, la política i els procediments viuen en un repositori d'un sol ús. Els col·laboradors proposen mitjançant Issues i pull requests. Tu estableixes on viuen els fets aprovats i bloqueges els canvis sense revisió abans d'adjuntar agents.
 

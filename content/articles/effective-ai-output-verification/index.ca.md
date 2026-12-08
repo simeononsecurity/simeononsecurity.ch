@@ -12,7 +12,7 @@ coverAlt: "Un full de revisió compara una afirmació d’IA amb un fitxer font,
 coverCaption: ""
 ---
 
-[Torna al curs Flux de treball pràctic amb IA](/effective-ai-course-start/)
+[Torna al curs Flux de treball pràctic amb IA](https://simeononsecurity.com/effective-ai-course-start/)
 
 **Accepta un resultat d’IA només després de comprovar les proves adequades a la tasca.** Una explicació ben presentada, una eina configurada i un indicador verd de proves responen preguntes diferents. Aquesta lliçó crea un únic registre de revisió per al laboratori del taller.
 
@@ -125,4 +125,4 @@ total = cost d’entrada + cost de sortida + càrrecs separats d’eines
 
 **Continua amb [Delegació d’agents](/articles/effective-ai-agent-delegation/)**. Per obtenir més detalls sobre costos i privadesa, llegeix [encaminament de proveïdors](/articles/openrouter-provider-routing-quality-cost/) i [límit de privadesa de la IA local](/articles/local-ai-privacy-boundary/).
 
-**Navegació del curs:** [Anterior: Configuració de MCP](/articles/effective-ai-mcp-server-setup/), [Esquema del curs](/effective-ai-course-start/).
+**Navegació del curs:** [Anterior: Configuració de MCP](/articles/effective-ai-mcp-server-setup/), [Esquema del curs](https://simeononsecurity.com/effective-ai-course-start/).

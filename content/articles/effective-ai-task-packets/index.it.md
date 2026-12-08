@@ -12,7 +12,7 @@ coverAlt: "Una richiesta vaga riscritta come breve pacchetto di attività con fo
 coverCaption: ""
 ---
 
-[Torna al corso sui flussi di lavoro pratici con l’IA](/effective-ai-course-start/)
+[Torna al corso sui flussi di lavoro pratici con l’IA](https://simeononsecurity.com/effective-ai-course-start/)
 
 **Un buon prompt descrive il lavoro e come valuterai il risultato.** Aggiungere parole non risolve la mancanza di ambito. Questa lezione trasforma una richiesta vaga in un pacchetto di attività per il laboratorio del corso.
 
@@ -116,4 +116,4 @@ Report: file modificati, comandi, risultati osservati e questioni irrisolte.
 
 **Continua con [La tua prima attività con un agente di programmazione](/articles/effective-ai-coding-agent-first-task/)**. Usa il pacchetto per guidare una piccola modifica del laboratorio.
 
-**Navigazione del corso:** [Precedente: Contesto del repository](/articles/effective-ai-agents-md-context/), [Programma del corso](/effective-ai-course-start/).
+**Navigazione del corso:** [Precedente: Contesto del repository](/articles/effective-ai-agents-md-context/), [Programma del corso](https://simeononsecurity.com/effective-ai-course-start/).

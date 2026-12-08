@@ -12,7 +12,7 @@ coverCaption: ""
 
 Los soportes extraíbles, como discos duros, unidades de estado sólido (SSD), memorias USB, CD, DVD y discos Blu-ray, son parte integrante del mundo digital actual. Estos dispositivos se utilizan ampliamente para almacenar y transferir datos confidenciales, y es crucial garantizar que la información contenida en ellos no se filtre ni personas no autorizadas accedan a ella. En este artículo, hablaremos de los métodos aprobados por el NIST para desinfectar todo tipo de soportes extraíbles.
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## ¿Por qué desinfectar los soportes extraíbles?
 

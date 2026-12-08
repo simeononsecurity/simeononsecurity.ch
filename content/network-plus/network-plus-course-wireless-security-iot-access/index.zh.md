@@ -11,7 +11,7 @@ coverAlt: "一幅卡通插图，展示了一把确保无线网络连接安全的
 coverCaption: "释放安全无线网络和物联网接入的力量"
 ---
 
-#### [Click Here to Return To the Network Plus Course Page](/network-plus-start)
+#### [Click Here to Return To the Network Plus Course Page](https://simeononsecurity.com/network-plus-start)
 
 无线网络已成为我们生活中不可或缺的一部分，它提供了便捷的连接，并使物联网（IoT）成为可能。然而，随着无线技术的日益普及，确保**无线安全**已变得至关重要。本文将探讨确保无线网络安全和管理物联网访问的主要注意事项。
 

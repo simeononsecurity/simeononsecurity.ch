@@ -12,7 +12,7 @@ coverCaption: "Ridicați-vă deasupra obstacolelor: Navigarea prin schimbarea ca
 
 **Navigating the Changing Landscape of Workforce Frameworks: Implicații pentru profesioniștii din domeniul securității cibernetice**
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## Introducere
 

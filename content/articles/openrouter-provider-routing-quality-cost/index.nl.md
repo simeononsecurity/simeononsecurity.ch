@@ -224,4 +224,4 @@ B =  $3.84 / 7 = $0.55
 4. **Registreer kosten per geaccepteerd resultaat** samen met latentie, cachegebruik en foutcategorieën.
 5. **Controleer opnieuw na wijzigingen** in modelversies, servinggedrag of providerprijzen.
 
-**Voor bredere AI-basiskennis** ga je verder met [Basisbegrippen van AI](/secai-plus/basic-ai-concepts/). Voor agentmachtigingen en validatiecontroles lees je [AI-systemen beveiligen](/secai-plus/securing-ai-systems/).
+**Voor bredere AI-basiskennis** ga je verder met [Basisbegrippen van AI](https://simeononsecurity.com/secai-plus/basic-ai-concepts/). Voor agentmachtigingen en validatiecontroles lees je [AI-systemen beveiligen](https://simeononsecurity.com/secai-plus/securing-ai-systems/).

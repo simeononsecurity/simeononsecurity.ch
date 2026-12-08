@@ -196,4 +196,4 @@ Exportieren und prüfen Sie vor dem Löschen der Laborressourcengruppe die aufzu
 
 **Schließen Sie eine dokumentierte Untersuchung ab**, bevor Sie einen weiteren Workload hinzufügen. Ergänzen Sie danach einen Server, eine Identitätsübung oder eine Erkennungsregel mit klarer Testbedingung. Notieren Sie Nutzen und Kosten der neuen Komponente.
 
-Nutzen Sie den [IT-Heimlaborleitfaden](/it-career-playbook/getting-started-in-it/building-an-it-home-lab/) für Infrastrukturübungen und den [IT-Lebenslaufleitfaden](/it-career-playbook/getting-a-job-in-it/it-resume-writing-tips/) zur Darstellung der Arbeit. Halten Sie das nächste Projekt klein genug, um Einrichtung, Belege und Bereinigung zu erklären.
+Nutzen Sie den [IT-Heimlaborleitfaden](https://simeononsecurity.com/it-career-playbook/getting-started-in-it/building-an-it-home-lab/) für Infrastrukturübungen und den [IT-Lebenslaufleitfaden](https://simeononsecurity.com/it-career-playbook/getting-a-job-in-it/it-resume-writing-tips/) zur Darstellung der Arbeit. Halten Sie das nächste Projekt klein genug, um Einrichtung, Belege und Bereinigung zu erklären.

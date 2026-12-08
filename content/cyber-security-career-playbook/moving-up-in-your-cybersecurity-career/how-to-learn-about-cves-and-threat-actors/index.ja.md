@@ -10,7 +10,7 @@ coverAlt: "サイバーセキュリティを象徴する虫眼鏡のついた盾
 coverCaption: "守って、発見する：サイバーセキュリティ領域の知識で自分を強化する。"
 ---
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## 最新のCVEと脅威要因について知るには？
 

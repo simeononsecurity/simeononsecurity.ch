@@ -12,7 +12,7 @@ coverAlt: "एक छोटा एजेंट लूप संपादन स�
 coverCaption: ""
 ---
 
-[व्यावहारिक AI कार्यप्रवाह पाठ्यक्रम पर लौटें](/effective-ai-course-start/)
+[व्यावहारिक AI कार्यप्रवाह पाठ्यक्रम पर लौटें](https://simeononsecurity.com/effective-ai-course-start/)
 
 **लक्ष्य लूप काम दोहराता है, जब तक तय परिणाम जाँच में सफल न हो जाए या रुकने का नियम लागू न हो।** उपयोगी लूप वर्तमान स्थिति पढ़ता है, एक सीमित कार्रवाई करता है, परिणाम जाँचता है और दर्ज करता है कि क्या हुआ। “कोशिश करते रहो” जैसा खुला निर्देश पूरा होने का भरोसेमंद नियम नहीं देता।
 
@@ -148,4 +148,4 @@ if __name__ == "__main__":
 
 वैकल्पिक [विशेष एजेंट मूल्यांकन](/articles/effective-ai-specialized-agent-evaluation/) जारी रखें या सीधे [AI कार्यप्रवाह पाठ्यक्रम की अंतिम परियोजना](/articles/effective-ai-capstone/) पर जाएँ। रनटाइम विकल्पों के लिए [एजेंट वातावरण मार्गदर्शिका](/articles/best-ai-agent-harnesses/) पढ़ें।
 
-**पाठ्यक्रम नेविगेशन:** [पिछला: एजेंट प्रतिनिधिमंडल](/articles/effective-ai-agent-delegation/), [पाठ्यक्रम रूपरेखा](/effective-ai-course-start/).
+**पाठ्यक्रम नेविगेशन:** [पिछला: एजेंट प्रतिनिधिमंडल](/articles/effective-ai-agent-delegation/), [पाठ्यक्रम रूपरेखा](https://simeononsecurity.com/effective-ai-course-start/).

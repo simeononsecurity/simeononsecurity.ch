@@ -12,7 +12,7 @@ coverAlt: "工作表列出代理的工具、存储记忆、触发条件、日志
 coverCaption: ""
 ---
 
-[返回《实用 AI 工作流课程》](/effective-ai-course-start/)
+[返回《实用 AI 工作流课程》](https://simeononsecurity.com/effective-ai-course-start/)
 
 **根据任务和所需访问权限选择专用代理。** 检查一个文件的工作代理，与接收消息、保存记忆并执行计划操作的持久系统不同。本选修课以 OpenClaw 和 Hermes Agent 为例，并提供安装前评估工作表。
 
@@ -105,4 +105,4 @@ coverCaption: ""
 
 **继续完成 [AI 工作流结业项目](/articles/effective-ai-capstone/)**。若要比较更多运行环境，请参阅[代理运行环境指南](/articles/best-ai-agent-harnesses/)。
 
-**课程导航：** [上一课：有界循环](/articles/effective-ai-bounded-agent-loops/)、[课程大纲](/effective-ai-course-start/)。
+**课程导航：** [上一课：有界循环](/articles/effective-ai-bounded-agent-loops/)、[课程大纲](https://simeononsecurity.com/effective-ai-course-start/)。

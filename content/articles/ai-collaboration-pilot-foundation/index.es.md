@@ -12,7 +12,7 @@ coverAlt: "Ilustración de profesionales revisando el trabajo compartido de un p
 coverCaption: ""
 ---
 
-[Volver al curso de colaboración con IA](/ai-collaboration-course-start/)
+[Volver al curso de colaboración con IA](https://simeononsecurity.com/ai-collaboration-course-start/)
 
 **Empieza con un estatuto de piloto aprobado**, no con la instalación de un conector. Tú, el propietario del producto, el propietario de operaciones y el mantenedor del repositorio establecen un servicio de exportación ficticio. Hazlo antes de cualquiera de los dos recorridos de implementación, en un repositorio desechable y un entorno de trabajo aislado. El objetivo consiste en separar los requisitos aprobados de las sugerencias y del comportamiento implementado.
 

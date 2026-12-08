@@ -12,7 +12,7 @@ coverAlt: "Oefenplek voor beginners met terminal-, Python- en Git-symbolen, een 
 coverCaption: ""
 ---
 
-[Terug naar de praktische AI-workflowcursus](/effective-ai-course-start/)
+[Terug naar de praktische AI-workflowcursus](https://simeononsecurity.com/effective-ai-course-start/)
 
 **Maak een veilige oefenplek voordat je een agent gebruikt.** Les 1 en 2 werken in een browser zonder dit lab. Kom vóór les 3 terug als je de volledige cursus wilt volgen. De programmeerlessen gebruiken Git, Python 3.10 of hoger en één codeeragent. In de studieroute vervangen gemarkeerde handmatige taken de niet-beschikbare agentacties.
 
@@ -146,4 +146,4 @@ git status --short
 
 **Ga verder met de [betrouwbare AI-workflow](/articles/effective-ai-workflow-foundations/)**. De eerste oefening gebruikt dezelfde synthetische werkplaats voordat een hulpmiddel echte bestanden krijgt.
 
-**Cursusnavigatie:** [Cursusoverzicht](/effective-ai-course-start/).
+**Cursusnavigatie:** [Cursusoverzicht](https://simeononsecurity.com/effective-ai-course-start/).

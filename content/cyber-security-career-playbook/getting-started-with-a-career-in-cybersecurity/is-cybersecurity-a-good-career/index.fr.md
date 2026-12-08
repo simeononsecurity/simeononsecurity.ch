@@ -10,7 +10,7 @@ coverAlt: "Un professionnel vêtu d'une cape de super-héros, debout devant un �
 coverCaption: "Un professionnel de la cybersécurité, gardien de la sécurité numérique, équipé du bouclier de protection contre les cybermenaces."
 ---
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## La cybersécurité est-elle une bonne carrière ? Tout ce qu'il faut savoir
 

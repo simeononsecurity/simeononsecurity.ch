@@ -12,7 +12,7 @@ coverAlt: "Ilustración de profesionales revisando trabajo compartido de un proy
 coverCaption: ""
 ---
 
-[Volver al curso de colaboración con IA](/ai-collaboration-course-start/)
+[Volver al curso de colaboración con IA](https://simeononsecurity.com/ai-collaboration-course-start/)
 
 **Añade recuperación después de que funcionen los controles de publicación.** Empieza con MAP-01 y los ID exactos de las fuentes, y después usa la búsqueda nativa para registros desconocidos. La generación aumentada por recuperación, o RAG, sigue siendo una capa opcional de descubrimiento. El propietario de la fuente determina la autoridad y el editor comprueba las fuentes en vivo antes de realizar cambios importantes. Esta lección se aplica a cualquiera de las dos rutas del laboratorio.
 

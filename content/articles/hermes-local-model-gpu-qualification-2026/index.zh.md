@@ -583,5 +583,5 @@ Ollama 清单摘要和权重文件 SHA-256 标识的是不同对象。请根据�
 - [Hermes Agent 提供商设置和上下文要求](https://github.com/NousResearch/hermes-agent/blob/main/website/docs/integrations/providers.md)
 - [NVIDIA GeForce RTX 3060 Ti 规格](https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3060-3060ti/)
 - [NVIDIA GeForce RTX 5060 Ti 规格](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5060-family/)
-- [Hermes Agent 概览](/hermes-local-ai-broker-course/01-hermes-agent-overview/)
-- [选择本地模型后端](/hermes-local-ai-broker-course/02-choose-a-backend/)
+- [Hermes Agent 概览](https://simeononsecurity.com/hermes-local-ai-broker-course/01-hermes-agent-overview/)
+- [选择本地模型后端](https://simeononsecurity.com/hermes-local-ai-broker-course/02-choose-a-backend/)

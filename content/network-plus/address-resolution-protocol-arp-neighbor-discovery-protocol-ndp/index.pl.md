@@ -60,7 +60,7 @@ coverCaption: 'Odkryj Potencjał ARP i NDP: Budowanie Niezawodnej Komunikacji Si
 lastmod: 2026-10-08
 ---
 
-#### [Kliknij tutaj, aby wrócić do strony kursu Network Plus](/network-plus-start)
+#### [Kliknij tutaj, aby wrócić do strony kursu Network Plus](https://simeononsecurity.com/network-plus-start)
 
 ## Wprowadzenie
 

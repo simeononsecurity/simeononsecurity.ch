@@ -224,4 +224,4 @@ B =  $3.84 / 7 = $0.55
 4. **Zapisuj koszt zaakceptowanego wyniku** razem z opóźnieniem, użyciem bufora i kategoriami awarii.
 5. **Sprawdzaj ponownie po zmianach** wersji modelu, zachowania usługi albo cen dostawcy.
 
-**Podstawy AI** znajdziesz w artykule [Podstawowe pojęcia AI](/secai-plus/basic-ai-concepts/). O uprawnieniach agentów i kontrolach walidacji przeczytaj w artykule [Zabezpieczanie systemów AI](/secai-plus/securing-ai-systems/).
+**Podstawy AI** znajdziesz w artykule [Podstawowe pojęcia AI](https://simeononsecurity.com/secai-plus/basic-ai-concepts/). O uprawnieniach agentów i kontrolach walidacji przeczytaj w artykule [Zabezpieczanie systemów AI](https://simeononsecurity.com/secai-plus/securing-ai-systems/).

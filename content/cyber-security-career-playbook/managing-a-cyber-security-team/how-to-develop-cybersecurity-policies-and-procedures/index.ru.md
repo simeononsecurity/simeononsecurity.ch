@@ -11,7 +11,7 @@ coverAlt: "Карикатурная иллюстрация, изображающ
 coverCaption: "Защитите свою сеть: Защита от киберугроз с помощью эффективных политик"
 ---
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## Политики и процедуры кибербезопасности: Как разработать политику и процедуры кибербезопасности
 

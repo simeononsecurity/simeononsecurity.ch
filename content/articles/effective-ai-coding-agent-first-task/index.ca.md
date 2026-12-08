@@ -12,7 +12,7 @@ coverAlt: "Un repositori de codi amb vistes separades de l’agent al terminal i
 coverCaption: ""
 ---
 
-[Torna al curs de Flux de treball pràctic amb IA](/effective-ai-course-start/)
+[Torna al curs de Flux de treball pràctic amb IA](https://simeononsecurity.com/effective-ai-course-start/)
 
 **Un agent de programació llegeix fitxers, proposa canvis i executa eines dins d’un espai de treball.** En aquesta lliçó faràs una tasca petita en un repositori. Tria Codex a l’aplicació d’escriptori o a la CLI de ChatGPT, Claude Code CLI o OpenCode TUI. Després revisa un canvi abans d’acceptar-lo.
 
@@ -255,4 +255,4 @@ if __name__ == "__main__":
 
 **Continua amb [Finestres de context i traspassos](/articles/effective-ai-context-window-management/)**. Conservaràs un registre útil per a una sessió nova.
 
-**Navegació del curs:** [Anterior: Paquets de tasques](/articles/effective-ai-task-packets/), [Programa del curs](/effective-ai-course-start/).
+**Navegació del curs:** [Anterior: Paquets de tasques](/articles/effective-ai-task-packets/), [Programa del curs](https://simeononsecurity.com/effective-ai-course-start/).

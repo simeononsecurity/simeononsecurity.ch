@@ -12,7 +12,7 @@ coverCaption: "Verdedigen, beschermen, beveiligen: Uw cyberdefensie versterken m
 
 **Het NICE-raamwerk voor cyberbeveiliging implementeren: Een uitgebreide handleiding**
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## Introductie
 

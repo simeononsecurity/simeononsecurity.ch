@@ -12,7 +12,7 @@ coverCaption: "Uwolnij swój potencjał cyberbezpieczeństwa dzięki darmowym ku
 
 **Darmowe kursy cyberbezpieczeństwa online dla początkujących**
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## Wprowadzenie:
 Cyberbezpieczeństwo jest krytyczną dziedziną w dzisiejszej erze cyfrowej, a dla początkujących znalezienie odpowiednich zasobów, aby rozpocząć, może być wyzwaniem. Na szczęście dostępnych jest kilka bezpłatnych platform i kursów online, które oferują początkującym doskonałe możliwości nauki podstaw cyberbezpieczeństwa. W tym artykule omówimy niektóre z najlepszych platform i kursów, które zapewniają bezpłatne szkolenia z zakresu cyberbezpieczeństwa dla początkujących.

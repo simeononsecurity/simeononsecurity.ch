@@ -12,7 +12,7 @@ coverAlt: "Illustration de professionnels examinant un projet partagé dans un e
 coverCaption: ""
 ---
 
-[Retour au cours sur la collaboration avec l'IA](/ai-collaboration-course-start/)
+[Retour au cours sur la collaboration avec l'IA](https://simeononsecurity.com/ai-collaboration-course-start/)
 
 **Les contributeurs non développeurs appliquent les mêmes règles d'autorité dans le navigateur.** Vous lisez les sources GitHub, rédigez avec un outil de chat approuvé, puis soumettez une issue ou une modification de branche. Le mainteneur exécute les contrôles et publie après révision. Utilisez ce workflow après l'activation de la protection du dépôt, afin que l'accès au navigateur ne contourne pas les contrôles de l'agent de codage.
 

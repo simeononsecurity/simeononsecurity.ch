@@ -583,5 +583,5 @@ Die Tests stützen diese Modell- und Systemauswahl für bestimmte Abläufe. Erha
 - [Hermes-Agent-Providerkonfiguration und Kontextanforderungen](https://github.com/NousResearch/hermes-agent/blob/main/website/docs/integrations/providers.md)
 - [Technische Daten der NVIDIA GeForce RTX 3060 Ti](https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3060-3060ti/)
 - [Technische Daten der NVIDIA GeForce RTX 5060 Ti](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5060-family/)
-- [Überblick über Hermes Agent](/hermes-local-ai-broker-course/01-hermes-agent-overview/)
-- [Ein lokales Modellbackend auswählen](/hermes-local-ai-broker-course/02-choose-a-backend/)
+- [Überblick über Hermes Agent](https://simeononsecurity.com/hermes-local-ai-broker-course/01-hermes-agent-overview/)
+- [Ein lokales Modellbackend auswählen](https://simeononsecurity.com/hermes-local-ai-broker-course/02-choose-a-backend/)

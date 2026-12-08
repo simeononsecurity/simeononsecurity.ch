@@ -12,7 +12,7 @@ coverAlt: "Un espacio de práctica para principiantes con símbolos de terminal,
 coverCaption: ""
 ---
 
-[Volver al curso práctico de flujos de trabajo con IA](/effective-ai-course-start/)
+[Volver al curso práctico de flujos de trabajo con IA](https://simeononsecurity.com/effective-ai-course-start/)
 
 **Prepara un espacio seguro antes de usar un agente.** Las lecciones 1 y 2 funcionan en un navegador sin este laboratorio. Vuelve aquí antes de la lección 3 si quieres completar el curso. Las lecciones prácticas de programación usan Git, Python 3.10 o posterior y un agente de programación. La ruta de estudio sustituye las acciones no disponibles del agente por tareas manuales identificadas.
 
@@ -146,4 +146,4 @@ git status --short
 
 **Continúa con [el flujo de trabajo de IA fiable](/articles/effective-ai-workflow-foundations/)**. El primer ejercicio usa el mismo taller sintético antes de que cualquier herramienta reciba archivos reales.
 
-**Navegación del curso:** [Índice del curso](/effective-ai-course-start/).
+**Navegación del curso:** [Índice del curso](https://simeononsecurity.com/effective-ai-course-start/).

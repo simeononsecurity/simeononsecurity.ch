@@ -11,7 +11,7 @@ coverAlt: "一群专业人员共同保护象征网络安全的盾牌，背景是
 coverCaption: "释放协作网络安全保护的力量。"
 ---
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## 我是否应该外包网络安全的任何部分？
 

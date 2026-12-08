@@ -12,7 +12,7 @@ coverAlt: "Un agent principal répartit des tâches distinctes de recherche et d
 coverCaption: ""
 ---
 
-[Retour au cours pratique sur les flux de travail IA](/effective-ai-course-start/)
+[Retour au cours pratique sur les flux de travail IA](https://simeononsecurity.com/effective-ai-course-start/)
 
 **Déléguez lorsqu’une question indépendante justifie une session séparée.** Un agent travailleur examine les sources, révise les tests ou prépare une modification limitée dans son propre contexte. L’agent principal vérifie et intègre le résultat. Cette leçon compare des documentations pendant que votre session principale conserve la petite tâche du laboratoire.
 
@@ -114,6 +114,6 @@ Décision : conserver une carte commune courte et un import pour Claude.
 
 ## Étapes suivantes
 
-**Continuez avec les [boucles d’objectifs délimitées](/articles/effective-ai-bounded-agent-loops/).** Pour la gouvernance d’équipe au-delà de ce petit laboratoire, consultez le [cours de mise en œuvre de la collaboration IA](/ai-collaboration-course-start/).
+**Continuez avec les [boucles d’objectifs délimitées](/articles/effective-ai-bounded-agent-loops/).** Pour la gouvernance d’équipe au-delà de ce petit laboratoire, consultez le [cours de mise en œuvre de la collaboration IA](https://simeononsecurity.com/ai-collaboration-course-start/).
 
-**Navigation du cours :** [Précédent : vérification de sortie](/articles/effective-ai-output-verification/), [Plan du cours](/effective-ai-course-start/).
+**Navigation du cours :** [Précédent : vérification de sortie](/articles/effective-ai-output-verification/), [Plan du cours](https://simeononsecurity.com/effective-ai-course-start/).

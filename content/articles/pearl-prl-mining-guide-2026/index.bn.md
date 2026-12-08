@@ -489,16 +489,16 @@ grep -aE 'Hashrate|accepted|Pool:' /var/log/pearl-miner.log | tail -20
 3. **প্রকৃত হ্যাশরেট অনুযায়ী পুল পোর্ট নিন:** **[Pearl-এর LuckyPool](https://pearl.luckypool.io)**
 4. **শুরু করার আগে পুলের হ্যাশরেট বণ্টন তুলনা করুন:** **[Pearl-এর মাইনিং পুলের পরিসংখ্যান](https://miningpoolstats.stream/pearl)**
 5. **আগে বিদ্যুৎ খরচ হিসাব করুন**, কারণ বিদ্যুৎই লাভজনকতা নির্ধারণ করে: **[লাভজনক প্যাসিভ-ইনকাম বক্স তৈরি](/other/creating-profitable-low-powered-crypto-miners/)**
-6. **একাধিক GPU টিউন করার নিয়ম অনুসরণ করুন** আমাদের অন্য উপযোগী-কাজ মাইনিং গাইড থেকে: **[একাধিক GPU-তে দক্ষ Spacemesh মাইনিং](/other/efficient-spacemesh-mining-multiple-gpus-guide/)**
+6. **একাধিক GPU টিউন করার নিয়ম অনুসরণ করুন** আমাদের অন্য উপযোগী-কাজ মাইনিং গাইড থেকে: **[একাধিক GPU-তে দক্ষ Spacemesh মাইনিং](https://simeononsecurity.com/other/efficient-spacemesh-mining-multiple-gpus-guide/)**
 
 ## সম্পর্কিত নিবন্ধ
 
 | নিবন্ধ | কী নিয়ে |
 |---|---|
-| **[একাধিক GPU-তে দক্ষ Spacemesh মাইনিং](/other/efficient-spacemesh-mining-multiple-gpus-guide/)** | অন্য উপযোগী-কাজের চেইনে একাধিক GPU টিউনিং ও বিদ্যুৎ ব্যবস্থাপনা |
+| **[একাধিক GPU-তে দক্ষ Spacemesh মাইনিং](https://simeononsecurity.com/other/efficient-spacemesh-mining-multiple-gpus-guide/)** | অন্য উপযোগী-কাজের চেইনে একাধিক GPU টিউনিং ও বিদ্যুৎ ব্যবস্থাপনা |
 | **[লাভজনক প্যাসিভ-ইনকাম বক্স তৈরি](/other/creating-profitable-low-powered-crypto-miners/)** | কেনার আগে বিদ্যুৎ খরচের সঙ্গে মাইনিং হার্ডওয়্যারের মাপ মেলানো |
 | **[২০২৬ সালে স্থানীয় AI: 27B মডেল Sonnet 4.6-কে হারায়](/articles/local-ai-2026-build-your-rig-now/)** | মাইনিংয়ের বদলে স্থানীয় inference-এ একই GPU দিলে কী হয় |
-| **[Android-এ Verus মাইনিং: স্মার্টফোনে সহজ মাইনিং গাইড](/other/mine-verus-on-android-guide/)** | আগে থেকে থাকা হার্ডওয়্যারে CPU মাইনিং |
+| **[Android-এ Verus মাইনিং: স্মার্টফোনে সহজ মাইনিং গাইড](https://simeononsecurity.com/other/mine-verus-on-android-guide/)** | আগে থেকে থাকা হার্ডওয়্যারে CPU মাইনিং |
 
 ## সূত্র
 

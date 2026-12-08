@@ -12,7 +12,7 @@ coverAlt: "Ilustracja profesjonalistów przeglądających wspólną pracę proje
 coverCaption: ""
 ---
 
-[Wróć do kursu współpracy AI](/ai-collaboration-course-start/)
+[Wróć do kursu współpracy AI](https://simeononsecurity.com/ai-collaboration-course-start/)
 
 **Dostarcz PROP-042 dwa razy**, przez GitHub-first oraz przez GitHub z Confluence/Jira. Wnosisz zmianę, oddzielni właściciele ją przeglądają, a uprawnieni publikujący ją stosują. Po poprzednich lekcjach użyj izolowanych syntetycznych sandboxów. Capstone sprawdza pełną procedurę, w tym odrzucenie, odzyskanie i niezależne przekazanie, a nie jakość tekstu asystenta.
 
@@ -25,7 +25,7 @@ coverCaption: ""
 
 ## Zanim zaczniesz
 
-**Wymagania wstępne:** wcześniejsze [moduły kursu](/ai-collaboration-course-start/), zatwierdzony dostęp do sandboxa i oddzielni recenzenci. **Planowany czas:** osiem do dwunastu godzin w wielu sesjach oraz niezależny przegląd. Rzeczywisty czas zależy od konfiguracji konta i prac naprawczych. **Poziom:** zaawansowany.
+**Wymagania wstępne:** wcześniejsze [moduły kursu](https://simeononsecurity.com/ai-collaboration-course-start/), zatwierdzony dostęp do sandboxa i oddzielni recenzenci. **Planowany czas:** osiem do dwunastu godzin w wielu sesjach oraz niezależny przegląd. Rzeczywisty czas zależy od konfiguracji konta i prac naprawczych. **Poziom:** zaawansowany.
 
 **Wymagane artefakty:** karta, mapa, polityka, adaptery, baza, manifest, ustalona propozycja, przeglądy właścicieli, rejestr, zapis odzyskiwania i przekazanie. Brak uprawnień zależnych od planu blokuje ukończenie. Nie traktuj ich jako domyślnie zaliczonych.
 
@@ -296,4 +296,4 @@ Data przeglądu: ustalają właściciele pilota
 
 ## Następne kroki
 
-**Wróć do [centrum kursu](/ai-collaboration-course-start/)**, aby przejrzeć brakujące kontrole. Przed wyborem kolejnego pilota porównaj implementację z [artykułem o frameworku](/articles/one-source-many-tools-ai-collaboration-framework/).
+**Wróć do [centrum kursu](https://simeononsecurity.com/ai-collaboration-course-start/)**, aby przejrzeć brakujące kontrole. Przed wyborem kolejnego pilota porównaj implementację z [artykułem o frameworku](/articles/one-source-many-tools-ai-collaboration-framework/).

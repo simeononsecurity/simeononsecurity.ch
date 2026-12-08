@@ -12,7 +12,7 @@ coverAlt: "ਇੱਕ ਛੋਟਾ ਏਜੰਟ ਲੂਪ ਸੋਧ ਤੋਂ ਜ
 coverCaption: ""
 ---
 
-[ਵਿਹਾਰਕ AI ਵਰਕਫਲੋ ਕੋਰਸ 'ਤੇ ਵਾਪਸ ਜਾਓ](/effective-ai-course-start/)
+[ਵਿਹਾਰਕ AI ਵਰਕਫਲੋ ਕੋਰਸ 'ਤੇ ਵਾਪਸ ਜਾਓ](https://simeononsecurity.com/effective-ai-course-start/)
 
 **ਟੀਚਾ ਲੂਪ ਕੰਮ ਦੁਹਰਾਉਂਦਾ ਹੈ ਜਦ ਤੱਕ ਨਿਰਧਾਰਤ ਨਤੀਜਾ ਜਾਂਚ ਪਾਸ ਨਾ ਕਰੇ ਜਾਂ ਰੁਕਣ ਦਾ ਨਿਯਮ ਲਾਗੂ ਨਾ ਹੋਵੇ।** ਲਾਭਕਾਰੀ ਲੂਪ ਮੌਜੂਦਾ ਸਥਿਤੀ ਪੜ੍ਹਦਾ ਹੈ, ਇੱਕ ਸੀਮਤ ਕਾਰਵਾਈ ਕਰਦਾ ਹੈ, ਨਤੀਜਾ ਜਾਂਚਦਾ ਹੈ ਅਤੇ ਦਰਜ ਕਰਦਾ ਹੈ ਕਿ ਕੀ ਹੋਇਆ। “ਕੋਸ਼ਿਸ਼ ਕਰਦੇ ਰਹੋ” ਵਰਗੀ ਖੁੱਲ੍ਹੀ ਹਦਾਇਤ ਵਿੱਚ ਪੂਰਾ ਹੋਣ ਦਾ ਭਰੋਸੇਯੋਗ ਨਿਯਮ ਨਹੀਂ ਹੁੰਦਾ।
 
@@ -148,4 +148,4 @@ if __name__ == "__main__":
 
 ਚੋਣਵੇਂ [ਮਾਹਰ ਏਜੰਟ ਮੁਲਾਂਕਣ](/articles/effective-ai-specialized-agent-evaluation/) ਨਾਲ ਜਾਰੀ ਰੱਖੋ ਜਾਂ ਸਿੱਧੇ [AI ਵਰਕਫਲੋ ਕੋਰਸ ਦੇ ਅੰਤਿਮ ਪ੍ਰੋਜੈਕਟ](/articles/effective-ai-capstone/) 'ਤੇ ਜਾਓ। ਰਨਟਾਈਮ ਚੋਣਾਂ ਲਈ [ਏਜੰਟ ਹਾਰਨੈੱਸ ਗਾਈਡ](/articles/best-ai-agent-harnesses/) ਪੜ੍ਹੋ।
 
-**ਕੋਰਸ ਨੈਵੀਗੇਸ਼ਨ:** [ਪਿਛਲਾ: ਏਜੰਟ ਸੌਂਪਣਾ](/articles/effective-ai-agent-delegation/), [ਕੋਰਸ ਰੂਪਰੇਖਾ](/effective-ai-course-start/).
+**ਕੋਰਸ ਨੈਵੀਗੇਸ਼ਨ:** [ਪਿਛਲਾ: ਏਜੰਟ ਸੌਂਪਣਾ](/articles/effective-ai-agent-delegation/), [ਕੋਰਸ ਰੂਪਰੇਖਾ](https://simeononsecurity.com/effective-ai-course-start/).

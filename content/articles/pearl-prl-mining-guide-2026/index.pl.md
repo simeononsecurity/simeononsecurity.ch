@@ -498,7 +498,7 @@ Cztery twierdzenia w kolejności pewności:
 | **[Wydajne kopanie Spacemesh na wielu GPU](/other/efficient-spacemesh-mining-multiple-gpus-guide/)** | Strojenie wielu GPU i zarządzanie energią w innym łańcuchu opartym na użytecznej pracy |
 | **[Zbuduj wydajne pudełko do dochodu pasywnego](/other/creating-profitable-low-powered-crypto-miners/)** | Dobór sprzętu do kopania według kosztu prądu przed zakupem |
 | **[Lokalne AI w 2026 roku: model 27B pokonuje Sonnet 4.6](/articles/local-ai-2026-build-your-rig-now/)** | Zastosowanie tych samych GPU do lokalnego wnioskowania zamiast kopania |
-| **[Kopanie Verus na Androidzie: prosty poradnik kopania na telefonie](/other/mine-verus-on-android-guide/)** | Kopanie na CPU z użyciem posiadanego sprzętu |
+| **[Kopanie Verus na Androidzie: prosty poradnik kopania na telefonie](https://simeononsecurity.com/other/mine-verus-on-android-guide/)** | Kopanie na CPU z użyciem posiadanego sprzętu |
 
 ## Źródła
 

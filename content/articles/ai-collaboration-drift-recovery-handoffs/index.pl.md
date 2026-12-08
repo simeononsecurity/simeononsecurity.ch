@@ -11,7 +11,7 @@ cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.w
 coverAlt: "Ilustracja przedstawiająca specjalistów wspólnie przeglądających pracę projektową w środowisku cyberbezpieczeństwa"
 coverCaption: ""
 ---
-[Powrót do kursu współpracy AI](/ai-collaboration-course-start/)
+[Powrót do kursu współpracy AI](https://simeononsecurity.com/ai-collaboration-course-start/)
 
 **Sprawdzaj rozbieżności przed zadaniami i po przerwaniu publikacji.** Porównaj wersje źródeł, wersje adapterów i stan dostarczenia w repozytorium lub piaskownicy roboczej. Zrób to po ukończeniu jednego etapu. Dzięki temu stare podsumowania nie staną się aktualnym źródłem prawdy, a historia odzyskiwania pozostanie możliwa do przejrzenia.
 

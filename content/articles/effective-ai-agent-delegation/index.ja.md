@@ -12,7 +12,7 @@ coverAlt: "メインエージェントが独立した調査とテストレビュ
 coverCaption: ""
 ---
 
-[実践的なAIワークフローコースに戻る](/effective-ai-course-start/)
+[実践的なAIワークフローコースに戻る](https://simeononsecurity.com/effective-ai-course-start/)
 
 **独立した質問に別セッションを使うだけの作業量があるとき、委任します。** 作業者エージェントは自分のコンテキストで情報源を調べ、テストをレビューし、範囲を限定した変更案を作成します。メインエージェントは結果を確認して統合します。このレッスンでは、メインセッションで小さなラボ課題を続けながら、ドキュメントを比較します。
 
@@ -114,6 +114,6 @@ CLAUDE.mdから@AGENTS.mdをインポートします。
 
 ## 次のステップ
 
-**[範囲を限定したゴールループ](/articles/effective-ai-bounded-agent-loops/)に進みます。** 小規模なラボを超えたチーム統制には、[AIコラボレーション導入コース](/ai-collaboration-course-start/)を使います。
+**[範囲を限定したゴールループ](/articles/effective-ai-bounded-agent-loops/)に進みます。** 小規模なラボを超えたチーム統制には、[AIコラボレーション導入コース](https://simeononsecurity.com/ai-collaboration-course-start/)を使います。
 
-**コースナビゲーション:** [前へ: 出力の検証](/articles/effective-ai-output-verification/)、[コース概要](/effective-ai-course-start/)。
+**コースナビゲーション:** [前へ: 出力の検証](/articles/effective-ai-output-verification/)、[コース概要](https://simeononsecurity.com/effective-ai-course-start/)。

@@ -10,7 +10,7 @@ coverAlt: "Un'illustrazione a fumetti che raffigura una persona che passa dal mo
 coverCaption: "Migliora la tua carriera: Abbracciate la sfida della Cybersecurity!"
 ---
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 **Come passare dall'IT alla Cybersecurity**
 

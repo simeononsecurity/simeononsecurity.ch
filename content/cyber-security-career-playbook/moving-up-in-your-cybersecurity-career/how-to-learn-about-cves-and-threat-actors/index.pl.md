@@ -10,7 +10,7 @@ coverAlt: "Ilustracja tarczy z lupą symbolizująca cyberbezpieczeństwo."
 coverCaption: "Broń i odkrywaj: Zdobądź wiedzę na temat cyberbezpieczeństwa."
 ---
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## Jak dowiedzieć się o najnowszych CVE i aktorach zagrożeń?
 

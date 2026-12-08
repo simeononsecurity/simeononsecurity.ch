@@ -11,7 +11,7 @@ coverAlt: "Ilustracja przedstawiająca inżyniera sieciowego używającego szkł
 coverCaption: "Uwolnij swoje umiejętności rozwiązywania problemów z siecią"
 ---
 
-#### [Click Here to Return To the Network Plus Course Page](/network-plus-start)
+#### [Click Here to Return To the Network Plus Course Page](https://simeononsecurity.com/network-plus-start)
 
 ## Wprowadzenie
 

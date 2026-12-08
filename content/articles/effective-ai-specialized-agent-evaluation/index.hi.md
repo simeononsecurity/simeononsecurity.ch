@@ -12,7 +12,7 @@ coverAlt: "एजेंट के टूल, संग्रहीत मेम�
 coverCaption: ""
 ---
 
-[व्यावहारिक AI कार्यप्रवाह पाठ्यक्रम पर लौटें](/effective-ai-course-start/)
+[व्यावहारिक AI कार्यप्रवाह पाठ्यक्रम पर लौटें](https://simeononsecurity.com/effective-ai-course-start/)
 
 **कार्य और आवश्यक एक्सेस के आधार पर विशेष एजेंट चुनें।** एक फ़ाइल की समीक्षा करने वाला कार्यकर्ता एजेंट उस स्थायी सिस्टम से अलग होता है जो संदेश पाता है, मेमोरी सहेजता है और निर्धारित कार्रवाइयाँ चलाता है। यह वैकल्पिक पाठ OpenClaw और Hermes Agent को उदाहरण के रूप में उपयोग करता है, फिर इंस्टॉल करने से पहले भरने वाली मूल्यांकन कार्यपत्रिका देता है।
 
@@ -105,4 +105,4 @@ coverCaption: ""
 
 **आगे बढ़ें: [AI कार्यप्रवाह का समापन प्रोजेक्ट](/articles/effective-ai-capstone/).** रनटाइम की व्यापक तुलना के लिए [एजेंट रनटाइम गाइड](/articles/best-ai-agent-harnesses/) देखें।
 
-**पाठ्यक्रम नेविगेशन:** [पिछला: सीमित लूप](/articles/effective-ai-bounded-agent-loops/), [पाठ्यक्रम रूपरेखा](/effective-ai-course-start/).
+**पाठ्यक्रम नेविगेशन:** [पिछला: सीमित लूप](/articles/effective-ai-bounded-agent-loops/), [पाठ्यक्रम रूपरेखा](https://simeononsecurity.com/effective-ai-course-start/).

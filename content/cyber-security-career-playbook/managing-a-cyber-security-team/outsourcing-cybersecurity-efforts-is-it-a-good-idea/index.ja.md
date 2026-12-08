@@ -11,7 +11,7 @@ coverAlt: "サイバーセキュリティを象徴する盾を守るために協
 coverCaption: "コラボレーションによるサイバーセキュリティ保護の力を解き放つ。"
 ---
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## サイバーセキュリティの一部をアウトソーシングすべきか？
 

@@ -12,7 +12,7 @@ coverAlt: "Ilustracja profesjonalistów wspólnie przeglądających pracę proje
 coverCaption: ""
 ---
 
-[Powrót do kursu współpracy z AI](/ai-collaboration-course-start/)
+[Powrót do kursu współpracy z AI](https://simeononsecurity.com/ai-collaboration-course-start/)
 
 **Połącz agentów kodujących z przejrzanymi źródłami**, a nie z tożsamością publikującą. Współtwórca wczytuje POL-01, zapisuje chronioną bazę i przygotowuje PROP-042 w gałęzi. Opiekun repozytorium konfiguruje kontrole spójności przed rozpoczęciem rutynowych propozycji. Ta lekcja pokazuje, jak zachować dowody i wykrywać niezgodności w implementacji.
 

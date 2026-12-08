@@ -12,7 +12,7 @@ coverAlt: "Illustratie van professionals die gedeeld projectwerk beoordelen in e
 coverCaption: ""
 ---
 
-[Terug naar de cursus over AI-samenwerking](/ai-collaboration-course-start/)
+[Terug naar de cursus over AI-samenwerking](https://simeononsecurity.com/ai-collaboration-course-start/)
 
 **De maintainer bouwt na goedkeuring van het charter de GitHub-gerichte publicatiegrens.** Vereisten, configuratie, beleid en runbooks staan in één wegwerp-repository. Bijdragers stellen werk voor via Issues en pull requests. Jij bepaalt waar goedgekeurde feiten staan en blokkeert niet-gereviewde wijzigingen voordat je agents koppelt.
 

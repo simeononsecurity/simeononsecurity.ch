@@ -12,7 +12,7 @@ coverAlt: "初学者练习环境，包含终端、Python 和 Git 图标、已勾
 coverCaption: ""
 ---
 
-[返回实用 AI 工作流课程](/effective-ai-course-start/)
+[返回实用 AI 工作流课程](https://simeononsecurity.com/effective-ai-course-start/)
 
 **使用代理前，先准备一个安全的练习空间。** 第 1 和第 2 课可在浏览器中完成，无需此实验室。如果要学习完整课程，请在第 3 课前回到这里。编程实践课需要 Git、Python 3.10 或更新版本，以及一个编程代理。学习路线会用标记的手动任务替代不可用的代理操作。
 
@@ -146,4 +146,4 @@ git status --short
 
 **继续学习[可靠的 AI 工作流](/articles/effective-ai-workflow-foundations/)**。第一个练习会在任何工具接触真实文件前使用同一个合成工作区。
 
-**课程导航：**[课程大纲](/effective-ai-course-start/)。
+**课程导航：**[课程大纲](https://simeononsecurity.com/effective-ai-course-start/)。

@@ -12,7 +12,7 @@ coverAlt: "Două spații de lucru organizate pentru proiecte IA, cu un rezumat, 
 coverCaption: ""
 ---
 
-[Înapoi la cursul Flux practic de lucru cu IA](/effective-ai-course-start/)
+[Înapoi la cursul Flux practic de lucru cu IA](https://simeononsecurity.com/effective-ai-course-start/)
 
 **Creează un proiect când mai multe conversații au același scop.** Păstrează instrucțiunile stabile și fișierele de referință aprobate într-un singur loc. Menține fiecare conversație concentrată pe o sarcină. Lecția folosește un atelier comunitar fictiv pentru exersare fără date private.
 
@@ -140,4 +140,4 @@ Menționează modificarea factuală, fișierul-sursă și marcajul. Nu trimite m
 
 **Continuă cu [Contextul depozitului în AGENTS.md](/articles/effective-ai-agents-md-context/)**. Următoarea lecție trece de la un proiect de chat la un depozit local de cod.
 
-**Navigarea cursului:** [Anterior: Bazele fluxului de lucru](/articles/effective-ai-workflow-foundations/), [Structura cursului](/effective-ai-course-start/).
+**Navigarea cursului:** [Anterior: Bazele fluxului de lucru](/articles/effective-ai-workflow-foundations/), [Structura cursului](https://simeononsecurity.com/effective-ai-course-start/).

@@ -12,7 +12,7 @@ coverCaption: "Defend, Protect, Secure: Wzmocnienie cyberobrony za pomocą NICE 
 
 **Wdrażanie ram bezpieczeństwa cybernetycznego NICE: Kompleksowy przewodnik**
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## Wprowadzenie
 

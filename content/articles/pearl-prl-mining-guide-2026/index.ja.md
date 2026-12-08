@@ -498,7 +498,7 @@ grep -aE 'Hashrate|accepted|Pool:' /var/log/pearl-miner.log | tail -20
 | **[複数GPUでSpacemeshを効率的にマイニング](/other/efficient-spacemesh-mining-multiple-gpus-guide/)** | 別の有用な仕事型チェーンでの複数GPU調整と電力管理 |
 | **[低消費電力で利益を得るボックスを作る](/other/creating-profitable-low-powered-crypto-miners/)** | 購入前に電気代に合わせてマイニング機器を選ぶ |
 | **[2026年のローカルAI：27BモデルがSonnet 4.6に勝る](/articles/local-ai-2026-build-your-rig-now/)** | 同じGPUをマイニングではなくローカル推論に使う方法 |
-| **[AndroidでVerusをマイニング：スマートフォンでの簡単なガイド](/other/mine-verus-on-android-guide/)** | 手持ちのハードウェアでCPUマイニング |
+| **[AndroidでVerusをマイニング：スマートフォンでの簡単なガイド](https://simeononsecurity.com/other/mine-verus-on-android-guide/)** | 手持ちのハードウェアでCPUマイニング |
 
 ## 参考資料
 

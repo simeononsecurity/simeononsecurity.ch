@@ -12,7 +12,7 @@ coverCaption: "Apărare, protecție, securitate: Consolidarea apărării dvs. ci
 
 **Punerea în aplicare a cadrului de securitate cibernetică NICE: Un ghid cuprinzător**
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## Introducere
 

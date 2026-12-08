@@ -12,7 +12,7 @@ coverAlt: "Ilustrație cu profesioniști care revizuiesc împreună activitatea 
 coverCaption: ""
 ---
 
-[Înapoi la cursul de colaborare cu AI](/ai-collaboration-course-start/)
+[Înapoi la cursul de colaborare cu AI](https://simeononsecurity.com/ai-collaboration-course-start/)
 
 **Conectează agenții de programare la surse revizuite**, nu la o identitate de publicare. Colaboratorul încarcă POL-01, capturează baza protejată și redactează PROP-042 într-o ramură. Administratorul configurează verificările de consecvență înainte de începerea propunerilor obișnuite. Această lecție explică modul în care păstrezi dovezile și detectezi implementările neconcordante.
 

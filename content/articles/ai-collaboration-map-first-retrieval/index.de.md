@@ -12,7 +12,7 @@ coverAlt: "Illustration von Fachleuten, die gemeinsame Projektarbeit in einem Cy
 coverCaption: ""
 ---
 
-[Zurück zum KI-Zusammenarbeitskurs](/ai-collaboration-course-start/)
+[Zurück zum KI-Zusammenarbeitskurs](https://simeononsecurity.com/ai-collaboration-course-start/)
 
 **Füge den Quellenabruf hinzu, nachdem die Veröffentlichungskontrollen funktionieren.** Du startest mit MAP-01 und exakten Quellen-IDs und verwendest danach die native Suche für unbekannte Datensätze. Retrieval-Augmented Generation, kurz RAG, bleibt eine optionale Entdeckungsebene. Der Quelleninhaber bestimmt die Autorität. Der Herausgeber prüft Live-Quellen vor folgenreichen Änderungen. Diese Lektion gilt für beide Laborpfade.
 

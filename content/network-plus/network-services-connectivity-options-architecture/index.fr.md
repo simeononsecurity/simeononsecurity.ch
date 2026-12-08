@@ -11,7 +11,7 @@ coverAlt: "Illustration de bande dessinée présentant les différents composant
 coverCaption: "Libérer la puissance des services de réseau et de la connectivité en nuage"
 ---
 
-#### [Click Here to Return To the Network Plus Course Page](/network-plus-start)
+#### [Click Here to Return To the Network Plus Course Page](https://simeononsecurity.com/network-plus-start)
 
 ## Introduction
 

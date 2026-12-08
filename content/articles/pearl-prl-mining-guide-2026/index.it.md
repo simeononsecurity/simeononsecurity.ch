@@ -498,7 +498,7 @@ Quattro affermazioni, in ordine di certezza:
 | **[Minare Spacemesh in modo efficiente con più GPU](/other/efficient-spacemesh-mining-multiple-gpus-guide/)** | Tuning multi-GPU e gestione dell’energia su un’altra blockchain a lavoro utile |
 | **[Costruire un box redditizio per entrate passive](/other/creating-profitable-low-powered-crypto-miners/)** | Dimensionare l’hardware di mining in base al costo elettrico prima dell’acquisto |
 | **[IA locale nel 2026: un modello 27B batte Sonnet 4.6](/articles/local-ai-2026-build-your-rig-now/)** | Cosa fanno le stesse GPU con inferenza locale anziché mining |
-| **[Minare Verus su Android: guida semplice al mining da smartphone](/other/mine-verus-on-android-guide/)** | Mining CPU con hardware che possiedi già |
+| **[Minare Verus su Android: guida semplice al mining da smartphone](https://simeononsecurity.com/other/mine-verus-on-android-guide/)** | Mining CPU con hardware che possiedi già |
 
 ## Riferimenti
 

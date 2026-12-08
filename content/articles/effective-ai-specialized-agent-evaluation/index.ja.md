@@ -12,7 +12,7 @@ coverAlt: "エージェントのツール、保存されたメモリー、トリ
 coverCaption: ""
 ---
 
-[実践的な AI ワークフローコースに戻る](/effective-ai-course-start/)
+[実践的な AI ワークフローコースに戻る](https://simeononsecurity.com/effective-ai-course-start/)
 
 **タスクと必要なアクセス権に基づいて、特化型エージェントを選びましょう。** 1 つのファイルを確認する作業エージェントは、メッセージを受け取り、メモリーを保存し、予定されたアクションを実行する継続稼働型システムとは異なります。この任意レッスンでは OpenClaw と Hermes Agent を例にし、インストール前の評価ワークシートを紹介します。
 
@@ -105,4 +105,4 @@ coverCaption: ""
 
 **次は [AI ワークフローの最終課題](/articles/effective-ai-capstone/)に進みましょう。** 実行環境を広く比較するには、[エージェント実行環境ガイド](/articles/best-ai-agent-harnesses/)を参照してください。
 
-**コースの移動：** [前へ：範囲を限定したループ](/articles/effective-ai-bounded-agent-loops/)、[コース概要](/effective-ai-course-start/)。
+**コースの移動：** [前へ：範囲を限定したループ](/articles/effective-ai-bounded-agent-loops/)、[コース概要](https://simeononsecurity.com/effective-ai-course-start/)。

@@ -328,7 +328,7 @@ echo 1 | tee /proc/sys/vm/drop_caches
 2. **Copy Fail পরিবারের কর্তৃপক্ষের পরামর্শ ও প্রশমন পড়ুন:** **[CERT/CC VU#260001](https://www.kb.cert.org/vuls/id/260001/)**
 3. **Dirty Frag-এর বিবরণ পড়ে chaining ও `algif_aead` প্রশমন কেন ব্যর্থ হয় বুঝুন:** **[Dirty Frag প্রযুক্তিগত লেখা](https://github.com/V4bel/dirtyfrag)**
 4. **হাইপারভাইজারের আক্রমণক্ষেত্র বুঝতে kvmCTF-এর নিয়ম ও পুরস্কার দেখুন:** **[kvmCTF পরিচিতি](https://google.github.io/security-research/kvmctf/rules.html)**
-5. **আমাদের client-side টুল দিয়ে নিজের পরিবেশে CVE-এর স্কোর নির্ণয় করুন:** **[CVSS v3.1 ক্যালকুলেটর](/cvss-calculator/)**
+5. **আমাদের client-side টুল দিয়ে নিজের পরিবেশে CVE-এর স্কোর নির্ণয় করুন:** **[CVSS v3.1 ক্যালকুলেটর](https://simeononsecurity.com/cvss-calculator/)**
 6. **এখন যা চালান তা শক্তিশালী করুন:** **[Docker ও Kubernetes পরিবেশ কীভাবে সুরক্ষিত করবেন](/articles/how-to-secure-your-docker-and-kubernetes-environment/)**
 7. **আইসোলেশনের trade-off বিস্তারিত বুঝুন:** **[Docker বনাম ভার্চুয়াল মেশিন 2026](/articles/docker-vs-vms/)**
 8. **সীমানা যোগ করতে না পারলে privilege কমান:** **[Linux-এ সর্বনিম্ন-অধিকার প্রবেশাধিকার নিয়ন্ত্রণ](/articles/mastering-least-privilege-access-control-linux/)**

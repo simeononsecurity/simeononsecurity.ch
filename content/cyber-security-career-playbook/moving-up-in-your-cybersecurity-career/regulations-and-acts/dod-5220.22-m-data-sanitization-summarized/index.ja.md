@@ -12,7 +12,7 @@ coverCaption: ""
 
 国防総省（DoD）5220.22-M仕様**は、デジタル記憶媒体からデータを安全に消去するプロセスを概説するデータサニタイズ標準です。これは、機密情報を権限のない個人が復元できないようにするためのものです。この仕様は、**ハードディスクドライブ、ソリッドステートドライブ、USBドライブやフロッピーディスク**などのリムーバブルメディアなど、幅広いデジタルストレージメディアを対象としています。
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## DoD 5220.22-M仕様とは？
 

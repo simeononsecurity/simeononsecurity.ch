@@ -10,7 +10,7 @@ coverAlt: "Kreskówkowa ilustracja przedstawiająca osobę w pelerynie superboha
 coverCaption: "Uwolnij swój potencjał w dziedzinie cyberbezpieczeństwa i zostań cyberobrońcą."
 ---
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 **Entry Level Cybersecurity Jobs: Przygotowanie i zasoby**
 

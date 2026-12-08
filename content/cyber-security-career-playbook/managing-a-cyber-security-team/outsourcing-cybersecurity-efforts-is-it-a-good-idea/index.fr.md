@@ -11,7 +11,7 @@ coverAlt: "Un groupe de professionnels travaillant ensemble pour protéger un bo
 coverCaption: "Libérer la puissance de la protection collaborative de la cybersécurité."
 ---
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## Devrais-je externaliser une partie de la cybersécurité ?
 

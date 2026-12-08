@@ -20,7 +20,7 @@ coverAlt: 要件、ソースコード、テストを示す指示ファイルが�
 coverCaption: ''
 ---
 
-[実践的な AI ワークフローコースに戻る](/effective-ai-course-start/)
+[実践的な AI ワークフローコースに戻る](https://simeononsecurity.com/effective-ai-course-start/)
 
 **編集を依頼する前に、コーディングエージェントへ短い案内を渡しましょう。** リポジトリの指示ファイルには、正とする情報源、関連ファイル、テストコマンド、作業範囲を記します。プロジェクト全体を複製せず、秘密情報も含めません。
 
@@ -120,4 +120,4 @@ AGENTS.md と docs/requirements.md を読んでください。
 
 **次は[AI エージェント向けタスクパケット](/articles/effective-ai-task-packets/)で**、承認済み要件を範囲の明確な編集依頼に変えます。
 
-**コース案内:** [前へ: チャットプロジェクト](/articles/effective-ai-chat-projects/)、[コース概要](/effective-ai-course-start/)。
+**コース案内:** [前へ: チャットプロジェクト](/articles/effective-ai-chat-projects/)、[コース概要](https://simeononsecurity.com/effective-ai-course-start/)。

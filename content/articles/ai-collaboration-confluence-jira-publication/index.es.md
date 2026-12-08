@@ -12,7 +12,7 @@ coverAlt: "Ilustración de profesionales que revisan trabajo compartido en un es
 coverCaption: ""
 ---
 
-[Volver al curso de colaboración con IA](/ai-collaboration-course-start/)
+[Volver al curso de colaboración con IA](https://simeononsecurity.com/ai-collaboration-course-start/)
 
 **El colaborador congela PROP-042 antes de que los responsables lo aprueben.** Una persona encargada de publicar actualiza los requisitos en Confluence, un mantenedor de GitHub fusiona la implementación y operaciones publica el runbook. Jira registra cada paso. Hazlo después de verificar los permisos, porque los tres sistemas no forman una transacción atómica. Tu registro de publicación hace visibles las entregas incompletas.
 

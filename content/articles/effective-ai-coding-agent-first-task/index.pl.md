@@ -12,7 +12,7 @@ coverAlt: "Repozytorium kodu z oddzielnymi widokami agenta w terminalu i na pulp
 coverCaption: ""
 ---
 
-[Wróć do kursu Praktyczny przepływ pracy z AI](/effective-ai-course-start/)
+[Wróć do kursu Praktyczny przepływ pracy z AI](https://simeononsecurity.com/effective-ai-course-start/)
 
 **Agent programistyczny czyta pliki, proponuje zmiany i uruchamia narzędzia w obszarze roboczym.** W tej lekcji wykonasz małe zadanie w repozytorium. Wybierz Codex w aplikacji ChatGPT na komputerze lub w CLI, Claude Code CLI albo OpenCode TUI. Przed zaakceptowaniem zmiany sprawdź jej treść.
 
@@ -255,4 +255,4 @@ if __name__ == "__main__":
 
 **Przejdź do [Okien kontekstu i przekazywania pracy](/articles/effective-ai-context-window-management/)**. Przygotujesz przydatny zapis do nowej sesji.
 
-**Nawigacja kursu:** [Wstecz: Pakiety zadań](/articles/effective-ai-task-packets/), [Plan kursu](/effective-ai-course-start/).
+**Nawigacja kursu:** [Wstecz: Pakiety zadań](/articles/effective-ai-task-packets/), [Plan kursu](https://simeononsecurity.com/effective-ai-course-start/).

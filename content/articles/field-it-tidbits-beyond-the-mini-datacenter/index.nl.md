@@ -143,4 +143,4 @@ Een verplaatsbaar mini-datacenter is een systeem, geen enkele aankoop. **Kies de
 - [Deel drie: connectiviteit en gegevensbeveiliging voor edge-nodes](/articles/field-deployable-connectivity-and-data-security-for-edge-nodes/)
 - [Deel vier: veld-IT verder dan het mini-datacenter](/articles/field-it-tidbits-beyond-the-mini-datacenter/) (deze pagina)
 
-Als een mobiele pfSense-firewall de volgende stap voor je kit is, biedt onze [betaalbare 10G-pfSense-build met de HP t740](/guides/budget-friendly-10g-pfsense-build-hp-t740/) een getest startpunt. Voor hardwarekeuze voor een homelab, zowel op een werkbank als voor een veldkit, zie [De beste homelabhardware](/articles/ultimate-tech-homelab-guide/).
+Als een mobiele pfSense-firewall de volgende stap voor je kit is, biedt onze [betaalbare 10G-pfSense-build met de HP t740](https://simeononsecurity.com/guides/budget-friendly-10g-pfsense-build-hp-t740/) een getest startpunt. Voor hardwarekeuze voor een homelab, zowel op een werkbank als voor een veldkit, zie [De beste homelabhardware](/articles/ultimate-tech-homelab-guide/).

@@ -10,7 +10,7 @@ coverAlt: "盾と剣でサイバーな脅威に打ち勝つ漫画のキャラク
 coverCaption: "自分自身を強化し、サイバー脅威に打ち勝つ！"
 ---
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 **サイバーセキュリティのプロフェッショナルとして、新しいスキルを学び、資格を取得する。**
 

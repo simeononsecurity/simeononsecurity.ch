@@ -11,7 +11,7 @@ coverAlt: "相互连接的节点组成网络的符号图示。"
 coverCaption: "释放网络基础知识的力量。"
 ---
 
-#### [Click Here to Return To the Network Plus Course Page](/network-plus-start)
+#### [Click Here to Return To the Network Plus Course Page](https://simeononsecurity.com/network-plus-start)
 
 在当今互联世界中，网络基础知识发挥着至关重要的作用。无论是浏览互联网、发送电子邮件还是流式传输视频，所有这些活动都依赖于强大的网络基础设施。在本文中，我们将概述**网络基础知识，从**OSI 模型**和**封装**概念开始。我们还将探讨不同的**网络拓扑**及其特点。
 

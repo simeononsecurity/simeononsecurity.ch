@@ -12,7 +12,7 @@ coverAlt: "Tâche logicielle d’atelier terminée avec les fichiers source, les
 coverCaption: ""
 ---
 
-[Retour au cours sur le workflow IA pratique](/effective-ai-course-start/)
+[Retour au cours sur le workflow IA pratique](https://simeononsecurity.com/effective-ai-course-start/)
 
 **Créez un nouveau format de sortie et prouvez son comportement.** Vous avez ajouté un filtre d’état plus tôt. Ce projet final démarre dans un nouveau labo et ajoute un rapport JSON qu’un autre programme pourra lire. Cette nouvelle exigence vérifie si vous savez transférer votre workflow vers une autre fonctionnalité.
 
@@ -271,6 +271,6 @@ if __name__ == "__main__":
 
 ## Points suivantes
 
-**Enregistrez votre relevé de preuves terminé.** Pour la publication avancée en équipe et l’autorité intersystèmes, poursuivez avec le [cours de mise en œuvre de la collaboration IA](/ai-collaboration-course-start/).
+**Enregistrez votre relevé de preuves terminé.** Pour la publication avancée en équipe et l’autorité intersystèmes, poursuivez avec le [cours de mise en œuvre de la collaboration IA](https://simeononsecurity.com/ai-collaboration-course-start/).
 
-**Navigation du cours :** [Prérequis précédent : boucles bornées](/articles/effective-ai-bounded-agent-loops/), [Facultatif : évaluation des agents spécialisés](/articles/effective-ai-specialized-agent-evaluation/), [Plan du cours](/effective-ai-course-start/).
+**Navigation du cours :** [Prérequis précédent : boucles bornées](/articles/effective-ai-bounded-agent-loops/), [Facultatif : évaluation des agents spécialisés](/articles/effective-ai-specialized-agent-evaluation/), [Plan du cours](https://simeononsecurity.com/effective-ai-course-start/).

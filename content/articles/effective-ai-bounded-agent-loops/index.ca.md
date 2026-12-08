@@ -12,7 +12,7 @@ coverAlt: "Un petit bucle d'agent que passa d'una edició a una prova, una decis
 coverCaption: ""
 ---
 
-[Torna al curs pràctic de fluxos de treball amb IA](/effective-ai-course-start/)
+[Torna al curs pràctic de fluxos de treball amb IA](https://simeononsecurity.com/effective-ai-course-start/)
 
 **Un bucle d'objectiu repeteix la feina fins que es valida un resultat definit o s'activa una regla d'aturada.** El bucle útil llegeix l'estat actual, fa una acció acotada, comprova el resultat i registra què ha passat. Una instrucció oberta com ara «continua provant» no té cap regla de finalització fiable.
 
@@ -148,4 +148,4 @@ if __name__ == "__main__":
 
 Continua amb l'opcional [Avaluació d'agents especialitzats](/articles/effective-ai-specialized-agent-evaluation/) o ves directament al [projecte final del curs de flux de treball amb IA](/articles/effective-ai-capstone/). Per explorar opcions d'entorn d'execució, llegeix la [guia d'entorns d'agents](/articles/best-ai-agent-harnesses/).
 
-**Navegació del curs:** [Anterior: delegació d'agents](/articles/effective-ai-agent-delegation/), [Esquema del curs](/effective-ai-course-start/).
+**Navegació del curs:** [Anterior: delegació d'agents](/articles/effective-ai-agent-delegation/), [Esquema del curs](https://simeononsecurity.com/effective-ai-course-start/).

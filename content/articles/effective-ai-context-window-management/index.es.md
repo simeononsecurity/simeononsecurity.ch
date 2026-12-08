@@ -12,7 +12,7 @@ coverAlt: "Una nota breve de traspaso junto a archivos seleccionados del proyect
 coverCaption: ""
 ---
 
-[Volver al Curso práctico de flujos de trabajo con IA](/effective-ai-course-start/)
+[Volver al Curso práctico de flujos de trabajo con IA](https://simeononsecurity.com/effective-ai-course-start/)
 
 **La ventana de contexto es el texto y el resto del material que un modelo procesa durante el turno actual.** Los mensajes, instrucciones, definiciones de herramientas, fragmentos de archivos, resultados de herramientas e historial de conversación ocupan espacio. Esta lección explica cómo enfocar la siguiente tarea y dejar un traspaso fiable.
 
@@ -111,4 +111,4 @@ Si la entrega contradice una fuente actual, informa del conflicto.
 
 **Continúa con [Configuración del servidor MCP](/articles/effective-ai-mcp-server-setup/)**. Añadirás una herramienta externa de solo lectura y limitarás el alcance de su salida.
 
-**Navegación del curso:** [Anterior: Primera tarea de programación](/articles/effective-ai-coding-agent-first-task/), [Índice del curso](/effective-ai-course-start/).
+**Navegación del curso:** [Anterior: Primera tarea de programación](/articles/effective-ai-coding-agent-first-task/), [Índice del curso](https://simeononsecurity.com/effective-ai-course-start/).

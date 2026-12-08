@@ -12,7 +12,7 @@ coverAlt: "चुनी हुई परियोजना फ़ाइलों
 coverCaption: ""
 ---
 
-[व्यावहारिक AI कार्यप्रवाह पाठ्यक्रम पर लौटें](/effective-ai-course-start/)
+[व्यावहारिक AI कार्यप्रवाह पाठ्यक्रम पर लौटें](https://simeononsecurity.com/effective-ai-course-start/)
 
 **कॉन्टेक्स्ट विंडो वह पाठ और अन्य सामग्री है जिसे मॉडल मौजूदा चरण में संसाधित करता है।** प्रॉम्प्ट, निर्देश, टूल की परिभाषाएँ, फ़ाइल के अंश, टूल के आउटपुट और बातचीत का इतिहास इसमें जगह लेते हैं। यह पाठ दिखाता है कि अगले काम को केंद्रित कैसे रखें और भरोसेमंद हैंडऑफ़ कैसे छोड़ें।
 
@@ -111,4 +111,4 @@ coverCaption: ""
 
 **[MCP सर्वर सेटअप](/articles/effective-ai-mcp-server-setup/)** जारी रखें। आप आउटपुट को सीमित रखते हुए एक read-only बाहरी टूल जोड़ेंगे।
 
-**पाठ्यक्रम नेविगेशन:** [पिछला: पहला coding कार्य](/articles/effective-ai-coding-agent-first-task/), [पाठ्यक्रम रूपरेखा](/effective-ai-course-start/).
+**पाठ्यक्रम नेविगेशन:** [पिछला: पहला coding कार्य](/articles/effective-ai-coding-agent-first-task/), [पाठ्यक्रम रूपरेखा](https://simeononsecurity.com/effective-ai-course-start/).

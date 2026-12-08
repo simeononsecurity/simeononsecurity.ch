@@ -10,7 +10,7 @@ coverAlt: "Illustrazione a fumetti di una persona che lavora su un computer port
 coverCaption: "Sbloccate il vostro futuro con le offerte di lavoro remote nel settore della sicurezza informatica"
 ---
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## Lavori di sicurezza informatica a distanza: Come trovare e ottenere i migliori
 

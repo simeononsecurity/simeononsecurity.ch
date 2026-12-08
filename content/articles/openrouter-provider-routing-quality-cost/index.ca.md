@@ -224,4 +224,4 @@ B =  $3.84 / 7 = $0.55
 4. **Registra el cost dels resultats acceptats** amb latència, ús de memòria cau i categories de fallada.
 5. **Torna a comprovar després dels canvis** de versions, comportament del servei o preus.
 
-**Per a més conceptes bàsics d'IA**, continua amb [Conceptes bàsics d'IA](/secai-plus/basic-ai-concepts/). Per als permisos dels agents i els controls de validació, llegeix [Protegir els sistemes d'IA](/secai-plus/securing-ai-systems/).
+**Per a més conceptes bàsics d'IA**, continua amb [Conceptes bàsics d'IA](https://simeononsecurity.com/secai-plus/basic-ai-concepts/). Per als permisos dels agents i els controls de validació, llegeix [Protegir els sistemes d'IA](https://simeononsecurity.com/secai-plus/securing-ai-systems/).

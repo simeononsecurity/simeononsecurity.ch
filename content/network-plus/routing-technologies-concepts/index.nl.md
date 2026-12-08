@@ -11,7 +11,7 @@ coverAlt: "Een afbeelding van onderling verbonden netwerkapparaten waartussen ge
 coverCaption: "Navigeren op de digitale snelweg: Netwerkroutering optimaliseren voor topprestaties"
 ---
 
-#### [Click Here to Return To the Network Plus Course Page](/network-plus-start)
+#### [Click Here to Return To the Network Plus Course Page](https://simeononsecurity.com/network-plus-start)
 
 ## Introductie
 

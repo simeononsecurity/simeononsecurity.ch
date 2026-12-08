@@ -224,4 +224,4 @@ B =  $3.84 / 7 = $0.55
 4. **Notează costul rezultatului acceptat** împreună cu latența, utilizarea cache-ului și categoriile de eșec.
 5. **Verifică din nou după schimbări** ale versiunilor modelului, comportamentului serviciului sau prețurilor furnizorului.
 
-**Pentru fundamente AI mai largi**, continuă cu [Concepte de bază despre AI](/secai-plus/basic-ai-concepts/). Pentru permisiunile agenților și controalele de validare, citește [Securizarea sistemelor AI](/secai-plus/securing-ai-systems/).
+**Pentru fundamente AI mai largi**, continuă cu [Concepte de bază despre AI](https://simeononsecurity.com/secai-plus/basic-ai-concepts/). Pentru permisiunile agenților și controalele de validare, citește [Securizarea sistemelor AI](https://simeononsecurity.com/secai-plus/securing-ai-systems/).

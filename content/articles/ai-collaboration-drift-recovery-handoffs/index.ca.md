@@ -11,7 +11,7 @@ cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.w
 coverAlt: "Il·lustració de professionals que revisen plegats la feina d’un projecte en un espai de ciberseguretat"
 coverCaption: ""
 ---
-[Torna al curs de col·laboració d’IA](/ai-collaboration-course-start/)
+[Torna al curs de col·laboració d’IA](https://simeononsecurity.com/ai-collaboration-course-start/)
 
 **Comprova si hi ha deriva abans de les tasques i després d’una publicació interrompuda.** Compara les versions de les fonts, les dels adaptadors i l’estat de lliurament al repositori o a l’entorn de treball aïllat. Fes-ho després de completar un itinerari. Així evites que els resums antics es converteixin en autoritat vigent i conserves un historial de recuperació revisable.
 

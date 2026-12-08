@@ -345,7 +345,7 @@ ______
 
 Pour un guide structuré, étape par étape, sur l'application des critères évalués par cet outil, consultez le cours associé :
 
-**[Cours d'optimisation des CV : maîtrisez les systèmes ATS et obtenez plus d'entretiens](/resume-optimization-course-start/)**. Ses 9 modules couvrent la notation ATS, le format, les puces, les mots-clés, l'adaptation aux offres, les lettres de motivation et la liste de vérification avant l'envoi. Utilisez l'outil avec le cours pour obtenir un retour immédiat à chaque étape.
+**[Cours d'optimisation des CV : maîtrisez les systèmes ATS et obtenez plus d'entretiens](https://simeononsecurity.com/resume-optimization-course-start/)**. Ses 9 modules couvrent la notation ATS, le format, les puces, les mots-clés, l'adaptation aux offres, les lettres de motivation et la liste de vérification avant l'envoi. Utilisez l'outil avec le cours pour obtenir un retour immédiat à chaque étape.
 
 ______
 

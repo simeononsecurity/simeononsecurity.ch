@@ -20,7 +20,7 @@ coverAlt: Un repositori de codi petit amb un fitxer d’instruccions que assenya
 coverCaption: ''
 ---
 
-[Torna al curs pràctic de fluxos de treball amb IA](/effective-ai-course-start/)
+[Torna al curs pràctic de fluxos de treball amb IA](https://simeononsecurity.com/effective-ai-course-start/)
 
 **Dona a l’agent de programació un mapa breu abans de demanar canvis.** El fitxer d’instruccions ha d’indicar la font de veritat, els fitxers pertinents, l’ordre de prova i els límits. No ha de duplicar el projecte ni contenir secrets.
 
@@ -120,4 +120,4 @@ Encara no editis cap fitxer.
 
 **Continua amb [Paquets de tasques per a agents d’IA](/articles/effective-ai-task-packets/)** per convertir el requisit aprovat en una petició acotada.
 
-**Navegació:** [Anterior: Projectes de xat](/articles/effective-ai-chat-projects/), [Esquema del curs](/effective-ai-course-start/).
+**Navegació:** [Anterior: Projectes de xat](/articles/effective-ai-chat-projects/), [Esquema del curs](https://simeononsecurity.com/effective-ai-course-start/).

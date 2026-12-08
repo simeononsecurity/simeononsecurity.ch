@@ -345,7 +345,7 @@ ______
 
 Para una guía estructurada, paso a paso, sobre cómo aplicar lo que puntúa esta herramienta, consulta el curso complementario:
 
-**[Curso de optimización de currículums: supera los sistemas ATS y consigue más entrevistas](/resume-optimization-course-start/)**. Sus 9 módulos cubren la puntuación ATS, el formato, las viñetas, las palabras clave, la adaptación a la oferta, las cartas de presentación y la lista de comprobación antes de enviar. Usa la herramienta junto con el curso para obtener comentarios inmediatos en cada paso.
+**[Curso de optimización de currículums: supera los sistemas ATS y consigue más entrevistas](https://simeononsecurity.com/resume-optimization-course-start/)**. Sus 9 módulos cubren la puntuación ATS, el formato, las viñetas, las palabras clave, la adaptación a la oferta, las cartas de presentación y la lista de comprobación antes de enviar. Usa la herramienta junto con el curso para obtener comentarios inmediatos en cada paso.
 
 ______
 

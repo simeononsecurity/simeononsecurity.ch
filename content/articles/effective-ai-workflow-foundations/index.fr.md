@@ -12,7 +12,7 @@ coverAlt: "Une personne vérifie un plan de travail IA avec quelques fichiers so
 coverCaption: ""
 ---
 
-[Retour au cours Pratique du flux de travail IA](/effective-ai-course-start/)
+[Retour au cours Pratique du flux de travail IA](https://simeononsecurity.com/effective-ai-course-start/)
 
 **Utilisez l’IA comme un collaborateur dont le résultat doit être vérifié.** Commencez par définir le résultat attendu, fournissez uniquement les éléments utiles et comparez la réponse à votre source. Cette leçon présente une méthode pour les tâches de conversation, de recherche et de programmation.
 
@@ -132,4 +132,4 @@ Correction factuelle : l’heure de début passe de 18 h à 19 h.
 
 **Continuez avec [Projets ChatGPT et Claude](/articles/effective-ai-chat-projects/)** pour regrouper les consignes et fichiers associés.
 
-**Navigation du cours :** [Précédent : Configuration du cours](/articles/effective-ai-course-setup/), [Plan du cours](/effective-ai-course-start/).
+**Navigation du cours :** [Précédent : Configuration du cours](/articles/effective-ai-course-setup/), [Plan du cours](https://simeononsecurity.com/effective-ai-course-start/).

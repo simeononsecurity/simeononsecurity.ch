@@ -10,7 +10,7 @@ coverAlt: " Un personaj de desene animate care învinge amenințările ciberneti
 coverCaption: "Împuternicește-te, învinge amenințările cibernetice!"
 ---
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 **Învățarea de noi abilități și obținerea de certificări în calitate de profesionist în domeniul securității cibernetice**
 
@@ -26,7 +26,7 @@ coverCaption: "Împuternicește-te, învinge amenințările cibernetice!"
 
 Pentru a afla mai multe despre resursele de învățare și platformele de formare, vă rugăm să consultați următoarele articole:
 
-- [Cybersecurity Training: Online Programs and Video Courses for Skill Development](/cyber-security-career-playbook/getting-started-with-a-career-in-cybersecurity/cybersecurity-training-online-programs-video-courses-and-books/)
+- [Cybersecurity Training: Online Programs and Video Courses for Skill Development](https://simeononsecurity.com/cyber-security-career-playbook/getting-started-with-a-career-in-cybersecurity/cybersecurity-training-online-programs-video-courses-and-books/)
 - [SimeonOnSecurity's Recommended Books](/recommendations/books)
 - [SimeonOnSecurity's Recommended Learning Resources](/recommendations/learning_resources)
 ## Certificări populare de securitate cibernetică:

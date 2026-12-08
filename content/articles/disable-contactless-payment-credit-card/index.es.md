@@ -100,4 +100,4 @@ Estos informes describen tarjetas individuales. No establecen una disposición u
 
 Si necesitas una tarjeta de pago para una funda de teléfono, empieza con una tarjeta sin contacto aprobada por el emisor o con una funda separada. Si modificas una tarjeta de repuesto, prueba todos los métodos de pago restantes antes de llevarla como único respaldo.
 
-Para conocer detalles relacionados con las tarjetas de pago, lee la [guía de tarjetas virtuales de Privacy.com](/articles/privacy-com-virtual-debit-cards-security-privacy/) y usa el [decodificador de banda magnética](/magnetic-stripe-decoder/) para estudiar los datos almacenados en las pistas 1 y 2.
+Para conocer detalles relacionados con las tarjetas de pago, lee la [guía de tarjetas virtuales de Privacy.com](/articles/privacy-com-virtual-debit-cards-security-privacy/) y usa el [decodificador de banda magnética](https://simeononsecurity.com/magnetic-stripe-decoder/) para estudiar los datos almacenados en las pistas 1 y 2.

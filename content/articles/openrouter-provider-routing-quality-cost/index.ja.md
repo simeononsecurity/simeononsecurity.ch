@@ -224,4 +224,4 @@ B =  $3.84 / 7 = $0.55
 4. **受け入れ結果あたりのコストを記録し**、レイテンシー、キャッシュ使用量、失敗分類も残します。
 5. **モデルバージョン、サービス動作、プロバイダー価格を変更した後に再確認します。**
 
-**AIの基礎を広く学ぶには**、[AIの基本概念](/secai-plus/basic-ai-concepts/)へ進んでください。エージェントの権限と検証制御については、[AIシステムの保護](/secai-plus/securing-ai-systems/)を読んでください。
+**AIの基礎を広く学ぶには**、[AIの基本概念](https://simeononsecurity.com/secai-plus/basic-ai-concepts/)へ進んでください。エージェントの権限と検証制御については、[AIシステムの保護](https://simeononsecurity.com/secai-plus/securing-ai-systems/)を読んでください。

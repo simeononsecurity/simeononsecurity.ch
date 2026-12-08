@@ -286,7 +286,7 @@ record:
 
 **Wähle einen wiederkehrenden Fehler und eine Abnahmeprüfung.** Teste die passende Erweiterung in einem wegwerfbaren Projekt und behalte die kleinste Kombination, die das Ergebnis verbessert. Ergänze Wissensmanagement, Medienerzeugung oder Automatisierung nur bei Bedarf.
 
-**Für verwandte Hinweise** lies beim Auswählen des Agents den [CLI-Vergleich von Coding-Agents](/articles/cli-coding-agents-comparison/). Nutze den [KI-Zusammenarbeitskurs](/ai-collaboration-course-start/) für praktische Arbeit an Anforderungen, Evidenz und Review-Verantwortung.
+**Für verwandte Hinweise** lies beim Auswählen des Agents den [CLI-Vergleich von Coding-Agents](/articles/cli-coding-agents-comparison/). Nutze den [KI-Zusammenarbeitskurs](https://simeononsecurity.com/ai-collaboration-course-start/) für praktische Arbeit an Anforderungen, Evidenz und Review-Verantwortung.
 
 {{< centerbutton href="/ai-collaboration-course-start/" >}}
 Den KI-Zusammenarbeitskurs lesen

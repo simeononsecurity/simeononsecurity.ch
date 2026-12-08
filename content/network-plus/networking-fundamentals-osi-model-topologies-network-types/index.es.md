@@ -11,7 +11,7 @@ coverAlt: "Ilustración simbólica de nodos interconectados que forman una red."
 coverCaption: "Liberar el poder de los fundamentos de las redes."
 ---
 
-#### [Click Here to Return To the Network Plus Course Page](/network-plus-start)
+#### [Click Here to Return To the Network Plus Course Page](https://simeononsecurity.com/network-plus-start)
 
 Los fundamentos de las redes desempeñan un papel crucial en el mundo interconectado de hoy. Ya se trate de navegar por Internet, enviar correos electrónicos o transmitir vídeos, todas estas actividades dependen de una sólida infraestructura de red. En este artículo, ofreceremos una visión general de los **fundamentos de las redes**, empezando por el **modelo OSI** y los conceptos de **encapsulación**. También exploraremos diferentes **topologías de red** y sus características.
 

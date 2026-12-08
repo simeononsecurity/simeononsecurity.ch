@@ -12,7 +12,7 @@ coverAlt: "Osoba sprawdza plan pracy AI obok kilku plików źródłowych i wynik
 coverCaption: ""
 ---
 
-[Wróć do kursu Praktyczny przepływ pracy z AI](/effective-ai-course-start/)
+[Wróć do kursu Praktyczny przepływ pracy z AI](https://simeononsecurity.com/effective-ai-course-start/)
 
 **Traktuj AI jak współpracownika, którego wynik trzeba sprawdzić.** Zacznij od jasnego rezultatu, podaj tylko potrzebne materiały i porównaj odpowiedź ze źródłem. Ta lekcja przedstawia sposób pracy z czatem, badaniami i kodem.
 
@@ -132,4 +132,4 @@ Zmiana faktu: godzinę rozpoczęcia poprawiono z 18:00 na 19:00.
 
 **Przejdź do [Projektów ChatGPT i Claude](/articles/effective-ai-chat-projects/),** aby przechowywać powiązane instrukcje i pliki razem.
 
-**Nawigacja kursu:** [Wstecz: Konfiguracja kursu](/articles/effective-ai-course-setup/), [Plan kursu](/effective-ai-course-start/).
+**Nawigacja kursu:** [Wstecz: Konfiguracja kursu](/articles/effective-ai-course-setup/), [Plan kursu](https://simeononsecurity.com/effective-ai-course-start/).

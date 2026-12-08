@@ -196,4 +196,4 @@ Abans d’eliminar el grup de recursos del laboratori, exporta les proves que vu
 
 **Completa una investigació documentada** abans d’afegir una altra càrrega. Després, afegeix un servidor, un exercici d’identitat o una regla de detecció amb una condició de prova clara. Anota què ensenya el component nou i quant costa.
 
-Utilitza la [guia de laboratori d’IT](/it-career-playbook/getting-started-in-it/building-an-it-home-lab/) per practicar infraestructura i la [guia de currículum d’IT](/it-career-playbook/getting-a-job-in-it/it-resume-writing-tips/) per presentar la feina. Mantén el projecte següent prou petit per explicar configuració, proves i neteja.
+Utilitza la [guia de laboratori d’IT](https://simeononsecurity.com/it-career-playbook/getting-started-in-it/building-an-it-home-lab/) per practicar infraestructura i la [guia de currículum d’IT](https://simeononsecurity.com/it-career-playbook/getting-a-job-in-it/it-resume-writing-tips/) per presentar la feina. Mantén el projecte següent prou petit per explicar configuració, proves i neteja.

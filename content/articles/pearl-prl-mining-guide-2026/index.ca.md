@@ -489,16 +489,16 @@ Quatre afirmacions, ordenades per confiança:
 3. **Tria un port de pool** segons el teu hash rate real: **[Pool Pearl de LuckyPool](https://pearl.luckypool.io)**
 4. **Compara la distribució del hash rate dels pools** abans de comprometre’t: **[Estadístiques de pools de mineria - Pearl](https://miningpoolstats.stream/pearl)**
 5. **Calcula primer el cost elèctric**, perquè l’electricitat determina la rendibilitat: **[Construeix una caixa rendible d’ingressos passius](/other/creating-profitable-low-powered-crypto-miners/)**
-6. **Aplica les pautes d’ajust de diverses GPU** de la nostra altra guia de mineria útil: **[Minar Spacemesh eficientment amb diverses GPU](/other/efficient-spacemesh-mining-multiple-gpus-guide/)**
+6. **Aplica les pautes d’ajust de diverses GPU** de la nostra altra guia de mineria útil: **[Minar Spacemesh eficientment amb diverses GPU](https://simeononsecurity.com/other/efficient-spacemesh-mining-multiple-gpus-guide/)**
 
 ## Articles relacionats
 
 | Article | Què explica |
 |---|---|
-| **[Minar Spacemesh eficientment amb diverses GPU](/other/efficient-spacemesh-mining-multiple-gpus-guide/)** | Ajust de diverses GPU i gestió de potència en una altra cadena de treball útil |
+| **[Minar Spacemesh eficientment amb diverses GPU](https://simeononsecurity.com/other/efficient-spacemesh-mining-multiple-gpus-guide/)** | Ajust de diverses GPU i gestió de potència en una altra cadena de treball útil |
 | **[Construeix una caixa rendible d’ingressos passius](/other/creating-profitable-low-powered-crypto-miners/)** | Dimensionar maquinari de mineria segons el cost elèctric abans de comprar |
 | **[IA local el 2026: un model 27B supera Sonnet 4.6](/articles/local-ai-2026-build-your-rig-now/)** | Què fan les mateixes GPU quan les dediques a inferència local en lloc de mineria |
-| **[Minar Verus a Android: guia fàcil per minar amb un telèfon intel·ligent](/other/mine-verus-on-android-guide/)** | Mineria amb CPU en maquinari que ja tens |
+| **[Minar Verus a Android: guia fàcil per minar amb un telèfon intel·ligent](https://simeononsecurity.com/other/mine-verus-on-android-guide/)** | Mineria amb CPU en maquinari que ja tens |
 
 ## Referències
 

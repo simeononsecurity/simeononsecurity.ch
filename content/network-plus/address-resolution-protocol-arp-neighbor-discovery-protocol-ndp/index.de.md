@@ -60,7 +60,7 @@ coverCaption: 'Entfesseln Sie die Kraft von ARP und NDP: Aufbau zuverlässiger N
 lastmod: 2026-10-08
 ---
 
-#### [Hier klicken, um zur Network Plus Kursseite zurückzukehren](/network-plus-start)
+#### [Hier klicken, um zur Network Plus Kursseite zurückzukehren](https://simeononsecurity.com/network-plus-start)
 
 ## Einführung
 

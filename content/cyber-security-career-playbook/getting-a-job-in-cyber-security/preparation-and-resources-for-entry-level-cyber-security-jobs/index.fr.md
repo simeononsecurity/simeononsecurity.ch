@@ -10,7 +10,7 @@ coverAlt: "Illustration de bande dessinée d'une personne portant une cape de su
 coverCaption: "Libérez votre potentiel en matière de cybersécurité et devenez un cyberdéfenseur."
 ---
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 **Entry Level Cybersecurity Jobs : Préparation et ressources**
 

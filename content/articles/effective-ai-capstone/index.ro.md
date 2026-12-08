@@ -12,7 +12,7 @@ coverAlt: "Sarcină software de atelier încheiată, cu fișiere sursă, rezulta
 coverCaption: ""
 ---
 
-[Înapoi la cursul Flux de lucru practic cu AI](/effective-ai-course-start/)
+[Înapoi la cursul Flux de lucru practic cu AI](https://simeononsecurity.com/effective-ai-course-start/)
 
 **Creează un format nou de ieșire și dovedește cum funcționează.** Mai devreme ai adăugat un filtru de stare. Acest proiect final pornește de la un laborator nou și adaugă un raport JSON pe care îl citește un alt program. Cerința nouă verifică dacă transferi fluxul de lucru la o altă funcție.
 
@@ -271,6 +271,6 @@ if __name__ == "__main__":
 
 ## Pașii următori
 
-**Salvează evidența completă.** Pentru publicarea avansată în echipă și autoritatea între sisteme, continuă cu [Cursul de implementare a colaborării AI](/ai-collaboration-course-start/).
+**Salvează evidența completă.** Pentru publicarea avansată în echipă și autoritatea între sisteme, continuă cu [Cursul de implementare a colaborării AI](https://simeononsecurity.com/ai-collaboration-course-start/).
 
-**Navigarea cursului:** [Precedenta obligatorie: cicluri delimitate](/articles/effective-ai-bounded-agent-loops/), [Opțională: evaluarea agenților specializați](/articles/effective-ai-specialized-agent-evaluation/), [Structura cursului](/effective-ai-course-start/).
+**Navigarea cursului:** [Precedenta obligatorie: cicluri delimitate](/articles/effective-ai-bounded-agent-loops/), [Opțională: evaluarea agenților specializați](/articles/effective-ai-specialized-agent-evaluation/), [Structura cursului](https://simeononsecurity.com/effective-ai-course-start/).

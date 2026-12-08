@@ -10,7 +10,7 @@ coverAlt: "デジタル資産をサイバー脅威から守る、盾を持った
 coverCaption: "サイバーセキュリティの必須コースで将来を確保する。"
 ---
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## サイバーセキュリティの仕事に就くためには、どのコースを受講すべきか？
 

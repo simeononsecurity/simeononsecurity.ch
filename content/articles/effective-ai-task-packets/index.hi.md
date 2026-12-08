@@ -12,7 +12,7 @@ coverAlt: "एक अस्पष्ट अनुरोध को स्रो�
 coverCaption: ""
 ---
 
-[व्यावहारिक AI कार्यप्रवाह पाठ्यक्रम पर लौटें](/effective-ai-course-start/)
+[व्यावहारिक AI कार्यप्रवाह पाठ्यक्रम पर लौटें](https://simeononsecurity.com/effective-ai-course-start/)
 
 **अच्छा निर्देश काम और उसके मूल्यांकन का तरीका बताता है।** अधिक शब्द जोड़ने से अस्पष्ट दायरा स्पष्ट नहीं होता। यह पाठ इस पाठ्यक्रम की प्रयोगशाला के लिए अस्पष्ट अनुरोध को कार्य पैकेट में बदलता है।
 
@@ -116,4 +116,4 @@ coverCaption: ""
 
 **[कोडिंग एजेंट के साथ अपना पहला कार्य](/articles/effective-ai-coding-agent-first-task/) जारी रखें।** प्रयोगशाला में छोटे बदलाव का मार्गदर्शन करने के लिए पैकेट का उपयोग करें।
 
-**पाठ्यक्रम नेविगेशन:** [पिछला: रिपॉज़िटरी संदर्भ](/articles/effective-ai-agents-md-context/), [पाठ्यक्रम रूपरेखा](/effective-ai-course-start/).
+**पाठ्यक्रम नेविगेशन:** [पिछला: रिपॉज़िटरी संदर्भ](/articles/effective-ai-agents-md-context/), [पाठ्यक्रम रूपरेखा](https://simeononsecurity.com/effective-ai-course-start/).

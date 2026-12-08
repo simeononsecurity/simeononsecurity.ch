@@ -11,7 +11,7 @@ coverAlt: "Animowany obraz przedstawiający zespół specjalistów ds. cyberbezp
 coverCaption: "Uwolnij moc swojego zespołu ds. cyberbezpieczeństwa! Razem jesteśmy silniejsi."
 ---
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## Zarządzanie zespołem ds. cyberbezpieczeństwa - wszystko, co musisz zrobić i wiedzieć
 

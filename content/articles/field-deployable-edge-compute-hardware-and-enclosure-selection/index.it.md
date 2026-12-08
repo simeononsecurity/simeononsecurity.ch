@@ -59,7 +59,7 @@ Due approcci dominano le build edge compatte. Scegliere quello giusto all'inizio
 
 L'hardware per build edge compatte non è uguale a un server rack da colocation. **Volume, consumo elettrico e calore prodotto contano più del solo numero di core.**
 
-- Un **thin client** riconvertito in firewall o host hypervisor leggero, come [HP t740](https://amzn.to/3Td6xJE) descritto nella nostra [guida economica alla build pfSense 10G](/guides/budget-friendly-10g-pfsense-build-hp-t740/), consuma al massimo 50 watt e occupa circa un litro.
+- Un **thin client** riconvertito in firewall o host hypervisor leggero, come [HP t740](https://amzn.to/3Td6xJE) descritto nella nostra [guida economica alla build pfSense 10G](https://simeononsecurity.com/guides/budget-friendly-10g-pfsense-build-hp-t740/), consuma al massimo 50 watt e occupa circa un litro.
 - Un **appliance firewall mini PC senza ventola**, come [Protectli Vault](https://www.protectli.com/), rinuncia all'espandibilità a favore di uno chassis chiuso e resistente alla polvere, senza parti mobili che possano guastarsi.
 - Un **server small form factor** (Dell OptiPlex Micro, Lenovo ThinkCentre Tiny o simili) offre più margine per RAM e storage di un thin client, pur entrando in una valigia.
 - Un **cluster di single-board computer** (Raspberry Pi 4/5 o simili) riduce peso e consumo per carichi di lavoro che non dipendono da x86.
@@ -161,4 +161,4 @@ Hardware e custodie risolvono solo metà del problema. L'altra metà consiste ne
 
 Per la connettività e la sicurezza dello stesso sistema, leggi la [terza parte: connettività e sicurezza dei dati per nodi edge](/articles/field-deployable-connectivity-and-data-security-for-edge-nodes/). Per i dettagli minori che è facile dimenticare, leggi la [quarta parte: brevi consigli IT da campo](/articles/field-it-tidbits-beyond-the-mini-datacenter/).
 
-Se cerchi un punto di partenza concreto e conveniente per il livello di calcolo e firewall, la nostra [build pfSense 10G economica con HP t740](/guides/budget-friendly-10g-pfsense-build-hp-t740/) presenta un esempio reale.
+Se cerchi un punto di partenza concreto e conveniente per il livello di calcolo e firewall, la nostra [build pfSense 10G economica con HP t740](https://simeononsecurity.com/guides/budget-friendly-10g-pfsense-build-hp-t740/) presenta un esempio reale.

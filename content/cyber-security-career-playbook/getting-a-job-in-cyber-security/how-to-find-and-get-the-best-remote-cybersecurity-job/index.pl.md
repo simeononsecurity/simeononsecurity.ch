@@ -10,7 +10,7 @@ coverAlt: "Rysunkowa ilustracja osoby pracującej na laptopie z ikonami i symbol
 coverCaption: "Odblokuj swoją przyszłość w zdalnych ofertach pracy związanych z cyberbezpieczeństwem"
 ---
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## Zdalne oferty pracy w cyberbezpieczeństwie: Jak znaleźć i zdobyć najlepsze
 

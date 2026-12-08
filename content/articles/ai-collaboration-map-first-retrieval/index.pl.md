@@ -12,7 +12,7 @@ coverAlt: "Ilustracja specjalistów wspólnie przeglądających pracę projektow
 coverCaption: ""
 ---
 
-[Powrót do kursu współpracy AI](/ai-collaboration-course-start/)
+[Powrót do kursu współpracy AI](https://simeononsecurity.com/ai-collaboration-course-start/)
 
 **Dodaj pobieranie informacji dopiero po wdrożeniu kontroli publikacji.** Zacznij od MAP-01 i dokładnych identyfikatorów źródeł, a nieznanych rekordów szukaj za pomocą wyszukiwania natywnego. Generowanie wspomagane wyszukiwaniem, czyli RAG, pozostaje opcjonalną warstwą odkrywania informacji. Właściciel źródła określa jego autorytet, a wydawca przed istotnymi zapisami sprawdza bieżące źródła. Ta lekcja dotyczy obu ścieżek laboratorium.
 

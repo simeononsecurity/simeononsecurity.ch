@@ -12,7 +12,7 @@ coverCaption: "Rappresentazione simbolica del legame vitale tra i linguaggi di p
 
 **Quali sono i principali linguaggi di programmazione utilizzati per la sicurezza informatica?
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## Introduzione:
 --------------

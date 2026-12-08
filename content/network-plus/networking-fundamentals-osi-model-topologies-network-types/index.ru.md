@@ -11,7 +11,7 @@ coverAlt: "Символьная иллюстрация взаимосвязан�
 coverCaption: "Unleashing the Power of Networking Fundamentals."
 ---
 
-#### [Click Here to Return To the Network Plus Course Page](/network-plus-start)
+#### [Click Here to Return To the Network Plus Course Page](https://simeononsecurity.com/network-plus-start)
 
 Основы сетевых технологий играют важнейшую роль в современном взаимосвязанном мире. Будь то просмотр Интернета, отправка электронной почты или просмотр потокового видео, все эти действия зависят от надежной сетевой инфраструктуры. В этой статье мы рассмотрим основы **сетевого взаимодействия**, начиная с модели **OSI** и концепции **капсуляции**. Мы также рассмотрим различные **сетевые топологии** и их характеристики.
 

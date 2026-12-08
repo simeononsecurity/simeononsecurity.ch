@@ -12,7 +12,7 @@ coverCaption: "Bewachung der digitalen Festung: Stärkung der Cybersecurity-Vert
 
 **Schulung zum Thema Cybersicherheit in der Armee: Was Sie wissen müssen**
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## Einleitung:
 

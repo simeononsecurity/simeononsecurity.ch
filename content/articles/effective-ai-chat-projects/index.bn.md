@@ -12,7 +12,7 @@ coverAlt: "প্রজেক্ট ব্রিফ, রেফারেন্স
 coverCaption: ""
 ---
 
-[ব্যবহারিক AI কর্মপ্রবাহ কোর্সে ফিরুন](/effective-ai-course-start/)
+[ব্যবহারিক AI কর্মপ্রবাহ কোর্সে ফিরুন](https://simeononsecurity.com/effective-ai-course-start/)
 
 একই উদ্দেশ্যে একাধিক কথোপকথন হলে **একটি প্রজেক্ট তৈরি করুন**। স্থায়ী নির্দেশনা ও অনুমোদিত রেফারেন্স ফাইল এক জায়গায় রাখুন। প্রতিটি কথোপকথন একটি কাজে সীমাবদ্ধ রাখুন। এই পাঠে ব্যক্তিগত তথ্য ছাড়া অনুশীলনের জন্য একটি কাল্পনিক কমিউনিটি কর্মশালা ব্যবহার করা হয়েছে।
 
@@ -140,4 +140,4 @@ approved-schedule.md, সংশোধন ১
 
 **[AGENTS.md রিপোজিটরি প্রসঙ্গ](/articles/effective-ai-agents-md-context/)-এ এগিয়ে যান।** পরের পাঠে চ্যাট প্রজেক্ট থেকে স্থানীয় কোড রিপোজিটরিতে যাওয়া হবে।
 
-**কোর্স নেভিগেশন:** [আগের পাঠ: কর্মপ্রবাহের ভিত্তি](/articles/effective-ai-workflow-foundations/), [কোর্সের রূপরেখা](/effective-ai-course-start/)।
+**কোর্স নেভিগেশন:** [আগের পাঠ: কর্মপ্রবাহের ভিত্তি](/articles/effective-ai-workflow-foundations/), [কোর্সের রূপরেখা](https://simeononsecurity.com/effective-ai-course-start/)।

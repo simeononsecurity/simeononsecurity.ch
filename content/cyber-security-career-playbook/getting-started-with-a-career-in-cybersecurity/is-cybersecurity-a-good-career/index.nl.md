@@ -10,7 +10,7 @@ coverAlt: "Een professional in een superheldencape, staand voor een computersche
 coverCaption: "Een cyberbeveiligingsprofessional, de bewaker van digitale veiligheid, uitgerust met het schild van bescherming tegen cyberbedreigingen."
 ---
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## Is cyberbeveiliging een goede carrière? Alles wat je moet weten
 

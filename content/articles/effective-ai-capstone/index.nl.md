@@ -12,7 +12,7 @@ coverAlt: "Afgeronde softwaretaak uit de workshop met bronbestanden, testresulta
 coverCaption: ""
 ---
 
-[Terug naar de cursus Praktische AI-workflow](/effective-ai-course-start/)
+[Terug naar de cursus Praktische AI-workflow](https://simeononsecurity.com/effective-ai-course-start/)
 
 **Bouw een nieuw uitvoerformaat en bewijs hoe het werkt.** Eerder voegde je een statusfilter toe. Deze capstone begint met een nieuw lab en voegt een JSON-rapport toe dat een ander programma kan lezen. De nieuwe eis toetst of je je workflow naar een andere functie overdraagt.
 
@@ -271,6 +271,6 @@ if __name__ == "__main__":
 
 ## Volgende stappen
 
-**Bewaar je voltooide bewijsregistratie.** Ga voor geavanceerde teampublicatie en autoriteit tussen systemen verder met de [cursus Implementatie van AI-samenwerking](/ai-collaboration-course-start/).
+**Bewaar je voltooide bewijsregistratie.** Ga voor geavanceerde teampublicatie en autoriteit tussen systemen verder met de [cursus Implementatie van AI-samenwerking](https://simeononsecurity.com/ai-collaboration-course-start/).
 
-**Cursusnavigatie:** [Vorige verplichte les: begrensde rondes](/articles/effective-ai-bounded-agent-loops/), [Optioneel: evaluatie van gespecialiseerde agents](/articles/effective-ai-specialized-agent-evaluation/), [Cursusoverzicht](/effective-ai-course-start/).
+**Cursusnavigatie:** [Vorige verplichte les: begrensde rondes](/articles/effective-ai-bounded-agent-loops/), [Optioneel: evaluatie van gespecialiseerde agents](/articles/effective-ai-specialized-agent-evaluation/), [Cursusoverzicht](https://simeononsecurity.com/effective-ai-course-start/).

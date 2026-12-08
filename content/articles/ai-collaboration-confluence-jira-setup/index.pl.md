@@ -12,7 +12,7 @@ coverAlt: "Ilustracja przedstawiająca specjalistów przeglądających wspólną
 coverCaption: ""
 ---
 
-[Powrót do kursu współpracy AI](/ai-collaboration-course-start/)
+[Powrót do kursu współpracy AI](https://simeononsecurity.com/ai-collaboration-course-start/)
 
 **Administrator ustala obowiązujące zasady w miejscu pracy, zanim podłączy narzędzia czatu.** Właściciele produktu i operacji publikują wymagania oraz instrukcje w Confluence Cloud. Jira Cloud koordynuje realizację. GitHub odpowiada za implementację. Dedykowane środowiska testowe tworzysz po przygotowaniu podstaw, ponieważ błędne nadanie uprawnień ujawnia informacje niezależnie od działania modelu.
 

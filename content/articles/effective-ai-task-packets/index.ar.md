@@ -12,7 +12,7 @@ coverAlt: "إعادة صياغة طلب مبهم في حزمة مهام قصير
 coverCaption: ""
 ---
 
-[العودة إلى دورة سير العمل العملي للذكاء الاصطناعي](/effective-ai-course-start/)
+[العودة إلى دورة سير العمل العملي للذكاء الاصطناعي](https://simeononsecurity.com/effective-ai-course-start/)
 
 **تصف التعليمات الجيدة العمل وطريقة تقييمك للنتيجة.** زيادة الكلمات لا تعالج غياب النطاق. يحوّل هذا الدرس طلباً مبهماً إلى حزمة مهام لمختبر الدورة.
 
@@ -116,4 +116,4 @@ coverCaption: ""
 
 **تابع إلى [مهمتك الأولى مع وكيل برمجة](/articles/effective-ai-coding-agent-first-task/)**. استخدم الحزمة لتوجيه تعديل صغير في المختبر.
 
-**التنقل في الدورة:** [السابق: سياق المستودع](/articles/effective-ai-agents-md-context/)، [مخطط الدورة](/effective-ai-course-start/).
+**التنقل في الدورة:** [السابق: سياق المستودع](/articles/effective-ai-agents-md-context/)، [مخطط الدورة](https://simeononsecurity.com/effective-ai-course-start/).

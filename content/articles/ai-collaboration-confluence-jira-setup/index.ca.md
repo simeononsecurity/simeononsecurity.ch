@@ -12,7 +12,7 @@ coverAlt: "Il·lustració de professionals que revisen el treball compartit d’
 coverCaption: ""
 ---
 
-[Torneu al curs de col·laboració amb IA](/ai-collaboration-course-start/)
+[Torneu al curs de col·laboració amb IA](https://simeononsecurity.com/ai-collaboration-course-start/)
 
 **L’administrador defineix l’autoritat a la feina abans de connectar les eines de xat.** Els responsables de producte i d’operacions publiquen requisits i manuals a Confluence Cloud. Jira Cloud coordina el lliurament. GitHub gestiona la implementació. Creeu entorns de proves separats després de preparar els fonaments, perquè un permís incorrecte exposa informació independentment del comportament del model.
 

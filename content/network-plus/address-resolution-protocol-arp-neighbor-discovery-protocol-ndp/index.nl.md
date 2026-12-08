@@ -60,7 +60,7 @@ coverCaption: 'Ontgrendel de Kracht van ARP en NDP: Betrouwbare Netwerkcommunica
 lastmod: 2026-10-08
 ---
 
-#### [Klik hier om terug te keren naar de Network Plus cursuspagina](/network-plus-start)
+#### [Klik hier om terug te keren naar de Network Plus cursuspagina](https://simeononsecurity.com/network-plus-start)
 
 ## Inleiding
 

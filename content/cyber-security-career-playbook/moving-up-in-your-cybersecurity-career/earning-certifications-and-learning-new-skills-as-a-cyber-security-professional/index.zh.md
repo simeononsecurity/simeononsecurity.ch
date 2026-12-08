@@ -10,7 +10,7 @@ coverAlt: "一个用盾牌和剑战胜网络威胁的卡通人物。"
 coverCaption: "增强自身能力，战胜网络威胁！"
 ---
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 **学习新技能，获得网络安全专业认证**
 
@@ -26,7 +26,7 @@ coverCaption: "增强自身能力，战胜网络威胁！"
 
 要了解有关学习资源和培训平台的更多信息，请参阅以下文章：
 
-- [Cybersecurity Training: Online Programs and Video Courses for Skill Development](/cyber-security-career-playbook/getting-started-with-a-career-in-cybersecurity/cybersecurity-training-online-programs-video-courses-and-books/)
+- [Cybersecurity Training: Online Programs and Video Courses for Skill Development](https://simeononsecurity.com/cyber-security-career-playbook/getting-started-with-a-career-in-cybersecurity/cybersecurity-training-online-programs-video-courses-and-books/)
 - [SimeonOnSecurity's Recommended Books](/recommendations/books)
 - [SimeonOnSecurity's Recommended Learning Resources](/recommendations/learning_resources)
 ##热门网络安全认证：

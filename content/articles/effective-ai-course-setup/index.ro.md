@@ -12,7 +12,7 @@ coverAlt: "Spațiu de practică pentru începători cu simboluri de terminal, Py
 coverCaption: ""
 ---
 
-[Înapoi la cursul practic despre fluxuri de lucru AI](/effective-ai-course-start/)
+[Înapoi la cursul practic despre fluxuri de lucru AI](https://simeononsecurity.com/effective-ai-course-start/)
 
 **Pregătiți un spațiu sigur de practică înainte să folosiți un agent.** Lecțiile 1 și 2 funcționează în browser fără acest laborator. Reveniți aici înainte de lecția 3 dacă doriți cursul complet. Lecțiile practice de programare folosesc Git, Python 3.10 sau o versiune mai nouă și un agent de programare. Traseul de studiu înlocuiește acțiunile indisponibile ale agentului cu activități manuale marcate.
 
@@ -146,4 +146,4 @@ git status --short
 
 **Continuați cu [fluxul de lucru AI de încredere](/articles/effective-ai-workflow-foundations/)**. Primul exercițiu folosește același atelier sintetic înainte ca vreun instrument să primească fișiere reale.
 
-**Navigarea cursului:** [Structura cursului](/effective-ai-course-start/).
+**Navigarea cursului:** [Structura cursului](https://simeononsecurity.com/effective-ai-course-start/).

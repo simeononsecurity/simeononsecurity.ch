@@ -10,7 +10,7 @@ coverAlt: "Dessin humoristique représentant une personne travaillant sur un ord
 coverCaption: "Débloquez votre avenir grâce aux emplois à distance dans le domaine de la cybersécurité"
 ---
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## Emplois à distance en cybersécurité : Comment trouver et obtenir les meilleurs
 

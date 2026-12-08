@@ -12,7 +12,7 @@ coverCaption: "Sorvegliare la fortezza digitale: Rafforzare le difese di sicurez
 
 **Formazione sulla consapevolezza della sicurezza informatica dell'esercito: Cosa è necessario sapere**
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## Introduzione:
 

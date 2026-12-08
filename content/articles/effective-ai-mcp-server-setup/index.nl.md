@@ -12,7 +12,7 @@ coverAlt: "Een AI-client is verbonden met een documentatieserver met alleen-leze
 coverCaption: ""
 ---
 
-[Terug naar de cursus Praktische AI-werkstroom](/effective-ai-course-start/)
+[Terug naar de cursus Praktische AI-werkstroom](https://simeononsecurity.com/effective-ai-course-start/)
 
 **Gebruik een MCP-server wanneer een taak een herbruikbare tool of actuele informatie buiten het project nodig heeft.** Model Context Protocol, of MCP, beschrijft hoe een client en server informatie over tools, bronnen en prompts uitwisselen. Een serververmelding bewijst niet dat de tool werkt. Deze les test één documentatieverbinding met alleen-lezenrechten.
 
@@ -112,4 +112,4 @@ codex mcp list
 
 **Ga verder met [AI-uitvoer controleren](/articles/effective-ai-output-verification/).** Lees voor bredere uitbreidingen de [sitegids voor Claude Code-plug-ins en MCP-tools](/articles/claude-code-plugins-skills-mcp-tools/).
 
-**Cursusnavigatie:** [Vorige: Contextbeheer](/articles/effective-ai-context-window-management/), [Cursusoverzicht](/effective-ai-course-start/).
+**Cursusnavigatie:** [Vorige: Contextbeheer](/articles/effective-ai-context-window-management/), [Cursusoverzicht](https://simeononsecurity.com/effective-ai-course-start/).

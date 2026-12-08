@@ -12,7 +12,7 @@ coverAlt: "Illustration de professionnels examinant le travail partagé d'un pro
 coverCaption: ""
 ---
 
-[Retour au cours de collaboration avec l'IA](/ai-collaboration-course-start/)
+[Retour au cours de collaboration avec l'IA](https://simeononsecurity.com/ai-collaboration-course-start/)
 
 **Ajoutez la récupération après le bon fonctionnement des contrôles de publication.** Commencez par MAP-01 et les identifiants exacts des sources, puis utilisez la recherche native pour les enregistrements inconnus. La génération augmentée par récupération, ou RAG, reste une couche de découverte facultative. Le propriétaire de la source détermine l'autorité, et l'éditeur vérifie les sources en direct avant toute écriture à conséquences. Cette leçon s'applique aux deux parcours de laboratoire.
 

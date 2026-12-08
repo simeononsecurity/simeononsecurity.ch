@@ -10,7 +10,7 @@ coverAlt: "Eine Cartoon-Illustration einer Person, die an einem Laptop arbeitet,
 coverCaption: "Erschließen Sie sich Ihre Zukunft mit Remote-Jobs im Bereich Cybersicherheit"
 ---
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## Cybersecurity-Jobs aus der Ferne: Wie man die besten findet und bekommt
 

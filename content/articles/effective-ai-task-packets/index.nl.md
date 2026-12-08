@@ -12,7 +12,7 @@ coverAlt: "Een vaag verzoek herschreven als een kort taakpakket met bron, bereik
 coverCaption: ""
 ---
 
-[Terug naar de cursus Praktische AI-werkprocessen](/effective-ai-course-start/)
+[Terug naar de cursus Praktische AI-werkprocessen](https://simeononsecurity.com/effective-ai-course-start/)
 
 **Een goede prompt beschrijft het werk en hoe je het resultaat beoordeelt.** Meer woorden lossen een ontbrekend bereik niet op. Deze les zet een vaag verzoek om in een taakpakket voor het cursuslab.
 
@@ -116,4 +116,4 @@ Rapport: gewijzigde bestanden, opdrachten, waargenomen uitvoer en openstaande pu
 
 **Ga verder met [Je eerste taak met een programmeeragent](/articles/effective-ai-coding-agent-first-task/)**. Gebruik het pakket voor een kleine labwijziging.
 
-**Cursusnavigatie:** [Vorige: Repositorycontext](/articles/effective-ai-agents-md-context/), [Cursusoverzicht](/effective-ai-course-start/).
+**Cursusnavigatie:** [Vorige: Repositorycontext](/articles/effective-ai-agents-md-context/), [Cursusoverzicht](https://simeononsecurity.com/effective-ai-course-start/).

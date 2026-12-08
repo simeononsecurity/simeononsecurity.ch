@@ -11,7 +11,7 @@ cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.w
 coverAlt: "Ilustración de profesionales que revisan juntos el trabajo de un proyecto en un espacio de ciberseguridad"
 coverCaption: ""
 ---
-[Volver al curso de colaboración de IA](/ai-collaboration-course-start/)
+[Volver al curso de colaboración de IA](https://simeononsecurity.com/ai-collaboration-course-start/)
 
 **Comprueba si hay deriva antes de las tareas y después de una publicación interrumpida.** Compara las versiones de las fuentes, las de los adaptadores y el estado de entrega en el repositorio o en el entorno aislado de trabajo. Hazlo después de completar una línea de trabajo. Así evitas que los resúmenes antiguos se conviertan en autoridad vigente y conservas un historial de recuperación verificable.
 

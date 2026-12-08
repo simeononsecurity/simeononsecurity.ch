@@ -583,5 +583,5 @@ RTX 2000E Ada ਸਿਸਟਮਾਂ ਉੱਤੇ ਟੈਸਟ ਕੀਤੇ ਲ�
 - [Hermes Agent ਪ੍ਰਦਾਤਾ ਸੈੱਟਅਪ ਅਤੇ ਸੰਦਰਭ ਲੋੜਾਂ](https://github.com/NousResearch/hermes-agent/blob/main/website/docs/integrations/providers.md)
 - [NVIDIA GeForce RTX 3060 Ti ਦੀਆਂ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ](https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3060-3060ti/)
 - [NVIDIA GeForce RTX 5060 Ti ਦੀਆਂ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5060-family/)
-- [Hermes Agent ਜਾਣ-ਪਛਾਣ](/hermes-local-ai-broker-course/01-hermes-agent-overview/)
-- [ਲੋਕਲ ਮਾਡਲ ਬੈਕਐਂਡ ਚੁਣਨਾ](/hermes-local-ai-broker-course/02-choose-a-backend/)
+- [Hermes Agent ਜਾਣ-ਪਛਾਣ](https://simeononsecurity.com/hermes-local-ai-broker-course/01-hermes-agent-overview/)
+- [ਲੋਕਲ ਮਾਡਲ ਬੈਕਐਂਡ ਚੁਣਨਾ](https://simeononsecurity.com/hermes-local-ai-broker-course/02-choose-a-backend/)

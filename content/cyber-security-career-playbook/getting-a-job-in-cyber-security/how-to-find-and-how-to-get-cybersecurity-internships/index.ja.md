@@ -10,7 +10,7 @@ coverAlt: "スーパーヒーローのマントを着て、ロックマークの
 coverCaption: "貴重なインターンシップで、サイバーセキュリティの未来を切り開く！"
 ---
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## サイバーセキュリティのインターンシップ：どこで見つけるか、どうやって手に入れるか
 

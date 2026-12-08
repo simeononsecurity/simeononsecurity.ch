@@ -100,4 +100,4 @@ Questi resoconti descrivono carte individuali. Non stabiliscono una disposizione
 
 Se ti serve una carta di pagamento per una custodia del telefono, inizia con una carta senza contactless approvata dall'emittente o con una custodia separata. Se modifichi una carta di riserva, prova ogni metodo di pagamento rimasto prima di portarla come unica carta di riserva.
 
-Per altri dettagli sulle carte di pagamento, leggi la [guida alle carte virtuali Privacy.com](/articles/privacy-com-virtual-debit-cards-security-privacy/) e usa il [decodificatore della banda magnetica](/magnetic-stripe-decoder/) per studiare i dati memorizzati sulle Tracce 1 e 2.
+Per altri dettagli sulle carte di pagamento, leggi la [guida alle carte virtuali Privacy.com](/articles/privacy-com-virtual-debit-cards-security-privacy/) e usa il [decodificatore della banda magnetica](https://simeononsecurity.com/magnetic-stripe-decoder/) per studiare i dati memorizzati sulle Tracce 1 e 2.

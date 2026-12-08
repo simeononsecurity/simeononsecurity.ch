@@ -12,7 +12,7 @@ coverCaption: ""
 
 Suporturile detașabile, cum ar fi hard disk-urile, unitățile SSD (Solid State Drive), unitățile flash USB, CD-urile, DVD-urile și discurile Blu-ray, fac parte integrantă din lumea digitală de astăzi. Aceste dispozitive sunt utilizate pe scară largă pentru stocarea și transferul de date sensibile și este esențial să ne asigurăm că informațiile conținute în ele nu sunt scurse sau accesate de persoane neautorizate. În acest articol, vom discuta despre modalitățile aprobate de NIST de igienizare a tuturor tipurilor de suporturi detașabile.
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## De ce să igienizați mediile amovibile?
 

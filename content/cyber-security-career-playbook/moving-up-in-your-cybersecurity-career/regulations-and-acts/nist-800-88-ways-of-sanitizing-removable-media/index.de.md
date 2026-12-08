@@ -12,7 +12,7 @@ coverCaption: ""
 
 Wechseldatenträger wie Festplatten, Solid-State-Laufwerke (SSD), USB-Flash-Laufwerke, CDs, DVDs und Blu-ray-Disks sind ein wesentlicher Bestandteil der heutigen digitalen Welt. Diese Geräte werden häufig zum Speichern und Übertragen sensibler Daten verwendet, und es muss unbedingt sichergestellt werden, dass die auf ihnen enthaltenen Informationen nicht nach außen dringen oder von Unbefugten eingesehen werden können. In diesem Artikel werden wir die NIST-geprüften Methoden zur Säuberung aller Arten von Wechseldatenträgern besprechen.
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## Warum werden Wechselmedien desinfiziert?
 

@@ -143,4 +143,4 @@ Um minidatacenter implantável em campo é um sistema, não uma compra isolada. 
 - [Parte três: conectividade e segurança de dados para nós de borda](/articles/field-deployable-connectivity-and-data-security-for-edge-nodes/)
 - [Parte quatro: dicas de TI em campo além do minidatacenter](/articles/field-it-tidbits-beyond-the-mini-datacenter/) (esta página)
 
-Se a próxima etapa for montar um firewall móvel pfSense, nosso [build econômico de 10g pfSense com o HP t740](/guides/budget-friendly-10g-pfsense-build-hp-t740/) é um ponto de partida concreto e testado. Para escolher hardware geral de homelab que também serve para uma bancada ou kit de campo, consulte [O melhor hardware de homelab](/articles/ultimate-tech-homelab-guide/).
+Se a próxima etapa for montar um firewall móvel pfSense, nosso [build econômico de 10g pfSense com o HP t740](https://simeononsecurity.com/guides/budget-friendly-10g-pfsense-build-hp-t740/) é um ponto de partida concreto e testado. Para escolher hardware geral de homelab que também serve para uma bancada ou kit de campo, consulte [O melhor hardware de homelab](/articles/ultimate-tech-homelab-guide/).

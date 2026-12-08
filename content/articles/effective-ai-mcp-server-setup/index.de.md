@@ -12,7 +12,7 @@ coverAlt: "Ein KI-Client ist mit einem schreibgeschützten Dokumentationsserver 
 coverCaption: ""
 ---
 
-[Zurück zum Kurs Praktischer KI-Workflow](/effective-ai-course-start/)
+[Zurück zum Kurs Praktischer KI-Workflow](https://simeononsecurity.com/effective-ai-course-start/)
 
 **Verwenden Sie einen MCP-Server, wenn eine Aufgabe ein wiederverwendbares Werkzeug oder aktuelle Informationen außerhalb des Projekts benötigt.** Das Model Context Protocol, kurz MCP, legt fest, wie Client und Server Informationen über Werkzeuge, Ressourcen und Prompts austauschen. Ein Servereintrag beweist nicht, dass das Werkzeug funktioniert. Diese Lektion prüft eine schreibgeschützte Dokumentationsverbindung.
 
@@ -112,4 +112,4 @@ codex mcp list
 
 **Fahren Sie mit [KI-Ausgaben prüfen](/articles/effective-ai-output-verification/) fort.** Weitere Erweiterungen beschreibt der [Leitfaden der Website zu Claude-Code-Plugins und MCP-Werkzeugen](/articles/claude-code-plugins-skills-mcp-tools/).
 
-**Kursnavigation:** [Zurück: Kontextverwaltung](/articles/effective-ai-context-window-management/), [Kursübersicht](/effective-ai-course-start/).
+**Kursnavigation:** [Zurück: Kontextverwaltung](/articles/effective-ai-context-window-management/), [Kursübersicht](https://simeononsecurity.com/effective-ai-course-start/).

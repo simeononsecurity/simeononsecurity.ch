@@ -328,7 +328,7 @@ Trei afirmații, în ordinea certitudinii:
 2. **Consultă avizul oficial și recomandările de atenuare Copy Fail:** **[CERT/CC VU#260001](https://www.kb.cert.org/vuls/id/260001/)**
 3. **Citește analiza tehnică Dirty Frag** pentru a înțelege înlănțuirea și eșecul atenuării prin `algif_aead`: **[Analiza tehnică Dirty Frag](https://github.com/V4bel/dirtyfrag)**
 4. **Vezi regulile și recompensele kvmCTF** pentru a înțelege suprafața de atac a hypervisorului: **[Prezentare kvmCTF](https://google.github.io/security-research/kvmctf/rules.html)**
-5. **Evaluează aceste CVE în mediul tău** cu instrumentul nostru în browser: **[Calculator CVSS v3.1](/cvss-calculator/)**
+5. **Evaluează aceste CVE în mediul tău** cu instrumentul nostru în browser: **[Calculator CVSS v3.1](https://simeononsecurity.com/cvss-calculator/)**
 6. **Consolidează ce rulezi acum:** **[Cum să securizezi mediul Docker și Kubernetes](/articles/how-to-secure-your-docker-and-kubernetes-environment/)**
 7. **Înțelege în detaliu compromisurile de izolare:** **[Docker vs. mașini virtuale 2026](/articles/docker-vs-vms/)**
 8. **Redu privilegiile acolo unde nu poți adăuga o frontieră:** **[Controlul accesului cu privilegii minime în Linux](/articles/mastering-least-privilege-access-control-linux/)**

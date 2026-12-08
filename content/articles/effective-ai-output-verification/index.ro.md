@@ -12,7 +12,7 @@ coverAlt: "O fișă de revizuire compară o afirmație IA cu un fișier sursă, 
 coverCaption: ""
 ---
 
-[Înapoi la cursul Flux de lucru practic cu IA](/effective-ai-course-start/)
+[Înapoi la cursul Flux de lucru practic cu IA](https://simeononsecurity.com/effective-ai-course-start/)
 
 **Acceptă un rezultat IA numai după ce verifici dovezile potrivite pentru sarcină.** O explicație bine formulată, un instrument configurat și un indicator verde al testelor răspund la întrebări diferite. Această lecție creează o singură înregistrare de verificare pentru laboratorul atelierului.
 
@@ -125,4 +125,4 @@ total = cost de intrare + cost de ieșire + costuri separate ale instrumentelor
 
 **Continuă cu [Delegarea agenților](/articles/effective-ai-agent-delegation/)**. Pentru detalii despre costuri și confidențialitate, citește despre [rutarea furnizorilor](/articles/openrouter-provider-routing-quality-cost/) și [limita de confidențialitate a IA locale](/articles/local-ai-privacy-boundary/).
 
-**Navigarea cursului:** [Anterior: Configurarea MCP](/articles/effective-ai-mcp-server-setup/), [Structura cursului](/effective-ai-course-start/).
+**Navigarea cursului:** [Anterior: Configurarea MCP](/articles/effective-ai-mcp-server-setup/), [Structura cursului](https://simeononsecurity.com/effective-ai-course-start/).

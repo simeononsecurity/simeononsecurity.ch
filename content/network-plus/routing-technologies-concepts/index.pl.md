@@ -11,7 +11,7 @@ coverAlt: "Ilustracja połączonych urządzeń sieciowych z danymi przepływają
 coverCaption: "Nawigacja po cyfrowej autostradzie: Optymalizacja routingu sieci w celu uzyskania najwyższej wydajności"
 ---
 
-#### [Click Here to Return To the Network Plus Course Page](/network-plus-start)
+#### [Click Here to Return To the Network Plus Course Page](https://simeononsecurity.com/network-plus-start)
 
 ## Wprowadzenie
 

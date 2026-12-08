@@ -12,7 +12,7 @@ coverCaption: "Symbolische Darstellung der wichtigen Verbindung zwischen Program
 
 **Welche sind die wichtigsten Programmiersprachen für die Cybersicherheit?**
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## Einleitung:
 --------------

@@ -12,7 +12,7 @@ coverAlt: "Een beoordelingsformulier vergelijkt een AI-bewering met een bronbest
 coverCaption: ""
 ---
 
-[Terug naar de cursus Praktische AI-workflow](/effective-ai-course-start/)
+[Terug naar de cursus Praktische AI-workflow](https://simeononsecurity.com/effective-ai-course-start/)
 
 **Accepteer een AI-resultaat pas nadat je het passende bewijs voor de taak hebt gecontroleerd.** Een verzorgde uitleg, een geconfigureerde tool en een groen testbericht beantwoorden verschillende vragen. Deze les maakt één beoordelingsrecord voor het workshoplab.
 
@@ -125,4 +125,4 @@ totaal = invoerkosten + uitvoerkosten + afzonderlijke toolkosten
 
 **Ga verder met [Agentdelegatie](/articles/effective-ai-agent-delegation/)**. Lees voor details over kosten en privacy [aanbiederrouting](/articles/openrouter-provider-routing-quality-cost/) en [de privacygrens van lokale AI](/articles/local-ai-privacy-boundary/).
 
-**Cursusnavigatie:** [Vorige: MCP instellen](/articles/effective-ai-mcp-server-setup/), [Cursusoverzicht](/effective-ai-course-start/).
+**Cursusnavigatie:** [Vorige: MCP instellen](/articles/effective-ai-mcp-server-setup/), [Cursusoverzicht](https://simeononsecurity.com/effective-ai-course-start/).

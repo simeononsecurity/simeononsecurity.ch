@@ -12,7 +12,7 @@ coverAlt: "O cerere vagă rescrisă ca pachet scurt de sarcini cu sursă, domeni
 coverCaption: ""
 ---
 
-[Înapoi la cursul practic despre fluxurile de lucru AI](/effective-ai-course-start/)
+[Înapoi la cursul practic despre fluxurile de lucru AI](https://simeononsecurity.com/effective-ai-course-start/)
 
 **O instrucțiune bună descrie munca și modul în care îi vei evalua rezultatul.** Mai multe cuvinte nu rezolvă lipsa unui domeniu clar. Această lecție transformă o cerere vagă într-un pachet de sarcini pentru laboratorul cursului.
 
@@ -116,4 +116,4 @@ Raport: fișiere modificate, comenzi, rezultate observate și probleme nerezolva
 
 **Continuă cu [Prima ta sarcină cu un agent de programare](/articles/effective-ai-coding-agent-first-task/)**. Folosește pachetul pentru a ghida o mică modificare în laborator.
 
-**Navigarea cursului:** [Anterior: Contextul depozitului](/articles/effective-ai-agents-md-context/), [Structura cursului](/effective-ai-course-start/).
+**Navigarea cursului:** [Anterior: Contextul depozitului](/articles/effective-ai-agents-md-context/), [Structura cursului](https://simeononsecurity.com/effective-ai-course-start/).

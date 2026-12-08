@@ -12,7 +12,7 @@ coverCaption: ""
 
 **国防部（DoD）5220.22-M 规范**是一项数据清除标准，概述了从数字存储介质中安全清除数据的过程。它旨在确保敏感信息不会被未经授权的个人恢复。该规范涵盖各种数字存储介质，包括**硬盘驱动器、固态驱动器以及 USB 驱动器和软盘等可移动介质**。
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## 什么是国防部 5220.22-M 规范？
 

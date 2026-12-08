@@ -12,7 +12,7 @@ coverAlt: "Une note de transmission concise près de fichiers de projet sélecti
 coverCaption: ""
 ---
 
-[Retour au cours pratique de flux de travail avec l’IA](/effective-ai-course-start/)
+[Retour au cours pratique de flux de travail avec l’IA](https://simeononsecurity.com/effective-ai-course-start/)
 
 **La fenêtre de contexte contient le texte et les autres éléments qu’un modèle traite pendant le tour en cours.** Les instructions, définitions d’outils, extraits de fichiers, sorties d’outils et historique de conversation occupent de l’espace. Cette leçon montre comment garder la prochaine tâche ciblée et transmettre un état fiable.
 
@@ -111,4 +111,4 @@ Si la passation contredit une source actuelle, signale le conflit.
 
 **Poursuivez avec [Configurer un serveur MCP](/articles/effective-ai-mcp-server-setup/)**. Vous ajouterez un outil externe en lecture seule et limiterez sa sortie.
 
-**Navigation du cours :** [Précédent : première tâche de programmation](/articles/effective-ai-coding-agent-first-task/), [Plan du cours](/effective-ai-course-start/).
+**Navigation du cours :** [Précédent : première tâche de programmation](/articles/effective-ai-coding-agent-first-task/), [Plan du cours](https://simeononsecurity.com/effective-ai-course-start/).

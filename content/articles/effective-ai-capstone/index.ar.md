@@ -12,7 +12,7 @@ coverAlt: "مهمة برمجية مكتملة في ورشة عمل، مع ملف
 coverCaption: ""
 ---
 
-[العودة إلى دورة سير عمل الذكاء الاصطناعي العملي](/effective-ai-course-start/)
+[العودة إلى دورة سير عمل الذكاء الاصطناعي العملي](https://simeononsecurity.com/effective-ai-course-start/)
 
 **أنشئ تنسيق إخراج جديدًا وأثبت سلوكه.** أضفت سابقًا عامل تصفية للحالة. يبدأ هذا المشروع الختامي بمختبر جديد ويضيف تقرير JSON ليقرأه برنامج آخر. يختبر المتطلب الجديد قدرتك على نقل سير عملك إلى ميزة مختلفة.
 
@@ -271,6 +271,6 @@ if __name__ == "__main__":
 
 ## الخطوات التالية
 
-**احفظ سجل الأدلة المكتمل.** للانتقال إلى النشر المتقدم للفريق والصلاحيات بين الأنظمة، تابع [دورة تنفيذ التعاون بالذكاء الاصطناعي](/ai-collaboration-course-start/).
+**احفظ سجل الأدلة المكتمل.** للانتقال إلى النشر المتقدم للفريق والصلاحيات بين الأنظمة، تابع [دورة تنفيذ التعاون بالذكاء الاصطناعي](https://simeononsecurity.com/ai-collaboration-course-start/).
 
-**التنقل في الدورة:** [السابق المطلوب: الحلقات المحدودة](/articles/effective-ai-bounded-agent-loops/)، [اختياري: تقييم الوكلاء المتخصصين](/articles/effective-ai-specialized-agent-evaluation/)، [مخطط الدورة](/effective-ai-course-start/).
+**التنقل في الدورة:** [السابق المطلوب: الحلقات المحدودة](/articles/effective-ai-bounded-agent-loops/)، [اختياري: تقييم الوكلاء المتخصصين](/articles/effective-ai-specialized-agent-evaluation/)، [مخطط الدورة](https://simeononsecurity.com/effective-ai-course-start/).

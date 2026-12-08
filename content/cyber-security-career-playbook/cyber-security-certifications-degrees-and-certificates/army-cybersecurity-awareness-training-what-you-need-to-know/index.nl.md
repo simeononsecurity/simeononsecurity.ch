@@ -12,7 +12,7 @@ coverCaption: "De digitale vesting bewaken: De verdediging van de cyberveilighei
 
 **De Cybersecuritybewustzijnstraining van het leger: Wat u moet weten**
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## Introductie:
 

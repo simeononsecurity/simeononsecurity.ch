@@ -10,7 +10,7 @@ coverAlt: "サイバーセキュリティを表す盾を持ったスーパーヒ
 coverCaption: "サイバーセキュリティの資格で力をつけ、スーパーヒーローの可能性を解き放ちましょう！"
 ---
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## パフォーマンス・ベースド・クエスチョン（PBQ）とサイバーセキュリティ資格の台頭
 

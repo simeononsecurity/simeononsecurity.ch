@@ -12,7 +12,7 @@ coverCaption: "超越障碍：驾驭不断变化的劳动力框架。"
 
 **驾驭不断变化的劳动力框架：对网络安全专业人员的影响**
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## 简介
 

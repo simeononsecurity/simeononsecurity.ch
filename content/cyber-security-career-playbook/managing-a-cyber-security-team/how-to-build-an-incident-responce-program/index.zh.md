@@ -11,7 +11,7 @@ coverAlt: "保护网络免受网络威胁的防护罩动画插图。"
 coverCaption: "防御和保护：建立网络安全事件响应计划》。"
 ---
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## 如何制定事件响应计划
 

@@ -12,7 +12,7 @@ coverAlt: "ورقة مراجعة تقارن ادعاءً من الذكاء ال�
 coverCaption: ""
 ---
 
-[العودة إلى دورة سير العمل العملي للذكاء الاصطناعي](/effective-ai-course-start/)
+[العودة إلى دورة سير العمل العملي للذكاء الاصطناعي](https://simeononsecurity.com/effective-ai-course-start/)
 
 **لا تقبل نتيجة الذكاء الاصطناعي إلا بعد فحص الأدلة المناسبة للمهمة.** يجيب الشرح المصقول والأداة المهيأة وشريط الاختبارات الأخضر عن أسئلة مختلفة. ينشئ هذا الدرس سجل مراجعة واحدًا لمختبر الورشة.
 
@@ -125,4 +125,4 @@ python3 task_report.py tasks.json --status invalid
 
 **تابع إلى [تفويض الوكلاء](/articles/effective-ai-agent-delegation/)**. لمزيد من تفاصيل التكلفة والخصوصية، اقرأ عن [توجيه المزوّد](/articles/openrouter-provider-routing-quality-cost/) و[حدود خصوصية الذكاء الاصطناعي المحلي](/articles/local-ai-privacy-boundary/).
 
-**التنقل في الدورة:** [السابق: إعداد MCP](/articles/effective-ai-mcp-server-setup/)، [مخطط الدورة](/effective-ai-course-start/).
+**التنقل في الدورة:** [السابق: إعداد MCP](/articles/effective-ai-mcp-server-setup/)، [مخطط الدورة](https://simeononsecurity.com/effective-ai-course-start/).

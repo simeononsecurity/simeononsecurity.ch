@@ -12,7 +12,7 @@ coverAlt: "Illustration de professionnels examinant un projet partagé dans un e
 coverCaption: ""
 ---
 
-[Retour au cours de collaboration IA](/ai-collaboration-course-start/)
+[Retour au cours de collaboration IA](https://simeononsecurity.com/ai-collaboration-course-start/)
 
 **Livrez PROP-042 deux fois**, avec GitHub-first puis avec GitHub et Confluence/Jira. Vous contribuez, des responsables distincts révisent, et des éditeurs autorisés appliquent la modification. Utilisez des bacs à sable synthétiques isolés après les leçons précédentes. Le projet final teste toute la procédure, y compris le rejet, la récupération et la passation indépendante, plutôt que la qualité de la prose de l'assistant.
 
@@ -25,7 +25,7 @@ coverCaption: ""
 
 ## Avant de commencer
 
-**Prérequis :** [modules du cours](/ai-collaboration-course-start/) précédents, accès approuvé au bac à sable et réviseurs distincts. **Temps de planification :** huit à douze heures sur plusieurs sessions, plus une revue indépendante. Le temps réel dépend de la configuration des comptes et des réparations. **Difficulté :** avancée.
+**Prérequis :** [modules du cours](https://simeononsecurity.com/ai-collaboration-course-start/) précédents, accès approuvé au bac à sable et réviseurs distincts. **Temps de planification :** huit à douze heures sur plusieurs sessions, plus une revue indépendante. Le temps réel dépend de la configuration des comptes et des réparations. **Difficulté :** avancée.
 
 **Artefacts requis :** charte, carte, politique, adaptateurs, référence, manifeste, proposition corrigée, revues des responsables, registre, dossier de récupération et passation. Des permissions dépendantes du plan manquantes bloquent la fin au lieu de devenir des validations supposées.
 
@@ -296,4 +296,4 @@ Date de revue : fixée par les responsables du pilote
 
 ## Étapes suivantes
 
-**Retournez au [hub du cours](/ai-collaboration-course-start/)** pour revoir les contrôles manquants. Comparez votre implémentation avec [l'article sur le framework](/articles/one-source-many-tools-ai-collaboration-framework/) avant de choisir un autre pilote.
+**Retournez au [hub du cours](https://simeononsecurity.com/ai-collaboration-course-start/)** pour revoir les contrôles manquants. Comparez votre implémentation avec [l'article sur le framework](/articles/one-source-many-tools-ai-collaboration-framework/) avant de choisir un autre pilote.

@@ -12,7 +12,7 @@ coverAlt: "Een coderepository met aparte terminal- en desktopweergaven van de ag
 coverCaption: ""
 ---
 
-[Terug naar de cursus Praktische AI-workflow](/effective-ai-course-start/)
+[Terug naar de cursus Praktische AI-workflow](https://simeononsecurity.com/effective-ai-course-start/)
 
 **Een codeeragent leest bestanden, stelt wijzigingen voor en voert tools uit in een werkruimte.** In deze les voer je een kleine repositorytaak uit. Kies Codex in de ChatGPT-desktopapp of CLI, Claude Code CLI of OpenCode TUI. Beoordeel daarna een wijziging voordat je die accepteert.
 
@@ -255,4 +255,4 @@ if __name__ == "__main__":
 
 **Ga verder met [Contextvensters en overdrachten](/articles/effective-ai-context-window-management/)**. Je bewaart een nuttig verslag voor een nieuwe sessie.
 
-**Cursusnavigatie:** [Vorige: Taakpakketten](/articles/effective-ai-task-packets/), [Cursusoverzicht](/effective-ai-course-start/).
+**Cursusnavigatie:** [Vorige: Taakpakketten](/articles/effective-ai-task-packets/), [Cursusoverzicht](https://simeononsecurity.com/effective-ai-course-start/).

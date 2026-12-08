@@ -326,7 +326,7 @@ Drei Aussagen, nach Sicherheit geordnet:
 2. **Prüfe den maßgeblichen Hinweis und die Abwehrmaßnahmen** für die Copy-Fail-Familie: **[CERT/CC VU#260001](https://www.kb.cert.org/vuls/id/260001/)**
 3. **Lies den technischen Dirty-Frag-Bericht**, um die Verkettung und das Versagen der `algif_aead`-Maßnahme zu verstehen: **[Technischer Bericht zu Dirty Frag](https://github.com/V4bel/dirtyfrag)**
 4. **Prüfe die Regeln und Prämienstufen von kvmCTF**, um die Größe der Hypervisor-Angriffsfläche zu verstehen: **[kvmCTF-Übersicht](https://google.github.io/security-research/kvmctf/rules.html)**
-5. **Bewerte diese CVEs in deiner Umgebung** mit unserem clientseitigen Werkzeug: **[CVSS-v3.1-Rechner](/cvss-calculator/)**
+5. **Bewerte diese CVEs in deiner Umgebung** mit unserem clientseitigen Werkzeug: **[CVSS-v3.1-Rechner](https://simeononsecurity.com/cvss-calculator/)**
 6. **Härtung deiner aktuellen Umgebung**: **[So sicherst du deine Docker- und Kubernetes-Umgebung ab](/articles/how-to-secure-your-docker-and-kubernetes-environment/)**
 7. **Verstehe den Isolation-Kompromiss genauer**: **[Docker im Vergleich zu virtuellen Maschinen 2026](/articles/docker-vs-vms/)**
 8. **Reduziere Berechtigungen, wenn du keine zusätzliche Grenze einziehen kannst**: **[Least-Privilege-Zugriffssteuerung unter Linux meistern](/articles/mastering-least-privilege-access-control-linux/)**

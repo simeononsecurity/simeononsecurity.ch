@@ -12,7 +12,7 @@ coverAlt: "Illustration de professionnels examinant un projet partagé dans un e
 coverCaption: ""
 ---
 
-[Retour au cours de collaboration IA](/ai-collaboration-course-start/)
+[Retour au cours de collaboration IA](https://simeononsecurity.com/ai-collaboration-course-start/)
 
 **Le mainteneur construit la limite de publication centrée sur GitHub** après l'approbation de la charte. Les exigences, la configuration, la politique et les runbooks vivent dans un dépôt jetable. Les contributeurs proposent leur travail par des Issues et des pull requests. Vous définissez où se trouvent les faits approuvés et bloquez les changements non révisés avant de connecter des agents.
 

@@ -196,4 +196,4 @@ Intune में **Endpoint security > Defender for Endpoint** (एंडपॉ�
 
 दूसरा workload जोड़ने से पहले **एक दर्ज जाँच पूरी करें**। फिर स्पष्ट परीक्षण शर्त के साथ सर्वर, पहचान अभ्यास या detection नियम जोड़ें। लिखें कि नया घटक क्या सिखाता है और कितना खर्च करता है।
 
-इन्फ्रास्ट्रक्चर अभ्यास के लिए [आईटी गृह प्रयोगशाला मार्गदर्शिका](/it-career-playbook/getting-started-in-it/building-an-it-home-lab/) और अपना काम प्रस्तुत करने के लिए [IT resume मार्गदर्शिका](/it-career-playbook/getting-a-job-in-it/it-resume-writing-tips/) देखें। अगला प्रोजेक्ट इतना छोटा रखें कि सेटअप, सबूत और सफ़ाई समझा सकें।
+इन्फ्रास्ट्रक्चर अभ्यास के लिए [आईटी गृह प्रयोगशाला मार्गदर्शिका](https://simeononsecurity.com/it-career-playbook/getting-started-in-it/building-an-it-home-lab/) और अपना काम प्रस्तुत करने के लिए [IT resume मार्गदर्शिका](https://simeononsecurity.com/it-career-playbook/getting-a-job-in-it/it-resume-writing-tips/) देखें। अगला प्रोजेक्ट इतना छोटा रखें कि सेटअप, सबूत और सफ़ाई समझा सकें।

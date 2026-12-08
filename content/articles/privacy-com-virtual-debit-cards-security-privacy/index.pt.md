@@ -80,7 +80,7 @@ A maioria das coberturas trata os cartões virtuais como uma ferramenta geral de
 
 **O CVV é o que prova que alguém segurou o cartão fisicamente** quando ele foi emitido. Ele não é armazenado na tarja magnética, que é exatamente por isso que um dispositivo de clonagem que copia a tarja nunca o obtém.
 
-*Inspecione tudo isso você mesmo com o **[Decodificador e Codificador de Tarja Magnética](/magnetic-stripe-decoder/)**, que analisa a Pista 1 e a Pista 2, decodifica os dígitos do código de serviço e re-codifica o resultado. Ele roda inteiramente no seu navegador, o que é importante porque este é o conteúdo completo de um cartão de pagamento.*
+*Inspecione tudo isso você mesmo com o **[Decodificador e Codificador de Tarja Magnética](https://simeononsecurity.com/magnetic-stripe-decoder/)**, que analisa a Pista 1 e a Pista 2, decodifica os dígitos do código de serviço e re-codifica o resultado. Ele roda inteiramente no seu navegador, o que é importante porque este é o conteúdo completo de um cartão de pagamento.*
 
 {{< figure src="payment-card-data-anatomy-pan-cvv-tracks.webp" alt="Diagrama mostrando os elementos de um cartão de pagamento incluindo o número da conta principal, data de validade, CVV e as três faixas da tarja magnética com o que cada uma contém" >}}
 
@@ -102,7 +102,7 @@ Dois desenvolvimentos estão encerrando isso:
 | **Europa** | As tarjas começaram a desaparecer dos cartões Mastercard em 2024 |
 | **Estados Unidos** | Bancos deixarão de emitir a partir de 2027 |
 
-*A tarja foi substituída pelo chip e pagamento por aproximação porque copiar uma não exige habilidade além de possuir um leitor. Nossa **[ferramenta de tarja magnética](/magnetic-stripe-decoder/)** mostra quão poucos dados são necessários para reconstruir uma faixa funcional.*
+*A tarja foi substituída pelo chip e pagamento por aproximação porque copiar uma não exige habilidade além de possuir um leitor. Nossa **[ferramenta de tarja magnética](https://simeononsecurity.com/magnetic-stripe-decoder/)** mostra quão poucos dados são necessários para reconstruir uma faixa funcional.*
 
 {{< figure src="magnetic-stripe-track-layout-track1-track2.webp" alt="Diagrama de uma tarja magnética mostrando a posição física das faixas um, dois e três, com o layout dos campos de cada faixa incluindo sentinelas, PAN, nome, validade e código de serviço" >}}
 
@@ -220,7 +220,7 @@ A opção **Incluir LRC calculado** do decodificador adiciona o caractere LRC im
 
 **Use o decodificador para escrever strings de teste, não cartões de pagamento reais.** A ferramenta aceita campos, reconstrói as Faixas 1 e 2, adiciona sentinelas opcionais e calcula o LRC. Ela roda localmente no navegador.
 
-1. Abra o **[Decodificador e Codificador de Faixa Magnética](/magnetic-stripe-decoder/)**.
+1. Abra o **[Decodificador e Codificador de Faixa Magnética](https://simeononsecurity.com/magnetic-stripe-decoder/)**.
 2. Selecione **Carregar Cartão de Teste**. Isso preenche a ferramenta com o PAN sintético `4111111111111111`, o nome `TEST/USER`, validade `2912`, código de serviço `201` e dados discricionários de teste.
 3. Ative **Incluir sentinelas de início e fim** para exibir os limites físicos do registro.
 4. Ative **Incluir LRC calculado** para anexar o caractere de verificação calculado.
@@ -326,7 +326,7 @@ Dois detalhes operacionais que valem a pena saber:
 
 **Defina tanto um limite por transação quanto um limite mensal em qualquer cartão vinculado a uma assinatura.** Um comerciante que aumenta silenciosamente seu preço atinge o limite em vez do seu saldo, e você percebe isso por uma cobrança falhada em vez de uma linha faltando no extrato.
 
-*Nosso módulo **[Segurança Financeira Pessoal](/personal-security-course/personal-finance/)** coloca isso ao lado de congelamentos de crédito e tokenização de cartão como os três controles que limitam o que um único comerciante comprometido alcança.*
+*Nosso módulo **[Segurança Financeira Pessoal](https://simeononsecurity.com/personal-security-course/personal-finance/)** coloca isso ao lado de congelamentos de crédito e tokenização de cartão como os três controles que limitam o que um único comerciante comprometido alcança.*
 
 ## Débitos recorrentes e autorizações
 
@@ -400,7 +400,7 @@ Duas certificações valem ser mencionadas porque são verificáveis independent
 
 *A razão prática para verificar o banco emissor é a verificação. Qualquer um pode alegar operar um programa de cartões, e o nome do emissor no cartão é o que você confirma com o banco indicado na documentação.*
 
-Inspecione o esquema e banco pelo prefixo do PAN usando o **[Decodificador de Faixa Magnética](/magnetic-stripe-decoder/)**, que informa a faixa principal do esquema e valida o dígito verificador Luhn.
+Inspecione o esquema e banco pelo prefixo do PAN usando o **[Decodificador de Faixa Magnética](https://simeononsecurity.com/magnetic-stripe-decoder/)**, que informa a faixa principal do esquema e valida o dígito verificador Luhn.
 
 ## Recuperação da conta e dependência do fornecedor
 
@@ -462,12 +462,12 @@ Reveja a conta de financiamento, os métodos de recuperação da conta, os alert
 
 ## Próximos Passos
 
-1. **Inspecione os dados da faixa do seu próprio cartão** e veja exatamente o que uma tarja magnética carrega: **[Decodificador e Codificador de Tarja Magnética](/magnetic-stripe-decoder/)**
-2. **Congele seu crédito** se ainda não o fez, pois é o controle mais eficaz contra fraudes em novas contas: **[Segurança Financeira Pessoal](/personal-security-course/personal-finance/)**
+1. **Inspecione os dados da faixa do seu próprio cartão** e veja exatamente o que uma tarja magnética carrega: **[Decodificador e Codificador de Tarja Magnética](https://simeononsecurity.com/magnetic-stripe-decoder/)**
+2. **Congele seu crédito** se ainda não o fez, pois é o controle mais eficaz contra fraudes em novas contas: **[Segurança Financeira Pessoal](https://simeononsecurity.com/personal-security-course/personal-finance/)**
 3. **Aplique a disciplina de priorização** para decidir quanto esforço isso merece na sua situação: **[Lista de Verificação Prioritária de Segurança Pessoal](/articles/personal-security-checklist-prioritized-2026/)**
 4. **Revise os planos e termos atuais do Privacy.com** antes de assinar: **[Privacy.com](https://www.privacy.com/virtual-card)**
 5. **Verifique se seus dados já aparecem em alguma violação** antes de presumir que não foi afetado: **[Have I Been Pwned](https://haveibeenpwned.com)**
-6. **Leia a lista de verificação de segurança de pagamentos** para o equivalente organizacional: **[Lista de Verificação de Resposta a Incidentes](/checklists/incident-response-checklist/)**
+6. **Leia a lista de verificação de segurança de pagamentos** para o equivalente organizacional: **[Lista de Verificação de Resposta a Incidentes](https://simeononsecurity.com/checklists/incident-response-checklist/)**
 
 ## Referências
 

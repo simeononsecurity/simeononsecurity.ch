@@ -10,7 +10,7 @@ coverAlt: "Eine Illustration, die einen Cybersicherheitsexperten mit Schild zeig
 coverCaption: "Sichern Sie Ihre Zukunft mit wichtigen Kursen zur Cybersicherheit."
 ---
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## Welche Kurse sollte ich für einen Job in der Cybersicherheit belegen?
 

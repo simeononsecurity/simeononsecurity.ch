@@ -12,7 +12,7 @@ coverAlt: "Espai de pràctica per a principiants amb símbols de terminal, Pytho
 coverCaption: ""
 ---
 
-[Torna al curs pràctic de fluxos de treball amb IA](/effective-ai-course-start/)
+[Torna al curs pràctic de fluxos de treball amb IA](https://simeononsecurity.com/effective-ai-course-start/)
 
 **Prepara un espai segur abans d’utilitzar un agent.** Les lliçons 1 i 2 funcionen en un navegador sense aquest laboratori. Torna aquí abans de la lliçó 3 si vols completar tot el curs. Les lliçons pràctiques de programació fan servir Git, Python 3.10 o posterior i un agent de programació. El recorregut d’estudi substitueix les accions no disponibles de l’agent per tasques manuals indicades.
 
@@ -146,4 +146,4 @@ git status --short
 
 **Continua amb el [flux de treball d’IA fiable](/articles/effective-ai-workflow-foundations/)**. El primer exercici utilitza el mateix taller sintètic abans que cap eina rebi fitxers reals.
 
-**Navegació del curs:** [Esquema del curs](/effective-ai-course-start/).
+**Navegació del curs:** [Esquema del curs](https://simeononsecurity.com/effective-ai-course-start/).

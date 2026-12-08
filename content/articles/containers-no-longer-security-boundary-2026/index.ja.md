@@ -328,7 +328,7 @@ echo 1 | tee /proc/sys/vm/drop_caches
 2. **Copy Fail群の公式勧告と緩和策を確認する：** **[CERT/CC VU#260001](https://www.kb.cert.org/vuls/id/260001/)**
 3. **Dirty Fragの技術解説を読み**、連鎖の仕組みと`algif_aead`対策が失敗する理由を理解する：**[Dirty Frag技術解説](https://github.com/V4bel/dirtyfrag)**
 4. **kvmCTFのルールと報奨金を確認し**、ハイパーバイザー攻撃面を把握する：**[kvmCTF概要](https://google.github.io/security-research/kvmctf/rules.html)**
-5. **ブラウザー内ツールで環境内のCVEを評価する：** **[CVSS v3.1計算機](/cvss-calculator/)**
+5. **ブラウザー内ツールで環境内のCVEを評価する：** **[CVSS v3.1計算機](https://simeononsecurity.com/cvss-calculator/)**
 6. **現在の環境を強化する：** **[DockerとKubernetes環境を保護する方法](/articles/how-to-secure-your-docker-and-kubernetes-environment/)**
 7. **分離方式のトレードオフを理解する：** **[Dockerと仮想マシン 2026](/articles/docker-vs-vms/)**
 8. **境界を追加できない場所では権限を減らす：** **[Linuxで最小権限アクセス制御を実践する](/articles/mastering-least-privilege-access-control-linux/)**

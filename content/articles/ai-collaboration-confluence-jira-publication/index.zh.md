@@ -12,7 +12,7 @@ coverAlt: "网络安全工作区中，专业人员共同审查项目工作的插
 coverCaption: ""
 ---
 
-[返回 AI 协作课程](/ai-collaboration-course-start/)
+[返回 AI 协作课程](https://simeononsecurity.com/ai-collaboration-course-start/)
 
 **贡献者在负责人批准前冻结 PROP-042。** Confluence 发布者更新需求，GitHub 维护者合并实现，运维团队发布运行手册。Jira 记录每个步骤。请先核实权限，因为这三个系统不会构成一个原子事务。发布台账会显示未完成的交付。
 

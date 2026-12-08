@@ -12,7 +12,7 @@ coverAlt: "Uma ficha de revisão compara uma afirmação da IA com um arquivo-fo
 coverCaption: ""
 ---
 
-[Voltar ao curso Fluxo de trabalho prático com IA](/effective-ai-course-start/)
+[Voltar ao curso Fluxo de trabalho prático com IA](https://simeononsecurity.com/effective-ai-course-start/)
 
 **Aceite um resultado de IA somente depois de verificar as evidências adequadas à tarefa.** Uma explicação bem apresentada, uma ferramenta configurada e um indicador verde de testes respondem a perguntas diferentes. Esta lição cria um único registro de revisão para o laboratório da oficina.
 
@@ -125,4 +125,4 @@ total = custo de entrada + custo de saída + cobranças separadas de ferramentas
 
 **Continue com [Delegação de agentes](/articles/effective-ai-agent-delegation/)**. Para mais detalhes sobre custos e privacidade, leia [roteamento de provedores](/articles/openrouter-provider-routing-quality-cost/) e [limite de privacidade da IA local](/articles/local-ai-privacy-boundary/).
 
-**Navegação do curso:** [Anterior: Configuração do MCP](/articles/effective-ai-mcp-server-setup/), [Visão geral do curso](/effective-ai-course-start/).
+**Navegação do curso:** [Anterior: Configuração do MCP](/articles/effective-ai-mcp-server-setup/), [Visão geral do curso](https://simeononsecurity.com/effective-ai-course-start/).

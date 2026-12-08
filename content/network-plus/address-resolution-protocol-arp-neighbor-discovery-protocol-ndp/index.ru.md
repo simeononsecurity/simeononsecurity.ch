@@ -60,7 +60,7 @@ coverCaption: 'Откройте возможности ARP и NDP: создан�
 lastmod: 2026-10-08
 ---
 
-#### [Нажмите здесь, чтобы вернуться на страницу курса Network Plus](/network-plus-start)
+#### [Нажмите здесь, чтобы вернуться на страницу курса Network Plus](https://simeononsecurity.com/network-plus-start)
 
 ## Введение
 

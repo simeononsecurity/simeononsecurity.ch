@@ -343,7 +343,7 @@ ______
 
 Eine strukturierte Schritt-für-Schritt-Anleitung zur Anwendung der Bewertungen finden Sie im ergänzenden Kurs:
 
-**[Kurs zur Lebenslauf-Optimierung: ATS-Systeme meistern und mehr Vorstellungsgespräche erhalten](/resume-optimization-course-start/)**. Die 9 Module behandeln ATS-Bewertungen, Formatierung, Aufzählungen, Keywords, Anpassung an Stellenanzeigen, Anschreiben und die Checkliste vor dem Versand. Verwenden Sie das Tool zusammen mit dem Kurs, um in jedem Schritt direktes Feedback zu erhalten.
+**[Kurs zur Lebenslauf-Optimierung: ATS-Systeme meistern und mehr Vorstellungsgespräche erhalten](https://simeononsecurity.com/resume-optimization-course-start/)**. Die 9 Module behandeln ATS-Bewertungen, Formatierung, Aufzählungen, Keywords, Anpassung an Stellenanzeigen, Anschreiben und die Checkliste vor dem Versand. Verwenden Sie das Tool zusammen mit dem Kurs, um in jedem Schritt direktes Feedback zu erhalten.
 
 ______
 

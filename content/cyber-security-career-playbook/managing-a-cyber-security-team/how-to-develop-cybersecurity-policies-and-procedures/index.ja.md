@@ -11,7 +11,7 @@ coverAlt: "サイバー脅威からネットワークサーバーを守る盾を
 coverCaption: "ネットワークを保護する効果的なポリシーでサイバー脅威から守る"
 ---
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## サイバーセキュリティ方針と手順：策定方法
 

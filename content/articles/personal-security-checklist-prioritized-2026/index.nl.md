@@ -95,7 +95,7 @@ Een verwante dreiging verdient een naam, omdat die methoden ondermijnt die mense
 
 {{< figure src="phishing-resistant-second-factor-comparison.webp" alt="Diagram dat sms-codes, authenticator-apps, pushgoedkeuring en passkeys vergelijkt voor credential stuffing, phishing en diefstal van sessietokens." >}}
 
-Genereer en controleer tijdgebaseerde codes lokaal met onze **[TOTP- en HOTP-generator](/totp-generator/)**. De tool leest een Base32-geheim of een `otpauth://`-URI en draait volledig in je browser.
+Genereer en controleer tijdgebaseerde codes lokaal met onze **[TOTP- en HOTP-generator](https://simeononsecurity.com/totp-generator/)**. De tool leest een Base32-geheim of een `otpauth://`-URI en draait volledig in je browser.
 
 ### 3. Overal automatisch bijwerken
 
@@ -234,7 +234,7 @@ Er zijn twee kanttekeningen:
 
 **Dit is belangrijker voor documenten dan voor foto's.** Een gedeelde PDF of Office-bestand bevat vaak nog auteursnamen, bewerkingsgeschiedenis en interne bestandspaden. Zo lekken interne documenten informatie over een organisatie.
 
-Onze **[EXIF-weergave](/exif-viewer/)** leest metadata van een afbeelding lokaal, zodat je ziet welke gegevens een foto prijsgeeft zonder die te uploaden. De **[URL-ontleder](/url-parser/)** doet hetzelfde voor links en toont trackingparameters en inloggegevens in het authority-gedeelte voordat je de URL in een chat plakt.
+Onze **[EXIF-weergave](https://simeononsecurity.com/exif-viewer/)** leest metadata van een afbeelding lokaal, zodat je ziet welke gegevens een foto prijsgeeft zonder die te uploaden. De **[URL-ontleder](https://simeononsecurity.com/url-parser/)** doet hetzelfde voor links en toont trackingparameters en inloggegevens in het authority-gedeelte voordat je de URL in een chat plakt.
 
 ## Niveau 4: Fysiek en menselijk
 
@@ -267,7 +267,7 @@ Controleer de identiteit via een ander kanaal:
 - **Meld je af bij people-searchsites** en houd er rekening mee dat dit opnieuw nodig is, omdat vermeldingen terugkeren.
 - **Bekijk openbare registers** en vraag waar mogelijk om verwijdering.
 
-*Onze **[Checklist voor fysieke beveiliging](/checklists/physical-security-checklist/)** behandelt deze laag uitgebreider.*
+*Onze **[Checklist voor fysieke beveiliging](https://simeononsecurity.com/checklists/physical-security-checklist/)** behandelt deze laag uitgebreider.*
 
 ## Wat de meeste mensen verkeerd om doen
 
@@ -300,17 +300,17 @@ Een wachtwoordsterktecontrole die je wachtwoord naar een server stuurt, is een r
 
 | Taak | Tool | Wat de tool doet |
 |---|---|---|
-| **Een sterk wachtwoord maken** | **[Wachtwoordgenerator](/password-generator/)** | `crypto.getRandomValues` met afwijzingssampling om modulovertekening te voorkomen, plus de entropie van je gekozen instellingen |
-| **De sterkte van een wachtwoord controleren** | **[Wachtwoordsterkte controleren](/password-checker/)** | Beoordeelt een kandidaat lokaal, inclusief herkenning van patronen en hergebruik |
-| **Een tweede factor instellen** | **[TOTP- en HOTP-generator](/totp-generator/)** | Leest een Base32-geheim of `otpauth://`-URI en controleert codes binnen tijdvensters |
-| **Het certificaat van een site bekijken** | **[SSL-certificaatinformatie](/ssl-certificate-info/)** | Onderwerp, geldigheid, sleutelsterkte, SAN's en waarschuwingen over zwakke algoritmen |
-| **Een certificaatketen controleren** | **[SSL-ketentester](/ssl-chain-tester/)** | Sorteert de keten en controleert elke handtekening, waaronder ontbrekende tussenliggende certificaten |
-| **Een download of bestand controleren** | **[Hashcalculator](/hash-calculator/)** | MD5 tot en met SHA-512 om integriteit te controleren met een gepubliceerde digest |
-| **Unieke ID's genereren** | **[UUID-codegenerator](/uuid-generator/)** | UUID's versie 4 met de juiste versie- en variantbits |
-| **Een verdachte link inspecteren** | **[URL-ontleder](/url-parser/)** | Decodeert het pad, vermeldt parameters en markeert inloggegevens in het authority-gedeelte |
-| **Metadata van een foto controleren** | **[EXIF-weergave](/exif-viewer/)** | Toont locatie-, tijd- en apparaatgegevens in de foto |
-| **Codering of versleuteling meten** | **[Entropie-analyse](/entropy-analyzer/)** | Shannon-entropie om repetitieve gegevens te onderscheiden van gecodeerde of versleutelde gegevens |
-| **Een indicator veilig neutraliseren** | **[IOC veilig maken en herstellen](/ioc-defang-refang/)** | Maakt URL's en adressen onschadelijk wanneer je ze deelt |
+| **Een sterk wachtwoord maken** | **[Wachtwoordgenerator](https://simeononsecurity.com/password-generator/)** | `crypto.getRandomValues` met afwijzingssampling om modulovertekening te voorkomen, plus de entropie van je gekozen instellingen |
+| **De sterkte van een wachtwoord controleren** | **[Wachtwoordsterkte controleren](https://simeononsecurity.com/password-checker/)** | Beoordeelt een kandidaat lokaal, inclusief herkenning van patronen en hergebruik |
+| **Een tweede factor instellen** | **[TOTP- en HOTP-generator](https://simeononsecurity.com/totp-generator/)** | Leest een Base32-geheim of `otpauth://`-URI en controleert codes binnen tijdvensters |
+| **Het certificaat van een site bekijken** | **[SSL-certificaatinformatie](https://simeononsecurity.com/ssl-certificate-info/)** | Onderwerp, geldigheid, sleutelsterkte, SAN's en waarschuwingen over zwakke algoritmen |
+| **Een certificaatketen controleren** | **[SSL-ketentester](https://simeononsecurity.com/ssl-chain-tester/)** | Sorteert de keten en controleert elke handtekening, waaronder ontbrekende tussenliggende certificaten |
+| **Een download of bestand controleren** | **[Hashcalculator](https://simeononsecurity.com/hash-calculator/)** | MD5 tot en met SHA-512 om integriteit te controleren met een gepubliceerde digest |
+| **Unieke ID's genereren** | **[UUID-codegenerator](https://simeononsecurity.com/uuid-generator/)** | UUID's versie 4 met de juiste versie- en variantbits |
+| **Een verdachte link inspecteren** | **[URL-ontleder](https://simeononsecurity.com/url-parser/)** | Decodeert het pad, vermeldt parameters en markeert inloggegevens in het authority-gedeelte |
+| **Metadata van een foto controleren** | **[EXIF-weergave](https://simeononsecurity.com/exif-viewer/)** | Toont locatie-, tijd- en apparaatgegevens in de foto |
+| **Codering of versleuteling meten** | **[Entropie-analyse](https://simeononsecurity.com/entropy-analyzer/)** | Shannon-entropie om repetitieve gegevens te onderscheiden van gecodeerde of versleutelde gegevens |
+| **Een indicator veilig neutraliseren** | **[IOC veilig maken en herstellen](https://simeononsecurity.com/ioc-defang-refang/)** | Maakt URL's en adressen onschadelijk wanneer je ze deelt |
 
 *Het principe achter de tabel: als een tool een geheim nodig heeft, moet die draaien op de plek waar het geheim staat. Bekijk **[Alle tools](/tools/)** voor de volledige lijst en de paar tools die netwerkverzoeken doen, met uitleg waarom.*
 
@@ -347,11 +347,11 @@ Een wachtwoordsterktecontrole die je wachtwoord naar een server stuurt, is een r
 1. **Voer Niveau 1 vandaag uit.** Dat duurt ongeveer twee uur: een wachtwoordmanager, een phishingbestendige tweede factor, automatische updates, apparaatversleuteling en één back-up waarvan je herstel hebt getest.
 2. **Bekijk een communitychecklist** met honderden punten uit twaalf categorieën: **[Persoonlijke beveiligingschecklist](https://github.com/Lissy93/personal-security-checklist)**.
 3. **Gebruik de interactieve versie** om op dreigingsmodel te filteren en voortgang bij te houden: **[Interactieve verdediging](https://digital-defense.io)**.
-4. **Gebruik de organisatorische checklists op deze site** voor professionele tegenhangers van dit artikel. Ze omvatten **[Wachtwoordbeveiliging](/checklists/password-security-checklist/)**, **[Bewustwording van phishing](/checklists/phishing-awareness-checklist/)**, **[Back-up en herstel van gegevens](/checklists/data-backup-recovery-checklist/)**, **[Beveiliging van mobiele apparaten](/checklists/mobile-device-security-checklist/)** en **[Beveiliging van sociale media](/checklists/social-media-security-checklist/)**.
+4. **Gebruik de organisatorische checklists op deze site** voor professionele tegenhangers van dit artikel. Ze omvatten **[Wachtwoordbeveiliging](https://simeononsecurity.com/checklists/password-security-checklist/)**, **[Bewustwording van phishing](https://simeononsecurity.com/checklists/phishing-awareness-checklist/)**, **[Back-up en herstel van gegevens](https://simeononsecurity.com/checklists/data-backup-recovery-checklist/)**, **[Beveiliging van mobiele apparaten](https://simeononsecurity.com/checklists/mobile-device-security-checklist/)** en **[Beveiliging van sociale media](https://simeononsecurity.com/checklists/social-media-security-checklist/)**.
 5. **Kies je wachtwoordmanager** met de architectuurvergelijking **[Bitwarden versus KeePassXC](/articles/bitwarden-and-keepassxc-vs-the-rest/)**.
 6. **Verbeter je browser** in plaats van een zwakkere browser te optimaliseren: **[LibreWolf versus Brave en Tor](/articles/best-privacy-browsers-librewolf-brave-firefox-tor/)**.
 7. **Bescherm je betaalgegevens** met virtuele kaartnummers: **[Virtuele kaarten van Privacy.com](/articles/privacy-com-virtual-debit-cards-security-privacy/)**.
-8. **Gebruik de tools lokaal**, begin met de **[Wachtwoordgenerator](/password-generator/)** en de **[TOTP-codegenerator](/totp-generator/)**.
+8. **Gebruik de tools lokaal**, begin met de **[Wachtwoordgenerator](https://simeononsecurity.com/password-generator/)** en de **[TOTP-codegenerator](https://simeononsecurity.com/totp-generator/)**.
 
 ## Gerelateerde artikelen
 

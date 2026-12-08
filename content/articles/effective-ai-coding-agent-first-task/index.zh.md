@@ -12,7 +12,7 @@ coverAlt: "代码仓库中的终端与桌面代理视图，以及旁边经过审
 coverCaption: ""
 ---
 
-[返回实用 AI 工作流程课程](/effective-ai-course-start/)
+[返回实用 AI 工作流程课程](https://simeononsecurity.com/effective-ai-course-start/)
 
 **编程代理会在工作区中读取文件、提出修改建议并运行工具。** 本课将带你完成一个小型代码仓库任务。选择 ChatGPT 桌面应用或 CLI 中的 Codex、Claude Code CLI，或 OpenCode TUI。接受更改之前，先检查它。
 
@@ -255,4 +255,4 @@ if __name__ == "__main__":
 
 **继续学习[上下文窗口与交接](/articles/effective-ai-context-window-management/)**。你将为新的会话保留一份有用记录。
 
-**课程导航：**[上一课：任务包](/articles/effective-ai-task-packets/)、[课程大纲](/effective-ai-course-start/)。
+**课程导航：**[上一课：任务包](/articles/effective-ai-task-packets/)、[课程大纲](https://simeononsecurity.com/effective-ai-course-start/)。

@@ -12,7 +12,7 @@ coverCaption: "Defienda y conquiste el ámbito digital con un aprendizaje contin
 
 **CEUs de Ciberseguridad: Qué son y por qué los necesita**
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## Introducción
 

@@ -11,7 +11,7 @@ coverAlt: "Un'immagine animata che mostra un team di professionisti della sicure
 coverCaption: "Liberate la potenza del vostro team di cybersecurity! Insieme, siamo più forti."
 ---
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## Gestire un team di cybersecurity - Tutto quello che dovete fare e sapere
 

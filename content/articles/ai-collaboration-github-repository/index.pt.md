@@ -11,7 +11,7 @@ cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.w
 coverAlt: "Ilustração de profissionais revisando juntos o trabalho de um projeto em um espaço de cibersegurança"
 coverCaption: ""
 ---
-[Voltar ao curso de colaboração em IA](/ai-collaboration-course-start/)
+[Voltar ao curso de colaboração em IA](https://simeononsecurity.com/ai-collaboration-course-start/)
 
 **Após a aprovação do estatuto, o mantenedor cria o limite de publicação com prioridade para GitHub.** Requisitos, configuração, política e runbooks ficam em um único repositório descartável. Colaboradores propõem mudanças por Issues e pull requests. Você define onde ficam os fatos aprovados e bloqueia mudanças não revisadas antes de conectar agentes.
 

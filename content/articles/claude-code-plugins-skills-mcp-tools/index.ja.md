@@ -286,7 +286,7 @@ record:
 
 **繰り返す問題を1つと、受け入れテストを1つ選びます。** 使い捨て可能なプロジェクトで該当する拡張を試し、結果を改善する最小構成を残します。知識管理、メディア生成、自動化は、その出力が必要なときだけ追加してください。
 
-**関連する指針については、** エージェントを選ぶときに[CLIコーディングエージェント比較](/articles/cli-coding-agents-comparison/)を読みます。要件、証拠、レビュー責任の実践には[AIコラボレーションコース](/ai-collaboration-course-start/)を使います。
+**関連する指針については、** エージェントを選ぶときに[CLIコーディングエージェント比較](/articles/cli-coding-agents-comparison/)を読みます。要件、証拠、レビュー責任の実践には[AIコラボレーションコース](https://simeononsecurity.com/ai-collaboration-course-start/)を使います。
 
 {{< centerbutton href="/ai-collaboration-course-start/" >}}
 AIコラボレーションコースを読む

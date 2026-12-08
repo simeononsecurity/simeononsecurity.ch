@@ -11,7 +11,7 @@ coverAlt: "Ein animiertes Bild, das ein Team von Cybersicherheitsexperten zeigt,
 coverCaption: "Entfesseln Sie die Kraft Ihres Cybersecurity-Teams! Gemeinsam sind wir stärker."
 ---
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## Ein Cybersicherheitsteam leiten - Alles, was Sie tun und wissen müssen
 

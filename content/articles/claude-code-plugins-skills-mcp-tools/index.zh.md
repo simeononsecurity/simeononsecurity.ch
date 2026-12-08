@@ -286,7 +286,7 @@ record:
 
 **选择一个反复出现的问题和一项验收测试。** 在可丢弃的项目中试用匹配的扩展，然后只保留能改善结果的最小组合。只有当工作需要知识管理、媒体生成或自动化产物时，才添加相应工具。
 
-**相关指南：** 选择智能体本身时，请阅读 [CLI 编码智能体比较](/articles/cli-coding-agents-comparison/)。若要学习需求、证据和审查职责的实用做法，请参阅 [AI 协作课程](/ai-collaboration-course-start/)。
+**相关指南：** 选择智能体本身时，请阅读 [CLI 编码智能体比较](/articles/cli-coding-agents-comparison/)。若要学习需求、证据和审查职责的实用做法，请参阅 [AI 协作课程](https://simeononsecurity.com/ai-collaboration-course-start/)。
 
 {{< centerbutton href="/ai-collaboration-course-start/" >}}
 阅读 AI 协作课程

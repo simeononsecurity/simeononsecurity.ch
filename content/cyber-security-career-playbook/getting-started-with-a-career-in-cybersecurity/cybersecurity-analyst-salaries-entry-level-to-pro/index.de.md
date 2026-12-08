@@ -12,7 +12,7 @@ coverCaption: "Eine Karikatur eines Cybersicherheitsanalytikers, der für digita
 
 **Gehälter für Cybersicherheitsanalysten: Einstiegsgehalt bis Profi**
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## Einleitung
 

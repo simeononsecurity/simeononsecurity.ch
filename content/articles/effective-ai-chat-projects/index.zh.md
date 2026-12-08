@@ -12,7 +12,7 @@ coverAlt: "两个整理有序的 AI 项目工作区，包含项目简介、参�
 coverCaption: ""
 ---
 
-[返回实用 AI 工作流课程](/effective-ai-course-start/)
+[返回实用 AI 工作流课程](https://simeononsecurity.com/effective-ai-course-start/)
 
 当多个对话拥有相同目标时，**创建一个项目**。把稳定的指令和已批准的参考文件放在同一处。让每个对话专注于一项任务。本课使用虚构的社区工作坊练习，不涉及私人数据。
 
@@ -140,4 +140,4 @@ approved-schedule.md，修订版 1
 
 **继续学习[AGENTS.md 仓库上下文](/articles/effective-ai-agents-md-context/)**。下一课将从聊天项目转向本地代码仓库。
 
-**课程导航：**[上一课：工作流基础](/articles/effective-ai-workflow-foundations/)，[课程大纲](/effective-ai-course-start/)。
+**课程导航：**[上一课：工作流基础](/articles/effective-ai-workflow-foundations/)，[课程大纲](https://simeononsecurity.com/effective-ai-course-start/)。

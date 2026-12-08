@@ -10,7 +10,7 @@ coverAlt: "Ilustración de un profesional de la ciberseguridad con escudo que pr
 coverCaption: "Asegure su futuro con cursos esenciales de ciberseguridad."
 ---
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## ¿Qué cursos debo hacer para trabajar en ciberseguridad?
 

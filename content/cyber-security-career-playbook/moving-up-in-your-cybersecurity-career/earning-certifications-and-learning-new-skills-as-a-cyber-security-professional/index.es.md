@@ -10,7 +10,7 @@ coverAlt: " Un personaje de dibujos animados supera las ciberamenazas con un esc
 coverCaption: "¡Empodérate, conquista las ciberamenazas!"
 ---
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 **Aprender nuevas habilidades y obtener certificaciones como profesional de la ciberseguridad**
 

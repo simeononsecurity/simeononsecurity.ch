@@ -11,7 +11,7 @@ coverAlt: "Группа профессионалов, совместно раб�
 coverCaption: "Раскройте возможности совместной защиты кибербезопасности."
 ---
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## Стоит ли передавать на аутсорсинг любую часть кибербезопасности?
 

@@ -11,7 +11,7 @@ cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.w
 coverAlt: "Illustration von Fachleuten, die gemeinsame Projektarbeit in einer Cybersicherheitsumgebung prüfen"
 coverCaption: ""
 ---
-[Zurück zum KI-Zusammenarbeitskurs](/ai-collaboration-course-start/)
+[Zurück zum KI-Zusammenarbeitskurs](https://simeononsecurity.com/ai-collaboration-course-start/)
 
 **Prüfen Sie Abweichungen vor Aufgaben und nach einer unterbrochenen Veröffentlichung.** Vergleichen Sie Quellversionen, Adapterversionen und den Bereitstellungsstatus im Repository oder in der Arbeitsumgebung. Tun Sie dies nach Abschluss eines Arbeitsstrangs. So verhindern Sie, dass alte Zusammenfassungen als aktuelle Autorität gelten, und behalten eine nachvollziehbare Wiederherstellungshistorie.
 

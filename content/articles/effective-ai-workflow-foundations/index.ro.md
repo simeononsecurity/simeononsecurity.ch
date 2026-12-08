@@ -12,7 +12,7 @@ coverAlt: "O persoană verifică un plan de lucru IA lângă câteva fișiere-su
 coverCaption: ""
 ---
 
-[Înapoi la cursul Flux de lucru practic cu IA](/effective-ai-course-start/)
+[Înapoi la cursul Flux de lucru practic cu IA](https://simeononsecurity.com/effective-ai-course-start/)
 
 **Folosiți IA ca pe un colaborator al cărui rezultat trebuie verificat.** Începeți cu rezultatul dorit, oferiți numai materialele relevante și comparați răspunsul cu sursa. Lecția prezintă un flux de lucru pentru chat, cercetare și programare.
 
@@ -132,4 +132,4 @@ Modificare factuală: ora de început a fost corectată de la 18:00 la 19:00.
 
 **Continuați cu [Proiecte ChatGPT și Claude](/articles/effective-ai-chat-projects/)** pentru a păstra împreună instrucțiunile și fișierele conexe.
 
-**Navigarea cursului:** [Anterior: Configurarea cursului](/articles/effective-ai-course-setup/), [Planul cursului](/effective-ai-course-start/).
+**Navigarea cursului:** [Anterior: Configurarea cursului](/articles/effective-ai-course-setup/), [Planul cursului](https://simeononsecurity.com/effective-ai-course-start/).

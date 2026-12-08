@@ -12,7 +12,7 @@ coverCaption: ""
 
 **FISMA 101: Przegląd federalnej ustawy o modernizacji bezpieczeństwa informacji**
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## Wprowadzenie
 

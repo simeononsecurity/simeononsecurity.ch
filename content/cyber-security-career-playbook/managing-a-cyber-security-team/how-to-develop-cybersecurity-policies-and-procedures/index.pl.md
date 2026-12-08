@@ -11,7 +11,7 @@ coverAlt: "Rysunkowa ilustracja przedstawiająca tarczę chroniącą serwer siec
 coverCaption: "Zabezpiecz swoją sieć: Skuteczne zasady ochrony przed cyberzagrożeniami"
 ---
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## Zasady i procedury cyberbezpieczeństwa: Jak je opracować
 

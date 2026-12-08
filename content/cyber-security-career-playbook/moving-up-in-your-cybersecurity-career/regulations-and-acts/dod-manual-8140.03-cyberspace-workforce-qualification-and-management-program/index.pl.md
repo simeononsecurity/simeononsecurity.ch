@@ -14,7 +14,7 @@ coverCaption: ""
 
 Departament Obrony (DoD) opublikował niedawno podręcznik DoD Manual 8140.03, który przedstawia program kwalifikacji i zarządzania pracownikami cyberprzestrzeni. Program ma na celu rozwój i utrzymanie wykwalifikowanej i wykwalifikowanej siły roboczej w cyberprzestrzeni, która może działać w koordynacji z wojownikami, firmami i właścicielami systemów misji. Podręcznik składa się z pięciu sekcji, z których każda zawiera szczegółowe informacje na temat różnych aspektów programu.
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## Cel
 

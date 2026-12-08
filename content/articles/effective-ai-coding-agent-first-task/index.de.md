@@ -12,7 +12,7 @@ coverAlt: "Ein Code-Repository mit getrennten Terminal- und Desktop-Agentansicht
 coverCaption: ""
 ---
 
-[Zurück zum Kurs Praktischer KI-Arbeitsablauf](/effective-ai-course-start/)
+[Zurück zum Kurs Praktischer KI-Arbeitsablauf](https://simeononsecurity.com/effective-ai-course-start/)
 
 **Ein Programmieragent liest Dateien, schlägt Änderungen vor und führt Werkzeuge in einem Arbeitsbereich aus.** In dieser Lektion bearbeitest du eine kleine Repository-Aufgabe. Wähle Codex in der ChatGPT-Desktop-App oder CLI, Claude Code CLI oder OpenCode TUI. Prüfe anschließend eine Änderung, bevor du sie übernimmst.
 
@@ -255,4 +255,4 @@ if __name__ == "__main__":
 
 **Fahre mit [Kontextfenstern und Übergaben](/articles/effective-ai-context-window-management/) fort.** Du hältst einen hilfreichen Datensatz für eine neue Sitzung fest.
 
-**Kursnavigation:** [Vorherige Lektion: Aufgabenpakete](/articles/effective-ai-task-packets/), [Kursübersicht](/effective-ai-course-start/).
+**Kursnavigation:** [Vorherige Lektion: Aufgabenpakete](/articles/effective-ai-task-packets/), [Kursübersicht](https://simeononsecurity.com/effective-ai-course-start/).

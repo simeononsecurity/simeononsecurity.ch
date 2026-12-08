@@ -143,4 +143,4 @@ ______
 - [ਭਾਗ ਤਿੰਨ: ਐਜ ਨੋਡਾਂ ਲਈ ਕਨੈਕਟਿਵਿਟੀ ਅਤੇ ਡਾਟਾ ਸੁਰੱਖਿਆ](/articles/field-deployable-connectivity-and-data-security-for-edge-nodes/)
 - [ਭਾਗ ਚਾਰ: ਮਿਨੀ ਡਾਟਾ ਸੈਂਟਰ ਤੋਂ ਅੱਗੇ ਫੀਲਡ IT ਦੀਆਂ ਛੋਟੀਆਂ ਗੱਲਾਂ](/articles/field-it-tidbits-beyond-the-mini-datacenter/) (ਇਹ ਸਫ਼ਾ)
 
-ਜੇ ਤੁਹਾਡੀ ਕਿੱਟ ਲਈ ਅਗਲਾ ਕਦਮ ਮੋਬਾਈਲ pfSense ਫਾਇਰਵਾਲ ਬਿਲਡ ਹੈ ਤਾਂ [HP t740 ਨਾਲ ਘੱਟ ਬਜਟ ਵਾਲਾ 10g pfSense ਬਿਲਡ](/guides/budget-friendly-10g-pfsense-build-hp-t740/) ਇੱਕ ਠੋਸ ਅਤੇ ਜਾਂਚਿਆ ਹੋਇਆ ਸ਼ੁਰੂਆਤੀ ਬਿੰਦੂ ਹੈ। ਬੈਂਚ ਬਿਲਡ ਜਾਂ ਫੀਲਡ ਕਿੱਟ ਦੋਹਾਂ ਲਈ ਲਾਗੂ ਆਮ ਹੋਮਲੈਬ ਹਾਰਡਵੇਅਰ ਦੀ ਚੋਣ ਲਈ [ਸਭ ਤੋਂ ਵਧੀਆ ਹੋਮਲੈਬ ਹਾਰਡਵੇਅਰ](/articles/ultimate-tech-homelab-guide/) ਵੇਖੋ।
+ਜੇ ਤੁਹਾਡੀ ਕਿੱਟ ਲਈ ਅਗਲਾ ਕਦਮ ਮੋਬਾਈਲ pfSense ਫਾਇਰਵਾਲ ਬਿਲਡ ਹੈ ਤਾਂ [HP t740 ਨਾਲ ਘੱਟ ਬਜਟ ਵਾਲਾ 10g pfSense ਬਿਲਡ](https://simeononsecurity.com/guides/budget-friendly-10g-pfsense-build-hp-t740/) ਇੱਕ ਠੋਸ ਅਤੇ ਜਾਂਚਿਆ ਹੋਇਆ ਸ਼ੁਰੂਆਤੀ ਬਿੰਦੂ ਹੈ। ਬੈਂਚ ਬਿਲਡ ਜਾਂ ਫੀਲਡ ਕਿੱਟ ਦੋਹਾਂ ਲਈ ਲਾਗੂ ਆਮ ਹੋਮਲੈਬ ਹਾਰਡਵੇਅਰ ਦੀ ਚੋਣ ਲਈ [ਸਭ ਤੋਂ ਵਧੀਆ ਹੋਮਲੈਬ ਹਾਰਡਵੇਅਰ](/articles/ultimate-tech-homelab-guide/) ਵੇਖੋ।

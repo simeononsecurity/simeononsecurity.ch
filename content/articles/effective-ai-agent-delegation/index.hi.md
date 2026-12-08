@@ -12,7 +12,7 @@ coverAlt: "एक मुख्य एजेंट अलग शोध और प
 coverCaption: ""
 ---
 
-[व्यावहारिक AI कार्यप्रवाह पाठ्यक्रम पर लौटें](/effective-ai-course-start/)
+[व्यावहारिक AI कार्यप्रवाह पाठ्यक्रम पर लौटें](https://simeononsecurity.com/effective-ai-course-start/)
 
 **जब किसी स्वतंत्र प्रश्न के लिए अलग सत्र उचित हो, तब काम सौंपें।** कार्यकर्ता एजेंट अपने संदर्भ में स्रोत देखता है, परीक्षणों की समीक्षा करता है या सीमित बदलाव का मसौदा बनाता है। मुख्य एजेंट परिणाम जाँचता और जोड़ता है। इस पाठ में दस्तावेज़ों की तुलना होगी और आपका मुख्य सत्र छोटी लैब का काम संभालेगा।
 
@@ -114,6 +114,6 @@ coverCaption: ""
 
 ## अगले कदम
 
-**[सीमित लक्ष्य चक्र](/articles/effective-ai-bounded-agent-loops/) जारी रखें।** इस छोटी लैब से आगे टीम-शासन के लिए [AI सहयोग कार्यान्वयन पाठ्यक्रम](/ai-collaboration-course-start/) देखें।
+**[सीमित लक्ष्य चक्र](/articles/effective-ai-bounded-agent-loops/) जारी रखें।** इस छोटी लैब से आगे टीम-शासन के लिए [AI सहयोग कार्यान्वयन पाठ्यक्रम](https://simeononsecurity.com/ai-collaboration-course-start/) देखें।
 
-**पाठ्यक्रम नेविगेशन:** [पिछला: आउटपुट सत्यापन](/articles/effective-ai-output-verification/), [पाठ्यक्रम रूपरेखा](/effective-ai-course-start/).
+**पाठ्यक्रम नेविगेशन:** [पिछला: आउटपुट सत्यापन](/articles/effective-ai-output-verification/), [पाठ्यक्रम रूपरेखा](https://simeononsecurity.com/effective-ai-course-start/).

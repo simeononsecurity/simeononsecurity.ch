@@ -12,7 +12,7 @@ coverAlt: "Una nota di passaggio concisa accanto a file di progetto selezionati 
 coverCaption: ""
 ---
 
-[Torna al Corso pratico sui flussi di lavoro con l’IA](/effective-ai-course-start/)
+[Torna al Corso pratico sui flussi di lavoro con l’IA](https://simeononsecurity.com/effective-ai-course-start/)
 
 **La finestra di contesto è il testo e il materiale che un modello elabora nel turno corrente.** Prompt, istruzioni, definizioni degli strumenti, estratti di file, risultati degli strumenti e cronologia della conversazione occupano spazio. Questa lezione spiega come mantenere mirata l’attività successiva e lasciare un passaggio di consegne affidabile.
 
@@ -111,4 +111,4 @@ Se il passaggio è in conflitto con una fonte corrente, segnala il conflitto.
 
 **Continua con la [configurazione del server MCP](/articles/effective-ai-mcp-server-setup/)**. Aggiungerai uno strumento esterno in sola lettura mantenendone circoscritto l’output.
 
-**Navigazione del corso:** [Precedente: prima attività di coding](/articles/effective-ai-coding-agent-first-task/), [Indice del corso](/effective-ai-course-start/).
+**Navigazione del corso:** [Precedente: prima attività di coding](/articles/effective-ai-coding-agent-first-task/), [Indice del corso](https://simeononsecurity.com/effective-ai-course-start/).

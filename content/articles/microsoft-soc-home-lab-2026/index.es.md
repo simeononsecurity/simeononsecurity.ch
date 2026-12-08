@@ -196,4 +196,4 @@ Antes de eliminar el grupo de recursos del laboratorio, exporta las evidencias q
 
 **Completa una investigación documentada** antes de añadir otra carga. Después añade un servidor, un ejercicio de identidad o una regla de detección con una condición de prueba clara. Anota qué enseña el nuevo componente y cuánto cuesta.
 
-Usa la [guía de laboratorio de TI](/it-career-playbook/getting-started-in-it/building-an-it-home-lab/) para practicar infraestructura y la [guía de currículum de TI](/it-career-playbook/getting-a-job-in-it/it-resume-writing-tips/) para presentar el trabajo. Mantén el próximo proyecto lo bastante pequeño como para explicar la configuración, las evidencias y la limpieza.
+Usa la [guía de laboratorio de TI](https://simeononsecurity.com/it-career-playbook/getting-started-in-it/building-an-it-home-lab/) para practicar infraestructura y la [guía de currículum de TI](https://simeononsecurity.com/it-career-playbook/getting-a-job-in-it/it-resume-writing-tips/) para presentar el trabajo. Mantén el próximo proyecto lo bastante pequeño como para explicar la configuración, las evidencias y la limpieza.

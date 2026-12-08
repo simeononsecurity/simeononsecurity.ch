@@ -11,7 +11,7 @@ coverAlt: "Een geanimeerde afbeelding van een team van cyberbeveiligingsprofessi
 coverCaption: "Ontketen de kracht van uw cyberbeveiligingsteam! Samen zijn we sterker."
 ---
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## Een cyberbeveiligingsteam managen - alles wat u moet doen en weten
 

@@ -277,8 +277,8 @@ ______
 最初は1つの分類と1つの演習を選びましょう。最初の演習を終えて記録した後で、2つ目の分類を追加します。目的はツールのチェックリストではなく、1つの調査を深く理解することです。
 
 - **[Microsoft SOC Home Labガイド](/articles/microsoft-soc-home-lab-2026/)** は、演習環境を構築します。
-- **[IT自宅ラボの構築](/it-career-playbook/getting-started-in-it/building-an-it-home-lab/)** は、セキュリティラボの基盤となるインフラを扱います。
-- **[IT履歴書の書き方](/it-career-playbook/getting-a-job-in-it/it-resume-writing-tips/)** は、記録したラボを実務経験として示す方法を紹介します。
+- **[IT自宅ラボの構築](https://simeononsecurity.com/it-career-playbook/getting-started-in-it/building-an-it-home-lab/)** は、セキュリティラボの基盤となるインフラを扱います。
+- **[IT履歴書の書き方](https://simeononsecurity.com/it-career-playbook/getting-a-job-in-it/it-resume-writing-tips/)** は、記録したラボを実務経験として示す方法を紹介します。
 - **[代表的な5つのサイバー攻撃ベクトルと対策](/articles/the-top-five-cyber-attack-vectors-and-mitigations/)** は、よく見られるベクトルに焦点を絞ります。
 
 **参考資料:** 攻撃の分類とサブタイプは、Kurt Bakerによる[一般的なサイバー攻撃に関するCrowdStrikeの概要](https://www.crowdstrike.com/en-us/cybersecurity-101/cyberattacks/common-cyberattacks/)に沿っています。製品や参考情報へのリンク先はMicrosoftのドキュメントです。

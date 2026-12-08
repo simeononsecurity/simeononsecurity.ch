@@ -100,5 +100,5 @@ EMV接触式芯片使用卡片正面的裸露金属触点。磁条则是背面�
 
 如果你需要把支付卡放在手机壳里，先向发卡机构申请不支持非接触式支付的卡片，或使用独立卡套。如果你改动了备用卡，请先测试仍可使用的每种支付方式，再把它当作唯一备用卡携带。
 
-有关支付卡的更多信息，请阅读[Privacy.com虚拟借记卡指南](/articles/privacy-com-virtual-debit-cards-security-privacy/)，并使用[磁条解码器](/magnetic-stripe-decoder/)了解Track 1和Track 2中的数据。
+有关支付卡的更多信息，请阅读[Privacy.com虚拟借记卡指南](/articles/privacy-com-virtual-debit-cards-security-privacy/)，并使用[磁条解码器](https://simeononsecurity.com/magnetic-stripe-decoder/)了解Track 1和Track 2中的数据。
 

@@ -143,4 +143,4 @@ ______
 - [第3回：エッジノードの接続性とデータセキュリティ](/articles/field-deployable-connectivity-and-data-security-for-edge-nodes/)
 - [第4回：小型データセンターの先にある現場ITの実践ヒント](/articles/field-it-tidbits-beyond-the-mini-datacenter/)（このページ）
 
-次にpfSenseのモバイルファイアウォールを作るなら、[HP t740を使った低価格の10G pfSense構成](/guides/budget-friendly-10g-pfsense-build-hp-t740/)が具体的でテスト済みの出発点になります。作業台でも現場キットでも使えるホームラボ機器の選び方は、[おすすめのホームラボハードウェア](/articles/ultimate-tech-homelab-guide/)を参照してください。
+次にpfSenseのモバイルファイアウォールを作るなら、[HP t740を使った低価格の10G pfSense構成](https://simeononsecurity.com/guides/budget-friendly-10g-pfsense-build-hp-t740/)が具体的でテスト済みの出発点になります。作業台でも現場キットでも使えるホームラボ機器の選び方は、[おすすめのホームラボハードウェア](/articles/ultimate-tech-homelab-guide/)を参照してください。

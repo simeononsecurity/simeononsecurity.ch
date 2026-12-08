@@ -10,7 +10,7 @@ coverAlt: " Un personaggio dei cartoni animati che supera le minacce informatich
 coverCaption: "Potenziate voi stessi, sconfiggete le minacce informatiche!"
 ---
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 **Apprendimento di nuove competenze e conseguimento di certificazioni come professionista della sicurezza informatica**
 

@@ -20,7 +20,7 @@ coverAlt: Un depozit mic de cod cu un fișier de instrucțiuni care indică ceri
 coverCaption: ''
 ---
 
-[Înapoi la cursul practic despre fluxuri de lucru AI](/effective-ai-course-start/)
+[Înapoi la cursul practic despre fluxuri de lucru AI](https://simeononsecurity.com/effective-ai-course-start/)
 
 **Oferiți agentului de programare o hartă scurtă înainte să solicitați modificări.** Fișierul de instrucțiuni trebuie să indice sursa de referință, fișierele relevante, comanda de testare și limitele. Nu copiați întregul proiect și nu includeți secrete.
 
@@ -120,4 +120,4 @@ Nu edita încă fișierele.
 
 **Continuați cu [Pachete de sarcini pentru agenți AI](/articles/effective-ai-task-packets/)** pentru a transforma cerința aprobată într-o solicitare de editare bine delimitată.
 
-**Navigarea cursului:** [Anterior: Proiecte de chat](/articles/effective-ai-chat-projects/), [Planul cursului](/effective-ai-course-start/).
+**Navigarea cursului:** [Anterior: Proiecte de chat](/articles/effective-ai-chat-projects/), [Planul cursului](https://simeononsecurity.com/effective-ai-course-start/).

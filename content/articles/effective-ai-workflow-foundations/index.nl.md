@@ -12,7 +12,7 @@ coverAlt: "Iemand controleert een AI-werkplan naast enkele bronbestanden en test
 coverCaption: ""
 ---
 
-[Terug naar de cursus Praktische AI-werkstroom](/effective-ai-course-start/)
+[Terug naar de cursus Praktische AI-werkstroom](https://simeononsecurity.com/effective-ai-course-start/)
 
 **Gebruik AI als een medewerker van wie je het resultaat controleert.** Begin met een duidelijk resultaat, geef alleen relevante informatie en vergelijk het antwoord met de bron. Deze les geeft je een werkwijze voor chat-, onderzoeks- en codetaken.
 
@@ -132,4 +132,4 @@ Feitelijke wijziging: begintijd aangepast van 18.00 naar 19.00 uur.
 
 **Ga verder met [ChatGPT- en Claude-projecten](/articles/effective-ai-chat-projects/)** om verwante instructies en bestanden bij elkaar te houden.
 
-**Cursusnavigatie:** [Vorige: Cursus instellen](/articles/effective-ai-course-setup/), [Cursusoverzicht](/effective-ai-course-start/).
+**Cursusnavigatie:** [Vorige: Cursus instellen](/articles/effective-ai-course-setup/), [Cursusoverzicht](https://simeononsecurity.com/effective-ai-course-start/).

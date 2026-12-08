@@ -14,7 +14,7 @@ coverCaption: ""
 
 Departamentul Apărării (DoD) a publicat recent manualul DoD 8140.03, care prezintă programul de calificare și gestionare a forței de muncă în domeniul spațiului cibernetic. Programul este conceput pentru a dezvolta și a menține o forță de muncă calificată și calificată în domeniul spațiului cibernetic, care poate opera în coordonare cu luptătorii, întreprinderile și proprietarii de sisteme de misiune. Manualul include cinci secțiuni, fiecare secțiune oferind detalii despre diferite aspecte ale programului.
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## Scop
 

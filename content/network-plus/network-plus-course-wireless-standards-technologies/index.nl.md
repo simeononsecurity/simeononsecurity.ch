@@ -11,7 +11,7 @@ coverAlt: "Een cartoonillustratie met verschillende draadloze netwerkapparaten e
 coverCaption: "Ontketen de kracht van draadloze netwerken"
 ---
 
-#### [Click Here to Return To the Network Plus Course Page](/network-plus-start)
+#### [Click Here to Return To the Network Plus Course Page](https://simeononsecurity.com/network-plus-start)
 
 Draadloze netwerken spelen een cruciale rol in onze onderling verbonden wereld en zorgen voor naadloze communicatie en internettoegang. Als onderdeel van het **CompTIA Network+ certificeringsexamen** is het essentieel om verschillende draadloze standaarden en technologieën te begrijpen. In dit artikel gaan we in op de **802.11 standaarden**, frequenties, bereik, kanaalbinding, antennetypen, encryptiestandaarden en SSID-configuraties die vaak gebruikt worden in draadloze netwerken.
 

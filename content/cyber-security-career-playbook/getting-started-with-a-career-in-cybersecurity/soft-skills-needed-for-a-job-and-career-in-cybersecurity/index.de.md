@@ -12,7 +12,7 @@ coverCaption: "Sichern Sie Ihre Zukunft: Beherrschen Sie Soft Skills für den Er
 
 **Soft Skills, die für einen Job und eine Karriere in der Cybersicherheit erforderlich sind**
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## Einleitung
 

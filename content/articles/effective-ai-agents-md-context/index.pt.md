@@ -20,7 +20,7 @@ coverAlt: Um pequeno repositório de código com um arquivo de instruções que 
 coverCaption: ''
 ---
 
-[Volte ao curso prático de fluxo de trabalho com IA](/effective-ai-course-start/)
+[Volte ao curso prático de fluxo de trabalho com IA](https://simeononsecurity.com/effective-ai-course-start/)
 
 **Dê ao agente de programação um mapa curto antes de pedir alterações.** O arquivo de instruções do repositório deve indicar a fonte oficial, os arquivos relevantes, o comando de teste e os limites. Não copie o projeto inteiro nem inclua segredos.
 
@@ -120,4 +120,4 @@ Ainda não edite os arquivos.
 
 **Continue com [Pacotes de tarefas para agentes de IA](/articles/effective-ai-task-packets/)** para transformar o requisito aprovado em uma solicitação de edição delimitada.
 
-**Navegação do curso:** [Anterior: Projetos de chat](/articles/effective-ai-chat-projects/), [Visão geral do curso](/effective-ai-course-start/).
+**Navegação do curso:** [Anterior: Projetos de chat](/articles/effective-ai-chat-projects/), [Visão geral do curso](https://simeononsecurity.com/effective-ai-course-start/).

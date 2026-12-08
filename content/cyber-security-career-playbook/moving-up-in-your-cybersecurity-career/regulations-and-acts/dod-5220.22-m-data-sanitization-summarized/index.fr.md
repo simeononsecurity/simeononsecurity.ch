@@ -12,7 +12,7 @@ coverCaption: ""
 
 La spécification **Department of Defense (DoD) 5220.22-M** est une norme d'assainissement des données qui décrit le processus d'effacement sécurisé des données des supports de stockage numériques. Elle est conçue pour garantir que les informations sensibles ne puissent pas être récupérées par des personnes non autorisées. La spécification couvre une large gamme de supports de stockage numériques, y compris **les disques durs, les disques à semi-conducteurs et les supports amovibles tels que les clés USB et les disquettes**.
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## Qu'est-ce que la spécification DoD 5220.22-M ?
 

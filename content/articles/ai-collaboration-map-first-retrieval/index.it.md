@@ -12,7 +12,7 @@ coverAlt: "Illustrazione di professionisti che esaminano il lavoro condiviso di 
 coverCaption: ""
 ---
 
-[Torna al corso sulla collaborazione con l'AI](/ai-collaboration-course-start/)
+[Torna al corso sulla collaborazione con l'AI](https://simeononsecurity.com/ai-collaboration-course-start/)
 
 **Aggiungi il recupero dopo che i controlli di pubblicazione funzionano.** Parti da MAP-01 e dagli ID esatti delle fonti, poi usa la ricerca nativa per i record sconosciuti. La generazione aumentata dal recupero, o RAG, resta un livello opzionale di scoperta. Il proprietario della fonte determina l'autorità e il responsabile della pubblicazione controlla le fonti attuali prima delle scritture che producono conseguenze. Questa lezione vale per entrambi i percorsi di laboratorio.
 

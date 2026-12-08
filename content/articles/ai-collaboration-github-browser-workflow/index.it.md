@@ -12,7 +12,7 @@ coverAlt: "Illustrazione di professionisti che revisionano un progetto condiviso
 coverCaption: ""
 ---
 
-[Torna al corso sulla collaborazione con l'IA](/ai-collaboration-course-start/)
+[Torna al corso sulla collaborazione con l'IA](https://simeononsecurity.com/ai-collaboration-course-start/)
 
 **I collaboratori non programmatori applicano le stesse regole di autorità attraverso il browser.** Leggi le fonti GitHub, prepara una bozza con uno strumento di chat approvato e invia un'issue o una modifica su un branch. Il maintainer esegue i controlli e pubblica dopo la revisione. Usa questo workflow dopo aver attivato la protezione del repository, così l'accesso dal browser non aggira i controlli dell'agente di codifica.
 

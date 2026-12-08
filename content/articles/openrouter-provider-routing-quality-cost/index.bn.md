@@ -224,4 +224,4 @@ B =  $3.84 / 7 = $0.55
 4. **গ্রহণযোগ্য ফলপ্রতি খরচ লিখে রাখুন**, সঙ্গে বিলম্ব, ক্যাশ ব্যবহার এবং ব্যর্থতার ধরনও।
 5. **পরিবর্তনের পরে আবার যাচাই করুন**, যেমন মডেলের সংস্করণ, পরিষেবার আচরণ বা প্রোভাইডারের দাম বদলালে।
 
-**আরও AI fundamentals-এর জন্য** [AI-এর মৌলিক ধারণা](/secai-plus/basic-ai-concepts/) পড়ুন। Agent permission এবং validation control-এর জন্য [AI সিস্টেমের সুরক্ষা](/secai-plus/securing-ai-systems/) পড়ুন।
+**আরও AI fundamentals-এর জন্য** [AI-এর মৌলিক ধারণা](https://simeononsecurity.com/secai-plus/basic-ai-concepts/) পড়ুন। Agent permission এবং validation control-এর জন্য [AI সিস্টেমের সুরক্ষা](https://simeononsecurity.com/secai-plus/securing-ai-systems/) পড়ুন।

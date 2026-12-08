@@ -196,4 +196,4 @@ Przed usunięciem grupy zasobów laboratorium wyeksportuj dowody, które chcesz 
 
 **Najpierw dokończ jedno udokumentowane dochodzenie**, zanim dodasz kolejne obciążenie. Następnie dodaj serwer, ćwiczenie z tożsamością albo regułę wykrywania z jasno określonym warunkiem testowym. Zapisz, czego uczy nowy składnik i ile kosztuje.
 
-Skorzystaj z [przewodnika po laboratorium IT](/it-career-playbook/getting-started-in-it/building-an-it-home-lab/) do ćwiczeń infrastrukturalnych oraz z [poradnika CV dla IT](/it-career-playbook/getting-a-job-in-it/it-resume-writing-tips/), aby przedstawić swoją pracę. Kolejny projekt ogranicz do zakresu, który da się wyjaśnić od konfiguracji, przez dowody, po sprzątanie.
+Skorzystaj z [przewodnika po laboratorium IT](https://simeononsecurity.com/it-career-playbook/getting-started-in-it/building-an-it-home-lab/) do ćwiczeń infrastrukturalnych oraz z [poradnika CV dla IT](https://simeononsecurity.com/it-career-playbook/getting-a-job-in-it/it-resume-writing-tips/), aby przedstawić swoją pracę. Kolejny projekt ogranicz do zakresu, który da się wyjaśnić od konfiguracji, przez dowody, po sprzątanie.

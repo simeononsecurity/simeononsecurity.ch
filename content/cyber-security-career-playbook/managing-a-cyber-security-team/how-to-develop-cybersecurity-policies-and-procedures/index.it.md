@@ -11,7 +11,7 @@ coverAlt: "Un'illustrazione a fumetti raffigurante uno scudo che protegge un ser
 coverCaption: "Proteggere la rete: Difendersi dalle minacce informatiche con politiche efficaci"
 ---
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## Politiche e procedure di cybersecurity: Come svilupparne una
 

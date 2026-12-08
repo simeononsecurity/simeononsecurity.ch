@@ -12,7 +12,7 @@ coverAlt: "Ilustrație cu profesioniști care revizuiesc munca comună la un pro
 coverCaption: ""
 ---
 
-[Înapoi la cursul de colaborare AI](/ai-collaboration-course-start/)
+[Înapoi la cursul de colaborare AI](https://simeononsecurity.com/ai-collaboration-course-start/)
 
 **Contribuitorul fixează PROP-042 înainte ca responsabilii să îl aprobe.** Un editor Confluence actualizează cerințele, un responsabil GitHub îmbină implementarea, iar echipa de operațiuni publică runbook-ul. Jira înregistrează fiecare pas. Fă acest lucru după ce verifici permisiunile, deoarece cele trei sisteme nu formează o tranzacție atomică. Registrul de publicare face vizibile livrările incomplete.
 

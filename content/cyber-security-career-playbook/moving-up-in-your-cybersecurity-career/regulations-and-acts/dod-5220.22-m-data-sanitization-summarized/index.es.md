@@ -12,7 +12,7 @@ coverCaption: ""
 
 La especificación **Department of Defense (DoD) 5220.22-M** es una norma de saneamiento de datos que describe el proceso de borrado seguro de datos de medios de almacenamiento digital. Está diseñada para garantizar que la información confidencial no pueda ser recuperada por personas no autorizadas. La especificación cubre una amplia gama de medios de almacenamiento digital, incluyendo **unidades de disco duro, unidades de estado sólido y medios extraíbles como unidades USB y disquetes**.
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## ¿Qué es la especificación DoD 5220.22-M?
 

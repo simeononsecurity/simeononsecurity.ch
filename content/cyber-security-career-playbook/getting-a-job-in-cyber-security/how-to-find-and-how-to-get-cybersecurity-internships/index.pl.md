@@ -10,7 +10,7 @@ coverAlt: "Obrazek w stylu kreskówki przedstawiający studenta w pelerynie supe
 coverCaption: "Odblokuj swoją przyszłość w cyberbezpieczeństwie dzięki cennym stażom!"
 ---
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## Staże w obszarze cyberbezpieczeństwa: Gdzie znaleźć i jak je zdobyć
 

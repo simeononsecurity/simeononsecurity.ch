@@ -489,16 +489,16 @@ grep -aE 'Hashrate|accepted|Pool:' /var/log/pearl-miner.log | tail -20
 3. **अपने मापे हुए हैशरेट वाला पूल पोर्ट चुनें:** **[Pearl के लिए LuckyPool](https://pearl.luckypool.io)**
 4. **फैसले से पहले पूल का हैशरेट वितरण तुलना करें:** **[Pearl माइनिंग पूल आँकड़े](https://miningpoolstats.stream/pearl)**
 5. **पहले बिजली की लागत निकालें**, क्योंकि वही लाभप्रदता तय करती है: **[कम बिजली वाले लाभदायक पैसिव इनकम बॉक्स का निर्माण](/other/creating-profitable-low-powered-crypto-miners/)**
-6. **उपयोगी कार्य वाली माइनिंग की हमारी अन्य गाइड से मल्टी-GPU ट्यूनिंग सीखें:** **[कई GPU से Spacemesh कुशलतापूर्वक माइन करें](/other/efficient-spacemesh-mining-multiple-gpus-guide/)**
+6. **उपयोगी कार्य वाली माइनिंग की हमारी अन्य गाइड से मल्टी-GPU ट्यूनिंग सीखें:** **[कई GPU से Spacemesh कुशलतापूर्वक माइन करें](https://simeononsecurity.com/other/efficient-spacemesh-mining-multiple-gpus-guide/)**
 
 ## संबंधित लेख
 
 | लेख | विषय |
 |---|---|
-| **[कई GPU से Spacemesh कुशलतापूर्वक माइन करें](/other/efficient-spacemesh-mining-multiple-gpus-guide/)** | दूसरी उपयोगी-कार्य ब्लॉकचेन पर मल्टी-GPU ट्यूनिंग और बिजली प्रबंधन |
+| **[कई GPU से Spacemesh कुशलतापूर्वक माइन करें](https://simeononsecurity.com/other/efficient-spacemesh-mining-multiple-gpus-guide/)** | दूसरी उपयोगी-कार्य ब्लॉकचेन पर मल्टी-GPU ट्यूनिंग और बिजली प्रबंधन |
 | **[कम बिजली वाले लाभदायक पैसिव इनकम बॉक्स का निर्माण](/other/creating-profitable-low-powered-crypto-miners/)** | खरीद से पहले बिजली लागत के अनुसार माइनिंग हार्डवेयर चुनें |
 | **[2026 में स्थानीय AI: 27B मॉडल Sonnet 4.6 से बेहतर](/articles/local-ai-2026-build-your-rig-now/)** | माइनिंग के बजाय स्थानीय अनुमान चलाने पर वही GPU क्या करते हैं |
-| **[Android पर Verus माइन करें: स्मार्टफोन माइनिंग की आसान गाइड](/other/mine-verus-on-android-guide/)** | अपने मौजूदा हार्डवेयर पर CPU माइनिंग |
+| **[Android पर Verus माइन करें: स्मार्टफोन माइनिंग की आसान गाइड](https://simeononsecurity.com/other/mine-verus-on-android-guide/)** | अपने मौजूदा हार्डवेयर पर CPU माइनिंग |
 
 ## संदर्भ
 

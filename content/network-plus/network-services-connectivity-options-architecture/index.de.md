@@ -11,7 +11,7 @@ coverAlt: "Eine Cartoon-Illustration, die verschiedene Netzwerkkomponenten und C
 coverCaption: "Erschließen Sie das Potenzial von Netzwerkdiensten und Cloud-Konnektivität"
 ---
 
-#### [Click Here to Return To the Network Plus Course Page](/network-plus-start)
+#### [Click Here to Return To the Network Plus Course Page](https://simeononsecurity.com/network-plus-start)
 
 ## Einleitung
 

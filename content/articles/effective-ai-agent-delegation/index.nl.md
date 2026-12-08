@@ -12,7 +12,7 @@ coverAlt: "Een hoofdagent wijst afzonderlijke onderzoeks- en testbeoordelingstak
 coverCaption: ""
 ---
 
-[Terug naar de praktische AI-werkstroomcursus](/effective-ai-course-start/)
+[Terug naar de praktische AI-werkstroomcursus](https://simeononsecurity.com/effective-ai-course-start/)
 
 **Delegeer wanneer een onafhankelijke vraag genoeg werk oplevert voor een aparte sessie.** Een werker-agent onderzoekt bronnen, beoordeelt tests of maakt binnen de eigen context een afgebakende wijziging. De hoofdagent controleert en integreert het resultaat. Deze les vergelijkt documentatie terwijl je hoofdsessie de kleine labtaak behoudt.
 
@@ -114,6 +114,6 @@ Besluit: behoud een korte gedeelde kaart en een Claude-import.
 
 ## Volgende stappen
 
-**Ga verder met [begrensde doelcycli](/articles/effective-ai-bounded-agent-loops/).** Gebruik voor teambeheer buiten dit kleine lab de [AI-samenwerkingsimplementatiecursus](/ai-collaboration-course-start/).
+**Ga verder met [begrensde doelcycli](/articles/effective-ai-bounded-agent-loops/).** Gebruik voor teambeheer buiten dit kleine lab de [AI-samenwerkingsimplementatiecursus](https://simeononsecurity.com/ai-collaboration-course-start/).
 
-**Cursusnavigatie:** [Vorige: uitvoercontrole](/articles/effective-ai-output-verification/), [Cursusoverzicht](/effective-ai-course-start/).
+**Cursusnavigatie:** [Vorige: uitvoercontrole](/articles/effective-ai-output-verification/), [Cursusoverzicht](https://simeononsecurity.com/effective-ai-course-start/).

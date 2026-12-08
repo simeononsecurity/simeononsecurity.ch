@@ -100,4 +100,4 @@ Esses relatos descrevem cartões individuais. Eles não estabelecem um layout un
 
 Se você precisa de um cartão de pagamento para uma capa de telefone, comece com um cartão sem aproximação aprovado pelo emissor ou com uma capa separada. Se modificar um cartão reserva, teste todos os métodos de pagamento restantes antes de carregá-lo como seu único cartão reserva.
 
-Para detalhes relacionados a cartões de pagamento, leia o [guia de cartões virtuais da Privacy.com](/articles/privacy-com-virtual-debit-cards-security-privacy/) e use o [decodificador de tarja magnética](/magnetic-stripe-decoder/) para estudar os dados armazenados nas Trilhas 1 e 2.
+Para detalhes relacionados a cartões de pagamento, leia o [guia de cartões virtuais da Privacy.com](/articles/privacy-com-virtual-debit-cards-security-privacy/) e use o [decodificador de tarja magnética](https://simeononsecurity.com/magnetic-stripe-decoder/) para estudar os dados armazenados nas Trilhas 1 e 2.

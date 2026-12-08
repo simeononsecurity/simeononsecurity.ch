@@ -11,7 +11,7 @@ cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.w
 coverAlt: "网络安全工作空间中，专业人员共同审查项目工作的插图"
 coverCaption: ""
 ---
-[返回 AI 协作课程](/ai-collaboration-course-start/)
+[返回 AI 协作课程](https://simeononsecurity.com/ai-collaboration-course-start/)
 
 **章程获批后，维护者会建立以 GitHub 为先的发布边界。**需求、配置、策略和运行手册放在一个可丢弃的代码库中。贡献者通过 Issues 和拉取请求提出变更。你要明确已批准事实存放的位置，并在接入代理之前阻止未经审查的变更。
 

@@ -12,7 +12,7 @@ coverAlt: "ملاحظة تسليم موجزة بجوار ملفات مشروع �
 coverCaption: ""
 ---
 
-[العودة إلى دورة سير العمل العملي للذكاء الاصطناعي](/effective-ai-course-start/)
+[العودة إلى دورة سير العمل العملي للذكاء الاصطناعي](https://simeononsecurity.com/effective-ai-course-start/)
 
 **نافذة السياق هي النص والمواد الأخرى التي يعالجها النموذج في الدور الحالي.** تشغل المطالبات والتعليمات وتعريفات الأدوات ومقتطفات الملفات ومخرجات الأدوات وسجل المحادثة مساحة من السياق. يشرح هذا الدرس كيفية إبقاء المهمة التالية مركزة وترك تسليم موثوق.
 
@@ -111,4 +111,4 @@ coverCaption: ""
 
 **تابع إلى [إعداد خادم MCP](/articles/effective-ai-mcp-server-setup/)**. ستضيف أداة خارجية للقراءة فقط مع حصر مخرجاتها.
 
-**التنقل في الدورة:** [السابق: مهمة البرمجة الأولى](/articles/effective-ai-coding-agent-first-task/)، [مخطط الدورة](/effective-ai-course-start/).
+**التنقل في الدورة:** [السابق: مهمة البرمجة الأولى](/articles/effective-ai-coding-agent-first-task/)، [مخطط الدورة](https://simeononsecurity.com/effective-ai-course-start/).

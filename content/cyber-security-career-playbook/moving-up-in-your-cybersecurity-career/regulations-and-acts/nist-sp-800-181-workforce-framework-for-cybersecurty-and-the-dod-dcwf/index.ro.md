@@ -10,7 +10,7 @@ coverAlt: "Un grup de diverși profesioniști care colaborează la un proiect de
 coverCaption: "Eliberarea potențialului: Împuternicirea profesioniștilor în domeniul securității cibernetice pentru succes"
 ---
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## Introducere
 

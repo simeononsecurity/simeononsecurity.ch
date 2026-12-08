@@ -12,7 +12,7 @@ coverAlt: "Ilustração de profissionais revisando o trabalho compartilhado de u
 coverCaption: ""
 ---
 
-[Voltar ao curso de colaboração com IA](/ai-collaboration-course-start/)
+[Voltar ao curso de colaboração com IA](https://simeononsecurity.com/ai-collaboration-course-start/)
 
 **Comece com um charter de piloto aprovado**, não com a instalação de um conector. Você, um product owner, um operations owner e um repository maintainer estabelecem um serviço de exportação fictício. Faça isso antes de qualquer trilha de implementação, em um repositório descartável e em um sandbox de trabalho. O objetivo é separar requisitos aprovados, sugestões e comportamento implementado.
 

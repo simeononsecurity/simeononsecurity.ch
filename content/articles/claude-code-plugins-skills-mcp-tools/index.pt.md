@@ -286,7 +286,7 @@ record:
 
 **Escolha uma falha recorrente e um teste de aceitação.** Teste a extensão correspondente em um projeto descartável, depois mantenha a menor combinação que melhora o resultado. Adicione gestão de conhecimento, geração de mídia ou automação somente quando o trabalho exigir essas saídas.
 
-**Para orientação relacionada,** leia a [comparação de agentes de código CLI](/articles/cli-coding-agents-comparison/) ao escolher o agente. Use o [curso de colaboração com IA](/ai-collaboration-course-start/) para trabalhar com requisitos, evidências e responsabilidades de revisão.
+**Para orientação relacionada,** leia a [comparação de agentes de código CLI](/articles/cli-coding-agents-comparison/) ao escolher o agente. Use o [curso de colaboração com IA](https://simeononsecurity.com/ai-collaboration-course-start/) para trabalhar com requisitos, evidências e responsabilidades de revisão.
 
 {{< centerbutton href="/ai-collaboration-course-start/" >}}
 Leia o curso de colaboração com IA

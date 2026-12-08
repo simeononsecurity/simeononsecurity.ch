@@ -11,7 +11,7 @@ coverAlt: "相互接続されたネットワーク機器とその間を流れる
 coverCaption: "デジタルハイウェイをナビゲートするネットワーク・ルーティングの最適化"
 ---
 
-#### [Click Here to Return To the Network Plus Course Page](/network-plus-start)
+#### [Click Here to Return To the Network Plus Course Page](https://simeononsecurity.com/network-plus-start)
 
 #はじめに
 

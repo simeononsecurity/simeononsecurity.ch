@@ -12,7 +12,7 @@ coverAlt: "Niejasne polecenie przepisane jako krótki pakiet zadań ze źródłe
 coverCaption: ""
 ---
 
-[Powrót do kursu praktycznych przepływów pracy z AI](/effective-ai-course-start/)
+[Powrót do kursu praktycznych przepływów pracy z AI](https://simeononsecurity.com/effective-ai-course-start/)
 
 **Dobre polecenie opisuje pracę i sposób oceny wyniku.** Więcej słów nie uzupełni brakującego zakresu. Ta lekcja zmienia niejasne polecenie w pakiet zadań do laboratorium kursu.
 
@@ -116,4 +116,4 @@ Raport: zmienione pliki, polecenia, zaobserwowane wyniki i nierozwiązane kwesti
 
 **Przejdź do lekcji [Twoje pierwsze zadanie z agentem programistycznym](/articles/effective-ai-coding-agent-first-task/)**. Użyj pakietu, aby przeprowadzić niewielką zmianę w laboratorium.
 
-**Nawigacja kursu:** [Wstecz: Kontekst repozytorium](/articles/effective-ai-agents-md-context/), [Plan kursu](/effective-ai-course-start/).
+**Nawigacja kursu:** [Wstecz: Kontekst repozytorium](/articles/effective-ai-agents-md-context/), [Plan kursu](https://simeononsecurity.com/effective-ai-course-start/).

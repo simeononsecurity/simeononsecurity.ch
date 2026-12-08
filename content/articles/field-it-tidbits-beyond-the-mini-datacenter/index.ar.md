@@ -143,4 +143,4 @@ ______
 - [الجزء الثالث: الاتصال وأمن البيانات لعقد الحوسبة الطرفية](/articles/field-deployable-connectivity-and-data-security-for-edge-nodes/)
 - [الجزء الرابع: إرشادات تقنية المعلومات الميدانية لما بعد مركز البيانات المصغر](/articles/field-it-tidbits-beyond-the-mini-datacenter/) (هذه الصفحة)
 
-إذا كانت الخطوة التالية هي بناء جدار حماية pfSense متنقل، فسيكون [تجميع pfSense 10G الاقتصادي باستخدام HP t740](/guides/budget-friendly-10g-pfsense-build-hp-t740/) نقطة بداية عملية ومختبرة. لاختيار أجهزة المختبر المنزلي المناسبة لطاولة العمل أو للمجموعة الميدانية، راجع [أفضل معدات المختبر المنزلي](/articles/ultimate-tech-homelab-guide/).
+إذا كانت الخطوة التالية هي بناء جدار حماية pfSense متنقل، فسيكون [تجميع pfSense 10G الاقتصادي باستخدام HP t740](https://simeononsecurity.com/guides/budget-friendly-10g-pfsense-build-hp-t740/) نقطة بداية عملية ومختبرة. لاختيار أجهزة المختبر المنزلي المناسبة لطاولة العمل أو للمجموعة الميدانية، راجع [أفضل معدات المختبر المنزلي](/articles/ultimate-tech-homelab-guide/).

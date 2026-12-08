@@ -11,7 +11,7 @@ coverAlt: "Grupa profesjonalistów pracujących razem, aby chronić tarczę symb
 coverCaption: "Uwolnij moc współpracy w zakresie ochrony cyberbezpieczeństwa."
 ---
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## Czy powinienem outsourcować jakąkolwiek część cyberbezpieczeństwa?
 

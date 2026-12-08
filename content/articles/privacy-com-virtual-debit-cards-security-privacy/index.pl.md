@@ -80,7 +80,7 @@ Większość materiałów traktuje karty wirtualne jako ogólne narzędzie prywa
 
 **CVV potwierdza, że ktoś fizycznie posiadał kartę** w momencie jej wydania. Nie jest przechowywany na pasku magnetycznym, dlatego skimmer kopiujący pasek nigdy go nie uzyska.
 
-*Sprawdź to wszystko samodzielnie za pomocą **[Dekoder i enkoder paska magnetycznego](/magnetic-stripe-decoder/)**, który analizuje ścieżki 1 i 2, dekoduje cyfry kodu usługi i ponownie koduje wynik. Działa całkowicie w przeglądarce, co ma znaczenie, bo to pełna zawartość karty płatniczej.*
+*Sprawdź to wszystko samodzielnie za pomocą **[Dekoder i enkoder paska magnetycznego](https://simeononsecurity.com/magnetic-stripe-decoder/)**, który analizuje ścieżki 1 i 2, dekoduje cyfry kodu usługi i ponownie koduje wynik. Działa całkowicie w przeglądarce, co ma znaczenie, bo to pełna zawartość karty płatniczej.*
 
 {{< figure src="payment-card-data-anatomy-pan-cvv-tracks.webp" alt="Schemat pokazujący elementy karty płatniczej, w tym główny numer konta, datę ważności, CVV oraz trzy ścieżki paska magnetycznego z informacją, co każda z nich zawiera" >}}
 
@@ -102,7 +102,7 @@ Dwa czynniki kończą tę erę:
 | **Europa** | Paski zaczęły znikać z kart Mastercard w 2024 roku |
 | **Stany Zjednoczone** | Banki przestaną je wydawać od 2027 roku |
 
-*Pasek został zastąpiony przez chip i płatności zbliżeniowe, ponieważ kopiowanie paska nie wymaga żadnych umiejętności poza posiadaniem czytnika. Nasze **[narzędzie do paska magnetycznego](/magnetic-stripe-decoder/)** pokazuje, jak niewiele danych potrzeba, by odtworzyć działającą ścieżkę.*
+*Pasek został zastąpiony przez chip i płatności zbliżeniowe, ponieważ kopiowanie paska nie wymaga żadnych umiejętności poza posiadaniem czytnika. Nasze **[narzędzie do paska magnetycznego](https://simeononsecurity.com/magnetic-stripe-decoder/)** pokazuje, jak niewiele danych potrzeba, by odtworzyć działającą ścieżkę.*
 
 {{< figure src="magnetic-stripe-track-layout-track1-track2.webp" alt="Schemat paska magnetycznego pokazujący fizyczne położenie ścieżek pierwszej, drugiej i trzeciej wraz z układem pól każdej ścieżki, w tym znaków startowych, PAN, nazwy, daty ważności i kodu usługi" >}}
 
@@ -220,7 +220,7 @@ Opcja dekodera **Uwzględnij obliczony LRC** dodaje drukowalny znak LRC do wyjś
 
 **Używaj dekodera do pisania ciągów testowych, nie prawdziwych kart płatniczych.** Narzędzie przyjmuje pola, odbudowuje Ścieżkę 1 i Ścieżkę 2, dodaje opcjonalne sentinele i oblicza LRC. Działa lokalnie w przeglądarce.
 
-1. Otwórz **[Dekoder i koder paska magnetycznego](/magnetic-stripe-decoder/)**.
+1. Otwórz **[Dekoder i koder paska magnetycznego](https://simeononsecurity.com/magnetic-stripe-decoder/)**.
 2. Wybierz **Załaduj kartę testową**. Narzędzie wypełni się syntetycznym numerem PAN `4111111111111111`, nazwą `TEST/USER`, datą ważności `2912`, kodem usługi `201` oraz testowymi danymi dowolnymi.
 3. Włącz **Uwzględnij znaczniki początku i końca**, aby wyświetlić fizyczne granice rekordu.
 4. Włącz **Uwzględnij obliczony LRC**, aby dołączyć obliczony znak kontrolny.
@@ -326,7 +326,7 @@ Dwie operacyjne szczegóły warte zapamiętania:
 
 **Ustaw zarówno limit na transakcję, jak i miesięczny na każdej karcie powiązanej z subskrypcją.** Cicha podwyżka ceny przez sprzedawcę trafia na limit, a nie na twój rachunek, i zauważysz to po nieudanym obciążeniu, a nie po brakującej pozycji na wyciągu.
 
-*Nasz **[Moduł bezpieczeństwa finansów osobistych](/personal-security-course/personal-finance/)** umieszcza to obok blokad kredytowych i tokenizacji kart jako trzy mechanizmy ograniczające, do czego pojedynczy skompromitowany sprzedawca ma dostęp.*
+*Nasz **[Moduł bezpieczeństwa finansów osobistych](https://simeononsecurity.com/personal-security-course/personal-finance/)** umieszcza to obok blokad kredytowych i tokenizacji kart jako trzy mechanizmy ograniczające, do czego pojedynczy skompromitowany sprzedawca ma dostęp.*
 
 ## Opłaty cykliczne i autoryzacje
 
@@ -400,7 +400,7 @@ Warto wymienić dwie certyfikacje, bo są niezależnie weryfikowalne, a nie tylk
 
 *Praktyczny powód, by sprawdzić bank wydający, to weryfikacja. Każdy może twierdzić, że prowadzi program kartowy, a nazwa wydawcy na karcie to to, co potwierdzasz z bankiem w dokumentach.*
 
-Sprawdź schemat i bank po prefiksie PAN za pomocą **[Dekoder paska magnetycznego](/magnetic-stripe-decoder/)**, który pokazuje główny zakres schematu i weryfikuje cyfrę kontrolną Luhna.
+Sprawdź schemat i bank po prefiksie PAN za pomocą **[Dekoder paska magnetycznego](https://simeononsecurity.com/magnetic-stripe-decoder/)**, który pokazuje główny zakres schematu i weryfikuje cyfrę kontrolną Luhna.
 
 ## Odzyskiwanie konta i zależność od dostawcy
 
@@ -462,12 +462,12 @@ Traktuj rachunek finansujący, metody odzyskiwania konta, alerty i listę kart j
 
 ## Kolejne Kroki
 
-1. **Sprawdź dane ścieżki na własnej karcie** i zobacz dokładnie, co zawiera pasek magnetyczny: **[Dekoder i enkoder paska magnetycznego](/magnetic-stripe-decoder/)**
-2. **Zamroź swój kredyt**, jeśli jeszcze tego nie zrobiłeś, co jest silniejszą kontrolą przed oszustwami przy zakładaniu nowych kont: **[Bezpieczeństwo finansów osobistych](/personal-security-course/personal-finance/)**
+1. **Sprawdź dane ścieżki na własnej karcie** i zobacz dokładnie, co zawiera pasek magnetyczny: **[Dekoder i enkoder paska magnetycznego](https://simeononsecurity.com/magnetic-stripe-decoder/)**
+2. **Zamroź swój kredyt**, jeśli jeszcze tego nie zrobiłeś, co jest silniejszą kontrolą przed oszustwami przy zakładaniu nowych kont: **[Bezpieczeństwo finansów osobistych](https://simeononsecurity.com/personal-security-course/personal-finance/)**
 3. **Zastosuj dyscyplinę priorytetów**, aby zdecydować, ile wysiłku warto włożyć w tę sprawę w twojej sytuacji: **[Priorytetowa lista kontrolna bezpieczeństwa osobistego](/articles/personal-security-checklist-prioritized-2026/)**
 4. **Przejrzyj plany i aktualne warunki Privacy.com** przed subskrypcją: **[Privacy.com](https://www.privacy.com/virtual-card)**
 5. **Sprawdź, czy twoje dane nie pojawiły się już w wycieku**, zanim założysz, że nie jesteś dotknięty: **[Have I Been Pwned](https://haveibeenpwned.com)**
-6. **Przeczytaj listę kontrolną bezpieczeństwa płatności** dla organizacyjnego odpowiednika: **[Lista kontrolna reagowania na incydenty](/checklists/incident-response-checklist/)**
+6. **Przeczytaj listę kontrolną bezpieczeństwa płatności** dla organizacyjnego odpowiednika: **[Lista kontrolna reagowania na incydenty](https://simeononsecurity.com/checklists/incident-response-checklist/)**
 
 ## Źródła
 

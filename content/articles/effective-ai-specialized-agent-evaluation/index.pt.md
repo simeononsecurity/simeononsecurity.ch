@@ -12,7 +12,7 @@ coverAlt: "Planilha com as ferramentas, a memória armazenada, os gatilhos, os r
 coverCaption: ""
 ---
 
-[Voltar ao Curso Prático de Fluxos de Trabalho com IA](/effective-ai-course-start/)
+[Voltar ao Curso Prático de Fluxos de Trabalho com IA](https://simeononsecurity.com/effective-ai-course-start/)
 
 **Escolha um agente especializado de acordo com a tarefa e os acessos necessários.** Um agente de trabalho que analisa um arquivo difere de um sistema persistente que recebe mensagens, armazena memória e executa ações agendadas. Esta lição opcional usa OpenClaw e Hermes Agent como exemplos e, em seguida, apresenta uma planilha de avaliação pré-instalação.
 
@@ -105,4 +105,4 @@ A tabela descreve pontos de revisão, não padrões de segurança equivalentes. 
 
 **Continue com o [projeto final do fluxo de trabalho com IA](/articles/effective-ai-capstone/)**. Para uma comparação mais ampla de ambientes de execução, consulte o [guia de ambientes para agentes](/articles/best-ai-agent-harnesses/).
 
-**Navegação do curso:** [Anterior: Ciclos delimitados](/articles/effective-ai-bounded-agent-loops/), [Plano do curso](/effective-ai-course-start/).
+**Navegação do curso:** [Anterior: Ciclos delimitados](/articles/effective-ai-bounded-agent-loops/), [Plano do curso](https://simeononsecurity.com/effective-ai-course-start/).

@@ -10,7 +10,7 @@ coverAlt: "Un personaggio dei cartoni animati che indossa un mantello da superer
 coverCaption: "Liberate il vostro potenziale nei colloqui di cybersecurity."
 ---
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## Domande sui colloqui di cybersecurity: Risposte e consigli
 

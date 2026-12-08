@@ -10,7 +10,7 @@ coverAlt: "Een stripfiguur die een superheldencape draagt en een schild vasthoud
 coverCaption: "Ontgrendel je potentieel in cyberbeveiligingsinterviews."
 ---
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## Vragen over cyberbeveiliging: Antwoorden & Advies
 

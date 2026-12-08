@@ -10,7 +10,7 @@ coverAlt: " Een stripfiguur die cyberbedreigingen overwint met een schild en zwa
 coverCaption: "Stel jezelf in staat, overwin cyberbedreigingen!"
 ---
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 **Nieuwe vaardigheden leren en certificaten verdienen als cyberbeveiligingsprofessional**
 

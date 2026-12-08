@@ -12,7 +12,7 @@ coverAlt: "Un agent principal atribuie separat sarcini de cercetare și revizuir
 coverCaption: ""
 ---
 
-[Înapoi la cursul practic despre fluxurile de lucru AI](/effective-ai-course-start/)
+[Înapoi la cursul practic despre fluxurile de lucru AI](https://simeononsecurity.com/effective-ai-course-start/)
 
 **Deleagă atunci când o întrebare independentă justifică o sesiune separată.** Un agent lucrător inspectează surse, revizuiește teste sau pregătește o modificare limitată în propriul context. Agentul principal verifică și integrează rezultatul. Această lecție compară documentații, în timp ce sesiunea principală păstrează sarcina mică de laborator.
 
@@ -114,6 +114,6 @@ Decizie: păstrează o hartă comună scurtă și un import Claude.
 
 ## Pașii următori
 
-**Continuă cu [buclă de obiective delimitate](/articles/effective-ai-bounded-agent-loops/).** Pentru guvernanța echipei dincolo de acest laborator mic, folosește [cursul de implementare a colaborării AI](/ai-collaboration-course-start/).
+**Continuă cu [buclă de obiective delimitate](/articles/effective-ai-bounded-agent-loops/).** Pentru guvernanța echipei dincolo de acest laborator mic, folosește [cursul de implementare a colaborării AI](https://simeononsecurity.com/ai-collaboration-course-start/).
 
-**Navigarea cursului:** [Anterior: verificarea rezultatului](/articles/effective-ai-output-verification/), [Structura cursului](/effective-ai-course-start/).
+**Navigarea cursului:** [Anterior: verificarea rezultatului](/articles/effective-ai-output-verification/), [Structura cursului](https://simeononsecurity.com/effective-ai-course-start/).

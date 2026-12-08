@@ -12,7 +12,7 @@ coverAlt: "网络安全工作环境中，专业人士共同审查项目工作的
 coverCaption: ""
 ---
 
-[返回 AI 协作课程](/ai-collaboration-course-start/)
+[返回 AI 协作课程](https://simeononsecurity.com/ai-collaboration-course-start/)
 
 **将编程智能体连接到经过审查的来源**，而不是用于发布的身份。贡献者加载 POL-01，捕获受保护基线，并在分支中起草 PROP-042。维护者会在常规提案开始前安装一致性检查。本课说明如何保留证据并发现实现不一致。
 

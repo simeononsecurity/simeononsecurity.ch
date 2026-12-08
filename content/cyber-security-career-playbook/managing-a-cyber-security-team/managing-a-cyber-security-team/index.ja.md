@@ -11,7 +11,7 @@ coverAlt: "サイバーセキュリティの専門家チームが協力してサ
 coverCaption: "サイバーセキュリティ・チームの力を解き放て！共に強くなろう"
 ---
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## サイバーセキュリティチームを管理する - やるべきこと、知っておくべきこと
 

@@ -80,7 +80,7 @@ Majoritatea articolelor tratează cardurile virtuale ca un instrument general de
 
 **CVV este ceea ce dovedește că cineva a ținut fizic cardul** când a fost emis. Nu este stocat pe banda magnetică, motiv pentru care un skimmer care copiază banda nu îl obține niciodată.
 
-*Inspectează toate acestea singur cu **[Decodor și codificator pentru banda magnetică](/magnetic-stripe-decoder/)**, care analizează Pista 1 și Pista 2, decodează cifrele codului de serviciu și re-codifică rezultatul. Rulează complet în browserul tău, ceea ce contează deoarece acesta este conținutul complet al unui card de plată.*
+*Inspectează toate acestea singur cu **[Decodor și codificator pentru banda magnetică](https://simeononsecurity.com/magnetic-stripe-decoder/)**, care analizează Pista 1 și Pista 2, decodează cifrele codului de serviciu și re-codifică rezultatul. Rulează complet în browserul tău, ceea ce contează deoarece acesta este conținutul complet al unui card de plată.*
 
 {{< figure src="payment-card-data-anatomy-pan-cvv-tracks.webp" alt="Diagramă care arată elementele unui card de plată, inclusiv numărul principal al contului, data de expirare, CVV și cele trei piste ale benzii magnetice cu ce conține fiecare" >}}
 
@@ -102,7 +102,7 @@ Două evoluții pun capăt acestei tehnologii:
 | **Europa** | Benzile au început să dispară de pe cardurile Mastercard în 2024 |
 | **Statele Unite** | Băncile vor înceta să le emită începând cu 2027 |
 
-*Banda a fost înlocuită de cip și plăți contactless deoarece copierea ei nu necesită altă abilitate decât de a deține un cititor. Instrumentul nostru **[instrument pentru banda magnetică](/magnetic-stripe-decoder/)** arată cât de puține date sunt necesare pentru a reconstrui o pistă funcțională.*
+*Banda a fost înlocuită de cip și plăți contactless deoarece copierea ei nu necesită altă abilitate decât de a deține un cititor. Instrumentul nostru **[instrument pentru banda magnetică](https://simeononsecurity.com/magnetic-stripe-decoder/)** arată cât de puține date sunt necesare pentru a reconstrui o pistă funcțională.*
 
 {{< figure src="magnetic-stripe-track-layout-track1-track2.webp" alt="Diagramă a unei benzi magnetice care arată poziția fizică a pistelor unu, doi și trei, cu structura câmpurilor fiecărei piste, inclusiv sentinele, PAN, numele, expirarea și codul de serviciu" >}}
 
@@ -220,7 +220,7 @@ Opțiunea decodorului **Include LRC calculat** adaugă caracterul LRC imprimabil
 
 **Folosește decodorul pentru a scrie șiruri de test, nu carduri de plată reale.** Instrumentul acceptă câmpuri, reconstruiește Pista 1 și Pista 2, adaugă sentinele opționale și calculează LRC. Rulează local în browser.
 
-1. Deschide **[Decodor și codificator pentru banda magnetică](/magnetic-stripe-decoder/)**.
+1. Deschide **[Decodor și codificator pentru banda magnetică](https://simeononsecurity.com/magnetic-stripe-decoder/)**.
 2. Selectează **Load Test Card**. Aceasta completează instrumentul cu PAN-ul sintetic `4111111111111111`, numele `TEST/USER`, data de expirare `2912`, codul de serviciu `201` și datele discreționare de test.
 3. Activează **Include start and end sentinels** pentru a afișa limitele fizice ale înregistrării.
 4. Activează **Include calculated LRC** pentru a adăuga caracterul de verificare calculat.
@@ -326,7 +326,7 @@ Două detalii operaționale demne de știut:
 
 **Setează atât o limită per tranzacție cât și o limită lunară pe orice card legat de un abonament.** O creștere silențioasă a prețului de către comerciant lovește limita, nu soldul tău, și observi asta printr-o plată eșuată în loc să lipsească o linie pe extras.
 
-*Modulul nostru **[Securitatea finanțelor personale](/personal-security-course/personal-finance/)** plasează acest control alături de blocarea creditului și tokenizarea cardului ca cele trei controale care limitează ce poate accesa un comerciant compromis.*
+*Modulul nostru **[Securitatea finanțelor personale](https://simeononsecurity.com/personal-security-course/personal-finance/)** plasează acest control alături de blocarea creditului și tokenizarea cardului ca cele trei controale care limitează ce poate accesa un comerciant compromis.*
 
 ## Plăți recurente și autorizări
 
@@ -400,7 +400,7 @@ Două certificări merită menționate pentru că sunt verificabile independent,
 
 *Motivul practic pentru a verifica banca emitentă este confirmarea. Oricine poate pretinde că administrează un program de carduri, iar numele emitentului de pe card este ceea ce confirmați cu banca menționată în documente.*
 
-Inspectați schema și banca după prefixul PAN folosind **[Decodor pentru banda magnetică](/magnetic-stripe-decoder/)**, care raportează intervalul schemei majore și validează cifra de control Luhn.
+Inspectați schema și banca după prefixul PAN folosind **[Decodor pentru banda magnetică](https://simeononsecurity.com/magnetic-stripe-decoder/)**, care raportează intervalul schemei majore și validează cifra de control Luhn.
 
 ## Recuperarea contului și dependența de furnizor
 
@@ -462,12 +462,12 @@ Verifică împreună contul de finanțare, metodele de recuperare a contului, al
 
 ## Pașii următori
 
-1. **Inspectați datele de pe banda cardului dvs.** și vedeți exact ce conține o bandă magnetică: **[Decodor și encoder pentru bandă magnetică](/magnetic-stripe-decoder/)**
-2. **Blocați-vă creditul** dacă nu ați făcut-o deja, aceasta fiind o măsură mai puternică împotriva fraudei la conturi noi: **[Securitatea finanțelor personale](/personal-security-course/personal-finance/)**
+1. **Inspectați datele de pe banda cardului dvs.** și vedeți exact ce conține o bandă magnetică: **[Decodor și encoder pentru bandă magnetică](https://simeononsecurity.com/magnetic-stripe-decoder/)**
+2. **Blocați-vă creditul** dacă nu ați făcut-o deja, aceasta fiind o măsură mai puternică împotriva fraudei la conturi noi: **[Securitatea finanțelor personale](https://simeononsecurity.com/personal-security-course/personal-finance/)**
 3. **Aplicați disciplina de prioritizare** pentru a decide cât efort merită situația dvs.: **[Lista de verificare prioritizată pentru securitatea personală](/articles/personal-security-checklist-prioritized-2026/)**
 4. **Revizuiți planurile și termenii actuali Privacy.com** înainte de a vă abona: **[Privacy.com](https://www.privacy.com/virtual-card)**
 5. **Verificați dacă datele dvs. apar deja într-o breșă** înainte de a presupune că nu sunteți afectat: **[Have I Been Pwned](https://haveibeenpwned.com)**
-6. **Citiți lista de verificare pentru securitatea plăților** destinată organizațiilor: **[Lista de verificare pentru răspuns la incidente](/checklists/incident-response-checklist/)**
+6. **Citiți lista de verificare pentru securitatea plăților** destinată organizațiilor: **[Lista de verificare pentru răspuns la incidente](https://simeononsecurity.com/checklists/incident-response-checklist/)**
 
 ## Referințe
 

@@ -277,8 +277,8 @@ ______
 Zacznij od jednej kategorii i jednego ćwiczenia. Dodaj następną kategorię, gdy ukończysz i udokumentujesz pierwszą. Celem jest dogłębna analiza jednego przypadku, a nie lista narzędzi.
 
 - **[Przewodnik Microsoft SOC Home Lab](/articles/microsoft-soc-home-lab-2026/)** opisuje środowisko do tych ćwiczeń.
-- **[Budowa domowego laboratorium IT](/it-career-playbook/getting-started-in-it/building-an-it-home-lab/)** przedstawia infrastrukturę dla laboratorium bezpieczeństwa.
-- **[Wskazówki dotyczące CV w IT](/it-career-playbook/getting-a-job-in-it/it-resume-writing-tips/)** pokazują, jak przedstawić udokumentowane laboratorium jako praktyczne doświadczenie.
+- **[Budowa domowego laboratorium IT](https://simeononsecurity.com/it-career-playbook/getting-started-in-it/building-an-it-home-lab/)** przedstawia infrastrukturę dla laboratorium bezpieczeństwa.
+- **[Wskazówki dotyczące CV w IT](https://simeononsecurity.com/it-career-playbook/getting-a-job-in-it/it-resume-writing-tips/)** pokazują, jak przedstawić udokumentowane laboratorium jako praktyczne doświadczenie.
 - **[Pięć najczęstszych wektorów cyberataków i środki zaradcze](/articles/the-top-five-cyber-attack-vectors-and-mitigations/)** zawęża listę do najczęściej spotykanych wektorów.
 
 **Źródła:** kategorie ataków i ich podtypy opierają się na [przeglądzie najczęstszych cyberataków CrowdStrike](https://www.crowdstrike.com/en-us/cybersecurity-101/cyberattacks/common-cyberattacks/) autorstwa Kurta Bakera. Linki do produktów i materiałów referencyjnych prowadzą do dokumentacji Microsoft.

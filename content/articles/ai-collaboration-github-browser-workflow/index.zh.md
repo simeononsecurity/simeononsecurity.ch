@@ -12,7 +12,7 @@ coverAlt: "插画展示专业人员在网络安全工作环境中审查共享项
 coverCaption: ""
 ---
 
-[返回 AI 协作课程](/ai-collaboration-course-start/)
+[返回 AI 协作课程](https://simeononsecurity.com/ai-collaboration-course-start/)
 
 **不编写代码的贡献者也可通过浏览器遵循相同的权限规则。**你在 GitHub 中读取源文件，使用已批准的聊天工具起草内容，然后提交 Issue 或分支编辑。维护者运行检查，并在审查后发布。请在仓库保护已启用后使用此工作流，确保浏览器访问不会绕过编码代理的控制。
 

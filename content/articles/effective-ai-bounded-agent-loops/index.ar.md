@@ -12,7 +12,7 @@ coverAlt: "حلقة وكيل صغيرة تنتقل من تعديل إلى اخت
 coverCaption: ""
 ---
 
-[العودة إلى الدورة العملية لسير عمل الذكاء الاصطناعي](/effective-ai-course-start/)
+[العودة إلى الدورة العملية لسير عمل الذكاء الاصطناعي](https://simeononsecurity.com/effective-ai-course-start/)
 
 **تكرر حلقة الهدف العمل حتى تنجح نتيجة محددة في الفحص أو يُفعّل شرط للتوقف.** تقرأ الحلقة المفيدة الحالة الحالية، وتنفّذ إجراءً محدودًا، وتفحص النتيجة، وتسجل ما حدث. أما التوجيه المفتوح مثل «واصل المحاولة» فلا يحدد قاعدة موثوقة للإنجاز.
 
@@ -148,4 +148,4 @@ if __name__ == "__main__":
 
 تابع مع [تقييم الوكلاء المتخصصين](/articles/effective-ai-specialized-agent-evaluation/) الاختياري أو انتقل مباشرة إلى [المشروع الختامي لدورة سير عمل الذكاء الاصطناعي](/articles/effective-ai-capstone/). للاطلاع على خيارات بيئات التشغيل، اقرأ [دليل أطر تشغيل الوكلاء](/articles/best-ai-agent-harnesses/).
 
-**التنقل في الدورة:** [السابق: تفويض الوكلاء](/articles/effective-ai-agent-delegation/)، [مخطط الدورة](/effective-ai-course-start/).
+**التنقل في الدورة:** [السابق: تفويض الوكلاء](/articles/effective-ai-agent-delegation/)، [مخطط الدورة](https://simeononsecurity.com/effective-ai-course-start/).

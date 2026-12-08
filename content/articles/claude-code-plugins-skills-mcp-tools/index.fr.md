@@ -286,7 +286,7 @@ record:
 
 **Choisissez un problème récurrent et un test d'acceptation.** Testez l'extension correspondante sur un projet jetable, puis gardez la combinaison minimale qui améliore le résultat. Ajoutez la gestion des connaissances, la génération de médias ou l'automatisation lorsque le travail exige ces sorties.
 
-**Pour des conseils associés**, lisez la [comparaison des agents de programmation CLI](/articles/cli-coding-agents-comparison/) lors du choix de l'agent. Utilisez le [cours sur la collaboration avec l'IA](/ai-collaboration-course-start/) pour travailler concrètement sur les exigences, les preuves et les responsabilités de revue.
+**Pour des conseils associés**, lisez la [comparaison des agents de programmation CLI](/articles/cli-coding-agents-comparison/) lors du choix de l'agent. Utilisez le [cours sur la collaboration avec l'IA](https://simeononsecurity.com/ai-collaboration-course-start/) pour travailler concrètement sur les exigences, les preuves et les responsabilités de revue.
 
 {{< centerbutton href="/ai-collaboration-course-start/" >}}
 Lire le cours sur la collaboration avec l'IA

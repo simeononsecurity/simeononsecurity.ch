@@ -10,7 +10,7 @@ coverAlt: "Группа разноплановых специалистов, с�
 coverCaption: "Раскрытие потенциала: Расширение возможностей специалистов по кибербезопасности для достижения успеха"
 ---
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## Введение
 

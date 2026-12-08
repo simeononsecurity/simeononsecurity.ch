@@ -347,7 +347,7 @@ ______
 
 Per una guida strutturata e passo passo su tutto ciò che valuta lo strumento, segui il corso complementare:
 
-**[Corso di ottimizzazione del CV: supera i sistemi ATS e ottieni più colloqui](/resume-optimization-course-start/)** — 9 moduli su punteggi ATS, formattazione, punti elenco, parole chiave, personalizzazione, lettere di presentazione e lista di controllo prima dell'invio. Usa lo strumento insieme al corso per ricevere feedback immediato a ogni passaggio.
+**[Corso di ottimizzazione del CV: supera i sistemi ATS e ottieni più colloqui](https://simeononsecurity.com/resume-optimization-course-start/)** — 9 moduli su punteggi ATS, formattazione, punti elenco, parole chiave, personalizzazione, lettere di presentazione e lista di controllo prima dell'invio. Usa lo strumento insieme al corso per ricevere feedback immediato a ogni passaggio.
 
 ______
 

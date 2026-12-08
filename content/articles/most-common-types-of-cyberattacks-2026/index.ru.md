@@ -277,8 +277,8 @@ ______
 Начните с одной категории и одного упражнения. Добавьте вторую категорию после того, как завершите и задокументируете первую. Цель — глубоко изучить одно расследование, а не составить список инструментов.
 
 - **[Руководство Microsoft SOC Home Lab](/articles/microsoft-soc-home-lab-2026/)** помогает создать среду для этих упражнений.
-- **[Создание домашней IT-лаборатории](/it-career-playbook/getting-started-in-it/building-an-it-home-lab/)** описывает инфраструктуру для лаборатории безопасности.
-- **[Советы по составлению резюме в IT](/it-career-playbook/getting-a-job-in-it/it-resume-writing-tips/)** показывает, как представить документированную лабораторию как практический опыт.
+- **[Создание домашней IT-лаборатории](https://simeononsecurity.com/it-career-playbook/getting-started-in-it/building-an-it-home-lab/)** описывает инфраструктуру для лаборатории безопасности.
+- **[Советы по составлению резюме в IT](https://simeononsecurity.com/it-career-playbook/getting-a-job-in-it/it-resume-writing-tips/)** показывает, как представить документированную лабораторию как практический опыт.
 - **[Пять основных векторов кибератак и способы защиты](/articles/the-top-five-cyber-attack-vectors-and-mitigations/)** сужает список до наиболее распространённых векторов.
 
 **Материалы источников:** категории атак и их подтипы взяты из [обзора CrowdStrike о распространённых кибератаках](https://www.crowdstrike.com/en-us/cybersecurity-101/cyberattacks/common-cyberattacks/), автор — Курт Бейкер. Ссылки на продукты и справочные материалы ведут к документации Microsoft.

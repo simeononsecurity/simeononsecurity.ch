@@ -12,7 +12,7 @@ coverCaption: "Подняться над препятствиями: Navigating 
 
 **Навигация по меняющемуся ландшафту кадровых рамок: Последствия для специалистов по кибербезопасности**
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## Введение
 

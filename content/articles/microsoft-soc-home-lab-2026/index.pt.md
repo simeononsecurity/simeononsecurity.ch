@@ -196,4 +196,4 @@ Antes de excluir o grupo de recursos do laboratório, exporte e inspecione as ev
 
 **Conclua uma investigação documentada** antes de adicionar outra carga. Depois, adicione um servidor, um exercício de identidade ou uma regra de detecção com uma condição de teste clara. Registre o que o novo componente ensina e quanto custa.
 
-Use o [guia de laboratório de TI](/it-career-playbook/getting-started-in-it/building-an-it-home-lab/) para praticar infraestrutura e o [guia de currículo de TI](/it-career-playbook/getting-a-job-in-it/it-resume-writing-tips/) para apresentar o trabalho. Mantenha o próximo projeto pequeno o suficiente para explicar configuração, evidências e limpeza.
+Use o [guia de laboratório de TI](https://simeononsecurity.com/it-career-playbook/getting-started-in-it/building-an-it-home-lab/) para praticar infraestrutura e o [guia de currículo de TI](https://simeononsecurity.com/it-career-playbook/getting-a-job-in-it/it-resume-writing-tips/) para apresentar o trabalho. Mantenha o próximo projeto pequeno o suficiente para explicar configuração, evidências e limpeza.

@@ -12,7 +12,7 @@ coverAlt: "Ilustración de profesionales que revisan trabajo compartido en un es
 coverCaption: ""
 ---
 
-[Volver al curso de colaboración de IA](/ai-collaboration-course-start/)
+[Volver al curso de colaboración de IA](https://simeononsecurity.com/ai-collaboration-course-start/)
 
 **El mantenedor crea el límite de publicación basado en GitHub** después de aprobar el acta. Los requisitos, la configuración, la política y los procedimientos operativos viven en un repositorio desechable. Los colaboradores proponen cambios mediante Issues y pull requests. Tú defines dónde viven los hechos aprobados y bloqueas los cambios sin revisión antes de conectar agentes.
 

@@ -12,7 +12,7 @@ coverAlt: "审查表将 AI 声明与源文件、代码差异、测试输出和�
 coverCaption: ""
 ---
 
-[返回实用 AI 工作流课程](/effective-ai-course-start/)
+[返回实用 AI 工作流课程](https://simeononsecurity.com/effective-ai-course-start/)
 
 **只有在核查了适合该任务的证据后，才接受 AI 结果。** 润色完善的说明、已配置的工具和绿色测试提示回答的是不同问题。本课将为工作坊实验创建一份统一的审查记录。
 
@@ -125,4 +125,4 @@ python3 task_report.py tasks.json --status invalid
 
 **继续学习[代理委派](/articles/effective-ai-agent-delegation/)。**有关成本和隐私的更多信息，请阅读[供应商路由](/articles/openrouter-provider-routing-quality-cost/)和[本地 AI 隐私边界](/articles/local-ai-privacy-boundary/)。
 
-**课程导航：**[上一课：MCP 设置](/articles/effective-ai-mcp-server-setup/)，[课程大纲](/effective-ai-course-start/)。
+**课程导航：**[上一课：MCP 设置](/articles/effective-ai-mcp-server-setup/)，[课程大纲](https://simeononsecurity.com/effective-ai-course-start/)。

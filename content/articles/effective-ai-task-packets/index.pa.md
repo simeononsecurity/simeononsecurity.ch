@@ -12,7 +12,7 @@ coverAlt: "ਇੱਕ ਅਸਪਸ਼ਟ ਬੇਨਤੀ ਨੂੰ ਸਰੋਤ, 
 coverCaption: ""
 ---
 
-[ਵਿਹਾਰਕ AI ਕਾਰਜ-ਪ੍ਰਵਾਹ ਕੋਰਸ ਵੱਲ ਵਾਪਸ ਜਾਓ](/effective-ai-course-start/)
+[ਵਿਹਾਰਕ AI ਕਾਰਜ-ਪ੍ਰਵਾਹ ਕੋਰਸ ਵੱਲ ਵਾਪਸ ਜਾਓ](https://simeononsecurity.com/effective-ai-course-start/)
 
 **ਚੰਗੀ ਹਦਾਇਤ ਕੰਮ ਅਤੇ ਨਤੀਜੇ ਨੂੰ ਪਰਖਣ ਦਾ ਤਰੀਕਾ ਦੱਸਦੀ ਹੈ।** ਹੋਰ ਸ਼ਬਦ ਜੋੜਨ ਨਾਲ ਘੇਰੇ ਦੀ ਕਮੀ ਪੂਰੀ ਨਹੀਂ ਹੁੰਦੀ। ਇਹ ਪਾਠ ਕੋਰਸ ਦੀ ਲੈਬ ਲਈ ਅਸਪਸ਼ਟ ਬੇਨਤੀ ਨੂੰ ਕੰਮ ਪੈਕੇਟ ਵਿੱਚ ਬਦਲਦਾ ਹੈ।
 
@@ -116,4 +116,4 @@ coverCaption: ""
 
 **[ਕੋਡਿੰਗ ਏਜੰਟ ਨਾਲ ਆਪਣਾ ਪਹਿਲਾ ਕੰਮ](/articles/effective-ai-coding-agent-first-task/) ਜਾਰੀ ਰੱਖੋ।** ਲੈਬ ਵਿੱਚ ਛੋਟੀ ਸੋਧ ਲਈ ਪੈਕੇਟ ਨੂੰ ਰਾਹਦਾਰੀ ਵਜੋਂ ਵਰਤੋ।
 
-**ਕੋਰਸ ਨੈਵੀਗੇਸ਼ਨ:** [ਪਿਛਲਾ: ਰਿਪੋਜ਼ਟਰੀ ਸੰਦਰਭ](/articles/effective-ai-agents-md-context/), [ਕੋਰਸ ਦੀ ਰੂਪਰੇਖਾ](/effective-ai-course-start/).
+**ਕੋਰਸ ਨੈਵੀਗੇਸ਼ਨ:** [ਪਿਛਲਾ: ਰਿਪੋਜ਼ਟਰੀ ਸੰਦਰਭ](/articles/effective-ai-agents-md-context/), [ਕੋਰਸ ਦੀ ਰੂਪਰੇਖਾ](https://simeononsecurity.com/effective-ai-course-start/).

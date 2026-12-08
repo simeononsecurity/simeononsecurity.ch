@@ -347,7 +347,7 @@ ______
 
 Jeśli chcesz skorzystać z uporządkowanego przewodnika po tym, co ocenia narzędzie, przeczytaj kurs uzupełniający:
 
-**[Kurs optymalizacji CV: pokonaj systemy ATS i zdobądź więcej rozmów](/resume-optimization-course-start/)** — 9 modułów obejmujących punktację ATS, formatowanie, wypunktowania, słowa kluczowe, dopasowanie CV, listy motywacyjne i checklistę przed wysłaniem. Używaj narzędzia razem z kursem, aby otrzymywać natychmiastową informację zwrotną na każdym etapie.
+**[Kurs optymalizacji CV: pokonaj systemy ATS i zdobądź więcej rozmów](https://simeononsecurity.com/resume-optimization-course-start/)** — 9 modułów obejmujących punktację ATS, formatowanie, wypunktowania, słowa kluczowe, dopasowanie CV, listy motywacyjne i checklistę przed wysłaniem. Używaj narzędzia razem z kursem, aby otrzymywać natychmiastową informację zwrotną na każdym etapie.
 
 ______
 

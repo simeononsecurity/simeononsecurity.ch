@@ -10,7 +10,7 @@ coverAlt: "Een cartoonillustratie van een persoon die op een laptop werkt met cy
 coverCaption: "Ontsluit je toekomst in Cybersecuritybanen op afstand"
 ---
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## Cyberbeveiliging op afstand: Hoe vind en krijg je de beste
 

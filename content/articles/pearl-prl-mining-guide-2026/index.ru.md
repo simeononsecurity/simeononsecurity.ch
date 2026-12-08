@@ -498,7 +498,7 @@ grep -aE 'Hashrate|accepted|Pool:' /var/log/pearl-miner.log | tail -20
 | **[Эффективный майнинг Spacemesh на нескольких GPU](/other/efficient-spacemesh-mining-multiple-gpus-guide/)** | Настройка нескольких GPU и управление питанием в другой сети полезной работы |
 | **[Соберите выгодную систему пассивного дохода](/other/creating-profitable-low-powered-crypto-miners/)** | Подбор оборудования для майнинга с учётом стоимости электричества |
 | **[Локальный ИИ в 2026 году: модель 27B превосходит Sonnet 4.6](/articles/local-ai-2026-build-your-rig-now/)** | Что делают те же GPU при локальном инференсе вместо майнинга |
-| **[Майнинг Verus на Android: руководство по майнингу на смартфоне](/other/mine-verus-on-android-guide/)** | Майнинг на CPU с уже имеющимся оборудованием |
+| **[Майнинг Verus на Android: руководство по майнингу на смартфоне](https://simeononsecurity.com/other/mine-verus-on-android-guide/)** | Майнинг на CPU с уже имеющимся оборудованием |
 
 ## Источники
 

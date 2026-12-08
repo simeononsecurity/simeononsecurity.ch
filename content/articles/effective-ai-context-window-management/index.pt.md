@@ -12,7 +12,7 @@ coverAlt: "Uma nota concisa de passagem de contexto junto a ficheiros de projeto
 coverCaption: ""
 ---
 
-[Voltar ao Curso prático de fluxos de trabalho com IA](/effective-ai-course-start/)
+[Voltar ao Curso prático de fluxos de trabalho com IA](https://simeononsecurity.com/effective-ai-course-start/)
 
 **A janela de contexto é o texto e os outros materiais que um modelo processa no turno atual.** Instruções, definições de ferramentas, excertos de ficheiros, resultados de ferramentas e histórico da conversa ocupam espaço. Esta lição mostra como manter a próxima tarefa focada e deixar uma passagem de contexto fiável.
 
@@ -111,4 +111,4 @@ Se a passagem entrar em conflito com uma fonte atual, comunique o conflito.
 
 **Continua com a [Configuração do servidor MCP](/articles/effective-ai-mcp-server-setup/)**. Vais adicionar uma ferramenta externa só de leitura e limitar o âmbito da saída.
 
-**Navegação do curso:** [Anterior: Primeira tarefa de programação](/articles/effective-ai-coding-agent-first-task/), [Índice do curso](/effective-ai-course-start/).
+**Navegação do curso:** [Anterior: Primeira tarefa de programação](/articles/effective-ai-coding-agent-first-task/), [Índice do curso](https://simeononsecurity.com/effective-ai-course-start/).

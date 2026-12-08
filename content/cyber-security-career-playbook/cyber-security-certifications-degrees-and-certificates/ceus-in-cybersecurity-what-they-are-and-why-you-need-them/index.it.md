@@ -12,7 +12,7 @@ coverCaption: "Difendere e conquistare il regno digitale con l'apprendimento con
 
 **Cybersecurity CEUs: Cosa sono e perché ne avete bisogno**
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## Introduzione
 

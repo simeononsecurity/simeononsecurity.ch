@@ -12,7 +12,7 @@ coverCaption: ""
 
 ハードドライブ、ソリッド・ステート・ドライブ（SSD）、USBフラッシュドライブ、CD、DVD、ブルーレイディスクなどのリムーバブル・メディアは、今日のデジタル世界には欠かせない存在です。これらのデバイスは、機密データの保存や転送に広く使用されており、その中に含まれる情報が漏えいしたり、不正アクセスされたりしないようにすることが極めて重要です。この記事では、あらゆる種類のリムーバブルメディアをサニタイズするNIST認定の方法について説明します。
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## なぜリムーバブルメディアをサニタイズするのか？
 

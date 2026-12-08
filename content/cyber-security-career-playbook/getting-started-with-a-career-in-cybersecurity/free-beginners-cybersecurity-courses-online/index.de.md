@@ -12,7 +12,7 @@ coverCaption: "Entfalten Sie Ihr Potenzial im Bereich Cybersicherheit mit kosten
 
 **Kostenlose Online-Kurse für Einsteiger in die Cybersicherheit**
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## Einleitung:
 Cybersicherheit ist im heutigen digitalen Zeitalter ein wichtiger Bereich, und für Anfänger kann es eine Herausforderung sein, die richtigen Ressourcen für den Einstieg zu finden. Glücklicherweise gibt es mehrere kostenlose Online-Plattformen und -Kurse, die Anfängern hervorragende Möglichkeiten bieten, die Grundlagen der Cybersicherheit zu erlernen. In diesem Artikel stellen wir einige der besten Plattformen und Kurse vor, die kostenlose Cybersicherheitsschulungen für Anfänger anbieten.

@@ -277,8 +277,8 @@ ______
 Comença amb una categoria i un exercici. Afegeix una segona categoria després d'haver acabat i documentat la primera. L'objectiu és aprofundir en una investigació, no fer una llista d'eines.
 
 - **[Guia Microsoft SOC Home Lab](/articles/microsoft-soc-home-lab-2026/)** construeix l'entorn per a aquests exercicis.
-- **[Crear un laboratori d'informàtica a casa](/it-career-playbook/getting-started-in-it/building-an-it-home-lab/)** tracta la infraestructura que hi ha sota un laboratori de seguretat.
-- **[Consells per escriure un currículum d'informàtica](/it-career-playbook/getting-a-job-in-it/it-resume-writing-tips/)** mostra com presentar un laboratori documentat com a experiència pràctica.
+- **[Crear un laboratori d'informàtica a casa](https://simeononsecurity.com/it-career-playbook/getting-started-in-it/building-an-it-home-lab/)** tracta la infraestructura que hi ha sota un laboratori de seguretat.
+- **[Consells per escriure un currículum d'informàtica](https://simeononsecurity.com/it-career-playbook/getting-a-job-in-it/it-resume-writing-tips/)** mostra com presentar un laboratori documentat com a experiència pràctica.
 - **[Els cinc principals vectors de ciberatac i les seves mitigacions](/articles/the-top-five-cyber-attack-vectors-and-mitigations/)** redueix la llista als vectors més habituals.
 
 **Materials de referència:** les categories d'atac i els seus subtipus segueixen la [guia de CrowdStrike sobre ciberatacs habituals](https://www.crowdstrike.com/en-us/cybersecurity-101/cyberattacks/common-cyberattacks/) de Kurt Baker. Els enllaços a productes i referències apunten a la documentació de Microsoft.

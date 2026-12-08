@@ -12,7 +12,7 @@ coverAlt: "एक समीक्षा पत्रक AI दावे की �
 coverCaption: ""
 ---
 
-[व्यावहारिक AI कार्यप्रवाह पाठ्यक्रम पर लौटें](/effective-ai-course-start/)
+[व्यावहारिक AI कार्यप्रवाह पाठ्यक्रम पर लौटें](https://simeononsecurity.com/effective-ai-course-start/)
 
 **AI परिणाम तभी स्वीकार करें जब आप कार्य के अनुरूप प्रमाण जाँच लें।** सुस्पष्ट व्याख्या, कॉन्फ़िगर किया गया टूल और हरे टेस्ट संकेतक अलग-अलग सवालों के जवाब देते हैं। यह पाठ कार्यशाला लैब के लिए एक साझा समीक्षा रिकॉर्ड बनाता है।
 
@@ -125,4 +125,4 @@ python3 task_report.py tasks.json --status invalid
 
 **[एजेंट प्रतिनिधिमंडल](/articles/effective-ai-agent-delegation/) से आगे बढ़ें।** लागत और गोपनीयता के लिए [प्रदाता रूटिंग](/articles/openrouter-provider-routing-quality-cost/) और [स्थानीय AI गोपनीयता सीमा](/articles/local-ai-privacy-boundary/) पढ़ें।
 
-**पाठ्यक्रम नेविगेशन:** [पिछला: MCP सेटअप](/articles/effective-ai-mcp-server-setup/), [पाठ्यक्रम रूपरेखा](/effective-ai-course-start/).
+**पाठ्यक्रम नेविगेशन:** [पिछला: MCP सेटअप](/articles/effective-ai-mcp-server-setup/), [पाठ्यक्रम रूपरेखा](https://simeononsecurity.com/effective-ai-course-start/).

@@ -489,16 +489,16 @@ grep -aE 'Hashrate|accepted|Pool:' /var/log/pearl-miner.log | tail -20
 3. **اختر منفذ المجمع** وفق معدل التجزئة الفعلي لديك: **[مجمّع LuckyPool لـPearl](https://pearl.luckypool.io)**
 4. **قارن توزيع معدل التجزئة على المجمعات** قبل الالتزام: **[إحصاءات مجمعات التعدين - Pearl](https://miningpoolstats.stream/pearl)**
 5. **قدّر تكلفة الطاقة أولاً**، فالكهرباء هي ما يحدد الربحية: **[إنشاء صندوق مربح للدخل السلبي](/other/creating-profitable-low-powered-crypto-miners/)**
-6. **طبّق منهج ضبط وحدات GPU المتعددة** من دليلنا الآخر عن التعدين ذي العمل المفيد: **[تعدين Spacemesh بكفاءة عبر وحدات GPU متعددة](/other/efficient-spacemesh-mining-multiple-gpus-guide/)**
+6. **طبّق منهج ضبط وحدات GPU المتعددة** من دليلنا الآخر عن التعدين ذي العمل المفيد: **[تعدين Spacemesh بكفاءة عبر وحدات GPU متعددة](https://simeononsecurity.com/other/efficient-spacemesh-mining-multiple-gpus-guide/)**
 
 ## مقالات ذات صلة
 
 | المقال | ما يغطيه |
 |---|---|
-| **[تعدين Spacemesh بكفاءة عبر وحدات GPU متعددة](/other/efficient-spacemesh-mining-multiple-gpus-guide/)** | ضبط عدة وحدات GPU وإدارة الطاقة على شبكة أخرى تستخدم العمل المفيد |
+| **[تعدين Spacemesh بكفاءة عبر وحدات GPU متعددة](https://simeononsecurity.com/other/efficient-spacemesh-mining-multiple-gpus-guide/)** | ضبط عدة وحدات GPU وإدارة الطاقة على شبكة أخرى تستخدم العمل المفيد |
 | **[إنشاء صندوق مربح للدخل السلبي](/other/creating-profitable-low-powered-crypto-miners/)** | تحديد حجم عتاد التعدين وفق كلفة الكهرباء قبل الشراء |
 | **[الذكاء الاصطناعي المحلي في 2026: نموذج 27B يتفوق على Sonnet 4.6](/articles/local-ai-2026-build-your-rig-now/)** | ما تفعله وحدات GPU نفسها عند استخدامها للاستدلال المحلي بدلاً من التعدين |
-| **[تعدين Verus على Android: دليل سهل لتعدين الهاتف الذكي](/other/mine-verus-on-android-guide/)** | تعدين CPU على عتاد تملكه بالفعل |
+| **[تعدين Verus على Android: دليل سهل لتعدين الهاتف الذكي](https://simeononsecurity.com/other/mine-verus-on-android-guide/)** | تعدين CPU على عتاد تملكه بالفعل |
 
 ## المراجع
 

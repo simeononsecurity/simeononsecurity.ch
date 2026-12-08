@@ -12,7 +12,7 @@ coverAlt: "专业人员在网络安全工作环境中共同审查项目内容的
 coverCaption: ""
 ---
 
-[返回 AI 协作课程](/ai-collaboration-course-start/)
+[返回 AI 协作课程](https://simeononsecurity.com/ai-collaboration-course-start/)
 
 **先制定获批的试点章程，** 再安装连接器。你要与产品负责人、运维负责人和代码仓库维护者共同建立一个虚构的导出服务。在开始任一实现路径前，先在一次性代码仓库和工作场所沙箱中完成这项工作。目的是区分已批准的要求、建议和已实现的行为。
 

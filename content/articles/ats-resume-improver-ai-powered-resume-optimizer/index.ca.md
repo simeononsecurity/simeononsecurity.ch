@@ -347,7 +347,7 @@ ______
 
 Si vols una guia estructurada, pas a pas, per aplicar tot el que puntua aquesta eina, consulta el curs complementari:
 
-**[Curs d'optimització de currículums: supera els sistemes ATS i aconsegueix més entrevistes](/resume-optimization-course-start/)**. Inclou 9 mòduls sobre puntuació ATS, format, vinyetes, paraules clau, adaptació, cartes de presentació i la llista de comprovació abans d'enviar. Fes servir l'eina amb el curs per obtenir comentaris immediats a cada pas.
+**[Curs d'optimització de currículums: supera els sistemes ATS i aconsegueix més entrevistes](https://simeononsecurity.com/resume-optimization-course-start/)**. Inclou 9 mòduls sobre puntuació ATS, format, vinyetes, paraules clau, adaptació, cartes de presentació i la llista de comprovació abans d'enviar. Fes servir l'eina amb el curs per obtenir comentaris immediats a cada pas.
 
 ______
 

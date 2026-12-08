@@ -12,7 +12,7 @@ coverAlt: "ورقة عمل تسرد أدوات الوكيل وذاكرته ال�
 coverCaption: ""
 ---
 
-[العودة إلى دورة سير العمل العملي للذكاء الاصطناعي](/effective-ai-course-start/)
+[العودة إلى دورة سير العمل العملي للذكاء الاصطناعي](https://simeononsecurity.com/effective-ai-course-start/)
 
 **اختر وكيلاً متخصصاً وفق المهمة والصلاحيات التي يحتاج إليها.** يختلف وكيل مهام يراجع ملفاً واحداً عن نظام دائم يستقبل الرسائل ويحفظ الذاكرة وينفذ إجراءات مجدولة. يستخدم هذا الدرس الاختياري OpenClaw وHermes Agent مثالين، ثم يقدم ورقة تقييم قبل التثبيت.
 
@@ -105,4 +105,4 @@ coverCaption: ""
 
 **تابع إلى [المشروع الختامي لسير عمل الذكاء الاصطناعي](/articles/effective-ai-capstone/)**. ولمقارنة أوسع لبيئات التشغيل، راجع [دليل بيئات الوكلاء](/articles/best-ai-agent-harnesses/).
 
-**التنقل في الدورة:** [السابق: الحلقات محدودة النطاق](/articles/effective-ai-bounded-agent-loops/)، [مخطط الدورة](/effective-ai-course-start/).
+**التنقل في الدورة:** [السابق: الحلقات محدودة النطاق](/articles/effective-ai-bounded-agent-loops/)، [مخطط الدورة](https://simeononsecurity.com/effective-ai-course-start/).

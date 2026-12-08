@@ -12,7 +12,7 @@ coverCaption: "Libérez votre potentiel en matière de cybersécurité grâce à
 
 **Cours gratuits de cybersécurité en ligne pour débutants**
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## Introduction :
 La cybersécurité est un domaine essentiel à l'ère numérique actuelle et, pour les débutants, il peut être difficile de trouver les bonnes ressources pour commencer. Heureusement, il existe plusieurs plateformes et cours en ligne gratuits qui offrent aux débutants d'excellentes possibilités d'apprendre les principes fondamentaux de la cybersécurité. Dans cet article, nous allons explorer quelques-unes des principales plateformes et cours qui offrent une formation gratuite à la cybersécurité pour les débutants.

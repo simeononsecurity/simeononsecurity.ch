@@ -10,7 +10,7 @@ coverAlt: "Un gruppo di professionisti diversi che collaborano a un progetto di 
 coverCaption: "Liberare il potenziale: Responsabilizzare i professionisti della cybersecurity per il successo"
 ---
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## Introduzione
 

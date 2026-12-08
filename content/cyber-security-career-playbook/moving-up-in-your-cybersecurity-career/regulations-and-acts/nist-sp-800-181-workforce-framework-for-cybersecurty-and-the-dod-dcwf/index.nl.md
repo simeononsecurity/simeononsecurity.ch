@@ -10,7 +10,7 @@ coverAlt: "Een groep uiteenlopende professionals die samenwerken aan een cyberbe
 coverCaption: "Potentieel ontsluiten: Cyberbeveiligingsprofessionals klaar voor succes"
 ---
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## Introductie
 

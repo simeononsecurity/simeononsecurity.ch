@@ -277,8 +277,8 @@ ______
 Begin met één categorie en één oefening. Voeg een tweede categorie toe nadat je de eerste hebt afgerond en gedocumenteerd. Het doel is diepgang in één onderzoek, niet een checklist van hulpmiddelen.
 
 - **[Microsoft SOC Home Lab-gids](/articles/microsoft-soc-home-lab-2026/)** bouwt de omgeving voor deze oefeningen.
-- **[Een IT-thuislab bouwen](/it-career-playbook/getting-started-in-it/building-an-it-home-lab/)** behandelt de infrastructuur onder een beveiligingslab.
-- **[Tips voor een IT-cv](/it-career-playbook/getting-a-job-in-it/it-resume-writing-tips/)** laat zien hoe je een gedocumenteerd lab als praktijkervaring presenteert.
+- **[Een IT-thuislab bouwen](https://simeononsecurity.com/it-career-playbook/getting-started-in-it/building-an-it-home-lab/)** behandelt de infrastructuur onder een beveiligingslab.
+- **[Tips voor een IT-cv](https://simeononsecurity.com/it-career-playbook/getting-a-job-in-it/it-resume-writing-tips/)** laat zien hoe je een gedocumenteerd lab als praktijkervaring presenteert.
 - **[De vijf belangrijkste cyberaanvalsvectoren en maatregelen](/articles/the-top-five-cyber-attack-vectors-and-mitigations/)** beperkt de lijst tot de vaakst voorkomende aanvalsvectoren.
 
 **Bronmateriaal:** de aanvalscategorieën en subtypen zijn gebaseerd op [CrowdStrike's overzicht van veelvoorkomende cyberaanvallen](https://www.crowdstrike.com/en-us/cybersecurity-101/cyberattacks/common-cyberattacks/) door Kurt Baker. Product- en referentielinks verwijzen naar Microsoft-documentatie.

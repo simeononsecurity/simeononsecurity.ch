@@ -12,7 +12,7 @@ coverAlt: "Agent główny przydziela osobne zadania badawcze i przegląd testów
 coverCaption: ""
 ---
 
-[Wróć do praktycznego kursu przepływu pracy AI](/effective-ai-course-start/)
+[Wróć do praktycznego kursu przepływu pracy AI](https://simeononsecurity.com/effective-ai-course-start/)
 
 **Deleguj, gdy niezależne pytanie uzasadnia osobną sesję.** Agent roboczy sprawdza źródła, przegląda testy albo przygotowuje ograniczoną zmianę we własnym kontekście. Agent główny sprawdza i integruje wynik. Ta lekcja porównuje dokumentację, a główna sesja zachowuje małe zadanie laboratoryjne.
 
@@ -114,6 +114,6 @@ Decyzja: zachowaj krótką wspólną mapę i import dla Claude.
 
 ## Następne kroki
 
-**Kontynuuj [ograniczone pętle celów](/articles/effective-ai-bounded-agent-loops/).** Do zarządzania zespołem poza tym małym laboratorium użyj [kursu wdrażania współpracy AI](/ai-collaboration-course-start/).
+**Kontynuuj [ograniczone pętle celów](/articles/effective-ai-bounded-agent-loops/).** Do zarządzania zespołem poza tym małym laboratorium użyj [kursu wdrażania współpracy AI](https://simeononsecurity.com/ai-collaboration-course-start/).
 
-**Nawigacja kursu:** [Wstecz: weryfikacja wyników](/articles/effective-ai-output-verification/), [Plan kursu](/effective-ai-course-start/).
+**Nawigacja kursu:** [Wstecz: weryfikacja wyników](/articles/effective-ai-output-verification/), [Plan kursu](https://simeononsecurity.com/effective-ai-course-start/).

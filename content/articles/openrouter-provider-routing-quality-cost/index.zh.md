@@ -224,4 +224,4 @@ B =  $3.84 / 7 = $0.55
 4. **记录验收结果成本**，并同时记录延迟、缓存用量和失败类别。
 5. **在模型版本、服务行为或提供商价格变化后重新检查。**
 
-**要了解更广泛的 AI 基础知识，**请继续阅读 [AI 基础概念](/secai-plus/basic-ai-concepts/)。有关智能体权限和验证控制，请阅读 [AI 系统安全](/secai-plus/securing-ai-systems/)。
+**要了解更广泛的 AI 基础知识，**请继续阅读 [AI 基础概念](https://simeononsecurity.com/secai-plus/basic-ai-concepts/)。有关智能体权限和验证控制，请阅读 [AI 系统安全](https://simeononsecurity.com/secai-plus/securing-ai-systems/)。

@@ -10,7 +10,7 @@ coverAlt: "Eine Cartoon-Illustration einer Person, die einen Superhelden-Umhang 
 coverCaption: "Erschließen Sie Ihr Potenzial im Bereich der Cybersicherheit und werden Sie Cyberverteidiger."
 ---
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 **Einstiegsjobs im Bereich Cybersicherheit: Vorbereitung und Ressourcen**
 

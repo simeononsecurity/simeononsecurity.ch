@@ -12,7 +12,7 @@ coverCaption: "デジタル要塞を守る：陸軍のサイバーセキュリ�
 
 **Army Cybersecurity Awareness Training（陸軍サイバーセキュリティ意識向上トレーニング）：知っておくべきこと**」について
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## はじめに
 

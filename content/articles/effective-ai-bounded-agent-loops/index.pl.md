@@ -12,7 +12,7 @@ coverAlt: "Mała pętla agenta prowadzi od jednej edycji przez test i decyzję o
 coverCaption: ""
 ---
 
-[Wróć do praktycznego kursu przepływów pracy AI](/effective-ai-course-start/)
+[Wróć do praktycznego kursu przepływów pracy AI](https://simeononsecurity.com/effective-ai-course-start/)
 
 **Pętla celu powtarza pracę, aż określony wynik przejdzie kontrolę lub zadziała reguła zatrzymania.** Przydatna pętla odczytuje bieżący stan, wykonuje ograniczoną czynność, sprawdza wynik i zapisuje przebieg. Otwarta instrukcja „próbuj dalej” nie określa wiarygodnych zasad zakończenia.
 
@@ -148,4 +148,4 @@ if __name__ == "__main__":
 
 Przejdź do opcjonalnej lekcji [Ocena wyspecjalizowanych agentów](/articles/effective-ai-specialized-agent-evaluation/) albo od razu do [projektu końcowego kursu przepływów pracy AI](/articles/effective-ai-capstone/). Więcej informacji o środowiskach uruchomieniowych znajdziesz w [przewodniku po środowiskach agentów](/articles/best-ai-agent-harnesses/).
 
-**Nawigacja kursu:** [Poprzednia: delegowanie agentów](/articles/effective-ai-agent-delegation/), [Plan kursu](/effective-ai-course-start/).
+**Nawigacja kursu:** [Poprzednia: delegowanie agentów](/articles/effective-ai-agent-delegation/), [Plan kursu](https://simeononsecurity.com/effective-ai-course-start/).

@@ -12,7 +12,7 @@ coverAlt: "Ilustracja przedstawiająca specjalistów przeglądających wspólny 
 coverCaption: ""
 ---
 
-[Wróć do kursu współpracy AI](/ai-collaboration-course-start/)
+[Wróć do kursu współpracy AI](https://simeononsecurity.com/ai-collaboration-course-start/)
 
 **Współtwórca zamraża PROP-042, zanim właściciele go zatwierdzą.** Osoba publikująca w Confluence aktualizuje wymagania, opiekun repozytorium GitHub scala implementację, a zespół operacyjny publikuje runbook. Jira rejestruje każdy krok. Wykonaj te działania po sprawdzeniu uprawnień, ponieważ te trzy systemy nie tworzą jednej transakcji atomowej. Rejestr publikacji ujawni niepełne wdrożenie.
 

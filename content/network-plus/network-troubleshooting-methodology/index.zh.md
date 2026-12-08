@@ -11,7 +11,7 @@ coverAlt: "插图描述一名网络工程师使用放大镜分析网络连接并
 coverCaption: "释放你的网络故障排除技能"
 ---
 
-#### [Click Here to Return To the Network Plus Course Page](/network-plus-start)
+#### [Click Here to Return To the Network Plus Course Page](https://simeononsecurity.com/network-plus-start)
 
 ## 简介
 

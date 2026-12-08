@@ -12,7 +12,7 @@ coverAlt: "Illustratie van professionals die gezamenlijk projectwerk beoordelen 
 coverCaption: ""
 ---
 
-[Terug naar de cursus AI-samenwerking](/ai-collaboration-course-start/)
+[Terug naar de cursus AI-samenwerking](https://simeononsecurity.com/ai-collaboration-course-start/)
 
 **De bijdrager bevriest PROP-042 voordat de eigenaren het goedkeuren.** Een Confluence-publiceerder werkt de vereisten bij, een GitHub-beheerder voegt de implementatie samen en Operations publiceert het draaiboek. Jira registreert elke stap. Voer dit uit nadat je de bevoegdheden hebt gecontroleerd, want de drie systemen vormen samen geen atomaire transactie. Met je publicatielogboek zie je wanneer de levering onvolledig is.
 

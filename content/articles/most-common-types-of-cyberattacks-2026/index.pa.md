@@ -277,8 +277,8 @@ ______
 ਇੱਕ ਸ਼੍ਰੇਣੀ ਅਤੇ ਇੱਕ ਅਭਿਆਸ ਨਾਲ ਸ਼ੁਰੂ ਕਰੋ। ਪਹਿਲਾ ਪੂਰਾ ਕਰਕੇ ਦਰਜ ਕਰਨ ਤੋਂ ਬਾਅਦ ਦੂਜੀ ਸ਼੍ਰੇਣੀ ਜੋੜੋ। ਉਦੇਸ਼ ਇੱਕ ਜਾਂਚ ਨੂੰ ਡੂੰਘਾਈ ਨਾਲ ਸਮਝਣਾ ਹੈ, ਟੂਲਾਂ ਦੀ ਸੂਚੀ ਬਣਾਉਣਾ ਨਹੀਂ।
 
 - **[Microsoft SOC Home Lab ਗਾਈਡ](/articles/microsoft-soc-home-lab-2026/)** ਇਨ੍ਹਾਂ ਅਭਿਆਸਾਂ ਲਈ ਵਾਤਾਵਰਨ ਬਣਾਉਂਦੀ ਹੈ।
-- **[ਘਰੇਲੂ IT ਲੈਬ ਬਣਾਉਣਾ](/it-career-playbook/getting-started-in-it/building-an-it-home-lab/)** ਸੁਰੱਖਿਆ ਲੈਬ ਦੇ ਹੇਠਾਂ ਵਾਲਾ ਬੁਨਿਆਦੀ ਢਾਂਚਾ ਦੱਸਦਾ ਹੈ।
-- **[IT ਰਿਜ਼ਿਊਮੇ ਲਿਖਣ ਲਈ ਸੁਝਾਅ](/it-career-playbook/getting-a-job-in-it/it-resume-writing-tips/)** ਦਰਜ ਕੀਤੀ ਲੈਬ ਨੂੰ ਵਰਤੋਂਯੋਗ ਤਜਰਬੇ ਵਜੋਂ ਪੇਸ਼ ਕਰਨਾ ਦਿਖਾਉਂਦੇ ਹਨ।
+- **[ਘਰੇਲੂ IT ਲੈਬ ਬਣਾਉਣਾ](https://simeononsecurity.com/it-career-playbook/getting-started-in-it/building-an-it-home-lab/)** ਸੁਰੱਖਿਆ ਲੈਬ ਦੇ ਹੇਠਾਂ ਵਾਲਾ ਬੁਨਿਆਦੀ ਢਾਂਚਾ ਦੱਸਦਾ ਹੈ।
+- **[IT ਰਿਜ਼ਿਊਮੇ ਲਿਖਣ ਲਈ ਸੁਝਾਅ](https://simeononsecurity.com/it-career-playbook/getting-a-job-in-it/it-resume-writing-tips/)** ਦਰਜ ਕੀਤੀ ਲੈਬ ਨੂੰ ਵਰਤੋਂਯੋਗ ਤਜਰਬੇ ਵਜੋਂ ਪੇਸ਼ ਕਰਨਾ ਦਿਖਾਉਂਦੇ ਹਨ।
 - **[ਚੋਟੀ ਦੇ ਪੰਜ ਸਾਈਬਰ ਹਮਲਾ ਰਸਤੇ ਅਤੇ ਉਨ੍ਹਾਂ ਦੇ ਉਪਾਅ](/articles/the-top-five-cyber-attack-vectors-and-mitigations/)** ਸੂਚੀ ਨੂੰ ਸਭ ਤੋਂ ਆਮ ਰਸਤਿਆਂ ਤੱਕ ਸੀਮਿਤ ਕਰਦਾ ਹੈ।
 
 **ਸਰੋਤ ਸਮੱਗਰੀ:** ਹਮਲੇ ਦੀਆਂ ਸ਼੍ਰੇਣੀਆਂ ਅਤੇ ਉਪ-ਕਿਸਮਾਂ Kurt Baker ਦੇ [ਆਮ ਸਾਈਬਰ ਹਮਲਿਆਂ ਬਾਰੇ CrowdStrike ਦੇ ਵੇਰਵੇ](https://www.crowdstrike.com/en-us/cybersecurity-101/cyberattacks/common-cyberattacks/) ਉੱਤੇ ਆਧਾਰਿਤ ਹਨ। ਉਤਪਾਦ ਅਤੇ ਹਵਾਲਾ ਲਿੰਕ Microsoft ਦਸਤਾਵੇਜ਼ਾਂ ਵੱਲ ਜਾਂਦੇ ਹਨ।

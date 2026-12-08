@@ -196,4 +196,4 @@ Exporteer en inspecteer het bewijs dat je wilt bewaren voordat je de labresource
 
 **Rond één gedocumenteerd onderzoek af** voordat je een workload toevoegt. Voeg daarna een server, identiteitsoefening of detectieregel met een duidelijke testvoorwaarde toe. Noteer wat het onderdeel leert en wat het kost.
 
-Gebruik de [IT-thuislabgids](/it-career-playbook/getting-started-in-it/building-an-it-home-lab/) voor infrastructuuroefeningen en de [IT-cvgids](/it-career-playbook/getting-a-job-in-it/it-resume-writing-tips/) om je werk te presenteren. Houd het volgende project klein genoeg om inrichting, bewijs en opruiming uit te leggen.
+Gebruik de [IT-thuislabgids](https://simeononsecurity.com/it-career-playbook/getting-started-in-it/building-an-it-home-lab/) voor infrastructuuroefeningen en de [IT-cvgids](https://simeononsecurity.com/it-career-playbook/getting-a-job-in-it/it-resume-writing-tips/) om je werk te presenteren. Houd het volgende project klein genoeg om inrichting, bewijs en opruiming uit te leggen.

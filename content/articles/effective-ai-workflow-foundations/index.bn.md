@@ -12,7 +12,7 @@ coverAlt: "একজন ব্যক্তি কয়েকটি উৎস �
 coverCaption: ""
 ---
 
-[ব্যবহারিক AI কর্মপ্রবাহ কোর্সে ফিরুন](/effective-ai-course-start/)
+[ব্যবহারিক AI কর্মপ্রবাহ কোর্সে ফিরুন](https://simeononsecurity.com/effective-ai-course-start/)
 
 **AI-কে এমন সহকারী হিসেবে ব্যবহার করুন, যার ফল যাচাই করতে হয়।** প্রথমে কাঙ্ক্ষিত ফল স্পষ্ট করুন, কেবল প্রাসঙ্গিক উপাদান দিন এবং উত্তরের সঙ্গে উৎস মিলিয়ে দেখুন। এই পাঠে চ্যাট, গবেষণা ও কোডের কাজের জন্য একটি কর্মপদ্ধতি দেওয়া হয়েছে।
 
@@ -132,4 +132,4 @@ coverCaption: ""
 
 **[ChatGPT ও Claude প্রকল্প](/articles/effective-ai-chat-projects/) পড়ুন,** যাতে সম্পর্কিত নির্দেশ ও ফাইল একসঙ্গে রাখা যায়।
 
-**কোর্স নেভিগেশন:** [আগের পাঠ: কোর্স সেটআপ](/articles/effective-ai-course-setup/), [কোর্সের রূপরেখা](/effective-ai-course-start/).
+**কোর্স নেভিগেশন:** [আগের পাঠ: কোর্স সেটআপ](/articles/effective-ai-course-setup/), [কোর্সের রূপরেখা](https://simeononsecurity.com/effective-ai-course-start/).

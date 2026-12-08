@@ -12,7 +12,7 @@ coverCaption: "Kreskówka przedstawiająca analityka cyberbezpieczeństwa zapewn
 
 **Wynagrodzenia analityków cyberbezpieczeństwa: Od początkującego do profesjonalisty**
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## Wprowadzenie
 

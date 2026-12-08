@@ -12,7 +12,7 @@ coverAlt: "Una scheda di revisione confronta un’affermazione dell’IA con un 
 coverCaption: ""
 ---
 
-[Torna al corso Flusso di lavoro pratico con l’IA](/effective-ai-course-start/)
+[Torna al corso Flusso di lavoro pratico con l’IA](https://simeononsecurity.com/effective-ai-course-start/)
 
 **Accetta un risultato dell’IA solo dopo aver verificato le prove adatte all’attività.** Una spiegazione curata, uno strumento configurato e un indicatore verde dei test rispondono a domande diverse. Questa lezione crea un unico verbale di revisione per il laboratorio del corso.
 
@@ -125,4 +125,4 @@ totale = costo input + costo output + costi separati degli strumenti
 
 **Continua con la [delega degli agenti](/articles/effective-ai-agent-delegation/)**. Per dettagli su costi e privacy, leggi il [routing dei fornitori](/articles/openrouter-provider-routing-quality-cost/) e il [confine di privacy dell’IA locale](/articles/local-ai-privacy-boundary/).
 
-**Navigazione del corso:** [Precedente: configurazione MCP](/articles/effective-ai-mcp-server-setup/), [Indice del corso](/effective-ai-course-start/).
+**Navigazione del corso:** [Precedente: configurazione MCP](/articles/effective-ai-mcp-server-setup/), [Indice del corso](https://simeononsecurity.com/effective-ai-course-start/).

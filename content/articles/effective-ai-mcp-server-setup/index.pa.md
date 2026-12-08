@@ -12,7 +12,7 @@ coverAlt: "AI ਕਲਾਇੰਟ ਪੜ੍ਹਨ-ਮਾਤਰ ਦਸਤਾਵੇ
 coverCaption: ""
 ---
 
-[ਵਿਹਾਰਕ AI ਵਰਕਫਲੋ ਕੋਰਸ ਵੱਲ ਵਾਪਸ ਜਾਓ](/effective-ai-course-start/)
+[ਵਿਹਾਰਕ AI ਵਰਕਫਲੋ ਕੋਰਸ ਵੱਲ ਵਾਪਸ ਜਾਓ](https://simeononsecurity.com/effective-ai-course-start/)
 
 **ਜਦੋਂ ਕਿਸੇ ਕੰਮ ਲਈ ਮੁੜ ਵਰਤਣਯੋਗ ਟੂਲ ਜਾਂ ਪ੍ਰੋਜੈਕਟ ਤੋਂ ਬਾਹਰ ਦੀ ਨਵੀਂ ਜਾਣਕਾਰੀ ਲੋੜੀਂਦੀ ਹੋਵੇ, ਤਾਂ MCP ਸਰਵਰ ਵਰਤੋ।** Model Context Protocol, ਜਾਂ MCP, ਦੱਸਦਾ ਹੈ ਕਿ ਕਲਾਇੰਟ ਅਤੇ ਸਰਵਰ ਟੂਲਾਂ, ਸਰੋਤਾਂ ਅਤੇ ਪ੍ਰੌਂਪਟਾਂ ਬਾਰੇ ਜਾਣਕਾਰੀ ਕਿਵੇਂ ਸਾਂਝੀ ਕਰਦੇ ਹਨ। ਸਰਵਰ ਦੀ ਐਂਟਰੀ ਹੋਣ ਨਾਲ ਇਹ ਸਾਬਤ ਨਹੀਂ ਹੁੰਦਾ ਕਿ ਟੂਲ ਚੱਲਦਾ ਹੈ। ਇਹ ਪਾਠ ਇੱਕ ਪੜ੍ਹਨ-ਮਾਤਰ ਦਸਤਾਵੇਜ਼ੀ ਕਨੈਕਸ਼ਨ ਦੀ ਜਾਂਚ ਕਰਦਾ ਹੈ।
 
@@ -112,4 +112,4 @@ codex mcp list
 
 **[AI ਆਉਟਪੁੱਟ ਦੀ ਤਸਦੀਕ](/articles/effective-ai-output-verification/) ਨਾਲ ਅੱਗੇ ਵਧੋ।** ਹੋਰ ਵਿਸਥਾਰ ਲਈ [Claude Code ਪਲੱਗਇਨਾਂ ਅਤੇ MCP ਟੂਲਾਂ ਬਾਰੇ ਸਾਈਟ ਗਾਈਡ](/articles/claude-code-plugins-skills-mcp-tools/) ਪੜ੍ਹੋ।
 
-**ਕੋਰਸ ਨੈਵੀਗੇਸ਼ਨ:** [ਪਿਛਲਾ: ਸੰਦਰਭ ਪ੍ਰਬੰਧਨ](/articles/effective-ai-context-window-management/), [ਕੋਰਸ ਰੂਪਰੇਖਾ](/effective-ai-course-start/).
+**ਕੋਰਸ ਨੈਵੀਗੇਸ਼ਨ:** [ਪਿਛਲਾ: ਸੰਦਰਭ ਪ੍ਰਬੰਧਨ](/articles/effective-ai-context-window-management/), [ਕੋਰਸ ਰੂਪਰੇਖਾ](https://simeononsecurity.com/effective-ai-course-start/).

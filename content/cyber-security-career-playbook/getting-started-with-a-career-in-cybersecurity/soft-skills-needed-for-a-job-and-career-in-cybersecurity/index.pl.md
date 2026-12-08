@@ -12,7 +12,7 @@ coverCaption: "Zabezpiecz swoją przyszłość: Opanuj umiejętności miękkie, 
 
 **Umiejętności miękkie potrzebne do pracy i kariery w cyberbezpieczeństwie**
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## Wprowadzenie
 

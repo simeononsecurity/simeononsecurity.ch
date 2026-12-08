@@ -10,7 +10,7 @@ coverAlt: "多様なサイバーセキュリティの専門家が集まり、デ
 coverCaption: "サイバーセキュリティの専門家集団が一丸となって、デジタルシステムをサイバー脅威から守る。"
 ---
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## サイバーセキュリティのキャリアをスタートさせる方法
 

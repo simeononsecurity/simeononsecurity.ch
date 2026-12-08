@@ -11,7 +11,7 @@ coverAlt: "ネットワークを形成する相互接続されたノードを象
 coverCaption: "ネットワークの基礎の力を解き放つ。"
 ---
 
-#### [Click Here to Return To the Network Plus Course Page](/network-plus-start)
+#### [Click Here to Return To the Network Plus Course Page](https://simeononsecurity.com/network-plus-start)
 
 今日の相互接続された世界では、ネットワークの基礎が重要な役割を果たしています。インターネットの閲覧、電子メールの送信、ビデオのストリーミングなど、これらの活動はすべて堅牢なネットワーク・インフラに依存しています。この記事では、**OSIモデル**と**カプセル化**の概念から始めて、**ネットワークの基礎**の概要を提供します。また、さまざまな**ネットワーク・トポロジー**とその特徴についても探ります。
 

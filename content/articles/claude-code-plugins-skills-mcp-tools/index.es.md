@@ -286,7 +286,7 @@ record:
 
 **Elige un fallo recurrente y una prueba de aceptación.** Prueba la extensión correspondiente en un proyecto desechable y conserva la combinación más pequeña que mejore el resultado. Añade gestión del conocimiento, generación multimedia o automatización solo cuando el trabajo necesite esos resultados.
 
-**Para orientación relacionada**, lee la [comparación de agentes de código CLI](/articles/cli-coding-agents-comparison/) al elegir el agente. Usa el [curso de colaboración con IA](/ai-collaboration-course-start/) para trabajar en requisitos, evidencia y responsabilidades de revisión.
+**Para orientación relacionada**, lee la [comparación de agentes de código CLI](/articles/cli-coding-agents-comparison/) al elegir el agente. Usa el [curso de colaboración con IA](https://simeononsecurity.com/ai-collaboration-course-start/) para trabajar en requisitos, evidencia y responsabilidades de revisión.
 
 {{< centerbutton href="/ai-collaboration-course-start/" >}}
 Lee el curso de colaboración con IA

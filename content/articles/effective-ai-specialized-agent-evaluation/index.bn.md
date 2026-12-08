@@ -12,7 +12,7 @@ coverAlt: "একটি এজেন্টের সরঞ্জাম, সং�
 coverCaption: ""
 ---
 
-[ব্যবহারিক AI কর্মপ্রবাহ কোর্সে ফিরুন](/effective-ai-course-start/)
+[ব্যবহারিক AI কর্মপ্রবাহ কোর্সে ফিরুন](https://simeononsecurity.com/effective-ai-course-start/)
 
 **কাজ ও প্রয়োজনীয় অ্যাক্সেস অনুযায়ী বিশেষায়িত এজেন্ট বেছে নিন।** একটি ফাইল পর্যালোচনা করা কাজের এজেন্ট আর বার্তা গ্রহণ, স্মৃতি সংরক্ষণ ও নির্ধারিত কাজ চালানো দীর্ঘস্থায়ী সিস্টেম এক নয়। এই ঐচ্ছিক পাঠে OpenClaw ও Hermes Agent উদাহরণ হিসেবে ব্যবহৃত হয়েছে, এরপর ইনস্টল করার আগের মূল্যায়ন-কর্মপত্র দেওয়া হয়েছে।
 
@@ -105,4 +105,4 @@ coverCaption: ""
 
 **এগিয়ে যান: [AI কর্মপ্রবাহের সমাপনী প্রকল্প](/articles/effective-ai-capstone/)।** রানটাইম তুলনার জন্য [এজেন্ট রানটাইম নির্দেশিকা](/articles/best-ai-agent-harnesses/) দেখুন।
 
-**কোর্স নেভিগেশন:** [আগের পাঠ: সীমাবদ্ধ লুপ](/articles/effective-ai-bounded-agent-loops/), [কোর্সের রূপরেখা](/effective-ai-course-start/).
+**কোর্স নেভিগেশন:** [আগের পাঠ: সীমাবদ্ধ লুপ](/articles/effective-ai-bounded-agent-loops/), [কোর্সের রূপরেখা](https://simeononsecurity.com/effective-ai-course-start/).

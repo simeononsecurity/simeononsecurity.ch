@@ -12,7 +12,7 @@ coverAlt: "Una tarea de software de taller terminada con archivos fuente, result
 coverCaption: ""
 ---
 
-[Volver al curso de flujo de trabajo práctico con IA](/effective-ai-course-start/)
+[Volver al curso de flujo de trabajo práctico con IA](https://simeononsecurity.com/effective-ai-course-start/)
 
 **Crea un formato de salida nuevo y demuestra su comportamiento.** Antes añadiste un filtro de estado. Este proyecto final empieza con un laboratorio nuevo y añade un informe JSON para que lo lea otro programa. El requisito nuevo comprueba si transfieres tu flujo de trabajo a otra función.
 
@@ -271,6 +271,6 @@ if __name__ == "__main__":
 
 ## Siguientes pasos
 
-**Guarda tu registro de pruebas completo.** Para publicación de equipo avanzada y autoridad entre sistemas, continúa con el [Curso de implementación de colaboración con IA](/ai-collaboration-course-start/).
+**Guarda tu registro de pruebas completo.** Para publicación de equipo avanzada y autoridad entre sistemas, continúa con el [Curso de implementación de colaboración con IA](https://simeononsecurity.com/ai-collaboration-course-start/).
 
-**Navegación del curso:** [Anterior obligatoria: ciclos acotados](/articles/effective-ai-bounded-agent-loops/), [Opcional: evaluación de agentes especializados](/articles/effective-ai-specialized-agent-evaluation/), [Índice del curso](/effective-ai-course-start/).
+**Navegación del curso:** [Anterior obligatoria: ciclos acotados](/articles/effective-ai-bounded-agent-loops/), [Opcional: evaluación de agentes especializados](/articles/effective-ai-specialized-agent-evaluation/), [Índice del curso](https://simeononsecurity.com/effective-ai-course-start/).

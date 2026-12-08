@@ -12,7 +12,7 @@ coverAlt: "Ilustração de profissionais revisando trabalho de projeto compartil
 coverCaption: ""
 ---
 
-[Voltar ao curso de colaboração com IA](/ai-collaboration-course-start/)
+[Voltar ao curso de colaboração com IA](https://simeononsecurity.com/ai-collaboration-course-start/)
 
 **Entregue a PROP-042 duas vezes**, pelo GitHub-first e pelo GitHub com Confluence/Jira. Você contribui, proprietários separados revisam e publicadores autorizados aplicam a alteração. Use sandboxes sintéticos isolados depois das lições anteriores. O capstone testa o procedimento completo, incluindo rejeição, recuperação e transferência independente, não a qualidade do texto do assistente.
 
@@ -25,7 +25,7 @@ coverCaption: ""
 
 ## Antes de começar
 
-**Pré-requisitos:** [módulos anteriores do curso](/ai-collaboration-course-start/), acesso aprovado à sandbox e revisores separados. **Tempo de planejamento:** oito a doze horas em várias sessões, mais revisão independente. O tempo real depende da configuração da conta e do trabalho de reparo. **Dificuldade:** avançada.
+**Pré-requisitos:** [módulos anteriores do curso](https://simeononsecurity.com/ai-collaboration-course-start/), acesso aprovado à sandbox e revisores separados. **Tempo de planejamento:** oito a doze horas em várias sessões, mais revisão independente. O tempo real depende da configuração da conta e do trabalho de reparo. **Dificuldade:** avançada.
 
 **Artefatos necessários:** charter, mapa, política, adaptadores, baseline, manifesto, proposta corrigida, revisões dos proprietários, ledger, registro de recuperação e handoff. Permissões dependentes do plano que estejam ausentes bloqueiam a conclusão. Não trate isso como aprovação presumida.
 
@@ -296,4 +296,4 @@ Data de revisão: definida pelos responsáveis do piloto
 
 ## Próximos passos
 
-**Volte ao [hub do curso](/ai-collaboration-course-start/)** para revisar controles ausentes. Compare sua implementação com o [artigo do framework](/articles/one-source-many-tools-ai-collaboration-framework/) antes de selecionar outro piloto.
+**Volte ao [hub do curso](https://simeononsecurity.com/ai-collaboration-course-start/)** para revisar controles ausentes. Compare sua implementação com o [artigo do framework](/articles/one-source-many-tools-ai-collaboration-framework/) antes de selecionar outro piloto.

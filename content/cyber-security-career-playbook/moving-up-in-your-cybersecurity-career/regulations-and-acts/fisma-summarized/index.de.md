@@ -12,7 +12,7 @@ coverCaption: ""
 
 **FISMA 101: Ein Überblick über den Federal Information Security Modernization Act**
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## Einleitung
 

@@ -11,7 +11,7 @@ coverAlt: "Un grup de profesioniști care lucrează împreună pentru a proteja 
 coverCaption: "Dezlănțuiți puterea protecției colaborative a securității cibernetice."
 ---
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## Ar trebui să externalizez orice parte a securității cibernetice?
 

@@ -12,7 +12,7 @@ coverAlt: "Zwei geordnete KI-Projektarbeitsbereiche mit Projektübersicht, Refer
 coverCaption: ""
 ---
 
-[Zurück zum Kurs Praktischer KI-Workflow](/effective-ai-course-start/)
+[Zurück zum Kurs Praktischer KI-Workflow](https://simeononsecurity.com/effective-ai-course-start/)
 
 **Lege ein Projekt an, wenn mehrere Gespräche denselben Zweck haben.** Hinterlege stabile Anweisungen und freigegebene Referenzdateien an einem Ort. Halte jedes Gespräch auf eine Aufgabe ausgerichtet. Diese Lektion nutzt eine erfundene Gemeinschaftswerkstatt zum Üben ohne private Daten.
 
@@ -140,4 +140,4 @@ Nenne die sachliche Änderung, die Quelldatei und den Quellenmarker. Sende die N
 
 **Fahre mit [AGENTS.md: Repository-Kontext](/articles/effective-ai-agents-md-context/) fort.** Die nächste Lektion wechselt vom Chatprojekt zu einem lokalen Code-Repository.
 
-**Kursnavigation:** [Zurück: Grundlagen des Workflows](/articles/effective-ai-workflow-foundations/), [Kursübersicht](/effective-ai-course-start/).
+**Kursnavigation:** [Zurück: Grundlagen des Workflows](/articles/effective-ai-workflow-foundations/), [Kursübersicht](https://simeononsecurity.com/effective-ai-course-start/).

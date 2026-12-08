@@ -95,7 +95,7 @@ ref: ["/articles/how-to-form-your-own-personal-threat-model-safeguard-online-sec
 
 {{< figure src="phishing-resistant-second-factor-comparison.webp" alt="SMSコード、認証アプリ、プッシュ承認、パスキーを、認証情報の詰め込み攻撃、フィッシング、セッショントークンの窃取に対する効果で比較した図。" >}}
 
-時間ベースのコードは、**[TOTPおよびHOTPジェネレーター](/totp-generator/)** でローカルに生成、検証できます。Base32シークレットまたは `otpauth://` URIを読み取り、ブラウザー内だけで動作します。
+時間ベースのコードは、**[TOTPおよびHOTPジェネレーター](https://simeononsecurity.com/totp-generator/)** でローカルに生成、検証できます。Base32シークレットまたは `otpauth://` URIを読み取り、ブラウザー内だけで動作します。
 
 ### 3. すべてを自動更新する
 
@@ -234,7 +234,7 @@ ref: ["/articles/how-to-form-your-own-personal-threat-model-safeguard-online-sec
 
 **写真より文書の方が、これが重要になることがあります。** 共有したPDFやOfficeファイルには、作成者名、編集履歴、社内ファイルパスが残ることがよくあります。社内文書から組織の詳細が漏れる原因になります。
 
-**[EXIFビューアー](/exif-viewer/)** は画像のメタデータをローカルで読み取ります。アップロードせずに写真から何が分かるか確認できます。**[URLパーサー](/url-parser/)** はリンクでも同じことを行い、チャットにURLを貼る前にトラッキングパラメーターとauthority内の認証情報を表示します。
+**[EXIFビューアー](https://simeononsecurity.com/exif-viewer/)** は画像のメタデータをローカルで読み取ります。アップロードせずに写真から何が分かるか確認できます。**[URLパーサー](https://simeononsecurity.com/url-parser/)** はリンクでも同じことを行い、チャットにURLを貼る前にトラッキングパラメーターとauthority内の認証情報を表示します。
 
 ## レベル4: 物理面と人間面
 
@@ -267,7 +267,7 @@ ref: ["/articles/how-to-form-your-own-personal-threat-model-safeguard-online-sec
 - **人名検索サイトから登録を解除します。** 掲載が再開されるため、この手続きを繰り返すことを想定してください。
 - **公開記録を確認し、可能であれば削除を依頼します。**
 
-*この層の詳細は **[物理セキュリティチェックリスト](/checklists/physical-security-checklist/)** をご覧ください。*
+*この層の詳細は **[物理セキュリティチェックリスト](https://simeononsecurity.com/checklists/physical-security-checklist/)** をご覧ください。*
 
 ## 多くの人が逆にしていること
 
@@ -300,17 +300,17 @@ ref: ["/articles/how-to-form-your-own-personal-threat-model-safeguard-online-sec
 
 | 作業 | ツール | 処理内容 |
 |---|---|---|
-| **強力なパスワードを作る** | **[パスワードジェネレーター](/password-generator/)** | `crypto.getRandomValues` と棄却サンプリングで剰余バイアスを避け、選択した設定のエントロピーを利用 |
-| **パスワードの強度を確認する** | **[パスワード強度チェッカー](/password-checker/)** | パターンや再利用の検出も含め、候補をローカルで評価 |
-| **追加要素を設定する** | **[TOTPおよびHOTPジェネレーター](/totp-generator/)** | Base32シークレットまたは `otpauth://` URIを読み取り、時間枠内のコードを検証 |
-| **サイトの証明書を確認する** | **[SSL証明書情報](/ssl-certificate-info/)** | サブジェクト、有効期間、鍵の強度、SAN、弱いアルゴリズムの警告 |
-| **証明書チェーンを確認する** | **[SSLチェーンテスター](/ssl-chain-tester/)** | チェーンを並べ替えて各署名を検証し、中間証明書の不足を検出 |
-| **ダウンロードやファイルを検証する** | **[ハッシュ計算機](/hash-calculator/)** | MD5からSHA-512までを使い、公開されたダイジェストとの一致で完全性を確認 |
-| **一意の識別子を生成する** | **[UUIDジェネレーター](/uuid-generator/)** | 正しいバージョンとバリアントのビットを持つバージョン4識別子 |
-| **疑わしいリンクを確認する** | **[URLパーサー](/url-parser/)** | パスをデコードし、パラメーターを一覧表示し、authority内の認証情報を検出 |
-| **写真のメタデータを確認する** | **[EXIFビューアー](/exif-viewer/)** | 写真のGPS、タイムスタンプ、デバイス情報を表示 |
-| **エンコードや暗号化を測定する** | **[エントロピー分析ツール](/entropy-analyzer/)** | シャノンエントロピーで、反復データとエンコード済みまたは暗号化済みデータを区別 |
-| **インジケーターを安全に無害化する** | **[IOCの無害化と復元](/ioc-defang-refang/)** | URLやアドレスを共有時に無効化 |
+| **強力なパスワードを作る** | **[パスワードジェネレーター](https://simeononsecurity.com/password-generator/)** | `crypto.getRandomValues` と棄却サンプリングで剰余バイアスを避け、選択した設定のエントロピーを利用 |
+| **パスワードの強度を確認する** | **[パスワード強度チェッカー](https://simeononsecurity.com/password-checker/)** | パターンや再利用の検出も含め、候補をローカルで評価 |
+| **追加要素を設定する** | **[TOTPおよびHOTPジェネレーター](https://simeononsecurity.com/totp-generator/)** | Base32シークレットまたは `otpauth://` URIを読み取り、時間枠内のコードを検証 |
+| **サイトの証明書を確認する** | **[SSL証明書情報](https://simeononsecurity.com/ssl-certificate-info/)** | サブジェクト、有効期間、鍵の強度、SAN、弱いアルゴリズムの警告 |
+| **証明書チェーンを確認する** | **[SSLチェーンテスター](https://simeononsecurity.com/ssl-chain-tester/)** | チェーンを並べ替えて各署名を検証し、中間証明書の不足を検出 |
+| **ダウンロードやファイルを検証する** | **[ハッシュ計算機](https://simeononsecurity.com/hash-calculator/)** | MD5からSHA-512までを使い、公開されたダイジェストとの一致で完全性を確認 |
+| **一意の識別子を生成する** | **[UUIDジェネレーター](https://simeononsecurity.com/uuid-generator/)** | 正しいバージョンとバリアントのビットを持つバージョン4識別子 |
+| **疑わしいリンクを確認する** | **[URLパーサー](https://simeononsecurity.com/url-parser/)** | パスをデコードし、パラメーターを一覧表示し、authority内の認証情報を検出 |
+| **写真のメタデータを確認する** | **[EXIFビューアー](https://simeononsecurity.com/exif-viewer/)** | 写真のGPS、タイムスタンプ、デバイス情報を表示 |
+| **エンコードや暗号化を測定する** | **[エントロピー分析ツール](https://simeononsecurity.com/entropy-analyzer/)** | シャノンエントロピーで、反復データとエンコード済みまたは暗号化済みデータを区別 |
+| **インジケーターを安全に無害化する** | **[IOCの無害化と復元](https://simeononsecurity.com/ioc-defang-refang/)** | URLやアドレスを共有時に無効化 |
 
 *表の原則: 秘密を必要とするツールは、その秘密が存在する場所で動作させます。ネットワーク要求を行う少数のツールとその理由を含む全一覧は **[すべてのツール](/tools/)** をご覧ください。*
 
@@ -347,11 +347,11 @@ ref: ["/articles/how-to-form-your-own-personal-threat-model-safeguard-online-sec
 1. **今日、レベル1を実行します。** 約2時間で、パスワードマネージャー、フィッシング耐性のある追加要素、自動更新、デバイスの暗号化、復元をテストしたバックアップを設定できます。
 2. **複数カテゴリの数百項目を含むコミュニティのチェックリスト** で詳しく確認します: **[個人セキュリティチェックリスト](https://github.com/Lissy93/personal-security-checklist)**。
 3. **対話型バージョンを使い**、脅威モデルで絞り込んで進捗を記録します: **[デジタル防御](https://digital-defense.io)**。
-4. **この記事の仕事向けの対策には、サイトの組織向けチェックリストを使います。** **[パスワードセキュリティ](/checklists/password-security-checklist/)**、**[フィッシング対策の意識向上](/checklists/phishing-awareness-checklist/)**、**[データのバックアップと復旧](/checklists/data-backup-recovery-checklist/)**、**[モバイルデバイスセキュリティ](/checklists/mobile-device-security-checklist/)**、**[ソーシャルメディアセキュリティ](/checklists/social-media-security-checklist/)** をご覧ください。
+4. **この記事の仕事向けの対策には、サイトの組織向けチェックリストを使います。** **[パスワードセキュリティ](https://simeononsecurity.com/checklists/password-security-checklist/)**、**[フィッシング対策の意識向上](https://simeononsecurity.com/checklists/phishing-awareness-checklist/)**、**[データのバックアップと復旧](https://simeononsecurity.com/checklists/data-backup-recovery-checklist/)**、**[モバイルデバイスセキュリティ](https://simeononsecurity.com/checklists/mobile-device-security-checklist/)**、**[ソーシャルメディアセキュリティ](https://simeononsecurity.com/checklists/social-media-security-checklist/)** をご覧ください。
 5. **方式の比較を参考にパスワードマネージャーを選びます:** **[BitwardenとKeePassXCの比較](/articles/bitwarden-and-keepassxc-vs-the-rest/)**。
 6. **弱いブラウザーを調整するのではなく、より安全なブラウザーを使います:** **[LibreWolf、Brave、Torの比較](/articles/best-privacy-browsers-librewolf-brave-firefox-tor/)**。
 7. **仮想カード番号で支払い情報を保護します:** **[Privacy.comの仮想カード](/articles/privacy-com-virtual-debit-cards-security-privacy/)**。
-8. **ツールはローカルで使用し、** **[パスワードジェネレーター](/password-generator/)** と **[TOTPジェネレーター](/totp-generator/)** から始めます。
+8. **ツールはローカルで使用し、** **[パスワードジェネレーター](https://simeononsecurity.com/password-generator/)** と **[TOTPジェネレーター](https://simeononsecurity.com/totp-generator/)** から始めます。
 
 ## 関連記事
 

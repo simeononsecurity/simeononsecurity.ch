@@ -12,7 +12,7 @@ coverAlt: "Werkblad met de hulpmiddelen, opgeslagen herinneringen, triggers, log
 coverCaption: ""
 ---
 
-[Terug naar de praktische cursus AI-werkstromen](/effective-ai-course-start/)
+[Terug naar de praktische cursus AI-werkstromen](https://simeononsecurity.com/effective-ai-course-start/)
 
 **Kies een gespecialiseerde agent op basis van de taak en de benodigde toegang.** Een worker die één bestand controleert, verschilt van een blijvend systeem dat berichten ontvangt, geheugen opslaat en geplande acties uitvoert. Deze optionele les gebruikt OpenClaw en Hermes Agent als voorbeelden en geeft daarna een evaluatiewerkblad voor gebruik vóór installatie.
 
@@ -105,4 +105,4 @@ De tabel geeft controlepunten, geen gelijkwaardige standaardbeveiliging. Noteer 
 
 **Ga verder met het [eindproject voor de AI-werkstroom](/articles/effective-ai-capstone/)**. Bekijk voor een bredere vergelijking de [gids voor agentomgevingen](/articles/best-ai-agent-harnesses/).
 
-**Cursusnavigatie:** [Vorige: Afgebakende lussen](/articles/effective-ai-bounded-agent-loops/), [Cursusoverzicht](/effective-ai-course-start/).
+**Cursusnavigatie:** [Vorige: Afgebakende lussen](/articles/effective-ai-bounded-agent-loops/), [Cursusoverzicht](https://simeononsecurity.com/effective-ai-course-start/).

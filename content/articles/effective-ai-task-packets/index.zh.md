@@ -12,7 +12,7 @@ coverAlt: "将含糊请求改写为简短任务包，并注明来源、范围、
 coverCaption: ""
 ---
 
-[返回实用 AI 工作流课程](/effective-ai-course-start/)
+[返回实用 AI 工作流课程](https://simeononsecurity.com/effective-ai-course-start/)
 
 **好的提示词会说明要做什么，以及如何判断结果。** 增加文字无法弥补范围缺失。本课会把含糊请求改写成课程实验所用的任务包。
 
@@ -116,4 +116,4 @@ coverCaption: ""
 
 **继续学习[你的第一个编程代理任务](/articles/effective-ai-coding-agent-first-task/)**。使用任务包指导一次小型实验修改。
 
-**课程导航：** [上一课：仓库上下文](/articles/effective-ai-agents-md-context/)，[课程大纲](/effective-ai-course-start/)。
+**课程导航：** [上一课：仓库上下文](/articles/effective-ai-agents-md-context/)，[课程大纲](https://simeononsecurity.com/effective-ai-course-start/)。

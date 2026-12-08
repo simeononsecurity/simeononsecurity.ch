@@ -12,7 +12,7 @@ coverAlt: "Ein vager Auftrag, der in ein kurzes Aufgabenpaket mit Quelle, Umfang
 coverCaption: ""
 ---
 
-[Zurück zum praktischen KI-Workflow-Kurs](/effective-ai-course-start/)
+[Zurück zum praktischen KI-Workflow-Kurs](https://simeononsecurity.com/effective-ai-course-start/)
 
 **Ein guter Prompt beschreibt die Arbeit und wie du sie bewertest.** Mehr Wörter gleichen einen fehlenden Umfang nicht aus. In dieser Lektion wird ein vager Auftrag für das Kurslabor in ein Aufgabenpaket umgewandelt.
 
@@ -116,4 +116,4 @@ Bericht: geänderte Dateien, Befehle, beobachtete Ausgaben und offene Punkte.
 
 **Weiter geht es mit [Deiner ersten Aufgabe mit einem Programmieragenten](/articles/effective-ai-coding-agent-first-task/)**. Nutze das Paket als Leitfaden für eine kleine Änderung im Labor.
 
-**Kursnavigation:** [Zurück: Repository-Kontext](/articles/effective-ai-agents-md-context/), [Kursübersicht](/effective-ai-course-start/).
+**Kursnavigation:** [Zurück: Repository-Kontext](/articles/effective-ai-agents-md-context/), [Kursübersicht](https://simeononsecurity.com/effective-ai-course-start/).

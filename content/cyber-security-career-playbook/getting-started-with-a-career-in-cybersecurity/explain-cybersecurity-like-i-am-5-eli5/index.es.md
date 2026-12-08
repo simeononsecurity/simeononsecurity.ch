@@ -14,7 +14,7 @@ coverCaption: ""
 
 La ciberseguridad es como un superhéroe que protege nuestro mundo digital de los malos que quieren robar o dañar nuestra información. Mantiene nuestros datos personales, como mensajes, fotos y dinero, a salvo de los malos. Igual que tienes que cerrar con llave la puerta de tu habitación para mantener a salvo tus juguetes y tesoros, tenemos que utilizar conocimientos y técnicas informáticas especiales para mantener nuestras cosas digitales a salvo de los malos en Internet.
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## ¿Por qué es importante la ciberseguridad?
 

@@ -12,7 +12,7 @@ coverCaption: "Symboliczne przedstawienie istotnego związku między językami p
 
 **Jakich języków programowania używa cyberbezpieczeństwo?
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## Wprowadzenie:
 --------------

@@ -10,7 +10,7 @@ coverAlt: "Een groep uiteenlopende cyberbeveiligingsprofessionals die samenwerke
 coverCaption: "Een verenigd team van cyberbeveiligingsprofessionals die samenwerken om digitale systemen te beschermen tegen cyberbedreigingen."
 ---
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## Een carrière beginnen in cyberbeveiliging
 

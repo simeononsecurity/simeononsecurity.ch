@@ -12,7 +12,7 @@ coverCaption: ""
 
 **FISMA 101: O prezentare generală a Legii federale de modernizare a securității informațiilor**
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## Introducere
 

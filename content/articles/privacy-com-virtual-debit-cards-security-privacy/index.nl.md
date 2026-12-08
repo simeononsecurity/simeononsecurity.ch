@@ -80,7 +80,7 @@ De meeste artikelen behandelen virtuele kaarten als een algemeen privacyhulpmidd
 
 **De CVV bewijst dat iemand de kaart fysiek vasthield** toen deze werd uitgegeven. Het wordt niet op de magneetstrip opgeslagen, wat precies de reden is waarom een skimmer die de strip kopieert deze nooit verkrijgt.
 
-*Bekijk dit alles zelf met de **[Magneetstripdecoder en -encoder](/magnetic-stripe-decoder/)**, die Track 1 en Track 2 ontleedt, de servicecodecijfers decodeert en het resultaat opnieuw codeert. Het draait volledig in je browser, wat belangrijk is omdat dit de volledige inhoud van een betaalkaart is.*
+*Bekijk dit alles zelf met de **[Magneetstripdecoder en -encoder](https://simeononsecurity.com/magnetic-stripe-decoder/)**, die Track 1 en Track 2 ontleedt, de servicecodecijfers decodeert en het resultaat opnieuw codeert. Het draait volledig in je browser, wat belangrijk is omdat dit de volledige inhoud van een betaalkaart is.*
 
 {{< figure src="payment-card-data-anatomy-pan-cvv-tracks.webp" alt="Diagram dat de elementen van een betaalkaart toont, inclusief het primaire rekeningnummer, vervaldatum, CVV en de drie magneetstriptracks met wat elk bevat" >}}
 
@@ -102,7 +102,7 @@ Twee ontwikkelingen beëindigen dit:
 | **Europa** | Strips begonnen te verdwijnen van Mastercard-kaarten in 2024 |
 | **Verenigde Staten** | Banken stoppen met uitgeven vanaf 2027 |
 
-*De strip werd vervangen door chip- en contactloze betalingen omdat het kopiëren ervan geen vaardigheid vereist behalve het bezitten van een lezer. Onze **[magneetstriptool](/magnetic-stripe-decoder/)** toont hoe weinig data nodig is om een werkende track te reconstrueren.*
+*De strip werd vervangen door chip- en contactloze betalingen omdat het kopiëren ervan geen vaardigheid vereist behalve het bezitten van een lezer. Onze **[magneetstriptool](https://simeononsecurity.com/magnetic-stripe-decoder/)** toont hoe weinig data nodig is om een werkende track te reconstrueren.*
 
 {{< figure src="magnetic-stripe-track-layout-track1-track2.webp" alt="Diagram van een magneetstrip die de fysieke positie van tracks één, twee en drie toont, met het veldindeling van elke track inclusief sentinels, PAN, naam, vervaldatum en servicecode" >}}
 
@@ -220,7 +220,7 @@ De decoderoptie **Inclusief berekende LRC** voegt het afdrukbare LRC-teken toe a
 
 **Gebruik de decoder om teststrings te schrijven, niet voor echte betaalkaarten.** De tool accepteert velden, bouwt Spoor 1 en Spoor 2 opnieuw op, voegt optionele sentinels toe en berekent de LRC. Het draait lokaal in de browser.
 
-1. Open de **[Magneetstripdecoder en -encoder](/magnetic-stripe-decoder/)**.
+1. Open de **[Magneetstripdecoder en -encoder](https://simeononsecurity.com/magnetic-stripe-decoder/)**.
 2. Selecteer **Load Test Card**. Dit vult de tool met de synthetische PAN `4111111111111111`, de naam `TEST/USER`, vervaldatum `2912`, servicecode `201` en test discretionaire gegevens.
 3. Schakel **Include start and end sentinels** in om de fysieke recordgrenzen weer te geven.
 4. Schakel **Include calculated LRC** in om het berekende controleteken toe te voegen.
@@ -326,7 +326,7 @@ Twee operationele details die het waard zijn om te weten:
 
 **Stel zowel een limiet per transactie als een maandelijkse limiet in op elke kaart die aan een abonnement is gekoppeld.** Een handelaar die stilletjes zijn prijs verhoogt, raakt de limiet in plaats van je saldo, en je merkt het aan een mislukte incasso in plaats van een ontbrekende afschriftregel.
 
-*Onze **[Persoonlijke Financiële Veiligheid](/personal-security-course/personal-finance/)** module plaatst dit naast kredietbevriezingen en kaarttokenisatie als de drie controles die beperken wat een enkele gecompromitteerde handelaar kan bereiken.*
+*Onze **[Persoonlijke Financiële Veiligheid](https://simeononsecurity.com/personal-security-course/personal-finance/)** module plaatst dit naast kredietbevriezingen en kaarttokenisatie als de drie controles die beperken wat een enkele gecompromitteerde handelaar kan bereiken.*
 
 ## Terugkerende kosten en autorisaties
 
@@ -400,7 +400,7 @@ Twee certificeringen zijn het noemen waard omdat ze onafhankelijk verifieerbaar 
 
 *De praktische reden om de uitgevende bank te controleren is verificatie. Iedereen beweert een kaartprogramma te runnen, en de naam van de uitgever op de kaart is wat je verifieert met de bank die in de documenten staat.*
 
-Controleer het schema en de bank via het PAN-prefix met de **[Magneetstripdecoder](/magnetic-stripe-decoder/)**, die het hoofdschema-gebied rapporteert en de Luhn-controlecijfer valideert.
+Controleer het schema en de bank via het PAN-prefix met de **[Magneetstripdecoder](https://simeononsecurity.com/magnetic-stripe-decoder/)**, die het hoofdschema-gebied rapporteert en de Luhn-controlecijfer valideert.
 
 ## Accountherstel en afhankelijkheid van de aanbieder
 
@@ -462,12 +462,12 @@ Controleer de financieringsrekening, accountherstelmethoden, waarschuwingen en k
 
 ## Volgende Stappen
 
-1. **Inspecteer de trackgegevens van je eigen kaart** en zie precies wat een magneetstrip bevat: **[Magneetstripdecoder en -encoder](/magnetic-stripe-decoder/)**
-2. **Bevries je krediet** als je dat nog niet hebt gedaan, dit is de sterkere maatregel tegen fraude bij nieuwe accounts: **[Beveiliging van persoonlijke financiën](/personal-security-course/personal-finance/)**
+1. **Inspecteer de trackgegevens van je eigen kaart** en zie precies wat een magneetstrip bevat: **[Magneetstripdecoder en -encoder](https://simeononsecurity.com/magnetic-stripe-decoder/)**
+2. **Bevries je krediet** als je dat nog niet hebt gedaan, dit is de sterkere maatregel tegen fraude bij nieuwe accounts: **[Beveiliging van persoonlijke financiën](https://simeononsecurity.com/personal-security-course/personal-finance/)**
 3. **Pas de tiering-discipline toe** om te bepalen hoeveel moeite dit voor jouw situatie waard is: **[Geprioriteerde checklist voor persoonlijke beveiliging](/articles/personal-security-checklist-prioritized-2026/)**
 4. **Bekijk de Privacy.com-abonnementen en actuele voorwaarden** voordat je je aanmeldt: **[Privacy.com](https://www.privacy.com/virtual-card)**
 5. **Controleer of je gegevens al in een datalek voorkomen** voordat je aanneemt dat je niet bent getroffen: **[Have I Been Pwned](https://haveibeenpwned.com)**
-6. **Lees de checklist voor betalingsbeveiliging** voor de organisatorische tegenhanger: **[Checklist voor incidentrespons](/checklists/incident-response-checklist/)**
+6. **Lees de checklist voor betalingsbeveiliging** voor de organisatorische tegenhanger: **[Checklist voor incidentrespons](https://simeononsecurity.com/checklists/incident-response-checklist/)**
 
 ## Referenties
 

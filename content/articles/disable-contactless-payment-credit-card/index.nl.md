@@ -100,4 +100,4 @@ Deze verslagen beschrijven afzonderlijke kaarten. Ze leggen geen universele ante
 
 Als je een betaalkaart voor een telefoonhoesje nodig hebt, begin dan met een door de uitgever goedgekeurde kaart zonder contactloze functie of met een aparte hoes. Als je een reservekaart wijzigt, test dan elke overgebleven betaalmethode voordat je de kaart als enige reserve meeneemt.
 
-Lees voor meer informatie over betaalkaarten de [gids voor virtuele kaarten van Privacy.com](/articles/privacy-com-virtual-debit-cards-security-privacy/) en gebruik de [magneetstripdecoder](/magnetic-stripe-decoder/) om de gegevens op Track 1 en Track 2 te bestuderen.
+Lees voor meer informatie over betaalkaarten de [gids voor virtuele kaarten van Privacy.com](/articles/privacy-com-virtual-debit-cards-security-privacy/) en gebruik de [magneetstripdecoder](https://simeononsecurity.com/magnetic-stripe-decoder/) om de gegevens op Track 1 en Track 2 te bestuderen.

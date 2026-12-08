@@ -11,7 +11,7 @@ coverAlt: "Eine Cartoon-Illustration, die ein Schild zeigt, das einen Netzwerkse
 coverCaption: "Sichern Sie Ihr Netzwerk: Verteidigen Sie sich gegen Cyber-Bedrohungen mit wirksamen Richtlinien"
 ---
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## Cybersecurity-Richtlinien und -Verfahren: Wie man sie entwickelt
 

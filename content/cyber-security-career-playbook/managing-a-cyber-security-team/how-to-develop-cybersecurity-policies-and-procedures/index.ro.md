@@ -11,7 +11,7 @@ coverAlt: "O ilustrație de desen animat reprezentând un scut care protejează 
 coverCaption: "Asigurați-vă rețeaua: Apărați-vă împotriva amenințărilor cibernetice cu ajutorul unor politici eficiente"
 ---
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## Politici și proceduri de securitate cibernetică: Cum să dezvoltați una
 

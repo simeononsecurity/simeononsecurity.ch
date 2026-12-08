@@ -12,7 +12,7 @@ coverAlt: "Miejsce do ćwiczeń dla początkujących z symbolami terminala, Pyth
 coverCaption: ""
 ---
 
-[Wróć do praktycznego kursu przepływu pracy z AI](/effective-ai-course-start/)
+[Wróć do praktycznego kursu przepływu pracy z AI](https://simeononsecurity.com/effective-ai-course-start/)
 
 **Przygotuj bezpieczne miejsce do ćwiczeń, zanim użyjesz agenta.** Lekcje 1 i 2 działają w przeglądarce bez tego laboratorium. Wróć tu przed lekcją 3, jeśli chcesz ukończyć cały kurs. Praktyczne lekcje programowania wymagają Git, Pythona 3.10 lub nowszego oraz jednego agenta programistycznego. W ścieżce do samodzielnej nauki oznaczone zadania ręczne zastępują niedostępne działania agenta.
 
@@ -146,4 +146,4 @@ git status --short
 
 **Przejdź do [niezawodnego przepływu pracy z AI](/articles/effective-ai-workflow-foundations/)**. Pierwsze ćwiczenie używa tego samego syntetycznego warsztatu, zanim dowolne narzędzie otrzyma prawdziwe pliki.
 
-**Nawigacja kursu:** [Plan kursu](/effective-ai-course-start/).
+**Nawigacja kursu:** [Plan kursu](https://simeononsecurity.com/effective-ai-course-start/).

@@ -12,7 +12,7 @@ coverAlt: "ਏਜੰਟ ਦੇ ਟੂਲਾਂ, ਸੰਭਾਲੀ ਯਾਦ, �
 coverCaption: ""
 ---
 
-[ਵਿਹਾਰਕ AI ਵਰਕਫਲੋ ਕੋਰਸ ਵੱਲ ਵਾਪਸ ਜਾਓ](/effective-ai-course-start/)
+[ਵਿਹਾਰਕ AI ਵਰਕਫਲੋ ਕੋਰਸ ਵੱਲ ਵਾਪਸ ਜਾਓ](https://simeononsecurity.com/effective-ai-course-start/)
 
 **ਕੰਮ ਅਤੇ ਲੋੜੀਂਦੀ ਪਹੁੰਚ ਦੇ ਆਧਾਰ 'ਤੇ ਵਿਸ਼ੇਸ਼ ਏਜੰਟ ਚੁਣੋ।** ਇੱਕ ਫ਼ਾਈਲ ਦੀ ਜਾਂਚ ਕਰਨ ਵਾਲਾ ਕੰਮ ਵਾਲਾ ਏਜੰਟ ਉਸ ਲਗਾਤਾਰ ਪ੍ਰਣਾਲੀ ਤੋਂ ਵੱਖਰਾ ਹੈ ਜੋ ਸੁਨੇਹੇ ਲੈਂਦੀ ਹੈ, ਯਾਦ ਸੰਭਾਲਦੀ ਹੈ ਅਤੇ ਤੈਅ ਕੀਤੀਆਂ ਕਾਰਵਾਈਆਂ ਕਰਦੀ ਹੈ। ਇਸ ਚੋਣਵੀਂ ਸਿੱਖਿਆ ਵਿੱਚ OpenClaw ਅਤੇ Hermes Agent ਉਦਾਹਰਨ ਵਜੋਂ ਹਨ, ਫਿਰ ਇੰਸਟਾਲੇਸ਼ਨ ਤੋਂ ਪਹਿਲਾਂ ਵਾਲੀ ਮੁਲਾਂਕਣ ਕਾਰਜ-ਸ਼ੀਟ ਦਿੱਤੀ ਗਈ ਹੈ।
 
@@ -105,4 +105,4 @@ coverCaption: ""
 
 **ਅੱਗੇ ਵਧੋ: [AI ਵਰਕਫਲੋ ਦਾ ਅੰਤਿਮ ਪ੍ਰੋਜੈਕਟ](/articles/effective-ai-capstone/)。** ਰਨਟਾਈਮ ਦੀ ਵੱਡੀ ਤੁਲਨਾ ਲਈ [ਏਜੰਟ ਰਨਟਾਈਮ ਗਾਈਡ](/articles/best-ai-agent-harnesses/) ਵੇਖੋ।
 
-**ਕੋਰਸ ਨੈਵੀਗੇਸ਼ਨ:** [ਪਿਛਲਾ: ਸੀਮਿਤ ਚੱਕਰ](/articles/effective-ai-bounded-agent-loops/), [ਕੋਰਸ ਰੂਪਰੇਖਾ](/effective-ai-course-start/).
+**ਕੋਰਸ ਨੈਵੀਗੇਸ਼ਨ:** [ਪਿਛਲਾ: ਸੀਮਿਤ ਚੱਕਰ](/articles/effective-ai-bounded-agent-loops/), [ਕੋਰਸ ਰੂਪਰੇਖਾ](https://simeononsecurity.com/effective-ai-course-start/).

@@ -12,7 +12,7 @@ coverCaption: ""
 
 Specificația **Specificația 5220.22-M a Departamentului Apărării (DoD)** este un standard de igienizare a datelor care descrie procesul de ștergere în siguranță a datelor de pe mediile de stocare digitală. Acesta este conceput pentru a garanta că informațiile sensibile nu pot fi recuperate de către persoane neautorizate. Specificația acoperă o gamă largă de suporturi de stocare digitală, inclusiv **unități de discuri dure, unități de stocare solid-state și suporturi detașabile, cum ar fi unitățile USB și dischetele**.
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## Ce este specificația DoD 5220.22-M?
 

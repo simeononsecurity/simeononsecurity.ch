@@ -328,7 +328,7 @@ Tres afirmacions, ordenades per grau de confiança:
 2. **Consulta l’avís oficial i la guia de mitigació de Copy Fail:** **[CERT/CC VU#260001](https://www.kb.cert.org/vuls/id/260001/)**
 3. **Llegeix l’anàlisi tècnica de Dirty Frag** per entendre l’encadenament i per què falla la mitigació de `algif_aead`: **[Anàlisi tècnica de Dirty Frag](https://github.com/V4bel/dirtyfrag)**
 4. **Revisa les regles i recompenses de kvmCTF** per veure l’abast de la superfície de l’hipervisor: **[Visió general de kvmCTF](https://google.github.io/security-research/kvmctf/rules.html)**
-5. **Puntua aquests CVE al teu entorn** amb l’eina al navegador: **[Calculadora CVSS v3.1](/cvss-calculator/)**
+5. **Puntua aquests CVE al teu entorn** amb l’eina al navegador: **[Calculadora CVSS v3.1](https://simeononsecurity.com/cvss-calculator/)**
 6. **Reforça el que executes ara:** **[Com protegir l’entorn Docker i Kubernetes](/articles/how-to-secure-your-docker-and-kubernetes-environment/)**
 7. **Entén a fons el compromís d’aïllament:** **[Docker contra màquines virtuals 2026](/articles/docker-vs-vms/)**
 8. **Redueix privilegis quan no puguis afegir una frontera:** **[Control d’accés de mínim privilegi a Linux](/articles/mastering-least-privilege-access-control-linux/)**

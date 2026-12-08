@@ -12,7 +12,7 @@ coverCaption: "Proteggete il vostro futuro: Padroneggiare le competenze trasvers
 
 **Competenze trasversali necessarie per un lavoro e una carriera nella sicurezza informatica**
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## Introduzione
 

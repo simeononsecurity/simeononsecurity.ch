@@ -11,7 +11,7 @@ coverAlt: "Un grupo de profesionales trabajando juntos para proteger un escudo q
 coverCaption: "Libere el poder de la protección colaborativa de la ciberseguridad."
 ---
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## ¿Debería subcontratar alguna parte de la ciberseguridad?
 

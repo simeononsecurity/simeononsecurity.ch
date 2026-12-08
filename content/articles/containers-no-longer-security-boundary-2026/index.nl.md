@@ -326,7 +326,7 @@ Drie uitspraken, gerangschikt naar zekerheid:
 2. **Bekijk het gezaghebbende advies en de maatregelen** voor de Copy Fail-familie: **[CERT/CC VU#260001](https://www.kb.cert.org/vuls/id/260001/)**
 3. **Lees de technische uitleg van Dirty Frag** om de koppeling te begrijpen en te zien waarom de maatregel met `algif_aead` faalt: **[Technische uitleg van Dirty Frag](https://github.com/V4bel/dirtyfrag)**
 4. **Bekijk de regels en beloningsniveaus van kvmCTF** om de omvang van het hypervisor-aanvalsoppervlak te zien: **[Overzicht van kvmCTF](https://google.github.io/security-research/kvmctf/rules.html)**
-5. **Beoordeel deze CVE's in je eigen omgeving** met onze client-side tool: **[Rekenhulp voor CVSS v3.1](/cvss-calculator/)**
+5. **Beoordeel deze CVE's in je eigen omgeving** met onze client-side tool: **[Rekenhulp voor CVSS v3.1](https://simeononsecurity.com/cvss-calculator/)**
 6. **Verhard wat je nu uitvoert**: **[Je Docker- en Kubernetes-omgeving beveiligen](/articles/how-to-secure-your-docker-and-kubernetes-environment/)**
 7. **Lees meer over de isolatieafweging**: **[Docker versus virtuele machines 2026](/articles/docker-vs-vms/)**
 8. **Beperk rechten waar je geen grens kunt toevoegen**: **[Toegangsbeheer met minimale rechten op Linux beheersen](/articles/mastering-least-privilege-access-control-linux/)**

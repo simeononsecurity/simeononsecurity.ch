@@ -12,7 +12,7 @@ coverAlt: "ਚੁਣੀਆਂ ਪ੍ਰੋਜੈਕਟ ਫਾਈਲਾਂ ਕੋ
 coverCaption: ""
 ---
 
-[ਵਿਹਾਰਕ AI ਕੰਮਕਾਜ ਕੋਰਸ ਵੱਲ ਵਾਪਸ ਜਾਓ](/effective-ai-course-start/)
+[ਵਿਹਾਰਕ AI ਕੰਮਕਾਜ ਕੋਰਸ ਵੱਲ ਵਾਪਸ ਜਾਓ](https://simeononsecurity.com/effective-ai-course-start/)
 
 **ਸੰਦਰਭ ਵਿੰਡੋ ਉਹ ਲਿਖਤ ਅਤੇ ਹੋਰ ਸਮੱਗਰੀ ਹੈ ਜਿਸ ਨੂੰ ਮਾਡਲ ਮੌਜੂਦਾ ਪੜਾਅ ਵਿੱਚ ਪ੍ਰਕਿਰਿਆ ਕਰਦਾ ਹੈ।** ਪ੍ਰੌਂਪਟ, ਹਦਾਇਤਾਂ, ਟੂਲ ਪਰਿਭਾਸ਼ਾਵਾਂ, ਫਾਈਲਾਂ ਦੇ ਅੰਸ਼, ਟੂਲ ਨਤੀਜੇ ਅਤੇ ਗੱਲਬਾਤ ਦਾ ਇਤਿਹਾਸ ਇਸ ਵਿੱਚ ਥਾਂ ਲੈਂਦੇ ਹਨ। ਇਹ ਪਾਠ ਦੱਸਦਾ ਹੈ ਕਿ ਅਗਲਾ ਕੰਮ ਕੇਂਦਰਿਤ ਕਿਵੇਂ ਰੱਖਣਾ ਹੈ ਅਤੇ ਭਰੋਸੇਯੋਗ ਹਵਾਲਗੀ ਕਿਵੇਂ ਛੱਡਣੀ ਹੈ।
 
@@ -111,4 +111,4 @@ coverCaption: ""
 
 **[MCP ਸਰਵਰ ਸੈੱਟਅੱਪ](/articles/effective-ai-mcp-server-setup/)** ਨਾਲ ਜਾਰੀ ਰੱਖੋ। ਤੁਸੀਂ ਇਸ ਦਾ ਨਤੀਜਾ ਸੀਮਤ ਰੱਖਦਿਆਂ ਇੱਕ ਕੇਵਲ-ਪੜ੍ਹਨ ਵਾਲਾ ਬਾਹਰੀ ਟੂਲ ਜੋੜੋਗੇ।
 
-**ਕੋਰਸ ਨੇਵੀਗੇਸ਼ਨ:** [ਪਿਛਲਾ: ਪਹਿਲਾ ਕੋਡਿੰਗ ਕੰਮ](/articles/effective-ai-coding-agent-first-task/), [ਕੋਰਸ ਰੂਪਰੇਖਾ](/effective-ai-course-start/).
+**ਕੋਰਸ ਨੇਵੀਗੇਸ਼ਨ:** [ਪਿਛਲਾ: ਪਹਿਲਾ ਕੋਡਿੰਗ ਕੰਮ](/articles/effective-ai-coding-agent-first-task/), [ਕੋਰਸ ਰੂਪਰੇਖਾ](https://simeononsecurity.com/effective-ai-course-start/).

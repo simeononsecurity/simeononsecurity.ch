@@ -11,7 +11,7 @@ cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.w
 coverAlt: "网络安全工作空间中，专业人员共同审查项目工作的插图"
 coverCaption: ""
 ---
-[返回 AI 协作课程](/ai-collaboration-course-start/)
+[返回 AI 协作课程](https://simeononsecurity.com/ai-collaboration-course-start/)
 
 **在任务开始前和发布中断后检查偏差。**在代码库或工作沙箱中比较来源版本、适配器版本和交付状态。完成一个工作轨道后执行此操作。这样可避免旧摘要被当成当前权威信息，并保留可审查的恢复历史。
 

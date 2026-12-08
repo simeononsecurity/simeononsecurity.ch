@@ -12,7 +12,7 @@ coverCaption: ""
 
 **FISMA 101: обзор Федерального закона о модернизации информационной безопасности**.
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## Введение
 

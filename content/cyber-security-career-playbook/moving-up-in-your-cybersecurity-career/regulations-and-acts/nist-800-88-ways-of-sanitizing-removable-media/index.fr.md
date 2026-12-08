@@ -12,7 +12,7 @@ coverCaption: ""
 
 Les supports amovibles, tels que les disques durs, les disques durs à état solide (SSD), les clés USB, les CD, les DVD et les disques Blu-ray, font partie intégrante du monde numérique d'aujourd'hui. Ces dispositifs sont largement utilisés pour le stockage et le transfert de données sensibles, et il est essentiel de s'assurer que les informations qu'ils contiennent ne sont pas divulguées ou consultées par des personnes non autorisées. Dans cet article, nous examinerons les méthodes approuvées par le NIST pour assainir tous les types de supports amovibles.
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## Pourquoi désinfecter les supports amovibles ?
 

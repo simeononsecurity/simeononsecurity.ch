@@ -60,7 +60,7 @@ coverCaption: 'Déverrouillez la puissance d''ARP et NDP : Construire une commun
 lastmod: 2026-10-08
 ---
 
-#### [Cliquez ici pour revenir à la page du cours Network Plus](/network-plus-start)
+#### [Cliquez ici pour revenir à la page du cours Network Plus](https://simeononsecurity.com/network-plus-start)
 
 ## Introduction
 

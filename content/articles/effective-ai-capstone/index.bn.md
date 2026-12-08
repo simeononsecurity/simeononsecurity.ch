@@ -12,7 +12,7 @@ coverAlt: "উৎস ফাইল, পরীক্ষার ফল, এজেন
 coverCaption: ""
 ---
 
-[ব্যবহারিক AI কর্মপ্রবাহ কোর্সে ফিরুন](/effective-ai-course-start/)
+[ব্যবহারিক AI কর্মপ্রবাহ কোর্সে ফিরুন](https://simeononsecurity.com/effective-ai-course-start/)
 
 **একটি নতুন আউটপুট ফরম্যাট তৈরি করে তার আচরণের প্রমাণ দিন।** আগে আপনি একটি স্ট্যাটাস ফিল্টার যোগ করেছিলেন। এই ক্যাপস্টোন নতুন ল্যাব থেকে শুরু হয় এবং অন্য একটি প্রোগ্রামের পড়ার জন্য JSON প্রতিবেদন যোগ করে। নতুন শর্তটি যাচাই করে আপনি ভিন্ন ফিচারে কর্মপ্রবাহ প্রয়োগ করতে পারেন কি না।
 
@@ -271,6 +271,6 @@ if __name__ == "__main__":
 
 ## পরবর্তী পদক্ষেপ
 
-**সম্পূর্ণ প্রমাণ রেকর্ড সংরক্ষণ করুন।** উন্নত দলীয় প্রকাশনা এবং একাধিক সিস্টেমে কর্তৃত্বের জন্য [AI সহযোগিতা বাস্তবায়ন কোর্স](/ai-collaboration-course-start/) চালিয়ে যান।
+**সম্পূর্ণ প্রমাণ রেকর্ড সংরক্ষণ করুন।** উন্নত দলীয় প্রকাশনা এবং একাধিক সিস্টেমে কর্তৃত্বের জন্য [AI সহযোগিতা বাস্তবায়ন কোর্স](https://simeononsecurity.com/ai-collaboration-course-start/) চালিয়ে যান।
 
-**কোর্স নেভিগেশন:** [আগের বাধ্যতামূলক পাঠ: সীমিত চক্র](/articles/effective-ai-bounded-agent-loops/), [ঐচ্ছিক: বিশেষায়িত এজেন্ট মূল্যায়ন](/articles/effective-ai-specialized-agent-evaluation/), [কোর্স রূপরেখা](/effective-ai-course-start/).
+**কোর্স নেভিগেশন:** [আগের বাধ্যতামূলক পাঠ: সীমিত চক্র](/articles/effective-ai-bounded-agent-loops/), [ঐচ্ছিক: বিশেষায়িত এজেন্ট মূল্যায়ন](/articles/effective-ai-specialized-agent-evaluation/), [কোর্স রূপরেখা](https://simeononsecurity.com/effective-ai-course-start/).

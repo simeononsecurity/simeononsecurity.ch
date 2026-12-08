@@ -12,7 +12,7 @@ coverAlt: "Illustration von Fachleuten, die gemeinsam Projektarbeit in einer Cyb
 coverCaption: ""
 ---
 
-[Zurück zum KI-Zusammenarbeitskurs](/ai-collaboration-course-start/)
+[Zurück zum KI-Zusammenarbeitskurs](https://simeononsecurity.com/ai-collaboration-course-start/)
 
 **Verbinde Coding-Agenten mit geprüften Quellen**, nicht mit einer Veröffentlichungsidentität. Der Beitragende lädt POL-01, erfasst die geschützte Basis und erstellt PROP-042 in einem Branch. Der Maintainer richtet Konsistenzprüfungen ein, bevor die regelmäßige Bearbeitung von Vorschlägen beginnt. Diese Lektion zeigt, wie du Belege bewahrst und Abweichungen in der Implementierung erkennst.
 

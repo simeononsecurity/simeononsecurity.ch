@@ -10,7 +10,7 @@ coverAlt: "Personaje de dibujos animados con capa de superhéroe que sostiene un
 coverCaption: "Libere su potencial en las entrevistas sobre ciberseguridad."
 ---
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## Preguntas para entrevistas sobre ciberseguridad: Respuestas y consejos
 

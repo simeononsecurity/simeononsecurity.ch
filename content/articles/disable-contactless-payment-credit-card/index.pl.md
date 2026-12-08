@@ -100,4 +100,4 @@ Te raporty opisują pojedyncze karty. Nie ustalają uniwersalnego układu anteny
 
 Jeśli potrzebujesz karty płatniczej do etui telefonu, zacznij od zatwierdzonej przez wydawcę karty bez funkcji zbliżeniowej albo osobnego etui. Jeśli zmodyfikujesz kartę zapasową, przetestuj każdą pozostałą metodę płatności, zanim zaczniesz nosić ją jako jedyną kartę rezerwową.
 
-Aby poznać szczegóły kart płatniczych, przeczytaj [poradnik kart wirtualnych Privacy.com](/articles/privacy-com-virtual-debit-cards-security-privacy/) i użyj [dekodera paska magnetycznego](/magnetic-stripe-decoder/), aby zbadać dane zapisane na ścieżkach 1 i 2.
+Aby poznać szczegóły kart płatniczych, przeczytaj [poradnik kart wirtualnych Privacy.com](/articles/privacy-com-virtual-debit-cards-security-privacy/) i użyj [dekodera paska magnetycznego](https://simeononsecurity.com/magnetic-stripe-decoder/), aby zbadać dane zapisane na ścieżkach 1 i 2.

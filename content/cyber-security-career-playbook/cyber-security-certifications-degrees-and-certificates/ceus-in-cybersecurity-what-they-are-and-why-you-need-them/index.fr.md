@@ -12,7 +12,7 @@ coverCaption: "Défendre et conquérir le domaine numérique grâce à l'apprent
 
 **Les CEU en matière de cybersécurité : Qu'est-ce que c'est et pourquoi vous en avez besoin**
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## Introduction
 

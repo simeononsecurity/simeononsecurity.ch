@@ -10,7 +10,7 @@ coverAlt: " Postać z kreskówki pokonująca cyberzagrożenia za pomocą tarczy 
 coverCaption: "Wzmocnij swoją pozycję, pokonaj cyberzagrożenia!"
 ---
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 **Nauka nowych umiejętności i zdobywanie certyfikatów jako specjalista ds. cyberbezpieczeństwa**
 

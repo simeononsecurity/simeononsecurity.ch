@@ -583,5 +583,5 @@ RTX 2000E Adaでは、検証済みのシステムC Gemma 3 4B経路を長文入�
 - [Hermes Agentのプロバイダー設定とコンテキスト要件](https://github.com/NousResearch/hermes-agent/blob/main/website/docs/integrations/providers.md)
 - [NVIDIA GeForce RTX 3060 Tiの仕様](https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3060-3060ti/)
 - [NVIDIA GeForce RTX 5060 Tiの仕様](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5060-family/)
-- [Hermes Agentの概要](/hermes-local-ai-broker-course/01-hermes-agent-overview/)
-- [ローカルモデルのバックエンド選択](/hermes-local-ai-broker-course/02-choose-a-backend/)
+- [Hermes Agentの概要](https://simeononsecurity.com/hermes-local-ai-broker-course/01-hermes-agent-overview/)
+- [ローカルモデルのバックエンド選択](https://simeononsecurity.com/hermes-local-ai-broker-course/02-choose-a-backend/)

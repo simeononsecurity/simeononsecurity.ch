@@ -10,7 +10,7 @@ coverAlt: "Grupa zróżnicowanych specjalistów ds. cyberbezpieczeństwa współ
 coverCaption: "Zjednoczony zespół specjalistów ds. cyberbezpieczeństwa współpracujących w celu ochrony systemów cyfrowych przed cyberzagrożeniami."
 ---
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## Jak rozpocząć karierę w branży cyberbezpieczeństwa
 

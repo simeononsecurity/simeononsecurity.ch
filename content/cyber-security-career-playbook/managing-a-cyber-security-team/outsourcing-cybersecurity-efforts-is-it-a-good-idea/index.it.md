@@ -11,7 +11,7 @@ coverAlt: "Un gruppo di professionisti lavora insieme per proteggere uno scudo c
 coverCaption: "Liberate la potenza della protezione collaborativa della sicurezza informatica."
 ---
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## Dovrei esternalizzare qualsiasi parte della sicurezza informatica?
 

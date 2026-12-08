@@ -12,7 +12,7 @@ coverAlt: "插画展示专业人员在网络安全工作环境中审查共享项
 coverCaption: ""
 ---
 
-[返回 AI 协作课程](/ai-collaboration-course-start/)
+[返回 AI 协作课程](https://simeononsecurity.com/ai-collaboration-course-start/)
 
 **管理员先设定工作场所的权限职责，再连接聊天工具。** 产品和运营负责人在 Confluence Cloud 中发布需求和运行手册。Jira Cloud 协调交付。GitHub 负责实现。基础搭建完成后，再创建专用沙箱，因为权限授予错误会泄露信息，与模型行为无关。
 

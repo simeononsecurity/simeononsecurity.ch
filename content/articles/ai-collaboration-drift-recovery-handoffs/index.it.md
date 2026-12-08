@@ -11,7 +11,7 @@ cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.w
 coverAlt: "Illustrazione di professionisti che esaminano insieme il lavoro di progetto in un ambiente di cybersecurity"
 coverCaption: ""
 ---
-[Torna al corso sulla collaborazione AI](/ai-collaboration-course-start/)
+[Torna al corso sulla collaborazione AI](https://simeononsecurity.com/ai-collaboration-course-start/)
 
 **Controlla le derive prima delle attività e dopo un'interruzione della pubblicazione.** Confronta le versioni delle fonti, degli adattatori e lo stato di consegna nel repository o nella sandbox di lavoro. Fallo dopo aver completato un percorso. In questo modo eviti che vecchi riepiloghi diventino l'autorità corrente e conservi uno storico di recupero verificabile.
 

@@ -12,7 +12,7 @@ coverCaption: ""
 
 Verwijderbare media, zoals harde schijven, SSD's (Solid State Drives), USB-flashstations, cd's, dvd's en Blu-ray-schijven, zijn een integraal onderdeel van de hedendaagse digitale wereld. Deze apparaten worden op grote schaal gebruikt voor de opslag en overdracht van gevoelige gegevens en het is van cruciaal belang om ervoor te zorgen dat de informatie die erop staat niet uitlekt of toegankelijk is voor onbevoegden. In dit artikel bespreken we de door NIST goedgekeurde manieren om alle soorten verwijderbare media te zuiveren.
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## Waarom verwijderbare media opschonen?
 

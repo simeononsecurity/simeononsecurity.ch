@@ -11,7 +11,7 @@ coverAlt: "Eine symbolische Darstellung von miteinander verbundenen Knoten, die 
 coverCaption: "Entfesseln Sie die Kraft der Netzwerkgrundlagen."
 ---
 
-#### [Click Here to Return To the Network Plus Course Page](/network-plus-start)
+#### [Click Here to Return To the Network Plus Course Page](https://simeononsecurity.com/network-plus-start)
 
 In der vernetzten Welt von heute spielen die Grundlagen der Vernetzung eine entscheidende Rolle. Ob beim Surfen im Internet, beim Versenden von E-Mails oder beim Streaming von Videos - all diese Aktivitäten sind auf eine robuste Netzwerkinfrastruktur angewiesen. In diesem Artikel geben wir einen Überblick über die **Grundlagen der Netzwerktechnik**, beginnend mit dem **OSI-Modell** und **Kapselungskonzepten**. Wir werden auch verschiedene **Netzwerktopologien** und ihre Eigenschaften untersuchen.
 

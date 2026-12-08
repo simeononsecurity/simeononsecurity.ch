@@ -59,7 +59,7 @@ Er zijn twee gangbare manieren om een compacte edge-opstelling te bouwen. De keu
 
 De werkpaarden voor compacte edge-opstellingen zijn anders dan servers voor een colocatierack. **Volume, stroomverbruik en warmteafgifte tellen zwaarder dan alleen het aantal processorkernen.**
 
-- Een **thin client** die je inzet als firewall of lichte hypervisor, zoals de [HP t740](https://amzn.to/3Td6xJE) uit onze [betaalbare gids voor een 10G pfSense-opstelling](/guides/budget-friendly-10g-pfsense-build-hp-t740/), verbruikt hoogstens 50 watt en neemt ongeveer één liter in.
+- Een **thin client** die je inzet als firewall of lichte hypervisor, zoals de [HP t740](https://amzn.to/3Td6xJE) uit onze [betaalbare gids voor een 10G pfSense-opstelling](https://simeononsecurity.com/guides/budget-friendly-10g-pfsense-build-hp-t740/), verbruikt hoogstens 50 watt en neemt ongeveer één liter in.
 - Een **ventilatorloos mini-pc-firewallapparaat**, zoals de [Protectli Vault](https://www.protectli.com/), ruilt uitbreidbaarheid in voor een afgesloten, stofbestendige behuizing zonder bewegende delen die defect kunnen raken.
 - Een **server in klein formaat** (Dell OptiPlex Micro, Lenovo ThinkCentre Tiny of vergelijkbaar) biedt meer ruimte voor RAM en opslag dan een thin client en past toch in een draagkoffer.
 - Een **cluster van singleboardcomputers** (Raspberry Pi 4/5 of vergelijkbaar) beperkt gewicht en stroomverbruik voor werklasten zonder x86-afhankelijkheid.
@@ -161,4 +161,4 @@ Hardware en behuizingen lossen slechts de helft van het probleem op. De andere h
 
 Lees voor connectiviteit en beveiliging in dezelfde opstelling [deel drie: connectiviteit en gegevensbeveiliging voor edge-nodes](/articles/field-deployable-connectivity-and-data-security-for-edge-nodes/). Voor de kleinere details die je makkelijk vergeet, zie [deel vier: korte tips voor IT in het veld](/articles/field-it-tidbits-beyond-the-mini-datacenter/).
 
-Wil je een concreet en betaalbaar startpunt voor de compute- en firewalllaag? Onze gids over een [betaalbare 10G pfSense-opstelling met de HP t740](/guides/budget-friendly-10g-pfsense-build-hp-t740/) behandelt een praktijkvoorbeeld.
+Wil je een concreet en betaalbaar startpunt voor de compute- en firewalllaag? Onze gids over een [betaalbare 10G pfSense-opstelling met de HP t740](https://simeononsecurity.com/guides/budget-friendly-10g-pfsense-build-hp-t740/) behandelt een praktijkvoorbeeld.

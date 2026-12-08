@@ -12,7 +12,7 @@ coverAlt: "একটি পর্যালোচনা শিটে AI দাব
 coverCaption: ""
 ---
 
-[ব্যবহারিক AI কর্মপ্রবাহ কোর্সে ফিরে যান](/effective-ai-course-start/)
+[ব্যবহারিক AI কর্মপ্রবাহ কোর্সে ফিরে যান](https://simeononsecurity.com/effective-ai-course-start/)
 
 **কাজের জন্য উপযুক্ত প্রমাণ যাচাই করার পরেই AI ফলাফল গ্রহণ করুন।** পরিপাটি ব্যাখ্যা, কনফিগার করা টুল এবং সবুজ পরীক্ষার ব্যানার ভিন্ন প্রশ্নের উত্তর দেয়। এই পাঠে কর্মশালার ল্যাবের জন্য একটি সমন্বিত পর্যালোচনা রেকর্ড তৈরি করা হয়।
 
@@ -125,4 +125,4 @@ python3 task_report.py tasks.json --status invalid
 
 **[এজেন্ট অর্পণ](/articles/effective-ai-agent-delegation/) দিয়ে চালিয়ে যান।** খরচ ও গোপনীয়তা সম্পর্কে [সরবরাহকারী রাউটিং](/articles/openrouter-provider-routing-quality-cost/) এবং [স্থানীয় AI গোপনীয়তার সীমা](/articles/local-ai-privacy-boundary/) পড়ুন।
 
-**কোর্স নেভিগেশন:** [আগের পাঠ: MCP সেটআপ](/articles/effective-ai-mcp-server-setup/), [কোর্সের রূপরেখা](/effective-ai-course-start/)
+**কোর্স নেভিগেশন:** [আগের পাঠ: MCP সেটআপ](/articles/effective-ai-mcp-server-setup/), [কোর্সের রূপরেখা](https://simeononsecurity.com/effective-ai-course-start/)

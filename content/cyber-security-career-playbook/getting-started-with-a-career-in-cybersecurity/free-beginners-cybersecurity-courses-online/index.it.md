@@ -12,7 +12,7 @@ coverCaption: "Liberate il vostro potenziale di cybersecurity con i corsi gratui
 
 **Corsi gratuiti di sicurezza informatica per principianti online**
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## Introduzione:
 La cybersecurity è un settore critico nell'era digitale di oggi e per i principianti trovare le risorse giuste per iniziare può essere una sfida. Fortunatamente, sono disponibili diverse piattaforme e corsi online gratuiti che offrono eccellenti opportunità ai principianti per imparare i fondamenti della sicurezza informatica. In questo articolo esploreremo alcune delle principali piattaforme e corsi che offrono una formazione gratuita sulla sicurezza informatica per i principianti.

@@ -12,7 +12,7 @@ coverAlt: "Um pedido vago reescrito como um pacote curto de tarefas com fonte, e
 coverCaption: ""
 ---
 
-[Voltar ao curso prático de fluxos de trabalho com IA](/effective-ai-course-start/)
+[Voltar ao curso prático de fluxos de trabalho com IA](https://simeononsecurity.com/effective-ai-course-start/)
 
 **Uma boa instrução descreve o trabalho e como você avaliará o resultado.** Mais palavras não corrigem a falta de escopo. Esta lição transforma um pedido vago em um pacote de tarefas para o laboratório do curso.
 
@@ -116,4 +116,4 @@ Relatório: arquivos alterados, comandos, resultados observados e questões não
 
 **Continue com [Sua primeira tarefa com um agente de programação](/articles/effective-ai-coding-agent-first-task/)**. Use o pacote para orientar uma pequena alteração no laboratório.
 
-**Navegação do curso:** [Anterior: Contexto do repositório](/articles/effective-ai-agents-md-context/), [Programa do curso](/effective-ai-course-start/).
+**Navegação do curso:** [Anterior: Contexto do repositório](/articles/effective-ai-agents-md-context/), [Programa do curso](https://simeononsecurity.com/effective-ai-course-start/).

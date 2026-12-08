@@ -10,7 +10,7 @@ coverAlt: "Un profesional vestido con una capa de superhéroe, con un escudo que
 coverCaption: "Hágase con las certificaciones de ciberseguridad y libere su potencial de superhéroe"
 ---
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 ## El auge de las preguntas basadas en el rendimiento (PBQ) y las certificaciones de ciberseguridad
 

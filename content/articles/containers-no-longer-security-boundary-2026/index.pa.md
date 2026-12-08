@@ -328,7 +328,7 @@ echo 1 | tee /proc/sys/vm/drop_caches
 2. **Copy Fail ਲਈ ਅਧਿਕਾਰਕ ਸਲਾਹ ਅਤੇ ਉਪਾਅ** ਵੇਖੋ: **[CERT/CC VU#260001](https://www.kb.cert.org/vuls/id/260001/)**
 3. **Dirty Frag ਦਾ ਤਕਨੀਕੀ ਲੇਖ** ਪੜ੍ਹੋ, ਇਸ ਦੀ ਲੜੀ ਅਤੇ `algif_aead` ਉਪਾਅ ਦੀ ਨਾਕਾਮੀ ਸਮਝੋ: **[Dirty Frag ਤਕਨੀਕੀ ਲੇਖ](https://github.com/V4bel/dirtyfrag)**
 4. **kvmCTF ਦੇ ਨਿਯਮ ਅਤੇ ਇਨਾਮ ਪੱਧਰ** ਵੇਖੋ, ਹਾਈਪਰਵਾਈਜ਼ਰ ਦੀ ਹਮਲਾ-ਸਤਹ ਸਮਝਣ ਲਈ: **[kvmCTF ਜਾਣਕਾਰੀ](https://google.github.io/security-research/kvmctf/rules.html)**
-5. **ਆਪਣੇ ਢਾਂਚੇ ਵਿੱਚ ਇਹ CVE ਅੰਕੋ** ਸਾਡੀ client-side utility ਨਾਲ: **[CVSS v3.1 ਕੈਲਕੂਲੇਟਰ](/cvss-calculator/)**
+5. **ਆਪਣੇ ਢਾਂਚੇ ਵਿੱਚ ਇਹ CVE ਅੰਕੋ** ਸਾਡੀ client-side utility ਨਾਲ: **[CVSS v3.1 ਕੈਲਕੂਲੇਟਰ](https://simeononsecurity.com/cvss-calculator/)**
 6. **ਮੌਜੂਦਾ ਤੈਨਾਤੀ ਸਖ਼ਤ ਕਰੋ:** **[Docker ਅਤੇ Kubernetes ਵਾਤਾਵਰਣ ਨੂੰ ਕਿਵੇਂ ਸੁਰੱਖਿਅਤ ਕਰਨਾ ਹੈ](/articles/how-to-secure-your-docker-and-kubernetes-environment/)**
 7. **ਆਇਸੋਲੇਸ਼ਨ ਦੇ ਵਟਾਂਦਰੇ ਸਮਝੋ:** **[Docker ਬਨਾਮ ਵਰਚੁਅਲ ਮਸ਼ੀਨਾਂ 2026](/articles/docker-vs-vms/)**
 8. **ਜਿੱਥੇ ਨਵੀਂ ਹੱਦ ਨਹੀਂ ਜੋੜ ਸਕਦੇ, ਉੱਥੇ ਅਧਿਕਾਰ ਘਟਾਓ:** **[Linux ਉੱਤੇ ਘੱਟੋ-ਘੱਟ ਅਧਿਕਾਰ ਵਾਲਾ ਪਹੁੰਚ ਕੰਟਰੋਲ](/articles/mastering-least-privilege-access-control-linux/)**

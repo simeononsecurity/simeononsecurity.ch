@@ -100,4 +100,4 @@ Aceste relatări descriu carduri individuale. Ele nu stabilesc un traseu univers
 
 Dacă ai nevoie de un card de plată pentru husa telefonului, începe cu un card fără contact aprobat de emitent sau cu un suport separat. Dacă modifici un card de rezervă, testează toate metodele de plată rămase înainte să îl porți ca singur card de rezervă.
 
-Pentru detalii legate de cardurile de plată, citește [ghidul cardurilor virtuale Privacy.com](/articles/privacy-com-virtual-debit-cards-security-privacy/) și folosește [decodorul benzii magnetice](/magnetic-stripe-decoder/) pentru a studia datele stocate pe pistele 1 și 2.
+Pentru detalii legate de cardurile de plată, citește [ghidul cardurilor virtuale Privacy.com](/articles/privacy-com-virtual-debit-cards-security-privacy/) și folosește [decodorul benzii magnetice](https://simeononsecurity.com/magnetic-stripe-decoder/) pentru a studia datele stocate pe pistele 1 și 2.

@@ -10,7 +10,7 @@ coverAlt: "Ilustracja rysunkowa przedstawiająca osobę przechodzącą ze świat
 coverCaption: "Rozwiń swoją karierę: Podejmij wyzwanie cyberbezpieczeństwa!"
 ---
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 **Jak przejść z IT do cyberbezpieczeństwa**
 

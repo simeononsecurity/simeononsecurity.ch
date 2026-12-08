@@ -10,7 +10,7 @@ coverAlt: "Illustration de bande dessinée représentant une personne passant du
 coverCaption: "Améliorez votre carrière : Relevez le défi de la cybersécurité !"
 ---
 
-## [Home](/cyber-security-career-playbook-start/)
+## [Home](https://simeononsecurity.com/cyber-security-career-playbook-start/)
 
 **Comment passer de l'informatique à la cybersécurité**
 

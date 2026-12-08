@@ -12,7 +12,7 @@ coverAlt: "Una solicitud vaga reformulada como un paquete breve de tareas con fu
 coverCaption: ""
 ---
 
-[Volver al curso práctico de flujos de trabajo con IA](/effective-ai-course-start/)
+[Volver al curso práctico de flujos de trabajo con IA](https://simeononsecurity.com/effective-ai-course-start/)
 
 **Una buena instrucción describe el trabajo y cómo evaluarás el resultado.** Añadir palabras no corrige la falta de alcance. Esta lección convierte una solicitud vaga en un paquete de tareas para el laboratorio del curso.
 
@@ -116,4 +116,4 @@ Informe: archivos modificados, comandos, resultados observados y asuntos pendien
 
 **Continúa con [Tu primera tarea con un agente de programación](/articles/effective-ai-coding-agent-first-task/)**. Usa el paquete para guiar una edición pequeña del laboratorio.
 
-**Navegación del curso:** [Anterior: Contexto del repositorio](/articles/effective-ai-agents-md-context/), [Temario del curso](/effective-ai-course-start/).
+**Navegación del curso:** [Anterior: Contexto del repositorio](/articles/effective-ai-agents-md-context/), [Temario del curso](https://simeononsecurity.com/effective-ai-course-start/).

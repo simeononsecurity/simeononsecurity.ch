@@ -95,7 +95,7 @@ ref: ["/articles/how-to-form-your-own-personal-threat-model-safeguard-online-sec
 
 {{< figure src="phishing-resistant-second-factor-comparison.webp" alt="رسم يقارن رموز SMS وتطبيقات المصادقة والموافقة الفورية ومفاتيح المرور في مواجهة حشو بيانات الاعتماد والتصيد وسرقة رموز الجلسات." >}}
 
-أنشئ رموزاً زمنية وتحقق منها محلياً باستخدام **[مولد TOTP وHOTP](/totp-generator/)**، الذي يقرأ مفتاح Base32 أو URI من نوع `otpauth://` ويعمل بالكامل في متصفحك.
+أنشئ رموزاً زمنية وتحقق منها محلياً باستخدام **[مولد TOTP وHOTP](https://simeononsecurity.com/totp-generator/)**، الذي يقرأ مفتاح Base32 أو URI من نوع `otpauth://` ويعمل بالكامل في متصفحك.
 
 ### 3. التحديثات التلقائية في كل مكان
 
@@ -234,7 +234,7 @@ ref: ["/articles/how-to-form-your-own-personal-threat-model-safeguard-online-sec
 
 **تزداد أهمية ذلك في المستندات مقارنة بالصور.** قد يحتفظ ملف PDF أو مستند Office مشترك بأسماء المؤلفين وسجل التعديل ومسارات الملفات الداخلية. وقد تكشف هذه المعلومات تفاصيل عن المؤسسة.
 
-تعرض **[أداة عرض EXIF](/exif-viewer/)** البيانات الوصفية للصورة محلياً، لتعرف ما تكشفه من دون رفعها. وتؤدي **[أداة تحليل URL](/url-parser/)** الغرض نفسه للروابط، إذ تعرض معاملات التتبع وبيانات الاعتماد المضمنة في جزء السلطة قبل لصق الرابط في محادثة.
+تعرض **[أداة عرض EXIF](https://simeononsecurity.com/exif-viewer/)** البيانات الوصفية للصورة محلياً، لتعرف ما تكشفه من دون رفعها. وتؤدي **[أداة تحليل URL](https://simeononsecurity.com/url-parser/)** الغرض نفسه للروابط، إذ تعرض معاملات التتبع وبيانات الاعتماد المضمنة في جزء السلطة قبل لصق الرابط في محادثة.
 
 ## المستوى 4: الجوانب المادية والبشرية
 
@@ -267,7 +267,7 @@ ref: ["/articles/how-to-form-your-own-personal-threat-model-safeguard-online-sec
 - **ألغِ ظهورك في مواقع البحث عن الأشخاص**، وتوقع تكرار العملية لأن القوائم تعود للظهور.
 - **راجع السجلات العامة** واطلب إزالة البيانات حيثما أمكن.
 
-*تتناول **[قائمة الأمن المادي](/checklists/physical-security-checklist/)** هذا المستوى بتفصيل أكبر.*
+*تتناول **[قائمة الأمن المادي](https://simeononsecurity.com/checklists/physical-security-checklist/)** هذا المستوى بتفصيل أكبر.*
 
 ## ما يفعله معظم الناس بالعكس
 
@@ -300,17 +300,17 @@ ref: ["/articles/how-to-form-your-own-personal-threat-model-safeguard-online-sec
 
 | المهمة | الأداة | ما تتعامل معه |
 |---|---|---|
-| **إنشاء كلمة مرور قوية** | **[مولد كلمات المرور](/password-generator/)** | `crypto.getRandomValues` مع أخذ عينات بالرفض لتجنب انحياز modulo، إضافة إلى العشوائية التي تنتج عن الإعدادات التي تختارها |
-| **فحص قوة كلمة المرور** | **[مدقق قوة كلمات المرور](/password-checker/)** | يقيّم كلمة مرور مرشحة محلياً، بما في ذلك الأنماط وكشف إعادة الاستخدام |
-| **إعداد عامل تحقق ثانٍ** | **[مولد TOTP وHOTP](/totp-generator/)** | يقرأ مفتاح Base32 أو URI من نوع `otpauth://` ويتحقق من الرموز ضمن نوافذ زمنية |
-| **فحص شهادة موقع** | **[معلومات شهادة SSL](/ssl-certificate-info/)** | الموضوع، والصلاحية، وقوة المفتاح، وأسماء SAN، ومؤشرات الخوارزميات الضعيفة |
-| **التحقق من سلسلة الشهادات** | **[مختبر سلسلة SSL](/ssl-chain-tester/)** | يرتب السلسلة ويتحقق من كل توقيع، ويكشف الشهادات الوسيطة المفقودة |
-| **التحقق من ملف أو تنزيل** | **[حاسبة البصمات](/hash-calculator/)** | خوارزميات MD5 إلى SHA-512 لمقارنة سلامة الملف ببصمة منشورة |
-| **إنشاء معرّفات فريدة** | **[مولد UUID](/uuid-generator/)** | معرّفات الإصدار 4 مع بتات الإصدار والنمط الصحيحة |
-| **فحص رابط مشبوه** | **[محلل URL](/url-parser/)** | يفك المسار، ويسرد المعاملات، ويشير إلى بيانات الاعتماد في جزء السلطة |
-| **فحص بيانات الصور الوصفية** | **[عارض EXIF](/exif-viewer/)** | يعرض بيانات الموقع والتوقيت والجهاز في الصورة |
-| **قياس الترميز أو التشفير** | **[محلل العشوائية](/entropy-analyzer/)** | يقيس إنتروبيا Shannon للتمييز بين البيانات المتكررة والمشفرة أو الناتجة عن الترميز |
-| **تعطيل مؤشر خطير بأمان** | **[تعطيل المؤشرات وإعادتها](/ioc-defang-refang/)** | يعطل الروابط والعناوين كي لا تعمل عند مشاركتها |
+| **إنشاء كلمة مرور قوية** | **[مولد كلمات المرور](https://simeononsecurity.com/password-generator/)** | `crypto.getRandomValues` مع أخذ عينات بالرفض لتجنب انحياز modulo، إضافة إلى العشوائية التي تنتج عن الإعدادات التي تختارها |
+| **فحص قوة كلمة المرور** | **[مدقق قوة كلمات المرور](https://simeononsecurity.com/password-checker/)** | يقيّم كلمة مرور مرشحة محلياً، بما في ذلك الأنماط وكشف إعادة الاستخدام |
+| **إعداد عامل تحقق ثانٍ** | **[مولد TOTP وHOTP](https://simeononsecurity.com/totp-generator/)** | يقرأ مفتاح Base32 أو URI من نوع `otpauth://` ويتحقق من الرموز ضمن نوافذ زمنية |
+| **فحص شهادة موقع** | **[معلومات شهادة SSL](https://simeononsecurity.com/ssl-certificate-info/)** | الموضوع، والصلاحية، وقوة المفتاح، وأسماء SAN، ومؤشرات الخوارزميات الضعيفة |
+| **التحقق من سلسلة الشهادات** | **[مختبر سلسلة SSL](https://simeononsecurity.com/ssl-chain-tester/)** | يرتب السلسلة ويتحقق من كل توقيع، ويكشف الشهادات الوسيطة المفقودة |
+| **التحقق من ملف أو تنزيل** | **[حاسبة البصمات](https://simeononsecurity.com/hash-calculator/)** | خوارزميات MD5 إلى SHA-512 لمقارنة سلامة الملف ببصمة منشورة |
+| **إنشاء معرّفات فريدة** | **[مولد UUID](https://simeononsecurity.com/uuid-generator/)** | معرّفات الإصدار 4 مع بتات الإصدار والنمط الصحيحة |
+| **فحص رابط مشبوه** | **[محلل URL](https://simeononsecurity.com/url-parser/)** | يفك المسار، ويسرد المعاملات، ويشير إلى بيانات الاعتماد في جزء السلطة |
+| **فحص بيانات الصور الوصفية** | **[عارض EXIF](https://simeononsecurity.com/exif-viewer/)** | يعرض بيانات الموقع والتوقيت والجهاز في الصورة |
+| **قياس الترميز أو التشفير** | **[محلل العشوائية](https://simeononsecurity.com/entropy-analyzer/)** | يقيس إنتروبيا Shannon للتمييز بين البيانات المتكررة والمشفرة أو الناتجة عن الترميز |
+| **تعطيل مؤشر خطير بأمان** | **[تعطيل المؤشرات وإعادتها](https://simeononsecurity.com/ioc-defang-refang/)** | يعطل الروابط والعناوين كي لا تعمل عند مشاركتها |
 
 *المبدأ وراء الجدول: إذا احتاجت الأداة إلى السر، فينبغي أن تعمل حيث يوجد السر. راجع **[كل الأدوات](/tools/)** للقائمة الكاملة، بما فيها الأدوات القليلة التي تجري طلبات شبكية وأسباب ذلك.*
 
@@ -347,11 +347,11 @@ ref: ["/articles/how-to-form-your-own-personal-threat-model-safeguard-online-sec
 1. **نفذ المستوى الأول اليوم**، ويستغرق نحو ساعتين: مدير كلمات مرور، وعامل تحقق ثانٍ مقاوم للتصيد، وتحديثات تلقائية، وتشفير الجهاز، ونسخة احتياطية واحدة اختبرت استعادتها.
 2. **راجع قائمة مجتمعية أوسع** تضم مئات العناصر ضمن نحو اثنتي عشرة فئة: **[قائمة الأمن الشخصي](https://github.com/Lissy93/personal-security-checklist)**.
 3. **استخدم النسخة التفاعلية** لتصفية العناصر بحسب نموذج التهديد وتتبع التقدم: **[المنصة التفاعلية للدفاع الرقمي](https://digital-defense.io)**.
-4. **استخدم قوائم المؤسسة على الموقع** للنظائر المهنية لهذا المقال. تشمل القوائم: **[أمن كلمات المرور](/checklists/password-security-checklist/)**، **[التوعية بالتصيد](/checklists/phishing-awareness-checklist/)**، **[النسخ الاحتياطي واستعادة البيانات](/checklists/data-backup-recovery-checklist/)**، **[أمن الأجهزة المحمولة](/checklists/mobile-device-security-checklist/)**، وأخيراً **[أمن وسائل التواصل الاجتماعي](/checklists/social-media-security-checklist/)**.
+4. **استخدم قوائم المؤسسة على الموقع** للنظائر المهنية لهذا المقال. تشمل القوائم: **[أمن كلمات المرور](https://simeononsecurity.com/checklists/password-security-checklist/)**، **[التوعية بالتصيد](https://simeononsecurity.com/checklists/phishing-awareness-checklist/)**، **[النسخ الاحتياطي واستعادة البيانات](https://simeononsecurity.com/checklists/data-backup-recovery-checklist/)**، **[أمن الأجهزة المحمولة](https://simeononsecurity.com/checklists/mobile-device-security-checklist/)**، وأخيراً **[أمن وسائل التواصل الاجتماعي](https://simeononsecurity.com/checklists/social-media-security-checklist/)**.
 5. **اختر مدير كلمات المرور** بالاستعانة بالمقارنة المعمارية **[Bitwarden مقابل KeePassXC](/articles/bitwarden-and-keepassxc-vs-the-rest/)**.
 6. **حسّن متصفحك** بدلاً من تحسين متصفح أضعف: **[LibreWolf مقابل Brave وTor](/articles/best-privacy-browsers-librewolf-brave-firefox-tor/)**.
 7. **احمِ بيانات الدفع** باستخدام أرقام بطاقات افتراضية: **[بطاقات Privacy.com الافتراضية](/articles/privacy-com-virtual-debit-cards-security-privacy/)**.
-8. **استخدم الأدوات محلياً**، وابدأ باستخدام **[مولد كلمات المرور](/password-generator/)**، ثم انتقل إلى **[مولد TOTP](/totp-generator/)**.
+8. **استخدم الأدوات محلياً**، وابدأ باستخدام **[مولد كلمات المرور](https://simeononsecurity.com/password-generator/)**، ثم انتقل إلى **[مولد TOTP](https://simeononsecurity.com/totp-generator/)**.
 
 ## مقالات ذات صلة
 

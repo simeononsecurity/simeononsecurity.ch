@@ -11,7 +11,7 @@ cover: "/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.w
 coverAlt: "Ilustração de profissionais revisando juntos o trabalho de um projeto em um espaço de cibersegurança"
 coverCaption: ""
 ---
-[Voltar ao curso de colaboração em IA](/ai-collaboration-course-start/)
+[Voltar ao curso de colaboração em IA](https://simeononsecurity.com/ai-collaboration-course-start/)
 
 **Verifique a deriva antes das tarefas e depois de uma publicação interrompida.** Compare as versões das fontes, dos adaptadores e o estado de entrega no repositório ou no ambiente de trabalho isolado. Faça isso após concluir uma trilha. Assim, resumos antigos não se tornam a autoridade atual e você preserva um histórico de recuperação que pode ser revisado.
 

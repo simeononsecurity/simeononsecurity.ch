@@ -12,7 +12,7 @@ coverAlt: "已完成的工作坊软件任务，包含源文件、测试结果、
 coverCaption: ""
 ---
 
-[返回实用 AI 工作流课程](/effective-ai-course-start/)
+[返回实用 AI 工作流课程](https://simeononsecurity.com/effective-ai-course-start/)
 
 **构建一种新的输出格式，并证明它的行为符合预期。** 之前你添加了状态筛选器。本次综合实践从一份全新的实验环境开始，新增一份供其他程序读取的 JSON 报告。新要求用于检查你是否能把工作流迁移到另一项功能。
 
@@ -271,6 +271,6 @@ if __name__ == "__main__":
 
 ## 下一步
 
-**保存完成的证据记录。**如需学习进阶团队发布和跨系统授权，请继续学习[AI 协作实施课程](/ai-collaboration-course-start/)。
+**保存完成的证据记录。**如需学习进阶团队发布和跨系统授权，请继续学习[AI 协作实施课程](https://simeononsecurity.com/ai-collaboration-course-start/)。
 
-**课程导航：**[上一项必修课：有界循环](/articles/effective-ai-bounded-agent-loops/)，[选修：专用代理评估](/articles/effective-ai-specialized-agent-evaluation/)，[课程大纲](/effective-ai-course-start/)。
+**课程导航：**[上一项必修课：有界循环](/articles/effective-ai-bounded-agent-loops/)，[选修：专用代理评估](/articles/effective-ai-specialized-agent-evaluation/)，[课程大纲](https://simeononsecurity.com/effective-ai-course-start/)。

@@ -286,7 +286,7 @@ record:
 
 **Kies één terugkerend probleem en één acceptatietest.** Test de passende extensie op een wegwerpproject en behoud daarna de kleinste combinatie die het resultaat verbetert. Voeg kennisbeheer, mediageneratie of automatisering toe wanneer het werk deze uitvoer nodig heeft.
 
-**Lees voor verwante richtlijnen** de [vergelijking van CLI-codeagents](/articles/cli-coding-agents-comparison/) bij je agentkeuze. Gebruik de [cursus AI-samenwerking](/ai-collaboration-course-start/) voor praktisch werk rond vereisten, bewijs en reviewverantwoordelijkheden.
+**Lees voor verwante richtlijnen** de [vergelijking van CLI-codeagents](/articles/cli-coding-agents-comparison/) bij je agentkeuze. Gebruik de [cursus AI-samenwerking](https://simeononsecurity.com/ai-collaboration-course-start/) voor praktisch werk rond vereisten, bewijs en reviewverantwoordelijkheden.
 
 {{< centerbutton href="/ai-collaboration-course-start/" >}}
 Lees de cursus AI-samenwerking
