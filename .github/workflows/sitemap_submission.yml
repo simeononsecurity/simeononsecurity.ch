@@ -30,6 +30,9 @@ jobs:
           google-client-email: ${{ secrets.GOOGLE_CLIENT_EMAIL }}
           google-private-key: ${{ secrets.GOOGLE_PRIVATE_KEY }}
 
+      - name: Submit changed URLs to IndexNow
+        run: python3 tools/indexnow_submit.py --days 7
+
       # Mask the sensitive number in the logs
       - name: Mask Sensitive Data
         run: |
