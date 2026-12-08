@@ -113,13 +113,13 @@
 {{ $authorURL := ""}}
 {{ if .Params.Author }}
   {{ with .Params.Author }}
-      {{ $authorURL =  ("/authors/({{ . | lower }})" | absURL) }}
+      {{ $authorURL =  (printf "/authors/%s/" (. | lower) | absURL) }}
   {{ else }}
       {{ $authorURL =  ("/authors/simeononsecurity" | absURL) }}
   {{ end }}
 {{ end }}
 
-{{ $articleDate := .Params.date | default now }}
+{{ $articleDate := .Page.Params.date | default now }}
 {{ $articleYear := $articleDate.Year }}
 {{ $src := .Get "src" }}
 {{ if not (or (strings.HasPrefix $src "https://") (strings.HasPrefix $src "http://")) }}
@@ -156,7 +156,7 @@
 {
     "@context": "https://schema.org/",
     "@type": "ImageObject",
-    "contentUrl": "{{ $src }}",
+    "contentUrl": "{{ $src | absURL }}",
     "caption": "{{ or $alt (.Get "alt") (.Get "caption") | default "" }}",
     {{ if $credit }}
     "creditText": "{{ $credit }}",
@@ -175,7 +175,7 @@
     "@type": "NewsArticle",
     "headline": "{{ .Page.Title }}",
     "url": "{{ .Page.Permalink }}",
-    "datePublished": "{{ $articleDate | default $articleYear }}",
+    "datePublished": "{{ $articleDate.Format "2006-01-02T15:04:05Z07:00" }}",
     "author": {
         "@type": "Person",
         "name": "{{ .Page.Params.Author | default "SimeonOnSecurity" }}",
@@ -188,7 +188,7 @@
 
 <center>
     <figure align="center" style="text-align: center; margin: 0 auto;{{ if $responsiveSrcset }} width: min(80vw, 640px); max-width: 100%;{{ end }}" {{ with .Get "class" }} class="{{ . }}"{{ end }} itemscope itemtype="http://schema.org/ImageObject">
-        <meta property="article:published_time" content="{{ $articleDate | default $articleYear }}">
+        <meta property="article:published_time" content="{{ $articleDate.Format "2006-01-02T15:04:05Z07:00" }}">
         <meta property="article:author" content="{{ .Page.Params.Author | default "SimeonOnSecurity" }}">
         <meta property="article:author:url" content="{{ $authorURL | default ("/authors/simeononsecurity" | absURL) }}">
         {{ if $credit }}

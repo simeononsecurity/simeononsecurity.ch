@@ -904,7 +904,7 @@ url = "/writeups/"
 [[languages.pt.menu.main]]
 identifier = "Recomendações"
 name = "Recomendações"
-url = "/recomendations"
+url = "/recommendations/"
 
 [languages.ro]
 sitemap = [{ filename = "sitemap.xml" }, { filename = "sitemap.ro.xml" }]
@@ -954,7 +954,7 @@ url = "/writeups/"
 [[languages.ro.menu.main]]
 identifier = "Recomandări"
 name = "Recomandări"
-url = "/recomendations"
+url = "/recommendations/"
 
 [languages.ru]
 sitemap = [{ filename = "sitemap.xml" }, { filename = "sitemap.ru.xml" }]

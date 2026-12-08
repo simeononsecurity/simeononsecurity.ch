@@ -194,11 +194,20 @@
 
       <div class="footer__nav-group">
         <span class="footer__nav-label">Legal</span>
-        <a itemprop="url" href="{{ ("privacypolicy/" | absURL) }}" title="{{ i18n "privacy_policy_title" }}" aria-label="{{ i18n "privacy_policy_title" }}">
+        {{ $defaultSite := hugo.Sites.Default }}
+        {{ $privacyPage := $.Site.GetPage "/privacypolicy" }}
+        {{ $privacyURL := "" }}
+        {{ with $privacyPage }}{{ $privacyURL = .Permalink }}{{ else }}{{ with $defaultSite.GetPage "/privacypolicy" }}{{ $privacyURL = .Permalink }}{{ end }}{{ end }}
+        {{ if not $privacyURL }}{{ $privacyURL = "https://simeononsecurity.com/privacypolicy/" }}{{ end }}
+        {{ $termsPage := $.Site.GetPage "/termsandconditions" }}
+        {{ $termsURL := "" }}
+        {{ with $termsPage }}{{ $termsURL = .Permalink }}{{ else }}{{ with $defaultSite.GetPage "/termsandconditions" }}{{ $termsURL = .Permalink }}{{ end }}{{ end }}
+        {{ if not $termsURL }}{{ $termsURL = "https://simeononsecurity.com/termsandconditions/" }}{{ end }}
+        <a itemprop="url" href="{{ $privacyURL }}" title="{{ i18n "privacy_policy_title" }}" aria-label="{{ i18n "privacy_policy_title" }}">
           <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
           <span itemprop="name">{{ i18n "privacy_policy_title" }}</span>
         </a>
-        <a itemprop="url" href="{{ ("termsandconditions/" | absURL) }}" title="{{ i18n "terms_conditions_title" }}" aria-label="{{ i18n "terms_conditions_title" }}">
+        <a itemprop="url" href="{{ $termsURL }}" title="{{ i18n "terms_conditions_title" }}" aria-label="{{ i18n "terms_conditions_title" }}">
           <i class="fa-regular fa-file-lines" aria-hidden="true"></i>
           <span itemprop="name">{{ i18n "terms_conditions_title" }}</span>
         </a>

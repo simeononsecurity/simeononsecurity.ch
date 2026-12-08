@@ -105,9 +105,6 @@
 {{- with .Site.Params.Social.facebook_admin }}<meta property="fb:admins" content="{{ . }}" />{{ end }}
 
 
-{{ range .AllTranslations }}
-<link rel="alternate" hreflang="{{ .Language.Lang }}" href="{{ .Permalink }}" title="{{ .Language.Label }}">
-{{ end }}
 <base href="{{ $.Permalink }}">
 
 {{ if isset .Params "canonical" }}
