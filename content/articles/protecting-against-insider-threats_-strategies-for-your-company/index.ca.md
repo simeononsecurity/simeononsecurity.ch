@@ -178,7 +178,7 @@ Per garantir que la formació sigui eficaç, les organitzacions haurien de consi
 
 A més de les sessions formals, les organitzacions també haurien de promoure una **cultura d'aprenentatge continu** i oferir **recursos** com ara **cursos en línia**, **butlletins** i **campanyes de conscienciació sobre seguretat**. Animar els empleats a mantenir-se al dia de les pràctiques de seguretat més recents reforça la defensa contra les amenaces internes.
 
-Avui és essencial crear una cultura de seguretat. A SimeonOnSecurity, us ajudem a estar al dia de la ciberseguretat. El nostre lloc web ofereix tendències i bones pràctiques sobre privadesa, seguretat i tecnologia. Amb informació experta i molts recursos, obteniu els coneixements necessaris per [protegir](https://simeononsecurity.com) la vostra organització i a vosaltres mateixos. Visiteu [simeononsecurity.com](http://simeononsecurity.com) per consultar els nostres continguts i fer el primer pas cap a un futur més segur.
+Avui és essencial crear una cultura de seguretat. A SimeonOnSecurity, us ajudem a estar al dia de la ciberseguretat. El nostre lloc web ofereix tendències i bones pràctiques sobre privadesa, seguretat i tecnologia. Amb informació experta i molts recursos, obteniu els coneixements necessaris per [protegir](https://simeononsecurity.com) la vostra organització i a vosaltres mateixos. Visiteu [simeononsecurity.com](https://simeononsecurity.com) per consultar els nostres continguts i fer el primer pas cap a un futur més segur.
 
 Conclusió
 ---------

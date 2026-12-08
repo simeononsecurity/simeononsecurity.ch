@@ -11,7 +11,7 @@ cover: "/img/cover/wireless-connectivity_-troubleshooting-common-wi-fi-problems.
 coverAlt: "Solução de problemas comuns de Wi-Fi"
 ---
 
-# Conectividade sem fio: solução de problemas comuns de Wi-Fi
+## Conectividade sem fio: solução de problemas comuns de Wi-Fi
 
 Na era digital, a conectividade sem fio faz parte da vida cotidiana. O Wi-Fi conecta nossos dispositivos à Internet sem cabos. Como qualquer tecnologia, porém, também pode apresentar problemas. Este artigo apresenta falhas comuns de Wi-Fi e dicas para resolvê-las. Também aborda como proteger a rede Wi-Fi e melhorar seu desempenho.
 

@@ -172,7 +172,7 @@ Aby szkolenia były skuteczne, uwzględnij:
 
 Poza formalnymi szkoleniami promuj **kulturę ciągłego uczenia się** przez **zasoby** takie jak **kursy internetowe**, **biuletyny** i **kampanie uświadamiające**. Aktualna wiedza pracowników o praktykach bezpieczeństwa wzmacnia ochronę przed zagrożeniami wewnętrznymi.
 
-Tworzenie kultury bezpieczeństwa jest dziś kluczowe. SimeonOnSecurity pomaga śledzić najnowsze trendy i dobre praktyki cyberbezpieczeństwa. Nasza strona zawiera materiały o prywatności, bezpieczeństwie i technologii. Udostępniamy wiedzę i zasoby potrzebne do [ochrony](https://simeononsecurity.com) Ciebie i Twojej organizacji. Odwiedź [simeononsecurity.com](http://simeononsecurity.com), aby poznać nasze materiały i zrobić pierwszy krok ku bezpieczniejszej przyszłości.
+Tworzenie kultury bezpieczeństwa jest dziś kluczowe. SimeonOnSecurity pomaga śledzić najnowsze trendy i dobre praktyki cyberbezpieczeństwa. Nasza strona zawiera materiały o prywatności, bezpieczeństwie i technologii. Udostępniamy wiedzę i zasoby potrzebne do [ochrony](https://simeononsecurity.com) Ciebie i Twojej organizacji. Odwiedź [simeononsecurity.com](https://simeononsecurity.com), aby poznać nasze materiały i zrobić pierwszy krok ku bezpieczniejszej przyszłości.
 
 Podsumowanie
 ------------

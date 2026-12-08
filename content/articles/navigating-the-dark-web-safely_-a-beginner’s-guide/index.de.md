@@ -264,7 +264,7 @@ Identitätsdiebstahl ist ein ernstes Risiko bei der Nutzung des Darknets. Cyberk
 
 > Tipp: Verwende möglichst ein separates Gerät oder eine virtuelle Maschine, die ausschließlich für den Zugriff auf das Darknet vorgesehen ist. So verringerst du das Risiko, dass sich deine üblichen Online-Aktivitäten und das Surfen im Darknet gegenseitig beeinträchtigen.
 
-Der Schutz deiner Identität ist im digitalen Zeitalter unverzichtbar. Angesichts zunehmender Cyberbedrohungen und Datenschutzverletzungen solltest du deine persönlichen Daten aktiv schützen. [simeononsecurity.com](http://simeononsecurity.com) bietet Fachwissen und Ressourcen zu Cybersicherheit, Datenschutz und Technologie. Die Inhalte helfen Einzelpersonen und Unternehmen, ihre Online-Sicherheit zu verbessern. Besuche [simeononsecurity.com](http://simeononsecurity.com), um mehr über die [neuesten Trends](https://simeononsecurity.com) und bewährte Methoden der Cybersicherheit zu erfahren und deine Identität zu schützen.
+Der Schutz deiner Identität ist im digitalen Zeitalter unverzichtbar. Angesichts zunehmender Cyberbedrohungen und Datenschutzverletzungen solltest du deine persönlichen Daten aktiv schützen. [simeononsecurity.com](https://simeononsecurity.com) bietet Fachwissen und Ressourcen zu Cybersicherheit, Datenschutz und Technologie. Die Inhalte helfen Einzelpersonen und Unternehmen, ihre Online-Sicherheit zu verbessern. Besuche [simeononsecurity.com](https://simeononsecurity.com), um mehr über die [neuesten Trends](https://simeononsecurity.com) und bewährte Methoden der Cybersicherheit zu erfahren und deine Identität zu schützen.
 
 Fazit
 -----

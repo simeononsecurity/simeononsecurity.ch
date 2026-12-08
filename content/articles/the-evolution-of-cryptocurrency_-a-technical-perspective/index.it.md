@@ -11,7 +11,7 @@ cover: "/img/cover/the-evolution-of-cryptocurrency_-a-technical-perspective.webp
 coverAlt: "L'evoluzione delle criptovalute: una prospettiva tecnica"
 ---
 
-# L'evoluzione delle criptovalute: una prospettiva tecnica
+## L'evoluzione delle criptovalute: una prospettiva tecnica
 
 Dalla loro nascita, le criptovalute hanno cambiato il modo in cui consideriamo e usiamo gli asset digitali. Questo articolo ne esamina gli aspetti tecnici, dalle origini al futuro, descrivendone l'evoluzione e le sfide.
 

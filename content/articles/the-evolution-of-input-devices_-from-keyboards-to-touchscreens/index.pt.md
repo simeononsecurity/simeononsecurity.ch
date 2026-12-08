@@ -11,7 +11,7 @@ cover: "/img/cover/the-evolution-of-input-devices_-from-keyboards-to-touchscreen
 coverAlt: "Toque, clique, deslize: a evolução dos dispositivos de entrada"
 ---
 
-# A evolução dos dispositivos de entrada: dos teclados às telas sensíveis ao toque
+## A evolução dos dispositivos de entrada: dos teclados às telas sensíveis ao toque
 
 A evolução dos dispositivos de entrada teve um papel importante na forma como interagimos com computadores e outros aparelhos eletrônicos. Desde as primeiras máquinas de escrever mecânicas até as telas sensíveis ao toque e o reconhecimento de voz, as formas de inserir informações mudaram continuamente. Este artigo apresenta os principais marcos e o impacto deles no cotidiano.
 

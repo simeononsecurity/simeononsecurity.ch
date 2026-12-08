@@ -11,7 +11,7 @@ cover: "/img/cover/the-evolution-of-input-devices_-from-keyboards-to-touchscreen
 coverAlt: "Toca, fes clic, llisca: l’evolució dels dispositius d’entrada"
 ---
 
-# L’evolució dels dispositius d’entrada: dels teclats a les pantalles tàctils
+## L’evolució dels dispositius d’entrada: dels teclats a les pantalles tàctils
 
 L’evolució dels dispositius d’entrada ha influït molt en la manera com interactuem amb ordinadors i altres aparells electrònics. Des de les primeres màquines d’escriure mecàniques fins a les pantalles tàctils i el reconeixement de veu, les formes d’introduir informació han canviat contínuament. Aquest article repassa les fites principals i l’impacte que han tingut en la vida quotidiana.
 

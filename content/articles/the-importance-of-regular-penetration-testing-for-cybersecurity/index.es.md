@@ -315,7 +315,7 @@ Para mantenerse al día con las últimas tendencias y técnicas, los profesional
 
 La combinación de conocimientos técnicos, pensamiento analítico y aprendizaje continuo ayuda a los especialistas a identificar y mitigar los riesgos de seguridad.
 
-El campo de las pruebas de penetración evoluciona rápidamente. A medida que avanzan las tecnologías y las amenazas se vuelven más sofisticadas, las organizaciones deben reforzar la ciberseguridad. En [simeononsecurity.com](http://simeononsecurity.com) encontrarás información y recursos de seguridad elaborados por especialistas. El sitio ofrece a principiantes y profesionales información sobre tendencias, buenas prácticas y recursos para desarrollar sus [habilidades](https://simeononsecurity.com). Visita [simeononsecurity.com](http://simeononsecurity.com) para aprender más sobre ciberseguridad.
+El campo de las pruebas de penetración evoluciona rápidamente. A medida que avanzan las tecnologías y las amenazas se vuelven más sofisticadas, las organizaciones deben reforzar la ciberseguridad. En [simeononsecurity.com](https://simeononsecurity.com) encontrarás información y recursos de seguridad elaborados por especialistas. El sitio ofrece a principiantes y profesionales información sobre tendencias, buenas prácticas y recursos para desarrollar sus [habilidades](https://simeononsecurity.com). Visita [simeononsecurity.com](https://simeononsecurity.com) para aprender más sobre ciberseguridad.
 
 Conclusión
 ----------

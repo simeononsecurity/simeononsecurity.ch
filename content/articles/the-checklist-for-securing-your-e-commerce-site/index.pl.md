@@ -267,7 +267,7 @@ Stale ulepszaj umiejętności, procesy i narzędzia zespołu, by skutecznie ogra
 
 Dzięki tym strategiom organizacje stale poprawiają wykrywanie, powstrzymywanie i ograniczanie incydentów.
 
-Solidny plan reagowania pomaga organizacjom obsługiwać zagrożenia i ograniczać ich skutki. Witryna simeononsecurity publikuje aktualne informacje o cyberbezpieczeństwie. Znajdziesz na niej trendy i dobre praktyki dotyczące prywatności, bezpieczeństwa i [technologii](https://simeononsecurity.com). Udostępniamy ekspercką wiedzę i zasoby. Odwiedź [simeononsecurity.com](http://simeononsecurity.com), aby poznać porady dotyczące bezpieczeństwa i śledzić szybko zmieniający się świat cyberbezpieczeństwa.
+Solidny plan reagowania pomaga organizacjom obsługiwać zagrożenia i ograniczać ich skutki. Witryna simeononsecurity publikuje aktualne informacje o cyberbezpieczeństwie. Znajdziesz na niej trendy i dobre praktyki dotyczące prywatności, bezpieczeństwa i [technologii](https://simeononsecurity.com). Udostępniamy ekspercką wiedzę i zasoby. Odwiedź [simeononsecurity.com](https://simeononsecurity.com), aby poznać porady dotyczące bezpieczeństwa i śledzić szybko zmieniający się świat cyberbezpieczeństwa.
 
 Podsumowanie
 ------------

@@ -264,7 +264,7 @@ Identiteitsdiefstal is een ernstig risico op het dark web. Cybercriminelen probe
 
 > Tip: Gebruik bij voorkeur een apart apparaat of een virtuele machine die alleen voor toegang tot het dark web is bedoeld. Zo beperk je het risico op kruisbesmetting tussen je gewone online activiteiten en het surfen op het dark web.
 
-Je identiteit beschermen is belangrijk in het digitale tijdperk. Cyberdreigingen en datalekken nemen toe, dus neem zelf stappen om je persoonsgegevens te beveiligen. Op [simeononsecurity.com](http://simeononsecurity.com) vind je inzichten en informatie over cyberbeveiliging. De website behandelt onder meer privacy, beveiliging en technologie. De hulpmiddelen helpen zowel particulieren als bedrijven hun online beveiliging te verbeteren. Bezoek [simeononsecurity.com](http://simeononsecurity.com) voor de [nieuwste trends](https://simeononsecurity.com) en goede praktijken voor cyberbeveiliging en identiteitsbescherming.
+Je identiteit beschermen is belangrijk in het digitale tijdperk. Cyberdreigingen en datalekken nemen toe, dus neem zelf stappen om je persoonsgegevens te beveiligen. Op [simeononsecurity.com](https://simeononsecurity.com) vind je inzichten en informatie over cyberbeveiliging. De website behandelt onder meer privacy, beveiliging en technologie. De hulpmiddelen helpen zowel particulieren als bedrijven hun online beveiliging te verbeteren. Bezoek [simeononsecurity.com](https://simeononsecurity.com) voor de [nieuwste trends](https://simeononsecurity.com) en goede praktijken voor cyberbeveiliging en identiteitsbescherming.
 
 Conclusie
 ----------

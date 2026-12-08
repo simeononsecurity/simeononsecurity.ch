@@ -11,7 +11,7 @@ cover: "/img/cover/the-evolution-of-input-devices_-from-keyboards-to-touchscreen
 coverAlt: "Tippen, Klicken, Wischen: Die Entwicklung der Eingabegeräte"
 ---
 
-# Die Entwicklung der Eingabegeräte: Von Tastaturen zu Touchscreens
+## Die Entwicklung der Eingabegeräte: Von Tastaturen zu Touchscreens
 
 Die Entwicklung der Eingabegeräte hat geprägt, wie wir mit Computern und anderen elektronischen Geräten interagieren. Von den ersten mechanischen Schreibmaschinen bis zu Touchscreens und Spracherkennung haben sich die Methoden zur Dateneingabe ständig verändert. Dieser Artikel stellt wichtige Meilensteine und ihre Auswirkungen auf den Alltag vor.
 

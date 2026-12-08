@@ -267,7 +267,7 @@ Avalua i millora contínuament les habilitats, els processos i les eines de l'eq
 
 Aquestes estratègies milloren contínuament la detecció, la contenció i la mitigació dels incidents.
 
-Un pla robust ajuda les organitzacions a gestionar i mitigar les ciberamenaces. A simeononsecurity compartim novetats i bones pràctiques de privadesa, seguretat i [tecnologia](https://simeononsecurity.com). El lloc web ofereix recursos i coneixements de seguretat. Visita [simeononsecurity.com](http://simeononsecurity.com) per informar-te sobre seguretat i seguir l'evolució ràpida de la ciberseguretat.
+Un pla robust ajuda les organitzacions a gestionar i mitigar les ciberamenaces. A simeononsecurity compartim novetats i bones pràctiques de privadesa, seguretat i [tecnologia](https://simeononsecurity.com). El lloc web ofereix recursos i coneixements de seguretat. Visita [simeononsecurity.com](https://simeononsecurity.com) per informar-te sobre seguretat i seguir l'evolució ràpida de la ciberseguretat.
 
 Conclusió
 ---------

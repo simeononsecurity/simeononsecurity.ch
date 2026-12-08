@@ -11,7 +11,7 @@ cover: "/img/cover/wireless-connectivity_-troubleshooting-common-wi-fi-problems.
 coverAlt: "Häufige Wi-Fi-Probleme beheben"
 ---
 
-# Drahtlose Verbindung: Häufige Wi-Fi-Probleme beheben
+## Drahtlose Verbindung: Häufige Wi-Fi-Probleme beheben
 
 Im digitalen Alltag gehört die drahtlose Verbindung zu unserem Leben. Wi-Fi verbindet Geräte ohne Kabel mit dem Internet. Wie jede Technik kann Wi-Fi Probleme verursachen. Dieser Artikel behandelt häufige Wi-Fi-Probleme und gibt Tipps zu ihrer Behebung. Außerdem erfahren Sie, wie Sie Ihr Wi-Fi-Netzwerk sichern und seine Leistung verbessern.
 

@@ -264,7 +264,7 @@ Tor 通过多个节点传送互联网流量，为暗网用户提供较高程度�
 
 > 提示：建议使用专门用于访问暗网的独立设备或虚拟机。这样有助于降低日常在线活动和暗网浏览之间发生交叉感染的风险。
 
-在当今数字时代，保护身份至关重要。随着网络威胁和数据泄露不断增加，应主动采取措施保护个人信息。[simeononsecurity.com](http://simeononsecurity.com)提供网络安全方面的专业见解和资源。网站涵盖隐私、安全和技术等多个主题。无论你是个人还是企业，这些资源都有助于提升在线安全。访问 [simeononsecurity.com](http://simeononsecurity.com)，了解网络安全[最新趋势](https://simeononsecurity.com)和最佳做法，保护你的身份。
+在当今数字时代，保护身份至关重要。随着网络威胁和数据泄露不断增加，应主动采取措施保护个人信息。[simeononsecurity.com](https://simeononsecurity.com)提供网络安全方面的专业见解和资源。网站涵盖隐私、安全和技术等多个主题。无论你是个人还是企业，这些资源都有助于提升在线安全。访问 [simeononsecurity.com](https://simeononsecurity.com)，了解网络安全[最新趋势](https://simeononsecurity.com)和最佳做法，保护你的身份。
 
 结语
 ----

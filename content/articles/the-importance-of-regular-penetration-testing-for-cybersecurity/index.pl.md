@@ -315,7 +315,7 @@ Aby śledzić najnowsze trendy i techniki, specjaliści powinni **stale się ucz
 
 Połączenie wiedzy technicznej, analitycznego myślenia i ciągłego kształcenia pomaga testerom skutecznie wykrywać i ograniczać ryzyko.
 
-Testy penetracyjne rozwijają się szybko. Wraz z postępem technologii i coraz bardziej zaawansowanymi zagrożeniami organizacje muszą doskonalić cyberbezpieczeństwo. W serwisie [simeononsecurity.com](http://simeononsecurity.com) publikujemy eksperckie materiały i zasoby dotyczące bezpieczeństwa. Początkujący i doświadczeni specjaliści znajdą tam trendy, dobre praktyki i przydatne materiały rozwijające [umiejętności](https://simeononsecurity.com). Odwiedź [simeononsecurity.com](http://simeononsecurity.com), aby dowiedzieć się więcej o cyberbezpieczeństwie.
+Testy penetracyjne rozwijają się szybko. Wraz z postępem technologii i coraz bardziej zaawansowanymi zagrożeniami organizacje muszą doskonalić cyberbezpieczeństwo. W serwisie [simeononsecurity.com](https://simeononsecurity.com) publikujemy eksperckie materiały i zasoby dotyczące bezpieczeństwa. Początkujący i doświadczeni specjaliści znajdą tam trendy, dobre praktyki i przydatne materiały rozwijające [umiejętności](https://simeononsecurity.com). Odwiedź [simeononsecurity.com](https://simeononsecurity.com), aby dowiedzieć się więcej o cyberbezpieczeństwie.
 
 Podsumowanie
 ------------

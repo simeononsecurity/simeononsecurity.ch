@@ -11,7 +11,7 @@ cover: "/img/cover/wireless-connectivity_-troubleshooting-common-wi-fi-problems.
 coverAlt: "Solución de problemas comunes de Wi-Fi"
 ---
 
-# Conectividad inalámbrica: solución de problemas comunes de Wi-Fi
+## Conectividad inalámbrica: solución de problemas comunes de Wi-Fi
 
 En la vida digital actual, la conectividad inalámbrica forma parte de nuestro día a día. Wi-Fi conecta nuestros dispositivos a Internet sin cables. Sin embargo, como cualquier tecnología, puede presentar fallos. Este artículo explica problemas comunes de Wi-Fi y ofrece pasos para resolverlos. También veremos cómo proteger la red Wi-Fi y mejorar su rendimiento.
 

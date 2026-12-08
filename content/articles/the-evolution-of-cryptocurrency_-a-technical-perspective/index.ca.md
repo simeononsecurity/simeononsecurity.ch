@@ -11,7 +11,7 @@ cover: "/img/cover/the-evolution-of-cryptocurrency_-a-technical-perspective.webp
 coverAlt: "L'evolució de les criptomonedes: una perspectiva tècnica"
 ---
 
-# L'evolució de les criptomonedes: una perspectiva tècnica
+## L'evolució de les criptomonedes: una perspectiva tècnica
 
 Des que van aparèixer, les criptomonedes han canviat la manera d'entendre i utilitzar els actius digitals. Aquest article n'explica els aspectes tècnics, des dels orígens fins al futur, i repassa l'evolució i els reptes que afronten.
 

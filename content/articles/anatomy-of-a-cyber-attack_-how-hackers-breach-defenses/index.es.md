@@ -161,7 +161,7 @@ La esteganografía es una técnica para ocultar información en archivos o imág
 
 La esteganografía permite a los ciberatacantes transmitir información confidencial sin levantar sospechas. Mientras refuerzan sus defensas contra vectores de ataque tradicionales, las organizaciones también deben tener en cuenta los riesgos de la esteganografía y tomar medidas adecuadas.
 
-La exfiltración de datos es un problema crítico de ciberseguridad. Se refiere a la transferencia no autorizada de datos confidenciales desde una red o un sistema. Ante la creciente sofisticación de los ciberataques, las organizaciones deben proteger sus datos frente a la exfiltración. SimeonOnSecurity ofrece análisis y [recursos](https://simeononsecurity.com) para ayudarte a seguir las tendencias y buenas prácticas en ciberseguridad, automatización y criptomonedas. Visita [simeononsecurity.com](http://simeononsecurity.com) para aprender más y proteger tus datos.
+La exfiltración de datos es un problema crítico de ciberseguridad. Se refiere a la transferencia no autorizada de datos confidenciales desde una red o un sistema. Ante la creciente sofisticación de los ciberataques, las organizaciones deben proteger sus datos frente a la exfiltración. SimeonOnSecurity ofrece análisis y [recursos](https://simeononsecurity.com) para ayudarte a seguir las tendencias y buenas prácticas en ciberseguridad, automatización y criptomonedas. Visita [simeononsecurity.com](https://simeononsecurity.com) para aprender más y proteger tus datos.
 
 Conclusión
 ----------

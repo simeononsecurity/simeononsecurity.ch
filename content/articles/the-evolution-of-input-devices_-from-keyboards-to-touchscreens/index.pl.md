@@ -11,7 +11,7 @@ cover: "/img/cover/the-evolution-of-input-devices_-from-keyboards-to-touchscreen
 coverAlt: "Dotyk, kliknięcie, przesunięcie: ewolucja urządzeń wejściowych"
 ---
 
-# Ewolucja urządzeń wejściowych: od klawiatur do ekranów dotykowych
+## Ewolucja urządzeń wejściowych: od klawiatur do ekranów dotykowych
 
 Ewolucja urządzeń wejściowych znacząco wpłynęła na sposób, w jaki korzystamy z komputerów i innych urządzeń elektronicznych. Od pierwszych mechanicznych maszyn do pisania po ekrany dotykowe i rozpoznawanie mowy metody wprowadzania informacji stale się zmieniały. W tym artykule omawiamy najważniejsze etapy tej ewolucji i ich wpływ na codzienne życie.
 

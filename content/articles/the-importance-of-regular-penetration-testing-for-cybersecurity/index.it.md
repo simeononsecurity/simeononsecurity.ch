@@ -315,7 +315,7 @@ Per restare al passo con tendenze e tecniche recenti, i professionisti devono de
 
 Una combinazione di competenze tecniche, capacità analitiche e formazione continua permette ai tester di individuare e ridurre efficacemente i rischi per la sicurezza.
 
-Il futuro dei test di penetrazione è in rapida evoluzione. Con il progresso tecnologico e l'aumento della complessità delle minacce, le organizzazioni devono mantenere aggiornate le proprie difese. Su [simeononsecurity.com](http://simeononsecurity.com) trovi analisi e risorse di sicurezza realizzate da esperti. Il sito offre a principianti e professionisti informazioni su tendenze, buone pratiche e risorse per sviluppare le [competenze](https://simeononsecurity.com). Visita [simeononsecurity.com](http://simeononsecurity.com) per saperne di più sulla sicurezza informatica.
+Il futuro dei test di penetrazione è in rapida evoluzione. Con il progresso tecnologico e l'aumento della complessità delle minacce, le organizzazioni devono mantenere aggiornate le proprie difese. Su [simeononsecurity.com](https://simeononsecurity.com) trovi analisi e risorse di sicurezza realizzate da esperti. Il sito offre a principianti e professionisti informazioni su tendenze, buone pratiche e risorse per sviluppare le [competenze](https://simeononsecurity.com). Visita [simeononsecurity.com](https://simeononsecurity.com) per saperne di più sulla sicurezza informatica.
 
 Conclusione
 -----------

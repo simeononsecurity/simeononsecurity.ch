@@ -264,7 +264,7 @@ El robo de identidad es un riesgo grave al navegar por la web oscura. Los ciberd
 
 > Consejo: Se recomienda usar un dispositivo independiente o una máquina virtual dedicada exclusivamente a acceder a la web oscura. Así se reduce el riesgo de contaminación cruzada entre tus actividades habituales en línea y la navegación por la web oscura.
 
-Proteger tu identidad es esencial en la era digital. Ante el aumento de ciberamenazas y filtraciones de datos, toma medidas proactivas para proteger tus datos personales. En [simeononsecurity.com](http://simeononsecurity.com) encontrarás análisis y recursos sobre ciberseguridad, privacidad y tecnología. Tanto si eres particular como si representas a una empresa, estos recursos esenciales pueden ayudarte a mejorar la seguridad en línea. Visita [simeononsecurity.com](http://simeononsecurity.com) para conocer las [últimas tendencias](https://simeononsecurity.com) y las prácticas recomendadas de ciberseguridad para proteger tu identidad.
+Proteger tu identidad es esencial en la era digital. Ante el aumento de ciberamenazas y filtraciones de datos, toma medidas proactivas para proteger tus datos personales. En [simeononsecurity.com](https://simeononsecurity.com) encontrarás análisis y recursos sobre ciberseguridad, privacidad y tecnología. Tanto si eres particular como si representas a una empresa, estos recursos esenciales pueden ayudarte a mejorar la seguridad en línea. Visita [simeononsecurity.com](https://simeononsecurity.com) para conocer las [últimas tendencias](https://simeononsecurity.com) y las prácticas recomendadas de ciberseguridad para proteger tu identidad.
 
 Conclusión
 ----------

@@ -267,7 +267,7 @@ Valuta e migliora continuamente competenze, processi e strumenti del team di ris
 
 Queste strategie migliorano il rilevamento, il contenimento e la mitigazione degli incidenti.
 
-Un piano solido aiuta a gestire e mitigare le minacce informatiche. Su simeononsecurity condividiamo tendenze e buone pratiche aggiornate su privacy, sicurezza e [tecnologia](https://simeononsecurity.com). Offriamo risorse e competenze di sicurezza. Visita [simeononsecurity.com](http://simeononsecurity.com) per approfondimenti e aggiornamenti sul mondo in rapida evoluzione della cybersecurity.
+Un piano solido aiuta a gestire e mitigare le minacce informatiche. Su simeononsecurity condividiamo tendenze e buone pratiche aggiornate su privacy, sicurezza e [tecnologia](https://simeononsecurity.com). Offriamo risorse e competenze di sicurezza. Visita [simeononsecurity.com](https://simeononsecurity.com) per approfondimenti e aggiornamenti sul mondo in rapida evoluzione della cybersecurity.
 
 Conclusione
 -----------

@@ -264,7 +264,7 @@ L’usurpation d’identité est un problème grave lorsque vous naviguez sur le
 
 > Conseil : Il est recommandé d’utiliser un appareil distinct ou une machine virtuelle réservée uniquement à l’accès au dark web. Cela réduit le risque de contamination croisée entre vos activités habituelles en ligne et votre navigation sur le dark web.
 
-La protection de votre identité est essentielle à l’ère numérique. Face à l’augmentation des cybermenaces et des fuites de données, prenez des mesures proactives pour sécuriser vos données personnelles. [simeononsecurity.com](http://simeononsecurity.com) propose des analyses et des ressources sur la cybersécurité, la confidentialité et la technologie. Que vous soyez un particulier ou une entreprise, ses ressources peuvent vous aider à améliorer votre sécurité en ligne. Consultez [simeononsecurity.com](http://simeononsecurity.com) pour découvrir les [dernières tendances](https://simeononsecurity.com) et les bonnes pratiques en matière de cybersécurité et de protection de l’identité.
+La protection de votre identité est essentielle à l’ère numérique. Face à l’augmentation des cybermenaces et des fuites de données, prenez des mesures proactives pour sécuriser vos données personnelles. [simeononsecurity.com](https://simeononsecurity.com) propose des analyses et des ressources sur la cybersécurité, la confidentialité et la technologie. Que vous soyez un particulier ou une entreprise, ses ressources peuvent vous aider à améliorer votre sécurité en ligne. Consultez [simeononsecurity.com](https://simeononsecurity.com) pour découvrir les [dernières tendances](https://simeononsecurity.com) et les bonnes pratiques en matière de cybersécurité et de protection de l’identité.
 
 Conclusion
 ----------

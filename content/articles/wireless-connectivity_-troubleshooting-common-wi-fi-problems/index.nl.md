@@ -11,7 +11,7 @@ cover: "/img/cover/wireless-connectivity_-troubleshooting-common-wi-fi-problems.
 coverAlt: "Veelvoorkomende Wi-Fi-problemen oplossen"
 ---
 
-# Draadloze verbinding: veelvoorkomende Wi-Fi-problemen oplossen
+## Draadloze verbinding: veelvoorkomende Wi-Fi-problemen oplossen
 
 In het digitale tijdperk is draadloze verbinding een vast onderdeel van ons dagelijks leven. Wi-Fi verbindt onze apparaten zonder kabels met internet. Toch kan Wi-Fi, net als elke technologie, problemen geven. Dit artikel behandelt veelvoorkomende Wi-Fi-problemen en manieren om ze op te lossen. Ook lees je hoe je je Wi-Fi-netwerk beveiligt en de prestaties verbetert.
 

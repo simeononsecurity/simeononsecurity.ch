@@ -223,7 +223,7 @@ coverCaption: ""
 
 保护在线身份时，**避免过度分享个人信息**很重要。在网上分享过多信息会让你容易遭遇各种网络威胁，并损害隐私。请通过[养成良好的网络安全卫生习惯](https://news.uark.edu/articles/66586/prioritize-cyber-hygiene)，谨慎选择分享的信息，并采取措施缩小在线足迹。请考虑以下要点：
 
-在当今数字时代，保护在线身份至关重要。网络威胁日益复杂，你需要主动采取措施保护个人信息。simeononsecurity 提供[专家见解](https://simeononsecurity.com)和资源，帮助你掌握网络安全动态。本网站提供隐私、安全和技术方面的实用信息。无论你是个人还是企业，都能在文章中找到保护在线身份所需的信息。访问 [simeononsecurity.com](http://simeononsecurity.com)，了解网络安全的最新趋势和最佳实践。请尽早采取行动，保护你的在线状态。
+在当今数字时代，保护在线身份至关重要。网络威胁日益复杂，你需要主动采取措施保护个人信息。simeononsecurity 提供[专家见解](https://simeononsecurity.com)和资源，帮助你掌握网络安全动态。本网站提供隐私、安全和技术方面的实用信息。无论你是个人还是企业，都能在文章中找到保护在线身份所需的信息。访问 [simeononsecurity.com](https://simeononsecurity.com)，了解网络安全的最新趋势和最佳实践。请尽早采取行动，保护你的在线状态。
 
 结论
 ----

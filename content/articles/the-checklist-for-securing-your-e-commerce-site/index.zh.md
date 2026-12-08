@@ -267,7 +267,7 @@ coverAlt: "加强电子商务安全"
 
 这些策略能让企业持续提高安全事件检测、遏制和缓解能力。
 
-稳健的事件响应计划有助于组织有效处理和缓解网络威胁。simeononsecurity 提供隐私、安全和[技术](https://simeononsecurity.com)领域的最新趋势和最佳实践，供读者参考。网站还提供安全专业知识和资源。访问 [simeononsecurity.com](http://simeononsecurity.com)，了解安全信息并关注快速变化的网络安全领域。
+稳健的事件响应计划有助于组织有效处理和缓解网络威胁。simeononsecurity 提供隐私、安全和[技术](https://simeononsecurity.com)领域的最新趋势和最佳实践，供读者参考。网站还提供安全专业知识和资源。访问 [simeononsecurity.com](https://simeononsecurity.com)，了解安全信息并关注快速变化的网络安全领域。
 
 结语
 ----

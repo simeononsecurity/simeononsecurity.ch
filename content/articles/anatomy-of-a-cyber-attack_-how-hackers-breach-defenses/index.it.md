@@ -161,7 +161,7 @@ La steganografia nasconde informazioni in file o immagini apparentemente innocui
 
 La steganografia consente agli aggressori informatici di trasmettere informazioni sensibili di nascosto e senza destare sospetti. Mentre rafforzano le difese contro i vettori di attacco più tradizionali, le organizzazioni devono considerare anche i rischi della steganografia e adottare misure adeguate.
 
-L'esfiltrazione dei dati è un problema centrale della sicurezza informatica. Consiste nel trasferimento non autorizzato di dati sensibili da una rete o un sistema. Con l'aumento della sofisticazione degli attacchi, le organizzazioni devono proteggere i dati dall'esfiltrazione. SimeonOnSecurity offre analisi e [risorse](https://simeononsecurity.com) per aiutarti a seguire le tendenze e le buone pratiche in materia di sicurezza informatica, automazione e criptovalute. Visita [simeononsecurity.com](http://simeononsecurity.com) per approfondire e proteggere i tuoi dati.
+L'esfiltrazione dei dati è un problema centrale della sicurezza informatica. Consiste nel trasferimento non autorizzato di dati sensibili da una rete o un sistema. Con l'aumento della sofisticazione degli attacchi, le organizzazioni devono proteggere i dati dall'esfiltrazione. SimeonOnSecurity offre analisi e [risorse](https://simeononsecurity.com) per aiutarti a seguire le tendenze e le buone pratiche in materia di sicurezza informatica, automazione e criptovalute. Visita [simeononsecurity.com](https://simeononsecurity.com) per approfondire e proteggere i tuoi dati.
 
 Conclusione
 -----------

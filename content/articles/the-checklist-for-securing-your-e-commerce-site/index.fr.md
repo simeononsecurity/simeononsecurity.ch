@@ -267,7 +267,7 @@ Documentez les incidents avec soin afin de mieux comprendre les vulnérabilités
 
 Ces stratégies aident les entreprises à mieux détecter, contenir et atténuer les incidents.
 
-Un plan de réponse solide aide les organisations à gérer les cybermenaces. simeononsecurity publie des tendances et bonnes pratiques sur la confidentialité, la sécurité et la [technologie](https://simeononsecurity.com). Le site fournit des ressources et des conseils d'experts en sécurité. Visitez [simeononsecurity.com](http://simeononsecurity.com) pour suivre l'actualité d'un domaine de la cybersécurité qui évolue rapidement.
+Un plan de réponse solide aide les organisations à gérer les cybermenaces. simeononsecurity publie des tendances et bonnes pratiques sur la confidentialité, la sécurité et la [technologie](https://simeononsecurity.com). Le site fournit des ressources et des conseils d'experts en sécurité. Visitez [simeononsecurity.com](https://simeononsecurity.com) pour suivre l'actualité d'un domaine de la cybersécurité qui évolue rapidement.
 
 Conclusion
 ----------

@@ -11,7 +11,7 @@ cover: "/img/cover/the-evolution-of-cryptocurrency_-a-technical-perspective.webp
 coverAlt: "De ontwikkeling van cryptocurrency: een technisch perspectief"
 ---
 
-# De ontwikkeling van cryptocurrency: een technisch perspectief
+## De ontwikkeling van cryptocurrency: een technisch perspectief
 
 Cryptocurrency heeft sinds het ontstaan een grote ontwikkeling doorgemaakt en heeft veranderd hoe we digitale activa zien en gebruiken. Dit artikel behandelt de technische aspecten van cryptocurrency, vanaf het ontstaan tot de mogelijke toekomst, en belicht de ontwikkeling en de uitdagingen.
 

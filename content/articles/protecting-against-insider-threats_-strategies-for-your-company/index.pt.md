@@ -178,7 +178,7 @@ Para garantir a eficácia dos treinamentos, as organizações devem considerar:
 
 Além das sessões formais, as organizações também devem promover uma **cultura de aprendizado contínuo** com **recursos** como **cursos on-line**, **boletins informativos** e **campanhas de conscientização sobre segurança**. Incentivar os funcionários a acompanhar as práticas mais recentes fortalece a defesa contra ameaças internas.
 
-Criar uma cultura de segurança é essencial hoje. A SimeonOnSecurity ajuda você a acompanhar as novidades em cibersegurança. Nosso site oferece tendências e boas práticas sobre privacidade, segurança e tecnologia. Com análises especializadas e vários recursos, você encontra o conhecimento necessário para [proteger](https://simeononsecurity.com) a si mesmo e sua organização. Visite [simeononsecurity.com](http://simeononsecurity.com) para explorar nosso conteúdo e dar o primeiro passo rumo a um futuro mais seguro.
+Criar uma cultura de segurança é essencial hoje. A SimeonOnSecurity ajuda você a acompanhar as novidades em cibersegurança. Nosso site oferece tendências e boas práticas sobre privacidade, segurança e tecnologia. Com análises especializadas e vários recursos, você encontra o conhecimento necessário para [proteger](https://simeononsecurity.com) a si mesmo e sua organização. Visite [simeononsecurity.com](https://simeononsecurity.com) para explorar nosso conteúdo e dar o primeiro passo rumo a um futuro mais seguro.
 
 Conclusão
 ---------

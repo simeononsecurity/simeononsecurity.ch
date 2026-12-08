@@ -11,7 +11,7 @@ cover: "/img/cover/the-evolution-of-cryptocurrency_-a-technical-perspective.webp
 coverAlt: "Rozwój kryptowalut: perspektywa techniczna"
 ---
 
-# Rozwój kryptowalut: perspektywa techniczna
+## Rozwój kryptowalut: perspektywa techniczna
 
 Od chwili powstania kryptowaluty zmieniły sposób, w jaki postrzegamy i wykorzystujemy aktywa cyfrowe. Ten artykuł omawia techniczne aspekty kryptowalut, ich rozwój od początków po możliwą przyszłość oraz związane z nimi wyzwania.
 

@@ -12,7 +12,7 @@ coverAlt: "Ilustracja połączonych urządzeń, takich jak procesor i pamięć, 
 coverCaption: ""
 ---
 
-# Szybki transfer danych: przewodnik po architekturach magistral
+## Szybki transfer danych: przewodnik po architekturach magistral
 
 Architektury magistral odgrywają ważną rolę w szybkim transferze danych we współczesnych systemach komputerowych. Zapewniają kanał komunikacji między podzespołami i umożliwiają sprawną wymianę danych. W tym przewodniku poznasz definicję magistrali, jej zalety i popularne typy, techniki szybkiego transferu, metody optymalizacji, nowe kierunki rozwoju oraz związane z nimi wyzwania. Dowiesz się też, jak dobierać architekturę magistrali do systemu.
 

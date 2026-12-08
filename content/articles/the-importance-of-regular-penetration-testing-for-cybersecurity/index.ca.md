@@ -295,7 +295,7 @@ Per mantenir-se al dia, cal aprendre contínuament i participar en **conferènci
 
 En conjunt, l'experiència tècnica, el pensament analític i l'aprenentatge continu són essencials per identificar i mitigar riscos de seguretat.
 
-El futur de les proves de penetració és dinàmic i evoluciona ràpidament. A mesura que avança la tecnologia i les ciberamenaces es tornen més sofisticades, les organitzacions han de mantenir-se al capdavant de la ciberseguretat. A [simeononsecurity.com](http://simeononsecurity.com) oferim coneixements i recursos de seguretat per ajudar-te a seguir l'evolució del sector. Tant si comences com si ja tens experiència, el lloc ofereix tendències recents, bones pràctiques i recursos per ampliar els teus coneixements i [competències](https://simeononsecurity.com). Visita [simeononsecurity.com](http://simeononsecurity.com) per saber com mantenir-te al dia.
+El futur de les proves de penetració és dinàmic i evoluciona ràpidament. A mesura que avança la tecnologia i les ciberamenaces es tornen més sofisticades, les organitzacions han de mantenir-se al capdavant de la ciberseguretat. A [simeononsecurity.com](https://simeononsecurity.com) oferim coneixements i recursos de seguretat per ajudar-te a seguir l'evolució del sector. Tant si comences com si ja tens experiència, el lloc ofereix tendències recents, bones pràctiques i recursos per ampliar els teus coneixements i [competències](https://simeononsecurity.com). Visita [simeononsecurity.com](https://simeononsecurity.com) per saber com mantenir-te al dia.
 
 Conclusió
 ---------

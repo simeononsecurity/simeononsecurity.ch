@@ -267,7 +267,7 @@ Als cybersecurityprofessional moet je incidentrespons voortdurend verbeteren om 
 
 Met deze strategieën blijven de incidentresponsmogelijkheden verbeteren, zodat organisaties incidenten beter herkennen, indammen en beperken.
 
-Een robuust incidentresponsplan helpt organisaties cyberdreigingen doeltreffend af te handelen en te beperken. Bij simeononsecurity zetten we ons in voor actuele informatie over cybersecurity. Onze website deelt de nieuwste trends en aanbevolen werkwijzen rond privacy, beveiliging en [technologie](https://simeononsecurity.com). We bieden deskundige beveiligingsinzichten en hulpmiddelen voor iedereen. Bezoek [simeononsecurity.com](http://simeononsecurity.com) voor beveiligingsinzichten en updates over het snel veranderende cybersecuritylandschap.
+Een robuust incidentresponsplan helpt organisaties cyberdreigingen doeltreffend af te handelen en te beperken. Bij simeononsecurity zetten we ons in voor actuele informatie over cybersecurity. Onze website deelt de nieuwste trends en aanbevolen werkwijzen rond privacy, beveiliging en [technologie](https://simeononsecurity.com). We bieden deskundige beveiligingsinzichten en hulpmiddelen voor iedereen. Bezoek [simeononsecurity.com](https://simeononsecurity.com) voor beveiligingsinzichten en updates over het snel veranderende cybersecuritylandschap.
 
 Conclusie
 ---------

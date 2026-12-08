@@ -267,7 +267,7 @@ Evalúa y mejora continuamente las habilidades, procesos y herramientas del equi
 
 Estas estrategias mejoran la detección, contención y mitigación de incidentes.
 
-Un plan sólido ayuda a las organizaciones a gestionar y mitigar las ciberamenazas. En simeononsecurity compartimos tendencias y buenas prácticas sobre privacidad, seguridad y [tecnología](https://simeononsecurity.com). Ofrecemos conocimientos y recursos de seguridad. Visita [simeononsecurity.com](http://simeononsecurity.com) para obtener información y seguir los cambios rápidos del ámbito de la ciberseguridad.
+Un plan sólido ayuda a las organizaciones a gestionar y mitigar las ciberamenazas. En simeononsecurity compartimos tendencias y buenas prácticas sobre privacidad, seguridad y [tecnología](https://simeononsecurity.com). Ofrecemos conocimientos y recursos de seguridad. Visita [simeononsecurity.com](https://simeononsecurity.com) para obtener información y seguir los cambios rápidos del ámbito de la ciberseguridad.
 
 Conclusión
 ----------

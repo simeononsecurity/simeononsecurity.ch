@@ -161,7 +161,7 @@ La stéganographie consiste à cacher des informations dans des fichiers ou des 
 
 La stéganographie permet aux cyberattaquants de transmettre des informations sensibles sans éveiller les soupçons. En renforçant leurs défenses contre les vecteurs d'attaque classiques, les organisations doivent aussi tenir compte des risques liés à la stéganographie et prendre des mesures adaptées.
 
-L'exfiltration de données est un enjeu majeur de cybersécurité. Elle désigne le transfert non autorisé de données sensibles depuis un réseau ou un système. Face à la sophistication croissante des cyberattaques, les organisations doivent protéger leurs données contre l'exfiltration. SimeonOnSecurity propose des analyses et des [ressources](https://simeononsecurity.com) pour vous aider à suivre les tendances et les bonnes pratiques en cybersécurité, en automatisation et dans le domaine des cryptomonnaies. Consultez [simeononsecurity.com](http://simeononsecurity.com) pour approfondir vos connaissances et protéger vos données.
+L'exfiltration de données est un enjeu majeur de cybersécurité. Elle désigne le transfert non autorisé de données sensibles depuis un réseau ou un système. Face à la sophistication croissante des cyberattaques, les organisations doivent protéger leurs données contre l'exfiltration. SimeonOnSecurity propose des analyses et des [ressources](https://simeononsecurity.com) pour vous aider à suivre les tendances et les bonnes pratiques en cybersécurité, en automatisation et dans le domaine des cryptomonnaies. Consultez [simeononsecurity.com](https://simeononsecurity.com) pour approfondir vos connaissances et protéger vos données.
 
 Conclusion
 ----------

@@ -315,7 +315,7 @@ Webアプリケーションのセキュリティスキャナーは、アプリ�
 
 技術的な専門知識、分析的思考、継続的な学習を組み合わせることで、侵入テスターはセキュリティリスクを効果的に見つけ、軽減できます。
 
-侵入テストは急速に進化しています。技術の進歩とサイバー脅威の高度化に合わせ、組織はセキュリティを強化する必要があります。[simeononsecurity.com](http://simeononsecurity.com)では、専門家によるセキュリティ情報と資料を提供しています。初心者から経験者まで、傾向、実践方法、[スキル](https://simeononsecurity.com)を高める資料を確認できます。[simeononsecurity.com](http://simeononsecurity.com)でサイバーセキュリティの知識を深めてください。
+侵入テストは急速に進化しています。技術の進歩とサイバー脅威の高度化に合わせ、組織はセキュリティを強化する必要があります。[simeononsecurity.com](https://simeononsecurity.com)では、専門家によるセキュリティ情報と資料を提供しています。初心者から経験者まで、傾向、実践方法、[スキル](https://simeononsecurity.com)を高める資料を確認できます。[simeononsecurity.com](https://simeononsecurity.com)でサイバーセキュリティの知識を深めてください。
 
 まとめ
 ------

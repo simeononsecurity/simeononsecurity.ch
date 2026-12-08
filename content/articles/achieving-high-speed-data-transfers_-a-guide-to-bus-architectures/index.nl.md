@@ -12,7 +12,7 @@ coverAlt: "Illustratie van verbonden apparaten, zoals processors en geheugen, me
 coverCaption: ""
 ---
 
-# Busarchitecturen voor snelle gegevensoverdracht
+## Busarchitecturen voor snelle gegevensoverdracht
 
 Busarchitecturen spelen een belangrijke rol bij snelle gegevensoverdracht in moderne computersystemen. Ze vormen een communicatiepad tussen onderdelen, zodat gegevens efficiënt kunnen worden uitgewisseld. Deze gids behandelt de definitie, voordelen en gangbare typen busarchitecturen, technieken voor snelle overdracht, optimalisaties, nieuwe ontwikkelingen en uitdagingen. Na het lezen weet je hoe busarchitecturen werken en hoe je snelle gegevensoverdracht bereikt.
 

@@ -11,7 +11,7 @@ cover: "/img/cover/the-evolution-of-input-devices_-from-keyboards-to-touchscreen
 coverAlt: "Atinge, fă clic, glisează: evoluția dispozitivelor de intrare"
 ---
 
-# Evoluția dispozitivelor de intrare: de la tastaturi la ecrane tactile
+## Evoluția dispozitivelor de intrare: de la tastaturi la ecrane tactile
 
 Evoluția dispozitivelor de intrare a influențat profund modul în care interacționăm cu computerele și alte dispozitive electronice. De la primele mașini de scris mecanice până la ecranele tactile și recunoașterea vocală, metodele de introducere a informațiilor s-au schimbat continuu. Acest articol prezintă reperele principale și impactul lor asupra vieții de zi cu zi.
 

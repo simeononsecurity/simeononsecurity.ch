@@ -12,7 +12,7 @@ coverAlt: "Il·lustració de dispositius connectats, com una CPU i una memòria,
 coverCaption: ""
 ---
 
-# Transferències de dades ràpides: guia d'arquitectures de bus
+## Transferències de dades ràpides: guia d'arquitectures de bus
 
 Les arquitectures de bus tenen un paper important en la transferència ràpida de dades als sistemes informàtics moderns. Proporcionen una via de comunicació entre components i faciliten l'intercanvi eficient de dades. Aquesta guia explica què són els busos, quins avantatges i tipus habituals tenen, quines tècniques permeten transferències ràpides, com optimitzar-los i quines tendències i reptes hi ha. En acabar, podràs triar una arquitectura de bus adequada per al teu sistema.
 

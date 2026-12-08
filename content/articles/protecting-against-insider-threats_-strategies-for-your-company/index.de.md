@@ -172,7 +172,7 @@ Für wirksame Sicherheitsschulungen sollten Unternehmen Folgendes beachten:
 
 Ergänzend zu formellen Schulungen sollten Unternehmen eine **Kultur des kontinuierlichen Lernens** fördern und **Ressourcen** wie **Onlinekurse**, **Newsletter** und **Sensibilisierungskampagnen** anbieten. Wenn Beschäftigte über aktuelle Sicherheitspraktiken informiert bleiben, stärkt das den Schutz vor Insiderbedrohungen.
 
-Eine Sicherheitskultur ist heute entscheidend. SimeonOnSecurity hilft Ihnen, über aktuelle Trends und bewährte Praktiken der Cybersicherheit auf dem Laufenden zu bleiben. Unsere Website bietet Inhalte zu Datenschutz, Sicherheit und Technologie. Mit Sicherheitseinblicken und zahlreichen Ressourcen vermitteln wir das Wissen, das Sie benötigen, um sich und Ihr Unternehmen zu [schützen](https://simeononsecurity.com). Besuchen Sie [simeononsecurity.com](http://simeononsecurity.com), um unsere Inhalte zu erkunden und den ersten Schritt zu einer sichereren Zukunft zu machen.
+Eine Sicherheitskultur ist heute entscheidend. SimeonOnSecurity hilft Ihnen, über aktuelle Trends und bewährte Praktiken der Cybersicherheit auf dem Laufenden zu bleiben. Unsere Website bietet Inhalte zu Datenschutz, Sicherheit und Technologie. Mit Sicherheitseinblicken und zahlreichen Ressourcen vermitteln wir das Wissen, das Sie benötigen, um sich und Ihr Unternehmen zu [schützen](https://simeononsecurity.com). Besuchen Sie [simeononsecurity.com](https://simeononsecurity.com), um unsere Inhalte zu erkunden und den ersten Schritt zu einer sichereren Zukunft zu machen.
 
 Fazit
 -----

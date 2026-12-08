@@ -11,7 +11,7 @@ cover: "/img/cover/the-evolution-of-cryptocurrency_-a-technical-perspective.webp
 coverAlt: "Evoluția criptomonedelor: o perspectivă tehnică"
 ---
 
-# Evoluția criptomonedelor: o perspectivă tehnică
+## Evoluția criptomonedelor: o perspectivă tehnică
 
 De la apariție, criptomonedele au schimbat felul în care privim și folosim activele digitale. Acest articol prezintă aspectele tehnice ale criptomonedelor, evoluția lor de la începuturi până la posibile utilizări viitoare și provocările cu care se confruntă.
 

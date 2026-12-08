@@ -11,7 +11,7 @@ cover: "/img/cover/wireless-connectivity_-troubleshooting-common-wi-fi-problems.
 coverAlt: "Résoudre les problèmes Wi-Fi courants"
 ---
 
-# Connectivité sans fil : résoudre les problèmes Wi-Fi courants
+## Connectivité sans fil : résoudre les problèmes Wi-Fi courants
 
 Aujourd'hui, la connectivité sans fil fait partie intégrante de notre quotidien. Le Wi-Fi relie nos appareils à Internet sans câbles. Comme toute technologie, il peut toutefois rencontrer des problèmes. Cet article présente les problèmes Wi-Fi courants et des conseils pour les résoudre. Il explique aussi comment sécuriser votre réseau Wi-Fi et optimiser ses performances.
 

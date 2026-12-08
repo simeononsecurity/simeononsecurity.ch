@@ -12,7 +12,7 @@ coverAlt: "Ilustração de dispositivos conectados, como CPU e memória, com lin
 coverCaption: ""
 ---
 
-# Transferências rápidas de dados: guia de arquiteturas de barramento
+## Transferências rápidas de dados: guia de arquiteturas de barramento
 
 As arquiteturas de barramento são importantes para a transferência rápida de dados em sistemas de computação modernos. Elas fornecem um caminho de comunicação entre os componentes e permitem a troca eficiente de dados. Este guia explica o que são barramentos, seus benefícios e tipos comuns, técnicas de transferência em alta velocidade, métodos de otimização, tendências emergentes e desafios relacionados. Ao final, você saberá escolher uma arquitetura de barramento adequada ao seu sistema.
 

@@ -172,7 +172,7 @@ Pentru ca instruirea să fie eficientă, luați în considerare:
 
 Pe lângă sesiunile formale, promovați o **cultură a învățării continue** prin **resurse** precum **cursuri online**, **buletine informative** și **campanii de conștientizare a securității**. Menținerea angajaților la curent cu practicile de securitate consolidează apărarea împotriva amenințărilor interne.
 
-Crearea unei culturi a securității este esențială astăzi. La SimeonOnSecurity vă ajutăm să urmăriți tendințele și bunele practici de securitate cibernetică. Site-ul nostru oferă informații despre confidențialitate, securitate și tehnologie. Prin informații specializate și numeroase resurse, vă oferim cunoștințele necesare pentru a vă [proteja](https://simeononsecurity.com) organizația. Vizitați [simeononsecurity.com](http://simeononsecurity.com) pentru a explora conținutul nostru și a face primul pas spre un viitor mai sigur.
+Crearea unei culturi a securității este esențială astăzi. La SimeonOnSecurity vă ajutăm să urmăriți tendințele și bunele practici de securitate cibernetică. Site-ul nostru oferă informații despre confidențialitate, securitate și tehnologie. Prin informații specializate și numeroase resurse, vă oferim cunoștințele necesare pentru a vă [proteja](https://simeononsecurity.com) organizația. Vizitați [simeononsecurity.com](https://simeononsecurity.com) pentru a explora conținutul nostru și a face primul pas spre un viitor mai sigur.
 
 Concluzie
 ---------

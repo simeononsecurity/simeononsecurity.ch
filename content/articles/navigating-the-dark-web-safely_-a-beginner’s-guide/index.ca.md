@@ -264,7 +264,7 @@ El robatori d’identitat és un risc important quan navegues pel web fosc. Els 
 
 > Consell: Es recomana fer servir un dispositiu separat o una màquina virtual dedicada exclusivament a accedir al web fosc. Això redueix el risc de contaminació creuada entre les activitats habituals en línia i la navegació pel web fosc.
 
-Protegir la identitat és essencial en l’era digital. A mesura que augmenten les ciberamenaces i les filtracions de dades, pren mesures proactives per protegir la informació personal. A [simeononsecurity.com](http://simeononsecurity.com) trobaràs informació experta i recursos sobre ciberseguretat, privadesa i tecnologia. Tant si ets una persona com una empresa, aquests recursos et poden ajudar a millorar la seguretat en línia. Visita avui [simeononsecurity.com](http://simeononsecurity.com) per conèixer les [tendències més recents](https://simeononsecurity.com) i les bones pràctiques de ciberseguretat per protegir la identitat.
+Protegir la identitat és essencial en l’era digital. A mesura que augmenten les ciberamenaces i les filtracions de dades, pren mesures proactives per protegir la informació personal. A [simeononsecurity.com](https://simeononsecurity.com) trobaràs informació experta i recursos sobre ciberseguretat, privadesa i tecnologia. Tant si ets una persona com una empresa, aquests recursos et poden ajudar a millorar la seguretat en línia. Visita avui [simeononsecurity.com](https://simeononsecurity.com) per conèixer les [tendències més recents](https://simeononsecurity.com) i les bones pràctiques de ciberseguretat per protegir la identitat.
 
 Conclusió
 ----------

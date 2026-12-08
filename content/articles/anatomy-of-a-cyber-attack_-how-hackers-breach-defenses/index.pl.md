@@ -161,7 +161,7 @@ Steganografia to technika ukrywania informacji w pozornie nieszkodliwych plikach
 
 Steganografia pozwala cyberatakującym potajemnie przesyłać poufne informacje bez wzbudzania podejrzeń. Gdy organizacje wzmacniają ochronę przed tradycyjnymi metodami ataku, powinny też brać pod uwagę ryzyko steganografii i podejmować odpowiednie działania.
 
-Eksfiltracja danych to istotne zagrożenie dla cyberbezpieczeństwa. Oznacza nieuprawnione przesyłanie poufnych danych z sieci lub systemu. Ponieważ cyberataki stają się coraz bardziej zaawansowane, organizacje muszą chronić dane przed wyprowadzeniem. SimeonOnSecurity publikuje analizy i [zasoby](https://simeononsecurity.com), które pomagają śledzić trendy oraz dobre praktyki w cyberbezpieczeństwie, automatyzacji i kryptowalutach. Odwiedź [simeononsecurity.com](http://simeononsecurity.com), aby zdobyć wiedzę i lepiej chronić cenne dane.
+Eksfiltracja danych to istotne zagrożenie dla cyberbezpieczeństwa. Oznacza nieuprawnione przesyłanie poufnych danych z sieci lub systemu. Ponieważ cyberataki stają się coraz bardziej zaawansowane, organizacje muszą chronić dane przed wyprowadzeniem. SimeonOnSecurity publikuje analizy i [zasoby](https://simeononsecurity.com), które pomagają śledzić trendy oraz dobre praktyki w cyberbezpieczeństwie, automatyzacji i kryptowalutach. Odwiedź [simeononsecurity.com](https://simeononsecurity.com), aby zdobyć wiedzę i lepiej chronić cenne dane.
 
 Podsumowanie
 ------------

@@ -12,7 +12,7 @@ coverAlt: "Ilustración de dispositivos conectados, como CPU y memoria, con lín
 coverCaption: ""
 ---
 
-# Transferencias de datos rápidas: guía de arquitecturas de bus
+## Transferencias de datos rápidas: guía de arquitecturas de bus
 
 Las arquitecturas de bus cumplen una función importante en la transferencia rápida de datos en los sistemas informáticos modernos. Proporcionan una vía de comunicación entre los componentes y permiten intercambiar datos con eficiencia. Esta guía explica qué son los buses, cuáles son sus ventajas y tipos comunes, qué técnicas permiten transferencias rápidas, cómo optimizarlos y qué tendencias y retos existen. Al terminar, sabrás elegir una arquitectura de bus adecuada para tu sistema.
 

@@ -11,7 +11,7 @@ cover: "/img/cover/the-evolution-of-input-devices_-from-keyboards-to-touchscreen
 coverAlt: "Tocca, fai clic, scorri: l’evoluzione dei dispositivi di input"
 ---
 
-# L’evoluzione dei dispositivi di input: dalle tastiere ai touchscreen
+## L’evoluzione dei dispositivi di input: dalle tastiere ai touchscreen
 
 L’evoluzione dei dispositivi di input ha influenzato profondamente il modo in cui interagiamo con computer e altri dispositivi elettronici. Dalle prime macchine da scrivere meccaniche ai touchscreen e al riconoscimento vocale, i metodi di inserimento delle informazioni sono cambiati di continuo. Questo articolo presenta le tappe principali e il loro impatto sulla vita quotidiana.
 

@@ -267,7 +267,7 @@ Avalie e melhore continuamente as competências, processos e ferramentas da equi
 
 Estas estratégias melhoram a deteção, a contenção e a mitigação de incidentes.
 
-Um plano de resposta robusto ajuda as organizações a gerir ameaças cibernéticas. Na simeononsecurity partilhamos tendências e boas práticas de privacidade, segurança e [tecnologia](https://simeononsecurity.com). O site oferece recursos e conhecimento especializado. Visite [simeononsecurity.com](http://simeononsecurity.com) para obter informações de segurança e acompanhar a evolução rápida da cibersegurança.
+Um plano de resposta robusto ajuda as organizações a gerir ameaças cibernéticas. Na simeononsecurity partilhamos tendências e boas práticas de privacidade, segurança e [tecnologia](https://simeononsecurity.com). O site oferece recursos e conhecimento especializado. Visite [simeononsecurity.com](https://simeononsecurity.com) para obter informações de segurança e acompanhar a evolução rápida da cibersegurança.
 
 Conclusão
 ---------

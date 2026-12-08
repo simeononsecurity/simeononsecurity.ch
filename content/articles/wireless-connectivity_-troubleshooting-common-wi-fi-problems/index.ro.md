@@ -11,7 +11,7 @@ cover: "/img/cover/wireless-connectivity_-troubleshooting-common-wi-fi-problems.
 coverAlt: "Depanarea problemelor Wi-Fi obișnuite"
 ---
 
-# Conectivitate wireless: depanarea problemelor Wi-Fi obișnuite
+## Conectivitate wireless: depanarea problemelor Wi-Fi obișnuite
 
 În era digitală, conectivitatea wireless face parte din viața noastră de zi cu zi. Wi-Fi conectează dispozitivele la Internet fără cabluri. Totuși, ca orice tehnologie, poate avea probleme. Acest articol prezintă probleme Wi-Fi obișnuite și modalități de rezolvare. De asemenea, explică felul în care îți poți securiza rețeaua Wi-Fi și îi poți îmbunătăți performanța.
 

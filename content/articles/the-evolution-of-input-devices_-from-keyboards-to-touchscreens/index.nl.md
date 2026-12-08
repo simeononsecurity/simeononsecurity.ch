@@ -11,7 +11,7 @@ cover: "/img/cover/the-evolution-of-input-devices_-from-keyboards-to-touchscreen
 coverAlt: "Aanraken, klikken, vegen: de evolutie van invoerapparaten"
 ---
 
-# De evolutie van invoerapparaten: van toetsenborden tot touchscreens
+## De evolutie van invoerapparaten: van toetsenborden tot touchscreens
 
 De evolutie van invoerapparaten heeft sterk beïnvloed hoe we met computers en andere elektronische apparaten omgaan. Van de eerste mechanische typemachines tot touchscreens en spraakherkenning: de manieren waarop we informatie invoeren zijn voortdurend veranderd. Dit artikel bespreekt belangrijke mijlpalen en hun invloed op het dagelijks leven.
 

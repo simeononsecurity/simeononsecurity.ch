@@ -11,7 +11,7 @@ cover: "/img/cover/the-evolution-of-input-devices_-from-keyboards-to-touchscreen
 coverAlt: "Tocar, hacer clic, deslizar: la evolución de los dispositivos de entrada"
 ---
 
-# La evolución de los dispositivos de entrada: de los teclados a las pantallas táctiles
+## La evolución de los dispositivos de entrada: de los teclados a las pantallas táctiles
 
 La evolución de los dispositivos de entrada ha influido mucho en cómo interactuamos con computadoras y otros aparatos electrónicos. Desde las primeras máquinas de escribir mecánicas hasta las pantallas táctiles y el reconocimiento de voz, las formas de introducir información han cambiado de manera constante. Este artículo repasa los principales hitos y su impacto en la vida cotidiana.
 

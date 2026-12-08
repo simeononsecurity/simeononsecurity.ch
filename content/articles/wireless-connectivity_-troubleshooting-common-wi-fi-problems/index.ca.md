@@ -11,7 +11,7 @@ cover: "/img/cover/wireless-connectivity_-troubleshooting-common-wi-fi-problems.
 coverAlt: "Resolució dels problemes habituals de Wi-Fi"
 ---
 
-# Connectivitat sense fil: resolució dels problemes habituals de Wi-Fi
+## Connectivitat sense fil: resolució dels problemes habituals de Wi-Fi
 
 Avui, la connectivitat sense fil forma part de la nostra vida quotidiana. El Wi-Fi connecta els dispositius a Internet sense cables. Tot i això, com qualsevol tecnologia, també pot tenir problemes. Aquest article presenta els problemes habituals de Wi-Fi i com resoldre'ls. També explica com protegir la xarxa Wi-Fi i millorar-ne el rendiment.
 

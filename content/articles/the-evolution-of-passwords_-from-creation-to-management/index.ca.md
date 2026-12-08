@@ -278,7 +278,7 @@ L’evolució de la ciberseguretat comporta reptes i oportunitats nous per a la 
 
 Aquests reptes i oportunitats exigeixen un enfocament ampli que combini formació dels usuaris, avenços tecnològics i equilibri entre seguretat i facilitat d’ús. En abordar-los i adoptar les noves tecnologies, les organitzacions poden reforçar les pràctiques de seguretat i protegir millor la informació sensible.
 
-El futur de les contrasenyes canvia ràpidament amb els avenços tecnològics i la sofisticació de les ciberamenaces. L’autenticació biomètrica, com la reconeixença d’empremtes i de la cara, podria substituir aviat les contrasenyes tradicionals. L’autenticació multifactor, que exigeix diverses proves d’identitat, afegeix una capa de protecció. Per avançar cap a un [futur sense contrasenyes](https://simeononsecurity.com), mantén-te al dia de les tendències i les bones pràctiques de ciberseguretat. Visita [simeononsecurity.com](http://simeononsecurity.com) per consultar informació i recursos de seguretat que t’ajudaran a seguir l’evolució del sector.
+El futur de les contrasenyes canvia ràpidament amb els avenços tecnològics i la sofisticació de les ciberamenaces. L’autenticació biomètrica, com la reconeixença d’empremtes i de la cara, podria substituir aviat les contrasenyes tradicionals. L’autenticació multifactor, que exigeix diverses proves d’identitat, afegeix una capa de protecció. Per avançar cap a un [futur sense contrasenyes](https://simeononsecurity.com), mantén-te al dia de les tendències i les bones pràctiques de ciberseguretat. Visita [simeononsecurity.com](https://simeononsecurity.com) per consultar informació i recursos de seguretat que t’ajudaran a seguir l’evolució del sector.
 
 Conclusió
 ---------

@@ -11,7 +11,7 @@ cover: "/img/cover/wireless-connectivity_-troubleshooting-common-wi-fi-problems.
 coverAlt: "排查常见 Wi-Fi 问题"
 ---
 
-# 无线连接：排查常见 Wi-Fi 问题
+## 无线连接：排查常见 Wi-Fi 问题
 
 在当今数字生活中，无线连接已经融入日常生活。Wi-Fi 让设备无需网线即可连接互联网。不过，和其他技术一样，Wi-Fi 也会出现问题。本文介绍常见 Wi-Fi 故障及其排查方法，也会说明如何保护 Wi-Fi 网络并改善性能。
 

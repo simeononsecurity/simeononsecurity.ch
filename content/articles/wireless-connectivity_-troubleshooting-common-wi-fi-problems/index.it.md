@@ -11,7 +11,7 @@ cover: "/img/cover/wireless-connectivity_-troubleshooting-common-wi-fi-problems.
 coverAlt: "Risoluzione dei problemi Wi-Fi più comuni"
 ---
 
-# Connettività wireless: risolvere i problemi Wi-Fi più comuni
+## Connettività wireless: risolvere i problemi Wi-Fi più comuni
 
 Nell'attuale era digitale, la connettività wireless è parte integrante della vita quotidiana. Il Wi-Fi collega i dispositivi a Internet senza cavi. Tuttavia, come ogni tecnologia, può presentare problemi. Questo articolo illustra i problemi Wi-Fi più comuni e offre consigli per risolverli. Vedremo anche come proteggere la rete Wi-Fi e ottimizzarne le prestazioni.
 

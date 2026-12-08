@@ -278,7 +278,7 @@ Mit der Weiterentwicklung der Cybersicherheit entstehen neue Herausforderungen u
 
 Die Herausforderungen und Chancen verlangen einen umfassenden Ansatz mit Benutzeraufklärung, technischen Fortschritten und einer ausgewogenen Berücksichtigung von Sicherheit und Benutzerfreundlichkeit. Organisationen können ihre Passwortsicherheit stärken und vertrauliche Daten besser schützen, wenn sie diese Herausforderungen angehen und neue Technologien einsetzen.
 
-Die Zukunft der Passwörter verändert sich mit der Technik und den Cyberbedrohungen schnell. Biometrische Authentifizierung, etwa per Fingerabdruck oder Gesichtserkennung, könnte traditionelle Passwörter bald ablösen. Multifaktor-Authentifizierung verlangt mehrere Identitätsnachweise und fügt eine Schutzschicht hinzu. Auf dem Weg in eine [passwortlose Zukunft](https://simeononsecurity.com) solltest du dich über aktuelle Trends und bewährte Verfahren informieren. Unter [simeononsecurity.com](http://simeononsecurity.com) findest du Sicherheitseinblicke und Ressourcen, die dir helfen, mit den Veränderungen Schritt zu halten.
+Die Zukunft der Passwörter verändert sich mit der Technik und den Cyberbedrohungen schnell. Biometrische Authentifizierung, etwa per Fingerabdruck oder Gesichtserkennung, könnte traditionelle Passwörter bald ablösen. Multifaktor-Authentifizierung verlangt mehrere Identitätsnachweise und fügt eine Schutzschicht hinzu. Auf dem Weg in eine [passwortlose Zukunft](https://simeononsecurity.com) solltest du dich über aktuelle Trends und bewährte Verfahren informieren. Unter [simeononsecurity.com](https://simeononsecurity.com) findest du Sicherheitseinblicke und Ressourcen, die dir helfen, mit den Veränderungen Schritt zu halten.
 
 Fazit
 -----

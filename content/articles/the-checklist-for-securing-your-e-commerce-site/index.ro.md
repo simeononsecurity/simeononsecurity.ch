@@ -267,7 +267,7 @@ Evaluează și îmbunătățește continuu abilitățile, procesele și instrume
 
 Aceste strategii îmbunătățesc constant detectarea, izolarea și limitarea incidentelor.
 
-Un plan robust de răspuns ajută organizațiile să gestioneze și să limiteze amenințările cibernetice. simeononsecurity prezintă noutăți și bune practici despre confidențialitate, securitate și [tehnologie](https://simeononsecurity.com). Site-ul oferă expertiză și resurse de securitate. Vizitează [simeononsecurity.com](http://simeononsecurity.com) pentru informații de securitate și actualizări din domeniul cibernetic, aflat în schimbare rapidă.
+Un plan robust de răspuns ajută organizațiile să gestioneze și să limiteze amenințările cibernetice. simeononsecurity prezintă noutăți și bune practici despre confidențialitate, securitate și [tehnologie](https://simeononsecurity.com). Site-ul oferă expertiză și resurse de securitate. Vizitează [simeononsecurity.com](https://simeononsecurity.com) pentru informații de securitate și actualizări din domeniul cibernetic, aflat în schimbare rapidă.
 
 Concluzie
 ---------

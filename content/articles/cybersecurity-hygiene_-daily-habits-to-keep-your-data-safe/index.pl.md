@@ -223,7 +223,7 @@ Te praktyki poprawiają prywatność i ograniczają ryzyko ujawnienia lub niewł
 
 Ważnym elementem ochrony tożsamości online jest **ograniczanie udostępniania danych osobowych**. Zbyt wiele informacji w Internecie naraża Cię na cyberzagrożenia i może naruszyć prywatność. Aby [stosować dobrą higienę cybernetyczną](https://news.uark.edu/articles/66586/prioritize-cyber-hygiene), zwracaj uwagę na udostępniane treści i ograniczaj swój ślad cyfrowy. Pamiętaj o tych kwestiach:
 
-Ochrona tożsamości online jest ważna w erze cyfrowej. Cyberzagrożenia stają się coraz bardziej zaawansowane, dlatego podejmuj działania chroniące dane osobowe. SimeonOnSecurity publikuje [eksperckie analizy](https://simeononsecurity.com) i zasoby pomagające śledzić rozwój cyberbezpieczeństwa. Witryna zawiera informacje o prywatności, bezpieczeństwie i technologii. Artykuły pomagają osobom i organizacjom chronić tożsamość online. Odwiedź [simeononsecurity.com](http://simeononsecurity.com), aby poznać najnowsze trendy i dobre praktyki. Zabezpiecz swoją obecność online już dziś.
+Ochrona tożsamości online jest ważna w erze cyfrowej. Cyberzagrożenia stają się coraz bardziej zaawansowane, dlatego podejmuj działania chroniące dane osobowe. SimeonOnSecurity publikuje [eksperckie analizy](https://simeononsecurity.com) i zasoby pomagające śledzić rozwój cyberbezpieczeństwa. Witryna zawiera informacje o prywatności, bezpieczeństwie i technologii. Artykuły pomagają osobom i organizacjom chronić tożsamość online. Odwiedź [simeononsecurity.com](https://simeononsecurity.com), aby poznać najnowsze trendy i dobre praktyki. Zabezpiecz swoją obecność online już dziś.
 
 Podsumowanie
 ------------

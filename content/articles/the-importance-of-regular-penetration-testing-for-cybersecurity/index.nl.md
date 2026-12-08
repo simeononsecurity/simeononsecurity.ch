@@ -315,7 +315,7 @@ Om nieuwe ontwikkelingen te volgen, kunnen professionals aan **doorlopend leren*
 
 Een combinatie van technische kennis, analytisch denkvermogen en doorlopend leren helpt penetratietesters beveiligingsrisico's effectief te vinden en te beperken.
 
-De toekomst van penetratietesten verandert snel. Naarmate technologie vordert en cyberdreigingen geavanceerder worden, moeten organisaties hun cyberbeveiliging blijven aanpassen. Op [simeononsecurity.com](http://simeononsecurity.com) vind je deskundige inzichten en bronnen over beveiliging. De website biedt beginners en ervaren professionals informatie over trends, goede werkwijzen en kennisbronnen, waaronder [vaardigheden](https://simeononsecurity.com). Bezoek [simeononsecurity.com](http://simeononsecurity.com) voor meer informatie over cyberbeveiliging.
+De toekomst van penetratietesten verandert snel. Naarmate technologie vordert en cyberdreigingen geavanceerder worden, moeten organisaties hun cyberbeveiliging blijven aanpassen. Op [simeononsecurity.com](https://simeononsecurity.com) vind je deskundige inzichten en bronnen over beveiliging. De website biedt beginners en ervaren professionals informatie over trends, goede werkwijzen en kennisbronnen, waaronder [vaardigheden](https://simeononsecurity.com). Bezoek [simeononsecurity.com](https://simeononsecurity.com) voor meer informatie over cyberbeveiliging.
 
 Conclusie
 ---------

@@ -269,7 +269,7 @@ Nieuwe uitdagingen en kansen ontstaan doordat cyberbeveiliging verandert. Aanval
 
 Wachtwoordbeveiliging vraagt om voorlichting, technische vooruitgang en een goede balans tussen beveiliging en gebruiksgemak. Organisaties kunnen met deze aanpak hun maatregelen versterken en gevoelige informatie beter beschermen.
 
-De toekomst van wachtwoorden verandert snel. Technologie ontwikkelt zich en cyberdreigingen worden geavanceerder. Biometrische authenticatie met vingerafdrukken of gezichtsherkenning kan traditionele wachtwoorden terugdringen. Multifactorauthenticatie voegt extra beveiliging toe door meerdere bewijzen te vragen. Volg de nieuwste beveiligingstrends en goede werkwijzen op weg naar een [toekomst zonder wachtwoorden](https://simeononsecurity.com). Bezoek [simeononsecurity.com](http://simeononsecurity.com) voor deskundige inzichten en bronnen over cyberbeveiliging.
+De toekomst van wachtwoorden verandert snel. Technologie ontwikkelt zich en cyberdreigingen worden geavanceerder. Biometrische authenticatie met vingerafdrukken of gezichtsherkenning kan traditionele wachtwoorden terugdringen. Multifactorauthenticatie voegt extra beveiliging toe door meerdere bewijzen te vragen. Volg de nieuwste beveiligingstrends en goede werkwijzen op weg naar een [toekomst zonder wachtwoorden](https://simeononsecurity.com). Bezoek [simeononsecurity.com](https://simeononsecurity.com) voor deskundige inzichten en bronnen over cyberbeveiliging.
 
 Conclusie
 ---------

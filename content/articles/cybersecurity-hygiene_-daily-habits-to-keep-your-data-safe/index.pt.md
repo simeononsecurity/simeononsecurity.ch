@@ -223,7 +223,7 @@ Essas práticas melhoram sua privacidade e reduzem o risco de exposição ou uso
 
 Um aspecto importante da proteção da identidade online é **não compartilhar informações pessoais em excesso**. Divulgar muitos dados online pode expor você a ameaças e comprometer sua privacidade. Para [praticar uma boa higiene cibernética](https://news.uark.edu/articles/66586/prioritize-cyber-hygiene), pense no que compartilha e limite sua pegada digital. Considere estes pontos:
 
-Proteger sua identidade online é essencial na era digital. As ameaças se tornam mais sofisticadas, então tome medidas proativas para proteger informações pessoais. A SimeonOnSecurity oferece [análises especializadas](https://simeononsecurity.com) e recursos sobre os avanços da cibersegurança. O site fornece informações sobre privacidade, segurança e tecnologia. Os artigos ajudam pessoas e organizações a proteger sua identidade online. Acesse [simeononsecurity.com](http://simeononsecurity.com) para consultar as tendências e boas práticas mais recentes. Proteja sua presença online hoje.
+Proteger sua identidade online é essencial na era digital. As ameaças se tornam mais sofisticadas, então tome medidas proativas para proteger informações pessoais. A SimeonOnSecurity oferece [análises especializadas](https://simeononsecurity.com) e recursos sobre os avanços da cibersegurança. O site fornece informações sobre privacidade, segurança e tecnologia. Os artigos ajudam pessoas e organizações a proteger sua identidade online. Acesse [simeononsecurity.com](https://simeononsecurity.com) para consultar as tendências e boas práticas mais recentes. Proteja sua presença online hoje.
 
 Conclusão
 ---------

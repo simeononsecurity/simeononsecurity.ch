@@ -12,7 +12,7 @@ coverAlt: "Ilustrație cu dispozitive interconectate, precum un procesor și mem
 coverCaption: ""
 ---
 
-# Transferuri rapide de date: ghid pentru arhitecturile de magistrală
+## Transferuri rapide de date: ghid pentru arhitecturile de magistrală
 
 Arhitecturile de magistrală au un rol important în transferul rapid al datelor în sistemele moderne de calcul. Ele asigură o cale de comunicație între componente și permit schimburi eficiente de date. Acest ghid explică definiția și avantajele magistralelor, tipurile obișnuite, tehnicile de transfer rapid, metodele de optimizare, tendințele emergente și provocările asociate. La final, vei putea alege o arhitectură potrivită pentru sistemul tău.
 

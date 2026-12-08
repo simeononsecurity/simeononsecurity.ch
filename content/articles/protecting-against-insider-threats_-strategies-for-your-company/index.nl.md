@@ -172,7 +172,7 @@ Houd voor effectieve trainingen rekening met:
 
 Stimuleer naast formele trainingen ook een **cultuur van voortdurend leren** met **hulpmiddelen** zoals **online cursussen**, **nieuwsbrieven** en **beveiligingsbewustzijnscampagnes**. Werknemers op de hoogte houden van actuele beveiligingspraktijken versterkt de verdediging tegen interne dreigingen.
 
-Een beveiligingscultuur is tegenwoordig cruciaal. Bij SimeonOnSecurity helpen we u op de hoogte te blijven van trends en goede cyberbeveiligingspraktijken. Onze website bevat informatie over privacy, beveiliging en technologie. Met deskundige inzichten en veel hulpmiddelen bieden we de kennis die u nodig hebt om uzelf en uw organisatie te [beschermen](https://simeononsecurity.com). Bezoek [simeononsecurity.com](http://simeononsecurity.com) voor onze inhoud en zet de eerste stap naar een veiligere toekomst.
+Een beveiligingscultuur is tegenwoordig cruciaal. Bij SimeonOnSecurity helpen we u op de hoogte te blijven van trends en goede cyberbeveiligingspraktijken. Onze website bevat informatie over privacy, beveiliging en technologie. Met deskundige inzichten en veel hulpmiddelen bieden we de kennis die u nodig hebt om uzelf en uw organisatie te [beschermen](https://simeononsecurity.com). Bezoek [simeononsecurity.com](https://simeononsecurity.com) voor onze inhoud en zet de eerste stap naar een veiligere toekomst.
 
 Conclusie
 ---------

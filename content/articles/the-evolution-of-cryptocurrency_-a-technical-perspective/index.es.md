@@ -11,7 +11,7 @@ cover: "/img/cover/the-evolution-of-cryptocurrency_-a-technical-perspective.webp
 coverAlt: "La evolución de las criptomonedas: una perspectiva técnica"
 ---
 
-# La evolución de las criptomonedas: una perspectiva técnica
+## La evolución de las criptomonedas: una perspectiva técnica
 
 Las criptomonedas han avanzado mucho desde su aparición y han cambiado nuestra forma de entender y usar los activos digitales. Este artículo examina sus aspectos técnicos, desde sus orígenes hasta su futuro, y explica su evolución y los retos que afronta.
 

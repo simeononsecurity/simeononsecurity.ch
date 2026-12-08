@@ -11,7 +11,7 @@ cover: "/img/cover/the-evolution-of-input-devices_-from-keyboards-to-touchscreen
 coverAlt: "Toucher, cliquer, glisser : l’évolution des périphériques d’entrée"
 ---
 
-# L’évolution des périphériques d’entrée : des claviers aux écrans tactiles
+## L’évolution des périphériques d’entrée : des claviers aux écrans tactiles
 
 L’évolution des périphériques d’entrée a profondément changé notre façon d’interagir avec les ordinateurs et les autres appareils électroniques. Des premières machines à écrire mécaniques aux écrans tactiles et à la reconnaissance vocale, les méthodes de saisie n’ont cessé d’évoluer. Cet article présente les grandes étapes de cette évolution et leurs effets sur notre quotidien.
 

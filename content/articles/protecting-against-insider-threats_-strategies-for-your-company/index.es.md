@@ -178,7 +178,7 @@ Para que la formación sea eficaz, las organizaciones deben tener en cuenta lo s
 
 Además de las sesiones formales, las organizaciones deben fomentar una **cultura de aprendizaje continuo** con **recursos** como **cursos en línea**, **boletines** y **campañas de concienciación sobre seguridad**. Animar a los empleados a mantenerse al día sobre las prácticas de seguridad ayuda a reforzar la defensa frente a amenazas internas.
 
-Crear una cultura de seguridad es esencial hoy. En SimeonOnSecurity, le ayudamos a mantenerse al día en ciberseguridad. Nuestro sitio web ofrece las últimas tendencias y buenas prácticas sobre privacidad, seguridad y tecnología. Con conocimientos especializados y numerosos recursos, obtiene la información que necesita para [proteger](https://simeononsecurity.com) a su organización y a usted mismo. Visite [simeononsecurity.com](http://simeononsecurity.com) para consultar nuestro contenido y dar el primer paso hacia un futuro más seguro.
+Crear una cultura de seguridad es esencial hoy. En SimeonOnSecurity, le ayudamos a mantenerse al día en ciberseguridad. Nuestro sitio web ofrece las últimas tendencias y buenas prácticas sobre privacidad, seguridad y tecnología. Con conocimientos especializados y numerosos recursos, obtiene la información que necesita para [proteger](https://simeononsecurity.com) a su organización y a usted mismo. Visite [simeononsecurity.com](https://simeononsecurity.com) para consultar nuestro contenido y dar el primer paso hacia un futuro más seguro.
 
 Conclusión
 ----------

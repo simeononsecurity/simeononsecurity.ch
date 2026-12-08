@@ -315,7 +315,7 @@ Pour suivre les dernières tendances et techniques, les professionnels doivent *
 
 La combinaison de compétences techniques, d'analyse et de formation continue aide les testeurs à repérer et à réduire efficacement les risques de sécurité.
 
-Le domaine des tests d'intrusion évolue rapidement. Les organisations doivent faire progresser leur cybersécurité à mesure que la technologie évolue et que les menaces gagnent en complexité. Sur [simeononsecurity.com](http://simeononsecurity.com), vous trouverez des conseils de spécialistes et des ressources de sécurité. Le site présente aux débutants comme aux professionnels expérimentés les tendances, les bonnes pratiques et des ressources pour développer leurs [compétences](https://simeononsecurity.com). Visitez [simeononsecurity.com](http://simeononsecurity.com) pour en savoir plus sur la cybersécurité.
+Le domaine des tests d'intrusion évolue rapidement. Les organisations doivent faire progresser leur cybersécurité à mesure que la technologie évolue et que les menaces gagnent en complexité. Sur [simeononsecurity.com](https://simeononsecurity.com), vous trouverez des conseils de spécialistes et des ressources de sécurité. Le site présente aux débutants comme aux professionnels expérimentés les tendances, les bonnes pratiques et des ressources pour développer leurs [compétences](https://simeononsecurity.com). Visitez [simeononsecurity.com](https://simeononsecurity.com) pour en savoir plus sur la cybersécurité.
 
 Conclusion
 ----------

@@ -264,7 +264,7 @@ Kradzież tożsamości to poważne zagrożenie podczas korzystania z mrocznej si
 
 > Wskazówka: Zaleca się używanie oddzielnego urządzenia lub maszyny wirtualnej przeznaczonej wyłącznie do korzystania z mrocznej sieci. Zmniejsza to ryzyko przenikania zagrożeń między zwykłą aktywnością online a przeglądaniem mrocznej sieci.
 
-Ochrona tożsamości jest ważna w erze cyfrowej. W obliczu rosnącej liczby cyberzagrożeń i naruszeń danych podejmij aktywne działania, aby chronić dane osobowe. [simeononsecurity.com](http://simeononsecurity.com) udostępnia specjalistyczne informacje i materiały dotyczące cyberbezpieczeństwa. Witryna obejmuje tematy związane między innymi z prywatnością, bezpieczeństwem i technologią. Z tych zasobów mogą korzystać zarówno osoby prywatne, jak i firmy, aby zwiększać bezpieczeństwo online. Odwiedź [simeononsecurity.com](http://simeononsecurity.com), aby poznać [najnowsze trendy](https://simeononsecurity.com) i dobre praktyki cyberbezpieczeństwa, a także chronić swoją tożsamość.
+Ochrona tożsamości jest ważna w erze cyfrowej. W obliczu rosnącej liczby cyberzagrożeń i naruszeń danych podejmij aktywne działania, aby chronić dane osobowe. [simeononsecurity.com](https://simeononsecurity.com) udostępnia specjalistyczne informacje i materiały dotyczące cyberbezpieczeństwa. Witryna obejmuje tematy związane między innymi z prywatnością, bezpieczeństwem i technologią. Z tych zasobów mogą korzystać zarówno osoby prywatne, jak i firmy, aby zwiększać bezpieczeństwo online. Odwiedź [simeononsecurity.com](https://simeononsecurity.com), aby poznać [najnowsze trendy](https://simeononsecurity.com) i dobre praktyki cyberbezpieczeństwa, a także chronić swoją tożsamość.
 
 Podsumowanie
 ------------

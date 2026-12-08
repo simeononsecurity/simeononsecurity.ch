@@ -11,7 +11,7 @@ cover: "/img/cover/wireless-connectivity_-troubleshooting-common-wi-fi-problems.
 coverAlt: "Rozwiązywanie typowych problemów z Wi-Fi"
 ---
 
-# Łączność bezprzewodowa: rozwiązywanie typowych problemów z Wi-Fi
+## Łączność bezprzewodowa: rozwiązywanie typowych problemów z Wi-Fi
 
 W dzisiejszym cyfrowym świecie łączność bezprzewodowa jest częścią codziennego życia. Wi-Fi łączy urządzenia z Internetem bez kabli. Jednak jak każda technologia, może sprawiać problemy. W tym artykule opisano typowe problemy z Wi-Fi i sposoby ich rozwiązania. Dowiesz się też, jak zabezpieczyć sieć Wi-Fi i poprawić jej wydajność.
 

@@ -11,7 +11,7 @@ cover: "/img/cover/the-evolution-of-cryptocurrency_-a-technical-perspective.webp
 coverAlt: "加密货币的发展：技术视角"
 ---
 
-# 加密货币的发展：技术视角
+## 加密货币的发展：技术视角
 
 自问世以来，加密货币改变了人们看待和使用数字资产的方式。本文介绍加密货币的技术层面，回顾其从诞生到未来的发展，并说明它面临的挑战。
 

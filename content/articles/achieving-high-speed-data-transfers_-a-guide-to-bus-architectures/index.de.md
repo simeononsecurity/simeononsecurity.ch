@@ -12,7 +12,7 @@ coverAlt: "Illustration vernetzter Geräte wie CPU und Speicher mit leuchtenden 
 coverCaption: ""
 ---
 
-# Schnelle Datenübertragungen: Leitfaden zu Busarchitekturen
+## Schnelle Datenübertragungen: Leitfaden zu Busarchitekturen
 
 Busarchitekturen sind wichtig für schnelle Datenübertragungen in modernen Computersystemen. Sie stellen einen Kommunikationspfad zwischen Komponenten bereit und ermöglichen einen effizienten Datenaustausch. Dieser Leitfaden erklärt die Definition und Vorteile von Bussen, gängige Typen, Techniken für schnelle Übertragungen, Optimierungsstrategien, neue Entwicklungen und damit verbundene Herausforderungen. Danach weißt du, wie du eine passende Busarchitektur auswählst.
 

@@ -11,7 +11,7 @@ cover: "/img/cover/the-evolution-of-cryptocurrency_-a-technical-perspective.webp
 coverAlt: "Die Entwicklung von Kryptowährungen: eine technische Perspektive"
 ---
 
-# Die Entwicklung von Kryptowährungen: eine technische Perspektive
+## Die Entwicklung von Kryptowährungen: eine technische Perspektive
 
 Seit ihrer Entstehung haben Kryptowährungen die Wahrnehmung und Nutzung digitaler Vermögenswerte verändert. Dieser Artikel erläutert ihre technischen Grundlagen, ihre Entwicklung und die Herausforderungen von den Anfängen bis zu möglichen künftigen Anwendungen.
 
