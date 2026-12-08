@@ -1,7 +1,7 @@
 ---
 title: "GitHub、Confluence、JiraのためのAIコラボレーションコース"
 date: 2026-10-01
-lastmod: 2026-10-10
+lastmod: 2026-12-08
 toc: true
 draft: false
 description: "情報源の権限、権限設定、公開、復旧、引き継ぎの演習を通じて、レビュー済みのAIコラボレーションワークフローを2つ構築します。"

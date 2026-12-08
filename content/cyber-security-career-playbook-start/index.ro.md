@@ -3,7 +3,7 @@ title: "Ghid de carieră în securitate cibernetică: roluri, instruire și cău
 draft: false
 toc: true
 date: 2023-06-01
-lastmod: 2026-10-10
+lastmod: 2026-12-08
 description: "Planifică o carieră în securitate cibernetică cu comparații de roluri, alegeri de instruire, proiecte sigure de practică, pași de căutare a unui loc de muncă și lecții de conducere a echipelor."
 genre: ["Dezvoltare profesională", "Educație în securitate cibernetică"]
 tags: ["carieră în securitate cibernetică", "rute de carieră în securitate", "instruire în securitate cibernetică", "certificări de securitate", "locuri de muncă în securitate cibernetică", "managementul securității"]

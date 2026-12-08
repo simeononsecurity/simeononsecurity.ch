@@ -1,7 +1,7 @@
 ---
 title: "実践AIワークフローコース：ChatGPTとコーディングエージェント"
 date: 2026-10-10
-lastmod: 2026-10-10
+lastmod: 2026-12-08
 toc: true
 draft: false
 description: "ChatGPT、Claude、コーディングエージェント、AGENTS.md、MCPツール、コンテキスト管理、委任、検証済みの結果を使って、信頼できるAIワークフローを構築します。"

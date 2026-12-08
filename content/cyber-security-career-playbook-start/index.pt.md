@@ -3,7 +3,7 @@ title: "Guia de Carreira em Cibersegurança: Funções, Treinamento e Busca de E
 draft: false
 toc: true
 date: 2023-06-01
-lastmod: 2026-10-10
+lastmod: 2026-12-08
 description: "Planeje uma carreira em cibersegurança com comparações de funções, escolhas de treinamento, projetos de prática seguros, etapas de busca de emprego e lições de liderança de equipe."
 genre: ["Desenvolvimento de Carreira", "Educação em Cibersegurança"]
 tags: ["carreira em cibersegurança", "trilhas de carreira em segurança", "treinamento em cibersegurança", "certificações de segurança", "empregos em cibersegurança", "gestão de segurança"]

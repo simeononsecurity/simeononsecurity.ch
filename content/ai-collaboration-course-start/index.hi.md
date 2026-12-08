@@ -1,7 +1,7 @@
 ---
 title: "GitHub, Confluence और Jira के लिए AI सहयोग कोर्स"
 date: 2026-10-01
-lastmod: 2026-10-10
+lastmod: 2026-12-08
 toc: true
 draft: false
 description: "स्रोत अधिकार, अनुमतियाँ, प्रकाशन, रिकवरी और हैंडऑफ़ अभ्यासों के साथ दो समीक्षित AI सहयोग वर्कफ़्लो बनाएं।"

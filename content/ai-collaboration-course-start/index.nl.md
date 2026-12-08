@@ -1,7 +1,7 @@
 ---
 title: "Cursus AI-samenwerking voor GitHub, Confluence en Jira"
 date: 2026-10-01
-lastmod: 2026-10-10
+lastmod: 2026-12-08
 toc: true
 draft: false
 description: "Bouw twee beoordeelde workflows voor AI-samenwerking met bronbevoegdheid, machtigingen, publicatie, herstel en oefeningen voor overdracht."

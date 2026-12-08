@@ -1,7 +1,7 @@
 ---
 title: "Cours pratique de workflows IA : ChatGPT et agents de codage"
 date: 2026-10-10
-lastmod: 2026-10-10
+lastmod: 2026-12-08
 toc: true
 draft: false
 description: "Construisez un workflow IA fiable avec ChatGPT, Claude, des agents de codage, AGENTS.md, des outils MCP, le contrôle du contexte, la délégation et des résultats vérifiés."

@@ -1,7 +1,7 @@
 ---
 title: "实用 AI 工作流课程：ChatGPT 与编码智能体"
 date: 2026-10-10
-lastmod: 2026-10-10
+lastmod: 2026-12-08
 toc: true
 draft: false
 description: "用 ChatGPT、Claude、编码智能体、AGENTS.md、MCP 工具、上下文控制、任务委派与可验证结果，建立可靠的 AI 工作流。"

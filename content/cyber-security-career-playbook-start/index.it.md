@@ -3,7 +3,7 @@ title: "Playbook per la carriera in cybersecurity: ruoli, formazione e ricerca d
 draft: false
 toc: true
 date: 2023-06-01
-lastmod: 2026-10-10
+lastmod: 2026-12-08
 description: "Pianifica una carriera nella cybersecurity con confronti tra ruoli, scelte di formazione, progetti pratici sicuri, passi per la ricerca di lavoro e lezioni sulla guida di un team."
 genre: ["Sviluppo professionale", "Formazione in cybersecurity"]
 tags: ["carriera in cybersecurity", "percorsi di carriera nella sicurezza", "formazione in cybersecurity", "certificazioni di sicurezza", "lavori in cybersecurity", "gestione della sicurezza"]

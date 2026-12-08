@@ -1,7 +1,7 @@
 ---
 title: "Corso pratico sui flussi di lavoro AI: ChatGPT e agenti di coding"
 date: 2026-10-10
-lastmod: 2026-10-10
+lastmod: 2026-12-08
 toc: true
 draft: false
 description: "Costruisci un flusso di lavoro AI affidabile con ChatGPT, Claude, agenti di coding, AGENTS.md, strumenti MCP, controllo del contesto, delega e risultati verificati."

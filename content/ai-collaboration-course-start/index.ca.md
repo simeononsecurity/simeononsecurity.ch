@@ -1,7 +1,7 @@
 ---
 title: "Curs de col·laboració amb IA per a GitHub, Confluence i Jira"
 date: 2026-10-01
-lastmod: 2026-10-10
+lastmod: 2026-12-08
 toc: true
 draft: false
 description: "Construeix dos fluxos de treball de col·laboració amb IA revisats, amb autoritat de les fonts, permisos, publicació, recuperació i exercicis de traspàs."

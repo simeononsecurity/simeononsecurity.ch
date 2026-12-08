@@ -3,7 +3,7 @@ title: "Playbook voor een carrière in cybersecurity: rollen, opleiding en solli
 draft: false
 toc: true
 date: 2023-06-01
-lastmod: 2026-10-10
+lastmod: 2026-12-08
 description: "Plan een carrière in cybersecurity met rolvergelijkingen, opleidingskeuzes, veilige oefenprojecten, stappen voor je sollicitatie en lessen in teamleiderschap."
 genre: ["Loopbaanontwikkeling", "Cybersecurity-onderwijs"]
 tags: ["carrière in cybersecurity", "carrièrepaden in security", "cybersecurity-opleiding", "securitycertificeringen", "banen in cybersecurity", "securitymanagement"]

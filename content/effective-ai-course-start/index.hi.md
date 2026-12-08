@@ -1,7 +1,7 @@
 ---
 title: "व्यावहारिक AI वर्कफ़्लो कोर्स: ChatGPT और कोडिंग एजेंट"
 date: 2026-10-10
-lastmod: 2026-10-10
+lastmod: 2026-12-08
 toc: true
 draft: false
 description: "ChatGPT, Claude, कोडिंग एजेंट, AGENTS.md, MCP टूल, कॉन्टेक्स्ट नियंत्रण, कार्य सौंपने और सत्यापित परिणामों के साथ भरोसेमंद AI वर्कफ़्लो बनाएं।"

@@ -1,7 +1,7 @@
 ---
 title: "Curs practic de flux de lucru cu AI: ChatGPT și agenți de codare"
 date: 2026-10-10
-lastmod: 2026-10-10
+lastmod: 2026-12-08
 toc: true
 draft: false
 description: "Construiește un flux de lucru AI de încredere cu ChatGPT, Claude, agenți de codare, AGENTS.md, instrumente MCP, controlul contextului, delegare și rezultate verificate."

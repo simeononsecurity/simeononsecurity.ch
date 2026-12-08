@@ -1,7 +1,7 @@
 ---
 title: "Curso práctico de flujo de trabajo con IA: ChatGPT y agentes de programación"
 date: 2026-10-10
-lastmod: 2026-10-10
+lastmod: 2026-12-08
 toc: true
 draft: false
 description: "Crea un flujo de trabajo de IA fiable con ChatGPT, Claude, agentes de programación, AGENTS.md, herramientas MCP, control del contexto, delegación y resultados verificados."

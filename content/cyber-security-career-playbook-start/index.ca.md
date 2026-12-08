@@ -3,7 +3,7 @@ title: "Guia de carrera en ciberseguretat: rols, formació i cerca de feina"
 draft: false
 toc: true
 date: 2023-06-01
-lastmod: 2026-10-10
+lastmod: 2026-12-08
 description: "Planifica una carrera en ciberseguretat amb comparacions de rols, opcions de formació, projectes de pràctica segurs, passos de cerca de feina i lliçons de lideratge d'equips."
 genre: ["Desenvolupament professional", "Educació en ciberseguretat"]
 tags: ["carrera en ciberseguretat", "itineraris professionals de seguretat", "formació en ciberseguretat", "certificacions de seguretat", "feines en ciberseguretat", "gestió de seguretat"]

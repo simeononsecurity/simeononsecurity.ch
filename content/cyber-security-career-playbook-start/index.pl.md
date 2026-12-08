@@ -3,7 +3,7 @@ title: "Przewodnik po karierze w cyberbezpieczeństwie: role, szkolenia i szukan
 draft: false
 toc: true
 date: 2023-06-01
-lastmod: 2026-10-10
+lastmod: 2026-12-08
 description: "Zaplanuj karierę w cyberbezpieczeństwie dzięki porównaniu ról, wyborowi szkoleń, bezpiecznym projektom ćwiczeniowym, krokom w szukaniu pracy i lekcjom o kierowaniu zespołem."
 genre: ["Rozwój kariery", "Edukacja w cyberbezpieczeństwie"]
 tags: ["kariera w cyberbezpieczeństwie", "ścieżki kariery w bezpieczeństwie", "szkolenia z cyberbezpieczeństwa", "certyfikaty bezpieczeństwa", "praca w cyberbezpieczeństwie", "zarządzanie bezpieczeństwem"]

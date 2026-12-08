@@ -3,7 +3,7 @@ title: "Guía profesional de ciberseguridad: roles, formación y búsqueda de em
 draft: false
 toc: true
 date: 2023-06-01
-lastmod: 2026-10-10
+lastmod: 2026-12-08
 description: "Planifica una carrera en ciberseguridad con comparaciones de roles, opciones de formación, proyectos de práctica seguros, pasos para buscar empleo y lecciones de liderazgo de equipos."
 genre: ["Desarrollo profesional", "Educación en ciberseguridad"]
 tags: ["carrera en ciberseguridad", "rutas profesionales en seguridad", "formación en ciberseguridad", "certificaciones de seguridad", "empleos en ciberseguridad", "gestión de seguridad"]

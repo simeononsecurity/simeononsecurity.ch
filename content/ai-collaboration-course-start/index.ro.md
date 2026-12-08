@@ -1,7 +1,7 @@
 ---
 title: "Curs de colaborare cu AI pentru GitHub, Confluence și Jira"
 date: 2026-10-01
-lastmod: 2026-10-10
+lastmod: 2026-12-08
 toc: true
 draft: false
 description: "Construiește două fluxuri de lucru revizuite de colaborare cu AI, cu autoritatea surselor, permisiuni, publicare, recuperare și exerciții de predare."

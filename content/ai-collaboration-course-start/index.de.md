@@ -1,7 +1,7 @@
 ---
 title: "Kurs zur KI-Zusammenarbeit für GitHub, Confluence und Jira"
 date: 2026-10-01
-lastmod: 2026-10-10
+lastmod: 2026-12-08
 toc: true
 draft: false
 description: "Baue zwei geprüfte Workflows für KI-Zusammenarbeit mit Zuständigkeit für Quellen, Berechtigungen, Veröffentlichung, Wiederherstellung und Übergabeübungen."

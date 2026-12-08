@@ -1,7 +1,7 @@
 ---
 title: "Praktyczny kurs pracy z AI: ChatGPT i agenty kodujące"
 date: 2026-10-10
-lastmod: 2026-10-10
+lastmod: 2026-12-08
 toc: true
 draft: false
 description: "Zbuduj niezawodny przepływ pracy z AI przy użyciu ChatGPT, Claude, agentów kodujących, AGENTS.md, narzędzi MCP, kontroli kontekstu, delegowania i weryfikowanych wyników."

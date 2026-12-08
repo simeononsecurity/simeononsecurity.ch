@@ -1,7 +1,7 @@
 ---
 title: "面向 GitHub、Confluence 与 Jira 的 AI 协作课程"
 date: 2026-10-01
-lastmod: 2026-10-10
+lastmod: 2026-12-08
 toc: true
 draft: false
 description: "通过来源归属、权限、发布、恢复与交接练习，构建两套经过审阅的 AI 协作工作流程。"

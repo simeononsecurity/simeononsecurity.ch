@@ -1,7 +1,7 @@
 ---
 title: "Praktische AI-workflowcursus: ChatGPT en codingagents"
 date: 2026-10-10
-lastmod: 2026-10-10
+lastmod: 2026-12-08
 toc: true
 draft: false
 description: "Bouw een betrouwbare AI-workflow met ChatGPT, Claude, codingagents, AGENTS.md, MCP-tools, contextbeheersing, delegatie en gecontroleerde resultaten."

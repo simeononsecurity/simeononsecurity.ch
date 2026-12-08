@@ -1,7 +1,7 @@
 ---
 title: "ਪ੍ਰੈਕਟੀਕਲ AI ਵਰਕਫਲੋ ਕੋਰਸ: ChatGPT ਅਤੇ ਕੋਡਿੰਗ ਏਜੰਟ"
 date: 2026-10-10
-lastmod: 2026-10-10
+lastmod: 2026-12-08
 toc: true
 draft: false
 description: "ChatGPT, Claude, ਕੋਡਿੰਗ ਏਜੰਟ, AGENTS.md, MCP ਟੂਲ, ਕਾਂਟੈਕਸਟ ਨਿਯੰਤਰਣ, ਕੰਮ ਸੌਂਪਣ ਅਤੇ ਤਸਦੀਕਸ਼ੁਦਾ ਨਤੀਜਿਆਂ ਨਾਲ ਇੱਕ ਭਰੋਸੇਯੋਗ AI ਵਰਕਫਲੋ ਬਣਾਓ।"

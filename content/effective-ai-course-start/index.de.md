@@ -1,7 +1,7 @@
 ---
 title: "Praktischer KI-Workflow-Kurs: ChatGPT und Coding-Agents"
 date: 2026-10-10
-lastmod: 2026-10-10
+lastmod: 2026-12-08
 toc: true
 draft: false
 description: "Baue einen verlässlichen KI-Workflow mit ChatGPT, Claude, Coding-Agents, AGENTS.md, MCP-Werkzeugen, Kontextkontrolle, Delegation und geprüften Ergebnissen."

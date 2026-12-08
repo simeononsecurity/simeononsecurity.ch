@@ -1,7 +1,7 @@
 ---
 title: "Curso Prático de Fluxo de Trabalho com IA: ChatGPT e Agentes de Codificação"
 date: 2026-10-10
-lastmod: 2026-10-10
+lastmod: 2026-12-08
 toc: true
 draft: false
 description: "Construa um fluxo de trabalho de IA confiável com ChatGPT, Claude, agentes de codificação, AGENTS.md, ferramentas MCP, controle de contexto, delegação e resultados verificados."

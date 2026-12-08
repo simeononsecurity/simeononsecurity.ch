@@ -1,7 +1,7 @@
 ---
 title: "Curs pràctic de fluxos de treball amb IA: ChatGPT i agents de codi"
 date: 2026-10-10
-lastmod: 2026-10-10
+lastmod: 2026-12-08
 toc: true
 draft: false
 description: "Construeix un flux de treball d'IA fiable amb ChatGPT, Claude, agents de codi, AGENTS.md, eines MCP, control del context, delegació i resultats verificats."

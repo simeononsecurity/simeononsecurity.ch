@@ -3,7 +3,7 @@ title: "Playbook für eine Cybersicherheitskarriere: Rollen, Ausbildung und Jobs
 draft: false
 toc: true
 date: 2023-06-01
-lastmod: 2026-10-10
+lastmod: 2026-12-08
 description: "Plane deine Cybersicherheitskarriere mit Rollenvergleichen, Ausbildungsentscheidungen, sicheren Übungsprojekten, Schritten zur Jobsuche und Lektionen zur Teamführung."
 genre: ["Karriereentwicklung", "Cybersicherheitsausbildung"]
 tags: ["Cybersicherheitskarriere", "Sicherheitskarrierepfade", "Cybersicherheitsausbildung", "Sicherheitszertifizierungen", "Cybersicherheitsjobs", "Sicherheitsmanagement"]
