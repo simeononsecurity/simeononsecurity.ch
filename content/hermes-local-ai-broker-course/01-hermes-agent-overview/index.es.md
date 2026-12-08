@@ -1,19 +1,19 @@
 ---
-title: "Lección 1: Hermes Agent para seguridad y automatización: perfiles, skills y bots explicados"
+title: "Lección 1: Hermes Agent para seguridad y automatización: perfiles, habilidades y bots explicados"
 date: 2026-10-21
 lastmod: 2026-12-08
 toc: true
 draft: false
-description: "Entiende Hermes Agent y sus partes, perfiles, skills, memoria, bots, la pasarela y el tablero kanban, y aprende cuándo el modelo persistente supera a un agente de programación CLI por proyecto."
+description: "Entiende Hermes Agent y sus partes, perfiles, habilidades, memoria, bots, la pasarela y el tablero kanban, y aprende cuándo el modelo persistente supera a un agente de programación CLI por proyecto."
 genre: ["Inteligencia artificial", "Automatización", "Autohospedado", "Seguridad de IA"]
-tags: ["hermes agent", "perfiles de hermes", "bots de hermes", "modo bot", "orquestación de agentes de ia", "multiagente", "despachador kanban", "skills de agentes", "revelación progresiva", "memoria persistente", "agentes de ia locales", "endpoint compatible con openai", "ollama", "vllm", "llama.cpp", "tailscale", "borde privado", "broker de ia", "agente de programación cli", "automatización de seguridad", "perfiles de agentes", "pasarela de agentes", "agentes programados", "agentes cron", "delegar tareas", "subagentes", "ia autohospedada", "agentskills.io", "model context protocol", "ia para laboratorio casero"]
+tags: ["hermes agent", "perfiles de hermes", "bots de hermes", "modo bot", "orquestación de agentes de ia", "multiagente", "despachador kanban", "habilidades de agentes", "revelación progresiva", "memoria persistente", "agentes de ia locales", "endpoint compatible con openai", "ollama", "vllm", "llama.cpp", "tailscale", "borde privado", "broker de ia", "agente de programación cli", "automatización de seguridad", "perfiles de agentes", "pasarela de agentes", "agentes programados", "agentes cron", "delegar tareas", "subagentes", "ia autohospedada", "agentskills.io", "model context protocol", "ia para laboratorio casero"]
 cover: "/img/cover/hermes-agent-overview-security-automation.webp"
 coverAlt: "Ilustración de varios perfiles de agentes etiquetados, vinculados a un tablero de coordinación compartido y a un endpoint de modelo local sobre un fondo oscuro"
 coverCaption: ""
 ---
 [Volver al curso de Hermes Agent e IA local](/hermes-local-ai-broker-course-start/)
 
-**Hermes Agent es una plataforma de agentes persistente, no una única ventana de chat.** Da a cada asistente su propio directorio de inicio con configuración, memoria, skills, credenciales y trabajo programado separados. Una sola instalación ejecuta varios agentes con nombre a la vez y los coordina mediante un tablero compartido.
+**Hermes Agent es una plataforma de agentes persistente, no una única ventana de chat.** Da a cada asistente su propio directorio de inicio con configuración, memoria, habilidades, credenciales y trabajo programado separados. Una sola instalación ejecuta varios agentes con nombre a la vez y los coordina mediante un tablero compartido.
 
 **Un agente de programación CLI por proyecto vive dentro de un repositorio para una sesión.** Hermes conserva el estado entre sesiones y entre proyectos, entrega mensajes en plataformas de chat y ejecuta trabajos programados por su cuenta. Esta página define las partes, relaciona los términos y muestra cuándo el modelo persistente justifica su configuración adicional. Las afirmaciones aquí provienen de la documentación de Hermes revisada el **21 de octubre de 2026**.
 
@@ -21,8 +21,8 @@ coverCaption: ""
 
 ## Puntos clave
 
-- **Un perfil es un hogar de agente separado**, con su propia configuración, claves, memoria, skills, trabajos cron y base de datos.
-- **Las skills se cargan bajo demanda**, así que el conocimiento procedimental entra en el prompt solo cuando el trabajo lo necesita.
+- **Un perfil es un hogar de agente separado**, con su propia configuración, claves, memoria, habilidades, trabajos cron y base de datos.
+- **Las habilidades se cargan bajo demanda**, así que el conocimiento procedimental entra en el prompt solo cuando el trabajo lo necesita.
 - **La memoria se mantiene pequeña y siempre presente**, mientras que la búsqueda de sesiones se encarga del recuerdo ilimitado.
 - **La pasarela aloja un único despachador**, que enruta las tarjetas del tablero al perfil indicado en cada tarjeta.
 - **Elige Hermes en lugar de un agente CLI por proyecto** cuando el trabajo abarca sesiones, proyectos, horarios o varios agentes coordinados.
@@ -39,13 +39,13 @@ coverCaption: ""
 
 **Hermes Agent** es el producto. **El agente** es el asistente en ejecución que te responde. **Un perfil** es el hogar persistente que el agente lee y escribe. Mantener separados estos tres términos elimina la mayor parte de la confusión en torno a las configuraciones multiagente.
 
-Un perfil es un directorio de inicio de Hermes separado bajo **`~/.hermes/profiles/<name>/`**. Cada uno contiene su propio **`config.yaml`**, **`.env`**, **`SOUL.md`**, memorias, sesiones, skills, trabajos cron y base de datos de estado. Hermes trata un directorio como perfil solo cuando incluye un archivo de identidad como `config.yaml`, `.env`, `SOUL.md`, `profile.yaml`, `auth.json` o `state.db`. Una carpeta vacía dejada por el registro se ignora.
+Un perfil es un directorio de inicio de Hermes separado bajo **`~/.hermes/profiles/<name>/`**. Cada uno contiene su propio **`config.yaml`**, **`.env`**, **`SOUL.md`**, memorias, sesiones, habilidades, trabajos cron y base de datos de estado. Hermes trata un directorio como perfil solo cuando incluye un archivo de identidad como `config.yaml`, `.env`, `SOUL.md`, `profile.yaml`, `auth.json` o `state.db`. Una carpeta vacía dejada por el registro se ignora.
 
 Las palabras que rodean a los perfiles tienen significados precisos. Usa la tabla siguiente como glosario para el resto de la página.
 
 | Término | Significado |
 |---|---|
-| **perfil** | Un hogar persistente de Hermes con su propia configuración, claves, memoria, sesiones, skills, cron y estado |
+| **perfil** | Un hogar persistente de Hermes con su propia configuración, claves, memoria, sesiones, habilidades, cron y estado |
 | **agente** | El asistente en vivo que usa un perfil. El nombre del producto es Hermes Agent |
 | **Bot** | Un perfil que aparece en la lista del modo Bot con un avatar y un chat fijado |
 | **bot de mensajería** | Una cuenta de Telegram, Discord o Slack conectada a la pasarela mediante su token de bot |
@@ -69,9 +69,9 @@ researcher chat
 
 **Por qué le importa a un lector de seguridad o automatización:** los perfiles separados dan credenciales separadas y rastros de auditoría separados. Un agente de investigación con claves de solo lectura y un agente de despliegue con claves de escritura nunca comparten un `.env`, así que un error en uno no llega al otro.
 
-## Skills: conocimiento bajo demanda
+## Habilidades: conocimiento bajo demanda
 
-**Las skills son documentos de conocimiento bajo demanda que se cargan con revelación progresiva.** El agente primero enumera las skills, abre una cuando una tarea coincide y lee un archivo vinculado solo cuando necesita el detalle. El contenido completo entra en el prompt solo en el último paso, lo que mantiene bajo el uso de tokens.
+**Las habilidades son documentos de conocimiento bajo demanda que se cargan con revelación progresiva.** El agente primero las enumera, abre una cuando una tarea coincide y lee un archivo vinculado solo cuando necesita el detalle. El contenido completo entra en el prompt solo en el último paso, lo que mantiene bajo el uso de tokens.
 
 El patrón de carga tiene tres niveles:
 
@@ -79,26 +79,26 @@ El patrón de carga tiene tres niveles:
 - **`skill_view(name)`** carga el cuerpo completo del `SKILL.md` de una skill cuando el trabajo lo requiere.
 - **`skill_view(name, path)`** abre una referencia, plantilla o script vinculado dentro de la skill.
 
-Las skills viven en **`~/.hermes/skills/`**, la fuente de verdad. Las skills incluidas se siembran en la instalación y en cada `hermes update`. Las skills instaladas desde el hub y las creadas por agentes llegan al mismo lugar, y un perfil puede excluirlas con un marcador `.no-bundled-skills`. El formato sigue el [estándar abierto agentskills.io](https://hermes-agent.nousresearch.com/docs/user-guide/features/skills), así que una skill escrita para un host se lee en otro.
+Las habilidades viven en **`~/.hermes/skills/`**, la fuente de verdad. Las habilidades incluidas se siembran en la instalación y en cada `hermes update`. Las habilidades instaladas desde el hub y las creadas por agentes llegan al mismo lugar, y un perfil puede excluirlas con un marcador `.no-bundled-skills`. El formato sigue el [estándar abierto agentskills.io](https://hermes-agent.nousresearch.com/docs/user-guide/features/skills), así que una habilidad escrita para un host se lee en otro.
 
-> **Punto clave:** las skills escalan el conocimiento sin inflar cada prompt. El agente paga el costo en tokens de un procedimiento solo cuando ejecuta el procedimiento.
+> **Punto clave:** las habilidades escalan el conocimiento sin inflar cada prompt. El agente paga el costo en tokens de un procedimiento solo cuando ejecuta el procedimiento.
 
-## Memoria frente a skills
+## Memoria frente a habilidades
 
-**La memoria es un almacén de hechos pequeño y siempre presente. Las skills son procedimientos bajo demanda.** Mezclar ambos es un error común, así que la separación de abajo importa. La memoria viaja en el prompt de sistema en cada turno, así que se mantiene diminuta. Las skills se cargan solo cuando son relevantes, así que contienen el material largo.
+**La memoria es un almacén de hechos pequeño y siempre presente. Las habilidades son procedimientos bajo demanda.** Mezclar ambos es un error común, así que la separación de abajo importa. La memoria viaja en el prompt de sistema en cada turno, así que se mantiene diminuta. Las habilidades se cargan solo cuando son relevantes, así que contienen el material largo.
 
 | Almacén | Qué contiene | Tamaño y carga |
 |---|---|---|
 | **`MEMORY.md`** | Hechos del entorno, convenciones, lecciones | 2200 caracteres (~800 tokens), siempre en el prompt |
 | **`USER.md`** | Identidad y preferencias del usuario | 1375 caracteres (~500 tokens), siempre en el prompt |
-| **skills** | Conocimiento procedimental | Cargadas bajo demanda, sin costo de prompt hasta que se abren |
+| **habilidades** | Conocimiento procedimental | Cargadas bajo demanda, sin costo de prompt hasta que se abren |
 | **búsqueda de sesiones** | Recuerdo tipo "¿hablamos de X?" | Ilimitada, búsqueda de texto completo en sesiones pasadas |
 
 Ambos archivos de memoria están en **`~/.hermes/memories/`** y se inyectan como una instantánea congelada al iniciar la sesión. **La memoria no se compacta automáticamente.** Una escritura que supera el límite de caracteres devuelve un error en lugar de descartar entradas en silencio, así que el agente consolida o elimina entradas en el mismo turno y reintenta. La búsqueda de sesiones, respaldada por una búsqueda de texto completo sobre la base de datos de estado, es la herramienta separada para el recuerdo sin límites. La [documentación de memoria persistente](https://hermes-agent.nousresearch.com/docs/user-guide/features/memory) describe ambos comportamientos.
 
 ## Bots y bots de mensajería
 
-**Un Bot es un perfil, sin ninguna primitiva nueva que aprender.** El modo Bot es una interfaz de escritorio sobre el perfil, así que un Bot tiene su propio rol, modelo, memoria, skills y avatar, todos almacenados en `~/.hermes/profiles/<name>/`. La CLI alcanza al mismo agente con `hermes -p <bot> chat`, y las rutinas de un Bot aparecen en `hermes cron list`.
+**Un Bot es un perfil, sin ninguna primitiva nueva que aprender.** El modo Bot es una interfaz de escritorio sobre el perfil, así que un Bot tiene su propio rol, modelo, memoria, habilidades y avatar, todos almacenados en `~/.hermes/profiles/<name>/`. La CLI alcanza al mismo agente con `hermes -p <bot> chat`, y las rutinas de un Bot aparecen en `hermes cron list`.
 
 La palabra "bot" tiene dos significados, así que mantenlos separados:
 
@@ -144,7 +144,7 @@ Los trabajadores dirigen el tablero mediante un **conjunto de herramientas `kanb
 | Carga de trabajo | Mejor opción | Por qué |
 |---|---|---|
 | **Ediciones puntuales en un solo repositorio** | Agente CLI por proyecto | Limitado a la sesión, sin infraestructura permanente |
-| **Trabajo retomado entre sesiones** | Perfil de Hermes | La memoria y las skills persisten en el hogar del perfil |
+| **Trabajo retomado entre sesiones** | Perfil de Hermes | La memoria y las habilidades persisten en el hogar del perfil |
 | **Varios agentes en una tarea compartida** | Tablero kanban de Hermes | Tarjetas duraderas, padres y despacho con un solo propietario |
 | **Trabajos programados o recurrentes** | Cron y rutinas de Hermes | Los trabajos se ejecutan bajo la pasarela sin una persona presente |
 | **Entrega en plataformas de chat** | Bot de mensajería de Hermes | La pasarela enruta Telegram, Discord o Slack |

@@ -41,7 +41,7 @@ Bevor wir beginnen, prüfe, ob du alle nötigen Hardwarekomponenten für deinen 
 - [**HP t740 Thin Client**](https://amzn.to/3Td6xJE) mit einem AMD Ryzen R1505G Prozessor
 - [**Netzwerkkarten (NICs)**](https://amzn.to/48tAHhi) mit 10-Gigabit-Ethernet-Unterstützung
   - Optional nimmst du die 10-Gbit-Karte später und startest mit einer günstigeren [1-GbE](https://amzn.to/48siP6u)- oder [2,5-GbE](https://amzn.to/46jbRPu)-Karte.
-- Ausreichend **RAM** 
+- Ausreichend **RAM**
   - Mindestens 8 GB, aber [16 GB](https://amzn.to/3PwZTea) sind ratsam, wenn du viel DNS-Filterung oder Paketprüfung machen willst
 - [**Ausreichend Speicher**](https://amzn.to/3Px0kFk)
   - Wir empfehlen mindestens 256 GB Speicher.
@@ -69,7 +69,7 @@ Für 10-Gigabit-Ethernet musst du 10-Gbit-NICs in deinen HP t740 einbauen. Prüf
 
 2. Erstelle mit Werkzeugen wie **Rufus** (Windows) oder **dd** (Linux) ein bootfähiges USB-Laufwerk mit dem pfSense-Installer.
 
-3. Stecke das USB-Laufwerk in den HP t740 und folge den Anweisungen aus unserer Anleitung zum [Installieren von pfSense auf dem HP t740](https://simeononsecurity.com/guides/installing-pfsense-on-hp-t740-thin-client/) . 
+3. Stecke das USB-Laufwerk in den HP t740 und folge den Anweisungen aus unserer Anleitung zum [Installieren von pfSense auf dem HP t740](https://simeononsecurity.com/guides/installing-pfsense-on-hp-t740-thin-client/) .
    1. Die Installation unterscheidet sich etwas von der Standardinstallation. **Bitte lies die Anleitung**.
 
 ### **pfSense konfigurieren**

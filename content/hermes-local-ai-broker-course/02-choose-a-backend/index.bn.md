@@ -6,7 +6,7 @@ toc: true
 draft: false
 description: "OpenAI-সামঞ্জস্যপূর্ণ ব্রোকারের পেছনে ইনফারেন্স ব্যাকএন্ড হিসেবে Ollama, vLLM, llama.cpp ও Strata তুলনা করুন। লোড জীবনচক্র, হেলথ চেক, মাল্টি-GPU এবং ২০২৬ সালের জন্য একটি সিদ্ধান্ত টেবিল।"
 genre: ["স্থানীয় AI", "স্ব-হোস্টেড AI", "ডেভেলপার টুল", "AI অবকাঠামো"]
-tags: ["ollama বনাম vllm", "llama.cpp বনাম ollama", "vllm বনাম llama.cpp", "strata ইনফারেন্স ইঞ্জিন", "স্থানীয় ইনফারেন্স ব্যাকএন্ড", "OpenAI-সামঞ্জস্যপূর্ণ ব্যাকএন্ড", "AI ব্রোকার ব্যাকএন্ড", "স্ব-হোস্টেড LLM", "স্থানীয় LLM রানটাইম", "মডেল লোড জীবনচক্র", "keep_alive ollama", "tensor parallel vllm", "tensor split llama.cpp", "n-gpu-layers", "gguf কোয়ান্টাইজেশন", "awq gptq fp8", "kv ক্যাশে কোয়ান্টাইজেশন", "llama-server হেলথ", "লোড না করা হেলথ চেক", "api ps ollama", "ব্যাকএন্ড-নিরপেক্ষ ব্রোকার", "স্টিকি রাউটিং", "নিষ্ক্রিয় সময়সীমায় আনলোড", "মাল্টি GPU ইনফারেন্স", "মিক্সচার অব এক্সপার্টস অফলোড", "qwen3.8", "16gb vram", "স্থানীয় কোডিং এজেন্ট", "hermes agent", "ব্রোকারাইজড এজেন্টিক ওয়ার্কফ্লো"]
+tags: ["ollama বনাম vllm", "llama.cpp বনাম ollama", "vllm বনাম llama.cpp", "strata ইনফারেন্স ইঞ্জিন", "স্থানীয় ইনফারেন্স ব্যাকএন্ড", "OpenAI-সামঞ্জস্যপূর্ণ ব্যাকএন্ড", "AI ব্রোকার ব্যাকএন্ড", "স্ব-হোস্টেড LLM", "স্থানীয় LLM রানটাইম", "মডেল লোড জীবনচক্র", "keep_alive ollama", "টেনসর প্যারালাল vllm", "টেনসর স্প্লিট llama.cpp", "n-gpu-layers", "gguf কোয়ান্টাইজেশন", "awq gptq fp8", "kv ক্যাশে কোয়ান্টাইজেশন", "llama-server হেলথ", "লোড না করা হেলথ চেক", "api ps ollama", "ব্যাকএন্ড-নিরপেক্ষ ব্রোকার", "স্টিকি রাউটিং", "নিষ্ক্রিয় সময়সীমায় আনলোড", "মাল্টি GPU ইনফারেন্স", "মিক্সচার অব এক্সপার্টস অফলোড", "qwen3.8", "16gb vram", "স্থানীয় কোডিং এজেন্ট", "hermes agent", "ব্রোকারাইজড এজেন্টিক ওয়ার্কফ্লো"]
 cover: "/img/cover/ollama-vllm-llamacpp-strata-backend-comparison-2026.webp"
 coverAlt: "গাঢ় পটভূমিতে একটি OpenAI-সামঞ্জস্যপূর্ণ ব্রোকারে খাদ্য জোগানো চারটি স্থানীয় ইনফারেন্স ব্যাকএন্ড তুলনা করা একটি চিত্র।"
 coverCaption: ""
@@ -100,8 +100,8 @@ curl http://<backend-host>:<port>/health
 llama.cpp `/health`-এর নথিভুক্ত আচরণ, ২০ অক্টোবর, ২০২৬-এ যাচাই করা সার্ভার README থেকে, ধরা আউটপুট নয়:
 
 ```text
-Loading:  HTTP 503, body reports "Loading model"
-Ready:    HTTP 200, body reports {"status":"ok"}
+লোড হচ্ছে:  HTTP 503, বডি জানায় "Loading model"
+প্রস্তুত:    HTTP 200, বডি জানায় {"status":"ok"}
 ```
 
 ## মাল্টি-GPU নিয়ন্ত্রণ

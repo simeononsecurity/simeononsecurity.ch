@@ -37,7 +37,7 @@ Bevor du mit dem Mining beginnst, gibt es einige Voraussetzungen:
 
 2. **CPU-Kompatibilität**: **Stelle sicher, dass deine CPU AES-Anweisungen unterstützt**, und prüfe ihre Architektur. Du brauchst **ARMv8 oder neuer** für erfolgreiches Mining.
 
-3. Vorzugsweise **ein Android-Gerät mit Li-Po-Akku**: Diese Akkus haben den Vorteil, dass sie mit der Zeit nicht aufquellen. Das **verlängert die Lebensdauer des Geräts beim Mining erheblich**. Zusätzlich **senkt es die Brandgefahr deutlich**. 
+3. Vorzugsweise **ein Android-Gerät mit Li-Po-Akku**: Diese Akkus haben den Vorteil, dass sie mit der Zeit nicht aufquellen. Das **verlängert die Lebensdauer des Geräts beim Mining erheblich**. Zusätzlich **senkt es die Brandgefahr deutlich**.
 
 ### Grundvoraussetzungen für das Mining von Verus auf Android
 
@@ -47,7 +47,7 @@ Bevor du mit dem Mining beginnst, gibt es einige Voraussetzungen:
 
 Diese Voraussetzungen gelten nur, wenn du die erweiterte Konfiguration unten wählst. Das erfordert etwas Erfahrung mit der Linux-Kommandozeile. Es ist nur für fortgeschrittene Nutzer gedacht.
 
-1. Installiere die [UserLAnd-Anwendung](https://play.google.com/store/apps/details?id=tech.ula&hl=en_US&gl=US). 
+1. Installiere die [UserLAnd-Anwendung](https://play.google.com/store/apps/details?id=tech.ula&hl=en_US&gl=US).
 2. (Optional) Installiere [TeamViewer Host](https://play.google.com/store/apps/details?id=com.teamviewer.host.market&hl=en_US&gl=US) oder [DroidVNC](https://play.google.com/store/apps/details?id=net.christianbeier.droidvnc_ng&hl=en_US&gl=US), um den Fernzugriff auf dein Gerät zu behalten.
 
 ______
@@ -113,7 +113,7 @@ ______
 
 - **Nutze eine niedrigere Thread-Anzahl**: **Mining ist CPU-intensiv und erzeugt Wärme**. Um dein Gerät nicht zu beschädigen, **wähle eine niedrigere Anzahl an Threads**. Ohne aktive Kühlung **solltest du nicht mehr als 2 weniger als deine maximalen Kerne wählen**. Überwache die Temperatur deines Geräts während des Minings.
 
-- **Auswirkung auf den Akku**: Denk daran, dass **Mining die Lebensdauer deines Akkus erheblich beeinflussen kann**. Berücksichtige das, wenn du dich für Mining auf deinem Smartphone entscheidest. Aus Sicherheitsgründen **kann das sogar bedeuten, den Akku aus dem Gerät zu entfernen** und **das Gerät ausschließlich über USB-Strom zu betreiben**. 
+- **Auswirkung auf den Akku**: Denk daran, dass **Mining die Lebensdauer deines Akkus erheblich beeinflussen kann**. Berücksichtige das, wenn du dich für Mining auf deinem Smartphone entscheidest. Aus Sicherheitsgründen **kann das sogar bedeuten, den Akku aus dem Gerät zu entfernen** und **das Gerät ausschließlich über USB-Strom zu betreiben**.
 
 
 
@@ -167,7 +167,7 @@ Diese Schritte führen dich durch das Mining von VerusCoin auf deinem Android-Ge
             `txt83` -> thunderxt83
             `tx2t99` -> thunderx2t99
 
-2. Im Mining-Menü siehst du ein vorkonfiguriertes Mining-Profil. Öffne es und füge deine Wallet-Adresse aus der zuvor heruntergeladenen **VerusCoin-Wallet** ein. 
+2. Im Mining-Menü siehst du ein vorkonfiguriertes Mining-Profil. Öffne es und füge deine Wallet-Adresse aus der zuvor heruntergeladenen **VerusCoin-Wallet** ein.
    {{< figure src="verusminersettings.webp" alt="Ein Screenshot der Mining-Einstellungen der Verus Miner-Anwendung." >}}
    1. Denk daran, nicht mehr als 2 weniger als die maximale Kernanzahl deines Geräts zu wählen, es sei denn, du schürfst auf einem dedizierten Gerät mit aktiver Kühlung. Selbst mit aktiver Kühlung solltest du einen Kern frei lassen.
    2. Wähle deinen Pool sorgfältig, **der Standardpool hat eine hohe Gebühr von 5 %**. Du findest die [besten Verus-Pools](https://miningpoolstats.stream/veruscoin). Zum Zeitpunkt des Schreibens ist das **luckpool.net**

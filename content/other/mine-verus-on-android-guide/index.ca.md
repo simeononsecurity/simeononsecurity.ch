@@ -111,7 +111,7 @@ ______
 
 ## Bones pràctiques per minar Verus a Android
 
-- **Feu servir menys fils d'execució**: **la mineria consumeix molta CPU i genera calor**. Per evitar danyar el dispositiu, **triau un nombre més baix de fils**. Sense refrigeració activa, **no hauríeu de triar més de 2 fils menys que el nombre màxim de nuclis**. Monitoritzeu la temperatura del dispositiu mentre minau.
+- **Feu servir menys fils d'execució**: **la mineria consumeix molta CPU i genera calor**. Per evitar danyar el dispositiu, **trieu un nombre més baix de fils**. Sense refrigeració activa, **no hauríeu de triar més de 2 fils menys que el nombre màxim de nuclis**. Monitoritzeu la temperatura del dispositiu mentre mineu.
 
 - **Impacte en la bateria**: tingueu en compte que **la mineria pot afectar significativament la vida de la bateria**. Considereu-ho quan decidiu minar amb el mòbil. Per motius de seguretat, això **fins i tot pot implicar treure la bateria del dispositiu** i **fer servir exclusivament l'alimentació USB** per alimentar-lo.
 

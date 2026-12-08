@@ -93,7 +93,7 @@ ______
 
 لتحقيق أقصى أداء لراوترك، فكر في التحسينات التالية:
 
-- [فعّل تفريغ الأجهزة (hardware offloading)](https://docs.netgate.com/pfsense/en/latest/hardware/tune.html) لبطاقات الشبكة المدعومة لتقليل استخدام المعالج.
+- [فعّل تفريغ الأجهزة](https://docs.netgate.com/pfsense/en/latest/hardware/tune.html) لبطاقات الشبكة المدعومة لتقليل استخدام المعالج.
 - اضبط قواعد جدار الحماية وإعدادات NAT لمعالجة الحزم بكفاءة.
 - [حدّث pfSense بانتظام للاستفادة من إصلاحات الأمان وتحسينات الأداء.](https://docs.netgate.com/pfsense/en/latest/install/upgrade-guide.html)
 

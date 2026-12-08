@@ -13,7 +13,7 @@ coverCaption: ""
 ---
 [Torneu al curs Hermes Agent i IA local](/hermes-local-ai-broker-course-start/)
 
-**Hermes Agent és una plataforma d'agents persistent, no una sola finestra de xat.** Dona a cada assistent el seu propi directori d'inici amb configuració, memòria, skills, credencials i treball programat separats. Una sola instal·lació executa diversos agents amb nom alhora i els coordina mitjançant un tauler compartit.
+**Hermes Agent és una plataforma d'agents persistent, no una sola finestra de xat.** Doneu a cada assistent el seu propi directori d'inici amb configuració, memòria, skills, credencials i treball programat separats. Una sola instal·lació executa diversos agents amb nom alhora i els coordina mitjançant un tauler compartit.
 
 **Un agent de codi CLI per projecte viu dins d'un repositori durant una sessió.** Hermes manté l'estat entre sessions i entre projectes, lliura missatges a plataformes de xat i executa tasques programades pel seu compte. Aquesta pàgina defineix les parts, mapeja els termes i mostra quan el model persistent justifica la configuració addicional. Les afirmacions provenen de la documentació de Hermes revisada el **21 d'octubre de 2026**.
 
@@ -79,7 +79,7 @@ El patró de càrrega té tres nivells:
 - **`skill_view(name)`** carrega el cos complet d'un `SKILL.md` d'una skill quan el treball ho requereix.
 - **`skill_view(name, path)`** obre una referència, plantilla o script enllaçat dins de la skill.
 
-Les skills viuen a **`~/.hermes/skills/`**, la font de veritat. Les skills incloses es sembren en la instal·lació i a cada `hermes update`. Les skills instal·lades des del hub i les creades per agents arriben al mateix lloc, i un perfil se'n desactiva amb un marcador `.no-bundled-skills`. El format segueix l'[estàndard obert agentskills.io](https://hermes-agent.nousresearch.com/docs/user-guide/features/skills), així que una skill escrita per a un amfitrió es llegeix en un altre.
+Les skills viuen a **`~/.hermes/skills/`**, la font de veritat. Les skills incloses es sembren en la instal·lació i a cada `hermes update`. Les skills instal·lades des del hub i les creades per agents arriben al mateix lloc, i un perfil les pot desactivar amb un marcador `.no-bundled-skills`. El format segueix l'[estàndard obert agentskills.io](https://hermes-agent.nousresearch.com/docs/user-guide/features/skills), així que una skill escrita per a un amfitrió es llegeix en un altre.
 
 > **Punt clau:** les skills escalen el coneixement sense inflar cada prompt. L'agent paga el cost en tokens d'un procediment només quan executa el procediment.
 
@@ -105,7 +105,7 @@ La paraula "bot" té dos significats, així que manteniu-los separats:
 - Un **Bot** és un perfil mostrat al llistat del mode bot. Construïu un especialista una vegada i es manté disponible.
 - Un **bot de missatgeria** és un compte de plataforma, com un compte de Telegram o Discord, connectat a través de la passarel·la i identificat pel seu testimoni de bot.
 
-Un **subagent** no és cap d'aquestes coses. És un fill de `delegate_task` amb una conversa nova, creat per a una subtasca de raonament i desapareix quan la subtasca acaba. La [documentació del mode bot](https://hermes-agent.nousresearch.com/docs/user-guide/bot-mode) confirma l'equivalència entre un Bot i el perfil que hi ha darrere.
+Un **subagent** no és cap d'aquestes coses. És un fill de `delegate_task` amb una conversa nova, creat per a una subtasca de raonament, que desapareix quan la subtasca acaba. La [documentació del mode bot](https://hermes-agent.nousresearch.com/docs/user-guide/bot-mode) confirma l'equivalència entre un Bot i el perfil que hi ha darrere.
 
 ## La passarel·la i el despatxador
 
@@ -205,7 +205,7 @@ hermes gateway start
 hermes kanban watch
 ```
 
-> **Resultat esperat:** la targeta de l'escriptor es queda a la cua, després passa a a punt en el moment que la targeta del investigador arriba a fet, i el despatxador genera el perfil d'escriptor a l'espai de treball de la targeta.
+> **Resultat esperat:** la targeta de l'escriptor es queda a la cua, després passa a a punt en el moment que la targeta de l'investigador arriba a fet, i el despatxador genera el perfil d'escriptor a l'espai de treball de la targeta.
 
 ## Resolució de problemes
 
@@ -215,7 +215,7 @@ Models de fallada habituals, cadascun redactat perquè el reconegueu abans que u
 - **La línia d'estat va per darrere de la realitat.** Una passarel·la informa d'inactivitat mentre un treballador acaba el seu darrer torn, i el despatxador recull un treballador acabat només després d'un breu retard. Llegiu l'esdeveniment terminal de la tasca, no la línia d'estat, per confirmar que una execució ha acabat.
 - **La finalització autodeclarada no és verificació.** Un resum de `kanban_complete` és una afirmació. Per als efectes secundaris externs, exigiu un camí, una URL o un identificador i inspecteu-lo abans de donar el treball per fet.
 - **Sol·licituds d'aprovació en fitxers protegits.** Escriure a `.env` o a la configuració del proveïdor provoca una sol·licitud d'aprovació de comanda, i un treballador sense cap s'hi encalla. Mantingueu els treballadors allunyats dels fitxers protegits tret que la tasca els requereixi, i no deixeu mai que un treballador escrigui un secret.
-- **Dos agents, una llar.** Compartir un perfil entre processos combina la memòria escrita automàticament en un estat que ningú ha escrit. Dona a cada agent el seu propi perfil.
+- **Dos agents, una llar.** Compartir un perfil entre processos combina la memòria escrita automàticament en un estat que ningú ha escrit. Doneu a cada agent el seu propi perfil.
 - **El punt final infrainforma el context o el mode d'API equivocat.** Una vora compatible amb OpenAI anuncia una finestra incorrecta o espera una ruta diferent, cosa que produeix una caiguda silenciosa o errors 404. Fixeu `context_window` i `api_mode` explícitament.
 - **Escriptura de memòria rebutjada.** Una escriptura de memòria per sobre del límit retorna un error en lloc d'eliminar entrades. Consolideu o elimineu entrades al mateix torn i torneu a provar.
 

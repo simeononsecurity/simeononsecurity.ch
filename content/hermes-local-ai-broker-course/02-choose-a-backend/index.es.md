@@ -6,7 +6,7 @@ toc: true
 draft: false
 description: "Compara Ollama, vLLM, llama.cpp y Strata como backend de inferencia detrás de un broker compatible con OpenAI. Ciclo de carga, comprobaciones de estado, multi-GPU y una tabla de decisión para 2026."
 genre: ["IA local", "IA autohospedada", "Herramientas para desarrolladores", "Infraestructura de IA"]
-tags: ["ollama vs vllm", "llama.cpp vs ollama", "vllm vs llama.cpp", "motor de inferencia strata", "backend de inferencia local", "backend compatible con openai", "backend de broker de ia", "llm autohospedado", "entorno de ejecución de llm local", "ciclo de carga de modelos", "keep_alive ollama", "paralelismo de tensores vllm", "división de tensores llama.cpp", "n-gpu-layers", "cuantización gguf", "awq gptq fp8", "cuantización de caché kv", "estado de llama-server", "comprobación de estado sin carga", "api ps ollama", "broker independiente del backend", "enrutamiento pegajoso", "descarga por inactividad", "inferencia multi gpu", "descarga de mezcla de expertos", "qwen3.8", "16gb vram", "agente de programación local", "hermes agent", "flujo de trabajo agentico con broker"]
+tags: ["ollama vs vllm", "llama.cpp vs ollama", "vllm vs llama.cpp", "motor de inferencia strata", "backend de inferencia local", "backend compatible con openai", "backend de broker de ia", "llm autohospedado", "entorno de ejecución de llm local", "ciclo de carga de modelos", "keep_alive ollama", "paralelismo de tensores vllm", "división de tensores llama.cpp", "n-gpu-layers", "cuantización gguf", "awq gptq fp8", "cuantización de caché kv", "estado de llama-server", "comprobación de estado sin carga", "api ps ollama", "broker independiente del backend", "enrutamiento pegajoso", "descarga por inactividad", "inferencia multi gpu", "descarga de mezcla de expertos", "qwen3.8", "16gb vram", "agente de programación local", "hermes agent", "flujo de trabajo agéntico con broker"]
 cover: "/img/cover/ollama-vllm-llamacpp-strata-backend-comparison-2026.webp"
 coverAlt: "Una ilustración que compara cuatro backends de inferencia local que alimentan un único broker compatible con OpenAI sobre un fondo oscuro."
 coverCaption: ""
@@ -31,7 +31,7 @@ coverCaption: ""
 
 ## Dónde se sitúa el backend
 
-Este artículo forma parte de la serie **Hermes Agent e IA local: un flujo de trabajo agentico con broker**. El apilamiento va en una sola dirección:
+Este artículo forma parte de la serie **Hermes Agent e IA local: un flujo de trabajo agéntico con broker**. El apilamiento va en una sola dirección:
 
 - **Los agentes** envían solicitudes de chat al estilo de OpenAI.
 - **Un borde privado de Tailscale** transporta esas solicitudes dentro de tu tailnet. El patrón de borde público queda fuera de alcance aquí.
@@ -100,8 +100,8 @@ curl http://<backend-host>:<port>/health
 Comportamiento documentado de `/health` de llama.cpp, del README del servidor consultado el 20 de octubre de 2026, no de una salida capturada:
 
 ```text
-Loading:  HTTP 503, body reports "Loading model"
-Ready:    HTTP 200, body reports {"status":"ok"}
+Cargando: HTTP 503, el cuerpo informa "Loading model"
+Listo:    HTTP 200, el cuerpo informa {"status":"ok"}
 ```
 
 ## Control multi-GPU
@@ -195,7 +195,7 @@ Aquí es donde el broker se gana su lugar. El agente mantiene un endpoint y un n
 
 - Lee [Un endpoint para cada modelo: construir un broker de IA compatible con OpenAI](/hermes-local-ai-broker-course/03-openai-compatible-broker/) para la capa que enruta a estos backends.
 - Lee [Enrutamiento automático de IA local y en la nube en una sola mezcla](/hermes-local-ai-broker-course/04-auto-routing-local-and-cloud/) para combinar backends locales con modelos alojados.
-- Lee el maestro de la serie, [Hermes Agent e IA local: un flujo de trabajo agentico con broker](/hermes-local-ai-broker-course-start/), para la pila completa.
+- Lee el maestro de la serie, [Hermes Agent e IA local: un flujo de trabajo agéntico con broker](/hermes-local-ai-broker-course-start/), para la pila completa.
 - Dimensiona tu hardware con la [Guía de modelos, GPU y contexto para IA local](/articles/local-ai-model-gpu-context-guide/) antes de comprometerte con un modelo.
 
 Continúa con [Lección 3: el broker compatible con OpenAI](/hermes-local-ai-broker-course/03-openai-compatible-broker/).

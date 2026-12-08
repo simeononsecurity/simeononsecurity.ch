@@ -108,7 +108,7 @@ Les dades es presenten en tres formes, i la forma determina com les emmagatzemeu
 | **Semiestructurades** | Etiquetes o claus però sense esquema fix | JSON, XML o fitxers de registre |
 | **No estructurades** | Sense model predefinit | Text lliure, imatges, àudio o vídeo |
 
-## Fonamentar amb RAG
+## Fonamentació amb RAG
 
 Per mantenir les sortides exactes i actualitzades, fonamenteu un model en coneixement extern de confiança en lloc de dependre només del que va memoritzar durant l'entrenament.
 

@@ -68,7 +68,7 @@ ______
 
 La càrrega mandrosa d'Ollama segueix l'[API d'Ollama](https://github.com/ollama/ollama/blob/main/docs/api.md), on `keep_alive` val `5m` per defecte i un valor de `0` descarrega el model de seguida. El broker impulsa això de manera nativa en lloc de matar un procés. Per a vLLM, llama.cpp i Strata, "descàrrega per inactivitat" significa que el broker atura el procés fill en la seva escombrada d'inactivitat, alliberant la VRAM que el procés ocupava.
 
-**Un advertiment sobre el comportament d'inactivitat de vLLM.** vLLM exposa punts final de mode de repòs natius per alliberar i recarregar la memòria del motor sense un reinici complet. Un broker que atura el procés no fa servir aquests punts final. Limiteu qualsevol afirmació que "la inactivitat allibera VRAM" per a vLLM al comportament d'aturada del procés, tret que el vostre broker impulsi el mode de repòs.
+**Un advertiment sobre el comportament d'inactivitat de vLLM.** vLLM exposa punts finals de mode de repòs natius per alliberar i recarregar la memòria del motor sense un reinici complet. Un broker que atura el procés no fa servir aquests punts finals. Limiteu qualsevol afirmació que "la inactivitat allibera VRAM" per a vLLM al comportament d'aturada del procés, tret que el vostre broker impulsi el mode de repòs.
 
 ______
 
@@ -123,7 +123,7 @@ ______
 
 **Els quatre serveixen `POST /v1/chat/completions` a través del broker**, amb streaming i sense, amb el model d'origen fixat a l'identificador de model de l'entorn d'execució. Més enllà d'aquest terra comú, les superfícies divergeixen.
 
-| Backend | Punts final exposats |
+| Backend | Punts finals exposats |
 |---|---|
 | **Ollama** | `/v1/chat/completions` compatible amb OpenAI, més `/api/*` natiu. Xat i streaming |
 | **vLLM** | La més àmplia: `/v1/completions`, `/v1/chat/completions`, `/v1/responses`, `/v1/embeddings`, `/v1/models`, `/v1/messages` d'Anthropic |
