@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>KI-Sicherheit on simeononsecurity</title><image><url>https://de.simeononsecurity.com/img/banner.webp</url><title>KI-Sicherheit on simeononsecurity</title><link>https://de.simeononsecurity.com/genre/ki-sicherheit/</link></image><link>https://de.simeononsecurity.com/genre/ki-sicherheit/</link><description>Recent content in KI-Sicherheit on simeononsecurity</description><generator>1337 H4X0R RSS GENERATOR</generator><language>de</language><lastBuildDate>Sun, 15 Nov 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://de.simeononsecurity.com/genre/ki-sicherheit/index.xml" rel="self" type="application/rss+xml"/><item><title>So wählen Sie ein ungefiltertes lokales KI-Modell aus</title><link>https://de.simeononsecurity.com/articles/choosing-uncensored-local-llm-models/</link><pubDate>Sun, 15 Nov 2026 00:00:00 +0000</pubDate><category>
+"Lokale KI"
+, "Selbst gehostete KI"
+, "KI-Sicherheit"
+, "GPU-Komponenten"</category><guid>https://de.simeononsecurity.com/articles/choosing-uncensored-local-llm-models/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+Vergleichen Sie lokale Modellvarianten nach vollständigen Antworten, erhaltenen Fähigkeiten, Kontextnutzung, Quantisierung und passendem VRAM-Bedarf.</description><enclosure url="https://de.simeononsecurity.com/img/cover/local-ai-2026-qwen3-8-bonsai-2-27b-models.webp" length="269104" type="image/webp"/></item><item><title>Lektion 1: Hermes Agent für Sicherheit und Automatisierung: Profile, Skills und Bots erklärt</title><link>https://de.simeononsecurity.com/hermes-local-ai-broker-course/01-hermes-agent-overview/</link><pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate><category>
+"Künstliche Intelligenz"
+, "Automatisierung"
+, "Selbst gehostet"
+, "KI-Sicherheit"</category><guid>https://de.simeononsecurity.com/hermes-local-ai-broker-course/01-hermes-agent-overview/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+Verstehe Hermes Agent und seine Teile, also Profile, Skills, Speicher, Bots, das Gateway und das Kanban-Board, und lerne, wann das persistente Modell einen projektbezogenen CLI-Coding-Agenten schlägt.</description><enclosure url="https://de.simeononsecurity.com/img/cover/hermes-agent-overview-security-automation.webp" length="151304" type="image/webp"/></item><item><title>Die besten KI-Agent-Harnesses 2026: Nach Workflow auswählen</title><link>https://de.simeononsecurity.com/articles/best-ai-agent-harnesses/</link><pubDate>Tue, 06 Oct 2026 00:00:00 +0000</pubDate><category>
+"Künstliche Intelligenz"
+, "Softwareentwicklung"
+, "KI-Sicherheit"</category><guid>https://de.simeononsecurity.com/articles/best-ai-agent-harnesses/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+Vergleiche Deep Agents, Claude Agent SDK, OpenAI Agents SDK, Pydantic AI, Pi und LangGraph nach Tool-Ausführung, Speicher, Wiederherstellung und Integrationsaufwand.</description><enclosure url="https://de.simeononsecurity.com/img/cover/ai-agent-execution-components.webp" length="228402" type="image/webp"/></item><item><title>Metas Context Language Models: Besseres Agentengedächtnis, kein Ende der Halluzinationen</title><link>https://de.simeononsecurity.com/articles/context-language-models-agent-memory-hallucinations/</link><pubDate>Tue, 06 Oct 2026 00:00:00 +0000</pubDate><category>
+"Künstliche Intelligenz"
+, "KI-Agenten"
+, "Lokale KI"
+, "KI-Sicherheit"</category><guid>https://de.simeononsecurity.com/articles/context-language-models-agent-memory-hallucinations/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+Wie Context Language Models das Agentengedächtnis bearbeiten, was die Benchmarks belegen und wie Cachekosten, Modellfähigkeit und nicht vertrauenswürdige Notizen die Zuverlässigkeit beeinflussen.</description><enclosure url="https://de.simeononsecurity.com/img/cover/context-language-models-editable-memory.webp" length="81084" type="image/webp"/></item><item><title>CompTIA SecAI+ (CY0-001)</title><link>https://de.simeononsecurity.com/secai-plus/basic-ai-concepts/</link><pubDate>Wed, 01 Jan 2025 00:00:00 +0000</pubDate><category>
+"CompTIA SecAI+ Kurs"
+, "KI-Konzepte"
+, "Maschinelles Lernen"
+, "Deep Learning"
+, "Große Sprachmodelle"
+, "Generative KI"
+, "Datenverwaltung"
+, "KI-Sicherheit"
+, "CY0-001"
+, "Künstliche Intelligenz"</category><guid>https://de.simeononsecurity.com/secai-plus/basic-ai-concepts/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+Meistere die grundlegenden KI-Konzepte für die Prüfung CompTIA SecAI+ CY0-001. Lerne maschinelles Lernen, Deep Learning, Transformer, Sprachmodelle, Prompt-Engineering, Modelloptimierung, Datensicherheit, RAG und den sicheren KI-Lebenszyklus.</description><enclosure url="https://de.simeononsecurity.com/img/cover/futuristic-data-center-cloud-computing-illustration.webp" length="365468" type="image/webp"/></item><item><title>CompTIA SecAI+ (CY0-001): KI-Systeme absichern</title><link>https://de.simeononsecurity.com/secai-plus/securing-ai-systems/</link><pubDate>Wed, 01 Jan 2025 00:00:00 +0000</pubDate><category>
+"CompTIA SecAI+ Kurs"
+, "KI-Systeme absichern"
+, "Gegnerisches maschinelles Lernen"
+, "LLM-Sicherheit"
+, "KI-Bedrohungen"
+, "MITRE ATLAS"
+, "OWASP"
+, "KI-Sicherheit"
+, "CY0-001"
+, "Cybersicherheit"</category><guid>https://de.simeononsecurity.com/secai-plus/securing-ai-systems/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+Meistere das Absichern von KI-Systemen für die Prüfung CompTIA SecAI+ CY0-001. Lerne Bedrohungsmodellierungs-Rahmenwerke für KI, Modell- und Gateway-Kontrollen, Zugriffskontrollen, Datenschutz, Überwachung und Auditierung sowie Abwehr gegen gegnerische Angriffe wie Prompt-Injection und Modellvergiftung.</description><enclosure url="https://de.simeononsecurity.com/img/cover/comptia-secai-plus-securing-ai-systems.webp" length="281158" type="image/webp"/></item></channel></rss>
