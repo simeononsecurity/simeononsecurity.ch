@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>SHA-1 on simeononsecurity</title><image><url>https://ro.simeononsecurity.com/img/banner.webp</url><title>SHA-1 on simeononsecurity</title><link>https://ro.simeononsecurity.com/tags/sha-1/</link></image><link>https://ro.simeononsecurity.com/tags/sha-1/</link><description>Recent content in SHA-1 on simeononsecurity</description><generator>1337 H4X0R RSS GENERATOR</generator><language>ro</language><lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://ro.simeononsecurity.com/tags/sha-1/index.xml" rel="self" type="application/rss+xml"/><item><title>Calculator de hash - SimeonOnSecurity</title><link>https://ro.simeononsecurity.com/hash-calculator/</link><pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate><category>
+"instrumente de securitate cibernetică"
+, "JavaScript pe partea clientului"
+, "calculator de hash"
+, "verificarea integrității fișierelor"
+, "hash MD5"
+, "hash SHA-1"
+, "hash SHA-256"
+, "securitatea JavaScript"
+, "instrumente bazate pe browser"
+, "securitate pe partea clientului"</category><guid>https://ro.simeononsecurity.com/hash-calculator/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+Îmbunătățește securitatea cibernetică cu instrumentul nostru Calculator de hash, care calculează valorile MD5, SHA-1 și SHA-256 pentru a verifica integritatea fișierelor.</description></item></channel></rss>
