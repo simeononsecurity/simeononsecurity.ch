@@ -1,0 +1,3916 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>simeononsecurity</title>
+    <link>https://ru.simeononsecurity.com/</link>
+    <description>Recent content on simeononsecurity</description>
+    <generator>1337 H4X0R Generator</generator>
+    <language>ru</language>
+    <lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0000</lastBuildDate>
+    
+	<atom:link href="https://ru.simeononsecurity.com/fulltext.xml" rel="self" type="application/rss" />
+    
+    
+    <item>
+      <title>RayScout на Orbic RC400L: мониторинг Wi-Fi и сотовой сети</title>
+      <link>https://ru.simeononsecurity.com/articles/rayscout-orbic-rc400l-rf-monitoring/</link>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://ru.simeononsecurity.com/articles/rayscout-orbic-rc400l-rf-monitoring/</guid>
+      <description>Узнайте, как RayScout объединяет наблюдения Wi-Fi и сотовой сети на Orbic RC400L с оповещениями EFF Rayhunter.</description>
+      <content:encoded>
+      <![CDATA[
+        
+            <img src="https://ru.simeononsecurity.com/img/cover/rayscout-orbic-rc400l-rf-monitoring.webp">
+            
+        
+
+        <br>
+        <a href="https://ru.simeononsecurity.com/articles/rayscout-orbic-rc400l-rf-monitoring/">Read the full article at https://ru.simeononsecurity.com/</a>
+
+        <p>RayScout превращает Orbic RC400L в локальную панель для наблюдения за Wi-Fi и сотовой сетью. Независимый проект AnubisDarkwatch на Go работает рядом с EFF Rayhunter и получает выбранные оповещения Rayhunter. Его главное преимущество — контекст. Вы видите ближайшую беспроводную среду и результаты Rayhunter в одном месте, а затем открываете Rayhunter, чтобы изучить исходную запись сотовых сигналов. 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Проект RayScout">
+    <meta itemprop="url" content="https://github.com/anubisdarkwatch/RayScout">
+    <a href="https://github.com/anubisdarkwatch/RayScout"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >Проект RayScout</a>
+</span>
+</p>
+<p>Если вы исследуете только сотовое наблюдение, начните с Rayhunter. Добавьте RayScout, когда наблюдения Wi-Fi, выгрузки с координатами или дополнительные датчики Bluetooth помогут ответить на конкретный вопрос. В этом обзоре рассматривается RayScout версии 1.0.1, выпущенная 2 декабря 2026 года. Описанные функции подтверждены помеченным исходным кодом и документацией проекта. 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="h
+
+        <br>
+        <a href="https://ru.simeononsecurity.com/articles/rayscout-orbic-rc400l-rf-monitoring/">Read More at https://ru.simeononsecurity.com/</a>
+                            
+        
+
+      ]]>
+      </content:encoded>
+    </item>
+    
+    <item>
+      <title>Лаборатория конфиденциальности Orbic RC400L с Rayhunter, DagShell и RayScout</title>
+      <link>https://ru.simeononsecurity.com/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/</link>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://ru.simeononsecurity.com/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/</guid>
+      <description>Настройте лабораторию конфиденциальности на Orbic RC400L и проверьте локальные панели Rayhunter, DagShell и RayScout.</description>
+      <content:encoded>
+      <![CDATA[
+        
+            <img src="https://ru.simeononsecurity.com/img/cover/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab.webp">
+            
+        
+
+        <br>
+        <a href="https://ru.simeononsecurity.com/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/">Read the full article at https://ru.simeononsecurity.com/</a>
+
+        <p>Orbic RC400L объединяет три функции в карманной точке доступа LTE. <strong>EFF Rayhunter</strong> отмечает необычные сигнальные сообщения сотовой сети. <strong>DagShell</strong> показывает интерфейсы, маршруты и состояние подключения точки доступа. <strong>RayScout</strong> добавляет наблюдения за Wi-Fi и обслуживающей сотой, а также сводку предупреждений Rayhunter. На частном стенде для тестирования на проникновение эти три представления помогают документировать собственное оборудование и понимать, какой уровень системы дал результат.</p>
+<p>Начните с подготовленного устройства или уже имеющегося разрешенного доступа. Проверяйте по одной службе и записывайте, что работает после перезагрузки. Сопровождающий RayScout описывает совместную работу с Rayhunter и, при необходимости, DagShell. Описанная здесь конфигурация из трех инструментов сверена с документацией и исходным кодом проектов. Производительность и стабильность на одном устройстве еще нужно проверить на оборудовании. 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Документация RayScout v1.0.1">
+    <meta itemprop="url" content="https://github.com/anubisdarkwatch/RayScout/tree/v1.0.1">
+    <a href="https://github.com/anubisdarkwatch/RayScout/tree/v1.0.1"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+
+        <br>
+        <a href="https://ru.simeononsecurity.com/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/">Read More at https://ru.simeononsecurity.com/</a>
+                            
+        
+
+      ]]>
+      </content:encoded>
+    </item>
+    
+    <item>
+      <title>Постквантовая криптография и RSA: что мигрировать и что пока мешает внедрению</title>
+      <link>https://ru.simeononsecurity.com/articles/post-quantum-cryptography-rsa-migration/</link>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://ru.simeononsecurity.com/articles/post-quantum-cryptography-rsa-migration/</guid>
+      <description>Сравните квантовые риски для RSA и AES, изучите оценки атак на RSA-2048 и спланируйте постквантовую миграцию с учетом TLS, поддержки поставщиков и FIPS 140-3.</description>
+      <content:encoded>
+      <![CDATA[
+        
+            <img src="https://ru.simeononsecurity.com/img/cover/post-quantum-cryptography-rsa-migration.webp">
+            
+        
+
+        <br>
+        <a href="https://ru.simeononsecurity.com/articles/post-quantum-cryptography-rsa-migration/">Read the full article at https://ru.simeononsecurity.com/</a>
+
+        <p><strong>Постквантовая криптография (PQC)</strong> заменяет алгоритмы с открытым ключом, математические основы которых достаточно мощный квантовый компьютер смог бы преодолеть. Повышение безопасности достигается за счет замены сложной математической задачи. RSA опирается на трудность разложения большого целого числа на множители. <strong>ML-KEM</strong>, стандарт NIST для постквантового согласования ключей, основан на решеточной задаче, для которой при стандартизованных параметрах неизвестно практической атаки. Современное симметричное шифрование, например AES, выполняет другую функцию и остается частью системы. 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Обзор постквантовой криптографии NIST">
+    <meta itemprop="url" content="https://www.nist.gov/cybersecurity/what-post-quantum-cryptography">
+    <a href="https://www.nist.gov/cybersecurity/what-post-quantum-cryptography"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >Обзор постквантовой криптографии NIST</a>
+</span>
+ · 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="План п
+
+        <br>
+        <a href="https://ru.simeononsecurity.com/articles/post-quantum-cryptography-rsa-migration/">Read More at https://ru.simeononsecurity.com/</a>
+                            
+        
+
+      ]]>
+      </content:encoded>
+    </item>
+    
+    <item>
+      <title>Установка RayScout на Orbic RC400L с разрешённым доступом по USB</title>
+      <link>https://ru.simeononsecurity.com/articles/install-rayscout-orbic-rc400l/</link>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://ru.simeononsecurity.com/articles/install-rayscout-orbic-rc400l/</guid>
+      <description>Запустите демоверсию RayScout или установите хаб на Orbic RC400L с разрешённым административным доступом по USB.</description>
+      <content:encoded>
+      <![CDATA[
+        
+            <img src="https://ru.simeononsecurity.com/img/cover/install-rayscout-orbic-rc400l.webp">
+            
+        
+
+        <br>
+        <a href="https://ru.simeononsecurity.com/articles/install-rayscout-orbic-rc400l/">Read the full article at https://ru.simeononsecurity.com/</a>
+
+        <p>Установите RayScout, скопировав ARMv7-хаб проекта на Orbic RC400L, <strong>существующий сеанс отладки по USB которого уже имеет права администратора</strong>. Запустите хаб в переднем плане и откройте панель через переадресацию USB. На стандартном Orbic или устройстве без уже настроенного доступа администратора начните с настольной демоверсии ниже. В ней будет тот же интерфейс с имитированными наблюдениями.</p>
+<p>В этом руководстве рассматривается выпуск <strong>v1.0.1</strong>. Настольные исполняемые файлы являются установщиками для соответствующих операционных систем. Отдельный файл <code>rayscout-linux-armv7</code> — это используемый здесь исполняемый файл хаба. Пункты меню установщика и README с тегом различаются, а сетевой установщик использует привилегированный способ доступа к устройству. Прямая процедура копирования ниже использует существующий сеанс USB. Её проверили по исходному коду с тегом. Запуск на устройстве ещё не проверен. 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Выпуск RayScout v1.0.1">
+    <meta itemprop="url" content="https://github.com/anubisdarkwatch/RayScout/releases/tag/v1.0.1">
+    <a href="https://github.com/anubisdarkwatch/RayScout/releases/tag/v1.0.1"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >Выпуск RayScout v1.0.1</a>
+</
+
+        <br>
+        <a href="https://ru.simeononsecurity.com/articles/install-rayscout-orbic-rc400l/">Read More at https://ru.simeononsecurity.com/</a>
+                            
+        
+
+      ]]>
+      </content:encoded>
+    </item>
+    
+    <item>
+      <title>Что произойдет, если RSA взломают сегодня?</title>
+      <link>https://ru.simeononsecurity.com/articles/what-if-rsa-were-broken-today/</link>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://ru.simeononsecurity.com/articles/what-if-rsa-were-broken-today/</guid>
+      <description>Узнайте, что раскроет практический взлом RSA, какие сеансы TLS сохранят конфиденциальность и как восстановить доверие к сертификатам, токенам и системам подписи.</description>
+      <content:encoded>
+      <![CDATA[
+        
+            <img src="https://ru.simeononsecurity.com/img/cover/what-if-rsa-were-broken-today.webp">
+            
+        
+
+        <br>
+        <a href="https://ru.simeononsecurity.com/articles/what-if-rsa-were-broken-today/">Read the full article at https://ru.simeononsecurity.com/</a>
+
+        <p>Если бы кто-то продемонстрировал надежный и доступный способ восстановления закрытых ключей RSA по обычным открытым ключам, немедленного внимания потребовали бы два вопроса. <strong>Записанные данные, защищенные транспортом ключа RSA, могли бы стать читаемыми. Системы, доверяющие подписям RSA, могли бы принимать поддельные удостоверения, токены или обновления.</strong> Прошлые сеансы TLS с эфемерным обменом Диффи — Хеллмана сохранили бы конфиденциальность при одном лишь восстановлении ключа RSA, если обмен оставался безопасным, а секреты сеанса не раскрывались. 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="RFC 10015, устаревший транспорт ключа TLS">
+    <meta itemprop="url" content="https://www.rfc-editor.org/rfc/rfc10015.html">
+    <a href="https://www.rfc-editor.org/rfc/rfc10015.html"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >RFC 10015, устаревший транспорт ключа TLS</a>
+</span>
+ · 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="RFC 9846, TLS 1.3">
+    <meta itemprop="url" content="https://www.rfc-editor.org/rfc/rfc9846.html">
+    <a href="https://www.rfc-editor.org/
+
+        <br>
+        <a href="https://ru.simeononsecurity.com/articles/what-if-rsa-were-broken-today/">Read More at https://ru.simeononsecurity.com/</a>
+                            
+        
+
+      ]]>
+      </content:encoded>
+    </item>
+    
+    <item>
+      <title>Что работодатель видит в Microsoft 365: Teams, файлы и Copilot</title>
+      <link>https://ru.simeononsecurity.com/articles/microsoft-365-employee-monitoring/</link>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://ru.simeononsecurity.com/articles/microsoft-365-employee-monitoring/</guid>
+      <description>Узнайте, кто видит посещаемость Teams, рабочие файлы, удалённые чаты и запросы Copilot в Microsoft 365, а также что меняется на управляемом устройстве.</description>
+      <content:encoded>
+      <![CDATA[
+        
+            <img src="https://ru.simeononsecurity.com/img/cover/microsoft-365-employee-monitoring.webp">
+            
+        
+
+        <br>
+        <a href="https://ru.simeononsecurity.com/articles/microsoft-365-employee-monitoring/">Read the full article at https://ru.simeononsecurity.com/</a>
+
+        <p>У работодателя есть несколько способов видеть <strong>действия и содержимое вашей рабочей учётной записи Microsoft 365</strong>. Организатор встречи в Teams может узнать, когда вы присоединились. Пользователь с назначенной ролью для отчётов может видеть число ваших сообщений, а специалист по расследованиям соответствия с нужными разрешениями может извлечь сообщения, сохранённые по политике хранения. У каждого представления своя цель. Доступ зависит от того, <strong>кто имеет права, какие настройки применяются и какие данные ещё существуют</strong>. 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Отчёты об использовании Microsoft 365">
+    <meta itemprop="url" content="https://learn.microsoft.com/en-us/microsoft-365/admin/activity-reports/activity-reports">
+    <a href="https://learn.microsoft.com/en-us/microsoft-365/admin/activity-reports/activity-reports"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >Отчёты об использовании Microsoft 365</a>
+</span>
+ · 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Политика отчётов о посещаемости Teams">
+    <meta itemprop="url" content="https://
+
+        <br>
+        <a href="https://ru.simeononsecurity.com/articles/microsoft-365-employee-monitoring/">Read More at https://ru.simeononsecurity.com/</a>
+                            
+        
+
+      ]]>
+      </content:encoded>
+    </item>
+    
+    <item>
+      <title>Тесты NVIDIA RTX PRO Blackwell для локального ИИ: от 16 до 96 ГБ</title>
+      <link>https://ru.simeononsecurity.com/articles/rtx-pro-blackwell-local-ai-benchmarks/</link>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://ru.simeononsecurity.com/articles/rtx-pro-blackwell-local-ai-benchmarks/</guid>
+      <description>Сравниваем пять видеокарт RTX PRO Blackwell в локальном чате, генерации видео и одновременной работе агентов для программирования. Разбираемся, в каких задачах 24, 32, 48 и 96 ГБ видеопамяти меняют результат.</description>
+      <content:encoded>
+      <![CDATA[
+        
+            <img src="https://ru.simeononsecurity.com/img/cover/rtx-pro-blackwell-local-ai-benchmarks.webp">
+            
+        
+
+        <br>
+        <a href="https://ru.simeononsecurity.com/articles/rtx-pro-blackwell-local-ai-benchmarks/">Read the full article at https://ru.simeononsecurity.com/</a>
+
+        <p>Для рабочей станции с локальным чатом и генерацией видео я бы остановился на <strong>RTX PRO 4500 с 32 ГБ</strong>. Карта с 24 ГБ уже справилась с моделью на 27 млрд параметров при 4-битной точности. На карте с 32 ГБ поместилась 8-битная версия, и все девять задач по генерации видео завершились. Переход на 48 ГБ не добавил ни одной модели из восьми протестированных, зато число одновременно работающих агентов для программирования выросло <strong>с девяти до 16</strong>. 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Тесты Алекса Зискинда">
+    <meta itemprop="url" content="#references">
+    <a href="#references"
+    
+        rel="follow me"
+    >Тесты Алекса Зискинда</a>
+</span>
+</p>
+<p>Выбор карты зависит от того, что должно одновременно помещаться в видеопамяти. Если вы работаете один, ориентируйтесь на свою модель или самый ресурсоемкий рендер. Для общего сервера учитывайте память и под веса, и под диалоги. Сервер обслуживает всех пользователей одной копией весов модели. При этом каждому активному диалогу нужна память под собственный запрос и ответ.</p>
+<h2 id="сколько-памяти-нужно-агенту-для-программирования">
+  <a href="#%d1%81%d0%ba%d0%be%d0%bb%d1%8c%d0%ba%d0%be-%d0%bf%d0%b0%d0%bc%d1%8f%d1%82%d0%b8-%d0%bd%d1%83%d0%b6%d0%bd%d0%be-%d0%b0%d0%b3%d0%b5%d0%bd%d1%82%d1%83-%d0%b4%d0%bb%d1%8f-%d0%bf%d1%80%d0%be%d0%b3%d1%80%d0%b0%d0%bc%d0%bc%d0%b8%d1%8
+
+        <br>
+        <a href="https://ru.simeononsecurity.com/articles/rtx-pro-blackwell-local-ai-benchmarks/">Read More at https://ru.simeononsecurity.com/</a>
+                            
+        
+
+      ]]>
+      </content:encoded>
+    </item>
+    
+    <item>
+      <title>Даёт ли доказательство обучения NEB научно полезные результаты?</title>
+      <link>https://ru.simeononsecurity.com/articles/neb-blockchain-proof-of-training/</link>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://ru.simeononsecurity.com/articles/neb-blockchain-proof-of-training/</guid>
+      <description>Оценка блокчейна NEB по результатам моделей Kepler и TESS, неудачному контрольному тесту на слабых звёздах и критериям долгосрочного научного применения.</description>
+      <content:encoded>
+      <![CDATA[
+        
+            <img src="https://ru.simeononsecurity.com/img/cover/neb-tess-eclipse-control.webp">
+            
+        
+
+        <br>
+        <a href="https://ru.simeononsecurity.com/articles/neb-blockchain-proof-of-training/">Read the full article at https://ru.simeononsecurity.com/</a>
+
+        <p>Neural Engine Byte (NEB) создаёт <strong>модели, доступные для независимой проверки</strong>. Самый убедительный из опубликованных тестов проекта также показывает, где модель перестаёт быть полезной. На сигналах телескопа, отложенных для проверки, модель NEB для спутника поиска транзитных экзопланет (TESS) обнаружила 223 из 250 затмений. На выборке более слабых звёзд та же модель отметила больше затмений в шумовом контроле, чем в реальных наблюдениях. Для астронома этих результатов достаточно, чтобы испытать бесплатную модель. Для майнера, который оценивает расходы на электричество за несколько лет, спрос на результаты работы остаётся недоказанным. 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Эксперимент проекта с TESS и контрольный тест">
+    <meta itemprop="url" content="https://github.com/SilasEigen/neb/blob/v1.0.11/science/tess-faint/README.md">
+    <a href="https://github.com/SilasEigen/neb/blob/v1.0.11/science/tess-faint/README.md"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >Эксперимент проекта с TESS и контрольный тест</a>
+</span>
+</p>
+<h2 id="что-остаётся-после-блока-с-доказательством-обучения-neb">
+  <a href="#%d1%87%d1%82%d0%be-%d0%be%d1%81%d1%82%d0%b0%d1%91%d1%82%d1%81%d1%8f-%d0%bf%d0%be%d1%81%d0%bb%d0%b5-%d0%b1%d0%bb%d0%be%d0%ba%d0%b0-%d1%81-%d0%b4%d0%be%d0%ba%d0%b0%d0%b7%d0%b0%d1%82%d0%b5%d0%bb%d1%8c%d1%81%d1%82%d0%b2%d0%be%d0%bc-%d0%
+
+        <br>
+        <a href="https://ru.simeononsecurity.com/articles/neb-blockchain-proof-of-training/">Read More at https://ru.simeononsecurity.com/</a>
+                            
+        
+
+      ]]>
+      </content:encoded>
+    </item>
+    
+    <item>
+      <title>Как запустить одну языковую модель на двух старых телефонах Android</title>
+      <link>https://ru.simeononsecurity.com/articles/run-one-llm-on-two-android-phones/</link>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://ru.simeononsecurity.com/articles/run-one-llm-on-two-android-phones/</guid>
+      <description>Объедините два Android-смартфона с помощью PrivateLM и оцените время загрузки через RPC в llama.cpp и скорость генерации в токенах в секунду. Для расчёта используйте измеренную на смартфонах скорость обработки весов и характеристики гигабитного канала.</description>
+      <content:encoded>
+      <![CDATA[
+        
+            <img src="https://ru.simeononsecurity.com/img/cover/two-android-phones-one-model.webp">
+            
+        
+
+        <br>
+        <a href="https://ru.simeononsecurity.com/articles/run-one-llm-on-two-android-phones/">Read the full article at https://ru.simeononsecurity.com/</a>
+
+        <p><strong>Два старых телефона Android могут вместе запускать одну языковую модель.</strong> В PrivateLM один телефон открывает файл модели и ведёт чат. Второй хранит часть весов в оперативной памяти и выполняет вычисления на своём процессоре. Начните с небольшой модели, которая помещается в память первого телефона. Отправьте один и тот же запрос с подключённым вторым телефоном и без него, затем сравните время ответа и проверьте распределение весов по памяти. Если у вас есть запасной ноутбук, настольный компьютер или телефон, который вы хотите использовать только как экран для чата, прочитайте, 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="как выбрать роль для старого устройства в системе с приватным ИИ">
+    <meta itemprop="url" content="/articles/private-ai-server-old-laptops-phones/">
+    <a href="/articles/private-ai-server-old-laptops-phones/"
+    
+        rel="follow me"
+    >как выбрать роль для старого устройства в системе с приватным ИИ</a>
+</span>
+.</p>
+<h2 id="подготовьте-два-телефона">
+  <a href="#%d0%bf%d0%be%d0%b4%d0%b3%d0%be%d1%82%d0%be%d0%b2%d1%8c%d1%82%d0%b5-%d0%b4%d0%b2%d0%b0-%d1%82%d0%b5%d0%bb%d0%b5%d1%84%d0%be%d0%bd%d0%b0" title="Подготовьте два телефона">Подготовьте два телефона</a>
+  <a href="#%d0%bf%d0%be%d0%b4%d0%b3%d0%be%d1%82%d0%be%d0%b2%d1%8c%d1%82%d0%b5-%d0%b4%d0%b2%d0%b0-%d1%82%d0%b5%d0%bb%d0%b5%d1%84%d0%be%d0%bd%d0%b0" class="h-anchor" aria-hidden="true" title="Подготовьте два телеф
+
+        <br>
+        <a href="https://ru.simeononsecurity.com/articles/run-one-llm-on-two-android-phones/">Read More at https://ru.simeononsecurity.com/</a>
+                            
+        
+
+      ]]>
+      </content:encoded>
+    </item>
+    
+    <item>
+      <title>Как майнить NEB в Linux на видеокарте NVIDIA через Suprnova</title>
+      <link>https://ru.simeononsecurity.com/articles/how-to-mine-neb/</link>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://ru.simeononsecurity.com/articles/how-to-mine-neb/</guid>
+      <description>Настройте кошелёк NEB, проверьте Suprminer, подключите видеокарту NVIDIA к Suprnova по TLS и проследите путь от первой принятой шары до выплаты.</description>
+      <content:encoded>
+      <![CDATA[
+        
+            <img src="https://ru.simeononsecurity.com/img/cover/neb-gpu-pool-payout.webp">
+            
+        
+
+        <br>
+        <a href="https://ru.simeononsecurity.com/articles/how-to-mine-neb/">Read the full article at https://ru.simeononsecurity.com/</a>
+
+        <p><strong>Чтобы майнить Neural Engine Byte (NEB) в Linux, укажите в Suprminer свой публичный адрес для получения NEB и подключитесь к порту 7806 пула Suprnova по TLS.</strong> Первый признак успешной настройки — принятая шара в майнере. Второй — воркер, который отображается в пуле под тем же адресом. В ходе нашего теста в ноябре 2026 года все три видеокарты GeForce RTX 3070 прошли обе проверки. 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Руководство по настройке Suprnova">
+    <meta itemprop="url" content="https://neb.suprnova.cc/StartMining.html">
+    <a href="https://neb.suprnova.cc/StartMining.html"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >Руководство по настройке Suprnova</a>
+</span>
+</p>
+<h2 id="главное">
+  <a href="#%d0%b3%d0%bb%d0%b0%d0%b2%d0%bd%d0%be%d0%b5" title="Главное">Главное</a>
+  <a href="#%d0%b3%d0%bb%d0%b0%d0%b2%d0%bd%d0%be%d0%b5" class="h-anchor" aria-hidden="true" title="Главное">#</a>
+</h2>
+<ul>
+<li>Передавайте пулу только <strong>публичный адрес для получения средств</strong>. Храните зашифрованный файл кошелька и пароль на доверенном компьютере.</li>
+<li>Убедитесь, что <strong>с каждой выбранной видеокарты принята хотя бы одна шара</strong>, и проверьте имя воркера в Suprnova.</li>
+<li>Проследите, как вознаграждение переходит <strong>из неподтверждённого в доступное к выплате</strong>, прежде чем учитывать монеты как доступные
+
+        <br>
+        <a href="https://ru.simeononsecurity.com/articles/how-to-mine-neb/">Read More at https://ru.simeononsecurity.com/</a>
+                            
+        
+
+      ]]>
+      </content:encoded>
+    </item>
+    
+    <item>
+      <title>Какие старые ноутбуки, ПК и телефоны стоит использовать для приватной работы с ИИ?</title>
+      <link>https://ru.simeononsecurity.com/articles/private-ai-server-old-laptops-phones/</link>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://ru.simeononsecurity.com/articles/private-ai-server-old-laptops-phones/</guid>
+      <description>Распределите модель между двумя компьютерами с помощью llama.cpp RPC, сравните варианты с Ollama и измерьте на запасном оборудовании скорость обработки промпта, запас памяти и потребляемую мощность.</description>
+      <content:encoded>
+      <![CDATA[
+        
+            <img src="https://ru.simeononsecurity.com/img/cover/private-ai-spare-device-roles.webp">
+            
+        
+
+        <br>
+        <a href="https://ru.simeononsecurity.com/articles/private-ai-server-old-laptops-phones/">Read the full article at https://ru.simeononsecurity.com/</a>
+
+        <p><strong>Одна модель на двух компьютерах?</strong> Запустите <code>llama-server</code> на компьютере с файлом модели, а на другом запустите рабочий узел llama.cpp RPC. Рабочий узел хранит часть модели и выполняет вычисления на своём оборудовании. В стандартной Ollama второй сервер даёт ещё один адрес, на который можно отправить запрос целиком. Выбор зависит от того, чего вам не хватает: памяти для одной модели, времени на обработку длинного промпта или ресурсов для второго пользователя.</p>
+<p><strong>Начните с самого быстрого компьютера, который у вас уже есть.</strong> Отправьте локальной модели один реальный запрос, затем решите, какую задачу поможет решить второе устройство. Запасной ноутбук оправдает расход электричества, если будет расшифровывать записи, пока настольный ПК обслуживает чат. Делить модель между двумя машинами имеет смысл, если ни на одной из них не хватает доступной памяти, а после разделения модель всё ещё отвечает достаточно быстро для вашей задачи. Старому телефону часто находится применение в роли клиента.</p>
+<h2 id="проверьте-какая-модель-помещается-на-одном-устройстве">
+  <a href="#%d0%bf%d1%80%d0%be%d0%b2%d0%b5%d1%80%d1%8c%d1%82%d0%b5-%d0%ba%d0%b0%d0%ba%d0%b0%d1%8f-%d0%bc%d0%be%d0%b4%d0%b5%d0%bb%d1%8c-%d0%bf%d0%be%d0%bc%d0%b5%d1%89%d0%b0%d0%b5%d1%82%d1%81%d1%8f-%d0%bd%d0%b0-%d0%be%d0%b4%d0%bd%d0%be%d0%bc-%d1%83%d1%81%d1%82%d1%80%d0%be%d0%b9%d1%81%d1%82%d0%b2%d0%b5" title="Проверьте, какая модель помещается на одном устройстве">Проверьте, какая модель помещается на одном устройстве</a>
+  <a href="#%d0%bf%d1
+
+        <br>
+        <a href="https://ru.simeononsecurity.com/articles/private-ai-server-old-laptops-phones/">Read More at https://ru.simeononsecurity.com/</a>
+                            
+        
+
+      ]]>
+      </content:encoded>
+    </item>
+    
+    <item>
+      <title>Сравнение доходности майнинга NEB и Pearl на трёх RTX 3070</title>
+      <link>https://ru.simeononsecurity.com/articles/neb-vs-pearl-rtx-3070-mining-profitability/</link>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://ru.simeononsecurity.com/articles/neb-vs-pearl-rtx-3070-mining-profitability/</guid>
+      <description>Сравните начисления пула NEB с расчётным доходом от Pearl на тех же картах при тарифе $0.115 за кВт·ч. Узнайте, при какой цене NEB окупается электроэнергия и что предложение Pearl о переходе на FP8 означает для RTX серий 30 и 40.</description>
+      <content:encoded>
+      <![CDATA[
+        
+            <img src="https://ru.simeononsecurity.com/img/cover/neb-pearl-3070-daily-margin.webp">
+            
+        
+
+        <br>
+        <a href="https://ru.simeononsecurity.com/articles/neb-vs-pearl-rtx-3070-mining-profitability/">Read the full article at https://ru.simeononsecurity.com/</a>
+
+        <p>На наших трёх RTX 3070 <strong>расчётная суточная прибыль после вычета затрат на электроэнергию видеокарт</strong> оказалась выше у Pearl. При тарифе $0.115 за кВт·ч тест Neural Engine Byte (NEB) дал <strong>$1.01 в сутки за вычетом затрат на электроэнергию видеокарт</strong>, или <strong>$1.25</strong>, если бы все неподтверждённые вознаграждения стали доступны к выплате. Расчёт для Pearl (PRL) на тех же картах дал <strong>$2.81 в сутки</strong>. В этом тесте NEB покрыл затраты на электроэнергию самих видеокарт, поэтому к нему стоит вернуться, если майнинг Pearl станет нерентабельным. В расчёт прибыли не входит стоимость покупки карт.</p>
+<h2 id="сколько-neb-принесли-три-rtx-3070">
+  <a href="#%d1%81%d0%ba%d0%be%d0%bb%d1%8c%d0%ba%d0%be-neb-%d0%bf%d1%80%d0%b8%d0%bd%d0%b5%d1%81%d0%bb%d0%b8-%d1%82%d1%80%d0%b8-rtx-3070" title="Сколько NEB принесли три RTX 3070">Сколько NEB принесли три RTX 3070</a>
+  <a href="#%d1%81%d0%ba%d0%be%d0%bb%d1%8c%d0%ba%d0%be-neb-%d0%bf%d1%80%d0%b8%d0%bd%d0%b5%d1%81%d0%bb%d0%b8-%d1%82%d1%80%d0%b8-rtx-3070" class="h-anchor" aria-hidden="true" title="Сколько NEB принесли три RTX 3070">#</a>
+</h2>
+<p>К <strong>19:38 28 ноября 2026 года по центральному времени США (America/Chicago)</strong> тест на Suprnova шёл около 22.13 часа. Все три карты работали под одним воркером. API Suprnova показал следующие данные по аккаунту: <strong>3.17454 NEB выплачено, 0.86145 NEB подтверждено и ожидает выплаты, 0.51558 NEB не подтверждено</strong>.</p>
+<p>Значение <code>totalBalance</code> в API пула составило 4.03599 NEB и включает прошлые выплаты. С учётом неподтверждённых начислений всего на аккаунт пула заработано 4.55157 NEB. В эту сумму также вошли начисления за два ко�
+
+        <br>
+        <a href="https://ru.simeononsecurity.com/articles/neb-vs-pearl-rtx-3070-mining-profitability/">Read More at https://ru.simeononsecurity.com/</a>
+                            
+        
+
+      ]]>
+      </content:encoded>
+    </item>
+    
+    <item>
+      <title>Как выбрать локальную модель ИИ без цензуры</title>
+      <link>https://ru.simeononsecurity.com/articles/choosing-uncensored-local-llm-models/</link>
+      <pubDate>Sun, 15 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://ru.simeononsecurity.com/articles/choosing-uncensored-local-llm-models/</guid>
+      <description>Сравнивайте локальные варианты по завершённым ответам, сохранённым возможностям, использованию контекста, квантованию и требованиям к VRAM.</description>
+      <content:encoded>
+      <![CDATA[
+        
+            <img src="https://ru.simeononsecurity.com/img/cover/local-ai-2026-qwen3-8-bonsai-2-27b-models.webp">
+            
+        
+
+        <br>
+        <a href="https://ru.simeononsecurity.com/articles/choosing-uncensored-local-llm-models/">Read the full article at https://ru.simeononsecurity.com/</a>
+
+        <p><strong>Выбор модели:</strong> оценивайте каждый вариант по полезным ответам, которые он завершает, сохранённому качеству и объёму памяти, необходимому для вашей нагрузки. Низкое число отказов или популярная карточка модели не подтверждают такие результаты.</p>
+<p>У обозначения <strong>без цензуры</strong> нет стандартной шкалы производительности. Публикаторы моделей используют его для разных изменений весов, дообучений и шаблонов чата. Сравнивайте каждый вариант с исходной моделью и проверяйте задачи, которые собираетесь выполнять.</p>
+<script>
+
+function loadLiteYouTubeScript() {
+  
+  if (document.querySelector('script[src^="/p/jsdelivr/npm/@justinribeiro/lite-youtube@1.5.0/lite-youtube.js"]')) {
+      console.log('Lite YouTube script is already loaded.');
+      return; 
+  }
+
+  
+  var scriptTag = document.createElement('script');
+  scriptTag.src = '/p/jsdelivr/npm/@justinribeiro/lite-youtube@1.5.0/lite-youtube.js';
+  scriptTag.setAttribute('defer', '');
+  scriptTag.setAttribute('type', 'module');
+  scriptTag.setAttribute('fetchpriority', 'low');
+
+  
+  document.body.appendChild(scriptTag);
+}
+
+
+document.addEventListener('DOMContentLoaded', function () {
+  
+  if (typeof yieldToMain === 'function') {
+    yieldToMain(loadLiteYouTubeScript, "user-visible");
+  } else {
+    loadLiteYouTubeScript();
+  }
+});
+</script>
+<style scoped>
+  .lite-youtube-fallback {
+    aspect-ratio: 16 / 9;  
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 1em;
+    padding: 1em;
+    background-color: #000;
+    color: #fff;
+    text-decoration: none;
+  }
+  
+   
+  .lite-youtube-fallback::before {
+    display: block;
+    content: '';
+    border: solid transparent;
+    border-width: 2em 0 2em 3em;
+    border-left-color: red;
+  }
+  
+  .lite-youtube-fallback:hover::before {
+    border-left-color: #fff;
+  }
+  
+  .lite-youtube-fallback:focus {
+    outline: 2px solid red;
+  }
+</style><div itemscope itemtype="http://schema.org/VideoObject http://schema.org/LearningResource" style="position: relative; padding-bottom: 5
+
+        <br>
+        <a href="https://ru.simeononsecurity.com/articles/choosing-uncensored-local-llm-models/">Read More at https://ru.simeononsecurity.com/</a>
+                            
+        
+
+      ]]>
+      </content:encoded>
+    </item>
+    
+    <item>
+      <title>Откат Home Assistant Core 2026.11 до 2026.10.4: исправление версии 3 хранилища HTTP</title>
+      <link>https://ru.simeononsecurity.com/articles/home-assistant-yellow-core-rollback-http-recovery/</link>
+      <pubDate>Sun, 15 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://ru.simeononsecurity.com/articles/home-assistant-yellow-core-rollback-http-recovery/</guid>
+      <description>Исправьте ошибку версии 3 хранилища HTTP после отката Home Assistant Core 2026.11 до 2026.10.4 на Yellow. В статье приведены защищённые команды и проверенные результаты.</description>
+      <content:encoded>
+      <![CDATA[
+        
+            <img src="https://ru.simeononsecurity.com/img/cover/home-assistant-yellow-core-rollback-http-recovery.webp">
+            
+        
+
+        <br>
+        <a href="https://ru.simeononsecurity.com/articles/home-assistant-yellow-core-rollback-http-recovery/">Read the full article at https://ru.simeononsecurity.com/</a>
+
+        <p>Неудачное обновление Home Assistant Core 2026.11 откатило мой Yellow CM4 до версии 2026.10.4. Yellow оставался доступен в сети, но перестал показывать панель. После отката файл настроек HTTP остался в версии хранилища 3.1, а Core 2026.10.4 поддерживает версию 2.2. Я сохранил файл, преобразовал его копию с помощью строгих проверок, восстановил доступ по HTTP, а затем обновил Core до версии 2026.11.1.</p>
+<h2 id="главное">
+  <a href="#%d0%b3%d0%bb%d0%b0%d0%b2%d0%bd%d0%be%d0%b5" title="Главное">Главное</a>
+  <a href="#%d0%b3%d0%bb%d0%b0%d0%b2%d0%bd%d0%be%d0%b5" class="h-anchor" aria-hidden="true" title="Главное">#</a>
+</h2>
+<ul>
+<li><strong>Подтвердите несовместимость.</strong> Сопоставьте ошибку в журнале Core с установленной версией и версией хранилища HTTP.</li>
+<li><strong>Сохраните файл.</strong> До восстановления оставьте неизменённую копию и резервную копию за пределами устройства.</li>
+<li><strong>Проверьте результат.</strong> Проверьте состояние Core, сохранённый порт прослушивания, панель и установленную версию.</li>
+</ul>
+<p><strong>Исправление именно для этого случая:</strong> 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Сохраните файл HTTP">
+    <meta itemprop="url" content="#preserve-recovery-options">
+    <a href="#preserve-recovery-options"
+    
+        rel="follow me"
+    >Сохраните файл HTTP</a>
+</span>
+, 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+        <br>
+        <a href="https://ru.simeononsecurity.com/articles/home-assistant-yellow-core-rollback-http-recovery/">Read More at https://ru.simeononsecurity.com/</a>
+                            
+        
+
+      ]]>
+      </content:encoded>
+    </item>
+    
+    <item>
+      <title>Совместимость блоков питания Octominer X12 Ultra: испытание Chicony и LiteOn</title>
+      <link>https://ru.simeononsecurity.com/articles/octominer-x12-ultra-psu-compatibility/</link>
+      <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://ru.simeononsecurity.com/articles/octominer-x12-ultra-psu-compatibility/</guid>
+      <description>Испытание Octominer X12 Ultra с пятью вентиляторами и тремя блоками питания показало, что блок Chicony запустил систему, а проверенные LiteOn загорелись оранжевым и не запустились.</description>
+      <content:encoded>
+      <![CDATA[
+        
+            <img src="https://ru.simeononsecurity.com/img/cover/octominer-x12-ultra-psu-compatibility.webp">
+            
+        
+
+        <br>
+        <a href="https://ru.simeononsecurity.com/articles/octominer-x12-ultra-psu-compatibility/">Read the full article at https://ru.simeononsecurity.com/</a>
+
+        <p><strong>Блок Chicony R12-1K6P2A запустил мой Octominer X12 Ultra с пятью вентиляторами и тремя блоками питания.</strong> Проверенные LiteOn PS-2142-2L сначала показывали зелёный индикатор, затем он менялся на оранжевый, а система не запускалась. Этот результат относится к моему экземпляру с платой питания <strong>OCTOMINER (12PIN) 3x DPS1200 rev. 20</strong>. Одинаковая мощность или упоминание в списке для отдельной платы-переходника X12 не подтверждают совместимость с платой Octominer.</p>
+<p>Корпус продавался в <strong>конфигурации на 3 600 Вт</strong> с тремя отсеками для блоков питания. 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Octominer указывает вариант с тремя блоками по 1 200 Вт">
+    <meta itemprop="url" content="https://octominer.eu/product/octominer-x12-ultra-used/">
+    <a href="https://octominer.eu/product/octominer-x12-ultra-used/"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >Octominer указывает вариант с тремя блоками по 1 200 Вт</a>
+</span>
+ для X12 Ultra, наряду с другими конфигурациями. Перед применением этих результатов проверьте маркировку и плату питания своего устройства.</p>
+<h2 id="результаты-испытаний">
+  <a href="#%d1%80%d0%b5%d0%b7%d1%83%d0%bb%d1%8c%d1%82%d0%b0%d1%82%d1%8b-%d0%b8%d1%81%d0%bf%d1%8b%d1%82%d0%b0%d0%bd%d0%b8%d0%b9" title="Результаты испытаний">Результаты испытаний</a>
+  <a href="#%d1%80%d0%b5%d0%b7%d1%83%d0%bb%d1%8c%d1%82%d0%b0%d1%82
+
+        <br>
+        <a href="https://ru.simeononsecurity.com/articles/octominer-x12-ultra-psu-compatibility/">Read More at https://ru.simeononsecurity.com/</a>
+                            
+        
+
+      ]]>
+      </content:encoded>
+    </item>
+    
+    <item>
+      <title>Proxmox VE 9: уменьшение использования виртуального диска и возврат места</title>
+      <link>https://ru.simeononsecurity.com/articles/proxmox-ve-9-virtual-disk-space-reclamation/</link>
+      <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://ru.simeononsecurity.com/articles/proxmox-ve-9-virtual-disk-space-reclamation/</guid>
+      <description>Сократите использование хранилища VM и LXC в Proxmox VE 9. Сравните форматы дисков и серверные хранилища, включите discard, выполните trim в гостевых Windows и Linux, проверьте снимки перед возвратом места.</description>
+      <content:encoded>
+      <![CDATA[
+        
+            <img src="https://ru.simeononsecurity.com/img/cover/proxmox-ve-9-virtual-disk-space-reclamation.webp">
+            
+        
+
+        <br>
+        <a href="https://ru.simeononsecurity.com/articles/proxmox-ve-9-virtual-disk-space-reclamation/">Read the full article at https://ru.simeononsecurity.com/</a>
+
+        <p><strong>Уменьшение размера файловой системы гостевой системы не всегда сокращает расходы на хранилище Proxmox.</strong> Чтобы освободить место на хосте, нужен диск с тонким выделением, работающий путь discard для VM и базовое хранилище без блоков, удерживаемых снимками. В этом руководстве рассматриваются настройки и проверки VM и контейнеров LXC в Proxmox VE 9.</p>
+<h2 id="главное">
+  <a href="#%d0%b3%d0%bb%d0%b0%d0%b2%d0%bd%d0%be%d0%b5" title="Главное">Главное</a>
+  <a href="#%d0%b3%d0%bb%d0%b0%d0%b2%d0%bd%d0%be%d0%b5" class="h-anchor" aria-hidden="true" title="Главное">#</a>
+</h2>
+<ul>
+<li><strong>Сначала выберите базовое хранилище.</strong> Заявленный размер виртуального диска отличается от объема, выделенного на хосте, только при поддержке тонкого выделения форматом образа или серверным хранилищем.</li>
+<li><strong>Включите discard для VM, затем запустите trim в гостевой системе.</strong> Windows ReTrim и Linux <code>fstrim</code> передают запросы для неиспользуемых блоков через виртуальный диск.</li>
+<li><strong>Отдельно проверьте снимки и резервные копии.</strong> Старые блоки остаются выделенными, пока на них ссылается снимок. Для файлов резервных копий и фрагментов PBS действуют отдельные правила хранения.</li>
+<li><strong>Учитывайте тип точек монтирования LXC.</strong> Управляемые rootfs и тома точек монтирования, bind-монтирования и монтирования устройств имеют разные правила владения и резервного копирования.</li>
+</ul>
+<h2 id="перед-началом">
+  <a href="#%d0%bf%d0%b5%d1%80%d0%b5%d0%b4-%d0%bd%d0%b0%d1%87%d0%b0%d0%bb%d0%be%d0%bc" title="Перед началом">Перед начало
+
+        <br>
+        <a href="https://ru.simeononsecurity.com/articles/proxmox-ve-9-virtual-disk-space-reclamation/">Read More at https://ru.simeononsecurity.com/</a>
+                            
+        
+
+      ]]>
+      </content:encoded>
+    </item>
+    
+    <item>
+      <title>Tailscale Aperture: настройка ИИ-клиентов для инференса и MCP в 2026 году</title>
+      <link>https://ru.simeononsecurity.com/articles/tailscale-aperture-client-setup-guide/</link>
+      <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://ru.simeononsecurity.com/articles/tailscale-aperture-client-setup-guide/</guid>
+      <description>Направляйте запросы к моделям и инструменты MCP через Tailscale Aperture. Настройте Codex, Claude Code, Claude Desktop, OpenCode и Hermes на другом устройстве или шлюзе.</description>
+      <content:encoded>
+      <![CDATA[
+        
+            <img src="https://ru.simeononsecurity.com/img/cover/tailscale-aperture-agent-setup.webp">
+            
+        
+
+        <br>
+        <a href="https://ru.simeononsecurity.com/articles/tailscale-aperture-client-setup-guide/">Read the full article at https://ru.simeononsecurity.com/</a>
+
+        <h2 id="введение">
+  <a href="#%d0%b2%d0%b2%d0%b5%d0%b4%d0%b5%d0%bd%d0%b8%d0%b5" title="Введение">Введение</a>
+  <a href="#%d0%b2%d0%b2%d0%b5%d0%b4%d0%b5%d0%bd%d0%b8%d0%b5" class="h-anchor" aria-hidden="true" title="Введение">#</a>
+</h2>
+<p>Tailscale Aperture предоставляет ИИ-клиентам единый шлюз в tailnet для инференса моделей и инструментов Model Context Protocol (MCP). Каждый клиент должен использовать маршрут, соответствующий его протоколу API. Инструменты MCP используют отдельную конечную точку, а разрешения Aperture определяют, к каким моделям и коннекторам может обращаться каждая идентичность Tailscale.</p>
+<p>В этом руководстве описана настройка Codex, Claude Code, Claude Desktop, OpenCode и Hermes в macOS, Linux и Windows. Здесь разобраны параметры CLI и настольных приложений, показано, как найти доступные вашей идентичности ID моделей, а также приведён обезличенный запрос, который можно использовать при настройке другого устройства или экземпляра Aperture.</p>
+<p><strong>Выбор маршрута:</strong> Пути конечных точек зависят от шлюза и протокола API. Маршрут Responses, например <code>/codex</code>, не обслуживает трафик Anthropic Messages или MCP. Проверьте имя узла шлюза и маршрут инференса для каждого клиента. Перед изменением настроек клиента найдите ID моделей через собственный доступ к Aperture.</p>
+<h2 id="главное">
+  <a href="#%d0%b3%d0%bb%d0%b0%d0%b2%d0%bd%d0%be%d0%b5" title="Главное">Главное</a>
+  <a href="#%d0%b3%d0%bb%d0%b0%d0%b2%d0%bd%d0%be%d0%b5" class="h-anchor" aria-hidden="true" title="Главное">#</a>
+</h2>
+<ul>
+<li><strong>Трафику моделей</strong> нужен маршрут API для протокола клиента.</li>
+<li><strong>Трафик MCP</strong> использует �
+
+        <br>
+        <a href="https://ru.simeononsecurity.com/articles/tailscale-aperture-client-setup-guide/">Read More at https://ru.simeononsecurity.com/</a>
+                            
+        
+
+      ]]>
+      </content:encoded>
+    </item>
+    
+    <item>
+      <title>Self-Hosted Hindsight: локальная память агентов и приватная маршрутизация моделей</title>
+      <link>https://ru.simeononsecurity.com/articles/self-hosted-hindsight/</link>
+      <pubDate>Sun, 08 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://ru.simeononsecurity.com/articles/self-hosted-hindsight/</guid>
+      <description>Разбор одного развертывания Hindsight на собственном оборудовании, наблюдавшихся локальных маршрутов Qwen и выделения GPU для отдельных запросов без подписки на облачный инференс на проверенных путях.</description>
+      <content:encoded>
+      <![CDATA[
+        
+            <img src="https://ru.simeononsecurity.com/img/cover/self-hosted-hindsight-local-model-routing.webp">
+            
+        
+
+        <br>
+        <a href="https://ru.simeononsecurity.com/articles/self-hosted-hindsight/">Read the full article at https://ru.simeononsecurity.com/</a>
+
+        <p><strong>Наша служба памяти Hindsight работает на оборудовании под нашим контролем.</strong> Механизм памяти, база данных, модель эмбеддингов и переранжировщик работают в одном развертывании на собственном хостинге. Hindsight отправляет запросы на генерацию через частный шлюз. Проверенный общий бэкенд Qwen и протестированный маршрут обновления страниц используют локальные серверы моделей без подписки на облачный инференс.</p>
+<p>Здесь описано одно работающее развертывание. <strong>Самостоятельный хостинг не означает работу без сети.</strong> VPN использует внешнюю службу координации, а образы программ и веса моделей нужно загружать. Это утверждение относится к обработке памяти и инференсу моделей, но не ко всем сетевым подключениям наших устройств или других инструментов агентов.</p>
+<h2 id="главное">
+  <a href="#%d0%b3%d0%bb%d0%b0%d0%b2%d0%bd%d0%be%d0%b5" title="Главное">Главное</a>
+  <a href="#%d0%b3%d0%bb%d0%b0%d0%b2%d0%bd%d0%be%d0%b5" class="h-anchor" aria-hidden="true" title="Главное">#</a>
+</h2>
+<ul>
+<li><strong>Hindsight управляет рабочим процессом памяти.</strong> Контейнер Docker предоставляет API, рабочие процессы и плоскость управления, а данные банков хранятся в постоянном томе.</li>
+<li><strong>Небольшие модели поиска работают локально.</strong> Эмбеддинги и переранжирование выполняются в процессе Hindsight на CPU.</li>
+<li><strong>Qwen генерирует текст.</strong> Операции Retain, Reflect и Consolidation обращаются к частному псевдониму Qwen3.5-4B с выключенным рассуждением и ограниченным объемом вывода. 
+
+        <br>
+        <a href="https://ru.simeononsecurity.com/articles/self-hosted-hindsight/">Read More at https://ru.simeononsecurity.com/</a>
+                            
+        
+
+      ]]>
+      </content:encoded>
+    </item>
+    
+    <item>
+      <title>Open WebUI v0.12.4: контрольный список обновления и управления доступом 2026</title>
+      <link>https://ru.simeononsecurity.com/articles/open-webui-v0-12-4-upgrade-access-control-checklist/</link>
+      <pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://ru.simeononsecurity.com/articles/open-webui-v0-12-4-upgrade-access-control-checklist/</guid>
+      <description>Создайте резервную копию и обновите Open WebUI до v0.12.4. Затем проверьте совместный доступ к чатам, разрешения на экспорт, права на ресурсы, учетные записи и сетевой доступ.</description>
+      <content:encoded>
+      <![CDATA[
+        
+            
+            
+            
+        
+
+        <br>
+        <a href="https://ru.simeononsecurity.com/articles/open-webui-v0-12-4-upgrade-access-control-checklist/">Read the full article at https://ru.simeononsecurity.com/</a>
+
+        <p><strong>Open WebUI v0.12.4 содержит исправления безопасности, которые сопровождающие проекта пока не перечислили.</strong> В примечаниях к выпуску рекомендуется своевременно обновлять установки и говорится, что бюллетени появятся после присвоения CVE. Перечисленные ниже изменения совместного доступа к чатам и разрешений видны в примечаниях к выпуску, но не составляют полный список нераскрытых исправлений безопасности. 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Примечания к выпуску Open WebUI v0.12.4">
+    <meta itemprop="url" content="https://github.com/open-webui/open-webui/releases/tag/v0.12.4">
+    <a href="https://github.com/open-webui/open-webui/releases/tag/v0.12.4"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >Примечания к выпуску Open WebUI v0.12.4</a>
+</span>
+</p>
+<h2 id="краткие-выводы">
+  <a href="#%d0%ba%d1%80%d0%b0%d1%82%d0%ba%d0%b8%d0%b5-%d0%b2%d1%8b%d0%b2%d0%be%d0%b4%d1%8b" title="Краткие выводы">Краткие выводы</a>
+  <a href="#%d0%ba%d1%80%d0%b0%d1%82%d0%ba%d0%b8%d0%b5-%d0%b2%d1%8b%d0%b2%d0%be%d0%b4%d1%8b" class="h-anchor" aria-hidden="true" title="Краткие выводы">#</a>
+</h2>
+<ul>
+<li><strong>Сначала создайте резервную копию.</strong> До изменения приложения сохраните копию тома данных или базы данных и загруженных файлов, которую можно восстановить.</li>
+<li><strong>Зафиксируйте официальный выпуск.</strong> Для стандартного образа Docker использу
+
+        <br>
+        <a href="https://ru.simeononsecurity.com/articles/open-webui-v0-12-4-upgrade-access-control-checklist/">Read More at https://ru.simeononsecurity.com/</a>
+                            
+        
+
+      ]]>
+      </content:encoded>
+    </item>
+    
+    <item>
+      <title>Thunderbird 153.6: утечка учетных данных NTLM в Windows и обновление (2026)</title>
+      <link>https://ru.simeononsecurity.com/articles/thunderbird-153-6-windows-credential-exposure/</link>
+      <pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://ru.simeononsecurity.com/articles/thunderbird-153-6-windows-credential-exposure/</guid>
+      <description>Две серьезные уязвимости Thunderbird могут раскрыть данные аутентификации NTLM в Windows при отображении специально подготовленного письма. Узнайте о двух сценариях, проверьте версию и ограничьте исходящий SMB-трафик во время обновления.</description>
+      <content:encoded>
+      <![CDATA[
+        
+            
+            
+            
+        
+
+        <br>
+        <a href="https://ru.simeononsecurity.com/articles/thunderbird-153-6-windows-credential-exposure/">Read the full article at https://ru.simeononsecurity.com/</a>
+
+        <p>Mozilla устранила в Thunderbird 153.6 две <strong>серьезные уязвимости, раскрывавшие учетные данные Windows</strong>. Для запуска одного из сетевых запросов, описанных в 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="MFSA 2026-122">
+    <meta itemprop="url" content="https://www.mozilla.org/en-US/security/advisories/mfsa2026-122/">
+    <a href="https://www.mozilla.org/en-US/security/advisories/mfsa2026-122/"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >MFSA 2026-122</a>
+</span>
+, было достаточно отобразить специально подготовленное письмо. В бюллетене говорится о возможном раскрытии данных NTLM, а не о подтвержденной компрометации учетных данных каждого получателя.</p>
+<h2 id="главное">
+  <a href="#%d0%b3%d0%bb%d0%b0%d0%b2%d0%bd%d0%be%d0%b5" title="Главное">Главное</a>
+  <a href="#%d0%b3%d0%bb%d0%b0%d0%b2%d0%bd%d0%be%d0%b5" class="h-anchor" aria-hidden="true" title="Главное">#</a>
+</h2>
+<ul>
+<li><strong>CVE-2026-118174</strong> затрагивала размещенное на внешнем сервере вложение с ключом OpenPGP. При отображении письма запускался запрос без участия пользователя, даже если удаленное содержимое было заблокировано.</li>
+<li><strong>CVE-2026-118176</strong> затрагивала специально сформированный URL <code>mailbox:</code> с UNC-путем увеличенной длины. При отображении письма устанавливалось SMB-соединение с сервером, выбранным отправителем.</li>
+<li><strong>Обновите Thunderbird в Windows</stro
+
+        <br>
+        <a href="https://ru.simeononsecurity.com/articles/thunderbird-153-6-windows-credential-exposure/">Read More at https://ru.simeononsecurity.com/</a>
+                            
+        
+
+      ]]>
+      </content:encoded>
+    </item>
+    
+    <item>
+      <title>Обновление безопасности Chrome 156: проверка октябрьского исправления</title>
+      <link>https://ru.simeononsecurity.com/articles/chrome-156-patch-verification-guide/</link>
+      <pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://ru.simeononsecurity.com/articles/chrome-156-patch-verification-guide/</guid>
+      <description>Проверьте выпуск Chrome 156 от 27 октября на Windows, macOS, Linux и Android. Сверьте установленную сборку, завершите ожидающий перезапуск и отдельно проверьте управляемые устройства.</description>
+      <content:encoded>
+      <![CDATA[
+        
+            <img src="https://ru.simeononsecurity.com/img/cover/cybersecurity-padlock-shield.webp">
+            
+        
+
+        <br>
+        <a href="https://ru.simeononsecurity.com/articles/chrome-156-patch-verification-guide/">Read the full article at https://ru.simeononsecurity.com/</a>
+
+        <p><strong>В выпуске Chrome для исправления проблем безопасности от 27 октября 2026 года</strong> перечислено 52 исправления. Чтобы проверить установку, сравните полную версию с выпуском для вашей операционной системы, затем перезапустите Chrome, чтобы завершить ожидающее обновление. Объявленная версия не доказывает, что устройство уже получило обновление. (
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Выпуск Chrome для компьютеров">
+    <meta itemprop="url" content="https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_0562499947.html">
+    <a href="https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_0562499947.html"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >Выпуск Chrome для компьютеров</a>
+</span>
+)</p>
+<h2 id="какая-версия-должна-отображаться">
+  <a href="#%d0%ba%d0%b0%d0%ba%d0%b0%d1%8f-%d0%b2%d0%b5%d1%80%d1%81%d0%b8%d1%8f-%d0%b4%d0%be%d0%bb%d0%b6%d0%bd%d0%b0-%d0%be%d1%82%d0%be%d0%b1%d1%80%d0%b0%d0%b6%d0%b0%d1%82%d1%8c%d1%81%d1%8f" title="Какая версия должна отображаться?">Какая версия должна отображаться?</a>
+  <a href="#%d0%ba%d0%b0%d0%ba%d0%b0%d1%8f-%d0%b2%d0%b5%d1%80%d1%81%d0%b8%d1%8f-%d0%b4%d0%be%d0%bb%d0%b6%d0%bd%d0%b0-%d0%be%d1%82%d0%be%d0%b1%d1%80%d0%b0%d0%b6%d0%b0%d1%82%d1%8c%d1%81%d1%8f" class="h-anchor" aria-hidden="true" title="Какая версия должна отображаться?">#</a>
+</h2>
+<p>27 октября 2026 года Google опубликовала следующие версии канала Stable. В выпуске для компьютеров указаны отдельные
+
+        <br>
+        <a href="https://ru.simeononsecurity.com/articles/chrome-156-patch-verification-guide/">Read More at https://ru.simeononsecurity.com/</a>
+                            
+        
+
+      ]]>
+      </content:encoded>
+    </item>
+    
+    <item>
+      <title>Соберите домашнюю лабораторию за 10 уровней: от Pi-hole до локального ИИ</title>
+      <link>https://ru.simeononsecurity.com/articles/build-home-lab-10-levels/</link>
+      <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://ru.simeononsecurity.com/articles/build-home-lab-10-levels/</guid>
+      <description>Соберите домашнюю лабораторию в десять практических этапов: от DNS-фильтрации всей сети до локального ИИ, с описанием оборудования, затрат, навыков и компромиссов для каждого уровня.</description>
+      <content:encoded>
+      <![CDATA[
+        
+            <img src="https://ru.simeononsecurity.com/img/cover/build-home-lab-10-levels.webp">
+            
+        
+
+        <br>
+        <a href="https://ru.simeononsecurity.com/articles/build-home-lab-10-levels/">Read the full article at https://ru.simeononsecurity.com/</a>
+
+        <h1 id="соберите-домашнюю-лабораторию-за-10-уровней-от-pi-hole-до-локального-ии">
+  <a href="#%d1%81%d0%be%d0%b1%d0%b5%d1%80%d0%b8%d1%82%d0%b5-%d0%b4%d0%be%d0%bc%d0%b0%d1%88%d0%bd%d1%8e%d1%8e-%d0%bb%d0%b0%d0%b1%d0%be%d1%80%d0%b0%d1%82%d0%be%d1%80%d0%b8%d1%8e-%d0%b7%d0%b0-10-%d1%83%d1%80%d0%be%d0%b2%d0%bd%d0%b5%d0%b9-%d0%be%d1%82-pi-hole-%d0%b4%d0%be-%d0%bb%d0%be%d0%ba%d0%b0%d0%bb%d1%8c%d0%bd%d0%be%d0%b3%d0%be-%d0%b8%d0%b8" title="Соберите домашнюю лабораторию за 10 уровней: от Pi-hole до локального ИИ">Соберите домашнюю лабораторию за 10 уровней: от Pi-hole до локального ИИ</a>
+  <a href="#%d1%81%d0%be%d0%b1%d0%b5%d1%80%d0%b8%d1%82%d0%b5-%d0%b4%d0%be%d0%bc%d0%b0%d1%88%d0%bd%d1%8e%d1%8e-%d0%bb%d0%b0%d0%b1%d0%be%d1%80%d0%b0%d1%82%d0%be%d1%80%d0%b8%d1%8e-%d0%b7%d0%b0-10-%d1%83%d1%80%d0%be%d0%b2%d0%bd%d0%b5%d0%b9-%d0%be%d1%82-pi-hole-%d0%b4%d0%be-%d0%bb%d0%be%d0%ba%d0%b0%d0%bb%d1%8c%d0%bd%d0%be%d0%b3%d0%be-%d0%b8%d0%b8" class="h-anchor" aria-hidden="true" title="Соберите домашнюю лабораторию за 10 уровней: от Pi-hole до локального ИИ">#</a>
+</h1>
+<p><strong>Домашняя лаборатория</strong> — это набор компьютеров и служб, которые вы запускаете для решения повседневных задач и изучения реальных систем. Можно блокировать рекламу, автоматизировать освещение, хранить семейные медиаматериалы или тестировать виртуальные машины. <strong>Начните с одной полезной задачи.</strong> Добавляйте оборудование, когда появится реальное ограничение.</p>
+<p>Руководство начинается с небольшого Raspberry Pi с Pi-hole и доходит до сервера с локальными моделями ИИ. <strong>Каждый уровень добавляет возможности и новые обязанности.</strong> Оценки затрат используют примерное энергопотребление и условную цену $0.15 за киловатт-час. Проверьте местный тариф и измерьте
+
+        <br>
+        <a href="https://ru.simeononsecurity.com/articles/build-home-lab-10-levels/">Read More at https://ru.simeononsecurity.com/</a>
+                            
+        
+
+      ]]>
+      </content:encoded>
+    </item>
+    
+    <item>
+      <title>Локальные тесты моделей Hermes: какие сочетания GPU и моделей я бы выбрал</title>
+      <link>https://ru.simeononsecurity.com/articles/hermes-local-model-gpu-qualification-2026/</link>
+      <pubDate>Sat, 24 Oct 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://ru.simeononsecurity.com/articles/hermes-local-model-gpu-qualification-2026/</guid>
+      <description>Мои рекомендации по моделям Hermes основаны на тестах длинного контекста, инструментов, потоковой передачи и зрения на системах RTX 5060 Ti, RTX 2000E Ada, RTX 3060 Ti и RTX 3070.</description>
+      <content:encoded>
+      <![CDATA[
+        
+            <img src="https://ru.simeononsecurity.com/img/cover/hermes-local-model-gpu-benchmarks.webp">
+            
+        
+
+        <br>
+        <a href="https://ru.simeononsecurity.com/articles/hermes-local-model-gpu-qualification-2026/">Read the full article at https://ru.simeononsecurity.com/</a>
+
+        <p>Для задач Hermes с длинным контекстом я бы начал с Qwen3.5 35B на двух RTX 5060 Ti по 16 ГБ. Проверенный маршрут сохранил 239 153 входных токена через LiteLLM и прошел отдельные проверки инструментов, потоковой передачи, зрения, очереди запросов и отмены. Qwen3.6 подойдет как вариант на одной карте. На системах RTX 3060 Ti и RTX 3070 я бы начал с Qwen3.5 2B или 4B.</p>
+<p>Эти рекомендации основаны на запуске моделей через пути инференса, которыми пользуется агент. Я проверил сохранение длинного ввода, циклы вызова инструментов, потоковые ответы, вопросы по изображениям и выгрузку модели. Также я проверил режимы и настройки памяти, потому что успешная загрузка мало говорит о пользе модели при долгом запросе агента.</p>
+<p>Для работы агента с инструментами Hermes требует не менее 64 000 токенов контекста. Порогом длинного контекста я выбрал 65 536 фактически обработанных входных токенов. Число входных токенов важнее размера контекста, заявленного сервером. (
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Документация провайдера Hermes Agent">
+    <meta itemprop="url" content="https://github.com/NousResearch/hermes-agent/blob/main/website/docs/integrations/providers.md">
+    <a href="https://github.com/NousResearch/hermes-agent/blob/main/website/docs/integrations/providers.md"
+    
+        
+            
+                
+                    rel="noopener
+
+        <br>
+        <a href="https://ru.simeononsecurity.com/articles/hermes-local-model-gpu-qualification-2026/">Read More at https://ru.simeononsecurity.com/</a>
+                            
+        
+
+      ]]>
+      </content:encoded>
+    </item>
+    
+    <item>
+      <title>Гибридный парк ИИ-агентов изнутри: Hermes, LiteLLM и Tailscale</title>
+      <link>https://ru.simeononsecurity.com/articles/hybrid-agentic-ai-fleet-tailscale-litellm-hermes/</link>
+      <pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://ru.simeononsecurity.com/articles/hybrid-agentic-ai-fleet-tailscale-litellm-hermes/</guid>
+      <description>Узнайте о проверенном локальном парке ИИ с загрузкой по запросу и его ступенчатой плоскости управления T0–T4 на базе Hermes, LiteLLM, Tailscale Aperture и майнинга Pearl.</description>
+      <content:encoded>
+      <![CDATA[
+        
+            <img src="https://ru.simeononsecurity.com/img/cover/hybrid-agentic-ai-fleet-tailscale-litellm-hermes.webp">
+            
+        
+
+        <br>
+        <a href="https://ru.simeononsecurity.com/articles/hybrid-agentic-ai-fleet-tailscale-litellm-hermes/">Read the full article at https://ru.simeononsecurity.com/</a>
+
+        <p><strong>Мы развернули локальный парк GPU с выделением ресурсов под отдельные запросы и спроектировали гибридную плоскость управления.</strong> Проверенный путь начинается в LiteLLM, выбирает группу моделей и загружает одну локальную модель на одну GPU за раз. Политика уровней Hermes предложена, а артефакт конфигурации Tailscale Aperture готов к следующему интеграционному тесту. Ни одно из решений не проверено как часть единого сквозного маршрута.</p>
+<p>Простаивающие карты майнят Pearl. Запрос ИИ приостанавливает майнинг только на выделенной карте, обслуживает запрос, выгружает модель и возвращает карту майнеру.</p>
+<h2 id="основные-выводы">
+  <a href="#%d0%be%d1%81%d0%bd%d0%be%d0%b2%d0%bd%d1%8b%d0%b5-%d0%b2%d1%8b%d0%b2%d0%be%d0%b4%d1%8b" title="Основные выводы">Основные выводы</a>
+  <a href="#%d0%be%d1%81%d0%bd%d0%be%d0%b2%d0%bd%d1%8b%d0%b5-%d0%b2%d1%8b%d0%b2%d0%be%d0%b4%d1%8b" class="h-anchor" aria-hidden="true" title="Основные выводы">#</a>
+</h2>
+<ul>
+<li><strong>T0–T2 обрабатывают дорогие или сложные задачи.</strong> Эти маршруты предпочитают размещенные frontier-модели и упорядоченные цепочки резервирования.</li>
+<li><strong>T3 выполняет значительную часть локальной работы.</strong> Парк распределяет планирование, программирование, проверку и обработку изображений между моделями от 4B до 12B.</li>
+<li><strong>T4 выполняет большой объем локальных задач.</strong> Малые модели маршрутизируют, классифицируют, извлекают данные, создают эмбеддинги и выполняют ограниченные задачи программирования.</li>
+<li><strong>Каждая GPU — отдельный ре
+
+        <br>
+        <a href="https://ru.simeononsecurity.com/articles/hybrid-agentic-ai-fleet-tailscale-litellm-hermes/">Read More at https://ru.simeononsecurity.com/</a>
+                            
+        
+
+      ]]>
+      </content:encoded>
+    </item>
+    
+    <item>
+      <title>Урок 1: Hermes Agent для безопасности и автоматизации: разбор профилей, навыков и ботов</title>
+      <link>https://ru.simeononsecurity.com/hermes-local-ai-broker-course/01-hermes-agent-overview/</link>
+      <pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://ru.simeononsecurity.com/hermes-local-ai-broker-course/01-hermes-agent-overview/</guid>
+      <description>Разберитесь в Hermes Agent и его частях: профилях, навыках, памяти, ботах, шлюзе и канбан-доске, и узнайте, когда постоянная модель лучше агента CLI для отдельного проекта.</description>
+      <content:encoded>
+      <![CDATA[
+        
+            <img src="https://ru.simeononsecurity.com/img/cover/hermes-agent-overview-security-automation.webp">
+            
+        
+
+        <br>
+        <a href="https://ru.simeononsecurity.com/hermes-local-ai-broker-course/01-hermes-agent-overview/">Read the full article at https://ru.simeononsecurity.com/</a>
+
+        <p>
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Вернуться к курсу Hermes Agent и локальный ИИ">
+    <meta itemprop="url" content="/hermes-local-ai-broker-course-start/">
+    <a href="/hermes-local-ai-broker-course-start/"
+    
+        rel="follow me"
+    >Вернуться к курсу Hermes Agent и локальный ИИ</a>
+</span>
+</p>
+<p><strong>Hermes Agent представляет собой постоянную агентную платформу, а не одно окно чата.</strong> Она даёт каждому помощнику собственный домашний каталог с отдельной конфигурацией, памятью, навыками, учётными данными и работой по расписанию. Одна установка запускает несколько именованных агентов сразу и координирует их через общую доску.</p>
+<p><strong>Агент программирования CLI для отдельного проекта живёт в одном репозитории в течение одной сессии.</strong> Hermes сохраняет состояние между сессиями и проектами, доставляет сообщения в чат-платформы и сам запускает задачи по расписанию. Эта страница определяет части, сопоставляет термины и показывает, когда постоянная модель оправдывает дополнительную настройку. Утверждения здесь основаны на документации Hermes, проверенной <strong>21 октября 2026 года</strong>.</p>
+<h2 id="ключевые-выводы">
+  <a href="#%d0%ba%d0%bb%d1%8e%d1%87%d0%b5%d0%b2%d1%8b%d0%b5-%d0%b2%d1%8b%d0%b2%d0%be%d0%b4%d1%8b" title="Ключевые выводы">Ключевые выводы</a>
+  <a href="#%d0%ba%d0%bb%d1%8e%d1%87%d0%b5%d0%b2%d1%8b%d
+
+        <br>
+        <a href="https://ru.simeononsecurity.com/hermes-local-ai-broker-course/01-hermes-agent-overview/">Read More at https://ru.simeononsecurity.com/</a>
+                            
+        
+
+      ]]>
+      </content:encoded>
+    </item>
+    
+  </channel>
+</rss>

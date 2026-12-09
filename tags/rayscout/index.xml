@@ -1,0 +1,207 @@
+
+
+
+
+
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>RayScout on simeononsecurity</title>
+    
+    
+    <image>
+      <url>https://ru.simeononsecurity.com/img/banner.webp</url>
+      <title>RayScout on simeononsecurity</title>
+      <link>https://ru.simeononsecurity.com/tags/rayscout/</link>
+    </image>
+    
+    
+    <link>https://ru.simeononsecurity.com/tags/rayscout/</link>
+
+    <description>Recent content in RayScout on simeononsecurity</description>
+    <generator>1337 H4X0R RSS GENERATOR</generator>
+    
+    <language>ru</language>
+    
+    
+
+    
+
+    
+
+    
+    <lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0000</lastBuildDate>
+    
+
+    
+        <atom:link href="https://ru.simeononsecurity.com/tags/rayscout/index.xml" rel="self" type="application/rss+xml" />
+    
+
+    
+      
+      
+      
+        
+        
+      
+      
+      
+      <item>
+        <title>RayScout на Orbic RC400L: мониторинг Wi-Fi и сотовой сети</title>
+        
+          <link>https://ru.simeononsecurity.com/articles/rayscout-orbic-rc400l-rf-monitoring/</link>
+        
+        <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+        
+          
+            
+          
+        
+        <category>
+          
+            
+              "Безопасность беспроводных сетей"
+            
+              , "Конфиденциальность"
+            
+              , "Диагностика сети"
+            
+          
+        </category>
+        <guid>https://ru.simeononsecurity.com/articles/rayscout-orbic-rc400l-rf-monitoring/</guid>
+        <comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments>
+        <description>
+        
+          Узнайте, как RayScout объединяет наблюдения Wi-Fi и сотовой сети на Orbic RC400L с оповещениями EFF Rayhunter.
+          
+        
+        </description>
+          
+          
+            
+              
+            
+          
+          
+            
+            
+              
+              
+              
+              <enclosure url="https://ru.simeononsecurity.com/img/cover/rayscout-orbic-rc400l-rf-monitoring.webp" length="42974" type="image/webp" />
+            
+          
+        </item>
+      
+      
+      
+      
+        
+        
+      
+      
+      
+      <item>
+        <title>Лаборатория конфиденциальности Orbic RC400L с Rayhunter, DagShell и RayScout</title>
+        
+          <link>https://ru.simeononsecurity.com/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/</link>
+        
+        <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+        
+          
+            
+          
+        
+        <category>
+          
+            
+              "Безопасность беспроводных сетей"
+            
+              , "Конфиденциальность"
+            
+              , "Диагностика сети"
+            
+          
+        </category>
+        <guid>https://ru.simeononsecurity.com/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/</guid>
+        <comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments>
+        <description>
+        
+          Настройте лабораторию конфиденциальности на Orbic RC400L и проверьте локальные панели Rayhunter, DagShell и RayScout.
+          
+        
+        </description>
+          
+          
+            
+              
+            
+          
+          
+            
+            
+              
+              
+              
+              <enclosure url="https://ru.simeononsecurity.com/img/cover/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab.webp" length="46566" type="image/webp" />
+            
+          
+        </item>
+      
+      
+      
+      
+        
+        
+      
+      
+      
+      <item>
+        <title>Установка RayScout на Orbic RC400L с разрешённым доступом по USB</title>
+        
+          <link>https://ru.simeononsecurity.com/articles/install-rayscout-orbic-rc400l/</link>
+        
+        <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+        
+          
+            
+          
+        
+        <category>
+          
+            
+              "Безопасность беспроводных сетей"
+            
+              , "Конфиденциальность"
+            
+              , "Диагностика сети"
+            
+          
+        </category>
+        <guid>https://ru.simeononsecurity.com/articles/install-rayscout-orbic-rc400l/</guid>
+        <comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments>
+        <description>
+        
+          Запустите демоверсию RayScout или установите хаб на Orbic RC400L с разрешённым административным доступом по USB.
+          
+        
+        </description>
+          
+          
+            
+              
+            
+          
+          
+            
+            
+              
+              
+              
+              <enclosure url="https://ru.simeononsecurity.com/img/cover/install-rayscout-orbic-rc400l.webp" length="34404" type="image/webp" />
+            
+          
+        </item>
+      
+  </channel>
+</rss>

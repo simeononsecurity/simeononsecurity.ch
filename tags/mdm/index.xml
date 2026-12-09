@@ -1,0 +1,111 @@
+
+
+
+
+
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>MDM on simeononsecurity</title>
+    
+    
+    <image>
+      <url>https://ru.simeononsecurity.com/img/banner.webp</url>
+      <title>MDM on simeononsecurity</title>
+      <link>https://ru.simeononsecurity.com/tags/mdm/</link>
+    </image>
+    
+    
+    <link>https://ru.simeononsecurity.com/tags/mdm/</link>
+
+    <description>Recent content in MDM on simeononsecurity</description>
+    <generator>1337 H4X0R RSS GENERATOR</generator>
+    
+    <language>ru</language>
+    
+    
+
+    
+
+    
+
+    
+    <lastBuildDate>Fri, 11 Aug 2023 00:00:00 +0000</lastBuildDate>
+    
+
+    
+        <atom:link href="https://ru.simeononsecurity.com/tags/mdm/index.xml" rel="self" type="application/rss+xml" />
+    
+
+    
+      
+      
+      
+        
+        
+      
+      
+      
+      <item>
+        <title>Чек-лист безопасности мобильных устройств: полное руководство</title>
+        
+          <link>https://ru.simeononsecurity.com/checklists/mobile-device-security-checklist/</link>
+        
+        <pubDate>Fri, 11 Aug 2023 00:00:00 +0000</pubDate>
+        
+          
+            
+          
+        
+        <category>
+          
+            
+              "Безопасность мобильных устройств"
+            
+              , "Защита"
+            
+              , "Конфиденциальность"
+            
+              , "Чек-лист"
+            
+              , "Шифрование устройств"
+            
+              , "Разрешения приложений"
+            
+              , "Управление мобильными устройствами"
+            
+              , "Безопасный доступ"
+            
+              , "Сетевая безопасность"
+            
+              , "Управление обновлениями"
+            
+          
+        </category>
+        <guid>https://ru.simeononsecurity.com/checklists/mobile-device-security-checklist/</guid>
+        <comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments>
+        <description>
+        
+          Изучите основные меры для повышения безопасности мобильных устройств в этом подробном чек-листе, включая шифрование устройства, управление разрешениями приложений и безопасный доступ к сети.
+          
+        
+        </description>
+          
+          
+            
+              
+            
+          
+          
+            
+            
+              
+              
+              
+              <enclosure url="https://ru.simeononsecurity.com/img/cover/mobile-device-security-checklist.webp" length="178528" type="image/webp" />
+            
+          
+        </item>
+      
+  </channel>
+</rss>

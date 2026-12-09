@@ -1,0 +1,101 @@
+
+
+
+
+
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Просмотр EXIF on simeononsecurity</title>
+    
+    
+    <image>
+      <url>https://ru.simeononsecurity.com/img/banner.webp</url>
+      <title>Просмотр EXIF on simeononsecurity</title>
+      <link>https://ru.simeononsecurity.com/genre/%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80-exif/</link>
+    </image>
+    
+    
+    <link>https://ru.simeononsecurity.com/genre/%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80-exif/</link>
+
+    <description>Recent content in Просмотр EXIF on simeononsecurity</description>
+    <generator>1337 H4X0R RSS GENERATOR</generator>
+    
+    <language>ru</language>
+    
+    
+
+    
+
+    
+
+    
+    <lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0000</lastBuildDate>
+    
+
+    
+        <atom:link href="https://ru.simeononsecurity.com/genre/%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80-exif/index.xml" rel="self" type="application/rss+xml" />
+    
+
+    
+      
+      
+      
+        
+        
+      
+      
+      
+      <item>
+        <title>Просмотр EXIF - SimeonOnSecurity</title>
+        
+          <link>https://ru.simeononsecurity.com/exif-viewer/</link>
+        
+        <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+        
+          
+            
+          
+        
+        <category>
+          
+            
+              "анализ изображений"
+            
+              , "просмотр EXIF"
+            
+              , "извлечение метаданных"
+            
+              , "информация о камере"
+            
+              , "свойства изображения"
+            
+              , "данные EXIF"
+            
+              , "метаданные изображения"
+            
+              , "инструменты для фотографии"
+            
+              , "онлайн-инструменты"
+            
+          
+        </category>
+        <guid>https://ru.simeononsecurity.com/exif-viewer/</guid>
+        <comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments>
+        <description>
+        
+          Онлайн-инструмент для просмотра EXIF-информации изображения. Извлекайте метаданные, такие как модель камеры, параметры экспозиции и GPS-координаты.
+          
+        
+        </description>
+          
+          
+            
+            
+            
+          
+          
+        </item>
+      
+  </channel>
+</rss>
