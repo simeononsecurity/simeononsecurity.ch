@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Visor EXIF on simeononsecurity</title><image><url>https://ca.simeononsecurity.com/img/banner.webp</url><title>Visor EXIF on simeononsecurity</title><link>https://ca.simeononsecurity.com/tags/visor-exif/</link></image><link>https://ca.simeononsecurity.com/tags/visor-exif/</link><description>Recent content in Visor EXIF on simeononsecurity</description><generator>1337 H4X0R RSS GENERATOR</generator><language>ca</language><lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://ca.simeononsecurity.com/tags/visor-exif/index.xml" rel="self" type="application/rss+xml"/><item><title>Visor EXIF - SimeonOnSecurity</title><link>https://ca.simeononsecurity.com/exif-viewer/</link><pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate><category>
+"anàlisi d'imatges"
+, "visor EXIF"
+, "extracció de metadades"
+, "informació de la càmera"
+, "propietats de la imatge"
+, "dades EXIF"
+, "metadades d'imatge"
+, "eines de fotografia"
+, "eines en línia"</category><guid>https://ca.simeononsecurity.com/exif-viewer/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+Eina en línia per veure la informació EXIF d'una imatge. Extreu metadades com el model de càmera, la configuració d'exposició i les coordenades GPS.</description></item></channel></rss>

@@ -1,0 +1,4701 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>simeononsecurity</title><link>https://ca.simeononsecurity.com/</link><description>Recent content on simeononsecurity</description><generator>1337 H4X0R Generator</generator><language>ca</language><lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://ca.simeononsecurity.com/fulltext.xml" rel="self" type="application/rss"/><item><title>Criptografia postquàntica i RSA: què cal migrar i què encara en bloqueja el desplegament</title><link>https://ca.simeononsecurity.com/articles/post-quantum-cryptography-rsa-migration/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://ca.simeononsecurity.com/articles/post-quantum-cryptography-rsa-migration/</guid><description>Compara els riscos quàntics per a RSA i AES, revisa les estimacions d’atac a RSA-2048 i planifica una migració postquàntica tenint en compte TLS, el suport dels proveïdors i FIPS 140-3.</description><content:encoded><![CDATA[
+        
+            <img src="https://ca.simeononsecurity.com/img/cover/post-quantum-cryptography-rsa-migration.webp">
+            
+        
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/post-quantum-cryptography-rsa-migration/">Read the full article at https://ca.simeononsecurity.com/</a>
+
+        <p>La <strong>criptografia postquàntica (PQC)</strong> substitueix els algorismes de clau pública que un ordinador quàntic prou potent podria trencar per les seves bases matemàtiques. La millora de seguretat prové de canviar el problema difícil. RSA depèn de la dificultat de factoritzar un nombre enter gran. <strong>ML-KEM</strong>, l’estàndard del NIST per establir claus postquàntiques, depèn d’un problema de retícules per al qual no es coneix cap atac pràctic amb els paràmetres estandarditzats. El xifratge simètric modern, com AES, té una funció diferent i continua formant part del disseny. 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Visió general del NIST sobre criptografia postquàntica">
+    <meta itemprop="url" content="https://www.nist.gov/cybersecurity/what-post-quantum-cryptography">
+    <a href="https://www.nist.gov/cybersecurity/what-post-quantum-cryptography"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >Visió general del NIST sobre criptografia postquàntica</a>
+</span>
+ · 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Full de ruta de transició del NIST">
+    <meta itemprop="url" content="https://csrc.nist.gov/pubs/ir/8547/final">
+    <a href="https://csrc.nist.gov/pubs/ir/8547/final"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >Full de ruta de transició del NIST</a>
+</span>
+</p>
+<p><strong>RSA-2048 és vulnerable en teoria. A 3 de desembre de 2026, no hi ha cap trencament verificat públicament d’un mòdul RSA-2048 generat 
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/post-quantum-cryptography-rsa-migration/">Read More at https://ca.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>I si RSA es trenqués avui?</title><link>https://ca.simeononsecurity.com/articles/what-if-rsa-were-broken-today/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://ca.simeononsecurity.com/articles/what-if-rsa-were-broken-today/</guid><description>Descobreix què podria exposar un trencament pràctic de RSA, quines sessions TLS conservarien la confidencialitat i com recuperar certificats, tokens i sistemes de signatura.</description><content:encoded><![CDATA[
+        
+            <img src="https://ca.simeononsecurity.com/img/cover/what-if-rsa-were-broken-today.webp">
+            
+        
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/what-if-rsa-were-broken-today/">Read the full article at https://ca.simeononsecurity.com/</a>
+
+        <p>Si algú demostrés un mètode fiable i assequible per recuperar claus privades RSA a partir de claus públiques habituals, caldria prestar atenció immediata a dues coses. <strong>Les dades enregistrades i protegides amb transport de claus RSA podrien esdevenir llegibles. Els sistemes que confien en signatures RSA podrien acceptar identitats, tokens o actualitzacions falsificats.</strong> Les sessions TLS anteriors amb Diffie-Hellman efímer conservarien la confidencialitat davant la recuperació de claus RSA per si sola, sempre que l&rsquo;intercanvi continués sent segur i els secrets de sessió haguessin estat privats. 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="RFC 10015, transport de claus TLS antic">
+    <meta itemprop="url" content="https://www.rfc-editor.org/rfc/rfc10015.html">
+    <a href="https://www.rfc-editor.org/rfc/rfc10015.html"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >RFC 10015, transport de claus TLS antic</a>
+</span>
+ · 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="RFC 9846, TLS 1.3">
+    <meta itemprop="url" content="https://www.rfc-editor.org/rfc/rfc9846.html">
+    <a href="https://www.rfc-editor.org/rfc/rfc9846.html"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >RFC 9846, TLS 1.3</a>
+</span>
+</p>
+<p>Aquest és un incident hipotètic. En l&rsquo;avaluació del 3 de desembre de 2026, l&rsquo;organisme alemany BSI no va detectar, a partir de la informació disponible, cap amenaça immediata i generalitzada per a la criptografia desplega
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/what-if-rsa-were-broken-today/">Read More at https://ca.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Instal·la RayScout en un Orbic RC400L amb accés USB autoritzat</title><link>https://ca.simeononsecurity.com/articles/install-rayscout-orbic-rc400l/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://ca.simeononsecurity.com/articles/install-rayscout-orbic-rc400l/</guid><description>Executa la demo de RayScout o instal·la el concentrador en un Orbic RC400L amb accés administratiu USB autoritzat.</description><content:encoded><![CDATA[
+        
+            <img src="https://ca.simeononsecurity.com/img/cover/install-rayscout-orbic-rc400l.webp">
+            
+        
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/install-rayscout-orbic-rc400l/">Read the full article at https://ca.simeononsecurity.com/</a>
+
+        <p>Instal·la RayScout copiant el concentrador ARMv7 del projecte a un Orbic RC400L la <strong>sessió de depuració USB existent del qual ja té accés d&rsquo;administrador</strong>. Inicia el concentrador en primer pla i obre el tauler mitjançant el reenviament USB. En un Orbic d&rsquo;origen o en un dispositiu sense accés administratiu previ, comença amb la demo d&rsquo;escriptori següent. Veuràs la mateixa interfície amb observacions simulades.</p>
+<p>Aquesta guia tracta la versió <strong>v1.0.1</strong>. Els executables d&rsquo;escriptori són instal·ladors per als sistemes operatius corresponents. El fitxer separat <code>rayscout-linux-armv7</code> és el binari del concentrador que fem servir aquí. L&rsquo;instal·lador i el README etiquetat ofereixen opcions de menú diferents, i l&rsquo;instal·lador de xarxa depèn d&rsquo;una via d&rsquo;accés privilegiat al dispositiu. El procediment de còpia directa següent fa servir la sessió USB existent. S&rsquo;ha comprovat amb el codi font etiquetat. L&rsquo;execució al dispositiu encara no s&rsquo;ha verificat. 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Versió RayScout v1.0.1">
+    <meta itemprop="url" content="https://github.com/anubisdarkwatch/RayScout/releases/tag/v1.0.1">
+    <a href="https://github.com/anubisdarkwatch/RayScout/releases/tag/v1.0.1"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >Versió RayScout v1.0.1</a>
+</span>
+</p>
+<h2 id="comprova-el-dispositiu-i-baixa-els-fitxers">
+  <a href="#comprova-el-dispositiu-i-baixa-els-fitxers" title="Comprova el dispositiu i baixa els fitxers">Comprova el dispositiu i baixa els fitxers</a>
+  <a href="#comprova-el-dispositiu-i-baixa-els-fitxers" class="h-anchor" aria-hidden="true" title="Comprova el dispositiu i baixa els fitxers">#</a>
+</h2>
+<ol>
+<li>Llegeix l&rsquo;etiqueta del maquinari. Fes servir un <strong>Orbic RC400L</strong> amb EFF Rayhunter operatiu. Un RC400LX d&rsquo;aspecte semblant o un altre dispositiu compatible amb Rayhunt
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/install-rayscout-orbic-rc400l/">Read More at https://ca.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Laboratori de privadesa Orbic RC400L amb Rayhunter, DagShell i RayScout</title><link>https://ca.simeononsecurity.com/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://ca.simeononsecurity.com/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/</guid><description>Configura un laboratori de privadesa amb Orbic RC400L i prova els taulers locals de Rayhunter, DagShell i RayScout.</description><content:encoded><![CDATA[
+        
+            <img src="https://ca.simeononsecurity.com/img/cover/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab.webp">
+            
+        
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/">Read the full article at https://ca.simeononsecurity.com/</a>
+
+        <p>Un Orbic RC400L reuneix tres funcions en un punt d&rsquo;accés LTE de butxaca. <strong>EFF Rayhunter</strong> detecta senyalització mòbil inusual. <strong>DagShell</strong> mostra les interfícies, les rutes i l&rsquo;estat de connexió del punt d&rsquo;accés. <strong>RayScout</strong> afegeix observacions de Wi-Fi i de la cel·la que dona servei, i resumeix les alertes de Rayhunter. En un banc privat de proves de penetració, les tres vistes t&rsquo;ajuden a documentar el teu equip i a entendre quina capa ha produït una troballa.</p>
+<p>Comença amb una unitat preparada o amb accés autoritzat existent. Comprova un servei cada vegada i anota què funciona després de reiniciar. El responsable de RayScout documenta el funcionament conjunt amb Rayhunter i, opcionalment, DagShell. La configuració de tres eines descrita aquí s&rsquo;ha contrastat amb la documentació i el codi font dels projectes. El rendiment i l&rsquo;estabilitat en una sola unitat encara necessiten una prova de maquinari. 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Documentació de RayScout v1.0.1">
+    <meta itemprop="url" content="https://github.com/anubisdarkwatch/RayScout/tree/v1.0.1">
+    <a href="https://github.com/anubisdarkwatch/RayScout/tree/v1.0.1"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >Documentació de RayScout v1.0.1</a>
+</span>
+</p>
+<h2 id="tres-eines-i-tres-taulers-locals">
+  <a href="#tres-eines-i-tres-taulers-locals" title="Tres eines i tres taulers locals">Tres eines i tres taulers locals</a>
+  <a href="#tres-eines-i-tres-taulers-locals" class="h-anchor" aria-hidden="true" title="Tres eines i tres taulers locals">#</a>
+</h2>
+<p>Connecta&rsquo;t a la xarxa Wi-Fi privada de l&rsquo;Orbic i introdueix l&rsquo;adreça completa, amb l&rsquo;esquema i el port. Les adreces següents pressuposen la passarel·la predeterminada del punt d&rsquo;accés i el port d&rsquo;escolta predeterminat de cada servei.</p>
+<table>
+	<thead>
+			<tr>
+					<th>Eina</th>
+					<th>Tauler
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/">Read More at https://ca.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Què veu el teu ocupador a Microsoft 365: Teams, fitxers i Copilot</title><link>https://ca.simeononsecurity.com/articles/microsoft-365-employee-monitoring/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://ca.simeononsecurity.com/articles/microsoft-365-employee-monitoring/</guid><description>Descobreix qui veu l'assistència a Teams, els fitxers de feina, els xats suprimits i els prompts de Copilot a Microsoft 365, i què canvia en un dispositiu gestionat.</description><content:encoded><![CDATA[
+        
+            <img src="https://ca.simeononsecurity.com/img/cover/microsoft-365-employee-monitoring.webp">
+            
+        
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/microsoft-365-employee-monitoring/">Read the full article at https://ca.simeononsecurity.com/</a>
+
+        <p>El teu ocupador té diverses maneres de veure <strong>l&rsquo;activitat i el contingut del teu compte laboral de Microsoft 365</strong>. L&rsquo;organitzador d&rsquo;una reunió de Teams pot veure quan t&rsquo;hi has connectat. Una persona amb un rol assignat per consultar informes pot veure el nombre dels teus missatges, i un investigador de compliment amb els permisos necessaris pot recuperar missatges conservats segons una política de retenció. Cada vista té un propòsit diferent i depèn de <strong>qui hi té accés, quins paràmetres s&rsquo;apliquen i quines dades encara existeixen</strong>. 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Informes d&rsquo;ús de Microsoft 365">
+    <meta itemprop="url" content="https://learn.microsoft.com/en-us/microsoft-365/admin/activity-reports/activity-reports">
+    <a href="https://learn.microsoft.com/en-us/microsoft-365/admin/activity-reports/activity-reports"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >Informes d&rsquo;ús de Microsoft 365</a>
+</span>
+ · 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Política d&rsquo;assistència de Teams">
+    <meta itemprop="url" content="https://learn.microsoft.com/en-us/microsoftteams/teams-analytics-and-reports/meeting-attendance-report">
+    <a href="https://learn.microsoft.com/en-us/microsoftteams/teams-analytics-and-reports/meeting-attendance-report"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >Política d&rsquo;assistència de Teams</a>
+</span>
+ · 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+   
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/microsoft-365-employee-monitoring/">Read More at https://ca.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>RayScout a l’Orbic RC400L: monitoratge de Wi-Fi i xarxes mòbils</title><link>https://ca.simeononsecurity.com/articles/rayscout-orbic-rc400l-rf-monitoring/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://ca.simeononsecurity.com/articles/rayscout-orbic-rc400l-rf-monitoring/</guid><description>Descobreix com RayScout combina observacions de Wi-Fi i xarxes mòbils de l’Orbic RC400L amb alertes d’EFF Rayhunter.</description><content:encoded><![CDATA[
+        
+            <img src="https://ca.simeononsecurity.com/img/cover/rayscout-orbic-rc400l-rf-monitoring.webp">
+            
+        
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/rayscout-orbic-rc400l-rf-monitoring/">Read the full article at https://ca.simeononsecurity.com/</a>
+
+        <p>RayScout converteix l’Orbic RC400L en un tauler local per observar Wi-Fi i xarxes mòbils. El projecte independent en Go d’AnubisDarkwatch funciona al costat d’EFF Rayhunter i importa alertes seleccionades de Rayhunter. El benefici principal és el context. Veus l’entorn sense fil proper i les troballes de Rayhunter en un sol lloc, i després obres Rayhunter per revisar el registre mòbil original. 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Projecte RayScout">
+    <meta itemprop="url" content="https://github.com/anubisdarkwatch/RayScout">
+    <a href="https://github.com/anubisdarkwatch/RayScout"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >Projecte RayScout</a>
+</span>
+</p>
+<p>Si investigues només la vigilància mòbil, comença amb Rayhunter. Afegeix RayScout quan les observacions de Wi-Fi, les exportacions amb ubicació o els sensors Bluetooth opcionals ajudin a respondre una pregunta concreta. Aquest resum tracta la versió 1.0.1 de RayScout, publicada el 2 de desembre de 2026. Les funcions descrites provenen del codi font etiquetat i de la documentació del projecte. 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="RayScout 1.0.1">
+    <meta itemprop="url" content="https://github.com/anubisdarkwatch/RayScout/releases/tag/v1.0.1">
+    <a href="https://github.com/anubisdarkwatch/RayScout/releases/tag/v1.0.1"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >RayScout 1.0.1</a>
+</span>
+</p>
+<h2 id="què-observa-rayscout">
+  <a href="#qu%c3%a8-observa-raysco
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/rayscout-orbic-rc400l-rf-monitoring/">Read More at https://ca.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Proves de rendiment de les NVIDIA RTX PRO Blackwell per a IA local: de 16 a 96 GB</title><link>https://ca.simeononsecurity.com/articles/rtx-pro-blackwell-local-ai-benchmarks/</link><pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate><guid>https://ca.simeononsecurity.com/articles/rtx-pro-blackwell-local-ai-benchmarks/</guid><description>Compara cinc GPU RTX PRO Blackwell en tasques de xat local, generació de vídeo i execució simultània d’agents de programació. Mira en quins casos 24, 32, 48 i 96 GB de VRAM canvien el resultat.</description><content:encoded><![CDATA[
+        
+            <img src="https://ca.simeononsecurity.com/img/cover/rtx-pro-blackwell-local-ai-benchmarks.webp">
+            
+        
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/rtx-pro-blackwell-local-ai-benchmarks/">Read the full article at https://ca.simeononsecurity.com/</a>
+
+        <p>Per a una estació de treball dedicada al xat local i a la generació de vídeo, em quedaria amb la <strong>RTX PRO 4500 de 32 GB</strong>. La targeta de 24 GB ja podia executar un model de 27 mil milions de paràmetres amb una precisió de 4 bits. A la de 32 GB hi cabia la versió de 8 bits i va completar les nou tasques de vídeo. El salt a 48 GB no va permetre encabir cap model addicional dels vuit provats íntegrament a la memòria de la GPU, però va fer passar el nombre d’agents de programació simultanis de <strong>nou a 16</strong>. 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Proves de rendiment d’Alex Ziskind">
+    <meta itemprop="url" content="#references">
+    <a href="#references"
+    
+        rel="follow me"
+    >Proves de rendiment d’Alex Ziskind</a>
+</span>
+</p>
+<p>La tria depèn de què hagi de cabre alhora a la memòria. Si la targeta és per a una sola persona, pren com a referència el teu model o la tasca de renderització més exigent. Si és per a un servidor compartit, reserva memòria tant per als pesos com per a les converses. Un servidor de models comparteix una sola còpia dels pesos entre els usuaris. Cada conversa activa encara necessita memòria per a la seva entrada i la seva resposta.</p>
+<h2 id="quanta-memòria-necessita-un-agent-de-programació">
+  <a href="#quanta-mem%c3%b2ria-necessita-un-agent-de-programaci%c3%b3" title="Quanta memòria necessita un agent de programació?">Quanta memòria necessita un agent de programació?</a>
+  <a href="#quanta-mem%c3%b2ria-necessita-un-agent-de-programaci%c3%b3" class="h-anchor" aria-hidden="true" title="Quanta memòria necessita un agent de programació?">#</a>
+</h2>
+<p>Un agent de programació llegeix fitxers, fa crides a eines i incorpora els resultats als torns posteriors. Cada sessió oberta conserva l’estat de la conversa a la memòria de la GPU. La prova <strong>Agent Headroom</strong> va reproduir una sessió de programació enregistrada, incloses les crides a eines, amb el mateix model de 9B en cinc targetes. Cada agent disposava d’espai per a un context de fins a 
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/rtx-pro-blackwell-local-ai-benchmarks/">Read More at https://ca.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Com executar un sol model de llenguatge en 2 mòbils Android antics</title><link>https://ca.simeononsecurity.com/articles/run-one-llm-on-two-android-phones/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://ca.simeononsecurity.com/articles/run-one-llm-on-two-android-phones/</guid><description>Connecta dos telèfons Android amb PrivateLM i estima el temps de càrrega amb llama.cpp RPC i els tokens per segon a partir de l’ample de banda mesurat als telèfons i d’un enllaç d’1 Gb/s.</description><content:encoded><![CDATA[
+        
+            <img src="https://ca.simeononsecurity.com/img/cover/two-android-phones-one-model.webp">
+            
+        
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/run-one-llm-on-two-android-phones/">Read the full article at https://ca.simeononsecurity.com/</a>
+
+        <p><strong>2 mòbils Android antics poden executar junts un sol model de llenguatge.</strong> A PrivateLM, un mòbil obre el fitxer del model i gestiona el xat. L’altre allotja una part dels pesos a la RAM i fa càlculs amb la CPU. Comença amb un model petit que càpiga al primer mòbil. Envia la mateixa petició amb el segon mòbil i sense, i comprova quant triga a arribar la resposta i com es reparteix la memòria. Si tens un portàtil o un ordinador de sobretaula de reserva, o vols fer servir un mòbil només com a pantalla de xat, consulta 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="com triar una funció per als dispositius antics en una instal·lació d’IA privada">
+    <meta itemprop="url" content="/articles/private-ai-server-old-laptops-phones/">
+    <a href="/articles/private-ai-server-old-laptops-phones/"
+    
+        rel="follow me"
+    >com triar una funció per als dispositius antics en una instal·lació d’IA privada</a>
+</span>
+.</p>
+<h2 id="prepara-els-2-mòbils">
+  <a href="#prepara-els-2-m%c3%b2bils" title="Prepara els 2 mòbils">Prepara els 2 mòbils</a>
+  <a href="#prepara-els-2-m%c3%b2bils" class="h-anchor" aria-hidden="true" title="Prepara els 2 mòbils">#</a>
+</h2>
+<p>Tots dos telèfons han d’executar una versió d’Android 9 o posterior compilada per a ARM de 64 bits. Tria com a coordinador el mòbil més ràpid i amb més memòria lliure. Evita que cap dels dos mòbils entri en repòs durant la primera prova. Els passos següents es basen en la versió de PrivateLM amb suport per a clústers Android i en el seu codi font. Les mesures de velocitat de més avall provenen d’un altre projecte i corresponen als dispositius que s’hi indiquen. 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https:/
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/run-one-llm-on-two-android-phones/">Read More at https://ca.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Com minar NEB a Linux amb una GPU NVIDIA i Suprnova</title><link>https://ca.simeononsecurity.com/articles/how-to-mine-neb/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://ca.simeononsecurity.com/articles/how-to-mine-neb/</guid><description>Configura una cartera NEB, verifica Suprminer, connecta una GPU NVIDIA a Suprnova per TLS i segueix la primera contribució acceptada fins al pagament.</description><content:encoded><![CDATA[
+        
+            <img src="https://ca.simeononsecurity.com/img/cover/neb-gpu-pool-payout.webp">
+            
+        
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/how-to-mine-neb/">Read the full article at https://ca.simeononsecurity.com/</a>
+
+        <p><strong>Per minar Neural Engine Byte (NEB) a Linux, indica a Suprminer la teva adreça pública de recepció de NEB i connecta’t al port TLS 7806 del grup de mineria de Suprnova.</strong> El primer senyal útil és que el programa de mineria mostri una contribució acceptada. El segon és que al grup hi aparegui un treballador associat a la mateixa adreça. Tres GeForce RTX 3070 van superar totes dues comprovacions en la nostra prova del novembre de 2026. 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Guia de configuració de Suprnova">
+    <meta itemprop="url" content="https://neb.suprnova.cc/StartMining.html">
+    <a href="https://neb.suprnova.cc/StartMining.html"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >Guia de configuració de Suprnova</a>
+</span>
+</p>
+<h2 id="punts-clau">
+  <a href="#punts-clau" title="Punts clau">Punts clau</a>
+  <a href="#punts-clau" class="h-anchor" aria-hidden="true" title="Punts clau">#</a>
+</h2>
+<ul>
+<li>Dona al grup només la teva <strong>adreça pública de recepció</strong>. Desa el fitxer xifrat de la cartera i la contrasenya en un ordinador de confiança.</li>
+<li>Comprova que hi hagi <strong>una contribució acceptada per cada GPU seleccionada</strong> i verifica el nom del treballador a Suprnova.</li>
+<li>Segueix les recompenses <strong>des que estan pendents de confirmació fins que queden disponibles per al pagament</strong> abans de comptar les monedes que pots gastar.</li>
+</ul>
+<h2 id="abans-de-començar">
+  <a href="#abans-de-comen%c3%a7ar" title="Abans de començar">Abans de començar</a>
+  <a href="#abans-de-comen%c3%a7ar" class="h-anchor" aria-hidden="true" title="Abans de començar">#</a>
+</h2>
+<ul>
+<li><strong>Maquinari i temps.</strong> Aquesta guia fa servir Linux x86-64 i una NVIDIA RTX 3070. La versió concreta del programa de mineria és compatible amb les GTX de la sèrie 16 i les RTX de les sèries 20 a 50 i recomana el controlador NVIDIA 610 o posterior. Si el controlador funciona, preveu entre 15 
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/how-to-mine-neb/">Read More at https://ca.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>La prova d’entrenament de NEB produeix resultats científics útils?</title><link>https://ca.simeononsecurity.com/articles/neb-blockchain-proof-of-training/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://ca.simeononsecurity.com/articles/neb-blockchain-proof-of-training/</guid><description>Avalua la cadena de blocs de NEB a partir dels seus models de Kepler i TESS, d’una prova de control amb estrelles febles que va fallar i de les proves necessàries per a un ús científic sostingut.</description><content:encoded><![CDATA[
+        
+            <img src="https://ca.simeononsecurity.com/img/cover/neb-tess-eclipse-control.webp">
+            
+        
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/neb-blockchain-proof-of-training/">Read the full article at https://ca.simeononsecurity.com/</a>
+
+        <p>Neural Engine Byte (NEB) produeix <strong>models disponibles per a una inspecció independent</strong>. La prova més sòlida que ha publicat també mostra on el model deixa de ser útil. En senyals de telescopi reservats per a l’avaluació, el model de NEB per al Transiting Exoplanet Survey Satellite (TESS) va detectar 223 dels 250 eclipsis. En una mostra d’estrelles més febles, el mateix model va marcar més eclipsis en un control amb soroll que en les observacions reals. Per a un astrònom, aquests resultats justifiquen posar a prova un model gratuït. Per a un miner que valora el cost de l’electricitat durant anys, encara no demostren que hi hagi demanda dels resultats. 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Experiment i control del projecte amb TESS">
+    <meta itemprop="url" content="https://github.com/SilasEigen/neb/blob/v1.0.11/science/tess-faint/README.md">
+    <a href="https://github.com/SilasEigen/neb/blob/v1.0.11/science/tess-faint/README.md"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >Experiment i control del projecte amb TESS</a>
+</span>
+</p>
+<h2 id="què-deixa-la-prova-dentrenament-de-neb-després-de-cada-bloc">
+  <a href="#qu%c3%a8-deixa-la-prova-dentrenament-de-neb-despr%c3%a9s-de-cada-bloc" title="Què deixa la prova d’entrenament de NEB després de cada bloc">Què deixa la prova d’entrenament de NEB després de cada bloc</a>
+  <a href="#qu%c3%a8-deixa-la-prova-dentrenament-de-neb-despr%c3%a9s-de-cada-bloc" class="h-anchor" aria-hidden="true" title="Què deixa la prova d’entrenament de NEB després de cada bloc">#</a>
+</h2>
+<p>La <strong>prova d’entrenament</strong> vincula el dret a optar a una recompensa de mineria a un càlcul sobre les dades d’entrenament. NEB fa servir aritmètica d’enters perquè els altres nodes reprodueixin el resultat exactament. Una funció de resum anomenada BLAKE3 converteix el resultat i la clau de l’intent en un bitllet numèric. Assolir el llindar menys exigent de la xarxa dona u
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/neb-blockchain-proof-of-training/">Read More at https://ca.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Quins portàtils, ordinadors i telèfons antics val la pena fer servir per a la IA privada?</title><link>https://ca.simeononsecurity.com/articles/private-ai-server-old-laptops-phones/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://ca.simeononsecurity.com/articles/private-ai-server-old-laptops-phones/</guid><description>Fes servir llama.cpp RPC per encabir un model entre dos ordinadors, compara les opcions amb Ollama i mesura la velocitat de processament dels prompts, el marge de memòria i el consum elèctric amb el maquinari que tens de sobres.</description><content:encoded><![CDATA[
+        
+            <img src="https://ca.simeononsecurity.com/img/cover/private-ai-spare-device-roles.webp">
+            
+        
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/private-ai-server-old-laptops-phones/">Read the full article at https://ca.simeononsecurity.com/</a>
+
+        <p><strong>Un sol model repartit entre dos ordinadors?</strong> Executa <code>llama-server</code> a l’ordinador que té el fitxer del model i un procés de treball de llama.cpp RPC a l’altre. El node de treball allotja una part del model i fa els càlculs amb el seu propi maquinari. Amb la versió estàndard d’Ollama, un segon servidor et dona un altre lloc on enviar una petició sencera. Tria segons què et falti: espai per a un model, temps per llegir un prompt llarg o capacitat per atendre un segon usuari.</p>
+<p><strong>Comença per l’ordinador més ràpid que ja tens.</strong> Prova una instrucció real amb un model local i, després, decideix quin problema resoldria un segon dispositiu. Un portàtil de recanvi justifica el seu consum elèctric si acaba les transcripcions mentre el de sobretaula s’encarrega del xat. Repartir un model entre tots dos equips té sentit si cap dels dos té prou memòria disponible i el model repartit encara respon prou de pressa per a la teva tasca. Sovint, un telèfon antic fa bon servei com a client.</p>
+<h2 id="comprova-què-cap-en-un-sol-dispositiu">
+  <a href="#comprova-qu%c3%a8-cap-en-un-sol-dispositiu" title="Comprova què cap en un sol dispositiu">Comprova què cap en un sol dispositiu</a>
+  <a href="#comprova-qu%c3%a8-cap-en-un-sol-dispositiu" class="h-anchor" aria-hidden="true" title="Comprova què cap en un sol dispositiu">#</a>
+</h2>
+<p>Tres telèfons de 8 GB i un portàtil de 16 GB sumen <strong>40 GB de RAM instal·lada</strong>. Una aplicació que s’executa al portàtil només té accés a la memòria del portàtil. El sistema operatiu i els altres programes en necessiten una part. L’entorn d’execució del model necessita espai per als pesos, les memòries intermèdies temporals i una memòria cau de claus i valors que desa informació sobre els tokens anteriors. Les converses més llargues i un nombre més alt d’usuaris simultanis augmenten aquests requisits. Encara que el fitxer del model ocupi menys que la RAM instal·lada, prova de carregar-lo amb la longitud de context que preveus fer servir. 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/private-ai-server-old-laptops-phones/">Read More at https://ca.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Rendibilitat de la mineria de NEB i Pearl amb tres RTX 3070</title><link>https://ca.simeononsecurity.com/articles/neb-vs-pearl-rtx-3070-mining-profitability/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://ca.simeononsecurity.com/articles/neb-vs-pearl-rtx-3070-mining-profitability/</guid><description>Compara els crèdits del pool de NEB amb una estimació de Pearl per a les mateixes targetes a $0.115/kWh. Consulta el preu de NEB al llindar de rendibilitat i què implica la proposta FP8 de Pearl per a les RTX 30 i 40.</description><content:encoded><![CDATA[
+        
+            <img src="https://ca.simeononsecurity.com/img/cover/neb-pearl-3070-daily-margin.webp">
+            
+        
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/neb-vs-pearl-rtx-3070-mining-profitability/">Read the full article at https://ca.simeononsecurity.com/</a>
+
+        <p>Pearl va obtenir el <strong>marge diari estimat més alt</strong> amb les nostres tres RTX 3070. A $0.115/kWh, la prova amb Neural Engine Byte (NEB) va donar <strong>$1.01 al dia un cop descomptat el cost elèctric de les GPU</strong>, o <strong>$1.25</strong> si totes les recompenses pendents de confirmació es consolidaven. Amb les mateixes targetes, el model estimava <strong>$2.81 al dia</strong> per a Pearl (PRL). En aquesta prova, NEB va cobrir el cost elèctric de les targetes, un resultat que justifica tornar-lo a considerar si minar Pearl deixa de ser rendible. El marge exclou el preu de compra de les targetes.</p>
+<h2 id="què-van-guanyar-tres-rtx-3070-minant-neb">
+  <a href="#qu%c3%a8-van-guanyar-tres-rtx-3070-minant-neb" title="Què van guanyar tres RTX 3070 minant NEB">Què van guanyar tres RTX 3070 minant NEB</a>
+  <a href="#qu%c3%a8-van-guanyar-tres-rtx-3070-minant-neb" class="h-anchor" aria-hidden="true" title="Què van guanyar tres RTX 3070 minant NEB">#</a>
+</h2>
+<p>A les <strong>7:38 del vespre del 28 de novembre de 2026, hora central dels Estats Units</strong>, la prova a Suprnova feia unes 22.13 hores que havia començat. Al pool, les tres targetes figuraven sota un sol treballador. L&rsquo;API de comptes de Suprnova mostrava <strong>3.17454 NEB pagats, 0.86145 NEB confirmats i pendents de pagament, i 0.51558 NEB pendents de confirmació</strong>.</p>
+<p>El valor de <code>totalBalance</code> a l&rsquo;API del pool, de 4.03599 NEB, inclou els pagaments anteriors. Si hi afegim els crèdits pendents de confirmació, el total guanyat fins aleshores al compte del pool puja a 4.55157 NEB. Els crèdits també inclouen dues proves breus de configuració fetes just abans de la sessió cronometrada. 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Condicions de pagament de Suprnova">
+    <meta itemprop="url" content="https://neb.suprnova.cc/">
+    <a href="https://neb.suprnova.cc/"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >Condicions de pagament d
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/neb-vs-pearl-rtx-3070-mining-profitability/">Read More at https://ca.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Com triar un model local d’IA sense censura</title><link>https://ca.simeononsecurity.com/articles/choosing-uncensored-local-llm-models/</link><pubDate>Sun, 15 Nov 2026 00:00:00 +0000</pubDate><guid>https://ca.simeononsecurity.com/articles/choosing-uncensored-local-llm-models/</guid><description>Compara variants locals segons les respostes completes, les capacitats conservades, l’ús del context, la quantització i la VRAM necessària.</description><content:encoded><![CDATA[
+        
+            <img src="https://ca.simeononsecurity.com/img/cover/local-ai-2026-qwen3-8-bonsai-2-27b-models.webp">
+            
+        
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/choosing-uncensored-local-llm-models/">Read the full article at https://ca.simeononsecurity.com/</a>
+
+        <p><strong>Tria del model:</strong> avalua cada variant segons les respostes útils que completa, la qualitat que conserva i la memòria que necessita la teva càrrega de treball. Un nombre baix de denegacions o una fitxa de model popular no demostren aquests resultats.</p>
+<p>L’etiqueta <strong>sense censura</strong> no té una escala de rendiment estàndard. Els editors de models la fan servir per descriure modificacions diferents dels pesos, ajustos fins i plantilles de conversa. Compara cada candidat amb el model original i prova’l amb les tasques que preveus executar.</p>
+<script>
+
+function loadLiteYouTubeScript() {
+  
+  if (document.querySelector('script[src^="/p/jsdelivr/npm/@justinribeiro/lite-youtube@1.5.0/lite-youtube.js"]')) {
+      console.log('Lite YouTube script is already loaded.');
+      return; 
+  }
+
+  
+  var scriptTag = document.createElement('script');
+  scriptTag.src = '/p/jsdelivr/npm/@justinribeiro/lite-youtube@1.5.0/lite-youtube.js';
+  scriptTag.setAttribute('defer', '');
+  scriptTag.setAttribute('type', 'module');
+  scriptTag.setAttribute('fetchpriority', 'low');
+
+  
+  document.body.appendChild(scriptTag);
+}
+
+
+document.addEventListener('DOMContentLoaded', function () {
+  
+  if (typeof yieldToMain === 'function') {
+    yieldToMain(loadLiteYouTubeScript, "user-visible");
+  } else {
+    loadLiteYouTubeScript();
+  }
+});
+</script>
+<style scoped>
+  .lite-youtube-fallback {
+    aspect-ratio: 16 / 9;  
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 1em;
+    padding: 1em;
+    background-color: #000;
+    color: #fff;
+    text-decoration: none;
+  }
+  
+   
+  .lite-youtube-fallback::before {
+    display: block;
+    content: '';
+    border: solid transparent;
+    border-width: 2em 0 2em 3em;
+    border-left-color: red;
+  }
+  
+  .lite-youtube-fallback:hover::before {
+    border-left-color: #fff;
+  }
+  
+  .lite-youtube-fallback:focus {
+    outline: 2px solid red;
+  }
+</style><div itemscope itemtype="http://schema.org/VideoObject http://schema.org/LearningResource" style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
+  <meta itemprop="name" content="He provat tots els models locals d’IA sense censura (de 8 GB a 32 GB de VRAM)">
+  <meta itemprop="description" content="Comparació de variants de models locals, respostes completes, ajustos de context i nivells de memòria GPU.">
+  <meta itemprop="thumbnailUrl" content="https://img.youtube.com/vi/j-VqPVjztJ
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/choosing-uncensored-local-llm-models/">Read More at https://ca.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Retrocés de Home Assistant Core 2026.11 a 2026.10.4: correcció de la versió 3 d'emmagatzematge HTTP</title><link>https://ca.simeononsecurity.com/articles/home-assistant-yellow-core-rollback-http-recovery/</link><pubDate>Sun, 15 Nov 2026 00:00:00 +0000</pubDate><guid>https://ca.simeononsecurity.com/articles/home-assistant-yellow-core-rollback-http-recovery/</guid><description>Corregeix l'error de la versió 3 d'emmagatzematge HTTP després que Home Assistant Core 2026.11 retrocedeixi a 2026.10.4 a Yellow. Inclou ordres protegides i resultats verificats.</description><content:encoded><![CDATA[
+        
+            <img src="https://ca.simeononsecurity.com/img/cover/home-assistant-yellow-core-rollback-http-recovery.webp">
+            
+        
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/home-assistant-yellow-core-rollback-http-recovery/">Read the full article at https://ca.simeononsecurity.com/</a>
+
+        <p>Una actualització fallida de Home Assistant Core 2026.11 va fer retrocedir el meu Yellow CM4 a 2026.10.4. El Yellow continuava accessible a la xarxa, però va deixar de servir el tauler. El retrocés va deixar un fitxer de configuració HTTP a la versió d&rsquo;emmagatzematge 3.1, mentre que Core 2026.10.4 admet la versió 2.2. Vaig conservar el fitxer, vaig convertir-ne una còpia amb comprovacions estrictes, vaig recuperar l&rsquo;accés HTTP i després vaig actualitzar Core a 2026.11.1.</p>
+<h2 id="idees-clau">
+  <a href="#idees-clau" title="Idees clau">Idees clau</a>
+  <a href="#idees-clau" class="h-anchor" aria-hidden="true" title="Idees clau">#</a>
+</h2>
+<ul>
+<li><strong>Confirma el desajust.</strong> Compara l&rsquo;error del registre de Core amb la versió instal·lada i la versió d&rsquo;emmagatzematge HTTP.</li>
+<li><strong>Conserva el fitxer.</strong> Abans de recuperar el sistema, guarda&rsquo;n una còpia intacta i una còpia de seguretat fora del dispositiu.</li>
+<li><strong>Verifica el resultat.</strong> Comprova l&rsquo;estat de Core, el listener desat, el tauler i la versió instal·lada.</li>
+</ul>
+<p><strong>Correcció per a aquest cas exacte:</strong> 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Conserva el fitxer HTTP">
+    <meta itemprop="url" content="#preserve-recovery-options">
+    <a href="#preserve-recovery-options"
+    
+        rel="follow me"
+    >Conserva el fitxer HTTP</a>
+</span>
+, 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="crea i valida un candidat de versió 2.2">
+    <meta itemprop="url" content="#apply-the-tested-fix-for-version-31">
+    <a href="#apply-the-tested-fix-for-version-31"
+    
+        rel="follow me"
+    >cre
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/home-assistant-yellow-core-rollback-http-recovery/">Read More at https://ca.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Compatibilitat de fonts de l’Octominer X12 Ultra: prova de camp de Chicony i LiteOn</title><link>https://ca.simeononsecurity.com/articles/octominer-x12-ultra-psu-compatibility/</link><pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate><guid>https://ca.simeononsecurity.com/articles/octominer-x12-ultra-psu-compatibility/</guid><description>Una prova amb cinc ventiladors i tres fonts en un Octominer X12 Ultra va mostrar que una font Chicony iniciava l’equip, mentre que les LiteOn provades mostraven llum ambre i no s’iniciaven.</description><content:encoded><![CDATA[
+        
+            <img src="https://ca.simeononsecurity.com/img/cover/octominer-x12-ultra-psu-compatibility.webp">
+            
+        
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/octominer-x12-ultra-psu-compatibility/">Read the full article at https://ca.simeononsecurity.com/</a>
+
+        <p><strong>La Chicony R12-1K6P2A va iniciar el meu Octominer X12 Ultra de cinc ventiladors i tres fonts.</strong> Les fonts LiteOn PS-2142-2L que vaig provar mostraven una llum verda, canviaven a ambre i no iniciaven l’equip. Aquest resultat correspon a la meva unitat amb una placa d’alimentació <strong>OCTOMINER (12PIN) 3x DPS1200 rev. 20</strong>. La mateixa potència nominal o una llista per a una placa breakout X12 independent no demostren la compatibilitat amb una placa Octominer.</p>
+<p>El xassís es venia com una <strong>configuració de 3.600 W</strong> amb tres espais per a fonts. 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Octominer indica una opció de tres fonts de 1.200 W">
+    <meta itemprop="url" content="https://octominer.eu/product/octominer-x12-ultra-used/">
+    <a href="https://octominer.eu/product/octominer-x12-ultra-used/"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >Octominer indica una opció de tres fonts de 1.200 W</a>
+</span>
+ per a l’X12 Ultra, entre altres configuracions. Revisa l’etiqueta i la placa d’alimentació del teu equip abans d’aplicar aquests resultats.</p>
+<h2 id="resultats-de-la-prova">
+  <a href="#resultats-de-la-prova" title="Resultats de la prova">Resultats de la prova</a>
+  <a href="#resultats-de-la-prova" class="h-anchor" aria-hidden="true" title="Resultats de la prova">#</a>
+</h2>
+<table>
+	<thead>
+			<tr>
+					<th>Font</th>
+					<th>Resultat en aquest equip</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td><strong>Chicony R12-1K6P2A, 1.600 W</strong></td>
+					<td>Va iniciar l’equip durant la meva prova. L’article no va mesurar càrrega sostinguda ni funcionament en tots els espais.</td>
+			</tr>
+			<tr>
+					<td><strong>LiteOn PS-2142-2L, 1.400 W</strong></td>
+					<td>Les unitats provades van mostrar verd i després ambre. L’equip no es va iniciar.</td>
+			</tr>
+			<tr>
+					<td><strong>Dell/Delta D1200E-S0, Dell 0F37X3</strong></td>
+					<td>L’entrada de CA poc habitual va dificultar troba
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/octominer-x12-ultra-psu-compatibility/">Read More at https://ca.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Proxmox VE 9: redueix l'ús dels discos virtuals i recupera espai</title><link>https://ca.simeononsecurity.com/articles/proxmox-ve-9-virtual-disk-space-reclamation/</link><pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate><guid>https://ca.simeononsecurity.com/articles/proxmox-ve-9-virtual-disk-space-reclamation/</guid><description>Redueix l'emmagatzematge de les VM i els contenidors LXC a Proxmox VE 9. Compara formats i backends, activa discard, executa trim i revisa les instantànies abans de recuperar espai.</description><content:encoded><![CDATA[
+        
+            <img src="https://ca.simeononsecurity.com/img/cover/proxmox-ve-9-virtual-disk-space-reclamation.webp">
+            
+        
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/proxmox-ve-9-virtual-disk-space-reclamation/">Read the full article at https://ca.simeononsecurity.com/</a>
+
+        <p><strong>Un sistema de fitxers del guest més petit no sempre redueix l&rsquo;espai utilitzat a Proxmox.</strong> Per alliberar espai a l&rsquo;amfitrió, cal un disc compatible amb thin provisioning, una ruta discard operativa per a les VM i un emmagatzematge de suport sense blocs retinguts per instantànies. Aquesta guia cobreix els ajustos i les comprovacions de les VM i els contenidors LXC de Proxmox VE 9.</p>
+<h2 id="idees-clau">
+  <a href="#idees-clau" title="Idees clau">Idees clau</a>
+  <a href="#idees-clau" class="h-anchor" aria-hidden="true" title="Idees clau">#</a>
+</h2>
+<ul>
+<li><strong>Tria primer l&rsquo;emmagatzematge de suport.</strong> La mida anunciada d&rsquo;un disc virtual només difereix de l&rsquo;espai assignat a l&rsquo;amfitrió si el format de la imatge o el backend admet thin provisioning.</li>
+<li><strong>Activa discard a la VM i després executa trim al guest.</strong> Windows ReTrim i Linux <code>fstrim</code> envien sol·licituds per als blocs no utilitzats a través del disc virtual.</li>
+<li><strong>Comprova les instantànies i les còpies per separat.</strong> Els blocs antics continuen assignats mentre una instantània hi fa referència. Els fitxers de còpia i els blocs PBS segueixen les seves pròpies regles de retenció.</li>
+<li><strong>Classifica els muntatges LXC pel tipus.</strong> Els volums rootfs i els punts de muntatge gestionats, els bind mounts i els muntatges de dispositius tenen propietaris i comportaments de còpia diferents.</li>
+</ul>
+<h2 id="abans-de-començar">
+  <a href="#abans-de-comen%c3%a7ar" title="Abans de començar">Abans de començar</a>
+  <a href="#abans-de-comen%c3%a7ar" class="h-anchor" aria-hidden="true" title="Abans de començar">#</a>
+</h2>
+<p>Necessites <strong>accés d&rsquo;administrador a Proxmox VE 9</strong>, una còpia de seguretat verificada de cada guest afectat i prou espai lliure al grup per fer l&rsquo;operació. Anota l&rsquo;ID del guest, el bus del disc, l&rsquo;ID del volum, l&rsquo;ID de l&rsquo;emmagatzematge, les instantànies i l&rsquo;assignació actual abans de canviar res. Fes el 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https:
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/proxmox-ve-9-virtual-disk-space-reclamation/">Read More at https://ca.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Tailscale Aperture: configura clients d'IA per a inferència i MCP el 2026</title><link>https://ca.simeononsecurity.com/articles/tailscale-aperture-client-setup-guide/</link><pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate><guid>https://ca.simeononsecurity.com/articles/tailscale-aperture-client-setup-guide/</guid><description>Encamina les sol·licituds dels models i les eines MCP a través de Tailscale Aperture. Configura Codex, Claude Code, Claude Desktop, OpenCode i Hermes en un altre dispositiu o passarel·la.</description><content:encoded><![CDATA[
+        
+            <img src="https://ca.simeononsecurity.com/img/cover/tailscale-aperture-agent-setup.webp">
+            
+        
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/tailscale-aperture-client-setup-guide/">Read the full article at https://ca.simeononsecurity.com/</a>
+
+        <h2 id="introducció">
+  <a href="#introducci%c3%b3" title="Introducció">Introducció</a>
+  <a href="#introducci%c3%b3" class="h-anchor" aria-hidden="true" title="Introducció">#</a>
+</h2>
+<p>Tailscale Aperture proporciona als clients d&rsquo;IA una passarel·la connectada a la tailnet per a la inferència de models i les eines del Model Context Protocol (MCP). Cada client ha d&rsquo;utilitzar una ruta que coincideixi amb el seu protocol d&rsquo;API. Les eines MCP fan servir un endpoint separat, i les concessions d&rsquo;Aperture controlen quins models i connectors pot utilitzar cada identitat de Tailscale.</p>
+<p>Aquesta guia explica com configurar Codex, Claude Code, Claude Desktop, OpenCode i Hermes a macOS, Linux i Windows. Inclou la configuració de línia d&rsquo;ordres i d&rsquo;escriptori, mostra com consultar els identificadors dels models disponibles per a la teva identitat i incorpora una instrucció anonimitzada que pots reutilitzar per configurar un altre dispositiu o una altra instància d&rsquo;Aperture.</p>
+<p><strong>Tria de la ruta:</strong> Els camins dels endpoints depenen de la passarel·la i de cada protocol d&rsquo;API. Una ruta Responses com ara <code>/codex</code> no serveix el trànsit d&rsquo;Anthropic Messages ni de MCP. Confirma el nom d&rsquo;amfitrió de la passarel·la i la ruta d&rsquo;inferència de cada client. Consulta els identificadors dels models amb el teu accés propi a Aperture abans de modificar la configuració dels clients.</p>
+<h2 id="punts-clau">
+  <a href="#punts-clau" title="Punts clau">Punts clau</a>
+  <a href="#punts-clau" class="h-anchor" aria-hidden="true" title="Punts clau">#</a>
+</h2>
+<ul>
+<li><strong>El trànsit de models</strong> necessita la ruta d&rsquo;API del protocol del client.</li>
+<li><strong>El trànsit MCP</strong> utilitza l&rsquo;endpoint separat <code>/v1/mcp</code>.</li>
+<li><strong>Els permisos de la passarel·la</strong> han de permetre que la teva identitat de Tailscale utilitzi cada model i connector.</li>
+<li><strong>La configuració del client</strong> només prova que s&rsquo;han desat els ajustos. Comprova una sol·licitud real i una crida a una eina MCP.</li>
+</ul>
+<h2 id="com-encaixen-les-rutes">
+  <a href="#com-encaixen-les-rutes" title="Com encaixen les rutes">Com encaixen les rutes</a>
+  <a href="#com-encaixen-les-rutes" class="h-anchor" aria-hidden="true" title="Com encaixen les rutes">#</a>
+</h2>
+<table>
+	<thead>
+			<tr>
+					<th>Finalitat</th>
+					<th>Sol·licitud del 
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/tailscale-aperture-client-setup-guide/">Read More at https://ca.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Hindsight autohostat: memòria local d’agents i encaminament privat de models</title><link>https://ca.simeononsecurity.com/articles/self-hosted-hindsight/</link><pubDate>Sun, 08 Nov 2026 00:00:00 +0000</pubDate><guid>https://ca.simeononsecurity.com/articles/self-hosted-hindsight/</guid><description>Un estudi de cas de Hindsight autohostat, les rutes locals de Qwen observades i el treball de GPU per petició sense subscripció a models allotjats en les rutes inspeccionades.</description><content:encoded><![CDATA[
+        
+            <img src="https://ca.simeononsecurity.com/img/cover/self-hosted-hindsight-local-model-routing.webp">
+            
+        
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/self-hosted-hindsight/">Read the full article at https://ca.simeononsecurity.com/</a>
+
+        <p><strong>El nostre servei de memòria Hindsight s’executa en maquinari que controlem.</strong> El motor de memòria, la base de dades, el model d’incrustacions i el rerànquer s’executen en un únic desplegament autohostat. Hindsight envia les peticions de generació a una passarel·la privada. El backend Qwen compartit que vam inspeccionar i la ruta de refresc de pàgines provada utilitzen servidors locals de models, sense subscripció d’inferència allotjada.</p>
+<p>Això descriu un desplegament funcional. <strong>Autohostat no vol dir que funcioni sense connexió.</strong> La VPN utilitza un servei extern de coordinació, i les imatges de programari i els pesos dels models s’han de descarregar. La afirmació es limita al processament de memòria i a la inferència del model, no a totes les connexions de xarxa dels nostres dispositius ni de les altres eines d’agents.</p>
+<h2 id="punts-clau">
+  <a href="#punts-clau" title="Punts clau">Punts clau</a>
+  <a href="#punts-clau" class="h-anchor" aria-hidden="true" title="Punts clau">#</a>
+</h2>
+<ul>
+<li><strong>Hindsight gestiona el flux de memòria.</strong> Un contenidor Docker serveix l’API, els treballadors i el pla de control; un volum persistent conserva les dades dels bancs.</li>
+<li><strong>Els models petits de recuperació es mantenen locals.</strong> Les incrustacions i el rerànquer s’executen dins del procés Hindsight a la CPU.</li>
+<li><strong>Qwen genera text.</strong> Retain, Reflect i Consolidation demanen l’àlies privat Qwen3.5-4B amb el raonament desactivat i una sortida limitada. El backend inspeccionat serveix el model localment.</li>
+<li><strong>El refresc lent de pàgines rep una GPU.</strong> Un àlies de model separat lloga una targeta per a una petició en segon pla i l’allibera quan acaba.</li>
+<li><strong>La passarel·la amaga on s’executa físicament el model.</strong> Hindsight tria un àlies de model. Els serveis d’encaminament privats trien el punt de servei.</li>
+</ul>
+<h2 id="delimita-labast-abans-de-triar-models">
+  <a href="#delimita-labast-abans-de-triar-models" title="Delimita l’abast abans de triar models">Delimita l’abast abans de triar models</a>
+  <a href="#delimita-labast-abans-de-triar-models" class="h-anchor" aria-hidden="true" title="Delimita l’abast abans de triar models">#</a>
+</h2>
+<p><strong>Hindsight és el motor de memòria, no el servidor de models.</strong> La imatge Docker completa inclou models locals d’incrustació i rer
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/self-hosted-hindsight/">Read More at https://ca.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Actualització de seguretat de Chrome 156: verifica el pedaç d’octubre</title><link>https://ca.simeononsecurity.com/articles/chrome-156-patch-verification-guide/</link><pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate><guid>https://ca.simeononsecurity.com/articles/chrome-156-patch-verification-guide/</guid><description>Comprova la versió de seguretat de Chrome 156 del 27 d’octubre a Windows, macOS, Linux i Android. Compara la compilació instal·lada, completa un reinici pendent i revisa per separat els dispositius gestionats.</description><content:encoded><![CDATA[
+        
+            <img src="https://ca.simeononsecurity.com/img/cover/cybersecurity-padlock-shield.webp">
+            
+        
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/chrome-156-patch-verification-guide/">Read the full article at https://ca.simeononsecurity.com/</a>
+
+        <p><strong>La versió de seguretat de Chrome del 27 d’octubre de 2026</strong> inclou 52 correccions. Per comprovar la instal·lació, compara la versió completa amb la publicada per al teu sistema operatiu i reinicia Chrome per completar qualsevol actualització pendent. L’anunci d’una versió no demostra que el dispositiu hagi rebut l’actualització. (
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Llançament de Chrome per a escriptori">
+    <meta itemprop="url" content="https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_0562499947.html">
+    <a href="https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_0562499947.html"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >Llançament de Chrome per a escriptori</a>
+</span>
+)</p>
+<h2 id="quina-versió-hi-hauries-de-veure">
+  <a href="#quina-versi%c3%b3-hi-hauries-de-veure" title="Quina versió hi hauries de veure?">Quina versió hi hauries de veure?</a>
+  <a href="#quina-versi%c3%b3-hi-hauries-de-veure" class="h-anchor" aria-hidden="true" title="Quina versió hi hauries de veure?">#</a>
+</h2>
+<p>Google va publicar aquestes versions del canal Stable el 27 d’octubre de 2026. L’anunci per a escriptori indica compilacions diferents per a Windows i macOS i per a Linux. El 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="llançament per a Android">
+    <meta itemprop="url" content="https://chromereleases.googleblog.com/2026/10/chrome-for-android-update_0160078013.html">
+    <a href="https://chromereleases.googleblog.com/2026/10/chrome-for-android-update_0160078013.
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/chrome-156-patch-verification-guide/">Read More at https://ca.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Open WebUI v0.12.4: llista de comprovació per a l’actualització i el control d’accés 2026</title><link>https://ca.simeononsecurity.com/articles/open-webui-v0-12-4-upgrade-access-control-checklist/</link><pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate><guid>https://ca.simeononsecurity.com/articles/open-webui-v0-12-4-upgrade-access-control-checklist/</guid><description>Fes una còpia de seguretat i actualitza Open WebUI a la versió v0.12.4. Després, prova la compartició de xats, els permisos d'exportació, les concessions de recursos, els comptes i l'accés a la xarxa.</description><content:encoded><![CDATA[
+        
+            
+            
+            
+        
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/open-webui-v0-12-4-upgrade-access-control-checklist/">Read the full article at https://ca.simeononsecurity.com/</a>
+
+        <p><strong>Open WebUI v0.12.4 inclou correccions de seguretat que els mantenidors encara no han detallat.</strong> Les notes de la versió recomanen actualitzar les instal·lacions aviat i indiquen que publicaran avisos quan s&rsquo;assignin CVE. Els canvis de compartició de xats i permisos que s&rsquo;esmenten a continuació són els elements visibles a les notes de la versió, no una llista completa de les correccions de seguretat encara no divulgades. 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Notes de la versió d&rsquo;Open WebUI v0.12.4">
+    <meta itemprop="url" content="https://github.com/open-webui/open-webui/releases/tag/v0.12.4">
+    <a href="https://github.com/open-webui/open-webui/releases/tag/v0.12.4"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >Notes de la versió d&rsquo;Open WebUI v0.12.4</a>
+</span>
+</p>
+<h2 id="punts-clau">
+  <a href="#punts-clau" title="Punts clau">Punts clau</a>
+  <a href="#punts-clau" class="h-anchor" aria-hidden="true" title="Punts clau">#</a>
+</h2>
+<ul>
+<li><strong>Fes una còpia de seguretat primer.</strong> Conserva una còpia recuperable del volum de dades o de la base de dades i de les pujades abans de canviar l&rsquo;aplicació.</li>
+<li><strong>Fixa la versió oficial.</strong> Fes servir <code>ghcr.io/open-webui/open-webui:v0.12.4</code> per a la imatge Docker estàndard o <code>open-webui==0.12.4</code> per a pip.</li>
+<li><strong>Prova els permisos amb rols d&rsquo;usuari reals.</strong> Un botó ocult no demostra que l&rsquo;API faci una comprovació d&rsquo;autorització.</li>
+<li><strong>Mantén privat l&rsquo;accés.</strong> Exigeix autenticació a l&rsquo;aplicació i limita l&rsquo;accés a la xarxa mitjançant una VPN o un proxy invers autenticat.</li>
+</ul>
+<h2 id="abans-dactualitzar">
+  <a href="#abans-dactualitzar" title="Abans d&rsquo;actualitzar">Abans d&rsquo;actualitzar</a>
+  <a href="#abans-dactualitzar" class="h-anchor" aria-hidden="true" title="Abans d&rsquo;actualitzar">#</a>
+</h2>
+<p><st
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/open-webui-v0-12-4-upgrade-access-control-checklist/">Read More at https://ca.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Thunderbird 153.6: exposició de credencials NTLM al Windows i com actualitzar-lo (2026)</title><link>https://ca.simeononsecurity.com/articles/thunderbird-153-6-windows-credential-exposure/</link><pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate><guid>https://ca.simeononsecurity.com/articles/thunderbird-153-6-windows-credential-exposure/</guid><description>Dues vulnerabilitats greus de Thunderbird exposen dades d’autenticació NTLM al Windows quan es mostra un correu preparat expressament. Coneix els dos vectors, comprova la versió i limita l’SMB sortint mentre actualitzes.</description><content:encoded><![CDATA[
+        
+            
+            
+            
+        
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/thunderbird-153-6-windows-credential-exposure/">Read the full article at https://ca.simeononsecurity.com/</a>
+
+        <p>Mozilla ha corregit dues <strong>vulnerabilitats greus d’exposició de credencials del Windows</strong> a Thunderbird 153.6. N’hi havia prou de mostrar un correu maliciós per activar qualsevol de les sol·licituds de xarxa descrites a 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="MFSA 2026-122">
+    <meta itemprop="url" content="https://www.mozilla.org/en-US/security/advisories/mfsa2026-122/">
+    <a href="https://www.mozilla.org/en-US/security/advisories/mfsa2026-122/"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >MFSA 2026-122</a>
+</span>
+. L’avís descriu una possible divulgació de NTLM, no una vulneració confirmada de les credencials de tots els destinataris.</p>
+<h2 id="idees-clau">
+  <a href="#idees-clau" title="Idees clau">Idees clau</a>
+  <a href="#idees-clau" class="h-anchor" aria-hidden="true" title="Idees clau">#</a>
+</h2>
+<ul>
+<li><strong>CVE-2026-118174</strong> afectava un adjunt de clau OpenPGP allotjat externament. Mostrar el missatge provocava una sol·licitud sense cap acció de l’usuari, fins i tot amb el contingut remot bloquejat.</li>
+<li><strong>CVE-2026-118176</strong> afectava una URL <code>mailbox:</code> especialment formada que feia servir un camí UNC ampliat. Mostrar el missatge provocava una connexió SMB a un servidor escollit pel remitent.</li>
+<li><strong>Actualitza Thunderbird al Windows</strong> i verifica la versió instal·lada. L’avís indica que Thunderbird 153.6 és la versió corregida. Les notes de versió de Thunderbird identifiquen la compilació 153.6.0esr corresponent.</li>
+</ul>
+<h2 id="què-activa-el-correu">
+  <a href="#qu%c3%a8-activa-el-correu" title="Què activa el correu?">Què activa el correu?</a>
+  <a href="#qu%c3%a8-activa-el-correu" class="h-anchor" aria-hidden="true" title="Què activa el correu?">#</a>
+</h2>
+<p><strong>Les dues vulnerabilitats tenen vectors d’entrada diferents.</strong> Segons les descripcions de Mozilla, cap no requereix que el destinatari faci clic en un enllaç del
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/thunderbird-153-6-windows-credential-exposure/">Read More at https://ca.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Construeix un laboratori domèstic en 10 nivells, de Pi-hole a la IA local</title><link>https://ca.simeononsecurity.com/articles/build-home-lab-10-levels/</link><pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate><guid>https://ca.simeononsecurity.com/articles/build-home-lab-10-levels/</guid><description>Construeix un laboratori domèstic en deu etapes pràctiques, des del filtratge DNS de tota la xarxa fins a la IA local, amb maquinari, costos, habilitats i compensacions per a cada nivell.</description><content:encoded><![CDATA[
+        
+            <img src="https://ca.simeononsecurity.com/img/cover/build-home-lab-10-levels.webp">
+            
+        
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/build-home-lab-10-levels/">Read the full article at https://ca.simeononsecurity.com/</a>
+
+        <h1 id="construeix-un-laboratori-domèstic-en-10-nivells-de-pi-hole-a-la-ia-local">
+  <a href="#construeix-un-laboratori-dom%c3%a8stic-en-10-nivells-de-pi-hole-a-la-ia-local" title="Construeix un laboratori domèstic en 10 nivells, de Pi-hole a la IA local">Construeix un laboratori domèstic en 10 nivells, de Pi-hole a la IA local</a>
+  <a href="#construeix-un-laboratori-dom%c3%a8stic-en-10-nivells-de-pi-hole-a-la-ia-local" class="h-anchor" aria-hidden="true" title="Construeix un laboratori domèstic en 10 nivells, de Pi-hole a la IA local">#</a>
+</h1>
+<p>Un <strong>laboratori domèstic</strong> és un conjunt d&rsquo;ordinadors i serveis que gestiones per resoldre problemes quotidians i aprendre a operar sistemes reals. Pots bloquejar anuncis, automatitzar llums, desar els continguts multimèdia de la família o provar màquines virtuals. <strong>Comença amb una tasca útil.</strong> Afegeix maquinari quan aparegui una limitació real.</p>
+<p>Aquesta guia comença amb un Raspberry Pi petit que executa Pi-hole i arriba fins a un servidor amb models d&rsquo;IA locals. <strong>Cada nivell afegeix una capacitat i una responsabilitat nova.</strong> Les estimacions de costos fan servir un consum orientatiu i una tarifa elèctrica d&rsquo;exemple de $0.15 per quilowatt hora. Comprova la tarifa local i mesura els equips abans de comprar-ne més.</p>
+<h2 id="nivell-1-bloqueja-anuncis-a-tota-la-xarxa-domèstica">
+  <a href="#nivell-1-bloqueja-anuncis-a-tota-la-xarxa-dom%c3%a8stica" title="Nivell 1: Bloqueja anuncis a tota la xarxa domèstica">Nivell 1: Bloqueja anuncis a tota la xarxa domèstica</a>
+  <a href="#nivell-1-bloqueja-anuncis-a-tota-la-xarxa-dom%c3%a8stica" class="h-anchor" aria-hidden="true" title="Nivell 1: Bloqueja anuncis a tota la xarxa domèstica">#</a>
+</h2>
+<p>Instal·la 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Pi-hole">
+    <meta itemprop="url" content="https://docs.pi-hole.net/">
+    <a href="https://docs.pi-hole.net/"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+     
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/build-home-lab-10-levels/">Read More at https://ca.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Proves locals de models Hermes: quins conjunts de GPU i model triaria</title><link>https://ca.simeononsecurity.com/articles/hermes-local-model-gpu-qualification-2026/</link><pubDate>Sat, 24 Oct 2026 00:00:00 +0000</pubDate><guid>https://ca.simeononsecurity.com/articles/hermes-local-model-gpu-qualification-2026/</guid><description>Les meves recomanacions per a Hermes parteixen de proves de context llarg, eines, transmissió i visió en sistemes RTX 5060 Ti, RTX 2000E Ada, RTX 3060 Ti i RTX 3070.</description><content:encoded><![CDATA[
+        
+            <img src="https://ca.simeononsecurity.com/img/cover/hermes-local-model-gpu-benchmarks.webp">
+            
+        
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/hermes-local-model-gpu-qualification-2026/">Read the full article at https://ca.simeononsecurity.com/</a>
+
+        <p>Per a tasques d&rsquo;Hermes amb context llarg, començaria amb Qwen3.5 35B en dues RTX 5060 Ti de 16 GB. La ruta va retenir 239.153 tokens d&rsquo;entrada via LiteLLM i va superar proves separades d&rsquo;eines, transmissió, visió, cua i cancel·lació. Qwen3.6 és l&rsquo;alternativa amb una targeta. Als sistemes RTX 3060 Ti i RTX 3070, començaria amb Qwen3.5 2B o 4B.</p>
+<p>Aquestes opcions provenen d&rsquo;executar models per les vies d&rsquo;inferència de l&rsquo;agent. Vaig provar la retenció d&rsquo;entrades llargues, rondes d&rsquo;eines, respostes transmeses, preguntes d&rsquo;imatge i alliberament del model. També vaig provar els modes i els ajustos de memòria, perquè carregar un model no demostra la seva utilitat en una petició llarga d&rsquo;agent.</p>
+<p>Hermes necessita almenys 64.000 tokens de context per fer servir eines com a agent. Vaig fixar 65.536 tokens d&rsquo;entrada reals com a llindar de context llarg. El recompte d&rsquo;entrada importa més que el context anunciat pel servidor. (
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Documentació de proveïdors d&rsquo;Hermes Agent">
+    <meta itemprop="url" content="https://github.com/NousResearch/hermes-agent/blob/main/website/docs/integrations/providers.md">
+    <a href="https://github.com/NousResearch/hermes-agent/blob/main/website/docs/integrations/providers.md"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >Documentació de proveïdors d&rsquo;Hermes Agent</a>
+</span>
+)</p>
+<h2 id="gpu-de-cada-sistema">
+  <a href="#gpu-de-cada-sistema" title="GPU de cada sistema">GPU de cada sistema</a>
+  <a href="#gpu-de-cada-sistema" class="h-anchor" aria-hidden="true" title="GPU de cada sistema">#</a>
+</h2>
+<p>Les lletres dels sistemes identifiquen aquestes combinacions de maquinari als resultats.</p>
+<table>
+	<thead>
+			<tr>
+					<th>Sistema</th>
+					<th>GPU utilitzades al benchmark</th>
+					<th>Model inicial recomanat</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>A</td>
+					<td>2 �
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/hermes-local-model-gpu-qualification-2026/">Read More at https://ca.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Dins de la nostra flota híbrida d’agents d’IA: Hermes, LiteLLM i Tailscale</title><link>https://ca.simeononsecurity.com/articles/hybrid-agentic-ai-fleet-tailscale-litellm-hermes/</link><pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate><guid>https://ca.simeononsecurity.com/articles/hybrid-agentic-ai-fleet-tailscale-litellm-hermes/</guid><description>Descobriu una flota local d’IA verificada amb càrrega sota demanda i el seu pla de control T0-T4 amb Hermes, LiteLLM, Tailscale Aperture i mineria Pearl.</description><content:encoded><![CDATA[
+        
+            <img src="https://ca.simeononsecurity.com/img/cover/hybrid-agentic-ai-fleet-tailscale-litellm-hermes.webp">
+            
+        
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/hybrid-agentic-ai-fleet-tailscale-litellm-hermes/">Read the full article at https://ca.simeononsecurity.com/</a>
+
+        <p><strong>Hem desplegat una flota local de GPU assignades per sol·licitud i n’hem dissenyat el pla de control híbrid.</strong> El camí verificat comença a LiteLLM, selecciona un grup de models i carrega un model local en una GPU cada vegada. La política de nivells de Hermes és una proposta, i un artefacte de configuració de Tailscale Aperture està preparat per a la propera prova d’integració. Cap dels dos no s’ha verificat com a part d’un únic recorregut complet d’extrem a extrem.</p>
+<p>Les targetes inactives minen Pearl. Una sol·licitud d’IA atura la mineria només a la targeta llogada, atén la sol·licitud, descarrega el model i retorna la targeta al miner.</p>
+<h2 id="idees-principals">
+  <a href="#idees-principals" title="Idees principals">Idees principals</a>
+  <a href="#idees-principals" class="h-anchor" aria-hidden="true" title="Idees principals">#</a>
+</h2>
+<ul>
+<li><strong>T0 a T2 gestionen les tasques costoses o exigents.</strong> Aquests recorreguts prioritzen models allotjats de frontera i cadenes de contingència ordenades.</li>
+<li><strong>T3 gestiona feina local substancial.</strong> La flota assigna la planificació, la programació, la revisió i la visió a models de 4B a 12B.</li>
+<li><strong>T4 gestiona feina local freqüent.</strong> Els models petits encaminen, classifiquen, extreuen, generen embeddings i completen tasques de codi delimitades.</li>
+<li><strong>Cada GPU és un recurs independent.</strong> Una targeta atén la IA mentre la resta continuen minant.</li>
+<li><strong>Els models locals romanen descarregats quan no s’utilitzen.</strong> Cap model conserva memòria GPU entre finestres de sol·licitud.</li>
+<li><strong>Cada passarel·la exposa el mateix catàleg lògic.</strong> Els àlies compartits distribueixen la feina entre sistemes aptes. Els àlies prefixats amb el node conserven la ubicació exacta quan cal.</li>
+<li><strong>El broker experimental no va arribar a producció.</strong> La seva prova canària va atendre una sol·licitud, però després va fallar la prova d’aturada neta. LiteLLM es va mantenir al recorregut verificat per sol·licitud.</li>
+<li><strong>Hermes i Aperture continuen en preparació.</strong> El disseny objectiu existeix, però falta la prova d’acceptació d’extrem a extrem.</li>
+</ul>
+<p><strong>Requisits previs:</strong> diversos hosts Linux amb GPU, controladors NVIDIA estables, un tailnet Tailscale, systemd, un miner operatiu, emmagatzematge de models i prove
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/articles/hybrid-agentic-ai-fleet-tailscale-litellm-hermes/">Read More at https://ca.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Lliçó 1: Hermes Agent per a seguretat i automatització: perfils, skills i bots explicats</title><link>https://ca.simeononsecurity.com/hermes-local-ai-broker-course/01-hermes-agent-overview/</link><pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate><guid>https://ca.simeononsecurity.com/hermes-local-ai-broker-course/01-hermes-agent-overview/</guid><description>Enteneu Hermes Agent i les seves parts, perfils, skills, memòria, bots, la passarel·la i el tauler kanban, i apreneu quan el model persistent supera un agent de codi CLI per projecte.</description><content:encoded><![CDATA[
+        
+            <img src="https://ca.simeononsecurity.com/img/cover/hermes-agent-overview-security-automation.webp">
+            
+        
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/hermes-local-ai-broker-course/01-hermes-agent-overview/">Read the full article at https://ca.simeononsecurity.com/</a>
+
+        <p>
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Torneu al curs Hermes Agent i IA local">
+    <meta itemprop="url" content="/hermes-local-ai-broker-course-start/">
+    <a href="/hermes-local-ai-broker-course-start/"
+    
+        rel="follow me"
+    >Torneu al curs Hermes Agent i IA local</a>
+</span>
+</p>
+<p><strong>Hermes Agent és una plataforma d&rsquo;agents persistent, no una sola finestra de xat.</strong> Doneu a cada assistent el seu propi directori d&rsquo;inici amb configuració, memòria, skills, credencials i treball programat separats. Una sola instal·lació executa diversos agents amb nom alhora i els coordina mitjançant un tauler compartit.</p>
+<p><strong>Un agent de codi CLI per projecte viu dins d&rsquo;un repositori durant una sessió.</strong> Hermes manté l&rsquo;estat entre sessions i entre projectes, lliura missatges a plataformes de xat i executa tasques programades pel seu compte. Aquesta pàgina defineix les parts, mapeja els termes i mostra quan el model persistent justifica la configuració addicional. Les afirmacions provenen de la documentació de Hermes revisada el <strong>21 d&rsquo;octubre de 2026</strong>.</p>
+<h2 id="punts-clau">
+  <a href="#punts-clau" title="Punts clau">Punts clau</a>
+  <a href="#punts-clau" class="h-anchor" aria-hidden="true" title="Punts clau">#</a>
+</h2>
+<ul>
+<li><strong>Un perfil és una llar d&rsquo;agent separada</strong>, amb la seva pròpia configuració, claus, memòria, skills, tasques cron i base de dades.</li>
+<li><strong>Les skills es carreguen sota demanda</strong>, així que el coneixement procedimental entra al prompt només quan el treball ho necessita.</li>
+<li><strong>La memòria és petita i sempre present</strong>, mentre que la cerca de sessions gestiona un record il·limitat.</li>
+<li><strong>La passarel·la allotja un despatxador</strong>, que encamina les targetes del tauler al perfil indicat a cada targeta.</li>
+<li><strong>Trieu Hermes en lloc d&rsquo;un agent CLI per projecte</strong> quan el treball abasta sessions, projectes, calendaris o diversos agents coordinats.</li>
+</ul>
+<
+
+        <br>
+        <a href="https://ca.simeononsecurity.com/hermes-local-ai-broker-course/01-hermes-agent-overview/">Read More at https://ca.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item></channel></rss>
