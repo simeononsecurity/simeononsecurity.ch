@@ -47,7 +47,7 @@ De beste homelabs in 2026 zien er zo uit:
 |---|---|---|
 | **Hypervisor** | Proxmox VE-cluster (2 tot 3 nodes) | Ervaring met meerdere nodes laat zien hoe productie eruitziet |
 | **Active Directory** | Windows Server 2022-domein met GPO's, OU-structuur en groepsbeleid | AD staat in elk bedrijf, ken het door en door |
-| **Linux-servers** | Ubuntu- en Rocky Linux-VM's met echte diensten (Nginx, Samba, gehardende SSH) | Linux zit overal in |
+| **Linux-servers** | Ubuntu- en Rocky Linux-VM's met echte diensten (Nginx, Samba en beveiligde SSH) | Linux zit overal in |
 | **Monitoring** | Zabbix of een Grafana plus Prometheus-stack die alle VM's monitort | Observability is een vereiste vaardigheid |
 | **Back-up** | Veeam of Proxmox Backup Server met geteste herstelprocedures | Ongeteste back-ups zijn geen back-ups |
 | **Ticketing** | Freshdesk of osTicket op een VM | Oefen de workflow waarin je op je werk leeft |
@@ -83,7 +83,7 @@ Structureer je documentatie met:
 2. **Diensteninventaris**: een tabel met elke draaiende dienst, het doel, de host en de huidige status.
 3. **Runbooks**: stapsgewijze procedures voor gewone taken (back-up herstellen, wachtwoord resetten, certificaat verlengen, een nieuwe VM toevoegen).
 4. **Incidentrapporten**: schrijf voor elke grote storing of foutconfiguratie een korte postmortem: wat er gebeurde, wat je deed, wat je leerde en wat je wijzigde.
-5. **Wijzigingslogboek**: een doorlopend log van grote wijzigingen in de omgeving met datums en redenen.
+5. **Wijzigingslogboek**: een doorlopend logboek van grote wijzigingen in de omgeving met datums en redenen.
 
 **Zet dit alles in een publieke GitHub-repository.** Link ernaar vanaf je cv en je LinkedIn-profiel. Dit is je portfolio.
 

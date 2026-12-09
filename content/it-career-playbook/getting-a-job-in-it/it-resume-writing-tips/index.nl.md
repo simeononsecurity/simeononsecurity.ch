@@ -37,7 +37,7 @@ Gebruik een schoon formaat met één kolom en deze secties in volgorde:
 
 Elke bullet volgt het patroon: **[Actiewerkwoord] plus [wat je deed] plus [gekwantificeerd resultaat of bereik]**.
 
-Sterke IT-actiewerkwoorden: *Beheerde, Rolden uit, Configureerde, Automatiseerde, Migreerde, Verlaagde, Implementeerde, Monitorde, Beveiligde, Diagnosticeerde, Provisioneerde, Ontwierp.*
+Sterke IT-actiewerkwoorden: *Beheerde, Rolde uit, Configureerde, Automatiseerde, Migreerde, Verlaagde, Implementeerde, Monitorde, Beveiligde, Verhielp storingen, Provisioneerde, Ontwierp.*
 
 ## Keywords voor ATS-systemen
 

@@ -119,7 +119,7 @@ Onze aparte gids: **[Beveiliging en privacy verbeteren met virtuele kaarten van 
 Drie praktische punten voor lezers die crypto bezitten:
 
 - **Zelfbewaring verandert het risico op bewaring.** Het risico op faillissement van een beurs en op verlies van accounttoegang daalt na opname, terwijl risico's rond sleutelverlies, diefstal, kwaadwillige ondertekening, walletsoftware, transacties en herstel naar jou verschuiven.
-- **Geverifieerde beurzen leggen een identiteitskoppeling.** Gegevens van een oprit of afrit koppelen een persoon aan adressen en aan gerelateerde activiteit in het publieke grootboek.
+- **Geverifieerde beurzen leggen een identiteitskoppeling.** Gegevens van een aankoop- of verkooproute koppelen een persoon aan adressen en aan gerelateerde activiteit in het publieke grootboek.
 - **Transactiegrafen blijven waarneembaar.** Een eenvoudige overdracht tussen je eigen adressen verbreekt de graaf niet betrouwbaar op zichzelf.
 
 > **Waarschuwing: behandel elke belofte van anonimiteit bij cryptovaluta als een claim om te verifiëren, niet als een eigenschap om op te vertrouwen. Publieke grootboeken zijn permanent en analyses worden in de loop van de tijd beter.**
@@ -139,7 +139,7 @@ Kredietblokkade:
   Fraudemelding actief:   ja / nee
 
 Kaarten:
-  Fraudemeldingen uitgever aan: ______________________
+  Fraudemeldingen bij uitgever: aan ______________________
   Dienst voor virtuele kaarten: ______________________
   Mobiele wallet in gebruik:    ja / nee (tokenisatie)
 
