@@ -1,0 +1,6924 @@
+
+<!DOCTYPE html>
+<html lang="pl" itemscope itemtype="http://schema.org/WebPage">
+  <head>
+    
+      <title itemprop="name">
+        
+          
+            Lekcja 2: Ollama vs vLLM vs llama.cpp vs Strata: wybór lokalnego backendu wnioskowania w 2026 roku
+          
+        
+      </title>
+    
+    
+
+
+
+<style>
+:root{--background:#fff;--background-secondary:#eaeaea;--header:#fafafa;--color:#222;--color-secondary:#999;--border-color:#dcdcdc;--phoneWidth:(max-width: 684px);--tabletWidth:(max-width: 900px);caret-color:transparent}body.dark-theme{--background:#161617;--background-secondary:#323337;--header:#252627;--color:#d0d0d3;--color-secondary:#73747b;--border-color:#4a4b50;--accent:#0066cc;--link:#00aaff;--success:#00cc66;--warning:#ffbb33;--error:#ff4444}@media(min-width:769px){@font-face{font-family:inter;font-style:normal;font-weight:450;font-display:swap;src:local('Inter Regular'),url(/assets/fonts/Inter-Regular.woff2)format("woff2"),}@font-face{font-family:inter;font-style:italic;font-weight:450;font-display:swap;src:local('Inter Italic'),url(/assets/fonts/Inter-Italic.woff2)format("woff2"),}@font-face{font-family:inter;font-style:normal;font-weight:500;font-display:swap;src:local('Inter Medium'),url(/assets/fonts/Inter-Medium.woff2)format("woff2"),}@font-face{font-family:inter;font-style:italic;font-weight:500;font-display:swap;src:local('Inter Medium Italic'),url(/assets/fonts/Inter-MediumItalic.woff2)format("woff2"),}@font-face{font-family:inter;font-style:normal;font-weight:700;font-display:swap;src:local('Inter Bold'),url(/assets/fonts/Inter-Bold.woff2)format("woff2"),}@font-face{font-family:inter;font-style:italic;font-weight:700;font-display:swap;src:local('Inter Bold Italic'),url(/assets/fonts/Inter-BoldItalic.woff2)format("woff2"),}}:root{--slnt:0;--GRAD:0}.slanted{--slnt:10}.grade-light{--GRAD:-200}.grade-normal{--GRAD:0}.grade-heavy{--GRAD:150}.slanted,.grade-light,.grade-normal,.grade-heavy{font-variation-settings:"slnt" var(--slnt),"GRAD" var(--GRAD)}.button,a.button,button{align-items:center;-webkit-appearance:none;-moz-appearance:none;appearance:none;background:#eaeaea;background:var(--background-secondary);border:1px solid transparent;border-radius:8px;display:flex;font-weight:500;justify-content:center;margin-bottom:5px;outline:0;padding:8px 18px;position:relative;text-align:center;text-decoration:none}a.read-more{background:0 0;box-shadow:none;display:inline-flex;font-weight:700;margin:20px 0;padding:0}.header{align-items:center;justify-content:center;position:relative;background:#fafafa;background:var(--header);display:flex;padding:20px}.header__right{align-items:center;display:flex;flex-direction:row}@media(max-width:683px){.header__right{flex-direction:row-reverse}}.header__inner{justify-content:space-between;margin:0 auto;max-width:100%;width:760px}.header__inner,.theme-toggle{align-items:center;display:flex}.theme-toggle{justify-content:center;line-height:1}.theme-toggler{fill:currentColor}.logo{align-items:center;display:flex;flex:none;font-weight:700;text-decoration:none}.logo__mark{align-items:center;display:inline-flex;margin-right:5px}.logo__mark .greater-icon{height:100%;width:.95rem}.logo__mark .greater-icon path{stroke:currentColor;stroke-width:8px}.logo__text{font-size:1.125rem}.logo__cursor{-webkit-animation:1s infinite cursor;animation:1s infinite cursor;background:#fe5186;border-radius:1px;display:inline-block;height:1rem;margin-left:5px;width:10px}@-webkit-keyframes cursor{0%,to{opacity:0}50%{opacity:1}}@keyframes cursor{0%,to{opacity:0}50%{opacity:1}}.menu{--color:rgba(0, 0, 0, 0.12);--shadow:0 8px 20px var(--color);border-right:1px solid;font-weight:500;margin-right:18px;padding-right:24px}@media(max-width:683px){.menu{background:#fafafa;background:var(--header);border:none;border-radius:5px;box-shadow:var(--shadow);list-style:none;margin:0;padding:5px;position:absolute;right:10px;top:50px;z-index:99}}.menu a{text-decoration:none}.menu__inner{align-items:center;display:flex;flex-wrap:wrap;justify-content:flex-end;list-style:none;margin:0;padding:0}.menu__inner--mobile{display:none}.menu__inner li{flex:none;text-align:left}.menu__inner li:not(:first-of-type){margin-left:20px}@media(max-width:683px){.menu__inner--desktop{display:none}.menu__inner--mobile{display:block}.menu__inner{align-items:flex-start;flex-direction:column;padding:0}.menu__inner li{margin-left:0!important;padding:10px}body{font-size:1rem}}.menu__sub-inner{list-style:none;margin:0;padding:0;position:relative}.menu__sub-inner:not(:only-child){margin-left:20px}.menu__sub-inner-more{background:#fafafa;background:var(--header);border-radius:5px;box-shadow:var(--shadow);left:0;list-style:none;margin:0;padding:5px;position:absolute;top:35px;z-index:99}.menu__sub-inner-more-trigger{align-items:center;display:inline-flex}.menu__sub-inner-more-trigger-icon{align-items:center;display:inline-flex;line-height:1;margin-left:3px;transform:rotate(90deg)}.menu__sub-inner-more-trigger-icon .greater-icon{height:100%;width:.95rem}.menu__sub-inner-more-trigger-icon .greater-icon path{stroke:currentColor;stroke-width:5px}.menu__inner .menu__sub-inner-more li{margin-left:0;white-space:nowrap}.menu__sub-inner-more li a{display:inline-block;padding:10px;width:100%}.menu-trigger{fill:currentColor;height:24px;margin-left:10px;width:24px}html{box-sizing:border-box}*,:after,:before{box-sizing:inherit}body{font-feature-settings:"liga","tnum","case","calt","zero","ss01","locl";text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased;-webkit-overflow-scrolling:touch;-webkit-text-size-adjust:100%;background-color:#fff;background-color:var(--background);color:#222;color:var(--color);font-family:Inter,-apple-system,BlinkMacSystemFont,Helvetica,segoe ui,Roboto,Oxygen-Sans,Ubuntu,Cantarell,helvetica neue,Verdana,Georgia,Arial,noto sans,liberation sans,sans-serif;font-size:1rem;font-weight:500;line-height:1.54;margin:0;padding:0}h1,h2{line-height:1.3}h1{font-size:2.625rem}h2{font-size:1.625rem}a{color:inherit}img{display:block;max-width:80%}figure{display:table;margin:25px 0;max-width:100%}figure figcaption{font-size:.9rem;margin-top:5px;opacity:.8}figure figcaption.center{text-align:center}ul{margin-left:40px;padding:0}.container{text-align:center}.container,.content{display:flex;flex-direction:column;justify-content:center}.content{align-items:center;flex:1 auto;margin:50px 0}@media(max-width:683px){h1{font-size:2rem}h2{font-size:1.4rem}ul{margin-left:20px}.content{margin-top:0}}.hidden{display:none}.post{margin:20px auto;max-width:800px;padding:20px;text-align:left;width:100%}@media(max-width:899px){.post{max-width:660px}}.post:not(:last-of-type){border-bottom:1px solid #dcdcdc;border-bottom:1px solid var(--border-color)}.post-meta{font-size:1rem;margin-bottom:10px}@media(max-width:683px){.post-meta{font-size:.85rem}}.post-title{font-size:2.625rem;margin:0 0 20px}@media(max-width:683px){.post-title{font-size:2rem}}.post-title a{text-decoration:none}.post-tags{display:inline-block;font-size:1rem;margin-bottom:20px;opacity:.5;color:var(--color)!important}.post-tags a{color:var(--color)!important;border:1px solid var(--color-secondary);align-items:center;text-decoration:none;text-shadow:.1px .1px .1px #000;min-width:48px;min-height:48px;padding:10px;display:inline-block}.dark-theme .post-tags a{color:var(--color)!important;border:1px solid var(--background);text-decoration:none;text-shadow:.1px .1px .1px #fff;border-radius:5px}.post-content{margin-top:30px}.post-cover{margin:40px -50px;max-width:860px;max-height:860px;width:auto;height:auto}.post-cover img{border-radius:8px;box-shadow:0 16px 40px rgba(0,0,0,.15);margin:0 auto;max-height:600px;max-width:85%;height:auto;width:auto;display:block}@media(max-width:899px){.post-cover{margin:20px 0;max-width:100%;max-height:300px;width:auto;height:auto}}.button{align-items:center;-webkit-appearance:none;-moz-appearance:none;appearance:none;background:#eaeaea;background:var(--background-secondary);border-radius:8px;display:inline-flex;font-size:1rem;font-weight:500;justify-content:center;max-width:40%;padding:0;position:relative}#myBtn{border:none;outline:0;padding:15px;border-radius:10px;display:none;position:fixed;bottom:20px;right:30px;z-index:99;background-color:#555;color:#fff;font-size:18px}svg{display:block;height:16px;width:16px;stroke:#ccc;stroke-width:2}.theme-toggle{margin-right:10px}@media(min-width:384px){img.post-cover{width:auto;height:auto;max-width:240px;max-height:135px;min-height:135px}}@media(min-width:780px){img.post-cover{width:auto;height:auto;max-width:480px;max-height:269px;min-height:269px}}@media(min-width:2560px){img.post-cover{width:auto;height:auto;max-width:731px;max-height:410px;min-height:410px}}.language-selector{position:relative;display:inline-block}.language_dropdown__menu{display:none;position:absolute;top:100%;left:0;z-index:1;list-style:none;padding:0;margin:0;background-color:var(--background);border:1px solid var(--border-color);border-top:none;border-radius:0 0 4px 4px}.language_dropdown__menu li{list-style:none;padding:6px 8px;font-size:14px;line-height:1.4em;color:var(--color);text-decoration:none}.language_dropdown__menu li a{color:var(--color);text-decoration:none}#breadcrumbs{display:flex;justify-content:center;align-items:center}#breadcrumbs,.breadcrumb-list,.breadcrumb-item,.breadcrumb-item a{list-style:none;display:flex;margin-left:10px;margin-right:10px;align-items:center}.breadcrumbs{list-style:none;margin:0;padding:0}.breadcrumbs li{color:var(--color-secondary);font-size:.9rem}.breadcrumbs li:last-child{font-weight:700;color:var(--color)}.breadcrumbs a{color:var(--color-secondary);text-decoration:none}.breadcrumbs a:hover{text-decoration:underline}.dark-theme .breadcrumbs li:last-child{color:#fff}.dark-theme .breadcrumbs a{color:#c8c8c8}@media screen and (max-width:768px){#breadcrumbs,.breadcrumb-list,.breadcrumb-item,.breadcrumb-item a{display:inline-block;margin:0;padding:0;min-width:0;align-items:baseline}.breadcrumbs li,.breadcrumbs a{padding:8px;margin-right:5px;font-size:.8rem;white-space:nowrap}.breadcrumbs a{border:1px solid var(--color-secondary);background-color:var(--color-secondary);color:#fff;border-radius:4px;text-align:center;transition:background-color .2s ease}.breadcrumbs a:hover{background-color:var(--color)}.breadcrumbs{white-space:nowrap;overflow:auto}}.sharebuttons,.sharebuttons ul{display:flex;margin:.25rem 0;align-items:center}.sharebuttons span{color:#bbb}.sharebuttons ul li{list-style:none;margin:0}.sharebuttons ul li a{margin:0 .5rem;display:block}.sharebuttons ul li:first-child a{margin:0 .2rem 0 .5rem}.sharebuttons ul li a svg{width:auto;height:1.1rem;display:block;stroke-width:1e-6}.will-change{transition:250ms}nav.sharebuttons li>a:hover .will-change{fill:#444}.sharebuttons{stroke:none}@media(max-width:767px){.sharebuttons ul li a svg{min-width:48px;min-height:48px}.sharebuttons ul li{flex-basis:48px;margin:.2rem}.sharebuttons ul{display:flex;flex-wrap:wrap;justify-content:center}}#index-hr{max-width:800px;margin:20px}.menu-buttons{height:auto;width:auto;max-width:800px}.menu-buttons h2{text-align:left;margin:auto;margin-left:20px;padding-top:10px;padding-bottom:10px}.posts h2{text-align:left;margin:auto;margin-left:20px;padding-top:10px;padding-bottom:10px}.menu-button{display:inline-block;background-color:var(--color-secondary);color:var(--color);margin:5px;padding:20px;border-radius:10px}
+</style>
+
+<link rel="preload" href="https://pl.simeononsecurity.com/style-append.min.css" as="style" fetchpriority="low" onload="this.onload=null;this.rel='stylesheet'">
+<link rel="prefetch" href="https://pl.simeononsecurity.com/p/cdnjs/ajax/libs/font-awesome/6.5.1/css/all.min.css" as="style" fetchpriority="low">
+
+
+<link rel="preload" href="https://pl.simeononsecurity.com/assets/main.js" fetchpriority="high" as="script" type="text/javascript">
+
+
+
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+
+  
+    
+      <link rel="prefetch" href="https://pl.simeononsecurity.com/assets/prism.js" fetchpriority="low" type="text/javascript" media="(min-width: 769px)">
+    
+  
+
+
+<link rel="prefetch" href="https://pl.simeononsecurity.com/service-worker.js" fetchpriority="low" type="text/javascript">
+<link rel="prefetch" href="https://pl.simeononsecurity.com/js/instantpage-5.2.0.js" fetchpriority="low" type="text/javascript">
+
+
+
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com">
+<link rel="preconnect" href="https://cloudfront.ne">
+<link rel="dns-prefetch" href="https://fonts.googleapis.com">
+<link rel="dns-prefetch" href="https://fonts.gstatic.com">
+<link rel="dns-prefetch" href="https://cloudfront.ne">
+
+
+<link rel="preconnect" href="https://pagead1.googlesyndication.com">
+<link rel="preconnect" href="https://pagead2.googlesyndication.com">
+<link rel="preconnect" href="https://securepubads.g.doubleclick.net">
+<link rel="preconnect" href="https://fundingchoicesmessages.google.com">
+<link rel="preconnect" href="https://www.google-analytics.com">
+<link rel="preconnect" href="https://google-analytics.com">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="preconnect" href="https://googleads.g.doubleclick.net">
+<link rel="preconnect" href="https://tpc.googlesyndication.com">
+<link rel="preconnect" href="https://googletagservices.com">
+<link rel="preconnect" href="https://www.gstatic.com">
+<link rel="preconnect" href="https://www.googletagmanager.com">
+<link rel="preconnect" href="https://static.cloudflareinsights.com">
+<link rel="preconnect" href="https://cdnjs.cloudflare.com">
+<link rel="preconnect" href="https://www.clarity.ms">
+<link rel="preconnect" href="https://router.infolinks.com">
+<link rel="preconnect" href="https://resources.infolinks.com">
+<link rel="preconnect" href="https://c.clarity.ms">
+<link rel="preconnect" href="https://w.clarity.ms">
+<link rel="preconnect" href="https://c.bing.com">
+<link rel="preconnect" href="https://groot.mailerlite.com">
+<link rel="preconnect" href="https://assets.mailerlite.com">
+<link rel="preconnect" href="https://assets.mlcdn.com">
+<link rel="dns-prefetch" href="https://pagead1.googlesyndication.com">
+<link rel="dns-prefetch" href="https://pagead2.googlesyndication.com">
+<link rel="dns-prefetch" href="https://securepubads.g.doubleclick.net">
+<link rel="dns-prefetch" href="https://fundingchoicesmessages.google.com">
+<link rel="dns-prefetch" href="https://www.google-analytics.com">
+<link rel="dns-prefetch" href="https://google-analytics.com">
+<link rel="dns-prefetch" href="https://cdn.jsdelivr.net">
+<link rel="dns-prefetch" href="https://googleads.g.doubleclick.net">
+<link rel="dns-prefetch" href="https://tpc.googlesyndication.com">
+<link rel="dns-prefetch" href="https://googletagservices.com">
+<link rel="dns-prefetch" href="https://www.gstatic.com">
+<link rel="dns-prefetch" href="https://www.googletagmanager.com">
+<link rel="dns-prefetch" href="https://static.cloudflareinsights.com">
+<link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+<link rel="dns-prefetch" href="https://www.clarity.ms">
+<link rel="dns-prefetch" href="https://router.infolinks.com">
+<link rel="dns-prefetch" href="https://resources.infolinks.com">
+<link rel="dns-prefetch" href="https://c.clarity.ms">
+<link rel="dns-prefetch" href="https://w.clarity.ms">
+<link rel="dns-prefetch" href="https://c.bing.com">
+<link rel="dns-prefetch" href="https://groot.mailerlite.com">
+<link rel="dns-prefetch" href="https://assets.mailerlite.com">
+<link rel="dns-prefetch" href="https://assets.mlcdn.com">
+
+
+
+
+
+  
+
+  
+
+  
+
+  
+
+
+  
+  <link rel="preconnect" href="https://utteranc.es">
+  <link rel="dns-prefetch" href="https://utteranc.es">
+  
+
+
+
+
+
+  
+  <link rel="prefetch" href="https://pl.simeononsecurity.com/p/clarity.js" type="text/javascript" fetchpriority="high" crossorigin="anonymous">
+  
+    <link rel="prefetch" href="https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202307180101/show_ads_impl_with_ama_fy2021.js?client=ca-pub-7261983457890123&plah=simeononsecurity.com" type="text/javascript" fetchpriority="low" crossorigin="anonymous" media="(min-width: 900px)">
+    
+    <link rel="prefetch" href="https://pl.simeononsecurity.com/p/lidar.js" type="text/javascript" fetchpriority="low" crossorigin="anonymous" media="(min-width: 900px)">
+    <link rel="prefetch" href="https://pl.simeononsecurity.com/p/g/collect" type="text/javascript" fetchpriority="low" crossorigin="anonymous" media="(min-width: 900px)">
+    <link rel="prefetch" href="https://pl.simeononsecurity.com/p/recaptcha/api.js" type="text/javascript" fetchpriority="low" crossorigin="anonymous">
+    <link rel="prefetch" href="https://pl.simeononsecurity.com/p/fundingchoices.js" type="text/javascript" fetchpriority="low" crossorigin="anonymous" media="(min-width: 900px)">
+    <link rel="prefetch" href="https://pl.simeononsecurity.com/p/infolinks_main.js" type="text/javascript" fetchpriority="low" crossorigin="anonymous" media="(min-width: 900px)">
+  
+
+
+
+
+
+
+
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+
+  
+    
+      <link rel="preload" href="https://utteranc.es/client.js" as="script" type="text/javascript" fetchpriority="low" crossorigin="anonymous">
+      
+      
+      <link rel="prefetch" href="https://pl.simeononsecurity.com/p/jsdelivr/npm/@justinribeiro/lite-youtube@1.5.0/lite-youtube.js" type="text/javascript" fetchpriority="low" crossorigin="anonymous">
+      
+    
+  
+
+<script>
+  function yieldToMain(callback, priority) {
+    if (typeof callback !== "function") {
+      throw new Error("Callback must be a function.");
+    }
+  
+    try {
+      if (priority === 'high') {
+        
+        requestAnimationFrame(() => {
+          callback();
+        });
+      } else if (priority && "scheduler" in window && typeof window.scheduler.postTask === "function") {
+        
+        const validPriorities = ['background', 'user-visible', 'user-blocking'];
+        const postTaskPriority = validPriorities.includes(priority) ? priority : 'user-visible';
+        window.scheduler.postTask(() => {
+          callback();
+        }, { priority: postTaskPriority });
+      } else if ("requestIdleCallback" in window) {
+        
+        window.requestIdleCallback(() => {
+          callback();
+        });
+      } else {
+        
+        setTimeout(() => {
+          callback();
+        }, 0);
+      }
+    } catch (error) {
+      console.error("Error during task scheduling:", error.message);
+    }
+  }  
+</script>
+ 
+
+<script>
+
+    
+    function loadInstantPage() {
+        const script = document.createElement('script');
+        script.src = "https:\/\/pl.simeononsecurity.com\/js\/instantpage-5.2.0.js";
+        script.type = 'module';
+        script.defer = true;
+        script.fetchpriority = "low";
+        document.head.appendChild(script);
+    }
+
+    
+    document.addEventListener('DOMContentLoaded', function () {
+        yieldToMain(function() {
+            loadInstantPage();
+        }, "background");
+    });
+</script>
+
+
+
+  
+
+
+
+
+
+  
+
+
+
+
+
+
+<link rel="preload" href="https://pl.simeononsecurity.com/assets/fonts/Inter-Regular.woff2" as="font"  type="font/woff2" media="(min-width: 769px)" fetchpriority="high">
+<link rel="preload" href="https://pl.simeononsecurity.com/assets/fonts/Inter-Bold.woff2" as="font" type="font/woff2" media="(min-width: 769px)" fetchpriority="high">
+
+
+<meta charset="UTF-8">
+<meta http-equiv="content-type" content="text/html; charset=utf-8">
+
+<meta property="og:title" content="Lekcja 2: Ollama vs vLLM vs llama.cpp vs Strata: wybór lokalnego backendu wnioskowania w 2026 roku" />
+<meta property="og:description" content="Porównaj Ollama, vLLM, llama.cpp i Strata jako backend wnioskowania za brokerem zgodnym z OpenAI. Cykl ładowania, …" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://pl.simeononsecurity.com/hermes-local-ai-broker-course/02-choose-a-backend/" />
+
+
+
+
+
+  
+  
+  
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    
+    
+  
+
+<meta property="og:image" content="https://pl.simeononsecurity.com/img/cover/ollama-vllm-llamacpp-strata-backend-comparison-2026_1200x630.webp" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Ilustracja porównująca cztery lokalne backendy wnioskowania zasilające jeden broker zgodny z OpenAI na ciemnym tle." />
+<meta itemprop="image" content="https://pl.simeononsecurity.com/img/cover/ollama-vllm-llamacpp-strata-backend-comparison-2026_1200x630.webp"><meta property="article:published_time" content="2026-10-21T00:00:00+00:00" />
+<meta property="article:modified_time" content="2026-12-08T17:52:46-06:00" /><meta property="og:site_name" content="simeononsecurity" />
+
+
+<base href="https://pl.simeononsecurity.com/hermes-local-ai-broker-course/02-choose-a-backend/">
+
+
+    <link rel="canonical" href="https://pl.simeononsecurity.com/hermes-local-ai-broker-course/02-choose-a-backend/" />
+
+<meta itemprop="description" content="Porównaj Ollama, vLLM, llama.cpp i Strata jako backend wnioskowania za brokerem zgodnym z OpenAI. Cykl ładowania, kontrole kondycji, wiele GPU i tabela …" />
+<meta itemprop="name" content="simeononsecurity" />
+<meta name="HandheldFriendly" content="True" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+<meta name="apple-mobile-web-app-title" content="SimeonOnSecurity" />
+<meta name="apple-touch-fullscreen" content="yes" />
+<meta name="application-name" content="Lekcja 2: Ollama vs vLLM vs llama.cpp vs Strata: wybór lokalnego backendu wnioskowania w 2026 roku" />
+<meta name="copyright" content="SimeonOnSecurity" />
+<meta name="coverage" content="Worldwide" />
+<meta name="description" content="Porównaj Ollama, vLLM, llama.cpp i Strata jako backend wnioskowania za brokerem zgodnym z OpenAI. Cykl ładowania, kontrole kondycji, wiele GPU i tabela …" />
+<meta name="distribution" content="Global" />
+<meta name="imagemode" content="force" />
+<meta name="keywords" content="ollama kontra vllm,llama.cpp kontra ollama,vllm kontra llama.cpp,silnik wnioskowania strata,lokalny backend wnioskowania,backend zgodny z openai,backend brokera ai,llm hostowany samodzielnie,lokalne środowisko llm,cykl ładowania modelu,keep_alive ollama,równoległość tensorowa vllm,podział tensorów llama.cpp,n-gpu-layers,kwantyzacja gguf,awq gptq fp8,kwantyzacja pamięci podręcznej kv,kondycja llama-server,kontrola kondycji bez ładowania,api ps ollama,broker niezależny od backendu,routing trwały,rozładowanie po czasie bezczynności,wnioskowanie na wielu gpu,odciążanie mieszaniny ekspertów,qwen3.8,16gb vram,lokalny agent kodujący,hermes agent,workflow agentowy z brokerem," />
+<meta name="msapplication-TileColor" content="#000000" />
+<meta name="msapplication-tap-highlight" content="no" />
+<meta name="revisit-after" content="1 days" />
+
+
+<meta name="googlebot" content="index,follow" />
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+
+
+<meta name="theme-color" content="#000000" />
+<meta name="url" content="https://pl.simeononsecurity.com/hermes-local-ai-broker-course/02-choose-a-backend/" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta itemprop="datePublished" content="2026-10-21T00:00:00+00:00" />
+
+<meta itemprop="dateModified" content="2026-12-08T17:52:46-06:00" />
+<meta itemprop="wordCount" content="2098">
+
+
+
+<meta itemprop="keywords" content="simeononsecurity, blog, ollama kontra vllm,llama.cpp kontra ollama,vllm kontra llama.cpp,silnik wnioskowania strata,lokalny backend wnioskowania,backend zgodny z openai,backend brokera ai,llm hostowany samodzielnie,lokalne środowisko llm,cykl ładowania modelu,keep_alive ollama,równoległość tensorowa vllm,podział tensorów llama.cpp,n-gpu-layers,kwantyzacja gguf,awq gptq fp8,kwantyzacja pamięci podręcznej kv,kondycja llama-server,kontrola kondycji bez ładowania,api ps ollama,broker niezależny od backendu,routing trwały,rozładowanie po czasie bezczynności,wnioskowanie na wielu gpu,odciążanie mieszaniny ekspertów,qwen3.8,16gb vram,lokalny agent kodujący,hermes agent,workflow agentowy z brokerem," />
+
+<link rel="sitemap" type="application/xml" title="Sitemap" href="https://pl.simeononsecurity.com//sitemap.xml" />
+
+
+
+
+
+
+<meta name="wot-verification" content="6f61f29924a4306850a8"/>
+<meta name="wot-verification" content="866aed4ded9a4c712ac6"/>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+  
+  
+  
+  
+    
+    
+    
+    
+  
+
+
+
+
+
+
+
+
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "articleSection": "hermes-local-ai-broker-course",
+  "name": "Lekcja 2: Ollama vs vLLM vs llama.cpp vs Strata: wybór lokalnego backendu wnioskowania w 2026 roku",
+  "headline": "Lekcja 2: Ollama vs vLLM vs llama.cpp vs Strata: wybór lokalnego backendu wnioskowania w 2026 roku",
+  "description": "Porównaj Ollama, vLLM, llama.cpp i Strata jako backend wnioskowania za brokerem zgodnym z OpenAI. Cykl ładowania, kontrole kondycji, wiele GPU i tabela decyzyjna na 2026 rok.",
+  "inLanguage": "pl",
+  "isFamilyFriendly": true,
+  "author": {
+    "@type": "Person",
+    "name": "SimeonOnSecurity",
+    "url": "https:\/\/pl.simeononsecurity.com\/authors\/simeononsecurity\/",
+    "sameAs": "[\"https://forum.arduino.cc/u/simeononsecurity\",\"https://galaxy.ansible.com/ui/namespaces/simeononsecurity/\",\"https://dev.azure.com/simeononsecurity/SimeonOnSecurity\",\"https://dev.to/simeononsecurity\",\"https://discord.gg/FGQmksA4MA\",\"https://hub.docker.com/u/simeononsecurity\",\"https://dochub.com/simeononsecurity\",\"https://addons.mozilla.org/en-US/firefox/user/18064722/\",\"https://github.com/simeononsecurity\",\"https://g.dev/simeononsecurity\",\"https://grabcad.com/simeon.onsecurity-1\",\"https://hackaday.io/SimeonOnSecurity\",\"https://www.hackster.io/simeononsecurity/\",\"https://simeononsecurity.hashnode.dev\",\"https://www.instructables.com/member/SimeonOnSecurity/\",\"https://linktr.ee/simeononsecurity\",\"https://infosec.exchange/@simeononsecurity\",\"https://medium.com/@simeononsecurity\",\"https://answers.microsoft.com/en-us/profile/a4fafd59-9d3e-4488-95b3-dc0e6d8154b2?activeViewTab=Profile\\u0026updated=1\",\"https://learn.microsoft.com/en-us/users/SimeonOnSecurity\",\"https://techcommunity.microsoft.com/t5/user/viewprofilepage/user-id/2079929#profile\",\"https://www.minds.com/simeononsecurity\",\"https://www.npmjs.com/~simeononsecurity\",\"https://www.powershellgallery.com/profiles/SimeonOnSecurity\",\"https://pypi.org/user/SimeonOnSecurity/\",\"https://www.reddit.com/user/simeonsecurity\",\"https://stackoverflow.com/users/22727019/simeononsecurity\",\"https://substack.com/@simeononsecurity\",\"https://tryhackme.com/p/simeononsecurity\",\"https://twitter.com/SimeonSecurity\",\"https://www.youtube.com/@SimeonOnSecurity\"]"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https:\/\/pl.simeononsecurity.com\/hermes-local-ai-broker-course\/02-choose-a-backend\/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https:\/\/pl.simeononsecurity.com\/#organization",
+    "name": "simeononsecurity",
+    "url": "https:\/\/pl.simeononsecurity.com\/",
+    "sameAs": "[\"https://forum.arduino.cc/u/simeononsecurity\",\"https://galaxy.ansible.com/ui/namespaces/simeononsecurity/\",\"https://dev.azure.com/simeononsecurity/SimeonOnSecurity\",\"https://dev.to/simeononsecurity\",\"https://discord.gg/FGQmksA4MA\",\"https://hub.docker.com/u/simeononsecurity\",\"https://dochub.com/simeononsecurity\",\"https://addons.mozilla.org/en-US/firefox/user/18064722/\",\"https://github.com/simeononsecurity\",\"https://g.dev/simeononsecurity\",\"https://grabcad.com/simeon.onsecurity-1\",\"https://hackaday.io/SimeonOnSecurity\",\"https://www.hackster.io/simeononsecurity/\",\"https://simeononsecurity.hashnode.dev\",\"https://www.instructables.com/member/SimeonOnSecurity/\",\"https://linktr.ee/simeononsecurity\",\"https://infosec.exchange/@simeononsecurity\",\"https://medium.com/@simeononsecurity\",\"https://answers.microsoft.com/en-us/profile/a4fafd59-9d3e-4488-95b3-dc0e6d8154b2?activeViewTab=Profile\\u0026updated=1\",\"https://learn.microsoft.com/en-us/users/SimeonOnSecurity\",\"https://techcommunity.microsoft.com/t5/user/viewprofilepage/user-id/2079929#profile\",\"https://www.minds.com/simeononsecurity\",\"https://www.npmjs.com/~simeononsecurity\",\"https://www.powershellgallery.com/profiles/SimeonOnSecurity\",\"https://pypi.org/user/SimeonOnSecurity/\",\"https://www.reddit.com/user/simeonsecurity\",\"https://stackoverflow.com/users/22727019/simeononsecurity\",\"https://substack.com/@simeononsecurity\",\"https://tryhackme.com/p/simeononsecurity\",\"https://twitter.com/SimeonSecurity\",\"https://www.youtube.com/@SimeonOnSecurity\"]",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https:\/\/pl.simeononsecurity.com\/img\/banner.webp",
+      "width":  460 ,
+      "height":  460 
+    }
+  },
+  "datePublished": "2026-10-21T00:00:00.00Z",
+  "dateModified": "2026-12-08T17:52:46.00Z",
+  "image": {
+    "@type": "ImageObject",
+    "contentUrl": "https:\/\/pl.simeononsecurity.com\/img\/cover\/ollama-vllm-llamacpp-strata-backend-comparison-2026_1200x630.webp",
+    "license": "https://simeononsecurity.com/termsandconditions/",
+    "acquireLicensePage": "https://simeononsecurity.com/contactus/",
+    "creditText": "SimeonOnSecurity",
+    "creator": {
+      "@type": "Person",
+      "name": "SimeonOnSecurity",
+      "url": "https:\/\/pl.simeononsecurity.com\/authors\/simeononsecurity\/",
+      "sameAs": "[\"https://forum.arduino.cc/u/simeononsecurity\",\"https://galaxy.ansible.com/ui/namespaces/simeononsecurity/\",\"https://dev.azure.com/simeononsecurity/SimeonOnSecurity\",\"https://dev.to/simeononsecurity\",\"https://discord.gg/FGQmksA4MA\",\"https://hub.docker.com/u/simeononsecurity\",\"https://dochub.com/simeononsecurity\",\"https://addons.mozilla.org/en-US/firefox/user/18064722/\",\"https://github.com/simeononsecurity\",\"https://g.dev/simeononsecurity\",\"https://grabcad.com/simeon.onsecurity-1\",\"https://hackaday.io/SimeonOnSecurity\",\"https://www.hackster.io/simeononsecurity/\",\"https://simeononsecurity.hashnode.dev\",\"https://www.instructables.com/member/SimeonOnSecurity/\",\"https://linktr.ee/simeononsecurity\",\"https://infosec.exchange/@simeononsecurity\",\"https://medium.com/@simeononsecurity\",\"https://answers.microsoft.com/en-us/profile/a4fafd59-9d3e-4488-95b3-dc0e6d8154b2?activeViewTab=Profile\\u0026updated=1\",\"https://learn.microsoft.com/en-us/users/SimeonOnSecurity\",\"https://techcommunity.microsoft.com/t5/user/viewprofilepage/user-id/2079929#profile\",\"https://www.minds.com/simeononsecurity\",\"https://www.npmjs.com/~simeononsecurity\",\"https://www.powershellgallery.com/profiles/SimeonOnSecurity\",\"https://pypi.org/user/SimeonOnSecurity/\",\"https://www.reddit.com/user/simeonsecurity\",\"https://stackoverflow.com/users/22727019/simeononsecurity\",\"https://substack.com/@simeononsecurity\",\"https://tryhackme.com/p/simeononsecurity\",\"https://twitter.com/SimeonSecurity\",\"https://www.youtube.com/@SimeonOnSecurity\"]"
+    },
+    "copyrightNotice": "SimeonOnSecurity"
+  },
+  "url": "https:\/\/pl.simeononsecurity.com\/hermes-local-ai-broker-course\/02-choose-a-backend\/",
+  "genre": ["Lokalna AI","AI hostowana samodzielnie","Narzędzia deweloperskie","Infrastruktura AI"],
+  "keywords": ["ollama kontra vllm","llama.cpp kontra ollama","vllm kontra llama.cpp","silnik wnioskowania strata","lokalny backend wnioskowania","backend zgodny z openai","backend brokera ai","llm hostowany samodzielnie","lokalne środowisko llm","cykl ładowania modelu","keep_alive ollama","równoległość tensorowa vllm","podział tensorów llama.cpp","n-gpu-layers","kwantyzacja gguf","awq gptq fp8","kwantyzacja pamięci podręcznej kv","kondycja llama-server","kontrola kondycji bez ładowania","api ps ollama","broker niezależny od backendu","routing trwały","rozładowanie po czasie bezczynności","wnioskowanie na wielu gpu","odciążanie mieszaniny ekspertów","qwen3.8","16gb vram","lokalny agent kodujący","hermes agent","workflow agentowy z brokerem"],
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "xpath": ["//title","//meta[@name='description']/@content","//body"]
+  }
+}
+</script>
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https:\/\/pl.simeononsecurity.com\/"
+    },
+    {
+      "@type": "ListItem",
+      "position":  2 ,
+      "name": "simeononsecurity",
+      "item": "https:\/\/pl.simeononsecurity.com\/"
+    },
+    {
+      "@type": "ListItem",
+      "position":  3 ,
+      "name": "Hermes-Local-Ai-Broker-Courses",
+      "item": "https:\/\/pl.simeononsecurity.com\/hermes-local-ai-broker-course\/"
+    },
+    {
+      "@type": "ListItem",
+      "position":  4 ,
+      "name": "Lekcja 2: Ollama vs vLLM vs llama.cpp vs Strata: wybór lokalnego backendu wnioskowania w 2026 roku",
+      "item": "https:\/\/pl.simeononsecurity.com\/hermes-local-ai-broker-course\/02-choose-a-backend\/"
+    }
+  ]
+}
+</script>
+
+
+
+
+
+
+
+  
+  
+  
+  
+  
+    
+    
+    
+    
+    
+  
+
+
+
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:image" content="https://pl.simeononsecurity.com/img/cover/ollama-vllm-llamacpp-strata-backend-comparison-2026_1200x630.webp"/>
+<meta name="twitter:image:alt" content="Ilustracja porównująca cztery lokalne backendy wnioskowania zasilające jeden broker zgodny z OpenAI na ciemnym tle."/>
+<meta name="twitter:title" content="Lekcja 2: Ollama vs vLLM vs llama.cpp vs Strata: wybór lokalnego backendu wnioskowania w 2026 roku"/>
+<meta name="twitter:description" content="Porównaj Ollama, vLLM, llama.cpp i Strata jako backend wnioskowania za brokerem zgodnym z OpenAI. Cykl ładowania, …"/>
+<meta name="twitter:site" content="@simeonsecurity"/>
+
+
+
+
+
+
+
+
+
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#fafafa">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#161617">
+<meta name="color-scheme" content="light dark">
+
+<style>
+   
+  .post-content :not(pre) > code { overflow-wrap: anywhere; white-space: normal; }
+   
+  .post-content :is(h1, h2, h3, h4, h5, h6) { overflow-wrap: anywhere; }
+   
+  @media (max-width: 500px) {
+    body #related-section .related-posts-list { grid-template-columns: minmax(0, 1fr); }
+  }
+</style>
+
+
+
+<meta name="author" content="SimeonOnSecurity">
+
+
+
+
+
+<script defer src="https://pl.simeononsecurity.com/js/sw-prefetch.js"></script>
+
+
+<link rel="dns-prefetch" href="//www.youtube-nocookie.com">
+
+
+
+
+
+
+
+      
+      
+
+
+
+
+
+
+  
+  
+  <link rel="feed" type="application/xml" title="simeononsecurity RSS Feed" href="https://simeononsecurity.com/index.xml" />
+  
+    
+    
+    
+    
+    
+  
+  
+
+
+
+
+
+
+    
+    
+
+  
+  
+      
+      
+      
+      
+      
+      
+      
+      
+      
+          <link rel="alternate" title="Lekcja 2: Ollama vs vLLM vs llama.cpp vs Strata: wybór lokalnego backendu wnioskowania w 2026 roku in English" href="https://simeononsecurity.com/hermes-local-ai-broker-course/02-choose-a-backend/" hreflang="en" />
+          <link rel="feed" type="application/xml" title="simeononsecurity RSS Feed in English" href="https://simeononsecurity.com/index.xml" />
+          <link rel="feed" type="application/xml" title="simeononsecurity RSS All Feed in English" href="https://simeononsecurity.com/rssall.xml" />
+          <link rel="feed" type="application/xml" title="simeononsecurity RSS Full Text Feed in English" href="https://simeononsecurity.com/fulltext.xml" />
+          <link rel="sitemap" type="application/xml" title="simeononsecurity Sitemap in English" href="https://simeononsecurity.com/sitemap.xml" />
+          <link rel="sitemap" type="application/xml" title="simeononsecurity Sitemap Index in English" href="https://simeononsecurity.com/sitemap-index.xml" />
+          <link rel="sitemap" type="application/xml" title="simeononsecurity Images Sitemap in English" href="https://simeononsecurity.com/imagessitemap.xml" />
+          <link rel="sitemap" type="application/xml" title="simeononsecurity News Sitemap in English" href="https://simeononsecurity.com/news.xml" />
+          <link rel="preconnect" href="https://simeononsecurity.com" >
+          <link rel="dns-prefetch" href="https://simeononsecurity.com" >
+      
+  
+
+    
+    
+    
+    
+    
+  
+  
+
+
+
+
+
+
+    
+    
+
+  
+  
+      
+      
+      
+      
+      
+      
+      
+      
+      
+          <link rel="alternate" title="Lekcja 2: Ollama vs vLLM vs llama.cpp vs Strata: wybór lokalnego backendu wnioskowania w 2026 roku in العربية" href="https://ar.simeononsecurity.com/hermes-local-ai-broker-course/02-choose-a-backend/" hreflang="ar" />
+          <link rel="feed" type="application/xml" title="simeononsecurity RSS Feed in العربية" href="https://ar.simeononsecurity.com/index.xml" />
+          <link rel="feed" type="application/xml" title="simeononsecurity RSS All Feed in العربية" href="https://ar.simeononsecurity.com/rssall.xml" />
+          <link rel="feed" type="application/xml" title="simeononsecurity RSS Full Text Feed in العربية" href="https://ar.simeononsecurity.com/fulltext.xml" />
+          <link rel="sitemap" type="application/xml" title="simeononsecurity Sitemap in العربية" href="https://ar.simeononsecurity.com/sitemap.xml" />
+          <link rel="sitemap" type="application/xml" title="simeononsecurity Sitemap Index in العربية" href="https://ar.simeononsecurity.com/sitemap-index.xml" />
+          <link rel="sitemap" type="application/xml" title="simeononsecurity Images Sitemap in العربية" href="https://ar.simeononsecurity.com/imagessitemap.xml" />
+          <link rel="sitemap" type="application/xml" title="simeononsecurity News Sitemap in العربية" href="https://ar.simeononsecurity.com/news.xml" />
+          <link rel="preconnect" href="https://ar.simeononsecurity.com" >
+          <link rel="dns-prefetch" href="https://ar.simeononsecurity.com" >
+      
+  
+
+    
+    
+    
+    
+    
+  
+  
+
+
+
+
+
+
+    
+    
+
+  
+  
+      
+      
+      
+      
+      
+      
+      
+      
+      
+          <link rel="alternate" title="Lekcja 2: Ollama vs vLLM vs llama.cpp vs Strata: wybór lokalnego backendu wnioskowania w 2026 roku in বাংলা" href="https://bn.simeononsecurity.com/hermes-local-ai-broker-course/02-choose-a-backend/" hreflang="bn" />
+          <link rel="feed" type="application/xml" title="simeononsecurity RSS Feed in বাংলা" href="https://bn.simeononsecurity.com/index.xml" />
+          <link rel="feed" type="application/xml" title="simeononsecurity RSS All Feed in বাংলা" href="https://bn.simeononsecurity.com/rssall.xml" />
+          <link rel="feed" type="application/xml" title="simeononsecurity RSS Full Text Feed in বাংলা" href="https://bn.simeononsecurity.com/fulltext.xml" />
+          <link rel="sitemap" type="application/xml" title="simeononsecurity Sitemap in বাংলা" href="https://bn.simeononsecurity.com/sitemap.xml" />
+          <link rel="sitemap" type="application/xml" title="simeononsecurity Sitemap Index in বাংলা" href="https://bn.simeononsecurity.com/sitemap-index.xml" />
+          <link rel="sitemap" type="application/xml" title="simeononsecurity Images Sitemap in বাংলা" href="https://bn.simeononsecurity.com/imagessitemap.xml" />
+          <link rel="sitemap" type="application/xml" title="simeononsecurity News Sitemap in বাংলা" href="https://bn.simeononsecurity.com/news.xml" />
+          <link rel="preconnect" href="https://bn.simeononsecurity.com" >
+          <link rel="dns-prefetch" href="https://bn.simeononsecurity.com" >
+      
+  
+
+    
+    
+    
+    
+    
+  
+  
+
+
+
+
+
+
+    
+    
+
+  
+  
+      
+      
+      
+      
+      
+      
+      
+      
+      
+          <link rel="alternate" title="Lekcja 2: Ollama vs vLLM vs llama.cpp vs Strata: wybór lokalnego backendu wnioskowania w 2026 roku in Català" href="https://ca.simeononsecurity.com/hermes-local-ai-broker-course/02-choose-a-backend/" hreflang="ca" />
+          <link rel="feed" type="application/xml" title="simeononsecurity RSS Feed in Català" href="https://ca.simeononsecurity.com/index.xml" />
+          <link rel="feed" type="application/xml" title="simeononsecurity RSS All Feed in Català" href="https://ca.simeononsecurity.com/rssall.xml" />
+          <link rel="feed" type="application/xml" title="simeononsecurity RSS Full Text Feed in Català" href="https://ca.simeononsecurity.com/fulltext.xml" />
+          <link rel="sitemap" type="application/xml" title="simeononsecurity Sitemap in Català" href="https://ca.simeononsecurity.com/sitemap.xml" />
+          <link rel="sitemap" type="application/xml" title="simeononsecurity Sitemap Index in Català" href="https://ca.simeononsecurity.com/sitemap-index.xml" />
+          <link rel="sitemap" type="application/xml" title="simeononsecurity Images Sitemap in Català" href="https://ca.simeononsecurity.com/imagessitemap.xml" />
+          <link rel="sitemap" type="application/xml" title="simeononsecurity News Sitemap in Català" href="https://ca.simeononsecurity.com/news.xml" />
+          <link rel="preconnect" href="https://ca.simeononsecurity.com" >
+          <link rel="dns-prefetch" href="https://ca.simeononsecurity.com" >
+      
+  
+
+    
+    
+    
+    
+    
+  
+  
+
+
+
+
+
+
+    
+    
+
+  
+  
+      
+      
+      
+      
+      
+      
+      
+      
+      
+          <link rel="alternate" title="Lekcja 2: Ollama vs vLLM vs llama.cpp vs Strata: wybór lokalnego backendu wnioskowania w 2026 roku in Deutsch" href="https://de.simeononsecurity.com/hermes-local-ai-broker-course/02-choose-a-backend/" hreflang="de" />
+          <link rel="feed" type="application/xml" title="simeononsecurity RSS Feed in Deutsch" href="https://de.simeononsecurity.com/index.xml" />
+          <link rel="feed" type="application/xml" title="simeononsecurity RSS All Feed in Deutsch" href="https://de.simeononsecurity.com/rssall.xml" />
+          <link rel="feed" type="application/xml" title="simeononsecurity RSS Full Text Feed in Deutsch" href="https://de.simeononsecurity.com/fulltext.xml" />
+          <link rel="sitemap" type="application/xml" title="simeononsecurity Sitemap in Deutsch" href="https://de.simeononsecurity.com/sitemap.xml" />
+          <link rel="sitemap" type="application/xml" title="simeononsecurity Sitemap Index in Deutsch" href="https://de.simeononsecurity.com/sitemap-index.xml" />
+          <link rel="sitemap" type="application/xml" title="simeononsecurity Images Sitemap in Deutsch" href="https://de.simeononsecurity.com/imagessitemap.xml" />
+          <link rel="sitemap" type="application/xml" title="simeononsecurity News Sitemap in Deutsch" href="https://de.simeononsecurity.com/news.xml" />
+          <link rel="preconnect" href="https://de.simeononsecurity.com" >
+          <link rel="dns-prefetch" href="https://de.simeononsecurity.com" >
+      
+  
+
+    
+    
+    
+    
+    
+  
+  
+
+
+
+
+
+
+    
+    
+
+  
+  
+      
+      
+      
+      
+      
+      
+      
+      
+      
+          <link rel="alternate" title="Lekcja 2: Ollama vs vLLM vs llama.cpp vs Strata: wybór lokalnego backendu wnioskowania w 2026 roku in Español" href="https://es.simeononsecurity.com/hermes-local-ai-broker-course/02-choose-a-backend/" hreflang="es" />
+          <link rel="feed" type="application/xml" title="simeononsecurity RSS Feed in Español" href="https://es.simeononsecurity.com/index.xml" />
+          <link rel="feed" type="application/xml" title="simeononsecurity RSS All Feed in Español" href="https://es.simeononsecurity.com/rssall.xml" />
+          <link rel="feed" type="application/xml" title="simeononsecurity RSS Full Text Feed in Español" href="https://es.simeononsecurity.com/fulltext.xml" />
+          <link rel="sitemap" type="application/xml" title="simeononsecurity Sitemap in Español" href="https://es.simeononsecurity.com/sitemap.xml" />
+          <link rel="sitemap" type="application/xml" title="simeononsecurity Sitemap Index in Español" href="https://es.simeononsecurity.com/sitemap-index.xml" />
+          <link rel="sitemap" type="application/xml" title="simeononsecurity Images Sitemap in Español" href="https://es.simeononsecurity.com/imagessitemap.xml" />
+          <link rel="sitemap" type="application/xml" title="simeononsecurity News Sitemap in Español" href="https://es.simeononsecurity.com/news.xml" />
+          <link rel="preconnect" href="https://es.simeononsecurity.com" >
+          <link rel="dns-prefetch" href="https://es.simeononsecurity.com" >
+      
+  
+
+    
+    
+    
+    
+    
+  
+  
+
+
+
+
+
+
+    
+    
+
+  
+  
+      
+      
+      
+      
+      
+      
+      
+      
+      
+          <link rel="alternate" title="Lekcja 2: Ollama vs vLLM vs llama.cpp vs Strata: wybór lokalnego backendu wnioskowania w 2026 roku in Français" href="https://fr.simeononsecurity.com/hermes-local-ai-broker-course/02-choose-a-backend/" hreflang="fr" />
+          <link rel="feed" type="application/xml" title="simeononsecurity RSS Feed in Français" href="https://fr.simeononsecurity.com/index.xml" />
+          <link rel="feed" type="application/xml" title="simeononsecurity RSS All Feed in Français" href="https://fr.simeononsecurity.com/rssall.xml" />
+          <link rel="feed" type="application/xml" title="simeononsecurity RSS Full Text Feed in Français" href="https://fr.simeononsecurity.com/fulltext.xml" />
+          <link rel="sitemap" type="application/xml" title="simeononsecurity Sitemap in Français" href="https://fr.simeononsecurity.com/sitemap.xml" />
+          <link rel="sitemap" type="application/xml" title="simeononsecurity Sitemap Index in Français" href="https://fr.simeononsecurity.com/sitemap-index.xml" />
+          <link rel="sitemap" type="application/xml" title="simeononsecurity Images Sitemap in Français" href="https://fr.simeononsecurity.com/imagessitemap.xml" />
+          <link rel="sitemap" type="application/xml" title="simeononsecurity News Sitemap in Français" href="https://fr.simeononsecurity.com/news.xml" />
+          <link rel="preconnect" href="https://fr.simeononsecurity.com" >
+          <link rel="dns-prefetch" href="https://fr.simeononsecurity.com" >
+      
+  
+
+    
+    
+    
+    
+    
+  
+  
+
+
+
+
+
+
+    
+    
+
+  
+  
+      
+      
+      
+      
+      
+      
+      
+      
+      
+          <link rel="alternate" title="Lekcja 2: Ollama vs vLLM vs llama.cpp vs Strata: wybór lokalnego backendu wnioskowania w 2026 roku in हिन्दी" href="https://hi.simeononsecurity.com/hermes-local-ai-broker-course/02-choose-a-backend/" hreflang="hi" />
+          <link rel="feed" type="application/xml" title="simeononsecurity RSS Feed in हिन्दी" href="https://hi.simeononsecurity.com/index.xml" />
+          <link rel="feed" type="application/xml" title="simeononsecurity RSS All Feed in हिन्दी" href="https://hi.simeononsecurity.com/rssall.xml" />
+          <link rel="feed" type="application/xml" title="simeononsecurity RSS Full Text Feed in हिन्दी" href="https://hi.simeononsecurity.com/fulltext.xml" />
+          <link rel="sitemap" type="application/xml" title="simeononsecurity Sitemap in हिन्दी" href="https://hi.simeononsecurity.com/sitemap.xml" />
+          <link rel="sitemap" type="application/xml" title="simeononsecurity Sitemap Index in हिन्दी" href="https://hi.simeononsecurity.com/sitemap-index.xml" />
+          <link rel="sitemap" type="application/xml" title="simeononsecurity Images Sitemap in हिन्दी" href="https://hi.simeononsecurity.com/imagessitemap.xml" />
+          <link rel="sitemap" type="application/xml" title="simeononsecurity News Sitemap in हिन्दी" href="https://hi.simeononsecurity.com/news.xml" />
+          <link rel="preconnect" href="https://hi.simeononsecurity.com" >
+          <link rel="dns-prefetch" href="https://hi.simeononsecurity.com" >
+      
+  
+
+    
+    
+    
+    
+    
+  
+  
+
+
+
+
+
+
+    
+    
+
+  
+  
+      
+      
+      
+      
+      
+      
+      
+      
+      
+          <link rel="alternate" title="Lekcja 2: Ollama vs vLLM vs llama.cpp vs Strata: wybór lokalnego backendu wnioskowania w 2026 roku in Italiano" href="https://it.simeononsecurity.com/hermes-local-ai-broker-course/02-choose-a-backend/" hreflang="it" />
+          <link rel="feed" type="application/xml" title="simeononsecurity RSS Feed in Italiano" href="https://it.simeononsecurity.com/index.xml" />
+          <link rel="feed" type="application/xml" title="simeononsecurity RSS All Feed in Italiano" href="https://it.simeononsecurity.com/rssall.xml" />
+          <link rel="feed" type="application/xml" title="simeononsecurity RSS Full Text Feed in Italiano" href="https://it.simeononsecurity.com/fulltext.xml" />
+          <link rel="sitemap" type="application/xml" title="simeononsecurity Sitemap in Italiano" href="https://it.simeononsecurity.com/sitemap.xml" />
+          <link rel="sitemap" type="application/xml" title="simeononsecurity Sitemap Index in Italiano" href="https://it.simeononsecurity.com/sitemap-index.xml" />
+          <link rel="sitemap" type="application/xml" title="simeononsecurity Images Sitemap in Italiano" href="https://it.simeononsecurity.com/imagessitemap.xml" />
+          <link rel="sitemap" type="application/xml" title="simeononsecurity News Sitemap in Italiano" href="https://it.simeononsecurity.com/news.xml" />
+          <link rel="preconnect" href="https://it.simeononsecurity.com" >
+          <link rel="dns-prefetch" href="https://it.simeononsecurity.com" >
+      
+  
+
+    
+    
+    
+    
+    
+  
+  
+
+
+
+
+
+
+    
+    
+
+  
+  
+      
+      
+      
+      
+      
+      
+      
+      
+      
+          <link rel="alternate" title="Lekcja 2: Ollama vs vLLM vs llama.cpp vs Strata: wybór lokalnego backendu wnioskowania w 2026 roku in 日本語" href="https://ja.simeononsecurity.com/hermes-local-ai-broker-course/02-choose-a-backend/" hreflang="ja" />
+          <link rel="feed" type="application/xml" title="simeononsecurity RSS Feed in 日本語" href="https://ja.simeononsecurity.com/index.xml" />
+          <link rel="feed" type="application/xml" title="simeononsecurity RSS All Feed in 日本語" href="https://ja.simeononsecurity.com/rssall.xml" />
+          <link rel="feed" type="application/xml" title="simeononsecurity RSS Full Text Feed in 日本語" href="https://ja.simeononsecurity.com/fulltext.xml" />
+          <link rel="sitemap" type="application/xml" title="simeononsecurity Sitemap in 日本語" href="https://ja.simeononsecurity.com/sitemap.xml" />
+          <link rel="sitemap" type="application/xml" title="simeononsecurity Sitemap Index in 日本語" href="https://ja.simeononsecurity.com/sitemap-index.xml" />
+          <link rel="sitemap" type="application/xml" title="simeononsecurity Images Sitemap in 日本語" href="https://ja.simeononsecurity.com/imagessitemap.xml" />
+          <link rel="sitemap" type="application/xml" title="simeononsecurity News Sitemap in 日本語" href="https://ja.simeononsecurity.com/news.xml" />
+          <link rel="preconnect" href="https://ja.simeononsecurity.com" >
+          <link rel="dns-prefetch" href="https://ja.simeononsecurity.com" >
+      
+  
+
+    
+    
+    
+    
+    
+  
+  
+
+
+
+
+
+
+    
+    
+
+  
+  
+      
+      
+      
+      
+      
+      
+      
+      
+      
+          <link rel="alternate" title="Lekcja 2: Ollama vs vLLM vs llama.cpp vs Strata: wybór lokalnego backendu wnioskowania w 2026 roku in Nederlands" href="https://nl.simeononsecurity.com/hermes-local-ai-broker-course/02-choose-a-backend/" hreflang="nl" />
+          <link rel="feed" type="application/xml" title="simeononsecurity RSS Feed in Nederlands" href="https://nl.simeononsecurity.com/index.xml" />
+          <link rel="feed" type="application/xml" title="simeononsecurity RSS All Feed in Nederlands" href="https://nl.simeononsecurity.com/rssall.xml" />
+          <link rel="feed" type="application/xml" title="simeononsecurity RSS Full Text Feed in Nederlands" href="https://nl.simeononsecurity.com/fulltext.xml" />
+          <link rel="sitemap" type="application/xml" title="simeononsecurity Sitemap in Nederlands" href="https://nl.simeononsecurity.com/sitemap.xml" />
+          <link rel="sitemap" type="application/xml" title="simeononsecurity Sitemap Index in Nederlands" href="https://nl.simeononsecurity.com/sitemap-index.xml" />
+          <link rel="sitemap" type="application/xml" title="simeononsecurity Images Sitemap in Nederlands" href="https://nl.simeononsecurity.com/imagessitemap.xml" />
+          <link rel="sitemap" type="application/xml" title="simeononsecurity News Sitemap in Nederlands" href="https://nl.simeononsecurity.com/news.xml" />
+          <link rel="preconnect" href="https://nl.simeononsecurity.com" >
+          <link rel="dns-prefetch" href="https://nl.simeononsecurity.com" >
+      
+  
+
+    
+    
+    
+    
+    
+  
+  
+
+
+
+
+
+
+    
+    
+
+  
+  
+      
+      
+      
+      
+      
+      
+      
+      
+      
+          <link rel="alternate" title="Lekcja 2: Ollama vs vLLM vs llama.cpp vs Strata: wybór lokalnego backendu wnioskowania w 2026 roku in ਪੰਜਾਬੀ" href="https://pa.simeononsecurity.com/hermes-local-ai-broker-course/02-choose-a-backend/" hreflang="pa" />
+          <link rel="feed" type="application/xml" title="simeononsecurity RSS Feed in ਪੰਜਾਬੀ" href="https://pa.simeononsecurity.com/index.xml" />
+          <link rel="feed" type="application/xml" title="simeononsecurity RSS All Feed in ਪੰਜਾਬੀ" href="https://pa.simeononsecurity.com/rssall.xml" />
+          <link rel="feed" type="application/xml" title="simeononsecurity RSS Full Text Feed in ਪੰਜਾਬੀ" href="https://pa.simeononsecurity.com/fulltext.xml" />
+          <link rel="sitemap" type="application/xml" title="simeononsecurity Sitemap in ਪੰਜਾਬੀ" href="https://pa.simeononsecurity.com/sitemap.xml" />
+          <link rel="sitemap" type="application/xml" title="simeononsecurity Sitemap Index in ਪੰਜਾਬੀ" href="https://pa.simeononsecurity.com/sitemap-index.xml" />
+          <link rel="sitemap" type="application/xml" title="simeononsecurity Images Sitemap in ਪੰਜਾਬੀ" href="https://pa.simeononsecurity.com/imagessitemap.xml" />
+          <link rel="sitemap" type="application/xml" title="simeononsecurity News Sitemap in ਪੰਜਾਬੀ" href="https://pa.simeononsecurity.com/news.xml" />
+          <link rel="preconnect" href="https://pa.simeononsecurity.com" >
+          <link rel="dns-prefetch" href="https://pa.simeononsecurity.com" >
+      
+  
+
+    
+    
+    
+    
+  
+
+
+
+
+
+
+    
+    
+
+  
+  
+      
+      
+      
+      
+      
+      
+      
+      
+      
+          <link rel="alternate" title="Lekcja 2: Ollama vs vLLM vs llama.cpp vs Strata: wybór lokalnego backendu wnioskowania w 2026 roku in Polski" href="https://pl.simeononsecurity.com/hermes-local-ai-broker-course/02-choose-a-backend/" hreflang="pl" />
+          <link rel="feed" type="application/xml" title="simeononsecurity RSS Feed in Polski" href="https://pl.simeononsecurity.com/index.xml" />
+          <link rel="feed" type="application/xml" title="simeononsecurity RSS All Feed in Polski" href="https://pl.simeononsecurity.com/rssall.xml" />
+          <link rel="feed" type="application/xml" title="simeononsecurity RSS Full Text Feed in Polski" href="https://pl.simeononsecurity.com/fulltext.xml" />
+          <link rel="sitemap" type="application/xml" title="simeononsecurity Sitemap in Polski" href="https://pl.simeononsecurity.com/sitemap.xml" />
+          <link rel="sitemap" type="application/xml" title="simeononsecurity Sitemap Index in Polski" href="https://pl.simeononsecurity.com/sitemap-index.xml" />
+          <link rel="sitemap" type="application/xml" title="simeononsecurity Images Sitemap in Polski" href="https://pl.simeononsecurity.com/imagessitemap.xml" />
+          <link rel="sitemap" type="application/xml" title="simeononsecurity News Sitemap in Polski" href="https://pl.simeononsecurity.com/news.xml" />
+          <link rel="preconnect" href="https://pl.simeononsecurity.com" >
+          <link rel="dns-prefetch" href="https://pl.simeononsecurity.com" >
+      
+  
+
+    
+    
+    
+    
+    
+  
+  
+
+
+
+
+
+
+    
+    
+
+  
+  
+      
+      
+      
+      
+      
+      
+      
+      
+      
+          <link rel="alternate" title="Lekcja 2: Ollama vs vLLM vs llama.cpp vs Strata: wybór lokalnego backendu wnioskowania w 2026 roku in Português" href="https://pt.simeononsecurity.com/hermes-local-ai-broker-course/02-choose-a-backend/" hreflang="pt" />
+          <link rel="feed" type="application/xml" title="simeononsecurity RSS Feed in Português" href="https://pt.simeononsecurity.com/index.xml" />
+          <link rel="feed" type="application/xml" title="simeononsecurity RSS All Feed in Português" href="https://pt.simeononsecurity.com/rssall.xml" />
+          <link rel="feed" type="application/xml" title="simeononsecurity RSS Full Text Feed in Português" href="https://pt.simeononsecurity.com/fulltext.xml" />
+          <link rel="sitemap" type="application/xml" title="simeononsecurity Sitemap in Português" href="https://pt.simeononsecurity.com/sitemap.xml" />
+          <link rel="sitemap" type="application/xml" title="simeononsecurity Sitemap Index in Português" href="https://pt.simeononsecurity.com/sitemap-index.xml" />
+          <link rel="sitemap" type="application/xml" title="simeononsecurity Images Sitemap in Português" href="https://pt.simeononsecurity.com/imagessitemap.xml" />
+          <link rel="sitemap" type="application/xml" title="simeononsecurity News Sitemap in Português" href="https://pt.simeononsecurity.com/news.xml" />
+          <link rel="preconnect" href="https://pt.simeononsecurity.com" >
+          <link rel="dns-prefetch" href="https://pt.simeononsecurity.com" >
+      
+  
+
+    
+    
+    
+    
+    
+  
+  
+
+
+
+
+
+
+    
+    
+
+  
+  
+      
+      
+      
+      
+      
+      
+      
+      
+      
+          <link rel="alternate" title="Lekcja 2: Ollama vs vLLM vs llama.cpp vs Strata: wybór lokalnego backendu wnioskowania w 2026 roku in Română" href="https://ro.simeononsecurity.com/hermes-local-ai-broker-course/02-choose-a-backend/" hreflang="ro" />
+          <link rel="feed" type="application/xml" title="simeononsecurity RSS Feed in Română" href="https://ro.simeononsecurity.com/index.xml" />
+          <link rel="feed" type="application/xml" title="simeononsecurity RSS All Feed in Română" href="https://ro.simeononsecurity.com/rssall.xml" />
+          <link rel="feed" type="application/xml" title="simeononsecurity RSS Full Text Feed in Română" href="https://ro.simeononsecurity.com/fulltext.xml" />
+          <link rel="sitemap" type="application/xml" title="simeononsecurity Sitemap in Română" href="https://ro.simeononsecurity.com/sitemap.xml" />
+          <link rel="sitemap" type="application/xml" title="simeononsecurity Sitemap Index in Română" href="https://ro.simeononsecurity.com/sitemap-index.xml" />
+          <link rel="sitemap" type="application/xml" title="simeononsecurity Images Sitemap in Română" href="https://ro.simeononsecurity.com/imagessitemap.xml" />
+          <link rel="sitemap" type="application/xml" title="simeononsecurity News Sitemap in Română" href="https://ro.simeononsecurity.com/news.xml" />
+          <link rel="preconnect" href="https://ro.simeononsecurity.com" >
+          <link rel="dns-prefetch" href="https://ro.simeononsecurity.com" >
+      
+  
+
+    
+    
+    
+    
+    
+  
+  
+
+
+
+
+
+
+    
+    
+
+  
+  
+      
+      
+      
+      
+      
+      
+      
+      
+      
+          <link rel="alternate" title="Lekcja 2: Ollama vs vLLM vs llama.cpp vs Strata: wybór lokalnego backendu wnioskowania w 2026 roku in Русский" href="https://ru.simeononsecurity.com/hermes-local-ai-broker-course/02-choose-a-backend/" hreflang="ru" />
+          <link rel="feed" type="application/xml" title="simeononsecurity RSS Feed in Русский" href="https://ru.simeononsecurity.com/index.xml" />
+          <link rel="feed" type="application/xml" title="simeononsecurity RSS All Feed in Русский" href="https://ru.simeononsecurity.com/rssall.xml" />
+          <link rel="feed" type="application/xml" title="simeononsecurity RSS Full Text Feed in Русский" href="https://ru.simeononsecurity.com/fulltext.xml" />
+          <link rel="sitemap" type="application/xml" title="simeononsecurity Sitemap in Русский" href="https://ru.simeononsecurity.com/sitemap.xml" />
+          <link rel="sitemap" type="application/xml" title="simeononsecurity Sitemap Index in Русский" href="https://ru.simeononsecurity.com/sitemap-index.xml" />
+          <link rel="sitemap" type="application/xml" title="simeononsecurity Images Sitemap in Русский" href="https://ru.simeononsecurity.com/imagessitemap.xml" />
+          <link rel="sitemap" type="application/xml" title="simeononsecurity News Sitemap in Русский" href="https://ru.simeononsecurity.com/news.xml" />
+          <link rel="preconnect" href="https://ru.simeononsecurity.com" >
+          <link rel="dns-prefetch" href="https://ru.simeononsecurity.com" >
+      
+  
+
+    
+    
+    
+    
+    
+  
+  
+
+
+
+
+
+
+    
+    
+
+  
+  
+      
+      
+      
+      
+      
+      
+      
+      
+      
+          <link rel="alternate" title="Lekcja 2: Ollama vs vLLM vs llama.cpp vs Strata: wybór lokalnego backendu wnioskowania w 2026 roku in 中文" href="https://zh.simeononsecurity.com/hermes-local-ai-broker-course/02-choose-a-backend/" hreflang="zh" />
+          <link rel="feed" type="application/xml" title="simeononsecurity RSS Feed in 中文" href="https://zh.simeononsecurity.com/index.xml" />
+          <link rel="feed" type="application/xml" title="simeononsecurity RSS All Feed in 中文" href="https://zh.simeononsecurity.com/rssall.xml" />
+          <link rel="feed" type="application/xml" title="simeononsecurity RSS Full Text Feed in 中文" href="https://zh.simeononsecurity.com/fulltext.xml" />
+          <link rel="sitemap" type="application/xml" title="simeononsecurity Sitemap in 中文" href="https://zh.simeononsecurity.com/sitemap.xml" />
+          <link rel="sitemap" type="application/xml" title="simeononsecurity Sitemap Index in 中文" href="https://zh.simeononsecurity.com/sitemap-index.xml" />
+          <link rel="sitemap" type="application/xml" title="simeononsecurity Images Sitemap in 中文" href="https://zh.simeononsecurity.com/imagessitemap.xml" />
+          <link rel="sitemap" type="application/xml" title="simeononsecurity News Sitemap in 中文" href="https://zh.simeononsecurity.com/news.xml" />
+          <link rel="preconnect" href="https://zh.simeononsecurity.com" >
+          <link rel="dns-prefetch" href="https://zh.simeononsecurity.com" >
+      
+  
+
+  
+
+
+
+
+
+<link rel="manifest" href="https://pl.simeononsecurity.com/manifest.json">
+
+<link rel="apple-touch-icon-precomposed" sizes="144x144" href="https://pl.simeononsecurity.com/img/apple-touch-icon-144-precomposed.png" />
+<link rel="apple-touch-icon" sizes="192x192" href="https://pl.simeononsecurity.com/img/apple-touch-icon-192.png" />
+<link rel="icon" type="image/png" sizes="144x144" href="https://pl.simeononsecurity.com/img/apple-touch-icon-144-precomposed.png" >
+<link rel="icon" type="image/png" sizes="192x192" href="https://pl.simeononsecurity.com/img/apple-touch-icon-192.png" >
+<link rel="shortcut icon" href="https://pl.simeononsecurity.com/img/favicon.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="https://pl.simeononsecurity.com/img/favicon.png" />
+
+
+  </head>
+  <body class="dark-theme" data-instant-intensity="viewport" data-instant-vary-accept>
+    <a href="#" hreflang="pl" title="top" class="top"></a>
+    <div class="container" itemprop="mainContentOfPage">
+      <header class="header">
+  <span class="header__inner">
+    <a
+  href="https://pl.simeononsecurity.com/"
+  class="logo"
+  style="text-decoration: none;"
+  title="simeononsecurity logo"
+>
+  
+    <span class="logo__mark"><svg xmlns="http://www.w3.org/2000/svg" class="greater-icon" viewBox="0 0 44 44">
+  <path fill="none" d="M15 8l14.729 14.382L15 35.367" />
+</svg>
+</span>
+    <span class="logo__text"
+      >simeononsecurity</span
+    >
+    <span class="logo__cursor"></span>
+  
+</a>
+
+    <span class="header__right">
+      
+        <nav class="menu" itemscope itemtype="https://schema.org/SiteNavigationElement">
+  <ul class="menu__inner menu__inner--desktop">
+    
+      
+        
+          <li><a title="Artykuły" href="https://pl.simeononsecurity.com/articles/" itemprop="url"><span itemprop="name">Artykuły</span></a></li>
+        
+      
+        
+          <li><a title="Dziś Dowiedziałem Się" href="https://pl.simeononsecurity.com/til/" itemprop="url"><span itemprop="name">Dziś Dowiedziałem Się</span></a></li>
+        
+      
+        
+          <li><a title="GitHub" href="https://pl.simeononsecurity.com/github/" itemprop="url"><span itemprop="name">GitHub</span></a></li>
+        
+      
+      
+        <ul class="menu__sub-inner">
+          <li class="menu__sub-inner-more-trigger">
+             Więcej
+            <span class="menu__sub-inner-more-trigger-icon"
+              ><svg xmlns="http://www.w3.org/2000/svg" class="greater-icon" viewBox="0 0 44 44">
+  <path fill="none" d="M15 8l14.729 14.382L15 35.367" />
+</svg>
+</span
+            >
+          </li>
+          <ul class="menu__sub-inner-more hidden">
+            
+              
+                <li><a title="Rekomendacje" href="https://pl.simeononsecurity.com/recommendations/" itemprop="url"><span itemprop="name">Rekomendacje</span></a></li>
+              
+            
+              
+                <li><a title="Writeupy" href="https://pl.simeononsecurity.com/writeups/" itemprop="url"><span itemprop="name">Writeupy</span></a></li>
+              
+            
+          </ul>
+        </ul>
+      
+    
+  </ul>
+
+  <ul class="menu__inner menu__inner--mobile">
+    
+      
+        <li><a title="Artykuły" href="https://pl.simeononsecurity.com/articles/" itemprop="url"><span itemprop="name">Artykuły</span></a></li>
+      
+    
+      
+        <li><a title="Dziś Dowiedziałem Się" href="https://pl.simeononsecurity.com/til/" itemprop="url"><span itemprop="name">Dziś Dowiedziałem Się</span></a></li>
+      
+    
+      
+        <li><a title="GitHub" href="https://pl.simeononsecurity.com/github/" itemprop="url"><span itemprop="name">GitHub</span></a></li>
+      
+    
+      
+        <li><a title="Rekomendacje" href="https://pl.simeononsecurity.com/recommendations/" itemprop="url"><span itemprop="name">Rekomendacje</span></a></li>
+      
+    
+      
+        <li><a title="Writeupy" href="https://pl.simeononsecurity.com/writeups/" itemprop="url"><span itemprop="name">Writeupy</span></a></li>
+      
+    
+  </ul>
+</nav>
+
+        <span class="menu-trigger">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <path d="M0 0h24v24H0z" fill="none" />
+            <path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z" />
+          </svg>
+        </span>
+      
+      <span class="theme-toggle">
+        <svg
+  class="theme-toggler"
+  width="24"
+  height="24"
+  viewBox="0 0 48 48"
+  fill="none"
+  xmlns="http://www.w3.org/2000/svg"
+>
+  <path
+    d="M22 41C32.4934 41 41 32.4934 41 22C41 11.5066 32.4934 3 22
+  3C11.5066 3 3 11.5066 3 22C3 32.4934 11.5066 41 22 41ZM7 22C7
+  13.7157 13.7157 7 22 7V37C13.7157 37 7 30.2843 7 22Z"
+  />
+</svg>
+
+      </span>
+      
+      
+        <span>
+          
+
+
+
+
+  
+
+  
+
+  
+
+  
+
+  
+
+
+    <span class="language-selector__container">
+        <span class="language-selector__icon" style="display: flex; align-items: center;" onclick="toggleLanguageMenu()">
+                <span class="menu__sub-inner-more-trigger-title">pl</span>
+        </span>
+        <span class="language-selector" id="language-menu">
+            <nav aria-label="Language switcher">
+                <ul class="">
+                    <li class="current-lang" style="list-style: none; display:none;"><span itemprop="name">pl</span></li>
+
+                    
+                    
+                    
+                          
+                          
+                    
+                    
+                    
+                    
+                    <ul class="language_dropdown__menu">
+                        
+                        
+                        
+                            
+                            
+                            
+                            
+                            
+                                
+                                
+                            
+                            
+                            
+                                
+                                
+                                
+                                
+                                
+                                
+                                
+                                
+                                
+                                    <li itemscope itemtype="https://schema.org/Language">
+                                        <a itemprop="url" title="Lekcja 2: Ollama vs vLLM vs llama.cpp vs Strata: wybór lokalnego backendu wnioskowania w 2026 roku in English" href="https://simeononsecurity.com/hermes-local-ai-broker-course/02-choose-a-backend/" hreflang="en" aria-label="Lekcja 2: Ollama vs vLLM vs llama.cpp vs Strata: wybór lokalnego backendu wnioskowania w 2026 roku in English">
+                                            <span itemprop="name">English</span>
+                                        </a>
+                                    </li>
+                                
+                            
+                        
+                            
+                            
+                            
+                            
+                            
+                                
+                                
+                            
+                            
+                            
+                                
+                                
+                                
+                                
+                                
+                                
+                                
+                                
+                                
+                                    <li itemscope itemtype="https://schema.org/Language">
+                                        <a itemprop="url" title="Lekcja 2: Ollama vs vLLM vs llama.cpp vs Strata: wybór lokalnego backendu wnioskowania w 2026 roku in العربية" href="https://ar.simeononsecurity.com/hermes-local-ai-broker-course/02-choose-a-backend/" hreflang="ar" aria-label="Lekcja 2: Ollama vs vLLM vs llama.cpp vs Strata: wybór lokalnego backendu wnioskowania w 2026 roku in العربية">
+                                            <span itemprop="name">العربية</span>
+                                        </a>
+                                    </li>
+                                
+                            
+                        
+                            
+                            
+                            
+                            
+                            
+                                
+                                
+                            
+                            
+                            
+                                
+                                
+                                
+                                
+                                
+                                
+                                
+                                
+                                
+                                    <li itemscope itemtype="https://schema.org/Language">
+                                        <a itemprop="url" title="Lekcja 2: Ollama vs vLLM vs llama.cpp vs Strata: wybór lokalnego backendu wnioskowania w 2026 roku in বাংলা" href="https://bn.simeononsecurity.com/hermes-local-ai-broker-course/02-choose-a-backend/" hreflang="bn" aria-label="Lekcja 2: Ollama vs vLLM vs llama.cpp vs Strata: wybór lokalnego backendu wnioskowania w 2026 roku in বাংলা">
+                                            <span itemprop="name">বাংলা</span>
+                                        </a>
+                                    </li>
+                                
+                            
+                        
+                            
+                            
+                            
+                            
+                            
+                                
+                                
+                            
+                            
+                            
+                                
+                                
+                                
+                                
+                                
+                                
+                                
+                                
+                                
+                                    <li itemscope itemtype="https://schema.org/Language">
+                                        <a itemprop="url" title="Lekcja 2: Ollama vs vLLM vs llama.cpp vs Strata: wybór lokalnego backendu wnioskowania w 2026 roku in Català" href="https://ca.simeononsecurity.com/hermes-local-ai-broker-course/02-choose-a-backend/" hreflang="ca" aria-label="Lekcja 2: Ollama vs vLLM vs llama.cpp vs Strata: wybór lokalnego backendu wnioskowania w 2026 roku in Català">
+                                            <span itemprop="name">Català</span>
+                                        </a>
+                                    </li>
+                                
+                            
+                        
+                            
+                            
+                            
+                            
+                            
+                                
+                                
+                            
+                            
+                            
+                                
+                                
+                                
+                                
+                                
+                                
+                                
+                                
+                                
+                                    <li itemscope itemtype="https://schema.org/Language">
+                                        <a itemprop="url" title="Lekcja 2: Ollama vs vLLM vs llama.cpp vs Strata: wybór lokalnego backendu wnioskowania w 2026 roku in Deutsch" href="https://de.simeononsecurity.com/hermes-local-ai-broker-course/02-choose-a-backend/" hreflang="de" aria-label="Lekcja 2: Ollama vs vLLM vs llama.cpp vs Strata: wybór lokalnego backendu wnioskowania w 2026 roku in Deutsch">
+                                            <span itemprop="name">Deutsch</span>
+                                        </a>
+                                    </li>
+                                
+                            
+                        
+                            
+                            
+                            
+                            
+                            
+                                
+                                
+                            
+                            
+                            
+                                
+                                
+                                
+                                
+                                
+                                
+                                
+                                
+                                
+                                    <li itemscope itemtype="https://schema.org/Language">
+                                        <a itemprop="url" title="Lekcja 2: Ollama vs vLLM vs llama.cpp vs Strata: wybór lokalnego backendu wnioskowania w 2026 roku in Español" href="https://es.simeononsecurity.com/hermes-local-ai-broker-course/02-choose-a-backend/" hreflang="es" aria-label="Lekcja 2: Ollama vs vLLM vs llama.cpp vs Strata: wybór lokalnego backendu wnioskowania w 2026 roku in Español">
+                                            <span itemprop="name">Español</span>
+                                        </a>
+                                    </li>
+                                
+                            
+                        
+                            
+                            
+                            
+                            
+                            
+                                
+                                
+                            
+                            
+                            
+                                
+                                
+                                
+                                
+                                
+                                
+                                
+                                
+                                
+                                    <li itemscope itemtype="https://schema.org/Language">
+                                        <a itemprop="url" title="Lekcja 2: Ollama vs vLLM vs llama.cpp vs Strata: wybór lokalnego backendu wnioskowania w 2026 roku in Français" href="https://fr.simeononsecurity.com/hermes-local-ai-broker-course/02-choose-a-backend/" hreflang="fr" aria-label="Lekcja 2: Ollama vs vLLM vs llama.cpp vs Strata: wybór lokalnego backendu wnioskowania w 2026 roku in Français">
+                                            <span itemprop="name">Français</span>
+                                        </a>
+                                    </li>
+                                
+                            
+                        
+                            
+                            
+                            
+                            
+                            
+                                
+                                
+                            
+                            
+                            
+                                
+                                
+                                
+                                
+                                
+                                
+                                
+                                
+                                
+                                    <li itemscope itemtype="https://schema.org/Language">
+                                        <a itemprop="url" title="Lekcja 2: Ollama vs vLLM vs llama.cpp vs Strata: wybór lokalnego backendu wnioskowania w 2026 roku in हिन्दी" href="https://hi.simeononsecurity.com/hermes-local-ai-broker-course/02-choose-a-backend/" hreflang="hi" aria-label="Lekcja 2: Ollama vs vLLM vs llama.cpp vs Strata: wybór lokalnego backendu wnioskowania w 2026 roku in हिन्दी">
+                                            <span itemprop="name">हिन्दी</span>
+                                        </a>
+                                    </li>
+                                
+                            
+                        
+                            
+                            
+                            
+                            
+                            
+                                
+                                
+                            
+                            
+                            
+                                
+                                
+                                
+                                
+                                
+                                
+                                
+                                
+                                
+                                    <li itemscope itemtype="https://schema.org/Language">
+                                        <a itemprop="url" title="Lekcja 2: Ollama vs vLLM vs llama.cpp vs Strata: wybór lokalnego backendu wnioskowania w 2026 roku in Italiano" href="https://it.simeononsecurity.com/hermes-local-ai-broker-course/02-choose-a-backend/" hreflang="it" aria-label="Lekcja 2: Ollama vs vLLM vs llama.cpp vs Strata: wybór lokalnego backendu wnioskowania w 2026 roku in Italiano">
+                                            <span itemprop="name">Italiano</span>
+                                        </a>
+                                    </li>
+                                
+                            
+                        
+                            
+                            
+                            
+                            
+                            
+                                
+                                
+                            
+                            
+                            
+                                
+                                
+                                
+                                
+                                
+                                
+                                
+                                
+                                
+                                    <li itemscope itemtype="https://schema.org/Language">
+                                        <a itemprop="url" title="Lekcja 2: Ollama vs vLLM vs llama.cpp vs Strata: wybór lokalnego backendu wnioskowania w 2026 roku in 日本語" href="https://ja.simeononsecurity.com/hermes-local-ai-broker-course/02-choose-a-backend/" hreflang="ja" aria-label="Lekcja 2: Ollama vs vLLM vs llama.cpp vs Strata: wybór lokalnego backendu wnioskowania w 2026 roku in 日本語">
+                                            <span itemprop="name">日本語</span>
+                                        </a>
+                                    </li>
+                                
+                            
+                        
+                            
+                            
+                            
+                            
+                            
+                                
+                                
+                            
+                            
+                            
+                                
+                                
+                                
+                                
+                                
+                                
+                                
+                                
+                                
+                                    <li itemscope itemtype="https://schema.org/Language">
+                                        <a itemprop="url" title="Lekcja 2: Ollama vs vLLM vs llama.cpp vs Strata: wybór lokalnego backendu wnioskowania w 2026 roku in Nederlands" href="https://nl.simeononsecurity.com/hermes-local-ai-broker-course/02-choose-a-backend/" hreflang="nl" aria-label="Lekcja 2: Ollama vs vLLM vs llama.cpp vs Strata: wybór lokalnego backendu wnioskowania w 2026 roku in Nederlands">
+                                            <span itemprop="name">Nederlands</span>
+                                        </a>
+                                    </li>
+                                
+                            
+                        
+                            
+                            
+                            
+                            
+                            
+                                
+                                
+                            
+                            
+                            
+                                
+                                
+                                
+                                
+                                
+                                
+                                
+                                
+                                
+                                    <li itemscope itemtype="https://schema.org/Language">
+                                        <a itemprop="url" title="Lekcja 2: Ollama vs vLLM vs llama.cpp vs Strata: wybór lokalnego backendu wnioskowania w 2026 roku in ਪੰਜਾਬੀ" href="https://pa.simeononsecurity.com/hermes-local-ai-broker-course/02-choose-a-backend/" hreflang="pa" aria-label="Lekcja 2: Ollama vs vLLM vs llama.cpp vs Strata: wybór lokalnego backendu wnioskowania w 2026 roku in ਪੰਜਾਬੀ">
+                                            <span itemprop="name">ਪੰਜਾਬੀ</span>
+                                        </a>
+                                    </li>
+                                
+                            
+                        
+                            
+                            
+                            
+                            
+                            
+                                
+                                
+                            
+                            
+                            
+                                
+                                
+                                
+                                
+                                
+                                
+                                
+                                
+                                
+                                    <li itemscope itemtype="https://schema.org/Language">
+                                        <a itemprop="url" title="Lekcja 2: Ollama vs vLLM vs llama.cpp vs Strata: wybór lokalnego backendu wnioskowania w 2026 roku in Português" href="https://pt.simeononsecurity.com/hermes-local-ai-broker-course/02-choose-a-backend/" hreflang="pt" aria-label="Lekcja 2: Ollama vs vLLM vs llama.cpp vs Strata: wybór lokalnego backendu wnioskowania w 2026 roku in Português">
+                                            <span itemprop="name">Português</span>
+                                        </a>
+                                    </li>
+                                
+                            
+                        
+                            
+                            
+                            
+                            
+                            
+                                
+                                
+                            
+                            
+                            
+                                
+                                
+                                
+                                
+                                
+                                
+                                
+                                
+                                
+                                    <li itemscope itemtype="https://schema.org/Language">
+                                        <a itemprop="url" title="Lekcja 2: Ollama vs vLLM vs llama.cpp vs Strata: wybór lokalnego backendu wnioskowania w 2026 roku in Polski" href="https://pl.simeononsecurity.com/hermes-local-ai-broker-course/02-choose-a-backend/" hreflang="pl" aria-label="Lekcja 2: Ollama vs vLLM vs llama.cpp vs Strata: wybór lokalnego backendu wnioskowania w 2026 roku in Polski">
+                                            <span itemprop="name">Polski</span>
+                                        </a>
+                                    </li>
+                                
+                            
+                        
+                            
+                            
+                            
+                            
+                            
+                                
+                                
+                            
+                            
+                            
+                                
+                                
+                                
+                                
+                                
+                                
+                                
+                                
+                                
+                                    <li itemscope itemtype="https://schema.org/Language">
+                                        <a itemprop="url" title="Lekcja 2: Ollama vs vLLM vs llama.cpp vs Strata: wybór lokalnego backendu wnioskowania w 2026 roku in Română" href="https://ro.simeononsecurity.com/hermes-local-ai-broker-course/02-choose-a-backend/" hreflang="ro" aria-label="Lekcja 2: Ollama vs vLLM vs llama.cpp vs Strata: wybór lokalnego backendu wnioskowania w 2026 roku in Română">
+                                            <span itemprop="name">Română</span>
+                                        </a>
+                                    </li>
+                                
+                            
+                        
+                            
+                            
+                            
+                            
+                            
+                                
+                                
+                            
+                            
+                            
+                                
+                                
+                                
+                                
+                                
+                                
+                                
+                                
+                                
+                                    <li itemscope itemtype="https://schema.org/Language">
+                                        <a itemprop="url" title="Lekcja 2: Ollama vs vLLM vs llama.cpp vs Strata: wybór lokalnego backendu wnioskowania w 2026 roku in Русский" href="https://ru.simeononsecurity.com/hermes-local-ai-broker-course/02-choose-a-backend/" hreflang="ru" aria-label="Lekcja 2: Ollama vs vLLM vs llama.cpp vs Strata: wybór lokalnego backendu wnioskowania w 2026 roku in Русский">
+                                            <span itemprop="name">Русский</span>
+                                        </a>
+                                    </li>
+                                
+                            
+                        
+                            
+                            
+                            
+                            
+                            
+                                
+                                
+                            
+                            
+                            
+                                
+                                
+                                
+                                
+                                
+                                
+                                
+                                
+                                
+                                    <li itemscope itemtype="https://schema.org/Language">
+                                        <a itemprop="url" title="Lekcja 2: Ollama vs vLLM vs llama.cpp vs Strata: wybór lokalnego backendu wnioskowania w 2026 roku in 中文" href="https://zh.simeononsecurity.com/hermes-local-ai-broker-course/02-choose-a-backend/" hreflang="zh" aria-label="Lekcja 2: Ollama vs vLLM vs llama.cpp vs Strata: wybór lokalnego backendu wnioskowania w 2026 roku in 中文">
+                                            <span itemprop="name">中文</span>
+                                        </a>
+                                    </li>
+                                
+                            
+                        
+                    </ul>
+                </ul>
+            </nav>
+        </span>
+    </span>
+    <style>
+            .language-selector {
+            position: relative;
+            display: inline-block;
+            }
+    
+            .language-selector__icon {
+            cursor: pointer;
+            }
+    
+            .language-selector__icon:hover {
+            opacity: 0.8;
+            }
+    
+            .language_dropdown__menu {
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            z-index: 1;
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            background-color: var(--background);
+            border: 1px solid var(--border-color);
+            border-top: none;
+            border-radius: 0 0 4px 4px;
+            }
+    
+            .language_dropdown__menu li {
+            list-style: none;
+            padding: 6px 8px;
+            font-size: 14px;
+            line-height: 1.4em;
+            color: var(--color);
+            text-decoration: none;
+            }
+    
+            .language_dropdown__menu li a {
+            color: var(--color);
+            text-decoration: none;
+            }
+    
+            .language_dropdown__menu li:hover {
+            background-color: var(--background-secondary);
+            }
+    
+            .language-selector:hover .language_dropdown__menu,
+            .language-selector.open .language_dropdown__menu {
+            display: block;
+            }
+    
+            .language-selector__icon .menu__sub-inner-more-trigger {
+            display: inline-block;
+            }
+    
+            .language-selector:hover .menu__sub-inner-more-trigger {
+            display: none;
+            }
+    </style>
+<script>
+function toggleLanguageMenu() {
+    var selector = document.querySelector('.language-selector');
+    selector.classList.toggle('open');
+}
+
+document.addEventListener("click", function(event) {
+    var selector = document.querySelector('.language-selector');
+    var menu = document.getElementById("language-menu");
+    var container = event.target.closest(".language-selector__container");
+    if (container !== null) {
+    return;
+    } else {
+    selector.classList.remove('open');
+    }
+});
+</script>   
+
+
+
+        </span>
+      
+    </span>
+  </span>
+</header>
+
+
+      <div class="content">
+        
+  
+  
+  
+  
+  <style>
+  .bc-nav {
+    margin: 0 0 0.5rem 0;
+    padding: 0;
+  }
+
+  .bc-list {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    list-style: none;
+    margin: 0;
+    padding: 0.45rem 0.85rem;
+    background: var(--background-secondary);
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    gap: 0.15rem 0;
+    min-height: 2rem;
+    overflow-x: auto;
+    white-space: nowrap;
+    scrollbar-width: none;           
+    -ms-overflow-style: none;        
+  }
+
+  .bc-list::-webkit-scrollbar {
+    display: none;                   
+  }
+
+  .bc-item {
+    display: inline-flex;
+    align-items: center;
+    font-size: 0.8rem;
+    min-width: 0;
+  }
+
+  .bc-item a {
+    color: var(--color-secondary);
+    text-decoration: none;
+    max-width: 22ch;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    display: inline-block;
+    vertical-align: middle;
+    transition: color 0.15s ease;
+  }
+
+  .bc-item a:hover {
+    color: var(--color);
+    text-decoration: underline;
+  }
+
+  .bc-item.bc-current {
+    color: var(--color);
+    font-weight: 600;
+    max-width: 30ch;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .bc-sep {
+    display: inline-flex;
+    align-items: center;
+    padding: 0 0.35rem;
+    color: var(--border-color);
+    font-size: 0.85rem;
+    user-select: none;
+    flex-shrink: 0;
+  }
+
+  .bc-home-icon {
+    display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    margin-right: 0.2rem;
+    margin-bottom: 1px;
+  }
+
+   
+  body.dark-theme .bc-list {
+    background: var(--background-secondary);
+    border-color: var(--border-color);
+  }
+
+  body.dark-theme .bc-item a {
+    color: var(--color-secondary);
+  }
+
+  body.dark-theme .bc-item a:hover {
+    color: var(--color);
+  }
+
+  body.dark-theme .bc-item.bc-current {
+    color: var(--color);
+  }
+
+  body.dark-theme .bc-sep {
+    color: var(--border-color);
+  }
+
+  @media (max-width: 684px) {
+    .bc-item a {
+      max-width: 14ch;
+    }
+    .bc-item.bc-current {
+      max-width: 18ch;
+    }
+    .bc-item {
+      font-size: 0.75rem;
+    }
+  }
+</style>
+
+<nav class="bc-nav" aria-label="Breadcrumb">
+  <ol class="bc-list" itemscope itemtype="https://schema.org/BreadcrumbList">
+
+    
+    <li class="bc-item" itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+      <a href="https://pl.simeononsecurity.com/" itemprop="item" title="Home" aria-label="Home">
+        <span class="bc-home-icon" aria-hidden="true">
+          <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+        </span>
+        <span itemprop="name">Home</span>
+      </a>
+      <meta itemprop="position" content="1" />
+    </li>
+
+    
+    <li class="bc-sep" aria-hidden="true">›</li>
+    <li class="bc-item" itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+      <a href="https://pl.simeononsecurity.com/" itemprop="item" title="simeononsecurity">
+        <span itemprop="name">simeononsecurity</span>
+      </a>
+      <meta itemprop="position" content="2" />
+    </li>
+    <li class="bc-sep" aria-hidden="true">›</li>
+    <li class="bc-item" itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+      <a href="https://pl.simeononsecurity.com/hermes-local-ai-broker-course/" itemprop="item" title="Hermes-Local-Ai-Broker-Courses">
+        <span itemprop="name">Hermes-Local-Ai-Broker-Courses</span>
+      </a>
+      <meta itemprop="position" content="3" />
+    </li>
+
+    
+    <li class="bc-sep" aria-hidden="true">›</li>
+    <li class="bc-item bc-current"
+        aria-current="page"
+        itemprop="itemListElement"
+        itemscope
+        itemtype="https://schema.org/ListItem">
+      <span itemprop="name" title="Lekcja 2: Ollama vs vLLM vs llama.cpp vs Strata: wybór lokalnego backendu wnioskowania w 2026 roku">Lekcja 2: Ollama vs vLLM vs llama.cpp vs Strata: wybór lokalnego backendu wnioskowania w 2026 roku</span>
+      <meta itemprop="item" content="https://pl.simeononsecurity.com/hermes-local-ai-broker-course/02-choose-a-backend/" />
+      <meta itemprop="position" content="4" />
+    </li>
+
+  </ol>
+</nav>
+
+  <br>
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+
+
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+
+
+  
+    
+  
+    
+  
+    
+  
+    
+  
+
+
+  
+    
+  
+    
+  
+    
+  
+
+
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+
+
+
+
+  
+  
+  
+
+
+
+
+    
+
+
+  
+  
+     
+
+
+
+  
+  
+     
+
+
+
+  
+  
+    
+
+<style>
+   
+  .eyespy-ad-eager-image {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+  }
+
+   
+  @media (max-width: 420px) {
+    .eyespy-ad-eager-image {
+      display: none;
+    }
+  }
+
+   
+  @media (min-width: 728px) {
+    .eyespy-ad-eager-image {
+      width: 728px;
+      height: 90px;
+    }
+  }
+
+   
+  @media (min-width: 468px) and (max-width: 727px) {
+    .eyespy-ad-eager-image {
+      width: 468px;
+      height: 60px;
+    }
+  }
+
+   
+  @media (min-width: 420px) and (max-width: 467px) {
+    .eyespy-ad-eager-image {
+      width: 320px;
+      height: 250px;
+    }
+  }
+
+  .eyespy-ad-eager-link {
+    display: inline-block;
+    text-decoration: none;
+    margin: 10px auto;
+    text-align: center;
+  }
+
+  .eyespy-ad-eager-cta {
+    background: #111827;
+    color: #f9fafb;
+    text-align: center;
+    padding: 5px 12px 6px;
+    font-family: sans-serif;
+    line-height: 1.35;
+  }
+
+  .eyespy-ad-eager-cta strong {
+    display: block;
+    font-size: 0.82rem;
+    color: #fbbf24;
+    letter-spacing: 0.02em;
+  }
+
+  .eyespy-ad-eager-code {
+    display: block;
+    font-size: 0.7rem;
+    color: #93c5fd;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    opacity: 0.9;
+  }
+</style>
+
+<a
+  href="https://stscollective.com/collections/eye-spy-passive-surveillance-detectors"
+  target="_blank"
+  rel="noopener nofollow sponsored"
+  title="Shop Eye Spy Passive Surveillance Detectors — Save up to 20% with code SIMEONONSECURITY"
+  id="eyespy-ad-eager"
+  class="eyespy-ad-eager-link"
+>
+  <picture>
+    <source
+      srcset="https://pl.simeononsecurity.com/img/ads/eyespy/eyespy_728x90_ad_728x90.webp"
+      media="(min-width: 728px)"
+    />
+    <source
+      srcset="https://pl.simeononsecurity.com/img/ads/eyespy/eyespy_728x90_ad_468x60.webp"
+      media="(min-width: 468px)"
+    />
+    <source
+      srcset="https://pl.simeononsecurity.com/img/ads/eyespy/eyespy_ad_320x250_320x250.webp"
+      media="(min-width: 420px)"
+    />
+    <img
+      src="https://pl.simeononsecurity.com/img/ads/eyespy/eyespy_ad_320x250_320x250.webp"
+      alt="Eye Spy — passive surveillance detector for Bluetooth, WiFi, ALPR, and AirTag awareness from STS Collective"
+      class="eyespy-ad-eager-image"
+      fetchpriority="high"
+      loading="eager"
+      style="border:0px"
+    />
+  </picture>
+  <div class="eyespy-ad-eager-cta">
+    <strong>Shop Now &mdash; Save up to 20% Today</strong>
+    <span class="eyespy-ad-eager-code">Code: SIMEONONSECURITY</span>
+  </div>
+</a>
+
+
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+
+
+  
+  
+     
+
+  <style>
+     
+    .audible-ad-eager-floating-container {
+      position: fixed;
+      bottom: 20px;
+      left: 20px;
+      z-index: 9999;
+      border-radius: 10px;  
+      overflow: hidden;  
+    }
+    
+     
+    .audible-ad-eager-floating-image {
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+  
+     
+    @media (max-width: 900px) {
+      .audible-ad-eager-floating-container {
+        display: none;
+      }
+    }
+  
+     
+    @media (min-width: 901px) {
+      .audible-ad-eager-floating-image {
+        width: 255px;
+        height: 255px;
+      }
+    }
+  </style>
+  
+  <a
+    href="https://amzn.to/3O5yM9p"
+    target="_blank"
+    rel="noopener nofollow sponsored"
+    title="audible Ad"
+    id="audible-ad-eager-floating"
+    class="audible-ad-eager-floating-link audible-ad-eager-floating-container"
+  >
+    <picture>
+      <source
+        srcset="https://pl.simeononsecurity.com/img/ads/amazon/audible-300x250_255x213.webp"
+        media="(min-width: 721px)"
+      />
+      <img
+        src="https://pl.simeononsecurity.com/img/ads/amazon/audible-300x250_255x213.webp"
+        alt="audible ad"
+        class="audible-ad-eager-floating-image"
+        fetchpriority="high"
+        loading="eager"
+      />
+    </picture>
+  </a>
+  
+
+
+  <br>
+  <article class="post" itemscope itemtype="https://schema.org/BlogPosting">
+    <h1 class="post-title" itemprop="headline">Lekcja 2: Ollama vs vLLM vs llama.cpp vs Strata: wybór lokalnego backendu wnioskowania w 2026 roku</h1>
+    <div class="post-meta">
+      
+        <time class="post-date" itemprop="datePublished" content="2026-10-21">2026-10-21</time>
+        
+      
+
+      
+      
+      
+      
+      
+        
+          <span class="h-card" itemscope itemtype="https://schema.org/author">
+            <span class="post-author" itemscope itemtype="https://schema.org/Person">
+              — Napisane przez
+              <a class="p-org u-url" href="https://pl.simeononsecurity.com/authors/simeononsecurity" hreflang="pl" itemprop="name">
+                <span class="p-name" itemprop="name">SimeonOnSecurity</span>
+              </a>
+            </span>
+          </span>
+        
+      
+
+      
+        <span class="post-read-time">— 10 min czytania</span>
+      
+    </div>
+
+    
+      
+
+
+  
+  
+  
+  
+  
+  
+  
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org/",
+      "@type": "ImageObject",
+      "contentUrl": "https:\/\/pl.simeononsecurity.com\/img\/cover\/ollama-vllm-llamacpp-strata-backend-comparison-2026.webp",
+      "caption": "",
+      
+      "license": "https://simeononsecurity.com/termsandconditions/",
+      "acquireLicensePage": "https://simeononsecurity.com/contactus/",
+      "creditText": "SimeonOnSecurity",
+      "creator": {
+        "@type": "Person",
+        "name": "SimeonOnSecurity"
+      },
+      "copyrightNotice": "SimeonOnSecurity",
+      
+      "associatedArticle": {
+        "@type": "NewsArticle",
+        "headline": "Lekcja 2: Ollama vs vLLM vs llama.cpp vs Strata: wybór lokalnego backendu wnioskowania w 2026 roku",
+        "url": "https:\/\/pl.simeononsecurity.com\/hermes-local-ai-broker-course\/02-choose-a-backend\/",
+        "datePublished": "2026-10-21T00:00:00Z",
+        "author": {
+          "@type": "Person",
+          "name": "SimeonOnSecurity",
+          "url": "https:\/\/pl.simeononsecurity.com\/authors\/simeononsecurity"
+        }
+      }
+    }
+  </script>
+  <figure class="post-cover" itemscope itemtype="https://schema.org/ImageObject">
+      <meta property="article:published_time" content="2026-10-21T00:00:00Z">
+      <meta property="article:author" content="SimeonOnSecurity">
+      <meta property="article:author:url" content="https://pl.simeononsecurity.com/authors/simeononsecurity">
+      
+      <meta property="og:license" content="https://simeononsecurity.com/termsandconditions/">
+      <meta property="og:see_also" content="https://simeononsecurity.com/contactus/">
+      <meta property="og:copyright" content="SimeonOnSecurity">
+      
+      
+      
+        
+        
+        
+      
+        
+        
+        
+      
+        
+        
+        
+      
+      
+      
+        
+        
+        
+      
+      
+      
+        
+        
+        
+        <picture>
+          <source
+            srcset="https://pl.simeononsecurity.com/img/cover/ollama-vllm-llamacpp-strata-backend-comparison-2026_240x135.webp 240w, https://pl.simeononsecurity.com/img/cover/ollama-vllm-llamacpp-strata-backend-comparison-2026_480x270.webp 480w, https://pl.simeononsecurity.com/img/cover/ollama-vllm-llamacpp-strata-backend-comparison-2026_731x411.webp 731w, https://pl.simeononsecurity.com/img/cover/ollama-vllm-llamacpp-strata-backend-comparison-2026_960x540.webp 960w, https://pl.simeononsecurity.com/img/cover/ollama-vllm-llamacpp-strata-backend-comparison-2026_1920x1080.webp 1920w"
+            sizes="(min-width: 2560px) 731px, (min-width: 780px) 480px, (min-width: 384px) 240px, calc(85vw - 34px)"
+            media="(min-width: 200px)">
+          <img src="https://pl.simeononsecurity.com/img/cover/ollama-vllm-llamacpp-strata-backend-comparison-2026_240x135.webp"
+            alt="Ilustracja porównująca cztery lokalne backendy wnioskowania zasilające jeden broker zgodny z OpenAI na ciemnym tle."
+            class="post-cover"
+            itemprop="contentUrl"
+            height="411"
+            width="731"
+            
+              fetchpriority="high"
+            
+            loading="eager"
+          />
+        </picture>
+      
+  </figure>
+  
+
+
+    
+
+    
+
+
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+
+  
+    
+        
+        
+
+        
+        
+        
+        
+
+        <nav class="sharebuttons" aria-label="Share this article">
+          <span class="sharebuttons-label">:</span>
+          <ul class="sharebuttons-list">
+            
+            <li>
+              <a class="share-btn share-btn--twitter"
+                 href="https://twitter.com/share?text=Lekcja%202%3a%20Ollama%20vs%20vLLM%20vs%20llama.cpp%20vs%20Strata%3a%20wyb%c3%b3r%20lokalnego%20backendu%20wnioskowania%20w%202026%20roku&url=https%3a%2f%2fpl.simeononsecurity.com%2fhermes-local-ai-broker-course%2f02-choose-a-backend%2f"
+                 target="_blank" rel="noopener noreferrer"
+                 title="Share on X / Twitter"
+                 onclick="trackShare('twitter')">
+                <i class="fa-brands fa-x-twitter" aria-hidden="true"></i>
+                <span>X</span>
+              </a>
+            </li>
+            
+            
+            <li>
+              <a class="share-btn share-btn--facebook"
+                 href="https://www.facebook.com/sharer.php?u=https%3a%2f%2fpl.simeononsecurity.com%2fhermes-local-ai-broker-course%2f02-choose-a-backend%2f&t=Lekcja%202%3a%20Ollama%20vs%20vLLM%20vs%20llama.cpp%20vs%20Strata%3a%20wyb%c3%b3r%20lokalnego%20backendu%20wnioskowania%20w%202026%20roku"
+                 target="_blank" rel="noopener noreferrer"
+                 title="Share on Facebook"
+                 onclick="trackShare('facebook')">
+                <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+                <span>Facebook</span>
+              </a>
+            </li>
+            
+            
+            <li>
+              <a class="share-btn share-btn--linkedin"
+                 href="https://www.linkedin.com/shareArticle?mini=true&url=https%3a%2f%2fpl.simeononsecurity.com%2fhermes-local-ai-broker-course%2f02-choose-a-backend%2f&title=Lekcja%202%3a%20Ollama%20vs%20vLLM%20vs%20llama.cpp%20vs%20Strata%3a%20wyb%c3%b3r%20lokalnego%20backendu%20wnioskowania%20w%202026%20roku&summary=%253Cp%253E%250A%250A%250A%250A%250A%250A%250A%250A%250A%250A%250A%250A%2b%2b%2b%2b%250A%250A%2b%2b%2b%2b%250A%250A%2b%2b%2b%2b%250A%250A%2b%2b%2b%2b%250A%250A%2b%2b%2b%2b%250A%250A%2b%2b%2b%2b%250A%250A%2b%2b%2b%2b%250A%250A%2b%2b%2b%2b%250A%250A%2b%2b%2b%2b%250A%250A%2b%2b%2b%2b%250A%250A%2b%2b%2b%2b%250A%250A%2b%2b%2b%2b%250A%250A%2b%2b%2b%2b%250A%250A%2b%2b%2b%2b%250A%250A%2b%2b%2b%2b%250A%250A%2b%2b%2b%2b%250A%250A%2b%2b%2b%2b%250A%250A%2b%2b%2b%2b%250A%250A%250A%250A%2b%2b%2b%2b%250A%250A%2b%2b%2b%2b%250A%250A%2b%2b%2b%2b%250A%250A%2b%2b%2b%2b%250A%250A%2b%2b%2b%2b%250A%250A%2b%2b%2b%2b%250A%250A%2b%2b%2b%2b%250A%250A%2b%2b%2b%2b%250A%250A%2b%2b%2b%2b%250A%250A%2b%2b%2b%2b%250A%250A%2b%2b%2b%2b%250A%250A%2b%2b%2b%2b%250A%250A%2b%2b%2b%2b%250A%250A%2b%25E2%2580%25A6%253C%252Fp%253E"
+                 target="_blank" rel="noopener noreferrer"
+                 title="Share on LinkedIn"
+                 onclick="trackShare('linkedin')">
+                <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+                <span>LinkedIn</span>
+              </a>
+            </li>
+            
+            
+            <li>
+              <a class="share-btn share-btn--reddit"
+                 href="https://www.reddit.com/submit?url=https%3a%2f%2fpl.simeononsecurity.com%2fhermes-local-ai-broker-course%2f02-choose-a-backend%2f&title=Lekcja%202%3a%20Ollama%20vs%20vLLM%20vs%20llama.cpp%20vs%20Strata%3a%20wyb%c3%b3r%20lokalnego%20backendu%20wnioskowania%20w%202026%20roku"
+                 target="_blank" rel="noopener noreferrer"
+                 title="Share on Reddit"
+                 onclick="trackShare('reddit')">
+                <i class="fa-brands fa-reddit-alien" aria-hidden="true"></i>
+                <span>Reddit</span>
+              </a>
+            </li>
+            
+            
+            <li>
+              <a class="share-btn share-btn--whatsapp"
+                 href="whatsapp://send?text=Lekcja%202%3a%20Ollama%20vs%20vLLM%20vs%20llama.cpp%20vs%20Strata%3a%20wyb%c3%b3r%20lokalnego%20backendu%20wnioskowania%20w%202026%20roku%0a%0a%3cp%3e%0a%0a%0a%0a%0a%0a%0a%0a%0a%0a%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%e2%80%a6%3c%2fp%3e%0a%0ahttps%3a%2f%2fpl.simeononsecurity.com%2fhermes-local-ai-broker-course%2f02-choose-a-backend%2f%0a"
+                 target="_blank" rel="noopener noreferrer"
+                 title="Share on WhatsApp"
+                 onclick="trackShare('whatsapp')">
+                <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+                <span>WhatsApp</span>
+              </a>
+            </li>
+            
+            
+            <li>
+              <a class="share-btn share-btn--mail"
+                 href="mailto:?subject=Lekcja%202%3a%20Ollama%20vs%20vLLM%20vs%20llama.cpp%20vs%20Strata%3a%20wyb%c3%b3r%20lokalnego%20backendu%20wnioskowania%20w%202026%20roku&body=Lekcja%202%3a%20Ollama%20vs%20vLLM%20vs%20llama.cpp%20vs%20Strata%3a%20wyb%c3%b3r%20lokalnego%20backendu%20wnioskowania%20w%202026%20roku%0a%0a%3cp%3e%0a%0a%0a%0a%0a%0a%0a%0a%0a%0a%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%e2%80%a6%3c%2fp%3e%0a%0ahttps%3a%2f%2fpl.simeononsecurity.com%2fhermes-local-ai-broker-course%2f02-choose-a-backend%2f%0a"
+                 title="Share via Email"
+                 onclick="trackShare('mail')">
+                <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                <span>Email</span>
+              </a>
+            </li>
+            
+            
+            <li>
+              <button class="share-btn share-btn--print"
+                      title="Print this page"
+                      onclick="window.print(); trackShare('print')">
+                <i class="fa-solid fa-print" aria-hidden="true"></i>
+                <span>Print</span>
+              </button>
+            </li>
+            
+          </ul>
+        </nav>
+
+        <style>
+        .sharebuttons {
+          display: flex;
+          flex-wrap: wrap;
+          align-items: center;
+          gap: 0.5rem;
+          margin: 1rem 0;
+        }
+
+        .sharebuttons-label {
+          font-size: 0.8rem;
+          font-weight: 600;
+          color: var(--color-secondary);
+          text-transform: uppercase;
+          letter-spacing: 0.05em;
+          white-space: nowrap;
+          margin-right: 0.25rem;
+        }
+
+        .sharebuttons-list {
+          display: flex;
+          flex-wrap: wrap;
+          gap: 0.4rem;
+          list-style: none;
+          margin: 0;
+          padding: 0;
+        }
+
+        .sharebuttons-list li {
+          margin: 0;
+          padding: 0;
+          list-style: none;
+        }
+
+        .share-btn {
+          display: inline-flex;
+          align-items: center;
+          gap: 0.35em;
+          padding: 0.3rem 0.75rem;
+          border-radius: 999px;
+          font-size: 0.78rem;
+          font-weight: 500;
+          line-height: 1;
+          text-decoration: none;
+          border: 1px solid transparent;
+          cursor: pointer;
+          transition: opacity 0.15s ease, transform 0.1s ease, filter 0.15s ease;
+          white-space: nowrap;
+          color: #fff;
+        }
+
+        .share-btn:hover {
+          opacity: 0.88;
+          transform: translateY(-1px);
+          text-decoration: none;
+          color: #fff;
+        }
+
+        .share-btn:active {
+          transform: translateY(0);
+          opacity: 1;
+          filter: brightness(0.92);
+        }
+
+        .share-btn i {
+          font-size: 0.85em;
+          flex-shrink: 0;
+        }
+
+         
+        .share-btn--twitter   { background: #000; }
+        .share-btn--facebook  { background: #1877f2; }
+        .share-btn--linkedin  { background: #0a66c2; }
+        .share-btn--reddit    { background: #ff4500; }
+        .share-btn--whatsapp  { background: #25d366; }
+        .share-btn--mail      { background: #6b7280; }
+        .share-btn--print     { background: var(--background-secondary); color: var(--color); border-color: var(--border-color); }
+
+        .share-btn--print:hover { color: var(--color); }
+
+         
+        body.dark-theme .share-btn--twitter  { background: #1a1a1a; border: 1px solid #444; }
+        body.dark-theme .share-btn--mail     { background: #4b5563; }
+        body.dark-theme .share-btn--print    { background: var(--background-secondary); border-color: var(--border-color); }
+
+        @media (max-width: 684px) {
+          .sharebuttons {
+            flex-direction: column;
+            align-items: flex-start;
+          }
+
+          .sharebuttons-list {
+            gap: 0.35rem;
+          }
+
+          .share-btn {
+            padding: 0.4rem 0.85rem;
+            font-size: 0.82rem;
+          }
+        }
+        </style>
+
+        <script>
+        function trackShare(platform) {
+          try {
+            if (typeof gtag !== 'undefined') {
+              gtag('event', 'share', {
+                event_category: 'social',
+                event_label: platform,
+                transport_type: 'beacon'
+              });
+            }
+          } catch (e) {
+            console.error('Error tracking share event:', e);
+          }
+        }
+        </script>
+    
+  
+
+
+    
+
+
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+
+  
+    <a href="https://github.com/simeononsecurity/simeononsecurity.ch/edit/master/content/hermes-local-ai-broker-course/02-choose-a-backend/index.pl.md" title="Edytuj tłumaczenie" aria-label="Edytuj tłumaczenie"><button style="background-color: var(--background-secondary); color: var(--color); max-width:100%; max-height:50px;" onmouseover="this.style.backgroundColor='var(--background)'" onmouseout="this.style.backgroundColor='var(--background-secondary)'"><strong>Edytuj tłumaczenie</strong></button></a>
+    <style>
+        .edit-button {
+          display: none;
+          position: absolute;
+          z-index: 999;
+          background-color: var(--background-secondary);
+          color: var(--color);
+          padding: 10px;
+          margin-bottom: 25px;
+          border-radius: 4px;
+          cursor: pointer;
+        }
+        
+        ::selection {
+          background-color: #007bff;
+          color: white;
+        }
+        
+        ::-moz-selection {
+          background-color: #007bff;
+          color: white;
+        }
+      </style>
+      
+      <script>
+          let editButtonVisible = false;
+        
+          function showEditButton(selection) {
+            const editButton = document.querySelector('.edit-button');
+            const selectionRect = selection.getRangeAt(0).getBoundingClientRect();
+            
+            const pageXOffset = window.pageXOffset || document.documentElement.scrollLeft;
+            const pageYOffset = window.pageYOffset || document.documentElement.scrollTop;
+            
+            const top = selectionRect.top + pageYOffset - 50; 
+            const left = selectionRect.left + pageXOffset + (selectionRect.width / 2) - 40; 
+            
+            editButton.style.top = `${top}px`;
+            editButton.style.left = `${left}px`;
+            editButton.style.display = 'block';
+            editButtonVisible = true;
+          }
+        
+          function hideEditButton() {
+            const editButton = document.querySelector('.edit-button');
+            editButton.style.display = 'none';
+            editButtonVisible = false;
+          }
+        
+          function registerEditButton() {
+            document.addEventListener('mouseup', function(event) {
+              const selectedText = window.getSelection().toString().trim();
+              
+              if (selectedText) {
+                showEditButton(window.getSelection());
+              } else {
+                hideEditButton();
+              }
+            });
+            
+            document.addEventListener('mousedown', function(event) {
+              if (!editButtonVisible) return; 
+              
+              const editButton = document.querySelector('.edit-button');
+              if (!editButton.contains(event.target)) {
+                hideEditButton();
+              }
+            });
+            
+            document.querySelector('.edit-button').addEventListener('click', function() {
+              const currentPageUrl = window.location.href;
+              const repositoryBaseUrl = 'https://github.com/simeononsecurity/simeononsecurity.ch';
+              const contentPath = 'content';
+              
+              
+              const relativePath = new URL(currentPageUrl).pathname.replace(/^\//, '');
+              
+              
+              const githubLink = `${repositoryBaseUrl}/tree/master/${contentPath}/${relativePath}`;
+              
+              window.open(githubLink, '_blank');
+            });
+          }
+          
+          document.addEventListener('DOMContentLoaded', function () {
+            yieldToMain(function() {
+              registerEditButton();
+            }, "user-visible");
+          });
+        </script>
+        
+      
+      <div class="edit-button"><strong>Edytuj tłumaczenie</strong></div>
+    
+
+
+
+    <div class="post-content" itemprop="articleBody">
+      
+        
+        <div style="background: var(--background-secondary); padding: 5px; margin: 0 auto; border-radius: 1%">
+          <h2 style="padding-left: 10px;">Table of Contents</h2>
+          <aside class="table-of-contents" style="padding-left: 10px;"><nav id="TableOfContents">
+  <ul>
+    <li><a href="#najważniejsze-wnioski">Najważniejsze wnioski</a></li>
+    <li><a href="#gdzie-znajduje-się-backend">Gdzie znajduje się backend</a></li>
+    <li><a href="#cztery-backendy-w-skrócie">Cztery backendy w skrócie</a></li>
+    <li><a href="#jak-broker-steruje-każdym-backendem">Jak broker steruje każdym backendem</a></li>
+    <li><a href="#kontrole-kondycji-bez-ładowania">Kontrole kondycji bez ładowania</a></li>
+    <li><a href="#sterowanie-wieloma-gpu">Sterowanie wieloma GPU</a></li>
+    <li><a href="#powierzchnia-zgodna-z-openai">Powierzchnia zgodna z OpenAI</a></li>
+    <li><a href="#kwantyzacja-i-format-wag">Kwantyzacja i format wag</a></li>
+    <li><a href="#rzeczywistość-vram-przed-decyzją">Rzeczywistość VRAM przed decyzją</a></li>
+    <li><a href="#strata-i-przypadek-ogromnego-modelu">Strata i przypadek ogromnego modelu</a></li>
+    <li><a href="#który-backend-za-twoim-brokerem">Który backend za Twoim brokerem</a></li>
+    <li><a href="#umieść-dowolny-z-nich-za-pulą">Umieść dowolny z nich za pulą</a></li>
+    <li><a href="#następne-kroki">Następne kroki</a></li>
+  </ul>
+</nav></aside>
+        </div>
+        
+      
+      <p>
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Wróć do kursu Hermes Agent i lokalna AI">
+    <meta itemprop="url" content="/hermes-local-ai-broker-course-start/">
+    <a href="https://pl.simeononsecurity.com/hermes-local-ai-broker-course-start/"
+    
+        rel="follow me"
+    >Wróć do kursu Hermes Agent i lokalna AI</a>
+</span>
+</p>
+<p><strong>Backend to środowisko uruchomieniowe, które ładuje wagi modelu i generuje tokeny.</strong> W konfiguracji z brokerem Twoi agenci nigdy nie rozmawiają z nim bezpośrednio. Docierają do brokera zgodnego z OpenAI, a broker przekazuje każde żądanie do jednego z kilku backendów na hoście GPU. Ta strona porównuje cztery backendy warte uruchomienia w 2026 roku: <strong>Ollama</strong>, <strong>vLLM</strong>, <strong>llama.cpp</strong> i <strong>Strata</strong>.</p>
+<p><strong>Pytanie, na które odpowiada ta strona, jest wąskie.</strong> Nie „które środowisko jest najlepsze&quot; w oderwaniu, ale „które środowisko trafia za mojego brokera dla danego GPU i obciążenia&quot;. Data oceny to 21 października 2026 r., względem dokumentacji środowisk sprawdzonej 20 października 2026 r. Dobór sprzętu znajduje się w osobnych przewodnikach, podlinkowanych poniżej. Ten artykuł pozostaje na warstwie backendu.</p>
+<h2 id="najważniejsze-wnioski">
+  <a href="#najwa%c5%bcniejsze-wnioski" title="Najważniejsze wnioski">Najważniejsze wnioski</a>
+  <a href="#najwa%c5%bcniejsze-wnioski" class="h-anchor" aria-hidden="true" title="Najważniejsze wnioski">#</a>
+</h2>
+<ul>
+<li><strong>Ollama to jedyny backend, którego broker nigdy nie uruchamia.</strong> Ładuje leniwie na żądanie i rozładowuje na <code>keep_alive</code>, i jako jedyny ma prawdziwy widok rezydencji bez ładowania.</li>
+<li><strong>vLLM obsługuje najszerszą powierzchnię OpenAI i najwyższą przepustowość współbieżną</strong>, kosztem powolnego ładowania przy starcie procesu i konfiguracji równoległości tensorowej.</li>
+<li><strong>llama.cpp daje największą elastyczność GGUF na ograniczonym sprzęcie</strong>, z odciążaniem GPU na warstwę, ułamkowymi podziałami i kwantyzacją pamięci podręcznej KV.</li>
+<li><strong>Strata celuje w model mieszaniny ekspertów znacznie większy niż GPU</strong>, trzymając gorących ekspertów na karcie, a resztę w pamięci RAM systemu.</li>
+<li><strong>Broker, a nie backend, zwykle posiada cykl życia procesu</strong> dla vLLM, llama.cpp i Strata, więc zwolnienie przy bezczynności oznacza zatrzymanie procesu przez brokera.</li>
+</ul>
+<p><strong>Wymagania wstępne:</strong> host GPU, działający broker zgodny z OpenAI przed nim i znajomość uruchamiania jednego modelu lokalnego. Najpierw przeczytaj przewodniki sprzętowe, jeśli nie dobrałeś VRAM do docelowego modelu.</p>
+<p><strong>Czas i trudność:</strong> średni poziom. Przeczytanie i wybór backendu zajmuje około piętnastu minut. Instalacja i dostrojenie wybranego środowiska zajmuje więcej i zależy od rozmiaru modelu.</p>
+<h2 id="gdzie-znajduje-się-backend">
+  <a href="#gdzie-znajduje-si%c4%99-backend" title="Gdzie znajduje się backend">Gdzie znajduje się backend</a>
+  <a href="#gdzie-znajduje-si%c4%99-backend" class="h-anchor" aria-hidden="true" title="Gdzie znajduje się backend">#</a>
+</h2>
+<p>Ten artykuł jest częścią serii <strong>Hermes Agent plus lokalna AI: workflow agentowy z brokerem</strong>. Warstwy biegną w jednym kierunku:</p>
+<ul>
+<li><strong>Agenci</strong> wysyłają żądania czatu w stylu OpenAI.</li>
+<li><strong>Prywatna krawędź Tailscale</strong> przenosi te żądania w Twoim tailnecie. Wzorzec publicznej krawędzi jest tutaj poza zakresem.</li>
+<li><strong>Broker zgodny z OpenAI</strong> uwierzytelnia, kieruje według nazwy modelu i zarządza procesami backendów.</li>
+<li><strong>Backendy</strong> ładują wagi i generują tokeny. Ten artykuł obejmuje backendy.</li>
+</ul>
+<p>Broker wystawia jeden punkt końcowy i jedną przestrzeń nazw modeli. Za nim każdy backend zachowuje się inaczej, gdy zostanie poproszony o załadowanie, rozładowanie, zgłoszenie kondycji, podział między GPU i obsługę powierzchni OpenAI. Te różnice decydują, które środowisko przypiszesz do którego modelu.</p>
+<hr>
+<h2 id="cztery-backendy-w-skrócie">
+  <a href="#cztery-backendy-w-skr%c3%b3cie" title="Cztery backendy w skrócie">Cztery backendy w skrócie</a>
+  <a href="#cztery-backendy-w-skr%c3%b3cie" class="h-anchor" aria-hidden="true" title="Cztery backendy w skrócie">#</a>
+</h2>
+<p><strong>Wybieraj backend według formatu modelu i potrzeb cyklu życia, nie według lojalności wobec marki.</strong> Każdy z nich jest zgodny z OpenAI na ścieżce brokera, więc agent widzi to samo API niezależnie od tego, który działa pod spodem.</p>
+<table>
+	<thead>
+			<tr>
+					<th>Backend</th>
+					<th>Rola za brokerem</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td><strong>Ollama</strong></td>
+					<td>Brak zarządzania procesem przez brokera, natywne leniwe ładowanie i rozładowanie przy bezczynności, magazyn modeli GGUF</td>
+			</tr>
+			<tr>
+					<td><strong>vLLM</strong></td>
+					<td>Maksymalna przepustowość współbieżna i najszersza powierzchnia OpenAI na jednym modelu</td>
+			</tr>
+			<tr>
+					<td><strong>llama.cpp</strong></td>
+					<td>Elastyczność GGUF na ograniczonym lub mieszanym sprzęcie, drobnoziarniste odciążanie GPU</td>
+			</tr>
+			<tr>
+					<td><strong>Strata</strong></td>
+					<td>Model mieszaniny ekspertów znacznie większy niż GPU, z odciążaniem do pamięci RAM systemu</td>
+			</tr>
+	</tbody>
+</table>
+<p><em>Dla większości konfiguracji jednoosobowych z jednym GPU konsumenckim punktem startowym jest Ollama lub llama.cpp. Sięgaj po vLLM, gdy liczy się współbieżność, a po Strata, gdy model jest znacznie większy niż karta.</em></p>
+<h2 id="jak-broker-steruje-każdym-backendem">
+  <a href="#jak-broker-steruje-ka%c5%bcdym-backendem" title="Jak broker steruje każdym backendem">Jak broker steruje każdym backendem</a>
+  <a href="#jak-broker-steruje-ka%c5%bcdym-backendem" class="h-anchor" aria-hidden="true" title="Jak broker steruje każdym backendem">#</a>
+</h2>
+<p><strong>Cykl ładowania to pierwsza prawdziwa różnica.</strong> Ollama sam zarządza rezydencją modelu. Pozostałe trzy ładują jeden model przy starcie procesu, więc broker uruchamia je przy pierwszym żądaniu i zatrzymuje przy bezczynności.</p>
+<table>
+	<thead>
+			<tr>
+					<th>Backend</th>
+					<th>Ładowanie modelu i cykl życia</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td><strong>Ollama</strong></td>
+					<td>Natywne leniwe ładowanie przy pierwszym żądaniu. Broker nigdy go nie uruchamia. Rozładowanie działa na <code>keep_alive</code></td>
+			</tr>
+			<tr>
+					<td><strong>vLLM</strong></td>
+					<td>Ładuje jeden model przy starcie procesu. Broker uruchamia proces przy pierwszym żądaniu i zatrzymuje go przy bezczynności</td>
+			</tr>
+			<tr>
+					<td><strong>llama.cpp</strong></td>
+					<td>Ładuje jeden GGUF przy starcie procesu. Broker uruchamia i zatrzymuje proces <code>llama-server</code></td>
+			</tr>
+			<tr>
+					<td><strong>Strata</strong></td>
+					<td>Ładowanie przy starcie procesu. Broker zarządza startem i zatrzymaniem. Natywne zachowanie przy bezczynności nie jest udokumentowane</td>
+			</tr>
+	</tbody>
+</table>
+<p>Leniwe ładowanie Ollama działa zgodnie z 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="API Ollama">
+    <meta itemprop="url" content="https://github.com/ollama/ollama/blob/main/docs/api.md">
+    <a href="https://github.com/ollama/ollama/blob/main/docs/api.md"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >API Ollama</a>
+</span>
+, gdzie <code>keep_alive</code> domyślnie wynosi <code>5m</code>, a wartość <code>0</code> natychmiast rozładowuje model. Broker steruje tym natywnie, zamiast zabijać proces. Dla vLLM, llama.cpp i Strata „rozładowanie przy bezczynności&quot; oznacza zatrzymanie procesu potomnego przez brokera podczas przeglądu bezczynności, co zwalnia VRAM zajmowany przez proces.</p>
+<p><strong>Jedno zastrzeżenie dotyczące zachowania vLLM przy bezczynności.</strong> vLLM udostępnia natywne punkty końcowe trybu uśpienia do zwalniania i ponownego ładowania pamięci silnika bez pełnego restartu. Broker zatrzymujący proces nie używa tych punktów końcowych. Ogranicz każde twierdzenie o „zwalnianiu VRAM przy bezczynności&quot; dla vLLM do zachowania zatrzymania procesu, chyba że Twój broker steruje trybem uśpienia.</p>
+<hr>
+<h2 id="kontrole-kondycji-bez-ładowania">
+  <a href="#kontrole-kondycji-bez-%c5%82adowania" title="Kontrole kondycji bez ładowania">Kontrole kondycji bez ładowania</a>
+  <a href="#kontrole-kondycji-bez-%c5%82adowania" class="h-anchor" aria-hidden="true" title="Kontrole kondycji bez ładowania">#</a>
+</h2>
+<p><strong>Sonda kondycji powinna powiedzieć, że model żyje, bez wymuszania zimnego ładowania.</strong> Tylko Ollama oferuje sondę odłączoną od ładowania. Środowiska zarządzane przez brokera są sprawdzane pod kątem żywotności, gdy ich proces działa, a rozładowany backend zgłasza się jako niezaładowany, zamiast być uruchamiany, by odpowiedzieć na ping.</p>
+<table>
+	<thead>
+			<tr>
+					<th>Backend</th>
+					<th>Sonda żywotności bez ładowania modelu</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td><strong>Ollama</strong></td>
+					<td><code>GET /api/tags</code> wymienia modele bez ładowania. Rezydencja jest widoczna przez <code>GET /api/ps</code></td>
+			</tr>
+			<tr>
+					<td><strong>vLLM</strong></td>
+					<td><code>GET /health</code>, gdy proces działa. Rozładowany widnieje jako niezaładowany, bez uruchamiania</td>
+			</tr>
+			<tr>
+					<td><strong>llama.cpp</strong></td>
+					<td><code>GET /health</code> zwraca 503 podczas ładowania i 200, gdy gotowy. Sprawdzane tylko podczas działania</td>
+			</tr>
+			<tr>
+					<td><strong>Strata</strong></td>
+					<td>Domyślna trasa kondycji odpowiada 200, gdy działa proces należący do brokera</td>
+			</tr>
+	</tbody>
+</table>
+<p><code>GET /api/ps</code> w Ollama wyróżnia się. Raportuje, co jest obecnie w VRAM i RAM, widok, którego pozostałe trzy nie dają bez ładowania.</p>
+<p><strong>Traktuj <code>/health</code> llama.cpp jako bramkę gotowości, nie czysty ping żywotności.</strong> Jego 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="README serwera">
+    <meta itemprop="url" content="https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md">
+    <a href="https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >README serwera</a>
+</span>
+ dokumentuje odpowiedź 503 zgłaszającą „Loading model&quot; podczas ładowania wag i odpowiedź 200 zgłaszającą <code>{&quot;status&quot;:&quot;ok&quot;}</code> po gotowości. Uwzględnij okno 503 przy dostrajaniu limitów czasu gotowości.</p>
+<p>Minimalna para sond wygląda tak. Oba polecenia są nieprzetestowane i ilustracyjne, a host i port to zastępniki zgodnie z zasadą redakcji.</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>curl http://&lt;backend-host&gt;:&lt;port&gt;/api/tags
+</span></span></code></pre></div><div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>curl http://&lt;backend-host&gt;:&lt;port&gt;/health
+</span></span></code></pre></div><p>Udokumentowane zachowanie <code>/health</code> llama.cpp z README serwera sprawdzonego 20 października 2026 r., a nie przechwycone dane wyjściowe:</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>Ładowanie:  HTTP 503, treść zgłasza &#34;Loading model&#34;
+</span></span><span style="display:flex;"><span>Gotowy:     HTTP 200, treść zgłasza {&#34;status&#34;:&#34;ok&#34;}
+</span></span></code></pre></div><h2 id="sterowanie-wieloma-gpu">
+  <a href="#sterowanie-wieloma-gpu" title="Sterowanie wieloma GPU">Sterowanie wieloma GPU</a>
+  <a href="#sterowanie-wieloma-gpu" class="h-anchor" aria-hidden="true" title="Sterowanie wieloma GPU">#</a>
+</h2>
+<p><strong>Każdy backend dzieli model między karty innym pokrętłem.</strong> llama.cpp używa podziałów ułamkowych, vLLM używa całkowitego stopnia równoległości, Ollama ustawia rozmieszczenie w demonie, a Strata pozostawia podział zależny od wdrożenia.</p>
+<table>
+	<thead>
+			<tr>
+					<th>Backend</th>
+					<th>Mechanizm wielu GPU</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td><strong>Ollama</strong></td>
+					<td>Ustawiane w demonie przez <code>CUDA_VISIBLE_DEVICES</code> i <code>OLLAMA_*</code>, nie przez brokera</td>
+			</tr>
+			<tr>
+					<td><strong>vLLM</strong></td>
+					<td><code>--tensor-parallel-size</code> (liczba całkowita) i <code>--pipeline-parallel-size</code>, plus <code>--gpu-memory-utilization</code></td>
+			</tr>
+			<tr>
+					<td><strong>llama.cpp</strong></td>
+					<td><code>--split-mode {layer,row,tensor}</code> z ułamkami <code>--tensor-split</code> i odciążaniem <code>--n-gpu-layers</code></td>
+			</tr>
+			<tr>
+					<td><strong>Strata</strong></td>
+					<td>Dwie lub trzy karty tego samego producenta współdzielą model. Dokładne flagi podziału zależą od wdrożenia</td>
+			</tr>
+	</tbody>
+</table>
+<p>Praktyczny podział wygląda tak. vLLM chce całych GPU i stopnia równoległości, więc dwie karty oznaczają <code>--tensor-parallel-size 2</code>. llama.cpp akceptuje ułamki przez <code>--tensor-split</code> i odciąża wybraną liczbę warstw przez <code>--n-gpu-layers</code>, co pasuje do nierównych kart lub mieszanki karty i procesora. Publiczna dokumentacja Strata mówi, że dwie lub trzy karty jednego producenta współdzielą model, i nie publikuje flagi podziału w stylu brokera, więc traktuj jej mapowanie wielu GPU jako zależne od wdrożenia, a nie potwierdzone CLI.</p>
+<hr>
+<h2 id="powierzchnia-zgodna-z-openai">
+  <a href="#powierzchnia-zgodna-z-openai" title="Powierzchnia zgodna z OpenAI">Powierzchnia zgodna z OpenAI</a>
+  <a href="#powierzchnia-zgodna-z-openai" class="h-anchor" aria-hidden="true" title="Powierzchnia zgodna z OpenAI">#</a>
+</h2>
+<p><strong>Wszystkie cztery obsługują <code>POST /v1/chat/completions</code> przez brokera</strong>, strumieniowo i niestrumieniowo, z modelem nadrzędnym przypiętym do identyfikatora modelu środowiska. Poza tą wspólną podstawą powierzchnie się rozchodzą.</p>
+<table>
+	<thead>
+			<tr>
+					<th>Backend</th>
+					<th>Udostępniane punkty końcowe</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td><strong>Ollama</strong></td>
+					<td><code>/v1/chat/completions</code> zgodny z OpenAI, plus natywne <code>/api/*</code>. Czat i strumieniowanie</td>
+			</tr>
+			<tr>
+					<td><strong>vLLM</strong></td>
+					<td>Najszersza: <code>/v1/completions</code>, <code>/v1/chat/completions</code>, <code>/v1/responses</code>, <code>/v1/embeddings</code>, <code>/v1/models</code>, Anthropic <code>/v1/messages</code></td>
+			</tr>
+			<tr>
+					<td><strong>llama.cpp</strong></td>
+					<td>Czat, uzupełnianie i osadzenia OpenAI, Anthropic <code>/v1/messages</code>, trasa rerankingu i JSON ograniczony schematem</td>
+			</tr>
+			<tr>
+					<td><strong>Strata</strong></td>
+					<td><code>/v1</code> zgodny z OpenAI, Anthropic <code>/v1/messages</code> i OpenAI Responses <code>/v1/responses</code></td>
+			</tr>
+	</tbody>
+</table>
+<p><strong>Jeden szczegół vLLM wpływa na routing.</strong> vLLM ignoruje pole <code>user</code> OpenAI, jak zauważono w 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="dokumentacji obsługi online vLLM">
+    <meta itemprop="url" content="https://docs.vllm.ai/en/latest/serving/online_serving/">
+    <a href="https://docs.vllm.ai/en/latest/serving/online_serving/"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >dokumentacji obsługi online vLLM</a>
+</span>
+. Jeśli polegasz na routingu trwałych sesji, steruj nim własnym nagłówkiem sesji brokera, a nie wartością <code>user</code>, ponieważ vLLM nie uszanuje <code>user</code>.</p>
+<p><strong>llama.cpp dodaje wynik ograniczony schematem.</strong> Jego serwer obsługuje ograniczenia gramatyki GBNF, więc wymuszasz poprawną strukturę JSON na backendzie. Pamiętaj, że natywna trasa <code>/completion</code> nie jest zgodna z OpenAI. Używaj <code>/v1/completions</code> dla klientów OpenAI.</p>
+<h2 id="kwantyzacja-i-format-wag">
+  <a href="#kwantyzacja-i-format-wag" title="Kwantyzacja i format wag">Kwantyzacja i format wag</a>
+  <a href="#kwantyzacja-i-format-wag" class="h-anchor" aria-hidden="true" title="Kwantyzacja i format wag">#</a>
+</h2>
+<p><strong>Format modelu decyduje, który backend w ogóle rozważasz.</strong> Trzy z czterech żyją w świecie GGUF. vLLM jest wyjątkiem.</p>
+<table>
+	<thead>
+			<tr>
+					<th>Backend</th>
+					<th>Kwantyzacja i format wag</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td><strong>Ollama</strong></td>
+					<td>Magazyn modeli GGUF, kwantyzacja wybierana przez <code>model:tag</code>, taki jak <code>q4_0</code> lub <code>q8_0</code></td>
+			</tr>
+			<tr>
+					<td><strong>vLLM</strong></td>
+					<td>Wagi w formacie Hugging Face, FP16 i BF16 plus AWQ, GPTQ i FP8, zależnie od wersji</td>
+			</tr>
+			<tr>
+					<td><strong>llama.cpp</strong></td>
+					<td>GGUF, F16 i skwantyzowane, z wybieralną kwantyzacją pamięci podręcznej KV przez <code>--cache-type-k</code> i <code>--cache-type-v</code></td>
+			</tr>
+			<tr>
+					<td><strong>Strata</strong></td>
+					<td>GGUF, zbudowane na llama.cpp i ggml, dostarczane w wariantach IQ3_S, Q2_0 i IQ2_XS</td>
+			</tr>
+	</tbody>
+</table>
+<p><em>Obsługa kwantyzacji w vLLM zależy od wersji. Przypnij każde twierdzenie o AWQ, GPTQ lub FP8 do zainstalowanej wersji vLLM, zamiast zakładać stałą matrycę.</em></p>
+<h2 id="rzeczywistość-vram-przed-decyzją">
+  <a href="#rzeczywisto%c5%9b%c4%87-vram-przed-decyzj%c4%85" title="Rzeczywistość VRAM przed decyzją">Rzeczywistość VRAM przed decyzją</a>
+  <a href="#rzeczywisto%c5%9b%c4%87-vram-przed-decyzj%c4%85" class="h-anchor" aria-hidden="true" title="Rzeczywistość VRAM przed decyzją">#</a>
+</h2>
+<p><strong>Rozmiar pliku wag to dolna granica, nie budżet.</strong> Rozmiar pliku GGUF w gigabajtach dziesiętnych mówi o wagach, nie o pamięci roboczej. Dodaj pamięć podręczną KV, która rośnie z długością kontekstu, oraz bufory środowiska.</p>
+<p>Dla skali na modelu klasy 27B opublikowane tabele plików GGUF pokazują wagę Qwen3.8 27B Q4_K_M o rozmiarze <strong>17,44 GB</strong> i wagę ISTA-DASLab GSQ-RCO IQ3_S o rozmiarze <strong>11,8 GB</strong>. Karta 16 GiB mieści około 17,18 miliarda bajtów, więc wagi Q4_K_M nie zostawiają miejsca przed pamięcią podręczną KV, a IQ3_S zostawia. To tylko rozmiary wag i nie obejmują pamięci roboczej.</p>
+<p>Nie wyprowadzaj tutaj pełnych budżetów. Przewodniki sprzętowe już wykonują obliczenia:</p>
+<ul>
+<li>
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Czy 16 GB VRAM wystarczy dla lokalnego LLM?">
+    <meta itemprop="url" content="/articles/is-16gb-vram-enough-local-llm/">
+    <a href="https://pl.simeononsecurity.com/articles/is-16gb-vram-enough-local-llm/"
+    
+        rel="follow me"
+    >Czy 16 GB VRAM wystarczy dla lokalnego LLM?</a>
+</span>
+ dla przypadku 16 GiB.</li>
+<li>
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Przewodnik po lokalnych modelach AI, GPU i kontekście">
+    <meta itemprop="url" content="/articles/local-ai-model-gpu-context-guide/">
+    <a href="https://pl.simeononsecurity.com/articles/local-ai-model-gpu-context-guide/"
+    
+        rel="follow me"
+    >Przewodnik po lokalnych modelach AI, GPU i kontekście</a>
+</span>
+ do dopasowania rozmiaru modelu do karty i kontekstu.</li>
+<li>
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Kurs bezpiecznego lokalnego serwera AI">
+    <meta itemprop="url" content="/local-ai-secure-server-course-start/">
+    <a href="https://pl.simeononsecurity.com/local-ai-secure-server-course-start/"
+    
+        rel="follow me"
+    >Kurs bezpiecznego lokalnego serwera AI</a>
+</span>
+ do budowy od początku do końca.</li>
+</ul>
+<h2 id="strata-i-przypadek-ogromnego-modelu">
+  <a href="#strata-i-przypadek-ogromnego-modelu" title="Strata i przypadek ogromnego modelu">Strata i przypadek ogromnego modelu</a>
+  <a href="#strata-i-przypadek-ogromnego-modelu" class="h-anchor" aria-hidden="true" title="Strata i przypadek ogromnego modelu">#</a>
+</h2>
+<p><strong>Strata istnieje dla jednego zadania: uruchomienie modelu znacznie większego niż GPU.</strong> 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Projekt Strata">
+    <meta itemprop="url" content="https://github.com/Niko1221/Strata">
+    <a href="https://github.com/Niko1221/Strata"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >Projekt Strata</a>
+</span>
+ uruchamia Qwen3.8-Flash-Next, model mieszaniny ekspertów z 125 miliardami parametrów, na komputerze do gier, trzymając często używanych ekspertów na karcie, a pełny zestaw ekspertów w pamięci RAM systemu. Projekt ma licencję MIT i jest zbudowany na llama.cpp i ggml.</p>
+<p>Opublikowany przebieg innej firmy ilustruje podział pamięci. Na RTX 4060 Ti z 16 GB VRAM i 64 GB RAM zgłoszona konfiguracja załadowała 46,84 GiB wag ekspertów i utrzymywała 4431 ekspertów w rezydencji przy 8,45 GiB pamięci GPU, używając IQ3_S przy kontekście 65 536. Te liczby opisują jeden zgłoszony przebieg na modelu mieszaniny ekspertów. Nie uogólniaj ich na gęsty model 7B lub 27B. 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Artykuł o lokalnym kodowaniu ze Strata i OpenCode">
+    <meta itemprop="url" content="/articles/strata-opencode-local-coding-agent-16gb/">
+    <a href="https://pl.simeononsecurity.com/articles/strata-opencode-local-coding-agent-16gb/"
+    
+        rel="follow me"
+    >Artykuł o lokalnym kodowaniu ze Strata i OpenCode</a>
+</span>
+ opisuje tę konfigurację w całości.</p>
+<p><strong>Traktuj szczegóły cyklu życia Strata jako zarządzane przez brokera.</strong> Jej publiczna dokumentacja opisuje aplikację na localhost oraz powierzchnie OpenAI, Anthropic i Responses, ale nie publikuje ścieżki kondycji w stylu brokera, mechanizmu wyłączania przy bezczynności ani dokładnych flag wielu GPU. Pozwól brokerowi zarządzać startem i zatrzymaniem i zweryfikuj każde natywne zachowanie przy bezczynności lub podziale względem zainstalowanej wersji.</p>
+<hr>
+<h2 id="który-backend-za-twoim-brokerem">
+  <a href="#kt%c3%b3ry-backend-za-twoim-brokerem" title="Który backend za Twoim brokerem">Który backend za Twoim brokerem</a>
+  <a href="#kt%c3%b3ry-backend-za-twoim-brokerem" class="h-anchor" aria-hidden="true" title="Który backend za Twoim brokerem">#</a>
+</h2>
+<p><strong>Dopasuj backend do formatu modelu, GPU i oczekiwanej współbieżności.</strong> Poniższe zasady odnoszą się bezpośrednio do różnic opisanych wyżej.</p>
+<ul>
+<li><strong>Wybierz Ollama, gdy chcesz zero zarządzania procesem przez brokera i natywne rozładowanie przy bezczynności.</strong> To jedyny backend, którego broker nie uruchamia. Ładuje leniwie na żądanie, rozładowuje na <code>keep_alive</code> i daje prawdziwy widok rezydencji bez ładowania przez <code>/api/ps</code>.</li>
+<li><strong>Wybierz vLLM, gdy potrzebujesz przepustowości współbieżnej i najszerszej powierzchni OpenAI na jednym modelu.</strong> Spodziewaj się powolnego pierwszego żądania podczas ładowania przy starcie, ustaw hojnie limity czasu gotowości i steruj trwałym routingiem nagłówkiem sesji brokera, ponieważ vLLM ignoruje <code>user</code>.</li>
+<li><strong>Wybierz llama.cpp, gdy chcesz elastyczności GGUF na ograniczonym lub mieszanym sprzęcie.</strong> Odciążanie na warstwę, ułamkowe podziały GPU, kwantyzacja pamięci podręcznej KV, JSON ograniczony GBNF oraz powierzchnie OpenAI i Anthropic. Pamiętaj o oknie 503 na <code>/health</code> podczas ładowania.</li>
+<li><strong>Wybierz Strata, gdy celem jest model mieszaniny ekspertów znacznie większy niż GPU.</strong> Trzyma gorących ekspertów na karcie, a resztę w RAM. Pozwól brokerowi zarządzać procesem, a szczegóły bezczynności, kondycji i podziału traktuj jako zależne od wdrożenia.</li>
+</ul>
+<table>
+	<thead>
+			<tr>
+					<th>Jeśli chcesz</th>
+					<th>Zacznij od</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td><strong>Brak pilnowania procesów i natywne rozładowanie</strong></td>
+					<td>Ollama</td>
+			</tr>
+			<tr>
+					<td><strong>Wysoka współbieżność i najszersza powierzchnia API</strong></td>
+					<td>vLLM</td>
+			</tr>
+			<tr>
+					<td><strong>Drobnoziarniste odciążanie na małym lub mieszanym GPU</strong></td>
+					<td>llama.cpp</td>
+			</tr>
+			<tr>
+					<td><strong>Model MoE powyżej 100B na jednej karcie konsumenckiej</strong></td>
+					<td>Strata</td>
+			</tr>
+	</tbody>
+</table>
+<h2 id="umieść-dowolny-z-nich-za-pulą">
+  <a href="#umie%c5%9b%c4%87-dowolny-z-nich-za-pul%c4%85" title="Umieść dowolny z nich za pulą">Umieść dowolny z nich za pulą</a>
+  <a href="#umie%c5%9b%c4%87-dowolny-z-nich-za-pul%c4%85" class="h-anchor" aria-hidden="true" title="Umieść dowolny z nich za pulą">#</a>
+</h2>
+<p><strong>Gdy jedna publiczna nazwa modelu potrzebuje pojemności lub przełączenia awaryjnego, zgrupuj kilka backendów w pulę brokera.</strong> Trwały routing utrzymuje rozmowę ciepłą na jednym członie puli dla lokalności KV, a przełączenie awaryjne ponawia próbę na innym członie przy błędzie przed pierwszym bajtem strumienia. Przełączenie awaryjne nigdy po cichu nie przechodzi na inny model. Zniknięty człon jest oznaczany jako nieudany przez kontrolę kondycji bez ładowania, zamiast być uruchamiany, by odpowiedzieć.</p>
+<p>Tutaj broker zasługuje na swoje miejsce. Agent zachowuje jeden punkt końcowy i jedną nazwę modelu, podczas gdy warstwa backendu skaluje się, opróżnia i odzyskuje pod spodem.</p>
+<h2 id="następne-kroki">
+  <a href="#nast%c4%99pne-kroki" title="Następne kroki">Następne kroki</a>
+  <a href="#nast%c4%99pne-kroki" class="h-anchor" aria-hidden="true" title="Następne kroki">#</a>
+</h2>
+<ul>
+<li>Przeczytaj 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Jeden punkt końcowy dla każdego modelu: budowa brokera AI zgodnego z OpenAI">
+    <meta itemprop="url" content="/hermes-local-ai-broker-course/03-openai-compatible-broker/">
+    <a href="https://pl.simeononsecurity.com/hermes-local-ai-broker-course/03-openai-compatible-broker/"
+    
+        rel="follow me"
+    >Jeden punkt końcowy dla każdego modelu: budowa brokera AI zgodnego z OpenAI</a>
+</span>
+ o warstwie kierującej do tych backendów.</li>
+<li>Przeczytaj 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Automatyczny routing lokalnej i chmurowej AI w jednej mieszance">
+    <meta itemprop="url" content="/hermes-local-ai-broker-course/04-auto-routing-local-and-cloud/">
+    <a href="https://pl.simeononsecurity.com/hermes-local-ai-broker-course/04-auto-routing-local-and-cloud/"
+    
+        rel="follow me"
+    >Automatyczny routing lokalnej i chmurowej AI w jednej mieszance</a>
+</span>
+ o łączeniu lokalnych backendów z modelami hostowanymi.</li>
+<li>Przeczytaj główny artykuł serii, 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Hermes Agent plus lokalna AI: workflow agentowy z brokerem">
+    <meta itemprop="url" content="/hermes-local-ai-broker-course-start/">
+    <a href="https://pl.simeononsecurity.com/hermes-local-ai-broker-course-start/"
+    
+        rel="follow me"
+    >Hermes Agent plus lokalna AI: workflow agentowy z brokerem</a>
+</span>
+, o pełnym stosie.</li>
+<li>Dobierz sprzęt za pomocą 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Przewodnika po lokalnych modelach AI, GPU i kontekście">
+    <meta itemprop="url" content="/articles/local-ai-model-gpu-context-guide/">
+    <a href="https://pl.simeononsecurity.com/articles/local-ai-model-gpu-context-guide/"
+    
+        rel="follow me"
+    >Przewodnika po lokalnych modelach AI, GPU i kontekście</a>
+</span>
+, zanim wybierzesz model.</li>
+</ul>
+<p>Kontynuuj z 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Lekcja 3: Broker zgodny z OpenAI">
+    <meta itemprop="url" content="/hermes-local-ai-broker-course/03-openai-compatible-broker/">
+    <a href="https://pl.simeononsecurity.com/hermes-local-ai-broker-course/03-openai-compatible-broker/"
+    
+        rel="follow me"
+    >Lekcja 3: Broker zgodny z OpenAI</a>
+</span>
+.</p>
+
+      
+      <br>
+    </div>
+
+    
+    <br>
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <br>
+    
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+    
+    <span itemscope itemtype="https://schema.org/author">
+        <span class="post-author" itemscope itemtype="https://schema.org/Person">
+            
+            
+            <div style="background: var(--background-secondary); border: 1px solid var(--color); padding: 10px; text-align: center; margin: 0 auto; border-radius: 1%">
+                <a href="https://pl.simeononsecurity.com/authors/simeononsecurity">
+                    <img src="https://pl.simeononsecurity.com/img/banner.webp" alt="Author's Image" height="48px" width="48px"
+                        style="max-height: 48px; max-width: 48px; border-radius: 50%; margin: 0 auto; display: block;"
+                        loading="lazy">
+                    <p style="margin-top: 10px; font-weight: bold;" itemprop="name">SimeonOnSecurity</p>
+                    <p style="font-style: italic;"> Simeon jest wysoko wykwalifikowanym administratorem systemów z pasją do cyberbezpieczeństwa i prywatności. Za dnia wnosi do swojej roli rozległą wiedzę techniczną i doświadczenie. W nocy oddaje się swojemu hobby jako majsterkowicz, hobbysta i samozwańczy geek i nerd. Z historią wiedzy technicznej sięgającą jego wczesnych lat, Simeon rozpoczął swoją karierę w wieku 12 lat, rozwiązując i naprawiając problemy na laptopie, który nie mógł nawet stabilnie uruchomić systemu Windows XP. Dziś utrzymuje w </p>
+                </a>
+                <div class="social-media-links">
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                </div>
+            </div>
+            
+        </span>
+    </span>
+    
+
+    <br>
+    
+
+
+
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+
+
+    <br>
+    
+
+
+
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+
+
+
+
+
+    <br>
+    
+
+
+    <br>
+    
+
+
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+
+  
+    
+        
+        
+
+        
+        
+        
+        
+
+        <nav class="sharebuttons" aria-label="Share this article">
+          <span class="sharebuttons-label">:</span>
+          <ul class="sharebuttons-list">
+            
+            <li>
+              <a class="share-btn share-btn--twitter"
+                 href="https://twitter.com/share?text=Lekcja%202%3a%20Ollama%20vs%20vLLM%20vs%20llama.cpp%20vs%20Strata%3a%20wyb%c3%b3r%20lokalnego%20backendu%20wnioskowania%20w%202026%20roku&url=https%3a%2f%2fpl.simeononsecurity.com%2fhermes-local-ai-broker-course%2f02-choose-a-backend%2f"
+                 target="_blank" rel="noopener noreferrer"
+                 title="Share on X / Twitter"
+                 onclick="trackShare('twitter')">
+                <i class="fa-brands fa-x-twitter" aria-hidden="true"></i>
+                <span>X</span>
+              </a>
+            </li>
+            
+            
+            <li>
+              <a class="share-btn share-btn--facebook"
+                 href="https://www.facebook.com/sharer.php?u=https%3a%2f%2fpl.simeononsecurity.com%2fhermes-local-ai-broker-course%2f02-choose-a-backend%2f&t=Lekcja%202%3a%20Ollama%20vs%20vLLM%20vs%20llama.cpp%20vs%20Strata%3a%20wyb%c3%b3r%20lokalnego%20backendu%20wnioskowania%20w%202026%20roku"
+                 target="_blank" rel="noopener noreferrer"
+                 title="Share on Facebook"
+                 onclick="trackShare('facebook')">
+                <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+                <span>Facebook</span>
+              </a>
+            </li>
+            
+            
+            <li>
+              <a class="share-btn share-btn--linkedin"
+                 href="https://www.linkedin.com/shareArticle?mini=true&url=https%3a%2f%2fpl.simeononsecurity.com%2fhermes-local-ai-broker-course%2f02-choose-a-backend%2f&title=Lekcja%202%3a%20Ollama%20vs%20vLLM%20vs%20llama.cpp%20vs%20Strata%3a%20wyb%c3%b3r%20lokalnego%20backendu%20wnioskowania%20w%202026%20roku&summary=%253Cp%253E%250A%250A%250A%250A%250A%250A%250A%250A%250A%250A%250A%250A%2b%2b%2b%2b%250A%250A%2b%2b%2b%2b%250A%250A%2b%2b%2b%2b%250A%250A%2b%2b%2b%2b%250A%250A%2b%2b%2b%2b%250A%250A%2b%2b%2b%2b%250A%250A%2b%2b%2b%2b%250A%250A%2b%2b%2b%2b%250A%250A%2b%2b%2b%2b%250A%250A%2b%2b%2b%2b%250A%250A%2b%2b%2b%2b%250A%250A%2b%2b%2b%2b%250A%250A%2b%2b%2b%2b%250A%250A%2b%2b%2b%2b%250A%250A%2b%2b%2b%2b%250A%250A%2b%2b%2b%2b%250A%250A%2b%2b%2b%2b%250A%250A%2b%2b%2b%2b%250A%250A%250A%250A%2b%2b%2b%2b%250A%250A%2b%2b%2b%2b%250A%250A%2b%2b%2b%2b%250A%250A%2b%2b%2b%2b%250A%250A%2b%2b%2b%2b%250A%250A%2b%2b%2b%2b%250A%250A%2b%2b%2b%2b%250A%250A%2b%2b%2b%2b%250A%250A%2b%2b%2b%2b%250A%250A%2b%2b%2b%2b%250A%250A%2b%2b%2b%2b%250A%250A%2b%2b%2b%2b%250A%250A%2b%2b%2b%2b%250A%250A%2b%25E2%2580%25A6%253C%252Fp%253E"
+                 target="_blank" rel="noopener noreferrer"
+                 title="Share on LinkedIn"
+                 onclick="trackShare('linkedin')">
+                <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+                <span>LinkedIn</span>
+              </a>
+            </li>
+            
+            
+            <li>
+              <a class="share-btn share-btn--reddit"
+                 href="https://www.reddit.com/submit?url=https%3a%2f%2fpl.simeononsecurity.com%2fhermes-local-ai-broker-course%2f02-choose-a-backend%2f&title=Lekcja%202%3a%20Ollama%20vs%20vLLM%20vs%20llama.cpp%20vs%20Strata%3a%20wyb%c3%b3r%20lokalnego%20backendu%20wnioskowania%20w%202026%20roku"
+                 target="_blank" rel="noopener noreferrer"
+                 title="Share on Reddit"
+                 onclick="trackShare('reddit')">
+                <i class="fa-brands fa-reddit-alien" aria-hidden="true"></i>
+                <span>Reddit</span>
+              </a>
+            </li>
+            
+            
+            <li>
+              <a class="share-btn share-btn--whatsapp"
+                 href="whatsapp://send?text=Lekcja%202%3a%20Ollama%20vs%20vLLM%20vs%20llama.cpp%20vs%20Strata%3a%20wyb%c3%b3r%20lokalnego%20backendu%20wnioskowania%20w%202026%20roku%0a%0a%3cp%3e%0a%0a%0a%0a%0a%0a%0a%0a%0a%0a%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%e2%80%a6%3c%2fp%3e%0a%0ahttps%3a%2f%2fpl.simeononsecurity.com%2fhermes-local-ai-broker-course%2f02-choose-a-backend%2f%0a"
+                 target="_blank" rel="noopener noreferrer"
+                 title="Share on WhatsApp"
+                 onclick="trackShare('whatsapp')">
+                <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+                <span>WhatsApp</span>
+              </a>
+            </li>
+            
+            
+            <li>
+              <a class="share-btn share-btn--mail"
+                 href="mailto:?subject=Lekcja%202%3a%20Ollama%20vs%20vLLM%20vs%20llama.cpp%20vs%20Strata%3a%20wyb%c3%b3r%20lokalnego%20backendu%20wnioskowania%20w%202026%20roku&body=Lekcja%202%3a%20Ollama%20vs%20vLLM%20vs%20llama.cpp%20vs%20Strata%3a%20wyb%c3%b3r%20lokalnego%20backendu%20wnioskowania%20w%202026%20roku%0a%0a%3cp%3e%0a%0a%0a%0a%0a%0a%0a%0a%0a%0a%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%20%20%20%0a%0a%20%e2%80%a6%3c%2fp%3e%0a%0ahttps%3a%2f%2fpl.simeononsecurity.com%2fhermes-local-ai-broker-course%2f02-choose-a-backend%2f%0a"
+                 title="Share via Email"
+                 onclick="trackShare('mail')">
+                <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                <span>Email</span>
+              </a>
+            </li>
+            
+            
+            <li>
+              <button class="share-btn share-btn--print"
+                      title="Print this page"
+                      onclick="window.print(); trackShare('print')">
+                <i class="fa-solid fa-print" aria-hidden="true"></i>
+                <span>Print</span>
+              </button>
+            </li>
+            
+          </ul>
+        </nav>
+
+        <style>
+        .sharebuttons {
+          display: flex;
+          flex-wrap: wrap;
+          align-items: center;
+          gap: 0.5rem;
+          margin: 1rem 0;
+        }
+
+        .sharebuttons-label {
+          font-size: 0.8rem;
+          font-weight: 600;
+          color: var(--color-secondary);
+          text-transform: uppercase;
+          letter-spacing: 0.05em;
+          white-space: nowrap;
+          margin-right: 0.25rem;
+        }
+
+        .sharebuttons-list {
+          display: flex;
+          flex-wrap: wrap;
+          gap: 0.4rem;
+          list-style: none;
+          margin: 0;
+          padding: 0;
+        }
+
+        .sharebuttons-list li {
+          margin: 0;
+          padding: 0;
+          list-style: none;
+        }
+
+        .share-btn {
+          display: inline-flex;
+          align-items: center;
+          gap: 0.35em;
+          padding: 0.3rem 0.75rem;
+          border-radius: 999px;
+          font-size: 0.78rem;
+          font-weight: 500;
+          line-height: 1;
+          text-decoration: none;
+          border: 1px solid transparent;
+          cursor: pointer;
+          transition: opacity 0.15s ease, transform 0.1s ease, filter 0.15s ease;
+          white-space: nowrap;
+          color: #fff;
+        }
+
+        .share-btn:hover {
+          opacity: 0.88;
+          transform: translateY(-1px);
+          text-decoration: none;
+          color: #fff;
+        }
+
+        .share-btn:active {
+          transform: translateY(0);
+          opacity: 1;
+          filter: brightness(0.92);
+        }
+
+        .share-btn i {
+          font-size: 0.85em;
+          flex-shrink: 0;
+        }
+
+         
+        .share-btn--twitter   { background: #000; }
+        .share-btn--facebook  { background: #1877f2; }
+        .share-btn--linkedin  { background: #0a66c2; }
+        .share-btn--reddit    { background: #ff4500; }
+        .share-btn--whatsapp  { background: #25d366; }
+        .share-btn--mail      { background: #6b7280; }
+        .share-btn--print     { background: var(--background-secondary); color: var(--color); border-color: var(--border-color); }
+
+        .share-btn--print:hover { color: var(--color); }
+
+         
+        body.dark-theme .share-btn--twitter  { background: #1a1a1a; border: 1px solid #444; }
+        body.dark-theme .share-btn--mail     { background: #4b5563; }
+        body.dark-theme .share-btn--print    { background: var(--background-secondary); border-color: var(--border-color); }
+
+        @media (max-width: 684px) {
+          .sharebuttons {
+            flex-direction: column;
+            align-items: flex-start;
+          }
+
+          .sharebuttons-list {
+            gap: 0.35rem;
+          }
+
+          .share-btn {
+            padding: 0.4rem 0.85rem;
+            font-size: 0.82rem;
+          }
+        }
+        </style>
+
+        <script>
+        function trackShare(platform) {
+          try {
+            if (typeof gtag !== 'undefined') {
+              gtag('event', 'share', {
+                event_category: 'social',
+                event_label: platform,
+                transport_type: 'beacon'
+              });
+            }
+          } catch (e) {
+            console.error('Error tracking share event:', e);
+          }
+        }
+        </script>
+    
+  
+
+
+    
+
+
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+
+  
+    
+        <h2>Comments</h2>
+<script src="https://utteranc.es/client.js"
+        repo="simeononsecurity/simeononsecurity.com-comments"
+        issue-term="url"
+        label="Comment"
+        theme="preferred-color-scheme"
+        crossorigin="anonymous"
+        async>
+</script>
+    
+  
+
+    
+      
+
+      
+        
+        
+        
+      
+        
+        
+        
+      
+        
+        
+        
+      
+        
+        
+        
+      
+        
+        
+        
+      
+        
+        
+        
+      
+        
+        
+        
+      
+        
+        
+        
+      
+        
+        
+        
+      
+        
+        
+        
+      
+        
+        
+        
+      
+        
+        
+        
+      
+        
+        
+        
+      
+        
+        
+        
+      
+        
+        
+        
+      
+        
+        
+        
+      
+        
+        
+        
+      
+        
+        
+        
+      
+        
+        
+        
+      
+        
+        
+        
+      
+        
+        
+        
+      
+        
+        
+        
+      
+        
+        
+        
+      
+        
+        
+        
+      
+        
+        
+        
+      
+        
+        
+        
+          
+        
+      
+        
+        
+        
+      
+        
+        
+        
+      
+        
+        
+        
+          
+        
+      
+        
+        
+        
+      
+
+      
+        <h2>Tags</h2>
+        <span class="post-tags">
+          
+            <a href="https://pl.simeononsecurity.com/tags/qwen3.8/" hreflang="pl" title="Qwen3.8">#Qwen3.8</a>&nbsp;
+          
+            <a href="https://pl.simeononsecurity.com/tags/hermes-agent/" hreflang="pl" title="Hermes Agent">#Hermes Agent</a>&nbsp;
+          
+        </span>
+      
+    
+  </article>
+
+      </div>
+
+      
+        <br>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+
+
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+
+
+  
+    
+  
+    
+  
+    
+  
+    
+  
+
+
+  
+    
+  
+    
+  
+    
+  
+
+
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+
+
+
+
+  
+  
+  
+  
+
+
+
+    
+
+
+  
+  
+     
+
+
+
+  
+  
+     
+
+
+
+  
+  
+    
+
+<style>
+   
+  .flockyou-ad-lazy-image {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+  }
+
+   
+  @media (max-width: 420px) {
+    .flockyou-ad-lazy-image {
+      display: none;
+    }
+  }
+
+   
+  @media (min-width: 728px) {
+    .flockyou-ad-lazy-image {
+      width: 728px;
+      height: 90px;
+    }
+  }
+
+   
+  @media (min-width: 468px) and (max-width: 727px) {
+    .flockyou-ad-lazy-image {
+      width: 468px;
+      height: 60px;
+    }
+  }
+
+   
+  @media (min-width: 420px) and (max-width: 467px) {
+    .flockyou-ad-lazy-image {
+      width: 320px;
+      height: 250px;
+    }
+  }
+
+  .flockyou-ad-lazy-link {
+    display: inline-block;
+    text-decoration: none;
+    margin: 10px auto;
+    text-align: center;
+  }
+
+  .flockyou-ad-lazy-cta {
+    background: #111827;
+    color: #f9fafb;
+    text-align: center;
+    padding: 5px 12px 6px;
+    font-family: sans-serif;
+    line-height: 1.35;
+  }
+
+  .flockyou-ad-lazy-cta strong {
+    display: block;
+    font-size: 0.82rem;
+    color: #fbbf24;
+    letter-spacing: 0.02em;
+  }
+
+  .flockyou-ad-lazy-code {
+    display: block;
+    font-size: 0.7rem;
+    color: #93c5fd;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    opacity: 0.9;
+  }
+</style>
+
+<a
+  href="https://stscollective.com/collections/flockyou-alpr-flock-safety-awareness-devices"
+  target="_blank"
+  rel="noopener nofollow sponsored"
+  title="Shop FlockYou ALPR Awareness Devices — Save up to 20% with code SIMEONONSECURITY"
+  id="flockyou-ad-lazy"
+  class="flockyou-ad-lazy-link"
+>
+  <picture>
+    <source
+      srcset="https://pl.simeononsecurity.com/img/ads/flockyou/flockyou_728x90_ad_728x90.webp"
+      media="(min-width: 728px)"
+    />
+    <source
+      srcset="https://pl.simeononsecurity.com/img/ads/flockyou/flockyou_728x90_ad_468x60.webp"
+      media="(min-width: 468px)"
+    />
+    <source
+      srcset="https://pl.simeononsecurity.com/img/ads/flockyou/flockyou_ad_320x250_320x250.webp"
+      media="(min-width: 420px)"
+    />
+    <img
+      src="https://pl.simeononsecurity.com/img/ads/flockyou/flockyou_ad_320x250_320x250.webp"
+      alt="FlockYou — ALPR and Flock Safety camera awareness devices from STS Collective"
+      class="flockyou-ad-lazy-image"
+      fetchpriority="low"
+      loading="lazy"
+      style="border:0px"
+    />
+  </picture>
+  <div class="flockyou-ad-lazy-cta">
+    <strong>Shop Now &mdash; Save up to 20% Today</strong>
+    <span class="flockyou-ad-lazy-code">Code: SIMEONONSECURITY</span>
+  </div>
+</a>
+
+
+
+<style>
+   
+  .footer {
+    border-top: 1px solid var(--border-color);
+    padding: 40px 20px 24px;
+    color: var(--color-secondary);
+  }
+
+  .footer__inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 760px;
+    margin: 0 auto;
+    gap: 28px;
+  }
+
+   
+  .footer__nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 40px;
+    width: 100%;
+    flex-wrap: wrap;
+  }
+
+  .footer__nav-group {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    min-width: 100px;
+  }
+
+  .footer__nav-label {
+    font-size: 0.68rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--color-secondary);
+    margin-bottom: 6px;
+  }
+
+  .footer__nav-group a {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    min-width: 0;
+    min-height: 0;
+    padding: 5px 10px;
+    font-size: 0.88rem;
+    color: var(--color);
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background 0.15s;
+    line-height: 1.4;
+    white-space: nowrap;
+  }
+
+  .footer__nav-group a:hover {
+    background: var(--background-secondary);
+  }
+
+  .footer__nav-group a i {
+    font-size: 0.78rem;
+    opacity: 0.55;
+    width: 13px;
+    text-align: center;
+    flex-shrink: 0;
+  }
+
+   
+  .footer__divider {
+    width: 100%;
+    height: 1px;
+    background: var(--border-color);
+  }
+
+   
+  .footer__social {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  .footer__social a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background: var(--background-secondary);
+    color: var(--color);
+    font-size: 15px;
+    text-decoration: none;
+    transition: background 0.15s, transform 0.15s;
+    min-width: 0;
+    min-height: 0;
+    padding: 0;
+  }
+
+  .footer__social a:hover {
+    background: var(--border-color);
+    transform: translateY(-2px);
+  }
+
+   
+  .footer__copyright {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    font-size: 0.82rem;
+    color: var(--color-secondary);
+    opacity: 0.85;
+  }
+
+   
+  @media (max-width: 600px) {
+    .footer__nav {
+      gap: 24px;
+    }
+    .footer__nav-group {
+      min-width: 80px;
+    }
+    .footer__copyright {
+      flex-wrap: wrap;
+    }
+  }
+</style>
+<link rel="stylesheet" href="https://pl.simeononsecurity.com/p/cdnjs/ajax/libs/font-awesome/6.5.1/css/all.min.css" defer>
+<footer class="footer" itemscope itemtype="https://schema.org/SiteNavigationElement">
+  <div class="footer__inner">
+
+    
+    <nav class="footer__nav" aria-label="Footer navigation">
+      
+      
+
+      <div class="footer__nav-group">
+        <span class="footer__nav-label">Company</span>
+        <a itemprop="url" href="https://pl.simeononsecurity.com/contactus/" title="Strona kontaktowa" aria-label="Strona kontaktowa">
+          <i class="fa-regular fa-envelope" aria-hidden="true"></i>
+          <span itemprop="name">Strona kontaktowa</span>
+        </a>
+        <a itemprop="url" href="https://pl.simeononsecurity.com/press/" title="Prasa" aria-label="Prasa">
+          <i class="fa-regular fa-newspaper" aria-hidden="true"></i>
+          <span itemprop="name">Prasa</span>
+        </a>
+      </div>
+
+      <div class="footer__nav-group">
+        <span class="footer__nav-label">Legal</span>
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        <a itemprop="url" href="https://pl.simeononsecurity.com/privacypolicy/" title="Polityka prywatności" aria-label="Polityka prywatności">
+          <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
+          <span itemprop="name">Polityka prywatności</span>
+        </a>
+        <a itemprop="url" href="https://pl.simeononsecurity.com/termsandconditions/" title="Regulamin" aria-label="Regulamin">
+          <i class="fa-regular fa-file-lines" aria-hidden="true"></i>
+          <span itemprop="name">Regulamin</span>
+        </a>
+      </div>
+
+      <div class="footer__nav-group">
+        <span class="footer__nav-label">Explore</span>
+        <a itemprop="url" href="https://pl.simeononsecurity.com/sitemap.xml" title="Mapa witryny" aria-label="Mapa witryny">
+          <i class="fa-solid fa-sitemap" aria-hidden="true"></i>
+          <span itemprop="name">Mapa witryny</span>
+        </a>
+        <a itemprop="url" href="https://pl.simeononsecurity.com/index.xml" title="Kanał RSS" aria-label="Kanał RSS">
+          <i class="fa-solid fa-rss" aria-hidden="true"></i>
+          <span itemprop="name">Kanał RSS</span>
+        </a>
+      </div>
+    </nav>
+
+    <div class="footer__divider"></div>
+
+    
+    <div class="footer__social">
+      <a href="https://github.com/simeononsecurity" title="SimeonOnSecurity on GitHub" aria-label="SimeonOnSecurity on GitHub" rel="me noopener" target="_blank">
+        <i class="fab fa-github" aria-hidden="true"></i>
+      </a>
+      <a href="https://twitter.com/SimeonSecurity" title="SimeonOnSecurity on Twitter" aria-label="SimeonOnSecurity on Twitter" rel="me noopener" target="_blank">
+        <i class="fab fa-twitter" aria-hidden="true"></i>
+      </a>
+      <a href="https://infosec.exchange/@simeononsecurity" title="SimeonOnSecurity on Mastodon" aria-label="SimeonOnSecurity on Mastodon" rel="me noopener" target="_blank">
+        <i class="fab fa-mastodon" aria-hidden="true"></i>
+      </a>
+      <a href="https://medium.com/@simeononsecurity" title="SimeonOnSecurity on Medium" aria-label="SimeonOnSecurity on Medium" rel="me noopener" target="_blank">
+        <i class="fab fa-medium" aria-hidden="true"></i>
+      </a>
+      <a href="https://discord.gg/FGQmksA4MA" title="SimeonOnSecurity on Discord" aria-label="SimeonOnSecurity on Discord" rel="me noopener" target="_blank">
+        <i class="fab fa-discord" aria-hidden="true"></i>
+      </a>
+      <a href="https://www.youtube.com/@SimeonOnSecurity" title="SimeonOnSecurity on YouTube" aria-label="SimeonOnSecurity on YouTube" rel="me noopener" target="_blank">
+        <i class="fab fa-youtube" aria-hidden="true"></i>
+      </a>
+    </div>
+
+    
+    <div class="footer__copyright">
+      <a
+  href="https://pl.simeononsecurity.com/"
+  class="logo"
+  style="text-decoration: none;"
+  title="simeononsecurity logo"
+>
+  
+    <span class="logo__mark"><svg xmlns="http://www.w3.org/2000/svg" class="greater-icon" viewBox="0 0 44 44">
+  <path fill="none" d="M15 8l14.729 14.382L15 35.367" />
+</svg>
+</span>
+    <span class="logo__text"
+      >simeononsecurity</span
+    >
+    <span class="logo__cursor"></span>
+  
+</a>
+
+      <span>&copy; 2020&ndash;2026 SimeonOnSecurity</span>
+      
+    </div>
+
+  </div>
+</footer>
+
+
+
+<style>
+   
+  .sponsor-button {
+    position: fixed;
+    left: 20px;
+    bottom: 20px;
+    z-index: 9999;
+    max-width: min(320px, calc(100vw - 40px));
+  }
+
+  @media (min-width: 901px) {
+    .sponsor-button {
+       
+      bottom: 296px;
+    }
+  }
+
+  .sponsor-button-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+    box-sizing: border-box;
+    background-color: #fe5186;
+    color: #fff;
+    padding: 12px 20px;
+    border-radius: 999px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 0.88rem;
+    line-height: 1.3;
+    letter-spacing: 0.01em;
+    box-shadow: 0 4px 14px rgba(254, 81, 134, 0.45);
+    transition: background-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .sponsor-button-link:hover {
+    background-color: #ff6b9c;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 22px rgba(254, 81, 134, 0.6);
+  }
+
+  .sponsor-button-link:active {
+    transform: translateY(0);
+    box-shadow: 0 3px 10px rgba(254, 81, 134, 0.45);
+  }
+
+  .sponsor-button-link:focus-visible {
+    outline: 3px solid #fff;
+    outline-offset: 2px;
+  }
+
+  .sponsor-button-link .sponsor-button-icon {
+    flex-shrink: 0;
+    font-size: 1rem;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .sponsor-button-link {
+      transition: none;
+    }
+    .sponsor-button-link:hover,
+    .sponsor-button-link:active {
+      transform: none;
+    }
+  }
+
+   
+  @media (max-width: 767px) {
+    .sponsor-button-link {
+      padding: 10px 16px;
+      font-size: 0.8rem;
+    }
+  }
+</style>
+
+<div class="sponsor-button">
+  <a
+    href="https://github.com/sponsors/simeononsecurity"
+    target="_blank"
+    itemprop="url"
+    aria-label="Wspieraj SimeonOnSecurity"
+    class="sponsor-button-link"
+  >
+    <i class="fa-solid fa-heart sponsor-button-icon" aria-hidden="true"></i>
+    <span itemprop="name">
+      Wspieraj SimeonOnSecurity
+    </span>
+  </a>
+</div>
+<script>
+  
+  function sendTrackingEvent(linkUrl) {
+    try {
+      gtag('event', 'click', {
+        'event_category': 'Sponsor Button Click',
+        'event_label': linkUrl,
+        'event_callback': function () {
+          window.location.href = linkUrl;
+        }
+      });
+    } catch (error) {
+      console.error('Error sending gtag event:', error);
+      window.location.href = linkUrl;
+    }
+  }
+
+  document.addEventListener('DOMContentLoaded', function () {
+    var trackingLinks = document.querySelectorAll('.sponsor-button-link');
+    trackingLinks.forEach(function (link) {
+      link.addEventListener('click', function (event) {
+        event.preventDefault();
+        var linkUrl = this.href;
+        window.location.href = linkUrl;        yieldToMain(function() {
+          sendTrackingEvent(linkUrl);
+        }, "background");
+      });
+    });
+  });
+</script>
+
+
+
+<script>
+    function loadMainJS() {
+        var scriptTag = document.createElement('script');
+        scriptTag.src = "https:\/\/pl.simeononsecurity.com\/assets\/main.js";
+        scriptTag.setAttribute('async', '');
+        scriptTag.setAttribute('fetchpriority', 'high');
+        document.body.appendChild(scriptTag);
+    }
+
+    yieldToMain(function() {
+      loadMainJS();
+    }, "user-blocking");
+</script>
+
+
+
+
+
+  
+    
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+
+
+
+<button onclick="topFunction()" id="myBtn" title="Go to top">^</button>
+
+<script>
+  let isScrolling = false;
+  const mybutton = document.getElementById("myBtn");
+  
+  
+  window.addEventListener('scroll', debounceScrollFunction);
+  
+  
+  function debounceScrollFunction() {
+    if (!isScrolling) {
+      isScrolling = true;
+      requestAnimationFrame(scrollFunction);
+    }
+  }
+  
+  
+  function scrollFunction() {
+    mybutton.style.display = (window.scrollY > 20) ? 'block' : 'none';
+    isScrolling = false;
+  }
+  
+  
+  function topFunction() {
+    const currentY = window.scrollY;
+    const step = Math.max(currentY / 30, 10); 
+    requestAnimationFrame(function scrollToTop() {
+      if (window.scrollY > 0) {
+        window.scrollBy(0, -step);
+        requestAnimationFrame(scrollToTop);
+      }
+    });
+  }
+</script>
+
+
+
+
+  <link rel="stylesheet" title="stylesheet" aria-label="stylesheet" href="https://pl.simeononsecurity.com/style-append.min.30543e2bc2d1fd58e7888d956bbd5fbb.css" defer>
+
+
+
+<script>
+  function loadServiceWorker() {
+    
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", function() {
+        navigator.serviceWorker
+          .register("/service-worker.js")
+          .then(function(registration) {
+            console.log(
+              "Service Worker registration successful with scope:",
+              registration.scope
+            );
+          })
+          .catch(function(err) {
+            console.log("Service Worker registration failed:", err);
+          });
+      });
+    }
+  }
+
+  
+  document.addEventListener("DOMContentLoaded", function() {
+    yieldToMain(function() {
+      loadServiceWorker();
+    }, "background");
+  });
+</script>
+
+
+
+
+    
+    
+
+<script>
+function loadGoogleTagManager() {
+  var gtagScript = document.createElement('script');
+  gtagScript.async = true;
+  gtagScript.src = '/p/gtag/js?id=G-';
+  gtagScript.fetchpriority = "high";
+  document.body.appendChild(gtagScript);
+}
+document.addEventListener('DOMContentLoaded', function() {
+  yieldToMain(function() {
+    loadGoogleTagManager();;
+  }, "background");
+});
+</script>
+<script> 
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  function configureTracking(){
+    gtag('js', new Date());
+    gtag('config', 'G-', {
+      'anonymize_ip': true,
+      'send_page_view': true,
+      'currency': 'USD',
+      'link_attribution': true,
+      'linker': {
+        'domains': ['simeononsecurity.ch', 'simeononsecurity.com', 'fr.simeononsecurity.com', 'es.simeononsecurity.com', 'de.simeononsecurity.com', 'hi.simeononsecurity.com', 'bn.simeononsecurity.com', 'ca.simeononsecurity.com', 'it.simeononsecurity.com', 'ja.simeononsecurity.com', 'nl.simeononsecurity.com', 'ro.simeononsecurity.com', 'zh.simeononsecurity.com', 'pa.simeononsecurity.com', 'pt.simeononsecurity.com', 'ru.simeononsecurity.com', 'pl.simeononsecurity.com', 'ar.simeononsecurity.com']
+      },
+      'transport_type': 'beacon' 
+    });
+  }
+  document.addEventListener('DOMContentLoaded', function() {
+    yieldToMain(function() {
+      configureTracking();
+    }, "background");
+  });
+</script>
+<script>
+
+if (window.performance) {
+  
+  
+  var timeSincePageLoad = Math.round(performance.now());
+
+  function sendTrackingEvent() {      
+    try {
+      
+      gtag('event', 'timing_complete', {
+        'name': 'load',
+        'value': timeSincePageLoad,
+        'event_category': 'JS Dependencies',
+        'non_interaction': true
+      });
+    } catch (error) {
+      console.error("Failed to send tracking event:", error);
+    }
+  }
+  yieldToMain(function () {
+    sendTrackingEvent();
+  }, 'background');
+}
+</script>
+
+
+    
+    <script>
+  function loadClarityScript() {
+    (function(c, l, a, r, i, t, y) {
+      c[a] =
+        c[a] ||
+        function() {
+          (c[a].q = c[a].q || []).push(arguments);
+        };
+      t = l.createElement(r);
+      t.async = 1;
+      t.src = "/p/clarity/tag/" + i;
+      t.fetchpriority = "high"
+      y = l.getElementsByTagName(r)[0];
+      y.parentNode.insertBefore(t, y);
+    })(window, document, "clarity", "script", "iifc5gpk0z");
+  }
+
+  
+  document.addEventListener("DOMContentLoaded", function() {
+    yieldToMain(function() {
+      loadClarityScript();
+    }, "background");
+  });
+</script>
+
+    
+      
+      
+        
+      
+    
+
+
+
+
+<a rel="me" title="SimeonOnSecurity's Mastodon" aria-label="SimeonOnSecurity's Mastodon" href="https://infosec.exchange/@simeononsecurity" target="_blank"></a>
+
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "OnlineBusiness",
+    "name": "SimeonOnSecurity",
+    "image": "https://simeononsecurity.com/img/avatar.webp",
+    "url": "https://simeononsecurity.com"
+  }
+  </script>
+
+      
+    </div>
+  </body>
+</html>

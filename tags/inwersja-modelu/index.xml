@@ -1,0 +1,111 @@
+
+
+
+
+
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Inwersja Modelu on simeononsecurity</title>
+    
+    
+    <image>
+      <url>https://pl.simeononsecurity.com/img/banner.webp</url>
+      <title>Inwersja Modelu on simeononsecurity</title>
+      <link>https://pl.simeononsecurity.com/tags/inwersja-modelu/</link>
+    </image>
+    
+    
+    <link>https://pl.simeononsecurity.com/tags/inwersja-modelu/</link>
+
+    <description>Recent content in Inwersja Modelu on simeononsecurity</description>
+    <generator>1337 H4X0R RSS GENERATOR</generator>
+    
+    <language>pl</language>
+    
+    
+
+    
+
+    
+
+    
+    <lastBuildDate>Wed, 01 Jan 2025 00:00:00 +0000</lastBuildDate>
+    
+
+    
+        <atom:link href="https://pl.simeononsecurity.com/tags/inwersja-modelu/index.xml" rel="self" type="application/rss+xml" />
+    
+
+    
+      
+      
+      
+        
+        
+      
+      
+      
+      <item>
+        <title>CompTIA SecAI&#43; (CY0-001): zabezpieczanie systemów AI</title>
+        
+          <link>https://pl.simeononsecurity.com/secai-plus/securing-ai-systems/</link>
+        
+        <pubDate>Wed, 01 Jan 2025 00:00:00 +0000</pubDate>
+        
+          
+            
+          
+        
+        <category>
+          
+            
+              "Kurs CompTIA SecAI&#43;"
+            
+              , "Zabezpieczanie systemów AI"
+            
+              , "Przeciwstawne uczenie maszynowe"
+            
+              , "Bezpieczeństwo LLM"
+            
+              , "Zagrożenia AI"
+            
+              , "MITRE ATLAS"
+            
+              , "OWASP"
+            
+              , "Bezpieczeństwo AI"
+            
+              , "CY0-001"
+            
+              , "Cyberbezpieczeństwo"
+            
+          
+        </category>
+        <guid>https://pl.simeononsecurity.com/secai-plus/securing-ai-systems/</guid>
+        <comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments>
+        <description>
+        
+          Opanuj zabezpieczanie systemów AI do egzaminu CompTIA SecAI+ CY0-001. Poznaj frameworki modelowania zagrożeń AI, kontrolę modeli i bram, kontrole dostępu, ochronę danych, monitorowanie i audyt oraz obronę przed atakami przeciwstawnymi, takimi jak wstrzykiwanie promptów i zatruwanie modeli.
+          
+        
+        </description>
+          
+          
+            
+              
+            
+          
+          
+            
+            
+              
+              
+              
+              <enclosure url="https://pl.simeononsecurity.com/img/cover/comptia-secai-plus-securing-ai-systems.webp" length="281158" type="image/webp" />
+            
+          
+        </item>
+      
+  </channel>
+</rss>

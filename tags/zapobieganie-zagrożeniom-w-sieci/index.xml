@@ -1,0 +1,111 @@
+
+
+
+
+
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Zapobieganie Zagrożeniom W Sieci on simeononsecurity</title>
+    
+    
+    <image>
+      <url>https://pl.simeononsecurity.com/img/banner.webp</url>
+      <title>Zapobieganie Zagrożeniom W Sieci on simeononsecurity</title>
+      <link>https://pl.simeononsecurity.com/tags/zapobieganie-zagro%C5%BCeniom-w-sieci/</link>
+    </image>
+    
+    
+    <link>https://pl.simeononsecurity.com/tags/zapobieganie-zagro%C5%BCeniom-w-sieci/</link>
+
+    <description>Recent content in Zapobieganie Zagrożeniom W Sieci on simeononsecurity</description>
+    <generator>1337 H4X0R RSS GENERATOR</generator>
+    
+    <language>pl</language>
+    
+    
+
+    
+
+    
+
+    
+    <lastBuildDate>Tue, 15 Aug 2023 00:00:00 +0000</lastBuildDate>
+    
+
+    
+        <atom:link href="https://pl.simeononsecurity.com/tags/zapobieganie-zagro%C5%BCeniom-w-sieci/index.xml" rel="self" type="application/rss+xml" />
+    
+
+    
+      
+      
+      
+        
+        
+      
+      
+      
+      <item>
+        <title>Lista kontrolna świadomości phishingu</title>
+        
+          <link>https://pl.simeononsecurity.com/checklists/phishing-awareness-checklist/</link>
+        
+        <pubDate>Tue, 15 Aug 2023 00:00:00 +0000</pubDate>
+        
+          
+            
+          
+        
+        <category>
+          
+            
+              "Świadomość phishingu"
+            
+              , "Edukacja w zakresie cyberbezpieczeństwa"
+            
+              , "Bezpieczeństwo poczty e-mail"
+            
+              , "Zapobieganie inżynierii społecznej"
+            
+              , "Zagrożenia cybernetyczne"
+            
+              , "Szkolenia pracowników"
+            
+              , "Sprawdzone praktyki cyberbezpieczeństwa"
+            
+              , "Bezpieczeństwo w sieci"
+            
+              , "Bezpieczeństwo informacji"
+            
+              , "Obrona cybernetyczna"
+            
+          
+        </category>
+        <guid>https://pl.simeononsecurity.com/checklists/phishing-awareness-checklist/</guid>
+        <comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments>
+        <description>
+        
+          Dowiedz się, jak rozpoznawać, zgłaszać i zapobiegać atakom phishingu, aby chronić poufne informacje organizacji i wzmocnić swoje mechanizmy obrony cybernetycznej.
+          
+        
+        </description>
+          
+          
+            
+              
+            
+          
+          
+            
+            
+              
+              
+              
+              <enclosure url="https://pl.simeononsecurity.com/img/cover/phishing-awareness-shield-lock.webp" length="84382" type="image/webp" />
+            
+          
+        </item>
+      
+  </channel>
+</rss>

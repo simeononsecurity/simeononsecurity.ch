@@ -1,0 +1,111 @@
+
+
+
+
+
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Transformery on simeononsecurity</title>
+    
+    
+    <image>
+      <url>https://pl.simeononsecurity.com/img/banner.webp</url>
+      <title>Transformery on simeononsecurity</title>
+      <link>https://pl.simeononsecurity.com/tags/transformery/</link>
+    </image>
+    
+    
+    <link>https://pl.simeononsecurity.com/tags/transformery/</link>
+
+    <description>Recent content in Transformery on simeononsecurity</description>
+    <generator>1337 H4X0R RSS GENERATOR</generator>
+    
+    <language>pl</language>
+    
+    
+
+    
+
+    
+
+    
+    <lastBuildDate>Wed, 01 Jan 2025 00:00:00 +0000</lastBuildDate>
+    
+
+    
+        <atom:link href="https://pl.simeononsecurity.com/tags/transformery/index.xml" rel="self" type="application/rss+xml" />
+    
+
+    
+      
+      
+      
+        
+        
+      
+      
+      
+      <item>
+        <title>CompTIA SecAI&#43; (CY0-001)</title>
+        
+          <link>https://pl.simeononsecurity.com/secai-plus/basic-ai-concepts/</link>
+        
+        <pubDate>Wed, 01 Jan 2025 00:00:00 +0000</pubDate>
+        
+          
+            
+          
+        
+        <category>
+          
+            
+              "Kurs CompTIA SecAI&#43;"
+            
+              , "Pojęcia AI"
+            
+              , "Uczenie maszynowe"
+            
+              , "Głębokie uczenie"
+            
+              , "Duże modele językowe"
+            
+              , "Generatywna AI"
+            
+              , "Zarządzanie danymi"
+            
+              , "Bezpieczeństwo AI"
+            
+              , "CY0-001"
+            
+              , "Sztuczna inteligencja"
+            
+          
+        </category>
+        <guid>https://pl.simeononsecurity.com/secai-plus/basic-ai-concepts/</guid>
+        <comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments>
+        <description>
+        
+          Opanuj podstawowe pojęcia AI do egzaminu CompTIA SecAI+ CY0-001. Poznaj uczenie maszynowe, głębokie uczenie, transformery, modele językowe, inżynierię promptów, optymalizację modeli, bezpieczeństwo danych, RAG i bezpieczny cykl życia AI.
+          
+        
+        </description>
+          
+          
+            
+              
+            
+          
+          
+            
+            
+              
+              
+              
+              <enclosure url="https://pl.simeononsecurity.com/img/cover/futuristic-data-center-cloud-computing-illustration.webp" length="365468" type="image/webp" />
+            
+          
+        </item>
+      
+  </channel>
+</rss>

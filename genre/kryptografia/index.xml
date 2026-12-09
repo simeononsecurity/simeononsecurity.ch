@@ -1,0 +1,217 @@
+
+
+
+
+
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Kryptografia on simeononsecurity</title>
+    
+    
+    <image>
+      <url>https://pl.simeononsecurity.com/img/banner.webp</url>
+      <title>Kryptografia on simeononsecurity</title>
+      <link>https://pl.simeononsecurity.com/genre/kryptografia/</link>
+    </image>
+    
+    
+    <link>https://pl.simeononsecurity.com/genre/kryptografia/</link>
+
+    <description>Recent content in Kryptografia on simeononsecurity</description>
+    <generator>1337 H4X0R RSS GENERATOR</generator>
+    
+    <language>pl</language>
+    
+    
+
+    
+
+    
+
+    
+    <lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0000</lastBuildDate>
+    
+
+    
+        <atom:link href="https://pl.simeononsecurity.com/genre/kryptografia/index.xml" rel="self" type="application/rss+xml" />
+    
+
+    
+      
+      
+      
+        
+        
+      
+      
+      
+      <item>
+        <title>Co by się stało, gdyby RSA zostało złamane dzisiaj?</title>
+        
+          <link>https://pl.simeononsecurity.com/articles/what-if-rsa-were-broken-today/</link>
+        
+        <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+        
+          
+            
+          
+        
+        <category>
+          
+            
+              "Kryptografia"
+            
+              , "Reagowanie na incydenty"
+            
+          
+        </category>
+        <guid>https://pl.simeononsecurity.com/articles/what-if-rsa-were-broken-today/</guid>
+        <comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments>
+        <description>
+        
+          Sprawdź, co ujawniłoby praktyczne złamanie RSA, które sesje TLS zachowałyby poufność oraz jak odzyskać kontrolę nad certyfikatami, tokenami i systemami podpisu.
+          
+        
+        </description>
+          
+          
+            
+              
+            
+          
+          
+            
+            
+              
+              
+              
+              <enclosure url="https://pl.simeononsecurity.com/img/cover/what-if-rsa-were-broken-today.webp" length="55404" type="image/webp" />
+            
+          
+        </item>
+      
+      
+      
+      
+        
+        
+      
+      
+      
+      <item>
+        <title>Kryptografia postkwantowa a RSA: co migrować i co nadal blokuje wdrożenie</title>
+        
+          <link>https://pl.simeononsecurity.com/articles/post-quantum-cryptography-rsa-migration/</link>
+        
+        <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+        
+          
+            
+          
+        
+        <category>
+          
+            
+              "Kryptografia"
+            
+              , "Cyberbezpieczeństwo"
+            
+          
+        </category>
+        <guid>https://pl.simeononsecurity.com/articles/post-quantum-cryptography-rsa-migration/</guid>
+        <comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments>
+        <description>
+        
+          Porównaj zagrożenia kwantowe dla RSA i AES, poznaj szacunki ataku na RSA-2048 i zaplanuj migrację postkwantową z uwzględnieniem TLS, wsparcia dostawców i FIPS 140-3.
+          
+        
+        </description>
+          
+          
+            
+              
+            
+          
+          
+            
+            
+              
+              
+              
+              <enclosure url="https://pl.simeononsecurity.com/img/cover/post-quantum-cryptography-rsa-migration.webp" length="107862" type="image/webp" />
+            
+          
+        </item>
+      
+      
+      
+      
+        
+        
+      
+      
+      
+      <item>
+        <title>Niebezpieczne funkcje C#: bezpieczne praktyki programowania</title>
+        
+          <link>https://pl.simeononsecurity.com/articles/unsafe-c-sharp-functions-secure-coding-practices/</link>
+        
+        <pubDate>Mon, 25 Sep 2023 00:00:00 +0000</pubDate>
+        
+          
+            
+          
+        
+        <category>
+          
+            
+              "Tworzenie oprogramowania"
+            
+              , "Programowanie w C#"
+            
+              , "Cyberbezpieczeństwo"
+            
+              , "Bezpieczeństwo kodu"
+            
+              , "Bezpieczne programowanie"
+            
+              , "Dobre praktyki programistyczne"
+            
+              , "Luki w oprogramowaniu"
+            
+              , "Kryptografia"
+            
+              , "Tworzenie stron internetowych"
+            
+              , "Bezpieczeństwo aplikacji"
+            
+          
+        </category>
+        <guid>https://pl.simeononsecurity.com/articles/unsafe-c-sharp-functions-secure-coding-practices/</guid>
+        <comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments>
+        <description>
+        
+          Bezpieczne zamienniki niebezpiecznych funkcji C#. Dowiedz się, jak rozpoznawać zagrożenia dla bezpieczeństwa pamięci i zastępować ryzykowne operacje.
+          
+        
+        </description>
+          
+          
+            
+              
+            
+          
+          
+            
+            
+              
+              
+              
+              <enclosure url="https://pl.simeononsecurity.com/img/cover/secure-coding-shield.webp" length="94088" type="image/webp" />
+            
+          
+        </item>
+      
+  </channel>
+</rss>

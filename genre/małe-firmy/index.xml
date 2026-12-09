@@ -1,0 +1,111 @@
+
+
+
+
+
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Małe Firmy on simeononsecurity</title>
+    
+    
+    <image>
+      <url>https://pl.simeononsecurity.com/img/banner.webp</url>
+      <title>Małe Firmy on simeononsecurity</title>
+      <link>https://pl.simeononsecurity.com/genre/ma%C5%82e-firmy/</link>
+    </image>
+    
+    
+    <link>https://pl.simeononsecurity.com/genre/ma%C5%82e-firmy/</link>
+
+    <description>Recent content in Małe Firmy on simeononsecurity</description>
+    <generator>1337 H4X0R RSS GENERATOR</generator>
+    
+    <language>pl</language>
+    
+    
+
+    
+
+    
+
+    
+    <lastBuildDate>Tue, 21 Nov 2023 00:00:00 +0000</lastBuildDate>
+    
+
+    
+        <atom:link href="https://pl.simeononsecurity.com/genre/ma%C5%82e-firmy/index.xml" rel="self" type="application/rss+xml" />
+    
+
+    
+      
+      
+      
+        
+        
+      
+      
+      
+      <item>
+        <title>Niedrogi zestaw pfSense 10g z HP t740 do...</title>
+        
+          <link>https://pl.simeononsecurity.com/guides/budget-friendly-10g-pfsense-build-hp-t740/</link>
+        
+        <pubDate>Tue, 21 Nov 2023 00:00:00 +0000</pubDate>
+        
+          
+            
+          
+        
+        <category>
+          
+            
+              "Sieci"
+            
+              , "Cyberbezpieczeństwo"
+            
+              , "Sprzęt"
+            
+              , "DIY"
+            
+              , "Open Source"
+            
+              , "Małe firmy"
+            
+              , "Sieć domowa"
+            
+              , "Technologia"
+            
+              , "Rozwiązania IT"
+            
+              , "Bezpieczeństwo sieci"
+            
+          
+        </category>
+        <guid>https://pl.simeononsecurity.com/guides/budget-friendly-10g-pfsense-build-hp-t740/</guid>
+        <comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments>
+        <description>
+        
+          Poznaj sposób na łatwe zbudowanie routera i firewalla pfSense obsługującego 10 gigabitów w rozsądnej cenie z HP t740, zapewniając wysoką wydajność sieci.
+          
+        
+        </description>
+          
+          
+            
+              
+            
+          
+          
+            
+            
+              
+              
+              
+              <enclosure url="https://pl.simeononsecurity.com/img/cover/budget-friendly-10g-pfsense-build-hp-t740.webp" length="214942" type="image/webp" />
+            
+          
+        </item>
+      
+  </channel>
+</rss>
