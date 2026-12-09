@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>simeononsecurity</title><image><url>https://ja.simeononsecurity.com/img/banner.webp</url><title>simeononsecurity</title><link>https://ja.simeononsecurity.com/</link></image><link>https://ja.simeononsecurity.com/</link><description>Recent content on simeononsecurity</description><generator>1337 H4X0R RSS GENERATOR</generator><language>ja</language><lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://ja.simeononsecurity.com/index.xml" rel="self" type="application/rss+xml"/><item><title>Microsoft 365で雇用主に見える情報：Teams、ファイル、Copilot</title><link>https://ja.simeononsecurity.com/articles/microsoft-365-employee-monitoring/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><category>
+"プライバシー"
+, "サイバーセキュリティ"</category><guid>https://ja.simeononsecurity.com/articles/microsoft-365-employee-monitoring/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+Microsoft 365でTeamsの出席、業務ファイル、削除済みチャット、Copilotのプロンプトを誰が確認できるか、管理対象デバイスで何が変わるかを説明します。</description><enclosure url="https://ja.simeononsecurity.com/img/cover/microsoft-365-employee-monitoring.webp" length="30420" type="image/webp"/></item><item><title>Orbic RC400L上のRayScout：Wi-Fiと携帯網の監視</title><link>https://ja.simeononsecurity.com/articles/rayscout-orbic-rc400l-rf-monitoring/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><category>
+"ワイヤレスセキュリティ"
+, "プライバシー"
+, "ネットワーク診断"</category><guid>https://ja.simeononsecurity.com/articles/rayscout-orbic-rc400l-rf-monitoring/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+RayScoutがOrbic RC400LのWi-Fi・携帯網の観測とEFF Rayhunterのアラートをどうまとめるかを説明します。</description><enclosure url="https://ja.simeononsecurity.com/img/cover/rayscout-orbic-rc400l-rf-monitoring.webp" length="42974" type="image/webp"/></item><item><title>Rayhunter、DagShell、RayScoutを使うOrbic RC400Lプライバシーラボ</title><link>https://ja.simeononsecurity.com/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><category>
+"無線セキュリティ"
+, "プライバシー"
+, "ネットワーク診断"</category><guid>https://ja.simeononsecurity.com/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+Orbic RC400Lのプライバシーラボを構成し、Rayhunter、DagShell、RayScoutのローカルダッシュボードをテストします。</description><enclosure url="https://ja.simeononsecurity.com/img/cover/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab.webp" length="46566" type="image/webp"/></item><item><title>今日RSAが破られたら何が起きるのか</title><link>https://ja.simeononsecurity.com/articles/what-if-rsa-were-broken-today/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><category>
+"暗号技術"
+, "インシデント対応"</category><guid>https://ja.simeononsecurity.com/articles/what-if-rsa-were-broken-today/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+RSAが実用的に破られた場合に何が漏えいするか、どのTLSセッションが機密性を保つか、証明書・トークン・署名システムをどう復旧するかを解説します。</description><enclosure url="https://ja.simeononsecurity.com/img/cover/what-if-rsa-were-broken-today.webp" length="55404" type="image/webp"/></item><item><title>耐量子暗号とRSA:移行すべきものと導入を妨げる要因</title><link>https://ja.simeononsecurity.com/articles/post-quantum-cryptography-rsa-migration/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><category>
+"暗号技術"
+, "サイバーセキュリティ"</category><guid>https://ja.simeononsecurity.com/articles/post-quantum-cryptography-rsa-migration/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+RSAとAESの量子リスクを比較し、RSA-2048への攻撃に関する推定を確認して、TLS、ベンダーサポート、FIPS 140-3を考慮した耐量子移行を計画します。</description><enclosure url="https://ja.simeononsecurity.com/img/cover/post-quantum-cryptography-rsa-migration.webp" length="107862" type="image/webp"/></item><item><title>認証済みUSBアクセスでOrbic RC400LにRayScoutをインストールする</title><link>https://ja.simeononsecurity.com/articles/install-rayscout-orbic-rc400l/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><category>
+"無線セキュリティ"
+, "プライバシー"
+, "ネットワーク診断"</category><guid>https://ja.simeononsecurity.com/articles/install-rayscout-orbic-rc400l/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+RayScoutのデモを実行するか、USB経由の管理者アクセスが認証されたOrbic RC400Lにハブをインストールします。</description><enclosure url="https://ja.simeononsecurity.com/img/cover/install-rayscout-orbic-rc400l.webp" length="34404" type="image/webp"/></item><item><title>ローカルAI向けNVIDIA RTX PRO Blackwellベンチマーク：16～96 GB</title><link>https://ja.simeononsecurity.com/articles/rtx-pro-blackwell-local-ai-benchmarks/</link><pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate><category>
+"AIハードウェア"
+, "ローカルAI"</category><guid>https://ja.simeononsecurity.com/articles/rtx-pro-blackwell-local-ai-benchmarks/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+RTX PRO Blackwell GPU 5製品を、ローカルチャット、動画生成、コーディングエージェントの同時実行で比較します。VRAMが24、32、48、96 GBになると、どのタスクで差が出るかを確認します。</description><enclosure url="https://ja.simeononsecurity.com/img/cover/rtx-pro-blackwell-local-ai-benchmarks.webp" length="80044" type="image/webp"/></item><item><title>LinuxでNVIDIA GPUとSuprnovaを使ってNEBをマイニングする方法</title><link>https://ja.simeononsecurity.com/articles/how-to-mine-neb/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><category>
+"GPUマイニング"
+, "Linux"</category><guid>https://ja.simeononsecurity.com/articles/how-to-mine-neb/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+NEBウォレットを用意し、Suprminerを検証して、NVIDIA GPUをTLS経由でSuprnovaに接続します。最初のシェアが承認されてから報酬が支払われるまでの流れを確認します。</description><enclosure url="https://ja.simeononsecurity.com/img/cover/neb-gpu-pool-payout.webp" length="86754" type="image/webp"/></item><item><title>NEBの学習証明は科学研究に役立つ成果を生むか？</title><link>https://ja.simeononsecurity.com/articles/neb-blockchain-proof-of-training/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><category>
+"ブロックチェーン"
+, "機械学習"
+, "天文学"</category><guid>https://ja.simeononsecurity.com/articles/neb-blockchain-proof-of-training/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+NEBのブロックチェーンを、KeplerとTESSのモデル、暗い恒星の対照試験で明らかになった失敗、継続的な科学利用に必要な証拠から評価する。</description><enclosure url="https://ja.simeononsecurity.com/img/cover/neb-tess-eclipse-control.webp" length="63354" type="image/webp"/></item><item><title>RTX 3070 3枚で比較するNEBとPearlのマイニング収益性</title><link>https://ja.simeononsecurity.com/articles/neb-vs-pearl-rtx-3070-mining-profitability/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><category>
+"GPUマイニング"
+, "暗号資産"</category><guid>https://ja.simeononsecurity.com/articles/neb-vs-pearl-rtx-3070-mining-profitability/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+電気料金を$0.115/kWhとして、NEBのプール計上報酬と、同じGPUでのPearlの推計収益を比較します。NEBの損益分岐価格と、PearlのFP8移行案がRTX 30および40シリーズに与える影響を解説します。</description><enclosure url="https://ja.simeononsecurity.com/img/cover/neb-pearl-3070-daily-margin.webp" length="94516" type="image/webp"/></item><item><title>プライベートなAI環境に活用するなら、どの古いノートPC・デスクトップPC・スマホが向いている？</title><link>https://ja.simeononsecurity.com/articles/private-ai-server-old-laptops-phones/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><category>
+"ローカルAI"
+, "ホームラボ"</category><guid>https://ja.simeononsecurity.com/articles/private-ai-server-old-laptops-phones/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+llama.cpp RPCで1つのモデルを2台のコンピューターに分けて載せ、Ollamaで選べる構成と比較し、余っている機材でプロンプトの処理速度、メモリの余裕、消費電力を測ります。</description><enclosure url="https://ja.simeononsecurity.com/img/cover/private-ai-spare-device-roles.webp" length="90258" type="image/webp"/></item><item><title>古いAndroidスマホ2台で1つの言語モデルを動かす方法</title><link>https://ja.simeononsecurity.com/articles/run-one-llm-on-two-android-phones/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><category>
+"ローカルAI"
+, "ホームラボ"</category><guid>https://ja.simeononsecurity.com/articles/run-one-llm-on-two-android-phones/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+PrivateLM で Android スマートフォン 2 台を接続し、端末で測定した処理帯域とギガビット回線の想定速度から、llama.cpp RPC のロード時間と 1 秒あたりの出力トークン数を見積もります。</description><enclosure url="https://ja.simeononsecurity.com/img/cover/two-android-phones-one-model.webp" length="86564" type="image/webp"/></item><item><title>Home Assistant Core 2026.11 から 2026.10.4 へのロールバック後に HTTP ストレージバージョン 3 を修復する</title><link>https://ja.simeononsecurity.com/articles/home-assistant-yellow-core-rollback-http-recovery/</link><pubDate>Sun, 15 Nov 2026 00:00:00 +0000</pubDate><category>
+"ホームオートメーション"
+, "トラブルシューティング"</category><guid>https://ja.simeononsecurity.com/articles/home-assistant-yellow-core-rollback-http-recovery/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+Yellow で Home Assistant Core 2026.11 が 2026.10.4 に戻った後に発生する HTTP ストレージバージョン 3 のエラーを修復します。安全策を組み込んだコマンドと検証済みの出力を示します。</description><enclosure url="https://ja.simeononsecurity.com/img/cover/home-assistant-yellow-core-rollback-http-recovery.webp" length="106198" type="image/webp"/></item><item><title>無検閲のローカルAIモデルを選ぶ方法</title><link>https://ja.simeononsecurity.com/articles/choosing-uncensored-local-llm-models/</link><pubDate>Sun, 15 Nov 2026 00:00:00 +0000</pubDate><category>
+"ローカルAI"
+, "セルフホスト型AI"
+, "AI安全性"
+, "GPU機器"</category><guid>https://ja.simeononsecurity.com/articles/choosing-uncensored-local-llm-models/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+回答の完了率、維持された能力、コンテキストの使用量、量子化、必要なVRAMを基準にローカルモデルの派生版を比較します。</description><enclosure url="https://ja.simeononsecurity.com/img/cover/local-ai-2026-qwen3-8-bonsai-2-27b-models.webp" length="269104" type="image/webp"/></item><item><title>Octominer X12 Ultraの電源互換性：ChiconyとLiteOnの実機テスト</title><link>https://ja.simeononsecurity.com/articles/octominer-x12-ultra-psu-compatibility/</link><pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate><category>
+"マイニング機器"
+, "コンピューター機器"</category><guid>https://ja.simeononsecurity.com/articles/octominer-x12-ultra-psu-compatibility/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+5基のファンと3台の電源を備えたOctominer X12 Ultraでテストしたところ、Chicony電源は起動し、テストしたLiteOn電源は橙色を示して起動しませんでした。</description><enclosure url="https://ja.simeononsecurity.com/img/cover/octominer-x12-ultra-psu-compatibility.webp" length="34962" type="image/webp"/></item><item><title>Proxmox VE 9: 仮想ディスクの使用量を抑え、空き領域を回収する</title><link>https://ja.simeononsecurity.com/articles/proxmox-ve-9-virtual-disk-space-reclamation/</link><pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate><category>
+"仮想化"
+, "Linux 管理"
+, "Proxmox VE プラットフォーム"
+, "ストレージ"
+, "家庭用ラボ"</category><guid>https://ja.simeononsecurity.com/articles/proxmox-ve-9-virtual-disk-space-reclamation/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+Proxmox VE 9 の VM と LXC のストレージ使用量を減らします。ディスク形式とストレージバックエンドを比較し、discard を有効にして、Windows と Linux のゲストで trim を実行し、領域回収前にスナップショットを確認します。</description><enclosure url="https://ja.simeononsecurity.com/img/cover/proxmox-ve-9-virtual-disk-space-reclamation.webp" length="112618" type="image/webp"/></item><item><title>Tailscale Aperture：2026年にAIクライアントの推論とMCPを設定する</title><link>https://ja.simeononsecurity.com/articles/tailscale-aperture-client-setup-guide/</link><pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate><category>
+"人工知能"
+, "開発者ツール"
+, "ネットワーク"</category><guid>https://ja.simeononsecurity.com/articles/tailscale-aperture-client-setup-guide/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+モデルリクエストとMCPツールをTailscale Aperture経由でルーティングします。別のデバイスやゲートウェイでCodex、Claude Code、Claude Desktop、OpenCode、Hermesを設定します。</description><enclosure url="https://ja.simeononsecurity.com/img/cover/tailscale-aperture-agent-setup.webp" length="96514" type="image/webp"/></item><item><title>セルフホスト Hindsight: エージェントのローカルメモリとプライベートなモデルルーティング</title><link>https://ja.simeononsecurity.com/articles/self-hosted-hindsight/</link><pubDate>Sun, 08 Nov 2026 00:00:00 +0000</pubDate><category>
+"ローカル AI"
+, "セルフホスト AI"
+, "AI エージェント"
+, "AI インフラ"
+, "プライバシー"</category><guid>https://ja.simeononsecurity.com/articles/self-hosted-hindsight/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+セルフホスト Hindsight、観測したローカル Qwen 経路、確認した経路でホスト型モデルの契約なしに行うリクエスト単位の GPU 処理を紹介する事例です。</description><enclosure url="https://ja.simeononsecurity.com/img/cover/self-hosted-hindsight-local-model-routing.webp" length="105610" type="image/webp"/></item><item><title>Chrome 156 セキュリティ更新: 10月の修正を確認する</title><link>https://ja.simeononsecurity.com/articles/chrome-156-patch-verification-guide/</link><pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate><category>
+"ブラウザー"
+, "セキュリティ"
+, "パッチ管理"</category><guid>https://ja.simeononsecurity.com/articles/chrome-156-patch-verification-guide/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+Windows、macOS、Linux、Android で10月27日の Chrome 156 セキュリティリリースを確認します。インストール済みのビルドを比較し、保留中の再起動を完了して、管理対象端末を個別に確認します。</description><enclosure url="https://ja.simeononsecurity.com/img/cover/cybersecurity-padlock-shield.webp" length="124498" type="image/webp"/></item><item><title>Open WebUI v0.12.4：アップグレードとアクセス制御チェックリスト 2026</title><link>https://ja.simeononsecurity.com/articles/open-webui-v0-12-4-upgrade-access-control-checklist/</link><pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate><category>
+"セルフホスト AI"
+, "サイバーセキュリティ"
+, "システム管理"</category><guid>https://ja.simeononsecurity.com/articles/open-webui-v0-12-4-upgrade-access-control-checklist/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+Open WebUI をバックアップして v0.12.4 にアップグレードし、チャット共有、エクスポート権限、リソースへの許可、アカウント、ネットワークアクセスをテストします。</description></item><item><title>Thunderbird 153.6: WindowsでのNTLM認証情報漏えいと更新方法 (2026)</title><link>https://ja.simeononsecurity.com/articles/thunderbird-153-6-windows-credential-exposure/</link><pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate><category>
+"サイバーセキュリティ"
+, "メールセキュリティ"
+, "Windowsセキュリティ"</category><guid>https://ja.simeononsecurity.com/articles/thunderbird-153-6-windows-credential-exposure/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+細工されたメールを表示すると、2つの重大なThunderbirdの脆弱性によりWindowsのNTLM認証データが漏えいするおそれがあります。2つの仕組み、バージョンの確認方法、更新中に送信SMBを制限する方法を説明します。</description></item><item><title>Pi-holeからローカルAIまで、10段階でホームラボを構築する</title><link>https://ja.simeononsecurity.com/articles/build-home-lab-10-levels/</link><pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate><category>
+"ホームラボ"
+, "セルフホスティング"
+, "ローカルAI"
+, "ホームネットワーク"</category><guid>https://ja.simeononsecurity.com/articles/build-home-lab-10-levels/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+ネットワーク全体のDNSフィルタリングからローカルAIまで、10段階でホームラボを構築します。各段階のハードウェア、費用、スキル、トレードオフを説明します。</description><enclosure url="https://ja.simeononsecurity.com/img/cover/build-home-lab-10-levels.webp" length="100630" type="image/webp"/></item><item><title>Hermes向けローカルモデル検証：選びたいGPUとモデルの組み合わせ</title><link>https://ja.simeononsecurity.com/articles/hermes-local-model-gpu-qualification-2026/</link><pubDate>Sat, 24 Oct 2026 00:00:00 +0000</pubDate><category>
+"人工知能"
+, "ローカルAI"
+, "ハードウェア"</category><guid>https://ja.simeononsecurity.com/articles/hermes-local-model-gpu-qualification-2026/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+RTX 5060 Ti、RTX 2000E Ada、RTX 3060 Ti、RTX 3070での長いコンテキスト、ツール、ストリーミング、画像認識の検証に基づくHermes向けモデルの推奨です。</description><enclosure url="https://ja.simeononsecurity.com/img/cover/hermes-local-model-gpu-benchmarks.webp" length="95440" type="image/webp"/></item><item><title>ハイブリッドAIエージェントフリートの内部：Hermes、LiteLLM、Tailscale</title><link>https://ja.simeononsecurity.com/articles/hybrid-agentic-ai-fleet-tailscale-litellm-hermes/</link><pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate><category>
+"ローカルAI"
+, "セルフホストAI"
+, "AIエージェント"
+, "AIインフラ"
+, "GPUマイニング"</category><guid>https://ja.simeononsecurity.com/articles/hybrid-agentic-ai-fleet-tailscale-litellm-hermes/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+Hermes、LiteLLM、Tailscale Aperture、Pearlマイニングを使った、検証済みのオンデマンド型ローカルAIフリートとT0〜T4の制御プレーンを紹介します。</description><enclosure url="https://ja.simeononsecurity.com/img/cover/hybrid-agentic-ai-fleet-tailscale-litellm-hermes.webp" length="213706" type="image/webp"/></item><item><title>レッスン1: セキュリティと自動化のためのHermes Agent: プロファイル、スキル、ボットの解説</title><link>https://ja.simeononsecurity.com/hermes-local-ai-broker-course/01-hermes-agent-overview/</link><pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate><category>
+"人工知能"
+, "自動化"
+, "セルフホスト"
+, "AIセキュリティ"</category><guid>https://ja.simeononsecurity.com/hermes-local-ai-broker-course/01-hermes-agent-overview/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+プロファイル、スキル、メモリ、ボット、ゲートウェイ、カンバンボードといったHermes Agentの各部分を理解し、永続型モデルがプロジェクト単位のCLIコーディングエージェントより優れる場面を学びます。</description><enclosure url="https://ja.simeononsecurity.com/img/cover/hermes-agent-overview-security-automation.webp" length="151304" type="image/webp"/></item></channel></rss>
