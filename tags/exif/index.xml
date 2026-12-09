@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>EXIF on simeononsecurity</title><image><url>https://zh.simeononsecurity.com/img/banner.webp</url><title>EXIF on simeononsecurity</title><link>https://zh.simeononsecurity.com/tags/exif/</link></image><link>https://zh.simeononsecurity.com/tags/exif/</link><description>Recent content in EXIF on simeononsecurity</description><generator>1337 H4X0R RSS GENERATOR</generator><language>zh</language><lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://zh.simeononsecurity.com/tags/exif/index.xml" rel="self" type="application/rss+xml"/><item><title>EXIF 查看器 - SimeonOnSecurity</title><link>https://zh.simeononsecurity.com/exif-viewer/</link><pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate><category>
+"图像分析"
+, "EXIF 查看器"
+, "元数据提取"
+, "相机信息"
+, "图像属性"
+, "EXIF 数据"
+, "图像元数据"
+, "摄影工具"
+, "在线工具"</category><guid>https://zh.simeononsecurity.com/exif-viewer/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+用于查看图像 EXIF 信息的在线工具。提取相机型号、曝光设置和 GPS 坐标等元数据。</description></item></channel></rss>

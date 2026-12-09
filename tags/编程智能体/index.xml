@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>编程智能体 on simeononsecurity</title><image><url>https://zh.simeononsecurity.com/img/banner.webp</url><title>编程智能体 on simeononsecurity</title><link>https://zh.simeononsecurity.com/tags/%E7%BC%96%E7%A8%8B%E6%99%BA%E8%83%BD%E4%BD%93/</link></image><link>https://zh.simeononsecurity.com/tags/%E7%BC%96%E7%A8%8B%E6%99%BA%E8%83%BD%E4%BD%93/</link><description>Recent content in 编程智能体 on simeononsecurity</description><generator>1337 H4X0R RSS GENERATOR</generator><language>zh</language><lastBuildDate>Sun, 29 Nov 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://zh.simeononsecurity.com/tags/%E7%BC%96%E7%A8%8B%E6%99%BA%E8%83%BD%E4%BD%93/index.xml" rel="self" type="application/rss+xml"/><item><title>NVIDIA RTX PRO Blackwell 本地 AI 基准测试：16 至 96 GB</title><link>https://zh.simeononsecurity.com/articles/rtx-pro-blackwell-local-ai-benchmarks/</link><pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate><category>
+"AI 硬件"
+, "本地 AI"</category><guid>https://zh.simeononsecurity.com/articles/rtx-pro-blackwell-local-ai-benchmarks/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+比较 5 款 RTX PRO Blackwell GPU 在本地聊天、视频生成和编程智能体并发任务中的表现，了解 24、32、48 和 96 GB 显存分别在哪些场景下影响结果。</description><enclosure url="https://zh.simeononsecurity.com/img/cover/rtx-pro-blackwell-local-ai-benchmarks.webp" length="80044" type="image/webp"/></item><item><title>OpenCode CLI 对比 Desktop：2026 工作流比较</title><link>https://zh.simeononsecurity.com/articles/opencode-cli-vs-desktop/</link><pubDate>Tue, 06 Oct 2026 00:00:00 +0000</pubDate><category>
+"开发者工具"
+, "人工智能"
+, "软件开发"</category><guid>https://zh.simeononsecurity.com/articles/opencode-cli-vs-desktop/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+从服务器架构、提供商配置、脚本、会话状态和故障排除方面比较 OpenCode 的终端客户端与桌面客户端。</description><enclosure url="https://zh.simeononsecurity.com/img/cover/opencode-cli-vs-desktop.webp" length="101554" type="image/webp"/></item><item><title>本地 AI 与 ChatGPT：我们究竟有多接近？</title><link>https://zh.simeononsecurity.com/articles/local-ai-vs-chatgpt-how-close-are-we/</link><pubDate>Tue, 06 Oct 2026 00:00:00 +0000</pubDate><category>
+"本地 AI"
+, "人工智能"
+, "AI 硬件"
+, "开发者工具"</category><guid>https://zh.simeononsecurity.com/articles/local-ai-vs-chatgpt-how-close-are-we/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+通过基准分数、内存需求、服务速度、隐私权衡和智能体验证结果，对比本地 AI 与 ChatGPT 和 Claude。</description><enclosure url="https://zh.simeononsecurity.com/img/cover/local-ai-vs-chatgpt-comparison-illustration.webp" length="83276" type="image/webp"/></item><item><title>GitHub AI 智能体工作流：AGENTS.md、清单与 Actions</title><link>https://zh.simeononsecurity.com/articles/ai-collaboration-github-agents-actions/</link><pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate><category>
+"人工智能"
+, "团队协作"
+, "软件工程"</category><guid>https://zh.simeononsecurity.com/articles/ai-collaboration-github-agents-actions/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+记录上下文清单，加载智能体策略，并通过基于可信基线的 GitHub Actions 检查验证保留期限提案。</description><enclosure url="https://zh.simeononsecurity.com/img/cover/A_group_of_diverse_professionals_collaborating_on_a_cyberse.webp" length="222390" type="image/webp"/></item></channel></rss>

@@ -1,0 +1,5452 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>simeononsecurity</title><link>https://zh.simeononsecurity.com/</link><description>Recent content on simeononsecurity</description><generator>1337 H4X0R Generator</generator><language>zh</language><lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://zh.simeononsecurity.com/fulltext.xml" rel="self" type="application/rss"/><item><title>Orbic RC400L 上的 RayScout：Wi-Fi 与蜂窝网络监测</title><link>https://zh.simeononsecurity.com/articles/rayscout-orbic-rc400l-rf-monitoring/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://zh.simeononsecurity.com/articles/rayscout-orbic-rc400l-rf-monitoring/</guid><description>了解 RayScout 如何将 Orbic RC400L 的 Wi-Fi 和蜂窝观测与 EFF Rayhunter 警报结合起来。</description><content:encoded><![CDATA[
+        
+            <img src="https://zh.simeononsecurity.com/img/cover/rayscout-orbic-rc400l-rf-monitoring.webp">
+            
+        
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/rayscout-orbic-rc400l-rf-monitoring/">Read the full article at https://zh.simeononsecurity.com/</a>
+
+        <p>RayScout 将 Orbic RC400L 变成本地仪表板，用于查看 Wi-Fi 和蜂窝网络观测结果。AnubisDarkwatch 的独立 Go 项目与 EFF Rayhunter 并行运行，并提取选定的 Rayhunter 警报。它的主要价值在于提供背景信息。你可以在同一处查看附近的无线环境和 Rayhunter 发现，然后打开 Rayhunter 检查底层蜂窝记录。
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="RayScout 项目">
+    <meta itemprop="url" content="https://github.com/anubisdarkwatch/RayScout">
+    <a href="https://github.com/anubisdarkwatch/RayScout"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >RayScout 项目</a>
+</span>
+</p>
+<p>如果你只研究蜂窝监控，请先使用 Rayhunter。只有在 Wi-Fi 观测、带位置的导出或可选 Bluetooth 传感器有助于回答具体问题时，再添加 RayScout。本文介绍于 2026 年 12 月 2 日发布的 RayScout 1.0.1。以下功能来自对应标签的源代码和项目文档。
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="RayScout 1.0.1">
+    <meta itemprop="url" content="https://github.com/anubisdarkwatch/RayScout/releases/tag/v1.0.1">
+    <a href="https://github.com/anubisdarkwatch/RayScout/releases/tag/v1.0.1"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >RayScout 1.0.1</a>
+</span>
+</p>
+<h2 id="rayscout-能观察什么">
+  <a href="#rayscout-%e8%83%bd%e8%a7%82%e5%af%9f%e4%bb%80%e4%b9%88" title="RayScout 能观察什么">RayScout 能观察什么</a>
+  <a href="#rayscout-%e8%83%bd%e8%a7%82%
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/rayscout-orbic-rc400l-rf-monitoring/">Read More at https://zh.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>雇主能在 Microsoft 365 中看到什么：Teams、文件和 Copilot</title><link>https://zh.simeononsecurity.com/articles/microsoft-365-employee-monitoring/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://zh.simeononsecurity.com/articles/microsoft-365-employee-monitoring/</guid><description>了解谁能查看 Microsoft 365 中的 Teams 出席情况、工作文件、已删除聊天和 Copilot 提示，以及受管理设备会带来哪些变化。</description><content:encoded><![CDATA[
+        
+            <img src="https://zh.simeononsecurity.com/img/cover/microsoft-365-employee-monitoring.webp">
+            
+        
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/microsoft-365-employee-monitoring/">Read the full article at https://zh.simeononsecurity.com/</a>
+
+        <p>雇主有多种方式查看<strong>你在 Microsoft 365 工作帐户中的活动和内容</strong>。Teams 会议组织者可能会看到你何时加入。拥有指定报告角色的人可能会看到你的消息数量，而具备相应权限的合规调查人员可能会检索按保留策略保存的消息。每种视图的用途都不同，具体取决于<strong>谁有访问权限、哪些设置适用，以及哪些数据仍然存在</strong>。
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Microsoft 365 使用情况报告">
+    <meta itemprop="url" content="https://learn.microsoft.com/en-us/microsoft-365/admin/activity-reports/activity-reports">
+    <a href="https://learn.microsoft.com/en-us/microsoft-365/admin/activity-reports/activity-reports"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >Microsoft 365 使用情况报告</a>
+</span>
+ · 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Teams 出席报告策略">
+    <meta itemprop="url" content="https://learn.microsoft.com/en-us/microsoftteams/teams-analytics-and-reports/meeting-attendance-report">
+    <a href="https://learn.microsoft.com/en-us/microsoftteams/teams-analytics-and-reports/meeting-attendance-report"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >Teams 出席报告策略</a>
+</span>
+ · 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/microsoft-365-employee-monitoring/">Read More at https://zh.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>后量子密码学与 RSA：需要迁移什么，哪些因素仍会阻碍部署</title><link>https://zh.simeononsecurity.com/articles/post-quantum-cryptography-rsa-migration/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://zh.simeononsecurity.com/articles/post-quantum-cryptography-rsa-migration/</guid><description>比较 RSA 和 AES 面临的量子风险，了解 RSA-2048 攻击估算，并围绕 TLS、供应商支持和 FIPS 140-3 规划后量子迁移。</description><content:encoded><![CDATA[
+        
+            <img src="https://zh.simeononsecurity.com/img/cover/post-quantum-cryptography-rsa-migration.webp">
+            
+        
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/post-quantum-cryptography-rsa-migration/">Read the full article at https://zh.simeononsecurity.com/</a>
+
+        <p><strong>后量子密码学（PQC）</strong> 会替换那些数学基础可能被足够强大的量子计算机破解的公钥算法。安全性提升来自困难问题的改变。RSA依赖于分解大整数的难度。<strong>ML-KEM</strong>是 NIST 的后量子密钥建立标准，它依赖一种格问题，在标准参数下目前没有已知的实用攻击。AES 等现代对称加密承担不同的任务，仍会保留在设计中。
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="NIST 后量子密码学概述">
+    <meta itemprop="url" content="https://www.nist.gov/cybersecurity/what-post-quantum-cryptography">
+    <a href="https://www.nist.gov/cybersecurity/what-post-quantum-cryptography"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >NIST 后量子密码学概述</a>
+</span>
+ · 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="NIST 迁移路线图">
+    <meta itemprop="url" content="https://csrc.nist.gov/pubs/ir/8547/final">
+    <a href="https://csrc.nist.gov/pubs/ir/8547/final"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >NIST 迁移路线图</a>
+</span>
+</p>
+<p><strong>RSA-2048 在理论上易受攻击。截至 2026 年 12 月 3 日，尚无公开验证的案例能破解正确生成的 RSA-2048 模数</strong>。量子算法已经存在。公开硬件演示距离完整攻击所需的纠错计算仍相差甚远。AI 辅助研究降低了部分工作量估算。即使合适的硬件尚未出现，这些进展也值得关注。
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/post-quantum-cryptography-rsa-migration/">Read More at https://zh.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>如果 RSA 今天被攻破，会发生什么？</title><link>https://zh.simeononsecurity.com/articles/what-if-rsa-were-broken-today/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://zh.simeononsecurity.com/articles/what-if-rsa-were-broken-today/</guid><description>了解实际攻破 RSA 可能暴露什么、哪些 TLS 会话仍能保密，以及如何恢复证书、令牌和签名系统。</description><content:encoded><![CDATA[
+        
+            <img src="https://zh.simeononsecurity.com/img/cover/what-if-rsa-were-broken-today.webp">
+            
+        
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/what-if-rsa-were-broken-today/">Read the full article at https://zh.simeononsecurity.com/</a>
+
+        <p>如果有人证明了一种可靠且成本可承受的方法，能够从普通公钥中恢复 RSA 私钥，就有两件事需要立即关注。<strong>通过 RSA 密钥传输保护并记录下来的数据可能变得可读。依赖 RSA 签名的系统可能会接受伪造的身份、令牌或更新。</strong> 之前使用临时 Diffie-Hellman 的 TLS 会话不会因单独恢复 RSA 密钥而失去机密性，前提是密钥交换仍然安全，且会话秘密没有泄露。
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="RFC 10015，旧版 TLS 密钥传输">
+    <meta itemprop="url" content="https://www.rfc-editor.org/rfc/rfc10015.html">
+    <a href="https://www.rfc-editor.org/rfc/rfc10015.html"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >RFC 10015，旧版 TLS 密钥传输</a>
+</span>
+ · 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="RFC 9846，TLS 1.3">
+    <meta itemprop="url" content="https://www.rfc-editor.org/rfc/rfc9846.html">
+    <a href="https://www.rfc-editor.org/rfc/rfc9846.html"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >RFC 9846，TLS 1.3</a>
+</span>
+</p>
+<p>这是一个假设的事件。德国 BSI 在 2026 年 12 月 3 日的评估中，根据当时掌握的信息，没有发现对正常部署的密码技术构成立即且普遍威胁的情况。以下响应假设已经有独立验证的方法，能够以受影响系统在意的成本恢复 RSA 私钥。若要了解量子计算机如何达到这一步，请阅读
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/what-if-rsa-were-broken-today/">Read More at https://zh.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>使用 Rayhunter、DagShell 和 RayScout 构建 Orbic RC400L 隐私实验室</title><link>https://zh.simeononsecurity.com/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://zh.simeononsecurity.com/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/</guid><description>配置 Orbic RC400L 隐私实验室，并测试 Rayhunter、DagShell 和 RayScout 的本地仪表板。</description><content:encoded><![CDATA[
+        
+            <img src="https://zh.simeononsecurity.com/img/cover/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab.webp">
+            
+        
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/">Read the full article at https://zh.simeononsecurity.com/</a>
+
+        <p>Orbic RC400L 在一台口袋大小的 LTE 热点中整合了三种用途。<strong>EFF Rayhunter</strong> 标记异常的蜂窝信令。<strong>DagShell</strong> 显示热点的接口、路由和连接状态。<strong>RayScout</strong> 补充 Wi-Fi 和服务小区观测，并汇总 Rayhunter 警报。在私人渗透测试台上，这三个视图有助于记录自己的设备，并判断哪个层面产生了发现。</p>
+<p>从预配置设备或现有的授权访问开始。每次检查一项服务，并记录重启后哪些服务仍可用。RayScout 维护者说明了它与 Rayhunter 以及可选 DagShell 的并行运行方式。本文描述的三工具配置已对照项目文档和源代码核查。单台设备上的性能和稳定性仍需硬件测试。
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="RayScout v1.0.1 文档">
+    <meta itemprop="url" content="https://github.com/anubisdarkwatch/RayScout/tree/v1.0.1">
+    <a href="https://github.com/anubisdarkwatch/RayScout/tree/v1.0.1"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >RayScout v1.0.1 文档</a>
+</span>
+</p>
+<h2 id="三种工具和三个本地仪表板">
+  <a href="#%e4%b8%89%e7%a7%8d%e5%b7%a5%e5%85%b7%e5%92%8c%e4%b8%89%e4%b8%aa%e6%9c%ac%e5%9c%b0%e4%bb%aa%e8%a1%a8%e6%9d%bf" title="三种工具和三个本地仪表板">三种工具和三个本地仪表板</a>
+  <a href="#%e4%b8%89%e7%a7%8d%e5%b7%a5%e5%85%b7%e5%92%8c%e4%b8%89%e4%b8%aa%e6%9c%ac%e5%9c%b0%e4%bb%aa%e8%a1%a8%e6%9d%bf" class="h-anchor" aria-hidden="true" title="三种工具和三个本地仪表板">#</a>
+</h2>
+<p>连接 Orbic 自带的专用 Wi-Fi 网络，并输入包含协议和端口的完整地址。以下地址假设热点使用默认网关，各服务使用默认监听端口。</p>
+<table>
+	<thead>
+			<tr>
+					<th>工具</th>
+					<th>仪表板</th>
+					<th>用途</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>EFF Rayhunter</td>
+					<td><code>http://192.168.1.1:8080</code></td>
+					<td>开始或查看蜂窝记录、检查启�
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/">Read More at https://zh.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>通过已授权的 USB 访问在 Orbic RC400L 上安装 RayScout</title><link>https://zh.simeononsecurity.com/articles/install-rayscout-orbic-rc400l/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://zh.simeononsecurity.com/articles/install-rayscout-orbic-rc400l/</guid><description>运行 RayScout 演示，或在已获授权 USB 管理员访问权限的 Orbic RC400L 上安装 hub。</description><content:encoded><![CDATA[
+        
+            <img src="https://zh.simeononsecurity.com/img/cover/install-rayscout-orbic-rc400l.webp">
+            
+        
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/install-rayscout-orbic-rc400l/">Read the full article at https://zh.simeononsecurity.com/</a>
+
+        <p>将项目的 ARMv7 控制中心 复制到 Orbic RC400L 上即可安装 RayScout。请确认<strong>现有 USB 调试会话已拥有管理员访问权限</strong>。在前台启动 hub，并通过 USB 转发打开控制面板。对于原厂 Orbic 或尚无管理员访问权限的设备，请先运行下方的桌面演示。该演示会在相同界面中显示模拟观测数据。</p>
+<p>本指南针对 <strong>v1.0.1</strong> 版本。桌面可执行文件是各自操作系统的安装程序。单独的 <code>rayscout-linux-armv7</code> 文件才是本指南使用的 hub 二进制文件。安装程序和带标签的 README 在菜单选项上有所不同，网络安装程序依赖设备的特权访问路径。下面的直接复制流程使用现有 USB 会话。我们已对照带标签的源代码检查该流程，但尚未在设备上运行验证。
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="RayScout v1.0.1 版本">
+    <meta itemprop="url" content="https://github.com/anubisdarkwatch/RayScout/releases/tag/v1.0.1">
+    <a href="https://github.com/anubisdarkwatch/RayScout/releases/tag/v1.0.1"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >RayScout v1.0.1 版本</a>
+</span>
+</p>
+<h2 id="检查设备并下载文件">
+  <a href="#%e6%a3%80%e6%9f%a5%e8%ae%be%e5%a4%87%e5%b9%b6%e4%b8%8b%e8%bd%bd%e6%96%87%e4%bb%b6" title="检查设备并下载文件">检查设备并下载文件</a>
+  <a href="#%e6%a3%80%e6%9f%a5%e8%ae%be%e5%a4%87%e5%b9%b6%e4%b8%8b%e8%bd%bd%e6%96%87%e4%bb%b6" class="h-anchor" aria-hidden="true" title="检查设备并下载文件">#</a>
+</h2>
+<ol>
+<li>查看设备标签。使用运行正常 EFF Rayhunter 的 <strong>Orbic RC400L</strong>。外观相似的 RC400LX 或其他受 Rayhunter 支持的设备需要单独的兼容性依据。
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/install-rayscout-orbic-rc400l/">Read More at https://zh.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>NVIDIA RTX PRO Blackwell 本地 AI 基准测试：16 至 96 GB</title><link>https://zh.simeononsecurity.com/articles/rtx-pro-blackwell-local-ai-benchmarks/</link><pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate><guid>https://zh.simeononsecurity.com/articles/rtx-pro-blackwell-local-ai-benchmarks/</guid><description>比较 5 款 RTX PRO Blackwell GPU 在本地聊天、视频生成和编程智能体并发任务中的表现，了解 24、32、48 和 96 GB 显存分别在哪些场景下影响结果。</description><content:encoded><![CDATA[
+        
+            <img src="https://zh.simeononsecurity.com/img/cover/rtx-pro-blackwell-local-ai-benchmarks.webp">
+            
+        
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/rtx-pro-blackwell-local-ai-benchmarks/">Read the full article at https://zh.simeononsecurity.com/</a>
+
+        <p>如果工作站用于本地聊天和视频生成，我会选到 <strong>32 GB RTX PRO 4500</strong> 为止。24 GB 显卡已能运行 270 亿参数的 4 位精度模型。32 GB 显卡装得下该模型的 8 位版本，还完成了全部 9 项视频任务。升到 48 GB 后，8 个测试模型中能装下的模型没有增加，但同时完成任务的编程智能体从 <strong>9 个增至 16 个</strong>。
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Alex Ziskind 的基准测试">
+    <meta itemprop="url" content="#references">
+    <a href="#references"
+    
+        rel="follow me"
+    >Alex Ziskind 的基准测试</a>
+</span>
+</p>
+<p>选卡取决于哪些内容需要同时放进显存。单人使用时，按你要运行的模型或要求最高的渲染任务选容量。搭建共享服务器时，除了模型权重，还要给会话预留显存。同一个模型服务实例让所有用户共享一份权重，但每个活跃会话仍需占用显存来存储自己的提示词和回复。</p>
+<h2 id="编程智能体需要多少显存">
+  <a href="#%e7%bc%96%e7%a8%8b%e6%99%ba%e8%83%bd%e4%bd%93%e9%9c%80%e8%a6%81%e5%a4%9a%e5%b0%91%e6%98%be%e5%ad%98" title="编程智能体需要多少显存？">编程智能体需要多少显存？</a>
+  <a href="#%e7%bc%96%e7%a8%8b%e6%99%ba%e8%83%bd%e4%bd%93%e9%9c%80%e8%a6%81%e5%a4%9a%e5%b0%91%e6%98%be%e5%ad%98" class="h-anchor" aria-hidden="true" title="编程智能体需要多少显存？">#</a>
+</h2>
+<p>编程智能体会读取文件、调用工具，并在后续轮次中使用这些结果。每个打开的会话都在显存中保留对话状态。<strong>Agent Headroom</strong> 智能体并发容量测试在 5 款显卡上使用同一个 9B 模型，回放一段录制好的编程会话，其中包括工具调用。每个智能体最多可使用 64,000 个词元的上下文。只有完成所有轮次的智能体才计入结果。
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+ 
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/rtx-pro-blackwell-local-ai-benchmarks/">Read More at https://zh.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>NEB 的训练证明能产出有用的科研成果吗？</title><link>https://zh.simeononsecurity.com/articles/neb-blockchain-proof-of-training/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://zh.simeononsecurity.com/articles/neb-blockchain-proof-of-training/</guid><description>结合 NEB 的 Kepler 和 TESS 模型、模型未通过的低亮度恒星对照检验，以及科研长期采用所需的证据，评估 NEB 区块链。</description><content:encoded><![CDATA[
+        
+            <img src="https://zh.simeononsecurity.com/img/cover/neb-tess-eclipse-control.webp">
+            
+        
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/neb-blockchain-proof-of-training/">Read the full article at https://zh.simeononsecurity.com/</a>
+
+        <p>Neural Engine Byte（NEB）产出 <strong>可供独立检验的模型</strong>。项目已公布的测试中，最有说服力的一项也揭示了模型的局限。在留出用于评估的望远镜观测信号中，NEB 的凌日系外行星巡天卫星（TESS）模型识别出了 250 个食信号中的 223 个。在一组亮度较低的恒星样本中，同一模型在噪声对照里标记出的食信号比在真实观测数据中还多。对天文学家而言，这些结果足以让人试用这个免费模型。对正在衡量多年电费支出的矿工而言，模型产出是否有需求仍有待证实。
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="项目的 TESS 实验与对照">
+    <meta itemprop="url" content="https://github.com/SilasEigen/neb/blob/v1.0.11/science/tess-faint/README.md">
+    <a href="https://github.com/SilasEigen/neb/blob/v1.0.11/science/tess-faint/README.md"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >项目的 TESS 实验与对照</a>
+</span>
+</p>
+<h2 id="neb-的训练证明在出块后留下什么">
+  <a href="#neb-%e7%9a%84%e8%ae%ad%e7%bb%83%e8%af%81%e6%98%8e%e5%9c%a8%e5%87%ba%e5%9d%97%e5%90%8e%e7%95%99%e4%b8%8b%e4%bb%80%e4%b9%88" title="NEB 的训练证明在出块后留下什么">NEB 的训练证明在出块后留下什么</a>
+  <a href="#neb-%e7%9a%84%e8%ae%ad%e7%bb%83%e8%af%81%e6%98%8e%e5%9c%a8%e5%87%ba%e5%9d%97%e5%90%8e%e7%95%99%e4%b8%8b%e4%bb%80%e4%b9%88" class="h-anchor" aria-hidden="true" title="NEB 的训练证明在出块后留下什么">#</a>
+</h2>
+<p><strong>训练证明</strong> 将挖矿奖励资格与在训练数据上执行的一项计算绑定。NEB 采用整数运算，让其他节点能够精确复现结果。名为 BLAKE3 的哈希函数把计算结果和尝试密钥转换为一个抽签数值。达到较宽松的网络阈值，就能获得一个合格份额。达到更严格的出块阈值，矿工就能提议一个区块。
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+ 
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/neb-blockchain-proof-of-training/">Read More at https://zh.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>哪些旧笔记本、台式机和手机值得用来运行私有 AI？</title><link>https://zh.simeononsecurity.com/articles/private-ai-server-old-laptops-phones/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://zh.simeononsecurity.com/articles/private-ai-server-old-laptops-phones/</guid><description>用 llama.cpp RPC 让两台电脑共同容纳一个模型，对比 Ollama 的不同方案，并在闲置硬件上测量提示词处理速度、内存余量和功耗。</description><content:encoded><![CDATA[
+        
+            <img src="https://zh.simeononsecurity.com/img/cover/private-ai-spare-device-roles.webp">
+            
+        
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/private-ai-server-old-laptops-phones/">Read the full article at https://zh.simeononsecurity.com/</a>
+
+        <p><strong>两台电脑共跑一个模型？</strong> 在存放模型文件的机器上运行 <code>llama-server</code>，在另一台机器上运行 llama.cpp RPC 工作节点。工作节点存放模型的一部分，并用自己的硬件参与计算。使用原版 Ollama 时，第二台服务器提供的是另一个接收完整请求的去处。选择方案前，先弄清缺的是容纳单个模型的空间、处理长提示词的时间，还是同时为第二位用户服务的能力。</p>
+<p><strong>从你手头最快的电脑开始。</strong> 用本地模型处理一条实际会用到的提示词，再判断第二台设备要解决什么问题。如果备用笔记本能在台式机处理聊天时完成转录任务，额外耗电就有了回报。如果两台机器各自的可用内存都不够，而拆分模型后响应速度仍能满足任务要求，就值得让两台机器合跑一个模型。旧手机往往适合充当客户端。</p>
+<h2 id="确认单台设备能装下什么模型">
+  <a href="#%e7%a1%ae%e8%ae%a4%e5%8d%95%e5%8f%b0%e8%ae%be%e5%a4%87%e8%83%bd%e8%a3%85%e4%b8%8b%e4%bb%80%e4%b9%88%e6%a8%a1%e5%9e%8b" title="确认单台设备能装下什么模型">确认单台设备能装下什么模型</a>
+  <a href="#%e7%a1%ae%e8%ae%a4%e5%8d%95%e5%8f%b0%e8%ae%be%e5%a4%87%e8%83%bd%e8%a3%85%e4%b8%8b%e4%bb%80%e4%b9%88%e6%a8%a1%e5%9e%8b" class="h-anchor" aria-hidden="true" title="确认单台设备能装下什么模型">#</a>
+</h2>
+<p>三部各有 8 GB 内存的手机加上一台有 16 GB 内存的笔记本，共有 <strong>40 GB 的已安装内存</strong>。笔记本上的应用只能访问笔记本自身的内存。操作系统和其他程序也要占用一部分。模型运行时需要为权重、临时缓冲区和键值缓存留出空间。键值缓存用于保存先前词元的信息。对话越长，同时使用的用户越多，内存需求就越高。即使模型文件小于已安装内存容量，也要按实际打算使用的上下文长度做加载测试。
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="模型大小、上下文与内存">
+    <meta
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/private-ai-server-old-laptops-phones/">Read More at https://zh.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>如何用 2 部旧安卓手机联合运行同一个语言模型</title><link>https://zh.simeononsecurity.com/articles/run-one-llm-on-two-android-phones/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://zh.simeononsecurity.com/articles/run-one-llm-on-two-android-phones/</guid><description>用 PrivateLM 将两部 Android 手机配对，再根据手机的实测权重读取速率和千兆链路假设，估算 llama.cpp RPC 的加载时间与每秒生成的 token 数。</description><content:encoded><![CDATA[
+        
+            <img src="https://zh.simeononsecurity.com/img/cover/two-android-phones-one-model.webp">
+            
+        
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/run-one-llm-on-two-android-phones/">Read the full article at https://zh.simeononsecurity.com/</a>
+
+        <p><strong>2 部旧安卓手机可以联合运行同一个语言模型。</strong> 在 PrivateLM 中，1 部手机打开模型文件并运行聊天，另 1 部手机把部分权重存入 RAM，并用自己的 CPU 参与计算。先选一个第 1 部手机单独就能加载的小模型。分别在第 2 部手机参与和不参与时发送同一条提示词，比较回复耗时，并核对内存分配。如果你有闲置的笔记本电脑、台式电脑，或只想用一部手机作为聊天终端，请参阅 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="如何为私有 AI 环境中的旧设备分配角色">
+    <meta itemprop="url" content="/articles/private-ai-server-old-laptops-phones/">
+    <a href="/articles/private-ai-server-old-laptops-phones/"
+    
+        rel="follow me"
+    >如何为私有 AI 环境中的旧设备分配角色</a>
+</span>
+。</p>
+<h2 id="准备-2-部手机">
+  <a href="#%e5%87%86%e5%a4%87-2-%e9%83%a8%e6%89%8b%e6%9c%ba" title="准备 2 部手机">准备 2 部手机</a>
+  <a href="#%e5%87%86%e5%a4%87-2-%e9%83%a8%e6%89%8b%e6%9c%ba" class="h-anchor" aria-hidden="true" title="准备 2 部手机">#</a>
+</h2>
+<p>两部手机都需要运行 64 位 ARM 版 Android，且系统版本为 Android 9 或更高。选运行更快、空闲内存更多的那部作为协调端。首次运行时，让 2 部手机都保持唤醒。以下步骤以 PrivateLM 的安卓版集群发行版及其源代码为依据。下文的速度数据来自另一个项目，测试设备的型号已列出。
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="PrivateLM 集群发行版">
+    <meta itemprop="url" content="https://github.com/orailnoor/cross-platform-llm-client/releases/tag/1.0
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/run-one-llm-on-two-android-phones/">Read More at https://zh.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>如何在 Linux 上使用 NVIDIA GPU 在 Suprnova 矿池挖 NEB</title><link>https://zh.simeononsecurity.com/articles/how-to-mine-neb/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://zh.simeononsecurity.com/articles/how-to-mine-neb/</guid><description>设置 NEB 钱包，验证 Suprminer，让 NVIDIA GPU 通过 TLS 接入 Suprnova，并跟踪首个获接受的份额，直到矿池付款。</description><content:encoded><![CDATA[
+        
+            <img src="https://zh.simeononsecurity.com/img/cover/neb-gpu-pool-payout.webp">
+            
+        
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/how-to-mine-neb/">Read the full article at https://zh.simeononsecurity.com/</a>
+
+        <p><strong>要在 Linux 上挖 Neural Engine Byte（NEB），请向 Suprminer 提供你的 NEB 公开收款地址，并连接 Suprnova 矿池的 TLS 端口 7806。</strong> 第一项有效信号是挖矿软件显示有份额获接受。第二项是矿池在同一地址下显示对应的矿工标识。在我们于 2026 年 11 月进行的测试中，三张 GeForce RTX 3070 均通过这两项检查。
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Suprnova 设置指南">
+    <meta itemprop="url" content="https://neb.suprnova.cc/StartMining.html">
+    <a href="https://neb.suprnova.cc/StartMining.html"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >Suprnova 设置指南</a>
+</span>
+</p>
+<h2 id="要点">
+  <a href="#%e8%a6%81%e7%82%b9" title="要点">要点</a>
+  <a href="#%e8%a6%81%e7%82%b9" class="h-anchor" aria-hidden="true" title="要点">#</a>
+</h2>
+<ul>
+<li>只向矿池提供你的 <strong>公开收款地址</strong>。将加密钱包文件和密码保存在你信任的计算机上。</li>
+<li>确认 <strong>每张选定的 GPU 都有份额获接受</strong>，并核对 Suprnova 上的矿工名称。</li>
+<li>跟踪奖励 <strong>从未确认变为可支付</strong> 的过程，再把这笔币计入可用金额。</li>
+</ul>
+<h2 id="开始前">
+  <a href="#%e5%bc%80%e5%a7%8b%e5%89%8d" title="开始前">开始前</a>
+  <a href="#%e5%bc%80%e5%a7%8b%e5%89%8d" class="h-anchor" aria-hidden="true" title="开始前">#</a>
+</h2>
+<ul>
+<li><strong>硬件和用时。</strong> 本指南使用 x86-64 Linux 和 NVIDIA RTX 3070。本文指定版本的挖矿软件支持 GTX 16 系列及 RTX 20 至 50 系列，建议使用 NVIDIA 驱动 610 或更新版本。驱动正常运行时，设置约需 15 至 30 分钟，另需等待份额提交和付款。你需要能够使用 Shell，并拥有可写入的目录。请以普通用户身份运行挖矿软件。</li>
+<li><strong>钱包和软件。</strong> NEB 项目提供钱包，Suprnova 单独分发 Suprminer。将两份下载分别存�
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/how-to-mine-neb/">Read More at https://zh.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>三张 RTX 3070 挖矿收益对比：NEB 与 Pearl</title><link>https://zh.simeononsecurity.com/articles/neb-vs-pearl-rtx-3070-mining-profitability/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://zh.simeononsecurity.com/articles/neb-vs-pearl-rtx-3070-mining-profitability/</guid><description>按 $0.115/kWh 的电价，对比 NEB 矿池入账收益与同一组三张显卡的 Pearl 估算收益，了解 NEB 的电费盈亏平衡币价，以及 Pearl 的 FP8 提案对 RTX 30 和 RTX 40 系列的影响。</description><content:encoded><![CDATA[
+        
+            <img src="https://zh.simeononsecurity.com/img/cover/neb-pearl-3070-daily-margin.webp">
+            
+        
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/neb-vs-pearl-rtx-3070-mining-profitability/">Read the full article at https://zh.simeononsecurity.com/</a>
+
+        <p>用我们这三张 RTX 3070 挖矿，Pearl 的 <strong>预估每日 GPU 净收益更高</strong>。按 $0.115/kWh 的电价计算，Neural Engine Byte（NEB）试挖 <strong>扣除 GPU 电费后折合每日净收益 $1.01</strong>。如果所有未确认奖励都达到结算条件，则折合每日净收益 <strong>$1.25</strong>。同一组三张卡挖 Pearl（PRL）的估算净收益为 <strong>每天 $2.81</strong>。这次试挖中，NEB 的收益足以覆盖显卡板卡功耗对应的电费。如果挖 Pearl 变得不划算，NEB 值得重新评估。净收益未计入显卡购置成本。</p>
+<h2 id="三张-rtx-3070-挖-neb-的实际收益">
+  <a href="#%e4%b8%89%e5%bc%a0-rtx-3070-%e6%8c%96-neb-%e7%9a%84%e5%ae%9e%e9%99%85%e6%94%b6%e7%9b%8a" title="三张 RTX 3070 挖 NEB 的实际收益">三张 RTX 3070 挖 NEB 的实际收益</a>
+  <a href="#%e4%b8%89%e5%bc%a0-rtx-3070-%e6%8c%96-neb-%e7%9a%84%e5%ae%9e%e9%99%85%e6%94%b6%e7%9b%8a" class="h-anchor" aria-hidden="true" title="三张 RTX 3070 挖 NEB 的实际收益">#</a>
+</h2>
+<p>截至 <strong>2026 年 11 月 28 日晚上 7:38（美国中部时间）</strong>，Suprnova 矿池测试已运行约 22.13 小时。三张卡在矿池中共用一个矿工标识。Suprnova 的账户 API 显示，<strong>已支付 3.17454 NEB，已确认待支付 0.86145 NEB，未确认 0.51558 NEB</strong>。</p>
+<p>矿池 API 中的 <code>totalBalance</code> 为 4.03599 NEB，其中包含以往已支付的款项。加上尚未达到结算条件的入账收益，矿池账户迄今累计获得 4.55157 NEB。这些入账收益还包括正式计时前紧接着进行的两次短暂调试试跑。
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Suprnova 支付条款">
+    <meta itemprop="url" content="https://neb.suprnova.cc/">
+    <a href="https://neb.suprnova.cc/"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >Suprnova 支付条款</a>
+</span>
+ · 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/neb-vs-pearl-rtx-3070-mining-profitability/">Read More at https://zh.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Home Assistant Core 2026.11 回退到 2026.10.4：修复 HTTP 存储版本 3</title><link>https://zh.simeononsecurity.com/articles/home-assistant-yellow-core-rollback-http-recovery/</link><pubDate>Sun, 15 Nov 2026 00:00:00 +0000</pubDate><guid>https://zh.simeononsecurity.com/articles/home-assistant-yellow-core-rollback-http-recovery/</guid><description>Home Assistant Core 2026.11 在 Yellow 上回退到 2026.10.4 后，修复 HTTP 存储版本 3 错误。包含带保护措施的命令和经过验证的输出。</description><content:encoded><![CDATA[
+        
+            <img src="https://zh.simeononsecurity.com/img/cover/home-assistant-yellow-core-rollback-http-recovery.webp">
+            
+        
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/home-assistant-yellow-core-rollback-http-recovery/">Read the full article at https://zh.simeononsecurity.com/</a>
+
+        <p>Home Assistant Core 2026.11 更新失败后，我的 Yellow CM4 回退到了 2026.10.4。Yellow 仍可通过网络访问，但不再提供仪表盘。回退后，HTTP 设置文件的存储版本为 3.1，而 Core 2026.10.4 支持版本 2.2。我保留了原文件，在严格检查下转换其副本，恢复 HTTP 访问，然后将 Core 更新到 2026.11.1。</p>
+<h2 id="要点">
+  <a href="#%e8%a6%81%e7%82%b9" title="要点">要点</a>
+  <a href="#%e8%a6%81%e7%82%b9" class="h-anchor" aria-hidden="true" title="要点">#</a>
+</h2>
+<ul>
+<li><strong>确认版本不匹配。</strong> 将 Core 日志错误与已安装的版本和 HTTP 存储版本对照。</li>
+<li><strong>保留文件。</strong> 恢复前，保留未更改的副本和一份设备外备份。</li>
+<li><strong>验证结果。</strong> 检查 Core 状态、已保存的监听端口、仪表盘和已安装版本。</li>
+</ul>
+<p><strong>针对本案例的修复步骤：</strong>
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="保留 HTTP 文件">
+    <meta itemprop="url" content="#preserve-recovery-options">
+    <a href="#preserve-recovery-options"
+    
+        rel="follow me"
+    >保留 HTTP 文件</a>
+</span>
+，
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="创建并验证版本 2.2 候选文件">
+    <meta itemprop="url" content="#apply-the-tested-fix-for-version-31">
+    <a href="#apply-the-tested-fix-for-version-31"
+    
+        rel="follow me"
+    >创建并验证版本 2.2 候选文件</a>
+</span>
+，
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+   
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/home-assistant-yellow-core-rollback-http-recovery/">Read More at https://zh.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>如何选择不受审查的本地 AI 模型</title><link>https://zh.simeononsecurity.com/articles/choosing-uncensored-local-llm-models/</link><pubDate>Sun, 15 Nov 2026 00:00:00 +0000</pubDate><guid>https://zh.simeononsecurity.com/articles/choosing-uncensored-local-llm-models/</guid><description>根据完整回答、能力保留、上下文占用、量化方式和 VRAM 需求比较本地模型变体。</description><content:encoded><![CDATA[
+        
+            <img src="https://zh.simeononsecurity.com/img/cover/local-ai-2026-qwen3-8-bonsai-2-27b-models.webp">
+            
+        
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/choosing-uncensored-local-llm-models/">Read the full article at https://zh.simeononsecurity.com/</a>
+
+        <p><strong>模型选择</strong>：根据每个变体能完成多少有用回答、能保留多少质量，以及你的工作负载需要多少内存来评估它。拒绝次数少或模型卡片受欢迎，都不能证明这些结果。</p>
+<p><strong>不受审查</strong>没有标准的性能等级。模型发布者会用这个词描述不同的权重编辑、微调和聊天模板。将每个候选模型与原始模型比较，并用你计划执行的任务进行测试。</p>
+<script>
+
+function loadLiteYouTubeScript() {
+  
+  if (document.querySelector('script[src^="/p/jsdelivr/npm/@justinribeiro/lite-youtube@1.5.0/lite-youtube.js"]')) {
+      console.log('Lite YouTube script is already loaded.');
+      return; 
+  }
+
+  
+  var scriptTag = document.createElement('script');
+  scriptTag.src = '/p/jsdelivr/npm/@justinribeiro/lite-youtube@1.5.0/lite-youtube.js';
+  scriptTag.setAttribute('defer', '');
+  scriptTag.setAttribute('type', 'module');
+  scriptTag.setAttribute('fetchpriority', 'low');
+
+  
+  document.body.appendChild(scriptTag);
+}
+
+
+document.addEventListener('DOMContentLoaded', function () {
+  
+  if (typeof yieldToMain === 'function') {
+    yieldToMain(loadLiteYouTubeScript, "user-visible");
+  } else {
+    loadLiteYouTubeScript();
+  }
+});
+</script>
+<style scoped>
+  .lite-youtube-fallback {
+    aspect-ratio: 16 / 9;  
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 1em;
+    padding: 1em;
+    background-color: #000;
+    color: #fff;
+    text-decoration: none;
+  }
+  
+   
+  .lite-youtube-fallback::before {
+    display: block;
+    content: '';
+    border: solid transparent;
+    border-width: 2em 0 2em 3em;
+    border-left-color: red;
+  }
+  
+  .lite-youtube-fallback:hover::before {
+    border-left-color: #fff;
+  }
+  
+  .lite-youtube-fallback:focus {
+    outline: 2px solid red;
+  }
+</style><div itemscope itemtype="http://schema.org/VideoObject http://schema.org/LearningResource" style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
+  <meta itemprop="name" content="我测试了所有不受审查的本地 AI 模型（8GB 至 32GB VRAM）">
+  <meta itemprop="description" content="比较本地模型变体、回答完成情况、上下文设置和 GPU 内存级别。">
+  <meta itemprop="thumbnailUrl" content="https://img.youtube.com/vi/j-VqPVjztJE/maxresdefault.jpg">
+  <meta itemprop="contentUrl" content="https://www.youtube.com/watch?v=j-VqPVjztJE">
+  
+  <meta itemprop="learnin
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/choosing-uncensored-local-llm-models/">Read More at https://zh.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Octominer X12 Ultra 电源兼容性：Chicony 与 LiteOn 实测</title><link>https://zh.simeononsecurity.com/articles/octominer-x12-ultra-psu-compatibility/</link><pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate><guid>https://zh.simeononsecurity.com/articles/octominer-x12-ultra-psu-compatibility/</guid><description>在五风扇、三电源的 Octominer X12 Ultra 上进行测试后发现，一台 Chicony 电源能启动设备，而测试过的 LiteOn 电源亮琥珀色灯且无法启动。</description><content:encoded><![CDATA[
+        
+            <img src="https://zh.simeononsecurity.com/img/cover/octominer-x12-ultra-psu-compatibility.webp">
+            
+        
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/octominer-x12-ultra-psu-compatibility/">Read the full article at https://zh.simeononsecurity.com/</a>
+
+        <p><strong>Chicony R12-1K6P2A 启动了我的五风扇、三电源 Octominer X12 Ultra。</strong> 我测试的 LiteOn PS-2142-2L 电源先亮绿灯，再变为琥珀色，设备未能启动。此结果仅适用于配有 <strong>OCTOMINER (12PIN) 3x DPS1200 rev. 20</strong> 电源背板的这台设备。额定功率相同，或某份独立 X12 转接板清单列出该型号，都不能证明它兼容 Octominer 背板。</p>
+<p>该机箱以 <strong>3,600 W 配置</strong>出售，配有三个电源槽位。
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Octominer 为 X12 Ultra 列出三台 1,200 W 电源的选项">
+    <meta itemprop="url" content="https://octominer.eu/product/octominer-x12-ultra-used/">
+    <a href="https://octominer.eu/product/octominer-x12-ultra-used/"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >Octominer 为 X12 Ultra 列出三台 1,200 W 电源的选项</a>
+</span>
+，也提供其他配置。请先检查自己设备的标签和电源板，再参考这些结果。</p>
+<h2 id="测试结果">
+  <a href="#%e6%b5%8b%e8%af%95%e7%bb%93%e6%9e%9c" title="测试结果">测试结果</a>
+  <a href="#%e6%b5%8b%e8%af%95%e7%bb%93%e6%9e%9c" class="h-anchor" aria-hidden="true" title="测试结果">#</a>
+</h2>
+<table>
+	<thead>
+			<tr>
+					<th>电源</th>
+					<th>在这台设备上的结果</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td><strong>Chicony R12-1K6P2A，1,600 W</strong></td>
+					<td>在我的测试中启动了设备。本文未测持续负载，也未测试所有槽位。</td>
+			</tr>
+			<tr>
+					<td><strong>LiteOn PS-2142-2L，1,400 W</strong></td>
+					<td>测试设备先亮绿灯，后亮琥珀色灯，设备未启动。</td>
+			</tr>
+			<tr>
+					<td><strong>Dell/Delta D1200E-S0，Dell 0F37X3</strong></td>
+					<td>不常见的交流电入口导致电源线难以寻找。本次测试没有记录此电源的启动或负载结果。</td>
+			</tr>
+			<tr>
+					<td><strong>HP HSTNS-PD30，1,200 W</strong></td>
+					<td>在同一台设备�
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/octominer-x12-ultra-psu-compatibility/">Read More at https://zh.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Proxmox VE 9：减少虚拟磁盘占用并回收空间</title><link>https://zh.simeononsecurity.com/articles/proxmox-ve-9-virtual-disk-space-reclamation/</link><pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate><guid>https://zh.simeononsecurity.com/articles/proxmox-ve-9-virtual-disk-space-reclamation/</guid><description>减少 Proxmox VE 9 VM 和 LXC 的存储占用。比较磁盘格式与存储后端，启用 discard，在 Windows 和 Linux 客户机中执行 trim，并在回收空间前检查快照。</description><content:encoded><![CDATA[
+        
+            <img src="https://zh.simeononsecurity.com/img/cover/proxmox-ve-9-virtual-disk-space-reclamation.webp">
+            
+        
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/proxmox-ve-9-virtual-disk-space-reclamation/">Read the full article at https://zh.simeononsecurity.com/</a>
+
+        <p><strong>客户机文件系统变小，并不代表 Proxmox 存储占用或费用一定下降。</strong> 要释放主机空间，磁盘必须支持精简配置，VM 必须有可用的 discard 路径，后端存储也不能有快照保留的块。本指南介绍 Proxmox VE 9 VM 和 LXC 容器的设置与检查方法。</p>
+<h2 id="要点">
+  <a href="#%e8%a6%81%e7%82%b9" title="要点">要点</a>
+  <a href="#%e8%a6%81%e7%82%b9" class="h-anchor" aria-hidden="true" title="要点">#</a>
+</h2>
+<ul>
+<li><strong>先选择后端存储。</strong> 只有磁盘映像格式或存储后端支持精简配置时，虚拟磁盘的标称大小才会不同于主机实际分配的空间。</li>
+<li><strong>启用 VM discard，然后在客户机中执行 trim。</strong> Windows ReTrim 和 Linux <code>fstrim</code> 会通过虚拟磁盘发送未使用块请求。</li>
+<li><strong>分别检查快照和备份。</strong> 只要快照仍引用旧块，这些块就会继续占用空间。备份文件和 PBS 数据块有各自的保留规则。</li>
+<li><strong>按类型处理 LXC 挂载。</strong> 受 Proxmox 管理的 rootfs 和挂载点卷、bind 挂载及设备挂载在归属和备份行为上各不相同。</li>
+</ul>
+<h2 id="开始之前">
+  <a href="#%e5%bc%80%e5%a7%8b%e4%b9%8b%e5%89%8d" title="开始之前">开始之前</a>
+  <a href="#%e5%bc%80%e5%a7%8b%e4%b9%8b%e5%89%8d" class="h-anchor" aria-hidden="true" title="开始之前">#</a>
+</h2>
+<p>你需要 <strong>Proxmox VE 9 管理员访问权限</strong>、每个受影响客户机的已验证备份，以及足够的操作可用池空间。更改设置前，记录每个客户机的 ID、磁盘总线、卷 ID、存储 ID、快照和当前分配量。使用 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="VM 还原演练">
+    <meta itemprop="url" content="/articles/proxmox-vm-backup-restore-drill/">
+    <a href="/articles/proxmox-vm-backup-restore-drill/"
+    
+        rel="follow me"
+    >VM 还原演练</a>
+</span>
+测试恢复流程。</p>
+<p><strong>预计时间：</strong> 每台客户机 20 至 60 分钟，大型 trim 或�
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/proxmox-ve-9-virtual-disk-space-reclamation/">Read More at https://zh.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Tailscale Aperture：2026 年配置 AI 客户端的推理和 MCP</title><link>https://zh.simeononsecurity.com/articles/tailscale-aperture-client-setup-guide/</link><pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate><guid>https://zh.simeononsecurity.com/articles/tailscale-aperture-client-setup-guide/</guid><description>通过 Tailscale Aperture 转发模型请求和 MCP 工具。为另一台设备或网关配置 Codex、Claude Code、Claude Desktop、OpenCode 和 Hermes。</description><content:encoded><![CDATA[
+        
+            <img src="https://zh.simeononsecurity.com/img/cover/tailscale-aperture-agent-setup.webp">
+            
+        
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/tailscale-aperture-client-setup-guide/">Read the full article at https://zh.simeononsecurity.com/</a>
+
+        <h2 id="简介">
+  <a href="#%e7%ae%80%e4%bb%8b" title="简介">简介</a>
+  <a href="#%e7%ae%80%e4%bb%8b" class="h-anchor" aria-hidden="true" title="简介">#</a>
+</h2>
+<p>Tailscale Aperture 为 AI 客户端提供一个接入 tailnet 的网关，用于模型推理和 Model Context Protocol (MCP) 工具。每个客户端都必须使用与其 API 协议相匹配的路由。MCP 工具使用单独的端点，Aperture 授权决定每个 Tailscale 身份能够访问哪些模型和连接器。</p>
+<p>本指南介绍如何在 macOS、Linux 和 Windows 上配置 Codex、Claude Code、Claude Desktop、OpenCode 和 Hermes。内容涵盖命令行与桌面设置、如何查询当前身份可用的模型 ID，以及一个可复用的匿名化提示词，用于配置另一台设备或 Aperture 实例。</p>
+<p><strong>路由选择：</strong> 端点路径取决于网关和各 API 协议。<code>/codex</code> 这样的 Responses 路由不处理 Anthropic Messages 或 MCP 流量。确认网关主机名和每个客户端的推理路由。修改客户端设置前，请通过自己的 Aperture 访问权限查询模型 ID。</p>
+<h2 id="要点">
+  <a href="#%e8%a6%81%e7%82%b9" title="要点">要点</a>
+  <a href="#%e8%a6%81%e7%82%b9" class="h-anchor" aria-hidden="true" title="要点">#</a>
+</h2>
+<ul>
+<li><strong>模型流量</strong>需要与客户端协议相符的 API 路由。</li>
+<li><strong>MCP 流量</strong>使用单独的 <code>/v1/mcp</code> 端点。</li>
+<li><strong>网关权限</strong>必须允许你的 Tailscale 身份使用相应模型和连接器。</li>
+<li><strong>客户端配置</strong>只能证明设置已保存。还要验证真实请求和一次 MCP 工具调用。</li>
+</ul>
+<h2 id="路由如何配合">
+  <a href="#%e8%b7%af%e7%94%b1%e5%a6%82%e4%bd%95%e9%85%8d%e5%90%88" title="路由如何配合">路由如何配合</a>
+  <a href="#%e8%b7%af%e7%94%b1%e5%a6%82%e4%bd%95%e9%85%8d%e5%90%88" class="h-anchor" aria-hidden="true" title="路由如何配合">#</a>
+</h2>
+<table>
+	<thead>
+			<tr>
+					<th>用途</th>
+					<th>客户端请求</th>
+					<th>Aperture 路由</th>
+					<th>路由提供的服务</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>Codex 和兼容 Responses 的模型</td>
+					<td>OpenAI Responses API</td>
+					<td>通常为 <code>/v1</code>。<code>/codex</code> 等自定义路径取决于部署。</td>
+					<td>模型推理</td>
+			</tr>
+			<tr>
+					<td>Claude 模型推理</td>
+					<td>Anthropic Messages API</td>
+					<td>网关基础 U
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/tailscale-aperture-client-setup-guide/">Read More at https://zh.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>自托管 Hindsight：本地智能体记忆与私有模型路由</title><link>https://zh.simeononsecurity.com/articles/self-hosted-hindsight/</link><pubDate>Sun, 08 Nov 2026 00:00:00 +0000</pubDate><guid>https://zh.simeononsecurity.com/articles/self-hosted-hindsight/</guid><description>通过一个自托管 Hindsight 案例，介绍观察到的本地 Qwen 路由，以及在已检查路径上无需订阅托管推理服务的按请求 GPU 任务。</description><content:encoded><![CDATA[
+        
+            <img src="https://zh.simeononsecurity.com/img/cover/self-hosted-hindsight-local-model-routing.webp">
+            
+        
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/self-hosted-hindsight/">Read the full article at https://zh.simeononsecurity.com/</a>
+
+        <p>**我们的 Hindsight 记忆服务运行在我们控制的硬件上。**记忆引擎、数据库、嵌入模型和重排序器在同一个自托管部署中运行。Hindsight 将生成请求发送到私有网关。已检查的共享 Qwen 后端和经过测试的页面刷新路由使用本地模型服务器，无需订阅托管推理服务。</p>
+<p>本文描述的是一个实际运行的部署。**自托管不等于离线。**VPN 使用外部协调服务，软件镜像和模型权重也需要下载。这里的结论只涉及记忆处理和模型推理，不涵盖我们的设备或其他智能体工具发起的所有网络连接。</p>
+<h2 id="要点">
+  <a href="#%e8%a6%81%e7%82%b9" title="要点">要点</a>
+  <a href="#%e8%a6%81%e7%82%b9" class="h-anchor" aria-hidden="true" title="要点">#</a>
+</h2>
+<ul>
+<li>**Hindsight 负责记忆工作流。**Docker 容器提供 API、工作进程和控制平面，记忆库数据存放在持久卷中。</li>
+<li>**小型检索模型留在本地。**嵌入和重排序在 Hindsight 进程内通过 CPU 运行。</li>
+<li>**Qwen 负责文本生成。**Retain、Reflect 和 Consolidation 请求私有别名 Qwen3.5-4B，并关闭推理、限制输出。已检查的后端在本地提供服务。</li>
+<li>**耗时较长的页面刷新使用 GPU。**另一个模型别名为后台请求租用一张显卡，请求完成后再释放显卡。</li>
+<li>**网关隐藏物理部署位置。**Hindsight 选择模型别名，私有路由服务选择模型服务端点。</li>
+</ul>
+<h2 id="先明确边界再选择模型">
+  <a href="#%e5%85%88%e6%98%8e%e7%a1%ae%e8%be%b9%e7%95%8c%e5%86%8d%e9%80%89%e6%8b%a9%e6%a8%a1%e5%9e%8b" title="先明确边界，再选择模型">先明确边界，再选择模型</a>
+  <a href="#%e5%85%88%e6%98%8e%e7%a1%ae%e8%be%b9%e7%95%8c%e5%86%8d%e9%80%89%e6%8b%a9%e6%a8%a1%e5%9e%8b" class="h-anchor" aria-hidden="true" title="先明确边界，再选择模型">#</a>
+</h2>
+<p>**Hindsight 是记忆引擎，不是模型服务器。**完整的 Docker 镜像包含本地嵌入和重排序模型，但语言模型生成需要一个端点。
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https:
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/self-hosted-hindsight/">Read More at https://zh.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Chrome 156 安全更新：验证 10 月补丁</title><link>https://zh.simeononsecurity.com/articles/chrome-156-patch-verification-guide/</link><pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate><guid>https://zh.simeononsecurity.com/articles/chrome-156-patch-verification-guide/</guid><description>检查 Windows、macOS、Linux 和 Android 上 10 月 27 日发布的 Chrome 156 安全版本。对比已安装的构建版本，完成待处理的重启，并单独检查受管理设备。</description><content:encoded><![CDATA[
+        
+            <img src="https://zh.simeononsecurity.com/img/cover/cybersecurity-padlock-shield.webp">
+            
+        
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/chrome-156-patch-verification-guide/">Read the full article at https://zh.simeononsecurity.com/</a>
+
+        <p><strong>2026 年 10 月 27 日发布的 Chrome 安全版本</strong>包含 52 项修复。要检查你的安装，请将完整版本号与适用于你操作系统的版本进行比较，然后重启 Chrome 以完成待处理的更新。版本已发布的公告并不能证明你的设备已收到更新。(
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Chrome 桌面版发布公告">
+    <meta itemprop="url" content="https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_0562499947.html">
+    <a href="https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_0562499947.html"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >Chrome 桌面版发布公告</a>
+</span>
+)</p>
+<h2 id="应该看到哪个版本">
+  <a href="#%e5%ba%94%e8%af%a5%e7%9c%8b%e5%88%b0%e5%93%aa%e4%b8%aa%e7%89%88%e6%9c%ac" title="应该看到哪个版本？">应该看到哪个版本？</a>
+  <a href="#%e5%ba%94%e8%af%a5%e7%9c%8b%e5%88%b0%e5%93%aa%e4%b8%aa%e7%89%88%e6%9c%ac" class="h-anchor" aria-hidden="true" title="应该看到哪个版本？">#</a>
+</h2>
+<p>Google 于 2026 年 10 月 27 日发布了以下 Stable 渠道版本。桌面版公告分别列出适用于 Windows 和 macOS 的构建版本，以及适用于 Linux 的构建版本。
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Android 版公告">
+    <meta itemprop="url" content="https://chromereleases.googleblog.com/2026/10/chrome-for-android-update_0160078013.html">
+    <a href="https://chromereleases.googleblog.com/2026/10/chrome-for-android-update_0160078013.html"
+    
+        
+            
+      
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/chrome-156-patch-verification-guide/">Read More at https://zh.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Open WebUI v0.12.4：升级与访问控制检查清单 2026</title><link>https://zh.simeononsecurity.com/articles/open-webui-v0-12-4-upgrade-access-control-checklist/</link><pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate><guid>https://zh.simeononsecurity.com/articles/open-webui-v0-12-4-upgrade-access-control-checklist/</guid><description>备份并将 Open WebUI 升级到 v0.12.4，然后测试聊天共享、导出权限、资源授权、账户和网络访问。</description><content:encoded><![CDATA[
+        
+            
+            
+            
+        
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/open-webui-v0-12-4-upgrade-access-control-checklist/">Read the full article at https://zh.simeononsecurity.com/</a>
+
+        <p>**Open WebUI v0.12.4 包含维护者尚未逐项说明的安全修复。**发行说明建议尽快更新部署，并表示将在分配 CVE 后发布公告。下文列出的聊天共享和权限变更是发行说明中可见的项目，并非尚未披露的全部安全修复。
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Open WebUI v0.12.4 发行说明">
+    <meta itemprop="url" content="https://github.com/open-webui/open-webui/releases/tag/v0.12.4">
+    <a href="https://github.com/open-webui/open-webui/releases/tag/v0.12.4"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >Open WebUI v0.12.4 发行说明</a>
+</span>
+</p>
+<h2 id="要点">
+  <a href="#%e8%a6%81%e7%82%b9" title="要点">要点</a>
+  <a href="#%e8%a6%81%e7%82%b9" class="h-anchor" aria-hidden="true" title="要点">#</a>
+</h2>
+<ul>
+<li><strong>先备份。</strong> 更改应用前，保留可恢复的数据卷或数据库副本以及上传文件。</li>
+<li><strong>固定官方版本。</strong> 标准 Docker 镜像使用 <code>ghcr.io/open-webui/open-webui:v0.12.4</code>，pip 使用 <code>open-webui==0.12.4</code>。</li>
+<li><strong>使用真实用户角色测试权限。</strong> 按钮隐藏并不能证明 API 端执行了授权检查。</li>
+<li><strong>保持访问私密。</strong> 要求应用身份验证，并通过 VPN 或经过身份验证的反向代理限制网络访问。</li>
+</ul>
+<h2 id="升级前">
+  <a href="#%e5%8d%87%e7%ba%a7%e5%89%8d" title="升级前">升级前</a>
+  <a href="#%e5%8d%87%e7%ba%a7%e5%89%8d" class="h-anchor" aria-hidden="true" title="升级前">#</a>
+</h2>
+<p>**准备工作：**确认当前安装方式、容器镜像变体、持久数据位置、外部数据库、反向代理和身份验证提供方。安排停机窗口，并保留现有容器配置或服务定义。预留时间在独立实例上演练恢复。以下命令是供应商文档中的模式，并针对固定的这个版本进行了调整。它们不是本指南执行实时升级的结果。
+
+
+
+
+
+
+
+
+
+
+
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/open-webui-v0-12-4-upgrade-access-control-checklist/">Read More at https://zh.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Thunderbird 153.6：Windows NTLM 凭据泄露与更新方法（2026）</title><link>https://zh.simeononsecurity.com/articles/thunderbird-153-6-windows-credential-exposure/</link><pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate><guid>https://zh.simeononsecurity.com/articles/thunderbird-153-6-windows-credential-exposure/</guid><description>显示特制邮件时，Thunderbird 的两项严重漏洞可能泄露 Windows NTLM 身份验证数据。本文介绍两种触发路径、版本检查方法，以及更新期间限制出站 SMB 的措施。</description><content:encoded><![CDATA[
+        
+            
+            
+            
+        
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/thunderbird-153-6-windows-credential-exposure/">Read the full article at https://zh.simeononsecurity.com/</a>
+
+        <p>Mozilla 在 Thunderbird 153.6 中修复了两项<strong>可能泄露 Windows 凭据的严重漏洞</strong>。只需显示一封特制邮件，就可能触发 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="MFSA 2026-122">
+    <meta itemprop="url" content="https://www.mozilla.org/en-US/security/advisories/mfsa2026-122/">
+    <a href="https://www.mozilla.org/en-US/security/advisories/mfsa2026-122/"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >MFSA 2026-122</a>
+</span>
+ 描述的网络请求之一。该公告说明的是 NTLM 数据可能泄露，并未确认每位收件人的凭据都遭到入侵。</p>
+<h2 id="要点">
+  <a href="#%e8%a6%81%e7%82%b9" title="要点">要点</a>
+  <a href="#%e8%a6%81%e7%82%b9" class="h-anchor" aria-hidden="true" title="要点">#</a>
+</h2>
+<ul>
+<li><strong>CVE-2026-118174</strong> 涉及托管在外部的 OpenPGP 密钥附件。即使已阻止远程内容，显示邮件仍会在无需用户操作的情况下发出请求。</li>
+<li><strong>CVE-2026-118176</strong> 涉及使用扩展长度 UNC 路径的特殊 <code>mailbox:</code> URL。显示邮件会连接到发件人指定的 SMB 服务器。</li>
+<li><strong>更新 Windows 上的 Thunderbird</strong>，并核实已安装版本。公告将 Thunderbird 153.6 列为修复版本。Thunderbird 发行说明指出对应的 153.6.0esr 构建。</li>
+</ul>
+<h2 id="邮件会触发什么">
+  <a href="#%e9%82%ae%e4%bb%b6%e4%bc%9a%e8%a7%a6%e5%8f%91%e4%bb%80%e4%b9%88" title="邮件会触发什么">邮件会触发什么</a>
+  <a href="#%e9%82%ae%e4%bb%b6%e4%bc%9a%e8%a7%a6%e5%8f%91%e4%bb%80%e4%b9%88" class="h-anchor" aria-hidden="true" title="邮件会触发什么">#</a>
+</h2>
+<p><strong>这两项漏洞的入口不同。</strong> 根据 Mozilla 的说明，两者都不要求收件人点击邮件中的链接。Windows 凭据风险取决于网络请求是否到达攻击者控制的共享资源，以及后续是否发生身份验证交换。Mozilla 的公告没有报告正在发生的利用活�
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/thunderbird-153-6-windows-credential-exposure/">Read More at https://zh.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>从 Pi-hole 到本地 AI，分 10 个阶段搭建家庭实验室</title><link>https://zh.simeononsecurity.com/articles/build-home-lab-10-levels/</link><pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate><guid>https://zh.simeononsecurity.com/articles/build-home-lab-10-levels/</guid><description>分十个实用阶段搭建家庭实验室，从全网 DNS 过滤到本地 AI，并介绍各阶段的硬件、成本、技能和取舍。</description><content:encoded><![CDATA[
+        
+            <img src="https://zh.simeononsecurity.com/img/cover/build-home-lab-10-levels.webp">
+            
+        
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/build-home-lab-10-levels/">Read the full article at https://zh.simeononsecurity.com/</a>
+
+        <h1 id="从-pi-hole-到本地-ai分-10-个阶段搭建家庭实验室">
+  <a href="#%e4%bb%8e-pi-hole-%e5%88%b0%e6%9c%ac%e5%9c%b0-ai%e5%88%86-10-%e4%b8%aa%e9%98%b6%e6%ae%b5%e6%90%ad%e5%bb%ba%e5%ae%b6%e5%ba%ad%e5%ae%9e%e9%aa%8c%e5%ae%a4" title="从 Pi-hole 到本地 AI，分 10 个阶段搭建家庭实验室">从 Pi-hole 到本地 AI，分 10 个阶段搭建家庭实验室</a>
+  <a href="#%e4%bb%8e-pi-hole-%e5%88%b0%e6%9c%ac%e5%9c%b0-ai%e5%88%86-10-%e4%b8%aa%e9%98%b6%e6%ae%b5%e6%90%ad%e5%bb%ba%e5%ae%b6%e5%ba%ad%e5%ae%9e%e9%aa%8c%e5%ae%a4" class="h-anchor" aria-hidden="true" title="从 Pi-hole 到本地 AI，分 10 个阶段搭建家庭实验室">#</a>
+</h1>
+<p><strong>家庭实验室</strong>是一组由你运行的计算机和服务，用来解决日常问题并学习操作真实系统。你可以屏蔽广告、自动控制灯光、存储家庭媒体，或测试虚拟机。**先从一项实用任务开始。**遇到真实瓶颈后再增加硬件。</p>
+<p>本指南从运行 Pi-hole 的小型 Raspberry Pi 开始，逐步介绍运行本地 AI 模型的服务器。**每个阶段都会增加一项能力和一份责任。**以下成本估算采用示例功耗和每千瓦时 $0.15 的电价。购买更多设备前，请确认本地电价并测量设备功耗。</p>
+<h2 id="阶段-1屏蔽整个家庭网络的广告">
+  <a href="#%e9%98%b6%e6%ae%b5-1%e5%b1%8f%e8%94%bd%e6%95%b4%e4%b8%aa%e5%ae%b6%e5%ba%ad%e7%bd%91%e7%bb%9c%e7%9a%84%e5%b9%bf%e5%91%8a" title="阶段 1：屏蔽整个家庭网络的广告">阶段 1：屏蔽整个家庭网络的广告</a>
+  <a href="#%e9%98%b6%e6%ae%b5-1%e5%b1%8f%e8%94%bd%e6%95%b4%e4%b8%aa%e5%ae%b6%e5%ba%ad%e7%bd%91%e7%bb%9c%e7%9a%84%e5%b9%bf%e5%91%8a" class="h-anchor" aria-hidden="true" title="阶段 1：屏蔽整个家庭网络的广告">#</a>
+</h2>
+<p>在 Raspberry Pi 或其他小型 Linux 计算机上安装 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Pi-hole">
+    <meta itemprop="url" content="https://docs.pi-hole.net/">
+    <a href="https://docs.pi-hole.net/"
+    
+        
+            
+                
+                    rel="noopener
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/build-home-lab-10-levels/">Read More at https://zh.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Hermes 本地模型基准测试：我会选择的 GPU 与模型组合</title><link>https://zh.simeononsecurity.com/articles/hermes-local-model-gpu-qualification-2026/</link><pubDate>Sat, 24 Oct 2026 00:00:00 +0000</pubDate><guid>https://zh.simeononsecurity.com/articles/hermes-local-model-gpu-qualification-2026/</guid><description>我对 Hermes 模型的建议来自在 RTX 5060 Ti、RTX 2000E Ada、RTX 3060 Ti 和 RTX 3070 系统上进行的长上下文、工具、流式输出和视觉测试。</description><content:encoded><![CDATA[
+        
+            <img src="https://zh.simeononsecurity.com/img/cover/hermes-local-model-gpu-benchmarks.webp">
+            
+        
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/hermes-local-model-gpu-qualification-2026/">Read the full article at https://zh.simeononsecurity.com/</a>
+
+        <p>对于 Hermes 的长上下文任务，我会先在两张 16GB RTX 5060 Ti 上运行 Qwen3.5 35B。测试路线通过 LiteLLM 保留了 239,153 个输入 token，并分别通过了工具、流式输出、视觉、排队请求和取消检查。单卡替代方案是 Qwen3.6。在 RTX 3060 Ti 和 RTX 3070 系统上，我会从 Qwen3.5 2B 或 4B 开始。</p>
+<p>这些选择来自在代理实际使用的推理路径上运行模型。我测试了长输入保留、工具往返、流式响应、图像问答和模型释放。我也测试了这些路径依赖的模式与内存设置，因为模型成功加载并不能说明它在代理长请求中是否有用。</p>
+<p>Hermes 在代理调用工具时至少需要 64,000 个上下文 token。我将 65,536 个实际输入 token 作为长上下文资格门槛。输入 token 数量比服务器宣称的上下文大小更重要。(
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Hermes Agent 提供商文档">
+    <meta itemprop="url" content="https://github.com/NousResearch/hermes-agent/blob/main/website/docs/integrations/providers.md">
+    <a href="https://github.com/NousResearch/hermes-agent/blob/main/website/docs/integrations/providers.md"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >Hermes Agent 提供商文档</a>
+</span>
+)</p>
+<h2 id="各系统使用的-gpu">
+  <a href="#%e5%90%84%e7%b3%bb%e7%bb%9f%e4%bd%bf%e7%94%a8%e7%9a%84-gpu" title="各系统使用的 GPU">各系统使用的 GPU</a>
+  <a href="#%e5%90%84%e7%b3%bb%e7%bb%9f%e4%bd%bf%e7%94%a8%e7%9a%84-gpu" class="h-anchor" aria-hidden="true" title="各系统使用的 GPU">#</a>
+</h2>
+<p>结果中的系统字母代表以下硬件组合。</p>
+<table>
+	<thead>
+			<tr>
+					<th>系统</th>
+					<th>此基准测试使用的 GPU</th>
+					<th>我的首选起始模型</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>A</td>
+					<td>2 × GeForce RTX 5060 Ti，每张 16GB</td>
+					<td>两张卡运行 Qwen3.5 35B，或单卡运行 Qwen3.6</td>
+			</tr>
+			<tr>
+					<td>B</td>
+
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/articles/hermes-local-model-gpu-qualification-2026/">Read More at https://zh.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>第 1 课：面向安全与自动化的 Hermes Agent：配置文件、技能和机器人详解</title><link>https://zh.simeononsecurity.com/hermes-local-ai-broker-course/01-hermes-agent-overview/</link><pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate><guid>https://zh.simeononsecurity.com/hermes-local-ai-broker-course/01-hermes-agent-overview/</guid><description>了解 Hermes Agent 及其各部分：配置文件、技能、记忆、机器人、网关和看板，并了解持久化模式何时优于按项目的 CLI 编码代理。</description><content:encoded><![CDATA[
+        
+            <img src="https://zh.simeononsecurity.com/img/cover/hermes-agent-overview-security-automation.webp">
+            
+        
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/hermes-local-ai-broker-course/01-hermes-agent-overview/">Read the full article at https://zh.simeononsecurity.com/</a>
+
+        <p>
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="返回 Hermes Agent 与本地 AI 课程">
+    <meta itemprop="url" content="/hermes-local-ai-broker-course-start/">
+    <a href="/hermes-local-ai-broker-course-start/"
+    
+        rel="follow me"
+    >返回 Hermes Agent 与本地 AI 课程</a>
+</span>
+</p>
+<p><strong>Hermes Agent 是持久化代理平台，而不是单一聊天窗口。</strong> 它给每个助手独立的 home 目录，各自拥有配置、记忆、技能、凭据和定时工作。一次安装可同时运行多个命名代理，并通过共享看板协调它们。</p>
+<p><strong>按项目的 CLI 编码代理只在一个仓库、一个会话内工作。</strong> Hermes 跨会话、跨项目保留状态，在聊天平台投递消息，并自行运行定时任务。本页定义各部分，梳理术语，并说明持久化模式何时值得额外配置。本文的说法来自 <strong>2026 年 10 月 21 日</strong> 查阅的 Hermes 文档。</p>
+<h2 id="要点">
+  <a href="#%e8%a6%81%e7%82%b9" title="要点">要点</a>
+  <a href="#%e8%a6%81%e7%82%b9" class="h-anchor" aria-hidden="true" title="要点">#</a>
+</h2>
+<ul>
+<li><strong>配置文件是独立的代理 home</strong>，拥有自己的配置、密钥、记忆、技能、cron 任务和数据库。</li>
+<li><strong>技能按需加载</strong>，因此过程性知识只在工作需要时进入提示。</li>
+<li><strong>记忆保持精简且始终存在</strong>，会话搜索负责无限召回。</li>
+<li><strong>网关托管一个调度器</strong>，把看板卡片路由到每张卡片指定的配置文件。</li>
+<li><strong>当工作跨越会话、项目、计划或多个协调代理时</strong>，选择 Hermes 而非按项目的 CLI 代理。</li>
+</ul>
+<h2 id="开始之前">
+  <a href="#%e5%bc%80%e5%a7%8b%e4%b9%8b%e5%89%8d" title="开始之前">开始之前</a>
+  <a href="#%e5%bc%80%e5%a7%8b%e4%b9%8b%e5%89%8d" class="h-anchor" aria-hidden="true" title="开始之前">#</a>
+</h2>
+<p><strong>前提条件：</strong> 已安装可用的 Hermes，并熟悉命令行。你需要一个模型提供�
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/hermes-local-ai-broker-course/01-hermes-agent-overview/">Read More at https://zh.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>第 2 课：Ollama vs vLLM vs llama.cpp vs Strata：2026 年如何选择本地推理后端</title><link>https://zh.simeononsecurity.com/hermes-local-ai-broker-course/02-choose-a-backend/</link><pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate><guid>https://zh.simeononsecurity.com/hermes-local-ai-broker-course/02-choose-a-backend/</guid><description>比较作为 OpenAI 兼容代理服务后端的 Ollama、vLLM、llama.cpp 和 Strata。涵盖模型加载生命周期、健康检查、多 GPU，以及 2026 年的决策表。</description><content:encoded><![CDATA[
+        
+            <img src="https://zh.simeononsecurity.com/img/cover/ollama-vllm-llamacpp-strata-backend-comparison-2026.webp">
+            
+        
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/hermes-local-ai-broker-course/02-choose-a-backend/">Read the full article at https://zh.simeononsecurity.com/</a>
+
+        <p>
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="返回 Hermes Agent 与本地 AI 课程">
+    <meta itemprop="url" content="/hermes-local-ai-broker-course-start/">
+    <a href="/hermes-local-ai-broker-course-start/"
+    
+        rel="follow me"
+    >返回 Hermes Agent 与本地 AI 课程</a>
+</span>
+</p>
+<p><strong>后端是加载模型权重并生成令牌的运行时。</strong> 在代理化设置中，你的代理从不直接与它通信。代理访问 OpenAI 兼容的代理服务，代理服务把每个请求转发到 GPU 主机上的多个后端之一。本页比较 2026 年值得在该位置运行的四个后端：<strong>Ollama</strong>、<strong>vLLM</strong>、<strong>llama.cpp</strong> 和 <strong>Strata</strong>。</p>
+<p><strong>这里回答的问题很具体。</strong> 不是抽象的“哪个运行时最好”，而是“在给定 GPU 和工作负载下，哪个运行时适合放在我的代理服务后面”。评估日期为 2026 年 10 月 21 日，依据是 2026 年 10 月 20 日核实的运行时文档。硬件选型在单独指南中，链接见下文。本文只讨论后端层。</p>
+<h2 id="要点">
+  <a href="#%e8%a6%81%e7%82%b9" title="要点">要点</a>
+  <a href="#%e8%a6%81%e7%82%b9" class="h-anchor" aria-hidden="true" title="要点">#</a>
+</h2>
+<ul>
+<li><strong>Ollama 是代理服务唯一不会生成的后端。</strong> 它按请求延迟加载，并在 <code>keep_alive</code> 到期时卸载，也是唯一提供真正非加载驻留视图的后端。</li>
+<li><strong>vLLM 提供最广的 OpenAI 接口面和最高的并发吞吐</strong>，代价是进程启动加载缓慢和需要设置张量并行。</li>
+<li><strong>llama.cpp 在受限硬件上提供最大的 GGUF 灵活性</strong>，支持逐层 GPU 卸载、分数分割和 KV 缓存量化。</li>
+<li><strong>Strata 面向远大于 GPU 的专家混合模型</strong>，把热专家保留在显卡上，其余放在系统内存中。</li>
+<li><strong>对于 vLLM、llama.cpp 和 Strata，进程生命周期通常由代理服务而非后端管理</strong>，因此空闲释放意�
+
+        <br>
+        <a href="https://zh.simeononsecurity.com/hermes-local-ai-broker-course/02-choose-a-backend/">Read More at https://zh.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item></channel></rss>
