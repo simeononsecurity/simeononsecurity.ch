@@ -1,4 +1,0 @@
-interface:
-  display_name: "SimeonOnSecurity Cover Images"
-  short_description: "Create and check article and guide covers"
-  default_prompt: "Use $sos-cover-images to build the cover for this article."

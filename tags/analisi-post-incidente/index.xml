@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Analisi Post-Incidente on simeononsecurity</title><image><url>https://it.simeononsecurity.com/img/banner.webp</url><title>Analisi Post-Incidente on simeononsecurity</title><link>https://it.simeononsecurity.com/tags/analisi-post-incidente/</link></image><link>https://it.simeononsecurity.com/tags/analisi-post-incidente/</link><description>Recent content in Analisi Post-Incidente on simeononsecurity</description><generator>1337 H4X0R RSS GENERATOR</generator><language>it</language><lastBuildDate>Thu, 10 Aug 2023 00:00:00 +0000</lastBuildDate><atom:link href="https://it.simeononsecurity.com/tags/analisi-post-incidente/index.xml" rel="self" type="application/rss+xml"/><item><title>Checklist di risposta agli incidenti: misure di sicurezza efficaci</title><link>https://it.simeononsecurity.com/checklists/incident-response-checklist/</link><pubDate>Thu, 10 Aug 2023 00:00:00 +0000</pubDate><category>
+"Sicurezza informatica"
+, "Risposta agli incidenti"
+, "Misure di sicurezza"
+, "Buone pratiche"
+, "Prevenzione"
+, "Segnalazione degli incidenti"
+, "Escalation"
+, "Contenimento"
+, "Eradicazione"
+, "Analisi post-incidente"</category><guid>https://it.simeononsecurity.com/checklists/incident-response-checklist/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+Scopri i passaggi chiave e le buone pratiche per migliorare le capacità di risposta agli incidenti e prevenire incidenti di sicurezza in questa guida completa.</description><enclosure url="https://it.simeononsecurity.com/img/cover/incident-response-checklist.webp" length="237252" type="image/webp"/></item><item><title>L'arte della risposta agli incidenti: Migliori pratiche ed esempi del mondo reale</title><link>https://it.simeononsecurity.com/articles/the-art-of-incident-response/</link><pubDate>Sun, 19 Feb 2023 00:00:00 +0000</pubDate><category>
+"risposta agli incidenti"
+, "sicurezza informatica"
+, "NIST"
+, "migliori pratiche"
+, "intelligence sulle minacce"
+, "comunicazione"
+, "analisi post incidente"
+, "Equifax"
+, "NonPetya"
+, "SolarWinds"
+, "Gasdotto Coloniale"
+, "Server Microsoft Exchange"
+, "vulnerabilità"
+, "rilevamento delle intrusioni"
+, "contenimento"
+, "recupero"
+, "preparazione"
+, "attacchi informatici"
+, "criminalità informatica"
+, "incidenti di sicurezza"</category><guid>https://it.simeononsecurity.com/articles/the-art-of-incident-response/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+Imparate le migliori pratiche per la risposta agli incidenti secondo il NIST SP 800-61 Rev. 2 e scoprite esempi reali di strategie efficaci di risposta agli incidenti.</description><enclosure url="https://it.simeononsecurity.com/img/cover/An_illustrated_image_of_a_team_of_cybersecurity_professionals.webp" length="173840" type="image/webp"/></item></channel></rss>
