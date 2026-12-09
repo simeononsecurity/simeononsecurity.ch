@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Criptografía on simeononsecurity</title><image><url>https://es.simeononsecurity.com/img/banner.webp</url><title>Criptografía on simeononsecurity</title><link>https://es.simeononsecurity.com/genre/criptograf%C3%ADa/</link></image><link>https://es.simeononsecurity.com/genre/criptograf%C3%ADa/</link><description>Recent content in Criptografía on simeononsecurity</description><generator>1337 H4X0R RSS GENERATOR</generator><language>es</language><lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://es.simeononsecurity.com/genre/criptograf%C3%ADa/index.xml" rel="self" type="application/rss+xml"/><item><title>¿Qué pasaría si RSA se rompiera hoy?</title><link>https://es.simeononsecurity.com/articles/what-if-rsa-were-broken-today/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><category>
+"Criptografía"
+, "Respuesta a incidentes"</category><guid>https://es.simeononsecurity.com/articles/what-if-rsa-were-broken-today/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+Descubre qué expondría una ruptura práctica de RSA, qué sesiones TLS conservarían la confidencialidad y cómo recuperar certificados, tokens y sistemas de firma.</description><enclosure url="https://es.simeononsecurity.com/img/cover/what-if-rsa-were-broken-today.webp" length="55404" type="image/webp"/></item><item><title>Criptografía poscuántica y RSA: qué migrar y qué sigue bloqueando el despliegue</title><link>https://es.simeononsecurity.com/articles/post-quantum-cryptography-rsa-migration/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><category>
+"Criptografía"
+, "Ciberseguridad"</category><guid>https://es.simeononsecurity.com/articles/post-quantum-cryptography-rsa-migration/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+Compara los riesgos cuánticos de RSA y AES, revisa las estimaciones de ataques a RSA-2048 y planifica una migración poscuántica con TLS, el soporte de proveedores y FIPS 140-3 en cuenta.</description><enclosure url="https://es.simeononsecurity.com/img/cover/post-quantum-cryptography-rsa-migration.webp" length="107862" type="image/webp"/></item><item><title>Funciones de C# inseguras: prácticas de programación segura</title><link>https://es.simeononsecurity.com/articles/unsafe-c-sharp-functions-secure-coding-practices/</link><pubDate>Mon, 25 Sep 2023 00:00:00 +0000</pubDate><category>
+"Desarrollo de software"
+, "Programación en C#"
+, "Ciberseguridad"
+, "Seguridad del código"
+, "Programación segura"
+, "Buenas prácticas de programación"
+, "Vulnerabilidades de software"
+, "Criptografía"
+, "Desarrollo web"
+, "Seguridad de aplicaciones"</category><guid>https://es.simeononsecurity.com/articles/unsafe-c-sharp-functions-secure-coding-practices/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+Alternativas seguras a las funciones de C# inseguras. Aprende a identificar riesgos para la seguridad de la memoria y sustituir operaciones vulnerables.</description><enclosure url="https://es.simeononsecurity.com/img/cover/secure-coding-shield.webp" length="94088" type="image/webp"/></item></channel></rss>

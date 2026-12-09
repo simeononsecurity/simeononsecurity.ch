@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Aplicaciones De Confianza on simeononsecurity</title><image><url>https://es.simeononsecurity.com/img/banner.webp</url><title>Aplicaciones De Confianza on simeononsecurity</title><link>https://es.simeononsecurity.com/tags/aplicaciones-de-confianza/</link></image><link>https://es.simeononsecurity.com/tags/aplicaciones-de-confianza/</link><description>Recent content in Aplicaciones De Confianza on simeononsecurity</description><generator>1337 H4X0R RSS GENERATOR</generator><language>es</language><lastBuildDate>Fri, 11 Aug 2023 00:00:00 +0000</lastBuildDate><atom:link href="https://es.simeononsecurity.com/tags/aplicaciones-de-confianza/index.xml" rel="self" type="application/rss+xml"/><item><title>Lista de verificación de seguridad de dispositivos móviles: guía completa</title><link>https://es.simeononsecurity.com/checklists/mobile-device-security-checklist/</link><pubDate>Fri, 11 Aug 2023 00:00:00 +0000</pubDate><category>
+"Seguridad de dispositivos móviles"
+, "Protección"
+, "Privacidad"
+, "Lista de verificación"
+, "Cifrado de dispositivos"
+, "Permisos de aplicaciones"
+, "Gestión de dispositivos móviles"
+, "Acceso seguro"
+, "Seguridad de red"
+, "Gestión de parches"</category><guid>https://es.simeononsecurity.com/checklists/mobile-device-security-checklist/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+Descubra las medidas esenciales para mejorar la seguridad de sus dispositivos móviles con esta lista de verificación completa, que incluye el cifrado del dispositivo, la gestión de permisos de las aplicaciones y el acceso seguro a la red.</description><enclosure url="https://es.simeononsecurity.com/img/cover/mobile-device-security-checklist.webp" length="178528" type="image/webp"/></item><item><title>Hoy he aprendido más sobre la creación y aplicación de políticas del WDAC</title><link>https://es.simeononsecurity.com/til/2022-05-18/</link><pubDate>Wed, 18 May 2022 00:00:00 +0000</pubDate><category>
+"Automatización"
+, "Seguridad de Windows"
+, "Control de aplicaciones"
+, "Windows Defender"
+, "WDAC"
+, "Powershell"
+, "Protección frente a amenazas"
+, "Windows Server 2019"
+, "Seguridad de las empresas"
+, "Gestión de políticas"
+, "Buenas prácticas de seguridad"</category><guid>https://es.simeononsecurity.com/til/2022-05-18/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+Hoy he aprendido más sobre los condicionales de Ansible y la gestión de variables</description></item></channel></rss>
