@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>GPU ਮਾਈਨਿੰਗ on simeononsecurity</title><image><url>https://pa.simeononsecurity.com/img/banner.webp</url><title>GPU ਮਾਈਨਿੰਗ on simeononsecurity</title><link>https://pa.simeononsecurity.com/genre/gpu-%E0%A8%AE%E0%A8%BE%E0%A8%88%E0%A8%A8%E0%A8%BF%E0%A9%B0%E0%A8%97/</link></image><link>https://pa.simeononsecurity.com/genre/gpu-%E0%A8%AE%E0%A8%BE%E0%A8%88%E0%A8%A8%E0%A8%BF%E0%A9%B0%E0%A8%97/</link><description>Recent content in GPU ਮਾਈਨਿੰਗ on simeononsecurity</description><generator>1337 H4X0R RSS GENERATOR</generator><language>pa</language><lastBuildDate>Sat, 28 Nov 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://pa.simeononsecurity.com/genre/gpu-%E0%A8%AE%E0%A8%BE%E0%A8%88%E0%A8%A8%E0%A8%BF%E0%A9%B0%E0%A8%97/index.xml" rel="self" type="application/rss+xml"/><item><title>NVIDIA GPU ਅਤੇ Suprnova ਨਾਲ Linux ਉੱਤੇ NEB ਦੀ ਮਾਈਨਿੰਗ ਕਿਵੇਂ ਕਰੀਏ</title><link>https://pa.simeononsecurity.com/articles/how-to-mine-neb/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><category>
+"GPU ਮਾਈਨਿੰਗ"
+, "Linux"</category><guid>https://pa.simeononsecurity.com/articles/how-to-mine-neb/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+NEB ਵਾਲਿਟ ਤਿਆਰ ਕਰੋ, Suprminer ਦੀ ਤਸਦੀਕ ਕਰੋ, NVIDIA GPU ਨੂੰ TLS ਰਾਹੀਂ Suprnova ਨਾਲ ਜੋੜੋ ਅਤੇ ਆਪਣੇ ਪਹਿਲੇ ਸਵੀਕਾਰੇ ਸ਼ੇਅਰ ਤੋਂ ਭੁਗਤਾਨ ਤੱਕ ਦਾ ਹਿਸਾਬ ਵੇਖੋ।</description><enclosure url="https://pa.simeononsecurity.com/img/cover/neb-gpu-pool-payout.webp" length="86754" type="image/webp"/></item><item><title>ਤਿੰਨ RTX 3070 ਕਾਰਡਾਂ ਨਾਲ NEB ਅਤੇ Pearl ਮਾਈਨਿੰਗ ਦੀ ਮੁਨਾਫ਼ੇਦਾਰੀ ਦੀ ਤੁਲਨਾ</title><link>https://pa.simeononsecurity.com/articles/neb-vs-pearl-rtx-3070-mining-profitability/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><category>
+"GPU ਮਾਈਨਿੰਗ"
+, "ਕ੍ਰਿਪਟੋ ਮੁਦਰਾ"</category><guid>https://pa.simeononsecurity.com/articles/neb-vs-pearl-rtx-3070-mining-profitability/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+$0.115/kWh ਦੀ ਦਰ ’ਤੇ NEB ਪੂਲ ਵਿੱਚ ਜਮ੍ਹਾਂ ਹੋਏ ਇਨਾਮਾਂ ਦੀ ਤੁਲਨਾ ਉਨ੍ਹਾਂ ਹੀ ਕਾਰਡਾਂ ਲਈ Pearl ਦੇ ਅੰਦਾਜ਼ੇ ਨਾਲ ਕਰੋ। ਜਾਣੋ ਕਿ NEB ਕਿਸ ਕੀਮਤ ’ਤੇ ਬਿਜਲੀ ਦਾ ਖ਼ਰਚ ਪੂਰਾ ਕਰਦਾ ਹੈ ਅਤੇ Pearl ਦੀ FP8 ਤਜਵੀਜ਼ ਦਾ RTX 30 ਅਤੇ 40 ਲਈ ਕੀ ਮਤਲਬ ਹੈ।</description><enclosure url="https://pa.simeononsecurity.com/img/cover/neb-pearl-3070-daily-margin.webp" length="94516" type="image/webp"/></item><item><title>ਸਾਡੇ ਹਾਈਬ੍ਰਿਡ ਏਜੰਟਿਕ AI ਫਲੀਟ ਦੇ ਅੰਦਰ: Hermes, LiteLLM ਅਤੇ Tailscale</title><link>https://pa.simeononsecurity.com/articles/hybrid-agentic-ai-fleet-tailscale-litellm-hermes/</link><pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate><category>
+"ਸਥਾਨਕ AI"
+, "ਸਵੈ-ਹੋਸਟ ਕੀਤਾ AI"
+, "AI ਏਜੰਟ"
+, "AI ਢਾਂਚਾ"
+, "GPU ਮਾਈਨਿੰਗ"</category><guid>https://pa.simeononsecurity.com/articles/hybrid-agentic-ai-fleet-tailscale-litellm-hermes/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+Hermes, LiteLLM, Tailscale Aperture ਅਤੇ Pearl ਮਾਈਨਿੰਗ ਵਾਲੇ ਤਸਦੀਕਸ਼ੁਦਾ lazy-loaded ਸਥਾਨਕ AI ਫਲੀਟ ਅਤੇ ਇਸ ਦੇ T0 ਤੋਂ T4 ਕੰਟਰੋਲ ਪਲੇਨ ਬਾਰੇ ਜਾਣੋ।</description><enclosure url="https://pa.simeononsecurity.com/img/cover/hybrid-agentic-ai-fleet-tailscale-litellm-hermes.webp" length="213706" type="image/webp"/></item><item><title>2026 ਵਿੱਚ Pearl (PRL) ਮਾਈਨਿੰਗ: ਸੈਟਅੱਪ, ਲਾਭਕਾਰੀਤਾ ਅਤੇ ਬਲੌਕਚੇਨ ਦੀ ਵਰਤੋਂ</title><link>https://pa.simeononsecurity.com/articles/pearl-prl-mining-guide-2026/</link><pubDate>Tue, 22 Sep 2026 00:00:00 +0000</pubDate><category>
+"ਕ੍ਰਿਪਟੋਕਰੰਸੀ"
+, "GPU ਮਾਈਨਿੰਗ"
+, "AI ਗਣਨਾ"
+, "DePIN"
+, "ਬਲੌਕਚੇਨ"
+, "Linux"
+, "ਘਰੇਲੂ ਲੈਬ"
+, "ਸਾਜ਼ੋ-ਸਾਮਾਨ"</category><guid>https://pa.simeononsecurity.com/articles/pearl-prl-mining-guide-2026/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+SRBMiner ਨਾਲ Pearl PRL ਮਾਈਨਿੰਗ ਸੈਟਅੱਪ ਕਰੋ, ਲਾਭਦਾਇਕ ਕੰਮ ਦੇ ਸਬੂਤ ਦੀ ਜਾਂਚ ਕਰੋ, ਮਾਰਜਿਨ ਦਾ ਅੰਦਾਜ਼ਾ ਲਗਾਓ ਅਤੇ ਬਲੌਕਚੇਨ ਦੀ ਅਮਲੀ ਵਰਤੋਂ ਪਰਖੋ।</description><enclosure url="https://pa.simeononsecurity.com/img/cover/pearl-blockchain-gpu-mining-matrix-multiplication-2026.webp" length="266670" type="image/webp"/></item><item><title>ਕਈ GPU ਨਾਲ ਕੁਸ਼ਲ Spacemesh ਮਾਈਨਿੰਗ</title><link>https://pa.simeononsecurity.com/other/efficient-spacemesh-mining-multiple-gpus-guide/</link><pubDate>Fri, 18 Aug 2023 00:00:00 +0000</pubDate><category>
+"ਕ੍ਰਿਪਟੋਕਰੰਸੀ"
+, "ਬਲਾਕਚੇਨ"
+, "ਮਾਈਨਿੰਗ"
+, "ਤਕਨਾਲੋਜੀ"
+, "ਵਿਕੇਂਦਰੀਕ੍ਰਿਤ"
+, "GPU ਮਾਈਨਿੰਗ"
+, "ਸਪੇਸ-ਟਾਈਮ ਦਾ ਸਬੂਤ"
+, "ਵਾਤਾਵਰਣ-ਅਨੁਕੂਲ"
+, "ਕ੍ਰਿਪਟੋ ਸੁਝਾਅ"
+, "ਡਿਜੀਟਲ ਸੰਪੱਤੀ"</category><guid>https://pa.simeononsecurity.com/other/efficient-spacemesh-mining-multiple-gpus-guide/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+ਵਾਤਾਵਰਣ-ਅਨੁਕੂਲ PoST ਐਲਗੋਰਿਦਮ ਨਾਲ ਕਈ GPU ਵਰਤ ਕੇ ਆਪਣੀ Spacemesh ਮਾਈਨਿੰਗ ਨੂੰ ਬਿਹਤਰ ਬਣਾਉਣਾ ਅਤੇ ਇਨਾਮ ਵਧਾਉਣਾ ਸਿੱਖੋ।</description><enclosure url="https://pa.simeononsecurity.com/img/cover/spacemesh-mining-gpus.webp" length="204992" type="image/webp"/></item></channel></rss>
