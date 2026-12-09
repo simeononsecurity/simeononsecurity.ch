@@ -1,0 +1,3994 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>simeononsecurity</title><link>https://ar.simeononsecurity.com/</link><description>Recent content on simeononsecurity</description><generator>1337 H4X0R Generator</generator><language>ar</language><lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://ar.simeononsecurity.com/fulltext.xml" rel="self" type="application/rss"/><item><title>RayScout على Orbic RC400L: مراقبة Wi-Fi والشبكات الخلوية</title><link>https://ar.simeononsecurity.com/articles/rayscout-orbic-rc400l-rf-monitoring/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://ar.simeononsecurity.com/articles/rayscout-orbic-rc400l-rf-monitoring/</guid><description>تعرّف على طريقة جمع RayScout بين رصد Wi-Fi والشبكات الخلوية على Orbic RC400L وتنبيهات EFF Rayhunter.</description><content:encoded><![CDATA[
+        
+            <img src="https://ar.simeononsecurity.com/img/cover/rayscout-orbic-rc400l-rf-monitoring.webp">
+            
+        
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/rayscout-orbic-rc400l-rf-monitoring/">Read the full article at https://ar.simeononsecurity.com/</a>
+
+        <p>يحوّل RayScout جهاز Orbic RC400L إلى لوحة محلية لرصد Wi-Fi والشبكات الخلوية. يعمل مشروع Go المستقل من AnubisDarkwatch إلى جانب EFF Rayhunter ويجلب تنبيهات محددة من Rayhunter. فائدته الأساسية هي توفير السياق. ترى البيئة اللاسلكية القريبة ونتائج Rayhunter في مكان واحد، ثم تفتح Rayhunter لمراجعة تسجيل الإشارات الخلوية الأصلي. 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="مشروع RayScout">
+    <meta itemprop="url" content="https://github.com/anubisdarkwatch/RayScout">
+    <a href="https://github.com/anubisdarkwatch/RayScout"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >مشروع RayScout</a>
+</span>
+</p>
+<p>إذا كان بحثك يقتصر على مراقبة الشبكات الخلوية، فابدأ بـ Rayhunter. أضف RayScout عندما تساعدك ملاحظات Wi-Fi أو عمليات التصدير المرتبطة بالموقع أو مستشعرات Bluetooth الاختيارية على الإجابة عن سؤال محدد. يستعرض هذا الدليل الإصدار 1.0.1 من RayScout، الصادر في 2 ديسمبر 2026. تستند الميزات أدناه إلى المصدر المعلّم ووثائق المشروع. 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="RayScout 1.0.1">
+    <meta itemprop="url" content="https://github.com/anubisdarkwatch/RayScout/releases/tag/v1.0.1">
+    <a href="https://github.com/anubisdarkwatch/RayScout/releases/tag
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/rayscout-orbic-rc400l-rf-monitoring/">Read More at https://ar.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>التشفير ما بعد الكمي وRSA: ما الذي يجب ترحيله وما الذي لا يزال يعرقل النشر</title><link>https://ar.simeononsecurity.com/articles/post-quantum-cryptography-rsa-migration/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://ar.simeononsecurity.com/articles/post-quantum-cryptography-rsa-migration/</guid><description>قارن مخاطر الحوسبة الكمية على RSA وAES، وراجع تقديرات الهجمات على RSA-2048، وخطط للترحيل إلى التشفير ما بعد الكمي مع مراعاة TLS ودعم المورّدين وFIPS 140-3.</description><content:encoded><![CDATA[
+        
+            <img src="https://ar.simeononsecurity.com/img/cover/post-quantum-cryptography-rsa-migration.webp">
+            
+        
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/post-quantum-cryptography-rsa-migration/">Read the full article at https://ar.simeononsecurity.com/</a>
+
+        <p><strong>التشفير ما بعد الكمي (PQC)</strong> يستبدل خوارزميات المفتاح العام التي يستطيع حاسوب كمي قوي بما يكفي كسر أسسها الرياضية. يأتي تحسن الأمان من تغيير المسألة الصعبة. يعتمد RSA على صعوبة تحليل عدد صحيح كبير إلى عوامله. أما <strong>ML-KEM</strong>، معيار NIST لإقامة المفاتيح ما بعد الكمية، فيعتمد على مسألة شبكية لا يُعرف لها هجوم عملي عند المعلمات المعيارية. يؤدي التشفير المتماثل الحديث مثل AES وظيفة مختلفة ويظل جزءًا من التصميم. 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="نظرة عامة من NIST على التشفير ما بعد الكمي">
+    <meta itemprop="url" content="https://www.nist.gov/cybersecurity/what-post-quantum-cryptography">
+    <a href="https://www.nist.gov/cybersecurity/what-post-quantum-cryptography"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >نظرة عامة من NIST على التشفير ما بعد الكمي</a>
+</span>
+ · 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="خارطة انتقال NIST">
+    <meta itemprop="url" content="https://csrc.nist.gov/pubs/ir/8547/final">
+    <a href="https://csrc.nist.gov/pubs/ir/8547/final"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >خارطة انتقال NIST</a>
+</span>
+</p>
+<
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/post-quantum-cryptography-rsa-migration/">Read More at https://ar.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>تثبيت RayScout على Orbic RC400L باستخدام وصول USB مصرّح به</title><link>https://ar.simeononsecurity.com/articles/install-rayscout-orbic-rc400l/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://ar.simeononsecurity.com/articles/install-rayscout-orbic-rc400l/</guid><description>شغّل العرض التجريبي لـ RayScout أو ثبّت المحور على Orbic RC400L مع صلاحية إدارية مصرّح بها عبر USB.</description><content:encoded><![CDATA[
+        
+            <img src="https://ar.simeononsecurity.com/img/cover/install-rayscout-orbic-rc400l.webp">
+            
+        
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/install-rayscout-orbic-rc400l/">Read the full article at https://ar.simeononsecurity.com/</a>
+
+        <p>ثبّت RayScout بنسخ محور ARMv7 الخاص بالمشروع إلى Orbic RC400L، على أن <strong>تكون جلسة تصحيح USB الحالية مخوّلة مسبقًا بصلاحيات المسؤول</strong>. شغّل المحور في المقدمة وافتح لوحة المعلومات عبر إعادة توجيه USB. إذا كان جهاز Orbic بإعداداته الأصلية أو لم يكن الجهاز يملك صلاحية إدارية مسبقة، فابدأ بعرض سطح المكتب التجريبي أدناه. يعرض الواجهة نفسها مع ملاحظات محاكاة.</p>
+<p>يتناول هذا الدليل الإصدار <strong>v1.0.1</strong>. ملفات سطح المكتب التنفيذية هي مثبتات لأنظمة التشغيل الخاصة بها. الملف المنفصل <code>rayscout-linux-armv7</code> هو ملف المحور الثنائي المستخدم هنا. تختلف خيارات القوائم بين المثبّت وملف README المرتبط بالوسم، ويعتمد مثبّت الشبكة على مسار وصول ذي امتيازات إلى الجهاز. تستخدم خطوات النسخ المباشر أدناه جلسة USB الحالية. تمت مراجعتها مقابل المصدر المرتبط بالوسم. لم يُتحقق بعد من التشغيل على الجهاز. 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="إصدار RayScout v1.0.1">
+    <meta itemprop="url" content="https://github.com/anubisdarkwatch/RayScout/releases/tag/v1.0.1">
+    <a href="https://github.com/anubisdarkwatch/RayScout/releases/tag/v1.0.1"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >إصدار RayScout v1.0.1</a>
+</span>
+</p>
+<h2 id="تحقق-من-الجهاز-ونزل-الملفات">
+  <a href="#%d8%aa%d8%ad%d9%82%d9%82-%d9%85%d9%86-%d8%a7%d9%84%d8%ac%d9%87%d8%a7%d8%b2-%d9%88%d9%86%d8%b2%d9%84-%d8%a7%d9%84%d9%85%d9%84%d9%81%d8%a7%d8%aa" title="تحقّق من الجهاز ونز�
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/install-rayscout-orbic-rc400l/">Read More at https://ar.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>ما الذي يراه صاحب العمل في Microsoft 365: Teams والملفات وCopilot</title><link>https://ar.simeononsecurity.com/articles/microsoft-365-employee-monitoring/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://ar.simeononsecurity.com/articles/microsoft-365-employee-monitoring/</guid><description>تعرّف على من يستطيع رؤية حضور Teams وملفات العمل والمحادثات المحذوفة ومطالبات Copilot في Microsoft 365، وما يتغير على الجهاز المُدار.</description><content:encoded><![CDATA[
+        
+            <img src="https://ar.simeononsecurity.com/img/cover/microsoft-365-employee-monitoring.webp">
+            
+        
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/microsoft-365-employee-monitoring/">Read the full article at https://ar.simeononsecurity.com/</a>
+
+        <p>لدى صاحب العمل عدة طرق للاطلاع على <strong>النشاط والمحتوى في حساب Microsoft 365 الخاص بالعمل</strong>. قد يرى منظّم اجتماع Teams وقت انضمامك إليه. وقد يرى شخص مُعيّن له دور إعداد التقارير عدد رسائلك، كما يمكن لمحقق امتثال يملك الأذونات المناسبة استرجاع الرسائل المحفوظة بموجب سياسة احتفاظ. لكل عرض غرض مختلف، ويتوقف ما يظهر على <strong>من لديه حق الوصول، والإعدادات المطبقة، والبيانات التي لا تزال موجودة</strong>. 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="تقارير استخدام Microsoft 365">
+    <meta itemprop="url" content="https://learn.microsoft.com/en-us/microsoft-365/admin/activity-reports/activity-reports">
+    <a href="https://learn.microsoft.com/en-us/microsoft-365/admin/activity-reports/activity-reports"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >تقارير استخدام Microsoft 365</a>
+</span>
+ · 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="سياسة حضور اجتماعات Teams">
+    <meta itemprop="url" content="https://learn.microsoft.com/en-us/microsoftteams/teams-analytics-and-reports/meeting-attendance-report">
+    <a href="https://learn.microsoft.com/en-us/microsoftteams/teams-analytics-and-reports/meeting-attendance-report"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+      
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/microsoft-365-employee-monitoring/">Read More at https://ar.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>ماذا لو كُسر RSA اليوم؟</title><link>https://ar.simeononsecurity.com/articles/what-if-rsa-were-broken-today/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://ar.simeononsecurity.com/articles/what-if-rsa-were-broken-today/</guid><description>تعرّف على ما قد يكشفه اختراق عملي لـ RSA، وجلسات TLS التي ستظل سرية، وكيفية استعادة الشهادات والرموز وأنظمة التوقيع.</description><content:encoded><![CDATA[
+        
+            <img src="https://ar.simeononsecurity.com/img/cover/what-if-rsa-were-broken-today.webp">
+            
+        
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/what-if-rsa-were-broken-today/">Read the full article at https://ar.simeononsecurity.com/</a>
+
+        <p>إذا أثبت أحدهم وجود طريقة موثوقة وميسورة التكلفة لاستخراج المفاتيح الخاصة لـ RSA من المفاتيح العامة المعتادة، فستحتاج مسألتان إلى اهتمام فوري. <strong>قد تصبح البيانات المسجّلة المحمية بنقل المفاتيح عبر RSA قابلة للقراءة. وقد تقبل الأنظمة التي تعتمد على توقيعات RSA هويات أو رموزاً أو تحديثات مزوّرة.</strong> ستظل جلسات TLS السابقة التي استخدمت تبادل Diffie-Hellman المؤقت سرية أمام استخراج مفاتيح RSA وحده، بشرط بقاء التبادل آمناً وبقاء أسرار الجلسة خاصة. 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="RFC 10015، نقل المفاتيح في TLS القديم">
+    <meta itemprop="url" content="https://www.rfc-editor.org/rfc/rfc10015.html">
+    <a href="https://www.rfc-editor.org/rfc/rfc10015.html"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >RFC 10015، نقل المفاتيح في TLS القديم</a>
+</span>
+ · 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="RFC 9846، TLS 1.3">
+    <meta itemprop="url" content="https://www.rfc-editor.org/rfc/rfc9846.html">
+    <a href="https://www.rfc-editor.org/rfc/rfc9846.html"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >RFC 9846، TLS 1.3</a>
+</span>
+</p>
+<p>هذا سيناريو افتراض�
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/what-if-rsa-were-broken-today/">Read More at https://ar.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>مختبر خصوصية Orbic RC400L باستخدام Rayhunter وDagShell وRayScout</title><link>https://ar.simeononsecurity.com/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://ar.simeononsecurity.com/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/</guid><description>أعد مختبر خصوصية على Orbic RC400L واختبر لوحات Rayhunter وDagShell وRayScout المحلية.</description><content:encoded><![CDATA[
+        
+            <img src="https://ar.simeononsecurity.com/img/cover/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab.webp">
+            
+        
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/">Read the full article at https://ar.simeononsecurity.com/</a>
+
+        <p>يجمع Orbic RC400L ثلاث وظائف في نقطة اتصال LTE بحجم الجيب. يرصد <strong>EFF Rayhunter</strong> إشارات خلوية غير معتادة. ويعرض <strong>DagShell</strong> الواجهات والمسارات وحالة اتصال نقطة الاتصال. ويضيف <strong>RayScout</strong> ملاحظات عن Wi-Fi والخلية التي تخدم الجهاز، ويلخص تنبيهات Rayhunter. تساعدك هذه العروض الثلاثة في مختبر اختبار اختراق خاص على توثيق أجهزتك وفهم الطبقة التي أصدرت النتيجة.</p>
+<p>ابدأ بوحدة مجهزة أو بوصول مصرح به مسبقاً. افحص خدمة واحدة في كل مرة وسجل ما يعمل بعد إعادة التشغيل. يوثق مطور RayScout تشغيله جنباً إلى جنب مع Rayhunter وDagShell اختيارياً. تمت مقارنة الإعداد الثلاثي الموصوف هنا بوثائق المشاريع وشيفرتها المصدرية. ما زال الأداء والاستقرار على وحدة واحدة بحاجة إلى اختبار على الجهاز نفسه. 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="وثائق RayScout v1.0.1">
+    <meta itemprop="url" content="https://github.com/anubisdarkwatch/RayScout/tree/v1.0.1">
+    <a href="https://github.com/anubisdarkwatch/RayScout/tree/v1.0.1"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >وثائق RayScout v1.0.1</a>
+</span>
+</p>
+<h2 id="ثلاث-أدوات-وثلاث-لوحات-محلية">
+  <a href="#%d8%ab%d9%84%d8%a7%d8%ab-%d8%a3%d8%af%d9%88%d8%a7%d8%aa-%d9%88%d8%ab%d9%84%d8%a7%d8%ab-%d9%84%d9%88%d8%ad%d8%a7%d8%aa-%d9%85%d8%ad%d9%84%d9%8a%d8%a9" title="ثلاث أدوات وثلاث لوحات محلية">ثلاث أدوات وثلاث لوحات محلية</a>
+  <a href="#%d8%ab%d9%84%d8%a7%d8%ab-%d8%a3%d8%af%d9%88%d8%a7%d8%aa-%d9%88%d8%ab%d9%84%d8%a7%d8%ab-%d9%84%d9%88%d8%ad%d8%a7%
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/">Read More at https://ar.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>اختبارات أداء NVIDIA RTX PRO Blackwell للذكاء الاصطناعي المحلي: من 16 إلى 96 غيغابايت</title><link>https://ar.simeononsecurity.com/articles/rtx-pro-blackwell-local-ai-benchmarks/</link><pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate><guid>https://ar.simeononsecurity.com/articles/rtx-pro-blackwell-local-ai-benchmarks/</guid><description>قارن أداء 5 بطاقات RTX PRO Blackwell في المحادثة المحلية وتوليد الفيديو وتشغيل وكلاء البرمجة بالتزامن. تعرّف على الحالات التي تتغير فيها النتائج مع سعات ذاكرة رسومية تبلغ 24 و32 و48 و96 غيغابايت.</description><content:encoded><![CDATA[
+        
+            <img src="https://ar.simeononsecurity.com/img/cover/rtx-pro-blackwell-local-ai-benchmarks.webp">
+            
+        
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/rtx-pro-blackwell-local-ai-benchmarks/">Read the full article at https://ar.simeononsecurity.com/</a>
+
+        <p>أكتفي ببطاقة <strong>RTX PRO 4500 بسعة 32 غيغابايت</strong> لمحطة عمل تُستخدم للمحادثة المحلية وتوليد الفيديو. فقد شغّلت بطاقة 24 غيغابايت نموذجًا يضم 27 مليار معلمة بدقة 4 بت، بينما اتسعت بطاقة 32 غيغابايت لنسخة النموذج بدقة 8 بت وأتمّت مهام الفيديو التسع. ولم يُتح الانتقال إلى 48 غيغابايت تحميل أي نموذج إضافي من النماذج الثمانية المختبرة بالكامل في ذاكرة البطاقة، لكنه رفع عدد وكلاء البرمجة المتزامنين <strong>من 9 إلى 16</strong>. 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="اختبارات الأداء التي أجراها أليكس زيسكيند">
+    <meta itemprop="url" content="#references">
+    <a href="#references"
+    
+        rel="follow me"
+    >اختبارات الأداء التي أجراها أليكس زيسكيند</a>
+</span>
+</p>
+<p>يتوقف قرار الشراء على ما تحتاج إلى استيعابه في الذاكرة في الوقت نفسه. إذا كانت البطاقة لمستخدم واحد، فاختر سعتها بحسب نموذجك أو أكثر مهام التصيير تطلبًا. أما للخادم المشترك، فاحسب احتياجات المحادثات إلى جانب أوزان النموذج. يتيح خادم النموذج للمستخدمين مشاركة نسخة واحدة من الأوزان، فيما تحتاج كل محادثة نشطة إلى ذاكرة خاصة بموجّهها وإجابتها.</p>
+<h2 id="ما-مقدار-الذاكرة-التي-يحتاج-إليها-وكيل-البرمجة">
+  <a href="#%d9%85%d8%a7-%d9%85%d9%82%d8%af%d8%a7%d8%b1-%d8%a7%d9%84%d8%b0%d8%a7%d9%83%d8%b1%d8%a9-%d8%a7%d9%84%d8%aa%d9%8a-%d9%8a%d8%ad%d8%aa%d8%a7%d8%ac-%d8%a5%d9%84%d9%8a%d9%87%d8%a7-%d9%88%d9%83%d9%8a%d9%84-%d8%a7%d9%84%d8%a8%d8%b1%d9%85%d8%ac%d8%a9" title="ما مقدار الذاكرة ال�
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/rtx-pro-blackwell-local-ai-benchmarks/">Read More at https://ar.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>كيفية تشغيل نموذج لغوي واحد على هاتفَي أندرويد قديمين</title><link>https://ar.simeononsecurity.com/articles/run-one-llm-on-two-android-phones/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://ar.simeononsecurity.com/articles/run-one-llm-on-two-android-phones/</guid><description>اربط هاتفين يعملان بنظام أندرويد باستخدام PrivateLM، ثم قدّر زمن التحميل ومعدل توليد الرموز في الثانية عبر RPC في llama.cpp، استنادًا إلى قياسات معدل معالجة الأوزان في الهاتفين وسرعة وصلة مفترضة قدرها 1 Gb/s.</description><content:encoded><![CDATA[
+        
+            <img src="https://ar.simeononsecurity.com/img/cover/two-android-phones-one-model.webp">
+            
+        
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/run-one-llm-on-two-android-phones/">Read the full article at https://ar.simeononsecurity.com/</a>
+
+        <p><strong>يمكن لهاتفَي أندرويد قديمين تشغيل نموذج لغوي واحد معًا.</strong> في PrivateLM، يفتح أحد الهاتفين ملف النموذج ويدير المحادثة. ويحتفظ الآخر ببعض الأوزان في ذاكرة RAM ويجري العمليات الحسابية بمعالجه. ابدأ بنموذج صغير يتسع له الهاتف الأول. أرسل الطلب نفسه بوجود الهاتف الثاني وبدونه، ثم قارن زمن الرد وتحقق من توزيع الذاكرة. إذا كان لديك حاسوب محمول أو مكتبي احتياطي، أو هاتف تريد استخدامه كشاشة للمحادثة فقط، فراجع 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="كيفية اختيار دور للأجهزة القديمة في إعداد ذكاء اصطناعي خاص">
+    <meta itemprop="url" content="/articles/private-ai-server-old-laptops-phones/">
+    <a href="/articles/private-ai-server-old-laptops-phones/"
+    
+        rel="follow me"
+    >كيفية اختيار دور للأجهزة القديمة في إعداد ذكاء اصطناعي خاص</a>
+</span>
+.</p>
+<h2 id="جهز-الهاتفين">
+  <a href="#%d8%ac%d9%87%d8%b2-%d8%a7%d9%84%d9%87%d8%a7%d8%aa%d9%81%d9%8a%d9%86" title="جهّز الهاتفين">جهّز الهاتفين</a>
+  <a href="#%d8%ac%d9%87%d8%b2-%d8%a7%d9%84%d9%87%d8%a7%d8%aa%d9%81%d9%8a%d9%86" class="h-anchor" aria-hidden="true" title="جهّز الهاتفين">#</a>
+</h2>
+<p>يجب أن يعمل كلا الهاتفين بإصدار أندرويد 9 أو أحدث مبنيّ لمعمارية ARM ‏64 بت. اختر الهاتف الأسرع والأوفر ذاكرةً متاحة ليكون المنسّق. امنع الهاتفين من الدخول في وضع السكون خلال التجربة الأولى. تستند الخطوات أدناه إلى إصدار PrivateLM المخصص لعناقيد هواتف أندرويد وإلى شفرته المصدرية. أما قياسات السرعة الواردة ل
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/run-one-llm-on-two-android-phones/">Read More at https://ar.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>كيفية تعدين NEB على Linux باستخدام وحدة معالجة رسومات NVIDIA ومجمّع Suprnova</title><link>https://ar.simeononsecurity.com/articles/how-to-mine-neb/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://ar.simeononsecurity.com/articles/how-to-mine-neb/</guid><description>أعِدّ محفظة NEB، وتحقّق من Suprminer، وصِل وحدة معالجة رسومات NVIDIA بمجمّع Suprnova عبر TLS، وتابع أول حصة مقبولة حتى صرف مكافأتها.</description><content:encoded><![CDATA[
+        
+            <img src="https://ar.simeononsecurity.com/img/cover/neb-gpu-pool-payout.webp">
+            
+        
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/how-to-mine-neb/">Read the full article at https://ar.simeononsecurity.com/</a>
+
+        <p><strong>لتعدين Neural Engine Byte (NEB) على Linux، أدخِل عنوان الاستلام العام لمحفظة NEB في Suprminer واتصل بمنفذ TLS رقم 7806 المخصّص للتعدين ضمن مجمّع Suprnova.</strong> أول مؤشر يُعتدّ به هو ظهور حصة مقبولة في برنامج التعدين. والمؤشر الثاني هو ظهور عامل تعدين تحت العنوان نفسه في المجمّع. اجتازت ثلاث بطاقات GeForce RTX 3070 التحقّقين في اختبارنا في نوفمبر 2026. 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="دليل إعداد Suprnova">
+    <meta itemprop="url" content="https://neb.suprnova.cc/StartMining.html">
+    <a href="https://neb.suprnova.cc/StartMining.html"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >دليل إعداد Suprnova</a>
+</span>
+</p>
+<h2 id="أهم-النقاط">
+  <a href="#%d8%a3%d9%87%d9%85-%d8%a7%d9%84%d9%86%d9%82%d8%a7%d8%b7" title="أهم النقاط">أهم النقاط</a>
+  <a href="#%d8%a3%d9%87%d9%85-%d8%a7%d9%84%d9%86%d9%82%d8%a7%d8%b7" class="h-anchor" aria-hidden="true" title="أهم النقاط">#</a>
+</h2>
+<ul>
+<li>أعطِ المجمّع <strong>عنوان الاستلام العام</strong> فقط. احتفظ بملف المحفظة المشفّر وكلمة مروره على حاسوب موثوق.</li>
+<li>تحقّق من ظهور <strong>حصة مقبولة على كل وحدة معالجة رسومات اخترتها</strong> ومن ظهور اسم عامل التعدين على Suprnova.</li>
+<li>تابع انتقال المكافآت من <strong>غير مؤكدة إلى قابلة للصرف</strong> قبل احتساب العملات القابلة للإنفاق.</li>
+</ul>
+<h2 id="قبل-البدء">
+  <a href="#%d9%82%d8%a8%d9%84-%d8%a7%d9%84%d8%a8%d8%af%d8%a1" title="قبل البدء">قبل البدء</a>
+  <a href="#%d9%82%d8%a8%d9%84-%d8%a7%d9%84%d8%a8%d8%af%d8%a1" class="h-anchor" aria-
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/how-to-mine-neb/">Read More at https://ar.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>ما الحواسيب المحمولة والمكتبية والهواتف القديمة التي تستحق إعادة استخدامها لتشغيل الذكاء الاصطناعي بخصوصية؟</title><link>https://ar.simeononsecurity.com/articles/private-ai-server-old-laptops-phones/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://ar.simeononsecurity.com/articles/private-ai-server-old-laptops-phones/</guid><description>استخدم llama.cpp RPC لتوزيع نموذج على حاسوبين كي تتسع له ذاكرتهما، وقارن خيارات Ollama، وقِس سرعة معالجة المدخلات وهامش الذاكرة المتاح والقدرة الكهربائية على عتاد فائض.</description><content:encoded><![CDATA[
+        
+            <img src="https://ar.simeononsecurity.com/img/cover/private-ai-spare-device-roles.webp">
+            
+        
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/private-ai-server-old-laptops-phones/">Read the full article at https://ar.simeononsecurity.com/</a>
+
+        <p><strong>نموذج واحد على حاسوبين؟</strong> شغّل <code>llama-server</code> على الجهاز الذي يحوي ملف النموذج، وشغّل عامل llama.cpp RPC على الجهاز الآخر. يحتفظ العامل بجزء من النموذج وينفّذ حساباته بعتاده الخاص. في الإصدار الرسمي من Ollama، يتيح لك خادم ثانٍ إرسال طلب كامل إلى جهاز آخر. اختر بين النهجين بحسب ما ينقصك: ذاكرة تتسع لنموذج واحد، أو وقت لمعالجة مدخل طويل، أو سعة لخدمة مستخدم ثانٍ.</p>
+<p><strong>ابدأ بأسرع حاسوب تملكه بالفعل.</strong> جرّب طلبًا فعليًا على نموذج محلي، ثم حدّد المشكلة التي سيحلّها جهاز ثانٍ. يبرّر الحاسوب المحمول الاحتياطي استهلاكه للكهرباء إذا أنجز تفريغ التسجيلات فيما يتولى الحاسوب المكتبي الدردشة. ويكون تقسيم النموذج بين الجهازين مجديًا إذا كانت الذاكرة المتاحة للاستخدام غير كافية في كل منهما على حدة، وظلّت سرعة الرد بعد التقسيم كافية لمهمتك. وغالبًا ما يفيد الهاتف القديم بصفته جهازًا عميلًا.</p>
+<h2 id="تحقق-مما-يتسع-له-جهاز-واحد">
+  <a href="#%d8%aa%d8%ad%d9%82%d9%82-%d9%85%d9%85%d8%a7-%d9%8a%d8%aa%d8%b3%d8%b9-%d9%84%d9%87-%d8%ac%d9%87%d8%a7%d8%b2-%d9%88%d8%a7%d8%ad%d8%af" title="تحقّق مما يتسع له جهاز واحد">تحقّق مما يتسع له جهاز واحد</a>
+  <a href="#%d8%aa%d8%ad%d9%82%d9%82-%d9%85%d9%85%d8%a7-%d9%8a%d8%aa%d8%b3%d8%b9-%d9%84%d9%87-%d8%ac%d9%87%d8%a7%d8%b2-%d9%88%d8%a7%d8%ad%d8%af" class="h-anchor" aria-hidden="true" title="تحقّق مما يتسع له جهاز واحد">#</a>
+</h2>
+<p>ثلاثة هواتف بذاكرة 8 GB لكل منها وحاسوب محمول بذاكرة 16 GB تعطي في المجموع <strong>40 GB من ذاكرة RAM المركّبة</strong>. لا يرى التطبيق على الحاسوب المحمول سوى ذاكرة ذلك الحاسوب. ويحتاج نظام التشغيل والبرامج الأخرى إلى حصة منها. وتحتاج بيئة تشغيل النموذج إلى مساحة لأوزانه ومخازنه الم
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/private-ai-server-old-laptops-phones/">Read More at https://ar.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>مقارنة ربحية تعدين NEB وPearl باستخدام ثلاث بطاقات RTX 3070</title><link>https://ar.simeononsecurity.com/articles/neb-vs-pearl-rtx-3070-mining-profitability/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://ar.simeononsecurity.com/articles/neb-vs-pearl-rtx-3070-mining-profitability/</guid><description>قارن أرصدة NEB في مجمع التعدين بتقدير عائد Pearl على البطاقات نفسها عند تعرفة $0.115/كيلوواط ساعة. تعرّف على سعر التعادل لعملة NEB وما يعنيه مقترح FP8 من Pearl لسلسلتي RTX 30 وRTX 40.</description><content:encoded><![CDATA[
+        
+            <img src="https://ar.simeononsecurity.com/img/cover/neb-pearl-3070-daily-margin.webp">
+            
+        
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/neb-vs-pearl-rtx-3070-mining-profitability/">Read the full article at https://ar.simeononsecurity.com/</a>
+
+        <p>حققت Pearl <strong>أعلى هامش ربح يومي مقدّر بعد تكلفة كهرباء البطاقات</strong> على بطاقاتنا الثلاث من طراز RTX 3070. عند تعرفة $0.115/كيلوواط ساعة، بلغ هامش تجربة Neural Engine Byte ‏(NEB) <strong>$1.01 يوميًا بعد خصم تكلفة كهرباء البطاقات</strong>، أو <strong>$1.25</strong> إذا نضجت جميع المكافآت غير المؤكدة. وبلغ الهامش المقدّر لتعدين Pearl ‏(PRL) على البطاقات نفسها <strong>$2.81 يوميًا</strong>. غطّى عائد NEB في هذه التجربة تكلفة الكهرباء التي استهلكتها البطاقات، وهو ما يبرر إعادة النظر فيها إذا فقد تعدين Pearl جدواه الاقتصادية. ولا يشمل الهامش ثمن شراء البطاقات.</p>
+<h2 id="عائد-تعدين-neb-بثلاث-بطاقات-rtx-3070">
+  <a href="#%d8%b9%d8%a7%d8%a6%d8%af-%d8%aa%d8%b9%d8%af%d9%8a%d9%86-neb-%d8%a8%d8%ab%d9%84%d8%a7%d8%ab-%d8%a8%d8%b7%d8%a7%d9%82%d8%a7%d8%aa-rtx-3070" title="عائد تعدين NEB بثلاث بطاقات RTX 3070">عائد تعدين NEB بثلاث بطاقات RTX 3070</a>
+  <a href="#%d8%b9%d8%a7%d8%a6%d8%af-%d8%aa%d8%b9%d8%af%d9%8a%d9%86-neb-%d8%a8%d8%ab%d9%84%d8%a7%d8%ab-%d8%a8%d8%b7%d8%a7%d9%82%d8%a7%d8%aa-rtx-3070" class="h-anchor" aria-hidden="true" title="عائد تعدين NEB بثلاث بطاقات RTX 3070">#</a>
+</h2>
+<p>عند <strong>الساعة 7:38 مساءً بتوقيت وسط الولايات المتحدة، يوم 28 نوفمبر 2026</strong>، كان قد مضى نحو 22.13 ساعة على بدء اختبار Suprnova. مثّل عامل تعدين واحد البطاقات الثلاث في المجمّع. وأظهرت واجهة برمجة تطبيقات الحساب في Suprnova <strong>3.17454 NEB مدفوعة، و0.86145 NEB مؤكدة بانتظار الدفع، و0.51558 NEB غير مؤكدة</strong>.</p>
+<p>تبلغ قيمة <code>totalBalance</code> في واجهة برمجة تطبيقات المجمع 4.03599 NEB، وتشمل الدفعات السابقة. وبإضافة الأرصدة التي لم تنضج بعد، يصل إجمالي ما كسبه الحساب في المجمع حتى ذلك الوقت إلى 4.55157 NEB. وتشمل هذه الأرصدة أيضًا عائد تشغيلين قصيرين للإعداد سبقا جلسة الق�
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/neb-vs-pearl-rtx-3070-mining-profitability/">Read More at https://ar.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>هل يسفر إثبات التدريب في NEB عن نتائج علمية مفيدة؟</title><link>https://ar.simeononsecurity.com/articles/neb-blockchain-proof-of-training/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://ar.simeononsecurity.com/articles/neb-blockchain-proof-of-training/</guid><description>قيّم سلسلة كتل NEB في ضوء نموذجي Kepler وTESS، وإخفاق النموذج في اختبار ضابط على نجوم خافتة، والأدلة اللازمة لاستمرار استخدامه علميًا.</description><content:encoded><![CDATA[
+        
+            <img src="https://ar.simeononsecurity.com/img/cover/neb-tess-eclipse-control.webp">
+            
+        
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/neb-blockchain-proof-of-training/">Read the full article at https://ar.simeononsecurity.com/</a>
+
+        <p>ينتج مشروع Neural Engine Byte (NEB) <strong>نماذج متاحة للفحص المستقل</strong>. ويبيّن أقوى اختبار نشره المشروع أيضًا حدود فائدة النموذج. فقد رصد نموذج NEB الخاص بالقمر الاصطناعي لمسح الكواكب الخارجية العابرة (TESS) 223 حالة كسوف من أصل 250 في إشارات تلسكوبية استُبعدت من التدريب. وفي عينة من نجوم أشد خفوتًا، أشار النموذج نفسه إلى حالات كسوف محتملة في اختبار ضابط للضوضاء أكثر مما أشار إليه في الرصد الفعلي. وتبرر هذه النتائج لعالم الفلك تجربة نموذج مجاني. أما لمن يدرس تكلفة الكهرباء اللازمة للتعدين على مدى سنوات، فهي لا تثبت وجود طلب على مخرجات النموذج. 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="تجربة المشروع على بيانات TESS والاختبار الضابط">
+    <meta itemprop="url" content="https://github.com/SilasEigen/neb/blob/v1.0.11/science/tess-faint/README.md">
+    <a href="https://github.com/SilasEigen/neb/blob/v1.0.11/science/tess-faint/README.md"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >تجربة المشروع على بيانات TESS والاختبار الضابط</a>
+</span>
+</p>
+<h2 id="ما-الذي-يخلفه-إثبات-التدريب-في-neb-بعد-كل-كتلة">
+  <a href="#%d9%85%d8%a7-%d8%a7%d9%84%d8%b0%d9%8a-%d9%8a%d8%ae%d9%84%d9%81%d9%87-%d8%a5%d8%ab%d8%a8%d8%a7%d8%aa-%d8%a7%d9%84%d8%aa%d8%af%d8%b1%d9%8a%d8%a8-%d9%81%d9%8a-neb-%d8%a8%d8%b9%d8%af-%d9%83%d9%84-%d9%83%d8%aa%d9%84%d8%a9" title="ما الذي يخلّفه إثبات التدريب في NEB بعد كل كتلة؟">ما الذي يخلّفه إثبات التدريب في NEB بعد كل كتلة؟</a>
+  <a href="#%d9%85%d8%a7-%d8%a7%d9%84%d8%b0%d9
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/neb-blockchain-proof-of-training/">Read More at https://ar.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>التراجع من Home Assistant Core 2026.11 إلى 2026.10.4: إصلاح إصدار تخزين HTTP 3</title><link>https://ar.simeononsecurity.com/articles/home-assistant-yellow-core-rollback-http-recovery/</link><pubDate>Sun, 15 Nov 2026 00:00:00 +0000</pubDate><guid>https://ar.simeononsecurity.com/articles/home-assistant-yellow-core-rollback-http-recovery/</guid><description>أصلح خطأ إصدار تخزين HTTP 3 بعد رجوع Home Assistant Core 2026.11 إلى 2026.10.4 على Yellow. يتضمن أوامر محمية ومخرجات جرى التحقق منها.</description><content:encoded><![CDATA[
+        
+            <img src="https://ar.simeononsecurity.com/img/cover/home-assistant-yellow-core-rollback-http-recovery.webp">
+            
+        
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/home-assistant-yellow-core-rollback-http-recovery/">Read the full article at https://ar.simeononsecurity.com/</a>
+
+        <p>أعاد فشل تحديث Home Assistant Core 2026.11 جهاز Yellow CM4 لدي إلى الإصدار 2026.10.4. ظل Yellow متاحًا عبر الشبكة، لكنه توقف عن عرض لوحة التحكم. ترك التراجع ملف إعدادات HTTP بإصدار تخزين 3.1، بينما يدعم Core 2026.10.4 الإصدار 2.2. احتفظت بالملف، وحولت نسخة منه ضمن فحوص صارمة، وأعدت الوصول عبر HTTP، ثم حدثت Core إلى 2026.11.1.</p>
+<h2 id="أهم-النقاط">
+  <a href="#%d8%a3%d9%87%d9%85-%d8%a7%d9%84%d9%86%d9%82%d8%a7%d8%b7" title="أهم النقاط">أهم النقاط</a>
+  <a href="#%d8%a3%d9%87%d9%85-%d8%a7%d9%84%d9%86%d9%82%d8%a7%d8%b7" class="h-anchor" aria-hidden="true" title="أهم النقاط">#</a>
+</h2>
+<ul>
+<li><strong>تحقق من عدم التطابق.</strong> قارن خطأ سجل Core بالإصدار المثبت وإصدار تخزين HTTP.</li>
+<li><strong>احتفظ بالملف.</strong> احتفظ بنسخة غير معدلة ونسخة احتياطية خارج الجهاز قبل الاسترداد.</li>
+<li><strong>تحقق من النتيجة.</strong> افحص حالة Core وإعداد المستمع المحفوظ ولوحة التحكم والإصدار المثبت.</li>
+</ul>
+<p><strong>إصلاح هذه الحالة تحديدًا:</strong> 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="احتفظ بملف HTTP">
+    <meta itemprop="url" content="#preserve-recovery-options">
+    <a href="#preserve-recovery-options"
+    
+        rel="follow me"
+    >احتفظ بملف HTTP</a>
+</span>
+، و
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="أنشئ �
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/home-assistant-yellow-core-rollback-http-recovery/">Read More at https://ar.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>كيف تختار نموذج ذكاء اصطناعي محلي غير خاضع للرقابة</title><link>https://ar.simeononsecurity.com/articles/choosing-uncensored-local-llm-models/</link><pubDate>Sun, 15 Nov 2026 00:00:00 +0000</pubDate><guid>https://ar.simeononsecurity.com/articles/choosing-uncensored-local-llm-models/</guid><description>قارن بين إصدارات النماذج المحلية وفق اكتمال الإجابات والقدرات المحفوظة واستخدام السياق والكمّ ومتطلبات VRAM.</description><content:encoded><![CDATA[
+        
+            <img src="https://ar.simeononsecurity.com/img/cover/local-ai-2026-qwen3-8-bonsai-2-27b-models.webp">
+            
+        
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/choosing-uncensored-local-llm-models/">Read the full article at https://ar.simeononsecurity.com/</a>
+
+        <p><strong>اختيار النموذج:</strong> قيّم كل إصدار بحسب الإجابات المفيدة التي يكملها والجودة التي يحتفظ بها والذاكرة التي يحتاج إليها عبء العمل لديك. لا يثبت انخفاض عدد حالات الرفض أو شهرة بطاقة النموذج هذه النتائج.</p>
+<p>لا يحمل وصف <strong>غير خاضع للرقابة</strong> مقياساً موحداً للأداء. يستخدمه ناشرو النماذج للإشارة إلى تعديلات مختلفة للأوزان وضبط دقيق وقوالب محادثة. قارن كل مرشح بالنموذج الأصلي واختبره على المهام التي تنوي تنفيذها.</p>
+<script>
+
+function loadLiteYouTubeScript() {
+  
+  if (document.querySelector('script[src^="/p/jsdelivr/npm/@justinribeiro/lite-youtube@1.5.0/lite-youtube.js"]')) {
+      console.log('Lite YouTube script is already loaded.');
+      return; 
+  }
+
+  
+  var scriptTag = document.createElement('script');
+  scriptTag.src = '/p/jsdelivr/npm/@justinribeiro/lite-youtube@1.5.0/lite-youtube.js';
+  scriptTag.setAttribute('defer', '');
+  scriptTag.setAttribute('type', 'module');
+  scriptTag.setAttribute('fetchpriority', 'low');
+
+  
+  document.body.appendChild(scriptTag);
+}
+
+
+document.addEventListener('DOMContentLoaded', function () {
+  
+  if (typeof yieldToMain === 'function') {
+    yieldToMain(loadLiteYouTubeScript, "user-visible");
+  } else {
+    loadLiteYouTubeScript();
+  }
+});
+</script>
+<style scoped>
+  .lite-youtube-fallback {
+    aspect-ratio: 16 / 9;  
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 1em;
+    padding: 1em;
+    background-color: #000;
+    color: #fff;
+    text-decoration: none;
+  }
+  
+   
+  .lite-youtube-fallback::before {
+    display: block;
+    content: '';
+    border: solid transparent;
+    border-width: 2em 0 2em 3em;
+    border-left-color: red;
+  }
+  
+  .lite-youtube-fallback:hover::before {
+    border-left-color: #fff;
+  }
+  
+  .lite-youtube-fallback:focus {
+    outline: 2px solid red;
+  }
+</style><div itemscope itemtype="http://schema.org/VideoObject http://schema.org/LearningResource" style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
+  <meta itemprop="name" content="اختبرت كل نماذج الذكاء الاصطناعي المحلية غير الخاضعة للرقابة (من 8GB إلى 
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/choosing-uncensored-local-llm-models/">Read More at https://ar.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>توافق مزودات الطاقة مع Octominer X12 Ultra: اختبار عملي لـ Chicony وLiteOn</title><link>https://ar.simeononsecurity.com/articles/octominer-x12-ultra-psu-compatibility/</link><pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate><guid>https://ar.simeononsecurity.com/articles/octominer-x12-ultra-psu-compatibility/</guid><description>أظهر اختبار Octominer X12 Ultra بخمس مراوح وثلاثة مزودات طاقة أن مزود Chicony شغّل الجهاز، بينما أضاءت وحدات LiteOn المختبرة باللون الكهرماني ولم تبدأ التشغيل.</description><content:encoded><![CDATA[
+        
+            <img src="https://ar.simeononsecurity.com/img/cover/octominer-x12-ultra-psu-compatibility.webp">
+            
+        
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/octominer-x12-ultra-psu-compatibility/">Read the full article at https://ar.simeononsecurity.com/</a>
+
+        <p><strong>شغّل مزود Chicony R12-1K6P2A جهاز Octominer X12 Ultra الخاص بي، المزود بخمس مراوح وثلاثة مزودات طاقة.</strong> أظهرت مزودات LiteOn PS-2142-2L التي اختبرتها ضوءًا أخضر، ثم تحولت إلى الكهرماني ولم تشغّل الجهاز. تنطبق النتيجة على جهازي المزود بلوحة طاقة <strong>OCTOMINER (12PIN) 3x DPS1200 rev. 20</strong>. لا تثبت القدرة الاسمية المماثلة أو قائمة مخصصة للوحة X12 منفصلة توافق مزود الطاقة مع لوحة Octominer.</p>
+<p>بيع الهيكل بتكوين <strong>3,600 واط</strong> وثلاثة مواضع لمزودات الطاقة. 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="تدرج Octominer خيارًا بثلاثة مزودات قدرة كل منها 1,200 واط">
+    <meta itemprop="url" content="https://octominer.eu/product/octominer-x12-ultra-used/">
+    <a href="https://octominer.eu/product/octominer-x12-ultra-used/"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >تدرج Octominer خيارًا بثلاثة مزودات قدرة كل منها 1,200 واط</a>
+</span>
+ لجهاز X12 Ultra، إلى جانب تكوينات أخرى. افحص الملصق ولوحة الطاقة في جهازك قبل تطبيق هذه النتائج.</p>
+<h2 id="نتائج-الاختبار">
+  <a href="#%d9%86%d8%aa%d8%a7%d8%a6%d8%ac-%d8%a7%d9%84%d8%a7%d8%ae%d8%aa%d8%a8%d8%a7%d8%b1" title="نتائج الاختبار">نتائج الاختبار</a>
+  <a href="#%d9%86%d8%aa%d8%a7%d8%a6%d8%ac-%d8%a7%d9%84%d8%a7%d8%ae%d8%aa%d8%a8%d8%a7%d8%b1" class="h-anchor" aria-hidden="true" title="نتائج الاختبار">#</a>
+</h2>
+<table>
+	<thead>
+			<tr>
+					<th>مزود الطاقة</th>
+					<th>النتيجة في هذا الجهاز</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td><strong>Chicony R12-1K6P2A، 1,600 واط</strong></td>
+					<td>شغ
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/octominer-x12-ultra-psu-compatibility/">Read More at https://ar.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Proxmox VE 9: خفّض استخدام الأقراص الافتراضية واستعد المساحة</title><link>https://ar.simeononsecurity.com/articles/proxmox-ve-9-virtual-disk-space-reclamation/</link><pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate><guid>https://ar.simeononsecurity.com/articles/proxmox-ve-9-virtual-disk-space-reclamation/</guid><description>خفّض مساحة التخزين التي تستخدمها الآلات الافتراضية وحاويات LXC في Proxmox VE 9. قارن الصيغ والأنظمة الخلفية، فعّل discard، شغّل trim وافحص اللقطات قبل استعادة المساحة.</description><content:encoded><![CDATA[
+        
+            <img src="https://ar.simeononsecurity.com/img/cover/proxmox-ve-9-virtual-disk-space-reclamation.webp">
+            
+        
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/proxmox-ve-9-virtual-disk-space-reclamation/">Read the full article at https://ar.simeononsecurity.com/</a>
+
+        <p><strong>انخفاض حجم نظام ملفات الضيف لا يعني دائمًا انخفاض مساحة التخزين المستخدمة في Proxmox.</strong> لتحرير مساحة على المضيف، تحتاج إلى قرص يدعم التخصيص الرقيق، ومسار discard يعمل للآلات الافتراضية، ونظام تخزين خلفي لا تحتفظ لقطاته بكتل قديمة. يشرح هذا الدليل إعدادات وفحوص Proxmox VE 9 للآلات الافتراضية وحاويات LXC.</p>
+<h2 id="النقاط-الرئيسية">
+  <a href="#%d8%a7%d9%84%d9%86%d9%82%d8%a7%d8%b7-%d8%a7%d9%84%d8%b1%d8%a6%d9%8a%d8%b3%d9%8a%d8%a9" title="النقاط الرئيسية">النقاط الرئيسية</a>
+  <a href="#%d8%a7%d9%84%d9%86%d9%82%d8%a7%d8%b7-%d8%a7%d9%84%d8%b1%d8%a6%d9%8a%d8%b3%d9%8a%d8%a9" class="h-anchor" aria-hidden="true" title="النقاط الرئيسية">#</a>
+</h2>
+<ul>
+<li><strong>اختر نظام التخزين الخلفي أولًا.</strong> لا يختلف الحجم المعلن للقرص الافتراضي عن المساحة المخصصة على المضيف إلا إذا كانت صيغة الصورة أو نظام التخزين يدعم التخصيص الرقيق.</li>
+<li><strong>فعّل discard للآلة الافتراضية، ثم شغّل trim داخل الضيف.</strong> يرسل Windows ReTrim وLinux <code>fstrim</code> طلبات الكتل غير المستخدمة عبر القرص الافتراضي.</li>
+<li><strong>افحص اللقطات والنسخ الاحتياطية كلًّا على حدة.</strong> تبقى الكتل القديمة مخصصة ما دامت لقطة تشير إليها. تخضع ملفات النسخ وكتل PBS لقواعد احتفاظ مستقلة.</li>
+<li><strong>صنّف نقاط تركيب LXC حسب النوع.</strong> تختلف ملكية وحدات تخزين rootfs ونقاط التركيب المُدارة، ونقاط bind، ونقاط تركيب الأجهزة وسلوك نسخها الاحتياطية.</li>
+</ul>
+<h2 id="قبل-البدء">
+  <a href="#%d9%82%d8%a8%d9%84-%d8%a7%d9%84%d8%a8%d8%af%d8%a1" title="قبل البدء">قبل البدء</a>
+  <a href="#%d9%82%d8%a8%d9%84-%d8%a7%d9%84%d8%a8%d8%af%d8%a1" class="h-anchor" aria-hidden="true" title="قبل البدء">#</a>
+</h2>
+<p>تحتاج إلى <strong>صلاحية مسؤول في Proxmox VE 9</strong>، ونسخة احتياطية موثّقة لكل ض�
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/proxmox-ve-9-virtual-disk-space-reclamation/">Read More at https://ar.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Tailscale Aperture: إعداد عملاء الذكاء الاصطناعي للاستدلال وMCP في 2026</title><link>https://ar.simeononsecurity.com/articles/tailscale-aperture-client-setup-guide/</link><pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate><guid>https://ar.simeononsecurity.com/articles/tailscale-aperture-client-setup-guide/</guid><description>مرّر طلبات النماذج وأدوات MCP عبر Tailscale Aperture. أعدّ Codex وClaude Code وClaude Desktop وOpenCode وHermes على جهاز أو بوابة أخرى.</description><content:encoded><![CDATA[
+        
+            <img src="https://ar.simeononsecurity.com/img/cover/tailscale-aperture-agent-setup.webp">
+            
+        
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/tailscale-aperture-client-setup-guide/">Read the full article at https://ar.simeononsecurity.com/</a>
+
+        <h2 id="المقدمة">
+  <a href="#%d8%a7%d9%84%d9%85%d9%82%d8%af%d9%85%d8%a9" title="المقدمة">المقدمة</a>
+  <a href="#%d8%a7%d9%84%d9%85%d9%82%d8%af%d9%85%d8%a9" class="h-anchor" aria-hidden="true" title="المقدمة">#</a>
+</h2>
+<p>يوفر Tailscale Aperture لعملاء الذكاء الاصطناعي بوابة واحدة متصلة بشبكة tailnet لاستدلال النماذج وأدوات Model Context Protocol ‏(MCP). يجب أن يستخدم كل عميل مساراً متوافقاً مع بروتوكول API الخاص به. تستخدم أدوات MCP نقطة نهاية منفصلة، وتتحكم منح Aperture في النماذج والموصلات التي يمكن لكل هوية Tailscale الوصول إليها.</p>
+<p>يشرح هذا الدليل إعداد Codex وClaude Code وClaude Desktop وOpenCode وHermes على macOS وLinux وWindows. يغطي إعدادات سطر الأوامر وتطبيقات سطح المكتب، ويوضح كيفية العثور على معرّفات النماذج المتاحة لهويتك، ويتضمن مطالبة مجهّلة لإعادة استخدامها عند إعداد جهاز أو نسخة Aperture أخرى.</p>
+<p><strong>اختيار المسار:</strong> تعتمد مسارات نقاط النهاية على البوابة وبروتوكول API لكل عميل. لا يخدم مسار Responses مثل <code>/codex</code> حركة Anthropic Messages أو MCP. تحقّق من اسم مضيف البوابة ومسار الاستدلال لكل عميل. اعثر على معرّفات النماذج عبر وصولك الخاص إلى Aperture قبل تغيير إعدادات العملاء.</p>
+<h2 id="أهم-النقاط">
+  <a href="#%d8%a3%d9%87%d9%85-%d8%a7%d9%84%d9%86%d9%82%d8%a7%d8%b7" title="أهم النقاط">أهم النقاط</a>
+  <a href="#%d8%a3%d9%87%d9%85-%d8%a7%d9%84%d9%86%d9%82%d8%a7%d8%b7" class="h-anchor" aria-hidden="true" title="أهم النقاط">#</a>
+</h2>
+<ul>
+<li><strong>حركة النماذج</strong> تحتاج إلى مسار API الخاص ببروتوكول العميل.</li>
+<li><strong>حركة MCP</strong> تستخدم نقطة النهاية المنفصلة <code>/v1/mcp</code>.</li>
+<li><strong>أذونات البوابة</strong> يجب أن تسمح لهوية Tailscale باستخدام كل نموذج وموصل.</li>
+<li><strong>إعداد العميل</strong> يثبت حفظ الإعدادات فقط. تحقّق 
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/tailscale-aperture-client-setup-guide/">Read More at https://ar.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Hindsight مستضاف ذاتيًا: ذاكرة محلية للوكلاء وتوجيه خاص للنماذج</title><link>https://ar.simeononsecurity.com/articles/self-hosted-hindsight/</link><pubDate>Sun, 08 Nov 2026 00:00:00 +0000</pubDate><guid>https://ar.simeononsecurity.com/articles/self-hosted-hindsight/</guid><description>دراسة حالة عن Hindsight المستضاف ذاتيًا، ومسارات Qwen المحلية التي فُحصت، وعمل GPU المرتبط بالطلب من دون اشتراك استدلال مستضاف في المسارات التي فُحصت.</description><content:encoded><![CDATA[
+        
+            <img src="https://ar.simeononsecurity.com/img/cover/self-hosted-hindsight-local-model-routing.webp">
+            
+        
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/self-hosted-hindsight/">Read the full article at https://ar.simeononsecurity.com/</a>
+
+        <p><strong>تعمل خدمة ذاكرة Hindsight لدينا على أجهزة نتحكم بها.</strong> يعمل محرك الذاكرة وقاعدة البيانات ونموذج التضمين ونموذج إعادة الترتيب في نشر واحد مستضاف ذاتيًا. يرسل Hindsight طلبات التوليد إلى بوابة خاصة. يستخدم مسار Qwen المشترك الذي فُحص ومسار تحديث الصفحات المختبر خوادم نماذج محلية من دون اشتراك استدلال مستضاف.</p>
+<p>هذا وصف لنشر واحد يعمل لدينا. <strong>الاستضافة الذاتية لا تعني العمل دون اتصال.</strong> يستخدم VPN خدمة تنسيق خارجية، وتتطلب صور البرامج وأوزان النماذج تنزيلًا. يقتصر الادعاء هنا على معالجة الذاكرة واستدلال النماذج، ولا يشمل كل اتصال شبكي تجريه أجهزتنا أو أدوات الوكلاء الأخرى.</p>
+<h2 id="أهم-النقاط">
+  <a href="#%d8%a3%d9%87%d9%85-%d8%a7%d9%84%d9%86%d9%82%d8%a7%d8%b7" title="أهم النقاط">أهم النقاط</a>
+  <a href="#%d8%a3%d9%87%d9%85-%d8%a7%d9%84%d9%86%d9%82%d8%a7%d8%b7" class="h-anchor" aria-hidden="true" title="أهم النقاط">#</a>
+</h2>
+<ul>
+<li><strong>يتولى Hindsight سير عمل الذاكرة.</strong> تخدم حاوية Docker واجهة API والعاملين ولوحة التحكم، وتخزن وحدة تخزين دائمة بيانات البنوك.</li>
+<li><strong>تبقى نماذج الاسترجاع الصغيرة محلية.</strong> تعمل التضمينات وإعادة الترتيب داخل عملية Hindsight على CPU.</li>
+<li><strong>يتولى Qwen توليد النص.</strong> تطلب عمليات Retain وReflect والدمج الاسم المستعار الخاص لـ Qwen3.5-4B مع تعطيل الاستدلال وتحديد خرج محدود. يخدم المسار الذي فُحص الطلب محليًا.</li>
+<li><strong>يحصل تحديث الصفحات البطيء على GPU.</strong> يستعير اسم مستعار منفصل للنموذج بطاقة واحدة لطلب يعمل في الخلفية، ثم يحررها بعد اكتمال الطلب.</li>
+<li><strong>تخفي البوابة موقع المعالجة الفعلي.</strong> يختار Hindsight اسمًا مستعارًا للنموذج، وت�
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/self-hosted-hindsight/">Read More at https://ar.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Open WebUI v0.12.4: قائمة التحقق من الترقية والتحكم في الوصول 2026</title><link>https://ar.simeononsecurity.com/articles/open-webui-v0-12-4-upgrade-access-control-checklist/</link><pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate><guid>https://ar.simeononsecurity.com/articles/open-webui-v0-12-4-upgrade-access-control-checklist/</guid><description>أنشئ نسخة احتياطية من Open WebUI ورقّه إلى v0.12.4، ثم اختبر مشاركة المحادثات وأذونات التصدير ومنح صلاحيات الموارد والحسابات والوصول إلى الشبكة.</description><content:encoded><![CDATA[
+        
+            
+            
+            
+        
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/open-webui-v0-12-4-upgrade-access-control-checklist/">Read the full article at https://ar.simeononsecurity.com/</a>
+
+        <p><strong>يتضمن Open WebUI v0.12.4 إصلاحات أمنية لم يفصّلها القائمون على المشروع بعد.</strong> توصي ملاحظات الإصدار بتحديث عمليات النشر سريعًا، وتذكر أن الإشعارات الأمنية ستصدر بعد تعيين أرقام CVE. التغييرات المذكورة أدناه بشأن مشاركة المحادثات والأذونات هي العناصر الظاهرة في ملاحظات الإصدار، وليست قائمة كاملة بالإصلاحات الأمنية غير المعلنة. 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="ملاحظات إصدار Open WebUI v0.12.4">
+    <meta itemprop="url" content="https://github.com/open-webui/open-webui/releases/tag/v0.12.4">
+    <a href="https://github.com/open-webui/open-webui/releases/tag/v0.12.4"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >ملاحظات إصدار Open WebUI v0.12.4</a>
+</span>
+</p>
+<h2 id="أهم-النقاط">
+  <a href="#%d8%a3%d9%87%d9%85-%d8%a7%d9%84%d9%86%d9%82%d8%a7%d8%b7" title="أهم النقاط">أهم النقاط</a>
+  <a href="#%d8%a3%d9%87%d9%85-%d8%a7%d9%84%d9%86%d9%82%d8%a7%d8%b7" class="h-anchor" aria-hidden="true" title="أهم النقاط">#</a>
+</h2>
+<ul>
+<li><strong>أنشئ نسخة احتياطية أولًا.</strong> احتفظ بنسخة قابلة للاستعادة من وحدة تخزين البيانات أو قاعدة البيانات والملفات المرفوعة قبل تغيير التطبيق.</li>
+<li><strong>ثبّت الإصدار الرسمي.</strong> استخدم <code>ghcr.io/open-webui/open-webui:v0.12.4</code> لصورة Docker القياسية أو <code>open-webui==0.12.4</code> مع pip.</li>
+<li><strong>اختبر الأذونات بأدوار مستخدمين حقيقية.</strong> لا يثبت إخفاء زر وجود فحص تفويض على مستوى واجهة API.</li>
+<li><strong>حافظ على خصوصية الوصو�
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/open-webui-v0-12-4-upgrade-access-control-checklist/">Read More at https://ar.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Thunderbird 153.6: كشف بيانات اعتماد NTLM على Windows وكيفية التحديث (2026)</title><link>https://ar.simeononsecurity.com/articles/thunderbird-153-6-windows-credential-exposure/</link><pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate><guid>https://ar.simeononsecurity.com/articles/thunderbird-153-6-windows-credential-exposure/</guid><description>تكشف ثغرتان خطيرتان في Thunderbird بيانات مصادقة NTLM على Windows عند عرض رسالة بريد مصممة خصيصًا. تعرّف على مساري الهجوم، وافحص الإصدار، وقيّد SMB الصادر أثناء التحديث.</description><content:encoded><![CDATA[
+        
+            
+            
+            
+        
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/thunderbird-153-6-windows-credential-exposure/">Read the full article at https://ar.simeononsecurity.com/</a>
+
+        <p>أصلحت Mozilla ثغرتين <strong>خطيرتين تكشفان بيانات اعتماد Windows</strong> في Thunderbird 153.6. كان عرض رسالة بريد ضارة كافيًا لبدء أي من طلبَي الشبكة الواردين في 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="MFSA 2026-122">
+    <meta itemprop="url" content="https://www.mozilla.org/en-US/security/advisories/mfsa2026-122/">
+    <a href="https://www.mozilla.org/en-US/security/advisories/mfsa2026-122/"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >MFSA 2026-122</a>
+</span>
+. يصف التنبيه احتمال كشف بيانات NTLM، وليس اختراقًا مؤكدًا لبيانات كل مستلم.</p>
+<h2 id="أهم-النقاط">
+  <a href="#%d8%a3%d9%87%d9%85-%d8%a7%d9%84%d9%86%d9%82%d8%a7%d8%b7" title="أهم النقاط">أهم النقاط</a>
+  <a href="#%d8%a3%d9%87%d9%85-%d8%a7%d9%84%d9%86%d9%82%d8%a7%d8%b7" class="h-anchor" aria-hidden="true" title="أهم النقاط">#</a>
+</h2>
+<ul>
+<li>تعلقت <strong>CVE-2026-118174</strong> بمرفق مفتاح OpenPGP مستضاف خارجيًا. أدى عرض الرسالة إلى إرسال طلب دون تفاعل المستخدم، حتى مع حظر المحتوى البعيد.</li>
+<li>تعلقت <strong>CVE-2026-118176</strong> بعنوان <code>mailbox:</code> مصمم خصيصًا ويستخدم مسار UNC ممتدًا. أدى عرض الرسالة إلى اتصال SMB بخادم يختاره المرسل.</li>
+<li><strong>حدّث Thunderbird على Windows</strong> وتحقق من الإصدار المثبت. يذكر التنبيه Thunderbird 153.6 بوصفه الإصدار الذي يتضمن الإصلاح. وتحدد ملاحظات إصدار Thunderbird البناء المقابل 153.6.0esr.</li>
+</ul>
+<h2 id="ما-الذي-تفعله-الرسالة">
+  <a href="#%d9%85%d8%a7-%d8%a7%d9%84%d8%b0%d9%8a-%d8%aa%d9%81%d8%b9%d9%84%d9%87-%d8%a7%d9%84%d8%b1%d8%b3%d8%a7%d9%84%d8%a9" title="ما
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/thunderbird-153-6-windows-credential-exposure/">Read More at https://ar.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>تحديث أمان Chrome 156: التحقق من تصحيح أكتوبر</title><link>https://ar.simeononsecurity.com/articles/chrome-156-patch-verification-guide/</link><pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate><guid>https://ar.simeononsecurity.com/articles/chrome-156-patch-verification-guide/</guid><description>تحقق من إصدار أمان Chrome 156 الصادر في 27 أكتوبر على Windows وmacOS وLinux وAndroid. قارن رقم البناء المثبت، وأكمل إعادة التشغيل المعلقة، وافحص الأجهزة المُدارة بشكل منفصل.</description><content:encoded><![CDATA[
+        
+            <img src="https://ar.simeononsecurity.com/img/cover/cybersecurity-padlock-shield.webp">
+            
+        
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/chrome-156-patch-verification-guide/">Read the full article at https://ar.simeononsecurity.com/</a>
+
+        <p><strong>يتضمن إصدار أمان Chrome الصادر في 27 أكتوبر 2026</strong> عدد 52 إصلاحًا. للتحقق من التثبيت، قارن رقم الإصدار الكامل بالإصدار الخاص بنظام التشغيل لديك، ثم أعد تشغيل Chrome لإكمال أي تحديث معلّق. لا يثبت الإعلان عن إصدار أن جهازك قد تلقى التحديث. (
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="إصدار Chrome لأجهزة الكمبيوتر">
+    <meta itemprop="url" content="https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_0562499947.html">
+    <a href="https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_0562499947.html"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >إصدار Chrome لأجهزة الكمبيوتر</a>
+</span>
+)</p>
+<h2 id="ما-الإصدار-الذي-ينبغي-أن-تراه">
+  <a href="#%d9%85%d8%a7-%d8%a7%d9%84%d8%a5%d8%b5%d8%af%d8%a7%d8%b1-%d8%a7%d9%84%d8%b0%d9%8a-%d9%8a%d9%86%d8%a8%d8%ba%d9%8a-%d8%a3%d9%86-%d8%aa%d8%b1%d8%a7%d9%87" title="ما الإصدار الذي ينبغي أن تراه؟">ما الإصدار الذي ينبغي أن تراه؟</a>
+  <a href="#%d9%85%d8%a7-%d8%a7%d9%84%d8%a5%d8%b5%d8%af%d8%a7%d8%b1-%d8%a7%d9%84%d8%b0%d9%8a-%d9%8a%d9%86%d8%a8%d8%ba%d9%8a-%d8%a3%d9%86-%d8%aa%d8%b1%d8%a7%d9%87" class="h-anchor" aria-hidden="true" title="ما الإصدار الذي ينبغي أن تراه؟">#</a>
+</h2>
+<p>نشرت Google إصدارات القناة Stable التالية في 27 أكتوبر 2026. يذكر إصدار أجهزة الكمبيوتر أرقام بناء منفصلة لـ Windows وmacOS، ورقمًا آخر لـ Linux. ويذكر 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/chrome-156-patch-verification-guide/">Read More at https://ar.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>أنشئ مختبرًا منزليًا في 10 مستويات، من Pi-hole إلى الذكاء الاصطناعي المحلي</title><link>https://ar.simeononsecurity.com/articles/build-home-lab-10-levels/</link><pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate><guid>https://ar.simeononsecurity.com/articles/build-home-lab-10-levels/</guid><description>أنشئ مختبرًا منزليًا عبر عشر مراحل عملية، من تصفية DNS للشبكة كلها إلى الذكاء الاصطناعي المحلي، مع الأجهزة والتكاليف والمهارات والمفاضلات في كل مستوى.</description><content:encoded><![CDATA[
+        
+            <img src="https://ar.simeononsecurity.com/img/cover/build-home-lab-10-levels.webp">
+            
+        
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/build-home-lab-10-levels/">Read the full article at https://ar.simeononsecurity.com/</a>
+
+        <h1 id="أنشئ-مختبرا-منزليا-في-10-مستويات-من-pi-hole-إلى-الذكاء-الاصطناعي-المحلي">
+  <a href="#%d8%a3%d9%86%d8%b4%d8%a6-%d9%85%d8%ae%d8%aa%d8%a8%d8%b1%d8%a7-%d9%85%d9%86%d8%b2%d9%84%d9%8a%d8%a7-%d9%81%d9%8a-10-%d9%85%d8%b3%d8%aa%d9%88%d9%8a%d8%a7%d8%aa-%d9%85%d9%86-pi-hole-%d8%a5%d9%84%d9%89-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d8%a7%d9%84%d9%85%d8%ad%d9%84%d9%8a" title="أنشئ مختبرًا منزليًا في 10 مستويات، من Pi-hole إلى الذكاء الاصطناعي المحلي">أنشئ مختبرًا منزليًا في 10 مستويات، من Pi-hole إلى الذكاء الاصطناعي المحلي</a>
+  <a href="#%d8%a3%d9%86%d8%b4%d8%a6-%d9%85%d8%ae%d8%aa%d8%a8%d8%b1%d8%a7-%d9%85%d9%86%d8%b2%d9%84%d9%8a%d8%a7-%d9%81%d9%8a-10-%d9%85%d8%b3%d8%aa%d9%88%d9%8a%d8%a7%d8%aa-%d9%85%d9%86-pi-hole-%d8%a5%d9%84%d9%89-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d8%a7%d9%84%d9%85%d8%ad%d9%84%d9%8a" class="h-anchor" aria-hidden="true" title="أنشئ مختبرًا منزليًا في 10 مستويات، من Pi-hole إلى الذكاء الاصطناعي المحلي">#</a>
+</h1>
+<p><strong>المختبر المنزلي</strong> مجموعة من أجهزة الكمبيوتر والخدمات التي تشغّلها لحل مشكلات يومية وتعلّم تشغيل أنظمة حقيقية. يمكنك حظر الإعلانات أو أتمتة الإضاءة أو تخزين الوسائط العائلية أو اختبار الأجهزة الافتراضية. <strong>ابدأ بمهمة مفيدة واحدة.</strong> أضف الأجهزة عندما يظهر قيد فعلي.</p>
+<p>ينتقل هذا الدليل من Raspberry Pi صغير يشغّل Pi-hole إلى خادم يشغّل نماذج ذكاء اصطناعي محلية. <strong>يضيف كل مستوى قدرة ومسؤولية جديدة.</strong> تعتمد تقديرات التكلفة أدناه على استهلاك توضيحي وسعر كهرباء افتراضي قدره $0.15 لكل كيلوواط ساعة. تحقّق من السعر المحلي وقِس أجهزتك قبل شراء المزيد.</p>
+<h2 id="المستوى-1-احظر-الإعلانات-عبر-شبكتك-المنزلية">
+  <a href="#%d8%a7%d9%84%d9%85%d8%b3%d8%aa%d9%88%d9%89-1-%d8%a7%d8%ad%d8%b8%d8%b1-%d8%a7%d9%84%d8%a5%d8%b9%d9%84%d8%a7%d9%86%d8%
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/build-home-lab-10-levels/">Read More at https://ar.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>اختبارات Hermes للنماذج المحلية: تركيبات GPU والنماذج التي سأختارها</title><link>https://ar.simeononsecurity.com/articles/hermes-local-model-gpu-qualification-2026/</link><pubDate>Sat, 24 Oct 2026 00:00:00 +0000</pubDate><guid>https://ar.simeononsecurity.com/articles/hermes-local-model-gpu-qualification-2026/</guid><description>تستند توصياتي لنماذج Hermes إلى اختبارات السياق الطويل والأدوات والبث والرؤية على أنظمة RTX 5060 Ti وRTX 2000E Ada وRTX 3060 Ti وRTX 3070.</description><content:encoded><![CDATA[
+        
+            <img src="https://ar.simeononsecurity.com/img/cover/hermes-local-model-gpu-benchmarks.webp">
+            
+        
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/hermes-local-model-gpu-qualification-2026/">Read the full article at https://ar.simeononsecurity.com/</a>
+
+        <p>لأعمال Hermes ذات السياق الطويل، سأبدأ بـ Qwen3.5 35B على بطاقتي RTX 5060 Ti بسعة 16GB لكل منهما. احتفظ المسار المختبَر بـ 239,153 رمز إدخال عبر LiteLLM واجتاز اختبارات منفصلة للأدوات والبث والرؤية والطلبات الموضوعة في قائمة الانتظار والإلغاء. ويمثل Qwen3.6 خياري عند استخدام بطاقة واحدة. أما على نظامي RTX 3060 Ti وRTX 3070 فسأبدأ بـ Qwen3.5 2B أو 4B.</p>
+<p>تأتي هذه الخيارات من تشغيل النماذج عبر مسارات الاستدلال التي يستخدمها الوكيل. اختبرت الاحتفاظ بالمدخلات الطويلة، ودورات استخدام الأدوات، والاستجابات المتدفقة، والأسئلة عن الصور، وتحرير النموذج من الذاكرة. كما اختبرت الأوضاع وإعدادات الذاكرة التي تعتمد عليها المسارات، لأن نجاح تحميل نموذج لا يخبرنا كثيرًا عن فائدته أثناء طلب طويل من الوكيل.</p>
+<p>يتطلب Hermes سياقًا لا يقل عن 64,000 رمز لاستخدام الوكيل مع الأدوات. واعتمدت 65,536 رمز إدخال فعليًا حدًا لتأهيل السياق الطويل. وعدد رموز الإدخال أهم من حجم السياق الذي يعلنه الخادم. (
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="وثائق موفري Hermes Agent">
+    <meta itemprop="url" content="https://github.com/NousResearch/hermes-agent/blob/main/website/docs/integrations/providers.md">
+    <a href="https://github.com/NousResearch/hermes-agent/blob/main/website/docs/integrations/providers.md"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >وثائق موفري Hermes Agent</a>
+</span>
+)</p>
+<h2 id="بطاقات-gpu-في-كل-نظام">
+  
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/articles/hermes-local-model-gpu-qualification-2026/">Read More at https://ar.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>الدرس 1: Hermes Agent للأمن والأتمتة: شرح ملفات التعريف والمهارات والبوتات</title><link>https://ar.simeononsecurity.com/hermes-local-ai-broker-course/01-hermes-agent-overview/</link><pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate><guid>https://ar.simeononsecurity.com/hermes-local-ai-broker-course/01-hermes-agent-overview/</guid><description>افهم Hermes Agent وأجزاءه، ملفات التعريف والمهارات والذاكرة والبوتات والبوابة ولوحة كانبان، وتعلم متى يتفوق النموذج الدائم على وكيل برمجة سطري مخصص لمشروع واحد.</description><content:encoded><![CDATA[
+        
+            <img src="https://ar.simeononsecurity.com/img/cover/hermes-agent-overview-security-automation.webp">
+            
+        
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/hermes-local-ai-broker-course/01-hermes-agent-overview/">Read the full article at https://ar.simeononsecurity.com/</a>
+
+        <p>
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="عُد إلى دورة Hermes Agent والذكاء الاصطناعي المحلي">
+    <meta itemprop="url" content="/hermes-local-ai-broker-course-start/">
+    <a href="/hermes-local-ai-broker-course-start/"
+    
+        rel="follow me"
+    >عُد إلى دورة Hermes Agent والذكاء الاصطناعي المحلي</a>
+</span>
+</p>
+<p><strong>Hermes Agent منصة وكلاء دائمة، لا نافذة محادثة واحدة.</strong> فهو يمنح كل مساعد دليل منزله الخاص بإعدادات وذاكرة ومهارات وبيانات اعتماد وعمل مجدول منفصلة. وتشغيل واحد يدير عدة وكلاء مسمين في الوقت نفسه وينسق بينهم عبر لوحة مشتركة.</p>
+<p><strong>وكيل البرمجة السطري المخصص لمشروع واحد يعيش داخل مستودع واحد لجلسة واحدة.</strong> أما Hermes فيحتفظ بالحالة عبر الجلسات والمشاريع، ويسلم الرسائل على منصات المحادثة، ويشغل وظائف مجدولة بنفسه. تعرّف هذه الصفحة الأجزاء، وترسم خريطة المصطلحات، وتوضح متى يستحق النموذج الدائم إعداده الإضافي. وتأتي الادعاءات هنا من وثائق Hermes المراجعة في <strong>21 أكتوبر 2026</strong>.</p>
+<h2 id="الخلاصات-الرئيسية">
+  <a href="#%d8%a7%d9%84%d8%ae%d9%84%d8%a7%d8%b5%d8%a7%d8%aa-%d8%a7%d9%84%d8%b1%d8%a6%d9%8a%d8%b3%d9%8a%d8%a9" title="الخلاصات الرئيسية">الخلاصات الرئيسية</a>
+  <a href="#%d8%a7%d9%84%d8%ae%d9%84%d8%a7%d8%b5%d8%a7%d8%aa-%d8%a7%d9%84%d8%b1%d8%a6%d9%8a%d8%b3%d9%8a%d8%a9" class="h-anchor" aria-hidden="true" title="الخلاصات الرئيسية">#</a>
+</h2>
+<ul>
+<li><strong>ملف التعريف هو منزل وكيل منفصل</strong>، بإعداداته ومفاتيحه وذاكرته ومهاراته ووظائف cron وقاعدة بياناته
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/hermes-local-ai-broker-course/01-hermes-agent-overview/">Read More at https://ar.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>الدرس 2: Ollama مقابل vLLM مقابل llama.cpp مقابل Strata: اختيار خلفية استدلال محلية في 2026</title><link>https://ar.simeononsecurity.com/hermes-local-ai-broker-course/02-choose-a-backend/</link><pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate><guid>https://ar.simeononsecurity.com/hermes-local-ai-broker-course/02-choose-a-backend/</guid><description>قارن بين Ollama و vLLM و llama.cpp و Strata كخلفية استدلال خلف وسيط متوافق مع OpenAI. دورة حياة التحميل وفحوص السلامة وتعدد وحدات GPU وجدول قرار لعام 2026.</description><content:encoded><![CDATA[
+        
+            <img src="https://ar.simeononsecurity.com/img/cover/ollama-vllm-llamacpp-strata-backend-comparison-2026.webp">
+            
+        
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/hermes-local-ai-broker-course/02-choose-a-backend/">Read the full article at https://ar.simeononsecurity.com/</a>
+
+        <p>
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="عُد إلى دورة Hermes Agent والذكاء الاصطناعي المحلي">
+    <meta itemprop="url" content="/hermes-local-ai-broker-course-start/">
+    <a href="/hermes-local-ai-broker-course-start/"
+    
+        rel="follow me"
+    >عُد إلى دورة Hermes Agent والذكاء الاصطناعي المحلي</a>
+</span>
+</p>
+<p><strong>الخلفية هي بيئة التشغيل التي تحمل أوزان نموذجك وتجيب بالرموز.</strong> في إعداد عبر وسيط لا يتحدث وكلاؤك معها مباشرة. بل يصلون إلى وسيط متوافق مع OpenAI، ويمرر الوسيط كل طلب إلى إحدى خلفيات عدة على مضيف GPU. تقارن هذه الصفحة الخلفيات الأربع التي تستحق التشغيل هناك في 2026: <strong>Ollama</strong> و<strong>vLLM</strong> و<strong>llama.cpp</strong> و<strong>Strata</strong>.</p>
+<p><strong>السؤال المجاب هنا ضيق.</strong> ليس &ldquo;أي بيئة تشغيل هي الأفضل&rdquo; بشكل مجرد، بل &ldquo;أي بيئة تشغيل تذهب خلف وسيطي لـ GPU وعبء عمل محددين&rdquo;. تاريخ التقييم هو 21 أكتوبر 2026، مقابل وثائق بيئة التشغيل التي تم التحقق منها في 20 أكتوبر 2026. ويعيش تقدير حجم الأجهزة في أدلة منفصلة، مرتبطة أدناه. وتبقى هذه المقالة في طبقة الخلفية.</p>
+<h2 id="الخلاصات-الرئيسية">
+  <a href="#%d8%a7%d9%84%d8%ae%d9%84%d8%a7%d8%b5%d8%a7%d8%aa-%d8%a7%d9%84%d8%b1%d8%a6%d9%8a%d8%b3%d9%8a%d8%a9" title="الخلاصات الرئيسية">الخلاصات الرئيسية</a>
+  <a href="#%d8%a7%d9%84%d8%ae%d9%84%d8%a7%d8%b5%d8%a7%d8%aa-%d8%a7%d9%84%d8%b1%d8%a6%d9%8a%d8%b3%d9%8a%d8%a9" class="h-anchor" aria-hidden="true" title="الخلاصات الرئيسية">#</a>
+</h2>
+<ul>
+<li><strong>Ollama هي الخلفية الوحيدة التي لا يولّدها ا�
+
+        <br>
+        <a href="https://ar.simeononsecurity.com/hermes-local-ai-broker-course/02-choose-a-backend/">Read More at https://ar.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item></channel></rss>
