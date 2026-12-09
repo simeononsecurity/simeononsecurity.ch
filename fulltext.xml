@@ -1,0 +1,4877 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>simeononsecurity</title><link>https://nl.simeononsecurity.com/</link><description>Recent content on simeononsecurity</description><generator>1337 H4X0R Generator</generator><language>nl</language><lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://nl.simeononsecurity.com/fulltext.xml" rel="self" type="application/rss"/><item><title>Orbic RC400L-privacylab met Rayhunter, DagShell en RayScout</title><link>https://nl.simeononsecurity.com/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://nl.simeononsecurity.com/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/</guid><description>Richt een privacylab met een Orbic RC400L in en test de lokale dashboards van Rayhunter, DagShell en RayScout.</description><content:encoded><![CDATA[
+        
+            <img src="https://nl.simeononsecurity.com/img/cover/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab.webp">
+            
+        
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/">Read the full article at https://nl.simeononsecurity.com/</a>
+
+        <p>Een Orbic RC400L combineert drie functies in een LTE-hotspot op zakformaat. <strong>EFF Rayhunter</strong> signaleert ongebruikelijke mobiele signalering. <strong>DagShell</strong> toont de interfaces, routes en verbindingsstatus van de hotspot. <strong>RayScout</strong> voegt waarnemingen van wifi en de dienende zendmast toe en vat Rayhunter-waarschuwingen samen. Op een privépentestbank helpen de drie weergaven je eigen apparatuur te documenteren en te begrijpen welke laag een bevinding opleverde.</p>
+<p>Begin met een voorbereid toestel of bestaande bevoegde toegang. Controleer één dienst tegelijk en noteer wat na een herstart werkt. De beheerder van RayScout documenteert gelijktijdig gebruik met Rayhunter en optioneel DagShell. De beschreven drievoudige opstelling is getoetst aan de documentatie en broncode van de projecten. Prestaties en stabiliteit op één toestel moeten nog op hardware worden getest. 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="RayScout v1.0.1-documentatie">
+    <meta itemprop="url" content="https://github.com/anubisdarkwatch/RayScout/tree/v1.0.1">
+    <a href="https://github.com/anubisdarkwatch/RayScout/tree/v1.0.1"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >RayScout v1.0.1-documentatie</a>
+</span>
+</p>
+<h2 id="drie-tools-en-drie-lokale-dashboards">
+  <a href="#drie-tools-en-drie-lokale-dashboards" title="Drie tools en drie lokale dashboards">Drie tools en drie lokale dashboards</a>
+  <a href="#drie-tools-en-drie-lokale-dashboards" class="h-anchor" aria-hidden="true" title="Drie tools en drie lokale dashboards">#</a>
+</h2>
+<p>Maak verbinding met het eigen privénetwerk van de Orbic en voer het volledige adres in, inclusief schema en poort. De adressen hieronder gaan uit van de standaardgateway van de hotspot en de standaardpoort van elke dienst.</p>
+<table>
+	<thead>
+			<tr>
+					<th>Tool</th>
+					<th>Dashboard</th>
+					<th>Gebruik</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>EFF Rayhunter</td>
+					<td><code>http://192.1
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/">Read More at https://nl.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Postkwantumcryptografie versus RSA: wat moet je migreren en wat blokkeert de invoering?</title><link>https://nl.simeononsecurity.com/articles/post-quantum-cryptography-rsa-migration/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://nl.simeononsecurity.com/articles/post-quantum-cryptography-rsa-migration/</guid><description>Vergelijk kwantumrisico's voor RSA en AES, bekijk schattingen voor een aanval op RSA-2048 en plan een postkwantummigratie rond TLS, leveranciersondersteuning en FIPS 140-3.</description><content:encoded><![CDATA[
+        
+            <img src="https://nl.simeononsecurity.com/img/cover/post-quantum-cryptography-rsa-migration.webp">
+            
+        
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/post-quantum-cryptography-rsa-migration/">Read the full article at https://nl.simeononsecurity.com/</a>
+
+        <p><strong>Postkwantumcryptografie (PQC)</strong> vervangt algoritmen met openbare sleutels waarvan de onderliggende wiskunde onveilig wordt zodra er een voldoende krachtige kwantumcomputer beschikbaar is. De beveiligingswinst komt voort uit een ander moeilijk probleem. RSA steunt op de moeilijkheid om een groot getal te ontbinden in factoren. <strong>ML-KEM</strong>, de NIST-standaard voor postkwantumsleuteluitwisseling, steunt op een roosterprobleem waarvoor bij de gestandaardiseerde parameters geen praktische aanval bekend is. Moderne symmetrische versleuteling, zoals AES, heeft een andere functie en blijft onderdeel van het ontwerp. 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="NIST-overzicht van postkwantumcryptografie">
+    <meta itemprop="url" content="https://www.nist.gov/cybersecurity/what-post-quantum-cryptography">
+    <a href="https://www.nist.gov/cybersecurity/what-post-quantum-cryptography"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >NIST-overzicht van postkwantumcryptografie</a>
+</span>
+ · 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="NIST-routekaart voor de overgang">
+    <meta itemprop="url" content="https://csrc.nist.gov/pubs/ir/8547/final">
+    <a href="https://csrc.nist.gov/pubs/ir/8547/final"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >NIST-routekaart voor de overgang</a>
+</span>
+</p>
+<p><strong>RSA-2048 is in theorie kwetsbaar. Op 3 december 2026 is er geen publiek geverifieerde doorbraak gemeld van een correct gegenereerde RSA-2048-modulu
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/post-quantum-cryptography-rsa-migration/">Read More at https://nl.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>RayScout installeren op een Orbic RC400L met geautoriseerde USB-toegang</title><link>https://nl.simeononsecurity.com/articles/install-rayscout-orbic-rc400l/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://nl.simeononsecurity.com/articles/install-rayscout-orbic-rc400l/</guid><description>Start de RayScout-demo of installeer de hub op een Orbic RC400L met bevoegde USB-beheerderstoegang.</description><content:encoded><![CDATA[
+        
+            <img src="https://nl.simeononsecurity.com/img/cover/install-rayscout-orbic-rc400l.webp">
+            
+        
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/install-rayscout-orbic-rc400l/">Read the full article at https://nl.simeononsecurity.com/</a>
+
+        <p>Installeer RayScout door de ARMv7-hub van het project te kopiëren naar een Orbic RC400L waarvan de <strong>bestaande USB-debugsessie al beheerderstoegang heeft</strong>. Start de hub op de voorgrond en open het dashboard via USB-doorsturing. Begin met de desktopdemo hieronder op een standaard-Orbic of een apparaat zonder bestaande beheerderstoegang. Je krijgt dezelfde interface met gesimuleerde waarnemingen.</p>
+<p>Deze handleiding volgt de release <strong>v1.0.1</strong>. De desktopbestanden zijn installatieprogramma&rsquo;s voor hun respectieve besturingssystemen. Het aparte bestand <code>rayscout-linux-armv7</code> is het hub-binaire bestand dat we hier gebruiken. Het installatieprogramma en de README met tag verschillen in de menuopties, en het netwerkinstallatieprogramma gebruikt een bevoorrechte toegangsmethode voor het apparaat. De directe kopieerprocedure hieronder gebruikt je bestaande USB-sessie. De procedure is gecontroleerd aan de hand van de getagde broncode. Een uitvoering op het apparaat is nog niet geverifieerd. 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="RayScout-release v1.0.1">
+    <meta itemprop="url" content="https://github.com/anubisdarkwatch/RayScout/releases/tag/v1.0.1">
+    <a href="https://github.com/anubisdarkwatch/RayScout/releases/tag/v1.0.1"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >RayScout-release v1.0.1</a>
+</span>
+</p>
+<h2 id="controleer-het-apparaat-en-download-de-bestanden">
+  <a href="#controleer-het-apparaat-en-download-de-bestanden" title="Controleer het apparaat en download de bestanden">Controleer het apparaat en download de bestanden</a>
+  <a href="#controleer-het-apparaat-en-download-de-bestanden" class="h-anchor" aria-hidden="true" title="Controleer het apparaat en download de bestanden">#</a>
+</h2>
+<ol>
+<li>Lees het hardwarelabel. Gebruik een <strong>Orbic RC400L</strong> waarop EFF Rayhunter werkt. Een apparaat dat erop lijkt, zoals de RC400LX, of een ander door Rayhunter ondersteund apparaat vereist eigen
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/install-rayscout-orbic-rc400l/">Read More at https://nl.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>RayScout op de Orbic RC400L: wifi- en mobiele monitoring</title><link>https://nl.simeononsecurity.com/articles/rayscout-orbic-rc400l-rf-monitoring/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://nl.simeononsecurity.com/articles/rayscout-orbic-rc400l-rf-monitoring/</guid><description>Lees hoe RayScout wifi- en mobiele waarnemingen van de Orbic RC400L combineert met meldingen van EFF Rayhunter.</description><content:encoded><![CDATA[
+        
+            <img src="https://nl.simeononsecurity.com/img/cover/rayscout-orbic-rc400l-rf-monitoring.webp">
+            
+        
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/rayscout-orbic-rc400l-rf-monitoring/">Read the full article at https://nl.simeononsecurity.com/</a>
+
+        <p>RayScout maakt van de Orbic RC400L een lokaal dashboard voor waarnemingen van wifi en mobiele netwerken. Het onafhankelijke Go-project van AnubisDarkwatch draait naast EFF Rayhunter en haalt geselecteerde Rayhunter-meldingen op. Het belangrijkste voordeel is context. Je ziet de draadloze omgeving in de buurt en de bevindingen van Rayhunter op één plek. Open daarna Rayhunter om de onderliggende mobiele opname te bekijken. 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="RayScout-project">
+    <meta itemprop="url" content="https://github.com/anubisdarkwatch/RayScout">
+    <a href="https://github.com/anubisdarkwatch/RayScout"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >RayScout-project</a>
+</span>
+</p>
+<p>Gebruik voor onderzoek naar uitsluitend mobiele surveillance eerst Rayhunter. Voeg RayScout toe wanneer wifi-waarnemingen, locatiegebonden exports of optionele Bluetooth-sensoren een specifieke vraag helpen beantwoorden. Dit overzicht behandelt RayScout-versie 1.0.1, uitgebracht op 2 december 2026. De functies hieronder komen uit de getagde broncode en projectdocumentatie. 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="RayScout 1.0.1">
+    <meta itemprop="url" content="https://github.com/anubisdarkwatch/RayScout/releases/tag/v1.0.1">
+    <a href="https://github.com/anubisdarkwatch/RayScout/releases/tag/v1.0.1"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >RayScout 1.0.1</a>
+</span>
+</p>
+<h2 id="wat-rayscout-waarneemt">
+  <a href="#wat-rayscout-waarneemt" title="Wat
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/rayscout-orbic-rc400l-rf-monitoring/">Read More at https://nl.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Wat als RSA vandaag werd gebroken?</title><link>https://nl.simeononsecurity.com/articles/what-if-rsa-were-broken-today/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://nl.simeononsecurity.com/articles/what-if-rsa-were-broken-today/</guid><description>Bekijk welke gegevens een praktische RSA-kraak blootlegt, welke TLS-sessies vertrouwelijk blijven en hoe u certificaten, tokens en ondertekeningssystemen herstelt.</description><content:encoded><![CDATA[
+        
+            <img src="https://nl.simeononsecurity.com/img/cover/what-if-rsa-were-broken-today.webp">
+            
+        
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/what-if-rsa-were-broken-today/">Read the full article at https://nl.simeononsecurity.com/</a>
+
+        <p>Als iemand een betrouwbare, betaalbare manier zou demonstreren om RSA-privésleutels uit gewone openbare sleutels terug te halen, zouden twee zaken onmiddellijk aandacht nodig hebben. <strong>Opgenomen gegevens die met RSA-sleuteltransport zijn beschermd, zouden leesbaar kunnen worden. Systemen die op RSA-handtekeningen vertrouwen, zouden vervalste identiteiten, tokens of updates kunnen accepteren.</strong> Eerdere TLS-sessies met tijdelijke Diffie-Hellman zouden vertrouwelijk blijven tegen alleen RSA-sleutelherstel, ervan uitgaande dat de uitwisseling veilig blijft en de sessiegeheimen privé zijn gebleven. 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="RFC 10015, verouderd TLS-sleuteltransport">
+    <meta itemprop="url" content="https://www.rfc-editor.org/rfc/rfc10015.html">
+    <a href="https://www.rfc-editor.org/rfc/rfc10015.html"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >RFC 10015, verouderd TLS-sleuteltransport</a>
+</span>
+ · 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="RFC 9846, TLS 1.3">
+    <meta itemprop="url" content="https://www.rfc-editor.org/rfc/rfc9846.html">
+    <a href="https://www.rfc-editor.org/rfc/rfc9846.html"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >RFC 9846, TLS 1.3</a>
+</span>
+</p>
+<p>Dit is een hypothetisch incident. In de beoordeling van 3 december 2026 vond het Duitse BSI op basis van de beschikbare informatie geen onmiddellijke, wijdverspreide bedreiging voor normaal ingezette cryptografie. De reactie hieronder gaat uit van e
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/what-if-rsa-were-broken-today/">Read More at https://nl.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Wat je werkgever ziet in Microsoft 365: Teams, bestanden en Copilot</title><link>https://nl.simeononsecurity.com/articles/microsoft-365-employee-monitoring/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://nl.simeononsecurity.com/articles/microsoft-365-employee-monitoring/</guid><description>Ontdek wie in Microsoft 365 Teams-deelname, werkbestanden, verwijderde chats en Copilot-prompts ziet, en wat er verandert op een beheerd apparaat.</description><content:encoded><![CDATA[
+        
+            <img src="https://nl.simeononsecurity.com/img/cover/microsoft-365-employee-monitoring.webp">
+            
+        
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/microsoft-365-employee-monitoring/">Read the full article at https://nl.simeononsecurity.com/</a>
+
+        <p>Je werkgever heeft verschillende manieren om <strong>activiteit en inhoud in je Microsoft 365-werkaccount</strong> te bekijken. Een Teams-organisator ziet mogelijk wanneer je aan een vergadering deelnam. Iemand met een toegewezen rapportagerol kan mogelijk je berichtaantallen zien, en een compliance-onderzoeker met de juiste machtigingen kan berichten ophalen die onder een bewaarbeleid zijn bewaard. Elk overzicht dient een ander doel en hangt af van <strong>wie toegang heeft, welke instellingen gelden en welke gegevens nog bestaan</strong>. 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Microsoft 365-gebruiksrapporten">
+    <meta itemprop="url" content="https://learn.microsoft.com/en-us/microsoft-365/admin/activity-reports/activity-reports">
+    <a href="https://learn.microsoft.com/en-us/microsoft-365/admin/activity-reports/activity-reports"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >Microsoft 365-gebruiksrapporten</a>
+</span>
+ · 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Teams-beleid voor aanwezigheid">
+    <meta itemprop="url" content="https://learn.microsoft.com/en-us/microsoftteams/teams-analytics-and-reports/meeting-attendance-report">
+    <a href="https://learn.microsoft.com/en-us/microsoftteams/teams-analytics-and-reports/meeting-attendance-report"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >Teams-beleid voor aanwezigheid</a>
+</span>
+ · 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/microsoft-365-employee-monitoring/">Read More at https://nl.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>NVIDIA RTX PRO Blackwell-benchmarks voor lokale AI: 16 tot 96 GB</title><link>https://nl.simeononsecurity.com/articles/rtx-pro-blackwell-local-ai-benchmarks/</link><pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate><guid>https://nl.simeononsecurity.com/articles/rtx-pro-blackwell-local-ai-benchmarks/</guid><description>Vergelijk vijf RTX PRO Blackwell-GPU’s voor lokale chat, videogeneratie en gelijktijdig actieve programmeeragents. Bekijk waar 24, 32, 48 en 96 GB VRAM verschil maken.</description><content:encoded><![CDATA[
+        
+            <img src="https://nl.simeononsecurity.com/img/cover/rtx-pro-blackwell-local-ai-benchmarks.webp">
+            
+        
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/rtx-pro-blackwell-local-ai-benchmarks/">Read the full article at https://nl.simeononsecurity.com/</a>
+
+        <p>Voor een werkstation voor lokale chat en videogeneratie zou ik het bij de <strong>RTX PRO 4500 met 32 GB</strong> houden. De kaart met 24 GB kon al een model met 27 miljard parameters op 4-bitprecisie draaien. Op de kaart met 32 GB paste de 8-bitversie en werden alle negen videotaken voltooid. Met 48 GB paste geen extra model uit de testset van acht, maar steeg het aantal gelijktijdig actieve programmeeragents van <strong>negen naar 16</strong>. 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Benchmarks van Alex Ziskind">
+    <meta itemprop="url" content="#references">
+    <a href="#references"
+    
+        rel="follow me"
+    >Benchmarks van Alex Ziskind</a>
+</span>
+</p>
+<p>Welke kaart je kiest, hangt af van wat er tegelijk in het geheugen moet passen. Voor één gebruiker stem je de kaart af op je model of je zwaarste rendertaak. Houd bij een gedeelde server rekening met het geheugen voor zowel gesprekken als modelgewichten. Een modelserver deelt één kopie van de gewichten tussen gebruikers. Elk actief gesprek heeft eigen geheugen nodig voor de prompt en het antwoord.</p>
+<h2 id="hoeveel-geheugen-heeft-een-programmeeragent-nodig">
+  <a href="#hoeveel-geheugen-heeft-een-programmeeragent-nodig" title="Hoeveel geheugen heeft een programmeeragent nodig?">Hoeveel geheugen heeft een programmeeragent nodig?</a>
+  <a href="#hoeveel-geheugen-heeft-een-programmeeragent-nodig" class="h-anchor" aria-hidden="true" title="Hoeveel geheugen heeft een programmeeragent nodig?">#</a>
+</h2>
+<p>Een programmeeragent leest bestanden, roept tools aan en gebruikt de resultaten in latere gespreksbeurten. Elke open sessie houdt de gespreksstatus bij in het GPU-geheugen. De <strong>Agent Headroom</strong>-test speelde op vijf kaarten dezelfde opgenomen programmeersessie af met hetzelfde 9B-model, inclusief de toolaanroepen. Elke agent kreeg ruimte voor maximaal 64.000 tokens aan context. Een agent telde alleen mee als alle gespreksbeurten waren voltooid. 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+   
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/rtx-pro-blackwell-local-ai-benchmarks/">Read More at https://nl.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Levert het trainingsbewijs van NEB bruikbare wetenschap op?</title><link>https://nl.simeononsecurity.com/articles/neb-blockchain-proof-of-training/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://nl.simeononsecurity.com/articles/neb-blockchain-proof-of-training/</guid><description>Beoordeel de blockchain van NEB aan de hand van de Kepler- en TESS-modellen, een mislukte controletest met lichtzwakke sterren en het bewijs dat nodig is voor blijvend wetenschappelijk gebruik.</description><content:encoded><![CDATA[
+        
+            <img src="https://nl.simeononsecurity.com/img/cover/neb-tess-eclipse-control.webp">
+            
+        
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/neb-blockchain-proof-of-training/">Read the full article at https://nl.simeononsecurity.com/</a>
+
+        <p>Neural Engine Byte (NEB) levert <strong>modellen die onafhankelijk kunnen worden onderzocht</strong>. De sterkste gepubliceerde test laat ook zien waar het model tekortschiet. Op telescoopsignalen die buiten de training waren gehouden, vond het model van NEB voor de Transiting Exoplanet Survey Satellite (TESS) 223 van de 250 eclipsen. In een steekproef van lichtzwakkere sterren markeerde hetzelfde model meer eclipsen in een ruiscontrole dan in de echte waarnemingen. Voor een astronoom rechtvaardigen die resultaten een test met een gratis model. Voor een miner die de stroomkosten over meerdere jaren afweegt, blijft de vraag naar de resultaten onbewezen. 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="TESS-experiment en controletest van het project">
+    <meta itemprop="url" content="https://github.com/SilasEigen/neb/blob/v1.0.11/science/tess-faint/README.md">
+    <a href="https://github.com/SilasEigen/neb/blob/v1.0.11/science/tess-faint/README.md"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >TESS-experiment en controletest van het project</a>
+</span>
+</p>
+<h2 id="wat-levert-het-trainingsbewijs-van-neb-op-na-een-blok">
+  <a href="#wat-levert-het-trainingsbewijs-van-neb-op-na-een-blok" title="Wat levert het trainingsbewijs van NEB op na een blok?">Wat levert het trainingsbewijs van NEB op na een blok?</a>
+  <a href="#wat-levert-het-trainingsbewijs-van-neb-op-na-een-blok" class="h-anchor" aria-hidden="true" title="Wat levert het trainingsbewijs van NEB op na een blok?">#</a>
+</h2>
+<p>Bij <strong>trainingsbewijs</strong> bepaalt een berekening op trainingsgegevens of een miner in aanmerking komt voor een miningbeloning. NEB rekent met gehele getallen, zodat andere nodes het resultaat exact kunnen reproduceren. De hashfunctie BLAKE3 zet het resultaat en de sleutel van de poging om in een numeriek lot. Voldoet het lot aan de soepelere netwerkdrempel, dan levert de poging een geldige share op. Voldoet het aan de strengere blokdrempel, dan mag de miner een blok voorst
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/neb-blockchain-proof-of-training/">Read More at https://nl.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>NEB minen op Linux met een NVIDIA-GPU en Suprnova</title><link>https://nl.simeononsecurity.com/articles/how-to-mine-neb/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://nl.simeononsecurity.com/articles/how-to-mine-neb/</guid><description>Maak een NEB-wallet aan, verifieer Suprminer, verbind een NVIDIA-GPU via TLS met Suprnova en volg je eerste geaccepteerde share tot aan de uitbetaling.</description><content:encoded><![CDATA[
+        
+            <img src="https://nl.simeononsecurity.com/img/cover/neb-gpu-pool-payout.webp">
+            
+        
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/how-to-mine-neb/">Read the full article at https://nl.simeononsecurity.com/</a>
+
+        <p><strong>Om Neural Engine Byte (NEB) te minen op Linux, geef je Suprminer je openbare NEB-ontvangstadres en maak je verbinding met Suprnova via TLS-poort 7806 voor poolmining.</strong> Het eerste teken dat de configuratie werkt, is een geaccepteerde share in de miner. Het tweede is een worker die bij de pool onder hetzelfde adres verschijnt. Drie GeForce RTX 3070-kaarten doorstonden beide controles in onze test van november 2026. 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Installatiehandleiding van Suprnova">
+    <meta itemprop="url" content="https://neb.suprnova.cc/StartMining.html">
+    <a href="https://neb.suprnova.cc/StartMining.html"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >Installatiehandleiding van Suprnova</a>
+</span>
+</p>
+<h2 id="belangrijkste-punten">
+  <a href="#belangrijkste-punten" title="Belangrijkste punten">Belangrijkste punten</a>
+  <a href="#belangrijkste-punten" class="h-anchor" aria-hidden="true" title="Belangrijkste punten">#</a>
+</h2>
+<ul>
+<li>Geef de pool alleen je <strong>openbare ontvangstadres</strong>. Bewaar het versleutelde walletbestand en het wachtwoord op je vertrouwde computer.</li>
+<li>Controleer of <strong>elke geselecteerde GPU een geaccepteerde share heeft</strong> en of de workernaam op Suprnova verschijnt.</li>
+<li>Volg beloningen <strong>van onbevestigd tot uitbetaalbaar</strong> voordat je ze als besteedbare munten meetelt.</li>
+</ul>
+<h2 id="voor-je-begint">
+  <a href="#voor-je-begint" title="Voor je begint">Voor je begint</a>
+  <a href="#voor-je-begint" class="h-anchor" aria-hidden="true" title="Voor je begint">#</a>
+</h2>
+<ul>
+<li><strong>Hardware en tijd.</strong> Deze handleiding gebruikt x86-64 Linux en een NVIDIA RTX 3070. De vastgelegde minerversie ondersteunt de GTX 16-serie en de RTX 20- tot en met 50-series. De aanbevolen NVIDIA-driver is versie 610 of nieuwer. Reken op ongeveer 15 tot 30 minuten voor de installatie als de driver werkt, plus tijd voor shares en uitbetaling. Je hebt toegang nodig tot 
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/how-to-mine-neb/">Read More at https://nl.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Rendement van NEB- en Pearl-mining op drie RTX 3070-kaarten</title><link>https://nl.simeononsecurity.com/articles/neb-vs-pearl-rtx-3070-mining-profitability/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://nl.simeononsecurity.com/articles/neb-vs-pearl-rtx-3070-mining-profitability/</guid><description>Vergelijk de bijgeschreven NEB-poolbeloningen met een schatting voor Pearl op dezelfde kaarten bij $0.115/kWh. Bekijk bij welke NEB-koers je de stroomkosten terugverdient en wat Pearls FP8-voorstel betekent voor de RTX 30- en 40-serie.</description><content:encoded><![CDATA[
+        
+            <img src="https://nl.simeononsecurity.com/img/cover/neb-pearl-3070-daily-margin.webp">
+            
+        
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/neb-vs-pearl-rtx-3070-mining-profitability/">Read the full article at https://nl.simeononsecurity.com/</a>
+
+        <p>Pearl had op onze drie RTX 3070-kaarten de <strong>hoogste geschatte dagelijkse GPU-marge</strong>. Bij $0.115/kWh kwam de proef met Neural Engine Byte (NEB) uit op <strong>$1.01 per dag na aftrek van de GPU-stroomkosten</strong>, of <strong>$1.25</strong> als alle onbevestigde beloningen definitief zouden worden. Voor Pearl (PRL) kwamen we met dezelfde kaarten uit op een geschatte <strong>$2.81 per dag</strong>. NEB dekte in deze proef de stroomkosten van de kaarten zelf. Dat rechtvaardigt een nieuwe proef als Pearl-mining onrendabel wordt. De aanschafprijs van de kaarten valt buiten de marge.</p>
+<h2 id="wat-drie-rtx-3070-kaarten-met-neb-opleverden">
+  <a href="#wat-drie-rtx-3070-kaarten-met-neb-opleverden" title="Wat drie RTX 3070-kaarten met NEB opleverden">Wat drie RTX 3070-kaarten met NEB opleverden</a>
+  <a href="#wat-drie-rtx-3070-kaarten-met-neb-opleverden" class="h-anchor" aria-hidden="true" title="Wat drie RTX 3070-kaarten met NEB opleverden">#</a>
+</h2>
+<p>Op <strong>28 november 2026 om 19:38 uur (Central Time)</strong> liep de Suprnova-proef ongeveer 22.13 uur. Alle drie de kaarten draaiden onder één worker. De account-API van Suprnova toonde <strong>3.17454 NEB uitbetaald, 0.86145 NEB bevestigd en in afwachting van uitbetaling, en 0.51558 NEB onbevestigd</strong>.</p>
+<p>De <code>totalBalance</code> van 4.03599 NEB in de pool-API omvat eerdere uitbetalingen. Met de nog onbevestigde beloningen erbij was er op de poolaccount tot dan toe 4.55157 NEB verdiend. In deze bijschrijvingen zitten ook de beloningen uit twee korte testruns tijdens het instellen, direct vóór de sessie waarvan we de duur hebben gemeten. 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Uitbetalingsvoorwaarden van Suprnova">
+    <meta itemprop="url" content="https://neb.suprnova.cc/">
+    <a href="https://neb.suprnova.cc/"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >Uitbetalingsvoorwaarden van Suprnova</a>
+</span>
+ · 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+  
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/neb-vs-pearl-rtx-3070-mining-profitability/">Read More at https://nl.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Welke oude laptops, pc’s en telefoons zijn nog bruikbaar voor privé-AI?</title><link>https://nl.simeononsecurity.com/articles/private-ai-server-old-laptops-phones/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://nl.simeononsecurity.com/articles/private-ai-server-old-laptops-phones/</guid><description>Verdeel met llama.cpp RPC een model over twee computers, vergelijk de mogelijkheden van Ollama en meet op reservehardware de snelheid van promptverwerking, de vrije geheugenruimte en het stroomverbruik.</description><content:encoded><![CDATA[
+        
+            <img src="https://nl.simeononsecurity.com/img/cover/private-ai-spare-device-roles.webp">
+            
+        
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/private-ai-server-old-laptops-phones/">Read the full article at https://nl.simeononsecurity.com/</a>
+
+        <p><strong>Eén model op twee computers?</strong> Draai <code>llama-server</code> op de computer met het modelbestand en een llama.cpp RPC-worker op de andere. De worker bewaart een deel van het model en voert berekeningen uit op zijn eigen hardware. Bij de standaardversie van Ollama geeft een tweede server je een extra bestemming voor een volledig verzoek. Laat je keuze afhangen van wat je tekortkomt: geheugenruimte voor één model, tijd om een lange prompt te verwerken of capaciteit voor een tweede gebruiker.</p>
+<p><strong>Begin met de snelste computer die je al hebt.</strong> Voer een prompt uit de praktijk uit op een lokaal model en bepaal vervolgens welk probleem een tweede apparaat zou oplossen. Een reservelaptop is zijn stroomverbruik waard als hij transcripties afrondt terwijl de desktop de chat afhandelt. Een model over beide computers verdelen is zinvol als geen van beide genoeg bruikbaar geheugen heeft en het verdeelde model nog snel genoeg antwoordt voor je taak. Een oude telefoon komt vaak goed van pas als client.</p>
+<h2 id="controleer-wat-op-één-apparaat-past">
+  <a href="#controleer-wat-op-%c3%a9%c3%a9n-apparaat-past" title="Controleer wat op één apparaat past">Controleer wat op één apparaat past</a>
+  <a href="#controleer-wat-op-%c3%a9%c3%a9n-apparaat-past" class="h-anchor" aria-hidden="true" title="Controleer wat op één apparaat past">#</a>
+</h2>
+<p>Drie telefoons met elk 8 GB en een laptop met 16 GB hebben samen <strong>40 GB geïnstalleerd RAM</strong>. Een toepassing op de laptop ziet alleen het geheugen van die laptop. Het besturingssysteem en andere programma’s hebben een deel daarvan nodig. De runtime van het model heeft ruimte nodig voor de gewichten, tijdelijke buffers en een sleutel-waardecache die informatie over eerdere tokens bewaart. Langere gesprekken en meer gelijktijdige gebruikers vragen om meer geheugen. Ook als het modelbestand kleiner is dan het geïnstalleerde RAM, moet je testen of het model laadt bij de beoogde contextlengte. 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Modelgrootte, context en geheugen">
+  
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/private-ai-server-old-laptops-phones/">Read More at https://nl.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Zo draai je één taalmodel op 2 oude Android-telefoons</title><link>https://nl.simeononsecurity.com/articles/run-one-llm-on-two-android-phones/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://nl.simeononsecurity.com/articles/run-one-llm-on-two-android-phones/</guid><description>Koppel twee Android-telefoons met PrivateLM en schat vervolgens de laadtijd en het aantal tokens per seconde voor llama.cpp RPC op basis van de gemeten bandbreedte van de telefoons en een gigabitverbinding.</description><content:encoded><![CDATA[
+        
+            <img src="https://nl.simeononsecurity.com/img/cover/two-android-phones-one-model.webp">
+            
+        
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/run-one-llm-on-two-android-phones/">Read the full article at https://nl.simeononsecurity.com/</a>
+
+        <p><strong>2 oude Android-telefoons kunnen samen één taalmodel draaien.</strong> In PrivateLM opent één telefoon het modelbestand en voert de chat uit. De andere bewaart een deel van de modelgewichten in het RAM en rekent met zijn CPU. Begin met een klein model dat op de eerste telefoon past. Voer dezelfde prompt uit met en zonder de tweede telefoon. Vergelijk daarna de antwoordtijd en controleer hoe het geheugen is verdeeld. Heb je een laptop of desktop over, of wil je een telefoon alleen als chatscherm gebruiken? Lees 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="hoe je oude hardware een rol geeft in een privé-AI-opstelling">
+    <meta itemprop="url" content="/articles/private-ai-server-old-laptops-phones/">
+    <a href="/articles/private-ai-server-old-laptops-phones/"
+    
+        rel="follow me"
+    >hoe je oude hardware een rol geeft in een privé-AI-opstelling</a>
+</span>
+.</p>
+<h2 id="bereid-de-2-telefoons-voor">
+  <a href="#bereid-de-2-telefoons-voor" title="Bereid de 2 telefoons voor">Bereid de 2 telefoons voor</a>
+  <a href="#bereid-de-2-telefoons-voor" class="h-anchor" aria-hidden="true" title="Bereid de 2 telefoons voor">#</a>
+</h2>
+<p>Op beide telefoons moet een 64-bits ARM-versie van Android 9 of nieuwer draaien. Kies de snellere telefoon met meer vrij geheugen als coördinator. Zorg dat beide telefoons tijdens de eerste test niet in slaapstand gaan. De stappen hieronder volgen de Android-clusterversie van PrivateLM en de bijbehorende broncode. De snelheidsmetingen verderop komen uit een afzonderlijk project dat de gebruikte apparaten bij naam noemt. 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Clusterversie van PrivateLM">
+    <meta itemprop="ur
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/run-one-llm-on-two-android-phones/">Read More at https://nl.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Terugval van Home Assistant Core 2026.11 naar 2026.10.4: HTTP-opslagversie 3 herstellen</title><link>https://nl.simeononsecurity.com/articles/home-assistant-yellow-core-rollback-http-recovery/</link><pubDate>Sun, 15 Nov 2026 00:00:00 +0000</pubDate><guid>https://nl.simeononsecurity.com/articles/home-assistant-yellow-core-rollback-http-recovery/</guid><description>Herstel de fout over HTTP-opslagversie 3 nadat Home Assistant Core 2026.11 op Yellow is teruggevallen naar 2026.10.4. Met beveiligde opdrachten en gecontroleerde uitvoer.</description><content:encoded><![CDATA[
+        
+            <img src="https://nl.simeononsecurity.com/img/cover/home-assistant-yellow-core-rollback-http-recovery.webp">
+            
+        
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/home-assistant-yellow-core-rollback-http-recovery/">Read the full article at https://nl.simeononsecurity.com/</a>
+
+        <p>Een mislukte update van Home Assistant Core 2026.11 zette mijn Yellow CM4 terug naar 2026.10.4. Yellow bleef bereikbaar via het netwerk, maar toonde het dashboard niet meer. Door de terugval bleef een HTTP-instellingenbestand met opslagversie 3.1 achter, terwijl Core 2026.10.4 versie 2.2 ondersteunt. Ik bewaarde het bestand, zette een kopie met strenge controles om, herstelde de HTTP-toegang en werkte Core daarna bij naar 2026.11.1.</p>
+<h2 id="belangrijkste-punten">
+  <a href="#belangrijkste-punten" title="Belangrijkste punten">Belangrijkste punten</a>
+  <a href="#belangrijkste-punten" class="h-anchor" aria-hidden="true" title="Belangrijkste punten">#</a>
+</h2>
+<ul>
+<li><strong>Bevestig de mismatch.</strong> Vergelijk de Core-logfout met de geïnstalleerde versie en de HTTP-opslagversie.</li>
+<li><strong>Bewaar het bestand.</strong> Houd vóór herstel een ongewijzigde kopie en een back-up buiten het apparaat aan.</li>
+<li><strong>Controleer het resultaat.</strong> Controleer de Core-status, de opgeslagen luisterpoort, het dashboard en de geïnstalleerde versie.</li>
+</ul>
+<p><strong>Oplossing voor precies dit geval:</strong> 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Bewaar het HTTP-bestand">
+    <meta itemprop="url" content="#preserve-recovery-options">
+    <a href="#preserve-recovery-options"
+    
+        rel="follow me"
+    >Bewaar het HTTP-bestand</a>
+</span>
+, 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="maak en valideer een kandidaat voor versie 2.2">
+    <meta itemprop="url" content="#apply-the-tested-fix-for-version-31">
+    <a href="#apply-the-tested-fix-for-version-31"
+    
+        rel="follow me"
+    >maak en valideer een kandidaat voor versie 2.
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/home-assistant-yellow-core-rollback-http-recovery/">Read More at https://nl.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Zo kies je een ongecensureerd lokaal AI-model</title><link>https://nl.simeononsecurity.com/articles/choosing-uncensored-local-llm-models/</link><pubDate>Sun, 15 Nov 2026 00:00:00 +0000</pubDate><guid>https://nl.simeononsecurity.com/articles/choosing-uncensored-local-llm-models/</guid><description>Vergelijk lokale modelvarianten op voltooide antwoorden, behouden mogelijkheden, contextgebruik, kwantisatie en passend VRAM-gebruik.</description><content:encoded><![CDATA[
+        
+            <img src="https://nl.simeononsecurity.com/img/cover/local-ai-2026-qwen3-8-bonsai-2-27b-models.webp">
+            
+        
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/choosing-uncensored-local-llm-models/">Read the full article at https://nl.simeononsecurity.com/</a>
+
+        <p><strong>Modelkeuze:</strong> beoordeel elke variant op de bruikbare antwoorden die het model afrondt, de kwaliteit die behouden blijft en het geheugen dat je werklast nodig heeft. Een laag aantal weigeringen of een populair modelkaartje bewijst die resultaten niet.</p>
+<p>Het label <strong>ongecensureerd</strong> heeft geen gestandaardiseerde prestatiemaatstaf. Uitgevers van modellen gebruiken het voor uiteenlopende aanpassingen van gewichten, fijn afgestelde modellen en sjablonen voor gesprekken. Vergelijk elke kandidaat met het oorspronkelijke model en test de taken die je wilt uitvoeren.</p>
+<script>
+
+function loadLiteYouTubeScript() {
+  
+  if (document.querySelector('script[src^="/p/jsdelivr/npm/@justinribeiro/lite-youtube@1.5.0/lite-youtube.js"]')) {
+      console.log('Lite YouTube script is already loaded.');
+      return; 
+  }
+
+  
+  var scriptTag = document.createElement('script');
+  scriptTag.src = '/p/jsdelivr/npm/@justinribeiro/lite-youtube@1.5.0/lite-youtube.js';
+  scriptTag.setAttribute('defer', '');
+  scriptTag.setAttribute('type', 'module');
+  scriptTag.setAttribute('fetchpriority', 'low');
+
+  
+  document.body.appendChild(scriptTag);
+}
+
+
+document.addEventListener('DOMContentLoaded', function () {
+  
+  if (typeof yieldToMain === 'function') {
+    yieldToMain(loadLiteYouTubeScript, "user-visible");
+  } else {
+    loadLiteYouTubeScript();
+  }
+});
+</script>
+<style scoped>
+  .lite-youtube-fallback {
+    aspect-ratio: 16 / 9;  
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 1em;
+    padding: 1em;
+    background-color: #000;
+    color: #fff;
+    text-decoration: none;
+  }
+  
+   
+  .lite-youtube-fallback::before {
+    display: block;
+    content: '';
+    border: solid transparent;
+    border-width: 2em 0 2em 3em;
+    border-left-color: red;
+  }
+  
+  .lite-youtube-fallback:hover::before {
+    border-left-color: #fff;
+  }
+  
+  .lite-youtube-fallback:focus {
+    outline: 2px solid red;
+  }
+</style><div itemscope itemtype="http://schema.org/VideoObject http://schema.org/LearningResource" style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
+  <meta itemprop="name" content="Ik testte elk ongecensureerd lokaal AI-model (van 8 GB tot 32 GB VRAM)">
+  <meta itemprop="description" content="Een vergelijking van lokale modelvarianten, afgeronde antwoorden, contextinstellingen en GPU-geheugenniveaus.">
+  <meta itemprop="thumbnailUrl" content="https://img.youtube.com/vi/j
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/choosing-uncensored-local-llm-models/">Read More at https://nl.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Voedingscompatibiliteit van de Octominer X12 Ultra: praktijktest van Chicony en LiteOn</title><link>https://nl.simeononsecurity.com/articles/octominer-x12-ultra-psu-compatibility/</link><pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate><guid>https://nl.simeononsecurity.com/articles/octominer-x12-ultra-psu-compatibility/</guid><description>Een test met vijf ventilatoren en drie voedingen in een Octominer X12 Ultra liet zien dat een Chicony-voeding het systeem startte, terwijl geteste LiteOn-units amberkleurig licht toonden en niet startten.</description><content:encoded><![CDATA[
+        
+            <img src="https://nl.simeononsecurity.com/img/cover/octominer-x12-ultra-psu-compatibility.webp">
+            
+        
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/octominer-x12-ultra-psu-compatibility/">Read the full article at https://nl.simeononsecurity.com/</a>
+
+        <p><strong>De Chicony R12-1K6P2A startte mijn Octominer X12 Ultra met vijf ventilatoren en drie voedingen.</strong> De LiteOn PS-2142-2L-voedingen die ik testte, toonden groen licht, schakelden over naar amber en startten het systeem niet. Dit resultaat geldt voor mijn exemplaar met een <strong>OCTOMINER (12PIN) 3x DPS1200 rev. 20</strong>-voedingsbackplane. Een gelijk wattage of een vermelding op een lijst voor een afzonderlijke X12-breakoutkaart bewijst geen compatibiliteit met een Octominer-backplane.</p>
+<p>De behuizing werd verkocht als een <strong>3.600 W-configuratie</strong> met drie voedingssleuven. 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Octominer vermeldt een optie met drie voedingen van 1.200 W">
+    <meta itemprop="url" content="https://octominer.eu/product/octominer-x12-ultra-used/">
+    <a href="https://octominer.eu/product/octominer-x12-ultra-used/"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >Octominer vermeldt een optie met drie voedingen van 1.200 W</a>
+</span>
+ voor de X12 Ultra, naast andere configuraties. Controleer het label en de voedingskaart in je eigen systeem voordat je deze resultaten toepast.</p>
+<h2 id="testresultaten">
+  <a href="#testresultaten" title="Testresultaten">Testresultaten</a>
+  <a href="#testresultaten" class="h-anchor" aria-hidden="true" title="Testresultaten">#</a>
+</h2>
+<table>
+	<thead>
+			<tr>
+					<th>Voeding</th>
+					<th>Resultaat in dit systeem</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td><strong>Chicony R12-1K6P2A, 1.600 W</strong></td>
+					<td>Startte het systeem tijdens mijn test. Dit artikel heeft geen langdurige belasting of werking in alle sleuven gemeten.</td>
+			</tr>
+			<tr>
+					<td><strong>LiteOn PS-2142-2L, 1.400 W</strong></td>
+					<td>Geteste exemplaren brandden groen en daarna amber. Het systeem startte niet.</td>
+			</tr>
+			<tr>
+					<td><strong>Dell/Delta D1200E-S0, Dell 0F37X3</strong></td>
+					<td>De ongebruikelijke AC-ingang maakte het lastig een passend snoer te vinden. Voo
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/octominer-x12-ultra-psu-compatibility/">Read More at https://nl.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Proxmox VE 9: gebruik van virtuele schijven beperken en ruimte terugwinnen</title><link>https://nl.simeononsecurity.com/articles/proxmox-ve-9-virtual-disk-space-reclamation/</link><pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate><guid>https://nl.simeononsecurity.com/articles/proxmox-ve-9-virtual-disk-space-reclamation/</guid><description>Beperk het opslaggebruik van VM's en LXC-containers in Proxmox VE 9. Vergelijk formaten en backends, schakel discard in, voer trim uit en controleer snapshots voordat je ruimte terugwint.</description><content:encoded><![CDATA[
+        
+            <img src="https://nl.simeononsecurity.com/img/cover/proxmox-ve-9-virtual-disk-space-reclamation.webp">
+            
+        
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/proxmox-ve-9-virtual-disk-space-reclamation/">Read the full article at https://nl.simeononsecurity.com/</a>
+
+        <p><strong>Een kleiner bestandssysteem in de gast betekent niet altijd minder gebruikte Proxmox-opslag.</strong> Om ruimte op de host vrij te maken, heb je een schijf nodig die thin provisioning ondersteunt, een werkende discard-route voor VM&rsquo;s en een backend zonder blokken die door snapshots worden vastgehouden. Deze gids behandelt instellingen en controles voor Proxmox VE 9-VM&rsquo;s en LXC-containers.</p>
+<h2 id="belangrijkste-punten">
+  <a href="#belangrijkste-punten" title="Belangrijkste punten">Belangrijkste punten</a>
+  <a href="#belangrijkste-punten" class="h-anchor" aria-hidden="true" title="Belangrijkste punten">#</a>
+</h2>
+<ul>
+<li><strong>Kies eerst de backend.</strong> De opgegeven grootte van een virtuele schijf verschilt alleen van de toegewezen hostruimte als het imageformaat of de opslagbackend thin provisioning ondersteunt.</li>
+<li><strong>Schakel discard in voor de VM en voer daarna trim uit in de gast.</strong> Windows ReTrim en Linux <code>fstrim</code> sturen verzoeken voor ongebruikte blokken via de virtuele schijf.</li>
+<li><strong>Controleer snapshots en back-ups apart.</strong> Oude blokken blijven toegewezen zolang een snapshot ernaar verwijst. Back-upbestanden en PBS-chunks volgen hun eigen bewaartermijnen.</li>
+<li><strong>Behandel LXC-mounts op basis van hun type.</strong> Beheerde rootfs- en mountpoint-volumes, bind mounts en apparaatmounts verschillen in eigenaarschap en back-upgedrag.</li>
+</ul>
+<h2 id="voor-je-begint">
+  <a href="#voor-je-begint" title="Voor je begint">Voor je begint</a>
+  <a href="#voor-je-begint" class="h-anchor" aria-hidden="true" title="Voor je begint">#</a>
+</h2>
+<p>Je hebt <strong>beheerderstoegang tot Proxmox VE 9</strong> nodig, een gecontroleerde back-up van elke betrokken gast en voldoende vrije ruimte in de pool. Noteer vóór wijzigingen de gast-ID, diskbus, volume-ID, opslag-ID, snapshots en huidige toewijzing. Gebruik de 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="VM-hersteltest">
+    <meta itemprop="url" content="/articles/proxmox-vm-backup-restore-drill/">
+    <a href="/articles/proxmo
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/proxmox-ve-9-virtual-disk-space-reclamation/">Read More at https://nl.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Tailscale Aperture: AI-clients configureren voor inferentie en MCP in 2026</title><link>https://nl.simeononsecurity.com/articles/tailscale-aperture-client-setup-guide/</link><pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate><guid>https://nl.simeononsecurity.com/articles/tailscale-aperture-client-setup-guide/</guid><description>Leid modelverzoeken en MCP-tools via Tailscale Aperture. Stel Codex, Claude Code, Claude Desktop, OpenCode en Hermes in op een ander apparaat of een andere gateway.</description><content:encoded><![CDATA[
+        
+            <img src="https://nl.simeononsecurity.com/img/cover/tailscale-aperture-agent-setup.webp">
+            
+        
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/tailscale-aperture-client-setup-guide/">Read the full article at https://nl.simeononsecurity.com/</a>
+
+        <h2 id="inleiding">
+  <a href="#inleiding" title="Inleiding">Inleiding</a>
+  <a href="#inleiding" class="h-anchor" aria-hidden="true" title="Inleiding">#</a>
+</h2>
+<p>Tailscale Aperture geeft AI-clients één gateway die met de tailnet is verbonden voor modelinferentie en Model Context Protocol (MCP)-tools. Elke client moet een route gebruiken die bij het API-protocol past. MCP-tools gebruiken een apart endpoint. Aperture-grants bepalen welke modellen en connectors elke Tailscale-identiteit mag gebruiken.</p>
+<p>Deze gids laat zien hoe je Codex, Claude Code, Claude Desktop, OpenCode en Hermes instelt op macOS, Linux en Windows. De gids behandelt CLI- en desktopinstellingen, laat zien hoe je model-ID&rsquo;s voor je eigen identiteit opvraagt en bevat een geanonimiseerde prompt die je kunt hergebruiken bij het instellen van een ander apparaat of een andere Aperture-instantie.</p>
+<p><strong>Route kiezen:</strong> Endpointpaden hangen af van je gateway en elk API-protocol. Een Responses-route zoals <code>/codex</code> verwerkt geen Anthropic Messages- of MCP-verkeer. Controleer de hostnaam van de gateway en de inferentieroute van elke client. Vraag model-ID&rsquo;s op via je eigen Aperture-toegang voordat je clientinstellingen wijzigt.</p>
+<h2 id="belangrijkste-punten">
+  <a href="#belangrijkste-punten" title="Belangrijkste punten">Belangrijkste punten</a>
+  <a href="#belangrijkste-punten" class="h-anchor" aria-hidden="true" title="Belangrijkste punten">#</a>
+</h2>
+<ul>
+<li><strong>Modelverkeer</strong> heeft de API-route nodig die bij het clientprotocol hoort.</li>
+<li><strong>MCP-verkeer</strong> gebruikt het aparte endpoint <code>/v1/mcp</code>.</li>
+<li><strong>Gatewaymachtigingen</strong> moeten je Tailscale-identiteit toegang geven tot elk model en elke connector.</li>
+<li><strong>Clientconfiguratie</strong> bewijst alleen dat instellingen zijn opgeslagen. Controleer een echt verzoek en een MCP-toolaanroep.</li>
+</ul>
+<h2 id="hoe-de-routes-samenhangen">
+  <a href="#hoe-de-routes-samenhangen" title="Hoe de routes samenhangen">Hoe de routes samenhangen</a>
+  <a href="#hoe-de-routes-samenhangen" class="h-anchor" aria-hidden="true" title="Hoe de routes samenhangen">#</a>
+</h2>
+<table>
+	<thead>
+			<tr>
+					<th>Doel</th>
+					<th>Clientverzoek</th>
+					<th>Aperture-route</th>
+					<th>Dienst van de route</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>Codex en Responses-compatibele modellen</td>
+					<td>OpenAI Responses API</td>
+					<td>Meestal <code>/v
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/tailscale-aperture-client-setup-guide/">Read More at https://nl.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Zelfgehoste Hindsight: lokaal agentgeheugen en privé modelroutering</title><link>https://nl.simeononsecurity.com/articles/self-hosted-hindsight/</link><pubDate>Sun, 08 Nov 2026 00:00:00 +0000</pubDate><guid>https://nl.simeononsecurity.com/articles/self-hosted-hindsight/</guid><description>Een casestudy van zelfgehoste Hindsight, waargenomen lokale Qwen-routes en GPU-werk per aanvraag zonder gehost inferentieabonnement op de onderzochte paden.</description><content:encoded><![CDATA[
+        
+            <img src="https://nl.simeononsecurity.com/img/cover/self-hosted-hindsight-local-model-routing.webp">
+            
+        
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/self-hosted-hindsight/">Read the full article at https://nl.simeononsecurity.com/</a>
+
+        <p><strong>Onze Hindsight-geheugendienst draait op hardware die we zelf beheren.</strong> De geheugenengine, database, embeddingmodel en reranker draaien in één zelfgehoste installatie. Hindsight verstuurt generatieverzoeken naar een privégateway. De onderzochte gedeelde Qwen-backend en de geteste route voor het vernieuwen van pagina&rsquo;s gebruiken lokale modelservers zonder gehost inferentieabonnement.</p>
+<p>Dit beschrijft één werkende installatie. <strong>Zelfgehost betekent niet offline.</strong> De VPN gebruikt een externe coördinatiedienst, en software-images en modelgewichten moeten worden gedownload. De claim hier gaat over geheugenverwerking en modelinferentie, niet over elke netwerkverbinding van onze apparaten of andere agenttools.</p>
+<h2 id="belangrijkste-punten">
+  <a href="#belangrijkste-punten" title="Belangrijkste punten">Belangrijkste punten</a>
+  <a href="#belangrijkste-punten" class="h-anchor" aria-hidden="true" title="Belangrijkste punten">#</a>
+</h2>
+<ul>
+<li><strong>Hindsight beheert de geheugenworkflow.</strong> Een Docker-container levert de API, workers en het control plane, met bankgegevens op een persistent volume.</li>
+<li><strong>Kleine ophaalmodellen blijven lokaal.</strong> Embeddings en reranking draaien binnen het Hindsight-proces op de CPU.</li>
+<li><strong>Qwen genereert tekst.</strong> Retain, Reflect en consolidatie vragen de privéalias Qwen3.5-4B aan, met redeneren uitgeschakeld en begrensde uitvoer. De onderzochte backend serveert lokaal.</li>
+<li><strong>Lange paginavernieuwingen krijgen een GPU.</strong> Een aparte modelalias reserveert één kaart voor een achtergrondverzoek en geeft de kaart daarna weer vrij.</li>
+<li><strong>De gateway verbergt de fysieke plaatsing.</strong> Hindsight kiest een modelalias. Privéroutingdiensten kiezen een serveerendpoint.</li>
+</ul>
+<h2 id="bepaal-de-grens-voordat-je-modellen-kiest">
+  <a href="#bepaal-de-grens-voordat-je-modellen-kiest" title="Bepaal de grens voordat je modellen kiest">Bepaal de grens voordat je modellen kiest</a>
+  <a href="#bepaal-de-grens-voordat-je-modellen-kiest" class="h-anchor" aria-hidden="true" title="Bepaal de grens voordat je modellen kiest">#</a>
+</h2>
+<p><strong>Hindsight is de geheugenengine, niet de modelserver.</strong> De volledige Docker-image bevat lokale embedding- en rerankingmodellen, maar voor taalmodelgeneratie is een endpoint nodig. De 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+  
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/self-hosted-hindsight/">Read More at https://nl.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Chrome 156-beveiligingsupdate: controleer de patch van oktober</title><link>https://nl.simeononsecurity.com/articles/chrome-156-patch-verification-guide/</link><pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate><guid>https://nl.simeononsecurity.com/articles/chrome-156-patch-verification-guide/</guid><description>Controleer de Chrome 156-beveiligingsrelease van 27 oktober op Windows, macOS, Linux en Android. Vergelijk de geïnstalleerde build, voltooi een openstaande herstart en controleer beheerde apparaten afzonderlijk.</description><content:encoded><![CDATA[
+        
+            <img src="https://nl.simeononsecurity.com/img/cover/cybersecurity-padlock-shield.webp">
+            
+        
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/chrome-156-patch-verification-guide/">Read the full article at https://nl.simeononsecurity.com/</a>
+
+        <p><strong>De Chrome-beveiligingsrelease van 27 oktober 2026</strong> bevat 52 oplossingen. Vergelijk de volledige versie met de release voor je besturingssysteem en herstart Chrome om een openstaande update af te ronden. Een aangekondigde versie bewijst niet dat je apparaat de update heeft ontvangen. (
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Chrome-release voor desktop">
+    <meta itemprop="url" content="https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_0562499947.html">
+    <a href="https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_0562499947.html"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >Chrome-release voor desktop</a>
+</span>
+)</p>
+<h2 id="welke-versie-hoort-zichtbaar-te-zijn">
+  <a href="#welke-versie-hoort-zichtbaar-te-zijn" title="Welke versie hoort zichtbaar te zijn?">Welke versie hoort zichtbaar te zijn?</a>
+  <a href="#welke-versie-hoort-zichtbaar-te-zijn" class="h-anchor" aria-hidden="true" title="Welke versie hoort zichtbaar te zijn?">#</a>
+</h2>
+<p>Google publiceerde deze Stable-kanaalversies op 27 oktober 2026. De desktoprelease noemt aparte builds voor Windows en macOS en voor Linux. De 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Android-release">
+    <meta itemprop="url" content="https://chromereleases.googleblog.com/2026/10/chrome-for-android-update_0160078013.html">
+    <a href="https://chromereleases.googleblog.com/2026/10/chrome-for-android-update_0160078013.html"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+         
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/chrome-156-patch-verification-guide/">Read More at https://nl.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Open WebUI v0.12.4: checklist voor upgrades en toegangsbeheer 2026</title><link>https://nl.simeononsecurity.com/articles/open-webui-v0-12-4-upgrade-access-control-checklist/</link><pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate><guid>https://nl.simeononsecurity.com/articles/open-webui-v0-12-4-upgrade-access-control-checklist/</guid><description>Maak een back-up en upgrade Open WebUI naar v0.12.4. Test daarna chatdeling, exportrechten, resourcetoegang, accounts en netwerktoegang.</description><content:encoded><![CDATA[
+        
+            
+            
+            
+        
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/open-webui-v0-12-4-upgrade-access-control-checklist/">Read the full article at https://nl.simeononsecurity.com/</a>
+
+        <p><strong>Open WebUI v0.12.4 bevat beveiligingsoplossingen die de beheerders nog niet nader hebben toegelicht.</strong> De releaseopmerkingen adviseren om installaties snel bij te werken en zeggen dat beveiligingsadviezen volgen zodra CVE&rsquo;s zijn toegewezen. De hieronder genoemde wijzigingen voor chatdeling en rechten zijn de zichtbare punten in de releaseopmerkingen. Ze vormen geen volledige lijst van de nog niet openbaar gemaakte beveiligingsoplossingen. 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Releaseopmerkingen Open WebUI v0.12.4">
+    <meta itemprop="url" content="https://github.com/open-webui/open-webui/releases/tag/v0.12.4">
+    <a href="https://github.com/open-webui/open-webui/releases/tag/v0.12.4"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >Releaseopmerkingen Open WebUI v0.12.4</a>
+</span>
+</p>
+<h2 id="belangrijkste-punten">
+  <a href="#belangrijkste-punten" title="Belangrijkste punten">Belangrijkste punten</a>
+  <a href="#belangrijkste-punten" class="h-anchor" aria-hidden="true" title="Belangrijkste punten">#</a>
+</h2>
+<ul>
+<li><strong>Maak eerst een back-up.</strong> Bewaar een herstelbare kopie van het datavolume of de database en uploads voordat je de applicatie wijzigt.</li>
+<li><strong>Zet de officiële release vast.</strong> Gebruik <code>ghcr.io/open-webui/open-webui:v0.12.4</code> voor de standaard Docker-image of <code>open-webui==0.12.4</code> voor pip.</li>
+<li><strong>Test rechten met echte gebruikersrollen.</strong> Een verborgen knop bewijst niet dat de API autorisatie controleert.</li>
+<li><strong>Houd toegang privé.</strong> Vereis applicatieauthenticatie en beperk netwerktoegang via een VPN of een geauthenticeerde reverse proxy.</li>
+</ul>
+<h2 id="voordat-je-upgradet">
+  <a href="#voordat-je-upgradet" title="Voordat je upgradet">Voordat je upgradet</a>
+  <a href="#voordat-je-upgradet" class="h-anchor" aria-hidden="true" title="Voordat je upgradet">#</a>
+</h2>
+<p><strong>Vereisten:</strong> bepaal de huidige installatieme
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/open-webui-v0-12-4-upgrade-access-control-checklist/">Read More at https://nl.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Thunderbird 153.6: Windows NTLM-gegevenslek en hoe je bijwerkt (2026)</title><link>https://nl.simeononsecurity.com/articles/thunderbird-153-6-windows-credential-exposure/</link><pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate><guid>https://nl.simeononsecurity.com/articles/thunderbird-153-6-windows-credential-exposure/</guid><description>Twee ernstige Thunderbird-kwetsbaarheden kunnen NTLM-authenticatiegegevens lekken wanneer je een speciaal gemaakte e-mail weergeeft. Lees hoe beide routes werken, controleer je versie en beperk uitgaand SMB-verkeer tijdens het bijwerken.</description><content:encoded><![CDATA[
+        
+            
+            
+            
+        
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/thunderbird-153-6-windows-credential-exposure/">Read the full article at https://nl.simeononsecurity.com/</a>
+
+        <p>Mozilla heeft in Thunderbird 153.6 twee <strong>ernstige kwetsbaarheden verholpen die Windows-inloggegevens bloot konden leggen</strong>. Het weergeven van een speciaal gemaakte e-mail kon al een van de netwerkverzoeken activeren die in 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="MFSA 2026-122">
+    <meta itemprop="url" content="https://www.mozilla.org/en-US/security/advisories/mfsa2026-122/">
+    <a href="https://www.mozilla.org/en-US/security/advisories/mfsa2026-122/"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >MFSA 2026-122</a>
+</span>
+ worden beschreven. Het advies noemt mogelijke blootstelling van NTLM-gegevens, geen bevestigde inbreuk op de inloggegevens van elke ontvanger.</p>
+<h2 id="belangrijkste-punten">
+  <a href="#belangrijkste-punten" title="Belangrijkste punten">Belangrijkste punten</a>
+  <a href="#belangrijkste-punten" class="h-anchor" aria-hidden="true" title="Belangrijkste punten">#</a>
+</h2>
+<ul>
+<li><strong>CVE-2026-118174</strong> betrof een extern gehoste OpenPGP-sleutelbijlage. Het weergeven van het bericht startte een verzoek zonder gebruikersactie, zelfs wanneer externe inhoud was geblokkeerd.</li>
+<li><strong>CVE-2026-118176</strong> betrof een speciaal gevormde <code>mailbox:</code>-URL met een UNC-pad met uitgebreide lengte. Het weergeven van het bericht startte een SMB-verbinding naar een server die de afzender had gekozen.</li>
+<li><strong>Werk Thunderbird op Windows bij</strong> en controleer de geïnstalleerde versie. Het advies noemt Thunderbird 153.6 als de versie met de oplossing. De releaseopmerkingen van Thunderbird noemen de bijbehorende build 153.6.0esr.</li>
+</ul>
+<h2 id="wat-de-e-mail-activeert">
+  <a href="#wat-de-e-mail-activeert" title="Wat de e-mail activeert">Wat de e-mail activeert</a>
+  <a href="#wat-de-e-mail-activeert" class="h-anchor" aria-hidden="true" title="Wat de e-mail activeert">#</a>
+</h2>
+<p><strong>De twee kwetsbaarheden hebben verschillende ingangen.</strong> Volgens Mozilla hoeft de ontvanger b
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/thunderbird-153-6-windows-credential-exposure/">Read More at https://nl.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Bouw een homelab in 10 niveaus, van Pi-hole tot lokale AI</title><link>https://nl.simeononsecurity.com/articles/build-home-lab-10-levels/</link><pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate><guid>https://nl.simeononsecurity.com/articles/build-home-lab-10-levels/</guid><description>Bouw een homelab in tien praktische stappen, van netwerkbrede DNS-filtering tot lokale AI, met hardware, kosten, vaardigheden en afwegingen per niveau.</description><content:encoded><![CDATA[
+        
+            <img src="https://nl.simeononsecurity.com/img/cover/build-home-lab-10-levels.webp">
+            
+        
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/build-home-lab-10-levels/">Read the full article at https://nl.simeononsecurity.com/</a>
+
+        <h1 id="bouw-een-homelab-in-10-niveaus-van-pi-hole-tot-lokale-ai">
+  <a href="#bouw-een-homelab-in-10-niveaus-van-pi-hole-tot-lokale-ai" title="Bouw een homelab in 10 niveaus, van Pi-hole tot lokale AI">Bouw een homelab in 10 niveaus, van Pi-hole tot lokale AI</a>
+  <a href="#bouw-een-homelab-in-10-niveaus-van-pi-hole-tot-lokale-ai" class="h-anchor" aria-hidden="true" title="Bouw een homelab in 10 niveaus, van Pi-hole tot lokale AI">#</a>
+</h1>
+<p>Een <strong>homelab</strong> is een verzameling computers en diensten die je zelf beheert om alledaagse problemen op te lossen en echte systemen te leren beheren. Je kunt advertenties blokkeren, lampen automatiseren, media voor je gezin opslaan of virtuele machines testen. <strong>Begin met één nuttige taak.</strong> Voeg hardware toe zodra je een echte beperking merkt.</p>
+<p>Deze gids loopt van een kleine Raspberry Pi met Pi-hole tot een server met lokale AI-modellen. <strong>Elk niveau voegt mogelijkheden en een nieuwe verantwoordelijkheid toe.</strong> De kostenramingen hieronder gebruiken een illustratief stroomverbruik en een voorbeeldtarief van $0.15 per kilowattuur. Controleer je lokale tarief en meet je apparatuur voordat je meer koopt.</p>
+<h2 id="niveau-1-blokkeer-advertenties-op-je-thuisnetwerk">
+  <a href="#niveau-1-blokkeer-advertenties-op-je-thuisnetwerk" title="Niveau 1: Blokkeer advertenties op je thuisnetwerk">Niveau 1: Blokkeer advertenties op je thuisnetwerk</a>
+  <a href="#niveau-1-blokkeer-advertenties-op-je-thuisnetwerk" class="h-anchor" aria-hidden="true" title="Niveau 1: Blokkeer advertenties op je thuisnetwerk">#</a>
+</h2>
+<p>Installeer 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Pi-hole">
+    <meta itemprop="url" content="https://docs.pi-hole.net/">
+    <a href="https://docs.pi-hole.net/"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >Pi-hole</a>
+</span>
+ op een Raspberry Pi of een andere kleine Linux-computer. Pi-hole werkt als een <strong>DNS-sinkhole</strong>. Wanneer een apparaat het 
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/build-home-lab-10-levels/">Read More at https://nl.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Hermes-modellen lokaal testen: welke GPU- en modelcombinaties ik zou kiezen</title><link>https://nl.simeononsecurity.com/articles/hermes-local-model-gpu-qualification-2026/</link><pubDate>Sat, 24 Oct 2026 00:00:00 +0000</pubDate><guid>https://nl.simeononsecurity.com/articles/hermes-local-model-gpu-qualification-2026/</guid><description>Mijn modeladviezen voor Hermes zijn gebaseerd op tests met lange context, tools, streaming en beeldherkenning op RTX 5060 Ti-, RTX 2000E Ada-, RTX 3060 Ti- en RTX 3070-systemen.</description><content:encoded><![CDATA[
+        
+            <img src="https://nl.simeononsecurity.com/img/cover/hermes-local-model-gpu-benchmarks.webp">
+            
+        
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/hermes-local-model-gpu-qualification-2026/">Read the full article at https://nl.simeononsecurity.com/</a>
+
+        <p>Voor Hermes-taken met een lange context zou ik beginnen met Qwen3.5 35B op twee RTX 5060 Ti-kaarten van 16 GB. De geteste route behield 239.153 invoertokens via LiteLLM en slaagde afzonderlijk voor tool-, streaming-, vision-, wachtrij- en annuleringscontroles. Qwen3.6 is mijn alternatief met één kaart. Op systemen met een RTX 3060 Ti of RTX 3070 zou ik beginnen met Qwen3.5 2B of 4B.</p>
+<p>Die keuzes komen voort uit tests met modellen via de inferentieroutes die de agent gebruikt. Ik controleerde het behoud van lange invoer, toolrondes, gestreamde antwoorden, beeldvragen en het vrijgeven van modellen. Ook testte ik de modi en geheugeninstellingen achter de routes, omdat een model dat laadt weinig zegt over zijn nut tijdens een lange agentaanvraag.</p>
+<p>Hermes vereist minstens 64.000 contexttokens voor agentgebruik met tools. Ik gebruikte 65.536 werkelijk verwerkte invoertokens als drempel voor kwalificatie bij lange context. Het aantal invoertokens zegt meer dan de contextgrootte die de server adverteert. (
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Documentatie van Hermes Agent-providers">
+    <meta itemprop="url" content="https://github.com/NousResearch/hermes-agent/blob/main/website/docs/integrations/providers.md">
+    <a href="https://github.com/NousResearch/hermes-agent/blob/main/website/docs/integrations/providers.md"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >Documentatie van Hermes Agent-providers</a>
+</span>
+)</p>
+<h2 id="welke-gpus-in-elk-systeem-zaten">
+  <a href="#welke-gpus-in-elk-systeem-zaten" title="Welke GPU&rsquo;s in elk systeem zaten">Welke GPU&rsquo;s in elk systeem zaten</a>
+  <a href="#welke-gpus-in-elk-systeem-zaten" class="h-anchor" aria-hidden="true" title="Welke GPU&rsquo;s in elk systeem zaten">#</a>
+</h2>
+<p>De letters bij de systemen verwijzen in de resultaten steeds naar deze hardwarecombinaties.</p>
+<table>
+	<thead>
+			<tr>
+					<th>Systeem</th>
+					<th>GPU&rsquo;s voor deze benchmark</th>
+					<th>Mijn startkeuze vo
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/hermes-local-model-gpu-qualification-2026/">Read More at https://nl.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Binnen onze hybride AI-agentenvloot: Hermes, LiteLLM en Tailscale</title><link>https://nl.simeononsecurity.com/articles/hybrid-agentic-ai-fleet-tailscale-litellm-hermes/</link><pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate><guid>https://nl.simeononsecurity.com/articles/hybrid-agentic-ai-fleet-tailscale-litellm-hermes/</guid><description>Bekijk een geverifieerde lokale AI-vloot die modellen pas op verzoek laadt en het T0-tot-T4-besturingsvlak met Hermes, LiteLLM, Tailscale Aperture en Pearl-minen.</description><content:encoded><![CDATA[
+        
+            <img src="https://nl.simeononsecurity.com/img/cover/hybrid-agentic-ai-fleet-tailscale-litellm-hermes.webp">
+            
+        
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/hybrid-agentic-ai-fleet-tailscale-litellm-hermes/">Read the full article at https://nl.simeononsecurity.com/</a>
+
+        <p><strong>We hebben een lokale GPU-vloot met GPU-toewijzing per verzoek uitgerold en het hybride besturingsvlak ontworpen.</strong> Het geverifieerde pad begint bij LiteLLM, kiest een modelgroep en laadt telkens één lokaal model op één GPU. Het Hermes-beleid voor niveaus is voorgesteld. Een configuratieartefact voor Tailscale Aperture is klaar voor de volgende integratietest. Geen van beide is geverifieerd als onderdeel van één end-to-endroute.</p>
+<p>Inactieve kaarten minen Pearl. Een AI-verzoek pauzeert het minen alleen op de geleende kaart, verwerkt het verzoek, laadt het model uit en geeft de kaart terug aan de miner.</p>
+<h2 id="belangrijkste-punten">
+  <a href="#belangrijkste-punten" title="Belangrijkste punten">Belangrijkste punten</a>
+  <a href="#belangrijkste-punten" class="h-anchor" aria-hidden="true" title="Belangrijkste punten">#</a>
+</h2>
+<ul>
+<li><strong>T0 tot en met T2 verwerken duur of veeleisend werk.</strong> Deze routes geven de voorkeur aan gehoste frontiermodellen en geordende terugvalketens.</li>
+<li><strong>T3 verwerkt substantieel lokaal werk.</strong> De vloot wijst planning, coderen, controle en visie toe aan modellen van 4B tot 12B.</li>
+<li><strong>T4 verwerkt veelvoorkomend lokaal werk.</strong> Kleine modellen routeren, classificeren, extraheren, embedden en voltooien afgebakende codetaken.</li>
+<li><strong>Elke GPU is een zelfstandige bron.</strong> Eén kaart verwerkt AI terwijl de overige kaarten blijven minen.</li>
+<li><strong>Lokale modellen blijven uitgeladen wanneer ze niet actief zijn.</strong> Tussen verzoekvensters houdt geen model GPU-geheugen bezet.</li>
+<li><strong>Elke gateway biedt dezelfde logische catalogus.</strong> Gedeelde aliassen verdelen werk over geschikte systemen. Aliassen met een knooppuntprefix leggen zo nodig de exacte plaats vast.</li>
+<li><strong>De experimentele broker ging niet in productie.</strong> De canary verwerkte een verzoek en faalde daarna voor een test van een nette afsluiting. LiteLLM bleef op het geverifieerde pad per verzoek.</li>
+<li><strong>Hermes en Aperture zijn nog voorbereid.</strong> Het doelontwerp bestaat, maar end-to-endacceptatietests staan nog open.</li>
+</ul>
+<p><strong>Vereisten:</strong> meerdere Linux-GPU-hosts, stabiele NVIDIA-stuurprogramma&rsquo;s, een Tailscale-tailnet, systemd, een werkende miner, modelopslag en acceptatietests voor elke modelroute.</p>
+<p><strong>Tijd en moeilijkheid:</strong> gevorderd. Trek meerdere dagen uit voor inventarisatie, mod
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/articles/hybrid-agentic-ai-fleet-tailscale-litellm-hermes/">Read More at https://nl.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Les 1: Hermes Agent voor beveiliging en automatisering: profielen, skills en bots uitgelegd</title><link>https://nl.simeononsecurity.com/hermes-local-ai-broker-course/01-hermes-agent-overview/</link><pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate><guid>https://nl.simeononsecurity.com/hermes-local-ai-broker-course/01-hermes-agent-overview/</guid><description>Begrijp Hermes Agent en zijn onderdelen: profielen, skills, geheugen, bots, de gateway en het kanbanbord. Leer wanneer het persistente model beter werkt dan een CLI-codeeragent per project.</description><content:encoded><![CDATA[
+        
+            <img src="https://nl.simeononsecurity.com/img/cover/hermes-agent-overview-security-automation.webp">
+            
+        
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/hermes-local-ai-broker-course/01-hermes-agent-overview/">Read the full article at https://nl.simeononsecurity.com/</a>
+
+        <p>
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Terug naar de cursus Hermes Agent en lokale AI">
+    <meta itemprop="url" content="/hermes-local-ai-broker-course-start/">
+    <a href="/hermes-local-ai-broker-course-start/"
+    
+        rel="follow me"
+    >Terug naar de cursus Hermes Agent en lokale AI</a>
+</span>
+</p>
+<p><strong>Hermes Agent is een persistent agentplatform, niet één chatvenster.</strong> Het geeft elke assistent een eigen thuismap met afzonderlijke configuratie, geheugen, skills, inloggegevens en gepland werk. Eén installatie draait meerdere benoemde agents tegelijk en coördineert ze via een gedeeld bord.</p>
+<p><strong>Een CLI-codeeragent per project leeft binnen één repository voor één sessie.</strong> Hermes bewaart status tussen sessies en tussen projecten, bezorgt berichten op chatplatforms en voert zelf geplande taken uit. Deze pagina definieert de onderdelen, brengt de termen in kaart en laat zien wanneer het persistente model de extra installatie waard is. De beweringen hier komen uit de Hermes-documentatie die is bekeken op <strong>21 oktober 2026</strong>.</p>
+<h2 id="belangrijkste-punten">
+  <a href="#belangrijkste-punten" title="Belangrijkste punten">Belangrijkste punten</a>
+  <a href="#belangrijkste-punten" class="h-anchor" aria-hidden="true" title="Belangrijkste punten">#</a>
+</h2>
+<ul>
+<li><strong>Een profiel is een afzonderlijke agent-thuisbasis</strong>, met eigen configuratie, sleutels, geheugen, skills, cron-taken en database.</li>
+<li><strong>Skills laden op aanvraag</strong>, zodat procedurele kennis alleen in de prompt komt wanneer het werk die nodig heeft.</li>
+<li><strong>Geheugen blijft klein en altijd aanwezig</strong>, terwijl sessiezoekopdrachten onbeperkt terugzoeken afhandelen.</li>
+<li><strong>De gateway host één dispatcher</strong>, die bordkaarten routeert naar het profiel dat op elke kaart staat.</li>
+<li><strong>Kies Hermes boven een CLI-agent per project</strong> wanneer werk zich uitstrekt over sessies, projecten, planningen of meerdere gecoördineerde agents.</li>
+</ul>
+<h2 id="voordat-u-begint"
+
+        <br>
+        <a href="https://nl.simeononsecurity.com/hermes-local-ai-broker-course/01-hermes-agent-overview/">Read More at https://nl.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item></channel></rss>
