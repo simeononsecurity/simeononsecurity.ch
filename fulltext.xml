@@ -1,0 +1,4551 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>simeononsecurity</title><link>https://fr.simeononsecurity.com/</link><description>Recent content on simeononsecurity</description><generator>1337 H4X0R Generator</generator><language>fr</language><lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://fr.simeononsecurity.com/fulltext.xml" rel="self" type="application/rss"/><item><title>Ce que votre employeur voit dans Microsoft 365 : Teams, fichiers et Copilot</title><link>https://fr.simeononsecurity.com/articles/microsoft-365-employee-monitoring/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://fr.simeononsecurity.com/articles/microsoft-365-employee-monitoring/</guid><description>Découvrez qui voit les présences Teams, les fichiers professionnels, les conversations supprimées et les prompts Copilot dans Microsoft 365, et ce qui change sur un appareil géré.</description><content:encoded><![CDATA[
+        
+            <img src="https://fr.simeononsecurity.com/img/cover/microsoft-365-employee-monitoring.webp">
+            
+        
+
+        <br>
+        <a href="https://fr.simeononsecurity.com/articles/microsoft-365-employee-monitoring/">Read the full article at https://fr.simeononsecurity.com/</a>
+
+        <p>Votre employeur dispose de plusieurs moyens de consulter <strong>l&rsquo;activité et le contenu de votre compte professionnel Microsoft 365</strong>. L&rsquo;organisateur d&rsquo;une réunion Teams peut voir quand vous l&rsquo;avez rejointe. Une personne chargée des rapports peut consulter le nombre de vos messages. Un enquêteur conformité disposant des autorisations nécessaires peut récupérer des messages conservés selon une politique de rétention. Chaque vue répond à un objectif différent et dépend de <strong>la personne qui y accède, des paramètres appliqués et des données encore disponibles</strong>. 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Rapports d&rsquo;utilisation Microsoft 365">
+    <meta itemprop="url" content="https://learn.microsoft.com/en-us/microsoft-365/admin/activity-reports/activity-reports">
+    <a href="https://learn.microsoft.com/en-us/microsoft-365/admin/activity-reports/activity-reports"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >Rapports d&rsquo;utilisation Microsoft 365</a>
+</span>
+ · 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Politique de présence aux réunions Teams">
+    <meta itemprop="url" content="https://learn.microsoft.com/en-us/microsoftteams/teams-analytics-and-reports/meeting-attendance-report">
+    <a href="https://learn.microsoft.com/en-us/microsoftteams/teams-analytics-and-reports/meeting-attendance-report"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >Politique de présence aux réunions Teams<
+
+        <br>
+        <a href="https://fr.simeononsecurity.com/articles/microsoft-365-employee-monitoring/">Read More at https://fr.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Cryptographie post-quantique et RSA : quoi migrer et ce qui bloque encore le déploiement</title><link>https://fr.simeononsecurity.com/articles/post-quantum-cryptography-rsa-migration/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://fr.simeononsecurity.com/articles/post-quantum-cryptography-rsa-migration/</guid><description>Comparez les risques quantiques pour RSA et AES, examinez les estimations d’attaque de RSA-2048 et planifiez une migration post-quantique autour de TLS, du support fournisseur et de FIPS 140-3.</description><content:encoded><![CDATA[
+        
+            <img src="https://fr.simeononsecurity.com/img/cover/post-quantum-cryptography-rsa-migration.webp">
+            
+        
+
+        <br>
+        <a href="https://fr.simeononsecurity.com/articles/post-quantum-cryptography-rsa-migration/">Read the full article at https://fr.simeononsecurity.com/</a>
+
+        <p>La <strong>cryptographie post-quantique (PQC)</strong> remplace les algorithmes à clé publique dont les fondements mathématiques seraient compromis par un ordinateur quantique suffisamment puissant. Le gain de sécurité vient du changement de problème difficile. RSA repose sur la difficulté à factoriser un grand entier. <strong>ML-KEM</strong>, la norme du NIST pour l’établissement post-quantique de clés, repose sur un problème de réseau pour lequel aucune attaque pratique n’est connue aux paramètres normalisés. Le chiffrement symétrique moderne comme AES remplit une autre fonction et reste dans la conception. 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Présentation NIST de la cryptographie post-quantique">
+    <meta itemprop="url" content="https://www.nist.gov/cybersecurity/what-post-quantum-cryptography">
+    <a href="https://www.nist.gov/cybersecurity/what-post-quantum-cryptography"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >Présentation NIST de la cryptographie post-quantique</a>
+</span>
+ · 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Feuille de route de transition du NIST">
+    <meta itemprop="url" content="https://csrc.nist.gov/pubs/ir/8547/final">
+    <a href="https://csrc.nist.gov/pubs/ir/8547/final"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >Feuille de route de transition du NIST</a>
+</span>
+</p>
+<p><strong>RSA-2048 est vulnérable en théorie. Au 3 décembre 2026, aucune compromission vérifiée publiquement d’un module R
+
+        <br>
+        <a href="https://fr.simeononsecurity.com/articles/post-quantum-cryptography-rsa-migration/">Read More at https://fr.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Installer RayScout sur un Orbic RC400L avec un accès USB autorisé</title><link>https://fr.simeononsecurity.com/articles/install-rayscout-orbic-rc400l/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://fr.simeononsecurity.com/articles/install-rayscout-orbic-rc400l/</guid><description>Lancez la démo RayScout ou installez le hub sur un Orbic RC400L avec un accès administrateur USB autorisé.</description><content:encoded><![CDATA[
+        
+            <img src="https://fr.simeononsecurity.com/img/cover/install-rayscout-orbic-rc400l.webp">
+            
+        
+
+        <br>
+        <a href="https://fr.simeononsecurity.com/articles/install-rayscout-orbic-rc400l/">Read the full article at https://fr.simeononsecurity.com/</a>
+
+        <p>Installez RayScout en copiant le hub ARMv7 du projet sur un Orbic RC400L dont <strong>la session de débogage USB existante dispose déjà d&rsquo;un accès administrateur</strong>. Lancez le hub au premier plan et ouvrez le tableau de bord par transfert USB. Sur un Orbic standard ou un appareil sans accès administrateur existant, commencez par la démo pour ordinateur ci-dessous. Elle affiche la même interface avec des observations simulées.</p>
+<p>Ce guide porte sur la version <strong>v1.0.1</strong>. Les exécutables pour ordinateur sont des installateurs destinés à leurs systèmes d&rsquo;exploitation respectifs. Le fichier distinct <code>rayscout-linux-armv7</code> est le binaire du hub utilisé ici. L&rsquo;installateur et le fichier README associé au tag ne proposent pas les mêmes options de menu. L&rsquo;installateur réseau dépend d&rsquo;un chemin d&rsquo;accès privilégié à l&rsquo;appareil. La procédure de copie directe ci-dessous utilise votre session USB existante. Elle a été vérifiée à partir du code source associé au tag. Son exécution sur l&rsquo;appareil n&rsquo;a pas encore été vérifiée. 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Version RayScout v1.0.1">
+    <meta itemprop="url" content="https://github.com/anubisdarkwatch/RayScout/releases/tag/v1.0.1">
+    <a href="https://github.com/anubisdarkwatch/RayScout/releases/tag/v1.0.1"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >Version RayScout v1.0.1</a>
+</span>
+</p>
+<h2 id="vérifier-lappareil-et-télécharger-les-fichiers">
+  <a href="#v%c3%a9rifier-lappareil-et-t%c3%a9l%c3%a9charger-les-fichiers" title="Vérifier l&rsquo;appareil et télécharger les fichiers">Vérifier l&rsquo;appareil et télécharger les fichiers</a>
+  <a href="#v%c3%a9rifier-lappareil-et-t%c3%a9l%c3%a9charger-les-fichiers" class="h-anchor" aria-hidden="true" title="Vérifier l&rsquo;appareil et télécharger les fichiers">#</a>
+</h2>
+<ol>
+<li>Lisez l&rsquo;étiquette du matériel. Utilisez un
+
+        <br>
+        <a href="https://fr.simeononsecurity.com/articles/install-rayscout-orbic-rc400l/">Read More at https://fr.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Laboratoire de confidentialité Orbic RC400L avec Rayhunter, DagShell et RayScout</title><link>https://fr.simeononsecurity.com/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://fr.simeononsecurity.com/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/</guid><description>Configurez un laboratoire de confidentialité sur Orbic RC400L et testez les tableaux de bord locaux de Rayhunter, DagShell et RayScout.</description><content:encoded><![CDATA[
+        
+            <img src="https://fr.simeononsecurity.com/img/cover/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab.webp">
+            
+        
+
+        <br>
+        <a href="https://fr.simeononsecurity.com/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/">Read the full article at https://fr.simeononsecurity.com/</a>
+
+        <p>Un Orbic RC400L réunit trois fonctions dans un hotspot LTE de poche. <strong>EFF Rayhunter</strong> signale une signalisation cellulaire inhabituelle. <strong>DagShell</strong> affiche les interfaces, les routes et l&rsquo;état de connexion du hotspot. <strong>RayScout</strong> ajoute des observations Wi-Fi et de la cellule desservante, puis résume les alertes Rayhunter. Sur un banc privé de test d&rsquo;intrusion, ces trois vues vous aident à documenter votre propre matériel et à comprendre quelle couche a produit un résultat.</p>
+<p>Commencez avec un appareil préparé ou un accès autorisé déjà en place. Vérifiez un service à la fois et notez ce qui fonctionne après un redémarrage. Le responsable de RayScout documente le fonctionnement simultané avec Rayhunter et, en option, DagShell. La configuration à trois outils décrite ici a été vérifiée à partir de la documentation et du code source des projets. Les performances et la stabilité sur un seul appareil nécessitent encore un essai matériel. 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Documentation RayScout v1.0.1">
+    <meta itemprop="url" content="https://github.com/anubisdarkwatch/RayScout/tree/v1.0.1">
+    <a href="https://github.com/anubisdarkwatch/RayScout/tree/v1.0.1"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >Documentation RayScout v1.0.1</a>
+</span>
+</p>
+<h2 id="trois-outils-et-trois-tableaux-de-bord-locaux">
+  <a href="#trois-outils-et-trois-tableaux-de-bord-locaux" title="Trois outils et trois tableaux de bord locaux">Trois outils et trois tableaux de bord locaux</a>
+  <a href="#trois-outils-et-trois-tableaux-de-bord-locaux" class="h-anchor" aria-hidden="true" title="Trois outils et trois tableaux de bord locaux">#</a>
+</h2>
+<p>Connectez-vous au réseau Wi-Fi privé de l&rsquo;Orbic et saisissez l&rsquo;adresse complète, avec le schéma et le port. Les adresses ci-dessous supposent la passerelle par défaut du hotspot et le port d&rsquo;écoute par défaut de cha
+
+        <br>
+        <a href="https://fr.simeononsecurity.com/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/">Read More at https://fr.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Que se passerait-il si RSA était cassé aujourd'hui ?</title><link>https://fr.simeononsecurity.com/articles/what-if-rsa-were-broken-today/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://fr.simeononsecurity.com/articles/what-if-rsa-were-broken-today/</guid><description>Découvrez ce qu'une attaque pratique contre RSA exposerait, quelles sessions TLS resteraient confidentielles et comment rétablir les certificats, les jetons et les systèmes de signature.</description><content:encoded><![CDATA[
+        
+            <img src="https://fr.simeononsecurity.com/img/cover/what-if-rsa-were-broken-today.webp">
+            
+        
+
+        <br>
+        <a href="https://fr.simeononsecurity.com/articles/what-if-rsa-were-broken-today/">Read the full article at https://fr.simeononsecurity.com/</a>
+
+        <p>Si quelqu&rsquo;un démontrait une méthode fiable et abordable pour retrouver des clés privées RSA à partir de clés publiques ordinaires, deux problèmes exigeraient une attention immédiate. <strong>Les données enregistrées et protégées par le transport de clés RSA pourraient devenir lisibles. Les systèmes qui font confiance aux signatures RSA pourraient accepter de fausses identités, de faux jetons ou de fausses mises à jour.</strong> Les anciennes sessions TLS qui utilisaient Diffie-Hellman éphémère resteraient confidentielles face à la seule récupération d&rsquo;une clé RSA, à condition que l&rsquo;échange soit resté sûr et que les secrets de session soient demeurés privés. 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="RFC 10015, transport de clés TLS obsolète">
+    <meta itemprop="url" content="https://www.rfc-editor.org/rfc/rfc10015.html">
+    <a href="https://www.rfc-editor.org/rfc/rfc10015.html"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >RFC 10015, transport de clés TLS obsolète</a>
+</span>
+ · 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="RFC 9846, TLS 1.3">
+    <meta itemprop="url" content="https://www.rfc-editor.org/rfc/rfc9846.html">
+    <a href="https://www.rfc-editor.org/rfc/rfc9846.html"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >RFC 9846, TLS 1.3</a>
+</span>
+</p>
+<p>Il s&rsquo;agit d&rsquo;un incident hypothétique. Dans son évaluation du 3 décembre 2026, le BSI allemand n&rsquo;a relevé aucune menace immédi
+
+        <br>
+        <a href="https://fr.simeononsecurity.com/articles/what-if-rsa-were-broken-today/">Read More at https://fr.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>RayScout sur Orbic RC400L : suivi du Wi-Fi et du réseau mobile</title><link>https://fr.simeononsecurity.com/articles/rayscout-orbic-rc400l-rf-monitoring/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://fr.simeononsecurity.com/articles/rayscout-orbic-rc400l-rf-monitoring/</guid><description>Découvrez comment RayScout associe les observations Wi-Fi et mobiles de l’Orbic RC400L aux alertes d’EFF Rayhunter.</description><content:encoded><![CDATA[
+        
+            <img src="https://fr.simeononsecurity.com/img/cover/rayscout-orbic-rc400l-rf-monitoring.webp">
+            
+        
+
+        <br>
+        <a href="https://fr.simeononsecurity.com/articles/rayscout-orbic-rc400l-rf-monitoring/">Read the full article at https://fr.simeononsecurity.com/</a>
+
+        <p>RayScout transforme l’Orbic RC400L en tableau de bord local pour observer le Wi-Fi et le réseau mobile. Le projet indépendant en Go d’AnubisDarkwatch fonctionne à côté d’EFF Rayhunter et récupère certaines alertes de Rayhunter. Son principal intérêt est le contexte. Vous voyez l’environnement sans fil proche et les résultats de Rayhunter au même endroit, puis vous ouvrez Rayhunter pour examiner l’enregistrement cellulaire d’origine. 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Projet RayScout">
+    <meta itemprop="url" content="https://github.com/anubisdarkwatch/RayScout">
+    <a href="https://github.com/anubisdarkwatch/RayScout"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >Projet RayScout</a>
+</span>
+</p>
+<p>Pour étudier uniquement la surveillance cellulaire, commencez par Rayhunter. Ajoutez RayScout lorsque les observations Wi-Fi, les exports géolocalisés ou des capteurs Bluetooth facultatifs répondent à une question précise. Cet aperçu porte sur RayScout 1.0.1, publiée le 2 décembre 2026. Les fonctions décrites proviennent du code source étiqueté et de la documentation du projet. 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="RayScout 1.0.1">
+    <meta itemprop="url" content="https://github.com/anubisdarkwatch/RayScout/releases/tag/v1.0.1">
+    <a href="https://github.com/anubisdarkwatch/RayScout/releases/tag/v1.0.1"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >RayScout 1.0.1</a>
+</span>
+</p>
+<h2 id="ce-que-rayscout-observe
+
+        <br>
+        <a href="https://fr.simeononsecurity.com/articles/rayscout-orbic-rc400l-rf-monitoring/">Read More at https://fr.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Tests de performances des NVIDIA RTX PRO Blackwell pour l’IA locale : de 16 à 96 Go</title><link>https://fr.simeononsecurity.com/articles/rtx-pro-blackwell-local-ai-benchmarks/</link><pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate><guid>https://fr.simeononsecurity.com/articles/rtx-pro-blackwell-local-ai-benchmarks/</guid><description>Comparez cinq GPU RTX PRO Blackwell en conversation locale, en génération vidéo et avec des agents de programmation exécutés en parallèle. Voyez dans quels cas 24, 32, 48 ou 96 Go de VRAM changent le résultat.</description><content:encoded><![CDATA[
+        
+            <img src="https://fr.simeononsecurity.com/img/cover/rtx-pro-blackwell-local-ai-benchmarks.webp">
+            
+        
+
+        <br>
+        <a href="https://fr.simeononsecurity.com/articles/rtx-pro-blackwell-local-ai-benchmarks/">Read the full article at https://fr.simeononsecurity.com/</a>
+
+        <p>Pour une station de travail destinée à la conversation locale et à la génération vidéo, je m’arrêterais à la <strong>RTX PRO 4500 de 32 Go</strong>. La carte de 24 Go prenait déjà en charge un modèle de 27 milliards de paramètres en précision 4 bits. La carte de 32 Go a pu charger la version 8 bits et mener à bien les neuf tâches vidéo. Le passage à 48 Go n’a permis de charger aucun modèle supplémentaire parmi les huit modèles testés, mais a fait passer le nombre d’agents de programmation simultanés de <strong>neuf à 16</strong>. 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Tests de performances d’Alex Ziskind">
+    <meta itemprop="url" content="#references">
+    <a href="#references"
+    
+        rel="follow me"
+    >Tests de performances d’Alex Ziskind</a>
+</span>
+</p>
+<p>Votre choix dépend de ce qui doit tenir en mémoire en même temps. Pour une seule personne, dimensionnez la carte en fonction de votre modèle ou du rendu le plus exigeant. Pour un serveur partagé, prévoyez de la mémoire pour les conversations en plus des poids. Un serveur de modèles partage une seule copie des poids entre les utilisateurs. Chaque conversation active a toutefois besoin de mémoire pour sa propre invite et sa réponse.</p>
+<h2 id="de-combien-de-mémoire-un-agent-de-programmation-a-t-il-besoin-">
+  <a href="#de-combien-de-m%c3%a9moire-un-agent-de-programmation-a-t-il-besoin-" title="De combien de mémoire un agent de programmation a-t-il besoin ?">De combien de mémoire un agent de programmation a-t-il besoin ?</a>
+  <a href="#de-combien-de-m%c3%a9moire-un-agent-de-programmation-a-t-il-besoin-" class="h-anchor" aria-hidden="true" title="De combien de mémoire un agent de programmation a-t-il besoin ?">#</a>
+</h2>
+<p>Un agent de programmation lit des fichiers, appelle des outils et réutilise les résultats lors des tours suivants. Chaque session ouverte conserve l’état de la conversation en mémoire GPU. Le test <strong>Agent Headroom</strong> a rejoué une session de programmation enregistrée, appels d’outils compris, avec le m
+
+        <br>
+        <a href="https://fr.simeononsecurity.com/articles/rtx-pro-blackwell-local-ai-benchmarks/">Read More at https://fr.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Comment faire tourner un modèle de langage sur 2 anciens téléphones Android</title><link>https://fr.simeononsecurity.com/articles/run-one-llm-on-two-android-phones/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://fr.simeononsecurity.com/articles/run-one-llm-on-two-android-phones/</guid><description>Associez deux téléphones Android avec PrivateLM, puis estimez le temps de chargement via RPC dans llama.cpp et le débit de génération en jetons par seconde à partir des mesures de bande passante des téléphones et des caractéristiques d’une liaison gigabit.</description><content:encoded><![CDATA[
+        
+            <img src="https://fr.simeononsecurity.com/img/cover/two-android-phones-one-model.webp">
+            
+        
+
+        <br>
+        <a href="https://fr.simeononsecurity.com/articles/run-one-llm-on-two-android-phones/">Read the full article at https://fr.simeononsecurity.com/</a>
+
+        <p><strong>Deux anciens téléphones Android peuvent faire tourner ensemble un même modèle de langage.</strong> Dans PrivateLM, un téléphone ouvre le fichier du modèle et gère la discussion. L’autre stocke une partie des poids en RAM et effectue des calculs avec son processeur. Commencez avec un petit modèle qui tient sur le premier téléphone. Envoyez la même consigne avec et sans le second téléphone, puis relevez le temps de réponse et la répartition de la mémoire. Si vous avez un ordinateur portable ou fixe inutilisé, ou un téléphone destiné uniquement à afficher la discussion, voyez 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="quel rôle donner à votre ancien matériel dans une installation d’IA privée">
+    <meta itemprop="url" content="/articles/private-ai-server-old-laptops-phones/">
+    <a href="/articles/private-ai-server-old-laptops-phones/"
+    
+        rel="follow me"
+    >quel rôle donner à votre ancien matériel dans une installation d’IA privée</a>
+</span>
+.</p>
+<h2 id="préparer-les-2-téléphones">
+  <a href="#pr%c3%a9parer-les-2-t%c3%a9l%c3%a9phones" title="Préparer les 2 téléphones">Préparer les 2 téléphones</a>
+  <a href="#pr%c3%a9parer-les-2-t%c3%a9l%c3%a9phones" class="h-anchor" aria-hidden="true" title="Préparer les 2 téléphones">#</a>
+</h2>
+<p>Les deux téléphones doivent utiliser une version d’Android 9 ou ultérieure compilée pour ARM 64 bits. Choisissez comme coordinateur le téléphone le plus rapide et disposant de davantage de mémoire libre. Gardez les 2 appareils éveillés pour le premier essai. Les étapes ci-dessous s’appuient sur la version Android de PrivateLM avec prise en charge des grappes et sur son code source. Les mesures de vitesse présentées plus loin proviennent d’un autre projet et portent sur des appareils dont les modèles sont précisés. 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+        <br>
+        <a href="https://fr.simeononsecurity.com/articles/run-one-llm-on-two-android-phones/">Read More at https://fr.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Comment miner du NEB sous Linux avec un GPU NVIDIA et Suprnova</title><link>https://fr.simeononsecurity.com/articles/how-to-mine-neb/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://fr.simeononsecurity.com/articles/how-to-mine-neb/</guid><description>Configurez un portefeuille NEB, vérifiez Suprminer, connectez un GPU NVIDIA à Suprnova via TLS et suivez votre première part acceptée jusqu’au versement.</description><content:encoded><![CDATA[
+        
+            <img src="https://fr.simeononsecurity.com/img/cover/neb-gpu-pool-payout.webp">
+            
+        
+
+        <br>
+        <a href="https://fr.simeononsecurity.com/articles/how-to-mine-neb/">Read the full article at https://fr.simeononsecurity.com/</a>
+
+        <p><strong>Pour miner du Neural Engine Byte (NEB) sous Linux, configurez Suprminer avec votre adresse publique de réception NEB et connectez-vous au port TLS 7806 de Suprnova, dédié au minage en pool.</strong> Le premier signe à vérifier est une part acceptée dans le logiciel de minage. Le deuxième est l’apparition d’un worker associé à la même adresse sur le pool. Les 3 GeForce RTX 3070 ont passé ces deux vérifications lors de notre essai de novembre 2026. 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Guide de configuration de Suprnova">
+    <meta itemprop="url" content="https://neb.suprnova.cc/StartMining.html">
+    <a href="https://neb.suprnova.cc/StartMining.html"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >Guide de configuration de Suprnova</a>
+</span>
+</p>
+<h2 id="à-retenir">
+  <a href="#%c3%a0-retenir" title="À retenir">À retenir</a>
+  <a href="#%c3%a0-retenir" class="h-anchor" aria-hidden="true" title="À retenir">#</a>
+</h2>
+<ul>
+<li>Communiquez au pool uniquement votre <strong>adresse publique de réception</strong>. Conservez le fichier chiffré du portefeuille et son mot de passe sur votre ordinateur de confiance.</li>
+<li>Vérifiez qu’<strong>au moins une part a été acceptée pour chaque GPU sélectionné</strong> et contrôlez le nom du worker sur Suprnova.</li>
+<li>Suivez les récompenses du <strong>statut non confirmé au statut payable</strong> avant de comptabiliser les fonds disponibles.</li>
+</ul>
+<h2 id="avant-de-commencer">
+  <a href="#avant-de-commencer" title="Avant de commencer">Avant de commencer</a>
+  <a href="#avant-de-commencer" class="h-anchor" aria-hidden="true" title="Avant de commencer">#</a>
+</h2>
+<ul>
+<li><strong>Matériel et temps à prévoir.</strong> Ce guide utilise Linux sur x86-64 et une NVIDIA RTX 3070. La version de Suprminer retenue prend en charge les séries GTX 16 et RTX 20 à 50. Elle recommande le pilote NVIDIA 610 ou une version ultérieure. Prévoyez environ 15 à 30 minutes pour la con
+
+        <br>
+        <a href="https://fr.simeononsecurity.com/articles/how-to-mine-neb/">Read More at https://fr.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>La preuve d’entraînement de NEB produit-elle des résultats utiles à la recherche ?</title><link>https://fr.simeononsecurity.com/articles/neb-blockchain-proof-of-training/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://fr.simeononsecurity.com/articles/neb-blockchain-proof-of-training/</guid><description>Évaluez la blockchain de NEB à partir de ses modèles Kepler et TESS, d’un test témoin révélant une défaillance du modèle sur des étoiles peu lumineuses et des éléments nécessaires à un usage scientifique durable.</description><content:encoded><![CDATA[
+        
+            <img src="https://fr.simeononsecurity.com/img/cover/neb-tess-eclipse-control.webp">
+            
+        
+
+        <br>
+        <a href="https://fr.simeononsecurity.com/articles/neb-blockchain-proof-of-training/">Read the full article at https://fr.simeononsecurity.com/</a>
+
+        <p>Neural Engine Byte (NEB) produit des <strong>modèles accessibles à des fins d’examen indépendant</strong>. Le test publié le plus probant met aussi en évidence les limites du modèle évalué. Sur des signaux télescopiques exclus de l’entraînement, le modèle de NEB pour le Transiting Exoplanet Survey Satellite (TESS) a repéré 223 éclipses sur 250. Sur un échantillon d’étoiles moins lumineuses, le même modèle a signalé davantage d’éclipses dans un test témoin simulant du bruit que dans les observations réelles. Pour un astronome, ces résultats justifient de tester un modèle gratuit. Pour un mineur qui envisage des années de consommation électrique, la demande pour les modèles produits reste à démontrer. 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Expérience TESS du projet et test témoin">
+    <meta itemprop="url" content="https://github.com/SilasEigen/neb/blob/v1.0.11/science/tess-faint/README.md">
+    <a href="https://github.com/SilasEigen/neb/blob/v1.0.11/science/tess-faint/README.md"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >Expérience TESS du projet et test témoin</a>
+</span>
+</p>
+<h2 id="ce-que-laisse-la-preuve-dentraînement-de-neb-après-un-bloc">
+  <a href="#ce-que-laisse-la-preuve-dentra%c3%aenement-de-neb-apr%c3%a8s-un-bloc" title="Ce que laisse la preuve d’entraînement de NEB après un bloc">Ce que laisse la preuve d’entraînement de NEB après un bloc</a>
+  <a href="#ce-que-laisse-la-preuve-dentra%c3%aenement-de-neb-apr%c3%a8s-un-bloc" class="h-anchor" aria-hidden="true" title="Ce que laisse la preuve d’entraînement de NEB après un bloc">#</a>
+</h2>
+<p>La <strong>preuve d’entraînement</strong> lie l’admissibilité à une récompense de minage à un calcul sur les données d’entraînement. NEB utilise l’arithmétique entière pour que les autres nœuds reproduisent exactement le résultat. Une fonction de hachage appelée BLAKE3 transforme le résultat et la clé de tentative en un ticke
+
+        <br>
+        <a href="https://fr.simeononsecurity.com/articles/neb-blockchain-proof-of-training/">Read More at https://fr.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Quels anciens ordinateurs portables, PC et téléphones valent la peine d’être réutilisés pour une IA privée ?</title><link>https://fr.simeononsecurity.com/articles/private-ai-server-old-laptops-phones/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://fr.simeononsecurity.com/articles/private-ai-server-old-laptops-phones/</guid><description>Utilisez le RPC de llama.cpp pour répartir un modèle sur deux ordinateurs, comparez les options d’Ollama et mesurez la vitesse de traitement des prompts, la marge mémoire et la puissance électrique sur du matériel de réserve.</description><content:encoded><![CDATA[
+        
+            <img src="https://fr.simeononsecurity.com/img/cover/private-ai-spare-device-roles.webp">
+            
+        
+
+        <br>
+        <a href="https://fr.simeononsecurity.com/articles/private-ai-server-old-laptops-phones/">Read the full article at https://fr.simeononsecurity.com/</a>
+
+        <p><strong>Un seul modèle sur deux ordinateurs ?</strong> Lancez <code>llama-server</code> sur la machine qui contient le fichier du modèle et un worker RPC de llama.cpp sur l’autre. Le worker héberge une partie du modèle et effectue les calculs avec son propre matériel. Avec la version standard d’Ollama, un second serveur vous donne une autre destination à laquelle envoyer une requête entière. Pour choisir, demandez-vous ce qui vous manque : de la mémoire pour un seul modèle, du temps pour lire un long prompt ou de la capacité pour un deuxième utilisateur.</p>
+<p><strong>Commencez par l’ordinateur le plus rapide que vous possédez déjà.</strong> Soumettez une requête réelle à un modèle local, puis déterminez quel problème résoudrait un deuxième appareil. Un portable de réserve justifie sa consommation s’il termine des transcriptions pendant que le PC de bureau gère les conversations. Répartir un modèle entre les deux machines a du sens si aucune ne dispose de suffisamment de mémoire utilisable et si le modèle réparti répond assez vite pour votre tâche. Un ancien téléphone trouve souvent sa place comme client.</p>
+<h2 id="vérifier-ce-qui-tient-sur-un-seul-appareil">
+  <a href="#v%c3%a9rifier-ce-qui-tient-sur-un-seul-appareil" title="Vérifier ce qui tient sur un seul appareil">Vérifier ce qui tient sur un seul appareil</a>
+  <a href="#v%c3%a9rifier-ce-qui-tient-sur-un-seul-appareil" class="h-anchor" aria-hidden="true" title="Vérifier ce qui tient sur un seul appareil">#</a>
+</h2>
+<p>Trois téléphones de 8 Go et un portable de 16 Go totalisent <strong>40 Go de RAM installée</strong>. Une application exécutée sur le portable n’a accès qu’à la mémoire du portable. Le système d’exploitation et les autres programmes en mobilisent une partie. Le moteur d’inférence a besoin de place pour les poids du modèle, les tampons temporaires et un cache clés-valeurs qui conserve des informations sur les jetons précédents. Des conversations plus longues et davantage d’utilisateurs simultanés augmentent ces besoins. Même si le fichier du modèle est plus petit que la RAM installée, testez son chargement avec la longueur de contexte prévue. 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+        <br>
+        <a href="https://fr.simeononsecurity.com/articles/private-ai-server-old-laptops-phones/">Read More at https://fr.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Rentabilité du minage de NEB et de Pearl sur trois RTX 3070</title><link>https://fr.simeononsecurity.com/articles/neb-vs-pearl-rtx-3070-mining-profitability/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><guid>https://fr.simeononsecurity.com/articles/neb-vs-pearl-rtx-3070-mining-profitability/</guid><description>Comparez les crédits NEB du pool à une estimation des revenus de Pearl sur les mêmes cartes, à 0,115 $/kWh. Voyez à quel cours le NEB atteint le seuil de rentabilité et ce que la proposition FP8 de Pearl implique pour les RTX 30 et 40.</description><content:encoded><![CDATA[
+        
+            <img src="https://fr.simeononsecurity.com/img/cover/neb-pearl-3070-daily-margin.webp">
+            
+        
+
+        <br>
+        <a href="https://fr.simeononsecurity.com/articles/neb-vs-pearl-rtx-3070-mining-profitability/">Read the full article at https://fr.simeononsecurity.com/</a>
+
+        <p>Pearl affichait la <strong>marge quotidienne estimée la plus élevée après déduction de l’électricité consommée par nos trois RTX 3070</strong>. À 0,115 $/kWh, l’essai de Neural Engine Byte (NEB) donnait <strong>1,01 $ par jour après déduction de l’électricité consommée par les cartes</strong>, ou <strong>1,25 $</strong> si toutes les récompenses non confirmées devenaient payables. Sur les mêmes cartes, l’estimation pour Pearl (PRL) atteignait <strong>2,81 $ par jour</strong>. Lors de cet essai, le NEB a couvert le coût de l’électricité consommée par les cartes, ce qui justifie de l’examiner de nouveau si le minage de Pearl cesse d’être rentable. La marge exclut le prix d’achat des cartes.</p>
+<h2 id="ce-que-trois-rtx-3070-ont-rapporté-en-minant-du-neb">
+  <a href="#ce-que-trois-rtx-3070-ont-rapport%c3%a9-en-minant-du-neb" title="Ce que trois RTX 3070 ont rapporté en minant du NEB">Ce que trois RTX 3070 ont rapporté en minant du NEB</a>
+  <a href="#ce-que-trois-rtx-3070-ont-rapport%c3%a9-en-minant-du-neb" class="h-anchor" aria-hidden="true" title="Ce que trois RTX 3070 ont rapporté en minant du NEB">#</a>
+</h2>
+<p>Le <strong>28 novembre 2026 à 19 h 38, heure du Centre</strong>, l’essai sur Suprnova durait depuis environ 22,13 heures. Un seul worker regroupait les trois cartes. L’API de Suprnova indiquait pour le compte <strong>3,17454 NEB déjà versés, 0,86145 NEB confirmés en attente de versement et 0,51558 NEB non confirmés</strong>.</p>
+<p>Le champ <code>totalBalance</code> de l’API du pool affiche 4,03599 NEB, versements antérieurs compris. En ajoutant les crédits non confirmés, le total gagné à ce jour sur le compte du pool atteint 4,55157 NEB. Ces crédits couvrent aussi deux brefs essais de configuration effectués juste avant la session chronométrée. 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Conditions de versement de Suprnova">
+    <meta itemprop="url" content="https://neb.suprnova.cc/">
+    <a href="https://neb.suprnova.cc/"
+    
+        
+            
+                
+                  
+
+        <br>
+        <a href="https://fr.simeononsecurity.com/articles/neb-vs-pearl-rtx-3070-mining-profitability/">Read More at https://fr.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Comment choisir un modèle d’IA local sans censure</title><link>https://fr.simeononsecurity.com/articles/choosing-uncensored-local-llm-models/</link><pubDate>Sun, 15 Nov 2026 00:00:00 +0000</pubDate><guid>https://fr.simeononsecurity.com/articles/choosing-uncensored-local-llm-models/</guid><description>Comparez les variantes locales selon les réponses complètes, les capacités préservées, l’usage du contexte, la quantification et la VRAM requise.</description><content:encoded><![CDATA[
+        
+            <img src="https://fr.simeononsecurity.com/img/cover/local-ai-2026-qwen3-8-bonsai-2-27b-models.webp">
+            
+        
+
+        <br>
+        <a href="https://fr.simeononsecurity.com/articles/choosing-uncensored-local-llm-models/">Read the full article at https://fr.simeononsecurity.com/</a>
+
+        <p><strong>Choix du modèle :</strong> évaluez chaque variante selon les réponses utiles qu’elle termine, la qualité qu’elle préserve et la mémoire nécessaire à votre charge de travail. Un faible nombre de refus ou une fiche de modèle populaire ne démontrent pas ces résultats.</p>
+<p>Le terme <strong>sans censure</strong> ne correspond à aucune échelle de performance standard. Les éditeurs de modèles l’emploient pour désigner différentes modifications des poids, différents ajustements fins et modèles de conversation. Comparez chaque candidat à son modèle d’origine et testez les tâches que vous comptez lui confier.</p>
+<script>
+
+function loadLiteYouTubeScript() {
+  
+  if (document.querySelector('script[src^="/p/jsdelivr/npm/@justinribeiro/lite-youtube@1.5.0/lite-youtube.js"]')) {
+      console.log('Lite YouTube script is already loaded.');
+      return; 
+  }
+
+  
+  var scriptTag = document.createElement('script');
+  scriptTag.src = '/p/jsdelivr/npm/@justinribeiro/lite-youtube@1.5.0/lite-youtube.js';
+  scriptTag.setAttribute('defer', '');
+  scriptTag.setAttribute('type', 'module');
+  scriptTag.setAttribute('fetchpriority', 'low');
+
+  
+  document.body.appendChild(scriptTag);
+}
+
+
+document.addEventListener('DOMContentLoaded', function () {
+  
+  if (typeof yieldToMain === 'function') {
+    yieldToMain(loadLiteYouTubeScript, "user-visible");
+  } else {
+    loadLiteYouTubeScript();
+  }
+});
+</script>
+<style scoped>
+  .lite-youtube-fallback {
+    aspect-ratio: 16 / 9;  
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 1em;
+    padding: 1em;
+    background-color: #000;
+    color: #fff;
+    text-decoration: none;
+  }
+  
+   
+  .lite-youtube-fallback::before {
+    display: block;
+    content: '';
+    border: solid transparent;
+    border-width: 2em 0 2em 3em;
+    border-left-color: red;
+  }
+  
+  .lite-youtube-fallback:hover::before {
+    border-left-color: #fff;
+  }
+  
+  .lite-youtube-fallback:focus {
+    outline: 2px solid red;
+  }
+</style><div itemscope itemtype="http://schema.org/VideoObject http://schema.org/LearningResource" style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
+  <meta itemprop="name" content="J’ai testé tous les modèles d’IA locaux sans censure (de 8 Go à 32 Go de VRAM)">
+  <meta itemprop="description" content="Comparaison de variantes de modèles locaux, de réponses terminées, de paramètres de contexte et de capacités m�
+
+        <br>
+        <a href="https://fr.simeononsecurity.com/articles/choosing-uncensored-local-llm-models/">Read More at https://fr.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Retour de Home Assistant Core 2026.11 à 2026.10.4 : corriger la version 3 du stockage HTTP</title><link>https://fr.simeononsecurity.com/articles/home-assistant-yellow-core-rollback-http-recovery/</link><pubDate>Sun, 15 Nov 2026 00:00:00 +0000</pubDate><guid>https://fr.simeononsecurity.com/articles/home-assistant-yellow-core-rollback-http-recovery/</guid><description>Corrigez l'erreur de version 3 du stockage HTTP après le retour de Home Assistant Core 2026.11 à 2026.10.4 sur Yellow. Comprend des commandes protégées et des résultats vérifiés.</description><content:encoded><![CDATA[
+        
+            <img src="https://fr.simeononsecurity.com/img/cover/home-assistant-yellow-core-rollback-http-recovery.webp">
+            
+        
+
+        <br>
+        <a href="https://fr.simeononsecurity.com/articles/home-assistant-yellow-core-rollback-http-recovery/">Read the full article at https://fr.simeononsecurity.com/</a>
+
+        <p>Une mise à jour échouée de Home Assistant Core 2026.11 a ramené mon Yellow CM4 à la version 2026.10.4. Yellow restait accessible sur le réseau, mais ne servait plus le tableau de bord. Le retour en arrière a laissé un fichier de paramètres HTTP en version de stockage 3.1, alors que Core 2026.10.4 prend en charge la version 2.2. J&rsquo;ai conservé le fichier, converti une copie avec des contrôles stricts, rétabli l&rsquo;accès HTTP, puis mis Core à jour vers 2026.11.1.</p>
+<h2 id="points-essentiels">
+  <a href="#points-essentiels" title="Points essentiels">Points essentiels</a>
+  <a href="#points-essentiels" class="h-anchor" aria-hidden="true" title="Points essentiels">#</a>
+</h2>
+<ul>
+<li><strong>Confirmez l&rsquo;incompatibilité.</strong> Comparez l&rsquo;erreur du journal Core avec la version installée et la version du stockage HTTP.</li>
+<li><strong>Conservez le fichier.</strong> Gardez une copie intacte et une sauvegarde hors appareil avant la récupération.</li>
+<li><strong>Vérifiez le résultat.</strong> Contrôlez l&rsquo;état de Core, le point d&rsquo;écoute enregistré, le tableau de bord et la version installée.</li>
+</ul>
+<p><strong>Correctif pour ce cas précis :</strong> 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Conservez le fichier HTTP">
+    <meta itemprop="url" content="#preserve-recovery-options">
+    <a href="#preserve-recovery-options"
+    
+        rel="follow me"
+    >Conservez le fichier HTTP</a>
+</span>
+, 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="créez et validez un candidat en version 2.2">
+    <meta itemprop="url" content="#apply-the-tested-fix-for-version-31">
+    <a href="#apply-the-tested-fix-for-version-3
+
+        <br>
+        <a href="https://fr.simeononsecurity.com/articles/home-assistant-yellow-core-rollback-http-recovery/">Read More at https://fr.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Compatibilité des alimentations de l’Octominer X12 Ultra : essai terrain Chicony et LiteOn</title><link>https://fr.simeononsecurity.com/articles/octominer-x12-ultra-psu-compatibility/</link><pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate><guid>https://fr.simeononsecurity.com/articles/octominer-x12-ultra-psu-compatibility/</guid><description>Un essai avec cinq ventilateurs et trois alimentations sur un Octominer X12 Ultra a montré qu’un bloc Chicony démarrait la machine, tandis que les LiteOn testés signalaient l’ambre et ne démarraient pas.</description><content:encoded><![CDATA[
+        
+            <img src="https://fr.simeononsecurity.com/img/cover/octominer-x12-ultra-psu-compatibility.webp">
+            
+        
+
+        <br>
+        <a href="https://fr.simeononsecurity.com/articles/octominer-x12-ultra-psu-compatibility/">Read the full article at https://fr.simeononsecurity.com/</a>
+
+        <p><strong>La Chicony R12-1K6P2A a démarré mon Octominer X12 Ultra à cinq ventilateurs et trois alimentations.</strong> Les blocs LiteOn PS-2142-2L testés ont affiché un voyant vert, puis sont passés à l’ambre sans démarrer la machine. Ce résultat concerne mon unité dotée d’une carte d’alimentation <strong>OCTOMINER (12PIN) 3x DPS1200 rev. 20</strong>. Une puissance identique ou une liste destinée à une carte breakout X12 distincte ne prouve pas la compatibilité avec une carte Octominer.</p>
+<p>Le châssis était vendu en <strong>configuration de 3 600 W</strong> avec trois emplacements d’alimentation. 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Octominer indique une option avec trois blocs de 1 200 W">
+    <meta itemprop="url" content="https://octominer.eu/product/octominer-x12-ultra-used/">
+    <a href="https://octominer.eu/product/octominer-x12-ultra-used/"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >Octominer indique une option avec trois blocs de 1 200 W</a>
+</span>
+ pour le X12 Ultra, parmi d’autres configurations. Vérifiez l’étiquette et la carte d’alimentation de votre machine avant d’appliquer ces résultats.</p>
+<h2 id="résultats-des-essais">
+  <a href="#r%c3%a9sultats-des-essais" title="Résultats des essais">Résultats des essais</a>
+  <a href="#r%c3%a9sultats-des-essais" class="h-anchor" aria-hidden="true" title="Résultats des essais">#</a>
+</h2>
+<table>
+	<thead>
+			<tr>
+					<th>Alimentation</th>
+					<th>Résultat sur cette machine</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td><strong>Chicony R12-1K6P2A, 1 600 W</strong></td>
+					<td>A démarré la machine lors de mon essai. Cet article n’a pas mesuré la charge soutenue ni le fonctionnement dans tous les emplacements.</td>
+			</tr>
+			<tr>
+					<td><strong>LiteOn PS-2142-2L, 1 400 W</strong></td>
+					<td>Les blocs testés ont affiché le vert, puis l’ambre, et la machine n’a pas démarré.</td>
+			</tr>
+			<tr>
+					<td><strong>Dell/Delta D1200E-
+
+        <br>
+        <a href="https://fr.simeononsecurity.com/articles/octominer-x12-ultra-psu-compatibility/">Read More at https://fr.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Proxmox VE 9 : réduire l'espace disque des machines virtuelles et le récupérer</title><link>https://fr.simeononsecurity.com/articles/proxmox-ve-9-virtual-disk-space-reclamation/</link><pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate><guid>https://fr.simeononsecurity.com/articles/proxmox-ve-9-virtual-disk-space-reclamation/</guid><description>Réduisez l'espace utilisé par les VM et conteneurs LXC sous Proxmox VE 9. Comparez les formats et stockages, activez discard, lancez trim et vérifiez les instantanés avant de récupérer de l'espace.</description><content:encoded><![CDATA[
+        
+            <img src="https://fr.simeononsecurity.com/img/cover/proxmox-ve-9-virtual-disk-space-reclamation.webp">
+            
+        
+
+        <br>
+        <a href="https://fr.simeononsecurity.com/articles/proxmox-ve-9-virtual-disk-space-reclamation/">Read the full article at https://fr.simeononsecurity.com/</a>
+
+        <p><strong>Un système de fichiers invité plus petit ne réduit pas toujours l&rsquo;espace utilisé sur Proxmox.</strong> Pour libérer de l&rsquo;espace sur l&rsquo;hôte, il faut un disque compatible avec le thin provisioning, un chemin discard fonctionnel pour les VM et un stockage de secours sans blocs retenus par des instantanés. Ce guide présente les réglages et vérifications pour les VM et conteneurs LXC de Proxmox VE 9.</p>
+<h2 id="points-clés">
+  <a href="#points-cl%c3%a9s" title="Points clés">Points clés</a>
+  <a href="#points-cl%c3%a9s" class="h-anchor" aria-hidden="true" title="Points clés">#</a>
+</h2>
+<ul>
+<li><strong>Choisissez d&rsquo;abord le stockage de secours.</strong> La taille annoncée d&rsquo;un disque virtuel ne diffère de l&rsquo;espace alloué sur l&rsquo;hôte que si son format ou son stockage prend en charge le thin provisioning.</li>
+<li><strong>Activez discard pour la VM, puis lancez trim dans l&rsquo;invité.</strong> Windows ReTrim et Linux <code>fstrim</code> transmettent les demandes de blocs inutilisés par le disque virtuel.</li>
+<li><strong>Vérifiez séparément les instantanés et les sauvegardes.</strong> Les anciens blocs restent alloués tant qu&rsquo;un instantané y fait référence. Les fichiers de sauvegarde et blocs PBS suivent leurs propres règles de rétention.</li>
+<li><strong>Distinguez les types de montage LXC.</strong> Les volumes rootfs et points de montage gérés, les bind mounts et les montages de périphériques ont des propriétaires et règles de sauvegarde différents.</li>
+</ul>
+<h2 id="avant-de-commencer">
+  <a href="#avant-de-commencer" title="Avant de commencer">Avant de commencer</a>
+  <a href="#avant-de-commencer" class="h-anchor" aria-hidden="true" title="Avant de commencer">#</a>
+</h2>
+<p>Il vous faut <strong>un accès administrateur à Proxmox VE 9</strong>, une sauvegarde vérifiée de chaque invité concerné et assez d&rsquo;espace libre dans le pool pour l&rsquo;opération. Notez l&rsquo;ID de chaque invité, le bus du disque, l&rsquo;ID de volume, l&rsquo;ID de stockage, les instantanés et l&rsquo;allocation actuelle avant de modifier les réglages. Utilisez le 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+        <br>
+        <a href="https://fr.simeononsecurity.com/articles/proxmox-ve-9-virtual-disk-space-reclamation/">Read More at https://fr.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Tailscale Aperture : configurer des clients IA pour l’inférence et MCP en 2026</title><link>https://fr.simeononsecurity.com/articles/tailscale-aperture-client-setup-guide/</link><pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate><guid>https://fr.simeononsecurity.com/articles/tailscale-aperture-client-setup-guide/</guid><description>Faites transiter les requêtes des modèles et les outils MCP par Tailscale Aperture. Configurez Codex, Claude Code, Claude Desktop, OpenCode et Hermes sur un autre appareil ou une autre passerelle.</description><content:encoded><![CDATA[
+        
+            <img src="https://fr.simeononsecurity.com/img/cover/tailscale-aperture-agent-setup.webp">
+            
+        
+
+        <br>
+        <a href="https://fr.simeononsecurity.com/articles/tailscale-aperture-client-setup-guide/">Read the full article at https://fr.simeononsecurity.com/</a>
+
+        <h2 id="introduction">
+  <a href="#introduction" title="Introduction">Introduction</a>
+  <a href="#introduction" class="h-anchor" aria-hidden="true" title="Introduction">#</a>
+</h2>
+<p>Tailscale Aperture fournit aux clients IA une passerelle connectée au tailnet pour l’inférence de modèles et les outils Model Context Protocol (MCP). Chaque client doit emprunter une route correspondant à son protocole d’API. Les outils MCP utilisent un endpoint distinct, et les autorisations Aperture déterminent les modèles et connecteurs accessibles à chaque identité Tailscale.</p>
+<p>Ce guide explique comment configurer Codex, Claude Code, Claude Desktop, OpenCode et Hermes sous macOS, Linux et Windows. Il présente les réglages de ligne de commande et de bureau, explique comment rechercher les ID de modèles accessibles à votre identité et inclut une consigne anonymisée réutilisable pour configurer un autre appareil ou une autre instance Aperture.</p>
+<p><strong>Choix de route :</strong> Les chemins des endpoints dépendent de votre passerelle et de chaque protocole d’API. Une route Responses telle que <code>/codex</code> ne traite ni le trafic Anthropic Messages ni le trafic MCP. Confirmez le nom d’hôte de la passerelle et la route d’inférence de chaque client. Consultez les ID de modèles via votre propre accès Aperture avant de modifier les réglages des clients.</p>
+<h2 id="points-essentiels">
+  <a href="#points-essentiels" title="Points essentiels">Points essentiels</a>
+  <a href="#points-essentiels" class="h-anchor" aria-hidden="true" title="Points essentiels">#</a>
+</h2>
+<ul>
+<li><strong>Le trafic des modèles</strong> nécessite la route d’API correspondant au protocole du client.</li>
+<li><strong>Le trafic MCP</strong> utilise l’endpoint distinct <code>/v1/mcp</code>.</li>
+<li><strong>Les autorisations de la passerelle</strong> doivent permettre à votre identité Tailscale d’utiliser chaque modèle et connecteur.</li>
+<li><strong>La configuration du client</strong> prouve seulement que les réglages sont enregistrés. Vérifiez une vraie requête et un appel d’outil MCP.</li>
+</ul>
+<h2 id="fonctionnement-des-routes">
+  <a href="#fonctionnement-des-routes" title="Fonctionnement des routes">Fonctionnement des routes</a>
+  <a href="#fonctionnement-des-routes" class="h-anchor" aria-hidden="true" title="Fonctionnement des routes">#</a>
+</h2>
+<table>
+	<thead>
+			<tr>
+					<th>Objectif</th>
+					<th>Requête du client</th>
+					<th>Ro
+
+        <br>
+        <a href="https://fr.simeononsecurity.com/articles/tailscale-aperture-client-setup-guide/">Read More at https://fr.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Hindsight auto-hébergé : mémoire locale pour agents et routage privé des modèles</title><link>https://fr.simeononsecurity.com/articles/self-hosted-hindsight/</link><pubDate>Sun, 08 Nov 2026 00:00:00 +0000</pubDate><guid>https://fr.simeononsecurity.com/articles/self-hosted-hindsight/</guid><description>Étude de cas sur Hindsight auto-hébergé, les routes Qwen locales observées et le travail GPU par requête sans abonnement à un modèle hébergé sur les routes inspectées.</description><content:encoded><![CDATA[
+        
+            <img src="https://fr.simeononsecurity.com/img/cover/self-hosted-hindsight-local-model-routing.webp">
+            
+        
+
+        <br>
+        <a href="https://fr.simeononsecurity.com/articles/self-hosted-hindsight/">Read the full article at https://fr.simeononsecurity.com/</a>
+
+        <p><strong>Notre service mémoire Hindsight fonctionne sur du matériel que nous contrôlons.</strong> Le moteur mémoire, la base de données, le modèle d’embeddings et le reranker fonctionnent dans un même déploiement auto-hébergé. Hindsight envoie les requêtes de génération vers une passerelle privée. Le backend Qwen partagé que nous avons inspecté et la route de mise à jour des pages testée utilisent des serveurs locaux, sans abonnement à une inférence hébergée.</p>
+<p>Voici la description d’un déploiement opérationnel. <strong>Auto-hébergé ne signifie pas hors ligne.</strong> Le VPN utilise un service externe de coordination, et les images logicielles ainsi que les poids des modèles doivent être téléchargés. Cette affirmation porte sur le traitement de la mémoire et l’inférence du modèle, pas sur chaque connexion réseau de nos appareils ou des autres outils d’agents.</p>
+<h2 id="à-retenir">
+  <a href="#%c3%a0-retenir" title="À retenir">À retenir</a>
+  <a href="#%c3%a0-retenir" class="h-anchor" aria-hidden="true" title="À retenir">#</a>
+</h2>
+<ul>
+<li><strong>Hindsight gère le flux mémoire.</strong> Un conteneur Docker fournit l’API, les travailleurs et le plan de contrôle. Un volume persistant conserve les données des banques.</li>
+<li><strong>Les petits modèles de récupération restent locaux.</strong> Les embeddings et le reranking s’exécutent dans le processus Hindsight sur le CPU.</li>
+<li><strong>Qwen génère le texte.</strong> Retain, Reflect et Consolidation appellent l’alias privé Qwen3.5-4B avec le raisonnement désactivé et une sortie limitée. Le backend inspecté sert le modèle localement.</li>
+<li><strong>La mise à jour lente des pages reçoit un GPU.</strong> Un alias de modèle distinct emprunte une carte pour une requête en arrière-plan, puis la libère une fois la requête terminée.</li>
+<li><strong>La passerelle masque l’emplacement physique.</strong> Hindsight choisit un alias de modèle. Les services de routage privés choisissent un point de service.</li>
+</ul>
+<h2 id="définir-les-limites-avant-de-choisir-les-modèles">
+  <a href="#d%c3%a9finir-les-limites-avant-de-choisir-les-mod%c3%a8les" title="Définir les limites avant de choisir les modèles">Définir les limites avant de choisir les modèles</a>
+  <a href="#d%c3%a9finir-les-limites-avant-de-choisir-les-mod%c3%a8les" class="h-anchor" aria-hidden="true" title="Définir les limites avant de choisir les modèles"
+
+        <br>
+        <a href="https://fr.simeononsecurity.com/articles/self-hosted-hindsight/">Read More at https://fr.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Mise à jour de sécurité de Chrome 156 : vérifier le correctif d’octobre</title><link>https://fr.simeononsecurity.com/articles/chrome-156-patch-verification-guide/</link><pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate><guid>https://fr.simeononsecurity.com/articles/chrome-156-patch-verification-guide/</guid><description>Vérifiez la version de sécurité de Chrome 156 du 27 octobre sur Windows, macOS, Linux et Android. Comparez la version installée, terminez un redémarrage en attente et contrôlez séparément les appareils gérés.</description><content:encoded><![CDATA[
+        
+            <img src="https://fr.simeononsecurity.com/img/cover/cybersecurity-padlock-shield.webp">
+            
+        
+
+        <br>
+        <a href="https://fr.simeononsecurity.com/articles/chrome-156-patch-verification-guide/">Read the full article at https://fr.simeononsecurity.com/</a>
+
+        <p><strong>La version de sécurité de Chrome publiée le 27 octobre 2026</strong> comprend 52 correctifs. Pour vérifier votre installation, comparez son numéro de version complet à celui de la version publiée pour votre système d’exploitation, puis redémarrez Chrome afin de terminer toute mise à jour en attente. L’annonce d’une version ne prouve pas que votre appareil a reçu la mise à jour. (
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Version Chrome pour ordinateur">
+    <meta itemprop="url" content="https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_0562499947.html">
+    <a href="https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_0562499947.html"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >Version Chrome pour ordinateur</a>
+</span>
+)</p>
+<h2 id="quelle-version-devez-vous-voir-">
+  <a href="#quelle-version-devez-vous-voir-" title="Quelle version devez-vous voir ?">Quelle version devez-vous voir ?</a>
+  <a href="#quelle-version-devez-vous-voir-" class="h-anchor" aria-hidden="true" title="Quelle version devez-vous voir ?">#</a>
+</h2>
+<p>Google a publié les versions Stable suivantes le 27 octobre 2026. L’annonce pour ordinateur donne des numéros de build distincts pour Windows et macOS, ainsi que pour Linux. L’
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="annonce Android">
+    <meta itemprop="url" content="https://chromereleases.googleblog.com/2026/10/chrome-for-android-update_0160078013.html">
+    <a href="https://chromereleases.googleblog.com/2026/10/chrome-for-android-update_01600780
+
+        <br>
+        <a href="https://fr.simeononsecurity.com/articles/chrome-156-patch-verification-guide/">Read More at https://fr.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Open WebUI v0.12.4 : checklist de mise à niveau et de contrôle d’accès 2026</title><link>https://fr.simeononsecurity.com/articles/open-webui-v0-12-4-upgrade-access-control-checklist/</link><pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate><guid>https://fr.simeononsecurity.com/articles/open-webui-v0-12-4-upgrade-access-control-checklist/</guid><description>Sauvegardez et mettez à niveau Open WebUI vers v0.12.4, puis testez le partage des chats, les autorisations d’exportation, les accès aux ressources, les comptes et l’accès réseau.</description><content:encoded><![CDATA[
+        
+            
+            
+            
+        
+
+        <br>
+        <a href="https://fr.simeononsecurity.com/articles/open-webui-v0-12-4-upgrade-access-control-checklist/">Read the full article at https://fr.simeononsecurity.com/</a>
+
+        <p><strong>Open WebUI v0.12.4 contient des correctifs de sécurité que les responsables du projet n’ont pas encore détaillés.</strong> Les notes de version recommandent de mettre les déploiements à jour rapidement et indiquent que des avis suivront l’attribution des CVE. Les changements nommés ci-dessous concernant le partage des chats et les autorisations sont les éléments visibles dans les notes de version, et non une liste complète des correctifs de sécurité non divulgués. 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Notes de version Open WebUI v0.12.4">
+    <meta itemprop="url" content="https://github.com/open-webui/open-webui/releases/tag/v0.12.4">
+    <a href="https://github.com/open-webui/open-webui/releases/tag/v0.12.4"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >Notes de version Open WebUI v0.12.4</a>
+</span>
+</p>
+<h2 id="points-clés">
+  <a href="#points-cl%c3%a9s" title="Points clés">Points clés</a>
+  <a href="#points-cl%c3%a9s" class="h-anchor" aria-hidden="true" title="Points clés">#</a>
+</h2>
+<ul>
+<li><strong>Sauvegardez d’abord.</strong> Conservez une copie récupérable du volume de données ou de la base de données et des téléversements avant de modifier l’application.</li>
+<li><strong>Épinglez la version officielle.</strong> Utilisez <code>ghcr.io/open-webui/open-webui:v0.12.4</code> pour l’image Docker standard ou <code>open-webui==0.12.4</code> pour pip.</li>
+<li><strong>Testez les autorisations avec de vrais rôles utilisateur.</strong> Un bouton masqué ne prouve pas qu’une vérification d’autorisation côté API existe.</li>
+<li><strong>Gardez l’accès privé.</strong> Exigez l’authentification de l’application et limitez l’accès réseau au moyen d’un VPN ou d’un proxy inverse authentifié.</li>
+</ul>
+<h2 id="avant-la-mise-à-niveau">
+  <a href="#avant-la-mise-%c3%a0-niveau" title="Avant la mise à niveau">Avant la mise à niveau</a>
+  <a href="#avant-la-mise-%c3%a0-niveau" class="h-anchor"
+
+        <br>
+        <a href="https://fr.simeononsecurity.com/articles/open-webui-v0-12-4-upgrade-access-control-checklist/">Read More at https://fr.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Thunderbird 153.6 : exposition des identifiants NTLM sous Windows et mise à jour (2026)</title><link>https://fr.simeononsecurity.com/articles/thunderbird-153-6-windows-credential-exposure/</link><pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate><guid>https://fr.simeononsecurity.com/articles/thunderbird-153-6-windows-credential-exposure/</guid><description>Deux failles graves de Thunderbird exposent des données d’authentification NTLM sous Windows lorsqu’un courriel piégé est affiché. Découvrez les deux voies, vérifiez votre version et limitez le SMB sortant pendant la mise à jour.</description><content:encoded><![CDATA[
+        
+            
+            
+            
+        
+
+        <br>
+        <a href="https://fr.simeononsecurity.com/articles/thunderbird-153-6-windows-credential-exposure/">Read the full article at https://fr.simeononsecurity.com/</a>
+
+        <p>Mozilla a corrigé deux <strong>failles graves exposant des identifiants Windows</strong> dans Thunderbird 153.6. L’affichage d’un courriel malveillant suffisait à déclencher l’une des requêtes réseau décrites dans 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="MFSA 2026-122">
+    <meta itemprop="url" content="https://www.mozilla.org/en-US/security/advisories/mfsa2026-122/">
+    <a href="https://www.mozilla.org/en-US/security/advisories/mfsa2026-122/"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >MFSA 2026-122</a>
+</span>
+. L’avis décrit une divulgation possible de données NTLM, pas une compromission avérée des identifiants de chaque destinataire.</p>
+<h2 id="à-retenir">
+  <a href="#%c3%a0-retenir" title="À retenir">À retenir</a>
+  <a href="#%c3%a0-retenir" class="h-anchor" aria-hidden="true" title="À retenir">#</a>
+</h2>
+<ul>
+<li><strong>CVE-2026-118174</strong> concernait une pièce jointe de clé OpenPGP hébergée à l’extérieur. L’affichage du message déclenchait une requête sans action de l’utilisateur, même lorsque le contenu distant était bloqué.</li>
+<li><strong>CVE-2026-118176</strong> concernait une URL <code>mailbox:</code> spécialement formée avec un chemin UNC étendu. L’affichage du message établissait une connexion SMB vers un serveur choisi par l’expéditeur.</li>
+<li><strong>Mettez Thunderbird à jour sous Windows</strong> et vérifiez la version installée. L’avis indique Thunderbird 153.6 comme version corrigée. Les notes de Thunderbird désignent la compilation 153.6.0esr correspondante.</li>
+</ul>
+<h2 id="ce-que-déclenche-le-courriel">
+  <a href="#ce-que-d%c3%a9clenche-le-courriel" title="Ce que déclenche le courriel">Ce que déclenche le courriel</a>
+  <a href="#ce-que-d%c3%a9clenche-le-courriel" class="h-anchor" aria-hidden="true" title="Ce que déclenche le courriel">#</a>
+</h2>
+<p><strong>Les deux failles ont des points d’entrée différents.</strong> D’après les descriptions de Mozil
+
+        <br>
+        <a href="https://fr.simeononsecurity.com/articles/thunderbird-153-6-windows-credential-exposure/">Read More at https://fr.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Construire un homelab en 10 niveaux, de Pi-hole à l’IA locale</title><link>https://fr.simeononsecurity.com/articles/build-home-lab-10-levels/</link><pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate><guid>https://fr.simeononsecurity.com/articles/build-home-lab-10-levels/</guid><description>Construisez un homelab en dix étapes pratiques, du filtrage DNS sur tout le réseau à l’IA locale, avec le matériel, les coûts, les compétences et les compromis de chaque niveau.</description><content:encoded><![CDATA[
+        
+            <img src="https://fr.simeononsecurity.com/img/cover/build-home-lab-10-levels.webp">
+            
+        
+
+        <br>
+        <a href="https://fr.simeononsecurity.com/articles/build-home-lab-10-levels/">Read the full article at https://fr.simeononsecurity.com/</a>
+
+        <h1 id="construire-un-homelab-en-10-niveaux-de-pi-hole-à-lia-locale">
+  <a href="#construire-un-homelab-en-10-niveaux-de-pi-hole-%c3%a0-lia-locale" title="Construire un homelab en 10 niveaux, de Pi-hole à l’IA locale">Construire un homelab en 10 niveaux, de Pi-hole à l’IA locale</a>
+  <a href="#construire-un-homelab-en-10-niveaux-de-pi-hole-%c3%a0-lia-locale" class="h-anchor" aria-hidden="true" title="Construire un homelab en 10 niveaux, de Pi-hole à l’IA locale">#</a>
+</h1>
+<p>Un <strong>homelab</strong> est un ensemble d’ordinateurs et de services que vous gérez pour résoudre des problèmes quotidiens et apprendre à exploiter des systèmes réels. Vous pouvez bloquer les publicités, automatiser l’éclairage, stocker les médias de la famille ou tester des machines virtuelles. <strong>Commencez par une tâche utile.</strong> Ajoutez du matériel lorsqu’une limite réelle apparaît.</p>
+<p>Ce guide part d’un petit Raspberry Pi exécutant Pi-hole et va jusqu’à un serveur de modèles d’IA locaux. <strong>Chaque niveau ajoute une capacité et une nouvelle responsabilité.</strong> Les estimations de coût utilisent une consommation indicative et un tarif électrique de $0.15 par kilowattheure. Vérifiez votre tarif local et mesurez votre matériel avant d’en acheter davantage.</p>
+<h2 id="niveau-1--bloquer-les-publicités-sur-tout-le-réseau-domestique">
+  <a href="#niveau-1--bloquer-les-publicit%c3%a9s-sur-tout-le-r%c3%a9seau-domestique" title="Niveau 1 : Bloquer les publicités sur tout le réseau domestique">Niveau 1 : Bloquer les publicités sur tout le réseau domestique</a>
+  <a href="#niveau-1--bloquer-les-publicit%c3%a9s-sur-tout-le-r%c3%a9seau-domestique" class="h-anchor" aria-hidden="true" title="Niveau 1 : Bloquer les publicités sur tout le réseau domestique">#</a>
+</h2>
+<p>Installez 
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Pi-hole">
+    <meta itemprop="url" content="https://docs.pi-hole.net/">
+    <a href="https://docs.pi-hole.net/"
+    
+        
+            
+                
+                    rel="noopener externa
+
+        <br>
+        <a href="https://fr.simeononsecurity.com/articles/build-home-lab-10-levels/">Read More at https://fr.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Benchmarks de modèles locaux avec Hermes : les combinaisons de GPU et de modèles que je choisirais</title><link>https://fr.simeononsecurity.com/articles/hermes-local-model-gpu-qualification-2026/</link><pubDate>Sat, 24 Oct 2026 00:00:00 +0000</pubDate><guid>https://fr.simeononsecurity.com/articles/hermes-local-model-gpu-qualification-2026/</guid><description>Mes recommandations de modèles Hermes reposent sur des tests de contexte long, d'outils, de diffusion en continu et de vision sur des systèmes RTX 5060 Ti, RTX 2000E Ada, RTX 3060 Ti et RTX 3070.</description><content:encoded><![CDATA[
+        
+            <img src="https://fr.simeononsecurity.com/img/cover/hermes-local-model-gpu-benchmarks.webp">
+            
+        
+
+        <br>
+        <a href="https://fr.simeononsecurity.com/articles/hermes-local-model-gpu-qualification-2026/">Read the full article at https://fr.simeononsecurity.com/</a>
+
+        <p>Pour les tâches Hermes avec un long contexte, je commencerais par Qwen3.5 35B sur deux cartes RTX 5060 Ti de 16 Go. La configuration testée a conservé 239 153 jetons d&rsquo;entrée via LiteLLM et réussi les contrôles distincts des outils, du flux continu, de la vision, des requêtes en file d&rsquo;attente et de l&rsquo;annulation. Qwen3.6 est mon option sur une seule carte. Sur les systèmes RTX 3060 Ti et RTX 3070, je commencerais par Qwen3.5 2B ou 4B.</p>
+<p>Ces choix viennent de l&rsquo;exécution des modèles sur les chemins d&rsquo;inférence utilisés par l&rsquo;agent. J&rsquo;ai testé la conservation des entrées longues, les échanges avec les outils, les réponses en continu, les questions sur des images et la libération du modèle. J&rsquo;ai aussi testé les modes et les réglages mémoire associés aux configurations, car réussir à charger un modèle dit peu de choses sur son utilité pendant une longue requête d&rsquo;agent.</p>
+<p>Hermes exige au moins 64 000 jetons de contexte pour utiliser des outils avec un agent. J&rsquo;ai fixé le seuil de qualification du contexte long à 65 536 jetons d&rsquo;entrée réels. Le nombre de jetons d&rsquo;entrée compte davantage que la taille de contexte annoncée par le serveur. (
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Documentation des fournisseurs Hermes Agent">
+    <meta itemprop="url" content="https://github.com/NousResearch/hermes-agent/blob/main/website/docs/integrations/providers.md">
+    <a href="https://github.com/NousResearch/hermes-agent/blob/main/website/docs/integrations/providers.md"
+    
+        
+            
+                
+                    rel="noopener external" target="_blank"
+                
+            
+        
+    >Documentation des fournisseurs Hermes Agent</a>
+</span>
+)</p>
+<h2 id="quels-gpu-équipent-chaque-système">
+  <a href="#quels-gpu-%c3%a9quipent-chaque-syst%c3%a8me" title="Quels GPU équipent chaque système">Quels GPU équipent chaque système</a>
+  <a href="#quels-gpu-%c3%a9quipent-chaque-syst%c3%a8me" class="h-anchor" aria-hidden="true" title="
+
+        <br>
+        <a href="https://fr.simeononsecurity.com/articles/hermes-local-model-gpu-qualification-2026/">Read More at https://fr.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Au cœur de notre flotte hybride d’agents IA : Hermes, LiteLLM et Tailscale</title><link>https://fr.simeononsecurity.com/articles/hybrid-agentic-ai-fleet-tailscale-litellm-hermes/</link><pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate><guid>https://fr.simeononsecurity.com/articles/hybrid-agentic-ai-fleet-tailscale-litellm-hermes/</guid><description>Découvrez une flotte locale d’IA à chargement différé vérifiée et son plan de contrôle T0 à T4, avec Hermes, LiteLLM, Tailscale Aperture et le minage Pearl.</description><content:encoded><![CDATA[
+        
+            <img src="https://fr.simeononsecurity.com/img/cover/hybrid-agentic-ai-fleet-tailscale-litellm-hermes.webp">
+            
+        
+
+        <br>
+        <a href="https://fr.simeononsecurity.com/articles/hybrid-agentic-ai-fleet-tailscale-litellm-hermes/">Read the full article at https://fr.simeononsecurity.com/</a>
+
+        <p><strong>Nous avons déployé une flotte GPU locale affectée par requête et conçu son plan de contrôle hybride.</strong> Le parcours vérifié commence dans LiteLLM, sélectionne un groupe de modèles et charge un modèle local sur un seul GPU à la fois. La politique de niveaux Hermes est proposée, et un artefact de configuration Tailscale Aperture est prêt pour le prochain test d’intégration. Aucun des deux n’a été vérifié dans un parcours complet de bout en bout.</p>
+<p>Les cartes inactives minent Pearl. Une requête d’IA suspend le minage uniquement sur la carte louée, traite la requête, décharge le modèle, puis rend la carte au mineur.</p>
+<h2 id="points-essentiels">
+  <a href="#points-essentiels" title="Points essentiels">Points essentiels</a>
+  <a href="#points-essentiels" class="h-anchor" aria-hidden="true" title="Points essentiels">#</a>
+</h2>
+<ul>
+<li><strong>T0 à T2 prennent en charge les tâches coûteuses ou exigeantes.</strong> Ces parcours privilégient les modèles hébergés de pointe et des chaînes de repli ordonnées.</li>
+<li><strong>T3 gère les tâches locales substantielles.</strong> La flotte attribue la planification, le codage, la revue et la vision à des modèles de 4B à 12B.</li>
+<li><strong>T4 gère les tâches locales fréquentes.</strong> De petits modèles routent, classent, extraient, produisent des embeddings et accomplissent des tâches de code délimitées.</li>
+<li><strong>Chaque GPU est une ressource indépendante.</strong> Une carte sert l’IA pendant que les autres continuent de miner.</li>
+<li><strong>Les modèles locaux restent déchargés au repos.</strong> Aucun modèle ne conserve de mémoire GPU entre les périodes de requêtes.</li>
+<li><strong>Toutes les passerelles exposent le même catalogue logique.</strong> Les alias partagés répartissent le travail entre les systèmes admissibles. Les alias préfixés par un nœud conservent un placement précis si nécessaire.</li>
+<li><strong>Le broker expérimental n’a pas été mis en production.</strong> Son test canari a servi une requête, puis échoué au test d’arrêt propre. LiteLLM est resté sur le parcours vérifié à l’échelle d’une requête.</li>
+<li><strong>Hermes et Aperture restent en préparation.</strong> La conception cible existe, mais le test d’acceptation de bout en bout reste à faire.</li>
+</ul>
+<p><strong>Prérequis :</strong> plusieurs hôtes Linux avec GPU, des pilotes NVIDIA stables, un tailnet Tails
+
+        <br>
+        <a href="https://fr.simeononsecurity.com/articles/hybrid-agentic-ai-fleet-tailscale-litellm-hermes/">Read More at https://fr.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item><item><title>Leçon 1 : Hermes Agent pour la sécurité et l'automatisation : profils, compétences et bots expliqués</title><link>https://fr.simeononsecurity.com/hermes-local-ai-broker-course/01-hermes-agent-overview/</link><pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate><guid>https://fr.simeononsecurity.com/hermes-local-ai-broker-course/01-hermes-agent-overview/</guid><description>Comprenez Hermes Agent et ses composants (profils, compétences, mémoire, bots, la passerelle et le tableau kanban) et apprenez quand le modèle persistant surpasse un agent de codage CLI par projet.</description><content:encoded><![CDATA[
+        
+            <img src="https://fr.simeononsecurity.com/img/cover/hermes-agent-overview-security-automation.webp">
+            
+        
+
+        <br>
+        <a href="https://fr.simeononsecurity.com/hermes-local-ai-broker-course/01-hermes-agent-overview/">Read the full article at https://fr.simeononsecurity.com/</a>
+
+        <p>
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+    
+
+
+<span itemscope itemtype="https://schema.org/WebPage">
+    <meta itemprop="name" content="Retour au cours Hermes Agent et IA locale">
+    <meta itemprop="url" content="/hermes-local-ai-broker-course-start/">
+    <a href="/hermes-local-ai-broker-course-start/"
+    
+        rel="follow me"
+    >Retour au cours Hermes Agent et IA locale</a>
+</span>
+</p>
+<p><strong>Hermes Agent est une plateforme d&rsquo;agents persistante, pas une simple fenêtre de chat.</strong> Chaque assistant dispose de son propre répertoire personnel avec une configuration, une mémoire, des compétences, des identifiants et un travail planifié distincts. Une seule installation exécute plusieurs agents nommés à la fois et les coordonne via un tableau partagé.</p>
+<p><strong>Un agent de codage CLI par projet vit dans un seul dépôt le temps d&rsquo;une session.</strong> Hermes conserve l&rsquo;état d&rsquo;une session à l&rsquo;autre et d&rsquo;un projet à l&rsquo;autre, livre des messages sur les plateformes de chat et exécute des tâches planifiées de lui-même. Cette page définit les composants, met en correspondance les termes et montre quand le modèle persistant justifie sa configuration supplémentaire. Les affirmations ici viennent de la documentation Hermes consultée le <strong>21 octobre 2026</strong>.</p>
+<h2 id="points-clés-à-retenir">
+  <a href="#points-cl%c3%a9s-%c3%a0-retenir" title="Points clés à retenir">Points clés à retenir</a>
+  <a href="#points-cl%c3%a9s-%c3%a0-retenir" class="h-anchor" aria-hidden="true" title="Points clés à retenir">#</a>
+</h2>
+<ul>
+<li><strong>Un profil est un foyer d&rsquo;agent distinct</strong>, avec sa propre configuration, ses clés, sa mémoire, ses compétences, ses tâches cron et sa base de données.</li>
+<li><strong>Les compétences se chargent à la demande</strong>, donc la connaissance procédurale n&rsquo;entre dans l&rsquo;invite que quand le travail en a besoin.</li>
+<li><strong>La mémoire reste petite et toujours présente</strong>, tandis que la recherche de sessions gère un rappel illimité.</li>
+<li><strong>La passerelle héberge un seul répartiteu
+
+        <br>
+        <a href="https://fr.simeononsecurity.com/hermes-local-ai-broker-course/01-hermes-agent-overview/">Read More at https://fr.simeononsecurity.com/</a>
+                            
+        
+
+      ]]></content:encoded></item></channel></rss>
