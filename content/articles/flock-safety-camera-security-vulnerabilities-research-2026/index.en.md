@@ -1,7 +1,7 @@
 ---
 title: "Flock Safety Camera Vulnerabilities: 50+ Flaws Found"
 date: 2026-05-24
-lastmod: 2026-09-20
+lastmod: 2026-12-14
 toc: true
 draft: false
 description: "Research into Flock Safety camera vulnerabilities covers exposed credentials, weak protections, physical access, and disclosure limits."
@@ -18,6 +18,10 @@ canonical: "https://simeononsecurity.com/articles/flock-safety-camera-security-v
 ## Introduction: A National Security Crisis
 
 In late 2024 and throughout 2025, independent security researchers uncovered what may be **the most significant security failure in law enforcement surveillance technology** in American history. Over **50 critical vulnerabilities** have been discovered in Flock Safety's camera systems - the same cameras that photograph and track over **150 million vehicles daily** across more than **80,000 deployments** nationwide.
+
+{{< youtube id="dDd-bSzlD1E" enable="true" title="Flock Safety Camera Security for Cities #FlockSafety #MFA #AccessLogs" >}}
+
+[Watch on YouTube](https://www.youtube.com/watch?v=dDd-bSzlD1E)
 
 This article provides a comprehensive technical analysis of these vulnerabilities based on:
 - **GainSec's formal white paper** "Examining the Security Posture of an Anti-Crime Ecosystem" (51 findings, 22 assigned CVEs, 8 pending)
