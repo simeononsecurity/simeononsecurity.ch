@@ -1,7 +1,7 @@
 ---
 title: "Secure your data with the 3-2-1 backup rule."
 date: 2023-03-21
-lastmod: 2026-10-11
+lastmod: 2026-12-14
 toc: true
 draft: false
 description: "Learn how to protect your valuable data from cyber attacks, natural disasters, and hardware failures."
@@ -14,6 +14,10 @@ coverCaption: ""
 **The 3-2-1 Backup Rule: Secure Your Data Today**
 
 Are you taking the necessary steps to protect your data? With the increasing threat of cyber attacks, natural disasters, and hardware failures, it's more important than ever to have a solid backup strategy in place. One backup strategy that has gained popularity in recent years is the **3-2-1 backup rule**. In this article, we will explore what the 3-2-1 backup rule is, how it works, and why you should use it to safeguard your valuable data.
+
+{{< youtube id="HuNetlyglz4" enable="true" title="The 3-2-1 Backup Rule and How to Set Up Your Backups #321BackupRule #ExternalHardDrive #CloudStorage" >}}
+
+[Watch on YouTube](https://www.youtube.com/watch?v=HuNetlyglz4)
 
 ______
 
