@@ -1,7 +1,7 @@
 ---
 title: "Flock Cameras: Public Safety Tool or Warrantless Surveillance Machine?"
 date: 2026-08-01
-lastmod: 2026-09-20
+lastmod: 2026-12-20
 toc: true
 draft: false
 description: "An analysis of Flock Safety ALPR cameras, collected data, sharing practices, and the warrant question."
@@ -16,6 +16,10 @@ canonical: "https://simeononsecurity.com/articles/flock-cameras-public-safety-or
 **The debate over Flock Safety cameras divides people in a way almost nothing else does in technology policy. Those who have had a car stolen tend to love them. Those who study constitutional law tend to hate them. Both are reacting to something real.**
 
 This is an independent analysis of what these systems do, what the evidence says about their accuracy and misuse, and why the most important question is not whether cameras photograph public streets. It is whether the government should build a searchable, warrantless database of everyone's movements.
+
+{{< youtube id="ZkX470rmkuE" enable="true" title="Flock Cameras, Public Safety and Searchable Surveillance #FlockSafety #ConvoyAnalysis" >}}
+
+[Watch on YouTube](https://www.youtube.com/watch?v=ZkX470rmkuE)
 
 {{< youtube id="fFuE2-xtq2w" >}}
 
