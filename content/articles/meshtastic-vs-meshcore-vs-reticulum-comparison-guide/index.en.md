@@ -1,7 +1,7 @@
 ---
 title: "Meshtastic vs MeshCore vs Reticulum"
 date: 2026-09-01
-lastmod: 2026-11-25
+lastmod: 2026-12-19
 toc: true
 draft: false
 description: "Compare Meshtastic, MeshCore, and Reticulum by routing, airtime, infrastructure, transport, and off-grid use cases."
@@ -16,6 +16,10 @@ ref: ["/articles/meshcore-vs-meshtastic-comparison-guide", "/articles/field-depl
 ## The Short Answer
 
 **These three projects do not all solve the same problem.** Meshtastic and MeshCore are LoRa mesh networking systems with different routing philosophies. Reticulum is broader. It is a transport-independent networking layer running over LoRa, packet radio, Wi-Fi, Ethernet, serial links, and the internet at the same time.
+
+{{< youtube id="8pytbBd1bsc" enable="true" title="Meshtastic vs MeshCore vs Reticulum for Community Networks #Meshtastic #MeshCore #Reticulum" >}}
+
+[Watch on YouTube](https://www.youtube.com/watch?v=8pytbBd1bsc)
 
 **The right question is not "which is best?"** It is "which architecture fits the network I am trying to build?"
 
