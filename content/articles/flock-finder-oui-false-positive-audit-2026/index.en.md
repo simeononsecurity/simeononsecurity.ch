@@ -1,7 +1,7 @@
 ---
 title: "We Mapped 146,526 ‘Flock Cameras.’ 50,278 Were ClickShare Systems"
 date: 2026-09-21
-lastmod: 2026-10-10
+lastmod: 2026-12-19
 toc: true
 draft: false
 description: "An audit of Flock Finder identifies ClickShare and other false positives, explains the evidence, and documents the resulting changes."
@@ -16,6 +16,10 @@ canonical: "https://simeononsecurity.com/articles/flock-finder-oui-false-positiv
 **We put 146,526 points on a surveillance-camera map. At least 50,278 of them were Barco ClickShare presentation systems. Conference-room hardware accounted for more than one-third of what our headline called “Cameras Mapped.”**
 
 This was our project, our data pipeline, and our mistake. Flock Finder queried WiGLE every day for MAC-address prefixes observed on Flock Safety cameras, published the results at full coordinate precision, and rendered them as equivalent pins. The records carried the word `suspected` in their metadata and the documentation mentioned false positives. The map and headline still communicated certainty.
+
+{{< youtube id="3rk0rmmxFCg" enable="true" title="Flock Finder Audit of 146,526 Camera Map Records #FlockFinder #ClickShare #WiGLE" >}}
+
+[Watch on YouTube](https://www.youtube.com/watch?v=3rk0rmmxFCg)
 
 **Reader outcome:** reproduce the audit, separate observation from attribution, and publish confidence at the same layer as the map marker and headline. A prefix match is evidence for investigation, not proof of a camera.
 
