@@ -1,7 +1,7 @@
 ---
 title: "The AI Infrastructure Boom in 2026: Demand, Debt, Power, and Proof"
 date: 2026-10-10
-lastmod: 2026-10-10
+lastmod: 2026-12-20
 toc: true
 draft: false
 description: "A fact-checked review of AI infrastructure spending, data-center electricity demand, financing structures, and evidence for market-bubble claims."
@@ -13,6 +13,10 @@ coverCaption: ""
 ---
 
 **AI infrastructure is expanding at a pace few technology markets have matched.** The spending is real. The power demand is real. The financing risk is real. The payoff is less certain.
+
+{{< youtube id="2hTJWVpFUVM" enable="true" title="How to Judge the 2026 AI Infrastructure Boom #AIInfrastructure #DataCenters #CorporateAIInvestment" >}}
+
+[Watch the SimeonOnSecurity explainer on YouTube](https://www.youtube.com/watch?v=2hTJWVpFUVM)
 
 The useful question is not whether artificial intelligence exists. The useful question is whether future revenue and productivity gains will justify the hardware, data centers, electricity contracts, leases, and debt supporting the buildout.
 
