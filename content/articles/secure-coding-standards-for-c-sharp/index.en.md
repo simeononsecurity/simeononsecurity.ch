@@ -1,7 +1,7 @@
 ---
 title: "Secure Coding Standards for C# Developers"
 date: 2023-02-28
-lastmod: 2026-10-11
+lastmod: 2026-12-19
 toc: true
 draft: false
 description: "Learn best practices for secure coding in C# to minimize the risk of security breaches and protect sensitive data."
@@ -12,6 +12,10 @@ coverCaption: ""
 ---
 
 Secure coding is essential to ensure that the code is secure, reliable, and free from vulnerabilities. C Sharp is a popular programming language that requires developers to follow secure coding standards to prevent security risks. By following best practices such as input validation, avoiding unsafe functions, using cryptography libraries, and keeping libraries and frameworks updated, developers can ensure that their code is secure and free from vulnerabilities.
+
+{{< youtube id="BJoRmizdeno" enable="true" title="Secure Coding Standards for C# Developers #CSharp #SecureCodingStandards #InputValidation" >}}
+
+[Watch on YouTube](https://www.youtube.com/watch?v=BJoRmizdeno)
 
 _____
 
