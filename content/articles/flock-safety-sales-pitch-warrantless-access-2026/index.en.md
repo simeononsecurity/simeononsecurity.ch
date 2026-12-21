@@ -1,7 +1,7 @@
 ---
 title: "Flock Safety's Sales Pitch: Warrantless Access to Every Movement"
 date: 2026-09-11
-lastmod: 2026-10-10
+lastmod: 2026-12-20
 toc: true
 draft: false
 description: "Examine Flock Safety's sales messaging, movement-data access, and the constitutional questions raised by warrantless searches."
@@ -13,6 +13,10 @@ coverCaption: ""
 ---
 
 **Flock Safety does not sell cameras.** The company sells a searchable record of where vehicles and people go, delivered to law enforcement as a subscription with no warrant and no delay. Watch the sales pitch instead of the hardware, because the pitch is the constitutional problem.
+
+{{< youtube id="0kHjpgwVhQ0" enable="true" title="Flock Safety’s Warrantless Access Pitch #FlockSafety #WarrantlessAccess #FourthAmendment" >}}
+
+[Watch on YouTube](https://www.youtube.com/watch?v=0kHjpgwVhQ0)
 
 *The video below traces the argument end to end. It names the product, quotes the Fourth Amendment, walks the relevant court cases, and shows the two contradictory pitches Flock makes to different audiences.*
 
