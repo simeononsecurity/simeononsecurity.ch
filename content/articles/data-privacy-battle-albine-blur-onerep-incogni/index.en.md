@@ -1,7 +1,7 @@
 ---
 title: "Data Privacy Battle: Albine DeleteMe vs OneRep vs Incogni"
 date: 2023-08-20
-lastmod: 2026-12-22
+lastmod: 2026-12-23
 toc: true
 draft: false
 description: "Discover the best data removal services! Compare Albine DeleteMe, OneRep, and Incogni for ultimate privacy protection."
@@ -489,7 +489,7 @@ Use a repeatable record whether you pay a service or work by hand:
 5. Recheck the same URL after the broker's stated response period. Check related and relative profiles too.
 6. Repeat the review every 45 to 90 days. A new public record, address, phone number, or broker feed may recreate a listing.
 
-The FTC says people-search opt-outs stop sale of existing information, yet they do not erase public records and listings may return after records change. California residents have a separate option through the [Delete Request and Opt-Out Platform](https://cppa.ca.gov/data_brokers/). California's agency says registered brokers must access the platform at least once every 45 days from August 1, 2026, subject to exceptions. The platform does not replace checks for news, public records, relatives, or sites outside its scope.
+The FTC says people-search opt-outs stop sale of existing information, yet they do not erase public records and listings may return after records change. California residents have a free deletion request option through the [Delete Request and Opt-Out Platform (DROP)](https://privacy.ca.gov/DROP/). Registered brokers have been required to access the platform at least once every 45 days since August 1, 2026, subject to exceptions. [Effective January 1, 2027](https://cppa.ca.gov/regulations/pdf/data_broker_reg_delete_act_statute_eff_20270101.pdf), brokers generally must access the platform at least once every 30 days and process requests within 30 days of receipt, subject to statutory exceptions. The platform does not replace checks for news, public records, relatives, or sites outside its scope.
 
 For step 3, [f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) is a free, open-source Python tool for drafting requests locally using public broker registries. The tool also supports sending through your mailbox. The maintainer sells a separate service called Agent Garrett.
 
@@ -530,7 +530,7 @@ Compare data removal services by evidence, not by the number of brands shown on 
 
 Keep a private record of the first scan, each removal request, the confirmation date, and the next review date. Search for name, phone number, email address, and old address variations after the provider reports completion. A listing may return through a new data feed or a public record.
 
-The [FTC guidance on people-search sites](https://consumer.ftc.gov/articles/what-know-about-people-search-sites-sell-your-information) explains why an opt-out does not erase public records. California residents should also review the [California Privacy Protection Agency data broker program](https://cppa.ca.gov/data_brokers/). Coverage and legal rights differ by location, so a service claim needs a region and a date.
+The [FTC guidance on people-search sites](https://consumer.ftc.gov/articles/what-know-about-people-search-sites-sell-your-information) explains why an opt-out does not erase public records. California residents should also review the [California Privacy Protection Agency DROP program for residents](https://privacy.ca.gov/DROP/). Coverage and legal rights differ by location, so a service claim needs a region and a date.
 
 ## Conclusion - Making Informed Choices for Data Privacy
 
