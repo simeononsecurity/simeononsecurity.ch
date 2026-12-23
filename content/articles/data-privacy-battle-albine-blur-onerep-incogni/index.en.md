@@ -1,7 +1,7 @@
 ---
 title: "Data Privacy Battle: Albine DeleteMe vs OneRep vs Incogni"
 date: 2023-08-20
-lastmod: 2026-10-10
+lastmod: 2026-12-22
 toc: true
 draft: false
 description: "Discover the best data removal services! Compare Albine DeleteMe, OneRep, and Incogni for ultimate privacy protection."
@@ -490,6 +490,12 @@ Use a repeatable record whether you pay a service or work by hand:
 6. Repeat the review every 45 to 90 days. A new public record, address, phone number, or broker feed may recreate a listing.
 
 The FTC says people-search opt-outs stop sale of existing information, yet they do not erase public records and listings may return after records change. California residents have a separate option through the [Delete Request and Opt-Out Platform](https://cppa.ca.gov/data_brokers/). California's agency says registered brokers must access the platform at least once every 45 days from August 1, 2026, subject to exceptions. The platform does not replace checks for news, public records, relatives, or sites outside its scope.
+
+For step 3, [f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) is a free, open-source Python tool for drafting requests locally using public broker registries. The tool also supports sending through your mailbox. The maintainer sells a separate service called Agent Garrett.
+
+A registry entry alone does not show whether a broker holds your data. Bulk requests risk sharing your name, email address and optional location details with brokers who never had them. Start with a listing you found in step 1. Check the recipient and review the draft without granting the tool mailbox access.
+
+The tool does not search for listings or verify deletion. You still need to complete any forms and identity checks, then recheck the listing.
 
 ### Immediate Actions
 
