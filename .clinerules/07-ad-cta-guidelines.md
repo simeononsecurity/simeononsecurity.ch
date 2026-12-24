@@ -130,6 +130,11 @@ When adding a new brand to `tools/generate_ad_images.py`:
 
 ## Preloading Ad Images
 
+The production layout overrides the theme's ad prefetch partial. Keep
+`layouts/partials/preload-images.html` free of global ad image hints. Check the
+rendered page for the selected ad asset and its intended loading attributes.
+Apply the matching-derivative checks below only where the theme prefetch runs.
+
 `themes/soshellofriend/layouts/partials/preload-images.html` emits
 `<link rel="prefetch">` tags for every ad brand's image variants so the browser
 starts fetching them before the ad partial itself renders further down the page.
@@ -159,3 +164,32 @@ directories; Signal and Steel has a square/mpu partial and a separate
 728x90-only banner partial), give each partial its own preload block. Do not
 assume one block covers a whole brand family just because the CTA styling is
 shared.
+
+## Referral Ads with Official Brand Assets
+
+Lead with the product benefit relevant to the page. Give each service one CTA.
+Keep the visitor's referral reward and eligibility in supporting text. Use the
+sponsored link attributes and the site's disclosure mechanism without placing
+commission subtext in the artwork. Omit a coupon badge when the link carries the
+referral. Use a logo only when the referral terms permit the specific asset.
+
+Keep referral copy and the destination in the brand's lazy, eager, and floating
+partials under `layouts/partials/ads/`. Store the final WebP creatives in
+`assets/img/ads/<brand>/` at 300×250, 468×60, 728×90, and 255×212. Serve the
+in-page sizes in a responsive `<picture>` and include the benefit, offer, and CTA
+in the image alt text. The 255×212 floating slot appears from 900px.
+The selectors in `layouts/partials/ads/random-*.html` share the keyword matcher.
+A named brand or service in the title takes priority over incidental body
+keywords. DigitalOcean prioritizes cloud and VPS topics in titles over body
+keywords. Broader body matches preserve existing product targeting. SoFi uses
+banking or financial-security title keywords. DigitalOcean agent hosting uses
+OpenClaw, Hermes Agent, and headless or persistent AI agent titles. Venice uses
+private AI chat and uncensored model topics. General English rotation includes
+DigitalOcean VPS, NextDNS, the Proton bundle, and Venice alongside existing ads.
+
+Check Proton plan links by selecting each service on the live referral page and
+opening the resulting URL in a fresh session. The `pr.tn` shortener drops plan
+parameters. Preserve the referral ID in the canonical service URL. Register both
+forms in the link hook, affiliate disclosure, and button, centerbutton, and
+figure shortcodes. Check each referral campaign in the three rendered placements
+and show size previews before committing.

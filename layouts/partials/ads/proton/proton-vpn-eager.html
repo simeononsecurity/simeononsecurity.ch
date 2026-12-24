@@ -1,0 +1,14 @@
+{{ $art728 := resources.Get "img/ads/proton/proton-vpn-728x90.webp" }}
+{{ $art468 := resources.Get "img/ads/proton/proton-vpn-468x60.webp" }}
+{{ $art300 := resources.Get "img/ads/proton/proton-vpn-300x250.webp" }}
+<div class="referral-placement">
+  <a id="proton-vpn-ad-eager" class="referral-placement__ad" href="https://account.proton.me/refer-a-friend?referrer=KWMTP539&amp;plan=vpn2024"
+     target="_blank" rel="noopener nofollow sponsored" title="Proton VPN referral offer">
+    <picture>
+      <source media="(min-width: 728px)" srcset="{{ $art728.RelPermalink }}" width="728" height="90">
+      <source media="(min-width: 468px)" srcset="{{ $art468.RelPermalink }}" width="468" height="60">
+      <img src="{{ $art300.RelPermalink }}" width="300" height="250"
+           alt="Proton VPN. Protect your traffic. Encrypt your connection on Wi-Fi. US$20 credit for new paid users. See VPN Plus." loading="eager" fetchpriority="high">
+    </picture>
+  </a>
+</div>

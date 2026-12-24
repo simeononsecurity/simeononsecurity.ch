@@ -12,6 +12,7 @@
 {{ $randomAd := "" }}
 
 {{ if $isEnglish }}
+{{ $ads = $ads | append "proton/proton-unlimited-eager-floating.html" "nextdns/nextdns-eager-floating.html" "digitalocean/digitalocean-eager-floating.html" "venice/venice-eager-floating.html" }}
 {{/* Keyword-based ad targeting: a page about a specific STS Collective
      product gets that product's ad directly instead of a random pick from
      the pool below. Everything else falls through to the random shuffle.
@@ -78,6 +79,9 @@
       {{ break }}
     {{ end }}
   {{ end }}
+{{ end }}
+{{ with partial "ads/match-referral-ad.html" (dict "page" . "haystack" $haystack "allowTopics" (not $matchedAd)) }}
+  {{ $matchedAd = printf "%s-eager-floating.html" . }}
 {{ end }}
 {{ if not $matchedAd }}
   {{ range $kw := $passiveIncomeKeywords }}

@@ -1,0 +1,48 @@
+{{ $match := "" }}
+{{ $title := lower .page.Title }}
+{{ $ads := slice
+  (dict "path" "digitalocean/digitalocean-agents" "brand" `\b(digital[ -]?ocean.*(openclaw|hermes|agent droplets?)|(openclaw|hermes|agent droplets?).*digital[ -]?ocean|agent droplets?)\b` "topic" `\b(openclaw|hermes agent|((always-on|headless|persistent|self-hosted) ai agents?))\b` "titlePriority" true "bodyBrand" false "bodyTopic" false)
+  (dict "path" "digitalocean/digitalocean" "brand" `\bdigital[ -]?ocean\b` "topic" `\b(virtual private servers?|linux (vps|server hosting)|cloud (hosting|vms?)|compute droplets?|private web hosting)\b` "titlePriority" true "bodyBrand" true "bodyTopic" true)
+  (dict "path" "nextdns/nextdns" "brand" `\bnext[ -]?dns\b` "topic" `\b(dns (filtering|blocking|firewall)|dns-based (ad block(ing|er)|filtering)|encrypted dns|protective dns)\b` "bodyBrand" true "bodyTopic" true)
+  (dict "path" "proton/proton-drive" "brand" `\bproton[ -]?drive\b` "topic" `\b(encrypted (cloud storage|file sharing|file storage)|private (cloud storage|file sharing)|secure (file sharing|cloud storage))\b` "bodyBrand" true "bodyTopic" true)
+  (dict "path" "proton/proton-mail" "brand" `\bproton[ -]?mail\b` "topic" `\b((encrypted|private|secure|privacy-focused) e-?mail|e-?mail (encryption|privacy))\b` "bodyBrand" true "bodyTopic" true)
+  (dict "path" "proton/proton-pass" "brand" `\bproton[ -]?pass\b` "topic" `\b(password (managers?|vaults?)|password management|hide-my-email|e-?mail aliases)\b` "bodyBrand" true "bodyTopic" true)
+  (dict "path" "proton/proton-unlimited" "brand" `\bproton[ -]?(unlimited|bundle|suite)\b` "topic" `\b(privacy (suite|bundle|toolkits?)|privacy and security (suite|bundle))\b` "bodyBrand" true "bodyTopic" true)
+  (dict "path" "proton/proton-vpn" "brand" `\bproton[ -]?vpn\b` "topic" `\b(vpns?|virtual private network|public wi-fi security|wireguard)\b` "bodyBrand" true "bodyTopic" false)
+  (dict "path" "sofi/sofi" "brand" `\bsofi( bank| checking| savings)?\b` "topic" `\b(online banking (security|safety|alerts)|secure online banking|bank (account security|fraud alerts|account alerts)|transaction alerts|checking and savings|personal finance|financial account security)\b` "bodyBrand" false "bodyTopic" false)
+  (dict "path" "venice/venice" "brand" `\b(venice ai|venice\.ai)\b` "topic" `\b(private ai (chat|assistants?|models?)|uncensored (local )?(ai|llms?|models?)|unrestricted ai|ai chat privacy)\b` "bodyBrand" true "bodyTopic" false)
+}}
+{{ if eq (lower .page.Site.Language.Lang) "en" }}
+  {{/* Prefer a named service in the title over incidental body keywords. */}}
+  {{ range $ads }}
+    {{ if findRE .brand $title 1 }}
+      {{ $match = .path }}
+      {{ break }}
+    {{ end }}
+  {{ end }}
+  {{ if not $match }}
+    {{ range $ads }}
+      {{ if and (or $.allowTopics .titlePriority) (findRE .topic $title 1) }}
+        {{ $match = .path }}
+        {{ break }}
+      {{ end }}
+    {{ end }}
+  {{ end }}
+  {{ if and (not $match) .allowTopics }}
+    {{ range $ads }}
+      {{ if and .bodyBrand (findRE .brand $.haystack 1) }}
+        {{ $match = .path }}
+        {{ break }}
+      {{ end }}
+    {{ end }}
+    {{ if not $match }}
+      {{ range $ads }}
+        {{ if and .bodyTopic (findRE .topic $.haystack 1) }}
+          {{ $match = .path }}
+          {{ break }}
+        {{ end }}
+      {{ end }}
+    {{ end }}
+  {{ end }}
+{{ end }}
+{{ return $match }}

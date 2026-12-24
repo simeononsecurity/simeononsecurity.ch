@@ -2,6 +2,9 @@
      are intentionally excluded from this random pool. They are only shown
      via the keyword match below, never picked at random. */}}
 {{ $ads := slice "signalandsteel/signalandsteel-lazy.html" "signalandsteel/signalandsteel-banner-lazy.html" "stscollective/stscollective-lazy.html" "stscollective/rayhunter-lazy.html" "stscollective/flockyou-lazy.html" "stscollective/eyespy-lazy.html" "stscollective/stscollective-lazy.html" "stscollective/rayhunter-lazy.html" "stscollective/flockyou-lazy.html" "stscollective/eyespy-lazy.html"}}
+{{ if eq (lower .Site.Language.Lang) "en" }}
+  {{ $ads = $ads | append "proton/proton-unlimited-lazy.html" "nextdns/nextdns-lazy.html" "digitalocean/digitalocean-lazy.html" "venice/venice-lazy.html" }}
+{{ end }}
 
 {{/* Keyword-based ad targeting: a page about a specific STS Collective
      product gets that product's ad directly instead of a random pick from
@@ -56,6 +59,9 @@
       {{ break }}
     {{ end }}
   {{ end }}
+{{ end }}
+{{ with partial "ads/match-referral-ad.html" (dict "page" . "haystack" $haystack "allowTopics" (not $matchedAd)) }}
+  {{ $matchedAd = printf "%s-lazy.html" . }}
 {{ end }}
 {{ if not $matchedAd }}
   {{ range $kw := $passiveIncomeKeywords }}

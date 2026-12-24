@@ -835,3 +835,43 @@ nav.sharebuttons li > a:hover .will-change {
   padding: 20px;
   border-radius: 10px;
 }
+
+/* Sponsored referral placements */
+.referral-placement {
+  width: 100%;
+  margin: 10px auto;
+}
+.referral-placement__ad {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  margin: 0 auto;
+  overflow: hidden;
+  border-radius: 12px;
+}
+.referral-placement__ad img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  margin: 0;
+}
+.referral-placement__ad:hover,
+.referral-placement__ad:focus-visible {
+  outline: 2px solid #6d4aff;
+  outline-offset: 3px;
+}
+.referral-placement--floating {
+  display: none;
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  z-index: 9999;
+  width: 255px;
+  margin: 0;
+}
+@media (min-width: 900px) {
+  .referral-placement--floating {
+    display: block;
+  }
+}

@@ -1,0 +1,14 @@
+{{ $art728 := resources.Get "img/ads/venice/venice-728x90.webp" }}
+{{ $art468 := resources.Get "img/ads/venice/venice-468x60.webp" }}
+{{ $art300 := resources.Get "img/ads/venice/venice-300x250.webp" }}
+<div class="referral-placement">
+  <a id="venice-ad-lazy" class="referral-placement__ad" href="https://venice.ai/chat?ref=7_0hkN"
+     target="_blank" rel="noopener nofollow sponsored" title="Venice AI referral offer">
+    <picture>
+      <source media="(min-width: 728px)" srcset="{{ $art728.RelPermalink }}" width="728" height="90">
+      <source media="(min-width: 468px)" srcset="{{ $art468.RelPermalink }}" width="468" height="60">
+      <img src="{{ $art300.RelPermalink }}" width="300" height="250"
+           alt="Venice AI. Chat with more freedom. Private chat and uncensored models. $10 API credit with Pro upgrade. Try Venice." loading="lazy" fetchpriority="low">
+    </picture>
+  </a>
+</div>
