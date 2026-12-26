@@ -1,0 +1,111 @@
+
+
+
+
+
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Выявление Фишинговых Писем on simeononsecurity</title>
+    
+    
+    <image>
+      <url>https://ru.simeononsecurity.com/img/banner.webp</url>
+      <title>Выявление Фишинговых Писем on simeononsecurity</title>
+      <link>https://ru.simeononsecurity.com/tags/%D0%B2%D1%8B%D1%8F%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D1%84%D0%B8%D1%88%D0%B8%D0%BD%D0%B3%D0%BE%D0%B2%D1%8B%D1%85-%D0%BF%D0%B8%D1%81%D0%B5%D0%BC/</link>
+    </image>
+    
+    
+    <link>https://ru.simeononsecurity.com/tags/%D0%B2%D1%8B%D1%8F%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D1%84%D0%B8%D1%88%D0%B8%D0%BD%D0%B3%D0%BE%D0%B2%D1%8B%D1%85-%D0%BF%D0%B8%D1%81%D0%B5%D0%BC/</link>
+
+    <description>Recent content in Выявление Фишинговых Писем on simeononsecurity</description>
+    <generator>1337 H4X0R RSS GENERATOR</generator>
+    
+    <language>ru</language>
+    
+    
+
+    
+
+    
+
+    
+    <lastBuildDate>Tue, 15 Aug 2023 00:00:00 +0000</lastBuildDate>
+    
+
+    
+        <atom:link href="https://ru.simeononsecurity.com/tags/%D0%B2%D1%8B%D1%8F%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D1%84%D0%B8%D1%88%D0%B8%D0%BD%D0%B3%D0%BE%D0%B2%D1%8B%D1%85-%D0%BF%D0%B8%D1%81%D0%B5%D0%BC/index.xml" rel="self" type="application/rss+xml" />
+    
+
+    
+      
+      
+      
+        
+        
+      
+      
+      
+      <item>
+        <title>Чек-лист осведомленности о фишинге</title>
+        
+          <link>https://ru.simeononsecurity.com/checklists/phishing-awareness-checklist/</link>
+        
+        <pubDate>Tue, 15 Aug 2023 00:00:00 +0000</pubDate>
+        
+          
+            
+          
+        
+        <category>
+          
+            
+              "Осведомленность о фишинге"
+            
+              , "Обучение кибербезопасности"
+            
+              , "Безопасность электронной почты"
+            
+              , "Предотвращение социальной инженерии"
+            
+              , "Киберугрозы"
+            
+              , "Обучение сотрудников"
+            
+              , "Лучшие практики кибербезопасности"
+            
+              , "Безопасность в сети"
+            
+              , "Информационная безопасность"
+            
+              , "Киберзащита"
+            
+          
+        </category>
+        <guid>https://ru.simeononsecurity.com/checklists/phishing-awareness-checklist/</guid>
+        <comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments>
+        <description>
+        
+          Узнайте, как выявлять, сообщать о фишинговых атаках и предотвращать их, чтобы защитить конфиденциальную информацию организации и усилить кибербезопасность.
+          
+        
+        </description>
+          
+          
+            
+              
+            
+          
+          
+            
+            
+              
+              
+              
+              <enclosure url="https://ru.simeononsecurity.com/img/cover/phishing-awareness-shield-lock.webp" length="84382" type="image/webp" />
+            
+          
+        </item>
+      
+  </channel>
+</rss>

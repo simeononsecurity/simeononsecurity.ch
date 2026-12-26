@@ -1,0 +1,99 @@
+
+
+
+
+
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Api Ps Ollama on simeononsecurity</title>
+    
+    
+    <image>
+      <url>https://ru.simeononsecurity.com/img/banner.webp</url>
+      <title>Api Ps Ollama on simeononsecurity</title>
+      <link>https://ru.simeononsecurity.com/tags/api-ps-ollama/</link>
+    </image>
+    
+    
+    <link>https://ru.simeononsecurity.com/tags/api-ps-ollama/</link>
+
+    <description>Recent content in Api Ps Ollama on simeononsecurity</description>
+    <generator>1337 H4X0R RSS GENERATOR</generator>
+    
+    <language>ru</language>
+    
+    
+
+    
+
+    
+
+    
+    <lastBuildDate>Wed, 21 Oct 2026 00:00:00 +0000</lastBuildDate>
+    
+
+    
+        <atom:link href="https://ru.simeononsecurity.com/tags/api-ps-ollama/index.xml" rel="self" type="application/rss+xml" />
+    
+
+    
+      
+      
+      
+        
+        
+      
+      
+      
+      <item>
+        <title>Урок 2: Ollama против vLLM против llama.cpp против Strata: выбор локального бэкенда инференса в 2026 году</title>
+        
+          <link>https://ru.simeononsecurity.com/hermes-local-ai-broker-course/02-choose-a-backend/</link>
+        
+        <pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate>
+        
+          
+            
+          
+        
+        <category>
+          
+            
+              "Локальный ИИ"
+            
+              , "Самостоятельно размещённый ИИ"
+            
+              , "Инструменты разработчика"
+            
+              , "Инфраструктура ИИ"
+            
+          
+        </category>
+        <guid>https://ru.simeononsecurity.com/hermes-local-ai-broker-course/02-choose-a-backend/</guid>
+        <comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments>
+        <description>
+        
+          Сравните Ollama, vLLM, llama.cpp и Strata как бэкенды инференса за брокером, совместимым с OpenAI. Жизненный цикл загрузки, проверки состояния, несколько GPU и таблица решений на 2026 год.
+          
+        
+        </description>
+          
+          
+            
+              
+            
+          
+          
+            
+            
+              
+              
+              
+              <enclosure url="https://ru.simeononsecurity.com/img/cover/ollama-vllm-llamacpp-strata-backend-comparison-2026.webp" length="158770" type="image/webp" />
+            
+          
+        </item>
+      
+  </channel>
+</rss>

@@ -1,0 +1,97 @@
+
+
+
+
+
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Kepler on simeononsecurity</title>
+    
+    
+    <image>
+      <url>https://ru.simeononsecurity.com/img/banner.webp</url>
+      <title>Kepler on simeononsecurity</title>
+      <link>https://ru.simeononsecurity.com/tags/kepler/</link>
+    </image>
+    
+    
+    <link>https://ru.simeononsecurity.com/tags/kepler/</link>
+
+    <description>Recent content in Kepler on simeononsecurity</description>
+    <generator>1337 H4X0R RSS GENERATOR</generator>
+    
+    <language>ru</language>
+    
+    
+
+    
+
+    
+
+    
+    <lastBuildDate>Sat, 28 Nov 2026 00:00:00 +0000</lastBuildDate>
+    
+
+    
+        <atom:link href="https://ru.simeononsecurity.com/tags/kepler/index.xml" rel="self" type="application/rss+xml" />
+    
+
+    
+      
+      
+      
+        
+        
+      
+      
+      
+      <item>
+        <title>Даёт ли доказательство обучения NEB научно полезные результаты?</title>
+        
+          <link>https://ru.simeononsecurity.com/articles/neb-blockchain-proof-of-training/</link>
+        
+        <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+        
+          
+            
+          
+        
+        <category>
+          
+            
+              "Блокчейн"
+            
+              , "Машинное обучение"
+            
+              , "Астрономия"
+            
+          
+        </category>
+        <guid>https://ru.simeononsecurity.com/articles/neb-blockchain-proof-of-training/</guid>
+        <comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments>
+        <description>
+        
+          Оценка блокчейна NEB по результатам моделей Kepler и TESS, неудачному контрольному тесту на слабых звёздах и критериям долгосрочного научного применения.
+          
+        
+        </description>
+          
+          
+            
+              
+            
+          
+          
+            
+            
+              
+              
+              
+              <enclosure url="https://ru.simeononsecurity.com/img/cover/neb-tess-eclipse-control.webp" length="63354" type="image/webp" />
+            
+          
+        </item>
+      
+  </channel>
+</rss>

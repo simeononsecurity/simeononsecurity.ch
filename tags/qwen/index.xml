@@ -1,0 +1,95 @@
+
+
+
+
+
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Qwen on simeononsecurity</title>
+    
+    
+    <image>
+      <url>https://ru.simeononsecurity.com/img/banner.webp</url>
+      <title>Qwen on simeononsecurity</title>
+      <link>https://ru.simeononsecurity.com/tags/qwen/</link>
+    </image>
+    
+    
+    <link>https://ru.simeononsecurity.com/tags/qwen/</link>
+
+    <description>Recent content in Qwen on simeononsecurity</description>
+    <generator>1337 H4X0R RSS GENERATOR</generator>
+    
+    <language>ru</language>
+    
+    
+
+    
+
+    
+
+    
+    <lastBuildDate>Sun, 29 Nov 2026 00:00:00 +0000</lastBuildDate>
+    
+
+    
+        <atom:link href="https://ru.simeononsecurity.com/tags/qwen/index.xml" rel="self" type="application/rss+xml" />
+    
+
+    
+      
+      
+      
+        
+        
+      
+      
+      
+      <item>
+        <title>Тесты NVIDIA RTX PRO Blackwell для локального ИИ: от 16 до 96 ГБ</title>
+        
+          <link>https://ru.simeononsecurity.com/articles/rtx-pro-blackwell-local-ai-benchmarks/</link>
+        
+        <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+        
+          
+            
+          
+        
+        <category>
+          
+            
+              "Оборудование для ИИ"
+            
+              , "Локальный ИИ"
+            
+          
+        </category>
+        <guid>https://ru.simeononsecurity.com/articles/rtx-pro-blackwell-local-ai-benchmarks/</guid>
+        <comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments>
+        <description>
+        
+          Сравниваем пять видеокарт RTX PRO Blackwell в локальном чате, генерации видео и одновременной работе агентов для программирования. Разбираемся, в каких задачах 24, 32, 48 и 96 ГБ видеопамяти меняют результат.
+          
+        
+        </description>
+          
+          
+            
+              
+            
+          
+          
+            
+            
+              
+              
+              
+              <enclosure url="https://ru.simeononsecurity.com/img/cover/rtx-pro-blackwell-local-ai-benchmarks.webp" length="80044" type="image/webp" />
+            
+          
+        </item>
+      
+  </channel>
+</rss>

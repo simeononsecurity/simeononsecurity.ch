@@ -1,0 +1,95 @@
+
+
+
+
+
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Доходность RTX 3070 on simeononsecurity</title>
+    
+    
+    <image>
+      <url>https://ru.simeononsecurity.com/img/banner.webp</url>
+      <title>Доходность RTX 3070 on simeononsecurity</title>
+      <link>https://ru.simeononsecurity.com/tags/%D0%B4%D0%BE%D1%85%D0%BE%D0%B4%D0%BD%D0%BE%D1%81%D1%82%D1%8C-rtx-3070/</link>
+    </image>
+    
+    
+    <link>https://ru.simeononsecurity.com/tags/%D0%B4%D0%BE%D1%85%D0%BE%D0%B4%D0%BD%D0%BE%D1%81%D1%82%D1%8C-rtx-3070/</link>
+
+    <description>Recent content in Доходность RTX 3070 on simeononsecurity</description>
+    <generator>1337 H4X0R RSS GENERATOR</generator>
+    
+    <language>ru</language>
+    
+    
+
+    
+
+    
+
+    
+    <lastBuildDate>Sat, 28 Nov 2026 00:00:00 +0000</lastBuildDate>
+    
+
+    
+        <atom:link href="https://ru.simeononsecurity.com/tags/%D0%B4%D0%BE%D1%85%D0%BE%D0%B4%D0%BD%D0%BE%D1%81%D1%82%D1%8C-rtx-3070/index.xml" rel="self" type="application/rss+xml" />
+    
+
+    
+      
+      
+      
+        
+        
+      
+      
+      
+      <item>
+        <title>Сравнение доходности майнинга NEB и Pearl на трёх RTX 3070</title>
+        
+          <link>https://ru.simeononsecurity.com/articles/neb-vs-pearl-rtx-3070-mining-profitability/</link>
+        
+        <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+        
+          
+            
+          
+        
+        <category>
+          
+            
+              "Майнинг на видеокартах"
+            
+              , "Криптовалюты"
+            
+          
+        </category>
+        <guid>https://ru.simeononsecurity.com/articles/neb-vs-pearl-rtx-3070-mining-profitability/</guid>
+        <comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments>
+        <description>
+        
+          Сравните начисления пула NEB с расчётным доходом от Pearl на тех же картах при тарифе $0.115 за кВт·ч. Узнайте, при какой цене NEB окупается электроэнергия и что предложение Pearl о переходе на FP8 означает для RTX серий 30 и 40.
+          
+        
+        </description>
+          
+          
+            
+              
+            
+          
+          
+            
+            
+              
+              
+              
+              <enclosure url="https://ru.simeononsecurity.com/img/cover/neb-pearl-3070-daily-margin.webp" length="94516" type="image/webp" />
+            
+          
+        </item>
+      
+  </channel>
+</rss>

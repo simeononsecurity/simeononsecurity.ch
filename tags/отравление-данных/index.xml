@@ -1,0 +1,111 @@
+
+
+
+
+
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Отравление Данных on simeononsecurity</title>
+    
+    
+    <image>
+      <url>https://ru.simeononsecurity.com/img/banner.webp</url>
+      <title>Отравление Данных on simeononsecurity</title>
+      <link>https://ru.simeononsecurity.com/tags/%D0%BE%D1%82%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85/</link>
+    </image>
+    
+    
+    <link>https://ru.simeononsecurity.com/tags/%D0%BE%D1%82%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85/</link>
+
+    <description>Recent content in Отравление Данных on simeononsecurity</description>
+    <generator>1337 H4X0R RSS GENERATOR</generator>
+    
+    <language>ru</language>
+    
+    
+
+    
+
+    
+
+    
+    <lastBuildDate>Wed, 01 Jan 2025 00:00:00 +0000</lastBuildDate>
+    
+
+    
+        <atom:link href="https://ru.simeononsecurity.com/tags/%D0%BE%D1%82%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85/index.xml" rel="self" type="application/rss+xml" />
+    
+
+    
+      
+      
+      
+        
+        
+      
+      
+      
+      <item>
+        <title>CompTIA SecAI&#43; (CY0-001): защита систем ИИ</title>
+        
+          <link>https://ru.simeononsecurity.com/secai-plus/securing-ai-systems/</link>
+        
+        <pubDate>Wed, 01 Jan 2025 00:00:00 +0000</pubDate>
+        
+          
+            
+          
+        
+        <category>
+          
+            
+              "Курс CompTIA SecAI&#43;"
+            
+              , "Защита систем ИИ"
+            
+              , "Состязательное машинное обучение"
+            
+              , "Безопасность LLM"
+            
+              , "Угрозы ИИ"
+            
+              , "MITRE ATLAS"
+            
+              , "OWASP"
+            
+              , "Безопасность ИИ"
+            
+              , "CY0-001"
+            
+              , "Кибербезопасность"
+            
+          
+        </category>
+        <guid>https://ru.simeononsecurity.com/secai-plus/securing-ai-systems/</guid>
+        <comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments>
+        <description>
+        
+          Освойте защиту систем ИИ для экзамена CompTIA SecAI+ CY0-001. Изучите модели угроз для ИИ, меры на уровне модели и шлюза, управление доступом, защиту данных, мониторинг и аудит, а также защиту от состязательных атак вроде инъекции промпта и отравления модели.
+          
+        
+        </description>
+          
+          
+            
+              
+            
+          
+          
+            
+            
+              
+              
+              
+              <enclosure url="https://ru.simeononsecurity.com/img/cover/comptia-secai-plus-securing-ai-systems.webp" length="281158" type="image/webp" />
+            
+          
+        </item>
+      
+  </channel>
+</rss>
