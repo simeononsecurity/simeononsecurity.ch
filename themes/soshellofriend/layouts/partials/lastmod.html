@@ -1,4 +1,0 @@
-{{ if and (not .Lastmod.IsZero) (gt .Lastmod.Unix (add .Date.Unix 3600)) }}
-  <span class="post-moddate">({{ .Site.Params.LastModDisplay }}
-    <time datetime="{{ .Lastmod.UTC.Format "2006-01-02T15:04:05Z07:00" }}">{{ .Lastmod.UTC.Format (.Site.Params.DateFormatSingle | default "2006-01-02") }}</time>)</span>
-{{ end }}
