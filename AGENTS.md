@@ -36,6 +36,10 @@ rendering. A text-only correction does not require image generation or a full bu
 Course and writeup skills take precedence over the generic article structure for
 those formats. Use one shared copy of each repository skill and index.
 
+For web accessibility work on content or interaction flows, use
+[sos-accessibility](.agents/skills/sos-accessibility/SKILL.md) and
+[Cline rule 25](.clinerules/25-web-accessibility.md).
+
 Keep temporary renders, logs, caches, and validation reports out of commits. Intended
 source artwork and downloadable course artifacts follow their specific clinerules.
 
@@ -53,6 +57,7 @@ source change and regenerated index together.
 
 | Skill | When to use it |
 |---|---|
+| [sos-accessibility](.agents/skills/sos-accessibility/SKILL.md) | Audit and improve SimeonOnSecurity web accessibility for people using keyboards or assistive technology and for browser agents using the accessibility tree. Use for accessible content, controls, navigation, forms, and task flows. |
 | [sos-ad-creative](.agents/skills/sos-ad-creative/SKILL.md) | Create or revise sponsored ad artwork and Hugo ad partials for SimeonOnSecurity, including brand palettes, variant registration, and matching image preloads. Excludes article covers. |
 | [sos-article-links](.agents/skills/sos-article-links/SKILL.md) | Add, validate or repair links and source citations in SimeonOnSecurity articles. Use for external references, internal cross-links, downloads, translated routes and section anchors. |
 | [sos-build-browser-tool](.agents/skills/sos-build-browser-tool/SKILL.md) | Create or fix browser-side utilities in the SimeonOnSecurity Hugo site, including reactive integrity calculations and meaningful verification of the shipped JavaScript. |
@@ -100,5 +105,6 @@ source change and regenerated index together.
 | [20-noncertification-course-hubs-and-labs.md](.clinerules/20-noncertification-course-hubs-and-labs.md) | Non-Certification Course Hubs and Offline Labs |
 | [21-visual-design.md](.clinerules/21-visual-design.md) | Visual design for SimeonOnSecurity content |
 | [22-seo-metadata-and-structured-markup.md](.clinerules/22-seo-metadata-and-structured-markup.md) | SEO Metadata and Structured Markup |
+| [25-web-accessibility.md](.clinerules/25-web-accessibility.md) | Web accessibility for people and browser agents |
 
 <!-- END GENERATED AGENT INDEX -->
