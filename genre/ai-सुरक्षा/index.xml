@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>AI सुरक्षा on simeononsecurity</title><image><url>https://hi.simeononsecurity.com/img/banner.webp</url><title>AI सुरक्षा on simeononsecurity</title><link>https://hi.simeononsecurity.com/genre/ai-%E0%A4%B8%E0%A5%81%E0%A4%B0%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%BE/</link></image><link>https://hi.simeononsecurity.com/genre/ai-%E0%A4%B8%E0%A5%81%E0%A4%B0%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%BE/</link><description>Recent content in AI सुरक्षा on simeononsecurity</description><generator>1337 H4X0R RSS GENERATOR</generator><language>hi</language><lastBuildDate>Sun, 15 Nov 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://hi.simeononsecurity.com/genre/ai-%E0%A4%B8%E0%A5%81%E0%A4%B0%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%BE/index.xml" rel="self" type="application/rss+xml"/><item><title>बिना सेंसर वाला स्थानीय AI मॉडल कैसे चुनें</title><link>https://hi.simeononsecurity.com/articles/choosing-uncensored-local-llm-models/</link><pubDate>Sun, 15 Nov 2026 00:00:00 +0000</pubDate><category>
+"स्थानीय AI"
+, "स्वयं होस्ट किया गया AI"
+, "AI सुरक्षा"
+, "GPU उपकरण"</category><guid>https://hi.simeononsecurity.com/articles/choosing-uncensored-local-llm-models/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+पूरे उत्तर, बची हुई क्षमताएँ, संदर्भ का उपयोग, क्वांटाइज़ेशन और VRAM की ज़रूरत के आधार पर स्थानीय मॉडल संस्करणों की तुलना करें।</description><enclosure url="https://hi.simeononsecurity.com/img/cover/local-ai-2026-qwen3-8-bonsai-2-27b-models.webp" length="269104" type="image/webp"/></item><item><title>पाठ 1: सुरक्षा और ऑटोमेशन के लिए Hermes Agent: प्रोफ़ाइल, स्किल और बॉट समझाए गए</title><link>https://hi.simeononsecurity.com/hermes-local-ai-broker-course/01-hermes-agent-overview/</link><pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate><category>
+"कृत्रिम बुद्धिमत्ता"
+, "ऑटोमेशन"
+, "स्व-होस्टेड"
+, "AI सुरक्षा"</category><guid>https://hi.simeononsecurity.com/hermes-local-ai-broker-course/01-hermes-agent-overview/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+Hermes Agent और उसके भागों को समझें, यानी प्रोफ़ाइल, स्किल, मेमोरी, बॉट, गेटवे और कानबन बोर्ड, और जानें कि स्थायी मॉडल प्रति-परियोजना CLI कोडिंग एजेंट से कब बेहतर है।</description><enclosure url="https://hi.simeononsecurity.com/img/cover/hermes-agent-overview-security-automation.webp" length="151304" type="image/webp"/></item><item><title>2026 के सर्वश्रेष्ठ AI Agent Harnesses: कार्यप्रवाह के आधार पर चुनें</title><link>https://hi.simeononsecurity.com/articles/best-ai-agent-harnesses/</link><pubDate>Tue, 06 Oct 2026 00:00:00 +0000</pubDate><category>
+"कृत्रिम बुद्धिमत्ता"
+, "सॉफ्टवेयर विकास"
+, "AI सुरक्षा"</category><guid>https://hi.simeononsecurity.com/articles/best-ai-agent-harnesses/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+Deep Agents, Claude Agent SDK, OpenAI Agents SDK, Pydantic AI, Pi और LangGraph की तुलना टूल निष्पादन, मेमोरी, रिकवरी और एकीकरण प्रयास के आधार पर करें।</description><enclosure url="https://hi.simeononsecurity.com/img/cover/ai-agent-execution-components.webp" length="228402" type="image/webp"/></item><item><title>Meta के Context Language Models: एजेंट की बेहतर मेमोरी, भ्रम का अंत नहीं</title><link>https://hi.simeononsecurity.com/articles/context-language-models-agent-memory-hallucinations/</link><pubDate>Tue, 06 Oct 2026 00:00:00 +0000</pubDate><category>
+"कृत्रिम बुद्धिमत्ता"
+, "AI एजेंट"
+, "स्थानीय AI"
+, "AI सुरक्षा"</category><guid>https://hi.simeononsecurity.com/articles/context-language-models-agent-memory-hallucinations/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+जानें कि Context Language Models एजेंट की मेमोरी को कैसे संपादित करते हैं, बेंचमार्क क्या साबित करते हैं, और कैश लागत, मॉडल क्षमता तथा अविश्वसनीय नोट्स विश्वसनीयता को कैसे प्रभावित करते हैं।</description><enclosure url="https://hi.simeononsecurity.com/img/cover/context-language-models-editable-memory.webp" length="81084" type="image/webp"/></item><item><title>CompTIA SecAI+ (CY0-001)</title><link>https://hi.simeononsecurity.com/secai-plus/basic-ai-concepts/</link><pubDate>Wed, 01 Jan 2025 00:00:00 +0000</pubDate><category>
+"CompTIA SecAI+ कोर्स"
+, "AI अवधारणाएं"
+, "मशीन लर्निंग"
+, "डीप लर्निंग"
+, "बड़े भाषा मॉडल"
+, "जनरेटिव AI"
+, "डेटा प्रबंधन"
+, "AI सुरक्षा"
+, "CY0-001"
+, "कृत्रिम बुद्धिमत्ता"</category><guid>https://hi.simeononsecurity.com/secai-plus/basic-ai-concepts/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+CompTIA SecAI+ CY0-001 परीक्षा के लिए बुनियादी AI अवधारणाओं में महारत हासिल करें। मशीन लर्निंग, डीप लर्निंग, ट्रांसफ़ॉर्मर, भाषा मॉडल, प्रॉम्प्ट इंजीनियरिंग, मॉडल अनुकूलन, डेटा सुरक्षा, RAG, और सुरक्षित AI जीवनचक्र सीखें।</description><enclosure url="https://hi.simeononsecurity.com/img/cover/futuristic-data-center-cloud-computing-illustration.webp" length="365468" type="image/webp"/></item><item><title>CompTIA SecAI+ (CY0-001): AI सिस्टम सुरक्षित करना</title><link>https://hi.simeononsecurity.com/secai-plus/securing-ai-systems/</link><pubDate>Wed, 01 Jan 2025 00:00:00 +0000</pubDate><category>
+"CompTIA SecAI+ कोर्स"
+, "AI सिस्टम सुरक्षित करना"
+, "विरोधी मशीन लर्निंग"
+, "LLM सुरक्षा"
+, "AI खतरे"
+, "MITRE ATLAS"
+, "OWASP"
+, "AI सुरक्षा"
+, "CY0-001"
+, "साइबर सुरक्षा"</category><guid>https://hi.simeononsecurity.com/secai-plus/securing-ai-systems/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+CompTIA SecAI+ CY0-001 परीक्षा के लिए AI सिस्टम सुरक्षित करने में महारत हासिल करें। AI खतरा-मॉडलिंग ढांचे, मॉडल और गेटवे नियंत्रण, पहुंच नियंत्रण, डेटा सुरक्षा, मॉनिटरिंग और ऑडिटिंग, और प्रॉम्प्ट इंजेक्शन तथा मॉडल ज़हरीलापन जैसे विरोधी हमलों के विरुद्ध रक्षा सीखें।</description><enclosure url="https://hi.simeononsecurity.com/img/cover/comptia-secai-plus-securing-ai-systems.webp" length="281158" type="image/webp"/></item></channel></rss>
