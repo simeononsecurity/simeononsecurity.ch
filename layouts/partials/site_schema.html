@@ -254,35 +254,7 @@
 ═══════════════════════════════════════════════════════════════════════ */}}
 {{ else if .IsPage }}
 
-{{/* Author */}}
-{{ $author    := or $.Page.Params.author $.Site.Params.Author.name "SimeonOnSecurity" }}
-{{ $authorURL := "/authors/simeononsecurity/" | absURL }}
-{{ with .Params.Author }}
-  {{ $authorURL = printf "/authors/%s/" (lower .) | absURL }}
-{{ end }}
-
-{{/* Resolve an article image from its cover or front-matter images. */}}
-{{ $articleImage := "" }}
-{{ with .Params.cover }}
-  {{ $coverPath := . | strings.TrimPrefix "/" }}
-  {{ $cover := resources.Get $coverPath }}
-  {{ if $.Params.UseRelativeCover }}
-    {{ $cover = resources.GetRemote (printf "%s%s" $.Permalink .) }}
-  {{ end }}
-  {{ if $cover }}
-    {{ $opt    := $cover.Resize "1200x630 webp q80" }}
-    {{ $base   := replace $cover.RelPermalink (printf ".%s" $cover.MediaType.SubType) "" }}
-    {{ $fname  := printf "%s_%dx%d.%s" $base $opt.Width $opt.Height "webp" | urlize }}
-    {{ $articleImage = ($opt | resources.Copy ((urls.Parse $fname).Path)).Permalink }}
-  {{ else if os.FileExists (printf "static/%s" $coverPath) }}
-    {{ $articleImage = . | absURL }}
-  {{ end }}
-{{ end }}
-{{ if not $articleImage }}
-  {{ with .Params.images }}
-    {{ $articleImage = index . 0 | absURL }}
-  {{ end }}
-{{ end }}
+{{ $article := partialCached "schema/article-data.html" . .Permalink }}
 
 {{/* ── Course schema for *-start pages and course/playbook hubs ── */}}
 {{ $isCourseStart := or
@@ -290,6 +262,10 @@
     (and (strings.Contains .RelPermalink "-course") (not .Section))
 }}
 {{ if $isCourseStart }}
+{{ $articleImage := index $.Site.Params.images 0 | absURL }}
+{{ with $article.image }}
+  {{ $articleImage = .contentUrl }}
+{{ end }}
 {{ $educationalLevel := or .Params.educationallevel "Intermediate" }}
 <script type="application/ld+json">
 {
@@ -309,7 +285,7 @@
   },
   "image": {
     "@type": "ImageObject",
-    "url": "{{ or $articleImage (index $.Site.Params.images 0 | absURL) }}"
+    "url": "{{ $articleImage }}"
   }{{ if not .PublishDate.IsZero }},
   "datePublished": "{{ .PublishDate.UTC.Format $dateFormat }}"{{ end }}{{ if not .Lastmod.IsZero }},
   "dateModified": "{{ .Lastmod.UTC.Format $dateFormat }}"{{ end }}
@@ -317,52 +293,6 @@
 </script>
 {{ end }}
 
-{{/* ── Article / BlogPosting schema ── */}}
-{{ $articleType := "Article" }}
-{{ if hasPrefix .RelPermalink "/blog" }}
-  {{ $articleType = "BlogPosting" }}
-{{ end }}
-
-{{ $title := .Title | markdownify | plainify | htmlUnescape }}
-{{ $description := .Description | default .Summary | plainify | htmlUnescape }}
-{{ $canonical := .Params.canonical | default .Permalink }}
-{{ $authorData := dict "@type" "Person" "name" $author "url" $authorURL }}
-{{ if eq $author ($.Site.Params.Author.name | default "SimeonOnSecurity") }}
-  {{ $authorData = merge (dict "sameAs" $.Site.Params.socialProfiles) $authorData }}
-{{ end }}
-{{ $article := dict
-  "@context" "https://schema.org"
-  "@type" $articleType
-  "articleSection" .Section
-  "name" $title
-  "headline" $title
-  "description" $description
-  "inLanguage" $lang
-  "isFamilyFriendly" true
-  "author" $authorData
-  "mainEntityOfPage" (dict "@type" "WebPage" "@id" $canonical)
-  "publisher" (dict
-    "@type" "Organization"
-    "@id" (printf "%s#organization" $baseURL)
-    "name" $orgName
-    "url" $baseURL
-    "sameAs" $.Site.Params.socialProfiles
-    "logo" (dict "@type" "ImageObject" "url" $logoURL "width" $logoW "height" $logoH)
-  )
-  "url" $canonical
-  "genre" (or .Params.genre .Params.tags (slice))
-  "keywords" (.Params.tags | default (slice))
-  "speakable" (dict "@type" "SpeakableSpecification" "xpath" (slice "//title" "//meta[@name='description']/@content" "//body"))
-}}
-{{ if not .PublishDate.IsZero }}
-  {{ $article = merge (dict "datePublished" (.PublishDate.UTC.Format $dateFormat)) $article }}
-{{ end }}
-{{ if not .Lastmod.IsZero }}
-  {{ $article = merge (dict "dateModified" (.Lastmod.UTC.Format $dateFormat)) $article }}
-{{ end }}
-{{ with $articleImage }}
-  {{ $article = merge (dict "image" (dict "@type" "ImageObject" "contentUrl" .)) $article }}
-{{ end }}
 <script type="application/ld+json">{{ $article | jsonify | safeJS }}</script>
 
 {{/* ── BreadcrumbList JSON-LD (complements the microdata in breadcrumbs.html) */}}

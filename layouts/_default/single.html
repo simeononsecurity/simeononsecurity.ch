@@ -3,13 +3,15 @@
   {{ $isntDefault := not (or (eq (trim $.Site.Params.contentTypeName " ") "posts") (eq (trim $.Site.Params.contentTypeName " ") "")) }}
   {{ $contentTypeName := cond $isntDefault (string $.Site.Params.contentTypeName) "posts" }}
   {{ $imgloading := "eager" }}
+  {{ $article := partialCached "schema/article-data.html" . .Permalink }}
   {{ partialCached "breadcrumbs.html" . .Page .Page.Page .Site.Language.Lang .Language.Lang}}
   <br>
   {{ partialCached "ads/random-eager.html" .Page .Page.Page }}
   {{ partialCached "ads/random-eager-floating.html" .Page .Page.Page }}
   <br>
-  <article class="post">
-    <h1 class="post-title">{{ .Title | markdownify }}</h1>
+  <article class="post" itemscope itemtype="https://schema.org/{{ index $article "@type" }}" itemid="{{ index $article "@id" }}">
+    {{ partial "schema/article-properties.html" $article }}
+    <h1 class="post-title" itemprop="headline name">{{ .Title | markdownify }}</h1>
     <div class="post-meta">
       {{ if not .Date.IsZero }}
         <time class="post-date" datetime="{{ .Date.UTC.Format "2006-01-02T15:04:05Z07:00" }}">{{ .Date.UTC.Format ($.Site.Params.DateFormatSingle | default "2006-01-02") }}</time>
@@ -21,38 +23,7 @@
       {{ end }}
 
       {{ $excludePaths := slice "/about" "/authors/" "/jobs/" "/contact" "/terms" "/privacy" "/authors" "/tools" "/practice-tests" "/advertise" "/guest-posts" }}
-      {{ $currentPath := .Permalink }}
-      {{ if not (in $currentPath $excludePaths) }}
-      {{ $authorURL := "" }}
-      {{ if .Params.Author }}
-      {{ with .Params.Author }}
-          {{ $authorURL = printf "/authors/%s" (lower $.Params.Author) | absURL }}
-      {{ else }}
-          {{ $authorURL =  ("/authors/simeononsecurity"| absURL) }}
-      {{ end }}
-    {{ end }}
-        {{ if .Params.Author }}
-          {{ with .Params.Author }}
-            <span class="h-card">
-              <span class="post-author">
-                — {{ $.Site.Params.WrittenBy | default "Written by" }}
-                <a class="p-org u-url" href="{{ $authorURL }}" hreflang="{{ $languageCode }}">
-                  <span class="p-name">{{ . }}</span>
-                </a>
-              </span>
-            </span>
-          {{ end }}
-        {{ else }}
-          <span class="h-card">
-            <span class="post-author">
-              — {{ $.Site.Params.WrittenBy | default "Written by" }}
-              <a class="p-org u-url" href="{{ ("/authors/simeononsecurity"| absURL) }}" hreflang="{{ $languageCode }}">
-                <span class="p-name">SimeonOnSecurity</span>
-              </a>
-            </span>
-          </span>
-        {{ end }}
-      {{ end }}
+      {{ partial "schema/article-byline.html" (dict "page" . "author" $article.author "showByline" (not (in .Permalink $excludePaths))) }}
 
       {{ if $.Site.Params.ShowReadingTime }}
         <span class="post-read-time">— {{ .ReadingTime }} {{ $.Site.Params.MinuteReadingTime | default "min read" }}</span>
@@ -66,7 +37,7 @@
     {{ partialCached "share-buttons.html" . .Page .Page.Page }}
     {{ partial "editbuttons.html" .}}
 
-    <div class="post-content">
+    <div class="post-content" itemprop="articleBody">
       {{ if or .Params.Toc $.Site.Params.Toc }}
         {{ if ne .Params.Toc false }}
         <div style="background: var(--background-secondary); padding: 5px; margin: 0 auto; border-radius: 1%">

@@ -1,0 +1,89 @@
+{{/* Resolve one Article entity for both JSON-LD and HTML Microdata. */}}
+{{ $lang := .Site.Language.Locale | default "en" }}
+{{ $baseURL := .Site.BaseURL }}
+{{ $orgName := .Site.Title }}
+{{ $logoURL := or .Site.Params.organizationLogo .Site.Params.logo | absURL }}
+{{ $logoW := int (or .Site.Params.publisherLogoWidth 460) }}
+{{ $logoH := int (or .Site.Params.publisherLogoHeight 460) }}
+{{ $dateFormat := "2006-01-02T15:04:05Z07:00" }}
+
+{{ $defaultAuthor := .Site.Params.Author.name | default "SimeonOnSecurity" }}
+{{ $author := .Params.Author | default $defaultAuthor }}
+{{ $authorPath := "/authors/simeononsecurity" }}
+{{ if ne $author $defaultAuthor }}
+  {{ $authorPath = printf "/authors/%s" ($author | urlize) }}
+{{ end }}
+{{ $authorData := dict "@type" "Person" "name" $author }}
+{{ with .Site.GetPage $authorPath }}
+  {{ $authorData = merge (dict "url" .Permalink "@id" (printf "%s#person" .Permalink)) $authorData }}
+{{ end }}
+{{ if eq $author $defaultAuthor }}
+  {{ $authorData = merge (dict "sameAs" .Site.Params.socialProfiles) $authorData }}
+{{ end }}
+
+{{/* Resolve an article image from its cover or front-matter images. */}}
+{{ $articleImage := "" }}
+{{ with .Params.cover }}
+  {{ $coverPath := . | strings.TrimPrefix "/" }}
+  {{ $cover := resources.Get $coverPath }}
+  {{ if $.Params.UseRelativeCover }}
+    {{ $cover = resources.GetRemote (printf "%s%s" $.Permalink .) }}
+  {{ end }}
+  {{ if $cover }}
+    {{ $opt    := $cover.Resize "1200x630 webp q80" }}
+    {{ $base   := replace $cover.RelPermalink (printf ".%s" $cover.MediaType.SubType) "" }}
+    {{ $fname  := printf "%s_%dx%d.%s" $base $opt.Width $opt.Height "webp" | urlize }}
+    {{ $articleImage = ($opt | resources.Copy ((urls.Parse $fname).Path)).Permalink }}
+  {{ else if os.FileExists (printf "static/%s" $coverPath) }}
+    {{ $articleImage = . | absURL }}
+  {{ end }}
+{{ end }}
+{{ if not $articleImage }}
+  {{ with .Params.images }}
+    {{ $articleImage = index . 0 | absURL }}
+  {{ end }}
+{{ end }}
+
+{{ $articleType := "Article" }}
+{{ if hasPrefix .RelPermalink "/blog" }}
+  {{ $articleType = "BlogPosting" }}
+{{ end }}
+
+{{ $title := .Title | markdownify | plainify | htmlUnescape }}
+{{ $description := .Description | default .Summary | plainify | htmlUnescape }}
+{{ $canonical := .Params.canonical | default .Permalink }}
+{{ $article := dict
+  "@context" "https://schema.org"
+  "@type" $articleType
+  "@id" (printf "%s#article" $canonical)
+  "articleSection" .Section
+  "name" $title
+  "headline" $title
+  "description" $description
+  "inLanguage" $lang
+  "isFamilyFriendly" true
+  "author" $authorData
+  "mainEntityOfPage" (dict "@type" "WebPage" "@id" $canonical)
+  "publisher" (dict
+    "@type" "Organization"
+    "@id" (printf "%s#organization" $baseURL)
+    "name" $orgName
+    "url" $baseURL
+    "sameAs" $.Site.Params.socialProfiles
+    "logo" (dict "@type" "ImageObject" "url" $logoURL "width" $logoW "height" $logoH)
+  )
+  "url" $canonical
+  "genre" (or .Params.genre .Params.tags (slice))
+  "keywords" (.Params.tags | default (slice))
+  "speakable" (dict "@type" "SpeakableSpecification" "xpath" (slice "//title" "//meta[@name='description']/@content" "//body"))
+}}
+{{ if not .PublishDate.IsZero }}
+  {{ $article = merge (dict "datePublished" (.PublishDate.UTC.Format $dateFormat)) $article }}
+{{ end }}
+{{ if not .Lastmod.IsZero }}
+  {{ $article = merge (dict "dateModified" (.Lastmod.UTC.Format $dateFormat)) $article }}
+{{ end }}
+{{ with $articleImage }}
+  {{ $article = merge (dict "image" (dict "@type" "ImageObject" "contentUrl" .)) $article }}
+{{ end }}
+{{ return $article }}

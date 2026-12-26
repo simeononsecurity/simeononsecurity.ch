@@ -20,7 +20,7 @@ Read [Cline rule 27](../../../.clinerules/27-web-quality-and-lighthouse.md) for 
 | Best Practices, browser behavior, or changed client-side controls | [Hugo validation](../sos-hugo-validation/SKILL.md), [browser tools](../sos-build-browser-tool/SKILL.md) for affected utilities |
 | Service worker, manifest, cached content, or offline navigation | [PWA validation](../sos-pwa-validation/SKILL.md) |
 | Provider scripts, analytics, embed loading, CSP, or hosting proxies | [third-party integrations](../sos-third-party-integrations/SKILL.md) |
-| Search metadata, hrefs, JSON-LD, and Google rich results | [SEO metadata](../sos-seo-metadata/SKILL.md), [article links](../sos-article-links/SKILL.md), [link previews](../sos-link-previews/SKILL.md) for social cards |
+| Search metadata, hrefs, structured data (JSON-LD and HTML Microdata), and Google rich results | [SEO metadata](../sos-seo-metadata/SKILL.md), [article links](../sos-article-links/SKILL.md), [link previews](../sos-link-previews/SKILL.md) for social cards |
 | Agent discovery, forms, and registered tools | [agent discovery](../sos-agent-discovery/SKILL.md), [WebMCP](../sos-webmcp/SKILL.md) |
 
 ## Site search regression checks

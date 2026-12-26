@@ -19,7 +19,7 @@ Inspect the applicable workflow before choosing flags. Put test output and logs 
 
 Check exit status and logs, then the expected markup. A successful build alone does not establish correct behavior. Verify the rendered image targets, requested YouTube player, TOC anchors, canonical and social metadata, and relevant page/section differences.
 
-Parse JSON-LD with a strict JSON parser. Reject a double-encoded string as well as invalid JSON. Derive expected schema types from the page and active templates rather than assuming every article emits the same count. HTML parsers must handle unquoted and valueless attributes in minified output.
+Parse JSON-LD with a strict JSON parser. Reject a double-encoded string as well as invalid JSON. Derive expected schema types from the page and active templates. For Article, BlogPosting, and article ItemList output, require both JSON-LD and HTML Microdata. Compare JSON-LD `@id` with Microdata `itemid`. Check scoped author, date, image, and URL properties on articles and ordered card URLs on each sampled listing page. HTML parsers must handle unquoted and valueless attributes in minified output.
 
 For feeds, verify absolute URLs, each feed's own self-link, news dates/titles, sitemap exclusions, and distinct image derivatives. Confirm rendered modification dates when GitInfo is enabled. Compare pages at several URL depths when investigating path rewriting.
 
