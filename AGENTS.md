@@ -59,6 +59,7 @@ source change and regenerated index together.
 |---|---|
 | [sos-accessibility](.agents/skills/sos-accessibility/SKILL.md) | Audit and improve SimeonOnSecurity web accessibility for people using keyboards or assistive technology and for browser agents using the accessibility tree. Use for accessible content, controls, navigation, forms, and task flows. |
 | [sos-ad-creative](.agents/skills/sos-ad-creative/SKILL.md) | Create or revise sponsored ad artwork and Hugo ad partials for SimeonOnSecurity, including brand palettes, variant registration, and matching image preloads. Excludes article covers. |
+| [sos-agent-discovery](.agents/skills/sos-agent-discovery/SKILL.md) | Author, audit, or repair SimeonOnSecurity llms.txt, llms-full.txt, and ARD manifests such as ard.json. Use for agent discovery links, Markdown companions, and Lighthouse agentic browsing checks for these files. |
 | [sos-article-links](.agents/skills/sos-article-links/SKILL.md) | Add, validate or repair links and source citations in SimeonOnSecurity articles. Use for external references, internal cross-links, downloads, translated routes and section anchors. |
 | [sos-build-browser-tool](.agents/skills/sos-build-browser-tool/SKILL.md) | Create or fix browser-side utilities in the SimeonOnSecurity Hugo site, including reactive integrity calculations and meaningful verification of the shipped JavaScript. |
 | [sos-build-course](.agents/skills/sos-build-course/SKILL.md) | Create or extend SimeonOnSecurity courses and deterministic practice-test banks. Route certification treatments separately from the AI collaboration implementation course. |
@@ -105,6 +106,7 @@ source change and regenerated index together.
 | [20-noncertification-course-hubs-and-labs.md](.clinerules/20-noncertification-course-hubs-and-labs.md) | Non-Certification Course Hubs and Offline Labs |
 | [21-visual-design.md](.clinerules/21-visual-design.md) | Visual design for SimeonOnSecurity content |
 | [22-seo-metadata-and-structured-markup.md](.clinerules/22-seo-metadata-and-structured-markup.md) | SEO Metadata and Structured Markup |
+| [23-agent-discovery-files.md](.clinerules/23-agent-discovery-files.md) | Agent Discovery Files |
 | [25-web-accessibility.md](.clinerules/25-web-accessibility.md) | Web accessibility for people and browser agents |
 
 <!-- END GENERATED AGENT INDEX -->
