@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>过度依赖 on simeononsecurity</title><image><url>https://zh.simeononsecurity.com/img/banner.webp</url><title>过度依赖 on simeononsecurity</title><link>https://zh.simeononsecurity.com/tags/%E8%BF%87%E5%BA%A6%E4%BE%9D%E8%B5%96/</link></image><link>https://zh.simeononsecurity.com/tags/%E8%BF%87%E5%BA%A6%E4%BE%9D%E8%B5%96/</link><description>Recent content in 过度依赖 on simeononsecurity</description><generator>1337 H4X0R RSS GENERATOR</generator><language>zh</language><lastBuildDate>Wed, 01 Jan 2025 00:00:00 +0000</lastBuildDate><atom:link href="https://zh.simeononsecurity.com/tags/%E8%BF%87%E5%BA%A6%E4%BE%9D%E8%B5%96/index.xml" rel="self" type="application/rss+xml"/><item><title>CompTIA SecAI+ (CY0-001)：保护 AI 系统</title><link>https://zh.simeononsecurity.com/secai-plus/securing-ai-systems/</link><pubDate>Wed, 01 Jan 2025 00:00:00 +0000</pubDate><category>
+"CompTIA SecAI+ 课程"
+, "保护 AI 系统"
+, "对抗性机器学习"
+, "LLM 安全"
+, "AI 威胁"
+, "MITRE ATLAS"
+, "OWASP"
+, "AI 安全"
+, "CY0-001"
+, "网络安全"</category><guid>https://zh.simeononsecurity.com/secai-plus/securing-ai-systems/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+为 CompTIA SecAI+ CY0-001 考试掌握保护 AI 系统的方法。学习 AI 威胁建模框架、模型与网关控制、访问控制、数据保护、监控与审计，以及针对提示注入和模型投毒等对抗性攻击的防御。</description><enclosure url="https://zh.simeononsecurity.com/img/cover/comptia-secai-plus-securing-ai-systems.webp" length="281158" type="image/webp"/></item></channel></rss>

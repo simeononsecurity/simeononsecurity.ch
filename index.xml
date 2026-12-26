@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>simeononsecurity</title><image><url>https://zh.simeononsecurity.com/img/banner.webp</url><title>simeononsecurity</title><link>https://zh.simeononsecurity.com/</link></image><link>https://zh.simeononsecurity.com/</link><description>Recent content on simeononsecurity</description><generator>1337 H4X0R RSS GENERATOR</generator><language>zh</language><lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://zh.simeononsecurity.com/index.xml" rel="self" type="application/rss+xml"/><item><title>Orbic RC400L 上的 RayScout：Wi-Fi 与蜂窝网络监测</title><link>https://zh.simeononsecurity.com/articles/rayscout-orbic-rc400l-rf-monitoring/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><category>
+"无线安全"
+, "隐私"
+, "网络诊断"</category><guid>https://zh.simeononsecurity.com/articles/rayscout-orbic-rc400l-rf-monitoring/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+了解 RayScout 如何将 Orbic RC400L 的 Wi-Fi 和蜂窝观测与 EFF Rayhunter 警报结合起来。</description><enclosure url="https://zh.simeononsecurity.com/img/cover/rayscout-orbic-rc400l-rf-monitoring.webp" length="42974" type="image/webp"/></item><item><title>雇主能在 Microsoft 365 中看到什么：Teams、文件和 Copilot</title><link>https://zh.simeononsecurity.com/articles/microsoft-365-employee-monitoring/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><category>
+"隐私"
+, "网络安全"</category><guid>https://zh.simeononsecurity.com/articles/microsoft-365-employee-monitoring/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+了解谁能查看 Microsoft 365 中的 Teams 出席情况、工作文件、已删除聊天和 Copilot 提示，以及受管理设备会带来哪些变化。</description><enclosure url="https://zh.simeononsecurity.com/img/cover/microsoft-365-employee-monitoring.webp" length="30420" type="image/webp"/></item><item><title>后量子密码学与 RSA：需要迁移什么，哪些因素仍会阻碍部署</title><link>https://zh.simeononsecurity.com/articles/post-quantum-cryptography-rsa-migration/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><category>
+"密码学"
+, "网络安全"</category><guid>https://zh.simeononsecurity.com/articles/post-quantum-cryptography-rsa-migration/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+比较 RSA 和 AES 面临的量子风险，了解 RSA-2048 攻击估算，并围绕 TLS、供应商支持和 FIPS 140-3 规划后量子迁移。</description><enclosure url="https://zh.simeononsecurity.com/img/cover/post-quantum-cryptography-rsa-migration.webp" length="107862" type="image/webp"/></item><item><title>如果 RSA 今天被攻破，会发生什么？</title><link>https://zh.simeononsecurity.com/articles/what-if-rsa-were-broken-today/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><category>
+"密码学"
+, "事件响应"</category><guid>https://zh.simeononsecurity.com/articles/what-if-rsa-were-broken-today/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+了解实际攻破 RSA 可能暴露什么、哪些 TLS 会话仍能保密，以及如何恢复证书、令牌和签名系统。</description><enclosure url="https://zh.simeononsecurity.com/img/cover/what-if-rsa-were-broken-today.webp" length="55404" type="image/webp"/></item><item><title>使用 Rayhunter、DagShell 和 RayScout 构建 Orbic RC400L 隐私实验室</title><link>https://zh.simeononsecurity.com/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><category>
+"无线安全"
+, "隐私"
+, "网络诊断"</category><guid>https://zh.simeononsecurity.com/articles/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+配置 Orbic RC400L 隐私实验室，并测试 Rayhunter、DagShell 和 RayScout 的本地仪表板。</description><enclosure url="https://zh.simeononsecurity.com/img/cover/orbic-rc400l-rayhunter-dagshell-rayscout-privacy-lab.webp" length="46566" type="image/webp"/></item><item><title>通过已授权的 USB 访问在 Orbic RC400L 上安装 RayScout</title><link>https://zh.simeononsecurity.com/articles/install-rayscout-orbic-rc400l/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><category>
+"无线安全"
+, "隐私"
+, "网络诊断"</category><guid>https://zh.simeononsecurity.com/articles/install-rayscout-orbic-rc400l/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+运行 RayScout 演示，或在已获授权 USB 管理员访问权限的 Orbic RC400L 上安装 hub。</description><enclosure url="https://zh.simeononsecurity.com/img/cover/install-rayscout-orbic-rc400l.webp" length="34404" type="image/webp"/></item><item><title>NVIDIA RTX PRO Blackwell 本地 AI 基准测试：16 至 96 GB</title><link>https://zh.simeononsecurity.com/articles/rtx-pro-blackwell-local-ai-benchmarks/</link><pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate><category>
+"AI 硬件"
+, "本地 AI"</category><guid>https://zh.simeononsecurity.com/articles/rtx-pro-blackwell-local-ai-benchmarks/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+比较 5 款 RTX PRO Blackwell GPU 在本地聊天、视频生成和编程智能体并发任务中的表现，了解 24、32、48 和 96 GB 显存分别在哪些场景下影响结果。</description><enclosure url="https://zh.simeononsecurity.com/img/cover/rtx-pro-blackwell-local-ai-benchmarks.webp" length="80044" type="image/webp"/></item><item><title>NEB 的训练证明能产出有用的科研成果吗？</title><link>https://zh.simeononsecurity.com/articles/neb-blockchain-proof-of-training/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><category>
+"区块链"
+, "机器学习"
+, "天文学"</category><guid>https://zh.simeononsecurity.com/articles/neb-blockchain-proof-of-training/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+结合 NEB 的 Kepler 和 TESS 模型、模型未通过的低亮度恒星对照检验，以及科研长期采用所需的证据，评估 NEB 区块链。</description><enclosure url="https://zh.simeononsecurity.com/img/cover/neb-tess-eclipse-control.webp" length="63354" type="image/webp"/></item><item><title>哪些旧笔记本、台式机和手机值得用来运行私有 AI？</title><link>https://zh.simeononsecurity.com/articles/private-ai-server-old-laptops-phones/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><category>
+"本地 AI"
+, "家庭实验室"</category><guid>https://zh.simeononsecurity.com/articles/private-ai-server-old-laptops-phones/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+用 llama.cpp RPC 让两台电脑共同容纳一个模型，对比 Ollama 的不同方案，并在闲置硬件上测量提示词处理速度、内存余量和功耗。</description><enclosure url="https://zh.simeononsecurity.com/img/cover/private-ai-spare-device-roles.webp" length="90258" type="image/webp"/></item><item><title>如何用 2 部旧安卓手机联合运行同一个语言模型</title><link>https://zh.simeononsecurity.com/articles/run-one-llm-on-two-android-phones/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><category>
+"本地 AI"
+, "家庭实验室"</category><guid>https://zh.simeononsecurity.com/articles/run-one-llm-on-two-android-phones/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+用 PrivateLM 将两部 Android 手机配对，再根据手机的实测权重读取速率和千兆链路假设，估算 llama.cpp RPC 的加载时间与每秒生成的 token 数。</description><enclosure url="https://zh.simeononsecurity.com/img/cover/two-android-phones-one-model.webp" length="86564" type="image/webp"/></item><item><title>如何在 Linux 上使用 NVIDIA GPU 在 Suprnova 矿池挖 NEB</title><link>https://zh.simeononsecurity.com/articles/how-to-mine-neb/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><category>
+"GPU 挖矿"
+, "Linux"</category><guid>https://zh.simeononsecurity.com/articles/how-to-mine-neb/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+设置 NEB 钱包，验证 Suprminer，让 NVIDIA GPU 通过 TLS 接入 Suprnova，并跟踪首个获接受的份额，直到矿池付款。</description><enclosure url="https://zh.simeononsecurity.com/img/cover/neb-gpu-pool-payout.webp" length="86754" type="image/webp"/></item><item><title>三张 RTX 3070 挖矿收益对比：NEB 与 Pearl</title><link>https://zh.simeononsecurity.com/articles/neb-vs-pearl-rtx-3070-mining-profitability/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><category>
+"GPU 挖矿"
+, "加密货币"</category><guid>https://zh.simeononsecurity.com/articles/neb-vs-pearl-rtx-3070-mining-profitability/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+按 $0.115/kWh 的电价，对比 NEB 矿池入账收益与同一组三张显卡的 Pearl 估算收益，了解 NEB 的电费盈亏平衡币价，以及 Pearl 的 FP8 提案对 RTX 30 和 RTX 40 系列的影响。</description><enclosure url="https://zh.simeononsecurity.com/img/cover/neb-pearl-3070-daily-margin.webp" length="94516" type="image/webp"/></item><item><title>Home Assistant Core 2026.11 回退到 2026.10.4：修复 HTTP 存储版本 3</title><link>https://zh.simeononsecurity.com/articles/home-assistant-yellow-core-rollback-http-recovery/</link><pubDate>Sun, 15 Nov 2026 00:00:00 +0000</pubDate><category>
+"家庭自动化"
+, "故障排查"</category><guid>https://zh.simeononsecurity.com/articles/home-assistant-yellow-core-rollback-http-recovery/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+Home Assistant Core 2026.11 在 Yellow 上回退到 2026.10.4 后，修复 HTTP 存储版本 3 错误。包含带保护措施的命令和经过验证的输出。</description><enclosure url="https://zh.simeononsecurity.com/img/cover/home-assistant-yellow-core-rollback-http-recovery.webp" length="106198" type="image/webp"/></item><item><title>如何选择不受审查的本地 AI 模型</title><link>https://zh.simeononsecurity.com/articles/choosing-uncensored-local-llm-models/</link><pubDate>Sun, 15 Nov 2026 00:00:00 +0000</pubDate><category>
+"本地 AI"
+, "自托管 AI"
+, "AI 安全"
+, "GPU 设备"</category><guid>https://zh.simeononsecurity.com/articles/choosing-uncensored-local-llm-models/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+根据完整回答、能力保留、上下文占用、量化方式和 VRAM 需求比较本地模型变体。</description><enclosure url="https://zh.simeononsecurity.com/img/cover/local-ai-2026-qwen3-8-bonsai-2-27b-models.webp" length="269104" type="image/webp"/></item><item><title>Octominer X12 Ultra 电源兼容性：Chicony 与 LiteOn 实测</title><link>https://zh.simeononsecurity.com/articles/octominer-x12-ultra-psu-compatibility/</link><pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate><category>
+"挖矿硬件"
+, "计算机硬件"</category><guid>https://zh.simeononsecurity.com/articles/octominer-x12-ultra-psu-compatibility/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+在五风扇、三电源的 Octominer X12 Ultra 上进行测试后发现，一台 Chicony 电源能启动设备，而测试过的 LiteOn 电源亮琥珀色灯且无法启动。</description><enclosure url="https://zh.simeononsecurity.com/img/cover/octominer-x12-ultra-psu-compatibility.webp" length="34962" type="image/webp"/></item><item><title>Proxmox VE 9：减少虚拟磁盘占用并回收空间</title><link>https://zh.simeononsecurity.com/articles/proxmox-ve-9-virtual-disk-space-reclamation/</link><pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate><category>
+"虚拟化"
+, "Linux 管理"
+, "Proxmox VE 平台"
+, "存储"
+, "家庭实验室"</category><guid>https://zh.simeononsecurity.com/articles/proxmox-ve-9-virtual-disk-space-reclamation/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+减少 Proxmox VE 9 VM 和 LXC 的存储占用。比较磁盘格式与存储后端，启用 discard，在 Windows 和 Linux 客户机中执行 trim，并在回收空间前检查快照。</description><enclosure url="https://zh.simeononsecurity.com/img/cover/proxmox-ve-9-virtual-disk-space-reclamation.webp" length="112618" type="image/webp"/></item><item><title>Tailscale Aperture：2026 年配置 AI 客户端的推理和 MCP</title><link>https://zh.simeononsecurity.com/articles/tailscale-aperture-client-setup-guide/</link><pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate><category>
+"人工智能"
+, "开发工具"
+, "网络"</category><guid>https://zh.simeononsecurity.com/articles/tailscale-aperture-client-setup-guide/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+通过 Tailscale Aperture 转发模型请求和 MCP 工具。为另一台设备或网关配置 Codex、Claude Code、Claude Desktop、OpenCode 和 Hermes。</description><enclosure url="https://zh.simeononsecurity.com/img/cover/tailscale-aperture-agent-setup.webp" length="96514" type="image/webp"/></item><item><title>自托管 Hindsight：本地智能体记忆与私有模型路由</title><link>https://zh.simeononsecurity.com/articles/self-hosted-hindsight/</link><pubDate>Sun, 08 Nov 2026 00:00:00 +0000</pubDate><category>
+"本地 AI"
+, "自托管 AI"
+, "AI 智能体"
+, "AI 基础设施"
+, "隐私"</category><guid>https://zh.simeononsecurity.com/articles/self-hosted-hindsight/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+通过一个自托管 Hindsight 案例，介绍观察到的本地 Qwen 路由，以及在已检查路径上无需订阅托管推理服务的按请求 GPU 任务。</description><enclosure url="https://zh.simeononsecurity.com/img/cover/self-hosted-hindsight-local-model-routing.webp" length="105610" type="image/webp"/></item><item><title>Chrome 156 安全更新：验证 10 月补丁</title><link>https://zh.simeononsecurity.com/articles/chrome-156-patch-verification-guide/</link><pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate><category>
+"浏览器"
+, "安全"
+, "补丁管理"</category><guid>https://zh.simeononsecurity.com/articles/chrome-156-patch-verification-guide/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+检查 Windows、macOS、Linux 和 Android 上 10 月 27 日发布的 Chrome 156 安全版本。对比已安装的构建版本，完成待处理的重启，并单独检查受管理设备。</description><enclosure url="https://zh.simeononsecurity.com/img/cover/cybersecurity-padlock-shield.webp" length="124498" type="image/webp"/></item><item><title>Open WebUI v0.12.4：升级与访问控制检查清单 2026</title><link>https://zh.simeononsecurity.com/articles/open-webui-v0-12-4-upgrade-access-control-checklist/</link><pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate><category>
+"自托管 AI"
+, "网络安全"
+, "系统管理"</category><guid>https://zh.simeononsecurity.com/articles/open-webui-v0-12-4-upgrade-access-control-checklist/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+备份并将 Open WebUI 升级到 v0.12.4，然后测试聊天共享、导出权限、资源授权、账户和网络访问。</description></item><item><title>Thunderbird 153.6：Windows NTLM 凭据泄露与更新方法（2026）</title><link>https://zh.simeononsecurity.com/articles/thunderbird-153-6-windows-credential-exposure/</link><pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate><category>
+"网络安全"
+, "电子邮件安全"
+, "Windows 安全"</category><guid>https://zh.simeononsecurity.com/articles/thunderbird-153-6-windows-credential-exposure/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+显示特制邮件时，Thunderbird 的两项严重漏洞可能泄露 Windows NTLM 身份验证数据。本文介绍两种触发路径、版本检查方法，以及更新期间限制出站 SMB 的措施。</description></item><item><title>从 Pi-hole 到本地 AI，分 10 个阶段搭建家庭实验室</title><link>https://zh.simeononsecurity.com/articles/build-home-lab-10-levels/</link><pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate><category>
+"家庭实验室"
+, "自托管"
+, "本地 AI"
+, "家庭网络"</category><guid>https://zh.simeononsecurity.com/articles/build-home-lab-10-levels/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+分十个实用阶段搭建家庭实验室，从全网 DNS 过滤到本地 AI，并介绍各阶段的硬件、成本、技能和取舍。</description><enclosure url="https://zh.simeononsecurity.com/img/cover/build-home-lab-10-levels.webp" length="100630" type="image/webp"/></item><item><title>Hermes 本地模型基准测试：我会选择的 GPU 与模型组合</title><link>https://zh.simeononsecurity.com/articles/hermes-local-model-gpu-qualification-2026/</link><pubDate>Sat, 24 Oct 2026 00:00:00 +0000</pubDate><category>
+"人工智能"
+, "本地 AI"
+, "硬件"</category><guid>https://zh.simeononsecurity.com/articles/hermes-local-model-gpu-qualification-2026/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+我对 Hermes 模型的建议来自在 RTX 5060 Ti、RTX 2000E Ada、RTX 3060 Ti 和 RTX 3070 系统上进行的长上下文、工具、流式输出和视觉测试。</description><enclosure url="https://zh.simeononsecurity.com/img/cover/hermes-local-model-gpu-benchmarks.webp" length="95440" type="image/webp"/></item><item><title>第 1 课：面向安全与自动化的 Hermes Agent：配置文件、技能和机器人详解</title><link>https://zh.simeononsecurity.com/hermes-local-ai-broker-course/01-hermes-agent-overview/</link><pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate><category>
+"人工智能"
+, "自动化"
+, "自托管"
+, "AI 安全"</category><guid>https://zh.simeononsecurity.com/hermes-local-ai-broker-course/01-hermes-agent-overview/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+了解 Hermes Agent 及其各部分：配置文件、技能、记忆、机器人、网关和看板，并了解持久化模式何时优于按项目的 CLI 编码代理。</description><enclosure url="https://zh.simeononsecurity.com/img/cover/hermes-agent-overview-security-automation.webp" length="151304" type="image/webp"/></item><item><title>第 2 课：Ollama vs vLLM vs llama.cpp vs Strata：2026 年如何选择本地推理后端</title><link>https://zh.simeononsecurity.com/hermes-local-ai-broker-course/02-choose-a-backend/</link><pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate><category>
+"本地 AI"
+, "自托管 AI"
+, "开发者工具"
+, "AI 基础设施"</category><guid>https://zh.simeononsecurity.com/hermes-local-ai-broker-course/02-choose-a-backend/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+比较作为 OpenAI 兼容代理服务后端的 Ollama、vLLM、llama.cpp 和 Strata。涵盖模型加载生命周期、健康检查、多 GPU，以及 2026 年的决策表。</description><enclosure url="https://zh.simeononsecurity.com/img/cover/ollama-vllm-llamacpp-strata-backend-comparison-2026.webp" length="158770" type="image/webp"/></item></channel></rss>
