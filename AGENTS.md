@@ -40,6 +40,10 @@ For web accessibility work on content or interaction flows, use
 [sos-accessibility](.agents/skills/sos-accessibility/SKILL.md) and
 [Cline rule 25](.clinerules/25-web-accessibility.md).
 
+For WebMCP form annotations, input schemas, or registered browser tools, use
+[sos-webmcp](.agents/skills/sos-webmcp/SKILL.md) and
+[Cline rule 26](.clinerules/26-webmcp.md).
+
 Keep temporary renders, logs, caches, and validation reports out of commits. Intended
 source artwork and downloadable course artifacts follow their specific clinerules.
 
@@ -76,6 +80,7 @@ source change and regenerated index together.
 | [sos-repo-media-generation](.agents/skills/sos-repo-media-generation/SKILL.md) | Use the repository's bundled scripts to generate, convert, and validate article media. Apply when a page needs a cover or inline image generated or when generated media needs verification. |
 | [sos-seo-metadata](.agents/skills/sos-seo-metadata/SKILL.md) | Author or audit SimeonOnSecurity search titles, descriptions, canonicals, robots directives, hreflang, and Schema.org structured markup. Use for search metadata and Google rich-result eligibility checks. |
 | [sos-visual-design](.agents/skills/sos-visual-design/SKILL.md) | Apply or review SimeonOnSecurity colors, typography, logos and design constraints across website visuals, videos, decks and print. Use when matching the site brand or choosing a shared palette for multiple assets. |
+| [sos-webmcp](.agents/skills/sos-webmcp/SKILL.md) | Audit, add, or repair SimeonOnSecurity WebMCP forms and JavaScript tool registration. Use for Lighthouse findings on missing declarative WebMCP, schema validity, or registered WebMCP tools. |
 | [sos-write-article](.agents/skills/sos-write-article/SKILL.md) | Write or revise sourced SimeonOnSecurity Hugo articles and guides, including Ahrefs-led article campaigns when requested. Use the dedicated course or writeup skill for those formats. |
 | [sos-write-writeup](.agents/skills/sos-write-writeup/SKILL.md) | Turn supplied CTF, HackTheBox, Sherlock, or challenge-solving material into a SimeonOnSecurity writeup while preserving technical steps and applying the site redaction conventions. |
 | [sos-youtube-thumbnails](.agents/skills/sos-youtube-thumbnails/SKILL.md) | Design YouTube video and Shorts thumbnails for SimeonOnSecurity from a title, script, transcript or approved frames. Use for channel artwork tied to a specific video. |
@@ -108,5 +113,6 @@ source change and regenerated index together.
 | [22-seo-metadata-and-structured-markup.md](.clinerules/22-seo-metadata-and-structured-markup.md) | SEO Metadata and Structured Markup |
 | [23-agent-discovery-files.md](.clinerules/23-agent-discovery-files.md) | Agent Discovery Files |
 | [25-web-accessibility.md](.clinerules/25-web-accessibility.md) | Web accessibility for people and browser agents |
+| [26-webmcp.md](.clinerules/26-webmcp.md) | WebMCP forms and tool registration |
 
 <!-- END GENERATED AGENT INDEX -->
