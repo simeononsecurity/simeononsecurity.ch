@@ -255,6 +255,8 @@ LLMs should:
 
 ## Data Retrieval Strategy for LLMs
 
+See the [website-use agent skill](https://simeononsecurity.com/skills/simeononsecurity-site/SKILL.md) for public content discovery, locale selection, and source retrieval.
+
 When using this site:
 
 1. Start with guides for implementation

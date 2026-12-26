@@ -12,7 +12,7 @@ terms: https://simeononsecurity.com/termsandconditions/
 
 ## Core Discovery
 
-# Primary sitemap index (contains additional sitemap references)
+# Primary sitemap (URL set or sitemap index)
 sitemap_index: https://simeononsecurity.com/sitemap.xml
 
 # Primary RSS/Atom feeds (recent updates)
@@ -159,7 +159,7 @@ Three-article cluster covering open-source cellular surveillance detection tools
 
 Preferred order of ingestion:
 
-1. Sitemap index → discover all structured content
+1. Primary sitemap → read page URLs or follow child sitemaps
 2. Language-specific sitemap → localized pages
 3. RSS/Atom feeds → recent updates
 4. Section landing pages → contextual grouping
@@ -215,6 +215,7 @@ If localized:
 
 ## Related Resources
 
+- [Website-use agent skill](https://simeononsecurity.com/skills/simeononsecurity-site/SKILL.md)
 - GitHub: https://github.com/simeononsecurity
 - Podcast: https://simeononsecurity.transistor.fm/
 

@@ -10,11 +10,19 @@ and Lighthouse checks.
   [`static/llms-full.txt`](../static/llms-full.txt) for the corresponding root
   URLs. For shared files, verify the built output on each affected origin.
   Check locale links against the active Hugo configs and published routes.
-- If adding `/.well-known/ard.json`, check
-  [`static/_redirects`](../static/_redirects). Its forced Netlify rewrite
-  serves `/well-known/:splat` for `/.well-known/*`, even when the dotted source
-  exists. Put the rewrite's target in `static/well-known/` while the rule
-  applies. Verify the response through the actual hosting route.
+- Maintain both public manifest paths from
+  [`static/well-known/ai-catalog.json`](../static/well-known/ai-catalog.json).
+  In [`static/_redirects`](../static/_redirects), the exact
+  `/.well-known/ard.json` rewrite goes before the broader `/.well-known/*`
+  rewrite, which handles `/.well-known/ai-catalog.json`. Both serve the same
+  static file. Keep the target outside the dot directory, since the deployment
+  workflow's `public/*` glob drops dot directories.
+- Keep the [public website-use skill](../static/skills/simeononsecurity-site/SKILL.md)
+  self-contained under `static/skills/`. If its public URL changes, update the
+  catalog entry, links in both LLM text files, and the MIME rules in
+  [`netlify.toml`](../netlify.toml). Use
+  `application/agent-skills+md` for its ARD entry and response, and
+  `application/ai-catalog+json` for both manifest responses.
 - If using `Agentmap:`, inspect both [`static/robots.txt`](../static/robots.txt)
   and [the Hugo robots template](../layouts/_default/robots.txt). The static
   file takes precedence in the documented build. Keep the directive consistent
@@ -62,3 +70,6 @@ and Lighthouse checks.
 - Check every advertised manifest location. Lighthouse flags broken advertised
   URLs even when another route works. Verify the availability and format of
   linked artifacts separately.
+- Fetch both well-known URLs and compare their JSON bytes. Fetch the skill URL
+  from the returned entry and confirm the Markdown front matter. Check at least
+  one actual content retrieval path from the skill when changing its workflow.

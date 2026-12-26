@@ -189,6 +189,26 @@ Access-Control-Allow-Origin = "*"
 Content-Type = "application/json"
 
 [[headers]]
+for = "/.well-known/ai-catalog.json"
+[headers.values]
+Content-Type = "application/ai-catalog+json"
+
+[[headers]]
+for = "/.well-known/ard.json"
+[headers.values]
+Content-Type = "application/ai-catalog+json"
+
+[[headers]]
+for = "/well-known/ai-catalog.json"
+[headers.values]
+Content-Type = "application/ai-catalog+json"
+
+[[headers]]
+for = "/skills/simeononsecurity-site/SKILL.md"
+[headers.values]
+Content-Type = "application/agent-skills+md"
+
+[[headers]]
 # Aligned browser max-age down to the same 7-day window as s-maxage, matching
 # the pattern used by every other immutable/fingerprint-adjacent rule in this
 # file (1yr/1yr or, here, 7d/7d) instead of the previous mismatched 7d edge /
