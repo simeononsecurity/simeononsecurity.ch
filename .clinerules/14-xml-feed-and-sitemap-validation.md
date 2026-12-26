@@ -10,25 +10,21 @@ outputs, and how to validate them correctly. There are 8 XML output formats:
 Use [rule 22](22-seo-metadata-and-structured-markup.md) for corresponding HTML
 and structured data. Use [rule 27](27-web-quality-and-lighthouse.md) when XML
 checks form part of a broader website audit.
+Use [XML feed maintenance](../.agents/skills/sos-xml-feed-maintenance/SKILL.md)
+to trace formats, edit their sources, and verify the resulting feeds.
 
-## How to Validate Locally (the live site blocks external validators)
+## Validate Workflow Output and Diagnostic Builds
 
-Cloudflare bot protection returns HTTP 403 to `curl`, the W3C Feed Validator, and the
-`fetch_web_content` tool when they hit `simeononsecurity.com` directly. There is no way
-to validate the live production output externally. Instead:
-
-1. Build locally with the **exact** `--config` flag a real workflow uses, e.g.
-   `hugo -D --minify --config config/language/en/config.toml --destination /tmp/x`.
-   **Always pass `--minify`** when checking XML well-formedness: unminified Hugo output
-   has leading blank lines before `<?xml ... ?>` from template whitespace, which makes
-   `xmllint` report a false "XML declaration allowed only at the start of the document"
-   error. This is cosmetic and never reaches production (every real build uses `--minify`).
-2. Validate well-formedness: `xmllint --noout /tmp/x/<file>.xml`.
-3. To check what is **actually live**, inspect the committed output branches instead of
-   the site itself: `git show origin/website-en-alt:<file>.xml`. Netlify serves
-   `website-en-alt`'s pre-built files as-is (`netlify.toml` has
-   `build.processing.skip_processing = true`), so that branch is ground truth for
-   `simeononsecurity.com`.
+1. Use the pinned Hugo version, locale config, and flags from the applicable workflow.
+   The [matrix workflow](../.github/workflows/branch_build_hugo.yml) omits `--minify`
+   for Polish and Russian. Keep diagnostic output in a separate destination when
+   adding `--minify` to isolate leading whitespace before the XML declaration.
+2. Parse workflow-equivalent output with `xmllint --noout <file>.xml`.
+   If only the diagnostic output passes, report the exact workflow output failure.
+3. If an automated reader receives a 403, inspect the matching generated branch
+   artifact, for example `git show origin/website-en-alt:<file>.xml` for the
+   alternate English build. Record the artifact revision and use
+   [rule 28](28-website-release-verification.md) for evidence of the public response.
 
 ## Do Not Assume `relativeURLs = true` Breaks Feed URLs
 
@@ -123,8 +119,8 @@ diff against `git show origin/website-en-alt:<file>`.
 
 ## Validation Checklist After Touching Any XML Template
 
-1. Rebuild with `--minify` using the real per-language `--config` flag, not a bare
-   `hugo` command.
+1. Rebuild with the real per-language `--config` and the applicable workflow flags.
+   Keep any extra minified diagnostic run separate from the workflow-equivalent output.
 2. `xmllint --noout <file>.xml` for well-formedness.
 3. `grep -o '<loc>[^<]*</loc>'` / `<link>` / `<guid>` / `<image:loc>` and confirm every
    value starts with `https://`, never a bare `/`.
@@ -133,7 +129,7 @@ diff against `git show origin/website-en-alt:<file>`.
 5. For `news.xml`, confirm entry count is 0 unless something was actually published in
    the current front matter `date` within the last 48 hours, and confirm `<news:title>`
    values are distinct per article, not all identical.
-6. For `index.imagessitemap.xml`, confirm the four cover-image variants
+6. For `imagessitemap.xml`, confirm the four cover-image variants
    (`_240x135`, `_480x270`, `_731x411`, `_1920x1080` for a typical 16:9 cover) are all
    distinct file sizes/dimensions on disk under `img/cover/`, not two identical files
    under different names.

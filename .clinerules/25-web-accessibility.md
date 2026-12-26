@@ -2,6 +2,9 @@
 
 Use [sos-accessibility](../.agents/skills/sos-accessibility/SKILL.md) when designing, reviewing, or fixing the site's content, navigation, controls, or task flows for people or browser agents. Use WCAG 2.2 Level AA as the target for the affected web experience. Chrome's agent guidance covers how named controls and other semantics surface in the browser accessibility tree. [WCAG 2.2](https://www.w3.org/TR/WCAG22/) · [Chrome Lighthouse accessibility for agents](https://developer.chrome.com/docs/lighthouse/agentic-browsing/accessibility-for-agents)
 
+Use [site localization](../.agents/skills/sos-site-localization/SKILL.md) for
+shared interface text, menu destinations, and locale fallback checks.
+
 ## Content and controls
 
 - Use landmarks, headings, lists, and table headers to expose the page structure. Keep the DOM reading order aligned with the visual order. Provide a keyboard path past repeated navigation. Check the rendered `lang` and localize accessible names, help, and status text on affected translated pages. Follow [rule 18](18-article-translations.md).

@@ -5,6 +5,9 @@ This rule documents every shortcode in `layouts/shortcodes/` and the notable par
 HTML in content files. Rule `04-article-front-matter-and-media.md` covers `figure` and `youtube`
 in detail; this file covers the full inventory.
 
+Use [Hugo layout changes](../.agents/skills/sos-hugo-layout-changes/SKILL.md)
+to trace the active template and verify changes to shared partials and layouts.
+
 ---
 
 ## Hugo Architecture Quick Reference

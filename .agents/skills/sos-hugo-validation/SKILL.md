@@ -11,7 +11,7 @@ Read `.clinerules/08-clinerules-maintenance.md` for build scope, rule 09 for tem
 
 - Ordinary Markdown or documentation: source checks and a targeted render when useful. Do not launch a full multilingual build by default.
 - Shared templates, CSS/JS, configuration, output formats, or resource processing: follow the canonical build requirements and inspect representative rendered pages.
-- XML: use the real CI language config with `--minify`, then parse the actual XML and verify its semantics.
+- XML: use the real CI language config and workflow flags. Follow [XML feed maintenance](../sos-xml-feed-maintenance/SKILL.md) for diagnostics and semantic checks.
 
 Inspect the applicable workflow before choosing flags. Put test output and logs outside the source tree. Do not clear caches or restore broad directories without first preserving unrelated changes. A minimal isolated reproduction diagnoses one mechanism; it does not establish a full production build passed.
 
