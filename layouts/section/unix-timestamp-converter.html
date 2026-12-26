@@ -4,7 +4,8 @@
 
 {{ partial "google_tag_manager.html" . }}
 
-<main class="unix-timestamp-converter">
+{{ partial "utility-frame.html" . }}
+<main class="utility-frame unix-timestamp-converter">
   {{ partialCached "breadcrumbs.html" . .Page }}
 
   <h1 class="post-title">
@@ -163,7 +164,6 @@
 
   {{ partialCached "displayads-responsive-horizontal.html" . }}
   <style scoped>
-    .ts-panel { max-width: 820px; margin-left: auto; margin-right: auto; }
     .ts-live { margin: 14px 0; }
     .ts-label { font-weight: bold; display: block; margin: 14px 0 6px; }
     .ts-input {

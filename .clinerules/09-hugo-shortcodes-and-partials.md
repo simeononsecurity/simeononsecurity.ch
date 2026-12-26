@@ -612,6 +612,20 @@ checkout and verify the rendered asset URLs resolve in the output.
   `layout: "<exam>_quiz"` to load the quiz section template. Do not set `layout` on ordinary
   articles or guides.
 
+## Practice quiz frame
+
+Keep section template overrides limited to `define` blocks, template comments,
+and whitespace at the top level. A stray character before `define "main"` makes
+Hugo render the file without the base template. Confirm each minified practice
+route contains its full document and starts the intended question bank.
+
+Use `practice-quiz-styles.html` with a single `main.utility-frame.practice-quiz`
+wrapping the whole quiz. Keep the question controls inside `#quiz-container`.
+Answer rows pair a radio with its text in one label. After the explanation or
+score state, clear the answers' inline `display` override when showing another
+question so the shared grid applies again. Register the Continue handler only
+once. Verify radio labels, feedback, and advancement at a narrow viewport.
+
 ## YouTube Privacy Defaults and Explicit Embeds
 
 Use [sos-third-party-integrations](../.agents/skills/sos-third-party-integrations/SKILL.md)

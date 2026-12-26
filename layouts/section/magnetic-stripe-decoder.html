@@ -4,7 +4,8 @@
 
 {{ partial "google_tag_manager.html" . }}
 
-<main class="ms-tools">
+{{ partial "utility-frame.html" . }}
+<main class="utility-frame">
   {{ partialCached "breadcrumbs.html" . .Page }}
 
   <h1 class="post-title">
@@ -116,7 +117,6 @@
   </div>
 
   <style>
-    .ms-tools { max-width: 980px; margin: 0 auto; padding: 0 1rem; }
     .ms-panel { background: #14161c; border: 1px solid #2a2f3a; border-radius: 10px; padding: 1.5rem; margin: 1.5rem 0; }
     .ms-heading { margin: 1.75rem 0 .5rem; font-size: 1.15rem; color: #e6e8ee; }
     .ms-heading:first-child { margin-top: 0; }

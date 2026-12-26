@@ -2,13 +2,10 @@
 {{ $style := resources.Get "style-append.css" | resources.Minify }}
 <link rel="preload" href="{{ $style.Permalink }}" as="style" fetchpriority="low" onload="this.onload=null;this.rel='stylesheet'">
 {{ partial "google_tag_manager.html" . }}
-<main class="securityheaders">
+{{ partial "utility-frame.html" . }}
+<main class="utility-frame securityheaders">
   {{ partialCached "breadcrumbs.html" . .Page }}
-  <div
-    style="width=100%; max-height:360px; min-height:100px; margin: 20px; align-self: center;"
-  >
-    {{ partialCached "displayads-responsive-horizontal.html" . }}
-  </div>
+  {{ partialCached "displayads-responsive-horizontal.html" . }}
   <h1 class="post-title">
     <a title="{{ .Title | markdownify }}" href="{{ .Permalink }}"
       >{{ .Title | markdownify }}</a
@@ -26,30 +23,21 @@
 
   <div style="text-align: center;">
     <h2>Security Headers Check</h2>
-    <div style="display: flex; align-items: center; justify-content: center">
+    <div class="securityheaders-query">
       <label for="websiteInput">Enter website URL:</label>
       <input
         type="text"
         id="websiteInput"
         placeholder="https://example.com"
-        style="
-        padding: 8px;
-        border: 1px solid var(--background-secondary);
-        border-radius: 4px;
-        margin-left: 5px;
-        width: 300px;
-        caret-color: black;
-      "
       />
       <button
-        style="padding: 10px; color: var(--color); margin: 10px;"
         onclick="checkHeaders()"
       >
         Check Headers
       </button>
     </div>
 
-    <table id="headersTable" style="max-width: 1200px; margin: 0 auto;">
+    <table id="headersTable">
       <thead>
         <tr>
           <th>Header</th>
@@ -61,11 +49,30 @@
   </div>
 
   <style>
-    /* Basic styling for the table */
+    .securityheaders-query {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+    }
+
+    .securityheaders-query input {
+      flex: 0 1 300px;
+      padding: 8px;
+      border: 1px solid var(--background-secondary);
+      border-radius: 4px;
+    }
+
+    .securityheaders-query button {
+      padding: 10px;
+      color: var(--color);
+    }
+
     #headersTable {
       width: 100%;
       border-collapse: collapse;
-      margin-top: 20px;
+      margin: 20px auto 0;
       /* Hide the table by default */
       display: none;
     }
@@ -189,11 +196,7 @@
       headersTable.style.display = "table"; // Show the table
     }
   </script>
-  <div
-    style="width:100%; max-height:360px; min-height:100px; margin: 20px; align-self: center;"
-  >
-    {{ partialCached "cybersentinelsclub.html" . }}
-    {{ partialCached "displayads-responsive-horizontal.html" . }}
-  </div>
+  {{ partialCached "cybersentinelsclub.html" . }}
+  {{ partialCached "displayads-responsive-horizontal.html" . }}
 </main>
 {{ end }}
