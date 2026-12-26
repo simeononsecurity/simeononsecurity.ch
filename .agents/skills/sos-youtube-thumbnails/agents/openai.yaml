@@ -1,4 +1,0 @@
-interface:
-  display_name: "SimeonOnSecurity YouTube Thumbnails"
-  short_description: "Design and verify video and Shorts thumbnails"
-  default_prompt: "Use $sos-youtube-thumbnails to create a thumbnail for this SimeonOnSecurity video."
