@@ -9,6 +9,12 @@ service worker, manifest, and offline behavior. Use
 [sos-third-party-integrations](../.agents/skills/sos-third-party-integrations/SKILL.md)
 for provider scripts, embeds, analytics, CSP, or hosting proxies.
 
+Use [sos-analytics-measurement](../.agents/skills/sos-analytics-measurement/SKILL.md)
+when verifying event counts or reports. Record the property, time window, metric
+unit, and filters. Keep synthetic browser evidence, provider reports, and
+performance audit results distinct. Follow [rule 16](16-client-side-tools.md)
+for tool input and activation.
+
 ## Reproduce the audit
 
 - Record the URL, locale, revision or deployment, audited state, UTC run time,

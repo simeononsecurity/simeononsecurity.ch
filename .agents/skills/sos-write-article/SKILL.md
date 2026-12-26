@@ -73,10 +73,33 @@ Use [article links](../sos-article-links/SKILL.md) for citation placement, desti
 
 ## Refresh a published article
 
+Use [editorial portfolio](../sos-editorial-portfolio/SKILL.md) when deciding
+which articles to refresh across a topic or locale.
+
 1. Record the current article URL, English source revision, and details in scope. Prioritize instructions, screenshots, links, claims, prices, and versions whose accuracy matters to the reader's task.
 2. Verify changed details against current primary sources and the named product or version. Keep historical figures and examples with their original context when still useful. Recheck instructions against the target version and label any steps you did not run.
 3. Keep the original publication date and public URL by default. Update `lastmod` under [rule 04](../../../.clinerules/04-article-front-matter-and-media.md) and check the rendered date under [rule 14](../../../.clinerules/14-xml-feed-and-sitemap-validation.md) when date output matters. If an approved move or consolidation gives the reader a replacement guide, record the old and new URLs and use [release validation](../sos-release-validation/SKILL.md) to verify the affected routes.
 4. Identify translated passages and links affected by the English changes. Use [article translation](../sos-translate-articles/SKILL.md) for locales in scope. Report any affected locales still carrying superseded guidance.
+
+## Benchmark reproducibility
+
+- Record the baseline, candidate, workload, input or dataset revision, versions,
+  configuration, and measured units. For repeated runs, record sample size and
+  aggregation, and retain representative raw results outside the article.
+- Verify units and calculations from source measurements. Match conditions in a
+  head-to-head claim or identify the difference in the text. Keep local runs,
+  external results, and estimates distinct. Use [charts](../sos-charts/SKILL.md)
+  or [graphs](../sos-graphs/SKILL.md) for a requested visualization.
+
+## Editorial review
+
+- Check the reader task, material claims, source dates, and unresolved assumptions
+  against the final revision. Verify changed instructions and state which steps
+  were exercised. Follow the article and link rules for factual or structural edits.
+- Check that titles, summaries, figures, captions, and examples support the same
+  claims. Use [rights and attribution](../sos-content-rights-and-attribution/SKILL.md)
+  for reused material. Record outstanding factual, privacy, rights, or locale
+  concerns against the relevant passage.
 
 ## Ahrefs-led article campaigns
 

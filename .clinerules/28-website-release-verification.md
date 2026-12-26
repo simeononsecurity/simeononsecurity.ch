@@ -15,6 +15,15 @@ Use the [release validation skill](../.agents/skills/sos-release-validation/SKIL
 - Verify the final page's content and canonical. Check affected locale alternates and sitemap entries under [rules 22](22-seo-metadata-and-structured-markup.md) and [14](14-xml-feed-and-sitemap-validation.md). When a listing changes, follow its next-page link and open the same paginated route directly.
 - Keep verification read-only unless the user authorizes the release action. A missing workflow run, stale response, or failed check does not authorize a push, dispatch, deployment, or cache purge.
 
+## Diagnose release incidents
+
+- Use [sos-site-incident-recovery](../.agents/skills/sos-site-incident-recovery/SKILL.md)
+  when a public route is broken, stale, or recovering from a failed rollout.
+  Identify the failing layer and a known-good artifact before proposing a change.
+- A prior Netlify deploy is a recovery candidate only after confirming its
+  availability and revision. Check pending production publishes when planning a
+  rollback. Verify public markers and affected routes after an authorized action.
+
 ## Verify public downloads
 
 - Use [sos-public-file-delivery](../.agents/skills/sos-public-file-delivery/SKILL.md)

@@ -8,6 +8,9 @@ description: "Verify SimeonOnSecurity website releases and public URL changes. T
 Read [rule 28](../../../.clinerules/28-website-release-verification.md) for deployment and route evidence. Use [Hugo validation](../sos-hugo-validation/SKILL.md) to choose the local render and inspect its output.
 
 Use [public file delivery](../sos-public-file-delivery/SKILL.md) when a rollout involves downloadable artifact bytes, response headers, or filename changes.
+Use [site CI maintenance](../sos-site-ci-maintenance/SKILL.md) for trigger or
+workflow changes and [site incident recovery](../sos-site-incident-recovery/SKILL.md)
+when diagnosing a failed or stale public rollout.
 
 1. Identify the source SHA, target host, affected paths and locales, and an expected marker for each material change. For route changes, record the old and new URLs and expected first and final responses.
 2. Read the workflow for the target. Locate its run for the source SHA and inspect the affected job results. Match that run to the generated branch revision or Pages artifact and the available hosting deployment evidence.

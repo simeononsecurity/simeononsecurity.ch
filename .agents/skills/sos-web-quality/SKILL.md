@@ -20,8 +20,20 @@ Read [Cline rule 27](../../../.clinerules/27-web-quality-and-lighthouse.md) for 
 | Best Practices, browser behavior, or changed client-side controls | [Hugo validation](../sos-hugo-validation/SKILL.md), [browser tools](../sos-build-browser-tool/SKILL.md) for affected utilities |
 | Service worker, manifest, cached content, or offline navigation | [PWA validation](../sos-pwa-validation/SKILL.md) |
 | Provider scripts, analytics, embed loading, CSP, or hosting proxies | [third-party integrations](../sos-third-party-integrations/SKILL.md) |
+| Event counts or provider reporting | [analytics measurement](../sos-analytics-measurement/SKILL.md) |
+| Contact or signup delivery | [form delivery](../sos-form-delivery/SKILL.md) |
 | Search metadata, hrefs, structured data (JSON-LD and HTML Microdata), and Google rich results | [SEO metadata](../sos-seo-metadata/SKILL.md), [article links](../sos-article-links/SKILL.md), [link previews](../sos-link-previews/SKILL.md) for social cards |
 | Agent discovery, forms, and registered tools | [agent discovery](../sos-agent-discovery/SKILL.md), [WebMCP](../sos-webmcp/SKILL.md) |
+
+## Browser regression and performance budgets
+
+- Choose browsers, viewports, and shared routes affected by the change. Repeat
+  the affected task on each, including keyboard, mobile wrapping, and relevant
+  error or empty states. Record the browser, viewport, route, and observed result.
+- Apply existing budgets in the owning workflow or rule. Compare baseline and
+  candidate under the same conditions for affected metrics, request count, and
+  transferred bytes. Where no budget exists, report measured deltas and known
+  sources. Record the device, cache, throttling, and sample count.
 
 ## Site search regression checks
 

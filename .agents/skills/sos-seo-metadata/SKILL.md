@@ -25,3 +25,5 @@ Use [web quality](../sos-web-quality/SKILL.md) for Lighthouse and cross-category
 
 Use [XML feed maintenance](../sos-xml-feed-maintenance/SKILL.md) when tracing sitemap entries, language alternates, or exclusions to their emitted XML.
 Use [crawler policy](../sos-crawler-policy/SKILL.md) for bot-specific access and for checking whether a crawler sees a page's indexing directive.
+Use [search indexing operations](../sos-search-indexing-operations/SKILL.md)
+when investigating provider submission, indexing, or canonical selection.

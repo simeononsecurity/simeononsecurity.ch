@@ -8,6 +8,8 @@ Use [sos-link-previews](../.agents/skills/sos-link-previews/SKILL.md) when
 checking the Open Graph or X image, crop, or image description for a shared URL.
 Use [sos-crawler-policy](../.agents/skills/sos-crawler-policy/SKILL.md) when
 changing or auditing crawler groups, indexing directives, or sitemap exclusions.
+Use [sos-search-indexing-operations](../.agents/skills/sos-search-indexing-operations/SKILL.md)
+to trace submission receipts or investigate missing URLs in search.
 
 | Surface | Owning source |
 |---|---|
@@ -20,6 +22,18 @@ changing or auditing crawler groups, indexing directives, or sitemap exclusions.
 - The head and Article schema default the canonical URL to `.Permalink` when `canonical` is absent or empty. Use a nonempty front-matter override only for a deliberate canonicalization decision. Verify one absolute canonical per normal indexable page. Distinct translated pages retain their locale's canonical URL. Cross-check sitemap entries, redirects, and any structured data URL identifying the same page.
 - Compare the HTML and sitemap alternate sets. Verify absolute final URLs, actual equivalent content, self-references and return links for the participating locales. If `x-default` appears, check its intended fallback. Use each locale's own production config and output to verify which alternates publish.
 - The `robotsdisallow` front-matter flag drives `noindex, nofollow` in the head. Audit crawl rules, sitemap inclusion, and hosting `X-Robots-Tag` headers as separate signals. When relying on `noindex` for public deindexing, verify crawler access to the directive.
+
+## Search submission evidence
+
+Check provider eligibility and the applicable property before submitting URLs.
+The [Google Indexing API](https://developers.google.com/search/apis/indexing-api/v3/quickstart)
+only supports eligible job postings and livestream pages. Use sitemaps and
+authorized Search Console inspection for ordinary articles. Keep a submission
+response separate from evidence of indexing or the selected canonical. Inspect
+the [submission workflow](../.github/workflows/sitemap_submission.yml) without
+dispatching it unless the user authorizes the operation.
+Check per-host result lines from [the IndexNow helper](../tools/indexnow_submit.py).
+The helper logs submission errors and its main function still returns zero.
 
 ## Structured markup
 

@@ -11,6 +11,10 @@ concept illustration, or
 [sos-inline-evidence](../.agents/skills/sos-inline-evidence/SKILL.md) for a
 sourced screenshot, photo, or diagram tied to a claim.
 
+Use [sos-content-rights-and-attribution](../.agents/skills/sos-content-rights-and-attribution/SKILL.md)
+when reusing external or contributed material. Verify permission for the
+intended use and preserve the required credit in the rendered output.
+
 ---
 
 ## The Core Rule: No 400-Word Desert

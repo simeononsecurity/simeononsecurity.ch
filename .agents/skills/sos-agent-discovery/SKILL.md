@@ -17,6 +17,17 @@ Maintain the [public website-use skill](../../../static/skills/simeononsecurity-
 
 Use [rule 06](../../../.clinerules/06-link-verification.md) to verify destinations, [SEO metadata](../sos-seo-metadata/SKILL.md) for canonical URLs or crawl directives, and [rule 14](../../../.clinerules/14-xml-feed-and-sitemap-validation.md) when a linked sitemap or feed needs repair.
 
+## Check the public catalog together
+
+- Trace the public skill URL across the [catalog](../../../static/well-known/ai-catalog.json),
+  [llms.txt](../../../static/llms.txt), and [llms-full.txt](../../../static/llms-full.txt).
+  Check resolved URLs, descriptions, types, and intended built files.
+- Verify advertised manifest paths, rewrites, and response MIME types under rule 23.
+  Use [public file delivery](../sos-public-file-delivery/SKILL.md) to compare
+  served bytes where live verification is in scope. Check referenced files directly.
+- Keep the public inventory scoped to approved artifacts, and report built-output
+  and hosted checks with their separate evidence.
+
 ## References
 
 - [llms.txt proposal](https://llmstxt.org/)

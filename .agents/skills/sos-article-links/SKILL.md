@@ -28,6 +28,17 @@ Before changing the HTTP settings file, [preserve your recovery options](/articl
 3. For an internal link, find the target bundle and read its front matter, including `url`, `slug` and aliases where present. Prefer the current permalink. Check the rendered destination and its actual `id` for fragments, including translated headings. Map root-relative downloads to the file under `static/`, or inspect the bundle resource when the download belongs to a page. Open the file to confirm its type and contents.
 4. If a reader encounters a redirect, challenge, sign-in wall or rate limit, distinguish the observed response from the destination's existence. Retry a public source with an available browser or Aperture reader. Replace a confirmed bad link with a verified equivalent when edits are requested. For a read-only audit, report the finding. Keep unresolved links visible in the handoff and keep verification logs outside the article.
 
+## Audit a batch for link rot
+
+1. List destinations from the selected source bundles and locale routes. Keep a
+   map from each distinct public URL to every referring page and fragment.
+2. Record status, redirect destination, checked date, and whether the destination
+   still supports the claim. Distinguish broken routes, missing anchors, changed
+   evidence, and transient blocks. Retry only ambiguous results with an appropriate reader.
+3. Rank fixes by reader impact. Verify replacement links and resulting prose
+   before authorized edits. Use [editorial portfolio](../sos-editorial-portfolio/SKILL.md)
+   when findings affect which articles need a broader refresh.
+
 ## Use the local checker when available
 
 From the website checkout, locate the optional local manifest checker at `reports/sensecap-m1-research-2026-09-12/check-links.py`. This ignored report script reads `article-urls.json` from its own directory, follows redirects and writes `link-validation.json` beside the script. Use a scratch copy and supply only the reviewed public HTTP(S) destinations in scope. Keep private, signed, and action URLs out of batch probes and third-party readers.
