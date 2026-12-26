@@ -48,6 +48,15 @@ Every ad generated for this site follows these rules:
   question or incomplete statement to drive clicks from people who are not yet ready
   to buy. This trades short-term conversion for long-term audience growth.
 
+## Public Advertising Examples and Templates
+
+Keep the fictional examples for `content/advertise/index.en.md` in
+`assets/img/ads/examples/` and the editable SVGs in `static/downloads/advertise/`.
+Use the Markdown image hook for the previews. The `figure` shortcode enforces a
+100 px minimum image height, which does not preserve the banner proportions.
+Check each example and SVG canvas against its listed size and verify the
+full-size and template URLs in the rendered page.
+
 ## HTML Ad Partial Standards
 
 Every brand ad partial (lazy, eager, eager-floating) must follow this structure:

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="468" height="60" viewBox="0 0 468 60">
+  <title>468 × 60 px ad template</title>
+  <desc>Editable ad layout. Replace the placeholders and remove the dashed margin guide before export.</desc>
+  <rect id="background" width="468" height="60" fill="#ffffff"/>
+  <rect id="margin-guide" x="6" y="6" width="456" height="48" fill="none" stroke="#718496" stroke-dasharray="4 3"/>
+  <g id="placeholders" font-family="Arial, sans-serif">
+    <text id="brand" x="14" y="19" font-size="11" font-weight="700" fill="#24364a">Your brand</text>
+    <text id="headline" x="14" y="43" font-size="19" font-weight="700" fill="#24364a">Your headline</text>
+    <g id="call-to-action">
+      <rect x="334" y="13" width="120" height="34" rx="5" fill="#dce8f1"/>
+      <text id="action-label" x="394.0" y="30.0" font-size="13" font-weight="700" fill="#24364a" text-anchor="middle" dominant-baseline="central">Your action</text>
+    </g>
+  </g>
+</svg>
