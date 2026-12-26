@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>AI-Beveiliging on simeononsecurity</title><image><url>https://nl.simeononsecurity.com/img/banner.webp</url><title>AI-Beveiliging on simeononsecurity</title><link>https://nl.simeononsecurity.com/genre/ai-beveiliging/</link></image><link>https://nl.simeononsecurity.com/genre/ai-beveiliging/</link><description>Recent content in AI-Beveiliging on simeononsecurity</description><generator>1337 H4X0R RSS GENERATOR</generator><language>nl</language><lastBuildDate>Wed, 21 Oct 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://nl.simeononsecurity.com/genre/ai-beveiliging/index.xml" rel="self" type="application/rss+xml"/><item><title>Les 1: Hermes Agent voor beveiliging en automatisering: profielen, skills en bots uitgelegd</title><link>https://nl.simeononsecurity.com/hermes-local-ai-broker-course/01-hermes-agent-overview/</link><pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate><category>
+"Kunstmatige intelligentie"
+, "Automatisering"
+, "Zelf gehost"
+, "AI-beveiliging"</category><guid>https://nl.simeononsecurity.com/hermes-local-ai-broker-course/01-hermes-agent-overview/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+Begrijp Hermes Agent en zijn onderdelen: profielen, skills, geheugen, bots, de gateway en het kanbanbord. Leer wanneer het persistente model beter werkt dan een CLI-codeeragent per project.</description><enclosure url="https://nl.simeononsecurity.com/img/cover/hermes-agent-overview-security-automation.webp" length="151304" type="image/webp"/></item><item><title>Beste AI-agentharnassen in 2026: kies op basis van je workflow</title><link>https://nl.simeononsecurity.com/articles/best-ai-agent-harnesses/</link><pubDate>Tue, 06 Oct 2026 00:00:00 +0000</pubDate><category>
+"Kunstmatige intelligentie"
+, "Softwareontwikkeling"
+, "AI-beveiliging"</category><guid>https://nl.simeononsecurity.com/articles/best-ai-agent-harnesses/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+Vergelijk Deep Agents, Claude Agent SDK, OpenAI Agents SDK, Pydantic AI, Pi en LangGraph op tooluitvoering, geheugen, herstel en integratie-inspanning.</description><enclosure url="https://nl.simeononsecurity.com/img/cover/ai-agent-execution-components.webp" length="228402" type="image/webp"/></item><item><title>Meta’s Context Language Models: beter agentgeheugen, geen einde aan hallucinaties</title><link>https://nl.simeononsecurity.com/articles/context-language-models-agent-memory-hallucinations/</link><pubDate>Tue, 06 Oct 2026 00:00:00 +0000</pubDate><category>
+"Kunstmatige intelligentie"
+, "AI-agenten"
+, "Lokale AI"
+, "AI-beveiliging"</category><guid>https://nl.simeononsecurity.com/articles/context-language-models-agent-memory-hallucinations/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+Hoe Context Language Models agentgeheugen bewerken, wat benchmarks aantonen en hoe cachekosten, modelcapaciteit en onbetrouwbare notities de betrouwbaarheid beïnvloeden.</description><enclosure url="https://nl.simeononsecurity.com/img/cover/context-language-models-editable-memory.webp" length="81084" type="image/webp"/></item><item><title>CompTIA SecAI+ (CY0-001)</title><link>https://nl.simeononsecurity.com/secai-plus/basic-ai-concepts/</link><pubDate>Wed, 01 Jan 2025 00:00:00 +0000</pubDate><category>
+"CompTIA SecAI+ cursus"
+, "AI-concepten"
+, "Machine learning"
+, "Deep learning"
+, "Grote taalmodellen"
+, "Generatieve AI"
+, "Gegevensbeheer"
+, "AI-beveiliging"
+, "CY0-001"
+, "Kunstmatige intelligentie"</category><guid>https://nl.simeononsecurity.com/secai-plus/basic-ai-concepts/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+Beheers de basisconcepten van AI voor het CompTIA SecAI+ CY0-001-examen. Leer machine learning, deep learning, transformers, taalmodellen, prompt engineering, modeloptimalisatie, gegevensbeveiliging, RAG en de veilige AI-levenscyclus.</description><enclosure url="https://nl.simeononsecurity.com/img/cover/futuristic-data-center-cloud-computing-illustration.webp" length="365468" type="image/webp"/></item><item><title>CompTIA SecAI+ (CY0-001): AI-systemen beveiligen</title><link>https://nl.simeononsecurity.com/secai-plus/securing-ai-systems/</link><pubDate>Wed, 01 Jan 2025 00:00:00 +0000</pubDate><category>
+"CompTIA SecAI+ cursus"
+, "AI-systemen beveiligen"
+, "Adversariële machine learning"
+, "LLM-beveiliging"
+, "AI-dreigingen"
+, "MITRE ATLAS"
+, "OWASP"
+, "AI-beveiliging"
+, "CY0-001"
+, "Cyberbeveiliging"</category><guid>https://nl.simeononsecurity.com/secai-plus/securing-ai-systems/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+Beheers het beveiligen van AI-systemen voor het CompTIA SecAI+ CY0-001-examen. Leer kaders voor AI-dreigingsmodellering, model- en gatewaycontroles, toegangscontroles, gegevensbescherming, monitoring en auditing, en verdediging tegen adversariële aanvallen zoals promptinjectie en modelvergiftiging.</description><enclosure url="https://nl.simeononsecurity.com/img/cover/comptia-secai-plus-securing-ai-systems.webp" length="281158" type="image/webp"/></item></channel></rss>
