@@ -1,12 +1,18 @@
 # Practice-Test Question Generation Logic
 
-This rule defines how the `static/quiz-dicts/<examdict>.json` question banks are built. Every
-exam practice test on this site is generated the same way so the banks stay large, deterministic,
-and consistent. Use the SecOT+ (`secotplusdict.json`) and SecAI+ (`secaiplusdict.json`) banks and
-their generator scripts as the canonical reference.
+This rule describes the standard generated question banks under
+`static/quiz-dicts/<examdict>.json`. Use the SecOT+ and SecAI+ banks and their
+generator sources when available as references for that format.
 
 Use [sos-build-course](../.agents/skills/sos-build-course/SKILL.md) when
-generating or revising a practice bank, its answer keys, or its quiz layout.
+building a certification course. Use
+[sos-quiz-bank-maintenance](../.agents/skills/sos-quiz-bank-maintenance/SKILL.md)
+to update or audit an existing bank and its runtime mapping.
+
+Existing banks differ. For example, the General Security+ answer keys differ
+from the SY0-801 format, and the CCNA bank omits `reasoning`. Check the
+active quiz layout and existing bank before selecting schema checks. Keep
+legacy data compatible with its reader unless the request includes migration.
 
 ## Question Bank JSON Schema
 

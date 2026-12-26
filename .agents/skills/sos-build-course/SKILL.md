@@ -20,6 +20,8 @@ Clone a functioning quiz layout and replace every dictionary reference and analy
 
 Verify both listing edits on disk and check every hub/domain/practice-test link. Generate missing media through `sos-content-media`. Follow rule 08 for build scope; local quiz activation differs from production, so distinguish template rendering from live quiz behavior.
 
+Use [quiz bank maintenance](../sos-quiz-bank-maintenance/SKILL.md) for bank-only updates, coverage checks, or a mismatch between a practice test and its JSON.
+
 ## Implementation course workflow
 
 Inspect the hub, affected lessons, lab sources, and answer keys together. Preserve the shared scenario and give each lesson its own worked artifact and completion check. Correct contradictory claims across prose, tables, exercises, and solutions. Keep expected outcomes separate from observed results.

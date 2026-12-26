@@ -13,3 +13,5 @@ Use [rule 20](../../../.clinerules/20-noncertification-course-hubs-and-labs.md) 
 4. Confirm the lesson and capstone link to the intended object and give consistent instructions, expected results, and evaluation criteria. If download routing changed, follow [Hugo validation](../sos-hugo-validation/SKILL.md) and check the rendered link and served object. Record the tested files, fixture outcomes, exit codes, and any step still unverified.
 
 For example, the [Secure CI/CD lab](../../../static/downloads/secure-cicd-lab/README.md) directs learners to run `verify_release.py` with the good and tampered fixtures. Check the documented pass message for the former and the mismatch message and exit code `1` for the latter.
+
+Use [public file delivery](../sos-public-file-delivery/SKILL.md) when checking the deployed download's filename, redirects, headers, or bytes.

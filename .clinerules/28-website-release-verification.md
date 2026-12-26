@@ -14,3 +14,15 @@ Use the [release validation skill](../.agents/skills/sos-release-validation/SKIL
 - For a move, record each affected old and new URL before editing. Inspect Hugo aliases, [`static/_redirects`](../static/_redirects), and host-specific rule order. Verify the expected first response and the final destination. A `200` rewrite keeps the original address. An HTTP redirect changes it. For a Hugo alias, inspect the generated alias document and verify its destination in the browser.
 - Verify the final page's content and canonical. Check affected locale alternates and sitemap entries under [rules 22](22-seo-metadata-and-structured-markup.md) and [14](14-xml-feed-and-sitemap-validation.md). When a listing changes, follow its next-page link and open the same paginated route directly.
 - Keep verification read-only unless the user authorizes the release action. A missing workflow run, stale response, or failed check does not authorize a push, dispatch, deployment, or cache purge.
+
+## Verify public downloads
+
+- Use [sos-public-file-delivery](../.agents/skills/sos-public-file-delivery/SKILL.md)
+  when adding, replacing, moving, or verifying a downloadable file.
+- Check the existing URL and effective cache policy before replacing a file.
+  Follow the filename versioning convention for long-cached downloads in
+  [`netlify.toml`](../netlify.toml). For a scope-limited edit that preserves
+  the name and format, keep the requested URL and account for the existing cache.
+- Verify the rendered download destination, the emitted file, and the public
+  response at their respective stages. Compare the served bytes with the verified
+  built file when live delivery is in scope.

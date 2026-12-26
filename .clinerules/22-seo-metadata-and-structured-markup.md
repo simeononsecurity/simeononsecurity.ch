@@ -6,6 +6,8 @@ Use the [SEO metadata skill](../.agents/skills/sos-seo-metadata/SKILL.md) for au
 
 Use [sos-link-previews](../.agents/skills/sos-link-previews/SKILL.md) when
 checking the Open Graph or X image, crop, or image description for a shared URL.
+Use [sos-crawler-policy](../.agents/skills/sos-crawler-policy/SKILL.md) when
+changing or auditing crawler groups, indexing directives, or sitemap exclusions.
 
 | Surface | Owning source |
 |---|---|

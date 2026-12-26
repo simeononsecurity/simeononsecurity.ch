@@ -24,3 +24,4 @@ Read the [SEO Cline rule](../../../.clinerules/22-seo-metadata-and-structured-ma
 Use [web quality](../sos-web-quality/SKILL.md) for Lighthouse and cross-category audit evidence. Read [Google Article structured data](https://developers.google.com/search/docs/appearance/structured-data/article) when a report flags author, image, headline, or date fields.
 
 Use [XML feed maintenance](../sos-xml-feed-maintenance/SKILL.md) when tracing sitemap entries, language alternates, or exclusions to their emitted XML.
+Use [crawler policy](../sos-crawler-policy/SKILL.md) for bot-specific access and for checking whether a crawler sees a page's indexing directive.
