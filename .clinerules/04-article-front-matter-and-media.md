@@ -12,6 +12,12 @@ when scoping cover and inline assets, and
 [sos-link-previews](../.agents/skills/sos-link-previews/SKILL.md) when verifying
 the image and image description a shared URL exposes.
 
+Use [sos-article-updater](../.agents/skills/sos-article-updater/SKILL.md) for
+published-article freshness and [sos-opsec-review](../.agents/skills/sos-opsec-review/SKILL.md)
+for sensitive details in front matter, rendered output, and media.
+Use [sos-freshness-review](../.agents/skills/sos-freshness-review/SKILL.md)
+for an independent, report-only check of versions, dates, instructions, or prices.
+
 ## Front Matter
 
 Front matter is always **YAML**, delimited by `---` ... `---`. Never use TOML (`+++`). Keys:

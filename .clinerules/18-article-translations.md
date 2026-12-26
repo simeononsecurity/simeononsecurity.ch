@@ -5,6 +5,8 @@ when adding locales, repairing translations, syncing an English revision, or
 auditing article bundles. Use
 [sos-site-localization](../.agents/skills/sos-site-localization/SKILL.md) when
 the translated text belongs to a shared menu, control, or status message.
+Use [sos-translation-quality-review](../.agents/skills/sos-translation-quality-review/SKILL.md)
+for an independent review of a specific English and locale snapshot.
 
 ## Select Pages From Traffic Evidence
 

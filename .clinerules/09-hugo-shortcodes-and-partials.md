@@ -7,6 +7,8 @@ in detail; this file covers the full inventory.
 
 Use [Hugo layout changes](../.agents/skills/sos-hugo-layout-changes/SKILL.md)
 to trace the active template and verify changes to shared partials and layouts.
+Use [sos-hugo-output-review](../.agents/skills/sos-hugo-output-review/SKILL.md)
+for an independent review of rendered output from an assigned revision.
 
 ---
 

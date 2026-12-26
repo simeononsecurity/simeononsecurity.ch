@@ -75,6 +75,8 @@ Use [article links](../sos-article-links/SKILL.md) for citation placement, desti
 
 Use [editorial portfolio](../sos-editorial-portfolio/SKILL.md) when deciding
 which articles to refresh across a topic or locale.
+Use [article updater](../sos-article-updater/SKILL.md) for a focused freshness
+audit or update to a selected published article.
 
 1. Record the current article URL, English source revision, and details in scope. Prioritize instructions, screenshots, links, claims, prices, and versions whose accuracy matters to the reader's task.
 2. Verify changed details against current primary sources and the named product or version. Keep historical figures and examples with their original context when still useful. Recheck instructions against the target version and label any steps you did not run.
@@ -114,36 +116,63 @@ Use this section only when the user requests an article batch or Ahrefs-led sele
 
 ## Reviewer subagent dispatch
 
-Treat reviewer roles as independent subagent work, not as a checklist for the parent agent to simulate. When this skill is invoked for a campaign, a substantial article, an explicit review request, or from a goal loop, spawn the requested reviewer roles as separate subagents before declaring the work complete. A goal loop does not replace reviewer dispatch.
+Use [website review](../sos-website-review/SKILL.md) and [rule 32](../../../.clinerules/32-website-review.md)
+when assigning independent reviews. For a campaign, substantial article,
+explicit review request, or goal loop, dispatch the roles required by the
+assignment and the matrix through the approved AgentRelay workflow.
 
-Dispatch one focused subagent per independent reviewer role. Dispatch independent roles in parallel. Do not ask one subagent to impersonate multiple reviewers. Give each subagent the final article snapshot, evidence matrix, applicable rules, precise role, acceptance criteria, and read-only constraints. Require a verdict and findings with file or line references.
+Assign one focused job per independent reviewer role. Give each reviewer the
+same article snapshot, permitted evidence, applicable rules, precise role,
+acceptance criteria, and read-only scope. Queue independent roles together
+where capacity permits.
 
-The parent agent integrates approved changes, records every reviewer verdict, checks for conflicts, validates the resulting files, and dispatches re-reviews for every role affected by a change. If available agent slots require batching, preserve separate role reports and do not declare completion until every requested role has reviewed the final version. Reviewer subagents must not edit the article unless the task explicitly assigns them an editing role.
+The coordinator integrates approved changes, records separate verdicts, checks
+conflicts, verifies the resulting files, and reassigns affected roles for the
+final version. Track unavailable reviews under rule 32. Editing requires an
+explicit editing assignment.
 
 ## Reviewer matrix
 
-The default campaign review includes a beginner reader, SEO reviewer, fact checker, instructor, mid-level reader, and expert reader.
+### Default campaign reviewers
 
-The beginner reader checks comprehension. The SEO reviewer checks intent, metadata, links, and overlap. The fact checker verifies claims and commands. The instructor checks teaching quality. The mid-level reader checks immediate utility. The expert checks depth and tradeoffs.
+| Reviewer | Skill | Assignment |
+|---|---|---|
+| Beginner reader | [sos-beginner-reader](../sos-beginner-reader/SKILL.md) | First-use comprehension, prerequisites, and first successful action |
+| SEO reviewer | [sos-seo-review](../sos-seo-review/SKILL.md) | Search-facing copy, metadata, links, canonicals, and markup |
+| Fact checker | [sos-fact-checker](../sos-fact-checker/SKILL.md) | Material claims, supporting passages, versions, and measurements |
+| Instructor | [sos-course-review](../sos-course-review/SKILL.md) | Instruction, examples, practice, and assessment alignment |
+| Mid-level reader | [sos-mid-level-reader](../sos-mid-level-reader/SKILL.md) | Practical utility, validation, and common failure paths |
+| Expert reader | [sos-expert-reader](../sos-expert-reader/SKILL.md) | Depth, assumptions, limits, and tradeoffs |
 
-Add these reviewers for most substantial articles:
+### Reviewers for most substantial articles
 
-1. Source provenance reviewer. Maps material claims to sources. Checks source freshness, attribution, transcript limitations, estimates, and unsupported conclusions.
-2. Reproducibility reviewer. Checks commands in a safe environment or against a controlled fixture. Verifies versions, flags, expected output, permissions, failure handling, and destructive risk.
-3. Hugo output reviewer. Checks front matter, shortcodes, rendered HTML, canonical metadata, the matching JSON-LD and HTML Microdata, TOC output, image paths, video output, and interactive artifacts.
+| Reviewer | Skill | Assignment |
+|---|---|---|
+| Source provenance reviewer | [sos-source-provenance-review](../sos-source-provenance-review/SKILL.md) | Original sources, attribution, methods, and transcript limitations |
+| Reproducibility reviewer | [sos-reproducibility-review](../sos-reproducibility-review/SKILL.md) | Prerequisites, safe checks, expected and observed output, and benchmark conditions |
+| Hugo output reviewer | [sos-hugo-output-review](../sos-hugo-output-review/SKILL.md) | Front matter, rendered markup, assets, anchors, embeds, and interactive output |
 
-Add these reviewers according to the article type:
+### Reviewers by article type
 
-4. Accessibility reviewer. Checks heading order, alt text accuracy, table readability, link labels, color dependence, and mobile scanning.
-5. Security and safety reviewer. Checks insecure defaults, dangerous commands, secret leakage, missing warnings, and unsupported security promises. Use for security, operations, networking, and system administration content.
-6. Media truth reviewer. Checks covers and figures for invented commands, fake terminal output, unsupported benchmarks, misleading labels, incorrect alt text, and missing attribution.
-7. Translation quality reviewer. Checks language-specific fluency, technical meaning, script usage, preserved markup, and English-copy leakage. Review language groups rather than pretending one reviewer validates every language.
-8. Freshness reviewer. Checks versions, deprecations, lastmod, dated metrics, changing prices, current product behavior, and future update triggers.
-9. Search intent reviewer. For large campaigns, split this from on-page SEO. Check cannibalization, search intent, article boundaries, title promises, aliases, and internal-link placement.
-10. Readability and skimmability reviewer. Read the article as a human reader. Reject walls of text, long paragraphs, weak section breaks, vague headings, dense tables, missing emphasis, and poor visual rhythm. Request tables, figures, videos, inline links, bold terms, italic callouts, or code blocks when each addition improves comprehension. Confirm the bold and italic layer reconstructs the article's main points during a fast scan. Apply rules 03 and 11 instead of adding decoration without reader value.
-11. Bloom's taxonomy reviewer. First identify whether the article teaches, explains, guides, compares, evaluates, or asks the reader to create something. Map each major section to the intended cognitive level. For education-focused content, check progression from definition and understanding through application, analysis, evaluation, and creation when the topic requires it. Request missing explanations, worked actions, comparisons, exercises, decision criteria, or next steps. Do not force educational scaffolding into a reference page or a narrowly factual news item.
+| Reviewer | Skill | Assignment |
+|---|---|---|
+| Accessibility reviewer | [sos-accessibility-review](../sos-accessibility-review/SKILL.md) | Headings, alternatives, labels, focus, reflow, and interaction |
+| Security and safety reviewer | [sos-security-safety-review](../sos-security-safety-review/SKILL.md) | Unsafe defaults, risky operations, excessive permissions, and omitted safeguards |
+| Media truth reviewer | [sos-media-evidence-review](../sos-media-evidence-review/SKILL.md) | Source fidelity, labels, captions, and unsupported visual claims |
+| Translation quality reviewer | [sos-translation-quality-review](../sos-translation-quality-review/SKILL.md) | Locale fluency, technical meaning, preserved markup, and English fallback |
+| Freshness reviewer | [sos-freshness-review](../sos-freshness-review/SKILL.md) | Changing versions, dates, prices, and behavior |
+| Search intent reviewer | [sos-search-intent-review](../sos-search-intent-review/SKILL.md) | Query intent, overlap, title promises, aliases, and link placement |
+| Readability and skimmability reviewer | [sos-article-readability](../sos-article-readability/SKILL.md) | Structure, emphasis, explanations, and scan quality |
+| Bloom's taxonomy reviewer | [sos-blooms-taxonomy-review](../sos-blooms-taxonomy-review/SKILL.md) | Cognitive demand, progression, and activity fit |
 
-Every reviewer receives the final article snapshot, the evidence matrix, applicable rules, and a role-specific acceptance rubric. Every report returns `APPROVE` or `CHANGES REQUIRED`, findings with severity and file or line references, supporting evidence, required corrections, and re-review status. Do not claim approval from an agent that did not review the final version.
+Assign specific locales for translation review. For large campaigns, keep
+search intent and on-page SEO as separate assignments. Use
+[OPSEC review](../sos-opsec-review/SKILL.md) when the assignment includes
+sensitive data exposure. Use [article updater](../sos-article-updater/SKILL.md)
+when the assignment includes applying an approved freshness correction.
+
+Use the verdict and evidence format in rule 32 for the final revision. Record
+the status of any re-review and the exact scope it covered.
 
 ## Acceptance and finish
 

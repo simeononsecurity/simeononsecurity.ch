@@ -10,6 +10,13 @@ checking claims, internal destinations, downloads, or heading fragments. Use
 [sos-release-validation](../.agents/skills/sos-release-validation/SKILL.md)
 when verifying an approved public URL move or redirect.
 
+Use [sos-fact-checker](../.agents/skills/sos-fact-checker/SKILL.md) when
+checking whether cited evidence supports material claims. Use
+[sos-reproducibility-review](../.agents/skills/sos-reproducibility-review/SKILL.md)
+when the assignment requires reviewing a procedure or benchmark result.
+Use [sos-source-provenance-review](../.agents/skills/sos-source-provenance-review/SKILL.md)
+when tracing citations, transcripts, or datasets to their original source.
+
 Use [rule 27](27-web-quality-and-lighthouse.md) for Lighthouse link findings
 and [rule 22](22-seo-metadata-and-structured-markup.md) for canonical URLs.
 

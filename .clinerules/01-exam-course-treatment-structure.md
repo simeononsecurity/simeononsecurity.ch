@@ -6,6 +6,8 @@ sets as the canonical reference for every convention below.
 
 Use [sos-build-course](../.agents/skills/sos-build-course/SKILL.md) when
 creating or revising a certification course, its hub, or its practice test.
+Use [sos-course-review](../.agents/skills/sos-course-review/SKILL.md) for
+an independent check of lesson progression and exam objective alignment.
 
 Pick a short, lowercase, hyphenated `<exam>` slug (for example `secot-plus`, `secai-plus`,
 `cysa-plus`). Reuse it consistently across all four pieces.

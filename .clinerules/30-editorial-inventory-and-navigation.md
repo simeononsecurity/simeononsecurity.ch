@@ -5,6 +5,9 @@ to prioritize refreshes, consolidation, or retirement across published content.
 Use [sos-editorial-navigation](../.agents/skills/sos-editorial-navigation/SKILL.md)
 when selecting homepage cards, course links, related content, or calls to action.
 
+Use [sos-search-intent-review](../.agents/skills/sos-search-intent-review/SKILL.md)
+when assessing overlapping reader tasks or query intent across specific pages.
+
 - Group localized URLs by source bundle and resolve older routes through the
   current slug and aliases. Record the reader task, evidence of overlap or staleness,
   and affected locales. Keep estimates separate from measured visits. Handle edits

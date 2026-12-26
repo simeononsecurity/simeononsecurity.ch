@@ -7,6 +7,8 @@ governs prose voice for the whole site and still applies here.
 
 Use [sos-write-writeup](../.agents/skills/sos-write-writeup/SKILL.md) to turn
 supplied challenge material into a writeup or revise an existing one.
+Use [sos-opsec-review](../.agents/skills/sos-opsec-review/SKILL.md) to review
+publication redactions across the walkthrough, media, and downloads.
 
 **A writeup reads like a person casually explaining how they solved the challenge,
 not like an incident report or an audit log.** Use the existing

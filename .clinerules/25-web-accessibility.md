@@ -4,6 +4,8 @@ Use [sos-accessibility](../.agents/skills/sos-accessibility/SKILL.md) when desig
 
 Use [site localization](../.agents/skills/sos-site-localization/SKILL.md) for
 shared interface text, menu destinations, and locale fallback checks.
+Use [sos-accessibility-review](../.agents/skills/sos-accessibility-review/SKILL.md)
+for an independent review of a specific page or reader task.
 
 ## Content and controls
 

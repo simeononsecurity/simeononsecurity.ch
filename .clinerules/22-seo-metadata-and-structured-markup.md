@@ -10,6 +10,8 @@ Use [sos-crawler-policy](../.agents/skills/sos-crawler-policy/SKILL.md) when
 changing or auditing crawler groups, indexing directives, or sitemap exclusions.
 Use [sos-search-indexing-operations](../.agents/skills/sos-search-indexing-operations/SKILL.md)
 to trace submission receipts or investigate missing URLs in search.
+Use [sos-seo-review](../.agents/skills/sos-seo-review/SKILL.md) for an independent
+review of titles, canonicals, locale alternates, links, or markup.
 
 | Surface | Owning source |
 |---|---|

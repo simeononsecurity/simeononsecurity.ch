@@ -36,6 +36,9 @@ Use [PDFs](../sos-pdfs/SKILL.md) for a requested handout or [PowerPoints](../sos
 
 ## Finish
 
+Use [course review](../sos-course-review/SKILL.md) when assigning an independent
+instructor or assessment review.
+
 Report changed course pieces, question counts or lab checks, link/media validation, and actual render scope. Keep generated site output out of commits. Include maintained source banks and intended downloadable artifacts when requested, not temporary build files.
 
 Use [web quality](../sos-web-quality/SKILL.md) for shared course templates and browser audits. Use [accessibility](../sos-accessibility/SKILL.md) for learner flows and [SEO metadata](../sos-seo-metadata/SKILL.md) for course structured data.

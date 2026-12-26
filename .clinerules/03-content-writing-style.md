@@ -11,6 +11,16 @@ for lessons and practice-test explanations, and
 [sos-write-writeup](../.agents/skills/sos-write-writeup/SKILL.md) for
 writeups based on supplied challenge material.
 
+Use [sos-article-readability](../.agents/skills/sos-article-readability/SKILL.md)
+for an independent reader pass and [sos-course-review](../.agents/skills/sos-course-review/SKILL.md)
+when the assignment checks instructional progression.
+Use [sos-beginner-reader](../.agents/skills/sos-beginner-reader/SKILL.md) for
+first-use comprehension, [sos-mid-level-reader](../.agents/skills/sos-mid-level-reader/SKILL.md)
+for practitioner use, and [sos-expert-reader](../.agents/skills/sos-expert-reader/SKILL.md)
+for technical depth and tradeoffs. Use
+[sos-blooms-taxonomy-review](../.agents/skills/sos-blooms-taxonomy-review/SKILL.md)
+when the assignment checks cognitive demand and activity fit.
+
 ---
 
 ## Voice and Sentence Rules

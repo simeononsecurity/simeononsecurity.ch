@@ -14,6 +14,7 @@ Inventory the supplied files, commands, findings, and final result. Preserve the
 Use rule 12's compact first-person format, provided-files section, walkthrough, and result block. Split commands from output in new code blocks. Avoid formal audit metadata, tool-selection rationales, numbered meta-headings, and an added Key Takeaways recap.
 
 Redact scored answers and identifying values using the canonical placeholders while preserving the real command and surrounding output. Check for remaining fragments, not only a full-value match. Do not expose secrets or real infrastructure details.
+Use [OPSEC review](../sos-opsec-review/SKILL.md) for a dedicated publication redaction pass.
 
 Use [article links](../sos-article-links/SKILL.md) to verify new source links and local asset references. Use [content media](../sos-content-media/SKILL.md) for requested covers or illustrations and [inline evidence](../sos-inline-evidence/SKILL.md) for supplied challenge screenshots. Preserve authentic challenge evidence. Compare the final writeup against the supplied solve step by step. Validate front matter, code fences, redaction, and targeted rendering as required by rule 08.
 

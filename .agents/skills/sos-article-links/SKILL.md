@@ -61,6 +61,7 @@ Use $sos-article-links for [ARTICLE PATH] in [audit-only / edit] mode. For each 
 
 ## Companion skills
 
+- Use [fact checker](../sos-fact-checker/SKILL.md) for an independent claim-to-source review.
 - Use [article writing](../sos-write-article/SKILL.md) when the evidence requires a substantive revision to the surrounding prose.
 - Use [Hugo validation](../sos-hugo-validation/SKILL.md) for ambiguous permalinks, translated fragments or unexpected rendered link attributes.
 - Use [content media](../sos-content-media/SKILL.md) for a broken figure resource, and [link previews](../sos-link-previews/SKILL.md) for a wrong sharing-card image.

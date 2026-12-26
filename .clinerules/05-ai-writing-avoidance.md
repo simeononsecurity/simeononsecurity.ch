@@ -10,6 +10,8 @@ For the prose review, use
 and guides, [sos-build-course](../.agents/skills/sos-build-course/SKILL.md) on
 lessons and quiz explanations, or
 [sos-write-writeup](../.agents/skills/sos-write-writeup/SKILL.md) on writeups.
+Use [sos-article-readability](../.agents/skills/sos-article-readability/SKILL.md)
+when assigning a separate reader pass for clarity and skimmability.
 
 Rule 03 covers structure (em dashes, semicolons, bold/italic usage). This rule
 covers the word-level and phrase-level signals that trained readers immediately

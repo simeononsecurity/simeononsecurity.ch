@@ -15,6 +15,9 @@ Use [sos-content-rights-and-attribution](../.agents/skills/sos-content-rights-an
 when reusing external or contributed material. Verify permission for the
 intended use and preserve the required credit in the rendered output.
 
+Use [sos-media-evidence-review](../.agents/skills/sos-media-evidence-review/SKILL.md)
+for an independent check of a visual against its source and accompanying claim.
+
 ---
 
 ## The Core Rule: No 400-Word Desert

@@ -3,6 +3,8 @@
 Use [sos-web-quality](../.agents/skills/sos-web-quality/SKILL.md) to coordinate
 Lighthouse, web standards, and cross-category checks. Follow [rule 08](08-clinerules-maintenance.md)
 and [Hugo validation](../.agents/skills/sos-hugo-validation/SKILL.md) to scope the build.
+Use [sos-website-review](../.agents/skills/sos-website-review/SKILL.md) when
+assigning independent reviewers to specific audit findings or site surfaces.
 
 Use [sos-pwa-validation](../.agents/skills/sos-pwa-validation/SKILL.md) for
 service worker, manifest, and offline behavior. Use

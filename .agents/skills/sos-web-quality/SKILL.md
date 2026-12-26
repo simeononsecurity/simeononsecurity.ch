@@ -7,6 +7,9 @@ description: "Plan, run, and verify Lighthouse and web standards audits for the 
 
 Read [Cline rule 27](../../../.clinerules/27-web-quality-and-lighthouse.md) for site targets, evidence requirements, and routing. Use the specialist skill for a single finding. Load this skill when running Lighthouse or coordinating checks across categories.
 
+Use [website review](../sos-website-review/SKILL.md) to assign independent
+reviewers across content, build output, and public behavior.
+
 1. Record the reported URL or source revision, page type, locale, viewport, affected state, and audit IDs. For shared changes, sample affected page types, include a translated route when available, and choose a neighboring route for comparison. Add a paginated URL when changing listing templates.
 2. Use [Hugo validation](../sos-hugo-validation/SKILL.md) to render the appropriate config and inspect the shipped output. Record whether each run used a local build, preview, or public deployment. Compare runs against the same fixture, including browser, Lighthouse version, preset, throttling, cache, and consent state.
 3. Run applicable categories from the [Chrome Lighthouse documentation](https://developer.chrome.com/docs/lighthouse). Use Chrome DevTools for interactive audits or an installed Lighthouse CLI for repeatable navigation audits. A CLI example appears in rule 27. Save HTML or JSON evidence outside the repository. Record unavailable categories, manual audits, and audits marked not applicable.
