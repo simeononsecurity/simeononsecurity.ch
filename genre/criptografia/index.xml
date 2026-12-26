@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Criptografia on simeononsecurity</title><image><url>https://ca.simeononsecurity.com/img/banner.webp</url><title>Criptografia on simeononsecurity</title><link>https://ca.simeononsecurity.com/genre/criptografia/</link></image><link>https://ca.simeononsecurity.com/genre/criptografia/</link><description>Recent content in Criptografia on simeononsecurity</description><generator>1337 H4X0R RSS GENERATOR</generator><language>ca</language><lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://ca.simeononsecurity.com/genre/criptografia/index.xml" rel="self" type="application/rss+xml"/><item><title>Criptografia postquàntica i RSA: què cal migrar i què encara en bloqueja el desplegament</title><link>https://ca.simeononsecurity.com/articles/post-quantum-cryptography-rsa-migration/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><category>
+"Criptografia"
+, "Ciberseguretat"</category><guid>https://ca.simeononsecurity.com/articles/post-quantum-cryptography-rsa-migration/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+Compara els riscos quàntics per a RSA i AES, revisa les estimacions d’atac a RSA-2048 i planifica una migració postquàntica tenint en compte TLS, el suport dels proveïdors i FIPS 140-3.</description><enclosure url="https://ca.simeononsecurity.com/img/cover/post-quantum-cryptography-rsa-migration.webp" length="107862" type="image/webp"/></item><item><title>I si RSA es trenqués avui?</title><link>https://ca.simeononsecurity.com/articles/what-if-rsa-were-broken-today/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><category>
+"Criptografia"
+, "Resposta a incidents"</category><guid>https://ca.simeononsecurity.com/articles/what-if-rsa-were-broken-today/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+Descobreix què podria exposar un trencament pràctic de RSA, quines sessions TLS conservarien la confidencialitat i com recuperar certificats, tokens i sistemes de signatura.</description><enclosure url="https://ca.simeononsecurity.com/img/cover/what-if-rsa-were-broken-today.webp" length="55404" type="image/webp"/></item><item><title>Funcions C# insegures: pràctiques de programació segura</title><link>https://ca.simeononsecurity.com/articles/unsafe-c-sharp-functions-secure-coding-practices/</link><pubDate>Mon, 25 Sep 2023 00:00:00 +0000</pubDate><category>
+"Desenvolupament de programari"
+, "Programació en C#"
+, "Ciberseguretat"
+, "Seguretat del codi"
+, "Programació segura"
+, "Bones pràctiques de programació"
+, "Vulnerabilitats de programari"
+, "Criptografia"
+, "Desenvolupament web"
+, "Seguretat d’aplicacions"</category><guid>https://ca.simeononsecurity.com/articles/unsafe-c-sharp-functions-secure-coding-practices/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+Alternatives segures a les funcions C# insegures. Aprèn a identificar els riscos per a la seguretat de la memòria i a substituir les operacions vulnerables.</description><enclosure url="https://ca.simeononsecurity.com/img/cover/secure-coding-shield.webp" length="94088" type="image/webp"/></item></channel></rss>
