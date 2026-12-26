@@ -4,6 +4,13 @@ This rule documents when, where, and how to add inline images to existing articl
 and new content on this site. The goal is to prevent walls of text and give readers
 a visual anchor every 400 words or fewer.
 
+Use [sos-content-media](../.agents/skills/sos-content-media/SKILL.md) for an
+inline media inventory or batch. Use
+[sos-inline-concepts](../.agents/skills/sos-inline-concepts/SKILL.md) for a
+concept illustration, or
+[sos-inline-evidence](../.agents/skills/sos-inline-evidence/SKILL.md) for a
+sourced screenshot, photo, or diagram tied to a claim.
+
 ---
 
 ## The Core Rule: No 400-Word Desert

@@ -6,6 +6,12 @@ Use existing articles like `tailscale-vs-headscale-comparison-guide` and `docker
 canonical reference. The prose style in `03-content-writing-style.md` still applies to article
 bodies.
 
+Use [sos-write-article](../.agents/skills/sos-write-article/SKILL.md) for article
+and guide bundles, [sos-content-media](../.agents/skills/sos-content-media/SKILL.md)
+when scoping cover and inline assets, and
+[sos-link-previews](../.agents/skills/sos-link-previews/SKILL.md) when verifying
+the image and image description a shared URL exposes.
+
 ## Front Matter
 
 Front matter is always **YAML**, delimited by `---` ... `---`. Never use TOML (`+++`). Keys:

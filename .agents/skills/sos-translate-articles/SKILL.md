@@ -7,6 +7,8 @@ description: "Translate or audit SimeonOnSecurity Hugo article bundles. Use to a
 
 Read [rule 18](../../../.clinerules/18-article-translations.md) for coverage, translation, validation, and review requirements.
 
+Use [article links](../sos-article-links/SKILL.md) when verifying localized destinations and fragments. Use [site localization](../sos-site-localization/SKILL.md) for shared interface strings.
+
 1. Locate the `content/articles/**/index.en.md` source and its sibling `index.<locale>.md` files. Derive configured locales from [`config/_default/config.toml`](../../../config/_default/config.toml). Record the source revision, requested locales, and which files are missing or incomplete.
 2. Select the workflow. For missing-only work, preserve existing locale files and report inherited findings. For repair, compare the affected sections and metadata against English. To sync an English revision, identify the changed claims, steps, examples, and links, then apply those changes to the requested locales. For an audit, collect findings from the current files without editing them.
 3. Preserve meaning, structure, shortcodes, code, literal markers, and technical identifiers as specified in rule 18. Translate reader-facing text around preserved terms. Keep the approved English source as the reference for the translation pass.

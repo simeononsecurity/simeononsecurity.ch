@@ -5,6 +5,11 @@ before the file is committed. A broken link or a mislabeled link hurts reader tr
 and SEO. Apply this rule to all new links and to any existing links you touch while
 editing a file.
 
+Use [sos-article-links](../.agents/skills/sos-article-links/SKILL.md) when
+checking claims, internal destinations, downloads, or heading fragments. Use
+[sos-release-validation](../.agents/skills/sos-release-validation/SKILL.md)
+when verifying an approved public URL move or redirect.
+
 Use [rule 27](27-web-quality-and-lighthouse.md) for Lighthouse link findings
 and [rule 22](22-seo-metadata-and-structured-markup.md) for canonical URLs.
 

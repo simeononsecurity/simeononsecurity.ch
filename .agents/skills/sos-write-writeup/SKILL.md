@@ -15,7 +15,7 @@ Use rule 12's compact first-person format, provided-files section, walkthrough, 
 
 Redact scored answers and identifying values using the canonical placeholders while preserving the real command and surrounding output. Check for remaining fragments, not only a full-value match. Do not expose secrets or real infrastructure details.
 
-Verify new source links and local asset references. Use `sos-content-media` for requested covers or relevant illustrations, never to fabricate screenshots of challenge evidence. Compare the final writeup against the supplied solve step by step. Validate front matter, code fences, redaction, and targeted rendering as required by rule 08.
+Use [article links](../sos-article-links/SKILL.md) to verify new source links and local asset references. Use [content media](../sos-content-media/SKILL.md) for requested covers or illustrations and [inline evidence](../sos-inline-evidence/SKILL.md) for supplied challenge screenshots. Preserve authentic challenge evidence. Compare the final writeup against the supplied solve step by step. Validate front matter, code fences, redaction, and targeted rendering as required by rule 08.
 
 ## Finish
 

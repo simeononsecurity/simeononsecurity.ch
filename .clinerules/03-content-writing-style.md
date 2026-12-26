@@ -5,6 +5,12 @@ guide, and study page on this site. The goal is **skimming readability**: a read
 to scan the page and absorb the key terms, comparisons, and priorities without reading every
 sentence. Use the SecOT+ and SecAI+ domain pages as the canonical reference for tone and layout.
 
+Use [sos-write-article](../.agents/skills/sos-write-article/SKILL.md) for
+articles and guides, [sos-build-course](../.agents/skills/sos-build-course/SKILL.md)
+for lessons and practice-test explanations, and
+[sos-write-writeup](../.agents/skills/sos-write-writeup/SKILL.md) for
+writeups based on supplied challenge material.
+
 ---
 
 ## Voice and Sentence Rules

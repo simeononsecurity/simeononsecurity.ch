@@ -1,5 +1,11 @@
 # Article Translation Coverage
 
+Use [sos-translate-articles](../.agents/skills/sos-translate-articles/SKILL.md)
+when adding locales, repairing translations, syncing an English revision, or
+auditing article bundles. Use
+[sos-site-localization](../.agents/skills/sos-site-localization/SKILL.md) when
+the translated text belongs to a shared menu, control, or status message.
+
 ## Select Pages From Traffic Evidence
 
 - Record the Ahrefs report target, displayed date, location scope, sorting, and

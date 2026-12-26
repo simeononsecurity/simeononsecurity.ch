@@ -7,6 +7,12 @@ description: "Generate, replace, convert, or audit cover and inline images for S
 
 From the repository root, read `.clinerules/08-clinerules-maintenance.md`, then rules 04, 10, and 11. Read rule 13 only for conversion, stale references, or deployed image failures. Follow these canonical rules rather than copying their policies into the skill.
 
+Choose the companion for the asset in scope.
+
+- Use [cover images](../sos-cover-images/SKILL.md) for a lead image, [inline concepts](../sos-inline-concepts/SKILL.md) for an illustration, or [inline evidence](../sos-inline-evidence/SKILL.md) for a sourced screenshot, photo, or diagram.
+- Use [charts](../sos-charts/SKILL.md) for comparisons, distributions, and composition, or [graphs](../sos-graphs/SKILL.md) for trends, relationships, and topology.
+- Use [repo media generation](../sos-repo-media-generation/SKILL.md) for bundled generation, conversion, or output checks. Use [ad creative](../sos-ad-creative/SKILL.md) for sponsored artwork.
+
 ## Scope and audit
 
 Start with the requested pages, not a site-wide regeneration. Inspect `cover`, `coverAlt`, and every body image reference. Run:

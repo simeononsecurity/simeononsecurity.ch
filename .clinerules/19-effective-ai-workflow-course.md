@@ -5,6 +5,11 @@ The beginner course hub is `content/effective-ai-course-start/index.en.md`. Its
 Keep this course separate from the advanced AI Collaboration Implementation
 Course in rule 17. Do not add certification domain weights or a quiz bank.
 
+Use [sos-build-course](../.agents/skills/sos-build-course/SKILL.md) when
+changing the beginner course or aligning its tracks. Use
+[sos-course-lab-validation](../.agents/skills/sos-course-lab-validation/SKILL.md)
+to exercise the shared practice lab from the learner's download.
+
 ## Shared Practice Lab
 
 `static/downloads/effective-ai-course-lab/` is the maintained starter source.

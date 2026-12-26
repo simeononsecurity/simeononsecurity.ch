@@ -23,7 +23,7 @@ Parse JSON-LD with a strict JSON parser. Reject a double-encoded string as well 
 
 For feeds, verify absolute URLs, each feed's own self-link, news dates/titles, sitemap exclusions, and distinct image derivatives. Confirm rendered modification dates when GitInfo is enabled. Compare pages at several URL depths when investigating path rewriting.
 
-For a source/output mismatch, reproduce the suspected Hugo mechanism in a small temporary project before changing shared settings. Read the specific diagnostic sections of rules 14 and 15 rather than applying a historical fix blindly.
+For a source/output mismatch, use [Hugo layout changes](../sos-hugo-layout-changes/SKILL.md) to trace active templates and cached partials. Reproduce the suspected Hugo mechanism in a small temporary project before changing shared settings. Read the relevant diagnostic section of rule 14 or 15.
 
 ## Configuration edits
 

@@ -5,6 +5,8 @@ in the `tools/generate_ad_images.py` ad generation pipeline. Apply these princip
 any time you add a new brand, write ad copy for an existing brand, or update the
 `AD_SYSTEM_PROMPT` in the generator.
 
+Use [sos-ad-creative](../.agents/skills/sos-ad-creative/SKILL.md) when preparing
+CTA copy, brand artwork, or size variants.
 Use [rule 27](27-web-quality-and-lighthouse.md) when a shared ad change
 affects loading, layout stability, or browser audit findings.
 Use [ad partials](../.agents/skills/sos-ad-partials/SKILL.md) for placement

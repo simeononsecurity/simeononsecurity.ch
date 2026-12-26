@@ -4,6 +4,9 @@ Use the [SEO metadata skill](../.agents/skills/sos-seo-metadata/SKILL.md) for au
 
 ## Search metadata and routing
 
+Use [sos-link-previews](../.agents/skills/sos-link-previews/SKILL.md) when
+checking the Open Graph or X image, crop, or image description for a shared URL.
+
 | Surface | Owning source |
 |---|---|
 | Default HTML title and document language | [`themes/soshellofriend/layouts/_default/baseof.html`](../themes/soshellofriend/layouts/_default/baseof.html) and any layout title override |

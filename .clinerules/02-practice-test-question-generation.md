@@ -5,6 +5,9 @@ exam practice test on this site is generated the same way so the banks stay larg
 and consistent. Use the SecOT+ (`secotplusdict.json`) and SecAI+ (`secaiplusdict.json`) banks and
 their generator scripts as the canonical reference.
 
+Use [sos-build-course](../.agents/skills/sos-build-course/SKILL.md) when
+generating or revising a practice bank, its answer keys, or its quiz layout.
+
 ## Question Bank JSON Schema
 
 The bank is a flat JSON array. Each question is an object with exactly these keys:

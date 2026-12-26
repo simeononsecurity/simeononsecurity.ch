@@ -328,8 +328,9 @@ when modifying templates.
   `flockyou`, `eyespy`. Each has `-lazy`, `-eager`, and `-eager-floating` variants.
 - `ads/signalandsteel/` — Signal & Steel brand ad partials including banner variants.
 
-To add a new ad partial to the rotation, add its path to the `$ads` slice in
-`layouts/partials/ads/random-lazy.html`. Follow the conventions in rule `07-ad-cta-guidelines.md`.
+Use [sos-ad-partials](../.agents/skills/sos-ad-partials/SKILL.md) when changing
+slot markup, topic targeting, or approved rotation entries. Follow
+[rule 07](07-ad-cta-guidelines.md) for all affected variants.
 
 ### Schema partials (`layouts/partials/schema/`)
 
@@ -613,6 +614,9 @@ checkout and verify the rendered asset URLs resolve in the output.
 
 ## YouTube Privacy Defaults and Explicit Embeds
 
+Use [sos-third-party-integrations](../.agents/skills/sos-third-party-integrations/SKILL.md)
+when checking requests on page load or player activation.
+
 `config/_default/privacy.toml` sets `[privacy.youtube] disable = true`. Ordinary
 YouTube shortcodes therefore render no player. For an explicitly requested embed,
 use the per-shortcode opt-in rather than changing the global privacy setting:
@@ -699,6 +703,9 @@ Only an `index.en.md` file exists in the directory, which is what makes the page
 English-only. Do not add translated `index.<lang>.md` files for it.
 
 ### The Footer "Tools" Group Is Language-Gated
+
+Use [sos-site-localization](../.agents/skills/sos-site-localization/SKILL.md)
+when checking a footer change on English and translated routes.
 
 `themes/soshellofriend/layouts/partials/footer.html` carries a fourth nav group, `Tools`,
 between `<nav class="footer__nav">` and the `Company` group. It links `/sibling-sites/`

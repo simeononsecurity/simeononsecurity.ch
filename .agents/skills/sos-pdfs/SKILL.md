@@ -37,3 +37,4 @@ Use the installed `pdf:pdf` skill for PDF rendering, extraction or forms. Use [s
 3. If the assignment includes a website download, follow the owning page's existing download convention. For example, the [Practical AI Workflow hub](../../../content/effective-ai-course-start/index.en.md) links to a file under `static/downloads/` through `/downloads/`. Verify the page target against the delivered filename. Keep QA renders in temporary storage.
 
 Use [web quality](../sos-web-quality/SKILL.md) for the page linking to the PDF and this skill for checks inside the file.
+Use [release validation](../sos-release-validation/SKILL.md) when the task includes verifying the deployed download.

@@ -5,6 +5,12 @@ constructions, and words that make writing read as AI-generated. Apply these rul
 to every piece of content written for this site: articles, guides, course pages,
 practice-test reasoning strings, and any prose in templates or partials.
 
+For the prose review, use
+[sos-write-article](../.agents/skills/sos-write-article/SKILL.md) on articles
+and guides, [sos-build-course](../.agents/skills/sos-build-course/SKILL.md) on
+lessons and quiz explanations, or
+[sos-write-writeup](../.agents/skills/sos-write-writeup/SKILL.md) on writeups.
+
 Rule 03 covers structure (em dashes, semicolons, bold/italic usage). This rule
 covers the word-level and phrase-level signals that trained readers immediately
 associate with unedited LLM output.

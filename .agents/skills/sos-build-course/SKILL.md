@@ -28,6 +28,8 @@ For lab edits, rebuild the archive without caches, run the source tests and test
 
 Use [course lab validation](../sos-course-lab-validation/SKILL.md) to verify distributed fixtures and the learner's offline path.
 
+Use [PDFs](../sos-pdfs/SKILL.md) for a requested handout or [PowerPoints](../sos-powerpoints/SKILL.md) for a requested editable lesson deck.
+
 ## Finish
 
 Report changed course pieces, question counts or lab checks, link/media validation, and actual render scope. Keep generated site output out of commits. Include maintained source banks and intended downloadable artifacts when requested, not temporary build files.

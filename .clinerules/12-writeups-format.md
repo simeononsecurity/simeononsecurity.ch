@@ -5,6 +5,9 @@ document a specific challenge, box, or exercise (HackTheBox Machines, Challenges
 Sherlocks, and any other CTF-style platform). Rule `03-content-writing-style.md`
 governs prose voice for the whole site and still applies here.
 
+Use [sos-write-writeup](../.agents/skills/sos-write-writeup/SKILL.md) to turn
+supplied challenge material into a writeup or revise an existing one.
+
 **A writeup reads like a person casually explaining how they solved the challenge,
 not like an incident report or an audit log.** Use the existing
 `hackthebox-challenges-crypto-*` writeups and `hackthebox-invite-challenge` as the

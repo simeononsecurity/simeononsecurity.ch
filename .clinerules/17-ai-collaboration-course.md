@@ -4,6 +4,11 @@ The non-certification course hub lives at `content/ai-collaboration-course-start
 Its nine implementation lessons live under `content/articles/ai-collaboration-*/index.en.md`.
 Do not apply certification domain weights or quiz-bank requirements to this course.
 
+Use [sos-build-course](../.agents/skills/sos-build-course/SKILL.md) for changes
+to the lessons or course hub, and
+[sos-course-lab-validation](../.agents/skills/sos-course-lab-validation/SKILL.md)
+to verify the synthetic lab archive, fixtures, and learner instructions.
+
 ## Synthetic Lab
 
 `static/downloads/ai-collaboration-lab/` supplies the source files for the downloadable ZIP.

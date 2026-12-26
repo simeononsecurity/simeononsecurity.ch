@@ -24,3 +24,5 @@ Apply a fix to both resolving layout variants where duplicates exist. Check netw
 Report the user-visible change and reference/interaction checks. Keep all examples synthetic and inspect sample fragments for residual personal data. Update rule 16's inventory for a new integrity tool. Commit only within the user's requested scope.
 
 Use [web quality](../sos-web-quality/SKILL.md) for browser audits, [accessibility](../sos-accessibility/SKILL.md) for the visible tool flow, and [WebMCP](../sos-webmcp/SKILL.md) if the tool exposes an agent interface.
+
+Use [site localization](../sos-site-localization/SKILL.md) when adding or changing shared labels or status messages. Use [third-party integrations](../sos-third-party-integrations/SKILL.md) when checking analytics or a documented network exception.

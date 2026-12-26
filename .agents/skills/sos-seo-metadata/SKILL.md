@@ -22,3 +22,5 @@ Read the [SEO Cline rule](../../../.clinerules/22-seo-metadata-and-structured-ma
 - Check URL and locale behavior against [Google's canonical URL guidance](https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls) and [localized versions guidance](https://developers.google.com/search/docs/specialty/international/localized-versions).
 
 Use [web quality](../sos-web-quality/SKILL.md) for Lighthouse and cross-category audit evidence. Read [Google Article structured data](https://developers.google.com/search/docs/appearance/structured-data/article) when a report flags author, image, headline, or date fields.
+
+Use [XML feed maintenance](../sos-xml-feed-maintenance/SKILL.md) when tracing sitemap entries, language alternates, or exclusions to their emitted XML.

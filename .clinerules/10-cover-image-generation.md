@@ -4,6 +4,11 @@ This rule documents `tools/generate_cover_images.py` — the two-step AI pipelin
 that generates cover images and missing in-article images for every content page
 on this site.
 
+Use [sos-cover-images](../.agents/skills/sos-cover-images/SKILL.md) to plan,
+generate, or replace a lead image. Use
+[sos-repo-media-generation](../.agents/skills/sos-repo-media-generation/SKILL.md)
+when running the bundled generator or validating its output.
+
 ---
 
 ## What the Script Does

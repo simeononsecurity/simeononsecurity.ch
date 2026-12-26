@@ -4,6 +4,11 @@ Every tool on this site lives at `content/<slug>/_index.en.md` (front matter onl
 `layout: "<slug>"`) plus `layouts/section/<slug>.html`. The tools index is
 `content/tools/index.en.md`.
 
+Use [sos-build-browser-tool](../.agents/skills/sos-build-browser-tool/SKILL.md)
+when creating or fixing a utility. Use
+[sos-third-party-integrations](../.agents/skills/sos-third-party-integrations/SKILL.md)
+when checking analytics activation or network requests from a tool.
+
 Two rules govern every tool. Both are hard requirements, not preferences.
 
 ---

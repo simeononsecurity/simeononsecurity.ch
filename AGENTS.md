@@ -30,11 +30,18 @@ acting; a skill does not replace `.clinerules/` or expand the user's authorizati
 If the tool does not discover repository skills automatically, open the linked
 `SKILL.md` directly and follow it as project instructions.
 
-Combine skills when needed. A new illustrated article normally uses article writing
-and content media. Add Hugo validation when inspecting output or changing shared
-rendering. A text-only correction does not require image generation or a full build.
-Course and writeup skills take precedence over the generic article structure for
-those formats. Use one shared copy of each repository skill and index.
+Start with the task's skill in the [repository skills index](#repository-skills)
+or the relevant [Cline rule](#cline-rules). Follow companion links when their
+stated trigger applies. For an illustrated article, combine
+[article writing](.agents/skills/sos-write-article/SKILL.md) with
+[content media](.agents/skills/sos-content-media/SKILL.md). Add
+[Hugo validation](.agents/skills/sos-hugo-validation/SKILL.md) when inspecting
+output or changing shared rendering. Use the
+[course](.agents/skills/sos-build-course/SKILL.md) or
+[writeup](.agents/skills/sos-write-writeup/SKILL.md) skill for those formats.
+For a text-only correction, use the targeted checks in
+[rule 08](.clinerules/08-clinerules-maintenance.md). Keep one shared copy of each
+repository skill and index.
 
 For web accessibility work on content or interaction flows, use
 [sos-accessibility](.agents/skills/sos-accessibility/SKILL.md) and
@@ -60,7 +67,9 @@ The indexes below come from skill front matter and Cline rule headings. After
 adding, renaming, or removing a skill or rule, or changing its indexed text, run
 `python3 tools/update_agent_index.py` from the repository root with PyYAML from
 `tools/requirements.txt` available. CI checks the result with `--check`. Keep the
-source change and regenerated index together.
+source change and regenerated index together. Follow
+[rule 08](.clinerules/08-clinerules-maintenance.md) for rule and companion skill
+links.
 
 <!-- BEGIN GENERATED AGENT INDEX -->
 

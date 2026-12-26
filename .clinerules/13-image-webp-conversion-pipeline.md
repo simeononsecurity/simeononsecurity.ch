@@ -5,6 +5,11 @@ raster image in the repo to WebP, done to cut bandwidth. Use this rule whenever 
 raster images enter the repo (e.g. from a contributor PR, a manual upload, or a
 script that has not yet been updated to output WebP) and need conversion.
 
+Use [sos-repo-media-generation](../.agents/skills/sos-repo-media-generation/SKILL.md)
+for the bundled converter, reference rewrite, and validation. Use
+[sos-content-media](../.agents/skills/sos-content-media/SKILL.md) to scope an
+article media conversion or an in-place compression request.
+
 ## Why This Matters
 
 `assets/img/cover/` alone was ~380MB of raw PNG cover images served with zero

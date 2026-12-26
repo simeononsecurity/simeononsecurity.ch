@@ -89,6 +89,9 @@ copying the project rules into another directory.
 
 ## Conditional Hugo Builds
 
+Use [sos-hugo-validation](../.agents/skills/sos-hugo-validation/SKILL.md) when
+choosing a render scope or checking generated output.
+
 Do not run a full Hugo build after every content or documentation change. A full
 build takes several minutes and tests the site-wide rendering pipeline, not the
 basic validity of one Markdown page.
@@ -132,6 +135,11 @@ In zsh build loops, `status` is a read-only shell parameter. Store command exit 
 Store shared repository skills in `.agents/skills/<name>/SKILL.md`. Tool-specific
 bootstrap files point to the generated skill index in `AGENTS.md`. Agents without
 native discovery read the selected skill file directly.
+
+In each rule, link the repository skills for its distinct tasks and say when
+to use each one. Every repository skill needs at least one such rule reference.
+In skills, link companions at the step or decision where their workflow
+applies. Load linked skills only when the task hits the stated trigger.
 
 Maintain skill names and descriptions in `SKILL.md` front matter and rule titles
 in the rules' top-level headings. After a change to the inventory or indexed text,

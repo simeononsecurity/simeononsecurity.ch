@@ -5,6 +5,13 @@ fixed in this repo (2026-09), plus the diagnostic technique used to find them. B
 were "invisible" in the sense that the site built cleanly with zero warnings/errors;
 the only symptom was wrong runtime behavior.
 
+Use [sos-hugo-layout-changes](../.agents/skills/sos-hugo-layout-changes/SKILL.md)
+to trace or edit an override,
+[sos-hugo-validation](../.agents/skills/sos-hugo-validation/SKILL.md) to verify
+rendered URL or template behavior, and
+[sos-release-validation](../.agents/skills/sos-release-validation/SKILL.md)
+when the issue involves deployed output or workflow triggers.
+
 ## Bug 1: `{{ template "_internal/X.html" . }}` Does Not Override Hugo's Built-In X.html
 
 This project had custom overrides at `layouts/_internal/opengraph.html`,

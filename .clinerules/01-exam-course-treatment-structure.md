@@ -4,6 +4,9 @@ When asked to build (or extend) a certification course on this Hugo site, produc
 **four-piece treatment**. Use the existing CompTIA SecOT+ (`SOT-001`) and SecAI+ (`CY0-001`)
 sets as the canonical reference for every convention below.
 
+Use [sos-build-course](../.agents/skills/sos-build-course/SKILL.md) when
+creating or revising a certification course, its hub, or its practice test.
+
 Pick a short, lowercase, hyphenated `<exam>` slug (for example `secot-plus`, `secai-plus`,
 `cysa-plus`). Reuse it consistently across all four pieces.
 

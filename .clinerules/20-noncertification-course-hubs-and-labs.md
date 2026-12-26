@@ -2,6 +2,11 @@
 
 Use this rule for new project courses outside certification prep and the Practical AI Workflow course.
 
+Use [sos-build-course](../.agents/skills/sos-build-course/SKILL.md) when writing
+a hub, lesson, or assessment. Use
+[sos-course-lab-validation](../.agents/skills/sos-course-lab-validation/SKILL.md)
+to verify offline fixtures, learner commands, or downloadable archives.
+
 ## Course Hubs
 
 The current theme's section list template does not render a section `_index.en.md` body. Put a course outline that readers need to see in `content/<course-slug>-start/index.en.md`. Link lessons back to that leaf page. After rendering, inspect the hub HTML for the audience, prerequisites, outcomes, lesson order, and skills sections. A successful Hugo exit alone does not prove the outline appears.
