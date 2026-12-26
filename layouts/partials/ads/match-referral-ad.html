@@ -10,6 +10,7 @@
   (dict "path" "proton/proton-unlimited" "brand" `\bproton[ -]?(unlimited|bundle|suite)\b` "topic" `\b(privacy (suite|bundle|toolkits?)|privacy and security (suite|bundle))\b` "bodyBrand" true "bodyTopic" true)
   (dict "path" "proton/proton-vpn" "brand" `\bproton[ -]?vpn\b` "topic" `\b(vpns?|virtual private network|public wi-fi security|wireguard)\b` "bodyBrand" true "bodyTopic" false)
   (dict "path" "sofi/sofi" "brand" `\bsofi( bank| checking| savings)?\b` "topic" `\b(online banking (security|safety|alerts)|secure online banking|bank (account security|fraud alerts|account alerts)|transaction alerts|checking and savings|personal finance|financial account security)\b` "bodyBrand" false "bodyTopic" false)
+  (dict "path" "uptimerobot/uptimerobot" "brand" `\buptime[ -]?robot\b` "topic" `\b((website|api|endpoint|server|service|uptime) monitoring|downtime alerts|public status pages?)\b` "bodyBrand" true "bodyTopic" true)
   (dict "path" "venice/venice" "brand" `\b(venice ai|venice\.ai)\b` "topic" `\b(private ai (chat|assistants?|models?)|uncensored (local )?(ai|llms?|models?)|unrestricted ai|ai chat privacy)\b` "bodyBrand" true "bodyTopic" false)
 }}
 {{ if eq (lower .page.Site.Language.Lang) "en" }}

@@ -186,6 +186,8 @@ banking or financial-security title keywords. DigitalOcean agent hosting uses
 OpenClaw, Hermes Agent, and headless or persistent AI agent titles. Venice uses
 private AI chat and uncensored model topics. General English rotation includes
 DigitalOcean VPS, NextDNS, the Proton bundle, and Venice alongside existing ads.
+UptimeRobot uses the keyword matcher for service monitoring, downtime alerts,
+and public status page topics.
 
 Check Proton plan links by selecting each service on the live referral page and
 opening the resulting URL in a fresh session. The `pr.tn` shortener drops plan
@@ -193,3 +195,9 @@ parameters. Preserve the referral ID in the canonical service URL. Register both
 forms in the link hook, affiliate disclosure, and button, centerbutton, and
 figure shortcodes. Check each referral campaign in the three rendered placements
 and show size previews before committing.
+
+For inactive drafts, keep the brand partials and WebPs in the same directories.
+Use the official product URL for preview until an approved tracking link is
+available. Leave the drafts out of rotation, keyword selectors, and preloads.
+Render the partials in an isolated review build and check that the normal site
+build publishes none of the draft creatives.

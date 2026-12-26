@@ -15,6 +15,7 @@ Welcome to the SimeonOnSecurity website! Here, we provide the latest information
 
 ## Badges
 
+[![SimeonOnSecurity Status](https://badge.uptimerobot.com/psp/8e4a7670391206b50012e167b9e46ea0.svg?theme=dark&style=logo)](https://stats.uptimerobot.com/UPIoZZyj2y?utm_source=status_badge&utm_medium=referral)
 [![Netlify Status](https://api.netlify.com/api/v1/badges/920d9bff-3d07-4c34-849b-f4f9100adb87/deploy-status)](https://app.netlify.com/sites/simeononsecurity/deploys)
 [![Test Hugo Latest Version](https://github.com/simeononsecurity/simeononsecurity.ch/actions/workflows/hugo.yml/badge.svg)](https://github.com/simeononsecurity/simeononsecurity.ch/actions/workflows/hugo.yml)
 ![Greetings](https://github.com/simeononsecurity/simeononsecurityweb/workflows/Greetings/badge.svg)
