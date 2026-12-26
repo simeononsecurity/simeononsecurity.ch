@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Cryptographie on simeononsecurity</title><image><url>https://fr.simeononsecurity.com/img/banner.webp</url><title>Cryptographie on simeononsecurity</title><link>https://fr.simeononsecurity.com/genre/cryptographie/</link></image><link>https://fr.simeononsecurity.com/genre/cryptographie/</link><description>Recent content in Cryptographie on simeononsecurity</description><generator>1337 H4X0R RSS GENERATOR</generator><language>fr</language><lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://fr.simeononsecurity.com/genre/cryptographie/index.xml" rel="self" type="application/rss+xml"/><item><title>Cryptographie post-quantique et RSA : quoi migrer et ce qui bloque encore le déploiement</title><link>https://fr.simeononsecurity.com/articles/post-quantum-cryptography-rsa-migration/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><category>
+"Cryptographie"
+, "Cybersécurité"</category><guid>https://fr.simeononsecurity.com/articles/post-quantum-cryptography-rsa-migration/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+Comparez les risques quantiques pour RSA et AES, examinez les estimations d’attaque de RSA-2048 et planifiez une migration post-quantique autour de TLS, du support fournisseur et de FIPS 140-3.</description><enclosure url="https://fr.simeononsecurity.com/img/cover/post-quantum-cryptography-rsa-migration.webp" length="107862" type="image/webp"/></item><item><title>Que se passerait-il si RSA était cassé aujourd'hui ?</title><link>https://fr.simeononsecurity.com/articles/what-if-rsa-were-broken-today/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><category>
+"Cryptographie"
+, "Réponse aux incidents"</category><guid>https://fr.simeononsecurity.com/articles/what-if-rsa-were-broken-today/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+Découvrez ce qu'une attaque pratique contre RSA exposerait, quelles sessions TLS resteraient confidentielles et comment rétablir les certificats, les jetons et les systèmes de signature.</description><enclosure url="https://fr.simeononsecurity.com/img/cover/what-if-rsa-were-broken-today.webp" length="55404" type="image/webp"/></item><item><title>Fonctions C# dangereuses : pratiques de programmation sécurisée</title><link>https://fr.simeononsecurity.com/articles/unsafe-c-sharp-functions-secure-coding-practices/</link><pubDate>Mon, 25 Sep 2023 00:00:00 +0000</pubDate><category>
+"Développement logiciel"
+, "Programmation C#"
+, "Cybersécurité"
+, "Sécurité du code"
+, "Programmation sécurisée"
+, "Bonnes pratiques de programmation"
+, "Vulnérabilités logicielles"
+, "Cryptographie"
+, "Développement web"
+, "Sécurité des applications"</category><guid>https://fr.simeononsecurity.com/articles/unsafe-c-sharp-functions-secure-coding-practices/</guid><comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments><description>
+Des alternatives sûres aux fonctions C# dangereuses. Apprenez à repérer les risques pour la sécurité de la mémoire et à remplacer les opérations vulnérables.</description><enclosure url="https://fr.simeononsecurity.com/img/cover/secure-coding-shield.webp" length="94088" type="image/webp"/></item></channel></rss>
