@@ -1,0 +1,29 @@
+---
+name: sos-web-quality
+description: "Plan, run, and verify Lighthouse and web standards audits for the SimeonOnSecurity Hugo site. Use for performance, accessibility, Best Practices, SEO, agentic browsing, and cross-category release or regression checks."
+---
+
+# Website quality audits
+
+Read [Cline rule 27](../../../.clinerules/27-web-quality-and-lighthouse.md) for site targets, evidence requirements, and routing. Use the specialist skill for a single finding. Load this skill when running Lighthouse or coordinating checks across categories.
+
+1. Record the reported URL or source revision, page type, locale, viewport, affected state, and audit IDs. For shared changes, sample affected page types, include a translated route when available, and choose a neighboring route for comparison. Add a paginated URL when changing listing templates.
+2. Use [Hugo validation](../sos-hugo-validation/SKILL.md) to render the appropriate config and inspect the shipped output. Record whether each run used a local build, preview, or public deployment. Compare runs against the same fixture, including browser, Lighthouse version, preset, throttling, cache, and consent state.
+3. Run applicable categories from the [Chrome Lighthouse documentation](https://developer.chrome.com/docs/lighthouse). Use Chrome DevTools for interactive audits or an installed Lighthouse CLI for repeatable navigation audits. A CLI example appears in rule 27. Save HTML or JSON evidence outside the repository. Record unavailable categories, manual audits, and audits marked not applicable.
+4. Trace each finding to its source. Use the relevant skills below for diagnosis and repair. Report failed audit IDs, impact, affected routes, and exceptions. For performance, repeat comparable lab runs and report the median. Record public field data separately.
+5. Re-run the failing checks after an authorized fix. Verify representative user tasks and the affected metadata or response behavior. Report actual results, UTC timestamps, and any pending live verification.
+
+| Finding | Load |
+|---|---|
+| Performance, layout shifts, images, ads, fonts, or scripts | [Hugo validation](../sos-hugo-validation/SKILL.md), [content media](../sos-content-media/SKILL.md), [ad creative](../sos-ad-creative/SKILL.md), and installed `core-web-vitals` when applicable |
+| Accessibility, focus, contrast, semantics, or agent task completion | [accessibility](../sos-accessibility/SKILL.md), [visual design](../sos-visual-design/SKILL.md) |
+| Best Practices, browser behavior, or changed client-side controls | [Hugo validation](../sos-hugo-validation/SKILL.md), [browser tools](../sos-build-browser-tool/SKILL.md) for affected utilities |
+| Search metadata, hrefs, JSON-LD, and Google rich results | [SEO metadata](../sos-seo-metadata/SKILL.md), [article links](../sos-article-links/SKILL.md), [link previews](../sos-link-previews/SKILL.md) for social cards |
+| Agent discovery, forms, and registered tools | [agent discovery](../sos-agent-discovery/SKILL.md), [WebMCP](../sos-webmcp/SKILL.md) |
+
+
+## Related skills and standards
+
+For affected content, use the [article](../sos-write-article/SKILL.md), [course](../sos-build-course/SKILL.md), or [writeup](../sos-write-writeup/SKILL.md) skill for the owning source. For visual source changes, use [covers](../sos-cover-images/SKILL.md), [inline evidence](../sos-inline-evidence/SKILL.md), [inline concepts](../sos-inline-concepts/SKILL.md), [charts](../sos-charts/SKILL.md), [graphs](../sos-graphs/SKILL.md), or [repository media generation](../sos-repo-media-generation/SKILL.md) as applicable. Use [PDF](../sos-pdfs/SKILL.md) or [PowerPoint](../sos-powerpoints/SKILL.md) for issues inside a download. Use [YouTube thumbnails](../sos-youtube-thumbnails/SKILL.md) for artwork inside an affected video embed. Reuse loaded guidance across linked skills.
+
+Use the [University of Minnesota Web Standards and Best Practices](https://umarcomm.umn.edu/resources/web-standards-and-best-practices) as a supplementary checklist. Use [WCAG 2.2](https://www.w3.org/TR/WCAG22/) for the site's AA target and [WCAG 2.1](https://www.w3.org/TR/WCAG21/) when an applicable requirement names 2.1. Use [Google Article structured data](https://developers.google.com/search/docs/appearance/structured-data/article) and the [Rich Results Test](https://search.google.com/test/rich-results) for Article eligibility.

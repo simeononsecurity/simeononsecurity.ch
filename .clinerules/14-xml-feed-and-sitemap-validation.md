@@ -7,6 +7,10 @@ outputs, and how to validate them correctly. There are 8 XML output formats:
 (all in `layouts/_default/`), `sitemap.xml` (`layouts/sitemap.xml`), and
 `sitemap-index.xml` (`static/sitemap-index.xml`, hand-maintained, not templated).
 
+Use [rule 22](22-seo-metadata-and-structured-markup.md) for corresponding HTML
+and structured data. Use [rule 27](27-web-quality-and-lighthouse.md) when XML
+checks form part of a broader website audit.
+
 ## How to Validate Locally (the live site blocks external validators)
 
 Cloudflare bot protection returns HTTP 403 to `curl`, the W3C Feed Validator, and the

@@ -59,3 +59,5 @@ Use $sos-charts and $sos-visual-design. Take the dataset and comparison question
 - Use `data-analytics:validate-data` for conflicting denominators, duplicate observations or a disputed aggregate.
 - Use [SimeonOnSecurity PowerPoints](../sos-powerpoints/SKILL.md) when the deliverable needs an editable chart inside a slide deck.
 - Use [SimeonOnSecurity PDFs](../sos-pdfs/SKILL.md) when the chart belongs in a print handout and needs an actual-size print check.
+
+For a web placement, use [accessibility](../sos-accessibility/SKILL.md) to check alternatives and [web quality](../sos-web-quality/SKILL.md) when auditing page performance.

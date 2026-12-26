@@ -28,13 +28,14 @@ Hugo is a static site generator. Key rules that affect content authoring:
 ### Section pagination and article list schema
 
 Hugo caches the first `.Paginator` or `.Paginate` call for each list page.
-`layouts/partials/schema/articlecarosel.html` runs in the head and uses `.Paginator`
-for sections, matching the list template and cover preloads. Apply the configured
-`contentTypeName` filter only on the homepage. The project preload override skips
-the theme preload partial, so the schema partial can initialize section pagination.
-A guide-only filter there empties `/articles/` and `/writeups/`. Verify article
-cards and the next page in the `config/language/en/config_alt.toml` build for
-`simeononsecurity.com`.
+Use `.Paginator` for sections and apply the configured `contentTypeName` filter
+on the homepage. A guide-only filter in sections empties `/articles/` and
+`/writeups/`. The listing template passes the same pages it renders to
+`schema/article-list.html`. Page one of the homepage passes the curated cards
+from `data/article_index.yml`. Verify card links, list membership, and the next
+page in the `config/language/en/config_alt.toml` build for
+`simeononsecurity.com`. Follow [rule 22](22-seo-metadata-and-structured-markup.md)
+for markup and [rule 27](27-web-quality-and-lighthouse.md) for browser audits.
 
 ---
 
@@ -329,7 +330,7 @@ To add a new ad partial to the rotation, add its path to the `$ads` slice in
 
 ### Schema partials (`layouts/partials/schema/`)
 
-- `articlecarosel.html` — emits `ItemList` / carousel JSON-LD for article listing pages.
+- `article-list.html` — emits an `ItemList` of the displayed article links.
 
 ### Other partials
 

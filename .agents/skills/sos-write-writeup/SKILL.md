@@ -20,3 +20,5 @@ Verify new source links and local asset references. Use `sos-content-media` for 
 ## Finish
 
 Report the writeup path and verification performed. Distinguish source-derived findings from commands run during this task. Commit the source and media together only when requested.
+
+Use [accessibility](../sos-accessibility/SKILL.md) for rendered writeup barriers and [web quality](../sos-web-quality/SKILL.md) for shared layout or Lighthouse findings.

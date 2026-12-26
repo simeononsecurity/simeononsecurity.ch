@@ -22,3 +22,5 @@ Use `sos-hugo-validation` for the shared render checks. Confirm the requested an
 ## Finish
 
 Report the generated variants, visual checks, and rendered alignment. Keep temporary generation output and credentials out of Git. Commit source artwork with its partials only when requested. Treat publication and cache purge as separate actions requiring authorization within the task.
+
+Use [web quality](../sos-web-quality/SKILL.md) if shared ad changes affect layout stability, resource loading, or Lighthouse Best Practices.

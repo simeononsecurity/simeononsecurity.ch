@@ -29,6 +29,8 @@ The `.clinerules/` directory uses numbered files. Find rules in the generated
 [Cline rules index](../AGENTS.md#cline-rules). For titles, descriptions, canonicals,
 hreflang, robots directives, or JSON-LD, start with
 [rule 22](22-seo-metadata-and-structured-markup.md).
+For Lighthouse or a cross-category web audit, start with
+[rule 27](27-web-quality-and-lighthouse.md).
 
 When a lesson fits an existing file, append it to that file under an appropriate
 `##` heading. When a lesson is a new topic not covered by any existing file, create

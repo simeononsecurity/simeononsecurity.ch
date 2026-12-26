@@ -105,6 +105,10 @@ Any new tool in this class joins the list.
 
 ## Verifying a Tool Before Committing
 
+Use [rule 27](27-web-quality-and-lighthouse.md) for relevant browser audits and
+[rule 25](25-web-accessibility.md) for user flows. Follow [rule 26](26-webmcp.md)
+when the tool exposes a WebMCP interface.
+
 Unit tests in the layout are not enough. Extract the shipped JavaScript and run it.
 
 **1. Syntax check.** Hugo templates inside `<script>` break `node --check`, so strip them.

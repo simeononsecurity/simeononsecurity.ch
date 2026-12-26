@@ -63,14 +63,14 @@
 <meta itemprop="image" content="{{ $og_image }}">
 
 
-{{- $iso8601 := "2006-01-02T15:04:05-07:00" -}}
+{{- $iso8601 := "2006-01-02T15:04:05Z07:00" -}}
 {{- if .IsPage }}
-{{- if not .PublishDate.IsZero }}<meta property="article:published_time" {{ .PublishDate.Format $iso8601 | printf "content=%q" | safeHTMLAttr }} />
-{{ else if not .Date.IsZero }}<meta property="article:published_time" {{ .Date.Format $iso8601 | printf "content=%q" | safeHTMLAttr }} />
+{{- if not .PublishDate.IsZero }}<meta property="article:published_time" {{ .PublishDate.UTC.Format $iso8601 | printf "content=%q" | safeHTMLAttr }} />
+{{ else if not .Date.IsZero }}<meta property="article:published_time" {{ .Date.UTC.Format $iso8601 | printf "content=%q" | safeHTMLAttr }} />
 {{ end }}
-{{- if not .Lastmod.IsZero }}<meta property="article:modified_time" {{ .Lastmod.Format $iso8601 | printf "content=%q" | safeHTMLAttr }} />{{ end }}
+{{- if not .Lastmod.IsZero }}<meta property="article:modified_time" {{ .Lastmod.UTC.Format $iso8601 | printf "content=%q" | safeHTMLAttr }} />{{ end }}
 {{- else }}
-{{- if not .Date.IsZero }}<meta property="og:updated_time" {{ .Lastmod.Format $iso8601 | printf "content=%q" | safeHTMLAttr }} />
+{{- if not .Lastmod.IsZero }}<meta property="og:updated_time" {{ .Lastmod.UTC.Format $iso8601 | printf "content=%q" | safeHTMLAttr }} />
 {{- end }}
 {{- end }}{{/* .IsPage */}}
 
@@ -107,8 +107,8 @@
 
 <base href="{{ $.Permalink }}">
 
-{{ if isset .Params "canonical" }}
-  <link rel="canonical" href="{{ .Params.canonical }}" />
+{{ with .Params.canonical }}
+  <link rel="canonical" href="{{ . }}" />
 {{ else }}
     <link rel="canonical" href="{{ .Permalink }}" />
 {{ end }}
@@ -144,10 +144,10 @@
 <meta name="theme-color" content="#000000" />
 <meta name="url" content="{{ .Permalink }}" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-{{- if .IsPage }}{{ $ISO8601 := "2006-01-02T15:04:05-07:00" }}{{ if not .PublishDate.IsZero }}
-<meta itemprop="datePublished" {{ .PublishDate.Format $ISO8601 | printf "content=%q" | safeHTMLAttr }} />{{ end }}
+{{- if .IsPage }}{{ $ISO8601 := "2006-01-02T15:04:05Z07:00" }}{{ if not .PublishDate.IsZero }}
+<meta itemprop="datePublished" {{ .PublishDate.UTC.Format $ISO8601 | printf "content=%q" | safeHTMLAttr }} />{{ end }}
 {{ if not .Lastmod.IsZero }}
-<meta itemprop="dateModified" {{ .Lastmod.Format $ISO8601 | printf "content=%q" | safeHTMLAttr }} />{{ end }}
+<meta itemprop="dateModified" {{ .Lastmod.UTC.Format $ISO8601 | printf "content=%q" | safeHTMLAttr }} />{{ end }}
 <meta itemprop="wordCount" content="{{ .WordCount }}">
 {{ with $.Params.images }}{{ range first 6 . -}}
 <meta itemprop="image" content="{{ . | absURL }}">
@@ -188,8 +188,8 @@
 {{end }}
 
 <meta property="article:publisher" content="{{ .Site.Params.facebook }}" />
-<meta property="og:article:published_time" content={{ .Date.Format "2006-01-02T15:04:05Z0700" | safeHTML }} />
-<meta property="article:published_time" content={{ .Date.Format "2006-01-02T15:04:05Z0700" | safeHTML }} />
+<meta property="og:article:published_time" content={{ .Date.UTC.Format $iso8601 | safeHTML }} />
+<meta property="article:published_time" content={{ .Date.UTC.Format $iso8601 | safeHTML }} />
 
 {{ with.Params.author }}
 <meta property="og:article:author" content="{{humanize . }}" />

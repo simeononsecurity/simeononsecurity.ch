@@ -58,3 +58,5 @@ For conversion, inspect the three existing scripts and follow rule 13 in order. 
 Inspect every generated image visually. Reject invented commands, model versions, claims, unreadable text, or misleading pseudo-benchmarks. Match alt text to the actual image. Run the checker again and verify rendered image paths when rendering is required by rule 08. Commit assets with their referencing pages when a commit is requested; exclude build caches and temporary generation files.
 
 For a deployed replacement, account for rule 13's immutable edge cache. A local file check does not verify live bytes. Purge only when the user's deployment scope authorizes it; otherwise report the affected URL and remaining deployment step. Do not initiate a site-wide purge for a local authoring request.
+
+Use [web quality](../sos-web-quality/SKILL.md) for media-related performance findings and [accessibility](../sos-accessibility/SKILL.md) for alternatives or interaction barriers.

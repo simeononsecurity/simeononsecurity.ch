@@ -18,6 +18,7 @@
 {{ $orgName := $.Site.Title }}
 {{ $lang    := .Site.Language.Locale | default "en" }}
 {{ $baseURL := $.Site.BaseURL }}
+{{ $dateFormat := "2006-01-02T15:04:05Z07:00" }}
 
 {{/* Sections that are browser-based tools → SoftwareApplication */}}
 {{ $toolSections := slice "nmap" "chmod" "hash-calculator" "password-checker" "exif-viewer" "base64_encode_decode" "binary_decimal_converter" "securityheaders" "shodan_ip" "ping" "whatsmyip" }}
@@ -191,9 +192,9 @@
     "@id": "{{ $baseURL }}#organization",
     "name": "{{ $orgName }}",
     "url": "{{ $baseURL }}"
-  },
-  "datePublished": "{{ .PublishDate.Format "2006-01-02T15:04:05.00Z" | safeHTML }}",
-  "dateModified": "{{ .Lastmod.Format "2006-01-02T15:04:05.00Z" | safeHTML }}"
+  }{{ if not .PublishDate.IsZero }},
+  "datePublished": "{{ .PublishDate.UTC.Format $dateFormat }}"{{ end }}{{ if not .Lastmod.IsZero }},
+  "dateModified": "{{ .Lastmod.UTC.Format $dateFormat }}"{{ end }}
 }
 </script>
 
@@ -260,25 +261,27 @@
   {{ $authorURL = printf "/authors/%s/" (lower .) | absURL }}
 {{ end }}
 
-{{/* Resolve OG image — cover → page images → site banner */}}
-{{ $ogImage := "" }}
-{{ if .Params.cover }}
-  {{ $ogImage = .Params.cover | absURL }}
-  {{ $coverPath := .Params.cover | strings.TrimPrefix "/" }}
+{{/* Resolve an article image from its cover or front-matter images. */}}
+{{ $articleImage := "" }}
+{{ with .Params.cover }}
+  {{ $coverPath := . | strings.TrimPrefix "/" }}
   {{ $cover := resources.Get $coverPath }}
-  {{ if .Params.UseRelativeCover }}
-    {{ $cover = resources.GetRemote (printf "%s%s" .Permalink .Params.Cover) }}
+  {{ if $.Params.UseRelativeCover }}
+    {{ $cover = resources.GetRemote (printf "%s%s" $.Permalink .) }}
   {{ end }}
   {{ if $cover }}
     {{ $opt    := $cover.Resize "1200x630 webp q80" }}
     {{ $base   := replace $cover.RelPermalink (printf ".%s" $cover.MediaType.SubType) "" }}
     {{ $fname  := printf "%s_%dx%d.%s" $base $opt.Width $opt.Height "webp" | urlize }}
-    {{ $ogImage = ($opt | resources.Copy ((urls.Parse $fname).Path)).Permalink }}
+    {{ $articleImage = ($opt | resources.Copy ((urls.Parse $fname).Path)).Permalink }}
+  {{ else if os.FileExists (printf "static/%s" $coverPath) }}
+    {{ $articleImage = . | absURL }}
   {{ end }}
-{{ else if .Params.images }}
-  {{ $ogImage = index .Params.images 0 | absURL }}
-{{ else }}
-  {{ $ogImage = index $.Site.Params.images 0 | absURL }}
+{{ end }}
+{{ if not $articleImage }}
+  {{ with .Params.images }}
+    {{ $articleImage = index . 0 | absURL }}
+  {{ end }}
 {{ end }}
 
 {{/* ── Course schema for *-start pages and course/playbook hubs ── */}}
@@ -306,10 +309,10 @@
   },
   "image": {
     "@type": "ImageObject",
-    "url": "{{ $ogImage }}"
-  },
-  "datePublished": "{{ .PublishDate.Format "2006-01-02T15:04:05.00Z" | safeHTML }}",
-  "dateModified": "{{ .Lastmod.Format "2006-01-02T15:04:05.00Z" | safeHTML }}"
+    "url": "{{ or $articleImage (index $.Site.Params.images 0 | absURL) }}"
+  }{{ if not .PublishDate.IsZero }},
+  "datePublished": "{{ .PublishDate.UTC.Format $dateFormat }}"{{ end }}{{ if not .Lastmod.IsZero }},
+  "dateModified": "{{ .Lastmod.UTC.Format $dateFormat }}"{{ end }}
 }
 </script>
 {{ end }}
@@ -320,64 +323,47 @@
   {{ $articleType = "BlogPosting" }}
 {{ end }}
 
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "{{ $articleType }}",
-  "articleSection": "{{ .Section }}",
-  "name": "{{ or $.Page.Title $.Title | safeJS }}",
-  "headline": "{{ or $.Page.Title $.Title | safeJS }}",
-  "description": "{{ if .Description }}{{ .Description | safeJS }}{{ else }}{{ .Summary | safeJS }}{{ end }}",
-  "inLanguage": "{{ $lang }}",
-  "isFamilyFriendly": true,
-  "author": {
-    "@type": "Person",
-    "name": "{{ $author }}",
-    "url": "{{ $authorURL }}",
-    "sameAs": {{ $sameAs }}
-  },
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "{{ .Permalink }}"
-  },
-  "publisher": {
-    "@type": "Organization",
-    "@id": "{{ $baseURL }}#organization",
-    "name": "{{ $orgName }}",
-    "url": "{{ $baseURL }}",
-    "sameAs": {{ $sameAs }},
-    "logo": {
-      "@type": "ImageObject",
-      "url": "{{ $logoURL }}",
-      "width": {{ $logoW }},
-      "height": {{ $logoH }}
-    }
-  },
-  "datePublished": "{{ .PublishDate.Format "2006-01-02T15:04:05.00Z" | safeHTML }}",
-  "dateModified": "{{ .Lastmod.Format "2006-01-02T15:04:05.00Z" | safeHTML }}",
-  "image": {
-    "@type": "ImageObject",
-    "contentUrl": "{{ $ogImage }}",
-    "license": "https://simeononsecurity.com/termsandconditions/",
-    "acquireLicensePage": "https://simeononsecurity.com/contactus/",
-    "creditText": "SimeonOnSecurity",
-    "creator": {
-      "@type": "Person",
-      "name": "{{ $author }}",
-      "url": "{{ $authorURL }}",
-      "sameAs": {{ $sameAs }}
-    },
-    "copyrightNotice": "SimeonOnSecurity"
-  },
-  "url": "{{ .Permalink }}",
-  "genre": [{{ if .Params.genre }}{{ range $i, $g := .Params.genre }}{{ if $i }},{{ end }}"{{ $g }}"{{ end }}{{ else }}{{ range $i, $t := .Params.tags }}{{ if $i }},{{ end }}"{{ $t }}"{{ end }}{{ end }}],
-  "keywords": [{{ range $i, $t := .Params.tags }}{{ if $i }},{{ end }}"{{ $t }}"{{ end }}],
-  "speakable": {
-    "@type": "SpeakableSpecification",
-    "xpath": ["//title","//meta[@name='description']/@content","//body"]
-  }
-}
-</script>
+{{ $title := .Title | markdownify | plainify | htmlUnescape }}
+{{ $description := .Description | default .Summary | plainify | htmlUnescape }}
+{{ $canonical := .Params.canonical | default .Permalink }}
+{{ $authorData := dict "@type" "Person" "name" $author "url" $authorURL }}
+{{ if eq $author ($.Site.Params.Author.name | default "SimeonOnSecurity") }}
+  {{ $authorData = merge (dict "sameAs" $.Site.Params.socialProfiles) $authorData }}
+{{ end }}
+{{ $article := dict
+  "@context" "https://schema.org"
+  "@type" $articleType
+  "articleSection" .Section
+  "name" $title
+  "headline" $title
+  "description" $description
+  "inLanguage" $lang
+  "isFamilyFriendly" true
+  "author" $authorData
+  "mainEntityOfPage" (dict "@type" "WebPage" "@id" $canonical)
+  "publisher" (dict
+    "@type" "Organization"
+    "@id" (printf "%s#organization" $baseURL)
+    "name" $orgName
+    "url" $baseURL
+    "sameAs" $.Site.Params.socialProfiles
+    "logo" (dict "@type" "ImageObject" "url" $logoURL "width" $logoW "height" $logoH)
+  )
+  "url" $canonical
+  "genre" (or .Params.genre .Params.tags (slice))
+  "keywords" (.Params.tags | default (slice))
+  "speakable" (dict "@type" "SpeakableSpecification" "xpath" (slice "//title" "//meta[@name='description']/@content" "//body"))
+}}
+{{ if not .PublishDate.IsZero }}
+  {{ $article = merge (dict "datePublished" (.PublishDate.UTC.Format $dateFormat)) $article }}
+{{ end }}
+{{ if not .Lastmod.IsZero }}
+  {{ $article = merge (dict "dateModified" (.Lastmod.UTC.Format $dateFormat)) $article }}
+{{ end }}
+{{ with $articleImage }}
+  {{ $article = merge (dict "image" (dict "@type" "ImageObject" "contentUrl" .)) $article }}
+{{ end }}
+<script type="application/ld+json">{{ $article | jsonify | safeJS }}</script>
 
 {{/* ── BreadcrumbList JSON-LD (complements the microdata in breadcrumbs.html) */}}
 <script type="application/ld+json">

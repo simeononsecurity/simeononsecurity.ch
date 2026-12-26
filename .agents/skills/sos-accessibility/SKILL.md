@@ -19,3 +19,5 @@ Read [Cline rule 25](../../../.clinerules/25-web-accessibility.md) for site requ
 - Use [visual design](../sos-visual-design/SKILL.md) for contrast, focus tokens, and color cues.
 - Use [browser tools](../sos-build-browser-tool/SKILL.md) for client-side tools with derived results, validation errors, or copy controls.
 - Use the [PDF](../sos-pdfs/SKILL.md) or [PowerPoint](../sos-powerpoints/SKILL.md) skill when the barrier is in a downloadable file.
+
+Use [web quality](../sos-web-quality/SKILL.md) to configure and compare Lighthouse runs. Use [WebMCP](../sos-webmcp/SKILL.md) when the task exposes registered browser tools.

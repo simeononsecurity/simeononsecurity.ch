@@ -8,11 +8,11 @@
   {{ partialCached "ads/random-eager.html" .Page .Page.Page }}
   {{ partialCached "ads/random-eager-floating.html" .Page .Page.Page }}
   <br>
-  <article class="post" itemscope itemtype="https://schema.org/BlogPosting">
-    <h1 class="post-title" itemprop="headline">{{ .Title | markdownify }}</h1>
+  <article class="post">
+    <h1 class="post-title">{{ .Title | markdownify }}</h1>
     <div class="post-meta">
-      {{ if .Date | default nil }}
-        <time class="post-date" itemprop="datePublished" content="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format ($.Site.Params.DateFormatSingle | default "2006-01-02") }}</time>
+      {{ if not .Date.IsZero }}
+        <time class="post-date" datetime="{{ .Date.UTC.Format "2006-01-02T15:04:05Z07:00" }}">{{ .Date.UTC.Format ($.Site.Params.DateFormatSingle | default "2006-01-02") }}</time>
         {{ if eq .Type $contentTypeName }}
           {{ if $.Site.Params.LastModDisplay }}
             {{ partialCached "lastmod.html" . .Page .Page.Page .Site.Language.Lang .Language.Lang}}
@@ -33,21 +33,21 @@
     {{ end }}
         {{ if .Params.Author }}
           {{ with .Params.Author }}
-            <span class="h-card" itemscope itemtype="https://schema.org/author">
-              <span class="post-author" itemscope itemtype="https://schema.org/Person">
+            <span class="h-card">
+              <span class="post-author">
                 — {{ $.Site.Params.WrittenBy | default "Written by" }}
-                <a class="p-org u-url" href="{{ $authorURL }}" hreflang="{{ $languageCode }}" itemprop="name">
-                  <span class="p-name" itemprop="name">{{ . }}</span>
+                <a class="p-org u-url" href="{{ $authorURL }}" hreflang="{{ $languageCode }}">
+                  <span class="p-name">{{ . }}</span>
                 </a>
               </span>
             </span>
           {{ end }}
         {{ else }}
-          <span class="h-card" itemscope itemtype="https://schema.org/author">
-            <span class="post-author" itemscope itemtype="https://schema.org/Person">
+          <span class="h-card">
+            <span class="post-author">
               — {{ $.Site.Params.WrittenBy | default "Written by" }}
-              <a class="p-org u-url" href="{{ ("/authors/simeononsecurity"| absURL) }}" hreflang="{{ $languageCode }}" itemprop="name">
-                <span class="p-name" itemprop="name">SimeonOnSecurity</span>
+              <a class="p-org u-url" href="{{ ("/authors/simeononsecurity"| absURL) }}" hreflang="{{ $languageCode }}">
+                <span class="p-name">SimeonOnSecurity</span>
               </a>
             </span>
           </span>
@@ -66,7 +66,7 @@
     {{ partialCached "share-buttons.html" . .Page .Page.Page }}
     {{ partial "editbuttons.html" .}}
 
-    <div class="post-content" itemprop="articleBody">
+    <div class="post-content">
       {{ if or .Params.Toc $.Site.Params.Toc }}
         {{ if ne .Params.Toc false }}
         <div style="background: var(--background-secondary); padding: 5px; margin: 0 auto; border-radius: 1%">

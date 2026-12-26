@@ -45,3 +45,5 @@ Make a SimeonOnSecurity [FULL VIDEO / SHORT] thumbnail about “[VIDEO TITLE]”
 ## Companion skills
 
 Use `imagegen` when the selected concept needs original artwork. Use [inline evidence](../sos-inline-evidence/SKILL.md) when extracting or redacting a real frame. Use [cover images](../sos-cover-images/SKILL.md) when the companion article also needs a website cover.
+
+Use [web quality](../sos-web-quality/SKILL.md) when a site video embed is part of a browser audit.

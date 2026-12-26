@@ -1,5 +1,8 @@
 # Agent Discovery Files
 
+For Lighthouse run settings and evidence, follow [rule 27](27-web-quality-and-lighthouse.md).
+For browser tool registration, follow [rule 26](26-webmcp.md).
+
 Use the [agent discovery skill](../.agents/skills/sos-agent-discovery/SKILL.md)
 for authoring, audits, and validation. Its references cover the upstream formats
 and Lighthouse checks.

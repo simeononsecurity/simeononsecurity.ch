@@ -14,8 +14,9 @@
       {{ end }}
     </a>
   </h1>
-  <div class="posts" itemscope itemtype="https://schema.org/Blog">
+  <div class="posts">
     {{ $pages := .Paginator.Pages }}
+    {{ partial "schema/article-list.html" (dict "page" . "pages" $pages) }}
     {{ if not $pages }}
       <p>No posts found for this tag.</p>
     {{ else }}
@@ -23,13 +24,13 @@
       {{ range $pages }}
         {{ $counter = add $counter 1 }}
         {{ $imgloading := cond (eq $counter 1) "eager" "lazy" }}
-        <article class="post on-list" itemprop="blogPost" itemscope itemtype="https://schema.org/BlogPosting">
-          <h2 class="post-title" itemprop="headline">
-            <a href="{{ .Permalink }}" title="{{ .Title | markdownify }}" itemprop="url">{{ .Title | markdownify }}</a>
+        <article class="post on-list">
+          <h2 class="post-title">
+            <a href="{{ .Permalink }}" title="{{ .Title | markdownify }}">{{ .Title | markdownify }}</a>
           </h2>
           <div class="post-meta">
-            {{ if .Date }}
-              <time class="post-date" itemprop="datePublished" content="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format ($.Site.Params.DateFormatList | default "2006-01-02") }}</time>
+            {{ if not .Date.IsZero }}
+              <time class="post-date" datetime="{{ .Date.UTC.Format "2006-01-02T15:04:05Z07:00" }}">{{ .Date.UTC.Format ($.Site.Params.DateFormatList | default "2006-01-02") }}</time>
               {{ if $.Site.Params.LastModDisplay }}
                 {{ partialCached "lastmod.html" . .Page .Page.Page .Site.Language.Lang .Language.Lang }}
               {{ end }}
@@ -39,11 +40,11 @@
             {{ if not (in $currentPath $excludePaths) }}
               {{ $author := .Params.Author }}
               {{ $authorURL := cond (or (eq $author "") (not $author)) ("/authors/simeononsecurity" | absURL) (printf "/authors/%s" (lower $author)) }}
-              <span class="h-card" itemscope itemtype="https://schema.org/author">
-                <span class="post-author" itemscope itemtype="https://schema.org/Person">
+              <span class="h-card">
+                <span class="post-author">
                   — {{ $.Site.Params.WrittenBy | default "Written by" }}
-                  <a class="p-org u-url" href="{{ $authorURL }}" hreflang="{{ $languageCode }}" itemprop="url">
-                    <span class="p-name" itemprop="name">{{ if $author }}{{ $author }}{{ else }}SimeonOnSecurity{{ end }}</span>
+                  <a class="p-org u-url" href="{{ $authorURL }}" hreflang="{{ $languageCode }}">
+                    <span class="p-name">{{ if $author }}{{ $author }}{{ else }}SimeonOnSecurity{{ end }}</span>
                   </a>
                 </span>
               </span>
@@ -52,7 +53,7 @@
               <span class="post-read-time">— {{ .ReadingTime }} {{ $.Site.Params.MinuteReadingTime | default "min read" }}</span>
             {{ end }}
           </div>
-          <div class="post-content" itemprop="articleBody">
+          <div class="post-content">
             {{ with .Description }}
               {{ . | markdownify }}
             {{ else }}
@@ -62,7 +63,7 @@
             {{ end }}
           </div>
           {{ if .Params.Cover }}
-            <a href="{{ .Permalink }}" title="{{ .Title | markdownify }}" itemprop="url">
+            <a href="{{ .Permalink }}" title="{{ .Title | markdownify }}">
               {{ partialCached "postcover.html" (dict "context" . "imgloading" $imgloading) .Page .Page.Page }}
             </a>
           {{ end }}
@@ -74,10 +75,10 @@
               {{ end }}
             {{ end }}
             {{ with $filteredTags }}
-              <span class="post-tags" itemscope itemtype="https://schema.org/Thing">
+              <span class="post-tags">
                 {{ range first 5 . }}
-                  <a href="{{ (urlize (printf "tags/%s" .)) | absLangURL }}/" hreflang="{{ $languageCode }}" title="{{ . }}" itemprop="url">
-                    <span itemprop="name">#{{ . }}</span>
+                  <a href="{{ (urlize (printf "tags/%s" .)) | absLangURL }}/" hreflang="{{ $languageCode }}" title="{{ . }}">
+                    <span>#{{ . }}</span>
                   </a>&nbsp;
                 {{ end }}
               </span>
@@ -85,7 +86,7 @@
           {{ end }}
           {{ if not .Params.hideReadMore }}
             <div>
-              <a class="read-more button" title="read more" href="{{ .RelPermalink }}" hreflang="{{ $languageCode }}" itemprop="url">
+              <a class="read-more button" title="read more" href="{{ .RelPermalink }}" hreflang="{{ $languageCode }}">
                 {{ $.Site.Params.ReadMore | default "Read more" }} →
               </a>
             </div>

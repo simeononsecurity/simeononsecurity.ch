@@ -47,3 +47,5 @@ After generation:
 4. Run the relevant Hugo validation when the article or asset pipeline requires rendered verification.
 
 Report the exact generated path, checker result, and any remaining manual checks. Do not claim a successful generation when the script stopped before writing the file.
+
+Use [web quality](../sos-web-quality/SKILL.md) for browser audit findings on the generated assets and [Hugo validation](../sos-hugo-validation/SKILL.md) to verify their built URLs.

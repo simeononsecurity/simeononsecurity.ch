@@ -20,3 +20,5 @@ Read the [SEO Cline rule](../../../.clinerules/22-seo-metadata-and-structured-ma
 - Test Google-supported features with the [Rich Results Test](https://search.google.com/test/rich-results). Report the detected features and technical eligibility separately from Google's quality, indexing, and display decisions.
 - Read the manual audit description in [Lighthouse structured data guidance](https://developer.chrome.com/docs/lighthouse/seo/structured-data/). Use the current validators above for testing.
 - Check URL and locale behavior against [Google's canonical URL guidance](https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls) and [localized versions guidance](https://developers.google.com/search/docs/specialty/international/localized-versions).
+
+Use [web quality](../sos-web-quality/SKILL.md) for Lighthouse and cross-category audit evidence. Read [Google Article structured data](https://developers.google.com/search/docs/appearance/structured-data/article) when a report flags author, image, headline, or date fields.

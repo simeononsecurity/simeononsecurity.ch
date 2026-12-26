@@ -41,3 +41,5 @@ Check the sharing preview for [ARTICLE PATH OR APPROVED PAGE URL] using $sos-lin
 
 - Use [cover images](../sos-cover-images/SKILL.md) when the selected cover needs new artwork. Use [content media](../sos-content-media/SKILL.md) when its reference points to a missing asset or obsolete extension.
 - Use [Hugo validation](../sos-hugo-validation/SKILL.md) when rendered metadata differs from front matter or the locale changes the selected URL.
+
+Use [SEO metadata](../sos-seo-metadata/SKILL.md) for structured data image fields and [web quality](../sos-web-quality/SKILL.md) for shared render audits.

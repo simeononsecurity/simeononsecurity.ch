@@ -5,6 +5,9 @@ before the file is committed. A broken link or a mislabeled link hurts reader tr
 and SEO. Apply this rule to all new links and to any existing links you touch while
 editing a file.
 
+Use [rule 27](27-web-quality-and-lighthouse.md) for Lighthouse link findings
+and [rule 22](22-seo-metadata-and-structured-markup.md) for canonical URLs.
+
 ## When This Rule Applies
 
 - Any `http://` or `https://` URL added to a markdown file, shortcode, or template.

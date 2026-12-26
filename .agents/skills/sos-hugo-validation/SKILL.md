@@ -39,3 +39,7 @@ For a source/output mismatch, reproduce the suspected Hugo mechanism in a small 
 ## Finish
 
 Report exactly which output and build configuration passed, and any remaining limitation. Do not change `bump.md` unless rule 15's two-condition policy applies. A commit does not prove deployment; push, deployment, and cache purge remain within the user's authorized scope.
+
+Use [release validation](../sos-release-validation/SKILL.md) when the task needs CI, hosting, or public route evidence.
+
+Use [web quality](../sos-web-quality/SKILL.md) when a finding depends on browser audits or user flows. For Article markup, follow [SEO metadata](../sos-seo-metadata/SKILL.md) and check the rendered JSON-LD and microdata against the visible page.

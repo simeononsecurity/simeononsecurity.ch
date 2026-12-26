@@ -114,3 +114,5 @@ Use $sos-graphs and $sos-visual-design to draw the relationships documented in t
 - Use [exact inline images](../sos-inline-evidence/SKILL.md) when a graph needs labels or device relationships anchored to a supplied schematic or screenshot.
 - Use `data-analytics:validate-data` when timestamp alignment, missing intervals or inconsistent units need investigation before plotting.
 - Use [SimeonOnSecurity PowerPoints](../sos-powerpoints/SKILL.md) when the requested deck needs editable nodes, arrows or data series.
+
+For a web placement, use [accessibility](../sos-accessibility/SKILL.md) to check alternatives and [web quality](../sos-web-quality/SKILL.md) when auditing page performance.

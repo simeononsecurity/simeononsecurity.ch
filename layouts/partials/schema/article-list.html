@@ -1,0 +1,8 @@
+{{ with .pages }}
+  {{ $items := slice }}
+  {{ range $index, $page := . }}
+    {{ $items = $items | append (dict "@type" "ListItem" "position" (add $index 1) "url" $page.Permalink) }}
+  {{ end }}
+  {{ $list := dict "@context" "https://schema.org" "@type" "ItemList" "name" ($.page.Title | markdownify | plainify | htmlUnescape) "itemListElement" $items }}
+  <script type="application/ld+json">{{ $list | jsonify | safeJS }}</script>
+{{ end }}

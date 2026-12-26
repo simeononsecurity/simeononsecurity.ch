@@ -33,3 +33,5 @@ Save the output at the figure's exact bundle path. Use `tools.generate_cover_ima
 ## Companion skills
 
 Use `imagegen` for a single conceptual asset when the batch generator cannot select only that file. Use [graphs](../sos-graphs/SKILL.md) for named relationships and [charts](../sos-charts/SKILL.md) for measured quantities.
+
+Use [accessibility](../sos-accessibility/SKILL.md) for the illustration's text alternative and [web quality](../sos-web-quality/SKILL.md) for browser audit findings on the article.

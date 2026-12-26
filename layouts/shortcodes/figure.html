@@ -117,17 +117,6 @@
     {{ end }}
 {{ end }}
 
-{{ $authorURL := ""}}
-{{ if .Params.Author }}
-  {{ with .Params.Author }}
-      {{ $authorURL =  (printf "/authors/%s/" (. | lower) | absURL) }}
-  {{ else }}
-      {{ $authorURL =  ("/authors/simeononsecurity" | absURL) }}
-  {{ end }}
-{{ end }}
-
-{{ $articleDate := .Page.Params.date | default now }}
-{{ $articleYear := $articleDate.Year }}
 {{ $src := .Get "src" }}
 {{ if not (or (strings.HasPrefix $src "https://") (strings.HasPrefix $src "http://")) }}
     {{ if strings.HasPrefix $src "/" }}
@@ -159,45 +148,29 @@
 {{ end }}
 {{ $imgloading := cond (eq (.Get "loading") "eager") "eager" "lazy" }}
 {{ $credit := .Get "credit" }}
-<script type="application/ld+json">
-{
-    "@context": "https://schema.org/",
-    "@type": "ImageObject",
-    "contentUrl": "{{ $src | absURL }}",
-    "caption": "{{ or $alt (.Get "alt") (.Get "caption") | default "" }}",
-    {{ if $credit }}
-    "creditText": "{{ $credit }}",
-    {{ with .Get "attrlink" }}"isBasedOn": "{{ . }}",{{ end }}
-    {{ else }}
-    "license": "https://simeononsecurity.com/termsandconditions/",
-    "acquireLicensePage": "https://simeononsecurity.com/contactus/",
-    "creditText": "SimeonOnSecurity",
-    "creator": {
-    "@type": "Person",
-    "name": "SimeonOnSecurity"
-    },
-    "copyrightNotice": "SimeonOnSecurity",
-    {{ end }}
-    "associatedArticle": {
-    "@type": "NewsArticle",
-    "headline": "{{ .Page.Title }}",
-    "url": "{{ .Page.Permalink }}",
-    "datePublished": "{{ $articleDate.Format "2006-01-02T15:04:05Z07:00" }}",
-    "author": {
-        "@type": "Person",
-        "name": "{{ .Page.Params.Author | default "SimeonOnSecurity" }}",
-        "url": "{{ $authorURL | default ("/authors/simeononsecurity" | absURL )}}"
-    }
-    }
-}
-</script> 
+{{ $image := dict
+  "@context" "https://schema.org"
+  "@type" "ImageObject"
+  "contentUrl" ($src | absURL)
+  "caption" (or $alt (.Get "alt") (.Get "caption") "")
+}}
+{{ if $credit }}
+  {{ $image = merge (dict "creditText" $credit) $image }}
+  {{ with .Get "attrlink" }}{{ $image = merge (dict "isBasedOn" .) $image }}{{ end }}
+{{ else }}
+  {{ $image = merge (dict
+    "license" "https://simeononsecurity.com/termsandconditions/"
+    "acquireLicensePage" "https://simeononsecurity.com/contactus/"
+    "creditText" "SimeonOnSecurity"
+    "creator" (dict "@type" "Person" "name" "SimeonOnSecurity")
+    "copyrightNotice" "SimeonOnSecurity"
+  ) $image }}
+{{ end }}
+<script type="application/ld+json">{{ $image | jsonify | safeJS }}</script>
 
 
 <center>
     <figure align="center" style="text-align: center; margin: 0 auto;{{ if $responsiveSrcset }} width: min(80vw, 640px); max-width: 100%;{{ end }}" {{ with .Get "class" }} class="{{ . }}"{{ end }} itemscope itemtype="http://schema.org/ImageObject">
-        <meta property="article:published_time" content="{{ $articleDate.Format "2006-01-02T15:04:05Z07:00" }}">
-        <meta property="article:author" content="{{ .Page.Params.Author | default "SimeonOnSecurity" }}">
-        <meta property="article:author:url" content="{{ $authorURL | default ("/authors/simeononsecurity" | absURL) }}">
         {{ if $credit }}
         <meta itemprop="creditText" content="{{ $credit }}">
         {{ else }}

@@ -53,3 +53,5 @@ Use $sos-visual-design on [ASSET OR BRIEF] for [MEDIUM, SIZE AND BACKGROUND]. Re
 - Use [cover images](../sos-cover-images/SKILL.md) for a lead illustration or [YouTube thumbnails](../sos-youtube-thumbnails/SKILL.md) for a video cover with a typeset headline.
 - Use [charts](../sos-charts/SKILL.md) or [graphs](../sos-graphs/SKILL.md) when color distinguishes data series or edges. Use [inline evidence](../sos-inline-evidence/SKILL.md) when recoloring would alter recorded evidence.
 - Use [PDFs](../sos-pdfs/SKILL.md) for a print proof or [PowerPoints](../sos-powerpoints/SKILL.md) for an editable slide theme. Use [ad creative](../sos-ad-creative/SKILL.md) for a sponsor's palette and CTA.
+
+Use [web quality](../sos-web-quality/SKILL.md) to verify changes to shared web UI. Use [accessibility](../sos-accessibility/SKILL.md) for focus, contrast, and task flows.

@@ -16,6 +16,7 @@ Front matter is always **YAML**, delimited by `---` ... `---`. Never use TOML (`
 - `date` — original publish date, format `YYYY-MM-DD` only (no time, no timezone).
 - `lastmod` — last-updated date, same `YYYY-MM-DD` format. Add or bump this whenever you revise an
   existing article.
+  Follow [rule 22](22-seo-metadata-and-structured-markup.md) for UTC timestamps in rendered metadata.
 - `toc` — boolean, almost always `true`.
 - `draft` — boolean, effectively always `false`.
 - `description` — a unique, concise meta description naming the topic and what the finished page

@@ -1,5 +1,8 @@
 # Visual design for SimeonOnSecurity content
 
+For browser audits of shared UI, follow [rule 27](27-web-quality-and-lighthouse.md)
+and use [rule 25](25-web-accessibility.md) for contrast, focus, and interaction.
+
 ## Website colors and type
 
 The site selects `soshellofriend` and defaults to dark mode in [the site configuration](../config/_default/config.toml). The [head partial](../themes/soshellofriend/layouts/partials/prepended_head.html) loads [style-base.css](../themes/soshellofriend/assets/style-base.css) and [style-append.css](../themes/soshellofriend/assets/style-append.css). Read those files first when matching the site's appearance. The theme's separate `css/variables.css` contains different dark values.

@@ -25,3 +25,5 @@ Use [rule 06](../../../.clinerules/06-link-verification.md) to verify destinatio
 - [Agentic Resource Discovery specification and schema references](https://agenticresourcediscovery.org/spec/)
 - [ARD conformance tool](https://github.com/ards-project/ard-spec/blob/main/conformance/bin/conformance-test)
 - [Lighthouse ARD audit](https://developer.chrome.com/docs/lighthouse/agentic-browsing/ard)
+
+Use [web quality](../sos-web-quality/SKILL.md) to compare Lighthouse runs. Route registered browser-tool findings to [WebMCP](../sos-webmcp/SKILL.md).

@@ -5,6 +5,9 @@ in the `tools/generate_ad_images.py` ad generation pipeline. Apply these princip
 any time you add a new brand, write ad copy for an existing brand, or update the
 `AD_SYSTEM_PROMPT` in the generator.
 
+Use [rule 27](27-web-quality-and-lighthouse.md) when a shared ad change
+affects loading, layout stability, or browser audit findings.
+
 ## CTA Best Practices
 
 Every ad generated for this site follows these rules:

@@ -33,3 +33,5 @@ Save the actual returned artwork as `assets/img/cover/[descriptive-name].webp`. 
 ## Companion skills
 
 Use `imagegen` for fallback illustration when the repository generator is unavailable. Use [link previews](../sos-link-previews/SKILL.md) when a social share card also needs checking. Use [content media](../sos-content-media/SKILL.md) for a bundle repair or conversion spanning several assets.
+
+Use [web quality](../sos-web-quality/SKILL.md) for Lighthouse findings on cover loading or layout stability. Use [SEO metadata](../sos-seo-metadata/SKILL.md) for Article image fields.

@@ -219,14 +219,16 @@
 
   
   {{ if eq $paginator.PageNumber 1 }}
+    {{ $listedPages := slice }}
     {{ with hugo.Data.article_index.articles }}
     {{ $imgloading := "lazy" }}
-      <div class="posts" itemscope itemtype="https://schema.org/Blog">
+      <div class="posts">
 
         <h2 class="post-title">Top Articles</h2>
         {{ range . }}
           {{ $article := $.Site.GetPage . }}
-          {{ with $article }} 
+          {{ with $article }}
+            {{ $listedPages = $listedPages | append . }}
             {{ $counter = add $counter 1 }}
             {{ $imgloading := "" }}
             {{ if eq $counter 1 }}
@@ -234,15 +236,13 @@
             {{ else }}
               {{ $imgloading = "lazy" }}
             {{ end }}
-          <article class="post on-list" itemprop="blogPost" itemscope itemtype="https://schema.org/BlogPosting">
-              <h3 class="post-title" itemprop="headline">
-                <a href="{{ .Permalink }}"
-                  title="{{ .Title | markdownify }}"
-                  itemprop="url">{{ .Title | markdownify }}</a>
+          <article class="post on-list">
+              <h3 class="post-title">
+                <a href="{{ .Permalink }}" title="{{ .Title | markdownify }}">{{ .Title | markdownify }}</a>
               </h3>
               <div class="post-meta">
-                {{ if .Date }}
-                  <time class="post-date" itemprop="datePublished" content="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format ($.Site.Params.DateFormatList | default "2006-01-02") }}</time>
+                {{ if not .Date.IsZero }}
+                  <time class="post-date" datetime="{{ .Date.UTC.Format "2006-01-02T15:04:05Z07:00" }}">{{ .Date.UTC.Format ($.Site.Params.DateFormatList | default "2006-01-02") }}</time>
         
                   {{ if $.Site.Params.LastModDisplay }}
                     {{ partialCached "lastmod.html" . .Page .Page.Page .Site.Language.Lang .Language.Lang }}
@@ -262,21 +262,21 @@
                   {{ end }}
                   {{ if .Params.Author }}
                     {{ with .Params.Author }}
-                    <span class="h-card" itemscope itemtype="https://schema.org/author">               
-                      <span class="post-author" itemscope itemtype="https://schema.org/Person">
+                    <span class="h-card">
+                      <span class="post-author">
                         — {{ $.Site.Params.WrittenBy | default "Written by" }} 
-                        <a class="p-org u-url" href="{{ $authorURL }}" hreflang="{{ $languageCode }}" itemprop="name">
-                          <span class="p-name" itemprop="name">{{ . }}</span>
+                        <a class="p-org u-url" href="{{ $authorURL }}" hreflang="{{ $languageCode }}">
+                          <span class="p-name">{{ . }}</span>
                         </a>
                       </span>
                     </span>
                     {{ end }}
                   {{ else }}
-                    <span class="h-card" itemscope itemtype="https://schema.org/author">
-                      <span class="post-author" itemscope itemtype="https://schema.org/Person">
+                    <span class="h-card">
+                      <span class="post-author">
                         — {{ $.Site.Params.WrittenBy | default "Written by" }} 
-                        <a class="p-org u-url" href="{{ ("/authors/simeononsecurity" | absURL) }}" hreflang="{{ $languageCode }}" itemprop="name">
-                          <span class="p-name" itemprop="name">SimeonOnSecurity</span>
+                        <a class="p-org u-url" href="{{ ("/authors/simeononsecurity" | absURL) }}" hreflang="{{ $languageCode }}">
+                          <span class="p-name">SimeonOnSecurity</span>
                         </a>
                       </span>
                     </span>
@@ -287,7 +287,7 @@
                   <span class="post-read-time">— {{ .ReadingTime }} {{ $.Site.Params.MinuteReadingTime | default "min read" }}</span>
                 {{ end }}
               </div>
-              <div class="post-content" itemprop="articleBody">
+              <div class="post-content">
                 {{ with .Description }}
                   {{ . | markdownify }}
                 {{ else }}
@@ -297,7 +297,7 @@
                 {{ end }}
               </div>
               {{ if .Params.Cover }}
-                <a href="{{ .Permalink }}" title="{{ .Title | markdownify }}" itemprop="url">
+                <a href="{{ .Permalink }}" title="{{ .Title | markdownify }}">
                   {{ partialCached "postcover.html" (dict "context" . "imgloading" $imgloading) .Page .Page.Page}}
                 </a>
               {{ end }}
@@ -328,9 +328,11 @@
           {{ end }}
         {{ end }}
     {{ end }}
+    {{ partial "schema/article-list.html" (dict "page" . "pages" $listedPages) }}
   {{ end }}
 
   {{ if $paginator.HasPrev }}
+  {{ partial "schema/article-list.html" (dict "page" . "pages" $paginator.Pages) }}
   {{ $counter := 0 }}
     {{ range $paginator.Pages }}
       {{ $counter = add $counter 1 }}
@@ -340,11 +342,11 @@
       {{ else }}
         {{ $imgloading = "lazy" }}
       {{ end }}
-    <article class="post on-list" itemprop="blogPost" itemscope itemtype="https://schema.org/BlogPosting">
-      <h2 class="post-title" itemprop="headline"><a href="{{ .Permalink }}" title="{{ .Title | markdownify }}" itemprop="url">{{ .Title | markdownify }}</a></h2>
+    <article class="post on-list">
+      <h2 class="post-title"><a href="{{ .Permalink }}" title="{{ .Title | markdownify }}">{{ .Title | markdownify }}</a></h2>
       <div class="post-meta">
-        {{ if .Date }}
-          <time class="post-date" itemprop="datePublished" content="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format ($.Site.Params.DateFormatList | default "2006-01-02") }}</time>
+        {{ if not .Date.IsZero }}
+          <time class="post-date" datetime="{{ .Date.UTC.Format "2006-01-02T15:04:05Z07:00" }}">{{ .Date.UTC.Format ($.Site.Params.DateFormatList | default "2006-01-02") }}</time>
 
           {{ if $.Site.Params.LastModDisplay }}
             {{ partialCached "lastmod.html" . .Page .Page.Page .Site.Language.Lang .Language.Lang }}
@@ -364,21 +366,21 @@
           {{ end }}
           {{ if .Params.Author }}
             {{ with .Params.Author }}
-            <span itemscope itemtype="https://schema.org/author">               
-              <span class="post-author" itemscope itemtype="https://schema.org/Person">
+            <span>
+              <span class="post-author">
                 — {{ $.Site.Params.WrittenBy | default "Written by" }} 
-                <a href="{{ $authorURL }}" hreflang="{{ $languageCode }}" itemprop="name">
-                  <span itemprop="name">{{ . }}</span>
+                <a href="{{ $authorURL }}" hreflang="{{ $languageCode }}">
+                  <span>{{ . }}</span>
                 </a>
               </span>
             </span>
             {{ end }}
           {{ else }}
-            <span itemscope itemtype="https://schema.org/author">
-              <span class="post-author" itemscope itemtype="https://schema.org/Person">
+            <span>
+              <span class="post-author">
                 — {{ $.Site.Params.WrittenBy | default "Written by" }} 
-                <a href="{{ ("/authors/simeononsecurity" | absURL) }}" hreflang="{{ $languageCode }}" itemprop="name">
-                  <span itemprop="name">SimeonOnSecurity</span>
+                <a href="{{ ("/authors/simeononsecurity" | absURL) }}" hreflang="{{ $languageCode }}">
+                  <span>SimeonOnSecurity</span>
                 </a>
               </span>
             </span>
@@ -389,7 +391,7 @@
           <span class="post-read-time">— {{ .ReadingTime }} {{ $.Site.Params.MinuteReadingTime | default "min read" }}</span>
         {{ end }}
       </div>
-      <div class="post-content" itemprop="articleBody">
+      <div class="post-content">
         {{ with .Description }}
           {{ . | markdownify }}
         {{ else }}
@@ -400,7 +402,7 @@
       </div>
 
       {{ if .Params.Cover }}
-        <a href="{{ .Permalink }}" title="{{ .Title | markdownify }}" itemprop="url">
+        <a href="{{ .Permalink }}" title="{{ .Title | markdownify }}">
           {{ partialCached "postcover.html" (dict "context" . "imgloading" $imgloading) .Page .Page.Page}}
         </a>
       {{ end }}

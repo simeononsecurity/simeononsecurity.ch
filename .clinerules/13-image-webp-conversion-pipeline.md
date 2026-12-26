@@ -90,13 +90,16 @@ Run in this order. All three are idempotent and safe to re-run.
    ```
 
 **Cover partials never need this fix.** `postcover.html`, `opengraph.html`,
-`twitter_cards.html`, `relatedcontent.html`, and `articlecarosel.html` all derive
+`twitter_cards.html` and `relatedcontent.html` all derive
 the strip extension dynamically via `$cover.MediaType.SubType` (the actual
 resolved file's MIME subtype at build time), so they work correctly regardless of
 whether the cover is PNG, JPEG, or WebP. Only the ad partials hardcode the
 extension literal, which is why only they needed the idiom fix.
 
 ## Verification After Conversion
+
+Use [rule 27](27-web-quality-and-lighthouse.md) for page-level image loading
+and layout-shift findings.
 
 1. **Integrity scan every `.webp` in the repo** before trusting the batch:
    ```bash

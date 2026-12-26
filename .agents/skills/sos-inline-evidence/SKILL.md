@@ -40,3 +40,5 @@ Prepare [OUTPUT FIGURE PATH] from the authentic [LOCAL SOURCE PATH] for the arti
 ## Companion skills
 
 Use [graphs](../sos-graphs/SKILL.md) for a topology drawn from records or [charts](../sos-charts/SKILL.md) for an exact plot from measurements. Use [Hugo validation](../sos-hugo-validation/SKILL.md) when the output page loses the figure, source credit or caption.
+
+Use [accessibility](../sos-accessibility/SKILL.md) for text equivalents and [web quality](../sos-web-quality/SKILL.md) for browser audit findings on the article.
