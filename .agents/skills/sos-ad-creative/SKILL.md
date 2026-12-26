@@ -1,6 +1,6 @@
 ---
 name: sos-ad-creative
-description: "Create or revise sponsored ad artwork and Hugo ad partials for SimeonOnSecurity, including brand palettes, variant registration, and matching image preloads. Excludes article covers."
+description: "Create or revise SimeonOnSecurity sponsored ad artwork and CTA copy. Use for brand palettes, responsive image variants, and artwork review before wiring the Hugo placement."
 ---
 
 ## Read first
@@ -15,9 +15,9 @@ Check that `tools/generate_ad_images.py` exists before invoking it; it is ignore
 
 Generate only the requested brand and variants with the existing credentials. Inspect each resulting image for actual text, palette, dimensions, cropping, and unsupported claims. The ad generator's `--force` behavior is distinct from the cover generator; do not interchange their flags or procedures.
 
-For a new brand, follow rule 07's registration steps across lazy/eager/floating partials, rotation pools, and preloads. Keep sponsor link attributes and loading behavior intact. Match each `resources.Get` and resize argument byte-for-byte between the ad partial and its preload, including quality and format.
+For requested site placement, use [ad partials](../sos-ad-partials/SKILL.md) for registration, targeting, sponsor attributes, and loading behavior. Follow rule 07 for optional image hints where the theme hint partial runs.
 
-Use `sos-hugo-validation` for the shared render checks. Confirm the requested and prefetched derivative filenames agree on the built page. A source-only check misses resource-cache key mismatches.
+Use `sos-hugo-validation` for shared render checks. Confirm built pages request the intended artwork. If a render emits an image hint, compare the requested and hinted asset URLs.
 
 ## Finish
 

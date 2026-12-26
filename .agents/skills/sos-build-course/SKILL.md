@@ -26,6 +26,8 @@ Inspect the hub, affected lessons, lab sources, and answer keys together. Preser
 
 For lab edits, rebuild the archive without caches, run the source tests and tests against a fresh extraction, and execute the changed examples there. Do not claim tenant permission tests from local unit tests. Follow rule 17's exact boundaries and course-wide output checks.
 
+Use [course lab validation](../sos-course-lab-validation/SKILL.md) to verify distributed fixtures and the learner's offline path.
+
 ## Finish
 
 Report changed course pieces, question counts or lab checks, link/media validation, and actual render scope. Keep generated site output out of commits. Include maintained source banks and intended downloadable artifacts when requested, not temporary build files.

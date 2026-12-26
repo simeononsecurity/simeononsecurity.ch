@@ -112,3 +112,9 @@ On Hugo 0.163.3, set `type: "section"` with an explicit layout kept under
 `layouts/section/`. Without the type override, Hugo looks for the named
 layout under the page's own content type and can silently render the
 generic section template. Verify the rendered page contains the quiz UI.
+
+## Exam Retirement and Replacement
+
+- Verify exam codes, objectives, retirement dates, and replacement availability against the vendor. Check regional or exam-language dates when the vendor publishes separate schedules. Label active, overlapping, and retired editions according to the confirmed status.
+- Keep each edition's objectives, course pages, and practice bank bound to its exam code. Label retired resources as legacy study material. Link to the verified replacement when one exists. Keep general practice banks labeled according to their verified objective coverage.
+- Check the course hub, practice test, both listings, and links between editions. Preserve existing legacy routes by default. For an approved URL change, verify the old path and replacement under [rule 28](28-website-release-verification.md).

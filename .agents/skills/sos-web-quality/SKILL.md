@@ -1,6 +1,6 @@
 ---
 name: sos-web-quality
-description: "Plan, run, and verify Lighthouse and web standards audits for the SimeonOnSecurity Hugo site. Use for performance, accessibility, Best Practices, SEO, agentic browsing, and cross-category release or regression checks."
+description: "Plan, run, and verify Lighthouse and web standards audits for the SimeonOnSecurity Hugo site. Use for performance, accessibility, Best Practices, SEO, agentic browsing, and cross-category release or regression checks, including on-site search."
 ---
 
 # Website quality audits
@@ -18,9 +18,16 @@ Read [Cline rule 27](../../../.clinerules/27-web-quality-and-lighthouse.md) for 
 | Performance, layout shifts, images, ads, fonts, or scripts | [Hugo validation](../sos-hugo-validation/SKILL.md), [content media](../sos-content-media/SKILL.md), [ad creative](../sos-ad-creative/SKILL.md), and installed `core-web-vitals` when applicable |
 | Accessibility, focus, contrast, semantics, or agent task completion | [accessibility](../sos-accessibility/SKILL.md), [visual design](../sos-visual-design/SKILL.md) |
 | Best Practices, browser behavior, or changed client-side controls | [Hugo validation](../sos-hugo-validation/SKILL.md), [browser tools](../sos-build-browser-tool/SKILL.md) for affected utilities |
+| Service worker, manifest, cached content, or offline navigation | [PWA validation](../sos-pwa-validation/SKILL.md) |
+| Provider scripts, analytics, embed loading, CSP, or hosting proxies | [third-party integrations](../sos-third-party-integrations/SKILL.md) |
 | Search metadata, hrefs, JSON-LD, and Google rich results | [SEO metadata](../sos-seo-metadata/SKILL.md), [article links](../sos-article-links/SKILL.md), [link previews](../sos-link-previews/SKILL.md) for social cards |
 | Agent discovery, forms, and registered tools | [agent discovery](../sos-agent-discovery/SKILL.md), [WebMCP](../sos-webmcp/SKILL.md) |
 
+## Site search regression checks
+
+1. For a search change, use the affected locale's home and `/search/` surfaces. Inspect `/index.json` from the same origin. Match a known published article to its localized title and permalink, then find and open the result in the browser. Trace missing or incorrect entries to the [index template](../../../layouts/_default/index.json).
+2. With the [shared search script](../../../static/js/search.js), check typing, submit, and keyboard navigation. Load `?q=<term>&page=2` with a term yielding multiple pages, use the pagination links, then reload the reflected URL. Verify the query, displayed page, and result links. Follow [rule 25](../../../.clinerules/25-web-accessibility.md) for focus and status feedback.
+3. Check empty input, no matches, and a failed index request. Verify the loading state clears and a subsequent query retries after failure. Confirm queries and pagination within one page load reuse the successful index fetch. If the index or loading path changed, compare response size and requests against the baseline. Use [release validation](../sos-release-validation/SKILL.md) when a deployed index appears stale.
 
 ## Related skills and standards
 
