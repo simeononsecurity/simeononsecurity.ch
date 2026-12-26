@@ -151,51 +151,31 @@
           align-items: center;
           gap: 0.35em;
           padding: 0.3rem 0.75rem;
+          margin: 0;
+          min-height: 32px;
           border-radius: 999px;
           font-size: 0.78rem;
           font-weight: 500;
           line-height: 1;
           text-decoration: none;
-          border: 1px solid transparent;
+          border: 1px solid var(--control-border);
+          background: var(--background-secondary);
           cursor: pointer;
-          transition: opacity 0.15s ease, transform 0.1s ease, filter 0.15s ease;
           white-space: nowrap;
-          color: #fff;
+          color: var(--color);
         }
 
         .share-btn:hover {
-          opacity: 0.88;
-          transform: translateY(-1px);
-          text-decoration: none;
-          color: #fff;
-        }
-
-        .share-btn:active {
-          transform: translateY(0);
-          opacity: 1;
-          filter: brightness(0.92);
+          background: var(--background);
+          text-decoration: underline;
         }
 
         .share-btn i {
           font-size: 0.85em;
           flex-shrink: 0;
+          width: 1em;
+          text-align: center;
         }
-
-        /* Brand colors */
-        .share-btn--twitter   { background: #000; }
-        .share-btn--facebook  { background: #1877f2; }
-        .share-btn--linkedin  { background: #0a66c2; }
-        .share-btn--reddit    { background: #ff4500; }
-        .share-btn--whatsapp  { background: #25d366; }
-        .share-btn--mail      { background: #6b7280; }
-        .share-btn--print     { background: var(--background-secondary); color: var(--color); border-color: var(--border-color); }
-
-        .share-btn--print:hover { color: var(--color); }
-
-        /* Dark theme tweaks */
-        body.dark-theme .share-btn--twitter  { background: #1a1a1a; border: 1px solid #444; }
-        body.dark-theme .share-btn--mail     { background: #4b5563; }
-        body.dark-theme .share-btn--print    { background: var(--background-secondary); border-color: var(--border-color); }
 
         @media (max-width: 684px) {
           .sharebuttons {
@@ -210,6 +190,7 @@
           .share-btn {
             padding: 0.4rem 0.85rem;
             font-size: 0.82rem;
+            min-height: 36px;
           }
         }
         </style>

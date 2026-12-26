@@ -1,25 +1,28 @@
 <style>
-  /* ── Donate / sponsor CTA ──────────────────────────────────────────
-     Every floating ad partial (stscollective, eyespy, rayhunter,
-     flockyou, signalandsteel, audible, bitdefender, presearch, ...)
-     renders at the identical position: fixed; bottom: 20px; left: 20px;
-     z-index: 9999 on viewports >= 901px. Without an offset this button
-     stacks directly on top of those ads and one of the two becomes
-     unclickable. Below 901px the ad partials hide themselves, so the
-     20px slot is free and this button can safely sit there. */
   .sponsor-button {
-    position: fixed;
-    left: 20px;
-    bottom: 20px;
-    z-index: 9999;
-    max-width: min(320px, calc(100vw - 40px));
+    width: fit-content;
+    max-width: min(320px, calc(100% - 40px));
+    margin: 20px auto;
   }
 
-  @media (min-width: 901px) {
+  @media screen and (min-width: 1540px) and (min-height: 480px) {
     .sponsor-button {
-      /* Clears the ~255x212 ad image + its CTA strip (~260px tall
-         total) plus a 16px gap, so the two CTAs never overlap. */
+      position: fixed;
+      left: 20px;
+      bottom: 20px;
+      z-index: 9999;
+      margin: 0;
+    }
+
+    /* Clear the floating ad and its caption. */
+    body:has(.floating-ad-slot) .sponsor-button {
       bottom: 296px;
+    }
+  }
+
+  @media print {
+    .sponsor-button {
+      display: none;
     }
   }
 
@@ -29,8 +32,8 @@
     gap: 8px;
     width: 100%;
     box-sizing: border-box;
-    background-color: #fe5186;
-    color: #fff;
+    background-color: var(--brand-pink);
+    color: var(--on-brand);
     padding: 12px 20px;
     border-radius: 999px;
     text-decoration: none;
@@ -43,7 +46,7 @@
   }
 
   .sponsor-button-link:hover {
-    background-color: #ff6b9c;
+    background-color: var(--brand-pink-hover);
     transform: translateY(-2px);
     box-shadow: 0 8px 22px rgba(254, 81, 134, 0.6);
   }
@@ -51,11 +54,6 @@
   .sponsor-button-link:active {
     transform: translateY(0);
     box-shadow: 0 3px 10px rgba(254, 81, 134, 0.45);
-  }
-
-  .sponsor-button-link:focus-visible {
-    outline: 3px solid #fff;
-    outline-offset: 2px;
   }
 
   .sponsor-button-link .sponsor-button-icon {
@@ -73,8 +71,6 @@
     }
   }
 
-  /* Smaller, tighter CTA on phones so the long i18n label never pushes
-     the fixed-position button past the viewport edge. */
   @media (max-width: 767px) {
     .sponsor-button-link {
       padding: 10px 16px;

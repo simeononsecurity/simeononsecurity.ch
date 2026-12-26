@@ -1,8 +1,23 @@
-<br>
-{{ partialCached "ads/random-lazy.html" .  .Page .Page.Page}}
+{{ if not .IsHome }}
+  <div class="footer-ad">
+    {{ partialCached "ads/random-lazy.html" . .Page .Page.Page }}
+  </div>
+{{ end }}
 <style>
+  .footer-ad {
+    display: grid;
+    justify-items: center;
+    padding: 0 16px 16px;
+    text-align: center;
+  }
+
+  .footer-ad > * {
+    max-width: 100%;
+  }
+
   /* ── Footer reset / layout ─────────────────────── */
   .footer {
+    background: var(--header);
     border-top: 1px solid var(--border-color);
     padding: 40px 20px 24px;
     color: var(--color-secondary);
@@ -17,7 +32,7 @@
     gap: 28px;
   }
 
-  /* ── Three-column nav ──────────────────────────── */
+  /* ── Footer navigation ────────────────────────── */
   .footer__nav {
     display: flex;
     flex-direction: row;
@@ -67,7 +82,6 @@
 
   .footer__nav-group a i {
     font-size: 0.78rem;
-    opacity: 0.55;
     width: 13px;
     text-align: center;
     flex-shrink: 0;
@@ -107,7 +121,7 @@
   }
 
   .footer__social a:hover {
-    background: var(--border-color);
+    background: var(--background);
     transform: translateY(-2px);
   }
 
@@ -119,7 +133,6 @@
     gap: 10px;
     font-size: 0.82rem;
     color: var(--color-secondary);
-    opacity: 0.85;
   }
 
   /* collapse to two rows on narrow screens */

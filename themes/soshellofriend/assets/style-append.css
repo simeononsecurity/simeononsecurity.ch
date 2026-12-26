@@ -10,8 +10,9 @@
   appearance: none;
   background: #eaeaea;
   background: var(--background-secondary);
-  border: 1px solid transparent;
+  border: 1px solid var(--control-border);
   border-radius: 8px;
+  color: var(--color);
   cursor: pointer;
   display: flex;
   font-weight: 500;
@@ -25,8 +26,7 @@
 }
 .button.outline, a.button.outline, button.outline {
   background: transparent;
-  border-color: #eaeaea;
-  border-color: var(--background-secondary);
+  border-color: var(--control-border);
   box-shadow: none;
   padding: 8px 18px;
 }
@@ -52,15 +52,15 @@
   padding: 14px 24px;
 }
 .markdown-button {
-  background-color: #fe5186;
-  color: #fff;
+  background-color: var(--brand-pink);
+  color: var(--on-brand);
   transition: background-color 0.3s ease;
   cursor: pointer;
   margin: 10px;
   padding: 10px;
 }
 .markdown-button:hover {
-  background-color: var(--background-secondary);
+  background-color: var(--brand-pink-hover);
 }
 a.read-more, a.read-more:active, a.read-more:hover {
   background: none;
@@ -79,8 +79,9 @@ a.read-more, a.read-more:active, a.read-more:hover {
   appearance: none;
   background: #eaeaea;
   background: var(--background-secondary);
-  border: 1px solid transparent;
+  border: 1px solid var(--control-border);
   border-radius: 8px;
+  color: var(--color);
   cursor: pointer;
   display: inline-flex;
   font-size: 13px;
@@ -159,7 +160,7 @@ a.read-more, a.read-more:active, a.read-more:hover {
 .logo__cursor {
   -webkit-animation: cursor 1s infinite;
   animation: cursor 1s infinite;
-  background: #fe5186;
+  background: var(--brand-pink);
   border-radius: 1px;
   display: inline-block;
   height: 1rem;
@@ -435,6 +436,7 @@ code code, code kbd, kbd code, kbd kbd {
 pre {
   font-feature-settings: normal;
   background: #212020;
+  color: #e4e4eb;
   border-radius: 8px;
   font-size: 0.9rem;
   overflow: auto;
@@ -449,7 +451,7 @@ pre {
 pre code {
   font-feature-settings: normal;
   background: none !important;
-  color: #ccc;
+  color: inherit;
   font-size: inherit;
   margin: 0;
   padding: 0;
@@ -610,45 +612,6 @@ h1:hover a, h2:hover a, h3:hover a, h4:hover a {
 .post-title a {
   text-decoration: none;
 }
-.post-tags {
-  display: inline-block;
- /* Allow elements to wrap */
-  font-size: 1rem;
-  margin-bottom: 20px;
-  opacity: 0.5;
-  color: var(--color) !important;
-}
-.post-tags a {
- /* color: rgb(0, 128, 64);
-  */
-  color: var(--color) !important;
-  border: 1px solid var(--color-secondary);
-  align-items: center;
-  text-decoration: none;
-  text-shadow: 0.1px 0.1px 0.1px black;
-  min-width: 48px;
- /* Set the minimum width to 48px */
-  min-height: 48px;
- /* Set the minimum height to 48px */
-  padding: 10px;
-  display: inline-block;
- /* Ensure elements stay on the same line */
-}
-.dark-theme .post-tags a{
-  color: var(--color) !important;
-  border: 1px solid var(--background);
-  text-decoration: none;
-  text-shadow: 0.1px 0.1px 0.1px white;
-  border-radius: 5px;
-}
-.post-tags a:hover {
-  border: 1px solid var(--color-secondary);
-  border-radius: 5px;
-}
-.dark-theme .post-tags a:hover {
-  border: 1px solid var(--color-secondary);
-  border-radius: 5px;
-}
 .post-content {
   margin-top: 30px;
 }
@@ -761,7 +724,6 @@ h1:hover a, h2:hover a, h3:hover a, h4:hover a {
   margin-right: 8px;
 }
 .footer {
-  color: #999;
   color: var(--color-secondary);
   flex-grow: 0;
   padding: 40px 20px;
@@ -920,18 +882,22 @@ pre[class*="language-"] {
   overflow: auto;
   padding: 1em;
 }
-:not(pre) > code[class*="language-"], pre[class*="language-"] {
-  background: #212020 !important;
+pre[class*="language-"] {
+  background: #212020;
   border-radius: 8px;
-  color: inherit !important;
+}
+/* Hugo's default Monokai output writes comment colors inline. */
+.highlight code span[style*="color:#75715e"] {
+  color: #b3b09e !important;
 }
 :not(pre) > code[class*="language-"] {
+  background: var(--background-secondary);
   border-radius: 0.3em;
   padding: 0.1em;
   white-space: normal;
 }
 .token.block-comment, .token.cdata, .token.comment, .token.doctype, .token.prolog {
-  color: hsla(0, 0%, 100%, 0.4);
+  color: #a9a9b3;
 }
 .token.punctuation {
   color: #a9a9b3;
@@ -967,7 +933,7 @@ pre[class*="language-"] {
   cursor: help;
 }
 .token.inserted {
-  color: green;
+  color: #7ec699;
 }
 pre[class*="language-"].line-numbers {
   counter-reset: linenumber;
@@ -998,7 +964,7 @@ pre[class*="language-"].line-numbers > code {
   pointer-events: none;
 }
 .line-numbers-rows > span:before {
-  color: #999;
+  color: #a9a9b3;
   content: counter(linenumber);
   display: block;
   padding-right: 0.8em;
@@ -1014,7 +980,8 @@ div.code-toolbar > .toolbar {
   top: 0.3em;
   transition: opacity 0.3s ease-in-out;
 }
-div.code-toolbar:hover > .toolbar {
+div.code-toolbar:hover > .toolbar,
+div.code-toolbar:focus-within > .toolbar {
   opacity: 1;
 }
 div.code-toolbar > .toolbar .toolbar-item {
@@ -1036,17 +1003,18 @@ div.code-toolbar > .toolbar button {
   -ms-user-select: none;
 }
 div.code-toolbar > .toolbar a, div.code-toolbar > .toolbar button, div.code-toolbar > .toolbar span {
-  background: #f5f2f0;
-  background: hsla(0, 0%, 88%, 0.2);
+  background: #323337;
   border-radius: 0.5em;
   box-shadow: 0 2px 0 0 rgba(0, 0, 0, 0.2);
-  color: #bbb;
+  color: #e4e4eb;
   font-size: 0.8em;
   padding: 0 0.5em;
 }
-div.code-toolbar > .toolbar a:focus, div.code-toolbar > .toolbar a:hover, div.code-toolbar > .toolbar button:focus, div.code-toolbar > .toolbar button:hover, div.code-toolbar > .toolbar span:focus, div.code-toolbar > .toolbar span:hover {
-  color: inherit;
-  text-decoration: none;
+div.code-toolbar > .toolbar :is(a, button):hover {
+  text-decoration: underline;
+}
+div.code-toolbar > .toolbar :is(a, button):focus-visible {
+  outline-color: #ff88ae;
 }
 .command-line-prompt {
   border-right: 1px solid #999;
@@ -1062,7 +1030,7 @@ div.code-toolbar > .toolbar a:focus, div.code-toolbar > .toolbar a:hover, div.co
   user-select: none;
 }
 .command-line-prompt > span:before {
-  color: #999;
+  color: #a9a9b3;
   content: " ";
   display: block;
   padding-right: 0.8em;
@@ -1153,38 +1121,6 @@ div.code-toolbar > .toolbar a:focus, div.code-toolbar > .toolbar a:hover, div.co
 }
 .collapsable-code .code-toolbar {
   margin: 0;
-}
-#myBtn {
-  display: none;
- /* Hidden by default */
-  position: fixed;
- /* Fixed/sticky position */
-  bottom: 20px;
- /* Place the button at the bottom of the page */
-  right: 30px;
- /* Place the button 30px from the right */
-  z-index: 99;
- /* Make sure it does not overlap */
-  border: none;
- /* Remove borders */
-  outline: none;
- /* Remove outline */
-  background-color: red;
- /* Set a background color */
-  color: white;
- /* Text color */
-  cursor: pointer;
- /* Add a mouse pointer on hover */
-  padding: 15px;
- /* Some padding */
-  border-radius: 10px;
- /* Rounded corners */
-  font-size: 18px;
- /* Increase font size */
-}
-#myBtn:hover {
-  background-color: #555;
- /* Add a dark-grey background on hover */
 }
 @media (max-width: 767px) {
   /* Style the table of contents container */
@@ -1569,37 +1505,13 @@ ins.adsbygoogle {
   }
 }
 
-#myBtn {
-  display: none;
- /* Hidden by default */
-  position: fixed;
- /* Fixed/sticky position */
-  bottom: 20px;
- /* Place the button at the bottom of the page */
-  right: 30px;
- /* Place the button 30px from the right */
-  z-index: 99;
- /* Make sure it does not overlap */
-  border: none;
- /* Remove borders */
-  outline: none;
- /* Remove outline */
-  background-color: #555;
- /* Set a background color */
-  color: white;
- /* Text color */
-  cursor: pointer;
- /* Add a mouse pointer on hover */
-  padding: 15px;
- /* Some padding */
-  border-radius: 10px;
- /* Rounded corners */
-  font-size: 18px;
- /* Increase font size */
-}
 #myBtn:hover {
-  background-color: rgb(115, 115, 115);
- /* Add a dark-grey background on hover */
+  background-color: var(--header);
+}
+@media print {
+  #myBtn {
+    display: none !important;
+  }
 }
 .search-form {
   display: flex;
@@ -1609,36 +1521,47 @@ ins.adsbygoogle {
 .search-box {
   display: flex;
   align-items: center;
-  background-color: #fff;
-  border: 1px solid #ccc;
+  background-color: var(--background-secondary);
+  border: 1px solid var(--control-border);
   border-radius: 4px;
   overflow: hidden;
 }
+.search-box:focus-within {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
 #search-query {
   border: none;
-  width: 100%;
+  flex: 1;
   font-size: 1rem;
+  color: var(--color);
+  caret-color: var(--color);
+  background: transparent;
   padding: 12px;
   margin-right: 10px;
   margin-left: 10px;
   max-width: 800px;
-  min-width: 300px;
-  width: auto;
+  min-width: 0;
+  outline: none;
 }
-button[type="submit"] {
+#search-query::placeholder {
+  color: var(--color-secondary);
+  opacity: 1;
+}
+.search-box button {
   border: none;
   background: none;
+  color: var(--color-secondary);
   cursor: pointer;
   padding: 12px;
 }
-button[type="submit"]:hover svg {
-  stroke: #000;
+.search-box button:hover {
+  color: var(--color);
 }
 svg {
   display: block;
   height: 16px;
   width: 16px;
-  stroke: #ccc;
   stroke-width: 2;
   transition: stroke 0.2s;
 }
@@ -1654,16 +1577,16 @@ svg {
   margin-right: 5px;
   margin-bottom: 5px;
   padding: 5px 10px;
-  border: 1px solid #ddd;
+  border: 1px solid var(--control-border);
   border-radius: 5px;
-  background-color: #fff;
-  color: #333;
+  background-color: var(--background-secondary);
+  color: var(--color);
   font-size: 14px;
   text-decoration: none;
 }
 #search-pagination a.active {
-  background-color: #333;
-  color: #fff;
+  background-color: var(--brand-pink);
+  color: var(--on-brand);
 }
 .search-results-empty,
 .search-results-error {
@@ -1684,7 +1607,7 @@ mark {
 }
 #related-section .related-posts-list {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr));
   grid-gap: 20px;
 }
 #related-section .related {
@@ -1738,7 +1661,7 @@ mark {
 }
 #related-section .related-date {
   font-size: 12px;
-  color: var(--color );
+  color: var(--color-secondary);
 }
 #related-section .related-title {
   margin-top: 8px;

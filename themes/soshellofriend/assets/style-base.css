@@ -3,8 +3,17 @@
   --background-secondary: #eaeaea;
   --header: #fafafa;
   --color: #222;
-  --color-secondary: #999;
+  --color-secondary: #55555f;
   --border-color: #dcdcdc;
+  --control-border: #6b6876;
+  --accent: #8a2350;
+  --brand-pink: #fe5186;
+  --brand-pink-hover: #ff6b9c;
+  --on-brand: #20131a;
+  --link: #005aaa;
+  --success: #16603e;
+  --warning: #6b5430;
+  --error: #991b36;
   --phoneWidth: (max-width: 684px);
   --tabletWidth: (max-width: 900px);
   caret-color: transparent;
@@ -14,13 +23,14 @@ body.dark-theme {
   --background-secondary: #323337;
   --header: #252627;
   --color: #d0d0d3;
-  --color-secondary: #73747b;
+  --color-secondary: #b6b6bf;
   --border-color: #4a4b50;
-  --accent: #0066cc;
-  --link: #00aaff;
+  --control-border: #898a95;
+  --accent: #ff88ae;
+  --link: #82ceff;
   --success: #00cc66;
   --warning: #ffbb33;
-  --error: #ff4444;
+  --error: #ff8797;
 }
 /* Check if the device screen width is greater than or equal to 769px */
 @media (min-width: 769px) {
@@ -115,8 +125,9 @@ button {
   appearance: none;
   background: #eaeaea;
   background: var(--background-secondary);
-  border: 1px solid transparent;
+  border: 1px solid var(--control-border);
   border-radius: 8px;
+  color: var(--color);
   display: flex;
   font-weight: 500;
   justify-content: center;
@@ -198,7 +209,7 @@ a.read-more {
 .logo__cursor {
   -webkit-animation: 1s infinite cursor;
   animation: 1s infinite cursor;
-  background: #fe5186;
+  background: var(--brand-pink);
   border-radius: 1px;
   display: inline-block;
   height: 1rem;
@@ -385,6 +396,16 @@ h2 {
 a {
   color: inherit;
 }
+:is(a[href], button, input, select, textarea, summary):focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+.post-content [itemtype="https://schema.org/WebPage"] > a {
+  color: var(--link);
+  overflow-wrap: anywhere;
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
 img {
   display: block;
   max-width: 80%;
@@ -478,26 +499,23 @@ ul {
   display: inline-block;
   font-size: 1rem;
   margin-bottom: 20px;
-  opacity: 0.5;
-  color: var(--color) !important;
 }
 .post-tags a {
-  color: var(--color) !important;
-  border: 1px solid var(--color-secondary);
-  align-items: center;
+  color: var(--color-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: 5px;
+  overflow-wrap: anywhere;
+  max-width: 100%;
   text-decoration: none;
-  text-shadow: 0.1px 0.1px 0.1px #000;
   min-width: 48px;
   min-height: 48px;
   padding: 10px;
   display: inline-block;
 }
-.dark-theme .post-tags a {
-  color: var(--color) !important;
-  border: 1px solid var(--background);
-  text-decoration: none;
-  text-shadow: 0.1px 0.1px 0.1px #fff;
-  border-radius: 5px;
+.post-tags a:hover {
+  background: var(--background-secondary);
+  color: var(--color);
+  text-decoration: underline;
 }
 .post-content {
   margin-top: 30px;
@@ -546,8 +564,7 @@ ul {
   position: relative;
 }
 #myBtn {
-  border: none;
-  outline: 0;
+  border: 1px solid var(--control-border);
   padding: 15px;
   border-radius: 10px;
   display: none;
@@ -555,8 +572,8 @@ ul {
   bottom: 20px;
   right: 30px;
   z-index: 99;
-  background-color: #555;
-  color: #fff;
+  background-color: var(--background-secondary);
+  color: var(--color);
   font-size: 18px;
 }
 /* ul:not([class]):not([id]) a {
@@ -710,16 +727,16 @@ svg {
   }
 
   .breadcrumbs a {
-    border: 1px solid var(--color-secondary);
-    background-color: var(--color-secondary);
-    color: white;
+    border: 1px solid var(--control-border);
+    background-color: var(--background-secondary);
+    color: var(--color);
     border-radius: 4px;
     text-align: center;
     transition: background-color 0.2s ease;
   }
 
   .breadcrumbs a:hover {
-    background-color: var(--color);
+    background-color: var(--header);
   }
 
   /* Allow wrapping on mobile */
@@ -729,64 +746,14 @@ svg {
   }
 }
 
-.sharebuttons,
-.sharebuttons ul {
-  display: flex;
-  margin: 0.25rem 0;
-  align-items: center;
+.floating-ad-slot {
+  display: none;
 }
 
-.sharebuttons span {
-  color: #bbb;
-}
-
-.sharebuttons ul li {
-  list-style: none;
-  margin: 0;
-}
-
-.sharebuttons ul li a {
-  margin: 0 0.5rem;
-  display: block;
-}
-
-.sharebuttons ul li:first-child a {
-  margin: 0 0.2rem 0 0.5rem;
-}
-
-.sharebuttons ul li a svg {
-  width: auto;
-  height: 1.1rem;
-  display: block;
-  stroke-width: 0.000001;
-}
-
-.will-change {
-  transition: 250ms;
-}
-
-nav.sharebuttons li > a:hover .will-change {
-  fill: #444444;
-}
-
-.sharebuttons {
-  stroke: none;
-}
-@media (max-width: 767px) {
-  .sharebuttons ul li a svg {
-    min-width: 48px;
-    min-height: 48px;
-  }
-
-  .sharebuttons ul li {
-      flex-basis: 48px; /* Set the initial width of each list item (adjust this as needed) */
-      margin: 0.2rem; /* Add some margin between the icons */
-  }
-
-  .sharebuttons ul {
-      display: flex;
-      flex-wrap: wrap; /* Allow the buttons to wrap to the next line when there's not enough space */
-      justify-content: center; /* Center the buttons horizontally */
+/* Leave a gutter for the 320px donation CTA beside the 800px article. */
+@media screen and (min-width: 1540px) and (min-height: 480px) {
+  .floating-ad-slot {
+    display: block;
   }
 }
 /* .sponsor-button / .sponsor-button-link styling lives entirely in the
@@ -829,7 +796,8 @@ nav.sharebuttons li > a:hover .will-change {
 /* Apply styles to the .menu-button class */
 .menu-button {
   display: inline-block;
-  background-color: var(--color-secondary);
+  background-color: var(--background-secondary);
+  border: 1px solid var(--control-border);
   color: var(--color);
   margin: 5px;
   padding: 20px;
@@ -858,7 +826,7 @@ nav.sharebuttons li > a:hover .will-change {
 }
 .referral-placement__ad:hover,
 .referral-placement__ad:focus-visible {
-  outline: 2px solid #6d4aff;
+  outline: 2px solid var(--accent);
   outline-offset: 3px;
 }
 .referral-placement--floating {

@@ -130,5 +130,7 @@
      carry the same floating ad as single pages; only the homepage is
      excluded. */}}
 {{ if not .IsHome }}
+  <div class="floating-ad-slot">
     {{ partial (printf "ads/%s" $randomAd) . }}
+  </div>
 {{ end }}

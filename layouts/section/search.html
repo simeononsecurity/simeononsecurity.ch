@@ -16,7 +16,7 @@
     >
       <div class="search-box">
         <meta itemprop="target" content="/search?q={search_term_string}">
-        <input itemprop="query-input" type="search" name="q" id="search-query" placeholder="{{ i18n "search_placeholder" }}" />
+        <input itemprop="query-input" type="search" name="q" id="search-query" aria-label="{{ i18n "search_placeholder" }}" placeholder="{{ i18n "search_placeholder" }}" />
         <button type="submit" aria-label="Search">
           <svg
             xmlns="http://www.w3.org/2000/svg"
@@ -45,10 +45,10 @@
         <div class="posts" itemscope itemtype="https://schema.org/SearchResultsPage">
         <article class="post on-list" itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
         <div id="summary-${key}">
-            <h2 itemprop="name" class="post-title"><a itemprop="url" href="${link}" style="color: var(--link-color);">${title}</a></h2>
+            <h2 itemprop="name" class="post-title"><a itemprop="url" href="${link}" style="color: var(--link);">${title}</a></h2>
             <div class="post-meta"></div>
             <div class="post-content">
-              <a itemprop="description" style="color: var(--text-secondary);"> {{ i18n "description_placeholder" }} ${snippet} </a>
+              <a itemprop="description" style="color: var(--color-secondary);"> {{ i18n "description_placeholder" }} ${snippet} </a>
             </div>
             <span itemprop="item" class="post-tags">
             <p>

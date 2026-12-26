@@ -571,6 +571,21 @@ narrow viewport, gained a `:focus-visible` outline and a `prefers-reduced-motion
 `@media (max-width: 767px) { .sponsor-button a::after { margin: auto; } }` rule (targeted a
 `::after` pseudo-element that never existed in the markup) was removed entirely.
 
+## Article end and footer layout
+
+Keep the closing `related-image` wrapper after all image branches in
+`layouts/partials/relatedcontent.html`. An extra closing `div` in a fallback
+branch lets the browser close the article early. In the rendered DOM, confirm
+both share rows, comments and tags stay under `article.post`, and the footer
+banner and site footer stay under `.container`. Exercise a related card with a
+cover and one using the default banner.
+
+Center the lazy sponsor banner in `.footer-ad`. Keep the `.floating-ad-slot`
+and donation CTA fixed only at widths of at least 1540px and heights of at least
+480px, where they clear the article and footer. At smaller sizes the donation
+CTA sits in the page flow and the footer banner carries the sponsor placement.
+Keep the two media queries in sync.
+
 Keep the local `resources/_gen/` cache when troubleshooting CSS or templates.
 Hugo reuses those files on later builds. For a cold-cache check, build in a fresh
 checkout and verify the rendered asset URLs resolve in the output.

@@ -10,11 +10,15 @@ The site selects `soshellofriend` and defaults to dark mode in [the site configu
 | Panel or code surface | `#323337` | `#eaeaea` |
 | Header | `#252627` | `#fafafa` |
 | Main text | `#d0d0d3` | `#222222` |
-| Secondary text token | `#73747b` | `#999999` |
-| Border | `#4a4b50` | `#dcdcdc` |
+| Secondary text | `#b6b6bf` | `#55555f` |
+| Decorative border | `#4a4b50` | `#dcdcdc` |
+| Control border | `#898a95` | `#6b6876` |
+| Focus outline | `#ff88ae` | `#8a2350` |
+| Prose link | `#82ceff` | `#005aaa` |
 
-- The logo cursor and selected buttons use pink `#fe5186`. Use a small pink detail when an asset needs a recognizable site accent. Pair pink with dark ink on a filled label. White on pink measures 3.12:1, below the normal-text threshold.
-- Dark-theme CSS defines blue accent `#0066cc`, link blue `#00aaff`, success green `#00cc66`, warning amber `#ffbb33` and error red `#ff4444`. Reserve status colors for their meanings when a figure describes state. Include a word, symbol or line pattern for each state.
+- The logo cursor and filled actions use pink `#fe5186`. Use `--on-brand` (`#20131a`) for text on pink. The pair measures 5.76:1. Use the theme's focus outline token for visible keyboard focus.
+- Use the control border for boundaries required to identify interactive elements. Use the decorative border for dividers. Keep text at full opacity, including secondary labels.
+- Reserve status colors for their meanings. Include a word, symbol or line pattern for each state.
 - The site uses Inter with system fallbacks. Use a readable sans serif when Inter is unavailable. Use monospace for commands and literal output. Match the mark to the placement. The [site header](../themes/soshellofriend/layouts/partials/logo.html) renders the configured lowercase wordmark with a prompt mark and cursor. The configuration identifies [banner.webp](../static/img/banner.webp) as the publisher logo. Use the existing asset at its original proportions when a publisher logo is requested.
 
 ## Choose colors for the medium
@@ -43,4 +47,4 @@ For each visual production skill, document the user's matching script, its input
 
 For web text, check for at least 4.5:1 contrast for normal text and 3:1 for large text (18 pt regular or 14 pt bold). Meaningful graphical marks need at least 3:1 against adjacent colors when the mark is necessary to understand the content. Use these as design targets for exported figures and documents. Pair each chart color with a label, marker, dash or other cue. [Text contrast](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html) · [Non-text contrast](https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html)
 
-The main text pairs above measure 11.75:1 in dark mode and 15.91:1 in light mode. Light-theme secondary gray on white measures 2.85:1. Use main text for axis ticks, legends, source notes and instructions when muted text fails. For text over artwork, measure against the lightest or darkest area behind the letters, or add a solid backing. Inspect the exported result at reading size.
+The main text pairs above measure 11.75:1 in dark mode and 15.91:1 in light mode. Secondary text on the panel measures 6.27:1 in dark mode and 6.12:1 in light mode. Measure the foreground against its rendered surface in both themes and in hover and focus states. For text over artwork, measure against the lightest or darkest area behind the letters, or add a solid backing. Inspect the exported result at reading size.
