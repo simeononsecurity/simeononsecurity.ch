@@ -1,0 +1,36 @@
+name: Repository Agent Index
+
+on:
+  push:
+    paths:
+      - AGENTS.md
+      - '.agents/skills/**'
+      - '.clinerules/**'
+      - tools/update_agent_index.py
+      - .github/workflows/agent-index.yml
+  pull_request:
+    paths:
+      - AGENTS.md
+      - '.agents/skills/**'
+      - '.clinerules/**'
+      - tools/update_agent_index.py
+      - .github/workflows/agent-index.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check-index:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - name: Check generated index
+        run: |
+          python3 -m venv "$RUNNER_TEMP/agent-index-venv"
+          "$RUNNER_TEMP/agent-index-venv/bin/python" -m pip install PyYAML==6.0.3
+          "$RUNNER_TEMP/agent-index-venv/bin/python" tools/update_agent_index.py --check

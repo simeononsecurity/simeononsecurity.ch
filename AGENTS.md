@@ -22,7 +22,7 @@ at the same directory.
 - Validate edited files before completing a task.
 - Do not commit secrets, personal data, host identifiers, IP addresses, ports, or generated output.
 
-## Repository Skills
+## Repository workflow
 
 Skills live in `.agents/skills/` and provide repeatable workflows over the canonical
 rules. Load only the skills relevant to the request. Read referenced rules before
@@ -30,33 +30,75 @@ acting; a skill does not replace `.clinerules/` or expand the user's authorizati
 If the tool does not discover repository skills automatically, open the linked
 `SKILL.md` directly and follow it as project instructions.
 
-| Task | Skill |
-|---|---|
-| Write or revise an article, guide, comparison, or video-based article | [sos-write-article](.agents/skills/sos-write-article/SKILL.md) |
-| Add, audit or repair article links, citations, downloads and section anchors | [sos-article-links](.agents/skills/sos-article-links/SKILL.md) |
-| Audit article media, repair paths, convert images or handle mixed image batches | [sos-content-media](.agents/skills/sos-content-media/SKILL.md) |
-| Choose site colors, type and logos or review a branded asset set | [sos-visual-design](.agents/skills/sos-visual-design/SKILL.md) |
-| Create a comparison chart, table image or single-data-point graphic | [sos-charts](.agents/skills/sos-charts/SKILL.md) |
-| Plot trends, functions or XY data, or draw a network or dependency graph | [sos-graphs](.agents/skills/sos-graphs/SKILL.md) |
-| Create or revise an editorial article cover | [sos-cover-images](.agents/skills/sos-cover-images/SKILL.md) |
-| Illustrate the idea behind a section with a conceptual scene | [sos-inline-concepts](.agents/skills/sos-inline-concepts/SKILL.md) |
-| Show the exact device, interface, procedure or observation described in a section | [sos-inline-evidence](.agents/skills/sos-inline-evidence/SKILL.md) |
-| Design a thumbnail for a YouTube video or Short | [sos-youtube-thumbnails](.agents/skills/sos-youtube-thumbnails/SKILL.md) |
-| Produce a printable guide, checklist or PDF handout | [sos-pdfs](.agents/skills/sos-pdfs/SKILL.md) |
-| Produce an editable PowerPoint lesson or briefing | [sos-powerpoints](.agents/skills/sos-powerpoints/SKILL.md) |
-| Prepare or check an article's Open Graph and X sharing preview | [sos-link-previews](.agents/skills/sos-link-previews/SKILL.md) |
-| Use the repository's bundled media-generation and validation scripts | [sos-repo-media-generation](.agents/skills/sos-repo-media-generation/SKILL.md) |
-| Build or extend a course, certification treatment, quiz bank, or course lab | [sos-build-course](.agents/skills/sos-build-course/SKILL.md) |
-| Turn a supplied CTF, HackTheBox, or Sherlock solve into a writeup | [sos-write-writeup](.agents/skills/sos-write-writeup/SKILL.md) |
-| Validate or debug Hugo rendering, metadata, shortcodes, feeds, or asset paths | [sos-hugo-validation](.agents/skills/sos-hugo-validation/SKILL.md) |
-| Build or fix a browser utility or reactive checksum/hash calculator | [sos-build-browser-tool](.agents/skills/sos-build-browser-tool/SKILL.md) |
-| Create sponsored ad artwork, variants, partials, or matching preloads | [sos-ad-creative](.agents/skills/sos-ad-creative/SKILL.md) |
-
 Combine skills when needed. A new illustrated article normally uses article writing
 and content media. Add Hugo validation when inspecting output or changing shared
 rendering. A text-only correction does not require image generation or a full build.
 Course and writeup skills take precedence over the generic article structure for
-those formats. Do not create per-tool copies of these skills or of the routing table.
+those formats. Use one shared copy of each repository skill and index.
 
 Keep temporary renders, logs, caches, and validation reports out of commits. Intended
 source artwork and downloadable course artifacts follow their specific clinerules.
+
+## Index maintenance
+
+The indexes below come from skill front matter and Cline rule headings. After
+adding, renaming, or removing a skill or rule, or changing its indexed text, run
+`python3 tools/update_agent_index.py` from the repository root with PyYAML from
+`tools/requirements.txt` available. CI checks the result with `--check`. Keep the
+source change and regenerated index together.
+
+<!-- BEGIN GENERATED AGENT INDEX -->
+
+## Repository Skills
+
+| Skill | When to use it |
+|---|---|
+| [sos-ad-creative](.agents/skills/sos-ad-creative/SKILL.md) | Create or revise sponsored ad artwork and Hugo ad partials for SimeonOnSecurity, including brand palettes, variant registration, and matching image preloads. Excludes article covers. |
+| [sos-article-links](.agents/skills/sos-article-links/SKILL.md) | Add, validate or repair links and source citations in SimeonOnSecurity articles. Use for external references, internal cross-links, downloads, translated routes and section anchors. |
+| [sos-build-browser-tool](.agents/skills/sos-build-browser-tool/SKILL.md) | Create or fix browser-side utilities in the SimeonOnSecurity Hugo site, including reactive integrity calculations and meaningful verification of the shipped JavaScript. |
+| [sos-build-course](.agents/skills/sos-build-course/SKILL.md) | Create or extend SimeonOnSecurity courses and deterministic practice-test banks. Route certification treatments separately from the AI collaboration implementation course. |
+| [sos-charts](.agents/skills/sos-charts/SKILL.md) | Create SimeonOnSecurity charts for category comparisons, distributions and composition. Use for benchmark rankings, ranges, shares, table images and single-data-point graphics or metric cards. For trends, functions and topology, use sos-graphs. |
+| [sos-content-media](.agents/skills/sos-content-media/SKILL.md) | Generate, replace, convert, or audit cover and inline images for SimeonOnSecurity content. Use for missing article images and complete image batches; use the ad-creative skill for advertisements. |
+| [sos-cover-images](.agents/skills/sos-cover-images/SKILL.md) | Produce or replace the lead cover for a SimeonOnSecurity article or guide, including crop review, accessible cover metadata and the Hugo asset path. |
+| [sos-graphs](.agents/skills/sos-graphs/SKILL.md) | Create SimeonOnSecurity graphs of measured trends, numeric relationships, functions or node-and-edge topology. Use for time series, XY plots, network paths and dependency maps. |
+| [sos-hugo-validation](.agents/skills/sos-hugo-validation/SKILL.md) | Validate or troubleshoot SimeonOnSecurity Hugo rendering, shortcodes, metadata, feeds, sitemaps, and asset URLs. Select targeted or production-config builds according to the changed surface. |
+| [sos-inline-concepts](.agents/skills/sos-inline-concepts/SKILL.md) | Create a text-free conceptual inline illustration for a SimeonOnSecurity article section when the reader needs a visual anchor for an idea, such as trust boundaries or data retention. |
+| [sos-inline-evidence](.agents/skills/sos-inline-evidence/SKILL.md) | Prepare an inline image tied to a specific SimeonOnSecurity claim or step, such as a real screenshot, hardware photo or annotated source diagram whose details must match the evidence. |
+| [sos-link-previews](.agents/skills/sos-link-previews/SKILL.md) | Prepare or verify the Open Graph and X link-preview image for a SimeonOnSecurity article. Use when a shared website link shows the wrong image, poor framing or missing image description. |
+| [sos-pdfs](.agents/skills/sos-pdfs/SKILL.md) | Create or revise SimeonOnSecurity PDF handouts, field checklists and study guides for screen or print. Use when the requested deliverable is a finished PDF. |
+| [sos-powerpoints](.agents/skills/sos-powerpoints/SKILL.md) | Create or revise editable SimeonOnSecurity PowerPoint decks for lessons, briefings and talks. Use for a new PPTX or changes to a supplied presentation. |
+| [sos-repo-media-generation](.agents/skills/sos-repo-media-generation/SKILL.md) | Use the repository's bundled scripts to generate, convert, and validate article media. Apply when a page needs a cover or inline image generated or when generated media needs verification. |
+| [sos-seo-metadata](.agents/skills/sos-seo-metadata/SKILL.md) | Author or audit SimeonOnSecurity search titles, descriptions, canonicals, robots directives, hreflang, and Schema.org structured markup. Use for search metadata and Google rich-result eligibility checks. |
+| [sos-visual-design](.agents/skills/sos-visual-design/SKILL.md) | Apply or review SimeonOnSecurity colors, typography, logos and design constraints across website visuals, videos, decks and print. Use when matching the site brand or choosing a shared palette for multiple assets. |
+| [sos-write-article](.agents/skills/sos-write-article/SKILL.md) | Write or revise sourced SimeonOnSecurity Hugo articles and guides, including Ahrefs-led article campaigns when requested. Use the dedicated course or writeup skill for those formats. |
+| [sos-write-writeup](.agents/skills/sos-write-writeup/SKILL.md) | Turn supplied CTF, HackTheBox, Sherlock, or challenge-solving material into a SimeonOnSecurity writeup while preserving technical steps and applying the site redaction conventions. |
+| [sos-youtube-thumbnails](.agents/skills/sos-youtube-thumbnails/SKILL.md) | Design YouTube video and Shorts thumbnails for SimeonOnSecurity from a title, script, transcript or approved frames. Use for channel artwork tied to a specific video. |
+
+## Cline Rules
+
+| Rule | Topic |
+|---|---|
+| [01-exam-course-treatment-structure.md](.clinerules/01-exam-course-treatment-structure.md) | Exam Course "Treatment" Structure |
+| [02-practice-test-question-generation.md](.clinerules/02-practice-test-question-generation.md) | Practice-Test Question Generation Logic |
+| [03-content-writing-style.md](.clinerules/03-content-writing-style.md) | Content Writing Style and Skimmable Formatting |
+| [04-article-front-matter-and-media.md](.clinerules/04-article-front-matter-and-media.md) | Article Front Matter, Images, Ads, and Shortcodes |
+| [05-ai-writing-avoidance.md](.clinerules/05-ai-writing-avoidance.md) | AI Writing Avoidance (Anti-Pattern Rules) |
+| [06-link-verification.md](.clinerules/06-link-verification.md) | Link Verification Before Publishing |
+| [07-ad-cta-guidelines.md](.clinerules/07-ad-cta-guidelines.md) | Ad Creative CTA Guidelines |
+| [08-clinerules-maintenance.md](.clinerules/08-clinerules-maintenance.md) | Clinerules Maintenance — Capture Lessons as You Work |
+| [09-hugo-shortcodes-and-partials.md](.clinerules/09-hugo-shortcodes-and-partials.md) | Hugo Shortcodes and Partials Reference |
+| [10-cover-image-generation.md](.clinerules/10-cover-image-generation.md) | Cover Image Generation Pipeline |
+| [11-inline-image-strategy.md](.clinerules/11-inline-image-strategy.md) | Inline Image Strategy — Breaking Up Walls of Text |
+| [12-writeups-format.md](.clinerules/12-writeups-format.md) | Writeups Format — CTF, Sherlock, and Challenge Write-Ups |
+| [13-image-webp-conversion-pipeline.md](.clinerules/13-image-webp-conversion-pipeline.md) | Image WebP Conversion Pipeline |
+| [14-xml-feed-and-sitemap-validation.md](.clinerules/14-xml-feed-and-sitemap-validation.md) | XML Feed and Sitemap Validation |
+| [15-hugo-internal-template-overrides-and-relative-urls.md](.clinerules/15-hugo-internal-template-overrides-and-relative-urls.md) | Hugo Internal Template Overrides and relativeURLs Pitfalls |
+| [16-client-side-tools.md](.clinerules/16-client-side-tools.md) | Client-Side Tools: Privacy, Recalculation, and Verification |
+| [17-ai-collaboration-course.md](.clinerules/17-ai-collaboration-course.md) | AI Collaboration Implementation Course |
+| [18-article-translations.md](.clinerules/18-article-translations.md) | Article Translation Coverage |
+| [19-effective-ai-workflow-course.md](.clinerules/19-effective-ai-workflow-course.md) | Practical AI Workflow Course |
+| [20-noncertification-course-hubs-and-labs.md](.clinerules/20-noncertification-course-hubs-and-labs.md) | Non-Certification Course Hubs and Offline Labs |
+| [21-visual-design.md](.clinerules/21-visual-design.md) | Visual design for SimeonOnSecurity content |
+| [22-seo-metadata-and-structured-markup.md](.clinerules/22-seo-metadata-and-structured-markup.md) | SEO Metadata and Structured Markup |
+
+<!-- END GENERATED AGENT INDEX -->

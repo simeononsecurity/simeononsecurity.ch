@@ -25,34 +25,14 @@ Create or extend a clinerule whenever you encounter any of the following:
 
 ## How to Choose the Right File
 
-The `.clinerules/` directory uses numbered files. The current set:
-
-| File | Topic |
-|------|-------|
-| `01-exam-course-treatment-structure.md` | Certification course four-piece treatment |
-| `02-practice-test-question-generation.md` | Quiz JSON bank generation |
-| `03-content-writing-style.md` | Prose voice and markdown formatting |
-| `04-article-front-matter-and-media.md` | Article front matter, images, shortcodes |
-| `05-ai-writing-avoidance.md` | Banned words and AI-writing anti-patterns |
-| `06-link-verification.md` | External URL verification before publishing |
-| `07-ad-cta-guidelines.md` | Ad creative CTA and brand colour standards |
-| `08-clinerules-maintenance.md` | This file — rules about maintaining rules |
-| `09-hugo-shortcodes-and-partials.md` | Hugo architecture, every shortcode, and all partials |
-| `10-cover-image-generation.md` | Cover and inline image generation pipeline (`generate_cover_images.py`) |
-| `11-inline-image-strategy.md` | When and how to break up walls of text with inline images |
-| `12-writeups-format.md` | CTF/Sherlock/challenge writeup skeleton, redaction rules, and fidelity checks |
-| `13-image-webp-conversion-pipeline.md` | Repo-wide PNG/JPG to WebP conversion pipeline |
-| `14-xml-feed-and-sitemap-validation.md` | Validating Hugo's RSS/sitemap/news/image-sitemap XML outputs and known fixed bugs |
-| `15-hugo-internal-template-overrides-and-relative-urls.md` | `_internal/` template override pitfall, `relativeURLs` depth-relative path bug, ad-placement `.IsPage` bug |
-| `16-client-side-tools.md` | Client-side tool rules, derived-value recalculation, tool verification, ISO 7811-2 stripe encoding |
-| `18-article-translations.md` | Traffic-based translation scope, language coverage, source fidelity, and validation |
-| `19-effective-ai-workflow-course.md` | Beginner AI workflow course lab, lesson state, study routes, and validation |
-| `20-noncertification-course-hubs-and-labs.md` | Visible course hubs, offline lab evidence, and cross-page consistency |
-| `21-visual-design.md` | Website and editorial palettes, typography, logos, print and contrast |
+The `.clinerules/` directory uses numbered files. Find rules in the generated
+[Cline rules index](../AGENTS.md#cline-rules). For titles, descriptions, canonicals,
+hreflang, robots directives, or JSON-LD, start with
+[rule 22](22-seo-metadata-and-structured-markup.md).
 
 When a lesson fits an existing file, append it to that file under an appropriate
 `##` heading. When a lesson is a new topic not covered by any existing file, create
-a new numbered file (`09-`, `10-`, etc.) with a focused single-topic title.
+a file with the next unused number and a focused top-level heading.
 
 Do not create one giant catch-all file. Each file should answer one question:
 "What do I need to know to do X correctly on this project?"
@@ -147,10 +127,15 @@ In zsh build loops, `status` is a read-only shell parameter. Store command exit 
 
 ## Repository Skills and Routing
 
-Store shared repository skills in `.agents/skills/<name>/SKILL.md`. `AGENTS.md`
-contains the task-to-skill routing table; tool-specific bootstrap files point to
-that table. Agents without native discovery read the selected skill file directly.
-Do not maintain separate copies for each coding tool.
+Store shared repository skills in `.agents/skills/<name>/SKILL.md`. Tool-specific
+bootstrap files point to the generated skill index in `AGENTS.md`. Agents without
+native discovery read the selected skill file directly.
+
+Maintain skill names and descriptions in `SKILL.md` front matter and rule titles
+in the rules' top-level headings. After a change to the inventory or indexed text,
+run `python3 tools/update_agent_index.py` with PyYAML from `tools/requirements.txt`
+available. Run `python3 tools/update_agent_index.py --check` before completing the
+change. CI runs the same check. Edit source files to change index entries.
 
 Keep policy, schemas, and exceptions in the numbered clinerules. Skills describe
 the workflow and identify which rules to read. When a rule changes, check its

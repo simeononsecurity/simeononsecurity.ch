@@ -254,38 +254,17 @@ in markup provenance.
 3. **Check whether the page authors raw HTML.** Run
    `grep -rn '<[a-z]' content/<section>/<slug>/index.en.md`. If it returns a tag, that is
    the suspect. Remove it.
-4. **Validate every JSON-LD block on the built page mechanically** rather than reading
-   them. This handles Hugo's minified, unquoted-attribute output:
-
-   ```bash
-   python3 - <<'PY'
-   import re, json
-   html = open('/tmp/build/<page>/index.html', encoding='utf-8').read()
-   blocks = re.findall(r'<script[^>]*application/ld\+json[^>]*>(.*?)</script>', html, re.S)
-   print('blocks:', len(blocks))
-   for i, b in enumerate(blocks):
-       try:
-           json.loads(b)
-           print(i, 'VALID', len(b))
-       except Exception as e:
-           print(i, 'INVALID', e)
-           print(b[:400])
-   PY
-   ```
-
-   A `type="application/ld+json"` selector must match on the **unquoted** form too. A
-   regex looking for `<script type="application/ld+json">` returns 0 blocks on minified
-   output and looks like "there is no JSON-LD here", which is wrong.
-3. **Check whether the failing element is inside an ad partial.** `layouts/partials/ads/`
+4. **Parse every JSON-LD block** using the type check below. Match both quoted and
+   unquoted `type` attributes in minified output.
+5. **Check whether the failing element is inside an ad partial.** `layouts/partials/ads/`
    is the only nondeterministic content in a build (`random-lazy.html` /
    `random-eager.html` / `random-eager-floating.html` pick a random partial per page and
    per build). Confirm with `grep -rn '<script' layouts/partials/ads/`. As of 2026-09 the
    ad partials contain inline `<style>` only and **no** `<script>`, so they cannot be the
    source of a JS or JSON minifier error.
-4. The count of JSON-LD blocks on a standard article page is **7**: `Article`,
-   `BreadcrumbList`, one `ImageObject` per `{{< figure >}}`, any page-authored `ItemList`,
-   and the footer's `OnlineBusiness`. If the count drops, a schema partial silently
-   stopped emitting.
+6. Derive the expected JSON-LD types and count from the page type and active
+   emitters. Figures, video, and other page-specific markup affect the total.
+   Follow [rule 22](22-seo-metadata-and-structured-markup.md) for the full check.
 
 
 ## Emitting JSON-LD From a Template Requires `jsonify` Plus `safeJS`
@@ -302,22 +281,22 @@ Go's JSON encoder instead of by hand.
 
 **The trap:** `{{ $person | jsonify }}` alone is not enough. Hugo renders templates with
 `html/template`, which treats the inside of a `<script>` element as a JavaScript context.
-The `jsonify` output arrives there as a plain string, so the escaper encodes it as a JS
-*string literal* and the page ends up with double-encoded JSON:
+The JavaScript-context escaper treats `jsonify` output as a string and emits a JS
+*string literal*. The page ends up with double-encoded JSON:
 
 ```
 <script type="application/ld+json">"{\"@context\":\"https://schema.org\", ...}"</script>
 ```
 
-That block fails every strict parser, and the failure is invisible in a browser. The fix is
-one more pipe:
+A JSON parser accepts the outer string. JSON-LD needs the encoded object. Add the final pipe:
 
 ```gotemplate
 <script type="application/ld+json">{{ $person | jsonify | safeJS }}</script>
 ```
 
-Note that `site_schema.html` avoids the problem a different way, by hand-writing the JSON and
-applying `safeJS` to each interpolated value. Either pattern is fine. Do not mix them.
+Use the serialized-object pattern for new markup. Keep the JSON encoder's default HTML
+escaping and apply `safeJS` to the encoded JSON. Inspect existing hand-written blocks in
+`site_schema.html` with the same rendered-output checks.
 
 **Verification:** parse every block rather than eyeballing it. Wrap the parse in a type check,
 because a double-encoded block parses successfully as a Python `str` and a naive script
@@ -328,10 +307,10 @@ import re, json
 html = open('/tmp/build/<page>/index.html', encoding='utf-8').read()
 for i, b in enumerate(re.findall(r'<script[^>]*application/ld\+json[^>]*>(.*?)</script>', html, re.S)):
     obj = json.loads(b)
-    if isinstance(obj, str):
-        print(i, 'DOUBLE-ENCODED STRING - missing safeJS')
-    else:
-        print(i, 'VALID', obj.get('@type'))
+    nodes = obj if isinstance(obj, list) else [obj]
+    if not nodes or not all(isinstance(node, dict) for node in nodes):
+        raise ValueError(f'Block {i}: expected a JSON object or array of objects')
+    print(i, 'PARSED', [node.get('@type') for node in nodes])
 ```
 
 Also confirm the `@id` you emit matches the reference other pages use. `site_schema.html`
