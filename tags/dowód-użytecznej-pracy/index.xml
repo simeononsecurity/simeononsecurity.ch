@@ -1,0 +1,97 @@
+
+
+
+
+
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Dowód Użytecznej Pracy on simeononsecurity</title>
+    
+    
+    <image>
+      <url>https://pl.simeononsecurity.com/img/banner.webp</url>
+      <title>Dowód Użytecznej Pracy on simeononsecurity</title>
+      <link>https://pl.simeononsecurity.com/tags/dow%C3%B3d-u%C5%BCytecznej-pracy/</link>
+    </image>
+    
+    
+    <link>https://pl.simeononsecurity.com/tags/dow%C3%B3d-u%C5%BCytecznej-pracy/</link>
+
+    <description>Recent content in Dowód Użytecznej Pracy on simeononsecurity</description>
+    <generator>1337 H4X0R RSS GENERATOR</generator>
+    
+    <language>pl</language>
+    
+    
+
+    
+
+    
+
+    
+    <lastBuildDate>Sat, 28 Nov 2026 00:00:00 +0000</lastBuildDate>
+    
+
+    
+        <atom:link href="https://pl.simeononsecurity.com/tags/dow%C3%B3d-u%C5%BCytecznej-pracy/index.xml" rel="self" type="application/rss+xml" />
+    
+
+    
+      
+      
+      
+        
+        
+      
+      
+      
+      <item>
+        <title>Czy dowód trenowania w NEB daje wyniki przydatne w nauce?</title>
+        
+          <link>https://pl.simeononsecurity.com/articles/neb-blockchain-proof-of-training/</link>
+        
+        <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+        
+          
+            
+          
+        
+        <category>
+          
+            
+              "Blockchain"
+            
+              , "Uczenie maszynowe"
+            
+              , "Astronomia"
+            
+          
+        </category>
+        <guid>https://pl.simeononsecurity.com/articles/neb-blockchain-proof-of-training/</guid>
+        <comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments>
+        <description>
+        
+          Oceń blockchain NEB na podstawie modeli Kepler i TESS, próby kontrolnej, która ujawniła słabość modelu na słabszych gwiazdach, oraz dowodów potrzebnych do trwałego wykorzystania w nauce.
+          
+        
+        </description>
+          
+          
+            
+              
+            
+          
+          
+            
+            
+              
+              
+              
+              <enclosure url="https://pl.simeononsecurity.com/img/cover/neb-tess-eclipse-control.webp" length="63354" type="image/webp" />
+            
+          
+        </item>
+      
+  </channel>
+</rss>

@@ -1,0 +1,111 @@
+
+
+
+
+
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Eskalacja on simeononsecurity</title>
+    
+    
+    <image>
+      <url>https://pl.simeononsecurity.com/img/banner.webp</url>
+      <title>Eskalacja on simeononsecurity</title>
+      <link>https://pl.simeononsecurity.com/tags/eskalacja/</link>
+    </image>
+    
+    
+    <link>https://pl.simeononsecurity.com/tags/eskalacja/</link>
+
+    <description>Recent content in Eskalacja on simeononsecurity</description>
+    <generator>1337 H4X0R RSS GENERATOR</generator>
+    
+    <language>pl</language>
+    
+    
+
+    
+
+    
+
+    
+    <lastBuildDate>Thu, 10 Aug 2023 00:00:00 +0000</lastBuildDate>
+    
+
+    
+        <atom:link href="https://pl.simeononsecurity.com/tags/eskalacja/index.xml" rel="self" type="application/rss+xml" />
+    
+
+    
+      
+      
+      
+        
+        
+      
+      
+      
+      <item>
+        <title>Lista kontrolna reagowania na incydenty: skuteczne środki bezpieczeństwa</title>
+        
+          <link>https://pl.simeononsecurity.com/checklists/incident-response-checklist/</link>
+        
+        <pubDate>Thu, 10 Aug 2023 00:00:00 +0000</pubDate>
+        
+          
+            
+          
+        
+        <category>
+          
+            
+              "Cyberbezpieczeństwo"
+            
+              , "Reagowanie na incydenty"
+            
+              , "Środki bezpieczeństwa"
+            
+              , "Sprawdzone praktyki"
+            
+              , "Zapobieganie"
+            
+              , "Zgłaszanie incydentów"
+            
+              , "Eskalacja"
+            
+              , "Ograniczanie"
+            
+              , "Eliminacja"
+            
+              , "Analiza po incydencie"
+            
+          
+        </category>
+        <guid>https://pl.simeononsecurity.com/checklists/incident-response-checklist/</guid>
+        <comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments>
+        <description>
+        
+          Poznaj kluczowe kroki i sprawdzone praktyki wzmacniania zdolności reagowania na incydenty oraz zapobiegania incydentom bezpieczeństwa w tym kompleksowym przewodniku.
+          
+        
+        </description>
+          
+          
+            
+              
+            
+          
+          
+            
+            
+              
+              
+              
+              <enclosure url="https://pl.simeononsecurity.com/img/cover/incident-response-checklist.webp" length="237252" type="image/webp" />
+            
+          
+        </item>
+      
+  </channel>
+</rss>

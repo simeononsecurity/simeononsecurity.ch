@@ -1,0 +1,99 @@
+
+
+
+
+
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Backend Brokera Ai on simeononsecurity</title>
+    
+    
+    <image>
+      <url>https://pl.simeononsecurity.com/img/banner.webp</url>
+      <title>Backend Brokera Ai on simeononsecurity</title>
+      <link>https://pl.simeononsecurity.com/tags/backend-brokera-ai/</link>
+    </image>
+    
+    
+    <link>https://pl.simeononsecurity.com/tags/backend-brokera-ai/</link>
+
+    <description>Recent content in Backend Brokera Ai on simeononsecurity</description>
+    <generator>1337 H4X0R RSS GENERATOR</generator>
+    
+    <language>pl</language>
+    
+    
+
+    
+
+    
+
+    
+    <lastBuildDate>Wed, 21 Oct 2026 00:00:00 +0000</lastBuildDate>
+    
+
+    
+        <atom:link href="https://pl.simeononsecurity.com/tags/backend-brokera-ai/index.xml" rel="self" type="application/rss+xml" />
+    
+
+    
+      
+      
+      
+        
+        
+      
+      
+      
+      <item>
+        <title>Lekcja 2: Ollama vs vLLM vs llama.cpp vs Strata: wybór lokalnego backendu wnioskowania w 2026 roku</title>
+        
+          <link>https://pl.simeononsecurity.com/hermes-local-ai-broker-course/02-choose-a-backend/</link>
+        
+        <pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate>
+        
+          
+            
+          
+        
+        <category>
+          
+            
+              "Lokalna AI"
+            
+              , "AI hostowana samodzielnie"
+            
+              , "Narzędzia deweloperskie"
+            
+              , "Infrastruktura AI"
+            
+          
+        </category>
+        <guid>https://pl.simeononsecurity.com/hermes-local-ai-broker-course/02-choose-a-backend/</guid>
+        <comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments>
+        <description>
+        
+          Porównaj Ollama, vLLM, llama.cpp i Strata jako backend wnioskowania za brokerem zgodnym z OpenAI. Cykl ładowania, kontrole kondycji, wiele GPU i tabela decyzyjna na 2026 rok.
+          
+        
+        </description>
+          
+          
+            
+              
+            
+          
+          
+            
+            
+              
+              
+              
+              <enclosure url="https://pl.simeononsecurity.com/img/cover/ollama-vllm-llamacpp-strata-backend-comparison-2026.webp" length="158770" type="image/webp" />
+            
+          
+        </item>
+      
+  </channel>
+</rss>

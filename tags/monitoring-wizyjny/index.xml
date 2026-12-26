@@ -1,0 +1,111 @@
+
+
+
+
+
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Monitoring Wizyjny on simeononsecurity</title>
+    
+    
+    <image>
+      <url>https://pl.simeononsecurity.com/img/banner.webp</url>
+      <title>Monitoring Wizyjny on simeononsecurity</title>
+      <link>https://pl.simeononsecurity.com/tags/monitoring-wizyjny/</link>
+    </image>
+    
+    
+    <link>https://pl.simeononsecurity.com/tags/monitoring-wizyjny/</link>
+
+    <description>Recent content in Monitoring Wizyjny on simeononsecurity</description>
+    <generator>1337 H4X0R RSS GENERATOR</generator>
+    
+    <language>pl</language>
+    
+    
+
+    
+
+    
+
+    
+    <lastBuildDate>Wed, 16 Aug 2023 00:00:00 +0000</lastBuildDate>
+    
+
+    
+        <atom:link href="https://pl.simeononsecurity.com/tags/monitoring-wizyjny/index.xml" rel="self" type="application/rss+xml" />
+    
+
+    
+      
+      
+      
+        
+        
+      
+      
+      
+      <item>
+        <title>Lista kontrolna bezpieczeństwa fizycznego</title>
+        
+          <link>https://pl.simeononsecurity.com/checklists/physical-security-checklist/</link>
+        
+        <pubDate>Wed, 16 Aug 2023 00:00:00 +0000</pubDate>
+        
+          
+            
+          
+        
+        <category>
+          
+            
+              "Bezpieczeństwo fizyczne"
+            
+              , "Kontrola dostępu"
+            
+              , "Monitoring wizyjny"
+            
+              , "Zarządzanie gośćmi"
+            
+              , "Kamery bezpieczeństwa"
+            
+              , "Zarządzanie dokumentami"
+            
+              , "Bezpieczne usuwanie"
+            
+              , "Ochrona obiektu"
+            
+              , "Procedury bezpieczeństwa"
+            
+              , "Świadomość bezpieczeństwa"
+            
+          
+        </category>
+        <guid>https://pl.simeononsecurity.com/checklists/physical-security-checklist/</guid>
+        <comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments>
+        <description>
+        
+          Poznaj sprawdzone praktyki kontroli dostępu, monitoringu wizyjnego i bezpiecznego usuwania dokumentów, aby wzmocnić bezpieczeństwo fizyczne, chronić obiekt i zabezpieczyć poufne informacje.
+          
+        
+        </description>
+          
+          
+            
+              
+            
+          
+          
+            
+            
+              
+              
+              
+              <enclosure url="https://pl.simeononsecurity.com/img/cover/physical-security-checklist.webp" length="130286" type="image/webp" />
+            
+          
+        </item>
+      
+  </channel>
+</rss>

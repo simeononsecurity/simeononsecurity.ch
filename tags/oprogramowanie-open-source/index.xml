@@ -1,0 +1,182 @@
+
+
+
+
+
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Oprogramowanie Open Source on simeononsecurity</title>
+    
+    
+    <image>
+      <url>https://pl.simeononsecurity.com/img/banner.webp</url>
+      <title>Oprogramowanie Open Source on simeononsecurity</title>
+      <link>https://pl.simeononsecurity.com/tags/oprogramowanie-open-source/</link>
+    </image>
+    
+    
+    <link>https://pl.simeononsecurity.com/tags/oprogramowanie-open-source/</link>
+
+    <description>Recent content in Oprogramowanie Open Source on simeononsecurity</description>
+    <generator>1337 H4X0R RSS GENERATOR</generator>
+    
+    <language>pl</language>
+    
+    
+
+    
+
+    
+
+    
+    <lastBuildDate>Sat, 16 Dec 2023 00:00:00 +0000</lastBuildDate>
+    
+
+    
+        <atom:link href="https://pl.simeononsecurity.com/tags/oprogramowanie-open-source/index.xml" rel="self" type="application/rss+xml" />
+    
+
+    
+      
+      
+      
+        
+        
+      
+      
+      
+      <item>
+        <title>Dlaczego oprogramowanie open source przewyższa oprogramowanie własnościowe pod względem bezpieczeństwa</title>
+        
+          <link>https://pl.simeononsecurity.com/articles/open-source-software-security/</link>
+        
+        <pubDate>Sat, 16 Dec 2023 00:00:00 +0000</pubDate>
+        
+          
+            
+          
+        
+        <category>
+          
+            
+              "Cyberbezpieczeństwo"
+            
+              , "Oprogramowanie o otwartym kodzie źródłowym"
+            
+              , "Bezpieczeństwo oprogramowania"
+            
+              , "Regulacje rządowe"
+            
+              , "Rozwój oparty na współpracy"
+            
+              , "Ochrona cyfrowa"
+            
+              , "Bezpieczeństwo IT"
+            
+              , "Trendy technologiczne"
+            
+              , "Bezpieczeństwo w sieci"
+            
+              , "Prywatność danych"
+            
+          
+        </category>
+        <guid>https://pl.simeononsecurity.com/articles/open-source-software-security/</guid>
+        <comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments>
+        <description>
+        
+          Dowiedz się, dlaczego oprogramowanie open source uchodzi za bezpieczniejsze od własnościowego oraz jak przejrzystość i współpraca chronią zasoby cyfrowe.
+          
+        
+        </description>
+          
+          
+            
+              
+            
+          
+          
+            
+            
+              
+              
+              
+              <enclosure url="https://pl.simeononsecurity.com/img/cover/open-source-software-security.webp" length="61142" type="image/webp" />
+            
+          
+        </item>
+      
+      
+      
+      
+        
+        
+      
+      
+      
+      <item>
+        <title>SyncThing kontra FreeFileSync</title>
+        
+          <link>https://pl.simeononsecurity.com/articles/syncthing-vs-freefilesync-comparison/</link>
+        
+        <pubDate>Mon, 11 Dec 2023 00:00:00 +0000</pubDate>
+        
+          
+            
+          
+        
+        <category>
+          
+            
+              "Technologia"
+            
+              , "Oprogramowanie"
+            
+              , "Synchronizacja plików"
+            
+              , "Zarządzanie danymi"
+            
+              , "Porównanie"
+            
+              , "Narzędzia programowe"
+            
+              , "Produktywność cyfrowa"
+            
+              , "Oprogramowanie open source"
+            
+              , "Kopie zapasowe danych"
+            
+              , "Prywatność i bezpieczeństwo"
+            
+              , "Rozwiązania wieloplatformowe"
+            
+          
+        </category>
+        <guid>https://pl.simeononsecurity.com/articles/syncthing-vs-freefilesync-comparison/</guid>
+        <comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments>
+        <description>
+        
+          Porównanie SyncThing i FreeFileSync pod kątem prywatności, obsługiwanych platform, automatyzacji, interfejsu i kosztów.
+          
+        
+        </description>
+          
+          
+            
+              
+            
+          
+          
+            
+            
+              
+              
+              
+              <enclosure url="https://pl.simeononsecurity.com/img/cover/SyncThing-vs-FreeFileSync-Symbolic-Sync.webp" length="127636" type="image/webp" />
+            
+          
+        </item>
+      
+  </channel>
+</rss>

@@ -1,0 +1,99 @@
+
+
+
+
+
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>AI W Domowym Laboratorium on simeononsecurity</title>
+    
+    
+    <image>
+      <url>https://pl.simeononsecurity.com/img/banner.webp</url>
+      <title>AI W Domowym Laboratorium on simeononsecurity</title>
+      <link>https://pl.simeononsecurity.com/tags/ai-w-domowym-laboratorium/</link>
+    </image>
+    
+    
+    <link>https://pl.simeononsecurity.com/tags/ai-w-domowym-laboratorium/</link>
+
+    <description>Recent content in AI W Domowym Laboratorium on simeononsecurity</description>
+    <generator>1337 H4X0R RSS GENERATOR</generator>
+    
+    <language>pl</language>
+    
+    
+
+    
+
+    
+
+    
+    <lastBuildDate>Wed, 21 Oct 2026 00:00:00 +0000</lastBuildDate>
+    
+
+    
+        <atom:link href="https://pl.simeononsecurity.com/tags/ai-w-domowym-laboratorium/index.xml" rel="self" type="application/rss+xml" />
+    
+
+    
+      
+      
+      
+        
+        
+      
+      
+      
+      <item>
+        <title>Lekcja 1: Hermes Agent do bezpieczeństwa i automatyzacji: profile, umiejętności i boty wyjaśnione</title>
+        
+          <link>https://pl.simeononsecurity.com/hermes-local-ai-broker-course/01-hermes-agent-overview/</link>
+        
+        <pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate>
+        
+          
+            
+          
+        
+        <category>
+          
+            
+              "Sztuczna inteligencja"
+            
+              , "Automatyzacja"
+            
+              , "Hostowanie własne"
+            
+              , "Bezpieczeństwo AI"
+            
+          
+        </category>
+        <guid>https://pl.simeononsecurity.com/hermes-local-ai-broker-course/01-hermes-agent-overview/</guid>
+        <comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments>
+        <description>
+        
+          Poznaj Hermes Agent i jego części, takie jak profile, umiejętności, pamięć, boty, brama i tablica kanban, i dowiedz się, kiedy trwały model bije agenta CLI dla pojedynczego projektu.
+          
+        
+        </description>
+          
+          
+            
+              
+            
+          
+          
+            
+            
+              
+              
+              
+              <enclosure url="https://pl.simeononsecurity.com/img/cover/hermes-agent-overview-security-automation.webp" length="151304" type="image/webp" />
+            
+          
+        </item>
+      
+  </channel>
+</rss>

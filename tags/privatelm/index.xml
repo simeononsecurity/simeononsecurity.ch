@@ -1,0 +1,95 @@
+
+
+
+
+
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PrivateLM on simeononsecurity</title>
+    
+    
+    <image>
+      <url>https://pl.simeononsecurity.com/img/banner.webp</url>
+      <title>PrivateLM on simeononsecurity</title>
+      <link>https://pl.simeononsecurity.com/tags/privatelm/</link>
+    </image>
+    
+    
+    <link>https://pl.simeononsecurity.com/tags/privatelm/</link>
+
+    <description>Recent content in PrivateLM on simeononsecurity</description>
+    <generator>1337 H4X0R RSS GENERATOR</generator>
+    
+    <language>pl</language>
+    
+    
+
+    
+
+    
+
+    
+    <lastBuildDate>Sat, 28 Nov 2026 00:00:00 +0000</lastBuildDate>
+    
+
+    
+        <atom:link href="https://pl.simeononsecurity.com/tags/privatelm/index.xml" rel="self" type="application/rss+xml" />
+    
+
+    
+      
+      
+      
+        
+        
+      
+      
+      
+      <item>
+        <title>Jak uruchomić jeden model językowy na 2 starych telefonach z Androidem</title>
+        
+          <link>https://pl.simeononsecurity.com/articles/run-one-llm-on-two-android-phones/</link>
+        
+        <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+        
+          
+            
+          
+        
+        <category>
+          
+            
+              "Lokalna AI"
+            
+              , "Domowe laboratorium"
+            
+          
+        </category>
+        <guid>https://pl.simeononsecurity.com/articles/run-one-llm-on-two-android-phones/</guid>
+        <comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments>
+        <description>
+        
+          Połącz dwa telefony z Androidem za pomocą PrivateLM, a następnie oszacuj czas ładowania przez RPC w llama.cpp i liczbę tokenów na sekundę na podstawie zmierzonej przepustowości odczytu wag na telefonach i założonej szybkości łącza gigabitowego.
+          
+        
+        </description>
+          
+          
+            
+              
+            
+          
+          
+            
+            
+              
+              
+              
+              <enclosure url="https://pl.simeononsecurity.com/img/cover/two-android-phones-one-model.webp" length="86564" type="image/webp" />
+            
+          
+        </item>
+      
+  </channel>
+</rss>

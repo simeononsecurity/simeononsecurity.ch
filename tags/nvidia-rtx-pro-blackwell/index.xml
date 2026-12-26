@@ -1,0 +1,95 @@
+
+
+
+
+
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>NVIDIA RTX PRO Blackwell on simeononsecurity</title>
+    
+    
+    <image>
+      <url>https://pl.simeononsecurity.com/img/banner.webp</url>
+      <title>NVIDIA RTX PRO Blackwell on simeononsecurity</title>
+      <link>https://pl.simeononsecurity.com/tags/nvidia-rtx-pro-blackwell/</link>
+    </image>
+    
+    
+    <link>https://pl.simeononsecurity.com/tags/nvidia-rtx-pro-blackwell/</link>
+
+    <description>Recent content in NVIDIA RTX PRO Blackwell on simeononsecurity</description>
+    <generator>1337 H4X0R RSS GENERATOR</generator>
+    
+    <language>pl</language>
+    
+    
+
+    
+
+    
+
+    
+    <lastBuildDate>Sun, 29 Nov 2026 00:00:00 +0000</lastBuildDate>
+    
+
+    
+        <atom:link href="https://pl.simeononsecurity.com/tags/nvidia-rtx-pro-blackwell/index.xml" rel="self" type="application/rss+xml" />
+    
+
+    
+      
+      
+      
+        
+        
+      
+      
+      
+      <item>
+        <title>Testy NVIDIA RTX PRO Blackwell w lokalnych zadaniach AI: od 16 do 96 GB</title>
+        
+          <link>https://pl.simeononsecurity.com/articles/rtx-pro-blackwell-local-ai-benchmarks/</link>
+        
+        <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+        
+          
+            
+          
+        
+        <category>
+          
+            
+              "Sprzęt do AI"
+            
+              , "Lokalna AI"
+            
+          
+        </category>
+        <guid>https://pl.simeononsecurity.com/articles/rtx-pro-blackwell-local-ai-benchmarks/</guid>
+        <comments>https://github.com/simeononsecurity/simeononsecurity.com-comments/issues</comments>
+        <description>
+        
+          Porównaj pięć kart RTX PRO Blackwell w lokalnym czacie, generowaniu wideo i równoległej pracy agentów programistycznych. Zobacz, w których zadaniach 24, 32, 48 i 96 GB pamięci VRAM zmienia wynik.
+          
+        
+        </description>
+          
+          
+            
+              
+            
+          
+          
+            
+            
+              
+              
+              
+              <enclosure url="https://pl.simeononsecurity.com/img/cover/rtx-pro-blackwell-local-ai-benchmarks.webp" length="80044" type="image/webp" />
+            
+          
+        </item>
+      
+  </channel>
+</rss>
