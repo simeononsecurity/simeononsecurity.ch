@@ -4,7 +4,8 @@
 
 {{ partial "google_tag_manager.html" . }}
 
-<main class="ipv6-expander">
+{{ partial "utility-frame.html" . }}
+<main class="utility-frame ipv6-expander">
   {{ partialCached "breadcrumbs.html" . .Page }}
 
   <h1 class="post-title">
@@ -196,7 +197,6 @@
 
   {{ partialCached "displayads-responsive-horizontal.html" . }}
   <style scoped>
-    .v6-panel { max-width: 900px; margin-left: auto; margin-right: auto; }
     .v6-label { font-weight: bold; display: block; margin: 14px 0 6px; }
     .v6-input { padding: 6px; width: 100%; max-width: 480px; font-family: monospace; }
     .v6-buttons { margin: 14px 0; }

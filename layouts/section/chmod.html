@@ -3,7 +3,8 @@
 <link rel="preload" href="{{ $style.Permalink }}" as="style" fetchpriority="low" onload="this.onload=null;this.rel='stylesheet'">
 
 {{ partial "google_tag_manager.html" . }}
-<main class="chmod-menu">
+{{ partial "utility-frame.html" . }}
+<main class="utility-frame chmod-menu">
   {{ partialCached "breadcrumbs.html" . .Page}}
 
   <h1 class="post-title">

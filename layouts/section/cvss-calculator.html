@@ -4,7 +4,8 @@
 
 {{ partial "google_tag_manager.html" . }}
 
-<main class="cvss-calculator">
+{{ partial "utility-frame.html" . }}
+<main class="utility-frame cvss-calculator">
   {{ partialCached "breadcrumbs.html" . .Page }}
 
   <h1 class="post-title">
@@ -189,7 +190,6 @@
 
   {{ partialCached "displayads-responsive-horizontal.html" . }}
   <style scoped>
-    .cv-panel { max-width: 860px; margin-left: auto; margin-right: auto; }
     .cv-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
     .cv-field { font-weight: bold; font-size: 0.95em; }
     .cv-field select { display: block; width: 100%; margin-top: 4px; padding: 5px; }

@@ -4,9 +4,9 @@
 
 {{ partial "google_tag_manager.html" . }}
 
-<main class="security-plus-quiz">
+{{ partial "practice-quiz-styles.html" . }}
+<main class="utility-frame practice-quiz">
   {{ partial "quiz_jsonld.html" (dict "Page" . "dictName" "secplusdict") }}
-</main>
   {{ partialCached "breadcrumbs.html" . .Page}}
 
   <h1 class="post-title">
@@ -28,62 +28,10 @@
     <button
       id="continue-button"
       style="display: none;"
-      onclick="continueToNextQuestion()"
     >
       Continue
     </button>
   </div>
-
-  <style>
-    #quiz-container {
-      justify-content: center;
-      text-align: center;
-    }
-
-    #reasoning {
-      word-wrap: break-word;
-      max-width: 60%;
-      margin: 0 auto;
-      text-align: center;
-    }
-
-    #answers {
-      display: flex;
-      flex-direction: column;
-      align-items: flex-start;
-      justify-content: center;
-      text-align: left;
-      margin: 0 auto; /* Center the answers horizontally */
-    }
-
-    #answers > div {
-      display: flex; /* Display each answer and selection bubble as a flex container */
-      align-items: center; /* Align the answer and selection bubble vertically */
-      justify-content: flex-start; /* Align the answer text to the left */
-    }
-
-    #answers input[type="radio"] {
-      margin-right: 8px; /* Add some spacing between the selection bubble and the answer text */
-    }
-
-    #submit-button {
-      display: block;
-      margin: 0 auto;
-      background-color: var(--background-secondary);
-      color: var(--color);
-    }
-
-    #continue-button {
-      display: block;
-      margin: 0 auto;
-      background-color: var(--background-secondary);
-      color: var(--color);
-    }
-
-    .hidden {
-      display: none;
-    }
-  </style>
 
   <script>
     function yieldToMain(callback) {
@@ -172,11 +120,15 @@
           for (var answerKey in currentQuestion.answers) {
             var answerText = currentQuestion.answers[answerKey];
             var answerElement = document.createElement("div");
-            answerElement.innerHTML =
-              '<input type="radio" name="answer" value="' +
-              answerKey +
-              '"> ' +
-              answerText;
+            var label = document.createElement("label");
+            var radio = document.createElement("input");
+            var answerLabel = document.createElement("span");
+            radio.type = "radio";
+            radio.name = "answer";
+            radio.value = answerKey;
+            answerLabel.innerHTML = answerText;
+            label.append(radio, answerLabel);
+            answerElement.appendChild(label);
             answersElement.appendChild(answerElement);
           }
         }
@@ -352,7 +304,7 @@
             var answersElement = document.getElementById("answers");
             var submitButton = document.getElementById("submit-button");
   
-            answersElement.style.display = "block";
+            answersElement.style.display = "";
             submitButton.style.display = "block";
           }
         }

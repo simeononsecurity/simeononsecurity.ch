@@ -1049,14 +1049,14 @@
         "correctanswer": "D"
     },
     {
-        "question": "How many subnets are in a /27 network?",
+        "question": "How many /27 subnets fit in one /24 network?",
         "answers": {
             "A": "2",
             "B": "4",
             "C": "8",
             "D": "16"
         },
-        "correctanswer": "8"
+        "correctanswer": "C"
     },
     {
         "question": "What is the CIDR notation for the subnet mask 255.255.248.0?",

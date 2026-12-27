@@ -4,7 +4,8 @@
 
 {{ partial "google_tag_manager.html" . }}
 
-<main class="base32-encode-decode">
+{{ partial "utility-frame.html" . }}
+<main class="utility-frame base32-encode-decode">
   {{ partialCached "breadcrumbs.html" . .Page }}
 
   <h1 class="post-title">
@@ -143,7 +144,6 @@
 
   {{ partialCached "displayads-responsive-horizontal.html" . }}
   <style scoped>
-    .b32-panel { max-width: 860px; margin-left: auto; margin-right: auto; }
     .b32-label { font-weight: bold; display: block; margin: 14px 0 6px; }
     .b32-input, .b32-output { width: 100%; padding: 6px; font-family: monospace; box-sizing: border-box; }
     .b32-buttons { margin: 14px 0; }

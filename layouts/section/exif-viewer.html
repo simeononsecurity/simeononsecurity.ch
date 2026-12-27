@@ -3,7 +3,8 @@
 <link rel="preload" href="{{ $style.Permalink }}" as="style" fetchpriority="low" onload="this.onload=null;this.rel='stylesheet'">
 
 {{ partial "google_tag_manager.html" . }}
-<main class="password-checker">
+{{ partial "utility-frame.html" . }}
+<main class="utility-frame exif-viewer">
   {{ partialCached "breadcrumbs.html" . .Page}}
 
   <h1 class="post-title">
@@ -113,28 +114,17 @@
     }
   </script>
   <style scoped>
-    /* Add your scoped styles here */
-    .password-checker {
-      font-family: Arial, sans-serif;
-      padding: 20px;
-    }
-
-    .password-checker h1.post-title {
-      font-size: 24px;
-      margin-bottom: 10px;
-    }
-
-    .password-checker p {
+    .exif-viewer p {
       margin-bottom: 20px;
     }
 
-    .password-checker table {
+    .exif-viewer table {
       width: 100%;
       border-collapse: collapse;
       margin-top: 20px;
     }
 
-    .password-checker th {
+    .exif-viewer th {
       background-color: var(--background-secondary);
       color: var(--color);
       font-weight: bold;
@@ -142,7 +132,7 @@
       text-align: left;
     }
 
-    .password-checker td {
+    .exif-viewer td {
       padding: 8px;
       border-bottom: 1px solid #ddd;
     }

@@ -191,7 +191,8 @@ Scan for fragments, not only the full number.
 
 Copy an existing layout rather than starting from scratch. The shared parts:
 
-- `{{ define "main" }}` wrapping a panel `<div>`
+- `{{ define "main" }}` with `utility-frame.html` and a `main.utility-frame`
+  wrapper. Let inner panels use the width of the frame.
 - `style-append.css` preload, breadcrumbs, and the shared ad partial
 - A `<style scoped>` block with a **unique class prefix**. Scoped styles are not honoured
   by browsers, so the rules are global. Two tools sharing a prefix is a latent collision.
@@ -206,6 +207,21 @@ fix the duplicate too**, or the fix is silently absent depending on which resolv
 
 Then add the tool to `content/tools/index.en.md` and, if it computes an integrity value,
 follow Rule 2.
+
+---
+
+## Verify utility layout widths
+
+`layouts/partials/utility-frame.html` owns the shared 800px maximum width,
+1rem side gutters, and frame limits for controls and ad placeholders. Keep
+unique tool styles for controls and result displays. Wide results either wrap
+or scroll within their result area. The document should not scroll sideways.
+
+Use `python3 tools/check_utility_layouts.py <rendered-output>` with Playwright
+and its Chromium browser installed. Render using the English alternate
+configuration. The check follows the Tools catalog and the practice quiz
+routes at 320, 390, 768, and 1440 CSS pixels. Also exercise populated tables and
+long results when changing them.
 
 ---
 

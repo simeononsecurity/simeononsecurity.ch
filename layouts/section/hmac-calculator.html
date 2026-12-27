@@ -4,7 +4,8 @@
 
 {{ partial "google_tag_manager.html" . }}
 
-<main class="hmac-calculator">
+{{ partial "utility-frame.html" . }}
+<main class="utility-frame hmac-calculator">
   {{ partialCached "breadcrumbs.html" . .Page }}
 
   <h1 class="post-title">
@@ -153,7 +154,6 @@
 
   {{ partialCached "displayads-responsive-horizontal.html" . }}
   <style scoped>
-    .hm-panel { max-width: 820px; margin-left: auto; margin-right: auto; }
     .hm-label { font-weight: bold; display: block; margin: 14px 0 6px; }
     .hm-input { padding: 6px; width: 100%; max-width: 460px; font-family: monospace; box-sizing: border-box; }
     .hm-buttons { margin: 14px 0; }
