@@ -1,0 +1,14 @@
+sponsored: 広告
+explore: 詳細を見る
+availability: お住まいの国でのサービス提供状況をご確認ください。
+digitalocean: 仮想 Linux サーバーでアプリを稼働させます。
+digitalocean_agents: 常時稼働するサーバーで AI エージェントを運用します。
+nextdns: DNS フィルタリングで有害なドメインやトラッカーをブロックします。
+proton_drive: エンドツーエンド暗号化でファイルを保存・共有します。
+proton_mail: 他の Proton ユーザーにエンドツーエンドで暗号化されたメールを送信します。
+proton_pass: パスワードを暗号化された保管庫に保存します。
+uptimerobot: ウェブサイトを監視し、停止時に通知を受け取ります。
+monitoring_topics:
+  - ウェブサイト監視
+  - 稼働監視
+  - ダウンタイム通知

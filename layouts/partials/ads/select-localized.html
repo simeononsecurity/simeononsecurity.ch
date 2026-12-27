@@ -1,0 +1,35 @@
+{{- $lang := lower .page.Site.Language.Lang -}}
+{{- $title := lower .page.Title -}}
+{{- $rotation := slice -}}
+{{- $named := "" -}}
+{{- $context := "" -}}
+{{- $topic := "" -}}
+{{- range $id, $campaign := hugo.Data.ad_campaigns -}}
+  {{- if and (in (slice "rotation" "context") $campaign.translated) (partialCached "ads/eligible.html" (dict "lang" $lang "campaign" $campaign) $lang $id) -}}
+    {{- $isNamed := findRE $campaign.match $title 1 -}}
+    {{- if eq $campaign.translated "rotation" -}}
+      {{- $rotation = $rotation | append $id -}}
+      {{- if and $isNamed (not $named) -}}
+        {{- $named = $id -}}
+      {{- end -}}
+    {{- else if and $isNamed (not $context) -}}
+      {{- $context = $id -}}
+    {{- else if eq $campaign.copy "uptimerobot" -}}
+      {{- range (index hugo.Data.ad_copy $lang).monitoring_topics -}}
+        {{- if strings.Contains $title . -}}
+          {{- $topic = $id -}}
+          {{- break -}}
+        {{- end -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- $selected := or $context $named $topic -}}
+{{- if and (not $selected) $rotation -}}
+  {{- $selected = index (shuffle $rotation) 0 -}}
+{{- end -}}
+{{- $path := "" -}}
+{{- with $selected -}}
+  {{- $path = printf "%s-%s.html" . $.placement -}}
+{{- end -}}
+{{- return $path -}}

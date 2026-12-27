@@ -1,0 +1,14 @@
+sponsored: Publicitat
+explore: Consulta els detalls
+availability: Comprova si el servei està disponible al teu país.
+digitalocean: Executa les teves aplicacions en un servidor virtual Linux.
+digitalocean_agents: Allotja els teus agents d’IA en un servidor sempre actiu.
+nextdns: Bloca dominis maliciosos i rastrejadors amb filtres DNS.
+proton_drive: Desa i comparteix fitxers amb xifratge d’extrem a extrem.
+proton_mail: Envia correus xifrats d’extrem a extrem a altres usuaris de Proton.
+proton_pass: Desa les contrasenyes en una caixa forta xifrada.
+uptimerobot: Supervisa els teus webs i rep avisos quan deixin de funcionar.
+monitoring_topics:
+  - monitoratge de webs
+  - monitoratge de disponibilitat
+  - alertes de caiguda

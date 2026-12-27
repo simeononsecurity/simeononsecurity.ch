@@ -1,0 +1,14 @@
+sponsored: Advertentie
+explore: Bekijk de details
+availability: Controleer of de dienst beschikbaar is in je land.
+digitalocean: Draai je toepassingen op een virtuele Linux-server.
+digitalocean_agents: Host AI-agents op een server die continu draait.
+nextdns: Blokkeer schadelijke domeinen en trackers met DNS-filters.
+proton_drive: Bewaar en deel bestanden met end-to-endversleuteling.
+proton_mail: Stuur end-to-endversleutelde e-mail naar andere Proton-gebruikers.
+proton_pass: Bewaar je wachtwoorden in een versleutelde kluis.
+uptimerobot: Bewaak je websites en ontvang een melding bij uitval.
+monitoring_topics:
+  - websitemonitoring
+  - beschikbaarheidsmonitoring
+  - storingsmeldingen

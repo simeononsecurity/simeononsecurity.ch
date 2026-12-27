@@ -1,0 +1,28 @@
+{{- $campaignID := replaceRE `-(eager-floating|eager|lazy)\.html$` "" .path -}}
+{{- $campaign := index hugo.Data.ad_campaigns $campaignID -}}
+{{- $lang := lower .page.Site.Language.Lang -}}
+{{- $context := dict "lang" $lang "campaign" $campaign -}}
+{{- if partialCached "ads/eligible.html" $context $lang $campaignID -}}
+  {{- if and (eq $lang "en") (not $campaign.english_html) -}}
+    <div class="ad-image-placement">{{ partial (printf "ads/%s" .path) .page }}</div>
+  {{- else -}}
+    {{- with partialCached "ads/localized-copy.html" $context $lang $campaign.copy $campaign.note -}}
+      <a class="localized-ad" data-ad-campaign="{{ $campaignID }}" href="{{ $campaign.destination }}"
+         lang="{{ $lang }}" dir="{{ if eq $lang "ar" }}rtl{{ else }}ltr{{ end }}"
+         target="_blank" rel="noopener nofollow sponsored">
+        {{- with $campaign.motif }}
+          <span class="localized-ad__art" data-motif="{{ . }}" aria-hidden="true"></span>
+        {{- end }}
+        <span class="localized-ad__identity">
+          <span class="localized-ad__disclosure">{{ .sponsored }}</span>
+          <bdi class="localized-ad__brand">{{ $campaign.name }}</bdi>
+        </span>
+        <span class="localized-ad__details">
+          <span class="localized-ad__benefit">{{ .benefit }}</span>
+          {{- with .note }}<small>{{ . }}</small>{{ end }}
+        </span>
+        <strong class="localized-ad__cta">{{ .explore }}</strong>
+      </a>
+    {{- end -}}
+  {{- end -}}
+{{- end -}}

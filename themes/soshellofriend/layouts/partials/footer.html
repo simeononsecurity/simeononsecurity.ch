@@ -1,6 +1,6 @@
-{{ if not .IsHome }}
+{{ with partialCached "ads/random-lazy.html" . .Page .Page.Page .Site.Language.Lang }}
   <div class="footer-ad">
-    {{ partialCached "ads/random-lazy.html" . .Page .Page.Page }}
+    {{ . }}
   </div>
 {{ end }}
 <style>

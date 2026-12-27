@@ -14,6 +14,13 @@
   (dict "path" "venice/venice" "brand" `\b(venice ai|venice\.ai)\b` "topic" `\b(private ai (chat|assistants?|models?)|uncensored (local )?(ai|llms?|models?)|unrestricted ai|ai chat privacy)\b` "bodyBrand" true "bodyTopic" false)
 }}
 {{ if eq (lower .page.Site.Language.Lang) "en" }}
+  {{ $eligible := slice }}
+  {{ range $ads }}
+    {{ if and (or (ne .path "sofi/sofi") $.page.IsPage) (partialCached "ads/eligible.html" (dict "lang" "en" "campaign" (index hugo.Data.ad_campaigns .path)) "en" .path) }}
+      {{ $eligible = $eligible | append . }}
+    {{ end }}
+  {{ end }}
+  {{ $ads = $eligible }}
   {{/* Prefer a named service in the title over incidental body keywords. */}}
   {{ range $ads }}
     {{ if findRE .brand $title 1 }}

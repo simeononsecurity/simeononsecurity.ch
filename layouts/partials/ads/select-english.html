@@ -1,0 +1,130 @@
+{{ $floating := eq .placement "eager-floating" }}
+{{ $ads := slice
+  "signalandsteel/signalandsteel"
+  "stscollective/stscollective" "stscollective/rayhunter" "stscollective/flockyou" "stscollective/eyespy"
+  "stscollective/stscollective" "stscollective/rayhunter" "stscollective/flockyou" "stscollective/eyespy"
+  "proton/proton-unlimited" "nextdns/nextdns" "digitalocean/digitalocean" "venice/venice"
+}}
+{{ if $floating }}
+  {{ $ads = $ads | append "amazon/audible" "amazon/audible2" "amazon/amazon-student-prime" }}
+{{ else }}
+  {{ $ads = $ads | append "signalandsteel/signalandsteel-banner" }}
+{{ end }}
+{{ $title := lower .page.Title }}
+{{ $haystack := lower (printf "%s %s" .page.Title .page.Plain) }}
+{{ $rayhunterKeywords := slice "rayhunter" "ray hunter" "imsi catcher" "imsi-catcher" "imsi" "stingray" "stingray detector" "cell-site simulator" "cell site simulator" "fake cell tower" "fake base station" "rogue base station" "rogue cell tower" "cellular surveillance" "cell tower spoofing" "baseband firmware" "orbic rc400" "orbic rcl400" "orbic rc400l" "orbic" "dagshell" "electronic frontier foundation" "eff.org" "efforg" "tp-link m7350" "downgrade attack" "null cipher" }}
+{{ $flockyouKeywords := slice "flock" "flockyou" "flock safety" "flock camera" "flock safety camera" "alpr" "automated license plate reader" "license plate reader" "license plate camera" "plate reader camera" "license plate recognition" "deflock" "get the flock out" "flock finder" "wigle" "oui detection" "oui-spy" }}
+{{ $eyespyKeywords := slice "eye spy" "eyespy" "airtag" "air tag" "bluetooth tracker" "passive surveillance" "wifi tracker" "wi-fi tracker" "gps tracker" "hidden tracker" "covert tracker" "find my tracker" "surveillance detector" "tile tracker" "tracker detection" "surveillance" "reconnaissance" "body camera detection" "drone detection" "opendroneid" "ray-ban meta" "smart glasses" "samsung smarttag" "axon body" "hidden camera" "m5stack" }}
+{{ $pawnsappKeywords := slice "pawns.app" "pawnsapp" "pawns app" "iproyal pawns" }}
+{{ $traffmonetizerKeywords := slice "traffmonetizer" "traff monetizer" "traff-monetizer" }}
+{{ $earnappKeywords := slice "earnapp" "earn app" }}
+{{ $passiveIncomeKeywords := slice "passive income" "share bandwidth" "unused bandwidth" "idle bandwidth" "monetize internet" "residential proxy" }}
+{{ $audibleKeywords := slice "audible" "audiobook" "audiobooks" "essential books" "recommended books" "book recommendation" "book recommendations" "reading list" "must-read books" "best books" "best books for cyber security" }}
+
+{{/* FlockYou and Eye Spy are checked before RayHunter. Some FlockYou/Eye
+     Spy articles also mention EFF-related and general surveillance terms
+     that overlap with the RayHunter keyword list, so RayHunter must be
+     the last of the three to match. */}}
+{{ $matchedAd := "" }}
+{{ range $kw := $flockyouKeywords }}
+  {{ if strings.Contains $haystack $kw }}
+    {{ $matchedAd = "stscollective/flockyou" }}
+    {{ break }}
+  {{ end }}
+{{ end }}
+{{ if not $matchedAd }}
+  {{ range $kw := $eyespyKeywords }}
+    {{ if strings.Contains $haystack $kw }}
+      {{ $matchedAd = "stscollective/eyespy" }}
+      {{ break }}
+    {{ end }}
+  {{ end }}
+{{ end }}
+{{ if not $matchedAd }}
+  {{ range $kw := $rayhunterKeywords }}
+    {{ if strings.Contains $haystack $kw }}
+      {{ $matchedAd = "stscollective/rayhunter" }}
+      {{ break }}
+    {{ end }}
+  {{ end }}
+{{ end }}
+{{ if not $matchedAd }}
+  {{ range $kw := $pawnsappKeywords }}
+    {{ if strings.Contains $haystack $kw }}
+      {{ $matchedAd = "pawnsapp/pawnsapp" }}
+      {{ break }}
+    {{ end }}
+  {{ end }}
+{{ end }}
+{{ if and (not $matchedAd) (partialCached "ads/eligible.html" (dict "lang" "en" "campaign" (index hugo.Data.ad_campaigns "traffmonetizer/traffmonetizer")) "en" "traffmonetizer/traffmonetizer") }}
+  {{ range $kw := $traffmonetizerKeywords }}
+    {{ if strings.Contains $haystack $kw }}
+      {{ $matchedAd = "traffmonetizer/traffmonetizer" }}
+      {{ break }}
+    {{ end }}
+  {{ end }}
+{{ end }}
+{{ if and $floating (not $matchedAd) }}
+  {{ range $kw := $earnappKeywords }}
+    {{ if strings.Contains $haystack $kw }}
+      {{ $matchedAd = "earnapp/earnapp" }}
+      {{ break }}
+    {{ end }}
+  {{ end }}
+{{ end }}
+{{ with partial "ads/match-referral-ad.html" (dict "page" .page "haystack" $haystack "allowTopics" (not $matchedAd)) }}
+  {{ $matchedAd = . }}
+{{ end }}
+{{ if not $matchedAd }}
+  {{ range $kw := $passiveIncomeKeywords }}
+    {{ if strings.Contains $haystack $kw }}
+      {{ $passiveIncomeAds := slice "pawnsapp/pawnsapp" "traffmonetizer/traffmonetizer" }}
+      {{ if $floating }}
+        {{ $passiveIncomeAds = $passiveIncomeAds | append "earnapp/earnapp" }}
+      {{ end }}
+      {{ $available := slice }}
+      {{ range $passiveIncomeAds }}
+        {{ if partialCached "ads/eligible.html" (dict "lang" "en" "campaign" (index hugo.Data.ad_campaigns .)) "en" . }}
+          {{ $available = $available | append . }}
+        {{ end }}
+      {{ end }}
+      {{ with $available }}
+        {{ $matchedAd = index (shuffle .) 0 }}
+      {{ end }}
+      {{ break }}
+    {{ end }}
+  {{ end }}
+{{ end }}
+{{ if and $floating (not $matchedAd) }}
+  {{ if findRE `\b(audible gift|gift (an )?audible)\b` $title 1 }}
+    {{ $matchedAd = "amazon/audible2" }}
+  {{ else if findRE `\baudible\b` $title 1 }}
+    {{ $matchedAd = "amazon/audible" }}
+  {{ else if findRE `\b(amazon prime|prime student|prime for young adults|student discounts?)\b` $title 1 }}
+    {{ $matchedAd = "amazon/amazon-student-prime" }}
+  {{ else }}
+    {{ range $kw := $audibleKeywords }}
+      {{ if strings.Contains $haystack $kw }}
+        {{ $matchedAd = "amazon/audible2" }}
+        {{ break }}
+      {{ end }}
+    {{ end }}
+  {{ end }}
+{{ end }}
+{{ $eligible := slice }}
+{{ range $ads }}
+  {{ if partialCached "ads/eligible.html" (dict "lang" "en" "campaign" (index hugo.Data.ad_campaigns .)) "en" . }}
+    {{ $eligible = $eligible | append . }}
+  {{ end }}
+{{ end }}
+{{ if and $matchedAd (not (partialCached "ads/eligible.html" (dict "lang" "en" "campaign" (index hugo.Data.ad_campaigns $matchedAd)) "en" $matchedAd)) }}
+  {{ $matchedAd = "" }}
+{{ end }}
+{{ if and (not $matchedAd) $eligible }}
+  {{ $matchedAd = index (shuffle $eligible) 0 }}
+{{ end }}
+{{ $path := "" }}
+{{ with $matchedAd }}
+  {{ $path = printf "%s-%s.html" . $.placement }}
+{{ end }}
+{{ return $path }}

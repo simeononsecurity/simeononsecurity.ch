@@ -1,0 +1,185 @@
+# Keys match the path under layouts/partials/ads without the placement suffix.
+amazon/amazon-student-prime:
+  status: active
+  locales: [en]
+  english_html: true
+  name: Prime for Young Adults
+  copy: prime_young_adults
+  motif: parcel
+  destination: https://amzn.to/3x9NuY6
+  note: us_marketplace
+amazon/audible:
+  status: active
+  locales: [en]
+  english_html: true
+  name: Audible
+  copy: audible_intro
+  motif: headphones
+  destination: https://amzn.to/3O5yM9p
+  note: us_marketplace
+amazon/audible2:
+  status: active
+  locales: [en]
+bitdefender/bitdefender:
+  status: inactive
+bitdefender/bitdefender-business:
+  status: inactive
+digitalocean/digitalocean:
+  status: active
+  locales: [en, ar, bn, ca, de, es, fr, hi, it, ja, nl, pa, pl, pt, ro]
+  translated: rotation
+  name: DigitalOcean
+  copy: digitalocean
+  destination: https://m.do.co/c/62362e49684d
+  match: '\bdigital[ -]?ocean\b'
+  note: availability
+digitalocean/digitalocean-agents:
+  status: active
+  locales: [en, ar, bn, ca, de, es, fr, hi, it, ja, nl, pa, pl, pt, ro]
+  translated: context
+  name: DigitalOcean
+  copy: digitalocean_agents
+  destination: https://m.do.co/c/62362e49684d
+  match: '\b(openclaw|hermes agent|digital[ -]?ocean.*(hermes|agents?)|(hermes|agents?).*digital[ -]?ocean)\b'
+  note: availability
+earnapp/earnapp:
+  status: active
+  locales: [en]
+gl-inet/gl-inet:
+  status: draft
+hackthebox-academy/hackthebox-academy:
+  status: draft
+nextdns/nextdns:
+  status: active
+  locales: [en, ar, bn, ca, de, es, fr, hi, it, ja, nl, pa, pl, pt, ro]
+  translated: rotation
+  name: NextDNS
+  copy: nextdns
+  destination: https://nextdns.io/?from=37pk8rg9
+  match: '\bnext[ -]?dns\b'
+optery/optery:
+  status: draft
+orangewebsite/orangewebsite:
+  status: inactive
+pawnsapp/pawnsapp:
+  status: active
+  locales: [en]
+presearch/presearch:
+  status: inactive
+proton/proton-drive:
+  status: active
+  locales: [en, ar, bn, ca, de, es, fr, hi, it, ja, nl, pa, pl, pt, ro]
+  translated: rotation
+  name: Proton Drive
+  copy: proton_drive
+  destination: https://account.proton.me/refer-a-friend?referrer=KWMTP539&plan=drive2022
+  match: '\bproton[ -]?drive\b'
+  note: availability
+proton/proton-mail:
+  status: active
+  locales: [en, ar, bn, ca, de, es, fr, hi, it, ja, nl, pa, pl, pt, ro]
+  translated: rotation
+  name: Proton Mail
+  copy: proton_mail
+  destination: https://account.proton.me/refer-a-friend?referrer=KWMTP539&plan=mail2022
+  match: '\bproton[ -]?mail\b'
+  note: availability
+proton/proton-pass:
+  status: active
+  locales: [en, ar, bn, ca, de, es, fr, hi, it, ja, nl, pa, pl, pt, ro]
+  translated: rotation
+  name: Proton Pass
+  copy: proton_pass
+  destination: https://account.proton.me/refer-a-friend?referrer=KWMTP539&plan=pass2023
+  match: '\bproton[ -]?pass\b'
+  note: availability
+proton/proton-unlimited:
+  status: active
+  locales: [en]
+proton/proton-vpn:
+  status: active
+  locales: [en]
+signalandsteel/signalandsteel:
+  status: active
+  locales: [en, es, fr]
+  translated: context
+  name: Signal & Steel
+  copy: signalandsteel
+  destination: https://signalandsteel.com/
+  match: '\bsignal\s*(and|&)\s*steel\b'
+  note: shipping
+signalandsteel/signalandsteel-banner:
+  status: active
+  locales: [en, es, fr]
+  translated: explicit
+  name: Signal & Steel
+  copy: signalandsteel
+  destination: https://signalandsteel.com/
+  note: shipping
+sofi/sofi:
+  status: active
+  locales: [en]
+  english_html: true
+  name: SoFi
+  copy: sofi_banking
+  motif: bank
+  destination: https://www.sofi.com/invite/money?gcp=3fc79456-5211-4351-b7e5-d66327b01b62&isAliasGcp=false&siid=6709b8aa-0d7c-44b5-87fe-5f21e888afa0
+  page_disclosure: We may earn $75 or $100, plus $100 or $300 for qualifying SoFi referrals.
+startmail/startmail:
+  status: inactive
+startmail/startmail2:
+  status: inactive
+stscollective/eyespy:
+  status: active
+  locales: [en, es, fr]
+  translated: context
+  name: Eye Spy
+  copy: eyespy
+  destination: https://stscollective.com/collections/eye-spy-passive-surveillance-detectors
+  match: '\b(eye spy|eyespy)\b'
+  note: shipping
+stscollective/flockyou:
+  status: active
+  locales: [en, es, fr]
+  translated: context
+  name: FlockYou
+  copy: flockyou
+  destination: https://stscollective.com/collections/flockyou-alpr-flock-safety-awareness-devices
+  match: '\b(flockyou|flock you)\b'
+  note: shipping
+stscollective/rayhunter:
+  status: active
+  locales: [en, es, fr]
+  translated: context
+  name: RayHunter
+  copy: rayhunter
+  destination: https://stscollective.com/collections/rayhunter
+  match: '\b(rayhunter|ray hunter)\b'
+  note: shipping
+stscollective/stscollective:
+  status: active
+  locales: [en, es, fr]
+  translated: context
+  name: STS Collective
+  copy: stscollective
+  destination: https://stscollective.com/
+  match: '\bsts collective\b'
+  note: shipping
+traffmonetizer/traffmonetizer:
+  status: hold
+tryhackme/tryhackme:
+  status: draft
+ubiquiti/ubiquiti:
+  status: draft
+uptimerobot/uptimerobot:
+  status: active
+  locales: [en, ar, bn, ca, de, es, fr, hi, it, ja, nl, pa, pl, pt, ro, ru, zh]
+  translated: context
+  name: UptimeRobot
+  copy: uptimerobot
+  destination: https://uptimerobot.com/?rid=521e749352adc7
+  match: '\buptime[ -]?robot\b'
+  note: availability
+venice/venice:
+  status: active
+  locales: [en]

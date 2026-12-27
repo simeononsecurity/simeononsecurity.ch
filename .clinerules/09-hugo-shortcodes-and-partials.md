@@ -325,7 +325,10 @@ when modifying templates.
 - `random-lazy.html` — randomly selects a lazy-loading ad from the registered ad pool.
   This is the primary ad injection point in article layouts.
 - `random-eager.html` — eager-loading variant for above-the-fold ad slots.
-- `random-eager-floating.html` — fixed-position floating ad, hidden below 900 px viewport.
+- `random-eager-floating.html` — fixed-position floating ad. The theme displays the
+  shared slot from 1540 px wide and 480 px high.
+- `render-campaign.html` — eligibility and creative renderer for selectors and
+  direct shortcodes. The campaign catalog and localized copy live in `data/`.
 - `ads/stscollective/` — product-line ad partials: `stscollective`, `rayhunter`,
   `flockyou`, `eyespy`. Each has `-lazy`, `-eager`, and `-eager-floating` variants.
 - `ads/signalandsteel/` — Signal & Steel brand ad partials including banner variants.

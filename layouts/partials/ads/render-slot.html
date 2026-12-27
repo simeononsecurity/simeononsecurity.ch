@@ -1,0 +1,12 @@
+{{- if not .page.IsHome -}}
+  {{- $selector := cond (eq (lower .page.Site.Language.Lang) "en") "ads/select-english.html" "ads/select-localized.html" -}}
+  {{- with partial $selector . -}}
+    {{- with partial "ads/render-campaign.html" (dict "page" $.page "path" .) -}}
+      {{- if eq $.placement "eager-floating" -}}
+        <div class="floating-ad-slot">{{ . }}</div>
+      {{- else -}}
+        {{- . -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}

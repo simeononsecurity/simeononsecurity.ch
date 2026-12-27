@@ -1,0 +1,6 @@
+{{- $eligible := and .campaign (eq .campaign.status "active") (in (default (slice) .campaign.locales) .lang) -}}
+{{- if and $eligible (or (ne .lang "en") .campaign.english_html) -}}
+  {{- $copy := partialCached "ads/localized-copy.html" . .lang .campaign.copy .campaign.note -}}
+  {{- $eligible = and (ne (default "" .campaign.name) "") (hasPrefix (default "" .campaign.destination) "https://") (gt (len $copy) 0) -}}
+{{- end -}}
+{{- return $eligible -}}

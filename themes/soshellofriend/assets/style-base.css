@@ -843,3 +843,190 @@ svg {
     display: block;
   }
 }
+
+.ad-image-placement {
+  display: grid;
+  justify-items: center;
+  min-width: 0;
+}
+
+.ad-image-placement a {
+  max-width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 0 0 1px var(--control-border);
+}
+
+.ad-image-placement a:focus-visible,
+.localized-ad:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.localized-ad {
+  --ad-art-size: 4rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.7rem 1rem;
+  box-sizing: border-box;
+  width: min(100%, 728px);
+  margin: 10px auto;
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--control-border);
+  border-inline-start: 4px solid var(--brand-pink);
+  border-radius: 12px;
+  background: var(--header);
+  background: linear-gradient(125deg, var(--header) 35%, var(--background-secondary));
+  color: var(--color);
+  text-align: start;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.localized-ad:hover,
+.localized-ad:focus-visible {
+  color: var(--color);
+  text-decoration: none;
+}
+
+.localized-ad:hover {
+  border-color: var(--accent);
+  border-inline-start-color: var(--brand-pink);
+}
+
+.localized-ad__art {
+  position: relative;
+  flex: 0 0 var(--ad-art-size);
+  height: var(--ad-art-size);
+  border-radius: 10px;
+  background: radial-gradient(circle at 75% 20%, #5b2b48 0%, #232539 58%, #171824 100%);
+  color: #ff88ae;
+}
+
+.localized-ad__art::before,
+.localized-ad__art::after {
+  position: absolute;
+  display: block;
+  content: "";
+}
+
+.localized-ad__art[data-motif="bank"]::before,
+.localized-ad__art[data-motif="bank"]::after {
+  inset: 30% 20%;
+  border: 1px solid currentColor;
+  border-radius: 0.2rem;
+}
+
+.localized-ad__art[data-motif="bank"]::before {
+  transform: translate(-10%, 18%) rotate(-12deg);
+  opacity: 0.6;
+}
+
+.localized-ad__art[data-motif="bank"]::after {
+  transform: translate(10%, -12%) rotate(9deg);
+  background: linear-gradient(#38243a 60%, currentColor 61% 73%, #38243a 74%);
+}
+
+.localized-ad__art[data-motif="headphones"]::before {
+  inset: 19% 23% 32%;
+  border: 3px solid currentColor;
+  border-bottom: 0;
+  border-radius: 50% 50% 0 0;
+}
+
+.localized-ad__art[data-motif="headphones"]::after {
+  inset: 46% 19% 24%;
+  background: linear-gradient(90deg, currentColor 21%, transparent 21% 79%, currentColor 79%);
+  border-radius: 0.2rem;
+}
+
+.localized-ad__art[data-motif="parcel"]::before {
+  inset: 23%;
+  border: 2px solid currentColor;
+  border-radius: 0.2rem;
+  transform: rotate(-7deg);
+}
+
+.localized-ad__art[data-motif="parcel"]::after {
+  inset: 22% 43% 53%;
+  background: currentColor;
+  transform: rotate(-7deg);
+}
+
+.localized-ad__identity,
+.localized-ad__details {
+  display: grid;
+  min-width: 0;
+  gap: 0.25rem;
+}
+
+.localized-ad__disclosure,
+.localized-ad__details small {
+  color: var(--color-secondary);
+  font-size: 0.8rem;
+  line-height: 1.4;
+}
+
+.localized-ad__brand {
+  color: var(--color);
+  font-size: 1.12rem;
+  font-weight: 750;
+}
+
+.localized-ad__details {
+  flex: 1 1 15rem;
+  font-size: 0.9rem;
+  line-height: 1.45;
+}
+
+.localized-ad__benefit {
+  font-weight: 600;
+}
+
+.localized-ad__cta {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2rem;
+  padding: 0.3rem 0.72rem;
+  border-radius: 999px;
+  background: var(--brand-pink);
+  color: var(--on-brand);
+  font-size: 0.85rem;
+}
+
+.localized-ad:hover .localized-ad__cta {
+  background: var(--brand-pink-hover);
+}
+
+.floating-ad-slot .localized-ad {
+  --ad-art-size: 2.45rem;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  z-index: 9999;
+  width: 255px;
+  margin: 0;
+  padding: 0.65rem 0.75rem;
+  gap: 0.55rem 0.65rem;
+}
+
+.floating-ad-slot .localized-ad:has(.localized-ad__art) {
+  grid-template-columns: var(--ad-art-size) minmax(0, 1fr);
+}
+
+.floating-ad-slot :is(.localized-ad__details, .localized-ad__cta) {
+  grid-column: 1 / -1;
+}
+
+.floating-ad-slot .localized-ad__cta {
+  justify-self: start;
+}
+
+@media print {
+  .localized-ad {
+    display: none;
+  }
+}

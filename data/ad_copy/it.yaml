@@ -1,0 +1,14 @@
+sponsored: Pubblicità
+explore: Vedi i dettagli
+availability: Verifica se il servizio è disponibile nel tuo paese.
+digitalocean: Esegui le tue applicazioni su un server virtuale Linux.
+digitalocean_agents: Ospita agenti IA su un server sempre attivo.
+nextdns: Blocca i domini dannosi e i tracker con il filtraggio DNS.
+proton_drive: Archivia e condividi file con la crittografia end-to-end.
+proton_mail: Invia email con crittografia end-to-end agli altri utenti Proton.
+proton_pass: Conserva le password in una cassaforte crittografata.
+uptimerobot: Monitora i siti web e ricevi avvisi in caso di interruzione.
+monitoring_topics:
+  - monitoraggio dei siti web
+  - monitoraggio della disponibilità
+  - avvisi di interruzione

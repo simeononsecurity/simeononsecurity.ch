@@ -1,0 +1,14 @@
+sponsored: Publicitate
+explore: Vezi detaliile
+availability: Verifică dacă serviciul este disponibil în țara ta.
+digitalocean: Rulează aplicațiile pe un server Linux virtual.
+digitalocean_agents: Găzduiește agenți AI pe un server care funcționează continuu.
+nextdns: Blochează domeniile periculoase și instrumentele de urmărire prin filtrare DNS.
+proton_drive: Stochează și distribuie fișiere cu criptare de la un capăt la altul.
+proton_mail: Trimite e-mailuri criptate de la un capăt la altul altor utilizatori Proton.
+proton_pass: Păstrează parolele într-un seif criptat.
+uptimerobot: Monitorizează site-urile și primește alerte când devin indisponibile.
+monitoring_topics:
+  - monitorizarea site-urilor
+  - monitorizarea disponibilității
+  - alerte de indisponibilitate

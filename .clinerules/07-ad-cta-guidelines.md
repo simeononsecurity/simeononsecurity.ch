@@ -189,21 +189,21 @@ sponsored link attributes and the site's disclosure mechanism without placing
 commission subtext in the artwork. Omit a coupon badge when the link carries the
 referral. Use a logo only when the referral terms permit the specific asset.
 
-Keep referral copy and the destination in the brand's lazy, eager, and floating
+Keep the English artwork and destination in the brand's lazy, eager, and floating
 partials under `layouts/partials/ads/`. Store the final WebP creatives in
 `assets/img/ads/<brand>/` at 300×250, 468×60, 728×90, and 255×212. Serve the
 in-page sizes in a responsive `<picture>` and include the benefit, offer, and CTA
 in the image alt text. The 255×212 floating slot appears from 900px.
-The selectors in `layouts/partials/ads/random-*.html` share the keyword matcher.
+The English selectors in `layouts/partials/ads/random-*.html` share the keyword matcher.
 A named brand or service in the title takes priority over incidental body
 keywords. DigitalOcean prioritizes cloud and VPS topics in titles over body
-keywords. Broader body matches preserve existing product targeting. SoFi uses
-banking or financial-security title keywords. DigitalOcean agent hosting uses
+keywords. Broader body matches preserve existing product targeting. DigitalOcean agent hosting uses
 OpenClaw, Hermes Agent, and headless or persistent AI agent titles. Venice uses
 private AI chat and uncensored model topics. General English rotation includes
 DigitalOcean VPS, NextDNS, the Proton bundle, and Venice alongside existing ads.
 UptimeRobot uses the keyword matcher for service monitoring, downtime alerts,
-and public status page topics.
+and public status page topics. SoFi uses banking article titles. Audible and Prime use
+the English floating slot.
 
 Check Proton plan links by selecting each service on the live referral page and
 opening the resulting URL in a fresh session. The `pr.tn` shortener drops plan
@@ -217,3 +217,54 @@ Use the official product URL for preview until an approved tracking link is
 available. Leave the drafts out of rotation, keyword selectors, and preloads.
 Render the partials in an isolated review build and check that the normal site
 build publishes none of the draft creatives.
+
+## Campaign eligibility and translated placements
+
+Register every campaign in `data/ad_campaigns.yaml`. The key is the partial
+path below `layouts/partials/ads/`, without the placement suffix. Set status
+to `active`, `inactive`, `hold`, or `draft`. Production slots and direct
+shortcodes call `ads/render-campaign.html`. Call raw artwork partials only
+from an isolated draft preview.
+
+Give each active campaign an explicit `locales` list, including `en` if
+approved. Review product availability and follow the exact referral redirect
+in a representative market before adding a locale. A working landing page
+does not establish access to a service with known network blocks. Record the
+evidence and market in the eligibility review. Use `[en, es, fr]` for STS
+Collective and Signal & Steel, including their product and direct variants.
+Use `[en]` for the US SoFi, Audible, and Amazon Prime campaigns.
+
+Set `translated` to `rotation`, `context`, or `explicit` after reviewing
+the program terms, the destination, the offer, and any market limitation.
+The translated selector rotates general offers, chooses context campaigns
+from relevant titles, and leaves explicit campaigns for direct calls.
+Leave English-only campaigns out of translated selection. The site locale
+represents the language edition and its intended audience. Publishers still
+need storefront eligibility and shipping disclosures for visitors in other
+countries.
+
+Add benefit copy and any availability or shipping note to every applicable
+`data/ad_copy/<locale>.yaml` file. Translated placements use responsive text
+banners with the site's theme tokens, a localized advertisement label,
+product name, benefit, and CTA. Include copy only for campaigns enabled in
+that locale. Use existing approved artwork in English. Use `english_html`
+with a decorative CSS motif
+when the English artwork has outdated terms or rights have changed.
+Match the catalog URL to the English creative, including its tracking parameters.
+Leave offer amounts, discount claims, and currency out when the localized
+creative cannot establish the conditions. Put affiliate and referrer
+compensation disclosures in the existing page disclosure area. Keep them out
+of ad markup and artwork. Missing locale approval or required HTML copy and
+destination suppresses the candidate. A slot with no candidates renders nothing.
+
+Run `python3 tools/test_ad_localization.py --hugo <CI Hugo binary>`. The
+fixture renders each brand partial across the configured locales and verifies
+links, copy, context matching, direct-embed parity, and suppression of drafts
+and campaigns with missing locale approval, destination, or copy.
+Inspect a real page in each changed locale. Check the shared floating slot at
+1539 and 1540 px, and at heights of 479 and 480 px. The theme hides the outer
+slot until both thresholds are met. Review printable and narrow-screen output,
+and verify Arabic direction and keyboard focus.
+
+See the [December 2026 ad eligibility review](../docs/ad-localization-eligibility.md)
+for the initial campaign decisions and evidence.

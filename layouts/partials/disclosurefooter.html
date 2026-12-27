@@ -49,18 +49,32 @@
 }}
 
 {{ $isaffiliateURL := false }}
+{{ $content := .Page.Content }}
 
 {{ range $affiliateURL := $affiliateURLs }}
-  {{ if or (strings.Contains $.Page.Content $affiliateURL) (in . $.Page.Content) }}
-  {{ $isaffiliateURL = true }}
+  {{ if strings.Contains $content $affiliateURL }}
+    {{ $isaffiliateURL = true }}
+    {{ break }}
   {{ end }}
 {{ end }}
 
-{{ if $isaffiliateURL }}
+{{ $sofiDisclosure := "" }}
+{{ if and .IsPage (eq (lower .Site.Language.Lang) "en") }}
+  {{ $eagerAd := partialCached "ads/random-eager.html" .Page .Page.Page }}
+  {{ $floatingAd := partialCached "ads/random-eager-floating.html" .Page .Page.Page }}
+  {{ $lazyAd := partialCached "ads/random-lazy.html" . .Page .Page.Page .Site.Language.Lang }}
+  {{ $ads := printf "%s%s%s" $eagerAd $floatingAd $lazyAd }}
+  {{ if or (strings.Contains $ads `data-ad-campaign="sofi/sofi"`) (strings.Contains $content "https://www.sofi.com/invite/money?") (strings.Contains $content "https://www.sofi.com/join/referral/money/?") }}
+    {{ $sofiDisclosure = (index hugo.Data.ad_campaigns "sofi/sofi").page_disclosure }}
+  {{ end }}
+{{ end }}
+
+{{ if or $isaffiliateURL $sofiDisclosure }}
   <h2>Disclosure and Affiliate Statement:</h2>
   <div class="affiliate-disclosure" style="text-align: center; max-width: 800px; margin: 0 auto; word-wrap: break-word;">
     <p>
       <strong>{{ i18n "affiliatedisclosure"}}:</strong> {{ i18n "affiliatestatement"}} <a href="/affiliate" title="{{ i18n "affiliatedisclosure"}}">{{ i18n "affiliatedisclosurecta"}}</a>
     </p>
+    {{ with $sofiDisclosure }}<p>{{ . }}</p>{{ end }}
   </div>
 {{ end }}

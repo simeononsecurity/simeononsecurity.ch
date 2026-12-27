@@ -1,0 +1,21 @@
+sponsored: Publicidad
+explore: Ver detalles
+availability: Comprueba si el servicio está disponible en tu país.
+shipping: Comprueba si el envío a tu dirección está disponible al finalizar la compra.
+digitalocean: Ejecuta tus aplicaciones en un servidor virtual Linux.
+digitalocean_agents: Aloja agentes de IA en un servidor siempre activo.
+nextdns: Bloquea dominios maliciosos y rastreadores con filtros DNS.
+proton_drive: Guarda y comparte archivos con cifrado de extremo a extremo.
+proton_mail: Envía correos cifrados de extremo a extremo a otras personas que usan Proton.
+proton_pass: Guarda tus contraseñas en una bóveda cifrada.
+signalandsteel: Explora ropa y accesorios.
+eyespy: Consulta dispositivos para detectar rastreadores cercanos.
+flockyou: Consulta dispositivos de alerta para cámaras de lectura de matrículas.
+rayhunter: Consulta dispositivos de alerta para simuladores de estaciones base de telefonía móvil.
+stscollective: Explora herramientas de seguridad y privacidad.
+uptimerobot: Supervisa tus sitios web y recibe avisos si dejan de funcionar.
+monitoring_topics:
+  - monitorización de sitios web
+  - monitoreo de sitios web
+  - alertas de caída
+  - monitoreo de disponibilidad
