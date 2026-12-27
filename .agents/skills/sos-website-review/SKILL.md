@@ -9,6 +9,17 @@ Read [rule 32](../../../.clinerules/32-website-review.md) for role scope, verdic
 For a named article reviewer, select the dedicated skill in the
 [reviewer matrix](../sos-write-article/SKILL.md#reviewer-matrix).
 
+## Run a named article workflow
+
+When the user requests a named preset, model-backed article review, or
+review-and-revise loop, run the [article workflow](../../workflows/article-review.yaml)
+under [rule 34](../../../.clinerules/34-article-review-workflows.md).
+Start the runner with the committed policy and candidate, then process its
+actions through the host's approved review tools. Resume from its state path.
+Load each assigned skill and apply the evidence checks before accepting a verdict.
+
+## Coordinate other site reviews
+
 1. Capture the requested surface, revision or public observation time, routes or files, locale, expected behavior, and whether edits are in scope. Assign a reviewer only where the user or owning workflow calls for that perspective.
 2. Select the skills for the specific claims or behavior under review.
 
@@ -29,7 +40,7 @@ For a named article reviewer, select the dedicated skill in the
 | Build triggers, dependency changes, or failed rollouts | [Site CI maintenance](../sos-site-ci-maintenance/SKILL.md), [dependency upgrades](../sos-dependency-upgrades/SKILL.md), or [site incident recovery](../sos-site-incident-recovery/SKILL.md) |
 | Agent entry points, provider requests, rights, or security contact routes | [Agent discovery](../sos-agent-discovery/SKILL.md), [WebMCP](../sos-webmcp/SKILL.md), [third-party integrations](../sos-third-party-integrations/SKILL.md), [rights and attribution](../sos-content-rights-and-attribution/SKILL.md), or [disclosure maintenance](../sos-disclosure-maintenance/SKILL.md) |
 
-3. Give each independent reviewer one role and the evidence permitted for that role. Use the approved AgentRelay workflow and preserve any requested model pin. Include the revision, routes or files, applicable skill and rule, expected checks, and read-only or edit scope.
+3. Give each independent reviewer one role and the evidence permitted for that role. Use the host's approved review workflow and preserve any requested model pin. Include the revision, routes or files, applicable skill and rule, expected checks, and read-only or edit scope.
 4. Verify findings against the assigned snapshot. Reconcile overlapping reports by evidence and re-review affected roles after edits. Return coverage, verdicts, findings, and unverified checks under rule 32.
 
 When a review relies on delegated work, assign the instruction compliance

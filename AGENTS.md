@@ -118,7 +118,7 @@ links.
 | [sos-hugo-validation](.agents/skills/sos-hugo-validation/SKILL.md) | Validate or troubleshoot SimeonOnSecurity Hugo rendering, shortcodes, metadata, feeds, sitemaps, and asset URLs. Select targeted or production-config builds according to the changed surface. |
 | [sos-inline-concepts](.agents/skills/sos-inline-concepts/SKILL.md) | Create a text-free conceptual inline illustration for a SimeonOnSecurity article section when the reader needs a visual anchor for an idea, such as trust boundaries or data retention. |
 | [sos-inline-evidence](.agents/skills/sos-inline-evidence/SKILL.md) | Prepare an inline image tied to a specific SimeonOnSecurity claim or step, such as a real screenshot, hardware photo or annotated source diagram whose details must match the evidence. |
-| [sos-instruction-compliance-review](.agents/skills/sos-instruction-compliance-review/SKILL.md) | Audit whether delegated SimeonOnSecurity agents followed explicit instructions, applicable rules, and assigned skills. Use for evidence-based checks and stronger AgentRelay remediation after a confirmed miss. |
+| [sos-instruction-compliance-review](.agents/skills/sos-instruction-compliance-review/SKILL.md) | Audit whether delegated SimeonOnSecurity agents followed explicit instructions, applicable rules, and assigned skills. Use for evidence-based checks and remediation with a stronger model after a confirmed miss. |
 | [sos-link-previews](.agents/skills/sos-link-previews/SKILL.md) | Prepare or verify the Open Graph and X link-preview image for a SimeonOnSecurity article. Use when a shared website link shows the wrong image, poor framing or missing image description. |
 | [sos-media-evidence-review](.agents/skills/sos-media-evidence-review/SKILL.md) | Check whether SimeonOnSecurity figures, screenshots, charts, and covers faithfully support their accompanying claims. Use for evidence provenance, crops, labels, units, captions, and misleading visual details. |
 | [sos-mid-level-reader](.agents/skills/sos-mid-level-reader/SKILL.md) | Review SimeonOnSecurity content from a mid-level practitioner's perspective. Use for the campaign mid-level reader role and checks of practical applicability, validation, and common failure paths. |
@@ -188,5 +188,6 @@ links.
 | [31-public-contact-and-contributions.md](.clinerules/31-public-contact-and-contributions.md) | Public Contact and Contribution Workflows |
 | [32-website-review.md](.clinerules/32-website-review.md) | Website Review Roles and Evidence |
 | [33-subagent-instruction-compliance.md](.clinerules/33-subagent-instruction-compliance.md) | Subagent Instruction Compliance |
+| [34-article-review-workflows.md](.clinerules/34-article-review-workflows.md) | Article Review Workflow Execution |
 
 <!-- END GENERATED AGENT INDEX -->

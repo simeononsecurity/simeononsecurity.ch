@@ -81,7 +81,7 @@ social media posts) as primary references.
 
 ## How to Use the Web Research Tool
 
-For a public destination, use the workspace's Aperture Exa fetch or Jina reader. Use a browser when the reader cannot show the target section. A cached extract does not establish a current HTTP response.
+For a public destination, use an approved public-source reader, such as Exa fetch or Jina Reader. Use a browser when the reader cannot show the target section. A cached extract does not establish a current HTTP response.
 
 Read the returned text for:
 - HTTP status signals (look for "404", "not found", "error" in the body or title).
@@ -91,7 +91,7 @@ Read the returned text for:
 If the page content is ambiguous, use `cIv3Kr0mcp0search_google` to find the
 canonical URL for the resource before visiting it.
 
-For example, search Aperture Exa for `NIST SP 800-53 Rev 5 official PDF site:nist.gov`, open the candidate, and verify its title and revision.
+For example, search an approved public index for `NIST SP 800-53 Rev 5 official PDF site:nist.gov`, open the candidate, and verify its title and revision.
 
 ## Local AI Benchmark Sources
 

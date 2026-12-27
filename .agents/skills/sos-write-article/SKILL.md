@@ -132,7 +132,7 @@ Use this section only when the user requests an article batch or Ahrefs-led sele
 Use [website review](../sos-website-review/SKILL.md) and [rule 32](../../../.clinerules/32-website-review.md)
 when assigning independent reviews. For a campaign, substantial article,
 explicit review request, or goal loop, dispatch the roles required by the
-assignment and the matrix through the approved AgentRelay workflow.
+assignment and the matrix through the host's approved review workflow.
 
 Assign one focused job per independent reviewer role. Give each reviewer the
 same article snapshot, permitted evidence, applicable rules, precise role,
@@ -161,7 +161,7 @@ explicit editing assignment.
 
 | Reviewer | Skill | Assignment |
 |---|---|---|
-| Instruction compliance reviewer | [sos-instruction-compliance-review](../sos-instruction-compliance-review/SKILL.md) | Check each applicable rule, assigned skill, and explicit instruction against job evidence. Dispatch a more capable AgentRelay worker to correct or regenerate confirmed failures and verify the replacement. |
+| Instruction compliance reviewer | [sos-instruction-compliance-review](../sos-instruction-compliance-review/SKILL.md) | Check each applicable rule, assigned skill, and explicit instruction against job evidence. Dispatch a worker on a more capable model to correct or regenerate confirmed failures and verify the replacement. |
 
 ### Reviewers for most substantial articles
 

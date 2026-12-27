@@ -1,6 +1,6 @@
 ---
 name: sos-instruction-compliance-review
-description: "Audit whether delegated SimeonOnSecurity agents followed explicit instructions, applicable rules, and assigned skills. Use for evidence-based checks and stronger AgentRelay remediation after a confirmed miss."
+description: "Audit whether delegated SimeonOnSecurity agents followed explicit instructions, applicable rules, and assigned skills. Use for evidence-based checks and remediation with a stronger model after a confirmed miss."
 ---
 
 # Review subagent instruction compliance
@@ -21,7 +21,7 @@ with specialist reviews.
 3. Use `FOLLOWED`, `MISSED`, `UNVERIFIED`, or `NOT APPLICABLE` for each
    requirement. For example, a complete trace without a required render
    check shows a miss. An unavailable trace leaves the check unverified.
-4. For a confirmed miss, dispatch a fresh, more capable AgentRelay worker
+4. For a confirmed miss, dispatch a fresh worker on a more capable model
    under rule 33. Describe what to correct, repeat, or regenerate and the
    evidence the replacement must return. If the role lacks dispatch access,
    send the ready-to-submit brief to the coordinator and track the job ID

@@ -26,7 +26,7 @@ Before changing the HTTP settings file, [preserve your recovery options](/articl
 1. Review the links requested or touched by the edit. For a full article audit, include reference-style definitions, figure targets and credits, front matter, and rendered shortcode links. Read the surrounding sentence. Examples inside code blocks and HTML comments are source text.
 2. For a public external URL, open the exact destination. Follow redirects and check the final URL, title or H1, platform, version, and passage supporting the claim. A successful response from a generic homepage, soft 404, or unrelated section fails this check. For a PDF, open the file and verify its title and cited page or section. For a fragment, check the target element or section in the document.
 3. For an internal link, find the target bundle and read its front matter, including `url`, `slug` and aliases where present. Prefer the current permalink. Check the rendered destination and its actual `id` for fragments, including translated headings. Map root-relative downloads to the file under `static/`, or inspect the bundle resource when the download belongs to a page. Open the file to confirm its type and contents.
-4. If a reader encounters a redirect, challenge, sign-in wall or rate limit, distinguish the observed response from the destination's existence. Retry a public source with an available browser or Aperture reader. Replace a confirmed bad link with a verified equivalent when edits are requested. For a read-only audit, report the finding. Keep unresolved links visible in the handoff and keep verification logs outside the article.
+4. If a reader encounters a redirect, challenge, sign-in wall or rate limit, distinguish the observed response from the destination's existence. Retry a public source with an available browser or public-source reader. Replace a confirmed bad link with a verified equivalent when edits are requested. For a read-only audit, report the finding. Keep unresolved links visible in the handoff and keep verification logs outside the article.
 
 ## Audit a batch for link rot
 
@@ -51,7 +51,7 @@ printf '%s\n' '["https://www.home-assistant.io/common-tasks/general/backups/"]' 
 .venv/bin/python "$work/check-links.py"
 ```
 
-Inspect every result's `status`, `final_url`, `title` or `error`. The process can exit successfully with failed rows. Read the destination body and verify fragments separately. For public URLs, use Aperture's Exa fetch or Jina reader for content, and Exa search to find a replacement. A cached extract supports a content check only.
+Inspect every result's `status`, `final_url`, `title` or `error`. The process can exit successfully with failed rows. Read the destination body and verify fragments separately. For public URLs, use an available public-source reader for content and search for a replacement. A cached extract supports a content check only.
 
 ## Codex fallback prompt
 

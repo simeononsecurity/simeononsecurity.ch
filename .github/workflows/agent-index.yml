@@ -5,14 +5,18 @@ on:
     paths:
       - AGENTS.md
       - '.agents/skills/**'
+      - '.agents/workflows/**'
       - '.clinerules/**'
+      - 'tools/*article_review*.py'
       - tools/update_agent_index.py
       - .github/workflows/agent-index.yml
   pull_request:
     paths:
       - AGENTS.md
       - '.agents/skills/**'
+      - '.agents/workflows/**'
       - '.clinerules/**'
+      - 'tools/*article_review*.py'
       - tools/update_agent_index.py
       - .github/workflows/agent-index.yml
   workflow_dispatch:
@@ -29,8 +33,10 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           persist-credentials: false
-      - name: Check generated index
+      - name: Check index and article review workflows
         run: |
           python3 -m venv "$RUNNER_TEMP/agent-index-venv"
           "$RUNNER_TEMP/agent-index-venv/bin/python" -m pip install PyYAML==6.0.3
           "$RUNNER_TEMP/agent-index-venv/bin/python" tools/update_agent_index.py --check
+          "$RUNNER_TEMP/agent-index-venv/bin/python" tools/article_review.py validate
+          "$RUNNER_TEMP/agent-index-venv/bin/python" tools/test_article_review.py

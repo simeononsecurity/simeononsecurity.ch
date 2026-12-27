@@ -28,7 +28,7 @@ production and reviewer jobs in scope.
 ## Dispatch a stronger replacement
 
 - For a confirmed miss, withhold approval and start a fresh subagent job
-  through AgentRelay via Aperture. Select a model with stronger demonstrated
+  through the host's approved review backend. Select a model with stronger demonstrated
   capability for the failed work than the original job's actual model. Use
   the live grants, route advice, and task evidence under the [delegation
   workflow](../AGENTS.md). Keep model pins scoped to their assigned roles.
