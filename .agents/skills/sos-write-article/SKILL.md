@@ -97,6 +97,17 @@ audit or update to a selected published article.
 
 ## Editorial review
 
+- Plan the opening as one connected scenario. Write the actual reader question,
+  answer immediately, and name the artifact or decision the reader will gain.
+  For a practical guide, follow a worked example from realistic inputs through
+  setup or choice, verification, and recovery. Include the completed output.
+- Identify common dependencies, ownership boundaries, variants, and failures
+  before calling a practical topic complete. Use a documented example or an
+  explicitly fictional scenario of comparable scale to the reader's setting.
+- Map diagrams to the specific steps or decisions they clarify. Compare the
+  rendered body at desktop and phone widths before assigning the readability
+  and practitioner passes. Send the exact page and viewport evidence under
+  [website review](../sos-website-review/SKILL.md).
 - Check the reader task, material claims, source dates, and unresolved assumptions
   against the final revision. Verify changed instructions and state which steps
   were exercised. Follow the article and link rules for factual or structural edits.

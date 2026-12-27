@@ -30,6 +30,12 @@ Break it up.
 headings that have no visual element before the next `##`. If the prose between
 two headings is more than 400 words with no visual element, add a `{{< figure >}}`.
 
+The word limit is a backstop. Scan the rendered body at desktop and phone widths.
+Check adjacent paragraphs, long lists, and tables with wrapped cells. Break up a
+dense stretch with a task heading, shorter paragraphs, a useful list, or a figure
+at the point where a reader needs the visual. A heading or table in the source
+alone does not establish a readable break in the rendered page.
+
 ---
 
 ## When to Add an Inline Image
@@ -51,13 +57,31 @@ Do not add a figure just to fill space. The image must illustrate the section it
 follows. A caption-less stock photo that vaguely relates to the topic is worse than
 no image.
 
+For a practical guide, map figures to the worked example before drafting. Draw
+the equipment path, decision branches, before-and-after states, or work sequence
+where seeing the relationship helps the reader act. Use the same names, values,
+and directions in the prose and figure. Label hypothetical examples in captions
+and explain the key relationship in nearby text. Use
+[sos-graphs](../.agents/skills/sos-graphs/SKILL.md) for a labeled diagram.
+
+For a complex deployment, plan distinct diagrams for the overall topology and
+the paths readers must trace during implementation or recovery. A branch guide
+with a campus connection might need separate WAN, closet cabling, admission, and
+failover figures. Build each from the worked example. Keep the pilot diagram
+beside the pilot instructions.
+
+When the article width limits diagram detail, include an
+[`open` link](09-hugo-shortcodes-and-partials.md#figure--images-with-schema-and-smart-link-handling)
+to the full-size source in a new tab. Verify the link, the opened image, and
+the adjacent prose or table that explains the key relationship.
+
 ---
 
 ## Where to Place the Figure
 
-**After the section prose, before the next `##` heading.** Never in the middle of
-an explanation — the code-first principle applies to images too. Write the text,
-then place the figure as a visual summary or anchor.
+Place the figure after the paragraph or steps it illustrates. Use a section
+break or a natural pause within a longer section. Keep the figure and the
+instructions it explains close enough to compare on a phone.
 
 Preferred placement patterns:
 
@@ -73,8 +97,8 @@ ______
 ## Next Section
 ```
 
-For very long sections (700+ words), place the figure at roughly the midpoint
-rather than the end, so the reader gets a visual break before reaching the bottom.
+For long sections, place the visual before the next dense stretch and split the
+section around distinct tasks where useful.
 
 ---
 
@@ -179,17 +203,15 @@ Update the alt text to match the replacement and inspect it again.
 Use this checklist when auditing any article:
 
 1. Open the article.
-2. Scan each `##` section. Count the words between the heading and the next heading
-   (or end of file).
-3. Note every section with 400+ words and no `{{< figure >}}`, `{{< youtube >}}`,
-   table, or fenced code block.
-4. For each identified wall:
-   - Decide what concept in that section would benefit from a visual.
-   - Write a descriptive filename slug.
-   - Insert `{{< figure src="slug.webp" alt="..." >}}` at the end of the wall or
-     at the natural midpoint.
-5. Run the generator to create the missing files.
-6. Commit article changes and generated images together in one commit.
+2. Scan the rendered body on desktop and a phone-sized viewport. Record the
+   section and location of each visually dense stretch. Use the word count to
+   find candidates, then inspect the actual layout.
+3. Split text at changes in reader task and walk through each procedure. Identify
+   places where a diagram would make the next decision or action clearer.
+4. Draw or source each relevant figure, give the file a descriptive name, and
+   insert the figure shortcode near the step or example. Check captions,
+   alternatives, labels, and reading order at article width.
+5. Commit article changes and their images together.
 
 ---
 
@@ -231,10 +253,11 @@ batch if all images were generated in a single pipeline run.
 
 ## When NOT to Add an Image
 
-- The section already has a table that serves as a visual anchor.
+- A table or figure already explains the same relationship at article width.
 - The section is a code-heavy tutorial with multiple fenced blocks — code blocks
   count as visual breaks.
-- The section is fewer than 300 words.
+- The section reads clearly on a phone and presents no relationship or step
+  that a diagram would clarify.
 - The concept is purely textual (a policy argument, a list of references) with no
   structural component a diagram would illuminate.
 - The article already has a `{{< youtube >}}` embed covering the same concept.
@@ -249,6 +272,8 @@ single `##` section unless each image illustrates a genuinely different sub-conc
 Before publishing any article audit pass:
 
 - [ ] Every `##` section checked for 400-word deserts
+- [ ] Rendered body scanned at desktop and phone widths, including short dense sections
+- [ ] Each diagram illustrates a specific relationship, step, or decision in the nearby example
 - [ ] Each new `{{< figure >}}` has descriptive `alt` text (10–25 words)
 - [ ] Image filenames are lowercase-hyphenated slugs, under 60 characters
 - [ ] Generator run, output verified visually

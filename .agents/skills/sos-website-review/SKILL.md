@@ -38,6 +38,13 @@ and exact output. Follow [rule 33](../../../.clinerules/33-subagent-instruction-
 to dispatch and verify a stronger replacement for confirmed misses. Submit
 the replacement as coordinator when the reviewer lacks dispatch access.
 
+For substantial practical guides, assign separate readability and practitioner
+passes. Assign media evidence review for worked diagrams. Include the full
+opening, content at desktop and phone widths, and the worked example or figure
+evidence for the role. Check the reports for the actual question, answer,
+reader payoff, rendered density observations, and a walkthrough of specific
+inputs and outcomes before closing the article review.
+
 ## Reviewer brief
 
 ```text
@@ -46,6 +53,8 @@ Scope: [revision or observed URL, routes or files, locale].
 Allowed evidence: [source excerpts, artifacts, and permitted checks].
 Mode: [read-only or explicitly assigned edits].
 Acceptance: [specific checks for this role].
+Practical guide evidence: [opening quotes, rendered widths and sections,
+  worked example inputs and outcomes, or figure comparison, as applicable].
 Return: verdict, inspected scope, and findings with severity, impact, location,
 evidence, smallest correction, and any unverified checks.
 ```

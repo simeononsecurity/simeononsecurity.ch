@@ -353,14 +353,21 @@ Apply this checklist to every new or revised article alongside the formatting ru
 
 1. Choose one main reader question before writing. Name the intended reader, their goal, and the useful outcome. Check nearby site coverage so the page has a distinct purpose.
 2. Write a specific `title` that states the subject and matches the answer. On this site, front matter `title` supplies the visible H1 and HTML page title. Check both in rendered output when rendering is in scope.
-3. Open with a brief introduction that names the topic, tells the reader why the page helps, and answers the main question near the start. Do not hold the answer until the conclusion.
+3. Open with a specific reader scenario and ask the central question in plain language. Answer the question in the next sentence or short paragraph. Before setup details, name the concrete result the reader gets from the rest of the article. The question, answer, and result should follow from the same scenario.
 4. Organize H2 and H3 headings around the reader's task. Give each section a clear purpose. Use ordered steps for procedures and concrete examples for complex ideas.
-5. Cover the question fully enough for the reader to act. Add steps, evidence, examples, or context where they resolve a reader need. Cut filler. Do not write to a fixed total word count.
+5. Cover the question fully enough for the reader to act. For a practical guide, follow a realistic example from starting conditions through a decision, action, and verification. Include the inputs or settings the reader must supply, a completed artifact or example result, and a response to a credible failure. Add sections when a meaningful decision or check is missing. Cut filler and avoid a fixed word target.
 6. Choose a primary search phrase that describes the question. Use it naturally in the title, introduction, and a relevant heading where it fits. Add related terms only when useful. Never repeat a phrase solely for ranking.
 7. Check factual claims, dates, figures, and advice against reliable sources. Cite sources near the claims they support. Separate observed evidence, external findings, estimates, and recommendations. Add original value through firsthand experience, supported analysis, or concrete examples. Never imply firsthand testing without it.
 8. Link relevant site articles with descriptive anchor text. Link reliable external sources where they support a claim. Verify destinations under rule 06.
 9. End with a conclusion that recaps the key takeaways in fresh words and gives the reader a useful next step.
 10. Write a unique, concise `description` that describes the finished article. Review the title, H1, and description for promises the page does not fulfill. Before publishing, reread the full page for accuracy, readability, stale details, broken links, and overlap with existing articles.
+
+Match the example's scale to the reader's operating environment. Include
+relevant dependencies, alternate ownership, common variations, migration, and
+recovery before treating the topic as complete. A simplified pilot belongs
+inside a realistic example when the reader still needs to plan the wider rollout.
+Separate documented real deployments from fictional scenarios and label both
+clearly. Split additional material by the decisions the reader makes.
 
 For articles, select only sections that serve the reader's question. The tutorial sequence below applies to tutorials and guides. Do not add prerequisites, estimated time, or troubleshooting to an article when those sections add no value.
 
@@ -388,6 +395,7 @@ needs more structure.
 - Answer "why should I care?" immediately. Do not make the reader hunt for the conclusion.
 - Introduce concepts only when the reader needs them. Do not explain everything at once.
 - Put caveats and limitations immediately after recommendations. Do not hide them at the end.
+- Read the opening alone. A reviewer should be able to quote the reader's question, the direct answer, and the promised result in order. Connect consecutive sentences through the same task before introducing prerequisites or returning to background.
 
 **Bad:** "Before discussing snapshots, let's first look at storage architecture..."
 
@@ -421,6 +429,9 @@ Before publishing any article or course page:
 - [ ] Could someone understand the article by reading only headings, bullets, and callouts?
 - [ ] Does each `##` section cover one topic only?
 - [ ] Does every code block have a language specifier?
+- [ ] Does the opening ask and answer a concrete question and give a specific reason to continue?
+- [ ] Does the worked example show what to enter or decide, what success looks like, and what to do if a check fails?
+- [ ] Do the rendered desktop and phone layouts offer frequent visual breaks and diagrams where the reader needs to trace a relationship or decision? Apply [rule 11](11-inline-image-strategy.md).
 
 ---
 

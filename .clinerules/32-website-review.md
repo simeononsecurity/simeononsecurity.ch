@@ -58,3 +58,35 @@ lists the dedicated skill for each campaign or article reviewer.
 - Give each finding a severity, impact, location, supporting evidence, and smallest
   correction. Redact sensitive values. Recheck affected roles when a revision
   changes their evidence. Keep publishing and deployment authorization separate.
+
+## Practical article review notes
+
+- Assign a readability reviewer and a practitioner reviewer for substantial
+  practical guides. Assign media evidence review for diagrams used to explain
+  an example. Metadata, source accuracy, and output checks cover distinct roles.
+- In the readability notes, quote the opening question, its answer, and the
+  specific reader payoff. Record how they connect and where the opening loses
+  the reader. Inspect the rendered reading rhythm at desktop and phone widths.
+  Identify the sections and viewport widths inspected. Apply [rule 03](03-content-writing-style.md)
+  and [rule 11](11-inline-image-strategy.md).
+- In the practitioner notes, identify the worked example and walk through a
+  specific input, decision, action, expected result, and failure response.
+  Record the reader artifact or outcome produced. A list of mentioned controls
+  is insufficient evidence of an actionable guide.
+- Check operating scope and completeness. Name the real deployment conditions
+  the example represents and any consequential ownership, dependency, scale,
+  failure, or recovery case it leaves out. Check that the guide connects a
+  small pilot to the larger design when both are part of the reader's task.
+  For a branch example in a larger enterprise, trace shared services, local
+  infrastructure, and a failed dependency across the routing and access
+  boundaries. Check the diagrams against those same paths.
+- In the figure notes, name the section, the action or relationship each
+  diagram clarifies, and how its labels, paths, and branches match the example.
+  Inspect label legibility at rendered article width. Flag missing visuals
+  where a reader needs to trace a complex path or decision.
+  When a figure offers a full-size link, open the original in a new tab and
+  verify the nearby text conveys the key relationship at article width.
+- Withhold approval if a material check fails. Use `UNVERIFIED` if the assigned
+  evidence is missing. A passed word count, decoded asset, or valid HTML alone
+  does not verify reader experience. The coordinator records these checks and
+  requests re-review against the exact revised snapshot.

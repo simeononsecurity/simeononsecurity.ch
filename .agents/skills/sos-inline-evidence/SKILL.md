@@ -13,6 +13,13 @@ Read [SimeonOnSecurity visual design](../sos-visual-design/SKILL.md), [figure me
 4. Place the clean derivative beside the article's Markdown. Use a bare filename in the figure shortcode and describe the visible evidence in `alt`. Add the source version or conditions in `caption` when needed. For third-party material, confirm reuse terms and follow rule 04 for `attr`, `attrlink` and `credit`.
 5. Compare the rendered figure with the source at full size and narrow article width. For a newly produced graph, chart, table image or data-point graphic, check the small visible `© SimeonOnSecurity` in the figure margin at article width. Preserve source credits and keep the mark outside captured evidence. Confirm small labels remain legible and the callout points at the right feature. Run `.venv/bin/python tools/check_content_media.py content/articles/SLUG/index.en.md` from the checkout. The default check accepts source-image dimensions. Inspect remote and vector assets separately.
 
+For a diagram of a worked example, derive the nodes, values, and paths from the
+article's example. Label the figure as illustrative in the caption, place the
+text equivalent nearby, and compare the final labels with both the source and
+the rendered phone-width page. Use [graphs](../sos-graphs/SKILL.md) for the draw.
+If the article slot limits diagram detail, follow rule 11 for a visible
+full-size link. Test the link and verify the source opens in a new tab.
+
 ## Use source-preserving scripts or execute the fallback
 
 The website's `tools/check_content_media.py` checks the linked finished image. For a supplied screenshot or photo, prepare the figure from a local copy. When the requested evidence is an approved Article Video Studio scene, use the companion checkout's `studio/scene_preview.py` to reproduce its frame. From the `sos-article-video-studio` checkout, supply the exported scene object as JSON with local source paths, an empty scratch output directory and the actual scene dimensions.

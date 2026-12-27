@@ -148,6 +148,7 @@
 {{ end }}
 {{ $imgloading := cond (eq (.Get "loading") "eager") "eager" "lazy" }}
 {{ $credit := .Get "credit" }}
+{{ $openLabel := .Get "open" }}
 {{ $image := dict
   "@context" "https://schema.org"
   "@type" "ImageObject"
@@ -193,7 +194,7 @@
              itemprop="contentUrl"
         /> <!-- Closing img tag -->
         {{- if .Get "link" }}</a>{{ end -}}
-        {{- if or (or (.Get "title") (.Get "caption")) (.Get "attr") -}}
+        {{- if or (.Get "title") (.Get "caption") (.Get "attr") $openLabel -}}
             <figcaption align="center" style="text-align: center; margin: 0 auto;" itemprop="caption description">
                 {{ with (.Get "title") -}}
                     <h4 itemprop="name">{{ . }}</h4>
@@ -207,6 +208,9 @@
                     {{- .Get "attr" | markdownify -}}
                     {{- if .Get "attrlink" }}</a>{{ end }}</p>
                 {{- end }}
+                {{- with $openLabel -}}
+                    <p><a href="{{ $src }}" target="_blank" rel="noopener"{{ with $.Get "alt" }} aria-label="{{ $openLabel }}: {{ . }}"{{ end }}>{{ . }}</a></p>
+                {{- end -}}
             </figcaption>
         {{- end }}
     </figure>    
