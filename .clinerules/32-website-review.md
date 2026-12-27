@@ -41,6 +41,9 @@ lists the dedicated skill for each campaign or article reviewer.
   for content and interaction accessibility, and
   [sos-translation-quality-review](../.agents/skills/sos-translation-quality-review/SKILL.md)
   for locale fluency and technical fidelity.
+- Assign [sos-instruction-compliance-review](../.agents/skills/sos-instruction-compliance-review/SKILL.md)
+  when the review relies on delegated work. Follow [rule 33](33-subagent-instruction-compliance.md)
+  for evidence against each assigned instruction and stronger subagent remediation.
 
 ## Record review evidence
 

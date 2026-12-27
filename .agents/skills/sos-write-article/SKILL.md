@@ -146,6 +146,12 @@ explicit editing assignment.
 | Mid-level reader | [sos-mid-level-reader](../sos-mid-level-reader/SKILL.md) | Practical utility, validation, and common failure paths |
 | Expert reader | [sos-expert-reader](../sos-expert-reader/SKILL.md) | Depth, assumptions, limits, and tradeoffs |
 
+### Reviewer for delegated work
+
+| Reviewer | Skill | Assignment |
+|---|---|---|
+| Instruction compliance reviewer | [sos-instruction-compliance-review](../sos-instruction-compliance-review/SKILL.md) | Check each applicable rule, assigned skill, and explicit instruction against job evidence. Dispatch a more capable AgentRelay worker to correct or regenerate confirmed failures and verify the replacement. |
+
 ### Reviewers for most substantial articles
 
 | Reviewer | Skill | Assignment |

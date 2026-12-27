@@ -14,6 +14,7 @@ For a named article reviewer, select the dedicated skill in the
 
 | Review concern | Role or skill |
 |---|---|
+| Delegated work followed explicit instructions, skills, and rules | [Instruction compliance](../sos-instruction-compliance-review/SKILL.md) |
 | Material claims, source trail, or stale guidance | [Fact checker](../sos-fact-checker/SKILL.md), [source provenance](../sos-source-provenance-review/SKILL.md), or [freshness](../sos-freshness-review/SKILL.md) |
 | Reader perspective or prose structure | [Beginner](../sos-beginner-reader/SKILL.md), [mid-level](../sos-mid-level-reader/SKILL.md), [expert](../sos-expert-reader/SKILL.md), or [article readability](../sos-article-readability/SKILL.md) |
 | Procedure, benchmark, visual evidence, or sensitive publication details | [Reproducibility](../sos-reproducibility-review/SKILL.md), [media evidence](../sos-media-evidence-review/SKILL.md), or [OPSEC](../sos-opsec-review/SKILL.md) |
@@ -30,6 +31,12 @@ For a named article reviewer, select the dedicated skill in the
 
 3. Give each independent reviewer one role and the evidence permitted for that role. Use the approved AgentRelay workflow and preserve any requested model pin. Include the revision, routes or files, applicable skill and rule, expected checks, and read-only or edit scope.
 4. Verify findings against the assigned snapshot. Reconcile overlapping reports by evidence and re-review affected roles after edits. Return coverage, verdicts, findings, and unverified checks under rule 32.
+
+When a review relies on delegated work, assign the instruction compliance
+reviewer the original job brief, applicable rules and skills, job evidence,
+and exact output. Follow [rule 33](../../../.clinerules/33-subagent-instruction-compliance.md)
+to dispatch and verify a stronger replacement for confirmed misses. Submit
+the replacement as coordinator when the reviewer lacks dispatch access.
 
 ## Reviewer brief
 
