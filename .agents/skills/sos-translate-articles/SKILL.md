@@ -5,6 +5,8 @@ description: "Translate or audit SimeonOnSecurity Hugo article bundles. Use to a
 
 # Translate or audit an article bundle
 
+Apply [rule 04](../../../.clinerules/04-article-front-matter-and-media.md#front-matter) to localized taxonomy values. Use `C Sharp` in `tags` and `genre`, and run the [Hugo filename check](../sos-hugo-validation/SKILL.md#choose-the-check) after fixing a taxonomy path.
+
 Read [rule 18](../../../.clinerules/18-article-translations.md) for coverage, translation, validation, and review requirements.
 
 Use [article links](../sos-article-links/SKILL.md) when verifying localized destinations and fragments. Use [site localization](../sos-site-localization/SKILL.md) for shared interface strings.

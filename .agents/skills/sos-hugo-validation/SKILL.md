@@ -9,6 +9,7 @@ Read `.clinerules/08-clinerules-maintenance.md` for build scope, rule 09 for tem
 
 ## Choose the check
 
+- Taxonomy path or Netlify filename fixes: rebuild with the CI locale config and run `bash tools/check_netlify_paths.sh <publish-directory>`. Verify the replacement term page and its article links. Check `tags` and `genre` under [rule 04](../../../.clinerules/04-article-front-matter-and-media.md#front-matter) when tracing an unsafe path.
 - Ordinary Markdown or documentation: source checks and a targeted render when useful. Do not launch a full multilingual build by default.
 - Shared templates, CSS/JS, configuration, output formats, or resource processing: follow the canonical build requirements and inspect representative rendered pages.
 - XML: use the real CI language config and workflow flags. Follow [XML feed maintenance](../sos-xml-feed-maintenance/SKILL.md) for diagnostics and semantic checks.

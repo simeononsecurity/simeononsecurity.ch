@@ -23,6 +23,10 @@ for an independent review of a specific English and locale snapshot.
 
 ## Derive Coverage From Configuration
 
+- Apply [rule 04](04-article-front-matter-and-media.md#front-matter) when
+  localizing `tags` and `genre`. Use `C Sharp` in both fields so Hugo emits
+  paths Netlify accepts. Check the generated paths with the affected locale's
+  CI configuration after changing taxonomy values.
 - Read language keys from `[languages.<code>]` in
   `config/_default/config.toml`. Do not use existing filenames as the supported
   language list.

@@ -15,6 +15,8 @@ repo, so confirm the folder carries the `content/` tree before treating it as th
 `AGENTS.md`, `CLAUDE.md`, `CODEX.md`, and `GEMINI.md` are bootstrap pointers to
 `.clinerules/` and `.agents/skills/`; keep them pointers, not copies.
 
+When writing `tags` or `genre`, follow [rule 04](../../../.clinerules/04-article-front-matter-and-media.md#front-matter) for deploy-safe taxonomy values. Spell the language `C Sharp` in those fields.
+
 ## Topic ideation (article ideas, master-topic and series requests)
 
 When the user asks for article ideas and descriptions rather than a finished page:

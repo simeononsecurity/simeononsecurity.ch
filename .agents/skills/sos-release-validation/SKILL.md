@@ -5,6 +5,8 @@ description: "Verify SimeonOnSecurity website releases and public URL changes. T
 
 # Verify a website release
 
+For a Netlify filename failure, scan the affected build with the [Hugo filename check](../sos-hugo-validation/SKILL.md#choose-the-check). Verify the rebuilt term page and its article links before assessing the hosting deploy.
+
 Read [rule 28](../../../.clinerules/28-website-release-verification.md) for deployment and route evidence. Use [Hugo validation](../sos-hugo-validation/SKILL.md) to choose the local render and inspect its output.
 
 Use [public file delivery](../sos-public-file-delivery/SKILL.md) when a rollout involves downloadable artifact bytes, response headers, or filename changes.

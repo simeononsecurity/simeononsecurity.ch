@@ -47,6 +47,14 @@ Front matter is always **YAML**, delimited by `---` ... `---`. Never use TOML (`
   third-party covers. The project `postcover.html` override emits this credit and
   omits the default site creator, copyright, and licensing claims for credited images.
 
+Hugo generates publish paths from taxonomy values, including `tags` and `genre`.
+Use `C Sharp` in those fields in every locale. Hugo preserves `#` in the output
+path and Netlify rejects the deploy. Use `C#` where appropriate in titles and
+article text. After correcting an invalid taxonomy path, rebuild with the CI
+locale config and run `bash tools/check_netlify_paths.sh <publish-directory>`.
+The check reads literal output paths for `#`, `?`, and `%`. Rendered links
+still use URL escapes for ordinary non-ASCII paths.
+
 Do **not** add `author` or `authors` keys. Authorship is handled by the single author profile at
 `content/authors/simeononsecurity/`, so article front matter carries no author field.
 

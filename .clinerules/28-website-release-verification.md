@@ -17,6 +17,11 @@ Use the [release validation skill](../.agents/skills/sos-release-validation/SKIL
 
 ## Diagnose release incidents
 
+- For a Netlify invalid filename error, inspect the generated artifact on disk.
+  Run `bash tools/check_netlify_paths.sh <publish-directory>` to find unsafe
+  file and directory names. For a taxonomy path, locate the source `tags` or
+  `genre` value under [rule 04](04-article-front-matter-and-media.md#front-matter).
+  Rebuild with the CI locale config and verify the replacement term and its links.
 - Use [sos-site-incident-recovery](../.agents/skills/sos-site-incident-recovery/SKILL.md)
   when a public route is broken, stale, or recovering from a failed rollout.
   Identify the failing layer and a known-good artifact before proposing a change.

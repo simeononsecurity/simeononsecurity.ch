@@ -5,6 +5,8 @@ description: "Maintain SimeonOnSecurity GitHub Actions for Hugo builds, locale s
 
 # Maintain site CI
 
+Keep `bash tools/check_netlify_paths.sh public` between Hugo rendering and source cleanup in each workflow that pushes a Netlify branch. Exercise the check on a clean build and on a fixture with unsafe path components when changing the check.
+
 Read [rule 29](../../../.clinerules/29-site-build-maintenance.md) for workflow ownership and [rule 28](../../../.clinerules/28-website-release-verification.md) for release verification.
 
 1. Map the event, branch, and paths to the [matrix workflow](../../../.github/workflows/branch_build_hugo.yml), the affected English workflow, and any separate validation workflow. Trace locale detection, build configuration, output destination, and downstream job triggers. Record whether the workflow writes a generated branch, deploys Pages, or only checks inputs.
