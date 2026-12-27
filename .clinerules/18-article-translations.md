@@ -708,6 +708,9 @@ for an independent review of a specific English and locale snapshot.
   identifier, or fixed value. After editing, rerun
   `tools/check_translation_english_leakage.py` on the affected article bundles
   and recheck the `copied_english_table_cells` report column before approval.
+  If a product-only link is flagged because its URL contains English words,
+  use a descriptive localized link label such as the product's setup guide.
+  Keep the proper name and URL intact, then rerun the blocking check.
   The exact combined MCSE track cell `Cloud Platform and Infrastructure, Data
   Management and Analytics` is a historical credential-title pair. Retain the
   exact source value in that table; do not exempt either track name by itself
