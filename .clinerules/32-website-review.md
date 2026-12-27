@@ -84,8 +84,6 @@ lists the dedicated skill for each campaign or article reviewer.
   diagram clarifies, and how its labels, paths, and branches match the example.
   Inspect label legibility at rendered article width. Flag missing visuals
   where a reader needs to trace a complex path or decision.
-  When a figure offers a full-size link, open the original in a new tab and
-  verify the nearby text conveys the key relationship at article width.
 - Withhold approval if a material check fails. Use `UNVERIFIED` if the assigned
   evidence is missing. A passed word count, decoded asset, or valid HTML alone
   does not verify reader experience. The coordinator records these checks and

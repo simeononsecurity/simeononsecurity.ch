@@ -70,10 +70,9 @@ with a campus connection might need separate WAN, closet cabling, admission, and
 failover figures. Build each from the worked example. Keep the pilot diagram
 beside the pilot instructions.
 
-When the article width limits diagram detail, include an
-[`open` link](09-hugo-shortcodes-and-partials.md#figure--images-with-schema-and-smart-link-handling)
-to the full-size source in a new tab. Verify the link, the opened image, and
-the adjacent prose or table that explains the key relationship.
+Keep diagrams inline when the labels are readable at phone width. Pair each
+with nearby text for the key relationship and skip a separate enlargement link
+when the inline diagram already serves the reader.
 
 ---
 

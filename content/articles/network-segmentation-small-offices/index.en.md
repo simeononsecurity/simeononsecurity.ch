@@ -22,7 +22,7 @@ The fictional branch has two access closets and a routed virtual private network
 
 A **virtual local area network (VLAN)** separates Ethernet traffic into its own local network. Give each zone a distinct subnet and a gateway on the branch firewall. The firewall controls routed traffic between networks. See [subnets and VLAN design](/articles/networking-basics-what-are-subnets-and-vlans/).
 
-{{< figure open="Open full-size diagram (new tab)" src="branch-segmentation-zones.webp" alt="Seven branch VLANs separate staff, guests, management, voice, printers, facilities, and local services around a routed firewall boundary." caption="Fictional branch design. Each traffic rule starts with a device role and a required destination." >}}
+{{< figure src="branch-segmentation-zones.webp" alt="Seven branch VLANs separate staff, guests, management, voice, printers, facilities, and local services around a routed firewall boundary." caption="Fictional branch design. Each traffic rule starts with a device role and a required destination." >}}
 
 | VLAN and role | Branch occupants | Required work |
 |---|---|---|
@@ -62,7 +62,7 @@ A larger site often combines distribution and core functions in a Layer 3 switch
 
 The fictional enterprise has a headquarters campus, a regional hub, and multiple branches. Headquarters owns Orders, voice, and central authentication. Each branch owns its local print and recording services. This branch uses its primary internet circuit for the headquarters tunnel and a second circuit to reach the regional hub during an outage. The secondary path reaches the same corporate services through the enterprise WAN.
 
-{{< figure open="Open full-size diagram (new tab)" src="enterprise-branch-routing.webp" alt="The branch firewall reaches headquarters directly or through the regional hub. Both paths lead to the same approved corporate services. Guest Wi-Fi uses local internet." caption="Example enterprise WAN. Both corporate paths enforce the branch policy, and visitor traffic exits locally." >}}
+{{< figure src="enterprise-branch-routing.webp" alt="The branch firewall reaches headquarters directly or through the regional hub. Both paths lead to the same approved corporate services. Guest Wi-Fi uses local internet." caption="Example enterprise WAN. Both corporate paths enforce the branch policy, and visitor traffic exits locally." >}}
 
 Build a shared branch template with VLAN roles, policy objects, service owners, and acceptance tests. Keep each site's prefixes, circuit details, and exception owners in the site record. Reuse the role numbers where helpful. Keep the corresponding Layer 2 networks local to each site.
 
@@ -76,7 +76,7 @@ At headquarters, document where separate routing tables or firewall zones enforc
 
 ## Pilot reception without exposing the branch
 
-{{< figure open="Open full-size diagram (new tab)" src="office-network-topology.webp" alt="The firewall and switch carry three tagged VLANs. The access point serves two Wi-Fi networks beside separate staff and admin jacks." caption="Example reception office with two wired outlets and one shared access point." >}}
+{{< figure src="office-network-topology.webp" alt="The firewall and switch carry three tagged VLANs. The access point serves two Wi-Fi networks beside separate staff and admin jacks." caption="Example reception office with two wired outlets and one shared access point." >}}
 
 During the reception pilot, the firewall uplink carries tagged VLANs 10, 20, and 30. Add 40, 50, 60, and 70 to this trunk as the corresponding gateways and policies enter service. The AP link carries tagged staff and guest traffic. This example uses untagged traffic for AP management, with VLAN 30 as the native VLAN on the switch port. The receptionist's jack delivers untagged staff traffic. A jack inside the locked closet delivers untagged management traffic.
 
@@ -99,7 +99,7 @@ Confirm the AP's **management VLAN** before changing its switch port. Some acces
 
 Follow the receptionist's desk patch lead to the wall jack. The fixed cable behind the wall ends at the patch panel. A second patch lead connects the panel to the switch. Label both endpoints of the fixed run and record the current switch connection. Moving the closet lead changes the active port while the jack and panel labels stay the same.
 
-{{< figure open="Open full-size diagram (new tab)" src="ethernet-jack-to-switch.webp" alt="The desk patch lead enters the wall jack. Fixed cable reaches the patch panel, then a closet patch lead reaches the switch." caption="Example cable path for the receptionist's desk, from laptop to closet switch." >}}
+{{< figure src="ethernet-jack-to-switch.webp" alt="The desk patch lead enters the wall jack. Fixed cable reaches the patch panel, then a closet patch lead reaches the switch." caption="Example cable path for the receptionist's desk, from laptop to closet switch." >}}
 
 | Outlet and device | Panel and switch port | Port role and power |
 |---|---|---|
@@ -129,7 +129,7 @@ If an older phone lacks compatible tagging or a PC pass-through port, give the p
 
 On managed staff ports, the branch switch uses **IEEE 802.1X** to request admission from a central RADIUS authentication service. Managed laptops present device certificates. A successful authorization gives the laptop the Staff profile. A rejected or unknown device stays blocked. For a printer without 802.1X support, use a dedicated restricted Printer profile with a named owner and no Staff access.
 
-{{< figure open="Open full-size diagram (new tab)" src="branch-port-admission.webp" alt="Managed laptops enter Staff after authentication. Failed authentication and new sessions during RADIUS outages stay blocked. Legacy printers use restricted ports." caption="Example port admission decisions. A dedicated printer port has a separate policy from a managed staff port." >}}
+{{< figure src="branch-port-admission.webp" alt="Managed laptops enter Staff after authentication. Failed authentication and new sessions during RADIUS outages stay blocked. Legacy printers use restricted ports." caption="Example port admission decisions. A dedicated printer port has a separate policy from a managed staff port." >}}
 
 Pilot the policy on one staff-only jack before applying the profile to phone-and-PC jacks. Ask the switch and identity owners to verify the phone and PC authenticate or receive their approved profiles independently. Test a valid laptop, an unregistered device, and a new connection during a planned RADIUS outage simulation. At this site, a new staff session stays blocked if RADIUS is unavailable. Test an existing session and its next reauthentication separately. Record the result, stop criteria, and local console recovery method before expanding.
 
@@ -143,7 +143,7 @@ Match the AP's **Power over Ethernet (PoE)** standard and power requirement to e
 
 Use a **wire map test** to check termination. Use a qualification test for an existing run's ability to carry the required Ethernet speed, or request certification reports for a new installation where category compliance matters. See [Fluke Networks' cable test guide](https://www.flukenetworks.com/knowledge-base/cableiq/verification-qualification-and-certification).
 
-{{< figure open="Open full-size diagram (new tab)" src="branch-copper-test-selection.webp" alt="A wire map checks termination, qualification checks a run against the required Ethernet speed, and certification checks the installed cabling category." caption="Example cable handover checks. Record the outlet and keep the result for the test your installation requires." >}}
+{{< figure src="branch-copper-test-selection.webp" alt="A wire map checks termination, qualification checks a run against the required Ethernet speed, and certification checks the installed cabling category." caption="Example cable handover checks. Record the outlet and keep the result for the test your installation requires." >}}
 
 ### Connect the warehouse closet and check its power budget
 
@@ -151,7 +151,7 @@ The label printer, desk phone, camera, AP, and managed switch in closet B need V
 
 For a fiber uplink, record the patch-panel positions, fiber type and length, connector type, optics at both ends, and configured speed. Match switch support, wavelength, reach, fiber type, and polarity. Small form-factor pluggable (SFP) describes a module format. Matching module shapes alone tell you little about optical compatibility.
 
-{{< figure open="Open full-size diagram (new tab)" src="warehouse-fiber-and-poe.webp" alt="Fiber links the closet switches through two panels. Closet B carries six VLANs and supplies local PoE. Local Services stays in closet A." caption="Example warehouse path. Follow the fiber between closets and check power at the switch serving the endpoint." >}}
+{{< figure src="warehouse-fiber-and-poe.webp" alt="Fiber links the closet switches through two panels. Closet B carries six VLANs and supplies local PoE. Local Services stays in closet A." caption="Example warehouse path. Follow the fiber between closets and check power at the switch serving the endpoint." >}}
 
 Check link state, negotiated speed where supported, error counters, and optical diagnostics where available. Save a baseline during a busy shipping period. A clean idle link tells you little about queueing while cameras stream and staff print labels.
 
@@ -177,7 +177,7 @@ Set a **default deny** for new connections between these networks. Add narrow al
 
 A rule entry needs a source, destination, required service, direction, business owner, and positive and negative checks. Use the actual configured application protocol and port from your service owner. Save the original rule order and a rollback reference in the ticket.
 
-{{< figure open="Open full-size diagram (new tab)" src="enterprise-print-service-path.webp" alt="Staff in VLAN 10 submit jobs to a VLAN 70 print service. Only the service sends jobs to VLAN 50 printers." caption="Example shipping-label path. The rule set blocks direct printing from a staff laptop." >}}
+{{< figure src="enterprise-print-service-path.webp" alt="Staff in VLAN 10 submit jobs to a VLAN 70 print service. Only the service sends jobs to VLAN 50 printers." caption="Example shipping-label path. The rule set blocks direct printing from a staff laptop." >}}
 
 | Example permit | Business reason | Acceptance check |
 |---|---|---|
@@ -193,7 +193,7 @@ A rule entry needs a source, destination, required service, direction, business 
 
 ### Route approved corporate work through the VPN
 
-{{< figure open="Open full-size diagram (new tab)" src="branch-uplink-management.webp" alt="Staff and voice use approved headquarters services. A headquarters jump host reaches branch management. Guests use the branch internet gateway." caption="Example routed site link. A corporate route still requires an explicit traffic permit." >}}
+{{< figure src="branch-uplink-management.webp" alt="Staff and voice use approved headquarters services. A headquarters jump host reaches branch management. Guests use the branch internet gateway." caption="Example routed site link. A corporate route still requires an explicit traffic permit." >}}
 
 The branch firewall forwards Staff traffic to HQ Orders and Voice traffic to the named controller and media relay. Headquarters needs return routes to the relevant branch prefixes. Use the VPN design’s route filters or tunnel selectors and enforce the same intended access at the applicable firewalls.
 
@@ -220,7 +220,7 @@ Gateway rules govern routed traffic. Traffic between two guests on the same VLAN
 
 First establish working controls. At R-01, check the staff lease and print a test slip. At C-01, use the approved admin device to open each management interface. Pick a harmless test service on a guest test device and confirm the service works from an authorized control connection. An unavailable service gives the same visible symptom as successful isolation.
 
-{{< figure open="Open full-size diagram (new tab)" src="guest-isolation-test.webp" alt="A guest receives VLAN 20 addressing and DNS. Internet access succeeds while staff, management, and guest peer connections are blocked." caption="Example acceptance checks before sharing the reception guest network name and password." >}}
+{{< figure src="guest-isolation-test.webp" alt="A guest receives VLAN 20 addressing and DNS. Internet access succeeds while staff, management, and guest peer connections are blocked." caption="Example acceptance checks before sharing the reception guest network name and password." >}}
 
 ### Record the result of each pilot check
 
@@ -269,7 +269,7 @@ For a phone with successful registration and one-way audio, check the actual med
 
 Map each dependency to the staff who lose service. Losing the only working closet B fiber path takes warehouse clients off the branch gateway. Losing both WAN paths blocks HQ Orders and voice in this design. Local printing and recording depend on usable local credentials, DNS, power, and service reachability. Test those dependencies before promising offline operation.
 
-{{< figure open="Open full-size diagram (new tab)" src="branch-failover-checks.webp" alt="Uplink, primary WAN, and dual WAN failures each require different checks for warehouse services, headquarters access, and local continuity." caption="Example failover test plan. Measure the effect on each service and verify access rules while a backup path carries traffic." >}}
+{{< figure src="branch-failover-checks.webp" alt="Uplink, primary WAN, and dual WAN failures each require different checks for warehouse services, headquarters access, and local continuity." caption="Example failover test plan. Measure the effect on each service and verify access rules while a backup path carries traffic." >}}
 
 For two uplinks, use only a topology the equipment supports. Link aggregation across separate switches requires a supported stacking or multi-chassis feature. With an approved spanning-tree design, confirm the expected forwarding and standby ports. Parallel cables with no supported loop protection are a service risk.
 

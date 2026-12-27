@@ -17,8 +17,6 @@ For a diagram of a worked example, derive the nodes, values, and paths from the
 article's example. Label the figure as illustrative in the caption, place the
 text equivalent nearby, and compare the final labels with both the source and
 the rendered phone-width page. Use [graphs](../sos-graphs/SKILL.md) for the draw.
-If the article slot limits diagram detail, follow rule 11 for a visible
-full-size link. Test the link and verify the source opens in a new tab.
 
 ## Use source-preserving scripts or execute the fallback
 

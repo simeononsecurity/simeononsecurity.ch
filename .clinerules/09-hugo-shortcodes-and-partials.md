@@ -80,9 +80,6 @@ Parameters:
   creator, copyright, and licensing claims. Image `contentUrl` uses the resolved
   `src`, independently of an optional click-through `link`.
 - `width`, `height` — pass through to the `<img>` tag.
-- `open="Open full-size diagram (new tab)"` — add a visible caption link to the
-  original `src` in a new tab. Use a label in the article's language. Select
-  the link in the rendered page and check the full-size asset opens.
 - `loading="eager"` — opt in only for a figure actually above the fold; the default
   remains native lazy loading with low fetch priority.
 - `class` — CSS class on the `<figure>` element.

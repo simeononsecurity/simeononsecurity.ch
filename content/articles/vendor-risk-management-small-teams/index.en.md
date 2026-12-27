@@ -32,7 +32,7 @@ Ask the requester for the service name, intended users, first use date, data fie
 
 Use synthetic shifts in the trial. Have the shift lead confirm a trial edit reaches the rota and the technology contact inspect the effective permissions. If the account still reaches another team’s calendar, keep production access on hold. Record the actual grant in the register when the check passes.
 
-{{< figure open="Open full-size diagram (new tab)" src="vendor-intake-decision.webp" alt="The Finch trial checks one synthetic shift edit and the effective calendar access. Broader access holds approval. A scoped grant enters the register." caption="Fictional purchase intake. The technology contact checks the trial account before production data enters the service." >}}
+{{< figure src="vendor-intake-decision.webp" alt="The Finch trial checks one synthetic shift edit and the effective calendar access. Broader access holds approval. A scoped grant enters the register." caption="Fictional purchase intake. The technology contact checks the trial account before production data enters the service." >}}
 
 ### Handle services with no current owner
 
@@ -62,7 +62,7 @@ Add links to the agreement, security contact, restricted evidence folder, and de
 
 Ask three questions. Which data would a breach expose? Which settings or records does a vendor account have permission to change? What work would stop, and for how long? A severe consequence on any one dimension warrants a high review tier. Leave the tier provisional when the owner cannot confirm the answer.
 
-{{< figure open="Open full-size diagram (new tab)" src="vendor-tier-decision.webp" alt="Data, access, and outage consequences lead to high payroll, standard scheduling, and light office supply reviews." caption="Fictional example. Use the highest consequence to choose the review tier for each service." >}}
+{{< figure src="vendor-tier-decision.webp" alt="Data, access, and outage consequences lead to high payroll, standard scheduling, and light office supply reviews." caption="Fictional example. Use the highest consequence to choose the review tier for each service." >}}
 
 Payroll needs a high review because a disclosure exposes bank details. Scheduling earns a standard review because staff details and a limited calendar integration need protection. Office supplies earn a light review because the service has no integration, holds no sensitive records in this example, and has a ready substitute. [NIST’s supply chain risk quick-start guide](https://csrc.nist.gov/pubs/sp/1305/final)
 
@@ -70,7 +70,7 @@ Payroll needs a high review because a disclosure exposes bank details. Schedulin
 
 Two separate contracts sometimes depend on the same system. In this example, staff sign in to Cedar and Finch through the same corporate identity provider. A sign-in outage during a shift change puts access to payroll and the current rota at risk. Link each service to the identity provider in the register and assign an owner for each fallback.
 
-{{< figure open="Open full-size diagram (new tab)" src="vendor-dependency-map.webp" alt="Payroll and scheduling rely on corporate sign-in, while authorized finance approvers reach the bank through an independent access path." caption="Fictional dependency map. Test shared sign-in and the separate bank route before relying on either fallback." >}}
+{{< figure src="vendor-dependency-map.webp" alt="Payroll and scheduling rely on corporate sign-in, while authorized finance approvers reach the bank through an independent access path." caption="Fictional dependency map. Test shared sign-in and the separate bank route before relying on either fallback." >}}
 
 ### Separate your shared systems from the vendor’s suppliers
 
@@ -119,7 +119,7 @@ The fictional exercise took **two hours and 15 minutes**, leaving one hour and 4
 
 **Set the switchover time.** If Cedar still has not processed payroll at 10:30 a.m., finance starts the bank route. At the exercise pace, acceptance would come at 12:45 p.m., leaving 15 minutes before cutoff. Record the trigger, backup approver, and bank operations contact in the payroll runbook.
 
-{{< figure open="Open full-size diagram (new tab)" src="payroll-cutoff-timeline.webp" alt="The 9 a.m. exercise finished at 11:15. A 10:30 switchover projects 12:45 acceptance, 15 minutes before cutoff." caption="Fictional payroll timing. Moving the start by 90 minutes moves expected acceptance by the same amount." >}}
+{{< figure src="payroll-cutoff-timeline.webp" alt="The 9 a.m. exercise finished at 11:15. A 10:30 switchover projects 12:45 acceptance, 15 minutes before cutoff." caption="Fictional payroll timing. Moving the start by 90 minutes moves expected acceptance by the same amount." >}}
 
 ### Decide what to do when a dependency fails the exercise
 
@@ -129,7 +129,7 @@ Repeat the exercise with the corrected inputs and save the new elapsed time. If 
 
 ## Record the decision before opening access
 
-{{< figure open="Open full-size diagram (new tab)" src="vendor-approval-decision.webp" alt="Approval requires verified settings, conditional approval requires a tested safeguard, and an unacceptable gap holds access." caption="Fictional example. Choose an access decision from the evidence you have today." >}}
+{{< figure src="vendor-approval-decision.webp" alt="Approval requires verified settings, conditional approval requires a tested safeguard, and an unacceptable gap holds access." caption="Fictional example. Choose an access decision from the evidence you have today." >}}
 
 | Decision | Use when | What to record |
 |---|---|---|
@@ -157,7 +157,7 @@ Work backward from the contract’s notice deadline. Allow time to test an alter
 
 **Fictional renewal, April 30.** Finance has used the separate bank route since the March condition expired. Cedar still has not supplied recovery evidence and declines a proposed contractual commitment to provide a dated exercise summary. The finance lead chooses **replace** and schedules written nonrenewal before the June 1 notice deadline. Operations retains the notice receipt and keeps the separate route staffed through migration.
 
-{{< figure open="Open full-size diagram (new tab)" src="vendor-renewal-deadlines.webp" alt="March approval expires March 31 after a March 25 review. Finance chooses replacement April 30 and sends notice before June 1." caption="Example decision dates. A condition expiry and a contract notice deadline require separate actions." >}}
+{{< figure src="vendor-renewal-deadlines.webp" alt="March approval expires March 31 after a March 25 review. Finance chooses replacement April 30 and sends notice before June 1." caption="Example decision dates. A condition expiry and a contract notice deadline require separate actions." >}}
 
 If you renew or renegotiate, name the obligations in the decision and agreement. Specify who reports incidents, how quickly, which subcontractor changes require notice, and who handles export and deletion. [NIST’s guide to supplier requirements](https://csrc.nist.gov/pubs/sp/1305/final)
 
@@ -178,7 +178,7 @@ If you suspect a supplier compromise, preserve relevant logs and contact your in
 
 **Separate fictional incident exercise.** Cedar reports suspicious use of a support grant. The initial message names payroll but gives no customer list. Operations verifies the notice through the security contact already in the register. The incident lead opens a restricted incident record and marks employee data exposure **unknown** pending evidence.
 
-{{< figure open="Open full-size diagram (new tab)" src="vendor-incident-first-hour.webp" alt="Confirm the affected service and data, restrict exposed grants, coordinate payroll continuity, and verify recovery before restoring access." caption="Fictional first-hour response. The incident lead owns containment and coordinates a verified return to service." >}}
+{{< figure src="vendor-incident-first-hour.webp" alt="Confirm the affected service and data, restrict exposed grants, coordinate payroll continuity, and verify recovery before restoring access." caption="Fictional first-hour response. The incident lead owns containment and coordinates a verified return to service." >}}
 
 | Time in this exercise | Owner and action | Result to capture |
 |---|---|---|
@@ -192,7 +192,7 @@ If Cedar alone controls the suspect support grant, ask Cedar for revocation and 
 
 ## Verify the vendor exit in order
 
-{{< figure open="Open full-size diagram (new tab)" src="vendor-exit-sequence.webp" alt="A verified export and fallback precede access revocation, followed by proof of deletion or recorded retention." caption="Fictional payroll exit. Collect evidence at each step before closing the register row." >}}
+{{< figure src="vendor-exit-sequence.webp" alt="A verified export and fallback precede access revocation, followed by proof of deletion or recorded retention." caption="Fictional payroll exit. Collect evidence at each step before closing the register row." >}}
 
 1. **Verify the export and fallback.** Finance opens the final export in the replacement process, reconciles employee count and pay totals, and checks access to historical statements. Save the reconciliation and bank test receipt. Resolve missing records while Cedar access is still active.
 2. **Revoke access and integrations.** The technology contact removes user accounts, disables the identity-provider app, revokes API grants and support access, and rotates shared credentials where applicable. Save the removal log and verify former connections no longer authenticate.
