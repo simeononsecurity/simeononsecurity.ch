@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="{{ $.Site.Language }}" itemscope itemtype="http://schema.org/WebPage">
+  <head>
+    {{ block "title" . }}
+      <title itemprop="name">
+        {{ if .IsHome }}{{ $.Site.Title }}{{ with $.Site.Params.Subtitle }} — {{ . }}{{ end }}
+        {{ else }}
+          {{ if strings.Contains $.Permalink "/tags/" }}
+            {{ i18n "other_posts_tagged" }} "{{ .Title }}"
+          {{ else }}
+            {{ .Title }}
+          {{ end }}
+        {{ end }}
+      </title>
+    {{ end }}
+    {{ partialCached "head.html" . .Page .Page.Page .Site.Language.Lang .Language.Lang }}
+  </head>
+  <body class="{{ if ne $.Site.Params.defaultTheme "light" }}dark-theme{{ end }}">
+    {{ if .IsHome }}
+      <a class="skip-to-content" href="#main-content">{{ i18n "skip_to_content" }}</a>
+    {{ end }}
+    <div class="container"{{ if not .IsHome }} itemprop="mainContentOfPage"{{ end }}>
+      {{ partialCached "header.html" . .Page .Page.Page .Site.Language.Lang .Language.Lang }}
+
+      {{ if .IsHome }}<main id="main-content" class="content" itemprop="mainContentOfPage" tabindex="-1">
+      {{ else }}<div class="content">{{ end }}
+        {{ block "main" . }}{{ end }}
+      {{ if .IsHome }}</main>{{ else }}</div>{{ end }}
+
+      {{ block "footer" . }}
+        {{ partialCached "footer.html" . .Page .Page.Page .Site.Language.Lang .Language.Lang }}
+      {{ end }}
+    </div>
+  </body>
+</html>

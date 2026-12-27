@@ -22,6 +22,15 @@ for an independent review of a specific page or reader task.
 
 ## Verification
 
+- The homepage main landmark belongs to `layouts/_default/baseof.html`. Keep
+  the skip link and its focusable target in sync. Before sharing this wrapper
+  with other page kinds, check tool and quiz layouts that already own a
+  `<main>`.
+- The site header uses `layouts/partials/header.html` and the fingerprinted
+  `assets/js/site-header.js`. Check Tab order, Enter or Space, Escape, and
+  focus restoration for More, mobile navigation, and the language selector.
+  Keep the logo's localized home name distinct from author byline links.
+
 - Follow [rule 27](27-web-quality-and-lighthouse.md) for Lighthouse run settings and cross-category audit evidence. Check [WCAG 2.1](https://www.w3.org/TR/WCAG21/) separately when an applicable requirement names that version.
 - Verify the rendered interface and complete the affected task. Use automated checks, keyboard and screen-reader checks, and accessibility-tree inspection as applicable. For agent-facing validation, find controls by exposed role and name, then verify the task outcome. Include changed interactive states and affected locales in the sample.
 - Record the routes, tools, states, and results checked. Treat automated scores as partial evidence. Document skipped checks and reserve WCAG conformance claims for evaluations covering the applicable criteria, full pages, and complete processes.

@@ -92,6 +92,18 @@ Access-Control-Allow-Origin = "*"
 Content-Type = "application/json"
 
 [[headers]]
+# Use origin rules on the homepage. Cloudflare Speed Brain returns 503 for
+# speculative requests when the destination is absent from its edge cache.
+for = "/"
+[headers.values]
+Speculation-Rules = '"/speculation/home.rules"'
+
+[[headers]]
+for = "/speculation/home.rules"
+[headers.values]
+Content-Type = "application/speculationrules+json"
+
+[[headers]]
 for = "/tags/*"
 [headers.values]
 X-Robots-Tag = "noindex, follow"

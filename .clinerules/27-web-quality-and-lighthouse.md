@@ -19,6 +19,15 @@ for tool input and activation.
 
 ## Reproduce the audit
 
+- When the homepage audit reports 503s for assets and destinations, repeat an
+  ordinary GET and a GET with `Sec-Purpose: prefetch`. Cloudflare Speed Brain
+  returns an empty 503 for destinations outside its edge cache. Check the
+  response's `Speculation-Rules` header and the browser initiator. Netlify
+  serves `/speculation/home.rules` for `/` to suppress the edge-injected
+  speculation there. Keep service-worker registration and offline navigation
+  separate from browser speculation when verifying the homepage. Register the
+  service worker after load and handle an already-complete document.
+
 - Record the URL, locale, revision or deployment, audited state, UTC run time,
   browser and Lighthouse versions, mode, device, throttling, and cache state.
   Use the same settings for before and after comparisons. Check mobile and

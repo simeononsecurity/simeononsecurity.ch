@@ -2,6 +2,7 @@
   {{ $languageCode := $.Site.Language.Locale }}
   {{ $isntDefault := not (or (eq (trim $.Site.Params.contentTypeName " ") "posts") (eq (trim $.Site.Params.contentTypeName " ") "")) }}
   {{ $contentTypeName := cond $isntDefault (string $.Site.Params.contentTypeName) "posts" }}
+  {{ $readMore := $.Site.Params.ReadMore | default "Read more" }}
   {{ $counter := 0}}
 
   {{ $PageContext := . }}
@@ -124,8 +125,11 @@
     }
 
     /* ── Index section divider ─────────────────── */
-    #index-hr {
+    .index-hr {
       margin: 24px 0;
+    }
+    .read-more.button {
+      column-gap: 0.3em;
     }
   </style>
 
@@ -144,10 +148,10 @@
     <form action="/search" method="GET" itemprop="potentialAction" itemscope itemtype="https://schema.org/SearchAction">
       <div class="search-box">
         <meta itemprop="target" content="/search?q={search_term_string}">
-        <span id="search-label">{{ i18n "search_placeholder" }}</span>
-        <input itemprop="query-input" type="search" name="q" id="search-query" placeholder="{{ i18n "search_placeholder" }}" title="{{ i18n "search_placeholder" }}" aria-labelledby="search-label">
-        <button type="submit" aria-label="Search">
-          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <label id="search-label" for="search-query">{{ i18n "search_button" }}</label>
+        <input itemprop="query-input" type="search" name="q" id="search-query" placeholder="{{ i18n "search_placeholder" }}">
+        <button type="submit" aria-label="{{ i18n "search_button" }}">
+          <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
         </button>
       </div>
     </form>
@@ -202,7 +206,7 @@
   <!-- Search Functionality -->
   <script async src="{{ "js/search.js"| absURL }}"></script>
 
-  <hr id="index-hr">
+  <hr class="index-hr">
 
   <div class="menu-buttons">
     <h2 class="post-title">Categories</h2>
@@ -215,7 +219,7 @@
     </div>
   </div>
 
-  <hr id="index-hr">
+  <hr class="index-hr">
 
   
   {{ if eq $paginator.PageNumber 1 }}
@@ -322,7 +326,7 @@
                 {{ end }}
               {{ end }}
               {{ if not .Params.hideReadMore }}
-                <div><a class="read-more button" href="{{.RelPermalink}}" title="read more" hreflang="{{ $languageCode }}">{{ $.Site.Params.ReadMore | default "Read more" }} →</a></div>
+                <div><a class="read-more button" href="{{ .RelPermalink }}" hreflang="{{ $languageCode }}" aria-label="{{ $readMore }} ({{ .LinkTitle | plainify }})">{{ $readMore }} <span aria-hidden="true">→</span></a></div>
               {{ end }}
             </article>
           {{ end }}
@@ -419,7 +423,7 @@
       {{ end }}
 
       {{ if not .Params.hideReadMore }}
-        <div><a class="read-more button" href="{{.RelPermalink}}" title="read more" hreflang="{{ $languageCode }}">{{ $.Site.Params.ReadMore | default "Read more" }} →</a></div>
+        <div><a class="read-more button" href="{{ .RelPermalink }}" hreflang="{{ $languageCode }}" aria-label="{{ $readMore }} ({{ .LinkTitle | plainify }})">{{ $readMore }} <span aria-hidden="true">→</span></a></div>
       {{ end }}
     </article>
     {{ end }}
