@@ -1,4 +1,4 @@
-# Keys match the path under layouts/partials/ads without the placement suffix.
+# Keys match ad paths without the placement suffix. Data-driven HTML ads share a renderer.
 amazon/amazon-student-prime:
   status: active
   locales: [en]
@@ -20,6 +20,84 @@ amazon/audible:
 amazon/audible2:
   status: active
   locales: [en]
+amazon/product-dt-770-pro:
+  status: active
+  locales: [en]
+  english_html: true
+  amazon_product: true
+  name: Beyerdynamic DT 770 PRO, 80 Ω
+  copy: amazon_dt_770
+  cta: Shop DT 770 PRO on Amazon
+  destination: https://www.amazon.com/dp/B0016MNAAI/ref=nosim?tag=sos08d-20
+  image: img/ads/amazon-products/dt-770-pro.webp
+  image_alt: Beyerdynamic DT 770 PRO closed-back headphones
+  match: '\b(dt 770 pro|studio headphones|recommended audio gear)\b'
+  note: us_amazon_product
+amazon/product-raspberry-pi-4:
+  status: active
+  locales: [en]
+  english_html: true
+  amazon_product: true
+  name: CanaKit Raspberry Pi 4 Starter PRO Kit
+  copy: amazon_raspberry_pi
+  cta: Shop the Pi 4 kit on Amazon
+  destination: https://www.amazon.com/dp/B07V5JTMV9/ref=nosim?tag=sos08d-20
+  image: img/ads/amazon-products/raspberry-pi-4.webp
+  image_alt: Raspberry Pi 4 Model B board included in the CanaKit kit
+  match: '\b(raspberry pi 4|pi-hole|pihole)\b'
+  note: us_amazon_product
+amazon/product-shure-sm7b:
+  status: active
+  locales: [en]
+  english_html: true
+  amazon_product: true
+  name: Shure SM7B
+  copy: amazon_shure_sm7b
+  cta: Shop Shure SM7B on Amazon
+  destination: https://www.amazon.com/dp/B0002E4Z8M/ref=nosim?tag=sos08d-20
+  image: img/ads/amazon-products/shure-sm7b.webp
+  image_alt: Shure SM7B microphone with its yoke mount
+  match: '\b(shure sm7b|xlr microphones?|podcasting microphones?|audio connectors)\b'
+  note: us_amazon_product
+amazon/product-streamcam:
+  status: active
+  locales: [en]
+  english_html: true
+  amazon_product: true
+  name: Logitech StreamCam, off-white
+  copy: amazon_streamcam
+  cta: Shop StreamCam on Amazon
+  destination: https://www.amazon.com/dp/B07TYWPM67/ref=nosim?tag=sos08d-20
+  image: img/ads/amazon-products/logitech-streamcam.webp
+  image_alt: Off-white Logitech StreamCam webcam with monitor mount
+  match: '\b(streamcam|recommended webcams?|usb-c webcams?)\b'
+  note: us_amazon_product
+amazon/product-ultra-fit:
+  status: active
+  locales: [en]
+  english_html: true
+  amazon_product: true
+  name: SanDisk Ultra Fit 128GB
+  copy: amazon_ultra_fit
+  cta: Shop the Ultra Fit on Amazon
+  destination: https://www.amazon.com/dp/B07855LJ99/ref=nosim?tag=sos08d-20
+  image: img/ads/amazon-products/ultra-fit-128gb.webp
+  image_alt: Front of the SanDisk Ultra Fit 128GB USB flash drive
+  match: '\b(sandisk ultra fit|bootable usb|usb (flash|thumb) drives?|windows iso)\b'
+  note: us_amazon_product
+amazon/product-yubikey-5-nfc:
+  status: active
+  locales: [en]
+  english_html: true
+  amazon_product: true
+  name: YubiKey 5 NFC
+  copy: amazon_yubikey
+  cta: Shop YubiKey 5 NFC on Amazon
+  destination: https://www.amazon.com/dp/B07HBD71HL/ref=nosim?tag=sos08d-20
+  image: img/ads/amazon-products/yubikey-5-nfc.webp
+  image_alt: Black YubiKey 5 NFC with USB-A connector
+  match: '\b(yubikey 5 nfc|fido2|webauthn|passkeys?|security keys?|multi[- ]factor authentication)\b'
+  note: us_amazon_product
 bitdefender/bitdefender:
   status: inactive
 bitdefender/bitdefender-business:

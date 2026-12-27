@@ -268,3 +268,19 @@ and verify Arabic direction and keyboard focus.
 
 See the [December 2026 ad eligibility review](../docs/ad-localization-eligibility.md)
 for the initial campaign decisions and evidence.
+
+## Amazon product ads
+
+Use the English recommendations as the product source. Register each item as
+an `english_html` campaign with `amazon_product: true`, `locales: [en]`,
+and its own ASIN destination, title keywords, benefit, product image, image
+alt text, and CTA. Use the site owner's Associates tag in Amazon's direct
+product link format. Check the exact listing and image rights before enabling
+the campaign. Credit licensed photos on the site's affiliate disclosure page.
+Use the shared product media panel and shopping button. Record crops and
+display masks with the photo credits.
+
+On English single pages, check existing named, contextual, and offer matches
+first. Check Amazon product titles next, then use the existing general
+rotation when no product is eligible. Keep the Amazon Associate statement and
+image credits link in the page disclosure area.

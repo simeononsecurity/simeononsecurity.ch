@@ -7,9 +7,19 @@
     <div class="ad-image-placement">{{ partial (printf "ads/%s" .path) .page }}</div>
   {{- else -}}
     {{- with partialCached "ads/localized-copy.html" $context $lang $campaign.copy $campaign.note -}}
-      <a class="localized-ad" data-ad-campaign="{{ $campaignID }}" href="{{ $campaign.destination }}"
+      <a class="localized-ad{{ if $campaign.amazon_product }} localized-ad--product{{ end }}" data-ad-campaign="{{ $campaignID }}" href="{{ $campaign.destination }}"
          lang="{{ $lang }}" dir="{{ if eq $lang "ar" }}rtl{{ else }}ltr{{ end }}"
          target="_blank" rel="noopener nofollow sponsored">
+        {{- if $campaign.amazon_product }}
+          {{- $lazy := hasSuffix $.path "-lazy.html" -}}
+          {{- with resources.Get $campaign.image }}
+            <span class="localized-ad__product-media">
+              <img src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}"
+                   alt="{{ $campaign.image_alt }}" loading="{{ cond $lazy "lazy" "eager" }}"
+                   fetchpriority="{{ cond $lazy "low" "high" }}">
+            </span>
+          {{- end }}
+        {{- end }}
         {{- with $campaign.motif }}
           <span class="localized-ad__art" data-motif="{{ . }}" aria-hidden="true"></span>
         {{- end }}
@@ -21,7 +31,10 @@
           <span class="localized-ad__benefit">{{ .benefit }}</span>
           {{- with .note }}<small>{{ . }}</small>{{ end }}
         </span>
-        <strong class="localized-ad__cta">{{ .explore }}</strong>
+        <strong class="localized-ad__cta">
+          {{- default .explore $campaign.cta -}}
+          {{- if $campaign.amazon_product }}<span aria-hidden="true">↗</span>{{ end -}}
+        </strong>
       </a>
     {{- end -}}
   {{- end -}}

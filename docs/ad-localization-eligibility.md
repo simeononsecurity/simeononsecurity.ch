@@ -53,3 +53,27 @@ pages have no house or referral ad from this catalog.
 
 The review verified public destinations. Providers determine referral
 attribution, customer eligibility, and payouts after signup or checkout.
+
+## English Amazon product fallback
+
+On English single pages, a product ad requires a matching title and an
+eligible campaign. Existing specific matches take priority, and the general
+rotation fills other placements. The product ads use local WebP photos, a
+shared background and layout, and item-specific shopping buttons. The
+[affiliate disclosure](/en/affiliate/#product-image-credits)
+lists image sources, licenses, and modifications.
+
+| Product | Recommendation source | U.S. destination verified December 26, 2026 |
+|---|---|---|
+| YubiKey 5 NFC, USB-A | [Hacker hardware](../content/recommendations/hacker_hardware/index.en.md) | [B07HBD71HL](https://www.amazon.com/dp/B07HBD71HL) |
+| CanaKit Raspberry Pi 4 4GB Starter PRO Kit | [Hacker hardware](../content/recommendations/hacker_hardware/index.en.md) | [B07V5JTMV9](https://www.amazon.com/dp/B07V5JTMV9). The creative shows the included Pi 4 board. |
+| SanDisk Ultra Fit 128GB | [Everyday carry](../content/recommendations/edc/index.en.md) | [B07855LJ99](https://www.amazon.com/dp/B07855LJ99). This variant matches the licensed 128GB image. |
+| Beyerdynamic DT 770 PRO, 80 Ω | [Audio gear](../content/recommendations/audio/index.en.md) | [B0016MNAAI](https://www.amazon.com/dp/B0016MNAAI) |
+| Logitech StreamCam, off-white | [Webcams](../content/recommendations/webcams/index.en.md) | [B07TYWPM67](https://www.amazon.com/dp/B07TYWPM67). This variant matches the licensed image. Amazon presented a buying-options link. |
+| Shure SM7B | [Audio gear](../content/recommendations/audio/index.en.md) | [B0002E4Z8M](https://www.amazon.com/dp/B0002E4Z8M) |
+
+All six direct Associate links returned HTTP 200 with the supplied tag.
+Amazon's [direct-link format](https://affiliate-program.amazon.com/help/node/topic/GP38PJ6EUR6PFBEC)
+places the ASIN in the path and the Associate ID in the query.
+The [GL.iNet Slate](https://www.amazon.com/dp/B07GBXMBQF) listing showed
+unavailable during the review.

@@ -904,6 +904,125 @@ svg {
   color: #ff88ae;
 }
 
+.localized-ad--product {
+  --ad-art-size: 6.25rem;
+  display: grid;
+  grid-template-columns: var(--ad-art-size) minmax(0, 1fr) max-content;
+  grid-template-areas:
+    "media identity cta"
+    "media details cta";
+  row-gap: 0.3rem;
+}
+
+.localized-ad__product-media {
+  grid-area: media;
+  display: grid;
+  grid-template-rows: minmax(0, 1fr);
+  place-items: center;
+  aspect-ratio: 1;
+  min-width: 0;
+  padding: 0.45rem;
+  border: 1px solid var(--control-border);
+  border-radius: 10px;
+  background: radial-gradient(ellipse at 42% 34%, #fff 20%, #edf0f7 100%);
+}
+
+.localized-ad__product-media img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 100%;
+  margin: 0;
+  border: 0;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+
+/* Trace the devices in the licensed source photos so each stage uses the same background. */
+[data-ad-campaign="amazon/product-dt-770-pro"] .localized-ad__product-media img {
+  clip-path: polygon(evenodd,
+    0% 88.8%, 8.8% 78.3%, 12.7% 75.7%, 11.5% 70.1%, 11.5% 62.5%,
+    14% 50.2%, 14% 42.4%, 16% 34.4%, 19.2% 25.9%, 23.8% 19%,
+    25.8% 11.4%, 30.5% 9.8%, 32.3% 7.1%, 35.8% 6%, 40.3% 5.4%,
+    43% 6.3%, 44.3% 8.9%, 44.8% 12.5%, 50% 13.4%, 53.8% 15.2%,
+    55% 17.6%, 61.8% 17.6%, 71% 19.9%, 78.2% 23%, 86% 28.8%,
+    91.3% 35%, 95% 42.2%, 95.8% 49.3%, 95.7% 56.5%, 94.2% 63.6%,
+    91.7% 69.9%, 88.2% 77%, 84.5% 81.7%, 82% 81.7%, 78.8% 79.2%,
+    75.8% 74.6%, 73.5% 78.8%, 69% 83.7%, 64% 88.4%, 58.5% 92.2%,
+    54.3% 93.3%, 48.2% 92.4%, 44.5% 94.2%, 42% 94%, 39% 91.5%,
+    35.8% 92.9%, 29% 92.9%, 24.7% 90.2%, 20.7% 86.4%, 17% 82.4%,
+    10.2% 84.2%, 2.8% 89.7%, 0% 94.6%, 0% 88.8%, 59% 28.6%,
+    64.8% 29%, 71.8% 33%, 78.2% 38.4%, 83.2% 44.2%, 85.5% 50%,
+    83.5% 55.4%, 80.3% 60%, 77.8% 61.8%, 74.5% 54.9%, 70.5% 50%,
+    65.5% 45.5%, 61.5% 42.4%, 59% 28.6%, 0% 88.8%, 52.2% 89.5%,
+    56.7% 83.9%, 60.5% 77.9%, 63.2% 73.7%, 65.7% 73.4%, 67% 76.1%,
+    64.8% 81%, 60.7% 85.7%, 56.2% 88.6%, 52.2% 89.5%, 0% 88.8%
+  );
+}
+
+[data-ad-campaign="amazon/product-streamcam"] .localized-ad__product-media img {
+  clip-path: polygon(
+    10.9% 22%, 17.8% 17.2%, 25.5% 13.8%, 32% 7.5%, 38.5% 6%,
+    52.4% 5.6%, 78.2% 9%, 85.1% 11.9%, 89.5% 17.5%, 92.7% 25.7%,
+    93.5% 37.7%, 92.7% 52.6%, 91.6% 62.7%, 88.4% 70.9%, 80% 75.7%,
+    64.7% 78%, 62.9% 85.8%, 59.6% 89.6%, 53.5% 91.8%, 35.6% 95.1%,
+    28% 94.4%, 24.4% 90.7%, 23.6% 84.7%, 14.2% 79.5%, 5.5% 71.3%,
+    7.3% 68.3%, 13.5% 69.8%, 11.6% 63.4%, 8.4% 55.2%, 8% 39.6%,
+    8.7% 32.5%, 10.9% 29.9%, 10.9% 22%
+  );
+}
+
+[data-ad-campaign="amazon/product-ultra-fit"] .localized-ad__product-media img {
+  clip-path: polygon(
+    25.6% 14.2%, 26.8% 13.1%, 73.8% 13.1%, 75.7% 14.4%, 76% 50.3%,
+    77.6% 54.7%, 78.2% 61.9%, 78.5% 69.4%, 79.8% 77.2%, 78.2% 82.2%,
+    75.1% 85.3%, 64.7% 86.7%, 31.9% 86.4%, 24.6% 85%, 20.8% 81.7%,
+    20.2% 76.9%, 21.5% 67.8%, 22.1% 59.7%, 22.7% 53.9%, 24% 51.1%
+  );
+}
+
+[data-ad-campaign="amazon/product-shure-sm7b"] .localized-ad__product-media img {
+  clip-path: polygon(
+    12.9% 47%, 24.2% 38.1%, 30.4% 32.8%, 30.4% 14.2%, 33.5% 11.2%,
+    38.1% 8.2%, 40.7% 2.2%, 60.3% 19.4%, 70.6% 9.7%, 79.9% 3%,
+    87.1% 4.5%, 92.8% 9%, 96.9% 17.2%, 98.5% 29.1%, 96.4% 39.6%,
+    89.7% 48.5%, 72.2% 63.4%, 51% 79.9%, 28.4% 96.3%, 18% 97%,
+    9.8% 90.3%, 5.2% 81.3%, 3.1% 70.9%, 4.1% 58.2%
+  );
+}
+
+.localized-ad--product .localized-ad__identity {
+  grid-area: identity;
+  align-self: end;
+}
+
+.localized-ad--product .localized-ad__details {
+  grid-area: details;
+  align-self: start;
+}
+
+.localized-ad--product .localized-ad__cta {
+  grid-area: cta;
+  justify-self: start;
+  min-height: 2.75rem;
+  gap: 0.45rem;
+  padding: 0.45rem 0.78rem;
+  line-height: 1.25;
+}
+
+@media (max-width: 740px) {
+  .localized-ad--product {
+    --ad-art-size: 5rem;
+    grid-template-columns: var(--ad-art-size) minmax(0, 1fr);
+    grid-template-areas:
+      "media identity"
+      "media details"
+      "cta cta";
+    row-gap: 0.55rem;
+  }
+}
+
 .localized-ad__art::before,
 .localized-ad__art::after {
   position: absolute;
@@ -1017,7 +1136,16 @@ svg {
   grid-template-columns: var(--ad-art-size) minmax(0, 1fr);
 }
 
-.floating-ad-slot :is(.localized-ad__details, .localized-ad__cta) {
+.floating-ad-slot .localized-ad--product {
+  --ad-art-size: 4.5rem;
+  grid-template-columns: var(--ad-art-size) minmax(0, 1fr);
+  grid-template-areas:
+    "media identity"
+    "details details"
+    "cta cta";
+}
+
+.floating-ad-slot .localized-ad:not(.localized-ad--product) :is(.localized-ad__details, .localized-ad__cta) {
   grid-column: 1 / -1;
 }
 

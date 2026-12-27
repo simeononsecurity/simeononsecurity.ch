@@ -3,4 +3,8 @@
   {{- $copy := partialCached "ads/localized-copy.html" . .lang .campaign.copy .campaign.note -}}
   {{- $eligible = and (ne (default "" .campaign.name) "") (hasPrefix (default "" .campaign.destination) "https://") (gt (len $copy) 0) -}}
 {{- end -}}
+{{- if and $eligible .campaign.amazon_product -}}
+  {{- $eligible = and (eq .lang "en") .campaign.english_html .campaign.cta .campaign.image_alt .campaign.image
+    (ne (resources.Get .campaign.image) nil) -}}
+{{- end -}}
 {{- return $eligible -}}

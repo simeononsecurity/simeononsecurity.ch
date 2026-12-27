@@ -22,6 +22,15 @@ PARTIALS = ROOT / "layouts/partials/ads"
 PLACEMENTS = ("eager", "lazy", "eager-floating")
 VARIANT_SUFFIX = re.compile(r"-(eager-floating|eager|lazy)\.html$")
 LOCALIZED_FIELDS = {"sponsored", "explore"}
+PRODUCT_CASES = {
+    "product-dt-770-pro": ("Recommended Audio Gear", "B0016MNAAI"),
+    "product-raspberry-pi-4": ("Which AI Models Can Run on a Raspberry Pi 4 or 5?", "B07V5JTMV9"),
+    "product-shure-sm7b": ("Audio Connectors Explained: Types, Uses, and Quality", "B0002E4Z8M"),
+    "product-streamcam": ("Recommended Webcams", "B07TYWPM67"),
+    "product-ultra-fit": ("How to Download a Clean Windows ISO & Install from Scratch", "B07855LJ99"),
+    "product-yubikey-5-nfc": ("A Guide to Multi-Factor Authentication", "B07HBD71HL"),
+}
+AMAZON_DISCLOSURE = "As an Amazon Associate I earn from qualifying purchases."
 LAYOUT = """<!doctype html>
 <html lang="{{ .Site.Language.Lang }}">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
@@ -134,6 +143,9 @@ disableKinds = ["taxonomy", "term"]
         write_content(fixture, lang, "amazon", "Audible audiobooks")
         write_content(fixture, lang, "amazon-gift", "Audible gift memberships")
         write_content(fixture, lang, "prime", "Amazon Prime Student")
+        for case, (title, _) in PRODUCT_CASES.items():
+            write_content(fixture, lang, case, title)
+        write_content(fixture, lang, "product-priority", "NextDNS and FIDO2 security keys")
         write_content(fixture, lang, "earnapp", "EarnApp")
         write_content(fixture, lang, "traffmonetizer", "Traffmonetizer")
         write_content(fixture, lang, "embed", "Direct placements", body=(
@@ -142,6 +154,10 @@ disableKinds = ["taxonomy", "term"]
     section = fixture / "content/sofi-list"
     section.mkdir()
     (section / "_index.en.md").write_text("---\ntitle: SoFi Checking and Savings\n---\n")
+    products = fixture / "content/product-list"
+    products.mkdir()
+    (products / "_index.en.md").write_text("---\ntitle: FIDO2 security keys\n---\n")
+    write_content(fixture, "en", "affiliate", "Affiliate Disclosure", body="## Product image credits")
 
 
 def build(hugo, fixture, destination):
@@ -164,19 +180,27 @@ def verify_ad(ad, lang, translations, campaign, destination):
     if lang == "en" and not campaign.get("english_html"):
         assert ad.images and all(img["alt"] for img in ad.images), ad
         return
-    assert not ad.images, ad
-    expected_art = [campaign["motif"]] if lang == "en" and campaign.get("english_html") else []
+    if campaign.get("amazon_product"):
+        image = only(ad.images, 1)
+        assert urlsplit(image["src"]).path.lstrip("/") == campaign["image"], image
+        assert image["alt"] == campaign["image_alt"], image
+        assert int(image["width"]) > 0 and int(image["height"]) > 0, image
+        assert AMAZON_DISCLOSURE not in " ".join(ad.text)
+    else:
+        assert not ad.images, ad
+    expected_art = [campaign["motif"]] if lang == "en" and campaign.get("motif") else []
     assert ad.motifs == expected_art, ad
     assert ad.attrs["lang"] == lang, ad
     assert ad.attrs["dir"] == ("rtl" if lang == "ar" else "ltr"), ad
     assert "localized-ad" in ad.attrs["class"].split(), ad
     text = " ".join(" ".join(ad.text).split())
-    keys = {"sponsored", "explore", campaign["copy"]}
+    keys = {"sponsored", campaign["copy"]}
     if "note" in campaign:
         keys.add(campaign["note"])
     for key in keys:
         assert translations[key] in text, (lang, key, text)
     assert campaign["name"] in text, ad
+    assert (campaign.get("cta") or translations["explore"]) in text, ad
 
 
 def only(ads, count):
@@ -212,7 +236,7 @@ def verify_matrix(destination, locales, variations, campaigns):
             active = campaign["status"] == "active" and lang in campaign.get("locales", [])
             ad = only(matrix[path], int(active))
             if active:
-                href = expected_href(path)
+                href = campaign["destination"] if campaign.get("amazon_product") else expected_href(path)
                 if lang != "en" or campaign.get("english_html"):
                     assert campaign["destination"] == href, (campaign_id, lang, href)
                 verify_ad(ad, lang, translations, campaign, href)
@@ -228,6 +252,7 @@ def verify_matrix(destination, locales, variations, campaigns):
             "monitoring": "uptimerobot/uptimerobot",
         }
         if lang == "en":
+            targeted["product-priority"] = "nextdns/nextdns"
             targeted["sofi"] = "sofi/sofi"
             sofi = Rendered(destination / "en/sofi/index.html")
             disclosure = campaigns["sofi/sofi"]["page_disclosure"]
@@ -251,6 +276,25 @@ def verify_matrix(destination, locales, variations, campaigns):
                     verify_rotation(output[placement])
 
         if lang == "en":
+            for name, (_, asin) in PRODUCT_CASES.items():
+                campaign = campaigns[f"amazon/{name}"]
+                product = Rendered(destination / "en" / name / "index.html")
+                disclosure = " ".join(" ".join(product.text["disclosure"]).split())
+                assert AMAZON_DISCLOSURE in disclosure, disclosure
+                assert any(
+                    link.attrs["href"] == "/en/affiliate/#product-image-credits"
+                    for link in product.cases["disclosure"]
+                ), product.cases["disclosure"]
+                for placement in PLACEMENTS:
+                    ad = only(product.cases[placement], 1)
+                    href = f"https://www.amazon.com/dp/{asin}/ref=nosim?tag=sos08d-20"
+                    verify_ad(ad, lang, translations, campaign, href)
+                    image = ad.images[0]
+                    assert image["loading"] == ("lazy" if placement == "lazy" else "eager"), image
+            for name in ("neutral", "product-list"):
+                for placement in PLACEMENTS:
+                    ad = only(page(name)[placement], 1)
+                    assert not ad.attrs.get("data-ad-campaign", "").startswith("amazon/product-")
             for name, campaign_id in {
                 "amazon": "amazon/audible",
                 "amazon-gift": "amazon/audible2",
@@ -271,7 +315,7 @@ def verify_matrix(destination, locales, variations, campaigns):
                         ad.attrs["href"],
                     )
         else:
-            for name in ("sofi", "amazon", "amazon-gift", "prime", "earnapp", "drafts", "neutral"):
+            for name in ("sofi", "amazon", "amazon-gift", "prime", "earnapp", "drafts", "neutral", *PRODUCT_CASES):
                 output = page(name)
                 for placement in PLACEMENTS:
                     verify_rotation(output[placement])
@@ -292,6 +336,8 @@ def verify_missing_copy(hugo, fixture):
     campaigns = yaml.safe_load(catalog.read_text())
     del campaigns["sofi/sofi"]["destination"]
     del campaigns["earnapp/earnapp"]["locales"]
+    missing_product = campaigns["amazon/product-yubikey-5-nfc"]
+    (fixture / "assets" / missing_product["image"]).unlink()
     catalog.write_text(yaml.safe_dump(campaigns, allow_unicode=True))
     destination = fixture / "missing-copy"
     build(hugo, fixture, destination)
@@ -304,11 +350,17 @@ def verify_missing_copy(hugo, fixture):
         assert only(es[placement], 1).attrs["href"] == expected_href(f"nextdns/nextdns-{placement}.html")
     assert not Rendered(destination / "es/embed/index.html").cases["content"]
     english = Rendered(destination / "en/matrix/index.html").cases
-    for candidate in ("sofi/sofi-eager-floating.html", "earnapp/earnapp-eager-floating.html"):
+    for candidate in (
+        "sofi/sofi-eager-floating.html", "earnapp/earnapp-eager-floating.html",
+        "amazon/product-yubikey-5-nfc-eager-floating.html",
+    ):
         assert not english[candidate], candidate
     for placement in PLACEMENTS:
         ad = only(Rendered(destination / "en/sofi/index.html").cases[placement], 1)
         assert "sofi.com" not in ad.attrs["href"]
+        product = Rendered(destination / "en/product-yubikey-5-nfc/index.html")
+        fallback = only(product.cases[placement], 1)
+        assert fallback.attrs["href"] != missing_product["destination"]
 
 
 def main():
@@ -326,6 +378,12 @@ def main():
     locales.update(labels)
     variations = sorted(path.relative_to(PARTIALS).as_posix() for path in PARTIALS.glob("*/*.html"))
     campaigns = yaml.safe_load((ROOT / "data/ad_campaigns.yaml").read_text())
+    variations.extend(
+        f"{campaign_id}-{placement}.html"
+        for campaign_id, campaign in campaigns.items()
+        if campaign.get("amazon_product")
+        for placement in PLACEMENTS
+    )
     assert {VARIANT_SUFFIX.sub("", path) for path in variations} == set(campaigns)
     required = {}
     for campaign_id, spec in campaigns.items():
@@ -363,7 +421,7 @@ def main():
         if args.preview:
             shutil.copytree(destination, args.preview)
         verify_missing_copy(hugo, fixture)
-    print(f"Verified {len(variations)} brand partials across {len(locales)} locales, all slots, and missing-copy fallback.")
+    print(f"Verified {len(variations)} ad variants across {len(locales)} locales, all slots, and missing-data fallback.")
 
 
 if __name__ == "__main__":

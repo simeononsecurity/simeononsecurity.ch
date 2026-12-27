@@ -120,6 +120,15 @@
 {{ if and $matchedAd (not (partialCached "ads/eligible.html" (dict "lang" "en" "campaign" (index hugo.Data.ad_campaigns $matchedAd)) "en" $matchedAd)) }}
   {{ $matchedAd = "" }}
 {{ end }}
+{{ if and (not $matchedAd) .page.IsPage }}
+  {{ range $id, $campaign := hugo.Data.ad_campaigns }}
+    {{ if and $campaign.amazon_product $campaign.match (findRE $campaign.match $title 1)
+      (partialCached "ads/eligible.html" (dict "lang" "en" "campaign" $campaign) "en" $id) }}
+      {{ $matchedAd = $id }}
+      {{ break }}
+    {{ end }}
+  {{ end }}
+{{ end }}
 {{ if and (not $matchedAd) $eligible }}
   {{ $matchedAd = index (shuffle $eligible) 0 }}
 {{ end }}
