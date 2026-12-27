@@ -30,6 +30,7 @@ from article_review_contract import (
     role_paths,
     route_bindings,
     route_matches,
+    route_model_leaf,
     validate_audit_checks,
     validate_checks,
     validate_review,
@@ -514,8 +515,7 @@ def record_remediation(root, run, manifest, action, event):
         for field in ("confirmed_miss", "stronger_capability", "brief"):
             require(nonempty(event.get(field)), f"Remediation needs {field}")
         route = exact_route(event.get("route"))
-        require(route["model"] != action["actual_route"]["model"]
-                and route["model"].split("/")[-1] != action["actual_route"]["model"].split("/")[-1],
+        require(route_model_leaf(route["model"]) != route_model_leaf(action["actual_route"]["model"]),
                 "Remediation needs a different, stronger model")
         routes = configured_routes(run, manifest)
         matching = {alias for alias, expected in routes.items() if matches_route(manifest, expected, route)}

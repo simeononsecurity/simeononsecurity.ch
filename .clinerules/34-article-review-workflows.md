@@ -60,6 +60,30 @@ the manifest's fallback order and verifies every receipt against the
 prepared endpoint and model. A strict role pin overrides the default routes
 for that role.
 
+### OpenCode with OpenRouter
+
+After OpenRouter is configured in OpenCode, use `/models` to confirm
+availability. OpenCode addresses an OpenRouter model as
+`openrouter/publisher/model`. Use the complete selector when it is the
+model ID exposed by the host. For exact local bindings and strict pins,
+keep any OpenRouter suffix such as `:free` and any OpenCode `#variant`
+in both the binding and the verified receipt.
+
+| Manifest alias | OpenCode selector | Assigned backup |
+|---|---|---|
+| `deepseek-flash` | `openrouter/deepseek/deepseek-v4.1-flash` | Technical and reproducibility |
+| `kimi-pro` | `openrouter/moonshotai/kimi-k3.1-pro` | Editorial and reader reviews |
+| `glm53` | `openrouter/z-ai/glm-5.3:free` | Facts, sources, and freshness |
+| `glm54` | `openrouter/z-ai/glm-5.4` | Translation |
+| `gpt120` | `openrouter/openai/gpt-oss-120b` | Metadata and instruction compliance |
+| `gemma4` | `openrouter/google/gemma-4-26b-a4b-it:free` | Rendered output and media evidence |
+| `minimax-flash` | `openrouter/minimax/minimax-m3.1-flash` | Instruction and learning objectives |
+
+Resolve these examples against the current catalog and workspace policy.
+Keep the existing local choices first. Use only approved no-charge fallback
+routes. Check availability and input and output pricing for the exact
+variant, and record an unavailable route when no eligible option exists.
+
 The default mode is read-only. Use `--mode revise` only when the user
 authorizes edits and candidate commits. Keep each revised commit on the
 authorized branch or worktree. Pass the new SHA to the runner. The manifest,

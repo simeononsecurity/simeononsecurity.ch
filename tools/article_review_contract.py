@@ -17,6 +17,9 @@ FINDING_FIELDS = ("severity", "impact", "location", "evidence", "correction")
 REQUIREMENT_FIELDS = ("job_id", "requirement_id", "source", "expected", "evidence", "status")
 SLUG = re.compile(r"[a-z0-9][a-z0-9-]*\Z")
 ROUTE_PART = re.compile(r"[a-zA-Z0-9][a-zA-Z0-9._/-]*\Z")
+MODEL_SELECTOR = re.compile(
+    r"[a-zA-Z0-9][a-zA-Z0-9._/-]*(?::[a-zA-Z0-9._-]+)?(?:#[a-zA-Z0-9._-]+)?\Z"
+)
 JOB_ID = re.compile(r"[a-zA-Z0-9][a-zA-Z0-9_-]{0,127}\Z")
 SHA = re.compile(r"(?:[a-f0-9]{40}|[a-f0-9]{64})\Z")
 
@@ -81,20 +84,28 @@ def role_paths(manifest, role_id):
 def exact_route(value):
     value = mapping(value, "route")
     require(set(value) == {"endpoint", "model"}, "A route needs endpoint and model")
-    require(all(isinstance(part, str) and ROUTE_PART.fullmatch(part) for part in value.values()),
+    endpoint, model = value["endpoint"], value["model"]
+    require(isinstance(endpoint, str) and ROUTE_PART.fullmatch(endpoint)
+            and isinstance(model, str) and MODEL_SELECTOR.fullmatch(model),
             "Invalid endpoint or model")
     return value
+
+
+def route_model_leaf(selector):
+    return re.split(r"[:#]", selector.rsplit("/", 1)[-1], maxsplit=1)[0].casefold()
 
 
 def route_matches(expected, route, *, strict=False):
     if strict:
         return expected == route
-    leaf = route["model"].rsplit("/", 1)[-1]
     model = expected["model"]
     if "endpoint" in expected:
         # Keep the original matching rules for runs pinned to older manifests.
+        leaf = route["model"].rsplit("/", 1)[-1]
         return expected["endpoint"] == route["endpoint"] and model in (route["model"], leaf)
-    return leaf.casefold() == model.casefold() or leaf.casefold().startswith(model.casefold() + "-")
+    leaf = route_model_leaf(route["model"])
+    model = model.casefold()
+    return leaf == model or leaf.startswith(model + "-")
 
 
 def route_bindings(manifest, value):

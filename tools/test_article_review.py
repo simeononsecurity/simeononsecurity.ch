@@ -282,6 +282,45 @@ class ReviewWorkflowTests(unittest.TestCase):
         with self.assertRaisesRegex(ReviewError, "model-only manifest"):
             load_manifest(self.root)
 
+    def test_catalog_backups_follow_existing_local_models(self):
+        required = {
+            "deepseek-v4.1-flash", "kimi-k3.1-pro", "glm-5.3", "glm-5.4",
+            "gpt-oss-120b", "gemma-4-26b-a4b-it", "minimax-m3.1-flash",
+        }
+        manifest = self.manifest
+        used = set()
+        for role, config in manifest["roles"].items():
+            group = manifest["route_groups"][config["route_group"]]
+            self.assertEqual(len(group), 4, role)
+            if role != "beginner":
+                self.assertEqual(group[:3], ["qwen4", "qwen36", "gpt20"])
+                used.add(manifest["routes"][group[-1]]["model"])
+        self.assertEqual(used, required)
+
+    def test_openrouter_variant_is_resolved_after_local_fallbacks(self):
+        self.begin(role="fact-check")
+        for model in ("qwen4-35b-a3b", "qwen3.6-35b", "gpt-oss-20b"):
+            action = self.action("prepare", "fact-check")
+            self.assertEqual(action["route"], {"model": model})
+            self.event(action, "unavailable", cause="capacity", reason="Local route at capacity")
+        action = self.action("prepare", "fact-check")
+        self.assertEqual(action["route"], {"model": "glm-5.3"})
+        free_route = {"endpoint": "openrouter", "model": "openrouter/z-ai/glm-5.3:free"}
+        request = self.prepare("fact-check", route=free_route)
+        self.assertEqual(request["model"], free_route["model"])
+        poll = self.submit("fact-check")
+        self.event(poll, "job", job=self.receipt(poll, model="openrouter/z-ai/glm-5.3"))
+        self.assertEqual(self.plan()["status"], "needs_attention")
+
+    def test_exact_pin_preserves_provider_suffix_and_opencode_variant(self):
+        selector = "openrouter/z-ai/glm-5.3:free#fixture-variant"
+        self.begin(role="fact-check", pin=(f"fact-check=openrouter:{selector}",))
+        action = self.action("prepare", "fact-check")
+        self.assertEqual(action["route"]["model"], selector)
+        with self.assertRaisesRegex(ReviewError, "does not match"):
+            self.prepare("fact-check", route={**action["route"], "model": "openrouter/z-ai/glm-5.3:free"})
+        self.assertEqual(self.prepare("fact-check")["model"], selector)
+
     def test_strict_pin_has_no_substitution_or_fallback(self):
         self.begin(pin=("beginner=fixture-local-route:requested-model",))
         action = self.action("prepare", "beginner")
