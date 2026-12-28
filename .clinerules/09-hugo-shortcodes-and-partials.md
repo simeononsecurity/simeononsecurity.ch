@@ -375,6 +375,17 @@ In `authorblock.html`, limit the bio with `strings.Substr . 0 500` inside
 split a multibyte character. Verify the result by decoding rendered Japanese
 article HTML as strict UTF-8 and checking the author bio against its source.
 
+### Author profile links and article share buttons
+
+`authorblock.html` and `share-buttons.html` share the `.social-action` styles
+in `themes/soshellofriend/assets/style-base.css`. Render each glyph through
+`social-icon.html` using a symbol ID from `static/img/social-icons.svg`.
+Keep the sprite attribution and provide an accessible name on icon-only links.
+Use the author page's permalink for the bio card's `rel="author"` link.
+Check both article share rows and the author links in light and dark themes.
+Verify keyboard focus, 44 px targets, wrapping at 320 px, and the same-origin
+sprite URL on an English and a translated article.
+
 ### Curated free-course CTAs
 
 Set `course_landing: true` and a curated `course_keywords` list on each English course landing
