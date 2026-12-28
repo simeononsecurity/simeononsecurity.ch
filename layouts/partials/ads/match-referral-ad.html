@@ -13,6 +13,10 @@
   (dict "path" "uptimerobot/uptimerobot" "brand" `\buptime[ -]?robot\b` "topic" `\b((website|api|endpoint|server|service|uptime) monitoring|downtime alerts|public status pages?)\b` "bodyBrand" true "bodyTopic" true)
   (dict "path" "venice/venice" "brand" `\b(venice ai|venice\.ai)\b` "topic" `\b(private ai (chat|assistants?|models?)|uncensored (local )?(ai|llms?|models?)|unrestricted ai|ai chat privacy)\b` "bodyBrand" true "bodyTopic" false)
 }}
+{{ range $id := slice "stscollective/flockyou" "stscollective/eyespy" "stscollective/rayhunter" "stscollective/stscollective" "signalandsteel/signalandsteel" }}
+  {{ $campaign := index hugo.Data.ad_campaigns $id }}
+  {{ $ads = $ads | append (dict "path" $id "brand" $campaign.match) }}
+{{ end }}
 {{ if eq (lower .page.Site.Language.Lang) "en" }}
   {{ $eligible := slice }}
   {{ range $ads }}
@@ -30,7 +34,7 @@
   {{ end }}
   {{ if not $match }}
     {{ range $ads }}
-      {{ if and (or $.allowTopics .titlePriority) (findRE .topic $title 1) }}
+      {{ if and .topic (or $.allowTopics .titlePriority) (findRE .topic $title 1) }}
         {{ $match = .path }}
         {{ break }}
       {{ end }}

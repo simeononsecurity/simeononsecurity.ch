@@ -9,6 +9,12 @@ Read `.clinerules/08-clinerules-maintenance.md`, rule 07, and relevant template 
 
 ## Workflow
 
+### Match the CTA to the reader
+
+1. Read the English [advertising page](../../../content/advertise/index.en.md) and a representative target page for each topic. Check the title, opening, and task the guide helps the reader complete. For a rotating ad, include a general placement. Distinguish inferred intent from measured search or engagement data.
+2. Record who reads the placement, what they came to do, which product benefit helps, and where the approved link lands. A RayHunter comparison reader is evaluating compatible hardware. A device collection supports “Browse RayHunter Devices.”
+3. Use a single verb-first CTA with a concrete object. Match the verb to the destination and the reader's stage. Review the benefit, CTA, and image alternative together. For translations, carry over the same task and landing-page expectation. Check the longest text in the smallest slot.
+
 Use verified offer details and the brand's exact palette. Do not invent urgency, discounts, or social proof. Apply rule 07's one-offer CTA and code-visibility requirements to the requested creative.
 
 Check that `tools/generate_ad_images.py` exists before invoking it; it is ignored by Git and is not guaranteed in a fresh clone. If absent, report the missing generator rather than substituting the article pipeline or inventing a replacement. Continue independent copy/layout work within scope.

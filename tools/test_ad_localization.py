@@ -134,7 +134,9 @@ disableKinds = ["taxonomy", "term"]
         write_content(fixture, lang, "home", "Home")
         write_content(fixture, lang, "matrix", "All variants", all_variants=True)
         write_content(fixture, lang, "neutral", "Routine notes", body="A few links to FlockYou and UptimeRobot.")
-        write_content(fixture, lang, "targeted", "RayHunter", body="Proton Mail is mentioned here.")
+        write_content(fixture, lang, "targeted", "RayHunter", body="See also FlockYou, Eye Spy, and Proton Mail.")
+        write_content(fixture, lang, "flock-named", "Flock-You Setup Guide", body="See also Eye Spy and RayHunter.")
+        write_content(fixture, lang, "eyespy-named", "Eye Spy", body="See also FlockYou and RayHunter.")
         write_content(fixture, lang, "named", "Proton Mail", body="RayHunter is mentioned here.")
         write_content(fixture, lang, "agents", "DigitalOcean with OpenClaw")
         write_content(fixture, lang, "monitoring", next(iter(copy.get("monitoring_topics", ["Website monitoring"]))))
@@ -247,6 +249,8 @@ def verify_matrix(destination, locales, variations, campaigns):
         assert all(not page("home")[placement] for placement in PLACEMENTS)
         targeted = {
             "targeted": "stscollective/rayhunter",
+            "flock-named": "stscollective/flockyou",
+            "eyespy-named": "stscollective/eyespy",
             "named": "proton/proton-mail",
             "agents": "digitalocean/digitalocean-agents",
             "monitoring": "uptimerobot/uptimerobot",

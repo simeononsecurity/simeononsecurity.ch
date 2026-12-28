@@ -48,6 +48,20 @@ Every ad generated for this site follows these rules:
   question or incomplete statement to drive clicks from people who are not yet ready
   to buy. This trades short-term conversion for long-term audience growth.
 
+## Reader intent and CTA fit
+
+Start with the task the reader came to complete. Read the host page and match
+one verified product benefit to the reader's next step. For general rotation,
+choose a benefit relevant to the site's security and IT audience.
+
+Use the approved destination to choose the verb and object. A product collection
+supports “Browse RayHunter Devices.” A store homepage supports “Browse Field
+Gear” when the catalogue spans multiple product lines. Keep claims within the
+guide's evidence and the offer's terms. Review the benefit, CTA, and image
+alternative in the smallest slot and in each applicable locale. Follow the
+[ad creative workflow](../.agents/skills/sos-ad-creative/SKILL.md#match-the-cta-to-the-reader)
+to record the evidence.
+
 ## Public Advertising Examples and Templates
 
 Keep the fictional examples for `content/advertise/index.en.md` in
@@ -71,6 +85,28 @@ Every brand ad partial (lazy, eager, eager-floating) must follow this structure:
 - Eager variants: `fetchpriority="high" loading="eager"`.
 - Floating variants: `position: fixed; bottom: 20px; left: 20px; z-index: 9999`.
   Hidden on viewports below 900px via `@media (min-width: 900px)`.
+
+## Responsive artwork and outlines
+
+Put the image outline on the sponsored link. Let the link follow the selected
+artwork and any CTA strip. Keep the picture and image block-level with no
+internal margins. Let the image scale down with its aspect ratio intact when
+the article column is narrower than the creative.
+
+Use `ads/creative-picture.html` to emit intrinsic dimensions on the fallback
+image and each responsive source. STS Collective, RayHunter, FlockYou, Eye Spy,
+and Signal & Steel use dedicated artwork for 728×90, 468×60, their mobile
+rectangle, and 255×212 floating. The Signal & Steel banner-only variant uses a
+320×40 mobile fallback. Fingerprint each URL so refreshed artwork bypasses the
+immutable browser cache. Keep the theme's optional image hints on the same
+fingerprinted resources from `ads/brand-artwork-assets.html`.
+Describe Signal & Steel as tactical communications and survival equipment in
+its English artwork and translated copy.
+
+Recompose any distorted or letterboxed artwork for the target size. Check the
+source image dimensions and rendered link bounds at 467, 468, 727, and 728 px.
+Check one narrow article column and a visible floating placement. Confirm the
+outline follows the creative and the keyboard focus ring clears the outline.
 
 ## Sentinel-Crop Pipeline
 
@@ -196,7 +232,9 @@ in-page sizes in a responsive `<picture>` and include the benefit, offer, and CT
 in the image alt text. The 255×212 floating slot appears from 900px.
 The English selectors in `layouts/partials/ads/random-*.html` share the keyword matcher.
 A named brand or service in the title takes priority over incidental body
-keywords. DigitalOcean prioritizes cloud and VPS topics in titles over body
+keywords. The STS Collective product lines and Signal & Steel use the catalog's
+name patterns to resolve the placement when the title and body both match.
+DigitalOcean prioritizes cloud and VPS topics in titles over body
 keywords. Broader body matches preserve existing product targeting. DigitalOcean agent hosting uses
 OpenClaw, Hermes Agent, and headless or persistent AI agent titles. Venice uses
 private AI chat and uncensored model topics. General English rotation includes

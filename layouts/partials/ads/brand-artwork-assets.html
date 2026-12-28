@@ -1,0 +1,32 @@
+{{- $base := printf "img/ads/%s/%s" .brand .brand -}}
+{{- $rectangle := printf "%s_ad_320x250.webp" $base -}}
+{{- if eq .brand "signalandsteel" -}}
+  {{- $rectangle = printf "%s-ad.webp" $base -}}
+{{- end -}}
+{{- if .banner -}}
+  {{- $rectangle = printf "%s-320x40.webp" $base -}}
+{{- end -}}
+
+{{- $benefits := dict
+  "stscollective" "STS Collective. Security and privacy gear."
+  "rayhunter" "RayHunter. Cell-site simulator alerts."
+  "flockyou" "FlockYou. Alerts for signals associated with license plate readers."
+  "eyespy" "Eye Spy. Nearby tracker awareness."
+  "signalandsteel" "Signal & Steel. Tactical communications and survival equipment." -}}
+{{- $actions := dict
+  "stscollective" "Shop Privacy Gear"
+  "rayhunter" "Browse RayHunter Devices"
+  "flockyou" "Browse FlockYou Devices"
+  "eyespy" "Browse Eye Spy Detectors"
+  "signalandsteel" "Browse Field Gear" -}}
+{{- $alt := printf "Sponsored. %s Save up to 20%%." (index $benefits .brand) -}}
+{{- $assets := dict "alt" $alt "cta" (index $actions .brand) -}}
+{{- if .floating -}}
+  {{- $assets = merge $assets (dict "fallback" (resources.Get (printf "%s-255x212.webp" $base))) -}}
+{{- else -}}
+  {{- $assets = merge $assets (dict
+    "wide" (resources.Get (printf "%s_728x90_ad.webp" $base))
+    "medium" (resources.Get (printf "%s-468x60.webp" $base))
+    "fallback" (resources.Get $rectangle)) -}}
+{{- end -}}
+{{- return $assets -}}

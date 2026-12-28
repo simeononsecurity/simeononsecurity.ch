@@ -223,7 +223,7 @@ stscollective/flockyou:
   name: FlockYou
   copy: flockyou
   destination: https://stscollective.com/collections/flockyou-alpr-flock-safety-awareness-devices
-  match: '\b(flockyou|flock you)\b'
+  match: '\bflock[ -]?you\b'
   note: shipping
 stscollective/rayhunter:
   status: active

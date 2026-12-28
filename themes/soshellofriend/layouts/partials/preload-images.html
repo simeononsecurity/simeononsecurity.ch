@@ -55,37 +55,13 @@
   <link rel="prefetch" href="{{ $optimizedtiny }}" fetchpriority="high" media="(min-width: 900px)"/>
 <!-- END Preload and Prefetch Orange Website Ad Images -->
 
-<!-- Preload and Prefetch Pawnsapp Ad Images -->
-{{ $tinysrc := resources.Get "img/ads/pawnsapp/earn_money_general_300x300.webp" }}
-{{ $tinysrcpermalink := replace $tinysrc.RelPermalink ".webp" "" }}
-{{ $tiny := ($tinysrc.Resize "450x375 gif q90") }}
-  {{ $tinyfilename := printf "%s_%dx%d.%s" $tinysrcpermalink $tiny.Width $tiny.Height "webp" | urlize }}
-  {{ $tinyrenamedimage := $tiny | resources.Copy $tinyfilename }}
-  {{ $optimizedtiny := $tinyrenamedimage.Permalink }}   
-{{ $smallsrc := resources.Get "img/ads/pawnsapp/earn_money_general_468x60.webp" }}
-{{ $smallsrcpermalink := replace $smallsrc.RelPermalink ".webp" "" }}
-{{ $small := ($smallsrc.Resize "468x60 gif q90") }}
-  {{ $smallfilename := printf "%s_%dx%d.%s" $smallsrcpermalink $small.Width $small.Height "webp" | urlize }}
-  {{ $smallrenamedimage := $small | resources.Copy $smallfilename }}
-  {{ $optimizedsmall := $smallrenamedimage.Permalink }}   
-{{ $mediumsrc := resources.Get "img/ads/pawnsapp/earn_money_general_728x90.webp" }}
-{{ $mediumsrcpermalink := replace $mediumsrc.RelPermalink ".webp" "" }}
-{{ $medium := ($mediumsrc.Resize "728x90 gif q90") }}
-  {{ $mediumfilename := printf "%s_%dx%d.%s" $mediumsrcpermalink $medium.Width $medium.Height "webp" | urlize }}
-  {{ $mediumrenamedimage := $medium | resources.Copy $mediumfilename }}
-  {{ $optimizedmedium := $mediumrenamedimage.Permalink }} 
-  <link rel="prefetch" href="{{ $optimizedmedium }}" fetchpriority="low" media="(min-width: 728px)"/>
-  <link rel="prefetch" href="{{ $optimizedsmall }}" fetchpriority="low" media="(max-width: 727px) and (min-width: 468px)"/>
-  <link rel="prefetch" href="{{ $optimizedtiny }}" fetchpriority="low" media="(max-width: 467px) and (min-width: 450px)"/>
-<!-- Preload and Prefetch Pawnsapp Floating Ad Image -->
-{{ $tinysrc := resources.Get "img/ads/pawnsapp/earn_money_general_300x300.webp" }}
-{{ $tinysrcpermalink := replace $tinysrc.RelPermalink ".webp" "" }}
-{{ $tiny := ($tinysrc.Resize "255x212 gif q90") }}
-  {{ $tinyfilename := printf "%s_%dx%d.%s" $tinysrcpermalink $tiny.Width $tiny.Height "gif" | urlize }}
-  {{ $tinyrenamedimage := $tiny | resources.Copy $tinyfilename }}
-  {{ $optimizedtiny := $tinyrenamedimage.Permalink }}   
-  <link rel="prefetch" href="{{ $optimizedtiny }}" fetchpriority="high" media="(min-width: 900px)"/>
-<!-- END Preload and Prefetch Pawnsapp Ad Images -->
+<!-- Pawns.app artwork -->
+{{ $pawns := partial "ads/pawnsapp-artwork-assets.html" (dict "floating" false) }}
+{{ $pawnsFloating := partial "ads/pawnsapp-artwork-assets.html" (dict "floating" true) }}
+<link rel="prefetch" href="{{ ($pawns.wide | resources.Fingerprint).RelPermalink }}" fetchpriority="low" media="(min-width: 728px)">
+<link rel="prefetch" href="{{ ($pawns.medium | resources.Fingerprint).RelPermalink }}" fetchpriority="low" media="(468px <= width < 728px)">
+<link rel="prefetch" href="{{ ($pawns.fallback | resources.Fingerprint).RelPermalink }}" fetchpriority="low" media="(width < 468px)">
+<link rel="prefetch" href="{{ ($pawnsFloating.fallback | resources.Fingerprint).RelPermalink }}" fetchpriority="high" media="(min-width: 1540px) and (min-height: 480px)">
 
 <!-- Preload and Prefetch Earnapp Floating Ad Image -->
 {{ $tinysrc := resources.Get "img/ads/earnapp/banner_Website_200x200.webp" }}
@@ -233,189 +209,17 @@
 
 <!-- END Preload and Prefetch Bitdefender Ad Images -->
 
-<!-- Preload and Prefetch STS Collective Ad Images -->
-{{ $tinysrc := resources.Get "img/ads/stscollective/stscollective_ad_320x250.webp" }}
-{{ $tinysrcpermalink := replace $tinysrc.RelPermalink ".webp" "" }}
-{{ $tiny := ($tinysrc.Resize "320x250 webp q90") }}
-  {{ $tinyfilename := printf "%s_%dx%d.%s" $tinysrcpermalink $tiny.Width $tiny.Height "webp" | urlize }}
-  {{ $tinyrenamedimage := $tiny | resources.Copy $tinyfilename }}
-  {{ $optimizedtiny := $tinyrenamedimage.Permalink }}   
-{{ $smallsrc := resources.Get "img/ads/stscollective/stscollective_728x90_ad.webp" }}
-{{ $smallsrcpermalink := replace $smallsrc.RelPermalink ".webp" "" }}
-{{ $small := ($smallsrc.Resize "468x60 webp q90") }}
-  {{ $smallfilename := printf "%s_%dx%d.%s" $smallsrcpermalink $small.Width $small.Height "webp" | urlize }}
-  {{ $smallrenamedimage := $small | resources.Copy $smallfilename }}
-  {{ $optimizedsmall := $smallrenamedimage.Permalink }}   
-{{ $mediumsrc := resources.Get "img/ads/stscollective/stscollective_728x90_ad.webp" }}
-{{ $mediumsrcpermalink := replace $mediumsrc.RelPermalink ".webp" "" }}
-{{ $medium := ($mediumsrc.Resize "728x90 webp q90") }}
-  {{ $mediumfilename := printf "%s_%dx%d.%s" $mediumsrcpermalink $medium.Width $medium.Height "webp" | urlize }}
-  {{ $mediumrenamedimage := $medium | resources.Copy $mediumfilename }}
-  {{ $optimizedmedium := $mediumrenamedimage.Permalink }}
-  <link rel="prefetch" href="{{ $optimizedmedium }}" fetchpriority="low" media="(min-width: 728px)"/>
-  <link rel="prefetch" href="{{ $optimizedsmall }}" fetchpriority="low" media="(max-width: 727px) and (min-width: 468px)"/>
-  <link rel="prefetch" href="{{ $optimizedtiny }}" fetchpriority="low" media="(max-width: 467px) and (min-width: 420px)"/>
-<!-- Preload and Prefetch STS Collective Floating Ad Image -->
-{{ $tinysrc := resources.Get "img/ads/stscollective/stscollective_ad_320x250.webp" }}
-{{ $tinysrcpermalink := replace $tinysrc.RelPermalink ".webp" "" }}
-{{ $tiny := ($tinysrc.Resize "255x212 webp q90") }}
-  {{ $tinyfilename := printf "%s_%dx%d.%s" $tinysrcpermalink $tiny.Width $tiny.Height "webp" | urlize }}
-  {{ $tinyrenamedimage := $tiny | resources.Copy $tinyfilename }}
-  {{ $optimizedtiny := $tinyrenamedimage.Permalink }}   
-  <link rel="prefetch" href="{{ $optimizedtiny }}" fetchpriority="high" media="(min-width: 900px)"/>
-<!-- END Preload and Prefetch STS Collective Ad Images -->
-
-<!-- Preload and Prefetch RayHunter Ad Images -->
-{{ $tinysrc := resources.Get "img/ads/rayhunter/rayhunter_ad_320x250.webp" }}
-{{ $tinysrcpermalink := replace $tinysrc.RelPermalink ".webp" "" }}
-{{ $tiny := ($tinysrc.Resize "320x250 webp q90") }}
-  {{ $tinyfilename := printf "%s_%dx%d.%s" $tinysrcpermalink $tiny.Width $tiny.Height "webp" | urlize }}
-  {{ $tinyrenamedimage := $tiny | resources.Copy $tinyfilename }}
-  {{ $optimizedtiny := $tinyrenamedimage.Permalink }}   
-{{ $smallsrc := resources.Get "img/ads/rayhunter/rayhunter_728x90_ad.webp" }}
-{{ $smallsrcpermalink := replace $smallsrc.RelPermalink ".webp" "" }}
-{{ $small := ($smallsrc.Resize "468x60 webp q90") }}
-  {{ $smallfilename := printf "%s_%dx%d.%s" $smallsrcpermalink $small.Width $small.Height "webp" | urlize }}
-  {{ $smallrenamedimage := $small | resources.Copy $smallfilename }}
-  {{ $optimizedsmall := $smallrenamedimage.Permalink }}   
-{{ $mediumsrc := resources.Get "img/ads/rayhunter/rayhunter_728x90_ad.webp" }}
-{{ $mediumsrcpermalink := replace $mediumsrc.RelPermalink ".webp" "" }}
-{{ $medium := ($mediumsrc.Resize "728x90 webp q90") }}
-  {{ $mediumfilename := printf "%s_%dx%d.%s" $mediumsrcpermalink $medium.Width $medium.Height "webp" | urlize }}
-  {{ $mediumrenamedimage := $medium | resources.Copy $mediumfilename }}
-  {{ $optimizedmedium := $mediumrenamedimage.Permalink }}
-  <link rel="prefetch" href="{{ $optimizedmedium }}" fetchpriority="low" media="(min-width: 728px)"/>
-  <link rel="prefetch" href="{{ $optimizedsmall }}" fetchpriority="low" media="(max-width: 727px) and (min-width: 468px)"/>
-  <link rel="prefetch" href="{{ $optimizedtiny }}" fetchpriority="low" media="(max-width: 467px) and (min-width: 420px)"/>
-<!-- Preload and Prefetch RayHunter Floating Ad Image -->
-{{ $tinysrc := resources.Get "img/ads/rayhunter/rayhunter_ad_320x250.webp" }}
-{{ $tinysrcpermalink := replace $tinysrc.RelPermalink ".webp" "" }}
-{{ $tiny := ($tinysrc.Resize "255x212 webp q90") }}
-  {{ $tinyfilename := printf "%s_%dx%d.%s" $tinysrcpermalink $tiny.Width $tiny.Height "webp" | urlize }}
-  {{ $tinyrenamedimage := $tiny | resources.Copy $tinyfilename }}
-  {{ $optimizedtiny := $tinyrenamedimage.Permalink }}   
-  <link rel="prefetch" href="{{ $optimizedtiny }}" fetchpriority="high" media="(min-width: 900px)"/>
-<!-- END Preload and Prefetch RayHunter Ad Images -->
-
-<!-- Preload and Prefetch FlockYou Ad Images -->
-{{ $tinysrc := resources.Get "img/ads/flockyou/flockyou_ad_320x250.webp" }}
-{{ $tinysrcpermalink := replace $tinysrc.RelPermalink ".webp" "" }}
-{{ $tiny := ($tinysrc.Resize "320x250 webp q90") }}
-  {{ $tinyfilename := printf "%s_%dx%d.%s" $tinysrcpermalink $tiny.Width $tiny.Height "webp" | urlize }}
-  {{ $tinyrenamedimage := $tiny | resources.Copy $tinyfilename }}
-  {{ $optimizedtiny := $tinyrenamedimage.Permalink }}   
-{{ $smallsrc := resources.Get "img/ads/flockyou/flockyou_728x90_ad.webp" }}
-{{ $smallsrcpermalink := replace $smallsrc.RelPermalink ".webp" "" }}
-{{ $small := ($smallsrc.Resize "468x60 webp q90") }}
-  {{ $smallfilename := printf "%s_%dx%d.%s" $smallsrcpermalink $small.Width $small.Height "webp" | urlize }}
-  {{ $smallrenamedimage := $small | resources.Copy $smallfilename }}
-  {{ $optimizedsmall := $smallrenamedimage.Permalink }}   
-{{ $mediumsrc := resources.Get "img/ads/flockyou/flockyou_728x90_ad.webp" }}
-{{ $mediumsrcpermalink := replace $mediumsrc.RelPermalink ".webp" "" }}
-{{ $medium := ($mediumsrc.Resize "728x90 webp q90") }}
-  {{ $mediumfilename := printf "%s_%dx%d.%s" $mediumsrcpermalink $medium.Width $medium.Height "webp" | urlize }}
-  {{ $mediumrenamedimage := $medium | resources.Copy $mediumfilename }}
-  {{ $optimizedmedium := $mediumrenamedimage.Permalink }}
-  <link rel="prefetch" href="{{ $optimizedmedium }}" fetchpriority="low" media="(min-width: 728px)"/>
-  <link rel="prefetch" href="{{ $optimizedsmall }}" fetchpriority="low" media="(max-width: 727px) and (min-width: 468px)"/>
-  <link rel="prefetch" href="{{ $optimizedtiny }}" fetchpriority="low" media="(max-width: 467px) and (min-width: 420px)"/>
-<!-- Preload and Prefetch FlockYou Floating Ad Image -->
-{{ $tinysrc := resources.Get "img/ads/flockyou/flockyou_ad_320x250.webp" }}
-{{ $tinysrcpermalink := replace $tinysrc.RelPermalink ".webp" "" }}
-{{ $tiny := ($tinysrc.Resize "255x212 webp q90") }}
-  {{ $tinyfilename := printf "%s_%dx%d.%s" $tinysrcpermalink $tiny.Width $tiny.Height "webp" | urlize }}
-  {{ $tinyrenamedimage := $tiny | resources.Copy $tinyfilename }}
-  {{ $optimizedtiny := $tinyrenamedimage.Permalink }}   
-  <link rel="prefetch" href="{{ $optimizedtiny }}" fetchpriority="high" media="(min-width: 900px)"/>
-<!-- END Preload and Prefetch FlockYou Ad Images -->
-
-<!-- Preload and Prefetch Eye Spy Ad Images -->
-{{ $tinysrc := resources.Get "img/ads/eyespy/eyespy_ad_320x250.webp" }}
-{{ $tinysrcpermalink := replace $tinysrc.RelPermalink ".webp" "" }}
-{{ $tiny := ($tinysrc.Resize "320x250 webp q90") }}
-  {{ $tinyfilename := printf "%s_%dx%d.%s" $tinysrcpermalink $tiny.Width $tiny.Height "webp" | urlize }}
-  {{ $tinyrenamedimage := $tiny | resources.Copy $tinyfilename }}
-  {{ $optimizedtiny := $tinyrenamedimage.Permalink }}   
-{{ $smallsrc := resources.Get "img/ads/eyespy/eyespy_728x90_ad.webp" }}
-{{ $smallsrcpermalink := replace $smallsrc.RelPermalink ".webp" "" }}
-{{ $small := ($smallsrc.Resize "468x60 webp q90") }}
-  {{ $smallfilename := printf "%s_%dx%d.%s" $smallsrcpermalink $small.Width $small.Height "webp" | urlize }}
-  {{ $smallrenamedimage := $small | resources.Copy $smallfilename }}
-  {{ $optimizedsmall := $smallrenamedimage.Permalink }}   
-{{ $mediumsrc := resources.Get "img/ads/eyespy/eyespy_728x90_ad.webp" }}
-{{ $mediumsrcpermalink := replace $mediumsrc.RelPermalink ".webp" "" }}
-{{ $medium := ($mediumsrc.Resize "728x90 webp q90") }}
-  {{ $mediumfilename := printf "%s_%dx%d.%s" $mediumsrcpermalink $medium.Width $medium.Height "webp" | urlize }}
-  {{ $mediumrenamedimage := $medium | resources.Copy $mediumfilename }}
-  {{ $optimizedmedium := $mediumrenamedimage.Permalink }}
-  <link rel="prefetch" href="{{ $optimizedmedium }}" fetchpriority="low" media="(min-width: 728px)"/>
-  <link rel="prefetch" href="{{ $optimizedsmall }}" fetchpriority="low" media="(max-width: 727px) and (min-width: 468px)"/>
-  <link rel="prefetch" href="{{ $optimizedtiny }}" fetchpriority="low" media="(max-width: 467px) and (min-width: 420px)"/>
-<!-- Preload and Prefetch Eye Spy Floating Ad Image -->
-{{ $tinysrc := resources.Get "img/ads/eyespy/eyespy_ad_320x250.webp" }}
-{{ $tinysrcpermalink := replace $tinysrc.RelPermalink ".webp" "" }}
-{{ $tiny := ($tinysrc.Resize "255x212 webp q90") }}
-  {{ $tinyfilename := printf "%s_%dx%d.%s" $tinysrcpermalink $tiny.Width $tiny.Height "webp" | urlize }}
-  {{ $tinyrenamedimage := $tiny | resources.Copy $tinyfilename }}
-  {{ $optimizedtiny := $tinyrenamedimage.Permalink }}   
-  <link rel="prefetch" href="{{ $optimizedtiny }}" fetchpriority="high" media="(min-width: 900px)"/>
-<!-- END Preload and Prefetch Eye Spy Ad Images -->
-
-<!-- Preload and Prefetch Signal and Steel Ad Images -->
-{{ $tinysrc := resources.Get "img/ads/signalandsteel/signalandsteel-ad.webp" }}
-{{ $tinysrcpermalink := replace $tinysrc.RelPermalink ".webp" "" }}
-{{ $tiny := ($tinysrc.Resize "300x250 webp q90") }}
-  {{ $tinyfilename := printf "%s_%dx%d.%s" $tinysrcpermalink $tiny.Width $tiny.Height "webp" | urlize }}
-  {{ $tinyrenamedimage := $tiny | resources.Copy $tinyfilename }}
-  {{ $optimizedtiny := $tinyrenamedimage.Permalink }}   
-{{ $smallsrc := resources.Get "img/ads/signalandsteel/signalandsteel-ad.webp" }}
-{{ $smallsrcpermalink := replace $smallsrc.RelPermalink ".webp" "" }}
-{{ $small := ($smallsrc.Resize "468x60 webp q90") }}
-  {{ $smallfilename := printf "%s_%dx%d.%s" $smallsrcpermalink $small.Width $small.Height "webp" | urlize }}
-  {{ $smallrenamedimage := $small | resources.Copy $smallfilename }}
-  {{ $optimizedsmall := $smallrenamedimage.Permalink }}   
-{{ $mediumsrc := resources.Get "img/ads/signalandsteel/signalandsteel-ad.webp" }}
-{{ $mediumsrcpermalink := replace $mediumsrc.RelPermalink ".webp" "" }}
-{{ $medium := ($mediumsrc.Resize "728x90 webp q90") }}
-  {{ $mediumfilename := printf "%s_%dx%d.%s" $mediumsrcpermalink $medium.Width $medium.Height "webp" | urlize }}
-  {{ $mediumrenamedimage := $medium | resources.Copy $mediumfilename }}
-  {{ $optimizedmedium := $mediumrenamedimage.Permalink }}
-  <link rel="prefetch" href="{{ $optimizedmedium }}" fetchpriority="low" media="(min-width: 728px)"/>
-  <link rel="prefetch" href="{{ $optimizedsmall }}" fetchpriority="low" media="(max-width: 727px) and (min-width: 468px)"/>
-  <link rel="prefetch" href="{{ $optimizedtiny }}" fetchpriority="low" media="(max-width: 467px) and (min-width: 420px)"/>
-<!-- Preload and Prefetch Signal and Steel Floating Ad Image -->
-{{ $tinysrc := resources.Get "img/ads/signalandsteel/signalandsteel-ad.webp" }}
-{{ $tinysrcpermalink := replace $tinysrc.RelPermalink ".webp" "" }}
-{{ $tiny := ($tinysrc.Resize "255x212 webp q90") }}
-  {{ $tinyfilename := printf "%s_%dx%d.%s" $tinysrcpermalink $tiny.Width $tiny.Height "webp" | urlize }}
-  {{ $tinyrenamedimage := $tiny | resources.Copy $tinyfilename }}
-  {{ $optimizedtiny := $tinyrenamedimage.Permalink }}   
-  <link rel="prefetch" href="{{ $optimizedtiny }}" fetchpriority="high" media="(min-width: 900px)"/>
-<!-- END Preload and Prefetch Signal and Steel Ad Images -->
-
-<!-- Preload and Prefetch Signal and Steel Banner Ad Images -->
-{{ $bannersrc := resources.Get "img/ads/signalandsteel/signalandsteel_728x90_ad.webp" }}
-{{ $bannersrcpermalink := replace $bannersrc.RelPermalink ".webp" "" }}
-{{ $banner := ($bannersrc.Resize "728x90 webp q90") }}
-  {{ $bannerfilename := printf "%s_%dx%d.%s" $bannersrcpermalink $banner.Width $banner.Height "webp" | urlize }}
-  {{ $bannerrenamedimage := $banner | resources.Copy $bannerfilename }}
-  {{ $optimizedbanner := $bannerrenamedimage.Permalink }}   
-{{ $smallsrc := resources.Get "img/ads/signalandsteel/signalandsteel_728x90_ad.webp" }}
-{{ $smallsrcpermalink := replace $smallsrc.RelPermalink ".webp" "" }}
-{{ $small := ($smallsrc.Resize "468x60 webp q90") }}
-  {{ $smallfilename := printf "%s_%dx%d.%s" $smallsrcpermalink $small.Width $small.Height "webp" | urlize }}
-  {{ $smallrenamedimage := $small | resources.Copy $smallfilename }}
-  {{ $optimizedsmall := $smallrenamedimage.Permalink }}   
-{{ $tinysrc := resources.Get "img/ads/signalandsteel/signalandsteel_728x90_ad.webp" }}
-{{ $tinysrcpermalink := replace $tinysrc.RelPermalink ".webp" "" }}
-{{ $tiny := ($tinysrc.Resize "320x40 webp q90") }}
-  {{ $tinyfilename := printf "%s_%dx%d.%s" $tinysrcpermalink $tiny.Width $tiny.Height "webp" | urlize }}
-  {{ $tinyrenamedimage := $tiny | resources.Copy $tinyfilename }}
-  {{ $optimizedtiny := $tinyrenamedimage.Permalink }}  
-  <link rel="prefetch" href="{{ $optimizedbanner }}" fetchpriority="low" media="(min-width: 728px)"/>
-  <link rel="prefetch" href="{{ $optimizedsmall }}" fetchpriority="low" media="(max-width: 727px) and (min-width: 468px)"/>
-  <link rel="prefetch" href="{{ $optimizedtiny }}" fetchpriority="low" media="(max-width: 467px) and (min-width: 420px)"/>
-<!-- END Preload and Prefetch Signal and Steel Banner Ad Images -->
+<!-- STS Collective and Signal & Steel artwork -->
+{{ range slice "stscollective" "rayhunter" "flockyou" "eyespy" "signalandsteel" }}
+  {{ $art := partial "ads/brand-artwork-assets.html" (dict "brand" .) }}
+  {{ $floating := partial "ads/brand-artwork-assets.html" (dict "brand" . "floating" true) }}
+  <link rel="prefetch" href="{{ ($art.wide | resources.Fingerprint).RelPermalink }}" fetchpriority="low" media="(min-width: 728px)">
+  <link rel="prefetch" href="{{ ($art.medium | resources.Fingerprint).RelPermalink }}" fetchpriority="low" media="(468px <= width < 728px)">
+  <link rel="prefetch" href="{{ ($art.fallback | resources.Fingerprint).RelPermalink }}" fetchpriority="low" media="(width < 468px)">
+  <link rel="prefetch" href="{{ ($floating.fallback | resources.Fingerprint).RelPermalink }}" fetchpriority="high" media="(min-width: 1540px) and (min-height: 480px)">
+{{ end }}
+{{ $signalBanner := partial "ads/brand-artwork-assets.html" (dict "brand" "signalandsteel" "banner" true) }}
+<link rel="prefetch" href="{{ ($signalBanner.fallback | resources.Fingerprint).RelPermalink }}" fetchpriority="low" media="(width < 468px)">
 
 <!-- Preload and Prefetch Cover Images on List Pages -->
 {{- if .IsSection -}}

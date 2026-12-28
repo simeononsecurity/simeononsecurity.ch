@@ -945,9 +945,63 @@ svg {
 }
 
 .ad-image-placement a {
-  max-width: 100%;
+  inline-size: fit-content;
+  max-inline-size: 100%;
+  overflow: hidden;
   border-radius: 12px;
   box-shadow: 0 0 0 1px var(--control-border);
+}
+
+.ad-image-placement:not(.ad-image-placement--floating) > a {
+  margin-block: 10px;
+}
+
+.ad-image-placement picture {
+  display: block;
+}
+
+.ad-image-placement img {
+  display: block;
+  max-inline-size: 100%;
+  block-size: auto;
+  margin: 0;
+}
+
+.ad-picture-link {
+  text-decoration: none;
+}
+
+.ad-picture-link__cta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: center;
+  gap: 0.1rem 0.65rem;
+  contain: inline-size;
+  padding: 0.4rem 0.55rem;
+  background: #111827;
+  color: #93c5fd;
+  font-size: 0.75rem;
+  line-height: 1.4;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+.ad-picture-link__cta strong {
+  color: #fbbf24;
+}
+
+.ad-image-placement--floating > .ad-picture-link {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  z-index: 9999;
+}
+
+@media (width < 900px) {
+  .ad-image-placement--floating > .ad-picture-link {
+    display: none;
+  }
 }
 
 .ad-image-placement a:focus-visible,
@@ -964,7 +1018,8 @@ svg {
   justify-content: space-between;
   gap: 0.7rem 1rem;
   box-sizing: border-box;
-  width: min(100%, 728px);
+  inline-size: fit-content;
+  max-inline-size: min(100%, 728px);
   margin: 10px auto;
   padding: 0.9rem 1rem;
   border: 1px solid var(--control-border);
@@ -1220,7 +1275,7 @@ svg {
   bottom: 20px;
   left: 20px;
   z-index: 9999;
-  width: 255px;
+  inline-size: 255px;
   margin: 0;
   padding: 0.65rem 0.75rem;
   gap: 0.55rem 0.65rem;
