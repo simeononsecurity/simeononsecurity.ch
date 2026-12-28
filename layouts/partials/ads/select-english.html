@@ -78,7 +78,7 @@
 {{ if not $matchedAd }}
   {{ range $kw := $passiveIncomeKeywords }}
     {{ if strings.Contains $haystack $kw }}
-      {{ $passiveIncomeAds := slice "pawnsapp/pawnsapp" "traffmonetizer/traffmonetizer" }}
+      {{ $passiveIncomeAds := slice "traffmonetizer/traffmonetizer" }}
       {{ if $floating }}
         {{ $passiveIncomeAds = $passiveIncomeAds | append "earnapp/earnapp" }}
       {{ end }}

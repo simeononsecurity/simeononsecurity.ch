@@ -55,23 +55,21 @@
   <link rel="prefetch" href="{{ $optimizedtiny }}" fetchpriority="high" media="(min-width: 900px)"/>
 <!-- END Preload and Prefetch Orange Website Ad Images -->
 
-<!-- Pawns.app artwork -->
-{{ $pawns := partial "ads/pawnsapp-artwork-assets.html" (dict "floating" false) }}
-{{ $pawnsFloating := partial "ads/pawnsapp-artwork-assets.html" (dict "floating" true) }}
-<link rel="prefetch" href="{{ ($pawns.wide | resources.Fingerprint).RelPermalink }}" fetchpriority="low" media="(min-width: 728px)">
-<link rel="prefetch" href="{{ ($pawns.medium | resources.Fingerprint).RelPermalink }}" fetchpriority="low" media="(468px <= width < 728px)">
-<link rel="prefetch" href="{{ ($pawns.fallback | resources.Fingerprint).RelPermalink }}" fetchpriority="low" media="(width < 468px)">
-<link rel="prefetch" href="{{ ($pawnsFloating.fallback | resources.Fingerprint).RelPermalink }}" fetchpriority="high" media="(min-width: 1540px) and (min-height: 480px)">
-
-<!-- Preload and Prefetch Earnapp Floating Ad Image -->
-{{ $tinysrc := resources.Get "img/ads/earnapp/banner_Website_200x200.webp" }}
-{{ $tinysrcpermalink := replace $tinysrc.RelPermalink ".webp" "" }}
-{{ $tiny := ($tinysrc.Resize "255x webp q100") }}
-  {{ $tinyfilename := printf "%s_%dx%d.%s" $tinysrcpermalink $tiny.Width $tiny.Height "webp" | urlize }}
-  {{ $tinyrenamedimage := $tiny | resources.Copy $tinyfilename }}
-  {{ $optimizedtiny := $tinyrenamedimage.Permalink }}   
-  <link rel="prefetch" href="{{ $optimizedtiny }}" fetchpriority="high" media="(min-width: 900px)"/>
-<!-- END Preload and Prefetch Earnapp Ad Images -->
+<!-- Responsive referral artwork -->
+{{ $lang := lower .Site.Language.Lang }}
+{{ $pawns := index hugo.Data.ad_campaigns "pawnsapp/pawnsapp" }}
+{{ if partial "ads/eligible.html" (dict "lang" $lang "campaign" $pawns) }}
+  {{ $assets := partial "ads/referral-artwork-assets.html" (dict "creative" "pawnsapp/pawnsapp" "floating" false) }}
+  <link rel="prefetch" href="{{ ($assets.wide | resources.Fingerprint).RelPermalink }}" fetchpriority="low" media="(min-width: 728px)">
+  <link rel="prefetch" href="{{ ($assets.medium | resources.Fingerprint).RelPermalink }}" fetchpriority="low" media="(468px <= width < 728px)">
+  <link rel="prefetch" href="{{ ($assets.fallback | resources.Fingerprint).RelPermalink }}" fetchpriority="low" media="(width < 468px)">
+{{ end }}
+{{ range $campaign, $creative := dict "pawnsapp/pawnsapp" "pawnsapp/pawnsapp" "earnapp/earnapp" "earnapp/earnapp" "amazon/audible2" "amazon/audible-gift" }}
+  {{ if partial "ads/eligible.html" (dict "lang" $lang "campaign" (index hugo.Data.ad_campaigns $campaign)) }}
+    {{ $assets := partial "ads/referral-artwork-assets.html" (dict "creative" $creative "floating" true) }}
+    <link rel="prefetch" href="{{ ($assets.fallback | resources.Fingerprint).RelPermalink }}" fetchpriority="high" media="(min-width: 1540px) and (min-height: 480px)">
+  {{ end }}
+{{ end }}
 
 <!-- Preload and Prefetch Amazon Audible Floating Ad Image -->
 {{ $tinysrc := resources.Get "img/ads/amazon/audible-300x250.webp" }}
@@ -81,13 +79,6 @@
   {{ $tinyrenamedimage := $tiny | resources.Copy $tinyfilename }}
   {{ $optimizedtiny := $tinyrenamedimage.Permalink }}    
   <link rel="prefetch" href="{{ $optimizedtiny }}" fetchpriority="high" media="(min-width: 900px)"/>
-{{ $tinysrc := resources.Get "img/ads/amazon/audible2.webp" }}
-  {{ $tinysrcpermalink := replace $tinysrc.RelPermalink ".webp" "" }}
-  {{ $tiny := ($tinysrc.Resize "255x webp q100") }}
-    {{ $tinyfilename := printf "%s_%dx%d.%s" $tinysrcpermalink $tiny.Width $tiny.Height "webp" | urlize }}
-    {{ $tinyrenamedimage := $tiny | resources.Copy $tinyfilename }}
-    {{ $optimizedtiny := $tinyrenamedimage.Permalink }}   
-    <link rel="prefetch" href="{{ $optimizedtiny }}" fetchpriority="high" media="(min-width: 900px)"/>
 {{ $tinysrc := resources.Get "img/ads/amazon/student_prime_300x250.webp" }}
   {{ $tinysrcpermalink := replace $tinysrc.RelPermalink ".webp" "" }}
   {{ $tiny := ($tinysrc.Resize "255x webp q100") }}
@@ -96,38 +87,6 @@
     {{ $optimizedtiny := $tinyrenamedimage.Permalink }} 
     <link rel="prefetch" href="{{ $optimizedtiny }}" fetchpriority="high" media="(min-width: 900px)"/>
 <!-- END Preload and Prefetch Amazon Audible Ad Images -->
-
-<!-- Preload and Prefetch traffmonitizer Ad Images -->
-{{ $tinysrc := resources.Get "img/ads/traffmonetizer/make_passive_money_online_by_sharing_your_internet-1080x1080.webp" }}
-{{ $tinysrcpermalink := replace $tinysrc.RelPermalink ".webp" "" }}
-{{ $tiny := ($tinysrc.Resize "450x webp q90") }}
-  {{ $tinyfilename := printf "%s_%dx%d.%s" $tinysrcpermalink $tiny.Width $tiny.Height "webp" | urlize }}
-  {{ $tinyrenamedimage := $tiny | resources.Copy $tinyfilename }}
-  {{ $optimizedtiny := $tinyrenamedimage.Permalink }}   
-{{ $smallsrc := resources.Get "img/ads/traffmonetizer/make_passive_money_online_by_sharing_your_internet-728x90.webp" }}
-{{ $smallsrcpermalink := replace $smallsrc.RelPermalink ".webp" "" }}
-{{ $small := ($smallsrc.Resize "468x webp q80") }}
-  {{ $smallfilename := printf "%s_%dx%d.%s" $smallsrcpermalink $small.Width $small.Height "webp" | urlize }}
-  {{ $smallrenamedimage := $small | resources.Copy $smallfilename }}
-  {{ $optimizedsmall := $smallrenamedimage.Permalink }}   
-{{ $mediumsrc := resources.Get "img/ads/traffmonetizer/make_passive_money_online_by_sharing_your_internet-728x90.webp" }}
-{{ $mediumsrcpermalink := replace $mediumsrc.RelPermalink ".webp" "" }}
-{{ $medium := ($mediumsrc.Resize "728x webp q80") }}
-  {{ $mediumfilename := printf "%s_%dx%d.%s" $mediumsrcpermalink $medium.Width $medium.Height "webp" | urlize }}
-  {{ $mediumrenamedimage := $medium | resources.Copy $mediumfilename }}
-  {{ $optimizedmedium := $mediumrenamedimage.Permalink }} 
-  <link rel="prefetch" href="{{ $optimizedmedium }}" fetchpriority="low" media="(min-width: 728px)"/>
-  <link rel="prefetch" href="{{ $optimizedsmall }}" fetchpriority="low" media="(max-width: 727px) and (min-width: 468px)"/>
-  <link rel="prefetch" href="{{ $optimizedtiny }}" fetchpriority="low" media="(max-width: 467px) and (min-width: 450px)"/>
-<!-- Preload and Prefetch traffmonitizer Floating Ad Image -->
-{{ $tinysrc := resources.Get "img/ads/traffmonetizer/make_passive_money_online_by_sharing_your_internet-1080x1080.webp" }}
-{{ $tinysrcpermalink := replace $tinysrc.RelPermalink ".webp" "" }}
-{{ $tiny := ($tinysrc.Resize "255x webp q90") }}
-  {{ $tinyfilename := printf "%s_%dx%d.%s" $tinysrcpermalink $tiny.Width $tiny.Height "webp" | urlize }}
-  {{ $tinyrenamedimage := $tiny | resources.Copy $tinyfilename }}
-  {{ $optimizedtiny := $tinyrenamedimage.Permalink }}   
-  <link rel="prefetch" href="{{ $optimizedtiny }}" fetchpriority="high" media="(min-width: 900px)"/>
-<!-- END Preload and Prefetch traffmonitizer Ad Images -->
 
 <!-- Preload and Prefetch StartMail Ad Images -->
 {{ $tinysrc := resources.Get "img/ads/startmail/startmail_1_500x500.webp" }}
@@ -151,13 +110,6 @@
   <link rel="prefetch" href="{{ $optimizedmedium }}" fetchpriority="low" media="(min-width: 728px)"/>
   <link rel="prefetch" href="{{ $optimizedsmall }}" fetchpriority="low" media="(max-width: 727px) and (min-width: 468px)"/>
   <link rel="prefetch" href="{{ $optimizedtiny }}" fetchpriority="low" media="(max-width: 467px) and (min-width: 450px)"/>
-  {{ $tinysrc := resources.Get "img/ads/traffmonetizer/make_passive_money_online_by_sharing_your_internet-1080x1080.webp" }}
-  {{ $tinysrcpermalink := replace $tinysrc.RelPermalink ".webp" "" }}
-  {{ $tiny := ($tinysrc.Resize "450x webp q90") }}
-    {{ $tinyfilename := printf "%s_%dx%d.%s" $tinysrcpermalink $tiny.Width $tiny.Height "webp" | urlize }}
-    {{ $tinyrenamedimage := $tiny | resources.Copy $tinyfilename }}
-    {{ $optimizedtiny := $tinyrenamedimage.Permalink }}   
-  <link rel="prefetch" href="{{ $optimizedtiny }}" fetchpriority="low" media="(max-width: 467px) and (min-width: 450px)"/>
 <!-- Preload and Prefetch StartMail Floating Ad Image -->
 {{ $tinysrc := resources.Get "img/ads/startmail/startmail_1_500x500.webp" }}
 {{ $tinysrcpermalink := replace $tinysrc.RelPermalink ".webp" "" }}
@@ -166,14 +118,6 @@
   {{ $tinyrenamedimage := $tiny | resources.Copy $tinyfilename }}
   {{ $optimizedtiny := $tinyrenamedimage.Permalink }}   
   <link rel="prefetch" href="{{ $optimizedtiny }}" fetchpriority="high" media="(min-width: 900px)"/>
-{{ $tinysrc := resources.Get "img/ads/startmail/startmail_2_500x500.webp" }}
-{{ $tinysrcpermalink := replace $tinysrc.RelPermalink ".webp" "" }}
-{{ $tiny := ($tinysrc.Resize "255x webp q100") }}
-  {{ $tinyfilename := printf "%s_%dx%d.%s" $tinysrcpermalink $tiny.Width $tiny.Height "webp" | urlize }}
-  {{ $tinyrenamedimage := $tiny | resources.Copy $tinyfilename }}
-  {{ $optimizedtiny := $tinyrenamedimage.Permalink }}  
-  <link rel="prefetch" href="{{ $optimizedtiny }}" fetchpriority="high" media="(min-width: 900px)"/>
-
 <!-- END Preload and Prefetch StartMail Ad Images -->
 {{ $smallsrc := resources.Get "img/ads/bitdefender/bitwarden-business-320x50.webp" }}
 {{ $smallsrcpermalink := replace $smallsrc.RelPermalink ".webp" "" }}

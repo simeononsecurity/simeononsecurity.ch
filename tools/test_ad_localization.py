@@ -148,6 +148,8 @@ disableKinds = ["taxonomy", "term"]
         for case, (title, _) in PRODUCT_CASES.items():
             write_content(fixture, lang, case, title)
         write_content(fixture, lang, "product-priority", "NextDNS and FIDO2 security keys")
+        write_content(fixture, lang, "pawnsapp", "Pawns.app")
+        write_content(fixture, lang, "bandwidth-sharing", "Share unused bandwidth")
         write_content(fixture, lang, "earnapp", "EarnApp")
         write_content(fixture, lang, "traffmonetizer", "Traffmonetizer")
         write_content(fixture, lang, "embed", "Direct placements", body=(
@@ -313,6 +315,12 @@ def verify_matrix(destination, locales, variations, campaigns):
                     if placement == "eager-floating":
                         verify_ad(ad, lang, translations, campaigns[campaign_id],
                                   expected_href(f"{campaign_id}-{placement}.html"))
+            for placement in PLACEMENTS:
+                pawns = only(page("pawnsapp")[placement], 1)
+                assert pawns.attrs["href"] == expected_href(f"pawnsapp/pawnsapp-{placement}.html"), pawns
+                assert "paid online surveys" in only(pawns.images, 1)["alt"], pawns
+                bandwidth_ad = only(page("bandwidth-sharing")[placement], 1)
+                assert "pawns.app" not in bandwidth_ad.attrs["href"], bandwidth_ad
             for name in ("drafts", "traffmonetizer"):
                 for placement in PLACEMENTS:
                     ad = only(page(name)[placement], 1)

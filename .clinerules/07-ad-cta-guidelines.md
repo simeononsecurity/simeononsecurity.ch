@@ -62,6 +62,14 @@ alternative in the smallest slot and in each applicable locale. Follow the
 [ad creative workflow](../.agents/skills/sos-ad-creative/SKILL.md#match-the-cta-to-the-reader)
 to record the evidence.
 
+For bandwidth-sharing ads, say the reader shares unused internet bandwidth.
+Explain how the service uses the connection when the format has room. Leave
+out sample balances, payout promises, and passive-income claims. Verify the
+current offer against the provider's product and referral pages. If the
+provider retires bandwidth sharing, remove the campaign from the
+bandwidth-sharing topic pool in `ads/select-english.html`; keep named
+placements only if the existing referral destination supports the new offer.
+
 ## Public Advertising Examples and Templates
 
 Keep the fictional examples for `content/advertise/index.en.md` in
