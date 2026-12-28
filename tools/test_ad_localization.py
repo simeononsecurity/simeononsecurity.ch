@@ -245,6 +245,8 @@ def verify_matrix(destination, locales, variations, campaigns):
                 for image in ad.images:
                     src = urlsplit(image["src"]).path.lstrip("/")
                     assert (destination / src).is_file(), (lang, path, src)
+                    if path.endswith("-eager-floating.html"):
+                        assert image["loading"] == "lazy" and image["fetchpriority"] == "low", image
 
         assert all(not page("home")[placement] for placement in PLACEMENTS)
         targeted = {
@@ -294,7 +296,7 @@ def verify_matrix(destination, locales, variations, campaigns):
                     href = f"https://www.amazon.com/dp/{asin}/ref=nosim?tag=sos08d-20"
                     verify_ad(ad, lang, translations, campaign, href)
                     image = ad.images[0]
-                    assert image["loading"] == ("lazy" if placement == "lazy" else "eager"), image
+                    assert image["loading"] == ("eager" if placement == "eager" else "lazy"), image
             for name in ("neutral", "product-list"):
                 for placement in PLACEMENTS:
                     ad = only(page(name)[placement], 1)

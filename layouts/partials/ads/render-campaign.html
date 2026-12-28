@@ -11,7 +11,7 @@
          lang="{{ $lang }}" dir="{{ if eq $lang "ar" }}rtl{{ else }}ltr{{ end }}"
          target="_blank" rel="noopener nofollow sponsored">
         {{- if $campaign.amazon_product }}
-          {{- $lazy := hasSuffix $.path "-lazy.html" -}}
+          {{- $lazy := or (hasSuffix $.path "-lazy.html") (hasSuffix $.path "-eager-floating.html") -}}
           {{- with resources.Get $campaign.image }}
             <span class="localized-ad__product-media">
               <img src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}"

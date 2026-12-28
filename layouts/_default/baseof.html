@@ -14,6 +14,7 @@
       </title>
     {{ end }}
     {{ partialCached "head.html" . .Page .Page.Page .Site.Language.Lang .Language.Lang }}
+    {{ block "image-preloads" . }}{{ end }}
   </head>
   <body class="{{ if ne $.Site.Params.defaultTheme "light" }}dark-theme{{ end }}">
     {{ if .IsHome }}
@@ -31,5 +32,7 @@
         {{ partialCached "footer.html" . .Page .Page.Page .Site.Language.Lang .Language.Lang }}
       {{ end }}
     </div>
+    {{ $imageLoadingScript := resources.Get "js/image-loading.js" | resources.Minify }}
+    <script data-image-loading>{{ $imageLoadingScript.Content | safeJS }}</script>
   </body>
 </html>

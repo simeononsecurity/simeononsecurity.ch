@@ -82,9 +82,10 @@ Every brand ad partial (lazy, eager, eager-floating) must follow this structure:
 - `title` attribute on the `<a>` tag names the brand, the product category, and
   the discount code.
 - Lazy variants: `fetchpriority="low" loading="lazy"`.
-- Eager variants: `fetchpriority="high" loading="eager"`.
+- In-page eager variants: `fetchpriority="high" loading="eager"`.
 - Floating variants: `position: fixed; bottom: 20px; left: 20px; z-index: 9999`.
-  Hidden on viewports below 900px via `@media (min-width: 900px)`.
+  The shared slot appears from 1540×480 px. Use native lazy loading at low
+  priority initially. The viewport script raises priority for a visible ad.
 
 ## Responsive artwork and outlines
 

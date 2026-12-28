@@ -1,3 +1,7 @@
+{{ define "image-preloads" }}
+  {{ if .Params.Cover }}{{ partial "preload-images.html" . }}{{ end }}
+{{ end }}
+
 {{ define "main" }}
   {{ $languageCode := $.Site.Language.Locale }}
   {{ $isntDefault := not (or (eq (trim $.Site.Params.contentTypeName " ") "posts") (eq (trim $.Site.Params.contentTypeName " ") "")) }}
@@ -31,7 +35,7 @@
     </div>
 
     {{ if .Params.Cover }}
-      {{ partialCached "postcover.html" (dict "context" . "imgloading" $imgloading) .Page }}
+      {{ partialCached "postcover.html" (dict "context" . "imgloading" $imgloading) .Page $imgloading }}
     {{ end }}
 
     {{ partialCached "share-buttons.html" . .Page .Page.Page }}

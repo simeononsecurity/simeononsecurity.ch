@@ -409,8 +409,12 @@ Its `sizes` mirrors the CSS caps: 240px from 384px viewport width, 480px from
 780px, and 731px from 2560px; below 384px the measured slot is
 `calc(85vw - 34px)` (85% of the viewport width after the 40px article gutter). Match
 `sizes` to measured display widths when changing those CSS rules, including
-high-DPR mobile cases. The first visible cover remains eager/high priority.
-Do not put every cover derivative in a separate preload/prefetch link.
+high-DPR mobile cases. A single-page cover uses one responsive head preload
+and stays eager at high priority. Share the actual `srcset`, `sizes`, and media
+condition between the preload and picture through `postcover-assets.html`.
+Build the preload's `imagesrcset` from the HTML-escaped candidate list and mark
+the complete attribute with `safeHTMLAttr`. Direct interpolation treats the list
+as one URL and percent-encodes the spaces before its width descriptors.
 
 The figure shortcode fixes its `<figure>` width at `min(80vw, 640px)` (capped to
 its container), then sets the `<img>` to 80% of that box. This preserves the
@@ -424,11 +428,15 @@ smaller hints also shrink the rendered image and leave the hint overstated.
 Verify requested variants and `currentSrc` after scrolling lazy figures into view;
 do not confuse the `src` fallback with a requested original image.
 
-`layouts/partials/preload-images.html` intentionally overrides the theme's global
-`preload-images.html` with no speculative image hints. The theme prefetches every ad
-creative plus several covers even when the page never displays them; the visible
-`<picture>/<img>` elements already request their chosen variant. Verify the built
-HTML head has no such image prefetches before reporting a bandwidth reduction.
+The root `image-preloads` block emits a hint only where the layout declares an
+early image. Avoid the theme's global catalogue of ad and cover hints. Homepage
+and list covers, article figures, and floating ads use native lazy loading.
+Run `assets/js/image-loading.js` inline after the image markup to set priority
+before Chromium starts native lazy requests where possible. Measure the viewport
+and check whether each candidate appears at sampled points inside its visible
+rectangle. Keep native lazy loading as readers approach other images. Verify
+the cover preload matches `currentSrc` and shares its request. Check the actual
+priority of an initially visible lazy request, a scroll, and a hidden floating ad.
 
 `layouts/section/carousel.html` renders existing cover images as 480/731px WebP
 thumbnails rather than loading the raw source into 300px tiles. Both the initial

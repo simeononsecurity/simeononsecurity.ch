@@ -1,0 +1,55 @@
+{{- $result := dict -}}
+{{ if and (not (or (eq .Params.Cover "") (eq .Params.Cover " ") (eq .Params.Cover "/img/cover/" ))) (not (strings.HasSuffix .Params.Cover "/")) (not (fileExists .Params.Cover))}}
+  {{ $cover := resources.Get (.Params.Cover)}}
+  {{ if .Params.UseRelativeCover }}
+    {{ $cover = resources.GetRemote (printf "%s%s" .Permalink .Params.Cover) }}
+  {{ end }}
+  {{ if $cover }}
+    {{ $permalink := replace $cover.RelPermalink (printf ".%s" $cover.MediaType.SubType) "" }}
+    {{ $tiny := ($cover.Resize "240x webp q50") }}
+    {{ $tinyfilename := printf "%s_%dx%d.%s" $permalink $tiny.Width $tiny.Height "webp" | urlize }}
+    {{ $tinyrenamedimage := $tiny | resources.Copy ((urls.Parse $tinyfilename).Path) }}
+    {{ $optimizedtiny := $tinyrenamedimage.Permalink}}
+    {{ $small := ($cover.Resize "480x webp q50") }}
+    {{ $smallfilename := printf "%s_%dx%d.%s" $permalink $small.Width $small.Height "webp" | urlize }}
+    {{ $smallrenamedimage := $small | resources.Copy ((urls.Parse $smallfilename).Path) }}
+    {{ $optimizedsmall := $smallrenamedimage.Permalink}}
+    {{ $medium := ($cover.Resize "731x webp q50") }}
+    {{ $mediumfilename := printf "%s_%dx%d.%s" $permalink $medium.Width $medium.Height "webp" | urlize }}
+    {{ $mediumrenamedimage := $medium | resources.Copy ((urls.Parse $mediumfilename).Path) }}
+    {{ $optimizedmedium := $mediumrenamedimage.Permalink}}
+    {{ $highDPIWidth := 960 }}
+    {{ if lt $cover.Width $highDPIWidth }}{{ $highDPIWidth = $cover.Width }}{{ end }}
+    {{ $highDPI := ($cover.Resize (printf "%dx webp q65" $highDPIWidth)) }}
+    {{ $highDPIfilename := printf "%s_%dx%d.%s" $permalink $highDPI.Width $highDPI.Height "webp" | urlize }}
+    {{ $highDPIrenamedimage := $highDPI | resources.Copy ((urls.Parse $highDPIfilename).Path) }}
+    {{ $optimizedhighDPI := $highDPIrenamedimage.Permalink }}
+    {{ $largeWidth := 1920 }}
+    {{ if lt $cover.Width $largeWidth }}{{ $largeWidth = $cover.Width }}{{ end }}
+    {{ $large := ($cover.Resize (printf "%dx webp q90" $largeWidth)) }}
+    {{ $largefilename := printf "%s_%dx%d.%s" $permalink $large.Width $large.Height "webp" | urlize }}
+    {{ $largerenamedimage := $large | resources.Copy ((urls.Parse $largefilename).Path) }}
+    {{ $optimizedlarge := $largerenamedimage.Permalink}}
+    {{ $candidates := slice
+      (printf "%s %dw" $optimizedtiny $tiny.Width)
+      (printf "%s %dw" $optimizedsmall $small.Width)
+      (printf "%s %dw" $optimizedmedium $medium.Width)
+    }}
+    {{ if gt $highDPI.Width $medium.Width }}
+      {{ $candidates = $candidates | append (printf "%s %dw" $optimizedhighDPI $highDPI.Width) }}
+    {{ end }}
+    {{ if gt $large.Width $highDPI.Width }}
+      {{ $candidates = $candidates | append (printf "%s %dw" $optimizedlarge $large.Width) }}
+    {{ end }}
+    {{ $result = dict
+      "cover" $cover
+      "fallback" $optimizedtiny
+      "width" $medium.Width
+      "height" $medium.Height
+      "srcset" (delimit $candidates ", ")
+      "sizes" "(min-width: 2560px) 731px, (min-width: 780px) 480px, (min-width: 384px) 240px, calc(85vw - 34px)"
+      "media" "(min-width: 200px)"
+    }}
+  {{ end }}
+{{ end }}
+{{- return $result -}}

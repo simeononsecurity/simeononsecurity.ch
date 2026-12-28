@@ -1,3 +1,4 @@
-{{/* The theme's global image hints prefetch every ad creative and several cover
-     sizes even when none is displayed. Keep image selection with the existing
-     <picture>/<img> markup; browser-native loading requests only the chosen asset. */}}
+{{- with partialCached "postcover-assets.html" . .Page -}}
+  <link rel="preload" as="image" fetchpriority="high"
+        {{ printf `imagesrcset="%s"` (htmlEscape .srcset) | safeHTMLAttr }} imagesizes="{{ .sizes }}" media="{{ .media }}">
+{{- end -}}

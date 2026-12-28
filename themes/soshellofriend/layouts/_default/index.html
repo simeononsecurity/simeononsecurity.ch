@@ -3,7 +3,6 @@
   {{ $isntDefault := not (or (eq (trim $.Site.Params.contentTypeName " ") "posts") (eq (trim $.Site.Params.contentTypeName " ") "")) }}
   {{ $contentTypeName := cond $isntDefault (string $.Site.Params.contentTypeName) "posts" }}
   {{ $readMore := $.Site.Params.ReadMore | default "Read more" }}
-  {{ $counter := 0}}
 
   {{ $PageContext := . }}
   {{ if .IsHome }}
@@ -225,7 +224,6 @@
   {{ if eq $paginator.PageNumber 1 }}
     {{ $listedPages := slice }}
     {{ with hugo.Data.article_index.articles }}
-    {{ $imgloading := "lazy" }}
       <div class="posts">
 
         <h2 class="post-title">Top Articles</h2>
@@ -233,13 +231,6 @@
           {{ $article := $.Site.GetPage . }}
           {{ with $article }}
             {{ $listedPages = $listedPages | append . }}
-            {{ $counter = add $counter 1 }}
-            {{ $imgloading := "" }}
-            {{ if eq $counter 1 }}
-              {{ $imgloading = "eager" }}
-            {{ else }}
-              {{ $imgloading = "lazy" }}
-            {{ end }}
           <article class="post on-list">
               <h3 class="post-title">
                 <a href="{{ .Permalink }}" title="{{ .Title | markdownify }}">{{ .Title | markdownify }}</a>
@@ -302,7 +293,7 @@
               </div>
               {{ if .Params.Cover }}
                 <a href="{{ .Permalink }}" title="{{ .Title | markdownify }}">
-                  {{ partialCached "postcover.html" (dict "context" . "imgloading" $imgloading) .Page .Page.Page}}
+                  {{ partialCached "postcover.html" (dict "context" . "imgloading" "lazy") .Page "lazy"}}
                 </a>
               {{ end }}
               {{ if .Params.tags }}
@@ -337,15 +328,7 @@
 
   {{ if $paginator.HasPrev }}
   {{ partial "schema/article-list.html" (dict "page" . "pages" $paginator.Pages) }}
-  {{ $counter := 0 }}
     {{ range $paginator.Pages }}
-      {{ $counter = add $counter 1 }}
-      {{ $imgloading := "" }}
-      {{ if eq $counter 1 }}
-        {{ $imgloading = "eager" }}
-      {{ else }}
-        {{ $imgloading = "lazy" }}
-      {{ end }}
     <article class="post on-list">
       <h2 class="post-title"><a href="{{ .Permalink }}" title="{{ .Title | markdownify }}">{{ .Title | markdownify }}</a></h2>
       <div class="post-meta">
@@ -407,7 +390,7 @@
 
       {{ if .Params.Cover }}
         <a href="{{ .Permalink }}" title="{{ .Title | markdownify }}">
-          {{ partialCached "postcover.html" (dict "context" . "imgloading" $imgloading) .Page .Page.Page}}
+          {{ partialCached "postcover.html" (dict "context" . "imgloading" "lazy") .Page "lazy"}}
         </a>
       {{ end }}
 
