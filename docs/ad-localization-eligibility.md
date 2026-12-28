@@ -55,6 +55,22 @@ pages have no house or referral ad from this catalog.
 The review verified public destinations. Providers determine referral
 attribution, customer eligibility, and payouts after signup or checkout.
 
+## Privacy.com draft
+
+Reviewed December 27, 2026. The supplied referral page displays $5. Section 2
+of the terms defines the referred customer's reward as credit toward their
+first eligible purchase after registration. Privacy.com serves eligible U.S.
+customers aged 18 or older with a U.S. checking account. The same section
+limits this personal referral offer to acquaintances and excludes public
+advertising. Keep the 17-language campaign in draft pending a publisher-approved
+link. Verify the visitor offer and page-level compensation disclosure before
+activation. [Referral landing page](https://app.privacy.com/join/SU86Y) · [Referral terms](https://www.privacy.com/terms) · [Creator affiliate program](https://www.privacy.com/affiliate-program)
+
+The campaign covers virtual card numbers, alternate billing names where
+accepted, trial spending limits, and pausing cards. Shipping information follows
+the merchant's requirements. Cancel a trial with the merchant to end the
+subscription. [Billing details](https://support.privacy.com/hc/en-us/articles/37945855086487-What-billing-address-should-I-use-with-a-Privacy-Card) · [Virtual card controls](https://www.privacy.com/virtual-card)
+
 ## English Amazon product fallback
 
 On English single pages, a product ad requires a matching title and an

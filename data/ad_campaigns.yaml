@@ -177,6 +177,17 @@ proton/proton-unlimited:
 proton/proton-vpn:
   status: active
   locales: [en]
+privacy/virtual-cards:
+  status: draft
+  preview_locales: [en, ar, bn, ca, de, es, fr, hi, it, ja, nl, pa, pl, pt, ro, ru, zh]
+  translated: context
+  english_html: true
+  name: Privacy.com
+  copy: privacy_virtual_cards
+  note: privacy_referral_offer
+  topics: privacy_payment_topics
+  destination: https://app.privacy.com/join/SU86Y
+  match: '\bprivacy\.com\b'
 signalandsteel/signalandsteel:
   status: active
   locales: [en, es, fr]
@@ -258,6 +269,7 @@ uptimerobot/uptimerobot:
   destination: https://uptimerobot.com/?rid=521e749352adc7
   match: '\buptime[ -]?robot\b'
   note: availability
+  topics: monitoring_topics
 venice/venice:
   status: active
   locales: [en]

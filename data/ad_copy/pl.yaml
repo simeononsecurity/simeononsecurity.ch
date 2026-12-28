@@ -12,3 +12,10 @@ monitoring_topics:
   - monitorowanie witryn
   - monitorowanie dostępności
   - powiadomienia o awariach
+privacy_virtual_cards: "Chroń numer swojej karty za pomocą karty wirtualnej. Jeśli sprzedawca na to pozwala, użyj innego imienia i nazwiska w danych rozliczeniowych. Ustaw limit na okres próbny i wstrzymaj kartę przed odnowieniem."
+privacy_referral_offer: "Uprawnieni klienci w USA otrzymują 5 USD do wykorzystania przy pierwszym kwalifikującym się zakupie."
+privacy_payment_topics:
+  - karta wirtualna
+  - karty wirtualne
+  - prywatność płatności
+  - odnowienie okresu próbnego

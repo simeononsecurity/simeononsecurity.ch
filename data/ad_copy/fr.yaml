@@ -18,3 +18,10 @@ monitoring_topics:
   - surveillance de sites web
   - surveillance de la disponibilité
   - alertes de panne
+privacy_virtual_cards: "Protégez votre numéro de carte avec une carte virtuelle. Si le commerçant l’accepte, utilisez un pseudonyme comme nom de facturation. Plafonnez les dépenses liées aux essais et suspendez la carte avant le renouvellement."
+privacy_referral_offer: "Les clients éligibles aux États-Unis reçoivent un crédit de 5 USD applicable à leur premier achat admissible."
+privacy_payment_topics:
+  - carte virtuelle
+  - cartes virtuelles
+  - confidentialité des paiements
+  - renouvellement d’un essai gratuit

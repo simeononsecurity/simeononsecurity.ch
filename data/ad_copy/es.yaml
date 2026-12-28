@@ -19,3 +19,10 @@ monitoring_topics:
   - monitoreo de sitios web
   - alertas de caída
   - monitoreo de disponibilidad
+privacy_virtual_cards: "Protege el número de tu tarjeta con una tarjeta virtual. Usa un alias de facturación donde se acepte, limita el gasto de las pruebas y pausa la tarjeta antes de la renovación."
+privacy_referral_offer: "Los clientes elegibles de EE. UU. reciben 5 USD de crédito para su primera compra elegible."
+privacy_payment_topics:
+  - tarjeta virtual
+  - tarjetas virtuales
+  - privacidad de los pagos
+  - renovación de pruebas gratuitas

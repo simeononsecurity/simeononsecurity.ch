@@ -12,3 +12,10 @@ monitoring_topics:
   - monitorizarea site-urilor
   - monitorizarea disponibilității
   - alerte de indisponibilitate
+privacy_virtual_cards: "Păstrează confidențial numărul cardului folosind un card virtual. Folosește un alt nume la facturare unde este acceptat, limitează cheltuielile din perioada de probă și suspendă cardul înainte de reînnoire."
+privacy_referral_offer: "Clienții eligibili din SUA primesc un credit de 5 USD pentru prima achiziție eligibilă."
+privacy_payment_topics:
+  - card virtual
+  - carduri virtuale
+  - confidențialitatea plăților
+  - reînnoirea perioadei de probă

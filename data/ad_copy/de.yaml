@@ -12,3 +12,10 @@ monitoring_topics:
   - website-überwachung
   - verfügbarkeitsüberwachung
   - ausfallmeldungen
+privacy_virtual_cards: "Schütze deine Kartennummer mit einer virtuellen Karte. Nutze einen Alias als Rechnungsnamen, wo er akzeptiert wird. Lege ein Ausgabenlimit für Testphasen fest und pausiere die Karte vor der Verlängerung."
+privacy_referral_offer: "Berechtigte Kunden in den USA erhalten 5 US-Dollar Guthaben für ihren ersten Einkauf, der die Aktionsbedingungen erfüllt."
+privacy_payment_topics:
+  - virtuelle karte
+  - virtuelle karten
+  - datenschutz beim bezahlen
+  - verlängerung von testabos

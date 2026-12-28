@@ -14,8 +14,8 @@
       {{- end -}}
     {{- else if and $isNamed (not $context) -}}
       {{- $context = $id -}}
-    {{- else if eq $campaign.copy "uptimerobot" -}}
-      {{- range (index hugo.Data.ad_copy $lang).monitoring_topics -}}
+    {{- else if and $campaign.topics (not $topic) -}}
+      {{- range index (index hugo.Data.ad_copy $lang) $campaign.topics -}}
         {{- if strings.Contains $title . -}}
           {{- $topic = $id -}}
           {{- break -}}

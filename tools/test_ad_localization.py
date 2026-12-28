@@ -22,6 +22,8 @@ PARTIALS = ROOT / "layouts/partials/ads"
 PLACEMENTS = ("eager", "lazy", "eager-floating")
 VARIANT_SUFFIX = re.compile(r"-(eager-floating|eager|lazy)\.html$")
 LOCALIZED_FIELDS = {"sponsored", "explore"}
+PRIVACY_CAMPAIGN = "privacy/virtual-cards"
+PRIVACY_REFERRAL = "https://app.privacy.com/join/SU86Y"
 PRODUCT_CASES = {
     "product-dt-770-pro": ("Recommended Audio Gear", "B0016MNAAI"),
     "product-raspberry-pi-4": ("Which AI Models Can Run on a Raspberry Pi 4 or 5?", "B07V5JTMV9"),
@@ -140,6 +142,9 @@ disableKinds = ["taxonomy", "term"]
         write_content(fixture, lang, "named", "Proton Mail", body="RayHunter is mentioned here.")
         write_content(fixture, lang, "agents", "DigitalOcean with OpenClaw")
         write_content(fixture, lang, "monitoring", next(iter(copy.get("monitoring_topics", ["Website monitoring"]))))
+        write_content(fixture, lang, "privacy-named", "Privacy.com")
+        topic = "Virtual cards" if lang == "en" else copy["privacy_payment_topics"][0]
+        write_content(fixture, lang, "privacy-topic", topic)
         write_content(fixture, lang, "drafts", "GL.iNet, Optery, HTB Academy, TryHackMe, Ubiquiti")
         write_content(fixture, lang, "sofi", "SoFi Checking and Savings")
         write_content(fixture, lang, "amazon", "Audible audiobooks")
@@ -240,7 +245,7 @@ def verify_matrix(destination, locales, variations, campaigns):
             active = campaign["status"] == "active" and lang in campaign.get("locales", [])
             ad = only(matrix[path], int(active))
             if active:
-                href = campaign["destination"] if campaign.get("amazon_product") else expected_href(path)
+                href = campaign["destination"] if campaign.get("english_html") else expected_href(path)
                 if lang != "en" or campaign.get("english_html"):
                     assert campaign["destination"] == href, (campaign_id, lang, href)
                 verify_ad(ad, lang, translations, campaign, href)
@@ -342,6 +347,37 @@ def verify_matrix(destination, locales, variations, campaigns):
             verify_ad(ad, lang, translations, campaign, expected_href(f"{campaign_id}-lazy.html"))
 
 
+def verify_privacy_campaign(hugo, fixture, destination, locales, campaigns):
+    campaign = campaigns[PRIVACY_CAMPAIGN]
+    assert campaign["destination"] == PRIVACY_REFERRAL
+
+    def verify_placements(output, visible):
+        for lang, translations in locales.items():
+            for name in ("privacy-named", "privacy-topic", "neutral"):
+                cases = Rendered(output / lang / name / "index.html").cases
+                for placement in PLACEMENTS:
+                    matches = [ad for ad in cases[placement] if ad.attrs["href"] == PRIVACY_REFERRAL]
+                    if visible and lang in campaign["preview_locales"] and name != "neutral":
+                        verify_ad(only(matches, 1), lang, translations, campaign, PRIVACY_REFERRAL)
+                    else:
+                        assert not matches, (lang, name, placement)
+
+    verify_placements(destination, visible=False)
+    catalog = fixture / "data/ad_campaigns.yaml"
+    original = catalog.read_text()
+    preview_catalog = {**campaigns, PRIVACY_CAMPAIGN: {
+        **campaign, "status": "active", "locales": campaign["preview_locales"],
+    }}
+    catalog.write_text(yaml.safe_dump(preview_catalog, allow_unicode=True))
+    preview = fixture / "privacy-preview"
+    try:
+        build(hugo, fixture, preview)
+        verify_placements(preview, visible=True)
+    finally:
+        catalog.write_text(original)
+    return preview
+
+
 def verify_missing_copy(hugo, fixture):
     path = fixture / "data/ad_copy/es.yaml"
     path.write_text("sponsored: Publicidad\nexplore: Ver detalles\nnextdns: Filtra solicitudes DNS.\n")
@@ -390,14 +426,15 @@ def main():
     labels = {path.stem: yaml.safe_load(path.read_text()) for path in (ROOT / "data/ad_copy").glob("*.yaml")}
     assert set(labels) <= set(locales), "Locale copy has unknown production locales"
     locales.update(labels)
-    variations = sorted(path.relative_to(PARTIALS).as_posix() for path in PARTIALS.glob("*/*.html"))
+    variations = {path.relative_to(PARTIALS).as_posix() for path in PARTIALS.glob("*/*.html")}
     campaigns = yaml.safe_load((ROOT / "data/ad_campaigns.yaml").read_text())
-    variations.extend(
+    variations.update(
         f"{campaign_id}-{placement}.html"
         for campaign_id, campaign in campaigns.items()
-        if campaign.get("amazon_product")
+        if campaign.get("english_html")
         for placement in PLACEMENTS
     )
+    variations = sorted(variations)
     assert {VARIANT_SUFFIX.sub("", path) for path in variations} == set(campaigns)
     required = {}
     for campaign_id, spec in campaigns.items():
@@ -405,6 +442,10 @@ def main():
         allowed = spec.get("locales", [])
         assert len(set(allowed)) == len(allowed) and set(allowed) <= set(locales), spec
         assert (spec["status"] == "active") == bool(allowed), spec
+        preview_locales = spec.get("preview_locales", [])
+        if preview_locales:
+            assert spec["status"] == "draft" and spec["english_html"], spec
+            assert len(set(preview_locales)) == len(preview_locales) and set(preview_locales) <= set(locales), spec
         if campaign_id.startswith(("signalandsteel/", "stscollective/")):
             assert set(allowed) == {"en", "es", "fr"}, spec
         if campaign_id.startswith("amazon/") or campaign_id == "sofi/sofi":
@@ -413,16 +454,16 @@ def main():
             assert spec["translated"] in {"rotation", "context", "explicit"}, spec
         elif allowed:
             assert allowed == ["en"], spec
-        for lang in allowed:
+        for lang in allowed or preview_locales:
             if lang == "en" and not spec.get("english_html"):
                 continue
             keys = required.setdefault(lang, LOCALIZED_FIELDS.copy())
             keys.add(spec["copy"])
             if "note" in spec:
                 keys.add(spec["note"])
-            if lang != "en" and campaign_id == "uptimerobot/uptimerobot":
-                keys.add("monitoring_topics")
-    assert set(labels) == set(required), "Locale copy must match enabled HTML campaigns"
+            if spec.get("topics") and lang != "en":
+                keys.add(spec["topics"])
+    assert set(labels) == set(required), "Locale copy must match eligible or preview HTML campaigns"
     for lang, copy in labels.items():
         assert required[lang] == set(copy) and all(copy.values()), lang
 
@@ -432,10 +473,11 @@ def main():
         destination = fixture / "public"
         build(hugo, fixture, destination)
         verify_matrix(destination, locales, variations, campaigns)
+        verify_privacy_campaign(hugo, fixture, destination, locales, campaigns)
         if args.preview:
             shutil.copytree(destination, args.preview)
         verify_missing_copy(hugo, fixture)
-    print(f"Verified {len(variations)} ad variants across {len(locales)} locales, all slots, and missing-data fallback.")
+    print(f"Verified {len(variations)} ad variants across {len(locales)} locales, draft suppression, topic matching, and missing-data fallback.")
 
 
 if __name__ == "__main__":

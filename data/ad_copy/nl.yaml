@@ -12,3 +12,10 @@ monitoring_topics:
   - websitemonitoring
   - beschikbaarheidsmonitoring
   - storingsmeldingen
+privacy_virtual_cards: "Houd je kaartnummer privé met een virtuele kaart. Gebruik een andere factuurnaam waar die wordt geaccepteerd, stel een limiet in voor proefabonnementen en pauzeer de kaart vóór verlenging."
+privacy_referral_offer: "Klanten in de VS die aan de voorwaarden voldoen, krijgen 5 USD tegoed voor hun eerste in aanmerking komende aankoop."
+privacy_payment_topics:
+  - virtuele kaart
+  - virtuele kaarten
+  - betaalprivacy
+  - verlenging van proefabonnementen

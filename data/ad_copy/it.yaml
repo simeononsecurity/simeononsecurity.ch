@@ -12,3 +12,10 @@ monitoring_topics:
   - monitoraggio dei siti web
   - monitoraggio della disponibilità
   - avvisi di interruzione
+privacy_virtual_cards: "Proteggi il numero della tua carta con una carta virtuale. Usa un alias di fatturazione dove è accettato, imposta un limite di spesa per le prove e metti in pausa la carta prima del rinnovo."
+privacy_referral_offer: "I clienti idonei negli Stati Uniti ricevono 5 USD di credito per il primo acquisto idoneo."
+privacy_payment_topics:
+  - carta virtuale
+  - carte virtuali
+  - privacy dei pagamenti
+  - rinnovo della prova gratuita

@@ -11,3 +11,5 @@ amazon_shure_sm7b: Record spoken audio with an XLR microphone for a studio or po
 amazon_streamcam: Use a USB-C webcam for 1080p video calls and recording.
 amazon_ultra_fit: Keep installer and recovery files on a low-profile USB-A drive.
 amazon_yubikey: Sign in with a hardware security key over USB-A or NFC.
+privacy_virtual_cards: "Keep your card number private. Use a billing alias where accepted, cap trial spending, and pause the virtual card before renewal."
+privacy_referral_offer: "Eligible U.S. customers get $5 in credit toward their first qualifying purchase."

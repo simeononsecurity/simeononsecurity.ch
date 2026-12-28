@@ -281,6 +281,12 @@ evidence and market in the eligibility review. Use `[en, es, fr]` for STS
 Collective and Signal & Steel, including their product and direct variants.
 Use `[en]` for the US SoFi, Audible, and Amazon Prime campaigns.
 
+For a localized HTML draft, use `preview_locales` to track translated copy
+without granting production eligibility. Set `topics` to a locale copy key
+containing title phrases for translated context placements. Named matches still
+take precedence. Check whether a personal referral program permits public
+advertising before adding `locales` or setting the campaign to `active`.
+
 Set `translated` to `rotation`, `context`, or `explicit` after reviewing
 the program terms, the destination, the offer, and any market limitation.
 The translated selector rotates general offers, chooses context campaigns
