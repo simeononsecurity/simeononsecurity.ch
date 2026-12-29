@@ -3,7 +3,7 @@ title: "Gruppenrichtlinienobjekte (GPOs): Ein Leitfaden zur Windows-Steuerung"
 date: 2023-06-11
 toc: true
 draft: false
-description: Entdecken Sie die Kraft von Gruppenrichtlinienobjekten (GPOs) und lernen Sie, wie Sie Ihre Netzwerkeinstellungen und Richtlinien effizient verwalten und optimieren, um die Sicherheit zu erhöhen und die Abläufe zu vereinfachen.
+description: "Was ein Windows-GPO ist, wie es Benutzer und Computer erreicht und wie Sie das Ergebnis mit GPResult prüfen."
 genre:
 - Netzwerkmanagement
 - Gruppenrichtlinienobjekte
@@ -39,29 +39,31 @@ tags:
 cover: /img/cover/A_symbolic_art-style_image_illustrating_a_network_of_interc.webp
 coverAlt: Ein symbolisches Kunstbild, das ein Netzwerk miteinander verbundener Zahnräder zeigt und effizientes Netzwerkmanagement und Optimierung symbolisiert.
 coverCaption: 'Entfesseln Sie die Kraft der GPOs: Vereinfachen Sie noch heute Ihr Netzwerkmanagement!'
-lastmod: 2026-11-29
+lastmod: 2026-12-29
 ---
 ## GPO 101: Alles, was Sie über Gruppenrichtlinienobjekte wissen müssen
 
-Wenn Sie für die Verwaltung eines Computernetzwerks in Ihrer Organisation verantwortlich sind, haben Sie wahrscheinlich schon von **Gruppenrichtlinienobjekten (GPOs)** gehört. Aber wissen Sie wirklich, was sie sind und wie sie funktionieren?
-
-GPOs sind ein **leistungsstarkes Werkzeug**, mit dem Sie **zentral Einstellungen verwalten und konfigurieren** können – für Gruppen von Computern oder Benutzern in Ihrem Netzwerk. Mit GPOs können Sie alles steuern, von **Sicherheitsrichtlinien** und **Softwareinstallationen** bis hin zu **Desktopeinstellungen** und **Anmeldeskripten**.
-
-Die Einrichtung und Verwaltung von GPOs kann jedoch eine Herausforderung sein, besonders für Einsteiger. Hier kommt GPO 101 ins Spiel. Dieser umfassende Leitfaden bietet Ihnen alles, was Sie über GPOs wissen müssen, einschließlich deren Funktionsweise und wie Sie sie effektiv verwalten.
-
-Egal, ob Sie ein erfahrener IT-Profi sind oder gerade erst anfangen – dieser Leitfaden vermittelt Ihnen das Wissen und die Fähigkeiten, um GPOs voll auszuschöpfen und Ihre Netzwerkverwaltungsaufgaben zu vereinfachen.
+**Ein Gruppenrichtlinienobjekt (GPO)** enthält Windows-Richtlinieneinstellungen, die Sie zentral in den **Active Directory-Domänendiensten (AD DS)** verwalten. Wie wenden Sie eine Desktopeinstellung auf einen Benutzer und eine Firewalleinstellung auf einen Computer an? Verknüpfen Sie jedes GPO dort, wo sich das jeweilige Konto befindet. Das folgende Testbeispiel zeigt, wie Sie beide Ergebnisse mit `gpresult` prüfen.
 
 {{< youtube id="rEhTzP-ScBo" >}}
 
 ### Was sind GPOs und wie funktionieren sie?
 
-**Gruppenrichtlinienobjekte (GPOs)** sind eine grundlegende Funktion der Microsoft Windows-Betriebssysteme, die Administratoren ermöglichen, Richtlinien und Einstellungen für Benutzer und Computer innerhalb einer **Active Directory-Domäne** zu definieren und durchzusetzen. GPOs fungieren als Regelwerk, das das Verhalten von Computern und Benutzern im Netzwerk steuert. Diese Regeln werden in einer hierarchischen Struktur innerhalb der Active Directory-Domäne gespeichert, und ihre Anwendung basiert auf dem Standort der Benutzer und Computer in dieser Hierarchie.
+Ein Domänen-GPO hat zwei Bereiche. Die **Computerkonfiguration** steuert Geräteeinstellungen wie Firewallregeln. Windows verarbeitet sie normalerweise beim Start. Die **Benutzerkonfiguration** steuert Einstellungen für den angemeldeten Benutzer, etwa das Verhalten des Desktops. Windows verarbeitet sie normalerweise bei der Anmeldung. Windows aktualisiert die zutreffenden Richtlinien auch im Hintergrund. Bei der Standardverarbeitung haben Computer- und Benutzerkonto jeweils einen eigenen Geltungsbereich, der von ihrer Position in Active Directory abhängt.
 
-Wenn sich ein Benutzer an einem Computer anmeldet, der zu einer Active Directory-Domäne gehört, ruft der Computer die relevanten GPOs vom Domänencontroller ab. Diese GPOs werden dann auf den Benutzer und den Computer angewendet, um die Durchsetzung der definierten Einstellungen oder Richtlinien sicherzustellen. Dieser zentrale Ansatz hilft Administratoren, Einstellungen für Gruppen von Computern oder Benutzern effizient zu verwalten und zu konfigurieren und fördert die Konsistenz im gesamten Netzwerk.
+#### Praxisbeispiel: Einen Benutzer und einen Computer gezielt konfigurieren
+
+Platzieren Sie in einer Testdomäne das Benutzerkonto `ana` in `OU=PilotUsers` und das Konto des in die Domäne eingebundenen Computers `PC-01` in `OU=PilotComputers`. Lassen Sie die Loopbackverarbeitung deaktiviert. Prüfen Sie, ob beide GPO-Verknüpfungen aktiviert sind und die vorgesehenen Konten die Filterkriterien erfüllen.
+
+1. Verknüpfen Sie in der **Gruppenrichtlinien-Verwaltungskonsole (GPMC)** das GPO `Pilot-User` mit `OU=PilotUsers`. Aktivieren Sie unter **Benutzerkonfiguration** die Einstellung, die den Befehl „Ausführen“ aus dem Startmenü entfernt.
+2. Verknüpfen Sie `Pilot-Computer` mit `OU=PilotComputers`. Aktivieren Sie unter **Computerkonfiguration** die Windows-Firewall für das Domänenprofil.
+3. Starten Sie `PC-01` neu und melden Sie sich als `ana` an. Führen Sie in Anas Sitzung `gpresult /scope user /r` aus. Führen Sie auf `PC-01` in einer Eingabeaufforderung mit erhöhten Rechten `gpresult /scope computer /r` aus. Suchen Sie in den Benutzerergebnissen nach `Pilot-User` und in den Computerergebnissen nach `Pilot-Computer`.
+
+Wenn sich ein Benutzer außerhalb von `PilotUsers` an `PC-01` anmeldet, gilt das Computer-GPO weiterhin. Meldet sich Ana an einem berechtigten Domänencomputer außerhalb von `PilotComputers` an, gilt für sie weiterhin das Benutzer-GPO. Auf gemeinsam genutzten Geräten wie Kiosksystemen ist die [Loopbackverarbeitung](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/group-policy/group-policy-processing#loopback-processing-mode) eine Ausnahme. Im Modus „Zusammenführen“ berücksichtigt Windows für die Benutzereinstellungen zusätzlich die GPO-Liste des Computers. Im Modus „Ersetzen“ verwendet Windows stattdessen diese Liste.
 
 GPOs bieten umfangreiche Konfigurationsmöglichkeiten, mit denen Administratoren Einstellungen in verschiedenen Bereichen definieren können, wie zum Beispiel:
 
-1. **Sicherheitsrichtlinien**: GPOs ermöglichen die Durchsetzung von Sicherheitsrichtlinien im gesamten Netzwerk. Diese Richtlinien können Anforderungen an die Passwortkomplexität, Kontosperrungsgrenzen, Firewall-Einstellungen und mehr umfassen. Durch die Implementierung von GPO-basierten Sicherheitsrichtlinien können Organisationen ihre Netzwerksicherheit verbessern.
+1. **Sicherheitsrichtlinien**. Konfigurieren Sie mit GPOs die Windows-Firewall, die Zuweisung von Benutzerrechten und Sicherheitsoptionen.
 
 2. **Softwareinstallation und -konfiguration**: GPOs erleichtern die automatisierte Installation und Konfiguration von Softwarepaketen auf Zielcomputern. Administratoren können GPOs definieren, die festlegen, welche Softwareanwendungen auf Computern innerhalb der Domäne bereitgestellt und automatisch installiert werden sollen. Diese Funktion vereinfacht die Softwareverwaltung und sorgt für konsistente Softwarekonfigurationen im gesamten Netzwerk.
 
@@ -69,7 +71,7 @@ GPOs bieten umfangreiche Konfigurationsmöglichkeiten, mit denen Administratoren
 
 4. **Anmeldeskripte**: GPOs können genutzt werden, um Anmeldeskripte auszuführen, also Anweisungen, die beim Anmelden eines Benutzers auf seinem Computer ausgeführt werden. Anmeldeskripte können verschiedene Aktionen ausführen, wie das Zuordnen von Netzlaufwerken, das Verbinden mit Netzwerkressourcen, das Ausführen von Befehlen oder das Konfigurieren spezifischer Benutzereinstellungen. Dies ermöglicht Administratoren, benutzerspezifische Aufgaben und Konfigurationen während des Anmeldevorgangs zu automatisieren.
 
-Die Vielseitigkeit und Leistungsfähigkeit von GPOs machen sie zu einem unverzichtbaren Werkzeug für effizientes Netzwerkmanagement, konsistente Richtliniendurchsetzung und vereinfachte Administration. Um GPOs weiter zu erkunden und zu lernen, wie man sie effektiv nutzt, können Sie die [offizielle Microsoft-Dokumentation zu Gruppenrichtlinien](https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2012-r2-and-2012/hh831791(v=ws.11)) konsultieren.
+Die Vielseitigkeit und Leistungsfähigkeit von GPOs machen sie zu einem unverzichtbaren Werkzeug für effizientes Netzwerkmanagement, konsistente Richtliniendurchsetzung und vereinfachte Administration. Um GPOs weiter zu erkunden und zu lernen, wie man sie effektiv nutzt, können Sie die [offizielle Microsoft-Dokumentation zu Gruppenrichtlinien](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/group-policy/group-policy-overview) konsultieren.
 
 ### Vorteile der Verwendung von GPOs
 
@@ -83,23 +85,16 @@ Die Vielseitigkeit und Leistungsfähigkeit von GPOs machen sie zu einem unverzic
 
 Durch die Nutzung der Leistungsfähigkeit von GPOs können Sie eine effiziente Verwaltung, konsistente Richtlinienumsetzung und vereinfachte Automatisierung von Netzwerkverwaltungsaufgaben erreichen. Dies führt letztlich zu erhöhter Produktivität, Sicherheit und Stabilität in Ihrer Netzwerkumgebung.
 
-Um mehr über GPOs und deren Funktionen zu erfahren, können Sie die [offizielle Microsoft-Dokumentation zu Gruppenrichtlinien](https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2012-r2-and-2012/hh831791(v=ws.11)) konsultieren.
+Um mehr über GPOs und deren Funktionen zu erfahren, können Sie die [offizielle Microsoft-Dokumentation zu Gruppenrichtlinien](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/group-policy/group-policy-overview) konsultieren.
 
 
 ### GPO-Hierarchie und Vererbung
-Im Kontext von **Gruppenrichtlinienobjekten (GPOs)** ist das Verständnis der Konzepte der **GPO-Hierarchie** und **Vererbung** entscheidend für eine effektive Verwaltung und Konfiguration von Einstellungen innerhalb einer **Active Directory-Domäne**. Lassen Sie uns diese Konzepte näher betrachten und erkunden, wie sie Ihr Netzwerk beeinflussen.
 
-1. **GPO-Hierarchie**: GPOs sind in einer hierarchischen Struktur organisiert, beginnend mit dem Domänen-GPO auf der obersten Ebene. Dieses Domänen-GPO umfasst Einstellungen, die für alle Computer und Benutzer innerhalb der Domäne gelten. Unterhalb des Domänen-GPOs befinden sich **Organizational Unit (OU) GPOs**, die spezifische Einstellungen für die Computer und Benutzer innerhalb jeder OU enthalten. Diese hierarchische Struktur ermöglicht es, Einstellungen auf verschiedenen Ebenen anzuwenden und so unterschiedlichen Gruppen oder Abteilungen innerhalb Ihrer Organisation gerecht zu werden.
+Windows verarbeitet Gruppenrichtlinien standardmäßig in dieser Reihenfolge. **Lokale Richtlinie → Standort → Domäne → übergeordnete OU → untergeordnete OU**. Eine **Organisationseinheit (OU)** ist ein Container in Active Directory für Objekte wie Benutzer- und Computerkonten. Active Directory speichert das GPO auf Domänenebene. Die Verknüpfungen bestimmen, wo Windows das GPO für die Anwendung berücksichtigt.
 
-   Zum Beispiel nehmen wir an, Sie haben eine Active Directory-Domäne namens „example.com“. Innerhalb dieser Domäne gibt es mehrere OUs, wie „Vertrieb“, „Marketing“ und „Finanzen“. Jede dieser OUs kann eigene GPOs haben, die spezifische Konfigurationen für die darin enthaltenen Computer und Benutzer anwenden. Diese hierarchische Anordnung erleichtert die gezielte Anwendung von Richtlinien und Einstellungen.
+Wenn Sie ein GPO mit der OU `Marketing` verknüpfen, erben berechtigte Konten in der untergeordneten OU `Design` normalerweise dessen Einstellungen. Konfiguriert ein mit `Design` verknüpftes GPO dieselbe Einstellung, hat dieses GPO normalerweise Vorrang. Eine **erzwungene Verknüpfung** oder **blockierte Vererbung** ändert diese Regeln. Sicherheits- und WMI-Filter schränken den Kreis der Benutzer und Computer weiter ein, auf die Windows ein verknüpftes GPO anwendet.
 
-2. **GPO-Vererbung**: Wenn ein GPO an eine OU verknüpft ist, werden die darin definierten Einstellungen von allen untergeordneten OUs und Objekten innerhalb der übergeordneten OU geerbt. Diese Vererbung ermöglicht eine konsistente Durchsetzung von Richtlinien über die gesamte Hierarchie hinweg. Beachten Sie jedoch, dass Einstellungen in untergeordneten OUs die von übergeordneten OUs geerbten Einstellungen überschreiben können, was Flexibilität und feinkörnige Kontrolle über Konfigurationen bietet.
-
-   Betrachten wir ein Beispiel: Angenommen, Sie haben eine übergeordnete OU namens „Marketing“ und eine untergeordnete OU darin namens „Grafikdesign“. Wenn Sie ein GPO an die übergeordnete OU „Marketing“ verknüpfen, gelten die Einstellungen dieses GPOs für alle Objekte sowohl in der OU „Marketing“ als auch in der OU „Grafikdesign“. Wenn Sie jedoch ein separates GPO speziell an die OU „Grafikdesign“ verknüpfen, haben die Einstellungen dieses GPOs Vorrang vor den von der übergeordneten OU geerbten Einstellungen.
-
-Das Verständnis der GPO-Hierarchie und Vererbung ist entscheidend, da sie den Geltungsbereich und die Priorität der auf Computer und Benutzer in Ihrem Netzwerk angewendeten Einstellungen bestimmen. Durch eine strategische Organisation und Konfiguration von GPOs können Sie eine konsistente Richtlinienumsetzung sicherstellen und gleichzeitig spezifische Anforderungen auf verschiedenen Ebenen Ihrer Organisationsstruktur berücksichtigen.
-
-Für weitere Informationen und detaillierte Beispiele können Sie die [offizielle Microsoft-Dokumentation zur GPO-Verarbeitung und Priorität](https://learn.microsoft.com/en-us/previous-versions/windows/desktop/Policy/group-policy-hierarchy) einsehen.
+Die Microsoft-Dokumentation zur [Verarbeitung von Gruppenrichtlinien](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/group-policy/group-policy-processing) erläutert Vorrang und Ausnahmen.
 
 
 ### Group Policy Management Console (GPMC)
@@ -113,25 +108,25 @@ Mit der GPMC können Sie verschiedene Aufgaben im Zusammenhang mit der GPO-Verwa
 4. **Anzeigen des GPO-Status und der Einstellungen**: Die GPMC liefert umfassende Informationen über den Status und die Einstellungen Ihrer GPOs. Sie können leicht die angewendeten Richtlinien, Konfigurationen und Vererbungsdetails für jedes GPO überprüfen. Diese Transparenz ermöglicht es Ihnen, GPO-Bereitstellungen effektiv zu validieren und zu beheben.
 5. **Delegieren von GPO-Verwaltungsaufgaben**: Die GPMC unterstützt die Delegierung von GPO-Verwaltungsaufgaben an andere Administratoren. Diese Funktion ermöglicht es Ihnen, Verantwortlichkeiten zu verteilen und die GPO-Verwaltungsprozesse innerhalb Ihrer Organisation zu vereinfachen.
 
-Die GPMC ist ein unverzichtbares Werkzeug für die Verwaltung von GPOs und ist in **Windows Server 2008** und späteren Versionen enthalten. Um mehr über die GPMC und ihre Funktionen zu erfahren, können Sie die [offizielle Microsoft-Dokumentation](https://docs.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2008-R2-and-2008/cc731764(v=ws.10)) konsultieren.
+Installieren Sie die GPMC als Windows Server-Feature oder über die **Remoteserver-Verwaltungstools (RSAT)** auf einem unterstützten Windows-Client. Siehe Microsofts [Anleitung zur Installation und Verwaltung der GPMC](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/group-policy/group-policy-management-console).
 
 
 ### Erstellen und Bearbeiten von GPOs
 Das Erstellen und Bearbeiten von **Gruppenrichtlinienobjekten (GPOs)** ist mit der **Group Policy Management Console (GPMC)** ein relativ einfacher Vorgang. Um ein neues GPO zu erstellen, klicken Sie einfach mit der rechten Maustaste auf die OU, in der das GPO verknüpft werden soll, und wählen „Ein GPO in dieser Domäne erstellen und hier verknüpfen“. Anschließend können Sie dem GPO einen Namen geben und dessen Einstellungen konfigurieren.
-Zum Beispiel möchten Sie vielleicht ein GPO erstellen, um eine bestimmte Sicherheitsrichtlinie für eine Gruppe von Computern durchzusetzen. Sie navigieren zur entsprechenden OU in der GPMC, klicken mit der rechten Maustaste und wählen „Ein GPO in dieser Domäne erstellen und hier verknüpfen“. Dann benennen Sie das GPO, beispielsweise „Sicherheitsrichtlinie GPO“, und konfigurieren die gewünschten Sicherheitseinstellungen innerhalb des GPOs, wie Anforderungen an die Passwortkomplexität oder Firewallregeln.
+Verknüpfen Sie beispielsweise ein Firewall-GPO mit einer Test-OU, die Computerkonten enthält. Legen Sie die Firewalloptionen unter **Computerkonfiguration** fest und prüfen Sie das Ergebnis auf einem Testcomputer, bevor Sie die Richtlinie breiter anwenden.
 
 Um ein GPO zu bearbeiten, wählen Sie einfach das GPO in der GPMC aus und klicken auf die Schaltfläche „Bearbeiten“. Dadurch wird der **Gruppenrichtlinien-Editor** geöffnet, mit dem Sie die Einstellungen im GPO konfigurieren können. Im Gruppenrichtlinien-Editor können Sie durch verschiedene Richtlinienkategorien navigieren und deren Einstellungen entsprechend Ihren Anforderungen ändern.
 Zum Beispiel nehmen wir an, Sie haben ein bestehendes GPO, das Desktopeinstellungen für eine Benutzergruppe definiert. Sie wählen das GPO in der GPMC aus, klicken auf die Schaltfläche „Bearbeiten“ und navigieren dann im Gruppenrichtlinien-Editor zum Abschnitt „Benutzerkonfiguration“. Dort können Sie verschiedene Einstellungen bezüglich der Desktopumgebung ändern, wie z. B. Hintergrundbild, Bildschirmschoner oder Ordnerumleitung.
 
 Beim Erstellen und Bearbeiten von GPOs ist es wichtig, **bewährte Vorgehensweisen** zu befolgen, um sicherzustellen, dass Ihre GPOs effektiv und effizient sind. Dazu gehört, **GPOs in einer Nicht-Produktionsumgebung zu testen**, bevor Sie sie in Ihrem Netzwerk bereitstellen, sowie **die Dokumentation Ihrer GPO-Konfigurationen** für zukünftige Referenz. Die Einhaltung dieser Praktiken hilft, das Risiko unbeabsichtigter Folgen zu minimieren und stellt sicher, dass Ihre GPOs den Anforderungen Ihres Netzwerks entsprechen.
 
-Für detailliertere Informationen zum Erstellen und Bearbeiten von GPOs können Sie die [offizielle Microsoft-Dokumentation](https://docs.microsoft.com/en-us/windows/client-management/create-and-edit-a-gpo) konsultieren.
+Für detailliertere Informationen zum Erstellen und Bearbeiten von GPOs können Sie die [offizielle Microsoft-Dokumentation](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/group-policy/group-policy-management-console) konsultieren.
 
 ### Häufige GPO-Einstellungen und -Konfigurationen
 
 Bei **Gruppenrichtlinienobjekten (GPOs)** gibt es viele Einstellungen und Konfigurationen, mit denen Sie Ihr Netzwerk verwalten und steuern können. Hier sind einige der häufigsten Einstellungen und Konfigurationen:
 
-- **Sicherheitsrichtlinien**: GPOs ermöglichen es Ihnen, **Sicherheitsrichtlinien** im gesamten Netzwerk durchzusetzen. Dazu gehören Einstellungen wie Kennwortrichtlinien, Zuweisung von Benutzerrechten und Sicherheitsoptionen. Durch das Definieren und Anwenden dieser Richtlinien über GPOs können Sie die allgemeine Sicherheitslage Ihrer Organisation verbessern.
+- **Sicherheitsrichtlinien**. Konfigurieren Sie mit GPOs die Windows-Firewall, die Zuweisung von Benutzerrechten und Sicherheitsoptionen.
 
 - **Softwareinstallation und -konfiguration**: GPOs bieten einen leistungsstarken Mechanismus zum **Bereitstellen von Anwendungen** und **Konfigurieren von Anwendungseinstellungen** auf vernetzten Computern. Sie können GPOs verwenden, um Softwarepakete automatisch zu installieren, Anwendungseinstellungen anzupassen und eine konsistente Softwarekonfiguration im gesamten Netzwerk sicherzustellen. Zum Beispiel können Sie Produktivitätstools wie Microsoft Office oder branchenspezifische Anwendungen Ihrer Organisation bereitstellen.
 
@@ -139,27 +134,25 @@ Bei **Gruppenrichtlinienobjekten (GPOs)** gibt es viele Einstellungen und Konfig
 
 - **Anmeldeskripte**: GPOs ermöglichen die Ausführung von **Anmeldeskripten**, wenn sich Benutzer an ihren Computern anmelden. Diese Skripte können verschiedene Aktionen ausführen, wie das Zuordnen von Netzlaufwerken, das Verbinden mit Ressourcen, das Ausführen von Befehlen oder das Konfigurieren benutzerspezifischer Einstellungen. Anmeldeskripte automatisieren wiederkehrende Aufgaben und erlauben die Personalisierung der Benutzerumgebung beim Anmelden.
 
-- **Internet Explorer-Einstellungen**: GPOs bieten eine granulare Steuerung der **Internet Explorer-Einstellungen** auf vernetzten Computern. Sie können Einstellungen wie Proxy-Einstellungen, Startseiten, Sicherheitszonen und mehr konfigurieren. Dies gewährleistet ein standardisiertes Web-Browsing-Erlebnis und ermöglicht die Durchsetzung von Sicherheitsmaßnahmen in der gesamten Organisation.
+- **Microsoft Edge-Einstellungen**. Verwenden Sie die administrativen Vorlagen für Edge, um Optionen wie die Startseite und die Proxyeinstellungen zu verwalten. Siehe [Microsofts Anleitung zur Konfiguration von Edge über Gruppenrichtlinien](https://learn.microsoft.com/en-us/deployedge/configure-microsoft-edge).
 
 - **Windows Update-Einstellungen**: GPOs erlauben es Ihnen, **Windows Update-Einstellungen** auf vernetzten Computern zu konfigurieren. Sie können automatische Update-Richtlinien festlegen, die Installation von Updates planen und das Update-Verhalten steuern. So stellen Sie sicher, dass die Computer in Ihrem Netzwerk stets mit den neuesten Sicherheitsupdates und Funktionsaktualisierungen versorgt werden.
 
-Die spezifischen Einstellungen und Konfigurationen, die Sie mit GPOs umsetzen, hängen von den individuellen Bedürfnissen und Anforderungen Ihrer Organisation ab. Um das umfangreiche Spektrum der verfügbaren GPO-Einstellungen zu erkunden, können Sie die [offizielle Microsoft-Dokumentation zu Gruppenrichtlinieneinstellungen](https://learn.microsoft.com/en-us/previous-versions/windows/desktop/Policy/group-policy-hierarchy) heranziehen.
+Microsoft erläutert, wie der [Geltungsbereich und die Filterung von Gruppenrichtlinien](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/group-policy/group-policy-scope) bestimmen, für wen diese Einstellungen gelten.
 
 Indem Sie die Leistungsfähigkeit von GPOs nutzen und diese Einstellungen an die Ziele Ihrer Organisation anpassen, können Sie eine gut verwaltete und kontrollierte Netzwerkumgebung schaffen, die genau auf Ihre spezifischen Anforderungen zugeschnitten ist.
 
 ### Fehlerbehebung bei GPO-Problemen
 
-Obwohl **Gruppenrichtlinienobjekte (GPOs)** leistungsstarke Werkzeuge zur Verwaltung von Netzwerkkonfigurationen sind, können gelegentlich Probleme auftreten, die eine Fehlerbehebung erfordern. Hier sind einige häufige Probleme, die bei GPOs auftreten können:
+Beginnen Sie mit dem betroffenen Computer und Benutzer. Die Ergebnisse zeigen, welche Richtlinien Windows auf diese Sitzung und dieses Gerät angewendet hat.
 
-- **GPOs werden nicht angewendet**: Manchmal werden GPOs nicht auf Zielcomputer oder Benutzer angewendet. Dies kann verschiedene Ursachen haben, wie falsche GPO-Konfiguration, Konflikte mit anderen GPOs oder Probleme mit der Anwendungsreihenfolge. Zur Diagnose dieses Problems können Sie das **Tool Gruppenrichtlinienergebnisse (GPResult)** verwenden. GPResult zeigt die angewendeten GPO-Einstellungen auf einem bestimmten Computer oder Benutzer an und hilft Ihnen, Abweichungen oder Fehler zu erkennen.
+- **Ein GPO fehlt**. Führen Sie in der Sitzung des betroffenen Benutzers `gpresult /scope user /r` aus. Prüfen Sie die Computerrichtlinien auf dem betroffenen Gerät mit `gpresult /scope computer /r` in einer Eingabeaufforderung mit erhöhten Rechten. Fehlt das GPO, prüfen Sie die OU des Kontos, den Verknüpfungsstatus, den maßgeblichen GPO-Bereich sowie vorhandene Sicherheits- oder WMI-Filter.
+- **Die falsche Einstellung hat Vorrang**. Prüfen Sie in einem GPResult-Bericht im HTML-Format die wirksame Einstellung und das GPO, das sich durchgesetzt hat. Die GPMC zeigt unter **Gruppenrichtlinienergebnisse** die tatsächlichen Ergebnisse und simuliert unter **Gruppenrichtlinienmodellierung** geplante Änderungen.
+- **Die Ergebnisse unterscheiden sich je nach Domänencontroller**. Prüfen Sie sowohl die Active Directory-Replikation für den GPO-Container als auch die SYSVOL-Replikation für seine Dateien.
 
-- **Falsche Einstellungen werden angewendet**: In manchen Fällen wenden GPOs falsche Einstellungen auf Computer oder Benutzer an, was zu unerwünschtem Verhalten führt. Dies kann durch Fehlkonfigurationen im GPO selbst oder Konflikte mit anderen GPOs verursacht werden. Zur Fehlerbehebung können Sie das **Tool Gruppenrichtlinienmodellierung** verwenden. Dieses Tool ermöglicht es Ihnen, die Anwendung von GPOs auf einem bestimmten Computer oder Benutzer zu simulieren, gibt Einblicke in die anzuwendenden Einstellungen und hilft, Abweichungen oder Konflikte zu identifizieren.
+Nutzen Sie die [GPResult-Anleitung zur Problembehandlung](/articles/gpresult-troubleshoot-group-policy/), um einen HTML-Bericht zu erstellen und fehlende oder abgelehnte Richtlinien einzuordnen.
 
-- **Probleme bei der GPO-Replikation**: In einer Umgebung mit mehreren Domänencontrollern müssen GPOs korrekt repliziert werden, um eine konsistente Anwendung im Netzwerk sicherzustellen. Wenn die GPO-Replikation fehlschlägt oder Fehler auftreten, kann dies zu inkonsistenter Richtliniendurchsetzung führen. Zur Fehlerbehebung bei Replikationsproblemen können Sie die **Replikationsüberwachungstools** Ihres Verzeichnisdienstes verwenden, wie z. B. das **Active Directory Replication Status Tool (ADREPLSTATUS)**. Diese Tools ermöglichen es Ihnen, den Replikationsstatus der GPOs zwischen Domänencontrollern zu überwachen und Replikationsfehler oder Verzögerungen zu erkennen.
-
-Bei der Fehlerbehebung von GPO-Problemen ist es wichtig, ein gründliches Verständnis der GPO-Konfiguration sowie der verfügbaren Diagnose- und Lösungstools zu haben. Zudem kann das Verfolgen der neuesten **Microsoft-Dokumentation zur Fehlerbehebung bei GPOs** wertvolle Einblicke und Lösungen für häufige GPO-bezogene Probleme bieten.
-
-Durch effektive Fehlerbehebung bei GPO-Problemen können Sie den reibungslosen Betrieb und die konsistente Anwendung von Richtlinien und Einstellungen in Ihrem Netzwerk sicherstellen.
+Die [Microsoft-Anleitung zur Problembehandlung bei Gruppenrichtlinien](https://learn.microsoft.com/en-us/troubleshoot/windows-server/group-policy/applying-group-policy-troubleshooting-guidance) erklärt, wie Sie den GPResult-Bericht erstellen und das Ereignisprotokoll der Gruppenrichtlinien prüfen. Die [Befehlsreferenz für `gpresult`](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/gpresult) listet die Berichtsoptionen auf.
 
 ### Bewährte Vorgehensweisen für die Verwaltung von GPOs
 
@@ -171,7 +164,7 @@ Um die Effektivität und Effizienz Ihrer **Gruppenrichtlinienobjekte (GPOs)** zu
 
 - **Verwenden Sie aussagekräftige Namen**: Vergeben Sie **beschreibende und aussagekräftige Namen** für Ihre GPOs. Klare und intuitive Namen erleichtern die Identifikation des Zwecks oder der Funktion jeder GPO, insbesondere wenn Sie viele GPOs in Ihrem Netzwerk verwalten.
 
-- **Implementieren Sie Sicherheitsfilterung**: Um sicherzustellen, dass GPOs nur auf die entsprechenden Benutzer und Computer angewendet werden, verwenden Sie **Sicherheitsfilterung**. Dabei werden GPOs basierend auf der **Mitgliedschaft in Sicherheitsgruppen** oder anderen Kriterien angewendet. Durch Sicherheitsfilterung stellen Sie sicher, dass GPOs gezielt an die vorgesehenen Empfänger gerichtet sind, was Sicherheit und Effizienz erhöht.
+- **Geltungsbereich mit Filtern einschränken**. Eine GPO-Verknüpfung bestimmt den anfänglichen Geltungsbereich. Die Sicherheitsfilterung schränkt die berechtigten Benutzer oder Computer anhand ihrer Berechtigungen ein. Die WMI-Filterung wertet Bedingungen auf dem Zielcomputer aus.
 
 - **Vermeiden Sie eine Überkomplexität der GPOs**: Obwohl GPOs große Flexibilität bieten, ist es wichtig, sie **nicht zu überkomplizieren**. Zu viele Einstellungen oder Konfigurationen in einer einzigen GPO können die Verwaltung und Fehlerbehebung erschweren. Erstellen Sie stattdessen separate GPOs für unterschiedliche Zwecke oder Konfigurationen und halten Sie jede GPO auf einen spezifischen Satz von Einstellungen fokussiert.
 
@@ -187,7 +180,7 @@ Zusammenfassend bieten **Gruppenrichtlinienobjekte (GPOs)** erhebliche Vorteile 
 
 GPOs bieten eine zentrale Steuerung über kritische Aspekte wie **Sicherheitsrichtlinien**, **Softwareinstallationen** und **Desktop-Einstellungen**. Dieses Maß an Kontrolle hilft, standardisierte Konfigurationen durchzusetzen, die Sicherheit zu erhöhen und Netzwerkverwaltungsaufgaben zu vereinfachen.
 
-Das Verständnis der GPO-Hierarchie ist entscheidend, um sicherzustellen, dass Einstellungen korrekt angewendet werden. GPOs sind in einer hierarchischen Struktur innerhalb der **Active Directory-Domäne** organisiert, beginnend mit der Domänen-GPO und weiterführend zu den organisatorischen Einheiten (OUs). Diese Struktur ermöglicht Vererbung, wobei untergeordnete OUs Einstellungen von übergeordneten OUs übernehmen, diese aber bei Bedarf auch überschreiben können.
+Wählen Sie den Verknüpfungsort anhand der Position des Zielkontos. Verwenden Sie bei der Standardverarbeitung die OU des Computerkontos für Geräteeinstellungen und die OU des Benutzerkontos für Benutzereinstellungen. Prüfen Sie beide Ergebnisse auf einem Testcomputer, bevor Sie die GPOs breiter anwenden.
 
 Die **Group Policy Management Console (GPMC)** ist ein leistungsstarkes Werkzeug, das die Verwaltung und Administration von GPOs erleichtert. Sie bietet eine umfassende Oberfläche zum Erstellen, Bearbeiten und Verknüpfen von GPOs mit den entsprechenden Containern in Ihrem Netzwerk. Außerdem ermöglicht die GPMC erweiterte Aufgaben wie Sicherung und Wiederherstellung, Berichterstellung und Delegierung administrativer Berechtigungen.
 
@@ -201,7 +194,7 @@ Für weitere Informationen und detaillierte Anleitungen zur Verwaltung von GPOs 
 
 ## Quellen
 
-- [Überblick zu Gruppenrichtlinien - Microsoft Dokumentation](https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2012-r2-and-2012/hh831791(v=ws.11))
-- [Group Policy Management Console (GPMC) - Microsoft Download Center](https://www.microsoft.com/en-us/download/details.aspx?id=21895)
+- [Überblick zu Gruppenrichtlinien - Microsoft Dokumentation](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/group-policy/group-policy-overview)
+- [Gruppenrichtlinien-Verwaltungskonsole (GPMC) auf Microsoft Learn](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/group-policy/group-policy-management-console)
 - [Fehlerbehebung bei Gruppenrichtlinien - Microsoft Dokumentation](https://learn.microsoft.com/en-us/troubleshoot/windows-server/group-policy/applying-group-policy-troubleshooting-guidance)
-- [Bewährte Vorgehensweisen für Gruppenrichtlinien - Microsoft Dokumentation](https://docs.microsoft.com/en-us/windows-server/identity/ad-ds/plan/security-best-practices/best-practices-for-securing-active-directory)
+- [Geltungsbereich und Filterung von Gruppenrichtlinien auf Microsoft Learn](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/group-policy/group-policy-scope)

@@ -3,7 +3,7 @@ title: "Group Policy Objects (GPOs): um guia para o controle do Windows"
 date: 2023-06-11
 toc: true
 draft: false
-description: Descubra o poder dos Objetos de Política de Grupo (GPOs) e aprenda a gerenciar e otimizar suas configurações e políticas de rede de forma eficiente para maior segurança e operações simplificadas.
+description: "O que é um GPO do Windows, como ele alcança usuários e computadores e como conferir o resultado com GPResult."
 genre:
 - Gestão de Rede
 - Objetos de Política de Grupo
@@ -39,29 +39,31 @@ tags:
 cover: /img/cover/A_symbolic_art-style_image_illustrating_a_network_of_interc.webp
 coverAlt: Uma imagem em estilo artístico simbólico ilustrando uma rede de engrenagens interconectadas, simbolizando a gestão e otimização eficiente da rede.
 coverCaption: 'Desbloqueie o Poder dos GPOs: simplifique a Gestão da Sua Rede Hoje!'
-lastmod: 2026-10-21
+lastmod: 2026-12-29
 ---
 ## GPO 101: Tudo o Que Você Precisa Saber Sobre Objetos de Política de Grupo
 
-Se você é responsável por gerenciar uma rede de computadores na sua organização, provavelmente já ouviu falar dos **Objetos de Política de Grupo (GPOs)**. Mas você realmente sabe o que são e como funcionam?
-
-GPOs são uma **ferramenta poderosa** que permite **gerenciar e configurar centralmente as configurações** para grupos de computadores ou usuários na sua rede. Com os GPOs, você pode controlar desde **políticas de segurança** e **instalações de software** até **configurações de área de trabalho** e **scripts de login**.
-
-Mas configurar e gerenciar GPOs pode ser uma tarefa desafiadora, especialmente para quem está começando. É aí que entra o GPO 101. Este guia abrangente fornecerá tudo o que você precisa saber sobre GPOs, incluindo o que são, como funcionam e como gerenciá-los de forma eficaz.
-
-Seja você um profissional de TI experiente ou esteja apenas começando, este guia lhe dará o conhecimento e as habilidades necessárias para aproveitar ao máximo os GPOs e simplificar suas tarefas de gestão de rede.
+**Um objeto de Política de Grupo (GPO)** é um conjunto de configurações de política do Windows que você gerencia de forma centralizada nos **Serviços de Domínio Active Directory (AD DS)**. Como aplicar uma configuração da área de trabalho a um usuário e uma configuração de firewall a um computador? Vincule cada GPO ao local da conta de destino. O exemplo piloto mostra como verificar os dois resultados com `gpresult`.
 
 {{< youtube id="rEhTzP-ScBo" >}}
 
 ### O que são GPOs e Como Funcionam?
 
-**Objetos de Política de Grupo (GPOs)** são um recurso fundamental dos sistemas operacionais Microsoft Windows, projetados para permitir que administradores definam e apliquem políticas e configurações para usuários e computadores dentro de um **domínio Active Directory**. Os GPOs funcionam como um conjunto de regras que governam o comportamento dos computadores e usuários na rede. Essas regras são armazenadas em uma estrutura hierárquica dentro do domínio Active Directory, e sua aplicação é baseada na localização dos usuários e computadores nessa hierarquia.
+Um GPO de domínio tem duas seções. **Configuração do Computador** gerencia configurações do dispositivo, como regras de firewall, e costuma ser processada na inicialização. **Configuração do Usuário** gerencia configurações do usuário conectado, como o comportamento da área de trabalho, e costuma ser processada no login. O Windows também atualiza em segundo plano as políticas aplicáveis. No processamento padrão, a conta do computador e a conta do usuário têm escopos próprios, definidos pela localização de cada uma no Active Directory.
 
-Quando um usuário faz login em um computador que pertence a um domínio Active Directory, o computador recupera os GPOs relevantes do controlador de domínio. Esses GPOs são então aplicados ao usuário e ao computador, garantindo a aplicação de quaisquer configurações ou políticas definidas. Essa abordagem centralizada ajuda os administradores a gerenciar e configurar configurações para grupos de computadores ou usuários de forma eficiente, promovendo consistência na rede.
+#### Exemplo prático: aplicar políticas a um usuário e a um computador
+
+Em um domínio de teste, coloque a conta de usuário `ana` em `OU=PilotUsers` e a conta do computador `PC-01`, ingressado no domínio, em `OU=PilotComputers`. Deixe o processamento de loopback desativado e confirme se os dois vínculos estão habilitados e se as contas de destino passam pelos filtros.
+
+1. No **Console de Gerenciamento de Política de Grupo (GPMC)**, vincule `Pilot-User` a `OU=PilotUsers`. Em **Configuração do Usuário**, habilite a configuração que remove o comando Executar do menu Iniciar.
+2. Vincule `Pilot-Computer` a `OU=PilotComputers`. Em **Configuração do Computador**, habilite o Firewall do Windows para o perfil de domínio.
+3. Reinicie `PC-01` e entre como `ana`. Execute `gpresult /scope user /r` na sessão de Ana. Em um prompt com privilégios elevados em `PC-01`, execute `gpresult /scope computer /r`. Procure `Pilot-User` nos resultados do usuário e `Pilot-Computer` nos resultados do computador.
+
+Se um usuário de fora de `PilotUsers` entrar em `PC-01`, o GPO do computador continuará sendo aplicado. Se Ana entrar em um computador elegível do domínio fora de `PilotComputers`, ela continuará recebendo o GPO de usuário. Em dispositivos compartilhados, como quiosques, o [processamento de loopback](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/group-policy/group-policy-processing#loopback-processing-mode) é uma exceção. No modo de mesclagem, o Windows também usa a lista de GPOs do computador para determinar as configurações de usuário. No modo de substituição, usa essa lista no lugar da lista do usuário.
 
 Os GPOs oferecem ampla configurabilidade, permitindo que os administradores definam configurações em várias áreas, tais como:
 
-1. **Políticas de Segurança**: Os GPOs permitem a aplicação de políticas de segurança em toda a rede. Essas políticas podem incluir requisitos de complexidade de senha, limites para bloqueio de contas, configurações de firewall e muito mais. Ao implementar políticas de segurança baseadas em GPO, as organizações podem aprimorar sua postura de segurança na rede.
+1. **Políticas de segurança**. Use GPOs para configurar o Firewall do Windows, a atribuição de direitos de usuário e as opções de segurança.
 
 2. **Instalação e Configuração de Software**: Os GPOs facilitam a instalação e configuração automatizadas de pacotes de software nos computadores-alvo. Os administradores podem definir GPOs que especificam quais aplicativos de software devem ser implantados e instalados automaticamente nos computadores dentro do domínio. Essa capacidade simplifica as tarefas de gerenciamento de software e garante configurações consistentes em toda a rede.
 
@@ -69,7 +71,7 @@ Os GPOs oferecem ampla configurabilidade, permitindo que os administradores defi
 
 4. **Scripts de Login**: Os GPOs podem ser usados para executar scripts de login, que são conjuntos de instruções que rodam quando um usuário faz login em seu computador. Scripts de login podem realizar várias ações, como mapear unidades de rede, conectar-se a recursos de rede, executar comandos ou configurar configurações específicas do usuário. Isso permite que os administradores automatizem tarefas e configurações específicas do usuário durante o processo de login.
 
-A versatilidade e o poder dos GPOs os tornam uma ferramenta vital para uma gestão eficiente da rede, aplicação consistente de políticas e administração simplificada. Para explorar mais sobre GPOs e aprender a usá-los efetivamente, você pode consultar a [documentação oficial da Microsoft sobre Política de Grupo](https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2012-r2-and-2012/hh831791(v=ws.11)).
+A versatilidade e o poder dos GPOs os tornam uma ferramenta vital para uma gestão eficiente da rede, aplicação consistente de políticas e administração simplificada. Para explorar mais sobre GPOs e aprender a usá-los efetivamente, você pode consultar a [documentação oficial da Microsoft sobre Política de Grupo](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/group-policy/group-policy-overview).
 
 ### Benefícios do Uso de GPOs
 
@@ -83,23 +85,16 @@ A versatilidade e o poder dos GPOs os tornam uma ferramenta vital para uma gest�
 
 Ao usar o poder dos GPOs, você pode alcançar um gerenciamento eficiente, aplicação consistente de políticas e automação simplificada das tarefas de gerenciamento de rede. Isso, em última análise, leva a maior produtividade, segurança e estabilidade dentro do seu ambiente de rede.
 
-Para saber mais sobre os GPOs e suas capacidades, você pode consultar a [documentação oficial da Microsoft sobre Política de Grupo](https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2012-r2-and-2012/hh831791(v=ws.11)).
+Para saber mais sobre os GPOs e suas capacidades, você pode consultar a [documentação oficial da Microsoft sobre Política de Grupo](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/group-policy/group-policy-overview).
 
 
 ### Hierarquia e Herança dos GPOs
-Nos **Objetos de Política de Grupo (GPOs)**, entender os conceitos de **hierarquia dos GPOs** e **herança** é crucial para o gerenciamento eficaz e configuração das definições dentro de um **domínio do Active Directory**. Vamos explorar esses conceitos e como eles impactam sua rede.
 
-1. **Hierarquia dos GPOs**: Os GPOs são organizados em uma estrutura hierárquica, começando pelo GPO do domínio no nível superior. Este GPO do domínio engloba configurações aplicáveis a todos os computadores e usuários dentro do domínio. Abaixo do GPO do domínio, existem os **GPOs das Unidades Organizacionais (OUs)** que contêm configurações específicas para os computadores e usuários dentro de cada OU. Essa estrutura hierárquica permite aplicar configurações em diferentes níveis, atendendo a vários grupos ou departamentos dentro da sua organização.
+O Windows processa a Política de Grupo nesta ordem padrão. **Política local → site → domínio → OU pai → OU filha**. Uma **unidade organizacional (OU)** é um contêiner no Active Directory que armazena objetos, como contas de usuários e computadores. O GPO fica armazenado no domínio. Os vínculos determinam onde o Windows considera o GPO para aplicação.
 
-   Por exemplo, suponha que você tenha um domínio do Active Directory chamado "example.com." Dentro desse domínio, você tem várias OUs, como "Vendas," "Marketing" e "Financeiro." Cada uma dessas OUs pode ter seus próprios GPOs que aplicam configurações específicas aos computadores e usuários nelas contidos. Essa organização hierárquica facilita a aplicação direcionada de políticas e configurações.
+Por exemplo, se você vincular um GPO à OU `Marketing`, as contas elegíveis na OU filha `Design` normalmente herdam esse GPO. Se um GPO vinculado a `Design` definir a mesma configuração, o GPO da OU filha normalmente tem precedência. Um **vínculo imposto** ou o **bloqueio da herança** altera essas regras. Filtros de segurança e WMI restringem ainda mais os destinatários do GPO vinculado.
 
-2. **Herança dos GPOs**: Quando um GPO está vinculado a uma OU, as configurações definidas nesse GPO são herdadas por todas as OUs filhas e objetos dentro da OU pai. Essa herança permite a aplicação consistente de políticas ao longo da hierarquia. No entanto, lembre-se de que as configurações nas OUs filhas podem substituir as herdadas das OUs pai, proporcionando flexibilidade e controle detalhado sobre as configurações.
-
-   Vamos considerar um exemplo. Suponha que você tenha uma OU pai chamada "Marketing" e uma OU filha dentro dela chamada "Design Gráfico." Se você vincular um GPO à OU pai "Marketing", as configurações do GPO serão aplicadas a todos os objetos dentro das OUs "Marketing" e "Design Gráfico." Porém, se você vincular um GPO separado especificamente à OU "Design Gráfico", as configurações desse GPO terão precedência sobre as configurações herdadas do GPO pai.
-
-Entender a hierarquia e a herança dos GPOs é fundamental porque determina o escopo e a precedência das configurações aplicadas aos computadores e usuários dentro da sua rede. Ao organizar e configurar estrategicamente os GPOs, você pode garantir a aplicação consistente das políticas enquanto acomoda requisitos específicos em diferentes níveis da sua estrutura organizacional.
-
-Para mais informações e exemplos detalhados, você pode consultar a [documentação oficial da Microsoft sobre processamento e precedência dos GPOs](https://learn.microsoft.com/en-us/previous-versions/windows/desktop/Policy/group-policy-hierarchy).
+Consulte a [documentação da Microsoft sobre o processamento da Política de Grupo](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/group-policy/group-policy-processing) para ver a precedência e as exceções.
 
 
 ### Console de Gerenciamento de Política de Grupo (GPMC)
@@ -113,25 +108,25 @@ Com o GPMC, você pode realizar várias tarefas relacionadas ao gerenciamento de
 4. **Visualizar status e configurações dos GPOs**: O GPMC fornece informações abrangentes sobre o status e as configurações dos seus GPOs. Você pode verificar facilmente as políticas aplicadas, configurações e detalhes de herança para cada GPO. Essa visibilidade permite validar e solucionar problemas de implantação dos GPOs de forma eficaz.
 5. **Delegar tarefas de gerenciamento de GPOs**: O GPMC suporta a delegação de tarefas de gerenciamento de GPOs para outros administradores. Esse recurso permite distribuir responsabilidades e simplificar os processos de gerenciamento de GPOs dentro da sua organização.
 
-O GPMC é uma ferramenta indispensável para gerenciar GPOs e está incluído no **Windows Server 2008** e versões posteriores. Para saber mais sobre o GPMC e suas funcionalidades, você pode consultar a [documentação oficial da Microsoft](https://docs.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2008-R2-and-2008/cc731764(v=ws.10)).
+Instale o GPMC como um recurso do Windows Server ou por meio das **Ferramentas de Administração de Servidor Remoto (RSAT)** em um cliente Windows compatível. Consulte o [guia da Microsoft para instalar e gerenciar o GPMC](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/group-policy/group-policy-management-console).
 
 
 ### Criando e editando GPOs
 Criar e editar **Objetos de Política de Grupo (GPOs)** é um processo relativamente simples usando o **Console de Gerenciamento de Política de Grupo (GPMC)**. Para criar um novo GPO, basta clicar com o botão direito na OU onde deseja vincular o GPO e selecionar "Criar um GPO neste domínio e vinculá-lo aqui." Você pode então dar um nome ao GPO e configurar suas definições.
-Por exemplo, digamos que você queira criar um GPO para aplicar uma política de segurança específica para um grupo de computadores. Você navegaria até a OU apropriada no GPMC, clicaria com o botão direito e selecionaria "Criar um GPO neste domínio e vinculá-lo aqui." Depois, poderia nomear o GPO, como "GPO de Política de Segurança," e configurar as definições de segurança desejadas dentro do GPO, como requisitos de complexidade de senha ou regras de firewall.
+Por exemplo, vincule um GPO de firewall a uma OU de teste que contenha contas de computador. Defina as opções de firewall em **Configuração do Computador** e confirme o resultado em um computador piloto antes de ampliar o escopo do vínculo.
 
 Para editar um GPO, basta selecionar o GPO no GPMC e clicar no botão "Editar". Isso abrirá o **Editor de Política de Grupo**, que permite configurar as configurações no GPO. Dentro do Editor de Política de Grupo, você pode navegar por diferentes categorias de políticas e modificar suas configurações conforme suas necessidades.
 Por exemplo, digamos que você tenha um GPO existente que define configurações de área de trabalho para um grupo de usuários. Você pode selecionar o GPO no GPMC, clicar no botão "Editar" e então navegar até a seção "Configuração do Usuário" no Editor de Política de Grupo. A partir daí, você pode modificar várias configurações relacionadas ao ambiente da área de trabalho, como papel de parede, protetor de tela ou redirecionamento de pastas.
 
 Ao criar e editar GPOs, é importante seguir as **melhores práticas** para garantir que seus GPOs sejam eficazes e eficientes. Isso inclui **testar os GPOs** em um ambiente não produtivo antes de implantá-los na sua rede, e **documentar suas configurações de GPO** para referência futura. Seguir essas práticas ajuda a minimizar o risco de consequências indesejadas e garante que seus GPOs estejam alinhados com os requisitos da sua rede.
 
-Para informações mais detalhadas sobre criação e edição de GPOs, você pode consultar a [documentação oficial da Microsoft](https://docs.microsoft.com/en-us/windows/client-management/create-and-edit-a-gpo).
+Para informações mais detalhadas sobre criação e edição de GPOs, você pode consultar a [documentação oficial da Microsoft](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/group-policy/group-policy-management-console).
 
 ### Configurações e configurações comuns de GPO
 
 Quando se trata de **Objetos de Política de Grupo (GPOs)**, existem muitas configurações e opções que podem ser usadas para gerenciar e controlar sua rede. Aqui estão algumas das configurações e opções mais comuns:
 
-- **Políticas de segurança**: Os GPOs permitem que você imponha **políticas de segurança** em toda a sua rede. Isso inclui configurações como políticas de senha, atribuições de direitos de usuário e opções de segurança. Ao definir e aplicar essas políticas por meio dos GPOs, você pode melhorar a postura geral de segurança da sua organização.
+- **Políticas de segurança**. Use GPOs para configurar o Firewall do Windows, a atribuição de direitos de usuário e as opções de segurança.
 
 - **Instalação e configuração de software**: Os GPOs fornecem um mecanismo poderoso para **implantar aplicativos** e **configurar as configurações de aplicativos** em computadores da rede. Você pode usar os GPOs para instalar automaticamente pacotes de software, personalizar configurações de aplicativos e garantir configurações consistentes de software em toda a sua rede. Por exemplo, você pode implantar ferramentas de produtividade como o Microsoft Office ou aplicativos específicos para o seu negócio.
 
@@ -139,27 +134,25 @@ Quando se trata de **Objetos de Política de Grupo (GPOs)**, existem muitas conf
 
 - **Scripts de logon**: Os GPOs permitem a execução de **scripts de logon** quando os usuários fazem login em seus computadores. Esses scripts podem realizar várias ações, como mapear unidades de rede, conectar-se a recursos, executar comandos ou configurar configurações específicas do usuário. Scripts de logon automatizam tarefas repetitivas e permitem personalizar o ambiente do usuário durante o logon.
 
-- **Configurações do Internet Explorer**: Os GPOs fornecem controle granular sobre as **configurações do Internet Explorer** em computadores da rede. Você pode configurar opções como configurações de proxy, páginas iniciais, zonas de segurança e mais. Isso garante uma experiência de navegação padronizada e permite a aplicação de medidas de segurança em toda a organização.
+- **Configurações do Microsoft Edge**. Use os modelos administrativos do Edge para gerenciar opções como a página inicial e as configurações de proxy. Consulte o [guia da Microsoft para configurar o Edge com a Política de Grupo](https://learn.microsoft.com/en-us/deployedge/configure-microsoft-edge).
 
 - **Configurações do Windows Update**: Os GPOs permitem configurar as **configurações do Windows Update** em computadores da rede. Você pode especificar políticas de atualização automática, agendar instalações de atualizações e controlar o comportamento das atualizações. Isso garante que os computadores da sua rede permaneçam atualizados com os patches de segurança e atualizações de recursos mais recentes.
 
-As configurações e opções específicas que você implementa usando GPOs dependerão das necessidades e requisitos únicos da sua organização. Para explorar a ampla gama de configurações de GPO disponíveis, você pode consultar a [documentação oficial da Microsoft sobre configurações de Política de Grupo](https://learn.microsoft.com/en-us/previous-versions/windows/desktop/Policy/group-policy-hierarchy).
+A Microsoft documenta como o [escopo e a filtragem da Política de Grupo](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/group-policy/group-policy-scope) determinam quem recebe essas configurações.
 
 Ao usar o poder dos GPOs e personalizar essas configurações para atender aos objetivos da sua organização, você pode estabelecer um ambiente de rede bem gerenciado e controlado, adaptado às suas necessidades específicas.
 
 ### Solução de problemas com GPOs
 
-Embora os **Objetos de Política de Grupo (GPOs)** sejam ferramentas poderosas para gerenciar configurações de rede, eles podem ocasionalmente apresentar problemas que exigem solução de problemas. Aqui estão alguns problemas comuns que você pode encontrar com GPOs:
+Comece pelo computador e pelo usuário afetados. Os resultados mostram quais políticas o Windows aplicou à sessão e ao dispositivo.
 
-- **GPOs não sendo aplicados**: Às vezes, os GPOs podem falhar ao serem aplicados a computadores ou usuários-alvo. Isso pode ocorrer por vários motivos, como configuração incorreta do GPO, conflitos com outros GPOs ou problemas na ordem de aplicação. Para diagnosticar esse problema, você pode usar a **ferramenta Resultados da Política de Grupo (GPResult)**. O GPResult permite visualizar as configurações de GPO aplicadas em um computador ou usuário específico, ajudando a identificar discrepâncias ou erros.
+- **Um GPO não aparece**. Na sessão do usuário afetado, execute `gpresult /scope user /r`. Para a política de computador, execute `gpresult /scope computer /r` em um prompt com privilégios elevados no dispositivo afetado. Se o GPO não aparecer, verifique a OU da conta, o estado do vínculo, a seção correspondente do GPO e os filtros de segurança ou WMI.
+- **A configuração incorreta tem precedência**. Use um relatório HTML do GPResult para identificar a configuração efetiva e o GPO que prevaleceu. No GPMC, **Resultados da Política de Grupo** mostra os resultados observados e **Modelagem da Política de Grupo** simula as alterações propostas.
+- **Os resultados diferem entre controladores de domínio**. Verifique a replicação do contêiner do GPO no Active Directory e a replicação dos arquivos correspondentes no SYSVOL.
 
-- **Configurações incorretas sendo aplicadas**: Em alguns casos, os GPOs podem aplicar configurações incorretas a computadores ou usuários, levando a comportamentos indesejados. Isso pode ocorrer devido a configurações erradas no próprio GPO ou conflitos com outros GPOs. Para solucionar esse problema, você pode usar a **ferramenta de Modelagem de Política de Grupo**. Essa ferramenta permite simular a aplicação dos GPOs em um computador ou usuário específico, fornecendo insights sobre as configurações que serão aplicadas e ajudando a identificar discrepâncias ou conflitos.
+Use o [guia de solução de problemas com o GPResult](/articles/gpresult-troubleshoot-group-policy/) para gerar um relatório HTML e interpretar as políticas ausentes ou negadas.
 
-- **Problemas de replicação de GPO**: Em um ambiente com vários controladores de domínio, os GPOs precisam ser replicados corretamente para garantir aplicação consistente na rede. Se a replicação dos GPOs falhar ou apresentar erros, isso pode levar a uma aplicação inconsistente das políticas. Para solucionar problemas de replicação de GPO, você pode consultar as **ferramentas de monitoramento de replicação** fornecidas pelo seu serviço de diretório, como a **Ferramenta de Status de Replicação do Active Directory (ADREPLSTATUS)**. Essas ferramentas permitem monitorar o status da replicação dos GPOs entre controladores de domínio e identificar falhas ou atrasos na replicação.
-
-Ao solucionar problemas com GPOs, é importante ter um entendimento completo da configuração do GPO, bem como das ferramentas disponíveis para diagnosticar e resolver problemas. Além disso, manter-se atualizado com a mais recente **documentação da Microsoft sobre solução de problemas de GPOs** pode fornecer insights valiosos e soluções para problemas comuns relacionados a GPOs.
-
-Ao solucionar efetivamente problemas de GPO, você pode garantir a operação suave e a aplicação consistente de políticas e configurações em toda a sua rede.
+Siga o [guia da Microsoft para solucionar problemas de Política de Grupo](https://learn.microsoft.com/en-us/troubleshoot/windows-server/group-policy/applying-group-policy-troubleshooting-guidance) para gerar o relatório do GPResult e verificar o log de eventos da Política de Grupo. A [referência do comando `gpresult`](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/gpresult) lista as opções do relatório.
 
 ### Melhores práticas para gerenciamento de GPO
 
@@ -171,7 +164,7 @@ Para maximizar a eficácia e eficiência dos seus **Objetos de Política de Grup
 
 - **Use nomes descritivos**: Atribua nomes **descritivos e significativos** aos seus GPOs. Nomes claros e intuitivos facilitam a identificação do propósito ou função de cada GPO, especialmente ao gerenciar muitos GPOs na sua rede.
 
-- **Implemente filtragem de segurança**: Para garantir que os GPOs sejam aplicados apenas aos usuários e computadores apropriados, use **filtragem de segurança**. Isso envolve aplicar GPOs com base na **membro de grupos de segurança** ou outros critérios. Ao usar filtragem de segurança, você pode garantir que os GPOs sejam direcionados aos destinatários pretendidos, aumentando a segurança e a eficiência.
+- **Use filtros para restringir o escopo**. O vínculo de um GPO define o escopo inicial. A filtragem de segurança restringe os usuários ou computadores elegíveis conforme as permissões. A filtragem WMI avalia condições no computador de destino.
 
 - **Evite a complexidade excessiva dos GPOs**: Embora os GPOs ofereçam grande flexibilidade, é importante **evitar torná-los excessivamente complexos**. Incluir muitas configurações ou configurações em um único GPO pode dificultar o gerenciamento e a solução de problemas. Em vez disso, considere criar GPOs separados para diferentes propósitos ou configurações, mantendo cada GPO focado em um conjunto específico de configurações.
 
@@ -187,7 +180,7 @@ Concluindo, os **Objetos de Política de Grupo (GPOs)** oferecem benefícios sig
 
 Os GPOs fornecem controle centralizado sobre aspectos críticos como **políticas de segurança**, **instalações de software** e **configurações de área de trabalho**. Esse nível de controle ajuda a impor configurações padronizadas, aumentar a segurança e simplificar as tarefas de gerenciamento de rede.
 
-Compreender a hierarquia dos GPOs é crucial para garantir que as configurações sejam aplicadas corretamente. Os GPOs são organizados em uma estrutura hierárquica dentro do **domínio do Active Directory**, começando pelo GPO do domínio e estendendo-se aos GPOs das unidades organizacionais (OUs). Essa estrutura permite herança, onde as OUs filhas herdam configurações das OUs pai, mas também podem sobrescrevê-las se necessário.
+Escolha onde vincular o GPO conforme a localização da conta de destino. No processamento padrão, use a OU da conta do computador para as configurações do dispositivo e a OU da conta do usuário para as configurações de usuário. Confira os dois resultados em um computador piloto antes de aplicar os GPOs em maior escala.
 
 O **Console de Gerenciamento de Política de Grupo (GPMC)** é uma ferramenta poderosa que facilita o gerenciamento e a administração dos GPOs. Ele fornece uma interface abrangente para criar, editar e vincular GPOs aos contêineres apropriados na sua rede. Além disso, o GPMC permite realizar tarefas avançadas como backup e restauração, geração de relatórios e delegação de permissões administrativas.
 
@@ -201,7 +194,7 @@ Para mais informações e orientações detalhadas sobre o gerenciamento de GPOs
 
 ## Referências
 
-- [Visão Geral da Política de Grupo - Documentação Microsoft](https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2012-r2-and-2012/hh831791(v=ws.11))
-- [Console de Gerenciamento de Política de Grupo (GPMC) - Centro de Download Microsoft](https://www.microsoft.com/en-us/download/details.aspx?id=21895)
+- [Visão Geral da Política de Grupo - Documentação Microsoft](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/group-policy/group-policy-overview)
+- [Console de Gerenciamento de Política de Grupo (GPMC) no Microsoft Learn](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/group-policy/group-policy-management-console)
 - [Solução de Problemas de Política de Grupo - Documentação Microsoft](https://learn.microsoft.com/en-us/troubleshoot/windows-server/group-policy/applying-group-policy-troubleshooting-guidance)
-- [Melhores Práticas para Política de Grupo - Documentação Microsoft](https://docs.microsoft.com/en-us/windows-server/identity/ad-ds/plan/security-best-practices/best-practices-for-securing-active-directory)
+- [Escopo e filtragem da Política de Grupo no Microsoft Learn](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/group-policy/group-policy-scope)

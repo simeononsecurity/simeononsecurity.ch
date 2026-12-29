@@ -3,7 +3,7 @@ title: "Group Policy Objects (GPOs): przewodnik po kontroli systemu Windows"
 date: 2023-06-11
 toc: true
 draft: false
-description: Odkryj moc Obiektów Zasad Grupowych (GPO) i naucz się efektywnie zarządzać oraz optymalizować ustawienia i polityki sieciowe dla zwiększonego bezpieczeństwa i uproszczonych operacji.
+description: "Czym jest GPO w Windows, jak obejmuje użytkowników i komputery oraz jak sprawdzić wynik poleceniem GPResult."
 genre:
 - Zarządzanie siecią
 - Obiekty Zasad Grupowych
@@ -39,29 +39,31 @@ tags:
 cover: /img/cover/A_symbolic_art-style_image_illustrating_a_network_of_interc.webp
 coverAlt: Symboliczny obraz w stylu artystycznym przedstawiający sieć połączonych kół zębatych, symbolizujących efektywne zarządzanie i optymalizację sieci.
 coverCaption: 'Odblokuj moc GPO: uprość zarządzanie siecią już dziś!'
-lastmod: 2026-10-21
+lastmod: 2026-12-29
 ---
 ## GPO 101: Wszystko, co musisz wiedzieć o Obiektach Zasad Grupowych
 
-Jeśli zarządzasz siecią komputerów w swojej organizacji, prawdopodobnie słyszałeś o **Obiektach Zasad Grupowych (GPO)**. Ale czy naprawdę wiesz, czym są i jak działają?
-
-GPO to **potężne narzędzie**, które pozwala **centralnie zarządzać i konfigurować ustawienia** dla grup komputerów lub użytkowników w sieci. Dzięki GPO możesz kontrolować wszystko, od **polityk bezpieczeństwa** i **instalacji oprogramowania** po **ustawienia pulpitu** i **skrypty logowania**.
-
-Jednak konfiguracja i zarządzanie GPO może być trudnym zadaniem, zwłaszcza dla osób początkujących. Właśnie dlatego powstał GPO 101. Ten kompleksowy przewodnik dostarczy Ci wszystkiego, co musisz wiedzieć o GPO, w tym czym są, jak działają i jak nimi skutecznie zarządzać.
-
-Niezależnie od tego, czy jesteś doświadczonym specjalistą IT, czy dopiero zaczynasz, ten przewodnik da Ci wiedzę i umiejętności potrzebne do pełnego wykorzystania GPO i uproszczenia zadań związanych z zarządzaniem siecią.
+**Obiekt zasad grupy (GPO)** to zbiór ustawień zasad systemu Windows zarządzanych centralnie w **usługach domenowych Active Directory (AD DS)**. Jak zastosować ustawienie pulpitu do jednego użytkownika i ustawienie zapory do jednego komputera? Połącz każdy obiekt GPO z lokalizacją odpowiedniego konta. Poniższy przykład pokazuje, jak sprawdzić oba wyniki poleceniem `gpresult`.
 
 {{< youtube id="rEhTzP-ScBo" >}}
 
 ### Czym są GPO i jak działają?
 
-**Obiekty Zasad Grupowych (GPO)** to podstawowa funkcja systemów operacyjnych Microsoft Windows, zaprojektowana, aby umożliwić administratorom definiowanie i egzekwowanie polityk oraz ustawień dla użytkowników i komputerów w ramach **domeny Active Directory**. GPO działają jako zestaw reguł regulujących zachowanie komputerów i użytkowników w sieci. Reguły te są przechowywane w strukturze hierarchicznej w domenie Active Directory, a ich zastosowanie zależy od położenia użytkowników i komputerów w tej hierarchii.
+Domenowy obiekt GPO ma dwie sekcje. **Konfiguracja komputera** obejmuje ustawienia urządzenia, takie jak reguły zapory. System Windows zwykle przetwarza je podczas uruchamiania. **Konfiguracja użytkownika** obejmuje ustawienia zalogowanego użytkownika, takie jak zachowanie pulpitu. System Windows zwykle przetwarza je podczas logowania. System Windows odświeża również odpowiednie zasady w tle. Przy domyślnym przetwarzaniu zakres dla konta komputera i zakres dla konta użytkownika zależą od położenia każdego z tych kont w Active Directory.
 
-Gdy użytkownik loguje się do komputera należącego do domeny Active Directory, komputer pobiera odpowiednie GPO z kontrolera domeny. Następnie GPO są stosowane do użytkownika i komputera, zapewniając egzekwowanie zdefiniowanych ustawień lub polityk. To scentralizowane podejście pomaga administratorom efektywnie zarządzać i konfigurować ustawienia dla grup komputerów lub użytkowników, promując spójność w całej sieci.
+#### Przykład krok po kroku: Zasady dla jednego użytkownika i jednego komputera
+
+W domenie testowej umieść konto użytkownika `ana` w `OU=PilotUsers`, a konto komputera `PC-01` dołączonego do domeny w `OU=PilotComputers`. Pozostaw przetwarzanie w pętli zwrotnej wyłączone. Sprawdź, czy oba łącza obiektów GPO są włączone i czy wskazane konta spełniają warunki filtrowania.
+
+1. W **Konsoli zarządzania zasadami grupy (GPMC)** połącz `Pilot-User` z `OU=PilotUsers`. W sekcji **Konfiguracja użytkownika** włącz ustawienie usuwające polecenie Uruchom z menu Start.
+2. Połącz `Pilot-Computer` z `OU=PilotComputers`. W sekcji **Konfiguracja komputera** włącz Zaporę systemu Windows dla profilu domeny.
+3. Uruchom ponownie `PC-01` i zaloguj się jako `ana`. W sesji Any uruchom polecenie `gpresult /scope user /r`. Na `PC-01` uruchom polecenie `gpresult /scope computer /r` w wierszu polecenia z podwyższonymi uprawnieniami. Poszukaj `Pilot-User` w wynikach dla użytkownika i `Pilot-Computer` w wynikach dla komputera.
+
+Jeśli użytkownik spoza `PilotUsers` zaloguje się na `PC-01`, obiekt GPO komputera nadal będzie obowiązywał. Jeśli Ana zaloguje się na komputerze domenowym spoza `PilotComputers`, który spełnia warunki zastosowania zasad, nadal obejmie ją obiekt GPO użytkownika. Na urządzeniach współdzielonych, takich jak kioski, wyjątek stanowi [przetwarzanie w pętli zwrotnej](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/group-policy/group-policy-processing#loopback-processing-mode). W trybie scalania system Windows używa również listy obiektów GPO komputera do ustalenia ustawień użytkownika. W trybie zastępowania używa jej zamiast listy użytkownika.
 
 GPO oferują szerokie możliwości konfiguracyjne, pozwalając administratorom definiować ustawienia w różnych obszarach, takich jak:
 
-1. **Polityki bezpieczeństwa**: GPO umożliwiają egzekwowanie polityk bezpieczeństwa w całej sieci. Polityki te mogą obejmować wymagania dotyczące złożoności haseł, progi blokady konta, ustawienia zapory i inne. Wdrażając polityki bezpieczeństwa oparte na GPO, organizacje mogą zwiększyć poziom bezpieczeństwa sieci.
+1. **Zasady zabezpieczeń**. Użyj obiektów GPO do konfiguracji Zapory systemu Windows, przypisywania praw użytkownika i ustawiania opcji zabezpieczeń.
 
 2. **Instalacja i konfiguracja oprogramowania**: GPO ułatwiają automatyczną instalację i konfigurację pakietów oprogramowania na docelowych komputerach. Administratorzy mogą definiować GPO określające, które aplikacje mają być wdrażane i automatycznie instalowane na komputerach w domenie. Ta funkcja upraszcza zarządzanie oprogramowaniem i zapewnia spójne konfiguracje w całej sieci.
 
@@ -69,7 +71,7 @@ GPO oferują szerokie możliwości konfiguracyjne, pozwalając administratorom d
 
 4. **Skrypty logowania**: GPO mogą być używane do uruchamiania skryptów logowania, czyli zestawów instrukcji wykonywanych podczas logowania użytkownika do komputera. Skrypty logowania mogą wykonywać różne działania, takie jak mapowanie dysków sieciowych, łączenie z zasobami sieciowymi, wykonywanie poleceń lub konfigurowanie specyficznych ustawień użytkownika. Pozwala to administratorom automatyzować zadania i konfiguracje specyficzne dla użytkownika podczas procesu logowania.
 
-Wszechstronność i moc GPO czynią je niezbędnym narzędziem do efektywnego zarządzania siecią, spójnego egzekwowania polityk i uproszczonej administracji. Aby zgłębić temat GPO i nauczyć się ich skutecznego wykorzystania, możesz odwołać się do [oficjalnej dokumentacji Microsoft dotyczącej zasad grupowych](https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2012-r2-and-2012/hh831791(v=ws.11)).
+Wszechstronność i moc GPO czynią je niezbędnym narzędziem do efektywnego zarządzania siecią, spójnego egzekwowania polityk i uproszczonej administracji. Aby zgłębić temat GPO i nauczyć się ich skutecznego wykorzystania, możesz odwołać się do [oficjalnej dokumentacji Microsoft dotyczącej zasad grupowych](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/group-policy/group-policy-overview).
 
 ### Korzyści z używania GPO
 
@@ -83,23 +85,16 @@ Wszechstronność i moc GPO czynią je niezbędnym narzędziem do efektywnego za
 
 Korzystając z mocy GPO, możesz osiągnąć efektywne zarządzanie, spójne egzekwowanie zasad oraz uproszczoną automatyzację zadań zarządzania siecią. Ostatecznie prowadzi to do zwiększenia produktywności, bezpieczeństwa i stabilności w środowisku sieciowym.
 
-Aby dowiedzieć się więcej o GPO i ich możliwościach, możesz odwołać się do [oficjalnej dokumentacji Microsoft dotyczącej zasad grupy](https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2012-r2-and-2012/hh831791(v=ws.11)).
+Aby dowiedzieć się więcej o GPO i ich możliwościach, możesz odwołać się do [oficjalnej dokumentacji Microsoft dotyczącej zasad grupy](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/group-policy/group-policy-overview).
 
 
 ### Hierarchia i dziedziczenie GPO
-W **Obiektach zasad grupy (GPO)** zrozumienie pojęć **hierarchii GPO** i **dziedziczenia** jest kluczowe dla efektywnego zarządzania i konfigurowania ustawień w ramach **domeny Active Directory**. Przyjrzyjmy się tym koncepcjom i zobaczmy, jak wpływają na Twoją sieć.
 
-1. **Hierarchia GPO**: GPO są zorganizowane w strukturę hierarchiczną, zaczynając od GPO domeny na najwyższym poziomie. Ten GPO domeny obejmuje ustawienia mające zastosowanie do wszystkich komputerów i użytkowników w domenie. Poniżej GPO domeny znajdują się **GPO jednostek organizacyjnych (OU)**, które zawierają ustawienia specyficzne dla komputerów i użytkowników w każdej OU. Ta hierarchiczna struktura pozwala stosować ustawienia na różnych poziomach, dostosowując je do różnych grup lub działów w organizacji.
+System Windows domyślnie przetwarza zasady grupy w następującej kolejności. **Zasady lokalne → lokacja → domena → nadrzędna jednostka OU → podrzędna jednostka OU**. **Jednostka organizacyjna (OU)** to kontener w Active Directory na obiekty, takie jak konta użytkowników i komputerów. Active Directory przechowuje obiekt GPO na poziomie domeny. Łącza określają, gdzie system Windows bierze go pod uwagę.
 
-   Na przykład, załóżmy, że masz domenę Active Directory o nazwie „example.com”. W tej domenie masz kilka OU, takich jak „Sprzedaż”, „Marketing” i „Finanse”. Każda z tych OU może mieć własne GPO, które stosują określone konfiguracje do komputerów i użytkowników w nich zawartych. Ta hierarchiczna organizacja ułatwia celowane stosowanie zasad i ustawień.
+Przykładowo, jeśli połączysz obiekt GPO z jednostką OU `Marketing`, konta spełniające warunki w podrzędnej jednostce OU `Design` zwykle dziedziczą jego ustawienia. Jeśli obiekt GPO połączony z `Design` konfiguruje to samo ustawienie, zwykle ma pierwszeństwo. **Wymuszenie łącza** lub **zablokowanie dziedziczenia** zmienia te reguły. Filtry zabezpieczeń i filtry WMI dodatkowo ograniczają zakres stosowania połączonego obiektu GPO.
 
-2. **Dziedziczenie GPO**: Gdy GPO jest powiązane z OU, ustawienia zdefiniowane w tym GPO są dziedziczone przez wszystkie podrzędne OU i obiekty w ramach nadrzędnej OU. To dziedziczenie pozwala na spójne egzekwowanie zasad w całej hierarchii. Należy jednak pamiętać, że ustawienia w podrzędnych OU mogą nadpisywać te odziedziczone z nadrzędnych OU, co zapewnia elastyczność i precyzyjną kontrolę nad konfiguracjami.
-
-   Rozważmy przykład. Załóżmy, że masz nadrzędną OU o nazwie „Marketing” oraz podrzędną OU w jej obrębie o nazwie „Projektowanie graficzne”. Jeśli powiążesz GPO z nadrzędną OU „Marketing”, ustawienia tego GPO będą stosowane do wszystkich obiektów zarówno w OU „Marketing”, jak i „Projektowanie graficzne”. Jednak jeśli powiążesz osobny GPO bezpośrednio z OU „Projektowanie graficzne”, ustawienia tego GPO będą miały pierwszeństwo przed ustawieniami odziedziczonymi z nadrzędnego GPO.
-
-Zrozumienie hierarchii i dziedziczenia GPO jest kluczowe, ponieważ determinuje zakres i priorytet ustawień stosowanych do komputerów i użytkowników w sieci. Poprzez strategiczne organizowanie i konfigurowanie GPO możesz zapewnić spójne egzekwowanie zasad, jednocześnie uwzględniając specyficzne wymagania na różnych poziomach struktury organizacyjnej.
-
-Aby uzyskać więcej informacji i szczegółowe przykłady, możesz odwołać się do [oficjalnej dokumentacji Microsoft dotyczącej przetwarzania i priorytetu GPO](https://learn.microsoft.com/en-us/previous-versions/windows/desktop/Policy/group-policy-hierarchy).
+Reguły pierwszeństwa i wyjątki opisuje dokumentacja Microsoft dotycząca [przetwarzania zasad grupy](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/group-policy/group-policy-processing).
 
 
 ### Konsola zarządzania zasadami grupy (GPMC)
@@ -113,25 +108,25 @@ Dzięki GPMC możesz wykonywać różne zadania związane z zarządzaniem GPO, w
 4. **Przeglądanie statusu i ustawień GPO**: GPMC dostarcza kompleksowych informacji o statusie i ustawieniach Twoich GPO. Możesz łatwo sprawdzić zastosowane zasady, konfiguracje oraz szczegóły dziedziczenia dla każdego GPO. Ta widoczność pozwala skutecznie weryfikować i rozwiązywać problemy z wdrożeniami GPO.
 5. **Delegowanie zadań zarządzania GPO**: GPMC wspiera delegowanie zadań zarządzania GPO innym administratorom. Ta funkcja umożliwia rozdzielanie obowiązków i upraszcza procesy zarządzania GPO w organizacji.
 
-GPMC to niezbędne narzędzie do zarządzania GPO, dołączone do **Windows Server 2008** i nowszych wersji. Aby dowiedzieć się więcej o GPMC i jego funkcjach, możesz odwołać się do [oficjalnej dokumentacji Microsoft](https://docs.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2008-R2-and-2008/cc731764(v=ws.10)).
+Zainstaluj GPMC jako funkcję systemu Windows Server albo za pomocą **narzędzi administracji zdalnej serwera (RSAT)** na obsługiwanym kliencie Windows. Zobacz [przewodnik Microsoft po instalacji i zarządzaniu GPMC](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/group-policy/group-policy-management-console).
 
 
 ### Tworzenie i edytowanie GPO
 Tworzenie i edytowanie **Obiektów zasad grupy (GPO)** jest stosunkowo prostym procesem przy użyciu **Konsoli zarządzania zasadami grupy (GPMC)**. Aby utworzyć nowy GPO, wystarczy kliknąć prawym przyciskiem myszy na OU, do którego chcesz powiązać GPO, i wybrać „Utwórz GPO w tej domenie i połącz je tutaj”. Następnie możesz nadać GPO nazwę i skonfigurować jego ustawienia.
-Na przykład, załóżmy, że chcesz utworzyć GPO wymuszające określoną politykę bezpieczeństwa dla grupy komputerów. Przejdziesz do odpowiedniej OU w GPMC, klikniesz prawym przyciskiem i wybierzesz „Utwórz GPO w tej domenie i połącz je tutaj”. Następnie możesz nazwać GPO, na przykład „Polityka bezpieczeństwa GPO”, i skonfigurować w nim pożądane ustawienia bezpieczeństwa, takie jak wymagania dotyczące złożoności haseł czy reguły zapory.
+Połącz na przykład obiekt GPO zapory z testową jednostką OU zawierającą konta komputerów. Ustaw opcje zapory w sekcji **Konfiguracja komputera** i sprawdź wynik na komputerze pilotażowym przed rozszerzeniem zakresu łącza.
 
 Aby edytować GPO, wystarczy wybrać GPO w GPMC i kliknąć przycisk „Edytuj”. Spowoduje to otwarcie **Edytora zasad grupy**, który pozwala na konfigurowanie ustawień w GPO. W Edytorze zasad grupy możesz nawigować przez różne kategorie zasad i modyfikować ich ustawienia zgodnie z wymaganiami.
 Na przykład, jeśli masz istniejące GPO definiujące ustawienia pulpitu dla grupy użytkowników, możesz wybrać to GPO w GPMC, kliknąć „Edytuj”, a następnie przejść do sekcji „Konfiguracja użytkownika” w Edytorze zasad grupy. Stamtąd możesz zmienić różne ustawienia związane ze środowiskiem pulpitu, takie jak tapeta, wygaszacz ekranu czy przekierowanie folderów.
 
 Podczas tworzenia i edytowania GPO ważne jest przestrzeganie **dobrych praktyk**, aby zapewnić skuteczność i wydajność GPO. Obejmuje to **testowanie GPO** w środowisku nieprodukcyjnym przed wdrożeniem ich w sieci oraz **dokumentowanie konfiguracji GPO** dla przyszłych potrzeb. Przestrzeganie tych praktyk pomaga zminimalizować ryzyko niezamierzonych skutków i zapewnia, że GPO są zgodne z wymaganiami sieci.
 
-Aby uzyskać bardziej szczegółowe informacje na temat tworzenia i edytowania GPO, możesz odwołać się do [oficjalnej dokumentacji Microsoft](https://docs.microsoft.com/en-us/windows/client-management/create-and-edit-a-gpo).
+Aby uzyskać bardziej szczegółowe informacje na temat tworzenia i edytowania GPO, możesz odwołać się do [oficjalnej dokumentacji Microsoft](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/group-policy/group-policy-management-console).
 
 ### Typowe ustawienia i konfiguracje GPO
 
 Jeśli chodzi o **Obiekty zasad grupy (GPO)**, istnieje wiele ustawień i konfiguracji, które można wykorzystać do zarządzania i kontroli sieci. Oto niektóre z najczęstszych ustawień i konfiguracji:
 
-- **Zasady bezpieczeństwa**: GPO pozwalają wymuszać **zasady bezpieczeństwa** w całej sieci. Obejmuje to ustawienia takie jak polityki haseł, przypisania praw użytkowników oraz opcje zabezpieczeń. Definiując i stosując te zasady za pomocą GPO, możesz zwiększyć ogólny poziom bezpieczeństwa organizacji.
+- **Zasady zabezpieczeń**. Użyj obiektów GPO do konfiguracji Zapory systemu Windows, przypisywania praw użytkownika i ustawiania opcji zabezpieczeń.
 
 - **Instalacja i konfiguracja oprogramowania**: GPO zapewniają potężny mechanizm do **wdrażania aplikacji** i **konfigurowania ustawień aplikacji** na komputerach w sieci. Możesz używać GPO do automatycznej instalacji pakietów oprogramowania, dostosowywania ustawień aplikacji oraz zapewnienia spójnych konfiguracji oprogramowania w całej sieci. Na przykład możesz wdrożyć narzędzia produktywności, takie jak Microsoft Office, lub aplikacje biznesowe specyficzne dla Twojej organizacji.
 
@@ -139,27 +134,25 @@ Jeśli chodzi o **Obiekty zasad grupy (GPO)**, istnieje wiele ustawień i konfig
 
 - **Skrypty logowania**: GPO umożliwiają wykonywanie **skryptów logowania** podczas logowania użytkowników do komputerów. Skrypty te mogą wykonywać różne działania, takie jak mapowanie dysków sieciowych, łączenie z zasobami, wykonywanie poleceń lub konfigurowanie ustawień specyficznych dla użytkownika. Skrypty logowania automatyzują powtarzalne zadania i pozwalają spersonalizować środowisko użytkownika podczas logowania.
 
-- **Ustawienia Internet Explorera**: GPO zapewniają szczegółową kontrolę nad **ustawieniami Internet Explorera** na komputerach w sieci. Możesz konfigurować ustawienia takie jak serwery proxy, strony startowe, strefy zabezpieczeń i inne. Zapewnia to ustandaryzowane doświadczenie przeglądania internetu i umożliwia egzekwowanie środków bezpieczeństwa w całej organizacji.
+- **Ustawienia Microsoft Edge**. Za pomocą szablonów administracyjnych Edge zarządzaj opcjami takimi jak strona główna i ustawienia serwera proxy. Zobacz [przewodnik Microsoft dotyczący konfiguracji Edge za pomocą zasad grupy](https://learn.microsoft.com/en-us/deployedge/configure-microsoft-edge).
 
 - **Ustawienia Windows Update**: GPO pozwalają konfigurować **ustawienia Windows Update** na komputerach w sieci. Możesz określić polityki automatycznych aktualizacji, harmonogram instalacji aktualizacji oraz kontrolować zachowanie aktualizacji. Dzięki temu komputery w sieci pozostają na bieżąco z najnowszymi poprawkami bezpieczeństwa i aktualizacjami funkcji.
 
-Konkretne ustawienia i konfiguracje, które wdrożysz za pomocą GPO, będą zależeć od unikalnych potrzeb i wymagań Twojej organizacji. Aby poznać szeroki zakres dostępnych ustawień GPO, możesz odwołać się do [oficjalnej dokumentacji Microsoft dotyczącej ustawień zasad grupy](https://learn.microsoft.com/en-us/previous-versions/windows/desktop/Policy/group-policy-hierarchy).
+Microsoft wyjaśnia, jak [zakres i filtrowanie zasad grupy](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/group-policy/group-policy-scope) określają, których użytkowników i komputerów dotyczą te ustawienia.
 
 Wykorzystując moc GPO i dostosowując te ustawienia do celów Twojej organizacji, możesz stworzyć dobrze zarządzane i kontrolowane środowisko sieciowe dopasowane do Twoich specyficznych wymagań.
 
 ### Rozwiązywanie problemów z GPO
 
-Chociaż **Obiekty zasad grupy (GPO)** są potężnymi narzędziami do zarządzania konfiguracjami sieci, mogą czasami napotkać problemy wymagające rozwiązywania. Oto niektóre z najczęstszych problemów, które możesz napotkać z GPO:
+Zacznij od komputera i użytkownika, których dotyczy problem. Wyniki pokazują, jakie zasady system Windows zastosował do tej sesji i tego urządzenia.
 
-- **GPO nie są stosowane**: Czasami GPO mogą nie zostać zastosowane do docelowych komputerów lub użytkowników. Może się tak zdarzyć z różnych powodów, takich jak nieprawidłowa konfiguracja GPO, konflikty z innymi GPO lub problemy z kolejnością stosowania. Aby zdiagnozować ten problem, możesz użyć **narzędzia Wyniki zasad grupy (GPResult)**. GPResult pozwala zobaczyć zastosowane ustawienia GPO na konkretnym komputerze lub użytkowniku, pomagając zidentyfikować wszelkie rozbieżności lub błędy.
+- **Brakuje obiektu GPO**. W sesji użytkownika, którego dotyczy problem, uruchom `gpresult /scope user /r`. Aby sprawdzić zasady komputera, na urządzeniu, którego dotyczy problem, uruchom `gpresult /scope computer /r` w wierszu polecenia z podwyższonymi uprawnieniami. Jeśli brakuje obiektu GPO, sprawdź jednostkę OU konta, stan łącza, właściwą sekcję GPO oraz ewentualne filtry zabezpieczeń lub WMI.
+- **Pierwszeństwo ma niewłaściwe ustawienie**. Sprawdź w raporcie GPResult w formacie HTML, co obowiązuje i który obiekt GPO ma pierwszeństwo. W GPMC **Wyniki zasad grupy** pokazują rzeczywiste wyniki, a **Modelowanie zasad grupy** symuluje proponowane zmiany.
+- **Wyniki różnią się między kontrolerami domeny**. Sprawdź replikację kontenera obiektu GPO w Active Directory oraz replikację jego plików w SYSVOL.
 
-- **Stosowanie nieprawidłowych ustawień**: W niektórych przypadkach GPO mogą stosować nieprawidłowe ustawienia do komputerów lub użytkowników, co prowadzi do niepożądanego zachowania. Może to wynikać z błędów w konfiguracji samego GPO lub konfliktów z innymi GPO. Aby rozwiązać ten problem, możesz użyć **narzędzia Modelowanie zasad grupy**. Narzędzie to pozwala symulować zastosowanie GPO na konkretnym komputerze lub użytkowniku, dając wgląd w ustawienia, które zostaną zastosowane, i pomagając zidentyfikować rozbieżności lub konflikty.
+Skorzystaj z [przewodnika po rozwiązywaniu problemów za pomocą GPResult](/articles/gpresult-troubleshoot-group-policy/), aby wygenerować raport HTML i ustalić przyczynę braku lub odrzucenia zasad.
 
-- **Problemy z replikacją GPO**: W środowisku z wieloma kontrolerami domeny GPO muszą być poprawnie replikowane, aby zapewnić spójne stosowanie zasad w całej sieci. Jeśli replikacja GPO zawiedzie lub napotka błędy, może to prowadzić do niespójnego egzekwowania zasad. Aby rozwiązać problemy z replikacją GPO, możesz skorzystać z **narzędzi monitorowania replikacji** dostarczanych przez usługę katalogową, takich jak **Active Directory Replication Status Tool (ADREPLSTATUS)**. Narzędzia te umożliwiają monitorowanie statusu replikacji GPO między kontrolerami domeny oraz identyfikację wszelkich niepowodzeń lub opóźnień w replikacji.
-
-Podczas rozwiązywania problemów z GPO ważne jest dokładne zrozumienie konfiguracji GPO oraz dostępnych narzędzi do diagnozowania i rozwiązywania problemów. Ponadto, śledzenie najnowszej **dokumentacji Microsoft dotyczącej rozwiązywania problemów z GPO** może dostarczyć cennych wskazówek i rozwiązań typowych problemów związanych z GPO.
-
-Poprzez skuteczne rozwiązywanie problemów z GPO możesz zapewnić płynne działanie i spójne stosowanie zasad oraz ustawień w całej sieci.
+Skorzystaj z [przewodnika Microsoft po rozwiązywaniu problemów z zasadami grupy](https://learn.microsoft.com/en-us/troubleshoot/windows-server/group-policy/applying-group-policy-troubleshooting-guidance), aby zebrać raport GPResult i sprawdzić dziennik zdarzeń zasad grupy. [Dokumentacja polecenia `gpresult`](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/gpresult) zawiera opcje raportowania.
 
 ### Najlepsze praktyki zarządzania GPO
 
@@ -171,7 +164,7 @@ Aby zmaksymalizować skuteczność i efektywność swoich **Obiektów Zasad Grup
 
 - **Używaj opisowych nazw**: Nadaj swoim GPO **opisowe i znaczące nazwy**. Jasne i intuicyjne nazwy ułatwiają identyfikację celu lub funkcji każdego GPO, zwłaszcza przy zarządzaniu wieloma GPO w sieci.
 
-- **Wdrażaj filtrowanie zabezpieczeń**: Aby zapewnić stosowanie GPO tylko do odpowiednich użytkowników i komputerów, stosuj **filtrowanie zabezpieczeń**. Polega to na stosowaniu GPO na podstawie **członkostwa w grupach zabezpieczeń** lub innych kryteriów. Dzięki filtrowaniu zabezpieczeń możesz kierować GPO do właściwych odbiorców, zwiększając bezpieczeństwo i efektywność.
+- **Zawęź zakres za pomocą filtrowania**. Łącze obiektu GPO wyznacza początkowy zakres. Filtrowanie zabezpieczeń ogranicza listę użytkowników lub komputerów na podstawie uprawnień. Filtrowanie WMI sprawdza warunki na komputerze docelowym.
 
 - **Unikaj nadmiernego komplikowania GPO**: Choć GPO oferują dużą elastyczność, ważne jest, aby **nie komplikować ich nadmiernie**. Umieszczanie zbyt wielu ustawień lub konfiguracji w jednym GPO może utrudnić zarządzanie i rozwiązywanie problemów. Zamiast tego rozważ tworzenie oddzielnych GPO dla różnych celów lub konfiguracji, utrzymując każde GPO skupione na określonym zestawie ustawień.
 
@@ -187,7 +180,7 @@ Podsumowując, **Obiekty Zasad Grupowych (GPO)** oferują znaczące korzyści w 
 
 GPO zapewniają scentralizowaną kontrolę nad kluczowymi aspektami, takimi jak **zasady bezpieczeństwa**, **instalacje oprogramowania** oraz **ustawienia pulpitu**. Ten poziom kontroli pomaga wymusić ustandaryzowane konfiguracje, zwiększyć bezpieczeństwo i uprościć zadania zarządzania siecią.
 
-Zrozumienie hierarchii GPO jest kluczowe dla zapewnienia prawidłowego stosowania ustawień. GPO są zorganizowane w strukturę hierarchiczną w ramach **domeny Active Directory**, zaczynając od GPO domeny, a następnie przechodząc do GPO jednostek organizacyjnych (OU). Ta struktura umożliwia dziedziczenie, gdzie podległe OU dziedziczą ustawienia od nadrzędnych OU, ale mogą je również nadpisać w razie potrzeby.
+Wybierz miejsce łącza według położenia konta docelowego. Przy domyślnym przetwarzaniu użyj jednostki OU konta komputera dla ustawień urządzenia i jednostki OU konta użytkownika dla ustawień użytkownika. Sprawdź oba wyniki na komputerze pilotażowym przed szerszym zastosowaniem obiektów GPO.
 
 **Group Policy Management Console (GPMC)** to potężne narzędzie ułatwiające zarządzanie i administrowanie GPO. Zapewnia kompleksowy interfejs do tworzenia, edytowania i łączenia GPO z odpowiednimi kontenerami w sieci. Ponadto GPMC pozwala wykonywać zaawansowane zadania, takie jak tworzenie kopii zapasowych i przywracanie, raportowanie oraz delegowanie uprawnień administracyjnych.
 
@@ -201,7 +194,7 @@ Aby uzyskać więcej informacji i szczegółowe wskazówki dotyczące zarządzan
 
 ## Źródła
 
-- [Przegląd zasad grupowych - Dokumentacja Microsoft](https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2012-r2-and-2012/hh831791(v=ws.11))
-- [Konsola zarządzania zasadami grupowymi (GPMC) - Centrum pobierania Microsoft](https://www.microsoft.com/en-us/download/details.aspx?id=21895)
+- [Przegląd zasad grupowych - Dokumentacja Microsoft](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/group-policy/group-policy-overview)
+- [Konsola zarządzania zasadami grupy (GPMC) w Microsoft Learn](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/group-policy/group-policy-management-console)
 - [Rozwiązywanie problemów z zasadami grupowymi - Dokumentacja Microsoft](https://learn.microsoft.com/en-us/troubleshoot/windows-server/group-policy/applying-group-policy-troubleshooting-guidance)
-- [Najlepsze praktyki dotyczące zasad grupowych - Dokumentacja Microsoft](https://docs.microsoft.com/en-us/windows-server/identity/ad-ds/plan/security-best-practices/best-practices-for-securing-active-directory)
+- [Zakres i filtrowanie zasad grupy w Microsoft Learn](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/group-policy/group-policy-scope)

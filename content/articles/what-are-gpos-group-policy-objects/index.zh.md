@@ -3,7 +3,7 @@ title: "组策略对象（GPOs）：Windows 管控指南"
 date: 2023-06-11
 toc: true
 draft: false
-description: 发现组策略对象（GPO）的强大功能，学习如何高效管理和优化您的网络设置与策略，以提升安全性并简化操作。
+description: "了解 Windows GPO 如何面向 Active Directory 中的用户和计算机生效，并通过一个完整示例学习如何用 GPResult 验证。"
 genre:
 - 网络管理
 - 组策略对象
@@ -39,29 +39,31 @@ tags:
 cover: /img/cover/A_symbolic_art-style_image_illustrating_a_network_of_interc.webp
 coverAlt: 一幅象征性的艺术风格图像，展示了相互连接的齿轮网络，象征高效的网络管理与优化。
 coverCaption: 释放GPO的力量：今天就简化您的网络管理！
-lastmod: 2026-10-21
+lastmod: 2026-12-29
 ---
 ## GPO 101：关于组策略对象你需要知道的一切
 
-如果您负责管理组织内的计算机网络，您可能听说过**组策略对象（GPO）**。但您真的了解它们是什么以及它们如何工作吗？
-
-GPO是一种**强大的工具**，允许您**集中管理和配置**网络中计算机或用户组的设置。通过GPO，您可以控制从**安全策略**、**软件安装**到**桌面设置**和**登录脚本**的所有内容。
-
-但设置和管理GPO可能是一项艰巨的任务，尤其是对新手来说。这就是GPO 101的意义所在。本综合指南将为您提供关于GPO的所有必要知识，包括它们是什么、如何工作以及如何有效管理。
-
-无论您是经验丰富的IT专家还是刚入门，本指南都将赋予您充分利用GPO、简化网络管理任务的知识和技能。
+**组策略对象（GPO）**是一组 Windows 策略设置，通过 **Active Directory 域服务（AD DS）**集中管理。如何给一位用户应用桌面设置，同时给一台计算机应用防火墙设置？把每个 GPO 链接到其目标账户所在的位置。下面的试点示例演示如何用 `gpresult` 验证两类结果。
 
 {{< youtube id="rEhTzP-ScBo" >}}
 
 ### 什么是GPO及其工作原理？
 
-**组策略对象（GPO）**是微软Windows操作系统的基本功能，旨在使管理员能够为**Active Directory域**内的用户和计算机定义并执行策略和设置。GPO作为一套规则，管理网络上计算机和用户的行为。这些规则存储在Active Directory域的层级结构中，其应用基于用户和计算机在该层级中的位置。
+域 GPO 分为两部分。**计算机配置**管理防火墙规则等设备设置，通常在启动时处理。**用户配置**管理桌面行为等设置，面向已登录用户，通常在登录时处理。Windows 还会在后台刷新适用的策略。采用默认处理方式时，计算机账户和用户账户的作用域各自由其在 Active Directory 中的位置决定。
 
-当用户登录属于Active Directory域的计算机时，计算机会从域控制器检索相关的GPO。这些GPO随后应用于用户和计算机，确保执行任何定义的设置或策略。这种集中式方法帮助管理员高效管理和配置计算机或用户组的设置，促进网络一致性。
+#### 操作示例：面向一位用户和一台计算机
+
+在测试域中，将用户账户 `ana` 放入 `OU=PilotUsers`，将已加入域的计算机账户 `PC-01` 放入 `OU=PilotComputers`。保持环回处理关闭，确认两个 GPO 链接均已启用，并且目标账户符合筛选条件。
+
+1. 在**组策略管理控制台（GPMC）**中，将 `Pilot-User` 链接到 `OU=PilotUsers`。在**用户配置**下，启用从“开始”菜单中删除“运行”的设置。
+2. 将 `Pilot-Computer` 链接到 `OU=PilotComputers`。在**计算机配置**下，为域配置文件启用 Windows 防火墙。
+3. 重启 `PC-01` 并以 `ana` 身份登录。在 ana 的会话中运行 `gpresult /scope user /r`。在 `PC-01` 上以管理员权限打开命令提示符并运行 `gpresult /scope computer /r`。确认用户结果中有 `Pilot-User`，计算机结果中有 `Pilot-Computer`。
+
+即使 `PilotUsers` 之外的用户登录 `PC-01`，计算机 GPO 仍然生效。如果 ana 登录 `PilotComputers` 之外符合条件的域计算机，仍会收到用户 GPO。在自助终端等共享设备上，[环回处理](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/group-policy/group-policy-processing#loopback-processing-mode)是一个例外。在合并或替换模式下，Windows 会将计算机的 GPO 列表纳入处理，或用它替换原有列表，以确定用户设置。
 
 GPO提供广泛的可配置性，允许管理员定义多个领域的设置，例如：
 
-1. **安全策略**：GPO使得在整个网络中执行安全策略成为可能。这些策略可以包括密码复杂度要求、账户锁定阈值、防火墙设置等。通过实施基于GPO的安全策略，组织可以提升其网络安全态势。
+1. **安全策略**。使用 GPO 配置 Windows 防火墙、用户权限分配和安全选项。
 
 2. **软件安装与配置**：GPO促进目标计算机上软件包的自动安装与配置。管理员可以定义GPO，指定应部署并自动安装于域内计算机的软件应用程序。此功能简化了软件管理任务，确保网络中软件配置的一致性。
 
@@ -69,7 +71,7 @@ GPO提供广泛的可配置性，允许管理员定义多个领域的设置，�
 
 4. **登录脚本**：GPO可用于执行登录脚本，即用户登录计算机时运行的一系列指令。登录脚本可以执行多种操作，如映射网络驱动器、连接网络资源、执行命令或配置特定用户设置。这使管理员能够在登录过程中自动化用户特定任务和配置。
 
-GPO的多功能性和强大功能使其成为高效网络管理、一致策略执行和简化管理的重要工具。要深入了解GPO并学习如何有效利用它们，您可以参考[微软官方组策略文档](https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2012-r2-and-2012/hh831791(v=ws.11))。
+GPO的多功能性和强大功能使其成为高效网络管理、一致策略执行和简化管理的重要工具。要深入了解GPO并学习如何有效利用它们，您可以参考[微软官方组策略文档](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/group-policy/group-policy-overview)。
 
 ### 使用GPO的优势
 
@@ -83,23 +85,16 @@ GPO的多功能性和强大功能使其成为高效网络管理、一致策略�
 
 通过利用 GPO 的强大功能，您可以实现高效管理、一致的策略执行以及网络管理任务的简化自动化。这最终将提升网络环境中的生产力、安全性和稳定性。
 
-要了解有关 GPO 及其功能的更多信息，您可以参考[微软官方的组策略文档](https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2012-r2-and-2012/hh831791(v=ws.11))。
+要了解有关 GPO 及其功能的更多信息，您可以参考[微软官方的组策略文档](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/group-policy/group-policy-overview)。
 
 
 ### GPO 层级结构与继承
-在**组策略对象（GPO）**中，理解**GPO 层级结构**和**继承**的概念对于在**Active Directory 域**内有效管理和配置设置至关重要。让我们深入探讨这些概念及其对您的网络的影响。
 
-1. **GPO 层级结构**：GPO 以层级结构组织，顶层是域 GPO。该域 GPO 包含适用于域内所有计算机和用户的设置。在域 GPO 之下，是包含特定于各个组织单位（OU）内计算机和用户设置的**组织单位（OU）GPO**。这种层级结构允许您在不同层级应用设置，以满足组织内不同组或部门的需求。
+Windows 按以下默认顺序处理组策略。**本地策略 → 站点 → 域 → 父 OU → 子 OU**。**组织单位（OU）**是 Active Directory 中的容器，用来存放用户账户和计算机账户等对象。GPO 存放在域级别。GPO 的链接决定 Windows 在哪些位置评估该 GPO 是否适用。
 
-   例如，假设您有一个名为“example.com”的 Active Directory 域。在该域内，您有多个 OU，如“销售”、“市场”和“财务”。每个 OU 都可以拥有自己的 GPO，针对其中的计算机和用户应用特定配置。这种层级安排便于有针对性地应用策略和设置。
+例如，将 GPO 链接到 `Marketing` OU 后，其子 OU `Design` 中符合条件的账户通常会继承该 GPO。如果链接到 `Design` 的 GPO 配置了同一项设置，通常以子 OU 的 GPO 为准。**强制链接**或**阻止继承**会改变这些规则。安全筛选和 WMI 筛选进一步限定链接的 GPO 适用于哪些目标。
 
-2. **GPO 继承**：当 GPO 链接到某个 OU 时，该 GPO 中定义的设置会被该 OU 下的所有子 OU 和对象继承。这种继承机制确保了层级结构中的策略一致性。然而，请注意，子 OU 中的设置可以覆盖从父 OU 继承的设置，从而提供灵活性和细粒度的配置控制。
-
-   举个例子，假设您有一个名为“市场”的父 OU，和其下的一个子 OU“平面设计”。如果您将 GPO 链接到父 OU“市场”，该 GPO 的设置将应用于“市场”和“平面设计”两个 OU 中的所有对象。但如果您专门将另一个 GPO 链接到“平面设计” OU，则该 GPO 中的设置将优先于从父 OU 继承的设置。
-
-理解 GPO 的层级结构和继承非常重要，因为它决定了应用于网络中计算机和用户的设置的范围和优先级。通过有策略地组织和配置 GPO，您可以确保策略的一致执行，同时满足组织结构不同层级的特定需求。
-
-有关更多信息和详细示例，您可以参考[微软官方关于 GPO 处理和优先级的文档](https://learn.microsoft.com/en-us/previous-versions/windows/desktop/Policy/group-policy-hierarchy)。
+有关优先级和例外情况，请参阅 Microsoft 的[组策略处理指南](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/group-policy/group-policy-processing)。
 
 
 ### 组策略管理控制台（GPMC）
@@ -113,25 +108,25 @@ GPO的多功能性和强大功能使其成为高效网络管理、一致策略�
 4. **查看 GPO 状态和设置**：GPMC 提供关于 GPO 状态和设置的全面信息。您可以轻松检查每个 GPO 的应用策略、配置和继承详情。这种可见性有助于有效验证和排查 GPO 部署。
 5. **委派 GPO 管理任务**：GPMC 支持将 GPO 管理任务委派给其他管理员。此功能使您能够分配职责，简化组织内的 GPO 管理流程。
 
-GPMC 是管理 GPO 的必备工具，随**Windows Server 2008**及更高版本一起提供。要了解有关 GPMC 及其功能的更多信息，您可以参考[微软官方文档](https://docs.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2008-R2-and-2008/cc731764(v=ws.10))。
+可将 GPMC 作为 Windows Server 功能安装，也可在受支持的 Windows 客户端上通过**远程服务器管理工具（RSAT）**安装。请参阅 Microsoft 的 [GPMC 安装与管理指南](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/group-policy/group-policy-management-console)。
 
 
 ### 创建和编辑 GPO
 使用**组策略管理控制台（GPMC）**创建和编辑**组策略对象（GPO）**是一个相对简单的过程。要创建新的 GPO，您只需右键点击希望链接 GPO 的 OU，选择“在此域中创建 GPO 并链接到此处”。然后，您可以为 GPO 命名并配置其设置。
-例如，假设您想创建一个 GPO 来强制执行一组计算机的特定安全策略。您可以在 GPMC 中导航到相应的 OU，右键点击并选择“在此域中创建 GPO 并链接到此处”。然后，您可以为 GPO 命名，如“安全策略 GPO”，并在 GPO 中配置所需的安全设置，例如密码复杂性要求或防火墙规则。
+例如，把防火墙 GPO 链接到包含计算机账户的测试 OU。在**计算机配置**下设置防火墙选项，先在试点计算机上确认结果，再扩大 GPO 的链接范围。
 
 要编辑 GPO，只需在 GPMC 中选择该 GPO，然后点击“编辑”按钮。这将打开**组策略编辑器**，允许您配置 GPO 中的设置。在组策略编辑器中，您可以浏览不同的策略类别，并根据需求修改其设置。
 例如，假设您有一个定义了一组用户桌面设置的现有 GPO。您可以在 GPMC 中选择该 GPO，点击“编辑”按钮，然后导航到组策略编辑器中的“用户配置”部分。从那里，您可以修改与桌面环境相关的各种设置，如壁纸、屏幕保护程序或文件夹重定向。
 
 在创建和编辑 GPO 时，遵循**最佳实践**非常重要，以确保您的 GPO 有效且高效。这包括在非生产环境中**测试 GPO**，然后再部署到您的网络，以及**记录您的 GPO 配置**以备将来参考。遵循这些做法有助于最大限度地减少意外后果的风险，并确保您的 GPO 符合网络的需求。
 
-有关创建和编辑 GPO 的更详细信息，您可以参考[微软官方文档](https://docs.microsoft.com/en-us/windows/client-management/create-and-edit-a-gpo)。
+有关创建和编辑 GPO 的更详细信息，您可以参考[微软官方文档](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/group-policy/group-policy-management-console)。
 
 ### 常见的 GPO 设置和配置
 
 关于**组策略对象（GPO）**，有许多设置和配置可用于管理和控制您的网络。以下是一些最常见的设置和配置：
 
-- **安全策略**：GPO 允许您在整个网络中强制执行**安全策略**。这包括密码策略、用户权限分配和安全选项等设置。通过定义并应用这些策略，您可以增强组织的整体安全态势。
+- **安全策略**。使用 GPO 配置 Windows 防火墙、用户权限分配和安全选项。
 
 - **软件安装和配置**：GPO 提供了一个强大的机制，用于**部署应用程序**和**配置应用程序设置**到网络计算机。您可以使用 GPO 自动安装软件包、自定义应用程序设置，并确保网络中的软件配置一致。例如，您可以部署 Microsoft Office 等生产力工具，或组织特定的业务应用程序。
 
@@ -139,27 +134,25 @@ GPMC 是管理 GPO 的必备工具，随**Windows Server 2008**及更高版本�
 
 - **登录脚本**：GPO 允许在用户登录计算机时执行**登录脚本**。这些脚本可以执行各种操作，如映射网络驱动器、连接资源、执行命令或配置用户特定设置。登录脚本自动化重复任务，并允许您在登录时个性化用户环境。
 
-- **Internet Explorer 设置**：GPO 提供对网络计算机上**Internet Explorer 设置**的细粒度控制。您可以配置代理设置、主页、安全区域等。这确保了标准化的网页浏览体验，并使组织能够强制执行安全措施。
+- **Microsoft Edge 设置**。使用 Edge 管理模板设置主页、代理等选项。请参阅[使用组策略配置 Edge 的 Microsoft 指南](https://learn.microsoft.com/en-us/deployedge/configure-microsoft-edge)。
 
 - **Windows 更新设置**：GPO 允许您配置网络计算机上的**Windows 更新设置**。您可以指定自动更新策略、安排更新安装时间，并控制更新行为。这确保网络中的计算机保持最新的安全补丁和功能更新。
 
-您通过 GPO 实施的具体设置和配置将取决于组织的独特需求和要求。要探索丰富的 GPO 设置范围，您可以参考[微软官方组策略设置文档](https://learn.microsoft.com/en-us/previous-versions/windows/desktop/Policy/group-policy-hierarchy)。
+Microsoft 的文档说明了[组策略的作用域和筛选](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/group-policy/group-policy-scope)如何决定哪些对象会收到这些设置。
 
 通过利用 GPO 的强大功能并根据组织目标定制这些设置，您可以建立一个管理良好且受控的网络环境，满足您的特定需求。
 
 ### GPO 问题排查
 
-虽然**组策略对象（GPO）**是管理网络配置的强大工具，但有时可能会遇到需要排查的问题。以下是一些常见的 GPO 问题：
+先从受影响的计算机和用户入手。结果会显示 Windows 已向该会话和设备应用的策略。
 
-- **GPO 未被应用**：有时 GPO 可能无法应用到目标计算机或用户。这可能由多种原因引起，如 GPO 配置错误、与其他 GPO 冲突或应用顺序问题。为诊断此问题，您可以使用**组策略结果（GPResult）工具**。GPResult 允许您查看特定计算机或用户上应用的 GPO 设置，帮助识别任何差异或错误。
+- **找不到 GPO**。在受影响用户的会话中运行 `gpresult /scope user /r`。对于计算机策略，在受影响设备上以管理员权限打开命令提示符，运行 `gpresult /scope computer /r`。如果 GPO 未列出，请检查账户所在 OU、链接状态、GPO 中对应的配置部分以及安全筛选或 WMI 筛选。
+- **生效的设置与预期不符**。通过 HTML 格式的 GPResult 报告检查实际生效的设置和优先采用的 GPO。在 GPMC 中，**组策略结果**显示实际结果，**组策略建模**用于模拟拟议的更改。
+- **不同域控制器的结果不一致**。检查 GPO 容器的 Active Directory 复制以及 GPO 文件的 SYSVOL 复制。
 
-- **应用了错误的设置**：在某些情况下，GPO 可能会向计算机或用户应用错误的设置，导致不期望的行为。这可能是由于 GPO 本身配置错误或与其他 GPO 冲突。为排查此问题，您可以使用**组策略建模工具**。组策略建模工具允许您模拟特定计算机或用户上 GPO 的应用，提供将被应用的设置的洞察，帮助识别任何差异或冲突。
+参阅 [GPResult 故障排除指南](/articles/gpresult-troubleshoot-group-policy/)，生成 HTML 报告并判断策略为何未出现或被拒绝。
 
-- **GPO 复制问题**：在多域控制器环境中，GPO 需要正确复制以确保网络中一致的应用。如果 GPO 复制失败或出现错误，可能导致策略执行不一致。为排查 GPO 复制问题，您可以参考目录服务提供的**复制监控工具**，如**Active Directory 复制状态工具（ADREPLSTATUS）**。这些工具使您能够监控域控制器之间 GPO 的复制状态，识别任何复制失败或延迟。
-
-在排查 GPO 问题时，深入了解 GPO 配置以及可用的诊断和解决工具非常重要。同时，保持对最新**微软 GPO 排查文档**的关注，可以为常见的 GPO 相关问题提供宝贵的见解和解决方案。
-
-通过有效排查GPO问题，您可以确保网络中策略和设置的顺利运行及一致应用。
+按照 [Microsoft 的组策略故障排除指南](https://learn.microsoft.com/en-us/troubleshoot/windows-server/group-policy/applying-group-policy-troubleshooting-guidance)收集 GPResult 报告并检查组策略事件日志。[`gpresult` 命令参考](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/gpresult)列出了报告选项。
 
 ### GPO管理最佳实践
 
@@ -171,7 +164,7 @@ GPMC 是管理 GPO 的必备工具，随**Windows Server 2008**及更高版本�
 
 - **使用描述性名称**：为您的GPO分配**描述性且有意义的名称**。清晰直观的名称使您更容易识别每个GPO的用途或功能，尤其是在管理大量GPO时。
 
-- **实施安全筛选**：为了确保GPO仅应用于适当的用户和计算机，请使用**安全筛选**。这涉及基于**安全组成员资格**或其他条件应用GPO。通过使用安全筛选，您可以确保GPO定位到预期的接收者，从而增强安全性和效率。
+- **用筛选缩小作用域**。GPO 链接定义初始作用域。安全筛选根据权限缩小符合条件的用户或计算机范围。WMI 筛选在目标计算机上评估条件是否满足。
 
 - **避免GPO过度复杂化**：虽然GPO提供了极大的灵活性，但重要的是**避免使其过于复杂**。在单个GPO中包含过多设置或配置会使管理和故障排除变得困难。相反，考虑为不同目的或配置创建独立的GPO，使每个GPO专注于特定设置集。
 
@@ -187,7 +180,7 @@ GPMC 是管理 GPO 的必备工具，随**Windows Server 2008**及更高版本�
 
 GPO提供了对关键方面的集中控制，如**安全策略**、**软件安装**和**桌面设置**。这种控制有助于强制执行标准化配置、增强安全性并简化网络管理任务。
 
-理解GPO层级结构对于确保设置正确应用至关重要。GPO在**Active Directory域**内按层级结构组织，从域GPO开始，延伸到组织单位（OU）GPO。该结构支持继承，子OU继承父OU的设置，但在必要时也可以覆盖它们。
+根据目标账户所在的位置选择链接位置。采用默认处理方式时，将设备设置链接到计算机账户所在的 OU，将用户设置链接到用户账户所在的 OU。先在试点计算机上检查两类结果，再扩大 GPO 应用范围。
 
 **组策略管理控制台（GPMC）**是一个强大的工具，便于GPO的管理和维护。它提供了一个全面的界面，用于创建、编辑和将GPO链接到网络中的适当容器。此外，GPMC还允许您执行备份与恢复、报告以及管理权限委派等高级任务。
 
@@ -201,7 +194,7 @@ GPO提供了对关键方面的集中控制，如**安全策略**、**软件安�
 
 ## 参考资料
 
-- [组策略概述 - 微软文档](https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2012-r2-and-2012/hh831791(v=ws.11))
-- [组策略管理控制台（GPMC） - 微软下载中心](https://www.microsoft.com/en-us/download/details.aspx?id=21895)
+- [组策略概述 - 微软文档](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/group-policy/group-policy-overview)
+- [Microsoft Learn 上的组策略管理控制台（GPMC）文档](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/group-policy/group-policy-management-console)
 - [组策略故障排除 - 微软文档](https://learn.microsoft.com/en-us/troubleshoot/windows-server/group-policy/applying-group-policy-troubleshooting-guidance)
-- [组策略最佳实践 - 微软文档](https://docs.microsoft.com/en-us/windows-server/identity/ad-ds/plan/security-best-practices/best-practices-for-securing-active-directory)
+- [Microsoft Learn 上的组策略作用域和筛选文档](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/group-policy/group-policy-scope)
