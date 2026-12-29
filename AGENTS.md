@@ -58,6 +58,12 @@ For Lighthouse and cross-category web standards audits, use
 [Cline rule 22](.clinerules/22-seo-metadata-and-structured-markup.md) for
 Google Rich Results findings and UTC article metadata.
 
+When available in Codex or OpenCode, use `claude-seo`, `seo-audit`, `seo-page`,
+or the matching `seo-*` specialist for supplemental SEO checks. Start with
+the repository skills and rules above for site-specific decisions. Use
+`deep-research` for multi-source investigations and cited synthesis. Follow
+the active workspace's research tool rules and verify primary sources.
+
 For independent reviewer assignments, use
 [sos-website-review](.agents/skills/sos-website-review/SKILL.md) and
 [Cline rule 32](.clinerules/32-website-review.md). The
