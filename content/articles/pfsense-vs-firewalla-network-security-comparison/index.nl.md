@@ -1,7 +1,7 @@
 ---
 title: "pfSense vs Firewalla vs OPNsense"
 date: 2023-11-14
-lastmod: 2026-11-29
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: Uitgebreide vergelijking 2026 van pfSense, Firewalla en OPNsense firewall-oplossingen voor thuis- en bedrijfsnetwerkbeveiliging. Vind de beste optie voor uw behoeften.
@@ -131,10 +131,11 @@ ______
 
 Firewalla biedt meerdere hardwaremodellen die aansluiten bij verschillende behoeften:
 
-- **Firewalla Gold**: High-performance model met 2,5 Gbps poorten, geschikt voor gigabit+ internet
-- **Firewalla Gold Plus**: Verbeterde versie met 10 Gbps SFP+ poorten voor multi-gig verbindingen
+- **Firewalla Gold**. Vier 1-GbE-poorten op het oorspronkelijke model en volgens de fabrikant meer dan 3 Gbit/s softwarematige pakketverwerking.
+- **[Firewalla Gold Plus](https://firewalla.com/products/firewalla-gold-plus)**. Vier 2,5-GbE-poorten. Firewalla heeft de verkoop van het oorspronkelijke model stopgezet.
 - **Firewalla Purple**: Middenklasse optie voor kleinere netwerken
 - **Firewalla Red**: Instapmodel voor basis thuisnetwerken
+- **[Firewalla Gold Pro](https://firewalla.com/products/firewalla-gold-pro)**. De Gold Pro biedt 10 GbE.
 
 ### Belangrijkste functies van Firewalla
 
@@ -175,16 +176,16 @@ De hoeksteen van de gebruikerservaring van Firewalla is de mobiele app (iOS/Andr
 
 1. **Beperkte geavanceerde aanpassing**: Kan geen complexe firewallregels maken zoals pfSense/OPNsense
 2. **Gesloten ecosysteem**: Kan niet op aangepaste hardware draaien. Firewalla-apparaten moeten worden aangeschaft
-3. **Hogere initiële kosten**: Hardware varieert van $189 tot $699
+3. **Hogere initiële kosten**: De hardwareprijs verschilt per model.
 4. **Minder transparantie**: Gesloten bronsoftware (hoewel beveiligingsaudits uitgevoerd)
 5. **Afhankelijkheid van mobiele app**: Primaire interface is mobiel. De webinterface is beperkt
 6. **Niet ideaal voor grote ondernemingen**: Het beste geschikt voor huizen en kleine bedrijven
 
-**Prijzen (2026):**
-- Firewalla Red: $189
-- Firewalla Purple: $329
-- Firewalla Gold: $499
-- Firewalla Gold Plus: $699
+**Prijzen en beschikbaarheid van oudere Firewalla-modellen**
+- Firewalla Red: Niet meer te bestellen.
+- Firewalla Purple: Historische prijs niet beschikbaar.
+- Firewalla Gold: Historische prijs niet beschikbaar.
+- Firewalla Gold Plus: $699 (Getoonde prijs bij einde verkoop)
 
 **Meer informatie**: [Gids voor thuisnetwerkbeveiliging met Firewalla](https://simeononsecurity.com/articles/firewalla-home-network-security-guide)
 
@@ -248,24 +249,47 @@ ______
 
 ## Prestatievergelijking: Doorvoer en Schaalbaarheid
 
-### Firewall Doorvoer (2026 Benchmarks)
+### Gepubliceerde firewalldoorvoer {#firewall-doorvoer-2026-benchmarks}
 
-Gebaseerd op gelijkwaardige hardware (4-core Intel i5, 8GB RAM):
+De gepubliceerde resultaten gebruiken verschillende apparaten en belastingen. De gepaarde OPNsense-meting toont het effect van inspectie in die opstelling. Meet je eigen regels voordat je de producten vergelijkt.
 
 | Oplossing | Stateful Firewall | VPN (OpenVPN) | VPN (WireGuard) | IDS/IPS Ingeschakeld |
 |----------|------------------|---------------|-----------------|-----------------|
-| **pfSense** | 10+ Gbps | 400-600 Mbps | 2-3 Gbps | 2-3 Gbps |
-| **OPNsense** | 10+ Gbps | 350-550 Mbps | 2-3 Gbps | 2-4 Gbps |
-| **Firewalla Gold** | 2.5 Gbps | 150-200 Mbps | 500-700 Mbps | 2 Gbps |
-| **Firewalla Gold Plus** | 10 Gbps | 300-400 Mbps | 1-1.5 Gbps | 3-4 Gbps |
+| **pfSense** | 8,61 Gbit/s (Netgate 4200, iperf3) | Geen vergelijkbare meting | Geen vergelijkbare meting | Geen vergelijkbare meting |
+| **OPNsense** | 2,30 Gbit/s (Protectli VP2420, TCP-routering) | Geen vergelijkbare meting | Geen vergelijkbare meting | 628 / 382 Mbit/s (Suricata) |
+| **Firewalla Gold** | &gt;3 Gbit/s (softwarematige pakketverwerking) | Geen vergelijkbare meting | Geen vergelijkbare meting | Geen vergelijkbare meting |
+| **Firewalla Gold Plus** | 5 Gbit/s (softwarematige pakketverwerking) | 120 Mbit/s | 500 Mbit/s | Geen vergelijkbare meting |
 
 *Opmerking: prestaties variëren afhankelijk van configuratie, regelcomplexiteit en ingeschakelde functies*
+
+Netgate geeft voor de 4200 met pfSense Plus 8,61 Gbit/s op met iperf3 en 10.000 ACL's en 3,21 Gbit/s met de IMIX-pakketmix. Het betreft totaalverkeer in beide richtingen over de poorten. Firewalla meldt voor de oorspronkelijke Gold Plus met vier 2,5-GbE-poorten 5 Gbit/s voor softwarematige pakketverwerking, 120 Mbit/s met OpenVPN en 500 Mbit/s met WireGuard. Het gegevensblad bevat geen gepaarde meting met en zonder inspectie. Voor deze apparaten ontbreekt een vergelijkbaar inspectieresultaat. [Netgate 4200](https://www.netgate.com/pfsense-plus-software/how-to-buy) · [Meetmethode Netgate](https://www.netgate.com/hubfs/website-assets/netgate-hardware-comparison-doc.pdf) · [Firewalla Gold Plus](https://firewalla.com/products/firewalla-gold-plus) · [Specificaties van de oorspronkelijke Firewalla Gold en Red](https://firewalla.com/products/firewalla-red).
+
+### Meetresultaten met Suricata
+
+In maart 2023 testte Dustin Casto een Protectli VP2420 (Intel Celeron J6412, 32 GB RAM, bekabelde 2,5 GbE). Hij voerde één TCP-stroom met iperf3 over twee gerouteerde OPNsense-interfaces. De ontvanger haalde 2.300 Mbit/s zonder IDS/IPS (60 s), 628 Mbit/s met Suricata op één interface (120 s, circa 73% lager) en 382 Mbit/s op beide interfaces (120 s, circa 83% lager). Alle beschikbare Suricata-regelsets waren actief. De test vermeldt niet de exacte builds en regelversies per meting. Suricata draaide op LAN bij de eerste inspectietest en op LAN en OPT1 bij de tweede. [Test en ruwe uitvoer van Home Network Guy](https://homenetworkguy.com/review/protectli-vp2420/).
+
+### Meet het doorvoerverlies door IDS thuis
+
+1. Sluit een LAN-client en een geïsoleerde WAN-server bekabeld aan op twee gerouteerde interfaces, zonder internetverbinding. Gebruik aparte LAN- en WAN-subnetten. Geef de WAN-interface van de firewall en de testserver vaste adressen in hetzelfde subnet. Controleer zonder firewall of de eindpunten en link je doel halen.
+2. Houd eindpunten, MTU, NAT, regels en offloading gelijk. Start `iperf3 -s` op de server en `iperf3 -c SERVER -O 5 -t 60 -J` op de client, met het serveradres in plaats van SERVER. Herhaal met `-R` voor de omgekeerde richting.
+3. Doe drie proeven per richting en stand: zonder inspectie, met IDS in waarschuwingsmodus en indien nodig afzonderlijk met inline-IPS. Controleer of de inspectie-engine en regels actief zijn.
+4. Noteer model, builds, regels, interfaces, onderhandelde linksnelheden en JSON. Gebruik de mediaan bij de ontvanger per richting en stand. Deel het verschil tussen de medianen zonder en met IDS door de mediaan zonder IDS en vermenigvuldig met 100. Ontbreekt een gelijkwaardige schakelaar, noteer de actieve functies en laat het verlies open.
+
+### Herstel je thuisnetwerk na een mislukte update
+
+1. Bewaar vóór de update een beveiligde back-up, WAN-gegevens, VLAN-indeling en poortlabels. Zet een reserverouter klaar.
+2. Oefen met het reserveapparaat of in een geïsoleerd netwerk en meet de tijd totdat een client na uitval een adres via DHCP krijgt, DNS oplost en een bovenliggend testdoel bereikt. Gebruik in een geïsoleerd netwerk lokale DNS- en HTTPS-testdiensten.
+3. Gebruik bij een mislukte update eerst de reserverouter. Laat gevoelige apparaten losgekoppeld als die hun segmentatie mist.
+4. Zet voor pfSense en OPNsense de back-up van vóór de update terug op een compatibele installatie en koppel zo nodig de interfaces opnieuw. Behoud voor de oorspronkelijke Gold Plus de app-koppeling, gebruik het installatieprogramma voor het model en kies herstellen of vervangen. Stel de OpenVPN-server apart in.
+5. Controleer WAN, DNS, isolatie van gasten en IoT, VPN en IDS vóór ingebruikname. Noteer de tijd tot basisverbinding en volledig beleidsherstel apart.
+
+[pfSense herstellen](https://docs.netgate.com/pfsense/en/latest/backup/restore.html) · [OPNsense herstellen](https://docs.opnsense.org/manual/backups.html) · [Firewalla herinstalleren](https://help.firewalla.com/hc/en-us/articles/360048626153-Firewalla-Gold-Gold-Plus-and-Gold-Plus-SFP-How-to-Flash-Installer-Image) · [Firewalla herstellen](https://help.firewalla.com/hc/en-us/articles/360015356093-How-do-I-migrate-data-from-one-Firewalla-Box-to-another).
 
 ### Schaalbaarheid
 
 - **pfSense**: Schaalt met geschikte hardware van thuisnetwerken tot zakelijke implementaties met meerdere gigabits
 - **OPNsense**: Vergelijkbaar schaalbaar als pfSense. Verwerkt zakelijke belastingen
-- **Firewalla**: Het geschiktst voor thuisgebruik tot kleine en middelgrote bedrijven (tot 10 Gbps met Gold Plus)
+- **Firewalla**: Het geschiktst voor thuisgebruik tot kleine en middelgrote bedrijven
 
 ______
 
@@ -292,7 +316,7 @@ Voor wie graag experimenteert en leert, bieden pfSense en OPNsense veel educatie
 **Beste keuze: afhankelijk van technische middelen**
 
 - **Met IT-personeel**: pfSense of OPNsense (geen licentiekosten, maximale functionaliteit)
-- **Zonder IT-personeel**: Firewalla Gold of Gold Plus (eenvoud vergelijkbaar met een beheerde dienst)
+- **Zonder IT-personeel**: Firewalla Gold SE of Gold Plus SFP (eenvoud vergelijkbaar met een beheerde dienst)
 
 ### Het beste voor middelgrote tot grote ondernemingen
 
@@ -310,9 +334,9 @@ Firewalla blinkt uit in het automatisch categoriseren en beveiligen van IoT-appa
 
 ### Het beste voor VPN-doorvoersnelheid
 
-**Winnaar: pfSense of OPNsense met WireGuard**
+WireGuard op pfSense of OPNsense is een optie om te testen.
 
-Voor maximale VPN-prestaties (2-3+ Gbps) presteert pfSense of OPNsense op krachtige hardware aanzienlijk beter dan Firewalla.
+Meet hetzelfde VPN-protocol, dezelfde versleuteling en dezelfde verkeersrichting op de beoogde hardware. De cijfers wijzen geen winnaar aan.
 
 ### Het beste voor prijsbewuste gebruikers
 
@@ -331,7 +355,7 @@ ______
 | **Installatiegemak** | ⭐⭐⭐ | ⭐⭐⭐ | ⭐⭐⭐⭐⭐ |
 | **Gebruikersinterface** | ⭐⭐⭐ | ⭐⭐⭐⭐⭐ | ⭐⭐⭐⭐⭐ |
 | **Geavanceerde functies** | ⭐⭐⭐⭐⭐ | ⭐⭐⭐⭐⭐ | ⭐⭐⭐ |
-| **VPN-prestaties** | ⭐⭐⭐⭐⭐ | ⭐⭐⭐⭐⭐ | ⭐⭐⭐ |
+| **VPN-prestaties** | Hardware en configuratie | Hardware en configuratie | Model en configuratie |
 | **IDS/IPS** | ⭐⭐⭐⭐ | ⭐⭐⭐⭐⭐ | ⭐⭐⭐⭐ |
 | **Communityondersteuning** | ⭐⭐⭐⭐⭐ | ⭐⭐⭐⭐ | ⭐⭐⭐⭐ |
 | **Doorlopende kosten** | Gratis | Gratis | Gratis na aankoop |
@@ -345,7 +369,9 @@ ______
 
 De functietabel is een nuttig startpunt, maar bewijst niet dat de bescherming of prestaties gelijkwaardig zijn. De uitkomst hangt af van het firewallproduct, het apparaatmodel, de softwareversie, ingeschakelde pakketten, WAN-snelheid, VPN-cijfer, pakketgrootte en testmethode.
 
-Voor capaciteitsplanning hebt u een reproduceerbaar testverslag nodig bij de bovenstaande doorvoercijfers. Noteer de exacte hardware, softwareversie, WAN- en LAN-interfaces, pakketgrootte, VPN-protocol, IDS-regels, verkeersrichting en testduur. Beschouw de cijfers als indicatief zolang die details ontbreken.
+Voor capaciteitsplanning hebt u een reproduceerbaar testverslag nodig bij de bovenstaande doorvoercijfers. Noteer de exacte hardware, softwareversie, WAN- en LAN-interfaces, pakketgrootte, VPN-protocol, IDS-regels, verkeersrichting en testduur.
+
+Stel een doel en test beide richtingen met je inspectieregels en normale thuisnetwerkdiensten actief.
 
 De actuele documentatie van Firewalla vermeldt de Gold SE-, Gold Plus-, Gold Pro- en Purple SE-families. Voor de volledige functieset beveelt Firewalla Router Mode aan. Controleer vóór aankoop of Firewalla Red en de oorspronkelijke Purple nog verkrijgbaar zijn, want die modellen komen in oudere verwijzingen voor. De [routercompatibiliteitsgids van Firewalla](https://help.firewalla.com/hc/en-us/articles/360009401874-Router-Compatibility) beschrijft ook de beperkingen van Bridge Mode.
 
@@ -423,10 +449,10 @@ De keuze tussen [**pfSense**](https://www.pfsense.org/), [**Firewalla**](https:/
 
 **Aanbevelingen van SimeonOnSecurity voor 2026:**
 
-- **Thuisgebruikers (niet-technisch)**: Firewalla Gold of Gold Plus
+- **Thuisgebruikers (niet-technisch)**: Firewalla Gold SE of Gold Plus SFP
 - **Thuislabs / liefhebbers**: OPNsense (moderne interface) of pfSense (maximale volwassenheid)
 - **Kleine bedrijven met IT**: OPNsense of pfSense
-- **Kleine bedrijven zonder IT**: Firewalla Gold Plus
+- **Kleine bedrijven zonder IT**: Firewalla Gold Plus SFP
 - **Ondernemingen**: pfSense of OPNsense op zakelijke hardware
 
 Onthoud: de beste firewall is degene die u correct configureert en onderhoudt. De eenvoud van Firewalla kan niet-technische gebruikers beter beschermen dan een verkeerd geconfigureerde pfSense-installatie.
