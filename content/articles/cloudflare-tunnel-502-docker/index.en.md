@@ -30,7 +30,7 @@ Look for the dial target and the first specific error on the failed request. An 
 
 ## Probe from the Docker Network
 
-For two services on the same Compose network, use the app's **service name and container port**. If the app listens on port `80` and Docker publishes host port `8080`, a peer container on the shared network uses `app:80`. Inside `cloudflared`, `127.0.0.1` refers to `cloudflared`'s own network namespace in this setup. See [Networking in Compose](https://docs.docker.com/compose/how-tos/networking/).
+For two services on the same Compose network, use the app's **service name and container port**. If the service is named `app` and listens on port `80`, a peer container uses `app:80` even if Docker maps host port `8080` to it. Inside `cloudflared`, `127.0.0.1` refers to `cloudflared`'s own network namespace in this setup. See [Networking in Compose](https://docs.docker.com/compose/how-tos/networking/).
 
 Use this illustrative practice file in a new directory. Neither service publishes a host port, and the exercise requires no tunnel token, hostname, or Cloudflare account. The commands below show expected outcomes for the documented configuration.
 
