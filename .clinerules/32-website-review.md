@@ -73,6 +73,10 @@ lists the dedicated skill for each campaign or article reviewer.
   the reader. Inspect the rendered reading rhythm at desktop and phone widths.
   Identify the sections and viewport widths inspected. Apply [rule 03](03-content-writing-style.md)
   and [rule 11](11-inline-image-strategy.md).
+- Check document overflow and scrollable code or table regions separately.
+  For a reported no-scroll result, compare the affected element's `scrollWidth`
+  and `clientWidth` at each viewport. Record local code scrolling separately
+  when the document fits the viewport.
 - In the practitioner notes, identify the worked example and walk through a
   specific input, decision, action, expected result, and failure response.
   Record the reader artifact or outcome produced. A list of mentioned controls
