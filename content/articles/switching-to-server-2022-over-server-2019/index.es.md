@@ -1,47 +1,52 @@
 ---
-title: "Por qué su empresa debería actualizarse a Windows Server 2022"
+title: "Windows Server 2019 frente a 2022 y cuándo evaluar 2025"
 date: 2023-02-08
-lastmod: 2026-11-11
+lastmod: 2026-12-29
 toc: true
 draft: false
-description: "Compare Windows Server 2022 y Server 2019 en materia de seguridad, administración, automatización, rendimiento y planificación de la actualización."
+description: "Compara Windows Server 2019 y 2022, revisa las fechas de soporte y elige una actualización o migración compatible con tu carga de trabajo."
 tags: ["Windows Server 2022", "Actualización", "Empresas", "Seguridad", "Gestión", "Automatización", "Rendimiento", "Escalabilidad", "Windows Server 2019"]
 cover: "/img/cover/An_image_of_a_server_room_with_rows_of_servers_running.webp"
 coverAlt: "Imagen de una sala de servidores con filas de servidores con Windows Server 2022. Los servidores deben estar ordenados y bien iluminados, lo que sugiere una infraestructura de TI bien mantenida y eficiente."
 coverCaption: ""
 ---
+
 ## Introducción
 
-A medida que la tecnología evoluciona, también lo hace el software que utilizamos para dirigir nuestras empresas. **Microsoft Windows Server** ha sido una opción popular para las empresas durante muchos años y con el lanzamiento de **Windows Server 2022**, es hora de considerar la actualización de Windows Server 2019. Este artículo proporcionará una visión general completa de las razones por las que las empresas deberían actualizar a Windows Server 2022.
+Elige una versión para cada carga de trabajo. Conserva Windows Server 2019 temporalmente si una dependencia documentada impide actualizar. Pasa a 2022 si tu proveedor lo admite y aún no certifica 2025. Evalúa primero 2025 en despliegues nuevos o cargas con compatibilidad confirmada.
 
-__________________________________________________________________________________
+## Elige entre 2019, 2022 y 2025
 
-### Funciones de seguridad mejoradas
+| Decisión | Cuándo conviene | Fin del soporte extendido de Microsoft |
+| --- | --- | --- |
+| Mantener [2019](https://learn.microsoft.com/en-us/lifecycle/products/windows-server-2019) | Una aplicación o un controlador imprescindible impide cambiar. Sigue aplicando parches y fija una fecha de migración. | 9 de enero de 2029 |
+| Pasar a [2022](https://learn.microsoft.com/en-us/lifecycle/products/windows-server-2022) | El proveedor admite 2022 y aún no certifica 2025. | 14 de octubre de 2031 |
+| Evaluar [2025](https://learn.microsoft.com/en-us/lifecycle/products/windows-server-2025) | La carga, el hardware y el proveedor son compatibles o planeas un despliegue nuevo. | 14 de noviembre de 2034 |
 
-Una de las razones clave para actualizar a Windows Server 2022 son sus características de seguridad mejoradas. Windows Server 2022 incluye características de seguridad mejoradas como **máquinas virtuales protegidas**, que proporcionan una mejor protección contra software malintencionado y accesos no autorizados. Además, Windows Server 2022 incluye características de seguridad mejoradas para contenedores, como un mayor control sobre la comunicación de red y un mejor control de acceso.
+[Fechas de mantenimiento de Windows Server publicadas por Microsoft](https://learn.microsoft.com/en-us/windows/release-health/windows-server-release-info#windows-server-major-versions-by-servicing-option)
 
-Otra importante característica de seguridad de Windows Server 2022 es la integración de **Microsoft Defender Advanced Threat Protection (ATP)** en el sistema operativo. Esta integración proporciona una protección mejorada contra amenazas y malware, así como la capacidad de detectar y responder a las amenazas con mayor rapidez.
+## Funciones de seguridad mejoradas
 
-__________________________________________________________________________________
+Windows Server 2022 habilita TLS 1.3 por defecto en la capa de protocolo. Las aplicaciones también deben admitirlo. La protección de núcleo seguro depende del hardware, firmware, controladores y configuración compatibles. Consulta [las novedades de Windows Server 2022](https://learn.microsoft.com/en-us/windows-server/get-started/whats-new-in-windows-server-2022).
 
-### Gestión y automatización mejoradas
+## Gestión y automatización mejoradas
 
-Otra razón para actualizar a Windows Server 2022 son sus capacidades mejoradas de gestión y automatización. Windows Server 2022 incluye una nueva característica llamada **Windows Admin Center**, que proporciona una plataforma de gestión centralizada para los administradores. Esta plataforma facilita a los administradores la gestión y supervisión de sus servidores, así como la realización de tareas comunes como la creación y despliegue de máquinas virtuales.
+Windows Admin Center también administra Server 2019. Para Server 2022, Microsoft agregó controles para revisar y activar las funciones de núcleo seguro disponibles. Prueba en la versión de destino la automatización de actualizaciones, copias y restauración.
 
-Además del Centro de administración de Windows, Windows Server 2022 también incluye funciones de automatización mejoradas, como la posibilidad de automatizar tareas comunes como las actualizaciones de software y las copias de seguridad. Esta automatización mejorada puede ahorrar tiempo y dinero a las empresas, ya que reduce la necesidad de intervención manual y garantiza que las tareas críticas se realicen de forma coherente y eficiente.
+## Rendimiento y escalabilidad mejorados
 
-__________________________________________________________________________________
+Microsoft indica un máximo de 48 TB de memoria y 2048 núcleos lógicos en hardware compatible con Server 2022. Son límites del servidor físico. Mide el rendimiento y la latencia de tu carga antes de dar por hecha una mejora.
 
-### Rendimiento y escalabilidad mejorados
+## Comprueba la ruta según el rol y el despliegue
 
-Otra razón para actualizar a Windows Server 2022 es su rendimiento y escalabilidad mejorados. Windows Server 2022 incluye muchas mejoras de rendimiento, como una mejor gestión de la memoria, tiempos de inicio más rápidos y una reducción de la sobrecarga del sistema. Estas mejoras hacen de Windows Server 2022 una plataforma más eficiente y fiable para empresas de todos los tamaños.
+En un servidor sin clúster, Microsoft admite actualizaciones directas in situ de 2019 a 2022 o 2025 con medios de instalación. Comprueba el rol, la edición, el tipo de instalación y el idioma en la [matriz de actualización](https://learn.microsoft.com/en-us/windows-server/get-started/install-upgrade-migrate).
 
-Además de las mejoras de rendimiento, Windows Server 2022 también incluye características de escalabilidad mejoradas, como la compatibilidad con máquinas virtuales de mayor tamaño y la capacidad de gestionar más máquinas virtuales en un único host. Esta escalabilidad mejorada convierte a Windows Server 2022 en una plataforma ideal para las empresas que necesitan soportar cargas de trabajo crecientes y mayores exigencias en su infraestructura.
+Un clúster de conmutación por error solo avanza una versión en cada actualización gradual del sistema: de 2019 a 2022 y después a 2025. Busca el procedimiento aplicable en la [matriz de roles y características](https://learn.microsoft.com/en-us/windows-server/get-started/upgrade-migrate-roles-features). Usa la actualización gradual solo para cargas aptas, como Hyper-V en clúster o el servidor de archivos de escalabilidad horizontal. Para clústeres de conmutación por error en Azure Local, usa Lifecycle Manager.
 
-__________________________________________________________________________________
+La matriz de roles admite tanto la actualización in situ como la migración para el servidor DNS, el servidor DHCP y el servidor web (IIS). Elige la migración si necesitas mover el rol a otro host.
+
+En Active Directory Domain Services, Microsoft prefiere [agregar un controlador de dominio nuevo y degradar el anterior](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/deploy/upgrade-domain-controllers). Para una VM de Azure, sigue el [procedimiento de actualización de VM de Azure](https://learn.microsoft.com/en-us/azure/virtual-machines/windows-in-place-upgrade) y comprueba el requisito de discos administrados.
 
 ## Conclusión
 
-En conclusión, la actualización a Windows Server 2022 ofrece a las empresas muchas ventajas, como características de seguridad mejoradas, gestión y automatización mejoradas, y rendimiento y escalabilidad mejorados. Estas mejoras hacen de Windows Server 2022 una plataforma más eficaz y segura para empresas de todos los tamaños, y proporcionan tranquilidad a los administradores que desean asegurarse de que sus sistemas están protegidos y funcionan sin problemas.
-
-Si actualmente utiliza Windows Server 2019, ahora es el momento de considerar la actualización a Windows Server 2022. Con sus numerosas mejoras y capacidades mejoradas, Windows Server 2022 es la mejor opción para las empresas que buscan llevar su infraestructura al siguiente nivel.
+Evalúa primero 2025 si tu carga es compatible. Usa 2022 si la compatibilidad lo exige y asigna una fecha límite a cada excepción de 2019. Antes de programar el cambio, verifica la ruta, prueba una restauración y documenta los criterios de reversión.

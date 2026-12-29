@@ -1,47 +1,52 @@
 ---
-title: "De ce afacerea dvs. ar trebui să facă upgrade la Windows Server 2022"
+title: "Windows Server 2019 sau 2022 și când să evaluezi 2025"
 date: 2023-02-08
-lastmod: 2026-11-11
+lastmod: 2026-12-29
 toc: true
 draft: false
-description: "Compară Windows Server 2022 cu Server 2019 în privința securității, gestionării, automatizării, performanței și planificării upgrade-ului."
+description: "Compară Windows Server 2019 și 2022, verifică termenele de asistență și alege o cale de upgrade sau migrare potrivită pentru sarcina ta de lucru."
 tags: ["Windows Server 2022", "Actualizare", "Afaceri", "Securitate", "Gestionare", "Automatizare", "Performanță", "Scalabilitate", "Windows Server 2019"]
 cover: "/img/cover/An_image_of_a_server_room_with_rows_of_servers_running.webp"
 coverAlt: "O imagine a unei săli de servere cu rânduri de servere care rulează Windows Server 2022. Serverele ar trebui să fie aranjate cu grijă și bine iluminate, sugerând o infrastructură IT bine întreținută și eficientă."
 coverCaption: ""
 ---
+
 ## Introducere
 
-Pe măsură ce tehnologia evoluează, evoluează și software-ul pe care îl folosim pentru a ne conduce afacerile. **Microsoft Windows Server** a fost o alegere populară pentru întreprinderi timp de mulți ani și, odată cu lansarea **Windows Server 2022**, este momentul să luați în considerare actualizarea de la Windows Server 2019. Acest articol va oferi o prezentare cuprinzătoare a motivelor pentru care întreprinderile ar trebui să facă upgrade la Windows Server 2022.
+Alege o versiune țintă pentru fiecare sarcină de lucru. Păstrează temporar Windows Server 2019 dacă o dependență documentată blochează upgrade-ul. Treci la 2022 dacă furnizorul îl acceptă și nu a certificat încă 2025. Evaluează mai întâi 2025 pentru implementări noi sau sarcini cu compatibilitate confirmată.
 
-__________________________________________________________________________________
+## Alege între 2019, 2022 și 2025
 
-### Caracteristici de securitate îmbunătățite
+| Decizie | Când este potrivită | Sfârșitul asistenței extinse Microsoft |
+| --- | --- | --- |
+| Păstrează [2019](https://learn.microsoft.com/en-us/lifecycle/products/windows-server-2019) | O aplicație sau un driver necesar blochează migrarea. Continuă să aplici corecțiile și stabilește data migrării. | 9 ianuarie 2029 |
+| Treci la [2022](https://learn.microsoft.com/en-us/lifecycle/products/windows-server-2022) | Furnizorul acceptă 2022 și nu a certificat încă 2025. | 14 octombrie 2031 |
+| Evaluează [2025](https://learn.microsoft.com/en-us/lifecycle/products/windows-server-2025) | Sarcina, echipamentele și furnizorul acceptă versiunea nouă sau planifici o implementare nouă. | 14 noiembrie 2034 |
 
-Unul dintre principalele motive pentru a face upgrade la Windows Server 2022 este reprezentat de caracteristicile sale de securitate îmbunătățite. Windows Server 2022 include caracteristici de securitate îmbunătățite, cum ar fi **mașinile virtuale protejate**, care oferă o protecție mai bună împotriva software-ului malițios și a accesului neautorizat. În plus, Windows Server 2022 include caracteristici de securitate îmbunătățite pentru containere, cum ar fi un control sporit asupra comunicării în rețea și un control mai bun al accesului.
+[Datele de întreținere pentru Windows Server publicate de Microsoft](https://learn.microsoft.com/en-us/windows/release-health/windows-server-release-info#windows-server-major-versions-by-servicing-option)
 
-O altă caracteristică de securitate importantă a Windows Server 2022 este integrarea **Microsoft Defender Advanced Threat Protection (ATP)** în sistemul de operare. Această integrare oferă o protecție îmbunătățită împotriva amenințărilor și a programelor malware, precum și capacitatea de a detecta și de a răspunde mai rapid la amenințări.
+## Caracteristici de securitate îmbunătățite
 
-__________________________________________________________________________________
+Windows Server 2022 activează TLS 1.3 în mod implicit la nivel de protocol. Aplicațiile trebuie să îl accepte. Protecțiile Secured-core depind de componentele hardware, firmware, drivere și configurația potrivite. Consultă [noutățile din Windows Server 2022](https://learn.microsoft.com/en-us/windows-server/get-started/whats-new-in-windows-server-2022).
 
-### Gestionare și automatizare îmbunătățite
+## Gestionare și automatizare îmbunătățite
 
-Un alt motiv pentru a face upgrade la Windows Server 2022 este reprezentat de capacitățile îmbunătățite de gestionare și automatizare. Windows Server 2022 include o nouă caracteristică numită **Windows Admin Center**, care oferă o platformă de gestionare centralizată pentru administratori. Această platformă facilitează administrarea și monitorizarea serverelor de către administratori, precum și efectuarea unor sarcini comune, cum ar fi crearea și implementarea de mașini virtuale.
+Windows Admin Center gestionează și Server 2019. Pentru Server 2022, Microsoft a adăugat comenzi de verificare și activare a funcțiilor Secured-core disponibile. Testează actualizările, copiile de siguranță și restaurările automate pe versiunea țintă.
 
-În plus față de Windows Admin Center, Windows Server 2022 include, de asemenea, capacități îmbunătățite de automatizare, cum ar fi posibilitatea de a automatiza sarcini comune, cum ar fi actualizările de software și backup-urile. Această automatizare îmbunătățită poate economisi timp și bani pentru întreprinderi, deoarece reduce nevoia de intervenție manuală și se asigură că sarcinile critice sunt efectuate în mod constant și eficient.
+## Performanță și scalabilitate îmbunătățite
 
-__________________________________________________________________________________
+Microsoft indică pentru Server 2022 până la 48 TB de memorie și 2.048 de nuclee logice pe hardware compatibil. Acestea sunt limite ale gazdei. Măsoară debitul și latența sarcinii înainte de a estima un câștig de performanță.
 
-### Performanță și scalabilitate îmbunătățite
+## Verifică calea de upgrade după rol și implementare
 
-Un alt motiv pentru a trece la Windows Server 2022 este performanța și scalabilitatea îmbunătățite. Windows Server 2022 include multe îmbunătățiri ale performanței, cum ar fi gestionarea îmbunătățită a memoriei, timpi de pornire mai rapizi și reducerea cheltuielilor generale ale sistemului. Aceste îmbunătățiri fac din Windows Server 2022 o platformă mai eficientă și mai fiabilă pentru întreprinderi de toate dimensiunile.
+Pentru un server fără cluster, Microsoft indică upgrade direct pe loc de la 2019 la 2022 sau 2025 prin suportul de instalare. Verifică rolul, ediția, tipul instalării și limba în [matricea de upgrade](https://learn.microsoft.com/en-us/windows-server/get-started/install-upgrade-migrate).
 
-Pe lângă îmbunătățirile de performanță, Windows Server 2022 include, de asemenea, caracteristici îmbunătățite de scalabilitate, cum ar fi suportul pentru dimensiuni mai mari ale mașinilor virtuale și capacitatea de a gestiona mai multe mașini virtuale pe o singură gazdă. Această scalabilitate îmbunătățită face din Windows Server 2022 o platformă ideală pentru companiile care trebuie să susțină sarcini de lucru în creștere și solicitări sporite asupra infrastructurii lor.
+Un upgrade progresiv al sistemului de operare într-un cluster de failover avansează cu câte o versiune, de la 2019 la 2022 și apoi la 2025. Consultă [matricea de roluri și caracteristici](https://learn.microsoft.com/en-us/windows-server/get-started/upgrade-migrate-roles-features) pentru metoda potrivită. Aplică upgrade-ul progresiv doar sarcinilor eligibile, cum ar fi Hyper-V în cluster sau Scale-Out File Server. Pentru clusterele de failover din Azure Local, folosește Lifecycle Manager.
 
-__________________________________________________________________________________
+Matricea de roluri prevede atât upgrade pe loc, cât și migrare pentru serverele DNS, DHCP și web (IIS). Alege migrarea dacă rolul trebuie mutat pe altă gazdă.
+
+Pentru Active Directory Domain Services, Microsoft preferă [adăugarea unui controler de domeniu nou și retrogradarea celui vechi](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/deploy/upgrade-domain-controllers). Pentru o mașină virtuală Azure, urmează [procedura de upgrade pentru Azure](https://learn.microsoft.com/en-us/azure/virtual-machines/windows-in-place-upgrade) și verifică cerința de discuri gestionate.
 
 ## Concluzie
 
-În concluzie, actualizarea la Windows Server 2022 oferă întreprinderilor multe beneficii, inclusiv caracteristici de securitate îmbunătățite, management și automatizare îmbunătățite, precum și performanță și scalabilitate îmbunătățite. Aceste îmbunătățiri fac din Windows Server 2022 o platformă mai eficientă și mai sigură pentru întreprinderile de toate dimensiunile și oferă liniște pentru administratorii care doresc să se asigure că sistemele lor sunt protejate și funcționează fără probleme.
-
-Dacă utilizați în prezent Windows Server 2019, acum este momentul să luați în considerare actualizarea la Windows Server 2022. Cu numeroasele sale îmbunătățiri și capacități îmbunătățite, Windows Server 2022 este cea mai bună alegere pentru companiile care doresc să își ducă infrastructura la nivelul următor.
+Evaluează mai întâi 2025 pentru sarcinile compatibile. Folosește 2022 dacă este necesar pentru compatibilitate și stabilește un termen pentru fiecare excepție pentru 2019. Confirmă calea, testează restaurarea și documentează criteriile de revenire înainte să programezi schimbarea.
