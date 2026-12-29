@@ -1,10 +1,10 @@
 ---
 title: "Scegliere un gestore di password: Una guida completa per una maggiore sicurezza"
 date: 2023-06-25
-lastmod: 2026-11-13
+lastmod: 2026-12-29
 toc: true
 draft: false
-description: "Scoprite i fattori essenziali da considerare nella scelta di un gestore di password e scoprite perché Bitwarden e KeePassXC sono le opzioni consigliate"
+description: "Confronta le casseforti di password locali e sincronizzate. Prova il recupero prima di scegliere Bitwarden o KeePassXC."
 tags: ["gestore di password", "scegliere il gestore di password", "Bitwarden", "KeePassXC", "sicurezza online", "sicurezza della password", "gestione delle password", "password forti", "password uniche", "violazioni dei dati", "crittografia", "compatibilità multipiattaforma", "sincronizzazione della password", "copie di sicurezza", "interfaccia utente", "generatore di password", "2FA", "crittografia end-to-end", "architettura a conoscenza zero", "codice aperto", "condivisione sicura delle password", "tipo automatico", "supporto per gli allegati", "plugin", "Raccomandazioni per i gestori di password", "Confronto tra i gestori di password", "Consigli per la sicurezza delle password", "Caratteristiche del gestore di password", "Vantaggi del gestore di password", "download del gestore di password"]
 cover: "/img/cover/A_colorful_illustration_of_a_person_holding_a_key_and_a_shield.webp"
 coverAlt: "Illustrazione colorata di una persona con in mano una chiave e uno scudo, che rappresenta la sicurezza e la protezione delle password."
@@ -14,6 +14,8 @@ coverCaption: ""
 **Come scegliere un gestore di password: Una guida completa**
 
 La sicurezza delle password è un aspetto cruciale della protezione della vostra identità online e delle vostre informazioni sensibili. Con il crescente numero di account online e il rischio di violazione dei dati, è essenziale disporre di password forti e uniche per ogni account. Tuttavia, la gestione di più password complesse può essere impegnativa. È qui che si rivela utile un gestore di password. In questa guida completa, esploreremo i fattori da considerare nella scelta di un gestore di password e raccomanderemo infine due opzioni popolari: **Bitwarden** e **KeePassXC**.
+
+Prima di trasferire le credenziali reali, verifica se riusciresti ad accedere ancora dopo aver perso il telefono.
 
 ## Perché avete bisogno di un gestore di password?
 
@@ -33,7 +35,7 @@ Con i numerosi gestori di password disponibili sul mercato, è importante consid
 
 ### 1. **Sicurezza e crittografia**
 
-Una delle preoccupazioni principali nella scelta di un gestore di password è la sicurezza che offre. Cercate gestori di password che utilizzino algoritmi di crittografia forti come AES-256 per crittografare i vostri dati sia a riposo che in transito. Inoltre, assicuratevi che il gestore di password disponga di un solido meccanismo di autenticazione, come una master password o un'autenticazione biometrica, per impedire l'accesso non autorizzato.
+Verifica la cifratura della cassaforte salvata e la protezione dei dati in transito. AES-256 è un’opzione per cifrare la cassaforte. Controlla come aprirla su un nuovo dispositivo e quali fattori proteggono l’account. L’impronta che apre un’app già configurata non sostituisce le credenziali di recupero.
 
 ### 2. **Compatibilità multipiattaforma**
 
@@ -41,7 +43,7 @@ Considerate l'utilizzo su diversi dispositivi e piattaforme. Un buon gestore di 
 
 ### 3. **Sincronizzazione e copie di sicurezza**
 
-Scegliete un gestore di password che offra funzionalità di sincronizzazione e backup. La sincronizzazione consente di mantenere aggiornate le password su più dispositivi, mentre i backup regolari assicurano che non si perdano i dati in caso di guasto del dispositivo o di cancellazione accidentale.
+La sincronizzazione propaga le modifiche agli altri dispositivi. Il backup fornisce una copia di recupero indipendente. Prova entrambi i percorsi per password, passkey e allegati.
 
 ### 4. **Intuitiva interfaccia utente**
 
@@ -81,17 +83,35 @@ Per saperne di più su Bitwarden e per scaricarlo, visitate il sito web ufficial
 
 [KeePassXC](https://keepassxc.org/) è un altro eccellente gestore di password che dà priorità alla sicurezza e offre funzioni avanzate. Ecco perché consigliamo KeePassXC:
 
-- **Sicurezza**: KeePassXC impiega forti algoritmi di crittografia e offre funzioni come la 2FA e la crittografia del database per garantire la sicurezza delle password.
+- **Sicurezza**: KeePassXC cifra il database. Se usi il file chiave facoltativo, ti serve insieme alla password del database. Memorizzare il codice monouso di un sito in una voce ha un’altra funzione.
 
 - **Compatibilità multipiattaforma**: KeePassXC è compatibile con Windows, macOS e Linux, consentendo un accesso continuo alle vostre password su vari dispositivi.
 
-- **Caratteristiche avanzate**: KeePassXC offre funzioni come la digitazione automatica, il supporto per gli allegati e i plugin, garantendo ulteriori opzioni di flessibilità e personalizzazione.
+- **Caratteristiche avanzate**: KeePassXC supporta digitazione automatica, allegati e integrazione con il browser.
 
 - **Supporto della comunità**: KeePassXC ha una comunità attiva e solidale, che garantisce aggiornamenti e miglioramenti regolari.
 
 Per saperne di più su KeePassXC e per scaricarlo, visitate il sito web ufficiale. [qui](https://keepassxc.org/)
 
 ______
+
+## Prova il recupero prima di scegliere
+
+Usa due dispositivi e una cassaforte di prova con due voci fittizie. Chiamane una `Photo backup demo` e inserisci la nota `Recovery check 1`. Annota il numero di voci e il contenuto della nota. Lascia aperta la sessione sul primo dispositivo e mettilo da parte.
+
+### Cassaforte sincronizzata in Bitwarden
+
+1. Crea un account di prova separato. Apri un nuovo profilo del browser sul secondo dispositivo. Accedi con l’indirizzo dell’account, la password principale e un secondo fattore registrato ancora disponibile, per esempio una chiave di sicurezza di riserva. Assicurati di accedere alla posta senza il telefono che simuli di aver perso.
+2. Controlla entrambe le voci e la nota. Se l’accesso dipende da una richiesta o un codice disponibile solo sul primo dispositivo, prepara un fattore indipendente e ripeti la prova.
+3. Conserva in modo sicuro il [codice di recupero per l’accesso in due passaggi](https://bitwarden.com/help/two-step-recovery-code/) fuori dalla cassaforte. Per usarlo servono l’indirizzo e la password principale. L’operazione disattiva i metodi configurati per l’accesso in due passaggi. Consulta le [esportazioni cifrate](https://bitwarden.com/help/encrypted-export/). Un’esportazione protetta da password ha una password propria. Verifica quali tipi di elementi include.
+
+### File locale di KeePassXC
+
+1. Salva e chiudi un database di prova `.kdbx`. Copialo su un supporto protetto separato dal primo dispositivo.
+2. Sul secondo computer, metti la copia in una cartella di prova e [apri il database esistente](https://keepassxc.org/docs/KeePassXC_UserGuide). Immetti la password e, se serve, fornisci il file chiave corrispondente.
+3. Controlla entrambe le voci e la nota. Se la nota è più vecchia, cambia la frequenza dei backup. Conserva una copia protetta del file chiave necessario per il recupero.
+
+Scegli il percorso che ha funzionato. Registra la data, il metodo e gli elementi mancanti. Escludi credenziali e file chiave dal resoconto.
 
 ## Conclusione
 

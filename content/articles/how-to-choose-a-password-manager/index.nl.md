@@ -1,10 +1,10 @@
 ---
 title: "Een wachtwoordmanager kiezen: Een uitgebreide gids voor betere beveiliging"
 date: 2023-06-25
-lastmod: 2026-11-13
+lastmod: 2026-12-29
 toc: true
 draft: false
-description: "Ontdek de essentiële factoren waarmee rekening moet worden gehouden bij het kiezen van een wachtwoordmanager en ontdek waarom Bitwarden en KeePassXC de aanbevolen opties zijn"
+description: "Vergelijk lokale en gesynchroniseerde wachtwoordkluizen. Test het herstel voordat je Bitwarden of KeePassXC kiest."
 tags: ["wachtwoord manager", "kies wachtwoord manager", "Bitwarden", "KeePassXC", "online beveiliging", "wachtwoordbeveiliging", "wachtwoordbeheer", "sterke wachtwoorden", "unieke wachtwoorden", "datalekken", "encryptie", "platformoverschrijdende compatibiliteit", "wachtwoord synchronisatie", "back-up", "gebruikersinterface", "wachtwoord generator", "2FA", "end-to-endencryptie", "nul-kennis architectuur", "broncodebeschikbaarheid", "veilig wachtwoord delen", "autotype", "ondersteuning voor bijlagen", "uitbreidingen", "aanbevelingen voor wachtwoordbeheer", "wachtwoordmanager vergelijking", "veiligheidstips voor wachtwoorden", "wachtwoord manager functies", "Voordelen van wachtwoordbeheer", "wachtwoord manager download"]
 cover: "/img/cover/A_colorful_illustration_of_a_person_holding_a_key_and_a_shield.webp"
 coverAlt: "Een kleurrijke illustratie van een persoon met een sleutel en een schild, die de veiligheid en bescherming van een wachtwoord voorstellen."
@@ -14,6 +14,8 @@ coverCaption: ""
 **Hoe kies ik een wachtwoordbeheerder? Een uitgebreide gids**
 
 De beveiliging van wachtwoorden is een cruciaal aspect van de bescherming van uw online identiteit en gevoelige informatie. Met het toenemende aantal online accounts en het risico van datalekken is het essentieel om sterke en unieke wachtwoorden te hebben voor elke account. Het beheren van meerdere complexe wachtwoorden kan echter een uitdaging zijn. Dit is waar een wachtwoordbeheerder van pas komt. In deze uitgebreide gids onderzoeken we de factoren waarmee u rekening moet houden bij het kiezen van een wachtwoordbeheerder en bevelen we uiteindelijk twee populaire opties aan: **Bitwarden** en **KeePassXC**.
+
+Controleer vóór de overstap of je na verlies van je telefoon nog toegang hebt.
 
 ## Waarom hebt u een wachtwoordmanager nodig?
 
@@ -33,7 +35,7 @@ Met talloze wachtwoordmanagers op de markt is het belangrijk bepaalde factoren t
 
 ### 1. **Veiligheid en encryptie**
 
-Een van de belangrijkste aandachtspunten bij het kiezen van een wachtwoordbeheerder is de beveiliging die deze biedt. Zoek naar wachtwoordbeheerders die sterke versleutelingsalgoritmen zoals AES-256 gebruiken om uw gegevens zowel in rust als in transit te versleutelen. Zorg er bovendien voor dat de wachtwoordbeheerder een robuust verificatiemechanisme heeft, zoals een hoofdwachtwoord of biometrische verificatie, om ongeoorloofde toegang te voorkomen.
+Controleer de versleuteling van de opgeslagen kluis en de bescherming van gegevens onderweg. AES-256 is een optie voor kluisversleuteling. Ga na hoe je de kluis op een nieuw apparaat opent en welke factoren het account beveiligen. Een vingerafdruk om een ingestelde app te openen vervangt de herstelgegevens niet.
 
 ### 2. **Compatibiliteit tussen platforms**
 
@@ -41,7 +43,7 @@ Houd rekening met uw gebruik op verschillende apparaten en platforms. Een goede 
 
 ### 3. **Synchronisatie en back-up**
 
-Kies een wachtwoordmanager die synchronisatie- en back-upmogelijkheden biedt. Synchronisatie zorgt ervoor dat uw wachtwoorden op meerdere apparaten worden bijgewerkt, terwijl regelmatige back-ups ervoor zorgen dat u uw gegevens niet kwijtraakt in geval van een apparaatstoring of onbedoelde verwijdering.
+Synchronisatie verspreidt wijzigingen naar andere apparaten. Met een back-up heb je een afzonderlijke kopie om te herstellen. Test beide routes voor wachtwoorden, passkeys en bijlagen.
 
 ### 4. **Intuïtieve gebruikersinterface**
 
@@ -81,17 +83,35 @@ Om meer te weten te komen over Bitwarden en het te downloaden, bezoek hun offici
 
 [KeePassXC](https://keepassxc.org/) is een andere uitstekende wachtwoordbeheerder die prioriteit geeft aan beveiliging en geavanceerde functies biedt. Dit is waarom we KeePassXC aanbevelen:
 
-- **Veiligheid**: KeePassXC maakt gebruik van sterke versleutelingsalgoritmen en biedt functies zoals 2FA en databaseversleuteling om de veiligheid van uw wachtwoorden te garanderen.
+- **Veiligheid**: KeePassXC versleutelt de database. Gebruik je het optionele sleutelbestand, dan heb je dit naast het databasewachtwoord nodig. Een eenmalige code voor een website bewaren in een item dient een ander doel.
 
 - **Compatibiliteit tussen platforms**: KeePassXC is compatibel met Windows, macOS en Linux, waardoor naadloze toegang tot uw wachtwoorden op verschillende apparaten mogelijk is.
 
-- **Geavanceerde functies**: KeePassXC biedt functies zoals auto-type, ondersteuning voor bijlagen en plugins, die extra flexibiliteit en aanpassingsmogelijkheden bieden.
+- **Geavanceerde functies**: KeePassXC ondersteunt automatisch typen, bijlagen en browserintegratie.
 
 - **Ondersteuning door de gemeenschap**: KeePassXC heeft een actieve en ondersteunende community, wat zorgt voor regelmatige updates en verbeteringen.
 
 Om meer te weten te komen over KeePassXC en het te downloaden, bezoek hun officiële website [hier](https://keepassxc.org/)
 
 ______
+
+## Test het herstel vóór je kiest
+
+Gebruik twee apparaten en een testkluis met twee fictieve items. Noem er een `Photo backup demo` en voeg de notitie `Recovery check 1` toe. Noteer het aantal items en de notitie. Laat het eerste apparaat ingelogd en leg het weg.
+
+### Gesynchroniseerde kluis in Bitwarden
+
+1. Maak een afzonderlijk testaccount. Open op het tweede apparaat een nieuw browserprofiel. Meld je aan met het e-mailadres, hoofdwachtwoord en een geregistreerde tweede factor die beschikbaar is, zoals een reservesleutel. Houd toegang tot de e-mail zonder de telefoon die je als verloren beschouwt.
+2. Controleer beide items en de notitie. Vereist de aanmelding een melding of code van het eerste apparaat, regel dan een onafhankelijke factor en herhaal de test.
+3. Bewaar de [herstelcode voor aanmelden in twee stappen](https://bitwarden.com/help/two-step-recovery-code/) veilig buiten de kluis. Voor gebruik heb je het e-mailadres en hoofdwachtwoord nodig en worden de ingestelde methoden voor aanmelden in twee stappen uitgeschakeld. Bekijk de [versleutelde exports](https://bitwarden.com/help/encrypted-export/). Een met een wachtwoord beveiligde export heeft een eigen wachtwoord. Controleer welke typen items de export bevat.
+
+### Lokaal kluisbestand in KeePassXC
+
+1. Sla een testdatabase in `.kdbx`-formaat op en sluit deze. Zet een kopie op beveiligde opslag buiten het eerste apparaat.
+2. Zet de kopie op de tweede computer in een testmap en [open de bestaande database](https://keepassxc.org/docs/KeePassXC_UserGuide). Voer het wachtwoord in en kies het bijbehorende sleutelbestand als dat vereist is.
+3. Controleer beide items en de notitie. Is de notitie ouder, pas dan het back-upschema aan. Houd een beveiligde kopie van een vereist sleutelbestand beschikbaar voor herstel.
+
+Kies de route die in de test werkte. Noteer de testdatum, herstelmethode en ontbrekende items. Houd inloggegevens en sleutelbestanden buiten het verslag.
 
 ## Conclusie
 
