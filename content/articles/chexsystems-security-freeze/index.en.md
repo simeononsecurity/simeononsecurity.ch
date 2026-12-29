@@ -27,8 +27,9 @@ This procedure covers adults managing their own file in the United States. Use [
 ## Place and Confirm the Freeze
 
 1. Open ChexSystems' [Place a Security Freeze](https://www.chexsystems.com/security-freeze/place-freeze) page. Sign in or register in its Consumer Portal, then follow the freeze request instructions. For telephone or mail, use the contact details and instructions on the same official page.
-2. Keep the confirmation, request date, and any reference in a secure place. ChexSystems issues a **security freeze PIN** by mail or through the portal. Store the PIN securely for future changes and keep only a reminder of the storage location in your checklist.
-3. Use [Manage Your Security Freeze](https://www.chexsystems.com/security-freeze/lookup-your-security-freeze) to view the status. If the freeze is not confirmed, follow the official support instructions. A saved request records a submission. The returned status confirms the freeze.
+2. Keep the confirmation, request date, and any reference in a secure place.
+3. Store the **security freeze PIN** securely for future changes. ChexSystems sends the PIN by mail or through the portal. Keep only a reminder of the storage location in your checklist.
+4. Use [Manage Your Security Freeze](https://www.chexsystems.com/security-freeze/lookup-your-security-freeze) to view the status. A saved request records your submission. An active status in the portal confirms the freeze. If the status is unclear, follow the official support instructions.
 
 For a lost freeze PIN, use the official [replacement PIN page](https://www.chexsystems.com/security-freeze/request-replacement-pin). Keep identity information and PINs out of email replies, shared checklists, and public screenshots. Enter details only through the official channel you selected.
 

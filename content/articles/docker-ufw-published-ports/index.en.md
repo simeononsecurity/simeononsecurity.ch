@@ -22,7 +22,9 @@ A web container answers from a second device even though your Ubuntu host has **
 
 A Compose mapping of `8080:80` publishes container port `80` on host port `8080`. By default, the mapping has no specific host-address restriction. A mapping of `127.0.0.1:8080:80` asks Docker to publish on IPv4 loopback only. See Docker's [port publishing documentation](https://docs.docker.com/engine/network/port-publishing/).
 
-Docker documents a same-layer-2 exception for versions **earlier than 28.0.0**, where a nearby host might still reach a loopback publication. Check your engine version first. The example uses Docker Engine 28.0 or newer with default bridge routing. Verify your actual paths when IPv6, direct routing, a reverse proxy, or a VPN is in use.
+Docker documents a same-layer-2 exception for versions **earlier than 28.0.0**, where a nearby host might still reach a loopback publication. Check your engine version first.
+
+The example uses Docker Engine 28.0 or newer with default bridge routing. Verify your actual paths when IPv6, direct routing, a reverse proxy, or a VPN is in use.
 
 ## Set Up the Two-Device Check
 
@@ -45,7 +47,7 @@ docker compose -p ufw-binding-demo up -d
 docker compose -p ufw-binding-demo port web 80
 ```
 
-The final command should show the chosen LAN address and host port. Use the LAN address below on the Docker host and on the second device. A known-good initial response confirms the second device has a route to the test host.
+The final command should show the chosen LAN address and host port. Use your actual test-host address as the destination in the curl command below. Run the same request from the Docker host and from the second device. A known-good initial response confirms the second device has a route to the test host.
 
 ```bash
 curl --noproxy '*' -fsS -o /dev/null -w '%{http_code}\n' --max-time 5 http://192.0.2.10:8080/
@@ -82,4 +84,6 @@ These are expected outcomes for the example. A refusal or timeout from the secon
 
 When only another container needs the app, remove the `ports` block. On a shared Compose network, a peer uses `web:80`, as described in [Docker's Compose networking guide](https://docs.docker.com/compose/how-tos/networking/). A host-based proxy instead needs the loopback publication. For a proxy in another container, join only the intended services to the required network and verify the proxy route.
 
-If the host also publishes the service on IPv6, inspect and verify the IPv6 binding independently. Add an explicit `[::1]` loopback binding only for a local IPv6 client. Record the before-and-after address and results, then stop the demo with `docker compose -p ufw-binding-demo down`. See the [Docker hardening guide](/articles/how-to-secure-your-docker-and-kubernetes-environment/) for the rest of the container setup.
+If the host also publishes the service on IPv6, inspect and verify the IPv6 binding independently. Add an explicit `[::1]` loopback binding only for a local IPv6 client.
+
+Record the before-and-after address and results, then stop the demo with `docker compose -p ufw-binding-demo down`. See the [Docker hardening guide](/articles/how-to-secure-your-docker-and-kubernetes-environment/) for the rest of the container setup.
