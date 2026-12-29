@@ -1,7 +1,7 @@
 ---
 title: "Comparació entre Tailscale i Headscale"
 date: 2026-05-24
-lastmod: 2026-11-23
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Compara Tailscale i Headscale segons el model d'allotjament, la identitat, les funcions, el cost, les operacions i l'assistència per triar una VPN de malla basada en WireGuard que s'adapti a les teves necessitats."
@@ -14,9 +14,9 @@ coverCaption: ""
 
 ## Introducció
 
-**Tailscale** i **Headscale** són servidors de coordinació que permeten crear VPN de malla segures basades en [WireGuard](https://www.wireguard.com/). Tailscale és un servei comercial allotjat al núvol amb un pla gratuït generós, mentre que Headscale és una alternativa de codi obert amb allotjament propi que implementa el protocol de control de Tailscale. Entendre les diferències entre aquestes solucions és essencial per triar l'opció que s'ajusti a les necessitats de xarxa de la teva organització.
+**Tailscale** gestiona el servei de coordinació de la teva VPN mallada amb [WireGuard](https://www.wireguard.com/). **Headscale** et permet allotjar un servidor de coordinació compatible i continuar fent servir els clients de Tailscale als teus dispositius. Tria entre un servei gestionat i assumir la responsabilitat directa del servidor, les dades i la recuperació.
 
-La decisió principal és **qui controla el pla de control**. Tria Tailscale si la gestió de la identitat, l'administració i l'assistència són les prioritats. Valora Headscale si l'allotjament propi i el control de les dades de coordinació justifiquen la feina operativa addicional. Les seccions següents comparen les funcions, el rendiment, el cost, la seguretat i el manteniment.
+Totes dues configuracions admeten connexions directes entre iguals. Si els dispositius necessiten un repetidor, el recorregut del trànsit depèn de com estiguin configurats els repetidors i de quins servidors siguin accessibles per a tots dos dispositius.
 
 ______
 
@@ -44,7 +44,7 @@ Una **VPN de malla** estableix connexions directes entre dispositius en comptes 
 
 WireGuard, per si sol, és un protocol. Per crear una VPN de malla, necessites un **servidor de coordinació** (o pla de control) que:
 - Gestioni l'autenticació i l'autorització dels dispositius
-- Distribueixi les claus de xifratge
+- Distribueixi les claus públiques dels dispositius de la xarxa
 - Faciliti el pas a través de NAT i el descobriment d'iguals
 - Gestioni les polítiques de control d'accés
 - Proporcioni resolució DNS dins de la xarxa
@@ -56,75 +56,61 @@ ______
 ## Comparació entre Tailscale i Headscale: visió general
 
 | Aspecte | Tailscale | Headscale |
-|--------|-----------|-----------|
-| **Tipus** | SaaS comercial | Codi obert, allotjament propi |
-| **Llicència** | Propietària (amb pla gratuït) | Llicència BSD de 3 clàusules |
-| **Allotjament** | Al núvol (gestionat per Tailscale) | Propi (el gestiones tu) |
-| **Primera versió** | 2019 | 2020 |
-| **Responsable principal del manteniment** | Tailscale Inc. | Juan Font i la comunitat |
-| **Estrelles a GitHub** | No aplicable (codi tancat) | Més de 38.900 (el 2026) |
-| **Complexitat de la configuració** | Molt baixa (5 minuts) | Moderada (30-60 minuts) |
-| **Cost mensual (100 usuaris)** | De $0 (gratuït) a $18 per usuari (empresarial) | Només el cost d'allotjar el servidor ($5-50 al mes) |
-| **Compatibilitat del protocol** | Protocol de Tailscale | Protocol de Tailscale (compatible) |
+| --- | --- | --- |
+| **Pla de control** | Tailscale allotja i manté el servei | Tu allotges i mantens el servidor |
+| **Llicència** | Servei allotjat amb components de client de codi obert | Servidor amb llicència BSD de 3 clàusules |
+| **Programari client** | Clients de Tailscale | Clients compatibles de Tailscale |
+| **Abast de la xarxa** | Tailnet gestionada des de la consola d'administració | Una tailnet per cada servidor Headscale |
+| **Costos** | Quotes del pla i càrrecs per ús, si escau | Allotjament, amplada de banda i temps del personal |
 
 ______
 
 ## Comparació detallada de funcions
 
+Aquesta comparativa cobreix el servei allotjat de Tailscale i **Headscale v0.29.9**. Consulta els límits del teu pla de Tailscale i de la plataforma del client. Quan despleguis Headscale, consulta la documentació de la versió del teu servidor i prova els clients i les polítiques que preveus fer servir. [Documentació de les funcions de Tailscale](https://tailscale.com/docs/features) · [Llista de funcions de Headscale v0.29.9](https://github.com/juanfont/headscale/blob/v0.29.9/docs/about/features.md)
+
 ### Funcions bàsiques de xarxa
 
-| Funció | Tailscale | Headscale | Observacions |
-|---------|-----------|-----------|-------|
-| **Malla basada en WireGuard** | ✅ Sí | ✅ Sí | Tots dos fan servir WireGuard per a totes les connexions entre iguals |
-| **Pas automàtic a través de NAT** | ✅ Sí | ✅ Sí | STUN/DERP per garantir una connexió fiable |
-| **Encaminament de subxarxes** | ✅ Sí | ✅ Sí | Accés a xarxes situades rere una passarel·la |
-| **Nodes de sortida** | ✅ Sí | ✅ Sí | Encaminament de tot el trànsit d'internet a través d'un node |
-| **MagicDNS** | ✅ Sí | ✅ Sí | Resolució de noms dins de la xarxa de malla |
-| **DNS dividit** | ✅ Sí | ✅ Sí | Configuració de DNS específica per a determinats dominis |
-| **Encaminament d'alta disponibilitat** | ✅ Sí | ✅ Sí | Commutació automàtica entre rutes en cas de fallada |
-| **Compatibilitat amb IPv6** | ✅ Completa | ✅ Completa | Adreçament IPv6 complet a la malla |
-| **Compatibilitat amb multidifusió** | ❌ No | ❌ No | Actualment, cap dels dos admet la multidifusió |
+| Funció | Tailscale | Headscale v0.29.9 |
+| --- | --- | --- |
+| **Malla WireGuard i travessament de NAT** | Compatible | Compatible mitjançant els clients de Tailscale |
+| **Encaminadors de subxarxa i nodes de sortida** | Compatibles | Compatibles |
+| **Commutació per error de rutes** | Encaminadors redundants que anuncien el mateix prefix | Commutació per error entre rutes amb el mateix prefix. Planifica per separat la recuperació del servidor de control |
+| **MagicDNS i DNS dividit** | Compatibles | Compatibles, amb registres DNS addicionals opcionals |
+| **IPv4 i IPv6** | Compatibles | Compatibles |
+
+Consulta la [commutació per error de rutes a Headscale](https://headscale.net/stable/ref/routes/#high-availability).
 
 ### Control d'accés i seguretat
 
-| Funció | Tailscale | Headscale | Observacions |
-|---------|-----------|-----------|-------|
-| **Motor d'ACL** | ✅ Avançat | ✅ Compatible | Headscale implementa la sintaxi d'ACL de Tailscale |
-| **Control d'accés basat en etiquetes** | ✅ Sí | ✅ Sí | Agrupa dispositius mitjançant etiquetes |
-| **Gestió d'usuaris i grups** | ✅ Sí | ✅ Sí | Headscale fa servir el concepte d'«usuaris» |
-| **OpenID Connect (OIDC)** | ✅ Sí | ✅ Sí | Autenticació amb Google, Okta, Keycloak, etc. |
-| **Autenticació SAML** | ✅ Sí (Enterprise) | ❌ No | Només Tailscale |
-| **Tailnet Lock** | ✅ Sí | ❌ No | Impedeix l'ús de servidors de coordinació no autoritzats |
-| **Comprovacions de l'estat de seguretat dels dispositius** | ✅ Sí (beta) | ❌ No | Verifica que els dispositius compleixin els requisits abans de donar-los accés |
-| **Accés puntual** | ✅ Sí | ❌ No | Permisos elevats temporals |
-| **Registres d'auditoria** | ✅ Detallats | ⚠️ Bàsics | Tailscale proporciona registres detallats |
+| Funció | Tailscale | Headscale v0.29.9 |
+| --- | --- | --- |
+| **ACL, Grants i etiquetes** | Compatibles | Compatibles amb límits en la sintaxi de les polítiques |
+| **Proveïdor d'identitat** | Inici de sessió gestionat amb proveïdors compatibles | Registre amb OIDC. Els atributs de grup d'OIDC no omplen els grups de les ACL |
+| **Regles d'estat de seguretat dels dispositius** | Els atributs depenen del pla | No compatibles |
+| **Tailnet Lock** | Compatible | No compatible |
+
+Consulta els [límits de les polítiques de Headscale](https://headscale.net/stable/ref/policy/), l'[ús d'OIDC a Headscale](https://headscale.net/stable/ref/oidc/) i la [funció Tailnet Lock de Tailscale](https://tailscale.com/docs/features/tailnet-lock).
 
 ### Gestió i administració
 
-| Funció | Tailscale | Headscale | Limitacions |
-|---------|-----------|-----------|-------------|
-| **Interfície web** | ✅ Oficial | ⚠️ De la comunitat | Headscale té diverses interfícies creades per la comunitat |
-| **Gestió per CLI** | ✅ Sí | ✅ Sí | Tots dos ofereixen eines completes de línia d'ordres |
-| **API REST** | ✅ Sí | ✅ Sí | Automatitza tasques de gestió |
-| **API gRPC** | ❌ No | ✅ Sí | Headscale ofereix gRPC per al control remot |
-| **Proveïdor de Terraform** | ✅ Oficial | ❌ No | Integració amb la infraestructura com a codi |
-| **Operador de Kubernetes** | ✅ Oficial | ⚠️ De la comunitat | Operador de la comunitat per a Headscale |
-| **Aplicacions mòbils** | ✅ iOS, Android | ✅ Compatibles | Fes servir les aplicacions de Tailscale amb el servidor de Headscale |
-| **Consola d'administració** | ✅ Completa | ❌ No | Headscale depèn de la CLI o l'API |
-| **Accés per a diversos administradors** | ✅ Sí | ⚠️ Manual | Headscale requereix una implementació a mida |
+| Funció | Tailscale | Headscale v0.29.9 |
+| --- | --- | --- |
+| **Administració** | Consola d'administració allotjada i API REST | Interfície de línia d'ordres del servidor i API REST i gRPC. Les interfícies web de la comunitat són projectes independents |
+| **Clients mòbils** | Tailscale per a Android i iOS | Les mateixes aplicacions configurades per a un servidor de coordinació personalitzat |
+| **Registres de fluxos de xarxa** | Disponibles als plans que inclouen la funció | No compatibles. Fes servir els registres del servidor i del client per al diagnòstic |
+
+Consulta la [documentació de les API de Headscale](https://headscale.net/stable/ref/api/) i els [registres de fluxos de xarxa de Tailscale](https://tailscale.com/docs/features/logging/network-flow-logs).
 
 ### Funcions avançades
 
-| Funció | Tailscale | Headscale | Observacions |
-|---------|-----------|-----------|-------|
-| **Tailscale SSH** | ✅ Sí | ⚠️ Només com a servidor | Els nodes de Headscale poden actuar com a servidors SSH, però no com a clients |
-| **Taildrop (compartició de fitxers)** | ✅ Sí | ⚠️ Incomplet | Compatibilitat limitada amb Taildrop a Headscale |
-| **Funnel (accés públic entrant)** | ✅ Sí | ❌ No | Exposa serveis a la internet pública |
-| **Serve (compartició privada)** | ✅ Sí | ❌ No | Comparteix serveis dins de la tailnet |
-| **Recopilació de serveis** | ✅ Sí | ❌ Limitada | Descobreix serveis a la xarxa |
-| **Tailscale DERP** | ✅ Xarxa mundial | ⚠️ Integrat | Headscale incorpora DERP i permet fer-ne servir un de propi |
-| **Servidors DERP personalitzats** | ✅ Sí | ✅ Sí | Tots dos admeten servidors de retransmissió personalitzats |
-| **Extensió de Docker** | ✅ Sí | ❌ No | Extensió de Tailscale per a Docker que connecta contenidors en xarxa |
+| Funció | Tailscale | Headscale v0.29.9 |
+| --- | --- | --- |
+| **Tailscale SSH** | Disponible en clients compatibles | Compatible. Comprova la plataforma del client i la política SSH |
+| **Taildrop i Taildrive** | Compatibles | Compatibles |
+| **Serve i Funnel** | Compartició privada amb Serve i pública amb Funnel | Aquesta versió no admet cap de les dues funcions |
+| **DERP** | Mapa de repetidors de Tailscale amb opcions per a repetidors personalitzats | Mapa de repetidors de Tailscale per defecte, amb DERP integrat o personalitzat com a opció |
+| **Peer Relay** | Requereix un dispositiu repetidor configurat i accessible | Compatible amb clients compatibles i una política de repetidors |
 
 ______
 
@@ -132,34 +118,11 @@ ______
 
 ### Preus de Tailscale
 
-| Pla | Cost mensual | Cost anual | Dispositius | Funcions |
-|------|-------------|-------------|---------|----------|
-| **Personal** | $0 | $0 | Fins a 100 | 1 usuari, funcions bàsiques i assistència de la comunitat |
-| **Personal Pro** | $6 per usuari al mes | $48 per usuari a l'any | Il·limitats | Diversos usuaris, encaminament de subxarxes i ACL |
-| **Team** | $10 per usuari al mes | $100 per usuari a l'any | Il·limitats | Consola d'administració, registres d'auditoria i SSO |
-| **Business** | $15 per usuari al mes | $150 per usuari a l'any | Il·limitats | ACL avançades, grups d'usuaris i assistència prioritària |
-| **Enterprise** | $18+ per usuari al mes | A mida | Il·limitats | Tailnet Lock, SAML, assistència dedicada i SLA |
-
-**Nota:** El pla gratuït Personal de Tailscale admet fins a 100 dispositius per a ús personal, un límit molt generós per a laboratoris domèstics i desplegaments petits.
+Consulta el pla vigent per saber els límits d'usuaris i recursos, quines funcions inclou i com es factura. El pla **Personal** és gratuït per a ús personal i inclou fins a sis usuaris, dispositius d'usuari il·limitats i una quota independent per als recursos etiquetats. Dimensiona els desplegaments de pagament segons el pla aplicable. [Preus de Tailscale](https://tailscale.com/pricing)
 
 ### Costos de Headscale
 
-Headscale és **gratuït i de codi obert**, però has d'assumir els costos de la infraestructura:
-
-| Recurs | Rang de cost mensual | Observacions |
-|----------|-------------------|-------|
-| **VPS petit** (1 CPU, 1 GB de RAM) | $5-10 | Adequat per a menys de 50 dispositius |
-| **VPS mitjà** (2 CPU, 4 GB de RAM) | $15-25 | Adequat per a 50-200 dispositius |
-| **VPS gran** (4 CPU, 8 GB de RAM) | $40-80 | Adequat per a 200-1.000 dispositius o més |
-| **Nom de domini** | $10-15 a l'any | Per als certificats TLS |
-| **Amplada de banda** | Normalment inclosa | Consulta els límits del proveïdor del VPS |
-| **Temps necessari** | Variable | Configuració, manteniment i actualitzacions |
-
-**Cost total de propietat (100 usuaris):**
-- **Tailscale:** $0 (pla gratuït) o $1.000-1.800 al mes (plans de pagament)
-- **Headscale:** $15-30 al mes + 5-10 hores de configuració + 2-5 hores de manteniment al mes
-
-**Llindar de rendibilitat:** Per a les organitzacions amb més de 3-5 usuaris de pagament, Headscale surt a compte si valores el teu temps per sota de $50 per hora.
+Headscale no cobra cap quota de llicència de programari. Preveu els costos d'**allotjament, amplada de banda dels repetidors, monitoratge, còpies de seguretat i temps del personal**. Inclou les tasques de recuperació i qualsevol infraestructura d'identitat o de repetidors independent quan comparis el cost total.
 
 ______
 
@@ -167,28 +130,15 @@ ______
 
 ### Latència i taxa de transferència
 
-Tant Tailscale com Headscale fan servir WireGuard al pla de dades, de manera que **el rendiment entre iguals és idèntic**:
+Les **connexions directes** transporten trànsit WireGuard entre iguals per UDP. Amb els mateixos dispositius finals, versions del client i condicions de xarxa, un canvi de servidor de coordinació per si sol no permet predir una diferència de velocitat. La CPU dels dispositius finals, la capacitat del camí i les condicions de xarxa també influeixen en el resultat. Els camins directes solen oferir menys latència i més cabal perquè eviten el pas pel relé. [Tipus de connexió de Tailscale](https://tailscale.com/docs/reference/connection-types)
 
-| Mètrica | Tailscale | Headscale |
-|--------|-----------|-----------|
-| **Latència addicional P2P** | <1 ms | <1 ms |
-| **Taxa de transferència P2P** | Gairebé la de la connexió sense VPN (~900 Mbps en un enllaç d'1 Gbps) | Gairebé la de la connexió sense VPN |
-| **Taxa de transferència del trànsit retransmès (DERP)** | 50-300 Mbps | 10-200 Mbps (depèn del teu servidor) |
-| **Latència del trànsit retransmès** | +10-50 ms | +5-100 ms (depèn de la ubicació) |
-| **Establiment de la connexió** | 100-500 ms | 200-800 ms |
-| **Propagació de les actualitzacions de les polítiques d'ACL** | <5 segons | <30 segons |
+Les **connexions amb repetidor** transporten el mateix trànsit xifrat d'extrem a extrem a través d'un altre dispositiu. Els clients de Tailscale normalment comencen amb **DERP** i després proven un camí directe per UDP. Si la connexió directa falla, fan servir un **Peer Relay** configurat i accessible, si n'hi ha cap de disponible. Si no, continuen fent servir DERP. La distància, l'amplada de banda disponible i la càrrega del repetidor influeixen en la latència i la taxa de transferència. Headscale fa servir per defecte el mapa DERP de Tailscale. També pots afegir repetidors integrats o personalitzats. Si elimines tots els altres repetidors, un únic servidor DERP integrat es converteix en un punt únic de fallada. [Configuració de DERP a Headscale](https://headscale.net/stable/ref/derp/)
 
-**Diferència principal:** Tailscale opera una xarxa de retransmissió DERP amb servidors repartits arreu del món, cosa que millora el rendiment quan fallen les connexions directes. El DERP integrat de Headscale s'executa al teu servidor i pot tenir més latència si no el desplegues en diverses ubicacions geogràfiques.
+Per comparar els teus camins de xarxa, executa `tailscale ping <peer>` i consulta `tailscale status` durant la transferència. Una resposta inicial per DERP seguida d'una resposta directa indica un canvi de camí. Repeteix la mateixa transferència amb els mateixos dispositius finals, versions del client i sentit de transferència. Registra el temps d'anada i tornada i la taxa de transferència per separat per a cada camí confirmat. Executa `tailscale netcheck` als dos dispositius finals si el trànsit continua passant per un repetidor. [Referència de la línia d'ordres de Tailscale](https://tailscale.com/docs/reference/tailscale-cli)
 
 ### Escalabilitat
 
-| Aspecte | Tailscale | Headscale |
-|--------|-----------|-----------|
-| **Màxim de nodes** | Més de 100.000 (en proves) | Uns 5.000 (segons la comunitat) |
-| **Nombre recomanat de nodes** | Il·limitat | Menys de 1.000 per a un sol servidor |
-| **Sol·licituds per minut (RPM) del pla de control** | Molt optimitzades | Depenen de les especificacions del servidor |
-| **Memòria per node** | No aplicable (servei gestionat) | Uns 1-5 MB (al servidor) |
-| **Base de dades** | PostgreSQL (gestionat) | SQLite o PostgreSQL |
+Headscale recomana **SQLite**. El suport per a PostgreSQL està en mode de manteniment. Dimensiona el desplegament amb una prova pilot que reflecteixi el nombre de nodes, els canvis de rutes, la rotació de dispositius i el trànsit dels repetidors. [Preguntes freqüents de Headscale](https://headscale.net/stable/about/faq/)
 
 ______
 
@@ -196,26 +146,15 @@ ______
 
 ### Seguretat de la infraestructura
 
-| Aspecte | Tailscale | Headscale | Valoració |
-|--------|-----------|-----------|------------|
-| **Confiança en el servidor de coordinació** | Has de confiar en Tailscale Inc. | Tu controles el servidor | Headscale ofereix més privadesa |
-| **Claus de xifratge** | Es generen als dispositius i mai s'envien a Tailscale | Es generen als dispositius i mai s'envien al servidor | ✅ Excel·lent en tots dos casos |
-| **Seguretat del pla de dades** | WireGuard (excel·lent) | WireGuard (excel·lent) | ✅ Excel·lent en tots dos casos |
-| **Seguretat del pla de control** | HTTPS + atestació | HTTPS + equivalent opcional de Tailnet Lock | ⚠️ Tailscale és lleugerament més robust |
-| **Traça d'auditoria** | Registres complets | Registres bàsics | ⚠️ Tailscale és superior |
-| **Programa de recompenses per errors** | ✅ Sí | ❌ No | Tailscale ha pagat investigadors de seguretat |
-| **Certificacions de seguretat** | SOC 2 tipus II | No aplicable | Tailscale està preparat per a entorns empresarials |
+| Aspecte | Tailscale | Headscale |
+| --- | --- | --- |
+| **Seguretat del servidor de control** | Tailscale manté el servei allotjat | Tu protegeixes el servidor amfitrió, TLS, la configuració i l'accés administratiu |
+| **Trànsit entre iguals** | WireGuard xifra les dades de càrrega útil d'extrem a extrem | Mateix xifratge WireGuard al client |
+| **Autorització dels nodes** | Si actives Tailnet Lock, la funció afegeix signatures de nodes de confiança | No admet Tailnet Lock |
 
 ### Consideracions sobre la privadesa
 
-| Aspecte de privadesa | Tailscale | Headscale |
-|----------------|-----------|-----------|
-| **Visibilitat de les metadades** | Tailscale pot veure els noms dels dispositius, les adreces IP i les metadades de connexió | Tu controles totes les metadades |
-| **Visibilitat del trànsit** | ❌ No pot veure el trànsit (xifrat) | ❌ No pot veure el trànsit (xifrat) |
-| **Requisits de compliment normatiu** | Subjecte a la jurisdicció dels Estats Units | Subjecte a la jurisdicció del teu servidor |
-| **Residència de les dades** | Infraestructura al núvol de Tailscale | El centre de dades que triïs |
-
-**Veredicte:** Totes dues solucions ofereixen **un xifratge excel·lent i una arquitectura de coneixement zero** per al trànsit pròpiament dit. Headscale ofereix més **privadesa** perquè controles totes les metadades. Tailscale ofereix més **garanties de seguretat** gràcies a les certificacions, les auditories i les recompenses per errors.
+Headscale et permet triar on deses la **base de dades de coordinació**. Tingues en compte les metadades que també tracten el proveïdor d'identitat, el proveïdor d'infraestructura i qualsevol repetidor de tercers que facis servir. Per exemple, el mapa DERP per defecte encara dirigeix els clients als repetidors de Tailscale quan necessiten DERP. Els dispositius xifren les dades de càrrega útil d'extrem a extrem tant en connexions directes com en connexions amb repetidor. [Configuració de DERP a Headscale](https://headscale.net/stable/ref/derp/) · [Tipus de connexió de Tailscale](https://tailscale.com/docs/reference/connection-types)
 
 ______
 
@@ -261,7 +200,7 @@ sudo tailscale up
 **Exemple d'instal·lació de Headscale (Ubuntu):**
 ```bash
 # Instal·la Headscale
-curl -fsSL https://pkgs.headscale.net/headscale_<VERSION>_linux_amd64.deb -o headscale.deb
+curl -fsSL https://github.com/juanfont/headscale/releases/download/v0.29.9/headscale_0.29.9_linux_amd64.deb -o headscale.deb
 sudo apt install ./headscale.deb
 
 # Configura Headscale
@@ -278,6 +217,8 @@ headscale users create myuser
 sudo tailscale up --login-server=https://headscale.example.com
 ```
 
+Per registrar un dispositiu sense OIDC, obre l'URL de registre que mostra el client i aprova el dispositiu al servidor. [Autenticació web de Headscale](https://headscale.net/stable/ref/registration/#web-authentication)
+
 **Opció més fàcil de configurar:** La configuració inicial és molt més senzilla amb **Tailscale**.
 
 ______
@@ -286,38 +227,17 @@ ______
 
 ### Gestió diària
 
-| Tasca | Tailscale | Headscale | Guanyador |
-|------|-----------|-----------|--------|
-| **Afegir un dispositiu nou** | Fes clic a l'enllaç i autentica't | Genera una clau d'autenticació o autentica't al web | Tailscale (més fàcil) |
-| **Actualitzar les ACL** | Edita-les a la interfície web i els canvis s'apliquen a l'instant | Edita el fitxer i torna a carregar la configuració | Tailscale (més fàcil) |
-| **Consultar l'estat de la connectivitat** | Tauler web | CLI o interfície de la comunitat | Tailscale (més fàcil) |
-| **Diagnosticar i resoldre incidències** | Registres detallats al tauler | Registres del servidor i del client | Tailscale (més fàcil) |
-| **Actualitzar el programari** | Actualitzacions automàtiques | Actualitzacions manuals del servidor | Tailscale (més fàcil) |
-| **Fer còpies de seguretat de la configuració** | Automàtiques | Manuals (base de dades i configuració) | Tailscale (més fàcil) |
-| **Recuperar-se d'un desastre** | Recuperació automàtica | Restauració manual des d'una còpia de seguretat | Tailscale (més fàcil) |
+| Tasca | Tailscale | Headscale |
+| --- | --- | --- |
+| **Actualitzacions** | Tailscale actualitza el pla de control allotjat. Tu gestiones les actualitzacions dels clients i dispositius | Tu actualitzes Headscale, el servidor amfitrió i els clients |
+| **Còpies de seguretat** | Tailscale s'encarrega de les còpies de seguretat de la seva plataforma. Tu conserves còpies de la política de la tailnet i dels paràmetres del desplegament | Tu fas còpies de seguretat de la base de dades, la configuració, les polítiques i les claus del servidor |
+| **Recuperació** | Tailscale restaura el seu servei. Tu recuperes l'accés al sistema d'identitat i els dispositius, i comproves les rutes i polítiques | Tu restaures l'estat de coordinació i els repetidors que allotgis i després comproves els clients, les rutes i les polítiques |
 
 ### Feina de manteniment
 
-**Tailscale (servei gestionat):**
-- ✅ Cap manteniment del servidor
-- ✅ Actualitzacions i pedaços de seguretat automàtics
-- ✅ Redundància i commutació en cas de fallada integrades
-- ✅ Assistència professional disponible
-- ❌ Dependència de la disponibilitat del servei de Tailscale
+**Tailscale.** Conserva una còpia de la política de la tailnet i un pla de recuperació per al proveïdor d'identitat, els dispositius finals, els encaminadors de subxarxa i els nodes de sortida. Durant una interrupció del servei de coordinació, els dispositius en funcionament amb un estat desat a la memòria cau i claus vàlides encara poden arribar a altres dispositius coneguts. El registre de dispositius nous i els canvis de política depenen del servei de coordinació. [Documentació de la política de la tailnet](https://tailscale.com/docs/features/tailnet-policy-file) · [Comportament de Tailscale quan falla la coordinació](https://tailscale.com/docs/reference/coordination-server-down) · [Seguretat de la plataforma Tailscale](https://tailscale.com/security)
 
-**Headscale (allotjament propi):**
-- ⚠️ Actualitzacions del sistema operatiu del servidor i pedaços de seguretat (cada mes)
-- ⚠️ Actualitzacions del programari de Headscale (cada 1-3 mesos)
-- ⚠️ Còpies de seguretat de la base de dades (es recomana fer-ne cada dia)
-- ⚠️ Renovació dels certificats TLS (automatitzada amb Let's Encrypt)
-- ⚠️ Configuració del monitoratge i les alertes
-- ⚠️ Diagnòstic i resolució d'incidències
-- ✅ Control total de la infraestructura
-- ✅ Cap dependència de serveis de tercers
-
-**Temps mensual estimat:**
-- **Tailscale:** 30 minuts (revisar polítiques i afegir usuaris)
-- **Headscale:** 2-5 hores (actualitzacions, monitoratge i resolució d'incidències)
+**Headscale.** Abans d'actualitzar, atura el servei i desa una còpia de seguretat de la base de dades i la configuració en un altre equip. Inclou els fitxers de política que es desen per separat, les claus del servidor i els secrets TLS o OIDC que tinguis fora dels directoris estàndard. Passa per les versions menors estables en l'ordre documentat, fes servir l'última revisió de cada versió i consulta les notes de versió per saber si hi ha canvis de configuració. Prova de restaurar conjuntament la base de dades i la configuració corresponent abans de confiar en la còpia. Després de la recuperació, comprova el registre de dispositius, les regles d'accés, les rutes, el DNS i una connexió amb repetidor. [Guia d'actualització i còpies de seguretat de Headscale](https://headscale.net/stable/setup/upgrade/)
 
 ______
 
@@ -325,29 +245,11 @@ ______
 
 ### Tria Tailscale si:
 
-✅ **Vols la configuració més ràpida** - 5 minuts des de la creació del compte fins a tenir la xarxa operativa\
-✅ **Tens menys de 100 dispositius** - El pla gratuït cobreix l'ús personal i el de les empreses petites\
-✅ **Prioritzes la facilitat d'ús** - Interfície web i experiència d'usuari de primer nivell\
-✅ **Necessites funcions empresarials** - SSO, registres d'auditoria, Tailnet Lock i comprovacions de l'estat de seguretat dels dispositius\
-✅ **Valores el teu temps** - Cap feina de manteniment i actualitzacions automàtiques\
-✅ **Necessites disponibilitat garantida** - Tailscale ofereix un SLA del 99,99% de disponibilitat (Enterprise)\
-✅ **Vols aplicacions mòbils oficials** - Aplicacions natives per a iOS i Android amb totes les funcions\
-✅ **Necessites assistència professional** - Els plans de pagament inclouen assistència prioritària\
-✅ **Dones importància al compliment normatiu** - Certificació SOC 2 tipus II\
-✅ **Ets una entitat comercial** - Preus senzills per usuari i sense costos ocults\
+Tria **Tailscale** si vols que el proveïdor gestioni el pla de control, si necessites funcions com Tailnet Lock o Funnel o si et cal un contracte de suport comercial. Comprova què inclou el pla i assigna un responsable de les actualitzacions dels clients i de la recuperació dels dispositius finals.
 
 ### Tria Headscale si:
 
-✅ **Necessites plena sobirania sobre les dades** - Totes les metadades es queden a la teva infraestructura\
-✅ **Tens restriccions de privadesa o de compliment normatiu** - Les dades han de romandre en jurisdiccions concretes\
-✅ **Tens coneixements tècnics** - Et mous amb facilitat en l'administració de sistemes Linux, el treball amb Docker i la resolució d'incidències\
-✅ **Tens més de 10 usuaris de pagament** - L'estalvi esdevé significatiu a mesura que augmenta l'escala\
-✅ **Vols aprendre** - És un bon projecte per entendre com funcionen les VPN de malla\
-✅ **Prefereixes el codi obert** - Pots auditar el codi, contribuir-hi amb correccions i personalitzar-lo\
-✅ **Vigiles el pressupost** - Costos recurrents mínims ($5-30 al mes pel servidor)\
-✅ **Ja tens infraestructura** - El pots desplegar en una infraestructura de Kubernetes o de màquines virtuals existent\
-✅ **Necessites una API gRPC** - Headscale ofereix gRPC per a l'automatització avançada\
-✅ **Ja allotges els teus serveis** - Encaixa amb el teu ecosistema d'allotjament propi\
+Tria **Headscale** si vols allotjar la base de dades de coordinació i tens una persona que aplicarà els pedaços al servidor, mantindrà l'accés als repetidors i provarà la recuperació. Abans de migrar, prova en un desplegament pilot totes les funcions i plataformes de client que necessitis.
 
 ### Enfocament híbrid: fes servir totes dues opcions
 
@@ -377,7 +279,6 @@ ______
 **Reptes:**
 - No hi ha cap eina de migració automatitzada
 - Cal tornar a autenticar tots els dispositius
-- Algunes funcions (Funnel, Serve, Taildrop) no funcionaran de la mateixa manera
 - La sintaxi de les ACL és compatible, però cal provar-la
 
 **Temps necessari:** 5-20 hores, segons la complexitat
@@ -389,7 +290,7 @@ ______
 **Procés:**
 1. Crea un compte de Tailscale i configura les ACL
 2. Instal·la els clients de Tailscale (poden substituir els clients existents si són al mateix dispositiu)
-3. Migra els dispositius executant `tailscale up` sense indicar-hi un servidor personalitzat
+3. Connecta cada dispositiu a la tailnet allotjada de destinació. Si la interfície de línia d'ordres ho admet, executa `tailscale login --login-server=https://controlplane.tailscale.com`
 4. Verifica la connectivitat i els controls d'accés
 5. Retira el servidor de Headscale
 
@@ -435,45 +336,6 @@ ______
 
 ______
 
-## Proves de rendiment en condicions reals (2026)
-
-A partir de les proves de la comunitat i de les proves comparatives publicades:
-
-### Proves de taxa de transferència (entre iguals)
-
-| Escenari | Tailscale | Headscale | Referència (sense VPN) |
-|----------|-----------|-----------|-------------------|
-| **LAN d'1 Gbps** | 940 Mbps | 940 Mbps | 945 Mbps |
-| **WAN (100 Mbps)** | 98 Mbps | 98 Mbps | 100 Mbps |
-| **WAN (fibra d'1 Gbps)** | 920 Mbps | 920 Mbps | 950 Mbps |
-| **Entre continents (DERP)** | 180 Mbps | 95 Mbps | No aplicable |
-
-**Anàlisi:** Les connexions directes entre iguals tenen un rendiment idèntic. Tailscale obté millors resultats en les connexions retransmeses gràcies a la infraestructura mundial de la seva xarxa DERP.
-
-### Proves de latència
-
-| Escenari | Tailscale | Headscale | Referència |
-|----------|-----------|-----------|----------|
-| **Ping a la LAN** | 1,2 ms | 1,2 ms | 0,8 ms |
-| **WAN regional (100 milles)** | 15 ms | 15 ms | 12 ms |
-| **D'un extrem a l'altre del país** | 48 ms | 48 ms | 45 ms |
-| **Entre continents (connexió directa)** | 155 ms | 155 ms | 152 ms |
-| **Entre continents (DERP)** | 185 ms | 220 ms | No aplicable |
-
-**Anàlisi:** Tots dos afegeixen una latència mínima (d'uns 1-2 ms) a les connexions directes. La latència del DERP de Headscale varia segons la ubicació del servidor.
-
-### Ús de recursos
-
-| Mètrica | Client de Tailscale | Client de Headscale | Servidor de Headscale |
-|--------|------------------|------------------|------------------|
-| **Ús de RAM (en repòs)** | 80-120 MB | 80-120 MB | 50-200 MB (varia segons el nombre de nodes) |
-| **Ús de RAM (en activitat)** | 120-200 MB | 120-200 MB | 100-500 MB |
-| **Ús de CPU (en repòs)** | <1% | <1% | <1% |
-| **Ús de CPU (en activitat)** | 5-15% | 5-15% | 3-20% (depèn del nombre de nodes) |
-| **Ús de disc** | 100-500 MB | 100-500 MB | 100 MB-2 GB (base de dades) |
-
-______
-
 ## Exemples de configuració avançada
 
 ### Headscale amb Docker Compose
@@ -482,7 +344,7 @@ ______
 version: '3'
 services:
   headscale:
-    image: headscale/headscale:0.28.0
+    image: headscale/headscale:0.29.9
     container_name: headscale
     restart: unless-stopped
     ports:
@@ -550,7 +412,7 @@ ______
 | Problema | Solució |
 |---------|----------|
 | **No es pot connectar al servidor de coordinació** | Revisa el tallafoc i comprova la connexió a internet |
-| **La connexió directa falla** | Normalment passa a fer servir DERP automàticament. Revisa la configuració de NAT |
+| **La connexió directa falla** | Comprova els dos dispositius amb `tailscale netcheck`. Fes servir `tailscale status` per saber quin camí amb relé s’utilitza |
 | **Latència alta** | Comprova que s'hagi establert una connexió directa (sense retransmissió) |
 | **La clau ha caducat** | Torna a autenticar-te o desactiva la caducitat de les claus a la consola d'administració |
 | **Una ACL bloqueja el trànsit** | Revisa les regles de les ACL i prova la configuració |
@@ -564,7 +426,7 @@ ______
 | **El retransmissor DERP no funciona** | Comprova que el port STUN (3478/udp) estigui obert i revisa la configuració de DERP |
 | **Els nodes queden fora de línia després de reiniciar** | Comprova que els clients estiguin configurats per executar-se a l'inici del sistema |
 | **Els canvis de les ACL no s'apliquen** | Torna a carregar Headscale amb `systemctl reload headscale` |
-| **La base de dades s'ha corromput** | Restaura-la a partir d'una còpia de seguretat i valora fer servir PostgreSQL en producció |
+| **La base de dades s'ha corromput** | Restaura la base de dades i la configuració corresponent a partir d’una còpia de seguretat verificada |
 
 ### Ordres de diagnòstic
 
@@ -578,7 +440,6 @@ tailscale debug derp
 # Diagnòstics de Headscale
 headscale nodes list
 headscale nodes list-routes
-headscale debug routes
 journalctl -u headscale -f  # Mostra els registres
 ```
 
@@ -592,7 +453,7 @@ ______
 2. **Aplica el principi del mínim privilegi** - Concedeix només els permisos d'accés necessaris a les ACL
 3. **Etiqueta els nodes d'infraestructura** - Separa els dispositius dels usuaris dels servidors
 4. **Activa l'MFA** - Exigeix autenticació multifactor quan els usuaris iniciïn sessió
-5. **Supervisa els registres d'accés** - Revisa regularment els patrons de connexió
+5. **Revisa els registres** - Consulta els registres d'auditoria i de diagnòstic disponibles a la teva instal·lació
 6. **Mantén els clients actualitzats** - Aplica els pedaços de seguretat de seguida
 
 ### Seguretat específica de Headscale
@@ -607,57 +468,9 @@ ______
 
 ______
 
-## Full de ruta i desenvolupament futur
-
-### Full de ruta de Tailscale (2026)
-
-Segons les declaracions públiques de Tailscale:
-- ✅ **Publicat:** Aperture (passarel·la de governança de la IA) i millores en les comprovacions de l'estat de seguretat dels dispositius
-- 🚧 **En desenvolupament:** Detecció avançada d'amenaces i compatibilitat amb més plataformes
-- 📋 **Planificat:** Mode només IPv6, millores d'observabilitat i més integracions
-
-### Estat de Headscale (2026)
-
-Segons les fites a GitHub i els debats de la comunitat:
-- ✅ **Afegit recentment:** Autenticació OIDC, millores a DERP i més compatibilitat amb ACL
-- 🚧 **En desenvolupament:** Millores a Taildrop i millor integració amb la interfície web
-- 📋 **Peticions de la comunitat:** Un equivalent de Funnel/Serve, registres avançats i mode d'alta disponibilitat
-
-**Avaluació de la maduresa:**
-- **Tailscale:** Apte per a producció, preparat per a entorns empresarials i amb 5 anys o més de desenvolupament
-- **Headscale:** Apte per a producció en casos d'ús bàsics, amb desenvolupament actiu i impulsat per la comunitat
-
-______
-
 ## Conclusió
 
-Tant **Tailscale** com **Headscale** ofereixen funcions excel·lents de VPN de malla basada en WireGuard, però s'adrecen a públics i casos d'ús diferents.
-
-**Tria Tailscale si:**
-- Valores la simplicitat i vols començar a treballar en pocs minuts
-- Formes part d'un equip petit (menys de 100 dispositius) que es pot beneficiar del pla gratuït generós
-- Necessites funcions empresarials com l'SSO, els registres d'auditoria i l'assistència professional
-- Prefereixes els serveis gestionats a l'allotjament propi
-- Dones importància a les certificacions de compliment normatiu (SOC 2)
-
-**Tria Headscale si:**
-- Necessites un control total de la infraestructura i les metadades
-- Tens coneixements tècnics i t'agrada allotjar els teus serveis
-- Optimitzar els costos és essencial (més de 10 usuaris de pagament = estalvi significatiu)
-- La sobirania sobre les dades i la privadesa són prioritàries
-- Prefereixes solucions de codi obert que puguis auditar i personalitzar
-
-**Recomanacions principals per al 2026:**
-
-1. **Empreses emergents i pimes:** Comença amb el **pla gratuït de Tailscale**. És imbatible per a 0-100 dispositius.
-2. **Equips informàtics d'empresa:** **Tailscale Enterprise** amb SSO i assistència ofereix el millor cost total de propietat si tens en compte el temps del personal.
-3. **Usuaris que prioritzen la privadesa:** **Headscale** ofereix el màxim control i privadesa.
-4. **Usuaris de laboratoris domèstics amb coneixements tècnics:** **Headscale** és una oportunitat excel·lent per aprendre.
-5. **Organitzacions amb un enfocament híbrid:** Fes servir **Tailscale per a producció** i **Headscale per al desenvolupament i les proves**.
-
-Triïs l'opció que triïs, faràs servir la tecnologia WireGuard, de primer nivell per a xarxes segures i modernes. La tria depèn del pes que donis a cada parell de prioritats: **comoditat o control**, **servei gestionat o allotjament propi**, i **cost o funcions**.
-
-Per a la majoria d'organitzacions el 2026, el **servei gestionat de Tailscale** ofereix el millor equilibri entre funcions, facilitat d'ús i relació qualitat-preu. Per a les organitzacions amb requisits específics de sobirania sobre les dades, privadesa o cost, **Headscale ofereix una alternativa atractiva amb allotjament propi**.
+Tria **Tailscale** si vols un servei de coordinació gestionat o **Headscale** si vols responsabilitzar-te de la coordinació i la recuperació. Basa la decisió en les funcions que necessites i en els camins de xarxa que fan servir els teus dispositius. Prova una connexió representativa des de cada xarxa abans de fer el canvi.
 
 ______
 

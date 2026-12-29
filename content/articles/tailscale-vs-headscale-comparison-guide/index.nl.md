@@ -1,7 +1,7 @@
 ---
 title: "Tailscale versus Headscale"
 date: 2026-05-24
-lastmod: 2026-11-23
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Vergelijk Tailscale en Headscale op hostingmodel, identiteitsbeheer, functies, kosten, beheer en ondersteuning om een WireGuard-mesh-VPN te kiezen die bij je past."
@@ -14,9 +14,9 @@ coverCaption: ""
 
 ## Inleiding
 
-**Tailscale** en **Headscale** zijn beide coördinatieservers voor het opzetten van beveiligde mesh-VPN's op basis van [WireGuard](https://www.wireguard.com/). Tailscale is een commerciële clouddienst met een ruim gratis abonnement. Headscale is een zelfgehost opensourcealternatief dat het besturingsprotocol van Tailscale implementeert. De verschillen tussen beide oplossingen helpen je bepalen welke aanpak bij de netwerkbehoeften van je organisatie past.
+**Tailscale** beheert de coördinatiedienst voor je mesh-VPN op basis van [WireGuard](https://www.wireguard.com/). Met **Headscale** draai je zelf een compatibele coördinatieserver en gebruik je op je apparaten de Tailscale-clients. Kies tussen een beheerde dienst en eigen verantwoordelijkheid voor de server, de gegevens en het herstel.
 
-De belangrijkste keuze is **wie het besturingsvlak beheert**. Kies Tailscale als beheerd identiteitsbeheer, administratie en ondersteuning het zwaarst wegen. Overweeg Headscale als zelfhosting en zeggenschap over coördinatiegegevens het extra beheerwerk rechtvaardigen. De volgende secties vergelijken functies, prestaties, kosten, beveiliging en onderhoud.
+Beide opstellingen ondersteunen directe verbindingen tussen apparaten. Als de apparaten een relay nodig hebben, hangt de route van het verkeer af van de relayconfiguratie en welke servers beide apparaten bereiken.
 
 ______
 
@@ -44,7 +44,7 @@ Een **mesh-VPN** zet peer-to-peerverbindingen tussen apparaten op in plaats van 
 
 WireGuard zelf is alleen een protocol. Voor een mesh-VPN heb je een **coördinatieserver** (of besturingsvlak) nodig die:
 - Authenticatie en autorisatie van apparaten beheert
-- Versleutelingssleutels distribueert
+- Openbare sleutels van de deelnemende apparaten verspreidt
 - NAT-traversal ondersteunt en helpt peers te vinden
 - Toegangsbeleid beheert
 - DNS-naamomzetting binnen het netwerk verzorgt
@@ -56,75 +56,61 @@ ______
 ## Tailscale versus Headscale: overzicht
 
 | Aspect | Tailscale | Headscale |
-|--------|-----------|-----------|
-| **Type** | Commerciële SaaS | Open source, zelfgehost |
-| **Licentie** | Propriëtair (gratis abonnement beschikbaar) | BSD 3-Clause License |
-| **Hosting** | In de cloud (Tailscale beheert de dienst) | Zelfgehost (je beheert de server zelf) |
-| **Eerste release** | 2019 | 2020 |
-| **Hoofdbeheerder** | Tailscale Inc. | Juan Font en de community |
-| **GitHub-sterren** | N.v.t. (gesloten broncode) | 38.9k+ (stand in 2026) |
-| **Complexiteit van de installatie** | Zeer laag (5 minuten) | Gemiddeld (30-60 minuten) |
-| **Maandelijkse kosten (100 gebruikers)** | $0 (gratis) tot $18/gebruiker (Enterprise) | Alleen kosten voor serverhosting ($5-50/maand) |
-| **Protocolcompatibiliteit** | Tailscale-protocol | Tailscale-protocol (compatibel) |
+| --- | --- | --- |
+| **Besturingslaag** | Tailscale host en onderhoudt de dienst | Je host en onderhoudt de server zelf |
+| **Licentie** | Gehoste dienst met opensourceonderdelen voor de client | Server met een BSD-licentie met drie clausules |
+| **Clientsoftware** | Tailscale-clients | Compatibele Tailscale-clients |
+| **Netwerkbereik** | Tailnet onder beheer via de beheerconsole | Eén tailnet per Headscale-server |
+| **Kosten** | Abonnements- en gebruikskosten, indien van toepassing | Hosting, bandbreedte en personeelsuren |
 
 ______
 
 ## Uitgebreide functievergelijking
 
+Deze vergelijking gaat over de gehoste dienst van Tailscale en **Headscale v0.29.9**. Controleer de limieten van je Tailscale-abonnement en clientplatform. Raadpleeg bij de installatie van Headscale de documentatie voor jouw serverversie en test de clients en beleidsregels die je wilt gebruiken. [Documentatie over Tailscale-functies](https://tailscale.com/docs/features) · [Functieoverzicht van Headscale v0.29.9](https://github.com/juanfont/headscale/blob/v0.29.9/docs/about/features.md)
+
 ### Basisnetwerkfuncties
 
-| Functie | Tailscale | Headscale | Opmerkingen |
-|---------|-----------|-----------|-------|
-| **Mesh op basis van WireGuard** | ✅ Ja | ✅ Ja | Beide gebruiken WireGuard voor alle verbindingen tussen peers |
-| **Automatische NAT-traversal** | ✅ Ja | ✅ Ja | STUN/DERP voor betrouwbare verbindingen |
-| **Subnetroutering** | ✅ Ja | ✅ Ja | Krijg toegang tot netwerken achter een gateway |
-| **Uitgangsknooppunten** | ✅ Ja | ✅ Ja | Leid al het internetverkeer via één knooppunt |
-| **MagicDNS** | ✅ Ja | ✅ Ja | Naamomzetting binnen het meshnetwerk |
-| **DNS per domein** | ✅ Ja | ✅ Ja | Gebruik afwijkende DNS-instellingen voor specifieke domeinen |
-| **Routering met hoge beschikbaarheid** | ✅ Ja | ✅ Ja | Schakelt bij uitval automatisch over naar een andere route |
-| **IPv6-ondersteuning** | ✅ Volledig | ✅ Volledig | Volledige IPv6-adressering in het meshnetwerk |
-| **Multicastondersteuning** | ❌ Nee | ❌ Nee | Geen van beide ondersteunt momenteel multicast |
+| Functie | Tailscale | Headscale v0.29.9 |
+| --- | --- | --- |
+| **WireGuard-meshnetwerk en verbindingen door NAT** | Ondersteund | Ondersteund via Tailscale-clients |
+| **Subnetrouters en uitgangsknooppunten** | Ondersteund | Ondersteund |
+| **Routeovername bij uitval** | Redundante routers kondigen dezelfde prefix aan | Overname tussen routes met dezelfde prefix. Plan het herstel van de besturingsserver apart |
+| **MagicDNS en gesplitste DNS** | Ondersteund | Ondersteund, met optionele extra DNS-records |
+| **IPv4 en IPv6** | Ondersteund | Ondersteund |
+
+Zie [routeovername bij uitval in Headscale](https://headscale.net/stable/ref/routes/#high-availability).
 
 ### Toegangsbeheer en beveiliging
 
-| Functie | Tailscale | Headscale | Opmerkingen |
-|---------|-----------|-----------|-------|
-| **ACL-engine** | ✅ Geavanceerd | ✅ Compatibel | Headscale implementeert de ACL-syntaxis van Tailscale |
-| **Toegangsbeheer op basis van tags** | ✅ Ja | ✅ Ja | Groepeer apparaten met tags |
-| **Gebruikers- en groepsbeheer** | ✅ Ja | ✅ Ja | Headscale werkt met het concept 'gebruikers' |
-| **OpenID Connect (OIDC)** | ✅ Ja | ✅ Ja | Meld je aan via Google, Okta, Keycloak enz. |
-| **SAML-authenticatie** | ✅ Ja (Enterprise) | ❌ Nee | Alleen Tailscale |
-| **Tailnet Lock** | ✅ Ja | ❌ Nee | Blokkeert onbevoegde coördinatieservers |
-| **Controle van de apparaatstatus** | ✅ Ja (bèta) | ❌ Nee | Controleert vóór toegang of het apparaat aan de eisen voldoet |
-| **Just-in-time-toegang** | ✅ Ja | ❌ Nee | Tijdelijk verhoogde rechten |
-| **Auditlogboeken** | ✅ Uitgebreid | ⚠️ Basis | Tailscale biedt gedetailleerde logboeken |
+| Functie | Tailscale | Headscale v0.29.9 |
+| --- | --- | --- |
+| **ACL's, Grants en tags** | Ondersteund | Ondersteund met beperkingen in de beleidssyntaxis |
+| **Identiteitsprovider** | Beheerde aanmelding via ondersteunde providers | Registratie via OIDC. OIDC-groepsclaims vullen ACL-groepen niet |
+| **Regels voor de beveiligingsstatus van apparaten** | Attributen verschillen per abonnement | Niet ondersteund |
+| **Tailnet Lock** | Ondersteund | Niet ondersteund |
+
+Zie [beperkingen van het Headscale-beleid](https://headscale.net/stable/ref/policy/), [OIDC in Headscale](https://headscale.net/stable/ref/oidc/) en [Tailnet Lock van Tailscale](https://tailscale.com/docs/features/tailnet-lock).
 
 ### Beheer en administratie
 
-| Functie | Tailscale | Headscale | Beperkingen |
-|---------|-----------|-----------|-------------|
-| **Webinterface** | ✅ Officieel | ⚠️ Community | Voor Headscale bestaan meerdere webinterfaces van de community |
-| **Beheer via de CLI** | ✅ Ja | ✅ Ja | Beide bieden uitgebreide CLI-hulpmiddelen |
-| **REST API** | ✅ Ja | ✅ Ja | Automatiseer beheertaken |
-| **gRPC API** | ❌ Nee | ✅ Ja | Headscale biedt gRPC voor beheer op afstand |
-| **Terraform-provider** | ✅ Officieel | ❌ Nee | Integratie voor infrastructuur als code |
-| **Kubernetes-operator** | ✅ Officieel | ⚠️ Community | De community biedt een operator voor Headscale |
-| **Mobiele apps** | ✅ iOS, Android | ✅ Compatibel | Gebruik Tailscale-apps met een Headscale-server |
-| **Beheerconsole** | ✅ Uitgebreid | ❌ Nee | Headscale gebruikt de CLI of API |
-| **Toegang voor meerdere beheerders** | ✅ Ja | ⚠️ Handmatig | Headscale vereist een eigen implementatie |
+| Functie | Tailscale | Headscale v0.29.9 |
+| --- | --- | --- |
+| **Beheer** | Gehoste beheerconsole en REST-API | Opdrachtregelinterface van de server en REST- en gRPC-API's. Webinterfaces van de community zijn aparte projecten |
+| **Mobiele clients** | Tailscale voor Android en iOS | Dezelfde apps, ingesteld voor een eigen coördinatieserver |
+| **Logboeken van netwerkstromen** | Beschikbaar bij abonnementen die deze functie bieden | Niet ondersteund. Gebruik server- en clientlogboeken voor diagnose |
+
+Zie de [API-documentatie van Headscale](https://headscale.net/stable/ref/api/) en de [logboeken van netwerkstromen in Tailscale](https://tailscale.com/docs/features/logging/network-flow-logs).
 
 ### Geavanceerde functies
 
-| Functie | Tailscale | Headscale | Opmerkingen |
-|---------|-----------|-----------|-------|
-| **Tailscale SSH** | ✅ Ja | ⚠️ Alleen als server | Headscale-knooppunten kunnen als SSH-server dienen, maar niet als client |
-| **Taildrop (bestanden delen)** | ✅ Ja | ⚠️ Onvolledig | Beperkte ondersteuning voor Taildrop in Headscale |
-| **Funnel (publieke toegang)** | ✅ Ja | ❌ Nee | Maak diensten bereikbaar via het openbare internet |
-| **Serve (privé delen)** | ✅ Ja | ❌ Nee | Deel diensten binnen het tailnet |
-| **Inventarisatie van diensten** | ✅ Ja | ❌ Beperkt | Vind diensten op het netwerk |
-| **Tailscale DERP** | ✅ Wereldwijd netwerk | ⚠️ Ingebouwd | Headscale heeft ingebouwde DERP-ondersteuning en je kunt een eigen server gebruiken |
-| **Eigen DERP-servers** | ✅ Ja | ✅ Ja | Beide ondersteunen eigen relayservers |
-| **Docker-extensie** | ✅ Ja | ❌ Nee | Docker-extensie van Tailscale voor containernetwerken |
+| Functie | Tailscale | Headscale v0.29.9 |
+| --- | --- | --- |
+| **Tailscale SSH** | Ondersteund op compatibele clients | Ondersteund. Controleer het clientplatform en het SSH-beleid |
+| **Taildrop en Taildrive** | Ondersteund | Ondersteund |
+| **Serve en Funnel** | Privé delen met Serve en openbaar delen met Funnel | Deze versie ondersteunt geen van beide functies |
+| **DERP** | Relaykaart van Tailscale met opties voor eigen relays | Standaard de relaykaart van Tailscale, met optioneel ingebouwde of eigen DERP |
+| **Peer Relay** | Vereist een bereikbaar apparaat dat als relay is ingesteld | Ondersteund met compatibele clients en beleid voor relays |
 
 ______
 
@@ -132,34 +118,11 @@ ______
 
 ### Tailscale-prijzen
 
-| Abonnement | Maandelijkse kosten | Jaarlijkse kosten | Apparaten | Functies |
-|------|-------------|-------------|---------|----------|
-| **Personal** | $0 | $0 | Tot 100 | 1 gebruiker, basisfuncties, ondersteuning door de community |
-| **Personal Pro** | $6/gebruiker/maand | $48/gebruiker/jaar | Onbeperkt | Meerdere gebruikers, subnetroutering, ACL's |
-| **Team** | $10/gebruiker/maand | $100/gebruiker/jaar | Onbeperkt | Beheerconsole, auditlogboeken, SSO |
-| **Business** | $15/gebruiker/maand | $150/gebruiker/jaar | Onbeperkt | Geavanceerde ACL's, gebruikersgroepen, voorrang bij ondersteuning |
-| **Enterprise** | $18+/gebruiker/maand | Op maat | Onbeperkt | Tailnet Lock, SAML, toegewijde ondersteuning, SLA |
-
-**Opmerking:** Met het gratis Personal-abonnement van Tailscale kun je voor persoonlijk gebruik tot 100 apparaten aansluiten. Dat biedt veel ruimte voor thuislabs en kleine implementaties.
+Controleer het huidige abonnement op limieten voor gebruikers en resources, beschikbare functies en facturering. Het abonnement **Personal** is gratis voor persoonlijk gebruik en vermeldt maximaal zes gebruikers, onbeperkt gebruikersapparaten en een afzonderlijk quotum voor resources met tags. Stem betaalde installaties af op het toepasselijke abonnement. [Tarieven van Tailscale](https://tailscale.com/pricing)
 
 ### Kosten van Headscale
 
-Headscale is **gratis en open source**, maar je betaalt wel voor de infrastructuur:
-
-| Middel | Maandelijkse kosten (bereik) | Opmerkingen |
-|----------|-------------------|-------|
-| **Kleine VPS** (1 CPU, 1GB RAM) | $5-10 | Geschikt voor <50 apparaten |
-| **Middelgrote VPS** (2 CPU's, 4GB RAM) | $15-25 | Geschikt voor 50-200 apparaten |
-| **Grote VPS** (4 CPU's, 8GB RAM) | $40-80 | Geschikt voor 200-1000+ apparaten |
-| **Domeinnaam** | $10-15/jaar | Voor TLS-certificaten |
-| **Bandbreedte** | Meestal inbegrepen | Controleer de limieten van je VPS-aanbieder |
-| **Tijdsinvestering** | Variabel | Installatie, onderhoud, updates |
-
-**Totale eigendomskosten (100 gebruikers):**
-- **Tailscale:** $0 (gratis abonnement) of $1,000-1,800/maand (betaalde abonnementen)
-- **Headscale:** $15-30/maand + 5-10 uur voor installatie + 2-5 uur/maand voor onderhoud
-
-**Omslagpunt:** Voor organisaties met meer dan 3-5 betalende gebruikers wordt Headscale voordeliger als je werktijd waardeert op <$50/uur.
+Voor Headscale betaal je geen softwarelicentie. Reserveer budget voor **hosting, relaybandbreedte, monitoring, back-ups en personeelsuren**. Neem herstelwerk en eventuele aparte infrastructuur voor identiteit of relays mee in de vergelijking van de totale kosten.
 
 ______
 
@@ -167,28 +130,15 @@ ______
 
 ### Latentie en doorvoersnelheid
 
-Zowel Tailscale als Headscale gebruikt WireGuard voor het datavlak, dus **de peer-to-peerprestaties zijn identiek**:
+**Directe verbindingen** voeren WireGuard-verkeer rechtstreeks tussen de apparaten via UDP. Bij dezelfde eindpunten, clientversies en netwerkomstandigheden biedt een andere coördinatieserver op zichzelf geen basis voor een snelheidsvoorspelling. De CPU van de eindpunten, de capaciteit van het netwerkpad en de netwerkomstandigheden beïnvloeden het resultaat ook. Directe paden hebben doorgaans minder vertraging en een hogere doorvoersnelheid doordat ze geen tussenstop bij een relay maken. [Verbindingstypen in Tailscale](https://tailscale.com/docs/reference/connection-types)
 
-| Meetwaarde | Tailscale | Headscale |
-|--------|-----------|-----------|
-| **Extra P2P-latentie** | <1ms | <1ms |
-| **P2P-doorvoersnelheid** | Bijna gelijk aan zonder VPN (~900 Mbps op 1 Gbps) | Bijna gelijk aan zonder VPN |
-| **Doorvoersnelheid via relay (DERP)** | 50-300 Mbps | 10-200 Mbps (afhankelijk van je server) |
-| **Latentie via relay** | +10-50ms | +5-100ms (afhankelijk van de locatie) |
-| **Verbinding opzetten** | 100-500ms | 200-800ms |
-| **Verspreiding van wijzigingen in ACL-beleid** | <5 seconden | <30 seconden |
+**Verbindingen via een relay** voeren hetzelfde eind-tot-eind versleutelde verkeer via een ander apparaat. Tailscale-clients beginnen normaal via **DERP** en proberen daarna een direct pad via UDP. Mislukt de directe verbinding, dan gebruiken ze een bereikbare, ingestelde **Peer Relay** als die beschikbaar is. Anders blijven ze DERP gebruiken. Afstand, beschikbare bandbreedte en belasting van de relay beïnvloeden de vertraging en doorvoersnelheid. Headscale gebruikt standaard de DERP-kaart van Tailscale. Je kunt ook ingebouwde of eigen relays toevoegen. Als je alle andere relays verwijdert, valt al het doorgestuurde verkeer weg zodra die ene ingebouwde DERP-server uitvalt. [DERP-configuratie in Headscale](https://headscale.net/stable/ref/derp/)
 
-**Belangrijk verschil:** Tailscale beheert een wereldwijd DERP-netwerk met relayservers over de hele wereld. Daardoor presteren relayverbindingen beter als directe verbindingen mislukken. De ingebouwde DERP-server van Headscale draait op je eigen server. Zonder geografische spreiding kan de latentie hoger uitvallen.
+Voer `tailscale ping <peer>` uit en bekijk `tailscale status` tijdens de overdracht om je eigen netwerkpaden te vergelijken. Een eerste antwoord via DERP gevolgd door een direct antwoord wijst op een verandering van pad. Herhaal dezelfde overdracht met dezelfde eindpunten, clientversies en overdrachtsrichting. Noteer de heen-en-terugtijd en doorvoersnelheid apart voor elk bevestigd pad. Voer `tailscale netcheck` uit op beide eindpunten als het verkeer via een relay blijft lopen. [Naslag voor de Tailscale-opdrachtregel](https://tailscale.com/docs/reference/tailscale-cli)
 
 ### Schaalbaarheid
 
-| Aspect | Tailscale | Headscale |
-|--------|-----------|-----------|
-| **Maximumaantal knooppunten** | 100,000+ (getest) | ~5,000 (gemeld door de community) |
-| **Aanbevolen aantal knooppunten** | Onbeperkt | <1,000 voor één server |
-| **Verzoeken per minuut (RPM) op het besturingsvlak** | Sterk geoptimaliseerd | Afhankelijk van de serverspecificaties |
-| **Geheugen per knooppunt** | N.v.t. (beheerd) | ~1-5 MB (aan serverzijde) |
-| **Database** | PostgreSQL (beheerd) | SQLite of PostgreSQL |
+Headscale raadt **SQLite** aan. Ondersteuning voor PostgreSQL staat in onderhoudsmodus. Bepaal de benodigde capaciteit met een proefopstelling die het aantal knooppunten, routewijzigingen, de wisseling van apparaten en het relayverkeer weerspiegelt. [Veelgestelde vragen over Headscale](https://headscale.net/stable/about/faq/)
 
 ______
 
@@ -196,26 +146,15 @@ ______
 
 ### Infrastructuurbeveiliging
 
-| Aspect | Tailscale | Headscale | Beoordeling |
-|--------|-----------|-----------|------------|
-| **Vertrouwen in de coördinatieserver** | Je moet Tailscale Inc. vertrouwen | Je beheert de server zelf | Headscale biedt betere privacy |
-| **Versleutelingssleutels** | Apparaten genereren de sleutels en sturen ze nooit naar Tailscale | Apparaten genereren de sleutels en sturen ze nooit naar de server | ✅ Beide uitstekend |
-| **Beveiliging van het datavlak** | WireGuard (uitstekend) | WireGuard (uitstekend) | ✅ Beide uitstekend |
-| **Beveiliging van het besturingsvlak** | HTTPS + attestatie | HTTPS + optioneel equivalent van Tailnet Lock | ⚠️ Tailscale iets sterker |
-| **Audittrail** | Uitgebreide logboeken | Basislogboeken | ⚠️ Tailscale beter |
-| **Bug-bountyprogramma** | ✅ Ja | ❌ Nee | Tailscale heeft beveiligingsonderzoekers betaald |
-| **Beveiligingscertificeringen** | SOC 2 Type II | N.v.t. | Tailscale geschikt voor grote organisaties |
+| Aspect | Tailscale | Headscale |
+| --- | --- | --- |
+| **Beveiliging van de besturingsserver** | Tailscale onderhoudt de gehoste dienst | Je beveiligt zelf de host, TLS, de configuratie en de beheertoegang |
+| **Verkeer tussen apparaten** | WireGuard versleutelt de verzonden gegevens van eind tot eind | Dezelfde WireGuard-versleuteling aan de clientzijde |
+| **Autorisatie van knooppunten** | Tailnet Lock voegt handtekeningen van vertrouwde knooppunten toe als je de functie inschakelt | Tailnet Lock wordt niet ondersteund |
 
 ### Privacyoverwegingen
 
-| Privacyaspect | Tailscale | Headscale |
-|----------------|-----------|-----------|
-| **Zichtbaarheid van metadata** | Tailscale ziet apparaatnamen, IP-adressen en verbindingsmetadata | Je beheert alle metadata zelf |
-| **Zichtbaarheid van verkeer** | ❌ Geen inzage in verkeer (versleuteld) | ❌ Geen inzage in verkeer (versleuteld) |
-| **Nalevingsvereisten** | Valt onder Amerikaanse jurisdictie | Valt onder de jurisdictie van je server |
-| **Gegevenslocatie** | Cloudinfrastructuur van Tailscale | Datacenter van jouw keuze |
-
-**Oordeel:** Beide oplossingen bieden **uitstekende versleuteling en een zero-knowledge-architectuur** voor het netwerkverkeer zelf. Headscale biedt betere **privacy** doordat je alle metadata zelf beheert. Tailscale biedt sterkere **beveiligingswaarborgen** via certificeringen, audits en bug-bountyprogramma's.
+Met Headscale kies je zelf waar je de **coördinatiedatabase** opslaat. Houd ook rekening met de metadata die je identiteitsprovider, infrastructuurprovider en eventuele relays van derden verwerken. De standaard DERP-kaart verwijst clients bijvoorbeeld nog steeds naar Tailscale-relays als ze DERP nodig hebben. Deelnemende apparaten versleutelen hun verzonden gegevens van eind tot eind, zowel op directe paden als via een relay. [DERP-configuratie in Headscale](https://headscale.net/stable/ref/derp/) · [Verbindingstypen in Tailscale](https://tailscale.com/docs/reference/connection-types)
 
 ______
 
@@ -261,7 +200,7 @@ sudo tailscale up
 **Voorbeeldinstallatie van Headscale (Ubuntu):**
 ```bash
 # Headscale installeren
-curl -fsSL https://pkgs.headscale.net/headscale_<VERSION>_linux_amd64.deb -o headscale.deb
+curl -fsSL https://github.com/juanfont/headscale/releases/download/v0.29.9/headscale_0.29.9_linux_amd64.deb -o headscale.deb
 sudo apt install ./headscale.deb
 
 # Headscale configureren
@@ -278,6 +217,8 @@ headscale users create myuser
 sudo tailscale up --login-server=https://headscale.example.com
 ```
 
+Meld je een apparaat aan zonder OIDC, open dan de registratie-URL die de client toont en keur het apparaat goed op de server. [Webauthenticatie in Headscale](https://headscale.net/stable/ref/registration/#web-authentication)
+
 **Eenvoudigste installatie:** **Tailscale** is bij de eerste installatie veel eenvoudiger.
 
 ______
@@ -286,38 +227,17 @@ ______
 
 ### Dagelijks beheer
 
-| Taak | Tailscale | Headscale | Winnaar |
-|------|-----------|-----------|--------|
-| **Nieuw apparaat toevoegen** | Klik op de link en meld je aan | Genereer een authenticatiesleutel of meld je aan via het web | Tailscale (eenvoudiger) |
-| **ACL's bijwerken** | Bewerk ze in de webinterface, wijzigingen gelden meteen | Bewerk het bestand en laad de configuratie opnieuw | Tailscale (eenvoudiger) |
-| **Verbindingsstatus bekijken** | Webdashboard | CLI of webinterface van de community | Tailscale (eenvoudiger) |
-| **Problemen oplossen** | Gedetailleerde logboeken in het dashboard | Serverlogboeken + clientlogboeken | Tailscale (eenvoudiger) |
-| **Software bijwerken** | Automatisch | Handmatige serverupdates | Tailscale (eenvoudiger) |
-| **Back-up van de configuratie maken** | Automatisch | Handmatig (database + configuratie) | Tailscale (eenvoudiger) |
-| **Herstel na een calamiteit** | Automatisch | Handmatig herstel vanuit een back-up | Tailscale (eenvoudiger) |
+| Taak | Tailscale | Headscale |
+| --- | --- | --- |
+| **Updates** | Tailscale werkt de gehoste besturingslaag bij. Je beheert updates van clients en apparaten | Je werkt Headscale, de host en je clients bij |
+| **Back-ups** | Tailscale zorgt voor back-ups van zijn platform. Je bewaart kopieën van je tailnetbeleid en installatie-instellingen | Je maakt back-ups van de database, configuratie, beleidsregels en serversleutels |
+| **Herstel** | Tailscale herstelt zijn dienst. Je herstelt de toegang via je identiteitssysteem en je apparaten en controleert routes en beleidsregels | Je herstelt de coördinatiestatus en eventueel zelf gehoste relays. Daarna controleer je de clients, routes en beleidsregels |
 
 ### Onderhoudswerk
 
-**Tailscale (beheerde dienst):**
-- ✅ Geen serveronderhoud
-- ✅ Automatische updates en beveiligingspatches
-- ✅ Ingebouwde redundantie en automatische overschakeling bij uitval
-- ✅ Professionele ondersteuning beschikbaar
-- ❌ Afhankelijk van de beschikbaarheid van de Tailscale-dienst
+**Tailscale.** Bewaar een kopie van het tailnetbeleid en een herstelplan voor je identiteitsprovider, eindpunten, subnetrouters en uitgangsknooppunten. Bij uitval van de coördinatiedienst bereiken actieve apparaten met gecachte status en geldige sleutels mogelijk nog bekende andere apparaten. Nieuwe registraties en beleidswijzigingen zijn afhankelijk van de coördinatiedienst. [Documentatie over tailnetbeleid](https://tailscale.com/docs/features/tailnet-policy-file) · [Gedrag van Tailscale bij uitval van de coördinatiedienst](https://tailscale.com/docs/reference/coordination-server-down) · [Beveiliging van het Tailscale-platform](https://tailscale.com/security)
 
-**Headscale (zelfgehost):**
-- ⚠️ Updates en beveiligingspatches voor het serverbesturingssysteem (maandelijks)
-- ⚠️ Updates voor Headscale (elke 1-3 maanden)
-- ⚠️ Back-ups van de database (dagelijks aanbevolen)
-- ⚠️ Vernieuwing van TLS-certificaten (geautomatiseerd met Let's Encrypt)
-- ⚠️ Monitoring en waarschuwingen instellen
-- ⚠️ Storingen zelf oplossen
-- ✅ Volledige zeggenschap over de infrastructuur
-- ✅ Geen afhankelijkheid van een externe dienst
-
-**Geschatte maandelijkse tijdsinvestering:**
-- **Tailscale:** 30 minuten (beleid nalopen, gebruikers toevoegen)
-- **Headscale:** 2-5 uur (updates, monitoring, problemen oplossen)
+**Headscale.** Stop voor een update de dienst en maak op een andere host een back-up van de database en configuratie. Neem apart opgeslagen beleidsbestanden, serversleutels en eventuele TLS- of OIDC-geheimen buiten de standaardmappen mee. Doorloop de gedocumenteerde stabiele tussenversies in volgorde, gebruik de nieuwste patch van elke versie en lees de releaseopmerkingen voor configuratiewijzigingen. Test het herstel van de databasestatus en bijbehorende configuratie voordat je op de back-up vertrouwt. Controleer na herstel de registratie, toegangsregels, routes, DNS en een verbinding via een relay. [Handleiding voor updates en back-ups van Headscale](https://headscale.net/stable/setup/upgrade/)
 
 ______
 
@@ -325,29 +245,11 @@ ______
 
 ### Kies Tailscale als:
 
-✅ **Je zo snel mogelijk aan de slag wilt** - 5 minuten van account aanmaken tot een werkend netwerk\
-✅ **Je <100 apparaten hebt** - Het gratis abonnement dekt persoonlijk gebruik en gebruik door kleine bedrijven\
-✅ **Gebruiksgemak vooropstaat** - De beste webinterface en gebruikerservaring in zijn klasse\
-✅ **Je bedrijfsfuncties nodig hebt** - SSO, auditlogboeken, Tailnet Lock, controle van de apparaatstatus\
-✅ **Je tijd wilt besparen** - Geen onderhoudswerk, automatische updates\
-✅ **Je gegarandeerde beschikbaarheid nodig hebt** - Tailscale hanteert een SLA van 99.99% beschikbaarheid (Enterprise)\
-✅ **Je officiële mobiele apps wilt** - Native apps voor iOS en Android met alle functies\
-✅ **Je professionele ondersteuning nodig hebt** - Betaalde abonnementen geven voorrang bij ondersteuning\
-✅ **Naleving van normen belangrijk is** - Gecertificeerd volgens SOC 2 Type II\
-✅ **Je een commerciële organisatie bent** - Eenvoudige prijzen per gebruiker zonder verborgen kosten\
+Kies **Tailscale** als je wilt dat de provider de besturingslaag beheert, als je functies zoals Tailnet Lock of Funnel nodig hebt of als je een commercieel ondersteuningscontract nodig hebt. Controleer welke functies je abonnement biedt en wijs iemand aan voor clientupdates en herstel van eindpunten.
 
 ### Kies Headscale als:
 
-✅ **Je volledige datasoevereiniteit nodig hebt** - Alle metadata blijft op je eigen infrastructuur\
-✅ **Je aan privacy- of nalevingsvereisten moet voldoen** - Gegevens moeten binnen specifieke jurisdicties blijven\
-✅ **Je technische kennis hebt** - Je bent vertrouwd met Linux-systeembeheer, Docker en het oplossen van storingen\
-✅ **Je >10 betalende gebruikers hebt** - De kostenbesparing wordt aanzienlijk naarmate het aantal gebruikers groeit\
-✅ **Je wilt leren** - Een geschikt project om mesh-VPN's te leren begrijpen\
-✅ **Je de voorkeur geeft aan open source** - Je kunt de code controleren, fixes bijdragen en de software aanpassen\
-✅ **Je op je budget let** - Lage terugkerende kosten ($5-30/maand voor de server)\
-✅ **Je al infrastructuur hebt** - Je kunt Headscale op bestaande Kubernetes- of VM-infrastructuur draaien\
-✅ **Je een gRPC API nodig hebt** - Headscale biedt gRPC voor geavanceerde automatisering\
-✅ **Je al zelf diensten host** - Headscale past in je bestaande zelfgehoste omgeving\
+Kies **Headscale** als je de coördinatiedatabase zelf wilt hosten en iemand hebt die updates op de server installeert, toegang tot de relays onderhoudt en herstel test. Test elk benodigd clientplatform en elke benodigde functie in een proefopstelling voordat je migreert.
 
 ### Hybride aanpak: gebruik beide
 
@@ -377,7 +279,6 @@ ______
 **Uitdagingen:**
 - Geen geautomatiseerd migratiehulpmiddel
 - Alle apparaten moeten zich opnieuw authenticeren
-- Sommige functies (Funnel, Serve, Taildrop) werken niet op dezelfde manier
 - De ACL-syntaxis is compatibel, maar je moet de regels testen
 
 **Tijdsinvestering:** 5-20 uur, afhankelijk van de complexiteit
@@ -389,7 +290,7 @@ ______
 **Stappen:**
 1. Maak een Tailscale-account aan en configureer ACL's
 2. Installeer Tailscale-clients (op hetzelfde apparaat kan de nieuwe installatie de bestaande vervangen)
-3. Zet apparaten over door `tailscale up` uit te voeren zonder eigen server op te geven
+3. Meld elk apparaat aan bij het beoogde gehoste tailnet. Gebruik op ondersteunde opdrachtregelinterfaces `tailscale login --login-server=https://controlplane.tailscale.com`
 4. Controleer de verbindingen en toegangsregels
 5. Stel de Headscale-server buiten gebruik
 
@@ -435,45 +336,6 @@ ______
 
 ______
 
-## Prestatiemetingen in de praktijk (2026)
-
-Op basis van tests door de community en gepubliceerde benchmarks:
-
-### Doorvoertests (peer-to-peer)
-
-| Scenario | Tailscale | Headscale | Referentiewaarde (zonder VPN) |
-|----------|-----------|-----------|-------------------|
-| **Gigabit-LAN** | 940 Mbps | 940 Mbps | 945 Mbps |
-| **WAN (100 Mbps)** | 98 Mbps | 98 Mbps | 100 Mbps |
-| **WAN (1 Gbps glasvezel)** | 920 Mbps | 920 Mbps | 950 Mbps |
-| **Tussen continenten (DERP)** | 180 Mbps | 95 Mbps | N.v.t. |
-
-**Analyse:** Directe peer-to-peerverbindingen presteren identiek. Bij relayverbindingen presteert Tailscale beter dankzij het wereldwijde DERP-netwerk.
-
-### Latentietests
-
-| Scenario | Tailscale | Headscale | Referentiewaarde |
-|----------|-----------|-----------|----------|
-| **LAN-ping** | 1.2ms | 1.2ms | 0.8ms |
-| **Regionaal WAN (100 mijl)** | 15ms | 15ms | 12ms |
-| **Dwars door het land** | 48ms | 48ms | 45ms |
-| **Tussen continenten (direct)** | 155ms | 155ms | 152ms |
-| **Tussen continenten (DERP)** | 185ms | 220ms | N.v.t. |
-
-**Analyse:** Beide voegen weinig latentie toe (~1-2ms) aan directe verbindingen. De DERP-latentie van Headscale hangt af van de serverlocatie.
-
-### Verbruik van systeembronnen
-
-| Meetwaarde | Tailscale-client | Headscale-client | Headscale-instantie |
-|--------|------------------|------------------|------------------|
-| **RAM-gebruik (in rust)** | 80-120 MB | 80-120 MB | 50-200 MB (afhankelijk van het aantal knooppunten) |
-| **RAM-gebruik (actief)** | 120-200 MB | 120-200 MB | 100-500 MB |
-| **CPU-gebruik (in rust)** | <1% | <1% | <1% |
-| **CPU-gebruik (actief)** | 5-15% | 5-15% | 3-20% (afhankelijk van het aantal knooppunten) |
-| **Schijfgebruik** | 100-500 MB | 100-500 MB | 100MB-2GB (database) |
-
-______
-
 ## Geavanceerde configuratievoorbeelden
 
 ### Headscale met Docker Compose
@@ -482,7 +344,7 @@ ______
 version: '3'
 services:
   headscale:
-    image: headscale/headscale:0.28.0
+    image: headscale/headscale:0.29.9
     container_name: headscale
     restart: unless-stopped
     ports:
@@ -550,7 +412,7 @@ ______
 | Probleem | Oplossing |
 |---------|----------|
 | **Geen verbinding met de coördinatieserver** | Controleer de firewall en de internetverbinding |
-| **Directe verbinding mislukt** | Meestal schakelt Tailscale automatisch over op DERP. Controleer de NAT-instellingen |
+| **Directe verbinding mislukt** | Controleer beide apparaten met `tailscale netcheck`. Gebruik `tailscale status` om te zien welk pad via een relay in gebruik is |
 | **Hoge latentie** | Controleer of de verbinding rechtstreeks loopt en geen relay gebruikt |
 | **Sleutel verlopen** | Meld je opnieuw aan of schakel het verlopen van sleutels uit in de beheerconsole |
 | **ACL blokkeert verkeer** | Controleer de ACL-regels en test de configuratie |
@@ -564,7 +426,7 @@ ______
 | **DERP-relay werkt niet** | Controleer of de STUN-poort (3478/udp) openstaat en controleer de DERP-configuratie |
 | **Knooppunten zijn offline na een herstart** | Stel clients zo in dat ze opstarten met het systeem |
 | **ACL-wijzigingen worden niet toegepast** | Laad Headscale opnieuw met `systemctl reload headscale` |
-| **Database beschadigd** | Herstel de database vanuit een back-up en overweeg PostgreSQL voor productie |
+| **Database beschadigd** | Herstel de database en bijbehorende configuratie vanuit een gecontroleerde back-up |
 
 ### Diagnoseopdrachten
 
@@ -578,7 +440,6 @@ tailscale debug derp
 # Headscale-diagnostiek
 headscale nodes list
 headscale nodes list-routes
-headscale debug routes
 journalctl -u headscale -f  # Bekijk logboeken
 ```
 
@@ -592,7 +453,7 @@ ______
 2. **Pas het principe van minimale rechten toe** - Verleen via ACL's alleen de noodzakelijke toegang
 3. **Geef infrastructuurknooppunten tags** - Onderscheid gebruikersapparaten van servers
 4. **Schakel MFA in** - Vereis multifactorauthenticatie bij het aanmelden
-5. **Controleer toegangslogboeken** - Bekijk regelmatig verbindingspatronen
+5. **Controleer de logboeken** - Bekijk de audit- en diagnoselogboeken die beschikbaar zijn in je opstelling
 6. **Houd clients up-to-date** - Installeer beveiligingspatches snel
 
 ### Beveiliging specifiek voor Headscale
@@ -607,57 +468,9 @@ ______
 
 ______
 
-## Toekomstplannen en ontwikkeling
-
-### Ontwikkelplannen van Tailscale (2026)
-
-Volgens openbare verklaringen van Tailscale:
-- ✅ **Uitgebracht:** Aperture (gateway voor AI-governance), uitgebreidere controles van de apparaatstatus
-- 🚧 **In ontwikkeling:** Geavanceerde dreigingsdetectie, ondersteuning voor meer platforms
-- 📋 **Gepland:** Modus met alleen IPv6, beter inzicht in de werking van het systeem, meer integraties
-
-### Stand van zaken bij Headscale (2026)
-
-Op basis van GitHub-mijlpalen en discussies in de community:
-- ✅ **Recent toegevoegd:** OIDC-authenticatie, verbeterde DERP, betere ACL-ondersteuning
-- 🚧 **In ontwikkeling:** Verbeteringen aan Taildrop, betere integratie met webinterfaces
-- 📋 **Verzoeken van de community:** Equivalent van Funnel/Serve, geavanceerde logboekregistratie, modus voor hoge beschikbaarheid
-
-**Beoordeling van de volwassenheid:**
-- **Tailscale:** Geschikt voor productie en grote organisaties, 5+ jaar ontwikkeling
-- **Headscale:** Geschikt voor productie bij eenvoudig gebruik, actief ontwikkeld door de community
-
-______
-
 ## Conclusie
 
-Zowel **Tailscale** als **Headscale** biedt uitstekende mesh-VPN-functies op basis van WireGuard, maar beide richten zich op verschillende gebruikers en toepassingen.
-
-**Kies Tailscale als:**
-- Je eenvoud belangrijk vindt en binnen enkele minuten aan de slag wilt
-- Je in een klein team werkt (<100 apparaten) dat baat heeft bij het ruime gratis abonnement
-- Je bedrijfsfuncties nodig hebt, zoals SSO, auditlogboeken en professionele ondersteuning
-- Je de voorkeur geeft aan beheerde diensten boven zelfhosting
-- Nalevingscertificeringen (SOC 2) belangrijk zijn
-
-**Kies Headscale als:**
-- Je volledige zeggenschap over je infrastructuur en metadata nodig hebt
-- Je technische kennis hebt en graag zelf diensten host
-- Kostenbeheersing cruciaal is (>10 betalende gebruikers = aanzienlijke besparing)
-- Datasoevereiniteit en privacy vooropstaan
-- Je de voorkeur geeft aan opensourceoplossingen waarvan je de code kunt controleren en aanpassen
-
-**Belangrijkste aanbevelingen voor 2026:**
-
-1. **Start-ups en mkb:** Begin met **het gratis abonnement van Tailscale**. Voor 0-100 apparaten is het onovertroffen.
-2. **IT-afdelingen van grote organisaties:** **Tailscale Enterprise** met SSO en ondersteuning levert de laagste totale eigendomskosten als je de werktijd van medewerkers meetelt.
-3. **Privacybewuste gebruikers:** **Headscale** biedt maximale zeggenschap en privacy.
-4. **Technische thuislabgebruikers:** **Headscale** biedt een uitstekende kans om ervaring op te doen.
-5. **Organisaties met een hybride aanpak:** Gebruik **Tailscale voor productie** en **Headscale voor ontwikkeling en tests**.
-
-Welke oplossing je ook kiest, je gebruikt WireGuard, technologie van topklasse voor moderne, beveiligde netwerken. De beslissing hangt af van je prioriteiten: **gemak tegenover zeggenschap**, **beheerd tegenover zelfgehost** en **kosten tegenover functies**.
-
-Voor de meeste organisaties biedt **de beheerde dienst van Tailscale** in 2026 de beste balans tussen functionaliteit, gebruiksgemak en prijs-kwaliteitverhouding. Voor organisaties met specifieke eisen rond datasoevereiniteit, privacy of kosten **biedt Headscale een aantrekkelijk zelfgehost alternatief**.
+Kies **Tailscale** voor beheerde coördinatie of **Headscale** als je zelf verantwoordelijk wilt zijn voor coördinatie en herstel. Baseer je keuze op de functies die je nodig hebt en de netwerkpaden die je apparaten gebruiken. Test één representatieve verbinding vanuit elk netwerk voordat je overstapt.
 
 ______
 

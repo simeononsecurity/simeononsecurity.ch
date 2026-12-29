@@ -1,7 +1,7 @@
 ---
 title: "Tailscale em comparação com Headscale"
 date: 2026-05-24
-lastmod: 2026-11-23
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Compare o Tailscale e o Headscale quanto ao alojamento, à gestão de identidades, às funcionalidades, aos custos, à operação e ao suporte para escolher uma VPN em malha WireGuard adequada às suas necessidades."
@@ -14,9 +14,9 @@ coverCaption: ""
 
 ## Introdução
 
-O **Tailscale** e o **Headscale** são servidores de coordenação para criar VPNs seguras em malha baseadas em [WireGuard](https://www.wireguard.com/). O Tailscale é um serviço comercial alojado na nuvem com um plano gratuito generoso. O Headscale é uma alternativa de código aberto, com alojamento próprio, que implementa o protocolo de controlo do Tailscale. Conhecer as diferenças entre estas soluções ajuda a escolher a opção mais adequada às necessidades de rede da sua organização.
+O **Tailscale** gere o serviço de coordenação da sua VPN em malha [WireGuard](https://www.wireguard.com/). O **Headscale** permite-lhe alojar um servidor de coordenação compatível e usar os clientes Tailscale nos seus dispositivos. Escolha entre um serviço gerido e a responsabilidade direta pelo servidor, pelos dados e pela recuperação.
 
-A decisão principal é **quem controla o plano de controlo**. Escolha o Tailscale se der prioridade à gestão de identidades, à administração e ao suporte. Avalie o Headscale se o alojamento próprio e o controlo dos dados de coordenação justificarem o trabalho operacional adicional. As secções seguintes comparam funcionalidades, desempenho, custos, segurança e manutenção.
+Ambas as opções suportam ligações diretas entre pares. Se os pares precisarem de um retransmissor, o percurso do tráfego depende da configuração e dos servidores acessíveis a ambos os dispositivos.
 
 ______
 
@@ -44,7 +44,7 @@ Uma **VPN em malha** estabelece ligações diretas entre dispositivos, evitando 
 
 O WireGuard é um protocolo. Para criar uma VPN em malha, precisa de um **servidor de coordenação** (ou plano de controlo) que:
 - Gira a autenticação e a autorização dos dispositivos
-- Distribua chaves de encriptação
+- Distribui as chaves públicas dos pares
 - Facilite a travessia de NAT e a descoberta de pares
 - Gira as políticas de controlo de acesso
 - Forneça resolução de nomes por DNS na rede
@@ -56,75 +56,61 @@ ______
 ## Tailscale vs. Headscale: visão geral
 
 | Aspeto | Tailscale | Headscale |
-|--------|-----------|-----------|
-| **Tipo** | SaaS comercial | Código aberto, com alojamento próprio |
-| **Licenciamento** | Proprietário (plano gratuito disponível) | Licença BSD de 3 cláusulas |
-| **Alojamento** | Na nuvem (gerido pelo Tailscale) | Próprio (gerido por si) |
-| **Lançamento inicial** | 2019 | 2020 |
-| **Responsável principal pela manutenção** | Tailscale Inc. | Juan Font e a comunidade |
-| **Estrelas no GitHub** | Não aplicável (código fechado) | Mais de 38,9 mil (em 2026) |
-| **Complexidade da configuração** | Muito baixa (5 minutos) | Moderada (30-60 minutos) |
-| **Custo mensal (100 utilizadores)** | De $0 (gratuito) a $18 por utilizador (Enterprise) | Apenas custos de alojamento do servidor ($5-50 por mês) |
-| **Compatibilidade de protocolo** | Protocolo Tailscale | Protocolo Tailscale (compatível) |
+| --- | --- | --- |
+| **Plano de controlo** | O Tailscale aloja e mantém o serviço | Aloje e mantenha o servidor |
+| **Licença** | Serviço alojado com componentes de cliente de código aberto | Servidor com licença BSD de três cláusulas |
+| **Software cliente** | Clientes Tailscale | Clientes Tailscale compatíveis |
+| **Âmbito da rede** | Tailnet gerida na consola de administração | Uma tailnet por servidor Headscale |
+| **Custos** | Preço do plano e encargos de utilização, quando aplicáveis | Alojamento, largura de banda e tempo da equipa |
 
 ______
 
 ## Comparação detalhada de funcionalidades
 
+Esta tabela compara o serviço alojado do Tailscale com o **Headscale v0.29.9**. Verifique os limites do seu plano Tailscale e da plataforma cliente. Ao instalar o Headscale, consulte a documentação da versão do servidor e teste os clientes e as políticas que pretende usar. [Funcionalidades do Tailscale](https://tailscale.com/docs/features) · [Funcionalidades do Headscale v0.29.9](https://github.com/juanfont/headscale/blob/v0.29.9/docs/about/features.md)
+
 ### Funcionalidades de rede essenciais
 
-| Funcionalidade | Tailscale | Headscale | Observações |
-|---------|-----------|-----------|-------|
-| **Rede em malha baseada em WireGuard** | ✅ Sim | ✅ Sim | Ambos usam WireGuard em todas as ligações entre pares |
-| **Travessia automática de NAT** | ✅ Sim | ✅ Sim | STUN/DERP para ligações fiáveis |
-| **Encaminhamento de sub-redes** | ✅ Sim | ✅ Sim | Permite aceder a redes através de um gateway |
-| **Nós de saída** | ✅ Sim | ✅ Sim | Encaminha todo o tráfego de Internet através de um nó |
-| **MagicDNS** | ✅ Sim | ✅ Sim | Resolução de nomes na rede em malha |
-| **DNS dividido** | ✅ Sim | ✅ Sim | Permite definir servidores DNS para domínios específicos |
-| **Encaminhamento com alta disponibilidade** | ✅ Sim | ✅ Sim | Comutação automática entre rotas em caso de falha |
-| **Suporte de IPv6** | ✅ Completo | ✅ Completo | Endereçamento IPv6 em toda a malha |
-| **Suporte de multicast** | ❌ Não | ❌ Não | Nenhum dos dois suporta multicast atualmente |
+| Funcionalidade | Tailscale | Headscale v0.29.9 |
+| --- | --- | --- |
+| **Malha WireGuard e travessia de NAT** | Suportadas | Suportadas através dos clientes Tailscale |
+| **Encaminhadores de sub-rede e nós de saída** | Suportados | Suportados |
+| **Comutação em caso de falha de rota** | Encaminhadores redundantes que anunciam o mesmo prefixo | Comutação entre rotas com o mesmo prefixo. Planeie separadamente a recuperação do servidor de coordenação |
+| **MagicDNS e DNS dividido** | Suportados | Suportados, com registos DNS adicionais opcionais |
+| **IPv4 e IPv6** | Suportados | Suportados |
+
+Consulte a [comutação em caso de falha de rota no Headscale](https://headscale.net/stable/ref/routes/#high-availability).
 
 ### Controlo de acesso e segurança
 
-| Funcionalidade | Tailscale | Headscale | Observações |
-|---------|-----------|-----------|-------|
-| **Motor de ACL** | ✅ Avançado | ✅ Compatível | O Headscale implementa a sintaxe de ACL do Tailscale |
-| **Controlo de acesso por etiquetas** | ✅ Sim | ✅ Sim | Permite agrupar dispositivos com etiquetas |
-| **Gestão de utilizadores e grupos** | ✅ Sim | ✅ Sim | O Headscale usa o conceito de «utilizadores» |
-| **OpenID Connect (OIDC)** | ✅ Sim | ✅ Sim | Autenticação com Google, Okta, Keycloak, etc. |
-| **Autenticação SAML** | ✅ Sim (Enterprise) | ❌ Não | Exclusiva do Tailscale |
-| **Tailnet Lock** | ✅ Sim | ❌ Não | Impede o uso de servidores de coordenação não autorizados |
-| **Verificações de postura de segurança** | ✅ Sim (beta) | ❌ Não | Verifica a conformidade do dispositivo antes de conceder acesso |
-| **Acesso a pedido** | ✅ Sim | ❌ Não | Permissões elevadas temporárias |
-| **Registos de auditoria** | ✅ Abrangentes | ⚠️ Básicos | O Tailscale fornece registos detalhados |
+| Funcionalidade | Tailscale | Headscale v0.29.9 |
+| --- | --- | --- |
+| **ACL, Grants e etiquetas** | Suportados | Suportados com limites na sintaxe das políticas |
+| **Fornecedor de identidade** | Autenticação gerida com fornecedores compatíveis | Registo por OIDC. Os atributos de grupo do OIDC não preenchem grupos de ACL |
+| **Regras de conformidade dos dispositivos** | Os atributos variam conforme o plano | Sem suporte |
+| **Tailnet Lock** | Suportado | Sem suporte |
+
+Consulte os [limites das políticas do Headscale](https://headscale.net/stable/ref/policy/), a [configuração OIDC do Headscale](https://headscale.net/stable/ref/oidc/) e a [documentação do Tailnet Lock no Tailscale](https://tailscale.com/docs/features/tailnet-lock).
 
 ### Gestão e administração
 
-| Funcionalidade | Tailscale | Headscale | Limitações |
-|---------|-----------|-----------|-------------|
-| **Interface web** | ✅ Oficial | ⚠️ Da comunidade | O Headscale tem várias interfaces criadas pela comunidade |
-| **Gestão pela linha de comandos** | ✅ Sim | ✅ Sim | Ambos oferecem ferramentas de linha de comandos abrangentes |
-| **API REST** | ✅ Sim | ✅ Sim | Permite automatizar tarefas de gestão |
-| **API gRPC** | ❌ Não | ✅ Sim | O Headscale oferece gRPC para controlo remoto |
-| **Fornecedor Terraform** | ✅ Oficial | ❌ Não | Integração com infraestrutura como código |
-| **Operador Kubernetes** | ✅ Oficial | ⚠️ Da comunidade | Operador para o Headscale desenvolvido pela comunidade |
-| **Aplicações móveis** | ✅ iOS, Android | ✅ Compatíveis | Permite usar as aplicações do Tailscale com um servidor Headscale |
-| **Consola de administração** | ✅ Abrangente | ❌ Não | O Headscale recorre à linha de comandos ou à API |
-| **Acesso para vários administradores** | ✅ Sim | ⚠️ Manual | O Headscale exige uma implementação personalizada |
+| Funcionalidade | Tailscale | Headscale v0.29.9 |
+| --- | --- | --- |
+| **Administração** | Consola de administração alojada e API REST | Linha de comandos do servidor e API REST e gRPC. As interfaces web da comunidade são projetos separados |
+| **Clientes móveis** | Tailscale para Android e iOS | As mesmas aplicações configuradas para um servidor de coordenação personalizado |
+| **Registos de fluxos de rede** | Disponíveis nos planos elegíveis | Sem suporte. Use os registos do servidor e dos clientes para diagnóstico |
+
+Consulte a [documentação da API do Headscale](https://headscale.net/stable/ref/api/) e os [registos de fluxos de rede do Tailscale](https://tailscale.com/docs/features/logging/network-flow-logs).
 
 ### Funcionalidades avançadas
 
-| Funcionalidade | Tailscale | Headscale | Observações |
-|---------|-----------|-----------|-------|
-| **Tailscale SSH** | ✅ Sim | ⚠️ Apenas como servidor | Os nós do Headscale só funcionam como servidores SSH |
-| **Taildrop (partilha de ficheiros)** | ✅ Sim | ⚠️ Incompleto | Suporte limitado do Taildrop no Headscale |
-| **Funnel (entrada de tráfego público)** | ✅ Sim | ❌ Não | Expõe serviços à Internet pública |
-| **Serve (partilha privada)** | ✅ Sim | ❌ Não | Partilha serviços dentro da tailnet |
-| **Recolha de informações sobre serviços** | ✅ Sim | ❌ Limitada | Permite descobrir serviços na rede |
-| **Tailscale DERP** | ✅ Rede global | ⚠️ Integrado | O Headscale inclui DERP e permite usar uma configuração personalizada |
-| **Servidores DERP personalizados** | ✅ Sim | ✅ Sim | Ambos suportam servidores de retransmissão personalizados |
-| **Extensão Docker** | ✅ Sim | ❌ Não | Extensão Docker do Tailscale para redes de contentores |
+| Funcionalidade | Tailscale | Headscale v0.29.9 |
+| --- | --- | --- |
+| **Tailscale SSH** | Suportado em clientes compatíveis | Suportado. Verifique a plataforma cliente e a política SSH |
+| **Taildrop e Taildrive** | Suportados | Suportados |
+| **Serve e Funnel** | Partilha privada com Serve e pública com Funnel | Nenhuma das duas funcionalidades está disponível nesta versão |
+| **DERP** | Mapa de retransmissores do Tailscale com opções para retransmissores personalizados | Mapa de retransmissores do Tailscale por predefinição, com opção de DERP integrado ou personalizado |
+| **Peer Relay** | Requer um dispositivo retransmissor configurado e acessível | Suportado com clientes compatíveis e uma política de retransmissão |
 
 ______
 
@@ -132,34 +118,11 @@ ______
 
 ### Preços do Tailscale
 
-| Plano | Custo mensal | Custo anual | Dispositivos | Funcionalidades |
-|------|-------------|-------------|---------|----------|
-| **Personal** | $0 | $0 | Até 100 | 1 utilizador, funcionalidades básicas, suporte da comunidade |
-| **Personal Pro** | $6 por utilizador por mês | $48 por utilizador por ano | Ilimitados | Vários utilizadores, encaminhamento de sub-redes, ACLs |
-| **Team** | $10 por utilizador por mês | $100 por utilizador por ano | Ilimitados | Consola de administração, registos de auditoria, SSO |
-| **Business** | $15 por utilizador por mês | $150 por utilizador por ano | Ilimitados | ACLs avançadas, grupos de utilizadores, suporte prioritário |
-| **Enterprise** | A partir de $18 por utilizador por mês | Personalizado | Ilimitados | Tailnet Lock, SAML, suporte dedicado, SLA |
-
-**Nota:** O plano gratuito Personal do Tailscale suporta até 100 dispositivos para uso pessoal, um limite bastante generoso para laboratórios domésticos e pequenas implementações.
+Consulte o plano atual para verificar os limites de utilizadores e recursos, as funcionalidades disponíveis e a faturação. O plano **Personal** é gratuito para uso pessoal. Inclui até seis utilizadores, um número ilimitado de dispositivos de utilizador e uma quota própria para recursos com etiquetas. Dimensione as instalações pagas de acordo com o plano aplicável. [Preços do Tailscale](https://tailscale.com/pricing)
 
 ### Custos do Headscale
 
-O Headscale é **gratuito e de código aberto**, mas tem custos de infraestrutura:
-
-| Recurso | Intervalo de custo mensal | Observações |
-|----------|-------------------|-------|
-| **VPS pequeno** (1 CPU, 1 GB de RAM) | $5-10 | Adequado para menos de 50 dispositivos |
-| **VPS médio** (2 CPUs, 4 GB de RAM) | $15-25 | Adequado para 50-200 dispositivos |
-| **VPS grande** (4 CPUs, 8 GB de RAM) | $40-80 | Adequado para 200 a mais de 1 000 dispositivos |
-| **Nome de domínio** | $10-15 por ano | Para certificados TLS |
-| **Largura de banda** | Normalmente incluída | Consulte os limites do fornecedor do VPS |
-| **Tempo necessário** | Variável | Configuração, manutenção e atualizações |
-
-**Custo total de propriedade (100 utilizadores):**
-- **Tailscale:** $0 (plano gratuito) ou $1 000-1 800 por mês (planos pagos)
-- **Headscale:** $15-30 por mês + 5-10 horas de configuração + 2-5 horas de manutenção por mês
-
-**Ponto de equilíbrio:** Para organizações com mais de 3-5 utilizadores pagos, o Headscale compensa se atribuir ao seu tempo um valor inferior a $50 por hora.
+O Headscale não cobra pela licença de software. Reserve orçamento para **alojamento, largura de banda dos retransmissores, monitorização, cópias de segurança e tempo da equipa**. Inclua a recuperação e qualquer infraestrutura de identidade ou retransmissão independente na comparação do custo total.
 
 ______
 
@@ -167,28 +130,15 @@ ______
 
 ### Latência e débito
 
-O Tailscale e o Headscale usam WireGuard no plano de dados, pelo que **o desempenho das ligações diretas entre pares é idêntico**:
+As **ligações diretas** transportam o tráfego WireGuard entre pares por UDP. Com os mesmos dispositivos, versões do cliente e condições de rede, a troca do servidor de coordenação por si só não permite prever uma diferença de velocidade. O processador dos dispositivos, a capacidade do percurso e as condições da rede influenciam o resultado. Os percursos diretos costumam ter menor latência e maior débito, pois evitam a passagem pelo retransmissor. [Tipos de ligação no Tailscale](https://tailscale.com/docs/reference/connection-types)
 
-| Métrica | Tailscale | Headscale |
-|--------|-----------|-----------|
-| **Latência adicional entre pares** | <1 ms | <1 ms |
-| **Débito entre pares** | Próximo do nativo (~900 Mbps numa ligação de 1 Gbps) | Próximo do nativo |
-| **Débito do tráfego retransmitido (DERP)** | 50-300 Mbps | 10-200 Mbps (depende do seu servidor) |
-| **Latência do tráfego retransmitido** | +10-50 ms | +5-100 ms (depende da localização) |
-| **Estabelecimento da ligação** | 100-500 ms | 200-800 ms |
-| **Propagação de atualizações às políticas de ACL** | <5 segundos | <30 segundos |
+As **ligações por retransmissão** transportam o mesmo tráfego cifrado de ponta a ponta através de outro dispositivo. Os clientes Tailscale começam normalmente por **DERP** e depois tentam uma ligação direta por UDP. Se falhar, usam um **Peer Relay** configurado e acessível, quando disponível. Caso contrário, continuam a usar DERP. A distância, a largura de banda disponível e a carga do retransmissor afetam a latência e o débito. O Headscale usa o mapa DERP do Tailscale por predefinição. Também pode adicionar retransmissores integrados ou personalizados. Se remover todos os outros retransmissores, um único servidor DERP integrado torna-se um ponto único de falha. [Configuração DERP no Headscale](https://headscale.net/stable/ref/derp/)
 
-**Diferença principal:** O Tailscale opera uma rede global de retransmissão DERP com servidores em todo o mundo. Isto melhora o desempenho quando as ligações diretas falham. O DERP integrado do Headscale corre no seu servidor, pelo que a latência poderá ser maior se a infraestrutura estiver concentrada numa só região.
+Para comparar os percursos, execute `tailscale ping <peer>` e consulte `tailscale status` durante a transferência. Uma resposta inicial por DERP seguida de uma resposta direta indica uma mudança de percurso. Repita a mesma transferência com os mesmos dispositivos, versões do cliente e sentido. Registe separadamente o tempo de ida e volta e o débito de cada percurso confirmado. Se o tráfego continuar a passar por um retransmissor, execute `tailscale netcheck` nos dois dispositivos. [Referência da linha de comandos do Tailscale](https://tailscale.com/docs/reference/tailscale-cli)
 
 ### Escalabilidade
 
-| Aspeto | Tailscale | Headscale |
-|--------|-----------|-----------|
-| **Número máximo de nós** | Mais de 100 000 (testado) | ~5 000 (segundo relatos da comunidade) |
-| **Número de nós recomendado** | Ilimitado | <1 000 para um único servidor |
-| **Pedidos por minuto (RPM) do plano de controlo** | Altamente otimizado | Depende das especificações do servidor |
-| **Memória por nó** | Não aplicável (serviço gerido) | ~1-5 MB (no servidor) |
-| **Base de dados** | PostgreSQL (gerido) | SQLite ou PostgreSQL |
+O Headscale recomenda **SQLite**. O suporte para PostgreSQL está em modo de manutenção. Dimensione a instalação com um piloto que reflita o número de nós, as alterações de rota, a substituição de dispositivos e o tráfego retransmitido. [Perguntas frequentes sobre o Headscale](https://headscale.net/stable/about/faq/)
 
 ______
 
@@ -196,26 +146,15 @@ ______
 
 ### Segurança da infraestrutura
 
-| Aspeto | Tailscale | Headscale | Avaliação |
-|--------|-----------|-----------|------------|
-| **Confiança no servidor de coordenação** | Tem de confiar na Tailscale Inc. | Controla o servidor | O Headscale oferece maior privacidade |
-| **Chaves de encriptação** | Os dispositivos geram as chaves e nunca as enviam ao Tailscale | Os dispositivos geram as chaves e nunca as enviam ao servidor | ✅ Ambos excelentes |
-| **Segurança do plano de dados** | WireGuard (excelente) | WireGuard (excelente) | ✅ Ambos excelentes |
-| **Segurança do plano de controlo** | HTTPS + atestação | HTTPS + equivalente opcional ao Tailnet Lock | ⚠️ O Tailscale é ligeiramente mais robusto |
-| **Histórico de auditoria** | Registos abrangentes | Registos básicos | ⚠️ O Tailscale é superior |
-| **Programa de recompensas por vulnerabilidades** | ✅ Sim | ❌ Não | O Tailscale já pagou a investigadores de segurança |
-| **Certificações de segurança** | SOC 2 Tipo II | Não aplicável | O Tailscale está preparado para uso empresarial |
+| Aspeto | Tailscale | Headscale |
+| --- | --- | --- |
+| **Segurança do servidor de coordenação** | O Tailscale mantém o serviço alojado | Proteja o servidor, o TLS, a configuração e o acesso administrativo |
+| **Tráfego entre pares** | O WireGuard cifra os dados de ponta a ponta | A mesma cifragem WireGuard nos clientes |
+| **Autorização de nós** | O Tailnet Lock acrescenta assinaturas de nós de confiança quando ativado | O Tailnet Lock não é suportado |
 
 ### Considerações de privacidade
 
-| Aspeto de privacidade | Tailscale | Headscale |
-|----------------|-----------|-----------|
-| **Visibilidade dos metadados** | O Tailscale tem acesso aos nomes dos dispositivos, aos endereços IP e aos metadados das ligações | Controla todos os metadados |
-| **Visibilidade do tráfego** | ❌ Sem acesso ao tráfego (encriptado) | ❌ Sem acesso ao tráfego (encriptado) |
-| **Requisitos de conformidade** | Sujeito à jurisdição dos EUA | Sujeito à jurisdição do seu servidor |
-| **Localização dos dados** | Infraestrutura na nuvem do Tailscale | Centro de dados à sua escolha |
-
-**Veredito:** Ambas as soluções oferecem **encriptação excelente e uma arquitetura de conhecimento zero** para o tráfego propriamente dito. O Headscale oferece maior **privacidade**, pois controla todos os metadados. O Tailscale oferece maiores **garantias de segurança** através de certificações, auditorias e recompensas por vulnerabilidades.
+O Headscale permite escolher onde guarda a **base de dados de coordenação**. Considere também os metadados tratados pelo seu fornecedor de identidade, pelo fornecedor de infraestrutura e pelos retransmissores de terceiros que usar. Por exemplo, o mapa DERP predefinido ainda encaminha os clientes para os retransmissores do Tailscale quando precisam de DERP. Os pares cifram os dados de ponta a ponta nos percursos diretos e retransmitidos. [Configuração DERP no Headscale](https://headscale.net/stable/ref/derp/) · [Tipos de ligação no Tailscale](https://tailscale.com/docs/reference/connection-types)
 
 ______
 
@@ -261,7 +200,7 @@ sudo tailscale up
 **Exemplo de instalação do Headscale (Ubuntu):**
 ```bash
 # Instalar o Headscale
-curl -fsSL https://pkgs.headscale.net/headscale_<VERSION>_linux_amd64.deb -o headscale.deb
+curl -fsSL https://github.com/juanfont/headscale/releases/download/v0.29.9/headscale_0.29.9_linux_amd64.deb -o headscale.deb
 sudo apt install ./headscale.deb
 
 # Configurar o Headscale
@@ -278,6 +217,8 @@ headscale users create myuser
 sudo tailscale up --login-server=https://headscale.example.com
 ```
 
+Para registar um dispositivo sem OIDC, abra o URL de registo apresentado pelo cliente e aprove o dispositivo no servidor. [Autenticação web no Headscale](https://headscale.net/stable/ref/registration/#web-authentication)
+
 **Mais fácil de configurar:** A configuração inicial do **Tailscale** é muito mais simples.
 
 ______
@@ -286,38 +227,17 @@ ______
 
 ### Gestão diária
 
-| Tarefa | Tailscale | Headscale | Vencedor |
-|------|-----------|-----------|--------|
-| **Adicionar um dispositivo** | Clique na ligação e autentique-se | Gere uma chave de autenticação ou autentique-se na web | Tailscale (mais fácil) |
-| **Atualizar ACLs** | Edite na interface web, com efeito imediato | Edite o ficheiro e recarregue a configuração | Tailscale (mais fácil) |
-| **Consultar o estado das ligações** | Painel web | Linha de comandos ou interface da comunidade | Tailscale (mais fácil) |
-| **Resolver problemas** | Registos detalhados no painel | Registos do servidor e dos clientes | Tailscale (mais fácil) |
-| **Atualizar o software** | Atualizações automáticas | Atualizações manuais no servidor | Tailscale (mais fácil) |
-| **Criar cópias de segurança da configuração** | Automático | Manual (base de dados e configuração) | Tailscale (mais fácil) |
-| **Recuperar de uma falha grave** | Automático | Restauro manual a partir de uma cópia de segurança | Tailscale (mais fácil) |
+| Tarefa | Tailscale | Headscale |
+| --- | --- | --- |
+| **Atualizações** | O Tailscale atualiza o plano de controlo alojado. Gira as atualizações dos clientes e dispositivos | Atualize o Headscale, o servidor e os clientes |
+| **Cópias de segurança** | O Tailscale gere as cópias de segurança da plataforma. Guarde cópias da política da tailnet e das definições da instalação | Guarde cópias da base de dados, da configuração, das políticas e das chaves do servidor |
+| **Recuperação** | O Tailscale recupera o serviço. Restabeleça o acesso ao fornecedor de identidade, recupere os dispositivos e verifique as rotas e as políticas | Recupere o estado da coordenação e os retransmissores que aloja, depois verifique os clientes, as rotas e as políticas |
 
 ### Trabalho de manutenção
 
-**Tailscale (serviço gerido):**
-- ✅ Sem manutenção do servidor
-- ✅ Atualizações e correções de segurança automáticas
-- ✅ Redundância e comutação em caso de falha integradas
-- ✅ Suporte profissional disponível
-- ❌ Depende da disponibilidade do serviço Tailscale
+**Tailscale.** Guarde uma cópia da política da tailnet e um plano de recuperação para o fornecedor de identidade, os dispositivos, os encaminhadores de sub-rede e os nós de saída. Durante uma falha de coordenação, os dispositivos ativos com estado em cache e chaves válidas poderão continuar a contactar pares conhecidos. Os novos registos e as alterações às políticas dependem do serviço de coordenação. [Documentação sobre a política da tailnet](https://tailscale.com/docs/features/tailnet-policy-file) · [Comportamento durante uma falha de coordenação do Tailscale](https://tailscale.com/docs/reference/coordination-server-down) · [Segurança da plataforma Tailscale](https://tailscale.com/security)
 
-**Headscale (alojamento próprio):**
-- ⚠️ Atualizações do sistema operativo do servidor e correções de segurança (mensais)
-- ⚠️ Atualizações do Headscale (a cada 1-3 meses)
-- ⚠️ Cópias de segurança da base de dados (recomendam-se cópias diárias)
-- ⚠️ Renovação de certificados TLS (automatizada com o Let's Encrypt)
-- ⚠️ Configuração da monitorização e dos alertas
-- ⚠️ Diagnóstico e resolução de problemas quando surgem
-- ✅ Controlo total da infraestrutura
-- ✅ Sem dependência de serviços de terceiros
-
-**Estimativa de tempo mensal:**
-- **Tailscale:** 30 minutos (rever políticas e adicionar utilizadores)
-- **Headscale:** 2-5 horas (atualizações, monitorização e resolução de problemas)
+**Headscale.** Antes de atualizar, pare o serviço e guarde uma cópia da base de dados e da configuração fora do servidor. Inclua os ficheiros de políticas e as chaves do servidor guardados separadamente, bem como os segredos TLS ou OIDC fora dos diretórios habituais. Siga a ordem documentada das versões menores estáveis, use a correção mais recente de cada uma e consulte as notas de versão para identificar alterações na configuração. Teste o restauro de um estado coerente da base de dados e da configuração antes de depender da cópia. Após a recuperação, verifique o registo, as regras de acesso, as rotas, o DNS e uma ligação por retransmissão. [Guia de atualização e cópias de segurança do Headscale](https://headscale.net/stable/setup/upgrade/)
 
 ______
 
@@ -325,29 +245,11 @@ ______
 
 ### Escolha o Tailscale se:
 
-✅ **Quer a configuração mais rápida** - 5 minutos entre criar a conta e ter a rede a funcionar\
-✅ **Tem menos de 100 dispositivos** - O plano gratuito cobre o uso pessoal e em pequenas empresas\
-✅ **Dá prioridade à facilidade de utilização** - Interface web e experiência de utilização entre as melhores da categoria\
-✅ **Precisa de funcionalidades empresariais** - SSO, registos de auditoria, Tailnet Lock e verificações de postura de segurança\
-✅ **Valoriza o seu tempo** - Sem trabalho de manutenção e com atualizações automáticas\
-✅ **Precisa de disponibilidade garantida** - O Tailscale oferece um SLA de 99,99% de disponibilidade (Enterprise)\
-✅ **Quer aplicações móveis oficiais** - Aplicações nativas para iOS e Android com todas as funcionalidades\
-✅ **Precisa de suporte profissional** - Os planos pagos incluem suporte prioritário\
-✅ **A conformidade é importante** - Certificação SOC 2 Tipo II\
-✅ **Representa uma entidade comercial** - Preços simples por utilizador, sem custos ocultos\
+Escolha o **Tailscale** se pretende que o fornecedor opere o plano de controlo, se precisa de funcionalidades como Tailnet Lock ou Funnel ou se necessita de um contrato de suporte comercial. Confirme as condições do plano e atribua a alguém a responsabilidade pelas atualizações dos clientes e pela recuperação dos dispositivos.
 
 ### Escolha o Headscale se:
 
-✅ **Exige soberania total sobre os dados** - Todos os metadados ficam na sua infraestrutura\
-✅ **Tem requisitos de privacidade ou conformidade** - Os dados têm de permanecer em jurisdições específicas\
-✅ **Tem experiência técnica** - Sente-se à vontade com a administração de sistemas Linux, o Docker e a resolução de problemas\
-✅ **Tem mais de 10 utilizadores pagos** - As poupanças tornam-se significativas à medida que o número de utilizadores cresce\
-✅ **Quer aprender** - Bom projeto para perceber como funcionam as VPNs em malha\
-✅ **Prefere código aberto** - Pode auditar o código, contribuir com correções e personalizá-lo\
-✅ **Tem um orçamento limitado** - Custos recorrentes reduzidos ($5-30 por mês pelo servidor)\
-✅ **Já dispõe de infraestrutura** - Pode implementar o Headscale em Kubernetes ou nas máquinas virtuais existentes\
-✅ **Precisa de uma API gRPC** - O Headscale oferece gRPC para automação avançada\
-✅ **Já aloja os seus próprios serviços** - Integra-se no seu ecossistema de alojamento próprio\
+Escolha o **Headscale** se pretende alojar a base de dados de coordenação e tem um operador responsável por aplicar correções ao servidor, manter o acesso aos retransmissores e testar a recuperação. Antes de migrar, teste cada funcionalidade e plataforma cliente de que precisa.
 
 ### Abordagem híbrida: use ambas as soluções
 
@@ -377,7 +279,6 @@ ______
 **Desafios:**
 - Não existe uma ferramenta de migração automática
 - Tem de voltar a autenticar todos os dispositivos
-- Algumas funcionalidades (Funnel, Serve, Taildrop) não funcionarão da mesma forma
 - A sintaxe das ACLs é compatível, mas exige testes
 
 **Tempo necessário:** 5-20 horas, consoante a complexidade
@@ -389,7 +290,7 @@ ______
 **Processo:**
 1. Crie uma conta no Tailscale e configure as ACLs
 2. Instale os clientes Tailscale (é possível substituir os clientes existentes no mesmo dispositivo)
-3. Migre os dispositivos executando `tailscale up` sem indicar um servidor personalizado
+3. Inicie sessão em cada dispositivo na tailnet alojada de destino. Nas plataformas com uma linha de comandos compatível, use `tailscale login --login-server=https://controlplane.tailscale.com`
 4. Verifique as ligações e os controlos de acesso
 5. Desative o servidor Headscale
 
@@ -435,45 +336,6 @@ ______
 
 ______
 
-## Testes de desempenho em condições reais (2026)
-
-Com base em testes da comunidade e resultados de desempenho publicados:
-
-### Testes de débito (entre pares)
-
-| Cenário | Tailscale | Headscale | Referência (sem VPN) |
-|----------|-----------|-----------|-------------------|
-| **LAN gigabit** | 940 Mbps | 940 Mbps | 945 Mbps |
-| **WAN (100 Mbps)** | 98 Mbps | 98 Mbps | 100 Mbps |
-| **WAN (fibra de 1 Gbps)** | 920 Mbps | 920 Mbps | 950 Mbps |
-| **Intercontinental (DERP)** | 180 Mbps | 95 Mbps | Não aplicável |
-
-**Análise:** O desempenho das ligações diretas entre pares é idêntico. O Tailscale obtém melhores resultados nas ligações retransmitidas graças à infraestrutura da sua rede global DERP.
-
-### Testes de latência
-
-| Cenário | Tailscale | Headscale | Referência |
-|----------|-----------|-----------|----------|
-| **Ping na LAN** | 1,2 ms | 1,2 ms | 0,8 ms |
-| **WAN regional (100 milhas)** | 15 ms | 15 ms | 12 ms |
-| **Entre regiões do mesmo país** | 48 ms | 48 ms | 45 ms |
-| **Intercontinental (ligação direta)** | 155 ms | 155 ms | 152 ms |
-| **Intercontinental (DERP)** | 185 ms | 220 ms | Não aplicável |
-
-**Análise:** Ambas as soluções acrescentam pouca latência (~1-2 ms) às ligações diretas. A latência do DERP no Headscale varia consoante a localização do servidor.
-
-### Utilização de recursos
-
-| Métrica | Cliente Tailscale | Cliente Headscale | Servidor Headscale |
-|--------|------------------|------------------|------------------|
-| **Utilização de RAM (em repouso)** | 80-120 MB | 80-120 MB | 50-200 MB (varia com o número de nós) |
-| **Utilização de RAM (em atividade)** | 120-200 MB | 120-200 MB | 100-500 MB |
-| **Utilização de CPU (em repouso)** | <1% | <1% | <1% |
-| **Utilização de CPU (em atividade)** | 5-15% | 5-15% | 3-20% (depende do número de nós) |
-| **Espaço em disco** | 100-500 MB | 100-500 MB | 100 MB a 2 GB (base de dados) |
-
-______
-
 ## Exemplos de configuração avançada
 
 ### Headscale com Docker Compose
@@ -482,7 +344,7 @@ ______
 version: '3'
 services:
   headscale:
-    image: headscale/headscale:0.28.0
+    image: headscale/headscale:0.29.9
     container_name: headscale
     restart: unless-stopped
     ports:
@@ -550,7 +412,7 @@ ______
 | Problema | Solução |
 |---------|----------|
 | **Não é possível estabelecer ligação com o servidor de coordenação** | Verifique a firewall e a ligação à Internet |
-| **A ligação direta falha** | Normalmente, o Tailscale passa a usar o DERP de forma automática. Verifique as definições de NAT |
+| **A ligação direta falha** | Verifique ambos os dispositivos com `tailscale netcheck`. Use `tailscale status` para identificar o percurso retransmitido em uso |
 | **Latência elevada** | Confirme que a ligação foi estabelecida diretamente, sem retransmissão |
 | **Chave expirada** | Volte a autenticar-se ou desative a expiração da chave na consola de administração |
 | **A ACL bloqueia o tráfego** | Reveja as regras de ACL e teste a configuração |
@@ -564,7 +426,7 @@ ______
 | **A retransmissão DERP não funciona** | Confirme que a porta STUN (3478/udp) está aberta e verifique a configuração do DERP |
 | **Os nós ficam offline após o reinício** | Confirme que os clientes estão configurados para arrancar com o sistema |
 | **As alterações às ACLs não têm efeito** | Recarregue o Headscale com `systemctl reload headscale` |
-| **Base de dados corrompida** | Restaure a partir de uma cópia de segurança e considere usar PostgreSQL em produção |
+| **Base de dados corrompida** | Restaure a base de dados e a configuração correspondente a partir de uma cópia de segurança verificada |
 
 ### Comandos de diagnóstico
 
@@ -578,7 +440,6 @@ tailscale debug derp
 # Diagnóstico do Headscale
 headscale nodes list
 headscale nodes list-routes
-headscale debug routes
 journalctl -u headscale -f  # Ver registros
 ```
 
@@ -592,7 +453,7 @@ ______
 2. **Aplique o princípio do menor privilégio** - Conceda apenas o acesso necessário nas ACLs
 3. **Etiquete os nós de infraestrutura** - Separe os dispositivos dos utilizadores dos servidores
 4. **Ative a MFA** - Exija autenticação multifator no início de sessão
-5. **Monitorize os registos de acesso** - Reveja regularmente os padrões de ligação
+5. **Consulte os registos** - Consulte os registos de auditoria e diagnóstico disponíveis na sua instalação
 6. **Mantenha os clientes atualizados** - Aplique prontamente as correções de segurança
 
 ### Segurança específica do Headscale
@@ -607,57 +468,9 @@ ______
 
 ______
 
-## Roteiro e desenvolvimento futuro
-
-### Roteiro do Tailscale (2026)
-
-Segundo declarações públicas do Tailscale:
-- ✅ **Lançado:** Aperture (gateway para a governação de IA) e verificações de postura de segurança melhoradas
-- 🚧 **Em desenvolvimento:** Deteção avançada de ameaças e suporte para mais plataformas
-- 📋 **Planeado:** Modo exclusivo para IPv6, melhorias de observabilidade e mais integrações
-
-### Estado do Headscale (2026)
-
-Com base nos marcos do GitHub e nas discussões da comunidade:
-- ✅ **Adicionado recentemente:** Autenticação OIDC, melhorias no DERP e melhor suporte de ACLs
-- 🚧 **Em desenvolvimento:** Melhorias no Taildrop e na integração com interfaces web
-- 📋 **Pedidos da comunidade:** Equivalente ao Funnel/Serve, registos avançados e modo de alta disponibilidade
-
-**Avaliação da maturidade:**
-- **Tailscale:** Adequado para ambientes de produção e para uso empresarial, com mais de 5 anos de desenvolvimento
-- **Headscale:** Pronto para produção em casos de uso básicos, em desenvolvimento ativo e orientado pela comunidade
-
-______
-
 ## Conclusão
 
-O **Tailscale** e o **Headscale** oferecem excelentes funcionalidades de VPN em malha com WireGuard, mas destinam-se a públicos e casos de uso diferentes.
-
-**Escolha o Tailscale se:**
-- Valoriza a simplicidade e quer começar a trabalhar em poucos minutos
-- Faz parte de uma pequena equipa (menos de 100 dispositivos) que beneficiaria de um plano gratuito generoso
-- Precisa de funcionalidades empresariais como SSO, registos de auditoria e suporte profissional
-- Prefere um serviço gerido ao alojamento próprio
-- As certificações de conformidade (SOC 2) são importantes
-
-**Escolha o Headscale se:**
-- Exige controlo total da sua infraestrutura e dos metadados
-- Tem experiência técnica e gosta de alojar os seus próprios serviços
-- A redução de custos é essencial (mais de 10 utilizadores pagos = poupança significativa)
-- A soberania dos dados e a privacidade são prioritárias
-- Prefere soluções de código aberto que possa auditar e personalizar
-
-**Principais recomendações para 2026:**
-
-1. **Startups e PME:** Comece pelo **plano gratuito do Tailscale**. É imbatível para 0-100 dispositivos.
-2. **TI empresarial:** O **Tailscale Enterprise**, com SSO e suporte, oferece o melhor custo total de propriedade quando se tem em conta o tempo da equipa.
-3. **Utilizadores que valorizam a privacidade:** O **Headscale** oferece o máximo controlo e privacidade.
-4. **Entusiastas com laboratórios domésticos:** O **Headscale** é uma excelente oportunidade para aprender.
-5. **Organizações com uma abordagem híbrida:** Use **Tailscale em produção** e **Headscale em desenvolvimento e testes**.
-
-Qualquer que seja a escolha, terá acesso ao WireGuard, uma das melhores tecnologias para redes modernas e seguras. A decisão depende das suas prioridades: **comodidade vs. controlo**, **serviço gerido vs. alojamento próprio** e **custo vs. funcionalidades**.
-
-Para a maioria das organizações em 2026, **o serviço gerido do Tailscale** oferece o melhor equilíbrio entre funcionalidades, facilidade de utilização e custo. Para organizações com requisitos específicos de soberania dos dados, privacidade ou custos, **o Headscale é uma alternativa atrativa com alojamento próprio**.
+Escolha o **Tailscale** para ter a coordenação gerida ou o **Headscale** para assumir a coordenação e a recuperação. Decida com base nas funcionalidades de que precisa e nos percursos usados pelos seus dispositivos. Antes da mudança, teste uma ligação representativa a partir de cada rede.
 
 ______
 

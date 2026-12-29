@@ -1,7 +1,7 @@
 ---
 title: "Tailscale comparat cu Headscale"
 date: 2026-05-24
-lastmod: 2026-11-23
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Compară Tailscale și Headscale după modelul de găzduire, gestionarea identității, funcționalități, costuri, administrare și asistență pentru a alege un VPN de tip mesh bazat pe WireGuard, potrivit nevoilor tale."
@@ -14,9 +14,9 @@ coverCaption: ""
 
 ## Introducere
 
-**Tailscale** și **Headscale** oferă servere de coordonare pentru crearea de rețele VPN securizate de tip mesh, bazate pe [WireGuard](https://www.wireguard.com/). Tailscale este un serviciu comercial găzduit în cloud, cu un plan gratuit generos. Headscale este o alternativă cu sursă deschisă și găzduire proprie, care implementează protocolul de control Tailscale. Diferențele dintre cele două soluții contează când alegi o abordare potrivită pentru rețeaua organizației tale.
+**Tailscale** administrează serviciul de coordonare pentru rețeaua ta VPN de tip plasă, bazată pe [WireGuard](https://www.wireguard.com/). **Headscale** îți permite să rulezi propriul server de coordonare compatibil și să folosești în continuare clienții Tailscale pe dispozitive. Alegi între un serviciu administrat de furnizor și răspunderea directă pentru server, date și recuperare.
 
-Decizia principală este **cine controlează planul de control**. Alege Tailscale când gestionarea identității, administrarea și asistența oferite ca serviciu au prioritate. Evaluează Headscale dacă găzduirea proprie și controlul asupra datelor de coordonare justifică efortul suplimentar de administrare. Secțiunile de mai jos compară funcționalitățile, performanța, costurile, securitatea și întreținerea.
+Ambele configurații acceptă conexiuni directe între noduri. Dacă nodurile au nevoie de un releu, traseul traficului depinde de configurația releelor și de serverele la care au acces ambele dispozitive.
 
 ______
 
@@ -44,7 +44,7 @@ Un **VPN de tip mesh** stabilește conexiuni directe între dispozitive, fără 
 
 WireGuard este un protocol. Pentru a crea un VPN de tip mesh, ai nevoie de un **server de coordonare** (sau plan de control) care:
 - Gestionează autentificarea și autorizarea dispozitivelor
-- Distribuie cheile de criptare
+- Distribuie cheile publice ale nodurilor
 - Facilitează traversarea NAT și descoperirea celorlalte dispozitive
 - Gestionează politicile de control al accesului
 - Asigură rezoluția DNS în rețea
@@ -55,76 +55,62 @@ ______
 
 ## Tailscale și Headscale: prezentare generală
 
-| Aspect | Tailscale | Headscale |
-|--------|-----------|-----------|
-| **Tip** | SaaS comercial | Sursă deschisă, găzduire proprie |
-| **Licențiere** | Proprietar (cu plan gratuit) | Licență BSD cu 3 clauze |
-| **Găzduire** | În cloud (administrată de Tailscale) | Găzduire proprie (o administrezi tu) |
-| **Lansare inițială** | 2019 | 2020 |
-| **Responsabil principal de întreținere** | Tailscale Inc. | Juan Font și comunitatea |
-| **Stele pe GitHub** | Nu se aplică (sursă închisă) | Peste 38.900 (în 2026) |
-| **Complexitatea configurării** | Foarte scăzută (5 minute) | Moderată (30-60 de minute) |
-| **Cost lunar (100 de utilizatori)** | De la $0 (gratuit) la $18/utilizator (Enterprise) | Doar costul găzduirii serverului ($5-50/lună) |
-| **Compatibilitatea protocolului** | Protocolul Tailscale | Protocol compatibil cu Tailscale |
+| Criteriu | Tailscale | Headscale |
+| --- | --- | --- |
+| **Plan de control** | Tailscale găzduiește și întreține serviciul | Tu găzduiești și întreții serverul |
+| **Licențiere** | Serviciu găzduit cu componente client cu sursă deschisă | Server sub licența BSD 3-Clause |
+| **Aplicații client** | Clienți Tailscale | Clienți Tailscale compatibili |
+| **Domeniul rețelei** | Rețea tailnet administrată din consola de administrare | O rețea tailnet pentru fiecare server Headscale |
+| **Costuri** | Tarife de abonament și de utilizare, după caz | Găzduire, lățime de bandă și timpul echipei |
 
 ______
 
 ## Comparație detaliată a funcționalităților
 
+Tabelele compară serviciul găzduit de Tailscale cu **Headscale v0.29.9**. Verifică limitele abonamentului Tailscale și ale platformei client. Când implementezi Headscale, consultă documentația versiunii instalate pe server și testează clienții și politicile pe care intenționezi să le folosești. [Documentația funcțiilor Tailscale](https://tailscale.com/docs/features) · [Lista funcțiilor pentru Headscale v0.29.9](https://github.com/juanfont/headscale/blob/v0.29.9/docs/about/features.md)
+
 ### Funcționalități de bază ale rețelei
 
-| Funcționalitate | Tailscale | Headscale | Observații |
-|---------|-----------|-----------|-------|
-| **Rețea mesh bazată pe WireGuard** | ✅ Da | ✅ Da | Ambele folosesc WireGuard pentru toate conexiunile între dispozitive |
-| **Traversare automată NAT** | ✅ Da | ✅ Da | STUN/DERP pentru conexiuni fiabile |
-| **Rutare către subrețele** | ✅ Da | ✅ Da | Acces la rețelele din spatele unui gateway |
-| **Noduri de ieșire** | ✅ Da | ✅ Da | Direcționează tot traficul de internet printr-un nod |
-| **MagicDNS** | ✅ Da | ✅ Da | Rezoluția numelor în rețeaua mesh |
-| **DNS divizat** | ✅ Da | ✅ Da | Folosește setări DNS distincte pentru anumite domenii |
-| **Rutare cu disponibilitate ridicată** | ✅ Da | ✅ Da | Comutare automată între rute în caz de defecțiune |
-| **Suport IPv6** | ✅ Complet | ✅ Complet | Adresare IPv6 completă în rețeaua mesh |
-| **Suport multicast** | ❌ Nu | ❌ Nu | Niciuna dintre soluții nu acceptă momentan multicast |
+| Funcție | Tailscale | Headscale v0.29.9 |
+| --- | --- | --- |
+| **Rețea de tip plasă WireGuard și traversarea NAT** | Disponibile | Disponibile prin clienții Tailscale |
+| **Rutere de subrețea și noduri de ieșire** | Disponibile | Disponibile |
+| **Comutarea rutelor în caz de defecțiune** | Rutere redundante anunță același prefix | Comutare la o rută cu același prefix. Planifică separat recuperarea serverului de control |
+| **MagicDNS și DNS divizat** | Disponibile | Disponibile, cu posibilitatea de a adăuga înregistrări DNS |
+| **IPv4 și IPv6** | Disponibile | Disponibile |
+
+Consultă [comutarea rutelor în caz de defecțiune în Headscale](https://headscale.net/stable/ref/routes/#high-availability).
 
 ### Controlul accesului și securitate
 
-| Funcționalitate | Tailscale | Headscale | Observații |
-|---------|-----------|-----------|-------|
-| **Motor ACL** | ✅ Avansat | ✅ Compatibil | Headscale implementează sintaxa ACL a Tailscale |
-| **Controlul accesului pe bază de etichete** | ✅ Da | ✅ Da | Grupează dispozitivele cu etichete |
-| **Gestionarea utilizatorilor și a grupurilor** | ✅ Da | ✅ Da | Headscale folosește conceptul „users” |
-| **OpenID Connect (OIDC)** | ✅ Da | ✅ Da | Autentificare cu Google, Okta, Keycloak etc. |
-| **Autentificare SAML** | ✅ Da (Enterprise) | ❌ Nu | Disponibilă doar în Tailscale |
-| **Tailnet Lock** | ✅ Da | ❌ Nu | Împiedică utilizarea serverelor de coordonare neautorizate |
-| **Verificarea stării de securitate** | ✅ Da (beta) | ❌ Nu | Verifică dacă dispozitivele respectă cerințele înainte de a acorda acces |
-| **Acces la cerere** | ✅ Da | ❌ Nu | Permisiuni sporite temporar |
-| **Jurnale de audit** | ✅ Detaliate | ⚠️ De bază | Tailscale oferă jurnale detaliate |
+| Funcție | Tailscale | Headscale v0.29.9 |
+| --- | --- | --- |
+| **Liste de control al accesului (ACL), Grants și etichete** | Disponibile | Disponibile, cu limite privind sintaxa politicilor |
+| **Furnizor de identitate** | Autentificare gestionată prin furnizorii compatibili | Înregistrare prin OIDC. Informațiile despre grupuri transmise prin OIDC nu completează grupurile din ACL |
+| **Reguli bazate pe starea de securitate a dispozitivelor** | Atributele disponibile depind de abonament | Indisponibile |
+| **Tailnet Lock** | Disponibil | Indisponibil |
+
+Consultă [limitele politicilor Headscale](https://headscale.net/stable/ref/policy/), [suportul OIDC în Headscale](https://headscale.net/stable/ref/oidc/) și [Tailnet Lock în Tailscale](https://tailscale.com/docs/features/tailnet-lock).
 
 ### Gestionare și administrare
 
-| Funcționalitate | Tailscale | Headscale | Limitări |
-|---------|-----------|-----------|-------------|
-| **Interfață web** | ✅ Oficială | ⚠️ Dezvoltată de comunitate | Headscale are mai multe interfețe dezvoltate de comunitate |
-| **Administrare din linia de comandă** | ✅ Da | ✅ Da | Ambele oferă instrumente complete pentru linia de comandă |
-| **API REST** | ✅ Da | ✅ Da | Automatizează sarcinile de administrare |
-| **API gRPC** | ❌ Nu | ✅ Da | Headscale oferă gRPC pentru control la distanță |
-| **Furnizor Terraform** | ✅ Oficial | ❌ Nu | Integrare cu infrastructura definită prin cod |
-| **Operator Kubernetes** | ✅ Oficial | ⚠️ Dezvoltat de comunitate | Operator comunitar pentru Headscale |
-| **Aplicații mobile** | ✅ iOS, Android | ✅ Compatibile | Folosește aplicațiile Tailscale cu un server Headscale |
-| **Consolă de administrare** | ✅ Completă | ❌ Nu | Headscale se bazează pe CLI și API |
-| **Acces pentru mai mulți administratori** | ✅ Da | ⚠️ Manual | Headscale necesită o implementare personalizată |
+| Funcție | Tailscale | Headscale v0.29.9 |
+| --- | --- | --- |
+| **Administrare** | Consolă de administrare găzduită și API REST | Linie de comandă a serverului, API REST și API gRPC. Interfețele web ale comunității sunt proiecte separate |
+| **Clienți mobili** | Tailscale pentru Android și iOS | Aceleași aplicații, configurate pentru un server de coordonare propriu |
+| **Jurnale ale fluxurilor de rețea** | Disponibile pentru abonamentele eligibile | Indisponibile. Pentru diagnosticare, folosește jurnalele serverului și ale clienților |
+
+Consultă [documentația API pentru Headscale](https://headscale.net/stable/ref/api/) și [jurnalele fluxurilor de rețea în Tailscale](https://tailscale.com/docs/features/logging/network-flow-logs).
 
 ### Funcționalități avansate
 
-| Funcționalitate | Tailscale | Headscale | Observații |
-|---------|-----------|-----------|-------|
-| **Tailscale SSH** | ✅ Da | ⚠️ Doar ca server | Nodurile Headscale pot funcționa doar ca servere SSH |
-| **Taildrop (partajarea fișierelor)** | ✅ Da | ⚠️ Incomplet | Suport limitat pentru Taildrop în Headscale |
-| **Funnel (acces public din internet)** | ✅ Da | ❌ Nu | Expune servicii pe internetul public |
-| **Serve (partajare privată)** | ✅ Da | ❌ Nu | Partajează servicii în rețeaua tailnet |
-| **Colectarea informațiilor despre servicii** | ✅ Da | ❌ Limitată | Descoperă serviciile din rețea |
-| **Tailscale DERP** | ✅ Rețea globală | ⚠️ Integrat | Headscale include DERP și permite folosirea unui server propriu |
-| **Servere DERP personalizate** | ✅ Da | ✅ Da | Ambele acceptă servere de retransmisie personalizate |
-| **Extensie Docker** | ✅ Da | ❌ Nu | Extensie Tailscale pentru conectarea containerelor Docker la rețea |
+| Funcție | Tailscale | Headscale v0.29.9 |
+| --- | --- | --- |
+| **Tailscale SSH** | Disponibil pe clienții compatibili | Disponibil. Verifică platforma client și politica SSH |
+| **Taildrop și Taildrive** | Disponibile | Disponibile |
+| **Serve și Funnel** | Partajare privată prin Serve și partajare publică prin Funnel | Ambele funcții sunt indisponibile în această versiune |
+| **DERP** | Lista releelor Tailscale, cu opțiunea de a folosi relee proprii | Lista releelor Tailscale în mod implicit, cu opțiunea de a folosi un releu DERP integrat sau propriu |
+| **Peer Relay** | Necesită un dispozitiv de retransmisie configurat și accesibil | Disponibil cu clienți compatibili și o politică de retransmisie |
 
 ______
 
@@ -132,34 +118,11 @@ ______
 
 ### Tarifele Tailscale
 
-| Plan | Cost lunar | Cost anual | Dispozitive | Funcționalități |
-|------|-------------|-------------|---------|----------|
-| **Personal** | $0 | $0 | Până la 100 | 1 utilizator, funcționalități de bază, asistență din partea comunității |
-| **Personal Pro** | $6/utilizator/lună | $48/utilizator/an | Nelimitat | Mai mulți utilizatori, rutare către subrețele, ACL-uri |
-| **Team** | $10/utilizator/lună | $100/utilizator/an | Nelimitat | Consolă de administrare, jurnale de audit, SSO |
-| **Business** | $15/utilizator/lună | $150/utilizator/an | Nelimitat | ACL-uri avansate, grupuri de utilizatori, asistență prioritară |
-| **Enterprise** | $18+/utilizator/lună | Personalizat | Nelimitat | Tailnet Lock, SAML, asistență dedicată, SLA |
-
-**Notă:** Planul gratuit Personal de la Tailscale acceptă până la 100 de dispozitive pentru uz personal. Limita este generoasă pentru laboratoarele de acasă și implementările mici.
+Verifică limitele pentru utilizatori și resurse, funcțiile disponibile și condițiile de facturare din abonamentul curent. Abonamentul **Personal** este gratuit pentru uz personal. Acesta include până la șase utilizatori, un număr nelimitat de dispozitive ale utilizatorilor și o cotă separată pentru resursele etichetate. Dimensionează implementările plătite după condițiile abonamentului aplicabil. [Tarifele Tailscale](https://tailscale.com/pricing)
 
 ### Costurile Headscale
 
-Headscale este **gratuit și cu sursă deschisă**, iar costurile de infrastructură îți revin:
-
-| Resursă | Interval de cost lunar | Observații |
-|----------|-------------------|-------|
-| **VPS mic** (1 CPU, 1GB RAM) | $5-10 | Potrivit pentru <50 de dispozitive |
-| **VPS mediu** (2 CPU, 4GB RAM) | $15-25 | Potrivit pentru 50-200 de dispozitive |
-| **VPS mare** (4 CPU, 8GB RAM) | $40-80 | Potrivit pentru 200-1000+ dispozitive |
-| **Nume de domeniu** | $10-15/an | Pentru certificate TLS |
-| **Lățime de bandă** | De obicei inclusă | Verifică limitele furnizorului VPS |
-| **Timp necesar** | Variabil | Configurare, întreținere, actualizări |
-
-**Cost total de deținere (100 de utilizatori):**
-- **Tailscale:** $0 (plan gratuit) sau $1.000-1.800/lună (planuri cu plată)
-- **Headscale:** $15-30/lună + 5-10 ore pentru configurare + 2-5 ore/lună pentru întreținere
-
-**Prag de rentabilitate:** Pentru organizațiile cu peste 3-5 utilizatori plătitori, Headscale devine rentabil dacă îți evaluezi timpul la mai puțin de $50/oră.
+Headscale nu percepe o taxă pentru licența software. Include în buget **găzduirea, lățimea de bandă a releelor, monitorizarea, copiile de rezervă și timpul echipei**. Când compari costul total, include și lucrările de recuperare și orice infrastructură separată de identitate sau retransmisie.
 
 ______
 
@@ -167,28 +130,15 @@ ______
 
 ### Latență și debit
 
-Atât Tailscale, cât și Headscale folosesc WireGuard pentru planul de date, astfel că **performanța conexiunilor directe între dispozitive este identică**:
+**Conexiunile directe** transportă traficul WireGuard de la un nod la altul prin UDP. Dacă păstrezi aceleași noduri, versiuni de client și condiții de rețea, schimbarea serverului de coordonare nu este suficientă pentru a anticipa o diferență de viteză. Procesoarele nodurilor, capacitatea traseului și condițiile de rețea influențează în continuare rezultatul. Căile directe au de obicei latență mai mică și debit mai mare, deoarece evită trecerea prin releu. [Tipurile de conexiuni Tailscale](https://tailscale.com/docs/reference/connection-types)
 
-| Indicator | Tailscale | Headscale |
-|--------|-----------|-----------|
-| **Latență suplimentară P2P** | <1ms | <1ms |
-| **Debit P2P** | Aproape de cel nativ (~900 Mbps la 1 Gbps) | Aproape de cel nativ |
-| **Debit pentru traficul retransmis (DERP)** | 50-300 Mbps | 10-200 Mbps (depinde de serverul tău) |
-| **Latență pentru traficul retransmis** | +10-50ms | +5-100ms (depinde de locație) |
-| **Stabilirea conexiunii** | 100-500ms | 200-800ms |
-| **Propagarea actualizărilor politicilor ACL** | <5 secunde | <30 de secunde |
+**Conexiunile prin releu** transportă același trafic criptat de la un capăt la altul printr-un alt dispozitiv. Clienții Tailscale încep de obicei prin **DERP**, apoi încearcă o conexiune directă prin UDP. Dacă legătura directă eșuează, folosesc un **Peer Relay** configurat, dacă este disponibil și accesibil. În caz contrar, continuă să folosească DERP. Distanța, lățimea de bandă disponibilă și sarcina releului influențează latența și debitul. În mod implicit, Headscale folosește lista releelor DERP de la Tailscale. Poți adăuga relee integrate sau proprii. Dacă elimini toate celelalte relee, singurul server DERP integrat devine un punct unic de defecțiune. [Configurarea DERP în Headscale](https://headscale.net/stable/ref/derp/)
 
-**Diferența principală:** Tailscale operează o rețea globală de servere de retransmisie DERP, care oferă performanță mai bună atunci când conexiunile directe eșuează. Componenta DERP integrată în Headscale rulează pe serverul tău. Latența poate fi mai mare în lipsa unei distribuții geografice.
+Pentru a compara traseele din rețeaua ta, rulează `tailscale ping <peer>` și verifică `tailscale status` în timpul transferului. Dacă după primul răspuns prin DERP primești un răspuns direct, traseul s-a schimbat. Repetă același transfer între aceleași noduri, cu aceleași versiuni ale clienților și în aceeași direcție. Notează separat timpul dus-întors și debitul pentru fiecare traseu confirmat. Dacă traficul continuă să treacă prin releu, rulează `tailscale netcheck` la ambele capete. [Referința comenzilor Tailscale](https://tailscale.com/docs/reference/tailscale-cli)
 
 ### Scalabilitate
 
-| Aspect | Tailscale | Headscale |
-|--------|-----------|-----------|
-| **Număr maxim de noduri** | Peste 100.000 (testat) | ~5.000 (potrivit comunității) |
-| **Număr recomandat de noduri** | Nelimitat | <1.000 pentru un singur server |
-| **Solicitări pe minut în planul de control** | Puternic optimizat | Depinde de specificațiile serverului |
-| **Memorie per nod** | Nu se aplică (serviciu administrat) | ~1-5 MB (pe server) |
-| **Bază de date** | PostgreSQL (administrat) | SQLite sau PostgreSQL |
+Headscale recomandă **SQLite**. Suportul pentru PostgreSQL este în regim de întreținere. Dimensionează implementarea pe baza unui proiect-pilot care reflectă numărul de noduri, modificările rutelor, înlocuirea dispozitivelor și traficul prin relee. [Întrebări frecvente despre Headscale](https://headscale.net/stable/about/faq/)
 
 ______
 
@@ -196,26 +146,15 @@ ______
 
 ### Securitatea infrastructurii
 
-| Aspect | Tailscale | Headscale | Evaluare |
-|--------|-----------|-----------|------------|
-| **Încrederea în serverul de coordonare** | Trebuie să ai încredere în Tailscale Inc. | Controlezi serverul | Headscale oferă mai multă confidențialitate |
-| **Chei de criptare** | Dispozitivele generează cheile și nu le trimit niciodată către Tailscale | Dispozitivele generează cheile și nu le trimit niciodată către server | ✅ Excelente în ambele cazuri |
-| **Securitatea planului de date** | WireGuard (excelentă) | WireGuard (excelentă) | ✅ Excelentă în ambele cazuri |
-| **Securitatea planului de control** | HTTPS + atestare | HTTPS + echivalent opțional pentru Tailnet Lock | ⚠️ Tailscale oferă o protecție ușor mai bună |
-| **Evidență pentru audit** | Jurnale complete | Jurnale de bază | ⚠️ Tailscale oferă jurnale mai bune |
-| **Program de recompense pentru vulnerabilități** | ✅ Da | ❌ Nu | Tailscale a plătit cercetători în securitate |
-| **Certificări de securitate** | SOC 2 Type II | Nu se aplică | Tailscale este pregătit pentru utilizare în companii |
+| Criteriu | Tailscale | Headscale |
+| --- | --- | --- |
+| **Securitatea serverului de control** | Tailscale întreține serviciul găzduit | Tu securizezi gazda, TLS, configurația și accesul administrativ |
+| **Traficul dintre noduri** | WireGuard criptează datele utile de la un capăt la altul | Aceeași criptare WireGuard pe partea clienților |
+| **Autorizarea nodurilor** | Când activezi Tailnet Lock, acesta adaugă semnături de la nodurile de încredere | Tailnet Lock este indisponibil |
 
 ### Aspecte legate de confidențialitate
 
-| Aspect de confidențialitate | Tailscale | Headscale |
-|----------------|-----------|-----------|
-| **Vizibilitatea metadatelor** | Tailscale vede numele dispozitivelor, adresele IP și metadatele conexiunilor | Controlezi toate metadatele |
-| **Vizibilitatea traficului** | ❌ Traficul este criptat și nu este vizibil | ❌ Traficul este criptat și nu este vizibil |
-| **Cerințe de conformitate** | Se aplică jurisdicția SUA | Se aplică jurisdicția serverului tău |
-| **Localizarea datelor** | Infrastructura cloud Tailscale | Centrul de date pe care îl alegi |
-
-**Verdict:** Ambele soluții oferă **criptare excelentă și o arhitectură cu cunoaștere zero** pentru traficul efectiv. Headscale oferă mai multă **confidențialitate**, deoarece controlezi toate metadatele. Tailscale oferă **garanții de securitate** mai solide prin certificări, audituri și recompense pentru raportarea vulnerabilităților.
+Headscale îți permite să alegi unde stochezi **baza de date de coordonare**. Ia în calcul și metadatele prelucrate de furnizorul de identitate, furnizorul de infrastructură și orice releu terț pe care îl folosești. De exemplu, lista implicită de relee DERP trimite clienții tot către releele Tailscale când aceștia au nevoie de DERP. Nodurile criptează datele utile de la un capăt la altul atât pe traseele directe, cât și pe cele prin relee. [Configurarea DERP în Headscale](https://headscale.net/stable/ref/derp/) · [Tipurile de conexiuni Tailscale](https://tailscale.com/docs/reference/connection-types)
 
 ______
 
@@ -261,7 +200,7 @@ sudo tailscale up
 **Exemplu de instalare Headscale (Ubuntu):**
 ```bash
 # Instalează Headscale
-curl -fsSL https://pkgs.headscale.net/headscale_<VERSION>_linux_amd64.deb -o headscale.deb
+curl -fsSL https://github.com/juanfont/headscale/releases/download/v0.29.9/headscale_0.29.9_linux_amd64.deb -o headscale.deb
 sudo apt install ./headscale.deb
 
 # Configurează Headscale
@@ -278,6 +217,8 @@ headscale users create myuser
 sudo tailscale up --login-server=https://headscale.example.com
 ```
 
+Pentru a înregistra un dispozitiv fără OIDC, deschide adresa URL de înregistrare afișată de client și aprobă dispozitivul pe server. [Autentificarea web în Headscale](https://headscale.net/stable/ref/registration/#web-authentication)
+
 **Soluția mai ușor de configurat:** Configurarea inițială este mult mai simplă în **Tailscale**.
 
 ______
@@ -286,38 +227,17 @@ ______
 
 ### Administrarea de zi cu zi
 
-| Sarcină | Tailscale | Headscale | Câștigător |
-|------|-----------|-----------|--------|
-| **Adăugarea unui dispozitiv** | Accesezi linkul și te autentifici | Generezi o cheie de autentificare sau te autentifici în browser | Tailscale (mai simplu) |
-| **Actualizarea ACL-urilor** | Editezi în interfața web, cu efect imediat | Editezi fișierul și reîncarci configurația | Tailscale (mai simplu) |
-| **Verificarea stării conexiunilor** | Panou web | CLI sau interfață dezvoltată de comunitate | Tailscale (mai simplu) |
-| **Depanarea problemelor** | Jurnale detaliate în panou | Jurnalele serverului și ale clientului | Tailscale (mai simplu) |
-| **Actualizări software** | Automate | Actualizări manuale pe server | Tailscale (mai simplu) |
-| **Copii de rezervă ale configurației** | Automate | Manuale (baza de date și configurația) | Tailscale (mai simplu) |
-| **Recuperare în caz de dezastru** | Automată | Restaurare manuală din copia de rezervă | Tailscale (mai simplu) |
+| Sarcină | Tailscale | Headscale |
+| --- | --- | --- |
+| **Actualizări** | Tailscale actualizează planul de control găzduit. Tu gestionezi actualizările clienților și ale dispozitivelor | Tu actualizezi Headscale, gazda acestuia și clienții |
+| **Copii de rezervă** | Tailscale răspunde de copiile de rezervă ale platformei sale. Tu păstrezi copii ale politicii tailnet și ale setărilor de implementare | Tu faci copii de rezervă ale bazei de date, configurației, politicilor și cheilor serverului |
+| **Recuperare** | Tailscale își restabilește serviciul. Tu restabilești accesul prin furnizorul de identitate și recuperezi dispozitivele, apoi verifici rutele și politicile | Tu restaurezi starea serviciului de coordonare și releele găzduite de tine, apoi verifici clienții, rutele și politicile |
 
 ### Efortul de întreținere
 
-**Tailscale (serviciu administrat):**
-- ✅ Nu ai servere de întreținut
-- ✅ Actualizări automate și corecții de securitate
-- ✅ Redundanță și comutare în caz de defecțiune integrate
-- ✅ Asistență profesională disponibilă
-- ❌ Depinzi de disponibilitatea serviciului Tailscale
+**Tailscale.** Păstrează o copie a politicii tailnet și un plan de recuperare pentru furnizorul de identitate, dispozitivele terminale, ruterele de subrețea și nodurile de ieșire. Dacă serviciul de coordonare se întrerupe, dispozitivele active care au starea în memoria cache și chei valabile se pot conecta în continuare la nodurile cunoscute. Înregistrarea dispozitivelor noi și modificarea politicilor depind de serviciul de coordonare. [Documentația politicii tailnet](https://tailscale.com/docs/features/tailnet-policy-file) · [Comportamentul Tailscale când serviciul de coordonare este indisponibil](https://tailscale.com/docs/reference/coordination-server-down) · [Securitatea platformei Tailscale](https://tailscale.com/security)
 
-**Headscale (găzduire proprie):**
-- ⚠️ Actualizări ale sistemului de operare al serverului și corecții de securitate (lunar)
-- ⚠️ Actualizări Headscale (la fiecare 1-3 luni)
-- ⚠️ Copii de rezervă ale bazei de date (recomandate zilnic)
-- ⚠️ Reînnoirea certificatelor TLS (automată cu Let's Encrypt)
-- ⚠️ Configurarea monitorizării și a alertelor
-- ⚠️ Depanare când apar probleme
-- ✅ Control deplin asupra infrastructurii
-- ✅ Fără dependență de un serviciu terț
-
-**Timp estimat pe lună:**
-- **Tailscale:** 30 de minute (verificarea politicilor, adăugarea utilizatorilor)
-- **Headscale:** 2-5 ore (actualizări, monitorizare, depanare)
+**Headscale.** Înainte de actualizare, oprește serviciul și salvează copii de rezervă ale bazei de date și ale configurației pe altă gazdă. Include fișierele cu politici stocate separat, cheile serverului și secretele TLS sau OIDC păstrate în afara directoarelor standard. Parcurge în ordine versiunile minore stabile specificate în documentație. Folosește cea mai recentă versiune de corecție pentru fiecare și verifică în notele de lansare modificările de configurație. Înainte de a te baza pe copia de rezervă, verifică dacă poți restaura baza de date și configurația corespunzătoare aceluiași moment. După recuperare, verifică înregistrarea, regulile de acces, rutele, DNS și o conexiune prin releu. [Ghidul Headscale pentru actualizări și copii de rezervă](https://headscale.net/stable/setup/upgrade/)
 
 ______
 
@@ -325,29 +245,11 @@ ______
 
 ### Alege Tailscale dacă:
 
-✅ **Vrei cea mai rapidă configurare** - 5 minute de la crearea contului până la o rețea funcțională\
-✅ **Ai <100 de dispozitive** - Planul gratuit acoperă uzul personal și al firmelor mici\
-✅ **Pui accent pe ușurința în utilizare** - Interfață web și experiență de utilizare de top\
-✅ **Ai nevoie de funcționalități pentru companii** - SSO, jurnale de audit, Tailnet Lock, verificarea stării de securitate\
-✅ **Timpul tău contează** - Fără sarcini de întreținere, cu actualizări automate\
-✅ **Ai nevoie de disponibilitate garantată** - SLA-ul Tailscale garantează 99,99% disponibilitate (Enterprise)\
-✅ **Vrei aplicații mobile oficiale** - Aplicații native pentru iOS și Android, cu funcționalități complete\
-✅ **Ai nevoie de asistență profesională** - Planurile cu plată includ asistență prioritară\
-✅ **Conformitatea contează** - Certificare SOC 2 Type II\
-✅ **Reprezinți o firmă** - Tarifare simplă per utilizator, fără costuri ascunse\
+Alege **Tailscale** dacă vrei ca furnizorul să administreze planul de control, dacă ai nevoie de funcții precum Tailnet Lock sau Funnel ori dacă îți trebuie un contract de asistență comercială. Verifică ce permite abonamentul și desemnează o persoană care să răspundă de actualizarea clienților și recuperarea dispozitivelor terminale.
 
 ### Alege Headscale dacă:
 
-✅ **Ai nevoie de suveranitate deplină asupra datelor** - Toate metadatele rămân pe infrastructura ta\
-✅ **Ai cerințe de confidențialitate sau de conformitate** - Datele trebuie să rămână în anumite jurisdicții\
-✅ **Ai experiență tehnică** - Te descurci cu administrarea Linux, Docker și depanarea\
-✅ **Ai >10 utilizatori plătitori** - Economiile devin importante pe măsură ce crește numărul de utilizatori\
-✅ **Vrei să înveți** - Proiect potrivit pentru a înțelege rețelele VPN de tip mesh\
-✅ **Preferi sursa deschisă** - Poți audita codul, contribui cu remedieri și personaliza soluția\
-✅ **Urmărești costurile** - Costuri recurente minime ($5-30/lună pentru server)\
-✅ **Ai deja infrastructură** - Poți folosi infrastructura Kubernetes sau mașinile virtuale existente\
-✅ **Ai nevoie de un API gRPC** - Headscale oferă gRPC pentru automatizări avansate\
-✅ **Găzduiești deja servicii pe cont propriu** - Se integrează cu serviciile pe care le găzduiești deja\
+Alege **Headscale** dacă vrei să găzduiești baza de date de coordonare și ai un administrator care va aplica remedierile pe server, va menține accesul la relee și va testa recuperarea. Înainte de migrare, testează într-un proiect-pilot toate funcțiile și platformele client de care ai nevoie.
 
 ### Abordare hibridă: folosește ambele soluții
 
@@ -377,7 +279,6 @@ ______
 **Dificultăți:**
 - Nu există un instrument de migrare automată
 - Trebuie să autentifici din nou toate dispozitivele
-- Unele funcționalități (Funnel, Serve, Taildrop) nu vor funcționa la fel
 - Sintaxa ACL este compatibilă, dar trebuie testată
 
 **Timp necesar:** 5-20 de ore, în funcție de complexitate
@@ -389,7 +290,7 @@ ______
 **Pași:**
 1. Creează un cont Tailscale și configurează ACL-urile
 2. Instalează clienții Tailscale (îi poți înlocui pe cei existenți pe același dispozitiv)
-3. Migrează dispozitivele rulând `tailscale up` fără un server personalizat
+3. Autentifică fiecare dispozitiv în rețeaua tailnet găzduită pe care vrei să o folosești. În interfețele de linie de comandă compatibile, rulează `tailscale login --login-server=https://controlplane.tailscale.com`
 4. Verifică starea conexiunilor și regulile de acces
 5. Scoate din funcțiune serverul Headscale
 
@@ -435,45 +336,6 @@ ______
 
 ______
 
-## Teste de performanță în condiții reale (2026)
-
-Pe baza testelor comunității și a rezultatelor publicate:
-
-### Teste de debit (conexiuni directe între dispozitive)
-
-| Scenariu | Tailscale | Headscale | Referință (fără VPN) |
-|----------|-----------|-----------|-------------------|
-| **LAN gigabit** | 940 Mbps | 940 Mbps | 945 Mbps |
-| **WAN (100 Mbps)** | 98 Mbps | 98 Mbps | 100 Mbps |
-| **WAN (fibră de 1 Gbps)** | 920 Mbps | 920 Mbps | 950 Mbps |
-| **Între continente (DERP)** | 180 Mbps | 95 Mbps | Nu se aplică |
-
-**Analiză:** Conexiunile directe între dispozitive au performanțe identice. Tailscale are rezultate mai bune pe conexiunile retransmise datorită infrastructurii rețelei globale DERP.
-
-### Teste de latență
-
-| Scenariu | Tailscale | Headscale | Referință |
-|----------|-----------|-----------|----------|
-| **Ping în LAN** | 1.2ms | 1.2ms | 0.8ms |
-| **WAN regional (100 de mile)** | 15ms | 15ms | 12ms |
-| **La nivel național** | 48ms | 48ms | 45ms |
-| **Între continente (direct)** | 155ms | 155ms | 152ms |
-| **Între continente (DERP)** | 185ms | 220ms | Nu se aplică |
-
-**Analiză:** Ambele soluții adaugă puțină latență (~1-2ms) conexiunilor directe. Latența DERP în Headscale variază în funcție de locația serverului.
-
-### Consum de resurse
-
-| Indicator | Client Tailscale | Client Headscale | Server Headscale |
-|--------|------------------|------------------|------------------|
-| **Consum RAM (în repaus)** | 80-120 MB | 80-120 MB | 50-200 MB (variază cu numărul de noduri) |
-| **Consum RAM (în utilizare)** | 120-200 MB | 120-200 MB | 100-500 MB |
-| **Utilizare CPU (în repaus)** | <1% | <1% | <1% |
-| **Utilizare CPU (în activitate)** | 5-15% | 5-15% | 3-20% (depinde de numărul de noduri) |
-| **Spațiu pe disc** | 100-500 MB | 100-500 MB | 100MB-2GB (baza de date) |
-
-______
-
 ## Exemple de configurare avansată
 
 ### Headscale cu Docker Compose
@@ -482,7 +344,7 @@ ______
 version: '3'
 services:
   headscale:
-    image: headscale/headscale:0.28.0
+    image: headscale/headscale:0.29.9
     container_name: headscale
     restart: unless-stopped
     ports:
@@ -550,7 +412,7 @@ ______
 | Problemă | Soluție |
 |---------|----------|
 | **Conexiunea la serverul de coordonare eșuează** | Verifică firewallul și conexiunea la internet |
-| **Conexiunea directă eșuează** | De obicei, Tailscale trece automat la DERP. Verifică setările NAT |
+| **Conexiunea directă eșuează** | Verifică ambele dispozitive cu `tailscale netcheck`. Folosește `tailscale status` pentru a vedea ce cale cu releu este în uz |
 | **Latență ridicată** | Verifică dacă s-a stabilit o conexiune directă, fără retransmisie |
 | **Cheia a expirat** | Autentifică-te din nou sau dezactivează expirarea cheilor din consola de administrare |
 | **ACL-ul blochează traficul** | Verifică regulile ACL și testează configurația |
@@ -564,7 +426,7 @@ ______
 | **Serverul de retransmisie DERP nu funcționează** | Verifică dacă portul STUN (3478/udp) este deschis și dacă DERP este configurat corect |
 | **Nodurile sunt deconectate după repornire** | Verifică dacă ai configurat clienții să pornească odată cu sistemul |
 | **Modificările ACL nu se aplică** | Reîncarcă Headscale: `systemctl reload headscale` |
-| **Baza de date este coruptă** | Restaurează din copia de rezervă. Ia în calcul PostgreSQL pentru producție |
+| **Baza de date este coruptă** | Restaurează baza de date și configurația corespunzătoare dintr-o copie de rezervă verificată |
 
 ### Comenzi de diagnosticare
 
@@ -578,7 +440,6 @@ tailscale debug derp
 # Diagnosticare Headscale
 headscale nodes list
 headscale nodes list-routes
-headscale debug routes
 journalctl -u headscale -f  # Afișează jurnalele
 ```
 
@@ -592,7 +453,7 @@ ______
 2. **Aplică principiul privilegiului minim** - Acordă prin ACL-uri accesul minim necesar
 3. **Etichetează nodurile de infrastructură** - Separă dispozitivele utilizatorilor de servere
 4. **Activează MFA** - Cere autentificare multifactor pentru conectarea utilizatorilor
-5. **Monitorizează jurnalele de acces** - Analizează periodic tiparele de conectare
+5. **Verifică jurnalele** - Consultă jurnalele de audit și de diagnosticare disponibile în configurația ta
 6. **Menține clienții la zi** - Aplică rapid corecțiile de securitate
 
 ### Măsuri de securitate specifice Headscale
@@ -607,57 +468,9 @@ ______
 
 ______
 
-## Planuri și stadiul dezvoltării
-
-### Planurile Tailscale (2026)
-
-Conform declarațiilor publice ale Tailscale:
-- ✅ **Lansate:** Aperture (gateway pentru guvernanța AI), verificări îmbunătățite ale stării de securitate
-- 🚧 **În dezvoltare:** Detectare avansată a amenințărilor, suport pentru mai multe platforme
-- 📋 **Planificate:** Mod exclusiv IPv6, observabilitate îmbunătățită, mai multe integrări
-
-### Stadiul Headscale (2026)
-
-Pe baza etapelor de dezvoltare publicate pe GitHub și a discuțiilor din comunitate:
-- ✅ **Adăugate recent:** Autentificare OIDC, îmbunătățiri DERP, suport mai bun pentru ACL-uri
-- 🚧 **În dezvoltare:** Îmbunătățiri Taildrop, integrare mai bună cu interfețele web
-- 📋 **Solicitări ale comunității:** Echivalent pentru Funnel și Serve, jurnale avansate, mod cu disponibilitate ridicată
-
-**Evaluarea maturității:**
-- **Tailscale:** Pregătit pentru producție și pentru utilizare în companii, cu peste 5 ani de dezvoltare
-- **Headscale:** Pregătit pentru producție în scenarii de bază, în dezvoltare activă și susținut de comunitate
-
-______
-
 ## Concluzie
 
-Atât **Tailscale**, cât și **Headscale** oferă funcționalități excelente de VPN de tip mesh bazat pe WireGuard și răspund unor nevoi și unor categorii de utilizatori diferite.
-
-**Alege Tailscale dacă:**
-- Apreciezi simplitatea și vrei să începi să lucrezi în câteva minute
-- Ai o echipă mică (<100 de dispozitive) care beneficiază de planul gratuit generos
-- Ai nevoie de funcționalități pentru companii, precum SSO, jurnale de audit și asistență profesională
-- Preferi serviciile administrate în locul găzduirii proprii
-- Certificările de conformitate (SOC 2) sunt importante
-
-**Alege Headscale dacă:**
-- Ai nevoie de control deplin asupra infrastructurii și metadatelor tale
-- Ai experiență tehnică și îți place să găzduiești servicii pe cont propriu
-- Optimizarea costurilor este esențială (peste 10 utilizatori plătitori înseamnă economii importante)
-- Suveranitatea datelor și confidențialitatea au prioritate
-- Preferi soluțiile cu sursă deschisă pe care le poți audita și personaliza
-
-**Recomandări principale pentru 2026:**
-
-1. **Startupuri și IMM-uri:** Începe cu **planul gratuit Tailscale**. Este greu de egalat pentru 0-100 de dispozitive.
-2. **Echipe IT din companii:** **Tailscale Enterprise**, cu SSO și asistență, oferă cel mai bun cost total de deținere dacă iei în calcul timpul personalului.
-3. **Utilizatori preocupați de confidențialitate:** **Headscale** oferă control și confidențialitate maxime.
-4. **Pasionați cu experiență tehnică și un laborator acasă:** **Headscale** oferă o ocazie excelentă de a învăța.
-5. **Organizații cu o abordare hibridă:** Folosește **Tailscale în producție** și **Headscale pentru dezvoltare și testare**.
-
-Indiferent de alegere, folosești tehnologia WireGuard, una dintre cele mai bune opțiuni pentru rețele moderne și securizate. Decizia depinde de prioritățile tale: **comoditate sau control**, **serviciu administrat sau găzduire proprie** și **costuri sau funcționalități**.
-
-Pentru majoritatea organizațiilor în 2026, **serviciul administrat Tailscale** oferă cel mai bun echilibru între funcționalități, ușurință în utilizare și valoare. Pentru organizațiile cu cerințe specifice de suveranitate a datelor, confidențialitate sau cost, **Headscale este o alternativă atractivă cu găzduire proprie**.
+Alege **Tailscale** pentru un serviciu de coordonare administrat de furnizor sau **Headscale** dacă vrei să răspunzi de coordonare și recuperare. Decide în funcție de funcțiile de care ai nevoie și de traseele folosite în practică de dispozitivele tale. Înainte de schimbare, testează câte o conexiune reprezentativă din fiecare rețea.
 
 ______
 
