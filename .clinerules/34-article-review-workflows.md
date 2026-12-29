@@ -197,10 +197,11 @@ uses the exact candidate SHA and role evidence labels.
 Every specialist result gives `snapshot`, `role`, `verdict`, `scope`,
 `checks`, `findings`, and `unverified` in JSON. The runner maps the returned
 opaque snapshot to the local candidate SHA. Copy the exact role and snapshot
-values from the worker request. Give each check a concrete
-observation. Give each finding `severity`, `impact`, `location`,
-`evidence`, and `correction`. Approval requires all requested check labels
-and no unverified items. For compliance, include `requirements` rows with
+values from the worker request. Give each `checks` value and each `unverified`
+entry as a nonempty plain string. The runner rejects objects in `unverified`.
+Give each check a concrete observation. Give each finding `severity`, `impact`,
+`location`, `evidence`, and `correction`. Approval requires all requested check
+labels and no unverified items. For compliance, include `requirements` rows with
 `job_id` set to an assigned opaque audit reference and `requirement_id`
 set to the corresponding checklist ID. Include `source`, `expected`,
 `evidence`, and the rule 33 `status`. Return one row for each checklist
