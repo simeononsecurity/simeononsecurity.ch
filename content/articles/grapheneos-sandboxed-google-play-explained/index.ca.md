@@ -1,7 +1,7 @@
 ---
 title: "Sandboxed Google Play a GrapheneOS, explicat"
 date: 2026-09-11
-lastmod: 2026-11-20
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Descobreix què canvia Sandboxed Google Play a GrapheneOS, quan és útil un perfil separat i com es relacionen els comptes, les notificacions i la compatibilitat de les aplicacions."
@@ -156,6 +156,25 @@ Completa aquest **inventari** per a les cinc aplicacions més importants. Les fi
 **Exercici de revisió:** una aplicació funciona mentre el perfil secundari és actiu, però deixa de rebre missatges després d'acabar la sessió. Primer reinicia el perfil i torna-la a provar. Donar accés als contactes no resoldria una sessió aturada.
 
 **Criteri de finalització:** el teu pla explica per què cada aplicació és al perfil triat i quina prova justifica confiar-hi. Torna a revisar-ne la fila després d'una actualització que en canviï el comportament.
+
+{{< rawhtml >}}
+<p><a href="/downloads/grapheneos-app-checklist/grapheneos-app-checklist.ca.txt" download>Descarrega la llista de comprovació d’aplicacions per a GrapheneOS</a></p>
+{{< /rawhtml >}}
+
+Desa una còpia i omple una fitxa per aplicació imprescindible abans de traslladar els comptes. Anota el Pixel, la compilació exacta de GrapheneOS, les versions de l’aplicació i dels serveis de Play, l’origen, el perfil, els permisos i la data. Repeteix la prova després d’actualitzar. Desa els codis de recuperació i les dades del compte fora de la fitxa.
+
+Mantén l’alternativa fins que hagis comprovat la funció principal i el recurs alternatiu. Comprova les notificacions amb la sessió iniciada i la pantalla blocada, amb el perfil actiu, en segon pla i, per a usuaris secundaris, després de tancar la sessió. Anota cada estat per separat. Un perfil secundari aturat no rep notificacions push. Reinicia el perfil i anota si es reprèn el lliurament. Fes servir el procés d’alta aprovat per l’empresa per a les aplicacions de feina. Per provar la reenviada a l’usuari actiu, activa el reenviament de notificacions al perfil d’origen. Està desactivat per defecte. [GrapheneOS](https://grapheneos.org/features#notification-forwarding).
+
+### Exemple emplenat
+
+Un informe comunitari de març de 2024 descriu PostFinance 5.11.2 en un Pixel 8 amb GrapheneOS `2024022800`, al perfil de propietari amb Google Play aïllat. Enumera banca electrònica, transferències i factures electròniques. Comentaris posteriors indiquen canvis. Torna a provar cada funció necessària. Les altres files són proves planificades, sense resultats ni versions de sistema i aplicació registrades. La persona que va publicar l’informe va instal·lar PostFinance des de l’Aurora Store. [Informe original de PostFinance](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/414).
+
+| Funció | Aplicació i perfil | Prova o evidència | Alternativa per comprovar |
+| --- | --- | --- | --- |
+| Banca | PostFinance 5.11.2, propietari amb Play | Informe històric anterior. Torna a provar l’accés i el pagament o l’autorització concrets. | Conserva el telèfon ja registrat. Prova la banca web i l’autorització per separat. |
+| Notificacions push | Signal, usuari secundari | Envia un missatge des d’un altre compte. Comprova el lliurament amb la pantalla blocada, el reenviament en segon pla i què passa després de tancar la sessió. | Acorda usar una trucada o SMS per a urgències. |
+| MFA | Aegis, propietari | Prova un codi TOTP després de reiniciar amb un compte de risc baix. Comprova la recuperació amb un segon factor autoritzat. | Desa fora de línia una clau de seguretat registrada o codis de recuperació. |
+| Aplicacions de feina | Microsoft Teams, perfil de feina gestionat | Comprova amb informàtica el registre, l’accés, MFA, el compliment de polítiques i una trucada de prova. | Conserva un dispositiu gestionat o un client d’escriptori autoritzat. |
 
 ## Passos següents
 

@@ -1,0 +1,78 @@
+Pobierz listę kontrolną aplikacji dla GrapheneOS
+
+Zapisz kopię i przed przeniesieniem kont wypełnij po jednej karcie na każdą niezbędną aplikację. Zapisz model Pixel, dokładną kompilację GrapheneOS, wersje aplikacji i usług Play, źródło, profil, uprawnienia i datę. Powtórz test po aktualizacji. Kody odzyskiwania i dane konta trzymaj poza kartą.
+
+Zachowaj rozwiązanie awaryjne do czasu sprawdzenia obu sposobów na swoim urządzeniu. Sprawdź powiadomienia po zalogowaniu i zablokowaniu ekranu, w aktywnym profilu, w tle i po zakończeniu sesji użytkownika dodatkowego. Odnotuj każdy stan osobno. Zatrzymany profil dodatkowy nie odbiera powiadomień push. Uruchom go ponownie i zapisz, czy powiadomienia wróciły. Aplikacje służbowe rejestruj zgodnie z procedurą zatwierdzoną przez pracodawcę. Aby sprawdzić przekazywanie do aktywnego użytkownika, włącz przekazywanie powiadomień w profilu źródłowym. Domyślnie jest wyłączone.
+
+Pola do wypełnienia
+
+[ ] Bankowość
+Urządzenie i kompilacja GrapheneOS: ____________________________________
+Data testu: ____________________________________
+Aplikacja, wersja i źródło: ____________________________________
+Profil, zależność od Google Play i wymagane konto: ____________________________________
+Wersja usług Play lub ich brak: ____________________________________
+Uprawnienia i stan profilu: ____________________________________
+Dokładna czynność, oczekiwany i zaobserwowany wynik: ____________________________________
+Zaliczony, niezaliczony lub niesprawdzony oraz dowód: ____________________________________
+Rozwiązanie awaryjne, wynik próby i data ponownego testu: ____________________________________
+
+[ ] Powiadomienia push
+Urządzenie i kompilacja GrapheneOS: ____________________________________
+Data testu: ____________________________________
+Aplikacja, wersja i źródło: ____________________________________
+Profil, zależność od Google Play i wymagane konto: ____________________________________
+Wersja usług Play lub ich brak: ____________________________________
+Uprawnienia i stan profilu: ____________________________________
+Dokładna czynność, oczekiwany i zaobserwowany wynik: ____________________________________
+Zaliczony, niezaliczony lub niesprawdzony oraz dowód: ____________________________________
+Rozwiązanie awaryjne, wynik próby i data ponownego testu: ____________________________________
+
+[ ] MFA
+Urządzenie i kompilacja GrapheneOS: ____________________________________
+Data testu: ____________________________________
+Aplikacja, wersja i źródło: ____________________________________
+Profil, zależność od Google Play i wymagane konto: ____________________________________
+Wersja usług Play lub ich brak: ____________________________________
+Uprawnienia i stan profilu: ____________________________________
+Dokładna czynność, oczekiwany i zaobserwowany wynik: ____________________________________
+Zaliczony, niezaliczony lub niesprawdzony oraz dowód: ____________________________________
+Rozwiązanie awaryjne, wynik próby i data ponownego testu: ____________________________________
+
+[ ] Aplikacje służbowe
+Urządzenie i kompilacja GrapheneOS: ____________________________________
+Data testu: ____________________________________
+Aplikacja, wersja i źródło: ____________________________________
+Profil, zależność od Google Play i wymagane konto: ____________________________________
+Wersja usług Play lub ich brak: ____________________________________
+Uprawnienia i stan profilu: ____________________________________
+Dokładna czynność, oczekiwany i zaobserwowany wynik: ____________________________________
+Zaliczony, niezaliczony lub niesprawdzony oraz dowód: ____________________________________
+Rozwiązanie awaryjne, wynik próby i data ponownego testu: ____________________________________
+
+Wypełniony przykład
+
+Społecznościowy raport z marca 2024 r. dotyczy PostFinance 5.11.2 na Pixelu 8 z GrapheneOS 2024022800, w profilu właściciela z izolowanym Google Play. Wymienia bankowość elektroniczną, przelewy i e-faktury. Późniejsze komentarze opisują zmiany. Sprawdź ponownie każdą potrzebną funkcję. Pozostałe wiersze to plan testów bez zapisanych wersji systemu i aplikacji oraz bez wyników. Oryginalny raport PostFinance (https://github.com/PrivSec-dev/banking-apps-compat-report/issues/414). Autor raportu zainstalował PostFinance z Aurora Store.
+
+Zadanie: Bankowość
+Aplikacja i profil: PostFinance 5.11.2, właściciel z Play
+Próba lub dowód: Powyższy raport dotyczy starszej wersji. Powtórz logowanie i potrzebną operację lub zatwierdzenie.
+Rozwiązanie awaryjne do sprawdzenia: Zachowaj zarejestrowany telefon. Osobno sprawdź bankowość w przeglądarce i autoryzację.
+
+Zadanie: Powiadomienia push
+Aplikacja i profil: Signal, użytkownik dodatkowy
+Próba lub dowód: Wyślij wiadomość z innego konta. Sprawdź odbiór przy zablokowanym ekranie, przekazywanie w tle i zachowanie po zakończeniu sesji.
+Rozwiązanie awaryjne do sprawdzenia: Ustal, że w pilnej sprawie użyjesz połączenia lub SMS-a.
+
+Zadanie: MFA
+Aplikacja i profil: Aegis, właściciel
+Próba lub dowód: Sprawdź po restarcie kod TOTP na koncie niskiego ryzyka. Wypróbuj odzyskanie dostępu zaakceptowanym drugim składnikiem.
+Rozwiązanie awaryjne do sprawdzenia: Przechowuj offline zarejestrowany klucz bezpieczeństwa lub kody odzyskiwania.
+
+Zadanie: Aplikacje służbowe
+Aplikacja i profil: Microsoft Teams, zarządzany profil służbowy
+Próba lub dowód: Sprawdź z IT rejestrację, logowanie, MFA, zgodność z zasadami i połączenie próbne.
+Rozwiązanie awaryjne do sprawdzenia: Zachowaj zatwierdzone urządzenie zarządzane lub klienta na komputerze.
+
+GrapheneOS: https://grapheneos.org/usage#sandboxed-google-play
+GrapheneOS: https://grapheneos.org/features#notification-forwarding

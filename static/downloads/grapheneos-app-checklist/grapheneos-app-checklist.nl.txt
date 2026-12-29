@@ -1,0 +1,78 @@
+Download de GrapheneOS-appchecklist
+
+Bewaar een kopie en vul per onmisbare app een formulier in voordat je accounts verhuist. Noteer de Pixel, exacte GrapheneOS-build, app- en Play-servicesversies, bron, profiel, machtigingen en datum. Test opnieuw na updates. Houd herstelcodes en accountgegevens buiten het formulier.
+
+Houd de terugvaloptie beschikbaar totdat de hoofdhandeling en de terugvaloptie op jouw toestel werken. Controleer meldingen als je bent ingelogd met een vergrendeld scherm, in het actieve profiel, op de achtergrond en bij secundaire gebruikers na sessiebeëindiging. Leg elke stand apart vast. Een gestopt secundair profiel ontvangt geen pushmeldingen. Start het profiel opnieuw en noteer of de ontvangst wordt hervat. Volg voor werkapps de registratieprocedure van je werkgever. Schakel het doorsturen van meldingen in het bronprofiel in om dit voor de actieve gebruiker te testen. Het staat standaard uit.
+
+In te vullen gegevens
+
+[ ] Bankieren
+Toestel en GrapheneOS-build: ____________________________________
+Testdatum: ____________________________________
+App, versie en installatiebron: ____________________________________
+Profiel, Google Play-afhankelijkheid en benodigd account: ____________________________________
+Versie van Play-services of afwezig: ____________________________________
+Machtigingen en profielstatus: ____________________________________
+Exacte handeling, verwacht resultaat en waargenomen resultaat: ____________________________________
+Geslaagd, mislukt of ongetest en verwijzing naar bewijs: ____________________________________
+Terugvaloptie, testresultaat en hertestdatum: ____________________________________
+
+[ ] Pushmeldingen
+Toestel en GrapheneOS-build: ____________________________________
+Testdatum: ____________________________________
+App, versie en installatiebron: ____________________________________
+Profiel, Google Play-afhankelijkheid en benodigd account: ____________________________________
+Versie van Play-services of afwezig: ____________________________________
+Machtigingen en profielstatus: ____________________________________
+Exacte handeling, verwacht resultaat en waargenomen resultaat: ____________________________________
+Geslaagd, mislukt of ongetest en verwijzing naar bewijs: ____________________________________
+Terugvaloptie, testresultaat en hertestdatum: ____________________________________
+
+[ ] MFA
+Toestel en GrapheneOS-build: ____________________________________
+Testdatum: ____________________________________
+App, versie en installatiebron: ____________________________________
+Profiel, Google Play-afhankelijkheid en benodigd account: ____________________________________
+Versie van Play-services of afwezig: ____________________________________
+Machtigingen en profielstatus: ____________________________________
+Exacte handeling, verwacht resultaat en waargenomen resultaat: ____________________________________
+Geslaagd, mislukt of ongetest en verwijzing naar bewijs: ____________________________________
+Terugvaloptie, testresultaat en hertestdatum: ____________________________________
+
+[ ] Werkapps
+Toestel en GrapheneOS-build: ____________________________________
+Testdatum: ____________________________________
+App, versie en installatiebron: ____________________________________
+Profiel, Google Play-afhankelijkheid en benodigd account: ____________________________________
+Versie van Play-services of afwezig: ____________________________________
+Machtigingen en profielstatus: ____________________________________
+Exacte handeling, verwacht resultaat en waargenomen resultaat: ____________________________________
+Geslaagd, mislukt of ongetest en verwijzing naar bewijs: ____________________________________
+Terugvaloptie, testresultaat en hertestdatum: ____________________________________
+
+Ingevuld voorbeeld
+
+Een communityrapport uit maart 2024 gebruikte PostFinance 5.11.2 op een Pixel 8 met GrapheneOS-build 2024022800 in het eigenaarsprofiel met afgeschermde Google Play. Het rapport noemt onlinebankieren, overschrijvingen en elektronische facturen. Latere reacties melden veranderingen. Test je benodigde functies opnieuw. De andere regels zijn geplande tests. Versies van systeem en apps moeten nog worden genoteerd. Er zijn geen testuitkomsten. Oorspronkelijk PostFinance-rapport (https://github.com/PrivSec-dev/banking-apps-compat-report/issues/414). De melder installeerde PostFinance vanuit Aurora Store.
+
+Gebruik: Bankieren
+App en profiel: PostFinance 5.11.2, eigenaar met Play
+Controle of bewijs: Historisch rapport hierboven. Hertest inloggen en de specifieke betaling of goedkeuring.
+Terugvaloptie om te testen: Behoud de eerder geregistreerde telefoon. Test internetbankieren en de bijbehorende autorisatie apart.
+
+Gebruik: Pushmeldingen
+App en profiel: Signal, secundaire gebruiker
+Controle of bewijs: Stuur een bericht vanaf een ander account. Controleer ontvangst tijdens schermvergrendeling, doorsturen op de achtergrond en gedrag na sessiebeëindiging.
+Terugvaloptie om te testen: Spreek af om bij spoed te bellen of te sms’en.
+
+Gebruik: MFA
+App en profiel: Aegis, eigenaarsprofiel
+Controle of bewijs: Test na herstart een TOTP-code met een account met weinig risico. Controleer herstel met een goedgekeurde tweede factor.
+Terugvaloptie om te testen: Bewaar een geregistreerde beveiligingssleutel of herstelcodes offline.
+
+Gebruik: Werkapps
+App en profiel: Microsoft Teams, beheerd werkprofiel
+Controle of bewijs: Verifieer aanmelding, inloggen, MFA, beleidsnaleving en een testgesprek met de IT-afdeling.
+Terugvaloptie om te testen: Houd een goedgekeurd beheerd apparaat of desktopclient beschikbaar.
+
+GrapheneOS: https://grapheneos.org/usage#sandboxed-google-play
+GrapheneOS: https://grapheneos.org/features#notification-forwarding
