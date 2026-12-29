@@ -1,7 +1,7 @@
 ---
 title: "GrapheneOS Sandboxed Google Play Explained"
 date: 2026-09-11
-lastmod: 2026-12-29
+lastmod: 2026-10-10
 toc: true
 draft: false
 description: "Learn what sandboxed Google Play changes on GrapheneOS, when a separate profile helps, and how accounts, notifications, and app compatibility fit together."
@@ -156,25 +156,6 @@ Complete this **inventory** for your five most important apps. The rows below ar
 **Review exercise:** an app works while its secondary profile is active, then stops receiving messages after End session. The first action is to restart the profile and retest. Granting contact access would not address a stopped session.
 
 **Completion criterion:** your plan should explain why each app sits in its chosen profile and which test supports relying on it. Revisit the relevant row after an update changes behavior.
-
-{{< rawhtml >}}
-<p><a href="/downloads/grapheneos-app-checklist/grapheneos-app-checklist.en.txt" download>Download the GrapheneOS app checklist</a></p>
-{{< /rawhtml >}}
-
-Save a copy and fill out one record per essential app before moving any account. Record the Pixel model, exact GrapheneOS build, app and Play services versions, installation source, profile, permissions and test date. Retest after an OS or app update. Keep recovery codes and account details out of the worksheet.
-
-Use the proposed fallback until the primary workflow and fallback both pass on your device. Verify signed-in notifications while locked and with the app profile active, in the background and, for secondary users, after End session. Record each state separately. A stopped secondary profile cannot receive push notifications. Restart the profile and record whether delivery resumes. Use an employer-approved enrollment path for work apps. To test forwarding to the active user, enable notification forwarding in the source profile. Forwarding is off by default. [GrapheneOS](https://grapheneos.org/features#notification-forwarding).
-
-### Worked example
-
-A March 2024 community report used PostFinance 5.11.2 on a Pixel 8 with GrapheneOS build `2024022800`, in Owner with sandboxed Google Play. The reporter listed e-banking, transfers and e-bills. Later comments reported changed behavior, so retest every function you need. The other rows are planned checks. Their OS and app versions are still to be recorded and their outcomes are untested. The reporter installed PostFinance from Aurora Store. [Original PostFinance report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/414).
-
-| Workflow | App and profile | Check or evidence | Fallback to verify |
-| --- | --- | --- | --- |
-| Banking | PostFinance 5.11.2, Owner with Play | Historical report above. Retest sign-in and the exact payment or authorization flow. | Keep the previously enrolled phone. Verify web banking and its authorization separately. |
-| Push notifications | Signal, secondary user | Send a test message from another account. Check delivery while locked, forwarding in the background and behavior after End session. | Arrange a call or SMS for urgent contact. |
-| MFA | Aegis, Owner | Use a low-risk account to test a TOTP code after a restart. Verify recovery with an approved second factor. | Keep a registered security key or provider recovery codes offline. |
-| Work apps | Microsoft Teams, employer-managed work profile | Confirm enrollment, sign-in, MFA, policy compliance and a test call with workplace IT. | Keep an employer-approved managed device or desktop client available. |
 
 ## Next Steps
 

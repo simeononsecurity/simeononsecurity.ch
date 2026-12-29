@@ -1,7 +1,7 @@
 ---
 title: "pfSense vs Firewalla vs OPNsense"
 date: 2023-11-14
-lastmod: 2026-12-29
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: 2026年版pfSense、Firewalla、OPNsenseのホームおよび企業ネットワークセキュリティ向けファイアウォールソリューションの包括的比較。ニーズに最適なオプションを見つけましょう。
@@ -130,8 +130,8 @@ ______
 
 Firewallaはニーズに応じた複数のハードウェアモデルを提供しています：
 
-- **[Firewalla Gold Plus](https://firewalla.com/products/firewalla-gold-plus)**. 2.5 GbEを4ポート搭載。Firewallaは初代モデルの販売を終了しました。
-- **[Firewalla Gold Pro](https://firewalla.com/products/firewalla-gold-pro)**. Gold Proは10 GbEに対応します。
+- **Firewalla Gold**：2.5 Gbpsポート搭載の高性能モデル、ギガビット以上のインターネットに対応
+- **Firewalla Gold Plus**：10 Gbps SFP+ポート搭載の強化版、マルチギガ接続向け
 - **Firewalla Purple**：小規模ネットワーク向けの中間モデル
 - **Firewalla Red**：基本的なホームネットワーク向けエントリーモデル
 
@@ -182,6 +182,8 @@ Firewallaのユーザー体験の基盤はモバイルアプリ（iOS/Android）
 **価格（2026年）:**
 - Firewalla Red: 189ドル
 - Firewalla Purple: 329ドル
+- Firewalla Gold: 499ドル
+- Firewalla Gold Plus: 699ドル
 
 **詳細はこちら**: [Firewallaホームネットワークセキュリティガイド](https://simeononsecurity.com/articles/firewalla-home-network-security-guide)
 
@@ -245,35 +247,24 @@ ______
 
 ## パフォーマンス比較：スループットとスケーラビリティ
 
-### 公開されたファイアウォールの実測値と公称値 {#ファイアウォールスループット2026年ベンチマーク}
+### ファイアウォールスループット（2026年ベンチマーク）
 
-公開値は機器と負荷が異なります。OPNsenseのオン・オフ測定は、その構成での検査コストを示します。製品を比較する前に、使う予定のルールで測定してください。
+同等ハードウェア（4コアIntel i5、8GB RAM）を基に：
 
-- 2023年3月、Dustin CastoはProtectli VP2420（Intel Celeron J6412、RAM 32 GB、有線2.5 GbE）上でOPNsenseのルーティングされた2つのインターフェースを経由し、iperf3の単一TCPストリームを測定しました。受信速度はIDS/IPS無効で2,300 Mbps（60秒）、片方でSuricataを有効にすると628 Mbps（120秒、約73%低下）、両方で有効にすると382 Mbps（120秒、約83%低下）でした。利用可能なSuricataルールセットをすべて有効にしました。各測定の正確なビルドやルールの版は記載されていません。Suricata は最初の検査テストでは LAN のみ、次のテストでは LAN と OPT1 で動作させました。[Home Network Guyの実測と生データ](https://homenetworkguy.com/review/protectli-vp2420/)。
-- NetgateはpfSense Plus搭載の4200について、10,000件のACLを使うファイアウォールでiperf3が8.61 Gbps、IMIXパケット構成が3.21 Gbpsと公表しています。複数ポートの双方向合計です。Firewallaは2.5 GbEを4ポート持つ初代Gold Plusについて、ソフトウェアによるパケット処理が5 Gbps、OpenVPNが120 Mbps、WireGuardが500 Mbpsと公表しています。仕様表には検査のオンとオフを同条件で測った値がありません。両機器の検査コストを比較できる測定値はここでは得られていません。[Netgate 4200](https://www.netgate.com/pfsense-plus-software/how-to-buy)・[Netgateの試験条件](https://www.netgate.com/hubfs/website-assets/netgate-hardware-comparison-doc.pdf)・[Firewalla Gold Plus](https://firewalla.com/products/firewalla-gold-plus)。
+| ソリューション | ステートフルファイアウォール | VPN（OpenVPN） | VPN（WireGuard） | IDS/IPS有効 |
+|----------|------------------|---------------|-----------------|-----------------|
+| **pfSense** | 10Gbps以上 | 400-600Mbps | 2-3Gbps | 2-3Gbps |
+| **OPNsense** | 10Gbps以上 | 350-550Mbps | 2-3Gbps | 2-4Gbps |
+| **Firewalla Gold** | 2.5Gbps | 150-200Mbps | 500-700Mbps | 2Gbps |
+| **Firewalla Gold Plus** | 10Gbps | 300-400Mbps | 1-1.5Gbps | 3-4Gbps |
 
-### 自宅のファイアウォールでIDSの負荷を測定する
-
-1. LANクライアントと隔離したWAN側サーバーをルーティングされた2つのポートに有線接続します。ISP回線には接続しません。LANとWANには別のサブネットを使い、ファイアウォールのWAN側とテストサーバーには同じWANサブネット内の固定アドレスを割り当てます。ファイアウォールを挟む前に、端末とリンクが目標速度を超えることを確認します。
-2. 端末、MTU、NAT、ルール、オフロード設定を固定します。サーバーで `iperf3 -s`、クライアントで `iperf3 -c SERVER -O 5 -t 60 -J` を実行し、SERVERはサーバーのアドレスに置き換えます。逆方向は `-R` を付けます。
-3. 検査なしとアラートのみのIDSを各方向で3回ずつ試します。インラインIPSを使う場合は別に測ります。
-4. 検査エンジンとルールが稼働していることを確認し、機器、ビルド、ルールの版、インターフェース、リンク速度、JSONを記録します。各方向・状態で受信側の中央値を使い、オフとオンの中央値の差をオフの中央値で割って100を掛けます。同等の設定を切り替えられない場合は、有効な機能を記録し、コストは未測定とします。
-
-### 更新に失敗したときに自宅のネットワークを復旧する
-
-1. 更新前に保護されたバックアップと、WAN情報、VLAN割り当て、ポートの記録を保存します。予備のルーターを用意します。
-2. 予備機か隔離した環境で、通信が途絶えてからクライアントがDHCPでアドレスを取得し、DNSを引いて上流側の試験先に到達するまでを計ります。隔離環境ではローカルのDNSとHTTPSの試験サービスを使います。
-3. 更新が失敗したら、まず予備機で接続を戻します。セグメント分離を維持できない場合、機密性の高い機器は切断したままにします。
-4. pfSenseまたはOPNsenseでは、互換性のある環境へ更新前の構成を復元し、必要ならインターフェースを再割り当てします。初代Gold Plusはアプリとのペアリングを保持し、モデル専用インストーラーを使って復元または交換します。OpenVPNサーバーは別途設定します。
-5. 運用に戻す前にWAN、DNS、ゲストとIoTの分離、VPN、IDSを確認します。接続復旧と全ポリシー復旧の時間は別々に記録します。
-
-[pfSenseの復元](https://docs.netgate.com/pfsense/en/latest/backup/restore.html)・[OPNsenseの復元](https://docs.opnsense.org/manual/backups.html)・[Firewallaの再導入](https://help.firewalla.com/hc/en-us/articles/360048626153-Firewalla-Gold-Gold-Plus-and-Gold-Plus-SFP-How-to-Flash-Installer-Image)・[Firewallaの復元](https://help.firewalla.com/hc/en-us/articles/360015356093-How-do-I-migrate-data-from-one-Firewalla-Box-to-another)。
+*注：パフォーマンスは設定、ルールの複雑さ、有効機能により変動します*
 
 ### スケーラビリティ
 
 - **pfSense**: 適切なハードウェアで家庭用ネットワークからマルチギガビットの企業展開までスケール可能
 - **OPNsense**: pfSenseと同様のスケーラビリティを持ち、企業レベルの負荷に対応
-- **Firewalla**: ホームから中小企業向けに最適
+- **Firewalla**: ホームから中小企業向けに最適（Gold Plusで最大10 Gbps対応）
 
 ______
 
@@ -300,7 +291,7 @@ ______
 **最適な選択肢: 技術リソースによる**
 
 - **ITスタッフがいる場合**: pfSenseまたはOPNsense（ライセンス費用ゼロ、最大機能）
-- **ITスタッフがいない場合**: Firewalla Gold SE（管理サービスのような簡単さ）
+- **ITスタッフがいない場合**: Firewalla GoldまたはGold Plus（管理サービスのような簡単さ）
 
 ### 中規模から大規模企業に最適
 
@@ -316,9 +307,11 @@ ______
 
 FirewallaはIoTデバイスの自動分類と保護に優れています。スマートホームデバイスの異常を検知する行動分析機能も備えています。
 
-### VPNスループットの比較 {#vpnスループットに最適}
+### VPNスループットに最適
 
-導入予定の機器で、VPNプロトコル、暗号化設定、通信方向をそろえて測ります。上の公開値から優劣は決まりません。
+**推奨: WireGuard搭載のpfSenseまたはOPNsense**
+
+最大のVPN性能（2～3 Gbps以上）を求めるなら、強力なハードウェア上のpfSenseまたはOPNsenseがFirewallaを大きく上回ります。
 
 ### 予算重視のユーザーに最適
 
@@ -337,6 +330,7 @@ ______
 | **セットアップの容易さ** | ⭐⭐⭐ | ⭐⭐⭐ | ⭐⭐⭐⭐⭐ |
 | **ユーザーインターフェース** | ⭐⭐⭐ | ⭐⭐⭐⭐⭐ | ⭐⭐⭐⭐⭐ |
 | **高度な機能** | ⭐⭐⭐⭐⭐ | ⭐⭐⭐⭐⭐ | ⭐⭐⭐ |
+| **VPN性能** | ⭐⭐⭐⭐⭐ | ⭐⭐⭐⭐⭐ | ⭐⭐⭐ |
 | **IDS/IPS** | ⭐⭐⭐⭐ | ⭐⭐⭐⭐⭐ | ⭐⭐⭐⭐ |
 | **コミュニティサポート** | ⭐⭐⭐⭐⭐ | ⭐⭐⭐⭐ | ⭐⭐⭐⭐ |
 | **継続コスト** | 無料 | 無料 | 購入後無料 |
@@ -351,7 +345,7 @@ ______
 
 機能表は検討の出発点になりますが、保護性能や処理性能が同等であることを示すものではありません。ファイアウォール製品、アプライアンスのモデル、ソフトウェアのリリース、有効なパッケージ、WAN速度、VPN暗号方式、パケットサイズ、試験方法によって結果は変わります。
 
-必要な速度を決め、検査ルールと普段のサービスを有効にして両方向を確認します。
+上記のスループット値を容量計画に使うには、再現可能な試験記録が必要です。正確なハードウェア、ソフトウェアのリリース、WAN/LANインターフェース、パケットサイズ、VPNプロトコル、IDSルール、トラフィックの方向、試験時間を記録してください。詳細が確認できるまでは参考値として扱ってください。
 
 Firewallaの現行ドキュメントにはGold SE、Gold Plus、Gold Pro、Purple SEの各シリーズが記載され、全機能を使う場合はRouter Modeが推奨されています。Firewalla Redや初代Purpleは古い記述に出てくるため、購入前に現在の販売状況を確認してください。[Firewallaのルーター互換性ガイド](https://help.firewalla.com/hc/en-us/articles/360009401874-Router-Compatibility)にはBridge Modeの制限も記載されています。
 
@@ -428,10 +422,10 @@ ______
 
 **SimeonOnSecurityの2026年推奨:**
 
-- **ホームユーザー（非技術者）**: Firewalla Gold SE
+- **ホームユーザー（非技術者）**: Firewalla GoldまたはGold Plus
 - **ホームラボ／愛好家**: OPNsense（モダンUI）またはpfSense（最大の成熟度）
 - **ITスタッフがいる小規模企業**: OPNsenseまたはpfSense
-- **ITスタッフがいない小規模企業**: Firewalla Gold SE
+- **ITスタッフがいない小規模企業**: Firewalla Gold Plus
 - **企業**: 企業向けハードウェア上のpfSenseまたはOPNsense
 
 覚えておいてください：「最良」のファイアウォールは、実際に適切に設定・維持できるものです。Firewallaのシンプルさは、誤設定されたpfSenseよりも非技術者にとっては優れたセキュリティを提供する場合があります。

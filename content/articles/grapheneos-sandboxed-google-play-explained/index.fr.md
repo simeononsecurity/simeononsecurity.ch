@@ -1,7 +1,7 @@
 ---
 title: "Sandboxed Google Play sur GrapheneOS expliqué"
 date: 2026-09-11
-lastmod: 2026-12-29
+lastmod: 2026-11-20
 toc: true
 draft: false
 description: "Découvrez ce que change Sandboxed Google Play sur GrapheneOS, quand un profil distinct est utile et comment s’articulent comptes, notifications et compatibilité des applications."
@@ -156,25 +156,6 @@ Complétez cet **inventaire** pour vos cinq applications principales. Les lignes
 **Exercice :** une application fonctionne lorsque son profil secondaire est actif, puis cesse de recevoir des messages après la fin de la session. Commencez par redémarrer le profil et refaire le test. Accorder l’accès aux contacts ne résoudrait pas une session arrêtée.
 
 **Critère de fin :** votre plan explique pourquoi chaque application se trouve dans son profil et quel test justifie de vous y fier. Réexaminez la ligne correspondante après une mise à jour qui modifie le comportement.
-
-{{< rawhtml >}}
-<p><a href="/downloads/grapheneos-app-checklist/grapheneos-app-checklist.fr.txt" download>Télécharger la liste de vérification des applications GrapheneOS</a></p>
-{{< /rawhtml >}}
-
-Enregistrez une copie et remplissez une fiche par application essentielle avant de transférer vos comptes. Notez le Pixel, la version exacte de GrapheneOS, les versions de l’application et de Play Services, la source, le profil, les autorisations et la date. Refaites le test après une mise à jour. Conservez les codes de récupération et les données de compte hors de cette fiche.
-
-Gardez la solution de secours jusqu’à validation de l’usage principal et du secours. Vérifiez les notifications avec la session ouverte et l’écran verrouillé, dans le profil actif, en arrière-plan et, pour un utilisateur secondaire, après la fermeture de session. Notez chaque état séparément. Un profil secondaire arrêté ne reçoit pas de notifications push. Redémarrez le profil et notez si la réception reprend. Pour les applications de travail, suivez la procédure d’inscription approuvée par votre employeur. Pour tester le transfert vers l’utilisateur actif, activez le transfert des notifications dans le profil source. Il est désactivé par défaut. [GrapheneOS](https://grapheneos.org/features#notification-forwarding).
-
-### Exemple rempli
-
-Un rapport communautaire de mars 2024 porte sur PostFinance 5.11.2, sur un Pixel 8 avec GrapheneOS `2024022800`, dans le profil propriétaire avec Google Play en bac à sable. Le rapport cite la banque en ligne, les virements et les factures électroniques. Des commentaires ultérieurs signalent des changements. Retestez les fonctions nécessaires. Les autres lignes décrivent des vérifications à faire. Leurs versions de système et d’application restent à relever et leurs résultats sont inconnus. L’auteur du rapport a installé PostFinance depuis Aurora Store. [Rapport PostFinance d’origine](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/414).
-
-| Usage | Application et profil | Vérification ou preuve | Solution de secours à vérifier |
-| --- | --- | --- | --- |
-| Banque | PostFinance 5.11.2, propriétaire avec Play | Rapport historique ci-dessus. Retestez la connexion et l’opération ou l’autorisation requise. | Gardez le téléphone déjà inscrit. Vérifiez séparément le site bancaire et son autorisation. |
-| Notifications push | Signal, utilisateur secondaire | Envoyez un message depuis un autre compte. Contrôlez la réception écran verrouillé, le transfert en arrière-plan et l’effet de la fin de session. | Prévoyez un appel ou un SMS en cas d’urgence. |
-| MFA | Aegis, propriétaire | Testez un code TOTP après redémarrage avec un compte peu sensible. Vérifiez la récupération avec un second facteur approuvé. | Gardez hors ligne une clé de sécurité enregistrée ou les codes de récupération. |
-| Applications de travail | Microsoft Teams, profil professionnel géré | Vérifiez avec l’équipe informatique l’inscription, la connexion, la MFA, la conformité et un appel de test. | Gardez un appareil géré ou un client de bureau approuvé. |
 
 ## Étapes suivantes
 

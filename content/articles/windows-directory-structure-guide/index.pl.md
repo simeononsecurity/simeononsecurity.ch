@@ -1,7 +1,7 @@
 ---
 title: "Struktura katalogów Windows"
 date: 2023-07-26
-lastmod: 2026-12-29
+lastmod: 2026-12-04
 toc: true
 draft: false
 description: Kompletny przewodnik na 2026 rok po strukturze katalogów Windows, zawierający diagramy wizualne, aktualizacje Windows 11, kwestie bezpieczeństwa oraz zaawansowane techniki nawigacji dla efektywnego zarządzania plikami.
@@ -72,60 +72,57 @@ Na najwyższym poziomie struktury katalogów znajduje się **katalog główny**,
 
 ### Diagram struktury plików Windows
 
-{{< figure src="windows-directory-map.webp" alt="Mapa folderów Windows z osobnymi gałęziami Users i ProgramData. Folder AppData w profilu użytkownika dzieli się na Local, LocalLow i Roaming." caption="Wybrane foldery na typowym dysku systemowym. Pełny schemat katalogów znajduje się poniżej." >}}
+Oto kompleksowa wizualna reprezentacja hierarchii systemu plików Windows:
 
-Wcięty element znajduje się w katalogu nadrzędnym. Lokalizacje zależą od instalacji i konfiguracji profilu.
-
-**`C:\`**
-
-- **`Windows`**. Pliki systemowe i składniki systemu operacyjnego
-  - `System32`. Natywne pliki binarne systemu
-  - `SysWOW64`. Warstwa zgodności 32-bitowej w systemach 64-bitowych
-  - `Boot`. Zasoby rozruchowe systemu Windows
-  - `Fonts`. Czcionki systemowe
-  - `Temp`. Tymczasowe pliki systemowe
-  - `assembly`. Zestawy .NET Framework
-  - `inf`. Informacje o instalacji sterowników
-  - `WinSxS`. Magazyn składników Windows Side-by-Side
-  - `Logs`. Pliki dziennika systemowego
-  - `Security`. Zasady i szablony zabezpieczeń
-- **`Program Files`**. Aplikacje 64-bitowe (w systemach 64-bitowych)
-  - `Common Files`. Współdzielone składniki programów
-  - **Foldery aplikacji**. Poszczególne zainstalowane programy
-- **`Program Files (x86)`**. Aplikacje 32-bitowe w systemach 64-bitowych
-  - `Common Files`
-  - **Foldery aplikacji**
-- **`Users`**. Katalogi profili użytkowników
-  - `Public`. Udostępnione pliki użytkowników
-  - `%USERPROFILE%`. Poszczególne profile użytkowników
-    - `Desktop`. Pliki pulpitu
-    - `Documents`. Dokumenty użytkownika
-    - `Downloads`. Pobrane pliki
-    - `Pictures`. Obrazy użytkownika
-    - `Videos`. Filmy użytkownika
-    - `Music`. Pliki audio użytkownika
-    - `AppData`. Dane aplikacji
-      - `Local`. Dane aplikacji specyficzne dla komputera
-      - `LocalLow`. Dane aplikacji o niskim poziomie integralności
-      - `Roaming`. Dane użytkownika dla skonfigurowanych profili mobilnych
-    - `OneDrive`. Pliki synchronizowane z chmurą, jeśli skonfigurowano OneDrive
-    - `Contacts`. Kontakty użytkownika
-- **`ProgramData`**. Udostępnione dane aplikacji (ukryte)
-  - `Microsoft`
-  - **Dane aplikacji**
-- **`PerfLogs`**. Dzienniki i raporty wydajności
-- **`$Recycle.Bin`**. Kosz (ukryty)
-- **`System Volume Information`**. Punkty przywracania systemu (ukryte)
-
-**Przykłady danych aplikacji**
-
-Wklej zmienną ścieżki w pasku adresu Eksploratora plików, aby otworzyć katalog odpowiadający Twojemu kontu lub komputerowi. To przykłady zastosowań. Każda aplikacja wybiera własne lokalizacje.
-
-- `%APPDATA%`. Ustawienia użytkownika, na przykład preferencje edytora tekstu. Skonfigurowany profil mobilny może przenosić te ustawienia między komputerami.
-- `%LOCALAPPDATA%`. Dane lokalne zalogowanego użytkownika, na przykład pamięć podręczna obrazów, którą przeglądarka może odtworzyć. Aplikacje przechowują tu również dane trwałe.
-- `%ProgramData%`. Wspólny stan na tym komputerze, na przykład harmonogram i historia zadań usługi kopii zapasowych. Dostęp zależy od uprawnień do katalogu.
-
-[Znane foldery systemu Windows w Microsoft Learn](https://learn.microsoft.com/en-us/windows/win32/shell/knownfolderid)
+```
+C:\ (Katalog główny)
+│
+├── Windows\                    [Pliki systemowe i składniki systemu operacyjnego]
+│   ├── System32\              [64-bitowe pliki systemowe i pliki wykonywalne]
+│   ├── SysWOW64\              [Warstwa zgodności 32-bitowej w systemach 64-bitowych]
+│   ├── Boot\                  [Konfiguracja rozruchu i pliki startowe]
+│   ├── Fonts\                 [Czcionki systemowe]
+│   ├── Temp\                  [Tymczasowe pliki systemowe]
+│   ├── assembly\              [Zestawy .NET Framework]
+│   ├── inf\                   [Informacje o instalacji sterowników]
+│   ├── WinSxS\                [Magazyn składników Windows Side-by-Side]
+│   ├── Logs\                  [Pliki dziennika systemowego]
+│   └── Security\              [Zasady i szablony zabezpieczeń]
+│
+├── Program Files\              [Aplikacje 64-bitowe (w systemach 64-bitowych)]
+│   ├── Common Files\          [Współdzielone składniki programów]
+│   └── [Foldery aplikacji]  [Poszczególne zainstalowane programy]
+│
+├── Program Files (x86)\        [Aplikacje 32-bitowe w systemach 64-bitowych]
+│   ├── Common Files\
+│   └── [Foldery aplikacji]
+│
+├── Users\                      [Katalogi profili użytkowników]
+│   ├── Public\                [Udostępnione pliki użytkowników]
+│   ├── [Nazwa użytkownika]\            [Poszczególne profile użytkowników]
+│   │   ├── Desktop\           [Pliki pulpitu]
+│   │   ├── Documents\         [Dokumenty użytkownika]
+│   │   ├── Downloads\         [Pobrane pliki]
+│   │   ├── Pictures\          [Obrazy użytkownika]
+│   │   ├── Videos\            [Filmy użytkownika]
+│   │   ├── Music\             [Pliki audio użytkownika]
+│   │   ├── AppData\           [Dane aplikacji]
+│   │   │   ├── Local\         [Dane aplikacji specyficzne dla komputera]
+│   │   │   ├── LocalLow\      [Dane aplikacji o niskim poziomie integralności]
+│   │   │   └── Roaming\       [Dane profilu mobilnego]
+│   │   ├── OneDrive\          [Pliki synchronizowane z chmurą (Windows 11)]
+│   │   └── Contacts\          [Kontakty użytkownika]
+│
+├── ProgramData\                [Udostępnione dane aplikacji (ukryte)]
+│   ├── Microsoft\
+│   └── [Dane aplikacji]
+│
+├── PerfLogs\                   [Dzienniki i raporty wydajności]
+│
+├── $Recycle.Bin\              [Kosz (ukryty)]
+│
+└── System Volume Information\  [Punkty przywracania systemu (ukryte)]
+```
 
 ______
 
@@ -166,7 +163,7 @@ ______
 | **Videos\** | Pliki wideo i nagrania | 10 GB - 2 TB |
 | **Music\** | Pliki audio i biblioteki muzyczne | 5 GB - 500 GB |
 | **AppData\Local\** | Lokalne dane aplikacji (nie synchronizowane) | 1 GB - 50 GB |
-| **AppData\Roaming\** | Dane użytkownika dla skonfigurowanych profili mobilnych | 500 MB - 10 GB |
+| **AppData\Roaming\** | Dane profilu roamingowego (synchronizowane między urządzeniami) | 500 MB - 10 GB |
 | **AppData\LocalLow\** | Dane aplikacji o niskim poziomie zaufania (aplikacje w piaskownicy) | 100 MB - 5 GB |
 | **OneDrive\** | Pliki synchronizowane z chmurą (domyślna integracja Windows 11) | Zmienny |
 
@@ -206,7 +203,7 @@ ______
 | **Fonts\** | Czcionki systemowe | Ważny |
 | **inf\** | Pliki informacji instalacji sterowników | Ważny |
 | **Logs\** | Logi CBS, DISM i operacji systemowych | Przydatny |
-| **Temp\** | Tymczasowe pliki systemowe | Użyj narzędzi systemu Windows do zarządzania pamięcią |
+| **Temp\** | Tymczasowe pliki systemowe | Można czyścić |
 
 **Wpływ na miejsce:** Katalog WinSxS (Windows Side-by-Side) może z czasem zajmować 10-40 GB. Choć wydaje się duży, rzeczywiste użycie dysku jest mniejsze dzięki twardym linkom. Użyj `Dism.exe /Online /Cleanup-Image /AnalyzeComponentStore`, aby przeanalizować faktyczny rozmiar.
 
@@ -216,14 +213,14 @@ ______
 
 **Dodatkowe lokalizacje Temp:**
 
-| Ścieżka | Zastosowanie |
-|------|-------|
-| **C:\Windows\Temp\** | Tymczasowe pliki systemowe |
-| **C:\Users\username\AppData\Local\Temp\** | Tymczasowe pliki użytkownika |
-| **C:\Temp\** | Starsza/niestandardowa lokalizacja tymczasowa aplikacji |
-| **%TEMP%** | Zmienna środowiskowa wskazująca na temp użytkownika |
+| Ścieżka | Zastosowanie | Częstotliwość czyszczenia |
+|------|-------|-------------------|
+| **C:\Windows\Temp\** | Tymczasowe pliki systemowe | Zalecane cotygodniowo |
+| **C:\Users\username\AppData\Local\Temp\** | Tymczasowe pliki użytkownika | Zalecane cotygodniowo |
+| **C:\Temp\** | Starsza/niestandardowa lokalizacja tymczasowa aplikacji | W razie potrzeby |
+| **%TEMP%** | Zmienna środowiskowa wskazująca na temp użytkownika | N/D (zmienna) |
 
-W przypadku plików tymczasowych przejrzyj kategorie oczyszczania w **Ustawienia > System > Pamięć**. Sprawdź Pobrane i Kosz przed włączeniem automatycznego oczyszczania tych lokalizacji. [Zarządzanie miejscem za pomocą Czujnika pamięci](https://support.microsoft.com/en-us/windows/manage-drive-space-with-storage-sense-654f6ada-7bfc-45e5-966b-e24aded96ad5)
+**Najlepsza praktyka czyszczenia:** Zgodnie z zaleceniami Microsoftu katalogi tymczasowe powinny być czyszczone co miesiąc. Storage Sense w Windows 11 może automatyzować ten proces. W 2026 roku przeciętny katalog temp gromadzi 2-10 GB miesięcznie.
 
 ### 6. Katalog ProgramData (C:\ProgramData)
 
@@ -516,10 +513,11 @@ Dism.exe /Online /Cleanup-Image /StartComponentCleanup /ResetBase
 
 ### Problem 5: Zbyt duży katalog AppData
 
-1. Poniższy raport podaje rozmiary katalogów w `%LOCALAPPDATA%`. Duży katalog wskazuje, gdzie warto sprawdzić zawartość.
-2. Użyj funkcji czyszczenia pamięci podręcznej w aplikacji lub wykonaj instrukcje dostawcy. W przeglądarce wybierz tylko pliki z pamięci podręcznej, aby zachować pliki cookie i aktywne sesje.
-3. Zachowaj całe drzewo katalogu `AppData` oraz katalogi aplikacji. Mogą zawierać profile, zapisane sesje, lokalne bazy danych lub dane dostępne offline. Przed zmianą katalogu utwórz kopię potrzebnych danych.
-4. Jeśli dostawca opisuje ręczne czyszczenie, zamknij aplikację i wyczyść tylko wskazaną pamięć podręczną. Otwórz ponownie aplikację i sprawdź ustawienia oraz dane.
+**Rozwiązania:**
+- Wyczyść pamięci podręczne przeglądarek (Chrome, Edge, Firefox)
+- Uruchom Oczyszczanie dysku skierowane na pliki użytkownika
+- Wyczyść pamięć podręczną Teams/Outlook
+- Usuń niepotrzebne dane aplikacji
 
 ```powershell
 # Pokaż największe foldery w AppData

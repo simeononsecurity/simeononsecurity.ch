@@ -1,7 +1,7 @@
 ---
 title: "Sandboxed Google Play auf GrapheneOS erklärt"
 date: 2026-09-11
-lastmod: 2026-12-29
+lastmod: 2026-11-20
 toc: true
 draft: false
 description: "Erfahre, was Sandboxed Google Play auf GrapheneOS ändert, wann ein separates Profil hilft und wie Konten, Benachrichtigungen und App-Kompatibilität zusammenwirken."
@@ -156,25 +156,6 @@ Erstelle diese **Übersicht** für deine fünf wichtigsten Apps. Die Zeilen sind
 **Prüfungsaufgabe:** Eine App funktioniert, solange ihr sekundäres Profil aktiv ist, und empfängt nach „Sitzung beenden“ keine Nachrichten mehr. Starte zuerst das Profil neu und wiederhole den Test. Kontaktzugriff zu gewähren würde eine beendete Sitzung nicht beheben.
 
 **Abschlusskriterium:** Dein Plan erklärt, warum jede App im ausgewählten Profil liegt und welcher Test den zuverlässigen Einsatz stützt. Prüfe den Eintrag erneut, wenn ein Update das Verhalten ändert.
-
-{{< rawhtml >}}
-<p><a href="/downloads/grapheneos-app-checklist/grapheneos-app-checklist.de.txt" download>GrapheneOS-App-Checkliste herunterladen</a></p>
-{{< /rawhtml >}}
-
-Speichere eine Kopie und fülle für jede unverzichtbare App ein Blatt aus, bevor du Konten umziehst. Notiere Pixel-Modell, genauen GrapheneOS-Build, App- und Play-Dienste-Version, Bezugsquelle, Profil, Berechtigungen und Testdatum. Teste nach Updates erneut. Bewahre Wiederherstellungscodes und Kontodaten außerhalb der Checkliste auf.
-
-Halte die Ausweichlösung bereit, bis der Hauptablauf und die Alternative auf deinem Gerät funktionieren. Prüfe Benachrichtigungen bei angemeldetem Konto und gesperrtem Bildschirm im aktiven Profil, im Hintergrund und bei sekundären Nutzern nach Sitzungsende. Erfass jeden Zustand einzeln. Ein gestopptes sekundäres Profil empfängt keine Push-Nachrichten. Starte das Profil erneut und prüfe, ob der Empfang wieder funktioniert. Nutze für Arbeits-Apps die vom Arbeitgeber freigegebene Registrierung. Aktiviere die Benachrichtigungsweiterleitung im Quellprofil, um sie für den aktiven Nutzer zu testen. Standardmäßig ist sie ausgeschaltet. [GrapheneOS](https://grapheneos.org/features#notification-forwarding).
-
-### Ausgefülltes Beispiel
-
-Ein Community-Bericht vom März 2024 nennt PostFinance 5.11.2 auf einem Pixel 8 mit GrapheneOS-Build `2024022800` im Besitzerprofil mit Sandbox-Google-Play. Der Bericht nennt Onlinebanking, Überweisungen und E-Rechnungen. Spätere Kommentare beschreiben Änderungen. Prüfe jede benötigte Funktion erneut. Die übrigen Zeilen sind geplante Tests. Die System- und App-Versionen sind noch zu erfassen, Ergebnisse liegen noch nicht vor. Die berichtende Person installierte PostFinance aus dem Aurora Store. [Ursprünglicher PostFinance-Bericht](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/414).
-
-| Ablauf | App und Profil | Prüfung oder Nachweis | Ausweichlösung prüfen |
-| --- | --- | --- | --- |
-| Banking | PostFinance 5.11.2, Besitzerprofil mit Play | Historischer Bericht oben. Teste Anmeldung und den benötigten Zahlungs- oder Freigabeablauf. | Behalte das bereits registrierte Telefon. Prüfe Web-Banking und dessen Freigabe separat. |
-| Push-Benachrichtigungen | Signal, sekundärer Nutzer | Sende eine Nachricht von einem anderen Konto. Prüfe Empfang bei gesperrtem Bildschirm, Weiterleitung im Hintergrund und Verhalten nach Sitzungsende. | Vereinbare einen Anruf oder eine SMS für dringende Fälle. |
-| MFA | Aegis, Besitzerprofil | Teste nach einem Neustart einen TOTP-Code mit einem wenig sensiblen Konto. Prüfe die Wiederherstellung mit einem freigegebenen zweiten Faktor. | Bewahre einen registrierten Sicherheitsschlüssel oder Wiederherstellungscodes offline auf. |
-| Arbeits-Apps | Microsoft Teams, verwaltetes Arbeitsprofil | Prüfe mit der IT Registrierung, Anmeldung, MFA, Richtlinienkonformität und einen Testanruf. | Halte ein freigegebenes verwaltetes Gerät oder einen Desktop-Client bereit. |
 
 ## Nächste Schritte
 

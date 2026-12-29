@@ -175,10 +175,6 @@ the public watch page explicitly reports the video unavailable and oEmbed also
 returns Not Found, remove the embed and its introduction from each locale.
 Keep the verified written procedure in the article.
 
-When the production privacy setting suppresses a retained YouTube shortcode,
-replace an empty video section with a localized link to the verified watch page.
-Check the rendered output before changing any playback setting.
-
 For articles based on supplied transcripts, replace truncated source URLs with
 verified canonical pages. Attribute memory-fit estimates to their original source
 when exact model-file revisions or runtime settings are unavailable. Keep those
@@ -222,14 +218,6 @@ n8n's former `/advanced-ai/accessing-n8n-mcp-server` path returns a Markdown
 connection guide lives at `/connect/connect-to-n8n-mcp-server`. Verify tool
 creation, execution, and permission claims against the deployed version rather
 than carrying behavior forward from an older video.
-
-## Vendor Support Dates
-
-For Windows Server support cutoffs, cross-check the [Windows Server release
-information table](https://learn.microsoft.com/windows/release-health/windows-server-release-info#windows-server-major-versions-by-servicing-option)
-against the product lifecycle page. Automated readers sometimes shift a Pacific Time
-cutoff into the following UTC calendar day. Use the vendor's date-only release
-table for the reader-facing cutoff and carry the same date across all locales.
 
 ## Local Inference Cost and Capacity Arithmetic
 

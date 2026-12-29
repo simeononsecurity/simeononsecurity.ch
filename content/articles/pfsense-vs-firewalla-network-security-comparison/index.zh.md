@@ -1,7 +1,7 @@
 ---
 title: "pfSense vs Firewalla vs OPNsense"
 date: 2023-11-14
-lastmod: 2026-12-29
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: 2026年pfSense、Firewalla和OPNsense防火墙解决方案的全面比较，适用于家庭和企业网络安全。为您的需求找到最佳选择。
@@ -131,8 +131,8 @@ ______
 
 Firewalla提供多款硬件型号以满足不同需求：
 
-- **[Firewalla Gold Plus](https://firewalla.com/products/firewalla-gold-plus)**. 四个 2.5 GbE 端口。Firewalla 已停止销售原版型号。
-- **[Firewalla Gold Pro](https://firewalla.com/products/firewalla-gold-pro)**. Gold Pro 提供 10 GbE。
+- **Firewalla Gold**：高性能型号，配备2.5 Gbps端口，适合千兆及以上互联网
+- **Firewalla Gold Plus**：升级版，配备10 Gbps SFP+端口，支持多千兆连接
 - **Firewalla Purple**：中端型号，适合小型网络
 - **Firewalla Red**：入门级设备，适合基础家庭网络
 
@@ -183,6 +183,8 @@ Firewalla用户体验的基石是其移动应用（iOS/Android）：
 **价格（2026年）：**
 - Firewalla Red：189美元
 - Firewalla Purple：329美元
+- Firewalla Gold：499美元
+- Firewalla Gold Plus：699美元
 
 **了解更多**：[Firewalla家庭网络安全指南](https://simeononsecurity.com/articles/firewalla-home-network-security-guide)
 
@@ -246,35 +248,24 @@ ______
 
 ## 性能对比：吞吐量与可扩展性
 
-### 已公布的防火墙吞吐量 {#防火墙吞吐量2026年基准测试}
+### 防火墙吞吐量（2026年基准测试）
 
-公开数据采用了不同设备和负载。OPNsense 的成对测试反映了该配置下的检测开销。比较产品前，先用自己的规则测量。
+基于等效硬件（4核Intel i5，8GB内存）：
 
-- 2023 年 3 月，Dustin Casto 在 Protectli VP2420（Intel Celeron J6412、32 GB 内存、有线 2.5 GbE）上，通过 OPNsense 的两个路由接口运行单流 iperf3 TCP 测试。接收端在关闭 IDS/IPS 时为 2300 Mbps（60 秒），单接口开启 Suricata 时为 628 Mbps（120 秒，下降约 73%），两个接口均开启时为 382 Mbps（120 秒，下降约 83%）。测试启用了所有可用规则集，未公布每轮测试的确切软件构建版本和规则版本。首次启用检查时，Suricata 仅在 LAN 接口运行。第二次在 LAN 和 OPT1 接口同时运行。[Home Network Guy 测试及原始输出](https://homenetworkguy.com/review/protectli-vp2420/)。
-- Netgate 公布，搭载 pfSense Plus 的 4200 在使用 10,000 条 ACL 时，iperf3 防火墙吞吐量为 8.61 Gbps，使用 IMIX 混合包时为 3.21 Gbps。这是端口间的双向合计值。Firewalla 公布，配备四个 2.5 GbE 端口的原版 Gold Plus 的软件包处理能力为 5 Gbps，OpenVPN 为 120 Mbps，WireGuard 为 500 Mbps。规格表未提供检测开关前后的成对测试。这里没有可比较的两款设备检测开销数据。[Netgate 4200](https://www.netgate.com/pfsense-plus-software/how-to-buy) · [Netgate 测试方法](https://www.netgate.com/hubfs/website-assets/netgate-hardware-comparison-doc.pdf) · [Firewalla Gold Plus](https://firewalla.com/products/firewalla-gold-plus)。
+| 方案 | 有状态防火墙 | VPN（OpenVPN） | VPN（WireGuard） | 启用IDS/IPS |
+|----------|------------------|---------------|-----------------|-----------------|
+| **pfSense** | 10+ Gbps | 400-600 Mbps | 2-3 Gbps | 2-3 Gbps |
+| **OPNsense** | 10+ Gbps | 350-550 Mbps | 2-3 Gbps | 2-4 Gbps |
+| **Firewalla Gold** | 2.5 Gbps | 150-200 Mbps | 500-700 Mbps | 2 Gbps |
+| **Firewalla Gold Plus** | 10 Gbps | 300-400 Mbps | 1-1.5 Gbps | 3-4 Gbps |
 
-### 测量家用防火墙启用 IDS 的吞吐量开销
-
-1. 将 LAN 客户端和隔离的 WAN 侧服务器用网线连接到两个路由接口，不接入运营商线路。给 LAN 和 WAN 使用不同的子网，为防火墙 WAN 接口和测试服务器设置同一 WAN 子网内的静态地址。接入防火墙前，确认端点和链路速度超过目标。
-2. 保持端点、MTU、NAT、规则和卸载设置不变。服务器执行 `iperf3 -s`，客户端执行 `iperf3 -c SERVER -O 5 -t 60 -J`，把 SERVER 换成实际地址。加 `-R` 测反向。
-3. 关闭检测和启用仅告警的 IDS 时，每种状态每个方向各测三次。如果使用内联 IPS，将其单独测试。
-4. 确认检测引擎和规则已运行，记录型号、构建版本、规则、接口、协商速率和 JSON。每种状态及方向取接收端中位数。用关闭与开启的中位数之差除以关闭时的中位数，再乘以 100。若没有等效开关，记录启用的功能，暂不填写检测开销。
-
-### 家庭网络更新失败后的恢复
-
-1. 更新前，保存受保护的配置备份、WAN 信息、VLAN 分配和端口标签，备好替代路由器。
-2. 在备用设备或隔离环境演练，从断网开始计时，直到客户端获得 DHCP 地址、完成 DNS 解析，并能访问上游测试目标。隔离演练时，使用实验网内的 DNS 和 HTTPS 测试服务。
-3. 更新失败时先用备用设备恢复联网。若备用设备无法维持分段，让敏感设备保持断开。
-4. pfSense 或 OPNsense 应在兼容的系统上恢复更新前的配置，必要时重新分配接口。原版 Gold Plus 应保留应用配对，用该型号的安装程序重新安装，再选恢复或更换。OpenVPN 服务器需单独配置。
-5. 重新投用前，检查 WAN、DNS、访客和 IoT 隔离、VPN 与 IDS。分别记录基本联网和完整策略恢复的时间。
-
-[pfSense 恢复](https://docs.netgate.com/pfsense/en/latest/backup/restore.html) · [OPNsense 恢复](https://docs.opnsense.org/manual/backups.html) · [Firewalla 重装](https://help.firewalla.com/hc/en-us/articles/360048626153-Firewalla-Gold-Gold-Plus-and-Gold-Plus-SFP-How-to-Flash-Installer-Image) · [Firewalla 恢复](https://help.firewalla.com/hc/en-us/articles/360015356093-How-do-I-migrate-data-from-one-Firewalla-Box-to-another)。
+*注：性能因配置、规则复杂度及启用功能不同而异*
 
 ### 可扩展性
 
 - **pfSense**：可扩展至家庭网络到多千兆企业部署，需配备合适硬件
 - **OPNsense**：与pfSense类似的可扩展性；可处理企业级负载
-- **Firewalla**：最适合家庭到中小型企业
+- **Firewalla**：最适合家庭到中小型企业（Gold Plus版本支持最高10 Gbps）
 
 ______
 
@@ -301,7 +292,7 @@ ______
 **最佳选择：取决于技术资源**
 
 - **有IT人员**：pfSense或OPNsense（零许可费用，功能最全）
-- **无IT人员**：Firewalla Gold SE（类似托管服务的简易性）
+- **无IT人员**：Firewalla Gold或Gold Plus（类似托管服务的简易性）
 
 ### 最适合中大型企业
 
@@ -317,9 +308,11 @@ ______
 
 Firewalla擅长自动分类和保护物联网设备。其行为分析能检测智能家居设备中的异常，可能表明被攻击。
 
-### 比较 VPN 吞吐量 {#最适合vpn吞吐量}
+### 最适合VPN吞吐量
 
-在计划部署的设备上，用相同的 VPN 协议、加密设置和流量方向测试。上面的数据无法判定哪款更快。
+**获胜者：配合WireGuard的pfSense或OPNsense**
+
+为了最大VPN性能（2-3+ Gbps），在强大硬件上运行的pfSense或OPNsense远超Firewalla。
 
 ### 最适合预算有限用户
 
@@ -338,6 +331,7 @@ ______
 | **易用性** | ⭐⭐⭐ | ⭐⭐⭐ | ⭐⭐⭐⭐⭐ |
 | **用户界面** | ⭐⭐⭐ | ⭐⭐⭐⭐⭐ | ⭐⭐⭐⭐⭐ |
 | **高级功能** | ⭐⭐⭐⭐⭐ | ⭐⭐⭐⭐⭐ | ⭐⭐⭐ |
+| **VPN性能** | ⭐⭐⭐⭐⭐ | ⭐⭐⭐⭐⭐ | ⭐⭐⭐ |
 | **IDS/IPS** | ⭐⭐⭐⭐ | ⭐⭐⭐⭐⭐ | ⭐⭐⭐⭐ |
 | **社区支持** | ⭐⭐⭐⭐⭐ | ⭐⭐⭐⭐ | ⭐⭐⭐⭐ |
 | **持续成本** | 免费 | 免费 | 购买后免费 |
@@ -352,7 +346,7 @@ ______
 
 功能表可作为有用的起点，但不能证明保护能力或性能相同。结果会受到防火墙产品、设备型号、软件版本、启用的软件包、WAN 速度、VPN 密码套件、数据包大小和测试方法影响。
 
-设定吞吐目标，在开启检测规则和日常家庭服务的情况下验证两个方向。
+在使用上文吞吐量数据进行容量规划前，需要可重复的测试记录。记录确切的硬件、软件版本、WAN 和 LAN 接口、数据包大小、VPN 协议、IDS 规则、流量方向和测试时长。获得这些信息前，请将数据视为示例。
 
 Firewalla 当前文档列出 Gold SE、Gold Plus、Gold Pro 和 Purple SE 系列，并建议使用 Router Mode 获得完整功能。旧资料中提到的 Firewalla Red 和初代 Purple，购买前应核实当前是否仍有供应。[Firewalla 路由器兼容性指南](https://help.firewalla.com/hc/en-us/articles/360009401874-Router-Compatibility)也说明了 Bridge Mode 的限制。
 
@@ -432,10 +426,10 @@ ______
 
 **SimeonOnSecurity 2026年推荐：**
 
-- **家庭用户（非技术）**：Firewalla Gold SE
+- **家庭用户（非技术）**：Firewalla Gold或Gold Plus
 - **家庭实验室/爱好者**：OPNsense（现代UI）或pfSense（最大成熟度）
 - **有IT的小型企业**：OPNsense或pfSense
-- **无IT的小型企业**：Firewalla Gold SE
+- **无IT的小型企业**：Firewalla Gold Plus
 - **企业**：在企业级硬件上运行pfSense或OPNsense
 
 记住：“最佳”防火墙是你能真正配置和维护好的防火墙。Firewalla的简易性可能为非技术用户提供比配置错误的pfSense更好的安全。

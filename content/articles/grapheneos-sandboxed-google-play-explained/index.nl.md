@@ -1,7 +1,7 @@
 ---
 title: "Sandboxed Google Play op GrapheneOS uitgelegd"
 date: 2026-09-11
-lastmod: 2026-12-29
+lastmod: 2026-11-20
 toc: true
 draft: false
 description: "Lees wat Sandboxed Google Play op GrapheneOS verandert, wanneer een apart profiel helpt en hoe accounts, meldingen en appcompatibiliteit samenhangen."
@@ -156,25 +156,6 @@ Vul deze **inventarisatie** in voor je vijf belangrijkste apps. De rijen hierond
 **Oefening:** een app werkt zolang het secundaire profiel actief is, maar ontvangt na Sessie beëindigen geen berichten meer. Start het profiel opnieuw en test opnieuw. Toegang tot contacten geven lost een beëindigde sessie niet op.
 
 **Voltooiingscriterium:** je plan legt uit waarom elke app in het gekozen profiel staat en welke test vertrouwen op de app rechtvaardigt. Beoordeel de betreffende rij opnieuw als een update het gedrag verandert.
-
-{{< rawhtml >}}
-<p><a href="/downloads/grapheneos-app-checklist/grapheneos-app-checklist.nl.txt" download>Download de GrapheneOS-appchecklist</a></p>
-{{< /rawhtml >}}
-
-Bewaar een kopie en vul per onmisbare app een formulier in voordat je accounts verhuist. Noteer de Pixel, exacte GrapheneOS-build, app- en Play-servicesversies, bron, profiel, machtigingen en datum. Test opnieuw na updates. Houd herstelcodes en accountgegevens buiten het formulier.
-
-Houd de terugvaloptie beschikbaar totdat de hoofdhandeling en de terugvaloptie op jouw toestel werken. Controleer meldingen als je bent ingelogd met een vergrendeld scherm, in het actieve profiel, op de achtergrond en bij secundaire gebruikers na sessiebeëindiging. Leg elke stand apart vast. Een gestopt secundair profiel ontvangt geen pushmeldingen. Start het profiel opnieuw en noteer of de ontvangst wordt hervat. Volg voor werkapps de registratieprocedure van je werkgever. Schakel het doorsturen van meldingen in het bronprofiel in om dit voor de actieve gebruiker te testen. Het staat standaard uit. [GrapheneOS](https://grapheneos.org/features#notification-forwarding).
-
-### Ingevuld voorbeeld
-
-Een communityrapport uit maart 2024 gebruikte PostFinance 5.11.2 op een Pixel 8 met GrapheneOS-build `2024022800` in het eigenaarsprofiel met afgeschermde Google Play. Het rapport noemt onlinebankieren, overschrijvingen en elektronische facturen. Latere reacties melden veranderingen. Test je benodigde functies opnieuw. De andere regels zijn geplande tests. Versies van systeem en apps moeten nog worden genoteerd. Er zijn geen testuitkomsten. De melder installeerde PostFinance vanuit Aurora Store. [Oorspronkelijk PostFinance-rapport](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/414).
-
-| Gebruik | App en profiel | Controle of bewijs | Terugvaloptie om te testen |
-| --- | --- | --- | --- |
-| Bankieren | PostFinance 5.11.2, eigenaar met Play | Historisch rapport hierboven. Hertest inloggen en de specifieke betaling of goedkeuring. | Behoud de eerder geregistreerde telefoon. Test internetbankieren en de bijbehorende autorisatie apart. |
-| Pushmeldingen | Signal, secundaire gebruiker | Stuur een bericht vanaf een ander account. Controleer ontvangst tijdens schermvergrendeling, doorsturen op de achtergrond en gedrag na sessiebeëindiging. | Spreek af om bij spoed te bellen of te sms’en. |
-| MFA | Aegis, eigenaarsprofiel | Test na herstart een TOTP-code met een account met weinig risico. Controleer herstel met een goedgekeurde tweede factor. | Bewaar een geregistreerde beveiligingssleutel of herstelcodes offline. |
-| Werkapps | Microsoft Teams, beheerd werkprofiel | Verifieer aanmelding, inloggen, MFA, beleidsnaleving en een testgesprek met de IT-afdeling. | Houd een goedgekeurd beheerd apparaat of desktopclient beschikbaar. |
 
 ## Volgende stappen
 

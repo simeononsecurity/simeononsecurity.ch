@@ -1,7 +1,7 @@
 ---
 title: "pfSense vs Firewalla vs OPNsense"
 date: 2023-11-14
-lastmod: 2026-12-29
+lastmod: 2026-11-29
 toc: true
 draft: false
 description: Comparație cuprinzătoare 2026 a soluțiilor de firewall pfSense, Firewalla și OPNsense pentru securitatea rețelelor de acasă și enterprise. Găsește cea mai bună opțiune pentru nevoile tale.
@@ -131,8 +131,8 @@ ______
 
 Firewalla oferă mai multe modele hardware pentru a satisface nevoi diferite:
 
-- **[Firewalla Gold Plus](https://firewalla.com/products/firewalla-gold-plus)**. Patru porturi de 2,5 GbE. Firewalla a încetat vânzarea modelului original.
-- **[Firewalla Gold Pro](https://firewalla.com/products/firewalla-gold-pro)**. Gold Pro oferă 10 GbE.
+- **Firewalla Gold**: Model de înaltă performanță cu porturi de 2,5 Gbps, potrivit pentru internet gigabit+
+- **Firewalla Gold Plus**: Versiune îmbunătățită cu porturi 10 Gbps SFP+ pentru conexiuni mai mulți gigabiți
 - **Firewalla Purple**: Opțiune medie pentru rețele mai mici
 - **Firewalla Red**: Dispozitiv entry-level pentru rețele de acasă de bază
 
@@ -183,6 +183,8 @@ Pilonul experienței utilizator Firewalla este aplicația sa mobilă (iOS/Androi
 **Prețuri (2026):**
 - Firewalla Red: 189$
 - Firewalla Purple: 329$
+- Firewalla Gold: 499$
+- Firewalla Gold Plus: 699$
 
 **Aflați mai multe**: [Ghidul de securitate pentru rețeaua de acasă Firewalla](https://simeononsecurity.com/articles/firewalla-home-network-security-guide)
 
@@ -246,35 +248,24 @@ ______
 
 ## Compararea performanței: Debit și scalabilitate
 
-### Debite publicate pentru firewall {#debit-firewall-benchmark-uri-2026}
+### Debit firewall (benchmark-uri 2026)
 
-Rezultatele publicate folosesc echipamente și sarcini diferite. Testul pereche OPNsense arată costul inspecției în configurația testată. Măsoară cu regulile tale înainte de a compara produsele.
+Bazat pe hardware echivalent (Intel i5 4-core, 8GB RAM):
 
-- În martie 2023, Dustin Casto a testat un Protectli VP2420 (Intel Celeron J6412, 32 GB RAM, 2,5 GbE prin cablu). A trimis un singur flux TCP iperf3 între două interfețe rutate OPNsense. Receptorul a măsurat 2.300 Mbps fără IDS/IPS (60 s), 628 Mbps cu Suricata pe o interfață (120 s, cu circa 73% mai puțin) și 382 Mbps cu Suricata pe ambele (120 s, cu circa 83% mai puțin). A activat toate seturile de reguli disponibile. Testul nu precizează versiunile exacte ale programelor și regulilor pentru fiecare rulare. Suricata a rulat pe LAN în primul test cu inspecție și pe LAN și OPT1 în al doilea. [Testul și datele Home Network Guy](https://homenetworkguy.com/review/protectli-vp2420/).
-- Pentru 4200 cu pfSense Plus, Netgate declară 8,61 Gbps cu iperf3 și 10.000 de ACL-uri, față de 3,21 Gbps cu amestecul de pachete IMIX. Valorile însumează traficul bidirecțional pe porturi. Firewalla declară pentru Gold Plus original, cu patru porturi de 2,5 GbE, 5 Gbps pentru procesarea pachetelor în software, 120 Mbps cu OpenVPN și 500 Mbps cu WireGuard. Fișa nu include o pereche cu și fără inspecție. Nu avem aici valori comparabile pentru costul inspecției pe aceste două echipamente. [Netgate 4200](https://www.netgate.com/pfsense-plus-software/how-to-buy) · [Metoda Netgate](https://www.netgate.com/hubfs/website-assets/netgate-hardware-comparison-doc.pdf) · [Firewalla Gold Plus](https://firewalla.com/products/firewalla-gold-plus).
+| Soluție | Firewall Stateful | VPN (OpenVPN) | VPN (WireGuard) | IDS/IPS activat |
+|---------|------------------|---------------|-----------------|-----------------|
+| **pfSense** | 10+ Gbps | 400-600 Mbps | 2-3 Gbps | 2-3 Gbps |
+| **OPNsense** | 10+ Gbps | 350-550 Mbps | 2-3 Gbps | 2-4 Gbps |
+| **Firewalla Gold** | 2.5 Gbps | 150-200 Mbps | 500-700 Mbps | 2 Gbps |
+| **Firewalla Gold Plus** | 10 Gbps | 300-400 Mbps | 1-1.5 Gbps | 3-4 Gbps |
 
-### Măsoară costul IDS în rețeaua de acasă
-
-1. Conectează prin cablu un client LAN și un server WAN izolat la două interfețe rutate, fără legătură cu furnizorul. Folosește subrețele diferite pentru LAN și WAN. Atribuie adrese statice din aceeași subrețea interfeței WAN a firewallului și serverului de test. Verifică dacă dispozitivele și legătura depășesc ținta fără firewall.
-2. Păstrează aceleași dispozitive, MTU, NAT, reguli și accelerare. Rulează `iperf3 -s` pe server și `iperf3 -c SERVER -O 5 -t 60 -J` pe client, cu adresa serverului în loc de SERVER. Repetă cu `-R` în sens invers.
-3. Fă trei teste în fiecare sens fără inspecție, cu IDS doar în mod de alertare și, dacă folosești, cu IPS în linie separat. Verifică dacă motorul și regulile sunt active.
-4. Notează modelul, versiunile, regulile, interfețele, vitezele negociate și păstrează JSON. Folosește mediana la receptor pe sens și mod. Împarte diferența dintre medianele fără și cu IDS la mediana fără IDS și înmulțește cu 100. Dacă nu ai un comutator echivalent, notează funcțiile active și lasă costul necompletat.
-
-### Refă rețeaua de acasă după o actualizare eșuată
-
-1. Înainte de actualizare, salvează o copie protejată a configurației, datele WAN, VLAN-urile și etichetele porturilor. Pregătește un router de rezervă.
-2. Repetă pe rezervă sau într-o rețea izolată și cronometrează de la întrerupere până când un client obține DHCP, rezolvă DNS și ajunge la o destinație de test din rețeaua din amonte. Într-un laborator izolat, folosește servicii DNS și HTTPS locale.
-3. După o eroare, folosește mai întâi rezerva. Păstrează dispozitivele sensibile deconectate dacă rezerva nu le izolează.
-4. Pentru pfSense sau OPNsense, restaurează copia dinaintea actualizării pe o instalare compatibilă și reasociază interfețele dacă e nevoie. Pentru Gold Plus original, păstrează asocierea aplicației, folosește instalatorul modelului și opțiunea de restaurare sau înlocuire. Configurează separat serverul OpenVPN.
-5. Verifică WAN, DNS, izolarea oaspeților și IoT, VPN și IDS înainte de repunere. Notează separat timpul pentru conectivitate și cel pentru întreaga politică.
-
-[Restaurare pfSense](https://docs.netgate.com/pfsense/en/latest/backup/restore.html) · [Restaurare OPNsense](https://docs.opnsense.org/manual/backups.html) · [Reinstalare Firewalla](https://help.firewalla.com/hc/en-us/articles/360048626153-Firewalla-Gold-Gold-Plus-and-Gold-Plus-SFP-How-to-Flash-Installer-Image) · [Restaurare Firewalla](https://help.firewalla.com/hc/en-us/articles/360015356093-How-do-I-migrate-data-from-one-Firewalla-Box-to-another).
+*Notă: Performanța variază în funcție de configurație, complexitatea regulilor și funcțiile activate*
 
 ### Scalabilitate
 
 - **pfSense**: Se extinde de la rețele casnice la implementări de întreprindere mai mulți gigabiți cu hardware adecvat
 - **OPNsense**: Scalabilitate similară cu pfSense. Gestionează sarcini de nivel enterprise
-- **Firewalla**: Potrivit pentru locuințe și firme mici sau mijlocii
+- **Firewalla**: Potrivit pentru locuințe și firme mici sau mijlocii (până la 10 Gbps cu Gold Plus)
 
 ______
 
@@ -301,7 +292,7 @@ Pentru cei cărora le place să experimenteze și să învețe, pfSense și OPNs
 **Cea mai bună alegere: depinde de resursele tehnice**
 
 - **Cu personal IT**: pfSense sau OPNsense (fără costuri de licențiere, funcționalitate maximă)
-- **Fără personal IT**: Firewalla Gold SE (simplitate asemănătoare unui serviciu administrat)
+- **Fără personal IT**: Firewalla Gold sau Gold Plus (simplitate asemănătoare unui serviciu administrat)
 
 ### Cea mai bună opțiune pentru întreprinderi mijlocii și mari
 
@@ -317,9 +308,11 @@ Mediile de întreprindere au nevoie de funcțiile avansate, monitorizarea și co
 
 Firewalla excelează la clasificarea și securizarea automată a dispozitivelor IoT. Analiza comportamentală detectează anomalii ale dispozitivelor inteligente din locuință care ar putea indica o compromitere.
 
-### Compară debitul VPN {#cea-mai-bună-opțiune-pentru-debit-vpn}
+### Cea mai bună opțiune pentru debit VPN
 
-Măsoară același protocol VPN, aceiași parametri de criptare și același sens pe echipamentul ales. Cifrele publicate nu stabilesc un câștigător.
+**Câștigător: pfSense sau OPNsense cu WireGuard**
+
+Pentru performanță VPN maximă (2-3+ Gbps), pfSense sau OPNsense pe hardware performant depășește semnificativ Firewalla.
 
 ### Cea mai bună opțiune pentru bugete limitate
 
@@ -338,6 +331,7 @@ ______
 | **Ușurința configurării** | ⭐⭐⭐ | ⭐⭐⭐ | ⭐⭐⭐⭐⭐ |
 | **Interfață de utilizare** | ⭐⭐⭐ | ⭐⭐⭐⭐⭐ | ⭐⭐⭐⭐⭐ |
 | **Funcții avansate** | ⭐⭐⭐⭐⭐ | ⭐⭐⭐⭐⭐ | ⭐⭐⭐ |
+| **Performanță VPN** | ⭐⭐⭐⭐⭐ | ⭐⭐⭐⭐⭐ | ⭐⭐⭐ |
 | **IDS/IPS** | ⭐⭐⭐⭐ | ⭐⭐⭐⭐⭐ | ⭐⭐⭐⭐ |
 | **Sprijinul comunității** | ⭐⭐⭐⭐⭐ | ⭐⭐⭐⭐ | ⭐⭐⭐⭐ |
 | **Costuri recurente** | Gratuit | Gratuit | Gratuit după cumpărare |
@@ -351,7 +345,7 @@ ______
 
 Tabelul de funcții este un punct de plecare util, dar nu demonstrează că protecția sau performanța sunt echivalente. Rezultatul depinde de produsul firewall, modelul echipamentului, versiunea software, pachetele activate, viteza WAN, cifrul VPN, dimensiunea pachetelor și metoda de testare.
 
-Fixează o țintă și verifică ambele sensuri cu regulile de inspecție și serviciile obișnuite active.
+Înainte de a folosi valorile de throughput de mai sus la planificarea capacității, este necesar un raport de test reproductibil. Notează hardware-ul exact, versiunea software, interfețele WAN și LAN, dimensiunea pachetelor, protocolul VPN, regulile IDS, direcția traficului și durata testului. Consideră valorile orientative până când aceste detalii sunt disponibile.
 
 Documentația actuală Firewalla enumeră familiile Gold SE, Gold Plus, Gold Pro și Purple SE și recomandă Router Mode pentru setul complet de funcții. Verifică disponibilitatea actuală înainte de a cumpăra Firewalla Red sau modelul Purple original, menționate în referințe mai vechi. [Ghidul Firewalla de compatibilitate a routerelor](https://help.firewalla.com/hc/en-us/articles/360009401874-Router-Compatibility) descrie și limitele Bridge Mode.
 
@@ -429,10 +423,10 @@ Alegerea între [**pfSense**](https://www.pfsense.org/), [**Firewalla**](https:/
 
 **Recomandările SimeonOnSecurity pentru 2026:**
 
-- **Utilizatori casnici (fără pregătire tehnică)**: Firewalla Gold SE
+- **Utilizatori casnici (fără pregătire tehnică)**: Firewalla Gold sau Gold Plus
 - **Laboratoare casnice / pasionați**: OPNsense (interfață modernă) sau pfSense (maturitate maximă)
 - **Firme mici cu IT**: OPNsense sau pfSense
-- **Firme mici fără IT**: Firewalla Gold SE
+- **Firme mici fără IT**: Firewalla Gold Plus
 - **Întreprinderi**: pfSense sau OPNsense pe hardware de nivel enterprise
 
 Rețineți: cel mai bun firewall este cel pe care îl configurați și întrețineți corect. Simplitatea Firewalla poate oferi mai multă securitate utilizatorilor fără pregătire tehnică decât o instalare pfSense configurată greșit.

@@ -1,7 +1,7 @@
 ---
 title: "Windows-directorystructuur"
 date: 2023-07-26
-lastmod: 2026-12-29
+lastmod: 2026-12-04
 toc: true
 draft: false
 description: Volledige gids 2026 voor de Windows-directorystructuur inclusief visuele diagrammen, Windows 11-updates, beveiligingsoverwegingen en deskundige navigatietechnieken voor efficiënt bestandbeheer.
@@ -72,60 +72,57 @@ Op het hoogste niveau van de directorystructuur bevindt zich de **rootdirectory*
 
 ### Windows-bestandsstructuurdiagram
 
-{{< figure src="windows-directory-map.webp" alt="Overzicht van Windows-mappen met aparte takken voor Users en ProgramData. Onder het gebruikersprofiel vertakt AppData zich in Local, LocalLow en Roaming." caption="Enkele mappen op een typisch systeemstation. Het volledige mappenoverzicht volgt hieronder." >}}
+Hier is een uitgebreide visuele weergave van de hiërarchie van het Windows-bestandssysteem:
 
-Een ingesprongen regel hoort bij de bovenliggende map. De locaties hangen af van de installatie en profielinstellingen.
-
-**`C:\`**
-
-- **`Windows`**. Systeembestanden en onderdelen van het besturingssysteem
-  - `System32`. Systeembestanden voor de eigen architectuur
-  - `SysWOW64`. 32-bitcompatibiliteitslaag op 64-bitsystemen
-  - `Boot`. Bestanden voor het opstarten van Windows
-  - `Fonts`. Systeemlettertypen
-  - `Temp`. Tijdelijke systeembestanden
-  - `assembly`. .NET Framework-onderdelen
-  - `inf`. Installatiegegevens van stuurprogramma’s
-  - `WinSxS`. Windows Side-by-Side-onderdelenarchief
-  - `Logs`. Systeemlogbestanden
-  - `Security`. Beveiligingsbeleid en sjablonen
-- **`Program Files`**. 64-bittoepassingen (op 64-bitsystemen)
-  - `Common Files`. Gedeelde programmaonderdelen
-  - **Applicatiemappen**. Afzonderlijk geïnstalleerde programma’s
-- **`Program Files (x86)`**. 32-bittoepassingen op 64-bitsystemen
-  - `Common Files`
-  - **Applicatiemappen**
-- **`Users`**. Gebruikersprofielmappen
-  - `Public`. Gedeelde gebruikersbestanden
-  - `%USERPROFILE%`. Afzonderlijke gebruikersprofielen
-    - `Desktop`. Bureaubladbestanden
-    - `Documents`. Gebruikersdocumenten
-    - `Downloads`. Gedownloade bestanden
-    - `Pictures`. Gebruikersafbeeldingen
-    - `Videos`. Gebruikersvideo’s
-    - `Music`. Gebruikersaudiobestanden
-    - `AppData`. Applicatiegegevens
-      - `Local`. Appgegevens die specifiek zijn voor de computer
-      - `LocalLow`. Appgegevens met lage integriteit
-      - `Roaming`. Gegevens per gebruiker voor geconfigureerde zwervende profielen
-    - `OneDrive`. Bestanden die met de cloud worden gesynchroniseerd als OneDrive is ingesteld
-    - `Contacts`. Gebruikerscontacten
-- **`ProgramData`**. Gedeelde applicatiegegevens (verborgen)
-  - `Microsoft`
-  - **Applicatiegegevens**
-- **`PerfLogs`**. Prestatielogboeken en rapporten
-- **`$Recycle.Bin`**. Prullenbak (verborgen)
-- **`System Volume Information`**. Systeemherstelpunten (verborgen)
-
-**Voorbeelden van toepassingsgegevens**
-
-Plak een padvariabele in de adresbalk van Verkenner om de bijbehorende map voor je account of computer te openen. Dit zijn voorbeelden. Elke toepassing kiest haar eigen locaties.
-
-- `%APPDATA%`. Instellingen per gebruiker, zoals de voorkeuren van een teksteditor. Een ingesteld zwervend profiel kan deze instellingen meenemen naar andere computers.
-- `%LOCALAPPDATA%`. Lokale gegevens van de aangemelde gebruiker, zoals een afbeeldingscache die de browser opnieuw opbouwt. Toepassingen bewaren hier ook blijvende gegevens.
-- `%ProgramData%`. Gedeelde status op deze computer, zoals de planning en taakgeschiedenis van een back-upservice. Mapmachtigingen bepalen de toegang.
-
-[Bekende Windows-mappen op Microsoft Learn](https://learn.microsoft.com/en-us/windows/win32/shell/knownfolderid)
+```
+C:\ (Hoofdmap)
+│
+├── Windows\                    [Systeembestanden en onderdelen van het besturingssysteem]
+│   ├── System32\              [64-bitsysteembestanden en uitvoerbare bestanden]
+│   ├── SysWOW64\              [32-bitcompatibiliteitslaag op 64-bitsystemen]
+│   ├── Boot\                  [Opstartconfiguratie en opstartbestanden]
+│   ├── Fonts\                 [Systeemlettertypen]
+│   ├── Temp\                  [Tijdelijke systeembestanden]
+│   ├── assembly\              [.NET Framework-onderdelen]
+│   ├── inf\                   [Installatiegegevens van stuurprogramma’s]
+│   ├── WinSxS\                [Windows Side-by-Side-onderdelenarchief]
+│   ├── Logs\                  [Systeemlogbestanden]
+│   └── Security\              [Beveiligingsbeleid en sjablonen]
+│
+├── Program Files\              [64-bittoepassingen (op 64-bitsystemen)]
+│   ├── Common Files\          [Gedeelde programmaonderdelen]
+│   └── [Applicatiemappen]  [Afzonderlijk geïnstalleerde programma’s]
+│
+├── Program Files (x86)\        [32-bittoepassingen op 64-bitsystemen]
+│   ├── Common Files\
+│   └── [Applicatiemappen]
+│
+├── Users\                      [Gebruikersprofielmappen]
+│   ├── Public\                [Gedeelde gebruikersbestanden]
+│   ├── [Gebruikersnaam]\            [Afzonderlijke gebruikersprofielen]
+│   │   ├── Desktop\           [Bureaubladbestanden]
+│   │   ├── Documents\         [Gebruikersdocumenten]
+│   │   ├── Downloads\         [Gedownloade bestanden]
+│   │   ├── Pictures\          [Gebruikersafbeeldingen]
+│   │   ├── Videos\            [Gebruikersvideo’s]
+│   │   ├── Music\             [Gebruikersaudiobestanden]
+│   │   ├── AppData\           [Applicatiegegevens]
+│   │   │   ├── Local\         [Appgegevens die specifiek zijn voor de computer]
+│   │   │   ├── LocalLow\      [Appgegevens met lage integriteit]
+│   │   │   └── Roaming\       [Roamingprofielgegevens]
+│   │   ├── OneDrive\          [Met de cloud gesynchroniseerde bestanden (Windows 11)]
+│   │   └── Contacts\          [Gebruikerscontacten]
+│
+├── ProgramData\                [Gedeelde applicatiegegevens (verborgen)]
+│   ├── Microsoft\
+│   └── [Applicatiegegevens]
+│
+├── PerfLogs\                   [Prestatielogboeken en rapporten]
+│
+├── $Recycle.Bin\              [Prullenbak (verborgen)]
+│
+└── System Volume Information\  [Systeemherstelpunten (verborgen)]
+```
 
 ______
 
@@ -166,7 +163,7 @@ De **Gebruikersdirectory** (ook bekend als de Gebruikersprofielmap) slaat gepers
 | **Videos\** | Videobestanden en opnames | 10 GB - 2 TB |
 | **Music\** | Audiobestanden en muziekcollecties | 5 GB - 500 GB |
 | **AppData\Local\** | Lokale applicatiegegevens (niet-roaming) | 1 GB - 50 GB |
-| **AppData\Roaming\** | Gegevens per gebruiker voor geconfigureerde zwervende profielen | 500 MB - 10 GB |
+| **AppData\Roaming\** | Roaming profielgegevens (synchroniseert tussen apparaten) | 500 MB - 10 GB |
 | **AppData\LocalLow\** | Applicatiegegevens met lage integriteit (sandboxed apps) | 100 MB - 5 GB |
 | **OneDrive\** | Cloud-gesynchroniseerde bestanden (standaardintegratie Windows 11) | Variabel |
 
@@ -206,7 +203,7 @@ De **Windows-map** bevat systeembestanden en bronnen die nodig zijn voor het Win
 | **Fonts\** | Systeemlettertypen | Belangrijk |
 | **inf\** | Installatie-informatie voor stuurprogramma's | Belangrijk |
 | **Logs\** | CBS-, DISM- en systeemlogboeken | Nuttig |
-| **Temp\** | Systeemwijde tijdelijke bestanden | Gebruik de opslaghulpmiddelen van Windows |
+| **Temp\** | Systeemwijde tijdelijke bestanden | Kan worden opgeschoond |
 
 **Opslagimpact:** De WinSxS-map (Windows Side-by-Side) kan in de loop van de tijd groeien tot 10-40 GB. Hoewel het groot lijkt, is het daadwerkelijke schijfgebruik minder vanwege harde koppelingen. Gebruik `Dism.exe /Online /Cleanup-Image /AnalyzeComponentStore` om de werkelijke omvang te analyseren.
 
@@ -216,14 +213,14 @@ De **map Tijdelijke Bestanden** bevat tijdelijke bestanden die door verschillend
 
 **Aanvullende tijdelijke locaties:**
 
-| Pad | Gebruik |
-|------|-------|
-| **C:\Windows\Temp\** | Systeemwijde tijdelijke bestanden |
-| **C:\Users\gebruikersnaam\AppData\Local\Temp\** | Gebruikersspecifieke tijdelijke bestanden |
-| **C:\Temp\** | Legacy/aanpasbare applicatietijdelijke locatie |
-| **%TEMP%** | Omgevingsvariabele die naar gebruikers-temp wijst |
+| Pad | Gebruik | Opruimfrequentie |
+|------|-------|-------------------|
+| **C:\Windows\Temp\** | Systeemwijde tijdelijke bestanden | Wekelijks aanbevolen |
+| **C:\Users\gebruikersnaam\AppData\Local\Temp\** | Gebruikersspecifieke tijdelijke bestanden | Wekelijks aanbevolen |
+| **C:\Temp\** | Legacy/aanpasbare applicatietijdelijke locatie | Naar behoefte |
+| **%TEMP%** | Omgevingsvariabele die naar gebruikers-temp wijst | N.v.t. (variabele) |
 
-Bekijk voor tijdelijke bestanden de opruimcategorieën onder **Instellingen > Systeem > Opslag**. Controleer Downloads en de Prullenbak voordat je automatisch opruimen voor deze locaties inschakelt. [Schijfruimte beheren met Slim opslaan](https://support.microsoft.com/en-us/windows/manage-drive-space-with-storage-sense-654f6ada-7bfc-45e5-966b-e24aded96ad5)
+**Beste praktijk voor opruimen:** Volgens de beste praktijken van Microsoft moeten tijdelijke mappen maandelijks worden opgeschoond. Storage Sense van Windows 11 kan dit proces automatiseren. In 2026 verzamelt een gemiddelde tijdelijke map maandelijks 2-10 GB aan data.
 
 ### 6. ProgramData-map (C:\ProgramData)
 
@@ -516,10 +513,11 @@ Dism.exe /Online /Cleanup-Image /StartComponentCleanup /ResetBase
 
 ### Probleem 5: AppData Wordt Te Groot
 
-1. Het overzicht hieronder toont de grootte van de mappen in `%LOCALAPPDATA%`. Een grote map geeft aan waar je verder kunt kijken.
-2. Gebruik de ingebouwde functie om de cache te wissen of volg de instructies van de leverancier. Selecteer in een browser alleen bestanden in de cache om cookies en actieve aanmeldingen te behouden.
-3. Laat de hele mappenstructuur van `AppData` en de toepassingsmappen intact. Hierin kunnen profielen, opgeslagen sessies, lokale databases of offline werk staan. Maak een back-up van benodigde gegevens voordat je een map wijzigt.
-4. Als de leverancier handmatig wissen beschrijft, sluit je de toepassing en wis je alleen de genoemde cache. Open de toepassing opnieuw en controleer je instellingen en gegevens.
+**Oplossingen:**
+- Wis browsercaches (Chrome, Edge, Firefox)
+- Voer Schijfopruiming uit gericht op gebruikersbestanden
+- Wis Teams/Outlook-cache
+- Verwijder onnodige applicatiegegevens
 
 ```powershell
 # Grootste mappen in AppData weergeven

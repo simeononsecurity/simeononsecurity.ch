@@ -1,7 +1,7 @@
 ---
 title: "Estructura de Directorios de Windows"
 date: 2023-07-26
-lastmod: 2026-12-29
+lastmod: 2026-11-15
 toc: true
 draft: false
 description: Guía completa 2026 sobre la estructura de directorios de Windows que incluye diagramas visuales, actualizaciones de Windows 11, consideraciones de seguridad y técnicas expertas de navegación para una gestión eficiente de archivos.
@@ -72,60 +72,57 @@ En el nivel más alto de la estructura de directorios, tenemos el **directorio r
 
 ### Diagrama de la Estructura de Archivos de Windows
 
-{{< figure src="windows-directory-map.webp" alt="Mapa de carpetas de Windows con ramas separadas para Users y ProgramData. Dentro del perfil de usuario, AppData se divide en Local, LocalLow y Roaming." caption="Selección de carpetas de una unidad del sistema típica. El esquema completo de directorios aparece a continuación." >}}
+Aquí hay una representación visual completa de la jerarquía del sistema de archivos de Windows:
 
-Cada entrada con sangría pertenece a la carpeta superior. Las ubicaciones dependen de la instalación y de la configuración del perfil.
-
-**`C:\`**
-
-- **`Windows`**. Archivos del sistema y componentes del sistema operativo
-  - `System32`. Binarios nativos del sistema
-  - `SysWOW64`. Capa de compatibilidad de 32 bits en sistemas de 64 bits
-  - `Boot`. Recursos de inicio de Windows
-  - `Fonts`. Fuentes del sistema
-  - `Temp`. Archivos temporales del sistema
-  - `assembly`. Ensamblados de .NET Framework
-  - `inf`. Información de instalación de controladores
-  - `WinSxS`. Almacén de componentes Windows Side-by-Side
-  - `Logs`. Archivos de registro del sistema
-  - `Security`. Directivas y plantillas de seguridad
-- **`Program Files`**. Aplicaciones de 64 bits (en sistemas de 64 bits)
-  - `Common Files`. Componentes compartidos de programas
-  - **Carpetas de aplicaciones**. Programas instalados individuales
-- **`Program Files (x86)`**. Aplicaciones de 32 bits en sistemas de 64 bits
-  - `Common Files`
-  - **Carpetas de aplicaciones**
-- **`Users`**. Directorios de perfiles de usuario
-  - `Public`. Archivos compartidos de usuarios
-  - `%USERPROFILE%`. Perfiles de usuario individuales
-    - `Desktop`. Archivos del escritorio
-    - `Documents`. Documentos del usuario
-    - `Downloads`. Archivos descargados
-    - `Pictures`. Imágenes del usuario
-    - `Videos`. Vídeos del usuario
-    - `Music`. Archivos de audio del usuario
-    - `AppData`. Datos de aplicaciones
-      - `Local`. Datos de aplicaciones específicos del equipo
-      - `LocalLow`. Datos de aplicaciones de baja integridad
-      - `Roaming`. Datos por usuario para perfiles itinerantes cuando están configurados
-    - `OneDrive`. Archivos sincronizados en la nube si OneDrive está configurado
-    - `Contacts`. Contactos del usuario
-- **`ProgramData`**. Datos compartidos de aplicaciones (ocultos)
-  - `Microsoft`
-  - **Datos de aplicaciones**
-- **`PerfLogs`**. Registros e informes de rendimiento
-- **`$Recycle.Bin`**. Papelera de reciclaje (oculta)
-- **`System Volume Information`**. Puntos de restauración del sistema (ocultos)
-
-**Ejemplos de datos de aplicaciones**
-
-Pegue una variable de ruta en la barra de direcciones del Explorador de archivos para abrir la carpeta correspondiente a su cuenta o equipo. Son ejemplos de uso. Cada aplicación elige sus ubicaciones.
-
-- `%APPDATA%`. Configuración por usuario, como las preferencias de un editor de texto. Un perfil itinerante configurado puede llevar estos ajustes de un equipo a otro.
-- `%LOCALAPPDATA%`. Datos locales del usuario que ha iniciado sesión, como la caché de imágenes que un navegador vuelve a generar. Las aplicaciones también guardan datos persistentes aquí.
-- `%ProgramData%`. Estado compartido en este equipo, como la programación y el historial de tareas de un servicio de copias de seguridad. Los permisos de la carpeta controlan el acceso.
-
-[Carpetas conocidas de Windows en Microsoft Learn](https://learn.microsoft.com/en-us/windows/win32/shell/knownfolderid)
+```
+C:\ (Directorio raíz)
+│
+├── Windows\                    [Archivos del sistema y componentes del sistema operativo]
+│   ├── System32\              [Archivos y ejecutables del sistema de 64 bits]
+│   ├── SysWOW64\              [Capa de compatibilidad de 32 bits en sistemas de 64 bits]
+│   ├── Boot\                  [Configuración de arranque y archivos de inicio]
+│   ├── Fonts\                 [Fuentes del sistema]
+│   ├── Temp\                  [Archivos temporales del sistema]
+│   ├── assembly\              [Ensamblados de .NET Framework]
+│   ├── inf\                   [Información de instalación de controladores]
+│   ├── WinSxS\                [Almacén de componentes Windows Side-by-Side]
+│   ├── Logs\                  [Archivos de registro del sistema]
+│   └── Security\              [Directivas y plantillas de seguridad]
+│
+├── Program Files\              [Aplicaciones de 64 bits (en sistemas de 64 bits)]
+│   ├── Common Files\          [Componentes compartidos de programas]
+│   └── [Carpetas de aplicaciones]  [Programas instalados individuales]
+│
+├── Program Files (x86)\        [Aplicaciones de 32 bits en sistemas de 64 bits]
+│   ├── Common Files\
+│   └── [Carpetas de aplicaciones]
+│
+├── Users\                      [Directorios de perfiles de usuario]
+│   ├── Public\                [Archivos compartidos de usuarios]
+│   ├── [Nombre de usuario]\            [Perfiles de usuario individuales]
+│   │   ├── Desktop\           [Archivos del escritorio]
+│   │   ├── Documents\         [Documentos del usuario]
+│   │   ├── Downloads\         [Archivos descargados]
+│   │   ├── Pictures\          [Imágenes del usuario]
+│   │   ├── Videos\            [Vídeos del usuario]
+│   │   ├── Music\             [Archivos de audio del usuario]
+│   │   ├── AppData\           [Datos de aplicaciones]
+│   │   │   ├── Local\         [Datos de aplicaciones específicos del equipo]
+│   │   │   ├── LocalLow\      [Datos de aplicaciones de baja integridad]
+│   │   │   └── Roaming\       [Datos del perfil móvil]
+│   │   ├── OneDrive\          [Archivos sincronizados con la nube (Windows 11)]
+│   │   └── Contacts\          [Contactos del usuario]
+│
+├── ProgramData\                [Datos compartidos de aplicaciones (ocultos)]
+│   ├── Microsoft\
+│   └── [Datos de aplicaciones]
+│
+├── PerfLogs\                   [Registros e informes de rendimiento]
+│
+├── $Recycle.Bin\              [Papelera de reciclaje (oculta)]
+│
+└── System Volume Information\  [Puntos de restauración del sistema (ocultos)]
+```
 
 ______
 
@@ -166,7 +163,7 @@ El **Directorio de Usuario** (también conocido como Carpeta de Perfil de Usuari
 | **Videos\** | Archivos de video y grabaciones | 10 GB - 2 TB |
 | **Music\** | Archivos de audio y bibliotecas musicales | 5 GB - 500 GB |
 | **AppData\Local\** | Datos locales de aplicaciones (no itinerantes) | 1 GB - 50 GB |
-| **AppData\Roaming\** | Datos por usuario para perfiles itinerantes cuando están configurados | 500 MB - 10 GB |
+| **AppData\Roaming\** | Datos de perfil itinerante (sincroniza entre dispositivos) | 500 MB - 10 GB |
 | **AppData\LocalLow\** | Datos de aplicaciones de baja integridad (aplicaciones en sandbox) | 100 MB - 5 GB |
 | **OneDrive\** | Archivos sincronizados en la nube (integración predeterminada en Windows 11) | Variable |
 
@@ -206,7 +203,7 @@ El **Directorio de Windows** contiene archivos del sistema y recursos necesarios
 | **Fonts\** | Tipografías del sistema | Importante |
 | **inf\** | Archivos de información para instalación de controladores | Importante |
 | **Logs\** | Registros de CBS, DISM y operaciones del sistema | Útil |
-| **Temp\** | Archivos temporales a nivel de sistema | Use las herramientas de almacenamiento de Windows |
+| **Temp\** | Archivos temporales a nivel de sistema | Puede limpiarse |
 
 **Impacto en el Almacenamiento:** El directorio WinSxS (Windows Side-by-Side) puede crecer entre 10 y 40 GB con el tiempo. Aunque parece grande, el uso real de disco es menor debido a enlaces duros. Use `Dism.exe /Online /Cleanup-Image /AnalyzeComponentStore` para analizar el espacio real ocupado.
 
@@ -216,14 +213,14 @@ El **Directorio de Archivos Temporales** contiene archivos temporales generados 
 
 **Ubicaciones Adicionales de Archivos Temporales:**
 
-| Ruta | Uso |
-|------|-------|
-| **C:\Windows\Temp\** | Archivos temporales a nivel de sistema |
-| **C:\Users\usuario\AppData\Local\Temp\** | Archivos temporales específicos del usuario |
-| **C:\Temp\** | Ubicación temporal heredada o personalizada para aplicaciones |
-| **%TEMP%** | Variable de entorno que apunta al temp del usuario |
+| Ruta | Uso | Frecuencia de Limpieza |
+|------|-------|-------------------|
+| **C:\Windows\Temp\** | Archivos temporales a nivel de sistema | Recomendado semanalmente |
+| **C:\Users\usuario\AppData\Local\Temp\** | Archivos temporales específicos del usuario | Recomendado semanalmente |
+| **C:\Temp\** | Ubicación temporal heredada o personalizada para aplicaciones | Según necesidad |
+| **%TEMP%** | Variable de entorno que apunta al temp del usuario | No aplicable (variable) |
 
-Para los archivos temporales, revise las categorías de limpieza en **Configuración > Sistema > Almacenamiento**. Revise Descargas y la Papelera de reciclaje antes de activar la limpieza automática para esas ubicaciones. [Administrar el espacio con el Sensor de almacenamiento](https://support.microsoft.com/en-us/windows/manage-drive-space-with-storage-sense-654f6ada-7bfc-45e5-966b-e24aded96ad5)
+**Mejor Práctica de Limpieza:** Según las mejores prácticas de Microsoft, los directorios temporales deben limpiarse mensualmente. Storage Sense de Windows 11 puede automatizar este proceso. En 2026, el directorio temporal promedio acumula entre 2 y 10 GB mensuales.
 
 ### 6. Directorio ProgramData (C:\ProgramData)
 
@@ -516,10 +513,11 @@ Dism.exe /Online /Cleanup-Image /StartComponentCleanup /ResetBase
 
 ### Problema 5: AppData Crece Demasiado
 
-1. El informe de tamaño de abajo enumera carpetas de `%LOCALAPPDATA%`. Una carpeta grande indica dónde inspeccionar.
-2. Use la función para borrar la caché de la aplicación o siga las instrucciones del proveedor. En un navegador, seleccione solo los archivos en caché para conservar las cookies y las sesiones iniciadas.
-3. Conserve todo el árbol de `AppData` y las carpetas de las aplicaciones. Pueden contener perfiles, sesiones guardadas, bases de datos locales o trabajo sin conexión. Haga una copia de los datos necesarios antes de cambiar una carpeta.
-4. Si el proveedor documenta el borrado manual, cierre la aplicación y borre solo la caché indicada. Vuelva a abrirla y compruebe que conserva su configuración y sus datos.
+**Soluciones:**
+- Limpiar cachés de navegador (Chrome, Edge, Firefox)
+- Ejecutar Liberador de espacio en disco enfocándose en archivos de usuario
+- Limpiar caché de Teams/Outlook
+- Eliminar datos de aplicaciones innecesarios
 
 ```powershell
 # Mostrar las carpetas más grandes de AppData

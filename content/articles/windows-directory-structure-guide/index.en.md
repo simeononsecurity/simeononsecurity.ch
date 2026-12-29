@@ -1,7 +1,7 @@
 ---
 title: "Windows Directory Structure"
 date: 2023-07-26
-lastmod: 2026-12-29
+lastmod: 2026-11-13
 toc: true
 draft: false
 description: "A 2026 guide to Windows directory structure, including common paths, Windows 11 changes, security concerns, and navigation tips."
@@ -28,60 +28,57 @@ At the highest level of the directory structure, we have the **root directory**,
 
 ### Windows File Structure Diagram
 
-{{< figure src="windows-directory-map.webp" alt="Windows folder map with separate Users and ProgramData branches. AppData under the user profile branches into Local, LocalLow, and Roaming." caption="Selected folders on a typical system drive. The full directory outline follows." >}}
+Here's a comprehensive visual representation of the Windows file system hierarchy:
 
-An indented entry sits inside the folder above. Folder locations vary by installation and profile configuration.
-
-**`C:\`**
-
-- **`Windows`**. System files and OS components
-  - `System32`. Native system binaries
-  - `SysWOW64`. 32-bit compatibility layer on 64-bit systems
-  - `Boot`. Windows startup resources
-  - `Fonts`. System fonts
-  - `Temp`. System temporary files
-  - `assembly`. .NET Framework assemblies
-  - `inf`. Driver installation information
-  - `WinSxS`. Windows Side-by-Side component store
-  - `Logs`. System log files
-  - `Security`. Security policies and templates
-- **`Program Files`**. 64-bit applications (on 64-bit systems)
-  - `Common Files`. Shared program components
-  - **Application Folders**. Individual installed programs
-- **`Program Files (x86)`**. 32-bit applications on 64-bit systems
-  - `Common Files`
-  - **Application Folders**
-- **`Users`**. User profile directories
-  - `Public`. Shared user files
-  - `%USERPROFILE%`. Individual user profiles
-    - `Desktop`. Desktop files
-    - `Documents`. User documents
-    - `Downloads`. Downloaded files
-    - `Pictures`. User images
-    - `Videos`. User videos
-    - `Music`. User audio files
-    - `AppData`. Application data
-      - `Local`. Machine-specific app data
-      - `LocalLow`. Low-integrity app data
-      - `Roaming`. Per-user data for roaming profiles when configured
-    - `OneDrive`. Cloud-synced files if OneDrive is set up
-    - `Contacts`. User contacts
-- **`ProgramData`**. Shared application data (hidden)
-  - `Microsoft`
-  - **Application Data**
-- **`PerfLogs`**. Performance logs and reports
-- **`$Recycle.Bin`**. Recycle bin (hidden)
-- **`System Volume Information`**. System restore points (hidden)
-
-**Examples of application data**
-
-Paste a path variable into File Explorer's address bar to open the corresponding folder for your account or computer. The examples describe possible uses. Individual apps choose their own locations.
-
-- `%APPDATA%`. Per-user settings, such as a text editor's preferences. A configured roaming profile may carry these settings between computers.
-- `%LOCALAPPDATA%`. Local data for the signed-in user, such as a browser's rebuildable image cache. Apps also store persistent data here.
-- `%ProgramData%`. Shared state on this computer, such as a backup service's schedule and job history. Folder permissions control access.
-
-[Microsoft's Windows known folders](https://learn.microsoft.com/en-us/windows/win32/shell/knownfolderid)
+```
+C:\ (Root Directory)
+│
+├── Windows\                    [System files and OS components]
+│   ├── System32\              [64-bit system files and executables]
+│   ├── SysWOW64\              [32-bit compatibility layer on 64-bit systems]
+│   ├── Boot\                  [Boot configuration and startup files]
+│   ├── Fonts\                 [System fonts]
+│   ├── Temp\                  [System temporary files]
+│   ├── assembly\              [.NET Framework assemblies]
+│   ├── inf\                   [Driver installation information]
+│   ├── WinSxS\                [Windows Side-by-Side component store]
+│   ├── Logs\                  [System log files]
+│   └── Security\              [Security policies and templates]
+│
+├── Program Files\              [64-bit applications (on 64-bit systems)]
+│   ├── Common Files\          [Shared program components]
+│   └── [Application Folders]  [Individual installed programs]
+│
+├── Program Files (x86)\        [32-bit applications on 64-bit systems]
+│   ├── Common Files\
+│   └── [Application Folders]
+│
+├── Users\                      [User profile directories]
+│   ├── Public\                [Shared user files]
+│   ├── [Username]\            [Individual user profiles]
+│   │   ├── Desktop\           [Desktop files]
+│   │   ├── Documents\         [User documents]
+│   │   ├── Downloads\         [Downloaded files]
+│   │   ├── Pictures\          [User images]
+│   │   ├── Videos\            [User videos]
+│   │   ├── Music\             [User audio files]
+│   │   ├── AppData\           [Application data]
+│   │   │   ├── Local\         [Machine-specific app data]
+│   │   │   ├── LocalLow\      [Low-integrity app data]
+│   │   │   └── Roaming\       [Roaming profile data]
+│   │   ├── OneDrive\          [Cloud-synced files (Windows 11)]
+│   │   └── Contacts\          [User contacts]
+│
+├── ProgramData\                [Shared application data (hidden)]
+│   ├── Microsoft\
+│   └── [Application Data]
+│
+├── PerfLogs\                   [Performance logs and reports]
+│
+├── $Recycle.Bin\              [Recycle bin (hidden)]
+│
+└── System Volume Information\  [System restore points (hidden)]
+```
 
 ______
 
@@ -122,7 +119,7 @@ The **User Directory** (also known as the User Profile Folder) stores personaliz
 | **Videos\** | Video files and recordings | 10 GB - 2 TB |
 | **Music\** | Audio files and music libraries | 5 GB - 500 GB |
 | **AppData\Local\** | Local application data (non-roaming) | 1 GB - 50 GB |
-| **AppData\Roaming\** | Per-user data for roaming profiles when configured | 500 MB - 10 GB |
+| **AppData\Roaming\** | Roaming profile data (syncs across devices) | 500 MB - 10 GB |
 | **AppData\LocalLow\** | Low-integrity application data (sandboxed apps) | 100 MB - 5 GB |
 | **OneDrive\** | Cloud-synced files (Windows 11 default integration) | Variable |
 
@@ -162,7 +159,7 @@ The **Windows Directory** contains system files and resources required by the Wi
 | **Fonts\** | System typefaces | Important |
 | **inf\** | Driver installation information files | Important |
 | **Logs\** | CBS, DISM, and system operation logs | Useful |
-| **Temp\** | System-wide temporary files | Use Windows storage tools |
+| **Temp\** | System-wide temporary files | Can be cleared |
 
 **Storage Impact:** The WinSxS directory (Windows Side-by-Side) can grow to 10-40 GB over time. While it appears large, actual disk usage is less due to hard links. Use `Dism.exe /Online /Cleanup-Image /AnalyzeComponentStore` to analyze actual footprint.
 
@@ -172,14 +169,14 @@ The **Temporary Files Directory** holds temporary files generated by various pro
 
 **Additional Temp Locations:**
 
-| Path | Usage |
-|------|-------|
-| **C:\Windows\Temp\** | System-wide temp files |
-| **C:\Users\username\AppData\Local\Temp\** | User-specific temp files |
-| **C:\Temp\** | Legacy/custom application temp location |
-| **%TEMP%** | Environment variable pointing to user temp |
+| Path | Usage | Cleanup Frequency |
+|------|-------|-------------------|
+| **C:\Windows\Temp\** | System-wide temp files | Weekly recommended |
+| **C:\Users\username\AppData\Local\Temp\** | User-specific temp files | Weekly recommended |
+| **C:\Temp\** | Legacy/custom application temp location | As needed |
+| **%TEMP%** | Environment variable pointing to user temp | N/A (variable) |
 
-For temporary files, review cleanup categories under **Settings > System > Storage**. Check your Downloads and Recycle Bin before enabling automatic cleanup for those locations. [Manage drive space with Storage Sense](https://support.microsoft.com/en-us/windows/manage-drive-space-with-storage-sense-654f6ada-7bfc-45e5-966b-e24aded96ad5)
+**Cleanup Best Practice:** According to Microsoft's best practices, temporary directories should be cleared monthly. Windows 11's Storage Sense can automate this process. In 2026, the average temp directory accumulates 2-10 GB monthly.
 
 ### 6. ProgramData Directory (C:\ProgramData)
 
@@ -472,10 +469,11 @@ Dism.exe /Online /Cleanup-Image /StartComponentCleanup /ResetBase
 
 ### Issue 5: AppData Growing Too Large
 
-1. The size report below lists folders under `%LOCALAPPDATA%`. A large folder tells you where to inspect.
-2. Use the app's built-in cache clearing option or follow the vendor's instructions. For browser cleanup, select cached files only to retain cookies and sign-in state.
-3. Keep the full `AppData` tree and app folders intact. They may hold profiles, saved sessions, local databases, or offline work. Back up needed data before changing an app folder.
-4. If the vendor documents manual cache removal, close the app and clear only the named cache. Reopen the app and check that your settings and data are intact.
+**Solutions:**
+- Clear browser caches (Chrome, Edge, Firefox)
+- Run Disk Cleanup targeting user files
+- Clear Teams/Outlook cache
+- Delete unnecessary application data
 
 ```powershell
 # Show largest folders in AppData
