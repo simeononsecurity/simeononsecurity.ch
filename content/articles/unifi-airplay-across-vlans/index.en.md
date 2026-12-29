@@ -69,4 +69,19 @@ Run the following checks and record each result. The outcomes below are expected
 | **Playback policy.** Inspect policy matches for the session. | The matched flows use the intended sender, receiver, and direction. |
 | **Isolation.** Try a known listener on a separate trusted device from an IoT test client. | The connection fails. First confirm the listener works from an allowed trusted client. |
 
+### Set Up a Disposable Isolation Check
+
+If you need a listener, use [Python's local HTTP server](https://docs.python.org/3/library/http.server.html#command-line-interface) on a disposable test device on the trusted VLAN. Replace `192.0.2.20` in both examples with the test device's trusted VLAN address. The server binds to one address and serves an empty directory.
+
+```bash
+empty_dir=$(mktemp -d)
+python3 -m http.server 8765 --bind 192.0.2.20 --directory "$empty_dir"
+```
+
+Run the request from an allowed trusted client first, then from an IoT test client. Expect HTTP `200` from the trusted client and no HTTP response from the IoT client. Stop the temporary server with Ctrl+C after both checks.
+
+```bash
+curl --noproxy '*' -sS -o /dev/null -w '%{http_code}\n' --max-time 5 http://192.0.2.20:8765/
+```
+
 If discovery works and playback fails, check Apple TV access settings and the expected flow and return rules. For a failed isolation check, disable the new firewall exception, restore the previous mDNS scope if needed, and confirm the original deny behavior before trying a narrower change. Save the verified result with your [VLAN traffic matrix](/articles/homelab-vlan-segmentation-plan/#build-a-traffic-matrix).

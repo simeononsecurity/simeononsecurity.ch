@@ -18,7 +18,7 @@ Windows 11 reports **Secure Boot is on**. Did your PC also finish installing the
 
 ## Read the Full Windows Security Status
 
-Microsoft began rolling out certificate status details in the Windows Security app in April 2026. Use the [Microsoft status guide](https://support.microsoft.com/en-us/servicing/os/secure-boot/2026/03/secure-boot-certificate-update-status-in-the-windows-security-app) to match the message on your PC.
+Use a supported Windows 11 release with current updates. Microsoft began rolling out certificate status details in the Windows Security app in April 2026. Use the [Microsoft status guide](https://support.microsoft.com/en-us/servicing/os/secure-boot/2026/03/secure-boot-certificate-update-status-in-the-windows-security-app) to match the message on your PC.
 
 1. Open **Start**, search for **Windows Security**, and open the app.
 2. Select **Device security**.
@@ -56,7 +56,9 @@ Compare the events in timestamp order. Microsoft's [Secure Boot deployment playb
 | `1808` | The required new Secure Boot certificates have been applied to the device firmware. |
 | `1801` | The updated Secure Boot certificates were still pending when Windows wrote the event. |
 
-An October `1801` followed by a November `1808` and the full success message in Windows Security describes a PC whose update completed. The old event is part of the rollout history. If the latest relevant event is `1801` and Windows Security still shows an older certificate, record the check as pending. An empty filter leaves the event check inconclusive. Use the current app status and vendor guidance when evidence is missing or conflicts.
+For example, an October `1801` followed by a November `1808` and the full success message in Windows Security describes a PC whose update completed. The old event is part of the rollout history. A relevant `1808` and the full success message are sufficient on their own.
+
+If the latest relevant event is `1801` and Windows Security still shows an older certificate, record the check as pending. If the filter is empty or your account lacks access to the System log, use the app status and relevant support guidance.
 
 ## Respond to a Pending or Blocked Update
 
