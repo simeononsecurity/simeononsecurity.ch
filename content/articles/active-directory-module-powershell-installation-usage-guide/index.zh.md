@@ -1,7 +1,7 @@
 ---
 title: "使用 PowerShell 掌握 Active Directory 管理：安装和使用指南"
 date: 2023-07-25
-lastmod: 2026-11-13
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "了解如何有效安装和使用 PowerShell 的 Active Directory 模块来简化 Windows Active Directory 管理任务。"
@@ -12,6 +12,38 @@ coverAlt: "该图片描绘了一个由相互连接的服务器和用户图标组
 coverCaption: "用 PowerShell 释放 Active Directory 管理的威力。"
 ---
 
+```console
+Get-ADUser : The term 'Get-ADUser' is not recognized ...
+Import-Module : The specified module 'ActiveDirectory' was not loaded because no valid module file was found ...
+```
+
+第一条错误 表示 PowerShell 找不到命令。依次检查模块、Shell 和域连接。 导入错误表示当前 Shell 未找到有效的模块文件。
+
+在需要运行 cmdlet 的计算机上打开 Windows PowerShell 5.1（`powershell.exe`）。若列表为空，通常是未安装 RSAT 组件，或模块不在当前 Shell 的搜索路径中。
+
+```powershell
+Get-Module -ListAvailable -Name ActiveDirectory
+```
+
+如果缺少模块，请先按下文安装，然后再导入。
+
+在同一个 Shell 中导入模块并检查命令。结果应包含 `Get-ADDomain`，其来源为 `ActiveDirectory`。导入无需本地管理员权限。
+
+```powershell
+Import-Module ActiveDirectory
+Get-Command Get-ADDomain | Select-Object Name, Source
+```
+
+如果 Windows PowerShell 5.1 可以导入而 PowerShell 7（`pwsh.exe`）失败，请参照 [Microsoft 模块兼容性表](https://learn.microsoft.com/en-us/powershell/windows/module-compatibility)核对 Windows 和 RSAT 版本。在解决 Shell 或模块路径差异前，使用已验证可用的 5.1 会话。
+
+## 检查与域控制器的连接
+
+如果命令存在，但找不到运行 Active Directory Web Services（ADWS）的默认服务器，请检查企业网络或 VPN、AD DNS，以及已知域控制器的 TCP 9389 端口。用管理的域控制器名称替换示例主机名。`TcpTestSucceeded : True` 表示 TCP 连接成功。查询还需要有效凭据和读取权限。
+
+```powershell
+Test-NetConnection -ComputerName dc01.example.com -Port 9389
+```
+
 ## 简介
 
 在当今的数字化环境中，管理和维护 Windows Active Directory（AD）环境中的用户账户、安全组和其他资源需要高效、简化的流程。PowerShell 是微软开发的一种功能强大的脚本语言，它提供了**活动目录模块**，以促进活动目录管理任务。该模块提供了大量 cmdlet，使管理员能够自动执行各种操作并有效管理 AD。本文将探讨 PowerShell Active Directory 模块的安装和使用。
@@ -21,42 +53,62 @@ coverCaption: "用 PowerShell 释放 Active Directory 管理的威力。"
 要开始使用 PowerShell 的 Active Directory 模块，需要确保已将其安装到系统上。安装过程可能因操作系统而异。以下是在**Windows 10**、**Windows 11**和**Windows Server**上安装模块的步骤：
 
 ### Windows 10 和 Windows 11 - PowerShell
-1.以管理权限打开 **Windows PowerShell**。
-2.运行以下命令安装模块：
+
+在受支持的 Windows 10 或 11 专业版或企业版上，以管理员身份打开 Windows PowerShell 并检查功能状态。若显示 `NotPresent`，请按照 [Microsoft 的 RSAT 安装步骤](https://learn.microsoft.com/en-us/windows-server/administration/install-remote-server-administration-tools)安装 AD DS 和 AD LDS 工具。安装后应显示 `Installed`。
+
+```powershell
+Get-WindowsCapability -Online -Name Rsat.ActiveDirectory.DS-LDS.Tools~~~~0.0.1.0
+```
+
+仅在功能缺失时运行以下命令，之后重新检查状态。
+
+1. 以管理权限打开 **Windows PowerShell**。
+2. 运行以下命令安装模块：
 
 ```powershell
 Add-WindowsCapability -Name Rsat.ActiveDirectory.DS-LDS.Tools~~~~0.0.1.0 -Online
 ```
 
-1.等待安装完成。完成后，即可开始使用 Active Directory 模块。
+1. 等待安装完成。完成后，即可开始使用 Active Directory 模块。
 
 ### Windows 服务器
-1.以管理权限打开 **Windows PowerShell**。
-2.运行以下命令安装模块：
+
+在 Windows Server 上，以管理员身份打开 Windows PowerShell 并检查功能状态。如需安装 AD PowerShell 功能，请参阅 [Windows Server 的 RSAT 安装说明](https://learn.microsoft.com/en-us/windows-server/administration/install-remote-server-administration-tools)。
+
+```powershell
+Get-WindowsFeature -Name RSAT-AD-PowerShell
+```
+
+仅在功能缺失时运行以下命令，之后重新检查状态。
+
+1. 以管理权限打开 **Windows PowerShell**。
+2. 运行以下命令安装模块：
 
 ```powershell
 Install-WindowsFeature -Name "RSAT-AD-PowerShell" -IncludeAllSubFeature
 ```
 
-3.等待安装完成。完成后，即可开始使用 Active Directory 模块。
+3. 等待安装完成。完成后，即可开始使用 Active Directory 模块。
 
 ### 离线系统
 
-离线系统比较复杂。有几种方法，但我们推荐使用以下脚本：
+对于离线计算机，请使用与 Windows 版本相符且经过批准的按需功能源，或使用经过批准的 Windows Server 功能源。
+
+如需使用以下可选的社区脚本，请先审阅内容并获得组织批准。
 - [Offine-PS-ActiveDirectory-Install](https://github.com/simeononsecurity/Offine-PS-ActiveDirectory-Install)
 
 ## 在 PowerShell 中导入 Active Directory 模块
 
 在 PowerShell 中使用 Active Directory 模块之前，需要将其导入当前会话。请按照以下步骤导入模块：
 
-1.以管理权限启动 **Windows PowerShell**。
-2.执行以下命令导入模块：
+1. 安装 RSAT 后，打开普通 **Windows PowerShell** 会话。
+2. 执行以下命令导入模块：
 
 ```powershell
 Import-Module ActiveDirectory
 ```
 
-3.Active Directory 模块将被导入，现在可以访问其 cmdlets 和功能。
+3. Active Directory 模块将被导入，现在可以访问其 cmdlets 和功能。
 
 ## 使用 PowerShell 的 Active Directory 模块
 
@@ -95,6 +147,8 @@ Import-Module ActiveDirectory
 
 通过这些 cmdlet，您可以检索特定属性、过滤结果并执行高级查询，以获取所需的信息。
 
+使用获准的实验域和仅具备所需权限的委派帐户。选用已有的测试标识和测试父 OU。写入示例使用 `-WhatIf` 预览变更。只有确认目标并获准变更后，才从单条命令中移除此参数。新用户初始为禁用状态。将示例名称和路径替换为实验环境中的值。
+
 ### 创建和管理活动目录对象
 
 在使用活动目录（AD）时，PowerShell 中的活动目录模块提供了功能强大的 cmdlet，用于创建和管理活动目录对象。让我们来探索一些用于创建 AD 用户、组和组织单位 (OU) 的基本 cmdlet。
@@ -102,7 +156,7 @@ Import-Module ActiveDirectory
 - [**New-ADUser**](https://learn.microsoft.com/en-us/powershell/module/activedirectory/new-aduser?view=windowsserver2022-ps)通过此 cmdlet，您可以创建一个新的 AD 用户。您可以指定用户名、密码、电子邮件地址等属性。例如，要创建一个用户名为 "john.doe"、显示名为 "John Doe "的新用户，可以使用以下命令：
 
   ```powershell
-  New-ADUser -SamAccountName "john.doe" -Name "John Doe"
+  New-ADUser -SamAccountName "john.doe" -Name "John Doe" -Enabled $false -WhatIf
   ```
 
   该命令将在 Active Directory 中创建一个新用户。
@@ -110,7 +164,7 @@ Import-Module ActiveDirectory
 - [**New-ADGroup**](https://learn.microsoft.com/en-us/powershell/module/activedirectory/new-adgroup?view=windowsserver2022-ps)使用 New-ADGroup cmdlet 可以创建一个新的 AD 组。您可以设置组名称、描述、组范围等属性。要创建一个名为 "Marketing "并带有说明的新组，可以执行以下命令：
 
   ```powershell
-  New-ADGroup -Name "Marketing" -Description "Marketing Team"
+  New-ADGroup -Name "Marketing" -GroupScope Global -Description "Marketing Team" -WhatIf
   ```
 
   该命令将在 Active Directory 中创建一个新组。
@@ -118,7 +172,7 @@ Import-Module ActiveDirectory
 - [**New-ADOrganizationalUnit**](https://learn.microsoft.com/en-us/powershell/module/activedirectory/new-adorganizationalunit?view=windowsserver2022-ps)使用 New-ADOrganizationalUnit cmdlet，可以创建一个新的 AD OU。你可以指定 OU 名称、父 OU 等属性。例如，要在 "部门 "OU 下创建名为 "销售 "的新 OU，可以运行以下命令：
 
   ```powershell
-  New-ADOrganizationalUnit -Name "Sales" -Path "OU=Departments,DC=contoso,DC=com"
+  New-ADOrganizationalUnit -Name "Sales" -Path "OU=Departments,DC=contoso,DC=com" -WhatIf
   ```
 
   该命令将在 Active Directory 层次结构中创建一个新的 OU。
@@ -133,7 +187,7 @@ Import-Module ActiveDirectory
 - [**Set-ADUser**](https://learn.microsoft.com/en-us/powershell/module/activedirectory/set-aduser?view=windowsserver2022-ps)Set-ADUser cmdlet 允许您修改 AD 用户的属性。您可以更新显示名称、电子邮件地址、电话号码等属性。例如，要更改用户名为 "john.doe "的用户的电话号码，可以使用以下命令：
 
   ```powershell
-  Set-ADUser -Identity "john.doe" -PhoneNumber "123456789"
+  Set-ADUser -Identity "john.doe" -PhoneNumber "123456789" -WhatIf
   ```
 
   此命令将修改 Active Directory 中指定用户的电话号码。
@@ -141,7 +195,7 @@ Import-Module ActiveDirectory
 - [**Set-ADGroup**](https://learn.microsoft.com/en-us/powershell/module/activedirectory/set-adgroup?view=windowsserver2022-ps)使用 Set-ADGroup cmdlet 可以修改 AD 组的属性。你可以更新组描述、成员资格、组范围等属性。要将名为 "Marketing "的组的描述更改为 "Marketing Team"，可以执行以下命令：
 
   ```powershell
-  Set-ADGroup -Identity "Marketing" -Description "Marketing Team"
+  Set-ADGroup -Identity "Marketing" -Description "Marketing Team" -WhatIf
   ```
 
   此命令将更新 Active Directory 中指定组的描述。
@@ -149,7 +203,7 @@ Import-Module ActiveDirectory
 - [**Set-ADOrganizationalUnit**](https://learn.microsoft.com/en-us/powershell/module/activedirectory/set-adorganizationalunit?view=windowsserver2022-ps)Set-ADOrganizationalUnit cmdlet 允许您修改 AD OU 的属性。您可以更改 OU 名称、描述等属性。例如，要将名为 "销售 "的 OU 的描述修改为 "销售部"，可以运行以下命令：
 
   ```powershell
-  Set-ADOrganizationalUnit -Identity "OU=Sales,DC=contoso,DC=com" -Description "Sales Department"
+  Set-ADOrganizationalUnit -Identity "OU=Sales,OU=Departments,DC=contoso,DC=com" -Description "Sales Department" -WhatIf
   ```
 
   此命令将更新 Active Directory 层次结构中指定 OU 的描述。
@@ -166,24 +220,27 @@ Import-Module ActiveDirectory
 - [**Add-ADGroupMember**](https://learn.microsoft.com/en-us/powershell/module/activedirectory/add-adgroupmember?view=windowsserver2022-ps)通过此 cmdlet，您可以向 AD 组添加成员。通过指定 AD 组和要添加的用户账户或组，可以轻松管理访问控制。例如，要将名为 "JohnDoe "的用户添加到 "经理 "组，可以使用以下命令：
 
   ```powershell
-  Add-ADGroupMember -Identity "Managers" -Members "JohnDoe"
+  Add-ADGroupMember -Identity "Managers" -Members "JohnDoe" -WhatIf
   ```
 
 - [**Remove-ADGroupMember**](https://learn.microsoft.com/en-us/powershell/module/activedirectory/remove-adgroupmember?view=windowsserver2022-ps)使用此 cmdlet，可以删除 AD 组中的成员。通过指定 AD 组和要删除的用户账户或组，可以有效地管理组成员。例如，要从 "开发人员 "组中移除名为 "JaneSmith "的用户，可以使用以下命令：
 
   ```powershell
-  Remove-ADGroupMember -Identity "Developers" -Members "JaneSmith"
+  Remove-ADGroupMember -Identity "Developers" -Members "JaneSmith" -WhatIf
   ```
 
-- [**Set-ADUserPassword**](https://learn.microsoft.com/en-us/powershell/module/activedirectory/set-adaccountpassword?view=windowsserver2022-ps)通过此 cmdlet，您可以为 AD 用户设置密码。通过指定用户账户并提供新密码，可以执行密码策略并确保安全的用户身份验证。下面是一个为名为 "AmyJohnson "的用户设置新密码的示例：
+- [**Set-ADAccountPassword**](https://learn.microsoft.com/en-us/powershell/module/activedirectory/set-adaccountpassword?view=windowsserver2022-ps)通过此 cmdlet，您可以为 AD 用户设置密码。通过指定用户账户并提供新密码，可以执行密码策略并确保安全的用户身份验证。下面是一个为名为 "AmyJohnson "的用户设置新密码的示例：
 
   ```powershell
-  Set-ADUserPassword -Identity "AmyJohnson" -NewPassword (ConvertTo-SecureString -AsPlainText "NewPassword123" -Force)
+  Set-ADAccountPassword -Identity "AmyJohnson" -Reset -NewPassword (Read-Host -AsSecureString) -WhatIf
   ```
 
 通过使用这些与安全相关的 cmdlet，管理员可以在 Active Directory 环境中有效地管理用户访问、组成员资格和密码策略。
 
 ## PowerShell 的活动目录模块脚本示例
+
+脚本独立预览各个示例。预览不会创建对象，因此后续示例需要实验域中已有相应对象。每次测试一条命令。
+
 ```powershell
 # 导入 Active Directory 模块
 Import-Module ActiveDirectory
@@ -194,23 +251,23 @@ Get-ADGroup -Filter 'GroupCategory -eq "Security"'
 Get-ADOrganizationalUnit -Filter *
 
 # 创建新的 Active Directory 用户
-New-ADUser -SamAccountName "john.doe" -Name "John Doe"
+New-ADUser -SamAccountName "john.doe" -Name "John Doe" -Enabled $false -WhatIf
 
 # 创建新的 Active Directory 组
-New-ADGroup -Name "Marketing" -Description "Marketing Team"
+New-ADGroup -Name "Marketing" -GroupScope Global -Description "Marketing Team" -WhatIf
 
 # 创建新的 Active Directory 组织单位
-New-ADOrganizationalUnit -Name "Sales" -Path "OU=Departments,DC=contoso,DC=com"
+New-ADOrganizationalUnit -Name "Sales" -Path "OU=Departments,DC=contoso,DC=com" -WhatIf
 
 # 修改 Active Directory 对象
-Set-ADUser -Identity "john.doe" -PhoneNumber "123456789"
-Set-ADGroup -Identity "Marketing" -Description "Marketing Team"
-Set-ADOrganizationalUnit -Identity "OU=Sales,DC=contoso,DC=com" -Description "Sales Department"
+Set-ADUser -Identity "john.doe" -PhoneNumber "123456789" -WhatIf
+Set-ADGroup -Identity "Marketing" -Description "Marketing Team" -WhatIf
+Set-ADOrganizationalUnit -Identity "OU=Sales,OU=Departments,DC=contoso,DC=com" -Description "Sales Department" -WhatIf
 
 # 管理 Active Directory 安全性
-Add-ADGroupMember -Identity "Managers" -Members "JohnDoe"
-Remove-ADGroupMember -Identity "Developers" -Members "JaneSmith"
-Set-ADUserPassword -Identity "AmyJohnson" -NewPassword (ConvertTo-SecureString -AsPlainText "NewPassword123" -Force)
+Add-ADGroupMember -Identity "Managers" -Members "JohnDoe" -WhatIf
+Remove-ADGroupMember -Identity "Developers" -Members "JaneSmith" -WhatIf
+Set-ADAccountPassword -Identity "AmyJohnson" -Reset -NewPassword (Read-Host -AsSecureString) -WhatIf
 ```
 
 ## 当前 RSAT 和 PowerShell 检查
@@ -255,3 +312,17 @@ Get-Command -Module ActiveDirectory
 - [Install-WindowsFeature cmdlet - Microsoft Docs](https://docs.microsoft.com/en-us/powershell/module/servermanager/install-windowsfeature)
 - [Import-Module cmdlet - Microsoft Docs](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.core/import-module)
 - [Active Directory cmdlets in PowerShell - Microsoft Docs](https://docs.microsoft.com/en-us/powershell/module/activedirectory)
+
+## 用一条只读查询确认访问权限
+
+使用有权读取域的帐户运行 [Get-ADDomain](https://learn.microsoft.com/en-us/powershell/module/activedirectory/get-addomain)。将 `example.com` 替换为域的 DNS 名称，将 `dc01.example.com` 替换为域控制器名称。输出中的两个示例值会对应实际域。 此查询通过域本身验证目录访问。
+
+```powershell
+Get-ADDomain -Identity 'example.com' -Server 'dc01.example.com' | Select-Object DNSRoot, NetBIOSName
+```
+
+```console
+DNSRoot      NetBIOSName
+-------      -----------
+example.com  EXAMPLE
+```

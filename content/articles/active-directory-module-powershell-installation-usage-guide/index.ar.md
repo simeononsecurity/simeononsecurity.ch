@@ -48,8 +48,40 @@ tags:
 cover: /img/cover/active-directory-module-powershell-installation-usage-guide.webp
 coverAlt: رسم توضيحي لشاشة كمبيوتر تعرض وحدة تحكم PowerShell مع أوامر ملونة، محاطة بتمثيلات مجردة لحسابات المستخدمين والمجموعات، على خلفية داكنة.
 coverCaption: افتح قوة إدارة Active Directory باستخدام PowerShell.
-lastmod: 2026-11-13
+lastmod: 2026-12-29
 ---
+
+```console
+Get-ADUser : The term 'Get-ADUser' is not recognized ...
+Import-Module : The specified module 'ActiveDirectory' was not loaded because no valid module file was found ...
+```
+
+تعني الرسالة الأولى أن PowerShell لم يعثر على الأمر. افحص الوحدة ثم بيئة الأوامر ثم الاتصال بالمجال. يعني خطأ الاستيراد أن بيئة الأوامر الحالية لم تجد ملف وحدة صالحًا.
+
+افتح Windows PowerShell 5.1 (`powershell.exe`) على الجهاز الذي ستستخدم عليه الأوامر. تعني القائمة الفارغة غالبًا أن مكوّن RSAT غير مثبت أو أن الوحدة خارج مسار بحث البيئة الحالية.
+
+```powershell
+Get-Module -ListAvailable -Name ActiveDirectory
+```
+
+إذا كانت الوحدة غائبة، فاتبع خطوات التثبيت المناسبة أدناه قبل استيرادها.
+
+استورد الوحدة وتحقق من الأمر في البيئة نفسها. يُتوقع ظهور `Get-ADDomain` ومصدره `ActiveDirectory`. لا يتطلب الاستيراد صلاحيات المسؤول المحلي.
+
+```powershell
+Import-Module ActiveDirectory
+Get-Command Get-ADDomain | Select-Object Name, Source
+```
+
+إذا نجح الاستيراد في Windows PowerShell 5.1 وفشل في PowerShell 7 (`pwsh.exe`)، فتحقق من إصدار Windows وRSAT في [جدول توافق الوحدات من Microsoft](https://learn.microsoft.com/en-us/powershell/windows/module-compatibility). استخدم جلسة 5.1 العاملة حتى تعالج اختلاف البيئة أو مسار الوحدة.
+
+## التحقق من الاتصال بوحدة تحكم المجال
+
+إذا توفر الأمر ولم يجد خادمًا افتراضيًا يشغّل Active Directory Web Services (ADWS)، فافحص شبكة المؤسسة أو VPN وخادم DNS الخاص بـ AD والمنفذ TCP 9389 لوحدة تحكم معروفة. استبدل اسم المضيف في المثال. تؤكد `TcpTestSucceeded : True` اتصال TCP. يتطلب الاستعلام أيضًا بيانات اعتماد سارية وإذن قراءة.
+
+```powershell
+Test-NetConnection -ComputerName dc01.example.com -Port 9389
+```
 
 ## المقدمة
 
@@ -60,6 +92,15 @@ lastmod: 2026-11-13
 لبدء استخدام وحدة Active Directory لـ PowerShell، يجب التأكد من تثبيتها على نظامك. قد تختلف عملية التثبيت حسب نظام التشغيل. فيما يلي خطوات تثبيت الوحدة على **Windows 10**، **Windows 11**، و**Windows Server**:
 
 ### ويندوز 10 وويندوز 11 - PowerShell
+
+في إصدارات Pro أو Enterprise المدعومة من Windows 10 و11، افحص الحالة من جلسة Windows PowerShell بصلاحيات مرتفعة. إذا ظهرت `NotPresent`، فاتبع [خطوات Microsoft لتثبيت RSAT](https://learn.microsoft.com/en-us/windows-server/administration/install-remote-server-administration-tools) لأدوات AD DS وAD LDS. الحالة المتوقعة بعد التثبيت هي `Installed`.
+
+```powershell
+Get-WindowsCapability -Online -Name Rsat.ActiveDirectory.DS-LDS.Tools~~~~0.0.1.0
+```
+
+شغّل الأمر التالي فقط إذا كانت الميزة غائبة، ثم أعد فحص الحالة.
+
 1. افتح **Windows PowerShell** بصلاحيات المسؤول.
 2. نفذ الأمر التالي لتثبيت الوحدة:
 
@@ -70,6 +111,15 @@ Add-WindowsCapability -Name Rsat.ActiveDirectory.DS-LDS.Tools~~~~0.0.1.0 -Online
 1. انتظر حتى تكتمل عملية التثبيت. بمجرد الانتهاء، يمكنك البدء في استخدام وحدة Active Directory.
 
 ### خادم ويندوز
+
+على Windows Server، افحص الميزة من جلسة Windows PowerShell بصلاحيات مرتفعة. إذا لزم الأمر، ثبّت ميزة PowerShell الخاصة بـ AD عبر [تعليمات RSAT لخادم Windows](https://learn.microsoft.com/en-us/windows-server/administration/install-remote-server-administration-tools).
+
+```powershell
+Get-WindowsFeature -Name RSAT-AD-PowerShell
+```
+
+شغّل الأمر التالي فقط إذا كانت الميزة غائبة، ثم أعد فحص الحالة.
+
 1. افتح **Windows PowerShell** بصلاحيات المسؤول.
 2. نفذ الأمر التالي لتثبيت الوحدة:
 
@@ -81,14 +131,16 @@ Install-WindowsFeature -Name "RSAT-AD-PowerShell" -IncludeAllSubFeature
 
 ### الأنظمة غير المتصلة بالإنترنت
 
-تكون الأنظمة غير المتصلة بالإنترنت أكثر تعقيدًا قليلاً. هناك عدة طرق، لكن الطريقة التي نوصي بها هي استخدام البرنامج النصي التالي:
+للجهاز غير المتصل، استخدم مصدرًا معتمدًا للميزات عند الطلب يطابق إصدار Windows أو مصدر الميزات المعتمد لـ Windows Server.
+
+راجع سكربت المجتمع الاختياري واستخدمه فقط إذا وافقت مؤسستك عليه.
 - [Offine-PS-ActiveDirectory-Install](https://github.com/simeononsecurity/Offine-PS-ActiveDirectory-Install)
 
 ## استيراد وحدة Active Directory في PowerShell
 
 قبل أن تتمكن من استخدام وحدة Active Directory في PowerShell، تحتاج إلى استيرادها في الجلسة الحالية. اتبع الخطوات التالية لاستيراد الوحدة:
 
-1. افتح **Windows PowerShell** بصلاحيات المسؤول.
+1. افتح جلسة **Windows PowerShell** عادية بعد تثبيت RSAT.
 2. نفذ الأمر التالي لاستيراد الوحدة:
 
 ```powershell
@@ -134,6 +186,8 @@ Import-Module ActiveDirectory
 
 تتيح لك هذه الأوامر استرجاع خصائص محددة، تصفية النتائج، وإجراء استعلامات متقدمة لجلب المعلومات المطلوبة.
 
+استخدم مجال اختبار معتمَدًا وحسابًا مفوّضًا بأقل الصلاحيات المطلوبة. استخدم هويات اختبار موجودة ووحدة تنظيمية أصلية للاختبار. تستخدم أمثلة الكتابة `-WhatIf` لمعاينة التغيير. لا تحذف المعلَمة من أمر بعينه إلا بعد تأكيد الهدف والحصول على موافقة. يُنشأ حساب المستخدم الجديد في حالة تعطيل. استبدل الأسماء والمسارات في الأمثلة بقيم بيئة الاختبار.
+
 ### إنشاء وإدارة كائنات Active Directory
 
 عند العمل مع Active Directory (AD)، توفر وحدة Active Directory في PowerShell أوامر قوية لإنشاء وإدارة كائنات AD. إليك نظرة على بعض الأوامر الأساسية لإنشاء مستخدمي AD، المجموعات، والوحدات التنظيمية (OUs).
@@ -141,7 +195,7 @@ Import-Module ActiveDirectory
 - [**New-ADUser**](https://learn.microsoft.com/en-us/powershell/module/activedirectory/new-aduser?view=windowsserver2022-ps): يتيح لك هذا الأمر إنشاء مستخدم جديد في AD. يمكنك تحديد خصائص مثل اسم المستخدم، كلمة المرور، عنوان البريد الإلكتروني، والمزيد. على سبيل المثال، لإنشاء مستخدم جديد باسم المستخدم "john.doe" واسم العرض "John Doe"، يمكنك استخدام الأمر التالي:
 
   ```powershell
-  New-ADUser -SamAccountName "john.doe" -Name "John Doe"
+  New-ADUser -SamAccountName "john.doe" -Name "John Doe" -Enabled $false -WhatIf
   ```
 
   سينشئ هذا الأمر مستخدمًا جديدًا في Active Directory.
@@ -149,7 +203,7 @@ Import-Module ActiveDirectory
 - [**New-ADGroup**](https://learn.microsoft.com/en-us/powershell/module/activedirectory/new-adgroup?view=windowsserver2022-ps): يمكّنك أمر New-ADGroup من إنشاء مجموعة جديدة في AD. يمكنك تعيين خصائص مثل اسم المجموعة، الوصف، نطاق المجموعة، والمزيد. لإنشاء مجموعة جديدة باسم "Marketing" مع وصف، يمكنك تنفيذ الأمر التالي:
 
   ```powershell
-  New-ADGroup -Name "Marketing" -Description "Marketing Team"
+  New-ADGroup -Name "Marketing" -GroupScope Global -Description "Marketing Team" -WhatIf
   ```
 
   سينشئ هذا الأمر مجموعة جديدة في Active Directory.
@@ -157,7 +211,7 @@ Import-Module ActiveDirectory
 - [**New-ADOrganizationalUnit**](https://learn.microsoft.com/en-us/powershell/module/activedirectory/new-adorganizationalunit?view=windowsserver2022-ps): باستخدام الأمر New-ADOrganizationalUnit، يمكنك إنشاء وحدة تنظيمية جديدة في Active Directory. يمكنك تحديد خصائص مثل اسم الوحدة التنظيمية، الوحدة التنظيمية الأصل، والمزيد. على سبيل المثال، لإنشاء وحدة تنظيمية جديدة باسم "المبيعات" تحت وحدة "الأقسام"، يمكنك تشغيل الأمر التالي:
 
   ```powershell
-  New-ADOrganizationalUnit -Name "Sales" -Path "OU=Departments,DC=contoso,DC=com"
+  New-ADOrganizationalUnit -Name "Sales" -Path "OU=Departments,DC=contoso,DC=com" -WhatIf
   ```
 
   سيقوم هذا الأمر بإنشاء وحدة تنظيمية جديدة في هيكل Active Directory.
@@ -172,7 +226,7 @@ Import-Module ActiveDirectory
 - [**Set-ADUser**](https://learn.microsoft.com/en-us/powershell/module/activedirectory/set-aduser?view=windowsserver2022-ps): يتيح لك الأمر Set-ADUser تعديل خصائص مستخدم AD. يمكنك تحديث سمات مثل اسم العرض، عنوان البريد الإلكتروني، رقم الهاتف، والمزيد. على سبيل المثال، لتغيير رقم هاتف مستخدم باسم المستخدم "john.doe"، يمكنك استخدام الأمر التالي:
 
   ```powershell
-  Set-ADUser -Identity "john.doe" -PhoneNumber "123456789"
+  Set-ADUser -Identity "john.doe" -PhoneNumber "123456789" -WhatIf
   ```
 
   سيقوم هذا الأمر بتعديل رقم الهاتف للمستخدم المحدد في Active Directory.
@@ -180,7 +234,7 @@ Import-Module ActiveDirectory
 - [**Set-ADGroup**](https://learn.microsoft.com/en-us/powershell/module/activedirectory/set-adgroup?view=windowsserver2022-ps): باستخدام الأمر Set-ADGroup، يمكنك تعديل خصائص مجموعة AD. يمكنك تحديث سمات مثل وصف المجموعة، العضوية، نطاق المجموعة، والمزيد. لتغيير وصف مجموعة باسم "التسويق" إلى "فريق التسويق"، يمكنك تنفيذ الأمر التالي:
 
   ```powershell
-  Set-ADGroup -Identity "Marketing" -Description "Marketing Team"
+  Set-ADGroup -Identity "Marketing" -Description "Marketing Team" -WhatIf
   ```
 
   سيقوم هذا الأمر بتحديث وصف المجموعة المحددة في Active Directory.
@@ -188,7 +242,7 @@ Import-Module ActiveDirectory
 - [**Set-ADOrganizationalUnit**](https://learn.microsoft.com/en-us/powershell/module/activedirectory/set-adorganizationalunit?view=windowsserver2022-ps): يتيح لك الأمر Set-ADOrganizationalUnit تعديل خصائص وحدة تنظيمية في AD. يمكنك تغيير سمات مثل اسم الوحدة التنظيمية، الوصف، والمزيد. على سبيل المثال، لتعديل وصف وحدة تنظيمية باسم "المبيعات" إلى "قسم المبيعات"، يمكنك تشغيل الأمر التالي:
 
   ```powershell
-  Set-ADOrganizationalUnit -Identity "OU=Sales,DC=contoso,DC=com" -Description "Sales Department"
+  Set-ADOrganizationalUnit -Identity "OU=Sales,OU=Departments,DC=contoso,DC=com" -Description "Sales Department" -WhatIf
   ```
 
   سيقوم هذا الأمر بتحديث وصف الوحدة التنظيمية المحددة في هيكل Active Directory.
@@ -205,24 +259,27 @@ Import-Module ActiveDirectory
 - [**Add-ADGroupMember**](https://learn.microsoft.com/en-us/powershell/module/activedirectory/add-adgroupmember?view=windowsserver2022-ps): يتيح لك هذا الأمر إضافة أعضاء إلى مجموعة AD. من خلال تحديد المجموعة وحسابات المستخدمين أو المجموعات التي تريد إضافتها، يمكنك إدارة التحكم في الوصول بسهولة. على سبيل المثال، لإضافة مستخدم باسم "JohnDoe" إلى مجموعة "المديرون"، يمكنك استخدام الأمر التالي:
 
   ```powershell
-  Add-ADGroupMember -Identity "Managers" -Members "JohnDoe"
+  Add-ADGroupMember -Identity "Managers" -Members "JohnDoe" -WhatIf
   ```
 
 - [**Remove-ADGroupMember**](https://learn.microsoft.com/en-us/powershell/module/activedirectory/remove-adgroupmember?view=windowsserver2022-ps): باستخدام هذا الأمر، يمكنك إزالة أعضاء من مجموعة AD. من خلال تحديد المجموعة وحسابات المستخدمين أو المجموعات التي تريد إزالتها، يمكنك إدارة عضويات المجموعات بفعالية. على سبيل المثال، لإزالة مستخدم باسم "JaneSmith" من مجموعة "المطورون"، يمكنك استخدام الأمر التالي:
 
   ```powershell
-  Remove-ADGroupMember -Identity "Developers" -Members "JaneSmith"
+  Remove-ADGroupMember -Identity "Developers" -Members "JaneSmith" -WhatIf
   ```
 
-- [**Set-ADUserPassword**](https://learn.microsoft.com/en-us/powershell/module/activedirectory/set-adaccountpassword?view=windowsserver2022-ps): يتيح لك هذا الأمر تعيين كلمة مرور لمستخدم AD. من خلال تحديد حساب المستخدم وتوفير كلمة مرور جديدة، يمكنك فرض سياسات كلمات المرور وضمان مصادقة المستخدم بشكل آمن. إليك مثالاً على تعيين كلمة مرور جديدة لمستخدم باسم "AmyJohnson":
+- [**Set-ADAccountPassword**](https://learn.microsoft.com/en-us/powershell/module/activedirectory/set-adaccountpassword?view=windowsserver2022-ps): يتيح لك هذا الأمر تعيين كلمة مرور لمستخدم AD. من خلال تحديد حساب المستخدم وتوفير كلمة مرور جديدة، يمكنك فرض سياسات كلمات المرور وضمان مصادقة المستخدم بشكل آمن. إليك مثالاً على تعيين كلمة مرور جديدة لمستخدم باسم "AmyJohnson":
 
   ```powershell
-  Set-ADUserPassword -Identity "AmyJohnson" -NewPassword (ConvertTo-SecureString -AsPlainText "NewPassword123" -Force)
+  Set-ADAccountPassword -Identity "AmyJohnson" -Reset -NewPassword (Read-Host -AsSecureString) -WhatIf
   ```
 
 باستخدام هذه الأوامر المتعلقة بالأمان، يمكن للمسؤولين إدارة وصول المستخدمين، عضويات المجموعات، وسياسات كلمات المرور بفعالية داخل بيئة Active Directory.
 
 ## مثال على سكربت لموديل Active Directory في PowerShell
+
+يعاين السكربت كل مثال على حدة. تحتاج الأمثلة اللاحقة إلى كائنات اختبار موجودة لأن المعاينة لا تنشئها. اختبر أمرًا واحدًا في كل مرة.
+
 ```powershell
 # استيراد وحدة Active Directory
 Import-Module ActiveDirectory
@@ -233,23 +290,23 @@ Get-ADGroup -Filter 'GroupCategory -eq "Security"'
 Get-ADOrganizationalUnit -Filter *
 
 # إنشاء مستخدم جديد في Active Directory
-New-ADUser -SamAccountName "john.doe" -Name "John Doe"
+New-ADUser -SamAccountName "john.doe" -Name "John Doe" -Enabled $false -WhatIf
 
 # إنشاء مجموعة جديدة في Active Directory
-New-ADGroup -Name "Marketing" -Description "Marketing Team"
+New-ADGroup -Name "Marketing" -GroupScope Global -Description "Marketing Team" -WhatIf
 
 # إنشاء وحدة تنظيمية جديدة في Active Directory
-New-ADOrganizationalUnit -Name "Sales" -Path "OU=Departments,DC=contoso,DC=com"
+New-ADOrganizationalUnit -Name "Sales" -Path "OU=Departments,DC=contoso,DC=com" -WhatIf
 
 # تعديل كائنات Active Directory
-Set-ADUser -Identity "john.doe" -PhoneNumber "123456789"
-Set-ADGroup -Identity "Marketing" -Description "Marketing Team"
-Set-ADOrganizationalUnit -Identity "OU=Sales,DC=contoso,DC=com" -Description "Sales Department"
+Set-ADUser -Identity "john.doe" -PhoneNumber "123456789" -WhatIf
+Set-ADGroup -Identity "Marketing" -Description "Marketing Team" -WhatIf
+Set-ADOrganizationalUnit -Identity "OU=Sales,OU=Departments,DC=contoso,DC=com" -Description "Sales Department" -WhatIf
 
 # إدارة أمان Active Directory
-Add-ADGroupMember -Identity "Managers" -Members "JohnDoe"
-Remove-ADGroupMember -Identity "Developers" -Members "JaneSmith"
-Set-ADUserPassword -Identity "AmyJohnson" -NewPassword (ConvertTo-SecureString -AsPlainText "NewPassword123" -Force)
+Add-ADGroupMember -Identity "Managers" -Members "JohnDoe" -WhatIf
+Remove-ADGroupMember -Identity "Developers" -Members "JaneSmith" -WhatIf
+Set-ADAccountPassword -Identity "AmyJohnson" -Reset -NewPassword (Read-Host -AsSecureString) -WhatIf
 ```
 
 ## فحوصات RSAT وPowerShell الحالية
@@ -294,3 +351,17 @@ Get-Command -Module ActiveDirectory
 - [Install-WindowsFeature cmdlet - مستندات مايكروسوفت](https://docs.microsoft.com/en-us/powershell/module/servermanager/install-windowsfeature)
 - [Import-Module cmdlet - مستندات مايكروسوفت](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.core/import-module)
 - [أوامر Active Directory في PowerShell - مستندات مايكروسوفت](https://docs.microsoft.com/en-us/powershell/module/activedirectory)
+
+## التحقق من الوصول باستعلام للقراءة فقط
+
+شغّل [Get-ADDomain](https://learn.microsoft.com/en-us/powershell/module/activedirectory/get-addomain) بحساب مسموح له بقراءة المجال. استبدل `example.com` باسم DNS للمجال، و`dc01.example.com` باسم وحدة تحكم المجال. تعكس القيمتان في النتيجة مجالَك. يتحقق الاستعلام من الوصول إلى الدليل عبر المجال نفسه.
+
+```powershell
+Get-ADDomain -Identity 'example.com' -Server 'dc01.example.com' | Select-Object DNSRoot, NetBIOSName
+```
+
+```console
+DNSRoot      NetBIOSName
+-------      -----------
+example.com  EXAMPLE
+```

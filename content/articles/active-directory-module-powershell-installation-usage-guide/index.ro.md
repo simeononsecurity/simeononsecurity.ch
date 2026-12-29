@@ -1,7 +1,7 @@
 ---
 title: "Mastering Active Directory Administration with PowerShell: Ghid de instalare și utilizare"
 date: 2023-07-25
-lastmod: 2026-11-13
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Descoperiți cum să instalați și să utilizați în mod eficient modulul Active Directory pentru PowerShell pentru a simplifica sarcinile de administrare a Windows Active Directory."
@@ -12,6 +12,38 @@ coverAlt: "O imagine reprezentând o rețea de servere interconectate și pictog
 coverCaption: "Eliberați puterea administrării Active Directory cu PowerShell."
 ---
 
+```console
+Get-ADUser : The term 'Get-ADUser' is not recognized ...
+Import-Module : The specified module 'ActiveDirectory' was not loaded because no valid module file was found ...
+```
+
+Prima eroare înseamnă că PowerShell nu găsește comanda. Verifică modulul, apoi consola și conexiunea la domeniu. Eroarea de import arată că mediul curent nu a găsit un fișier de modul valid.
+
+Deschide Windows PowerShell 5.1 (`powershell.exe`) pe calculatorul unde vei folosi cmdleturile. O listă goală indică de obicei că lipsește RSAT sau că modulul se află în afara căii de căutare a consolei.
+
+```powershell
+Get-Module -ListAvailable -Name ActiveDirectory
+```
+
+Dacă modulul lipsește, urmează pașii de instalare potriviți înainte de import.
+
+Importă modulul și verifică comanda în aceeași consolă. Ar trebui să vezi `Get-ADDomain` cu sursa `ActiveDirectory`. Importul nu necesită drepturi de administrator local.
+
+```powershell
+Import-Module ActiveDirectory
+Get-Command Get-ADDomain | Select-Object Name, Source
+```
+
+Dacă importul reușește în Windows PowerShell 5.1, dar nu în PowerShell 7 (`pwsh.exe`), consultă [tabelul Microsoft de compatibilitate](https://learn.microsoft.com/en-us/powershell/windows/module-compatibility) pentru versiunile de Windows și RSAT. Folosește sesiunea 5.1 până rezolvi diferența de consolă sau de cale a modulului.
+
+## Verifică legătura cu controlerul de domeniu
+
+Dacă există comanda, dar nu găsește un server implicit cu Active Directory Web Services (ADWS), verifică rețeaua internă sau VPN, DNS-ul AD și portul TCP 9389 al unui controler cunoscut. Înlocuiește numele din exemplu. `TcpTestSucceeded : True` confirmă conexiunea TCP. Interogarea necesită și acreditări valide și acces de citire.
+
+```powershell
+Test-NetConnection -ComputerName dc01.example.com -Port 9389
+```
+
 ## Introducere
 
 În peisajul digital de astăzi, gestionarea și menținerea conturilor de utilizator, a grupurilor de securitate și a altor resurse într-un mediu Windows Active Directory (AD) necesită procese eficiente și simplificate. PowerShell, un limbaj de scripting puternic dezvoltat de Microsoft, oferă modulul **Active Directory** pentru a facilita sarcinile de administrare AD. Acest modul oferă o gamă largă de cmdlet-uri care permit administratorilor să automatizeze diverse operațiuni și să administreze AD în mod eficient. În acest articol, vom explora instalarea și utilizarea modulului Active Directory pentru PowerShell.
@@ -21,6 +53,15 @@ coverCaption: "Eliberați puterea administrării Active Directory cu PowerShell.
 Pentru a începe să utilizați modulul Active Directory pentru PowerShell, trebuie să vă asigurați că acesta este instalat pe sistemul dumneavoastră. Procesul de instalare poate varia în funcție de sistemul dumneavoastră de operare. Iată pașii de instalare a modulului pe **Windows 10**, **Windows 11** și **Windows Server**:
 
 ### Windows 10 și Windows 11 - PowerShell
+
+În edițiile Pro sau Enterprise acceptate de Windows 10 și 11, verifică starea din Windows PowerShell cu drepturi ridicate. Dacă apare `NotPresent`, urmează [instrucțiunile Microsoft de instalare RSAT](https://learn.microsoft.com/en-us/windows-server/administration/install-remote-server-administration-tools) pentru instrumentele AD DS și AD LDS. După instalare, starea așteptată este `Installed`.
+
+```powershell
+Get-WindowsCapability -Online -Name Rsat.ActiveDirectory.DS-LDS.Tools~~~~0.0.1.0
+```
+
+Rulează comanda următoare doar dacă funcția lipsește, apoi verifică din nou starea.
+
 1. Deschideți **Windows PowerShell** cu privilegii administrative.
 2. Rulați următoarea comandă pentru a instala modulul:
 
@@ -31,6 +72,15 @@ Add-WindowsCapability -Name Rsat.ActiveDirectory.DS-LDS.Tools~~~~0.0.1.0 -Online
 1. Așteptați ca instalarea să se finalizeze. Odată terminată, puteți începe să utilizați modulul Active Directory.
 
 ### Windows Server
+
+În Windows Server, verifică funcția din Windows PowerShell cu drepturi ridicate. Dacă lipsește, urmează [instrucțiunile RSAT pentru Windows Server](https://learn.microsoft.com/en-us/windows-server/administration/install-remote-server-administration-tools) pentru a instala funcția PowerShell pentru AD.
+
+```powershell
+Get-WindowsFeature -Name RSAT-AD-PowerShell
+```
+
+Rulează comanda următoare doar dacă funcția lipsește, apoi verifică din nou starea.
+
 1. Deschideți **Windows PowerShell** cu privilegii administrative.
 2. Rulați următoarea comandă pentru a instala modulul:
 
@@ -42,14 +92,16 @@ Install-WindowsFeature -Name "RSAT-AD-PowerShell" -IncludeAllSubFeature
 
 ### Sisteme offline
 
-Sistemele offline devin un pic mai complicate. Există câteva metode, însă cea pe care o recomandăm este prin utilizarea următorului script:
+Pe un sistem fără conexiune, folosește o sursă aprobată de caracteristici la cerere pentru versiunea de Windows sau sursa aprobată de caracteristici pentru Windows Server.
+
+Verifică scriptul opțional al comunității și folosește-l numai cu aprobarea organizației.
 - [Offine-PS-ActiveDirectory-Install](https://github.com/simeononsecurity/Offine-PS-ActiveDirectory-Install)
 
 ## Importarea modulului Active Directory în PowerShell
 
 Înainte de a putea utiliza modulul Active Directory în PowerShell, trebuie să îl importați în sesiunea curentă. Urmați acești pași pentru a importa modulul:
 
-1. Lansați **Windows PowerShell** cu drepturi administrative.
+1. Deschide o sesiune **Windows PowerShell** obișnuită după instalarea RSAT.
 2. 2. Executați următoarea comandă pentru a importa modulul:
 
 ```powershell
@@ -95,6 +147,8 @@ Prin utilizarea acestor cmdlet-uri puternice, puteți prelua cu ușurință info
 
 Aceste cmdlet-uri vă permit să preluați atribute specifice, să filtrați rezultatele și să efectuați interogări avansate pentru a obține informațiile dorite.
 
+Folosește un domeniu de laborator autorizat și un cont delegat cu drepturile strict necesare. Alege identități de test existente și o unitate organizatorică părinte de test. Exemplele de scriere simulează modificarea cu `-WhatIf`. Elimină parametrul dintr-o singură comandă doar după confirmarea țintei și aprobarea modificării. Contul nou se creează dezactivat. Înlocuiește numele și căile de exemplu cu valorile din laborator.
+
 ### Crearea și gestionarea obiectelor Active Directory
 
 Atunci când lucrați cu Active Directory (AD), modulul Active Directory din PowerShell oferă cmdlete puternice pentru crearea și gestionarea obiectelor AD. Să explorăm câteva cmdlet-uri esențiale pentru crearea de utilizatori, grupuri și unități organizaționale (OU) AD.
@@ -102,7 +156,7 @@ Atunci când lucrați cu Active Directory (AD), modulul Active Directory din Pow
 - [**New-ADUser**](https://learn.microsoft.com/en-us/powershell/module/activedirectory/new-aduser?view=windowsserver2022-ps) Acest cmdlet vă permite să creați un nou utilizator AD. Puteți specifica atribute cum ar fi numele de utilizator, parola, adresa de e-mail și multe altele. De exemplu, pentru a crea un nou utilizator cu numele de utilizator "john.doe" și numele de afișare "John Doe", puteți utiliza următoarea comandă:
 
   ```powershell
-  New-ADUser -SamAccountName "john.doe" -Name "John Doe"
+  New-ADUser -SamAccountName "john.doe" -Name "John Doe" -Enabled $false -WhatIf
   ```
 
   Această comandă va crea un nou utilizator în Active Directory.
@@ -110,7 +164,7 @@ Atunci când lucrați cu Active Directory (AD), modulul Active Directory din Pow
 - [**New-ADGroup**](https://learn.microsoft.com/en-us/powershell/module/activedirectory/new-adgroup?view=windowsserver2022-ps) cmdlet-ul New-ADGroup vă permite să creați un nou grup AD. Puteți seta proprietăți cum ar fi numele grupului, descrierea, domeniul de aplicare al grupului și multe altele. Pentru a crea un nou grup numit "Marketing" cu o descriere, puteți executa următoarea comandă:
 
   ```powershell
-  New-ADGroup -Name "Marketing" -Description "Marketing Team"
+  New-ADGroup -Name "Marketing" -GroupScope Global -Description "Marketing Team" -WhatIf
   ```
 
   Această comandă va crea un nou grup în Active Directory.
@@ -118,7 +172,7 @@ Atunci când lucrați cu Active Directory (AD), modulul Active Directory din Pow
 - [**New-ADOrganizationalUnit**](https://learn.microsoft.com/en-us/powershell/module/activedirectory/new-adorganizationalunit?view=windowsserver2022-ps) Cu ajutorul cmdletului New-ADOrganizationalUnit, puteți crea o nouă AD OU. Puteți specifica proprietăți precum numele OU, OU părinte și altele. De exemplu, pentru a crea o nouă OU numită "Sales" (Vânzări) sub OU "Departments" (Departamente), puteți executa următoarea comandă:
 
   ```powershell
-  New-ADOrganizationalUnit -Name "Sales" -Path "OU=Departments,DC=contoso,DC=com"
+  New-ADOrganizationalUnit -Name "Sales" -Path "OU=Departments,DC=contoso,DC=com" -WhatIf
   ```
 
   Această comandă va crea o nouă OU în ierarhia Active Directory.
@@ -133,7 +187,7 @@ Când vine vorba de modificarea proprietăților și atributelor obiectelor Acti
 - [**Set-ADUser**](https://learn.microsoft.com/en-us/powershell/module/activedirectory/set-aduser?view=windowsserver2022-ps) cmdlet-ul Set-ADUser vă permite să modificați proprietățile unui utilizator AD. Puteți actualiza atribute precum numele afișat, adresa de e-mail, numărul de telefon și multe altele. De exemplu, pentru a modifica numărul de telefon al unui utilizator cu numele de utilizator "john.doe", puteți utiliza următoarea comandă:
 
   ```powershell
-  Set-ADUser -Identity "john.doe" -PhoneNumber "123456789"
+  Set-ADUser -Identity "john.doe" -PhoneNumber "123456789" -WhatIf
   ```
 
   Această comandă va modifica numărul de telefon al utilizatorului specificat în Active Directory.
@@ -141,7 +195,7 @@ Când vine vorba de modificarea proprietăților și atributelor obiectelor Acti
 - [**Set-ADGroup**](https://learn.microsoft.com/en-us/powershell/module/activedirectory/set-adgroup?view=windowsserver2022-ps) Cu ajutorul cmdletului Set-ADGroup, puteți modifica proprietățile unui grup AD. Puteți actualiza atribute precum descrierea grupului, apartenența, domeniul de aplicare al grupului și multe altele. Pentru a modifica descrierea unui grup numit "Marketing" în "Marketing Team", puteți executa următoarea comandă:
 
   ```powershell
-  Set-ADGroup -Identity "Marketing" -Description "Marketing Team"
+  Set-ADGroup -Identity "Marketing" -Description "Marketing Team" -WhatIf
   ```
 
   Această comandă va actualiza descrierea grupului specificat în Active Directory.
@@ -149,7 +203,7 @@ Când vine vorba de modificarea proprietăților și atributelor obiectelor Acti
 - [**Set-ADOrganizationalUnit**](https://learn.microsoft.com/en-us/powershell/module/activedirectory/set-adorganizationalunit?view=windowsserver2022-ps) cmdlet-ul Set-ADOrganizationalUnit vă permite să modificați proprietățile unei OU AD. Puteți modifica atribute precum numele OU, descrierea și multe altele. De exemplu, pentru a modifica descrierea unei OU numite "Sales" în "Sales Department", puteți executa următoarea comandă:
 
   ```powershell
-  Set-ADOrganizationalUnit -Identity "OU=Sales,DC=contoso,DC=com" -Description "Sales Department"
+  Set-ADOrganizationalUnit -Identity "OU=Sales,OU=Departments,DC=contoso,DC=com" -Description "Sales Department" -WhatIf
   ```
 
   Această comandă va actualiza descrierea OU specificată în ierarhia Active Directory.
@@ -166,24 +220,27 @@ Iată câteva cmdlet-uri legate de securitate utilizate în mod obișnuit:
 - [**Add-ADGroupMember**](https://learn.microsoft.com/en-us/powershell/module/activedirectory/add-adgroupmember?view=windowsserver2022-ps) Acest cmdlet vă permite să adăugați membri la un grup AD. Prin specificarea grupului AD și a conturilor de utilizatori sau a grupurilor pe care doriți să le adăugați, puteți gestiona cu ușurință controlul accesului. De exemplu, pentru a adăuga un utilizator numit "JohnDoe" la grupul "Managers", puteți utiliza următoarea comandă:
 
   ```powershell
-  Add-ADGroupMember -Identity "Managers" -Members "JohnDoe"
+  Add-ADGroupMember -Identity "Managers" -Members "JohnDoe" -WhatIf
   ```
 
 - [**Remove-ADGroupMember**](https://learn.microsoft.com/en-us/powershell/module/activedirectory/remove-adgroupmember?view=windowsserver2022-ps) Cu acest cmdlet, puteți elimina membri dintr-un grup AD. Prin specificarea grupului AD și a conturilor de utilizatori sau a grupurilor pe care doriți să le eliminați, puteți gestiona în mod eficient apartenența la grupuri. De exemplu, pentru a elimina un utilizator numit "JaneSmith" din grupul "Developers", puteți utiliza următoarea comandă:
 
   ```powershell
-  Remove-ADGroupMember -Identity "Developers" -Members "JaneSmith"
+  Remove-ADGroupMember -Identity "Developers" -Members "JaneSmith" -WhatIf
   ```
 
-- [**Set-ADUserPassword**](https://learn.microsoft.com/en-us/powershell/module/activedirectory/set-adaccountpassword?view=windowsserver2022-ps) Acest cmdlet vă permite să setați parola pentru un utilizator AD. Specificând contul de utilizator și furnizând o nouă parolă, puteți aplica politicile privind parolele și asigura o autentificare sigură a utilizatorilor. Iată un exemplu de setare a unei parole noi pentru un utilizator numit "AmyJohnson":
+- [**Set-ADAccountPassword**](https://learn.microsoft.com/en-us/powershell/module/activedirectory/set-adaccountpassword?view=windowsserver2022-ps) Acest cmdlet vă permite să setați parola pentru un utilizator AD. Specificând contul de utilizator și furnizând o nouă parolă, puteți aplica politicile privind parolele și asigura o autentificare sigură a utilizatorilor. Iată un exemplu de setare a unei parole noi pentru un utilizator numit "AmyJohnson":
 
   ```powershell
-  Set-ADUserPassword -Identity "AmyJohnson" -NewPassword (ConvertTo-SecureString -AsPlainText "NewPassword123" -Force)
+  Set-ADAccountPassword -Identity "AmyJohnson" -Reset -NewPassword (Read-Host -AsSecureString) -WhatIf
   ```
 
 Prin utilizarea acestor cmdlet-uri legate de securitate, administratorii pot gestiona în mod eficient accesul utilizatorilor, apartenența la grupuri și politicile privind parolele în cadrul mediului Active Directory.
 
 ## Exemplu de script de modul Active Directory pentru PowerShell
+
+Scriptul simulează separat fiecare exemplu. Exemplele ulterioare cer obiecte de test deja existente, deoarece simularea nu creează obiecte. Testează câte o comandă.
+
 ```powershell
 # Importă modulul Active Directory
 Import-Module ActiveDirectory
@@ -194,23 +251,23 @@ Get-ADGroup -Filter 'GroupCategory -eq "Security"'
 Get-ADOrganizationalUnit -Filter *
 
 # Creează un utilizator Active Directory nou
-New-ADUser -SamAccountName "john.doe" -Name "John Doe"
+New-ADUser -SamAccountName "john.doe" -Name "John Doe" -Enabled $false -WhatIf
 
 # Creează un grup Active Directory nou
-New-ADGroup -Name "Marketing" -Description "Marketing Team"
+New-ADGroup -Name "Marketing" -GroupScope Global -Description "Marketing Team" -WhatIf
 
 # Creează o unitate organizațională Active Directory nouă
-New-ADOrganizationalUnit -Name "Sales" -Path "OU=Departments,DC=contoso,DC=com"
+New-ADOrganizationalUnit -Name "Sales" -Path "OU=Departments,DC=contoso,DC=com" -WhatIf
 
 # Modifică obiectele Active Directory
-Set-ADUser -Identity "john.doe" -PhoneNumber "123456789"
-Set-ADGroup -Identity "Marketing" -Description "Marketing Team"
-Set-ADOrganizationalUnit -Identity "OU=Sales,DC=contoso,DC=com" -Description "Sales Department"
+Set-ADUser -Identity "john.doe" -PhoneNumber "123456789" -WhatIf
+Set-ADGroup -Identity "Marketing" -Description "Marketing Team" -WhatIf
+Set-ADOrganizationalUnit -Identity "OU=Sales,OU=Departments,DC=contoso,DC=com" -Description "Sales Department" -WhatIf
 
 # Gestionează securitatea Active Directory
-Add-ADGroupMember -Identity "Managers" -Members "JohnDoe"
-Remove-ADGroupMember -Identity "Developers" -Members "JaneSmith"
-Set-ADUserPassword -Identity "AmyJohnson" -NewPassword (ConvertTo-SecureString -AsPlainText "NewPassword123" -Force)
+Add-ADGroupMember -Identity "Managers" -Members "JohnDoe" -WhatIf
+Remove-ADGroupMember -Identity "Developers" -Members "JaneSmith" -WhatIf
+Set-ADAccountPassword -Identity "AmyJohnson" -Reset -NewPassword (Read-Host -AsSecureString) -WhatIf
 ```
 
 ## Verificări actuale pentru RSAT și PowerShell
@@ -255,3 +312,17 @@ Profitați de puterea **PowerShell** și a **Modul Active Directory** pentru a v
 - [Install-WindowsFeature cmdlet - Microsoft Docs](https://docs.microsoft.com/en-us/powershell/module/servermanager/install-windowsfeature)
 - [Import-Module cmdlet - Microsoft Docs](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.core/import-module)
 - [Active Directory cmdlets in PowerShell - Microsoft Docs](https://docs.microsoft.com/en-us/powershell/module/activedirectory)
+
+## Confirmă accesul cu o interogare doar în citire
+
+Rulează [Get-ADDomain](https://learn.microsoft.com/en-us/powershell/module/activedirectory/get-addomain) cu un cont autorizat să citească domeniul. Înlocuiește `example.com` cu numele DNS al domeniului și `dc01.example.com` cu numele controlerului de domeniu. Cele două valori afișate vor reflecta domeniul tău. Interogarea verifică accesul la director prin domeniul însuși.
+
+```powershell
+Get-ADDomain -Identity 'example.com' -Server 'dc01.example.com' | Select-Object DNSRoot, NetBIOSName
+```
+
+```console
+DNSRoot      NetBIOSName
+-------      -----------
+example.com  EXAMPLE
+```

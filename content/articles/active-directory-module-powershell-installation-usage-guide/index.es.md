@@ -1,7 +1,7 @@
 ---
 title: "Dominio de la administración de Active Directory con PowerShell: Guía de instalación y uso"
 date: 2023-07-25
-lastmod: 2026-11-13
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Descubra cómo instalar y utilizar eficazmente el módulo Active Directory para PowerShell con el fin de agilizar las tareas de administración de Active Directory de Windows."
@@ -12,6 +12,38 @@ coverAlt: "Imagen que representa una red de servidores interconectados e iconos 
 coverCaption: "Libere el poder de la administración de Active Directory con PowerShell."
 ---
 
+```console
+Get-ADUser : The term 'Get-ADUser' is not recognized ...
+Import-Module : The specified module 'ActiveDirectory' was not loaded because no valid module file was found ...
+```
+
+El primer error indica que PowerShell no encuentra el comando. Comprueba el módulo, la consola y la conexión al dominio, en ese orden. El error de importación indica que la consola actual no encontró un archivo de módulo válido.
+
+Abre Windows PowerShell 5.1 (`powershell.exe`) en el equipo donde usarás los cmdlets. Si la lista está vacía, falta RSAT o el módulo no está en la ruta de búsqueda de esta consola.
+
+```powershell
+Get-Module -ListAvailable -Name ActiveDirectory
+```
+
+Si el módulo falta, sigue los pasos de instalación correspondientes antes de importarlo.
+
+Importa el módulo y comprueba el comando en la misma consola. Debe aparecer `Get-ADDomain` con origen `ActiveDirectory`. La importación no requiere permisos de administrador local.
+
+```powershell
+Import-Module ActiveDirectory
+Get-Command Get-ADDomain | Select-Object Name, Source
+```
+
+Si funciona en Windows PowerShell 5.1 pero falla en PowerShell 7 (`pwsh.exe`), revisa la [tabla de compatibilidad de módulos de Microsoft](https://learn.microsoft.com/en-us/powershell/windows/module-compatibility) para tu versión de Windows y RSAT. Usa la sesión 5.1 mientras resuelves la diferencia de consola o de ruta del módulo.
+
+## Comprueba la conexión al controlador de dominio
+
+Si el comando existe pero no encuentra un servidor predeterminado con Active Directory Web Services (ADWS), comprueba la red corporativa o VPN, el DNS de AD y TCP 9389 hacia un controlador conocido. Sustituye el nombre de ejemplo. `TcpTestSucceeded : True` confirma la conexión TCP. La consulta aún requiere credenciales válidas y acceso de lectura.
+
+```powershell
+Test-NetConnection -ComputerName dc01.example.com -Port 9389
+```
+
 ## Introducción
 
 En el panorama digital actual, la administración y el mantenimiento de cuentas de usuario, grupos de seguridad y otros recursos en un entorno de Active Directory (AD) de Windows requieren procesos eficientes y optimizados. PowerShell, un potente lenguaje de scripting desarrollado por Microsoft, ofrece el módulo **Active Directory** para facilitar las tareas de administración de AD. Este módulo proporciona una amplia gama de cmdlets que permiten a los administradores automatizar diversas operaciones y gestionar AD de forma eficaz. En este artículo, exploraremos la instalación y el uso del módulo Active Directory para PowerShell.
@@ -21,6 +53,15 @@ En el panorama digital actual, la administración y el mantenimiento de cuentas 
 Para empezar a utilizar el módulo Active Directory para PowerShell, debe asegurarse de que está instalado en su sistema. El proceso de instalación puede variar en función del sistema operativo. Estos son los pasos para instalar el módulo en **Windows 10**, **Windows 11** y **Windows Server**:
 
 ### Windows 10 y Windows 11 - PowerShell
+
+En Windows 10 y 11 Pro o Enterprise compatibles, comprueba el estado desde Windows PowerShell con privilegios elevados. Si aparece `NotPresent`, sigue las [instrucciones de instalación de RSAT de Microsoft](https://learn.microsoft.com/en-us/windows-server/administration/install-remote-server-administration-tools) para las herramientas de AD DS y AD LDS. El estado esperado después es `Installed`.
+
+```powershell
+Get-WindowsCapability -Online -Name Rsat.ActiveDirectory.DS-LDS.Tools~~~~0.0.1.0
+```
+
+Ejecuta el comando siguiente solo si falta la característica y luego vuelve a comprobar el estado.
+
 1. Abra **Windows PowerShell** con privilegios de administrador.
 2. Ejecute el siguiente comando para instalar el módulo:
 
@@ -31,6 +72,15 @@ Add-WindowsCapability -Name Rsat.ActiveDirectory.DS-LDS.Tools~~~~0.0.1.0 -Online
 1. Espere a que finalice la instalación. Una vez finalizada, puede empezar a utilizar el módulo Active Directory.
 
 ### Windows Server
+
+En Windows Server, comprueba la característica desde Windows PowerShell con privilegios elevados. Si falta, sigue las [instrucciones de RSAT para Windows Server](https://learn.microsoft.com/en-us/windows-server/administration/install-remote-server-administration-tools) para instalar la característica de PowerShell para AD.
+
+```powershell
+Get-WindowsFeature -Name RSAT-AD-PowerShell
+```
+
+Ejecuta el comando siguiente solo si falta la característica y luego vuelve a comprobar el estado.
+
 1. Abra **Windows PowerShell** con privilegios de administrador.
 2. Ejecute el siguiente comando para instalar el módulo:
 
@@ -42,14 +92,16 @@ Install-WindowsFeature -Name "RSAT-AD-PowerShell" -IncludeAllSubFeature
 
 ### Sistemas desconectados
 
-Los sistemas sin conexión son un poco más complicados. Existen algunos métodos, sin embargo el que recomendamos es mediante el uso del siguiente script:
+Para un equipo sin conexión, usa una fuente aprobada de características a petición que coincida con la versión de Windows o una fuente aprobada de características de Windows Server.
+
+Revisa el script opcional de la comunidad y úsalo solo si tu organización lo aprueba:
 - [Offine-PS-ActiveDirectory-Install](https://github.com/simeononsecurity/Offine-PS-ActiveDirectory-Install)
 
 ## Importar el módulo Active Directory en PowerShell
 
 Antes de poder utilizar el módulo Active Directory en PowerShell, es necesario importarlo a la sesión actual. Siga estos pasos para importar el módulo:
 
-1. Inicie **Windows PowerShell** con derechos administrativos.
+1. Abre una sesión normal de **Windows PowerShell** después de instalar RSAT.
 2. Ejecute el siguiente comando para importar el módulo:
 
 ```powershell
@@ -95,6 +147,8 @@ Utilizando estos potentes cmdlets, puede recuperar fácilmente información espe
 
 Estos cmdlets permiten recuperar atributos específicos, filtrar resultados y realizar consultas avanzadas para obtener la información deseada.
 
+Usa un dominio de laboratorio autorizado y una cuenta delegada con los permisos mínimos necesarios. Usa identidades de prueba existentes y una OU principal de pruebas. Los ejemplos de escritura simulan el cambio con `-WhatIf`. Quita el parámetro de un comando concreto solo tras confirmar el destino y obtener autorización para el cambio. El usuario nuevo se crea deshabilitado. Sustituye los nombres y rutas de ejemplo por valores del laboratorio.
+
 ### Creación y gestión de objetos de Active Directory
 
 Al trabajar con Active Directory (AD), el módulo Active Directory en PowerShell ofrece poderosos cmdlets para crear y administrar objetos AD. Exploremos algunos cmdlets esenciales para crear usuarios, grupos y unidades organizativas (OU) de AD.
@@ -102,7 +156,7 @@ Al trabajar con Active Directory (AD), el módulo Active Directory en PowerShell
 - [**New-ADUser**](https://learn.microsoft.com/en-us/powershell/module/activedirectory/new-aduser?view=windowsserver2022-ps) Este cmdlet le permite crear un nuevo usuario AD. Puede especificar atributos como el nombre de usuario, la contraseña, la dirección de correo electrónico, etc. Por ejemplo, para crear un nuevo usuario con el nombre de usuario "john.doe" y el nombre para mostrar "John Doe", puede utilizar el siguiente comando:
 
   ```powershell
-  New-ADUser -SamAccountName "john.doe" -Name "John Doe"
+  New-ADUser -SamAccountName "john.doe" -Name "John Doe" -Enabled $false -WhatIf
   ```
 
   Este comando creará un nuevo usuario en el Directorio Activo.
@@ -110,7 +164,7 @@ Al trabajar con Active Directory (AD), el módulo Active Directory en PowerShell
 - [**New-ADGroup**](https://learn.microsoft.com/en-us/powershell/module/activedirectory/new-adgroup?view=windowsserver2022-ps) El cmdlet New-ADGroup permite crear un nuevo grupo AD. Puede establecer propiedades como el nombre del grupo, la descripción, el ámbito del grupo, etc. Para crear un nuevo grupo llamado "Marketing" con una descripción, puede ejecutar el siguiente comando:
 
   ```powershell
-  New-ADGroup -Name "Marketing" -Description "Marketing Team"
+  New-ADGroup -Name "Marketing" -GroupScope Global -Description "Marketing Team" -WhatIf
   ```
 
   Este comando creará un nuevo grupo en el Directorio Activo.
@@ -118,7 +172,7 @@ Al trabajar con Active Directory (AD), el módulo Active Directory en PowerShell
 - [**New-ADOrganizationalUnit**](https://learn.microsoft.com/en-us/powershell/module/activedirectory/new-adorganizationalunit?view=windowsserver2022-ps) Con el cmdlet New-ADOrganizationalUnit, puede crear una nueva OU de AD. Puede especificar propiedades como el nombre de la OU, la OU padre y más. Por ejemplo, para crear una nueva OU llamada "Ventas" bajo la OU "Departamentos", puede ejecutar el siguiente comando:
 
   ```powershell
-  New-ADOrganizationalUnit -Name "Sales" -Path "OU=Departments,DC=contoso,DC=com"
+  New-ADOrganizationalUnit -Name "Sales" -Path "OU=Departments,DC=contoso,DC=com" -WhatIf
   ```
 
   Este comando creará una nueva OU en la jerarquía de Active Directory.
@@ -133,7 +187,7 @@ Cuando se trata de modificar las propiedades y atributos de objetos existentes d
 - [**Set-ADUser**](https://learn.microsoft.com/en-us/powershell/module/activedirectory/set-aduser?view=windowsserver2022-ps) El cmdlet Set-ADUser permite modificar las propiedades de un usuario de AD. Puede actualizar atributos como el nombre para mostrar, la dirección de correo electrónico o el número de teléfono, entre otros. Por ejemplo, para cambiar el número de teléfono de un usuario con el nombre de usuario "john.doe", puede utilizar el siguiente comando:
 
   ```powershell
-  Set-ADUser -Identity "john.doe" -PhoneNumber "123456789"
+  Set-ADUser -Identity "john.doe" -PhoneNumber "123456789" -WhatIf
   ```
 
   Este comando modificará el número de teléfono del usuario especificado en el Directorio Activo.
@@ -141,7 +195,7 @@ Cuando se trata de modificar las propiedades y atributos de objetos existentes d
 - [**Set-ADGroup**](https://learn.microsoft.com/en-us/powershell/module/activedirectory/set-adgroup?view=windowsserver2022-ps) Con el cmdlet Set-ADGroup, puede modificar las propiedades de un grupo de AD. Puede actualizar atributos como la descripción del grupo, la pertenencia, el ámbito del grupo, etc. Para cambiar la descripción de un grupo denominado "Marketing" a "Equipo de Marketing", puede ejecutar el siguiente comando:
 
   ```powershell
-  Set-ADGroup -Identity "Marketing" -Description "Marketing Team"
+  Set-ADGroup -Identity "Marketing" -Description "Marketing Team" -WhatIf
   ```
 
   Este comando actualizará la descripción del grupo especificado en el Directorio Activo.
@@ -149,7 +203,7 @@ Cuando se trata de modificar las propiedades y atributos de objetos existentes d
 - [**Set-ADOrganizationalUnit**](https://learn.microsoft.com/en-us/powershell/module/activedirectory/set-adorganizationalunit?view=windowsserver2022-ps) El cmdlet Set-ADOrganizationalUnit permite modificar las propiedades de una OU de AD. Puede cambiar atributos como el nombre de la OU, la descripción, etc. Por ejemplo, para modificar la descripción de una OU llamada "Ventas" a "Departamento de Ventas", puede ejecutar el siguiente comando:
 
   ```powershell
-  Set-ADOrganizationalUnit -Identity "OU=Sales,DC=contoso,DC=com" -Description "Sales Department"
+  Set-ADOrganizationalUnit -Identity "OU=Sales,OU=Departments,DC=contoso,DC=com" -Description "Sales Department" -WhatIf
   ```
 
   Este comando actualizará la descripción de la OU especificada en la jerarquía de Active Directory.
@@ -166,24 +220,27 @@ Además de gestionar y administrar objetos de Active Directory (AD), el módulo 
 - [**Add-ADGroupMember**](https://learn.microsoft.com/en-us/powershell/module/activedirectory/add-adgroupmember?view=windowsserver2022-ps) Este cmdlet le permite añadir miembros a un grupo AD. Especificando el grupo AD y las cuentas de usuario o grupos que desea añadir, puede gestionar fácilmente el control de acceso. Por ejemplo, para añadir un usuario llamado "JohnDoe" al grupo "Managers", puede utilizar el siguiente comando:
 
   ```powershell
-  Add-ADGroupMember -Identity "Managers" -Members "JohnDoe"
+  Add-ADGroupMember -Identity "Managers" -Members "JohnDoe" -WhatIf
   ```
 
 - [**Remove-ADGroupMember**](https://learn.microsoft.com/en-us/powershell/module/activedirectory/remove-adgroupmember?view=windowsserver2022-ps) Con este cmdlet, puede eliminar miembros de un grupo de AD. Especificando el grupo de AD y las cuentas de usuario o grupos que desea eliminar, puede gestionar eficazmente la pertenencia a grupos. Por ejemplo, para eliminar un usuario llamado "JaneSmith" del grupo "Desarrolladores", puede utilizar el siguiente comando:
 
   ```powershell
-  Remove-ADGroupMember -Identity "Developers" -Members "JaneSmith"
+  Remove-ADGroupMember -Identity "Developers" -Members "JaneSmith" -WhatIf
   ```
 
-- [**Set-ADUserPassword**](https://learn.microsoft.com/en-us/powershell/module/activedirectory/set-adaccountpassword?view=windowsserver2022-ps) Este cmdlet le permite establecer la contraseña de un usuario de AD. Al especificar la cuenta de usuario y proporcionar una nueva contraseña, puede aplicar políticas de contraseñas y garantizar una autenticación de usuario segura. A continuación se muestra un ejemplo de configuración de una nueva contraseña para un usuario llamado "AmyJohnson":
+- [**Set-ADAccountPassword**](https://learn.microsoft.com/en-us/powershell/module/activedirectory/set-adaccountpassword?view=windowsserver2022-ps) Este cmdlet le permite establecer la contraseña de un usuario de AD. Al especificar la cuenta de usuario y proporcionar una nueva contraseña, puede aplicar políticas de contraseñas y garantizar una autenticación de usuario segura. A continuación se muestra un ejemplo de configuración de una nueva contraseña para un usuario llamado "AmyJohnson":
 
   ```powershell
-  Set-ADUserPassword -Identity "AmyJohnson" -NewPassword (ConvertTo-SecureString -AsPlainText "NewPassword123" -Force)
+  Set-ADAccountPassword -Identity "AmyJohnson" -Reset -NewPassword (Read-Host -AsSecureString) -WhatIf
   ```
 
 Utilizando estos cmdlets relacionados con la seguridad, los administradores pueden gestionar eficazmente el acceso de los usuarios, la pertenencia a grupos y las políticas de contraseñas en el entorno de Active Directory.
 
 ## Ejemplo de script de módulo de Active Directory para PowerShell
+
+El script simula cada ejemplo por separado. Los ejemplos posteriores necesitan objetos de prueba existentes porque la simulación no crea objetos. Prueba un comando cada vez.
+
 ```powershell
 # Importar el módulo Active Directory
 Import-Module ActiveDirectory
@@ -194,23 +251,23 @@ Get-ADGroup -Filter 'GroupCategory -eq "Security"'
 Get-ADOrganizationalUnit -Filter *
 
 # Crear un usuario nuevo de Active Directory
-New-ADUser -SamAccountName "john.doe" -Name "John Doe"
+New-ADUser -SamAccountName "john.doe" -Name "John Doe" -Enabled $false -WhatIf
 
 # Crear un grupo nuevo de Active Directory
-New-ADGroup -Name "Marketing" -Description "Marketing Team"
+New-ADGroup -Name "Marketing" -GroupScope Global -Description "Marketing Team" -WhatIf
 
 # Crear una unidad organizativa nueva de Active Directory
-New-ADOrganizationalUnit -Name "Sales" -Path "OU=Departments,DC=contoso,DC=com"
+New-ADOrganizationalUnit -Name "Sales" -Path "OU=Departments,DC=contoso,DC=com" -WhatIf
 
 # Modificar objetos de Active Directory
-Set-ADUser -Identity "john.doe" -PhoneNumber "123456789"
-Set-ADGroup -Identity "Marketing" -Description "Marketing Team"
-Set-ADOrganizationalUnit -Identity "OU=Sales,DC=contoso,DC=com" -Description "Sales Department"
+Set-ADUser -Identity "john.doe" -PhoneNumber "123456789" -WhatIf
+Set-ADGroup -Identity "Marketing" -Description "Marketing Team" -WhatIf
+Set-ADOrganizationalUnit -Identity "OU=Sales,OU=Departments,DC=contoso,DC=com" -Description "Sales Department" -WhatIf
 
 # Administrar la seguridad de Active Directory
-Add-ADGroupMember -Identity "Managers" -Members "JohnDoe"
-Remove-ADGroupMember -Identity "Developers" -Members "JaneSmith"
-Set-ADUserPassword -Identity "AmyJohnson" -NewPassword (ConvertTo-SecureString -AsPlainText "NewPassword123" -Force)
+Add-ADGroupMember -Identity "Managers" -Members "JohnDoe" -WhatIf
+Remove-ADGroupMember -Identity "Developers" -Members "JaneSmith" -WhatIf
+Set-ADAccountPassword -Identity "AmyJohnson" -Reset -NewPassword (Read-Host -AsSecureString) -WhatIf
 ```
 
 ## Comprobaciones actuales de RSAT y PowerShell
@@ -255,3 +312,17 @@ Aproveche la potencia de **PowerShell** y el **módulo Active Directory** para a
 - [Install-WindowsFeature cmdlet - Microsoft Docs](https://docs.microsoft.com/en-us/powershell/module/servermanager/install-windowsfeature)
 - [Import-Module cmdlet - Microsoft Docs](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.core/import-module)
 - [Active Directory cmdlets in PowerShell - Microsoft Docs](https://docs.microsoft.com/en-us/powershell/module/activedirectory)
+
+## Confirma el acceso con una consulta de solo lectura
+
+Ejecuta [Get-ADDomain](https://learn.microsoft.com/en-us/powershell/module/activedirectory/get-addomain) con una cuenta que pueda leer el dominio. Sustituye `example.com` por el nombre DNS del dominio y `dc01.example.com` por el de tu controlador de dominio. Los dos valores de ejemplo reflejarán tu dominio. Esta consulta comprueba el acceso al directorio mediante el propio dominio.
+
+```powershell
+Get-ADDomain -Identity 'example.com' -Server 'dc01.example.com' | Select-Object DNSRoot, NetBIOSName
+```
+
+```console
+DNSRoot      NetBIOSName
+-------      -----------
+example.com  EXAMPLE
+```

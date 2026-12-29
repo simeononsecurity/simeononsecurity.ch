@@ -1,7 +1,7 @@
 ---
 title: "Mastering Active Directory Administration met PowerShell: Installatie- en gebruikshandleiding"
 date: 2023-07-25
-lastmod: 2026-11-13
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Ontdek hoe u de Active Directory module voor PowerShell effectief kunt installeren en gebruiken om uw Windows Active Directory beheertaken te stroomlijnen."
@@ -12,6 +12,38 @@ coverAlt: "Een afbeelding van een netwerk van onderling verbonden servers en geb
 coverCaption: "Ontgrendel de kracht van Active Directory-beheer met PowerShell."
 ---
 
+```console
+Get-ADUser : The term 'Get-ADUser' is not recognized ...
+Import-Module : The specified module 'ActiveDirectory' was not loaded because no valid module file was found ...
+```
+
+De eerste foutmelding betekent dat PowerShell de opdracht niet vindt. Controleer de module, de shell en daarna de domeinverbinding. De importfout betekent dat de huidige shell geen geldig modulebestand heeft gevonden.
+
+Open Windows PowerShell 5.1 (`powershell.exe`) op de computer waar je de cmdlets nodig hebt. Bij een lege lijst ontbreekt RSAT meestal of staat de module buiten het zoekpad van de shell.
+
+```powershell
+Get-Module -ListAvailable -Name ActiveDirectory
+```
+
+Ontbreekt de module, volg dan vóór het importeren de passende installatiestappen hieronder.
+
+Importeer de module en controleer de opdracht in dezelfde shell. De uitvoer hoort `Get-ADDomain` met bron `ActiveDirectory` te tonen. Voor de import zijn geen lokale beheerdersrechten nodig.
+
+```powershell
+Import-Module ActiveDirectory
+Get-Command Get-ADDomain | Select-Object Name, Source
+```
+
+Werkt de import in Windows PowerShell 5.1 maar niet in PowerShell 7 (`pwsh.exe`), bekijk dan de [compatibiliteitstabel van Microsoft](https://learn.microsoft.com/en-us/powershell/windows/module-compatibility) voor je versie van Windows en RSAT. Gebruik de 5.1-sessie totdat je het verschil in shell of modulepad hebt opgelost.
+
+## Controleer de verbinding met de domeincontroller
+
+Bestaat de opdracht maar vindt deze geen standaardserver met Active Directory Web Services (ADWS), controleer dan het bedrijfsnetwerk of de VPN, AD-DNS en TCP 9389 naar een bekende domeincontroller. Vervang de voorbeeldhostnaam. `TcpTestSucceeded : True` bevestigt de TCP-verbinding. De query vereist ook geldige inloggegevens en leesrechten.
+
+```powershell
+Test-NetConnection -ComputerName dc01.example.com -Port 9389
+```
+
 ## Introductie
 
 In het huidige digitale landschap vereist het beheren en onderhouden van gebruikersaccounts, beveiligingsgroepen en andere bronnen in een Windows Active Directory (AD) omgeving efficiënte en gestroomlijnde processen. PowerShell, een krachtige scripttaal ontwikkeld door Microsoft, biedt de **Active Directory module** om AD-administratietaken te vergemakkelijken. Deze module biedt een breed scala aan cmdlets waarmee beheerders verschillende bewerkingen kunnen automatiseren en AD effectief kunnen beheren. In dit artikel gaan we dieper in op de installatie en het gebruik van de Active Directory module voor PowerShell.
@@ -21,6 +53,15 @@ In het huidige digitale landschap vereist het beheren en onderhouden van gebruik
 Om te beginnen met het gebruik van de Active Directory module voor PowerShell, moet je ervoor zorgen dat deze is geïnstalleerd op je systeem. Het installatieproces kan verschillen afhankelijk van uw besturingssysteem. Hier volgen de stappen voor de installatie van de module op **Windows 10**, **Windows 11** en **Windows Server**:
 
 ### Windows 10 en Windows 11 - PowerShell
+
+Controleer op ondersteunde Pro- of Enterprise-edities van Windows 10 en 11 de status in Windows PowerShell met verhoogde rechten. Volg bij `NotPresent` de [RSAT-installatiestappen van Microsoft](https://learn.microsoft.com/en-us/windows-server/administration/install-remote-server-administration-tools) voor AD DS- en AD LDS-hulpprogramma’s. Hierna verwacht je `Installed`.
+
+```powershell
+Get-WindowsCapability -Online -Name Rsat.ActiveDirectory.DS-LDS.Tools~~~~0.0.1.0
+```
+
+Voer de volgende opdracht alleen uit als de functie ontbreekt. Controleer daarna opnieuw de status.
+
 1. Open **Windows PowerShell** met beheerdersrechten.
 2. Voer de volgende opdracht uit om de module te installeren:
 
@@ -31,6 +72,15 @@ Add-WindowsCapability -Name Rsat.ActiveDirectory.DS-LDS.Tools~~~~0.0.1.0 -Online
 1. Wacht tot de installatie is voltooid. Zodra de installatie is voltooid, kunt u de Active Directory module gebruiken.
 
 ### Windows Server
+
+Controleer op Windows Server de functie in Windows PowerShell met verhoogde rechten. Gebruik zo nodig de [RSAT-instructies voor Windows Server](https://learn.microsoft.com/en-us/windows-server/administration/install-remote-server-administration-tools) om de AD PowerShell-functie te installeren.
+
+```powershell
+Get-WindowsFeature -Name RSAT-AD-PowerShell
+```
+
+Voer de volgende opdracht alleen uit als de functie ontbreekt. Controleer daarna opnieuw de status.
+
 1. Open **Windows PowerShell** met beheerdersrechten.
 2. Voer de volgende opdracht uit om de module te installeren:
 
@@ -42,14 +92,16 @@ Install-WindowsFeature -Name "RSAT-AD-PowerShell" -IncludeAllSubFeature
 
 ### Offline systemen
 
-Offline systemen worden iets gecompliceerder. Er zijn een paar methoden, maar degene die we aanraden is het gebruik van het volgende script:
+Gebruik voor een offline computer een goedgekeurde Features on Demand-bron voor dezelfde Windows-release of de goedgekeurde bron voor Windows Server-functies.
+
+Controleer het optionele communityscript en gebruik het alleen als je organisatie het goedkeurt.
 - [Offine-PS-ActiveDirectory-Install](https://github.com/simeononsecurity/Offine-PS-ActiveDirectory-Install)
 
 ## De Active Directory-module importeren in PowerShell
 
 Voordat je de Active Directory module kunt gebruiken in PowerShell, moet je deze importeren in je huidige sessie. Volg deze stappen om de module te importeren:
 
-1. Start **Windows PowerShell** met beheerdersrechten.
+1. Open na installatie van RSAT een gewone **Windows PowerShell**-sessie.
 2. Voer de volgende opdracht uit om de module te importeren:
 
 ```powershell
@@ -95,6 +147,8 @@ Door deze krachtige cmdlets te gebruiken, kunt u eenvoudig specifieke informatie
 
 Met deze cmdlets kun je specifieke attributen ophalen, resultaten filteren en geavanceerde query's uitvoeren om de gewenste informatie op te halen.
 
+Gebruik een goedgekeurd labdomein en een gedelegeerd account met alleen de benodigde rechten. Gebruik bestaande testidentiteiten en een bovenliggende test-OU. De schrijfvoorbeelden simuleren de wijziging met `-WhatIf`. Verwijder de parameter alleen uit een afzonderlijke opdracht nadat je het doel hebt bevestigd en toestemming hebt gekregen. De nieuwe gebruiker is bij aanmaak uitgeschakeld. Vervang de voorbeeldnamen en -paden door die van je lab.
+
 ### Creëren en beheren van Active Directory objecten
 
 Wanneer u met Active Directory (AD) werkt, biedt de Active Directory-module in PowerShell krachtige cmdlets voor het maken en beheren van AD-objecten. Laten we eens kijken naar enkele essentiële cmdlets voor het maken van AD-gebruikers, groepen en organisatorische eenheden (OU's).
@@ -102,7 +156,7 @@ Wanneer u met Active Directory (AD) werkt, biedt de Active Directory-module in P
 - [**New-ADUser**](https://learn.microsoft.com/en-us/powershell/module/activedirectory/new-aduser?view=windowsserver2022-ps) Met dit cmdlet kun je een nieuwe AD-gebruiker aanmaken. Je kunt attributen specificeren zoals gebruikersnaam, wachtwoord, e-mailadres en meer. Om bijvoorbeeld een nieuwe gebruiker aan te maken met de gebruikersnaam "john.doe" en de weergavenaam "John Doe", kun je het volgende commando gebruiken:
 
   ```powershell
-  New-ADUser -SamAccountName "john.doe" -Name "John Doe"
+  New-ADUser -SamAccountName "john.doe" -Name "John Doe" -Enabled $false -WhatIf
   ```
 
   Deze opdracht maakt een nieuwe gebruiker aan in de Active Directory.
@@ -110,7 +164,7 @@ Wanneer u met Active Directory (AD) werkt, biedt de Active Directory-module in P
 - [**New-ADGroup**](https://learn.microsoft.com/en-us/powershell/module/activedirectory/new-adgroup?view=windowsserver2022-ps) Met het cmdlet New-ADGroup kun je een nieuwe AD groep aanmaken. Je kunt eigenschappen instellen zoals groepsnaam, beschrijving, groepsbereik en meer. Om een nieuwe groep met de naam "Marketing" en een beschrijving te maken, kun je het volgende commando uitvoeren:
 
   ```powershell
-  New-ADGroup -Name "Marketing" -Description "Marketing Team"
+  New-ADGroup -Name "Marketing" -GroupScope Global -Description "Marketing Team" -WhatIf
   ```
 
   Dit commando maakt een nieuwe groep aan in de Active Directory.
@@ -118,7 +172,7 @@ Wanneer u met Active Directory (AD) werkt, biedt de Active Directory-module in P
 - [**New-ADOrganizationalUnit**](https://learn.microsoft.com/en-us/powershell/module/activedirectory/new-adorganizationalunit?view=windowsserver2022-ps) Met het cmdlet New-ADOrganizationalUnit kun je een nieuwe AD OU maken. Je kunt eigenschappen opgeven zoals OU naam, OU ouder en meer. Als je bijvoorbeeld een nieuwe OU met de naam "Sales" wilt maken onder de OU "Departments", kun je het volgende commando uitvoeren:
 
   ```powershell
-  New-ADOrganizationalUnit -Name "Sales" -Path "OU=Departments,DC=contoso,DC=com"
+  New-ADOrganizationalUnit -Name "Sales" -Path "OU=Departments,DC=contoso,DC=com" -WhatIf
   ```
 
   Deze opdracht maakt een nieuwe OU aan in de Active Directory hiërarchie.
@@ -133,7 +187,7 @@ Als het gaat om het wijzigen van de eigenschappen en kenmerken van bestaande Act
 - [**Set-ADUser**](https://learn.microsoft.com/en-us/powershell/module/activedirectory/set-aduser?view=windowsserver2022-ps) Met het Set-ADUser cmdlet kun je eigenschappen van een AD-gebruiker wijzigen. Je kunt eigenschappen zoals de weergavenaam, het e-mailadres, het telefoonnummer en meer wijzigen. Om bijvoorbeeld het telefoonnummer van een gebruiker met de gebruikersnaam "john.doe" te wijzigen, kunt u de volgende opdracht gebruiken:
 
   ```powershell
-  Set-ADUser -Identity "john.doe" -PhoneNumber "123456789"
+  Set-ADUser -Identity "john.doe" -PhoneNumber "123456789" -WhatIf
   ```
 
   Dit commando wijzigt het telefoonnummer van de opgegeven gebruiker in de Active Directory.
@@ -141,7 +195,7 @@ Als het gaat om het wijzigen van de eigenschappen en kenmerken van bestaande Act
 - [**Set-ADGroup**](https://learn.microsoft.com/en-us/powershell/module/activedirectory/set-adgroup?view=windowsserver2022-ps) Met het Set-ADGroup cmdlet kun je eigenschappen van een AD groep wijzigen. Je kunt attributen zoals groepsbeschrijving, lidmaatschap, groepsbereik en meer bijwerken. Om de beschrijving van een groep met de naam "Marketing" te wijzigen in "Marketing Team", kun je het volgende commando uitvoeren:
 
   ```powershell
-  Set-ADGroup -Identity "Marketing" -Description "Marketing Team"
+  Set-ADGroup -Identity "Marketing" -Description "Marketing Team" -WhatIf
   ```
 
   Met deze opdracht wordt de beschrijving van de opgegeven groep in de Active Directory bijgewerkt.
@@ -149,7 +203,7 @@ Als het gaat om het wijzigen van de eigenschappen en kenmerken van bestaande Act
 - [**Set-ADOrganizationalUnit**](https://learn.microsoft.com/en-us/powershell/module/activedirectory/set-adorganizationalunit?view=windowsserver2022-ps) Met het cmdlet Set-ADOrganizationalUnit kun je eigenschappen van een AD OU wijzigen. Je kunt kenmerken zoals de OU naam, beschrijving en meer wijzigen. Om bijvoorbeeld de beschrijving van een OU met de naam "Sales" te wijzigen in "Sales Department", kun je de volgende opdracht uitvoeren:
 
   ```powershell
-  Set-ADOrganizationalUnit -Identity "OU=Sales,DC=contoso,DC=com" -Description "Sales Department"
+  Set-ADOrganizationalUnit -Identity "OU=Sales,OU=Departments,DC=contoso,DC=com" -Description "Sales Department" -WhatIf
   ```
 
   Met deze opdracht wordt de beschrijving van de opgegeven OU in de Active Directory-hiërarchie bijgewerkt.
@@ -166,24 +220,27 @@ Hier volgen enkele veelgebruikte cmdlets voor beveiliging:
 - [**Add-ADGroupMember**](https://learn.microsoft.com/en-us/powershell/module/activedirectory/add-adgroupmember?view=windowsserver2022-ps) Met dit cmdlet kun je leden toevoegen aan een AD-groep. Door de AD-groep en de gebruikersaccounts of groepen die je wilt toevoegen op te geven, kun je eenvoudig de toegangscontrole beheren. Om bijvoorbeeld een gebruiker met de naam "JohnDoe" toe te voegen aan de groep "Managers", kun je het volgende commando gebruiken:
 
   ```powershell
-  Add-ADGroupMember -Identity "Managers" -Members "JohnDoe"
+  Add-ADGroupMember -Identity "Managers" -Members "JohnDoe" -WhatIf
   ```
 
 - [**Remove-ADGroupMember**](https://learn.microsoft.com/en-us/powershell/module/activedirectory/remove-adgroupmember?view=windowsserver2022-ps) Met dit cmdlet kun je leden verwijderen uit een AD-groep. Door de AD-groep en de gebruikersaccounts of groepen die je wilt verwijderen op te geven, kun je effectief groepslidmaatschappen beheren. Om bijvoorbeeld een gebruiker met de naam "JaneSmith" te verwijderen uit de groep "Developers", kun je het volgende commando gebruiken:
 
   ```powershell
-  Remove-ADGroupMember -Identity "Developers" -Members "JaneSmith"
+  Remove-ADGroupMember -Identity "Developers" -Members "JaneSmith" -WhatIf
   ```
 
-- [**Set-ADUserPassword**](https://learn.microsoft.com/en-us/powershell/module/activedirectory/set-adaccountpassword?view=windowsserver2022-ps) Met dit cmdlet kun je het wachtwoord voor een AD-gebruiker instellen. Door het gebruikersaccount op te geven en een nieuw wachtwoord in te stellen, kun je het wachtwoordbeleid afdwingen en zorgen voor een veilige gebruikersauthenticatie. Hier is een voorbeeld van het instellen van een nieuw wachtwoord voor een gebruiker met de naam "AmyJohnson":
+- [**Set-ADAccountPassword**](https://learn.microsoft.com/en-us/powershell/module/activedirectory/set-adaccountpassword?view=windowsserver2022-ps) Met dit cmdlet kun je het wachtwoord voor een AD-gebruiker instellen. Door het gebruikersaccount op te geven en een nieuw wachtwoord in te stellen, kun je het wachtwoordbeleid afdwingen en zorgen voor een veilige gebruikersauthenticatie. Hier is een voorbeeld van het instellen van een nieuw wachtwoord voor een gebruiker met de naam "AmyJohnson":
 
   ```powershell
-  Set-ADUserPassword -Identity "AmyJohnson" -NewPassword (ConvertTo-SecureString -AsPlainText "NewPassword123" -Force)
+  Set-ADAccountPassword -Identity "AmyJohnson" -Reset -NewPassword (Read-Host -AsSecureString) -WhatIf
   ```
 
 Door deze beveiligingsgerelateerde cmdlets te gebruiken, kunnen beheerders effectief gebruikerstoegang, groepslidmaatschappen en wachtwoordbeleid beheren binnen de Active Directory omgeving.
 
 ## Voorbeeld van Active Directory module script voor PowerShell
+
+Het script simuleert elk voorbeeld afzonderlijk. Latere voorbeelden vereisen bestaande labobjecten, want een simulatie maakt geen objecten aan. Test één opdracht per keer.
+
 ```powershell
 # De Active Directory-module importeren
 Import-Module ActiveDirectory
@@ -194,23 +251,23 @@ Get-ADGroup -Filter 'GroupCategory -eq "Security"'
 Get-ADOrganizationalUnit -Filter *
 
 # Een nieuwe Active Directory-gebruiker maken
-New-ADUser -SamAccountName "john.doe" -Name "John Doe"
+New-ADUser -SamAccountName "john.doe" -Name "John Doe" -Enabled $false -WhatIf
 
 # Een nieuwe Active Directory-groep maken
-New-ADGroup -Name "Marketing" -Description "Marketing Team"
+New-ADGroup -Name "Marketing" -GroupScope Global -Description "Marketing Team" -WhatIf
 
 # Een nieuwe Active Directory-organisatie-eenheid maken
-New-ADOrganizationalUnit -Name "Sales" -Path "OU=Departments,DC=contoso,DC=com"
+New-ADOrganizationalUnit -Name "Sales" -Path "OU=Departments,DC=contoso,DC=com" -WhatIf
 
 # Active Directory-objecten wijzigen
-Set-ADUser -Identity "john.doe" -PhoneNumber "123456789"
-Set-ADGroup -Identity "Marketing" -Description "Marketing Team"
-Set-ADOrganizationalUnit -Identity "OU=Sales,DC=contoso,DC=com" -Description "Sales Department"
+Set-ADUser -Identity "john.doe" -PhoneNumber "123456789" -WhatIf
+Set-ADGroup -Identity "Marketing" -Description "Marketing Team" -WhatIf
+Set-ADOrganizationalUnit -Identity "OU=Sales,OU=Departments,DC=contoso,DC=com" -Description "Sales Department" -WhatIf
 
 # Active Directory-beveiliging beheren
-Add-ADGroupMember -Identity "Managers" -Members "JohnDoe"
-Remove-ADGroupMember -Identity "Developers" -Members "JaneSmith"
-Set-ADUserPassword -Identity "AmyJohnson" -NewPassword (ConvertTo-SecureString -AsPlainText "NewPassword123" -Force)
+Add-ADGroupMember -Identity "Managers" -Members "JohnDoe" -WhatIf
+Remove-ADGroupMember -Identity "Developers" -Members "JaneSmith" -WhatIf
+Set-ADAccountPassword -Identity "AmyJohnson" -Reset -NewPassword (Read-Host -AsSecureString) -WhatIf
 ```
 
 ## Huidige controles voor RSAT en PowerShell
@@ -255,3 +312,17 @@ Gebruik de kracht van **PowerShell** en de **Active Directory module** om uw AD 
 - [Install-WindowsFeature cmdlet - Microsoft Docs](https://docs.microsoft.com/en-us/powershell/module/servermanager/install-windowsfeature)
 - [Import-Module cmdlet - Microsoft Docs](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.core/import-module)
 - [Active Directory cmdlets in PowerShell - Microsoft Docs](https://docs.microsoft.com/en-us/powershell/module/activedirectory)
+
+## Controleer de toegang met één alleen-lezenquery
+
+Voer [Get-ADDomain](https://learn.microsoft.com/en-us/powershell/module/activedirectory/get-addomain) uit met een account met leesrechten binnen het domein. Vervang `example.com` door de DNS-naam van je domein en `dc01.example.com` door de naam van je domeincontroller. De twee waarden in de uitvoer weerspiegelen je domein. De query controleert de toegang tot de directory via het domein zelf.
+
+```powershell
+Get-ADDomain -Identity 'example.com' -Server 'dc01.example.com' | Select-Object DNSRoot, NetBIOSName
+```
+
+```console
+DNSRoot      NetBIOSName
+-------      -----------
+example.com  EXAMPLE
+```
