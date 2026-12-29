@@ -5,8 +5,8 @@ description: "Review a published SimeonOnSecurity page for stale versions, comma
 
 # Review published content freshness
 
-Read [rule 32](../../../.clinerules/32-website-review.md) and use current source evidence for the stated product, version, or time period.
+Read [rule 32](../../../.clinerules/32-website-review.md). Use current sources for the stated product, version or period.
 
-1. Record the URL, revision, observation date, and details likely to change. Check release notes for deprecations and current behavior. Verify changing prices, dated metrics, and the published `lastmod` when in scope.
-2. Distinguish stale instructions from accurate historical results. Identify the affected claim, recent change, reader impact, and any locale or linked page that repeats it. Use [fact checker](../sos-fact-checker/SKILL.md) when evidence conflicts.
-3. Report the proposed update, supporting source, and any missing evidence or later update trigger. Use [article updater](../sos-article-updater/SKILL.md) for an approved edit.
+1. Record URL, revision, observation date and changeable details. Check release notes for deprecations and current behavior. Verify changing prices, dated metrics and published `lastmod` when in scope.
+2. Separate stale instructions from accurate historical results. Identify the affected claim, recent change, reader impact and repeats across locales or linked pages. Resolve conflicting evidence with [fact checker](../sos-fact-checker/SKILL.md).
+3. Report the proposed update, supporting source, missing evidence and any future update trigger. Use [article updater](../sos-article-updater/SKILL.md) for approved edits.

@@ -14,11 +14,12 @@ original page and follow the repository's reuse and attribution rules.
 
 ## Write the link
 
-- Place a source in the sentence or paragraph containing the claim. Use a descriptive label a reader could recognize on its own. Link a product's manual to document behavior, a versioned release to support a version-specific claim, and the original study to support a measured result.
-- Cross-link a prerequisite, procedure or next step where the reader needs it. Use the verified root-relative permalink for an internal article. Add a fragment when the intended answer sits within a long page. On translated pages, confirm the destination exists on the target language domain. Label an English-only destination and use its absolute English URL per [rule 18](../../../.clinerules/18-article-translations.md).
-- Use ordinary Markdown for prose links. The [site render hook](../../../layouts/_default/_markup/render-link.html) assigns link attributes, including sponsored attributes for recognized affiliate destinations. Preserve meaningful query parameters, source versions and fragments. For figure links and image credits, follow [rule 04](../../../.clinerules/04-article-front-matter-and-media.md).
+- Cite the source in the claim's sentence or paragraph. Choose a label readers recognize in isolation. Link manuals for product behavior, versioned releases for version-specific claims, and original studies for measured results.
+- Link prerequisites, procedures and next steps where needed. For internal articles, verify and use root-relative permalinks. Add fragments for answers within long pages.
+- On translated pages, verify the target on the language domain. Label English-only destinations and use absolute English URLs per [rule 18](../../../.clinerules/18-article-translations.md).
+- Use Markdown in prose. The [site render hook](../../../layouts/_default/_markup/render-link.html) assigns attributes, including sponsored attributes for recognized affiliate links. Preserve meaningful query parameters, source versions and fragments. Follow [rule 04](../../../.clinerules/04-article-front-matter-and-media.md) for figure links and image credits.
 
-Examples from the Home Assistant Yellow recovery workflow:
+### Home Assistant Yellow recovery examples
 
 ```markdown
 Keep a backup outside the device. [Home Assistant’s backup guide](https://www.home-assistant.io/common-tasks/general/backups/) describes the available storage locations.
@@ -28,10 +29,10 @@ Before changing the HTTP settings file, [preserve your recovery options](/articl
 
 ## Validate the destination and the claim
 
-1. Review the links requested or touched by the edit. For a full article audit, include reference-style definitions, figure targets and credits, front matter, and rendered shortcode links. Read the surrounding sentence. Examples inside code blocks and HTML comments are source text.
-2. For a public external URL, open the exact destination. Follow redirects and check the final URL, title or H1, platform, version, and passage supporting the claim. A successful response from a generic homepage, soft 404, or unrelated section fails this check. For a PDF, open the file and verify its title and cited page or section. For a fragment, check the target element or section in the document.
-3. For an internal link, find the target bundle and read its front matter, including `url`, `slug` and aliases where present. Prefer the current permalink. Check the rendered destination and its actual `id` for fragments, including translated headings. Map root-relative downloads to the file under `static/`, or inspect the bundle resource when the download belongs to a page. Open the file to confirm its type and contents.
-4. If a reader encounters a redirect, challenge, sign-in wall or rate limit, distinguish the observed response from the destination's existence. Retry a public source with an available browser or public-source reader. Replace a confirmed bad link with a verified equivalent when edits are requested. For a read-only audit, report the finding. Keep unresolved links visible in the handoff and keep verification logs outside the article.
+1. Review requested and touched links in context. Read the surrounding sentence. Treat examples in code blocks and HTML comments as source text. For full audits, include reference-style link definitions, figure targets and credits, front matter and rendered shortcode links.
+2. Open each exact public URL. Follow redirects and check final URL, title or H1, platform, version and supporting passage. Reject generic homepages, soft 404 pages and unrelated sections even on a successful response. Check fragment targets in the document. Open PDFs to verify title and cited page or section.
+3. For internal links, inspect target bundle front matter including any `url`, `slug` and aliases. Prefer the current permalink. Verify rendered destinations and fragment `id` values, including translated headings. Resolve root-relative downloads under `static/` and page downloads against bundle resources. Open files to confirm type and contents.
+4. Distinguish redirects, challenges, sign-in walls and rate limits from proof of destination existence. Retry public sources in a browser or public-source reader. Replace confirmed bad links with verified equivalents only for requested edits. In read-only audits, report findings. Include unresolved links in the handoff. Keep verification logs outside the article.
 
 ## Audit a batch for link rot
 
@@ -48,7 +49,7 @@ For a rendered route or shared template sweep, use `docsite-link-sweep` through 
 
 ## Use the local checker when available
 
-From the website checkout, locate the optional local manifest checker at `reports/sensecap-m1-research-2026-09-12/check-links.py`. This ignored report script reads `article-urls.json` from its own directory, follows redirects and writes `link-validation.json` beside the script. Use a scratch copy and supply only the reviewed public HTTP(S) destinations in scope. Keep private, signed, and action URLs out of batch probes and third-party readers.
+Look for the optional Git-ignored checker at `reports/sensecap-m1-research-2026-09-12/check-links.py`. The script reads `article-urls.json` beside itself, follows redirects and writes `link-validation.json` there. Use a scratch copy with only reviewed, in-scope public HTTP(S) URLs. Exclude private, signed and action URLs from batch probes and third-party readers.
 
 ```sh
 work=$(mktemp -d)
@@ -68,9 +69,9 @@ Use $sos-article-links for [ARTICLE PATH] in [audit-only / edit] mode. For each 
 
 ## Companion skills
 
-- Use [fact checker](../sos-fact-checker/SKILL.md) for an independent claim-to-source review.
-- Use [article writing](../sos-write-article/SKILL.md) when the evidence requires a substantive revision to the surrounding prose.
-- Use [Hugo validation](../sos-hugo-validation/SKILL.md) for ambiguous permalinks, translated fragments or unexpected rendered link attributes.
-- Use [content media](../sos-content-media/SKILL.md) for a broken figure resource, and [link previews](../sos-link-previews/SKILL.md) for a wrong sharing-card image.
-
-Route Lighthouse link and cross-category findings through [web quality](../sos-web-quality/SKILL.md). Use [SEO metadata](../sos-seo-metadata/SKILL.md) when redirects or URLs affect canonical or structured data signals.
+- [Fact checker](../sos-fact-checker/SKILL.md) for independent claim verification against sources.
+- [Article writing](../sos-write-article/SKILL.md) for substantive prose revisions required by evidence.
+- [Hugo validation](../sos-hugo-validation/SKILL.md) for ambiguous permalinks, translated fragments or unexpected rendered link attributes.
+- [Content media](../sos-content-media/SKILL.md) for broken figures and [link previews](../sos-link-previews/SKILL.md) for wrong sharing-card images.
+- [Web quality](../sos-web-quality/SKILL.md) for Lighthouse link and cross-category findings.
+- [SEO metadata](../sos-seo-metadata/SKILL.md) for redirects or URLs affecting canonical or structured data signals.

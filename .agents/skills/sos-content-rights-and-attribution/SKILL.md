@@ -7,7 +7,7 @@ description: "Verify usage rights and source credits for SimeonOnSecurity conten
 
 Read [rule 11](../../../.clinerules/11-inline-image-strategy.md) for media evidence and the repository's [license](../../../LICENSE) and [contribution guidance](../../../CONTRIBUTING.md) where applicable.
 
-1. Inventory each external or contributed asset and the proposed use. Record the original source, rights holder or authority, edition, license or permission evidence, attribution requirements, and intended transformations or redistribution.
-2. Verify permission for the specific use. Keep rights evidence distinct from evidence supporting a technical claim. Use [article links](../sos-article-links/SKILL.md) for source verification or [inline evidence](../sos-inline-evidence/SKILL.md) for evidence fidelity. Keep unresolved material out of publication-ready output and record what needs approval or replacement.
-3. Carry the required credit, license notice, and modification note into the delivered medium. Check the rendered caption, download, or archive as applicable. Preserve original notices where required. Use [public file delivery](../sos-public-file-delivery/SKILL.md) when verifying the distributed artifact.
-4. Report checked assets, sources, required attribution, and outstanding rights evidence without exposing private permission records.
+1. For each external or contributed asset, record proposed use, transformations or redistribution, original source, rights holder or authority, edition, license or permission evidence, and attribution requirements.
+2. Verify permission for each use. Keep rights evidence separate from technical evidence. Use [article links](../sos-article-links/SKILL.md) to verify sources or [inline evidence](../sos-inline-evidence/SKILL.md) to check fidelity. Exclude unresolved material from publication-ready output. List needed approvals or replacements.
+3. Include required credits, license notices, and modification notes in the delivered medium. Preserve original notices where required. Check rendered captions, downloads, or archives as applicable. Use [public file delivery](../sos-public-file-delivery/SKILL.md) to verify distributed artifacts.
+4. Report checked assets, sources, required attribution, and outstanding rights evidence. Never disclose private permission records.

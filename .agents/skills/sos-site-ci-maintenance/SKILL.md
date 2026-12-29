@@ -5,13 +5,13 @@ description: "Maintain SimeonOnSecurity GitHub Actions for Hugo builds, locale s
 
 # Maintain site CI
 
-Use the [external skill catalog](../../../docs/external-agent-skills.md#build-and-content-verification) for `harden-github-actions` when auditing workflow security. For a requested test-strength audit of a Python validator, use `mutation-testing-python` in an isolated checkout.
-
-Keep `bash tools/check_netlify_paths.sh public` between Hugo rendering and source cleanup in each workflow that pushes a Netlify branch. Exercise the check on a clean build and on a fixture with unsafe path components when changing the check.
-
 Read [rule 29](../../../.clinerules/29-site-build-maintenance.md) for workflow ownership and [rule 28](../../../.clinerules/28-website-release-verification.md) for release verification.
 
-1. Map the event, branch, and paths to the [matrix workflow](../../../.github/workflows/branch_build_hugo.yml), the affected English workflow, and any separate validation workflow. Trace locale detection, build configuration, output destination, and downstream job triggers. Record whether the workflow writes a generated branch, deploys Pages, or only checks inputs.
-2. Change the owning job, filter, or shared input within scope. Preserve configured locales, Git history for GitInfo, per-locale flags, permissions, and artifact paths unless the request changes them. Use [dependency upgrades](../sos-dependency-upgrades/SKILL.md) when changing a toolchain or Action pin.
-3. Check expected decisions for a locale-only change, a shared change, and an unrelated change. When editing the marked detect block, also exercise manual locale selection and fallback when the prior commit is unavailable. Check YAML, expressions, and representative builds with [Hugo validation](../sos-hugo-validation/SKILL.md). Use a non-publishing fixture or isolated build for local verification.
-4. Report expected and observed job selection and generated outputs. When checking an authorized run, match its source SHA and use [release validation](../sos-release-validation/SKILL.md) to trace any public deployment.
+1. Map event, branch and paths to the [matrix workflow](../../../.github/workflows/branch_build_hugo.yml), affected English workflow and any separate validation workflow. Trace locale detection, build config, destination and downstream triggers. Record whether each workflow writes a generated branch, deploys Pages or only checks inputs.
+2. Edit the owning job, filter or shared input within scope. Preserve configured locales, Git history for GitInfo, per-locale flags, permissions and artifact paths unless the request changes them.
+   - For toolchain or Action pin changes, use [dependency upgrades](../sos-dependency-upgrades/SKILL.md).
+   - In every workflow pushing a Netlify branch, keep `bash tools/check_netlify_paths.sh public` after Hugo rendering and before source cleanup. When changing this check, test a clean build and a fixture with unsafe path components.
+3. Verify locally with a non-publishing fixture or isolated build. Check YAML, expressions and representative builds with [Hugo validation](../sos-hugo-validation/SKILL.md). Test job selection for locale-only, shared and unrelated changes. For marked detect block edits, also test manual locale selection and fallback without the prior commit.
+4. Report expected and observed job selection and generated outputs. For an authorized run, match the source SHA and trace any public deployment with [release validation](../sos-release-validation/SKILL.md).
+
+For workflow security audits, use `harden-github-actions` from the [external skill catalog](../../../docs/external-agent-skills.md#build-and-content-verification). For requested Python validator test-strength audits, use `mutation-testing-python` in an isolated checkout.

@@ -5,10 +5,8 @@ description: "Run an independent accessibility review of a SimeonOnSecurity rout
 
 # Review accessibility evidence
 
-For a macOS VoiceOver user journey, use `voiceover-test` through the [external skill catalog](../../../docs/external-agent-skills.md#build-and-content-verification) when its local MCP is available.
-
-Read [rule 32](../../../.clinerules/32-website-review.md) and use [site accessibility](../sos-accessibility/SKILL.md) for the applicable standards and checks.
+Read [rule 32](../../../.clinerules/32-website-review.md) and use [site accessibility](../sos-accessibility/SKILL.md) for applicable standards and checks.
 
 1. Record the route, revision, locale, device, and task. Review relevant headings, labels, alternatives, tables, links, focus order, reflow, and contrast.
-2. Exercise the affected task by keyboard. Check screen reader or accessibility-tree output where applicable. Record automated checks, manual observations, and any missing browser states separately.
-3. Report the blocking interaction or content, steps and observed result, reader impact, and corrective change. Limit the verdict to the scope exercised.
+2. Test the task by keyboard. Check screen reader or accessibility-tree output where applicable. For macOS VoiceOver journeys, use `voiceover-test` via the [external skill catalog](../../../docs/external-agent-skills.md#build-and-content-verification) when its local MCP is available. Log automated checks, manual observations, and missing browser states separately.
+3. Report blocking interactions or content, steps, observed results, reader impact, and fixes. Limit the verdict to tested scope.

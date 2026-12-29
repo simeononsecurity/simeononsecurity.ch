@@ -5,11 +5,12 @@ description: "Maintain SimeonOnSecurity RSS variants, Google News and SmartNews 
 
 # Maintain XML feeds and sitemaps
 
-Read [rule 14](../../../.clinerules/14-xml-feed-and-sitemap-validation.md) for the output inventory and site-specific checks. Use [Hugo validation](../sos-hugo-validation/SKILL.md) for build scope.
+Read [rule 14](../../../.clinerules/14-xml-feed-and-sitemap-validation.md) for output inventory and site checks. Choose build scope with [Hugo validation](../sos-hugo-validation/SKILL.md).
 
-Use [SEO metadata](../sos-seo-metadata/SKILL.md) when a sitemap change affects canonicals or HTML language alternates.
-
-1. Identify the output file, intended locale origin, and affected page types. Trace the format from the production workflow's effective config to its active template. Treat [`static/sitemap-index.xml`](../../../static/sitemap-index.xml) as a maintained file. Check its referenced sitemap routes when changing sitemap coverage.
-2. Render the relevant locales with the workflow's pinned Hugo binary and per-language config. Preserve Git history and `--enableGitInfo` when checking dates. Use rule 14 to distinguish workflow parity from a minified diagnostic run.
-3. Parse the generated XML. Confirm published and excluded entries match the format's filters. Check absolute URLs on the intended origins, language fields where present, and each feed's own self-link. Check date fields against their resolved source and the expected publication window for Google News. For sitemap changes, compare affected locale alternates and canonicals with [rule 22](../../../.clinerules/22-seo-metadata-and-structured-markup.md).
-4. For image sitemap changes, run [`tools/check_image_sitemap_paths.py`](../../../tools/check_image_sitemap_paths.py) against the rendered destination. Check encoded URLs against existing files and verify affected derivative sizes. Record output files, locales, parser and semantic results. Use [release validation](../sos-release-validation/SKILL.md) when a deployed response needs verification.
+1. Identify output file, intended locale origin and affected page types. Trace the format from effective production workflow config to the active template.
+2. Render relevant locales with the workflow's pinned Hugo binary and per-language config. Preserve Git history and `--enableGitInfo` for date checks. Distinguish workflow parity from minified diagnostic runs under rule 14.
+3. Parse generated XML. Match published and excluded entries to format filters. Verify absolute URLs on intended origins, language fields where present and each feed's self-link. Check dates against resolved sources and the Google News publication window where applicable.
+4. For sitemap changes, check affected locale alternates and canonicals against [rule 22](../../../.clinerules/22-seo-metadata-and-structured-markup.md). Use [SEO metadata](../sos-seo-metadata/SKILL.md) for affected canonicals or HTML language alternates.
+   - Treat [`static/sitemap-index.xml`](../../../static/sitemap-index.xml) as a maintained file. Verify referenced sitemap routes for coverage changes.
+   - For image sitemap changes, run [`tools/check_image_sitemap_paths.py`](../../../tools/check_image_sitemap_paths.py) against the rendered destination. Match encoded URLs to existing files and verify affected derivative sizes.
+5. Record output files, locales, parser and semantic results. Use [release validation](../sos-release-validation/SKILL.md) to verify deployed responses when needed.

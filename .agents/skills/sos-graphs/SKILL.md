@@ -5,37 +5,49 @@ description: "Create SimeonOnSecurity graphs of measured trends, numeric relatio
 
 # Create a graph
 
-Read [SimeonOnSecurity visual design](../sos-visual-design/SKILL.md). Choose the workflow from the source. Ordered observations or a formula need axes. Named entities and relationships need nodes and edges. For a ranking, share or distribution across categories, use [SimeonOnSecurity charts](../sos-charts/SKILL.md).
+Read [SimeonOnSecurity visual design](../sos-visual-design/SKILL.md). Use axes for ordered observations or formulas, nodes and edges for named entities and relationships, and [SimeonOnSecurity charts](../sos-charts/SKILL.md) for category rankings, shares or distributions.
 
 ## Trends, functions and XY plots
 
-- Identify both variables, units, observation times or input domain, and source. Plot timestamps at their true spacing. Use points for paired measurements. Connect ordered points only when the line has a defined meaning. Mark gaps where observations are missing.
-- Label a modeled curve with its formula or assumption. Show measured points distinctly if they share the plot. Render undefined intervals as gaps. Name any log scale, smoothing window or uncertainty band. Choose axis bounds wide enough to show the relevant variation and disclose truncated scales.
-- Render from data or the formula with a plotting tool. Compare representative points and extrema with the source, including boundary values for a function. Read the graph at the final display width. [ONS guide to choosing a chart type](https://service-manual.ons.gov.uk/data-visualisation/chart-types/choosing-a-chart-type)
+1. Identify both variables, units, observation times or input domain, and source. Space timestamps accurately. Plot paired measurements as points. Connect ordered points only where the line has a defined meaning.
+2. Leave gaps for missing observations and undefined intervals. Label modeled curves with the formula or assumption and distinguish measured points. Name any log scale, smoothing window or uncertainty band. Show relevant variation within axis bounds and disclose truncated scales.
+3. Render the data or formula with a plotting tool. Compare representative points and extrema against the source, including function boundaries. Check readability at final width. See the [ONS guide to choosing a chart type](https://service-manual.ons.gov.uk/data-visualisation/chart-types/choosing-a-chart-type).
 
 ## Topology, flows and dependencies
 
-- Extract a node list and edge list from the source. Define each edge's meaning, direction and label. Preserve documented branches, isolated nodes, cycles and boundary crossings where relevant. Use public role names in infrastructure examples.
-- Choose a layout suited to the reading task. For a data flow, arrange stages in reading order and label what moves. For dependencies, make arrow direction explicit, such as “A depends on B.” Use boundaries only where the source establishes them. Draw from the verified lists with a diagram editor or graph renderer.
-- Trace each displayed path against the source. Check node names, arrowheads, endpoints and crossings at final size. Separate ambiguous overlaps. Where a relationship lacks evidence, omit the edge or explicitly label the source's uncertainty.
+1. Extract node and edge lists from the source. Define each edge's meaning, direction and label. Preserve relevant documented branches, isolated nodes, cycles and boundary crossings. Use public role names in infrastructure examples. Omit unsupported edges or label the source's uncertainty explicitly.
+2. Match layout to the reading task. Order data flow stages for reading and label what moves. State dependency direction explicitly, such as “A depends on B.” Use only documented boundaries.
+3. Draw from verified lists with a diagram editor or graph renderer. Trace each displayed path against the source. At final size, check node names, arrowheads, endpoints and crossings. Separate ambiguous overlaps.
 
 ## Deliver the figure
 
-Place a small, legible `© SimeonOnSecurity` once inside every generated graph, including each exported variant. Reserve a margin outside labels, nodes and plotted lines. Keep the data or topology source citation separate. For SVG and other editable outputs, add the credit as native text within the figure bounds and retain editable series, nodes and connections. For a new uncredited raster, use [the shared credit helper](../sos-visual-design/scripts/credit_data_image.py) with Pillow from the website checkout:
+Check existing credits first. Place one small, legible `© SimeonOnSecurity` inside every generated graph and exported variant. Reserve a margin clear of labels, nodes and plotted lines. Cite data or topology separately.
+
+- For SVG and other editable outputs, use native text inside the figure. Keep series, nodes and connections editable.
+- For a new uncredited raster, run [the shared credit helper](../sos-visual-design/scripts/credit_data_image.py) with Pillow from the website checkout. Set `INPUT` to the uncredited render and `OUTPUT` to the final credited file.
 
 ```sh
 .venv/bin/python .agents/skills/sos-visual-design/scripts/credit_data_image.py INPUT OUTPUT
 ```
 
-Use the uncredited render as `INPUT` and the final credited file as `OUTPUT`. Inspect existing credits first. After all cropping, resizing and embedding, open the final figure at the smallest intended size and verify one readable credit and unobscured data or edges.
+After cropping, resizing and embedding, open the final figure at the smallest intended size. Verify one readable credit and unobscured data or edges.
 
-For a web article, place the rendered asset next to the page and use the figure shortcode per rules 04 and 11 in the website checkout. Include short alt text identifying the graph. Use nearby prose or a table to convey the trend, key values, or relevant paths and relationships. Use labels, marker shapes or line styles so color is supplementary. Verify the final export at article width and in grayscale. [W3C guidance for complex images](https://www.w3.org/WAI/tutorials/images/complex/)
+For web articles, place the asset beside the page. Follow website rules 04 and 11 for the figure shortcode. Identify the graph in short alt text. Explain trends, key values or relevant paths and relationships in nearby prose or a table. Supplement color with labels, marker shapes or line styles. Check the final export at article width and in grayscale. See [W3C guidance for complex images](https://www.w3.org/WAI/tutorials/images/complex/).
 
 ## Maintained Studio topology renderer
 
-For a saved Studio `diagram_spec` and its source passages, use the sibling checkout's `studio/custom_diagram.py`. The current renderer accepts 1–9 nodes, up to 9 edges and up to 3 groups, plus reveal stages. Each edge cites a passage ID and quotes supporting text. Source IDs must come from the supplied passages. Use `tests/test_custom_diagram.py` in the Studio checkout for a schema example. This renderer draws topology and relationships.
+For a saved Studio `diagram_spec` and source passages, render topology and relationships with the sibling checkout's `studio/custom_diagram.py`. Use the general topology prompt if Studio is unavailable or the graph exceeds the schema.
 
-Set `studio_root` to the Studio checkout, `spec_json` to a saved spec containing `nodes`, `edges`, `groups` and `stages`, and `passages_json` to a JSON array with `id` and `text` for each source passage. Use absolute paths and set `output_webp` to a new file under an existing scratch directory. The call validates the input and edge quotations, renders the complete final stage, and writes a lossless 1280 × 720 WebP.
+The renderer supports 1–9 nodes, up to 9 edges, up to 3 groups and reveal stages. Use only supplied passage IDs. Each edge must cite a passage ID and quote supporting text. See Studio's `tests/test_custom_diagram.py` for a schema example.
+
+Set absolute paths for all inputs and output.
+
+- `studio_root` points to the Studio checkout.
+- `spec_json` holds the saved spec with `nodes`, `edges`, `groups` and `stages`.
+- `passages_json` holds a JSON array with `id` and `text` per source passage.
+- `output_webp` names a new file in an existing scratch directory.
+
+This call validates inputs and edge quotations and renders the complete final stage as a lossless 1280 × 720 WebP.
 
 ```sh
 PYTHONPATH="$studio_root" "$studio_root/.venv/bin/python" - "$spec_json" "$passages_json" "$output_webp" <<'PY'
@@ -58,15 +70,17 @@ canvas.save(destination, format="WEBP", lossless=True)
 PY
 ```
 
-Open the export, trace the arrows and check labels at article width. If the requested graph exceeds the schema or the Studio checkout is unavailable, use the general topology prompt.
+Open the export, trace arrows and check labels at article width.
 
 ## Local examples and checks
 
-For ordered measurements, functions and scatter plots, use the numerical prompts below. The local RTX PRO plotters described in [SimeonOnSecurity charts](../sos-charts/SKILL.md) draw horizontal category bars. Their headless export and preview code is reusable for a new XY plotting script.
+Use the numerical prompts below for ordered measurements, functions and scatter plots. The local RTX PRO plotters in [SimeonOnSecurity charts](../sos-charts/SKILL.md) draw horizontal category bars. Reuse their headless export and preview code for a new XY plotting script as appropriate.
 
-For a small four-card topology, check for the local report helper `reports/red-team-enrichment-2026-09-17/render-diagrams.py` in the website checkout. Git ignores the report directory. The helper uses Pillow and the `rsvg-convert` executable. It reads a JSON array from `diagram-specifications.json` beside the script, then renders SVG and WebP under `content/red-team-course/<slug>/<file>` in its working directory. It rewrites its input JSON. Run a scratch copy with just the requested figure. Use the general topology prompt for another layout or when the helper is absent.
+For small four-card topologies, look for `reports/red-team-enrichment-2026-09-17/render-diagrams.py` in the website checkout. Git ignores the report directory. Use the general topology prompt for other layouts or a missing helper.
 
-From the website checkout, prepare the scratch directory. Save your one-record JSON array there as `diagram-specifications.json` before invoking the renderer.
+The helper uses Pillow and `rsvg-convert`. It reads and rewrites the JSON array in `diagram-specifications.json` beside the script. It renders SVG and WebP under `content/red-team-course/<slug>/<file>` in the working directory. Run only a scratch copy with the requested figure.
+
+Prepare scratch space from the website checkout. Before rendering, save the one-record array there as `diagram-specifications.json`.
 
 ```sh
 graph_python="$PWD/.venv/bin/python"
@@ -81,13 +95,13 @@ Example input:
 [{"slug":"example","file":"review-flow","title":"Document review","subtitle":"How a draft reaches the archive","cards":[["Draft","Writer"],["Review","Editor"],["Archive","Librarian"],["Publish","Approved copy"]],"edges":[[0,1],[1,3],[3,2]],"footer":"Example process  |  © SimeonOnSecurity"}]
 ```
 
-`edges` contains zero-based source and target indices. The fixed layout has four positions and unlabelled arrows. Set the copy's palette to the destination roles and include the credit in the footer. The footer becomes native SVG text and carries through to the raster. Run the command and inspect the arrows, text and boundaries before copying the verified output to the requested destination.
+Use zero-based source and target indices in `edges`. The fixed layout has four positions and unlabelled arrows. Match the scratch copy's palette to destination roles. Add the credit to the footer for native SVG text and raster credit. Run the command, inspect arrows, text and boundaries, then copy verified output to the requested destination.
 
 ```sh
 (cd "$graph_work" && "$graph_python" render-diagrams.py)
 ```
 
-For an article figure, run `.venv/bin/python tools/check_content_media.py content/articles/ARTICLE/index.en.md` after inserting its shortcode. The checker verifies the asset path and raster decoding. Inspect the graph separately for data and edge fidelity.
+After inserting an article shortcode, run `.venv/bin/python tools/check_content_media.py content/articles/ARTICLE/index.en.md` for asset paths and raster decoding. Inspect data and edge fidelity separately.
 
 ## Codex prompts by graph type
 
@@ -111,8 +125,8 @@ Use $sos-graphs and $sos-visual-design to draw the relationships documented in t
 
 ## Companion skills
 
-- Use [exact inline images](../sos-inline-evidence/SKILL.md) when a graph needs labels or device relationships anchored to a supplied schematic or screenshot.
-- Use `data-analytics:validate-data` when timestamp alignment, missing intervals or inconsistent units need investigation before plotting.
-- Use [SimeonOnSecurity PowerPoints](../sos-powerpoints/SKILL.md) when the requested deck needs editable nodes, arrows or data series.
+- Use `data-analytics:validate-data` before plotting when timestamp alignment, missing intervals or inconsistent units need investigation.
+- Use [exact inline images](../sos-inline-evidence/SKILL.md) to anchor labels or device relationships to supplied schematics or screenshots.
+- Use [SimeonOnSecurity PowerPoints](../sos-powerpoints/SKILL.md) for decks requiring editable nodes, arrows or data series.
 
-For a web placement, use [accessibility](../sos-accessibility/SKILL.md) to check alternatives and [web quality](../sos-web-quality/SKILL.md) when auditing page performance.
+- For web placement, check alternatives with [accessibility](../sos-accessibility/SKILL.md) and audit page performance with [web quality](../sos-web-quality/SKILL.md) when needed.

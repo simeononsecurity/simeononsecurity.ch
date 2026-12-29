@@ -5,11 +5,12 @@ description: "Localize shared SimeonOnSecurity website interface text, menus, fo
 
 # Localize the site interface
 
-For repeatable locale-format and Unicode fixtures, use `localization-testing` through the [external skill catalog](../../../docs/external-agent-skills.md#build-and-content-verification). Exercise the site's actual locale origins and expected fallbacks.
+Read [rule 25](../../../.clinerules/25-web-accessibility.md) for control names, status messages and interaction checks. For article bundles, use [article translation](../sos-translate-articles/SKILL.md).
 
-Read [rule 25](../../../.clinerules/25-web-accessibility.md) for control names, status messages, and interaction checks. Use [article translation](../sos-translate-articles/SKILL.md) for article bundles.
-
-1. Trace the visible label, computed accessible name, or runtime message to the active template or script. Check [root `i18n/` tables](../../../i18n/), the applicable [locale config](../../../config/language/), and relevant site or menu parameters. Derive which locales consume the string from the effective configs and the requested scope.
-2. Reuse an existing key where the meaning and interpolation match. Preserve the caller's placeholders, counts, and plural forms when editing entries. Keep intentional brand names and technical identifiers intact. Inspect missing or fallback strings in a diagnostic render with `--printI18nWarnings` when useful. Verify deliberate fallbacks in the rendered page.
-3. For menus and language switching, follow the active [header](../../../themes/soshellofriend/layouts/partials/header.html) and its selector. Test a route with a matching translation and, when affected, one without an equivalent. Verify the destination host, route, and visitor-facing fallback against the intended behavior.
-4. Use [Hugo validation](../sos-hugo-validation/SKILL.md) to render English and affected locales. Inspect visible text, accessible names, and any changed loading, empty, error, or success state. Include a right-to-left locale when changing shared layout or navigation. Check rendered language and direction, reading and keyboard order, and narrow-screen wrapping. Record the route, locale, expected text, and any unresolved fallback.
+1. Trace the visible label, computed accessible name or runtime message to the active template or script. Check [root `i18n/` tables](../../../i18n/), [locale config](../../../config/language/) and relevant site or menu parameters. Identify affected locales from effective configs and requested scope.
+2. Reuse keys with matching meaning and interpolation. Preserve caller placeholders, counts, plural forms, intentional brand names and technical identifiers.
+3. Render English and affected locales with [Hugo validation](../sos-hugo-validation/SKILL.md). Include a right-to-left locale for shared layout or navigation changes. Use `--printI18nWarnings` for diagnostic renders of missing or fallback strings when useful.
+   - Test actual locale origins and verify deliberate fallbacks on rendered pages. For repeatable locale-format and Unicode fixtures, use `localization-testing` through the [external skill catalog](../../../docs/external-agent-skills.md#build-and-content-verification).
+   - Inspect visible text, accessible names and changed loading, empty, error or success states. Check rendered language and direction, reading and keyboard order and narrow-screen wrapping.
+   - For menus and language switching, trace the active [header](../../../themes/soshellofriend/layouts/partials/header.html) and selector. Test a translated route and, when affected, one without an equivalent. Verify the intended destination host, route and visitor-facing fallback.
+4. Record route, locale, expected text and any unresolved fallback.

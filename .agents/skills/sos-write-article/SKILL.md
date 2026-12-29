@@ -5,158 +5,140 @@ description: "Write or revise sourced SimeonOnSecurity Hugo articles and guides,
 
 ## Read first
 
-Locate the repository root through `AGENTS.md`. Read `.clinerules/08-clinerules-maintenance.md`, then rules 03, 04, 05, 06, 09, and 11. Read rule 10 for media generation and rule 18 when translations are in scope. Read `sos-hugo-validation` when rendered output needs inspection, `sos-content-media` when media work is in scope, and `sos-build-browser-tool` when the article ships a browser utility. These files remain authoritative. This skill supplies the workflow, not a second style guide. All paths below are repository-relative.
+Use the Hugo site at `~/Documents/GitHub/simeononsecurity.ch` for repository instructions, rules and skills. Locate the root through `AGENTS.md`. Confirm the `content/` tree before trusting a bare `@folder`. The profile repo `~/Documents/GitHub/simeononsecurity` has only a README and lacks `AGENTS.md`, `.clinerules/` and skills.
 
-The site is the Hugo repo at `~/Documents/GitHub/simeononsecurity.ch`. The GitHub profile
-repo `~/Documents/GitHub/simeononsecurity` is profile README only: no `AGENTS.md`,
-`.clinerules/`, or skills. When asked to read "the agents.md / .clinerules / skills for this
-repo", use `simeononsecurity.ch`. A bare `@folder` attachment can point at the empty profile
-repo, so confirm the folder carries the `content/` tree before treating it as the site.
-`AGENTS.md`, `CLAUDE.md`, `CODEX.md`, and `GEMINI.md` are bootstrap pointers to
-`.clinerules/` and `.agents/skills/`; keep them pointers, not copies.
+All paths below start at `simeononsecurity.ch`. Keep `AGENTS.md`, `CLAUDE.md`, `CODEX.md` and `GEMINI.md` as pointers to `.clinerules/` and `.agents/skills/` without copying rules.
 
-When writing `tags` or `genre`, follow [rule 04](../../../.clinerules/04-article-front-matter-and-media.md#front-matter) for deploy-safe taxonomy values. Spell the language `C Sharp` in those fields.
+Read `.clinerules/08-clinerules-maintenance.md`, then rules 03, 04, 05, 06, 09 and 11. The rules and applicable skills govern this workflow.
+
+- For media, read `sos-content-media`. For generation, also read rule 10.
+- For translation, read [rule 18](../../../.clinerules/18-article-translations.md).
+- For render inspection, read `sos-hugo-validation`.
+- For bundled browser utilities, read `sos-build-browser-tool`.
 
 ## Topic ideation and research-led selection
 
-1. Use [editorial portfolio](../sos-editorial-portfolio/SKILL.md#shortlist-new-articles)
-   and [rule 30](../../../.clinerules/30-editorial-inventory-and-navigation.md#article-opportunity-research)
-   to check audience fit and search intent before choosing a topic. For AI topics,
-   include the local AI, effective AI, secure AI agents, and AI collaboration course hubs.
-2. For a shortlist, give each candidate a title, slug, short description, and nearby
-   site page. Recommend the first article to draft. For a requested series or master
-   topic, give the lead article its own reader outcome and map each supporting article
-   to a distinct task. Use rules 19 and 20 for a requested course treatment.
-3. Use a year in a proposed title only when the topic depends on the date and the
-   planned article supports the date. Verify the current date before claiming recency.
-   Apply rules 03, 04, and 05 to proposed titles and descriptions.
-4. When a candidate moves into drafting, carry its primary query, reader outcome,
-   evidence sources, boundary with the closest site page, and planned original example
-   into the brief and claim evidence matrix. Record what you ran and what you observed.
-   Apply [rule 34](../../../.clinerules/34-article-review-workflows.md) when running the
-   article review workflow.
+Check audience fit and search intent with [editorial portfolio](../sos-editorial-portfolio/SKILL.md#shortlist-new-articles) and [rule 30](../../../.clinerules/30-editorial-inventory-and-navigation.md#article-opportunity-research) before choosing a topic. For AI, include the local AI, effective AI, secure AI agents and AI collaboration course hubs.
 
-For an open-ended brief, use [superpowers-brainstorming](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/brainstorming/SKILL.md) when
-comparing approaches. Use [ask-questions-if-underspecified](https://github.com/trailofbits/skills/blob/d5fe2e6a7896236c3102fd5477e833623ad70298/plugins/ask-questions-if-underspecified/skills/ask-questions-if-underspecified/SKILL.md) when a
-material scope or authorization decision needs the user's answer. Resolve
-routine editorial choices from the brief and repository rules.
+- Shortlists need a title, slug, short description and nearby site page per candidate. Recommend the first article to draft.
+- For a requested series or master topic, give the lead its own reader outcome and each supporting article a distinct task. Use rules 19 and 20 for requested course treatments.
+- Apply rules 03, 04 and 05 to proposed titles and descriptions. Use a title year only for a date-dependent topic with planned content supporting the date. Verify the current date before claiming recency.
 
-For research-led drafts, use [content-research-writer](https://github.com/ComposioHQ/awesome-claude-skills/blob/be2a406907dbc61b73e6827ded415c96139d13a2/content-research-writer/SKILL.md) for source notes,
-outline, and draft review. Use [seo-content-writer](https://github.com/skillsdirectory/awesome-ai-skills/blob/1e1a95f37d282ad28f86da1030be0d0d35d79d94/skills/seo-content-writer/SKILL.md) for reader search
-intent and article structure, or [copywriting-expert](https://github.com/skillsdirectory/awesome-ai-skills/blob/1e1a95f37d282ad28f86da1030be0d0d35d79d94/skills/copywriting-expert/SKILL.md) for an in-scope
-summary or call to action. Follow rules 03 and 05 for site voice. Use the
-[external skill fetch procedure](../../../docs/external-agent-skills.md#load-or-fetch-a-skill) to load the relevant companion.
+Resolve routine choices from the brief and repository rules. Load applicable companions through the [external skill fetch procedure](../../../docs/external-agent-skills.md#load-or-fetch-a-skill).
+
+- For open-ended briefs, compare approaches with [superpowers-brainstorming](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/brainstorming/SKILL.md). Use [ask-questions-if-underspecified](https://github.com/trailofbits/skills/blob/d5fe2e6a7896236c3102fd5477e833623ad70298/plugins/ask-questions-if-underspecified/skills/ask-questions-if-underspecified/SKILL.md) when a material scope or authorization decision requires the user's answer.
+- For research-led drafts, use [content-research-writer](https://github.com/ComposioHQ/awesome-claude-skills/blob/be2a406907dbc61b73e6827ded415c96139d13a2/content-research-writer/SKILL.md) for source notes, outline and draft review. Use [seo-content-writer](https://github.com/skillsdirectory/awesome-ai-skills/blob/1e1a95f37d282ad28f86da1030be0d0d35d79d94/skills/seo-content-writer/SKILL.md) for search intent and structure or [copywriting-expert](https://github.com/skillsdirectory/awesome-ai-skills/blob/1e1a95f37d282ad28f86da1030be0d0d35d79d94/skills/copywriting-expert/SKILL.md) for an in-scope summary or call to action. Follow rules 03 and 05 for site voice.
 
 ## Execution modes and preflight
 
-Classify the request before editing:
+Classify before editing. Choose new article, additive revision, read-only article audit, Ahrefs-led campaign, translation bundle, video-supported article, article with an interactive artifact or benchmark/comparison article.
 
-1. New article
-2. Additive revision
-3. Read-only article audit
-4. Ahrefs-led campaign
-5. Translation bundle
-6. Article supported by video
-7. Article with an interactive artifact
-8. Benchmark or comparison article
-
-Before delegation or editing, record the current commit, working-tree status, target paths, requested source-language count, configured languages, media scope, reviewer set, and commit or push authorization. Preserve unrelated changes. Assign disjoint paths to parallel agents. Keep research records, worklists, manifests, and reviewer reports outside committed article content.
+Before delegation or edits, record commit, working-tree status, target paths, requested source-language count, configured languages, media scope, reviewers and commit or push authorization. Preserve unrelated changes. Give parallel agents disjoint paths. Keep research records, worklists, manifests and reviewer reports outside committed article content.
 
 ## Workflow
 
-Write and review the complete English article first. Verify its narrative,
-claims, links, examples, and media references, then record the approved
-`index.en.md` SHA-256. Start translations only after this revision is frozen.
-If the English source changes, review and freeze the new revision before
-syncing every affected locale. Follow [rule 18](../../../.clinerules/18-article-translations.md).
+Write and review the complete English article first. Freeze the approved revision before translation.
 
-Use [article links](../sos-article-links/SKILL.md) for citation placement, destination checks, internal permalinks and fragment verification. Use [content media](../sos-content-media/SKILL.md) when adding, replacing, or auditing article images and [link previews](../sos-link-previews/SKILL.md) when checking the shared URL's preview.
+### Scope and preservation
 
-1. Inspect nearby articles and search existing coverage before selecting a slug. Choose one main reader question, intended audience, goal, useful outcome, and primary search phrase. Keep the new page distinct from existing coverage. For comparisons, state the exact products, interfaces, workload, and evaluation date. Apply rule 03's CLI/GUI grouping boundaries.
-2. Build a claim evidence matrix outside committed content. Record each material claim, source URL, source title or H1, source date or version, verification method, and status. Classify claims as measured result, external measurement, observed behavior, expected behavior, estimate, calculation, or recommendation. Recheck time-sensitive claims near completion.
-3. Verify claims against current primary sources. Visit each new external link and read its actual topic, not only its HTTP status. Use available browsing tools when historical tool names in rule 06 are unavailable. Verify internal links against content files and explicit slugs. Treat redirects to error pages, soft 404s, login walls, and automated 403 responses as verification failures until an approved alternate method confirms the target.
-4. Distinguish external measurements, personal testing, expected behavior, and recommendations. A supplied transcript is source material, not proof of its claims. Preserve failed attempts and qualify cached timings or partial tests. Do not imply hands-on testing unless it occurred.
-5. For commands and configuration, verify the product version, operating system, permissions, inputs, expected output, failure behavior, and destructive side effects. Mark commands as tested or untested. Do not expose secrets, personal data, host identifiers, or private infrastructure details.
-6. For benchmarks, record the model, weights, quantization, runtime, context length, prompt and decode conditions, warm or cold state, system RAM, actual prompt tokens, host configuration, and measurement date. Keep workload-specific results separate from universal rankings.
-7. Write the page bundle and front matter using rule 04. Apply rule 03's reader-first article standard, cognitive-level guidance, emphasis layer, paragraph limits, table guidance, and visual-break checks. Use a specific front matter `title` for the H1 and page title, and a unique `description` that matches the finished article. Answer the main question near the start, organize H2 and H3 headings around the reader's task, use search terms naturally, and finish with a conclusion and useful next step. Add enough sourced evidence, steps, analysis, and examples to help the reader act without padding or a fixed total word count. Apply rule 05's prose review. For new articles, include `lastmod`. Preserve the original publication date when revising. Do not add author fields. Keep editorial workflow details out of reader-facing prose. Discuss AI normally when AI is the subject.
-8. For revisions, create a preservation manifest covering headings, substantive sections, code fences, examples, images, figure references, tables, and links. Compare the complete revised page with the original. Any deletion requires an accuracy correction or explicit user instruction. Review the entire page after corrections so older examples and tables do not contradict the new text.
-9. For requested YouTube embeds, use the named `id=` form and the per-instance privacy opt-in in rule 09. Keep a watch link, omit an unverified upload date, and confirm a rendered player exists. When supplied video supports an article, use the video as supporting material. Do not add a “reference video” section or frame the article as being about the video. Do not change the global privacy setting.
-10. For interactive artifacts, keep the HTML and supporting files inside the relevant article bundle. Use the repository shortcode or embed pattern. Verify distinctive rendered markers, scripts, links, and user-facing fallback behavior.
-11. Run the `sos-content-media` audit after finishing each article in a campaign, and whenever creating, replacing, or auditing images for a single article. Follow rules 10 and 11. Generate only missing or approved replacement media for the selected page. Inspect every generated image. Generated illustrations must not supply invented evidence. Run only one media generator process at a time across concurrent article work.
-12. For a new article, run rule 10's full dry-run scan to identify pending media, then use a scoped dry run and scoped generation for the selected page. A site-wide write pass requires an explicit site-wide media request. If a site-wide run is authorized, record the worklist, success count, failure count, generated dimensions, visual inspection, and legacy warnings separately.
-13. Review the complete article against rule 03's reader-first checklist. Confirm the title, H1, and description match the delivered answer, material claims have reliable support, evidence and opinion remain distinct, site links use descriptive text, and the article adds value beyond existing coverage. Recheck dates, figures, readability, stale details, and broken links before publishing. Validate YAML, front matter fields, local links, shortcode arguments, table width, prose restrictions, raw image usage, and image references for the selected files. Run targeted Hugo validation when useful. Inspect generated HTML, canonical metadata, Open Graph metadata, TOC anchors, image paths, figure output, video output, and interactive embeds. Verify the article's JSON-LD and HTML Microdata agree under [rule 22](../../../.clinerules/22-seo-metadata-and-structured-markup.md). A successful command exit status alone does not establish correct output.
-14. Derive translation languages from `config/_default/config.toml`, not from existing filenames. Compare every translation against English for headings, tables, code, links, shortcode parameters, image paths, metadata, translated prose, and script usage. Translate connective prose around preserved product and organization names, including conjunctions before the final link in a list. Translate reader-facing comments and natural-language sample values in executable examples, including Azure CLI comments and human-readable description strings. Before moving a temporary translation into `content/articles/`, run `python3 tools/check_translation_english_leakage.py --fail-on-english-fallback <candidate-bundle>` against a temporary bundle containing its English source and locale candidates. Keep the locale file outside the article bundle if the command exits nonzero. Review every finding, translate confirmed reader-facing English, and document any retained fixed names, identifiers, or output. Rerun the checker with the same blocking flag on the in-tree article before peer review or commit, then review remaining findings manually. A locale filename or mostly translated body does not clear English in a heading, tag, label, caption, or example. Report coverage as a count. Translation QA does not establish a new English fact-check.
+Search coverage and inspect nearby articles before choosing a slug. Define one main reader question, audience, goal, useful outcome and primary search phrase. Distinguish the page from existing coverage and follow rule 03's CLI/GUI grouping boundaries. For comparisons, specify exact products, interfaces, workload and evaluation date.
+
+For revisions, inventory headings, substantive sections, code fences, examples, images, figure references, tables and links in a preservation manifest. Delete only for accuracy corrections or explicit user instructions. After corrections, compare the entire revision with the original and check older examples and tables for contradictions.
+
+### Claims and links
+
+Build a claim evidence matrix outside committed content. When drafting a candidate, carry the primary query, reader outcome, sources, boundary with the closest site page and planned original example into both brief and matrix. Record what you ran and observed.
+
+- For each material claim, record source URL, title or H1, date or version, verification method and status. Classify as measured result, external measurement, observed behavior, expected behavior, estimate, calculation or recommendation.
+- Verify claims against current primary sources. Treat supplied transcripts as source material and check their claims independently. Distinguish personal tests from external measurements, expectations and recommendations. Never imply tests you did not run. Preserve failed attempts and qualify cached timings or partial tests.
+- For commands and configuration, verify product version, operating system, permissions, inputs, expected output, failure behavior and destructive side effects. Mark commands tested or untested. Exclude secrets, personal data, host identifiers and private infrastructure details.
+- Use [article links](../sos-article-links/SKILL.md) for citation placement, destinations, internal permalinks and fragments. Verify internal links against files and explicit slugs. Visit each new external link and verify the actual topic beyond HTTP status. Use available browsing tools if rule 06 names unavailable historical tools.
+- Treat error-page redirects, soft 404s, login walls and automated 403 responses as failures until an approved alternate method verifies the target.
+
+### Page bundle and prose
+
+Follow [rule 04](../../../.clinerules/04-article-front-matter-and-media.md#front-matter) for the bundle, front matter and deploy-safe taxonomy. Use a specific `title` for H1 and page title and a unique `description` matching the finished article. Include `lastmod` for new articles. Preserve original publication dates on revision. Never add author fields. Spell the language `C Sharp` in `tags` and `genre`.
+
+Apply rule 03's reader-first standard, cognitive levels, emphasis, paragraph limits, table guidance and visual-break checks.
+
+- Open with one connected scenario. State the actual reader question, answer immediately and name the artifact or decision the reader gains.
+- For practical guides, use a documented or explicitly fictional example at the reader's scale. Follow realistic inputs through setup or choice, verification and recovery. Show the completed output. Cover common dependencies, ownership boundaries, variants and failures.
+- Organize H2 and H3 headings around the task. Use search terms naturally. Supply enough sourced evidence, steps, analysis and examples to act without padding or a fixed word count. End with a conclusion and useful next step.
+- Apply rule 05's prose review. Omit editorial workflow details. Discuss AI normally when AI is the subject.
+
+### Embeds and media
+
+- Use supplied video only as support. Never frame the article around the video or add a “reference video” section. For requested YouTube embeds, use named `id=` and rule 09's per-instance privacy opt-in. Keep a watch link, omit unverified upload dates and confirm a rendered player. Never change global privacy settings.
+- Keep interactive HTML and supporting files in the article bundle. Use the repository shortcode or embed pattern. Verify distinctive rendered markers, scripts, links and user-facing fallback.
+- Follow rules 10 and 11. Run the [content media](../sos-content-media/SKILL.md) audit whenever creating, replacing or auditing article images and after each campaign article. Use [link previews](../sos-link-previews/SKILL.md) for shared URL previews.
+- For new articles, run rule 10's full dry-run scan for pending media, then a scoped dry run and scoped generation for the selected page.
+- Across all article work, generate only missing media or approved replacements for the selected page. Run only one generator process at a time, even across concurrent articles. Inspect every generated image. Never invent evidence in illustrations.
+- Site-wide writes require an explicit site-wide media request. For authorized site-wide runs, record worklist, success and failure counts, generated dimensions, visual inspection and legacy warnings separately.
+
+### Source and render checks
+
+- Validate selected files for YAML, front matter fields, local links, shortcode arguments, table width, prose restrictions, raw image usage and image references.
+- Run targeted Hugo validation when useful. Even after a successful exit, inspect HTML, canonical and Open Graph metadata, TOC anchors, image paths, figures, videos and interactive embeds.
+- Use [SEO metadata](../sos-seo-metadata/SKILL.md) for structured data. Verify JSON-LD and HTML Microdata agree under [rule 22](../../../.clinerules/22-seo-metadata-and-structured-markup.md). Use [accessibility](../sos-accessibility/SKILL.md) for content barriers and [web quality](../sos-web-quality/SKILL.md) for shared template or Lighthouse findings.
+
+### Freeze English and verify translations
+
+Complete Editorial review below. Verify English narrative, claims, links, examples and media references. Record the approved `index.en.md` SHA-256. If English changes, review and freeze the new revision before syncing every affected locale.
+
+1. Under rule 18, derive languages from `config/_default/config.toml`, never existing filenames. Compare every translation with English for headings, tables, code, links, shortcode parameters, image paths, metadata, translated prose and script usage.
+2. Translate connective prose around preserved product and organization names, including conjunctions before a list's final link. In executable examples, translate reader-facing comments and natural-language sample values, including Azure CLI comments and human-readable description strings.
+3. Before moving a temporary translation into `content/articles/`, run `python3 tools/check_translation_english_leakage.py --fail-on-english-fallback <candidate-bundle>` on a temporary bundle with English source and locale candidates. On nonzero exit, keep the locale file outside the article bundle.
+4. Review every finding. Translate confirmed reader-facing English. Document retained fixed names, identifiers or output. Before peer review or commit, rerun with the same blocking flag on the in-tree article. Manually review remaining findings.
+5. Check headings, tags, labels, captions and examples for English even with a locale filename or mostly translated body. Report coverage as a count. Never count translation QA as a new English fact-check.
 
 ## Refresh a published article
 
-Use [editorial portfolio](../sos-editorial-portfolio/SKILL.md) when deciding
-which articles to refresh across a topic or locale.
-Use [article updater](../sos-article-updater/SKILL.md) for a focused freshness
-audit or update to a selected published article.
+Use [editorial portfolio](../sos-editorial-portfolio/SKILL.md) to select refreshes across a topic or locale and [article updater](../sos-article-updater/SKILL.md) for a selected article's freshness audit or update.
 
-1. Record the current article URL, English source revision, and details in scope. Prioritize instructions, screenshots, links, claims, prices, and versions whose accuracy matters to the reader's task.
-2. Verify changed details against current primary sources and the named product or version. Keep historical figures and examples with their original context when still useful. Recheck instructions against the target version and label any steps you did not run.
-3. Keep the original publication date and public URL by default. Update `lastmod` under [rule 04](../../../.clinerules/04-article-front-matter-and-media.md) and check the rendered date under [rule 14](../../../.clinerules/14-xml-feed-and-sitemap-validation.md) when date output matters. If an approved move or consolidation gives the reader a replacement guide, record the old and new URLs and use [release validation](../sos-release-validation/SKILL.md) to verify the affected routes.
-4. Identify translated passages and links affected by the English changes. Use [article translation](../sos-translate-articles/SKILL.md) for locales in scope. Report any affected locales still carrying superseded guidance.
+1. Record public URL, English source revision and scope. Prioritize instructions, screenshots, links, claims, prices and versions affecting the reader's task.
+2. Verify changes against current primary sources and the named product or version. Keep useful historical figures and examples in context. Recheck instructions against the target version. Label untested steps.
+3. Preserve publication date and public URL by default. Update `lastmod` under [rule 04](../../../.clinerules/04-article-front-matter-and-media.md). When date output matters, verify the rendered date under [rule 14](../../../.clinerules/14-xml-feed-and-sitemap-validation.md). For approved moves or consolidations providing a replacement guide, record old and new URLs and verify routes with [release validation](../sos-release-validation/SKILL.md).
+4. Identify translated passages and links affected by English changes. Use [article translation](../sos-translate-articles/SKILL.md) for in-scope locales. Report locales still carrying superseded guidance.
 
 ## Benchmark reproducibility
 
-- Record the baseline, candidate, workload, input or dataset revision, versions,
-  configuration, and measured units. For repeated runs, record sample size and
-  aggregation, and retain representative raw results outside the article.
-- Verify units and calculations from source measurements. Match conditions in a
-  head-to-head claim or identify the difference in the text. Keep local runs,
-  external results, and estimates distinct. Use [charts](../sos-charts/SKILL.md)
-  or [graphs](../sos-graphs/SKILL.md) for a requested visualization.
+- Record baseline, candidate, workload, input or dataset revision, versions, configuration, measured units and measurement date.
+- Include model, weights, quantization, runtime, context length, prompt and decode conditions, warm or cold state, system RAM, actual prompt tokens and host configuration.
+- For repeated runs, record sample size and aggregation. Retain representative raw results outside the article.
+- Verify units and calculations from source measurements. Match head-to-head conditions or state differences in the text. Separate local runs, external results and estimates. Never turn workload-specific results into universal rankings.
+- For requested visualizations, use [charts](../sos-charts/SKILL.md) or [graphs](../sos-graphs/SKILL.md).
 
 ## Editorial review
 
-- Plan the opening as one connected scenario. Write the actual reader question,
-  answer immediately, and name the artifact or decision the reader will gain.
-  For a practical guide, follow a worked example from realistic inputs through
-  setup or choice, verification, and recovery. Include the completed output.
-- Identify common dependencies, ownership boundaries, variants, and failures
-  before calling a practical topic complete. Use a documented example or an
-  explicitly fictional scenario of comparable scale to the reader's setting.
-- Map diagrams to the specific steps or decisions they clarify. Compare the
-  rendered body at desktop and phone widths before assigning the readability
-  and practitioner passes. Send the exact page and viewport evidence under
-  [website review](../sos-website-review/SKILL.md).
-- Check the reader task, material claims, source dates, and unresolved assumptions
-  against the final revision. Verify changed instructions and state which steps
-  were exercised. Follow the article and link rules for factual or structural edits.
-- Check that titles, summaries, figures, captions, and examples support the same
-  claims. Use [rights and attribution](../sos-content-rights-and-attribution/SKILL.md)
-  for reused material. Record outstanding factual, privacy, rights, or locale
-  concerns against the relevant passage.
+Apply rule 03's reader-first checklist to the complete article.
+
+- Compare the final revision with the reader's task. Match title, H1 and description to the delivered answer. Align summaries, figures, captions and examples with the same claims. Confirm descriptive site links and value beyond existing coverage.
+- Check reliable support for material claims, source dates and unresolved assumptions. Separate evidence from opinion. Follow article and link rules for factual or structural edits. Verify changed instructions and state which steps you tested.
+- Map diagrams to specific steps or decisions. For reused material, apply [rights and attribution](../sos-content-rights-and-attribution/SKILL.md). Before assigning readability and practitioner passes, compare desktop and phone renders of the body. Send exact page and viewport evidence under [website review](../sos-website-review/SKILL.md).
+- Recheck time-sensitive claims near completion. Before publication, recheck dates, figures, readability, stale details and broken links. Record unresolved factual, privacy, rights or locale concerns against the relevant passage.
 
 ## Ahrefs-led article campaigns
 
-Use this section only when the user requests an article batch or Ahrefs-led selection. Do not impose a batch size, Ahrefs dependency, six-agent review, or translation campaign on an ordinary article request.
+Apply only to requested article batches or Ahrefs-led selection. Never impose a batch size, Ahrefs dependency, six-agent review or translation campaign on an ordinary article.
 
-1. Read the full `.clinerules/` folder and inspect the existing article catalog before selecting work. Confirm actual Ahrefs access. Record the report, date, location, filters, ranking URL, and source project for each candidate. Treat Ahrefs traffic as an estimate. Compare candidates with existing bundles and aliases, search intent, overlap, source availability, and the reader's task. Keep this selection record outside committed articles. Never claim Ahrefs evidence from a tool listing or inaccessible report.
-2. Track the user's requested count as distinct source-language article bundles. Translations do not increase the count. Include both new and materially improved articles only after their content, media, translation, review, and validation pass. Use bounded batches with a parent-side filesystem audit after each batch. Do not treat a delegated completion message as repository evidence.
-3. Use `deep-research` for each selected article. Use `pages:write-page` only for an actual Pages deliverable. Use `codex-security:vulnerability-writeup` only for a vulnerability writeup, subject to the repository's dedicated writeup skill. Read each applicable skill before use. Missing tools do not count as completed research.
-4. For additive improvements, preserve all existing sections, images, code blocks, examples, and useful technical information. Correct errors in place and add missing detail. Compare the full revised article with the original before counting it. Do not disclose Ahrefs, AI-assisted writing, or production automation in published prose. This does not ban AI as an article subject or accurate source attribution.
-5. When translations are requested or required for a selected bundle, apply rule 18 to every configured language. Preserve code, links, shortcodes, media references, and meaning. Audit all configured languages before marking the bundle complete.
-6. Use the reviewer matrix below when the user requests independent agent reviews. Re-review changed text until every requested reviewer approves the final version. Run the final reviewer pass after translation, media, and rendering changes. Respect available agent slots and keep media generation serial.
+1. Before selection, read all of `.clinerules/`, inspect the article catalog and confirm Ahrefs access. Never claim evidence from a tool listing or inaccessible report. Keep selection records outside committed articles.
+   - Record report, date, location, filters, ranking URL and source project per candidate. Treat Ahrefs traffic as an estimate.
+   - Compare candidates with existing bundles and aliases, intent, overlap, source availability and reader task.
+2. Read each applicable skill before use. Use `deep-research` for every selected article. Reserve `pages:write-page` for Pages deliverables and `codex-security:vulnerability-writeup` for vulnerability writeups subject to the dedicated repository writeup skill. Missing tools never count as completed research.
+3. For additive improvements, preserve all sections, images, code blocks, examples and useful technical information. Correct errors in place, add missing detail and compare the entire revision with the original before counting.
+4. Never disclose Ahrefs, AI-assisted writing or production automation in published prose. AI topics and accurate attribution remain valid.
+5. For requested or required translations, apply rule 18 to every configured language. Preserve code, links, shortcodes, media references and meaning. Audit all configured languages before marking the bundle complete.
+6. For requested independent reviews, use the matrix below. Respect agent slots and keep media generation serial. Run the final pass after translation, media and rendering changes. Re-review changed text until every requested reviewer approves the final version.
+7. Work in bounded batches. As coordinator, audit files on disk after each batch. Never accept delegated completion messages as repository evidence. Count distinct new or materially improved source-language bundles only after content, media, translation, review and validation pass. Exclude translations from the count.
 
 ## Reviewer subagent dispatch
 
-Use [website review](../sos-website-review/SKILL.md) and [rule 32](../../../.clinerules/32-website-review.md)
-when assigning independent reviews. For a campaign, substantial article,
-explicit review request, or goal loop, dispatch the roles required by the
-assignment and the matrix through the host's approved review workflow.
+For independent reviews, use [website review](../sos-website-review/SKILL.md) and [rule 32](../../../.clinerules/32-website-review.md). Apply [rule 34](../../../.clinerules/34-article-review-workflows.md) when running the article review workflow.
 
-Assign one focused job per independent reviewer role. Give each reviewer the
-same article snapshot, permitted evidence, applicable rules, precise role,
-acceptance criteria, and read-only scope. Queue independent roles together
-where capacity permits.
+For campaigns, substantial articles, explicit review requests or goal loops, dispatch the roles required by the assignment and matrix through the host's approved review workflow.
 
-The coordinator integrates approved changes, records separate verdicts, checks
-conflicts, verifies the resulting files, and reassigns affected roles for the
-final version. Track unavailable reviews under rule 32. Editing requires an
-explicit editing assignment.
+- Assign one focused job per role. Supply the same article snapshot, permitted evidence, applicable rules, precise role, acceptance criteria and read-only scope. Editing requires an explicit editing assignment. Queue independent roles together as capacity permits.
+- As coordinator, record separate verdicts, check conflicts, integrate approved changes and verify resulting files. Reassign affected roles for the final revision. Track unavailable reviews under rule 32.
 
 ## Reviewer matrix
 
@@ -209,10 +191,6 @@ the status of any re-review and the exact scope it covered.
 
 ## Acceptance and finish
 
-Before completion, classify every requested article and deliverable as verified, partial, blocked, or unverified. Do not hide failed research, media failures, translation gaps, reviewer holds, or render limitations behind a general success statement.
-
-Check whether the task exposed a reusable failure mode, convention, user correction, tool behavior, or repeated workflow. Update the relevant `.clinerules/` file before committing when a new rule is warranted. Validate the skill and references after any skill change.
-
-Report the article paths, source evidence, media status, translation coverage, reviewer verdicts, render checks, unresolved limitations, and validation performed. For batches, reconcile the requested count against finished source-language bundles. Commit only when requested, with each article and its assets together. Do not push or publish merely because the article is ready.
-
-Use [SEO metadata](../sos-seo-metadata/SKILL.md) for structured data and [accessibility](../sos-accessibility/SKILL.md) for content barriers. Route shared template or Lighthouse findings through [web quality](../sos-web-quality/SKILL.md).
+1. Classify each requested article and deliverable as verified, partial, blocked or unverified. Report article paths, source evidence, media status, translation coverage, reviewer verdicts, render checks, validation and unresolved limitations. Name failed research, media failures, translation gaps, reviewer holds and render limits explicitly. For batches, reconcile requested count with finished source-language bundles.
+2. Check for reusable failures, conventions, user corrections, tool behavior or repeated workflows. When a new rule is warranted, update the relevant `.clinerules/` file before committing. Validate the skill and references after any skill change.
+3. Commit only when requested. Keep each article and its assets together. Article readiness alone never authorizes a push or publication.

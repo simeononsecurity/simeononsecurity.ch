@@ -7,6 +7,6 @@ description: "Review the cognitive level and learning progression of SimeonOnSec
 
 Read the Bloom's taxonomy guidance in [rule 03](../../../.clinerules/03-content-writing-style.md) and the evidence format in [rule 32](../../../.clinerules/32-website-review.md).
 
-1. Identify what the article or lesson intends the reader to learn or do. Map major sections to the cognitive work the reader actually performs.
-2. Check progression and evidence of the intended learning level. Look for an example, practice task, decision, or evaluation where the stated outcome requires one. Match recommendations to the artifact's purpose.
-3. Report mismatches by section and outcome, with a specific activity or example to close each gap. Use [course review](../sos-course-review/SKILL.md) for end-to-end instructor review.
+1. Identify intended article or lesson outcomes. Map each major section to the cognitive work readers perform.
+2. Check progression and evidence of the intended level. Look for examples, practice tasks, decisions, or evaluations where outcomes require them.
+3. Report mismatches by section and outcome. Propose a specific activity or example suited to the purpose for each gap. Use [course review](../sos-course-review/SKILL.md) for end-to-end instructor review.

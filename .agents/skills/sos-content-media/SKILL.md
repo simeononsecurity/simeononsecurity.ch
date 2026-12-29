@@ -5,64 +5,55 @@ description: "Generate, replace, convert, or audit cover and inline images for S
 
 ## Read first
 
-From the repository root, read `.clinerules/08-clinerules-maintenance.md`, then rules 04, 10, and 11. Read rule 13 only for conversion, stale references, or deployed image failures. Follow these canonical rules rather than copying their policies into the skill.
+From the repository root, read `.clinerules/08-clinerules-maintenance.md`, then rules 04, 10, and 11. Read rule 13 only for conversion, stale references, or deployed image failures. Keep policy in those canonical rules. Choose by asset.
 
-Choose the companion for the asset in scope.
-
-- Use [cover images](../sos-cover-images/SKILL.md) for a lead image, [inline concepts](../sos-inline-concepts/SKILL.md) for an illustration, or [inline evidence](../sos-inline-evidence/SKILL.md) for a sourced screenshot, photo, or diagram.
-- Use [charts](../sos-charts/SKILL.md) for comparisons, distributions, and composition, or [graphs](../sos-graphs/SKILL.md) for trends, relationships, and topology.
-- Use [repo media generation](../sos-repo-media-generation/SKILL.md) for bundled generation, conversion, or output checks. Use [ad creative](../sos-ad-creative/SKILL.md) for sponsored artwork.
+- [Cover images](../sos-cover-images/SKILL.md) for lead images, [inline concepts](../sos-inline-concepts/SKILL.md) for illustrations, [inline evidence](../sos-inline-evidence/SKILL.md) for sourced screenshots, photos, or diagrams.
+- [Charts](../sos-charts/SKILL.md) for comparisons, distributions, and composition, [graphs](../sos-graphs/SKILL.md) for trends, relationships, and topology.
+- [Repo media generation](../sos-repo-media-generation/SKILL.md) for bundled generation, conversion, or output checks, [ad creative](../sos-ad-creative/SKILL.md) for sponsored artwork.
 
 ## Scope and audit
 
-Start with the requested pages, not a site-wide regeneration. Inspect `cover`, `coverAlt`, and every body image reference. Run:
+Start with requested pages. Avoid site-wide regeneration. Inspect `cover`, `coverAlt`, and every body image reference. Run the read-only checker.
 
 ```bash
 .venv/bin/python tools/check_content_media.py --require-cover content/articles/ARTICLE/index.en.md
 ```
 
-The checker is read-only. It verifies exact local targets and raster decoding, reports remote media for manual verification, and suggests same-stem alternatives without treating the broken reference as valid. It does not check visual quality, all Markdown syntax, or full Hugo resource resolution. SVG and remote assets require separate inspection. `--generated` additionally requires native 2048×1152 WebP for every selected local raster, so use it only on a wholly generated batch.
+The checker verifies exact local targets and raster decoding. Suggestions with the same stem never validate broken references. Inspect SVGs and reported remote assets separately. Check visual quality, Markdown syntax beyond checker coverage, and full Hugo resource resolution independently. Reserve `--generated` for wholly generated batches. Every selected local raster must then be native 2048×1152 WebP.
 
 ## Generate or repair
 
-Inspect `tools/generate_cover_images.py` and use the existing environment and repository pipeline. Never print credentials. Preview the selected article first:
+Inspect `tools/generate_cover_images.py`. Use the existing environment and repository pipeline. Never print credentials. Preview the selected article first.
 
 ```bash
 .venv/bin/python tools/generate_cover_images.py --content-dir articles --slug ARTICLE --force --include-inline-images --dry-run
 ```
 
-Run the same scoped command without `--dry-run` when generation is needed. `--force` includes missing covers; it does not replace existing images. Correct an obsolete extension when the intended original exists. For a rejected newly generated image, use the exact-asset replacement procedure in rule 10. Do not replace real source photos with generated approximations.
-
-For conversion, inspect the three existing scripts and follow rule 13 in order. Keep reference rewrites scoped to the correct bundle, protect remote URLs, and preserve excluded icons and animation. Never delete Hugo caches as a repair shortcut.
+- When generation is needed, repeat the scoped command without `--dry-run`. `--force` includes missing covers and leaves existing images intact.
+- Fix obsolete extensions when intended originals exist. For rejected new images, follow rule 10's exact-asset replacement procedure. Never replace real source photos with generated approximations.
+- For conversion, inspect all three existing scripts and follow rule 13 in order. Rewrite references only in the correct bundle. Protect remote URLs, excluded icons, and animation. Never delete Hugo caches as a repair shortcut.
 
 ## Shrink an oversized raster ("compress")
 
-"Compress" means the same filename and the same format at fewer bytes. Do not delete the file, convert it to WebP, or redirect its URL, even when a WebP twin exists. Downloads and external links depend on the exact URL. Retire or convert a file only when the user asks for that explicitly.
+“Compress” means fewer bytes with the same filename and format. Downloads and external links depend on the exact URL. Never delete, convert to WebP, or redirect for compression, even with a WebP twin. Retire or convert only on explicit request.
 
-1. Measure first. For a photographic PNG, a lossless pass (Pillow `optimize=True, compress_level=9`) saves only about 4%, which is not worth committing. Real savings need palette quantization.
-2. Work on a scratch copy and compare settings: `pngquant --force --skip-if-larger --speed 1 --quality=<q> --output <tmp> <src>`, then `oxipng -q -o 4 --strip safe <tmp>`. `--quality=90-100` is visually lossless (about 41 dB PSNR, about 60% smaller). `65-85` roughly halves it again (about 37 dB) and risks banding.
-3. Compute PSNR against the original with numpy, and look at full-resolution crops of the original and each candidate side by side before choosing. Default to the highest setting with no visible difference.
-4. Copy the chosen file over the original. Confirm `file` and Pillow `verify()` show the same dimensions, then commit with the method and PSNR in the body.
-5. Tell the user two things. The URL is unchanged and served `immutable`, so the edge keeps the old bytes until that one URL is Custom-Purged (rule 13). Git history still holds the old blob, so the repo does not shrink without a history rewrite they must approve.
+1. Measure first. For photographic PNGs, lossless Pillow `optimize=True, compress_level=9` saves about 4%, too little to commit. Use palette quantization for larger savings.
+2. Compare settings on a scratch copy. Run `pngquant --force --skip-if-larger --speed 1 --quality=<q> --output <tmp> <src>`, then `oxipng -q -o 4 --strip safe <tmp>`. Visually lossless `--quality=90-100` gives about 41 dB PSNR and 60% savings. `65-85` roughly halves size again (about 37 dB) but risks banding.
+3. Compute PSNR against the original with numpy. Compare full-resolution crops of every candidate beside the original. Default to the highest setting without visible differences.
+4. Overwrite the original with the chosen file. Confirm unchanged dimensions with `file` and Pillow `verify()`. Include method and PSNR in the commit body.
+5. Explain both limits. The unchanged URL serves `immutable` content, so the edge keeps old bytes until a single-URL Custom Purge (rule 13). Git history retains the old blob. Shrinking the repo requires user approval for a history rewrite.
 
 ## Re-host externally hosted images
 
-1. Build a manifest of every distinct remote URL and each file and line that uses it. In a translated bundle, the locale files share the same images.
-2. Download each URL once. Confirm an image content type. Leave a dead URL in place and report it rather than substituting another image.
-3. Convert per rule 13, store the result in the page's own bundle with a descriptive name, and rewrite the EN and locale references to a bare-filename `{{< figure >}}` that keeps the existing alt, caption and link.
-4. Verify from the commit diff:
-   - every removed line contained the remote host;
-   - every added line is a figure;
-   - every local `src` resolves;
-   - every added file decodes;
-   - no raster originals are left behind;
-   - `rg` finds no remaining references to the host.
-5. Report alt text that is only a placeholder, such as "Illustration related to <heading>", as a follow-up instead of silently rewriting it.
+1. Map each distinct remote URL to every referring file and line. Translated bundles share images across locales.
+2. Download each URL once and confirm an image content type. Leave dead URLs in place and report them without substitution.
+3. Convert per rule 13. Save under a descriptive name in the page bundle. Rewrite EN and locale references as bare-filename `{{< figure >}}` shortcodes preserving alt, caption and link.
+4. Verify the commit diff. Every removed line must contain the remote host and every added line must be a figure. Confirm all local `src` targets resolve, all added files decode, no raster originals remain, and `rg` finds no host references.
+5. Flag placeholder alt text such as "Illustration related to <heading>" for follow-up. Never silently rewrite placeholders.
 
 ## Verify and finish
 
-Inspect every generated image visually. Reject invented commands, model versions, claims, unreadable text, or misleading pseudo-benchmarks. Match alt text to the actual image. Run the checker again and verify rendered image paths when rendering is required by rule 08. Commit assets with their referencing pages when a commit is requested; exclude build caches and temporary generation files.
-
-For a deployed replacement, account for rule 13's immutable edge cache. A local file check does not verify live bytes. Purge only when the user's deployment scope authorizes it; otherwise report the affected URL and remaining deployment step. Do not initiate a site-wide purge for a local authoring request.
-
-Use [web quality](../sos-web-quality/SKILL.md) for media-related performance findings and [accessibility](../sos-accessibility/SKILL.md) for alternatives or interaction barriers.
+- Inspect every generated image visually. Reject invented commands, model versions or claims, unreadable text, and misleading pseudo-benchmarks. Match alt text to the image. Use [accessibility](../sos-accessibility/SKILL.md) for alternatives or interaction barriers.
+- Rerun the checker. Verify rendered image paths when rule 08 requires rendering. Use [web quality](../sos-web-quality/SKILL.md) for media performance findings.
+- When requested, commit assets with referencing pages. Exclude build caches and temporary generation files.
+- For deployed replacements, account for rule 13's immutable edge cache. Local checks do not verify live bytes. Purge only within user-authorized deployment scope. Otherwise report the URL and pending deployment step. Never purge site-wide for local authoring.
