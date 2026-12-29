@@ -28,7 +28,11 @@ For a completed update, Microsoft shows this message:
 
 > Secure Boot is on and all required certificate updates have been applied. No further certificate changes are needed.
 
-The green icon alone is insufficient. Windows also uses green for some states where the certificates are still pending. If you see a message about older certificates or waiting for the update, check Windows Update and use your normal restart process after pending updates install. If the message says the device needs help or firmware is blocking the update, note the exact wording and check your PC maker's support page for the model. For a managed PC, give the information to your administrator.
+Read the status message even if the badge is green. Microsoft warns a green checkmark alone does not confirm the certificate update.
+
+If the message reports an older boot trust configuration, install applicable Windows updates and restart if prompted. If the message says Microsoft paused updates for a known issue, wait for the supported resolution.
+
+If the message names a hardware or firmware limitation, record the exact wording and check your PC maker's support page. For a managed PC, give the information to your administrator.
 
 | What the app shows | What to record |
 |---|---|
@@ -45,14 +49,14 @@ The green icon alone is insufficient. Windows also uses green for some states wh
 3. Select **Filter Current Log**. Enter `1808,1801` in the event IDs box.
 4. Sort by date and time. Open the relevant entries and read the **General** message to confirm each relates to Secure Boot certificates.
 
-Microsoft's [Secure Boot deployment playbook](https://techcommunity.microsoft.com/blog/windows-itpro-blog/secure-boot-playbook-for-certificates-expiring-in-2026/4469235) gives these meanings:
+Compare the events in timestamp order. Microsoft's [Secure Boot deployment playbook](https://techcommunity.microsoft.com/blog/windows-itpro-blog/secure-boot-playbook-for-certificates-expiring-in-2026/4469235) gives these meanings:
 
 | Event ID | Meaning |
 |---|---|
 | `1808` | The required new Secure Boot certificates have been applied to the device firmware. |
 | `1801` | The updated Secure Boot certificates were still pending when Windows wrote the event. |
 
-Use the timestamps. For example, an October `1801` followed by a November `1808` and the full success message in Windows Security describes a PC whose update completed. The old event is part of the rollout history. If the latest relevant event is `1801` and Windows Security still shows an older certificate, record the check as pending. An empty filter leaves the event check inconclusive. Use the current app status and vendor guidance when evidence is missing or conflicts.
+An October `1801` followed by a November `1808` and the full success message in Windows Security describes a PC whose update completed. The old event is part of the rollout history. If the latest relevant event is `1801` and Windows Security still shows an older certificate, record the check as pending. An empty filter leaves the event check inconclusive. Use the current app status and vendor guidance when evidence is missing or conflicts.
 
 ## Respond to a Pending or Blocked Update
 

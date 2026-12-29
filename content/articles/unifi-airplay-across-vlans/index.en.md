@@ -64,9 +64,9 @@ Run the following checks and record each result. The outcomes below are expected
 
 | Check | Expected result |
 |---|---|
-| Browse for Bonjour services from the trusted VLAN | The intended Apple TV appears with the selected service type. |
-| Start the clip from the trusted iPhone | The intended Apple TV plays audio and video after any pairing prompt. |
-| Open a known test listener on a separate trusted device from an IoT test client | The connection fails. First confirm the listener works from an allowed trusted client so the failure tests isolation. |
-| Inspect policy matches for the playback session | The matched flows use the intended sender, receiver, and direction. |
+| **Discovery.** Browse for Bonjour services from the trusted VLAN. | The intended Apple TV appears with the selected service type. |
+| **Playback.** Start the clip from the trusted iPhone. | The intended Apple TV plays audio and video after any pairing prompt. |
+| **Playback policy.** Inspect policy matches for the session. | The matched flows use the intended sender, receiver, and direction. |
+| **Isolation.** Try a known listener on a separate trusted device from an IoT test client. | The connection fails. First confirm the listener works from an allowed trusted client. |
 
 If discovery works and playback fails, check Apple TV access settings and the expected flow and return rules. For a failed isolation check, disable the new firewall exception, restore the previous mDNS scope if needed, and confirm the original deny behavior before trying a narrower change. Save the verified result with your [VLAN traffic matrix](/articles/homelab-vlan-segmentation-plan/#build-a-traffic-matrix).

@@ -34,7 +34,7 @@ For a lost freeze PIN, use the official [replacement PIN page](https://www.chexs
 
 ## Schedule a Lift Before Applying
 
-Ask whether the bank uses ChexSystems and when the bank expects to request the report. Request a window covering the first check and any planned follow-up. In the [Consumer Portal](https://www.chexsystems.com/security-freeze/lookup-your-security-freeze), schedule a **temporary lift**. Review the dates and save the confirmation. Use permanent removal only if you intend to end the freeze.
+Ask whether the bank uses ChexSystems and when the bank expects to request the report. Use a window covering the bank's initial report request and any planned follow-up. In the [Consumer Portal](https://www.chexsystems.com/security-freeze/lookup-your-security-freeze), schedule a **temporary lift**. Review the dates and save the confirmation. Use permanent removal only if you intend to end the freeze.
 
 For example, suppose your bank expects to review your application from Tuesday through Thursday. Schedule and confirm a lift covering those dates before submitting the application. If the bank pushes the review into Friday, check the lift status and arrange a new window before asking the bank to retry. After the confirmed end date, verify the freeze is active again. This is an example of a planning window. Your bank and confirmation determine the dates for your application.
 

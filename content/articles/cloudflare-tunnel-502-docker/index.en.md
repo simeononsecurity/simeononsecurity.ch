@@ -43,7 +43,7 @@ services:
     profiles: [diagnostic]
 ```
 
-Save the file as `compose.yaml`. Start the app, then send three requests from the probe service. The probe joins the same default network as the app.
+Save the file as `compose.yaml` and start the app. Run each probe command separately. The first two failures are intentional. The third probe should return HTTP `200` after NGINX starts. The probe joins the same default network as the app.
 
 ```bash
 docker compose -p tunnel-502-demo up -d app

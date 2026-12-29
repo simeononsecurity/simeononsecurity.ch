@@ -9,7 +9,7 @@ genre: ["Linux Security", "Self-Hosting"]
 tags: ["Docker", "UFW", "Docker Compose", "published ports", "loopback binding", "Ubuntu"]
 cover: "/img/cover/docker-ufw-published-ports.webp"
 coverAlt: "A server stack connected to an allowed path and a second path marked with a lock."
-coverCaption: "Use the published address to define where a service listens."
+coverCaption: "Choose which host address publishes the container port."
 ---
 
 A web container answers from a second device even though your Ubuntu host has **UFW** enabled. Why does the published Docker port still respond? Docker's bridge port-publishing rules handle this traffic before the chains UFW uses for ordinary host access. If only a host process needs the app, bind the port to loopback. Then verify access from the host and a second device.
@@ -35,6 +35,7 @@ services:
   web:
     image: nginx:alpine
     ports:
+      # Use the Docker host's address on the isolated test network.
       - "192.0.2.10:8080:80"
 ```
 
