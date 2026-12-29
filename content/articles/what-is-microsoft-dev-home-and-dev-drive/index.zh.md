@@ -1,60 +1,37 @@
 ---
-title: "探索 Dev Home 和 Dev Drive：简化 Windows 开发工作流程"
+title: "Dev Home 已停止支持，如何在 Windows 11 中设置 Dev Drive"
 date: 2023-06-15
-lastmod: 2026-11-18
+lastmod: 2026-12-29
 toc: true
 draft: false
-description: "了解 Dev Home 和 Dev Drive 如何通过可定制的小组件、计算机配置、GitHub 集成和优化存储来改善 Windows 开发工作流程。"
+description: "Microsoft 于 2025 年 5 月结束了对 Dev Home 的支持。本文介绍如何在 Windows 11 的设置中创建 Dev Drive。"
 tags: ["Dev Home", "Dev Drive", "Windows 开发", "开发工作流程", "可定制的小组件", "计算机配置", "GitHub 集成", "优化存储", "Windows 开发人员", "简化工作流程", "代码管理", "项目监控", "存储优化", "开发工具", "开发人员效率", "Windows 环境", "ReFS 卷格式", "性能优化", "文件系统性能", "GitHub 仓库", "存储解决方案", "Windows 11", "存储管理", "高效协作", "开发资源", "效率工具", "Windows 开发文档", "开发效率", "工作流程优化", "Windows 开发环境"]
 cover: "/img/cover/A_cartoon_illustration_depicting_a_developer_working.webp"
-coverAlt: "一幅卡通插图，描绘一位开发人员使用 Dev Home 和 Dev Drive 工具，在简洁高效的环境中工作。"
+coverAlt: "一幅卡通插图，描绘一位开发人员在电脑前工作。"
 coverCaption: ""
 ---
 
-**什么是 Dev Home 和 Dev Drive？**
+Microsoft 于 2025 年 5 月结束了对 Dev Home 的支持。Windows 11 仍提供 Dev Drive。无需安装 Dev Home，直接在 **Windows 设置**中即可创建。
 
-Dev Home 和 Dev Drive 是面向 Windows 开发人员的两种工具，可帮助简化开发环境。本文将介绍它们的用途和功能，以及它们如何改善你的开发工作流程。
+## 在 Windows 11 的设置中创建 Dev Drive
+
+Dev Drive 是一种基于复原文件系统 (ReFS) 的存储卷，针对开发工作负载进行了优化。你需要 Windows 11 内部版本 22621.2338 或更高版本、本地管理员权限，以及至少 50 GB 的可用磁盘空间。Microsoft 列出的最低内存要求为 8 GB，建议使用 16 GB。
+
+1. 打开**设置** > **系统** > **存储** > **高级存储设置** > **磁盘和卷**。选择**创建开发人员驱动器**。
+2. 要在不调整分区大小的情况下设置虚拟硬盘，请选择**创建新的 VHD**。输入名称，选择用户配置文件目录下的文件夹，并将容量设为至少 50 GB。Microsoft 建议选择 **VHDX** 和**动态扩展**。按照剩余提示完成创建。
+3. 在文件资源管理器中打开**此电脑**，确认新驱动器已显示。将它用于存放源代码仓库、包缓存和生成输出。编辑器等应用程序继续放在原来的驱动器上。
+
+如果要使用物理分区，请选择**调整现有卷的大小**以腾出空间。如果界面显示使用磁盘上未分配空间的选项，也可以选择该选项。你至少需要 50 GB 的未分配空间。调整大小前请备份文件。为新卷设置标签、驱动器号和大小。Windows 在格式化新卷时将其指定为 Dev Drive。Windows 不支持直接将现有卷转换为 Dev Drive。重新格式化卷会擦除其中的内容。
+
+如果未显示**创建开发人员驱动器**，请检查 Windows 更新并重启电脑。如果电脑由单位管理，请向管理员确认策略是否允许使用 Dev Drive。
+
+## Dev Home 曾提供哪些功能
+
+Dev Home 曾是面向 Windows 开发人员的仪表板。它的小组件显示 CPU、GPU、内存、网络和 GitHub 的活动。开发人员可以通过计算机配置工具安装应用、克隆仓库、应用 WinGet 配置并创建 Dev Drive。[2023 年发布视频](https://www.youtube.com/watch?v=bC-60KNgLuE)介绍了当时的 Dev Home 应用。
 
 {{< youtube id="bC-60KNgLuE" >}}
 
-## Dev Home：Windows 开发人员的控制中心
-
-Dev Home 是面向 Windows 开发人员的综合控制中心。它提供一个集中式仪表板，其中包含可定制的小组件，让你监控项目、编码任务、GitHub 问题、拉取请求等内容。你也可以用 Dev Home 跟踪计算机的 CPU、GPU、内存和网络性能。
-
-______
-
-### Dev Home 的主要功能
-
-1. **可定制的小组件**：你可以在 Dev Home 仪表板中添加符合自身需要的小组件，定制工作区。小组件可显示开发工作流程的不同信息，例如 GPU 性能、可用的 SSH 连接、内存使用量、网络性能和 CPU 使用率。
-
-2. **计算机配置**：Dev Home 提供计算机配置工具，帮助简化开发环境的设置。无论你是在新设备上工作，还是开始新项目，Dev Home 都能引导你完成设置。你可以选择端到端设置流程、使用 WinGet Configuration 文件，或执行特定步骤，例如克隆 Git 仓库或安装应用程序。
-
-3. **GitHub 集成**：Dev Home 可与 GitHub 集成，让你连接 GitHub 账户，并直接从仪表板访问仓库。GitHub 扩展提供可定制的小组件和通知，让你掌握 GitHub 活动的最新情况。
-
-4. **Dev Drive**：Dev Home 可让你创建 Dev Drive，为项目文件和 Git 仓库提供专用存储空间。这有助于提升项目所在存储卷的性能，让开发过程更流畅高效。
-
-______
-
-## Dev Drive：为 Windows 开发人员优化存储
-
-Dev Drive 是专为 Windows 开发人员设计的存储解决方案。它采用 ReFS 卷格式来优化文件系统性能，并提供适用于开发场景的高级功能。设置 Dev Drive 后，你可以改进存储能力，并提升开发工作流程的整体效率。
-
-______
-
-### Dev Drive 的主要功能
-
-1. **提升文件系统性能**：Dev Drive 使用 ReFS 卷格式，为开发场景提供更高的性能。它会优化文件系统操作，从而加快读取和写入速度、减少文件碎片并改善数据完整性。
-
-2. **轻松设置和配置**：设置 Dev Drive 的过程很简单。Windows 11 提供简明的界面，让你根据需要创建和配置 Dev Drive。你可以将卷标记为受信任，以便 Microsoft Defender Antivirus 使用性能模式；也可以应用自定义筛选器，并查阅常见问题的解答，顺利完成设置。
-
-3. **项目专用存储空间**：Dev Drive 为项目文件和 Git 仓库提供专用存储空间。这样的隔离方式有助于整理开发资源，让你轻松访问项目文件。将项目存储在 Dev Drive 上，可以改善性能，并促进团队协作。
-
-______
-
-## 结论
-
-Dev Home 和 Dev Drive 为 Windows 开发人员提供了简化工作流程的工具。Dev Home 充当控制中心，提供可定制的仪表板、计算机配置功能、GitHub 集成，以及创建 Dev Drive 的选项。Dev Drive 则为开发场景提供经过优化的存储功能。你可以使用这些工具优化开发工作流程、提高工作效率并取得更好的成果。
-
 ## 参考资料
-- [Microsoft 官方文档：Dev Home](https://learn.microsoft.com/en-us/windows/dev-home/?WT.mc_id=windows-c9-niner)
-- [Microsoft 官方文档：Dev Drive](https://learn.microsoft.com/en-us/windows/dev-drive/?WT.mc_id=windows-c9-niner)
+
+- [Microsoft Learn：Dev Home 的归档文档](https://learn.microsoft.com/en-us/previous-versions/windows/dev-home/setup)
+- [Microsoft Learn：在 Windows 11 上设置 Dev Drive](https://learn.microsoft.com/en-us/windows/dev-drive/)

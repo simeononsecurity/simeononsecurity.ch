@@ -1,60 +1,37 @@
 ---
-title: "Conheça o Dev Home e o Dev Drive"
+title: "Fim do suporte ao Dev Home e configuração do Dev Drive no Windows 11"
 date: 2023-06-15
-lastmod: 2026-11-07
+lastmod: 2026-12-29
 toc: true
 draft: false
-description: "Veja como o Dev Home e o Dev Drive melhoram o desenvolvimento no Windows com widgets personalizáveis, configuração da máquina, integração com o GitHub e armazenamento otimizado."
+description: "A Microsoft encerrou o suporte ao Dev Home em maio de 2025. Configure o Dev Drive nas Configurações do Windows 11."
 tags: ["Dev Home", "Dev Drive", "desenvolvimento para Windows", "fluxo de trabalho de desenvolvimento", "widgets personalizáveis", "configuração da máquina", "integração com GitHub", "armazenamento otimizado", "desenvolvedores Windows", "fluxo de trabalho simplificado", "gestão de código", "monitoramento de projetos", "otimização do armazenamento", "ferramentas de desenvolvimento", "produtividade de desenvolvedores", "ambiente Windows", "formato de volume ReFS", "otimização de desempenho", "desempenho do sistema de arquivos", "repositórios GitHub", "solução de armazenamento", "Windows 11", "gestão de armazenamento", "colaboração eficiente", "recursos de desenvolvimento", "ferramentas de produtividade", "Windows Dev Docs", "eficiência de desenvolvimento", "otimização do fluxo de trabalho", "ambiente de desenvolvimento Windows"]
 cover: "/img/cover/A_cartoon_illustration_depicting_a_developer_working.webp"
-coverAlt: "Ilustração de um desenvolvedor trabalhando em um ambiente simples e eficiente com as ferramentas Dev Home e Dev Drive."
+coverAlt: "Ilustração em estilo de desenho animado de um desenvolvedor trabalhando no computador."
 coverCaption: ""
 ---
 
-**O que são o Dev Home e o Dev Drive?**
+A Microsoft encerrou o suporte ao Dev Home em maio de 2025. O Dev Drive continua disponível no Windows 11. Você pode criá-lo nas **Configurações do Windows** sem instalar o Dev Home.
 
-O Dev Home e o Dev Drive são duas ferramentas para desenvolvedores Windows que oferecem um ambiente de desenvolvimento simples e eficiente. Neste artigo, explicamos o que são, quais recursos oferecem e como podem melhorar seu fluxo de trabalho.
+## Configure o Dev Drive nas Configurações do Windows 11
+
+O Dev Drive é um volume de armazenamento baseado no ReFS (Resilient File System), otimizado para tarefas de desenvolvimento. Você precisa do Windows 11 build 22621.2338 ou posterior, de permissões de administrador local e de pelo menos 50 GB de espaço livre em disco. A Microsoft indica 8 GB de memória como mínimo e recomenda 16 GB.
+
+1. Abra **Configurações** > **Sistema** > **Armazenamento** > **Configurações avançadas de armazenamento** > **Discos e volumes**. Selecione **Criar Dev Drive**.
+2. Selecione **Criar novo VHD** para configurar um disco rígido virtual sem redimensionar uma partição. Insira um nome, escolha uma pasta no seu perfil de usuário e defina uma capacidade de pelo menos 50 GB. A Microsoft recomenda o formato **VHDX** e o tipo **Expansão dinâmica**. Siga as instruções na tela para criar o volume.
+3. No Explorador de Arquivos, abra **Este Computador** e confirme que a nova unidade aparece. Use-a para repositórios de código-fonte, caches de pacotes e arquivos gerados pela compilação. Mantenha aplicativos como o editor na unidade habitual.
+
+Para usar uma partição física, escolha **Redimensionar um volume existente** para liberar espaço ou selecione a opção de espaço não alocado no disco, se ela aparecer. Você precisa de pelo menos 50 GB de espaço não alocado. Faça backup dos arquivos antes de redimensionar o volume. Defina o rótulo, a letra da unidade e o tamanho do novo volume. O Windows identifica o novo volume como Dev Drive durante a formatação. O Windows não oferece suporte à conversão direta de um volume existente. Reformatar um volume apaga seu conteúdo.
+
+Se a opção **Criar Dev Drive** não aparecer, verifique se há atualizações do Windows e reinicie o computador. Em um computador gerenciado pela empresa, pergunte ao administrador se a política permite o uso do Dev Drive.
+
+## Para que servia o Dev Home
+
+O Dev Home era um painel para desenvolvedores no Windows. Seus widgets mostravam a atividade da CPU, da GPU, da memória, da rede e do GitHub. As ferramentas de configuração do computador ajudavam a instalar aplicativos, clonar repositórios, aplicar uma configuração do WinGet e criar um Dev Drive. O [vídeo de lançamento de 2023](https://www.youtube.com/watch?v=bC-60KNgLuE) apresenta o antigo aplicativo Dev Home.
 
 {{< youtube id="bC-60KNgLuE" >}}
 
-## Dev Home: a central de controle para desenvolvedores Windows
-
-O Dev Home é uma central de controle completa para desenvolvedores Windows. Ele oferece um painel central com widgets personalizáveis para acompanhar projetos, tarefas de programação, problemas do GitHub, solicitações de pull e muito mais. Também permite acompanhar o desempenho do processador, da placa gráfica, da memória e da rede da sua máquina.
-
-______
-
-### Principais recursos do Dev Home
-
-1. **Widgets personalizáveis:** personalize seu espaço de trabalho no painel do Dev Home com os widgets que atendem às suas necessidades. Acompanhe diferentes aspectos do fluxo de desenvolvimento, como desempenho da GPU, conexões SSH disponíveis, uso de memória, desempenho da rede e uso da CPU.
-
-2. **Configuração da máquina:** a ferramenta de configuração de máquina do Dev Home simplifica a preparação do ambiente de desenvolvimento. Ao trabalhar em um dispositivo novo ou iniciar um projeto, ela orienta o processo de configuração. Você pode escolher uma configuração completa, usar um arquivo WinGet Configuration ou executar etapas específicas, como clonar um repositório Git ou instalar aplicativos.
-
-3. **Integração com o GitHub:** o Dev Home se integra ao GitHub, permitindo conectar sua conta e acessar os repositórios diretamente pelo painel. A extensão do GitHub oferece widgets personalizáveis e notificações para manter você atualizado sobre suas atividades.
-
-4. **Dev Drive:** o Dev Home permite criar um Dev Drive, um espaço de armazenamento dedicado aos arquivos de projetos e repositórios Git. Isso melhora o desempenho do volume usado pelo projeto e torna o desenvolvimento mais fluido e eficiente.
-
-______
-
-## Dev Drive: armazenamento aprimorado para desenvolvedores Windows
-
-O Dev Drive é uma solução de armazenamento criada para desenvolvedores Windows. Ele usa o formato de volume ReFS para otimizar o desempenho do sistema de arquivos e inclui recursos avançados para cenários de desenvolvimento. Ao configurar um Dev Drive, você aprimora o armazenamento e a eficiência geral do fluxo de desenvolvimento.
-
-______
-
-### Principais recursos do Dev Drive
-
-1. **Melhor desempenho do sistema de arquivos:** o Dev Drive usa o formato de volume ReFS, que melhora o desempenho em cenários de desenvolvimento. Ele otimiza as operações do sistema de arquivos, aumentando as velocidades de leitura e gravação, reduzindo a fragmentação e melhorando a integridade dos dados.
-
-2. **Configuração simples:** configurar um Dev Drive é simples. O Windows 11 oferece uma interface direta para criar e configurar a unidade de acordo com suas necessidades. Você pode definir a confiança para usar o modo de desempenho do Microsoft Defender Antivirus, aplicar filtros personalizados e consultar respostas às perguntas frequentes para facilitar a configuração.
-
-3. **Armazenamento dedicado a projetos:** o Dev Drive oferece espaço próprio para arquivos de projetos e repositórios Git. Essa separação mantém os recursos de desenvolvimento organizados e acessíveis. Armazenar projetos no Dev Drive melhora o desempenho e a colaboração com a equipe.
-
-______
-
-## Conclusão
-
-O Dev Home e o Dev Drive são ferramentas importantes para desenvolvedores Windows. O Dev Home funciona como central de controle, com painel personalizável, configuração da máquina, integração com o GitHub e criação de um Dev Drive para melhorar o desempenho do armazenamento. O Dev Drive oferece recursos de armazenamento aprimorados para cenários de desenvolvimento. Use essas ferramentas para otimizar seu fluxo de trabalho, aumentar a produtividade e obter melhores resultados.
-
 ## Referências
-- [Documentação da Microsoft: Dev Home](https://learn.microsoft.com/en-us/windows/dev-home/?WT.mc_id=windows-c9-niner)
-- [Documentação da Microsoft: Dev Drive](https://learn.microsoft.com/en-us/windows/dev-drive/?WT.mc_id=windows-c9-niner)
+
+- [Microsoft Learn: documentação arquivada do Dev Home](https://learn.microsoft.com/en-us/previous-versions/windows/dev-home/setup)
+- [Microsoft Learn: configurar um Dev Drive no Windows 11](https://learn.microsoft.com/en-us/windows/dev-drive/)

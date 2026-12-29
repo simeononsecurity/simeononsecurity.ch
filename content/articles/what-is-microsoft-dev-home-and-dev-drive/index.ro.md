@@ -1,59 +1,37 @@
 ---
-title: "Explorând Dev Home și Dev Drive: Fluidizarea fluxului de lucru pentru dezvoltarea Windows"
+title: "Sfârșitul asistenței pentru Dev Home și configurarea Dev Drive în Windows 11"
 date: 2023-06-15
+lastmod: 2026-12-29
 toc: true
 draft: false
-description: "Descoperiți modul în care Dev Home și Dev Drive vă îmbunătățesc fluxul de lucru de dezvoltare Windows cu widget-uri personalizabile, configurarea mașinii, integrarea GitHub și stocarea optimizată."
+description: "Microsoft a încheiat asistența pentru Dev Home în mai 2025. Creează un volum Dev Drive din Setări în Windows 11."
 tags: ["Dev Home", "Dev Drive", "Dezvoltare Windows", "fluxul de dezvoltare", "widget-uri personalizabile", "configurația mașinii", "Integrarea GitHub", "stocare optimizată", "Dezvoltatorii Windows", "flux de lucru simplificat", "gestionarea codului", "monitorizarea proiectului", "optimizarea stocării", "instrumente de dezvoltare", "productivitatea dezvoltatorilor", "Mediu Windows", "Formatul de volum ReFS", "optimizarea performanțelor", "performanța sistemului de fișiere", "Depozite GitHub", "soluție de stocare", "Windows 11", "gestionarea stocării", "colaborare eficientă", "active de dezvoltare", "instrumente de productivitate", "Documente de dezvoltare Windows", "eficiența dezvoltării", "optimizarea fluxului de lucru", "Mediu de dezvoltare Windows"]
 cover: "/img/cover/A_cartoon_illustration_depicting_a_developer_working.webp"
-coverAlt: "O ilustrație de desen animat care descrie un dezvoltator care lucrează într-un mediu simplificat și eficient cu instrumentele Dev Home și Dev Drive."
+coverAlt: "Ilustrație cu un dezvoltator care lucrează la calculator."
 coverCaption: ""
 ---
 
-**Ce este Dev Home și Dev Drive?**
+Microsoft a încheiat asistența pentru Dev Home în mai 2025. Dev Drive este încă disponibil în Windows 11. Poți crea un astfel de volum din **Setările Windows**, fără să instalezi Dev Home.
 
-Dev Home și Dev Drive sunt două instrumente puternice pentru dezvoltatorii Windows care oferă un mediu de dezvoltare simplificat și eficient. În acest articol, vom explora ce sunt Dev Home și Dev Drive, caracteristicile lor și modul în care vă pot îmbunătăți fluxul de lucru pentru dezvoltare.
+## Configurează Dev Drive în Windows 11
+
+Dev Drive este un volum de stocare bazat pe sistemul de fișiere rezilient (ReFS), optimizat pentru activități de dezvoltare. Ai nevoie de Windows 11, versiunea de compilare 22621.2338 sau mai recentă, drepturi de administrator local și cel puțin 50 GB de spațiu liber pe disc. Microsoft indică minimum 8 GB de memorie și recomandă 16 GB.
+
+1. Deschide **Setări** (Settings) > **Sistem** (System) > **Stocare** (Storage) > **Setări avansate de stocare** (Advanced storage settings) > **Discuri și volume** (Disks & volumes). Selectează **Creează un volum Dev Drive** (Create dev drive).
+2. Selectează **Creează un VHD nou** (Create new VHD) pentru a configura un hard disk virtual fără să redimensionezi o partiție. Introdu un nume, alege un folder din profilul tău de utilizator și setează o capacitate de cel puțin 50 GB. Microsoft recomandă formatul **VHDX** și opțiunea **Extindere dinamică** (Dynamically expanding). Urmează instrucțiunile rămase pentru a crea volumul.
+3. Deschide **Acest PC** (This PC) în Explorer și verifică dacă apare unitatea nouă. Folosește-o pentru depozitele de cod sursă, memoria cache a pachetelor și fișierele rezultate din compilare. Păstrează aplicațiile, cum ar fi editorul, pe unitatea obișnuită.
+
+Pentru a folosi o partiție fizică, alege **Redimensionează un volum existent** (Resize an existing volume) pentru a elibera spațiu sau alege opțiunea pentru spațiul nealocat pe disc dacă apare. Ai nevoie de cel puțin 50 GB de spațiu nealocat. Creează o copie de rezervă înainte de redimensionare. Stabilește eticheta, litera unității și dimensiunea volumului nou. Windows desemnează volumul drept Dev Drive când îl formatează. Windows nu acceptă conversia directă a unui volum existent. Reformatarea unui volum îi șterge conținutul.
+
+Dacă nu apare opțiunea **Creează un volum Dev Drive** (Create dev drive), verifică actualizările Windows și repornește calculatorul. Dacă organizația ta gestionează calculatorul, întreabă administratorul dacă politica permite folosirea Dev Drive.
+
+## La ce servea Dev Home
+
+Dev Home era un panou de control pentru dezvoltatorii care lucrau în Windows. Widgeturile afișau date despre procesor, GPU, memorie și rețea, precum și activitatea din GitHub. Instrumentele de configurare îi ajutau pe dezvoltatori să instaleze aplicații, să cloneze depozite, să aplice o configurație WinGet și să creeze un volum Dev Drive. [Videoclipul de lansare din 2023](https://www.youtube.com/watch?v=bC-60KNgLuE) prezintă fosta aplicație Dev Home.
 
 {{< youtube id="bC-60KNgLuE" >}}
 
-## Dev Home: Centrul de control pentru dezvoltatorii Windows
-
-Dev Home este un centru de control complet pentru dezvoltatorii Windows. Acesta oferă un tablou de bord centralizat cu widget-uri personalizabile, permițându-vă să vă monitorizați proiectele, sarcinile de codare, problemele GitHub, cererile de extragere și multe altele. Cu Dev Home, puteți urmări cu ușurință performanța procesorului, a GPU-ului, a memoriei și a rețelei mașinii dumneavoastră.
-
-______
-
-### Caracteristici cheie ale Dev Home
-
-1. **Bidgeturi personalizabile**: Tabloul de bord al Dev Home vă permite să vă personalizați spațiul de lucru prin adăugarea de widget-uri care se potrivesc nevoilor dvs. specifice. Puteți monitoriza diverse aspecte ale fluxului dvs. de lucru de dezvoltare, cum ar fi performanța GPU, conexiunile SSH disponibile, utilizarea memoriei, performanța rețelei și utilizarea CPU.
-
-2. **Configurarea mașinii**: Dev Home oferă un instrument de configurare a mașinii care simplifică procesul de configurare a mediului dumneavoastră de dezvoltare. Fie că lucrați pe un dispozitiv nou sau începeți un proiect nou, Dev Home vă poate ghida în procesul de configurare. Puteți alege între un proces de configurare de la un capăt la altul, utilizând un fișier de configurare WinGet sau efectuând pași specifici, cum ar fi clonarea unui depozit Git sau instalarea de aplicații.
-
-3. **Integrare GitHub**: Dev Home se integrează perfect cu GitHub, permițându-vă să vă conectați contul GitHub și să vă accesați depozitele direct din tabloul de bord. Extensia GitHub oferă widgeturi și notificări personalizabile, menținându-vă la curent cu activitățile dvs. de pe GitHub.
-
-4. **Dev Drive**: Dev Home vă permite să creați un Dev Drive, un spațiu de stocare dedicat pentru fișierele proiectului dvs. și pentru depozitele Git. Acest lucru ajută la îmbunătățirea performanței volumului de stocare a proiectului dvs., asigurând o dezvoltare ușoară și eficientă.
-
-______
-
-## Dev Drive: Stocare îmbunătățită pentru dezvoltatorii Windows
-
-Dev Drive este o soluție de stocare concepută special pentru dezvoltatorii Windows. Folosește formatul de volum ReFS pentru a optimiza performanța sistemului de fișiere și oferă funcții avansate adaptate scenariilor de dezvoltare. Prin configurarea unui Dev Drive, vă puteți spori capacitățile de stocare și îmbunătăți eficiența generală a fluxului de lucru de dezvoltare.
-
-______
-
-### Caracteristici cheie ale Dev Drive
-
-1. **Performanță îmbunătățită a sistemului de fișiere**: Dev Drive utilizează formatul de volum ReFS, care oferă performanțe îmbunătățite pentru scenariile de dezvoltare. Acesta optimizează operațiunile sistemului de fișiere, ceea ce duce la viteze mai mari de citire și scriere, la o fragmentare redusă a fișierelor și la o integritate îmbunătățită a datelor.
-
-2. **Instalare și configurare ușoară**: Configurarea unei unități Dev Drive este un proces simplu. Sistemul de operare Windows 11 oferă o interfață simplă pentru crearea și configurarea Dev Drive în funcție de cerințele dumneavoastră. Puteți desemna încrederea de a utiliza modul de performanță pentru Microsoft Defender Antivirus, puteți aplica filtre personalizate și puteți găsi răspunsuri la întrebările frecvente pentru a asigura o experiență de configurare fără probleme.
-
-3. **Stocare dedicată pentru proiecte**: Dev Drive oferă un spațiu de stocare dedicat pentru fișierele de proiect și pentru depozitele Git. Această segregare vă permite să vă păstrați activele de dezvoltare organizate și ușor accesibile. Prin stocarea proiectelor dvs. într-un Dev Drive, puteți asigura o performanță mai bună și o colaborare eficientă cu echipa dvs.
-
-______
-
-## Concluzie
-
-În concluzie, Dev Home și Dev Drive sunt instrumente esențiale pentru dezvoltatorii Windows. Dev Home acționează ca un centru de control, oferind un tablou de bord personalizabil, capacități de configurare a mașinilor, integrare GitHub și posibilitatea de a crea un Dev Drive pentru îmbunătățirea performanțelor de stocare. Dev Drive, pe de altă parte, oferă funcții de stocare îmbunătățite, special concepute pentru scenarii de dezvoltare. Prin utilizarea acestor instrumente, vă puteți optimiza fluxul de lucru pentru dezvoltare, puteți stimula productivitatea și puteți obține rezultate mai bune.
-
 ## Referințe
-- [Microsoft Documentation: Dev Home](https://learn.microsoft.com/en-us/windows/dev-home/?WT.mc_id=windows-c9-niner)
-- [Microsoft Documentation: Dev Drive](https://learn.microsoft.com/en-us/windows/dev-drive/?WT.mc_id=windows-c9-niner)
+
+- [Microsoft Learn: documentația arhivată pentru Dev Home](https://learn.microsoft.com/en-us/previous-versions/windows/dev-home/setup)
+- [Microsoft Learn: configurarea unui volum Dev Drive în Windows 11](https://learn.microsoft.com/en-us/windows/dev-drive/)

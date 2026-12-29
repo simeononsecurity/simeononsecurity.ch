@@ -1,59 +1,37 @@
 ---
-title: "Erforschung von Dev Home und Dev Drive: Rationalisierung des Windows-Entwicklungsworkflows"
+title: "Supportende für Dev Home und Einrichtung von Dev Drive unter Windows 11"
 date: 2023-06-15
+lastmod: 2026-12-29
 toc: true
 draft: false
-description: "Entdecken Sie, wie Dev Home und Dev Drive Ihren Windows-Entwicklungsworkflow mit anpassbaren Widgets, Maschinenkonfiguration, GitHub-Integration und optimierter Speicherung verbessern."
+description: "Microsoft beendete den Support für Dev Home im Mai 2025. Richten Sie Dev Drive in den Einstellungen von Windows 11 ein."
 tags: ["Dev Home", "Dev Drive", "Windows-Entwicklung", "Entwicklungs-Workflow", "anpassbare Widgets", "Maschinenkonfiguration", "GitHub-Integration", "optimierte Lagerung", "Windows-Entwickler", "gestraffter Arbeitsablauf", "Kodexmanagement", "Projektüberwachung", "Speicheroptimierung", "Entwicklungswerkzeuge", "Entwicklerproduktivität", "Windows-Umgebung", "ReFS Volumenformat", "Leistungsoptimierung", "Leistung des Dateisystems", "GitHub-Repositories", "Speicherlösung", "Fenster 11", "Speicherverwaltung", "effiziente Zusammenarbeit", "Entwicklungswerte", "Produktivitätswerkzeuge", "Windows-Entwicklungsdokumente", "Entwicklungseffizienz", "Workflow-Optimierung", "Windows-Entwicklungsumgebung"]
 cover: "/img/cover/A_cartoon_illustration_depicting_a_developer_working.webp"
-coverAlt: "Eine Cartoon-Illustration, die einen Entwickler zeigt, der in einer rationalisierten und effizienten Umgebung mit den Tools Dev Home und Dev Drive arbeitet."
+coverAlt: "Eine Cartoon-Illustration zeigt einen Entwickler bei der Arbeit am Computer."
 coverCaption: ""
 ---
 
-**Was ist Dev Home und Dev Drive?**
+Microsoft beendete den Support für Dev Home im Mai 2025. Dev Drive ist unter Windows 11 weiterhin verfügbar. Sie erstellen ein Entwicklerlaufwerk in den **Windows-Einstellungen**, ohne Dev Home zu installieren.
 
-Dev Home und Dev Drive sind zwei leistungsstarke Tools für Windows-Entwickler, die eine rationalisierte und effiziente Entwicklungsumgebung bieten. In diesem Artikel erfahren Sie, was Dev Home und Dev Drive sind, welche Funktionen sie haben und wie sie Ihren Entwicklungsworkflow verbessern können.
+## Dev Drive in den Einstellungen von Windows 11 einrichten
+
+Dev Drive ist ein Speichervolume auf Basis des Resilient File System (ReFS), das für Entwicklungsaufgaben optimiert ist. Sie benötigen Windows 11 ab Build 22621.2338, lokale Administratorrechte und mindestens 50 GB freien Speicherplatz. Microsoft nennt 8 GB Arbeitsspeicher als Mindestanforderung und empfiehlt 16 GB.
+
+1. Öffnen Sie **Einstellungen** > **System** > **Speicher** > **Erweiterte Speichereinstellungen** > **Datenträger & Volumes**. Wählen Sie **Entwicklerlaufwerk erstellen**.
+2. Wählen Sie **Neue VHD erstellen**, um eine virtuelle Festplatte einzurichten, ohne die Größe einer Partition zu ändern. Geben Sie einen Namen ein, wählen Sie einen Ordner in Ihrem Benutzerprofil und legen Sie die Kapazität auf mindestens 50 GB fest. Microsoft empfiehlt **VHDX** und den Typ **Dynamisch erweitern**. Folgen Sie den weiteren Anweisungen, um das Volume zu erstellen.
+3. Öffnen Sie im Datei-Explorer **Dieser PC** und prüfen Sie, ob das neue Laufwerk angezeigt wird. Verwenden Sie es für Quellcode-Repositories, Paketcaches und Build-Ausgaben. Lassen Sie Anwendungen wie Ihren Editor auf dem bisherigen Laufwerk.
+
+Wenn Sie eine physische Partition verwenden möchten, wählen Sie **Größe eines vorhandenen Volumes ändern**, um Speicherplatz freizugeben. Falls die Option für nicht zugewiesenen Speicherplatz auf dem Datenträger angezeigt wird, können Sie diese wählen. Sie benötigen mindestens 50 GB nicht zugewiesenen Speicherplatz. Sichern Sie Ihre Dateien vor der Größenänderung. Legen Sie die Bezeichnung, den Laufwerkbuchstaben und die Größe des neuen Volumes fest. Windows kennzeichnet das neue Volume bei der Formatierung als Entwicklerlaufwerk. Windows unterstützt die direkte Konvertierung eines vorhandenen Volumes nicht. Beim erneuten Formatieren eines Volumes wird sein Inhalt gelöscht.
+
+Fehlt die Option **Entwicklerlaufwerk erstellen**, suchen Sie nach Windows-Updates und starten Sie den PC neu. Fragen Sie bei einem vom Arbeitgeber verwalteten PC Ihre Administration, ob die Richtlinie Entwicklerlaufwerke zulässt.
+
+## Wofür Dev Home gedacht war
+
+Dev Home war ein Dashboard für die Windows-Entwicklung. Seine Widgets zeigten die Aktivität von CPU, GPU, Arbeitsspeicher, Netzwerk und GitHub. Die Tools zur Rechnerkonfiguration halfen beim Installieren von Apps, Klonen von Repositories, Anwenden einer WinGet-Konfiguration und Erstellen eines Entwicklerlaufwerks. Das [Video zur Einführung im Jahr 2023](https://www.youtube.com/watch?v=bC-60KNgLuE) stellt die damalige App Dev Home vor.
 
 {{< youtube id="bC-60KNgLuE" >}}
 
-## Dev Home: Das Kontrollzentrum für Windows-Entwickler
+## Quellen
 
-Dev Home ist ein umfassendes Kontrollzentrum für Windows-Entwickler. Es bietet ein zentrales Dashboard mit anpassbaren Widgets, mit denen Sie Ihre Projekte, Coding-Aufgaben, GitHub-Probleme, Pull-Requests und vieles mehr überwachen können. Mit Dev Home können Sie die Leistung der CPU, GPU, des Speichers und des Netzwerks Ihrer Maschine ganz einfach verfolgen.
-
-______
-
-### Die wichtigsten Funktionen von Dev Home
-
-1. **Anpassbare Widgets**: Das Dashboard von Dev Home ermöglicht es Ihnen, Ihren Arbeitsbereich zu personalisieren, indem Sie Widgets hinzufügen, die Ihren speziellen Anforderungen entsprechen. Sie können verschiedene Aspekte Ihres Entwicklungsworkflows überwachen, z. B. GPU-Leistung, verfügbare SSH-Verbindungen, Speichernutzung, Netzwerkleistung und CPU-Auslastung.
-
-2. **Maschinenkonfiguration**: Dev Home bietet ein Tool zur Maschinenkonfiguration, das die Einrichtung Ihrer Entwicklungsumgebung vereinfacht. Egal, ob Sie an einem neuen Gerät arbeiten oder ein neues Projekt beginnen, Dev Home kann Sie durch den Einrichtungsprozess führen. Sie haben die Wahl zwischen einem durchgängigen Einrichtungsprozess, der Verwendung einer WinGet-Konfigurationsdatei oder der Durchführung bestimmter Schritte wie dem Klonen eines Git-Repositorys oder der Installation von Anwendungen.
-
-3. **GitHub-Integration**: Dev Home lässt sich nahtlos in GitHub integrieren, so dass Sie Ihr GitHub-Konto verbinden und direkt über das Dashboard auf Ihre Repositorys zugreifen können. Die GitHub-Erweiterung bietet anpassbare Widgets und Benachrichtigungen, die Sie über Ihre GitHub-Aktivitäten auf dem Laufenden halten.
-
-4. **Dev Drive**: Mit Dev Home können Sie ein Dev Drive erstellen, einen speziellen Speicherplatz für Ihre Projektdateien und Git-Repositories. Dies trägt zur Verbesserung der Leistung des Speichervolumens Ihres Projekts bei und gewährleistet eine reibungslose und effiziente Entwicklung.
-
-______
-
-## Dev Drive: Verbesserter Speicherplatz für Windows-Entwickler
-
-Dev Drive ist eine Speicherlösung, die speziell für Windows-Entwickler entwickelt wurde. Sie nutzt das ReFS-Volume-Format zur Optimierung der Dateisystemleistung und bietet erweiterte Funktionen, die auf Entwicklungsszenarien zugeschnitten sind. Durch das Einrichten eines Dev Drive können Sie Ihre Speicherkapazitäten erweitern und die Gesamteffizienz Ihres Entwicklungsworkflows verbessern.
-
-______
-
-### Hauptmerkmale von Dev Drive
-
-1. **Verbesserte Dateisystemleistung**: Dev Drive verwendet das ReFS-Volume-Format, das eine verbesserte Leistung für Entwicklungsszenarien bietet. Es optimiert die Dateisystemoperationen, was zu schnelleren Lese- und Schreibgeschwindigkeiten, geringerer Dateifragmentierung und verbesserter Datenintegrität führt.
-
-2. **Einfache Einrichtung und Konfiguration**: Das Einrichten eines Dev Drive ist ein unkomplizierter Prozess. Das Windows 11-Betriebssystem bietet eine einfache Schnittstelle zum Erstellen und Konfigurieren Ihres Dev-Laufwerks entsprechend Ihren Anforderungen. Sie können den Leistungsmodus für Microsoft Defender Antivirus als vertrauenswürdig einstufen, benutzerdefinierte Filter anwenden und Antworten auf häufig gestellte Fragen finden, um eine reibungslose Einrichtung zu gewährleisten.
-
-3. **Dedizierter Speicherplatz für Projekte**: Dev Drive bietet einen dedizierten Speicherplatz für Ihre Projektdateien und Git-Repositories. Diese Trennung ermöglicht es Ihnen, Ihre Entwicklungsressourcen organisiert und leicht zugänglich zu halten. Wenn Sie Ihre Projekte auf einem Dev Drive speichern, können Sie eine bessere Leistung und eine effiziente Zusammenarbeit mit Ihrem Team sicherstellen.
-
-______
-
-## Fazit
-
-Zusammenfassend lässt sich sagen, dass Dev Home und Dev Drive unverzichtbare Tools für Windows-Entwickler sind. Dev Home fungiert als Kontrollzentrum und bietet ein anpassbares Dashboard, Funktionen zur Maschinenkonfiguration, GitHub-Integration und die Möglichkeit, ein Dev Drive zur Verbesserung der Speicherleistung zu erstellen. Dev Drive hingegen bietet erweiterte Speicherfunktionen, die speziell auf Entwicklungsszenarien zugeschnitten sind. Durch den Einsatz dieser Tools können Sie Ihren Entwicklungsworkflow optimieren, die Produktivität steigern und bessere Ergebnisse erzielen.
-
-## Referenzen
-- [Microsoft Documentation: Dev Home](https://learn.microsoft.com/en-us/windows/dev-home/?WT.mc_id=windows-c9-niner)
-- [Microsoft Documentation: Dev Drive](https://learn.microsoft.com/en-us/windows/dev-drive/?WT.mc_id=windows-c9-niner)
+- [Microsoft Learn: Archivierte Dev-Home-Dokumentation](https://learn.microsoft.com/en-us/previous-versions/windows/dev-home/setup)
+- [Microsoft Learn: Dev Drive unter Windows 11 einrichten](https://learn.microsoft.com/en-us/windows/dev-drive/)

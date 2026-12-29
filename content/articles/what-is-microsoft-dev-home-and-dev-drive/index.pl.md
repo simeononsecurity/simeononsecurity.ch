@@ -1,59 +1,37 @@
 ---
-title: "Odkrywanie Dev Home i Dev Drive: Usprawnienie przepływu pracy programistycznej w systemie Windows"
+title: "Koniec wsparcia Dev Home i konfiguracja Dev Drive w Windows 11"
 date: 2023-06-15
+lastmod: 2026-12-29
 toc: true
 draft: false
-description: "Odkryj, jak Dev Home i Dev Drive usprawniają pracę programistyczną w systemie Windows dzięki dostosowywanym widżetom, konfiguracji maszyn, integracji z GitHub i zoptymalizowanej pamięci masowej."
+description: "Microsoft zakończył wsparcie Dev Home w maju 2025 r. Skonfiguruj dysk deweloperski w ustawieniach Windows 11."
 tags: ["Dev Home", "Dev Drive", "Rozwój systemu Windows", "przepływ pracy deweloperskiej", "konfigurowalne widżety", "konfiguracja maszyny", "Integracja z serwisem GitHub", "zoptymalizowana pamięć masowa", "Programiści Windows", "usprawniony przepływ pracy", "zarządzanie kodem", "monitorowanie projektu", "optymalizacja pamięci masowej", "narzędzia programistyczne", "produktywność deweloperów", "Środowisko Windows", "Format woluminu ReFS", "optymalizacja wydajności", "wydajność systemu plików", "Repozytoria GitHub", "rozwiązanie pamięci masowej", "Windows 11", "zarządzanie pamięcią masową", "Efektywna współpraca", "aktywa deweloperskie", "narzędzia zwiększające produktywność", "Dokumenty programistyczne Windows", "efektywność rozwoju", "optymalizacja przepływu pracy", "Środowisko programistyczne Windows"]
 cover: "/img/cover/A_cartoon_illustration_depicting_a_developer_working.webp"
-coverAlt: "Rysunkowa ilustracja przedstawiająca dewelopera pracującego w usprawnionym i wydajnym środowisku z narzędziami Dev Home i Dev Drive."
+coverAlt: "Rysunek przedstawiający programistę podczas pracy przy komputerze."
 coverCaption: ""
 ---
 
-**Co to jest Dev Home i Dev Drive?
+Microsoft zakończył wsparcie Dev Home w maju 2025 r. Dev Drive nadal jest dostępny w Windows 11. Dysk deweloperski utworzysz w **Ustawieniach systemu Windows** bez instalowania Dev Home.
 
-Dev Home i Dev Drive to dwa potężne narzędzia dla programistów Windows, które zapewniają usprawnione i wydajne środowisko programistyczne. W tym artykule zbadamy, czym są Dev Home i Dev Drive, ich funkcje i jak mogą usprawnić przepływ pracy programistycznej.
+## Konfiguracja dysku deweloperskiego w ustawieniach Windows 11
+
+Dev Drive to wolumin oparty na systemie plików ReFS (Resilient File System), zoptymalizowany pod kątem pracy programistycznej. Potrzebujesz Windows 11 w kompilacji 22621.2338 lub nowszej, uprawnień administratora lokalnego i co najmniej 50 GB wolnego miejsca na dysku. Microsoft podaje 8 GB pamięci jako minimum i zaleca 16 GB.
+
+1. Otwórz **Ustawienia** > **System** > **Pamięć** (Storage) > **Zaawansowane ustawienia pamięci** (Advanced storage settings) > **Dyski i woluminy**. Wybierz **Utwórz dysk deweloperski**.
+2. Wybierz **Utwórz nowy dysk VHD**, aby skonfigurować wirtualny dysk twardy bez zmiany rozmiaru partycji. Wpisz nazwę, wybierz folder w swoim profilu użytkownika i ustaw pojemność na co najmniej 50 GB. Microsoft zaleca format **VHDX** i typ **Dynamicznie powiększający się**. Postępuj zgodnie z instrukcjami na ekranie, aby utworzyć wolumin.
+3. Otwórz **Ten komputer** w Eksploratorze plików i sprawdź, czy widać nowy dysk. Przechowuj na nim repozytoria kodu źródłowego, pamięci podręczne pakietów i wyniki kompilacji. Aplikacje, takie jak edytor, pozostaw na dotychczasowym dysku.
+
+Jeśli chcesz użyć partycji fizycznej, wybierz **Zmień rozmiar istniejącego woluminu**, aby zwolnić miejsce. Jeśli pojawi się opcja użycia nieprzydzielonego miejsca na dysku, możesz ją wybrać. Potrzebujesz co najmniej 50 GB nieprzydzielonego miejsca. Zrób kopię zapasową plików przed zmianą rozmiaru. Ustaw etykietę, literę dysku i rozmiar nowego woluminu. Windows oznacza nowy wolumin jako dysk deweloperski podczas formatowania. Windows nie obsługuje bezpośredniej konwersji istniejącego woluminu. Ponowne sformatowanie woluminu usuwa jego zawartość.
+
+Jeśli brakuje opcji **Utwórz dysk deweloperski**, sprawdź dostępność aktualizacji Windows i uruchom komputer ponownie. Jeśli komputer jest zarządzany przez pracodawcę, zapytaj administratora, czy zasady zezwalają na korzystanie z dysku deweloperskiego.
+
+## Do czego służył Dev Home
+
+Dev Home był pulpitem dla programistów pracujących w systemie Windows. Widżety pokazywały aktywność procesora, układu graficznego, pamięci, sieci i GitHuba. Narzędzia do konfiguracji komputera ułatwiały instalowanie aplikacji, klonowanie repozytoriów, stosowanie konfiguracji WinGet i tworzenie dysku deweloperskiego. [Nagranie z premiery w 2023 r.](https://www.youtube.com/watch?v=bC-60KNgLuE) przedstawia dawną aplikację Dev Home.
 
 {{< youtube id="bC-60KNgLuE" >}}
 
-## Dev Home: Centrum sterowania dla programistów Windows
+## Źródła
 
-Dev Home to kompleksowe centrum kontroli dla programistów Windows. Oferuje scentralizowany pulpit nawigacyjny z dostosowywanymi widżetami, umożliwiając monitorowanie projektów, zadań kodowania, zagadnień GitHub, pull requestów i nie tylko. Dzięki Dev Home można łatwo śledzić wydajność procesora CPU, GPU, pamięci i sieci.
-
-______
-
-### Kluczowe cechy Dev Home
-
-1. **Dostosowywane widżety**: Pulpit nawigacyjny Dev Home pozwala spersonalizować przestrzeń roboczą poprzez dodanie widżetów odpowiadających konkretnym potrzebom. Możesz monitorować różne aspekty przepływu pracy programistycznej, takie jak wydajność GPU, dostępne połączenia SSH, wykorzystanie pamięci, wydajność sieci i wykorzystanie procesora.
-
-2. **Konfiguracja maszyny**: Dev Home zapewnia narzędzie do konfiguracji maszyny, które upraszcza proces konfigurowania środowiska programistycznego. Niezależnie od tego, czy pracujesz na nowym urządzeniu, czy rozpoczynasz nowy projekt, Dev Home może przeprowadzić Cię przez proces konfiguracji. Możesz wybrać między kompleksowym procesem konfiguracji, używając pliku konfiguracyjnego WinGet lub wykonując określone kroki, takie jak klonowanie repozytorium Git lub instalowanie aplikacji.
-
-3. **Integracja z GitHub**: Dev Home płynnie integruje się z GitHub, umożliwiając podłączenie konta GitHub i dostęp do repozytoriów bezpośrednio z pulpitu nawigacyjnego. Rozszerzenie GitHub zapewnia konfigurowalne widżety i powiadomienia, dzięki czemu użytkownik jest na bieżąco informowany o swoich działaniach w serwisie GitHub.
-
-4. **Dev Drive**: Dev Home umożliwia utworzenie Dev Drive, dedykowanego miejsca do przechowywania plików projektu i repozytoriów Git. Pomaga to poprawić wydajność pamięci masowej projektu, zapewniając płynny i wydajny rozwój.
-
-______
-
-## Dev Drive: Ulepszona pamięć masowa dla programistów Windows
-
-Dev Drive to rozwiązanie pamięci masowej zaprojektowane specjalnie dla programistów Windows. Wykorzystuje format woluminu ReFS w celu optymalizacji wydajności systemu plików i zapewnia zaawansowane funkcje dostosowane do scenariuszy programistycznych. Konfigurując Dev Drive, można zwiększyć możliwości pamięci masowej i poprawić ogólną wydajność przepływu pracy programistycznej.
-
-______
-
-### Kluczowe funkcje Dev Drive
-
-1. **Zwiększona wydajność systemu plików**: Dev Drive wykorzystuje format woluminu ReFS, który oferuje zwiększoną wydajność w scenariuszach programistycznych. Optymalizuje on operacje systemu plików, co skutkuje większą prędkością odczytu i zapisu, mniejszą fragmentacją plików i lepszą integralnością danych.
-
-2. **Łatwa konfiguracja**: Konfiguracja Dev Drive to prosty proces. System operacyjny Windows 11 zapewnia prosty interfejs do tworzenia i konfigurowania dysku Dev Drive zgodnie z własnymi wymaganiami. Możesz wyznaczyć zaufanie do korzystania z trybu wydajności dla programu antywirusowego Microsoft Defender, zastosować niestandardowe filtry i znaleźć odpowiedzi na często zadawane pytania, aby zapewnić płynną konfigurację.
-
-3. **Dedykowana przestrzeń dyskowa dla projektów**: Dev Drive zapewnia dedykowaną przestrzeń dyskową dla plików projektów i repozytoriów Git. Ta segregacja pozwala na uporządkowanie zasobów programistycznych i łatwy dostęp do nich. Przechowywanie projektów na Dev Drive zapewnia lepszą wydajność i efektywną współpracę z zespołem.
-
-______
-
-## Wnioski
-
-Podsumowując, Dev Home i Dev Drive są niezbędnymi narzędziami dla programistów Windows. Dev Home działa jako centrum sterowania, oferując konfigurowalny pulpit nawigacyjny, możliwości konfiguracji maszyny, integrację z GitHub i możliwość tworzenia Dev Drive w celu zwiększenia wydajności pamięci masowej. Z kolei Dev Drive zapewnia ulepszone funkcje pamięci masowej specjalnie dostosowane do scenariuszy programistycznych. Wykorzystując te narzędzia, można zoptymalizować przepływ pracy programistycznej, zwiększyć produktywność i osiągnąć lepsze wyniki.
-
-## Referencje
-- [Microsoft Documentation: Dev Home](https://learn.microsoft.com/en-us/windows/dev-home/?WT.mc_id=windows-c9-niner)
-- [Microsoft Documentation: Dev Drive](https://learn.microsoft.com/en-us/windows/dev-drive/?WT.mc_id=windows-c9-niner)
+- [Microsoft Learn: Archiwalna dokumentacja Dev Home](https://learn.microsoft.com/en-us/previous-versions/windows/dev-home/setup)
+- [Microsoft Learn: Konfiguracja dysku deweloperskiego w Windows 11](https://learn.microsoft.com/en-us/windows/dev-drive/)
