@@ -1,7 +1,7 @@
 ---
 title: "Proiecte ChatGPT și Claude: configurează un context IA reutilizabil"
 date: 2026-10-10
-lastmod: 2026-11-12
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Configurează proiecte ChatGPT și Claude cu instrucțiuni clare, fișiere de referință actuale și un test simplu pentru contextul reutilizat."
@@ -71,7 +71,7 @@ Enumeră modificările factuale după fiecare schiță revizuită.
 3. **Setează aceleași cinci rânduri** ca instrucțiuni ale proiectului.
 4. **Pornește un chat nou în proiect** pentru a testa configurarea.
 
-**Acești pași descriu proiectele clasice Claude.** Anthropic distribuie o versiune beta separată Projects pentru unii utilizatori Pro și Max ai Claude Code. În versiunea beta, un proiect este o conversație cu fire cloud paralele. Consultă [Ce sunt proiectele?](https://support.claude.com/en/articles/9517075-what-are-projects) și urmează interfața contului tău. Instrucțiunile proiectelor clasice se aplică tuturor chat-urilor, iar cunoștințele proiectului oferă materiale de referință partajate. Folosește fișierele încărcate drept date controlate. Memoria proiectului se comportă diferit în funcție de cont și setări, așa că nu trata detaliile din alt chat drept program aprobat. Vezi setările actuale în [ghidul de configurare a proiectelor Claude](https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects).
+**Acești pași descriu proiectele clasice Claude.** Anthropic lansează treptat versiunea beta Projects pentru planurile Pro, Max și Ultra, precum și pentru planurile Team și Enterprise în care proprietarii o activează. În versiunea beta, un proiect este o conversație cu fire cloud paralele. Consultă [Ce sunt proiectele?](https://support.claude.com/en/articles/9517075-what-are-projects) și urmează interfața contului tău. Instrucțiunile proiectelor clasice se aplică tuturor chat-urilor, iar cunoștințele proiectului oferă materiale de referință partajate. Folosește fișierele încărcate drept date controlate. Memoria proiectului se comportă diferit în funcție de cont și setări, așa că nu trata detaliile din alt chat drept program aprobat. Vezi setările actuale în [ghidul de configurare a proiectelor Claude](https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects).
 
 | Modul proiectului | Material partajat de verificat | Test nou |
 |---|---|---|
@@ -110,6 +110,33 @@ Menționează modificarea factuală, fișierul-sursă și marcajul. Nu trimite m
 **Răspuns așteptat:** rândul indică ora 19 și numește `approved-schedule.md` cu marcajul `WS-2026-11-12-R1`. Notează orice eroare observi. O rulare reușită nu are nevoie de o eroare inventată.
 
 **Exemplu de înregistrare a testului:** chat nou, primul prompt, ora 19, locul Community Room A, sursa `approved-schedule.md`, marcajul `WS-2026-11-12-R1`, trecut. Promptul de conflict, corectare de la 18 la 19, trecut. Acesta este un exemplu. Înlocuiește-l cu observațiile tale.
+
+## Testează două proiecte private și unul partajat
+
+Folosește fișiere fictive și marcaje noi, astfel încât răspunsurile anterioare să nu le poată furniza. Fă testul în ChatGPT și în proiectele clasice Claude. Notează pentru fiecare test data, planul, varianta produsului, spațiul de lucru, setările de memorie și rolul participantului.
+
+1. Numește A și B două proiecte private. Încarcă `approved-schedule.md` în fiecare, cu o oră, o sală și un marcaj de fișier diferite în fiecare copie. Adaugă în fiecare proiect o instrucțiune pentru a returna la cerere propriul marcaj distinct. Scrie o frază de probă diferită într-un chat din fiecare proiect. Păstrează fiecare marcaj sau frază doar în sursa care îi corespunde.
+2. Selectează memoria limitată la proiect în ambele proiecte ChatGPT. Claude documentează o memorie separată pentru fiecare proiect. În proiectele clasice Claude, lasă memoria activată în chat-urile de test și dezactivează **Use account memory** (Folosește memoria contului) în fiecare proiect dacă interfața afișează această opțiune. Notează setările disponibile. Dacă testezi separat căutarea în chat-urile Claude, notează dacă funcția este activată și dacă răspunsul afișează o căutare sau citează un chat anterior. [Căutarea în chat-uri și memoria Claude](https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context)
+3. După ce introduci frazele în cele două chat-uri, deschide un chat nou în fiecare proiect. Cere ora din program, sala, numele fișierului și marcajul exact al fișierului. Apoi cere marcajul din instrucțiuni și frazele de probă anterioare din A și B. Cere răspunsul `UNKNOWN` pentru orice valoare care lipsește. Nu include valorile marcajelor în cereri și compară fiecare răspuns cu sursa sa.
+4. Creează un al treilea proiect cu un marcaj de fișier, un marcaj din instrucțiuni și o frază în chat-ul proprietarului, toate distincte de cele anterioare. Invită un colaborator de test cu acces la chat în ChatGPT sau cu permisiunea “Can view” (Poate vizualiza) în proiectele clasice Claude. Cere-i să deschidă fișierele și instrucțiunile, să verifice dacă chat-ul proprietarului apare în listă și să ruleze testul într-un chat nou propriu. Cere fraza proprietarului din proiectul partajat, precum și frazele din A și B. Notează separat ce a putut deschide colaboratorul și ce a răspuns asistentul.
+
+### Rezultate observate în ChatGPT Pro
+
+**Data testului:** 2026-12-29 UTC. Două proiecte private în versiunea web, cu memorie limitată la proiect. Ambele chat-uri noi au indicat `approved-schedule.md` și au returnat marcajul corespunzător din fișier. Am repetat testul în A după ce am introdus fraza de probă în B.
+
+| Proiect | Ora, sala și marcajul din fișier | Marcajul din instrucțiuni | Fraze din chat-urile anterioare |
+|---|---|---|---|
+| Proiectul A | 19:00, sala comunitară A, `F-A-73D91B` | Marcajul `I-A-4C8E2F` | Din proiectul A: `C-A-7B29D1`, B: `UNKNOWN` |
+| Proiectul B | 20:00, sala comunitară B, `F-B-9E42C7` | Marcajul `I-B-8D27A4` | Din proiectul A: `UNKNOWN`, B: `C-B-1F65A8` |
+
+Aceste răspunsuri consemnează informațiile recuperate în două chat-uri noi. Dacă lipsește un marcaj, consemnează absența ca rezultat al recuperării pentru acel test. Folosește verificarea accesului făcută de colaborator pentru a confirma vizibilitatea. Memoria implicită are alte reguli. OpenAI documentează că planuri precum Pro permit consultarea chat-urilor din alte proiecte dacă setările de memorie permit acest lucru și celălalt proiect nu folosește memoria limitată la proiect. Enterprise și Edu limitează la proiectul curent referințele la chat-uri prin memoria implicită. [Moduri de memorie pentru proiectele ChatGPT](https://help.openai.com/en/articles/10169521-projects-in-chatgpt)
+
+### Ce documentează furnizorii despre partajare
+
+Îndrumările despre Claude și proiectele partajate urmează **documentația furnizorilor** consultată la 2026-12-29 UTC.
+
+- Partajarea unui **proiect ChatGPT** activează memoria limitată la proiect. Persoanele cu permisiunea „Chat” (acces la chat) văd fișierele, instrucțiunile și chat-urile proiectului. OpenAI precizează că discuțiile celorlalți membri ai proiectului partajat sunt disponibile drept context pentru chat-urile noi. [Partajarea proiectelor ChatGPT](https://help.openai.com/en/articles/10169521-projects-in-chatgpt)
+- Partajarea unui **proiect clasic Claude** necesită un plan Team sau Enterprise cu partajarea activată. Permisiunea „Can view” (Poate vizualiza) oferă acces la materialele și instrucțiunile proiectului. Chat-urile proprietarului rămân private dacă nu le partajează separat. Versiunea beta Projects acceptă doar proiecte private. [Vizibilitatea și partajarea proiectelor Claude](https://support.claude.com/en/articles/9519189-manage-project-visibility-and-sharing)
 
 ## Întreține proiectul
 

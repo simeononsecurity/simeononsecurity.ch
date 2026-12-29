@@ -1,7 +1,7 @@
 ---
 title: "ChatGPT- en Claude-projecten: herbruikbare AI-context instellen"
 date: 2026-10-10
-lastmod: 2026-11-13
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Stel ChatGPT- en Claude-projecten in met gerichte instructies, actuele referentiebestanden en een eenvoudige test voor hergebruikte context."
@@ -71,11 +71,11 @@ Vermeld feitelijke wijzigingen na elk herzien concept.
 3. **Stel dezelfde vijf regels** in als projectinstructies.
 4. **Start een nieuwe chat in het project** om de instelling te testen.
 
-**Deze stappen beschrijven klassieke Claude-projecten.** Anthropic rolt een afzonderlijke Projects-bèta uit voor geselecteerde Pro- en Max-gebruikers van Claude Code. In de bèta is een project één gesprek met parallelle cloudthreads. Lees [Wat zijn Projects?](https://support.claude.com/en/articles/9517075-what-are-projects) en volg de interface van je account. Klassieke projectinstructies gelden voor alle chats en projectkennis levert gedeeld referentiemateriaal. Gebruik de geüploade bestanden als gecontroleerde feiten. Het geheugen van een project werkt per account en instelling anders. Beschouw gegevens uit een andere chat daarom niet als het goedgekeurde schema. Controleer de actuele bediening in de [handleiding voor Claude-projectinstellingen](https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects).
+**Deze stappen beschrijven klassieke Claude-projecten.** Anthropic rolt de Projects-bèta uit voor Pro, Max en Ultra, en voor Team en Enterprise als de eigenaren de bèta inschakelen. In de bèta is een project één gesprek met parallelle cloudthreads. Lees [Wat zijn Projects?](https://support.claude.com/en/articles/9517075-what-are-projects) en volg de interface van je account. Klassieke projectinstructies gelden voor alle chats en projectkennis levert gedeeld referentiemateriaal. Gebruik de geüploade bestanden als gecontroleerde feiten. Het geheugen van een project werkt per account en instelling anders. Beschouw gegevens uit een andere chat daarom niet als het goedgekeurde schema. Controleer de actuele bediening in de [handleiding voor Claude-projectinstellingen](https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects).
 
 | Projectmodus | Gedeeld materiaal om te controleren | Nieuwe test |
 |---|---|---|
-| **ChatGPT-project** | Geüploade bestanden, instructies en gekozen geheugenmodus | Nieuwe projectchat noemt de schemamarkering |
+| **Project in ChatGPT** | Geüploade bestanden, instructies en gekozen geheugenmodus | Nieuwe projectchat noemt de schemamarkering |
 | **Klassiek Claude-project** | Projectkennis en instructies voor alle chats | Nieuwe projectchat noemt de schemamarkering |
 | **Claude Projects-bèta** | Bronnen en context in het project en de cloudthreads | Nieuwe projectthread noemt de schemamarkering |
 
@@ -110,6 +110,33 @@ Noem de feitelijke wijziging, het bronbestand en de markering. Verstuur het beri
 **Verwacht antwoord:** de regel vermeldt 19.00 uur en noemt `approved-schedule.md` met markering `WS-2026-11-12-R1`. Noteer elke fout die je ziet. Een geslaagde test vereist geen verzonnen fout.
 
 **Voorbeeld van een testnotitie:** nieuwe chat, eerste prompt, tijd 19.00 uur, plaats Community Room A, bron `approved-schedule.md`, markering `WS-2026-11-12-R1`, geslaagd. Conflictprompt, 18.00 uur aangepast naar 19.00 uur, geslaagd. Dit is een voorbeeld. Vervang het door je eigen waarnemingen.
+
+## Twee privéprojecten en één gedeeld project testen
+
+Gebruik fictieve bestanden en nieuwe markeringen, zodat eerdere antwoorden ze niet kunnen leveren. Voer de test uit in ChatGPT en in klassieke Claude-projecten. Noteer voor elke testronde de datum, het abonnement, de productvariant, de werkruimte, de geheugeninstellingen en de rol van de deelnemer.
+
+1. Noem twee privéprojecten A en B. Upload naar beide projecten een kopie van `approved-schedule.md`, elk met een andere tijd, ruimte en bestandsmarkering. Geef elk project de instructie om op verzoek zijn eigen unieke markering terug te geven. Voer in één chat per project een andere testzin in. Bewaar iedere markering of zin uitsluitend in de bron waaraan je die hebt toegewezen.
+2. Kies voor beide ChatGPT-projecten geheugen dat alleen voor het eigen project geldt. Volgens de Claude-documentatie heeft elk project een apart geheugen. Laat in klassieke Claude-projecten het geheugen aan voor de testchats en schakel in elk project **Use account memory** (Accountgeheugen gebruiken) uit als je deze schakelaar ziet. Noteer welke instellingen je aantreft. Test zoeken in Claude-chats afzonderlijk. Noteer of zoeken aanstaat en of het antwoord toont dat er is gezocht of een eerdere chat citeert. [Chats zoeken en geheugen gebruiken in Claude](https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context)
+3. Open na het invoeren van beide testzinnen een nieuwe chat in elk project. Vraag naar de geplande tijd, de ruimte, de bestandsnaam en de exacte bestandsmarkering. Vraag daarna naar de instructiemarkering en de eerdere testzinnen uit A en B. Vraag om `UNKNOWN` voor ontbrekende waarden. Neem de markeringswaarden niet op in je prompts en vergelijk elk antwoord met de bijbehorende bron.
+4. Maak een derde project met een andere bestandsmarkering, instructiemarkering en testzin in een chat van de projecteigenaar. Nodig iemand uit om te testen met de rechten ‘Chat’ (Chatten) in ChatGPT of ‘Can view’ (Mag bekijken) in een klassiek Claude-project. Laat de deelnemer de bestanden en instructies openen, nagaan of de chat van de eigenaar in de lijst staat en de testvragen in een eigen nieuwe chat stellen. Vraag naar de zin van de eigenaar uit het gedeelde project en naar de zinnen uit A en B. Leg afzonderlijk vast wat de deelnemer kon openen en welk antwoord de assistent gaf.
+
+### Waarnemingen in ChatGPT Pro
+
+**Testdatum:** 2026-12-29 UTC. Twee privéprojecten in de webversie, met geheugen dat alleen voor het eigen project gold. Beide nieuwe chats noemden `approved-schedule.md` en gaven de bijbehorende bestandsmarkering terug. We herhaalden de test in A nadat we de testzin in B hadden ingevoerd.
+
+| Projectnaam | Tijdschema en bestandsmarkering | Instructiemarkering | Zinnen uit eerdere chats |
+|---|---|---|---|
+| Project A | 19.00 uur, gemeenschapsruimte A, `F-A-73D91B` | Markering `I-A-4C8E2F` | Uit A `C-A-7B29D1`, uit B `UNKNOWN` |
+| Project B | 20.00 uur, gemeenschapsruimte B, `F-B-9E42C7` | Markering `I-B-8D27A4` | Uit A `UNKNOWN`, uit B `C-B-1F65A8` |
+
+Deze antwoorden laten zien welke gegevens twee nieuwe chats ophaalden. Behandel een ontbrekende markering als uitkomst van de zoekvraag in die testronde. Gebruik de toegangscontrole door de deelnemer om te bepalen welke onderdelen zichtbaar zijn. Voor standaardgeheugen gelden andere regels. OpenAI beschrijft dat chats bij abonnementen zoals Pro naar chats in andere projecten kunnen verwijzen als de geheugeninstellingen dit toestaan en het andere project geen geheugen gebruikt dat alleen voor dat project geldt. Bij Enterprise en Edu beperkt standaardgeheugen verwijzingen naar chats tot het huidige project. [Geheugenmodi voor projecten in ChatGPT](https://help.openai.com/en/articles/10169521-projects-in-chatgpt)
+
+### Wat de aanbieders over delen documenteren
+
+De uitleg over Claude en gedeelde projecten volgt de **documentatie van de aanbieders**, gecontroleerd op 2026-12-29 UTC.
+
+- Als je een **project in ChatGPT** deelt, schakelt het over op geheugen dat alleen voor dat project geldt. Mensen met de rechten ‘Chat’ (Chatten) zien de bestanden, instructies en chats van het project. Volgens OpenAI zijn de chats van andere deelnemers in het gedeelde project beschikbaar als context voor nieuwe chats. [Projecten delen in ChatGPT](https://help.openai.com/en/articles/10169521-projects-in-chatgpt)
+- Voor het delen van een **klassiek Claude-project** heb je Team of Enterprise nodig met delen ingeschakeld. Met ‘Can view’ (Mag bekijken) heb je toegang tot de projectkennis en de instructies. De chats van de eigenaar blijven privé, tenzij de eigenaar ze afzonderlijk deelt. De Projects-bèta ondersteunt uitsluitend privéprojecten. [Zichtbaarheid en delen van projecten in Claude](https://support.claude.com/en/articles/9519189-manage-project-visibility-and-sharing)
 
 ## Het project onderhouden
 

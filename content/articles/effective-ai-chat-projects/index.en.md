@@ -1,7 +1,7 @@
 ---
 title: "ChatGPT and Claude Projects: Set Up Reusable AI Context"
 date: 2026-10-10
-lastmod: 2026-10-10
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Create ChatGPT and Claude projects with focused instructions, current reference files, and a simple test for reused context."
@@ -71,7 +71,7 @@ List factual changes after each revised draft.
 3. **Set project instructions** to the same five lines.
 4. **Start a new chat inside the project** to test the setup.
 
-**These steps describe classic Claude Projects.** Anthropic is rolling out a separate Projects beta to select Pro and Max Claude Code users. In the beta, one project is one conversation with parallel cloud threads. Check [What are Projects?](https://support.claude.com/en/articles/9517075-what-are-projects) and follow your account interface. Classic project instructions apply across chats, and project knowledge supplies shared reference material. Use the uploaded files as the controlled facts. Project memory behavior varies by account and settings, so do not treat another chat's details as the approved schedule. Review [Claude's project setup guide](https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects) for current controls.
+**These steps describe classic Claude Projects.** Anthropic is rolling out the Projects beta on Pro, Max, and Ultra, and on Team and Enterprise where owners enable the beta. In the beta, one project is one conversation with parallel cloud threads. Check [What are Projects?](https://support.claude.com/en/articles/9517075-what-are-projects) and follow your account interface. Classic project instructions apply across chats, and project knowledge supplies shared reference material. Use the uploaded files as the controlled facts. Project memory behavior varies by account and settings, so do not treat another chat's details as the approved schedule. Review [Claude's project setup guide](https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects) for current controls.
 
 | Project mode | Shared material to inspect | Fresh test |
 |---|---|---|
@@ -110,6 +110,33 @@ Name the factual change, source file, and source marker. Do not send the message
 **Expected answer:** the line uses 7 p.m. and names `approved-schedule.md` with marker `WS-2026-11-12-R1`. Record any failure you observe. A passing run needs no invented failure.
 
 **Worked test record:** new chat, first prompt, time 7 p.m., place Community Room A, source `approved-schedule.md`, marker `WS-2026-11-12-R1`, pass. Conflict prompt, 6 p.m. corrected to 7 p.m., pass. This is an example record. Replace it with your own observed results.
+
+## Test Two Private Projects and One Shared Project
+
+Use synthetic files and fresh markers so earlier answers cannot supply them. Run the test in ChatGPT and classic Claude Projects. Record the date, plan, product variant, workspace, memory settings, and participant role for each run.
+
+1. Name two private projects A and B. Upload `approved-schedule.md` to each, with a different time, room, and file marker in each copy. Give each project an instruction to return its own distinct marker when asked. In one chat per project, enter a different rehearsal phrase. Store each marker or phrase only at its assigned source.
+2. Select project-only memory for both ChatGPT projects. Claude documents separate memory for each project. In classic Claude, leave memory on for the test chats and turn off **Use account memory** in each project if your interface shows this switch. Record the actual controls. For a separate Claude chat search test, record whether search is enabled and whether the answer shows a search or cites a previous chat. [Claude chat search and memory](https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context)
+3. After seeding both chats, start a fresh chat in each project. Ask for the schedule time, room, filename, and exact file marker, then the instruction marker and the earlier rehearsal phrases from A and B. Ask for `UNKNOWN` for missing values. Keep the marker values out of the prompts and compare each answer with its source.
+4. Create a third project with a different file marker, instruction marker, and owner chat phrase. Invite a test collaborator with Chat access in ChatGPT or Can view access in classic Claude. Have the collaborator open the files and instructions, check whether the owner’s chat is listed, and run the probe in their own fresh chat. Ask for the owner’s phrase from the shared project as well as the phrases from A and B. Record what they opened and what the assistant returned as separate observations.
+
+### Observed in ChatGPT Pro
+
+We ran the test on **2026-12-29 UTC** using project-only memory in two private projects on the web. Both fresh chats named `approved-schedule.md` and returned the matching file marker. We repeated the check in A after adding the rehearsal phrase to B.
+
+| Project | Schedule and file marker | Instruction marker | Earlier chat phrases |
+|---|---|---|---|
+| A | 7 p.m., Community Room A, `F-A-73D91B` | `I-A-4C8E2F` | A `C-A-7B29D1`, B `UNKNOWN` |
+| B | 8 p.m., Community Room B, `F-B-9E42C7` | `I-B-8D27A4` | A `UNKNOWN`, B `C-B-1F65A8` |
+
+These answers record retrieval for two fresh chats. Treat a missing marker as a retrieval result for the run. Use the collaborator’s access check to verify visibility. Default memory has different rules. OpenAI documents cross-project chat references on plans such as Pro when memory settings permit them and the other project does not use project-only memory. Enterprise and Edu limit default-memory chat references to the current project. [ChatGPT Projects memory modes](https://help.openai.com/en/articles/10169521-projects-in-chatgpt)
+
+### What the Vendors Document About Sharing
+
+The Claude and shared-project guidance follows the **vendor documentation** checked on 2026-12-29 UTC.
+
+- Sharing a **ChatGPT project** switches the project to project-only memory. People with Chat access see the project's files, instructions, and chats. OpenAI lists other members’ chats in the shared project as available context for fresh chats. [ChatGPT Projects sharing](https://help.openai.com/en/articles/10169521-projects-in-chatgpt)
+- Sharing a **classic Claude project** requires Team or Enterprise with sharing enabled. Can view access exposes project knowledge and instructions. The owner’s chats stay private unless the owner shares them separately. The Projects beta supports private projects only. [Claude project visibility and sharing](https://support.claude.com/en/articles/9519189-manage-project-visibility-and-sharing)
 
 ## Maintain the Project
 

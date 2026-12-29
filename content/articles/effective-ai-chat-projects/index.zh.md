@@ -1,7 +1,7 @@
 ---
 title: "ChatGPT 和 Claude 项目：设置可复用的 AI 上下文"
 date: 2026-10-10
-lastmod: 2026-11-12
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "为 ChatGPT 和 Claude 项目设置明确的指令、最新的参考文件，并通过简单测试确认上下文是否复用。"
@@ -71,7 +71,7 @@ approved-schedule.md，修订版 1
 3. **把相同的五行内容设为项目指令。**
 4. **在项目中启动新聊天**以测试设置。
 
-**这些步骤介绍的是经典 Claude 项目。**Anthropic 正向部分 Claude Code Pro 和 Max 用户推出独立的 Projects 测试版。测试版中，一个项目对应一个包含并行云端线程的对话。请查看[什么是 Projects](https://support.claude.com/en/articles/9517075-what-are-projects)，并按账户界面操作。经典项目的指令适用于所有聊天，项目知识库则提供共享参考资料。将上传文件作为受控事实来源。项目记忆的行为因账户和设置而异，因此不要把其他聊天中的细节当作已批准的日程。请查阅[Claude 项目设置指南](https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects)，了解当前控件。
+**这些步骤介绍的是经典 Claude 项目。**Anthropic 正向 Pro、Max 和 Ultra 套餐推出项目测试版，Team 和 Enterprise 工作区的所有者也能启用测试版。测试版中，一个项目对应一个包含并行云端线程的对话。请查看[什么是 Projects](https://support.claude.com/en/articles/9517075-what-are-projects)，并按账户界面操作。经典项目的指令适用于所有聊天，项目知识库则提供共享参考资料。将上传文件作为受控事实来源。项目记忆的行为因账户和设置而异，因此不要把其他聊天中的细节当作已批准的日程。请查阅[Claude 项目设置指南](https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects)，了解当前控件。
 
 | 项目模式 | 要检查的共享材料 | 新测试 |
 |---|---|---|
@@ -110,6 +110,33 @@ approved-schedule.md，修订版 1
 **预期回答：**行文使用晚上 7 点，并引用 `approved-schedule.md` 和标记 `WS-2026-11-12-R1`。记录你观察到的任何失败。测试通过不需要编造失败。
 
 **测试记录示例：**新聊天，第一次提示，时间晚上 7 点，地点 Community Room A，来源 `approved-schedule.md`，标记 `WS-2026-11-12-R1`，通过。冲突提示将晚上 6 点改为晚上 7 点，通过。这是示例记录，请换成你自己的观察结果。
+
+## 测试两个私有项目和一个共享项目
+
+使用虚构文件和全新的标记，避免旧回答提供这些值。在 ChatGPT 和经典 Claude 项目中分别测试。每次记录日期、套餐、产品版本、工作区、记忆设置和参与者角色。
+
+1. 创建名为 A 和 B 的两个私有项目。分别上传 `approved-schedule.md`，为两份文件设置不同的时间、房间和文件标记。为每个项目添加一条指令，要求在询问时返回各自的指令标记。分别在两个项目中打开一个聊天，输入不同的演练口令。每个标记或口令只保留在指定的来源中。
+2. 在 ChatGPT 中，为两个项目选择仅限项目的记忆。Anthropic 的文档说明，Claude 的每个项目都有独立记忆。在经典 Claude 项目中，保持测试聊天的记忆开启。如果各项目界面显示 **Use account memory**（使用账户记忆），请关闭该开关。记录实际使用的设置。若单独测试 Claude 的聊天搜索，请记录搜索是否开启，以及答案是否显示搜索过程或引用以前的聊天。[Claude 聊天搜索与记忆](https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context)
+3. 在两个聊天中输入口令后，分别在每个项目中开启一个新聊天。询问日程中的时间、房间、文件名和确切的文件标记，然后询问指令标记，以及之前在 A 和 B 中输入的演练口令。要求将缺失的值写为 `UNKNOWN`。提问时不要提供标记值，并将答案与对应来源逐项核对。
+4. 创建第三个项目，使用不同的文件标记、指令标记和所有者聊天口令。在 ChatGPT 中以 “Chat”（聊天）权限邀请测试协作者，在经典 Claude 中使用 “Can view”（可查看）权限。请协作者打开文件和指令，检查列表中是否有所有者的聊天，再用自己的新聊天执行测试。除了 A 和 B 的口令，还要询问共享项目中所有者输入的口令。分别记录协作者打开了哪些内容，以及助手返回了哪些值。
+
+### ChatGPT Pro 实测结果
+
+**测试日期**为 2026-12-29（UTC）。在网页版的两个私有项目中使用仅限项目的记忆。两个新聊天都给出了文件名 `approved-schedule.md` 和对应的文件标记。在 B 中输入演练口令后，我们在 A 中重新测试。
+
+| 项目 | 日程与文件标记 | 指令标记 | 以前聊天中的口令 |
+|---|---|---|---|
+| 项目 A | 晚上 7 点，社区活动室 A，`F-A-73D91B` | 指令 `I-A-4C8E2F` | A 的口令为 `C-A-7B29D1`，B 为 `UNKNOWN` |
+| 项目 B | 晚上 8 点，社区活动室 B，`F-B-9E42C7` | 指令 `I-B-8D27A4` | A 为 `UNKNOWN`，B 的口令为 `C-B-1F65A8` |
+
+表格记录了两个新聊天检索到的内容。将缺失标记记为本次运行的检索结果。根据协作者实际打开的内容确认可见范围。默认记忆有不同的规则。OpenAI 的文档说明，Pro 等套餐在记忆设置允许，且另一项目使用的并非仅限项目的记忆时，支持跨项目引用聊天。Enterprise 和 Edu 的默认记忆只引用当前项目内的聊天。[ChatGPT 项目的记忆模式](https://help.openai.com/en/articles/10169521-projects-in-chatgpt)
+
+### 官方文档中的共享规则
+
+Claude 和共享项目的说明依据的是 2026-12-29（UTC）核对过的**官方文档**。
+
+- 共享 **ChatGPT 项目**后，项目会切换为仅限项目的记忆。拥有 “Chat”（聊天）权限的成员能看到项目的文件、指令和聊天。OpenAI 将同一共享项目中其他成员的聊天列为新聊天可用的上下文。[ChatGPT 项目共享](https://help.openai.com/en/articles/10169521-projects-in-chatgpt)
+- 共享**经典 Claude 项目**需要使用已启用共享的 Team 或 Enterprise 套餐。拥有 “Can view”（可查看）权限的成员能看到项目知识库和指令。所有者的聊天保持私有，直到所有者单独分享。项目测试版只支持私有项目。[Claude 项目可见范围和共享](https://support.claude.com/en/articles/9519189-manage-project-visibility-and-sharing)
 
 ## 维护项目
 

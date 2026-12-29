@@ -1,7 +1,7 @@
 ---
 title: "Progetti ChatGPT e Claude: configura un contesto IA riutilizzabile"
 date: 2026-10-10
-lastmod: 2026-11-12
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Configura progetti ChatGPT e Claude con istruzioni mirate, file di riferimento aggiornati e un semplice test del contesto riutilizzato."
@@ -71,7 +71,7 @@ Elenca le modifiche fattuali dopo ogni bozza rivista.
 3. **Imposta le stesse cinque righe** come istruzioni del progetto.
 4. **Avvia una nuova chat nel progetto** per verificare la configurazione.
 
-**Questi passaggi descrivono i progetti Claude classici.** Anthropic sta distribuendo una beta separata di Projects ad alcuni utenti Pro e Max di Claude Code. Nella beta, un progetto è una conversazione con thread cloud paralleli. Consulta [Cosa sono i progetti](https://support.claude.com/en/articles/9517075-what-are-projects) e segui l’interfaccia del tuo account. Le istruzioni dei progetti classici valgono per tutte le chat e le conoscenze del progetto forniscono riferimenti condivisi. Usa i file caricati come fatti controllati. Il funzionamento della memoria del progetto varia in base all’account e alle impostazioni, quindi non considerare i dettagli di un’altra chat come il programma approvato. Consulta la [guida alla configurazione dei progetti Claude](https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects) per i controlli attuali.
+**Questi passaggi descrivono i progetti Claude classici.** Anthropic sta distribuendo la versione beta di Projects per i piani Pro, Max e Ultra e per i piani Team ed Enterprise in cui i proprietari la attivano. Nella beta, un progetto è una conversazione con thread cloud paralleli. Consulta [Cosa sono i progetti](https://support.claude.com/en/articles/9517075-what-are-projects) e segui l’interfaccia del tuo account. Le istruzioni dei progetti classici valgono per tutte le chat e le conoscenze del progetto forniscono riferimenti condivisi. Usa i file caricati come fatti controllati. Il funzionamento della memoria del progetto varia in base all’account e alle impostazioni, quindi non considerare i dettagli di un’altra chat come il programma approvato. Consulta la [guida alla configurazione dei progetti Claude](https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects) per i controlli attuali.
 
 | Modalità del progetto | Materiale condiviso da controllare | Nuovo test |
 |---|---|---|
@@ -110,6 +110,33 @@ Indica la modifica fattuale, il file fonte e il marcatore. Non inviare il messag
 **Risposta attesa:** la riga indica le 19 e nomina `approved-schedule.md` con il marcatore `WS-2026-11-12-R1`. Registra ogni errore osservato. Un test superato non richiede un errore inventato.
 
 **Esempio di registrazione del test:** nuova chat, primo prompt, ora 19, luogo Community Room A, fonte `approved-schedule.md`, marcatore `WS-2026-11-12-R1`, superato. Prompt di conflitto, correzione dalle 18 alle 19, superato. Questo è un esempio. Sostituiscilo con le tue osservazioni.
+
+## Verificare due progetti privati e uno condiviso
+
+Usa file fittizi e marcatori nuovi, così le risposte precedenti non potranno fornirli. Esegui il test in ChatGPT e nei progetti classici di Claude. Annota data, piano, variante del prodotto, spazio di lavoro, impostazioni della memoria e ruolo di chi partecipa a ogni prova.
+
+1. Chiama A e B due progetti privati. Carica `approved-schedule.md` in entrambi, con un orario, una sala e un marcatore del file diversi in ciascuna copia. Aggiungi a ogni progetto un’istruzione per restituire un proprio marcatore distinto su richiesta. Scrivi una frase di prova diversa in una chat di ciascun progetto. Conserva ogni marcatore o frase solo nella fonte corrispondente.
+2. Seleziona la memoria limitata al progetto per entrambi i progetti in ChatGPT. Claude documenta una memoria separata per ogni progetto. Nei progetti classici di Claude, lascia attiva la memoria nelle chat di prova e disattiva **Use account memory** (Usa la memoria dell’account) in ogni progetto se l’interfaccia mostra questa opzione. Annota le impostazioni disponibili. Se verifichi separatamente la ricerca nelle chat di Claude, annota se è attiva e se la risposta mostra una ricerca o cita una chat precedente. [Ricerca nelle chat e memoria di Claude](https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context)
+3. Dopo aver inserito le frasi nelle due chat, apri una nuova chat in ciascun progetto. Chiedi orario, sala, nome del file e marcatore esatto del file. Poi chiedi il marcatore delle istruzioni e le frasi di prova precedenti di A e B. Chiedi di rispondere `UNKNOWN` se manca un valore. Ometti i valori dei marcatori dalle richieste e confronta ogni risposta con la fonte corrispondente.
+4. Crea un terzo progetto con un marcatore del file, un marcatore delle istruzioni e una frase nella chat del proprietario, tutti diversi dai precedenti. Invita un collaboratore di prova con accesso alla chat in ChatGPT o permesso “Can view” (Può visualizzare) nei progetti classici di Claude. Chiedigli di aprire file e istruzioni, controllare se la chat del proprietario compare nell’elenco ed eseguire il test in una nuova chat tutta sua. Chiedi la frase del proprietario nel progetto condiviso e le frasi di A e B. Annota separatamente ciò che il collaboratore ha potuto aprire e ciò che l’assistente ha restituito.
+
+### Risultati osservati in ChatGPT Pro
+
+**Data del test:** 2026-12-29 UTC. Due progetti privati sul web, con memoria limitata al progetto. Entrambe le nuove chat hanno indicato `approved-schedule.md` e restituito il marcatore del file corrispondente. Abbiamo ripetuto la prova in A dopo aver inserito la frase di prova in B.
+
+| Progetto | Orario e marcatore del file | Marcatore delle istruzioni | Frasi delle chat precedenti |
+|---|---|---|---|
+| Progetto A | 19:00, sala comunitaria A, `F-A-73D91B` | Marcatore `I-A-4C8E2F` | Dal progetto A: `C-A-7B29D1`, B: `UNKNOWN` |
+| Progetto B | 20:00, sala comunitaria B, `F-B-9E42C7` | Marcatore `I-B-8D27A4` | Dal progetto A: `UNKNOWN`, B: `C-B-1F65A8` |
+
+Queste risposte registrano ciò che è stato recuperato in due nuove chat. Se manca un marcatore, registralo come risultato del recupero in quella prova. Usa la verifica degli accessi svolta dal collaboratore per controllare la visibilità. La memoria predefinita segue regole diverse. OpenAI documenta che sui piani come Pro si possono consultare chat di altri progetti se le impostazioni della memoria lo consentono e l’altro progetto non usa la memoria limitata al progetto. Enterprise ed Edu limitano i riferimenti con la memoria predefinita alle chat del progetto corrente. [Modalità di memoria nei progetti ChatGPT](https://help.openai.com/en/articles/10169521-projects-in-chatgpt)
+
+### Cosa documentano i fornitori sui progetti condivisi
+
+Le indicazioni su Claude e sui progetti condivisi si basano sulla **documentazione dei fornitori** consultata il 2026-12-29 UTC.
+
+- Condividere un **progetto ChatGPT** attiva la memoria limitata al progetto. Chi ha il permesso «Chat» (accesso alla chat) vede file, istruzioni e chat del progetto. OpenAI indica che le chat degli altri membri del progetto condiviso sono disponibili come contesto per le nuove chat. [Condivisione dei progetti in ChatGPT](https://help.openai.com/en/articles/10169521-projects-in-chatgpt)
+- Condividere un **progetto Claude classico** richiede un piano Team o Enterprise con la condivisione abilitata. Il permesso «Can view» (Può visualizzare) dà accesso alle conoscenze e alle istruzioni del progetto. Le chat del proprietario restano private, a meno che non le condivida separatamente. La versione beta di Projects supporta solo progetti privati. [Visibilità e condivisione dei progetti Claude](https://support.claude.com/en/articles/9519189-manage-project-visibility-and-sharing)
 
 ## Gestire il progetto
 

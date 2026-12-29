@@ -1,7 +1,7 @@
 ---
 title: "Projectes de ChatGPT i Claude: configura un context d’IA reutilitzable"
 date: 2026-10-10
-lastmod: 2026-11-12
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Configura projectes de ChatGPT i Claude amb instruccions clares, fitxers de referència actualitzats i una prova senzilla del context reutilitzat."
@@ -71,7 +71,7 @@ Enumera els canvis factuals després de cada esborrany revisat.
 3. **Defineix les mateixes cinc línies** com a instruccions del projecte.
 4. **Inicia un xat nou dins del projecte** per provar la configuració.
 
-**Aquests passos descriuen els projectes clàssics de Claude.** Anthropic està desplegant una beta separada de Projects a alguns usuaris Pro i Max de Claude Code. A la beta, un projecte és una conversa amb fils paral·lels al núvol. Consulta [Què són els projectes?](https://support.claude.com/en/articles/9517075-what-are-projects) i segueix la interfície del teu compte. Les instruccions dels projectes clàssics s’apliquen a tots els xats, i el coneixement del projecte aporta material de referència compartit. Utilitza els fitxers pujats com a dades controlades. El funcionament de la memòria del projecte depèn del compte i de la configuració, així que no tractis els detalls d’un altre xat com el calendari aprovat. Consulta la [guia de configuració de projectes de Claude](https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects) per veure les opcions actuals.
+**Aquests passos descriuen els projectes clàssics de Claude.** Anthropic està desplegant la versió beta de Projects als plans Pro, Max i Ultra, i als plans Team i Enterprise quan les persones propietàries l’activen. A la beta, un projecte és una conversa amb fils paral·lels al núvol. Consulta [Què són els projectes?](https://support.claude.com/en/articles/9517075-what-are-projects) i segueix la interfície del teu compte. Les instruccions dels projectes clàssics s’apliquen a tots els xats, i el coneixement del projecte aporta material de referència compartit. Utilitza els fitxers pujats com a dades controlades. El funcionament de la memòria del projecte depèn del compte i de la configuració, així que no tractis els detalls d’un altre xat com el calendari aprovat. Consulta la [guia de configuració de projectes de Claude](https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects) per veure les opcions actuals.
 
 | Mode del projecte | Material compartit que cal revisar | Prova nova |
 |---|---|---|
@@ -110,6 +110,33 @@ Indica el canvi factual, el fitxer font i el marcador. No enviïs el missatge.
 **Resposta esperada:** la línia indica les 19 h i anomena `approved-schedule.md` amb el marcador `WS-2026-11-12-R1`. Anota qualsevol error que observis. Una prova superada no necessita cap error inventat.
 
 **Exemple de registre de prova:** xat nou, primer prompt, hora 19 h, lloc Community Room A, font `approved-schedule.md`, marcador `WS-2026-11-12-R1`, superada. Prompt de conflicte, correcció de les 18 h a les 19 h, superada. Aquest és un exemple. Substitueix-lo per les teves observacions.
+
+## Prova dos projectes privats i un de compartit
+
+Fes servir fitxers ficticis i marcadors nous perquè les respostes anteriors no els puguin proporcionar. Fes la prova a ChatGPT i als projectes clàssics de Claude. Anota la data, el pla, la variant del producte, l’espai de treball, els ajustos de memòria i el rol de la persona participant en cada prova.
+
+1. Anomena A i B dos projectes privats. Puja `approved-schedule.md` a cadascun, amb una hora, una sala i un marcador de fitxer diferents a cada còpia. Dona a cada projecte una instrucció perquè retorni el seu propi marcador quan l’hi demanis. Escriu una frase d’assaig diferent en un xat de cada projecte. Desa cada marcador o frase només a la font que li correspon.
+2. Tria la memòria exclusiva del projecte per a tots dos projectes de ChatGPT. Claude documenta una memòria separada per a cada projecte. Als projectes clàssics de Claude, deixa la memòria activada als xats de prova i desactiva **Use account memory** (Fes servir la memòria del compte) a cada projecte si la interfície mostra aquesta opció. Anota els ajustos que tens disponibles. Si fas una prova separada de cerca de xats a Claude, anota si la cerca està activada i si la resposta mostra una cerca o cita un xat anterior. [Cerca de xats i memòria de Claude](https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context)
+3. Després d’escriure les frases als dos xats, obre un xat nou a cada projecte. Demana l’hora, la sala, el nom del fitxer i el marcador exacte del fitxer, i després el marcador de les instruccions i les frases d’assaig anteriors dels projectes A i B. Demana que respongui `UNKNOWN` si falta cap valor. No incloguis els valors dels marcadors a les peticions i compara cada resposta amb la font corresponent.
+4. Crea un tercer projecte amb un marcador de fitxer, un marcador d’instruccions i una frase al xat de la persona propietària diferents dels anteriors. Convida una persona col·laboradora de prova amb accés de xat a ChatGPT o permís “Can view” (Pot veure) als projectes clàssics de Claude. Demana-li que obri els fitxers i les instruccions, comprovi si el xat de la persona propietària surt a la llista i faci la prova en un xat nou propi. Demana la frase de la persona propietària del projecte compartit i les frases d’A i B. Anota per separat què ha pogut obrir i què ha respost l’assistent.
+
+### Resultats observats a ChatGPT Pro
+
+**Data de la prova:** 2026-12-29 UTC. Dos projectes privats al web, amb memòria exclusiva del projecte. Tots dos xats nous han esmentat `approved-schedule.md` i han retornat el marcador de fitxer corresponent. Vam repetir la prova a A després d’introduir la frase d’assaig a B.
+
+| Projecte | Horari i marcador del fitxer | Marcador de les instruccions | Frases dels xats anteriors |
+|---|---|---|---|
+| Projecte A | 19 h, sala comunitària A, `F-A-73D91B` | Marcador `I-A-4C8E2F` | Del projecte A: `C-A-7B29D1`, B: `UNKNOWN` |
+| Projecte B | 20 h, sala comunitària B, `F-B-9E42C7` | Marcador `I-B-8D27A4` | Del projecte A: `UNKNOWN`, B: `C-B-1F65A8` |
+
+Aquestes respostes mostren què s’ha recuperat en dos xats nous. Si falta un marcador, anota-ho com a resultat de recuperació d’aquesta prova. Fes servir la comprovació d’accés de la persona col·laboradora per verificar la visibilitat. La memòria predeterminada segueix altres regles. OpenAI documenta que, en plans com Pro, es poden consultar xats d’altres projectes quan els ajustos de memòria ho permeten i l’altre projecte no fa servir la memòria exclusiva del projecte. Enterprise i Edu limiten les referències a xats amb la memòria predeterminada al projecte actual. [Modes de memòria dels projectes de ChatGPT](https://help.openai.com/en/articles/10169521-projects-in-chatgpt)
+
+### Què documenta cada proveïdor sobre els projectes compartits
+
+Les indicacions sobre Claude i els projectes compartits es basen en la **documentació dels proveïdors** consultada el 2026-12-29 UTC.
+
+- Compartir un **projecte de ChatGPT** activa la memòria exclusiva del projecte. Les persones amb permís «Chat» (accés de xat) veuen els fitxers, les instruccions i els xats del projecte. OpenAI indica que els xats dels altres membres del projecte compartit són una font de context disponible per als xats nous. [Com es comparteixen els projectes de ChatGPT](https://help.openai.com/en/articles/10169521-projects-in-chatgpt)
+- Compartir un **projecte clàssic de Claude** requereix un pla Team o Enterprise amb l’opció de compartir activada. El permís «Can view» (Pot veure) dona accés al coneixement i a les instruccions del projecte. Els xats de la persona propietària continuen sent privats, tret que els comparteixi per separat. La versió beta de Projects només admet projectes privats. [Visibilitat i compartició dels projectes de Claude](https://support.claude.com/en/articles/9519189-manage-project-visibility-and-sharing)
 
 ## Mantén el projecte
 
