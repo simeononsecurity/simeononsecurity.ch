@@ -1,6 +1,7 @@
 ---
 title: "RSA ontcijferen: Het RSA-cijferalgoritme begrijpen"
 date: 2023-06-23
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Ontdek de werking van het RSA-cijferalgoritme en het belang ervan voor veilige communicatie."
@@ -9,7 +10,7 @@ cover: "/img/cover/A_symbolic_image_representing_the_RSA_cipher_algorithm.webp"
 coverAlt: "Een symbolische afbeelding van het RSA-cijferalgoritme met slot- en sleutelsymbolen, die het concept van veilige communicatie en vercijfering weergeven."
 coverCaption: ""
 ---
- RSA: Inzicht in het RSA algoritme**.
+**RSA: Inzicht in het RSA algoritme**.
 
 RSA is een veelgebruikt versleutelingsalgoritme dat een cruciale rol speelt bij de beveiliging van gevoelige informatie die via netwerken wordt verzonden. Het is genoemd naar de uitvinders Ronald Rivest, Adi Shamir en Leonard Adleman, die het algoritme in 1977 introduceerden. RSA is een asymmetrisch versleutelingsalgoritme, wat betekent dat het een paar sleutels gebruikt, een openbare sleutel voor versleuteling en een privésleutel voor ontsleuteling. In dit artikel gaan we dieper in op de details van het RSA-cijferalgoritme, de belangrijkste onderdelen ervan, en hoe het werkt om veilige communicatie te bieden.
 
@@ -25,7 +26,7 @@ Het **RSA** algoritme is een hoeksteen van de moderne cryptografie en biedt een 
 
 ### Asymmetrische Encryptie
 
-RSA is een voorbeeld van een asymmetrisch versleutelingsalgoritme, ook bekend als openbare-sleutelcryptografie. In tegenstelling tot symmetrische encryptie, die dezelfde sleutel gebruikt voor zowel vercijfering als ontcijfering, gebruikt asymmetrische encryptie een paar wiskundig gerelateerde sleutels.
+RSA is een voorbeeld van een **asymmetrisch versleutelingsalgoritme**, ook bekend als openbare-sleutelcryptografie. In tegenstelling tot symmetrische encryptie, die dezelfde sleutel gebruikt voor zowel vercijfering als ontcijfering, gebruikt asymmetrische encryptie een paar wiskundig gerelateerde sleutels.
 
 ### Openbare sleutel en privésleutel
 
@@ -33,7 +34,7 @@ In RSA wordt de **publieke sleutel** gebruikt voor vercijfering, terwijl de corr
 
 ### Sleutelgeneratie
 
-De eerste stap in het gebruik van RSA is het genereren van een sleutel. Het proces omvat het genereren van een sleutelpaar: een openbare sleutel en een privésleutel. Het sleutelgeneratie-algoritme selecteert twee grote priemgetallen en voert verschillende wiskundige bewerkingen uit om de openbare en de privésleutel af te leiden.
+De eerste stap in het gebruik van RSA is het **genereren van een sleutel**. Het proces omvat het genereren van een sleutelpaar: een openbare sleutel en een privésleutel. Het sleutelgeneratie-algoritme selecteert twee grote priemgetallen en voert verschillende wiskundige bewerkingen uit om de openbare en de privésleutel af te leiden.
 
 ### Stappen van het RSA-algoritme
 
@@ -72,7 +73,7 @@ RSA is wijd verbreid vanwege zijn robuustheid en veiligheid. Zoals elk cryptogra
 ### Sterke punten van RSA
 
 1. **Veiligheid**: RSA biedt een sterke beveiliging, vertrouwend op de moeilijkheid om grote getallen te ontbinden.
-2. **A-symmetrisch: Het gebruik van publieke en private sleutels maakt veilige communicatie mogelijk zonder de noodzaak om een geheime sleutel te delen.
+2. **A-symmetrisch**: Het gebruik van publieke en private sleutels maakt veilige communicatie mogelijk zonder de noodzaak om een geheime sleutel te delen.
 
 ### Zwakke punten van RSA
 
@@ -95,7 +96,9 @@ RSA wordt ook gebruikt voor **digitale handtekeningen**. Door een wiskundige bew
 
 ### Veilig surfen op het web
 
-Het veilige communicatieprotocol **HTTPS** (Hypertext Transfer Protocol Secure) vertrouwt op RSA voor veilig surfen op het web. RSA-codering beveiligt de verbinding tussen de webserver en de browser van de gebruiker en beschermt gevoelige informatie zoals inloggegevens en creditcardgegevens.
+Wanneer een **HTTPS**-server zich in TLS 1.3 met een RSA-certificaat authenticeert, maakt de server tijdens de handshake een **RSA-PSS**-handtekening. Je browser controleert de handtekening met de openbare sleutel uit het servercertificaat om vast te stellen dat de server de bijbehorende privésleutel bezit.
+
+TLS 1.3 gebruikt **symmetrische geauthenticeerde versleuteling**, zoals AES-GCM, met afgeleide verkeerssleutels om HTTP-gegevens zoals inloggegevens en betaalgegevens te beschermen. TLS 1.3 heeft RSA-sleuteltransport afgeschaft. Zie [de TLS 1.3-specificatie (RFC 8446)](https://www.rfc-editor.org/rfc/rfc8446.html).
 
 ______
 

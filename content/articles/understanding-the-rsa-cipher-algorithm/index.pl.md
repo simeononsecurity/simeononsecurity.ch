@@ -1,6 +1,7 @@
 ---
 title: "Demistyfikacja RSA: Zrozumienie algorytmu szyfru RSA"
 date: 2023-06-23
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Poznaj wewnętrzne działanie algorytmu szyfrującego RSA i jego znaczenie w bezpiecznej komunikacji."
@@ -9,7 +10,7 @@ cover: "/img/cover/A_symbolic_image_representing_the_RSA_cipher_algorithm.webp"
 coverAlt: "Symboliczny obraz przedstawiający algorytm szyfru RSA z symbolami zamka i klucza, przekazujący koncepcję bezpiecznej komunikacji i szyfrowania."
 coverCaption: ""
 ---
- RSA: Zrozumienie algorytmu szyfru RSA**
+**RSA: Zrozumienie algorytmu szyfru RSA**
 
 RSA to powszechnie stosowany algorytm szyfrowania, który odgrywa kluczową rolę w zabezpieczaniu poufnych informacji przesyłanych przez sieci. Nazwa pochodzi od jego wynalazców, Ronalda Rivesta, Adi Shamira i Leonarda Adlemana, którzy wprowadzili algorytm w 1977 roku. RSA jest asymetrycznym algorytmem szyfrowania, co oznacza, że wykorzystuje parę kluczy, klucz publiczny do szyfrowania i klucz prywatny do deszyfrowania. W tym artykule zagłębimy się w szczegóły algorytmu szyfru RSA, jego kluczowe komponenty i sposób, w jaki działa on w celu zapewnienia bezpiecznej komunikacji.
 
@@ -95,7 +96,9 @@ RSA jest również wykorzystywany do **podpisów cyfrowych**. Stosując operacj�
 
 ### Bezpieczne przeglądanie stron internetowych
 
-Bezpieczny protokół komunikacyjny **HTTPS** (Hypertext Transfer Protocol Secure) opiera się na RSA w celu bezpiecznego przeglądania stron internetowych. Szyfrowanie RSA zabezpiecza połączenie między serwerem internetowym a przeglądarką użytkownika, chroniąc poufne informacje, takie jak dane logowania i dane karty kredytowej.
+Gdy serwer **HTTPS** uwierzytelnia się w TLS 1.3 za pomocą certyfikatu RSA, składa podpis **RSA-PSS** podczas nawiązywania połączenia. Przeglądarka weryfikuje podpis kluczem publicznym z certyfikatu serwera, aby potwierdzić, że serwer ma odpowiadający mu klucz prywatny.
+
+TLS 1.3 chroni dane HTTP, takie jak dane logowania i informacje o płatnościach, za pomocą **symetrycznego szyfrowania uwierzytelnionego**, na przykład AES-GCM, oraz wyprowadzonych kluczy do ochrony ruchu. W TLS 1.3 usunięto transport kluczy za pomocą RSA. Zobacz [specyfikację TLS 1.3 (RFC 8446)](https://www.rfc-editor.org/rfc/rfc8446.html).
 
 ______
 

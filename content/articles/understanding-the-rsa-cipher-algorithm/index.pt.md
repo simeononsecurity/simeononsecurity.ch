@@ -39,7 +39,7 @@ tags:
 cover: /img/cover/A_symbolic_image_representing_the_RSA_cipher_algorithm.webp
 coverAlt: Uma imagem simbólica representando o algoritmo de cifra RSA com símbolos de cadeado e chave, transmitindo o conceito de comunicação segura e criptografia.
 coverCaption: ''
-lastmod: 2026-10-08
+lastmod: 2026-12-29
 ---
 **Desmistificando o RSA: Entendendo o Algoritmo de Cifra RSA**
 
@@ -127,7 +127,9 @@ O RSA também é usado para **assinaturas digitais**. Ao aplicar uma operação 
 
 ### Navegação Web Segura
 
-O protocolo de comunicação segura **HTTPS** (Hypertext Transfer Protocol Secure) depende do RSA para navegação web segura. A criptografia RSA protege a conexão entre o servidor web e o navegador do usuário, protegendo informações sensíveis como credenciais de login e dados de cartão de crédito.
+Quando um servidor **HTTPS** usa um certificado RSA para se autenticar no TLS 1.3, ele gera uma assinatura **RSA-PSS** durante a negociação inicial. Seu navegador verifica a assinatura com a chave pública do certificado do servidor para confirmar que o servidor possui a chave privada correspondente.
+
+O TLS 1.3 usa **criptografia simétrica autenticada**, como AES-GCM, com chaves de tráfego derivadas para proteger dados HTTP, como credenciais de login e dados de pagamento. O TLS 1.3 eliminou o transporte de chaves por RSA. Consulte a [especificação do TLS 1.3 (RFC 8446)](https://www.rfc-editor.org/rfc/rfc8446.html).
 
 ______
 

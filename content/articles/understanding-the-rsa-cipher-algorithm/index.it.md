@@ -1,6 +1,7 @@
 ---
 title: "Demistificare RSA: Comprendere l'algoritmo di cifratura RSA"
 date: 2023-06-23
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Esplorare il funzionamento interno dell'algoritmo di cifratura RSA e la sua importanza nelle comunicazioni sicure."
@@ -9,7 +10,7 @@ cover: "/img/cover/A_symbolic_image_representing_the_RSA_cipher_algorithm.webp"
 coverAlt: "Un'immagine simbolica che rappresenta l'algoritmo di cifratura RSA con i simboli del lucchetto e della chiave, trasmettendo il concetto di comunicazione sicura e di crittografia."
 coverCaption: ""
 ---
- RSA: Comprendere l'algoritmo di cifratura RSA**
+**RSA: Comprendere l'algoritmo di cifratura RSA**
 
 RSA è un algoritmo di crittografia molto diffuso che svolge un ruolo cruciale nella protezione delle informazioni sensibili trasmesse in rete. Prende il nome dai suoi inventori, Ronald Rivest, Adi Shamir e Leonard Adleman, che lo introdussero nel 1977. RSA è un algoritmo di crittografia asimmetrico, ovvero utilizza una coppia di chiavi, una pubblica per la crittografia e una privata per la decrittografia. In questo articolo approfondiremo i dettagli dell'algoritmo di cifratura RSA, i suoi componenti chiave e come funziona per garantire una comunicazione sicura.
 
@@ -95,7 +96,9 @@ RSA viene utilizzato anche per le **firme digitali**. Applicando un'operazione m
 
 ### Navigazione web sicura
 
-Il protocollo di comunicazione sicura **HTTPS** (Hypertext Transfer Protocol Secure) si basa su RSA per la navigazione sicura sul Web. La crittografia RSA protegge la connessione tra il server Web e il browser dell'utente, proteggendo le informazioni sensibili come le credenziali di accesso e i dati della carta di credito.
+Quando un server **HTTPS** si autentica con un certificato RSA in TLS 1.3, genera una firma **RSA-PSS** durante la negoziazione iniziale. Il browser verifica la firma con la chiave pubblica del certificato del server per accertare che il server possieda la chiave privata corrispondente.
+
+TLS 1.3 protegge i dati HTTP, come le credenziali di accesso e i dati di pagamento, con la **cifratura simmetrica autenticata**, per esempio AES-GCM, e con chiavi di traffico derivate. TLS 1.3 ha eliminato il trasporto delle chiavi tramite RSA. Vedi [la specifica di TLS 1.3 (RFC 8446)](https://www.rfc-editor.org/rfc/rfc8446.html).
 
 ______
 

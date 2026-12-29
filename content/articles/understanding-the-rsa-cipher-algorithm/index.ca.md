@@ -39,7 +39,7 @@ tags:
 cover: /img/cover/A_symbolic_image_representing_the_RSA_cipher_algorithm.webp
 coverAlt: Una imatge simbòlica que representa l'algorisme de xifrat RSA amb símbols de cadenat i clau, transmetent el concepte de comunicació segura i xifrat.
 coverCaption: ''
-lastmod: 2026-10-08
+lastmod: 2026-12-29
 ---
 **Desxifrant RSA: Comprendre l'algorisme de xifrat RSA**
 
@@ -127,7 +127,9 @@ RSA també s'utilitza per a **signatures digitals**. Aplicant una operació mate
 
 ### Navegació web segura
 
-El protocol de comunicació segura **HTTPS** (Hypertext Transfer Protocol Secure) depèn de RSA per a la navegació web segura. El xifrat RSA assegura la connexió entre el servidor web i el navegador de l'usuari, protegint informació sensible com credencials d'inici de sessió i dades de targetes de crèdit.
+Quan un servidor **HTTPS** s’autentica amb un certificat RSA en TLS 1.3, genera una signatura **RSA-PSS** durant la negociació inicial. El navegador comprova la signatura amb la clau pública del certificat del servidor per verificar que el servidor té la clau privada corresponent.
+
+TLS 1.3 fa servir **xifratge simètric autenticat**, com ara AES-GCM, amb claus de trànsit derivades per protegir dades HTTP com les credencials d’accés i les dades de pagament. TLS 1.3 va eliminar el transport de claus amb RSA. Consulteu l’[RFC 8446 sobre TLS 1.3](https://www.rfc-editor.org/rfc/rfc8446.html).
 
 ______
 

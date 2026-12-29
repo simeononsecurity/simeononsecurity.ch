@@ -1,7 +1,7 @@
 ---
 title: "Demystifying RSA: Understanding the RSA Cipher Algorithm"
 date: 2023-06-23
-lastmod: 2026-10-11
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Explore the inner workings of the RSA cipher algorithm and its importance in secure communication."
@@ -96,7 +96,9 @@ RSA is also used for **digital signatures**. By applying a mathematical operatio
 
 ### Secure Web Browsing
 
-The secure communication protocol **HTTPS** (Hypertext Transfer Protocol Secure) relies on RSA for secure web browsing. RSA encryption secures the connection between the web server and the user's browser, protecting sensitive information such as login credentials and credit card details.
+When an **HTTPS** server authenticates with an RSA certificate in TLS 1.3, the server uses an **RSA-PSS** signature during the handshake. Your browser checks the signature with the public key in the server’s certificate to verify the server holds the matching private key.
+
+TLS 1.3 uses **symmetric authenticated encryption**, such as AES-GCM, with derived traffic keys to protect HTTP data like login credentials and payment details. TLS 1.3 removed RSA key transport. See [the TLS 1.3 specification (RFC 8446)](https://www.rfc-editor.org/rfc/rfc8446.html).
 
 ______
 
@@ -129,4 +131,3 @@ References:
 - [National Institute of Standards and Technology (NIST)](https://www.nist.gov/)
 - [Federal Information Processing Standards (FIPS)](https://www.nist.gov/federal-information-processing-standards-fips)
 - [eIDAS Regulation](https://ec.europa.eu/digital-single-market/en/trust-services-and-eid)
-lastmod: 2026-10-11

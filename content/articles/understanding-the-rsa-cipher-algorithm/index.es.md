@@ -1,6 +1,7 @@
 ---
 title: "Desmitificando RSA: Comprender el algoritmo de cifrado RSA"
 date: 2023-06-23
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Explore el funcionamiento interno del algoritmo de cifrado RSA y su importancia en la comunicación segura."
@@ -9,7 +10,7 @@ cover: "/img/cover/A_symbolic_image_representing_the_RSA_cipher_algorithm.webp"
 coverAlt: "Imagen simbólica que representa el algoritmo de cifrado RSA con símbolos de cerradura y llave, que transmite el concepto de comunicación segura y cifrado."
 coverCaption: ""
 ---
- RSA: Entendiendo el Algoritmo de Cifrado RSA**
+**RSA: Entendiendo el Algoritmo de Cifrado RSA**
 
 RSA es un algoritmo de cifrado ampliamente utilizado que desempeña un papel crucial en la seguridad de la información confidencial transmitida a través de redes. Debe su nombre a sus inventores, Ronald Rivest, Adi Shamir y Leonard Adleman, que introdujeron el algoritmo en 1977. RSA es un algoritmo de cifrado asimétrico, lo que significa que utiliza un par de claves, una clave pública para el cifrado y una clave privada para el descifrado. En este artículo, profundizaremos en los detalles del algoritmo de cifrado RSA, sus componentes clave y cómo funciona para proporcionar una comunicación segura.
 
@@ -95,7 +96,9 @@ RSA también se utiliza para **firmas digitales**. Aplicando una operación mate
 
 ### Navegación Web Segura
 
-El protocolo de comunicación segura **HTTPS** (Hypertext Transfer Protocol Secure) se basa en RSA para la navegación web segura. La encriptación RSA asegura la conexión entre el servidor web y el navegador del usuario, protegiendo información sensible como las credenciales de acceso y los datos de la tarjeta de crédito.
+Cuando un servidor **HTTPS** se autentica con un certificado RSA en TLS 1.3, genera una firma **RSA-PSS** durante la negociación inicial. Tu navegador comprueba la firma con la clave pública del certificado del servidor para verificar que el servidor posee la clave privada correspondiente.
+
+TLS 1.3 utiliza **cifrado autenticado simétrico**, como AES-GCM, con claves de tráfico derivadas para proteger datos HTTP como las credenciales de acceso y los datos de pago. TLS 1.3 eliminó el transporte de claves con RSA. Consulta la [especificación de TLS 1.3 (RFC 8446)](https://www.rfc-editor.org/rfc/rfc8446.html).
 
 ______
 

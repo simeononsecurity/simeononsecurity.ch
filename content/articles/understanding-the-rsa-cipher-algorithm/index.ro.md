@@ -1,6 +1,7 @@
 ---
 title: "Demistificarea RSA: Înțelegerea algoritmului de cifrare RSA"
 date: 2023-06-23
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Explorați mecanismele interne ale algoritmului de cifrare RSA și importanța acestuia în comunicarea securizată."
@@ -9,7 +10,7 @@ cover: "/img/cover/A_symbolic_image_representing_the_RSA_cipher_algorithm.webp"
 coverAlt: "O imagine simbolică reprezentând algoritmul de cifrare RSA cu simboluri de blocare și cheie, care transmite conceptul de comunicare și criptare sigură."
 coverCaption: ""
 ---
- RSA: Înțelegerea algoritmului de cifrare RSA**
+**RSA: Înțelegerea algoritmului de cifrare RSA**
 
 RSA este un algoritm de criptare utilizat pe scară largă, care joacă un rol crucial în securizarea informațiilor sensibile transmise prin rețele. Este denumit după inventatorii săi, Ronald Rivest, Adi Shamir și Leonard Adleman, care au introdus algoritmul în 1977. RSA este un algoritm de criptare asimetrică, ceea ce înseamnă că utilizează o pereche de chei, o cheie publică pentru criptare și o cheie privată pentru decriptare. În acest articol, vom aprofunda detaliile algoritmului de cifrare RSA, componentele sale cheie și modul în care funcționează pentru a asigura o comunicare sigură.
 
@@ -95,7 +96,9 @@ RSA este, de asemenea, utilizat pentru **semnături digitale**. Prin aplicarea u
 
 ### Navigare web securizată
 
-Protocolul de comunicare securizată **HTTPS** (Hypertext Transfer Protocol Secure) se bazează pe RSA pentru navigarea sigură pe internet. Criptarea RSA securizează conexiunea dintre serverul web și browserul utilizatorului, protejând informațiile sensibile, cum ar fi datele de autentificare și detaliile cărților de credit.
+Când un server **HTTPS** se autentifică în TLS 1.3 cu un certificat RSA, acesta generează o semnătură **RSA-PSS** în timpul negocierii inițiale. Browserul verifică semnătura cu cheia publică din certificatul serverului pentru a confirma că serverul deține cheia privată corespunzătoare.
+
+TLS 1.3 protejează datele HTTP, cum ar fi datele de conectare și informațiile de plată, folosind **criptare simetrică autentificată**, de exemplu AES-GCM, cu chei de trafic derivate. TLS 1.3 a eliminat transportul cheilor prin RSA. Consultă [specificația TLS 1.3 (RFC 8446)](https://www.rfc-editor.org/rfc/rfc8446.html).
 
 ______
 

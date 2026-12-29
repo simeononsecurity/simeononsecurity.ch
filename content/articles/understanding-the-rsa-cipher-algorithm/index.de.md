@@ -1,6 +1,7 @@
 ---
 title: "Entmystifizierung von RSA: Den RSA-Verschlüsselungsalgorithmus verstehen"
 date: 2023-06-23
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Erkunden Sie die Funktionsweise des RSA-Verschlüsselungsalgorithmus und seine Bedeutung für die sichere Kommunikation."
@@ -9,7 +10,7 @@ cover: "/img/cover/A_symbolic_image_representing_the_RSA_cipher_algorithm.webp"
 coverAlt: "Ein symbolisches Bild, das den RSA-Verschlüsselungsalgorithmus mit Schloss- und Schlüsselsymbolen darstellt und das Konzept der sicheren Kommunikation und Verschlüsselung vermittelt."
 coverCaption: ""
 ---
- RSA: Den RSA-Verschlüsselungsalgorithmus verstehen**
+**RSA: Den RSA-Verschlüsselungsalgorithmus verstehen**
 
 RSA ist ein weit verbreiteter Verschlüsselungsalgorithmus, der eine entscheidende Rolle bei der Sicherung sensibler, über Netzwerke übertragener Informationen spielt. Er ist nach seinen Erfindern Ronald Rivest, Adi Shamir und Leonard Adleman benannt, die den Algorithmus 1977 vorstellten. RSA ist ein asymmetrischer Verschlüsselungsalgorithmus, d. h. er verwendet ein Schlüsselpaar, einen öffentlichen Schlüssel zur Verschlüsselung und einen privaten Schlüssel zur Entschlüsselung. In diesem Artikel werden wir uns mit den Einzelheiten des RSA-Verschlüsselungsalgorithmus, seinen Schlüsselkomponenten und seiner Funktionsweise für eine sichere Kommunikation befassen.
 
@@ -85,7 +86,7 @@ ______
 
 RSA hat in verschiedenen Anwendungen, die eine sichere Kommunikation und einen sicheren Datenschutz erfordern, breite Anwendung gefunden.
 
-## Sichere Kommunikation
+### Sichere Kommunikation
 
 RSA wird häufig für die sichere Kommunikation verwendet, z. B. für **verschlüsselte E-Mail** und **sichere Nachrichten**-Plattformen. Die von RSA bereitgestellte Verschlüsselung gewährleistet, dass nur die vorgesehenen Empfänger auf die vertraulichen Informationen zugreifen können.
 
@@ -95,7 +96,9 @@ RSA wird auch für **digitale Signaturen** verwendet. Durch Anwendung einer math
 
 ### Sicheres Web-Browsing
 
-Das sichere Kommunikationsprotokoll **HTTPS** (Hypertext Transfer Protocol Secure) stützt sich für sicheres Web-Browsing auf RSA. Die RSA-Verschlüsselung sichert die Verbindung zwischen dem Webserver und dem Browser des Benutzers und schützt sensible Informationen wie Anmeldedaten und Kreditkartendetails.
+Wenn sich ein **HTTPS**-Server in TLS 1.3 mit einem RSA-Zertifikat authentifiziert, erzeugt er beim Verbindungsaufbau eine **RSA-PSS**-Signatur. Ihr Browser prüft die Signatur mit dem öffentlichen Schlüssel aus dem Serverzertifikat. So stellt er fest, dass der Server den zugehörigen privaten Schlüssel besitzt.
+
+TLS 1.3 schützt HTTP-Daten wie Anmeldedaten und Zahlungsinformationen mit **symmetrischer authentifizierter Verschlüsselung**, etwa AES-GCM, und abgeleiteten Verkehrsschlüsseln. TLS 1.3 hat den RSA-Schlüsseltransport abgeschafft. Siehe [TLS-1.3-Spezifikation (RFC 8446)](https://www.rfc-editor.org/rfc/rfc8446.html).
 
 ______
 

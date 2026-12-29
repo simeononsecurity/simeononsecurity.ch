@@ -39,7 +39,7 @@ tags:
 cover: /img/cover/A_symbolic_image_representing_the_RSA_cipher_algorithm.webp
 coverAlt: 一幅象征RSA密码算法的图像，包含锁和钥匙符号，传达安全通信和加密的概念。
 coverCaption: ''
-lastmod: 2026-10-08
+lastmod: 2026-12-29
 ---
 **揭秘RSA：理解RSA密码算法**
 
@@ -127,7 +127,9 @@ RSA也用于**数字签名**。通过使用发送方的私钥进行数学操作�
 
 ### 安全网页浏览
 
-安全通信协议**HTTPS**（超文本传输安全协议）依赖RSA实现安全网页浏览。RSA加密保护网页服务器与用户浏览器之间的连接，保障登录凭证和信用卡信息等敏感数据的安全。
+如果 **HTTPS** 服务器在 TLS 1.3 中使用 RSA 证书进行身份验证，服务器会在握手期间生成 **RSA-PSS** 签名。浏览器使用服务器证书中的公钥验证签名，确认服务器持有对应的私钥。
+
+TLS 1.3 使用派生的流量密钥和 AES-GCM 等 **对称认证加密** 算法，保护登录凭据和支付信息等 HTTP 数据。TLS 1.3 移除了 RSA 密钥传输机制。参见 [TLS 1.3 规范（RFC 8446）](https://www.rfc-editor.org/rfc/rfc8446.html)。
 
 ______
 

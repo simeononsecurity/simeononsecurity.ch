@@ -1,6 +1,7 @@
 ---
 title: "Démystifier RSA : Comprendre l'algorithme de chiffrement RSA"
 date: 2023-06-23
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Explorer le fonctionnement interne de l'algorithme de chiffrement RSA et son importance dans la communication sécurisée."
@@ -9,7 +10,7 @@ cover: "/img/cover/A_symbolic_image_representing_the_RSA_cipher_algorithm.webp"
 coverAlt: "Image symbolique représentant l'algorithme de chiffrement RSA avec des symboles de serrure et de clé, véhiculant le concept de communication sécurisée et de chiffrement."
 coverCaption: ""
 ---
- RSA : Comprendre l'algorithme de chiffrement RSA**
+**RSA : Comprendre l'algorithme de chiffrement RSA**
 
 RSA est un algorithme de chiffrement très répandu qui joue un rôle crucial dans la sécurisation des informations sensibles transmises sur les réseaux. Il porte le nom de ses inventeurs, Ronald Rivest, Adi Shamir et Leonard Adleman, qui ont présenté l'algorithme en 1977. RSA est un algorithme de cryptage asymétrique, ce qui signifie qu'il utilise une paire de clés, une clé publique pour le cryptage et une clé privée pour le décryptage. Dans cet article, nous allons entrer dans les détails de l'algorithme de chiffrement RSA, de ses composants clés et de la manière dont il fonctionne pour assurer la sécurité des communications.
 
@@ -95,7 +96,9 @@ RSA est également utilisé pour les **signatures numériques**. En appliquant u
 
 ### Navigation Web sécurisée
 
-Le protocole de communication sécurisé **HTTPS** (Hypertext Transfer Protocol Secure) s'appuie sur le RSA pour sécuriser la navigation sur le web. Le cryptage RSA sécurise la connexion entre le serveur web et le navigateur de l'utilisateur, protégeant ainsi les informations sensibles telles que les identifiants de connexion et les détails de la carte de crédit.
+Lorsqu’un serveur **HTTPS** s’authentifie avec un certificat RSA dans TLS 1.3, il produit une signature **RSA-PSS** pendant la négociation initiale. Votre navigateur vérifie la signature avec la clé publique du certificat du serveur pour confirmer que le serveur possède la clé privée correspondante.
+
+TLS 1.3 utilise un **chiffrement symétrique authentifié**, comme AES-GCM, avec des clés de trafic dérivées pour protéger les données HTTP, dont les identifiants de connexion et les données de paiement. TLS 1.3 a supprimé le transport de clés par RSA. Consultez la [spécification de TLS 1.3 (RFC 8446)](https://www.rfc-editor.org/rfc/rfc8446.html).
 
 ______
 
