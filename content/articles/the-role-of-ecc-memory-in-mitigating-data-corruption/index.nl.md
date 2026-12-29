@@ -1,7 +1,7 @@
 ---
 title: "ECC-geheugen: datacorruptie en geheugenfouten voorkomen"
 date: 2024-03-06
-lastmod: 2026-11-14
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Ontdek hoe ECC-geheugen uw gegevens tegen fouten beschermt. Lees hoe foutdetectie en -correctie betrouwbare computersystemen ondersteunen."
@@ -15,6 +15,8 @@ De rol van ECC-geheugen bij het beperken van datacorruptie
 =========================================================
 
 ECC-geheugen speelt een belangrijke rol bij het beperken van datacorruptie en het waarborgen van de betrouwbaarheid van computersystemen. Door fouten in gegevens te detecteren en te corrigeren, voorkomt ECC-geheugen dat datacorruptie de prestaties en stabiliteit van systemen aantast. Dit artikel legt uit wat ECC-geheugen is, welke voordelen het biedt en waar het doorgaans wordt gebruikt. Ook komen de gevolgen van datacorruptie voor systemen en de mogelijke financiële impact aan bod. Verder leest u hoe ECC-geheugen fouten detecteert en corrigeert, welke praktijkvoorbeelden de werking laten zien en hoe de techniek zich verhoudt tot andere foutcorrectiemethoden. Het artikel bespreekt ook de inzet van ECC-geheugen in verschillende omgevingen, met aandacht voor servers, desktopsystemen, ingebedde systemen en IoT-apparaten. Tot slot kijken we naar toekomstige ontwikkelingen, mogelijke toepassingen in nieuwe technologieën en lopend onderzoek.
+
+Wil je de actieve geheugenmodus en foutmeldingen op je server controleren? Volg de [handleiding voor het controleren van ECC-geheugen op Linux](/articles/verify-ecc-memory-linux/).
 
 ### Belangrijkste punten
 

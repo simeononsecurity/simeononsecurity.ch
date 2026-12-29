@@ -1,7 +1,7 @@
 ---
 title: "Memoria ECC: prevenirea coruperii datelor și a erorilor de memorie"
 date: 2024-03-06
-lastmod: 2026-11-14
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Află cum memoria ECC detectează și corectează erorile și protejează datele și fiabilitatea serverelor, stațiilor de lucru și sistemelor integrate."
@@ -15,6 +15,8 @@ Rolul memoriei ECC în reducerea coruperii datelor
 =================================================
 
 Memoria ECC joacă un rol important în reducerea coruperii datelor și în asigurarea fiabilității sistemelor informatice. Prin detectarea și corectarea erorilor, aceasta limitează efectele coruperii asupra performanței și stabilității sistemului. Acest articol explică ce este memoria ECC, care sunt beneficiile și utilizările sale obișnuite. Analizează și efectele coruperii datelor și consecințele financiare, modul în care ECC detectează și corectează erorile, exemple practice și comparația cu alte tehnici de corectare. În plus, prezintă implementarea în servere, desktopuri, sisteme integrate și dispozitive IoT, precum și tendințe viitoare, aplicații posibile și cercetări în curs.
+
+Pentru a verifica modul activ al memoriei și raportarea erorilor pe serverul tău, consultă [ghidul de verificare a memoriei ECC în Linux](/articles/verify-ecc-memory-linux/).
 
 ### Idei principale
 

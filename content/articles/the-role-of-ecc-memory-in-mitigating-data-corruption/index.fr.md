@@ -1,7 +1,7 @@
 ---
 title: "Mémoire ECC : prévenir la corruption des données et les erreurs mémoire"
 date: 2024-03-06
-lastmod: 2026-11-14
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Découvrez comment la mémoire ECC protège vos données contre les erreurs. Comprenez la détection et la correction qui renforcent la fiabilité des systèmes informatiques."
@@ -15,6 +15,8 @@ Le rôle de la mémoire ECC dans la réduction de la corruption des données
 ==========================================================================
 
 La mémoire ECC joue un rôle essentiel dans la réduction de la corruption des données et la fiabilité des systèmes informatiques. En détectant et en corrigeant les erreurs dans les données, elle évite que leur corruption nuise aux performances et à la stabilité globales des systèmes. Cet article présente le fonctionnement de la mémoire ECC, ses avantages et ses applications courantes. Il examine aussi l'impact de la corruption des données sur les systèmes et ses conséquences financières possibles. Vous découvrirez comment la mémoire ECC détecte et corrige les erreurs, des études de cas illustrant son efficacité et une comparaison avec d'autres techniques de correction d'erreurs. L'article décrit également son déploiement dans divers environnements, notamment les serveurs, les ordinateurs de bureau, les systèmes embarqués et les appareils IoT. Enfin, il aborde les tendances et les évolutions futures, les applications possibles dans de nouvelles technologies et les travaux de recherche et d'innovation en cours.
+
+Pour vérifier le mode mémoire actif et les signalements d’erreurs sur votre serveur, consultez le [guide de vérification de la mémoire ECC sous Linux](/articles/verify-ecc-memory-linux/).
 
 ### Points clés
 

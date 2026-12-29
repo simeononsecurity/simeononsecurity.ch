@@ -1,7 +1,7 @@
 ---
 title: "ECC-Speicher: Datenbeschädigung und Speicherfehler verhindern"
 date: 2024-03-06
-lastmod: 2026-11-14
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Erfahren Sie, wie ECC-Speicher Ihre Daten vor Fehlern schützt. Entdecken Sie Fehlererkennung und -korrektur für zuverlässige Computersysteme."
@@ -15,6 +15,8 @@ Die Rolle von ECC-Speicher bei der Verringerung von Datenbeschädigung
 ======================================================================
 
 ECC-Speicher spielt eine wichtige Rolle dabei, Datenbeschädigung zu verringern und die Zuverlässigkeit von Computersystemen sicherzustellen. Indem ECC-Speicher Datenfehler erkennt und korrigiert, verhindert er, dass sich Datenbeschädigungen auf die Leistung und Stabilität eines Systems auswirken. Dieser Artikel erklärt das Konzept des ECC-Speichers, seine Vorteile und häufige Anwendungsbereiche. Außerdem behandelt er die Folgen von Datenbeschädigung für Systeme und mögliche finanzielle Auswirkungen. Sie erfahren, wie ECC-Speicher Fehler erkennt und korrigiert, erhalten Fallbeispiele zu seiner Wirksamkeit und sehen einen Vergleich mit anderen Fehlerkorrekturverfahren. Der Artikel beschreibt auch den Einsatz von ECC-Speicher in unterschiedlichen Umgebungen, darunter Server, Desktop-Systeme, eingebettete Systeme und IoT-Geräte. Abschließend geht es um künftige Trends und Entwicklungen, mögliche Anwendungen in neuen Technologien sowie laufende Forschung und Innovationen.
+
+Wie du den aktiven Speichermodus und die Fehlermeldungen deines Servers prüfst, zeigt die [Anleitung zur Überprüfung von ECC-Speicher unter Linux](/articles/verify-ecc-memory-linux/).
 
 ### Wichtigste Punkte
 

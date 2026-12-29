@@ -1,7 +1,7 @@
 ---
 title: "Memòria ECC: prevenir la corrupció de dades i els errors de memòria"
 date: 2024-03-06
-lastmod: 2026-11-14
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Descobreix com la memòria ECC detecta i corregeix errors i protegeix les dades i la fiabilitat de servidors, estacions de treball i sistemes integrats."
@@ -15,6 +15,8 @@ El paper de la memòria ECC en la reducció de la corrupció de dades
 =================================================================
 
 La memòria ECC té un paper important en la reducció de la corrupció de dades i en la fiabilitat dels sistemes informàtics. En detectar i corregir errors, limita l'impacte de la corrupció en el rendiment i l'estabilitat del sistema. Aquest article explica què és la memòria ECC, quins beneficis ofereix i on s'utilitza habitualment. També tracta els efectes de la corrupció i les conseqüències econòmiques, com ECC detecta i corregeix errors, exemples pràctics i la comparació amb altres tècniques de correcció. A més, presenta la implementació en servidors, ordinadors de sobretaula, sistemes integrats i dispositius IoT, així com les tendències futures, possibles aplicacions emergents i la recerca en curs.
+
+Per comprovar el mode actiu i els errors que registra el servidor, consulta la [guia per verificar la memòria ECC a Linux](/articles/verify-ecc-memory-linux/).
 
 ### Punts principals
 

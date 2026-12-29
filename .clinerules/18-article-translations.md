@@ -173,6 +173,9 @@ for an independent review of a specific English and locale snapshot.
   The check catches newly missing source-backed `coverAlt` and `coverCaption`
   fields in changed or new locale files. Unchanged legacy gaps stay in the
   repair queue. Describe the locale's actual cover when it uses different art.
+  Run the temporary candidate check without this option. Use it after
+  integration on the canonical repository bundle, where the checker resolves
+  each path against the Git baseline.
 - Translate reader-facing `genre` and `tags` values while preserving array order
   and count. Retain product names, model identifiers, and other proper nouns where
   translation would change the reference. Screen every identical source tag and

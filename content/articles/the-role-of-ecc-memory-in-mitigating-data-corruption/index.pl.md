@@ -1,7 +1,7 @@
 ---
 title: "Pamięć ECC: ochrona przed uszkodzeniem danych i błędami pamięci"
 date: 2024-03-06
-lastmod: 2026-11-14
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Dowiedz się, jak pamięć ECC chroni dane przed błędami. Poznaj sposoby wykrywania i korygowania błędów, które wspierają niezawodne działanie komputerów."
@@ -15,6 +15,8 @@ Rola pamięci ECC w ograniczaniu uszkodzeń danych
 ================================================
 
 Pamięć ECC odgrywa ważną rolę w ograniczaniu uszkodzeń danych i zapewnianiu niezawodności systemów komputerowych. Wykrywa i koryguje błędy danych, dzięki czemu pomaga zapobiegać wpływowi uszkodzeń na ogólną wydajność i stabilność systemów. W tym artykule wyjaśniamy, czym jest pamięć ECC, jakie przynosi korzyści i gdzie się ją stosuje. Omawiamy też wpływ uszkodzeń danych na systemy oraz możliwe konsekwencje finansowe. Pokazujemy, jak pamięć ECC wykrywa i koryguje błędy, przedstawiamy przykłady jej skuteczności oraz porównujemy ją z innymi metodami korekcji błędów. Opisujemy również jej zastosowanie w różnych środowiskach, w tym w serwerach, komputerach stacjonarnych, systemach wbudowanych i urządzeniach IoT. Na koniec przyglądamy się przyszłym trendom i rozwojowi pamięci ECC, możliwym zastosowaniom w nowych technologiach oraz prowadzonym badaniom i innowacjom.
+
+Aby sprawdzić aktywny tryb pamięci i raportowanie błędów na serwerze, skorzystaj z [poradnika sprawdzania pamięci ECC w systemie Linux](/articles/verify-ecc-memory-linux/).
 
 ### Najważniejsze informacje
 
