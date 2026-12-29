@@ -1,14 +1,14 @@
 ---
 title: "TrueNAS vs. Unraid: welk NAS-besturingssysteem is het beste?"
 date: 2023-02-16
-lastmod: 2026-12-29
+lastmod: 2026-11-12
 toc: true
 draft: false
 description: "Vergelijk TrueNas en Unraid op opslagontwerp, gebruiksgemak, functies, documentatie, community en geschiktheid voor je werklast."
 genre: ["Technologie", "Opslagsystemen", "Netwerkopslag", "Gegevensbeheer", "NAS-besturingssystemen", "Vergelijking", "Gegevensbescherming", "Thuisopslag", "Zakelijke opslag", "Open source"]
 tags: ["Unraid", "TrueNas", "NAS-besturingssysteem", "Vergelijking", "Gebruiksvriendelijkheid", "Functies", "Documentatie", "Community", "Open source", "Bedrijven", "Gegevensbescherming", "Prestaties", "Flexibiliteit", "Eenvoudig in gebruik", "Apps van derden", "Netwerkopslag", "RAID-technologie", "Opslagbeheer", "OpenZFS", "Thuisgebruikers", "Prijsmodel", "Cloudopslag", "Virtualisatie", "Documentatiecentrum", "Communityforum", "Geavanceerde gegevensbescherming", "Volwassen NAS OS", "Technische kennis", "IT-professionals", "Unraid versus TrueNas", "NAS-besturingssysteemvergelijking", "netwerkopslag", "Unraid-functies", "TrueNas-functies", "Unraid-documentatie", "TrueNas-documentatie", "Unraid-forum", "TrueNas-community", "Unraid-prijzen", "TrueNas-kosten", "Gebruiksvriendelijkheid van Unraid", "Gebruiksvriendelijkheid van TrueNas", "Unraid-opslagbeheer", "Geavanceerde TrueNas-bescherming", "Apps van derden voor Unraid", "TrueNas-cloudopslag", "Unraid-virtualisatie", "Zakelijke markt van TrueNas", "Unraid-RAID-technologie", "TrueNas-OpenZFS", "Thuisgebruikers van Unraid", "Volwassen TrueNas NAS", "Technische kennis van Unraid", "TrueNas-IT-professionals", "Unraid-prestaties", "TrueNas-schaalbaarheid", "Unraid-ondersteuning", "TrueNas-bestandssysteem", "Unraid-schijfbeheer", "TrueNas-opslaguitbreiding", "truenas-besturingssysteem", "truenas versus freenas versus unraid"]
 cover: "/img/cover/Two_computer_servers_facing_each_other_one_blue_one_green.webp"
-coverAlt: "Twee NAS-behuizingen met elk vier schijfsleuven en blauwe en amberkleurige indicatielampjes."
+coverAlt: "Twee servers staan tegenover elkaar, één blauw en één groen. Aan de blauwe kant staat iemand met een veiligheidshelm en -vest. Aan de groene kant zit iemand op de bank."
 coverCaption: "Kies het NAS-besturingssysteem dat bij je opslagbehoeften past."
 ---
 

@@ -1,14 +1,14 @@
 ---
 title: "TrueNAS 与 Unraid 对比：哪款 NAS 操作系统更好？"
 date: 2023-02-16
-lastmod: 2026-12-29
+lastmod: 2026-11-12
 toc: true
 draft: false
 description: "从存储设计、易用性、功能、文档、社区和工作负载适配度比较 TrueNas 与 Unraid。"
 genre: ["技术", "存储系统", "网络附加存储", "数据管理", "NAS 操作系统", "比较", "数据保护", "家庭存储", "企业存储", "开源"]
 tags: ["Unraid", "TrueNas", "NAS 操作系统", "比较", "易用性", "功能", "文档", "社区", "开源", "企业", "数据保护", "性能", "灵活性", "容易使用", "第三方应用", "网络附加存储", "RAID 技术", "存储管理", "OpenZFS", "家庭用户", "定价模式", "云存储", "虚拟化", "文档中心", "社区论坛", "高级数据保护", "成熟的 NAS 系统", "技术知识", "IT 专业人员", "Unraid 与 TrueNas", "NAS 操作系统比较", "网络附加存储", "Unraid 功能", "TrueNas 功能", "Unraid 文档", "TrueNas 文档", "Unraid 社区", "TrueNas 社区", "Unraid 价格", "TrueNas 成本", "Unraid 易用性", "TrueNas 易用性", "Unraid 存储管理", "TrueNas 高级数据保护", "Unraid 第三方应用", "TrueNas 云存储", "Unraid 虚拟化", "TrueNas 企业市场", "Unraid RAID 技术", "TrueNas OpenZFS", "Unraid 家庭用户", "成熟的 TrueNas NAS", "Unraid 技术知识", "TrueNas IT 专业人员", "Unraid 性能", "TrueNas 可扩展性", "Unraid 支持", "TrueNas 文件系统", "Unraid 磁盘管理", "TrueNas 存储扩展", "truenas 操作系统", "truenas 与 freenas 与 unraid"]
 cover: "/img/cover/Two_computer_servers_facing_each_other_one_blue_one_green.webp"
-coverAlt: "两个四盘位 NAS 机箱，分别亮着蓝色和琥珀色指示灯。"
+coverAlt: "两台服务器面对面，一台蓝色，一台绿色。蓝色一侧站着一名戴安全帽、穿安全背心的人。绿色一侧有人坐在沙发上。"
 coverCaption: "根据存储需求选择合适的 NAS 操作系统。"
 ---
 
