@@ -50,7 +50,7 @@ pvesm add pbs pbs-recovery \
 pvesm list pbs-recovery
 ~~~
 
-Find the encrypted snapshot using the expected **source VM ID and backup timestamp**. Copy its exact volume ID. Listing backups confirms datastore access. A successful restore is the check for key usability. If the list is empty, check the namespace and access rights before changing keys.
+Find the encrypted snapshot using the expected **source VM ID and backup timestamp**. Copy the full value in the **Volid** column, including the storage ID and snapshot path. This listing checks which backups your account sees. A successful restore verifies key usability. If the list is empty, check the datastore, namespace and access rights first.
 
 ## Restore to a New VM ID
 
@@ -63,7 +63,9 @@ qmrestore 'REPLACE_WITH_BACKUP_VOLUME_ID' 920 \
 qm config 920
 ~~~
 
-The [qmrestore manual](https://pve.proxmox.com/pve-docs/qmrestore.1.html) documents the disk target, new network identity, and startup options. Keep **live restore** off for this drill. Review the completed task and inspect the restored devices before boot. Disable start-at-boot for the drill and disconnect all guest network adapters, or connect them only to a lab bridge with no production uplink. Check passed-through devices and shared storage mounts before use.
+The [qmrestore manual](https://pve.proxmox.com/pve-docs/qmrestore.1.html) documents the disk target, unique Ethernet address and startup options. Keep **live restore** off for this drill. Review the completed task and inspect the restored devices before boot.
+
+Disable start-at-boot and **disconnect all guest network adapters**. Attach an adapter only if a test needs network access and you have a lab bridge with no production uplink. Check passed-through devices and shared storage mounts before use.
 
 ## Prove the Guest Works
 
