@@ -20,6 +20,10 @@ long lists and wrapped table cells sometimes look dense despite source headings
 or tables. Use task headings, shorter paragraphs, useful lists or a figure
 where readers need a visual.
 
+Measure the rendered image element separately from the article body. The
+responsive figure shortcode applies its own width limits. Record the actual
+image width and visible caption when checking labels and credits on phones.
+
 ## When to Add an Inline Image
 
 Add a `{{< figure >}}` at a section break for these cases.
