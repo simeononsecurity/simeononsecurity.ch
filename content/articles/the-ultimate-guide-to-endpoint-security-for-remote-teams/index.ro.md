@@ -1,14 +1,14 @@
 ---
 title: "Ghid de securitate a terminalelor pentru echipele la distanță"
 date: 2024-01-30
-lastmod: 2026-11-16
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Protejează terminalele la distanță prin inventarierea dispozitivelor, consolidarea securității, actualizări, MFA, criptare, EDR, politici de acces, monitorizare și planificarea răspunsului la incidente."
 genre: ["Securitatea terminalelor", "Securitatea muncii la distanță", "Ghid de securitate cibernetică", "Protecția datelor", "Practici de securitate IT", "Tendințe viitoare în securitate", "Munca la distanță în siguranță", "Prevenirea amenințărilor cibernetice", "Măsuri de confidențialitate a datelor", "Soluții de securitate IT"]
 tags: ["Securitatea terminalelor", "Muncă la distanță", "Protecția datelor", "Securitate cibernetică", "Practici recomandate de securitate", "Echipe la distanță", "Soluții de securitate IT", "Amenințări cibernetice", "Confidențialitatea datelor", "Tendințe viitoare în securitate", "Atacuri de phishing", "Prevenirea programelor malware", "Politici BYOD", "Autentificare multifactor", "Tehnici de criptare", "Măsuri de securitate a terminalelor", "Partajarea sigură a fișierelor", "Politici de securitate IT", "IA pentru securitatea terminalelor", "Conștientizare privind securitatea cibernetică", "Mediu de lucru la distanță sigur", "Platforme de protecție a terminalelor", "Instrumente EDR", "Securitatea VPN", "Provocări de securitate", "Riscurile muncii la distanță", "Instruire de securitate", "Monitorizarea securității", "Integrarea infrastructurii IT", "Politica de securitate a terminalelor"]
 cover: "/img/cover/the-ultimate-guide-to-endpoint-security-for-remote-teams.webp"
-coverAlt: "Securitatea terminalelor pentru echipele la distanță"
+coverAlt: "Un laptop și un telefon inteligent pe un birou de acasă, cu un scut albastru luminos în spatele lor."
 ---
 
 Ghidul complet de securitate a terminalelor pentru echipele la distanță

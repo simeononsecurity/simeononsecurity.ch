@@ -1,14 +1,14 @@
 ---
 title: "Guide de sécurité des terminaux pour les équipes à distance"
 date: 2024-01-30
-lastmod: 2026-11-16
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Protégez les terminaux distants grâce à l’inventaire des appareils, au durcissement, aux correctifs, à la MFA, au chiffrement, à l’EDR, aux règles d’accès, à la surveillance et à la planification des réponses."
 genre: ["Sécurité des terminaux", "Sécurité du travail à distance", "Guide de cybersécurité", "Protection des données", "Pratiques de sécurité informatique", "Tendances futures de la sécurité", "Travail à distance sécurisé", "Prévention des cybermenaces", "Mesures de confidentialité des données", "Solutions de sécurité informatique"]
 tags: ["Sécurité des terminaux", "Travail à distance", "Protection des données", "Cybersécurité", "Bonnes pratiques de sécurité", "Équipes à distance", "Solutions de sécurité informatique", "Cybermenaces", "Confidentialité des données", "Tendances futures de la sécurité", "Attaques par hameçonnage", "Prévention des logiciels malveillants", "Politiques BYOD", "Authentification multifacteur", "Techniques de chiffrement", "Mesures de sécurité des terminaux", "Partage sécurisé de fichiers", "Politiques de sécurité informatique", "IA pour la sécurité des terminaux", "Sensibilisation à la cybersécurité", "Environnement de travail à distance sécurisé", "Plateformes de protection des terminaux", "Outils EDR", "Sécurité des VPN", "Défis de sécurité", "Risques du travail à distance", "Formation à la sécurité", "Surveillance de la sécurité", "Intégration de l’infrastructure informatique", "Politique de sécurité des terminaux"]
 cover: "/img/cover/the-ultimate-guide-to-endpoint-security-for-remote-teams.webp"
-coverAlt: "Sécurité des terminaux pour les équipes à distance"
+coverAlt: "Un ordinateur portable et un smartphone sur un bureau à domicile, avec un bouclier bleu lumineux derrière eux."
 ---
 
 Le guide complet de la sécurité des terminaux pour les équipes à distance

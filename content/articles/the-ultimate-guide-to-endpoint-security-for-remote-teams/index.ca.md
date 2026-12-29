@@ -1,14 +1,14 @@
 ---
 title: "Guia de seguretat dels dispositius finals per a equips en remot"
 date: 2024-01-30
-lastmod: 2026-11-16
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Protegiu els dispositius finals amb un inventari de maquinari, reforç de la seguretat, pedaços, MFA, xifratge, EDR, polítiques d'accés, supervisió i planificació de la resposta a incidents."
 genre: ["Seguretat dels dispositius finals", "Seguretat del teletreball", "Guia de ciberseguretat", "Protecció de dades", "Pràctiques de seguretat informàtica", "Tendències futures de seguretat", "Teletreball segur", "Prevenció de ciberamenaces", "Mesures de privadesa de dades", "Solucions de seguretat informàtica"]
 tags: ["Seguretat dels dispositius finals", "Teletreball", "Protecció de dades", "Ciberseguretat", "Bones pràctiques de seguretat", "Equips en remot", "Solucions de seguretat informàtica", "Ciberamenaces", "Privadesa de dades", "Tendències futures de seguretat", "Atacs de pesca", "Prevenció de programari maliciós", "Polítiques BYOD", "Autenticació multifactor", "Tècniques de xifratge", "Mesures de seguretat dels dispositius finals", "Compartició segura de fitxers", "Polítiques de seguretat informàtica", "IA per a la seguretat dels dispositius finals", "Sensibilització sobre ciberseguretat", "Entorn de teletreball segur", "Plataformes de protecció dels dispositius finals", "Eines EDR", "Seguretat de VPN", "Reptes de seguretat", "Riscos del teletreball", "Formació de seguretat", "Supervisió de seguretat", "Integració de la infraestructura informàtica", "Política de seguretat dels dispositius finals"]
 cover: "/img/cover/the-ultimate-guide-to-endpoint-security-for-remote-teams.webp"
-coverAlt: "Seguretat dels dispositius finals per a equips en remot"
+coverAlt: "Un portàtil i un telèfon mòbil sobre un escriptori de casa, amb un escut blau lluminós al darrere."
 ---
 
 La guia completa de seguretat dels dispositius finals per a equips en remot

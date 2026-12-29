@@ -1,14 +1,14 @@
 ---
 title: "Gids voor endpointbeveiliging van teams op afstand"
 date: 2024-01-30
-lastmod: 2026-11-16
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Beveilig endpoints op afstand met een apparaatregister, hardening, patches, MFA, versleuteling, EDR, toegangsbeleid, monitoring en incidentresponsplanning."
 genre: ["Endpointbeveiliging", "Beveiliging bij werken op afstand", "Cyberbeveiligingsgids", "Gegevensbescherming", "IT-beveiligingspraktijken", "Toekomstige beveiligingstrends", "Veilig werken op afstand", "Preventie van cyberdreigingen", "Maatregelen voor gegevensprivacy", "IT-beveiligingsoplossingen"]
 tags: ["Endpointbeveiliging", "Werken op afstand", "Gegevensbescherming", "Cyberbeveiliging", "Beste beveiligingspraktijken", "Teams op afstand", "IT-beveiligingsoplossingen", "Cyberdreigingen", "Gegevensprivacy", "Toekomstige beveiligingstrends", "Phishingaanvallen", "Malwarepreventie", "BYOD-beleid", "Multifactorauthenticatie", "Versleutelingstechnieken", "Endpointbeveiligingsmaatregelen", "Veilig bestanden delen", "IT-beveiligingsbeleid", "AI voor endpointbeveiliging", "Bewustzijn van cyberbeveiliging", "Veilige werkomgeving op afstand", "Endpointbeschermingsplatforms", "EDR-hulpmiddelen", "VPN-beveiliging", "Beveiligingsuitdagingen", "Risico's van werken op afstand", "Beveiligingstraining", "Beveiligingsmonitoring", "Integratie van IT-infrastructuur", "Endpointbeveiligingsbeleid"]
 cover: "/img/cover/the-ultimate-guide-to-endpoint-security-for-remote-teams.webp"
-coverAlt: "Endpointbeveiliging voor teams op afstand"
+coverAlt: "Een laptop en smartphone op een bureau thuis, met een oplichtend blauw schild erachter."
 ---
 
 De complete gids voor endpointbeveiliging van teams op afstand

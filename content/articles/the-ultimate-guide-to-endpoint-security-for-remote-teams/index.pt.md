@@ -1,14 +1,14 @@
 ---
 title: "Guia de segurança de endpoints para equipes remotas"
 date: 2024-01-30
-lastmod: 2026-11-16
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Proteja endpoints remotos com inventário de dispositivos, fortalecimento, atualizações, MFA, criptografia, EDR, políticas de acesso, monitoramento e planejamento de resposta."
 genre: ["Segurança de endpoints", "Segurança no trabalho remoto", "Guia de cibersegurança", "Proteção de dados", "Práticas de segurança de TI", "Tendências futuras de segurança", "Trabalho remoto seguro", "Prevenção de ameaças cibernéticas", "Medidas de privacidade de dados", "Soluções de segurança de TI"]
 tags: ["Segurança de endpoints", "Trabalho remoto", "Proteção de dados", "Cibersegurança", "Boas práticas de segurança", "Equipes remotas", "Soluções de segurança de TI", "Ameaças cibernéticas", "Privacidade de dados", "Tendências futuras de segurança", "Ataques de phishing", "Prevenção contra malware", "Políticas BYOD", "Autenticação multifator", "Técnicas de criptografia", "Medidas de segurança de endpoints", "Compartilhamento seguro de arquivos", "Políticas de segurança de TI", "IA na segurança de endpoints", "Conscientização sobre cibersegurança", "Ambiente de trabalho remoto seguro", "Plataformas de proteção de endpoints", "Ferramentas EDR", "Segurança de VPN", "Desafios de segurança", "Riscos do trabalho remoto", "Treinamento de segurança", "Monitoramento de segurança", "Integração de infraestrutura de TI", "Política de segurança de endpoints"]
 cover: "/img/cover/the-ultimate-guide-to-endpoint-security-for-remote-teams.webp"
-coverAlt: "Segurança de endpoints para equipes remotas"
+coverAlt: "Um notebook e um smartphone sobre uma mesa de trabalho em casa, com um escudo azul luminoso atrás deles."
 ---
 
 O guia completo de segurança de endpoints para equipes remotas
