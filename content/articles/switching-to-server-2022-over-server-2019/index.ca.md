@@ -1,7 +1,7 @@
 ---
-title: "Per què la teva empresa hauria d'actualitzar a Windows Server 2022"
+title: "Windows Server 2019 o 2022 i quan avaluar el 2025"
 date: 2023-02-08
-lastmod: 2026-11-11
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Compara Windows Server 2022 i Server 2019 en seguretat, gestió, automatització, rendiment i planificació de l'actualització."
@@ -13,36 +13,58 @@ coverCaption: ""
 
 ## Introducció
 
-La tecnologia evoluciona, i també ho fa el programari que fem servir per gestionar les empreses. **Microsoft Windows Server** ha estat una opció popular per a les empreses durant molts anys. Amb l'arribada de **Windows Server 2022**, és hora de valorar una actualització des de Windows Server 2019. Aquest article presenta els motius per passar a Windows Server 2022.
+La tecnologia evoluciona, i també ho fa el programari que fem servir per gestionar les empreses. Microsoft Windows Server executa càrregues empresarials en diverses versions compatibles. Compareu 2019 i 2022 en seguretat, administració i capacitat abans de triar 2022 o 2025.
+
+## Trieu entre 2019, 2022 i 2025
+
+| Decisió | Quan convé | Fi del suport ampliat de Microsoft |
+| --- | --- | --- |
+| Manteniu [2019](https://learn.microsoft.com/en-us/lifecycle/products/windows-server-2019) | Una aplicació o un controlador imprescindible impedeix el canvi. Continueu aplicant pedaços i fixeu una data de migració. | 9 de gener de 2029 |
+| Passeu a [2022](https://learn.microsoft.com/en-us/lifecycle/products/windows-server-2022) | El proveïdor suporta 2022 i encara no ha certificat 2025. | 14 d’octubre de 2031 |
+| Avalueu [2025](https://learn.microsoft.com/en-us/lifecycle/products/windows-server-2025) | La càrrega, el maquinari i el proveïdor admeten la versió nova o prepareu un desplegament nou. | 14 de novembre de 2034 |
+
+[Dates de manteniment del Windows Server publicades per Microsoft](https://learn.microsoft.com/en-us/windows/release-health/windows-server-release-info#windows-server-major-versions-by-servicing-option)
 
 __________________________________________________________________________________
 
 ### Funcions de seguretat millorades
 
-Un motiu clau per actualitzar és la millora de la seguretat. Windows Server 2022 inclou **màquines virtuals protegides**, que ofereixen més protecció contra el programari maliciós i l'accés no autoritzat. També incorpora més controls de seguretat per als contenidors, com ara un control més precís de les comunicacions de xarxa i dels accessos.
+Un motiu clau per actualitzar és la millora de la seguretat. Les [màquines virtuals protegides](https://learn.microsoft.com/en-us/windows-server/security/guarded-fabric-shielded-vm/guarded-fabric-and-shielded-vms) ja existeixen al Server 2019. Per als contenidors de Windows, Server 2022 permet autenticar comptes de servei administrats de grup (gMSA) en amfitrions fora del domini amb una identitat portable.
 
-Una altra funció de seguretat important és la integració de **Microsoft Defender Advanced Threat Protection (ATP)** al sistema operatiu. Aquesta integració millora la protecció contra amenaces i programari maliciós, i ajuda a detectar-les i respondre-hi més ràpidament.
+Windows Server 2022 activa TLS 1.3 per defecte a la capa de protocol. Les aplicacions també l’han de suportar. La protecció del nucli segur depèn del maquinari, el microprogramari, els controladors i la configuració compatibles. Consulteu les [novetats del Windows Server 2022](https://learn.microsoft.com/en-us/windows-server/get-started/whats-new-in-windows-server-2022).
+
+El [Microsoft Defender per a punt de connexió](https://learn.microsoft.com/en-us/defender-endpoint/onboard-server), abans Defender ATP, ofereix detecció i resposta en 2019 i 2022. Incorporeu els servidors elegibles al servei.
 
 __________________________________________________________________________________
 
 ### Millores en gestió i automatització
 
-Windows Server 2022 també ofereix millors capacitats de gestió i automatització. Inclou una funció nova, **Windows Admin Center**, que proporciona una plataforma centralitzada per administrar els servidors. Aquesta plataforma facilita la gestió i la supervisió dels servidors, així com tasques habituals com crear i desplegar màquines virtuals.
+La consola central [Windows Admin Center](https://learn.microsoft.com/en-us/windows-server/manage/windows-admin-center/plan/installation-options) també administra Server 2019. Aquesta plataforma facilita la gestió i la supervisió dels servidors, així com tasques habituals com crear i desplegar màquines virtuals. En Server 2022 també mostra l’estat del nucli segur i permet activar les funcions compatibles.
 
-A més, el sistema permet automatitzar tasques habituals, com ara les actualitzacions de programari i les còpies de seguretat. Aquesta automatització estalvia temps i diners perquè redueix les intervencions manuals i ajuda a executar les tasques importants de manera coherent i eficient.
+Automatitzeu les actualitzacions i les còpies de seguretat en ambdues versions per reduir la feina manual i fer les operacions coherents. Aquesta automatització estalvia temps i diners perquè redueix les intervencions manuals i ajuda a executar les tasques importants de manera coherent i eficient. Proveu les actualitzacions, les còpies i la restauració a la versió de destinació.
 
 __________________________________________________________________________________
 
 ### Millores en rendiment i escalabilitat
 
-Windows Server 2022 incorpora millores de rendiment, com ara una gestió de memòria millor, temps d'inici més ràpids i menys càrrega del sistema. Això el converteix en una plataforma més eficient i fiable per a empreses de qualsevol mida.
+Microsoft indica fins a 48 TB de memòria i 2.048 nuclis lògics amb maquinari compatible amb Server 2022. Són límits de l’amfitrió. Mesureu el cabal i la latència de la vostra càrrega abans de preveure una millora de rendiment.
 
-També ofereix més escalabilitat. Admet màquines virtuals més grans i permet gestionar-ne més en un sol amfitrió. Aquestes capacitats ajuden les empreses a respondre a l'augment de les càrregues de treball i a les demandes creixents de la infraestructura.
+Per a VM grans, Microsoft indica fins a 240 processadors virtuals per VM de segona generació a Hyper-V amb Server 2019 i fins a 1.024 a Server 2022. Tots dos permeten fins a 1.024 VM en execució per servidor. Consulteu els [límits d’Hyper-V](https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/maximum-scale-limits) i del sistema convidat abans de dimensionar l’amfitrió.
 
 __________________________________________________________________________________
 
+## Comproveu la via d’actualització per rol i desplegament
+
+Per a un servidor sense clúster, Microsoft indica actualitzacions directes in situ de 2019 a 2022 o 2025 amb un suport d’instal·lació. Comproveu el rol, l’edició, el tipus d’instal·lació i l’idioma a la [matriu d’actualització](https://learn.microsoft.com/en-us/windows-server/get-started/install-upgrade-migrate).
+
+En un clúster de commutació per error, l’actualització gradual del sistema operatiu avança una versió cada vegada, de 2019 a 2022 i després a 2025. Consulteu el procediment aplicable a la [matriu de rols i característiques](https://learn.microsoft.com/en-us/windows-server/get-started/upgrade-migrate-roles-features). Feu servir les actualitzacions graduals només en càrregues aptes com l’Hyper-V en clúster o el servidor de fitxers d’escalat horitzontal. Per als clústers de commutació per error de l’Azure Local, feu servir el Lifecycle Manager.
+
+La matriu de rols indica que els servidors DNS, DHCP i web (IIS) admeten tant l’actualització in situ com la migració. Trieu la migració per traslladar el rol a un altre amfitrió.
+
+Per a Active Directory Domain Services, Microsoft prefereix [afegir un controlador de domini i degradar l’anterior](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/deploy/upgrade-domain-controllers). Per a una VM de l’Azure, seguiu el [procediment d’actualització de VM de l’Azure](https://learn.microsoft.com/en-us/azure/virtual-machines/windows-in-place-upgrade) i comproveu el requisit de discos administrats.
+
 ## Conclusió
 
-L'actualització a Windows Server 2022 ofereix avantatges en seguretat, gestió, automatització, rendiment i escalabilitat. Aquestes millores fan que sigui una plataforma més eficient i segura per a empreses de qualsevol mida, i ajuden els administradors a mantenir els sistemes protegits i en funcionament.
+Server 2022 aporta opcions de seguretat, gestió i capacitat per a les càrregues que les necessiten. Comproveu el suport de les aplicacions i prepareu la recuperació.
 
-Si encara fas servir Windows Server 2019, valora actualitzar a Windows Server 2022. Les seves millores i capacitats ajuden les empreses a satisfer les necessitats creixents de la infraestructura.
+Avalueu primer 2025 per a càrregues compatibles. Useu 2022 si la compatibilitat ho exigeix i poseu data de fi a cada excepció de 2019. Abans de programar el canvi, confirmeu la via, proveu una restauració i documenteu els criteris per tornar enrere.

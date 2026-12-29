@@ -1,7 +1,7 @@
 ---
-title: "企业为何应升级到 Windows Server 2022"
+title: "Windows Server 2019 与 2022 的比较及何时评估 2025"
 date: 2023-02-08
-lastmod: 2026-12-02
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "比较 Windows Server 2022 与 Server 2019 的安全性、管理、自动化、性能和升级规划。"
@@ -12,36 +12,58 @@ coverCaption: ""
 ---
 ## 介绍
 
-随着技术的发展，我们用来运行业务的软件也在不断演变。多年来，**Microsoft Windows Server** 一直是企业的热门选择，随着**Windows Server 2022** 的发布，是时候考虑从 Windows Server 2019 升级了。本文将全面概述企业应该升级到 Windows Server 2022 的原因。
+随着技术的发展，我们用来运行业务的软件也在不断演变。Microsoft Windows Server 有多个受支持的版本可运行业务工作负载。先比较 2019 与 2022 在安全、管理和容量方面的差异，再选择 2022 或 2025。
+
+## 在 2019、2022 和 2025 之间选择
+
+| 选择 | 适用条件 | Microsoft 延长支持结束 |
+| --- | --- | --- |
+| 保留 [2019](https://learn.microsoft.com/en-us/lifecycle/products/windows-server-2019) | 必需的应用程序或驱动程序阻碍迁移。继续打补丁并确定迁移日期。 | 2029 年 1 月 9 日 |
+| 迁移到 [2022](https://learn.microsoft.com/en-us/lifecycle/products/windows-server-2022) | 供应商支持 2022，但尚未认证 2025。 | 2031 年 10 月 14 日 |
+| 评估 [2025](https://learn.microsoft.com/en-us/lifecycle/products/windows-server-2025) | 工作负载、硬件和供应商均支持新版本，或正在规划新部署。 | 2034 年 11 月 14 日 |
+
+[Microsoft 公布的 Windows Server 维护日期](https://learn.microsoft.com/en-us/windows/release-health/windows-server-release-info#windows-server-major-versions-by-servicing-option)
 
 __________________________________________________________________________________
 
 ### 增强的安全功能
 
-升级到 Windows Server 2022 的主要原因之一是其增强的安全功能。Windows Server 2022 包括改进的安全功能，如**屏蔽虚拟机**，可更好地防止恶意软件和未经授权的访问。此外，Windows Server 2022 还包含增强的容器安全功能，如增强的网络通信控制和更好的访问控制。
+升级到 Windows Server 2022 的主要原因之一是其增强的安全功能。[屏蔽虚拟机](https://learn.microsoft.com/en-us/windows-server/security/guarded-fabric-shielded-vm/guarded-fabric-and-shielded-vms)已在 Server 2019 提供。对于 Windows 容器，Server 2022 支持通过可移植标识在未加入域的主机上使用组托管服务帐户（gMSA）进行身份验证。
 
-Windows Server 2022 的另一项重要安全功能是将**Microsoft Defender 高级威胁防护**（ATP）集成到操作系统中。这种集成提供了更强的威胁和恶意软件防护能力，以及更快速地检测和响应威胁的能力。
+Windows Server 2022 默认在协议层启用 TLS 1.3，应用程序也必须支持该协议。安全核心保护依赖兼容的硬件、固件、驱动程序和配置。参阅 [Windows Server 2022 的新增功能](https://learn.microsoft.com/en-us/windows-server/get-started/whats-new-in-windows-server-2022)。
+
+[Microsoft Defender for Endpoint](https://learn.microsoft.com/en-us/defender-endpoint/onboard-server)（原 Defender ATP）可在 2019 和 2022 上检测和响应威胁。将符合条件的服务器载入该服务。
 
 __________________________________________________________________________________
 
 ### 改进管理和自动化
 
-升级到 Windows Server 2022 的另一个原因是其改进的管理和自动化功能。Windows Server 2022 包含名为 **Windows Admin Center** 的新功能，为管理员提供集中管理平台。该平台可让管理员更轻松地管理和监控服务器，以及执行创建和部署虚拟机等常见任务。
+集中管理控制台 [Windows Admin Center](https://learn.microsoft.com/en-us/windows-server/manage/windows-admin-center/plan/installation-options) 也能管理 Server 2019。该平台可让管理员更轻松地管理和监控服务器，以及执行创建和部署虚拟机等常见任务。在 Server 2022 上还可查看安全核心状态并启用受支持的功能。
 
-除 Windows 管理中心外，Windows Server 2022 还包括改进的自动化功能，例如自动执行软件更新和备份等常见任务的功能。这种改进的自动化功能可以减少人工干预，确保关键任务始终高效地执行，从而为企业节省时间和金钱。
+在两个版本上均可自动执行更新和备份，减少手动操作并保持流程一致。这种改进的自动化功能可以减少人工干预，确保关键任务始终高效地执行，从而为企业节省时间和金钱。在目标版本上演练更新、备份和恢复。
 
 __________________________________________________________________________________
 
 ### 提高性能和可扩展性
 
-升级到 Windows Server 2022 的另一个原因是其性能和可扩展性得到了提高。Windows Server 2022 包含许多性能增强功能，例如改进的内存管理、更快的启动时间以及更低的系统开销。这些增强功能使 Windows Server 2022 成为适用于各种规模企业的更高效、更可靠的平台。
+Microsoft 列出的 Server 2022 主机上限为兼容硬件上的 48 TB 内存和 2,048 个逻辑核心。请先测量自身工作负载的吞吐量和延迟，再评估性能收益。
 
-除性能增强外，Windows Server 2022 还包括改进的可扩展性功能，如支持更大的虚拟机规模，以及在单个主机上管理更多虚拟机的能力。这种改进的可扩展性使 Windows Server 2022 成为需要支持不断增长的工作负载和对基础架构提出更高要求的企业的理想平台。
+微软列出的 Hyper-V 第 2 代虚拟机处理器上限，在 Server 2019 上为 240，在 Server 2022 上为 1,024。两个版本均支持每台主机最多运行 1,024 台虚拟机。规划主机前请核对 [Hyper-V 上限](https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/maximum-scale-limits)和来宾操作系统限制。
 
 __________________________________________________________________________________
 
+## 按角色和部署类型核对升级路径
+
+对于非群集服务器，Microsoft 列出了使用安装介质从 2019 直接就地升级到 2022 或 2025 的路径。请在[升级矩阵](https://learn.microsoft.com/en-us/windows-server/get-started/install-upgrade-migrate)中核对角色、版本、安装类型和语言。
+
+故障转移群集的操作系统滚动升级每次只能前进一个版本，依次为 2019、2022、2025。请在[角色和功能矩阵](https://learn.microsoft.com/en-us/windows-server/get-started/upgrade-migrate-roles-features)中确认适用流程。 滚动升级仅适用于符合条件的工作负载，例如群集 Hyper-V 或横向扩展文件服务器。Azure Local 上的故障转移群集使用 Lifecycle Manager。
+
+角色矩阵列出 DNS 服务器、DHCP 服务器和 Web 服务器（IIS）均支持就地升级和迁移。需要将角色转移至另一台主机时，请选择迁移。
+
+对于 Active Directory Domain Services，Microsoft 建议[添加新域控制器，然后降级旧域控制器](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/deploy/upgrade-domain-controllers)。对于 Azure VM，请遵循 [Azure VM 升级流程](https://learn.microsoft.com/en-us/azure/virtual-machines/windows-in-place-upgrade)，并核对托管磁盘要求。
+
 ## 结论
 
-总之，升级到 Windows Server 2022 可为企业带来诸多好处，包括增强的安全功能、改进的管理和自动化，以及提高的性能和可扩展性。这些增强功能使 Windows Server 2022 成为适用于各种规模企业的更高效、更安全的平台，并让希望确保系统得到保护并顺利运行的管理员高枕无忧。
+Server 2022 提供更多安全、管理和容量选项。请核对应用支持情况并准备恢复流程。
 
-如果您目前正在使用 Windows Server 2019，那么现在正是考虑升级到 Windows Server 2022 的时候。Windows Server 2022 拥有众多增强功能和改进功能，是希望将基础架构提升到新水平的企业的最佳选择。
+对于兼容的工作负载，优先评估 2025。如有兼容性要求，则选择 2022。为继续使用 2019 的每个例外设定期限。排期之前确认路径、测试恢复并记录回滚条件。
