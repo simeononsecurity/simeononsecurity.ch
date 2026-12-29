@@ -13,6 +13,11 @@ Read [Cline rule 25](../../../.clinerules/25-web-accessibility.md) for site requ
 4. Run the Lighthouse Accessibility for agents audit when available. Start a representative task from a fresh page. Find and operate controls by role and accessible name, then verify the result or state change. For example, open search, enter a query, and identify a result by its link name. Use an available browser agent or role-and-name-based browser automation. A tree inspection alone only verifies exposed semantics. [Chrome Lighthouse accessibility for agents](https://developer.chrome.com/docs/lighthouse/agentic-browsing/accessibility-for-agents)
 5. Fix the owning source when edits are in scope. Repeat the failed check and verify a neighboring state or route for shared changes. Report each barrier with the route, locale, steps, impact, and the relevant WCAG criterion when known. Record the browser, assistive technology, and audit tools used, along with checks you could not run. [Lighthouse accessibility scoring](https://developer.chrome.com/docs/lighthouse/accessibility/scoring)
 
+For a secondary WCAG checklist, use [accessibility](https://github.com/addyosmani/web-quality-skills/blob/afa8da942115f2961fdbfa80807ea0b232ff6c00/skills/accessibility/SKILL.md). For UI source
+review, use [web-design-guidelines](https://github.com/vercel-labs/agent-skills/blob/18e8440f8e9eebe072fe1617bf19af957e942a97/skills/web-design-guidelines/SKILL.md) and its bundled
+`references/command.md`. Use the [external skill fetch procedure](../../../docs/external-agent-skills.md#load-or-fetch-a-skill) and verify the
+relevant task in the browser under rule 25.
+
 ## Related skills
 
 - Use [article links](../sos-article-links/SKILL.md) for link names and destinations, and [content media](../sos-content-media/SKILL.md) for cover and figure descriptions.

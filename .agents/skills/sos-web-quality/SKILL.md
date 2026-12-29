@@ -28,6 +28,17 @@ reviewers across content, build output, and public behavior.
 | Search metadata, hrefs, structured data (JSON-LD and HTML Microdata), and Google rich results | [SEO metadata](../sos-seo-metadata/SKILL.md), [article links](../sos-article-links/SKILL.md), [link previews](../sos-link-previews/SKILL.md) for social cards |
 | Agent discovery, forms, and registered tools | [agent discovery](../sos-agent-discovery/SKILL.md), [WebMCP](../sos-webmcp/SKILL.md) |
 
+## Supplemental checklists
+
+Use the [external skill fetch procedure](../../../docs/external-agent-skills.md#load-or-fetch-a-skill) to load the matching reference.
+
+- Use [web-quality-audit](https://github.com/addyosmani/web-quality-skills/blob/afa8da942115f2961fdbfa80807ea0b232ff6c00/skills/web-quality-audit/SKILL.md) for cross-category review.
+- Use [performance](https://github.com/addyosmani/web-quality-skills/blob/afa8da942115f2961fdbfa80807ea0b232ff6c00/skills/performance/SKILL.md) and [core-web-vitals](https://github.com/addyosmani/web-quality-skills/blob/afa8da942115f2961fdbfa80807ea0b232ff6c00/skills/core-web-vitals/SKILL.md) for loading and browser traces.
+- Use [accessibility](https://github.com/addyosmani/web-quality-skills/blob/afa8da942115f2961fdbfa80807ea0b232ff6c00/skills/accessibility/SKILL.md) for keyboard and assistive technology and
+  [web-design-guidelines](https://github.com/vercel-labs/agent-skills/blob/18e8440f8e9eebe072fe1617bf19af957e942a97/skills/web-design-guidelines/SKILL.md) for UI source. Read Vercel's bundled `references/command.md`.
+- Use [seo](https://github.com/addyosmani/web-quality-skills/blob/afa8da942115f2961fdbfa80807ea0b232ff6c00/skills/seo/SKILL.md) for crawlability and search metadata.
+- Use [best-practices](https://github.com/addyosmani/web-quality-skills/blob/afa8da942115f2961fdbfa80807ea0b232ff6c00/skills/best-practices/SKILL.md) for browser security, compatibility, and code quality.
+
 ## Browser regression and performance budgets
 
 - Choose browsers, viewports, and shared routes affected by the change. Repeat

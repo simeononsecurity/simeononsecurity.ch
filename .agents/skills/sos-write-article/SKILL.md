@@ -36,6 +36,17 @@ When writing `tags` or `genre`, follow [rule 04](../../../.clinerules/04-article
    Apply [rule 34](../../../.clinerules/34-article-review-workflows.md) when running the
    article review workflow.
 
+For an open-ended brief, use [superpowers-brainstorming](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/brainstorming/SKILL.md) when
+comparing approaches. Use [ask-questions-if-underspecified](https://github.com/trailofbits/skills/blob/d5fe2e6a7896236c3102fd5477e833623ad70298/plugins/ask-questions-if-underspecified/skills/ask-questions-if-underspecified/SKILL.md) when a
+material scope or authorization decision needs the user's answer. Resolve
+routine editorial choices from the brief and repository rules.
+
+For research-led drafts, use [content-research-writer](https://github.com/ComposioHQ/awesome-claude-skills/blob/be2a406907dbc61b73e6827ded415c96139d13a2/content-research-writer/SKILL.md) for source notes,
+outline, and draft review. Use [seo-content-writer](https://github.com/skillsdirectory/awesome-ai-skills/blob/1e1a95f37d282ad28f86da1030be0d0d35d79d94/skills/seo-content-writer/SKILL.md) for reader search
+intent and article structure, or [copywriting-expert](https://github.com/skillsdirectory/awesome-ai-skills/blob/1e1a95f37d282ad28f86da1030be0d0d35d79d94/skills/copywriting-expert/SKILL.md) for an in-scope
+summary or call to action. Follow rules 03 and 05 for site voice. Use the
+[external skill fetch procedure](../../../docs/external-agent-skills.md#load-or-fetch-a-skill) to load the relevant companion.
+
 ## Execution modes and preflight
 
 Classify the request before editing:

@@ -64,6 +64,12 @@ the repository skills and rules above for site-specific decisions. Use
 `deep-research` for multi-source investigations and cited synthesis. Follow
 the active workspace's research tool rules and verify primary sources.
 
+Use the [external agent skill catalog](docs/external-agent-skills.md) for
+supplemental research, writing, review, and release-note work. Each entry names
+the installed skill and links directly to the pinned upstream instructions.
+Follow [rule 08](.clinerules/08-clinerules-maintenance.md#external-skill-references)
+when loading or fetching an external skill.
+
 For independent reviewer assignments, use
 [sos-website-review](.agents/skills/sos-website-review/SKILL.md) and
 [Cline rule 32](.clinerules/32-website-review.md). The

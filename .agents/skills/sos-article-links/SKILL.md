@@ -7,6 +7,11 @@ description: "Add, validate or repair links and source citations in SimeonOnSecu
 
 Read [rule 06](../../../.clinerules/06-link-verification.md) for verification and [rule 03](../../../.clinerules/03-content-writing-style.md) for citation placement. Run commands from the website checkout. For a linked Codex installation, resolve the physical skill directory to find repository resources.
 
+For authorized extraction of a public source, use
+[article-extractor](https://github.com/michalparkola/tapestry-skills-for-claude-code/blob/80e1dc56df74d1cb849ad649c7ead9756e7929bb/article-extractor/SKILL.md) through the [external skill fetch procedure](../../../docs/external-agent-skills.md#load-or-fetch-a-skill).
+Record the original URL and publisher. Verify the cited claim against the
+original page and follow the repository's reuse and attribution rules.
+
 ## Write the link
 
 - Place a source in the sentence or paragraph containing the claim. Use a descriptive label a reader could recognize on its own. Link a product's manual to document behavior, a versioned release to support a version-specific claim, and the original study to support a measured result.

@@ -171,6 +171,16 @@ valid and failing fixtures and on the selected real files. Skill and documentati
 changes alone do not require a Hugo build. Check every routing link after moving
 or renaming a skill.
 
+### External skill references
+
+Register approved external companions in the
+[external agent skill catalog](../docs/external-agent-skills.md). Record the
+installed name and link directly to the publisher's `SKILL.md` at a full
+commit SHA. Link the companion from the repository skill that calls for it.
+When an installed copy is unavailable, follow the catalog's fetch procedure
+and resolve relative files from the same pinned revision. Review the files
+before use. Keep the site's owning workflow and evidence requirements in force.
+
 ## Commit Convention
 
 When a clinerule is the only change, the commit message should be:

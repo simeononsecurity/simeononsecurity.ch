@@ -15,6 +15,11 @@ Read the [SEO Cline rule](../../../.clinerules/22-seo-metadata-and-structured-ma
 
 When preparing reviewer evidence for step 4, confirm the extractor reads the element attributes specified in rule 22. Attach the scoped values from both formats and check any apparent absence against the rendered element.
 
+For supplemental crawlability, markup, and answer-engine checks, use
+[seo](https://github.com/addyosmani/web-quality-skills/blob/afa8da942115f2961fdbfa80807ea0b232ff6c00/skills/seo/SKILL.md) and [seo-aeo-best-practices](https://github.com/sanity-io/agent-toolkit/blob/535d0f7f665131857b25ade4747bb648e00355b3/skills/seo-aeo-best-practices/SKILL.md) through the
+[external skill fetch procedure](../../../docs/external-agent-skills.md#load-or-fetch-a-skill). Apply rule 22 to the site's rendered fields
+and verify search feature eligibility against the current primary source.
+
 ## References and checks
 
 - Check Schema.org types and properties with the [Schema Markup Validator](https://validator.schema.org/).

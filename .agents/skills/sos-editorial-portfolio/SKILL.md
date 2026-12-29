@@ -12,6 +12,10 @@ Read [rule 30](../../../.clinerules/30-editorial-inventory-and-navigation.md) fo
 3. Rank keep, refresh, merge, or retire proposals by reader impact and evidence. For each proposal, record affected source and translated routes, the suggested destination, and facts to verify before editing.
 4. Report proposed actions with their evidence. Route approved work through [article writing](../sos-write-article/SKILL.md), [article translation](../sos-translate-articles/SKILL.md), or [release validation](../sos-release-validation/SKILL.md) for public URL changes. Use [editorial navigation](../sos-editorial-navigation/SKILL.md) if site placements need updating.
 
+For an open-ended shortlist, use [superpowers-brainstorming](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/brainstorming/SKILL.md) to
+compare reader outcomes and [seo-content-writer](https://github.com/skillsdirectory/awesome-ai-skills/blob/1e1a95f37d282ad28f86da1030be0d0d35d79d94/skills/seo-content-writer/SKILL.md) for search intent.
+Use the [external skill fetch procedure](../../../docs/external-agent-skills.md#load-or-fetch-a-skill) for either companion.
+
 ## Shortlist new articles
 
 1. Define the audience and search market. Sample the site's article and guide bundles, course hubs, aliases, and locale equivalents. Identify relevant pages with verified or dated historical search evidence.
