@@ -1,7 +1,7 @@
 ---
 title: "Las mejores herramientas de recuperación de datos para Windows, Linux y Mac"
 date: 2023-07-04
-lastmod: 2026-11-08
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Conoce herramientas fiables para recuperar datos en Android, Mac, Windows y Linux."
@@ -17,6 +17,16 @@ coverCaption: "Recupera tus datos perdidos con herramientas adecuadas"
 Perder datos puede ser angustioso, sobre todo si se trata de archivos importantes. Hay herramientas fiables para recuperar información en distintos sistemas operativos. Esta lista presenta opciones para Android, Mac, Windows y Linux, junto con sus funciones principales, para ayudarte a elegir según tu situación.
 
 ______
+
+## Qué hacer antes de elegir una herramienta de recuperación
+
+Si los datos están en una unidad o tarjeta de memoria, identifica los síntomas antes de elegir una herramienta.
+
+| Problema | Qué observas | Primer paso seguro |
+| --- | --- | --- |
+| **Borrado accidental** | Has borrado archivos y la unidad sigue funcionando con normalidad. | Deja de usar la unidad afectada. Revisa primero la papelera o una copia de seguridad. Si necesitas un programa de recuperación, ejecútalo desde otra unidad física y guarda allí los archivos recuperados. |
+| **Problema del sistema de archivos** | El sistema sigue detectando la unidad y no informa de errores de lectura, pero el volumen no se monta o el sistema pide formatearlo. | Cancela las solicitudes de formateo y reparación. Guarda una imagen del disco en otra unidad en buen estado. Recupera los archivos o repara el sistema de archivos en una copia de trabajo de la imagen. |
+| **Errores de lectura o indicios de un fallo de hardware** | Errores de lectura o de entrada y salida, desconexiones repetidas o chasquidos anómalos de un disco duro. | Detén los análisis y las reparaciones. Si el disco hace chasquidos anómalos, se desconecta repetidamente o contiene archivos irremplazables, apágalo y contacta con un laboratorio de recuperación. Si el sistema sigue detectando la unidad y decides continuar, mantenla desmontada. Sigue la [guía en inglés para crear imágenes con GNU ddrescue](https://www.gnu.org/software/ddrescue/manual/ddrescue_manual.html#Important-advice) para guardar una imagen en otra unidad en buen estado. Recupera los archivos a partir de una copia de trabajo de la imagen. |
 
 ## Mejores herramientas de recuperación de datos para Android
 

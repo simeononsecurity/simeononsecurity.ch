@@ -1,7 +1,7 @@
 ---
 title: "De beste tools voor gegevensherstel voor Windows, Linux en Mac"
 date: 2023-07-04
-lastmod: 2026-11-08
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Ontdek betrouwbare tools om gegevens te herstellen op Android, Mac, Windows en Linux."
@@ -17,6 +17,16 @@ coverCaption: "Herstel verloren gegevens met geschikte hersteltools"
 Gegevensverlies is ingrijpend, vooral wanneer belangrijke bestanden verdwijnen. Er zijn betrouwbare hersteltools voor verschillende besturingssystemen. Of je gegevens wilt terughalen van een Android-telefoon, Mac, Windows-pc of Linux-systeem, deze lijst helpt je opties vergelijken. Bekijk de functies en kies een tool die bij je situatie past.
 
 ______
+
+## Wat je doet voordat je een herstelprogramma kiest
+
+Kijk bij een schijf of geheugenkaart eerst naar de symptomen en kies daarna een programma.
+
+| Probleem | Wat je merkt | Veilige eerste stap |
+| --- | --- | --- |
+| **Per ongeluk gewiste bestanden** | Je hebt bestanden gewist en de schijf werkt nog normaal. | Gebruik de betreffende schijf niet meer. Kijk eerst in de prullenbak of in een back-up. Heb je herstelsoftware nodig, start die dan vanaf een andere fysieke schijf en sla de herstelde bestanden daar op. |
+| **Probleem met het bestandssysteem** | Het systeem blijft de schijf herkennen en meldt geen leesfouten, maar maakt het volume niet toegankelijk of vraagt om het te formatteren. | Annuleer verzoeken om te formatteren of te repareren. Bewaar een schijfkopie op een andere, goed werkende schijf. Voer herstel van bestanden of reparaties uit op een werkkopie van de schijfkopie. |
+| **Leesfouten of aanwijzingen voor een hardwareprobleem** | Lees- of I/O-fouten, een verbinding die steeds wegvalt of ongewoon getik uit een harde schijf. | Stop controles en reparaties. Schakel de schijf uit en neem contact op met een specialist als de schijf ongewoon tikt, steeds wegvalt of onvervangbare bestanden bevat. Blijft het systeem de schijf herkennen en ga je zelf verder, koppel het bestandssysteem van de bronschijf dan niet aan. Volg de [Engelstalige handleiding voor schijfkopieën met GNU ddrescue](https://www.gnu.org/software/ddrescue/manual/ddrescue_manual.html#Important-advice) en schrijf de schijfkopie naar een andere, goed werkende schijf. Herstel bestanden vanaf een werkkopie van de schijfkopie. |
 
 ## De beste tools voor gegevensherstel op Android
 
@@ -167,7 +177,7 @@ Meer informatie en downloads vind je op de [officiële website](https://www.stel
 
 ### **dr.fone - Data Recovery (iOS)**
 
-Voor iPhone-gebruikers herstelt **dr.fone - Data Recovery** verschillende soorten gegevens, waaronder contacten, berichten, foto's, video's en oproeplogboeken.
+Voor **iPhone**-gebruikers herstelt **dr.fone - Data Recovery** verschillende soorten gegevens, waaronder contacten, berichten, foto's, video's en oproeplogboeken.
 
 Belangrijke functies:
 

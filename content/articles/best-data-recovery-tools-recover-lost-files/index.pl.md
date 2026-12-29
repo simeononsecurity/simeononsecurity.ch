@@ -1,7 +1,7 @@
 ---
 title: "Najlepsze narzędzia do odzyskiwania danych dla Windows, Linux i Mac"
 date: 2023-07-04
-lastmod: 2026-11-08
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Poznaj niezawodne narzędzia do odzyskiwania danych na Androidzie, Macu, Windows i Linuksie."
@@ -17,6 +17,16 @@ coverCaption: "Odzyskaj utracone dane za pomocą odpowiednich narzędzi"
 Utrata danych może być stresująca, zwłaszcza gdy dotyczy ważnych plików. Istnieją niezawodne narzędzia do odzyskiwania danych dla różnych systemów operacyjnych. W tym artykule omawiamy rozwiązania dla Androida, Maca, Windows i Linuksa oraz ich najważniejsze funkcje, aby ułatwić wybór.
 
 ______
+
+## Co zrobić przed wyborem narzędzia do odzyskiwania danych
+
+Jeśli dane znajdują się na dysku lub karcie pamięci, najpierw ustal objawy, a potem wybierz narzędzie.
+
+| Problem | Co zauważasz | Pierwszy bezpieczny krok |
+| --- | --- | --- |
+| **Przypadkowe usunięcie plików** | Pliki zostały usunięte, a dysk nadal działa normalnie. | Przestań używać tego dysku. Najpierw sprawdź Kosz lub kopię zapasową. Jeśli potrzebujesz programu do odzyskiwania, uruchom go z innego fizycznego dysku i zapisz tam odzyskane pliki. |
+| **Problem z systemem plików** | System nadal wykrywa dysk i nie zgłasza błędów odczytu, ale nie montuje woluminu lub prosi o jego sformatowanie. | Anuluj monity o formatowanie lub naprawę. Zapisz obraz dysku na innym sprawnym dysku. Odzyskuj pliki lub przeprowadzaj naprawy na kopii roboczej obrazu. |
+| **Błędy odczytu lub oznaki awarii sprzętu** | Błędy odczytu lub wejścia/wyjścia, powtarzająca się utrata połączenia albo nietypowe klikanie dysku twardego. | Przerwij skanowanie i naprawy. Jeśli dysk wydaje nietypowe kliknięcia, wielokrotnie traci połączenie lub zawiera niezastąpione pliki, wyłącz go i skontaktuj się z laboratorium odzyskiwania danych. Jeśli system nadal wykrywa dysk i zdecydujesz się działać samodzielnie, nie montuj dysku źródłowego. Skorzystaj z [anglojęzycznego przewodnika tworzenia obrazu dysku przy użyciu GNU ddrescue](https://www.gnu.org/software/ddrescue/manual/ddrescue_manual.html#Important-advice), aby zapisać obraz na innym sprawnym dysku. Odzyskuj pliki z kopii roboczej obrazu. |
 
 ## Najlepsze narzędzia do odzyskiwania danych z Androida
 

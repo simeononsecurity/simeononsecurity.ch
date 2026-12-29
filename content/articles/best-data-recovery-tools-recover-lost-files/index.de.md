@@ -1,7 +1,7 @@
 ---
 title: "Die besten Datenrettungstools für Windows, Linux und Mac"
 date: 2023-07-04
-lastmod: 2026-11-08
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Entdecke zuverlässige Tools zur Datenrettung auf Android, Mac, Windows und Linux."
@@ -17,6 +17,16 @@ coverCaption: "Verlorene Daten mit passenden Tools wiederherstellen"
 Datenverlust ist belastend, besonders wenn wichtige Dateien betroffen sind. Für verschiedene Betriebssysteme gibt es zuverlässige Wiederherstellungstools. Dieser Artikel stellt Optionen für Android, Mac, Windows und Linux sowie ihre wichtigsten Funktionen vor. So kannst du ein Tool passend zu deinem Bedarf auswählen.
 
 ______
+
+## Was Sie vor der Wahl eines Datenrettungstools tun sollten
+
+Achten Sie bei einem Laufwerk oder einer Speicherkarte zuerst auf die Symptome. Wählen Sie danach ein passendes Tool.
+
+| Problem | Woran Sie es erkennen | Sicherer erster Schritt |
+| --- | --- | --- |
+| **Versehentliches Löschen** | Sie haben Dateien gelöscht und das Laufwerk funktioniert weiterhin normal. | Nutzen Sie das betroffene Laufwerk nicht weiter. Prüfen Sie zuerst den Papierkorb oder ein Backup. Starten Sie ein Rettungstool bei Bedarf von einem anderen physischen Laufwerk und speichern Sie die geretteten Dateien dort. |
+| **Dateisystemproblem** | Das System erkennt das Laufwerk weiterhin und meldet keine Lesefehler. Das Volume lässt sich aber nicht einbinden oder das System fordert zur Formatierung auf. | Brechen Sie Aufforderungen zum Formatieren oder Reparieren ab. Speichern Sie ein Laufwerksabbild auf einem anderen intakten Laufwerk. Führen Sie die Wiederherstellung oder Reparatur an einer Arbeitskopie des Abbilds durch. |
+| **Lesefehler oder Anzeichen eines Hardwareproblems** | Lese- oder E/A-Fehler, wiederholte Verbindungsabbrüche oder ungewöhnliches Klicken einer Festplatte. | Stoppen Sie Scans und Reparaturen. Wenn die Festplatte ungewöhnlich klickt, die Verbindung wiederholt abbricht oder unersetzliche Dateien auf dem Laufwerk liegen, schalten Sie es aus und wenden Sie sich an ein Datenrettungslabor. Wenn das System das Laufwerk weiterhin erkennt und Sie selbst fortfahren möchten, lassen Sie das Quelllaufwerk ausgehängt. Folgen Sie der [englischsprachigen Anleitung zur Abbilderstellung mit GNU ddrescue](https://www.gnu.org/software/ddrescue/manual/ddrescue_manual.html#Important-advice), um ein Abbild auf einem anderen intakten Laufwerk zu speichern. Stellen Sie Dateien aus einer Arbeitskopie des Abbilds wieder her. |
 
 ## Die besten Datenrettungstools für Android
 

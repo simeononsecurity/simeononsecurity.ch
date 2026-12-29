@@ -1,7 +1,7 @@
 ---
 title: "Les millors eines de recuperació de dades per a Windows, Linux i Mac"
 date: 2023-07-04
-lastmod: 2026-11-08
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Descobreix eines fiables per recuperar dades a Android, Mac, Windows i Linux."
@@ -17,6 +17,16 @@ coverCaption: "Recupera les dades perdudes amb eines adequades"
 La pèrdua de dades pot ser angoixant, sobretot si afecta fitxers importants. Hi ha eines fiables per recuperar dades en diferents sistemes operatius. Aquest article presenta opcions per a Android, Mac, Windows i Linux i resumeix les funcions principals per ajudar-te a triar.
 
 ______
+
+## Què has de fer abans de triar una eina de recuperació
+
+Si les dades són en una unitat o targeta de memòria, identifica els símptomes abans de triar una eina.
+
+| Problema | Què observes | Primera acció segura |
+| --- | --- | --- |
+| **Supressió accidental** | Has suprimit fitxers i la unitat funciona amb normalitat. | Deixa de fer servir la unitat afectada. Comprova primer la paperera o una còpia de seguretat. Si necessites un programa de recuperació, executa’l des d’una altra unitat física i desa-hi els fitxers recuperats. |
+| **Problema del sistema de fitxers** | El sistema continua detectant la unitat i no indica errors de lectura, però el volum no es munta o el sistema demana formatar-lo. | Cancel·la les sol·licituds de formatatge i reparació. Desa una imatge del disc en una altra unitat en bon estat. Fes la recuperació o la reparació en una còpia de treball de la imatge. |
+| **Errors de lectura o indicis d’avaria del maquinari** | Errors de lectura o d’entrada i sortida, desconnexions repetides o clics inusuals del disc dur. | Atura les anàlisis i les reparacions. Si el disc fa clics inusuals, es desconnecta sovint o conté fitxers insubstituïbles, apaga’l i contacta amb un laboratori de recuperació. Si el sistema continua detectant la unitat i decideixes continuar, deixa la unitat d’origen sense muntar. Segueix la [guia de creació d’imatges amb GNU ddrescue, en anglès](https://www.gnu.org/software/ddrescue/manual/ddrescue_manual.html#Important-advice) per desar una imatge en una altra unitat en bon estat. Recupera els fitxers a partir d’una còpia de treball de la imatge. |
 
 ## Millors eines de recuperació de dades per a Android
 

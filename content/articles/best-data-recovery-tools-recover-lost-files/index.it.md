@@ -1,7 +1,7 @@
 ---
 title: "I migliori strumenti di recupero dati per Windows, Linux e Mac"
 date: 2023-07-04
-lastmod: 2026-11-08
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Scopri strumenti affidabili per recuperare dati da Android, Mac, Windows e Linux."
@@ -17,6 +17,16 @@ coverCaption: "Recupera i tuoi dati persi con strumenti adatti"
 La perdita di dati può essere stressante, soprattutto quando riguarda file importanti. Esistono strumenti affidabili per recuperare dati su diversi sistemi operativi. Questa guida presenta opzioni per Android, Mac, Windows e Linux e ne descrive le funzioni principali, così potrai scegliere in base alle tue esigenze.
 
 ______
+
+## Cosa fare prima di scegliere uno strumento di recupero
+
+Per un’unità o una scheda di memoria, individua i sintomi prima di scegliere uno strumento.
+
+| Problema | Cosa osservi | Prima azione sicura |
+| --- | --- | --- |
+| **Eliminazione accidentale** | Hai eliminato dei file e l’unità funziona ancora normalmente. | Smetti di usare l’unità interessata. Controlla prima il cestino o una copia di backup. Se ti serve un programma di recupero, avvialo da un’altra unità fisica e salva lì i file recuperati. |
+| **Problema del file system** | Il sistema rileva ancora l’unità e non segnala errori di lettura, ma il volume non si monta o il sistema chiede di formattarlo. | Annulla le richieste di formattazione e riparazione. Salva un’immagine del disco su un’altra unità funzionante. Esegui il recupero o la riparazione su una copia di lavoro dell’immagine. |
+| **Errori di lettura o indizi di un guasto hardware** | Errori di lettura o di input/output, disconnessioni ripetute o scatti insoliti provenienti da un disco rigido. | Interrompi scansioni e riparazioni. Se il disco fa rumori anomali a scatto, si scollega ripetutamente o contiene file insostituibili, spegnilo e contatta un laboratorio di recupero dati. Se il sistema rileva ancora l’unità e decidi di procedere, lascia smontata l’unità di origine. Segui la [guida in inglese alla creazione di immagini con GNU ddrescue](https://www.gnu.org/software/ddrescue/manual/ddrescue_manual.html#Important-advice) per salvare un’immagine su un’altra unità funzionante. Recupera i file da una copia di lavoro dell’immagine. |
 
 ## I migliori strumenti di recupero dati per Android
 

@@ -1,7 +1,7 @@
 ---
 title: "Cele mai bune instrumente de recuperare a datelor pentru Windows, Linux și Mac"
 date: 2023-07-04
-lastmod: 2026-11-08
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Descoperă instrumente de încredere pentru recuperarea datelor pe Android, Mac, Windows și Linux."
@@ -17,6 +17,16 @@ coverCaption: "Recuperează datele pierdute cu instrumente potrivite"
 Pierderea datelor poate fi stresantă, mai ales când afectează fișiere importante. Există instrumente fiabile pentru recuperarea datelor pe sisteme de operare diferite. Articolul prezintă opțiuni pentru Android, Mac, Windows și Linux și funcțiile lor principale, astfel încât să alegi în funcție de nevoile tale.
 
 ______
+
+## Ce să faci înainte de a alege un instrument de recuperare
+
+Dacă datele se află pe o unitate de stocare sau pe un card de memorie, identifică simptomele înainte de a alege un instrument.
+
+| Problemă | Ce observi | Primul pas sigur |
+| --- | --- | --- |
+| **Ștergere accidentală** | Ai șters fișiere, iar unitatea funcționează în continuare normal. | Nu mai folosi unitatea afectată. Verifică mai întâi coșul de reciclare sau o copie de siguranță. Dacă ai nevoie de un program de recuperare, rulează-l de pe o altă unitate fizică și salvează acolo fișierele recuperate. |
+| **Problemă cu sistemul de fișiere** | Sistemul detectează în continuare unitatea și nu raportează erori de citire, dar volumul nu se montează sau sistemul cere formatarea lui. | Anulează solicitările de formatare și reparare. Salvează o imagine a discului pe o altă unitate funcțională. Recuperează fișierele sau efectuează reparațiile pe o copie de lucru a imaginii. |
+| **Erori de citire sau semne de defecțiune hardware** | Erori de citire ori de intrare și ieșire, deconectări repetate sau zgomote neobișnuite de tip clic de la un hard disk. | Oprește scanările și reparațiile. Dacă discul scoate zgomote neobișnuite de tip clic, se deconectează repetat sau conține fișiere de neînlocuit, oprește-l și contactează un laborator de recuperare a datelor. Dacă sistemul detectează în continuare unitatea și alegi să continui, lasă unitatea sursă nemontată. Urmează [ghidul în limba engleză pentru crearea imaginilor cu GNU ddrescue](https://www.gnu.org/software/ddrescue/manual/ddrescue_manual.html#Important-advice) pentru a salva o imagine pe o altă unitate funcțională. Recuperează fișierele dintr-o copie de lucru a imaginii. |
 
 ## Cele mai bune instrumente de recuperare a datelor pentru Android
 
