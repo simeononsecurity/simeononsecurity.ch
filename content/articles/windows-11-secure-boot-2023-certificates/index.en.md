@@ -51,10 +51,10 @@ If the message names a hardware or firmware limitation, record the exact wording
 
 Compare the events in timestamp order. Microsoft's [Secure Boot deployment playbook](https://techcommunity.microsoft.com/blog/windows-itpro-blog/secure-boot-playbook-for-certificates-expiring-in-2026/4469235) gives these meanings:
 
-| Event ID | Meaning |
-|---|---|
-| `1808` | The required new Secure Boot certificates have been applied to the device firmware. |
-| `1801` | The updated Secure Boot certificates were still pending when Windows wrote the event. |
+| Event ID | Level | Meaning |
+|---|---|---|
+| `1808` | Informational | The required new Secure Boot certificates have been applied to the device firmware. |
+| `1801` | Error | The updated Secure Boot certificates had yet to be applied to the firmware when Windows wrote the event. |
 
 For example, an October `1801` followed by a November `1808` and the full success message in Windows Security describes a PC whose update completed. The old event is part of the rollout history. A relevant `1808` and the full success message are sufficient on their own.
 
