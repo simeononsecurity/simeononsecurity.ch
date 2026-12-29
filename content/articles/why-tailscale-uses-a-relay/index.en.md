@@ -1,7 +1,7 @@
 ---
 title: "Why Tailscale Uses a Relay: Direct Connections, DERP, and Peer Relays"
 date: 2026-09-11
-lastmod: 2026-10-10
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Find out why Tailscale uses a relay, read status and netcheck output, and decide whether a DERP or peer-relay connection needs troubleshooting."
@@ -15,6 +15,8 @@ coverCaption: ""
 **Tailscale uses a relay** when devices have not established a direct connection. A brief DERP connection during startup is normal. Persistent relaying often reflects network address translation (NAT) or firewall conditions affecting the route between the devices. Direct, DERP, and peer-relay connections all retain WireGuard end-to-end encryption. [Tailscale connection types](https://tailscale.com/docs/reference/connection-types).
 
 ## Key Takeaways
+
+If a Linux client fails to reach a private service despite route approval, start with the [Tailscale subnet route checks](/articles/tailscale-linux-subnet-route-not-working/).
 
 - **Recognize the path:** distinguish direct, DERP, and peer-relay connections.
 - **Collect evidence:** run peer-specific probes and network checks on both ends.

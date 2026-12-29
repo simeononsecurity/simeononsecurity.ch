@@ -1,7 +1,7 @@
 ---
 title: "Proxmox VM Backup Restore Drill: Prove the Guest Works"
 date: 2026-10-11
-lastmod: 2026-10-14
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Test a Proxmox VM backup with an isolated restore. Check disk coverage, backup mode, guest data, service health, and recovery time without touching production."
@@ -17,6 +17,8 @@ A green backup task tells you Proxmox wrote a backup. The task does not show whe
 <!--more-->
 
 This drill covers one **Proxmox VE virtual machine**. Containers have different backup rules, especially for bind and device mounts. The site's [homelab backup restore drill](/articles/homelab-backup-restore-drill/) covers broader file recovery. Here, you will test a Proxmox VM backup and its workload.
+
+If the original host is lost, use the [encrypted Proxmox recovery guide](/articles/proxmox-encrypted-backup-restore-new-host/) to import the original backup key and restore on a replacement host.
 
 A **guest** is the operating system running inside a virtual machine. **Bind mounts** and **device mounts** expose host resources to a guest. Test those resources through a separate recovery plan.
 

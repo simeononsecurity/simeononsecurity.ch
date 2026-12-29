@@ -1,7 +1,7 @@
 ---
 title: "Microsoft SOC Home Lab: Build Cybersecurity Experience in 2026"
 date: 2026-09-11
-lastmod: 2026-10-10
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Build a Microsoft SOC home lab with Sentinel, Defender, Intune, and Entra. Practice incident investigation, validate passkey policies, and document portfolio evidence."
@@ -15,6 +15,8 @@ coverCaption: ""
 A **security operations center (SOC) home lab** gives you a place to investigate alerts, explain evidence, and test defensive changes. Build a small Microsoft environment, collect its telemetry, and write up each investigation. The useful result is a repeatable investigation with supporting evidence.
 
 This guide develops the lab approach described in Mad Hat's cybersecurity career video and supplied Cyber Range runbook. It uses Microsoft documentation for product requirements and separates setup, detection, and validation into measurable tasks.
+
+Use the [Entra emergency access drill](/articles/entra-emergency-access-fido2-test/) to test a prepared security key, check the sign-in event, and confirm the alert reaches a responder.
 
 ## Key Takeaways
 

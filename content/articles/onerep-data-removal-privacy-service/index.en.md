@@ -1,7 +1,7 @@
 ---
 title: "Secure Your Privacy: OneRep Data Removal Service"
 date: 2023-08-22
-lastmod: 2026-10-11
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Discover the power of OneRep's data removal service in safeguarding your privacy and personal information online."
@@ -19,6 +19,8 @@ In today's **digital age**, **protecting our personal information and maintainin
 ______
 
 ## **Introduction**
+
+If a search result exposes your home address or phone number, follow the [Google Search contact information removal guide](/articles/remove-address-phone-number-google-search/) and check the source page separately.
 
 In the age of information, our **personal data is constantly being collected, stored, and disseminated**. Unfortunately, this has led to increased risks of **identity theft, online scams, and various other privacy concerns**. **Data brokers, people-search websites**, and **online directories** often share and sell personal information without our consent, making it **crucial to take control of our online presence**.
 

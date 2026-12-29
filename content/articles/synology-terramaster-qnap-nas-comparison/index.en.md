@@ -1,7 +1,7 @@
 ---
 title: "Synology vs Terramaster vs Qnap"
 date: 2023-09-18
-lastmod: 2026-10-10
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Explore the comprehensive comparison of Synology, Terramaster, and Qnap NAS systems, uncovering their features, performance, and data security."
@@ -18,6 +18,8 @@ When it comes to **network-attached storage (NAS)** solutions, **Synology**, **T
 
 
 ## Synology: Unleashing Power and Versatility
+
+If a Windows update interrupted access to an existing share, follow the [Windows 11 NAS signing check](/articles/windows-11-nas-smb-signing/) to verify the account and reconnect with SMB signing enforced.
 
 **Synology** has emerged as a leader in the NAS market, offering many models tailored to various needs. One of its standout features is the **DiskStation Manager (DSM)**, an intuitive web-based operating system that powers Synology NAS devices. The **DSM** provides a user-friendly interface, making it easy for both beginners and advanced users to manage their NAS.
 
