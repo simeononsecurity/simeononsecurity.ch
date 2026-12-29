@@ -4,14 +4,10 @@ Use the [SEO metadata skill](../.agents/skills/sos-seo-metadata/SKILL.md) for au
 
 ## Search metadata and routing
 
-Use [sos-link-previews](../.agents/skills/sos-link-previews/SKILL.md) when
-checking the Open Graph or X image, crop, or image description for a shared URL.
-Use [sos-crawler-policy](../.agents/skills/sos-crawler-policy/SKILL.md) when
-changing or auditing crawler groups, indexing directives, or sitemap exclusions.
-Use [sos-search-indexing-operations](../.agents/skills/sos-search-indexing-operations/SKILL.md)
-to trace submission receipts or investigate missing URLs in search.
-Use [sos-seo-review](../.agents/skills/sos-seo-review/SKILL.md) for an independent
-review of titles, canonicals, locale alternates, links, or markup.
+- Check each shared URL’s Open Graph or X image, crop and image description with [sos-link-previews](../.agents/skills/sos-link-previews/SKILL.md).
+- Audit or change crawler groups, indexing directives and sitemap exclusions with [sos-crawler-policy](../.agents/skills/sos-crawler-policy/SKILL.md).
+- Trace submission receipts or missing search URLs with [sos-search-indexing-operations](../.agents/skills/sos-search-indexing-operations/SKILL.md).
+- Review titles, canonicals, locale alternates, links and markup independently with [sos-seo-review](../.agents/skills/sos-seo-review/SKILL.md).
 
 | Surface | Owning source |
 |---|---|
@@ -20,22 +16,31 @@ review of titles, canonicals, locale alternates, links, or markup.
 | HTML language alternates and XML alternates | [`render-alternates.html`](../themes/soshellofriend/layouts/partials/render-alternates.html), invoked by [`extended_head.html`](../layouts/partials/extended_head.html), and [`layouts/sitemap.xml`](../layouts/sitemap.xml) |
 | Crawler access and sitemap exclusions | [`layouts/_default/robots.txt`](../layouts/_default/robots.txt) and [`layouts/sitemap.xml`](../layouts/sitemap.xml) |
 
-- Start with the page's localized `title` and `description`. Check the rendered description against the visible content and rule 04's site-specific truncation. For unexpected fallback text, trace the active section branch, page summary, and locale configuration.
-- The head and Article schema default the canonical URL to `.Permalink` when `canonical` is absent or empty. Use a nonempty front-matter override only for a deliberate canonicalization decision. Verify one absolute canonical per normal indexable page. Distinct translated pages retain their locale's canonical URL. Cross-check sitemap entries, redirects, and any structured data URL identifying the same page.
-- Compare the HTML and sitemap alternate sets. Verify absolute final URLs, actual equivalent content, self-references and return links for the participating locales. If `x-default` appears, check its intended fallback. Use each locale's own production config and output to verify which alternates publish.
-- The `robotsdisallow` front-matter flag drives `noindex, nofollow` in the head. Audit crawl rules, sitemap inclusion, and hosting `X-Robots-Tag` headers as separate signals. When relying on `noindex` for public deindexing, verify crawler access to the directive.
+### Verify rendered metadata
+
+- **Copy**. Start with localized `title` and `description`. Compare rendered description
+  with visible content and rule 04 truncation. Trace unexpected fallbacks through
+  active section branch, page summary and locale config.
+- **Canonical**. Head and Article schema default to `.Permalink` for absent or empty
+  `canonical`. Set nonempty front matter overrides only deliberately. Verify one absolute
+  canonical per normal indexable page. Keep locale-specific canonicals for distinct translations.
+  Cross-check sitemap entries, redirects and structured data URLs identifying the page.
+- **Alternates**. Compare HTML and sitemap sets using each locale's production config
+  and output. Verify publication, absolute final URLs, equivalent content, self-references,
+  return links and intended `x-default` fallback where present.
+- **Indexing**. Front matter `robotsdisallow` sets head `noindex, nofollow`. Audit crawl rules,
+  sitemap inclusion and host `X-Robots-Tag` headers separately. For public deindexing
+  via `noindex`, confirm crawlers reach the directive.
 
 ## Search submission evidence
 
-Check provider eligibility and the applicable property before submitting URLs.
-The [Google Indexing API](https://developers.google.com/search/apis/indexing-api/v3/quickstart)
-only supports eligible job postings and livestream pages. Use sitemaps and
-authorized Search Console inspection for ordinary articles. Keep a submission
-response separate from evidence of indexing or the selected canonical. Inspect
-the [submission workflow](../.github/workflows/sitemap_submission.yml) without
-dispatching it unless the user authorizes the operation.
-Check per-host result lines from [the IndexNow helper](../tools/indexnow_submit.py).
-The helper logs submission errors and its main function still returns zero.
+- Check provider eligibility and property before submission. The [Google Indexing API](https://developers.google.com/search/apis/indexing-api/v3/quickstart)
+  supports only eligible job postings and livestream pages. Use sitemaps and authorized
+  Search Console inspection for ordinary articles.
+- Inspect the [submission workflow](../.github/workflows/sitemap_submission.yml).
+  Dispatch only with user authorization. Review [IndexNow helper](../tools/indexnow_submit.py)
+  results per host. Its main function returns zero even after logging submission errors.
+- Separate submission responses from proof of indexing or selected canonical.
 
 ## Structured markup
 
@@ -43,14 +48,53 @@ Use [rule 27](27-web-quality-and-lighthouse.md) for audit evidence and
 [Google's Article documentation](https://developers.google.com/search/docs/appearance/structured-data/article)
 for current Article eligibility and recommended fields.
 
-- Start at [`layouts/partials/site_schema.html`](../layouts/partials/site_schema.html) for page and site entities. Check [`layouts/partials/schema/`](../layouts/partials/schema/) for specialized emitters and the active figure, video, and footer templates for body markup. Inspect the rendered page for duplicates or conflicts across JSON-LD and microdata.
-- Publish each primary Article or BlogPosting in both JSON-LD and HTML Microdata. Resolve both from [`schema/article-data.html`](../layouts/partials/schema/article-data.html). Use the same type and canonical `#article` identifier in JSON-LD `@id` and Microdata `itemid`. Check headline, author, dates, image, and canonical URL across both formats in the minified production render.
-- In [`schema/article-properties.html`](../layouts/partials/schema/article-properties.html), the scoped `meta` elements for `datePublished` and `dateModified` carry their values in `content`. The scoped `link` for `image` carries its URL in `href`. Read these attributes from the rendered Article scope. If an evidence extractor reports a missing value, inspect the element before reporting a markup defect.
-- Use `itemprop="author"` on the nested `Person` scope in [`schema/article-byline.html`](../layouts/partials/schema/article-byline.html). Put `itemprop="name"` on the author's text and `itemprop="url"` on the profile link. Use the profile permalink plus `#person` as the shared author identifier when the profile exists. The footer author card repeats the visible byline without creating a separate structured-data entity.
-- Listing cards link to the articles. [The list partial](../layouts/partials/schema/article-list.html) emits an ItemList in both formats from the cards actually shown, with matching IDs, positions, and absolute links for the current pagination URL. Cover and figure markup describe the image. Keep additional Article nodes out of those templates.
-- For Article dates, use Hugo's resolved `.PublishDate` and `.Lastmod`. Convert to UTC before formatting RFC 3339 with `.UTC.Format "2006-01-02T15:04:05Z07:00"`. Omit zero dates. A date-only source resolves at midnight UTC with the site's Hugo defaults. Keep the visible label separate from the HTML `datetime` attribute. Test conversion with a source offset that crosses a UTC date boundary.
-- Check headline, author and profile URL, representative crawlable image, and applicable publication and modification dates against the actual article. A general site banner belongs in social fallbacks. Omit an Article image when the page lacks a sourced representative image. Keep image licensing and credits with the actual image metadata.
-- Match Schema.org types to the visible page and current Google documentation for the feature you intend to support. Use verified authors, dates, assets, and other values. Keep identity references consistent across emitters, including the author `Person` ID used by `Organization.founder`. Omit optional properties when the source lacks evidence.
-- For new JSON-LD, build a `dict` or `slice` in the owning template and serialize with `jsonify | safeJS` as shown in rule 15. Keep the encoder's default HTML escaping. Apply `safeJS` to the serialized JSON. Parse every emitted block and check the top-level type so a double-encoded string fails validation. Derive expected entities from the page type and active emitters.
-- Use a targeted render for a page-level change. For shared schema, metadata, or routing changes, follow [rule 08](08-clinerules-maintenance.md) and check representative production-config output. Record Schema.org validation and Google feature validation separately when running external checks.
-- In the [Rich Results Test](https://search.google.com/test/rich-results), record the tested URL, crawl status, feature, and each issue's entity, field, and severity. Record the UTC test time. A saved report reflects its original crawl. Use a fresh public URL test after deployment to check Google-visible output.
+### Identify emitters and entities
+
+- Start with [`layouts/partials/site_schema.html`](../layouts/partials/site_schema.html)
+  for page and site entities. Check [`layouts/partials/schema/`](../layouts/partials/schema/)
+  for specialized emitters and active figure, video and footer templates for body markup.
+  Inspect rendered JSON-LD and microdata for duplicates and conflicts.
+- Match Schema.org types to visible content and current Google feature documentation.
+  Verify authors, dates, assets and other values. Omit unsupported optional properties.
+  Align identity references across emitters, including the author `Person` ID in `Organization.founder`.
+- Link listing cards to articles. [The list partial](../layouts/partials/schema/article-list.html)
+  emits ItemList in both formats from visible cards only. Match IDs, positions and absolute
+  links for the current pagination URL. Cover and figure markup describe images.
+  Exclude extra Article nodes from list, cover and figure templates.
+
+### Match Article formats
+
+Publish each primary Article or BlogPosting in JSON-LD and HTML Microdata from
+[`schema/article-data.html`](../layouts/partials/schema/article-data.html).
+Match type and canonical `#article` identifier across JSON-LD `@id` and Microdata `itemid`.
+Compare headline, author, dates, image and canonical URL across both in minified production output.
+
+- **Properties**. In the rendered Article scope from [`schema/article-properties.html`](../layouts/partials/schema/article-properties.html),
+  read `datePublished` and `dateModified` from `meta` attribute `content`, and `image`
+  from `link` attribute `href`. Inspect elements before reporting extractor omissions as defects.
+- **Byline**. In [`schema/article-byline.html`](../layouts/partials/schema/article-byline.html),
+  set `itemprop="author"` on nested `Person`, `itemprop="name"` on author text
+  and `itemprop="url"` on the profile link. Where available, use profile permalink
+  plus `#person` as shared author ID. Repeat the visible byline in the footer card
+  without creating another entity.
+- **Dates**. Use Hugo's resolved `.PublishDate` and `.Lastmod`. Omit zero dates.
+  Convert to UTC before RFC 3339 formatting with `.UTC.Format "2006-01-02T15:04:05Z07:00"`.
+  Site defaults resolve date-only sources at midnight UTC. Separate visible labels
+  from HTML `datetime`. Test an offset crossing a UTC date boundary.
+- **Evidence**. Check headline, author, profile URL, crawlable representative image
+  and applicable publication and modification dates against the article. Reserve
+  general site banners for social fallbacks. Omit Article images without a sourced
+  representative image. Keep licensing and credits in the image metadata.
+
+### Validate serialization and output
+
+- Build new JSON-LD as a `dict` or `slice` in the owning template. Serialize with
+  `jsonify | safeJS` per rule 15. Preserve default HTML escaping. Apply `safeJS` after
+  serialization. Parse every block and check top-level type to reject double-encoded
+  strings. Derive expected entities from page type and active emitters.
+- Use a targeted render for page-level changes. For shared schema, metadata or routing changes, follow
+  [rule 08](08-clinerules-maintenance.md) and check representative production-config output.
+  Record external Schema.org and Google feature validation separately.
+- In the [Rich Results Test](https://search.google.com/test/rich-results), log UTC test time,
+  URL, crawl status, feature and each issue's entity, field and severity. Saved reports
+  reflect original crawls. After deployment, retest the public URL for Google-visible output.

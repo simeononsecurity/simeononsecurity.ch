@@ -1,43 +1,67 @@
 # Website Release and Route Verification
 
-Use the [release validation skill](../.agents/skills/sos-release-validation/SKILL.md) when verifying a deployment or changing public URLs. Use [rule 08](08-clinerules-maintenance.md) for build scope and the CI-pinned Hugo binary. Follow [rule 15](15-hugo-internal-template-overrides-and-relative-urls.md) for triggers and `bump.md`.
+Use [release validation](../.agents/skills/sos-release-validation/SKILL.md) for
+deployments or public URL changes, [rule 08](08-clinerules-maintenance.md) for
+build scope and CI-pinned Hugo, and
+[rule 15](15-hugo-internal-template-overrides-and-relative-urls.md) for triggers
+and `bump.md`.
+
+Keep verification read-only. Missing runs, stale responses and failed checks
+never authorize a push, dispatch, deployment or cache purge. Require user
+authorization for each release action.
 
 ## Trace the deployed revision
 
-- Start with the requested source commit, changed paths, and expected routes and locales. Read the applicable [matrix](../.github/workflows/branch_build_hugo.yml), [English](../.github/workflows/branch_build_hugo_en.yml), [alternate English](../.github/workflows/branch_build_hugo_en_alt.yml), or [GitHub Pages](../.github/workflows/branch_build_hugo_en_github.yml) workflow to confirm its triggers and output destination.
-- Match the Actions run to the source SHA and check the affected build jobs. For branch builds, identify the generated `website-*` revision associated with the run. The current branch tip alone does not establish which run produced it. For GitHub Pages, check the deployed artifact and deployment result. For Netlify, match the deployment revision to the generated branch revision when deployment evidence is available.
-- Request the intended public host and route. Record the UTC time, status, final URL, and a visible or machine-readable marker for the change. Inspect effective headers when diagnosing hosting or caching. Distinguish stale edge or browser responses from a stale generated artifact when the available evidence permits.
-- Record local render, CI, generated output, hosting deployment, and public response separately. Mark pending jobs and unavailable evidence explicitly. A green build by itself establishes only the state of the build.
+Record each stage separately. Mark pending jobs and unavailable evidence.
+A green build proves only build success.
+
+| Stage | Evidence |
+|---|---|
+| Source and local render | Start with requested commit, changed paths, expected routes and locales. Record local render results. |
+| CI | Confirm triggers and destination in the applicable [matrix](../.github/workflows/branch_build_hugo.yml), [English](../.github/workflows/branch_build_hugo_en.yml), [alternate English](../.github/workflows/branch_build_hugo_en_alt.yml) or [GitHub Pages](../.github/workflows/branch_build_hugo_en_github.yml) workflow. Match Actions run to source SHA and inspect affected jobs. |
+| Generated output | Identify the run's `website-*` revision for branch builds. Branch tip alone cannot identify the originating run. For Pages, inspect the deployed artifact. |
+| Hosting | Check Pages deployment result. When evidence permits, match Netlify deployment revision to generated branch revision. |
+| Public response | Request intended host and route. Record UTC time, status, final URL and visible or machine-readable change marker. For hosting/cache issues inspect effective headers. Where possible distinguish stale edge or browser responses from stale artifacts. |
 
 ## Preserve public routes
 
-- For a move, record each affected old and new URL before editing. Inspect Hugo aliases, [`static/_redirects`](../static/_redirects), and host-specific rule order. Verify the expected first response and the final destination. A `200` rewrite keeps the original address. An HTTP redirect changes it. For a Hugo alias, inspect the generated alias document and verify its destination in the browser.
-- Compare legacy and destination bodies in each locale before redirecting. Preserve useful localized material, existing heading IDs, and direct asset URLs. Check authored inbound links and generated links from related cards, language selectors, and listings. When an old URL returns `404`, use Git history or an archived artifact to establish the historical route and check its heading IDs separately from the live response.
-- Verify the final page's content and canonical. Check affected locale alternates and sitemap entries under [rules 22](22-seo-metadata-and-structured-markup.md) and [14](14-xml-feed-and-sitemap-validation.md). When a listing changes, follow its next-page link and open the same paginated route directly.
-- Keep verification read-only unless the user authorizes the release action. A missing workflow run, stale response, or failed check does not authorize a push, dispatch, deployment, or cache purge.
+- **Before moving**, record each old and new URL. Inspect Hugo aliases,
+  [`static/_redirects`](../static/_redirects) and host-specific rule order.
+  For old URLs returning `404`, establish historical routes and heading IDs
+  separately from live responses via Git history or archived artifacts.
+- **Before redirecting**, compare old and destination bodies per locale.
+  Preserve useful localized content, heading IDs and direct asset URLs. Check
+  authored inbound links and generated links from related cards, language selectors and listings.
+- **Test routing.** Verify expected first response and final destination.
+  A `200` rewrite retains the address. HTTP redirects change the address.
+  Inspect generated Hugo alias documents and verify destinations in a browser.
+- **Test destinations.** Verify content, canonical, affected locale alternates
+  and sitemap entries under [rules 22](22-seo-metadata-and-structured-markup.md)
+  and [14](14-xml-feed-and-sitemap-validation.md). For changed listings, follow
+  the next-page link and open the same paginated route directly.
 
 ## Diagnose release incidents
 
-- For a Netlify invalid filename error, inspect the generated artifact on disk.
-  Run `bash tools/check_netlify_paths.sh <publish-directory>` to find unsafe
-  file and directory names. For a taxonomy path, locate the source `tags` or
-  `genre` value under [rule 04](04-article-front-matter-and-media.md#front-matter).
-  Rebuild with the CI locale config and verify the replacement term and its links.
-- Use [sos-site-incident-recovery](../.agents/skills/sos-site-incident-recovery/SKILL.md)
-  when a public route is broken, stale, or recovering from a failed rollout.
-  Identify the failing layer and a known-good artifact before proposing a change.
-- A prior Netlify deploy is a recovery candidate only after confirming its
-  availability and revision. Check pending production publishes when planning a
-  rollback. Verify public markers and affected routes after an authorized action.
+- **Invalid Netlify filename.** Inspect the on-disk artifact with
+  `bash tools/check_netlify_paths.sh <publish-directory>` for unsafe file and
+  directory names. Trace taxonomy paths to source `tags` or `genre` under
+  [rule 04](04-article-front-matter-and-media.md#front-matter). Rebuild with
+  CI locale config. Verify the replacement term and links.
+- **Public route incidents.** For broken or stale routes or recovery from a failed rollout, use
+  [sos-site-incident-recovery](../.agents/skills/sos-site-incident-recovery/SKILL.md).
+  Identify the failing layer and known-good artifact before proposing changes.
+- **Rollback.** Confirm a prior Netlify deploy's availability and revision
+  before considering recovery. Check pending production publishes. Verify
+  public markers and affected routes after authorized action.
 
 ## Verify public downloads
 
-- Use [sos-public-file-delivery](../.agents/skills/sos-public-file-delivery/SKILL.md)
-  when adding, replacing, moving, or verifying a downloadable file.
-- Check the existing URL and effective cache policy before replacing a file.
-  Follow the filename versioning convention for long-cached downloads in
-  [`netlify.toml`](../netlify.toml). For a scope-limited edit that preserves
-  the name and format, keep the requested URL and account for the existing cache.
-- Verify the rendered download destination, the emitted file, and the public
-  response at their respective stages. Compare the served bytes with the verified
-  built file when live delivery is in scope.
+Use [sos-public-file-delivery](../.agents/skills/sos-public-file-delivery/SKILL.md)
+to add, replace, move or verify downloads.
+
+- Before replacement, inspect existing URL and effective cache policy. Follow
+  [`netlify.toml`](../netlify.toml) filename versioning for long-cached downloads.
+  For edits restricted to the same name and format, preserve the requested
+  URL and account for existing caches.
+- Verify rendered destination, emitted file and public response at their
+  respective stages. For live delivery, compare served bytes with the verified build file.
