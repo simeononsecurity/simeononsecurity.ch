@@ -1,10 +1,10 @@
 ---
 title: "Proteja seus dados com a regra de backup 3-2-1."
 date: 2023-03-21
-lastmod: 2023-03-21
+lastmod: 2026-12-29
 toc: true
 draft: false
-description: "Saiba como proteger seus dados valiosos contra ataques cibernéticos, desastres naturais e falhas de hardware."
+description: "Configure backups 3-2-1 de fotos com um notebook, uma unidade USB desconectada e uma cópia externa. Restaure uma versão anterior."
 tags: ["estratégia de backup", "Proteção de dados", "cíber segurança", "redundância de dados", "prevenção de perda de dados", "recuperação de dados", "conformidade", "discos rígidos externos", "serviços de armazenamento em nuvem", "armazenamento conectado à rede", "software de backup", "backups automatizados", "segurança de dados", "recuperação de desastres", "backup externo", "backups redundantes", "práticas recomendadas de backup", "soluções de backup", "tipos de armazenamento", "segurança de dados"]
 cover: "/img/cover/A_cartoon_character_with_a_cape_holding_a_shield.webp"
 coverAlt: "Um personagem de desenho animado com uma capa segurando um escudo com o número 3 nele, em pé sobre duas caixas de armazenamento, uma representando um disco rígido e a outra uma nuvem, e apontando para um globo representando armazenamento externo."
@@ -13,19 +13,25 @@ coverCaption: ""
 
 **A regra de backup 3-2-1: proteja seus dados hoje**
 
-Você está tomando as medidas necessárias para proteger seus dados? Com a crescente ameaça de ataques cibernéticos, desastres naturais e falhas de hardware, é mais importante do que nunca ter uma estratégia sólida de backup em vigor. Uma estratégia de backup que ganhou popularidade nos últimos anos é a **regra de backup 3-2-1**. Neste artigo, exploraremos o que é a regra de backup 3-2-1, como ela funciona e por que você deve usá-la para proteger seus dados valiosos.
+O que você recuperaria se o notebook falhasse ou a pasta de fotos fosse sobrescrita? Mantenha os arquivos de trabalho e dois backups, um deles em outro local. Restaure um arquivo antigo para testar o plano. O exemplo usa um notebook, uma unidade USB desconectada e um backup externo com versões.
+
+{{< youtube id="HuNetlyglz4" enable="true" title="A regra de backup 3-2-1: proteja seus dados hoje" >}}
+
+[Assista no YouTube](https://www.youtube.com/watch?v=HuNetlyglz4)
 
 ______
 
 ## Compreendendo a regra de backup 3-2-1
 
-A regra de backup 3-2-1 é uma estratégia de backup que garante que seus dados sejam armazenados com segurança em três locais separados. Veja como funciona:
+A regra 3-2-1 distribui as cópias entre tipos de armazenamento e locais diferentes:
 
 - **3** cópias de seus dados são criadas
 - **2** diferentes tipos de armazenamento são usados
 - **1** cópia é armazenada externamente
 
 Em essência, você tem três cópias de seus dados: a cópia original e dois backups. Essas cópias são armazenadas em dois tipos diferentes de armazenamento, como um disco rígido externo e um serviço de armazenamento em nuvem. Além disso, uma das cópias de backup é armazenada externamente, fornecendo uma camada adicional de proteção contra desastres físicos, como incêndios ou inundações.
+
+A cópia de trabalho e o backup local muitas vezes ficam no mesmo local. As [orientações de backup da CISA](https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-165a) recomendam backups offline e testes regulares de restauração.
 
 ______
 
@@ -60,6 +66,27 @@ Agora que você entende os benefícios da regra de backup 3-2-1, é hora de impl
 - **Atualize seus backups regularmente**: é essencial atualizar seus backups regularmente para garantir que você tenha a versão mais atualizada de seus dados. Considere o uso de backups incrementais, que fazem backup apenas das alterações feitas desde o último backup, para reduzir o tempo de backup e o espaço de armazenamento.
 
 ______
+
+## Monte um plano de backup para as fotos da família
+
+Escolha uma foto sem informações sensíveis. Salve uma cópia de teste como `restore-check.jpg` e anote suas dimensões originais. Mantenha as fotos reais fora da pasta de teste.
+
+| Cópia | Local | Exemplo de frequência |
+| --- | --- | --- |
+| Cópia de trabalho | Pasta de fotos no notebook | Importe novas fotos como de costume. |
+| Backup local | Unidade USB externa | Faça backup com versões a cada importação ou toda semana. Ejete e desconecte a unidade depois. |
+| Backup fora do local | Serviço de backup com versões e acesso protegido à conta | Faça backup diariamente. Defina uma retenção suficiente para recuperar um arquivo sobrescrito percebido mais tarde. |
+
+A sincronização pode propagar alterações e exclusões. Confirme se o serviço guarda versões antigas e oferece restauração. Guarde os dados de recuperação da conta e a chave de criptografia do backup em um local protegido e separado do notebook.
+
+### Restaure uma versão mais antiga
+
+1. Faça backup da pasta de teste nos dois destinos. Confira as datas e confirme que o arquivo de teste aparece em cada cópia.
+2. Recorte somente a foto de teste. Faça outro backup e confirme que as duas versões aparecem.
+3. Restaure a versão externa mais antiga em uma nova pasta chamada `restore-test`. Se o serviço baixar para a pasta padrão, mova a cópia baixada. Deixe a foto de trabalho onde está.
+4. Abra a cópia restaurada e compare as dimensões com seu registro. Reconecte a unidade USB e restaure sua versão mais antiga em uma pasta separada. Compare também as dimensões da cópia USB com seu registro. Registre a data da versão e o tempo de restauração de cada cópia. Se faltar o original, revise a retenção e repita o teste.
+
+Para um serviço ou máquina virtual, consulte o [exercício de restauração no laboratório doméstico](/articles/homelab-backup-restore-drill/). Ele verifica se o aplicativo restaurado funciona.
 
 ## Conclusão
 

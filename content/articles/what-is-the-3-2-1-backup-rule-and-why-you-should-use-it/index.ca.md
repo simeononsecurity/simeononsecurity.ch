@@ -1,10 +1,10 @@
 ---
 title: "Protegiu les vostres dades amb la regla de còpia de seguretat 3-2-1."
 date: 2023-03-21
-lastmod: 2023-03-21
+lastmod: 2026-12-29
 toc: true
 draft: false
-description: "Apreneu a protegir les vostres dades valuoses d'atacs cibernètics, desastres naturals i errors de maquinari."
+description: "Feu còpies 3-2-1 de les fotos amb un portàtil, una unitat USB desconnectada i una còpia externa. Recupereu una versió anterior."
 tags: ["estratègia de còpia de seguretat", "protecció de dades", "seguretat cibernètica", "redundància de dades", "prevenció de pèrdues de dades", "recuperació de dades", "compliment", "discs durs externs", "serveis d'emmagatzematge al núvol", "emmagatzematge connectat a la xarxa", "programari de còpia de seguretat", "còpies de seguretat automatitzades", "seguretat de dades", "recuperació de desastres", "còpia de seguretat fora del lloc", "còpies de seguretat redundants", "bones pràctiques de còpia de seguretat", "solucions de còpia de seguretat", "tipus d'emmagatzematge", "seguretat de dades"]
 cover: "/img/cover/A_cartoon_character_with_a_cape_holding_a_shield.webp"
 coverAlt: "Un personatge de dibuixos animats amb una capa que sosté un escut amb el número 3, mentre es troba a sobre de dues caixes d'emmagatzematge, una que representa un disc dur i l'altra un núvol, i assenyala un globus que representa l'emmagatzematge fora del lloc."
@@ -13,19 +13,25 @@ coverCaption: ""
 
 **La regla de còpia de seguretat 3-2-1: protegeix les teves dades avui**
 
-Esteu prenent les mesures necessàries per protegir les vostres dades? Amb l'amenaça creixent d'atacs cibernètics, desastres naturals i fallades de maquinari, és més important que mai tenir una estratègia de còpia de seguretat sòlida. Una estratègia de còpia de seguretat que ha guanyat popularitat en els últims anys és la **regla de còpia de seguretat 3-2-1**. En aquest article, explorarem què és la regla de còpia de seguretat 3-2-1, com funciona i per què l'heu d'utilitzar per protegir les vostres dades valuoses.
+Què recuperaríeu si el portàtil s’espatllés o se sobreescrivís la carpeta de fotos? Mantingueu els fitxers de treball i dues còpies, una fora de casa. Restaureu un fitxer anterior per comprovar el pla. L’exemple utilitza un portàtil, una unitat USB desconnectada i una còpia externa amb versions.
+
+{{< youtube id="HuNetlyglz4" enable="true" title="La regla de còpia de seguretat 3-2-1: protegeix les teves dades avui" >}}
+
+[Mireu el vídeo a YouTube](https://www.youtube.com/watch?v=HuNetlyglz4)
 
 ______
 
 ## Entendre la regla de còpia de seguretat 3-2-1
 
-La regla de còpia de seguretat 3-2-1 és una estratègia de còpia de seguretat que garanteix que les vostres dades s'emmagatzemen de forma segura en tres ubicacions diferents. Així és com funciona:
+La regla 3-2-1 distribueix les còpies en diferents tipus de suport i ubicacions:
 
 - Es creen **3** còpies de les vostres dades
 - **S'utilitzen 2** tipus d'emmagatzematge diferents
 - **1** còpia s'emmagatzema fora del lloc
 
 En essència, teniu tres còpies de les vostres dades: la còpia original i dues còpies de seguretat. Aquestes còpies s'emmagatzemen en dos tipus d'emmagatzematge diferents, com ara un disc dur extern i un servei d'emmagatzematge al núvol. A més, una de les còpies de seguretat s'emmagatzema fora del lloc, proporcionant una capa addicional de protecció contra desastres físics com incendis o inundacions.
+
+La còpia de treball i la còpia local sovint són al mateix lloc. La [guia de còpies de seguretat de CISA](https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-165a) recomana còpies desconnectades i proves periòdiques de restauració.
 
 ______
 
@@ -60,6 +66,27 @@ Ara que enteneu els avantatges de la regla de còpia de seguretat 3-2-1, és hor
 - **Actualitzeu les vostres còpies de seguretat regularment**: és essencial actualitzar les vostres còpies de seguretat periòdicament per assegurar-vos que teniu la versió més actualitzada de les vostres dades. Penseu en utilitzar còpies de seguretat incrementals, que només fan còpies de seguretat dels canvis fets des de l'última còpia de seguretat, per reduir el temps de còpia de seguretat i l'espai d'emmagatzematge.
 
 ______
+
+## Prepareu un pla de còpies per a les fotos familiars
+
+Trieu una foto sense dades sensibles. Deseu-ne una còpia de prova amb el nom `restore-check.jpg` i anoteu-ne les dimensions originals. Deixeu les fotos reals fora de la carpeta de prova.
+
+| Còpia | Ubicació | Exemple de calendari |
+| --- | --- | --- |
+| Còpia de treball | Carpeta de fotos del portàtil | Importeu les fotos noves com sempre. |
+| Còpia local | Unitat USB externa | Feu una còpia amb versions després de cada importació o cada setmana. Expulseu i desconnecteu la unitat després. |
+| Còpia externa | Servei de còpia amb versions i amb l’accés al compte protegit | Feu una còpia diària. Configureu una retenció prou llarga per recuperar un fitxer que descobriu tard que s’ha sobreescrit. |
+
+La sincronització pot propagar els canvis i les supressions. Comproveu que el servei conserva les versions anteriors i ofereix una opció de restauració. Deseu les dades de recuperació del compte i la clau de xifratge, si n’hi ha, en un lloc protegit separat del portàtil.
+
+### Restaureu una versió anterior
+
+1. Copieu la carpeta de prova a les dues destinacions. Comproveu les marques de temps i la presència del fitxer a cada còpia.
+2. Retalleu només la foto de prova. Repetiu la còpia i comproveu que hi apareixen les dues versions.
+3. Restaureu la versió anterior del servei extern en una carpeta nova amb el nom `restore-test`. Si es baixa a una carpeta predeterminada, moveu la còpia baixada. No canvieu de lloc la foto de treball.
+4. Obriu la còpia restaurada i compareu-ne les dimensions amb les originals. Torneu a connectar la unitat USB i restaureu-ne la versió anterior en una carpeta separada. Compareu també les dimensions d’aquesta còpia amb les originals. Anoteu la data de versió i el temps de restauració de cada còpia. Si falta l’original, ajusteu la retenció i repetiu la prova.
+
+Per a un servei o una màquina virtual, consulteu la [prova de restauració en un laboratori domèstic](/articles/homelab-backup-restore-drill/). Aquest exercici comprova el funcionament de l’aplicació restaurada.
 
 ## Conclusió
 

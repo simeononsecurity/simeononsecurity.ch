@@ -1,10 +1,10 @@
 ---
 title: "Beveilig uw gegevens met de 3-2-1 back-upregel."
 date: 2023-03-21
-lastmod: 2026-12-01
+lastmod: 2026-12-29
 toc: true
 draft: false
-description: "Leer hoe u uw waardevolle gegevens kunt beschermen tegen cyberaanvallen, natuurrampen en hardwarestoringen."
+description: "Maak 3-2-1-back-ups van foto’s met een laptop, losgekoppelde USB-schijf en externe kopie. Herstel een oudere versie."
 tags: ["back-up strategie", "gegevensbescherming", "cyberbeveiliging", "gegevensredundantie", "preventie van gegevensverlies", "gegevensherstel", "compliance", "externe harde schijven", "cloudopslagdiensten", "netwerkgebonden opslag", "backup software", "automatische back-ups", "gegevensbeveiliging", "noodherstel", "offsite back-up", "redundante back-ups", "beste praktijken voor back-up", "back-upoplossingen", "soorten opslag", "dataveiligheid"]
 cover: "/img/cover/A_cartoon_character_with_a_cape_holding_a_shield.webp"
 coverAlt: "Een stripfiguur met een cape die een schild met het cijfer 3 erop vasthoudt, terwijl hij bovenop twee opslagdozen staat, waarvan de ene een harde schijf voorstelt en de andere een wolk, en naar een wereldbol wijst die offsite-opslag voorstelt."
@@ -13,19 +13,25 @@ coverCaption: ""
 
 **De 3-2-1 back-upregel: Beveilig uw gegevens vandaag**
 
-Neemt u de nodige stappen om uw gegevens te beschermen? Met de toenemende dreiging van cyberaanvallen, natuurrampen en hardwarestoringen is het belangrijker dan ooit om over een solide back-upstrategie te beschikken. Een back-upstrategie die de laatste jaren aan populariteit heeft gewonnen, is de **3-2-1 back-upregel**. In dit artikel bespreken we wat de 3-2-1 back-upregel is, hoe hij werkt en waarom u hem zou moeten gebruiken om uw waardevolle gegevens te beschermen.
+Wat kun je herstellen als je laptop uitvalt of je fotomap wordt overschreven? Bewaar de werkbestanden en twee back-ups, waarvan één op een andere locatie. Herstel een ouder bestand om het plan te testen. Het voorbeeld gebruikt een laptop, losgekoppelde USB-schijf en externe back-up met versiegeschiedenis.
+
+{{< youtube id="HuNetlyglz4" enable="true" title="De 3-2-1 back-upregel: Beveilig uw gegevens vandaag" >}}
+
+[Bekijk op YouTube](https://www.youtube.com/watch?v=HuNetlyglz4)
 
 ______
 
 ## Inzicht in de 3-2-1 back-upregel
 
-De 3-2-1 back-upregel is een back-upstrategie die ervoor zorgt dat uw gegevens veilig worden opgeslagen op drie afzonderlijke locaties. Zo werkt het:
+De 3-2-1-regel verdeelt kopieën over verschillende opslagtypen en locaties:
 
 - **3** kopieën van uw gegevens worden gemaakt
 - **2** verschillende opslagtypes worden gebruikt
 - **1** kopie wordt offsite opgeslagen
 
 In wezen hebt u drie kopieën van uw gegevens: de originele kopie en twee back-ups. Deze kopieën worden opgeslagen op twee verschillende opslagtypes, zoals een externe harde schijf en een cloudopslagdienst. Bovendien wordt een van de reservekopieën extern opgeslagen, wat een extra beschermingslaag biedt tegen fysieke rampen zoals brand of overstromingen.
+
+De werkkopie en lokale back-up bevinden zich vaak op dezelfde locatie. De [CISA-richtlijnen voor back-ups](https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-165a) bevelen offline back-ups en regelmatige hersteltests aan.
 
 ______
 
@@ -60,6 +66,27 @@ Nu u de voordelen van de 3-2-1 back-upregel begrijpt, is het tijd om deze te imp
 - **Werk uw back-ups regelmatig bij**: Het is essentieel om uw back-ups regelmatig bij te werken om ervoor te zorgen dat u over de meest actuele versie van uw gegevens beschikt. Overweeg het gebruik van incrementele back-ups, die alleen een back-up maken van de wijzigingen die zijn aangebracht sinds de laatste back-up, om de back-uptijd en -ruimte te beperken.
 
 ______
+
+## Maak een back-upplan voor familiefoto’s
+
+Gebruik een foto zonder gevoelige gegevens. Sla een testkopie op als `restore-check.jpg` en noteer de oorspronkelijke afmetingen. Bewaar echte foto’s buiten de testmap.
+
+| Kopie | Locatie | Voorbeeldschema |
+| --- | --- | --- |
+| Werkkopie | Fotomap op de laptop | Importeer nieuwe foto’s zoals gewoonlijk. |
+| Lokale back-up | Externe USB-schijf | Maak na elke import of wekelijks een back-up met versiebeheer. Werp de schijf uit en koppel hem daarna los. |
+| Externe back-up | Back-updienst met versies en beveiligde accounttoegang | Maak dagelijks een back-up. Kies een bewaartermijn die lang genoeg is om een later ontdekte overschrijving te herstellen. |
+
+Synchronisatie kan wijzigingen en verwijderingen doorgeven. Controleer of de dienst oudere versies bewaart en herstel ondersteunt. Bewaar accountherstelgegevens en een eventuele versleutelingssleutel beveiligd buiten de laptop.
+
+### Herstel een oudere versie
+
+1. Maak op beide bestemmingen een back-up van de testmap. Controleer de tijdstempels en de aanwezigheid van het testbestand in beide kopieën.
+2. Snijd alleen de testfoto bij. Maak nog een back-up en controleer of beide versies beschikbaar zijn.
+3. Herstel de oudere externe versie naar een nieuwe map met de naam `restore-test`. Downloadt de dienst naar de standaardmap, verplaats dan de gedownloade kopie. Laat de werkfoto staan.
+4. Open de herstelde kopie en vergelijk de afmetingen met je notitie. Sluit de USB-schijf weer aan en herstel de oudere versie naar een aparte map. Vergelijk ook de afmetingen van de USB-kopie met je oorspronkelijke notitie. Noteer de versiedatum en hersteltijd van elke kopie. Ontbreekt het origineel ergens, controleer dan de bewaartermijn en herhaal de test.
+
+Bekijk voor een dienst of virtuele machine de [hersteloefening voor een thuislab](/articles/homelab-backup-restore-drill/). Daar controleer je of de herstelde toepassing werkt.
 
 ## Conclusie
 

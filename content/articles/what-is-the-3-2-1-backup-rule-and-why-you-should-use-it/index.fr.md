@@ -1,10 +1,10 @@
 ---
 title: "Sécurisez vos données avec la règle de sauvegarde 3-2-1."
 date: 2023-03-21
-lastmod: 2026-12-01
+lastmod: 2026-12-29
 toc: true
 draft: false
-description: "Apprenez à protéger vos données précieuses contre les cyberattaques, les catastrophes naturelles et les défaillances matérielles."
+description: "Sauvegardez vos photos selon la règle 3-2-1 avec un portable, un disque USB débranché et une copie hors site. Restaurez une version antérieure."
 tags: ["stratégie de sauvegarde", "protection des données", "cybersécurité", "redondance des données", "prévention de la perte de données", "récupération des données", "conformité", "disques durs externes", "services de stockage en nuage", "stockage en réseau", "logiciel de sauvegarde", "sauvegardes automatisées", "la sécurité des données", "reprise après sinistre", "sauvegarde hors site", "sauvegardes redondantes", "meilleures pratiques en matière de sauvegarde", "solutions de sauvegarde", "types de stockage", "sécurité des données"]
 cover: "/img/cover/A_cartoon_character_with_a_cape_holding_a_shield.webp"
 coverAlt: "Un personnage de bande dessinée avec une cape tenant un bouclier sur lequel figure le chiffre 3, debout au-dessus de deux boîtes de stockage, l'une représentant un disque dur et l'autre un nuage, et pointant vers un globe représentant le stockage hors site."
@@ -13,19 +13,25 @@ coverCaption: ""
 
 **La règle des 3-2-1 pour la sauvegarde : Sécurisez vos données dès aujourd'hui**
 
-Prenez-vous les mesures nécessaires pour protéger vos données ? Face à la menace croissante des cyberattaques, des catastrophes naturelles et des pannes matérielles, il est plus important que jamais de mettre en place une stratégie de sauvegarde solide. Une stratégie de sauvegarde qui a gagné en popularité ces dernières années est la **règle de sauvegarde 3-2-1**. Dans cet article, nous verrons ce qu'est la règle de sauvegarde 3-2-1, comment elle fonctionne et pourquoi vous devriez l'utiliser pour sauvegarder vos précieuses données.
+Que récupéreriez-vous si votre portable tombait en panne ou si le dossier de photos était écrasé ? Gardez les fichiers de travail et deux sauvegardes, dont une hors site. Restaurez un ancien fichier pour vérifier le plan. L’exemple utilise un portable, un disque USB débranché et une sauvegarde hors site avec historique.
+
+{{< youtube id="HuNetlyglz4" enable="true" title="La règle des 3-2-1 pour la sauvegarde : Sécurisez vos données dès aujourd'hui" >}}
+
+[Regarder sur YouTube](https://www.youtube.com/watch?v=HuNetlyglz4)
 
 ______
 
 ## Comprendre la règle de sauvegarde 3-2-1
 
-La règle de sauvegarde 3-2-1 est une stratégie de sauvegarde qui garantit que vos données sont stockées en toute sécurité à trois endroits différents. Voici comment elle fonctionne :
+La règle 3-2-1 répartit les copies entre plusieurs supports et emplacements :
 
 - **3** copies de vos données sont créées
 - **2** types de stockage différents sont utilisés
 - **1** copie est stockée hors site
 
 En fait, vous disposez de trois copies de vos données : la copie originale et deux copies de sauvegarde. Ces copies sont stockées sur deux types de supports différents, tels qu'un disque dur externe et un service de stockage en nuage. En outre, l'une des copies de sauvegarde est stockée hors site, ce qui offre une protection supplémentaire contre les catastrophes physiques telles que les incendies ou les inondations.
+
+La copie de travail et la sauvegarde locale se trouvent souvent au même endroit. Les [conseils de sauvegarde de la CISA](https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-165a) recommandent des copies hors ligne et des tests de restauration réguliers.
 
 ______
 
@@ -60,6 +66,27 @@ Maintenant que vous comprenez les avantages de la règle de sauvegarde 3-2-1, il
 - **Mettez vos sauvegardes à jour régulièrement** : Il est essentiel de mettre à jour vos sauvegardes régulièrement pour vous assurer que vous disposez de la version la plus récente de vos données. Envisagez d'utiliser des sauvegardes incrémentielles, qui ne sauvegardent que les modifications apportées depuis la dernière sauvegarde, afin de réduire le temps de sauvegarde et l'espace de stockage.
 
 ______
+
+## Préparez un plan de sauvegarde pour les photos de famille
+
+Choisissez une photo sans contenu sensible. Enregistrez une copie de test sous le nom `restore-check.jpg` et notez ses dimensions d’origine. Conservez les vraies photos en dehors du dossier de test.
+
+| Copie | Emplacement | Exemple de fréquence |
+| --- | --- | --- |
+| Copie de travail | Dossier de photos sur le portable | Importez les nouvelles photos comme d’habitude. |
+| Sauvegarde locale | Disque USB externe | Sauvegardez avec historique après chaque importation ou chaque semaine. Éjectez et débranchez le disque ensuite. |
+| Sauvegarde hors site | Service avec historique des versions et accès au compte protégé | Sauvegardez chaque jour. Prévoyez une durée de conservation suffisante pour récupérer un écrasement découvert plus tard. |
+
+La synchronisation peut propager les modifications et les suppressions. Vérifiez que le service conserve les anciennes versions et permet de les restaurer. Gardez les informations de récupération du compte et la clé de chiffrement des sauvegardes, le cas échéant, dans un emplacement protégé séparé du portable.
+
+### Restaurez une version antérieure
+
+1. Sauvegardez le dossier de test aux deux emplacements. Vérifiez les dates et la présence du fichier dans chaque copie.
+2. Recadrez uniquement la photo de test. Sauvegardez à nouveau et vérifiez que les deux versions sont présentes.
+3. Restaurez l’ancienne version hors site dans un nouveau dossier nommé `restore-test`. Si le service télécharge dans le dossier par défaut, déplacez la copie téléchargée. Laissez la photo de travail en place.
+4. Ouvrez la copie restaurée et comparez ses dimensions à celles que vous avez notées. Rebranchez le disque USB et restaurez son ancienne version dans un dossier séparé. Comparez aussi ses dimensions à celles relevées au départ. Notez la date de version et la durée de restauration pour chaque copie. Si l’original manque à l’un des emplacements, vérifiez la durée de conservation puis refaites le test.
+
+Pour un service ou une machine virtuelle, suivez l’[exercice de restauration en laboratoire domestique](/articles/homelab-backup-restore-drill/). Il vérifie le fonctionnement de l’application restaurée.
 
 ## Conclusion
 

@@ -1,10 +1,10 @@
 ---
 title: "Zabezpiecz swoje dane za pomocą zasady tworzenia kopii zapasowych 3-2-1."
 date: 2023-03-21
-lastmod: 2026-12-01
+lastmod: 2026-12-29
 toc: true
 draft: false
-description: "Dowiedz się, jak chronić cenne dane przed cyberatakami, katastrofami naturalnymi i awariami sprzętu."
+description: "Zabezpiecz zdjęcia metodą 3-2-1 za pomocą laptopa, odłączonego dysku USB i kopii poza domem. Przywróć starszą wersję."
 tags: ["strategia archiwizacji", "ochrona danych", "cybersecurity", "redundancja danych", "zapobieganie utracie danych", "odzyskiwanie danych", "zgodność", "zewnętrzne dyski twarde", "usługi przechowywania w chmurze", "pamięć masowa podłączona do sieci", "oprogramowanie do tworzenia kopii zapasowych", "automatyczne kopie zapasowe", "bezpieczeństwo danych", "odzyskiwanie danych po katastrofie", "backup offsite", "nadmiarowe kopie zapasowe", "najlepsze praktyki w zakresie tworzenia kopii zapasowych", "rozwiązania w zakresie tworzenia kopii zapasowych", "rodzaje magazynów", "bezpieczeństwo danych"]
 cover: "/img/cover/A_cartoon_character_with_a_cape_holding_a_shield.webp"
 coverAlt: "Postać z kreskówki z peleryną, trzymająca tarczę z cyfrą 3, stojąca na szczycie dwóch pudełek do przechowywania danych, z których jedno reprezentuje dysk twardy, a drugie chmurę, i wskazująca na kulę ziemską reprezentującą pamięć masową poza siedzibą firmy."
@@ -13,19 +13,25 @@ coverCaption: ""
 
 **Zasada 3-2-1: Zabezpiecz swoje dane już dziś**
 
-Czy podejmujesz niezbędne kroki, aby chronić swoje dane? W obliczu rosnącego zagrożenia cyberatakami, klęskami żywiołowymi i awariami sprzętu, posiadanie solidnej strategii tworzenia kopii zapasowych jest ważniejsze niż kiedykolwiek. Jedną ze strategii tworzenia kopii zapasowych, która zyskała popularność w ostatnich latach, jest **zasada 3-2-1**. W tym artykule dowiemy się, czym jest reguła tworzenia kopii zapasowych 3-2-1, jak działa i dlaczego warto ją stosować, aby chronić cenne dane.
+Co odzyskasz po awarii laptopa lub nadpisaniu folderu ze zdjęciami? Zachowaj pliki robocze i dwie kopie zapasowe, jedną poza domem. Przywróć starszy plik, aby sprawdzić plan. Przykład wykorzystuje laptop, odłączony dysk USB i zewnętrzną kopię z historią wersji.
+
+{{< youtube id="HuNetlyglz4" enable="true" title="Zasada 3-2-1: Zabezpiecz swoje dane już dziś" >}}
+
+[Obejrzyj na YouTube](https://www.youtube.com/watch?v=HuNetlyglz4)
 
 ______
 
 ## Zrozumienie zasady tworzenia kopii zapasowych 3-2-1
 
-Reguła tworzenia kopii zapasowych 3-2-1 to strategia tworzenia kopii zapasowych, która zapewnia bezpieczne przechowywanie danych w trzech oddzielnych lokalizacjach. Oto jak to działa:
+Reguła 3-2-1 rozdziela kopie pomiędzy różne rodzaje pamięci i lokalizacje:
 
 - **3** tworzone są kopie danych.
 - Używane są **2** różne typy pamięci masowej
 - **1** kopia jest przechowywana poza siedzibą firmy
 
 W zasadzie masz trzy kopie danych: oryginalną kopię i dwie kopie zapasowe. Kopie te są przechowywane w dwóch różnych typach pamięci masowej, takich jak zewnętrzny dysk twardy i usługa przechowywania w chmurze. Ponadto jedna z kopii zapasowych jest przechowywana poza siedzibą firmy, co zapewnia dodatkową warstwę ochrony przed katastrofami fizycznymi, takimi jak pożary lub powodzie.
+
+Kopia robocza i lokalna kopia zapasowa często znajdują się w tym samym miejscu. [Zalecenia CISA dotyczące kopii zapasowych](https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-165a) obejmują kopie offline i regularne próby przywracania.
 
 ______
 
@@ -60,6 +66,27 @@ Teraz, gdy rozumiesz korzyści płynące z reguły tworzenia kopii zapasowych 3-
 - **Regularnie aktualizuj swoje kopie zapasowe**: Istotne jest regularne aktualizowanie kopii zapasowych, aby zapewnić sobie najbardziej aktualną wersję danych. Rozważ użycie przyrostowych kopii zapasowych, które tworzą kopie zapasowe tylko zmian dokonanych od ostatniej kopii zapasowej, aby skrócić czas tworzenia kopii zapasowych i zmniejszyć przestrzeń dyskową.
 
 ______
+
+## Zaplanuj kopie zapasowe rodzinnych zdjęć
+
+Wybierz zdjęcie bez poufnych danych. Zapisz kopię testową jako `restore-check.jpg` i zanotuj oryginalne wymiary. Prawdziwe zdjęcia trzymaj poza folderem testowym.
+
+| Kopia | Lokalizacja | Przykładowy harmonogram |
+| --- | --- | --- |
+| Kopia robocza | Folder zdjęć na laptopie | Importuj nowe zdjęcia jak zwykle. |
+| Kopia lokalna | Zewnętrzny dysk USB | Twórz kopię z wersjami po każdym imporcie albo co tydzień. Następnie bezpiecznie wysuń i odłącz dysk. |
+| Kopia poza domem | Usługa kopii z historią wersji i zabezpieczonym dostępem do konta | Twórz kopię codziennie. Ustaw okres przechowywania zapewniający odzyskanie pliku nadpisanego jakiś czas temu. |
+
+Synchronizacja może rozsyłać zmiany i usunięcia. Sprawdź, czy usługa przechowuje starsze wersje i pozwala je przywracać. Zabezpiecz informacje potrzebne do odzyskania konta i ewentualny klucz szyfrowania kopii w miejscu innym niż laptop.
+
+### Przywróć starszą wersję
+
+1. Utwórz kopię folderu testowego w obu miejscach. Sprawdź daty i obecność pliku testowego w każdej kopii.
+2. Przytnij tylko zdjęcie testowe. Ponów wykonanie kopii i potwierdź dostępność obu wersji.
+3. Przywróć starszą wersję z kopii poza domem do nowego folderu `restore-test`. Jeśli usługa pobiera plik do domyślnego folderu, przenieś pobraną kopię. Pozostaw zdjęcie robocze na miejscu.
+4. Otwórz przywróconą kopię i porównaj wymiary z notatką. Podłącz ponownie dysk USB i przywróć starszą wersję do oddzielnego folderu. Porównaj również jej wymiary z zapisanymi. Zapisz datę wersji i czas przywracania każdej kopii. Jeśli gdzieś brakuje oryginału, sprawdź okres przechowywania i powtórz próbę.
+
+Dla usługi lub maszyny wirtualnej zobacz [próbę przywracania w domowym laboratorium](/articles/homelab-backup-restore-drill/). Pokazuje, jak sprawdzić działanie przywróconej aplikacji.
 
 ## Wnioski
 
