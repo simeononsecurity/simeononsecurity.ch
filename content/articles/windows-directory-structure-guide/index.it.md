@@ -1,7 +1,7 @@
 ---
 title: "Struttura delle Directory di Windows"
 date: 2023-07-26
-lastmod: 2026-12-04
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: Guida completa 2026 alla struttura delle directory di Windows, inclusi diagrammi visivi, aggiornamenti di Windows 11, considerazioni sulla sicurezza e tecniche esperte di navigazione per una gestione efficiente dei file.
@@ -72,57 +72,60 @@ Al livello più alto della struttura delle directory, troviamo la **directory ra
 
 ### Diagramma della Struttura dei File di Windows
 
-Ecco una rappresentazione visiva completa della gerarchia del file system di Windows:
+{{< figure src="windows-directory-map.webp" alt="Mappa delle cartelle di Windows con rami separati per Users e ProgramData. Nel profilo utente, AppData si divide in Local, LocalLow e Roaming." caption="Alcune cartelle di una tipica unità di sistema. Lo schema completo delle directory è riportato sotto." >}}
 
-```
-C:\ (Directory radice)
-│
-├── Windows\                    [File di sistema e componenti del sistema operativo]
-│   ├── System32\              [File di sistema ed eseguibili a 64 bit]
-│   ├── SysWOW64\              [Livello di compatibilità a 32 bit nei sistemi a 64 bit]
-│   ├── Boot\                  [Configurazione di avvio e file di avvio]
-│   ├── Fonts\                 [Caratteri di sistema]
-│   ├── Temp\                  [File temporanei di sistema]
-│   ├── assembly\              [Assembly di .NET Framework]
-│   ├── inf\                   [Informazioni sull’installazione dei driver]
-│   ├── WinSxS\                [Archivio componenti Windows Side-by-Side]
-│   ├── Logs\                  [File di registro di sistema]
-│   └── Security\              [Criteri e modelli di sicurezza]
-│
-├── Program Files\              [Applicazioni a 64 bit (nei sistemi a 64 bit)]
-│   ├── Common Files\          [Componenti condivisi dei programmi]
-│   └── [Cartelle delle applicazioni]  [Singoli programmi installati]
-│
-├── Program Files (x86)\        [Applicazioni a 32 bit nei sistemi a 64 bit]
-│   ├── Common Files\
-│   └── [Cartelle delle applicazioni]
-│
-├── Users\                      [Directory dei profili utente]
-│   ├── Public\                [File utente condivisi]
-│   ├── [Nome utente]\            [Profili utente individuali]
-│   │   ├── Desktop\           [File del desktop]
-│   │   ├── Documents\         [Documenti utente]
-│   │   ├── Downloads\         [File scaricati]
-│   │   ├── Pictures\          [Immagini utente]
-│   │   ├── Videos\            [Video utente]
-│   │   ├── Music\             [File audio utente]
-│   │   ├── AppData\           [Dati delle applicazioni]
-│   │   │   ├── Local\         [Dati delle app specifici del dispositivo]
-│   │   │   ├── LocalLow\      [Dati delle app a bassa integrità]
-│   │   │   └── Roaming\       [Dati del profilo mobile]
-│   │   ├── OneDrive\          [File sincronizzati con il cloud (Windows 11)]
-│   │   └── Contacts\          [Contatti utente]
-│
-├── ProgramData\                [Dati condivisi delle applicazioni (nascosti)]
-│   ├── Microsoft\
-│   └── [Dati delle applicazioni]
-│
-├── PerfLogs\                   [Registri e rapporti sulle prestazioni]
-│
-├── $Recycle.Bin\              [Cestino (nascosto)]
-│
-└── System Volume Information\  [Punti di ripristino del sistema (nascosti)]
-```
+Le voci rientrate si trovano nella cartella che le contiene. I percorsi dipendono dall’installazione e dalla configurazione del profilo.
+
+**`C:\`**
+
+- **`Windows`**. File di sistema e componenti del sistema operativo
+  - `System32`. File binari nativi di sistema
+  - `SysWOW64`. Livello di compatibilità a 32 bit nei sistemi a 64 bit
+  - `Boot`. Risorse di avvio di Windows
+  - `Fonts`. Caratteri di sistema
+  - `Temp`. File temporanei di sistema
+  - `assembly`. Assembly di .NET Framework
+  - `inf`. Informazioni sull’installazione dei driver
+  - `WinSxS`. Archivio componenti Windows Side-by-Side
+  - `Logs`. File di registro di sistema
+  - `Security`. Criteri e modelli di sicurezza
+- **`Program Files`**. Applicazioni a 64 bit (nei sistemi a 64 bit)
+  - `Common Files`. Componenti condivisi dei programmi
+  - **Cartelle delle applicazioni**. Singoli programmi installati
+- **`Program Files (x86)`**. Applicazioni a 32 bit nei sistemi a 64 bit
+  - `Common Files`
+  - **Cartelle delle applicazioni**
+- **`Users`**. Directory dei profili utente
+  - `Public`. File utente condivisi
+  - `%USERPROFILE%`. Profili utente individuali
+    - `Desktop`. File del desktop
+    - `Documents`. Documenti utente
+    - `Downloads`. File scaricati
+    - `Pictures`. Immagini utente
+    - `Videos`. Video utente
+    - `Music`. File audio utente
+    - `AppData`. Dati delle applicazioni
+      - `Local`. Dati delle app specifici del dispositivo
+      - `LocalLow`. Dati delle app a bassa integrità
+      - `Roaming`. Dati per utente per i profili mobili configurati
+    - `OneDrive`. File sincronizzati nel cloud se OneDrive è configurato
+    - `Contacts`. Contatti utente
+- **`ProgramData`**. Dati condivisi delle applicazioni (nascosti)
+  - `Microsoft`
+  - **Dati delle applicazioni**
+- **`PerfLogs`**. Registri e rapporti sulle prestazioni
+- **`$Recycle.Bin`**. Cestino (nascosto)
+- **`System Volume Information`**. Punti di ripristino del sistema (nascosti)
+
+**Esempi di dati delle applicazioni**
+
+Incolla una variabile di percorso nella barra degli indirizzi di Esplora file per aprire la cartella corrispondente al tuo account o computer. Sono esempi d’uso. Ogni applicazione sceglie i propri percorsi.
+
+- `%APPDATA%`. Impostazioni per utente, come le preferenze di un editor di testo. Un profilo mobile configurato può trasferire queste impostazioni da un computer all’altro.
+- `%LOCALAPPDATA%`. Dati locali dell’utente connesso, come la cache delle immagini che il browser può ricreare. Le applicazioni salvano qui anche dati persistenti.
+- `%ProgramData%`. Stato condiviso sul computer, come la pianificazione e la cronologia delle attività di un servizio di backup. L’accesso dipende dalle autorizzazioni della cartella.
+
+[Cartelle note di Windows su Microsoft Learn](https://learn.microsoft.com/en-us/windows/win32/shell/knownfolderid)
 
 ______
 
@@ -163,7 +166,7 @@ La **Directory Utente** (nota anche come Cartella Profilo Utente) memorizza impo
 | **Videos\** | File video e registrazioni | 10 GB - 2 TB |
 | **Music\** | File audio e librerie musicali | 5 GB - 500 GB |
 | **AppData\Local\** | Dati applicazioni locali (non roaming) | 1 GB - 50 GB |
-| **AppData\Roaming\** | Dati profilo roaming (sincronizzati tra dispositivi) | 500 MB - 10 GB |
+| **AppData\Roaming\** | Dati per utente per i profili mobili configurati | 500 MB - 10 GB |
 | **AppData\LocalLow\** | Dati applicazioni a bassa integrità (app sandbox) | 100 MB - 5 GB |
 | **OneDrive\** | File sincronizzati sul cloud (integrazione predefinita in Windows 11) | Variabile |
 
@@ -203,7 +206,7 @@ La **Directory di Windows** contiene file di sistema e risorse necessarie al sis
 | **Fonts\** | Tipi di carattere di sistema | Importante |
 | **inf\** | File di informazioni per l’installazione dei driver | Importante |
 | **Logs\** | Log di CBS, DISM e operazioni di sistema | Utile |
-| **Temp\** | File temporanei di sistema | Può essere svuotata |
+| **Temp\** | File temporanei di sistema | Usa gli strumenti di archiviazione di Windows |
 
 **Impatto sullo Spazio di Archiviazione:** La directory WinSxS (Windows Side-by-Side) può crescere fino a 10-40 GB nel tempo. Sebbene appaia grande, l’uso effettivo del disco è inferiore grazie ai collegamenti fisici. Usare `Dism.exe /Online /Cleanup-Image /AnalyzeComponentStore` per analizzare l’ingombro reale.
 
@@ -213,14 +216,14 @@ La **Directory dei File Temporanei** contiene file temporanei generati da vari p
 
 **Altre Posizioni Temp:**
 
-| Percorso | Uso | Frequenza di Pulizia |
-|------|-------|-------------------|
-| **C:\Windows\Temp\** | File temporanei di sistema | Pulizia settimanale consigliata |
-| **C:\Users\username\AppData\Local\Temp\** | File temporanei specifici dell’utente | Pulizia settimanale consigliata |
-| **C:\Temp\** | Posizione temporanea legacy/personalizzata | Quando necessario |
-| **%TEMP%** | Variabile d’ambiente che punta alla temp utente | Non applicabile (variabile) |
+| Percorso | Uso |
+|------|-------|
+| **C:\Windows\Temp\** | File temporanei di sistema |
+| **C:\Users\username\AppData\Local\Temp\** | File temporanei specifici dell’utente |
+| **C:\Temp\** | Posizione temporanea legacy/personalizzata |
+| **%TEMP%** | Variabile d’ambiente che punta alla temp utente |
 
-**Best Practice per la Pulizia:** Secondo le best practice Microsoft, le directory temporanee dovrebbero essere svuotate mensilmente. Storage Sense di Windows 11 può automatizzare questo processo. Nel 2026, la directory temp media accumula 2-10 GB al mese.
+Per i file temporanei, esamina le categorie di pulizia in **Impostazioni > Sistema > Archiviazione**. Controlla Download e Cestino prima di abilitare la pulizia automatica di questi percorsi. [Gestire lo spazio con Sensore memoria](https://support.microsoft.com/en-us/windows/manage-drive-space-with-storage-sense-654f6ada-7bfc-45e5-966b-e24aded96ad5)
 
 ### 6. Directory ProgramData (C:\ProgramData)
 
@@ -513,11 +516,10 @@ Dism.exe /Online /Cleanup-Image /StartComponentCleanup /ResetBase
 
 ### Problema 5: AppData Sta Crescendo Troppo
 
-**Soluzioni:**
-- Pulire le cache dei browser (Chrome, Edge, Firefox)
-- Eseguire Pulizia Disco mirata ai file utente
-- Svuotare cache di Teams/Outlook
-- Eliminare dati applicativi non necessari
+1. Il rapporto qui sotto mostra le dimensioni delle cartelle in `%LOCALAPPDATA%`. Una cartella grande indica dove controllare.
+2. Usa la funzione dell’app per svuotare la cache o segui le istruzioni del fornitore. Nel browser, seleziona solo i file memorizzati nella cache per conservare i cookie e le sessioni di accesso.
+3. Mantieni intatto tutto l’albero di `AppData` e le cartelle delle applicazioni. Potrebbero contenere profili, sessioni salvate, database locali o lavoro offline. Esegui una copia dei dati necessari prima di modificare una cartella.
+4. Se il fornitore documenta la rimozione manuale, chiudi l’app e svuota solo la cache indicata. Riapri l’app e verifica che impostazioni e dati siano intatti.
 
 ```powershell
 # Mostra le cartelle più grandi in AppData

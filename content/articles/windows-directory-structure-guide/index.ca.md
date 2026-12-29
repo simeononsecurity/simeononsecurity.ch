@@ -1,7 +1,7 @@
 ---
 title: "Estructura de directoris de Windows"
 date: 2023-07-26
-lastmod: 2026-12-04
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: Guia completa 2026 sobre l'estructura de directoris de Windows incloent diagrames visuals, actualitzacions de Windows 11, consideracions de seguretat i tècniques expertes de navegació per a una gestió eficient de fitxers.
@@ -72,57 +72,60 @@ Al nivell més alt de l'estructura de directoris, tenim el **directori arrel**, 
 
 ### Diagrama de l'estructura de fitxers de Windows
 
-Aquí tens una representació visual completa de la jerarquia del sistema de fitxers de Windows:
+{{< figure src="windows-directory-map.webp" alt="Mapa de carpetes del Windows amb branques separades per a Users i ProgramData. L'AppData del perfil d'usuari es divideix en Local, LocalLow i Roaming." caption="Selecció de carpetes d'una unitat de sistema habitual. A continuació teniu l'esquema complet de directoris." >}}
 
-```
-C:\ (Directori arrel)
-│
-├── Windows\                    [Fitxers del sistema i components del sistema operatiu]
-│   ├── System32\              [Fitxers del sistema i executables de 64 bits]
-│   ├── SysWOW64\              [Capa de compatibilitat de 32 bits en sistemes de 64 bits]
-│   ├── Boot\                  [Configuració d’arrencada i fitxers d’inici]
-│   ├── Fonts\                 [Tipus de lletra del sistema]
-│   ├── Temp\                  [Fitxers temporals del sistema]
-│   ├── assembly\              [Assemblatges de .NET Framework]
-│   ├── inf\                   [Informació d’instal·lació dels controladors]
-│   ├── WinSxS\                [Magatzem de components Windows Side-by-Side]
-│   ├── Logs\                  [Fitxers de registre del sistema]
-│   └── Security\              [Polítiques i plantilles de seguretat]
-│
-├── Program Files\              [Aplicacions de 64 bits (en sistemes de 64 bits)]
-│   ├── Common Files\          [Components compartits dels programes]
-│   └── [Carpetes d’aplicacions]  [Programes instal·lats individuals]
-│
-├── Program Files (x86)\        [Aplicacions de 32 bits en sistemes de 64 bits]
-│   ├── Common Files\
-│   └── [Carpetes d’aplicacions]
-│
-├── Users\                      [Directoris dels perfils d’usuari]
-│   ├── Public\                [Fitxers d’usuari compartits]
-│   ├── [Nom d’usuari]\            [Perfils d’usuari individuals]
-│   │   ├── Desktop\           [Fitxers de l’escriptori]
-│   │   ├── Documents\         [Documents de l’usuari]
-│   │   ├── Downloads\         [Fitxers baixats]
-│   │   ├── Pictures\          [Imatges de l’usuari]
-│   │   ├── Videos\            [Vídeos de l’usuari]
-│   │   ├── Music\             [Fitxers d’àudio de l’usuari]
-│   │   ├── AppData\           [Dades de l’aplicació]
-│   │   │   ├── Local\         [Dades de l’aplicació específiques de l’equip]
-│   │   │   ├── LocalLow\      [Dades d’aplicació de baixa integritat]
-│   │   │   └── Roaming\       [Dades del perfil itinerant]
-│   │   ├── OneDrive\          [Fitxers sincronitzats al núvol (Windows 11)]
-│   │   └── Contacts\          [Contactes de l’usuari]
-│
-├── ProgramData\                [Dades compartides de l’aplicació (ocultes)]
-│   ├── Microsoft\
-│   └── [Dades de l’aplicació]
-│
-├── PerfLogs\                   [Registres i informes de rendiment]
-│
-├── $Recycle.Bin\              [Paperera de reciclatge (oculta)]
-│
-└── System Volume Information\  [Punts de restauració del sistema (ocults)]
-```
+Cada entrada amb sagnat és dins la carpeta superior. Les ubicacions depenen de la instal·lació i de la configuració del perfil.
+
+**`C:\`**
+
+- **`Windows`**. Fitxers del sistema i components del sistema operatiu
+  - `System32`. Binaris natius del sistema
+  - `SysWOW64`. Capa de compatibilitat de 32 bits en sistemes de 64 bits
+  - `Boot`. Recursos d'arrencada del Windows
+  - `Fonts`. Tipus de lletra del sistema
+  - `Temp`. Fitxers temporals del sistema
+  - `assembly`. Assemblatges de .NET Framework
+  - `inf`. Informació d’instal·lació dels controladors
+  - `WinSxS`. Magatzem de components Windows Side-by-Side
+  - `Logs`. Fitxers de registre del sistema
+  - `Security`. Polítiques i plantilles de seguretat
+- **`Program Files`**. Aplicacions de 64 bits (en sistemes de 64 bits)
+  - `Common Files`. Components compartits dels programes
+  - **Carpetes d’aplicacions**. Programes instal·lats individuals
+- **`Program Files (x86)`**. Aplicacions de 32 bits en sistemes de 64 bits
+  - `Common Files`
+  - **Carpetes d’aplicacions**
+- **`Users`**. Directoris dels perfils d’usuari
+  - `Public`. Fitxers d’usuari compartits
+  - `%USERPROFILE%`. Perfils d’usuari individuals
+    - `Desktop`. Fitxers de l’escriptori
+    - `Documents`. Documents de l’usuari
+    - `Downloads`. Fitxers baixats
+    - `Pictures`. Imatges de l’usuari
+    - `Videos`. Vídeos de l’usuari
+    - `Music`. Fitxers d’àudio de l’usuari
+    - `AppData`. Dades de l’aplicació
+      - `Local`. Dades de l’aplicació específiques de l’equip
+      - `LocalLow`. Dades d’aplicació de baixa integritat
+      - `Roaming`. Dades per usuari per a perfils itinerants quan estan configurats
+    - `OneDrive`. Fitxers sincronitzats al núvol si el OneDrive està configurat
+    - `Contacts`. Contactes de l’usuari
+- **`ProgramData`**. Dades compartides de l’aplicació (ocultes)
+  - `Microsoft`
+  - **Dades de l’aplicació**
+- **`PerfLogs`**. Registres i informes de rendiment
+- **`$Recycle.Bin`**. Paperera de reciclatge (oculta)
+- **`System Volume Information`**. Punts de restauració del sistema (ocults)
+
+**Exemples de dades d'aplicacions**
+
+Enganxeu una variable de ruta a la barra d'adreces de l'Explorador de fitxers per obrir la carpeta corresponent al vostre compte o ordinador. Són exemples d'ús. Cada aplicació tria les seves ubicacions.
+
+- `%APPDATA%`. Configuració per usuari, com les preferències d'un editor de text. Un perfil itinerant configurat pot traslladar aquests paràmetres entre ordinadors.
+- `%LOCALAPPDATA%`. Dades locals de l'usuari que ha iniciat sessió, com la memòria cau d'imatges que un navegador torna a generar. Les aplicacions també hi desen dades persistents.
+- `%ProgramData%`. Estat compartit en aquest ordinador, com la programació i l'historial de tasques d'un servei de còpies de seguretat. Els permisos de la carpeta controlen l'accés.
+
+[Carpetes conegudes del Windows a Microsoft Learn](https://learn.microsoft.com/en-us/windows/win32/shell/knownfolderid)
 
 ______
 
@@ -163,7 +166,7 @@ El **Directori d'usuari** (també conegut com a Carpeta de Perfil d'Usuari) emma
 | **Videos\** | Fitxers de vídeo i gravacions | 10 GB - 2 TB |
 | **Music\** | Fitxers d'àudio i biblioteques musicals | 5 GB - 500 GB |
 | **AppData\Local\** | Dades locals d'aplicacions (no sincronitzades) | 1 GB - 50 GB |
-| **AppData\Roaming\** | Dades de perfil sincronitzades (entre dispositius) | 500 MB - 10 GB |
+| **AppData\Roaming\** | Dades per usuari per a perfils itinerants quan estan configurats | 500 MB - 10 GB |
 | **AppData\LocalLow\** | Dades d'aplicacions de baixa integritat (aplicacions en sandbox) | 100 MB - 5 GB |
 | **OneDrive\** | Fitxers sincronitzats al núvol (integració per defecte a Windows 11) | Variable |
 
@@ -203,7 +206,7 @@ El **Directori de Windows** conté fitxers i recursos del sistema necessaris per
 | **Fonts\** | Tipografies del sistema | Important |
 | **inf\** | Fitxers d'informació d'instal·lació de controladors | Important |
 | **Logs\** | Registres d'operacions CBS, DISM i del sistema | Útil |
-| **Temp\** | Fitxers temporals a nivell de sistema | Es pot esborrar |
+| **Temp\** | Fitxers temporals a nivell de sistema | Feu servir les eines d'emmagatzematge del Windows |
 
 **Impacte d'emmagatzematge:** El directori WinSxS (Windows Side-by-Side) pot créixer fins a 10-40 GB amb el temps. Tot i que sembla gran, l'ús real de disc és menor a causa dels enllaços durs. Utilitzeu `Dism.exe /Online /Cleanup-Image /AnalyzeComponentStore` per analitzar la mida real.
 
@@ -213,14 +216,14 @@ El **Directori de Fitxers Temporals** conté fitxers temporals generats per dive
 
 **Ubicacions addicionals de Temp:**
 
-| Ruta | Ús | Freqüència de neteja |
-|------|-------|-------------------|
-| **C:\Windows\Temp\** | Fitxers temporals a nivell de sistema | Recomanat setmanalment |
-| **C:\Users\username\AppData\Local\Temp\** | Fitxers temporals específics d'usuari | Recomanat setmanalment |
-| **C:\Temp\** | Ubicació temporal d'aplicacions antigues/personalitzades | Segons necessitat |
-| **%TEMP%** | Variable d'entorn que apunta al temp d'usuari | No aplicable (variable) |
+| Ruta | Ús |
+|------|-------|
+| **C:\Windows\Temp\** | Fitxers temporals a nivell de sistema |
+| **C:\Users\username\AppData\Local\Temp\** | Fitxers temporals específics d'usuari |
+| **C:\Temp\** | Ubicació temporal d'aplicacions antigues/personalitzades |
+| **%TEMP%** | Variable d'entorn que apunta al temp d'usuari |
 
-**Millor pràctica de neteja:** Segons les millors pràctiques de Microsoft, els directoris temporals s'han d'esborrar mensualment. Storage Sense de Windows 11 pot automatitzar aquest procés. El 2026, el directori temporal mitjà acumula 2-10 GB mensuals.
+Per als fitxers temporals, reviseu les categories de neteja a **Configuració > Sistema > Emmagatzematge**. Reviseu Baixades i la Paperera de reciclatge abans d'activar la neteja automàtica d'aquestes ubicacions. [Gestionar l'espai amb el Sensor d'emmagatzematge](https://support.microsoft.com/en-us/windows/manage-drive-space-with-storage-sense-654f6ada-7bfc-45e5-966b-e24aded96ad5)
 
 ### 6. Directori ProgramData (C:\ProgramData)
 
@@ -513,11 +516,10 @@ Dism.exe /Online /Cleanup-Image /StartComponentCleanup /ResetBase
 
 ### Problema 5: AppData creix massa
 
-**Solucions:**
-- Netejar les memòries cau dels navegadors (Chrome, Edge, Firefox)
-- Executar Neteja de Disc enfocada a fitxers d'usuari
-- Netejar la memòria cau de Teams/Outlook
-- Eliminar dades d'aplicacions innecessàries
+1. L'informe de mida de sota enumera carpetes de `%LOCALAPPDATA%`. Una carpeta gran indica on cal revisar.
+2. Feu servir l'opció de l'aplicació per esborrar la memòria cau o seguiu les instruccions del proveïdor. En un navegador, seleccioneu només els fitxers de la memòria cau per conservar les galetes i les sessions iniciades.
+3. Manteniu tot l'arbre d'`AppData` i les carpetes de les aplicacions. Poden contenir perfils, sessions desades, bases de dades locals o feina sense connexió. Feu una còpia de les dades necessàries abans de canviar una carpeta.
+4. Si el proveïdor documenta l'esborrament manual, tanqueu l'aplicació i esborreu només la memòria cau indicada. Torneu a obrir-la i comproveu que conserva la configuració i les dades.
 
 ```powershell
 # Mostra les carpetes més grans d’AppData
