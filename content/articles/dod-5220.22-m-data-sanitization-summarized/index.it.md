@@ -1,125 +1,34 @@
 ---
-title: "Lo Standard di Sanitizzazione dei Dati DoD 5220.22-M"
+title: "Sovrascrittura DoD 5220.22-M e sanificazione attuale dei supporti"
 date: 2023-02-12
+lastmod: 2026-12-29
 toc: true
 draft: false
-description: La specifica DoD 5220.22-M è uno standard fondamentale per la cancellazione sicura delle informazioni sensibili dai supporti di memorizzazione digitale, ampiamente utilizzato dall'esercito e dalle organizzazioni governative degli Stati Uniti.
-tags:
-- sanitizzazione dei dati
-- cancellazione sicura
-- informazioni sensibili
-- sicurezza dei dati
-- supporti di memorizzazione digitale
-- DoD 5220.22-M
-- protezione dei dati
-- privacy dei dati
-- sicurezza delle informazioni
-- smaltimento dei dati
-- prevenzione delle violazioni dei dati
-- software di sanitizzazione dei dati
-- sicurezza digitale
-- distruzione dei dati
-- gestione dei dati
-- cancellazione sicura dei dati
-- prevenzione del recupero dei dati
-- cybersicurezza
-- cancellazione dei dati
-- gestione delle informazioni
-- smaltimento sicuro
-- metodi di distruzione dei dati
-- processo di sanitizzazione dei dati
-- sovrascrittura dei dati
-- verifica dei dati
-- standard di sanitizzazione dei dati
-- migliori pratiche per lo smaltimento dei dati
-- smaltimento sicuro dei dati
-- riutilizzo sicuro
-- conformità alla sanitizzazione dei dati
-- gestione sicura dei dati
-cover: /img/cover/An_image_of_a_hard_drive_being_securely_erased_using_data.webp
-coverAlt: Un'immagine di un disco rigido che viene cancellato in modo sicuro utilizzando un software di sanitizzazione dei dati, con un lucchetto o uno scudo che simboleggia la sicurezza in primo piano
-coverCaption: ''
-lastmod: 2026-10-08
+description: "Che cosa indicava la sovrascrittura DoD 5220.22-M e come scegliere e verificare una sanificazione attuale dei supporti."
+tags: ["DoD 5220.22-M", "Sanificazione dei supporti", "NISPOM", "NIST SP 800-88", "Sovrascrittura dei dati", "Sicurezza dei dati"]
+cover: "/img/cover/An_image_of_a_hard_drive_being_securely_erased_using_data.webp"
+coverAlt: "Un disco rigido con un simbolo che rappresenta la cancellazione sicura dei dati"
+coverCaption: ""
 ---
 
-La **specifica del Dipartimento della Difesa (DoD) 5220.22-M** è uno standard di sanitizzazione dei dati che definisce il processo per cancellare in modo sicuro i dati dai supporti di memorizzazione digitale. È progettata per garantire che le informazioni sensibili non siano recuperabili da persone non autorizzate. La specifica copre molti supporti di memorizzazione digitale, inclusi **dischi rigidi, unità a stato solido e supporti rimovibili come unità USB e floppy disk**.
+Il tuo strumento di cancellazione dei dischi offre il profilo **DoD 5220.22-M**. È adatto prima di cedere un’unità dismessa? La sigla indica un vecchio profilo di sovrascrittura. Scegli la tecnica in base al dispositivo, alla sensibilità dei dati, alla destinazione del supporto e alle norme applicabili. [NIST SP 800-88 Rev. 2](https://csrc.nist.gov/pubs/sp/800/88/r2/final) descrive il quadro attuale per la sanificazione dei supporti.
 
-## Cos'è la specifica DoD 5220.22-M?
+## Cosa indicava il nome storico
 
-La specifica DoD 5220.22-M è uno **standard di sanitizzazione dei dati** che definisce il processo per cancellare in modo sicuro i dati dai supporti di memorizzazione digitale. È progettata per garantire che le **informazioni sensibili** non siano recuperabili da persone non autorizzate. La specifica copre molti supporti di memorizzazione digitale, inclusi **dischi rigidi, unità a stato solido e supporti rimovibili** come unità USB e floppy disk.
+DoD 5220.22-M era il **manuale operativo del programma nazionale statunitense di sicurezza industriale (NISPOM)**. Una vecchia matrice di cancellazione e sanificazione indicava una sequenza di sovrascrittura per i dischi magnetici a cui si applicava. La sequenza scriveva un carattere, il suo complemento e un carattere casuale, poi verificava il risultato. La matrice escludeva il metodo per i supporti contenenti informazioni classificate come Segretissimo. Vedi [la matrice storica del NISPOM, metodo d](https://allegrosupport.com/products/d522022m.pdf).
 
-La specifica DoD 5220.22-M richiede l'uso di un **processo di sanitizzazione dei dati a più passaggi** per garantire che tutti i dati siano cancellati in modo sicuro. Il **primo passaggio** del processo sovrascrive i dati con una serie di zeri, il **secondo passaggio** sovrascrive i dati con una serie di uni, e i **passaggi successivi** sovrascrivono i dati con schemi casuali. Questo processo rende estremamente difficile, se non impossibile, per chiunque recuperare i dati che erano memorizzati sul supporto.
+Nel 2006 il Dipartimento della Difesa degli Stati Uniti ha tolto dal manuale le specifiche di sovrascrittura. L’attuale [norma NISPOM, 32 CFR parte 117](https://www.ecfr.gov/current/title-32/subtitle-A/chapter-I/subchapter-D/part-117) disciplina la protezione delle informazioni classificate nel programma nazionale di sicurezza industriale. Per i supporti classificati che rientrano nella norma, segui gli obblighi contrattuali applicabili e le indicazioni dell’autorità di sicurezza competente. Vedi §§ 117.15(g) e 117.18 e [NIST Rev. 2, sezione 3.1.1, nota 5](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-88r2.pdf).
 
-La specifica DoD 5220.22-M è ampiamente riconosciuta e implementata da varie organizzazioni, incluse agenzie governative, enti militari e aziende che gestiscono informazioni sensibili. Rispettare questa specifica aiuta a garantire la conformità alle normative di sicurezza e protegge contro violazioni dei dati o accessi non autorizzati a dati sensibili.
+## Scegli un metodo e uno strumento attuali
 
-## Perché la specifica DoD 5220.22-M è importante?
+- **Disco rigido magnetico (HDD).** Una sovrascrittura approvata di tutto lo spazio indirizzabile dall’utente soddisfa il metodo Clear (cancellazione) se la politica accetta quel livello. Se la politica richiede Purge (bonifica), scegli una tecnica approvata che copra le aree richieste del dispositivo.
+- **SSD, unità flash USB o scheda di memoria.** Le normali passate di sovrascrittura non raggiungono le aree che il sistema host non può indirizzare. Se è richiesto Purge, usa una tecnica approvata e supportata dal dispositivo. Se nessuna tecnica di Purge approvata è al tempo stesso disponibile e verificabile, usa una tecnica di distruzione approvata.
+- **Evidenze prodotte dallo strumento.** Controlla il modello esatto e l’interfaccia, le aree coperte, gli errori segnalati e i registri prodotti. Un profilo del produttore o il numero di passate, da soli, non dimostrano la conformità o l’efficacia della sanificazione.
 
-La specifica DoD 5220.22-M è importante perché aiuta a proteggere le informazioni sensibili memorizzate su supporti digitali. L'esercito degli Stati Uniti e altre organizzazioni governative spesso gestiscono informazioni sensibili che devono essere protette, come **intelligence classificata, informazioni personali e dati finanziari riservati**. Se queste informazioni cadessero nelle mani sbagliate, potrebbero avere conseguenze gravi, inclusi minacce alla sicurezza nazionale, frodi finanziarie e furto d'identità.
+La [guida NIST Rev. 2 alla sanificazione dei supporti](/articles/nist-800-88-ways-of-sanitizing-removable-media/) spiega come scegliere tra Clear (cancellazione), Purge (bonifica) e Destroy (distruzione), quali requisiti valgono per la cancellazione crittografica e a quali norme per i dispositivi rimanda la revisione 2.
 
-La specifica DoD 5220.22-M fornisce un **approccio standardizzato** alla sanitizzazione dei dati, cruciale per proteggere le informazioni sensibili. Seguendo questa specifica, le organizzazioni possono:
+## Verifica il risultato prima di cedere il supporto
 
-1. **Mitigare il rischio di perdita di dati**: Cancellare i dati in modo sicuro previene accessi non autorizzati e riduce al minimo il rischio di perdita di dati. Questo è particolarmente importante quando si smaltiscono supporti di memorizzazione o si riutilizzano per altri scopi.
+Controlla lo stato di completamento e gli errori o, in caso di distruzione, ispeziona i resti. Valida il risultato rispetto alla politica applicabile e ai dati interessati. Registra dispositivo, metodo, tecnica e strumento, operatore, data, evidenze di verifica, decisione di validazione e destinazione del supporto. Tieni sotto custodia controllata i dispositivi per i quali il trattamento è fallito, mentre scegli un’altra tecnica approvata o sottoponi il caso a chi di competenza. Vedi [NIST Rev. 2, sezioni 4.5–4.6 e appendice C](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-88r2.pdf).
 
-2. **Mantenere la conformità**: La specifica DoD 5220.22-M aiuta le organizzazioni a rispettare i requisiti normativi relativi alla sicurezza e alla privacy dei dati. La conformità a tali standard è spesso obbligatoria per agenzie governative e organizzazioni in settori altamente regolamentati.
-
-3. **Proteggere le informazioni sensibili**: Implementando un processo di sanitizzazione dei dati a più passaggi, le organizzazioni possono garantire che le informazioni sensibili siano irreperibili. Questo include informazioni personali identificabili (PII), dati finanziari, segreti commerciali e altre informazioni riservate.
-
-4. **Preservare la reputazione**: Le violazioni dei dati possono danneggiare gravemente la reputazione di un'organizzazione. Seguire la specifica DoD 5220.22-M dimostra un impegno verso la sicurezza dei dati, costruendo fiducia tra clienti, partner e stakeholder.
-
-## Implementazione della specifica DoD 5220.22-M
-
-Per implementare la specifica DoD 5220.22-M, le organizzazioni possono utilizzare vari metodi e strumenti progettati per la sanitizzazione dei dati. Questi strumenti spesso offrono funzionalità come:
-
-- **Sovrascrittura a più passaggi**: La capacità di eseguire più passaggi per sovrascrivere i dati, seguendo gli schemi specificati nella specifica.
-
-- **Verifica**: La capacità di verificare che i dati siano stati cancellati in modo sicuro dopo il processo di sanitizzazione.
-
-- **Reportistica**: Generazione di report dettagliati che documentano il processo di sanitizzazione dei dati per scopi di audit.
-
-Le organizzazioni possono scegliere tra una gamma di **software commerciali per la sanitizzazione dei dati** che rispettano la specifica DoD 5220.22-M. Questi software spesso offrono interfacce user-friendly, supporto per diversi tipi di supporti di memorizzazione e funzionalità avanzate per garantire la sicurezza dei dati.
-
-Si noti che la specifica DoD 5220.22-M è solo uno dei diversi standard riconosciuti per la sanitizzazione dei dati. Altri standard ampiamente adottati includono [**NIST SP 800-88**](https://simeononsecurity.com/articles/nist-800-88-ways-of-sanitizing-removable-media/) e **ATA Secure Erase**. Le organizzazioni dovrebbero valutare i propri requisiti specifici e obblighi di conformità per determinare lo standard di sanitizzazione dei dati più appropriato da seguire.
-
-______
-
-## Come viene utilizzata la specifica DoD 5220.22-M?
-
-La specifica DoD 5220.22-M è utilizzata dall'esercito degli Stati Uniti e da altre organizzazioni governative per garantire che le **informazioni sensibili** siano cancellate in modo sicuro dai supporti di memorizzazione digitale prima che vengano smaltiti o riutilizzati. La specifica è utilizzata dalle organizzazioni per sanitizzare i dati dai supporti digitali che vengono ritirati o dismessi.
-
-Per conformarsi alla specifica DoD 5220.22-M, le organizzazioni devono utilizzare **software di sanitizzazione dei dati** in grado di eseguire il **processo di sanitizzazione dei dati a più passaggi** descritto nella specifica. Il software deve essere in grado di sovrascrivere i dati sul supporto con una serie di zeri, uni e schemi casuali. Il software deve anche poter verificare che i dati siano stati cancellati in modo sicuro.
-
-Le organizzazioni che utilizzano la specifica DoD 5220.22-M devono anche **mantenere registri del processo di sanificazione dei dati**, inclusi la data e l'ora in cui il processo è stato eseguito, il tipo di supporto che è stato sanificato e il metodo utilizzato. Queste informazioni sono importanti per scopi di audit e aiutano a garantire che l'organizzazione sia conforme alla specifica DoD 5220.22-M.
-
-Seguendo la specifica DoD 5220.22-M, le organizzazioni possono proteggere efficacemente le informazioni sensibili da accessi non autorizzati, ridurre il rischio di perdita di dati e mantenere la conformità alle normative di sicurezza.
-
-______
-
-## Esempi di software per la sanificazione dei dati conformi alla DoD 5220.22-M
-
-Quando si tratta di scegliere un software per la sanificazione dei dati conforme alla specifica DoD 5220.22-M, ci sono diverse opzioni affidabili disponibili. Ecco tre software consigliati:
-
-1. **Blancco**: Blancco offre una soluzione completa per la cancellazione sicura dei dati ed è ampiamente utilizzato da organizzazioni in vari settori. Il loro software supporta il processo di sanificazione dei dati a più passaggi richiesto dalla specifica DoD 5220.22-M. Puoi saperne di più su Blancco e le loro offerte sul loro [sito ufficiale](https://www.blancco.com/).
-
-2. **Jetico BCWipe**: Jetico BCWipe è un'altra scelta affidabile per la sanificazione dei dati conforme alla DoD 5220.22-M. Il loro software consente la cancellazione sicura dei dati utilizzando più passaggi e schemi casuali. Per esplorare ulteriormente Jetico BCWipe e le sue funzionalità, visita il loro [sito ufficiale](https://www.jetico.com/products/personal-privacy/bcwipe).
-
-3. **Eraser**: Eraser è uno strumento open-source per la sanificazione dei dati che supporta lo standard DoD 5220.22-M. Offre un'interfaccia semplice e intuitiva per cancellare in modo sicuro i dati da vari dispositivi di archiviazione. Per saperne di più su Eraser e le sue capacità, puoi visitare il loro [sito ufficiale](https://eraser.heidi.ie/).
-
-Queste soluzioni software offrono le funzionalità necessarie per garantire che i dati vengano cancellati in modo sicuro e conforme alla specifica DoD 5220.22-M. Assicurati di valutare le tue esigenze specifiche e scegliere il software che meglio si adatta alle tue necessità.
-
-______
-
-## Conformità alla specifica DoD 5220.22-M
-
-La conformità alla specifica DoD 5220.22-M è essenziale per le organizzazioni che gestiscono informazioni sensibili, specialmente quelle governative o in settori altamente regolamentati. Implementando la specifica e utilizzando software di sanificazione dati conformi, le organizzazioni possono:
-
-- **Proteggere le informazioni sensibili da accessi non autorizzati e perdite di dati.**
-- **Garantire la conformità alle normative e agli standard di sicurezza.**
-- **Mantenere una solida postura di sicurezza e tutelare la propria reputazione.**
-
-In generale, la specifica DoD 5220.22-M svolge un ruolo fondamentale nella sanificazione dei dati, permettendo alle organizzazioni di cancellare in modo sicuro i dati dai supporti digitali rendendoli quasi impossibili da recuperare.
-
-______
-
-## Conclusione
-
-La specifica DoD 5220.22-M è uno standard critico per la sanificazione dei dati, utilizzato dall'esercito degli Stati Uniti e da altre organizzazioni governative. La conformità a questa specifica garantisce che le informazioni sensibili vengano cancellate in modo sicuro dai supporti digitali prima dello smaltimento o del riutilizzo. Utilizzando software di sanificazione dati che aderiscano al processo a più passaggi della specifica e mantenendo registri appropriati, le organizzazioni possono proteggere i dati sensibili, mantenere la conformità e sostenere la loro postura di sicurezza.
+Per esempio, se la tua politica richiede Purge prima che un’unità flash USB lasci l’organizzazione, un rapporto che attesta la riuscita di tre normali passate di scrittura dal sistema host non soddisfa il requisito. Se non disponi di una tecnica Purge approvata per il dispositivo, documenta il rifiuto e applica una tecnica di distruzione approvata prima di farlo uscire dalla custodia.

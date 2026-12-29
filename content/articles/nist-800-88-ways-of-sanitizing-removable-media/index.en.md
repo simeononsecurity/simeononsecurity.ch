@@ -1,43 +1,41 @@
 ---
-title: "NIST Approved Methods for Sanitizing Removable Media Devices"
+title: "NIST SP 800-88 Rev. 2 Media Sanitization Guide"
 date: 2023-02-11
-lastmod: 2026-10-11
+lastmod: 2026-12-29
 toc: true
 draft: false
-description: "Learn about the NIST approved ways to sanitize hard drives, SSDs, USB flash drives, CDs, DVDs, and Blu-ray disks to protect sensitive data from unauthorized access."
-tags: ["NIST approved methods", "Sanitizing removable media", "Hard drives", "SSDs", "USB flash drives", "CDs", "DVDs", "Blu-ray disks", "Data security", "Protection of sensitive data"]
+description: "Choose Clear, Purge, or Destroy for HDDs, SSDs, and removable flash under NIST SP 800-88 Rev. 2. Verify and document the result."
+tags: ["Media sanitization", "NIST SP 800-88", "Hard drives", "SSDs", "USB flash drives", "Optical discs", "Data security"]
 cover: "/img/cover/An_image_of_a_person_holding_a_USB_flash_drive_with_a_shreder.webp"
-coverAlt: "An image of a person holding a USB flash drive with a shredder in the background"
+coverAlt: "A person holding a USB flash drive near a shredder"
 coverCaption: ""
 ---
 
-Removable media, such as hard drives, solid state drives (SSD), USB flash drives, CDs, DVDs, and Blu-ray disks, are an integral part of today's digital world. These devices are widely used for storing and transferring sensitive data, and you need to ensure that the information contained in them isn't leaked or accessed by unauthorized persons. In this article, we will discuss the NIST-approved ways of sanitizing all types of removable media.
+Ordinary deletion or quick formatting leaves sensitive files recoverable on some retired hard drives, SSDs, and USB drives. How should you sanitize yours before reuse or disposal? Choose **Clear, Purge, or Destroy** based on the storage technology, data sensitivity, destination, and organizational policy. [NIST SP 800-88 Rev. 2](https://csrc.nist.gov/pubs/sp/800/88/r2/final) superseded Revision 1 in September 2025.
 
-## Why sanitize removable media?
+## Clear, Purge, and Destroy
 
-**Sanitizing removable media is essential because the data stored on these devices can be easily recovered, even if the data has been deleted.** This is because when data is deleted, only the reference to the data is removed, but the actual data remains on the disk until it is overwritten. This makes it possible for malicious actors to recover sensitive data using data recovery software.
+- **Clear** uses logical techniques across all user-addressable storage locations. The goal is protection against simple, non-invasive recovery through the user interface.
+- **Purge** makes recovery infeasible with state-of-the-art laboratory techniques and leaves the medium potentially reusable. Prefer Purge where possible. Depending on the device, an approved technique might use a dedicated overwrite command, block erase, or cryptographic erase. Repeating a host overwrite does not turn Clear into Purge.
+- **Destroy** makes recovery infeasible with state-of-the-art laboratory techniques and prevents reuse for storage. Use approved equipment and a process suited to the medium.
 
-## NIST 800-88 Revision 1 Types Of Destruction
+Rev. 2 gives the decision and assurance framework. For device-specific techniques, consult [IEEE 2883](https://standards.ieee.org/ieee/2883/10277/) or another standard your organization accepts. Check the exact model and interface against the approved procedure.
 
-The National Institute of Standards and Technology (NIST) has published a guideline for sanitizing removable media, known as NIST Special Publication 800-88 Revision 1. The guideline outlines several methods for sanitizing removable media, including physical destruction, clearing, and purging.
+## Choose a technique for the medium
 
-### Physical Destruction
+- **Magnetic HDD.** When policy accepts Clear, use an approved overwrite across all user-addressable locations. For Purge, use an approved device-native technique with documented coverage of areas ordinary writes cannot reach, such as remapped sectors. Approved degaussing is an option for compatible magnetic HDDs if reuse is unnecessary.
+- **SSD.** Wear leveling, spare capacity, and remapped blocks limit what host overwrites reach. For Purge, use a supported, approved device sanitize technique such as block erase or qualifying cryptographic erase. Degaussing is ineffective on SSDs.
+- **USB flash drive or memory card.** When policy accepts Clear, use an approved technique covering all user-addressable storage. Verify whether the exact device and connection expose an approved Purge technique. If Purge is required and unavailable or unverifiable, use approved destruction.
+- **Optical disc.** When an approved logical technique cannot provide the required protection, such as for a write-once CD, DVD, or Blu-ray disc, use approved destruction suited to optical media.
 
-**Physical destruction is the most secure method of sanitizing removable media.** This method involves physically destroying the device, making it impossible for anyone to recover any data from it. Physical destruction can be achieved by shredding, melting, or pulverizing the device.
+Rely on **cryptographic erase** only if suitable encryption protected all target data from the start or since the last effective sanitization, and the procedure sanitizes every relevant key copy, including recoverable backups or escrow copies. Confirm implementation assurance and key coverage before selecting the technique. See [Rev. 2, section 3.2](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-88r2.pdf).
 
-### Clearing
+## Verify, validate, and record
 
-Clearing is the process of overwriting the data on a device with a series of binary values. This method is less secure than physical destruction but is still effective in sanitizing most removable media. NIST 800-88 Revision 1 recommends using a software tool that meets the standards set by the Department of Defense (DoD) [5220.22-M](https://simeononsecurity.com/articles/dod-5220.22-m-data-sanitization-summarized/) specification.
+1. **Verify execution.** Check completion status, errors, anomalies, and device health. For destruction, inspect the remnants and confirm the equipment used.
+2. **Validate the result.** Decide whether the technique and evidence meet the required protection. If validation fails, keep the device in controlled custody and use another approved technique or escalate to a stronger method.
+3. **Record disposition.** Log the device identifier, media type, method, technique, operator, date, verification evidence, validation decision, and destination. See [Rev. 2, sections 4.5–4.6 and Appendix C](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-88r2.pdf).
 
-### Purging
+For example, consider an SSD with sensitive data leaving your organization. If policy requires Purge and the model supports approved block erase, record the command outcome and validate coverage before release. If the device reports an error and no approved Purge technique remains, hold the drive for approved destruction and record the disposition.
 
-Purging is the process of overwriting the data on a device multiple times with a pattern of binary values. This method is more secure than clearing and is recommended for sanitizing sensitive data. NIST 800-88 Revision 1 recommends using a software tool that meets the standards set by the [DoD 5220.22-M](https://simeononsecurity.com/articles/dod-5220.22-m-data-sanitization-summarized/) specification.
-
-__________________________________________
-
-## Conclusion
-
-Wrapping up, **sanitizing removable media is crucial to ensure that sensitive data stored on these devices isn't leaked or accessed by unauthorized persons.** NIST 800-88 Revision 1 provides guidelines for sanitizing all types of removable media, including hard drives, SSDs, USB flash drives, CDs, DVDs, and Blu-ray disks, including physical destruction, clearing, and purging. **Physical destruction is the most secure method of sanitizing removable media, but clearing and purging are also effective methods that provide a high level of security.**
-
-**Note that sanitizing removable media is only one aspect of a comprehensive data security strategy.** Other measures, such as encryption and secure data storage, should also be implemented to ensure the protection of sensitive data.
-
+If a tool offers a legacy overwrite profile, check its actual coverage and approval before selecting a method. See the [history of DoD 5220.22-M overwrite profiles](/articles/dod-5220.22-m-data-sanitization-summarized/).

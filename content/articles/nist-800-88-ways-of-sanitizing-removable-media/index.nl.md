@@ -1,42 +1,41 @@
 ---
-title: "Door NIST goedgekeurde methoden voor het veilig wissen van verwijderbare media"
+title: "NIST SP 800-88 Rev. 2: gids voor het veilig wissen van opslagmedia"
 date: 2023-02-11
-lastmod: 2026-11-11
+lastmod: 2026-12-29
 toc: true
 draft: false
-description: "Lees hoe je harde schijven, SSD's, USB-sticks, cd's, dvd's en Blu-ray-schijven volgens NIST wist om gevoelige gegevens tegen onbevoegde toegang te beschermen."
-tags: ["Door NIST goedgekeurde methoden", "Verwijderbare media veilig wissen", "Harde schijven", "SSD's", "USB-flashstations", "CD's", "DVD's", "Blu-ray-schijven", "Gegevensbeveiliging", "Bescherming van gevoelige gegevens"]
+description: "Kies Clear, Purge of Destroy voor HDD’s, SSD’s en verwisselbaar flashgeheugen. Controleer en registreer het resultaat."
+tags: ["Veilig wissen", "NIST SP 800-88", "Harde schijven", "SSD’s", "USB-sticks", "Optische schijven", "Gegevensbeveiliging"]
 cover: "/img/cover/An_image_of_a_person_holding_a_USB_flash_drive_with_a_shreder.webp"
-coverAlt: "Een persoon houdt een USB-flashstation vast, met een papierversnipperaar op de achtergrond."
+coverAlt: "Iemand houdt een USB-stick vast naast een versnipperaar"
 coverCaption: ""
 ---
 
-Verwijderbare media, zoals harde schijven, solid-state drives (SSD's), USB-flashstations, cd's, dvd's en Blu-ray-schijven, zijn onmisbaar in de digitale wereld. Ze worden veel gebruikt om gevoelige gegevens op te slaan en te verplaatsen. Daarom moet je voorkomen dat informatie uitlekt of toegankelijk wordt voor onbevoegden. Dit artikel beschrijft door NIST goedgekeurde methoden om allerlei verwijderbare media veilig te wissen.
+Na gewoon verwijderen of snel formatteren zijn gevoelige bestanden soms nog terug te halen op afgedankte harde schijven, SSD’s en USB-sticks. Hoe maak je jouw opslagmedium veilig voor hergebruik of afvoer? Kies **Clear, Purge of Destroy** op basis van de opslagtechnologie, de gevoeligheid van de gegevens, de bestemming en het organisatiebeleid. [NIST SP 800-88 Rev. 2](https://csrc.nist.gov/pubs/sp/800/88/r2/final) verving revisie 1 in september 2025.
 
-## Waarom verwijderbare media veilig wissen?
+## Logisch wissen, grondig wissen en vernietigen
 
-**Veilig wissen is belangrijk omdat opgeslagen gegevens vaak eenvoudig te herstellen zijn, zelfs nadat ze zijn verwijderd.** Bij het verwijderen verdwijnt alleen de verwijzing naar de gegevens. De gegevens zelf blijven op de schijf staan totdat ze worden overschreven. Kwaadwillenden kunnen ze daardoor met herstelsoftware terughalen.
+- **Logisch wissen (Clear).** Pas logische technieken toe op alle opslaglocaties die de gebruiker kan adresseren. Dit beschermt tegen eenvoudig, niet-invasief herstel via de gebruikersinterface.
+- **Grondig wissen (Purge).** Maakt herstel met de meest geavanceerde laboratoriumtechnieken onhaalbaar. Het medium blijft mogelijk herbruikbaar. Geef waar mogelijk de voorkeur aan Purge. Afhankelijk van het apparaat omvat een goedgekeurde techniek bijvoorbeeld een speciale overschrijfopdracht, het wissen van blokken of cryptografisch wissen. Herhaald overschrijven vanaf het hostsysteem maakt van Clear geen Purge.
+- **Vernietigen (Destroy).** Maakt herstel met de meest geavanceerde laboratoriumtechnieken onhaalbaar en sluit hergebruik voor opslag uit. Gebruik goedgekeurde apparatuur en een procedure die bij het medium past.
 
-## Methoden uit NIST 800-88 Revision 1
+Rev. 2 beschrijft hoe je een methode kiest en het resultaat beoordeelt. Raadpleeg voor apparaatspecifieke technieken [IEEE 2883](https://standards.ieee.org/ieee/2883/10277/) of een andere norm die je organisatie accepteert. Toets het exacte model en de interface aan de goedgekeurde procedure.
 
-Het National Institute of Standards and Technology (NIST) publiceerde richtlijnen voor het veilig wissen van verwijderbare media: NIST Special Publication 800-88 Revision 1. De richtlijnen beschrijven meerdere methoden, waaronder fysieke vernietiging, Clear en Purge.
+## Kies een techniek per opslagmedium
 
-### Fysieke vernietiging
+- **Magnetische harde schijf (HDD).** Als het beleid Clear toestaat, overschrijf je alle door de gebruiker adresseerbare locaties met een goedgekeurde techniek. Gebruik voor Purge een goedgekeurde ingebouwde techniek met gedocumenteerde dekking van gebieden buiten het bereik van gewone schrijfbewerkingen, zoals omgeleide sectoren. Goedgekeurd demagnetiseren is een optie voor geschikte magnetische schijven als hergebruik niet nodig is.
+- **SSD.** Slijtageverdeling, reservecapaciteit en omgeleide blokken beperken het bereik van schrijfbewerkingen vanaf het hostsysteem. Gebruik voor Purge een goedgekeurde techniek die het apparaat ondersteunt, zoals blokken wissen of cryptografisch wissen onder de juiste voorwaarden. Demagnetiseren werkt niet bij SSD’s.
+- **USB-stick of geheugenkaart.** Als het beleid Clear toestaat, gebruik je een goedgekeurde techniek voor alle door de gebruiker adresseerbare opslag. Controleer of het specifieke apparaat en de aansluiting toegang bieden tot een goedgekeurde Purge-techniek. Als Purge verplicht is en geen goedgekeurde techniek zowel beschikbaar als verifieerbaar is, gebruik je een goedgekeurde vernietigingsmethode.
+- **Optische schijf.** Als geen goedgekeurde logische techniek de vereiste bescherming biedt, bijvoorbeeld bij een eenmalig beschrijfbare cd, dvd of Blu-ray-disc, gebruik je een goedgekeurde vernietigingsmethode voor optische media.
 
-**Fysieke vernietiging is de veiligste methode om verwijderbare media te wissen.** Hierbij wordt het apparaat fysiek vernietigd, zodat niemand de gegevens kan herstellen. Dit kan door het apparaat te versnipperen, smelten of verpulveren.
+Gebruik **cryptografisch wissen** alleen als passende versleuteling vanaf het begin of sinds de laatste effectieve sanering alle doelgegevens beschermde en de procedure alle relevante sleutelkopieën wist, inclusief herstelbare reservekopieën en in bewaring gegeven kopieën. Controleer de betrouwbaarheid van de implementatie en welke sleutels de procedure afdekt. Zie [Rev. 2, paragraaf 3.2](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-88r2.pdf).
 
-### Clear (wissen)
+## Verifieer, valideer en registreer
 
-Clear overschrijft de gegevens op een apparaat met een reeks binaire waarden. Deze methode is minder veilig dan fysieke vernietiging, maar werkt nog steeds voor de meeste verwijderbare media. NIST 800-88 Revision 1 raadt software aan die voldoet aan de norm in de specificatie [DoD 5220.22-M](https://simeononsecurity.com/articles/dod-5220.22-m-data-sanitization-summarized/) van het Amerikaanse ministerie van Defensie.
+1. **Verifieer de uitvoering.** Controleer de voltooiingsstatus, fouten, afwijkingen en de toestand van het apparaat. Inspecteer bij vernietiging de resten en controleer welke apparatuur is ingezet.
+2. **Valideer het resultaat.** Stel vast of de techniek en het bewijs aan de vereiste bescherming voldoen. Als validatie mislukt, houd je het apparaat onder gecontroleerd beheer en kies je een andere goedgekeurde techniek of een strengere methode.
+3. **Registreer de bestemming.** Leg de apparaatidentificatie, het soort opslagmedium, de methode, de techniek, de uitvoerder, de datum, het verificatiebewijs, het validatiebesluit en de bestemming vast. Zie [Rev. 2, paragrafen 4.5–4.6 en bijlage C](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-88r2.pdf).
 
-### Purge (grondige reiniging)
+Stel dat een SSD met gevoelige gegevens je organisatie verlaat. Als het beleid Purge vereist en het model een goedgekeurde techniek voor het wissen van blokken ondersteunt, registreer je de uitkomst van de opdracht en valideer je de dekking voor vrijgave. Meldt het apparaat een fout en is er geen andere goedgekeurde Purge-techniek, houd de schijf dan onder beheer tot goedgekeurde vernietiging en leg de bestemming vast.
 
-Purge overschrijft de gegevens op een apparaat meerdere keren met een patroon van binaire waarden. Dit is veiliger dan Clear en wordt aanbevolen voor gevoelige gegevens. NIST 800-88 Revision 1 raadt software aan die voldoet aan de norm in de specificatie [DoD 5220.22-M](https://simeononsecurity.com/articles/dod-5220.22-m-data-sanitization-summarized/).
-
-__________________________________________
-
-## Conclusie
-
-Kortom, **verwijderbare media veilig wissen is noodzakelijk om te voorkomen dat gevoelige gegevens uitlekken of door onbevoegden worden ingezien.** NIST 800-88 Revision 1 beschrijft methoden voor alle soorten verwijderbare media, waaronder harde schijven, SSD's, USB-flashstations, cd's, dvd's en Blu-ray-schijven. De methoden zijn fysieke vernietiging, Clear en Purge. **Fysieke vernietiging is het veiligst, maar Clear en Purge werken ook en bieden een hoog beveiligingsniveau.**
-
-**Veilig wissen is slechts één onderdeel van een volledige gegevensbeveiligingsstrategie.** Gebruik ook maatregelen zoals versleuteling en veilige gegevensopslag om gevoelige gegevens te beschermen.
+Biedt een programma een verouderd overschrijfprofiel, controleer dan de feitelijke dekking en goedkeuring voordat je een methode kiest. Zie de [geschiedenis van DoD 5220.22-M-overschrijfprofielen](/articles/dod-5220.22-m-data-sanitization-summarized/).

@@ -1,42 +1,41 @@
 ---
-title: "Métodos aprovados pelo NIST para sanitizar mídias removíveis"
+title: "NIST SP 800-88 Rev. 2: guia de sanitização de mídias"
 date: 2023-02-11
-lastmod: 2026-11-11
+lastmod: 2026-12-29
 toc: true
 draft: false
-description: "Conheça os métodos do NIST para sanitizar discos rígidos, SSDs, unidades USB e mídias ópticas e proteger dados confidenciais contra acesso não autorizado."
-tags: ["Métodos aprovados pelo NIST", "Sanitização de mídias removíveis", "Discos rígidos", "SSDs", "Unidades flash USB", "CDs", "DVDs", "Discos Blu-ray", "Segurança de dados", "Proteção de dados confidenciais"]
+description: "Escolha Clear, Purge ou Destroy para HDs, SSDs e mídias flash removíveis. Verifique e documente o resultado."
+tags: ["Sanitização de mídias", "NIST SP 800-88", "Discos rígidos", "SSDs", "Pendrives", "Discos ópticos", "Segurança de dados"]
 cover: "/img/cover/An_image_of_a_person_holding_a_USB_flash_drive_with_a_shreder.webp"
-coverAlt: "Uma pessoa segura uma unidade flash USB, com uma fragmentadora ao fundo."
+coverAlt: "Uma pessoa segura um pendrive perto de um triturador"
 coverCaption: ""
 ---
 
-Mídias removíveis, como discos rígidos, unidades de estado sólido (SSD), unidades flash USB, CDs, DVDs e discos Blu-ray, são parte importante do mundo digital atual. Esses dispositivos são usados para armazenar e transferir dados confidenciais. Por isso, é preciso impedir que as informações neles contidas vazem ou sejam acessadas por pessoas não autorizadas. Este artigo apresenta os métodos aprovados pelo NIST para sanitizar todos os tipos de mídia removível.
+Após uma exclusão comum ou uma formatação rápida, arquivos sensíveis ainda podem ser recuperados de alguns HDs, SSDs e pendrives desativados. Como sanitizar seu dispositivo antes de reutilizá-lo ou descartá-lo? Escolha **Clear, Purge ou Destroy** de acordo com a tecnologia, a sensibilidade dos dados, a destinação e a política da organização. O [NIST SP 800-88 Rev. 2](https://csrc.nist.gov/pubs/sp/800/88/r2/final) substituiu a revisão 1 em setembro de 2025.
 
-## Por que sanitizar mídias removíveis?
+## Limpeza, purga e destruição
 
-**Sanitizar mídias removíveis é essencial porque os dados armazenados nelas podem ser recuperados com facilidade, mesmo depois de apagados.** Quando os dados são apagados, somente a referência a eles é removida. Os dados reais continuam no disco até serem sobrescritos. Isso permite que agentes mal-intencionados recuperem informações confidenciais usando programas de recuperação de dados.
+- **Limpeza (Clear).** Aplica técnicas lógicas a todos os locais de armazenamento endereçáveis pelo usuário. O objetivo é impedir a recuperação simples e não invasiva pela interface disponível ao usuário.
+- **Purga (Purge).** Torna inviável a recuperação com técnicas laboratoriais de última geração e mantém a mídia potencialmente reutilizável. Prefira a purga quando for possível. Conforme o dispositivo, a técnica aprovada pode usar um comando específico de sobrescrita, apagamento de blocos ou apagamento criptográfico. Repetir a sobrescrita a partir do computador não transforma limpeza em purga.
+- **Destruição (Destroy).** Torna inviável a recuperação com técnicas laboratoriais de última geração e impede a reutilização para armazenamento. Use equipamentos aprovados e um processo adequado à mídia.
 
-## Tipos de destruição da NIST 800-88 Revision 1
+A Rev. 2 estabelece a estrutura de decisão e avaliação. Para técnicas específicas de cada dispositivo, consulte a [IEEE 2883](https://standards.ieee.org/ieee/2883/10277/) ou outra norma aceita pela organização. Confira o modelo exato e a interface com base no procedimento aprovado.
 
-O National Institute of Standards and Technology (NIST) publicou uma diretriz para sanitizar mídias removíveis, conhecida como NIST Special Publication 800-88 Revision 1. Ela descreve vários métodos, incluindo destruição física, Clear e Purge.
+## Escolha uma técnica conforme a mídia
 
-### Destruição física
+- **Disco rígido magnético (HDD).** Se a política aceitar limpeza, use uma sobrescrita aprovada de todos os locais endereçáveis pelo usuário. Para purga, use uma técnica nativa aprovada, com cobertura documentada de áreas fora do alcance das gravações comuns, como setores remapeados. A desmagnetização aprovada é uma opção para HDs compatíveis quando não houver necessidade de reutilização.
+- **SSD.** O nivelamento de desgaste, o espaço de reserva e os blocos remapeados limitam o alcance das gravações do computador. Para purga, use uma técnica aprovada que o dispositivo ofereça, como apagamento de blocos ou apagamento criptográfico quando os requisitos forem atendidos. A desmagnetização não funciona em SSDs.
+- **Pendrive ou cartão de memória.** Se a política aceitar limpeza, use uma técnica aprovada que cubra todo o espaço endereçável pelo usuário. Verifique se o dispositivo e a conexão específicos oferecem acesso a uma técnica de purga aprovada. Se a purga for exigida e nenhuma técnica aprovada estiver disponível com um resultado verificável, use um processo de destruição aprovado.
+- **Disco óptico.** Se nenhuma técnica lógica aprovada oferecer a proteção exigida, como no caso de um CD, DVD ou Blu-ray gravável uma única vez, use um método de destruição aprovado para mídias ópticas.
 
-**A destruição física é o método mais seguro para sanitizar mídias removíveis.** Esse método destrói fisicamente o dispositivo, tornando impossível recuperar os dados. É possível triturar, derreter ou pulverizar o dispositivo.
+Use o **apagamento criptográfico** apenas se a criptografia adequada tiver protegido todos os dados-alvo desde o início ou desde a última sanitização efetiva, e se o procedimento sanitizar todas as cópias relevantes das chaves, incluindo cópias de segurança recuperáveis ou em custódia. Confirme a confiabilidade da implementação e quais chaves são cobertas. Consulte a [Rev. 2, seção 3.2](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-88r2.pdf).
 
-### Clear
+## Verifique, valide e documente
 
-Clear é o processo de sobrescrever os dados de um dispositivo com uma sequência de valores binários. É menos seguro que a destruição física, mas ainda é eficaz para sanitizar a maioria das mídias removíveis. A NIST 800-88 Revision 1 recomenda uma ferramenta de software que atenda aos padrões da especificação [5220.22-M](https://simeononsecurity.com/articles/dod-5220.22-m-data-sanitization-summarized/) do Departamento de Defesa dos EUA (DoD).
+1. **Verifique a execução.** Confira o estado de conclusão, os erros, as anomalias e a condição do dispositivo. Em caso de destruição, inspecione os fragmentos e confirme o equipamento usado.
+2. **Valide o resultado.** Decida se a técnica e as evidências atendem à proteção exigida. Se a validação falhar, mantenha o dispositivo sob custódia controlada e use outra técnica aprovada ou um método mais rigoroso.
+3. **Registre a destinação.** Anote o identificador do dispositivo, o tipo de mídia, o método, a técnica, o operador, a data, as evidências da verificação, a decisão de validação e a destinação. Consulte a [Rev. 2, seções 4.5–4.6 e apêndice C](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-88r2.pdf).
 
-### Purge
+Considere um SSD com dados sensíveis que sairá da sua organização. Se a política exigir purga e o modelo oferecer suporte a um apagamento de blocos aprovado, registre o resultado do comando e valide a cobertura antes da liberação. Se o dispositivo indicar um erro e não restar outra técnica de purga aprovada, mantenha o SSD sob custódia até a destruição aprovada e registre a destinação final.
 
-Purge é o processo de sobrescrever os dados de um dispositivo várias vezes com um padrão de valores binários. É mais seguro que Clear e recomendado para sanitizar dados confidenciais. A NIST 800-88 Revision 1 recomenda uma ferramenta de software que atenda aos padrões da especificação [DoD 5220.22-M](https://simeononsecurity.com/articles/dod-5220.22-m-data-sanitization-summarized/).
-
-__________________________________________
-
-## Conclusão
-
-Em resumo, **sanitizar mídias removíveis é essencial para impedir que dados confidenciais armazenados nelas vazem ou sejam acessados por pessoas não autorizadas.** A NIST 800-88 Revision 1 apresenta diretrizes para sanitizar todos os tipos de mídia removível, incluindo discos rígidos, SSDs, unidades flash USB, CDs, DVDs e discos Blu-ray, por meio de destruição física, Clear e Purge. **A destruição física é o método mais seguro, mas Clear e Purge também são eficazes e oferecem um alto nível de segurança.**
-
-**A sanitização de mídias removíveis é apenas uma parte de uma estratégia abrangente de segurança de dados.** Também é preciso adotar medidas como criptografia e armazenamento seguro para proteger dados confidenciais.
+Se uma ferramenta oferecer um perfil de sobrescrita antigo, verifique a cobertura real e a aprovação antes de escolher um método. Consulte o [histórico dos perfis de sobrescrita DoD 5220.22-M](/articles/dod-5220.22-m-data-sanitization-summarized/).

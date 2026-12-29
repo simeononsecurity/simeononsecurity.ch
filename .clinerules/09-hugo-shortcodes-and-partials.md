@@ -29,6 +29,9 @@ Hugo is a static site generator. Key rules that affect content authoring:
   production content.
 - Embedded HTML in Markdown is only passed through if `markup.goldmark.renderer.unsafe = true`
   is set in the site config. Use shortcodes instead of raw HTML to avoid this requirement.
+- In Japanese and Chinese Markdown, follow a closing `**` with a space or sentence
+  punctuation when the bold span ends in punctuation such as `）` before a word.
+  Inspect rendered article text for `<strong>` and literal asterisks.
 
 ### Section pagination and article list schema
 

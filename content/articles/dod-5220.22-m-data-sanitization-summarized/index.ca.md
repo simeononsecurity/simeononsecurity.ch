@@ -1,125 +1,34 @@
 ---
-title: "L'estàndard de sanejament de dades DoD 5220.22-M"
+title: "Sobreescriptura DoD 5220.22-M i sanejament actual de suports"
 date: 2023-02-12
+lastmod: 2026-12-29
 toc: true
 draft: false
-description: L'especificació DoD 5220.22-M és un estàndard crític per esborrar de manera segura informació sensible de mitjans d'emmagatzematge digitals, àmpliament utilitzat per l'exèrcit i les organitzacions governamentals dels EUA.
-tags:
-- sanejament de dades
-- esborrat segur
-- informació sensible
-- seguretat de dades
-- mitjans d'emmagatzematge digitals
-- DoD 5220.22-M
-- protecció de dades
-- privacitat de dades
-- seguretat de la informació
-- eliminació de dades
-- prevenció de filtracions de dades
-- programari de sanejament de dades
-- seguretat digital
-- destrucció de dades
-- gestió de dades
-- esborrat segur de dades
-- prevenció de recuperació de dades
-- ciberseguretat
-- esborrat de dades
-- gestió de la informació
-- eliminació segura
-- mètodes de destrucció de dades
-- procés de sanejament de dades
-- sobreescriptura de dades
-- verificació de dades
-- estàndards de sanejament de dades
-- millors pràctiques d'eliminació de dades
-- eliminació segura de dades
-- reutilització segura
-- compliment del sanejament de dades
-- gestió segura de dades
-cover: /img/cover/An_image_of_a_hard_drive_being_securely_erased_using_data.webp
-coverAlt: Una imatge d'un disc dur esborrat de manera segura amb programari de sanejament de dades, amb un cadenat o un escut simbolitzant la seguretat al primer pla
-coverCaption: ''
-lastmod: 2026-10-08
+description: "Què era el perfil de sobreescriptura DoD 5220.22-M i com triar i verificar un sanejament de suports actual."
+tags: ["DoD 5220.22-M", "Sanejament de suports", "NISPOM", "NIST SP 800-88", "Sobreescriptura de dades", "Seguretat de les dades"]
+cover: "/img/cover/An_image_of_a_hard_drive_being_securely_erased_using_data.webp"
+coverAlt: "Un disc dur amb un símbol d’esborrament segur de dades"
+coverCaption: ""
 ---
 
-La **especificació del Departament de Defensa (DoD) 5220.22-M** és un estàndard de sanejament de dades que descriu el procés per esborrar dades de manera segura de mitjans d'emmagatzematge digitals. Està dissenyat per assegurar que la informació sensible no sigui recuperable per persones no autoritzades. L'especificació cobreix molts mitjans d'emmagatzematge digitals, incloent-hi **discos durs, unitats d'estat sòlid i mitjans extraïbles com unitats USB i disquets**.
+La teva eina d’esborrament de discs ofereix un perfil **DoD 5220.22-M**. Convé fer-lo servir abans de donar sortida a una unitat retirada? L’etiqueta identifica un perfil històric de sobreescriptura. Tria la tècnica segons el dispositiu, la sensibilitat de les dades, la destinació de la unitat i les normes aplicables al suport. La [NIST SP 800-88 Rev. 2](https://csrc.nist.gov/pubs/sp/800/88/r2/final) defineix el marc actual de sanejament de suports.
 
-## Què és l'especificació DoD 5220.22-M?
+## Què significava l’etiqueta històrica
 
-L'especificació DoD 5220.22-M és un **estàndard de sanejament de dades** que descriu el procés per esborrar dades de manera segura de mitjans d'emmagatzematge digitals. Està dissenyat per assegurar que la **informació sensible** no sigui recuperable per persones no autoritzades. L'especificació cobreix molts mitjans d'emmagatzematge digitals, incloent-hi **discos durs, unitats d'estat sòlid i mitjans extraïbles** com unitats USB i disquets.
+DoD 5220.22-M era el **manual operatiu del programa nacional de seguretat industrial dels Estats Units (NISPOM)**. Una antiga matriu de neteja i sanejament recollia una seqüència de sobreescriptura per als discs magnètics als quals s’aplicava. La seqüència escrivia un caràcter, el seu complement i un caràcter aleatori, i després en verificava el resultat. La matriu prohibia el mètode per sanejar suports amb informació classificada com a Alt Secret. Consulta [la matriu històrica del NISPOM, mètode d](https://allegrosupport.com/products/d522022m.pdf).
 
-L'especificació DoD 5220.22-M requereix l'ús d'un **procés de sanejament de dades de múltiples passes** per assegurar que totes les dades s'esborren de manera segura. La **primera passada** del procés sobreescriu les dades amb una sèrie de zeros, la **segona passada** sobreescriu les dades amb una sèrie d'uns, i les **passes posteriors** sobreescriuen les dades amb patrons aleatoris. Aquest procés fa que sigui extremadament difícil, si no impossible, que algú pugui recuperar les dades que estaven emmagatzemades al mitjà.
+El Departament de Defensa dels Estats Units va retirar les especificacions de sobreescriptura del manual el 2006. La [norma NISPOM, 32 CFR part 117](https://www.ecfr.gov/current/title-32/subtitle-A/chapter-I/subchapter-D/part-117) actual regula la protecció d’informació classificada en el programa nacional de seguretat industrial. Per als suports classificats sotmesos a la norma, segueix els requisits contractuals aplicables i les instruccions de l’organisme de seguretat competent. Consulta les seccions 117.15(g) i 117.18 i [NIST Rev. 2, secció 3.1.1, nota al peu 5](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-88r2.pdf).
 
-L'especificació DoD 5220.22-M és àmpliament reconeguda i implementada per diverses organitzacions, incloent agències governamentals, entitats militars i empreses que gestionen informació sensible. Seguir aquesta especificació ajuda a garantir el compliment de les normatives de seguretat i protegeix contra filtracions de dades o accessos no autoritzats a informació sensible.
+## Tria un mètode i una eina actuals
 
-## Per què és important l'especificació DoD 5220.22-M?
+- **Disc dur magnètic (HDD).** Una sobreescriptura aprovada de tot l’espai que l’usuari pot adreçar compleix el mètode Clear (neteja) quan la política accepta aquest nivell. Si exigeix Purge (purga), tria una tècnica aprovada que cobreixi les àrees requerides del dispositiu.
+- **SSD, unitat flaix USB o targeta de memòria.** Les passades de sobreescriptura ordinàries no arriben a les zones que el sistema amfitrió no pot adreçar. Si cal aplicar Purge, fes servir una tècnica aprovada que el dispositiu admeti. Si no hi ha cap tècnica Purge aprovada i disponible que es pugui verificar, fes servir un mètode de destrucció aprovat.
+- **Evidències de l’eina.** Comprova el model exacte i la interfície, les àrees cobertes, els errors notificats i els registres que produeix l’eina. Un perfil del fabricant o el nombre de passades, per si sols, no demostren el compliment ni l’eficàcia del sanejament.
 
-L'especificació DoD 5220.22-M és important perquè ajuda a protegir la informació sensible que s'emmagatzema en mitjans digitals. L'exèrcit dels EUA i altres organitzacions governamentals sovint gestionen informació sensible que cal protegir, com ara **intel·ligència classificada, informació personal i dades financeres confidencials**. Si aquesta informació caigués en mans equivocades, podria tenir conseqüències greus, incloent amenaces a la seguretat nacional, frau financer i robatori d'identitat.
+La [guia NIST Rev. 2 de sanejament de suports](/articles/nist-800-88-ways-of-sanitizing-removable-media/) explica com triar entre Clear (neteja), Purge (purga) i Destroy (destrucció), els requisits de l’esborrament criptogràfic i les normes per a dispositius a què remet la revisió 2.
 
-L'especificació DoD 5220.22-M proporciona un **enfocament estandarditzat** per al sanejament de dades, que és crucial per protegir la informació sensible. Seguint aquesta especificació, les organitzacions poden:
+## Verifica el resultat abans de donar sortida al suport
 
-1. **Mitigar el risc de filtració de dades**: Esborrar dades de manera segura evita l'accés no autoritzat i minimitza el risc de filtracions. Això és especialment important quan es disposa de mitjans d'emmagatzematge o es reutilitzen per a altres usos.
+Comprova l’estat de finalització i els errors o, en cas de destrucció, inspecciona’n les restes. Valida el resultat d’acord amb la teva política i les dades que calia sanejar. Registra el dispositiu, el mètode, la tècnica i l’eina, l’operador, la data, les proves de verificació, la decisió de validació i la destinació del suport. Mantén en custòdia controlada els dispositius en què el sanejament ha fallat mentre tries una altra tècnica aprovada o eleves el cas. Consulta [NIST Rev. 2, seccions 4.5–4.6 i apèndix C](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-88r2.pdf).
 
-2. **Mantenir el compliment normatiu**: L'especificació DoD 5220.22-M ajuda les organitzacions a complir els requisits reguladors relacionats amb la seguretat i la privacitat de dades. El compliment d'aquests estàndards sovint és obligatori per a agències governamentals i organitzacions en indústries altament regulades.
-
-3. **Protegir la informació sensible**: Implementant un procés de sanejament de dades de múltiples passes, les organitzacions poden assegurar que la informació sensible sigui irrecuperable. Això inclou informació personal identificable (PII), dades financeres, secrets comercials i altra informació confidencial.
-
-4. **Preservar la reputació**: Les filtracions de dades poden danyar greument la reputació d'una organització. Seguir l'especificació DoD 5220.22-M demostra un compromís amb la seguretat de les dades, generant confiança entre clients, socis i parts interessades.
-
-## Implementació de l'especificació DoD 5220.22-M
-
-Per implementar l'especificació DoD 5220.22-M, les organitzacions poden utilitzar diversos mètodes i eines dissenyades per al sanejament de dades. Aquestes eines sovint ofereixen característiques com:
-
-- **Sobreescriptura de múltiples passes**: La capacitat de realitzar diverses passes per sobreescriure les dades, seguint els patrons especificats a l'especificació.
-
-- **Verificació**: La capacitat de verificar que les dades s'han esborrat de manera segura després del procés de sanejament.
-
-- **Generació d'informes**: Creació d'informes detallats que documenten el procés de sanejament de dades per a finalitats d'auditoria.
-
-Les organitzacions poden triar entre una gamma de **programaris comercials de sanejament de dades** que compleixen l'especificació DoD 5220.22-M. Aquestes solucions sovint ofereixen interfícies fàcils d'usar, suport per a diferents tipus de mitjans d'emmagatzematge i funcions avançades per garantir la seguretat de les dades.
-
-Cal tenir en compte que l'especificació DoD 5220.22-M és només un dels diversos estàndards reconeguts de sanejament de dades. Altres estàndards àmpliament adoptats inclouen [**NIST SP 800-88**](https://simeononsecurity.com/articles/nist-800-88-ways-of-sanitizing-removable-media/) i **ATA Secure Erase**. Les organitzacions haurien d'avaluar els seus requisits específics i obligacions de compliment per determinar l'estàndard de sanejament de dades més adequat a seguir.
-
-______
-
-## Com s'utilitza l'especificació DoD 5220.22-M?
-
-L'especificació DoD 5220.22-M és utilitzada per l'exèrcit dels EUA i altres organitzacions governamentals per assegurar que la **informació sensible** s'esborri de manera segura dels mitjans d'emmagatzematge digitals abans de ser eliminats o reutilitzats. L'especificació s'aplica per sanejar dades de mitjans digitals que estan sent retirats o desmantellats.
-
-Per complir amb l'especificació DoD 5220.22-M, les organitzacions han d'utilitzar **programari de sanejament de dades** capaç de realitzar el **procés de sanejament de dades de múltiples passes** descrit a l'especificació. El programari ha de poder sobreescriure les dades del mitjà amb una sèrie de zeros, uns i patrons aleatoris. També ha de poder verificar que les dades s'han esborrat de manera segura.
-
-Les organitzacions que utilitzen l'especificació DoD 5220.22-M també han de **mantenir registres del procés de sanejament de dades**, incloent la data i hora en què es va realitzar el procés, el tipus de suport que es va sanejar i el mètode utilitzat. Aquesta informació és important per a finalitats d'auditoria i ajuda a garantir que l'organització compleix amb l'especificació DoD 5220.22-M.
-
-Seguint l'especificació DoD 5220.22-M, les organitzacions poden protegir eficaçment la informació sensible contra l'accés no autoritzat, reduir el risc de filtració de dades i mantenir el compliment de les normatives de seguretat.
-
-______
-
-## Exemples de programari de sanejament de dades compatible amb DoD 5220.22-M
-
-Quan es tracta d'escollir un programari de sanejament de dades que compleixi amb l'especificació DoD 5220.22-M, hi ha diverses opcions reconegudes disponibles. Aquí tens tres programes recomanats:
-
-1. **Blancco**: Blancco ofereix una solució integral per a l'esborrat segur de dades i és àmpliament utilitzat per organitzacions de diversos sectors. El seu programari suporta el procés de sanejament de dades de múltiples passes requerit per l'especificació DoD 5220.22-M. Pots obtenir més informació sobre Blancco i les seves ofertes a la seva [pàgina oficial](https://www.blancco.com/).
-
-2. **Jetico BCWipe**: Jetico BCWipe és una altra opció fiable per al sanejament de dades compatible amb DoD 5220.22-M. El seu programari permet l'esborrat segur de dades utilitzant múltiples passes i patrons aleatoris. Per explorar més sobre Jetico BCWipe i les seves característiques, visita la seva [pàgina oficial](https://www.jetico.com/products/personal-privacy/bcwipe).
-
-3. **Eraser**: Eraser és una eina de sanejament de dades de codi obert que suporta l'estàndard DoD 5220.22-M. Ofereix una interfície senzilla i intuïtiva per esborrar dades de manera segura de diversos dispositius d'emmagatzematge. Per saber-ne més sobre Eraser i les seves capacitats, pots visitar la seva [pàgina oficial](https://eraser.heidi.ie/).
-
-Aquestes solucions de programari proporcionen les funcions i característiques necessàries per assegurar que les dades s'esborren de manera segura complint amb l'especificació DoD 5220.22-M. Assegura't d'avaluar els teus requisits específics i triar el programari que millor s'adapti a les teves necessitats.
-
-______
-
-## Compliment de l'especificació DoD 5220.22-M
-
-El compliment de l'especificació DoD 5220.22-M és essencial per a les organitzacions que gestionen informació sensible, especialment aquelles del govern o de sectors altament regulats. Implementant l'especificació i utilitzant programari de sanejament de dades compatible, les organitzacions poden:
-
-- **Protegir la informació sensible contra l'accés no autoritzat i la filtració de dades.**
-- **Assegurar el compliment de les normatives i estàndards de seguretat.**
-- **Mantenir una postura de seguretat sòlida i salvaguardar la seva reputació.**
-
-En general, l'especificació DoD 5220.22-M juga un paper vital en el sanejament de dades, permetent a les organitzacions esborrar dades de manera segura dels mitjans d'emmagatzematge digitals d'una forma que fa gairebé impossible la recuperació.
-
-______
-
-## Conclusió
-
-L'especificació DoD 5220.22-M és un estàndard crític per al sanejament de dades, utilitzat per l'exèrcit dels EUA i altres organitzacions governamentals. El compliment d'aquesta especificació assegura que la informació sensible s'esborri de manera segura dels mitjans d'emmagatzematge digitals abans de la seva eliminació o reutilització. Utilitzant programari de sanejament de dades que segueixi el procés de múltiples passes de l'especificació i mantenint registres adequats, les organitzacions poden protegir dades sensibles, mantenir el compliment i preservar la seva postura de seguretat.
+Per exemple, si la política exigeix Purge abans que una unitat flaix USB surti de l’organització, un informe que confirmi tres passades d’escriptura ordinària des de l’amfitrió no compleix el requisit. Si no tens cap tècnica Purge aprovada per a la unitat, documenta el rebuig i aplica una destrucció aprovada abans de retirar-la de custòdia.

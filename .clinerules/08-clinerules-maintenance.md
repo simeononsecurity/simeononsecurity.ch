@@ -139,6 +139,8 @@ the candidate before copying. Run it again on the in-tree bundle with
 the checkout.
 
 In zsh build loops, `status` is a read-only shell parameter. Store command exit codes in a task-specific variable such as `build_rc`.
+The `path` array is tied to `PATH`. Use a task-specific name such as `bundle_dir`
+for loop values so command lookup stays intact.
 
 ## Repository Skills and Routing
 

@@ -1,125 +1,34 @@
 ---
-title: "La norme de désinfection des données DoD 5220.22-M"
+title: "Écrasement DoD 5220.22-M et assainissement actuel des supports"
 date: 2023-02-12
+lastmod: 2026-12-29
 toc: true
 draft: false
-description: La spécification DoD 5220.22-M est une norme essentielle pour l'effacement sécurisé des informations sensibles sur les supports de stockage numériques, largement utilisée par l'armée américaine et les organisations gouvernementales.
-tags:
-- désinfection des données
-- effacement sécurisé
-- informations sensibles
-- sécurité des données
-- supports de stockage numériques
-- DoD 5220.22-M
-- protection des données
-- confidentialité des données
-- sécurité de l'information
-- élimination des données
-- prévention des violations de données
-- logiciel de désinfection des données
-- sécurité numérique
-- destruction des données
-- gestion des données
-- effacement sécurisé des données
-- prévention de la récupération des données
-- cybersécurité
-- effacement des données
-- gestion de l'information
-- élimination sécurisée
-- méthodes de destruction des données
-- processus de désinfection des données
-- réécriture des données
-- vérification des données
-- normes de désinfection des données
-- meilleures pratiques d'élimination des données
-- élimination sécurisée des données
-- réutilisation sécurisée
-- conformité à la désinfection des données
-- gestion sécurisée des données
-cover: /img/cover/An_image_of_a_hard_drive_being_securely_erased_using_data.webp
-coverAlt: Une image d'un disque dur en cours d'effacement sécurisé à l'aide d'un logiciel de désinfection des données, avec un cadenas ou un bouclier symbolisant la sécurité au premier plan
-coverCaption: ''
-lastmod: 2026-10-08
+description: "Que signifiait l’écrasement DoD 5220.22-M ? Comment choisir et vérifier une méthode d’assainissement des supports ?"
+tags: ["DoD 5220.22-M", "Assainissement des supports", "NISPOM", "NIST SP 800-88", "Écrasement des données", "Sécurité des données"]
+cover: "/img/cover/An_image_of_a_hard_drive_being_securely_erased_using_data.webp"
+coverAlt: "Un disque dur accompagné d’un symbole d’effacement sécurisé des données"
+coverCaption: ""
 ---
 
-La **spécification du Département de la Défense (DoD) 5220.22-M** est une norme de désinfection des données qui décrit le processus d'effacement sécurisé des données sur les supports de stockage numériques. Elle est conçue pour garantir que les informations sensibles ne puissent pas être récupérées par des personnes non autorisées. La spécification couvre de nombreux supports de stockage numériques, y compris les **disques durs, les disques à état solide et les supports amovibles tels que les clés USB et les disquettes**.
+Votre logiciel d’effacement propose un profil **DoD 5220.22-M**. Convient-il avant de céder un disque mis hors service ? Ce libellé désigne un ancien profil d’écrasement. Choisissez une technique selon l’appareil, la sensibilité des données, la destination du support et les règles qui s’y appliquent. [NIST SP 800-88 Rev. 2](https://csrc.nist.gov/pubs/sp/800/88/r2/final) fournit le cadre actuel d’assainissement des supports.
 
-## Qu'est-ce que la spécification DoD 5220.22-M ?
+## Ce que désignait l’ancien libellé
 
-La spécification DoD 5220.22-M est une **norme de désinfection des données** qui décrit le processus d'effacement sécurisé des données sur les supports de stockage numériques. Elle est conçue pour garantir que les **informations sensibles** ne puissent pas être récupérées par des personnes non autorisées. La spécification couvre de nombreux supports de stockage numériques, y compris les **disques durs, les disques à état solide et les supports amovibles** tels que les clés USB et les disquettes.
+DoD 5220.22-M était le **manuel d’application du programme national américain de sécurité industrielle (NISPOM)**. Une ancienne grille d’effacement et d’assainissement prévoyait une séquence d’écrasement pour les disques magnétiques concernés. Elle consistait à écrire un caractère, son complément et un caractère aléatoire, puis à vérifier le résultat. La grille excluait cette méthode pour les supports contenant des informations classées Très secret. Voir [l’ancienne grille du NISPOM, méthode d](https://allegrosupport.com/products/d522022m.pdf).
 
-La spécification DoD 5220.22-M exige l'utilisation d'un **processus de désinfection des données à plusieurs passes** pour garantir que toutes les données soient effacées de manière sécurisée. La **première passe** du processus réécrit les données avec une série de zéros, la **deuxième passe** réécrit les données avec une série de uns, et les **passes suivantes** réécrivent les données avec des motifs aléatoires. Ce processus rend extrêmement difficile, voire impossible, la récupération des données stockées sur le support.
+Le département américain de la Défense a retiré les spécifications d’écrasement du manuel en 2006. L’actuelle [règle NISPOM, 32 CFR partie 117](https://www.ecfr.gov/current/title-32/subtitle-A/chapter-I/subchapter-D/part-117) régit la protection des informations classifiées dans le programme national de sécurité industrielle. Pour les supports classifiés visés, respectez le contrat applicable et les consignes de l’autorité de sécurité compétente. Voir les §§ 117.15(g) et 117.18 ainsi que [NIST Rev. 2, section 3.1.1, note 5](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-88r2.pdf).
 
-La spécification DoD 5220.22-M est largement reconnue et mise en œuvre par diverses organisations, y compris les agences gouvernementales, les entités militaires et les entreprises manipulant des informations sensibles. Le respect de cette spécification aide à garantir la conformité aux réglementations de sécurité et protège contre les violations de données ou l'accès non autorisé aux données sensibles.
+## Choisir une méthode et un outil actuels
 
-## Pourquoi la spécification DoD 5220.22-M est-elle importante ?
+- **Disque dur magnétique (HDD).** Un écrasement approuvé de tout l’espace adressable par l’utilisateur convient au niveau Clear (effacement) si la politique accepte ce niveau. Si elle impose Purge (purge), choisissez une technique approuvée qui couvre les zones requises de l’appareil.
+- **SSD, clé USB ou carte mémoire.** Les passes d’écrasement ordinaires laissent de côté les zones que l’hôte ne peut pas adresser. Si Purge est exigé, utilisez une technique approuvée et prise en charge par l’appareil. Faute de technique Purge approuvée, disponible et vérifiable, recourez à une destruction approuvée.
+- **Éléments de preuve produits par l’outil.** Vérifiez le modèle exact et l’interface, les zones couvertes, les erreurs signalées et les enregistrements produits. Un profil du fabricant ou un nombre de passes ne suffit pas à démontrer la conformité ni l’efficacité de l’assainissement.
 
-La spécification DoD 5220.22-M est importante car elle aide à protéger les informations sensibles stockées sur les supports de stockage numériques. L'armée américaine et d'autres organisations gouvernementales manipulent souvent des informations sensibles qui doivent être protégées, telles que des **renseignements classifiés, des informations personnelles et des données financières confidentielles**. Si ces informations tombaient entre de mauvaises mains, cela pourrait avoir de graves conséquences, notamment des menaces à la sécurité nationale, des fraudes financières et des vols d'identité.
+Le [guide d’assainissement des supports du NIST Rev. 2](/articles/nist-800-88-ways-of-sanitizing-removable-media/) explique comment choisir entre Clear (effacement), Purge (purge) et Destroy (destruction). Il présente les conditions de l’effacement cryptographique et les normes relatives aux appareils auxquelles renvoie la révision 2.
 
-La spécification DoD 5220.22-M fournit une **approche standardisée** de la désinfection des données, ce qui est crucial pour protéger les informations sensibles. En suivant cette spécification, les organisations peuvent :
+## Vérifier le résultat avant la sortie du support
 
-1. **Réduire le risque de fuite de données** : L'effacement sécurisé des données empêche l'accès non autorisé et minimise le risque de fuite de données. Cela est particulièrement important lors de l'élimination des supports de stockage ou de leur réaffectation.
+Contrôlez l’état d’achèvement et les erreurs ou, après destruction, examinez les restes. Validez le résultat au regard de votre politique et des données visées. Consignez l’appareil, la méthode, la technique et l’outil, l’opérateur, la date, les preuves de vérification, la décision de validation et le devenir du support. Gardez sous contrôle les appareils dont l’assainissement a échoué pendant que vous choisissez une autre technique approuvée ou soumettez le cas au niveau supérieur. Voir [NIST Rev. 2, sections 4.5–4.6 et annexe C](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-88r2.pdf).
 
-2. **Maintenir la conformité** : La spécification DoD 5220.22-M aide les organisations à respecter les exigences réglementaires liées à la sécurité et à la confidentialité des données. La conformité à ces normes est souvent obligatoire pour les agences gouvernementales et les organisations dans des secteurs fortement réglementés.
-
-3. **Protéger les informations sensibles** : En mettant en œuvre un processus de désinfection des données à plusieurs passes, les organisations peuvent garantir que les informations sensibles sont irrécupérables. Cela inclut les informations personnelles identifiables (IPI), les données financières, les secrets commerciaux et autres informations confidentielles.
-
-4. **Préserver la réputation** : Les violations de données peuvent gravement nuire à la réputation d'une organisation. Suivre la spécification DoD 5220.22-M démontre un engagement envers la sécurité des données, renforçant la confiance des clients, partenaires et parties prenantes.
-
-## Mise en œuvre de la spécification DoD 5220.22-M
-
-Pour mettre en œuvre la spécification DoD 5220.22-M, les organisations peuvent utiliser diverses méthodes et outils conçus pour la désinfection des données. Ces outils offrent souvent des fonctionnalités telles que :
-
-- **Réécriture multi-passes** : La capacité d'effectuer plusieurs passes pour réécrire les données, suivant les motifs spécifiés dans la norme.
-
-- **Vérification** : La capacité de vérifier que les données ont été effacées de manière sécurisée après le processus de désinfection.
-
-- **Rapports** : La génération de rapports détaillés documentant le processus de désinfection des données à des fins d'audit.
-
-Les organisations peuvent choisir parmi une gamme de **logiciels commerciaux de désinfection des données** conformes à la spécification DoD 5220.22-M. Ces solutions logicielles offrent souvent des interfaces conviviales, un support pour différents types de supports de stockage et des fonctionnalités avancées pour garantir la sécurité des données.
-
-Notez que la spécification DoD 5220.22-M n'est qu'une des nombreuses normes reconnues de désinfection des données. D'autres normes largement adoptées incluent [**NIST SP 800-88**](https://simeononsecurity.com/articles/nist-800-88-ways-of-sanitizing-removable-media/) et **ATA Secure Erase**. Les organisations doivent évaluer leurs besoins spécifiques et leurs obligations de conformité pour déterminer la norme de désinfection des données la plus appropriée à suivre.
-
-______
-
-## Comment la spécification DoD 5220.22-M est-elle utilisée ?
-
-La spécification DoD 5220.22-M est utilisée par l'armée américaine et d'autres organisations gouvernementales pour garantir que les **informations sensibles** sont effacées de manière sécurisée des supports de stockage numériques avant leur élimination ou réutilisation. La spécification est utilisée par les organisations pour désinfecter les données des supports numériques qui sont mis hors service ou déclassés.
-
-Pour se conformer à la spécification DoD 5220.22-M, les organisations doivent utiliser un **logiciel de désinfection des données** capable d'effectuer le **processus de désinfection des données à plusieurs passes** décrit dans la spécification. Le logiciel doit pouvoir réécrire les données sur le support avec une série de zéros, de uns et de motifs aléatoires. Il doit également pouvoir vérifier que les données ont été effacées de manière sécurisée.
-
-Les organisations qui utilisent la spécification DoD 5220.22-M doivent également **conserver des enregistrements du processus de désinfection des données**, y compris la date et l'heure à laquelle le processus a été effectué, le type de support désinfecté et la méthode utilisée. Ces informations sont importantes pour les audits et aident à garantir que l'organisation respecte la spécification DoD 5220.22-M.
-
-En suivant la spécification DoD 5220.22-M, les organisations peuvent protéger efficacement les informations sensibles contre tout accès non autorisé, réduire le risque de fuite de données et maintenir la conformité avec les réglementations de sécurité.
-
-______
-
-## Exemples de logiciels de désinfection des données conformes à la spécification DoD 5220.22-M
-
-Lorsqu'il s'agit de choisir un logiciel de désinfection des données conforme à la spécification DoD 5220.22-M, plusieurs options réputées sont disponibles. Voici trois logiciels recommandés :
-
-1. **Blancco** : Blancco offre une solution complète pour l'effacement sécurisé des données et est largement utilisé par des organisations dans divers secteurs. Leur logiciel prend en charge le processus de désinfection des données à plusieurs passes requis par la spécification DoD 5220.22-M. Vous pouvez en savoir plus sur Blancco et leurs offres sur leur [site officiel](https://www.blancco.com/).
-
-2. **Jetico BCWipe** : Jetico BCWipe est un autre choix fiable pour la désinfection des données conforme à la DoD 5220.22-M. Leur logiciel permet un effacement sécurisé des données en utilisant plusieurs passes et des motifs aléatoires. Pour en savoir plus sur Jetico BCWipe et ses fonctionnalités, visitez leur [site officiel](https://www.jetico.com/products/personal-privacy/bcwipe).
-
-3. **Eraser** : Eraser est un outil open source de désinfection des données qui prend en charge la norme DoD 5220.22-M. Il offre une interface simple et intuitive pour effacer en toute sécurité les données de divers dispositifs de stockage. Pour découvrir Eraser et ses capacités, vous pouvez visiter leur [site officiel](https://eraser.heidi.ie/).
-
-Ces solutions logicielles fournissent les fonctionnalités nécessaires pour garantir que les données sont effacées de manière sécurisée conformément à la spécification DoD 5220.22-M. Veillez à évaluer vos besoins spécifiques et à choisir le logiciel qui correspond le mieux à vos exigences.
-
-______
-
-## Conformité à la spécification DoD 5220.22-M
-
-La conformité à la spécification DoD 5220.22-M est essentielle pour les organisations qui traitent des informations sensibles, en particulier celles du gouvernement ou des secteurs fortement réglementés. En mettant en œuvre cette spécification et en utilisant un logiciel de désinfection conforme, les organisations peuvent :
-
-- **Protéger les informations sensibles contre tout accès non autorisé et les fuites de données.**
-- **Assurer la conformité aux réglementations et normes de sécurité.**
-- **Maintenir une posture de sécurité solide et protéger leur réputation.**
-
-Dans l'ensemble, la spécification DoD 5220.22-M joue un rôle crucial dans la désinfection des données, permettant aux organisations d'effacer de manière sécurisée les données des supports de stockage numériques de façon à rendre leur récupération quasiment impossible.
-
-______
-
-## Conclusion
-
-La spécification DoD 5220.22-M est une norme essentielle pour la désinfection des données, utilisée par l'armée américaine et d'autres organisations gouvernementales. Le respect de cette spécification garantit que les informations sensibles sont effacées en toute sécurité des supports de stockage numériques avant leur élimination ou réutilisation. En utilisant un logiciel de désinfection conforme au processus multi-passes de la spécification et en conservant des enregistrements appropriés, les organisations peuvent protéger les données sensibles, maintenir la conformité et préserver leur posture de sécurité.
+Par exemple, si votre politique impose Purge avant la sortie d’une clé USB de votre organisation, un rapport confirmant trois passes d’écriture ordinaires depuis l’hôte ne satisfait pas cette exigence. Sans technique Purge approuvée pour l’appareil, consignez le rejet et appliquez une destruction approuvée avant de faire sortir le support de votre contrôle.
