@@ -21,6 +21,15 @@ when assessing overlapping reader tasks or query intent across specific pages.
   when changing certification placement. Where a listing emits ItemList markup,
   match its ordered URLs to the visible cards under [rule 22](22-seo-metadata-and-structured-markup.md).
 
+## Audit recent refreshes for lost detail
+
+- Compare recent article commits and pending refreshes with the pre-refresh
+  source. Use large deletions to shortlist pages. Rank candidates by the reader
+  decisions, procedures, examples, and verification steps lost in each revision.
+- Restore supported material within the current draft. Record why outdated or
+  unsupported claims were removed. Check the original section fragments and
+  apply the restored material to the corresponding localized editions.
+
 ## Article opportunity research
 
 - Record one reader task, primary query, intended search market, proposed title and
