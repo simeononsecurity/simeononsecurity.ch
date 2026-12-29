@@ -1,7 +1,7 @@
 ---
 title: "Windows目录结构"
 date: 2023-07-26
-lastmod: 2026-11-15
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: 2026年完整指南，涵盖Windows目录结构，包括视觉图示、Windows 11更新、安全注意事项以及高效文件管理的专家导航技巧。
@@ -74,55 +74,60 @@ ______
 
 以下是Windows文件系统层级的全面视觉表示：
 
-```
-C:\ (根目录)
-│
-├── Windows\                    [系统文件和操作系统组件]
-│   ├── System32\              [64 位系统文件和可执行文件]
-│   ├── SysWOW64\              [64 位系统上的 32 位兼容层]
-│   ├── Boot\                  [启动配置和启动文件]
-│   ├── Fonts\                 [系统字体]
-│   ├── Temp\                  [系统临时文件]
-│   ├── assembly\              [.NET Framework 程序集]
-│   ├── inf\                   [驱动程序安装信息]
-│   ├── WinSxS\                [Windows Side-by-Side 组件存储区]
-│   ├── Logs\                  [系统日志文件]
-│   └── Security\              [安全策略和模板]
-│
-├── Program Files\              [64 位应用程序（在 64 位系统上）]
-│   ├── Common Files\          [共享程序组件]
-│   └── [应用程序文件夹]  [单独安装的程序]
-│
-├── Program Files (x86)\        [64 位系统上的 32 位应用程序]
-│   ├── Common Files\
-│   └── [应用程序文件夹]
-│
-├── Users\                      [用户配置文件目录]
-│   ├── Public\                [共享用户文件]
-│   ├── [用户名]\            [单个用户配置文件]
-│   │   ├── Desktop\           [桌面文件]
-│   │   ├── Documents\         [用户文档]
-│   │   ├── Downloads\         [下载的文件]
-│   │   ├── Pictures\          [用户图像]
-│   │   ├── Videos\            [用户视频]
-│   │   ├── Music\             [用户音频文件]
-│   │   ├── AppData\           [应用程序数据]
-│   │   │   ├── Local\         [特定于计算机的应用程序数据]
-│   │   │   ├── LocalLow\      [低完整性应用程序数据]
-│   │   │   └── Roaming\       [漫游配置文件数据]
-│   │   ├── OneDrive\          [与云同步的文件（Windows 11）]
-│   │   └── Contacts\          [用户联系人]
-│
-├── ProgramData\                [共享应用程序数据（隐藏）]
-│   ├── Microsoft\
-│   └── [应用程序数据]
-│
-├── PerfLogs\                   [性能日志和报告]
-│
-├── $Recycle.Bin\              [回收站（隐藏）]
-│
-└── System Volume Information\  [系统还原点（隐藏）]
-```
+{{< figure src="windows-directory-map.webp" alt="Windows 文件夹图将 Users 和 ProgramData 显示为两条独立分支。用户配置文件中的 AppData 分为 Local、LocalLow 和 Roaming。" caption="典型系统驱动器上的部分文件夹。完整的目录结构见下方。" >}}
+
+缩进的条目位于上一级文件夹内。实际位置取决于安装和用户配置文件的设置。
+
+**`C:\`**. 根目录
+
+- **`Windows\`**. 系统文件和操作系统组件
+  - `System32\`. 64 位系统文件和可执行文件
+  - `SysWOW64\`. 64 位系统上的 32 位兼容层
+  - `Boot\`. 启动配置和启动文件
+  - `Fonts\`. 系统字体
+  - `Temp\`. 系统临时文件
+  - `assembly\`. .NET Framework 程序集
+  - `inf\`. 驱动程序安装信息
+  - `WinSxS\`. Windows Side-by-Side 组件存储区
+  - `Logs\`. 系统日志文件
+  - `Security\`. 安全策略和模板
+- **`Program Files\`**. 64 位应用程序（在 64 位系统上）
+  - `Common Files\`. 共享程序组件
+  - `[应用程序文件夹]`. 单独安装的程序
+- **`Program Files (x86)\`**. 64 位系统上的 32 位应用程序
+  - `Common Files\`
+  - `[应用程序文件夹]`
+- **`Users\`**. 用户配置文件目录
+  - `Public\`. 共享用户文件
+  - `[用户名]\`. 单个用户配置文件 (`%USERPROFILE%`)
+    - `Desktop\`. 桌面文件
+    - `Documents\`. 用户文档
+    - `Downloads\`. 下载的文件
+    - `Pictures\`. 用户图像
+    - `Videos\`. 用户视频
+    - `Music\`. 用户音频文件
+    - `AppData\`. 应用程序数据
+      - `Local\`. 特定于计算机的应用程序数据
+      - `LocalLow\`. 低完整性应用程序数据
+      - `Roaming\`. 漫游配置文件数据
+    - `OneDrive\`. 与云同步的文件（Windows 11）
+    - `Contacts\`. 用户联系人
+- **`ProgramData\`**. 共享应用程序数据（隐藏）
+  - `Microsoft\`
+  - `[应用程序数据]`
+- **`PerfLogs\`**. 性能日志和报告
+- **`$Recycle.Bin\`**. 回收站（隐藏）
+- **`System Volume Information\`**. 系统还原点（隐藏）
+
+**应用数据示例**
+
+将路径变量粘贴到文件资源管理器的地址栏，打开对应于你的账户或计算机的文件夹。这些是用途示例。各应用自行选择存储位置。
+
+- `%APPDATA%`. 每位用户的设置，例如文本编辑器的偏好设置。配置漫游用户配置文件后，这些设置有可能随配置文件转移到其他计算机。
+- `%LOCALAPPDATA%`. 已登录用户的本地数据，例如浏览器可重新生成的图像缓存。应用也可能在此存放持久数据。
+- `%ProgramData%`. 本机共享的应用状态，例如备份服务的计划和任务历史记录。文件夹权限决定谁能访问。
+
+[Microsoft Learn 上的 Windows 已知文件夹](https://learn.microsoft.com/en-us/windows/win32/shell/knownfolderid)
 
 ______
 
@@ -514,10 +519,12 @@ Dism.exe /Online /Cleanup-Image /StartComponentCleanup /ResetBase
 ### 问题5：AppData目录过大
 
 **解决方案：**
-- 清理浏览器缓存（Chrome、Edge、Firefox）
-- 运行磁盘清理针对用户文件
-- 清理Teams/Outlook缓存
-- 删除不必要的应用数据
+- 清理浏览器缓存（Chrome、Edge、Firefox）。使用应用内置的缓存清理功能，或遵循厂商的说明。清理浏览器时，只选中缓存文件，以保留 Cookie 和登录状态。
+- 运行磁盘清理针对用户文件。检查所选类别，只删除你打算清理的临时文件。
+- 清理Teams/Outlook缓存。若厂商提供手动清理说明，请先关闭应用，再仅清理指定的缓存。重新打开应用，确认设置和数据完整。
+- 请保留完整的 `AppData` 目录树和应用文件夹。其中可能有配置文件、已保存的会话、本地数据库或离线工作数据。更改应用文件夹前请备份所需数据。
+
+下方报告显示 `%LOCALAPPDATA%` 下各文件夹的大小。请检查占用空间较大的文件夹。
 
 ```powershell
 # 显示 AppData 中最大的文件夹

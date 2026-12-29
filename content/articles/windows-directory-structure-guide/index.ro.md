@@ -1,7 +1,7 @@
 ---
 title: "Structura Directorului Windows"
 date: 2023-07-26
-lastmod: 2026-12-04
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: Ghid complet 2026 pentru structura directorului Windows, inclusiv diagrame vizuale, actualizări Windows 11, considerații de securitate și tehnici avansate de navigare pentru gestionarea eficientă a fișierelor.
@@ -74,55 +74,60 @@ La cel mai înalt nivel al structurii directorului, avem **directorul rădăcin�
 
 Iată o reprezentare vizuală cuprinzătoare a ierarhiei sistemului de fișiere Windows:
 
-```
-C:\ (Director rădăcină)
-│
-├── Windows\                    [Fișiere de sistem și componente ale sistemului de operare]
-│   ├── System32\              [Fișiere și executabile de sistem pe 64 de biți]
-│   ├── SysWOW64\              [Strat de compatibilitate pe 32 de biți în sistemele pe 64 de biți]
-│   ├── Boot\                  [Configurația de pornire și fișierele de inițializare]
-│   ├── Fonts\                 [Fonturi de sistem]
-│   ├── Temp\                  [Fișiere temporare de sistem]
-│   ├── assembly\              [Asamblări .NET Framework]
-│   ├── inf\                   [Informații despre instalarea driverelor]
-│   ├── WinSxS\                [Depozitul de componente Windows Side-by-Side]
-│   ├── Logs\                  [Fișiere jurnal de sistem]
-│   └── Security\              [Politici și șabloane de securitate]
-│
-├── Program Files\              [Aplicații pe 64 de biți (în sisteme pe 64 de biți)]
-│   ├── Common Files\          [Componente partajate ale programelor]
-│   └── [Foldere de aplicații]  [Programe instalate individual]
-│
-├── Program Files (x86)\        [Aplicații pe 32 de biți în sisteme pe 64 de biți]
-│   ├── Common Files\
-│   └── [Foldere de aplicații]
-│
-├── Users\                      [Directoare ale profilurilor de utilizator]
-│   ├── Public\                [Fișiere partajate ale utilizatorilor]
-│   ├── [Nume de utilizator]\            [Profiluri individuale de utilizator]
-│   │   ├── Desktop\           [Fișiere de pe desktop]
-│   │   ├── Documents\         [Documente ale utilizatorului]
-│   │   ├── Downloads\         [Fișiere descărcate]
-│   │   ├── Pictures\          [Imagini ale utilizatorului]
-│   │   ├── Videos\            [Videoclipuri ale utilizatorului]
-│   │   ├── Music\             [Fișiere audio ale utilizatorului]
-│   │   ├── AppData\           [Date ale aplicațiilor]
-│   │   │   ├── Local\         [Date ale aplicațiilor specifice mașinii]
-│   │   │   ├── LocalLow\      [Date ale aplicațiilor cu integritate redusă]
-│   │   │   └── Roaming\       [Date ale profilului mobil]
-│   │   ├── OneDrive\          [Fișiere sincronizate cu cloudul (Windows 11)]
-│   │   └── Contacts\          [Contacte ale utilizatorului]
-│
-├── ProgramData\                [Date partajate ale aplicațiilor (ascunse)]
-│   ├── Microsoft\
-│   └── [Date ale aplicațiilor]
-│
-├── PerfLogs\                   [Jurnale și rapoarte de performanță]
-│
-├── $Recycle.Bin\              [Coș de reciclare (ascuns)]
-│
-└── System Volume Information\  [Puncte de restaurare a sistemului (ascunse)]
-```
+{{< figure src="windows-directory-map.webp" alt="Harta folderelor Windows cu ramuri distincte pentru Users și ProgramData. Sub profilul de utilizator, AppData se împarte în Local, LocalLow și Roaming." caption="O selecție de foldere de pe o unitate de sistem tipică. Schema completă a directoarelor urmează mai jos." >}}
+
+Un element indentat se află în folderul părinte. Locațiile depind de instalare și de configurația profilului.
+
+**`C:\`**. Director rădăcină
+
+- **`Windows\`**. Fișiere de sistem și componente ale sistemului de operare
+  - `System32\`. Fișiere și executabile de sistem pe 64 de biți
+  - `SysWOW64\`. Strat de compatibilitate pe 32 de biți în sistemele pe 64 de biți
+  - `Boot\`. Configurația de pornire și fișierele de inițializare
+  - `Fonts\`. Fonturi de sistem
+  - `Temp\`. Fișiere temporare de sistem
+  - `assembly\`. Asamblări .NET Framework
+  - `inf\`. Informații despre instalarea driverelor
+  - `WinSxS\`. Depozitul de componente Windows Side-by-Side
+  - `Logs\`. Fișiere jurnal de sistem
+  - `Security\`. Politici și șabloane de securitate
+- **`Program Files\`**. Aplicații pe 64 de biți (în sisteme pe 64 de biți)
+  - `Common Files\`. Componente partajate ale programelor
+  - `[Foldere de aplicații]`. Programe instalate individual
+- **`Program Files (x86)\`**. Aplicații pe 32 de biți în sisteme pe 64 de biți
+  - `Common Files\`
+  - `[Foldere de aplicații]`
+- **`Users\`**. Directoare ale profilurilor de utilizator
+  - `Public\`. Fișiere partajate ale utilizatorilor
+  - `[Nume de utilizator]\`. Profiluri individuale de utilizator (`%USERPROFILE%`)
+    - `Desktop\`. Fișiere de pe desktop
+    - `Documents\`. Documente ale utilizatorului
+    - `Downloads\`. Fișiere descărcate
+    - `Pictures\`. Imagini ale utilizatorului
+    - `Videos\`. Videoclipuri ale utilizatorului
+    - `Music\`. Fișiere audio ale utilizatorului
+    - `AppData\`. Date ale aplicațiilor
+      - `Local\`. Date ale aplicațiilor specifice mașinii
+      - `LocalLow\`. Date ale aplicațiilor cu integritate redusă
+      - `Roaming\`. Date ale profilului mobil
+    - `OneDrive\`. Fișiere sincronizate cu cloudul (Windows 11)
+    - `Contacts\`. Contacte ale utilizatorului
+- **`ProgramData\`**. Date partajate ale aplicațiilor (ascunse)
+  - `Microsoft\`
+  - `[Date ale aplicațiilor]`
+- **`PerfLogs\`**. Jurnale și rapoarte de performanță
+- **`$Recycle.Bin\`**. Coș de reciclare (ascuns)
+- **`System Volume Information\`**. Puncte de restaurare a sistemului (ascunse)
+
+**Exemple de date ale aplicațiilor**
+
+Lipiți o variabilă de cale în bara de adrese din Explorer pentru a deschide folderul corespunzător contului sau calculatorului. Acestea sunt exemple de utilizare. Fiecare aplicație își alege locațiile.
+
+- `%APPDATA%`. Setări per utilizator, de exemplu preferințele unui editor de text. Un profil mobil configurat poate transfera aceste setări între calculatoare.
+- `%LOCALAPPDATA%`. Date locale ale utilizatorului conectat, cum ar fi memoria cache pentru imagini pe care browserul o poate reface. Aplicațiile stochează aici și date persistente.
+- `%ProgramData%`. Stare partajată pe acest calculator, cum ar fi programul și istoricul sarcinilor unui serviciu de backup. Permisiunile folderului controlează accesul.
+
+[Foldere cunoscute din Windows pe Microsoft Learn](https://learn.microsoft.com/en-us/windows/win32/shell/knownfolderid)
 
 ______
 
@@ -514,10 +519,12 @@ Dism.exe /Online /Cleanup-Image /StartComponentCleanup /ResetBase
 ### Problema 5: AppData Crește Prea Mult
 
 **Soluții:**
-- Curățați cache-urile browserelor (Chrome, Edge, Firefox)
-- Rulați Curățare Disc pentru fișierele utilizatorului
-- Curățați cache-ul Teams/Outlook
-- Ștergeți datele aplicațiilor inutile
+- Curățați cache-urile browserelor (Chrome, Edge, Firefox). Folosiți opțiunea de golire a memoriei cache din aplicație sau urmați instrucțiunile furnizorului. În browser, selectați doar fișierele din memoria cache pentru a păstra modulele cookie și sesiunile active.
+- Rulați Curățare Disc pentru fișierele utilizatorului. Verificați categoriile selectate și eliminați numai fișierele temporare pe care doriți să le ștergeți.
+- Curățați cache-ul Teams/Outlook. Dacă furnizorul documentează curățarea manuală, închideți aplicația și goliți numai memoria cache indicată. Redeschideți aplicația și verificați setările și datele.
+- Păstrați intacte întregul arbore `AppData` și folderele aplicațiilor. Acestea pot conține profiluri, sesiuni salvate, baze de date locale sau fișiere de lucru offline. Faceți o copie a datelor necesare înainte de a modifica un folder.
+
+Raportul de mai jos arată dimensiunea folderelor din `%LOCALAPPDATA%`. Un folder mare indică unde să verificați.
 
 ```powershell
 # Afișează cele mai mari directoare din AppData

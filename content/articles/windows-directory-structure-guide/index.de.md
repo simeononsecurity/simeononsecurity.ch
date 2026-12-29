@@ -1,7 +1,7 @@
 ---
 title: "Windows-Verzeichnisstruktur"
 date: 2023-07-26
-lastmod: 2026-12-04
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: Vollständiger Leitfaden 2026 zur Windows-Verzeichnisstruktur einschließlich visueller Diagramme, Windows 11-Updates, Sicherheitsaspekten und Expertennavigationstechniken für effizientes Dateimanagement.
@@ -74,55 +74,60 @@ Auf der obersten Ebene der Verzeichnisstruktur befindet sich das **Stammverzeich
 
 Hier ist eine umfassende visuelle Darstellung der Windows-Dateisystem-Hierarchie:
 
-```
-C:\ (Stammverzeichnis)
-│
-├── Windows\                    [Systemdateien und Betriebssystemkomponenten]
-│   ├── System32\              [64-Bit-Systemdateien und ausführbare Dateien]
-│   ├── SysWOW64\              [32-Bit-Kompatibilitätsschicht auf 64-Bit-Systemen]
-│   ├── Boot\                  [Startkonfiguration und Startdateien]
-│   ├── Fonts\                 [Systemschriftarten]
-│   ├── Temp\                  [Temporäre Systemdateien]
-│   ├── assembly\              [Baugruppen des .NET Framework]
-│   ├── inf\                   [Informationen zur Treiberinstallation]
-│   ├── WinSxS\                [Windows-Side-by-Side-Komponentenspeicher]
-│   ├── Logs\                  [Systemprotokolldateien]
-│   └── Security\              [Sicherheitsrichtlinien und Vorlagen]
-│
-├── Program Files\              [64-Bit-Anwendungen (auf 64-Bit-Systemen)]
-│   ├── Common Files\          [Gemeinsam genutzte Programmkomponenten]
-│   └── [Anwendungsordner]  [Einzeln installierte Programme]
-│
-├── Program Files (x86)\        [32-Bit-Anwendungen auf 64-Bit-Systemen]
-│   ├── Common Files\
-│   └── [Anwendungsordner]
-│
-├── Users\                      [Benutzerprofilordner]
-│   ├── Public\                [Freigegebene Benutzerdateien]
-│   ├── [Benutzername]\            [Einzelne Benutzerprofile]
-│   │   ├── Desktop\           [Desktopdateien]
-│   │   ├── Documents\         [Benutzerdokumente]
-│   │   ├── Downloads\         [Heruntergeladene Dateien]
-│   │   ├── Pictures\          [Benutzerbilder]
-│   │   ├── Videos\            [Benutzervideos]
-│   │   ├── Music\             [Benutzeraudiodateien]
-│   │   ├── AppData\           [Anwendungsdaten]
-│   │   │   ├── Local\         [Gerätespezifische Anwendungsdaten]
-│   │   │   ├── LocalLow\      [Anwendungsdaten mit niedriger Integrität]
-│   │   │   └── Roaming\       [Daten des mobilen Profils]
-│   │   ├── OneDrive\          [Mit der Cloud synchronisierte Dateien (Windows 11)]
-│   │   └── Contacts\          [Benutzerkontakte]
-│
-├── ProgramData\                [Freigegebene Anwendungsdaten (ausgeblendet)]
-│   ├── Microsoft\
-│   └── [Anwendungsdaten]
-│
-├── PerfLogs\                   [Leistungsprotokolle und Berichte]
-│
-├── $Recycle.Bin\              [Papierkorb (ausgeblendet)]
-│
-└── System Volume Information\  [Systemwiederherstellungspunkte (ausgeblendet)]
-```
+{{< figure src="windows-directory-map.webp" alt="Windows-Ordnerdiagramm mit getrennten Zweigen für Users und ProgramData. Unter dem Benutzerprofil verzweigt sich AppData in Local, LocalLow und Roaming." caption="Ausgewählte Ordner auf einem typischen Systemlaufwerk. Darunter folgt die vollständige Verzeichnisübersicht." >}}
+
+Eingerückte Einträge liegen im jeweils übergeordneten Ordner. Die Speicherorte hängen von der Installation und der Profilkonfiguration ab.
+
+**`C:\`**. Stammverzeichnis
+
+- **`Windows\`**. Systemdateien und Betriebssystemkomponenten
+  - `System32\`. 64-Bit-Systemdateien und ausführbare Dateien
+  - `SysWOW64\`. 32-Bit-Kompatibilitätsschicht auf 64-Bit-Systemen
+  - `Boot\`. Startkonfiguration und Startdateien
+  - `Fonts\`. Systemschriftarten
+  - `Temp\`. Temporäre Systemdateien
+  - `assembly\`. Baugruppen des .NET Framework
+  - `inf\`. Informationen zur Treiberinstallation
+  - `WinSxS\`. Windows-Side-by-Side-Komponentenspeicher
+  - `Logs\`. Systemprotokolldateien
+  - `Security\`. Sicherheitsrichtlinien und Vorlagen
+- **`Program Files\`**. 64-Bit-Anwendungen (auf 64-Bit-Systemen)
+  - `Common Files\`. Gemeinsam genutzte Programmkomponenten
+  - `[Anwendungsordner]`. Einzeln installierte Programme
+- **`Program Files (x86)\`**. 32-Bit-Anwendungen auf 64-Bit-Systemen
+  - `Common Files\`
+  - `[Anwendungsordner]`
+- **`Users\`**. Benutzerprofilordner
+  - `Public\`. Freigegebene Benutzerdateien
+  - `[Benutzername]\`. Einzelne Benutzerprofile (`%USERPROFILE%`)
+    - `Desktop\`. Desktopdateien
+    - `Documents\`. Benutzerdokumente
+    - `Downloads\`. Heruntergeladene Dateien
+    - `Pictures\`. Benutzerbilder
+    - `Videos\`. Benutzervideos
+    - `Music\`. Benutzeraudiodateien
+    - `AppData\`. Anwendungsdaten
+      - `Local\`. Gerätespezifische Anwendungsdaten
+      - `LocalLow\`. Anwendungsdaten mit niedriger Integrität
+      - `Roaming\`. Daten des mobilen Profils
+    - `OneDrive\`. Mit der Cloud synchronisierte Dateien (Windows 11)
+    - `Contacts\`. Benutzerkontakte
+- **`ProgramData\`**. Freigegebene Anwendungsdaten (ausgeblendet)
+  - `Microsoft\`
+  - `[Anwendungsdaten]`
+- **`PerfLogs\`**. Leistungsprotokolle und Berichte
+- **`$Recycle.Bin\`**. Papierkorb (ausgeblendet)
+- **`System Volume Information\`**. Systemwiederherstellungspunkte (ausgeblendet)
+
+**Beispiele für Anwendungsdaten**
+
+Fügen Sie eine Pfadvariable in die Adressleiste des Datei-Explorers ein, um den zugehörigen Ordner für Ihr Konto oder Ihren Computer zu öffnen. Die Beispiele zeigen mögliche Verwendungen. Jede Anwendung wählt ihre eigenen Speicherorte.
+
+- `%APPDATA%`. Benutzerspezifische Einstellungen, etwa die Vorlieben für einen Texteditor. Ein entsprechend eingerichtetes servergespeichertes Profil kann diese Einstellungen auf andere Computer übertragen.
+- `%LOCALAPPDATA%`. Lokale Daten des angemeldeten Benutzers, etwa ein Bildcache, den der Browser neu aufbauen kann. Anwendungen speichern hier auch dauerhafte Daten.
+- `%ProgramData%`. Gemeinsamer Zustand auf diesem Computer, etwa Zeitplan und Auftragsverlauf eines Sicherungsdienstes. Die Ordnerberechtigungen regeln den Zugriff.
+
+[Bekannte Windows-Ordner auf Microsoft Learn](https://learn.microsoft.com/en-us/windows/win32/shell/knownfolderid)
 
 ______
 
@@ -514,10 +519,12 @@ Dism.exe /Online /Cleanup-Image /StartComponentCleanup /ResetBase
 ### Problem 5: AppData wird zu groß
 
 **Lösungen:**
-- Browser-Cache leeren (Chrome, Edge, Firefox)
-- Datenträgerbereinigung für Benutzerdaten ausführen
-- Teams-/Outlook-Cache löschen
-- Unnötige Anwendungsdaten entfernen
+- Browser-Cache leeren (Chrome, Edge, Firefox). Nutzen Sie die integrierte Cachebereinigung der Anwendung oder folgen Sie der Anleitung des Herstellers. Wählen Sie im Browser nur Cachedateien aus, um Cookies und Anmeldesitzungen zu behalten.
+- Datenträgerbereinigung für Benutzerdaten ausführen. Prüfe die ausgewählten Kategorien und entferne nur die temporären Dateien, die du löschen willst.
+- Teams-/Outlook-Cache löschen. Falls der Hersteller die manuelle Cachebereinigung beschreibt, schließen Sie die Anwendung und leeren Sie nur den angegebenen Cache. Öffnen Sie die Anwendung erneut und überprüfen Sie Ihre Einstellungen und Daten.
+- Lassen Sie den gesamten Ordnerbaum `AppData` und die Anwendungsordner intakt. Sie können Profile, gespeicherte Sitzungen, lokale Datenbanken oder Offline-Dateien enthalten. Sichern Sie benötigte Daten, bevor Sie einen Anwendungsordner ändern.
+
+Der Größenbericht unten listet Ordner unter `%LOCALAPPDATA%` auf. Ein großer Ordner zeigt, wo sich eine Prüfung lohnt.
 
 ```powershell
 # Größte Ordner in AppData anzeigen

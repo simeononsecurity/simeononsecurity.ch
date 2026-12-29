@@ -1,7 +1,7 @@
 ---
 title: "Structure des répertoires Windows"
 date: 2023-07-26
-lastmod: 2026-11-15
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: Guide complet 2026 de la structure des répertoires Windows incluant des diagrammes visuels, les mises à jour de Windows 11, les considérations de sécurité et des techniques expertes de navigation pour une gestion efficace des fichiers.
@@ -74,55 +74,60 @@ Au niveau le plus élevé de la structure des répertoires, nous avons le **rép
 
 Voici une représentation visuelle complète de la hiérarchie du système de fichiers Windows :
 
-```
-C:\ (Répertoire racine)
-│
-├── Windows\                    [Fichiers système et composants du système d’exploitation]
-│   ├── System32\              [Fichiers système et exécutables 64 bits]
-│   ├── SysWOW64\              [Couche de compatibilité 32 bits sur les systèmes 64 bits]
-│   ├── Boot\                  [Configuration du démarrage et fichiers de lancement]
-│   ├── Fonts\                 [Polices système]
-│   ├── Temp\                  [Fichiers temporaires système]
-│   ├── assembly\              [Assemblages .NET Framework]
-│   ├── inf\                   [Informations d’installation des pilotes]
-│   ├── WinSxS\                [Magasin de composants Windows Side-by-Side]
-│   ├── Logs\                  [Fichiers journaux système]
-│   └── Security\              [Stratégies et modèles de sécurité]
-│
-├── Program Files\              [Applications 64 bits (sur les systèmes 64 bits)]
-│   ├── Common Files\          [Composants de programme partagés]
-│   └── [Dossiers d’applications]  [Programmes installés individuellement]
-│
-├── Program Files (x86)\        [Applications 32 bits sur les systèmes 64 bits]
-│   ├── Common Files\
-│   └── [Dossiers d’applications]
-│
-├── Users\                      [Répertoires de profils utilisateur]
-│   ├── Public\                [Fichiers utilisateur partagés]
-│   ├── [Nom d’utilisateur]\            [Profils utilisateur individuels]
-│   │   ├── Desktop\           [Fichiers du bureau]
-│   │   ├── Documents\         [Documents utilisateur]
-│   │   ├── Downloads\         [Fichiers téléchargés]
-│   │   ├── Pictures\          [Images utilisateur]
-│   │   ├── Videos\            [Vidéos utilisateur]
-│   │   ├── Music\             [Fichiers audio utilisateur]
-│   │   ├── AppData\           [Données d’application]
-│   │   │   ├── Local\         [Données d’application propres à la machine]
-│   │   │   ├── LocalLow\      [Données d’application à faible intégrité]
-│   │   │   └── Roaming\       [Données de profil itinérant]
-│   │   ├── OneDrive\          [Fichiers synchronisés dans le cloud (Windows 11)]
-│   │   └── Contacts\          [Contacts utilisateur]
-│
-├── ProgramData\                [Données d’application partagées (masquées)]
-│   ├── Microsoft\
-│   └── [Données d’application]
-│
-├── PerfLogs\                   [Journaux et rapports de performances]
-│
-├── $Recycle.Bin\              [Corbeille (masquée)]
-│
-└── System Volume Information\  [Points de restauration système (masqués)]
-```
+{{< figure src="windows-directory-map.webp" alt="Carte des dossiers Windows avec deux branches distinctes, Users et ProgramData. Dans le profil utilisateur, AppData se divise en Local, LocalLow et Roaming." caption="Sélection de dossiers sur un lecteur système type. L’arborescence complète figure ci-dessous." >}}
+
+Un élément en retrait se trouve dans le dossier parent. Les emplacements dépendent de l’installation et de la configuration du profil.
+
+**`C:\`**. Répertoire racine
+
+- **`Windows\`**. Fichiers système et composants du système d’exploitation
+  - `System32\`. Fichiers système et exécutables 64 bits
+  - `SysWOW64\`. Couche de compatibilité 32 bits sur les systèmes 64 bits
+  - `Boot\`. Configuration du démarrage et fichiers de lancement
+  - `Fonts\`. Polices système
+  - `Temp\`. Fichiers temporaires système
+  - `assembly\`. Assemblages .NET Framework
+  - `inf\`. Informations d’installation des pilotes
+  - `WinSxS\`. Magasin de composants Windows Side-by-Side
+  - `Logs\`. Fichiers journaux système
+  - `Security\`. Stratégies et modèles de sécurité
+- **`Program Files\`**. Applications 64 bits (sur les systèmes 64 bits)
+  - `Common Files\`. Composants de programme partagés
+  - `[Dossiers d’applications]`. Programmes installés individuellement
+- **`Program Files (x86)\`**. Applications 32 bits sur les systèmes 64 bits
+  - `Common Files\`
+  - `[Dossiers d’applications]`
+- **`Users\`**. Répertoires de profils utilisateur
+  - `Public\`. Fichiers utilisateur partagés
+  - `[Nom d’utilisateur]\`. Profils utilisateur individuels (`%USERPROFILE%`)
+    - `Desktop\`. Fichiers du bureau
+    - `Documents\`. Documents utilisateur
+    - `Downloads\`. Fichiers téléchargés
+    - `Pictures\`. Images utilisateur
+    - `Videos\`. Vidéos utilisateur
+    - `Music\`. Fichiers audio utilisateur
+    - `AppData\`. Données d’application
+      - `Local\`. Données d’application propres à la machine
+      - `LocalLow\`. Données d’application à faible intégrité
+      - `Roaming\`. Données de profil itinérant
+    - `OneDrive\`. Fichiers synchronisés dans le cloud (Windows 11)
+    - `Contacts\`. Contacts utilisateur
+- **`ProgramData\`**. Données d’application partagées (masquées)
+  - `Microsoft\`
+  - `[Données d’application]`
+- **`PerfLogs\`**. Journaux et rapports de performances
+- **`$Recycle.Bin\`**. Corbeille (masquée)
+- **`System Volume Information\`**. Points de restauration système (masqués)
+
+**Exemples de données d’application**
+
+Collez une variable de chemin dans la barre d’adresse de l’Explorateur de fichiers pour ouvrir le dossier correspondant à votre compte ou à votre ordinateur. Ce sont des exemples d’usage. Chaque application choisit ses emplacements.
+
+- `%APPDATA%`. Paramètres propres à l’utilisateur, comme les préférences d’un éditeur de texte. Un profil itinérant configuré peut transférer ces paramètres d’un ordinateur à un autre.
+- `%LOCALAPPDATA%`. Données locales de l’utilisateur connecté, comme le cache d’images qu’un navigateur peut recréer. Les applications y conservent aussi des données persistantes.
+- `%ProgramData%`. État partagé sur cet ordinateur, par exemple le calendrier et l’historique des tâches d’un service de sauvegarde. Les autorisations du dossier contrôlent l’accès.
+
+[Dossiers connus de Windows sur Microsoft Learn](https://learn.microsoft.com/en-us/windows/win32/shell/knownfolderid)
 
 ______
 
@@ -514,10 +519,12 @@ Dism.exe /Online /Cleanup-Image /StartComponentCleanup /ResetBase
 ### Problème 5 : AppData devient trop volumineux
 
 **Solutions :**
-- Vider les caches des navigateurs (Chrome, Edge, Firefox)
-- Exécuter Nettoyage de disque ciblant les fichiers utilisateur
-- Vider le cache Teams/Outlook
-- Supprimer les données d’application inutiles
+- Vider les caches des navigateurs (Chrome, Edge, Firefox). Utilisez l’option intégrée de vidage du cache ou suivez les instructions de l’éditeur. Dans le navigateur, sélectionnez uniquement les fichiers en cache pour conserver les cookies et les connexions actives.
+- Exécuter Nettoyage de disque ciblant les fichiers utilisateur. Vérifiez les catégories sélectionnées et supprimez uniquement les fichiers temporaires dont vous voulez vous débarrasser.
+- Vider le cache Teams/Outlook. Si l’éditeur décrit une suppression manuelle, fermez l’application et videz seulement le cache indiqué. Rouvrez l’application et vérifiez vos paramètres et vos données.
+- Gardez toute l’arborescence `AppData` et les dossiers d’application intacts. Ils peuvent contenir des profils, des sessions enregistrées, des bases de données locales ou du travail hors connexion. Sauvegardez les données nécessaires avant de modifier un dossier.
+
+Le relevé des tailles ci-dessous liste les dossiers de `%LOCALAPPDATA%`. Un dossier volumineux indique où chercher.
 
 ```powershell
 # Afficher les dossiers les plus volumineux dans AppData
