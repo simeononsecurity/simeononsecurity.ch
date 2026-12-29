@@ -352,3 +352,8 @@ a paragraph inside rendered `articleBody`. Compare the expected prefix with
 the English source before using it. Exclude the page title, table of contents,
 and template callouts from the evidence. Keep checking all expected headings
 when the article has them.
+
+When matching a rendered heading to its source for a fragment check, omit the
+`a.h-anchor[aria-hidden="true"]` permalink marker from the heading text. Read
+the destination from the heading's actual `id` and compare it with the decoded
+fragment in the referring link.

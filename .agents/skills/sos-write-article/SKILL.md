@@ -64,6 +64,12 @@ Before delegation or editing, record the current commit, working-tree status, ta
 
 ## Workflow
 
+Write and review the complete English article first. Verify its narrative,
+claims, links, examples, and media references, then record the approved
+`index.en.md` SHA-256. Start translations only after this revision is frozen.
+If the English source changes, review and freeze the new revision before
+syncing every affected locale. Follow [rule 18](../../../.clinerules/18-article-translations.md).
+
 Use [article links](../sos-article-links/SKILL.md) for citation placement, destination checks, internal permalinks and fragment verification. Use [content media](../sos-content-media/SKILL.md) when adding, replacing, or auditing article images and [link previews](../sos-link-previews/SKILL.md) when checking the shared URL's preview.
 
 1. Inspect nearby articles and search existing coverage before selecting a slug. Choose one main reader question, intended audience, goal, useful outcome, and primary search phrase. Keep the new page distinct from existing coverage. For comparisons, state the exact products, interfaces, workload, and evaluation date. Apply rule 03's CLI/GUI grouping boundaries.

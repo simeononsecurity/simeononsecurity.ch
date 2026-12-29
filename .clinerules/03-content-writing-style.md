@@ -311,6 +311,10 @@ Good heading examples: `Why This Matters`, `Before You Begin`, `Common Mistakes`
   a one-line explanation of what it does.
 - Explain output in a separate block labeled ` ```text`. Never mix commands and expected
   output in the same block.
+- For before-and-after diagnostics, use a fresh output directory for each run and a
+  distinct filename for each capture. Tell readers to stop when setup or collection
+  fails. In a handoff template, list the evidence filename, capture time, source
+  processing time when available, and system identity for each report.
 
 ```bash
 apt update
@@ -371,6 +375,13 @@ recovery before treating the topic as complete. A simplified pilot belongs
 inside a realistic example when the reader still needs to plan the wider rollout.
 Separate documented real deployments from fictional scenarios and label both
 clearly. Split additional material by the decisions the reader makes.
+
+For a practical article built around a worked case, keep one scenario from the
+opening problem to the final verification. Let each result determine the next
+check or branch. Return to the original case at the end and show the decision,
+the result that supports it, and how the reader verifies completion. Put source
+details beside the decision they explain. Keep simulation inputs, model results,
+and real-device checks distinct throughout the case.
 
 For articles, select only sections that serve the reader's question. The tutorial sequence below applies to tutorials and guides. Do not add prerequisites, estimated time, or troubleshooting to an article when those sections add no value.
 

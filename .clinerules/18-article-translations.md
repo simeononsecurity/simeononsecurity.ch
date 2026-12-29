@@ -8,6 +8,16 @@ the translated text belongs to a shared menu, control, or status message.
 Use [sos-translation-quality-review](../.agents/skills/sos-translation-quality-review/SKILL.md)
 for an independent review of a specific English and locale snapshot.
 
+## Finish English Before Translating
+
+- For a new article or an English revision, finish and review `index.en.md`
+  before starting any locale edits. Verify claims, links, structure, examples,
+  and media references. Record the SHA-256 of the reviewed English source and
+  use that exact file for every translation.
+- If English changes after translation starts, pause the locale work and
+  review and record the new source hash. Sync every affected configured locale
+  to the new revision and repeat the source-aligned checks.
+
 ## Select Pages From Traffic Evidence
 
 - Record the Ahrefs report target, displayed date, location scope, sorting, and
@@ -32,6 +42,9 @@ for an independent review of a specific English and locale snapshot.
   language list.
 - Store each translation as `index.<code>.md` beside `index.en.md` in the same
   leaf bundle. Preserve the bundle path and routing metadata.
+- When revising an article, apply the changed claims and citations to every
+  configured locale. Compare the configured language keys with the sibling
+  files and report any missing edition before claiming full coverage.
 - Discover bundles recursively with `content/articles/**/index.en.md`; nested
   article bundles exist. Parse front matter and exclude `draft: true` sources
   from published-coverage totals. A one-level glob or an unfiltered source count
@@ -47,6 +60,10 @@ for an independent review of a specific English and locale snapshot.
   `index.<locale>.md` with source-structure or reader-facing English findings
   remains incomplete until repaired and rechecked; do not dispatch only the
   absent locales when existing files in the bundle also fail.
+- The translation checker skips English sources with `draft: true`, even when
+  given their exact bundle path. Validate a draft bundle in a temporary copy by
+  changing only `draft` to `false` in the copy. Confirm the summary counts the
+  copied bundle, and keep the original draft flags intact.
 - For a user-authorized missing-only task that explicitly says to preserve
   existing translations, add only absent locale files even when existing
   translations have known findings. Copy existing files byte-for-byte into the

@@ -140,6 +140,10 @@ correction.
 
 Read the exact role skill and applicable rules locally. Supply only
 approved extracts or summaries of the procedures the reviewer needs.
+Extract continuous passages from the candidate. Include complete procedures
+and code fences in scope, including unchanged lines that affect the outcome.
+Check the excerpt against the candidate and keep coordinator notes separate
+from article text.
 Keep full rule files, unpublished commit IDs, local paths, private
 identifiers, and raw traces out of worker requests. For a compliance job,
 prepare redacted evidence keyed by the plan's opaque audit references.

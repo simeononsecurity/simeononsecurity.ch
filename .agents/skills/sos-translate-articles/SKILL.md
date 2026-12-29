@@ -9,6 +9,12 @@ Apply [rule 04](../../../.clinerules/04-article-front-matter-and-media.md#front-
 
 Read [rule 18](../../../.clinerules/18-article-translations.md) for coverage, translation, validation, and review requirements.
 
+Start translation from a complete, verified English `index.en.md` revision.
+Record its SHA-256 before editing a locale. If the English article is being
+written or revised, wait until the source review finishes and the new revision
+is frozen. If the hash changes during translation, pause the locale work,
+confirm the new reviewed source, and sync every affected locale before review.
+
 Use [article links](../sos-article-links/SKILL.md) when verifying localized destinations and fragments. Use [site localization](../sos-site-localization/SKILL.md) for shared interface strings.
 Use [translation quality review](../sos-translation-quality-review/SKILL.md) for an independent verdict on specific locales against the English source.
 

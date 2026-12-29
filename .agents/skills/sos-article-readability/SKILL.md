@@ -13,6 +13,9 @@ Read [rule 03](../../../.clinerules/03-content-writing-style.md) for skimmabilit
 2. Read the full piece from the assigned perspective. Check unexplained terms
    and prerequisites for a beginner, usable steps and verification for a
    practitioner, and assumptions or missing tradeoffs for an expert.
+   For a worked case, trace the opening problem through the decisions and
+   results to the final verification. Flag disconnected sections and endings
+   that leave the original case unresolved.
 3. Scan the rendered body at desktop and phone widths. Name dense stretches,
    including adjacent paragraphs, wrapped tables, and long lists under the
    word ceiling. Identify missing diagrams where a relationship or decision
