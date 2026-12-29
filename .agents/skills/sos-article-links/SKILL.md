@@ -35,6 +35,8 @@ Before changing the HTTP settings file, [preserve your recovery options](/articl
 
 ## Audit a batch for link rot
 
+For a rendered route or shared template sweep, use `docsite-link-sweep` through the [external skill catalog](../../../docs/external-agent-skills.md#build-and-content-verification). Keep this site's locale origins and link conventions.
+
 1. List destinations from the selected source bundles and locale routes. Keep a
    map from each distinct public URL to every referring page and fragment.
 2. Record status, redirect destination, checked date, and whether the destination

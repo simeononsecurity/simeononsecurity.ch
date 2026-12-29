@@ -5,6 +5,8 @@ description: "Audit whether delegated SimeonOnSecurity agents followed explicit 
 
 # Review subagent instruction compliance
 
+For a requested comparison of skill revisions, load `eval` through the [external skill catalog](../../../docs/external-agent-skills.md#build-and-content-verification). Use fixed fixtures and verify outcomes through the approved delegation workflow.
+
 Read [rule 33](../../../.clinerules/33-subagent-instruction-compliance.md) for
 evidence, verdicts, and remediation. Use
 [website review](../sos-website-review/SKILL.md) when coordinating this role

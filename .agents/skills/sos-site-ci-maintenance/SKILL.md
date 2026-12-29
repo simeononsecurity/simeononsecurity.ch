@@ -5,6 +5,8 @@ description: "Maintain SimeonOnSecurity GitHub Actions for Hugo builds, locale s
 
 # Maintain site CI
 
+Use the [external skill catalog](../../../docs/external-agent-skills.md#build-and-content-verification) for `harden-github-actions` when auditing workflow security. For a requested test-strength audit of a Python validator, use `mutation-testing-python` in an isolated checkout.
+
 Keep `bash tools/check_netlify_paths.sh public` between Hugo rendering and source cleanup in each workflow that pushes a Netlify branch. Exercise the check on a clean build and on a fixture with unsafe path components when changing the check.
 
 Read [rule 29](../../../.clinerules/29-site-build-maintenance.md) for workflow ownership and [rule 28](../../../.clinerules/28-website-release-verification.md) for release verification.

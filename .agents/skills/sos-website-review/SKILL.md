@@ -5,6 +5,8 @@ description: "Route and coordinate independent SimeonOnSecurity website reviews.
 
 # Coordinate website reviews
 
+For an explicitly requested prose-lint pass, load `from-guide` through the [external skill catalog](../../../docs/external-agent-skills.md#build-and-content-verification). Derive checks from rule 03 and validate them on representative English prose.
+
 Read [rule 32](../../../.clinerules/32-website-review.md) for role scope, verdicts, and revision handling.
 For a named article reviewer, select the dedicated skill in the
 [reviewer matrix](../sos-write-article/SKILL.md#reviewer-matrix).

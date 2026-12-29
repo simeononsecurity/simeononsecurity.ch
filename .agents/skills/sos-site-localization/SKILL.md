@@ -5,6 +5,8 @@ description: "Localize shared SimeonOnSecurity website interface text, menus, fo
 
 # Localize the site interface
 
+For repeatable locale-format and Unicode fixtures, use `localization-testing` through the [external skill catalog](../../../docs/external-agent-skills.md#build-and-content-verification). Exercise the site's actual locale origins and expected fallbacks.
+
 Read [rule 25](../../../.clinerules/25-web-accessibility.md) for control names, status messages, and interaction checks. Use [article translation](../sos-translate-articles/SKILL.md) for article bundles.
 
 1. Trace the visible label, computed accessible name, or runtime message to the active template or script. Check [root `i18n/` tables](../../../i18n/), the applicable [locale config](../../../config/language/), and relevant site or menu parameters. Derive which locales consume the string from the effective configs and the requested scope.

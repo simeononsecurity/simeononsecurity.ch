@@ -41,6 +41,8 @@ Use the [external skill fetch procedure](../../../docs/external-agent-skills.md#
 
 ## Browser regression and performance budgets
 
+Use the [external skill catalog](../../../docs/external-agent-skills.md#build-and-content-verification) for `playwright-skill` when building browser regression fixtures and `lighthouse` when adding approved performance assertions to CI.
+
 - Choose browsers, viewports, and shared routes affected by the change. Repeat
   the affected task on each, including keyboard, mobile wrapping, and relevant
   error or empty states. Record the browser, viewport, route, and observed result.

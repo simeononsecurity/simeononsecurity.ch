@@ -31,6 +31,8 @@ Use the installed `pdf:pdf` skill for PDF rendering, extraction or forms. Use [s
 
 ## Check the exported PDF
 
+For a PDF/UA audit, use `pdf-accessibility` through the [external skill catalog](../../../docs/external-agent-skills.md#build-and-content-verification). Verify machine-checkable tags and inspect reading order manually.
+
 1. Open the final PDF. Confirm its page count and physical dimensions. Render every page and inspect margins, page breaks, table rows, code wrapping and figure captions. For a fixed-size print job, review at actual size.
    In Codex Desktop, call `load_workspace_dependencies` to locate the bundled binaries. Run `pdfinfo "$output_pdf"` for page metadata and `pdftoppm -r 150 -png "$output_pdf" "$qa_dir/page"` for previews in an existing temporary directory. Add `-gray` for the print check.
 2. Select or extract a representative command and compare the characters with the source. Follow links in the exported file. Inspect the tags and reading order for a page with columns, a table or a figure. Run an available accessibility checker and review the items requiring human judgment. Report the checks performed and any outstanding finding.
