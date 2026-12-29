@@ -17,27 +17,24 @@ repo, so confirm the folder carries the `content/` tree before treating it as th
 
 When writing `tags` or `genre`, follow [rule 04](../../../.clinerules/04-article-front-matter-and-media.md#front-matter) for deploy-safe taxonomy values. Spell the language `C Sharp` in those fields.
 
-## Topic ideation (article ideas, master-topic and series requests)
+## Topic ideation and research-led selection
 
-When the user asks for article ideas and descriptions rather than a finished page:
-
-1. Map existing coverage first: `grep -ril '<term>' content/` over the term list, so
-   proposals fill gaps instead of duplicating. Check the course hubs
-   (`local-ai-secure-server-course`, `effective-ai-course`, `secure-ai-agents-mcp-course`,
-   `ai-collaboration-course-start`) as well as `content/articles/`; courses already own big
-   territory and must be linked, not re-proposed.
-2. Propose one **master article** that ties the pieces together, plus a supporting set where
-   each topic covers one gap. Deliverable shape: title + slug + short description per topic,
-   a reader-outcome/key-takeaways block for the master, a series map showing how the pages
-   link, and an optional option to run the set as a non-certification course per rules
-   19/20.
-3. Titles follow the site's `Topic: Subtitle <current-year>` convention; get the year from
-   `date` first, never guess it. Descriptions are content output too: run rules 03 and 05
-   (banned words, no em dashes) over every proposed description.
-4. Anchor each idea to the existing page it extends or links, so the reader has a defined
-   prerequisite path within the site.
-5. Close by offering the next action (draft the master article, or fan the topics out to the
-   bot profiles as kanban cards) rather than stopping at the list.
+1. Use [editorial portfolio](../sos-editorial-portfolio/SKILL.md#shortlist-new-articles)
+   and [rule 30](../../../.clinerules/30-editorial-inventory-and-navigation.md#article-opportunity-research)
+   to check audience fit and search intent before choosing a topic. For AI topics,
+   include the local AI, effective AI, secure AI agents, and AI collaboration course hubs.
+2. For a shortlist, give each candidate a title, slug, short description, and nearby
+   site page. Recommend the first article to draft. For a requested series or master
+   topic, give the lead article its own reader outcome and map each supporting article
+   to a distinct task. Use rules 19 and 20 for a requested course treatment.
+3. Use a year in a proposed title only when the topic depends on the date and the
+   planned article supports the date. Verify the current date before claiming recency.
+   Apply rules 03, 04, and 05 to proposed titles and descriptions.
+4. When a candidate moves into drafting, carry its primary query, reader outcome,
+   evidence sources, boundary with the closest site page, and planned original example
+   into the brief and claim evidence matrix. Record what you ran and what you observed.
+   Apply [rule 34](../../../.clinerules/34-article-review-workflows.md) when running the
+   article review workflow.
 
 ## Execution modes and preflight
 

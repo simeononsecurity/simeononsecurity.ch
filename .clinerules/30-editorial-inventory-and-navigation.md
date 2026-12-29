@@ -1,7 +1,7 @@
 # Editorial Inventory and Navigation
 
 Use [sos-editorial-portfolio](../.agents/skills/sos-editorial-portfolio/SKILL.md)
-to prioritize refreshes, consolidation, or retirement across published content.
+to shortlist new articles or prioritize refreshes, consolidation, or retirement.
 Use [sos-editorial-navigation](../.agents/skills/sos-editorial-navigation/SKILL.md)
 when selecting homepage cards, course links, related content, or calls to action.
 
@@ -20,3 +20,31 @@ when assessing overlapping reader tasks or query intent across specific pages.
 - Use the course and practice-test listings named in [rule 01](01-exam-course-treatment-structure.md)
   when changing certification placement. Where a listing emits ItemList markup,
   match its ordered URLs to the visible cards under [rule 22](22-seo-metadata-and-structured-markup.md).
+
+## Article opportunity research
+
+- Record one reader task, primary query, intended search market, proposed title and
+  slug, closest site route, and planned reader outcome per candidate. Check titles,
+  headings, aliases, and the relevant passage in each nearby bundle. If an existing
+  page completes the same task, recommend a refresh. Propose a separate page when
+  the reader needs a distinct procedure, decision, or result. Name the site page
+  from which readers would reach the new article.
+- Keep first-party impressions and clicks, third-party keyword estimates, and
+  qualitative search evidence separate. For measured or estimated figures, name
+  the report, property or market, time window, and filters. Label a dated homepage
+  selection as historical context. If a data source is unavailable, state the gap.
+  Search results, forum threads, and vendor announcements support intent or timing.
+  Record the search provider, date, and any location setting alongside the queries.
+  Use another approved public source if the first reader hits a quota. Public search
+  observations supply no search volume, ranking forecast, or keyword difficulty score.
+- Open primary sources and compare existing answers against the specific reader
+  task. Rank candidates by audience fit, evidence of the task, distinction from
+  existing coverage, and feasibility of an original contribution. Specify the
+  reproducible example, documented comparison, or decision aid the article will add.
+  Keep the shortlist and its evidence outside published content.
+- For an approved draft, carry the selected brief into
+  [article writing](../.agents/skills/sos-write-article/SKILL.md) and its claim evidence
+  matrix. Plan a read-only follow-up after the first 28 days of verified indexing
+  when first-party data is available. Record impressions and clicks for the canonical
+  URL and intended query group, with market and period. Check whether the older page
+  and new page receive impressions for the same task before proposing a correction.
