@@ -29,6 +29,11 @@ when assessing overlapping reader tasks or query intent across specific pages.
 - Restore supported material within the current draft. Record why outdated or
   unsupported claims were removed. Check the original section fragments and
   apply the restored material to the corresponding localized editions.
+- For a requested revision, edit from the pre-refresh version of each locale.
+  Add depth within the existing sections and place new material beside the
+  relevant passage. Before committing, compare headings, links, media, code
+  blocks, examples, and decision steps against that version. Account for each
+  replacement or removal and preserve existing fragments where practical.
 
 ## Article opportunity research
 

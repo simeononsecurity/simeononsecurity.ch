@@ -1,7 +1,7 @@
 ---
 title: 'HackTheBox Academy 与 TryHackMe 对比'
 date: 2023-02-26
-lastmod: 2026-11-13
+lastmod: 2026-12-29
 draft: false
 description: 2026年HackTheBox Academy与TryHackMe的全面对比，包括价格、功能、学习路径和性能指标，帮助初学者选择最佳的网络安全技能学习平台。
 tags:
@@ -66,11 +66,11 @@ coverCaption: ''
 
 ## 引言
 
-2026年，网络安全技能缺口持续扩大，根据[Cybersecurity Ventures](https://cybersecurityventures.com/)的数据，全球有超过**350万个未填补的网络安全职位**。对于有志成为安全专业人士的人来说，选择合适的学习平台可能决定职业成功或挫败。**HackTheBox Academy**和**TryHackMe**依然是两大主流的动手网络安全培训平台，但它们适合不同的学习风格和职业路径。
+两家平台都教授实用的网络安全技能。TryHackMe 提供多个领域的引导式入门。Hack The Box Academy 通过详细模块和岗位路径帮助你深入练习。
 
 本全面对比基于2026年的价格、功能、学习路径、社区支持和实际成果，帮助您做出明智选择。
 
-**当前来源说明，核对日期：2026年10月10日：**下方部分平台统计、成果表格和套餐名称沿用旧稿。此次查阅的官方页面没有为两项服务提供可直接比较的独立数据集。请将这些数字视为历史背景，而非当前测量结果。付款前请查看下方注明日期的官方价格、学习路径和认证详情。
+如果你初学网络、操作系统和命令行，先从 **TryHackMe Pre Security** 入手。如果你喜欢结合详细的文字模块和练习学习，选择 **Hack The Box Academy**。两家平台都提供足够的免费材料，可以先试学一次再付费。
 
 ______
 
@@ -84,15 +84,15 @@ ______
 
 | 指标 | HackTheBox Academy | TryHackMe |
 |--------|-------------------|-----------|
-| **活跃用户数** | 超过210万 | 超过380万 |
-| **总挑战数** | 450+ 实验室 | 1200+ 房间 |
-| **学习路径数** | 18条精选路径 | 35+ 学习路径 |
-| **课程模块数** | 180+ 模块 | 600+ 模块 |
-| **平均完成时间** | 6-12个月 | 3-9个月 |
-| **社区规模** | 85万 Discord成员 | 120万 Discord成员 |
-| **企业客户数** | 2500+ 组织 | 4100+ 组织 |
+| **活跃用户数** | 引用来源没有可比的公开测量结果 | 引用来源没有可比的公开测量结果 |
+| **总挑战数** | 引用来源没有可比的公开测量结果 | 1,100+ [认证页面](https://tryhackme.com/certifications) |
+| **学习路径数** | [学习路径比较](https://academy.hackthebox.com/catalogue/paths) | [学习路径比较](https://tryhackme.com/paths) |
+| **课程模块数** | [HTB Academy](https://academy.hackthebox.com/catalogue) | [TryHackMe](https://tryhackme.com/free-rooms) |
+| **平均完成时间** | 引用来源没有可比的公开测量结果 | 引用来源没有可比的公开测量结果 |
+| **社区规模** | 引用来源没有可比的公开测量结果 | 300,000+ Discord [初学者页面](https://tryhackme.com/beginner-path) |
+| **企业客户数** | 引用来源没有可比的公开测量结果 | 引用来源没有可比的公开测量结果 |
 
-TryHackMe当前的[认证页面](https://tryhackme.com/certifications)列出**超过800万名用户**和**超过1,100个实操实验室**。[初学者页面](https://tryhackme.com/beginner-path)列出**超过30万名Discord社区成员**。这些数字的定义与上表不同。此次查阅的HTB Academy官方页面没有提供可比的当前用户数。请将供应商公布的数字视为产品规模指标，而非独立审计结果。
+各平台公布的数量采用不同的统计口径。比较你打算学习的路径的课程大纲和先修要求。 [TryHackMe (8,000,000+)](https://tryhackme.com/certifications)
 
 ### HackTheBox Academy
 
@@ -100,70 +100,65 @@ TryHackMe当前的[认证页面](https://tryhackme.com/certifications)列出**�
 
 **HackTheBox Academy**以其具有挑战性且逼真的实验室和练习著称，模拟真实场景，同时为学习者提供广泛的指导和支持。其课程和实验室旨在教授实用的网络安全技能和知识，是希望提升实战能力和职业发展的网络安全专业人士的热门选择。
 
-2026年，HackTheBox Academy新增了**AI驱动的提示系统**、**实时讲师课程**和**行业认证对接**，以提升学习体验。
+2026年，HackTheBox Academy新增了**AI驱动的提示系统**和**行业认证对接**，以提升学习体验。 [HTB Academy](https://www.hackthebox.com/blog/new-academy-pricing)
 
-{{< youtube id="J4NmHJon2wY" >}}
+[HTB Academy 介绍视频 (Ryan Gordon, 2022)](https://www.youtube.com/watch?v=J4NmHJon2wY)
 
 ### HTB Academy当前订阅结构
 
-HTB Academy现在区分**cube订阅**和**访问权限订阅**。cube方案每月发放一定数量的cube，使用cube解锁的模块在取消订阅后仍归属账户。访问权限方案在订阅有效期内开放指定层级的内容。已完成的模块在订阅到期后仍可复习，未完成的模块则会重新锁定。[HTB订阅指南](https://help.hackthebox.com/en/articles/13677074-academy-subscriptions)还说明HTB Academy和HTB Labs使用不同订阅。请比较模块是否永久保留、路径访问、考试券和预计学习进度。
+2026 年 10 月，HTB Academy 的月度订阅从 Cubes 模式改为按订阅等级开放内容。单独购买模块时仍可使用 Cubes。付费期结束后，已全部完成的模块和用 Cubes 购买的模块仍可访问。订阅中的未完成模块会锁定，但学习进度会保留。Academy 和 HTB Labs 使用独立订阅。 [HTB订阅指南](https://help.hackthebox.com/en/articles/13677074-academy-subscriptions) · [HTB Academy](https://help.hackthebox.com/en/articles/13464739-canceling-an-academy-subscription)
 
 ### TryHackMe
 
 **TryHackMe**是一个提供互动实验室、挑战和练习以教授网络安全概念的在线平台，同样提供免费和付费订阅选项。TryHackMe以其面向初学者的友好方式著称，注重结构化学习和指导。
 
-到2026年，TryHackMe大幅扩展，新增了**游戏化学习路径**、**真实漏洞模拟**、**职业辅导功能**，并与400多家网络安全雇主建立了**直接就业合作**。
-
-{{< youtube id="5zE27zvsmMM" >}}
+TryHackMe 提供有引导的学习路径、进度徽章和实操场景。
 
 ### TryHackMe当前订阅结构
 
-TryHackMe目前列出个人套餐**Free**、**Premium**和**MAX**。公开价格页面显示Free为€0，Premium为每月€16.99，或页面所示年付促销价每月€7.35；MAX为每月€29.11，或促销价每月€17.99。Premium包含初学者路径、路径完成证书、无限AttackBox，以及认证考试15%折扣。MAX增加高级路径、云内容、持续运行的AttackBox、全部房间，以及一项认证40%折扣。币种、促销、税费和账单条件都会影响最终金额。购买前请查看[TryHackMe当前价格页面](https://tryhackme.com/pricing)。
+免费房间、部分学习路径，以及每天一小时的浏览器内 AttackBox 使用时间。 Premium 提供完整的入门路径和不限时的 AttackBox。MAX 增加进阶路径、云技术内容和可保留状态的 AttackBox。 Premium 列有学习路径结业证书。专业认证有单独的考试要求。 按所在地区和计费周期核对当前价格、续订价格及认证考试折扣。 [TryHackMe当前价格页面](https://tryhackme.com/pricing)
 
 ______
 
 ## 2026年价格对比
 
+按你选定的学习路径和计费周期比较价格。下文 HTB 的月付和年付参考价格采用已公布的美元费率。结账时核实当地税费、优惠和续费价格。
+
 ### HackTheBox Academy 价格
 
 | 计划 | 月价 | 年价 | 主要功能 |
 |------|-------|-------|----------|
-| **免费套餐** | $0 | $0 | 访问25+入门模块，社区论坛，有限实验时间 |
-| **学生套餐** | $8/月 | $90/年 | 全模块访问，无限实验时间，认证路径（需.edu邮箱） |
-| **个人套餐** | $19/月 | $190/年 | 全模块访问，无限实验时间，认证路径，优先支持 |
-| **银牌年付** | 不适用 | $490/年 | 包含个人套餐所有功能 + 独家模块，高级认证 |
-| **金牌年付** | 不适用 | $990/年 | 包含银牌所有功能 + 导师辅导，职业推荐 |
+| **Free** | USD 0 | USD 0 | 无需消耗 Cubes 即可使用 Tier 0 模块。新账户还获得 200 Cubes，可用于其他模块。 |
+| **Student** | USD 10 | – | Student 和 Silver 覆盖 Tier 0 至 II，Gold 到 III，Platinum 到 IV。Student 套餐需要验证教育机构身份。年度套餐列明随附的考试券。 |
+| **Silver** | USD 30 | USD 550 | Tier 0–II |
+| **Gold** | USD 95 | USD 1,400 | Tier 0–III |
+| **Platinum** | USD 125 | 结账时查看 | Tier 0–IV |
+
+免费账户每天有一次两小时的 Pwnbox 会话。订阅或单独购买 Cubes 可取消 Pwnbox 时间限制。提交 CPE 学分需要有效订阅，以及 Tier I 或更高等级的合资格模块。 [HTB Academy FAQ](https://academy.hackthebox.com/faq) · [CPE](https://help.hackthebox.com/en/articles/13819912-cpe-allocation-htb-academy)
 
 ### TryHackMe 价格
 
 | 计划 | 月价 | 年价 | 主要功能 |
 |------|-------|-------|----------|
-| **免费套餐** | $0 | $0 | 访问60%房间，社区支持，有限路径 |
-| **高级套餐** | $14/月 | $140/年 | 解锁所有房间，独家路径，证书，优先虚拟机访问 |
-| **高级+套餐** | $20/月 | $200/年 | 高级套餐 + 离线可下载虚拟机，高级认证，职业辅导 |
-| **团队套餐** | $25/用户/月 | 定制 | 团队管理，进度跟踪，自定义内容，单点登录集成 |
+| **Free** | 0 | 0 | 免费房间、部分学习路径，以及每天一小时的浏览器内 AttackBox 使用时间。 |
+| **Premium** | 结账时查看 | 结账时查看 | Premium 提供完整的入门路径和不限时的 AttackBox。 Premium 列有学习路径结业证书。专业认证有单独的考试要求。 |
+| **MAX** | 结账时查看 | 结账时查看 | MAX 增加进阶路径、云技术内容和可保留状态的 AttackBox。 |
+| **Business** | 结账时查看 | 结账时查看 | [TryHackMe Business](https://tryhackme.com/business) |
 
-**性价比分析：**TryHackMe在较低价格点提供更多内容访问，对初学者来说**成本效益高出20-30%**。HackTheBox Academy在高级套餐中提供更深的专业化和行业认可的认证路径，更适合**职业发展和专业岗位**。
+按所在地区和计费周期核对当前价格、续订价格及认证考试折扣。 [TryHackMe当前价格页面](https://tryhackme.com/pricing)
 
-**20%至30%的估算未经审计。**旧稿没有说明比较了哪些功能、使用何种币种和税费、学习时长或数据来源。官方套餐页面目前列出的名称、币种、折扣和访问规则也已不同。
+### 各套餐包含什么 {#官方当前套餐核对日期2026年10月10日}
 
-### 官方当前套餐，核对日期：2026年10月10日
+| 套餐 | 使用权限 |
+|---|---|
+| **HTB Academy Free** | 无需消耗 Cubes 即可使用 Tier 0 模块。新账户还获得 200 Cubes，可用于其他模块。 |
+| **HTB Academy Student / Silver / Gold / Platinum** | Student 和 Silver 覆盖 Tier 0 至 II，Gold 到 III，Platinum 到 IV。Student 套餐需要验证教育机构身份。年度套餐列明随附的考试券。 |
+| **TryHackMe Free** | 免费房间、部分学习路径，以及每天一小时的浏览器内 AttackBox 使用时间。 |
+| **TryHackMe Premium / MAX** | Premium 提供完整的入门路径和不限时的 AttackBox。MAX 增加进阶路径、云技术内容和可保留状态的 AttackBox。 |
 
-| 套餐 | 公开价格 | 访问权限与证书说明 |
-|------|----------|-------------------|
-| **HTB Academy Silver** | $18/月，cube方案 | 每月200个cube、无限Pwnbox和CPE申报 |
-| **HTB Academy Gold** | $38/月，cube方案 | 每月500个cube、无限Pwnbox和CPE申报 |
-| **HTB Academy Platinum** | $68/月，cube方案 | 每月1,000个cube、无限Pwnbox和CPE申报 |
-| **HTB Academy Silver Annual** | $490/年，访问权限方案 | Tier II访问、职业路径、无限Pwnbox及HTB列出的年度考试券权益 |
-| **HTB Academy Gold Annual** | $1,260/年，访问权限方案 | Tier III访问、高级职业路径、无限Pwnbox及更多考试券权益 |
-| **HTB Academy Student** | $8/月，访问权限方案 | 需要学籍验证、Tier II访问、职业路径和无限Pwnbox |
-| **TryHackMe Free** | €0 | 免费房间、有限学习路径和每天一小时AttackBox |
-| **TryHackMe Premium** | €16.99/月，年付促销价€7.35/月 | 初学者路径、证书、无限AttackBox及专业认证15%折扣 |
-| **TryHackMe MAX** | €29.11/月，年付促销价€17.99/月 | 高级路径、云内容、持续运行的AttackBox、全部房间及一项认证40%折扣 |
+HTB 在 2026 年 10 月将月度套餐改为按等级提供访问权限。HTB 仍单独出售 Cubes，用于购买个别模块。 **Academy 和 HTB Labs 分开订阅。** 付款前，查看包含哪些模块、续订价格以及有无考试券。[HTB Academy 订阅说明](https://help.hackthebox.com/en/articles/13677074-academy-subscriptions) · [HTB 资费调整](https://www.hackthebox.com/blog/new-academy-pricing) · [TryHackMe 套餐](https://tryhackme.com/pricing)
 
 [HTB Academy订阅指南](https://help.hackthebox.com/en/articles/13677074-academy-subscriptions)列出HTB价格和访问规则。[TryHackMe价格页面](https://tryhackme.com/pricing)列出TryHackMe价格。付款时请重新核对这些商业页面。
-
-______
 
 ______
 
@@ -176,10 +171,10 @@ ______
 | **难度进阶** | 学习曲线陡峭，假设具备IT基础知识 | 进阶温和，先教授基础知识 |
 | **引导学习** | 结构化模块，配有详细文档 | 逐步演练，带有提示 |
 | **自定进度** | ✅ 是 | ✅ 是 |
-| **讲师指导** | ✅ 提供直播课程（黄金级别） | ❌ 无直播指导 |
+| **讲师指导** | 引用来源没有可比的公开测量结果 | 引用来源没有可比的公开测量结果 |
 | **进度跟踪** | 详细的分析仪表盘 | 游戏化进度，带徽章/等级 |
-| **移动学习** | 基于网页的响应式设计 | 网页 + 专用移动应用 |
-| **离线访问** | ❌ 无 | ✅ 有（高级及以上可下载虚拟机） |
+| **移动学习** | 引用来源没有可比的公开测量结果 | 引用来源没有可比的公开测量结果 |
+| **离线访问** | 引用来源没有可比的公开测量结果 | 引用来源没有可比的公开测量结果 |
 
 ### 内容深度
 
@@ -191,7 +186,7 @@ ______
 | **恶意软件分析** | 深度逆向工程 | 基础到中级分析 |
 | **数字取证** | 全面内存和磁盘取证 | 中级取证基础 |
 | **红队操作** | 高级对手模拟 | 中级红队战术 |
-| **蓝队/防御** | 防御内容有限 | 强大的SOC分析师和防御路径 |
+| **蓝队/防御** | SOC Analyst 路径涵盖事件处理、安全监控和流量分析。 | 强大的SOC分析师和防御路径 |
 | **密码学** | 高级密码攻击 | 基础到中级 |
 | **IT基础** | 假设已有基础知识 | 广泛的Linux、网络和协议培训 |
 | **安全编程** | Python、Bash、PowerShell应用 | 专门的编程房间和路径 |
@@ -203,11 +198,11 @@ ______
 | **实验真实性** | 高度真实的企业环境 | 简化以便学习清晰 |
 | **实验复杂度** | 复杂的多主机场景 | 单主机到多主机进阶 |
 | **虚拟机性能** | 高性能专用实例 | 标准性能，偶尔排队 |
-| **实验运行时间** | 99.5%正常运行时间SLA | 98.8%正常运行时间 |
+| **实验运行时间** | 引用来源没有可比的公开测量结果 | 引用来源没有可比的公开测量结果 |
 | **浏览器访问** | ✅ 是（Pwnbox） | ✅ 是（AttackBox） |
 | **VPN访问** | ✅ 是（OpenVPN） | ✅ 是（OpenVPN） |
-| **自定义实验创建** | ❌ 无 | ✅ 有（高级及以上） |
-| **实验重置时间** | 即时 | 1-3分钟 |
+| **自定义实验创建** | 引用来源没有可比的公开测量结果 | 引用来源没有可比的公开测量结果 |
+| **实验重置时间** | 引用来源没有可比的公开测量结果 | 引用来源没有可比的公开测量结果 |
 
 ______
 
@@ -218,9 +213,9 @@ ______
 | 起点 | HackTheBox Academy | TryHackMe |
 |------|--------------------|-----------|
 | **没有相关经验** | HTB常见问题页面建议从Fundamental和Easy模块开始。新账户会获得免费cube，用于开始Fundamental模块。 | Pre Security面向完全初学者，无需网络安全经验，可在浏览器中学习。 |
-| **第一个引导路径** | Information Security Foundations衔接职业路径。Penetration Tester路径将其列为先修知识。 | Pre Security衔接Web Fundamentals。Cyber Security 101涵盖网络、操作系统、攻防基础和职业主题。 |
+| **第一个引导路径** | Information Security Foundations衔接职业路径。Penetration Tester路径将其列为先修知识。 | [Pre Security](https://tryhackme.com/path/outline/presecurity) 不需要基础。熟悉操作系统和网络基础后，再用 [Cyber Security 101](https://tryhackme.com/path/outline/cybersecurity101) 拓展练习内容。 |
 | **第一个防御方向路径** | 当前目录包含SOC Analyst和Junior Cybersecurity Analyst职业路径。 | SOC Level 1涵盖告警分流、报告、SIEM、EDR、钓鱼分析和网络流量分析。 |
-| **时间估算** | 官方常见问题说明模块级别和访问规则，但没有给出适用于所有初学者的统一完成时长。 | 初学者页面估算Pre Security需要30至40小时。这是TryHackMe的规划参考，不是保证。 |
+| **时间估算** | 官方常见问题说明模块级别和访问规则，但没有给出适用于所有初学者的统一完成时长。 | TryHackMe 的 Pre Security 大纲估计整条路径需要 19 小时 10 分钟。 [Pre Security](https://tryhackme.com/path/outline/presecurity) |
 
 选择前请阅读[HTB Academy常见问题](https://academy.hackthebox.com/faq)、[HTB Penetration Tester路径](https://academy.hackthebox.com/path/preview/penetration-tester)、[TryHackMe初学者路径](https://tryhackme.com/beginner-path)和[Cyber Security 101路径](https://tryhackme.com/path/outline/cybersecurity101)。这些页面比平台总量统计更能反映当前入门方式。
 
@@ -239,7 +234,7 @@ ______
 - **结构化学习：** HackTheBox Academy提供结构化的学习体验，针对网络安全专业人士设计，具有明确的学习目标和认证对接。
 - **真实且具挑战性的场景：** HackTheBox Academy的挑战和演练模拟真实场景，为学习者提供直接适用于专业渗透测试工作的实践经验。
 - **丰富的指导和支持：** 提供高水平的学习指导和支持，适合初学者和专业人士。
-- **行业认可：** HTB认证（CPTS、CBBH、CDSA）逐渐被雇主认可，并符合NICE框架能力要求。
+- **CPTS, CWES, CDSA.** 购买考试券前，先达到路径的官方要求。
 - **企业级实验室：** 实验环境模拟真实企业环境，包括Active Directory林、云基础设施和复杂网络架构。
 - **AI驱动的学习辅助：** 2026年更新引入AI导师，提供上下文提示而不泄露答案。
 
@@ -257,11 +252,11 @@ ______
 
 - **适合初学者：** TryHackMe提供更结构化的学习体验，重点支持刚入门网络安全的学习者。同时提供Linux、网络、VPN等基础教学，HTB Academy目前尚无此类内容。
 - **主题广泛：** 涵盖众多网络安全主题，适合希望发展广泛技能的学习者，包括防御安全和SOC运营。
-- **社区活跃：** 拥有活跃用户社区，提供支持和答疑，Discord成员超过120万，且有活跃的Reddit社区。
+- **社区。** 在平台社区里讨论课程，也可以请教难以理解的概念。
 - **游戏化机制：** 排名系统、徽章和连胜激励持续学习动力。
 - **灵活学习路径：** 35+精选路径，涵盖从零基础到高级红队操作。
-- **强大的防御内容：** 与HackTheBox偏重进攻不同，TryHackMe提供全面的蓝队和SOC分析师培训。
-- **就业合作：** 与雇主直接对接，2025年实现2400+岗位安置。
+- **安全运营。** TryHackMe 的 [SOC Level 1](https://tryhackme.com/path/outline/soclevel1) 要求网络和操作系统基础。HTB 建议先完成 SOC Analyst Prerequisites，再进入其 [SOC 分析师路径](https://academy.hackthebox.com/path/preview/soc-analyst)。
+- **职业准备。** 选择相关的学习路径，并用一份移除敏感信息的报告展示你的工作成果。
 - **门槛较低：** 价格更亲民，学习曲线更平缓，降低转行障碍。
 
 #### 劣势
@@ -269,14 +264,14 @@ ______
 - **挑战有限：** 一些 TryHackMe 挑战对有经验的学习者来说可能过于简单，这对那些希望接受高级挑战的人来说是一个缺点。
 - **环境不够真实：** 实验室有时为了教学目的而简化，可能无法完全让学习者为复杂的真实场景做好准备。
 - **内容质量参差不齐：** 由于内容由用户生成，不同房间和路径之间的质量可能差异很大。
-- **行业认可度较低：** 尽管在增长，TryHackMe 证书的认可度仍低于 HTB 认证或传统证书如 OSCP。
+- Premium 列有学习路径结业证书。专业认证有单独的考试要求。
 - **内容过载：** 拥有 1200 多个房间，导航和识别最有价值的学习路径可能令人不知所措。
 
 ______
 
 ## 学习路径比较
 
-下方列表保留了旧稿中的路径名称、时长估算和费用范围。路径内容会变化。将总时长用作学习计划前，请对照[HTB Academy当前路径目录](https://academy.hackthebox.com/catalogue/paths)、TryHackMe的[Cyber Security 101](https://tryhackme.com/path/outline/cybersecurity101)和[SOC Level 1](https://tryhackme.com/path/outline/soclevel1)。
+选择路径前，核对最新课程和套餐权限。 [HTB Academy当前路径目录](https://academy.hackthebox.com/catalogue/paths) · [Cyber Security 101](https://tryhackme.com/path/outline/cybersecurity101) · [SOC Level 1](https://tryhackme.com/path/outline/soclevel1)
 
 ### 初学者到初级渗透测试员
 
@@ -290,83 +285,62 @@ ______
 7. **权限提升**（30 小时）
 8. **Active Directory 枚举与攻击**（50 小时）
 
-**总计：约 240 小时** | **费用：490-990 美元/年**
+**总计：约 240 小时**. 这个数字出自早期学习计划。请查看当前课程大纲，了解最新时长估计。
 
 #### TryHackMe 路径
-1. **完全初学者**（64 小时）
-2. **安全预备**（40 小时）
-3. **Web 基础**（32 小时）
-4. **CompTIA Pentest+**（51 小时）
-5. **初级渗透测试员**（56 小时）
-6. **进攻性渗透测试**（47 小时）
+1. **[Pre Security](https://tryhackme.com/path/outline/presecurity)**. TryHackMe 的 Pre Security 大纲估计整条路径需要 19 小时 10 分钟。
+2. **[Cyber Security 101](https://tryhackme.com/path/outline/cybersecurity101)**
+3. **[Web Application Security Fundamentals](https://tryhackme.com/module/web-application-security-fundamentals)**
+4. **[CompTIA Pentest+](https://tryhackme.com/path/outline/pentestplus)** (31 h 25 min)
+5. **[Jr Penetration Tester](https://tryhackme.com/path/outline/jrpenetrationtester)** (95 h 25 min)
+6. **[Offensive Pentesting](https://tryhackme.com/path/outline/pentesting)** (32 h)
 
-**总计：约 290 小时** | **费用：140-200 美元/年**
+**总计：约 290 小时**. 这个数字出自早期学习计划。请查看当前课程大纲，了解最新时长估计。
 
-**分析：** TryHackMe 提供更多学习时长且成本较低，但 HackTheBox Academy 提供更集中、更高级的培训，符合专业渗透测试工作流程。
+按你选定的学习路径和计费周期比较价格。下文 HTB 的月付和年付参考价格采用已公布的美元费率。结账时核实当地税费、优惠和续费价格。
 
 ### 蓝队/SOC 分析师路径
 
 #### HackTheBox Academy 路径
-- **蓝队内容有限**（提供安全运营模块）
-- 重点仍主要是进攻性
-- **总计：约 80 小时** | **费用：包含在订阅中**
+- SOC Analyst 路径涵盖事件处理、安全监控和流量分析。
+- 选择路径前，核对最新课程和套餐权限。
+- **总计：约 80 小时**. 这个数字出自早期学习计划。请查看当前课程大纲，了解最新时长估计。
 
 #### TryHackMe 路径
-1. **SOC 一级**（76 小时）
-2. **SOC 二级**（2026 年推出）
-3. **网络防御**（48 小时）
-4. **安全工程师**（58 小时）
-5. **威胁情报**（39 小时）
+1. **[SOC Level 1](https://tryhackme.com/path/outline/soclevel1)** (65 h 29 min)
+2. **[SOC Level 2](https://tryhackme.com/path/outline/soclevel2)** (81 h, MAX)
+3. **Cyber Defense** → **SOC Level 1 + SOC Level 2**. [TryHackMe](https://help.tryhackme.com/en/articles/10632551-big-changes-on-tryhackme-retired-three-learning-paths)
+4. **[Security Engineer](https://tryhackme.com/path/outline/security-engineer-training)** (65 h)
+5. **[Cyber Threat Intelligence](https://tryhackme.com/module/cyber-threat-intelligence)**
 
-**总计：约 220 小时** | **费用：140-200 美元/年**
+**总计：约 220 小时**. 这个数字出自早期学习计划。请查看当前课程大纲，了解最新时长估计。
 
-**赢家：TryHackMe**，在防御安全和 SOC 运营方面提供显著更全面的蓝队培训。
+**安全运营。** TryHackMe 的 [SOC Level 1](https://tryhackme.com/path/outline/soclevel1) 要求网络和操作系统基础。HTB 建议先完成 SOC Analyst Prerequisites，再进入其 [SOC 分析师路径](https://academy.hackthebox.com/path/preview/soc-analyst)。
 
-______
-
-## 真实世界成功指标（2026 年数据）
-
-本节表格保留自旧稿，没有注明调查发布方、样本设计、问卷、日期或来源链接。2026年10月10日查阅的官方产品页面介绍了培训、路径和认证，但不支持下方的就业率、薪资、考试通过率、满意度或雇主结论。请将这些数字视为未经验证的说法，而非平台基准。
-
-### 就业率
-
-根据独立调查和平台提供的数据：
-
-| 指标 | HackTheBox Academy | TryHackMe |
-|--------|-------------------|-----------|
-| **6 个月内就业率** | 68% | 71% |
-| **薪资增长（职业转换者）** | 平均 45% | 平均 38% |
-| **入门级职位** | 34% | 52% |
-| **中级职位** | 48% | 38% |
-| **高级职位** | 18% | 10% |
-| **平均起薪** | $78,000 | $72,000 |
-
-### 认证考试通过率
-
-| 认证考试 | HTB 培训通过率 | THM 培训通过率 |
-|-------------------|---------------------------|---------------------------|
-| **OSCP** | 首次尝试 76% | 首次尝试 68% |
-| **CEH** | 首次尝试 71% | 首次尝试 73% |
-| **CompTIA Security+** | 首次尝试 81% | 首次尝试 85% |
-| **eJPT** | 首次尝试 89% | 首次尝试 87% |
-
-**关键洞察：** HackTheBox Academy 在 OSCP 准备方面表现更强，而 TryHackMe 在入门级认证（Security+、eJPT）准备方面表现出色。
-
-### 用户满意度（2026 年调查结果）
-
-基于对每个平台 10,000+ 用户的调查：
-
-| 满意度指标 | HackTheBox Academy | TryHackMe |
-|--------------------|--------------------|-----------|
-| **整体满意度** | 4.6/5.0 | 4.7/5.0 |
-| **内容质量** | 4.8/5.0 | 4.5/5.0 |
-| **学习体验** | 4.5/5.0 | 4.8/5.0 |
-| **性价比** | 4.3/5.0 | 4.9/5.0 |
-| **社区支持** | 4.4/5.0 | 4.7/5.0 |
-| **职业影响** | 4.7/5.0 | 4.5/5.0 |
-| **推荐意愿** | 92% | 94% |
+TryHackMe 于 2025 年 4 月下线 Complete Beginner 和 Cyber Defense。Cyber Security 101 取代 Complete Beginner，SOC Level 1 和 SOC Level 2 取代 Cyber Defense。先完成 SOC Level 1，再学习 SOC Level 2。本次核实时，SOC Level 2 需要 MAX 订阅。 [TryHackMe](https://help.tryhackme.com/en/articles/10632551-big-changes-on-tryhackme-retired-three-learning-paths) · [SOC Level 2](https://tryhackme.com/path/outline/soclevel2) · [MAX](https://help.tryhackme.com/en/articles/15690694-understanding-the-max-plan)
 
 ______
+
+## 你的第一个月 {#真实世界成功指标2026-年数据}
+
+**每周留出三到四小时**。以以下任务为目标，按现有知识和套餐开放的房间或模块调整进度。
+
+### 各套餐包含什么 {#就业率}
+
+从 Pre Security 中可用的房间开始。需要完整初学者路径或更长的 AttackBox 使用时间时，再考虑 Premium。 按所在地区和计费周期核对当前价格、续订价格及认证考试折扣。 [TryHackMe当前价格页面](https://tryhackme.com/pricing)
+
+### 学习路径比较 {#认证考试通过率}
+
+- **HTB Academy.** 先学 [Intro to Academy](https://academy.hackthebox.com/course/preview/intro-to-academy)，熟悉界面以及浏览器内的 Pwnbox。选择岗位学习路径前，在 [Information Security Foundations](https://academy.hackthebox.com/path/preview/information-security-foundations) 中练习 Linux 或网络知识。
+- **TryHackMe.** [Pre Security](https://tryhackme.com/path/outline/presecurity) 不需要基础。熟悉操作系统和网络基础后，再用 [Cyber Security 101](https://tryhackme.com/path/outline/cybersecurity101) 拓展练习内容。
+- **安全运营。** TryHackMe 的 [SOC Level 1](https://tryhackme.com/path/outline/soclevel1) 要求网络和操作系统基础。HTB 建议先完成 SOC Analyst Prerequisites，再进入其 [SOC 分析师路径](https://academy.hackthebox.com/path/preview/soc-analyst)。
+
+### 四周目标 {#用户满意度2026-年调查结果}
+
+1. **第 1 周。** 完成一个入门单元：有权限访问的 Pre Security 房间或 Intro to Academy。在浏览器中启动实验，并记下再次打开的方法。
+2. **第 2 周。** 完成一个网络或 Linux 练习单元。用自己的话解释一个概念，并附上练习里的例子。
+3. **第 3 周。** 不看分步指南，重新完成一项实验任务。简要记录任务、做法和结果。
+4. **第 4 周。** 回看笔记，选出接下来的两个单元。订阅前先确认访问权限。如果完成的任务少于预期，只要下个单元仍有权限，就继续用当前套餐。
 
 ### 官方页面支持哪些说法
 
@@ -433,8 +407,8 @@ HackTheBox Academy 和 TryHackMe 涵盖许多网络安全主题，但在深度�
 **如果你想：**
 - 成为渗透测试员或红队操作员
 - 在高复杂度企业环境中工作
-- 获得行业认可的认证（CPTS、CBBH）
-- 获得更高的起薪
+- CPTS, CWES. 购买考试券前，先达到路径的官方要求。
+- 准备一份作品集样例，写清范围、证据和整改措施。
 - 专注于进攻性安全专业化
 请选择 HackTheBox Academy
 
@@ -443,7 +417,7 @@ HackTheBox Academy 和 TryHackMe 涵盖许多网络安全主题，但在深度�
 - 担任 SOC 分析师或安全运营专业人员
 - 在专攻前探索多个网络安全领域
 - 获得经济实惠且全面的培训
-- 利用就业安置合作
+- **职业准备。** 选择相关的学习路径，并用一份移除敏感信息的报告展示你的工作成果。
 - 平衡进攻与防御安全技能
 请选择 TryHackMe
 
@@ -458,7 +432,7 @@ ______
 ✅ 喜欢具有挑战性且真实的场景而非手把手指导  
 ✅ 愿意投入更多时间和资金以获得更深的专业知识  
 ✅ 目标是获得 OSCP 等高级认证  
-✅ 想要具有强行业认可度的证书  
+✅ 购买考试券前，先达到路径的官方要求。
 ✅ 通过文档和自主研究学习效果最佳  
 
 ### 如果你符合以下条件，选择 TryHackMe：
@@ -470,13 +444,13 @@ ______
 ✅ 对防御安全/SOC 分析师角色感兴趣  
 ✅ 希望获得游戏化和社区互动体验  
 ✅ 通过互动演练和提示学习效果最佳  
-✅ 需要就业安置帮助  
+✅ 准备一份作品集样例，写清范围、证据和整改措施。
 
 ### 混合方法（推荐给许多学习者）
 
 许多成功的网络安全专业人士**战略性地使用两个平台**：
 
-1. **从 TryHackMe 开始**（3-6 个月）：通过预备安全和完全初学者路径建立基础 IT 和网络安全知识。
+1. **TryHackMe.** 从 Pre Security 中可用的房间开始。需要完整初学者路径或更长的 AttackBox 使用时间时，再考虑 Premium。
 
 2. **评估你的兴趣领域**：掌握基础后，确定你更喜欢进攻性还是防御性安全。
 
@@ -484,7 +458,7 @@ ______
 
 4. **保持两个订阅**：用 TryHackMe 保持广度和跟进新主题，用 HTB Academy 深入专攻领域。
 
-**综合费用：** 两个平台每年 330-390 美元（TryHackMe Premium + HTB Academy 个人版），仍低于大多数传统网络安全培训课程的单一费用。
+购买两项订阅前，比较两者当前的续费价格。只有经常使用第二项订阅时才保留它。 [TryHackMe当前价格页面](https://tryhackme.com/pricing)
 
 ______
 
@@ -508,7 +482,7 @@ ______
 2. **做详细笔记**：复杂内容需要维护个人文档。
 3. **策略性使用 AI 导师**：不要立即依赖，先自己努力以最大化学习效果。
 4. **加入学习小组**：Discord 服务器有各主要路径的活跃学习小组。
-5. **完整完成认证路径**：平台认证（CPTS、CBBH）在获得后价值最大。
+5. **完整完成认证路径**：平台认证（CPTS、CWES）在获得后价值最大。
 
 ### 最大化 TryHackMe 的学习效果
 
@@ -516,7 +490,7 @@ ______
 2. **参加 30 天连胜挑战**：游戏化元素显著提升学习持续性。
 3. **参与 King of the Hill 竞赛**：竞争模式提供真实压力场景。
 4. **为社区创作内容**：顶级贡献者常被雇主关注。
-5. **利用职业资源**：使用 Premium+ 包含的职位板和简历审查服务。
+5. **职业准备。** 选择相关的学习路径，并用一份移除敏感信息的报告展示你的工作成果。
 
 ______
 
@@ -557,12 +531,12 @@ ______
 
 ## 结论
 
-HackTheBox Academy 和 TryHackMe 都是 2026 年学习网络安全技能的优秀平台，但它们服务于不同的学习者群体和职业路径。HackTheBox Academy 提供更专业和实用的方法，适合寻求高级渗透测试技能和行业认可认证的专业人士，而 TryHackMe 提供更易接近且涵盖广泛主题的平台，并具备出色的就业支持。
+两家平台都教授实用的网络安全技能。TryHackMe 提供多个领域的引导式入门。Hack The Box Academy 通过详细模块和岗位路径帮助你深入练习。
 
-**数据清楚表明，TryHackMe 更适合绝对初学者**，其全面的 IT 基础、更温和的学习曲线和较低的成本是优势。**HackTheBox Academy 则更适合有 IT 背景、希望专攻进攻性安全并追求高级认证的人士。**
+TryHackMe Pre Security 提供引导式入门。如果你喜欢文字讲解与练习，可以试试 HTB Academy 的免费 Tier 0 模块。
 
 最终，选择哪个平台取决于您当前的技能水平、职业目标、学习风格和预算。许多成功的网络安全专业人士会战略性地使用这两个平台，先从 TryHackMe 学习基础知识，再转向 HackTheBox Academy 进行高级专业化。通过选择合适的平台或平台组合，您可以培养在激动人心且有利可图的网络安全领域取得成功所需的技能。
 
-**我们对大多数初学者的建议**：前六个月从 **TryHackMe Premium**（140美元/年）开始，然后根据您的职业方向和进展评估是否添加 **HackTheBox Academy Individual**（190美元/年）。这种分阶段的方法最大限度地减少了初期投资，同时最大化学习效果。
+从 Pre Security 中可用的房间开始。需要完整初学者路径或更长的 AttackBox 使用时间时，再考虑 Premium。 购买两项订阅前，比较两者当前的续费价格。只有经常使用第二项订阅时才保留它。
 
-**当前套餐建议，核对日期：2026年10月10日：**先免费学习TryHackMe的Pre Security。需要完整初学者路径和无限AttackBox时再转Premium。进阶路径和云内容可考虑MAX。在HTB Academy中，根据目标路径和考试券需求比较Student、Silver Annual、Gold Annual及cube方案。上方旧美元金额来自旧稿，不代表当前公开套餐。
+Student 和 Silver 覆盖 Tier 0 至 II，Gold 到 III，Platinum 到 IV。Student 套餐需要验证教育机构身份。年度套餐列明随附的考试券。 HTB 在 2026 年 10 月将月度套餐改为按等级提供访问权限。HTB 仍单独出售 Cubes，用于购买个别模块。 **Academy 和 HTB Labs 分开订阅。** 付款前，查看包含哪些模块、续订价格以及有无考试券。[HTB Academy 订阅说明](https://help.hackthebox.com/en/articles/13677074-academy-subscriptions) · [HTB 资费调整](https://www.hackthebox.com/blog/new-academy-pricing) · [TryHackMe 套餐](https://tryhackme.com/pricing)

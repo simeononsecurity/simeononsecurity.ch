@@ -1,7 +1,7 @@
 ---
 title: 'HackTheBox Academy ou TryHackMe : comparaison'
 date: 2023-02-26
-lastmod: 2026-11-13
+lastmod: 2026-12-29
 draft: false
 description: Comparaison complète en 2026 de HackTheBox Academy et TryHackMe incluant les tarifs, fonctionnalités, parcours d'apprentissage et indicateurs de performance pour aider les débutants à choisir la meilleure plateforme pour apprendre les compétences en cybersécurité.
 tags:
@@ -66,11 +66,11 @@ coverCaption: ''
 
 ## Introduction
 
-En 2026, le déficit de compétences en cybersécurité continue de s'aggraver, avec plus de **3,5 millions de postes en cybersécurité non pourvus dans le monde** selon [Cybersecurity Ventures](https://cybersecurityventures.com/). Pour les futurs professionnels de la sécurité, choisir la bonne plateforme d'apprentissage peut faire la différence entre une carrière réussie et la frustration. **HackTheBox Academy** et **TryHackMe** restent les deux principales plateformes de formation pratique en cybersécurité, mais elles s'adressent à des styles d'apprentissage et des parcours professionnels différents.
+Les deux plateformes enseignent des compétences pratiques en cybersécurité. TryHackMe propose des bases guidées dans plusieurs domaines. Hack The Box Academy permet d’approfondir avec des modules détaillés et des parcours métier.
 
 Cette comparaison complète analyse les deux plateformes selon les tarifs 2026, les fonctionnalités, les parcours d'apprentissage, le soutien communautaire et les résultats concrets pour vous aider à prendre une décision éclairée.
 
-**Note sur les sources actuelles, vérifiées le 10 octobre 2026 :** Plusieurs statistiques des plateformes, tableaux de résultats et noms d'offres ci-dessous proviennent d'une version antérieure. Les pages officielles consultées pour cette mise à jour ne publient pas de jeux de données indépendants comparables pour les deux services. Considérez ces chiffres comme un contexte historique, pas comme des mesures actuelles. Consultez les informations datées sur les tarifs, parcours et certifications ajoutées ci-dessous avant de payer.
+Commencez par **TryHackMe Pre Security** si les réseaux, les systèmes d’exploitation et la ligne de commande vous sont nouveaux. Choisissez **Hack The Box Academy** si vous préférez les modules écrits détaillés avec exercices. Chaque plateforme propose assez de contenu gratuit pour une première séance.
 
 ______
 
@@ -84,15 +84,15 @@ Bien que les deux plateformes visent à enseigner les concepts de cybersécurit�
 
 | Indicateur | HackTheBox Academy | TryHackMe |
 |--------|-------------------|-----------|
-| **Utilisateurs actifs** | Plus de 2,1 millions | Plus de 3,8 millions |
-| **Total des défis** | Plus de 450 laboratoires | Plus de 1 200 salles |
-| **Parcours d'apprentissage** | 18 parcours sélectionnés | Plus de 35 parcours |
-| **Modules de cours** | Plus de 180 modules | Plus de 600 modules |
-| **Durée moyenne d'achèvement** | 6-12 mois | 3-9 mois |
-| **Taille de la communauté** | 850 000 membres Discord | 1,2 million de membres Discord |
-| **Clients entreprises** | Plus de 2 500 organisations | Plus de 4 100 organisations |
+| **Utilisateurs actifs** | Les sources citées ne publient aucune mesure comparable | Les sources citées ne publient aucune mesure comparable |
+| **Total des défis** | Les sources citées ne publient aucune mesure comparable | 1,100+ [page des certifications TryHackMe](https://tryhackme.com/certifications) |
+| **Parcours d'apprentissage** | [Comparaison des parcours](https://academy.hackthebox.com/catalogue/paths) | [Comparaison des parcours](https://tryhackme.com/paths) |
+| **Modules de cours** | [HTB Academy](https://academy.hackthebox.com/catalogue) | [TryHackMe](https://tryhackme.com/free-rooms) |
+| **Durée moyenne d'achèvement** | Les sources citées ne publient aucune mesure comparable | Les sources citées ne publient aucune mesure comparable |
+| **Taille de la communauté** | Les sources citées ne publient aucune mesure comparable | 300,000+ Discord [page pour débutants](https://tryhackme.com/beginner-path) |
+| **Clients entreprises** | Les sources citées ne publient aucune mesure comparable | Les sources citées ne publient aucune mesure comparable |
 
-La [page des certifications TryHackMe](https://tryhackme.com/certifications) indique plus de **8 millions d'utilisateurs** et **1 100 laboratoires pratiques**. Sa [page pour débutants](https://tryhackme.com/beginner-path) annonce une communauté Discord de plus de **300 000 membres**. Ces chiffres n'emploient pas les mêmes définitions que le tableau précédent. Les pages officielles d'Academy consultées pour cette mise à jour n'indiquent pas de nombre actuel comparable pour les utilisateurs de HTB Academy. Considérez les chiffres publiés par les fournisseurs comme des indicateurs de l'échelle du produit, pas comme les résultats d'un audit indépendant.
+Les fournisseurs publient ces chiffres selon des définitions différentes. Comparez le programme et les prérequis du parcours qui vous intéresse. [TryHackMe (8,000,000+)](https://tryhackme.com/certifications)
 
 ### HackTheBox Academy
 
@@ -100,13 +100,13 @@ La [page des certifications TryHackMe](https://tryhackme.com/certifications) ind
 
 **HackTheBox Academy** est reconnue pour ses laboratoires et exercices exigeants et réalistes qui simulent des scénarios réels, tout en fournissant une orientation et un soutien étendus aux apprenants. Ses cours et laboratoires sont conçus pour enseigner des compétences pratiques et des connaissances en cybersécurité, ce qui en fait un choix populaire pour les professionnels souhaitant améliorer leurs compétences pratiques et progresser dans leur carrière.
 
-En 2026, HackTheBox Academy a ajouté des **systèmes d'indices alimentés par l'IA**, des **sessions en direct avec instructeurs** et une **alignement sur les certifications industrielles** pour améliorer l'expérience d'apprentissage.
+En 2026, HackTheBox Academy a ajouté des **systèmes d'indices alimentés par l'IA** et une **alignement sur les certifications industrielles** pour améliorer l'expérience d'apprentissage. [HTB Academy](https://www.hackthebox.com/blog/new-academy-pricing)
 
-{{< youtube id="J4NmHJon2wY" >}}
+[Vidéo de présentation de HTB Academy (Ryan Gordon, 2022)](https://www.youtube.com/watch?v=J4NmHJon2wY)
 
 ### Structure actuelle de HTB Academy
 
-HTB Academy distingue désormais les **abonnements fondés sur des cubes** des **abonnements fondés sur l'accès**. Les offres fondées sur des cubes attribuent un quota mensuel. Les modules débloqués avec ces cubes restent associés à votre compte après résiliation. Les offres fondées sur l'accès donnent accès aux contenus jusqu'à un niveau donné tant que l'abonnement reste actif. Les modules terminés restent consultables après expiration, tandis que les modules inachevés se verrouillent de nouveau. [Le guide des abonnements HTB](https://help.hackthebox.com/en/articles/13677074-academy-subscriptions) précise aussi que HTB Academy et HTB Labs ont des abonnements distincts.
+En octobre 2026, les abonnements mensuels de HTB Academy sont passés des Cubes à un accès par niveau. Les Cubes restent disponibles pour acquérir des modules à l’unité. À la fin de la période payée, vous gardez l’accès aux modules terminés et à ceux achetés avec des Cubes. Les modules de l’abonnement restés en cours se verrouillent et votre progression est conservée. Academy et HTB Labs ont des abonnements distincts. [Le guide des abonnements HTB](https://help.hackthebox.com/en/articles/13677074-academy-subscriptions) · [HTB Academy](https://help.hackthebox.com/en/articles/13464739-canceling-an-academy-subscription)
 
 Les noms et tarifs actuels figurent dans la section des prix. Le modèle compte davantage que le prix affiché. Comparez la conservation permanente des modules, l'accès aux parcours, les bons d'examen et votre rythme d'étude prévu.
 
@@ -114,58 +114,51 @@ Les noms et tarifs actuels figurent dans la section des prix. Le modèle compte 
 
 **TryHackMe** est une plateforme en ligne qui propose des laboratoires interactifs, des défis et des exercices pour enseigner les concepts de cybersécurité. Elle est également disponible en options d'abonnement gratuites et payantes. TryHackMe est connue pour son approche adaptée aux débutants, mettant l'accent sur un apprentissage structuré et une orientation claire.
 
-En 2026, TryHackMe s'est considérablement développée avec des **parcours d'apprentissage gamifiés**, des **simulations de violations réelles**, des **fonctionnalités de coaching de carrière** et des **partenariats directs pour l'emploi** avec plus de 400 employeurs en cybersécurité.
-
-{{< youtube id="5zE27zvsmMM" >}}
+TryHackMe propose des parcours guidés, des badges de progression et des mises en situation pratiques.
 
 ______
 
 ### Structure actuelle de TryHackMe
 
-TryHackMe propose actuellement trois offres individuelles : **Free**, **Premium** et **MAX**. La page publique affiche Free à 0 €, Premium à 16,99 € par mois ou 7,35 € par mois avec une promotion annuelle, et MAX à 29,11 € par mois ou 17,99 € par mois avec une promotion annuelle. Selon cette page, Premium comprend des parcours pour débutants, des certificats de fin de parcours, un AttackBox illimité et une remise de 15 % sur les certifications. MAX ajoute des parcours avancés, des contenus cloud, un AttackBox persistant, toutes les salles et une remise de 40 % sur une certification. La devise, la promotion, les taxes et les modalités de facturation déterminent le montant final. Consultez la [page actuelle des tarifs TryHackMe](https://tryhackme.com/pricing) avant tout achat.
+Salles gratuites, accès limité aux parcours et une heure d’AttackBox par jour dans le navigateur. Premium donne accès à l’ensemble des parcours débutants et à AttackBox sans limite de durée. MAX ajoute des parcours avancés, des contenus cloud et une AttackBox persistante. Premium inclut des attestations de fin de parcours. Les certifications professionnelles ont leurs propres conditions d’examen. Vérifiez le prix actuel, le renouvellement et les réductions sur les certifications pour votre région et votre période de facturation. [page actuelle des tarifs TryHackMe](https://tryhackme.com/pricing)
 
 ## Comparaison des tarifs en 2026
 
-Les tableaux ci-dessous conservent d'anciens chiffres pour donner du contexte. Ils ne correspondent pas à tous les noms ni à tous les tarifs des offres actuelles. Utilisez le tableau des sources actuelles plus bas pour une comparaison datée.
+Comparez le prix du parcours visé et la période de facturation. Les tarifs mensuels et annuels de référence de HTB ci-dessous correspondent aux prix annoncés en dollars américains. Vérifiez les taxes locales, les promotions et les tarifs de renouvellement avant de payer.
 
 ### Tarifs HackTheBox Academy
 
 | Plan | Prix mensuel | Prix annuel | Fonctionnalités clés |
 |------|---------------|---------------|--------------|
-| **Offre gratuite** | 0 $ | 0 $ | Accès à plus de 25 modules de démarrage, forums communautaires, temps de laboratoire limité |
-| **Pack étudiant** | 8 $/mois | 90 $/an | Accès complet aux modules, temps de laboratoire illimité, parcours de certification (nécessite un email .edu) |
-| **Individuel** | 19 $/mois | 190 $/an | Accès complet aux modules, temps de laboratoire illimité, parcours de certification, support prioritaire |
-| **Annuel Argent** | Sans objet | 490 $/an | Toutes les fonctionnalités Individuel + modules exclusifs, certifications avancées |
-| **Annuel Or** | Sans objet | 990 $/an | Toutes les fonctionnalités Argent + sessions de mentorat, assistance à la recherche d'emploi |
+| **Free** | USD 0 | USD 0 | Modules de niveau 0 sans dépenser de Cubes. Les nouveaux comptes reçoivent aussi 200 Cubes pour d’autres modules. |
+| **Student** | USD 10 | – | Student et Silver couvrent les niveaux 0 à II, Gold jusqu’au III et Platinum jusqu’au IV. Le tarif Student exige un justificatif académique. Les offres annuelles indiquent les bons d’examen inclus. |
+| **Silver** | USD 30 | USD 550 | Tier 0–II |
+| **Gold** | USD 95 | USD 1,400 | Tier 0–III |
+| **Platinum** | USD 125 | Au paiement | Tier 0–IV |
+
+L’accès gratuit comprend une session Pwnbox de deux heures par jour. Un abonnement ou l’achat de Cubes lève cette limite. La déclaration des crédits CPE exige un abonnement actif et des modules admissibles de niveau I ou supérieur. [HTB Academy FAQ](https://academy.hackthebox.com/faq) · [CPE](https://help.hackthebox.com/en/articles/13819912-cpe-allocation-htb-academy)
 
 ### Tarifs TryHackMe
 
 | Plan | Prix mensuel | Prix annuel | Fonctionnalités clés |
 |------|---------------|---------------|--------------|
-| **Offre gratuite** | 0 $ | 0 $ | Accès à 60 % des salles, soutien communautaire, parcours limités |
-| **Premium** | 14 $/mois | 140 $/an | Accès à toutes les salles, parcours exclusifs, certificats, accès prioritaire aux machines virtuelles |
-| **Premium+** | 20 $/mois | 200 $/an | Premium + machines virtuelles téléchargeables hors ligne, certifications avancées, coaching de carrière |
-| **Équipes** | 25 $/utilisateur/mois | Sur mesure | Gestion d'équipe, suivi des progrès, contenu personnalisé, intégration SSO |
+| **Free** | 0 | 0 | Salles gratuites, accès limité aux parcours et une heure d’AttackBox par jour dans le navigateur. |
+| **Premium** | Au paiement | Au paiement | Premium donne accès à l’ensemble des parcours débutants et à AttackBox sans limite de durée. Premium inclut des attestations de fin de parcours. Les certifications professionnelles ont leurs propres conditions d’examen. |
+| **MAX** | Au paiement | Au paiement | MAX ajoute des parcours avancés, des contenus cloud et une AttackBox persistante. |
+| **Business** | Au paiement | Au paiement | [TryHackMe Business](https://tryhackme.com/business) |
 
-**Analyse rapport qualité-prix :** TryHackMe offre un accès à plus de contenu à des prix plus bas, ce qui le rend **20 à 30 % plus rentable pour les débutants**. HackTheBox Academy propose une spécialisation plus poussée et des parcours de certification reconnus par l'industrie aux niveaux premium, ce qui le rend plus précieux pour **l'avancement de carrière et les rôles spécialisés**.
+Vérifiez le prix actuel, le renouvellement et les réductions sur les certifications pour votre région et votre période de facturation. [page actuelle des tarifs TryHackMe](https://tryhackme.com/pricing)
 
-______
+### Ce que chaque offre comprend {#offres-officielles-actuelles-vérifiées-le-10-octobre-2026}
 
-L'**estimation de 20 à 30 % ne repose pas sur une comparaison auditée**. La version précédente ne précise ni le panier de fonctionnalités, ni la devise, ni le traitement des taxes, ni les heures d'étude, ni les données sources. Les pages officielles affichent désormais d'autres noms d'offres, devises, remises et règles d'accès.
+| Offre | Accès |
+|---|---|
+| **HTB Academy Free** | Modules de niveau 0 sans dépenser de Cubes. Les nouveaux comptes reçoivent aussi 200 Cubes pour d’autres modules. |
+| **HTB Academy Student / Silver / Gold / Platinum** | Student et Silver couvrent les niveaux 0 à II, Gold jusqu’au III et Platinum jusqu’au IV. Le tarif Student exige un justificatif académique. Les offres annuelles indiquent les bons d’examen inclus. |
+| **TryHackMe Free** | Salles gratuites, accès limité aux parcours et une heure d’AttackBox par jour dans le navigateur. |
+| **TryHackMe Premium / MAX** | Premium donne accès à l’ensemble des parcours débutants et à AttackBox sans limite de durée. MAX ajoute des parcours avancés, des contenus cloud et une AttackBox persistante. |
 
-### Offres officielles actuelles, vérifiées le 10 octobre 2026
-
-| Offre | Prix affiché | Accès et limites des certificats |
-|------|--------------|---------------------------------|
-| **HTB Academy Silver** | 18 $/mois, basée sur des cubes | 200 cubes par mois, Pwnbox illimité et soumission de CPE |
-| **HTB Academy Gold** | 38 $/mois, basée sur des cubes | 500 cubes par mois, Pwnbox illimité et soumission de CPE |
-| **HTB Academy Platinum** | 68 $/mois, basée sur des cubes | 1 000 cubes par mois, Pwnbox illimité et soumission de CPE |
-| **HTB Academy Silver Annual** | 490 $/an, basée sur l'accès | Accès Tier II, parcours par métier, Pwnbox illimité et avantages annuels sur les bons indiqués par HTB |
-| **HTB Academy Gold Annual** | 1 260 $/an, basée sur l'accès | Accès Tier III, parcours avancés par métier, Pwnbox illimité et avantages plus larges sur les bons indiqués par HTB |
-| **HTB Academy Student** | 8 $/mois, basée sur l'accès | Vérification du statut étudiant requise, accès Tier II, parcours par métier et Pwnbox illimité |
-| **TryHackMe Free** | 0 € | Salles gratuites, parcours d'apprentissage limités et une heure d'AttackBox par jour |
-| **TryHackMe Premium** | 16,99 €/mois affichés, 7,35 €/mois avec la promotion annuelle affichée | Parcours pour débutants, certificats de parcours, AttackBox illimité et remise de 15 % sur les certifications professionnelles |
-| **TryHackMe MAX** | 29,11 €/mois affichés, 17,99 €/mois avec la promotion annuelle affichée | Parcours avancés, contenus cloud, AttackBox persistant, toutes les salles et remise de 40 % sur une certification |
+En octobre 2026, HTB a remplacé ses offres mensuelles par un accès selon le niveau. HTB vend toujours des Cubes séparément pour les modules à l’unité. **Academy et HTB Labs ont des abonnements distincts.** Avant de payer, vérifiez les modules inclus, le prix du renouvellement et les éventuels bons d’examen. [Abonnements HTB Academy](https://help.hackthebox.com/en/articles/13677074-academy-subscriptions) · [Changement tarifaire HTB](https://www.hackthebox.com/blog/new-academy-pricing) · [Offres TryHackMe](https://tryhackme.com/pricing)
 
 Le [guide des abonnements HTB Academy](https://help.hackthebox.com/en/articles/13677074-academy-subscriptions) fournit les chiffres et règles d'accès de HTB. La [page des tarifs TryHackMe](https://tryhackme.com/pricing) fournit les chiffres de TryHackMe. Ces pages commerciales sont susceptibles d'évoluer. Vérifiez-les avant de payer.
 
@@ -178,10 +171,10 @@ Le [guide des abonnements HTB Academy](https://help.hackthebox.com/en/articles/1
 | **Progression de la difficulté** | Courbe d'apprentissage raide, suppose des bases en informatique | Progression douce, enseigne d'abord les bases |
 | **Apprentissage guidé** | Modules structurés avec documentation détaillée | Parcours étape par étape avec indices |
 | **Auto-rythmé** | ✅ Oui | ✅ Oui |
-| **Encadrement par un instructeur** | ✅ Sessions en direct disponibles (niveau Gold) | ❌ Pas d'instruction en direct |
+| **Encadrement par un instructeur** | Les sources citées ne publient aucune mesure comparable | Les sources citées ne publient aucune mesure comparable |
 | **Suivi des progrès** | Tableau de bord analytique détaillé | Progression ludifiée avec badges/rangs |
-| **Apprentissage mobile** | Design web responsive | Web + application mobile dédiée |
-| **Accès hors ligne** | ❌ Non | ✅ Oui (VM téléchargeables Premium+) |
+| **Apprentissage mobile** | Les sources citées ne publient aucune mesure comparable | Les sources citées ne publient aucune mesure comparable |
+| **Accès hors ligne** | Les sources citées ne publient aucune mesure comparable | Les sources citées ne publient aucune mesure comparable |
 
 ### Profondeur du contenu
 
@@ -193,7 +186,7 @@ Le [guide des abonnements HTB Academy](https://help.hackthebox.com/en/articles/1
 | **Analyse de malware** | Ingénierie inverse approfondie | Analyse basique à intermédiaire |
 | **Expertise numérique légale** | Analyse mémoire et disque complète | Fondamentaux intermédiaires en forensique |
 | **Opérations Red Team** | Simulation avancée d'adversaires | Tactiques Red Team intermédiaires |
-| **Blue Team/Défense** | Contenu défensif limité | Parcours analyste SOC et défense solides |
+| **Blue Team/Défense** | Le parcours SOC Analyst couvre la gestion des incidents, la surveillance et l’analyse du trafic réseau. | Parcours analyste SOC et défense solides |
 | **Cryptographie** | Attaques cryptographiques avancées | Fondamentaux à intermédiaire |
 | **Fondamentaux IT** | Connaissances préalables supposées | Formation étendue Linux, réseau et protocoles |
 | **Programmation pour la sécurité** | Python, Bash, PowerShell en contexte | Salles et parcours dédiés à la programmation |
@@ -205,11 +198,11 @@ Le [guide des abonnements HTB Academy](https://help.hackthebox.com/en/articles/1
 | **Réalité du laboratoire** | Environnements d'entreprise très réalistes | Simplifié pour la clarté pédagogique |
 | **Complexité du laboratoire** | Scénarios complexes multi-hôtes | Progression de un à plusieurs hôtes |
 | **Performance des VM** | Instances dédiées haute performance | Performance standard, files d'attente occasionnelles |
-| **Disponibilité du laboratoire** | SLA de 99,5 % de disponibilité | 98,8 % de disponibilité |
+| **Disponibilité du laboratoire** | Les sources citées ne publient aucune mesure comparable | Les sources citées ne publient aucune mesure comparable |
 | **Accès via navigateur** | ✅ Oui (Pwnbox) | ✅ Oui (AttackBox) |
 | **Accès VPN** | ✅ Oui (OpenVPN) | ✅ Oui (OpenVPN) |
-| **Création de laboratoire personnalisé** | ❌ Non | ✅ Oui (Premium+) |
-| **Temps de réinitialisation du laboratoire** | Instantané | 1-3 minutes |
+| **Création de laboratoire personnalisé** | Les sources citées ne publient aucune mesure comparable | Les sources citées ne publient aucune mesure comparable |
+| **Temps de réinitialisation du laboratoire** | Les sources citées ne publient aucune mesure comparable | Les sources citées ne publient aucune mesure comparable |
 
 ______
 
@@ -220,9 +213,9 @@ Les deux plateformes proposent des exercices dans le navigateur, mais leurs prem
 | Point de départ | HackTheBox Academy | TryHackMe |
 |-----------------|--------------------|-----------|
 | **Aucune expérience préalable** | La FAQ de HTB recommande aux débutants les modules Fundamental et Easy. Un nouveau compte reçoit des cubes gratuits pour commencer les modules Fundamental. | Pre Security s'adresse aux débutants complets, ne demande aucune expérience préalable en cybersécurité et fonctionne dans le navigateur. |
-| **Premier parcours guidé** | Information Security Foundations mène aux parcours par métier. Le parcours Penetration Tester indique que ces bases sont des prérequis. | Pre Security mène à Web Fundamentals. Cyber Security 101 couvre les réseaux, les systèmes d'exploitation, les bases offensives et défensives, ainsi que des sujets de carrière. |
+| **Premier parcours guidé** | Information Security Foundations mène aux parcours par métier. Le parcours Penetration Tester indique que ces bases sont des prérequis. | [Pre Security](https://tryhackme.com/path/outline/presecurity) ne demande aucune expérience préalable. Poursuivez avec [Cyber Security 101](https://tryhackme.com/path/outline/cybersecurity101) pour élargir votre pratique une fois les bases des systèmes et des réseaux acquises. |
 | **Premier parcours défensif** | Les parcours SOC Analyst et Junior Cybersecurity Analyst figurent dans le catalogue Academy actuel. | SOC Level 1 couvre le tri des alertes, les rapports, SIEM, EDR, l'analyse de l'hameçonnage et celle du trafic réseau. |
-| **Durée estimée** | La FAQ décrit les niveaux des modules et les règles d'accès, mais ne donne pas une durée unique pour tous les débutants. | La page pour débutants estime Pre Security à 30 à 40 heures. Il s'agit d'une estimation de planification de TryHackMe, pas d'une garantie. |
+| **Durée estimée** | La FAQ décrit les niveaux des modules et les règles d'accès, mais ne donne pas une durée unique pour tous les débutants. | Le programme Pre Security de TryHackMe estime à 19 heures et 10 minutes la durée du parcours complet. [Pre Security](https://tryhackme.com/path/outline/presecurity) |
 
 Consultez la [FAQ HTB Academy](https://academy.hackthebox.com/faq), le [parcours Penetration Tester de HTB](https://academy.hackthebox.com/path/preview/penetration-tester), le [parcours débutant TryHackMe](https://tryhackme.com/beginner-path) et le [parcours Cyber Security 101 TryHackMe](https://tryhackme.com/path/outline/cybersecurity101) avant de choisir. Ces pages décrivent mieux le démarrage actuel que les chiffres globaux des plateformes.
 
@@ -239,7 +232,7 @@ Avant de choisir une plateforme, il est important de comprendre les forces et fa
 - **Apprentissage structuré :** HackTheBox Academy offre une expérience d'apprentissage structurée conçue pour les professionnels de la cybersécurité avec des objectifs clairs et une alignement sur les certifications.
 - **Scénarios réalistes et exigeants :** Les défis et exercices simulent des situations réelles, fournissant une expérience pratique directement applicable aux tests d'intrusion professionnels.
 - **Guidance et support étendus :** HackTheBox Academy propose un haut niveau d'accompagnement, idéal pour débutants comme professionnels.
-- **Reconnaissance dans l'industrie :** Les certifications HTB (CPTS, CBBH, CDSA) sont de plus en plus reconnues par les employeurs et alignées avec les compétences du cadre NICE.
+- **CPTS, CWES, CDSA.** Remplissez les exigences officielles du parcours avant d’acheter le bon d’examen.
 - **Laboratoires de niveau entreprise :** Les laboratoires reproduisent des environnements d'entreprise réels, incluant forêts Active Directory, infrastructures cloud et architectures réseau complexes.
 - **Assistance à l'apprentissage par IA :** Les mises à jour 2026 intègrent des tuteurs IA fournissant des indices contextuels sans dévoiler les solutions.
 
@@ -257,11 +250,11 @@ Avant de choisir une plateforme, il est important de comprendre les forces et fa
 
 - **Approche adaptée aux débutants :** TryHackMe offre une expérience d'apprentissage plus guidée, avec un accent sur l'accompagnement des novices en cybersécurité. Il propose aussi des instructions basiques pour apprendre Linux, le réseau, les VPN, etc., à un niveau que HTB Academy ne couvre pas actuellement.
 - **Large éventail de sujets :** TryHackMe couvre de nombreux thèmes en cybersécurité, idéal pour ceux qui veulent développer un large éventail de compétences, y compris la sécurité défensive et les opérations SOC.
-- **Communauté active :** TryHackMe dispose d'une communauté dynamique pouvant fournir support et réponses, avec plus de 1,2 million de membres sur Discord et un subreddit actif.
+- **Communauté.** Échangez avec la communauté de la plateforme sur les leçons et demandez de l’aide pour comprendre une notion.
 - **Ludification :** Le système de classement, les badges et les séries motivent l’apprentissage régulier.
 - **Parcours d’apprentissage flexibles :** Plus de 35 parcours sélectionnés couvrent du niveau débutant absolu aux opérations Red Team avancées.
-- **Contenu défensif solide :** Contrairement à l’orientation offensive de HackTheBox, TryHackMe propose une formation complète pour Blue Team et analystes SOC.
-- **Partenariats pour l’emploi :** Connexions directes avec des employeurs recherchant des candidats formés TryHackMe, avec plus de 2 400 placements en 2025.
+- **Opérations de sécurité.** [SOC Level 1](https://tryhackme.com/path/outline/soclevel1) de TryHackMe suppose des bases en réseaux et en systèmes d’exploitation. HTB recommande le parcours préparatoire SOC Analyst Prerequisites pour son [parcours d’analyste SOC](https://academy.hackthebox.com/path/preview/soc-analyst).
+- **Préparation professionnelle.** Choisissez un parcours pertinent et montrez votre travail à l’aide d’un rapport dont vous avez retiré les données sensibles.
 - **Barrière d’entrée plus basse :** Tarification plus accessible et courbe d’apprentissage plus douce facilitent la reconversion professionnelle.
 
 #### Faiblesses
@@ -269,14 +262,14 @@ Avant de choisir une plateforme, il est important de comprendre les forces et fa
 - **Défi limité :** Certains défis TryHackMe peuvent être trop faciles pour les apprenants expérimentés, ce qui peut être un inconvénient pour ceux qui souhaitent être mis au défi à un niveau avancé.
 - **Environnements moins réalistes :** Les laboratoires sont parfois simplifiés à des fins pédagogiques, ce qui peut ne pas préparer pleinement les apprenants à des scénarios complexes du monde réel.
 - **Qualité variable du contenu :** Avec du contenu généré par les utilisateurs, la qualité peut varier considérablement entre les salles et les parcours.
-- **Reconnaissance industrielle moindre :** Bien qu’en croissance, les certificats TryHackMe ont moins de poids que les certifications HTB ou les diplômes traditionnels comme l’OSCP.
+- Premium inclut des attestations de fin de parcours. Les certifications professionnelles ont leurs propres conditions d’examen.
 - **Saturation du contenu :** Avec plus de 1 200 salles, il peut être difficile de naviguer et d’identifier les parcours d’apprentissage les plus précieux.
 
 ______
 
 ## Comparaison des parcours d’apprentissage
 
-Les listes détaillées ci-dessous reprennent les anciens noms de parcours, estimations d'heures et fourchettes de prix. Le contenu des parcours évolue. Vérifiez le [catalogue des parcours HTB Academy](https://academy.hackthebox.com/catalogue/paths), le [parcours Cyber Security 101 TryHackMe](https://tryhackme.com/path/outline/cybersecurity101) et le [parcours SOC Level 1 TryHackMe](https://tryhackme.com/path/outline/soclevel1) avant d'utiliser ces chiffres pour planifier vos études.
+Vérifiez le programme actuel et l’accès inclus dans votre offre avant de choisir ce parcours. [catalogue des parcours HTB Academy](https://academy.hackthebox.com/catalogue/paths) · [parcours Cyber Security 101 TryHackMe](https://tryhackme.com/path/outline/cybersecurity101) · [parcours SOC Level 1 TryHackMe](https://tryhackme.com/path/outline/soclevel1)
 
 ### Débutant à testeur d’intrusion junior
 
@@ -290,83 +283,62 @@ Les listes détaillées ci-dessous reprennent les anciens noms de parcours, esti
 7. **Escalade de privilèges** (30 heures)
 8. **Énumération et attaques Active Directory** (50 heures)
 
-**Total : ~240 heures** | **Coût : 490-990 $/an**
+**Total : ~240 heures**. Ce chiffre vient de l’ancien plan d’étude. Consultez le programme actuel pour une estimation à jour.
 
 #### Parcours TryHackMe
-1. **Débutant complet** (64 heures)
-2. **Pré-sécurité** (40 heures)
-3. **Fondamentaux web** (32 heures)
-4. **CompTIA Pentest+** (51 heures)
-5. **Testeur d’intrusion junior** (56 heures)
-6. **Pentesting offensif** (47 heures)
+1. **[Pre Security](https://tryhackme.com/path/outline/presecurity)**. Le programme Pre Security de TryHackMe estime à 19 heures et 10 minutes la durée du parcours complet.
+2. **[Cyber Security 101](https://tryhackme.com/path/outline/cybersecurity101)**
+3. **[Web Application Security Fundamentals](https://tryhackme.com/module/web-application-security-fundamentals)**
+4. **[CompTIA Pentest+](https://tryhackme.com/path/outline/pentestplus)** (31 h 25 min)
+5. **[Jr Penetration Tester](https://tryhackme.com/path/outline/jrpenetrationtester)** (95 h 25 min)
+6. **[Offensive Pentesting](https://tryhackme.com/path/outline/pentesting)** (32 h)
 
-**Total : ~290 heures** | **Coût : 140-200 $/an**
+**Total : ~290 heures**. Ce chiffre vient de l’ancien plan d’étude. Consultez le programme actuel pour une estimation à jour.
 
-**Analyse :** TryHackMe offre plus d’heures de contenu à moindre coût, mais HackTheBox Academy propose une formation plus concentrée et avancée, alignée sur les flux de travail professionnels en test d’intrusion.
+Comparez le prix du parcours visé et la période de facturation. Les tarifs mensuels et annuels de référence de HTB ci-dessous correspondent aux prix annoncés en dollars américains. Vérifiez les taxes locales, les promotions et les tarifs de renouvellement avant de payer.
 
 ### Parcours Blue Team / Analyste SOC
 
 #### Parcours HackTheBox Academy
-- **Contenu Blue Team limité** (modules Opérations de Sécurité disponibles)
-- L’accent reste principalement offensif
-- **Total : ~80 heures** | **Coût : inclus dans l’abonnement**
+- Le parcours SOC Analyst couvre la gestion des incidents, la surveillance et l’analyse du trafic réseau.
+- Vérifiez le programme actuel et l’accès inclus dans votre offre avant de choisir ce parcours.
+- **Total : ~80 heures**. Ce chiffre vient de l’ancien plan d’étude. Consultez le programme actuel pour une estimation à jour.
 
 #### Parcours TryHackMe
-1. **SOC Niveau 1** (76 heures)
-2. **SOC Niveau 2** (À venir en 2026)
-3. **Cyberdéfense** (48 heures)
-4. **Ingénieur sécurité** (58 heures)
-5. **Renseignement sur les menaces** (39 heures)
+1. **[SOC Level 1](https://tryhackme.com/path/outline/soclevel1)** (65 h 29 min)
+2. **[SOC Level 2](https://tryhackme.com/path/outline/soclevel2)** (81 h, MAX)
+3. **Cyber Defense** → **SOC Level 1 + SOC Level 2**. [TryHackMe](https://help.tryhackme.com/en/articles/10632551-big-changes-on-tryhackme-retired-three-learning-paths)
+4. **[Security Engineer](https://tryhackme.com/path/outline/security-engineer-training)** (65 h)
+5. **[Cyber Threat Intelligence](https://tryhackme.com/module/cyber-threat-intelligence)**
 
-**Total : ~220 heures** | **Coût : 140-200 $/an**
+**Total : ~220 heures**. Ce chiffre vient de l’ancien plan d’étude. Consultez le programme actuel pour une estimation à jour.
 
-**Gagnant : TryHackMe** pour la sécurité défensive et les opérations SOC, avec une formation Blue Team nettement plus complète.
+**Opérations de sécurité.** [SOC Level 1](https://tryhackme.com/path/outline/soclevel1) de TryHackMe suppose des bases en réseaux et en systèmes d’exploitation. HTB recommande le parcours préparatoire SOC Analyst Prerequisites pour son [parcours d’analyste SOC](https://academy.hackthebox.com/path/preview/soc-analyst).
 
-______
-
-## Indicateurs de succès en conditions réelles (données 2026)
-
-Les tableaux de cette section proviennent d'une version antérieure. Ils n'indiquent ni l'organisme ayant publié les enquêtes, ni le plan d'échantillonnage, ni le questionnaire, ni les dates, ni les liens sources. Les pages officielles des produits consultées le 10 octobre 2026 décrivent les formations, parcours et justificatifs. Elles n'étayent pas les taux d'insertion, chiffres de salaire, taux de réussite aux examens, scores de satisfaction ou conclusions sur les employeurs ci-dessous. Considérez ces chiffres comme des affirmations non vérifiées, pas comme des indicateurs des plateformes.
-
-### Taux d’insertion professionnelle
-
-Selon des enquêtes indépendantes et des données fournies par les plateformes :
-
-| Indicateur | HackTheBox Academy | TryHackMe |
-|--------|-------------------|-----------|
-| **Insertion professionnelle sous 6 mois** | 68 % | 71 % |
-| **Augmentation salariale (changements de carrière)** | 45 % en moyenne | 38 % en moyenne |
-| **Postes débutants** | 34 % | 52 % |
-| **Postes intermédiaires** | 48 % | 38 % |
-| **Postes seniors** | 18 % | 10 % |
-| **Salaire moyen de départ** | 78 000 $ | 72 000 $ |
-
-### Taux de réussite aux certifications
-
-| Examen de certification | Taux de réussite formation HTB | Taux de réussite formation THM |
-|-------------------|---------------------------|---------------------------|
-| **OSCP** | 76 % au premier essai | 68 % au premier essai |
-| **CEH** | 71 % au premier essai | 73 % au premier essai |
-| **CompTIA Security+** | 81 % au premier essai | 85 % au premier essai |
-| **eJPT** | 89 % au premier essai | 87 % au premier essai |
-
-**Conclusion clé :** HackTheBox Academy montre une meilleure préparation à l’OSCP, tandis que TryHackMe excelle dans la préparation aux certifications de niveau débutant (Security+, eJPT).
-
-### Satisfaction des utilisateurs (résultats enquête 2026)
-
-Basé sur des enquêtes auprès de plus de 10 000 utilisateurs sur chaque plateforme :
-
-| Indicateur de satisfaction | HackTheBox Academy | TryHackMe |
-|--------------------|--------------------|-----------|
-| **Satisfaction globale** | 4,6/5,0 | 4,7/5,0 |
-| **Qualité du contenu** | 4,8/5,0 | 4,5/5,0 |
-| **Expérience d’apprentissage** | 4,5/5,0 | 4,8/5,0 |
-| **Rapport qualité/prix** | 4,3/5,0 | 4,9/5,0 |
-| **Soutien communautaire** | 4,4/5,0 | 4,7/5,0 |
-| **Impact sur la carrière** | 4,7/5,0 | 4,5/5,0 |
-| **Recommanderaient** | 92 % | 94 % |
+TryHackMe a retiré Complete Beginner et Cyber Defense en avril 2025. Cyber Security 101 remplace Complete Beginner. SOC Level 1 et SOC Level 2 remplacent Cyber Defense. Terminez SOC Level 1 avant de passer à SOC Level 2, qui nécessite MAX au moment de cette vérification. [TryHackMe](https://help.tryhackme.com/en/articles/10632551-big-changes-on-tryhackme-retired-three-learning-paths) · [SOC Level 2](https://tryhackme.com/path/outline/soclevel2) · [MAX](https://help.tryhackme.com/en/articles/15690694-understanding-the-max-plan)
 
 ______
+
+## Votre premier mois {#indicateurs-de-succès-en-conditions-réelles-données-2026}
+
+Réservez **trois à quatre heures par semaine**. Suivez ces objectifs et adaptez le rythme à votre niveau et aux salles ou modules inclus dans votre offre.
+
+### Ce que chaque offre comprend {#taux-dinsertion-professionnelle}
+
+Commencez par les salles accessibles de Pre Security. Envisagez Premium pour suivre les parcours débutants complets ou prolonger vos séances AttackBox. Vérifiez le prix actuel, le renouvellement et les réductions sur les certifications pour votre région et votre période de facturation. [page actuelle des tarifs TryHackMe](https://tryhackme.com/pricing)
+
+### Comparaison des parcours {#taux-de-réussite-aux-certifications}
+
+- **HTB Academy.** Suivez [Intro to Academy](https://academy.hackthebox.com/course/preview/intro-to-academy) pour prendre en main l’interface et Pwnbox dans le navigateur. Travaillez Linux ou les réseaux dans [Information Security Foundations](https://academy.hackthebox.com/path/preview/information-security-foundations) avant de choisir un parcours métier.
+- **TryHackMe.** [Pre Security](https://tryhackme.com/path/outline/presecurity) ne demande aucune expérience préalable. Poursuivez avec [Cyber Security 101](https://tryhackme.com/path/outline/cybersecurity101) pour élargir votre pratique une fois les bases des systèmes et des réseaux acquises.
+- **Opérations de sécurité.** [SOC Level 1](https://tryhackme.com/path/outline/soclevel1) de TryHackMe suppose des bases en réseaux et en systèmes d’exploitation. HTB recommande le parcours préparatoire SOC Analyst Prerequisites pour son [parcours d’analyste SOC](https://academy.hackthebox.com/path/preview/soc-analyst).
+
+### Quatre objectifs hebdomadaires {#satisfaction-des-utilisateurs-résultats-enquête-2026}
+
+1. **Semaine 1.** Terminez une introduction : une salle accessible de Pre Security ou Intro to Academy. Lancez un exercice dans le navigateur et notez comment le rouvrir.
+2. **Semaine 2.** Terminez un exercice sur les réseaux ou Linux. Reformulez une notion et illustrez-la par un exemple tiré de l’exercice.
+3. **Semaine 3.** Reprenez une tâche sans suivre le pas-à-pas. Notez brièvement la tâche, votre démarche et le résultat.
+4. **Semaine 4.** Relisez vos notes et choisissez les deux prochaines unités. Vérifiez leur accès avant de vous abonner. Si vous avez terminé moins de tâches que prévu, gardez votre offre tant que l’unité suivante reste accessible.
 
 ### Ce que confirment les pages officielles
 
@@ -431,8 +403,8 @@ Vos aspirations professionnelles doivent fortement influencer votre choix de pla
 **Choisissez HackTheBox Academy si vous souhaitez :**
 - Devenir testeur d'intrusion ou opérateur d'équipe rouge
 - Travailler avec des environnements d'entreprise à haute complexité
-- Obtenir des certifications reconnues par l'industrie (CPTS, CBBH)
-- Bénéficier de salaires de départ plus élevés
+- CPTS, CWES. Remplissez les exigences officielles du parcours avant d’acheter le bon d’examen.
+- Préparez un exemple pour votre portfolio en précisant le périmètre, les éléments de preuve et les mesures correctives.
 - Vous spécialiser en sécurité offensive
 
 **Choisissez TryHackMe si vous souhaitez :**
@@ -440,7 +412,7 @@ Vos aspirations professionnelles doivent fortement influencer votre choix de pla
 - Travailler comme analyste SOC ou professionnel des opérations de sécurité
 - Explorer plusieurs domaines de la cybersécurité avant de vous spécialiser
 - Accéder à une formation complète et abordable
-- Profiter de partenariats pour l'insertion professionnelle
+- **Préparation professionnelle.** Choisissez un parcours pertinent et montrez votre travail à l’aide d’un rapport dont vous avez retiré les données sensibles.
 - Équilibrer compétences en sécurité offensive et défensive
 
 ______
@@ -454,7 +426,7 @@ ______
 ✅ Préférez des scénarios réalistes et exigeants plutôt qu'un accompagnement pas à pas  
 ✅ Êtes prêt à investir plus de temps et d'argent pour une expertise approfondie  
 ✅ Visez des certifications avancées comme l'OSCP  
-✅ Voulez des accréditations reconnues dans l'industrie  
+✅ Remplissez les exigences officielles du parcours avant d’acheter le bon d’examen.
 ✅ Apprenez mieux via la documentation et la recherche autonome  
 
 ### Choisissez TryHackMe si vous :
@@ -466,13 +438,13 @@ ______
 ✅ Vous intéressez à la sécurité défensive ou aux rôles d'analyste SOC  
 ✅ Appréciez la gamification et l'engagement communautaire  
 ✅ Apprenez mieux grâce à des tutoriels interactifs et des indices  
-✅ Avez besoin d'aide pour l'insertion professionnelle  
+✅ Préparez un exemple pour votre portfolio en précisant le périmètre, les éléments de preuve et les mesures correctives.
 
 ### Approche hybride (recommandée pour de nombreux apprenants)
 
 De nombreux professionnels de la cybersécurité réussissent en utilisant **les deux plateformes de manière stratégique** :
 
-1. **Commencez par TryHackMe** (3-6 mois) : Construisez des connaissances fondamentales en informatique et cybersécurité via les parcours Pre Security et Complete Beginner.
+1. **TryHackMe.** Commencez par les salles accessibles de Pre Security. Envisagez Premium pour suivre les parcours débutants complets ou prolonger vos séances AttackBox.
 
 2. **Évaluez vos centres d'intérêt** : Après avoir couvert les bases, déterminez si vous préférez la sécurité offensive ou défensive.
 
@@ -480,7 +452,7 @@ De nombreux professionnels de la cybersécurité réussissent en utilisant **les
 
 4. **Maintenez les deux abonnements** : Utilisez TryHackMe pour la diversité et rester à jour sur les nouveaux sujets, tout en exploitant HTB Academy pour la profondeur dans les domaines spécialisés.
 
-**Coût combiné :** 330 à 390 $/an pour les deux plateformes (TryHackMe Premium + HTB Academy Individuel), ce qui reste moins cher que la plupart des formations traditionnelles en cybersécurité.
+Comparez les tarifs de renouvellement en vigueur avant de payer deux abonnements. Gardez le second uniquement tant que vous vous en servez. [page actuelle des tarifs TryHackMe](https://tryhackme.com/pricing)
 
 ______
 
@@ -504,7 +476,7 @@ ______
 2. **Prenez des notes détaillées** : La complexité nécessite de maintenir une documentation personnelle.
 3. **Utilisez le tuteur IA stratégiquement** : Ne vous fiez pas immédiatement à lui. Luttez d'abord pour maximiser l'apprentissage.
 4. **Rejoignez des groupes d'étude** : Le serveur Discord propose des groupes actifs pour chaque parcours majeur.
-5. **Complétez entièrement les parcours de certification** : Les certifications de la plateforme (CPTS, CBBH) ont plus de valeur lorsqu'elles sont obtenues intégralement.
+5. **Complétez entièrement les parcours de certification** : Les certifications de la plateforme (CPTS, CWES) ont plus de valeur lorsqu'elles sont obtenues intégralement.
 
 ### Maximiser TryHackMe
 
@@ -512,7 +484,7 @@ ______
 2. **Participez au défi de 30 jours** : Les éléments de gamification renforcent significativement la régularité.
 3. **Participez à King of the Hill** : Les modes compétitifs offrent des scénarios de pression réalistes.
 4. **Créez du contenu pour la communauté** : Les meilleurs contributeurs attirent souvent l'attention des employeurs.
-5. **Exploitez les ressources carrière** : Utilisez le tableau d'offres d'emploi et les services de relecture de CV inclus avec Premium+.
+5. **Préparation professionnelle.** Choisissez un parcours pertinent et montrez votre travail à l’aide d’un rapport dont vous avez retiré les données sensibles.
 
 ______
 
@@ -552,14 +524,14 @@ ______
 
 ## Conclusion
 
-HackTheBox Academy et TryHackMe sont d'excellentes plateformes pour apprendre les compétences en cybersécurité en 2026, mais elles s'adressent à des profils d'apprenants et des parcours professionnels différents. HackTheBox Academy offre une approche plus spécialisée et pratique, conçue pour les professionnels cherchant des compétences avancées en test d'intrusion et des certifications reconnues, tandis que TryHackMe propose une gamme plus accessible et large de sujets avec un excellent soutien à l'insertion professionnelle.
+Les deux plateformes enseignent des compétences pratiques en cybersécurité. TryHackMe propose des bases guidées dans plusieurs domaines. Hack The Box Academy permet d’approfondir avec des modules détaillés et des parcours métier.
 
-**Les données montrent clairement que TryHackMe est meilleur pour les débutants absolus**, grâce à ses fondamentaux informatiques complets, sa courbe d'apprentissage plus douce et son coût moindre. **HackTheBox Academy excelle pour ceux ayant une expérience informatique** qui souhaitent se spécialiser en sécurité offensive et obtenir des certifications avancées.
+TryHackMe Pre Security guide les débutants. Essayez les modules Tier 0 gratuits de HTB Academy si vous préférez les explications écrites et les exercices.
 
 La recommandation ci-dessus suit les pages actuelles pour débutants, et non les tableaux de résultats non vérifiés. La page officielle pour débutants de TryHackMe part de zéro et propose des laboratoires guidés dans le navigateur. La FAQ HTB conseille les modules Fundamental et Easy aux débutants, tandis que son parcours Penetration Tester indique Information Security Foundations comme prérequis.
 
-**Recommandation d'offre actuelle, vérifiée le 10 octobre 2026 :** Commencez par Pre Security de TryHackMe sans abonnement payant. Passez à Premium si vous avez besoin des parcours débutants complets et d'un AttackBox illimité. Envisagez MAX pour les parcours avancés et les contenus cloud. Pour HTB Academy, comparez Student, Silver Annual, Gold Annual et les offres fondées sur des cubes selon le parcours visé et vos besoins en bons d'examen. Les anciens montants en dollars de la recommandation précédente sont conservés depuis la version antérieure et ne décrivent pas les offres publiques actuelles.
+Student et Silver couvrent les niveaux 0 à II, Gold jusqu’au III et Platinum jusqu’au IV. Le tarif Student exige un justificatif académique. Les offres annuelles indiquent les bons d’examen inclus. En octobre 2026, HTB a remplacé ses offres mensuelles par un accès selon le niveau. HTB vend toujours des Cubes séparément pour les modules à l’unité. **Academy et HTB Labs ont des abonnements distincts.** Avant de payer, vérifiez les modules inclus, le prix du renouvellement et les éventuels bons d’examen. [Abonnements HTB Academy](https://help.hackthebox.com/en/articles/13677074-academy-subscriptions) · [Changement tarifaire HTB](https://www.hackthebox.com/blog/new-academy-pricing) · [Offres TryHackMe](https://tryhackme.com/pricing)
 
 En fin de compte, le choix entre les deux plateformes dépend de votre niveau de compétence actuel, de vos objectifs de carrière, de votre style d'apprentissage et de votre budget. De nombreux professionnels de la cybersécurité à succès utilisent stratégiquement les deux plateformes - en commençant par TryHackMe pour les connaissances de base, puis en passant à HackTheBox Academy pour une spécialisation avancée. En choisissant la bonne plateforme (ou combinaison de plateformes), vous pouvez développer les compétences nécessaires pour réussir dans le domaine passionnant et lucratif de la cybersécurité.
 
-**Notre recommandation pour la plupart des débutants** : Commencez par **TryHackMe Premium** (140 $/an) pendant vos 6 premiers mois, puis évaluez s'il faut ajouter **HackTheBox Academy Individual** (190 $/an) en fonction de votre orientation professionnelle et de vos progrès. Cette approche progressive minimise l'investissement initial tout en maximisant les résultats d'apprentissage.
+Commencez par les salles accessibles de Pre Security. Envisagez Premium pour suivre les parcours débutants complets ou prolonger vos séances AttackBox. Comparez les tarifs de renouvellement en vigueur avant de payer deux abonnements. Gardez le second uniquement tant que vous vous en servez.
