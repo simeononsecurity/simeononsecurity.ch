@@ -1,7 +1,7 @@
 ---
 title: "Session, Status, Signal e Threema: uma comparação completa"
 date: 2023-08-25
-lastmod: 2026-11-20
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Conheça as principais diferenças e vantagens de Session, Status, Signal e Threema nesta comparação de serviços de mensagens seguras."
@@ -16,7 +16,7 @@ coverCaption: "Proteja suas conversas: uma comparação abrangente de serviços 
 
 Na área de **cibersegurança** e **comunicação com foco em privacidade**, escolher o serviço de mensagens certo é essencial. Com a preocupação crescente com **privacidade de dados**, **criptografia de ponta a ponta** e **comunicação segura**, muitas pessoas recorrem a plataformas alternativas que priorizam segurança e confidencialidade.
 
-Este artigo apresenta uma **comparação detalhada** de **quatro serviços populares de mensagens**: [**Session**](https://getsession.org/), [**Status**](https://status.im/), [**Signal**](https://signal.org/) e [**Threema**](https://threema.ch/). Cada serviço oferece recursos próprios, métodos de criptografia e formas de proteger os dados dos usuários.
+Este artigo apresenta uma **comparação detalhada** de **quatro serviços populares de mensagens**: [**Session**](https://getsession.org/), [**Status**](https://status.app/), [**Signal**](https://signal.org/) e [**Threema**](https://threema.ch/). Cada serviço oferece recursos próprios, métodos de criptografia e formas de proteger os dados dos usuários.
 
 Veja os detalhes para entender as diferenças e os pontos fortes de cada serviço.
 
@@ -38,11 +38,11 @@ Antes de analisar os detalhes, conheça brevemente cada um dos quatro serviços 
 
 ### [**Session**](https://getsession.org/)
 
-[**Session**](https://getsession.org/) é um **aplicativo de mensagens privadas** que usa o **Signal Protocol** para oferecer **criptografia de ponta a ponta**. Ao contrário dos aplicativos tradicionais, **Session não exige número de telefone** nem dados pessoais para o cadastro. Em vez disso, o aplicativo gera um **Session ID**, que ajuda a preservar **anonimato** e **privacidade**. Com foco forte em segurança, [**Session**](https://getsession.org/) oferece uma plataforma para comunicação confidencial.
+[**Session**](https://getsession.org/) permite criar uma conta sem número de telefone e identifica usuários pelo ID da conta.
 
-### [**Status**](https://status.im/)
+### [**Status**](https://status.app/)
 
-[**Status**](https://status.im/) é uma **plataforma de mensagens de código aberto** criada sobre a **blockchain Ethereum**. Ela oferece mensagens e navegação, mantendo a **privacidade**. [**Status**](https://status.im/) permite acessar **aplicativos descentralizados (dApps)** e oferece **mensagens criptografadas** pelo protocolo **Whisper**. [**Status**](https://status.im/) usa a tecnologia blockchain para manter a integridade dos dados e oferecer um ambiente para mensagens e navegação em aplicativos.
+[**Status**](https://status.app/) é um aplicativo de código aberto para trocar mensagens, usar uma carteira de criptomoedas e acessar aplicativos descentralizados.
 
 ### [**Signal**](https://signal.org/)
 
@@ -60,11 +60,11 @@ A **segurança** é uma preocupação central para quem usa serviços de mensage
 
 ### **Recursos de segurança do Session**
 
-[**Session**](https://getsession.org/) prioriza a **privacidade** ao não exigir dados pessoais no cadastro. Seu protocolo de mensagens se baseia no **Signal Protocol** e oferece **criptografia de ponta a ponta** para as comunicações. O aplicativo também oferece **roteamento anônimo** pela **Onion Routing Network**, com uma camada adicional de **privacidade**.
+O [Session](https://getsession.org/blog/session-protocol-technical-information) usa um protocolo próprio para a criptografia de ponta a ponta e encaminha mensagens por vários nós para limitar o que cada um observa.
 
 ### **Recursos de segurança do Status**
 
-O uso de **blockchain pelo Status** oferece algumas vantagens de segurança. Como **plataforma de código aberto**, permite que os usuários auditem o código em busca de possíveis vulnerabilidades. O protocolo **Whisper** protege as mensagens ao criptografar as comunicações.
+O Status envia mensagens por uma rede ponto a ponto ([Logos Messaging](https://status.app/blog/elements-of-private-secure-messaging-apps-2)). A carteira oferece suporte a transações na blockchain.
 
 ### **Recursos de segurança do Signal**
 
@@ -86,7 +86,7 @@ Além da **segurança**, a **usabilidade** e a **experiência de uso** também i
 
 ### **Usabilidade e experiência de uso do Status**
 
-**Status oferece uma interface limpa e visualmente agradável**. A integração com **aplicativos descentralizados** permite acessar vários dApps sem sair do aplicativo. Em contrapartida, a blockchain às vezes torna a entrega de mensagens mais lenta do que em serviços centralizados.
+O Status reúne bate-papo, carteira e um navegador de aplicativos descentralizados na mesma interface.
 
 ### **Usabilidade e experiência de uso do Signal**
 
@@ -94,7 +94,7 @@ Além da **segurança**, a **usabilidade** e a **experiência de uso** também i
 
 ### **Usabilidade e experiência de uso do Threema**
 
-**A interface do Threema é simples e fácil de usar**. As configurações de privacidade personalizáveis permitem controlar o nível de anonimato. Porém, o aplicativo não é de código aberto, o que pode preocupar quem prefere transparência.
+O Threema tem uma interface simples com configurações de privacidade ajustáveis. [O Threema publica o código-fonte dos seus aplicativos](https://threema.com/en/open-source) para análise.
 
 ______
 
@@ -108,15 +108,17 @@ A disponibilidade de um serviço de mensagens em diferentes plataformas afeta o 
 
 ### **Compatibilidade do Status entre plataformas**
 
-**Status é compatível com dispositivos Android e iOS**, com uma experiência voltada a celulares. A disponibilidade em computadores é limitada no momento. Por isso, quem usa principalmente um computador pode achar o serviço menos conveniente.
+O [Status](https://status.app/apps) oferece aplicativos móveis para Android e iOS e aplicativos para Windows, macOS e Linux.
 
 ### **Compatibilidade do Signal entre plataformas**
 
 **Signal está disponível para Android, iOS, Windows, macOS e Linux**, o que oferece opções para diferentes dispositivos. O serviço atende a quem prefere celulares, computadores ou tablets.
 
+Vai trocar de telefone? [Transfira o Signal e confira o histórico de mensagens](/articles/signal-transfer-message-history-new-phone/).
+
 ### **Compatibilidade do Threema entre plataformas**
 
-**Threema oferece suporte a Android e iOS**, além de **Windows e macOS**. O suporte a Linux está em desenvolvimento. A disponibilidade em várias plataformas ainda pode ser relevante para quem depende de sistemas Linux.
+O Threema está disponível para Android e iOS. A [página de downloads do Threema](https://threema.com/en/download/threema-private) também oferece aplicativos para Windows, macOS e Linux.
 
 ## **Regulamentações governamentais e conformidade**
 
@@ -144,23 +146,23 @@ ______
 
 ## **Conclusão**
 
-Em resumo, [**Session**](https://getsession.org/), [**Status**](https://status.im/), [**Signal**](https://signal.org/) e [**Threema**](https://threema.ch/) priorizam a privacidade e a segurança dos usuários. Cada plataforma tem pontos fortes e recursos próprios, adequados a diferentes necessidades e preferências.
+Em resumo, [**Session**](https://getsession.org/), [**Status**](https://status.app/), [**Signal**](https://signal.org/) e [**Threema**](https://threema.ch/) priorizam a privacidade e a segurança dos usuários. Cada plataforma tem pontos fortes e recursos próprios, adequados a diferentes necessidades e preferências.
 
-[**Session**](https://getsession.org/) se destaca pelo foco no anonimato e pelo uso do **Signal Protocol** para criptografia. O cadastro sem informações pessoais obrigatórias reforça a privacidade.
+[**Session**](https://getsession.org/) oferece uma conta de mensagens sem número de telefone.
 
-[**Status**](https://status.im/) atende a quem se interessa por **blockchain** e aplicativos descentralizados. A integração com dApps oferece uma experiência voltada ao ecossistema blockchain.
+[**Status**](https://status.app/) atende a quem se interessa por **blockchain** e aplicativos descentralizados. A integração com dApps oferece uma experiência voltada ao ecossistema blockchain.
 
 [**Signal**](https://signal.org/) é conhecido por mensagens seguras e uma interface fácil de usar. A **criptografia de ponta a ponta** restringe o acesso às mensagens e chamadas aos destinatários.
 
 [**Threema**](https://threema.ch/) se diferencia pelos servidores na Suíça e pelo compromisso com a privacidade. A adesão às **leis suíças de proteção de dados** oferece uma garantia adicional.
 
-Ao escolher um serviço, considere prioridades como **segurança**, **usabilidade** e **conformidade com as regulamentações aplicáveis**. A opção entre [**Session**](https://getsession.org/), [**Status**](https://status.im/), [**Signal**](https://signal.org/) e [**Threema**](https://threema.ch/) depende de suas preferências e do nível de privacidade e segurança desejado.
+Ao escolher um serviço, considere prioridades como **segurança**, **usabilidade** e **conformidade com as regulamentações aplicáveis**. A opção entre [**Session**](https://getsession.org/), [**Status**](https://status.app/), [**Signal**](https://signal.org/) e [**Threema**](https://threema.ch/) depende de suas preferências e do nível de privacidade e segurança desejado.
 
 ______
 
 ## Referências
 
 1. [Site oficial do Session](https://getsession.org/)
-2. [Site oficial do Status](https://status.im/)
+2. [Site oficial do Status](https://status.app/)
 3. [Site oficial do Signal](https://signal.org/)
 4. [Site oficial do Threema](https://threema.ch/)

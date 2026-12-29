@@ -1,7 +1,7 @@
 ---
 title: "Session, Status, Signal en Threema: een volledige vergelijking"
 date: 2023-08-25
-lastmod: 2026-11-20
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Ontdek de belangrijkste verschillen en sterke punten van Session, Status, Signal en Threema in deze uitgebreide vergelijking van beveiligde berichtenservices."
@@ -16,7 +16,7 @@ coverCaption: "Beveilig uw gesprekken: Een uitgebreide vergelijking van messagin
 
 In het steeds veranderende landschap van cyberbeveiliging en **privacygerichte** **communicatie**, is het selecteren van de juiste berichtenservice van het grootste belang. Met de toenemende bezorgdheid over **privacy** van gegevens, end-to-end encryptie en veilige **communicatie**, wenden gebruikers zich steeds vaker tot alternatieve berichtenplatforms die prioriteit geven aan hun **veiligheid** en vertrouwelijkheid.
 
-Dit artikel biedt een gedetailleerde vergelijking van vier populaire berichtendiensten: [**Session**](https://getsession.org/), [Status](https://status.im/), [**Signal**](https://signal.org/), en [**Threema**](https://threema.ch/). Elk van deze diensten beschikt over unieke **functies**, **versleutelingsmethoden** en benaderingen voor het beveiligen van **gebruikersgegevens**.
+Dit artikel biedt een gedetailleerde vergelijking van vier populaire berichtendiensten: [**Session**](https://getsession.org/), [Status](https://status.app/), [**Signal**](https://signal.org/), en [**Threema**](https://threema.ch/). Elk van deze diensten beschikt over unieke **functies**, **versleutelingsmethoden** en benaderingen voor het beveiligen van **gebruikersgegevens**.
 
 Laten we in de details duiken om hun verschillen en sterke punten te begrijpen.
 
@@ -36,11 +36,11 @@ Voordat we in de details duiken, introduceren we eerst kort elk van de vier beri
 
 ### [**Session**](https://getsession.org/)
 
-[**Session**](https://getsession.org/) is een privéberichtenapp die het Signal **Protocol** gebruikt voor **end-to-endversleuteling**. Registratie vereist geen telefoonnummer of persoonlijke **gegevens**. [**Session**](https://getsession.org/) maakt een Session ID aan om **anonimiteit** en **privacy** te ondersteunen en biedt een betrouwbaar **platform** voor vertrouwelijke **communicatie**.
+[**Session**](https://getsession.org/) laat je een account aanmaken zonder telefoonnummer en identificeert gebruikers met een account-ID.
 
-### [**Status**](https://status.im/)
+### [**Status**](https://status.app/)
 
-[Status](https://status.im/) is een open source **platform** op de **Ethereum-blockchain**. [Status](https://status.im/) biedt **berichten** en browsen, toegang tot **gedecentraliseerde** **applicaties** (dApps) en **versleutelde** **berichten** via het Whisper-**protocol**. Dankzij de blockchain draagt [Status](https://status.im/) bij aan **gegevensintegriteit** en een veilige omgeving.
+[**Status**](https://status.app/) is een opensourceapp voor berichten, een cryptowallet en het bekijken van gedecentraliseerde apps.
 
 ### [**Signal**](https://signal.org/)
 
@@ -58,11 +58,11 @@ Als het op berichtendiensten aankomt, is **veiligheid** een grote zorg voor gebr
 
 ### **Beveiligingsfuncties van Session**
 
-[**Session**](https://getsession.org/) geeft prioriteit aan de **privacy** van de gebruiker door geen **persoonlijke** informatie te vragen tijdens de registratie. Het **berichtenprotocol** is gebaseerd op het Signal **Protocol**, wat zorgt voor end-to-end encryptie voor alle **communicatie**. De app ondersteunt ook anonieme routering via het Onion Routing Network, wat een extra laag van **privacy** biedt.
+[Session](https://getsession.org/blog/session-protocol-technical-information) gebruikt een eigen protocol voor end-to-endversleuteling en stuurt berichten via meerdere knooppunten om te beperken wat elk knooppunt ziet.
 
 ### **Beveiligingsfuncties van Status**
 
-Status's gebruik van blockchain technologie biedt verschillende veiligheidsvoordelen. Als open-source platform kunnen **gebruikers** de code controleren op mogelijke kwetsbaarheden. Het Whisper **protocol** maakt privé en veilig berichtenverkeer mogelijk door de **communicatie** te versleutelen.
+Status stuurt berichten via een peer-to-peernetwerk ([Logos Messaging](https://status.app/blog/elements-of-private-secure-messaging-apps-2)). De wallet ondersteunt transacties op de blockchain.
 
 ### **Beveiligingsfuncties van Signal**
 
@@ -84,7 +84,7 @@ De gebruikersinterface van Session is eenvoudig en intuïtief. De afwezigheid va
 
 ### **Gebruiksvriendelijkheid en gebruikerservaring van Status**
 
-Status biedt een schone en visueel aantrekkelijke interface. De integratie met decentrale applicaties geeft **gebruikers** toegang tot verschillende dApps zonder de app te verlaten. Aan de andere kant kan het gebruik van **blockchaintechnologie** soms resulteren in tragere berichtaflevering in vergelijking met gecentraliseerde diensten.
+Status brengt chat, een wallet en een browser voor gedecentraliseerde apps samen in één interface.
 
 ### **Gebruiksvriendelijkheid en gebruikerservaring van Signal**
 
@@ -92,7 +92,7 @@ Signal biedt een gebruiksvriendelijke interface die sterk lijkt op traditionele 
 
 ### **Gebruiksvriendelijkheid en gebruikerservaring van Threema**
 
-De interface van Threema is gebruiksvriendelijk en eenvoudig. Het bevat aanpasbare **privacy-instellingen**, zodat gebruikers hun mate van anonimiteit kunnen regelen. De app is echter niet open-source, wat voor sommige gebruikers die de voorkeur geven aan transparantie een reden tot bezorgdheid kan zijn.
+Threema heeft een eenvoudige interface met aanpasbare privacyinstellingen. [Threema publiceert de broncode van zijn apps](https://threema.com/en/open-source) zodat iedereen die kan controleren.
 
 ______
 
@@ -106,15 +106,17 @@ Session is beschikbaar op meerdere platformen, waaronder Android, iOS, Windows, 
 
 ### **Compatibiliteit van Status op verschillende platforms**
 
-Status is compatibel met Android- en iOS-apparaten, waardoor mobiele **gebruikers** een naadloze ervaring hebben. De beschikbaarheid op desktopplatforms is momenteel echter beperkt. Hierdoor kunnen gebruikers die voornamelijk desktop apparaten gebruiken het minder handig vinden.
+[Status](https://status.app/apps) biedt mobiele apps voor Android en iOS en desktopapps voor Windows, macOS en Linux.
 
 ### **Compatibiliteit van Signal op verschillende platforms**
 
 Signal is beschikbaar op Android, iOS, Windows, macOS en Linux, waardoor het een veelzijdige keuze is voor **gebruikers** op verschillende apparaten. Of gebruikers nu de voorkeur geven aan smartphones, computers of tablets, Signal voldoet aan hun behoeften.
 
+Wissel je van telefoon? [Zet Signal over en controleer je berichtgeschiedenis](/articles/signal-transfer-message-history-new-phone/).
+
 ### **Compatibiliteit van Threema op verschillende platforms**
 
-Threema ondersteunt Android- en iOS-apparaten, evenals Windows en macOS. De compatibiliteit met Linux wordt momenteel ontwikkeld. Hoewel de beschikbaarheid van Threema op meerdere platformen toeneemt, kan het een essentiële overweging zijn voor **gebruikers** die sterk vertrouwen op **Linux-gebaseerde** systemen.
+Threema is beschikbaar voor Android en iOS. Op de [downloadpagina van Threema](https://threema.com/en/download/threema-private) vind je ook desktopapps voor Windows, macOS en Linux.
 
 ## **Overheidsvoorschriften en naleving**
 
@@ -142,23 +144,23 @@ ______
 
 ## **Conclusie**
 
-Concluderend, [**Session**](https://getsession.org/), [Status](https://status.im/), [**Signal**](https://signal.org/), en [**Threema**](https://threema.ch/) zijn allemaal prijzenswaardige berichtendiensten die prioriteit geven aan de **privacy** en veiligheid van de gebruiker. Elk platform heeft zijn eigen unieke sterke punten en functies, waardoor ze geschikt zijn voor verschillende gebruikersvoorkeuren en -behoeften.
+Concluderend, [**Session**](https://getsession.org/), [Status](https://status.app/), [**Signal**](https://signal.org/), en [**Threema**](https://threema.ch/) zijn allemaal prijzenswaardige berichtendiensten die prioriteit geven aan de **privacy** en veiligheid van de gebruiker. Elk platform heeft zijn eigen unieke sterke punten en functies, waardoor ze geschikt zijn voor verschillende gebruikersvoorkeuren en -behoeften.
 
-[**Session**](https://getsession.org/) onderscheidt zich door de nadruk op anonimiteit en het gebruik van het Signal Protocol voor robuuste encryptie. De afwezigheid van verplichte persoonlijke informatie tijdens de registratie verhoogt de **privacy** van de gebruiker.
+[**Session**](https://getsession.org/) biedt een berichtenaccount zonder telefoonnummer.
 
-[Status](https://status.im/) spreekt **gebruikers** aan die geïnteresseerd zijn in blockchaintechnologie en gedecentraliseerde **toepassingen**. De integratie met dApps biedt een unieke ervaring voor degenen die zich bezighouden met het blockchain ecosysteem.
+[Status](https://status.app/) spreekt **gebruikers** aan die geïnteresseerd zijn in blockchaintechnologie en gedecentraliseerde **toepassingen**. De integratie met dApps biedt een unieke ervaring voor degenen die zich bezighouden met het blockchain ecosysteem.
 
 [**Signal**](https://signal.org/) is marktleider in beveiligde berichtenuitwisseling en heeft een gebruiksvriendelijke interface. De end-to-end encryptie zorgt ervoor dat alleen de beoogde ontvangers toegang hebben tot **berichten** en gesprekken.
 
 [**Threema**](https://threema.ch/) onderscheidt zich door zijn in Zwitserland gevestigde servers en toewijding aan **privacy**. De sterke naleving van de Zwitserse wetten op gegevensbescherming door de app biedt gebruikers een extra laag van zekerheid.
 
-Bij het kiezen van de juiste **berichtenservice** moeten **gebruikers** rekening houden met hun prioriteiten, zoals **veiligheid**, bruikbaarheid en voldoen aan relevante regelgeving. Uiteindelijk hangt de keuze tussen [**Session**](https://getsession.org/), [Status](https://status.im/), [**Signal**](https://signal.org/), en [**Threema**](https://threema.ch/) af van individuele voorkeuren en het gewenste niveau van **privacy** en beveiliging.
+Bij het kiezen van de juiste **berichtenservice** moeten **gebruikers** rekening houden met hun prioriteiten, zoals **veiligheid**, bruikbaarheid en voldoen aan relevante regelgeving. Uiteindelijk hangt de keuze tussen [**Session**](https://getsession.org/), [Status](https://status.app/), [**Signal**](https://signal.org/), en [**Threema**](https://threema.ch/) af van individuele voorkeuren en het gewenste niveau van **privacy** en beveiliging.
 
 ______
 
 ## Referenties
 
 1. [Officiële website van Session](https://getsession.org/)
-2. [Officiële website van Status](https://status.im/)
+2. [Officiële website van Status](https://status.app/)
 3. [Officiële website van Signal](https://signal.org/)
 4. [Officiële website van Threema](https://threema.ch/)

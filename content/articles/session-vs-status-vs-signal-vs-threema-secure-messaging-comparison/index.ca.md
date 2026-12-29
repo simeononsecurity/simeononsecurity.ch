@@ -1,7 +1,7 @@
 ---
 title: "Session, Status, Signal i Threema: una comparació completa"
 date: 2023-08-25
-lastmod: 2026-11-20
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Coneix les diferències i els punts forts de Session, Status, Signal i Threema en aquesta comparació de serveis de missatgeria segura."
@@ -16,7 +16,7 @@ coverCaption: "Protegeix les converses: una comparació completa de serveis de m
 
 En l'àmbit de la **ciberseguretat** i la **comunicació centrada en la privadesa**, és important triar el servei de missatgeria adequat. A mesura que augmenta la preocupació per la **privadesa de les dades**, el **xifratge d'extrem a extrem** i la **comunicació segura**, més usuaris recorren a plataformes alternatives que prioritzen la seguretat i la confidencialitat.
 
-Aquest article presenta una **comparació detallada** de **quatre serveis de missatgeria populars**: [**Session**](https://getsession.org/), [**Status**](https://status.im/), [**Signal**](https://signal.org/) i [**Threema**](https://threema.ch/). Cada servei ofereix funcions, mètodes de xifratge i estratègies pròpies per protegir les dades dels usuaris.
+Aquest article presenta una **comparació detallada** de **quatre serveis de missatgeria populars**: [**Session**](https://getsession.org/), [**Status**](https://status.app/), [**Signal**](https://signal.org/) i [**Threema**](https://threema.ch/). Cada servei ofereix funcions, mètodes de xifratge i estratègies pròpies per protegir les dades dels usuaris.
 
 Consulta els detalls per entendre les diferències i els punts forts de cada servei.
 
@@ -38,11 +38,11 @@ Abans d'examinar-ne els detalls, presentem breument cadascun dels quatre serveis
 
 ### [**Session**](https://getsession.org/)
 
-[**Session**](https://getsession.org/) és una **aplicació de missatgeria privada** que utilitza el **Signal Protocol** per oferir **xifratge d'extrem a extrem**. A diferència de les aplicacions tradicionals, **Session no exigeix un número de telèfon** ni dades personals per registrar-s'hi. En lloc d'això, genera un **Session ID**, que ajuda a preservar l'**anonimat** i la **privadesa**. [**Session**](https://getsession.org/) prioritza la seguretat i ofereix una plataforma per a la comunicació confidencial.
+[**Session**](https://getsession.org/) permet crear un compte sense número de telèfon i identifica els usuaris amb un identificador de compte.
 
-### [**Status**](https://status.im/)
+### [**Status**](https://status.app/)
 
-[**Status**](https://status.im/) és una **plataforma de missatgeria de codi obert** basada en la **cadena de blocs d'Ethereum**. Ofereix missatgeria i navegació sense deixar de protegir la **privadesa**. [**Status**](https://status.im/) permet interactuar amb **aplicacions descentralitzades (dApps)** i admet la **missatgeria xifrada** mitjançant el protocol **Whisper**. [**Status**](https://status.im/) fa servir la cadena de blocs per mantenir la integritat de les dades i oferir un entorn per a la missatgeria i la navegació per aplicacions.
+[**Status**](https://status.app/) és una aplicació de codi obert per enviar missatges, fer servir una cartera de criptomonedes i navegar per aplicacions descentralitzades.
 
 ### [**Signal**](https://signal.org/)
 
@@ -60,11 +60,11 @@ La **seguretat** és una preocupació principal per als usuaris dels serveis de 
 
 ### **Funcions de seguretat de Session**
 
-[**Session**](https://getsession.org/) prioritza la **privadesa** i no demana dades personals durant el registre. El seu protocol de missatgeria es basa en el **Signal Protocol** i ofereix **xifratge d'extrem a extrem** per a totes les comunicacions. L'aplicació també admet l'**encaminament anònim** mitjançant **Onion Routing Network**, una capa addicional de **privadesa**.
+[Session](https://getsession.org/blog/session-protocol-technical-information) fa servir un protocol propi de xifratge d’extrem a extrem i envia els missatges a través de diversos nodes per limitar què veu cadascun.
 
 ### **Funcions de seguretat de Status**
 
-L'ús de la **cadena de blocs per part de Status** ofereix alguns avantatges de seguretat. Com a **plataforma de codi obert**, permet auditar el codi per cercar-hi possibles vulnerabilitats. El protocol **Whisper** xifra les comunicacions per oferir missatgeria privada i segura.
+Status envia els missatges a través d’una xarxa d’igual a igual ([Logos Messaging](https://status.app/blog/elements-of-private-secure-messaging-apps-2)). La cartera admet transaccions a la cadena de blocs.
 
 ### **Funcions de seguretat de Signal**
 
@@ -86,7 +86,7 @@ A més de la **seguretat**, la **usabilitat** i l'**experiència d'usuari** tamb
 
 ### **Usabilitat i experiència d'usuari de Status**
 
-**Status ofereix una interfície neta i atractiva**. La integració amb **aplicacions descentralitzades** permet accedir a diverses dApps sense sortir de l'aplicació. D'altra banda, la tecnologia de cadena de blocs pot alentir de vegades l'entrega de missatges en comparació amb els serveis centralitzats.
+Status reuneix el xat, una cartera i un navegador d’aplicacions descentralitzades en una sola interfície.
 
 ### **Usabilitat i experiència d'usuari de Signal**
 
@@ -94,7 +94,7 @@ A més de la **seguretat**, la **usabilitat** i l'**experiència d'usuari** tamb
 
 ### **Usabilitat i experiència d'usuari de Threema**
 
-**La interfície de Threema és senzilla i fàcil d'utilitzar**. Les opcions de privadesa personalitzables permeten controlar el nivell d'anonimat. Però l'aplicació no és de codi obert, fet que pot preocupar les persones que prefereixen la transparència.
+Threema té una interfície senzilla amb opcions de privadesa configurables. [Threema publica el codi font de les seves aplicacions](https://threema.com/en/open-source) perquè es pugui revisar.
 
 ______
 
@@ -108,15 +108,17 @@ La disponibilitat dels serveis de missatgeria en diferents plataformes influeix 
 
 ### **Compatibilitat multiplataforma de Status**
 
-**Status és compatible amb dispositius Android i iOS**, amb una experiència pensada per a mòbils. La disponibilitat per a ordinadors és limitada actualment. Per això, pot resultar menys pràctic per a qui utilitza sobretot un ordinador.
+[Status](https://status.app/apps) ofereix aplicacions mòbils per a Android i iOS, i aplicacions d’escriptori per a Windows, macOS i Linux.
 
 ### **Compatibilitat multiplataforma de Signal**
 
 **Signal està disponible per a Android, iOS, Windows, macOS i Linux**, de manera que serveix per a dispositius diversos. Tant si es prefereix un telèfon intel·ligent com un ordinador o una tauleta, Signal s'adapta a aquestes necessitats.
 
+Canvies de telèfon? [Trasllada Signal i comprova l’historial de missatges](/articles/signal-transfer-message-history-new-phone/).
+
 ### **Compatibilitat multiplataforma de Threema**
 
-**Threema és compatible amb Android i iOS**, a més de **Windows i macOS**. La compatibilitat amb Linux encara està en desenvolupament. Aquesta disponibilitat en diverses plataformes pot ser un factor per a qui depèn de sistemes Linux.
+Threema està disponible per a Android i iOS. La [pàgina de descàrrega de Threema](https://threema.com/en/download/threema-private) també ofereix aplicacions d’escriptori per a Windows, macOS i Linux.
 
 ## **Normativa governamental i compliment**
 
@@ -144,23 +146,23 @@ ______
 
 ## **Conclusió**
 
-En resum, [**Session**](https://getsession.org/), [**Status**](https://status.im/), [**Signal**](https://signal.org/) i [**Threema**](https://threema.ch/) prioritzen la privadesa i la seguretat dels usuaris. Cada plataforma té punts forts i funcions que s'adapten a necessitats i preferències diferents.
+En resum, [**Session**](https://getsession.org/), [**Status**](https://status.app/), [**Signal**](https://signal.org/) i [**Threema**](https://threema.ch/) prioritzen la privadesa i la seguretat dels usuaris. Cada plataforma té punts forts i funcions que s'adapten a necessitats i preferències diferents.
 
-[**Session**](https://getsession.org/) destaca pel seu enfocament en l'anonimat i l'ús del **Signal Protocol** per al xifratge. El registre sense dades personals obligatòries reforça la privadesa.
+[**Session**](https://getsession.org/) permet tenir un compte de missatgeria sense número de telèfon.
 
-[**Status**](https://status.im/) s'adreça a qui s'interessa per la **cadena de blocs** i les aplicacions descentralitzades. La integració amb dApps ofereix una experiència vinculada a l'ecosistema de cadena de blocs.
+[**Status**](https://status.app/) s'adreça a qui s'interessa per la **cadena de blocs** i les aplicacions descentralitzades. La integració amb dApps ofereix una experiència vinculada a l'ecosistema de cadena de blocs.
 
 [**Signal**](https://signal.org/) és conegut per la missatgeria segura i una interfície fàcil d'utilitzar. El **xifratge d'extrem a extrem** limita l'accés als missatges i les trucades als destinataris previstos.
 
 [**Threema**](https://threema.ch/) es diferencia pels seus servidors a Suïssa i el compromís amb la privadesa. El compliment de les **lleis suïsses de protecció de dades** ofereix una garantia addicional.
 
-A l'hora de triar un servei, considera les teves prioritats, com ara la **seguretat**, la **usabilitat** i el **compliment de la normativa aplicable**. L'elecció entre [**Session**](https://getsession.org/), [**Status**](https://status.im/), [**Signal**](https://signal.org/) i [**Threema**](https://threema.ch/) depèn de les teves preferències i del nivell de privadesa i seguretat que busquis.
+A l'hora de triar un servei, considera les teves prioritats, com ara la **seguretat**, la **usabilitat** i el **compliment de la normativa aplicable**. L'elecció entre [**Session**](https://getsession.org/), [**Status**](https://status.app/), [**Signal**](https://signal.org/) i [**Threema**](https://threema.ch/) depèn de les teves preferències i del nivell de privadesa i seguretat que busquis.
 
 ______
 
 ## Referències
 
 1. [Lloc web oficial de Session](https://getsession.org/)
-2. [Lloc web oficial de Status](https://status.im/)
+2. [Lloc web oficial de Status](https://status.app/)
 3. [Lloc web oficial de Signal](https://signal.org/)
 4. [Lloc web oficial de Threema](https://threema.ch/)

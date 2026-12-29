@@ -1,7 +1,7 @@
 ---
 title: "Session、Status、Signal 与 Threema：全面比较"
 date: 2023-08-25
-lastmod: 2026-11-20
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "在本安全即时通信服务综合比较中，您将发现 Session、Status、Signal 和 Threema 的主要区别和优势。"
@@ -16,7 +16,7 @@ coverCaption: "确保对话安全：全面的消息服务比较。"
 
 在**网络安全**和**隐私通信**不断发展的今天，选择合适的即时通信服务至关重要。随着人们对**数据隐私**、**端到端加密**和**安全通信**的日益关注，用户越来越多地转向优先考虑其安全性和保密性的其他消息平台。
 
-本文旨在对四种流行的即时通信服务进行比较：[**Session**](https://getsession.org/)、[Status](https://status.im/)、[**Signal**](https://signal.org/)和[**Threema**](https://threema.ch/)。每种服务都有**独特的功能**、**加密方法**和**保护用户数据的方法**。
+本文旨在对四种流行的即时通信服务进行比较：[**Session**](https://getsession.org/)、[Status](https://status.app/)、[**Signal**](https://signal.org/)和[**Threema**](https://threema.ch/)。每种服务都有**独特的功能**、**加密方法**和**保护用户数据的方法**。
 
 让我们深入了解它们的差异和优势。
 
@@ -36,11 +36,11 @@ coverCaption: "确保对话安全：全面的消息服务比较。"
 
 ### [**Session**](https://getsession.org/)
 
-[**Session**](https://getsession.org/)是一款注重**隐私**的**即时通信**应用，使用Signal Protocol提供**端到端加密**。与传统**通信应用**不同，注册时无需提供电话号码或其他个人信息。应用会生成Session ID，以帮助保护匿名性和**隐私**。[**Session**](https://getsession.org/)重视用户**安全**，为保密**通信**提供可靠的平台。
+[**Session**](https://getsession.org/)支持使用不含电话号码的账户注册，并通过账户 ID 识别用户。
 
-### [**Status**](https://status.im/)
+### [**Status**](https://status.app/)
 
-[Status](https://status.im/)是一个基于Ethereum 区块链构建的开源**通信平台**。它在保护**用户隐私**的同时提供**消息**和浏览功能。[Status](https://status.im/)支持**用户**访问去中心化应用（dApps），并通过Whisper 协议发送**加密消息**。借助区块链技术，[Status](https://status.im/)有助于确保数据完整性，并为**消息交流**和应用浏览提供**安全环境**。
+[**Status**](https://status.app/)是一款开源应用，支持发送消息、使用加密货币钱包和浏览去中心化应用。
 
 ### [**Signal**](https://signal.org/)
 
@@ -58,11 +58,11 @@ coverCaption: "确保对话安全：全面的消息服务比较。"
 
 ### **Session的安全功能**
 
-[**Session**](https://getsession.org/)在注册时不要求提供任何个人信息，从而将用户的**隐私**放在首位。其**消息**传输协议基于Signal Protocol，确保所有**通信**的**端到端加密**。该**应用程序**还通过洋葱路由网络支持匿名路由，提供额外的**隐私**层。
+[Session](https://getsession.org/blog/session-protocol-technical-information) 使用自己的协议实现端到端加密，并经多个节点转发消息，以限制各节点可看到的信息。
 
 ### **Status的安全功能**
 
-Status使用区块链技术提供了多项**安全**优势。作为一个开源平台，它允许用户审计代码中的潜在漏洞。通过加密**通信**，Whisper协议实现了私人和**安全**的消息传递。
+Status 通过点对点网络发送消息（[Logos Messaging](https://status.app/blog/elements-of-private-secure-messaging-apps-2)）。钱包支持链上交易。
 
 ### **Signal的安全功能**
 
@@ -84,7 +84,7 @@ Session的**用户界面**简单直观。注册时不强制要求提供个人信
 
 ### **Status的易用性与用户体验**
 
-Status提供了一个简洁、具有视觉吸引力的界面。它与去中心化应用的整合使用户无需离开**应用程序**即可访问各种**应用程序**。缺点是，与中心化服务相比，区块链技术的使用有时会导致消息传递速度较慢。
+Status 将聊天、钱包和去中心化应用浏览器整合在同一个界面中。
 
 ### **Signal的易用性与用户体验**
 
@@ -92,7 +92,7 @@ Signal提供友好的用户界面，与传统的消息应用程序非常相似�
 
 ### **Threema的易用性与用户体验**
 
-Threema的界面友好、直观。它包括可定制的**隐私**设置，允许用户控制自己的匿名程度。不过，该应用程序不是开源的，这可能会引起一些喜欢透明的用户的担忧。
+Threema 的界面简洁，支持自定义隐私设置。[Threema 公开应用源代码](https://threema.com/en/open-source)供用户查阅。
 
 ______
 
@@ -106,15 +106,17 @@ Session支持多种**平台**，包括Android、iOS、Windows、macOS和Linux，
 
 ### **Status的跨平台兼容性**
 
-Status兼容安卓和iOS设备，为移动**用户**提供无缝体验。不过，它在桌面平台上的可用性目前还很有限。因此，主要使用桌面设备的用户可能会觉得不太方便。
+[Status](https://status.app/apps) 提供适用于 Android 和 iOS 的移动应用，以及适用于 Windows、macOS 和 Linux 的桌面应用。
 
 ### **Signal的跨平台兼容性**
 
 Signal可在Android、iOS、Windows、macOS和Linux上使用，这使它成为不同设备**用户**的多功能选择。无论用户喜欢智能手机、电脑还是平板电脑，Signal 都能满足他们的需求。
 
+要换手机？[迁移 Signal 并检查消息记录](/articles/signal-transfer-message-history-new-phone/).
+
 ### **Threema的跨平台兼容性**
 
-Threema支持安卓和iOS设备，以及Windows和macOS。它与 Linux 的兼容性目前正在开发中。虽然 Threema 在多个**平台**上的可用性正在不断扩大，但对于严重依赖基于 Linux 系统的**用户**来说，这可能是一个必要的考虑因素。
+Threema 支持 Android 和 iOS。[Threema 下载页面](https://threema.com/en/download/threema-private)也提供 Windows、macOS 和 Linux 桌面应用。
 
 ## **政府法规与合规情况**
 
@@ -142,23 +144,23 @@ ______
 
 ## **结论**
 
-总之，[**Session**](https://getsession.org/)、[Status](https://status.im/)、[**Signal**](https://signal.org/)和[**Threema**](https://threema.ch/)都重视用户的**隐私**与**安全**。每个平台都有适合不同用户偏好和需求的优势与功能。
+总之，[**Session**](https://getsession.org/)、[Status](https://status.app/)、[**Signal**](https://signal.org/)和[**Threema**](https://threema.ch/)都重视用户的**隐私**与**安全**。每个平台都有适合不同用户偏好和需求的优势与功能。
 
-[**Session**](https://getsession.org/)这款应用注重匿名性，并使用 Signal Protocol 提供强大的加密。注册时不强制要求提供个人信息，从而提高了用户的**隐私**保护。
+[**Session**](https://getsession.org/)支持注册无需电话号码的消息账户。
 
-[Status](https://status.im/)吸引了对区块链技术和去中心化应用感兴趣的**用户**。它与 dApps 的整合为参与区块链生态系统的**用户**提供了独特的体验。
+[Status](https://status.app/)吸引了对区块链技术和去中心化应用感兴趣的用户。它与 dApps 的整合为参与区块链生态系统的用户提供了独特的体验。
 
 [**Signal**](https://signal.org/)是安全消息行业的领导者，拥有用户友好的界面。其**端到端加密**确保只有目标收件人才能访问信息和通话。
 
 [**Threema**](https://threema.ch/)的与众不同之处在于其服务器设在瑞士，并致力于保护**隐私**。该应用程序严格遵守瑞士数据保护法，为用户提供了额外的保障。
 
-在选择合适的即时通信服务时，**用户**应考虑其优先级，如**安全性**、可用性和符合相关法规。归根结底，在[**Session**](https://getsession.org/)、[Status](https://status.im/)、[**Signal**](https://signal.org/)和[**Threema**](https://threema.ch/)之间如何选择，取决于**个人偏好**以及所需的**隐私**和**安全**级别。
+在选择合适的即时通信服务时，**用户**应考虑其优先级，如**安全性**、可用性和符合相关法规。归根结底，在[**Session**](https://getsession.org/)、[Status](https://status.app/)、[**Signal**](https://signal.org/)和[**Threema**](https://threema.ch/)之间如何选择，取决于**个人偏好**以及所需的**隐私**和**安全**级别。
 
 ______
 
 ## 参考资料
 
 1. [Session 官方网站](https://getsession.org/)
-2. [Status 官方网站](https://status.im/)
+2. [Status 官方网站](https://status.app/)
 3. [Signal 官方网站](https://signal.org/)
 4. [Threema 官方网站](https://threema.ch/)

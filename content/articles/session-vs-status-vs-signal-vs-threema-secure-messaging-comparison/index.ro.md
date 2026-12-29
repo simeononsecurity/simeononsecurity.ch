@@ -1,7 +1,7 @@
 ---
 title: "Session, Status, Signal și Threema: comparație completă"
 date: 2023-08-25
-lastmod: 2026-11-20
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Descoperiți diferențele cheie și punctele forte ale Session, Status, Signal și Threema în această comparație cuprinzătoare a serviciilor de mesagerie securizată."
@@ -16,7 +16,7 @@ coverCaption: "Asigurați-vă conversațiile: O comparație cuprinzătoare a mes
 
 În peisajul în continuă evoluție al securității cibernetice și al comunicării axate pe **confidențialitate**, selectarea serviciului de mesagerie potrivit este extrem de importantă. Având în vedere **preocupările** crescânde legate de **privacitatea** datelor, criptarea de la un capăt la altul și comunicarea securizată, **utilizatorii** se orientează din ce în ce mai mult către platforme de mesagerie alternative care acordă prioritate securității și **confidențialității** lor.
 
-Acest articol își propune să ofere o comparare detaliată a patru servicii de mesagerie populare: [**Session**](https://getsession.org/), [Status](https://status.im/), [**Signal**](https://signal.org/), și [**Threema**](https://threema.ch/). Fiecare dintre aceste servicii se mândrește cu **caracteristici**, metode de **criptare** și abordări unice în ceea ce privește protejarea datelor **utilizatorilor**.
+Acest articol își propune să ofere o comparare detaliată a patru servicii de mesagerie populare: [**Session**](https://getsession.org/), [Status](https://status.app/), [**Signal**](https://signal.org/), și [**Threema**](https://threema.ch/). Fiecare dintre aceste servicii se mândrește cu **caracteristici**, metode de **criptare** și abordări unice în ceea ce privește protejarea datelor **utilizatorilor**.
 
 Haideți să intrăm în detalii pentru a le înțelege diferențele și punctele forte.
 
@@ -36,11 +36,11 @@ Verifică documentația fiecărui furnizor pentru cerințele actuale privind pro
 
 ### [**Session**](https://getsession.org/)
 
-[**Session**](https://getsession.org/) este o aplicație privată de mesagerie care folosește Signal **Protocol** pentru criptarea **end-to-end**. **Înregistrarea** nu solicită număr de telefon sau **date** personale. [**Session**](https://getsession.org/) generează un Session ID pentru a proteja anonimatul și **confidențialitatea** și oferă o **platformă** de încredere pentru **comunicare** privată.
+[**Session**](https://getsession.org/) permite înregistrarea fără număr de telefon și identifică utilizatorii printr-un ID de cont.
 
-### [**Status**](https://status.im/)
+### [**Status**](https://status.app/)
 
-[Status](https://status.im/) este o **platformă** open source bazată pe **blockchainul** Ethereum. [Status](https://status.im/) oferă **mesagerie** și navigare, acces la **aplicații** **descentralizate** (dApps) și **mesaje** criptate prin **protocolul** Whisper. Folosind **blockchainul**, [Status](https://status.im/) urmărește **integritatea** datelor și un mediu sigur.
+[**Status**](https://status.app/) este o aplicație cu sursă deschisă pentru mesagerie, utilizarea unui portofel de criptomonede și navigarea în aplicații descentralizate.
 
 ### [**Signal**](https://signal.org/)
 
@@ -58,11 +58,11 @@ Când vine vorba de serviciile de mesagerie, securitatea este o preocupare primo
 
 ### **Funcțiile de securitate ale Session**
 
-[**Session**](https://getsession.org/) pune accentul pe **confidențialitatea utilizatorilor**, deoarece nu solicită nicio informație personală la înregistrare. Protocolul său de mesagerie se bazează pe **Signal Protocol**, oferind **criptare de la un capăt la altul** pentru toate comunicațiile. În plus, aplicația acceptă **rutarea anonimă** prin **Onion Routing Network**, asigurând un nivel suplimentar de **confidențialitate**.
+[Session](https://getsession.org/blog/session-protocol-technical-information) folosește un protocol propriu pentru criptarea de la un capăt la altul și transmite mesajele prin mai multe noduri pentru a limita informațiile vizibile fiecărui nod.
 
 ### **Funcțiile de securitate ale Status**
 
-Utilizarea de către Status a tehnologiei blockchain oferă mai multe avantaje de **securitate**. Fiind o **platformă** cu sursă deschisă, aceasta permite utilizatorilor să auditeze codul pentru potențiale **vulnerabilități**. Protocolul Whisper permite o mesagerie privată și sigură prin criptarea comunicațiilor.
+Status transmite mesaje printr-o rețea de la egal la egal ([Logos Messaging](https://status.app/blog/elements-of-private-secure-messaging-apps-2)). Portofelul acceptă tranzacții pe blockchain.
 
 ### **Funcțiile de securitate ale Signal**
 
@@ -84,7 +84,7 @@ Interfața de utilizator a lui Session este simplă și intuitivă. Absența inf
 
 ### **Utilizarea și experiența utilizatorului în Status**
 
-Status oferă o interfață curată și atractivă din punct de vedere vizual. Integrarea sa cu aplicațiile **descentralizate** le permite **utilizatorilor** să acceseze diverse dApps fără a părăsi aplicația. În ceea ce privește partea negativă, utilizarea tehnologiei blockchain poate duce uneori la o livrare mai lentă a mesajelor în comparație cu serviciile centralizate.
+Status reunește chatul, portofelul și un browser pentru aplicații descentralizate într-o singură interfață.
 
 ### **Utilizarea și experiența utilizatorului în Signal**
 
@@ -92,7 +92,7 @@ Signal oferă o interfață ușor de utilizat care seamănă foarte mult cu apli
 
 ### **Utilizarea și experiența utilizatorului în Threema**
 
-Interfața lui Threema este prietenoasă și directă. Aceasta include setări de **confidențialitate** personalizabile, permițând utilizatorilor să își controleze nivelul de anonimat. Cu toate acestea, aplicația nu este open-source, ceea ce poate ridica probleme pentru unii utilizatori care preferă transparența.
+Threema are o interfață simplă, cu setări de confidențialitate configurabile. [Threema publică sursa aplicațiilor sale](https://threema.com/en/open-source) pentru examinare.
 
 ______
 
@@ -106,15 +106,17 @@ Session este disponibil pe mai multe platforme, inclusiv Android, iOS, Windows, 
 
 ### **Compatibilitatea Status cu mai multe platforme**
 
-Status este compatibil cu dispozitivele Android și iOS, asigurând o experiență fără cusur pentru utilizatorii mobili. Cu toate acestea, **disponibilitatea** sa pe platformele desktop este în prezent limitată. Prin urmare, utilizatorii care folosesc în principal dispozitive desktop ar putea să o găsească mai puțin convenabilă.
+[Status](https://status.app/apps) oferă aplicații mobile pentru Android și iOS și aplicații desktop pentru Windows, macOS și Linux.
 
 ### **Compatibilitatea Signal cu mai multe platforme**
 
 Signal este disponibil pe Android, iOS, Windows, macOS și Linux, ceea ce îl face o alegere versatilă pentru utilizatorii de pe diferite dispozitive. Indiferent dacă utilizatorii preferă **smartphone-urile**, computerele sau tabletele, Signal se adresează nevoilor lor.
 
+Schimbi telefonul? [Mută Signal și verifică istoricul mesajelor](/articles/signal-transfer-message-history-new-phone/).
+
 ### **Compatibilitatea Threema cu mai multe platforme**
 
-Threema este compatibil cu dispozitivele Android și iOS, precum și cu Windows și macOS. **Compatibilitatea** sa cu Linux este în prezent în curs de dezvoltare. În timp ce **disponibilitatea** lui Threema pe mai multe platforme este în expansiune, acesta poate fi un aspect esențial pentru utilizatorii care se bazează foarte mult pe sistemele bazate pe Linux.
+Threema este disponibil pe Android și iOS. [Pagina de descărcare Threema](https://threema.com/en/download/threema-private) oferă și aplicații desktop pentru Windows, macOS și Linux.
 
 ## **Reglementări guvernamentale și conformitate**
 
@@ -142,23 +144,23 @@ ______
 
 ## **Concluzie**
 
-În concluzie, [**Session**](https://getsession.org/), [Status](https://status.im/), [**Signal**](https://signal.org/), și [**Threema**](https://threema.ch/) sunt toate servicii de mesagerie lăudabile care acordă prioritate confidențialității și securității utilizatorilor. Fiecare **platformă** are punctele forte și caracteristicile sale unice, ceea ce le face potrivite pentru diferite preferințe și nevoi ale utilizatorilor.
+În concluzie, [**Session**](https://getsession.org/), [Status](https://status.app/), [**Signal**](https://signal.org/), și [**Threema**](https://threema.ch/) sunt toate servicii de mesagerie lăudabile care acordă prioritate confidențialității și securității utilizatorilor. Fiecare **platformă** are punctele forte și caracteristicile sale unice, ceea ce le face potrivite pentru diferite preferințe și nevoi ale utilizatorilor.
 
-[**Session**](https://getsession.org/) se remarcă prin accentul pus pe **anonimat** și prin utilizarea Signal Protocol pentru o criptare robustă. Absența informațiilor personale obligatorii în timpul înregistrării sporește confidențialitatea utilizatorilor.
+[**Session**](https://getsession.org/) oferă un cont de mesagerie fără număr de telefon.
 
-[Status](https://status.im/) se adresează **utilizatorilor** interesați de tehnologia blockchain și de aplicațiile **descentralizate**. Integrarea sa cu dApps oferă o experiență unică pentru cei care se implică în ecosistemul blockchain.
+[Status](https://status.app/) se adresează **utilizatorilor** interesați de tehnologia blockchain și de aplicațiile **descentralizate**. Integrarea sa cu dApps oferă o experiență unică pentru cei care se implică în ecosistemul blockchain.
 
 [**Signal**](https://signal.org/) este un lider în domeniul mesageriei securizate și se mândrește cu o interfață ușor de utilizat. Criptarea sa de la un capăt la altul garantează că numai **destinatarii** destinați pot accesa mesajele și apelurile.
 
 [**Threema**](https://threema.ch/) se diferențiază prin serverele sale cu sediul în Elveția și prin angajamentul față de **confidențialitate**. Aderența puternică a aplicației la legile elvețiene privind protecția datelor oferă utilizatorilor un nivel suplimentar de siguranță.
 
-Atunci când aleg serviciul de mesagerie potrivit, utilizatorii ar trebui să ia în considerare prioritățile lor, cum ar fi securitatea, utilizarea și **conformitatea** cu **reglementările** relevante. În cele din urmă, alegerea între [**Session**](https://getsession.org/), [Status](https://status.im/), [**Signal**](https://signal.org/), și [**Threema**](https://threema.ch/) depinde de preferințele individuale și de nivelul dorit de **confidențialitate** și **securitate**.
+Atunci când aleg serviciul de mesagerie potrivit, utilizatorii ar trebui să ia în considerare prioritățile lor, cum ar fi securitatea, utilizarea și **conformitatea** cu **reglementările** relevante. În cele din urmă, alegerea între [**Session**](https://getsession.org/), [Status](https://status.app/), [**Signal**](https://signal.org/), și [**Threema**](https://threema.ch/) depinde de preferințele individuale și de nivelul dorit de **confidențialitate** și **securitate**.
 
 ______
 
 ## Referințe
 
 1. [Site-ul oficial Session](https://getsession.org/)
-2. [Site-ul oficial Status](https://status.im/)
+2. [Site-ul oficial Status](https://status.app/)
 3. [Site-ul oficial Signal](https://signal.org/)
 4. [Site-ul oficial Threema](https://threema.ch/)
