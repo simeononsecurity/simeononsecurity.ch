@@ -1,7 +1,7 @@
 ---
 title: "Visual Studio Code、Visual Studio Community、Visual Studio Enterprise：開発者に最適なのはどれ？"
 date: 2023-06-12
-lastmod: 2026-11-20
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Visual Studio Code、Visual Studio Community、Visual Studio Enterpriseの違いを確認し、開発ニーズに合った最適な選択肢を選びましょう。"
@@ -19,6 +19,8 @@ coverCaption: "Visual Studio CodeとVisual Studio Communityで開発のポテン
 ソフトウェア開発の世界では、**Visual Studio**は**Microsoft**によって開発された統合開発環境（IDE）としてよく知られており、広く使用されています。しかし、Visual Studioの正しいバージョンを選択するとなると、開発者はしばしば**Visual Studio Code**, **Visual Studio Community**, **Visual Studio Enterprise**の間で熟考することになります。それぞれのバージョンには独自の機能とターゲット層があり、開発者はその違いを理解し、自分のニーズに最も適したものを選択することが重要です。
 
 {{< youtube id="rUCl_EivGPE" >}}
+
+[Visual Studio Code と Visual Studio の比較動画を見る](https://www.youtube.com/watch?v=rUCl_EivGPE)
 
 ### [Visual Studio Code：軽量で多用途](https://code.visualstudio.com/)
 
@@ -40,9 +42,38 @@ Visual Studio Communityは、**共同開発**のための強力なサポート�
 
 **Visual Studio Enterprise**は、Microsoftが提供する最も包括的でエンタープライズグレードの製品です。大規模なソフトウェア開発プロジェクト向けに設計されており、複雑な開発シナリオをサポートする高度なツールや機能を提供します。Visual Studio Enterpriseは、Visual Studio Communityのすべての機能を含み、大規模なチームやエンタープライズ規模のアプリケーションのための追加機能でそれらを拡張します。
 
-Visual Studio Enterpriseの主要な機能の1つは、**パフォーマンス・プロファイリング**および**デバッグ・ツール**です。これらのツールは、パフォーマンスのボトルネック、メモリリーク、およびアプリケーションのパフォーマンスに影響を与えるその他の問題の特定と解決に役立ちます。Visual Studio Enterpriseは、開発したソフトウェアの品質と信頼性を確保するために、**ロードテスト**や**自動UIテスト**などの**高度なテスト**機能も提供しています。
+Enterprise には、アーキテクチャの検証、アーキテクチャのレイヤー図、.NET のメモリダンプ分析が加わります。コードメトリック、パフォーマンスプロファイリング、共同作業のツールは、3 つのエディションすべてで使えます。
 
-パフォーマンスとテストツールに加えて、Visual Studio Enterpriseは、**アーキテクチャ分析**と**コードメトリクス**機能を提供します。これらの機能により、開発者はコードベースの品質と保守性を評価し、依存関係を特定し、アーキテクチャのガイドラインに準拠していることを確認できます。Visual Studio Enterpriseは、大規模な開発組織で効率的に協力できるよう、**エンタープライズ規模のバージョン管理**と**コラボレーション機能**を備えています。具体的には、**コードレビュー**、**タスク管理**、**チームダッシュボード**などを利用できます。
+3 つのエディションすべてに、対応するワークロード向けのビルド、デバッグ、単体テストなどの基本ツールが含まれます。Visual Studio 2026 では、すべてのエディションでコードカバレッジも使えます。Live Unit Testing と IntelliTrace は Enterprise の機能です。[Microsoft のエディション比較](https://visualstudio.microsoft.com/vs/compare/) · [Microsoft のコードカバレッジに関するドキュメント](https://learn.microsoft.com/en-us/visualstudio/test/customizing-code-coverage-analysis)
+
+### 3 つのエディションを比較する
+
+チームですでに Visual Studio IDE を使っていて、エディションを決める必要があるとします。どのライセンスが業務に合うでしょうか。利用条件を満たすなら **Community**、Community の対象外となるチームでの商用作業なら **Professional**、Enterprise 固有の機能やサブスクリプション特典が必要なら **Enterprise** を選びます。まずライセンスを確認し、役割ごとにツールと購入方法を決めます。
+
+| エディション | 選択の目安 | 確認事項 |
+| --- | --- | --- |
+| Community | 利用条件を満たす個人、組織、プロジェクト | 利用者と作業内容がライセンスの対象か確認します。 |
+| Professional | 有料の IDE ライセンスと標準の開発・テストツールが必要なチーム | IDE の単体購入かサブスクリプションかを選びます。 |
+| Enterprise | Live Unit Testing や IntelliTrace などのツールが必要な開発者 | チームのプロジェクトの種類とワークロードに、必要な機能が対応しているか確認します。 |
+
+### 最初に Community のライセンスを確認する
+
+**個人**が自分のアプリに Community を使う場合は、アプリを販売する場合も含めて利用できます。組織に属する業務には、組織向けの条件を適用します。
+
+**エンタープライズに該当しない組織**では、列挙された例外以外の用途で、自組織のアプリを開発・テストするために同時に最大 5 人が Community を利用できます。利用枠を割り当てる前に、IDE を使う人数を数え、組織の定義を確認します。Visual Studio Community 2026 のライセンスでは、組織と、過半数の持分による支配関係にある関連組織を合算します。その組織を支配する事業体、その組織が支配する事業体、同じ主体の支配下にある事業体を含めます。いずれも過半数の持分による支配が基準です。エンタープライズの定義には、PC またはユーザーが 250 を超える場合、または年間売上高が 100 万米ドル以上かその相当額の場合が含まれます。
+
+**エンタープライズに該当する組織**は、従業員や請負業者による Community の利用をライセンスに列挙された用途に限る必要があります。2026 年版の条件では、OSI が承認したオープンソースライセンスで公開されたアプリ、Visual Studio 拡張機能、Windows デバイスドライバー、教室での研修・教育または学術研究、SSDT や指定の拡張機能を使う所定の SQL Server 開発に、人数の上限なく利用できます。詳しい条件は第 2 項を確認してください。[Visual Studio Community 2026 のライセンス条項](https://visualstudio.microsoft.com/license-terms/vs2026-ga-community/)
+
+### 購入方法を別に決める
+
+**Professional の単体購入**では、購入したバージョンの IDE の代金を一回支払います。**Professional と Enterprise の月額サブスクリプション**では、有効期間中に IDE を利用できます。**標準サブスクリプション**は年単位で請求され、Microsoft の条件に従い、IDE の永続ライセンス権と追加特典が含まれます。サブスクリプションを選ぶ前に、付属する Azure DevOps プラン、開発・テスト用ソフトウェア、Azure クレジットを比較します。[Microsoft のサブスクリプション比較と価格](https://visualstudio.microsoft.com/vs/pricing/)
+
+### チームに合うエディションを選ぶ
+
+- **Windows アプリを販売する独立開発者。** 自分のアプリの開発には Community を利用できます。必要なツールがそろっていれば、Community から始めます。
+- **自社のプロプライエタリアプリの開発で 6 人が同時に Visual Studio を使う、エンタープライズに該当しないソフトウェア会社。** Community の同時利用者が最大 5 人になるよう、開発者 1 人に Professional を割り当てます。チームで構成を統一する場合は、6 人全員に Professional を割り当てます。
+- **3 人の開発者が社内アプリを保守する大企業。** プロジェクトチームが小規模でも、この業務には有料エディションを使います。まず Professional を検討します。
+- **断続的に失敗するテストを調査するチーム。** Live Unit Testing が必要な開発者を対象に Enterprise を試験導入します。対象のテストプロジェクトで試し、作業手順に合うと確認してから購入対象を広げます。
 
 ### 結論
 
@@ -53,6 +84,8 @@ Visual Studio Enterpriseの主要な機能の1つは、**パフォーマンス�
 - **Visual Studio Enterprise**は、大規模な開発プロジェクトに対応し、パフォーマンスプロファイリング、テスト、アーキテクチャ分析、およびコラボレーションのための高度なツールを提供します。
 
 各バージョンの違いや機能を理解することで、開発者は十分な情報を得た上で、生産性を高め、開発ワークフローを強化するために適切なツールを利用することができます。
+
+利用者ごとに担当業務、Community の利用資格、必要な IDE 機能、購入方法を記録します。利用枠の割り当て前に、ライセンス管理者に利用資格とサブスクリプション条件を確認してもらいます。エディターと IDE のどちらを使うかから検討する場合は、[Visual Studio Code と Visual Studio の比較](/articles/visual-studio-code-vs-visual-studio-comparison/)を参照してください。
 
 ### 参考文献
 

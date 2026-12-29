@@ -1,7 +1,7 @@
 ---
 title: "Visual Studio Code vs Visual Studio Community en Enterprise: Wat is het beste voor ontwikkelaars?"
 date: 2023-06-12
-lastmod: 2026-11-20
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Ontdek de verschillen tussen Visual Studio Code, Visual Studio Community en Visual Studio Enterprise om de ideale keuze voor jouw ontwikkelbehoeften te bepalen."
@@ -19,6 +19,8 @@ coverCaption: "Ontketen je ontwikkelpotentieel met Visual Studio Code en Visual 
 In de wereld van softwareontwikkeling is **Visual Studio** een bekende en veelgebruikte geïntegreerde ontwikkelomgeving (IDE) ontwikkeld door **Microsoft**. Als het echter gaat om het kiezen van de juiste versie van Visual Studio, moeten ontwikkelaars vaak kiezen tussen **Visual Studio Code**, **Visual Studio Community** en **Visual Studio Enterprise**. Elke versie heeft zijn eigen unieke functies en doelgroep, waardoor het cruciaal is voor ontwikkelaars om de verschillen te begrijpen en de versie te kiezen die het beste bij hun behoeften past.
 
 {{< youtube id="rUCl_EivGPE" >}}
+
+[Bekijk de vergelijking tussen Visual Studio Code en Visual Studio](https://www.youtube.com/watch?v=rUCl_EivGPE)
 
 ### [Visual Studio Code: Lichtgewicht en veelzijdig](https://code.visualstudio.com/)
 
@@ -40,9 +42,38 @@ Visual Studio Community biedt ook robuuste ondersteuning voor **samenwerkingsont
 
 **Visual Studio Enterprise** is het meest uitgebreide aanbod van Microsoft voor gebruik op bedrijfsniveau. Het is ontworpen voor grootschalige softwareontwikkelingsprojecten en biedt geavanceerde tools en functies om complexe ontwikkelscenario's te ondersteunen. Visual Studio Enterprise bevat alle functies van Visual Studio Community en breidt deze uit met extra mogelijkheden voor grote teams en toepassingen op bedrijfsniveau.
 
-Tot de belangrijkste functies van Visual Studio Enterprise behoren **prestatieprofilering** en **hulpmiddelen voor foutopsporing**. Deze hulpmiddelen helpen bij het identificeren en oplossen van prestatieproblemen, geheugenlekken en andere problemen die de prestaties van applicaties kunnen beïnvloeden. Visual Studio Enterprise biedt ook **geavanceerde testmogelijkheden**, zoals **belastingstests** en **geautomatiseerde UI-tests** om de kwaliteit en betrouwbaarheid van de ontwikkelde software te waarborgen.
+Enterprise voegt architectuurvalidatie, architectuurlaagdiagrammen en analyse van .NET-geheugendumps toe. Alle drie de edities bieden codemetrieken, prestatieprofilering en hulpmiddelen voor samenwerking.
 
-Naast prestatie- en testtools biedt Visual Studio Enterprise functies voor **architectuuranalyse** en **codestatistieken**. Met deze functies kunnen ontwikkelaars de kwaliteit en onderhoudbaarheid van hun codebase beoordelen, afhankelijkheden identificeren en de naleving van architectuurrichtlijnen garanderen. Visual Studio Enterprise ondersteunt ook **versiebeheer op bedrijfsniveau** en **functies voor samenwerking**, zoals **codebeoordelingen**, **taakbeheer** en **teamdashboards** om efficiënt teamwerk in grote ontwikkelorganisaties mogelijk te maken.
+Alle drie de edities bieden basisgereedschap voor ondersteunde workloads, waaronder bouwen, debuggen en unit-tests. Visual Studio 2026 biedt ook codedekking in alle drie de edities. Live Unit Testing en IntelliTrace zijn functies van Enterprise. [Vergelijking van Microsoft-edities](https://visualstudio.microsoft.com/vs/compare/) · [Microsoft-documentatie over codedekking](https://learn.microsoft.com/en-us/visualstudio/test/customizing-code-coverage-analysis)
+
+### Vergelijk de drie edities
+
+Je team werkt al met de Visual Studio-IDE en moet een editie kiezen. Welke licentie past bij het werk? Kies **Community** als de licentie het gebruik dekt, **Professional** voor commercieel teamwerk buiten de Community-voorwaarden en **Enterprise** als je een specifieke functie of een abonnementsvoordeel van Enterprise nodig hebt. Begin met de licentie en kies vervolgens per rol de hulpmiddelen en aankoopvorm.
+
+| Editie | Wanneer kiezen | Wat controleren |
+| --- | --- | --- |
+| Community | Personen, organisaties en projecten die aan de licentievoorwaarden voldoen | De licentie dekt de gebruikers en hun werk. |
+| Professional | Teams die betaalde IDE-licenties en standaardhulpmiddelen voor ontwikkeling en testen nodig hebben | Kies tussen de zelfstandige IDE en een abonnement. |
+| Enterprise | Ontwikkelaars die hulpmiddelen zoals Live Unit Testing of IntelliTrace nodig hebben | Controleer of de functie het projecttype en de workload van het team ondersteunt. |
+
+### Controleer eerst de Community-licentie
+
+**Individuele ontwikkelaars** mogen Community voor eigen toepassingen gebruiken, ook als ze deze verkopen. Valt het werk onder een organisatie, pas dan de organisatievoorwaarden toe.
+
+**Organisaties buiten de Enterprise-definitie** mogen tot vijf gebruikers tegelijk met Community toepassingen van de organisatie laten ontwikkelen en testen buiten de genoemde uitzonderingen. Tel het aantal personen dat de IDE gebruikt en controleer de definitie van de organisatie voordat je licenties toewijst. De licentie voor Visual Studio Community 2026 beoordeelt de organisatie samen met entiteiten die via meerderheidsbelangen verbonden zijn. Tel entiteiten mee die de organisatie via een meerderheidsbelang controleren, entiteiten waarin de organisatie een controlerend meerderheidsbelang heeft en entiteiten die onder dezelfde meerderheidszeggenschap vallen. Tot de Enterprise-definitie behoren meer dan 250 pc’s of gebruikers, of een jaaromzet van één miljoen Amerikaanse dollar of het equivalent daarvan.
+
+**Organisaties binnen de Enterprise-definitie** moeten het Community-gebruik door werknemers en opdrachtnemers beperken tot de gevallen in de licentie. De voorwaarden van 2026 staan een onbeperkt aantal gebruikers toe voor toepassingen die onder een door de OSI goedgekeurde opensourcelicentie zijn uitgebracht, Visual Studio-extensies, Windows-apparaatstuurprogramma’s, klassikale opleiding en onderwijs of academisch onderzoek, en bepaalde SQL Server-ontwikkelwerkzaamheden met SSDT of de genoemde extensies. Raadpleeg sectie 2 voor de precieze voorwaarden. [Licentievoorwaarden voor Visual Studio Community 2026](https://visualstudio.microsoft.com/license-terms/vs2026-ga-community/)
+
+### Kies de aankoopvorm afzonderlijk
+
+**Professional als zelfstandige IDE** is een eenmalige aankoop voor de versie die je koopt. **Maandabonnementen voor Professional en Enterprise** geven toegang tot de IDE zolang het abonnement actief is. **Standaardabonnementen** worden jaarlijks gefactureerd en omvatten volgens de Microsoft-voorwaarden eeuwigdurende IDE-licentierechten en extra voordelen. Vergelijk voor je keuze de inbegrepen Azure DevOps-abonnementen, software voor ontwikkeling en testen en Azure-tegoeden. [Microsoft-vergelijking van abonnementen en prijzen](https://visualstudio.microsoft.com/vs/pricing/)
+
+### Stem de editie af op het team
+
+- **Een zelfstandig ontwikkelaar verkoopt een Windows-app.** Community dekt het werk aan de eigen app. Begin ermee als de hulpmiddelen aan de projectbehoeften voldoen.
+- **Een softwarebedrijf buiten de Enterprise-definitie heeft zes ontwikkelaars die Visual Studio tegelijk gebruiken voor de eigen bedrijfstoepassing met gesloten broncode.** Wijs Professional toe aan één ontwikkelaar zodat hoogstens vijf ontwikkelaars tegelijk Community gebruiken. Gebruik Professional voor alle zes als het team een uniforme inrichting wil.
+- **Drie ontwikkelaars in een groot bedrijf onderhouden een interne app.** Gebruik voor dit werk betaalde edities, ook bij een klein projectteam. Begin met Professional.
+- **Een team onderzoekt tests die af en toe mislukken.** Probeer Enterprise uit met de ontwikkelaars die Live Unit Testing nodig hebben. Voer de proef uit op het betrokken testproject en controleer of de functie de werkwijze ondersteunt voordat je meer licenties aanschaft.
 
 ### Conclusie
 
@@ -53,6 +84,8 @@ Concluderend hangt de keuze tussen Visual Studio Code, Visual Studio Community e
 - **Visual Studio Enterprise** is geschikt voor grootschalige ontwikkelingsprojecten en biedt geavanceerde tools voor prestatieprofilering, testen, architectuuranalyse en samenwerking.
 
 Door de verschillen en mogelijkheden van elke versie te begrijpen, kunnen ontwikkelaars een weloverwogen beslissing nemen en de juiste tool gebruiken om hun productiviteit te verhogen en hun ontwikkelworkflow te verbeteren.
+
+Noteer per gebruiker het werk, het recht op Community-gebruik, de benodigde IDE-functie en de aankoopvorm. Vraag de licentiebeheerder om de gebruiksrechten en abonnementsvoorwaarden te controleren voordat je licenties toewijst. Moet je eerst kiezen tussen de editor en de IDE, lees dan de [vergelijking van Visual Studio Code en Visual Studio](/articles/visual-studio-code-vs-visual-studio-comparison/).
 
 ### Referenties
 

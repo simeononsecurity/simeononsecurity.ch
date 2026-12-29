@@ -1,7 +1,7 @@
 ---
 title: "Visual Studio Code frente a Visual Studio Community y Enterprise: ¿Cuál es mejor para los desarrolladores?"
 date: 2023-06-12
-lastmod: 2026-11-20
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Explora las diferencias entre Visual Studio Code, Visual Studio Community y Visual Studio Enterprise para determinar la opción ideal para tus necesidades de desarrollo."
@@ -19,6 +19,8 @@ coverCaption: "Libere su potencial de desarrollo con Visual Studio Code y Visual
 En el mundo del desarrollo de software, **Visual Studio** es un entorno de desarrollo integrado (IDE) muy conocido y utilizado, desarrollado por **Microsoft**. Sin embargo, cuando se trata de elegir la versión correcta de Visual Studio, los desarrolladores a menudo se encuentran contemplando entre **Visual Studio Code**, **Visual Studio Community**, y **Visual Studio Enterprise**. Cada versión tiene sus propias características y su público objetivo, por lo que es crucial que los desarrolladores entiendan las diferencias y elijan la que mejor se adapte a sus necesidades.
 
 {{< youtube id="rUCl_EivGPE" >}}
+
+[Mira la comparación entre Visual Studio Code y Visual Studio](https://www.youtube.com/watch?v=rUCl_EivGPE)
 
 ### [Visual Studio Code: Ligero y versátil](https://code.visualstudio.com/)
 
@@ -40,9 +42,38 @@ Visual Studio Community también ofrece un sólido soporte para el **desarrollo 
 
 **Visual Studio Enterprise** es la oferta más completa y de nivel empresarial de Microsoft. Está diseñado para proyectos de desarrollo de software a gran escala y proporciona herramientas y características avanzadas para soportar escenarios de desarrollo complejos. Visual Studio Enterprise incluye todas las características de Visual Studio Community y las amplía con capacidades adicionales para grandes equipos y aplicaciones a escala empresarial.
 
-Una de las características clave de Visual Studio Enterprise es su **perfil de rendimiento** y **herramientas de depuración**. Estas herramientas ayudan a identificar y resolver cuellos de botella de rendimiento, fugas de memoria y otros problemas que pueden afectar al rendimiento de las aplicaciones. Visual Studio Enterprise también ofrece **capacidades de prueba avanzadas**, como **pruebas de carga** y **pruebas de interfaz de usuario automatizadas**, para garantizar la calidad y fiabilidad del software desarrollado.
+Enterprise añade validación de arquitectura, diagramas de capas y análisis de volcados de memoria de .NET. Las tres ediciones ofrecen métricas de código, análisis de rendimiento y herramientas de colaboración.
 
-Además de las herramientas de rendimiento y pruebas, Visual Studio Enterprise ofrece funciones de **análisis arquitectónico** y **métricas de código**. Estas funciones permiten a los desarrolladores evaluar la calidad y la capacidad de mantenimiento de su código base, identificar dependencias y garantizar el cumplimiento de las directrices arquitectónicas. Visual Studio Enterprise también admite **control de versiones a escala empresarial** y **funciones de colaboración**, como **revisiones de código**, **gestión de tareas** y **paneles de equipo**, para facilitar un trabajo en equipo eficaz en grandes organizaciones de desarrollo.
+Las tres ediciones ofrecen herramientas básicas de compilación, depuración y pruebas unitarias para las cargas de trabajo compatibles. Visual Studio 2026 también ofrece cobertura de código en las tres ediciones. Live Unit Testing e IntelliTrace son funciones de Enterprise. [Comparación de ediciones de Microsoft](https://visualstudio.microsoft.com/vs/compare/) · [Documentación de Microsoft sobre cobertura de código](https://learn.microsoft.com/en-us/visualstudio/test/customizing-code-coverage-analysis)
+
+### Compara las tres ediciones
+
+Tu equipo ya usa el IDE de Visual Studio y necesita elegir una edición. ¿Qué licencia encaja con el trabajo? Elige **Community** si la licencia cubre tu uso, **Professional** si el trabajo comercial del equipo queda fuera de las condiciones de Community y **Enterprise** si necesitas una función o ventaja de suscripción específica de esa edición. Empieza por la licencia y después asigna las herramientas y la modalidad de compra a cada puesto.
+
+| Edición | Cuándo elegirla | Qué comprobar |
+| --- | --- | --- |
+| Community | Personas, organizaciones y proyectos que cumplen las condiciones | La licencia cubre a los usuarios y el trabajo. |
+| Professional | Equipos que necesitan licencias de pago del IDE y herramientas estándar de desarrollo y pruebas | Decide entre el IDE como producto independiente y una suscripción. |
+| Enterprise | Desarrolladores que necesitan herramientas como Live Unit Testing o IntelliTrace | Comprueba que la función admite el tipo de proyecto y la carga de trabajo del equipo. |
+
+### Revisa primero la licencia de Community
+
+**Las personas que usan Community a título individual** pueden trabajar en sus propias aplicaciones, incluso cuando las venden. Si el trabajo pertenece a una organización, aplica las condiciones para organizaciones.
+
+**Las organizaciones por debajo del umbral empresarial de la licencia** pueden tener hasta cinco usuarios simultáneos de Community para desarrollar y probar las aplicaciones de la organización fuera de las excepciones enumeradas. Cuenta a las personas que usan el IDE y revisa cómo define la licencia a la organización antes de asignar puestos. La licencia de Visual Studio Community 2026 considera en conjunto a la organización y las entidades vinculadas por una participación mayoritaria. Incluye a las entidades que ejercen control mayoritario sobre la organización, a las que esta controla de forma mayoritaria y a las que están bajo un mismo control mayoritario. Su definición de empresa incluye a organizaciones con más de 250 equipos o usuarios, o con ingresos anuales de un millón de dólares estadounidenses o su equivalente.
+
+**Las organizaciones que cumplen la definición de empresa de la licencia** deben limitar el uso de Community por parte de empleados y contratistas a los supuestos enumerados en la licencia. Las condiciones de 2026 permiten cualquier número de usuarios para aplicaciones publicadas bajo licencias de código abierto aprobadas por la OSI, extensiones de Visual Studio, controladores de dispositivos de Windows, formación y enseñanza en el aula o investigación académica, y determinados proyectos de desarrollo para SQL Server con SSDT o las extensiones enumeradas. Consulta el apartado 2 para ver las condiciones exactas. [Condiciones de licencia de Visual Studio Community 2026](https://visualstudio.microsoft.com/license-terms/vs2026-ga-community/)
+
+### Elige por separado la modalidad de compra
+
+**Professional como producto independiente** es una compra única del IDE para la versión adquirida. **Las suscripciones mensuales de Professional y Enterprise** dan acceso al IDE mientras están activas. **Las suscripciones estándar** se facturan anualmente e incluyen derechos de licencia perpetua del IDE y ventajas adicionales según las condiciones de Microsoft. Compara los planes de Azure DevOps incluidos, el software para desarrollo y pruebas y los créditos de Azure antes de elegir una suscripción. [Comparación y precios de las suscripciones de Microsoft](https://visualstudio.microsoft.com/vs/pricing/)
+
+### Elige la edición según el equipo
+
+- **Un desarrollador independiente que vende una aplicación para Windows.** Community cubre el trabajo en la aplicación propia del desarrollador. Empieza con esa edición si sus herramientas cubren las necesidades del proyecto.
+- **Una empresa de software por debajo del umbral empresarial de la licencia, con seis desarrolladores que usan Visual Studio a la vez en la aplicación propietaria de la empresa.** Asigna Professional a uno de los desarrolladores para que como máximo cinco usen Community a la vez. Usa Professional para los seis si el equipo quiere una configuración uniforme.
+- **Una empresa grande con tres desarrolladores que mantienen una aplicación interna.** Usa ediciones de pago incluso si el equipo del proyecto es pequeño. Empieza por Professional.
+- **Un equipo que investiga fallos intermitentes en las pruebas.** Prueba Enterprise con los desarrolladores que necesitan Live Unit Testing. Haz la prueba en el proyecto de pruebas afectado y confirma que la función encaja con el flujo de trabajo antes de ampliar la compra.
 
 ### Conclusión
 
@@ -53,6 +84,8 @@ En conclusión, la elección entre Visual Studio Code, Visual Studio Community y
 - **Visual Studio Enterprise** está pensado para proyectos de desarrollo a gran escala y ofrece herramientas avanzadas para perfiles de rendimiento, pruebas, análisis de arquitectura y colaboración.
 
 Al comprender las diferencias y capacidades de cada versión, los desarrolladores pueden tomar una decisión informada y aprovechar la herramienta adecuada para aumentar su productividad y mejorar su flujo de trabajo de desarrollo.
+
+Anota para cada usuario el trabajo que realiza, si cumple las condiciones de Community, qué función del IDE necesita y qué modalidad de compra le corresponde. Pide al responsable de licencias que verifique los requisitos y las condiciones de suscripción antes de asignar puestos. Si aún debes decidir entre el editor y el IDE, lee la [comparación de Visual Studio Code y Visual Studio](/articles/visual-studio-code-vs-visual-studio-comparison/).
 
 ### Referencias
 
