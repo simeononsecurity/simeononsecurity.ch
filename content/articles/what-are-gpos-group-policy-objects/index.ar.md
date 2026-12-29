@@ -150,7 +150,7 @@ lastmod: 2026-12-29
 - **الأولوية لإعداد غير مقصود**. استخدم تقرير GPResult بتنسيق HTML لمعرفة الإعداد الفعلي وكائن سياسة المجموعة الذي حظي بالأولوية. في GPMC، يعرض قسم **نتائج سياسة المجموعة** النتائج الفعلية، بينما يحاكي قسم **نمذجة سياسة المجموعة** التغييرات المقترحة.
 - **تختلف النتائج بين وحدات تحكم النطاق**. تحقّق من نسخ حاوية كائن سياسة المجموعة في Active Directory ومن نسخ ملفاته في SYSVOL.
 
-استخدم [دليل استكشاف الأخطاء وإصلاحها باستخدام GPResult](/articles/gpresult-troubleshoot-group-policy/) لإنشاء تقرير HTML وفهم أسباب غياب السياسات أو رفضها.
+استخدم [دليل استكشاف الأخطاء وإصلاحها باستخدام GPResult](/articles/gpresult-troubleshoot-group-policy/) لإنشاء تقرير HTML وفهم أسباب غياب السياسات أو رفضها. ولمقارنة التقارير قبل كل تغيير وبعده، اتبع [تمرين GPResult في وحدة تنظيمية واحدة للاختبار](/articles/group-policy-not-applying-gpresult/).
 
 اتّبع [دليل Microsoft لاستكشاف أخطاء سياسة المجموعة وإصلاحها](https://learn.microsoft.com/en-us/troubleshoot/windows-server/group-policy/applying-group-policy-troubleshooting-guidance) لجمع تقرير GPResult وفحص سجل أحداث سياسة المجموعة. يسرد [مرجع الأمر `gpresult`](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/gpresult) خيارات إعداد التقارير.
 

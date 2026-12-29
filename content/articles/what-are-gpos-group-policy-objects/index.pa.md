@@ -150,7 +150,7 @@ GPO ਦੀ ਸ਼ਕਤੀ ਦੀ ਵਰਤੋਂ ਕਰਕੇ ਅਤੇ ਇਹ 
 - **ਗ਼ਲਤ ਸੈਟਿੰਗ ਨੂੰ ਤਰਜੀਹ ਮਿਲਦੀ ਹੈ**। ਲਾਗੂ ਹੋਈ ਸੈਟਿੰਗ ਅਤੇ ਤਰਜੀਹ ਲੈਣ ਵਾਲਾ GPO ਵੇਖਣ ਲਈ HTML ਫਾਰਮੈਟ ਦੀ GPResult ਰਿਪੋਰਟ ਵਰਤੋ। GPMC ਵਿੱਚ **ਗਰੁੱਪ ਪਾਲਿਸੀ ਨਤੀਜੇ** ਅਸਲ ਨਤੀਜੇ ਵਿਖਾਉਂਦੇ ਹਨ ਅਤੇ **ਗਰੁੱਪ ਪਾਲਿਸੀ ਮਾਡਲਿੰਗ** ਪ੍ਰਸਤਾਵਿਤ ਤਬਦੀਲੀਆਂ ਦੀ ਨਕਲ ਕਰਦੀ ਹੈ।
 - **ਡੋਮੇਨ ਕੰਟਰੋਲਰਾਂ ਦੇ ਨਤੀਜੇ ਵੱਖਰੇ ਹਨ**। GPO ਕੰਟੇਨਰ ਦੀ Active Directory ਪ੍ਰਤੀਕ੍ਰਿਤੀ ਅਤੇ ਉਸ ਦੀਆਂ ਫਾਈਲਾਂ ਦੀ SYSVOL ਪ੍ਰਤੀਕ੍ਰਿਤੀ, ਦੋਵੇਂ ਜਾਂਚੋ।
 
-HTML ਰਿਪੋਰਟ ਬਣਾਉਣ ਅਤੇ ਸਮਝਣ ਲਈ ਕਿ ਨੀਤੀਆਂ ਕਿਉਂ ਗੈਰਹਾਜ਼ਰ ਹਨ ਜਾਂ ਕਿਉਂ ਰੱਦ ਹੋਈਆਂ, [GPResult ਸਮੱਸਿਆਵਾਂ ਦੇ ਨਿਵਾਰਣ ਦੀ ਗਾਈਡ](/articles/gpresult-troubleshoot-group-policy/) ਵਰਤੋ।
+HTML ਰਿਪੋਰਟ ਬਣਾਉਣ ਅਤੇ ਸਮਝਣ ਲਈ ਕਿ ਨੀਤੀਆਂ ਕਿਉਂ ਗੈਰਹਾਜ਼ਰ ਹਨ ਜਾਂ ਕਿਉਂ ਰੱਦ ਹੋਈਆਂ, [GPResult ਸਮੱਸਿਆਵਾਂ ਦੇ ਨਿਵਾਰਣ ਦੀ ਗਾਈਡ](/articles/gpresult-troubleshoot-group-policy/) ਵਰਤੋ। ਹਰ ਬਦਲਾਅ ਤੋਂ ਪਹਿਲਾਂ ਤੇ ਬਾਅਦ ਦੀਆਂ ਰਿਪੋਰਟਾਂ ਦੀ ਤੁਲਨਾ ਲਈ [ਇੱਕ ਟੈਸਟ OU ਵਿੱਚ GPResult ਦਾ ਅਭਿਆਸ](/articles/group-policy-not-applying-gpresult/) ਕਰੋ।
 
 GPResult ਰਿਪੋਰਟ ਇਕੱਠੀ ਕਰਨ ਅਤੇ ਗਰੁੱਪ ਪਾਲਿਸੀ ਇਵੈਂਟ ਲੌਗ ਜਾਂਚਣ ਲਈ [Microsoft ਦੀ ਗਰੁੱਪ ਪਾਲਿਸੀ ਸਮੱਸਿਆਵਾਂ ਦੇ ਨਿਵਾਰਣ ਬਾਰੇ ਗਾਈਡ](https://learn.microsoft.com/en-us/troubleshoot/windows-server/group-policy/applying-group-policy-troubleshooting-guidance) ਦੀ ਪਾਲਣਾ ਕਰੋ। [`gpresult` ਕਮਾਂਡ ਹਵਾਲੇ](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/gpresult) ਵਿੱਚ ਰਿਪੋਰਟ ਵਿਕਲਪਾਂ ਦੀ ਸੂਚੀ ਹੈ।
 

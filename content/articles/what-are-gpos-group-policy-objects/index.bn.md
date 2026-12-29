@@ -150,7 +150,7 @@ GPO এর শক্তি ব্যবহার করে এবং এই স�
 - **ভুল সেটিং অগ্রাধিকার পাচ্ছে**। কার্যকর সেটিং ও অগ্রাধিকার পাওয়া GPO দেখতে HTML ফরম্যাটের GPResult প্রতিবেদন ব্যবহার করুন। GPMC-তে **গ্রুপ পলিসির ফলাফল** প্রকৃত ফলাফল দেখায় আর **গ্রুপ পলিসি মডেলিং** প্রস্তাবিত পরিবর্তন অনুকরণ করে।
 - **ডোমেইন কন্ট্রোলারগুলোর ফলাফল আলাদা**। GPO ধারকের জন্য Active Directory প্রতিলিপিকরণ এবং GPO ফাইলের জন্য SYSVOL প্রতিলিপিকরণ, দুটিই পরীক্ষা করুন।
 
-HTML প্রতিবেদন তৈরি করতে এবং নীতি কেন অনুপস্থিত বা প্রত্যাখ্যাত, তা বুঝতে [GPResult দিয়ে সমস্যা সমাধানের নির্দেশিকা](/articles/gpresult-troubleshoot-group-policy/) দেখুন।
+HTML প্রতিবেদন তৈরি করতে এবং নীতি কেন অনুপস্থিত বা প্রত্যাখ্যাত, তা বুঝতে [GPResult দিয়ে সমস্যা সমাধানের নির্দেশিকা](/articles/gpresult-troubleshoot-group-policy/) দেখুন। প্রতিটি পরিবর্তনের আগের ও পরের রিপোর্ট তুলনা করতে [একটি পরীক্ষামূলক OU-তে GPResult অনুশীলন](/articles/group-policy-not-applying-gpresult/) অনুসরণ করুন।
 
 GPResult প্রতিবেদন সংগ্রহ ও গ্রুপ পলিসির ইভেন্ট লগ পরীক্ষা করতে [Microsoft-এর গ্রুপ পলিসি সমস্যা সমাধানের নির্দেশিকা](https://learn.microsoft.com/en-us/troubleshoot/windows-server/group-policy/applying-group-policy-troubleshooting-guidance) অনুসরণ করুন। প্রতিবেদনের বিকল্পগুলোর তালিকা [`gpresult` কমান্ডের নথিতে](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/gpresult) রয়েছে।
 

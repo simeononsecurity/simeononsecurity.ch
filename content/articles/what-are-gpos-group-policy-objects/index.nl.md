@@ -150,7 +150,7 @@ Begin met de betrokken computer en gebruiker. De resultaten tonen welk beleid Wi
 - **De verkeerde instelling krijgt voorrang**. Bekijk in een GPResult-rapport in HTML-indeling welke instelling geldt en welk GPO voorrang heeft. In GPMC toont **Groepsbeleidsresultaten** de waargenomen resultaten en simuleert **Groepsbeleidsmodellering** voorgestelde wijzigingen.
 - **De resultaten verschillen per domeincontroller**. Controleer zowel de Active Directory-replicatie van de GPO-container als de SYSVOL-replicatie van de bestanden.
 
-Gebruik de [GPResult-handleiding voor probleemoplossing](/articles/gpresult-troubleshoot-group-policy/) om een HTML-rapport te maken en ontbrekend of geweigerd beleid te verklaren.
+Gebruik de [GPResult-handleiding voor probleemoplossing](/articles/gpresult-troubleshoot-group-policy/) om een HTML-rapport te maken en ontbrekend of geweigerd beleid te verklaren. Volg het [GPResult-practicum met één test-OU](/articles/group-policy-not-applying-gpresult/) om de rapporten voor en na elke wijziging te vergelijken.
 
 Volg [Microsofts handleiding voor het oplossen van groepsbeleidsproblemen](https://learn.microsoft.com/en-us/troubleshoot/windows-server/group-policy/applying-group-policy-troubleshooting-guidance) om het GPResult-rapport te verzamelen en het gebeurtenislogboek van groepsbeleid te controleren. Het [opdrachtoverzicht van `gpresult`](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/gpresult) vermeldt de rapportopties.
 

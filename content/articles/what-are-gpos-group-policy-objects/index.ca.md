@@ -150,7 +150,7 @@ Comença per l'ordinador i l'usuari afectats. Els resultats mostren quines polí
 - **Preval un paràmetre incorrecte**. Fes servir un informe HTML de GPResult per identificar el paràmetre efectiu i el GPO que té prioritat. A la GPMC, **Resultats de la política de grup** mostra els resultats observats i **Modelització de la política de grup** simula els canvis proposats.
 - **Els resultats difereixen entre controladors de domini**. Comprova la rèplica del contenidor del GPO a l'Active Directory i la rèplica dels seus fitxers a SYSVOL.
 
-Fes servir la [guia de resolució de problemes amb GPResult](/articles/gpresult-troubleshoot-group-policy/) per generar un informe HTML i interpretar les polítiques absents o denegades.
+Fes servir la [guia de resolució de problemes amb GPResult](/articles/gpresult-troubleshoot-group-policy/) per generar un informe HTML i interpretar les polítiques absents o denegades. Per comparar els informes abans i després de cada canvi, segueix la [pràctica de GPResult en una sola OU de prova](/articles/group-policy-not-applying-gpresult/).
 
 Segueix la [guia de Microsoft per resoldre problemes de polítiques de grup](https://learn.microsoft.com/en-us/troubleshoot/windows-server/group-policy/applying-group-policy-troubleshooting-guidance) per obtenir l'informe de GPResult i revisar el registre d'esdeveniments de les polítiques de grup. La [referència de l'ordre `gpresult`](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/gpresult) enumera les opcions de l'informe.
 

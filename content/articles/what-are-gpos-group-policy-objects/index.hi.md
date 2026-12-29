@@ -150,7 +150,7 @@ GPOs की शक्ति का उपयोग करके और इन �
 - **गलत सेटिंग को प्राथमिकता मिलती है**। लागू सेटिंग और प्राथमिकता पाने वाले GPO को देखने के लिए HTML प्रारूप की GPResult रिपोर्ट इस्तेमाल करें। GPMC में **ग्रुप पॉलिसी के परिणाम** वास्तविक नतीजे दिखाता है और **ग्रुप पॉलिसी मॉडलिंग** प्रस्तावित बदलावों का अनुकरण करता है।
 - **डोमेन नियंत्रकों के नतीजे अलग हैं**। GPO कंटेनर के लिए Active Directory प्रतिकृति और उसकी फ़ाइलों के लिए SYSVOL प्रतिकृति, दोनों की जाँच करें।
 
-HTML रिपोर्ट बनाने और यह समझने के लिए कि नीतियाँ क्यों नहीं दिख रहीं या क्यों अस्वीकृत हुईं, [GPResult समस्या-निवारण मार्गदर्शिका](/articles/gpresult-troubleshoot-group-policy/) देखें।
+HTML रिपोर्ट बनाने और यह समझने के लिए कि नीतियाँ क्यों नहीं दिख रहीं या क्यों अस्वीकृत हुईं, [GPResult समस्या-निवारण मार्गदर्शिका](/articles/gpresult-troubleshoot-group-policy/) देखें। हर बदलाव से पहले और बाद की रिपोर्ट की तुलना करने के लिए [एक परीक्षण OU में GPResult का अभ्यास](/articles/group-policy-not-applying-gpresult/) करें।
 
 GPResult रिपोर्ट इकट्ठा करने और ग्रुप पॉलिसी इवेंट लॉग की जाँच के लिए [Microsoft की ग्रुप पॉलिसी समस्या-निवारण मार्गदर्शिका](https://learn.microsoft.com/en-us/troubleshoot/windows-server/group-policy/applying-group-policy-troubleshooting-guidance) का पालन करें। रिपोर्ट के विकल्प [`gpresult` कमांड संदर्भ](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/gpresult) में दिए गए हैं।
 

@@ -150,7 +150,7 @@ Commencez par l’ordinateur et le compte utilisateur concernés. Les résultats
 - **Un autre paramètre l’emporte**. Consultez un rapport HTML de GPResult pour identifier le paramètre effectif et le GPO prioritaire. Dans GPMC, **Résultats de stratégie de groupe** montre ce qui s’est appliqué et **Modélisation de stratégie de groupe** simule des changements.
 - **Les résultats varient selon le contrôleur de domaine**. Vérifiez la réplication Active Directory du conteneur du GPO et la réplication de ses fichiers dans SYSVOL.
 
-Suivez le [guide de dépannage avec GPResult](/articles/gpresult-troubleshoot-group-policy/) pour générer un rapport HTML et interpréter les stratégies absentes ou refusées.
+Suivez le [guide de dépannage avec GPResult](/articles/gpresult-troubleshoot-group-policy/) pour générer un rapport HTML et interpréter les stratégies absentes ou refusées. Pour comparer les rapports avant et après chaque changement, suivez le [laboratoire GPResult dans une seule unité d’organisation de test](/articles/group-policy-not-applying-gpresult/).
 
 Suivez le [guide Microsoft de dépannage des stratégies de groupe](https://learn.microsoft.com/en-us/troubleshoot/windows-server/group-policy/applying-group-policy-troubleshooting-guidance) pour recueillir un rapport GPResult et consulter le journal des événements. La [référence de la commande `gpresult`](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/gpresult) répertorie les options de rapport.
 

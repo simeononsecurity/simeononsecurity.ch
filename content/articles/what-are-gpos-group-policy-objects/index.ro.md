@@ -150,7 +150,7 @@ Folosind puterea GPO-urilor și personalizând aceste setări pentru a se potriv
 - **Are prioritate setarea greșită**. Verifică într-un raport GPResult în format HTML care setare se aplică și ce GPO are prioritate. În GPMC, **Rezultatele politicii de grup** afișează rezultatele observate, iar **Modelarea politicii de grup** simulează modificările propuse.
 - **Rezultatele diferă între controlerele de domeniu**. Verifică atât replicarea containerului GPO în Active Directory, cât și replicarea fișierelor sale în SYSVOL.
 
-Folosește [ghidul de depanare cu GPResult](/articles/gpresult-troubleshoot-group-policy/) pentru a genera un raport HTML și a înțelege de ce lipsesc sau au fost respinse politicile.
+Folosește [ghidul de depanare cu GPResult](/articles/gpresult-troubleshoot-group-policy/) pentru a genera un raport HTML și a înțelege de ce lipsesc sau au fost respinse politicile. Pentru a compara rapoartele înainte și după fiecare modificare, urmați [exercițiul GPResult într-o singură unitate organizațională de test](/articles/group-policy-not-applying-gpresult/).
 
 Urmează [ghidul Microsoft pentru depanarea politicii de grup](https://learn.microsoft.com/en-us/troubleshoot/windows-server/group-policy/applying-group-policy-troubleshooting-guidance) ca să colectezi raportul GPResult și să verifici jurnalul de evenimente al politicii de grup. [Documentația comenzii `gpresult`](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/gpresult) prezintă opțiunile de raportare.
 

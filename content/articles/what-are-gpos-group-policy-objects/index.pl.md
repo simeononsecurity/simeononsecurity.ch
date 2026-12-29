@@ -150,7 +150,7 @@ Zacznij od komputera i użytkownika, których dotyczy problem. Wyniki pokazują,
 - **Pierwszeństwo ma niewłaściwe ustawienie**. Sprawdź w raporcie GPResult w formacie HTML, co obowiązuje i który obiekt GPO ma pierwszeństwo. W GPMC **Wyniki zasad grupy** pokazują rzeczywiste wyniki, a **Modelowanie zasad grupy** symuluje proponowane zmiany.
 - **Wyniki różnią się między kontrolerami domeny**. Sprawdź replikację kontenera obiektu GPO w Active Directory oraz replikację jego plików w SYSVOL.
 
-Skorzystaj z [przewodnika po rozwiązywaniu problemów za pomocą GPResult](/articles/gpresult-troubleshoot-group-policy/), aby wygenerować raport HTML i ustalić przyczynę braku lub odrzucenia zasad.
+Skorzystaj z [przewodnika po rozwiązywaniu problemów za pomocą GPResult](/articles/gpresult-troubleshoot-group-policy/), aby wygenerować raport HTML i ustalić przyczynę braku lub odrzucenia zasad. Aby porównać raporty przed każdą zmianą i po niej, wykonaj [ćwiczenie z GPResult w jednej testowej jednostce organizacyjnej](/articles/group-policy-not-applying-gpresult/).
 
 Skorzystaj z [przewodnika Microsoft po rozwiązywaniu problemów z zasadami grupy](https://learn.microsoft.com/en-us/troubleshoot/windows-server/group-policy/applying-group-policy-troubleshooting-guidance), aby zebrać raport GPResult i sprawdzić dziennik zdarzeń zasad grupy. [Dokumentacja polecenia `gpresult`](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/gpresult) zawiera opcje raportowania.
 

@@ -150,7 +150,7 @@ GPOの強力な機能を活用し、これらの設定を組織の目的に合�
 - **意図した設定が優先されない**。HTML 形式の GPResult レポートで、有効な設定と優先された GPO を確認します。GPMC の**グループポリシーの結果**には実際の結果が表示され、**グループポリシーのモデル作成**では変更案をシミュレーションできます。
 - **ドメインコントローラー間で結果が異なる**。GPO コンテナーの Active Directory レプリケーションと、GPO ファイルの SYSVOL レプリケーションの両方を確認します。
 
-[GPResult のトラブルシューティングガイド](/articles/gpresult-troubleshoot-group-policy/)を参照し、HTML レポートを生成して、ポリシーが表示されない理由や拒否された理由を調べてください。
+[GPResult のトラブルシューティングガイド](/articles/gpresult-troubleshoot-group-policy/)を参照し、HTML レポートを生成して、ポリシーが表示されない理由や拒否された理由を調べてください。 変更前後のレポートを比較する手順は、[1つのテスト OU を使った GPResult 実習](/articles/group-policy-not-applying-gpresult/)を参照してください。
 
 [Microsoft のグループポリシーのトラブルシューティングガイド](https://learn.microsoft.com/en-us/troubleshoot/windows-server/group-policy/applying-group-policy-troubleshooting-guidance)に従い、GPResult レポートを収集してグループポリシーのイベントログを確認します。レポートのオプションは [`gpresult` のコマンドリファレンス](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/gpresult)に記載されています。
 

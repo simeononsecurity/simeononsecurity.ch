@@ -150,7 +150,7 @@ Empieza por el equipo y el usuario afectados. Los resultados muestran qué direc
 - **Prevalece otro ajuste**. Usa el informe HTML de GPResult para identificar el ajuste efectivo y el GPO que prevaleció. En GPMC, **Resultados de directiva de grupo** muestra el resultado observado y **Modelado de directivas de grupo** permite simular cambios.
 - **El resultado difiere entre controladores de dominio**. Comprueba la replicación de Active Directory para el contenedor del GPO y la de SYSVOL para sus archivos.
 
-Usa la [guía de diagnóstico con GPResult](/articles/gpresult-troubleshoot-group-policy/) para generar un informe HTML e interpretar las directivas ausentes o denegadas.
+Usa la [guía de diagnóstico con GPResult](/articles/gpresult-troubleshoot-group-policy/) para generar un informe HTML e interpretar las directivas ausentes o denegadas. Para comparar los informes antes y después de cada cambio, sigue el [laboratorio de GPResult en una sola OU de prueba](/articles/group-policy-not-applying-gpresult/).
 
 Sigue la [guía de Microsoft para diagnosticar directivas de grupo](https://learn.microsoft.com/en-us/troubleshoot/windows-server/group-policy/applying-group-policy-troubleshooting-guidance) para recopilar un informe de GPResult y revisar el registro de eventos. La [referencia del comando `gpresult`](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/gpresult) enumera las opciones del informe.
 

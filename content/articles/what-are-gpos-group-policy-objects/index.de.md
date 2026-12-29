@@ -150,7 +150,7 @@ Beginnen Sie mit dem betroffenen Computer und Benutzer. Die Ergebnisse zeigen, w
 - **Die falsche Einstellung hat Vorrang**. Prüfen Sie in einem GPResult-Bericht im HTML-Format die wirksame Einstellung und das GPO, das sich durchgesetzt hat. Die GPMC zeigt unter **Gruppenrichtlinienergebnisse** die tatsächlichen Ergebnisse und simuliert unter **Gruppenrichtlinienmodellierung** geplante Änderungen.
 - **Die Ergebnisse unterscheiden sich je nach Domänencontroller**. Prüfen Sie sowohl die Active Directory-Replikation für den GPO-Container als auch die SYSVOL-Replikation für seine Dateien.
 
-Nutzen Sie die [GPResult-Anleitung zur Problembehandlung](/articles/gpresult-troubleshoot-group-policy/), um einen HTML-Bericht zu erstellen und fehlende oder abgelehnte Richtlinien einzuordnen.
+Nutzen Sie die [GPResult-Anleitung zur Problembehandlung](/articles/gpresult-troubleshoot-group-policy/), um einen HTML-Bericht zu erstellen und fehlende oder abgelehnte Richtlinien einzuordnen. Um die Berichte vor und nach jeder Änderung zu vergleichen, folgen Sie der [GPResult-Übung mit einer Test-OU](/articles/group-policy-not-applying-gpresult/).
 
 Die [Microsoft-Anleitung zur Problembehandlung bei Gruppenrichtlinien](https://learn.microsoft.com/en-us/troubleshoot/windows-server/group-policy/applying-group-policy-troubleshooting-guidance) erklärt, wie Sie den GPResult-Bericht erstellen und das Ereignisprotokoll der Gruppenrichtlinien prüfen. Die [Befehlsreferenz für `gpresult`](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/gpresult) listet die Berichtsoptionen auf.
 

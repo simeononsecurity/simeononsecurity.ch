@@ -150,7 +150,7 @@ Microsoft 的文档说明了[组策略的作用域和筛选](https://learn.micro
 - **生效的设置与预期不符**。通过 HTML 格式的 GPResult 报告检查实际生效的设置和优先采用的 GPO。在 GPMC 中，**组策略结果**显示实际结果，**组策略建模**用于模拟拟议的更改。
 - **不同域控制器的结果不一致**。检查 GPO 容器的 Active Directory 复制以及 GPO 文件的 SYSVOL 复制。
 
-参阅 [GPResult 故障排除指南](/articles/gpresult-troubleshoot-group-policy/)，生成 HTML 报告并判断策略为何未出现或被拒绝。
+参阅 [GPResult 故障排除指南](/articles/gpresult-troubleshoot-group-policy/)，生成 HTML 报告并判断策略为何未出现或被拒绝。 要比较每次更改前后的报告，请完成[在一个测试组织单位中使用 GPResult 的实验](/articles/group-policy-not-applying-gpresult/)。
 
 按照 [Microsoft 的组策略故障排除指南](https://learn.microsoft.com/en-us/troubleshoot/windows-server/group-policy/applying-group-policy-troubleshooting-guidance)收集 GPResult 报告并检查组策略事件日志。[`gpresult` 命令参考](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/gpresult)列出了报告选项。
 

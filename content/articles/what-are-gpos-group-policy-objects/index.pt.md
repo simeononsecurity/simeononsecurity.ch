@@ -150,7 +150,7 @@ Comece pelo computador e pelo usuário afetados. Os resultados mostram quais pol
 - **A configuração incorreta tem precedência**. Use um relatório HTML do GPResult para identificar a configuração efetiva e o GPO que prevaleceu. No GPMC, **Resultados da Política de Grupo** mostra os resultados observados e **Modelagem da Política de Grupo** simula as alterações propostas.
 - **Os resultados diferem entre controladores de domínio**. Verifique a replicação do contêiner do GPO no Active Directory e a replicação dos arquivos correspondentes no SYSVOL.
 
-Use o [guia de solução de problemas com o GPResult](/articles/gpresult-troubleshoot-group-policy/) para gerar um relatório HTML e interpretar as políticas ausentes ou negadas.
+Use o [guia de solução de problemas com o GPResult](/articles/gpresult-troubleshoot-group-policy/) para gerar um relatório HTML e interpretar as políticas ausentes ou negadas. Para comparar os relatórios antes e depois de cada alteração, siga o [laboratório de GPResult em uma única unidade organizacional de teste](/articles/group-policy-not-applying-gpresult/).
 
 Siga o [guia da Microsoft para solucionar problemas de Política de Grupo](https://learn.microsoft.com/en-us/troubleshoot/windows-server/group-policy/applying-group-policy-troubleshooting-guidance) para gerar o relatório do GPResult e verificar o log de eventos da Política de Grupo. A [referência do comando `gpresult`](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/gpresult) lista as opções do relatório.
 

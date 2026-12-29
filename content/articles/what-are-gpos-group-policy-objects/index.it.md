@@ -150,7 +150,7 @@ Inizia dal computer e dall'utente interessati. I risultati mostrano quali criter
 - **Prevale l'impostazione sbagliata**. Usa un report HTML di GPResult per individuare l'impostazione effettiva e il GPO che prevale. In GPMC, **Risultati Criteri di gruppo** mostra i risultati osservati e **Modellazione Criteri di gruppo** simula le modifiche proposte.
 - **I risultati differiscono tra controller di dominio**. Controlla la replica del contenitore del GPO in Active Directory e quella dei relativi file in SYSVOL.
 
-Usa la [guida alla risoluzione dei problemi con GPResult](/articles/gpresult-troubleshoot-group-policy/) per generare un report HTML e interpretare i criteri mancanti o negati.
+Usa la [guida alla risoluzione dei problemi con GPResult](/articles/gpresult-troubleshoot-group-policy/) per generare un report HTML e interpretare i criteri mancanti o negati. Per confrontare i report prima e dopo ogni modifica, segui [l’esercitazione con GPResult in una sola unità organizzativa di test](/articles/group-policy-not-applying-gpresult/).
 
 Segui la [guida Microsoft alla risoluzione dei problemi dei Criteri di gruppo](https://learn.microsoft.com/en-us/troubleshoot/windows-server/group-policy/applying-group-policy-troubleshooting-guidance) per raccogliere il report GPResult e controllare il registro eventi dei Criteri di gruppo. Il [riferimento del comando `gpresult`](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/gpresult) elenca le opzioni del report.
 

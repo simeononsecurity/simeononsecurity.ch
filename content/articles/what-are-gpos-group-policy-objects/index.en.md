@@ -120,7 +120,7 @@ Start with the affected computer and user. Results show which policies Windows a
 - **The wrong setting wins**. Use an HTML GPResult report to inspect the effective setting and the winning GPO. In GPMC, **Group Policy Results** shows observed results and **Group Policy Modeling** simulates proposed changes.
 - **Results differ between domain controllers**. Check both Active Directory replication for the GPO container and SYSVOL replication for its files.
 
-Use the [GPResult troubleshooting guide](/articles/gpresult-troubleshoot-group-policy/) to generate an HTML report and interpret missing or denied policies.
+Use the [GPResult troubleshooting guide](/articles/gpresult-troubleshoot-group-policy/) to generate an HTML report and interpret missing or denied policies. To compare reports before and after each change, follow the [GPResult lab in one test OU](/articles/group-policy-not-applying-gpresult/).
 
 Follow [Microsoft’s Group Policy troubleshooting guide](https://learn.microsoft.com/en-us/troubleshoot/windows-server/group-policy/applying-group-policy-troubleshooting-guidance) to collect the GPResult report and check the Group Policy event log. The [`gpresult` command reference](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/gpresult) lists the report options.
 
