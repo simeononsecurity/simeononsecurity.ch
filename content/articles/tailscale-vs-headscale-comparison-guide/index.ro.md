@@ -239,6 +239,8 @@ ______
 
 **Headscale.** Înainte de actualizare, oprește serviciul și salvează copii de rezervă ale bazei de date și ale configurației pe altă gazdă. Include fișierele cu politici stocate separat, cheile serverului și secretele TLS sau OIDC păstrate în afara directoarelor standard. Parcurge în ordine versiunile minore stabile specificate în documentație. Folosește cea mai recentă versiune de corecție pentru fiecare și verifică în notele de lansare modificările de configurație. Înainte de a te baza pe copia de rezervă, verifică dacă poți restaura baza de date și configurația corespunzătoare aceluiași moment. După recuperare, verifică înregistrarea, regulile de acces, rutele, DNS și o conexiune prin releu. [Ghidul Headscale pentru actualizări și copii de rezervă](https://headscale.net/stable/setup/upgrade/)
 
+Dacă administrezi planul de control, exersează [salvarea și restaurarea Headscale pe un server de înlocuire](/articles/headscale-backup-restore-drill/).
+
 ______
 
 ## Recomandări în funcție de situație

@@ -239,6 +239,8 @@ ______
 
 **Headscale.** Avant une mise à jour, arrêtez le service et sauvegardez la base de données et la configuration hors de l’hôte. Incluez les fichiers de politique et les clés du serveur stockés séparément, ainsi que tout secret TLS ou OIDC hors des répertoires standard. Suivez les versions mineures stables dans l’ordre indiqué, appliquez le dernier correctif de chacune et vérifiez les changements de configuration dans leurs notes de version. Testez la restauration d’un état cohérent de la base et de la configuration avant de compter sur cette sauvegarde. Après la restauration, vérifiez l’inscription, les règles d’accès, les routes, le DNS et une connexion relayée. [Guide Headscale de mise à jour et de sauvegarde](https://headscale.net/stable/setup/upgrade/)
 
+Si vous exploitez votre propre serveur Headscale, simulez une panne avec le [guide de sauvegarde et de restauration de Headscale](/articles/headscale-backup-restore-drill/).
+
 ______
 
 ## Recommandations par cas d’usage

@@ -239,6 +239,8 @@ ______
 
 **Headscale.** Antes de atualizar, pare o serviço e guarde uma cópia da base de dados e da configuração fora do servidor. Inclua os ficheiros de políticas e as chaves do servidor guardados separadamente, bem como os segredos TLS ou OIDC fora dos diretórios habituais. Siga a ordem documentada das versões menores estáveis, use a correção mais recente de cada uma e consulte as notas de versão para identificar alterações na configuração. Teste o restauro de um estado coerente da base de dados e da configuração antes de depender da cópia. Após a recuperação, verifique o registo, as regras de acesso, as rotas, o DNS e uma ligação por retransmissão. [Guia de atualização e cópias de segurança do Headscale](https://headscale.net/stable/setup/upgrade/)
 
+Se gerir o plano de controlo, faça o [exercício de cópia de segurança e restauro do Headscale num servidor de substituição](/articles/headscale-backup-restore-drill/).
+
 ______
 
 ## Recomendações por caso de uso

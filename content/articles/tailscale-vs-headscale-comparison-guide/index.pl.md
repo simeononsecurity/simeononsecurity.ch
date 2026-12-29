@@ -239,6 +239,8 @@ ______
 
 **Headscale.** Przed aktualizacją zatrzymaj usługę i zapisz kopię zapasową bazy danych i konfiguracji na innym hoście. Uwzględnij osobno przechowywane pliki reguł, klucze serwera i wszelkie sekrety TLS lub OIDC spoza standardowych katalogów. Przechodź kolejno przez stabilne wersje pośrednie zgodnie z dokumentacją, używaj najnowszego wydania poprawkowego każdej z nich i sprawdzaj informacje o wydaniu pod kątem zmian konfiguracji. Przetestuj przywrócenie stanu bazy danych i odpowiadającej mu konfiguracji, zanim zaczniesz polegać na kopii zapasowej. Po przywróceniu działania sprawdź rejestrację, reguły dostępu, trasy, DNS i połączenie przez przekaźnik. [Przewodnik po aktualizacjach i kopiach zapasowych Headscale](https://headscale.net/stable/setup/upgrade/)
 
+Jeśli samodzielnie utrzymujesz Headscale, przećwicz awarię serwera, korzystając z [instrukcji tworzenia kopii zapasowej i odtwarzania Headscale](/articles/headscale-backup-restore-drill/).
+
 ______
 
 ## Zalecenia według zastosowania

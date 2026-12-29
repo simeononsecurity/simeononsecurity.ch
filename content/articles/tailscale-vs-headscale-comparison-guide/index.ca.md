@@ -239,6 +239,8 @@ ______
 
 **Headscale.** Abans d'actualitzar, atura el servei i desa una còpia de seguretat de la base de dades i la configuració en un altre equip. Inclou els fitxers de política que es desen per separat, les claus del servidor i els secrets TLS o OIDC que tinguis fora dels directoris estàndard. Passa per les versions menors estables en l'ordre documentat, fes servir l'última revisió de cada versió i consulta les notes de versió per saber si hi ha canvis de configuració. Prova de restaurar conjuntament la base de dades i la configuració corresponent abans de confiar en la còpia. Després de la recuperació, comprova el registre de dispositius, les regles d'accés, les rutes, el DNS i una connexió amb repetidor. [Guia d'actualització i còpies de seguretat de Headscale](https://headscale.net/stable/setup/upgrade/)
 
+Si t'encarregues del pla de control, practica la [còpia de seguretat i la restauració de Headscale en un servidor de substitució](/articles/headscale-backup-restore-drill/).
+
 ______
 
 ## Recomanacions segons el cas d'ús

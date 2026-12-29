@@ -239,6 +239,8 @@ ______
 
 **Headscale.** Stop voor een update de dienst en maak op een andere host een back-up van de database en configuratie. Neem apart opgeslagen beleidsbestanden, serversleutels en eventuele TLS- of OIDC-geheimen buiten de standaardmappen mee. Doorloop de gedocumenteerde stabiele tussenversies in volgorde, gebruik de nieuwste patch van elke versie en lees de releaseopmerkingen voor configuratiewijzigingen. Test het herstel van de databasestatus en bijbehorende configuratie voordat je op de back-up vertrouwt. Controleer na herstel de registratie, toegangsregels, routes, DNS en een verbinding via een relay. [Handleiding voor updates en back-ups van Headscale](https://headscale.net/stable/setup/upgrade/)
 
+Beheer je Headscale zelf, oefen dan een serveruitval met de [handleiding voor back-up en herstel van Headscale](/articles/headscale-backup-restore-drill/).
+
 ______
 
 ## Aanbevelingen per gebruikssituatie

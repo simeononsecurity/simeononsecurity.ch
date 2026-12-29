@@ -239,6 +239,8 @@ ______
 
 **Headscale.** Stoppen Sie vor einer Aktualisierung den Dienst und sichern Sie Datenbank und Konfiguration außerhalb des Hosts. Sichern Sie separat gespeicherte Richtliniendateien und Serverschlüssel sowie TLS- oder OIDC-Geheimnisse außerhalb der Standardverzeichnisse. Installieren Sie die stabilen Minor-Versionen in der dokumentierten Reihenfolge. Verwenden Sie jeweils das neueste Patch-Release und prüfen Sie die Versionshinweise auf Konfigurationsänderungen. Testen Sie die Wiederherstellung mit einem zusammengehörigen Datenbank- und Konfigurationsstand, bevor Sie sich auf die Sicherung verlassen. Prüfen Sie nach der Wiederherstellung Registrierung, Zugriffsregeln, Routen, DNS und eine Verbindung über ein Relay. [Headscale-Leitfaden zu Aktualisierung und Sicherung](https://headscale.net/stable/setup/upgrade/)
 
+Wenn du Headscale selbst betreibst, übe den Ausfall mit der [Anleitung zur Sicherung und Wiederherstellung von Headscale](/articles/headscale-backup-restore-drill/).
+
 ______
 
 ## Empfehlungen nach Anwendungsfall

@@ -73,6 +73,11 @@ lists the dedicated skill for each campaign or article reviewer.
   specific input, decision, action, expected result, and failure response.
   Record the reader artifact or outcome produced. A list of mentioned controls
   is insufficient evidence of an actionable guide.
+- For a backup and restore guide, check that each command identifies the host
+  and runs at the correct step. Use a harmless failure fixture to confirm a
+  failed checksum prevents extraction and a failed configuration check prevents
+  startup. Verify fresh control sessions after the service starts on the active
+  host. Check TLS from a client when the procedure uses HTTPS.
 - Check operating scope and completeness. Name the real deployment conditions
   the example represents and any consequential ownership, dependency, scale,
   failure, or recovery case it leaves out. Check that the guide connects a

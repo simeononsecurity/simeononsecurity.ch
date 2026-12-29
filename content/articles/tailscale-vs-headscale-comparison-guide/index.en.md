@@ -239,6 +239,8 @@ ______
 
 **Headscale.** Before an upgrade, stop the service and make an off-host backup of the database and configuration. Include separately stored policy files, server keys, and any TLS or OIDC secrets outside the standard directories. Follow the documented stable minor releases in order, use the latest patch of each, and check release notes for configuration changes. Test restoring matching database and configuration state before relying on the backup. After recovery, verify enrollment, access rules, routes, DNS, and a relayed connection. [Headscale upgrade and backup guide](https://headscale.net/stable/setup/upgrade/)
 
+For a SQLite deployment, run the [Headscale backup and restore drill](/articles/headscale-backup-restore-drill/) before you need to recover the control plane.
+
 ______
 
 ## Use Case Recommendations
