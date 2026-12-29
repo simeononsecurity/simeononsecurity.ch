@@ -1,46 +1,77 @@
 ---
-title: "Zainstaluj Honey Gain: Zarabiaj pasywnie, udostępniając swój Internet"
+title: "Jak uruchomić Honeygain w Dockerze"
 draft: false
 toc: true
 date: 2023-06-01
-description: "Dowiedz się, jak zarabiać pasywnie bez wysiłku, udostępniając swoje połączenie internetowe za pośrednictwem Honey Gain, platformy, która nagradza Cię za Twój wkład."
-tags: ["dochód pasywny", "zarabiać pieniądze", "udostępnianie internetu", "Honey Gain", "Usługa VPN", "mieszkaniowy adres IP", "proces wypłaty", "generowanie dochodu", "dodatek do zarobków", "uwolniony potencjał", "wkład sieci", "gospodarka cyfrowa", "monetyzacja internetu", "dodatkowy dochód", "internet domowy", "zdobywanie nagród", "łatwe pieniądze", "Korzystanie z Internetu", "niewykorzystana przepustowość", "strumień dochodów", "side hustle", "niezależność finansowa", "praca w domu", "zarabianie online", "możliwość zarabiania pieniędzy", "Zarobki pasywne", "udostępnianie cyfrowe", "sieć peer-to-peer", "dochód oparty na technologii", "strategia monetyzacji"]
+lastmod: 2026-12-29
+description: "Uruchom Honeygain w Dockerze. Sprawdź limity urządzeń, potwierdź rejestrację i zakończ udostępnianie."
+tags: ["Honeygain", "Docker", "udostępnianie internetu", "domowy adres IP", "przepustowość"]
 cover: "/img/cover/An_animated_illustration_depicting_a_person_connecting_their_internet.webp"
-coverAlt: "Animowana ilustracja przedstawiająca osobę podłączającą swój router internetowy do stosu pieniędzy, symbolizująca zarabianie pieniędzy poprzez dzielenie się Internetem z Honey Gain."
+coverAlt: "Ilustracja osoby podłączającej router internetowy do stosu pieniędzy."
 coverCaption: ""
 ---
 
-## Zainstaluj Honey Gain: Zarabiaj pasywnie, dzieląc się swoim Internetem
+Honeygain udostępnia Twoje łącze internetowe swoim klientom i nalicza środki na Twoim koncie za kwalifikujący się ruch. Zarobki zależą od popytu w Twoim regionie. Użyj oficjalnego obrazu Dockera, aby uruchomić jeden kontener, sprawdzić rejestrację urządzenia i zakończyć udostępnianie w dowolnej chwili. [Dlaczego zarobki w Honeygain się zmieniają](https://support.honeygain.com/hc/en-us/articles/30688325839644-Why-do-my-earnings-change)
 
-Szukasz sposobu na zarabianie pasywnego dochodu bez wysiłku? Honey Gain zapewnia wyjątkową możliwość zarabiania pieniędzy poprzez udostępnianie połączenia internetowego. Stając się częścią sieci Honey Gain, możesz zamienić niewykorzystaną przepustowość łącza internetowego w źródło dochodu. Niezależnie od tego, czy chcesz uzupełnić swoje obecne zarobki, czy wygenerować dodatkowy dochód, Honey Gain oferuje prosty i wygodny sposób, aby to zrobić.
+## Obsługiwane platformy i limity urządzeń
 
-`Honey Gain lets you share your internet as a VPN service` i nagradza użytkownika za jego wkład. Jest to niezwykła platforma, która pozwala zarobić średnio 5 USD miesięcznie za węzeł przy użyciu domowego adresu IP. Należy jednak pamiętać, że proces wypłaty może być skomplikowany i zaleca się dokładne zrozumienie szczegółów przed podjęciem decyzji o skorzystaniu z tego kontenera.
+Oficjalny obraz Honeygain działa jako kontener linuksowy. Tag `latest` obejmuje `linux/amd64`, `linux/386`, `linux/arm64` i `linux/arm/v7`. Sprawdź architekturę hosta Dockera przed pobraniem obrazu. W Windows lub macOS użyj Docker Desktop z kontenerami linuksowymi. Na Raspberry Pi sprawdź zarówno model płytki, jak i architekturę zainstalowanego systemu operacyjnego. [Oficjalny obraz](https://hub.docker.com/r/honeygain/honeygain) · [Opublikowane tagi obrazu](https://hub.docker.com/r/honeygain/honeygain/tags)
 
-Aby rozpocząć korzystanie z Honey Gain i zacząć zarabiać pasywnie, postępuj zgodnie z instrukcjami instalacji i konfiguracji podanymi poniżej.
+Honeygain dopuszcza **jedno aktywnie udostępniające urządzenie na publiczny adres IP** i **do 10 urządzeń udostępniających jednocześnie na konto**. Kontenery i aplikacje na tym samym łączu podlegają temu samemu limitowi. Uruchamiaj Honeygain tylko na łączu, które masz prawo udostępniać. [Limity urządzeń Honeygain](https://support.honeygain.com/hc/en-us/articles/30688346556956-How-many-devices-can-I-use-and-how-do-I-manage-them)
 
-### Utwórz konto Honey Gain:
-Utwórz konto pod adresem [honeygain.com](https://r.honeygain.me/HONEY9149D)
+## Utwórz konto Honeygain
 
-### Zainstaluj Dockera
+W razie potrzeby utwórz konto. Kontener wymaga adresu e-mail konta i hasła do Honeygain. Jeżeli rejestracja odbyła się przez Google lub Facebooka, najpierw ustaw hasło, korzystając z procedury resetowania hasła Honeygain. [Zarejestruj się przez nasz link polecający](https://r.honeygain.me/HONEY9149D) · [Instrukcja resetowania hasła Honeygain](https://support.honeygain.com/hc/en-us/articles/30688479726876-Can-t-log-in-Reset-your-password-or-use-social-login)
 
-Nauka [how to install docker](https://simeononsecurity.com/other/creating-profitable-low-powered-crypto-miners/#installing-docker)
+## Zainstaluj Dockera
 
-### Zainstaluj kontener Docker:
-Zmodyfikuj ciąg znaków za pomocą oczywistego adresu e-mail, hasła i nazwy urządzenia przed wklejeniem do terminala
+Zainstaluj Docker Engine w Linuksie lub Docker Desktop w obsługiwanym systemie Windows albo macOS. Pobierz obraz i przeczytaj warunki użytkowania przed ich zaakceptowaniem. [Instrukcja instalacji Dockera](https://docs.docker.com/get-started/get-docker/) · [Konfiguracja Honeygain w Dockerze](https://support.honeygain.com/hc/en-us/articles/30688479267868-How-to-run-Honeygain-on-Docker)
+
 ```bash
-docker run --name honeygain -td honeygain/honeygain -tou-accept -email ACCOUNT_EMAIL -pass ACCOUNT_PASSWORD -device DEVICE_NAME
+docker pull honeygain/honeygain
+docker run --rm honeygain/honeygain -tou-get
 ```
-### Alternatywne instrukcje dla Raspberry Pi
-- [How to install Honeygain on a Raspberry Pi with standard Raspberry Pi OS](https://www.reddit.com/r/Honeygain/comments/tj8vfa/how_to_install_honeygain_on_a_raspberry_pi_with/)
 
-### Samouczek wideo:
+## Uruchom kontener
 
-{{< youtube id="Wd11M0nSy1k" >}}
+Jeśli akceptujesz warunki, uruchom poniższy blok w Bashu. Zastąp `ACCOUNT_EMAIL` swoim adresem e-mail, a `DEVICE_NAME` nazwą unikalną wśród urządzeń na Twoim koncie. Wpisz hasło Honeygain, gdy powłoka o nie poprosi. Wpisywane znaki pozostaną ukryte. Kontener działa w tle bez automatycznych restartów.
 
+```bash
+(
+  IFS= read -r -s -p 'Honeygain: ' HG_PASSWORD || exit 1
+  printf '\n'
+  docker run --detach --name honeygain honeygain/honeygain \
+    -tou-accept -email 'ACCOUNT_EMAIL' -pass "$HG_PASSWORD" -device 'DEVICE_NAME'
+)
+```
 
-## Wnioski
+Dzięki ukrytemu monitowi wpisywane polecenie nie zawiera hasła wprost. Docker mimo to zapisuje argumenty aplikacji w konfiguracji kontenera. Każdy, kto ma uprawnienia do sprawdzania konfiguracji tego kontenera w Dockerze, ma dostęp do tych argumentów. Używaj osobnego hasła do Honeygain i zaufanego hosta Dockera. Nie umieszczaj danych logowania ani niezanonimizowanych wyników inspekcji w skryptach, zrzutach ekranu ani zgłoszeniach do pomocy technicznej. [Dokumentacja inspekcji kontenerów Dockera](https://docs.docker.com/engine/cli/formatting/)
 
-Podsumowując, Honey Gain oferuje atrakcyjną możliwość zarabiania pasywnego dochodu poprzez udostępnianie połączenia internetowego. Stając się częścią ich sieci, możesz zarabiać na niewykorzystanej przepustowości i przekształcić ją w stałe źródło przychodów. Ważne jest jednak, aby zrozumieć złożoność procesu wypłaty i dokładnie ocenić szczegóły przed podjęciem decyzji o skorzystaniu z tej usługi. Aby rozpocząć korzystanie z Honey Gain, postępuj zgodnie z dostarczonymi instrukcjami instalacji i konfiguracji i rozpocznij swoją podróż w kierunku zarabiania pasywnego dochodu bez wysiłku.
+## Potwierdź rejestrację urządzenia
 
-Gdy skończysz, powinieneś [Learn How to Secure Internet Sharing Applications](https://simeononsecurity.com/other/how-to-secure-internet-sharing-applications/)
+```bash
+docker ps --filter 'name=^/honeygain$'
+```
 
+Sprawdź, czy stan to `Up` (uruchomiony). Zaloguj się do panelu Honeygain i znajdź na liście urządzeń nazwę podaną jako `DEVICE_NAME`. Sam działający kontener Dockera nie potwierdza rejestracji. Jeśli urządzenia nie ma na liście, sprawdź lokalnie logi kontenera pod kątem błędów logowania lub sieci. Jeśli Honeygain zgłasza `Network overused` (sieć jest już używana), zatrzymaj inne urządzenie Honeygain udostępniające połączenie przez ten sam publiczny adres IP i spróbuj ponownie. [Panel Honeygain](https://dashboard.honeygain.com/) · [Pomoc przy błędzie zajętej sieci](https://support.honeygain.com/hc/en-us/articles/30688404694428-Error-Network-overused)
+
+```bash
+docker logs --tail 50 honeygain
+```
+
+## Zakończ udostępnianie
+
+Zatrzymaj kontener i powtórz powyższe sprawdzenie stanu. Na liście uruchomionych kontenerów nie powinno być wiersza Honeygain.
+
+```bash
+docker stop honeygain
+docker ps --filter 'name=^/honeygain$'
+```
+
+Jeśli ta konfiguracja nie jest Ci już potrzebna, usuń zatrzymany kontener wraz z jego zapisaną konfiguracją. Honeygain usuwa nieaktywne urządzenia z panelu po 14 dniach. [Zarządzanie Honeygain w Dockerze](https://support.honeygain.com/hc/en-us/articles/30688479267868-How-to-run-Honeygain-on-Docker) · [Zasady usuwania urządzeń](https://support.honeygain.com/hc/en-us/articles/30688346556956-How-many-devices-can-I-use-and-how-do-I-manage-them)
+
+```bash
+docker rm honeygain
+```
+
+[Jak zabezpieczyć aplikacje do udostępniania internetu](https://simeononsecurity.com/other/how-to-secure-internet-sharing-applications/)

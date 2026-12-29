@@ -1,46 +1,77 @@
 ---
-title: "Instalați Honey Gain: Câștigă venituri pasive prin partajarea Internetului tău"
+title: "Cum rulezi Honeygain cu Docker"
 draft: false
 toc: true
 date: 2023-06-01
-description: "Aflați cum să obțineți venituri pasive fără efort prin partajarea conexiunii dvs. la internet prin intermediul Honey Gain, o platformă care vă recompensează pentru contribuția dvs."
-tags: ["venituri pasive", "câștiga bani", "partajarea pe internet", "Câștig de miere", "Serviciul VPN", "IP rezidențial", "procesul de plată", "generarea de venituri", "venituri suplimentare", "potențialul dezlănțuit", "contribuția la rețea", "economia digitală", "monetizați internetul", "venituri suplimentare", "internet acasă", "câștiga recompense", "bani ușor", "Utilizarea internetului", "lățime de bandă neutilizată", "flux de venit", "hustle lateral", "independență financiară", "munca de acasă", "câștiguri online", "oportunitate de a face bani", "venituri pasive", "partajare digitală", "rețea peer-to-peer", "venituri bazate pe tehnologie", "strategia de monetizare"]
+lastmod: 2026-12-29
+description: "Rulează Honeygain cu Docker. Verifică limitele de dispozitive și înregistrarea, apoi oprește partajarea."
+tags: ["Honeygain", "Docker", "partajarea conexiunii la internet", "IP rezidențial", "lățime de bandă"]
 cover: "/img/cover/An_animated_illustration_depicting_a_person_connecting_their_internet.webp"
-coverAlt: "O ilustrație animată care înfățișează o persoană care își conectează routerul de internet la un teanc de bani, simbolizând câștigarea de bani prin partajarea internetului cu Honey Gain."
+coverAlt: "Ilustrație cu o persoană care conectează un router de internet la un teanc de bani."
 coverCaption: ""
 ---
 
-## Instalați Honey Gain: Câștigați venituri pasive prin partajarea Internetului dvs.
+Honeygain partajează conexiunea ta la internet cu clienții săi și îți creditează contul pentru traficul eligibil. Câștigurile variază în funcție de cererea din regiunea ta. Folosește imaginea Docker oficială pentru a porni un singur container, a verifica dacă Honeygain a înregistrat dispozitivul și a opri partajarea când dorești. [De ce variază câștigurile din Honeygain](https://support.honeygain.com/hc/en-us/articles/30688325839644-Why-do-my-earnings-change)
 
-Căutați modalități de a câștiga venituri pasive fără efort? Honey Gain vă oferă o oportunitate unică de a câștiga bani prin simpla partajare a conexiunii dvs. la internet. Devenind parte a rețelei Honey Gain, puteți transforma lățimea de bandă de internet nefolosită într-o sursă de venit. Fie că doriți să vă completați câștigurile existente sau să generați venituri suplimentare, Honey Gain vă oferă o modalitate simplă și convenabilă de a face acest lucru.
+## Platforme acceptate și limite privind numărul de dispozitive
 
-`Honey Gain lets you share your internet as a VPN service` și vă răsplătește pentru contribuția dumneavoastră. Este o platformă remarcabilă care vă permite să câștigați în medie 5 dolari pe lună pe nod, folosind IP-ul dvs. rezidențial. Cu toate acestea, este important să rețineți că procesul de plată poate fi complicat și este recomandabil să înțelegeți bine detaliile înainte de a vă decide să utilizați acest container.
+Imaginea oficială Honeygain rulează în containere Linux. Eticheta `latest` listează `linux/amd64`, `linux/386`, `linux/arm64` și `linux/arm/v7`. Verifică arhitectura sistemului pe care rulezi Docker înainte să descarci imaginea. Pe Windows sau macOS, folosește Docker Desktop cu containere Linux. Pe Raspberry Pi, verifică atât arhitectura sistemului de operare instalat, cât și pe cea a plăcii. [Imaginea oficială](https://hub.docker.com/r/honeygain/honeygain) · [Etichetele publicate pentru imagine](https://hub.docker.com/r/honeygain/honeygain/tags)
 
-Pentru a începe să utilizați Honey Gain și să începeți să câștigați venituri pasive, urmați instrucțiunile de instalare și configurare furnizate mai jos.
+Honeygain permite **un dispozitiv care partajează conexiunea pentru fiecare adresă IP publică** și **cel mult 10 dispozitive care partajează conexiunea simultan pe același cont**. Containerele și aplicațiile de pe aceeași conexiune se încadrează în aceeași limită. Rulează Honeygain doar pe o conexiune pe care ai permisiunea să o partajezi. [Limitele Honeygain privind numărul de dispozitive](https://support.honeygain.com/hc/en-us/articles/30688346556956-How-many-devices-can-I-use-and-how-do-I-manage-them)
 
-### Creați un cont Honey Gain:
-Creați un cont la [honeygain.com](https://r.honeygain.me/HONEY9149D)
+## Creează un cont Honeygain
 
-### Instalați Docker
+Creează un cont dacă nu ai deja unul. Containerul necesită adresa de e-mail a contului și o parolă Honeygain. Dacă te-ai înregistrat cu Google sau Facebook, setează mai întâi o parolă prin procedura de resetare Honeygain. [Înregistrează-te prin linkul nostru de recomandare](https://r.honeygain.me/HONEY9149D) · [Instrucțiuni de resetare a parolei Honeygain](https://support.honeygain.com/hc/en-us/articles/30688479726876-Can-t-log-in-Reset-your-password-or-use-social-login)
 
-Învățați [how to install docker](https://simeononsecurity.com/other/creating-profitable-low-powered-crypto-miners/#installing-docker)
+## Instalează Docker
 
-### Instalați containerul Docker:
-Modificați șirul cu e-mailul, parola și numele dispozitivului evident înainte de a-l lipi în terminal
+Instalează Docker Engine pe Linux sau Docker Desktop pe un sistem Windows ori macOS acceptat. Descarcă imaginea și citește condițiile înainte să le accepți. [Instrucțiuni de instalare Docker](https://docs.docker.com/get-started/get-docker/) · [Configurarea Honeygain cu Docker](https://support.honeygain.com/hc/en-us/articles/30688479267868-How-to-run-Honeygain-on-Docker)
+
 ```bash
-docker run --name honeygain -td honeygain/honeygain -tou-accept -email ACCOUNT_EMAIL -pass ACCOUNT_PASSWORD -device DEVICE_NAME
+docker pull honeygain/honeygain
+docker run --rm honeygain/honeygain -tou-get
 ```
-### Instrucțiuni alternative pentru Raspberry Pi
-- [How to install Honeygain on a Raspberry Pi with standard Raspberry Pi OS](https://www.reddit.com/r/Honeygain/comments/tj8vfa/how_to_install_honeygain_on_a_raspberry_pi_with/)
 
-### Tutorial video:
+## Pornește containerul
 
-{{< youtube id="Wd11M0nSy1k" >}}
+Dacă accepți condițiile, rulează blocul de mai jos în Bash. Înlocuiește `ACCOUNT_EMAIL` cu adresa ta de e-mail și `DEVICE_NAME` cu un nume pe care nu îl folosește niciun alt dispozitiv din cont. Introdu parola Honeygain când terminalul ți-o cere. Parola nu apare pe ecran. În acest exemplu, containerul rulează în fundal și nu repornește automat.
 
+```bash
+(
+  IFS= read -r -s -p 'Honeygain: ' HG_PASSWORD || exit 1
+  printf '\n'
+  docker run --detach --name honeygain honeygain/honeygain \
+    -tou-accept -email 'ACCOUNT_EMAIL' -pass "$HG_PASSWORD" -device 'DEVICE_NAME'
+)
+```
 
-## Concluzie
+Parola introdusă fără afișare nu apare în comanda pe care o tastezi. Docker stochează argumentele aplicației în configurația containerului. Oricine are acces să inspecteze acest container prin Docker are acces la aceste argumente. Folosește o parolă dedicată Honeygain și rulează Docker pe un sistem de încredere. Evită să incluzi date de autentificare sau rezultate ale inspectării care expun informații sensibile în scripturi, capturi de ecran și solicitări de asistență. [Documentația Docker pentru inspectare](https://docs.docker.com/engine/cli/formatting/)
 
-În concluzie, Honey Gain oferă o oportunitate atractivă de a câștiga un venit pasiv prin partajarea conexiunii tale la internet. Devenind parte a rețelei lor, puteți monetiza lățimea de bandă nefolosită și o puteți transforma într-o sursă consistentă de venituri. Cu toate acestea, este important să înțelegeți complexitatea procesului de plată și să evaluați cu atenție detaliile înainte de a decide să utilizați acest serviciu. Pentru a începe cu Honey Gain, urmați instrucțiunile de instalare și configurare furnizate și începeți călătoria către obținerea unui venit pasiv fără efort.
+## Confirmă înregistrarea dispozitivului
 
-Odată ce ați terminat, ar trebui să [Learn How to Secure Internet Sharing Applications](https://simeononsecurity.com/other/how-to-secure-internet-sharing-applications/)
+```bash
+docker ps --filter 'name=^/honeygain$'
+```
 
+Verifică dacă apare starea `Up` (în execuție). Autentifică-te în panoul Honeygain și caută în lista de dispozitive numele pe care l-ai introdus pentru `DEVICE_NAME`. Un container Docker în execuție nu confirmă în sine înregistrarea. Dacă dispozitivul lipsește, verifică local jurnalele containerului pentru erori de autentificare sau de rețea. Dacă Honeygain afișează `Network overused` (rețea utilizată excesiv), oprește celălalt dispozitiv Honeygain care partajează aceeași adresă IP publică înainte de a încerca din nou. [Panoul Honeygain](https://dashboard.honeygain.com/) · [Asistență pentru utilizarea excesivă a rețelei](https://support.honeygain.com/hc/en-us/articles/30688404694428-Error-Network-overused)
+
+```bash
+docker logs --tail 50 honeygain
+```
+
+## Oprește partajarea
+
+Oprește containerul și repetă verificarea stării de mai sus. În lista containerelor în execuție nu ar trebui să mai apară nicio intrare pentru Honeygain.
+
+```bash
+docker stop honeygain
+docker ps --filter 'name=^/honeygain$'
+```
+
+Dacă nu mai folosești această instalare, șterge containerul oprit pentru a elimina configurația salvată. Honeygain elimină din panou dispozitivele inactive după 14 zile. [Administrarea Honeygain cu Docker](https://support.honeygain.com/hc/en-us/articles/30688479267868-How-to-run-Honeygain-on-Docker) · [Politica de eliminare a dispozitivelor](https://support.honeygain.com/hc/en-us/articles/30688346556956-How-many-devices-can-I-use-and-how-do-I-manage-them)
+
+```bash
+docker rm honeygain
+```
+
+[Cum securizezi aplicațiile care partajează conexiunea la internet](https://simeononsecurity.com/other/how-to-secure-internet-sharing-applications/)

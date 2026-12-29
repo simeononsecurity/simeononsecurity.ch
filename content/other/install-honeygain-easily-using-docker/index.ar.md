@@ -1,76 +1,77 @@
 ---
-title: "قم بتثبيت Honey Gain: اكسب دخلاً سلبياً بمشاركة..."
+title: "كيفية تشغيل Honeygain باستخدام Docker"
 draft: false
 toc: true
 date: 2023-06-01
-description: تعرف على كيفية كسب دخل سلبي بسهولة من خلال مشاركة اتصال الإنترنت الخاص بك عبر Honey Gain، منصة تكافئك على مساهمتك.
-tags:
-- دخل سلبي
-- اكسب المال
-- مشاركة الإنترنت
-- Honey Gain
-- خدمة VPN
-- IP سكني
-- عملية الدفع
-- توليد الدخل
-- تكملة الأرباح
-- الإمكانات المطروحة
-- مساهمة الشبكة
-- الاقتصاد الرقمي
-- تحقيق الدخل من الإنترنت
-- دخل إضافي
-- إنترنت المنزل
-- اكسب مكافآت
-- مال سهل
-- استخدام الإنترنت
-- عرض النطاق غير المستخدم
-- مصدر دخل
-- عمل جانبي
-- الاستقلال المالي
-- العمل من المنزل
-- الكسب عبر الإنترنت
-- فرصة لكسب المال
-- أرباح سلبية
-- المشاركة الرقمية
-- شبكة نظير إلى نظير
-- دخل قائم على التكنولوجيا
-- استراتيجية تحقيق الدخل
-cover: /img/cover/An_animated_illustration_depicting_a_person_connecting_their_internet.webp
-coverAlt: رسم متحرك يصور شخصًا يربط جهاز التوجيه الخاص به بمكدس من النقود، يرمز إلى كسب المال من خلال مشاركة الإنترنت مع Honey Gain.
-coverCaption: ''
-lastmod: 2026-10-08
+lastmod: 2026-12-29
+description: "شغّل Honeygain باستخدام Docker. راجع حدود الأجهزة وتحقق من التسجيل وأوقف المشاركة."
+tags: ["Honeygain", "Docker", "مشاركة اتصال الإنترنت", "عنوان IP سكني", "عرض النطاق الترددي"]
+cover: "/img/cover/An_animated_illustration_depicting_a_person_connecting_their_internet.webp"
+coverAlt: "رسم توضيحي لشخص يوصل موجّه الإنترنت برزمة من النقود."
+coverCaption: ""
 ---
 
-## قم بتثبيت Honey Gain: اكسب دخلاً سلبياً بمشاركة الإنترنت الخاص بك
+يشارك Honeygain اتصالك بالإنترنت مع عملائه ويضيف رصيدًا إلى حسابك مقابل حركة البيانات المؤهلة. تتغير الأرباح تبعًا للطلب في منطقتك. استخدم صورة Docker الرسمية لتشغيل حاوية واحدة، وتحقق من تسجيل جهازك في Honeygain، وأوقف المشاركة متى شئت. [لماذا تتغير أرباح Honeygain](https://support.honeygain.com/hc/en-us/articles/30688325839644-Why-do-my-earnings-change)
 
-هل تبحث عن طرق لكسب دخل سلبي بسهولة؟ يوفر Honey Gain فرصة فريدة لكسب المال بمجرد مشاركة اتصال الإنترنت الخاص بك. من خلال الانضمام إلى شبكة Honey Gain، يمكنك تحويل عرض النطاق الترددي غير المستخدم إلى مصدر دخل. سواء كنت ترغب في تكملة أرباحك الحالية أو توليد دخل إضافي، يقدم Honey Gain طريقة بسيطة ومريحة لتحقيق ذلك.
+## المنصات المدعومة وحدود الأجهزة
 
-`Honey Gain lets you share your internet as a VPN service` ويكافئك على مساهمتك. إنها منصة رائعة تتيح لك كسب متوسط 5 دولارات شهريًا لكل نقطة باستخدام IP سكني. ومع ذلك، من المهم ملاحظة أن عملية الدفع قد تكون معقدة، ومن المستحسن فهم التفاصيل جيدًا قبل اتخاذ قرار استخدام هذا الحاوية.
+تعمل صورة Honeygain الرسمية في حاويات Linux. يسرد الوسم `latest` المعماريات `linux/amd64` و`linux/386` و`linux/arm64` و`linux/arm/v7`. تحقّق من معمارية المضيف الذي يشغّل Docker قبل سحب الصورة. على Windows أو macOS، استخدم Docker Desktop مع حاويات Linux. على Raspberry Pi، تحقّق من معمارية نظام التشغيل المثبّت إلى جانب معمارية اللوحة. [الصورة الرسمية](https://hub.docker.com/r/honeygain/honeygain) · [وسوم الصورة المنشورة](https://hub.docker.com/r/honeygain/honeygain/tags)
 
-للبدء مع Honey Gain وبدء كسب الدخل السلبي، اتبع تعليمات التثبيت والإعداد الموضحة أدناه.
+يسمح Honeygain بـ **جهاز واحد يشارك بنشاط لكل عنوان IP عام** و**بما يصل إلى 10 أجهزة تشارك في الوقت نفسه لكل حساب**. يسري الحد نفسه على الحاويات والتطبيقات التي تستخدم الاتصال نفسه. شغّل Honeygain على اتصال لديك إذن بمشاركته فقط. [حدود الأجهزة في Honeygain](https://support.honeygain.com/hc/en-us/articles/30688346556956-How-many-devices-can-I-use-and-how-do-I-manage-them)
 
-### أنشئ حساب Honey Gain:
-أنشئ حسابًا على [honeygain.com](https://r.honeygain.me/HONEY9149D)
+## إنشاء حساب Honeygain
 
-### تثبيت Docker
+أنشئ حسابًا إن لم يكن لديك حساب. تحتاج الحاوية إلى عنوان البريد الإلكتروني لحسابك وكلمة مرور Honeygain. إذا سجلت باستخدام Google أو Facebook، فعيّن كلمة مرور أولًا عبر إجراء إعادة تعيين كلمة المرور في Honeygain. [سجّل عبر رابط الإحالة الخاص بنا](https://r.honeygain.me/HONEY9149D) · [تعليمات إعادة تعيين كلمة مرور Honeygain](https://support.honeygain.com/hc/en-us/articles/30688479726876-Can-t-log-in-Reset-your-password-or-use-social-login)
 
-تعرف على [كيفية تثبيت docker](https://simeononsecurity.com/other/creating-profitable-low-powered-crypto-miners/#installing-docker).
+## تثبيت Docker
 
-### تثبيت الحاوية Docker:
-قم بتعديل السلسلة بالبريد الإلكتروني، كلمة المرور، واسم الجهاز الواضحين قبل لصقها في الطرفية
+ثبّت Docker Engine على Linux أو Docker Desktop على مضيف يعمل بإصدار مدعوم من Windows أو macOS. اسحب الصورة واقرأ الشروط قبل قبولها. [تعليمات تثبيت Docker](https://docs.docker.com/get-started/get-docker/) · [إعداد Honeygain على Docker](https://support.honeygain.com/hc/en-us/articles/30688479267868-How-to-run-Honeygain-on-Docker)
+
 ```bash
-docker run --name honeygain -td honeygain/honeygain -tou-accept -email ACCOUNT_EMAIL -pass ACCOUNT_PASSWORD -device DEVICE_NAME
+docker pull honeygain/honeygain
+docker run --rm honeygain/honeygain -tou-get
 ```
-### تعليمات بديلة لـ Raspberry Pi
-- [كيفية تثبيت Honeygain على Raspberry Pi بنظام Raspberry Pi OS القياسي](https://www.reddit.com/r/Honeygain/comments/tj8vfa/how_to_install_honeygain_on_a_raspberry_pi_with/)
 
-### فيديو تعليمي:
+## تشغيل الحاوية
 
-{{< youtube id="Wd11M0nSy1k" >}}
+إذا وافقت على الشروط، فنفّذ كتلة الأوامر أدناه في Bash. استبدل `ACCOUNT_EMAIL` بعنوان بريدك الإلكتروني و`DEVICE_NAME` باسم لا يستخدمه أي جهاز آخر في حسابك. أدخل كلمة مرور Honeygain عند ظهور مطالبة الإدخال المخفي. يشغّل هذا المثال الحاوية في الخلفية دون إعادة تشغيل تلقائية.
 
+```bash
+(
+  IFS= read -r -s -p 'Honeygain: ' HG_PASSWORD || exit 1
+  printf '\n'
+  docker run --detach --name honeygain honeygain/honeygain \
+    -tou-accept -email 'ACCOUNT_EMAIL' -pass "$HG_PASSWORD" -device 'DEVICE_NAME'
+)
+```
 
-## الخلاصة 
+تتيح لك مطالبة الإدخال المخفي كتابة الأمر دون تضمين كلمة المرور نفسها فيه. مع ذلك، يخزّن Docker وسائط التطبيق في إعدادات الحاوية، ويطّلع عليها كل من يملك صلاحية فحص هذه الحاوية عبر Docker. استخدم كلمة مرور خاصة بحساب Honeygain ومضيف Docker موثوقًا. لا تُدرج بيانات الاعتماد أو مخرجات الفحص التي لم تُحجب منها المعلومات الحساسة في النصوص البرمجية أو لقطات الشاشة أو تذاكر الدعم. [وثائق فحص Docker](https://docs.docker.com/engine/cli/formatting/)
 
-في الختام، يقدم Honey Gain فرصة جذابة لكسب دخل سلبي من خلال مشاركة اتصال الإنترنت الخاص بك. بانضمامك إلى شبكتهم، يمكنك تحقيق الدخل من عرض النطاق الترددي غير المستخدم وتحويله إلى مصدر دخل ثابت. ومع ذلك، من المهم فهم تعقيدات عملية الدفع وتقييم التفاصيل بعناية قبل اتخاذ قرار استخدام هذه الخدمة. للبدء مع Honey Gain، اتبع تعليمات التثبيت والإعداد المقدمة وابدأ رحلتك نحو كسب دخل سلبي بسهولة.
+## تأكيد تسجيل الجهاز
 
-بمجرد الانتهاء، يجب أن [تعرف كيفية تأمين تطبيقات مشاركة الإنترنت](https://simeononsecurity.com/other/how-to-secure-internet-sharing-applications/)
+```bash
+docker ps --filter 'name=^/honeygain$'
+```
+
+تحقّق من ظهور الحالة `Up` (قيد التشغيل). سجّل الدخول إلى لوحة تحكم Honeygain وابحث في قائمة الأجهزة عن الاسم المطابق تمامًا للقيمة `DEVICE_NAME`. تشغيل حاوية Docker وحده لا يؤكد التسجيل. إذا لم تجد الجهاز، افحص سجلات الحاوية محليًا بحثًا عن أخطاء تسجيل الدخول أو الشبكة. إذا أظهر Honeygain الرسالة `Network overused` (تجاوز حد استخدام الشبكة)، فأوقف جهاز Honeygain الآخر الذي يشارك عبر عنوان IP العام نفسه قبل إعادة المحاولة. [لوحة تحكم Honeygain](https://dashboard.honeygain.com/) · [المساعدة في حل مشكلة تجاوز حد استخدام الشبكة](https://support.honeygain.com/hc/en-us/articles/30688404694428-Error-Network-overused)
+
+```bash
+docker logs --tail 50 honeygain
+```
+
+## إيقاف المشاركة
+
+أوقف الحاوية ثم أعد تشغيل أمر التحقق من الحالة أعلاه. يُفترض ألا يظهر أي صف لـ Honeygain في قائمة الحاويات قيد التشغيل.
+
+```bash
+docker stop honeygain
+docker ps --filter 'name=^/honeygain$'
+```
+
+إذا انتهيت من استخدام هذا الإعداد، فأزل الحاوية المتوقفة للتخلّص من إعداداتها المحفوظة. يزيل Honeygain الأجهزة غير النشطة من لوحة التحكم بعد 14 يومًا. [إدارة Honeygain على Docker](https://support.honeygain.com/hc/en-us/articles/30688479267868-How-to-run-Honeygain-on-Docker) · [سياسة إزالة الأجهزة](https://support.honeygain.com/hc/en-us/articles/30688346556956-How-many-devices-can-I-use-and-how-do-I-manage-them)
+
+```bash
+docker rm honeygain
+```
+
+[كيفية تأمين تطبيقات مشاركة اتصال الإنترنت](https://simeononsecurity.com/other/how-to-secure-internet-sharing-applications/)

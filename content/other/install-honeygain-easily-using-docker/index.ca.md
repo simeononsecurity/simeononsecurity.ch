@@ -1,76 +1,77 @@
 ---
-title: "Instal·la Honey Gain: Guanya ingressos passius compartint el teu..."
+title: "Com executar Honeygain amb Docker"
 draft: false
 toc: true
 date: 2023-06-01
-description: Aprèn com guanyar ingressos passius sense esforç compartint la teva connexió a internet a través de Honey Gain, una plataforma que et recompensa per la teva contribució.
-tags:
-- ingressos passius
-- guanyar diners
-- compartir internet
-- Honey Gain
-- servei VPN
-- IP residencial
-- procés de pagament
-- generació d'ingressos
-- complementar ingressos
-- potencial alliberat
-- contribució a la xarxa
-- economia digital
-- monetitzar internet
-- ingressos extra
-- internet domèstic
-- guanyar recompenses
-- diners fàcils
-- ús d'internet
-- ample de banda no utilitzat
-- flux d'ingressos
-- activitat paral·lela
-- independència financera
-- treballar des de casa
-- guanys en línia
-- oportunitat de fer diners
-- ingressos passius
-- compartició digital
-- xarxa peer-to-peer
-- ingressos basats en tecnologia
-- estratègia de monetització
-cover: /img/cover/An_animated_illustration_depicting_a_person_connecting_their_internet.webp
-coverAlt: Una il·lustració animada que mostra una persona connectant el seu router d'internet a una pila de diners, simbolitzant guanyar diners compartint internet amb Honey Gain.
-coverCaption: ''
-lastmod: 2026-10-08
+lastmod: 2026-12-29
+description: "Executa Honeygain amb Docker. Consulta els límits de dispositius, verifica el registre i deixa de compartir."
+tags: ["Honeygain", "Docker", "compartició d’Internet", "IP residencial", "amplada de banda"]
+cover: "/img/cover/An_animated_illustration_depicting_a_person_connecting_their_internet.webp"
+coverAlt: "Il·lustració d’una persona que connecta un encaminador d’Internet a una pila de diners."
+coverCaption: ""
 ---
 
-## Instal·la Honey Gain: Guanya ingressos passius compartint la teva internet
+Honeygain comparteix la teva connexió a Internet amb els seus clients i abona al teu compte l’import corresponent al trànsit que compleix els requisits. Els ingressos varien segons la demanda a la teva regió. Fes servir la imatge oficial de Docker per iniciar un únic contenidor, comprovar que Honeygain ha registrat el dispositiu i deixar de compartir la connexió quan vulguis. [Per què varien els ingressos de Honeygain](https://support.honeygain.com/hc/en-us/articles/30688325839644-Why-do-my-earnings-change)
 
-Busques maneres de guanyar ingressos passius sense esforç? Honey Gain ofereix una oportunitat única per fer diners simplement compartint la teva connexió a internet. Formant part de la xarxa de Honey Gain, pots convertir l'ample de banda no utilitzat en una font d'ingressos. Tant si vols complementar els teus ingressos actuals com generar ingressos addicionals, Honey Gain ofereix una manera senzilla i còmoda de fer-ho.
+## Plataformes compatibles i límits de dispositius
 
-`Honey Gain lets you share your internet as a VPN service` i et recompensa per la teva contribució. És una plataforma remarcable que et permet guanyar una mitjana de 5 $ al mes per node utilitzant la teva IP residencial. Tot i això, és important tenir en compte que el procés de pagament pot ser complicat, i és recomanable entendre bé els detalls abans de decidir utilitzar aquest contenidor.
+La imatge oficial de Honeygain funciona en contenidors Linux. L’etiqueta `latest` inclou `linux/amd64`, `linux/386`, `linux/arm64` i `linux/arm/v7`. Comprova l’arquitectura de l’equip que executa Docker abans de baixar la imatge. A Windows o macOS, fes servir Docker Desktop amb contenidors Linux. Si fas servir una Raspberry Pi, comprova tant l’arquitectura del sistema operatiu instal·lat com la de la placa. [Imatge oficial](https://hub.docker.com/r/honeygain/honeygain) · [Etiquetes publicades de la imatge](https://hub.docker.com/r/honeygain/honeygain/tags)
 
-Per començar amb Honey Gain i començar a guanyar ingressos passius, segueix les instruccions d'instal·lació i configuració que es proporcionen a continuació.
+Honeygain permet **un dispositiu que comparteixi la connexió per cada adreça IP pública** i **fins a 10 dispositius que comparteixin la connexió alhora per compte**. Els contenidors i les aplicacions de la mateixa connexió estan subjectes al mateix límit. Executa Honeygain només en una connexió que tinguis permís per compartir. [Límits de dispositius de Honeygain](https://support.honeygain.com/hc/en-us/articles/30688346556956-How-many-devices-can-I-use-and-how-do-I-manage-them)
 
-### Crea un compte a Honey Gain:
-Crea un compte a [honeygain.com](https://r.honeygain.me/HONEY9149D)
+## Crea un compte de Honeygain
 
-### Instal·la Docker
+Crea un compte si encara no en tens. El contenidor necessita l’adreça electrònica del compte i una contrasenya de Honeygain. Si t’has registrat amb Google o Facebook, estableix primer una contrasenya amb el procediment de restabliment de Honeygain. [Registra’t amb el nostre enllaç de recomanació](https://r.honeygain.me/HONEY9149D) · [Instruccions per restablir la contrasenya de Honeygain](https://support.honeygain.com/hc/en-us/articles/30688479726876-Can-t-log-in-Reset-your-password-or-use-social-login)
 
-Aprèn [com instal·lar docker](https://simeononsecurity.com/other/creating-profitable-low-powered-crypto-miners/#installing-docker).
+## Instal·la Docker
 
-### Instal·la el contenidor Docker:
-Modifica la cadena amb l'email, contrasenya i nom del dispositiu evidents abans de enganxar-la al terminal
+Instal·la Docker Engine a Linux o Docker Desktop en un equip compatible amb Windows o macOS. Baixa la imatge i llegeix les condicions abans d’acceptar-les. [Instruccions per instal·lar Docker](https://docs.docker.com/get-started/get-docker/) · [Configuració de Honeygain amb Docker](https://support.honeygain.com/hc/en-us/articles/30688479267868-How-to-run-Honeygain-on-Docker)
+
 ```bash
-docker run --name honeygain -td honeygain/honeygain -tou-accept -email ACCOUNT_EMAIL -pass ACCOUNT_PASSWORD -device DEVICE_NAME
+docker pull honeygain/honeygain
+docker run --rm honeygain/honeygain -tou-get
 ```
-### Instruccions alternatives per a Raspberry Pi
-- [Com instal·lar Honeygain en un Raspberry Pi amb el sistema operatiu estàndard Raspberry Pi OS](https://www.reddit.com/r/Honeygain/comments/tj8vfa/how_to_install_honeygain_on_a_raspberry_pi_with/)
 
-### Tutorial en vídeo:
+## Inicia el contenidor
 
-{{< youtube id="Wd11M0nSy1k" >}}
+Si acceptes les condicions, executa el bloc següent a Bash. Substitueix `ACCOUNT_EMAIL` per la teva adreça electrònica i `DEVICE_NAME` per un nom que no tingui cap altre dispositiu del teu compte. Introdueix la contrasenya de Honeygain quan se’t demani. No es mostrarà quan l’escriguis. L’exemple s’executa en segon pla i no es reinicia automàticament.
 
+```bash
+(
+  IFS= read -r -s -p 'Honeygain: ' HG_PASSWORD || exit 1
+  printf '\n'
+  docker run --detach --name honeygain honeygain/honeygain \
+    -tou-accept -email 'ACCOUNT_EMAIL' -pass "$HG_PASSWORD" -device 'DEVICE_NAME'
+)
+```
 
-## Conclusió 
+La introducció oculta evita que la contrasenya aparegui a l’ordre que escrius. Docker desa els arguments de l’aplicació a la configuració del contenidor. Qualsevol persona amb accés per inspeccionar aquest contenidor amb Docker té accés a aquests arguments. Fes servir una contrasenya exclusiva de Honeygain i executa Docker en un equip de confiança. No incloguis credencials ni resultats d’inspecció amb dades sensibles visibles en scripts, captures de pantalla o sol·licituds d’assistència. [Documentació d’inspecció de Docker](https://docs.docker.com/engine/cli/formatting/)
 
-En conclusió, Honey Gain ofereix una oportunitat atractiva per guanyar ingressos passius compartint la teva connexió a internet. Formant part de la seva xarxa, pots monetitzar l'ample de banda no utilitzat i convertir-lo en una font constant d'ingressos. Tot i això, és important entendre les complexitats del procés de pagament i avaluar detingudament els detalls abans de decidir utilitzar aquest servei. Per començar amb Honey Gain, segueix les instruccions d'instal·lació i configuració proporcionades i inicia el teu camí cap a guanyar ingressos passius sense esforç.
+## Confirma el registre del dispositiu
 
-Un cop acabis, hauries de [Aprendre com assegurar les aplicacions de compartició d'internet](https://simeononsecurity.com/other/how-to-secure-internet-sharing-applications/)
+```bash
+docker ps --filter 'name=^/honeygain$'
+```
+
+Comprova que aparegui l’estat `Up` (en execució). Inicia la sessió al tauler de Honeygain i cerca a la llista de dispositius el nom que has introduït per a `DEVICE_NAME`. El fet que el contenidor de Docker estigui en execució no confirma el registre. Si el dispositiu no hi apareix, consulta els registres del contenidor a l’equip local per detectar errors d’inici de sessió o de xarxa. Si Honeygain mostra `Network overused` (ús excessiu de la xarxa), atura l’altre dispositiu de Honeygain que comparteix la mateixa IP pública abans de tornar-ho a provar. [Tauler de Honeygain](https://dashboard.honeygain.com/) · [Ajuda sobre l’ús excessiu de la xarxa](https://support.honeygain.com/hc/en-us/articles/30688404694428-Error-Network-overused)
+
+```bash
+docker logs --tail 50 honeygain
+```
+
+## Deixa de compartir la connexió
+
+Atura el contenidor i torna a executar la comprovació d’estat anterior. A la llista de contenidors en execució no hi hauria d’haver cap fila de Honeygain.
+
+```bash
+docker stop honeygain
+docker ps --filter 'name=^/honeygain$'
+```
+
+Si ja no necessites aquesta instal·lació, elimina el contenidor aturat per descartar la configuració desada. Honeygain elimina del tauler els dispositius inactius al cap de 14 dies. [Gestió de Honeygain amb Docker](https://support.honeygain.com/hc/en-us/articles/30688479267868-How-to-run-Honeygain-on-Docker) · [Política d’eliminació de dispositius](https://support.honeygain.com/hc/en-us/articles/30688346556956-How-many-devices-can-I-use-and-how-do-I-manage-them)
+
+```bash
+docker rm honeygain
+```
+
+[Com protegir les aplicacions que comparteixen la connexió a Internet](https://simeononsecurity.com/other/how-to-secure-internet-sharing-applications/)

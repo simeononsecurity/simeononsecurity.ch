@@ -1,46 +1,77 @@
 ---
-title: "ハニーゲインをインストールする：インターネットを共有することで受動的な収入を得る"
+title: "Docker で Honeygain を実行する方法"
 draft: false
 toc: true
 date: 2023-06-01
-description: "貢献度に応じて報酬が支払われるプラットフォーム「Honey Gain」を通じて、インターネット接続を共有することで楽に受動的な収入を得る方法をご紹介します。"
-tags: ["パッシブインカム", "金を稼ぐ", "インターネット共有", "ハニーゲイン", "VPNサービス", "レジデンシャルIP", "払出処理", "インカムジェネレーション", "ほじょりえき", "いんかん", "ネットワーク貢献", "デジタル経済", "インターネットでマネタイズ", "ふくしゅうにゅう", "ホームインターネット", "報奨金を得る", "ぼろ儲け", "インターネット利用状況", "未使用帯域幅", "入りの流れ", "サイドハックル", "経済的自立", "在宅ワーク", "オンライン・アーニング", "金もうけ", "受動的利益", "デジタル共有", "ピアツーピアネットワーク", "技術所得", "マネタイズ戦略"]
+lastmod: 2026-12-29
+description: "Docker で Honeygain を実行し、端末数の上限と登録を確認します。必要に応じて共有を停止する手順も紹介します。"
+tags: ["Honeygain", "Docker", "インターネット接続の共有", "家庭用回線の IP アドレス", "帯域幅"]
 cover: "/img/cover/An_animated_illustration_depicting_a_person_connecting_their_internet.webp"
-coverAlt: "ハニーゲインとのインターネット共有でお金を稼ぐことを象徴する、インターネットルーターと札束をつなぐ人を描いたアニメーションイラストです。"
+coverAlt: "インターネット用のルーターを紙幣の束につなぐ人のイラスト。"
 coverCaption: ""
 ---
 
-## Install Honey Gain：インターネットを共有することで受動的な収入を得る
+Honeygain は、あなたのインターネット接続を顧客と共有し、対象となる通信量に応じてアカウントに報酬を加算します。報酬は地域の需要によって変わります。公式 Docker イメージでコンテナを 1 つ起動し、Honeygain に端末が登録されたことを確認します。共有は必要なときに停止できます。 [Honeygain の報酬が変動する理由](https://support.honeygain.com/hc/en-us/articles/30688325839644-Why-do-my-earnings-change)
 
-受動的な収入を得るための方法をお探しですか？ハニーゲインは、あなたのインターネット接続を共有するだけで、お金を稼ぐことができるユニークな機会を提供します。ハニーゲインのネットワークに参加することで、あなたの使っていないインターネットの帯域幅を収入源にすることができます。既存の収入を補うにせよ、追加収入を得るにせよ、ハニーゲインはシンプルで便利な方法を提供しています。
+## 対応環境と端末数の上限
 
-`Honey Gain lets you share your internet as a VPN service`を提供し、貢献度に応じて報酬を得ることができます。居住用IPを利用して1ノードあたり月平均5ドルの報酬を得ることができる注目のプラットフォームです。ただし、支払いプロセスが複雑な場合があるので、このコンテナの利用を決定する前に、詳細を十分に理解することが望ましいことに留意する必要があります。
+Honeygain の公式イメージは Linux コンテナで動作します。`latest` タグには `linux/amd64`、`linux/386`、`linux/arm64`、`linux/arm/v7` が掲載されています。イメージを取得する前に、Docker ホストのアーキテクチャを確認してください。Windows または macOS では、Docker Desktop を Linux コンテナモードで使用します。Raspberry Pi では、ボードとインストール済みの OS の両方のアーキテクチャを確認してください。 [公式イメージ](https://hub.docker.com/r/honeygain/honeygain) · [公開されているイメージタグ](https://hub.docker.com/r/honeygain/honeygain/tags)
 
-ハニーゲインの利用を開始し、受動的な収入を得るには、以下に提供されるインストールと設定の手順に従ってください。
+Honeygain で共有できるのは、**グローバル IP アドレスごとに稼働中の端末 1 台**、かつ**1 アカウントにつき同時に最大 10 台**です。同じ回線を使うコンテナとアプリには、共通の上限が適用されます。Honeygain は共有の許可を得た回線でのみ実行してください。 [Honeygain の端末数制限](https://support.honeygain.com/hc/en-us/articles/30688346556956-How-many-devices-can-I-use-and-how-do-I-manage-them)
 
-### ハニーゲインアカウントを作成する：
-でアカウントを作成します。 [honeygain.com](https://r.honeygain.me/HONEY9149D)
+## Honeygain アカウントを作成する
 
-### Dockerのインストール
+アカウントを持っていない場合は作成してください。コンテナにはアカウントのメールアドレスと Honeygain のパスワードが必要です。Google または Facebook で登録した場合は、Honeygain のパスワード再設定手続きを使って先にパスワードを設定してください。 [当サイトの紹介リンクから登録](https://r.honeygain.me/HONEY9149D) · [Honeygain のパスワード再設定手順](https://support.honeygain.com/hc/en-us/articles/30688479726876-Can-t-log-in-Reset-your-password-or-use-social-login)
 
-学ぶ [how to install docker](https://simeononsecurity.com/other/creating-profitable-low-powered-crypto-miners/#installing-docker)
+## Docker をインストールする
 
-### Docker Containerをインストールします：
-端末に貼り付ける前に、メール、パスワード、端末名で文字列を修正する。
+Linux には Docker Engine を、対応する Windows または macOS ホストには Docker Desktop をインストールします。イメージを取得し、利用規約に同意する前に内容を確認してください。 [Docker のインストール手順](https://docs.docker.com/get-started/get-docker/) · [Docker での Honeygain の設定方法](https://support.honeygain.com/hc/en-us/articles/30688479267868-How-to-run-Honeygain-on-Docker)
+
 ```bash
-docker run --name honeygain -td honeygain/honeygain -tou-accept -email ACCOUNT_EMAIL -pass ACCOUNT_PASSWORD -device DEVICE_NAME
+docker pull honeygain/honeygain
+docker run --rm honeygain/honeygain -tou-get
 ```
-### Raspberry Pi用代替説明書
-- [How to install Honeygain on a Raspberry Pi with standard Raspberry Pi OS](https://www.reddit.com/r/Honeygain/comments/tj8vfa/how_to_install_honeygain_on_a_raspberry_pi_with/)
 
-### ビデオチュートリアル
+## コンテナを起動する
 
-{{< youtube id="Wd11M0nSy1k" >}}
+利用規約に同意する場合は、次のコードブロックを Bash で実行します。`ACCOUNT_EMAIL` を自分のメールアドレスに、`DEVICE_NAME` を同じアカウントでまだ使っていない端末名に置き換えてください。入力内容が表示されないプロンプトで Honeygain のパスワードを入力します。この例ではバックグラウンドで実行し、自動再起動は行いません。
 
+```bash
+(
+  IFS= read -r -s -p 'Honeygain: ' HG_PASSWORD || exit 1
+  printf '\n'
+  docker run --detach --name honeygain honeygain/honeygain \
+    -tou-accept -email 'ACCOUNT_EMAIL' -pass "$HG_PASSWORD" -device 'DEVICE_NAME'
+)
+```
 
-## 結論
+非表示入力を使うため、手入力するコマンドにパスワードの文字列は含まれません。ただし、Docker はアプリケーションの引数をコンテナの設定に保存します。Docker でこのコンテナを検査できる権限があれば、その引数を読み取れます。Honeygain 専用のパスワードと信頼できる Docker ホストを使ってください。認証情報や機密情報を伏せていない設定の確認結果を、スクリプト、スクリーンショット、サポートへの問い合わせに含めないでください。 [Docker の設定確認に関するドキュメント](https://docs.docker.com/engine/cli/formatting/)
 
-結論として、Honey Gainはインターネット接続を共有することで受動的な収入を得ることができる魅力的な機会を提供しています。ハニーゲインのネットワークの一員となることで、未使用の帯域幅を収益化し、安定した収入源にすることができます。しかし、このサービスの利用を決定する前に、支払いプロセスの複雑さを理解し、詳細を慎重に評価することが重要です。ハニーゲインを始めるには、提供されたインストールとセットアップの指示に従って、楽に受動的な収入を得るための旅を始めてください。
+## 端末の登録を確認する
 
-完了したら、次のことを行ってください。 [Learn How to Secure Internet Sharing Applications](https://simeononsecurity.com/other/how-to-secure-internet-sharing-applications/)
+```bash
+docker ps --filter 'name=^/honeygain$'
+```
 
+状態が `Up`（稼働中）と表示されることを確認します。Honeygain のダッシュボードにサインインし、端末一覧で `DEVICE_NAME` に指定した名前と完全に一致する端末名を探します。Docker コンテナの稼働だけでは、端末が登録されたかどうかは確認できません。端末が表示されない場合は、ローカルでコンテナログを確認し、サインインやネットワークのエラーを探します。Honeygain に `Network overused`（ネットワークの利用上限超過）と表示されたら、同じグローバル IP アドレスで共有中の別の Honeygain 端末を停止してから、再度試してください。 [Honeygain のダッシュボード](https://dashboard.honeygain.com/) · [ネットワークの利用上限エラーへの対処](https://support.honeygain.com/hc/en-us/articles/30688404694428-Error-Network-overused)
+
+```bash
+docker logs --tail 50 honeygain
+```
+
+## 共有を停止する
+
+コンテナを停止し、先ほどの状態確認をもう一度実行します。稼働中のコンテナ一覧から Honeygain の行が消えているはずです。
+
+```bash
+docker stop honeygain
+docker ps --filter 'name=^/honeygain$'
+```
+
+この構成を今後使わない場合は、停止したコンテナを削除して保存済みの設定を破棄します。Honeygain は端末が非アクティブになってから 14 日後に、その端末をダッシュボードから削除します。 [Docker での Honeygain の管理方法](https://support.honeygain.com/hc/en-us/articles/30688479267868-How-to-run-Honeygain-on-Docker) · [端末の削除ポリシー](https://support.honeygain.com/hc/en-us/articles/30688346556956-How-many-devices-can-I-use-and-how-do-I-manage-them)
+
+```bash
+docker rm honeygain
+```
+
+[インターネット接続を共有するアプリを安全に使う方法](https://simeononsecurity.com/other/how-to-secure-internet-sharing-applications/)

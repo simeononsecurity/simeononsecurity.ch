@@ -170,6 +170,11 @@ publisher through YouTube's public `oembed` endpoint with the watch URL as the
 video identity, not playback or the accuracy of its claims. Omit `uploadDate`
 unless another verified source supplies it.
 
+When refreshing an existing article, recheck any retained tutorial video. If
+the public watch page explicitly reports the video unavailable and oEmbed also
+returns Not Found, remove the embed and its introduction from each locale.
+Keep the verified written procedure in the article.
+
 For articles based on supplied transcripts, replace truncated source URLs with
 verified canonical pages. Attribute memory-fit estimates to their original source
 when exact model-file revisions or runtime settings are unavailable. Keep those
