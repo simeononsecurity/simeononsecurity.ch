@@ -145,6 +145,8 @@ Principais recursos:
 
 Consulte o [site oficial](https://www.cgsecurity.org/wiki/PhotoRec) para informações e download.
 
+Se um dispositivo USB apresentar erros de leitura, crie uma imagem antes de procurar arquivos. Siga o [guia para recuperar arquivos de um dispositivo USB com falhas usando o GNU ddrescue](/articles/recover-failing-usb-drive-ddrescue/).
+
 ______
 
 ## Ferramentas para Android, câmera Tesla e iPhone

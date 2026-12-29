@@ -145,6 +145,8 @@ Najważniejsze funkcje:
 
 Więcej informacji i pliki do pobrania znajdziesz na [oficjalnej stronie](https://www.cgsecurity.org/wiki/PhotoRec).
 
+Jeśli pamięć USB zgłasza błędy odczytu, utwórz jej obraz przed szukaniem plików. Skorzystaj z [instrukcji odzyskiwania plików z uszkodzonej pamięci USB przy użyciu GNU ddrescue](/articles/recover-failing-usb-drive-ddrescue/).
+
 ______
 
 ## Narzędzia dla Androida, kamery Tesla i iPhone’a

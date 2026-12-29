@@ -145,6 +145,8 @@ ______
 
 للمعلومات والتنزيل، زر [الموقع الرسمي](https://www.cgsecurity.org/wiki/PhotoRec).
 
+إذا ظهرت أخطاء قراءة في وحدة USB، أنشئ صورة لها قبل فحصها بحثًا عن الملفات. اتبع [دليل استعادة الملفات من وحدة USB متعطلة باستخدام GNU ddrescue](/articles/recover-failing-usb-drive-ddrescue/).
+
 ______
 
 ## أدوات لهواتف Android وكاميرات Tesla وiPhone

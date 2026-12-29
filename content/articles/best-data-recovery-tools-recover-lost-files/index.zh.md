@@ -145,6 +145,8 @@ ______
 
 详情和下载请访问[官方网站](https://www.cgsecurity.org/wiki/PhotoRec)。
 
+如果 U 盘出现读取错误，请先制作镜像，再扫描文件。参阅[使用 GNU ddrescue 从故障 U 盘恢复文件的指南](/articles/recover-failing-usb-drive-ddrescue/)。
+
 ______
 
 ## Android、Tesla 行车记录仪和 iPhone 工具

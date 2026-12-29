@@ -145,6 +145,8 @@ Wichtige Funktionen:
 
 Weitere Informationen und Downloads findest du auf der [offiziellen Website](https://www.cgsecurity.org/wiki/PhotoRec).
 
+Wenn ein USB-Stick Lesefehler meldet, erstelle zuerst ein Abbild und suche darin nach Dateien. Die [Anleitung zur Datenrettung von fehlerhaften USB-Sticks mit GNU ddrescue](/articles/recover-failing-usb-drive-ddrescue/) zeigt die Schritte.
+
 ______
 
 ## Tools für Android, Tesla-Dashcam und iPhone

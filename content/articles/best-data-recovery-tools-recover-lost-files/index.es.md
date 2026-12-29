@@ -145,6 +145,8 @@ Funciones principales:
 
 Consulta información y descargas en el [sitio oficial](https://www.cgsecurity.org/wiki/PhotoRec).
 
+Si una memoria USB da errores de lectura, crea una imagen antes de buscar archivos. Sigue la [guía para recuperar archivos de una memoria USB que falla con GNU ddrescue](/articles/recover-failing-usb-drive-ddrescue/).
+
 ______
 
 ## Herramientas para Android, cámara Tesla e iPhone

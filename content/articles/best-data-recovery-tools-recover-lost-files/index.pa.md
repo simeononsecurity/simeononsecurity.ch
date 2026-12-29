@@ -145,6 +145,8 @@ ______
 
 ਵੇਰਵੇ ਅਤੇ ਡਾਊਨਲੋਡ ਲਈ [ਅਧਿਕਾਰਤ ਵੈੱਬਸਾਈਟ](https://www.cgsecurity.org/wiki/PhotoRec) ਵੇਖੋ।
 
+ਜੇ USB ਡਰਾਈਵ ਪੜ੍ਹਨ ਵੇਲੇ ਗਲਤੀਆਂ ਦਿਖਾਏ, ਤਾਂ ਫ਼ਾਈਲਾਂ ਲੱਭਣ ਤੋਂ ਪਹਿਲਾਂ ਉਸ ਦੀ ਇਮੇਜ ਬਣਾਓ। [GNU ddrescue ਨਾਲ ਖ਼ਰਾਬ ਹੋ ਰਹੀ USB ਡਰਾਈਵ ਤੋਂ ਫ਼ਾਈਲਾਂ ਮੁੜ ਪ੍ਰਾਪਤ ਕਰਨ ਦੀ ਗਾਈਡ](/articles/recover-failing-usb-drive-ddrescue/) ਵੇਖੋ।
+
 ______
 
 ## Android, Tesla ਕੈਮਰਾ ਅਤੇ iPhone ਲਈ ਟੂਲ

@@ -145,6 +145,8 @@ Funcions principals:
 
 Trobaràs informació i descàrregues al [lloc web oficial](https://www.cgsecurity.org/wiki/PhotoRec).
 
+Si una memòria USB dona errors de lectura, crea’n una imatge abans de cercar-hi fitxers. Segueix la [guia per recuperar fitxers d’una memòria USB que falla amb GNU ddrescue](/articles/recover-failing-usb-drive-ddrescue/).
+
 ______
 
 ## Eines per a Android, càmera Tesla i iPhone

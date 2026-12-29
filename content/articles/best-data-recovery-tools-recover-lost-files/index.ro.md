@@ -145,6 +145,8 @@ Funcții principale:
 
 Pentru detalii și descărcare, vizitează [site-ul oficial](https://www.cgsecurity.org/wiki/PhotoRec).
 
+Dacă o unitate USB dă erori de citire, creează o imagine a acesteia înainte să cauți fișiere. Urmează [ghidul de recuperare a fișierelor de pe o unitate USB defectă cu GNU ddrescue](/articles/recover-failing-usb-drive-ddrescue/).
+
 ______
 
 ## Instrumente pentru Android, camera Tesla și iPhone

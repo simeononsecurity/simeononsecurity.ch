@@ -145,6 +145,8 @@ ______
 
 詳細とダウンロードは[公式サイト](https://www.cgsecurity.org/wiki/PhotoRec)をご覧ください。
 
+USBメモリで読み取りエラーが出たら、ファイルを探す前にイメージを作成します。[GNU ddrescueで故障しかけたUSBメモリからファイルを復旧する手順](/articles/recover-failing-usb-drive-ddrescue/)を参照してください。
+
 ______
 
 ## Android、Teslaカメラ、iPhone向けツール

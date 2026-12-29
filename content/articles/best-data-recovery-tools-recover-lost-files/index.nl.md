@@ -145,6 +145,8 @@ Belangrijke functies:
 
 Meer informatie en downloads vind je op de [officiële website](https://www.cgsecurity.org/wiki/PhotoRec).
 
+Geeft een USB-stick leesfouten? Maak dan eerst een schijfkopie voordat je naar bestanden zoekt. Volg de [gids voor bestandsherstel van een defecte USB-stick met GNU ddrescue](/articles/recover-failing-usb-drive-ddrescue/).
+
 ______
 
 ## Tools voor Android-telefoons, Tesla-dashcam en iPhone

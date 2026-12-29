@@ -145,6 +145,8 @@ Key features of PhotoRec include:
 
 You can find more information about PhotoRec and download the software from their [official website](https://www.cgsecurity.org/wiki/PhotoRec).
 
+If a USB drive returns read errors, image it before scanning for files. Follow the [GNU ddrescue walkthrough for a failing USB drive](/articles/recover-failing-usb-drive-ddrescue/).
+
 ______
 
 ## Best Data Recovery Tools for Android Phone, Deleted Tesla Dash Cam Files, and iPhone

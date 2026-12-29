@@ -145,6 +145,8 @@ Funzioni principali:
 
 Trovi informazioni e download sul [sito ufficiale](https://www.cgsecurity.org/wiki/PhotoRec).
 
+Se una chiavetta USB dà errori di lettura, creane un’immagine prima di cercare i file. Segui la [guida al recupero dei file da una chiavetta USB difettosa con GNU ddrescue](/articles/recover-failing-usb-drive-ddrescue/).
+
 ______
 
 ## Strumenti per Android, dash cam Tesla e iPhone

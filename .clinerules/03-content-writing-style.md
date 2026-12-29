@@ -325,6 +325,9 @@ Building dependency tree... Done
 ```
 
 - Explain only the important lines. Skip obvious syntax.
+- For a resumable disk-imaging exercise, create the fixture as an ordinary file in a fresh
+  temporary directory. Place known nonzero data beyond the first copy boundary. Check the
+  resumed image byte for byte and verify extracted files against checksums from the originals.
 
 ---
 

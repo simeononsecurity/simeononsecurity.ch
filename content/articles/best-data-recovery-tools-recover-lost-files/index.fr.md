@@ -145,6 +145,8 @@ Fonctions principales :
 
 Consultez le [site officiel](https://www.cgsecurity.org/wiki/PhotoRec) pour en savoir plus et télécharger PhotoRec.
 
+Si une clé USB présente des erreurs de lecture, créez-en une image avant de rechercher des fichiers. Suivez le [guide de récupération d’une clé USB défaillante avec GNU ddrescue](/articles/recover-failing-usb-drive-ddrescue/).
+
 ______
 
 ## Outils pour Android, caméra Tesla et iPhone
