@@ -17,6 +17,7 @@ under [rule 34](../../../.clinerules/34-article-review-workflows.md).
 Start the runner with the committed policy and candidate, then process its
 actions through the host's approved review tools. Resume from its state path.
 Load each assigned skill and apply the evidence checks before accepting a verdict.
+Check the dispatched excerpts against each material claim under rule 32.
 
 For a batch, compare the live route capacity and queue age with the runner's
 wall-clock limit before starting each article. Include time for the instruction

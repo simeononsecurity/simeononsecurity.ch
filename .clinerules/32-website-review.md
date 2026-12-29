@@ -58,6 +58,10 @@ lists the dedicated skill for each campaign or article reviewer.
 - Give each finding a severity, impact, location, supporting evidence, and smallest
   correction. Redact sensitive values. Recheck affected roles when a revision
   changes their evidence. Keep publishing and deployment authorization separate.
+- Assemble source excerpts by material claim. Keep the primary URL, relevant
+  version or date, and supporting passage together. Check the exact dispatch
+  payload for each required passage before submission. If a route has a context
+  limit, remove unrelated text or split the review into narrower questions.
 
 ## Practical article review notes
 
