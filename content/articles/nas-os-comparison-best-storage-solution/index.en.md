@@ -1,7 +1,7 @@
 ---
 title: "NAS OS Comparison: Finding the Best Storage Solution"
 date: 2023-09-07
-lastmod: 2026-10-21
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Explore the top NAS operating systems in this comprehensive comparison to discover the perfect solution for your data storage requirements."
@@ -146,6 +146,8 @@ Before buying hardware, document:
 - Client protocols and required permissions
 
 RAID or a storage pool does not replace a backup. Keep at least one copy on a separate system and test a file restore. Review the current [TrueNAS documentation](https://www.truenas.com/docs/), [Unraid documentation](https://docs.unraid.net/), and [OpenMediaVault documentation](https://docs.openmediavault.org/) because installation and feature details change between releases.
+
+Use the [NAS Capacity Planner](/nas-capacity-planner/) to estimate storage for equal-size disks and see how much space remains after your reserve.
 
 ## **Conclusion:**
 

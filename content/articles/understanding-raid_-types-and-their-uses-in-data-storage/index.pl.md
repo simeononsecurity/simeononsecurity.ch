@@ -68,6 +68,8 @@ RAID ma kilka zalet, dzięki którym jest popularnym rozwiązaniem pamięci maso
 Poziomy RAID
 ------------
 
+Użyj [kalkulatora pojemności NAS](/nas-capacity-planner/), aby oszacować miejsce dla dysków o tej samej pojemności i sprawdzić, ile zostanie po odjęciu rezerwy.
+
 ### RAID 0: rozkładanie danych
 
 RAID 0, nazywany także stripingiem, zwiększa szybkość transferu i wydajność. Dzieli dane na bloki i równocześnie rozkłada je na kilku dyskach.

@@ -68,6 +68,8 @@ Le RAID présente plusieurs avantages qui en font une solution de stockage répa
 Niveaux RAID
 ------------
 
+Utilisez le [calculateur de capacité NAS](/nas-capacity-planner/) pour estimer l’espace offert par des disques de même capacité et l’espace disponible après déduction de la réserve.
+
 ### RAID 0 : répartition des données
 
 RAID 0, également appelé striping, vise à accélérer les transferts et les performances. Il découpe les données en blocs et les répartit simultanément sur plusieurs disques.

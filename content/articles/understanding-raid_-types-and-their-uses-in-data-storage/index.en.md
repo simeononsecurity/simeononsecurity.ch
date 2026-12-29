@@ -68,6 +68,8 @@ RAID offers several advantages that make it a popular choice for data storage:
 RAID Levels
 -----------
 
+Use the [NAS Capacity Planner](/nas-capacity-planner/) to estimate storage for equal-size disks and see how much space remains after your reserve.
+
 ### RAID 0: Striping
 
 RAID 0, also known as striping, is a RAID level that focuses on improving data transfer speeds and performance. It achieves this by dividing data into blocks and distributing them across multiple drives simultaneously.

@@ -1,7 +1,7 @@
 ---
 title: "NAS-Betriebssysteme im Vergleich: Die beste Speicherlösung finden"
 date: 2023-09-07
-lastmod: 2026-11-15
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Vergleiche führende NAS-Betriebssysteme und finde die passende Lösung für deine Anforderungen an die Datenspeicherung."
@@ -142,6 +142,8 @@ Dokumentiere vor dem Kauf:
 - Clientprotokolle und erforderliche Berechtigungen
 
 RAID oder ein Speicherpool ersetzt kein Backup. Bewahre mindestens eine Kopie auf einem getrennten System auf und teste die Wiederherstellung einer Datei. Sieh in der aktuellen [TrueNAS-Dokumentation](https://www.truenas.com/docs/), der [Unraid-Dokumentation](https://docs.unraid.net/) und der [OpenMediaVault-Dokumentation](https://docs.openmediavault.org/) nach, denn Installations- und Funktionsdetails ändern sich zwischen Versionen.
+
+Schätze mit dem [NAS-Kapazitätsplaner](/nas-capacity-planner/) den Speicherplatz für gleich große Laufwerke und prüfe, wie viel nach Abzug deiner Reserve übrig bleibt.
 
 ## **Fazit:**
 

@@ -68,6 +68,8 @@ RAID oferă mai multe avantaje care îl fac o opțiune populară pentru stocarea
 Niveluri RAID
 -------------
 
+Folosește [calculatorul de capacitate NAS](/nas-capacity-planner/) pentru a estima stocarea cu discuri de aceeași capacitate și a vedea spațiul rămas după scăderea rezervei.
+
 ### RAID 0: distribuirea datelor
 
 RAID 0, numit și striping, se concentrează pe creșterea vitezei de transfer și a performanței. Împarte datele în blocuri și le distribuie simultan pe mai multe unități.

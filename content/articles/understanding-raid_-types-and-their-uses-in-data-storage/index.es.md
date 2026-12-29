@@ -68,6 +68,8 @@ RAID ofrece varias ventajas que lo hacen una opción popular para almacenar dato
 Niveles RAID
 ------------
 
+Usa la [calculadora de capacidad NAS](/nas-capacity-planner/) para estimar el almacenamiento con discos de igual capacidad y ver cuánto espacio queda tras la reserva.
+
 ### RAID 0: distribución de datos
 
 RAID 0, también llamado striping, se centra en mejorar la velocidad de transferencia y el rendimiento. Divide los datos en bloques y los distribuye entre varias unidades a la vez.

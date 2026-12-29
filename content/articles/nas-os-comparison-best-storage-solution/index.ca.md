@@ -1,7 +1,7 @@
 ---
 title: "Comparativa de sistemes operatius NAS: trobar la millor solució d’emmagatzematge"
 date: 2023-09-07
-lastmod: 2026-11-15
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Compareu els principals sistemes operatius NAS i trobeu la solució adequada a les vostres necessitats d’emmagatzematge de dades."
@@ -142,6 +142,8 @@ Abans de comprar el maquinari, documenteu:
 - Els protocols dels clients i els permisos necessaris
 
 El RAID o un grup d’emmagatzematge no substitueixen una còpia de seguretat. Deseu almenys una còpia en un sistema separat i proveu de restaurar un fitxer. Consulteu la documentació actual de [TrueNAS](https://www.truenas.com/docs/), [Unraid](https://docs.unraid.net/) i [OpenMediaVault](https://docs.openmediavault.org/), perquè els detalls d’instal·lació i les funcions canvien entre versions.
+
+Fes servir la [calculadora de capacitat NAS](/nas-capacity-planner/) per estimar l’espai amb discos de la mateixa capacitat i veure quant en queda després de la reserva.
 
 ## **Conclusió:**
 

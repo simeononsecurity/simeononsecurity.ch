@@ -68,6 +68,8 @@ El RAID té diversos avantatges que el fan popular per a l’emmagatzematge de d
 Nivells RAID
 ------------
 
+Fes servir la [calculadora de capacitat NAS](/nas-capacity-planner/) per estimar l’espai amb discos de la mateixa capacitat i veure quant en queda després de la reserva.
+
 ### RAID 0: distribució de dades
 
 RAID 0, també anomenat striping, se centra a millorar la velocitat de transferència i el rendiment. Divideix les dades en blocs i les reparteix simultàniament entre diverses unitats.

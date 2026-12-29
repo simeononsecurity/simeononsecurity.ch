@@ -1,7 +1,7 @@
 ---
 title: "Comparație între sisteme de operare NAS: găsește cea mai bună soluție de stocare"
 date: 2023-09-07
-lastmod: 2026-11-15
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Compară principalele sisteme de operare NAS și găsește soluția potrivită pentru cerințele tale de stocare a datelor."
@@ -142,6 +142,8 @@ Alege un SO NAS în funcție de sistemul de fișiere, opțiunile de extindere a 
 - Protocoalele client și permisiunile necesare
 
 RAID sau un pool de stocare nu înlocuiește backupul. Păstrează cel puțin o copie pe un sistem separat și testează restaurarea unui fișier. Consultă documentația actuală [TrueNAS](https://www.truenas.com/docs/), [Unraid](https://docs.unraid.net/) și [OpenMediaVault](https://docs.openmediavault.org/), deoarece detaliile de instalare și funcțiile se schimbă de la o versiune la alta.
+
+Folosește [calculatorul de capacitate NAS](/nas-capacity-planner/) pentru a estima stocarea cu discuri de aceeași capacitate și a vedea spațiul rămas după scăderea rezervei.
 
 ## **Concluzie:**
 

@@ -12,6 +12,7 @@ Use the [release validation skill](../.agents/skills/sos-release-validation/SKIL
 ## Preserve public routes
 
 - For a move, record each affected old and new URL before editing. Inspect Hugo aliases, [`static/_redirects`](../static/_redirects), and host-specific rule order. Verify the expected first response and the final destination. A `200` rewrite keeps the original address. An HTTP redirect changes it. For a Hugo alias, inspect the generated alias document and verify its destination in the browser.
+- Compare legacy and destination bodies in each locale before redirecting. Preserve useful localized material, existing heading IDs, and direct asset URLs. Check authored inbound links and generated links from related cards, language selectors, and listings. When an old URL returns `404`, use Git history or an archived artifact to establish the historical route and check its heading IDs separately from the live response.
 - Verify the final page's content and canonical. Check affected locale alternates and sitemap entries under [rules 22](22-seo-metadata-and-structured-markup.md) and [14](14-xml-feed-and-sitemap-validation.md). When a listing changes, follow its next-page link and open the same paginated route directly.
 - Keep verification read-only unless the user authorizes the release action. A missing workflow run, stale response, or failed check does not authorize a push, dispatch, deployment, or cache purge.
 

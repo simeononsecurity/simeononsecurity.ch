@@ -1,7 +1,7 @@
 ---
 title: "NAS OS 比較：最適なストレージソリューションを見つける"
 date: 2023-09-07
-lastmod: 2026-11-15
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "主要な NAS オペレーティングシステムを比較し、データ保存の要件に合うソリューションを見つけましょう。"
@@ -142,6 +142,8 @@ ______
 - クライアントプロトコルと必要な権限
 
 RAID やストレージプールはバックアップの代わりになりません。少なくとも1つのコピーを別のシステムに保管し、ファイルの復元をテストしてください。インストール方法や機能はリリースごとに変わるため、最新の[TrueNAS ドキュメント](https://www.truenas.com/docs/)、[Unraid ドキュメント](https://docs.unraid.net/)、[OpenMediaVault ドキュメント](https://docs.openmediavault.org/)を確認してください。
+
+同じ容量のディスクを使う場合の容量と、予約分を除いた残りの容量を[NAS容量計算ツール](/nas-capacity-planner/)で見積もれます。
 
 ## **結論：**
 

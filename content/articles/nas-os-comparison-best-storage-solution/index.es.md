@@ -1,7 +1,7 @@
 ---
 title: "Comparación de sistemas operativos NAS: Cómo encontrar la mejor solución de almacenamiento"
 date: 2023-09-07
-lastmod: 2026-11-15
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Compara los principales sistemas operativos NAS y encuentra la solución adecuada para tus necesidades de almacenamiento de datos."
@@ -142,6 +142,8 @@ Antes de comprar hardware, documenta:
 - Los protocolos de cliente y los permisos necesarios
 
 RAID o un grupo de almacenamiento no sustituyen una copia de seguridad. Conserva al menos una copia en un sistema separado y prueba la restauración de un archivo. Consulta la documentación actual de [TrueNAS](https://www.truenas.com/docs/), [Unraid](https://docs.unraid.net/) y [OpenMediaVault](https://docs.openmediavault.org/), porque los detalles de instalación y funciones cambian entre versiones.
+
+Usa la [calculadora de capacidad NAS](/nas-capacity-planner/) para estimar el almacenamiento con discos de igual capacidad y ver cuánto espacio queda tras la reserva.
 
 ## **Conclusión:**
 

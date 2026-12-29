@@ -1,7 +1,7 @@
 ---
 title: "Vergelijking van NAS-besturingssystemen: vind de beste opslagoplossing"
 date: 2023-09-07
-lastmod: 2026-11-15
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Vergelijk de belangrijkste NAS-besturingssystemen en vind de oplossing die bij je opslagbehoeften past."
@@ -142,6 +142,8 @@ Leg vóór aankoop van hardware het volgende vast:
 - Clientprotocollen en vereiste machtigingen
 
 RAID of een opslagpool vervangt geen back-up. Bewaar minstens één kopie op een apart systeem en test het herstel van een bestand. Raadpleeg de actuele documentatie voor [TrueNAS](https://www.truenas.com/docs/), [Unraid](https://docs.unraid.net/) en [OpenMediaVault](https://docs.openmediavault.org/), want installatie en functies veranderen per release.
+
+Gebruik de [NAS-capaciteitsplanner](/nas-capacity-planner/) om de opslagruimte voor schijven van gelijke grootte te schatten en te zien hoeveel ruimte na aftrek van je reserve overblijft.
 
 ## **Conclusie:**
 

@@ -1,7 +1,7 @@
 ---
 title: "Comparatif des systèmes NAS : trouver la meilleure solution de stockage"
 date: 2023-09-07
-lastmod: 2026-11-15
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Comparez les principaux systèmes d’exploitation NAS et trouvez la solution adaptée à vos besoins de stockage."
@@ -142,6 +142,8 @@ Avant d’acheter du matériel, consignez :
 - Les protocoles clients et les autorisations requises
 
 Le RAID ou un pool de stockage ne remplace pas une sauvegarde. Gardez au moins une copie sur un système séparé et testez la restauration d’un fichier. Consultez la documentation actuelle de [TrueNAS](https://www.truenas.com/docs/), d’[Unraid](https://docs.unraid.net/) et d’[OpenMediaVault](https://docs.openmediavault.org/), car les détails d’installation et les fonctions changent d’une version à l’autre.
+
+Utilisez le [calculateur de capacité NAS](/nas-capacity-planner/) pour estimer l’espace offert par des disques de même capacité et l’espace disponible après déduction de la réserve.
 
 ## **Pour conclure :**
 

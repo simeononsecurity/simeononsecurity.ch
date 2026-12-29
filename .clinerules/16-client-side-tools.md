@@ -208,6 +208,21 @@ fix the duplicate too**, or the fix is silently absent depending on which resolv
 Then add the tool to `content/tools/index.en.md` and, if it computes an integrity value,
 follow Rule 2.
 
+## NAS Capacity Planner
+
+`layouts/section/nas-capacity-planner.html` serves the localized section pages at
+`/nas-capacity-planner/`. Keep its labels, help, and errors in the 17 locale files
+under `i18n/`. Add links from translations of a comparison using the same
+root-relative route so readers stay on their locale's host.
+
+Model one group of active, equal-size disks. A mirror holds one disk's worth of
+data. RAIDZ1 and a dedicated single-parity array subtract one disk's worth of
+capacity. RAIDZ2 subtracts two. Apply the reserve percentage to estimated usable
+capacity before rounding. Derive TB and TiB from the same unrounded capacity.
+The displayed minimums model the layout, and some products require more disks.
+Verify all four layouts, empty and invalid inputs, and 0% and 100% reserves.
+The planner recalculates on edits and sends no tool analytics events.
+
 ---
 
 ## Verify utility layout widths

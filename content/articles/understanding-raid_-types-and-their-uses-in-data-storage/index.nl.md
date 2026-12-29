@@ -68,6 +68,8 @@ RAID heeft verschillende voordelen die het populair maken voor gegevensopslag:
 RAID-niveaus
 ------------
 
+Gebruik de [NAS-capaciteitsplanner](/nas-capacity-planner/) om de opslagruimte voor schijven van gelijke grootte te schatten en te zien hoeveel ruimte na aftrek van je reserve overblijft.
+
 ### RAID 0: striping
 
 RAID 0, ook striping genoemd, richt zich op hogere overdrachtssnelheden en betere prestaties. Het verdeelt gegevens in blokken en schrijft ze gelijktijdig naar meerdere schijven.

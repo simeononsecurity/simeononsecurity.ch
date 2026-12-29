@@ -1,7 +1,7 @@
 ---
 title: "Porównanie systemów NAS: wybór najlepszego rozwiązania do przechowywania danych"
 date: 2023-09-07
-lastmod: 2026-11-15
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Porównaj popularne systemy NAS i wybierz rozwiązanie odpowiednie do swoich potrzeb w zakresie przechowywania danych."
@@ -142,6 +142,8 @@ Przed zakupem sprzętu zapisz:
 - Protokoły klientów i wymagane uprawnienia
 
 RAID ani pula pamięci masowej nie zastępują kopii zapasowej. Zachowaj co najmniej jedną kopię w osobnym systemie i przetestuj przywracanie pliku. Sprawdź aktualną dokumentację [TrueNAS](https://www.truenas.com/docs/), [Unraid](https://docs.unraid.net/) i [OpenMediaVault](https://docs.openmediavault.org/), ponieważ szczegóły instalacji i funkcje zmieniają się między wydaniami.
+
+Użyj [kalkulatora pojemności NAS](/nas-capacity-planner/), aby oszacować miejsce dla dysków o tej samej pojemności i sprawdzić, ile zostanie po odjęciu rezerwy.
 
 ## **Podsumowanie:**
 

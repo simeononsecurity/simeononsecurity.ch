@@ -1,7 +1,7 @@
 ---
 title: "Confronto dei sistemi operativi NAS: trovare la migliore soluzione di archiviazione"
 date: 2023-09-07
-lastmod: 2026-11-15
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Confronta i principali sistemi operativi NAS e trova la soluzione adatta alle tue esigenze di archiviazione dei dati."
@@ -142,6 +142,8 @@ Prima di acquistare l’hardware, documenta:
 - Protocolli client e autorizzazioni necessarie
 
 RAID o un pool di archiviazione non sostituiscono un backup. Conserva almeno una copia su un sistema separato e prova il ripristino di un file. Consulta la documentazione aggiornata di [TrueNAS](https://www.truenas.com/docs/), [Unraid](https://docs.unraid.net/) e [OpenMediaVault](https://docs.openmediavault.org/), perché i dettagli di installazione e le funzioni cambiano tra le versioni.
+
+Usa il [calcolatore di capacità NAS](/nas-capacity-planner/) per stimare lo spazio con dischi della stessa capacità e vedere quanto ne rimane al netto della riserva.
 
 ## **Conclusione:**
 

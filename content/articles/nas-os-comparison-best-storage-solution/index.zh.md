@@ -1,7 +1,7 @@
 ---
 title: "NAS 操作系统对比：寻找最佳存储方案"
 date: 2023-09-07
-lastmod: 2026-11-15
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "对比主流 NAS 操作系统，找到适合你数据存储需求的方案。"
@@ -142,6 +142,8 @@ ______
 - 客户端协议和所需权限
 
 RAID 或存储池不能替代备份。至少在独立系统上保留一份副本，并测试单个文件恢复。查看最新的 [TrueNAS 文档](https://www.truenas.com/docs/)、[Unraid 文档](https://docs.unraid.net/)和 [OpenMediaVault 文档](https://docs.openmediavault.org/)，因为安装和功能细节会随版本变化。
+
+使用 [NAS 容量计算器](/nas-capacity-planner/)估算同容量硬盘的存储空间，并查看预留后还剩多少空间。
 
 ## **结论：**
 

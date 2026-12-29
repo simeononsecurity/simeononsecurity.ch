@@ -68,6 +68,8 @@ RAID bietet mehrere Vorteile, die es zu einer verbreiteten Speicherlösung mache
 RAID-Level
 ----------
 
+Schätze mit dem [NAS-Kapazitätsplaner](/nas-capacity-planner/) den Speicherplatz für gleich große Laufwerke und prüfe, wie viel nach Abzug deiner Reserve übrig bleibt.
+
 ### RAID 0: Striping
 
 RAID 0, auch Striping genannt, steigert die Übertragungsgeschwindigkeit und Leistung. Dazu teilt es Daten in Blöcke auf und verteilt diese gleichzeitig auf mehrere Laufwerke.

@@ -52,6 +52,7 @@ Everything else is local. If a tool ever needs to send data somewhere, that will
 | [Base32 Encoder and Decoder](/base32-encode-decode/) | Encode text to RFC 4648 Base32 or decode it back. The usual first step when checking why a TOTP secret will not produce valid codes. |
 | [HTML Entity Encoder and Decoder](/html-entity-encode-decode/) | Encode the characters that change meaning inside HTML, or decode named and numeric entities back to text. Useful for reviewing encoded payloads. |
 | [Escape Sequence Decoder](/escape-decoder/) | Decode backslash escapes in hexadecimal, Unicode and octal forms such as `\x3c`, `\u0041` and `\101`, then re-escape non-printables for safe pasting. |
+| [NAS Capacity Planner](/nas-capacity-planner/) | Estimate raw capacity, usable capacity, and space after reserve for equal-size NAS disks in TB and TiB. |
 
 ---
 
