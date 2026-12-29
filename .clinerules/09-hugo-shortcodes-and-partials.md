@@ -412,6 +412,8 @@ Its `sizes` mirrors the CSS caps: 240px from 384px viewport width, 480px from
 high-DPR mobile cases. A single-page cover uses one responsive head preload
 and stays eager at high priority. Share the actual `srcset`, `sizes`, and media
 condition between the preload and picture through `postcover-assets.html`.
+When validating the article cover, match its asset in the preload and picture.
+Related cards also emit cover sources on the same page.
 Build the preload's `imagesrcset` from the HTML-escaped candidate list and mark
 the complete attribute with `safeHTMLAttr`. Direct interpolation treats the list
 as one URL and percent-encodes the spaces before its width descriptors.

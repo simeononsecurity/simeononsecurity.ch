@@ -1,14 +1,14 @@
 ---
 title: "La tecnologia RAID spiegata"
 date: 2024-03-09
-lastmod: 2026-11-19
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Migliora l’integrità dei dati e la disponibilità del sistema con le configurazioni RAID. Questa guida illustra i diversi livelli RAID e i loro impieghi nell’archiviazione dei dati."
 genre: ["Soluzioni di backup dei dati", "Tecnologie di archiviazione spiegate", "Consigli tecnologici per le aziende", "Infrastruttura server", "Protezione dei dati IT", "Reti informatiche", "Approfondimenti sull’hardware", "Gestione dei data center", "Strategie di archiviazione cloud", "IT aziendale"]
 tags: ["RAID", "Ridondanza dei dati", "Prestazioni di archiviazione", "Tolleranza ai guasti", "Livelli RAID", "RAID software", "RAID hardware", "RAID 0", "RAID 1", "RAID 5", "RAID 10", "RAID 6", "Gruppo di dischi", "Distribuzione dei dati", "Dati di parità", "Mirroring dei dati", "Parità distribuita", "Protezione dei dati", "Archiviazione collegata alla rete", "Rete di archiviazione", "Backup dei dati", "Ripristino dei dati", "Guasto dell’unità", "Capacità di archiviazione", "Velocità di accesso ai dati", "Tolleranza ai guasti delle unità", "Doppia parità", "Configurazioni RAID", "Espansione dello spazio di archiviazione", "Affidabilità dei server"]
 cover: "/img/cover/understanding-raid_-types-and-their-uses-in-data-storage.webp"
-coverAlt: "Illustrazione di un sistema di archiviazione con dischi combinati per offrire ridondanza e prestazioni."
+coverAlt: "Tre dischi rigidi davanti a un alloggiamento, con il piatto di uno dei dischi in vista."
 ---
 
 RAID: tipi e impieghi nell’archiviazione dei dati

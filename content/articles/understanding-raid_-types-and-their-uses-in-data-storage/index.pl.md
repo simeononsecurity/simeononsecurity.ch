@@ -1,14 +1,14 @@
 ---
 title: "Technologia RAID wyjaśniona"
 date: 2024-03-09
-lastmod: 2026-11-19
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Popraw integralność danych i dostępność systemu dzięki konfiguracjom RAID. Ten przewodnik omawia różne poziomy RAID i ich zastosowania w przechowywaniu danych."
 genre: ["Rozwiązania do tworzenia kopii zapasowych", "Technologie pamięci masowej wyjaśnione", "Porady techniczne dla firm", "Infrastruktura serwerowa", "Ochrona danych IT", "Sieci komputerowe", "Informacje o sprzęcie komputerowym", "Zarządzanie centrami danych", "Strategie przechowywania danych w chmurze", "IT w przedsiębiorstwach"]
 tags: ["RAID", "Redundancja danych", "Wydajność pamięci masowej", "Tolerancja na awarie", "Poziomy RAID", "Programowy RAID", "Sprzętowy RAID", "RAID 0", "RAID 1", "RAID 5", "RAID 10", "RAID 6", "Macierz dyskowa", "Rozkładanie danych", "Dane parzystości", "Kopia lustrzana danych", "Rozproszona parzystość", "Ochrona danych", "Pamięć masowa podłączona do sieci", "Sieć pamięci masowej", "Kopia zapasowa danych", "Odzyskiwanie danych", "Awaria dysku", "Pojemność pamięci masowej", "Szybkość dostępu do danych", "Odporność na awarie dysków", "Podwójna parzystość", "Konfiguracje RAID", "Rozbudowa pamięci masowej", "Niezawodność serwerów"]
 cover: "/img/cover/understanding-raid_-types-and-their-uses-in-data-storage.webp"
-coverAlt: "Ilustracja macierzy pamięci masowej, w której dyski połączono dla redundancji i wydajności."
+coverAlt: "Trzy dyski twarde przed obudową, z widocznym talerzem jednego z dysków."
 ---
 
 RAID: rodzaje i zastosowania w przechowywaniu danych

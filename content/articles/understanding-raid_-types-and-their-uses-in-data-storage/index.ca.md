@@ -1,14 +1,14 @@
 ---
 title: "La tecnologia RAID explicada"
 date: 2024-03-09
-lastmod: 2026-11-19
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Millora la integritat de les dades i la disponibilitat del sistema amb configuracions RAID. Aquesta guia explica els diversos nivells RAID i els seus usos en l’emmagatzematge de dades."
 genre: ["Solucions de còpia de seguretat de dades", "Tecnologia d’emmagatzematge explicada", "Consells tecnològics per a empreses", "Infraestructura de servidors", "Protecció de dades de TI", "Xarxes informàtiques", "Informació sobre maquinari", "Gestió de centres de dades", "Estratègies d’emmagatzematge al núvol", "TI empresarial"]
 tags: ["RAID", "Redundància de dades", "Rendiment de l’emmagatzematge", "Tolerància a errors", "Nivells RAID", "RAID per programari", "RAID per maquinari", "RAID 0", "RAID 1", "RAID 5", "RAID 10", "RAID 6", "Matriu de discs", "Distribució de dades", "Dades de paritat", "Duplicació de dades", "Paritat distribuïda", "Protecció de dades", "Emmagatzematge connectat a la xarxa", "Xarxa d’emmagatzematge", "Còpia de seguretat de dades", "Recuperació de dades", "Fallada d’una unitat", "Capacitat d’emmagatzematge", "Velocitat d’accés a les dades", "Tolerància a errors de disc", "Paritat doble", "Configuracions RAID", "Ampliació de l’emmagatzematge", "Fiabilitat dels servidors"]
 cover: "/img/cover/understanding-raid_-types-and-their-uses-in-data-storage.webp"
-coverAlt: "Il·lustració d’una matriu d’emmagatzematge amb discs combinats per oferir redundància i rendiment."
+coverAlt: "Tres discs durs davant d’una carcassa, amb el plat d’un dels discs a la vista."
 ---
 
 Entendre el RAID: tipus i usos en l’emmagatzematge de dades

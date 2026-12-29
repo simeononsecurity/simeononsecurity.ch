@@ -1,14 +1,14 @@
 ---
 title: "A tecnologia RAID explicada"
 date: 2024-03-09
-lastmod: 2026-11-19
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Melhore a integridade dos dados e a disponibilidade do sistema com configurações RAID. Este guia explica os diferentes níveis RAID e seus usos no armazenamento de dados."
 genre: ["Soluções de backup de dados", "Tecnologia de armazenamento explicada", "Dicas de tecnologia para empresas", "Infraestrutura de servidores", "Proteção de dados de TI", "Redes de computadores", "Informações sobre hardware", "Gerenciamento de data centers", "Estratégias de armazenamento em nuvem", "TI empresarial"]
 tags: ["RAID", "Redundância de dados", "Desempenho do armazenamento", "Tolerância a falhas", "Níveis RAID", "RAID por software", "RAID por hardware", "RAID 0", "RAID 1", "RAID 5", "RAID 10", "RAID 6", "Conjunto de discos", "Distribuição de dados", "Dados de paridade", "Espelhamento de dados", "Paridade distribuída", "Proteção de dados", "Armazenamento conectado à rede", "Rede de área de armazenamento", "Backup de dados", "Recuperação de dados", "Falha de unidade", "Capacidade de armazenamento", "Velocidade de acesso aos dados", "Tolerância a falhas de disco", "Paridade dupla", "Configurações RAID", "Expansão do armazenamento", "Confiabilidade de servidores"]
 cover: "/img/cover/understanding-raid_-types-and-their-uses-in-data-storage.webp"
-coverAlt: "Ilustração de uma matriz de armazenamento com discos combinados para oferecer redundância e desempenho."
+coverAlt: "Três discos rígidos diante de um gabinete de armazenamento, com o prato de um dos discos à vista."
 ---
 
 RAID: tipos e usos no armazenamento de dados

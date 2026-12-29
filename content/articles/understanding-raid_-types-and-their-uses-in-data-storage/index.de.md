@@ -1,14 +1,14 @@
 ---
 title: "RAID-Technologie entschlüsselt"
 date: 2024-03-09
-lastmod: 2026-11-19
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Verbessere Datenintegrität und Systemverfügbarkeit mit RAID-Konfigurationen. Dieser Leitfaden erklärt verschiedene RAID-Level und ihre Einsatzbereiche in der Datenspeicherung."
 genre: ["Datensicherungslösungen", "Speichertechnologie erklärt", "Techniktipps für Unternehmen", "Serverinfrastruktur", "IT-Datenschutz", "Computernetzwerke", "Einblicke in Computerhardware", "Rechenzentrumsverwaltung", "Cloud-Speicherstrategien", "Unternehmens-IT"]
 tags: ["RAID", "Datenredundanz", "Speicherleistung", "Fehlertoleranz", "RAID-Level", "Software-RAID", "Hardware-RAID", "RAID 0", "RAID 1", "RAID 5", "RAID 10", "RAID 6", "Festplattenverbund", "Daten-Striping", "Paritätsdaten", "Datenspiegelung", "Verteilte Parität", "Datenschutz", "Netzgebundener Speicher", "Speichernetzwerk", "Datensicherung", "Datenwiederherstellung", "Laufwerksausfall", "Speicherkapazität", "Datenzugriffsgeschwindigkeit", "Toleranz gegenüber Laufwerksausfällen", "Doppelte Parität", "RAID-Konfigurationen", "Speichererweiterung", "Serverzuverlässigkeit"]
 cover: "/img/cover/understanding-raid_-types-and-their-uses-in-data-storage.webp"
-coverAlt: "Eine Speicheranordnung zeigt Laufwerke, die für Redundanz und Leistung kombiniert werden."
+coverAlt: "Drei Festplatten vor einem Laufwerksgehäuse. Bei einer Festplatte ist die Magnetscheibe sichtbar."
 ---
 
 RAID verstehen: Arten und Einsatz in der Datenspeicherung

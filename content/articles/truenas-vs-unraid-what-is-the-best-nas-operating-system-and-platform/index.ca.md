@@ -1,14 +1,14 @@
 ---
 title: "TrueNAS contra Unraid: quin sistema operatiu NAS és el millor?"
 date: 2023-02-16
-lastmod: 2026-11-13
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Compara TrueNas i Unraid pel disseny d'emmagatzematge, la facilitat d'ús, les funcions, la documentació, la comunitat i l'adequació a les càrregues de treball."
 genre: ["Tecnologia", "Sistemes d'emmagatzematge", "Emmagatzematge connectat a la xarxa", "Gestió de dades", "Sistemes operatius NAS", "Comparació", "Protecció de dades", "Emmagatzematge domèstic", "Emmagatzematge empresarial", "Codi obert"]
 tags: ["Unraid", "TrueNas", "Sistema operatiu NAS", "Comparació", "Facilitat d'ús", "Funcions", "Documentació", "Comunitat", "Codi obert", "Empreses", "Protecció de dades", "Rendiment", "Flexibilitat", "Fàcil d'utilitzar", "Aplicacions de tercers", "Emmagatzematge connectat a la xarxa", "Tecnologia RAID", "Gestió d'emmagatzematge", "OpenZFS", "Usuaris domèstics", "Model de preus", "Emmagatzematge al núvol", "Virtualització", "Centre de documentació", "Fòrum comunitari", "Protecció de dades avançada", "Sistema operatiu NAS madur", "Coneixements tècnics", "Professionals informàtics", "Unraid contra TrueNas", "Comparació de sistemes operatius NAS", "Emmagatzematge connectat a la xarxa", "Funcions d'Unraid", "Funcions de TrueNas", "Documentació d'Unraid", "Documentació de TrueNas", "Comunitat d'Unraid", "Comunitat de TrueNas", "Preus d'Unraid", "Cost de TrueNas", "Facilitat d'ús d'Unraid", "Facilitat d'ús de TrueNas", "Gestió d'emmagatzematge d'Unraid", "Protecció avançada de dades de TrueNas", "Aplicacions de tercers d'Unraid", "Emmagatzematge al núvol de TrueNas", "Virtualització d'Unraid", "Mercat empresarial de TrueNas", "RAID d'Unraid", "OpenZFS de TrueNas", "Usuaris domèstics d'Unraid", "TrueNas com a NAS madur", "Coneixements tècnics d'Unraid", "Professionals informàtics de TrueNas", "Rendiment d'Unraid", "Escalabilitat de TrueNas", "Assistència d'Unraid", "Sistema de fitxers de TrueNas", "Gestió de discos d'Unraid", "Expansió d'emmagatzematge de TrueNas", "sistema operatiu truenas", "truenas contra freenas contra unraid"]
 cover: "/img/cover/Two_computer_servers_facing_each_other_one_blue_one_green.webp"
-coverAlt: "Dos servidors enfrontats, un blau i un verd. Al costat blau, una persona porta casc i armilla de seguretat. Al costat verd, una persona seu al sofà."
+coverAlt: "Dues carcasses NAS de quatre badies amb llums indicadors blaus i ambre."
 coverCaption: "Tria el sistema operatiu NAS adequat per a les teves necessitats d'emmagatzematge."
 ---
 

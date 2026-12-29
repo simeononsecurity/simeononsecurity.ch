@@ -1,14 +1,14 @@
 ---
 title: "RAID-technologie uitgelegd"
 date: 2024-03-09
-lastmod: 2026-11-19
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Verbeter de gegevensintegriteit en systeembeschikbaarheid met RAID-configuraties. Deze gids legt verschillende RAID-niveaus en hun toepassingen voor gegevensopslag uit."
 genre: ["Oplossingen voor gegevensback-ups", "Opslagtechnologie uitgelegd", "Technologietips voor bedrijven", "Serverinfrastructuur", "IT-gegevensbescherming", "Computernetwerken", "Inzichten in computerhardware", "Datacenterbeheer", "Cloudopslagstrategieën", "Bedrijfs-IT"]
 tags: ["RAID", "Gegevensredundantie", "Opslagprestaties", "Fouttolerantie", "RAID-niveaus", "Software-RAID", "Hardware-RAID", "RAID 0", "RAID 1", "RAID 5", "RAID 10", "RAID 6", "Schijfarray", "Gegevensstriping", "Pariteitsgegevens", "Gegevensspiegeling", "Gedistribueerde pariteit", "Gegevensbescherming", "Netwerkopslag", "Opslagnetwerk (SAN)", "Gegevensback-up", "Gegevensherstel", "Schijfstoring", "Opslagcapaciteit", "Toegangssnelheid van gegevens", "Tolerantie voor schijfstoringen", "Dubbele pariteit", "RAID-configuraties", "Opslaguitbreiding", "Serverbetrouwbaarheid"]
 cover: "/img/cover/understanding-raid_-types-and-their-uses-in-data-storage.webp"
-coverAlt: "Een illustratie van een opslagarray waarin schijven worden gecombineerd voor redundantie en prestaties."
+coverAlt: "Drie harde schijven voor een schijfbehuizing, met de platter van één schijf in zicht."
 ---
 
 RAID begrijpen: soorten en toepassingen voor gegevensopslag

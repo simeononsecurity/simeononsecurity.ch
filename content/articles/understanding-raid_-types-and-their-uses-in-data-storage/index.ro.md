@@ -1,14 +1,14 @@
 ---
 title: "Tehnologia RAID explicată"
 date: 2024-03-09
-lastmod: 2026-11-19
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Îmbunătățiți integritatea datelor și disponibilitatea sistemului cu configurații RAID. Acest ghid prezintă diferitele niveluri RAID și utilizările lor în stocarea datelor."
 genre: ["Soluții de backup pentru date", "Tehnologii de stocare explicate", "Sfaturi tehnice pentru companii", "Infrastructură de servere", "Protecția datelor IT", "Rețele de calculatoare", "Informații despre hardware", "Administrarea centrelor de date", "Strategii de stocare în cloud", "IT pentru companii"]
 tags: ["RAID", "Redundanța datelor", "Performanța stocării", "Toleranță la defecțiuni", "Niveluri RAID", "RAID software", "RAID hardware", "RAID 0", "RAID 1", "RAID 5", "RAID 10", "RAID 6", "Matrice de discuri", "Distribuirea datelor", "Date de paritate", "Oglindirea datelor", "Paritate distribuită", "Protecția datelor", "Stocare conectată la rețea", "Rețea de stocare", "Backup pentru date", "Recuperarea datelor", "Defecțiunea unei unități", "Capacitate de stocare", "Viteza de acces la date", "Toleranță la defectarea discurilor", "Paritate dublă", "Configurații RAID", "Extinderea stocării", "Fiabilitatea serverelor"]
 cover: "/img/cover/understanding-raid_-types-and-their-uses-in-data-storage.webp"
-coverAlt: "Ilustrație a unei matrice de stocare în care discurile sunt combinate pentru redundanță și performanță."
+coverAlt: "Trei hard diskuri în fața unei carcase, cu platoul unuia dintre ele la vedere."
 ---
 
 Înțelegerea RAID: tipuri și utilizări în stocarea datelor
