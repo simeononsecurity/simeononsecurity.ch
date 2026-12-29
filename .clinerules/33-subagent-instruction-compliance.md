@@ -19,6 +19,10 @@ production and reviewer jobs in scope.
   authorized artifacts, diffs, job metadata, tool history, and check results.
   A skill attachment proves assignment. Verify its required steps separately.
   Treat completion messages as claims to check against direct evidence.
+- Preserve complete check values in the approved audit excerpt. Include the
+  original scoped instructions and the evidence needed for each checklist row.
+  If the audit sees a cutoff, compare the excerpt with the direct receipt
+  before assigning a miss to the worker.
 - Mark each requirement `FOLLOWED`, `MISSED`, `UNVERIFIED`, or `NOT APPLICABLE`.
   `MISSED` requires evidence of a deviation or an omission in a complete
   record. `UNVERIFIED` means the available record cannot establish compliance.
