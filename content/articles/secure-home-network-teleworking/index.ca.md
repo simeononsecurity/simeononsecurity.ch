@@ -1,10 +1,10 @@
 ---
 title: "Protegiu la xarxa domèstica: teletreball amb tranquil·litat"
 date: 2023-10-21
-lastmod: 2026-11-12
+lastmod: 2026-12-29
 toc: true
 draft: false
-description: "Teletreballeu amb seguretat i protegiu les vostres dades. Seguiu aquests passos per protegir la xarxa Wi-Fi domèstica i treballar a distància amb seguretat."
+description: "Protegeix la xarxa domèstica per teletreballar. Separa els convidats i els dispositius domòtics i comprova l'accés de feina autoritzat."
 genre: ["Teletreball", "Seguretat de xarxes", "Xarxa sense fil domèstica", "Treball a distància", "Ciberseguretat", "Treball des de casa", "Seguretat a Internet", "Protecció de dades", "Seguretat digital", "Privadesa en línia"]
 tags: ["Teletreball", "Seguretat de xarxes", "Xarxa sense fil domèstica", "Treball a distància", "Ciberseguretat", "Protecció de dades", "Privadesa en línia", "Seguretat a Internet", "Teletreball", "Teletreballador", "Treball des de casa", "Xarxa segura", "VPN", "Xifratge sense fil", "Oficina a casa", "Actualització del microprogramari", "Connexió a Internet", "Configuració de l'encaminador", "Antivirus", "Tallafoc", "Detecció d'intrusions", "Filtratge d'adreces MAC", "Consciència sobre la pesca de credencials", "Contrasenyes segures", "Xarxa privada virtual", "Bretxa de dades", "Protecció contra programari maliciós", "Seguretat digital", "Treball en línia"]
 cover: "/img/cover/secure-home-network-cartoon.webp"
@@ -62,17 +62,11 @@ A més de canviar el nom d'usuari i la contrasenya predeterminats, considereu de
 
 ### Activar el xifratge de xarxa
 
-Un altre pas essencial és activar el xifratge de xarxa. El xifratge fa que la informació transmesa per la xarxa sigui il·legible per a qui no té la clau. Hi ha diversos protocols, com ara WPA2, que ofereixen una protecció sòlida.
+Utilitza WPA3-Personal a la xarxa de confiança si els dispositius són compatibles. Si cal, utilitza WPA2-Personal amb AES. Evita WEP. Dona a cada xarxa un nom diferent per reconèixer-la.
 
-Quan activeu el xifratge, trieu l'opció més segura disponible. Actualment es recomana WPA2, ja que ofereix una protecció robusta i és compatible amb la majoria de dispositius. Eviteu protocols antics com WEP, vulnerables a diversos atacs.
+Consulta la llista de dispositius de l'encaminador per veure a quina xarxa estan connectats. Una adreça MAC identifica una interfície. El filtratge MAC no substitueix l'autenticació Wi-Fi ni l'aïllament dels convidats.
 
-Considereu també canviar el nom de xarxa predeterminat (SSID) de la xarxa sense fil. Un SSID únic i poc descriptiu dificulta que els atacants identifiquin el tipus d'encaminador i n'explotin les vulnerabilitats conegudes.
-
-També podeu millorar la seguretat activant el filtratge d'adreces MAC. Aquesta funció permet especificar quins dispositius es poden connectar a la xarxa segons les seves adreces MAC úniques. Així podeu impedir connexions de dispositius no autoritzats, encara que coneguin la contrasenya de la xarxa.
-
-Protegir la xarxa domèstica és un procés continu. Actualitzeu regularment el microprogramari de l'encaminador. Els fabricants publiquen actualitzacions que corregeixen vulnerabilitats de seguretat i milloren el rendiment. Mantenir el microprogramari al dia ajuda a protegir la xarxa de les amenaces més recents.
-
-La seguretat de xarxa no és una tasca puntual. Requereix vigilància contínua i manteniment periòdic per avançar-se a les amenaces. Aquests passos bàsics poden millorar la seguretat de la xarxa Wi-Fi domèstica i fer que l'experiència en línia sigui més segura.
+Instal·la les actualitzacions de microprogramari del fabricant. Torna a comprovar la separació després de canviar el microprogramari o el Wi-Fi.
 
 ## Mesures avançades de seguretat de xarxa
 
@@ -82,11 +76,14 @@ Aneu més enllà dels conceptes bàsics i afegiu una capa de protecció a la xar
 
 ### Configurar una xarxa privada virtual (VPN)
 
-Una xarxa privada virtual (VPN) és una eina potent que afegeix una capa de seguretat a la xarxa. Crea una connexió segura entre el dispositiu i Internet, xifra les dades i les encamina a través d'un servidor. Així, les activitats i comunicacions en línia es mantenen privades i protegides.
+Segueix les instruccions de l'empresa. Quan calgui, utilitza el client VPN aprovat o el portal gestionat. La VPN de feina xifra el trànsit que passa pel túnel. L'empresa decideix quin trànsit el fa servir.
 
-Amb una VPN, creeu un túnel segur entre el dispositiu i Internet, cosa que dificulta la intercepció o l'accés a les dades. Això és especialment important en xarxes Wi-Fi públiques, sovint desprotegides i vulnerables als ciberatacs.
+#### Comprovacions per a un portàtil de feina gestionat
 
-Una VPN també pot evitar restriccions geogràfiques i donar accés a continguts limitats a determinades regions. Tant si voleu veure programes preferits quan viatgeu a l'estranger com accedir a llocs web bloquejats al país, una VPN us permet fer-ho de manera segura i anònima.
+1. Connecta el portàtil al Wi-Fi de confiança o a una xarxa de feina pròpia. Col·loca els convidats i els dispositius domòtics en una xarxa de convidats o IoT. Desactiva l'accés dels convidats a la xarxa local i revisa la llista de l'encaminador.
+2. Amb dos dispositius personals, comprova des del Wi-Fi de confiança que el primer arriba a un servei local conegut del segon. Passa el primer a la xarxa de convidats o IoT. Comprova que tingui Internet i perdi l'accés al servei local. Consulta la [prova d'aïllament de convidats i IoT](/articles/mesh-wifi-guest-iot-isolation-test/).
+3. Obre el client o portal aprovat. Completa la sol·licitud d'autenticació multifactor esperada. Rebutja i comunica les sol·licituds inesperades. Obre un servei autoritzat i anota'n el nom, l'hora i el resultat.
+4. Si l'accés falla després d'una reconnexió normal o apareix un avís de certificat, contacta amb el servei informàtic. Indica l'hora, l'error sense dades sensibles i si Internet funciona. Deixa els certificats, els paràmetres gestionats i l'encaminament VPN al servei informàtic.
 
 ### Fer servir programari de seguretat de xarxa
 
@@ -141,14 +138,4 @@ Actualitzeu regularment els sistemes operatius i el programari dels dispositius.
 
 ## Conclusió
 
-En una època definida per la convergència entre tecnologia i feina, és essencial protegir la xarxa Wi-Fi domèstica per teletreballar. Una xarxa desprotegida us exposa a molts riscos, des d'accessos no autoritzats fins a bretxes de dades devastadores. En el teletreball, aquests riscos augmenten perquè la vida personal i la professional s'entrellacen mitjançant ponts digitals.
-
-Hem repassat els passos fonamentals per reforçar les defenses de la xarxa domèstica. Canvieu la configuració predeterminada de l'encaminador, activeu un xifratge robust i feu servir programari de seguretat de xarxa. Són els pilars d'una estratègia de defensa sòlida, però només el començament.
-
-Per millorar la seguretat, considereu mesures avançades. Una VPN crea una protecció robusta al voltant de les activitats digitals i les manté privades i segures. El programari de seguretat de xarxa, inclosos els tallafocs i els antivirus, actua com a defensa davant de possibles amenaces.
-
-La feina no s'acaba quan s'implementen les mesures: la vigilància és essencial. Actualitzeu regularment el microprogramari de l'encaminador i estigueu atents a les activitats inusuals de la xarxa per detectar possibles bretxes. La combinació de tecnologia i responsabilitat ajuda a mantenir protegida la xarxa domèstica.
-
-En el teletreball, conviuen la vida personal i la professional. Per tant, protegir l'entorn digital no és només una qüestió individual; també és una responsabilitat envers l'empresa, els clients i els companys. Si adopteu pràctiques de seguretat sòlides, protegiu la informació i la privadesa i contribuïu a un teletreball segur.
-
-Protegir la xarxa Wi-Fi domèstica per teletreballar és un procés de comprensió, aplicació i diligència continuada. En iniciar-lo, prepareu un futur en què el treball a distància sigui còmode i indiscutiblement segur. Feu de la seguretat de xarxa els fonaments de la vostra activitat digital: podreu treballar a distància amb tranquil·litat i contribuir a un món en línia més segur per a tothom.
+Comprova la separació i l'accés autoritzat abans de treballar. Repeteix la prova després de canviar l'encaminador o el Wi-Fi. Comunica els errors al servei informàtic.

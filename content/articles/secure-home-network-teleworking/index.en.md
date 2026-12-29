@@ -1,10 +1,10 @@
 ---
 title: "Secure Your Home Network: Telework Safely with Peace of Mind" 
 date: 2023-10-21
-lastmod: 2026-10-11
+lastmod: 2026-12-29
 toc: true
 draft: false
-description: "Telework securely and protect your data. Follow these steps to secure your home wireless network for a safe remote work experience."
+description: "Protect your home network for remote work. Separate guest and smart-home devices and verify approved work access."
 genre: ["Teleworking", "Network Security", "Home Wireless", "Remote Work", "Cybersecurity", "Work from Home", "Internet Safety", "Data Protection", "Digital Security", "Online Privacy"]
 tags: ["Telework", "Network Security", "Home Wireless", "Remote Work", "Cybersecurity", "Data Protection", "Online Privacy", "Internet Safety", "Telecommuting", "Telecommuter", "Work from Home", "Secure Network", "VPN", "Wireless Encryption", "Home Office", "Firmware Update", "Internet Connection", "Router Settings", "Antivirus Software", "Firewall", "Intrusion Detection", "MAC Address Filtering", "Phishing Awareness", "Strong Passwords", "Virtual Private Network", "Data Breach", "Malware Protection", "Digital Safety", "Online Work"]
 cover: "/img/cover/secure-home-network-cartoon.webp"
@@ -62,17 +62,11 @@ In addition to changing the default username and password, you should also consi
 
 ### Enabling Network Encryption
 
-Another crucial step in securing your home wireless network is enabling network encryption. Encryption ensures that the information transmitted over your network is unreadable to anyone without the encryption key. There are several encryption protocols available, such as WPA2, which provide strong security for your network.
+Use WPA3-Personal on the trusted network if your equipment supports it. For compatibility, use WPA2-Personal with AES. Avoid WEP. Give each network a distinct name so you recognize it when joining.
 
-When enabling network encryption, it's important to select the most secure option available. WPA2 is currently the recommended encryption protocol, as it offers robust security and is widely supported by most devices. Older encryption protocols, such as WEP, should be avoided as they're vulnerable to various attacks.
+Check the router's device list to see which network each device uses. A MAC address identifies a network interface. MAC filtering does not replace Wi-Fi authentication or guest isolation.
 
-In addition to enabling encryption, you should also consider changing the default network name (SSID) of your wireless network. By using a unique and non-descriptive SSID, you make it harder for potential attackers to identify the type of router you're using, making it more challenging for them to exploit any known vulnerabilities.
-
-Also, you can enhance your network's security by enabling MAC address filtering. This feature allows you to specify which devices are allowed to connect to your network based on their unique MAC addresses. By enabling MAC address filtering, you can prevent unauthorized devices from connecting to your network, even if they have the correct network password.
-
-Securing your home network is an ongoing process, and it's important to regularly update your router's firmware. Router manufacturers often release firmware updates that address security vulnerabilities and improve overall performance. By keeping your router's firmware up to date, you ensure that your network remains protected against the latest threats.
-
-Remember, securing your home network isn't a one-time task. It requires continuous vigilance and regular maintenance to stay one step ahead of potential threats. By following these basic steps, you can significantly enhance the security of your home wireless network and enjoy a safer online experience.
+Install your router manufacturer's firmware updates. Repeat the device separation check after changing firmware or Wi-Fi settings.
 
 ## Advanced Network Security Measures
 
@@ -82,11 +76,14 @@ When it comes to network security, it's important to go beyond the basics and ex
 
 ### Setting Up a Virtual Private Network (VPN)
 
-A Virtual Private Network (VPN) is a powerful tool that can provide an extra layer of security for your network. A VPN creates a secure connection between your device and the internet by encrypting your data and routing it through a server. This ensures that your online activities and communications remain private and protected.
+Follow your employer's instructions. Use the approved VPN client or managed sign-in portal when required. A work VPN encrypts traffic routed through its tunnel. Your employer controls which traffic uses it.
 
-By using a VPN, you can establish a secure tunnel between your device and the internet, making it difficult for anyone to intercept or access your data. This is especially important when connecting to public Wi-Fi networks, which are often unsecured and vulnerable to cyber attacks.
+#### Checklist for a managed work laptop
 
-Also, a VPN can help you bypass geographic restrictions and access region-restricted content. Whether you want to stream your favorite TV shows while traveling abroad or access websites that are blocked in your country, a VPN can provide you with the necessary tools to do so securely and anonymously.
+1. Keep the work laptop on trusted Wi-Fi or on a dedicated work network. Put visitors and smart-home devices on a guest or IoT network. Disable guest access to the local network and confirm each device's network in the router list.
+2. With two personal devices you own, confirm one reaches a known local service on the other from trusted Wi-Fi. Move the first device to the guest or IoT network. Confirm internet access still works and the local service is unreachable. See the [guest and IoT isolation test](/articles/mesh-wifi-guest-iot-isolation-test/).
+3. Open your employer's approved client or portal. Complete the expected multifactor prompt. Decline and report unexpected prompts. Open one approved work service and record its name, time, and result.
+4. If access still fails after a normal reconnect or you see a certificate warning, contact IT. Give the time, the error with sensitive details removed, and whether ordinary internet access works. Leave certificates, managed settings, and VPN routing under IT control.
 
 ### Using Network Security Software
 
@@ -141,14 +138,4 @@ Wrapping up, securing your home wireless network for teleworking is of utmost im
 
 ## Conclusion
 
-In an era defined by the convergence of technology and work, the importance of securing your home wireless network for teleworking can't be overstated. As we've explored, an unsecured network leaves you vulnerable to a many risks – from unauthorized access to devastating data breaches. The risks multiply in teleworking, where personal and professional worlds intertwine through digital bridges.
-
-We've dug into fundamental steps to fortify your home network's defenses. Changing default router settings, enabling robust encryption, and employing network security software are the cornerstones of a strong defense strategy. But these steps are just the beginning.
-
-To elevate your security stance, consider advanced measures. A Virtual Private Network (VPN) constructs an impervious shield around your digital activities, rendering them private and secure. Network security software, including firewalls and antivirus programs, stands as sentinels against threats that may lurk in the shadows.
-
-Yet, the journey doesn't end with implementation; vigilance is the watchword. Regularly updating your router's firmware and being alert to any unusual network activities act as sentinels against potential breaches. The interplay of technology and responsibility ensures that your home network remains an impregnable fortress.
-
-In teleworking, personal and professional worlds smoothly coexist. Therefore, safeguarding your digital realm isn't solely a matter of individual concern; it's a responsibility to your employer, clients, and colleagues. By embracing strong security practices, you fortify your role as a guardian of information, a custodian of privacy, and a champion of secure teleworking.
-
-Wrapping up, the path to securing your home wireless network for teleworking is a journey of understanding, implementation, and ongoing diligence. As you starting this journey, you pave the way for a future where remote work isn't only convenient but also unequivocally secure. Let your commitment to network security be the cornerstone of your digital endeavors – enabling you to telework with peace of mind and shaping a safer online world for all.
+Verify device separation and approved access before work. Repeat the check after changing your router or Wi-Fi. Report work-access errors to IT.

@@ -1,10 +1,10 @@
 ---
 title: "Protege tu red doméstica: teletrabaja con tranquilidad"
 date: 2023-10-21
-lastmod: 2026-11-12
+lastmod: 2026-12-29
 toc: true
 draft: false
-description: "Teletrabaja de forma segura y protege tus datos. Sigue estos pasos para proteger tu red inalámbrica doméstica y trabajar a distancia con seguridad."
+description: "Protege tu red doméstica para teletrabajar. Separa los dispositivos de invitados y del hogar inteligente y comprueba el acceso de trabajo autorizado."
 genre: ["Teletrabajo", "Seguridad de redes", "Red inalámbrica doméstica", "Trabajo remoto", "Ciberseguridad", "Trabajo desde casa", "Seguridad en Internet", "Protección de datos", "Seguridad digital", "Privacidad en línea"]
 tags: ["Teletrabajo", "Seguridad de redes", "Red inalámbrica doméstica", "Trabajo remoto", "Ciberseguridad", "Protección de datos", "Privacidad en línea", "Seguridad en Internet", "Trabajo a distancia", "Teletrabajador", "Trabajo desde casa", "Red segura", "VPN", "Cifrado inalámbrico", "Oficina en casa", "Actualización de firmware", "Conexión a Internet", "Configuración del router", "Antivirus", "Cortafuegos", "Detección de intrusiones", "Filtrado de direcciones MAC", "Prevención del phishing", "Contraseñas seguras", "Red privada virtual", "Filtración de datos", "Protección contra malware", "Seguridad digital", "Trabajo en línea"]
 cover: "/img/cover/secure-home-network-cartoon.webp"
@@ -62,17 +62,11 @@ Además de cambiar el nombre de usuario y la contraseña predeterminados, consid
 
 ### Activar el cifrado de red
 
-Otro paso clave es activar el cifrado de red. El cifrado hace que la información transmitida por la red sea ilegible para quien no tenga la clave. Hay varios protocolos, como WPA2, que ofrecen una protección sólida.
+Usa WPA3-Personal en la red de confianza si tus equipos lo admiten. Para mantener la compatibilidad, usa WPA2-Personal con AES. Evita WEP. Asigna un nombre distinto a cada red para reconocerla.
 
-Al activar el cifrado, elige la opción más segura disponible. WPA2 es el protocolo recomendado actualmente, ya que ofrece una protección robusta y es compatible con la mayoría de los dispositivos. Evita protocolos antiguos como WEP, vulnerables a diversos ataques.
+Consulta la lista de dispositivos del router para saber qué red usa cada equipo. Una dirección MAC identifica una interfaz de red. El filtrado MAC no sustituye la autenticación Wi-Fi ni el aislamiento de invitados.
 
-También puedes cambiar el nombre de red predeterminado (SSID) de tu red inalámbrica. Un SSID único y poco descriptivo dificulta que un atacante identifique el tipo de router que usas y aproveche vulnerabilidades conocidas.
-
-Otra forma de mejorar la seguridad es activar el filtrado de direcciones MAC. Esta función permite especificar qué dispositivos pueden conectarse a la red según su dirección MAC única. Así puedes impedir que se conecten dispositivos no autorizados, incluso si conocen la contraseña de la red.
-
-Proteger tu red doméstica es un proceso continuo. Actualiza periódicamente el firmware del router. Los fabricantes publican actualizaciones que corrigen vulnerabilidades de seguridad y mejoran el rendimiento. Mantener el firmware al día protege la red contra las amenazas más recientes.
-
-La seguridad de la red no es una tarea de una sola vez. Requiere atención constante y mantenimiento periódico para anticiparse a posibles amenazas. Estos pasos básicos mejoran la protección de tu red inalámbrica doméstica y hacen que tu experiencia en línea sea más segura.
+Instala las actualizaciones de firmware del fabricante del router. Vuelve a comprobar la separación después de actualizar el firmware o cambiar el Wi-Fi.
 
 ## Medidas avanzadas de seguridad de red
 
@@ -82,11 +76,14 @@ Ve más allá de lo básico para añadir una capa extra de protección a tu red.
 
 ### Configurar una red privada virtual (VPN)
 
-Una red privada virtual (VPN) es una herramienta eficaz para añadir una capa de seguridad a tu red. Crea una conexión segura entre tu dispositivo e Internet al cifrar tus datos y encaminarlos a través de un servidor. Así, tus actividades y comunicaciones en línea permanecen privadas y protegidas.
+Sigue las instrucciones de tu empresa. Usa el cliente VPN aprobado o el portal gestionado cuando corresponda. La VPN de trabajo cifra el tráfico que pasa por su túnel. Tu empresa decide qué tráfico lo usa.
 
-Con una VPN, estableces un túnel seguro entre tu dispositivo e Internet, lo que dificulta que alguien intercepte o acceda a tus datos. Esto es especialmente importante al conectarte a redes Wi-Fi públicas, que suelen ser inseguras y vulnerables a ciberataques.
+#### Lista de comprobación para un portátil de trabajo gestionado
 
-Una VPN también puede eludir restricciones geográficas y permitir el acceso a contenido limitado a ciertas regiones. Tanto si quieres ver tus programas favoritos mientras viajas al extranjero como acceder a sitios bloqueados en tu país, una VPN te permite hacerlo de forma segura y anónima.
+1. Conecta el portátil al Wi-Fi de confianza o a una red de trabajo exclusiva. Coloca a visitantes y equipos del hogar inteligente en una red de invitados o IoT. Desactiva el acceso de invitados a la red local y comprueba las conexiones en el router.
+2. Con dos equipos personales tuyos, comprueba desde el Wi-Fi de confianza que uno llega a un servicio local conocido del otro. Pasa el primero a la red de invitados o IoT. Comprueba que conserva Internet y pierde acceso al servicio local. Consulta la [prueba de aislamiento para invitados e IoT](/articles/mesh-wifi-guest-iot-isolation-test/).
+3. Abre el cliente o portal autorizado. Completa la solicitud de autenticación multifactor esperada. Rechaza y comunica las solicitudes inesperadas. Abre un servicio autorizado y anota su nombre, la hora y el resultado.
+4. Si el acceso sigue fallando tras reconectar normalmente o aparece una alerta de certificado, avisa al equipo informático. Indica la hora, el error sin datos sensibles y si funciona el acceso normal a Internet. Deja los certificados, los ajustes gestionados y las rutas VPN al equipo informático.
 
 ### Usar software de seguridad de red
 
@@ -141,14 +138,4 @@ Es fundamental proteger la red inalámbrica doméstica para teletrabajar. Compre
 
 ## Conclusión
 
-En una época marcada por la convergencia entre tecnología y trabajo, es esencial proteger la red inalámbrica doméstica para teletrabajar. Una red desprotegida te expone a muchos riesgos, desde accesos no autorizados hasta filtraciones de datos devastadoras. El teletrabajo multiplica esos riesgos, pues conecta los ámbitos personal y profesional mediante puentes digitales.
-
-Hemos repasado los pasos básicos para reforzar las defensas de tu red doméstica. Cambia la configuración predeterminada del router, activa un cifrado sólido y usa software de seguridad de red. Son pilares de una estrategia de defensa sólida, pero solo el comienzo.
-
-Para reforzar aún más la seguridad, considera medidas avanzadas. Una VPN crea una protección sólida alrededor de tus actividades digitales y las mantiene privadas y seguras. El software de seguridad de red, incluidos los cortafuegos y los antivirus, actúa como defensa frente a amenazas potenciales.
-
-La tarea no termina al implementar las medidas: la vigilancia es esencial. Actualiza periódicamente el firmware del router y presta atención a la actividad inusual de la red para detectar posibles brechas. La combinación de tecnología y responsabilidad ayuda a mantener protegida la red doméstica.
-
-Con el teletrabajo, los ámbitos personal y profesional conviven. Por eso, proteger tu entorno digital no es solo una cuestión individual; también es una responsabilidad con tu empleador, tus clientes y tus compañeros. Al adoptar buenas prácticas de seguridad, proteges la información y la privacidad y contribuyes a un teletrabajo seguro.
-
-Proteger la red inalámbrica doméstica para teletrabajar requiere comprender, aplicar y mantener las medidas. Al iniciar este camino, preparas un futuro en el que el trabajo remoto sea cómodo y seguro. Haz de la seguridad de red la base de tu actividad digital: podrás teletrabajar con tranquilidad y contribuir a que Internet sea más seguro para todos.
+Comprueba la separación de equipos y el acceso autorizado antes de trabajar. Repite la comprobación tras cambiar el router o el Wi-Fi. Comunica los errores de acceso al equipo informático.

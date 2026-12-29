@@ -1,10 +1,10 @@
 ---
 title: "Sichern Sie Ihr Heimnetzwerk: sicher und beruhigt im Homeoffice arbeiten"
 date: 2023-10-21
-lastmod: 2026-11-12
+lastmod: 2026-12-29
 toc: true
 draft: false
-description: "Arbeiten Sie sicher im Homeoffice und schützen Sie Ihre Daten. Mit diesen Schritten sichern Sie Ihr drahtloses Heimnetzwerk für die Arbeit aus der Ferne."
+description: "Sichern Sie Ihr Heimnetz für die Telearbeit. Trennen Sie Gast- und Smart-Home-Geräte ab und prüfen Sie den genehmigten Arbeitszugang."
 genre: ["Telearbeit", "Netzwerksicherheit", "Drahtloses Heimnetzwerk", "Remote-Arbeit", "Cybersicherheit", "Arbeit von zu Hause", "Internetsicherheit", "Datenschutz", "Digitale Sicherheit", "Online-Datenschutz"]
 tags: ["Telearbeit", "Netzwerksicherheit", "Drahtloses Heimnetzwerk", "Remote-Arbeit", "Cybersicherheit", "Datenschutz", "Online-Datenschutz", "Internetsicherheit", "Arbeit aus der Ferne", "Remote-Mitarbeiter", "Arbeit von zu Hause", "Sicheres Netzwerk", "VPN", "WLAN-Verschlüsselung", "Homeoffice", "Firmware-Update", "Internetverbindung", "Routereinstellungen", "Antivirensoftware", "Firewall", "Einbruchserkennung", "MAC-Adressfilter", "Phishing-Bewusstsein", "Starke Passwörter", "Virtuelles privates Netzwerk", "Datenpanne", "Schutz vor Schadsoftware", "Digitale Sicherheit", "Online-Arbeit"]
 cover: "/img/cover/secure-home-network-cartoon.webp"
@@ -62,17 +62,11 @@ Wählen Sie beim Ändern der Routereinstellungen ein [starkes Passwort](https://
 
 ### Netzwerkverschlüsselung aktivieren
 
-Ein weiterer wichtiger Schritt ist die Aktivierung der Netzwerkverschlüsselung. Verschlüsselung macht über das Netzwerk übertragene Informationen für Personen ohne den passenden Schlüssel unlesbar. Mehrere Protokolle, etwa WPA2, bieten einen starken Schutz.
+Nutzen Sie im vertrauenswürdigen Netz WPA3-Personal, wenn Ihre Geräte dies unterstützen. Für die Kompatibilität nutzen Sie WPA2-Personal mit AES. Meiden Sie WEP. Geben Sie jedem Netz einen eigenen Namen.
 
-Wählen Sie beim Aktivieren der Verschlüsselung die sicherste verfügbare Option. WPA2 ist derzeit das empfohlene Protokoll, bietet robusten Schutz und wird von den meisten Geräten unterstützt. Ältere Protokolle wie WEP sollten Sie vermeiden, da sie für verschiedene Angriffe anfällig sind.
+Prüfen Sie in der Geräteliste des Routers, welches Netz jedes Gerät nutzt. Eine MAC-Adresse kennzeichnet eine Netzwerkschnittstelle. MAC-Filter ersetzen weder die WLAN-Authentifizierung noch die Isolierung des Gastnetzes.
 
-Ändern Sie außerdem den Standardnamen (SSID) Ihres drahtlosen Netzwerks. Ein einzigartiger, nicht beschreibender SSID erschwert es Angreifern, Ihren Routertyp zu erkennen und bekannte Schwachstellen auszunutzen.
-
-Sie können die Sicherheit auch durch MAC-Adressfilterung verbessern. Damit legen Sie anhand der eindeutigen MAC-Adressen fest, welche Geräte sich mit Ihrem Netzwerk verbinden dürfen. So verhindern Sie Verbindungen nicht zugelassener Geräte, selbst wenn diese das richtige Netzwerkpasswort kennen.
-
-Die Sicherung Ihres Heimnetzwerks ist ein fortlaufender Prozess. Aktualisieren Sie deshalb regelmäßig die Firmware Ihres Routers. Hersteller veröffentlichen Updates, die Sicherheitslücken schließen und die Leistung verbessern. Mit aktueller Firmware schützen Sie Ihr Netzwerk vor den neuesten Bedrohungen.
-
-Netzwerksicherheit ist keine einmalige Aufgabe. Sie erfordert ständige Aufmerksamkeit und regelmäßige Wartung, damit Sie potenziellen Bedrohungen einen Schritt voraus sind. Mit diesen grundlegenden Maßnahmen erhöhen Sie die Sicherheit Ihres drahtlosen Heimnetzwerks und nutzen das Internet sicherer.
+Installieren Sie Firmware-Updates des Routerherstellers. Prüfen Sie die Trennung nach Änderungen an Firmware oder WLAN erneut.
 
 ## Erweiterte Maßnahmen für die Netzwerksicherheit
 
@@ -82,11 +76,14 @@ Gehen Sie über die Grundlagen hinaus und ergänzen Sie den Schutz Ihres Netzwer
 
 ### Ein virtuelles privates Netzwerk (VPN) einrichten
 
-Ein virtuelles privates Netzwerk (VPN) ist ein wirksames Werkzeug für zusätzlichen Netzwerkschutz. Es stellt eine sichere Verbindung zwischen Ihrem Gerät und dem Internet her, indem es Ihre Daten verschlüsselt und über einen Server leitet. So bleiben Ihre Online-Aktivitäten und Ihre Kommunikation privat und geschützt.
+Befolgen Sie die Vorgaben Ihres Arbeitgebers. Nutzen Sie bei Bedarf den genehmigten VPN-Client oder das verwaltete Anmeldeportal. Ein Firmen-VPN verschlüsselt den Verkehr durch seinen Tunnel. Ihr Arbeitgeber legt fest, welcher Verkehr diesen Weg nimmt.
 
-Mit einem VPN richten Sie einen sicheren Tunnel zwischen Ihrem Gerät und dem Internet ein. Dadurch wird es schwieriger, Ihre Daten abzufangen oder darauf zuzugreifen. Das ist besonders wichtig in öffentlichen WLAN-Netzen, die oft ungesichert und anfällig für Cyberangriffe sind.
+#### Checkliste für einen verwalteten Arbeitslaptop
 
-Mit einem VPN können Sie auch geografische Beschränkungen umgehen und auf regional begrenzte Inhalte zugreifen. Ob Sie auf Reisen Ihre Lieblingssendungen streamen oder in Ihrem Land gesperrte Websites öffnen möchten, ein VPN bietet Ihnen dafür eine sichere und anonyme Möglichkeit.
+1. Verbinden Sie den Arbeitslaptop mit dem vertrauenswürdigen WLAN oder einem eigenen Arbeitsnetz. Gäste und Smart-Home-Geräte gehören ins Gast- oder IoT-Netz. Sperren Sie den Zugriff von Gästen aufs lokale Netz und prüfen Sie die Zuordnung in der Geräteliste.
+2. Prüfen Sie mit zwei eigenen Geräten im vertrauenswürdigen WLAN den Zugriff auf einen bekannten lokalen Dienst. Wechseln Sie mit dem ersten Gerät ins Gast- oder IoT-Netz. Prüfen Sie, ob das Internet erreichbar und der lokale Dienst gesperrt ist. Siehe [Test zur Isolierung von Gast- und IoT-Netzen](/articles/mesh-wifi-guest-iot-isolation-test/).
+3. Öffnen Sie den genehmigten Client oder das Portal. Bestätigen Sie die erwartete Aufforderung zur Mehrfaktor-Authentifizierung. Lehnen Sie unerwartete Aufforderungen ab und melden Sie sie. Öffnen Sie einen genehmigten Dienst und notieren Sie Name, Uhrzeit und Ergebnis.
+4. Melden Sie Zugriffsfehler nach normalem Neuverbinden oder Zertifikatswarnungen der IT. Nennen Sie Uhrzeit, Fehler ohne vertrauliche Angaben und den Zustand des Internetzugangs. Überlassen Sie Zertifikate, verwaltete Einstellungen und VPN-Routing der IT.
 
 ### Netzwerksicherheitssoftware verwenden
 
@@ -141,14 +138,4 @@ Es ist sehr wichtig, Ihr drahtloses Heimnetzwerk für die Arbeit aus der Ferne z
 
 ## Fazit
 
-In einer Zeit, in der Technologie und Arbeit zusammenwachsen, ist die Sicherung des drahtlosen Heimnetzwerks für die Telearbeit besonders wichtig. Ein ungesichertes Netzwerk setzt Sie vielen Risiken aus, von unbefugtem Zugriff bis zu schwerwiegenden Datenpannen. Bei Telearbeit steigen diese Risiken, weil Privat- und Berufsleben über digitale Verbindungen zusammenkommen.
-
-Wir haben grundlegende Maßnahmen zum Schutz Ihres Heimnetzwerks behandelt. Ändern Sie die Standardeinstellungen Ihres Routers, aktivieren Sie starke Verschlüsselung und verwenden Sie Netzwerksicherheitssoftware. Diese Schritte sind die Grundlage einer starken Schutzstrategie, aber erst der Anfang.
-
-Für mehr Sicherheit können Sie erweiterte Maßnahmen umsetzen. Ein VPN schützt Ihre digitalen Aktivitäten und hält sie privat und sicher. Netzwerksicherheitssoftware, darunter Firewalls und Antivirenprogramme, wehrt mögliche Bedrohungen ab.
-
-Mit der Umsetzung ist es nicht getan, Wachsamkeit bleibt entscheidend. Aktualisieren Sie die Router-Firmware regelmäßig und achten Sie auf ungewöhnliche Netzwerkaktivitäten, um mögliche Sicherheitsverletzungen zu erkennen. Die Verbindung von Technik und Verantwortung hält Ihr Heimnetzwerk geschützt.
-
-Bei der Telearbeit bestehen Privat- und Berufsleben nebeneinander. Der Schutz Ihrer digitalen Umgebung ist deshalb nicht nur Ihre persönliche Angelegenheit, sondern auch eine Verantwortung gegenüber Ihrem Arbeitgeber, Ihren Kunden und Kollegen. Mit starken Sicherheitspraktiken schützen Sie Informationen und Privatsphäre und tragen zu sicherer Telearbeit bei.
-
-Die Sicherung Ihres drahtlosen Heimnetzwerks für die Telearbeit ist ein Weg aus Verständnis, Umsetzung und anhaltender Aufmerksamkeit. Wenn Sie damit beginnen, schaffen Sie die Grundlage für eine Zukunft, in der die Arbeit aus der Ferne bequem und eindeutig sicher ist. Machen Sie Netzwerksicherheit zur Grundlage Ihrer digitalen Arbeit. So können Sie beruhigt aus der Ferne arbeiten und zu einem sichereren Internet für alle beitragen.
+Prüfen Sie vor der Arbeit die Gerätetrennung und den genehmigten Zugang. Wiederholen Sie die Prüfung nach Router- oder WLAN-Änderungen. Melden Sie Zugriffsfehler der IT.

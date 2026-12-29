@@ -1,10 +1,10 @@
 ---
 title: "Proteja sua rede doméstica: trabalhe remotamente com tranquilidade"
 date: 2023-10-21
-lastmod: 2026-11-12
+lastmod: 2026-12-29
 toc: true
 draft: false
-description: "Trabalhe remotamente com segurança e proteja seus dados. Siga estas etapas para proteger sua rede Wi-Fi doméstica e trabalhar de qualquer lugar com segurança."
+description: "Proteja a rede doméstica para trabalhar remotamente. Separe os dispositivos de visitantes e de automação residencial e verifique o acesso de trabalho autorizado."
 genre: ["Teletrabalho", "Segurança de rede", "Rede sem fio doméstica", "Trabalho remoto", "Cibersegurança", "Trabalho em casa", "Segurança na Internet", "Proteção de dados", "Segurança digital", "Privacidade online"]
 tags: ["Teletrabalho", "Segurança de rede", "Rede sem fio doméstica", "Trabalho remoto", "Cibersegurança", "Proteção de dados", "Privacidade online", "Segurança na Internet", "Trabalho à distância", "Trabalhador remoto", "Trabalho em casa", "Rede segura", "VPN", "Criptografia sem fio", "Escritório em casa", "Atualização de firmware", "Conexão à Internet", "Configurações do roteador", "Antivírus", "Firewall", "Detecção de intrusão", "Filtragem de endereços MAC", "Conscientização sobre phishing", "Senhas fortes", "Rede virtual privada", "Violação de dados", "Proteção contra malware", "Segurança digital", "Trabalho online"]
 cover: "/img/cover/secure-home-network-cartoon.webp"
@@ -62,17 +62,11 @@ Além de alterar o nome de usuário e a senha padrão, considere desativar o ace
 
 ### Ative a criptografia de rede
 
-Outra etapa importante é ativar a criptografia de rede. A criptografia torna ilegíveis as informações transmitidas pela rede para quem não tem a chave. Há vários protocolos, como WPA2, que oferecem proteção sólida.
+Use WPA3-Personal na rede confiável se os equipamentos forem compatíveis. Para compatibilidade, use WPA2-Personal com AES. Evite WEP. Dê um nome distinto a cada rede para reconhecê-la.
 
-Ao ativar a criptografia, escolha a opção mais segura disponível. Atualmente, o WPA2 é o protocolo recomendado, pois oferece proteção robusta e é compatível com a maioria dos dispositivos. Evite protocolos antigos, como WEP, que são vulneráveis a diversos ataques.
+Consulte a lista de dispositivos do roteador para ver a rede de cada equipamento. Um endereço MAC identifica uma interface de rede. O filtro MAC não substitui a autenticação Wi-Fi nem o isolamento de visitantes.
 
-Considere também alterar o nome padrão (SSID) da rede sem fio. Um SSID exclusivo e pouco descritivo dificulta que possíveis atacantes identifiquem o tipo de roteador usado e explorem vulnerabilidades conhecidas.
-
-Você pode aumentar a segurança ativando a filtragem de endereços MAC. Esse recurso permite especificar quais dispositivos podem se conectar à rede com base em seus endereços MAC exclusivos. Assim, você impede que dispositivos não autorizados se conectem, mesmo que tenham a senha correta da rede.
-
-Proteger sua rede doméstica é um processo contínuo. Atualize regularmente o firmware do roteador. Os fabricantes lançam atualizações para corrigir vulnerabilidades e melhorar o desempenho. Manter o firmware atualizado ajuda a proteger a rede contra as ameaças mais recentes.
-
-A segurança de rede não é uma tarefa única. Ela exige atenção contínua e manutenção regular para antecipar possíveis ameaças. Com essas etapas básicas, você melhora a proteção da rede Wi-Fi doméstica e navega com mais segurança.
+Instale as atualizações de firmware do fabricante do roteador. Verifique a separação novamente após alterar o firmware ou as configurações de Wi-Fi.
 
 ## Medidas avançadas de segurança de rede
 
@@ -82,11 +76,14 @@ Vá além do básico para acrescentar outra camada de proteção à sua rede. Es
 
 ### Configure uma rede virtual privada (VPN)
 
-Uma rede virtual privada (VPN) é uma ferramenta eficaz para adicionar uma camada extra de segurança à rede. Ela cria uma conexão segura entre seu dispositivo e a Internet, criptografando seus dados e encaminhando-os por um servidor. Assim, suas atividades e comunicações online permanecem privadas e protegidas.
+Siga as orientações da sua empresa. Use o cliente VPN aprovado ou o portal gerenciado quando exigido. A VPN corporativa criptografa o tráfego que passa pelo túnel. A empresa define qual tráfego usa esse caminho.
 
-Com uma VPN, você cria um túnel seguro entre seu dispositivo e a Internet, dificultando a interceptação ou o acesso aos seus dados. Isso é especialmente importante ao usar redes Wi-Fi públicas, que muitas vezes não são seguras e são vulneráveis a ataques cibernéticos.
+#### Lista de verificação para um notebook corporativo gerenciado
 
-Uma VPN também pode contornar restrições geográficas e permitir o acesso a conteúdo limitado a certas regiões. Seja para assistir a seus programas favoritos durante uma viagem internacional ou acessar sites bloqueados em seu país, a VPN permite fazer isso com segurança e anonimato.
+1. Conecte o notebook ao Wi-Fi confiável ou a uma rede exclusiva para trabalho. Coloque visitantes e dispositivos de automação em uma rede de visitantes ou IoT. Desative o acesso de visitantes à rede local e confira as conexões na lista do roteador.
+2. Com dois dispositivos pessoais, confirme pelo Wi-Fi confiável que o primeiro acessa um serviço local conhecido no segundo. Mova o primeiro para a rede de visitantes ou IoT. Confirme que a internet funciona e que o serviço local fica inacessível. Consulte o [teste de isolamento para visitantes e IoT](/articles/mesh-wifi-guest-iot-isolation-test/).
+3. Abra o cliente ou portal aprovado. Conclua a solicitação esperada de autenticação multifator. Recuse e comunique solicitações inesperadas. Abra um serviço autorizado e anote o nome, o horário e o resultado.
+4. Se o acesso falhar após reconectar normalmente ou aparecer um aviso de certificado, contate a equipe de TI. Informe o horário, o erro sem dados sensíveis e se a internet funciona normalmente. Deixe certificados, configurações gerenciadas e rotas da VPN sob controle da TI.
 
 ### Use software de segurança de rede
 
@@ -141,14 +138,4 @@ Atualize regularmente os sistemas operacionais e softwares dos seus dispositivos
 
 ## Conclusão
 
-Em uma era marcada pela convergência entre tecnologia e trabalho, é fundamental proteger sua rede Wi-Fi doméstica para trabalhar remotamente. Uma rede desprotegida deixa você vulnerável a muitos riscos, desde acesso não autorizado até violações devastadoras de dados. No trabalho remoto, esses riscos aumentam, pois as vidas pessoal e profissional se conectam por meio de pontes digitais.
-
-Vimos as etapas fundamentais para reforçar as defesas da rede doméstica. Altere as configurações padrão do roteador, ative uma criptografia robusta e use software de segurança de rede. Essas medidas são a base de uma estratégia de defesa sólida, mas representam apenas o começo.
-
-Para elevar a segurança, considere medidas avançadas. Uma VPN cria uma proteção forte em torno das atividades digitais, mantendo-as privadas e seguras. Softwares de segurança de rede, incluindo firewalls e antivírus, atuam como sentinelas contra possíveis ameaças.
-
-A segurança não termina quando as medidas são implementadas; a vigilância continua essencial. Atualize regularmente o firmware do roteador e preste atenção a atividades incomuns na rede para detectar possíveis violações. A combinação de tecnologia e responsabilidade ajuda a manter sua rede doméstica protegida.
-
-No trabalho remoto, as vidas pessoal e profissional coexistem. Portanto, proteger seu ambiente digital não é apenas uma preocupação individual; também é uma responsabilidade com seu empregador, clientes e colegas. Ao adotar práticas fortes de segurança, você protege informações e privacidade e contribui para um trabalho remoto seguro.
-
-Proteger a rede Wi-Fi doméstica para o trabalho remoto é uma jornada de compreensão, implementação e cuidado contínuo. Ao começar, você abre caminho para um futuro em que o trabalho remoto seja prático e inquestionavelmente seguro. Faça da segurança de rede a base das suas atividades digitais: trabalhe remotamente com tranquilidade e ajude a tornar o mundo online mais seguro para todos.
+Verifique a separação dos dispositivos e o acesso autorizado antes do trabalho. Repita após alterar o roteador ou o Wi-Fi. Informe erros de acesso à equipe de TI.

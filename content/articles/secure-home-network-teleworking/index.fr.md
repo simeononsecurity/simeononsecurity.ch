@@ -1,10 +1,10 @@
 ---
 title: "Sécurisez votre réseau domestique : télétravaillez en toute sérénité"
 date: 2023-10-21
-lastmod: 2026-11-12
+lastmod: 2026-12-29
 toc: true
 draft: false
-description: "Télétravaillez en toute sécurité et protégez vos données. Suivez ces étapes pour sécuriser votre réseau Wi-Fi domestique et travailler à distance sereinement."
+description: "Sécurisez votre réseau domestique pour le télétravail. Isolez les appareils invités et connectés, puis vérifiez l'accès professionnel autorisé."
 genre: ["Télétravail", "Sécurité réseau", "Réseau sans fil domestique", "Travail à distance", "Cybersécurité", "Travail à domicile", "Sécurité Internet", "Protection des données", "Sécurité numérique", "Vie privée en ligne"]
 tags: ["Télétravail", "Sécurité réseau", "Réseau sans fil domestique", "Travail à distance", "Cybersécurité", "Protection des données", "Vie privée en ligne", "Sécurité Internet", "Télétravail", "Télétravailleur", "Travail à domicile", "Réseau sécurisé", "VPN", "Chiffrement sans fil", "Bureau à domicile", "Mise à jour du firmware", "Connexion Internet", "Paramètres du routeur", "Antivirus", "Pare-feu", "Détection des intrusions", "Filtrage des adresses MAC", "Sensibilisation au phishing", "Mots de passe robustes", "Réseau privé virtuel", "Violation de données", "Protection contre les logiciels malveillants", "Sécurité numérique", "Travail en ligne"]
 cover: "/img/cover/secure-home-network-cartoon.webp"
@@ -62,17 +62,11 @@ En plus de modifier le nom d'utilisateur et le mot de passe par défaut, pensez 
 
 ### Activer le chiffrement réseau
 
-Une autre étape essentielle consiste à activer le chiffrement réseau. Le chiffrement rend illisibles les informations transmises sur votre réseau pour toute personne qui ne possède pas la clé. Plusieurs protocoles existent, comme WPA2, qui offre une protection solide.
+Utilisez WPA3-Personal sur le réseau de confiance si votre matériel le permet. Pour la compatibilité, choisissez WPA2-Personal avec AES. Évitez WEP. Donnez à chaque réseau un nom distinct pour le reconnaître.
 
-Lors de l'activation du chiffrement, choisissez l'option la plus sûre disponible. WPA2 est actuellement le protocole recommandé : il offre une protection robuste et est pris en charge par la plupart des appareils. Évitez les anciens protocoles comme WEP, vulnérables à différentes attaques.
+Consultez la liste des appareils du routeur pour vérifier leur réseau. Une adresse MAC identifie une interface réseau. Le filtrage MAC ne remplace ni l'authentification Wi-Fi ni l'isolement des invités.
 
-Pensez également à modifier le nom de réseau par défaut (SSID) de votre réseau sans fil. Un SSID unique et peu descriptif complique l'identification de votre type de routeur par les attaquants et rend plus difficile l'exploitation de vulnérabilités connues.
-
-Vous pouvez renforcer la sécurité en activant le filtrage des adresses MAC. Cette fonction vous permet de déterminer quels appareils peuvent se connecter au réseau à partir de leur adresse MAC unique. Vous empêchez ainsi les appareils non autorisés de se connecter, même s'ils connaissent le mot de passe du réseau.
-
-La sécurisation de votre réseau domestique est un processus continu. Mettez régulièrement à jour le firmware de votre routeur. Les fabricants publient des mises à jour qui corrigent les vulnérabilités et améliorent les performances. Un firmware à jour protège votre réseau contre les menaces les plus récentes.
-
-La sécurité réseau n'est pas une tâche ponctuelle. Elle demande une vigilance constante et un entretien régulier pour garder une longueur d'avance sur les menaces potentielles. Ces étapes de base renforcent la sécurité de votre réseau Wi-Fi domestique et rendent votre expérience en ligne plus sûre.
+Installez les mises à jour du micrologiciel fournies par le fabricant. Revérifiez la séparation après une mise à jour ou une modification du Wi-Fi.
 
 ## Mesures avancées de sécurité réseau
 
@@ -82,11 +76,14 @@ Allez au-delà des bases pour ajouter une couche de protection à votre réseau.
 
 ### Configurer un réseau privé virtuel (VPN)
 
-Un réseau privé virtuel (VPN) est un outil efficace qui ajoute une couche de sécurité à votre réseau. Il crée une connexion sécurisée entre votre appareil et Internet en chiffrant vos données et en les acheminant par un serveur. Vos activités et vos communications en ligne restent ainsi privées et protégées.
+Suivez les consignes de votre employeur. Utilisez le client VPN approuvé ou le portail de connexion géré si nécessaire. Un VPN professionnel chiffre le trafic qui passe par son tunnel. Votre employeur détermine quelles données y passent.
 
-Un VPN crée un tunnel sécurisé entre votre appareil et Internet, ce qui rend vos données plus difficiles à intercepter ou à consulter. C'est particulièrement important sur les réseaux Wi-Fi publics, souvent non sécurisés et vulnérables aux cyberattaques.
+#### Liste de contrôle pour un ordinateur professionnel géré
 
-Un VPN peut aussi contourner les restrictions géographiques et donner accès à des contenus réservés à certaines régions. Que vous souhaitiez regarder vos émissions préférées en voyage ou consulter des sites bloqués dans votre pays, il vous permet de le faire de manière sûre et anonyme.
+1. Gardez l'ordinateur de travail sur le Wi-Fi de confiance ou un réseau dédié. Placez les visiteurs et les objets connectés sur un réseau invité ou IoT. Désactivez l'accès des invités au réseau local et vérifiez les connexions dans la liste du routeur.
+2. Avec deux appareils personnels, vérifiez que l'un accède à un service local connu sur l'autre via le Wi-Fi de confiance. Déplacez le premier sur le réseau invité ou IoT. Vérifiez que l'accès Internet fonctionne encore et que le service local n'est plus accessible. Consultez le [test d'isolement des invités et des objets connectés](/articles/mesh-wifi-guest-iot-isolation-test/).
+3. Ouvrez le client ou le portail approuvé. Répondez à la demande d'authentification multifacteur attendue. Refusez et signalez les demandes imprévues. Ouvrez un service autorisé et notez son nom, l'heure et le résultat.
+4. Si l'accès échoue après une reconnexion normale ou qu'un avertissement de certificat apparaît, contactez l'assistance informatique. Indiquez l'heure, l'erreur sans détails sensibles et l'état de l'accès Internet. Laissez-lui gérer les certificats, les réglages administrés et le routage VPN.
 
 ### Utiliser des logiciels de sécurité réseau
 
@@ -141,14 +138,4 @@ Il est essentiel de sécuriser votre réseau Wi-Fi domestique pour télétravail
 
 ## Conclusion
 
-À une époque marquée par la convergence de la technologie et du travail, il est essentiel de sécuriser votre réseau Wi-Fi domestique pour télétravailler. Un réseau non sécurisé vous expose à de nombreux risques, de l'accès non autorisé aux violations de données dévastatrices. Le télétravail multiplie ces risques, car vos vies personnelle et professionnelle sont reliées par des passerelles numériques.
-
-Nous avons présenté les étapes fondamentales pour renforcer les défenses de votre réseau domestique. Modifiez les paramètres par défaut de votre routeur, activez un chiffrement robuste et utilisez des logiciels de sécurité réseau. Ces mesures sont les piliers d'une stratégie de défense solide, mais elles ne sont qu'un début.
-
-Pour renforcer la sécurité, envisagez des mesures avancées. Un VPN crée une protection solide autour de vos activités numériques et les rend privées et sûres. Les logiciels de sécurité réseau, notamment les pare-feu et les antivirus, font barrage aux menaces potentielles.
-
-La sécurité ne s'arrête pas à la mise en place des mesures : la vigilance reste essentielle. Mettez régulièrement à jour le firmware de votre routeur et surveillez toute activité réseau inhabituelle pour repérer les violations potentielles. La technologie associée à la responsabilité contribue à protéger votre réseau domestique.
-
-En télétravail, vies personnelle et professionnelle coexistent. Protéger votre environnement numérique n'est donc pas seulement une préoccupation individuelle : c'est aussi une responsabilité envers votre employeur, vos clients et vos collègues. En adoptant de bonnes pratiques de sécurité, vous protégez les informations et la vie privée et contribuez à sécuriser le télétravail.
-
-Sécuriser votre réseau Wi-Fi domestique pour télétravailler est une démarche qui passe par la compréhension, la mise en œuvre et la vigilance continue. En vous y engageant, vous préparez un avenir où le travail à distance est pratique et sans équivoque sécurisé. Faites de la sécurité réseau le fondement de votre activité numérique : vous pourrez télétravailler sereinement et contribuer à un Internet plus sûr pour tous.
+Vérifiez la séparation des appareils et l'accès autorisé avant de travailler. Recommencez après une modification du routeur ou du Wi-Fi. Signalez les erreurs d'accès à l'assistance informatique.

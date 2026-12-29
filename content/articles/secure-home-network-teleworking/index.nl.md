@@ -1,10 +1,10 @@
 ---
 title: "Beveilig je thuisnetwerk: werk op afstand met een gerust gevoel"
 date: 2023-10-21
-lastmod: 2026-11-12
+lastmod: 2026-12-29
 toc: true
 draft: false
-description: "Werk veilig op afstand en bescherm je gegevens. Volg deze stappen om je draadloze thuisnetwerk te beveiligen voor een veilige thuiswerkplek."
+description: "Beveilig je thuisnetwerk voor thuiswerk. Scheid gasten en slimme apparaten en controleer de goedgekeurde toegang tot je werk."
 genre: ["Thuiswerken", "Netwerkbeveiliging", "Draadloos thuisnetwerk", "Werken op afstand", "Cyberbeveiliging", "Thuiswerk", "Internetveiligheid", "Gegevensbescherming", "Digitale beveiliging", "Online privacy"]
 tags: ["Thuiswerken", "Netwerkbeveiliging", "Draadloos thuisnetwerk", "Werken op afstand", "Cyberbeveiliging", "Gegevensbescherming", "Online privacy", "Internetveiligheid", "Telewerken", "Thuiswerker", "Thuiswerk", "Beveiligd netwerk", "VPN", "Draadloze versleuteling", "Thuiswerkplek", "Firmware-update", "Internetverbinding", "Routerinstellingen", "Antivirussoftware", "Firewall", "Inbraakdetectie", "MAC-adresfiltering", "Bewustzijn van phishing", "Sterke wachtwoorden", "Virtueel privénetwerk", "Datalek", "Bescherming tegen malware", "Digitale veiligheid", "Online werken"]
 cover: "/img/cover/secure-home-network-cartoon.webp"
@@ -62,17 +62,11 @@ Wijzig naast de standaardgebruikersnaam en het wachtwoord ook de externe toegang
 
 ### Netwerkversleuteling inschakelen
 
-Een andere belangrijke stap is netwerkversleuteling inschakelen. Versleuteling maakt verzonden informatie onleesbaar voor iedereen die de versleutelingssleutel niet heeft. Er zijn verschillende protocollen, zoals WPA2, die je netwerk goed beveiligen.
+Gebruik WPA3-Personal op het vertrouwde netwerk als je apparatuur dit ondersteunt. Gebruik anders WPA2-Personal met AES. Vermijd WEP. Geef elk netwerk een eigen herkenbare naam.
 
-Kies bij het instellen van versleuteling de veiligste beschikbare optie. WPA2 is momenteel het aanbevolen protocol en wordt door de meeste apparaten ondersteund. Vermijd oudere protocollen zoals WEP, omdat die kwetsbaar zijn voor verschillende aanvallen.
+Controleer in de apparatenlijst van de router met welk netwerk elk apparaat verbonden is. Een MAC-adres identificeert een netwerkinterface. MAC-filtering vervangt wifi-authenticatie en gastisolatie niet.
 
-Overweeg ook de standaardnetwerknaam (SSID) van je draadloze netwerk te wijzigen. Met een unieke, niet-beschrijvende SSID wordt het voor aanvallers moeilijker om het routertype te herkennen en bekende kwetsbaarheden uit te buiten.
-
-Je kunt de beveiliging verder verbeteren met MAC-adresfiltering. Deze functie laat je bepalen welke apparaten verbinding mogen maken op basis van hun unieke MAC-adres. Zo voorkom je dat onbevoegde apparaten toegang krijgen, zelfs als ze het juiste netwerkwachtwoord hebben.
-
-Je thuisnetwerk beveiligen is een doorlopend proces. Werk daarom regelmatig de firmware van je router bij. Fabrikanten brengen updates uit die beveiligingsproblemen verhelpen en de prestaties verbeteren. Met actuele firmware bescherm je je netwerk tegen de nieuwste bedreigingen.
-
-Netwerkbeveiliging is geen eenmalige taak. Je hebt voortdurende aandacht en regelmatig onderhoud nodig om bedreigingen voor te blijven. Met deze basisstappen vergroot je de beveiliging van je draadloze thuisnetwerk en gebruik je internet veiliger.
+Installeer firmware-updates van de routerfabrikant. Controleer de scheiding opnieuw na wijzigingen aan firmware of wifi.
 
 ## Geavanceerde netwerkbeveiliging
 
@@ -82,11 +76,14 @@ Ga bij netwerkbeveiliging verder dan de basis om je netwerk een extra beschermin
 
 ### Een virtueel privénetwerk (VPN) instellen
 
-Een virtueel privénetwerk (VPN) is een krachtig hulpmiddel dat je netwerk extra beveiliging biedt. Een VPN maakt een beveiligde verbinding tussen je apparaat en internet. Het versleutelt je gegevens en leidt ze via een server om, zodat je online activiteiten en communicatie privé blijven.
+Volg de instructies van je werkgever. Gebruik waar nodig de goedgekeurde VPN-client of het beheerde aanmeldportaal. Een zakelijke VPN versleutelt het verkeer door de tunnel. Je werkgever bepaalt welk verkeer door de tunnel gaat.
 
-Met een VPN leg je een beveiligde tunnel aan tussen je apparaat en internet. Daardoor wordt het moeilijker voor anderen om je gegevens te onderscheppen of in te zien. Dit is vooral belangrijk op openbare wifi-netwerken, die vaak onbeveiligd en kwetsbaar voor cyberaanvallen zijn.
+#### Controlelijst voor een beheerde werklaptop
 
-Een VPN kan ook geografische beperkingen omzeilen en toegang geven tot inhoud die per regio is beperkt. Je kunt bijvoorbeeld tijdens een reis programma's streamen of websites openen die in een bepaald land zijn geblokkeerd, met meer privacy.
+1. Verbind de laptop met vertrouwde wifi of een apart werknetwerk. Zet gasten en slimme apparaten op een gast- of IoT-netwerk. Blokkeer gasttoegang tot het lokale netwerk en controleer de apparatenlijst.
+2. Controleer met twee eigen apparaten via vertrouwde wifi of het eerste apparaat een bekende lokale dienst op het tweede bereikt. Verplaats het eerste naar het gast- of IoT-netwerk. Controleer dat internet werkt en de lokale dienst onbereikbaar is. Zie de [isolatietest voor gasten en IoT](/articles/mesh-wifi-guest-iot-isolation-test/).
+3. Open de goedgekeurde client of het portaal. Voltooi het verwachte verzoek om meervoudige verificatie. Weiger en meld onverwachte verzoeken. Open een goedgekeurde dienst en noteer de naam, tijd en uitkomst.
+4. Neem contact op met IT als toegang na normaal opnieuw verbinden mislukt of als je een certificaatwaarschuwing ziet. Meld tijd, fout zonder gevoelige gegevens en of internet werkt. Laat certificaten, beheerde instellingen en VPN-routering aan IT over.
 
 ### Netwerkbeveiligingssoftware gebruiken
 
@@ -141,14 +138,4 @@ Je draadloze thuisnetwerk beveiligen voor thuiswerk is uiterst belangrijk. Begri
 
 ## Conclusie
 
-In een tijd waarin technologie en werk steeds meer samenkomen, is het belangrijk je draadloze thuisnetwerk voor thuiswerk te beveiligen. Een onbeveiligd netwerk stelt je bloot aan uiteenlopende risico's, van ongeoorloofde toegang tot ernstige datalekken. Bij thuiswerken nemen die risico's toe, omdat je privé- en werkwereld digitaal met elkaar verbonden zijn.
-
-We hebben de basisstappen besproken om je thuisnetwerk te beschermen. Wijzig de standaardinstellingen van je router, schakel sterke versleuteling in en gebruik netwerkbeveiligingssoftware. Deze maatregelen vormen de basis van een sterke beveiliging, maar zijn slechts het begin.
-
-Voor extra beveiliging kun je ook geavanceerde maatregelen overwegen. Een VPN beveiligt je online activiteiten en houdt ze privé. Netwerkbeveiligingssoftware, zoals firewalls en antivirusprogramma's, helpt bedreigingen tegen te houden.
-
-Beveiliging eindigt niet zodra je de maatregelen hebt ingesteld. Blijf alert. Werk je routerfirmware regelmatig bij en let op ongebruikelijke netwerkactiviteit om mogelijke incidenten op te sporen. De combinatie van techniek en verantwoordelijkheid houdt je thuisnetwerk beter beschermd.
-
-Bij thuiswerken komen privé- en werkleven samen. Je digitale omgeving beschermen is daarom niet alleen jouw verantwoordelijkheid, maar raakt ook je werkgever, klanten en collega's. Met sterke beveiligingspraktijken bescherm je informatie en privacy en help je thuiswerken veilig te houden.
-
-Je draadloze thuisnetwerk voor thuiswerk beveiligen vraagt begrip, uitvoering en voortdurende aandacht. Begin met de juiste stappen en bouw aan een toekomst waarin werken op afstand gemakkelijk én veilig is. Maak netwerkbeveiliging een vast onderdeel van je digitale werk en werk met een gerust gevoel aan een veiliger internet voor iedereen.
+Controleer de scheiding en goedgekeurde toegang voor je aan het werk gaat. Herhaal de controle na wijzigingen aan router of wifi. Meld toegangsproblemen aan IT.

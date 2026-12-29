@@ -1,10 +1,10 @@
 ---
 title: "Zabezpiecz sieć domową: bezpieczna praca zdalna"
 date: 2023-10-21
-lastmod: 2026-11-12
+lastmod: 2026-12-29
 toc: true
 draft: false
-description: "Pracuj zdalnie bezpiecznie i chroń swoje dane. Wykonaj te kroki, aby zabezpieczyć domową sieć Wi-Fi i bezpiecznie łączyć się z usługami służbowymi."
+description: "Zabezpiecz domową sieć do pracy zdalnej. Oddziel urządzenia gości i inteligentnego domu oraz sprawdź zatwierdzony dostęp służbowy."
 genre: ["Praca zdalna", "Bezpieczeństwo sieci", "Domowa sieć bezprzewodowa", "Telepraca", "Cyberbezpieczeństwo", "Praca z domu", "Bezpieczeństwo w internecie", "Ochrona danych", "Bezpieczeństwo cyfrowe", "Prywatność online"]
 tags: ["Praca zdalna", "Bezpieczeństwo sieci", "Domowa sieć bezprzewodowa", "Telepraca", "Cyberbezpieczeństwo", "Ochrona danych", "Prywatność online", "Bezpieczeństwo w internecie", "Praca zdalna", "Pracownik zdalny", "Praca z domu", "Bezpieczna sieć", "VPN", "Szyfrowanie Wi-Fi", "Domowe biuro", "Aktualizacja oprogramowania układowego", "Połączenie internetowe", "Ustawienia routera", "Program antywirusowy", "Zapora sieciowa", "Wykrywanie włamań", "Filtrowanie adresów MAC", "Świadomość phishingu", "Silne hasła", "Wirtualna sieć prywatna", "Naruszenie danych", "Ochrona przed złośliwym oprogramowaniem", "Bezpieczeństwo cyfrowe", "Praca online"]
 cover: "/img/cover/secure-home-network-cartoon.webp"
@@ -62,17 +62,11 @@ Oprócz zmiany domyślnej nazwy użytkownika i hasła rozważ wyłączenie zdaln
 
 ### Włącz szyfrowanie sieci
 
-Kolejnym ważnym krokiem jest włączenie szyfrowania sieci. Szyfrowanie sprawia, że przesyłane dane są nieczytelne dla osób, które nie mają klucza. Dostępne protokoły, takie jak WPA2, zapewniają dobrą ochronę sieci.
+Użyj WPA3-Personal w zaufanej sieci, jeśli obsługuje go twój sprzęt. Dla zgodności użyj WPA2-Personal z AES. Unikaj WEP. Nadaj każdej sieci inną rozpoznawalną nazwę.
 
-Wybierz najbezpieczniejszą dostępną opcję. WPA2 jest obecnie zalecanym protokołem i obsługuje go większość urządzeń. Unikaj starszych protokołów, takich jak WEP, ponieważ są podatne na różne ataki.
+Sprawdź na liście urządzeń routera, z której sieci korzysta każde urządzenie. Adres MAC identyfikuje interfejs sieciowy. Filtrowanie MAC nie zastępuje uwierzytelniania Wi-Fi ani izolacji gości.
 
-Rozważ też zmianę domyślnej nazwy sieci bezprzewodowej (SSID). Unikalna, niewskazująca na model routera nazwa utrudnia napastnikom rozpoznanie sprzętu i wykorzystanie znanych luk.
-
-Możesz dodatkowo włączyć filtrowanie adresów MAC. Ta funkcja określa, które urządzenia mogą łączyć się z siecią na podstawie ich unikalnych adresów MAC. Pomaga ograniczyć dostęp nieznanym urządzeniom, nawet jeśli znają hasło do sieci.
-
-Zabezpieczanie sieci domowej to ciągły proces. Regularnie aktualizuj oprogramowanie układowe routera. Producenci publikują aktualizacje, które usuwają luki i poprawiają działanie urządzeń. Aktualne oprogramowanie pomaga chronić sieć przed nowymi zagrożeniami.
-
-Bezpieczeństwo sieci wymaga stałej uwagi i regularnej konserwacji. Podstawowe kroki poprawiają ochronę domowej sieci bezprzewodowej i pomagają bezpieczniej korzystać z internetu.
+Instaluj aktualizacje oprogramowania routera od producenta. Ponownie sprawdź separację po aktualizacji lub zmianach Wi-Fi.
 
 ## Zaawansowane środki bezpieczeństwa sieci
 
@@ -82,11 +76,14 @@ Warto wyjść poza podstawy i zadbać o dodatkową ochronę danych, prywatności
 
 ### Skonfiguruj wirtualną sieć prywatną (VPN)
 
-Wirtualna sieć prywatna (VPN) to narzędzie, które może dodatkowo chronić połączenie. VPN szyfruje dane i przekazuje je przez serwer, tworząc bezpieczne połączenie między urządzeniem a internetem. Dzięki temu twoja aktywność i komunikacja online pozostają bardziej prywatne.
+Stosuj się do instrukcji pracodawcy. Gdy jest to wymagane, użyj zatwierdzonego klienta VPN lub zarządzanego portalu logowania. Służbowa sieć VPN szyfruje ruch w tunelu. Pracodawca określa, który ruch trafia do tunelu.
 
-VPN tworzy zaszyfrowany tunel między urządzeniem a internetem. Utrudnia innym przechwycenie lub odczytanie twoich danych. Ma to szczególne znaczenie w publicznych sieciach Wi-Fi, które często są niezabezpieczone i podatne na cyberataki.
+#### Lista kontrolna dla zarządzanego laptopa służbowego
 
-VPN może też omijać ograniczenia geograficzne i zapewniać dostęp do treści dostępnych tylko w niektórych regionach. Podczas podróży możesz na przykład oglądać programy lub otwierać strony zablokowane w danym kraju, zachowując większą prywatność.
+1. Podłącz laptop do zaufanej sieci Wi-Fi lub osobnej sieci służbowej. Umieść gości i urządzenia inteligentnego domu w sieci gościnnej lub IoT. Zablokuj gościom dostęp do sieci lokalnej i sprawdź listę urządzeń na routerze.
+2. Użyj dwóch własnych urządzeń. W zaufanej sieci sprawdź, czy pierwsze urządzenie otwiera znaną usługę lokalną na drugim. Przełącz pierwsze do sieci gościnnej lub IoT. Sprawdź, czy internet działa, a usługa lokalna jest niedostępna. Zobacz [test izolacji gości i IoT](/articles/mesh-wifi-guest-iot-isolation-test/).
+3. Otwórz zatwierdzonego klienta lub portal. Potwierdź oczekiwaną prośbę o uwierzytelnienie wieloskładnikowe. Odrzuć i zgłoś nieoczekiwane prośby. Otwórz zatwierdzoną usługę i zapisz nazwę, godzinę oraz wynik.
+4. Jeśli dostęp nadal nie działa po ponownym połączeniu lub widzisz ostrzeżenie o certyfikacie, skontaktuj się z IT. Podaj godzinę, błąd bez danych wrażliwych i stan dostępu do internetu. Pozostaw certyfikaty, zarządzane ustawienia i routing VPN zespołowi IT.
 
 ### Korzystaj z oprogramowania do ochrony sieci
 
@@ -140,14 +137,4 @@ Zabezpieczenie domowej sieci Wi-Fi ma duże znaczenie podczas pracy zdalnej. Poz
 
 ## Podsumowanie
 
-W czasach, gdy technologia i praca coraz mocniej się łączą, zabezpieczenie domowej sieci Wi-Fi do pracy zdalnej ma duże znaczenie. Niezabezpieczona sieć naraża cię na różne zagrożenia, od nieuprawnionego dostępu po poważne wycieki danych. Ryzyko rośnie podczas pracy zdalnej, ponieważ świat prywatny i zawodowy łączą się przez sieć.
-
-Omówiliśmy podstawowe sposoby ochrony sieci domowej. Zmień domyślne ustawienia routera, włącz silne szyfrowanie i korzystaj z oprogramowania do ochrony sieci. Te środki tworzą podstawę ochrony, ale są dopiero początkiem.
-
-Aby poprawić bezpieczeństwo, rozważ dodatkowe środki. VPN pomaga chronić prywatność aktywności online. Zapory i programy antywirusowe pomagają powstrzymywać zagrożenia.
-
-Bezpieczeństwo wymaga stałej czujności. Regularnie aktualizuj oprogramowanie routera i obserwuj nietypową aktywność w sieci, aby wykrywać możliwe incydenty. Technologia i odpowiedzialne nawyki wspólnie pomagają chronić sieć domową.
-
-Praca zdalna łączy życie prywatne i zawodowe. Ochrona twojego środowiska cyfrowego ma więc znaczenie także dla pracodawcy, klientów i współpracowników. Dobre praktyki pomagają chronić informacje i prywatność oraz wspierają bezpieczną pracę zdalną.
-
-Zabezpieczenie domowej sieci Wi-Fi wymaga wiedzy, wdrożenia środków ochrony i stałej uwagi. Zacznij od właściwych kroków, aby praca zdalna była wygodna i bezpieczna. Uczyń bezpieczeństwo sieci stałą częścią swojej pracy cyfrowej.
+Sprawdź separację urządzeń i zatwierdzony dostęp przed pracą. Powtórz sprawdzenie po zmianach routera lub Wi-Fi. Zgłoś problemy z dostępem zespołowi IT.

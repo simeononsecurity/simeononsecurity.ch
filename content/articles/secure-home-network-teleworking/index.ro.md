@@ -1,10 +1,10 @@
 ---
 title: "Securizează-ți rețeaua de acasă: lucrează la distanță în siguranță"
 date: 2023-10-21
-lastmod: 2026-11-12
+lastmod: 2026-12-29
 toc: true
 draft: false
-description: "Lucrează în siguranță de la distanță și protejează-ți datele. Urmează acești pași pentru a securiza rețeaua wireless de acasă și a lucra în siguranță."
+description: "Protejează rețeaua de acasă pentru telemuncă. Separă vizitatorii și dispozitivele inteligente și verifică accesul de serviciu aprobat."
 genre: ["Telemuncă", "Securitatea rețelelor", "Rețea wireless de acasă", "Muncă la distanță", "Securitate cibernetică", "Lucru de acasă", "Siguranță pe internet", "Protecția datelor", "Securitate digitală", "Confidențialitate online"]
 tags: ["Telemuncă", "Securitatea rețelelor", "Rețea wireless de acasă", "Muncă la distanță", "Securitate cibernetică", "Protecția datelor", "Confidențialitate online", "Siguranță pe internet", "Lucru la distanță", "Angajat la distanță", "Lucru de acasă", "Rețea securizată", "VPN", "Criptare wireless", "Birou de acasă", "Actualizare firmware", "Conexiune la internet", "Setări router", "Software antivirus", "Firewall", "Detectarea intruziunilor", "Filtrarea adreselor MAC", "Conștientizarea phishingului", "Parole puternice", "Rețea virtuală privată", "Încălcare a securității datelor", "Protecție împotriva programelor malware", "Siguranță digitală", "Lucru online"]
 cover: "/img/cover/secure-home-network-cartoon.webp"
@@ -62,17 +62,11 @@ Pe lângă schimbarea numelui de utilizator și a parolei implicite, ia în cons
 
 ### Activarea criptării rețelei
 
-Un alt pas important este activarea criptării rețelei. Criptarea face ilizibile informațiile transmise prin rețea pentru oricine nu are cheia de criptare. Există mai multe protocoale, precum WPA2, care oferă protecție puternică.
+Folosește WPA3-Personal în rețeaua de încredere dacă echipamentele îl acceptă. Pentru compatibilitate, folosește WPA2-Personal cu AES. Evită WEP. Alege un nume distinct pentru fiecare rețea.
 
-Când activezi criptarea, alege cea mai sigură opțiune disponibilă. WPA2 este protocolul recomandat în prezent, deoarece oferă protecție robustă și este acceptat de majoritatea dispozitivelor. Evită protocoalele mai vechi, precum WEP, care sunt vulnerabile la diverse atacuri.
+Consultă lista de dispozitive a routerului pentru a vedea rețeaua fiecăruia. O adresă MAC identifică o interfață de rețea. Filtrarea MAC nu înlocuiește autentificarea Wi-Fi sau izolarea vizitatorilor.
 
-Ia în considerare și schimbarea numelui implicit al rețelei wireless (SSID). Un SSID unic și nedescriptiv face mai dificilă identificarea tipului de router și exploatarea vulnerabilităților cunoscute de către atacatori.
-
-Poți îmbunătăți securitatea activând filtrarea adreselor MAC. Această funcție îți permite să specifici ce dispozitive se pot conecta la rețea, pe baza adreselor MAC unice. Astfel, împiedici conectarea dispozitivelor neautorizate chiar dacă acestea cunosc parola rețelei.
-
-Securizarea rețelei de acasă este un proces continuu, așa că actualizează regulat firmware-ul routerului. Producătorii publică actualizări care remediază vulnerabilități de securitate și îmbunătățesc performanța. Firmware-ul actualizat ajută la protejarea rețelei împotriva celor mai noi amenințări.
-
-Securitatea rețelei nu este o sarcină unică. Necesită vigilență continuă și întreținere regulată pentru a ține pasul cu amenințările potențiale. Urmând acești pași de bază, poți îmbunătăți securitatea rețelei wireless de acasă și poți naviga mai sigur.
+Instalează actualizările de firmware de la producătorul routerului. Verifică din nou separarea după actualizări sau modificări Wi-Fi.
 
 ## Măsuri avansate de securitate a rețelei
 
@@ -82,11 +76,14 @@ Depășește măsurile de bază și adaugă un nivel suplimentar de protecție r
 
 ### Configurarea unei rețele private virtuale (VPN)
 
-O rețea privată virtuală (VPN) este un instrument eficient care adaugă un nivel de securitate rețelei. VPN-ul creează o conexiune securizată între dispozitiv și internet, criptând datele și direcționându-le printr-un server. Astfel, activitățile și comunicațiile online rămân private și protejate.
+Urmează instrucțiunile angajatorului. Folosește clientul VPN aprobat sau portalul administrat când este necesar. VPN-ul de serviciu criptează traficul din tunel. Angajatorul decide ce trafic folosește tunelul.
 
-Cu un VPN creezi un tunel securizat între dispozitiv și internet, ceea ce face mai dificilă interceptarea sau accesarea datelor. Acest lucru este deosebit de important când folosești rețele Wi-Fi publice, care sunt adesea nesecurizate și vulnerabile la atacuri cibernetice.
+#### Listă de verificare pentru un laptop de serviciu administrat
 
-Un VPN poate ocoli și restricțiile geografice și poate oferi acces la conținut disponibil numai în anumite regiuni. Fie că vrei să urmărești emisiunile preferate când călătorești în străinătate, fie că vrei să accesezi site-uri blocate în țara ta, un VPN îți permite să faci acest lucru în siguranță și anonim.
+1. Conectează laptopul la rețeaua Wi-Fi de încredere sau la o rețea dedicată muncii. Pune vizitatorii și dispozitivele inteligente într-o rețea pentru oaspeți sau IoT. Blochează accesul oaspeților la rețeaua locală și consultă lista de dispozitive a routerului.
+2. Cu două dispozitive personale, verifică în rețeaua de încredere dacă primul ajunge la un serviciu local cunoscut de pe al doilea. Mută primul în rețeaua pentru oaspeți sau IoT. Verifică dacă internetul funcționează, iar serviciul local nu mai este accesibil. Consultă [testul de izolare pentru oaspeți și IoT](/articles/mesh-wifi-guest-iot-isolation-test/).
+3. Deschide clientul sau portalul aprobat. Confirmă solicitarea așteptată de autentificare multifactor. Refuză și raportează solicitările neașteptate. Deschide un serviciu aprobat și notează numele, ora și rezultatul.
+4. Dacă accesul eșuează după reconectarea normală sau apare un avertisment despre certificat, contactează echipa IT. Spune ora, eroarea fără date sensibile și dacă accesul la internet funcționează. Lasă certificatele, setările administrate și rutarea VPN în grija echipei IT.
 
 ### Folosirea software-ului de securitate a rețelei
 
@@ -141,14 +138,4 @@ Este foarte important să-ți securizezi rețeaua wireless de acasă pentru tele
 
 ## Concluzie
 
-Într-o epocă definită de convergența dintre tehnologie și muncă, securizarea rețelei wireless de acasă pentru telemuncă este esențială. O rețea nesecurizată te expune la multe riscuri, de la acces neautorizat la breșe grave de date. În telemuncă, riscurile se înmulțesc, deoarece viața personală și cea profesională se împletesc prin legături digitale.
-
-Am prezentat pașii de bază pentru consolidarea apărării rețelei de acasă. Schimbă setările implicite ale routerului, activează criptarea robustă și folosește software de securitate a rețelei. Aceste măsuri sunt pilonii unei strategii solide, dar reprezintă doar începutul.
-
-Pentru a-ți ridica nivelul de securitate, ia în considerare măsuri avansate. Un VPN creează o protecție puternică în jurul activităților digitale și le păstrează private și sigure. Software-ul de securitate a rețelei, inclusiv firewallurile și programele antivirus, acționează ca o apărare împotriva amenințărilor.
-
-Securitatea nu se încheie după implementarea măsurilor; vigilența rămâne esențială. Actualizează periodic firmware-ul routerului și fii atent la activitățile neobișnuite din rețea pentru a detecta eventualele breșe. Combinația dintre tehnologie și responsabilitate ajută la păstrarea securității rețelei de acasă.
-
-În telemuncă, viața personală și cea profesională coexistă. Prin urmare, protejarea mediului digital nu este doar o preocupare individuală, ci și o responsabilitate față de angajator, clienți și colegi. Prin practici de securitate solide, protejezi informațiile și confidențialitatea și contribui la o muncă sigură de la distanță.
-
-Securizarea rețelei wireless de acasă pentru telemuncă este un parcurs care presupune înțelegere, aplicare și atenție continuă. Începând acest demers, pregătești un viitor în care munca la distanță este comodă și fără îndoială sigură. Fă din securitatea rețelei o bază a activităților tale digitale: vei putea lucra de la distanță cu liniște și vei contribui la o lume online mai sigură pentru toți.
+Verifică separarea dispozitivelor și accesul aprobat înainte de lucru. Repetă verificarea după modificarea routerului sau a rețelei Wi-Fi. Raportează erorile de acces echipei IT.

@@ -1,10 +1,10 @@
 ---
 title: "Proteggi la rete domestica: lavora da remoto in tranquillità"
 date: 2023-10-21
-lastmod: 2026-11-12
+lastmod: 2026-12-29
 toc: true
 draft: false
-description: "Lavora da remoto in sicurezza e proteggi i tuoi dati. Segui questi passaggi per proteggere la rete wireless domestica e lavorare fuori sede in sicurezza."
+description: "Proteggi la rete domestica per il telelavoro. Separa gli ospiti e i dispositivi domotici e verifica l'accesso di lavoro autorizzato."
 genre: ["Telelavoro", "Sicurezza di rete", "Rete wireless domestica", "Lavoro da remoto", "Cybersecurity", "Lavoro da casa", "Sicurezza Internet", "Protezione dei dati", "Sicurezza digitale", "Privacy online"]
 tags: ["Telelavoro", "Sicurezza di rete", "Rete wireless domestica", "Lavoro da remoto", "Cybersecurity", "Protezione dei dati", "Privacy online", "Sicurezza Internet", "Lavoro a distanza", "Telelavoratore", "Lavoro da casa", "Rete sicura", "VPN", "Crittografia wireless", "Ufficio domestico", "Aggiornamento firmware", "Connessione Internet", "Impostazioni del router", "Software antivirus", "Firewall", "Rilevamento delle intrusioni", "Filtro degli indirizzi MAC", "Consapevolezza del phishing", "Password complesse", "Rete privata virtuale", "Violazione dei dati", "Protezione dai malware", "Sicurezza digitale", "Lavoro online"]
 cover: "/img/cover/secure-home-network-cartoon.webp"
@@ -62,17 +62,11 @@ Oltre a modificare il nome utente e la password predefiniti, valuta la possibili
 
 ### Attivare la crittografia di rete
 
-Un altro passaggio importante consiste nell'attivare la crittografia di rete. La crittografia rende illeggibili le informazioni trasmesse sulla rete a chiunque non disponga della chiave. Sono disponibili diversi protocolli, come WPA2, che offrono una protezione solida.
+Usa WPA3-Personal sulla rete fidata se i dispositivi lo supportano. Per compatibilità, usa WPA2-Personal con AES. Evita WEP. Assegna a ogni rete un nome distinto per riconoscerla.
 
-Quando attivi la crittografia, scegli l'opzione più sicura disponibile. WPA2 è attualmente il protocollo consigliato: offre una protezione robusta ed è supportato dalla maggior parte dei dispositivi. Evita i protocolli meno recenti, come WEP, vulnerabili a diversi attacchi.
+Consulta l'elenco dei dispositivi del router per individuare la rete di ciascuno. Un indirizzo MAC identifica un'interfaccia di rete. Il filtro MAC non sostituisce l'autenticazione Wi-Fi o l'isolamento degli ospiti.
 
-Valuta anche la modifica del nome di rete predefinito (SSID) della rete wireless. Un SSID unico e non descrittivo rende più difficile per i potenziali aggressori identificare il tipo di router e sfruttare vulnerabilità note.
-
-Puoi rafforzare la sicurezza attivando il filtro degli indirizzi MAC. Questa funzione permette di specificare quali dispositivi possono collegarsi alla rete in base ai rispettivi indirizzi MAC univoci. Puoi così impedire la connessione di dispositivi non autorizzati anche se conoscono la password corretta.
-
-La protezione della rete domestica è un processo continuo, quindi aggiorna regolarmente il firmware del router. I produttori rilasciano aggiornamenti che correggono vulnerabilità di sicurezza e migliorano le prestazioni. Mantenendo aggiornato il firmware, proteggi la rete dalle minacce più recenti.
-
-La sicurezza di rete non è un'attività una tantum. Richiede attenzione continua e manutenzione regolare per anticipare le potenziali minacce. Seguendo questi passaggi di base, puoi migliorare notevolmente la sicurezza della rete wireless domestica e navigare più al sicuro.
+Installa gli aggiornamenti del firmware del produttore del router. Ricontrolla la separazione dopo modifiche al firmware o al Wi-Fi.
 
 ## Misure avanzate di sicurezza di rete
 
@@ -82,11 +76,14 @@ Vai oltre le basi per aggiungere un ulteriore livello di protezione alla rete. Q
 
 ### Configurare una rete privata virtuale (VPN)
 
-Una rete privata virtuale (VPN) è uno strumento efficace per aggiungere un livello di sicurezza alla rete. Crea una connessione sicura tra il dispositivo e Internet, crittografando i dati e instradandoli attraverso un server. In questo modo, le attività e le comunicazioni online restano private e protette.
+Segui le istruzioni del datore di lavoro. Quando richiesto, usa il client VPN approvato o il portale di accesso gestito. La VPN aziendale cifra il traffico nel suo tunnel. Il datore di lavoro stabilisce quale traffico passa da lì.
 
-Con una VPN crei un tunnel sicuro tra il dispositivo e Internet, rendendo più difficile intercettare o consultare i dati. Questo è particolarmente importante quando ti colleghi a reti Wi-Fi pubbliche, spesso non protette e vulnerabili agli attacchi informatici.
+#### Controlli per un portatile di lavoro gestito
 
-Una VPN può anche aggirare le restrizioni geografiche e consentire l'accesso a contenuti limitati a determinate aree. Che tu voglia guardare i tuoi programmi preferiti mentre viaggi all'estero o visitare siti bloccati nel tuo paese, una VPN ti aiuta a farlo in modo sicuro e anonimo.
+1. Collega il portatile al Wi-Fi fidato o a una rete di lavoro dedicata. Collega ospiti e dispositivi domotici a una rete per ospiti o IoT. Disabilita l'accesso degli ospiti alla rete locale e verifica le connessioni nell'elenco del router.
+2. Con due dispositivi personali, verifica che uno raggiunga un servizio locale noto sull'altro tramite il Wi-Fi fidato. Sposta il primo sulla rete per ospiti o IoT. Controlla che raggiunga Internet e perda l'accesso al servizio locale. Consulta la [prova di isolamento per ospiti e IoT](/articles/mesh-wifi-guest-iot-isolation-test/).
+3. Apri il client o il portale approvato. Completa la richiesta di autenticazione a più fattori prevista. Rifiuta e segnala le richieste inattese. Apri un servizio autorizzato e annota nome, orario e risultato.
+4. Se l'accesso fallisce dopo una normale riconnessione o compare un avviso sul certificato, contatta l'assistenza informatica. Indica l'ora, il messaggio senza dati sensibili e lo stato dell'accesso a Internet. Lascia all'assistenza certificati, impostazioni gestite e instradamento VPN.
 
 ### Usare software di sicurezza di rete
 
@@ -141,14 +138,4 @@ Aggiorna regolarmente i sistemi operativi e i software dei dispositivi. Patch e 
 
 ## Conclusione
 
-In un'epoca definita dall'incontro tra tecnologia e lavoro, è fondamentale proteggere la rete wireless domestica per il telelavoro. Una rete non protetta espone a molti rischi, dall'accesso non autorizzato alle gravi violazioni dei dati. Nel lavoro da remoto, questi rischi aumentano perché la vita personale e quella professionale si intrecciano attraverso collegamenti digitali.
-
-Abbiamo esaminato i passaggi fondamentali per rafforzare le difese della rete domestica. Modifica le impostazioni predefinite del router, attiva una crittografia robusta e usa software di sicurezza di rete. Sono le basi di una strategia di difesa solida, ma rappresentano solo l'inizio.
-
-Per elevare il livello di sicurezza, valuta misure avanzate. Una VPN crea una protezione forte intorno alle attività digitali e le mantiene private e sicure. I software di sicurezza di rete, compresi firewall e antivirus, fanno da sentinelle contro le minacce potenziali.
-
-Il percorso non finisce con l'implementazione: la vigilanza è essenziale. Aggiorna regolarmente il firmware del router e fai attenzione alle attività insolite sulla rete per individuare possibili violazioni. La combinazione di tecnologia e responsabilità aiuta a mantenere protetta la rete domestica.
-
-Nel lavoro da remoto, vita personale e professionale convivono. Proteggere il tuo ambiente digitale non è solo una questione individuale, ma anche una responsabilità verso il datore di lavoro, i clienti e i colleghi. Adottando buone pratiche di sicurezza, proteggi le informazioni e la privacy e sostieni un telelavoro sicuro.
-
-Proteggere la rete wireless domestica per il telelavoro è un percorso di comprensione, attuazione e attenzione costante. Iniziando questo percorso, contribuisci a un futuro in cui il lavoro remoto è comodo e inequivocabilmente sicuro. Fai della sicurezza di rete il fondamento delle tue attività digitali: potrai lavorare da remoto con tranquillità e contribuire a un mondo online più sicuro per tutti.
+Controlla la separazione dei dispositivi e l'accesso autorizzato prima di lavorare. Ripeti il controllo dopo modifiche al router o al Wi-Fi. Segnala gli errori di accesso all'assistenza informatica.
