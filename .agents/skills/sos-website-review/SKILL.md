@@ -18,6 +18,13 @@ Start the runner with the committed policy and candidate, then process its
 actions through the host's approved review tools. Resume from its state path.
 Load each assigned skill and apply the evidence checks before accepting a verdict.
 
+For a batch, compare the live route capacity and queue age with the runner's
+wall-clock limit before starting each article. Include time for the instruction
+audit and goal checks. Prepare sources and render evidence in parallel. Start
+review runs in groups sized for the approved capacity. When a run expires,
+keep its original state and collect terminal receipts by job ID. Use those
+receipts to target any remaining reviews on the current revision.
+
 ## Coordinate other site reviews
 
 1. Capture the requested surface, revision or public observation time, routes or files, locale, expected behavior, and whether edits are in scope. Assign a reviewer only where the user or owning workflow calls for that perspective.
