@@ -1,10 +1,10 @@
 ---
 title: "Crear contenidors Docker eficients i segurs"
 date: 2023-02-24
-lastmod: 2026-11-27
+lastmod: 2026-12-29
 toc: true
 draft: false
-description: "Aprèn a crear contenidors Docker eficients i segurs amb bones pràctiques, consells i instruccions pas a pas en aquesta guia completa."
+description: "Construeix i prova un contenidor nginx amb Docker. Publica un port local, comprova la resposta HTTP i elimina els recursos de prova."
 tags: ["Docker", "contenidors", "contenidorització", "DevOps", "desplegament", "portabilitat", "eficiència", "seguretat", "bones pràctiques", "Dockerfile", "imatges base", "variables d'entorn", "muntatges de volums", "usuari root", "imatges actualitzades", "desenvolupament de programari", "imatges de contenidor", "Docker Hub", "orquestració de contenidors", "Kubernetes"]
 cover: "/img/cover/A_3D_animated_image_of_a_secure_well-organized_container.webp"
 coverAlt: "Imatge animada en 3D d'un contenidor segur i ben organitzat amb el logotip de Docker, envoltat de diverses eines i equips relacionats amb l'enginyeria de programari i DevOps."
@@ -19,13 +19,11 @@ Docker és una eina potent que permet crear aplicacions portables i fàcils de d
 
 Abans de començar a construir contenidors Docker, és important entendre què és Docker i com funciona.
 
-Docker és una eina que permet empaquetar una aplicació i les seves dependències en un contenidor que es pot executar en qualsevol sistema. El contenidor està aïllat del sistema amfitrió i inclou tot el necessari per executar l'aplicació, com ara el codi, l'entorn d'execució, les eines del sistema, les biblioteques i la configuració.
+Les imatges Docker empaqueten codi i dependències per a un sistema operatiu i una arquitectura compatibles. El contenidor s'executa a partir d'una imatge. Els contenidors Linux comparteixen un nucli Linux. Revisa els muntatges i privilegis abans de l'execució.
 
 Els contenidors són lleugers i fàcils de desplegar, per això són una opció popular per crear i desplegar aplicacions. Amb Docker, pots crear, gestionar i executar contenidors amb una interfície de línia d'ordres senzilla.
 
 ## Construir una imatge Docker
-
-Per construir un contenidor Docker, primer has de crear una imatge Docker. Una imatge Docker és una instantània d'un contenidor que inclou tots els fitxers, les biblioteques i les dependències necessàries per executar l'aplicació.
 
 Aquests són els passos bàsics per crear una imatge Docker:
 
@@ -33,13 +31,30 @@ Aquests són els passos bàsics per crear una imatge Docker:
 2. **Construeix la imatge**
 3. **Executa el contenidor**
 
+Fes servir Docker Engine local 28 o posterior, o Docker Desktop actualitzat en mode de contenidors Linux. Al Windows, obre un terminal WSL amb la integració Docker. Cal Internet, Bash o Zsh i curl.
+
 ### Pas 1: Crea un Dockerfile
 
-El primer pas per construir una imatge Docker és crear un Dockerfile. Un Dockerfile és un fitxer de text amb les instruccions necessàries per construir la imatge. Aquest és un exemple de Dockerfile senzill:
+Comprova que Docker mostra un client i un servidor. Crea un directori buit o tria un nom nou si ja existeix. Desa la pàgina com a `index.html` i la recepta com a `Dockerfile` dins del directori.
 
 ```bash
-FROM ubuntu:latest
-RUN apt-get update && apt-get install -y nginx
+docker version
+mkdir sos-nginx-lab && cd sos-nginx-lab
+```
+
+```html
+<!doctype html>
+<html lang="ca">
+<meta charset="utf-8">
+<title>sos-nginx-lab</title>
+<p>La prova de nginx funciona.</p>
+</html>
+```
+
+```dockerfile
+FROM ubuntu:24.04
+RUN apt-get update && apt-get install -y --no-install-recommends nginx \
+    && rm -rf /var/lib/apt/lists/*
 COPY index.html /var/www/html/
 EXPOSE 80
 CMD ["nginx", "-g", "daemon off;"]
@@ -47,26 +62,36 @@ CMD ["nginx", "-g", "daemon off;"]
 
 Desglossem aquest Dockerfile:
 
-- `FROM ubuntu:latest` especifica la imatge base que s'utilitzarà per al contenidor. En aquest cas, utilitzem l'última versió d'Ubuntu.
-- `RUN apt-get update && apt-get install -y nginx` actualitza la llista de paquets i instal·la el servidor web nginx.
+- `FROM ubuntu:24.04`.
+- `RUN` actualitza la llista de paquets i instal·la el servidor web nginx.
 - `COPY index.html /var/www/html/` copia el fitxer index.html a l'arrel web del contenidor.
-- `EXPOSE 80` exposa el port 80 al sistema amfitrió.
+- `EXPOSE 80`. Aquesta instrucció documenta el port 80 del contenidor. No publica el port a l'amfitrió. Consulta la [referència del Dockerfile](https://docs.docker.com/reference/dockerfile/#expose).
 - `CMD ["nginx", "-g", "daemon off;"]` inicia el servidor nginx i l'executa en primer pla.
 
 ### Pas 2: Construeix la imatge
 
-Després de crear el Dockerfile, pots construir la imatge amb l'ordre `docker build`. Aquest n'és un exemple:
+Construeix des del directori amb els dos fitxers. El punt indica el directori actual, `-t` dona nom a la imatge i `--pull` comprova la versió actual de la imatge base.
 
 ```bash
-docker run -d -p 80:80 my-nginx-image
+docker build --pull -t sos-nginx-lab:local .
 ```
 
-Desglossem aquesta ordre:
+### Pas 3: executar, verificar i netejar
 
-- `docker run` indica a Docker que executi un contenidor.
-- `-d` executa el contenidor en mode deslligat, és a dir, en segon pla.
-- `-p 80:80` associa el port 80 del sistema amfitrió amb el port 80 del contenidor.
-- `my-nginx-image` especifica el nom de la imatge Docker que s'utilitzarà per al contenidor.
+Inicia el contenidor i envia una petició HTTP. `--pull=never` requereix la imatge local. Hauries d'obtenir HTTP 200 i la pàgina desada. Amb la configuració de xarxa predeterminada, el port es publica al bucle local IPv4. Consulta la [referència de Docker sobre la publicació de ports](https://docs.docker.com/engine/network/port-publishing/) per a versions anteriors.
+
+```bash
+docker run --pull=never -d --name sos-nginx-lab -p 127.0.0.1:8080:80 sos-nginx-lab:local
+curl -fsS -i --retry 5 --retry-connrefused --retry-delay 1 http://127.0.0.1:8080/
+```
+
+Si el port 8080 està ocupat, tria'n un de lliure i canvia l'URL. Si la pàgina no es carrega, consulta `docker logs sos-nginx-lab`. En acabar, atura i elimina el contenidor i elimina la imatge de prova.
+
+```bash
+docker stop sos-nginx-lab
+docker rm sos-nginx-lab
+docker image rm sos-nginx-lab:local
+```
 
 ## Bones pràctiques
 
@@ -78,28 +103,26 @@ Per mantenir petits els contenidors Docker i desplegar-los ràpidament, és mill
 
 ### Redueix el nombre de capes
 
-Cada línia del Dockerfile crea una capa nova a la imatge Docker, i cada capa n'augmenta la mida. Per mantenir les imatges Docker tan petites com sigui possible, intenta reduir el nombre de capes. Una manera de fer-ho és agrupar ordres semblants en una sola línia del Dockerfile. Per exemple, en lloc d'utilitzar dues ordres `RUN` separades per actualitzar la llista de paquets i instal·lar-ne un, pots fer servir una sola ordre `RUN` per fer totes dues coses alhora.
+Actualitza l'índex i instal·la el paquet en una sola instrucció RUN per evitar reutilitzar un índex obsolet en memòria cau.
 
-Exemple:
 ```dockerfile
-RUN apt update
-RUN apt install apache -y
+RUN apt-get update
+RUN apt-get install -y apache2
 ```
 en lloc de
 ```dockerfile
-RUN apt update && apt install apache -y
+RUN apt-get update && apt-get install -y apache2 && rm -rf /var/lib/apt/lists/*
 ```
 
 ### Utilitza variables d'entorn
 
-Si utilitzes variables d'entorn al Dockerfile en lloc de valors fixos, és més fàcil personalitzar el contenidor en temps d'execució i el Dockerfile és més portable. Per exemple, pots fer servir variables d'entorn per especificar el port de l'aplicació o la ubicació d'un fitxer de configuració.
+Fes servir variables d'entorn per a opcions no secretes, com el port que llegeix l'aplicació. Els tres fragments de Node.js parteixen d'un fitxer de bloqueig Yarn Classic i un script d'arrencada.
 
-Exemple:
 ```bash
 docker run -e PORT=3000 my-app
 ```
 ```Dockerfile
-FROM node:14
+FROM node:22-bookworm
 
 # Estableix el directori de treball
 WORKDIR /app
@@ -114,12 +137,12 @@ RUN yarn install --frozen-lockfile
 COPY . .
 
 # Exposa el port de l'aplicació
-EXPOSE $PORT
+ENV PORT=3000
+EXPOSE 3000
 
 # Inicia l'aplicació
 CMD ["yarn", "start"]
 ```
-
 
 ### Utilitza muntatges de volums
 
@@ -131,7 +154,7 @@ docker run -v /home/user/app/data:/app/data my-app
 ```
 
 ```Dockerfile
-FROM node:14
+FROM node:22-bookworm
 
 # Estableix el directori de treball
 WORKDIR /app
@@ -146,6 +169,7 @@ RUN yarn install --frozen-lockfile
 COPY . .
 
 # Exposa el port de l'aplicació
+ENV PORT=3000
 EXPOSE 3000
 
 # Inicia l'aplicació
@@ -157,11 +181,10 @@ VOLUME ["/app/data"]
 
 ### Evita executar-lo com a root
 
-Executar un contenidor Docker com a usuari root pot representar un risc de seguretat. En lloc d'això, crea un usuari nou al Dockerfile i executa el contenidor amb aquest usuari. Per exemple, pots utilitzar l'ordre `USER` al Dockerfile per crear un usuari nou i després canviar a aquest usuari quan executis el contenidor.
+Si la imatge no té cap usuari sense privilegis adequat, crea'l i selecciona'l amb USER. La prova amb nginx fa servir la configuració del paquet. Fora de la prova, executa les aplicacions sense privilegis de root.
 
-Exemple:
 ```Dockerfile
-FROM node:14
+FROM node:22-bookworm
 
 # Crea un usuari nou per executar el contenidor
 RUN useradd --user-group --create-home --shell /bin/false app
@@ -179,6 +202,7 @@ RUN yarn install --frozen-lockfile --production
 COPY --chown=app:app . .
 
 # Exposa el port
+ENV PORT=3000
 EXPOSE 3000
 
 # Inicia l'aplicació com a usuari app
@@ -187,28 +211,17 @@ CMD ["yarn", "start"]
 
 ### Mantén les imatges actualitzades
 
-Per garantir que els contenidors Docker siguin segurs i no tinguin vulnerabilitats, és important mantenir les imatges Docker actualitzades. Això vol dir actualitzar regularment la imatge base i les dependències de l'aplicació. Per exemple, pots utilitzar les ordres `apt-get update` i `apt-get upgrade` al Dockerfile per mantenir el contenidor al dia amb els últims pegats de seguretat i correccions d'errors.
+Reconstrueix la imatge amb una base mantinguda i índexs de paquets actuals. Prova la imatge nova i substitueix el contenidor antic. Actualitzar la base no modifica un contenidor en execució. Revisa les dependències de l'aplicació per separat.
 
-Exemple:
-```Dockerfile
-FROM ubuntu:latest
-
-# Actualitza la llista de paquets i instal·la actualitzacions de seguretat
-RUN apt-get update && apt-get upgrade -y && apt-get clean
-
-# Instal·la el servidor web nginx
-RUN apt-get install -y nginx
-
-# Copia el codi de l'aplicació al contenidor
-COPY . /var/www/html/
-
-# Exposa el port 80 al sistema amfitrió
+```dockerfile
+FROM ubuntu:24.04
+RUN apt-get update && apt-get install -y --no-install-recommends nginx \
+    && rm -rf /var/lib/apt/lists/*
+COPY index.html /var/www/html/
 EXPOSE 80
-
-# Inicia el servidor nginx
 CMD ["nginx", "-g", "daemon off;"]
-
 ```
+
 ## Continua aprenent
 ### Documentació de Docker
 [Docker](https://www.docker.com/) és una plataforma de codi obert per construir, distribuir i executar aplicacions en contenidors. El lloc web de documentació de Docker ofereix informació detallada sobre com instal·lar, configurar i utilitzar Docker en diversos sistemes operatius i casos d'ús. També inclou informació sobre les API de Docker, les ordres del Docker CLI i consells per resoldre problemes.
@@ -231,7 +244,7 @@ Algunes funcions útils de Docker Hub són:
 
 - [Cerca imatges Docker](https://hub.docker.com/search?type=image)
 - [Emmagatzema i gestiona imatges en repositoris](https://hub.docker.com/repositories)
-- [Automatitza les compilacions i les proves amb els fluxos de treball de Docker Hub](https://docs.docker.com/docker-hub/builds/)
+- La funció de compilació automàtica de Docker Hub està obsoleta i es retirarà l'1 d'abril de 2027. Consulta la [guia de migració](https://docs.docker.com/docker-hub/repos/manage/builds/migrate/) per trobar un flux de compilació compatible.
 
 Docker Hub és una eina essencial per treballar amb Docker i pot estalviar molt de temps i esforç en gestionar i compartir imatges.
 

@@ -1,10 +1,10 @@
 ---
 title: "Crearea unor containere Docker eficiente și sigure"
 date: 2023-02-24
-lastmod: 2026-11-27
+lastmod: 2026-12-29
 toc: true
 draft: false
-description: "Învață să creezi containere Docker eficiente și sigure folosind bune practici, sfaturi și instrucțiuni pas cu pas în acest ghid cuprinzător."
+description: "Construiește și testează un container nginx cu Docker. Publică un port local, verifică răspunsul HTTP și șterge resursele de test."
 tags: ["Docker", "containere", "containerizare", "DevOps", "implementare", "portabilitate", "eficiență", "securitate", "bune practici", "Dockerfile", "imagini de bază", "variabile de mediu", "montări de volume", "utilizator root", "imagini actualizate", "dezvoltare software", "imagini de container", "Docker Hub", "orchestrarea containerelor", "Kubernetes"]
 cover: "/img/cover/A_3D_animated_image_of_a_secure_well-organized_container.webp"
 coverAlt: "Imagine animată 3D a unui container sigur și bine organizat, cu sigla Docker, înconjurat de diverse instrumente și echipamente folosite în ingineria software și DevOps."
@@ -19,13 +19,11 @@ Docker este un instrument puternic cu care poți crea aplicații portabile și u
 
 Înainte de a începe să construiești containere Docker, este important să înțelegi ce este Docker și cum funcționează.
 
-Docker este un instrument care îți permite să împachetezi o aplicație și dependențele sale într-un container ce poate rula pe orice sistem. Containerul este izolat de sistemul gazdă și include tot ce este necesar pentru a rula aplicația, inclusiv codul, mediul de execuție, instrumentele de sistem, bibliotecile și setările.
+Imaginile Docker includ codul și dependențele pentru un sistem de operare și o arhitectură compatibile. Un container pornește dintr-o imagine. Containerele Linux folosesc un nucleu Linux comun. Verifică montările și privilegiile înainte de pornire.
 
 Containerele sunt ușoare și ușor de implementat, ceea ce le face o alegere populară pentru construirea și implementarea aplicațiilor. Cu Docker, poți crea, gestiona și rula containere printr-o interfață simplă de linie de comandă.
 
 ## Construirea unei imagini Docker
-
-Pentru a construi un container Docker, trebuie mai întâi să creezi o imagine Docker. O imagine Docker este o captură a unui container care include toate fișierele, bibliotecile și dependențele necesare pentru a rula aplicația.
 
 Iată pașii de bază pentru crearea unei imagini Docker:
 
@@ -33,13 +31,30 @@ Iată pașii de bază pentru crearea unei imagini Docker:
 2. **Construiește imaginea**
 3. **Rulează containerul**
 
+Folosește Docker Engine local versiunea 28 sau mai nouă ori un Docker Desktop actual în modul containere Linux. În Windows, deschide un terminal WSL cu integrare Docker. Ai nevoie de internet, Bash sau Zsh și curl.
+
 ### Pasul 1: Creează un Dockerfile
 
-Primul pas pentru construirea unei imagini Docker este crearea unui Dockerfile. Un Dockerfile este un fișier text care conține instrucțiunile necesare pentru construirea imaginii. Iată un exemplu simplu de Dockerfile:
+Verifică dacă Docker afișează un client și un server. Creează un director gol sau alege alt nume dacă există deja. Salvează pagina ca `index.html` și rețeta ca `Dockerfile` în acel director.
 
 ```bash
-FROM ubuntu:latest
-RUN apt-get update && apt-get install -y nginx
+docker version
+mkdir sos-nginx-lab && cd sos-nginx-lab
+```
+
+```html
+<!doctype html>
+<html lang="ro">
+<meta charset="utf-8">
+<title>sos-nginx-lab</title>
+<p>Testul nginx funcționează.</p>
+</html>
+```
+
+```dockerfile
+FROM ubuntu:24.04
+RUN apt-get update && apt-get install -y --no-install-recommends nginx \
+    && rm -rf /var/lib/apt/lists/*
 COPY index.html /var/www/html/
 EXPOSE 80
 CMD ["nginx", "-g", "daemon off;"]
@@ -47,26 +62,36 @@ CMD ["nginx", "-g", "daemon off;"]
 
 Să analizăm acest Dockerfile:
 
-- `FROM ubuntu:latest` specifică imaginea de bază pentru container. În acest caz, folosim cea mai recentă versiune de Ubuntu.
-- `RUN apt-get update && apt-get install -y nginx` actualizează lista de pachete și instalează serverul web nginx.
+- `FROM ubuntu:24.04`.
+- `RUN` actualizează lista de pachete și instalează serverul web nginx.
 - `COPY index.html /var/www/html/` copiază fișierul index.html în rădăcina web a containerului.
-- `EXPOSE 80` expune portul 80 sistemului gazdă.
+- `EXPOSE 80`. Instrucțiunea documentează portul 80 al containerului. Nu îl publică pe gazdă. Consultă [referința Dockerfile](https://docs.docker.com/reference/dockerfile/#expose).
 - `CMD ["nginx", "-g", "daemon off;"]` pornește serverul nginx și îl rulează în prim-plan.
 
 ### Pasul 2: Construiește imaginea
 
-După ce ai creat Dockerfile-ul, poți construi imaginea cu comanda `docker build`. Iată un exemplu:
+Construiește din directorul cu ambele fișiere. Punctul selectează directorul curent, `-t` denumește imaginea, iar `--pull` verifică imaginea de bază actuală.
 
 ```bash
-docker run -d -p 80:80 my-nginx-image
+docker build --pull -t sos-nginx-lab:local .
 ```
 
-Să analizăm această comandă:
+### Pasul 3: Pornește, verifică și curăță
 
-- `docker run` îi spune Docker să ruleze un container.
-- `-d` rulează containerul în modul detașat, adică în fundal.
-- `-p 80:80` mapează portul 80 de pe sistemul gazdă la portul 80 din container.
-- `my-nginx-image` specifică numele imaginii Docker folosite pentru container.
+Pornește containerul și trimite o cerere HTTP. `--pull=never` necesită imaginea locală. Așteaptă HTTP 200 și pagina salvată. Cu rețeaua implicită, portul este publicat pe adresa IPv4 de buclă locală. Vezi [referința Docker despre publicarea porturilor](https://docs.docker.com/engine/network/port-publishing/) pentru versiunile mai vechi.
+
+```bash
+docker run --pull=never -d --name sos-nginx-lab -p 127.0.0.1:8080:80 sos-nginx-lab:local
+curl -fsS -i --retry 5 --retry-connrefused --retry-delay 1 http://127.0.0.1:8080/
+```
+
+Dacă portul 8080 este ocupat, alege un port liber pe gazdă și adaptează adresa URL. Dacă pagina nu se încarcă, verifică `docker logs sos-nginx-lab`. Oprește și șterge containerul și imaginea de test la final.
+
+```bash
+docker stop sos-nginx-lab
+docker rm sos-nginx-lab
+docker image rm sos-nginx-lab:local
+```
 
 ## Bune practici
 
@@ -78,28 +103,26 @@ Pentru a menține containerele Docker mici și a le implementa rapid, este mai b
 
 ### Minimizează numărul de straturi
 
-Fiecare linie din Dockerfile creează un strat nou în imaginea Docker, iar fiecare strat mărește dimensiunea imaginii. Pentru a menține imaginile Docker cât mai mici, încearcă să reduci numărul de straturi. O metodă este să grupezi comenzi similare pe o singură linie în Dockerfile. De exemplu, în loc să folosești două comenzi `RUN` separate pentru actualizarea listei de pachete și instalarea unui pachet, poți folosi o singură comandă `RUN` pentru ambele operații.
+Actualizează indexul și instalează pachetul într-o singură instrucțiune RUN pentru a evita reutilizarea unui index învechit din cache.
 
-Exemplu:
 ```dockerfile
-RUN apt update
-RUN apt install apache -y
+RUN apt-get update
+RUN apt-get install -y apache2
 ```
 în loc de
 ```dockerfile
-RUN apt update && apt install apache -y
+RUN apt-get update && apt-get install -y apache2 && rm -rf /var/lib/apt/lists/*
 ```
 
 ### Folosește variabile de mediu
 
-Folosirea variabilelor de mediu în Dockerfile în locul valorilor introduse direct în fișier facilitează personalizarea containerului la rulare și păstrează Dockerfile-ul portabil. De exemplu, poți folosi variabile de mediu pentru a specifica portul aplicației sau locația unui fișier de configurare.
+Folosește variabile de mediu pentru setări care nu sunt secrete, cum ar fi portul aplicației. Cele trei fragmente Node.js presupun un fișier de blocare Yarn Classic și un script de pornire.
 
-Exemplu:
 ```bash
 docker run -e PORT=3000 my-app
 ```
 ```Dockerfile
-FROM node:14
+FROM node:22-bookworm
 
 # Setează directorul de lucru
 WORKDIR /app
@@ -114,12 +137,12 @@ RUN yarn install --frozen-lockfile
 COPY . .
 
 # Expune portul aplicației
-EXPOSE $PORT
+ENV PORT=3000
+EXPOSE 3000
 
 # Pornește aplicația
 CMD ["yarn", "start"]
 ```
-
 
 ### Folosește montări de volume
 
@@ -131,7 +154,7 @@ docker run -v /home/user/app/data:/app/data my-app
 ```
 
 ```Dockerfile
-FROM node:14
+FROM node:22-bookworm
 
 # Setează directorul de lucru
 WORKDIR /app
@@ -146,6 +169,7 @@ RUN yarn install --frozen-lockfile
 COPY . .
 
 # Expune portul aplicației
+ENV PORT=3000
 EXPOSE 3000
 
 # Pornește aplicația
@@ -157,11 +181,10 @@ VOLUME ["/app/data"]
 
 ### Evită rularea ca root
 
-Rularea containerului Docker ca utilizator root poate reprezenta un risc de securitate. În schimb, creează un utilizator nou în Dockerfile și rulează containerul cu acel utilizator. De exemplu, poți folosi comanda `USER` în Dockerfile pentru a crea un utilizator nou și apoi să treci la acel utilizator când rulezi containerul.
+Dacă imaginea nu include un utilizator fără drepturi de root, creează unul și selectează-l cu USER. Testul nginx folosește setările pachetului. Configurează aplicațiile din afara testului să ruleze fără drepturi de root.
 
-Exemplu:
 ```Dockerfile
-FROM node:14
+FROM node:22-bookworm
 
 # Creează un utilizator nou pentru rularea containerului
 RUN useradd --user-group --create-home --shell /bin/false app
@@ -179,6 +202,7 @@ RUN yarn install --frozen-lockfile --production
 COPY --chown=app:app . .
 
 # Expune portul
+ENV PORT=3000
 EXPOSE 3000
 
 # Pornește aplicația ca utilizatorul app
@@ -187,28 +211,17 @@ CMD ["yarn", "start"]
 
 ### Menține imaginile actualizate
 
-Pentru ca containerele Docker să fie sigure și să nu aibă vulnerabilități, este important să menții imaginile Docker actualizate. Asta înseamnă să actualizezi periodic imaginea de bază și dependențele folosite de aplicație. De exemplu, poți folosi comenzile `apt-get update` și `apt-get upgrade` în Dockerfile pentru a actualiza containerul cu cele mai recente remedieri de securitate și corecții de erori.
+Reconstruiește folosind o bază întreținută și indici actuali. Testează imaginea și înlocuiește containerul vechi. Actualizarea bazei nu actualizează un container aflat în execuție. Verifică separat dependențele aplicației.
 
-Exemplu:
-```Dockerfile
-FROM ubuntu:latest
-
-# Actualizează lista de pachete și instalează actualizările de securitate
-RUN apt-get update && apt-get upgrade -y && apt-get clean
-
-# Instalează serverul web nginx
-RUN apt-get install -y nginx
-
-# Copiază codul aplicației în container
-COPY . /var/www/html/
-
-# Expune portul 80 sistemului gazdă
+```dockerfile
+FROM ubuntu:24.04
+RUN apt-get update && apt-get install -y --no-install-recommends nginx \
+    && rm -rf /var/lib/apt/lists/*
+COPY index.html /var/www/html/
 EXPOSE 80
-
-# Pornește serverul nginx
 CMD ["nginx", "-g", "daemon off;"]
-
 ```
+
 ## Continuă să înveți
 ### Documentația Docker
 [Docker](https://www.docker.com/) este o platformă open-source pentru construirea, distribuirea și rularea aplicațiilor în containere. Site-ul documentației Docker oferă informații detaliate despre instalarea, configurarea și utilizarea Docker pe diverse sisteme de operare și în diferite scenarii. Site-ul include și informații despre API-urile Docker, comenzile Docker CLI și sfaturi pentru depanare.
@@ -231,7 +244,7 @@ Câteva funcții utile ale Docker Hub:
 
 - [Caută imagini Docker](https://hub.docker.com/search?type=image)
 - [Stochează și gestionează imagini în depozite](https://hub.docker.com/repositories)
-- [Automatizează compilările și testarea cu fluxurile de lucru Docker Hub](https://docs.docker.com/docker-hub/builds/)
+- Funcția de construire automată din Docker Hub este învechită și va fi retrasă la 1 aprilie 2027. Consultă [ghidul de migrare](https://docs.docker.com/docker-hub/repos/manage/builds/migrate/) pentru un flux de construire acceptat.
 
 Docker Hub este un instrument esențial pentru lucrul cu Docker și îți poate economisi mult timp și efort când gestionezi și partajezi imagini.
 

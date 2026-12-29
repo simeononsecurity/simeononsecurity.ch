@@ -1,10 +1,10 @@
 ---
 title: "効率的で安全なDockerコンテナの構築：初心者のためのガイド"
 date: 2023-02-24
-lastmod: 2026-11-13
+lastmod: 2026-12-29
 toc: true
 draft: false
-description: "この包括的なガイドでは、ベストプラクティス、ヒント、ステップバイステップの手順を使用して、効率的で安全なDockerコンテナを作成する方法について説明します。"
+description: "Docker で nginx コンテナを作成してテストします。ローカルポートを公開し、HTTP 応答を確認してテスト用リソースを削除します。"
 tags: ["ドッカー", "容器", "コンテナリゼーション", "デボップス", "はいび", "ポータビリティ", "効率", "セキュリティ", "さいぜんのそち", "Dockerfile（ドッカーファイル", "ベースイメージ", "環境変数", "ボリュームマウント", "ルートユーザー", "最新画像", "ソフトウェア開発", "コンテナイメージ", "Docker Hub（ドッカーハブ", "コンテナオーケストレーション", "クーベルネッツ"]
 cover: "/img/cover/A_3D_animated_image_of_a_secure_well-organized_container.webp"
 coverAlt: "Dockerのロゴが描かれた安全で整ったコンテナを、ソフトウェアエンジニアリングやDevOpsに関連する様々なツールや機材が囲んでいる3Dアニメーション画像です。"
@@ -19,27 +19,42 @@ Dockerは、ポータブルで簡単にデプロイ可能なアプリケーシ�
 
 Dockerコンテナの構築を始める前に、Dockerとは何か、どのように動作するのかを理解しておくことが重要です。
 
-Dockerは、アプリケーションとその依存関係を、あらゆるシステム上で実行可能なコンテナにパッケージ化するためのツールです。コンテナはホストシステムから分離され、コード、ランタイム、システムツール、ライブラリ、設定など、アプリケーションの実行に必要なすべてのものが含まれています。
+Docker イメージには、対応する OS と CPU アーキテクチャ向けのコードと依存関係が入ります。コンテナはイメージから起動します。Linux コンテナは Linux カーネルを共有します。起動前にマウントと権限を確認します。
 
 コンテナは軽量でデプロイが容易なため、アプリケーションの構築やデプロイによく使われる選択肢です。Dockerを使えば、シンプルなコマンドラインインターフェイスでコンテナを作成、管理、実行することができます。
 
 ## Dockerイメージの構築
 
-Dockerコンテナを構築するには、まずDockerイメージを作成する必要があります。Dockerイメージはコンテナのスナップショットで、アプリケーションの実行に必要なすべてのファイル、ライブラリ、依存関係が含まれています。
-
 以下は、Dockerイメージを作成するための基本的な手順です：
 
-1.**Dockerfile** を作成する。
-2.**イメージをビルドする。
-3.**コンテナを実行する
+1. **Dockerfile を作成する**。
+2. **イメージをビルドする**。
+3. **コンテナを実行する**。
+
+ローカルの Docker Engine 28 以降か、Linux コンテナモードの最新 Docker Desktop を使います。Windows では Docker 統合を有効にした WSL の端末を使います。インターネット接続、Bash または Zsh、curl が必要です。
 
 ### ステップ1：Dockerfileの作成
 
-Dockerイメージを構築するための最初のステップは、Dockerfileを作成することです。Dockerfileは、イメージを構築するために必要な指示を含むテキストファイルです。以下は、シンプルなDockerfileの例です：
+Docker にクライアントとサーバーの両方が表示されることを確認します。空のディレクトリを作ります。同名のディレクトリがあれば別の名前を選びます。ページを `index.html`、ビルド手順を `Dockerfile` として同じ場所に保存します。
 
 ```bash
-FROM ubuntu:latest
-RUN apt-get update && apt-get install -y nginx
+docker version
+mkdir sos-nginx-lab && cd sos-nginx-lab
+```
+
+```html
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<title>sos-nginx-lab</title>
+<p>nginx のテストは動作中です。</p>
+</html>
+```
+
+```dockerfile
+FROM ubuntu:24.04
+RUN apt-get update && apt-get install -y --no-install-recommends nginx \
+    && rm -rf /var/lib/apt/lists/*
 COPY index.html /var/www/html/
 EXPOSE 80
 CMD ["nginx", "-g", "daemon off;"]
@@ -47,26 +62,36 @@ CMD ["nginx", "-g", "daemon off;"]
 
 このDockerfileを分解してみましょう：
 
--`FROM ubuntu:latest`は、コンテナに使用するベースイメージを指定します。今回は、Ubuntuの最新版を使用します。
--`RUN apt-get update && apt-get install -y nginx`は、パッケージリストを更新し、nginx Web サーバーをインストールします。
--`COPY index.html /var/www/html/`は、index.html ファイルをコンテナの Web ルートにコピーします。
--`EXPOSE 80`は、ポート80をホストシステムに公開します。
--`CMD ["nginx", "-g", "daemon off;"]`は、nginxサーバーを起動し、フォアグラウンドで実行します。
+- `FROM ubuntu:24.04`.
+- `RUN`は、パッケージリストを更新し、nginx Web サーバーをインストールします。
+- `COPY index.html /var/www/html/`は、index.html ファイルをコンテナの Web ルートにコピーします。
+- `EXPOSE 80`. この命令はコンテナのポート 80 を記録します。ホスト上には公開しません。[Dockerfile リファレンス](https://docs.docker.com/reference/dockerfile/#expose)を参照してください。
+- `CMD ["nginx", "-g", "daemon off;"]`は、nginxサーバーを起動し、フォアグラウンドで実行します。
 
 ### ステップ2: イメージを構築する
 
-Dockerfileを作成した後、イメージのビルドを行うために`docker build`コマンドを使用します。以下はその例です：
+両方のファイルがあるディレクトリからビルドします。ドットは現在のディレクトリを指定し、`-t` はイメージに名前を付け、`--pull` は現在のベースイメージを確認します。
 
 ```bash
-docker run -d -p 80:80 my-nginx-image
+docker build --pull -t sos-nginx-lab:local .
 ```
 
-このコマンドを分解してみましょう：
+### ステップ3：起動、確認、後片付け
 
--`docker run`は、Dockerにコンテナを実行するよう指示します。
--`-d`は、コンテナをデタッチドモード（バックグラウンドで動作する）で実行します。
--`-p 80:80`は、ホストシステム上のポート80をコンテナ内のポート80にマッピングします。
--`my-nginx-image`は、コンテナに使用するDockerイメージの名前を指定します。
+コンテナを起動し、HTTP リクエストを送ります。`--pull=never` ではローカルイメージが必要です。HTTP 200 と保存したページが返ることを確認します。既定のネットワーク設定では IPv4 ループバックに公開します。旧版での注意点は [Docker のポート公開リファレンス](https://docs.docker.com/engine/network/port-publishing/)を参照してください。
+
+```bash
+docker run --pull=never -d --name sos-nginx-lab -p 127.0.0.1:8080:80 sos-nginx-lab:local
+curl -fsS -i --retry 5 --retry-connrefused --retry-delay 1 http://127.0.0.1:8080/
+```
+
+ポート 8080 が使用中なら、ホストの空きポートに変更して URL も合わせます。ページが開かない場合は `docker logs sos-nginx-lab` を確認します。テスト後はコンテナを停止し、コンテナとテスト用イメージを削除します。
+
+```bash
+docker stop sos-nginx-lab
+docker rm sos-nginx-lab
+docker image rm sos-nginx-lab:local
+```
 
 ## ベストプラクティス
 
@@ -78,28 +103,26 @@ Dockerコンテナを小さく、かつ高速にデプロイするためには�
 
 ### レイヤーを最小化する
 
-Dockerfileの各行がDockerイメージに新しいレイヤーを作成し、各レイヤーがイメージのサイズに追加されます。Dockerイメージをできるだけ小さくするためには、イメージ内のレイヤーの数を最小限に抑えるようにする必要があります。これを実現する一つの方法は、類似のコマンドをDockerfileの1行にまとめてしまうことです。例えば、2つの別々の`RUN`コマンドを使用して、パッケージリストの更新とパッケージのインストールを行う場合、1つの`RUN`コマンドで両方を同時に行うことができます。
+古いキャッシュの索引を使わないよう、同じ RUN 命令でパッケージ索引を更新してパッケージをインストールします。
 
-Ex：
 ```dockerfile
-RUN apt update
-RUN apt install apache -y
+RUN apt-get update
+RUN apt-get install -y apache2
 ```
 対
 ```dockerfile
-RUN apt update && apt install apache -y
+RUN apt-get update && apt-get install -y apache2 && rm -rf /var/lib/apt/lists/*
 ```
 
 ### 環境変数を使用する
 
-Dockerfileに値をハードコーディングする代わりに環境変数を使用すると、実行時にコンテナのカスタマイズが容易になり、Dockerfileの移植性が確保されます。例えば、環境変数を使用して、アプリケーションが実行されるポートや設定ファイルの場所を指定することができます。
+アプリが読み込むポートなど、機密情報を含まない設定には環境変数を使います。3つの Node.js の例では Yarn Classic のロックファイルと起動スクリプトを前提にします。
 
-例
 ```bash
 docker run -e PORT=3000 my-app
 ```
 ```Dockerfile
-FROM node:14
+FROM node:22-bookworm
 
 # 作業ディレクトリを設定
 WORKDIR /app
@@ -114,12 +137,12 @@ RUN yarn install --frozen-lockfile
 COPY . .
 
 # アプリケーションのポートを公開
-EXPOSE $PORT
+ENV PORT=3000
+EXPOSE 3000
 
 # アプリケーションを起動
 CMD ["yarn", "start"]
 ```
-
 
 ### ボリュームマウントを使用する
 
@@ -131,7 +154,7 @@ docker run -v /home/user/app/data:/app/data my-app
 ```
 
 ```Dockerfile
-FROM node:14
+FROM node:22-bookworm
 
 # 作業ディレクトリを設定
 WORKDIR /app
@@ -146,6 +169,7 @@ RUN yarn install --frozen-lockfile
 COPY . .
 
 # アプリケーションのポートを公開
+ENV PORT=3000
 EXPOSE 3000
 
 # アプリケーションを起動
@@ -157,11 +181,10 @@ VOLUME ["/app/data"]
 
 ### ルートでの実行を避ける
 
-Dockerコンテナをrootユーザで実行すると、セキュリティリスクが発生する可能性があります。代わりに、Dockerfileで新しいユーザーを作成し、そのユーザーでコンテナを実行する必要があります。例えば`USER`コマンドをDockerfileに追加して、新しいユーザーを作成し、コンテナ実行時にそのユーザーに切り替えます。
+イメージに適切な非 root ユーザーがなければ作成し、USER で指定します。nginx のテストはパッケージの既定値を使います。テスト以外では root 権限なしでアプリを実行します。
 
-Ex：
 ```Dockerfile
-FROM node:14
+FROM node:22-bookworm
 
 # コンテナ実行用のユーザーを作成
 RUN useradd --user-group --create-home --shell /bin/false app
@@ -179,6 +202,7 @@ RUN yarn install --frozen-lockfile --production
 COPY --chown=app:app . .
 
 # ポートを公開
+ENV PORT=3000
 EXPOSE 3000
 
 # アプリユーザーとしてアプリケーションを起動
@@ -187,28 +211,17 @@ CMD ["yarn", "start"]
 
 ### 画像を最新の状態に保つ
 
-Dockerコンテナを安全で脆弱性のないものにするためには、Dockerイメージを最新の状態に保つことが重要です。これは、ベースイメージとアプリケーションが依存している依存関係を定期的に更新することを意味します。例えば`apt-get update`と`apt-get upgrade`コマンドをDockerfileに追加することで、コンテナを最新のセキュリティパッチとバグフィックスに保つことができます。
+保守対象のベースと最新のパッケージ索引で再ビルドします。新しいイメージをテストして古いコンテナを置き換えます。ベースを更新しても、実行中のコンテナは更新されません。アプリの依存関係は別途確認します。
 
-Ex：
-```Dockerfile
-FROM ubuntu:latest
-
-# パッケージ一覧を更新してセキュリティ更新をインストール
-RUN apt-get update && apt-get upgrade -y && apt-get clean
-
-# nginx Web サーバーをインストール
-RUN apt-get install -y nginx
-
-# アプリケーションコードをコンテナにコピー
-COPY . /var/www/html/
-
-# ホストにポート 80 を公開
+```dockerfile
+FROM ubuntu:24.04
+RUN apt-get update && apt-get install -y --no-install-recommends nginx \
+    && rm -rf /var/lib/apt/lists/*
+COPY index.html /var/www/html/
 EXPOSE 80
-
-# nginx サーバーを起動
 CMD ["nginx", "-g", "daemon off;"]
-
 ```
+
 ## もっと勉強しよう
 ### Docker ドキュメント
 [Docker](https://www.docker.com/)は、コンテナでアプリケーションを構築、出荷、実行するためのオープンソースのプラットフォームです。Dockerドキュメントのウェブサイトでは、さまざまなオペレーティングシステムやユースケースでのDockerのインストール、設定、および使用方法に関する詳細な情報を提供しています。また、Docker API、Docker CLIコマンド、およびトラブルシューティングのヒントに関する情報も含まれています。
@@ -230,7 +243,7 @@ Docker Hubの便利な機能には、以下のようなものがあります：
 
 - [Docker イメージを検索する](https://hub.docker.com/search?type=image)
 - [リポジトリで Docker イメージを保存・管理する](https://hub.docker.com/repositories)
-- [Docker Hub のワークフローでビルドとテストを自動化する](https://docs.docker.com/docker-hub/builds/)
+- Docker Hub の自動ビルド機能は非推奨で、2027年4月1日に廃止されます。サポート対象のビルド手順については[移行ガイド](https://docs.docker.com/docker-hub/repos/manage/builds/migrate/)を参照してください。
 
 Docker HubはDockerを扱う上で欠かせないツールであり、Dockerイメージの管理や共有にかかる時間や労力を大幅に削減することができます。
 

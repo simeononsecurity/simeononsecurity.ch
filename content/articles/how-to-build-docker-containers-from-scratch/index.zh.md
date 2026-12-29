@@ -1,10 +1,10 @@
 ---
 title: "构建高效且安全的 Docker 容器"
 date: 2023-02-24
-lastmod: 2026-11-27
+lastmod: 2026-12-29
 toc: true
 draft: false
-description: "本指南通过最佳实践、实用建议和分步说明，帮助你构建高效、安全的 Docker 容器。"
+description: "用 Docker 构建并测试 nginx 容器。发布本地端口，检查 HTTP 响应，然后清理测试资源。"
 tags: ["Docker", "容器", "容器化", "DevOps", "部署", "可移植性", "效率", "安全", "最佳实践", "Dockerfile", "基础镜像", "环境变量", "卷挂载", "root 用户", "更新后的镜像", "软件开发", "容器镜像", "Docker Hub", "容器编排", "Kubernetes"]
 cover: "/img/cover/A_3D_animated_image_of_a_secure_well-organized_container.webp"
 coverAlt: "一幅 3D 动画图，展示带有 Docker 标志、布局整齐且安全的容器，周围摆放着与软件工程和 DevOps 相关的工具和设备。"
@@ -19,13 +19,11 @@ Docker 是一款功能强大的工具，可用于创建易于移植和部署的�
 
 开始构建 Docker 容器之前，先了解 Docker 是什么以及它如何工作。
 
-Docker 可以将应用程序及其依赖项打包到一个容器中，并在任何系统上运行。容器与宿主系统隔离，其中包含运行应用程序所需的一切，包括代码、运行时、系统工具、库和设置。
+Docker 镜像打包适用于兼容操作系统和处理器架构的代码与依赖。容器从镜像启动。Linux 容器共享 Linux 内核。运行前检查挂载和权限。
 
 容器轻量且易于部署，因此常用于构建和部署应用程序。借助 Docker，你可以通过简单的命令行界面创建、管理和运行容器。
 
 ## 构建 Docker 镜像
-
-要构建 Docker 容器，首先需要创建 Docker 镜像。Docker 镜像是容器的一个快照，其中包含运行应用程序所需的全部文件、库和依赖项。
 
 创建 Docker 镜像的基本步骤如下：
 
@@ -33,13 +31,30 @@ Docker 可以将应用程序及其依赖项打包到一个容器中，并在任�
 2. **构建镜像**
 3. **运行容器**
 
+使用本地 Docker Engine 28 或更新版本，或者使用处于 Linux 容器模式的当前版 Docker Desktop。在 Windows 上，使用启用 Docker 集成的 WSL 终端。需要互联网连接、Bash 或 Zsh 以及 curl。
+
 ### 步骤 1：创建 Dockerfile
 
-构建 Docker 镜像的第一步是创建 Dockerfile。Dockerfile 是包含镜像构建指令的文本文件。下面是一个简单的 Dockerfile 示例：
+确认 Docker 显示客户端和服务器。创建空目录。如果目录已存在，另选名称。把网页保存为 `index.html`，把构建指令保存为 `Dockerfile`，两者放在同一目录。
 
 ```bash
-FROM ubuntu:latest
-RUN apt-get update && apt-get install -y nginx
+docker version
+mkdir sos-nginx-lab && cd sos-nginx-lab
+```
+
+```html
+<!doctype html>
+<html lang="zh">
+<meta charset="utf-8">
+<title>sos-nginx-lab</title>
+<p>nginx 测试正在运行。</p>
+</html>
+```
+
+```dockerfile
+FROM ubuntu:24.04
+RUN apt-get update && apt-get install -y --no-install-recommends nginx \
+    && rm -rf /var/lib/apt/lists/*
 COPY index.html /var/www/html/
 EXPOSE 80
 CMD ["nginx", "-g", "daemon off;"]
@@ -47,26 +62,36 @@ CMD ["nginx", "-g", "daemon off;"]
 
 下面逐项说明这个 Dockerfile：
 
-- `FROM ubuntu:latest` 指定容器使用的基础镜像。本例使用 Ubuntu 的最新版本。
-- `RUN apt-get update && apt-get install -y nginx` 更新软件包列表并安装 nginx Web 服务器。
+- `FROM ubuntu:24.04`.
+- `RUN` 更新软件包列表并安装 nginx Web 服务器。
 - `COPY index.html /var/www/html/` 将 index.html 文件复制到容器的 Web 根目录。
-- `EXPOSE 80` 将 80 端口声明为供宿主系统访问。
+- `EXPOSE 80`. 该指令记录容器的 80 端口，不会在宿主机上发布端口。参阅 [Dockerfile 参考文档](https://docs.docker.com/reference/dockerfile/#expose)。
 - `CMD ["nginx", "-g", "daemon off;"]` 启动 nginx 服务器并让它在前台运行。
 
 ### 步骤 2：构建镜像
 
-创建 Dockerfile 后，可以使用 `docker build` 命令构建镜像。示例如下：
+在存放这两个文件的目录中构建。句点代表当前目录，`-t` 为镜像命名，`--pull` 检查当前的基础镜像。
 
 ```bash
-docker run -d -p 80:80 my-nginx-image
+docker build --pull -t sos-nginx-lab:local .
 ```
 
-下面说明这个命令：
+### 步骤 3：运行、验证并清理
 
-- `docker run` 告诉 Docker 启动一个容器。
-- `-d` 以分离模式运行容器，也就是在后台运行。
-- `-p 80:80` 将宿主系统的 80 端口映射到容器内的 80 端口。
-- `my-nginx-image` 指定容器要使用的 Docker 镜像名称。
+启动容器并发送 HTTP 请求。`--pull=never` 要求存在本地镜像。确认收到 HTTP 200 和保存的网页。在默认网络配置下，端口发布到 IPv4 环回地址。旧版本的注意事项见 [Docker 端口发布参考文档](https://docs.docker.com/engine/network/port-publishing/)。
+
+```bash
+docker run --pull=never -d --name sos-nginx-lab -p 127.0.0.1:8080:80 sos-nginx-lab:local
+curl -fsS -i --retry 5 --retry-connrefused --retry-delay 1 http://127.0.0.1:8080/
+```
+
+如果 8080 已占用，请选择空闲的宿主机端口，并修改 URL。如果网页打不开，请查看 `docker logs sos-nginx-lab`。测试结束后停止并删除容器，再删除测试镜像。
+
+```bash
+docker stop sos-nginx-lab
+docker rm sos-nginx-lab
+docker image rm sos-nginx-lab:local
+```
 
 ## 最佳实践
 
@@ -78,28 +103,26 @@ docker run -d -p 80:80 my-nginx-image
 
 ### 减少镜像层数
 
-Dockerfile 中的每一行都会在 Docker 镜像中创建一个新层，每一层都会增加镜像体积。为了尽可能缩小 Docker 镜像，应尽量减少层数。一种做法是在 Dockerfile 中将相似的命令合并到同一行。例如，更新软件包列表和安装软件包时，可以用一个 `RUN` 命令完成，而不是使用两个单独的 `RUN` 命令。
+在同一条 RUN 指令中刷新软件包索引并安装软件包，避免使用缓存中已经过时的索引。
 
-例如：
 ```dockerfile
-RUN apt update
-RUN apt install apache -y
+RUN apt-get update
+RUN apt-get install -y apache2
 ```
 而不是
 ```dockerfile
-RUN apt update && apt install apache -y
+RUN apt-get update && apt-get install -y apache2 && rm -rf /var/lib/apt/lists/*
 ```
 
 ### 使用环境变量
 
-在 Dockerfile 中使用环境变量，而不是把值写死，可以更方便地在运行时自定义容器，并让 Dockerfile 更具可移植性。例如，可以使用环境变量指定应用程序运行的端口或配置文件的位置。
+使用环境变量保存应用端口等非机密设置。三个 Node.js 片段均假定应用有 Yarn Classic 锁定文件和启动脚本。
 
-例如：
 ```bash
 docker run -e PORT=3000 my-app
 ```
 ```Dockerfile
-FROM node:14
+FROM node:22-bookworm
 
 # 设置工作目录
 WORKDIR /app
@@ -114,12 +137,12 @@ RUN yarn install --frozen-lockfile
 COPY . .
 
 # 声明应用程序端口
-EXPOSE $PORT
+ENV PORT=3000
+EXPOSE 3000
 
 # 启动应用程序
 CMD ["yarn", "start"]
 ```
-
 
 ### 使用卷挂载
 
@@ -131,7 +154,7 @@ docker run -v /home/user/app/data:/app/data my-app
 ```
 
 ```Dockerfile
-FROM node:14
+FROM node:22-bookworm
 
 # 设置工作目录
 WORKDIR /app
@@ -146,6 +169,7 @@ RUN yarn install --frozen-lockfile
 COPY . .
 
 # 声明应用程序端口
+ENV PORT=3000
 EXPOSE 3000
 
 # 启动应用程序
@@ -157,11 +181,10 @@ VOLUME ["/app/data"]
 
 ### 避免以 root 身份运行
 
-以 root 用户身份运行 Docker 容器可能带来安全风险。应在 Dockerfile 中创建一个新用户，并使用该用户运行容器。例如，可以在 Dockerfile 中使用 `USER` 指令创建新用户，然后在启动容器时切换到该用户。
+如果镜像缺少合适的非 root 用户，先创建用户，再用 USER 选定。nginx 测试使用软件包的默认设置。在测试之外，使用非 root 用户运行应用。
 
-例如：
 ```Dockerfile
-FROM node:14
+FROM node:22-bookworm
 
 # 创建一个用于运行容器的新用户
 RUN useradd --user-group --create-home --shell /bin/false app
@@ -179,6 +202,7 @@ RUN yarn install --frozen-lockfile --production
 COPY --chown=app:app . .
 
 # 声明端口
+ENV PORT=3000
 EXPOSE 3000
 
 # 以 app 用户身份启动应用程序
@@ -187,28 +211,17 @@ CMD ["yarn", "start"]
 
 ### 保持镜像更新
 
-为了确保 Docker 容器安全且不含已知漏洞，应及时更新 Docker 镜像。这意味着定期更新基础镜像以及应用程序依赖项。例如，可以在 Dockerfile 中使用 `apt-get update` 和 `apt-get upgrade` 命令，让容器获得最新的安全补丁和错误修复。
+用受维护的基础镜像和当前软件包索引重新构建。测试新镜像后替换旧容器。更新基础镜像不会更新正在运行的容器。单独检查应用的依赖。
 
-例如：
-```Dockerfile
-FROM ubuntu:latest
-
-# 更新软件包列表并安装安全更新
-RUN apt-get update && apt-get upgrade -y && apt-get clean
-
-# 安装 nginx Web 服务器
-RUN apt-get install -y nginx
-
-# 将应用程序代码复制到容器
-COPY . /var/www/html/
-
-# 向宿主系统声明 80 端口
+```dockerfile
+FROM ubuntu:24.04
+RUN apt-get update && apt-get install -y --no-install-recommends nginx \
+    && rm -rf /var/lib/apt/lists/*
+COPY index.html /var/www/html/
 EXPOSE 80
-
-# 启动 nginx 服务器
 CMD ["nginx", "-g", "daemon off;"]
-
 ```
+
 ## 继续学习
 ### Docker 文档
 [Docker](https://www.docker.com/) 是一个开源平台，用于构建、交付和运行容器化应用程序。Docker 文档网站详细介绍了如何在各种操作系统和使用场景中安装、配置和使用 Docker。网站还提供 Docker API、Docker CLI 命令和故障排查方面的信息。
@@ -231,7 +244,7 @@ Docker Hub 的一些实用功能包括：
 
 - [搜索 Docker 镜像](https://hub.docker.com/search?type=image)
 - [在仓库中存储和管理镜像](https://hub.docker.com/repositories)
-- [使用 Docker Hub 工作流自动执行构建和测试](https://docs.docker.com/docker-hub/builds/)
+- Docker Hub 的自动构建功能已弃用，将于 2027 年 4 月 1 日停用。请参阅[迁移指南](https://docs.docker.com/docker-hub/repos/manage/builds/migrate/)，改用受支持的构建流程。
 
 Docker Hub 是使用 Docker 的重要工具，在管理和共享镜像时可以节省大量时间和精力。
 

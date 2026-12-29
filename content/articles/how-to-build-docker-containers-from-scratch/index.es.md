@@ -1,10 +1,10 @@
 ---
 title: "Construyendo Contenedores Docker Eficientes y Seguros: Guía para principiantes"
 date: 2023-02-24
-lastmod: 2026-11-13
+lastmod: 2026-12-29
 toc: true
 draft: false
-description: "Aprenda a crear contenedores Docker eficientes y seguros utilizando las mejores prácticas, consejos e instrucciones paso a paso en esta completa guía."
+description: "Construye y prueba un contenedor nginx con Docker. Publica un puerto local, comprueba HTTP y limpia la prueba."
 tags: ["docker", "contenedores", "contenedorización", "devops", "despliegue", "portabilidad", "eficacia", "seguridad", "buenas prácticas", "Dockerfile", "imágenes base", "variables de entorno", "montajes de volumen", "usuario raíz", "imágenes actualizadas", "desarrollo de software", "imágenes de contenedores", "Docker Hub", "orquestación de contenedores", "Kubernetes"]
 cover: "/img/cover/A_3D_animated_image_of_a_secure_well-organized_container.webp"
 coverAlt: "Imagen animada en 3D de un contenedor seguro y bien organizado con el logotipo de Docker, rodeado de diversas herramientas y equipos relacionados con la ingeniería de software y DevOps."
@@ -19,27 +19,42 @@ Docker es una potente herramienta que se puede utilizar para crear aplicaciones 
 
 Antes de empezar a construir contenedores Docker, es importante entender qué es Docker y cómo funciona.
 
-Docker es una herramienta que te permite empaquetar una aplicación y sus dependencias en un contenedor que puede ejecutarse en cualquier sistema. El contenedor está aislado del sistema anfitrión e incluye todo lo necesario para ejecutar la aplicación, incluido el código, el tiempo de ejecución, las herramientas del sistema, las bibliotecas y la configuración.
+Las imágenes Docker empaquetan el código y las dependencias para un sistema operativo y una arquitectura compatibles. El contenedor se ejecuta a partir de una imagen. Los contenedores Linux comparten un núcleo Linux. Revisa los montajes y los privilegios antes de ejecutar la imagen.
 
 Los contenedores son ligeros y fáciles de desplegar, lo que los convierte en una opción popular para crear y desplegar aplicaciones. Con Docker, puede crear, gestionar y ejecutar contenedores con una sencilla interfaz de línea de comandos.
 
 ## Creación de una imagen Docker
 
-Para construir un contenedor Docker, primero necesitas crear una imagen Docker. Una imagen Docker es una instantánea de un contenedor que incluye todos los archivos, librerías y dependencias necesarias para ejecutar la aplicación.
-
 Estos son los pasos básicos para crear una imagen Docker:
 
 1. **Crear un archivo Docker**.
 2. **Construir la imagen**
-3. **Ejecutar el contenedor
+3. **Ejecutar el contenedor**
+
+Usa Docker Engine local 28 o posterior, o Docker Desktop actualizado en modo de contenedores Linux. En Windows, usa una terminal WSL con integración de Docker. Necesitas Internet, Bash o Zsh y curl.
 
 ### Paso 1: Crear un Dockerfile
 
-El primer paso para construir una imagen Docker es crear un Dockerfile. Un Dockerfile es un archivo de texto que contiene las instrucciones necesarias para construir la imagen. Aquí tienes un ejemplo de un Dockerfile sencillo:
+Comprueba que Docker muestra un cliente y un servidor. Crea un directorio vacío o elige otro nombre si ya existe. Guarda la página como `index.html` y la receta como `Dockerfile` dentro del directorio.
 
 ```bash
-FROM ubuntu:latest
-RUN apt-get update && apt-get install -y nginx
+docker version
+mkdir sos-nginx-lab && cd sos-nginx-lab
+```
+
+```html
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<title>sos-nginx-lab</title>
+<p>La prueba de nginx funciona.</p>
+</html>
+```
+
+```dockerfile
+FROM ubuntu:24.04
+RUN apt-get update && apt-get install -y --no-install-recommends nginx \
+    && rm -rf /var/lib/apt/lists/*
 COPY index.html /var/www/html/
 EXPOSE 80
 CMD ["nginx", "-g", "daemon off;"]
@@ -47,26 +62,36 @@ CMD ["nginx", "-g", "daemon off;"]
 
 Vamos a desglosar este Dockerfile:
 
-- `FROM ubuntu:latest` especifica la imagen base a utilizar para el contenedor. En este caso, estamos utilizando la última versión de Ubuntu.
-- `RUN apt-get update && apt-get install -y nginx` actualiza la lista de paquetes e instala el servidor web nginx.
+- `FROM ubuntu:24.04`.
+- `RUN` actualiza la lista de paquetes e instala el servidor web nginx.
 - `COPY index.html /var/www/html/` copia el archivo index.html a la raíz web del contenedor.
-- `EXPOSE 80` expone el puerto 80 al sistema anfitrión.
+- `EXPOSE 80`. Esta instrucción documenta el puerto 80 del contenedor. No lo publica en el equipo anfitrión. Consulta la [referencia de Dockerfile](https://docs.docker.com/reference/dockerfile/#expose).
 - `CMD ["nginx", "-g", "daemon off;"]` inicia el servidor nginx y lo ejecuta en primer plano.
 
 ### Paso 2: Construir la Imagen
 
-Después de crear el archivo Dockerfile, puedes construir la imagen usando el comando `docker build` comando. He aquí un ejemplo:
+Construye desde el directorio con los dos archivos. El punto indica el directorio actual, `-t` asigna un nombre a la imagen y `--pull` comprueba si hay una imagen base actualizada.
 
 ```bash
-docker run -d -p 80:80 my-nginx-image
+docker build --pull -t sos-nginx-lab:local .
 ```
 
-Vamos a desglosar esta orden:
+### Paso 3: Ejecutar, verificar y limpiar
 
-- `docker run` le dice a Docker que ejecute un contenedor.
-- `-d` ejecuta el contenedor en modo separado, lo que significa que se ejecuta en segundo plano.
-- `-p 80:80` asigna el puerto 80 del sistema anfitrión al puerto 80 del contenedor.
-- `my-nginx-image` especifica el nombre de la imagen Docker que se utilizará para el contenedor.
+Inicia el contenedor y envía una solicitud HTTP. `--pull=never` requiere la imagen local. Espera HTTP 200 y la página guardada. Con la red predeterminada, el puerto se publica en la dirección de bucle local IPv4. Consulta la [referencia de Docker sobre publicación de puertos](https://docs.docker.com/engine/network/port-publishing/) para las versiones anteriores.
+
+```bash
+docker run --pull=never -d --name sos-nginx-lab -p 127.0.0.1:8080:80 sos-nginx-lab:local
+curl -fsS -i --retry 5 --retry-connrefused --retry-delay 1 http://127.0.0.1:8080/
+```
+
+Si el puerto 8080 está ocupado, elige otro puerto del equipo anfitrión y cambia la URL. Si la página no carga, consulta `docker logs sos-nginx-lab`. Al terminar, detén y elimina el contenedor y elimina la imagen de prueba.
+
+```bash
+docker stop sos-nginx-lab
+docker rm sos-nginx-lab
+docker image rm sos-nginx-lab:local
+```
 
 ## Mejores prácticas
 
@@ -78,28 +103,26 @@ Para mantener tus contenedores Docker pequeños y rápidos de desplegar, es mejo
 
 ### Minimizar Capas
 
-Cada línea en tu Dockerfile crea una nueva capa en tu imagen Docker, y cada capa aumenta el tamaño de la imagen. Para mantener tus imágenes Docker tan pequeñas como sea posible, deberías intentar minimizar el número de capas en tu imagen. Una forma de hacerlo es agrupar comandos similares en una sola línea en tu Dockerfile. Por ejemplo, en lugar de utilizar dos comandos `RUN` para actualizar la lista de paquetes e instalar un paquete, puede utilizar un único comando `RUN` para hacer ambas cosas a la vez.
+Actualiza el índice e instala el paquete en una sola instrucción RUN para evitar un índice obsoleto guardado en caché.
 
-Ej:
 ```dockerfile
-RUN apt update
-RUN apt install apache -y
+RUN apt-get update
+RUN apt-get install -y apache2
 ```
 vs
 ```dockerfile
-RUN apt update && apt install apache -y
+RUN apt-get update && apt-get install -y apache2 && rm -rf /var/lib/apt/lists/*
 ```
 
 ### Utilizar variables de entorno
 
-El uso de variables de entorno en su Dockerfile en lugar de valores hardcoding hace que sea más fácil de personalizar su contenedor en tiempo de ejecución y asegura que su Dockerfile es portátil. Por ejemplo, puede utilizar variables de entorno para especificar el puerto en el que se ejecuta su aplicación o la ubicación de un archivo de configuración.
+Usa variables de entorno para valores que no sean secretos, como el puerto de la aplicación. Los tres fragmentos de Node.js requieren un archivo de bloqueo de Yarn Classic y un script de inicio.
 
-Ej:
 ```bash
 docker run -e PORT=3000 my-app
 ```
 ```Dockerfile
-FROM node:14
+FROM node:22-bookworm
 
 # Establecer el directorio de trabajo
 WORKDIR /app
@@ -114,12 +137,12 @@ RUN yarn install --frozen-lockfile
 COPY . .
 
 # Exponer el puerto de la aplicación
-EXPOSE $PORT
+ENV PORT=3000
+EXPOSE 3000
 
 # Iniciar la aplicación
 CMD ["yarn", "start"]
 ```
-
 
 ### Usar montajes de volúmenes
 
@@ -131,7 +154,7 @@ docker run -v /home/user/app/data:/app/data my-app
 ```
 
 ```Dockerfile
-FROM node:14
+FROM node:22-bookworm
 
 # Establecer el directorio de trabajo
 WORKDIR /app
@@ -146,6 +169,7 @@ RUN yarn install --frozen-lockfile
 COPY . .
 
 # Exponer el puerto de la aplicación
+ENV PORT=3000
 EXPOSE 3000
 
 # Iniciar la aplicación
@@ -157,11 +181,10 @@ VOLUME ["/app/data"]
 
 ### Evitar ejecutar como root
 
-Ejecutar tu contenedor Docker como usuario root puede suponer un riesgo de seguridad. En su lugar, debe crear un nuevo usuario en su Dockerfile y ejecutar el contenedor como ese usuario. Por ejemplo, puede utilizar la opción `USER` en su Dockerfile para crear un nuevo usuario y luego cambiar a ese usuario al ejecutar el contenedor.
+Si la imagen no tiene una cuenta sin privilegios, créala primero y selecciónala con USER. La prueba de nginx usa la configuración del paquete. Fuera de la prueba, ejecuta las aplicaciones sin privilegios de root.
 
-Ej:
 ```Dockerfile
-FROM node:14
+FROM node:22-bookworm
 
 # Crear un usuario para ejecutar el contenedor
 RUN useradd --user-group --create-home --shell /bin/false app
@@ -179,6 +202,7 @@ RUN yarn install --frozen-lockfile --production
 COPY --chown=app:app . .
 
 # Exponer el puerto
+ENV PORT=3000
 EXPOSE 3000
 
 # Iniciar la aplicación como usuario de la aplicación
@@ -187,28 +211,17 @@ CMD ["yarn", "start"]
 
 ### Mantener imágenes actualizadas
 
-Para asegurar que tus contenedores Docker son seguros y libres de vulnerabilidades, es importante mantener tus imágenes Docker actualizadas. Esto significa actualizar regularmente la imagen base y cualquier dependencia de la que dependa tu aplicación. Por ejemplo, puede utilizar el archivo `apt-get update` y `apt-get upgrade` en su Dockerfile para mantener su contenedor actualizado con los últimos parches de seguridad y correcciones de errores.
+Vuelve a construir desde una base mantenida con índices de paquetes actualizados. Prueba la imagen nueva y reemplaza el contenedor anterior. Actualizar la base no modifica un contenedor activo. Revisa las dependencias de la aplicación por separado.
 
-Ej:
-```Dockerfile
-FROM ubuntu:latest
-
-# Actualizar la lista de paquetes e instalar actualizaciones de seguridad
-RUN apt-get update && apt-get upgrade -y && apt-get clean
-
-# Instalar el servidor web nginx
-RUN apt-get install -y nginx
-
-# Copiar el código de la aplicación al contenedor
-COPY . /var/www/html/
-
-# Exponer el puerto 80 al sistema anfitrión
+```dockerfile
+FROM ubuntu:24.04
+RUN apt-get update && apt-get install -y --no-install-recommends nginx \
+    && rm -rf /var/lib/apt/lists/*
+COPY index.html /var/www/html/
 EXPOSE 80
-
-# Iniciar el servidor nginx
 CMD ["nginx", "-g", "daemon off;"]
-
 ```
+
 ## Amplíe sus estudios
 ### Documentación de Docker
 [Docker](https://www.docker.com/) es una plataforma de código abierto para crear, enviar y ejecutar aplicaciones en contenedores. El sitio web de documentación de Docker proporciona información detallada sobre cómo instalar, configurar y utilizar Docker para una variedad de sistemas operativos y casos de uso. El sitio web también incluye información sobre las API de Docker, los comandos de la CLI de Docker y consejos para la resolución de problemas.
@@ -230,7 +243,7 @@ Algunas características útiles de Docker Hub incluyen:
 
 - [Buscar imágenes de Docker](https://hub.docker.com/search?type=image)
 - [Almacenar y gestionar imágenes de Docker en repositorios](https://hub.docker.com/repositories)
-- [Automatizar compilaciones y pruebas con los flujos de trabajo de Docker Hub](https://docs.docker.com/docker-hub/builds/)
+- La compilación automática de Docker Hub está obsoleta y se retirará el 1 de abril de 2027. Consulta la [guía de migración](https://docs.docker.com/docker-hub/repos/manage/builds/migrate/) para elegir un flujo de compilación compatible.
 
 Docker Hub es una herramienta esencial para trabajar con Docker, y puede ahorrarte mucho tiempo y esfuerzo a la hora de gestionar y compartir imágenes Docker.
 

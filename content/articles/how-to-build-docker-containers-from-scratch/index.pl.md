@@ -1,10 +1,10 @@
 ---
 title: "Budowanie wydajnych i bezpiecznych kontenerów Docker: Przewodnik dla początkujących"
 date: 2023-02-24
-lastmod: 2026-11-13
+lastmod: 2026-12-29
 toc: true
 draft: false
-description: "Dowiedz się, jak tworzyć wydajne i bezpieczne kontenery Docker za pomocą najlepszych praktyk, wskazówek i instrukcji krok po kroku w tym kompleksowym przewodniku."
+description: "Zbuduj i przetestuj kontener nginx z Dockerem. Opublikuj port lokalny, sprawdź odpowiedź HTTP i usuń zasoby testowe."
 tags: ["docker", "pojemniki", "konteneryzacja", "devops", "wdrożenie", "przenośność", "efektywność", "bezpieczeństwo", "najlepsze praktyki", "Dockerfile", "obrazy bazowe", "zmienne środowiskowe", "montowanie woluminów", "użytkownik root", "aktualne obrazy", "rozwój oprogramowania", "obrazy kontenerów", "Docker Hub", "orkiestracja kontenerów", "Kubernetes"]
 cover: "/img/cover/A_3D_animated_image_of_a_secure_well-organized_container.webp"
 coverAlt: "Animowany obraz 3D bezpiecznego, dobrze zorganizowanego kontenera z umieszczonym na nim logo Docker, w otoczeniu różnych narzędzi i urządzeń związanych z inżynierią oprogramowania i DevOps."
@@ -19,13 +19,11 @@ Docker to potężne narzędzie, które można wykorzystać do tworzenia przenoś
 
 Zanim zaczniemy budować kontenery Docker, ważne jest, aby zrozumieć, czym jest Docker i jak działa.
 
-Docker jest narzędziem, które pozwala spakować aplikację i jej zależności do kontenera, który może być uruchomiony na dowolnym systemie. Kontener jest odizolowany od systemu hosta i zawiera wszystko, co jest potrzebne do uruchomienia aplikacji, w tym kod, runtime, narzędzia systemowe, biblioteki i ustawienia.
+Obrazy Docker zawierają kod oraz zależności dla zgodnego systemu i architektury procesora. Kontener działa na podstawie obrazu. Kontenery Linux współdzielą jądro Linux. Przed uruchomieniem sprawdź montowania i uprawnienia.
 
 Kontenery są lekkie i łatwe do wdrożenia, co czyni je popularnym wyborem do budowania i wdrażania aplikacji. Dzięki Dockerowi można tworzyć, zarządzać i uruchamiać kontenery za pomocą prostego interfejsu wiersza poleceń.
 
 ## Budowanie obrazu Dockera
-
-Aby zbudować kontener Dockera, musisz najpierw stworzyć obraz Dockera. Obraz Dockera to migawka kontenera, która zawiera wszystkie pliki, biblioteki i zależności potrzebne do uruchomienia aplikacji.
 
 Oto podstawowe kroki tworzenia obrazu Dockera:
 
@@ -33,13 +31,30 @@ Oto podstawowe kroki tworzenia obrazu Dockera:
 2. **Zbuduj obraz**.
 3. **Uruchomić kontener**
 
+Użyj lokalnego Docker Engine 28 lub nowszego albo aktualnego Docker Desktop w trybie kontenerów Linux. W Windows użyj terminala WSL z integracją Docker. Potrzebujesz internetu, Bash lub Zsh i curl.
+
 ### Krok 1: Utworzenie pliku Dockerfile
 
-Pierwszym krokiem do zbudowania obrazu Dockera jest stworzenie pliku Dockerfile. Dockerfile to plik tekstowy, który zawiera instrukcje potrzebne do zbudowania obrazu. Oto przykład prostego pliku Dockerfile:
+Sprawdź, czy Docker pokazuje klienta i serwer. Utwórz pusty katalog lub wybierz inną nazwę, jeśli katalog już istnieje. Zapisz stronę jako `index.html` i przepis budowania jako `Dockerfile` w tym katalogu.
 
 ```bash
-FROM ubuntu:latest
-RUN apt-get update && apt-get install -y nginx
+docker version
+mkdir sos-nginx-lab && cd sos-nginx-lab
+```
+
+```html
+<!doctype html>
+<html lang="pl">
+<meta charset="utf-8">
+<title>sos-nginx-lab</title>
+<p>Test nginx działa.</p>
+</html>
+```
+
+```dockerfile
+FROM ubuntu:24.04
+RUN apt-get update && apt-get install -y --no-install-recommends nginx \
+    && rm -rf /var/lib/apt/lists/*
 COPY index.html /var/www/html/
 EXPOSE 80
 CMD ["nginx", "-g", "daemon off;"]
@@ -47,26 +62,36 @@ CMD ["nginx", "-g", "daemon off;"]
 
 Rozbijmy ten plik Dockerfile:
 
--`FROM ubuntu:latest` określa obraz bazowy, który ma być użyty dla kontenera. W tym przypadku używamy najnowszej wersji Ubuntu.
--`RUN apt-get update && apt-get install -y nginx` aktualizuje listę pakietów i instaluje serwer WWW nginx.
--`COPY index.html /var/www/html/` kopiuje plik index.html do katalogu głównego kontenera.
--`EXPOSE 80` wystawia port 80 na działanie systemu hosta.
--`CMD ["nginx", "-g", "daemon off;"]` uruchamia serwer nginx i uruchamia go na pierwszym planie.
+- `FROM ubuntu:24.04`.
+- `RUN` aktualizuje listę pakietów i instaluje serwer WWW nginx.
+- `COPY index.html /var/www/html/` kopiuje plik index.html do katalogu głównego kontenera.
+- `EXPOSE 80`. Ta instrukcja dokumentuje port 80 kontenera. Nie publikuje portu na hoście. Zobacz [dokumentację Dockerfile](https://docs.docker.com/reference/dockerfile/#expose).
+- `CMD ["nginx", "-g", "daemon off;"]` uruchamia serwer nginx i uruchamia go na pierwszym planie.
 
 ### Krok 2: Zbudowanie obrazu
 
-Po utworzeniu pliku Dockerfile, możesz zbudować obraz używając polecenia`docker build` polecenie. Oto przykład:
+Zbuduj obraz w katalogu z oboma plikami. Kropka wskazuje bieżący katalog, `-t` nadaje nazwę obrazowi, a `--pull` sprawdza aktualny obraz bazowy.
 
 ```bash
-docker run -d -p 80:80 my-nginx-image
+docker build --pull -t sos-nginx-lab:local .
 ```
 
-Rozłóżmy to polecenie na czynniki pierwsze:
+### Krok 3: Uruchom, sprawdź i posprzątaj
 
--`docker run` mówi Dockerowi, aby uruchomił kontener.
--`-d` uruchamia kontener w trybie odłączonym, co oznacza, że działa w tle.
--`-p 80:80` mapuje port 80 w systemie hosta na port 80 w kontenerze.
--`my-nginx-image` określa nazwę obrazu Docker, który ma być użyty dla kontenera.
+Uruchom kontener i wyślij żądanie HTTP. `--pull=never` wymaga lokalnego obrazu. Oczekuj odpowiedzi HTTP 200 i zapisanej strony. Przy domyślnej konfiguracji sieci port jest publikowany na adresie zwrotnym IPv4. Informacje o starszych wersjach zawiera [dokumentacja publikowania portów Dockera](https://docs.docker.com/engine/network/port-publishing/).
+
+```bash
+docker run --pull=never -d --name sos-nginx-lab -p 127.0.0.1:8080:80 sos-nginx-lab:local
+curl -fsS -i --retry 5 --retry-connrefused --retry-delay 1 http://127.0.0.1:8080/
+```
+
+Jeśli port 8080 jest zajęty, wybierz wolny port hosta i zmień adres URL. Jeśli strona się nie wczytuje, sprawdź `docker logs sos-nginx-lab`. Po próbie zatrzymaj i usuń kontener oraz obraz testowy.
+
+```bash
+docker stop sos-nginx-lab
+docker rm sos-nginx-lab
+docker image rm sos-nginx-lab:local
+```
 
 ## Najlepsze praktyki
 
@@ -78,28 +103,26 @@ Aby kontenery Docker były małe i szybkie do wdrożenia, najlepiej jest używa�
 
 ### Minimalizuj warstwy
 
-Każda linia w pliku Dockerfile tworzy nową warstwę w obrazie Docker, a każda warstwa zwiększa rozmiar obrazu. Aby utrzymać obrazy Docker tak małe jak to możliwe, powinieneś spróbować zminimalizować liczbę warstw w swoim obrazie. Jednym ze sposobów na to jest grupowanie podobnych poleceń w jednej linii w pliku Dockerfile. Na przykład, zamiast używać dwóch osobnych`RUN` aby zaktualizować listę pakietów i zainstalować pakiet, możesz użyć jednego polecenia`RUN` polecenie, aby wykonać obie czynności w tym samym czasie.
+Odśwież indeks i zainstaluj pakiet w jednej instrukcji RUN, aby nie użyć przestarzałego indeksu z pamięci podręcznej.
 
-Ex:
 ```dockerfile
-RUN apt update
-RUN apt install apache -y
+RUN apt-get update
+RUN apt-get install -y apache2
 ```
 vs
 ```dockerfile
-RUN apt update && apt install apache -y
+RUN apt-get update && apt-get install -y apache2 && rm -rf /var/lib/apt/lists/*
 ```
 
 ### Użycie zmiennych środowiskowych
 
-Używanie zmiennych środowiskowych w pliku Dockerfile zamiast twardego kodowania wartości ułatwia dostosowanie kontenera w czasie pracy i zapewnia, że plik Dockerfile jest przenośny. Na przykład, możesz użyć zmiennych środowiskowych do określenia portu, na którym działa Twoja aplikacja lub lokalizacji pliku konfiguracyjnego.
+Użyj zmiennych środowiskowych do ustawień, które nie są tajne, na przykład portu aplikacji. Trzy fragmenty Node.js zakładają plik blokady wersji Yarn Classic i skrypt startowy.
 
-Ex:
 ```bash
 docker run -e PORT=3000 my-app
 ```
 ```Dockerfile
-FROM node:14
+FROM node:22-bookworm
 
 # Ustaw katalog roboczy
 WORKDIR /app
@@ -114,12 +137,12 @@ RUN yarn install --frozen-lockfile
 COPY . .
 
 # Udostępnij port aplikacji
-EXPOSE $PORT
+ENV PORT=3000
+EXPOSE 3000
 
 # Uruchom aplikację
 CMD ["yarn", "start"]
 ```
-
 
 ### Montowanie woluminów
 
@@ -131,7 +154,7 @@ docker run -v /home/user/app/data:/app/data my-app
 ```
 
 ```Dockerfile
-FROM node:14
+FROM node:22-bookworm
 
 # Ustaw katalog roboczy
 WORKDIR /app
@@ -146,6 +169,7 @@ RUN yarn install --frozen-lockfile
 COPY . .
 
 # Udostępnij port aplikacji
+ENV PORT=3000
 EXPOSE 3000
 
 # Uruchom aplikację
@@ -157,11 +181,10 @@ VOLUME ["/app/data"]
 
 ### Unikaj uruchamiania jako root
 
-Uruchamianie kontenera Docker jako użytkownik root może stanowić zagrożenie bezpieczeństwa. Zamiast tego, powinieneś stworzyć nowego użytkownika w swoim pliku Docker i uruchomić kontener jako ten użytkownik. Na przykład, możesz użyć`USER` polecenie w swoim pliku Dockerfile, aby utworzyć nowego użytkownika, a następnie przełączyć się na niego podczas uruchamiania kontenera.
+Jeśli obraz nie ma odpowiedniego użytkownika bez uprawnień root, utwórz go i wybierz przez USER. Próba nginx używa ustawień pakietu. Poza próbą uruchamiaj aplikacje bez uprawnień root.
 
-Ex:
 ```Dockerfile
-FROM node:14
+FROM node:22-bookworm
 
 # Utwórz użytkownika do uruchamiania kontenera
 RUN useradd --user-group --create-home --shell /bin/false app
@@ -179,6 +202,7 @@ RUN yarn install --frozen-lockfile --production
 COPY --chown=app:app . .
 
 # Udostępnij port
+ENV PORT=3000
 EXPOSE 3000
 
 # Uruchom aplikację jako użytkownik aplikacji
@@ -187,28 +211,17 @@ CMD ["yarn", "start"]
 
 ### Aktualizuj obrazy
 
-Aby zapewnić, że kontenery Docker są bezpieczne i wolne od luk, ważne jest, aby obrazy Docker były aktualne. Oznacza to regularne aktualizowanie obrazu bazowego i wszelkich zależności, na których opiera się Twoja aplikacja. Na przykład, możesz użyć`apt-get update` oraz`apt-get upgrade` w swoim pliku Dockerfile, aby utrzymać kontener na bieżąco z najnowszymi łatami bezpieczeństwa i poprawkami błędów.
+Przebuduj obraz z utrzymywanej bazy i aktualnych indeksów. Przetestuj nowy obraz i zastąp stary kontener. Aktualizacja bazy nie zmienia działającego kontenera. Osobno sprawdź zależności aplikacji.
 
-Ex:
-```Dockerfile
-FROM ubuntu:latest
-
-# Zaktualizuj listę pakietów i zainstaluj poprawki bezpieczeństwa
-RUN apt-get update && apt-get upgrade -y && apt-get clean
-
-# Zainstaluj serwer WWW nginx
-RUN apt-get install -y nginx
-
-# Skopiuj kod aplikacji do kontenera
-COPY . /var/www/html/
-
-# Udostępnij port 80 systemowi hosta
+```dockerfile
+FROM ubuntu:24.04
+RUN apt-get update && apt-get install -y --no-install-recommends nginx \
+    && rm -rf /var/lib/apt/lists/*
+COPY index.html /var/www/html/
 EXPOSE 80
-
-# Uruchom serwer nginx
 CMD ["nginx", "-g", "daemon off;"]
-
 ```
+
 ## Materiały do dalszej nauki
 ### Dokumentacja Docker
 [Docker](https://www.docker.com/) to platforma open-source do budowania, wysyłania i uruchamiania aplikacji w kontenerach. Strona internetowa z dokumentacją Dockera zawiera szczegółowe informacje o tym, jak zainstalować, skonfigurować i używać Dockera w różnych systemach operacyjnych i przypadkach użycia. Strona zawiera również informacje na temat interfejsów API Dockera, poleceń Docker CLI oraz wskazówki dotyczące rozwiązywania problemów.
@@ -230,7 +243,7 @@ Niektóre przydatne funkcje Docker Hub obejmują:
 
 - [Wyszukaj obrazy Dockera](https://hub.docker.com/search?type=image)
 - [Przechowywanie obrazów Dockera w repozytoriach i zarządzanie nimi](https://hub.docker.com/repositories)
-- [Automatyzowanie kompilacji i testów za pomocą przepływów pracy Docker Hub](https://docs.docker.com/docker-hub/builds/)
+- Automatyczne kompilacje w Docker Hub są przestarzałe i zostaną wycofane 1 kwietnia 2027 r. Obsługiwany sposób kompilacji opisuje [przewodnik migracji](https://docs.docker.com/docker-hub/repos/manage/builds/migrate/).
 
 Docker Hub to podstawowe narzędzie do pracy z Dockerem, które może zaoszczędzić wiele czasu i wysiłku, jeśli chodzi o zarządzanie i udostępnianie obrazów Docker.
 

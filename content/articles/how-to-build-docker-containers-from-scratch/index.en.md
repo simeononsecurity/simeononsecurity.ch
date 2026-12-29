@@ -1,10 +1,10 @@
 ---
 title: "Building Efficient and Secure Docker Containers"
 date: 2023-02-24
-lastmod: 2026-10-11
+lastmod: 2026-12-29
 toc: true
 draft: false
-description: "Learn how to create efficient and secure Docker containers using best practices, tips, and step-by-step instructions in this comprehensive guide."
+description: "Build and test an nginx container with Docker. Learn local port publishing, HTTP checks, and cleanup."
 tags: ["docker", "containers", "containerization", "devops", "deployment", "portability", "efficiency", "security", "best practices", "Dockerfile", "base images", "environment variables", "volume mounts", "root user", "up-to-date images", "software development", "container images", "Docker Hub", "container orchestration", "Kubernetes"]
 cover: "/img/cover/A_3D_animated_image_of_a_secure_well-organized_container.webp"
 coverAlt: "A 3D animated image of a secure, well-organized container with the Docker logo on it, surrounded by various tools and equipment related to software engineering and DevOps."
@@ -19,13 +19,11 @@ Docker is a powerful tool that can be used to create portable and easily deploya
 
 Before we get started with building Docker containers, it's important to understand what Docker is and how it works.
 
-Docker is a tool that allows you to package an application and its dependencies into a container that can run on any system. The container is isolated from the host system and includes everything needed to run the application, including the code, runtime, system tools, libraries, and settings.
+Docker images package application code and dependencies for a compatible operating system and CPU architecture. A container runs from an image. Linux containers share a Linux kernel. Review mounts and privileges before running an image.
 
 Containers are lightweight and easy to deploy, making them a popular choice for building and deploying applications. With Docker, you can create, manage, and run containers with a simple command-line interface.
 
 ## Building a Docker Image
-
-To build a Docker container, you first need to create a Docker image. A Docker image is a snapshot of a container that includes all the files, libraries, and dependencies needed to run the application.
 
 Here are the basic steps to create a Docker image:
 
@@ -33,13 +31,30 @@ Here are the basic steps to create a Docker image:
 2. **Build the image**
 3. **Run the container**
 
+Use a local Docker Engine 28 or newer, or current Docker Desktop in Linux container mode. On Windows, use a WSL terminal with Docker integration. You need internet access, Bash or Zsh, and curl.
+
 ### Step 1: Create a Dockerfile
 
-The first step to building a Docker image is to create a Dockerfile. A Dockerfile is a text file that contains the instructions needed to build the image. Here's an example of a simple Dockerfile:
+Check that Docker reports a Client and Server. Create a fresh directory, or choose another name if it exists. Save the page as `index.html` and the recipe as `Dockerfile` in that directory.
 
 ```bash
-FROM ubuntu:latest
-RUN apt-get update && apt-get install -y nginx
+docker version
+mkdir sos-nginx-lab && cd sos-nginx-lab
+```
+
+```html
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>sos-nginx-lab</title>
+<p>The nginx test is running.</p>
+</html>
+```
+
+```dockerfile
+FROM ubuntu:24.04
+RUN apt-get update && apt-get install -y --no-install-recommends nginx \
+    && rm -rf /var/lib/apt/lists/*
 COPY index.html /var/www/html/
 EXPOSE 80
 CMD ["nginx", "-g", "daemon off;"]
@@ -47,26 +62,36 @@ CMD ["nginx", "-g", "daemon off;"]
 
 Let's break down this Dockerfile:
 
-- `FROM ubuntu:latest` specifies the base image to use for the container. In this case, we're using the latest version of Ubuntu.
-- `RUN apt-get update && apt-get install -y nginx` updates the package list and installs the nginx web server.
+- `FROM ubuntu:24.04`.
+- `RUN` updates the package list and installs the nginx web server.
 - `COPY index.html /var/www/html/` copies the index.html file to the container's web root.
-- `EXPOSE 80` exposes port 80 to the host system.
+- `EXPOSE 80`. This instruction documents container port 80. It does not publish the port on the host. See the [Dockerfile reference](https://docs.docker.com/reference/dockerfile/#expose).
 - `CMD ["nginx", "-g", "daemon off;"]` starts the nginx server and runs it in the foreground.
 
 ### Step 2: Build the Image
 
-After you've created the Dockerfile, you can build the image using the `docker build` command. Here's an example:
+Build from the directory containing both files. The dot selects the current directory, `-t` names the image, and `--pull` checks for the current base image.
 
 ```bash
-docker run -d -p 80:80 my-nginx-image
+docker build --pull -t sos-nginx-lab:local .
 ```
 
-Let's break down this command:
+### Step 3: Run, verify, and clean up
 
-- `docker run` tells Docker to run a container.
-- `-d` runs the container in detached mode, which means it runs in the background.
-- `-p 80:80` maps port 80 on the host system to port 80 in the container.
-- `my-nginx-image` specifies the name of the Docker image to use for the container.
+Start the container and make an HTTP request. The `--pull=never` flag requires the local image. Expect HTTP 200 and the page you saved. This binding publishes on IPv4 loopback with default networking. See the [Docker port publishing reference](https://docs.docker.com/engine/network/port-publishing/) for the caveat on older releases.
+
+```bash
+docker run --pull=never -d --name sos-nginx-lab -p 127.0.0.1:8080:80 sos-nginx-lab:local
+curl -fsS -i --retry 5 --retry-connrefused --retry-delay 1 http://127.0.0.1:8080/
+```
+
+If port 8080 is busy, choose a free host port and change the URL to match. If the page fails to load, check `docker logs sos-nginx-lab`. Stop and remove the test container and image when finished.
+
+```bash
+docker stop sos-nginx-lab
+docker rm sos-nginx-lab
+docker image rm sos-nginx-lab:local
+```
 
 ## Best Practices
 
@@ -78,28 +103,26 @@ To keep your Docker containers small and fast to deploy, it's best to use small 
 
 ### Minimize Layers
 
-Each line in your Dockerfile creates a new layer in your Docker image, and each layer adds to the size of the image. To keep your Docker images as small as possible, you should try to minimize the number of layers in your image. One way to do this is to group similar commands together into a single line in your Dockerfile. For example, instead of using two separate `RUN` commands to update the package list and install a package, you can use a single `RUN` command to do both at the same time.
+Refresh the package index and install the package in one RUN instruction so a cached index layer does not supply stale data.
 
-Ex:
 ```dockerfile
-RUN apt update 
-RUN apt install apache -y
+RUN apt-get update
+RUN apt-get install -y apache2
 ```
 vs
 ```dockerfile
-RUN apt update && apt install apache -y
+RUN apt-get update && apt-get install -y apache2 && rm -rf /var/lib/apt/lists/*
 ```
 
 ### Use Environment Variables
 
-Using environment variables in your Dockerfile instead of hardcoding values makes it easier to customize your container at runtime and ensures that your Dockerfile is portable. For example, you can use environment variables to specify the port your application runs on or the location of a configuration file.
+Use environment variables for non-secret settings such as the port your app reads. The three Node.js fragments assume a Yarn Classic lockfile and a start script.
 
-Ex:
 ```bash
 docker run -e PORT=3000 my-app
 ```
 ```Dockerfile
-FROM node:14
+FROM node:22-bookworm
 
 # Set the working directory
 WORKDIR /app
@@ -114,12 +137,12 @@ RUN yarn install --frozen-lockfile
 COPY . .
 
 # Expose the application port
-EXPOSE $PORT
+ENV PORT=3000
+EXPOSE 3000
 
 # Start the application
 CMD ["yarn", "start"]
 ```
-
 
 ### Use Volume Mounts
 
@@ -131,7 +154,7 @@ docker run -v /home/user/app/data:/app/data my-app
 ```
 
 ```Dockerfile
-FROM node:14
+FROM node:22-bookworm
 
 # Set the working directory
 WORKDIR /app
@@ -146,6 +169,7 @@ RUN yarn install --frozen-lockfile
 COPY . .
 
 # Expose the application port
+ENV PORT=3000
 EXPOSE 3000
 
 # Start the application
@@ -157,11 +181,10 @@ VOLUME ["/app/data"]
 
 ### Avoid Running as Root
 
-Running your Docker container as the root user can pose a security risk. Instead, you should create a new user in your Dockerfile and run the container as that user. For example, you can use the `USER` command in your Dockerfile to create a new user and then switch to that user when running the container.
+Create the non-root user first if the image lacks a suitable account, then select the user with USER. The nginx lab uses package defaults. Use a non-root configuration for workloads beyond the lab.
 
-Ex:
 ```Dockerfile
-FROM node:14
+FROM node:22-bookworm
 
 # Create a new user to run the container
 RUN useradd --user-group --create-home --shell /bin/false app
@@ -179,6 +202,7 @@ RUN yarn install --frozen-lockfile --production
 COPY --chown=app:app . .
 
 # Expose the port
+ENV PORT=3000
 EXPOSE 3000
 
 # Start the application as the app user
@@ -187,28 +211,17 @@ CMD ["yarn", "start"]
 
 ### Keep Images Up to Date
 
-To ensure that your Docker containers are secure and free from vulnerabilities, it's important to keep your Docker images up to date. This means regularly updating the base image and any dependencies your application relies on. For example, you can use the `apt-get update` and `apt-get upgrade` commands in your Dockerfile to keep your container up to date with the latest security patches and bug fixes.
+Rebuild from a maintained base with current package indexes, test the new image, and replace the old container. Updating the base does not update a running container. Recheck app dependencies separately.
 
-Ex:
-```Dockerfile
-FROM ubuntu:latest
-
-# Update the package list and install security updates
-RUN apt-get update && apt-get upgrade -y && apt-get clean
-
-# Install the nginx web server
-RUN apt-get install -y nginx
-
-# Copy the application code to the container
-COPY . /var/www/html/
-
-# Expose port 80 to the host system
+```dockerfile
+FROM ubuntu:24.04
+RUN apt-get update && apt-get install -y --no-install-recommends nginx \
+    && rm -rf /var/lib/apt/lists/*
+COPY index.html /var/www/html/
 EXPOSE 80
-
-# Start the nginx server
 CMD ["nginx", "-g", "daemon off;"]
-
 ```
+
 ## Further Your Studies
 ### Docker Documentation
 [Docker](https://www.docker.com/) is an open-source platform for building, shipping, and running applications in containers. The Docker documentation website provides detailed information on how to install, configure, and use Docker for a variety of operating systems and use cases. The website also includes information on Docker APIs, Docker CLI commands, and troubleshooting tips.
@@ -230,7 +243,7 @@ Some useful features of Docker Hub include:
 
 - [Search for Docker images](https://hub.docker.com/search?type=image)
 - [Store and manage Docker images in repositories](https://hub.docker.com/repositories)
-- [Automate builds and testing with Docker Hub workflows](https://docs.docker.com/docker-hub/builds/)
+- Docker Hub Automated Builds is deprecated and retires on April 1, 2027. See the [migration guide](https://docs.docker.com/docker-hub/repos/manage/builds/migrate/) for a supported build workflow.
 
 Docker Hub is an essential tool for working with Docker, and it can save you a lot of time and effort when it comes to managing and sharing Docker images.
 

@@ -1,10 +1,10 @@
 ---
 title: "إنشاء حاويات Docker فعّالة وآمنة"
 date: 2023-02-24
-lastmod: 2026-11-27
+lastmod: 2026-12-29
 toc: true
 draft: false
-description: "تعلّم إنشاء حاويات Docker فعّالة وآمنة باستخدام أفضل الممارسات والنصائح والتعليمات خطوة بخطوة في هذا الدليل الشامل."
+description: "ابنِ حاوية nginx واختبرها مع Docker. انشر منفذًا محليًا وتحقق من استجابة HTTP ثم احذف موارد الاختبار."
 tags: ["Docker", "الحاويات", "تقنية الحاويات", "DevOps", "النشر", "قابلية النقل", "الكفاءة", "الأمان", "أفضل الممارسات", "Dockerfile", "الصور الأساسية", "متغيرات البيئة", "تركيب وحدات التخزين", "المستخدم الجذر", "الصور المحدثة", "تطوير البرمجيات", "صور الحاويات", "Docker Hub", "تنسيق الحاويات", "Kubernetes"]
 cover: "/img/cover/A_3D_animated_image_of_a_secure_well-organized_container.webp"
 coverAlt: "صورة متحركة ثلاثية الأبعاد لحاوية آمنة ومنظمة جيدًا تحمل شعار Docker، وتحيط بها أدوات ومعدات مختلفة لهندسة البرمجيات وعمليات التطوير والتشغيل."
@@ -19,13 +19,11 @@ Docker أداة قوية لإنشاء تطبيقات قابلة للنقل وي�
 
 قبل أن نبدأ في بناء حاويات Docker، من المهم فهم ماهية Docker وكيفية عملها.
 
-Docker أداة تتيح لك تجميع تطبيق واعتمادياته في حاوية يمكن تشغيلها على أي نظام. تكون الحاوية معزولة عن النظام المضيف، وتتضمن كل ما يلزم لتشغيل التطبيق، بما في ذلك الشيفرة وبيئة التشغيل وأدوات النظام والمكتبات والإعدادات.
+تحزم صور Docker شيفرة التطبيق واعتماداته لنظام تشغيل ومعمارية متوافقين. تعمل الحاوية انطلاقًا من صورة. تتشارك حاويات Linux نواة Linux. راجع نقاط التركيب والصلاحيات قبل التشغيل.
 
 الحاويات خفيفة الوزن وسهلة النشر، لذلك تُعد خيارًا شائعًا لبناء التطبيقات ونشرها. باستخدام Docker، يمكنك إنشاء الحاويات وإدارتها وتشغيلها عبر واجهة سطر أوامر بسيطة.
 
 ## بناء صورة Docker
-
-لبناء حاوية Docker، تحتاج أولًا إلى إنشاء صورة Docker. صورة Docker لقطة لحاوية تتضمن جميع الملفات والمكتبات والاعتماديات اللازمة لتشغيل التطبيق.
 
 فيما يلي الخطوات الأساسية لإنشاء صورة Docker:
 
@@ -33,13 +31,30 @@ Docker أداة تتيح لك تجميع تطبيق واعتمادياته في 
 2. **بناء الصورة**
 3. **تشغيل الحاوية**
 
+استخدم Docker Engine محليًا بالإصدار 28 أو أحدث، أو إصدارًا حديثًا من Docker Desktop في وضع حاويات Linux. على Windows استخدم طرفية WSL مع تكامل Docker. تحتاج إلى الإنترنت وBash أو Zsh وأداة curl.
+
 ### الخطوة 1: إنشاء Dockerfile
 
-الخطوة الأولى لبناء صورة Docker هي إنشاء Dockerfile. وهو ملف نصي يحتوي على التعليمات اللازمة لبناء الصورة. إليك مثالًا على Dockerfile بسيط:
+تحقق من أن Docker يعرض عميلًا وخادمًا. أنشئ مجلدًا فارغًا أو اختر اسمًا آخر إذا كان موجودًا. احفظ الصفحة باسم `index.html` وتعليمات البناء باسم `Dockerfile` في المجلد.
 
 ```bash
-FROM ubuntu:latest
-RUN apt-get update && apt-get install -y nginx
+docker version
+mkdir sos-nginx-lab && cd sos-nginx-lab
+```
+
+```html
+<!doctype html>
+<html lang="ar">
+<meta charset="utf-8">
+<title>sos-nginx-lab</title>
+<p>اختبار nginx يعمل.</p>
+</html>
+```
+
+```dockerfile
+FROM ubuntu:24.04
+RUN apt-get update && apt-get install -y --no-install-recommends nginx \
+    && rm -rf /var/lib/apt/lists/*
 COPY index.html /var/www/html/
 EXPOSE 80
 CMD ["nginx", "-g", "daemon off;"]
@@ -47,26 +62,36 @@ CMD ["nginx", "-g", "daemon off;"]
 
 لنشرح هذا Dockerfile:
 
-- يحدد `FROM ubuntu:latest` الصورة الأساسية المستخدمة للحاوية. في هذا المثال، نستخدم أحدث إصدار من Ubuntu.
-- يحدّث `RUN apt-get update && apt-get install -y nginx` قائمة الحزم ويثبّت خادم الويب nginx.
+- `FROM ubuntu:24.04`.
+- يحدّث `RUN` قائمة الحزم ويثبّت خادم الويب nginx.
 - ينسخ `COPY index.html /var/www/html/` ملف index.html إلى جذر الويب في الحاوية.
-- يتيح `EXPOSE 80` المنفذ 80 للنظام المضيف.
+- `EXPOSE 80`. يوثّق هذا التوجيه منفذ الحاوية 80 دون نشره على المضيف. راجع [مرجع Dockerfile](https://docs.docker.com/reference/dockerfile/#expose).
 - يبدأ `CMD ["nginx", "-g", "daemon off;"]` خادم nginx ويشغّله في المقدمة.
 
 ### الخطوة 2: بناء الصورة
 
-بعد إنشاء Dockerfile، يمكنك بناء الصورة باستخدام الأمر `docker build`. إليك مثالًا:
+ابنِ الصورة من المجلد الذي يحتوي على الملفين. تختار النقطة المجلد الحالي، ويسمي الخيار `-t` الصورة، ويتحقق الخيار `--pull` من أحدث صورة أساسية للوسم.
 
 ```bash
-docker run -d -p 80:80 my-nginx-image
+docker build --pull -t sos-nginx-lab:local .
 ```
 
-لنشرح هذا الأمر:
+### الخطوة 3: التشغيل والتحقق والتنظيف
 
-- يخبر `docker run` Docker بتشغيل حاوية.
-- يشغّل `-d` الحاوية في وضع التشغيل المنفصل، أي إنها تعمل في الخلفية.
-- يربط `-p 80:80` المنفذ 80 على النظام المضيف بالمنفذ 80 داخل الحاوية.
-- يحدد `my-nginx-image` اسم صورة Docker المراد استخدامها للحاوية.
+شغّل الحاوية وأرسل طلب HTTP. يتطلب الخيار `--pull=never` وجود الصورة المحلية. توقع استجابة HTTP 200 والصفحة المحفوظة. مع إعدادات الشبكة الافتراضية يُنشر المنفذ على عنوان الاسترجاع المحلي IPv4. راجع [مرجع Docker لنشر المنافذ](https://docs.docker.com/engine/network/port-publishing/) للإصدارات الأقدم.
+
+```bash
+docker run --pull=never -d --name sos-nginx-lab -p 127.0.0.1:8080:80 sos-nginx-lab:local
+curl -fsS -i --retry 5 --retry-connrefused --retry-delay 1 http://127.0.0.1:8080/
+```
+
+إن كان المنفذ 8080 مشغولًا، اختر منفذًا متاحًا على المضيف وعدّل عنوان URL. إذا لم تُحمّل الصفحة، راجع `docker logs sos-nginx-lab`. بعد الاختبار أوقف الحاوية واحذفها ثم احذف صورة الاختبار.
+
+```bash
+docker stop sos-nginx-lab
+docker rm sos-nginx-lab
+docker image rm sos-nginx-lab:local
+```
 
 ## أفضل الممارسات
 
@@ -78,28 +103,26 @@ docker run -d -p 80:80 my-nginx-image
 
 ### قلّل عدد الطبقات
 
-ينشئ كل سطر في Dockerfile طبقة جديدة في صورة Docker، وتزيد كل طبقة حجم الصورة. للحفاظ على أصغر حجم ممكن لصور Docker، حاول تقليل عدد الطبقات. ومن طرق ذلك جمع الأوامر المتشابهة في سطر واحد داخل Dockerfile. فبدلًا من استخدام أمري `RUN` منفصلين لتحديث قائمة الحزم وتثبيت حزمة، يمكنك استخدام أمر `RUN` واحد لتنفيذ الأمرين معًا.
+حدّث فهرس الحزم وثبّت الحزمة في تعليمة RUN واحدة لتجنب استخدام فهرس مخزّن قديم.
 
-مثال:
 ```dockerfile
-RUN apt update
-RUN apt install apache -y
+RUN apt-get update
+RUN apt-get install -y apache2
 ```
 مقابل
 ```dockerfile
-RUN apt update && apt install apache -y
+RUN apt-get update && apt-get install -y apache2 && rm -rf /var/lib/apt/lists/*
 ```
 
 ### استخدم متغيرات البيئة
 
-يسهّل استخدام متغيرات البيئة في Dockerfile بدلًا من تثبيت القيم فيه تخصيص الحاوية وقت التشغيل، كما يحافظ على قابلية نقل Dockerfile. مثلًا، يمكنك استخدام متغيرات البيئة لتحديد المنفذ الذي يعمل عليه التطبيق أو مسار ملف الإعدادات.
+استخدم متغيرات البيئة للإعدادات غير السرية مثل منفذ التطبيق. تفترض أمثلة Node.js الثلاثة ملف قفل Yarn Classic ونص تشغيل.
 
-مثال:
 ```bash
 docker run -e PORT=3000 my-app
 ```
 ```Dockerfile
-FROM node:14
+FROM node:22-bookworm
 
 # تعيين دليل العمل
 WORKDIR /app
@@ -114,12 +137,12 @@ RUN yarn install --frozen-lockfile
 COPY . .
 
 # إتاحة منفذ التطبيق
-EXPOSE $PORT
+ENV PORT=3000
+EXPOSE 3000
 
 # بدء التطبيق
 CMD ["yarn", "start"]
 ```
-
 
 ### استخدم تركيب وحدات التخزين
 
@@ -131,7 +154,7 @@ docker run -v /home/user/app/data:/app/data my-app
 ```
 
 ```Dockerfile
-FROM node:14
+FROM node:22-bookworm
 
 # تعيين دليل العمل
 WORKDIR /app
@@ -146,6 +169,7 @@ RUN yarn install --frozen-lockfile
 COPY . .
 
 # إتاحة منفذ التطبيق
+ENV PORT=3000
 EXPOSE 3000
 
 # بدء التطبيق
@@ -157,11 +181,10 @@ VOLUME ["/app/data"]
 
 ### تجنب التشغيل كمستخدم جذر
 
-قد يشكّل تشغيل حاوية Docker كمستخدم جذر خطرًا أمنيًا. بدلًا من ذلك، أنشئ مستخدمًا جديدًا في Dockerfile وشغّل الحاوية بهذا المستخدم. مثلًا، يمكنك استخدام تعليمة `USER` في Dockerfile لإنشاء مستخدم جديد ثم التبديل إليه عند تشغيل الحاوية.
+أنشئ مستخدمًا بلا صلاحيات الجذر إذا لم تتضمن الصورة حسابًا مناسبًا، ثم حدده بالتعليمة USER. يستخدم اختبار nginx إعدادات الحزمة. شغّل التطبيقات خارج الاختبار دون صلاحيات الجذر.
 
-مثال:
 ```Dockerfile
-FROM node:14
+FROM node:22-bookworm
 
 # إنشاء مستخدم جديد لتشغيل الحاوية
 RUN useradd --user-group --create-home --shell /bin/false app
@@ -179,6 +202,7 @@ RUN yarn install --frozen-lockfile --production
 COPY --chown=app:app . .
 
 # إتاحة المنفذ
+ENV PORT=3000
 EXPOSE 3000
 
 # بدء التطبيق بصلاحيات مستخدم التطبيق
@@ -187,28 +211,17 @@ CMD ["yarn", "start"]
 
 ### أبقِ الصور محدثة
 
-لضمان أمان حاويات Docker وخلوّها من الثغرات، من المهم إبقاء صور Docker محدثة. ويعني ذلك تحديث الصورة الأساسية والاعتماديات التي يستخدمها التطبيق بانتظام. مثلًا، يمكنك استخدام أمري `apt-get update` و`apt-get upgrade` في Dockerfile لإبقاء الحاوية محدثة بأحدث تصحيحات الأمان وإصلاحات الأخطاء.
+أعد بناء الصورة من أساس مدعوم وفهارس حزم حديثة. اختبر الصورة الجديدة واستبدل الحاوية القديمة. تحديث الأساس لا يُحدّث حاوية قيد التشغيل. راجع اعتماديات التطبيق بصورة منفصلة.
 
-مثال:
-```Dockerfile
-FROM ubuntu:latest
-
-# تحديث قائمة الحزم وتثبيت تحديثات الأمان
-RUN apt-get update && apt-get upgrade -y && apt-get clean
-
-# تثبيت خادم الويب nginx
-RUN apt-get install -y nginx
-
-# نسخ شيفرة التطبيق إلى الحاوية
-COPY . /var/www/html/
-
-# إتاحة المنفذ 80 للنظام المضيف
+```dockerfile
+FROM ubuntu:24.04
+RUN apt-get update && apt-get install -y --no-install-recommends nginx \
+    && rm -rf /var/lib/apt/lists/*
+COPY index.html /var/www/html/
 EXPOSE 80
-
-# بدء خادم nginx
 CMD ["nginx", "-g", "daemon off;"]
-
 ```
+
 ## مواصلة التعلّم
 ### وثائق Docker
 [Docker](https://www.docker.com/) منصة مفتوحة المصدر لبناء التطبيقات وشحنها وتشغيلها داخل الحاويات. يقدم موقع وثائق Docker معلومات تفصيلية عن تثبيت Docker وإعداده واستخدامه لمجموعة متنوعة من أنظمة التشغيل وحالات الاستخدام. ويتضمن الموقع أيضًا معلومات عن واجهات Docker البرمجية وأوامر Docker CLI ونصائح استكشاف الأخطاء وإصلاحها.
@@ -231,7 +244,7 @@ CMD ["nginx", "-g", "daemon off;"]
 
 - [البحث عن صور Docker](https://hub.docker.com/search?type=image)
 - [تخزين الصور وإدارتها في المستودعات](https://hub.docker.com/repositories)
-- [أتمتة عمليات البناء والاختبار باستخدام إجراءات Docker Hub](https://docs.docker.com/docker-hub/builds/)
+- أوقف Docker تطوير ميزة البناء الآلي في Docker Hub، وستنتهي الخدمة في 1 أبريل 2027. راجع [دليل الترحيل](https://docs.docker.com/docker-hub/repos/manage/builds/migrate/) لاختيار سير عمل بناء مدعوم.
 
 Docker Hub أداة أساسية للعمل مع Docker، ويمكنها توفير كثير من الوقت والجهد عند إدارة الصور ومشاركتها.
 
