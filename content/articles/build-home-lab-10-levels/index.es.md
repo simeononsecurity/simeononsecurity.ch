@@ -1,7 +1,7 @@
 ---
 title: "Construye un laboratorio doméstico en 10 niveles, de Pi-hole a la IA local"
 date: 2026-10-27
-lastmod: 2026-11-09
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Construye un laboratorio doméstico en diez etapas prácticas, desde el filtrado DNS de toda la red hasta la IA local, con hardware, costos, habilidades y compromisos para cada nivel."
@@ -162,6 +162,31 @@ Los modelos locales sirven para redactar, resumir notas privadas y clasificar de
 **Detente en el nivel que cubre tus necesidades actuales.** Pi-hole y una mini PC pueden cubrir tus servicios. Un NAS es útil cuando necesitas almacenamiento compartido y un plan de recuperación probado. Añade un clúster o un servidor empresarial cuando lo justifique una carga de trabajo o un objetivo de aprendizaje.
 
 Anota **dónde están los datos de cada servicio, cómo se actualiza y cómo se restaura.** Prueba las copias de seguridad antes de añadir más equipos. Deja que la siguiente limitación real guíe tu próxima compra.
+
+## Ejemplo de mejora con un solo mini PC
+
+Imagina que tu mini PC del nivel 3 ejecuta dos contenedores y carece de una copia de seguridad separada. Anota lo que mides y lo que necesitas recuperar tras un fallo. Este ejemplo muestra cómo elegir.
+
+- **Consumo eléctrico**\
+  Un medidor de enchufe registra 2,69 kWh en siete días de uso normal. Divide el consumo por 168 horas para obtener una media de unos 0,016 kW, es decir, 16 W. A 0,15 USD/kWh, calcula unos 1,73 USD por 30 días. Con un límite medio de 20 W, te quedan unos 4 W de margen. Vuelve a medir todo el equipo al añadir un dispositivo.
+- **Almacenamiento**\
+  El SSD tiene 180 GB libres. Reserva 60 GB para una VM, 60 GB para una restauración de prueba aislada y 30 GB para crecimiento. Quedan 30 GB libres. Si la VM y la copia restaurada no caben con la reserva prevista, libera espacio o amplía el almacenamiento primero.
+- **Recuperación**\
+  Tu servicio de sincronización de archivos tiene 40 GB de datos y configuración. Aceptas perder como máximo 24 horas de cambios y esperar hasta dos horas para recuperar el servicio.
+
+### Empieza por la copia de seguridad
+
+Conserva el mini PC y guarda una copia en otra unidad con espacio para mantener varias versiones. Procura tener acceso a las credenciales de recuperación sin el mini PC. Sigue el [simulacro de restauración del laboratorio doméstico](/articles/homelab-backup-restore-drill/#restaura-en-un-destino-vacío) para recuperar los datos y la configuración en una ubicación de prueba vacía.
+
+Inicia el servicio en un entorno aislado y descarga un archivo conocido. Anota la antigüedad de los datos recuperados y el tiempo empleado.
+
+Supón que los datos recuperados tienen ocho horas de antigüedad y que el servicio vuelve a funcionar en 55 minutos en un equipo de prueba ya preparado. La prueba cumple los objetivos del ejemplo. Si el mini PC falla, cuenta también el tiempo necesario para conseguir y preparar el reemplazo. Si la copia es demasiado antigua, haz copias con más frecuencia y repite el simulacro.
+
+### Añade una VM cuando necesites aislamiento
+
+Antes de sustituir el sistema operativo del host, planifica la interrupción, verifica la copia separada y comprueba el espacio del almacenamiento previsto para Proxmox. Una vez que tengas una copia de la VM de prueba, sigue el [simulacro de restauración de una VM de Proxmox](/articles/proxmox-vm-backup-restore-drill/#restaura-en-una-vm-aislada) con un ID de VM sin usar en una red aislada.
+
+Traslada el servicio cuando la VM restaurada arranque y supere una prueba de funcionamiento. Considera un host de reserva si el tiempo de reemplazo supera el límite de inactividad y ese host cabe en tu presupuesto eléctrico.
 
 ## Referencias
 

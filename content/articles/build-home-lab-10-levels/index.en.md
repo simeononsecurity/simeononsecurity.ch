@@ -1,7 +1,7 @@
 ---
 title: "Build a Home Lab in 10 Levels, From Pi-hole to Local AI"
 date: 2026-10-27
-lastmod: 2026-10-27
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Build a home lab in ten practical stages, from network-wide DNS filtering to local AI, with hardware, costs, skills, and tradeoffs for each level."
@@ -162,6 +162,31 @@ Local models suit tasks such as drafting, summarizing private notes, and simple 
 **Stop at the level meeting your current needs.** A Pi-hole and one mini PC might cover your services. A NAS is useful when you need shared storage and a tested recovery plan. Add a cluster or enterprise server when a workload or learning goal justifies one.
 
 Write down **each service's data location, update process, and restore steps.** Test backups before adding more equipment. Let the next real limitation guide your next purchase.
+
+## Worked upgrade plan for one mini PC
+
+Say your Level 3 mini PC runs two containers and has no separate backup. Write down what you measure and what you need to recover. Here is an example.
+
+- **Power**\
+  A plug-in meter reads 2.69 kWh over seven days of normal use. Divide by 168 hours to get about 0.016 kW, or 16 W, on average. At $0.15/kWh, expect about $1.73 for 30 days. With a 20 W average budget, you have about 4 W to spare. Measure the whole setup again after adding a device.
+- **Storage**\
+  The SSD has 180 GB free. Plan 60 GB for one VM, 60 GB for an isolated test restore, and 30 GB for growth. You have 30 GB left. If your VM and restore do not fit with room for growth, free up space or expand storage first.
+- **Recovery**\
+  Your file sync service has 40 GB of data and configuration. You are willing to lose at most 24 hours of changes and wait up to two hours for the service to work again.
+
+### Choose the backup first
+
+Keep the mini PC and put a backup on a separate drive with room for retained versions. Keep the recovery credentials accessible without the mini PC. Follow the [home lab backup restore drill](/articles/homelab-backup-restore-drill/#restore-to-an-empty-test-target) to restore your data and settings to an empty test location.
+
+Start the service in isolation and download a known file. Record the age of the recovered data and the elapsed time.
+
+Suppose the recovered data is eight hours old and the service works after 55 minutes on a prepared test machine. The test meets the example targets. For a failed mini PC, also count the time to obtain and prepare replacement hardware. If the backup is too old, run backups more often and repeat the drill.
+
+### Add a VM when you need isolation
+
+Before replacing the host OS, plan the downtime, verify your separate backup, and check space on the intended Proxmox storage. Once a test VM has its own backup, run the [Proxmox VM restore drill](/articles/proxmox-vm-backup-restore-drill/#restore-to-an-isolated-vm) with an unused VM ID on an isolated network.
+
+Move the service after the restored VM boots and passes a workload check. Consider a spare host if replacement time puts you over your downtime limit and the spare fits your power budget.
 
 ## References
 

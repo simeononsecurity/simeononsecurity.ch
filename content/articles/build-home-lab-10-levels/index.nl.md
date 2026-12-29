@@ -1,7 +1,7 @@
 ---
 title: "Bouw een homelab in 10 niveaus, van Pi-hole tot lokale AI"
 date: 2026-10-27
-lastmod: 2026-11-09
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Bouw een homelab in tien praktische stappen, van netwerkbrede DNS-filtering tot lokale AI, met hardware, kosten, vaardigheden en afwegingen per niveau."
@@ -162,6 +162,31 @@ Lokale modellen zijn geschikt voor taken als concepten schrijven, privénotities
 **Stop op het niveau dat aan je huidige behoeften voldoet.** Pi-hole en één mini-pc kunnen genoeg zijn voor je diensten. Een NAS is nuttig wanneer je gedeelde opslag en een getest herstelplan nodig hebt. Voeg een cluster of bedrijfsserver toe wanneer een workload of leerdoel dat rechtvaardigt.
 
 Noteer **waar de gegevens van elke dienst staan, hoe je updates uitvoert en hoe je herstelt.** Test back-ups voordat je apparatuur toevoegt. Laat de volgende echte beperking je volgende aankoop bepalen.
+
+## Voorbeeldplan voor een upgrade met één mini-pc
+
+Stel dat je mini-pc op niveau 3 twee containers draait en je geen aparte back-up hebt. Noteer wat je meet en wat je na een storing moet herstellen. Dit voorbeeld laat zien hoe je kiest.
+
+- **Stroomverbruik**\
+  Een stekker-wattmeter geeft na zeven dagen normaal gebruik 2,69 kWh aan. Deel het verbruik door 168 uur. Het gemiddelde vermogen is ongeveer 0,016 kW, oftewel 16 W. Bij $ 0,15 per kWh kost 30 dagen ongeveer $ 1,73. Met een gemiddeld stroombudget van 20 W houd je ongeveer 4 W over. Meet de hele opstelling opnieuw zodra je een apparaat toevoegt.
+- **Opslag**\
+  Op de SSD is 180 GB vrij. Reserveer 60 GB voor één VM, 60 GB voor een geïsoleerde hersteltest en 30 GB voor groei. Dan blijft 30 GB vrij. Passen je VM en de herstelkopie niet met genoeg ruimte voor groei? Maak dan eerst ruimte vrij of breid de opslag uit.
+- **Herstel**\
+  Je dienst voor bestandssynchronisatie heeft 40 GB aan gegevens en configuratie. Je wilt hoogstens 24 uur aan wijzigingen verliezen en de dienst binnen twee uur weer gebruiken.
+
+### Regel eerst de back-up
+
+Houd de mini-pc en maak een back-up op een aparte schijf met ruimte voor meerdere versies. Zorg dat je zonder de mini-pc bij de toegangsgegevens voor herstel kunt. Volg de [homelab-hersteltest](/articles/homelab-backup-restore-drill/#herstel-naar-een-lege-testbestemming) om de gegevens en instellingen terug te zetten op een lege testlocatie.
+
+Start de dienst geïsoleerd en download een bekend bestand. Noteer hoe oud de herstelde gegevens zijn en hoelang de test duurde.
+
+Stel dat de herstelde gegevens acht uur oud zijn en de dienst na 55 minuten werkt op een voorbereide testcomputer. Daarmee haal je de voorbeelddoelen voor deze test. Reken bij een defecte mini-pc ook de tijd mee die je nodig hebt om vervangende hardware te vinden en klaar te maken. Is de back-up te oud? Maak vaker back-ups en herhaal de test.
+
+### Voeg een VM toe als je isolatie nodig hebt
+
+Plan de uitvaltijd voordat je het besturingssysteem van de host vervangt. Controleer je aparte back-up en de vrije ruimte op de beoogde Proxmox-opslag. Zodra je een back-up van een test-VM hebt, voer je de [Proxmox-hersteltest voor VM's](/articles/proxmox-vm-backup-restore-drill/#herstel-naar-een-geïsoleerde-vm) uit met een ongebruikt VM-ID op een geïsoleerd netwerk.
+
+Verplaats de dienst pas als de herstelde VM opstart en de toepassing daarin werkt. Overweeg een reservehost als vervanging langer duurt dan je maximale uitvaltijd en die host binnen je stroombudget past.
 
 ## Bronnen
 

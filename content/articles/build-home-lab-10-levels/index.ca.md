@@ -1,7 +1,7 @@
 ---
 title: "Construeix un laboratori domèstic en 10 nivells, de Pi-hole a la IA local"
 date: 2026-10-27
-lastmod: 2026-11-09
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Construeix un laboratori domèstic en deu etapes pràctiques, des del filtratge DNS de tota la xarxa fins a la IA local, amb maquinari, costos, habilitats i compensacions per a cada nivell."
@@ -162,6 +162,31 @@ Els models locals serveixen per redactar, resumir notes privades i classificar d
 **Atura't al nivell que cobreix les necessitats actuals.** Pi-hole i un mini PC poden cobrir els teus serveis. Un NAS és útil quan necessites emmagatzematge compartit i un pla de recuperació provat. Afegeix un clúster o un servidor empresarial quan ho justifiqui una càrrega o un objectiu d'aprenentatge.
 
 Anota **on són les dades de cada servei, com s'actualitza i com es restaura.** Prova les còpies abans d'afegir més equips. Deixa que la següent limitació real guiï la propera compra.
+
+## Exemple de millora amb un sol mini PC
+
+Suposa que el mini PC del nivell 3 executa dos contenidors i que no tens cap còpia de seguretat separada. Anota què mesures i què necessites recuperar després d'una avaria. Aquest exemple mostra com triar.
+
+- **Consum elèctric.**\
+  Un mesurador d'endoll registra 2,69 kWh en set dies d'ús normal. Divideix el consum per 168 hores per obtenir una mitjana d'uns 0,016 kW, és a dir, 16 W. A 0,15 USD/kWh, calcula uns 1,73 USD per 30 dies. Amb un límit mitjà de 20 W, tens uns 4 W de marge. Torna a mesurar tot el conjunt quan hi afegeixis un dispositiu.
+- **Emmagatzematge.**\
+  L'SSD té 180 GB lliures. Reserva 60 GB per a una VM, 60 GB per a una prova de restauració aïllada i 30 GB per al creixement. Queden 30 GB lliures. Si la VM i la còpia restaurada no hi caben amb la reserva prevista, allibera espai o amplia l'emmagatzematge abans de continuar.
+- **Recuperació.**\
+  El servei de sincronització de fitxers té 40 GB de dades i configuració. Acceptes perdre com a màxim 24 hores de canvis i esperar fins a dues hores per recuperar el servei.
+
+### Comença per la còpia de seguretat
+
+Conserva el mini PC i desa una còpia en una altra unitat amb espai per conservar diverses versions. Mantén les credencials de recuperació accessibles sense el mini PC. Segueix la [prova de restauració del laboratori domèstic](/articles/homelab-backup-restore-drill/#restaura-en-una-destinació-buida) per restaurar les dades i la configuració en una ubicació de prova buida.
+
+Inicia el servei en aïllament i descarrega un fitxer conegut. Anota l'antiguitat de les dades recuperades i el temps transcorregut.
+
+Suposa que les dades recuperades tenen vuit hores d'antiguitat i que el servei torna a funcionar al cap de 55 minuts en un ordinador de prova ja preparat. La prova compleix els objectius de l'exemple. Si el mini PC falla, compta també el temps per aconseguir i preparar un equip de substitució. Si la còpia és massa antiga, fes còpies més sovint i repeteix la prova.
+
+### Afegeix una VM quan necessitis aïllament
+
+Abans de substituir el sistema operatiu de l'amfitrió, planifica la interrupció, verifica la còpia separada i comprova l'espai lliure a l'emmagatzematge previst per a Proxmox. Quan tinguis una còpia de la VM de prova, segueix la [prova de restauració d'una VM de Proxmox](/articles/proxmox-vm-backup-restore-drill/#restaura-en-una-vm-aïllada) amb un identificador de VM lliure en una xarxa aïllada.
+
+Trasllada el servei després que la VM restaurada arrenqui i superi una prova de funcionament. Valora un amfitrió de reserva si el temps de substitució supera el límit d'inactivitat i l'equip s'ajusta al pressupost elèctric.
 
 ## Referències
 

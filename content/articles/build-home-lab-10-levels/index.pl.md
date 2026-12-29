@@ -1,7 +1,7 @@
 ---
 title: "Zbuduj domowe laboratorium w 10 etapach, od Pi-hole do lokalnej AI"
 date: 2026-10-27
-lastmod: 2026-11-09
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Zbuduj domowe laboratorium w dziesięciu praktycznych etapach, od filtrowania DNS w całej sieci po lokalną AI, poznając sprzęt, koszty, umiejętności i kompromisy dla każdego poziomu."
@@ -162,6 +162,31 @@ Modele lokalne sprawdzają się przy tworzeniu szkiców, podsumowywaniu prywatny
 **Zatrzymaj się na poziomie odpowiadającym obecnym potrzebom.** Pi-hole i jeden mini PC mogą wystarczyć do twoich usług. NAS przyda się, gdy potrzebujesz współdzielonej pamięci masowej i sprawdzonego planu odzyskiwania. Dodaj klaster lub serwer enterprise, gdy uzasadnia to obciążenie albo cel edukacyjny.
 
 Zapisz **miejsce przechowywania danych każdej usługi, proces aktualizacji i kroki odzyskiwania.** Przetestuj kopie zapasowe przed dodaniem sprzętu. Niech kolejnym zakupem kieruje rzeczywiste ograniczenie.
+
+## Przykładowy plan rozbudowy z jednym minikomputerem
+
+Załóżmy, że na minikomputerze z poziomu 3 działają dwa kontenery i nie masz osobnej kopii zapasowej. Zapisz wyniki pomiarów i ustal, co trzeba odzyskać po awarii. Oto przykład.
+
+- **Pobór mocy.**\
+  Miernik wpięty do gniazdka wskazuje 2,69 kWh po siedmiu dniach normalnej pracy. Podziel zużycie przez 168 godzin. Średni pobór wynosi około 0,016 kW, czyli 16 W. Przy cenie 0,15 USD/kWh koszt 30 dni to około 1,73 USD. Przy limicie średnio 20 W masz około 4 W zapasu. Po dodaniu urządzenia zmierz zużycie całego zestawu ponownie.
+- **Miejsce na dane.**\
+  Na dysku SSD jest 180 GB wolnego miejsca. Przeznacz 60 GB na jedną VM, 60 GB na odtworzenie w odizolowanym środowisku testowym i 30 GB na przyrost danych. Zostanie 30 GB wolnego miejsca. Jeśli VM i odtworzona kopia nie mieszczą się z zapasem na przyrost danych, najpierw zwolnij miejsce lub zwiększ pojemność.
+- **Odzyskiwanie.**\
+  Usługa synchronizacji plików ma 40 GB danych i konfiguracji. Akceptujesz utratę zmian z najwyżej 24 godzin i maksymalnie dwie godziny przerwy w działaniu usługi.
+
+### Zacznij od kopii zapasowej
+
+Zostaw minikomputer i zapisuj kopię na osobnym dysku z miejscem na kilka wersji. Zapewnij sobie dostęp do danych uwierzytelniających potrzebnych do odtworzenia nawet bez minikomputera. Skorzystaj z [ćwiczenia odtwarzania kopii w domowym laboratorium](/articles/homelab-backup-restore-drill/#odtwórz-dane-do-pustego-celu-testowego), aby odtworzyć dane i ustawienia w pustej lokalizacji testowej.
+
+Uruchom usługę w odizolowanym środowisku i pobierz znany plik. Zapisz wiek odzyskanych danych i czas trwania próby.
+
+Załóżmy, że odzyskane dane pochodzą sprzed ośmiu godzin, a usługa działa po 55 minutach na przygotowanym komputerze testowym. Próba spełnia założone cele. Przy awarii minikomputera dolicz też czas na zdobycie i przygotowanie urządzenia zastępczego. Jeśli kopia jest zbyt stara, rób kopie częściej i powtórz ćwiczenie.
+
+### Dodaj VM, gdy potrzebujesz izolacji
+
+Przed wymianą systemu operacyjnego hosta zaplanuj przerwę, sprawdź osobną kopię zapasową i wolne miejsce w magazynie danych przewidzianym dla Proxmox. Po utworzeniu kopii testowej VM wykonaj [ćwiczenie odtwarzania VM w Proxmox](/articles/proxmox-vm-backup-restore-drill/#odtwórz-na-odizolowanej-vm) z wolnym identyfikatorem VM w odizolowanej sieci.
+
+Przenieś usługę po uruchomieniu odtworzonej VM i sprawdzeniu w niej działania aplikacji. Rozważ host zapasowy, jeśli pozyskanie i przygotowanie zastępstwa przekracza dopuszczalny czas przestoju, a host mieści się w limicie poboru mocy.
 
 ## Źródła
 

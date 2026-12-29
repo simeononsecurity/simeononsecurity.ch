@@ -1,7 +1,7 @@
 ---
 title: "Construiește un laborator de acasă în 10 niveluri, de la Pi-hole la AI local"
 date: 2026-10-27
-lastmod: 2026-11-09
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Construiește un laborator de acasă în zece etape practice, de la filtrarea DNS pentru întreaga rețea la AI local, cu hardware, costuri, competențe și compromisuri pentru fiecare nivel."
@@ -162,6 +162,31 @@ Modelele locale se potrivesc pentru schițe, rezumarea notițelor private și cl
 **Oprește-te la nivelul care îți satisface nevoile actuale.** Pi-hole și un mini PC pot acoperi serviciile tale. Un NAS este util când ai nevoie de stocare partajată și un plan de recuperare testat. Adaugă un cluster sau un server enterprise când o sarcină sau un obiectiv de învățare îl justifică.
 
 Notează **unde sunt datele fiecărui serviciu, procesul de actualizare și pașii de restaurare.** Testează backupurile înainte să adaugi echipamente. Lasă următoarea limitare reală să îți ghideze următoarea achiziție.
+
+## Exemplu de upgrade cu un singur mini PC
+
+Să presupunem că mini PC-ul tău de la nivelul 3 rulează două containere și nu are o copie de siguranță separată. Notează ce măsori și ce trebuie să recuperezi după o defecțiune. Iată un exemplu.
+
+- **Consum de energie.**\
+  Un contor de priză indică 2,69 kWh în șapte zile de utilizare normală. Împarte consumul la 168 de ore. Puterea medie este de aproximativ 0,016 kW, adică 16 W. La 0,15 USD/kWh, costul pentru 30 de zile este de aproximativ 1,73 USD. Cu o limită medie de 20 W, îți rămân cam 4 W. Măsoară din nou întregul ansamblu când adaugi un dispozitiv.
+- **Spațiu de stocare.**\
+  SSD-ul are 180 GB liberi. Rezervă 60 GB pentru o VM, 60 GB pentru o restaurare de probă în izolare și 30 GB pentru creșterea volumului de date. Rămân 30 GB liberi. Dacă VM-ul și copia restaurată nu încap cu rezerva necesară, eliberează spațiu sau extinde mai întâi stocarea.
+- **Recuperare.**\
+  Serviciul de sincronizare a fișierelor are 40 GB de date și configurație. Accepți să pierzi cel mult 24 de ore de modificări și să aștepți cel mult două ore pentru repunerea în funcțiune.
+
+### Începe cu copia de siguranță
+
+Păstrează mini PC-ul și salvează o copie pe o unitate separată, cu spațiu pentru mai multe versiuni. Asigură-te că ai acces la datele de autentificare pentru recuperare și fără mini PC. Urmează [exercițiul de restaurare a copiei de siguranță pentru laboratorul de acasă](/articles/homelab-backup-restore-drill/#restaurează-într-o-destinație-goală) pentru a restaura datele și setările într-o locație de test goală.
+
+Pornește serviciul în izolare și descarcă un fișier cunoscut. Notează vechimea datelor recuperate și timpul scurs.
+
+Să presupunem că datele recuperate au o vechime de opt ore și că serviciul funcționează după 55 de minute pe un computer de test deja pregătit. Testul îndeplinește obiectivele din exemplu. Dacă mini PC-ul se defectează, ia în calcul și timpul necesar pentru a obține și a pregăti un înlocuitor. Dacă ultima copie este prea veche, fă copii mai des și repetă exercițiul.
+
+### Adaugă o VM când ai nevoie de izolare
+
+Înainte de a înlocui sistemul de operare al gazdei, planifică întreruperea, verifică copia separată și spațiul liber pe stocarea destinată Proxmox. După ce ai o copie de siguranță a VM-ului de test, urmează [exercițiul de restaurare a unei VM în Proxmox](/articles/proxmox-vm-backup-restore-drill/#restaurează-pe-o-vm-izolată) cu un ID de VM nefolosit și într-o rețea izolată.
+
+Mută serviciul după ce VM-ul restaurat pornește și trece testul de funcționare a aplicației. Ia în calcul o gazdă de rezervă dacă înlocuirea durează peste limita de indisponibilitate și gazda se încadrează în limita de consum.
 
 ## Referințe
 

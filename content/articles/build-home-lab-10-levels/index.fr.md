@@ -1,7 +1,7 @@
 ---
 title: "Construire un homelab en 10 niveaux, de Pi-hole à l’IA locale"
 date: 2026-10-27
-lastmod: 2026-11-09
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Construisez un homelab en dix étapes pratiques, du filtrage DNS sur tout le réseau à l’IA locale, avec le matériel, les coûts, les compétences et les compromis de chaque niveau."
@@ -162,6 +162,31 @@ Les modèles locaux conviennent à la rédaction de brouillons, au résumé de n
 **Arrêtez-vous au niveau qui répond à vos besoins actuels.** Pi-hole et un mini-PC peuvent suffire à vos services. Un NAS est utile si vous avez besoin d’un stockage partagé et d’un plan de récupération testé. Ajoutez un cluster ou un serveur d’entreprise lorsqu’une charge ou un objectif d’apprentissage le justifie.
 
 Notez **où se trouvent les données de chaque service, comment le mettre à jour et comment le restaurer.** Testez les sauvegardes avant d’ajouter du matériel. Laissez la prochaine limite réelle guider votre prochain achat.
+
+## Exemple de mise à niveau avec un seul mini-PC
+
+Supposons que votre mini-PC de niveau 3 héberge deux conteneurs et que vous n’ayez aucune sauvegarde séparée. Notez vos mesures et ce que vous devez rétablir après une panne. Voici un exemple.
+
+- **Consommation électrique.**\
+  Un wattmètre branché à la prise indique 2,69 kWh après sept jours d’utilisation normale. Divisez la consommation par 168 heures pour obtenir une puissance moyenne d’environ 0,016 kW, soit 16 W. À 0,15 $ US par kWh, comptez environ 1,73 $ US pour 30 jours. Avec une limite moyenne de 20 W, il reste environ 4 W de marge. Mesurez de nouveau l’ensemble après chaque ajout de matériel.
+- **Espace de stockage.**\
+  Le SSD dispose de 180 Go libres. Prévoyez 60 Go pour une VM, 60 Go pour un test de restauration isolé et 30 Go pour la croissance des données. Il reste 30 Go libres. Si la VM et sa copie restaurée dépassent l’espace disponible après déduction de la réserve, libérez de la place ou augmentez la capacité de stockage en premier.
+- **Reprise.**\
+  Votre service de synchronisation de fichiers contient 40 Go de données et de configuration. Vous acceptez de perdre au maximum 24 heures de modifications et d’attendre jusqu’à deux heures avant de retrouver le service.
+
+### Commencez par la sauvegarde
+
+Gardez le mini-PC et placez une sauvegarde sur un autre disque, avec assez d’espace pour conserver plusieurs versions. Gardez les identifiants de récupération accessibles sans le mini-PC. Suivez l’[exercice de restauration d’une sauvegarde du labo](/articles/homelab-backup-restore-drill/#restaurer-vers-une-cible-vide) pour restaurer les données et les paramètres dans un emplacement de test vide.
+
+Démarrez le service dans un environnement isolé et téléchargez un fichier connu. Notez l’âge des données restaurées et le temps écoulé.
+
+Supposons que les données restaurées datent de huit heures et que le service fonctionne au bout de 55 minutes sur une machine de test déjà prête. Le test atteint les objectifs de l’exemple. En cas de panne du mini-PC, comptez aussi le temps nécessaire pour obtenir et préparer un appareil de remplacement. Si la sauvegarde est trop ancienne, sauvegardez plus souvent et refaites l’exercice.
+
+### Ajoutez une VM si vous avez besoin d’isolation
+
+Avant de remplacer le système d’exploitation de l’hôte, prévoyez l’interruption, vérifiez la sauvegarde séparée et l’espace libre sur le stockage prévu pour Proxmox. Une fois la VM de test sauvegardée, suivez l’[exercice de restauration d’une VM Proxmox](/articles/proxmox-vm-backup-restore-drill/#restaurer-sur-une-vm-isolée) avec un identifiant de VM inutilisé sur un réseau isolé.
+
+Déplacez le service après avoir confirmé que la VM restaurée démarre et que l’application fonctionne. Envisagez un hôte de secours si le délai de remplacement dépasse la durée d’arrêt acceptable et si cet hôte respecte votre budget électrique.
 
 ## Références
 

@@ -1,7 +1,7 @@
 ---
 title: "Costruisci un home lab in 10 livelli, da Pi-hole all'IA locale"
 date: 2026-10-27
-lastmod: 2026-11-09
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Costruisci un home lab in dieci fasi pratiche, dal filtraggio DNS dell'intera rete all'IA locale, con hardware, costi, competenze e compromessi per ogni livello."
@@ -162,6 +162,31 @@ I modelli locali sono adatti ad attività come preparare bozze, riassumere note 
 **Fermati al livello che soddisfa le tue esigenze attuali.** Pi-hole e un mini PC possono coprire i tuoi servizi. Un NAS è utile se ti serve storage condiviso e un piano di ripristino provato. Aggiungi un cluster o un server enterprise quando lo giustificano un carico di lavoro o un obiettivo di apprendimento.
 
 Annota **dove si trovano i dati di ogni servizio, come aggiornarlo e come ripristinarlo.** Prova i backup prima di aggiungere altre apparecchiature. Lascia che il prossimo limite reale guidi l'acquisto successivo.
+
+## Esempio di aggiornamento con un solo mini PC
+
+Supponi che il mini PC del livello 3 esegua due container e non disponga di un backup separato. Annota le misure e ciò che ti serve ripristinare dopo un guasto. Ecco un esempio.
+
+- **Consumo elettrico**\
+  Un misuratore da presa registra 2,69 kWh in sette giorni di uso normale. Dividi il consumo per 168 ore per ottenere una media di circa 0,016 kW, pari a 16 W. Con una tariffa di 0,15 USD/kWh, la spesa è di circa 1,73 USD per 30 giorni. Con un limite medio di 20 W, hai circa 4 W di margine. Ripeti la misura sull’intera configurazione dopo aver aggiunto un dispositivo.
+- **Spazio di archiviazione**\
+  L’SSD ha 180 GB liberi. Prevedi 60 GB per una VM, 60 GB per un ripristino di prova isolato e 30 GB per i dati futuri. Restano 30 GB liberi. Se non c’è spazio per la VM, la copia ripristinata e la riserva, libera spazio o aumenta prima la capacità.
+- **Ripristino**\
+  Il servizio di sincronizzazione dei file ha 40 GB di dati e configurazione. Accetti di perdere al massimo 24 ore di modifiche e di attendere fino a due ore per riavere il servizio.
+
+### Occupati prima del backup
+
+Tieni il mini PC e salva una copia su un’unità separata con spazio per conservare più versioni. Conserva le credenziali di ripristino in un posto accessibile anche senza il mini PC. Segui la [prova di ripristino del backup dell’home lab](/articles/homelab-backup-restore-drill/#ripristina-in-una-destinazione-vuota) per ripristinare i dati e le impostazioni in una destinazione di prova vuota.
+
+Avvia il servizio in isolamento e scarica un file noto. Annota quanto sono recenti i dati ripristinati e il tempo trascorso.
+
+Supponi che i dati ripristinati risalgano a otto ore prima e che il servizio torni a funzionare dopo 55 minuti su una macchina di prova già pronta. Il test rispetta gli obiettivi dell’esempio. In caso di guasto del mini PC, conta anche il tempo necessario per procurarti e preparare un dispositivo sostitutivo. Se il backup è troppo vecchio, aumenta la frequenza dei backup e ripeti la prova.
+
+### Aggiungi una VM quando serve l’isolamento
+
+Prima di sostituire il sistema operativo dell’host, pianifica l’interruzione, verifica il backup separato e controlla lo spazio libero sullo storage previsto per Proxmox. Una volta creato il backup della VM di prova, segui la [prova di ripristino di una VM Proxmox](/articles/proxmox-vm-backup-restore-drill/#ripristina-su-una-vm-isolata) con un ID VM inutilizzato su una rete isolata.
+
+Sposta il servizio dopo che la VM ripristinata si è avviata e l’applicazione ha superato una verifica di funzionamento. Valuta un host di riserva se la sostituzione supera il tempo massimo di inattività e l’host rientra nel tuo budget elettrico.
 
 ## Riferimenti
 

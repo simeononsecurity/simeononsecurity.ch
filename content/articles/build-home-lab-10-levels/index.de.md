@@ -1,7 +1,7 @@
 ---
 title: "Ein Homelab in 10 Stufen aufbauen, von Pi-hole bis lokaler KI"
 date: 2026-10-27
-lastmod: 2026-11-14
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Baue ein Homelab in zehn praktischen Stufen auf, von netzwerkweiter DNS-Filterung bis lokaler KI, mit Hardware, Kosten, Fähigkeiten und Kompromissen pro Stufe."
@@ -162,6 +162,31 @@ Lokale Modelle eignen sich für Aufgaben wie Entwürfe, Zusammenfassungen privat
 **Höre auf der Stufe auf, die deinen aktuellen Bedarf deckt.** Pi-hole und ein Mini-PC reichen möglicherweise für deine Dienste. Ein NAS ist sinnvoll, wenn du gemeinsamen Speicher und einen getesteten Wiederherstellungsplan brauchst. Ergänze Cluster oder Enterprise-Server, wenn eine Arbeitslast oder ein Lernziel das rechtfertigt.
 
 Notiere **den Datenspeicherort jedes Dienstes, den Updateprozess und die Wiederherstellungsschritte.** Teste Backups, bevor du weitere Geräte hinzufügst. Lass dich beim nächsten Kauf von der nächsten echten Einschränkung leiten.
+
+## Beispiel für ein Upgrade mit einem einzigen Mini-PC
+
+Angenommen, auf deinem Mini-PC der Stufe 3 laufen zwei Container und du hast keine separate Sicherung. Notiere deine Messwerte und was du nach einem Ausfall wiederherstellen musst. So sieht das in einem Beispiel aus.
+
+- **Stromverbrauch**\
+  Ein Steckdosenmessgerät zeigt nach sieben Tagen normaler Nutzung 2,69 kWh an. Teile den Verbrauch durch 168 Stunden. Das ergibt im Mittel rund 0,016 kW oder 16 W. Bei 0,15 US-Dollar pro kWh kosten 30 Tage rund 1,73 US-Dollar. Bei einem Limit von durchschnittlich 20 W bleiben rund 4 W Spielraum. Miss die gesamte Anlage erneut, sobald du ein Gerät hinzufügst.
+- **Speicherplatz**\
+  Auf der SSD sind 180 GB frei. Plane 60 GB für eine VM, 60 GB für eine isolierte Testwiederherstellung und 30 GB für Wachstum ein. Damit bleiben 30 GB frei. Wenn der Platz für die VM, die Wiederherstellung und die Reserve nicht reicht, gib zuerst Speicherplatz frei oder erweitere den Speicher.
+- **Wiederherstellung**\
+  Dein Dienst zur Dateisynchronisierung hat 40 GB an Daten und Konfiguration. Du willst höchstens 24 Stunden an Änderungen verlieren und den Dienst innerhalb von zwei Stunden wieder nutzen.
+
+### Richte zuerst die Sicherung ein
+
+Behalte den Mini-PC und sichere die Daten auf einem separaten Laufwerk mit Platz für mehrere Versionen. Halte die Wiederherstellungszugangsdaten auch ohne den Mini-PC verfügbar. Folge der [Wiederherstellungsübung für das Heimlabor](/articles/homelab-backup-restore-drill/#in-ein-leeres-testziel-wiederherstellen) und spiele die Daten und Einstellungen in ein leeres Testziel zurück.
+
+Starte den Dienst isoliert und lade eine bekannte Datei herunter. Notiere das Alter der wiederhergestellten Daten und die Dauer des Tests.
+
+Angenommen, die wiederhergestellten Daten sind acht Stunden alt und der Dienst läuft nach 55 Minuten auf einem vorbereiteten Testrechner. Damit erfüllt der Test die Beispielvorgaben. Wenn der Mini-PC ausfällt, rechne auch die Zeit für die Beschaffung und Einrichtung eines Ersatzgeräts ein. Ist die Sicherung zu alt, sichere häufiger und wiederhole die Übung.
+
+### Richte eine VM ein, wenn du Isolation brauchst
+
+Plane die Ausfallzeit ein, bevor du das Betriebssystem des Hosts ersetzt. Prüfe deine separate Sicherung und den freien Platz auf dem vorgesehenen Proxmox-Speicher. Sobald eine Sicherung der Test-VM vorliegt, führe die [Proxmox-Übung zur VM-Wiederherstellung](/articles/proxmox-vm-backup-restore-drill/#auf-einer-isolierten-vm-wiederherstellen) mit einer unbenutzten VM-ID in einem isolierten Netz durch.
+
+Ziehe den Dienst erst um, wenn die wiederhergestellte VM startet und der Anwendungstest gelingt. Erwäge einen Ersatzhost, wenn die Beschaffung und Einrichtung länger als die zulässige Ausfallzeit dauern und der Ersatzhost in dein Strombudget passt.
 
 ## Quellen
 
