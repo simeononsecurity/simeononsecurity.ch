@@ -1,7 +1,7 @@
 ---
 title: "Sandboxed Google Play na GrapheneOS: wyjaśnienie"
 date: 2026-09-11
-lastmod: 2026-11-20
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Dowiedz się, co zmienia Sandboxed Google Play w GrapheneOS, kiedy przydaje się osobny profil oraz jak współdziałają konta, powiadomienia i zgodność aplikacji."
@@ -156,6 +156,25 @@ Wypełnij tę **listę** dla pięciu najważniejszych aplikacji. Poniższe wiers
 **Ćwiczenie:** aplikacja działa, gdy jej dodatkowy profil jest aktywny, a po zakończeniu sesji przestaje odbierać wiadomości. Najpierw uruchom profil ponownie i powtórz test. Przyznanie dostępu do kontaktów nie rozwiąże problemu zatrzymanej sesji.
 
 **Kryterium ukończenia:** Twój plan wyjaśnia, dlaczego każda aplikacja znajduje się w wybranym profilu i który test uzasadnia poleganie na niej. Wróć do odpowiedniego wiersza, gdy aktualizacja zmieni jej działanie.
+
+{{< rawhtml >}}
+<p><a href="/downloads/grapheneos-app-checklist/grapheneos-app-checklist.pl.txt" download>Pobierz listę kontrolną aplikacji dla GrapheneOS</a></p>
+{{< /rawhtml >}}
+
+Zapisz kopię i przed przeniesieniem kont wypełnij po jednej karcie na każdą niezbędną aplikację. Zapisz model Pixel, dokładną kompilację GrapheneOS, wersje aplikacji i usług Play, źródło, profil, uprawnienia i datę. Powtórz test po aktualizacji. Kody odzyskiwania i dane konta trzymaj poza kartą.
+
+Zachowaj rozwiązanie awaryjne do czasu sprawdzenia obu sposobów na swoim urządzeniu. Sprawdź powiadomienia po zalogowaniu i zablokowaniu ekranu, w aktywnym profilu, w tle i po zakończeniu sesji użytkownika dodatkowego. Odnotuj każdy stan osobno. Zatrzymany profil dodatkowy nie odbiera powiadomień push. Uruchom go ponownie i zapisz, czy powiadomienia wróciły. Aplikacje służbowe rejestruj zgodnie z procedurą zatwierdzoną przez pracodawcę. Aby sprawdzić przekazywanie do aktywnego użytkownika, włącz przekazywanie powiadomień w profilu źródłowym. Domyślnie jest wyłączone. [GrapheneOS](https://grapheneos.org/features#notification-forwarding).
+
+### Wypełniony przykład
+
+Społecznościowy raport z marca 2024 r. dotyczy PostFinance 5.11.2 na Pixelu 8 z GrapheneOS `2024022800`, w profilu właściciela z izolowanym Google Play. Wymienia bankowość elektroniczną, przelewy i e-faktury. Późniejsze komentarze opisują zmiany. Sprawdź ponownie każdą potrzebną funkcję. Pozostałe wiersze to plan testów bez zapisanych wersji systemu i aplikacji oraz bez wyników. Autor raportu zainstalował PostFinance z Aurora Store. [Oryginalny raport PostFinance](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/414).
+
+| Zadanie | Aplikacja i profil | Próba lub dowód | Rozwiązanie awaryjne do sprawdzenia |
+| --- | --- | --- | --- |
+| Bankowość | PostFinance 5.11.2, właściciel z Play | Powyższy raport dotyczy starszej wersji. Powtórz logowanie i potrzebną operację lub zatwierdzenie. | Zachowaj zarejestrowany telefon. Osobno sprawdź bankowość w przeglądarce i autoryzację. |
+| Powiadomienia push | Signal, użytkownik dodatkowy | Wyślij wiadomość z innego konta. Sprawdź odbiór przy zablokowanym ekranie, przekazywanie w tle i zachowanie po zakończeniu sesji. | Ustal, że w pilnej sprawie użyjesz połączenia lub SMS-a. |
+| MFA | Aegis, właściciel | Sprawdź po restarcie kod TOTP na koncie niskiego ryzyka. Wypróbuj odzyskanie dostępu zaakceptowanym drugim składnikiem. | Przechowuj offline zarejestrowany klucz bezpieczeństwa lub kody odzyskiwania. |
+| Aplikacje służbowe | Microsoft Teams, zarządzany profil służbowy | Sprawdź z IT rejestrację, logowanie, MFA, zgodność z zasadami i połączenie próbne. | Zachowaj zatwierdzone urządzenie zarządzane lub klienta na komputerze. |
 
 ## Następne kroki
 

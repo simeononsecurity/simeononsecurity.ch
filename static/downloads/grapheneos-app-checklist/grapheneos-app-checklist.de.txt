@@ -1,0 +1,78 @@
+GrapheneOS-App-Checkliste herunterladen
+
+Speichere eine Kopie und fülle für jede unverzichtbare App ein Blatt aus, bevor du Konten umziehst. Notiere Pixel-Modell, genauen GrapheneOS-Build, App- und Play-Dienste-Version, Bezugsquelle, Profil, Berechtigungen und Testdatum. Teste nach Updates erneut. Bewahre Wiederherstellungscodes und Kontodaten außerhalb der Checkliste auf.
+
+Halte die Ausweichlösung bereit, bis der Hauptablauf und die Alternative auf deinem Gerät funktionieren. Prüfe Benachrichtigungen bei angemeldetem Konto und gesperrtem Bildschirm im aktiven Profil, im Hintergrund und bei sekundären Nutzern nach Sitzungsende. Erfass jeden Zustand einzeln. Ein gestopptes sekundäres Profil empfängt keine Push-Nachrichten. Starte das Profil erneut und prüfe, ob der Empfang wieder funktioniert. Nutze für Arbeits-Apps die vom Arbeitgeber freigegebene Registrierung. Aktiviere die Benachrichtigungsweiterleitung im Quellprofil, um sie für den aktiven Nutzer zu testen. Standardmäßig ist sie ausgeschaltet.
+
+Felder für Testergebnisse
+
+[ ] Banking
+Gerät und genauer GrapheneOS-Build: ____________________________________
+Testdatum: ____________________________________
+App, Version und Bezugsquelle: ____________________________________
+Profil, Google-Play-Abhängigkeit und erforderliches Konto: ____________________________________
+Play-Dienste-Version oder nicht installiert: ____________________________________
+Berechtigungen und Profilzustand: ____________________________________
+Konkrete Aktion, erwartetes und beobachtetes Ergebnis: ____________________________________
+Bestanden, fehlgeschlagen oder ungetestet und Beleg: ____________________________________
+Ausweichlösung, Testergebnis und Datum für Wiederholung: ____________________________________
+
+[ ] Push-Benachrichtigungen
+Gerät und genauer GrapheneOS-Build: ____________________________________
+Testdatum: ____________________________________
+App, Version und Bezugsquelle: ____________________________________
+Profil, Google-Play-Abhängigkeit und erforderliches Konto: ____________________________________
+Play-Dienste-Version oder nicht installiert: ____________________________________
+Berechtigungen und Profilzustand: ____________________________________
+Konkrete Aktion, erwartetes und beobachtetes Ergebnis: ____________________________________
+Bestanden, fehlgeschlagen oder ungetestet und Beleg: ____________________________________
+Ausweichlösung, Testergebnis und Datum für Wiederholung: ____________________________________
+
+[ ] MFA
+Gerät und genauer GrapheneOS-Build: ____________________________________
+Testdatum: ____________________________________
+App, Version und Bezugsquelle: ____________________________________
+Profil, Google-Play-Abhängigkeit und erforderliches Konto: ____________________________________
+Play-Dienste-Version oder nicht installiert: ____________________________________
+Berechtigungen und Profilzustand: ____________________________________
+Konkrete Aktion, erwartetes und beobachtetes Ergebnis: ____________________________________
+Bestanden, fehlgeschlagen oder ungetestet und Beleg: ____________________________________
+Ausweichlösung, Testergebnis und Datum für Wiederholung: ____________________________________
+
+[ ] Arbeits-Apps
+Gerät und genauer GrapheneOS-Build: ____________________________________
+Testdatum: ____________________________________
+App, Version und Bezugsquelle: ____________________________________
+Profil, Google-Play-Abhängigkeit und erforderliches Konto: ____________________________________
+Play-Dienste-Version oder nicht installiert: ____________________________________
+Berechtigungen und Profilzustand: ____________________________________
+Konkrete Aktion, erwartetes und beobachtetes Ergebnis: ____________________________________
+Bestanden, fehlgeschlagen oder ungetestet und Beleg: ____________________________________
+Ausweichlösung, Testergebnis und Datum für Wiederholung: ____________________________________
+
+Ausgefülltes Beispiel
+
+Ein Community-Bericht vom März 2024 nennt PostFinance 5.11.2 auf einem Pixel 8 mit GrapheneOS-Build 2024022800 im Besitzerprofil mit Sandbox-Google-Play. Der Bericht nennt Onlinebanking, Überweisungen und E-Rechnungen. Spätere Kommentare beschreiben Änderungen. Prüfe jede benötigte Funktion erneut. Die übrigen Zeilen sind geplante Tests. Die System- und App-Versionen sind noch zu erfassen, Ergebnisse liegen noch nicht vor. Ursprünglicher PostFinance-Bericht (https://github.com/PrivSec-dev/banking-apps-compat-report/issues/414). Die berichtende Person installierte PostFinance aus dem Aurora Store.
+
+Ablauf: Banking
+App und Profil: PostFinance 5.11.2, Besitzerprofil mit Play
+Prüfung oder Nachweis: Historischer Bericht oben. Teste Anmeldung und den benötigten Zahlungs- oder Freigabeablauf.
+Ausweichlösung prüfen: Behalte das bereits registrierte Telefon. Prüfe Web-Banking und dessen Freigabe separat.
+
+Ablauf: Push-Benachrichtigungen
+App und Profil: Signal, sekundärer Nutzer
+Prüfung oder Nachweis: Sende eine Nachricht von einem anderen Konto. Prüfe Empfang bei gesperrtem Bildschirm, Weiterleitung im Hintergrund und Verhalten nach Sitzungsende.
+Ausweichlösung prüfen: Vereinbare einen Anruf oder eine SMS für dringende Fälle.
+
+Ablauf: MFA
+App und Profil: Aegis, Besitzerprofil
+Prüfung oder Nachweis: Teste nach einem Neustart einen TOTP-Code mit einem wenig sensiblen Konto. Prüfe die Wiederherstellung mit einem freigegebenen zweiten Faktor.
+Ausweichlösung prüfen: Bewahre einen registrierten Sicherheitsschlüssel oder Wiederherstellungscodes offline auf.
+
+Ablauf: Arbeits-Apps
+App und Profil: Microsoft Teams, verwaltetes Arbeitsprofil
+Prüfung oder Nachweis: Prüfe mit der IT Registrierung, Anmeldung, MFA, Richtlinienkonformität und einen Testanruf.
+Ausweichlösung prüfen: Halte ein freigegebenes verwaltetes Gerät oder einen Desktop-Client bereit.
+
+GrapheneOS: https://grapheneos.org/usage#sandboxed-google-play
+GrapheneOS: https://grapheneos.org/features#notification-forwarding

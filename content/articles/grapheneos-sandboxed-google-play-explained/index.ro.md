@@ -1,7 +1,7 @@
 ---
 title: "Sandboxed Google Play pe GrapheneOS, explicat"
 date: 2026-09-11
-lastmod: 2026-11-20
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Află ce schimbă Sandboxed Google Play pe GrapheneOS, când ajută un profil separat și cum se leagă conturile, notificările și compatibilitatea aplicațiilor."
@@ -156,6 +156,25 @@ Completează acest **inventar** pentru cele mai importante cinci aplicații. Râ
 **Exercițiu de verificare:** o aplicație funcționează cât timp profilul secundar este activ, apoi nu mai primește mesaje după încheierea sesiunii. Mai întâi repornește profilul și testează din nou. Accesul la contacte nu ar rezolva o sesiune oprită.
 
 **Criteriu de finalizare:** planul explică de ce fiecare aplicație se află în profilul ales și ce test susține încrederea în ea. Revizuiește rândul relevant după o actualizare care îi schimbă comportamentul.
+
+{{< rawhtml >}}
+<p><a href="/downloads/grapheneos-app-checklist/grapheneos-app-checklist.ro.txt" download>Descarcă lista de verificare a aplicațiilor pentru GrapheneOS</a></p>
+{{< /rawhtml >}}
+
+Salvează o copie și completează o fișă pentru fiecare aplicație indispensabilă înainte de a muta conturile. Notează modelul Pixel, versiunea exactă GrapheneOS, versiunile aplicației și serviciilor Play, sursa, profilul, permisiunile și data. Repetă testul după actualizări. Păstrează codurile de recuperare și datele contului în afara fișei.
+
+Păstrează alternativa până verifici ambele variante pe dispozitiv. Verifică notificările cu contul conectat și ecranul blocat, cu profilul activ, în fundal și, pentru utilizatorii secundari, după încheierea sesiunii. Notează fiecare stare separat. Un profil secundar oprit nu primește notificări push. Repornește profilul și notează dacă livrarea se reia. Pentru aplicațiile de serviciu, urmează procedura aprobată de angajator. Pentru a testa redirecționarea către utilizatorul activ, activează redirecționarea notificărilor în profilul sursă. Este dezactivată implicit. [GrapheneOS](https://grapheneos.org/features#notification-forwarding).
+
+### Exemplu completat
+
+Un raport comunitar din martie 2024 descrie PostFinance 5.11.2 pe un Pixel 8 cu GrapheneOS `2024022800`, în profilul proprietarului cu Google Play izolat. Enumeră serviciile bancare online, transferurile și facturile electronice. Comentarii ulterioare descriu schimbări. Testează din nou fiecare funcție necesară. Celelalte rânduri sunt teste planificate, fără versiuni de sistem sau aplicație înregistrate și fără rezultate. Autorul raportului a instalat PostFinance din Aurora Store. [Raportul PostFinance original](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/414).
+
+| Activitate | Aplicație și profil | Verificare sau dovadă | Alternativă de testat |
+| --- | --- | --- | --- |
+| Servicii bancare | PostFinance 5.11.2, proprietar cu Play | Raportul istoric de mai sus. Repetă conectarea și operațiunea sau autorizarea necesară. | Păstrează telefonul înrolat. Verifică separat serviciile bancare web și autorizarea. |
+| Notificări push | Signal, utilizator secundar | Trimite un mesaj de pe alt cont. Verifică livrarea cu ecranul blocat, redirecționarea în fundal și comportamentul după terminarea sesiunii. | Stabilește o alternativă prin apel sau SMS pentru urgențe. |
+| MFA | Aegis, proprietar | Încearcă un cod TOTP după repornire pe un cont cu risc redus. Verifică recuperarea cu un factor secundar aprobat. | Păstrează offline o cheie de securitate înregistrată sau codurile de recuperare. |
+| Aplicații de serviciu | Microsoft Teams, profil de lucru administrat | Verifică împreună cu IT înrolarea, conectarea, MFA, conformitatea și un apel de probă. | Păstrează un dispozitiv administrat sau un client desktop aprobat. |
 
 ## Pașii următori
 

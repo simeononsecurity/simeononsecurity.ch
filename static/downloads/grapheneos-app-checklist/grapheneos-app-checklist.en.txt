@@ -1,0 +1,78 @@
+Download the GrapheneOS app checklist
+
+Save a copy and fill out one record per essential app before moving any account. Record the Pixel model, exact GrapheneOS build, app and Play services versions, installation source, profile, permissions and test date. Retest after an OS or app update. Keep recovery codes and account details out of the worksheet.
+
+Use the proposed fallback until the primary workflow and fallback both pass on your device. Verify signed-in notifications while locked and with the app profile active, in the background and, for secondary users, after End session. Record each state separately. A stopped secondary profile cannot receive push notifications. Restart the profile and record whether delivery resumes. Use an employer-approved enrollment path for work apps. To test forwarding to the active user, enable notification forwarding in the source profile. Forwarding is off by default.
+
+Result fields to fill in
+
+[ ] Banking
+Device and GrapheneOS build: ____________________________________
+Test date: ____________________________________
+App, version and installation source: ____________________________________
+Profile, Google Play dependency and account requirement: ____________________________________
+Play services version or absent: ____________________________________
+Permissions and profile state: ____________________________________
+Exact action, expected result and observed result: ____________________________________
+Pass / fail / untested and evidence reference: ____________________________________
+Fallback, fallback test result and retest date: ____________________________________
+
+[ ] Push notifications
+Device and GrapheneOS build: ____________________________________
+Test date: ____________________________________
+App, version and installation source: ____________________________________
+Profile, Google Play dependency and account requirement: ____________________________________
+Play services version or absent: ____________________________________
+Permissions and profile state: ____________________________________
+Exact action, expected result and observed result: ____________________________________
+Pass / fail / untested and evidence reference: ____________________________________
+Fallback, fallback test result and retest date: ____________________________________
+
+[ ] MFA
+Device and GrapheneOS build: ____________________________________
+Test date: ____________________________________
+App, version and installation source: ____________________________________
+Profile, Google Play dependency and account requirement: ____________________________________
+Play services version or absent: ____________________________________
+Permissions and profile state: ____________________________________
+Exact action, expected result and observed result: ____________________________________
+Pass / fail / untested and evidence reference: ____________________________________
+Fallback, fallback test result and retest date: ____________________________________
+
+[ ] Work apps
+Device and GrapheneOS build: ____________________________________
+Test date: ____________________________________
+App, version and installation source: ____________________________________
+Profile, Google Play dependency and account requirement: ____________________________________
+Play services version or absent: ____________________________________
+Permissions and profile state: ____________________________________
+Exact action, expected result and observed result: ____________________________________
+Pass / fail / untested and evidence reference: ____________________________________
+Fallback, fallback test result and retest date: ____________________________________
+
+Worked example
+
+A March 2024 community report used PostFinance 5.11.2 on a Pixel 8 with GrapheneOS build 2024022800, in Owner with sandboxed Google Play. The reporter listed e-banking, transfers and e-bills. Later comments reported changed behavior, so retest every function you need. The other rows are planned checks. Their OS and app versions are still to be recorded and their outcomes are untested. Original PostFinance report (https://github.com/PrivSec-dev/banking-apps-compat-report/issues/414). The reporter installed PostFinance from Aurora Store.
+
+Workflow: Banking
+App and profile: PostFinance 5.11.2, Owner with Play
+Check or evidence: Historical report above. Retest sign-in and the exact payment or authorization flow.
+Fallback to verify: Keep the previously enrolled phone. Verify web banking and its authorization separately.
+
+Workflow: Push notifications
+App and profile: Signal, secondary user
+Check or evidence: Send a test message from another account. Check delivery while locked, forwarding in the background and behavior after End session.
+Fallback to verify: Arrange a call or SMS for urgent contact.
+
+Workflow: MFA
+App and profile: Aegis, Owner
+Check or evidence: Use a low-risk account to test a TOTP code after a restart. Verify recovery with an approved second factor.
+Fallback to verify: Keep a registered security key or provider recovery codes offline.
+
+Workflow: Work apps
+App and profile: Microsoft Teams, employer-managed work profile
+Check or evidence: Confirm enrollment, sign-in, MFA, policy compliance and a test call with workplace IT.
+Fallback to verify: Keep an employer-approved managed device or desktop client available.
+
+GrapheneOS: https://grapheneos.org/usage#sandboxed-google-play
+GrapheneOS: https://grapheneos.org/features#notification-forwarding

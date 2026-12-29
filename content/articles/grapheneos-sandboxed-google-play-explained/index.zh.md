@@ -1,7 +1,7 @@
 ---
 title: "GrapheneOS 的 Sandboxed Google Play 详解"
 date: 2026-09-11
-lastmod: 2026-11-20
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "了解 Sandboxed Google Play 在 GrapheneOS 上带来的变化、单独配置用户资料的适用场景，以及账号、通知和应用兼容性的关系。"
@@ -156,6 +156,25 @@ GrapheneOS 增加了**兼容层**，使官方 Play 组件能在常规限制下�
 **检查练习：** 应用在次要用户资料活动时能工作，但结束会话后不再接收消息。首先重新启动该资料并再次测试。授予联系人访问权限无法解决会话停止的问题。
 
 **完成标准：** 计划应说明每个应用为何放在所选用户资料，以及哪项测试支持依赖它。更新改变行为后，重新检查相应条目。
+
+{{< rawhtml >}}
+<p><a href="/downloads/grapheneos-app-checklist/grapheneos-app-checklist.zh.txt" download>下载 GrapheneOS 应用检查清单</a></p>
+{{< /rawhtml >}}
+
+保存一份副本，在迁移账户前为每个必需应用填写一张记录。写下 Pixel 型号、GrapheneOS 确切构建号、应用和 Play 服务的版本、安装来源、资料、权限和测试日期。更新后重测。恢复码和账户信息应另行保管。
+
+在本机验证主要流程和备用方案前，保留备用方案。登录并锁屏后，分别检查应用资料处于活动、后台运行和结束会话后的通知表现。结束会话适用于次要用户。逐一记录状态。停止的次要用户资料收不到推送。重启该资料，并记录推送是否恢复。工作应用使用雇主批准的注册流程。要测试向当前用户转发通知，请在源资料中启用通知转发。此功能默认关闭。[GrapheneOS](https://grapheneos.org/features#notification-forwarding).
+
+### 填写示例
+
+2024 年 3 月的一份社区报告记录了 Pixel 8 上的 PostFinance 5.11.2，GrapheneOS 构建号为 `2024022800`，使用安装了沙盒版 Google Play 的所有者资料。报告列出网上银行、转账和电子账单。后续评论报告了行为变化。请重新验证每项所需功能。其余行是计划检查的项目，系统和应用版本待记录，结果未测试。报告者从 Aurora Store 安装了 PostFinance。[PostFinance 原始报告](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/414)。
+
+| 用途 | 应用和资料 | 检查或证据 | 需验证的备用方案 |
+| --- | --- | --- | --- |
+| 银行业务 | PostFinance 5.11.2，装有 Play 的所有者资料 | 见上方历史报告。重测登录和所需的支付或授权。 | 保留已登记的手机。单独验证网页版银行及其授权流程。 |
+| 推送通知 | Signal，次要用户 | 用另一个账户发送测试消息，检查锁屏接收、后台转发和结束会话后的表现。 | 约定紧急时使用电话或短信。 |
+| MFA | Aegis，所有者资料 | 使用低风险账户，重启后测试 TOTP 代码，并验证可通过获准的第二因素恢复访问。 | 离线保管已注册的安全密钥或账户恢复码。 |
+| 工作应用 | Microsoft Teams，受雇主管理的工作资料 | 与 IT 确认注册、登录、MFA、策略合规及测试通话。 | 保留公司批准的受管设备或桌面客户端。 |
 
 ## 后续步骤
 

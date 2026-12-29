@@ -1,7 +1,7 @@
 ---
 title: "Sandboxed Google Play en GrapheneOS, explicado"
 date: 2026-09-11
-lastmod: 2026-11-20
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Descubra qué cambia Sandboxed Google Play en GrapheneOS, cuándo conviene usar un perfil separado y cómo se relacionan las cuentas, las notificaciones y la compatibilidad de las aplicaciones."
@@ -156,6 +156,25 @@ Complete este **inventario** para sus cinco aplicaciones más importantes. Las f
 **Ejercicio:** una aplicación funciona mientras su perfil secundario está activo, pero deja de recibir mensajes al terminar la sesión. Primero reinicie el perfil y repita la prueba. Dar acceso a los contactos no resolvería una sesión detenida.
 
 **Criterio de finalización:** su plan explica por qué cada aplicación está en el perfil elegido y qué prueba respalda la decisión de confiar en ella. Revise la fila correspondiente cuando una actualización cambie su comportamiento.
+
+{{< rawhtml >}}
+<p><a href="/downloads/grapheneos-app-checklist/grapheneos-app-checklist.es.txt" download>Descarga la lista de comprobación de aplicaciones para GrapheneOS</a></p>
+{{< /rawhtml >}}
+
+Guarda una copia y completa una ficha por aplicación esencial antes de trasladar cuentas. Anota el Pixel, la compilación exacta de GrapheneOS, las versiones de la aplicación y de Play Services, el origen, el perfil, los permisos y la fecha. Repite la prueba tras cada actualización. Guarda los códigos de recuperación y los datos de cuenta fuera de la ficha.
+
+Usa la alternativa hasta comprobar tanto la función principal como la alternativa en tu dispositivo. Verifica las notificaciones con la sesión iniciada y la pantalla bloqueada, con el perfil activo, en segundo plano y, para usuarios secundarios, después de finalizar la sesión. Anota cada estado por separado. Un perfil secundario detenido no recibe notificaciones push. Reinicia el perfil y anota si vuelve a recibirlas. Usa el alta aprobada por tu organización para las aplicaciones de trabajo. Para probar el reenvío al usuario activo, activa el reenvío de notificaciones en el perfil de origen. Viene desactivado. [GrapheneOS](https://grapheneos.org/features#notification-forwarding).
+
+### Ejemplo rellenado
+
+Un informe comunitario de marzo de 2024 usó PostFinance 5.11.2 en un Pixel 8 con GrapheneOS `2024022800`, en el perfil propietario con Google Play aislado. Enumeró banca electrónica, transferencias y facturas electrónicas. Comentarios posteriores indicaron cambios. Vuelve a probar cada función que necesites. Las demás filas son pruebas previstas, sin resultados ni versiones de sistema y aplicaciones registradas. La persona que publicó el informe instaló PostFinance desde Aurora Store. [Informe original de PostFinance](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/414).
+
+| Función | Aplicación y perfil | Prueba o evidencia | Alternativa por verificar |
+| --- | --- | --- | --- |
+| Banca | PostFinance 5.11.2, propietario con Play | Informe histórico anterior. Verifica el acceso y la operación o autorización concreta. | Conserva el teléfono ya registrado. Prueba la banca web y su autorización por separado. |
+| Notificaciones push | Signal, usuario secundario | Envía un mensaje desde otra cuenta. Comprueba la entrega con pantalla bloqueada, el reenvío en segundo plano y qué ocurre tras finalizar la sesión. | Acuerda usar llamadas o SMS para urgencias. |
+| MFA | Aegis, propietario | Prueba un código TOTP después de reiniciar con una cuenta de bajo riesgo. Comprueba la recuperación con un segundo factor autorizado. | Guarda sin conexión una llave de seguridad registrada o códigos de recuperación. |
+| Aplicaciones de trabajo | Microsoft Teams, perfil laboral gestionado | Comprueba con TI el alta, acceso, MFA, cumplimiento de políticas y una llamada de prueba. | Conserva un dispositivo gestionado o cliente de escritorio aprobado. |
 
 ## Próximos pasos
 
