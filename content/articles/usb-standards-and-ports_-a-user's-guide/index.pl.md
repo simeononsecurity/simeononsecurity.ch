@@ -1,7 +1,7 @@
 ---
 title: "Większa łączność: przewodnik po standardach i portach USB"
 date: 2024-03-12
-lastmod: 2026-11-19
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Poznaj ewolucję technologii i portów USB. Dowiedz się więcej o USB Type-C i USB 4.0, a następnie oceń, kiedy warto zaktualizować sprzęt."
@@ -15,6 +15,10 @@ Standardy i porty USB: przewodnik użytkownika
 =============================================
 
 Standardy i porty USB służą do łączenia różnych urządzeń z komputerem i innymi urządzeniami elektronicznymi. Znajomość tych standardów ułatwia sprawdzenie zgodności i wykorzystanie dostępnej szybkości transferu. Ten przewodnik opisuje rozwój, funkcje i zalety USB, w tym USB Type-C i USB 4.0. Niezależnie od tego, czy interesujesz się technologią, czy tylko chcesz podłączyć swoje urządzenia, dowiesz się, jak poruszać się po świecie standardów i portów USB.
+
+USB-C określa kształt złącza. Szybkość transmisji, moc ładowania i obsługa obrazu zależą od portu, kabla i urządzenia.
+
+Jeśli stacja dokująca USB-C ładuje laptopa, ale monitor pozostaje czarny, [sprawdź osobno ładowanie, dane i obraz](/articles/usb-c-dock-monitor-not-working/).
 
 ### Najważniejsze informacje
 
@@ -35,11 +39,13 @@ USB to skrót od Universal Serial Bus, czyli uniwersalnej magistrali szeregowej.
 
 Standardy USB rozwijały się wraz z rosnącym zapotrzebowaniem na przesyłanie danych i łączenie urządzeń. Postęp przyniósł większe szybkości, lepsze zasilanie i dodatkowe funkcje. Oto najważniejsze etapy:
 
-* USB 1.0: wprowadzone w 1996 roku, zapewniało transfer 1,5 Mbps. Służyło głównie do podłączania klawiatur, myszy i drukarek.
+* USB 1.0: wprowadzone w 1996 roku, zapewniało transfer 1,5 Mbps w trybie niskiej lub 12 Mbps w trybie pełnej prędkości. Służyło głównie do podłączania klawiatur, myszy i drukarek.
 * USB 2.0: wydane w 2000 roku, zwiększyło maksymalny transfer do 480 Mbps. Stało się standardem wielu urządzeń i przyspieszyło przesyłanie plików oraz strumieniowanie multimediów.
 * USB 3.0: wprowadzone w 2008 roku, osiągało do 5 Gbps. Wprowadziło SuperSpeed, które przyspieszyło kopie zapasowe, transfer plików i strumieniowanie wideo HD.
-* USB 3.1: wydane w 2013 roku, zwiększyło szybkość do 10 Gbps. Wprowadziło też USB Type-C, odwracalne złącze zapewniające większą moc.
+* USB 3.1: wydane w 2013 roku, zwiększyło szybkość do 10 Gbps. Odwracalne złącze USB Type-C ma odrębną specyfikację.
 * USB 4.0: ogłoszone w 2019 roku, bazuje na USB 3.2 i zapewnia większe szybkości, lepsze zasilanie oraz obsługę wielu protokołów danych i obrazu.
+
+USB4 Version 2.0 obsługuje do 80 Gbps przy zgodnym sprzęcie i kablu. [USB-IF](https://www.usb.org/usb4)
 
 Każda nowa wersja USB zapewnia szybszy transfer, lepsze zasilanie i większą zgodność z urządzeniami.
 
@@ -215,7 +221,7 @@ USB 4.0: kolejna generacja
 
 USB 4.0 to kolejna generacja standardów USB. Wprowadza duże ulepszenia względem poprzednich wersji: zwiększa szybkość transferu, możliwości zasilania i ogólną wydajność.
 
-USB 4.0 zapewnia **większą** szybkość transferu, maksymalnie **40 Gbps**. To dwa razy więcej niż USB 3.1 i oznacza szybsze przesyłanie plików i strumieni danych.
+USB 4.0 zapewnia **większą** szybkość transferu, maksymalnie **40 Gbps**. To dwa razy więcej niż USB 3.2 Gen 2x2 (20 Gbps) i oznacza szybsze przesyłanie plików i strumieni danych.
 
 Istotnym ulepszeniem jest obsługa **wielu jednoczesnych protokołów danych i obrazu**. USB 4.0 może równocześnie przesyłać wideo, audio i dane bez utraty wydajności.
 
@@ -229,7 +235,7 @@ USB 4.0 stanowi ważny postęp: zapewnia większą szybkość, lepsze zasilanie 
 
 USB 4.0 wprowadza funkcje i ulepszenia, które poprawiają wydajność i wszechstronność USB:
 
-* **Większa szybkość transferu danych**: USB 4.0 obsługuje do 40 Gbps, dwa razy szybciej niż USB 3.1.
+* **Większa szybkość transferu danych**: USB 4.0 obsługuje do 40 Gbps, dwa razy szybciej niż USB 3.2 Gen 2x2.
 * **Zgodność wsteczna**: USB 4.0 jest zgodne z wcześniejszymi standardami USB i umożliwia podłączanie istniejących urządzeń.
 * **Lepsze zasilanie**: umożliwia szybsze ładowanie i obsługę większych wymagań dotyczących mocy.
 * **Obsługa wielu urządzeń**: większa przepustowość i lepszy transfer danych pozwalają podłączyć wiele urządzeń do jednego portu USB.
@@ -243,7 +249,7 @@ USB 4.0 rozwija osiągnięcia wcześniejszych wersji i wprowadza ważne ulepszen
 
 **Najważniejsze funkcje i ulepszenia USB 4.0**:
 
-* **Większa szybkość transferu danych**: USB 4.0 obsługuje do 40 Gbps, dwa razy szybciej niż USB 3.1.
+* **Większa szybkość transferu danych**: USB 4.0 obsługuje do 40 Gbps, dwa razy szybciej niż USB 3.2 Gen 2x2.
 * **Lepsze zasilanie**: umożliwia szybsze ładowanie i obsługę większej mocy.
 * **Zgodność wsteczna**: starsze urządzenia nadal działają z nowym standardem.
 

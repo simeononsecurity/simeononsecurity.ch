@@ -1,7 +1,7 @@
 ---
 title: "Més connectivitat: guia dels estàndards i ports USB"
 date: 2024-03-12
-lastmod: 2026-11-19
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Descobreix l’evolució de les tecnologies i els ports USB. Coneix USB Type-C i USB 4.0 i decideix quan et convé actualitzar els dispositius."
@@ -15,6 +15,10 @@ Estàndards i ports USB: guia d’usuari
 =====================================
 
 Els estàndards i els ports USB permeten connectar diversos dispositius a ordinadors i altres aparells electrònics. Conèixer-los ajuda a comprovar la compatibilitat i aprofitar la velocitat de transferència disponible. Aquesta guia explica l’evolució, les funcions i els avantatges de l’USB, inclosos USB Type-C i USB 4.0. Tant si t’interessa la tecnologia com si només vols connectar dispositius, aprendràs a orientar-te entre els estàndards i ports USB.
+
+USB-C descriu la forma del connector. La velocitat de dades, la potència de càrrega i la compatibilitat de vídeo depenen del port, el cable i el dispositiu.
+
+Si una base USB-C carrega el portàtil però el monitor continua negre, [comprova la càrrega, les dades i el vídeo per separat](/articles/usb-c-dock-monitor-not-working/).
 
 ### Punts principals
 
@@ -35,11 +39,13 @@ USB vol dir Universal Serial Bus, o bus sèrie universal. És un estàndard per 
 
 Els estàndards USB han evolucionat per respondre a la demanda creixent de transferència de dades i connectivitat. Els avenços han augmentat la velocitat, millorat l’alimentació i afegit funcions. Aquests són alguns moments clau:
 
-* USB 1.0: va aparèixer el 1996 i transferia dades a 1,5 Mbps. S’utilitzava sobretot per connectar teclats, ratolins i impressores.
+* USB 1.0: va aparèixer el 1996 i transferia dades a 1,5 Mbps a baixa velocitat o 12 Mbps a velocitat completa. S’utilitzava sobretot per connectar teclats, ratolins i impressores.
 * USB 2.0: es va publicar el 2000 i va augmentar la velocitat màxima a 480 Mbps. Es va convertir en l’estàndard de molts dispositius i va accelerar les transferències de fitxers i la transmissió multimèdia.
 * USB 3.0: va aparèixer el 2008 i va arribar fins a 5 Gbps. Va introduir SuperSpeed per accelerar les còpies de seguretat, les transferències i la reproducció de vídeo HD.
-* USB 3.1: es va publicar el 2013 i va augmentar la velocitat fins a 10 Gbps. També va introduir el connector USB Type-C, reversible i amb més capacitat d’alimentació.
+* USB 3.1: es va publicar el 2013 i va augmentar la velocitat fins a 10 Gbps. El connector reversible USB Type-C té una especificació pròpia.
 * USB 4.0: es va anunciar el 2019. Es basa en USB 3.2 i ofereix velocitats superiors, més alimentació i compatibilitat amb diversos protocols de dades i pantalla.
+
+USB4 Version 2.0 admet fins a 80 Gbps amb maquinari i cable compatibles. [USB-IF](https://www.usb.org/usb4)
 
 Cada nou estàndard USB ofereix transferències més ràpides, millor alimentació i compatibilitat més àmplia amb els dispositius.
 
@@ -215,7 +221,7 @@ USB 4.0: la generació següent
 
 USB 4.0 és la generació següent dels estàndards USB. Introdueix millores importants respecte de les versions anteriors i augmenta la velocitat, la capacitat d’alimentació i el rendiment general.
 
-USB 4.0 ofereix velocitats de transferència **més altes**, fins a **40 Gbps**. És el doble que USB 3.1 i permet transferir fitxers i dades amb més rapidesa.
+USB 4.0 ofereix velocitats de transferència **més altes**, fins a **40 Gbps**. És el doble que USB 3.2 Gen 2x2 (20 Gbps) i permet transferir fitxers i dades amb més rapidesa.
 
 Una millora destacada és el suport per a **diversos protocols de dades i pantalla simultanis**. USB 4.0 pot gestionar alhora fluxos de vídeo, àudio i dades sense perdre rendiment.
 
@@ -229,7 +235,7 @@ USB 4.0 representa un gran avenç: ofereix més velocitat, millor alimentació i
 
 USB 4.0 introdueix diverses funcions i millores que augmenten el rendiment i la versatilitat de l’USB:
 
-* **Més velocitat de transferència de dades**: USB 4.0 admet fins a 40 Gbps, el doble que USB 3.1.
+* **Més velocitat de transferència de dades**: USB 4.0 admet fins a 40 Gbps, el doble que USB 3.2 Gen 2x2.
 * **Compatibilitat amb versions anteriors**: USB 4.0 és compatible amb els estàndards anteriors i permet connectar-hi dispositius existents.
 * **Alimentació millorada**: permet carregar dispositius més ràpidament i admet més potència.
 * **Suport per a diversos dispositius**: gràcies a l’amplada de banda superior i a la transferència millorada, es poden connectar diversos dispositius a un port USB.
@@ -243,7 +249,7 @@ USB 4.0 parteix dels avenços de les versions anteriors i ofereix millores impor
 
 **Funcions i millores principals d’USB 4.0**:
 
-* **Més velocitat de transferència de dades**: USB 4.0 admet fins a 40 Gbps, el doble que USB 3.1.
+* **Més velocitat de transferència de dades**: USB 4.0 admet fins a 40 Gbps, el doble que USB 3.2 Gen 2x2.
 * **Alimentació millorada**: permet carregar més ràpidament i admet més potència.
 * **Compatibilitat amb versions anteriors**: els dispositius antics continuen funcionant amb el nou estàndard.
 

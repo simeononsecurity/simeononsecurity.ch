@@ -1,7 +1,7 @@
 ---
 title: "Meer connectiviteit: gids voor USB-standaarden en poorten"
 date: 2024-03-12
-lastmod: 2026-11-19
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Lees hoe USB-technologie en poorten zich hebben ontwikkeld. Maak kennis met USB Type-C en USB 4.0 en bepaal wanneer upgraden zinvol is."
@@ -15,6 +15,10 @@ USB-standaarden en poorten: een gebruikersgids
 ================================================
 
 USB-standaarden en poorten verbinden verschillende apparaten met computers en andere elektronica. Als je de standaarden kent, kun je compatibiliteit controleren en beschikbare overdrachtssnelheden benutten. Deze gids beschrijft de ontwikkeling, functies en voordelen van USB, waaronder USB Type-C en USB 4.0. Of je nu veel met technologie bezig bent of alleen apparaten wilt aansluiten, met deze gids vind je je weg in USB-standaarden en poorten.
+
+USB-C beschrijft de vorm van de stekker. Datasnelheid, laadvermogen en video-ondersteuning hangen af van de poort, kabel en het apparaat.
+
+Als je USB-C-dock de laptop oplaadt maar de monitor zwart blijft, [controleer dan opladen, gegevens en beeld afzonderlijk](/articles/usb-c-dock-monitor-not-working/).
 
 ### Belangrijkste punten
 
@@ -35,11 +39,13 @@ USB staat voor Universal Serial Bus. Het is een standaard om apparaten op een co
 
 USB-standaarden zijn meegegroeid met de vraag naar gegevensoverdracht en apparaatverbindingen. De verbeteringen brachten hogere snelheden, betere stroomvoorziening en meer functies. Dit zijn enkele belangrijke momenten:
 
-* USB 1.0: deze versie verscheen in 1996 en droeg gegevens over met 1,5 Mbps. De versie werd vooral gebruikt voor toetsenborden, muizen en printers.
+* USB 1.0: deze versie verscheen in 1996 en droeg gegevens over met 1,5 Mbps bij lage snelheid of 12 Mbps bij volle snelheid. De versie werd vooral gebruikt voor toetsenborden, muizen en printers.
 * USB 2.0: de versie uit 2000 verhoogde de maximale snelheid tot 480 Mbps. USB 2.0 werd de standaard voor veel apparaten en versnelde bestandsoverdrachten en streaming van media.
 * USB 3.0: de versie uit 2008 bereikte maximaal 5 Gbps. SuperSpeed versnelde back-ups, bestandsoverdrachten en HD-videostreaming.
-* USB 3.1: deze versie verscheen in 2013 en verhoogde de snelheid tot 10 Gbps. USB 3.1 introduceerde ook USB Type-C, een omkeerbare connector met meer stroomvoorziening.
+* USB 3.1: deze versie verscheen in 2013 en verhoogde de snelheid tot 10 Gbps. Voor de omkeerbare USB Type-C-stekker bestaat een aparte specificatie.
 * USB 4.0: deze standaard werd aangekondigd in 2019. USB 4.0 bouwt voort op USB 3.2 en biedt hogere snelheden, betere stroomvoorziening en ondersteuning voor meerdere data- en beeldschermprotocollen.
+
+USB4 Version 2.0 biedt tot 80 Gbps met geschikte hardware en een geschikte kabel. [USB-IF](https://www.usb.org/usb4)
 
 Elke nieuwe USB-standaard biedt snellere overdracht, betere stroomvoorziening en bredere compatibiliteit met apparaten.
 
@@ -215,7 +221,7 @@ USB 4.0: de volgende generatie
 
 USB 4.0 is de volgende generatie USB-standaarden. Deze standaard verbetert eerdere versies met hogere overdrachtssnelheden, betere stroomvoorziening en betere algemene prestaties.
 
-USB 4.0 biedt **hogere** gegevenssnelheden tot **40 Gbps**. Dat is twee keer zo snel als USB 3.1 en versnelt bestandsoverdrachten en gegevensstromen.
+USB 4.0 biedt **hogere** gegevenssnelheden tot **40 Gbps**. Dat is twee keer zo snel als USB 3.2 Gen 2x2 (20 Gbps) en versnelt bestandsoverdrachten en gegevensstromen.
 
 Een opvallende verbetering is ondersteuning voor **meerdere gelijktijdige data- en beeldschermprotocollen**. USB 4.0 verwerkt video, audio en gegevens tegelijk zonder prestatieverlies.
 
@@ -229,7 +235,7 @@ USB 4.0 is een grote stap vooruit met hogere snelheden, betere stroomvoorziening
 
 USB 4.0 voegt functies en verbeteringen toe die de prestaties en veelzijdigheid van USB verhogen:
 
-* **Hogere gegevensoverdrachtssnelheid**: USB 4.0 ondersteunt maximaal 40 Gbps, twee keer zo snel als USB 3.1.
+* **Hogere gegevensoverdrachtssnelheid**: USB 4.0 ondersteunt maximaal 40 Gbps, twee keer zo snel als USB 3.2 Gen 2x2.
 * **Compatibiliteit met oudere versies**: USB 4.0 werkt met eerdere USB-standaarden, zodat bestaande apparaten op USB 4.0-poorten kunnen worden aangesloten.
 * **Betere stroomvoorziening**: apparaten laden sneller op en de standaard ondersteunt hogere vermogens.
 * **Ondersteuning voor meerdere apparaten**: dankzij de grotere bandbreedte en betere gegevensoverdracht kunnen meerdere apparaten op één USB-poort worden aangesloten.
@@ -243,7 +249,7 @@ USB 4.0 bouwt voort op eerdere versies en brengt belangrijke verbeteringen.
 
 **Belangrijkste functies en verbeteringen van USB 4.0**:
 
-* **Hogere gegevensoverdrachtssnelheid**: USB 4.0 ondersteunt maximaal 40 Gbps, twee keer zo snel als USB 3.1.
+* **Hogere gegevensoverdrachtssnelheid**: USB 4.0 ondersteunt maximaal 40 Gbps, twee keer zo snel als USB 3.2 Gen 2x2.
 * **Betere stroomvoorziening**: apparaten laden sneller op en de standaard ondersteunt hogere vermogens.
 * **Compatibiliteit met oudere versies**: oudere apparaten blijven werken met de nieuwe standaard.
 

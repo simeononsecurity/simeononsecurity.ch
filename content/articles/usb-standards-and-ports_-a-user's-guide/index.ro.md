@@ -1,7 +1,7 @@
 ---
 title: "Mai multă conectivitate: ghid pentru standardele și porturile USB"
 date: 2024-03-12
-lastmod: 2026-11-19
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Află cum au evoluat tehnologiile și porturile USB. Descoperă USB Type-C și USB 4.0 și decide când merită să-ți actualizezi dispozitivele."
@@ -15,6 +15,10 @@ Standarde și porturi USB: ghid pentru utilizatori
 =================================================
 
 Standardele și porturile USB conectează diverse dispozitive la computere și alte aparate electronice. Dacă le înțelegi, poți verifica compatibilitatea și folosi viteza de transfer disponibilă. Acest ghid prezintă evoluția, funcțiile și avantajele USB, inclusiv USB Type-C și USB 4.0. Fie că ești pasionat de tehnologie, fie că vrei doar să conectezi dispozitive, vei afla cum să te orientezi printre standardele și porturile USB.
+
+USB-C descrie forma conectorului. Viteza datelor, puterea de încărcare și suportul video depind de port, cablu și dispozitiv.
+
+Dacă o stație USB-C încarcă laptopul, dar monitorul rămâne negru, [verifică separat încărcarea, datele și semnalul video](/articles/usb-c-dock-monitor-not-working/).
 
 ### Idei principale
 
@@ -35,11 +39,13 @@ USB vine de la Universal Serial Bus, adică magistrală serială universală. Es
 
 Standardele USB au evoluat pentru a răspunde cererii tot mai mari de transfer de date și conectare a dispozitivelor. Progresele au adus viteze mai mari, alimentare îmbunătățită și funcții suplimentare. Iată câteva etape importante:
 
-* USB 1.0: lansat în 1996, transfera date la 1,5 Mbps. Era folosit mai ales pentru tastaturi, mouse-uri și imprimante.
+* USB 1.0: lansat în 1996, transfera date la 1,5 Mbps la viteză redusă sau 12 Mbps la viteză completă. Era folosit mai ales pentru tastaturi, mouse-uri și imprimante.
 * USB 2.0: lansat în 2000, a mărit viteza maximă de transfer la 480 Mbps. A devenit standard pentru multe dispozitive și a accelerat transferurile și redarea conținutului multimedia.
 * USB 3.0: lansat în 2008, a ajuns la 5 Gbps. A introdus SuperSpeed, care a accelerat copiile de rezervă, transferurile și redarea video HD.
-* USB 3.1: lansat în 2013, a mărit viteza la 10 Gbps. A introdus și USB Type-C, un conector reversibil cu alimentare mai puternică.
+* USB 3.1: lansat în 2013, a mărit viteza la 10 Gbps. Conectorul reversibil USB Type-C are o specificație separată.
 * USB 4.0: anunțat în 2019, se bazează pe USB 3.2 și oferă viteze mai mari, alimentare îmbunătățită și suport pentru mai multe protocoale de date și afișare.
+
+USB4 Version 2.0 acceptă până la 80 Gbps cu echipamente și cablu compatibile. [USB-IF](https://www.usb.org/usb4)
 
 Fiecare standard USB nou oferă transferuri mai rapide, alimentare mai bună și compatibilitate mai largă cu dispozitivele.
 
@@ -215,7 +221,7 @@ USB 4.0: următoarea generație
 
 USB 4.0 este următoarea generație de standarde USB. Aduce îmbunătățiri importante față de versiunile anterioare și crește vitezele de transfer, capacitatea de alimentare și performanța generală.
 
-USB 4.0 transferă date **mai rapid**, cu un debit maxim de **40 Gbps**. Este dublul vitezei USB 3.1 și accelerează transferurile de fișiere și fluxurile de date.
+USB 4.0 transferă date **mai rapid**, cu un debit maxim de **40 Gbps**. Este dublul vitezei USB 3.2 Gen 2x2 (20 Gbps) și accelerează transferurile de fișiere și fluxurile de date.
 
 O îmbunătățire importantă este suportul pentru **mai multe protocoale simultane de date și afișare**. USB 4.0 poate gestiona simultan fluxuri video, audio și de date fără pierderi de performanță.
 
@@ -229,7 +235,7 @@ USB 4.0 reprezintă un progres important: oferă viteze mai mari, alimentare îm
 
 USB 4.0 aduce funcții și îmbunătățiri care sporesc performanța și versatilitatea tehnologiei USB:
 
-* **Viteză mai mare de transfer**: USB 4.0 acceptă până la 40 Gbps, de două ori viteza USB 3.1.
+* **Viteză mai mare de transfer**: USB 4.0 acceptă până la 40 Gbps, de două ori viteza USB 3.2 Gen 2x2.
 * **Compatibilitate cu versiunile anterioare**: USB 4.0 funcționează cu standardele USB anterioare și permite conectarea dispozitivelor existente la porturile USB 4.0.
 * **Alimentare îmbunătățită**: permite încărcarea mai rapidă și acceptă cerințe de putere mai mari.
 * **Acceptarea mai multor dispozitive**: lățimea de bandă și transferul îmbunătățite permit conectarea mai multor dispozitive la un port USB.
@@ -243,7 +249,7 @@ USB 4.0 se bazează pe progresele versiunilor anterioare și oferă îmbunătă�
 
 **Funcții și îmbunătățiri principale ale USB 4.0**:
 
-* **Viteză mai mare de transfer**: USB 4.0 acceptă până la 40 Gbps, de două ori viteza USB 3.1.
+* **Viteză mai mare de transfer**: USB 4.0 acceptă până la 40 Gbps, de două ori viteza USB 3.2 Gen 2x2.
 * **Alimentare îmbunătățită**: permite încărcarea mai rapidă și acceptă cerințe de putere mai mari.
 * **Compatibilitate cu versiunile anterioare**: dispozitivele vechi continuă să funcționeze cu noul standard.
 

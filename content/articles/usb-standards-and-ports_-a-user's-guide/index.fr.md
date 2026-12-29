@@ -1,7 +1,7 @@
 ---
 title: "Optimisez votre connectivité : guide des normes et ports USB"
 date: 2024-03-12
-lastmod: 2026-11-19
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Découvrez l’évolution des technologies et des ports USB. Apprenez à connaître USB Type-C et USB 4.0, puis déterminez quand une mise à niveau vaut la peine."
@@ -15,6 +15,10 @@ Normes et ports USB : guide pratique
 ====================================
 
 Les normes et les ports USB jouent un rôle essentiel pour connecter différents appareils à un ordinateur et à d’autres équipements électroniques. Les connaître aide à vérifier la compatibilité et à profiter des débits disponibles. Ce guide présente l’évolution, les fonctions et les avantages de l’USB, y compris USB Type-C et USB 4.0. Que vous aimiez la technologie ou souhaitiez simplement connecter vos appareils, vous apprendrez à vous repérer parmi les normes et les ports USB.
+
+USB-C désigne la forme du connecteur. Le débit, la puissance de charge et la prise en charge vidéo dépendent du port, du câble et de l’appareil.
+
+Si votre station d’accueil USB-C recharge le portable sans afficher d’image, [vérifiez la charge, les données et la vidéo séparément](/articles/usb-c-dock-monitor-not-working/).
 
 ### Points essentiels
 
@@ -35,11 +39,13 @@ USB signifie Universal Serial Bus, ou bus série universel. Cette norme permet d
 
 Les normes USB ont évolué pour répondre aux besoins croissants en matière de transfert de données et de connectivité. Ces progrès ont accéléré les débits, amélioré l’alimentation et ajouté des fonctions. Voici quelques étapes clés :
 
-* USB 1.0 : lancée en 1996, cette version transférait les données à 1,5 Mbps. Elle servait surtout à connecter des claviers, des souris et des imprimantes.
+* USB 1.0 : lancée en 1996, cette version transférait les données à 1,5 Mbps à basse vitesse ou 12 Mbps à pleine vitesse. Elle servait surtout à connecter des claviers, des souris et des imprimantes.
 * USB 2.0 : publiée en 2000, elle a porté le débit maximal à 480 Mbps. Elle est devenue la norme de nombreux appareils et a accéléré les transferts de fichiers et le streaming multimédia.
 * USB 3.0 : lancée en 2008, elle a atteint jusqu’à 5 Gbps. Elle a introduit SuperSpeed pour accélérer les sauvegardes, les transferts et le streaming vidéo HD.
-* USB 3.1 : publiée en 2013, elle a porté le débit à 10 Gbps. Elle a aussi introduit USB Type-C, un connecteur réversible offrant une alimentation supérieure.
+* USB 3.1 : publiée en 2013, elle a porté le débit à 10 Gbps. Le connecteur réversible USB Type-C fait l’objet d’une spécification distincte.
 * USB 4.0 : annoncée en 2019, elle s’appuie sur USB 3.2 et offre des débits supérieurs, une meilleure alimentation et la prise en charge de plusieurs protocoles de données et d’affichage.
+
+USB4 Version 2.0 atteint jusqu’à 80 Gbps avec du matériel et un câble compatibles. [USB-IF](https://www.usb.org/usb4)
 
 Chaque nouvelle norme USB apporte des transferts plus rapides, une meilleure alimentation et une compatibilité accrue avec les appareils.
 
@@ -215,7 +221,7 @@ USB 4.0 : la prochaine génération
 
 USB 4.0 est la prochaine génération des normes USB. Elle améliore les versions précédentes en augmentant les débits, les capacités d’alimentation et les performances générales.
 
-USB 4.0 offre des débits **plus élevés**, jusqu’à **40 Gbps**. C’est le double d’USB 3.1, ce qui accélère les transferts et la diffusion des données.
+USB 4.0 offre des débits **plus élevés**, jusqu’à **40 Gbps**. C’est le double d’USB 3.2 Gen 2x2 (20 Gbps), ce qui accélère les transferts et la diffusion des données.
 
 Une amélioration notable est la prise en charge de **plusieurs protocoles de données et d’affichage simultanés**. USB 4.0 peut gérer à la fois des flux vidéo, audio et de données, sans perte de performances.
 
@@ -229,7 +235,7 @@ USB 4.0 représente un progrès important : débits supérieurs, alimentation am
 
 USB 4.0 ajoute des fonctions qui améliorent les performances et la polyvalence de l’USB :
 
-* **Débit de transfert accru** : USB 4.0 prend en charge jusqu’à 40 Gbps, soit le double d’USB 3.1.
+* **Débit de transfert accru** : USB 4.0 prend en charge jusqu’à 40 Gbps, soit le double d’USB 3.2 Gen 2x2.
 * **Rétrocompatibilité** : USB 4.0 est compatible avec les normes USB précédentes et permet de connecter les appareils existants.
 * **Alimentation améliorée** : elle accélère la recharge des appareils et prend en charge des besoins énergétiques supérieurs.
 * **Prise en charge de plusieurs appareils** : sa bande passante et ses débits améliorés permettent de connecter plusieurs appareils à un port USB.
@@ -243,7 +249,7 @@ USB 4.0 s’appuie sur les progrès des versions précédentes et apporte plusie
 
 **Fonctions et améliorations clés d’USB 4.0** :
 
-* **Débit de transfert accru** : USB 4.0 prend en charge jusqu’à 40 Gbps, soit le double d’USB 3.1.
+* **Débit de transfert accru** : USB 4.0 prend en charge jusqu’à 40 Gbps, soit le double d’USB 3.2 Gen 2x2.
 * **Alimentation améliorée** : elle accélère la recharge et répond à des besoins énergétiques supérieurs.
 * **Rétrocompatibilité** : les anciens appareils restent utilisables avec la nouvelle norme.
 

@@ -1,7 +1,7 @@
 ---
 title: "Maximize Connectivity with USB Standards & Ports Guide"
 date: 2024-03-12
-lastmod: 2026-10-11
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Discover the Evolution of USB Technologies & Ports for Optimal Device Performance. Learn about USB Type-C & USB 4.0 - Are You Ready to Upgrade?"
@@ -15,6 +15,10 @@ USB Standards and Ports: A User's Guide
 =======================================
 
 USB standards and ports play a crucial role in connecting various devices to a computer or other electronic devices. Understanding the different USB standards and ports is essential for ensuring compatibility and maximizing data transfer speeds. This article provides an overview of USB standards and ports, including their evolution, features, and benefits. It also explores the advancements in USB technology, such as USB Type-C and USB 4.0. Whether you're a tech enthusiast or a casual user, this user's guide will help you navigate the world of USB standards and ports with ease.
+
+USB-C describes the connector shape. Data speed, charging wattage, and video support depend on the port, cable, and device.
+
+If a USB-C dock charges your laptop but the screen stays blank, [check charging, data, and video separately](/articles/usb-c-dock-monitor-not-working/).
 
 ### main points
 
@@ -35,11 +39,13 @@ USB stands for Universal Serial Bus. It's a standard for connecting devices to a
 
 USB standards have evolved over time to meet the increasing demands of data transfer and device connectivity. The advancements in USB technology have led to faster speeds, improved power delivery, and enhanced functionality. Here are some key highlights of the evolution of USB standards:
 
-* USB 1.0: Introduced in 1996, USB 1.0 provided a data transfer rate of 1.5 Mbps. It was primarily used for connecting peripherals such as keyboards, mice, and printers.
+* USB 1.0: Introduced in 1996, USB 1.0 provided a data transfer rate of 1.5 Mbps at low speed or 12 Mbps at full speed. It was primarily used for connecting peripherals such as keyboards, mice, and printers.
 * USB 2.0: Released in 2000, USB 2.0 offered a significant improvement in speed with a maximum data transfer rate of 480 Mbps. It became the standard for most devices and allowed for faster file transfers and multimedia streaming.
 * USB 3.0: Introduced in 2008, USB 3.0 brought a major leap in performance with a data transfer rate of up to 5 Gbps. It introduced the concept of SuperSpeed, enabling faster backups, file transfers, and HD video streaming.
-* USB 3.1: Released in 2013, USB 3.1 further enhanced the capabilities of USB 3.0 with a data transfer rate of up to 10 Gbps. It also introduced the USB Type-C connector, which offered reversible plug orientation and increased power delivery.
+* USB 3.1: Released in 2013, USB 3.1 further enhanced the capabilities of USB 3.0 with a data transfer rate of up to 10 Gbps. The reversible USB Type-C connector has a separate specification.
 * USB 4.0: The latest USB standard, USB 4.0, was announced in 2019. It builds upon the capabilities of USB 3.2 and offers even faster speeds, improved power delivery, and support for multiple data and display protocols.
+
+USB4 Version 2.0 supports up to 80 Gbps with compatible hardware and cable. [USB-IF](https://www.usb.org/usb4)
 
 With each new USB standard, users can expect faster transfer speeds, increased power delivery, and improved compatibility with many devices.
 
@@ -215,7 +221,7 @@ USB 4.0: The Next Generation
 
 USB 4.0 is the next generation of USB standards, offering significant improvements and advancements over previous versions. It introduces several key features that enhance data transfer speeds, power delivery capabilities, and overall performance.
 
-USB 4.0 brings **faster** data transfer speeds, with a maximum throughput of **40 Gbps**. This is double the speed of USB 3.1 and allows for quicker file transfers and more efficient data streaming.
+USB 4.0 brings **faster** data transfer speeds, with a maximum throughput of **40 Gbps**. This is double the speed of USB 3.2 Gen 2x2 (20 Gbps) and allows for quicker file transfers and more efficient data streaming.
 
 One of the notable enhancements in USB 4.0 is the support for **multiple simultaneous data and display protocols**. This means that USB 4.0 can handle different types of data streams, such as video, audio, and data, simultaneously without any loss in performance.
 
@@ -229,7 +235,7 @@ Overall, USB 4.0 represents a significant leap forward in USB technology, offeri
 
 USB 4.0 introduces several key features and improvements that enhance the performance and versatility of USB technology.
 
-* **Increased Data Transfer Speed**: USB 4.0 supports a maximum data transfer rate of 40 Gbps, doubling the speed of USB 3.1.
+* **Increased Data Transfer Speed**: USB 4.0 supports a maximum data transfer rate of 40 Gbps, doubling the speed of USB 3.2 Gen 2x2.
 * **Backward Compatibility**: USB 4.0 is backward compatible with previous USB standards, allowing users to connect their existing devices to USB 4.0 ports.
 * **Enhanced Power Delivery**: USB 4.0 provides improved power delivery capabilities, enabling faster charging of devices and support for higher power requirements.
 * **Multiple Device Support**: USB 4.0 introduces the ability to connect multiple devices to a single USB port, thanks to its enhanced bandwidth and improved data transfer capabilities.
@@ -243,7 +249,7 @@ USB 4.0 is the next generation of USB standards, building upon the advancements 
 
 **Key Features and Improvements of USB 4.0**:
 
-* **Increased Data Transfer Speed**: USB 4.0 supports data transfer speeds of up to 40 Gbps, which is twice as fast as USB 3.1.
+* **Increased Data Transfer Speed**: USB 4.0 supports data transfer speeds of up to 40 Gbps, which is twice as fast as USB 3.2 Gen 2x2.
 * **Enhanced Power Delivery**: USB 4.0 provides improved power delivery capabilities, allowing for faster charging of devices and support for higher power requirements.
 * **Backward Compatibility**: USB 4.0 is backward compatible with previous USB standards, ensuring that older devices can still be used with the new standard.
 
