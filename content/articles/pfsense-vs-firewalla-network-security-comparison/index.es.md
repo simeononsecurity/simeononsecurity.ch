@@ -1,7 +1,7 @@
 ---
 title: "pfSense vs Firewalla vs OPNsense: Comparación completa de seguridad de red 2026"
 date: 2023-11-14
-lastmod: 2026-11-29
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Comparación completa 2026 de pfSense, Firewalla y OPNsense para seguridad de red doméstica y empresarial. Encuentre la mejor opción para sus necesidades."
@@ -93,8 +93,8 @@ ______
 
 Firewalla ofrece varios modelos de hardware para diferentes necesidades:
 
-- **Firewalla Gold**: Modelo de alto rendimiento con puertos de 2,5 Gbps, adecuado para Internet gigabit+
-- **Firewalla Gold Plus**: Versión mejorada con puertos SFP+ de 10 Gbps para conexiones multi-gig
+- **[Firewalla Gold Plus](https://firewalla.com/products/firewalla-gold-plus)**. Cuatro puertos de 2,5 GbE. Firewalla dejó de vender el modelo original.
+- **[Firewalla Gold Pro](https://firewalla.com/products/firewalla-gold-pro)**. El Gold Pro ofrece 10 GbE.
 - **Firewalla Purple**: Opción de nivel medio para redes más pequeñas
 - **Firewalla Red**: Dispositivo de nivel básico para redes domésticas sencillas
 
@@ -145,8 +145,6 @@ La piedra angular de la experiencia de usuario de Firewalla es su aplicación m�
 **Precios (2026):**
 - Firewalla Red: $189
 - Firewalla Purple: $329
-- Firewalla Gold: $499
-- Firewalla Gold Plus: $699
 
 **Más información**: [Guía de seguridad de red doméstica Firewalla](https://simeononsecurity.com/articles/firewalla-home-network-security-guide)
 
@@ -210,24 +208,35 @@ ______
 
 ## Comparación de rendimiento: Rendimiento y escalabilidad
 
-### Rendimiento del cortafuegos (benchmarks 2026)
+### Rendimiento publicado del cortafuegos {#rendimiento-del-cortafuegos-benchmarks-2026}
 
-Basado en hardware equivalente (Intel i5 de 4 núcleos, 8 GB de RAM):
+Los resultados publicados corresponden a equipos y cargas distintos. El ensayo emparejado de OPNsense muestra el coste de inspeccionar en esa configuración. Mide tu propia política antes de comparar productos.
 
-| Solución | Cortafuegos con estado | VPN (OpenVPN) | VPN (WireGuard) | IDS/IPS activado |
-|----------|------------------|---------------|-----------------|-----------------|
-| **pfSense** | 10+ Gbps | 400-600 Mbps | 2-3 Gbps | 2-3 Gbps |
-| **OPNsense** | 10+ Gbps | 350-550 Mbps | 2-3 Gbps | 2-4 Gbps |
-| **Firewalla Gold** | 2,5 Gbps | 150-200 Mbps | 500-700 Mbps | 2 Gbps |
-| **Firewalla Gold Plus** | 10 Gbps | 300-400 Mbps | 1-1,5 Gbps | 3-4 Gbps |
+- En marzo de 2023, Dustin Casto probó un Protectli VP2420 (Intel Celeron J6412, 32 GB de RAM, 2,5 GbE por cable) con un flujo TCP de iperf3 entre dos interfaces enrutadas de OPNsense. El receptor registró 2300 Mbps sin IDS/IPS (60 s), 628 Mbps con Suricata en una interfaz (120 s, un 73 % menos) y 382 Mbps con Suricata en ambas (120 s, un 83 % menos). Activó todos los conjuntos de reglas disponibles. No publicó las compilaciones ni las revisiones exactas de las reglas para cada ejecución. Suricata se ejecutó en LAN en la primera prueba con inspección y en LAN y OPT1 en la segunda. [Prueba y resultados de Home Network Guy](https://homenetworkguy.com/review/protectli-vp2420/).
+- Netgate publica para el 4200 con pfSense Plus 8,61 Gbps de cortafuegos con iperf3 y 10 000 ACL, frente a 3,21 Gbps con la mezcla IMIX. Son cifras bidireccionales agregadas entre puertos. Firewalla anuncia 5 Gbps de procesamiento de paquetes para el Gold Plus original con cuatro puertos de 2,5 GbE, 120 Mbps con OpenVPN y 500 Mbps con WireGuard. Su ficha no publica mediciones emparejadas con y sin inspección. Aquí no se dispone de un coste de inspección comparable para ambos equipos. [Netgate 4200](https://www.netgate.com/pfsense-plus-software/how-to-buy) · [Método de Netgate](https://www.netgate.com/hubfs/website-assets/netgate-hardware-comparison-doc.pdf) · [Firewalla Gold Plus](https://firewalla.com/products/firewalla-gold-plus).
 
-*Nota: El rendimiento varía según la configuración, la complejidad de las reglas y las funciones habilitadas*
+### Mide el coste de IDS en tu red doméstica
+
+1. Conecta por cable un cliente LAN y un servidor WAN aislado a dos interfaces enrutadas, sin conexión al ISP. Usa subredes distintas para LAN y WAN. Pon direcciones fijas en la interfaz WAN del cortafuegos y en el servidor de pruebas, dentro de la misma subred. Comprueba que los equipos y el enlace superan el caudal objetivo antes de intercalar el cortafuegos.
+2. Mantén los extremos, la MTU, NAT, las reglas y la descarga de hardware. Ejecuta `iperf3 -s` en el servidor y `iperf3 -c SERVER -O 5 -t 60 -J` en el cliente, sustituyendo SERVER por la dirección del servidor. Repite con `-R` para el otro sentido.
+3. Haz tres pruebas por sentido y modo: sin inspección, con IDS en modo de alerta y, si usas IPS en línea, con IPS en una serie aparte. Confirma que el motor y las reglas están activos.
+4. Registra el equipo, compilaciones, reglas, interfaces, velocidades negociadas y JSON. Usa la mediana del receptor en cada sentido. Divide la diferencia entre las medianas sin y con IDS por la mediana sin IDS y multiplica por 100. Si falta un interruptor equivalente, registra las funciones activas y deja pendiente el coste.
+
+### Recupera la red doméstica tras una actualización fallida
+
+1. Antes de actualizar, guarda una copia protegida de la configuración, los datos de WAN, las VLAN y las etiquetas de puertos. Prepara un router de repuesto.
+2. Ensaya en el repuesto o en una red aislada y mide desde la pérdida de conexión hasta que un cliente obtenga DHCP, resuelva DNS y llegue a un destino de prueba aguas arriba. En una red aislada, usa servicios locales de DNS y HTTPS.
+3. Si falla la actualización, usa primero el repuesto. Deja desconectados los equipos sensibles si no conserva su segmentación.
+4. Para pfSense u OPNsense, restaura la copia previa en una instalación compatible y reasigna las interfaces si hace falta. Para el Gold Plus original, conserva el emparejamiento, usa el instalador del modelo y sigue la opción de restaurar o reemplazar. Configura aparte el servidor OpenVPN.
+5. Antes de volver al equipo principal, verifica WAN, DNS, aislamiento de invitados e IoT, VPN e IDS. Anota por separado el tiempo hasta recuperar la conexión y toda la política.
+
+[Restaurar pfSense](https://docs.netgate.com/pfsense/en/latest/backup/restore.html) · [Restaurar OPNsense](https://docs.opnsense.org/manual/backups.html) · [Reinstalar Firewalla](https://help.firewalla.com/hc/en-us/articles/360048626153-Firewalla-Gold-Gold-Plus-and-Gold-Plus-SFP-How-to-Flash-Installer-Image) · [Restaurar Firewalla](https://help.firewalla.com/hc/en-us/articles/360015356093-How-do-I-migrate-data-from-one-Firewalla-Box-to-another).
 
 ### Escalabilidad
 
 - **pfSense**: Se escala desde redes domésticas hasta despliegues empresariales varios gigabits con el hardware adecuado
 - **OPNsense**: Escalabilidad similar a pfSense; maneja cargas de nivel empresarial
-- **Firewalla**: Mejor para hogares hasta medianas empresas (hasta 10 Gbps con Gold Plus)
+- **Firewalla**: Mejor para hogares hasta medianas empresas
 
 ______
 
@@ -254,7 +263,7 @@ Para quienes disfrutan experimentando y aprendiendo, pfSense y OPNsense ofrecen 
 **Mejor elección: Depende de los recursos técnicos**
 
 - **Con personal de TI**: pfSense o OPNsense (sin costos de licencia, máximas funciones)
-- **Sin personal de TI**: Firewalla Gold o Gold Plus (simplicidad similar a servicio gestionado)
+- **Sin personal de TI**: Firewalla Gold SE (simplicidad similar a servicio gestionado)
 
 ### Mejor para medianas y grandes empresas
 
@@ -270,11 +279,9 @@ Los entornos empresariales necesitan las funciones avanzadas, las capacidades de
 
 Firewalla destaca en categorizar y asegurar automáticamente los dispositivos IoT. Su análisis de comportamiento detecta anomalías en los dispositivos de hogar inteligente que podrían indicar una compromisión.
 
-### Mejor para rendimiento VPN
+### Compara el rendimiento de VPN {#mejor-para-rendimiento-vpn}
 
-**Ganador: pfSense u OPNsense con WireGuard**
-
-Para el máximo rendimiento de VPN (2-3+ Gbps), pfSense u OPNsense en hardware potente supera considerablemente a Firewalla.
+Prueba el mismo protocolo VPN, cifrado y sentido del tráfico en los equipos que vayas a usar. Las cifras publicadas no determinan un ganador.
 
 ### Mejor para usuarios conscientes del presupuesto
 
@@ -293,7 +300,6 @@ ______
 | **Facilidad de configuración** | ⭐⭐⭐ | ⭐⭐⭐ | ⭐⭐⭐⭐⭐ |
 | **Interfaz de usuario** | ⭐⭐⭐ | ⭐⭐⭐⭐⭐ | ⭐⭐⭐⭐⭐ |
 | **Funciones avanzadas** | ⭐⭐⭐⭐⭐ | ⭐⭐⭐⭐⭐ | ⭐⭐⭐ |
-| **Rendimiento VPN** | ⭐⭐⭐⭐⭐ | ⭐⭐⭐⭐⭐ | ⭐⭐⭐ |
 | **IDS/IPS** | ⭐⭐⭐⭐ | ⭐⭐⭐⭐⭐ | ⭐⭐⭐⭐ |
 | **Soporte comunitario** | ⭐⭐⭐⭐⭐ | ⭐⭐⭐⭐ | ⭐⭐⭐⭐ |
 | **Costo (continuo)** | Gratuito | Gratuito | Gratuito tras la compra |
@@ -307,7 +313,7 @@ ______
 
 La tabla de funciones ofrece un punto de partida útil, pero no demuestra que la protección ni el rendimiento sean equivalentes. El resultado depende del producto de firewall, el modelo del dispositivo, la versión del software, los paquetes activados, la velocidad WAN, el cifrado VPN, el tamaño de los paquetes y el método de prueba.
 
-Antes de usar las cifras de rendimiento anteriores para planificar la capacidad, necesitas un registro de pruebas reproducible. Anota el hardware exacto, la versión del software, las interfaces WAN y LAN, el tamaño de los paquetes, el protocolo VPN, las reglas IDS, la dirección del tráfico y la duración de la prueba. Considera las cifras orientativas hasta disponer de esos datos.
+Fija el objetivo según tus condiciones y comprueba ambos sentidos con tus reglas de inspección y servicios domésticos activos.
 
 La documentación actual de Firewalla enumera las familias Gold SE, Gold Plus, Gold Pro y Purple SE. Recomienda Router Mode para disponer del conjunto completo de funciones. Comprueba la disponibilidad actual antes de comprar Firewalla Red o la Purple original, que aparecen en referencias antiguas. La [guía de compatibilidad de routers de Firewalla](https://help.firewalla.com/hc/en-us/articles/360009401874-Router-Compatibility) también explica las limitaciones de Bridge Mode.
 
@@ -385,10 +391,10 @@ La elección entre [**pfSense**](https://www.pfsense.org/), [**Firewalla**](http
 
 **Recomendaciones de SimeonOnSecurity 2026:**
 
-- **Usuarios domésticos (no técnicos)**: Firewalla Gold o Gold Plus
+- **Usuarios domésticos (no técnicos)**: Firewalla Gold SE
 - **Homelabs/entusiastas**: OPNsense (interfaz moderna) o pfSense (máxima madurez)
 - **Pequeña empresa con TI**: OPNsense o pfSense
-- **Pequeña empresa sin TI**: Firewalla Gold Plus
+- **Pequeña empresa sin TI**: Firewalla Gold SE
 - **Empresa**: pfSense u OPNsense en hardware empresarial
 
 Recuerde: El "mejor" cortafuegos es el que realmente configurará y mantendrá correctamente. La simplicidad de Firewalla puede proporcionar mejor seguridad a los usuarios no técnicos que una instalación de pfSense mal configurada.

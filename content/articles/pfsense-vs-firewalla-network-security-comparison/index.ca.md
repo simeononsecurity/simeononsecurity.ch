@@ -1,7 +1,7 @@
 ---
 title: "pfSense vs Firewalla vs OPNsense"
 date: 2023-11-14
-lastmod: 2026-11-29
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: Comparació exhaustiva 2026 de les solucions de tallafocs pfSense, Firewalla i OPNsense per a la seguretat de xarxes domèstiques i empresarials. Troba l'opció millor per a les teves necessitats.
@@ -131,8 +131,8 @@ ______
 
 Firewalla ofereix diversos models de maquinari per adaptar-se a diferents necessitats:
 
-- **Firewalla Gold**: Model d'alt rendiment amb ports de 2,5 Gbps, adequat per internet gigabit+
-- **Firewalla Gold Plus**: Versió millorada amb ports SFP+ de 10 Gbps per connexions diversos gigabits
+- **[Firewalla Gold Plus](https://firewalla.com/products/firewalla-gold-plus)**. Quatre ports de 2,5 GbE. Firewalla ha deixat de vendre el model original.
+- **[Firewalla Gold Pro](https://firewalla.com/products/firewalla-gold-pro)**. El Gold Pro ofereix 10 GbE.
 - **Firewalla Purple**: Opció de nivell mitjà per a xarxes més petites
 - **Firewalla Red**: Dispositiu d'entrada per a xarxes domèstiques bàsiques
 
@@ -182,8 +182,6 @@ La pedra angular de l'experiència d'usuari de Firewalla és la seva aplicació 
 **Preus (2026):**
 - Firewalla Red: 189$
 - Firewalla Purple: 329$
-- Firewalla Gold: 499$
-- Firewalla Gold Plus: 699$
 
 **Més informació**: [Guia de seguretat de xarxa domèstica Firewalla](https://simeononsecurity.com/articles/firewalla-home-network-security-guide)
 
@@ -247,24 +245,35 @@ ______
 
 ## Comparació de rendiment: Rendiment i escalabilitat
 
-### Rendiment del tallafocs (referències 2026)
+### Rendiment publicat del tallafoc {#rendiment-del-tallafocs-referències-2026}
 
-Basat en maquinari equivalent (Intel i5 de 4 nuclis, 8GB RAM):
+Les proves publicades fan servir equips i càrregues diferents. La prova aparellada d’OPNsense mostra el cost de la inspecció en aquell muntatge. Mesura les teves regles abans de comparar els productes.
 
-| Solució | Tallafocs amb estat | VPN (OpenVPN) | VPN (WireGuard) | IDS/IPS activat |
-|---------|-------------------|---------------|-----------------|-----------------|
-| **pfSense** | 10+ Gbps | 400-600 Mbps | 2-3 Gbps | 2-3 Gbps |
-| **OPNsense** | 10+ Gbps | 350-550 Mbps | 2-3 Gbps | 2-4 Gbps |
-| **Firewalla Gold** | 2.5 Gbps | 150-200 Mbps | 500-700 Mbps | 2 Gbps |
-| **Firewalla Gold Plus** | 10 Gbps | 300-400 Mbps | 1-1.5 Gbps | 3-4 Gbps |
+- El març de 2023, Dustin Casto va provar un Protectli VP2420 (Intel Celeron J6412, 32 GB de RAM i cablejat de 2,5 GbE) amb un flux TCP d’iperf3 entre dues interfícies encaminades d’OPNsense. El receptor va registrar 2.300 Mbps sense IDS/IPS (60 s), 628 Mbps amb Suricata en una interfície (120 s, un 73 % menys) i 382 Mbps amb Suricata en totes dues (120 s, un 83 % menys). Va activar tots els conjunts de regles disponibles. La prova no especifica les compilacions ni les revisions de regles de cada execució. Al primer assaig amb inspecció, Suricata s’executava a LAN, i al segon, a LAN i OPT1. [Prova i resultats de Home Network Guy](https://homenetworkguy.com/review/protectli-vp2420/).
+- Netgate publica 8,61 Gbps de tallafoc amb iperf3 i 10.000 ACL per al 4200 amb pfSense Plus, i 3,21 Gbps amb la barreja IMIX. Són valors agregats en tots dos sentits entre ports. Firewalla anuncia 5 Gbps de processament de paquets per al Gold Plus original amb quatre ports de 2,5 GbE, 120 Mbps amb OpenVPN i 500 Mbps amb WireGuard. La fitxa no aporta mesures aparellades amb i sense inspecció. No hi ha una xifra de cost d’inspecció comparable per a aquests dos equips. [Netgate 4200](https://www.netgate.com/pfsense-plus-software/how-to-buy) · [Mètode de Netgate](https://www.netgate.com/hubfs/website-assets/netgate-hardware-comparison-doc.pdf) · [Firewalla Gold Plus](https://firewalla.com/products/firewalla-gold-plus).
 
-*Nota: El rendiment varia segons la configuració, la complexitat de les regles i les funcions activades*
+### Mesura el cost d’IDS a casa
+
+1. Connecta per cable un client LAN i un servidor WAN aïllat a dues interfícies encaminades, sense connexió al proveïdor. Fes servir subxarxes diferents per a LAN i WAN. Assigna adreces fixes a la interfície WAN del tallafoc i al servidor de proves dins la mateixa subxarxa. Comprova que els extrems i l’enllaç superen l’objectiu sense el tallafoc.
+2. Mantén els extrems, MTU, NAT, regles i acceleració. Executa `iperf3 -s` al servidor i `iperf3 -c SERVER -O 5 -t 60 -J` al client, amb l’adreça del servidor en lloc de SERVER. Repeteix amb `-R` per al sentit invers.
+3. Fes tres proves per sentit sense inspecció, amb IDS en mode d’alerta i, si escau, amb IPS en línia per separat. Comprova el motor i les regles actives.
+4. Desa l’equip, versions, regles, interfícies, velocitats negociades i JSON. Pren la mediana al receptor per sentit i estat. Divideix la diferència de medianes sense i amb IDS per la mediana sense IDS i multiplica per 100. Si no hi ha cap commutador equivalent, apunta les funcions actives i deixa el cost pendent.
+
+### Recupera la xarxa domèstica després d’una actualització fallida
+
+1. Abans d’actualitzar, desa una còpia protegida i els paràmetres WAN, les VLAN i les etiquetes dels ports. Prepara un encaminador de recanvi.
+2. Assaja en una xarxa aïllada o amb el recanvi i cronometra fins que un client obtingui DHCP, resolgui DNS i arribi a una destinació de prova aigües amunt. En un laboratori aïllat, usa serveis DNS i HTTPS locals.
+3. Si falla l’actualització, posa primer el recanvi. Deixa els dispositius sensibles desconnectats si el recanvi no els segmenta.
+4. A pfSense o OPNsense, restaura la còpia prèvia en una instal·lació compatible i torna a assignar les interfícies si cal. Al Gold Plus original, conserva la vinculació de l’aplicació, utilitza l’instal·lador del model i selecciona restaurar o substituir. Configura a part el servidor OpenVPN.
+5. Abans de tornar a l’equip principal, comprova WAN, DNS, aïllament de convidats i IoT, VPN i IDS. Anota per separat els temps fins a recuperar la connexió i tota la política.
+
+[Restaura pfSense](https://docs.netgate.com/pfsense/en/latest/backup/restore.html) · [Restaura OPNsense](https://docs.opnsense.org/manual/backups.html) · [Reinstal·la Firewalla](https://help.firewalla.com/hc/en-us/articles/360048626153-Firewalla-Gold-Gold-Plus-and-Gold-Plus-SFP-How-to-Flash-Installer-Image) · [Restaura Firewalla](https://help.firewalla.com/hc/en-us/articles/360015356093-How-do-I-migrate-data-from-one-Firewalla-Box-to-another).
 
 ### Escalabilitat
 
 - **pfSense**: Escala des de xarxes domèstiques fins a desplegaments empresarials de diversos gigabits amb maquinari adequat
 - **OPNsense**: Escalabilitat similar a pfSense. Gestiona càrregues de nivell empresarial
-- **Firewalla**: Millor per a llars i petites/mitjanes empreses (fins a 10 Gbps amb Gold Plus)
+- **Firewalla**: Millor per a llars i petites/mitjanes empreses
 ______
 
 ## Recomanacions per Casos d'Ús
@@ -290,7 +299,7 @@ Per a qui gaudeix de manipular i aprendre, tant pfSense com OPNsense ofereixen u
 **Millor Elecció: Depèn dels Recursos Tècnics**
 
 - **Amb personal IT**: pfSense o OPNsense (sense costos de llicència, màximes funcionalitats)
-- **Sense personal IT**: Firewalla Gold o Gold Plus (simplicitat tipus servei gestionat)
+- **Sense personal IT**: Firewalla Gold SE (simplicitat tipus servei gestionat)
 
 ### Millor per a Empreses Mitjanes i Grans
 
@@ -306,11 +315,9 @@ Els entorns empresarials necessiten les funcionalitats avançades, capacitats de
 
 Firewalla destaca en categoritzar i protegir automàticament dispositius IoT. La seva anàlisi de comportament detecta anomalies en dispositius domèstics intel·ligents que podrien indicar compromís.
 
-### Millor per a Rendiment VPN
+### Compara el rendiment de VPN {#millor-per-a-rendiment-vpn}
 
-**Guanyador: pfSense o OPNsense amb WireGuard**
-
-Per a màxim rendiment VPN (2-3+ Gbps), pfSense o OPNsense en maquinari potent superen significativament Firewalla.
+Prova el mateix protocol VPN, xifratge i sentit de trànsit a l’equip previst. Les xifres publicades no determinen un guanyador.
 
 ### Millor per a Usuaris amb Pressupost Limitat
 
@@ -329,7 +336,6 @@ ______
 | **Facilitat de Configuració** | ⭐⭐⭐ | ⭐⭐⭐ | ⭐⭐⭐⭐⭐ |
 | **Interfície d'Usuari** | ⭐⭐⭐ | ⭐⭐⭐⭐⭐ | ⭐⭐⭐⭐⭐ |
 | **Funcions Avançades** | ⭐⭐⭐⭐⭐ | ⭐⭐⭐⭐⭐ | ⭐⭐⭐ |
-| **Rendiment VPN** | ⭐⭐⭐⭐⭐ | ⭐⭐⭐⭐⭐ | ⭐⭐⭐ |
 | **IDS/IPS** | ⭐⭐⭐⭐ | ⭐⭐⭐⭐⭐ | ⭐⭐⭐⭐ |
 | **Suport Comunitari** | ⭐⭐⭐⭐⭐ | ⭐⭐⭐⭐ | ⭐⭐⭐⭐ |
 | **Cost (continu)** | Gratuït | Gratuït | Gratuït després de la compra |
@@ -344,7 +350,7 @@ ______
 
 La taula de funcions és un bon punt de partida. No demostra que la protecció ni el rendiment siguin equivalents. El resultat depèn del producte de tallafoc, del model de l’aparell, de la versió del programari, dels paquets activats, de la velocitat WAN, del xifratge VPN, de la mida dels paquets i del mètode de prova.
 
-Abans d’utilitzar les xifres de rendiment per planificar capacitat, cal un registre de prova reproduïble. Anota el maquinari i la versió del programari exactes, les interfícies WAN i LAN, la mida dels paquets, el protocol VPN, les regles IDS, el sentit del trànsit i la durada de la prova. Considera les xifres orientatives fins que disposis d’aquestes dades.
+Fixa l’objectiu segons l’ús i comprova tots dos sentits amb les regles d’inspecció i serveis habituals actius.
 
 La documentació actual de Firewalla enumera les famílies Gold SE, Gold Plus, Gold Pro i Purple SE, i recomana Router Mode per aprofitar totes les funcions. Comprova la disponibilitat actual abans de comprar Firewalla Red o el Purple original, esmentats en referències antigues. La [guia de compatibilitat d’encaminadors de Firewalla](https://help.firewalla.com/hc/en-us/articles/360009401874-Router-Compatibility) també explica els límits de Bridge Mode.
 
@@ -421,10 +427,10 @@ La tria entre [**pfSense**](https://www.pfsense.org/), [**Firewalla**](https://f
 
 **Recomanacions 2026 de SimeonOnSecurity:**
 
-- **Usuaris domèstics (no tècnics)**: Firewalla Gold o Gold Plus
+- **Usuaris domèstics (no tècnics)**: Firewalla Gold SE
 - **Laboratoris domèstics / entusiastes**: OPNsense (UI moderna) o pfSense (màxima maduresa)
 - **Petita empresa amb IT**: OPNsense o pfSense
-- **Petita empresa sense IT**: Firewalla Gold Plus
+- **Petita empresa sense IT**: Firewalla Gold SE
 - **Empresa**: pfSense o OPNsense en maquinari de nivell empresarial
 
 Recorda: El "millor" tallafocs és el que realment configuraràs i mantindràs correctament. La simplicitat de Firewalla pot oferir millor seguretat per a usuaris no tècnics que una instal·lació pfSense mal configurada.
