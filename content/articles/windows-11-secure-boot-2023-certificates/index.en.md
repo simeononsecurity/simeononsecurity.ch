@@ -1,0 +1,63 @@
+---
+title: "How to Check Your Windows 11 Secure Boot 2023 Certificates"
+date: 2026-12-29
+lastmod: 2026-12-29
+toc: true
+draft: false
+description: "Check Windows Security and Event Viewer to confirm your Windows 11 Secure Boot 2023 certificate update."
+genre: ["Windows Security", "Endpoint Security"]
+tags: ["Windows 11", "Secure Boot", "UEFI CA 2023", "Event 1808", "Event 1801"]
+cover: "/img/cover/windows-11-secure-boot-2023-certificates.webp"
+coverAlt: "A computer monitor showing a shield with a check mark."
+coverCaption: "Check the certificate update status from Windows."
+---
+
+Windows 11 reports **Secure Boot is on**. Did your PC also finish installing the 2023 Secure Boot certificates? Open the **Secure Boot** card in Windows Security and read the complete status message. If the certificate status is unclear, check the System event log. Both checks are read-only.
+
+<!--more-->
+
+## Read the Full Windows Security Status
+
+Microsoft began rolling out certificate status details in the Windows Security app in April 2026. Use the [Microsoft status guide](https://support.microsoft.com/en-us/servicing/os/secure-boot/2026/03/secure-boot-certificate-update-status-in-the-windows-security-app) to match the message on your PC.
+
+1. Open **Start**, search for **Windows Security**, and open the app.
+2. Select **Device security**.
+3. Open or locate **Secure Boot** and read the text beside the badge.
+
+For a completed update, Microsoft shows this message:
+
+> Secure Boot is on and all required certificate updates have been applied. No further certificate changes are needed.
+
+The green icon alone is insufficient. Windows also uses green for some states where the certificates are still pending. If you see a message about older certificates or waiting for the update, check Windows Update and use your normal restart process after pending updates install. If the message says the device needs help or firmware is blocking the update, note the exact wording and check your PC maker's support page for the model. For a managed PC, give the information to your administrator.
+
+| What the app shows | What to record |
+|---|---|
+| The complete message confirms all required updates | Fully updated. Save the check date. |
+| Older certificate or update pending | Secure Boot status and the pending update message. Recheck after Windows Update completes. |
+| Warning to take action, hardware limitation, or missing certificate details | Exact message or missing section. Continue with the event check and relevant support guidance. |
+
+`msinfo32` reports whether Secure Boot is enabled on the PC. See the [Windows installation guide](/articles/how-to-install-windows-10-and-windows-11-from-scratch/#check-uefi-secure-boot-and-tpm) for the enablement check. Use the certificate status text or System event evidence to assess the certificate update.
+
+## Check Event Viewer
+
+1. Open **Event Viewer** from the **Start** menu.
+2. Expand **Windows Logs** and select **System**.
+3. Select **Filter Current Log**. Enter `1808,1801` in the event IDs box.
+4. Sort by date and time. Open the relevant entries and read the **General** message to confirm each relates to Secure Boot certificates.
+
+Microsoft's [Secure Boot deployment playbook](https://techcommunity.microsoft.com/blog/windows-itpro-blog/secure-boot-playbook-for-certificates-expiring-in-2026/4469235) gives these meanings:
+
+| Event ID | Meaning |
+|---|---|
+| `1808` | The required new Secure Boot certificates have been applied to the device firmware. |
+| `1801` | The updated Secure Boot certificates were still pending when Windows wrote the event. |
+
+Use the timestamps. For example, an October `1801` followed by a November `1808` and the full success message in Windows Security describes a PC whose update completed. The old event is part of the rollout history. If the latest relevant event is `1801` and Windows Security still shows an older certificate, record the check as pending. An empty filter leaves the event check inconclusive. Use the current app status and vendor guidance when evidence is missing or conflicts.
+
+## Respond to a Pending or Blocked Update
+
+Keep the PC on a supported Windows release and install applicable Windows updates. When Windows or your manufacturer calls for a firmware update, use the device-specific instructions. Check your [BitLocker recovery key](/articles/windows-bitlocker-recovery-before-reinstall/#where-to-find-your-bitlocker-recovery-key) before firmware maintenance if drive encryption is active. The certificate check itself requires no firmware setting changes.
+
+As of October 19, 2026, the original 2011 Windows bootloader signing certificate had expired. Microsoft explains in its [expiration and bootloader update guidance](https://support.microsoft.com/en-us/servicing/os/secure-boot/2026/10/kb5132953-windows-production-ca-2011-expiration-bootloader-updates) why existing PCs still start and why updated certificates matter for future bootloader updates. Avoid treating a successful startup as proof of the certificate update.
+
+Record your Windows version, exact Secure Boot status, and timestamp of the most recent relevant event. If the device still shows a blocked update, use those details with [Microsoft's troubleshooting guidance](https://learn.microsoft.com/en-us/troubleshoot/windows-client/windows-security/update-secure-boot-certificates) or the manufacturer. Keep device identifiers and recovery keys out of a public troubleshooting post.

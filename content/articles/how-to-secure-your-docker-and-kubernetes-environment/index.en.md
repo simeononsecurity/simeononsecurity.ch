@@ -1,7 +1,7 @@
 ---
 title: "How to Secure Your Docker and Kubernetes Environment"
 date: 2023-04-04
-lastmod: 2026-10-11
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Learn best practices for securing your Docker and Kubernetes environment, including using official images, limiting permissions, and implementing network security."
@@ -16,6 +16,8 @@ coverCaption: ""
 Docker and Kubernetes are popular tools for containerizing and managing applications. However, with their popularity comes the risk of security vulnerabilities. In this article, we will discuss **best practices for securing your Docker and Kubernetes environment**.
 
 ## Securing Your Docker Environment
+
+On an Ubuntu Docker host, [check whether UFW restricts your published container ports](/articles/docker-ufw-published-ports/) and verify the binding from a second device.
 
 ### Use Official Images Only
 

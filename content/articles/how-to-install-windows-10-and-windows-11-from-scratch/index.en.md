@@ -1,7 +1,7 @@
 ---
 title: "How to Download a Clean Windows ISO & Install from Scratch"
 date: 2023-02-20
-lastmod: 2026-10-10
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Learn how to download a clean Windows ISO file and install Windows from scratch with this step-by-step guide."
@@ -134,6 +134,8 @@ After setup reaches the desktop, install firmware and network drivers from the d
 ### Check UEFI, Secure Boot, and TPM
 
 On an existing Windows installation, run `msinfo32`. Check `BIOS Mode` for `UEFI` and `Secure Boot State` for `On`. Run `tpm.msc` and confirm the security processor reports specification version 2.0. Microsoft lists UEFI, Secure Boot capability, and TPM 2.0 among the Windows 11 minimum requirements.
+
+To confirm the certificate update separately, [check the Windows 11 Secure Boot 2023 certificates](/articles/windows-11-secure-boot-2023-certificates/) in Windows Security or Event Viewer.
 
 If firmware uses Legacy or CSM mode, do not change the setting without a backup. A mode change might stop the current installation from booting. For a clean Windows 11 install, select the boot-menu entry beginning with `UEFI:` for your USB drive. If setup requires a temporary Secure Boot change, follow the device vendor's instructions and turn Secure Boot back on after setup.
 

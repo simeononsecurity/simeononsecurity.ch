@@ -3,7 +3,7 @@ title: "Setting Up Cloudflare Tunnels"
 draft: false
 toc: true
 date: 2023-05-26
-lastmod: 2026-10-10
+lastmod: 2026-12-29
 description: "Learn how to set up Cloudflare Tunnels to simplify and protect your network traffic, enhancing performance and security."
 tags: ["Cloudflare Tunnels", "Network Security", "Website Performance", "Proxy Server", "Web Traffic", "Network Configuration", "Ubuntu Server", "Cloudflare Account", "Authentication", "Tunnel Creation", "Traffic Routing", "DNS Records", "Secure Connection", "Website Hosting", "Proxy Service", "Network Protection", "Performance Optimization", "Cloudflare Integration", "Server Configuration", "Traffic Encryption", "Network Traffic Management", "Secure Web Hosting", "Website Security", "Ubuntu Setup", "Tunneling Technology", "Cloudflare Services", "Network Performance", "Web Security", "Server Security", "Traffic Management", "Cloudflare Proxy"]
 cover: "/img/cover/An_illustration_showing_a_network_tunnel_connecting_a_local.webp"
@@ -281,6 +281,8 @@ cloudflared tunnel diag
 Tunnel logs cover the connector-to-Cloudflare connection and requests between `cloudflared` and the origin. Remote log streaming drops entries under high throughput, so use local service logs when a complete record matters. Cloudflare documents [log streams](https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/monitor-tunnels/logs/) and [diagnostic logs](https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/troubleshoot-tunnels/diag-logs/).
 
 ## Troubleshooting
+
+For a healthy connector followed by an origin-reachability error, use the [Docker-specific Cloudflare Tunnel 502 checks](/articles/cloudflare-tunnel-502-docker/).
 
 | Symptom | First checks |
 |---------|--------------|

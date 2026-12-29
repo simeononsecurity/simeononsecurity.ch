@@ -1,7 +1,7 @@
 ---
 title: "Plan and Test VLAN Segmentation for a Homelab"
 date: 2026-10-10
-lastmod: 2026-10-10
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Build a homelab VLAN plan for trusted devices, servers, IoT, and guests. Map allowed traffic, configure the network in stages, and test isolation."
@@ -121,5 +121,7 @@ Devices on the **same VLAN** might exchange traffic without passing through the 
 - **Casting or discovery stops:** Identify the discovery protocol and controller path before adding a narrow exception.
 
 ## Next Steps
+
+If you keep an Apple TV on an IoT VLAN, [test AirPlay across your UniFi VLANs](/articles/unifi-airplay-across-vlans/) with scoped discovery and a separate playback policy.
 
 Keep the device inventory and traffic matrix with your network diagram. Review the rules when you add a server or IoT device. Repeat one allowed and one denied connection test after each relevant network change. For the broader design principles, return to [network segmentation](/articles/how-to-perform-network-segmentation-for-improved-security/).

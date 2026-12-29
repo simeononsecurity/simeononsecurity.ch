@@ -1,7 +1,7 @@
 ---
 title: "Credit Freeze vs Fraud Alert: Protect Against ID Theft"
 date: 2023-02-15
-lastmod: 2026-10-21
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Compare credit freezes and fraud alerts, then choose the protection steps that fit identity theft risk."
@@ -14,6 +14,8 @@ coverCaption: ""
 **Fraud Alerts** and **Credit Freezes** are two important measures you can take to protect your credit from unauthorized access. While a credit freeze prohibits a hard credit check, a fraud alert simply asks a creditor to perform additional verification before granting credit. In this article, we'll explore the benefits of combining a credit freeze and fraud alert to maximize your credit protection.
 
 ## What is a Credit Freeze?
+
+For U.S. checking account reports, [place or temporarily lift a ChexSystems security freeze](/articles/chexsystems-security-freeze/) directly with ChexSystems.
 
 A **credit freeze** is a service offered by the three major credit bureaus - Equifax, Experian, and TransUnion - that blocks access to your credit report. This means that no one can access your credit report without your permission, including creditors, lenders, and even yourself. A credit freeze is an effective way to prevent unauthorized access to your credit and stop the opening of new accounts in your name.
 
