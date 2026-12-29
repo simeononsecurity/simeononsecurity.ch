@@ -1,10 +1,10 @@
 ---
 title: "Centros domésticos inteligentes seguros"
 date: 2023-09-16
-lastmod: 2026-11-16
+lastmod: 2026-12-29
 toc: true
 draft: false
-description: "Descubre centros domésticos inteligentes seguros para disfrutar de una automatización cómoda y protegida."
+description: "¿Se encenderá la luz si se corta internet? Compara cinco configuraciones y prueba la regla completa, del sensor a la lámpara, con la red doméstica activa."
 genre: ['Tecnología', 'Seguridad del hogar', 'Hogar inteligente', 'Automatización del hogar', 'Privacidad', 'Internet de las cosas', 'Seguridad digital', 'Dispositivos conectados', 'Mejoras del hogar', 'Electrónica de consumo']
 tags: ['Mejores centros domésticos inteligentes', 'Automatización segura del hogar', 'Dispositivos inteligentes de Amazon', 'Controladores centrados en la privacidad', 'Z-Wave frente a Zigbee', 'Conectividad doméstica segura', 'Privacidad del hogar inteligente', 'Guía de automatización del hogar', 'Elegir controladores seguros', 'Soluciones para una vida conectada', 'Centros domésticos inteligentes', 'Seguridad de la automatización del hogar', 'Amazon', 'Dispositivos seguros', 'Privacidad', 'Tecnología inteligente', 'Vida conectada', 'Seguridad del hogar', 'Z-Wave', 'Zigbee']
 cover: "/img/cover/secure-smart-home-hubs.webp"
@@ -15,108 +15,130 @@ coverCaption: "Seguridad y comodidad unidas: centros domésticos inteligentes se
 
 ### Introducción
 
-A medida que la automatización del hogar se generaliza, proteger las casas inteligentes frente a riesgos de seguridad resulta esencial. Amazon ofrece centros y controladores que priorizan la seguridad y la privacidad para que disfrutes de la comodidad de la tecnología moderna con tranquilidad. Esta guía presenta opciones seguras, sus funciones, los protocolos compatibles y su compatibilidad.
+¿Se encenderá la luz si se corta internet? Compara cinco configuraciones y prueba la regla completa, del sensor a la lámpara, con la red doméstica activa.
 
 ## La necesidad de una automatización doméstica segura
 
-La automatización permite controlar la casa a distancia y aporta comodidad. También plantea preocupaciones legítimas sobre la seguridad de los dispositivos conectados. **Dar prioridad a la seguridad de tu ecosistema doméstico inteligente** ayuda a impedir accesos no autorizados, filtraciones de datos y el uso indebido de información personal.
+Comprueba por separado si el sensor, la acción, la aplicación y las notificaciones dependen del servicio del fabricante.
 
 ## Selección de centros y controladores domésticos seguros
 
-SimeonOnSecurity presenta una selección de centros y controladores que priorizan **mantener la seguridad**:
+Las fotos y los enlaces de compra son anteriores. Usa los enlaces del fabricante para comprobar el modelo y la revisión exactos.
 
 ### [Amazon Echo (4.ª generación): tu centro de mando](https://amzn.to/43RJndY)
 
-El [**Amazon Echo (4.ª generación)**](https://amzn.to/43RJndY) centraliza la gestión de tus dispositivos inteligentes. Con **compatibilidad integrada con Zigbee** e integración fluida con **Alexa Guard**, combina comodidad y protección.
+Empareja dispositivos Zigbee compatibles y funciona como enrutador de borde Thread para Matter. [Echo (4th Gen)](https://developer.amazon.com/en-US/blogs/alexa/device-makers/2023/05/alexa-matter-update-may-2023)
 
 {{< figure src="alexa.webp" alt="Amazon Echo (4.ª generación)" link="https://amzn.to/43RJndY" >}}
 
 #### Características principales:
-- Compatibilidad con Zigbee para conectar fácilmente dispositivos Zigbee
-- Alexa Guard para reforzar la seguridad del hogar y mantenerte alerta
-- Controles de privacidad para gestionar tus datos de voz
 
-### [Kit Ring Alarm de 5 piezas: protege tu hogar](https://amzn.to/3OFKRU0)
+- Revisa el historial de voz y comprueba la disponibilidad de [Emergency Assist](https://www.amazon.com/gp/help/customer/display.html?nodeId=Teba2rFBrAfqIlHCOm) si usabas Guard+.
+- Zigbee o Matter. Enrutador de borde Thread.
 
-El [**kit Ring Alarm de 5 piezas**](https://amzn.to/3OFKRU0) es un sistema de seguridad integral que protege varios dispositivos domésticos inteligentes. Sus protocolos de seguridad y la integración con otros productos Ring refuerzan las defensas del hogar.
+### [Estación base Ring Alarm de segunda generación](https://ring.com/products/alarm-base-station-v2) {#kit-ring-alarm-de-5-piezas-protege-tu-hogar}
 
-{{< figure src="ring.webp" alt="Kit Ring Alarm de 5 piezas" link="https://amzn.to/3OFKRU0" >}}
+La base de segunda generación tiene una sirena integrada. El teclado del kit es independiente. [Ring Alarm Base Station (2nd Gen)](https://ring.com/products/alarm-base-station-v2)
+
+{{< figure src="ring.webp" alt="Kit Ring Alarm de 5 piezas" link="https://ring.com/products/alarm-base-station-v2" >}}
 
 #### Características principales:
-- Supervisión profesional para responder con rapidez ante emergencias
-- Compatibilidad con Z-Wave para conectar dispositivos Z-Wave
-- Autenticación de dos factores para proteger mejor tu cuenta
 
-### [Samsung SmartThings: compatibilidad universal](https://amzn.to/4576RN0)
+- Comprueba los accesorios Z-Wave admitidos y el plan de respaldo celular y supervisión.
+- Activa la verificación en dos pasos.
 
-[**Samsung SmartThings**](https://amzn.to/4576RN0) reúne una amplia variedad de dispositivos inteligentes en un mismo ecosistema. Su compromiso con la seguridad se refleja en varias medidas de protección.
+### [Samsung SmartThings](https://amzn.to/4576RN0) {#samsung-smartthings-compatibilidad-universal}
+
+[Aeotec Smart Home Hub 2](https://aeotec.com/products/smartthings-smart-home-hub-2/)
+
+El Hub 2 de Aeotec admite Zigbee, Matter y Thread.
 
 {{< figure src="smartthings.webp" alt="Centro Samsung SmartThings" link="https://amzn.to/4576RN0" >}}
 
 #### Características principales:
-- Amplia compatibilidad entre dispositivos y protocolos diversos
-- Medidas sólidas para proteger la integridad de los datos y la privacidad
+
+- Comprueba el controlador de cada dispositivo y verifica la ejecución local de la regla completa.
+- Zigbee, Matter y Thread.
 
 ### [Hubitat Home Automation Hub: tu hogar, tus reglas](https://amzn.to/47aa14B)
 
-El [**Hubitat Home Automation Hub**](https://amzn.to/47aa14B) te permite controlar tu hogar inteligente sin renunciar a la seguridad. El procesamiento local y su atención a la privacidad lo distinguen.
+[Hubitat Elevation C-8 Pro](https://hubitat.com/products/7194320273451)
+
+El C-8 Pro admite Zigbee y Z-Wave y ejecuta reglas locales.
 
 {{< figure src="hubitat.webp" alt="Centro doméstico Hubitat" link="https://amzn.to/47aa14B" >}}
 
 #### Características principales:
-- Procesamiento local para mejorar la privacidad y depender menos de servicios en la nube
-- Compatibilidad flexible con distintos dispositivos y protocolos de automatización
+
+- Elige la versión Z-Wave de tu región y comprueba las dependencias externas.
+- Zigbee y Z-Wave de tu región.
 
 ### [Home Assistant: tu gestor personal del hogar inteligente](https://www.home-assistant.io/)
 
-[**Home Assistant**](https://www.home-assistant.io/) te da el control de tus dispositivos conectados y mantiene un alto nivel de seguridad y privacidad.
+[**Home Assistant**](https://www.home-assistant.io/) se ejecuta en tu red.
 
 {{< figure src="homeassistant.webp" alt="Centro de Home Assistant" link="https://www.home-assistant.io/" >}}
 
 #### Funciones principales:
-- Plataforma de código abierto que permite controlar y personalizar
-- Amplias integraciones con numerosos dispositivos y protocolos
-- Procesamiento local para mantener los datos dentro de la red doméstica
-- Actualizaciones periódicas y una comunidad activa para mejorar la seguridad
+
+- Usa integraciones locales y un coordinador Zigbee independiente para Green.
+- Plataforma de código abierto que permite controlar y personalizar Amplias integraciones con numerosos dispositivos y protocolos
 
 #### Requisitos de montaje
+
+[Connect ZBT-2](https://www.home-assistant.io/connectivity/zigbee/) · [guía de instalación en Raspberry Pi](https://www.home-assistant.io/installation/raspberrypi/)
+
+Las opciones Raspberry Pi y USB de abajo conservan enlaces de compra anteriores. Comprueba modelo, firmware y región antes de reutilizarlas.
+
 - [Kit inicial Raspberry Pi 4 de 8 GB](https://amzn.to/3qijFl6)
-- Uno de estos adaptadores Zigbee / Z-Wave
-  - [GoControl HUSBZB-1](https://amzn.to/3OFEJvb)
-  - [SONOFF Zigbee 3.0 USB Dongle](https://amzn.to/44SWvAF)
-  - [Aeotec Z-Stick 7 Plus Zwave Plus USB ](https://amzn.to/44PY7Ln)
+- Adaptadores por protocolo
+  - [GoControl HUSBZB-1](https://amzn.to/3OFEJvb). modelo combinado antiguo (Zigbee + Z-Wave)
+  - [SONOFF Zigbee 3.0 USB Dongle](https://amzn.to/44SWvAF). solo Zigbee
+  - [Aeotec Z-Stick 7](https://amzn.to/44PY7Ln). solo Z-Wave
+
+## Compara los modelos exactos
+
+| Configuración | Conexión que debes comprobar | Durante un corte |
+| --- | --- | --- |
+| Echo (4th Gen) | Zigbee o Matter. Enrutador de borde Thread. | Prueba la rutina, la voz, la aplicación y las funciones de terceros por separado. |
+| Ring Alarm Base Station (2nd Gen) | Accesorios de alarma compatibles. | Prueba los controles locales por separado del respaldo celular por suscripción. |
+| Aeotec Smart Home Hub 2 | Zigbee, Matter y Thread. | Comprueba que toda la regla y sus controladores se ejecutan localmente. |
+| Hubitat Elevation C-8 Pro | Zigbee y Z-Wave de tu región. | Comprueba dependencias externas, como los avisos remotos. |
+| Home Assistant Green + Connect ZBT-2 | Sensor y lámpara Zigbee mediante ZHA. | La regla local debería funcionar. Comprueba por separado la nube y el acceso remoto. |
+
+[funciones de Home Assistant sin internet](https://www.home-assistant.io/faq/works-without-internet/)
+
+## Prueba el sensor y la luz sin internet
+
+Empareja un sensor de puerta y una bombilla Zigbee con Green y Connect ZBT-2 mediante ZHA. Usa dispositivos de prueba ajenos a alarmas, cerraduras o servicios esenciales.
+
+1. Crea una regla para encender la luz al abrir el sensor. [editor de automatizaciones](https://www.home-assistant.io/docs/automation/editor/) · **Ajustes > Automatizaciones y escenas** · **Encender luz**
+2. Pruébala con internet.
+3. Pausa solo el acceso a internet en tu red de prueba y confirma que el panel local responde y un sitio público no carga.
+4. Repite desde la luz apagada y el sensor cerrado.
+5. Restablece internet, repite y registra equipos, firmware y tres resultados.
 
 ## Protocolos que refuerzan la seguridad
 
-Para crear un ecosistema doméstico inteligente protegido, elige dispositivos que utilicen **protocolos de comunicación seguros**:
+### Z-Wave {#z-wave-una-fortaleza-de-cifrado}
 
-### Z-Wave: una fortaleza de cifrado
+Z-Wave S2 usa AES-128. Haz coincidir las regiones de radio, comprueba la clase de seguridad tras emparejar y vigila las pilas.
 
-**Z-Wave** es un protocolo de comunicación inalámbrica que prioriza la seguridad y la fiabilidad. Su cifrado robusto y amplia cobertura lo hacen adecuado para viviendas grandes.
+### Zigbee {#zigbee-una-malla-segura}
 
-Ventajas:
-- Cifrado AES de 128 bits para una seguridad sólida
-- Bajo consumo para prolongar la duración de la batería
-
-### Zigbee: una malla segura
-
-**Zigbee** destaca entre los protocolos para dispositivos inteligentes por su interoperabilidad y seguridad. El cifrado avanzado y la topología de red en malla facilitan una transmisión de datos segura y fluida.
-
-Ventajas:
-- Marco de seguridad avanzado que protege la confidencialidad de los datos
-- Red en malla para ampliar la cobertura y la fiabilidad
+Zigbee usa AES-128 y una malla de dispositivos que enrutan. Cierra la admisión tras emparejar y prueba la cobertura en el lugar de uso.
 
 ## En conclusión
 
-La seguridad del hogar inteligente es fundamental en la vida moderna. Los **centros y controladores seguros** de Amazon ponen la protección en primer plano. Si eliges dispositivos con protocolos de comunicación seguros y que cumplan las normas gubernamentales, podrás integrar la automatización en tu vida sin poner en riesgo tu seguridad.
+Elige los equipos según tus dispositivos y reglas. Comprueba el resultado local antes de ampliar la instalación.
 
 ______
 
 ## Referencias
 
 1. [Amazon Echo (4th Gen)](https://amzn.to/43RJndY)
-2. [Ring Alarm 5-Piece Kit](https://amzn.to/3OFKRU0)
+2. [Paquete de seis sensores Ring para puertas y ventanas](https://amzn.to/3OFKRU0)
 3. [Samsung SmartThings](https://amzn.to/4576RN0)
 4. [Hubitat Home Automation Hub](https://amzn.to/47aa14B)
-5. [Tecnología Z-Wave](https://www.z-wave.com/learn)
-6. [Zigbee Alliance](https://www.zigbeealliance.org/)
+5. [Tecnología Z-Wave](https://z-wavealliance.org/z-wave-specifications/)
+6. [Zigbee Alliance](https://csa-iot.org/all-solutions/zigbee/)
