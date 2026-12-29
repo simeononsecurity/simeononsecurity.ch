@@ -1,88 +1,58 @@
 # Inline Image Strategy — Breaking Up Walls of Text
 
-This rule documents when, where, and how to add inline images to existing articles
-and new content on this site. The goal is to prevent walls of text and give readers
-a visual anchor every 400 words or fewer.
+Use these workflows for new and existing articles.
 
-Use [sos-content-media](../.agents/skills/sos-content-media/SKILL.md) for an
-inline media inventory or batch. Use
-[sos-inline-concepts](../.agents/skills/sos-inline-concepts/SKILL.md) for a
-concept illustration, or
-[sos-inline-evidence](../.agents/skills/sos-inline-evidence/SKILL.md) for a
-sourced screenshot, photo, or diagram tied to a claim.
-
-Use [sos-content-rights-and-attribution](../.agents/skills/sos-content-rights-and-attribution/SKILL.md)
-when reusing external or contributed material. Verify permission for the
-intended use and preserve the required credit in the rendered output.
-
-Use [sos-media-evidence-review](../.agents/skills/sos-media-evidence-review/SKILL.md)
-for an independent check of a visual against its source and accompanying claim.
-
----
+- [sos-content-media](../.agents/skills/sos-content-media/SKILL.md) for inline inventories and batches
+- [sos-inline-concepts](../.agents/skills/sos-inline-concepts/SKILL.md) for concept illustrations
+- [sos-inline-evidence](../.agents/skills/sos-inline-evidence/SKILL.md) for sourced screenshots, photos and diagrams supporting claims
+- [sos-content-rights-and-attribution](../.agents/skills/sos-content-rights-and-attribution/SKILL.md) for external or contributed material. Verify permission for intended use and required credit in rendered output.
+- [sos-media-evidence-review](../.agents/skills/sos-media-evidence-review/SKILL.md) for independent comparison of visuals to sources and claims
 
 ## The Core Rule: No 400-Word Desert
 
-Per `.clinerules/03-content-writing-style.md`: any stretch of 400 words or more
-without a `{{< figure >}}`, `{{< youtube >}}`, table, or code block is a wall.
-Break it up.
+Under `.clinerules/03-content-writing-style.md`, break up any stretch of
+400 words or more without a `{{< figure >}}`, `{{< youtube >}}`, table or code
+block. After drafting or auditing, scan from each `##` to the next `##`.
+Add a `{{< figure >}}` for prose over 400 words without a visual break.
 
-**Quick scan method**: after drafting or auditing an article, search for `##`
-headings that have no visual element before the next `##`. If the prose between
-two headings is more than 400 words with no visual element, add a `{{< figure >}}`.
-
-The word limit is a backstop. Scan the rendered body at desktop and phone widths.
-Check adjacent paragraphs, long lists, and tables with wrapped cells. Break up a
-dense stretch with a task heading, shorter paragraphs, a useful list, or a figure
-at the point where a reader needs the visual. A heading or table in the source
-alone does not establish a readable break in the rendered page.
-
----
+Check desktop and phone renders even below 400 words. Adjacent paragraphs,
+long lists and wrapped table cells sometimes look dense despite source headings
+or tables. Use task headings, shorter paragraphs, useful lists or a figure
+where readers need a visual.
 
 ## When to Add an Inline Image
 
-Add a `{{< figure >}}` at a section break when any of these are true:
+Add a `{{< figure >}}` at a section break for these cases.
 
-- **Concept is structural** — a system has components, layers, or a flow that a
-  diagram communicates faster than text. Example: a surveillance camera capturing
-  three simultaneous signal types (plate, Bluetooth, TPMS).
-- **Comparison exists** — two versions, two modes, or two states that benefit from
-  a side-by-side visual. Example: Proxmox VE 8 vs VE 9 component versions.
-- **Process has steps** — an upgrade path, installation flow, or decision tree.
-- **Abstract concept needs grounding** — a policy argument, legal framework, or
-  threat model that benefits from a summary diagram.
-- **400-word rule triggered** — any section that exceeds the word limit with no
-  other visual break.
+- **Structure.** Show components, layers or flows faster than prose, such as a
+  surveillance camera capturing plate, Bluetooth and TPMS signals simultaneously.
+- **Comparison.** Show versions, modes or states side by side when useful,
+  such as Proxmox VE 8 vs VE 9 component versions.
+- **Process.** Show upgrade paths, installation steps or decision trees.
+- **Abstract relationships.** Summarize policy arguments, legal frameworks
+  or threat models when diagrams clarify them.
+- **400-word limit.** Illustrate the preceding section when over the limit
+  without another visual break. Never use filler such as a vaguely relevant,
+  captionless stock photo.
 
-Do not add a figure just to fill space. The image must illustrate the section it
-follows. A caption-less stock photo that vaguely relates to the topic is worse than
-no image.
+**Practical guides.** Before drafting, map figures to the worked example.
+Draw equipment paths, decisions, before-and-after states or work sequences
+where relationships guide action. Match names, values and directions in
+prose and figures. Identify hypothetical examples in captions. Use
+[sos-graphs](../.agents/skills/sos-graphs/SKILL.md) for labeled diagrams.
 
-For a practical guide, map figures to the worked example before drafting. Draw
-the equipment path, decision branches, before-and-after states, or work sequence
-where seeing the relationship helps the reader act. Use the same names, values,
-and directions in the prose and figure. Label hypothetical examples in captions
-and explain the key relationship in nearby text. Use
-[sos-graphs](../.agents/skills/sos-graphs/SKILL.md) for a labeled diagram.
-
-For a complex deployment, plan distinct diagrams for the overall topology and
-the paths readers must trace during implementation or recovery. A branch guide
-with a campus connection might need separate WAN, closet cabling, admission, and
-failover figures. Build each from the worked example. Keep the pilot diagram
-beside the pilot instructions.
-
-Keep diagrams inline when the labels are readable at phone width. Pair each
-with nearby text for the key relationship and skip a separate enlargement link
-when the inline diagram already serves the reader.
-
----
+**Complex deployments.** Plan distinct diagrams for topology and the paths
+readers trace during implementation or recovery. Build from the worked example.
+A branch guide with a campus connection might
+need distinct WAN, closet cabling, admission and failover figures. Keep the
+pilot diagram beside pilot instructions.
 
 ## Where to Place the Figure
 
-Place the figure after the paragraph or steps it illustrates. Use a section
-break or a natural pause within a longer section. Keep the figure and the
-instructions it explains close enough to compare on a phone.
-
-Preferred placement patterns:
+Place each figure after the paragraph or steps illustrated, at a break or
+natural pause close enough for phone comparison. Explain the key relationship
+in nearby text. When phone readers see labels clearly, keep diagrams inline
+and skip redundant enlargement links. Prefer this placement.
 
 ```markdown
 ## Section Title
@@ -103,18 +73,14 @@ section around distinct tasks where useful.
 
 ## How to Name Image Files
 
-Image files live in the page bundle directory alongside `index.en.md`.
+Store images beside `index.en.md` in the bundle. Use lowercase hyphenated
+slugs under 60 characters without spaces, underscores or capitals. Describe
+the image unambiguously (`flock-tpms-bluetooth-surveillance.webp` over
+`image1.webp`). Use `.webp` for all AI output, the generator's format. Never reuse
+article slugs, which collide with cover names in `assets/img/cover/`.
 
-**Naming rules:**
-- Lowercase, hyphenated slug. No spaces, no underscores, no uppercase.
-- Descriptive enough that the filename alone tells you what the image shows.
-  `flock-tpms-bluetooth-surveillance.webp` is good. `image1.webp` is not.
-- Use `.webp` extension for all AI-generated images (the generator outputs WebP).
-- Keep names under 60 characters.
-- Do not reuse the article slug as the image name — that collides with the cover
-  image naming in `assets/img/cover/`.
+**Good examples**
 
-**Examples of good names:**
 - `rayhunter-heuristics-overview.webp`
 - `proxmox-ve-8-to-9-component-changes.webp`
 - `flock-tpms-bluetooth-surveillance.webp`
@@ -137,26 +103,23 @@ Always use the site shortcode. Never use raw `![alt](src)` or `<img>` tags.
 {{< figure src="descriptive-name.webp" alt="Plain-English description" caption="One-line caption that adds context the surrounding prose does not already provide" >}}
 ```
 
-`alt` text rules:
-- Describe what is visually present, not what the image is called.
-- Start with a noun phrase: "Diagram showing...", "Screenshot of...", "Chart comparing..."
-- 10–25 words is the target range.
-- Do not repeat the surrounding heading or caption word-for-word.
-
-`caption` rules:
-- Use a caption only when it adds information the alt text and prose do not cover.
-- One sentence. No period at the end.
-- Skip the caption if the surrounding prose already explains the image fully.
-
----
+- **Alternative text.** Describe visible content in `alt`, beyond the image
+  name. Start with a noun phrase ("Diagram showing...", "Screenshot of...",
+  "Chart comparing..."). Aim for 10–25 words. Never copy a heading or caption
+  verbatim.
+- **Caption.** Add `caption` only for information missing from both prose
+  and alt text. Use one sentence without a final period. Skip if prose fully
+  explains the image.
 
 ## Generating Missing Images
 
-For a generated chart, graph, table image or data-point graphic, use the data workflow in [the visual design rule](21-visual-design.md). Render the actual values or relationships, typeset the copyright inside the image, and check its readability at article width.
+For generated charts, graphs, table images or data-point graphics, follow
+[the visual design rule](21-visual-design.md) data workflow. Render actual
+values or relationships. Typeset copyright inside the image. Verify readability
+at article width.
 
-When you add a `{{< figure src="new-image.webp" ... >}}` and the file does not
-exist on disk, the AI pipeline in `tools/generate_cover_images.py` will generate
-it automatically.
+For a missing `{{< figure src="new-image.webp" ... >}}` asset,
+`tools/generate_cover_images.py` generates the file automatically when run.
 
 ### Run the generator
 
@@ -174,70 +137,58 @@ nohup .venv/bin/python tools/generate_cover_images.py \
 tail -f /tmp/inline_gen.log
 ```
 
-The script reads 700 chars of surrounding text around each missing image reference
-to generate a contextually accurate prompt. The closer the `{{< figure >}}` is to
-the content it illustrates, the better the generated image will be.
+Keep `{{< figure >}}` close to relevant content. The script uses 700
+surrounding characters to build the prompt.
 
 ### How the generator finds images to create
 
-The generator scans every `{{< figure >}}` and `![](...)` reference. If the target
-file does not exist in the page bundle, `static/`, or `assets/`, it generates one.
-
-It respects stem-matching: if `foo.png` exists, a reference to `foo.webp` or
-`foo.jpg` will NOT trigger a new generation (the same-stem file satisfies it).
-See `.clinerules/10-cover-image-generation.md` for the full stem-matching details.
+The generator scans all `{{< figure >}}` and `![](...)` references. Generate
+only for files absent from the bundle, `static/` and `assets/`. Existing
+`foo.png` suppresses generation for `foo.webp` or `foo.jpg`. See
+`.clinerules/10-cover-image-generation.md` for stem matching.
 
 ### After generation
 
-Images are saved to the page bundle directory alongside `index.en.md`. Verify them
-visually before committing. If an image is off-topic or contains unsupported claims,
-replace its exact asset through the controlled regeneration procedure in
-`10-cover-image-generation.md`. The `--force` flag does not overwrite existing images.
-Update the alt text to match the replacement and inspect it again.
-
----
+Inspect images beside `index.en.md` visually before commit. For irrelevant
+artwork or unsupported claims, replace only the exact asset following
+`10-cover-image-generation.md`. The `--force` flag never overwrites existing
+images. Match alt text to the replacement and inspect again.
 
 ## Auditing an Existing Article for Walls of Text
 
-Use this checklist when auditing any article:
-
 1. Open the article.
-2. Scan the rendered body on desktop and a phone-sized viewport. Record the
-   section and location of each visually dense stretch. Use the word count to
-   find candidates, then inspect the actual layout.
-3. Split text at changes in reader task and walk through each procedure. Identify
-   places where a diagram would make the next decision or action clearer.
-4. Draw or source each relevant figure, give the file a descriptive name, and
-   insert the figure shortcode near the step or example. Check captions,
-   alternatives, labels, and reading order at article width.
-5. Commit article changes and their images together.
-
----
+2. Locate candidates by word count. Check actual desktop and phone layouts.
+   Record each dense stretch by section and position.
+3. Split text at task changes. Walk each procedure to identify decisions
+   or actions a diagram would clarify.
+4. Draw or source each figure. Name descriptively. Insert the shortcode near
+   the step or example. Check captions, alternatives, labels and reading order
+   at article width.
+5. Commit text and images together.
 
 ## Repeatable Media Audit
 
-Run the read-only checker on explicit page paths before and after media work:
+Run the read-only checker on explicit page paths before and after media work.
 
 ```bash
 .venv/bin/python tools/check_content_media.py --require-cover content/articles/<slug>/index.en.md
 ```
 
-Dependencies are declared in `tools/requirements.txt`. The checker parses YAML,
-checks cover and figure alt text, resolves exact local references, and decodes
-raster files with Pillow. Same-stem alternatives are repair suggestions, not a
-passing result. Fenced examples and HTML comments are excluded. Remote images and
-non-raster files are listed for manual verification; they are not fetched.
+`tools/requirements.txt` lists dependencies. The checker parses YAML,
+checks cover and figure alt text, resolves exact local paths and decodes
+rasters with Pillow. Same-stem alternatives suggest repairs but fail the check.
+The checker skips fenced examples and HTML comments and lists remote images
+and non-rasters for manual review without fetching them.
 
-Use `--generated` only when every selected local raster comes from the current
-2048×1152 WebP generation pipeline. Do not impose that size on source photographs
-or legacy artwork. The checker does not replace visual review, a full Markdown
-parser, external-link verification, or rendered Hugo path checks.
+Use `--generated` only if all selected local rasters come from the current
+2048×1152 WebP pipeline. Exempt source photos and legacy artwork from this size.
+The checker substitutes for neither visual review nor full Markdown parsing.
+Verify external links and rendered Hugo paths separately.
 
 ## Git Workflow
 
-Commit article changes and generated images together. Do not commit a `{{< figure >}}`
-reference without the corresponding image file in the same commit — that creates a
-broken reference in the build.
+Commit article changes and generated files together. A `{{< figure >}}`
+reference without its image in the same commit breaks the build reference.
 
 ```bash
 git add content/articles/<slug>/index.en.md
@@ -245,30 +196,25 @@ git add content/articles/<slug>/*.webp
 git commit -m "content(<slug>): add inline images to break wall-of-text sections"
 ```
 
-If multiple articles are updated in one session, group the commit by article or by
-batch if all images were generated in a single pipeline run.
-
----
+For multiple articles, commit per article or by batch if one pipeline run
+generated all images.
 
 ## When NOT to Add an Image
 
-- A table or figure already explains the same relationship at article width.
-- The section is a code-heavy tutorial with multiple fenced blocks — code blocks
-  count as visual breaks.
-- The section reads clearly on a phone and presents no relationship or step
-  that a diagram would clarify.
-- The concept is purely textual (a policy argument, a list of references) with no
-  structural component a diagram would illuminate.
-- The article already has a `{{< youtube >}}` embed covering the same concept.
+Skip figures in these cases.
 
-One well-placed image per section is the target. Do not add multiple figures to a
-single `##` section unless each image illustrates a genuinely different sub-concept.
+- A table or figure already explains the relationship at article width.
+- A code-heavy tutorial already has multiple fenced blocks as visual breaks.
+- The section reads clearly on phones with no step or relationship to clarify.
+- Pure text such as a policy argument or references has no useful diagram structure.
+- A `{{< youtube >}}` embed covers the same concept.
 
----
+Target one well-placed image per section. Use multiple figures under one
+`##` only for genuinely distinct concepts.
 
 ## Summary Checklist
 
-Before publishing any article audit pass:
+Check each item before publishing an audited article.
 
 - [ ] Every `##` section checked for 400-word deserts
 - [ ] Rendered body scanned at desktop and phone widths, including short dense sections

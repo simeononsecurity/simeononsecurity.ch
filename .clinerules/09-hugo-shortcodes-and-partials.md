@@ -1,37 +1,28 @@
 # Hugo Shortcodes and Partials Reference
 
-This rule documents every shortcode in `layouts/shortcodes/` and the notable partials in
-`layouts/partials/` that content authors need to know about. Always use these instead of raw
-HTML in content files. Rule `04-article-front-matter-and-media.md` covers `figure` and `youtube`
-in detail; this file covers the full inventory.
+Use shortcodes from `layouts/shortcodes/` in content. Never write raw HTML.
+This inventory also covers key template partials in `layouts/partials/`.
+See `04-article-front-matter-and-media.md` for `figure` and `youtube` details.
 
-Use [Hugo layout changes](../.agents/skills/sos-hugo-layout-changes/SKILL.md)
-to trace the active template and verify changes to shared partials and layouts.
-Use [sos-hugo-output-review](../.agents/skills/sos-hugo-output-review/SKILL.md)
-for an independent review of rendered output from an assigned revision.
-
----
+- [Hugo layout changes](../.agents/skills/sos-hugo-layout-changes/SKILL.md) traces active templates and verifies shared partial and layout changes.
+- [sos-hugo-output-review](../.agents/skills/sos-hugo-output-review/SKILL.md) covers independent rendered review of an assigned revision.
 
 ## Hugo Architecture Quick Reference
 
-Hugo is a static site generator. Key rules that affect content authoring:
+Hugo generates static pages. Map every URL to a `content/` file or directory.
 
-- Every URL must correspond to a file or directory in the `content/` tree.
-- A file named `index.md` in a directory marks it as a **leaf bundle** (single page). Hugo
-  will not process other Markdown files in that directory.
-- A file named `_index.md` in a directory adds user content to Hugo's auto-generated **list
-  page** for that directory.
-- Templates are selected by content type and location. A file at `content/blog/post.md` uses
-  `layouts/blog/single.html` before falling back to `layouts/_default/single.html`.
-- The project `layouts/` directory overrides the theme. To customize any theme partial, copy
-  it to `layouts/partials/` and edit the copy. The theme files are never modified directly.
-- `draft: true` in front matter causes Hugo to silently skip the file. Remove this line in
-  production content.
-- Embedded HTML in Markdown is only passed through if `markup.goldmark.renderer.unsafe = true`
-  is set in the site config. Use shortcodes instead of raw HTML to avoid this requirement.
-- In Japanese and Chinese Markdown, follow a closing `**` with a space or sentence
-  punctuation when the bold span ends in punctuation such as `）` before a word.
-  Inspect rendered article text for `<strong>` and literal asterisks.
+- **Bundles.** `index.md` creates a single-page leaf bundle. Hugo skips other
+  Markdown files there. `_index.md` adds content to the generated directory list.
+- **Lookup.** Type and location determine templates. For `content/blog/post.md`,
+  Hugo tries `layouts/blog/single.html` before `layouts/_default/single.html`.
+- **Overrides.** Project `layouts/` overrides the theme. Copy theme partials to
+  `layouts/partials/` and edit the copies. Never modify theme files directly.
+- **Publishing.** Remove `draft: true` from production front matter. Hugo silently
+  skips drafts. Raw Markdown HTML requires `markup.goldmark.renderer.unsafe = true`
+  in site config. Use shortcodes instead.
+- **Japanese and Chinese.** If bold text ends in punctuation such as `）` before
+  a word, follow closing `**` with a space or sentence punctuation. Check
+  rendered text for `<strong>` and literal asterisks.
 
 ### Section pagination and article list schema
 
@@ -45,18 +36,25 @@ page in the `config/language/en/config_alt.toml` build for
 `simeononsecurity.com`. Follow [rule 22](22-seo-metadata-and-structured-markup.md)
 for markup and [rule 27](27-web-quality-and-lighthouse.md) for browser audits.
 
----
+## Hugo Content File Conventions for This Site
+
+- Store all content in `content/`. Use `content/articles/<slug>/index.en.md`
+  for articles and `content/guides/<slug>/index.en.md` for guides.
+- Place images beside `index.en.md`. Reference bundle-relative bare filenames
+  in `{{< figure >}}`.
+- Set `toc: true` above 1,500 words. Hugo builds the TOC from `##` and `###`.
+- Put `<!--more-->` after the first two to three sentences to set list summaries.
+- Remove `draft: true` before publishing. Hugo silently skips drafts.
+- Update `lastmod:` on article revisions for “Last updated”.
+- `layout:` selects a template. Quiz pages use `layout: "<exam>_quiz"` for
+  quiz section templates. Omit `layout` on ordinary articles and guides.
 
 ## Shortcodes Available to Content Authors
 
-Shortcodes live in `layouts/shortcodes/`. Use them in Markdown with
-`{{< shortcode-name param="value" >}}` or the inner-content form
-`{{< shortcode-name >}}inner content{{< /shortcode-name >}}`.
-
-The `{{< >}}` delimiter passes inner content as raw HTML. The `{{% %}}` delimiter parses
-inner content as Markdown before passing it to the template. Use `{{< >}}` for most cases.
-
----
+Invoke `layouts/shortcodes/` in Markdown with `{{< shortcode-name param="value" >}}`
+or `{{< shortcode-name >}}inner content{{< /shortcode-name >}}`.
+`{{< >}}` passes inner content as raw HTML. Use `{{% %}}` to parse inner
+Markdown before passing content to the template. Default to `{{< >}}`.
 
 ### `figure` — Images with schema and smart link handling
 
@@ -68,51 +66,41 @@ inner content as Markdown before passing it to the template. Use `{{< >}}` for m
 {{< figure src="filename.webp" alt="Alt text" link="https://amzn.to/XXXXX" >}}
 ```
 
-Parameters:
-- `src` — bare filename resolves relative to the page bundle. Full `https://` URL used as-is.
-- `alt` — **required**. Always write descriptive alt text for accessibility and SEO.
-- `caption` — visible caption under the image. Supports Markdown.
-- `link` — wraps the image in an anchor. The shortcode auto-selects `rel`:
-  - Known affiliate domains (Amazon, `amzn.to`, etc.) → `rel="nofollow noopener external sponsored"`
-  - Generic external links → `rel="noopener external"`
-  - Internal simeononsecurity.com links → `rel="follow me"`
-- `title` — rendered as an `<h4>` in the figcaption.
-- `attr` / `attrlink` — attribution text and link in the caption.
-- `credit` — source credit for third-party image metadata. Pair with `attr` and
-  `attrlink` for visible attribution. Credited figures omit the default site
-  creator, copyright, and licensing claims. Image `contentUrl` uses the resolved
-  `src`, independently of an optional click-through `link`.
-- `width`, `height` — pass through to the `<img>` tag.
-- `loading="eager"` — opt in only for a figure actually above the fold; the default
-  remains native lazy loading with low fetch priority.
-- `class` — CSS class on the `<figure>` element.
+- `src` accepts a bundle-relative filename or unchanged full `https://` URL.
+  Never write raw `<img>` tags in content.
+- `alt` requires descriptive text for accessibility and SEO.
+- `caption` supports Markdown below the image. `title` adds an `<h4>` in figcaption.
+- `attr` / `attrlink` show attribution text and link. Pair third-party metadata
+  `credit` with `attr` and `attrlink` for visible credit. Credited figures omit
+  default site creator, copyright and license claims.
+- `link` wraps the image in an anchor with automatic `rel`. Image `contentUrl`
+  uses resolved `src` independently of optional click-through `link`.
+  - Known affiliates (Amazon, `amzn.to`, etc.) use `rel="nofollow noopener external sponsored"`.
+  - Other external links use `rel="noopener external"`.
+  - Internal simeononsecurity.com links use `rel="follow me"`.
+- `class` styles `<figure>`. `width` and `height` pass through to `<img>`.
+- Use `loading="eager"` only above the fold. Defaults are native
+  `loading="lazy"` and `fetchpriority="low"`.
 
-The shortcode also emits `ImageObject` JSON-LD schema and sets `loading="lazy"` and
-`fetchpriority="low"` automatically. Local page-bundle WebP/JPEG/PNG figures have a
-responsive WebP `srcset` (320/480/800/1280/1600 px, no upscaling), `sizes` matched to
-the article column, and intrinsic dimensions unless explicitly supplied. Their real
-`src` and `ImageObject.contentUrl` remain intact for search and no-JS fallback.
-Remote images, SVGs and animations keep their original URL and are not resized.
-SVG page resources also do not support `.Width`/`.Height` in Hugo 0.163.3;
-only infer intrinsic dimensions for processable rasters (a shared-template build
-caught this when a certification badge SVG hit the figure shortcode).
-Never use raw `<img>` tags in content files.
+**Sources.** Prefer descriptive `.webp` names (`cluster-overview.webp` over
+`image1.png`). Aim for 900–1200 px wide diagrams, 1400–1800 px screenshots and
+1600–2000 px hero/cover images.
 
-For a bundle-local image, resolve the page resource with `.Page.Resources.GetMatch` and use
-the resource's `.RelPermalink` for both the rendered `img src` and `ImageObject.contentUrl`.
-Translated page bundles inherit shared resources, which Hugo emits under the default-language
-path. Do not construct a bundle image URL by appending the filename to `.Page.Permalink`, since
-that creates a locale-prefixed path where no shared resource is emitted. Keep remote and
-root-relative `src` values on their existing URL paths. Verify a translated render and the
-resource's emitted path after changing this shortcode.
+**Responsive output.** The shortcode emits `ImageObject` JSON-LD. Local bundle
+WebP/JPEG/PNG figures receive WebP `srcset` (320/480/800/1280/1600 px, no
+upscaling), article-column `sizes` and intrinsic dimensions unless supplied.
+Keep real `src` and `ImageObject.contentUrl` for search and no-JS fallback.
+Keep remote images, SVGs and animations at original URLs without resizing.
+Infer dimensions only for processable rasters. Hugo 0.163.3 SVG page resources
+lack `.Width`/`.Height`, as a certification badge SVG revealed during a
+shared-template build.
 
-**Image sizing guidelines:**
-- Diagrams: 900–1200 px wide
-- Screenshots: 1400–1800 px wide
-- Hero/cover images: 1600–2000 px wide
-- Prefer `.webp` format. Name images descriptively: `cluster-overview.webp`, not `image1.png`.
-
----
+**Translated bundles.** Resolve local resources with `.Page.Resources.GetMatch`.
+Use each `.RelPermalink` for both `img src` and `ImageObject.contentUrl`.
+Hugo emits inherited shared resources under the default language. Appending
+filenames to `.Page.Permalink` creates missing locale-prefixed paths. Preserve
+remote and root-relative `src` paths. After shortcode edits verify translated
+output and the emitted resource path.
 
 ### `youtube` — Embedded YouTube video with schema
 
@@ -123,16 +111,11 @@ resource's emitted path after changing this shortcode.
 {{< youtube id="6XqYB1J1vQY" playlistid="PLBQ_gEkQNRZLSWCk7Z0PnwGVBhiKRBugw" >}}
 ```
 
-Parameters:
-- `id` — **required**. Always use the named `id=` parameter form. Never use positional syntax.
-- `playlistid` — optional, to play within a playlist.
-- `autoplay` — optional, set to `"true"` to autoplay.
-- `title`, `description`, `class` — optional metadata and styling.
-
-The shortcode uses the privacy-friendly `lite-youtube` web component and emits `VideoObject`
-and `LearningResource` JSON-LD schema.
-
----
+Always pass `id` by name (`id=`), never by position. Optional parameters
+include `playlistid` for playlist playback, `autoplay` set to `"true"` for
+autoplay and `title`, `description`, `class` for metadata and styling.
+The privacy-friendly `lite-youtube` component accompanies `VideoObject`
+and `LearningResource` JSON-LD. Check the privacy defaults below.
 
 ### `button` — Call-to-action link button
 
@@ -146,31 +129,22 @@ and `LearningResource` JSON-LD schema.
 {{< /button >}}
 ```
 
-Parameters:
-- `href` — external URL. Opens in a new tab. Auto-detects affiliate links and applies
-  `rel="nofollow noopener external sponsored"` for known affiliate domains.
-- `relref` — internal page path. Resolved via Hugo's `relref` function.
-- `description` — optional short description rendered below the button.
-- `class` — optional additional CSS class.
-
-The button emits `WebPage` schema with `name` and `url`. Link handling mirrors `figure`:
-internal links get `rel="follow"`, affiliate links get sponsored rel, other external links
-get `rel="noopener external"`.
-
----
+- `href` opens external URLs in a new tab. As with `figure`, known affiliates
+  automatically get `rel="nofollow noopener external sponsored"`, other external
+  links `rel="noopener external"`.
+- `relref` resolves internal paths via Hugo's `relref` and sets `rel="follow"`.
+- Optional `description` appears below the button. Optional `class` adds a CSS class.
+- Buttons emit `WebPage` schema with `name` and `url`.
 
 ### `centerbutton` — Horizontally centered call-to-action button
 
-Identical to `button` but wraps the output in `<center>`. Use this for standalone CTAs that
-should sit centered on the page rather than inline with text.
+Use for standalone centered CTAs. This wraps identical `button` output in `<center>`.
 
 ```
 {{< centerbutton href="https://amzn.to/XXXXX" >}}
   Buy on Amazon
 {{< /centerbutton >}}
 ```
-
----
 
 ### `gist` — Embed a GitHub Gist
 
@@ -180,8 +154,6 @@ should sit centered on the page rather than inline with text.
 ```
 
 Positional parameters: `username`, `gist-id`, optional filename.
-
----
 
 ### `highlight` — Syntax-highlighted code with options
 
@@ -195,29 +167,24 @@ def hello():
 Use fenced code blocks (` ```python`) in most cases. Reserve `highlight` for when you need
 line numbers (`linenos=table`) or line highlighting (`hl_lines=`).
 
----
-
 ### `readfile` — Include a file's raw content
 
 ```
 {{< readfile "/static/scripts/example.sh" >}}
 ```
 
-Single positional parameter: path relative to the project root. The file content is output
-as raw HTML. Use for embedding shared scripts or config snippets from `static/`.
+Pass one positional project-root-relative path. Embed shared scripts or
+configuration from `static/` as raw HTML.
 
 ### Review-only interactive article embeds
 
-When an article needs an interactive prototype for review, keep the source beside the
-article in its leaf bundle and use a dedicated shortcode which reads that bundle file with
-`readFile`. Embed the source in a sandboxed `data:` iframe. Keep the article `draft: true`
-while the review remains unpublished. Do not point an article at a local `file:` URL.
+Keep the prototype beside the article in its leaf bundle. Read the file via
+`readFile` in a dedicated shortcode. Embed in a sandboxed `data:` iframe.
+Keep `draft: true` during unpublished review. Never link to local `file:` URLs.
 
-Hugo's minifier might rewrite a base64 data URL as percent-encoded HTML. Inspect both the
-unminified and minified output, decode the iframe payload, and confirm the expected controls,
-data, and executable script remain present.
-
----
+Hugo minification sometimes converts base64 data URLs to percent-encoded HTML.
+Decode iframe payloads from both unminified and minified output. Confirm
+controls, data and executable script survive.
 
 ### `ref` / `relref` — Resolve internal page URLs
 
@@ -226,11 +193,9 @@ data, and executable script remain present.
 [Link text]({{< relref "/guides/setup/" >}})
 ```
 
-`ref` returns the absolute URL. `relref` returns the URL relative to the current page.
-Use these only when you need to verify at build time that the target page exists. For most
-internal links, a plain root-relative Markdown link (`[text](/path/to/page/)`) is simpler.
-
----
+Use only for build-time target checks. `ref` returns an absolute URL and
+`relref` a current-page-relative URL. Normally use root-relative Markdown
+(`[text](/path/to/page/)`).
 
 ### `twitter` / `twitter_simple` — Embed a tweet
 
@@ -241,16 +206,12 @@ internal links, a plain root-relative Markdown link (`[text](/path/to/page/)`) i
 
 `twitter_simple` omits the extra JS and renders a lighter embed.
 
----
-
 ### `instagram` / `instagram_simple` — Embed an Instagram post
 
 ```
 {{< instagram shortcode >}}
 {{< instagram_simple shortcode >}}
 ```
-
----
 
 ### `vimeo` / `vimeo_simple` — Embed a Vimeo video
 
@@ -259,8 +220,6 @@ internal links, a plain root-relative Markdown link (`[text](/path/to/page/)`) i
 {{< vimeo_simple 146022717 >}}
 ```
 
----
-
 ### `param` — Output a site or page parameter
 
 ```
@@ -268,8 +227,6 @@ internal links, a plain root-relative Markdown link (`[text](/path/to/page/)`) i
 ```
 
 Outputs the value of a named front matter or site parameter.
-
----
 
 ### `jobsdate` — Output authored dates for job listings
 
@@ -284,44 +241,63 @@ use the site build date to renew listings. Keep `datePosted` in
 expiration date only when a real deadline exists. Verify both listings' visible
 dates, JSON-LD, and the role fragment links in rendered HTML.
 
----
-
 ### `inarticle-dark` — In-article ad slot (currently disabled)
 
 ```
 {{< inarticle-dark >}}
 ```
 
-The corresponding partial is commented out. This renders nothing. Do not add it to new
-articles. Ad placement is handled automatically by layouts.
-
----
+The commented-out partial renders nothing. Layouts place ads automatically.
+Never add this shortcode to new articles.
 
 ### AMP shortcodes — AMP-compatible embeds
 
-These shortcodes exist for AMP page variants and are rarely needed in standard content:
+Use only in AMP variants.
 
-- `{{< amp-adsense >}}` — AdSense in AMP context
-- `{{< amp-gif src="..." >}}` — GIF in AMP context
-- `{{< amp-iframe src="..." >}}` — iframe in AMP context
-- `{{< amp-image src="..." >}}` — image in AMP context
-- `{{< amp-video src="..." >}}` — video in AMP context
-
-Do not use these in standard (non-AMP) content pages.
-
----
+- `{{< amp-adsense >}}` embeds AdSense.
+- `{{< amp-gif src="..." >}}` embeds a GIF.
+- `{{< amp-iframe src="..." >}}` embeds an iframe.
+- `{{< amp-image src="..." >}}` embeds an image.
+- `{{< amp-video src="..." >}}` embeds a video.
 
 ### `__h_simple_assets` — Internal theme helper (do not use)
 
-This shortcode is an internal theme utility. Do not call it from content files.
+Never call this theme utility from content.
 
----
+## YouTube Privacy Defaults and Explicit Embeds
+
+Use [sos-third-party-integrations](../.agents/skills/sos-third-party-integrations/SKILL.md)
+when checking requests on page load or player activation.
+
+`config/_default/privacy.toml` sets `[privacy.youtube] disable = true`. Ordinary
+YouTube shortcodes therefore render no player. For an explicitly requested embed,
+opt in per shortcode. Leave global privacy unchanged.
+
+```text
+{{< youtube id="VIDEO_ID" enable="true" title="Actual video title" uploadDate="VERIFIED_ISO_DATE" >}}
+```
+
+- **Scope.** `enable="true"` overrides global disable for one instance.
+  Respect `privacyEnhanced` and its privacy-enhanced host when configured.
+  Disabled instances emit neither loader nor player. Keep a watch link in
+  the article. The no-JavaScript fallback also uses the normal watch URL.
+- **Loading.** Players load on click. `autoload="true"` opts into
+  intersection-triggered iframe loading. In lite-youtube 1.5.0, presence alone
+  enables `nocookie` and `autoload`. Omit false attributes because
+  `nocookie="false"` and `autoload="false"` still enable them.
+  Without `yieldToMain`, the loader falls back to direct loading.
+- **Metadata.** Interpolate `title` into `videotitle`. Never emit literal
+  `$title`. Use verified video metadata for optional `uploadDate`. Omit unknown
+  dates. Never substitute article publication dates.
+- **Verify.** With global disable, build and test an enabled instance and an
+  ordinary shortcode. Require `<lite-youtube videoid=...>` for the requested
+  video. A bare ID or loader URL proves nothing about playback. Check rendered
+  title, privacy attribute, absence of automatic loading and VideoObject date
+  accuracy.
 
 ## Notable Partials (for layout authors, not content authors)
 
-Partials live in `layouts/partials/`. They are called from templates, not from content
-Markdown. Content authors do not call partials directly. This section is reference for
-when modifying templates.
+Call `layouts/partials/` only from templates, never from content Markdown.
 
 ### Ad partials (`layouts/partials/ads/`)
 
@@ -391,145 +367,141 @@ sprite URL on an English and a translated article.
 
 ### Curated free-course CTAs
 
-Set `course_landing: true` and a curated `course_keywords` list on each English course landing
-page. The shared `course-cta.html` partial compares each keyword with English article tags
-using a case-insensitive substring match. Keep keywords specific and at least four characters
-long. The partial renders one free-course CTA after the article body only when exactly one
-course matches. Zero or multiple matching courses produce no CTA. Add the partial to the
-project override at `layouts/_default/single.html` immediately after `.Content`. Copy the theme
-template before changing its layout. Never edit the theme copy directly. Check a matching
-article, a nonmatching article, a multi-course match, and a course landing page in the built
-output. Include specific future article terms from the course curriculum even when no current
-article tag matches. Keep predicted terms grounded in lessons and outcomes, not generic SEO
-phrases.
+- **Configure.** Set `course_landing: true` and curated `course_keywords` on
+  every English course landing page. Use specific keywords at least four
+  characters long. Include likely future article terms from lessons and
+  outcomes even without current tags. Avoid generic SEO phrases.
+- **Match.** `course-cta.html` compares keywords to English article tags by
+  case-insensitive substring. Show one free-course CTA after the body for
+  exactly one matching course. Suppress for zero or multiple matches.
+- **Place and test.** Copy the theme template into the project override
+  `layouts/_default/single.html` before editing. Add the partial immediately
+  after `.Content`. Never change the theme copy. Check single-match, nonmatching
+  and multi-course articles plus a course landing page in built output.
 
 ### Bandwidth and responsive image delivery
 
-`layouts/partials/postcover.html` overrides the theme's older `postcover.html`.
-Maintain responsive `srcset` widths from each processed resource's actual `.Width`,
-not a hard-coded resize request: many source covers are narrower than 1920 px.
-Its `sizes` mirrors the CSS caps: 240px from 384px viewport width, 480px from
-780px, and 731px from 2560px; below 384px the measured slot is
-`calc(85vw - 34px)` (85% of the viewport width after the 40px article gutter). Match
-`sizes` to measured display widths when changing those CSS rules, including
-high-DPR mobile cases. A single-page cover uses one responsive head preload
-and stays eager at high priority. Share the actual `srcset`, `sizes`, and media
-condition between the preload and picture through `postcover-assets.html`.
-When validating the article cover, match its asset in the preload and picture.
-Related cards also emit cover sources on the same page.
-Build the preload's `imagesrcset` from the HTML-escaped candidate list and mark
-the complete attribute with `safeHTMLAttr`. Direct interpolation treats the list
-as one URL and percent-encodes the spaces before its width descriptors.
+**Covers.** `layouts/partials/postcover.html` overrides the older theme
+`postcover.html`. Use actual processed `.Width` for `srcset` descriptors.
+Requested widths overstate many covers narrower than 1920 px.
 
-The figure shortcode fixes its `<figure>` width at `min(80vw, 640px)` (capped to
-its container), then sets the `<img>` to 80% of that box. This preserves the
-preexisting rendered widths independently of the image candidate's intrinsic
-width. Its `sizes` is 64vw below the 900px article-column breakpoint and 512px
-on wider viewports, capped to the original image width for smaller local rasters
-so a 320px source is not stretched to the full desktop slot. Do not change
-`sizes` alone: the figure is a `display: table`
-element whose intrinsic width otherwise follows the browser-selected image, so
-smaller hints also shrink the rendered image and leave the hint overstated.
-Verify requested variants and `currentSrc` after scrolling lazy figures into view;
-do not confuse the `src` fallback with a requested original image.
+- Match `sizes` to CSS caps, 240px from 384px viewport width, 480px from
+  780px and 731px from 2560px. Below 384px use `calc(85vw - 34px)` (85% of
+  viewport width after the 40px article gutter). After CSS changes, remeasure
+  slots and update `sizes`, including high-DPR mobile.
+- Use one responsive head preload for the eager, high-priority single-page
+  cover. Share `srcset`, `sizes` and media condition through
+  `postcover-assets.html`. Match the article cover asset across preload and
+  picture. Related cards emit separate cover sources.
+- HTML-escape the candidate list for `imagesrcset`, then mark the whole
+  attribute with `safeHTMLAttr`. Direct interpolation treats the list as one
+  URL and percent-encodes spaces before width descriptors.
 
-The root `image-preloads` block emits a hint only where the layout declares an
-early image. Avoid the theme's global catalogue of ad and cover hints. Homepage
-and list covers, article figures, and floating ads use native lazy loading.
-Run `assets/js/image-loading.js` inline after the image markup to set priority
-before Chromium starts native lazy requests where possible. Measure the viewport
-and check whether each candidate appears at sampled points inside its visible
-rectangle. Keep native lazy loading as readers approach other images. Verify
-the cover preload matches `currentSrc` and shares its request. Check the actual
-priority of an initially visible lazy request, a scroll, and a hidden floating ad.
+**Figures.** Fix `<figure>` at `min(80vw, 640px)` within the container and
+`<img>` at 80% of the box to preserve rendered widths across candidates.
+Set `sizes` to 64vw below the 900px article-column breakpoint and 512px
+on wider screens. Cap at original local raster width to avoid stretching
+a 320px source to desktop width. Never change `sizes` alone. Otherwise
+`display: table` follows the selected image's intrinsic width. Smaller hints
+shrink rendered images and overstate slot width. Scroll lazy figures into view.
+Check requests and `currentSrc`. Fallback `src` does not prove original download.
 
-`layouts/section/carousel.html` renders existing cover images as 480/731px WebP
-thumbnails rather than loading the raw source into 300px tiles. Both the initial
-HTML batch and the intersection-loaded batches need matching `srcset`/`sizes`;
-the inline `.carousel-item img` CSS must override the theme's 80% max-width
-with `max-width: 100%` so tiles display at their intended width;
-click-to-expand remains available and changes `sizes` to the expanded slot,
-capped at `100vw - 20px` on narrow screens so expanded tiles do not cause
-horizontal page scroll. Keep
-the original cover URL for build-time deduplication and other SEO metadata, not in
-the tile's automatic `srcset` or the deferred JSON payload. The deferred payload
-requires `jsonify | safeJS`: `jsonify` alone becomes a double-encoded JSON string
-inside `<script type="application/json">`, so `JSON.parse` returns a string and
-silently disables lazy batches. Parse the rendered payload and assert it is an
-array, then validate a local browser's `currentSrc` at mobile and high-DPR
-viewports and confirm new batches actually appear on scroll.
+**Priority.** The root `image-preloads` block hints only at layout-declared
+early images. Avoid global theme ad and cover hints. Use native lazy loading
+for home and list covers, article figures and floating ads.
 
-`layouts/partials/extended_head.html` scopes `overflow-wrap: anywhere` to
-inline code within `.post-content`, excluding `pre code`. This prevents long
-comma-separated commands from widening mobile pages while preserving the code
-block's independent scroll behavior. The same partial lets long translated
-headings break within the article column; a German H1 anchor otherwise widened
-a 320px viewport to 433px. Check `document.documentElement.scrollWidth`
-against `innerWidth` on a narrow article viewport when altering this style.
-The same partial overrides the theme's later 320px related-card grid minimum
-below 500px so the cards fit within the article's padded column at 320px;
-keep this scoped to the related section rather than hiding page overflow.
+- Inline `assets/js/image-loading.js` after image markup to set priority before
+  Chromium starts native lazy requests where possible. Measure the viewport
+  and test candidate visibility at sampled points inside each visible rectangle.
+  Leave approaching images to native lazy loading.
+- Match cover preload to `currentSrc` and verify one shared request. Check actual
+  priority for initially visible lazy requests, scrolling and hidden floating ads.
 
----
+**Carousel.** In `layouts/section/carousel.html`, use 480/731px WebP thumbnails
+of existing covers for 300px tiles. Match `srcset`/`sizes` across initial HTML
+and intersection-loaded batches.
+
+- Override the theme's 80% cap in inline `.carousel-item img` CSS with
+  `max-width: 100%`. Keep click-to-expand and update `sizes` to the expanded
+  slot. Cap at `100vw - 20px` on narrow screens to prevent horizontal scroll.
+- Retain original cover URLs for build-time deduplication and SEO metadata.
+  Exclude from automatic tile `srcset` and deferred JSON.
+- Use `jsonify | safeJS`. Plain `jsonify` double-encodes JSON inside
+  `<script type="application/json">`, so `JSON.parse` returns a string and
+  silently disables lazy batches. Assert the parsed rendered payload is an
+  array. Check local browser `currentSrc` on mobile and high-DPR viewports.
+  Scroll to verify new batches appear.
+
+**Article overflow.** Apply these rules in `layouts/partials/extended_head.html`.
+
+- Scope `overflow-wrap: anywhere` to inline code inside `.post-content`, excluding
+  `pre code`. Long comma-separated commands then wrap while blocks scroll
+  independently.
+- Allow long translated headings to break inside the column. A German H1
+  anchor widened a 320px viewport to 433px. Compare
+  `document.documentElement.scrollWidth` with `innerWidth` on narrow articles
+  after changes.
+- Below 500px, override the theme's later 320px grid minimum only for related
+  cards to fit the padded article column at 320px. Never hide page overflow.
 
 ## Narrow Article Tables and Table of Contents
 
-At 320px, the career article has a 280px content column. Fixed-layout table cells
-can paint outside their table and widen the page. On the older baseline the related
-card grid also demanded a 320px track, but `layouts/partials/extended_head.html`
-already fixes that on current `master`; do not add another grid override. The narrow
-article-table rule in `themes/soshellofriend/assets/style-append.css` keeps the
-full table accessible through independent horizontal scrolling instead of clipping
-`.post-content` or hiding page overflow.
-
-The German translation's unbroken TOC link
-`Fortgeschrittene/Spezialisierte…` can separately extend beyond the column. Cap
-only mobile `#TableOfContents a` to its parent and allow long words to wrap; keep
-the whole link and its target intact. The stylesheet is loaded both in the head and
-near the footer, so a head-injected probe can lose to the later copy. Run
-`tools/mobile_article_overflow_probe.js` against the rendered EN and DE career
-articles at 320px: the document must fit while wide tables and EN `pre` remain
-independently scrollable.
+- **Tables.** At 320px the career article column spans 280px. Fixed-layout
+  cells sometimes paint beyond tables and widen the page. Preserve independent
+  horizontal table scrolling in `themes/soshellofriend/assets/style-append.css`.
+  Never clip `.post-content` or hide page overflow.
+- **Related cards.** `layouts/partials/extended_head.html` already fixes the old
+  320px track on current `master`. Avoid duplicate overrides.
+- **TOC.** German `Fortgeschrittene/Spezialisierte…` also overflows. Cap mobile
+  `#TableOfContents a` alone to parent width. Wrap long words without changing
+  link text or target.
+- **Verify.** The stylesheet loads in the head and near the footer, where the
+  later copy sometimes beats head-injected probes. Run
+  `tools/mobile_article_overflow_probe.js` on rendered EN and DE career
+  articles at 320px. The page must fit while wide tables and EN `pre` scroll
+  independently.
 
 ## Homepage (`layouts/_default/index.html`) Search Was Missing Its Runtime (Fixed 2026-09)
 
-The homepage (Hugo `kind = home`, template `themes/soshellofriend/layouts/_default/index.html`)
-had the search `<form>`/`<input id="search-query">` markup (with the schema.org `SearchAction`
-metadata) but was missing every piece `static/js/search.js` actually needs to run: no
-`#search-results`/`#search-pagination`/`.search-loading` containers, no `#search-result-template`,
-and no `<script>` tags for Fuse.js, Mark.js, or `search.js` itself. Submitting the form only did a
-full-page GET redirect to `/search?q=...`; it never searched in place on the homepage the way the
-dedicated `layouts/section/search.html` page does.
+**Failure.** Hugo `kind = home` in
+`themes/soshellofriend/layouts/_default/index.html` had a search `<form>`,
+`<input id="search-query">` and schema.org `SearchAction`. Without the runtime
+for `static/js/search.js`, submit performed a full-page GET to `/search?q=...`.
+The dedicated `layouts/section/search.html` had in-place search.
 
-**Fix:** copy the exact same results container / template / library `<script>` block from
-`layouts/section/search.html` into the homepage template, right after the existing `.search-form`
-div. The `<form>`'s plain GET submit is left untouched as the no-JS fallback; `search.js` calls
-`event.preventDefault()` on submit and intercepts input events for progressive enhancement, so both
-paths keep working. This is homepage-only (Hugo's `kind = home` uses `_default/index.html`
-specifically, never `list.html` or `single.html`), so this had zero effect on `/search` or any
-section/list page.
+**Repair.** Immediately after the homepage `.search-form` div, copy the exact
+missing results, template and library `<script>` block from
+`layouts/section/search.html`. Include `#search-results`,
+`#search-pagination`, `.search-loading`, `#search-result-template` and
+`<script>` tags for Fuse.js, Mark.js and `search.js`. Keep the `<form>` GET
+as no-JS fallback. With JavaScript, `search.js` intercepts input events and
+calls `event.preventDefault()` on submit. Hugo `kind = home` uses only
+`_default/index.html`, never `list.html` or `single.html`. The fix leaves
+`/search` and section/list pages unchanged.
 
-**Verification technique:** build locally, then use `jsdom` (`npm install jsdom fuse.js@6.6.2` in a
-scratch `/tmp` dir) to load the real built homepage HTML, inject the real pinned Fuse.js version,
-mock `fetch("/index.json")` with the real built `/index.json`, `eval()` the real `static/js/search.js`
-unmodified, dispatch a real `input` event on `#search-query`, and assert `#search-results` renders
-actual result markup (not the empty-state) for a query known to match real content, the empty-state
-for a nonsense query, and pagination links for a broad query. This is the same jsdom pattern used to
-validate `search.js` itself; it also works for any other page template that embeds the search widget.
+**Test the widget.** Reuse the `search.js` test on any embedding template.
 
-**Narrow-screen layout:** On the homepage, the later-loaded
-`themes/soshellofriend/assets/style-append.css` gives `#search-query` a 300px minimum
-plus 20px of horizontal margins. Together with the submit button and box padding,
-that forces the centered form past 320–384px viewports. Keep the existing margins
-and full-width search widget, but give `.search-form form` a shrinkable 100% width
-and override the input minimum with the more-specific `.search-form #search-query`.
-The footer copyright row is a separate nowrap flex overflow at these widths; let
-`.footer__copyright` wrap below 600px without hiding its logo or links. Long
-German post titles can also force `.posts` to its min-content width, so wrap only
-mobile `.posts .post-title a` at 683px and below. Run
-`tools/homepage_mobile_overflow_probe.js` on the rendered EN and DE homepages at
-320px and 375px, then check search and footer interactions at desktop width. A
-page-level `overflow-x: hidden` masks these failures and is not a fix.
+- Build locally. Install `jsdom` with `npm install jsdom fuse.js@6.6.2`
+  in a scratch `/tmp` directory. Load the built homepage HTML and inject
+  the pinned Fuse.js.
+- Mock `fetch("/index.json")` with built `/index.json`. Run `eval()` on
+  unmodified `static/js/search.js`. Dispatch a real `input` on `#search-query`.
+- Check `#search-results` for actual result markup on a known content match,
+  empty state for nonsense and pagination links for a broad query.
+
+**Mobile layout.**
+
+- Later-loaded `themes/soshellofriend/assets/style-append.css` gives
+  `#search-query` a 300px minimum and 20px horizontal margins. With button
+  and box padding, the centered form overflows 320–384px viewports. Preserve
+  margins and full-width widget. Set shrinkable 100% width on `.search-form form`
+  and override the minimum with more specific `.search-form #search-query`.
+- The nowrap flex footer also overflows. Let `.footer__copyright` wrap below
+  600px without hiding logo or links. Long German titles push `.posts` to
+  min-content width. Wrap only mobile `.posts .post-title a` at 683px and below.
+- Run `tools/homepage_mobile_overflow_probe.js` on rendered EN and DE
+  homepages at 320px and 375px. Check desktop search and footer interactions.
+  Never mask failures with page-level `overflow-x: hidden`.
 
 ## robots.txt Disallow Directives Do Not Inherit Across `User-agent:` Groups
 
@@ -548,64 +520,58 @@ emitted behavior for named and unmatched tokens.
 
 ## `/carousel/` Noindexed and Hardened (Fixed 2026-09)
 
-`content/carousel/_index.en.md` (rendered by `layouts/section/carousel.html`) aggregates every
-cover image on the site into one page with no unique text content, a classic thin/duplicate-content
-page that also has no reason to be crawled by search engines and is a magnet for image-scraping
-bots. It already had `sitemap_ignore: true` but was missing `robotsdisallow: true`, so
-`layouts/partials/opengraph.html` was still emitting `<meta name="robots" content="index, follow...">`
-for it. Added `robotsdisallow: true` (front matter key already wired up in `opengraph.html`, see the
-`content/admin` honeypot page for the original pattern). Both robots sources
-include a `Disallow: /carousel/` directive. Check group coverage in the emitted
-file as described above.
+**Indexing.** `content/carousel/_index.en.md` via `layouts/section/carousel.html`
+aggregates every cover without unique text. This thin, duplicate page invites
+image scraping and needs no search crawling. Despite `sitemap_ignore: true`,
+missing `robotsdisallow: true` left `layouts/partials/opengraph.html` emitting
+`<meta name="robots" content="index, follow...">`. The fix added
+`robotsdisallow: true` using existing `opengraph.html` support from the
+`content/admin` honeypot pattern. Both robots sources include
+`Disallow: /carousel/`. Check emitted group coverage as above.
 
-Separately, the carousel's own `<img>` tags (both the server-rendered initial batch and the ones
-inserted by the `IntersectionObserver` lazy-batch-loader in `carousel.html`) had no `onerror`
-handling, so a single broken/blocked image request (bot noise, a stale Cloudflare cache entry, a
-dead file) left a permanently-broken tile in the grid instead of being dropped. Added
-`onerror="this.closest('.carousel-item').remove()"` to the initial-batch `<img>` and an equivalent
-`img.onerror = function () { wrapper.remove(); }` in the JS batch-loader so a bad image just
-disappears instead of showing a broken-image icon forever.
+**Failed tiles.** Server-rendered `<img>` tags and `IntersectionObserver`
+batches in `carousel.html` lacked `onerror`. Blocked or broken images (bot
+noise, stale Cloudflare cache, dead files) left permanent broken icons.
+Remove failed tiles in both paths.
 
-Also deleted `layouts/section/image-carousel.html`, a stale, unreferenced duplicate of the same
-page (no `content/` file anywhere sets `layout: "image-carousel"`) that predated `carousel.html`'s
-lazy-batching/click-to-expand rewrite and had none of its fixes. Confirmed dead via
-`grep -rn "image-carousel\|image_carousel" content/ layouts/ static/_redirects` before deleting.
+- Initial `<img>` uses `onerror="this.closest('.carousel-item').remove()"`.
+- JavaScript batches use `img.onerror = function () { wrapper.remove(); }`.
+
+**Removed duplicate.** `layouts/section/image-carousel.html` predated
+`carousel.html` lazy batches and click-to-expand and lacked these fixes.
+No `content/` file selected `layout: "image-carousel"`. Before deletion,
+`grep -rn "image-carousel\|image_carousel" content/ layouts/ static/_redirects`
+confirmed no references.
 
 ## Donate/Sponsor Button CSS Had a Stale Duplicate in `style-base.css` (Fixed 2026-09)
 
-`layouts/partials/donatebutton.html` (the fixed floating "Support SimeonOnSecurity" CTA,
-rendered via `extended_footer.html` on every page) had two real problems: it used the
-identical `position: fixed; bottom: 20px; left: 20px; z-index: 9999` coordinates as every
-floating ad partial (`stscollective`, `eyespy`, `rayhunter`, `flockyou`, `signalandsteel`,
-`audible`, `bitdefender`, `presearch`, etc.), so on any viewport >= 901px (where those ads
-are visible) the donate button and the floating ad rendered stacked in the exact same
-corner; and its hover state swapped the brand pink background for a flat gray
-(`var(--background-secondary)`), losing the CTA's visual identity on interaction.
+**Historical overlap.** Every page loaded the fixed “Support SimeonOnSecurity”
+CTA from `layouts/partials/donatebutton.html` via `extended_footer.html`.
+At widths >= 901px, the button overlapped visible floating ads
+(`stscollective`, `eyespy`, `rayhunter`, `flockyou`, `signalandsteel`,
+`audible`, `bitdefender`, `presearch`, etc.). All shared
+`position: fixed; bottom: 20px; left: 20px; z-index: 9999`.
+Hover replaced brand pink with flat gray (`var(--background-secondary)`).
 
-**The fix looked simple (rewrite the inline `<style>` block in the partial) but a second,
-independent bug made the first build of the fix appear to silently fail**:
-`themes/soshellofriend/assets/style-base.css` (loaded render-blocking on every page via
-`prepended_head.html`) had its own stale, legacy copy of `.sponsor-button` /
-`.sponsor-button a` rules using the old flat-gray-hover, non-offset styling. Because that
-selector (`.sponsor-button a`, specificity 0,1,1) is more specific than the partial's new
-`.sponsor-button-link` class selector (0,1,0), it kept winning regardless of the two
-stylesheets' load order, so the built HTML still showed the old CSS text after the partial
-was edited. **Lesson: when a component's styling doesn't seem to update after editing its
-partial's own `<style>` block, grep every theme-level CSS file
-(`themes/soshellofriend/assets/*.css`) for the same class name before assuming the edit
-didn't take effect** — a leftover duplicate rule elsewhere in the cascade can win purely on
-specificity, independent of document order. Fixed by deleting the stale block from
-`style-base.css` and leaving a comment pointing back at the partial as the single source of
-truth.
+**Cascade diagnosis.** The first inline `<style>` edit appeared ineffective.
+`themes/soshellofriend/assets/style-base.css` blocked rendering on every page
+via `prepended_head.html`. Stale `.sponsor-button` / `.sponsor-button a`
+rules kept the gray hover and old position in built HTML.
+`.sponsor-button a` (specificity 0,1,1) beat `.sponsor-button-link` (0,1,0)
+regardless of load order. When a partial's `<style>` edit appears missing,
+grep all `themes/soshellofriend/assets/*.css` for the same class first.
+The fix removed the duplicate from `style-base.css` and left a comment
+pointing to the partial as sole source.
 
-**Also fixed while investigating**: `.sponsor-button` now offsets to `bottom: 296px` at
-`min-width: 901px` (the breakpoint where the floating ad partials switch from `display:none`
-to visible) so the two CTAs stack vertically instead of overlapping, gained a `max-width`
-so the long i18n label (`support_button_text`, up to ~48 chars in English) can't overflow a
-narrow viewport, gained a `:focus-visible` outline and a `prefers-reduced-motion` guard
-(this was the first use of that media query anywhere in the theme's CSS), and the dead
-`@media (max-width: 767px) { .sponsor-button a::after { margin: auto; } }` rule (targeted a
-`::after` pseudo-element that never existed in the markup) was removed entirely.
+**Historical fixes.** See the next section for current fixed-position thresholds.
+
+- At `min-width: 901px`, floating ads then switched from `display:none` to
+  visible. Moving `.sponsor-button` to `bottom: 296px` stacked the CTAs vertically.
+- Added `max-width` to contain localized `support_button_text` (up to ~48
+  English characters) on narrow screens, a `:focus-visible` outline and the
+  theme's first `prefers-reduced-motion` guard.
+- Removed `@media (max-width: 767px) { .sponsor-button a::after { margin: auto; } }`.
+  No `::after` pseudo-element existed.
 
 ## Article end and footer layout
 
@@ -626,23 +592,6 @@ Keep the local `resources/_gen/` cache when troubleshooting CSS or templates.
 Hugo reuses those files on later builds. For a cold-cache check, build in a fresh
 checkout and verify the rendered asset URLs resolve in the output.
 
-## Hugo Content File Conventions for This Site
-
-- All content lives in `content/`. Articles use `content/articles/<slug>/index.en.md`.
-  Guides use `content/guides/<slug>/index.en.md`.
-- Place images in the same directory as the `index.en.md` file they belong to. Reference
-  them by bare filename in `{{< figure >}}`. Hugo resolves them relative to the page bundle.
-- Use `toc: true` in front matter for any page over 1,500 words. Hugo renders a table of
-  contents from `##` and `###` headings automatically.
-- The `<!--more-->` separator in the body controls what appears as the article summary on
-  list pages. Place it after the first two to three sentences.
-- `draft: true` silently prevents Hugo from building the page. Remove it before publishing.
-- `lastmod:` in front matter should be bumped whenever the article is revised. The site
-  displays "Last updated" from this field.
-- The `layout:` front matter key selects a specific template. Quiz pages use
-  `layout: "<exam>_quiz"` to load the quiz section template. Do not set `layout` on ordinary
-  articles or guides.
-
 ## Practice quiz frame
 
 Keep section template overrides limited to `define` blocks, template comments,
@@ -657,47 +606,12 @@ score state, clear the answers' inline `display` override when showing another
 question so the shared grid applies again. Register the Continue handler only
 once. Verify radio labels, feedback, and advancement at a narrow viewport.
 
-## YouTube Privacy Defaults and Explicit Embeds
-
-Use [sos-third-party-integrations](../.agents/skills/sos-third-party-integrations/SKILL.md)
-when checking requests on page load or player activation.
-
-`config/_default/privacy.toml` sets `[privacy.youtube] disable = true`. Ordinary
-YouTube shortcodes therefore render no player. For an explicitly requested embed,
-use the per-shortcode opt-in rather than changing the global privacy setting:
-
-```text
-{{< youtube id="VIDEO_ID" enable="true" title="Actual video title" uploadDate="VERIFIED_ISO_DATE" >}}
-```
-
-The `enable="true"` parameter overrides the global disable flag for this instance
-only. It does not override `privacyEnhanced`: the player still uses YouTube's
-privacy-enhanced host when configured. Disabled instances emit neither the loader
-nor the player. Keep a normal YouTube watch link in the article as a fallback.
-
-Players load on click by default. `autoload="true"` opts into the component's
-intersection-triggered iframe loading. `nocookie` and `autoload` are presence-based
-boolean attributes in lite-youtube 1.5.0: emitting `nocookie="false"` or
-`autoload="false"` still enables them, so omit false attributes entirely.
-
-`title` is interpolated into `videotitle` rather than emitted as the literal
-`$title`. `uploadDate` is optional and must come from verified video metadata.
-When unknown, omit it instead of substituting the article's publication date.
-The loader falls back to direct loading if the site's `yieldToMain` helper is
-unavailable. The no-JavaScript fallback links to the normal YouTube watch URL.
-
-After a build, verify `<lite-youtube videoid=...>` exists for the requested video.
-A bare video ID or loader-script URL does not establish a working embed. Test
-both the enabled instance and an ordinary shortcode under the disabled global
-setting. Check the video title, privacy attribute, absence of automatic loading,
-and accurate VideoObject upload date in rendered output.
-
 ## Sibling Sites: Subdomain Tools and the English-Only Footer "Tools" Group (Added 2026-09)
 
-SimeonOnSecurity runs six standalone tools on dedicated `simeononsecurity.com`
-subdomains. They are grouped on the site as **sibling sites**: a tool with a full
-application behind it (its own dataset, build pipeline, and subdomain) rather than a
-browser-only utility on the main domain.
+The hub and English footer list seven standalone tools on dedicated
+`simeononsecurity.com` subdomains, up from six in the original inventory. Each sibling site has its own application,
+dataset and build pipeline. Browser-only utilities on the main domain are
+separate. The table also includes repository-only research.
 
 | Subdomain | Project | What it does | Data source | Freshness |
 |---|---|---|---|---|
@@ -710,42 +624,38 @@ browser-only utility on the main domain.
 | `atsresumeimprover.simeononsecurity.com` | `ats-resume-improver` | ATS resume scoring, keyword gap analysis, cover letter generation | None (browser-local, optional user-supplied AI key) | React + Vite + TypeScript + Docker |
 | (no subdomain, repository only) | `track-carrier-openroaming-support` | Tracks OpenRoaming support per carrier PLMNID with NAPTR and SRV lookups | mcc-mnc.com PLMNID list | Weekly GitHub Actions run, results committed to the README |
 
-Facts worth keeping straight when writing about these tools:
-
-- **Flock Finder records are heuristics, not confirmations.** An OUI match means the
-  MAC prefix matches a known Flock Safety prefix. Prefixes get shared, reassigned, or
-  spoofed, and WiGLE data arrives sporadically because the cameras wake only to upload.
-  Always pair a Flock Finder claim with a "suspected" qualifier and suggest on-site
-  confirmation.
-- **Helium Map is the only sibling site whose upstream repo is archived.** State the
-  archive date rather than claiming a live daily cadence.
-- **Eye Spy is firmware, not a website feature.** The subdomain hosts a web flasher and
-  dashboard, and the flashing target is an M5Stack Atom Lite (ESP32-PICO-D4).
-- **Two sibling sites are camera-detection firmware and they are not duplicates.**
-  `eye-spy` (M5Stack Atom Lite, wider sensor list, one RGB score LED) and
-  `flock-you-esp32` (a fork of `colonelpanichacks/flock-you`, any ESP32 with 4MB flash,
-  five WiFi and BLE detection techniques, Flask GPS wardriving dashboard, $5 to $12
-  builds). Keep the distinction in prose rather than describing them as the same tool.
-- **`track-carrier-openroaming-support` has no subdomain.** Its output is a carrier table
-  and a realm lookup table, so it publishes through the repository README and a weekly
-  GitHub Actions run. It lives on the `/sibling-sites/` page under `## Related Research
-  Projects` and must **not** be added to the footer Tools group, which lists subdomains
-  only. The repo's About panel points at `simeononsecurity.com`, not a subdomain, which is
-  the tell.
+- **Flock Finder.** Always say “suspected” and recommend on-site confirmation.
+  An OUI match indicates a known Flock Safety MAC prefix only. Prefixes
+  overlap, change owners or suffer spoofing. Cameras wake only for uploads,
+  so WiGLE observations arrive sporadically.
+- **Helium Map.** Only this sibling has an archived upstream. Cite the archive
+  date. Never claim live daily updates.
+- **Camera detection.** Distinguish both firmware projects. Eye Spy's subdomain
+  hosts its flasher and dashboard. `eye-spy` targets M5Stack Atom Lite
+  (ESP32-PICO-D4), with more sensors and one RGB score LED.
+  `flock-you-esp32` forks `colonelpanichacks/flock-you` for any ESP32 with
+  4MB flash, five WiFi and BLE techniques, Flask GPS wardriving dashboard
+  and $5 to $12 builds.
+- **Research.** `track-carrier-openroaming-support` publishes carrier and
+  realm lookup tables weekly via GitHub Actions to the README. Its About
+  panel links `simeononsecurity.com` without a subdomain. List under
+  `## Related Research Projects` on `/sibling-sites/`. Never include in
+  footer Tools, which requires a subdomain.
 
 ### The `/sibling-sites/` Hub Page
 
-`content/sibling-sites/index.en.md` is the index for all six. It carries one `##`
-section per tool, each ending in a `{{< centerbutton >}}` CTA, plus a `## Sibling Sites
-at a Glance` two-column table, a `## What Counts as a Sibling Site` section that
-contrasts sibling sites against the browser-only utilities on `/tools/`, a `## Why They
-Live on Subdomains` section, an `## ItemList` JSON-LD block, and a `## Next Steps`
-section. Cover and inline images were generated with
-`tools/generate_cover_images.py --content-dir all --slug sibling-sites --force
---include-inline-images`.
+`content/sibling-sites/index.en.md` indexes all seven tools. Keep only
+`index.en.md` for English. Never add translated `index.<lang>.md` files.
 
-Only an `index.en.md` file exists in the directory, which is what makes the page
-English-only. Do not add translated `index.<lang>.md` files for it.
+- Give each tool a `##` section ending with a `{{< centerbutton >}}` CTA.
+- Include the two-column `## Sibling Sites at a Glance` table,
+  `## What Counts as a Sibling Site` comparing browser-only `/tools/` utilities,
+  `## Why They Live on Subdomains` and `## Next Steps`.
+- The original `## ItemList` JSON-LD block used raw HTML. Keep the removed
+  script out of Markdown. Put page schema in a template or shortcode per
+  [rule 15](15-hugo-internal-template-overrides-and-relative-urls.md).
+- Cover and inline generation used
+  `tools/generate_cover_images.py --content-dir all --slug sibling-sites --force --include-inline-images`.
 
 ### The Footer "Tools" Group Is Language-Gated
 
@@ -754,29 +664,21 @@ when checking a footer change on English and translated routes.
 
 `themes/soshellofriend/layouts/partials/footer.html` carries a fourth nav group, `Tools`,
 between `<nav class="footer__nav">` and the `Company` group. It links `/sibling-sites/`
-plus all six subdomains. The whole group sits inside:
+plus all seven tool subdomains. Wrap the entire group in this condition.
 
 ```gotemplate
 {{ if or (eq .Site.Language.Lang "en") (eq .Site.Language.Lang "EN") }}
 ```
 
-Sibling sites are English-only, so the group must never render on the translated
-subdomains. Adding a new sibling site means three edits: the new tool's content page (if
-it gets one), the footer group, and the `/sibling-sites/` page. `partialCached` already
-keys the footer by `.Site.Language.Lang`, so the per-language render is cached correctly.
+Never render this English-only group on translated subdomains. Footer
+`partialCached` keys by `.Site.Language.Lang`. For new siblings, update the
+tool content page (if applicable), footer group and `/sibling-sites/`.
 
-Two details to watch:
-
-- **`{{ ("sibling-sites/" | absURL) }}` resolves against the language baseURL.** The EN
-  config (`config/language/en/config.toml`) sets `baseurl = "https://simeononsecurity.ch"`,
-  so the footer link on the EN site points at the `.ch` domain while the tool subdomains
-  stay on `.com`. This matches every other `absURL` link already in the footer.
-- **`{{< button >}}` and `{{< centerbutton >}}` build their `title` attribute from
-  `$.Page.Title`, not from the inner button text.** On a page with six CTAs, every tool
-  button therefore carries the page title as its tooltip. This is existing shortcode
-  behavior, not a bug introduced by the sibling-sites page. Fix the shortcode if a
-  per-button title ever matters.
-
-External subdomain links in the footer use `target="_blank" rel="noopener external"`,
-matching the social icon row.
-
+- `{{ ("sibling-sites/" | absURL) }}` uses the language baseURL.
+  `config/language/en/config.toml` sets `baseurl = "https://simeononsecurity.ch"`.
+  Like other footer `absURL` links, the English hub uses `.ch`. Tools stay
+  on `.com`. Match the social row with
+  `target="_blank" rel="noopener external"` on external tool links.
+- `{{< button >}}` and `{{< centerbutton >}}` derive `title` from
+  `$.Page.Title`, ignoring button text. All hub CTAs share the page title
+  tooltip by existing design. Change the shortcode for per-button titles.

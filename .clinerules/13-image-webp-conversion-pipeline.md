@@ -1,112 +1,86 @@
 # Image WebP Conversion Pipeline
 
-This rule documents the one-time (and repeatable) conversion of every PNG/JPG/JPEG
-raster image in the repo to WebP, done to cut bandwidth. Use this rule whenever new
-raster images enter the repo (e.g. from a contributor PR, a manual upload, or a
-script that has not yet been updated to output WebP) and need conversion.
-
-Use [sos-repo-media-generation](../.agents/skills/sos-repo-media-generation/SKILL.md)
-for the bundled converter, reference rewrite, and validation. Use
-[sos-content-media](../.agents/skills/sos-content-media/SKILL.md) to scope an
-article media conversion or an in-place compression request.
+Repeat the repo-wide WebP migration to save bandwidth when contributor PRs,
+manual uploads or older scripts add static PNG/JPG/JPEG files needing conversion.
+Use [sos-content-media](../.agents/skills/sos-content-media/SKILL.md) to scope article
+conversion or in-place compression and
+[sos-repo-media-generation](../.agents/skills/sos-repo-media-generation/SKILL.md)
+for bundled conversion, reference rewrites and validation.
 
 ## Why This Matters
 
-`assets/img/cover/` alone was ~380MB of raw PNG cover images served with zero
-compression by the theme's cover partial and by the `/carousel/` gallery page
-(`layouts/section/carousel.html`), which loops every page's raw cover image and
-eager-loads the first 24 in the initial DOM. Across the whole repo, PNG + JPEG
-totaled ~572MB versus ~112MB of pre-existing WebP. Converting to WebP at quality 85
-cuts each file by 75-90% with no visible quality loss, since WebP is already the
-format the site's own Hugo image pipeline (`.Resize "... webp q80"`) re-encodes
-everything to for responsive srcsets.
+Before conversion, PNG + JPEG totaled ~572MB versus ~112MB of WebP. The theme cover
+partial and `/carousel/` (`layouts/section/carousel.html`) served ~380MB of PNGs
+from `assets/img/cover/` without compression. The gallery loops over every page's
+raw cover and eagerly loads the first 24 in the initial DOM. Quality 85 `.webp` conversion cut
+file sizes by 75-90% without visible loss. Hugo already re-encodes responsive
+srcsets as WebP (`.Resize "... webp q80"`).
 
 ## The Three Scripts (`tools/`)
 
-Run in this order. All three are idempotent and safe to re-run.
+Run these idempotent scripts in order. All three are safe to rerun.
 
-1. **`convert_images_to_webp.py`** — converts PNG/JPG/JPEG to WebP (quality 85),
-   deletes the raster original, writes `tools/_webp_conversion_map.tsv` (a
-   temporary file, delete it after the pipeline finishes). Excludes all `.gif`
-   files and a fixed PWA/OS icon set (`static/img/windows11|ios|android/`,
+1. `convert_images_to_webp.py` converts PNG/JPG/JPEG at quality 85, deletes
+   raster originals and writes temporary `tools/_webp_conversion_map.tsv`.
+   Keep all `.gif` files and PWA/OS icons (`static/img/windows11|ios|android/`,
    `favicon.png`, `apple-touch-icon-*.png`, `maskable_icon.png`, `512x512.png`,
-   `96x96.png`) where WebP support is inconsistent on older iOS Safari/Windows.
+   `96x96.png`). Older iOS Safari and Windows support WebP inconsistently.
    ```bash
    .venv/bin/python3 tools/convert_images_to_webp.py --dry-run   # preview
    .venv/bin/python3 tools/convert_images_to_webp.py --dir assets/img/cover
    ```
-   **Collision handling**: if a `.webp` with the same stem already exists, the
-   script validates it (`PIL.Image.open().load()`) before trusting it. A 0-byte
-   or corrupted pre-existing `.webp` is regenerated from the raster source rather
-   than blindly kept. This guards against a real bug found during the 2026-09
-   conversion: a stale 0-byte cover `.webp` from a failed prior AI-generation run
-   silently broke a Hugo build (`resize: source size must be greater than 0`)
-   until the script started validating collisions.
+   For same-stem `.webp` collisions, the script checks `PIL.Image.open().load()`
+   and regenerates any corrupt or 0-byte `.webp` from source. In 2026-09 a failed
+   AI generation left a 0-byte cover `.webp`. Before collision validation, Hugo
+   failed with `resize: source size must be greater than 0`.
 
-2. **`rewrite_webp_references.py`** — rewrites every text reference to a
-   converted file (markdown front matter, markdown bodies, TOML config, Hugo
-   templates, XML feeds). Reads `tools/_webp_conversion_map.tsv`.
+2. `rewrite_webp_references.py` reads `tools/_webp_conversion_map.tsv` and updates
+   all converted references in Markdown front matter and bodies, TOML config,
+   Hugo templates and XML feeds.
    ```bash
    .venv/bin/python3 tools/rewrite_webp_references.py --dry-run
    .venv/bin/python3 tools/rewrite_webp_references.py
    ```
-   Uses three different rewrite strategies depending on where the image lives:
-   - `assets/img/cover/*` — safe to replace by bare basename repo-wide (one
-     cover per article, flat directory, no collisions).
-   - `assets/img/ads/**/*` — replace by the directory-qualified
-     `img/ads/.../file.ext` path (with and without leading `/`), since this is
-     how `resources.Get "..."` calls and `content/advertise/index.en.md`
-     reference them.
-   - `content/**/*` (page-bundle inline images) — rewritten **only** within
-     text files in the SAME directory as the image, never repo-wide, because
-     basenames collide across different article directories (for example
-     `installedantenna.png` exists in three separate GPS-mining guides, each
-     with its own distinct image). A repo-wide basename swap here would corrupt
-     unrelated articles.
-   - Any basename match inside an `http(s)://` URL is protected from rewriting.
-     A page bundle can contain a local image (`copyasadmin.png`) whose basename
-     coincidentally matches a remote-hosted asset referenced via full URL
-     (`https://github.com/.../demo/copyasadmin.png?raw=true`); only the local
-     file gets its reference updated, the remote URL is left untouched.
+   - `assets/img/cover/*` permits repo-wide basename replacement. Covers occupy
+     one flat directory with one per article and no collisions.
+   - `assets/img/ads/**/*` requires `img/ads/.../file.ext` with and without a
+     leading `/` to match `resources.Get "..."` and `content/advertise/index.en.md`.
+   - `content/**/*` permits inline bundle rewrites only in text files in the
+     image's own directory. Three GPS-mining guides use different images named
+     `installedantenna.png`. Global basename swaps corrupt unrelated articles.
+   - Never rewrite basename matches in `http(s)://` URLs. Update local
+     `copyasadmin.png` and leave `https://github.com/.../demo/copyasadmin.png?raw=true` intact.
 
-3. **`fix_ad_permalink_idiom.py`** — fixes a paired-idiom bug that step 2 alone
-   cannot fix. Every ad partial under `layouts/partials/ads/**` and the theme's
-   `themes/soshellofriend/layouts/partials/preload-images.html` derives a resized
-   filename with:
+3. `fix_ad_permalink_idiom.py` repairs a mismatch step 2 misses in every `layouts/partials/ads/**`
+   partial and `themes/soshellofriend/layouts/partials/preload-images.html`.
    ```gotemplate
    {{ $Xsrc := resources.Get "path/file.EXT" }}
    {{ $Xsrcpermalink := replace $Xsrc.RelPermalink ".EXT" "" }}
    ```
-   Once `resources.Get` is repointed at the new `.webp` file (by step 2), the
-   `replace ... ".EXT" ""` strip still targets the OLD extension and silently
-   fails to match, leaving `$Xsrcpermalink` ending in `.webp`. The later
-   `printf "%s_%dx%d.%s" ... "webp"` call then produces a double-extension
-   filename like `file.webp_255x255.webp`, a real filename that Hugo happily
-   writes but that breaks the `<link rel=prefetch>` and `<img>` tags pointing at
-   the correctly-named resized derivative. This script finds every
-   `resources.Get "....webp"` line whose immediately-following
-   `replace $VAR.RelPermalink "...."` line uses a non-webp extension and
-   rewrites that extension to `.webp`. It correctly leaves `.gif`-target Resize
-   blocks alone (the `orangewebsite` ad and the Presearch floating-ad variant
-   both intentionally resize to `.gif`, not `.webp`).
+   Step 2 points `resources.Get` to `.webp` but leaves `replace ... ".EXT" ""`
+   stripping the old extension. `$Xsrcpermalink` silently retains `.webp`.
+   Hugo writes the double extension from `printf "%s_%dx%d.%s" ... "webp"`,
+   e.g. `file.webp_255x255.webp`, breaking `<link rel=prefetch>` and `<img>`
+   references to the correctly named derivative.
+   The script changes a non-WebP extension to `.webp` in every
+   `replace $VAR.RelPermalink "...."` line immediately after `resources.Get "....webp"`.
+   Preserve `.gif` Resize targets. Both `orangewebsite` and the Presearch floating
+   ad intentionally resize to `.gif` instead of `.webp`.
    ```bash
    .venv/bin/python3 tools/fix_ad_permalink_idiom.py --dry-run
    .venv/bin/python3 tools/fix_ad_permalink_idiom.py
    ```
 
-**Cover partials never need this fix.** `postcover.html`, `opengraph.html`,
-`twitter_cards.html` and `relatedcontent.html` all derive
-the strip extension dynamically via `$cover.MediaType.SubType` (the actual
-resolved file's MIME subtype at build time), so they work correctly regardless of
-whether the cover is PNG, JPEG, or WebP. Only the ad partials hardcode the
-extension literal, which is why only they needed the idiom fix.
+Skip cover partials. Unlike hardcoded ad extensions, `postcover.html`,
+`opengraph.html`, `twitter_cards.html` and `relatedcontent.html` strip the resolved
+PNG, JPEG or WebP MIME subtype at build time via `$cover.MediaType.SubType`.
 
 ## Verification After Conversion
 
 Use [rule 27](27-web-quality-and-lighthouse.md) for page-level image loading
 and layout-shift findings.
 
-1. **Integrity scan every `.webp` in the repo** before trusting the batch:
+1. Scan every `.webp` in the repo before trusting the batch.
    ```bash
    .venv/bin/python3 -c "
    from PIL import Image
@@ -128,95 +102,63 @@ and layout-shift findings.
    for p, r in bad: print(' ', p, r)
    "
    ```
-2. **Full local Hugo build when the image change affects Hugo resource processing.**
-   Run this after a bulk conversion, rename, deletion, cover-reference rewrite,
-   image-processing change, or any other change that exercises shared `resources`
-   pipelines. Do not run it for an ordinary Markdown edit that only points at an
-   existing, already-validated image. A valid WebP can still trip a transient
-   resize timeout under heavy concurrent load right after a full cache wipe, so
-   retry once before treating it as a real bug:
+2. Run a full local Hugo build after bulk conversion, rename, deletion,
+   cover-reference rewrite, image-processing changes or other shared `resources`
+   pipeline changes. Skip ordinary Markdown edits referencing existing validated
+   images. After a cache wipe, heavy concurrency sometimes causes transient resize
+   timeouts on valid WebP files. Retry once before diagnosing a bug.
    ```bash
    rm -rf resources/_gen public
    nohup sh -c 'npx hugo --gc --minify -D --panicOnWarning' > /tmp/build.log 2>&1 &
    # poll with: tail -f /tmp/build.log ; grep -ci 'error\|panic' /tmp/build.log
    ```
    A cold-cache full-language build with `-D` typically takes 9-10 minutes.
-3. **Delete `tools/_webp_conversion_map.tsv`** once the reference rewrite is
-   confirmed correct. It is a temporary intermediate file, not a repo artifact.
+3. After confirming the rewrite, delete `tools/_webp_conversion_map.tsv`.
+   Keep this intermediate file out of Git.
 
 ## Hugo resource caches
 
-Keep original images in `assets/`, page bundles, or `static/` under version
-control. Hugo writes processed images and assets under `resources/_gen/`.
-CI caches this directory between builds and publishes files from `public/`.
+Track originals in `assets/`, page bundles or `static/`. Hugo writes processed
+images and assets to `resources/_gen/`. CI caches this directory between builds
+and publishes from `public/`.
 
-Keep the root ignore rules scoped to `/resources/_gen/` and `/resources/json/`.
-Run `git ls-files -- resources/_gen resources/json` to check for accidentally
-tracked cache files. Expect no output, including after a build with `--gc`.
+Scope root ignores to `/resources/_gen/` and `/resources/json/`.
+Expect no output from `git ls-files -- resources/_gen resources/json`,
+even after a `--gc` build.
 
 ## Purge Cloudflare Cache After Deleting/Renaming Images (Critical)
 
+For every conversion, rename or deletion pass, including WebP conversion and
+cover or ad-image regeneration, identify affected paths. Follow
+[rule 28](28-website-release-verification.md) for authorization before purging. In Cloudflare dashboard →
+Caching → Configuration → Purge Cache, choose Custom Purge for specific old URLs
+or Purge Everything for site-wide conversion. Deleting and redeploying leaves
+the separate edge cache intact.
+
 `netlify.toml` sends `Cache-Control: public, immutable, s-maxage=31536000,
 max-age=31536000` on `/img/*` and every `.png`/`.jpg`/`.jpeg`/`.webp` response.
-**"Immutable" tells Cloudflare's edge (and browsers) it never needs to
-revalidate that URL, so it will keep serving the old bytes for up to a full
-year even after the origin file is deleted, unless the cache is explicitly
-purged.**
-
-This was confirmed as a real, live bandwidth-waste bug 2026-09: after
-`741bfbe84e4` converted ~928 PNG/JPG/JPEG files to WebP and deleted the
-originals, Cloudflare kept serving stale copies of at least one deleted file
-(`installedantenna.png`, originally 13.3MB) at close to its pre-conversion
-size on repeat requests, weeks after the source file was gone from the repo
-and Netlify origin. The dead URL was not falling through to a small 404 page,
-it was still resolving to the old cached asset.
-
-**After every image conversion, rename, or deletion pass (WebP conversion,
-cover regeneration, ad-image regeneration), purge the affected paths from
-Cloudflare:** Cloudflare dashboard → Caching → Configuration → Purge Cache →
-Custom Purge (list the specific old URLs), or Purge Everything for a
-site-wide conversion pass like this one. Do not assume deleting the file from
-the repo and redeploying is sufficient; the edge cache is a separate
-long-lived store from the origin.
+Browsers and Cloudflare need no revalidation for up to a year. In 2026-09,
+`741bfbe84e4` converted ~928 PNG/JPG/JPEG files and deleted the originals.
+Weeks after deletion from Git and Netlify, repeated requests for
+`installedantenna.png` still returned nearly the original 13.3MB from
+Cloudflare instead of a small 404 page.
 
 ## Excluded From Conversion (Keep as PNG)
 
-- `static/img/windows11/*`, `static/img/ios/*`, `static/img/android/*` — Windows
-  tile icons and iOS touch icons referenced from `static/manifest.json`.
-- `static/img/favicon.png`, `apple-touch-icon-192.png`,
-  `apple-touch-icon-144-precomposed.png`, `maskable_icon.png`, `512x512.png`,
-  `96x96.png` — referenced directly in `layouts/partials/extended_head.html` and
+- Keep Windows tile and iOS touch icons in `static/img/windows11/*`,
+  `static/img/ios/*` and `static/img/android/*` for `static/manifest.json`.
+- Keep `static/img/favicon.png`, `apple-touch-icon-192.png`,
+  `apple-touch-icon-144-precomposed.png`, `maskable_icon.png`, `512x512.png` and
+  `96x96.png` for direct references in `layouts/partials/extended_head.html` and
   `static/manifest.json`.
-- All `.gif` files (animated content: tutorial screen-recordings, the
-  OrangeWebsite ad animation). GIF-to-WebP animated conversion is out of scope
-  for this pipeline; only static PNG/JPG/JPEG are converted.
+- Skip all `.gif` files, including tutorial screen recordings and the OrangeWebsite
+  animation. Animated GIF-to-WebP conversion falls outside this static pipeline.
 
 ## 2275 Cover References Left Pointing at Deleted Raster Files (Found and Fixed 2026-09)
 
-A live symptom report ("this article's cover image is missing:
-`/articles/the-ideal-ubiquiti-unifi-networking-setup-both-simple-and-advanced/`") traced
-back to the original `741bfbe84e4` WebP conversion commit itself, not a later regression.
-`convert_images_to_webp.py` correctly deleted the `.png`/`.jpg`/`.jpeg` and created the
-`.webp`, but `rewrite_webp_references.py`'s global "cover" category replacement (a plain
-`dict[old_string] = new_string` built from the TSV map, applied via string substitution
-across every text file) silently failed to rewrite 2275 `cover:` front-matter lines across
-17 languages (222 unique English articles/sections, mirrored across a subset of
-translations each). Since `postcover.html`'s `resources.Get` returns `nil` for a path that
-no longer exists on disk, every affected page fell through to an empty
-`<figure class="post-cover"></figure>` with **no image at all**, plus a dead `og:image` URL,
-and the build produced zero warnings or errors, exactly the "invisible until a human
-reports it" failure pattern described in
-`.clinerules/15-hugo-internal-template-overrides-and-relative-urls.md`.
-
-**Root cause of the miss was never fully isolated** (the original TSV map and script run
-logs no longer exist to diff against), but the fix does not require knowing why the
-original rewrite pass skipped these 2275 lines: every single one of them already had a
-same-stem `.webp` file sitting on disk (the real converted image was never lost, only the
-front-matter *pointer* to it), so the fix is a pure text substitution, not an image
-regeneration. Confirmed this holds for **all** 2275 broken references, in every language,
-with zero exceptions, before writing a single byte.
-
-**Detection query** (run this after any bulk image rename/conversion, not just this one):
+Run this fresh after every bulk rename or conversion and when diagnosing missing
+covers. Compare each broken translation's `cover:` with its English sibling's
+`cover:` before attributing failures to one commit.
 
 ```python
 import os, re, glob
@@ -233,96 +175,85 @@ for md in glob.glob('content/**/index.*.md', recursive=True) + glob.glob('conten
 print(len(broken))
 ```
 
-**Fix approach**: for each broken reference, check whether a same-stem `.webp` exists
-(`os.path.splitext(basename)[0] + ".webp"` in `assets/img/cover/`). If yes, and the exact
-old path string appears **exactly once** in the file (verified per-file before writing, to
-guarantee the substitution cannot touch an unrelated occurrence), rewrite the extension in
-place. If no same-stem `.webp` exists, that page needs real image regeneration via
-`tools/generate_cover_images.py --force`, not a text fix — none of the 2275 hit that case
-this time, but do not assume that will always be true.
+- **Extension mismatch.** Check `os.path.splitext(basename)[0] + ".webp"` in
+  `assets/img/cover/` for each broken path. Before writing, verify the same-stem
+  `.webp` exists and the exact old path occurs exactly once per file. Only then
+  replace the extension in place to protect unrelated matches. Missing same-stem
+  `.webp` files require `tools/generate_cover_images.py --force` for genuine image
+  loss. All 2275 historical references passed the checks across every locale
+  before editing. None of those 2275 needed regeneration.
+- **Translation mismatch.** A slug-derived filename matching neither the English
+  cover nor any real file points to glotta. All 16 non-English translations of
+  the 2026 article `content/articles/flock-cameras-public-safety-or-surveillance-2026/`
+  used a never-generated `cover:` from the URL slug instead of the English image.
+  This separate bug produces the same symptom.
 
-**A second, unrelated bug with the identical symptom was found in the same audit**: all 16
-non-English translations of one 2026 article
-(`content/articles/flock-cameras-public-safety-or-surveillance-2026/`) had a `cover:` value
-derived from the article's URL slug (a filename that was never actually generated) instead
-of the real English cover image, a translation-tool (glotta) slug/cover mismatch with no
-connection to the WebP conversion. **Lesson: "missing cover image" has more than one
-possible root cause on this site.** Always run the detection query above fresh rather than
-assuming every broken cover reference traces back to the same historical commit; compare
-the broken translation's `cover:` value against its English sibling's `cover:` value to
-tell the two failure modes apart (WebP-conversion miss: broken ref matches a real file with
-a different extension; glotta slug mismatch: broken ref matches neither the English cover
-nor any real file, but a slug-derived filename that was never generated).
+The missing cover at
+`/articles/the-ideal-ubiquiti-unifi-networking-setup-both-simple-and-advanced/`
+traced to the original `741bfbe84e4` conversion. `convert_images_to_webp.py`
+deleted `.png`/`.jpg`/`.jpeg` and created `.webp` correctly.
+`rewrite_webp_references.py` applied a global TSV-based cover substitution
+(`dict[old_string] = new_string` across every text file) but silently missed 2275
+`cover:` lines across 17 languages, covering 222 unique English articles/sections
+and varying translation subsets. Missing TSV and logs left the cause of these 2275 misses unresolved.
+For missing paths, `resources.Get` in `postcover.html` returns `nil`, yielding
+`<figure class="post-cover"></figure>`, a dead `og:image` URL and zero build
+warnings or errors. See `.clinerules/15-hugo-internal-template-overrides-and-relative-urls.md`.
 
 ## Upstream Fix: Image-Generation Scripts Already Output WebP
 
-`tools/generate_ad_images.py` and `tools/generate_cover_images.py` (the two
-OpenAI/gpt-image-2 pipelines, see `.clinerules/10-cover-image-generation.md` and
-`.clinerules/07-ad-cta-guidelines.md`) both already request
-`"output_format": "webp"` from the API and save via
-`img.save(dest_path, "WEBP", quality=85, method=6)`. No changes were needed
-there; this conversion pipeline exists only to clean up the large backlog of
-pre-existing raster images that predate those scripts, plus any manually-added
-image that bypasses them.
+`tools/generate_ad_images.py` and `tools/generate_cover_images.py` needed no changes.
+Both OpenAI/gpt-image-2 pipelines already request `"output_format": "webp"` and
+save via `img.save(dest_path, "WEBP", quality=85, method=6)`. See
+`.clinerules/10-cover-image-generation.md` and `.clinerules/07-ad-cta-guidelines.md`.
+Convert only older backlog and images bypassing these scripts.
 
 ## "Image Cannot Be Displayed" Report Traced to Cloudflare Edge, Not the Repo (2026-09)
 
-A user reported a specific cover image
-(`A_cartoon_illustration_depicting_a_home_with_interconnected_devices.webp`, used by
-`content/articles/the-ideal-ubiquiti-unifi-networking-setup-both-simple-and-advanced/index.en.md`)
-as "cannot be displayed because it contains errors" in their browser. Investigation found
-**zero corruption anywhere in the repository or build pipeline**:
+For a single browser report ("cannot be displayed because it contains errors"),
+check source, Git, cache, build and output before changing code or content.
+The following checks cleared `A_cartoon_illustration_depicting_a_home_with_interconnected_devices.webp`
+in `content/articles/the-ideal-ubiquiti-unifi-networking-setup-both-simple-and-advanced/index.en.md`.
 
-- The source blob in `assets/img/cover/` decodes cleanly via `webpinfo -diag`, `dwebp`, and
-  `PIL.Image.load()` (1456x816, no error detected).
-- Every git commit that ever touched this file, across all 19 language branches
-  (`git log --all --oneline -- 'assets/img/cover/....webp'`), points at the identical blob
-  hash (`8ce8762952df3d97b992633c2b1f47e551549541`), confirmed via `git ls-tree <commit> --
+- `assets/img/cover/` source decoded cleanly at 1456x816 with `webpinfo -diag`,
+  `dwebp` and `PIL.Image.load()`.
+- `git log --all --oneline -- 'assets/img/cover/....webp'` across all 19 language
+  branches confirmed identical blob `8ce8762952df3d97b992633c2b1f47e551549541`
+  via `git ls-tree <commit> --
   <path>` + `git cat-file -s <blob>` for every commit, including `origin/website-en-alt`
-  HEAD (the branch Netlify actually serves per `.clinerules/14`).
-- Every Hugo-generated resized derivative (`_240x135`, `_480x269`, `_731x410`, `_1200x630`,
-  `_1920x1076`) in both `resources/_gen/images/` and a fresh `/tmp` build decodes cleanly
-  with zero errors.
-- A full repo-wide integrity scan (`PIL.Image.open().load()` on all 6,467 `.webp` files,
-  excluding `node_modules`/`public`/`.git`/`.venv`/`themes`) found **zero** corrupt files.
-- The `<figure class=post-cover>` markup on the article correctly emits a `<picture>` with
-  a real `srcset` of the four resized derivatives, and `imagessitemap.xml` also correctly
-  references only the resized derivatives, never the raw un-resized path.
+  HEAD (Netlify's serving branch per `.clinerules/14`).
+- Every Hugo derivative (`_240x135`, `_480x269`, `_731x410`, `_1200x630`,
+  `_1920x1076`) decoded cleanly in `resources/_gen/images/` and a fresh `/tmp` build.
+- `PIL.Image.open().load()` found zero corrupt files across all 6,467 `.webp`
+  files excluding `node_modules`/`public`/`.git`/`.venv`/`themes`.
+- `<figure class=post-cover>` emitted `<picture>` with four resized derivatives
+  in `srcset`. `imagessitemap.xml` listed only resized derivatives, no raw path.
 
-**Conclusion: this is a live Cloudflare edge-cache issue, not a repo bug**, matching the
-`Cache-Control: public, immutable, s-maxage=31536000` behavior already documented above
-("Purge Cloudflare Cache After Deleting/Renaming Images"). Every fetch tool available in
-this environment (`fetch_web_content`, `mcp-webresearch visit_page`, raw `curl` with a
-browser `User-Agent`) got an identical Cloudflare bot-challenge `403` for **every** URL on
-`simeononsecurity.com` tested, including unrelated cover images, the homepage, and
-`sitemap.xml` (only `robots.txt` and `favicon.ico` returned `200`), so none of those tools
-can be used to directly inspect what Cloudflare's edge is currently serving for a specific
-asset. **When a user reports a single broken image and the repo/git/build/cache all check
-out clean, do not keep searching the repo for a bug that is not there.** The fix is a
-Cloudflare cache purge for that specific URL (or "Purge Everything" if the scope is
-unclear), not a code or content change. There is no Cloudflare purge automation in this
-repo's CI (`branch_build_hugo_en.yml` has `CLOUDFLARE_API_TOKEN`/`CLOUDFLARE_ZONE_ID` as
-declared secrets but every step that would use them is commented out), so a purge must be
-done manually via the Cloudflare dashboard or API by someone with zone access.
+After clean checks, stop searching the repo. The incident pointed to Cloudflare
+edge caching (`Cache-Control: public, immutable, s-maxage=31536000`). A bot challenge
+prevented direct inspection. `fetch_web_content`, `mcp-webresearch visit_page`
+and raw `curl` with a browser `User-Agent` all returned `403` on every tested
+`simeononsecurity.com` URL, including unrelated covers, homepage and `sitemap.xml`,
+except `robots.txt` and `favicon.ico` (`200`).
+
+With approval, have someone with zone access manually purge the specific URL
+via dashboard or API. If scope is unclear, obtain approval for Purge Everything. CI has no automated purge.
+`branch_build_hugo_en.yml` declares `CLOUDFLARE_API_TOKEN`/`CLOUDFLARE_ZONE_ID`
+but comments out every consuming step.
 
 ## Restricting Pinterestbot in `robots.txt`
 
-Applied alongside this conversion since Pinterest is a pure image scraper and
-was a meaningful share of image bandwidth. `static/robots.txt` is the file
-actually served (verified identical to the built `public/robots.txt`);
-`layouts/_default/robots.txt` is a Hugo template that is currently unused
-(the static file takes priority) but is kept in sync as a safety net in case
-`enableRobotsTXT` config ever changes. Pinterest's documented crawler docs
-(`pinterest.com/bot.html`) give the real user-agent token as `Pinterestbot`;
-`Pinterest` is kept as a second `User-agent:` line since some third-party bot
-lists still use that shorter alias. Per Pinterest's own docs, `Crawl-delay`
-values above 1 second are silently truncated to 1, so `Crawl-delay: 1` is
-already the strictest rate limit robots.txt can express for this bot. Since
-Pinterestbot only ever fetches images and cannot render article/page HTML,
-its whole `User-agent` block is `Disallow: /` plus `Allow: /img/`, restricting
-it to the image directory tree only. Updated 2026-09 to also add `pinterest.com`
-and `pinterest.com/` as explicit `User-agent` tokens in both `static/robots.txt`
-and `layouts/_default/robots.txt`, since some Pinterest-affiliated fetchers
-(e.g. link-preview/unfurl requests triggered when a user pastes a URL into
-Pinterest) have been observed identifying with the bare domain rather than
-the `Pinterestbot` product token.
+Pinterest image scraping consumed significant bandwidth. Keep served
+`static/robots.txt` (verified identical to `public/robots.txt`) in sync with
+`layouts/_default/robots.txt`. Static takes priority today. The unused Hugo
+template protects against `enableRobotsTXT` changes.
+
+- Use `Pinterestbot` per `pinterest.com/bot.html` and retain `Pinterest` as a
+  second `User-agent:` for third-party lists. Pinterest silently truncates
+  `Crawl-delay` above 1 second to 1. Use the strictest limit, `Crawl-delay: 1`.
+- Pinterestbot fetches only images and cannot render page HTML. Restrict its
+  `User-agent` block to images with `Disallow: /` and `Allow: /img/`.
+- Keep `pinterest.com` and `pinterest.com/` as explicit `User-agent` tokens in
+  `static/robots.txt` and `layouts/_default/robots.txt`. Added in 2026-09,
+  these cover affiliated fetchers identifying by bare domain instead of
+  `Pinterestbot`, including previews triggered by pasting links into Pinterest.

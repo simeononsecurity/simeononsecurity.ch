@@ -1,93 +1,66 @@
 # Writeups Format — CTF, Sherlock, and Challenge Write-Ups
 
-This rule defines the structure for every file under `content/writeups/`. Writeups
-document a specific challenge, box, or exercise (HackTheBox Machines, Challenges,
-Sherlocks, and any other CTF-style platform). Rule `03-content-writing-style.md`
-governs prose voice for the whole site and still applies here.
+Apply this format throughout `content/writeups/`. Cover one challenge, box
+or exercise from HackTheBox Machines, Challenges, Sherlocks or another CTF
+platform. Follow site prose rule `03-content-writing-style.md`.
 
-Use [sos-write-writeup](../.agents/skills/sos-write-writeup/SKILL.md) to turn
-supplied challenge material into a writeup or revise an existing one.
-Use [sos-opsec-review](../.agents/skills/sos-opsec-review/SKILL.md) to review
-publication redactions across the walkthrough, media, and downloads.
+- [sos-write-writeup](../.agents/skills/sos-write-writeup/SKILL.md) covers supplied challenge material and existing writeup revisions.
+- [sos-opsec-review](../.agents/skills/sos-opsec-review/SKILL.md) covers publication redactions in walkthroughs, media and downloads.
 
-**A writeup reads like a person casually explaining how they solved the challenge,
-not like an incident report or an audit log.** Use the existing
-`hackthebox-challenges-crypto-*` writeups and `hackthebox-invite-challenge` as the
-tone reference. Short paragraphs, first person ("I ran...", "you'll get..."),
-plain sentences. No numbered meta-structure, no metadata tables, no section
-literally titled explaining why the document exists.
+Explain how you solved the challenge in a casual first-person voice. Match `hackthebox-challenges-crypto-*`
+and `hackthebox-invite-challenge` with short paragraphs and plain sentences
+("I ran...", "you'll get..."). Avoid incident reports and audit logs.
 
 ## The Skeleton
 
-Every writeup follows this simple shape:
+1. **Article front matter.** Include `title`, `date`, `draft`, `toc`,
+   `description`, `tags`, `cover`, `coverAlt` and `coverCaption`.
+2. **Intro.** In one short paragraph of two to four sentences, name the
+   platform, challenge and starting material. Optionally paraphrase a short
+   official scenario as you would for a friend. Never blockquote the blurb
+   verbatim like a disclaimer.
+3. **`## Provided Files:`** List exactly what you received (files, ciphertext,
+   zip archive or other input).
+4. **`## Walk Through:`** Describe each step. Reserve `###` headings for distinct
+   phases such as password cracking, triage and disassembly. A short crypto
+   challenge needs no `###` subheadings. One paragraph per step works.
+5. **Result.** Close with a flag or result block such as `### Flag Example:`.
+   Apply the redaction rules below.
 
-1. **Front matter**, same fields as any article (`title`, `date`, `draft`, `toc`,
-   `description`, `tags`, `cover`, `coverAlt`, `coverCaption`).
-2. **One short intro paragraph** (two to four sentences) naming the platform, the
-   challenge, and what you were given. If the platform has a short official
-   scenario blurb, you can fold its idea into your own words. Do not quote it
-   verbatim in a blockquote as if it were a legal disclaimer, just describe the
-   setup the way you would tell a friend what the challenge handed you.
-3. **`## Provided Files:`** listing exactly what you started with (files, cipher
-   text, a zip, whatever the challenge gave you).
-4. **`## Walk Through:`**, the actual solve. Use `###` subheadings only when the
-   solve has genuinely distinct phases (cracking a password, then triage, then
-   digging through disassembly). A short crypto challenge does not need any `###`
-   subheadings at all, one paragraph per step is fine.
-5. **Closing flag or result block**, `### Flag Example:` or similar, with the
-   answer redacted per the rules below.
-
-That is the whole shape. Do not add a metadata blockquote, a "What Is This?"
-section, a "Why This Write-Up Exists" section, or numbered `## 1.` / `## 2.`
-top-level headings. Those read as an AI-generated audit trail, not as a person's
-notes from solving a box.
+Keep this structure. Omit metadata blockquotes, metadata tables, purpose sections
+such as “What Is This?” or “Why This Write-Up Exists” and numbered structures
+such as `## 1.` / `## 2.` top-level headings.
 
 ## How to Explain the Technical Steps
 
-Explain findings the way a person actually reaches them when solving a challenge,
-not the way a report retroactively justifies them:
-
-- **State what a command told you, then move on.** "Running `nm` shows a pile of
-  `cmd_*` functions" is enough. Do not add a second paragraph analyzing why you
-  ran `nm` before `objdump`, a "cost versus what it proves" table, or a formal
-  ordering rationale. A real solver just says what they did and what they found.
-- **Skip the tool-selection justification.** Nobody solving a CTF writes "the
-  reasoning for choosing this tool first is..." They just run the tool.
-- **Use plain transition phrasing**: "next up," "once that's done," "from there,"
-  "worth noting," "the annoying part was." Avoid clinical transitions like
-  "this section documents," "the following table summarizes," or "this process
-  yields."
-- **Do not add a "Key Takeaways" bullet list at the end.** A real writeup ends
-  when the flag or answer is found, sometimes with one closing line, not with a
-  bulleted lessons-learned recap.
-- **Do not invent or describe security incidents that did not happen during your
-  own work**, including a fake tool-output or prompt-injection storyline. If
-  something genuinely unusual happened while working the challenge, mention it in
-  one plain sentence in context (for example, a red herring string that looked
-  like a flag but wasn't). Never dedicate a headed section to narrating an
-  "incident," since that is one of the biggest tells that an AI assistant wrote
-  the document instead of a person.
+- **Report each action and finding in order.** “Running `nm` shows a pile
+  of `cmd_*` functions” suffices. Skip retrospective tool-selection or order
+  arguments, such as why `nm` preceded `objdump`, “the reasoning for choosing
+  this tool first is...” or a “cost versus what it proves” table.
+- **Use casual transitions.** Try “next up,” “once that's done,” “from there,”
+  “worth noting,” or “the annoying part was.” Avoid “this section documents,”
+  “the following table summarizes,” and “this process yields.”
+- **Describe only your own experience.** Never invent security incidents,
+  tool output or prompt-injection stories. Mention a genuine surprise, such as
+  a false flag string, in one plain sentence in context. Never give an
+  “incident” its own section.
+- **Stop at the flag or answer.** One closing line is fine. Omit “Key Takeaways”
+  and other bulleted lessons-learned recaps.
 
 ## Redacting Scored Answers
 
-When a challenge scores against specific literal values (a flag, a hash, an IP,
-a count) and you do not want to hand out the answer directly:
+Use these rules when withholding literal scored answers (flag, hash, IP or count).
 
-- Match the lighter, existing convention on this site: show the real command,
-  but swap only the final scored value for a bracketed placeholder in the output,
-  for example `<sha1 build id>` or `<sha256 digest>`. Keep everything else in the
-  output real (the ELF header text, the format strings, and so on).
-- For a literal flag, use the legacy `HTB{XXXXXX_XXXXXXX_XXXXXX}` placeholder
-  style already used across the crypto writeups.
-- Do not add a disclaimer paragraph explaining that values were redacted "so this
-  document contains no scoreable answers." Just show the placeholder in the
-  output and move on, the way the crypto writeups already do with their flag
-  examples.
+- Show the real command. Replace only the final scored output value with a
+  bracketed placeholder such as `<sha1 build id>` or `<sha256 digest>`.
+  Preserve all other output, including ELF header text and format strings.
+- Follow the crypto writeups' legacy `HTB{XXXXXX_XXXXXXX_XXXXXX}` flag style.
+- Omit redaction disclaimers such as “so this document contains no scoreable
+  answers.” Show the placeholder alone in place of the answer.
 
 ## Splitting Mixed Command and Output
 
-Per `03-content-writing-style.md`'s code block rule, put the command in its own
-fenced block and the output in a separate one:
+Follow `03-content-writing-style.md`. Fence commands and output separately.
 
 ```bash
 sha256sum phantom_ring/agent
@@ -97,23 +70,19 @@ sha256sum phantom_ring/agent
 <sha256 digest>  phantom_ring/agent
 ```
 
-Existing older writeups on this site sometimes show `$ command` and its output
-together in one fence. That legacy style is fine to leave alone when editing an
-existing file, but new writeups should split them.
+Older files under revision allow legacy `$ command` and output in
+one fence. Split them in new writeups.
 
 ## Fidelity Check Before Committing a Writeup
 
-When the user hands you a full draft and asks for it to become a writeup:
+For a supplied full draft, check each item before committing.
 
-- [ ] Preserve every real technical step and finding from the source. Do not
-      drop detail just to shorten the piece.
-- [ ] Strip any structural element that reads as AI-generated: metadata
-      blockquote tables, "What Is This?" / "Why This Write-Up Exists" sections,
-      numbered `## 1.` / `## 2.` top-level headings, a "Key Takeaways" recap, or
-      a narrated "incident" section.
-- [ ] Rewrite the tone into first person, casual, and direct, matching the
-      `hackthebox-challenges-crypto-*` writeups.
-- [ ] Split mixed command and output blocks per the code block rule.
-- [ ] No em dashes, no semicolons, per `05-ai-writing-avoidance.md`. Ordinary
-      casual words like "just," "actually," and "really" are fine here since
-      they match this site's existing writeup voice, unlike a formal article.
+- [ ] Retain every real technical step and finding, regardless of length.
+- [ ] Remove metadata blockquote tables, “What Is This?” / “Why This Write-Up
+      Exists” sections, numbered `## 1.` / `## 2.` headings, “Key Takeaways”
+      recaps and narrated “incident” sections.
+- [ ] Match the casual, direct first-person `hackthebox-challenges-crypto-*` voice.
+- [ ] Split mixed command and output blocks.
+- [ ] Follow `05-ai-writing-avoidance.md`. No em dashes or semicolons.
+      Writeups allow casual words such as “just,” “actually,” and “really”
+      outside the formal article style.

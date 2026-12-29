@@ -1,9 +1,9 @@
 # AI Writing Avoidance (Anti-Pattern Rules)
 
-This rule extends `03-content-writing-style.md` with a precise list of patterns,
-constructions, and words that make writing read as AI-generated. Apply these rules
-to every piece of content written for this site: articles, guides, course pages,
-practice-test reasoning strings, and any prose in templates or partials.
+Apply these word and phrase checks alongside `03-content-writing-style.md` to all
+site content, including articles, guides, course pages, practice-test reasoning
+strings and prose in templates or partials. Rule 03 governs structure, em dashes,
+semicolons and emphasis. These checks target signs of unedited LLM output.
 
 For the prose review, use
 [sos-write-article](../.agents/skills/sos-write-article/SKILL.md) on articles
@@ -13,28 +13,24 @@ lessons and quiz explanations, or
 Use [sos-article-readability](../.agents/skills/sos-article-readability/SKILL.md)
 when assigning a separate reader pass for clarity and skimmability.
 
-Rule 03 covers structure (em dashes, semicolons, bold/italic usage). This rule
-covers the word-level and phrase-level signals that trained readers immediately
-associate with unedited LLM output.
-
 ## Banned Constructions
 
-Never use these sentence patterns, regardless of topic or content type:
+Reject these patterns across topics and formats.
 
-- **"Not just X, but also Y"** — rewrite as two plain sentences.
-- **"In today's fast-paced / ever-evolving world…"** — cut the opener entirely.
-- **"It remains to be seen…"** — commit to a claim or omit the sentence.
-- **"Imagine a world where…"** — start with the actual situation, not a hypothetical.
-- **"X is not alone in…"** — state the fact directly without the framing device.
-- **Stacked vague hedges** — "may possibly perhaps" — pick one or remove it.
-- **Announcing the conclusion** — never open or close with "In conclusion,"
-  "In summary," "In closing," "To summarize," or "Moreover, in this article we…"
+| Pattern | Correction |
+|---|---|
+| "Not just X, but also Y" | Write two plain sentences. |
+| "In today's fast-paced / ever-evolving world…" | Delete the opener. |
+| "It remains to be seen…" | Commit to a claim or drop the sentence. |
+| "Imagine a world where…" | Start with the real situation. |
+| "X is not alone in…" | State the fact directly. |
+| Stacked hedges like "may possibly perhaps" | Use at most one permitted hedge. |
+| Announced conclusions | Never open or close with "In conclusion," "In summary," "In closing," "To summarize," or "Moreover, in this article we…" |
 
 ## Banned Words and Phrases
 
-Do not use any word or phrase from this list anywhere in content output.
-If the word appears in a direct quote or a code sample, that is acceptable;
-prose sentences must not contain it.
+Exclude these words and phrases throughout content except in direct quotes,
+code samples and precise technical uses below.
 
 ```
 can, may, just, that, very, really, literally, actually, certainly, probably,
@@ -50,39 +46,31 @@ skyrocketing, opened up, powerful, inquiries, ever-evolving
 
 ### Why each category matters
 
-**Vague modal filler** (`can, may, could, might, perhaps, probably, basically,
-actually, just, very, really, literally, certainly`): these words dilute claims.
-Replace them with specific facts or delete the sentence if it has nothing
-concrete to say.
-
-**AI hype vocabulary** (`game-changer, unlock, revolutionize, groundbreaking,
-cutting-edge, powerful, skyrocket, boost, disruptive, exciting, remarkable`):
-these words signal that a model defaulted to marketing tone. Replace with a
-measurable fact or a direct description of what the thing does.
-
-**Pseudo-academic filler** (`hence, furthermore, moreover, thus, elucidate,
-intricate, pivotal, testament, stark, illuminate, tapestry, navigating,
-landscape`): these words pad sentences without adding information. Delete them
-or rewrite the sentence without them.
-
-**Metaphor clusters** (`delve, dive deep, embark, craft, tapestry, realm,
-abyss, glimpse into`): these phrases are overused to the point of meaninglessness.
-Say what the reader will actually do, learn, or see.
+- **Vague modal filler** (`can, may, could, might, perhaps, probably, basically,
+  actually, just, very, really, literally, certainly`) weakens claims. Supply concrete
+  facts or delete empty sentences.
+- **AI hype vocabulary** (`game-changer, unlock, revolutionize, groundbreaking,
+  cutting-edge, powerful, skyrocket, boost, disruptive, exciting, remarkable`) sounds
+  promotional. Give a measurement or describe the function directly.
+- **Pseudo-academic filler** (`hence, furthermore, moreover, thus, elucidate,
+  intricate, pivotal, testament, stark, illuminate, tapestry, navigating,
+  landscape`) adds length without information. Delete or rewrite.
+- **Metaphor clusters** (`delve, dive deep, embark, craft, tapestry, realm,
+  abyss, glimpse into`) lose meaning through overuse. Say what readers will do, learn or see.
 
 ## Additional Formatting Rules
 
-- **No asterisks** in prose. Bold is expressed with `**` only where rule 03
-  explicitly requires it (key term on first mention, lead-in bullet term, bold
-  intro weight phrase). Do not bold arbitrary phrases mid-sentence for emphasis.
-- **No hashtags** anywhere in content, including the end of social-formatted posts.
-- **No markdown in plain-text contexts** — do not wrap prose in code fences,
-  do not add `---` horizontal rules inside article bodies.
+- Reserve asterisks for rule 03 emphasis. Use `**` only for required bold,
+  e.g. first key terms, bullet lead-ins and introductory exam weights.
+  Avoid arbitrary mid-sentence bold.
+- Omit hashtags everywhere, including social post endings.
+- Keep Markdown out of plain text. Never fence prose or insert `---` rules in article bodies.
 
 ## Metaphors and Clichés
 
-Avoid all figurative language unless it is an established technical term.
+Replace figurative language with plain facts unless using established technical terms.
+Avoid clichés such as
 
-Examples of clichés to avoid:
 - "low-hanging fruit"
 - "move the needle"
 - "double down"
@@ -90,30 +78,27 @@ Examples of clichés to avoid:
 - "at the end of the day"
 - "think outside the box"
 
-If you catch yourself reaching for a metaphor, replace it with the plain fact.
-
 ## Generalizations
 
-Do not open or anchor a claim with a broad sweeping statement about "all
-organizations," "every developer," "most users," or "the industry."
-Ground every claim in a specific scenario, statistic, or named technology.
+Never open or support claims with sweeping statements about "all organizations,"
+"every developer," "most users," or "the industry." Ground every claim in a specific
+scenario, statistic or named technology.
 
 ## Self-Review Checklist
 
-Before finalizing any content, confirm:
+Before finalizing any content, verify all seven conditions.
 
-1. Zero em dashes in the entire output.
-2. Zero words from the banned list above.
-3. No sentence starts with "In conclusion," "Moreover," or "It is important to note."
-4. No asterisk formatting outside of rule-03-sanctioned bold/italic uses.
+1. No em dashes anywhere.
+2. No banned words outside listed exceptions.
+3. No sentences starting with "In conclusion," "Moreover," or "It is important to note."
+4. No asterisks beyond rule-03-sanctioned bold and italics.
 5. No hashtags.
 6. No "not just X, but also Y" constructions.
-7. Every hedged claim either carries a specific source/fact or is deleted.
+7. Every hedge has a specific source or fact. Delete unsupported claims.
 
 ## Technical Uses of Otherwise Banned Words
 
-Preserve an established technical noun when it is the requested subject or the
-precise name of a component. For example, `agent harness` names the software around
-a model and is appropriate in a comparison of agent harnesses. The promotional
-verb in phrases such as "harness the power" remains banned. Define the technical
-term, use it only where needed, and review other prose against the existing list.
+Preserve established technical nouns naming the requested subject or an exact component.
+For example, `agent harness` names software around a model in an agent harness comparison.
+Ban promotional verbs such as "harness the power". Define technical terms, use only
+where necessary and check remaining prose against the list.

@@ -1,74 +1,61 @@
 # Ad Creative CTA Guidelines
 
-This rule documents the call-to-action (CTA) and creative direction standards used
-in the `tools/generate_ad_images.py` ad generation pipeline. Apply these principles
-any time you add a new brand, write ad copy for an existing brand, or update the
-`AD_SYSTEM_PROMPT` in the generator.
+Apply these call-to-action (CTA) and artwork standards when adding brands,
+writing existing brand copy or editing `AD_SYSTEM_PROMPT` in
+`tools/generate_ad_images.py`.
 
-Use [sos-ad-creative](../.agents/skills/sos-ad-creative/SKILL.md) when preparing
-CTA copy, brand artwork, or size variants.
-Use [rule 27](27-web-quality-and-lighthouse.md) when a shared ad change
-affects loading, layout stability, or browser audit findings.
-Use [ad partials](../.agents/skills/sos-ad-partials/SKILL.md) for placement
-wiring, referral matching, draft previews, and rendered verification.
+- [sos-ad-creative](../.agents/skills/sos-ad-creative/SKILL.md) covers CTA copy, artwork and sizes.
+- [rule 27](27-web-quality-and-lighthouse.md) covers shared changes affecting loading, layout stability or browser audits.
+- [ad partials](../.agents/skills/sos-ad-partials/SKILL.md) covers placement wiring, referral matching, draft previews and rendered checks.
 
 ## CTA Best Practices
 
-Every ad generated for this site follows these rules:
+Every ad must communicate one offer, one CTA and one code in under two seconds.
+Similar choices discourage action when urgency is low. Never compete for clicks
+within one unit. See the referral exception below.
 
-- **Action-oriented verbs.** CTA button or text must open with a verb: "Shop Now",
-  "Get Yours", "Save Today". Never a noun or passive phrase.
-- **Value proposition front-and-center.** The discount percentage or dollar amount
-  must be one of the first readable elements. Do not bury it below the fold or
-  in small type.
-- **Urgency.** Include a time anchor ("Today", "Limited Time") to create a reason
-  to act. Keep it honest — do not invent deadlines that do not exist.
-- **Code visibility.** The discount code (`SIMEONONSECURITY`) must be a focal
-  element of the ad. Display it as a coupon badge or pill. It is not an afterthought.
-- **High contrast.** CTA text must stand out sharply against the background. Yellow
-  (`#fbbf24`) on dark navy (`#111827`) is the house standard. Never low-contrast
-  gray-on-gray or light-on-light.
-- **Scannable in under two seconds.** One clear offer, one CTA, one code. No
-  competing calls to action in the same ad unit.
-- **Brand name always visible.** The brand name must appear as a readable element,
-  not hidden in a logo alone.
-- **Consumer benefit, not product feature.** The copy must state what the buyer
-  gains (privacy protection, surveillance awareness, tactical readiness) rather than
-  listing product attributes. Name the problem it solves.
-- **Single focused offer.** When a viewer does not feel an urgent need, presenting
-  multiple similar options causes them to take no action. One ad, one offer.
-- **Two-option pattern (primary + low-commitment alternative).** If an ad or page
-  needs a secondary path, disguise the second action as a softer alternative, not
-  a competing offer. Example: "Shop Now" as the primary CTA and "Learn More" as
-  the secondary link. The primary must be more visually prominent.
-- **Social proof when available.** Short copy like "Trusted by 2,000+ security
-  professionals" reinforces that the viewer is not alone in purchasing. Place below
-  the primary CTA, not above it.
-- **Curiosity hook for audience building.** Ads targeting cold audiences can use a
-  question or incomplete statement to drive clicks from people who are not yet ready
-  to buy. This trades short-term conversion for long-term audience growth.
+- **Benefit.** Name the problem and buyer gain (privacy protection, surveillance
+  awareness, tactical readiness). Avoid feature lists.
+- **Brand.** Show a readable name beyond the logo.
+- **Discount.** Make the percentage or dollar amount among the first readable elements.
+  Never bury the offer below the fold or in small type. Feature `SIMEONONSECURITY` in a
+  coupon badge or pill.
+- **Action.** Start CTA buttons and text with a verb ("Shop Now", "Get Yours",
+  "Save Today"). Never start with a noun or passive phrase.
+- **Urgency.** Give an honest time anchor ("Today", "Limited Time"). Never
+  invent deadlines.
+- **Contrast.** Use sharp contrast. House standard is yellow (`#fbbf24`) on
+  dark navy (`#111827`). Never use low-contrast gray-on-gray or light-on-light.
+
+Adapt to the audience and placement.
+
+- **Secondary path.** If the page or ad needs one, offer a softer link
+  ("Learn More") below the visual priority of the primary CTA ("Shop Now").
+  Never introduce a competing offer.
+- **Social proof.** When available, place short reassurance such as
+  "Trusted by 2,000+ security professionals" below the primary CTA, never above.
+- **Cold audiences.** An optional question or incomplete statement invites
+  clicks from readers unready to buy. This trades immediate conversions for
+  long-term audience growth.
 
 ## Reader intent and CTA fit
 
-Start with the task the reader came to complete. Read the host page and match
-one verified product benefit to the reader's next step. For general rotation,
-choose a benefit relevant to the site's security and IT audience.
+Read the host page. Match one verified benefit to the reader's task and next
+step. For general rotation, target the site's security and IT audience.
 
-Use the approved destination to choose the verb and object. A product collection
-supports “Browse RayHunter Devices.” A store homepage supports “Browse Field
-Gear” when the catalogue spans multiple product lines. Keep claims within the
-guide's evidence and the offer's terms. Review the benefit, CTA, and image
-alternative in the smallest slot and in each applicable locale. Follow the
-[ad creative workflow](../.agents/skills/sos-ad-creative/SKILL.md#match-the-cta-to-the-reader)
-to record the evidence.
+Choose the verb and object from the approved destination. Examples include “Browse RayHunter
+Devices” for a product collection or “Browse Field Gear” for a store homepage
+spanning multiple product lines. Stay within guide evidence and offer terms.
+Review the benefit, CTA and image alternative in the smallest slot and every
+applicable locale. Record evidence with the
+[ad creative workflow](../.agents/skills/sos-ad-creative/SKILL.md#match-the-cta-to-the-reader).
 
-For bandwidth-sharing ads, say the reader shares unused internet bandwidth.
-Explain how the service uses the connection when the format has room. Leave
-out sample balances, payout promises, and passive-income claims. Verify the
-current offer against the provider's product and referral pages. If the
-provider retires bandwidth sharing, remove the campaign from the
-bandwidth-sharing topic pool in `ads/select-english.html`; keep named
-placements only if the existing referral destination supports the new offer.
+For bandwidth sharing, state readers share unused internet bandwidth. Explain
+connection use where space permits. Omit sample balances, payout promises and
+passive-income claims. Verify the offer against current product and referral pages. If the
+provider retires sharing, remove the campaign from the bandwidth-sharing pool
+in `ads/select-english.html`. Retain named placements only if the existing
+referral destination supports the new offer.
 
 ## Public Advertising Examples and Templates
 
@@ -81,19 +68,17 @@ full-size and template URLs in the rendered page.
 
 ## HTML Ad Partial Standards
 
-Every brand ad partial (lazy, eager, eager-floating) must follow this structure:
+Apply these standards to all brand partials (lazy, eager, eager-floating).
 
-- Discount code displayed with `color: #93c5fd` (light blue) on dark background.
-- CTA text displayed with `color: #fbbf24` (yellow) as a `<strong>` element.
-- Background for the CTA strip: `#111827` (near-black).
-- Link uses `rel="noopener nofollow sponsored"` on all sponsor links.
-- `title` attribute on the `<a>` tag names the brand, the product category, and
-  the discount code.
-- Lazy variants: `fetchpriority="low" loading="lazy"`.
-- In-page eager variants: `fetchpriority="high" loading="eager"`.
-- Floating variants: `position: fixed; bottom: 20px; left: 20px; z-index: 9999`.
-  The shared slot appears from 1540×480 px. Use native lazy loading at low
-  priority initially. The viewport script raises priority for a visible ad.
+- Show the code in light blue (`color: #93c5fd`) on dark. Use yellow
+  (`color: #fbbf24`) `<strong>` CTA text on a near-black `#111827` strip.
+- Set `rel="noopener nofollow sponsored"` on every sponsor link. Name the
+  brand, product category and discount code in the `<a>` element's `title`.
+- Lazy variants use `fetchpriority="low" loading="lazy"`.
+- In-page eager variants use `fetchpriority="high" loading="eager"`.
+- Floating variants use `position: fixed; bottom: 20px; left: 20px; z-index: 9999`.
+  The shared slot appears from 1540×480 px. Start with low-priority native lazy
+  loading. The viewport script raises priority for a visible ad.
 
 ## Responsive artwork and outlines
 
@@ -119,36 +104,33 @@ outline follows the creative and the keyboard focus ring clears the outline.
 
 ## Sentinel-Crop Pipeline
 
-The image generation pipeline uses a sentinel-colour technique to handle extreme
-aspect ratios (such as the 728×90 leaderboard banner):
+Use this pipeline for extreme aspect ratios such as the 728×90 leaderboard banner.
 
-1. The prompt instructs the image model to fill all canvas area outside the ad
-   content band with solid bright-magenta `#FF00FF`.
-2. After generation, PIL scans every pixel, finds the bounding box of all
-   non-magenta pixels, and crops to that box.
-3. The cropped image is resized to the exact target pixel dimensions.
-4. Output is saved as WebP quality 85.
+1. Prompt the model to fill the canvas outside the ad band with solid bright
+   magenta `#FF00FF`.
+2. After generation, use PIL to scan every pixel and crop to the bounding box
+   of all non-magenta pixels.
+3. Resize to exact target dimensions.
+4. Save as WebP quality 85.
 
-The sentinel colour `#FF00FF` must never appear in actual brand artwork or copy.
+Never use sentinel `#FF00FF` in real brand artwork or copy.
 
 ## Brand Colour Enforcement (Critical)
 
-The image model may hallucinate off-brand colours — most commonly **pink, rose,
-coral, fuchsia, or warm purple** — especially when the sentinel colour `#FF00FF`
-is present in the prompt. To prevent this:
+The `#FF00FF` prompt especially risks off-brand pink, rose, coral, fuchsia
+or warm purple.
 
-- The `AD_SYSTEM_PROMPT` must include an explicit banned-colour block naming pink
-  and all warm-red/purple tones as forbidden.
-- The `build_user_brief` function must repeat the ban as a `BANNED COLOURS` line
-  directly in the user message, after the sentinel rule.
-- If a generated image contains visible pink or off-brand colour, delete it and
-  regenerate with `--brand <slug> --force`. Do not commit a pink ad.
-- After regeneration, visually inspect the output before committing.
+- Explicitly ban pink and all warm-red/purple tones in an `AD_SYSTEM_PROMPT`
+  banned-colour block.
+- Repeat the ban in `build_user_brief` as a `BANNED COLOURS` line in the user
+  message after the sentinel rule.
+- Delete any image with visible pink or off-brand colours. Regenerate with
+  `--brand <slug> --force` and inspect visually before committing. Never commit
+  a pink ad.
 
 ## Brand Color Palette (STS Collective product lines)
 
-All three STS Collective product-line brands (RayHunter, FlockYou, Eye Spy) share
-the STS Collective palette:
+RayHunter, FlockYou and Eye Spy share the STS Collective palette.
 
 | Role    | Hex       | Usage                            |
 |---------|-----------|----------------------------------|
@@ -163,68 +145,56 @@ salmon, warm red, and warm purple are all banned.
 
 ## Adding a New Brand
 
-When adding a new brand to `tools/generate_ad_images.py`:
+Update `tools/generate_ad_images.py` and the site.
 
-1. Add an entry to the `BRANDS` list with keys: `slug`, `name`, `url`, `tagline`,
+1. Add a `BRANDS` list entry with keys `slug`, `name`, `url`, `tagline`,
    `product_descriptor`, `audience`, `colors`, `discount`, `ads`.
-2. `product_descriptor` must name what the brand sells in four to six words. It
-   appears as a subtitle in the generated ad so viewers know immediately what the
-   brand offers.
-3. Create three HTML partials in `layouts/partials/ads/<parent-folder>/`:
-   - `<slug>-lazy.html` — `fetchpriority="low" loading="lazy"`
-   - `<slug>-eager.html` — `fetchpriority="high" loading="eager"`
-   - `<slug>-eager-floating.html` — fixed position, 255×212 image, hidden below 900px
-4. Add the lazy partial path to the `$ads` slice in
-   `layouts/partials/ads/random-lazy.html`, and add the matching eager/floating
-   partial paths to the `$ads` slices in `layouts/partials/ads/random-eager.html`
+2. Name what the brand sells in four to six words for the generated ad subtitle
+   (`product_descriptor`).
+3. Create three partials in `layouts/partials/ads/<parent-folder>/`.
+   - `<slug>-lazy.html` uses `fetchpriority="low" loading="lazy"`.
+   - `<slug>-eager.html` uses `fetchpriority="high" loading="eager"`.
+   - `<slug>-eager-floating.html` uses fixed positioning and a 255×212 image, hidden below 900px.
+4. Add the lazy path to the `$ads` slice in `layouts/partials/ads/random-lazy.html`.
+   Add matching paths to the `$ads` slices in `layouts/partials/ads/random-eager.html`
    and `layouts/partials/ads/random-eager-floating.html`.
-5. Run the generator to produce the WebP images:
-   `.venv/bin/python tools/generate_ad_images.py --brand <slug>`
-6. Visually inspect every generated image before committing. If any image contains
-   pink or off-brand colour, run `--brand <slug> --force` to regenerate it.
+5. Generate WebPs with `.venv/bin/python tools/generate_ad_images.py --brand <slug>`.
+6. Inspect every image visually before commit. Regenerate pink or off-brand
+   images with `--brand <slug> --force` as above.
 7. Add matching prefetch blocks to
-   `themes/soshellofriend/layouts/partials/preload-images.html` (see
-   "Preloading Ad Images" below). Skipping this step does not break the ad
-   itself, but it means the browser has to discover and fetch the ad image cold
-   instead of having it prefetched during `<head>` parsing.
-8. Commit the generated images in `assets/img/ads/<slug>/` alongside the partials.
+   `themes/soshellofriend/layouts/partials/preload-images.html` (see below).
+   Omitting a block leaves the ad functional but forces a cold fetch instead
+   of prefetch during `<head>` parsing where theme prefetch runs.
+8. Commit `assets/img/ads/<slug>/` images alongside the partials.
 
 ## Preloading Ad Images
 
-The production layout overrides the theme's ad prefetch partial. Keep
-`layouts/partials/preload-images.html` free of global ad image hints. Check the
-rendered page for the selected ad asset and its intended loading attributes.
-Apply the matching-derivative checks below only where the theme prefetch runs.
+**Production overrides the theme prefetch partial.** Keep
+`layouts/partials/preload-images.html` free of
+global ad image hints. Check the selected asset and loading attributes in
+rendered output. Apply the derivative checks below only where theme prefetch runs.
 
-`themes/soshellofriend/layouts/partials/preload-images.html` emits
-`<link rel="prefetch">` tags for every ad brand's image variants so the browser
-starts fetching them before the ad partial itself renders further down the page.
-Every brand actually used in the `random-lazy.html` / `random-eager.html` /
-`random-eager-floating.html` rotation pools should have a corresponding block
-here (Presearch, OrangeWebsite, Pawnsapp, Earnapp, Amazon Audible,
-Traffmonetizer, StartMail, Bitdefender, STS Collective, RayHunter, FlockYou,
-Eye Spy, and Signal and Steel, as of 2026-09).
+**Theme rotation.** `themes/soshellofriend/layouts/partials/preload-images.html`
+emits `<link rel="prefetch">` for every brand's variants before the ad renders.
+Each brand used by `random-lazy.html`, `random-eager.html` or
+`random-eager-floating.html` should have a block. As of 2026-09 these included
+Presearch, OrangeWebsite, Pawnsapp, Earnapp, Amazon Audible, Traffmonetizer,
+StartMail, Bitdefender, STS Collective, RayHunter, FlockYou, Eye Spy and
+Signal and Steel.
 
-**The `resources.Get` path and every `.Resize` call's dimension/format string
-must be copy-pasted byte-for-byte from the ad partial into the preload block.**
-Hugo's resource cache keys a resized image by its exact `.Resize` argument
-string, so `"468x60 webp q90"` and `"468x60 webp q80"` are two different cache
-entries even though they look almost identical. If the preload block uses a
-different resize string than the ad partial, the `<link rel="prefetch">`
-warms a resource the ad never actually requests, and the real ad image is
-still fetched cold. Verify alignment after adding a new preload block by
-building locally and confirming the prefetched filename
-(`<stem>_<width>x<height>.webp`) appears both in the `<link rel="prefetch">`
-tag and in the ad partial's own rendered `<picture>`/`<img>` markup on the
-same built page.
+**Coverage.** Give each distinct partial its own block even with shared CTA styles.
 
-When a brand has more than one distinct ad partial (STS Collective's
-`stscollective`, `rayhunter`, `flockyou`, and `eyespy` are four separate
-partials sharing one `img/ads/stscollective/` and three sibling `img/ads/`
-directories; Signal and Steel has a square/mpu partial and a separate
-728x90-only banner partial), give each partial its own preload block. Do not
-assume one block covers a whole brand family just because the CTA styling is
-shared.
+- STS Collective has four (`stscollective`, `rayhunter`, `flockyou`, `eyespy`)
+  across `img/ads/stscollective/` and three sibling `img/ads/` directories.
+- Signal and Steel has a square/mpu partial and a separate 728x90-only banner.
+
+**Cache identity.** Copy the `resources.Get` path and every `.Resize`
+dimension/format string byte-for-byte from the partial into the block.
+Hugo keys derivatives by exact `.Resize` argument. With `"468x60 webp q90"`
+versus `"468x60 webp q80"`, `<link rel="prefetch">` warms a different cache
+entry and the ad still fetches cold. After adding a block, build locally.
+Confirm the same filename (`<stem>_<width>x<height>.webp`) in both
+`<link rel="prefetch">` and the ad's rendered `<picture>`/`<img>` on one page.
 
 ## Referral Ads with Official Brand Assets
 
@@ -238,19 +208,22 @@ Keep the English artwork and destination in the brand's lazy, eager, and floatin
 partials under `layouts/partials/ads/`. Store the final WebP creatives in
 `assets/img/ads/<brand>/` at 300×250, 468×60, 728×90, and 255×212. Serve the
 in-page sizes in a responsive `<picture>` and include the benefit, offer, and CTA
-in the image alt text. The 255×212 floating slot appears from 900px.
-The English selectors in `layouts/partials/ads/random-*.html` share the keyword matcher.
-A named brand or service in the title takes priority over incidental body
-keywords. The STS Collective product lines and Signal & Steel use the catalog's
-name patterns to resolve the placement when the title and body both match.
-DigitalOcean prioritizes cloud and VPS topics in titles over body
-keywords. Broader body matches preserve existing product targeting. DigitalOcean agent hosting uses
-OpenClaw, Hermes Agent, and headless or persistent AI agent titles. Venice uses
-private AI chat and uncensored model topics. General English rotation includes
-DigitalOcean VPS, NextDNS, the Proton bundle, and Venice alongside existing ads.
-UptimeRobot uses the keyword matcher for service monitoring, downtime alerts,
-and public status page topics. SoFi uses banking article titles. Audible and Prime use
-the English floating slot.
+in the image alt text. The 255×212 floating partial appears from 900px,
+subject to the shared outer slot limits below.
+
+The English selectors in `layouts/partials/ads/random-*.html` share a keyword
+matcher. Named brands or services in titles outrank incidental body keywords.
+Preserve existing product targeting for broader body matches.
+
+- STS Collective product lines and Signal & Steel use catalog name patterns
+  when both title and body match.
+- DigitalOcean prioritizes cloud and VPS titles over body keywords. Agent
+  hosting targets OpenClaw, Hermes Agent and headless or persistent AI agent titles.
+- Venice targets private AI chat and uncensored models.
+- UptimeRobot matches service monitoring, downtime alerts and public status pages.
+- SoFi targets banking titles. Audible and Prime use the English floating slot.
+- General English rotation includes DigitalOcean VPS, NextDNS, the Proton
+  bundle and Venice alongside existing ads.
 
 Check Proton plan links by selecting each service on the live referral page and
 opening the resulting URL in a fresh session. The `pr.tn` shortener drops plan
@@ -301,14 +274,13 @@ Add benefit copy and any availability or shipping note to every applicable
 banners with the site's theme tokens, a localized advertisement label,
 product name, benefit, and CTA. Include copy only for campaigns enabled in
 that locale. Use existing approved artwork in English. Use `english_html`
-with a decorative CSS motif
-when the English artwork has outdated terms or rights have changed.
+with a decorative CSS motif when the English artwork has outdated terms or rights have changed.
 Match the catalog URL to the English creative, including its tracking parameters.
 Leave offer amounts, discount claims, and currency out when the localized
 creative cannot establish the conditions. Put affiliate and referrer
 compensation disclosures in the existing page disclosure area. Keep them out
-of ad markup and artwork. Missing locale approval or required HTML copy and
-destination suppresses the candidate. A slot with no candidates renders nothing.
+of ad markup and artwork. Suppress a candidate if locale approval, required HTML copy
+or destination is missing. A slot with no candidates renders nothing.
 
 Run `python3 tools/test_ad_localization.py --hugo <CI Hugo binary>`. The
 fixture renders each brand partial across the configured locales and verifies

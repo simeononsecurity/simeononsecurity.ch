@@ -1,39 +1,42 @@
 # Hugo Internal Template Overrides and relativeURLs Pitfalls
 
-This rule documents two real, previously-undetected Hugo configuration bugs found and
-fixed in this repo (2026-09), plus the diagnostic technique used to find them. Both bugs
-were "invisible" in the sense that the site built cleanly with zero warnings/errors;
-the only symptom was wrong runtime behavior.
-
-Use [sos-hugo-layout-changes](../.agents/skills/sos-hugo-layout-changes/SKILL.md)
-to trace or edit an override,
-[sos-hugo-validation](../.agents/skills/sos-hugo-validation/SKILL.md) to verify
-rendered URL or template behavior, and
+Two Hugo bugs fixed in 2026-09 produced wrong runtime output without build
+warnings or errors. Use
+[sos-hugo-layout-changes](../.agents/skills/sos-hugo-layout-changes/SKILL.md)
+to trace or edit overrides, [sos-hugo-validation](../.agents/skills/sos-hugo-validation/SKILL.md)
+for rendered URLs or templates and
 [sos-release-validation](../.agents/skills/sos-release-validation/SKILL.md)
-when the issue involves deployed output or workflow triggers.
+for deployed output or workflow triggers.
 
 ## Bug 1: `{{ template "_internal/X.html" . }}` Does Not Override Hugo's Built-In X.html
 
-This project had custom overrides at `layouts/_internal/opengraph.html`,
-`layouts/_internal/twitter_cards.html`, and `layouts/_internal/google_news.html`,
-invoked from `themes/soshellofriend/layouts/partials/head.html` via
-`{{ template "_internal/opengraph.html" . }}` etc. **This silently does nothing.**
-Hugo (confirmed on v0.163.3) always renders its own built-in embedded partial for these
-three names and completely ignores the project's `layouts/_internal/` file when called
-via `template "_internal/...."`. No warning, no error, no build-time signal at all.
+Hugo v0.163.3 silently selects embedded partials over same-named files in
+`layouts/_internal/` for `template "_internal/...."`. Calls such as
+`{{ template "_internal/opengraph.html" . }}` in
+`themes/soshellofriend/layouts/partials/head.html` bypassed
+`layouts/_internal/opengraph.html`, `layouts/_internal/twitter_cards.html` and
+`layouts/_internal/google_news.html`.
 
-**Symptom:** the rendered `<head>` only ever contained Hugo's minimal built-in Open
-Graph set (`og:url`, `og:title`, `og:description`, `og:locale`, `og:type`, `og:image`).
-None of this project's ~250 lines of custom meta tags in `opengraph.html` (robots,
-googlebot, HandheldFriendly, keywords, canonical-adjacent tags, schema.org itemprops,
-pagination link rels, wot-verification, etc.) ever reached production. This is how a
-site can silently go a long time with `<meta name="robots">` never appearing on any page.
-
-**The correct override mechanism** (per current Hugo docs, and confirmed empirically
-with an isolated reproduction): move the file to `layouts/partials/<name>.html` (or
-`layouts/_partials/<name>.html`) and call it with `{{ partial "<name>.html" . }}`
-instead of `{{ template "_internal/<name>.html" . }}`. Verified with a minimal
-isolated Hugo project:
+- **Symptom.** The rendered `<head>` showed only the built-in Open Graph set
+  (`og:url`, `og:title`, `og:description`, `og:locale`, `og:type`, `og:image`).
+  Production missed all ~250 custom lines from `opengraph.html`, including
+  `<meta name="robots">` on every page, googlebot, HandheldFriendly, keywords,
+  canonical-adjacent tags, schema.org itemprops, pagination link rels and wot-verification.
+- **Diagnose.** Build with `--panicOnWarning`. Even on a clean build, grep for
+  `<meta name=robots` in minified output and check quoted attributes in
+  unminified HTML. If both lack the tag but later, separate calls still emit
+  `extended_head.html`'s `theme-color`/`canonical`, check the suspect
+  `template "_internal/..."` call for a collision.
+- **Check each name.** Compare every `_internal/` name with
+  https://gohugo.io/templates/embedded/ before changing calls. Collisions include
+  `opengraph.html`, `twitter_cards.html`, `google_news.html`, `disqus.html` and
+  `google_analytics.html`. Isolated tests confirmed noncolliding
+  `microsoft_clarity.html`, `utterances.html`, `schema.html` and `pagination.html`
+  work with `{{ template "_internal/customname.html" . }}`.
+- **Fix collisions.** Move files to `layouts/partials/<name>.html` or
+  `layouts/_partials/<name>.html`. Replace `{{ template "_internal/<name>.html" . }}`
+  with `{{ partial "<name>.html" . }}` per Hugo docs. A minimal project confirmed
+  both outcomes.
 
 ```
 # layouts/_internal/opengraph.html + {{ template "_internal/opengraph.html" . }}
@@ -43,32 +46,14 @@ isolated Hugo project:
 -> renders the project's custom content correctly.
 ```
 
-This bug is **specific to names that collide with a real Hugo-provided embedded
-partial** (`opengraph.html`, `twitter_cards.html`, `google_news.html`, `disqus.html`,
-`google_analytics.html`, etc — check https://gohugo.io/templates/embedded/ for the
-current authoritative list). A custom name that does NOT collide with a real Hugo
-internal (`microsoft_clarity.html`, `utterances.html`, `schema.html`, `pagination.html`
-in this repo) works fine when called via `{{ template "_internal/customname.html" . }}`
-- confirmed with an isolated test. Do not assume every `_internal/` file in this repo
-has this bug; check each name against Hugo's actual embedded-template list first.
-
-**Diagnostic technique used to find this:** build with `--panicOnWarning` (clean, no
-signal) then directly grep the rendered HTML for a tag that should be present
-(`<meta name=robots`, remembering minified HTML omits attribute quotes) and confirm
-it is missing on both a minified and unminified build. Once missing, bisect by
-checking whether OTHER tags emitted later by unrelated logic (`extended_head.html`'s
-`theme-color`/`canonical`, which run in a separate partial call) DO appear -- if those
-appear but the target tag from the suspect partial does not, and the suspect partial
-is invoked via `template "_internal/..."`, suspect this exact bug.
-
 ## Bug 2: `relativeURLs = true` Rewrites Absolute href/src Into Depth-Relative Paths
 
-`config/_default/config.toml` (and until this fix, `config/language/en/config.toml`
-too) set `relativeURLs = true`. This setting is **not the same** as leaving URLs
-absolute-but-root-relative (`/js/x.js`). It rewrites every literal absolute
-`href`/`src` HTML attribute into a path relative to the CURRENT page's directory
-depth: `./js/x.js` at the site root, `../js/x.js` one level deep, `../../js/x.js`
-two levels deep, and so on. Confirmed empirically with an isolated Hugo project:
+`config/_default/config.toml` and `config/language/en/config.toml` both set
+`relativeURLs = true` before the fix. HTML post-processing rewrites literal
+root-relative `href`/`src` values in `<a href>`, `<script src>` and `<link href>`
+according to page depth. For example, `/js/x.js` becomes `./js/x.js` at root,
+`../js/x.js` one level down and `../../js/x.js` two levels down. An isolated
+Hugo project confirmed the rewrite.
 
 ```
 baseURL = "https://example.org/"
@@ -78,236 +63,182 @@ relativeURLs = true
 # rendered one level deep:      <script src="../js/test.js">
 ```
 
-**This does NOT affect Go template helpers** (`.Permalink`, `.RelPermalink`,
-`absURL`, `relURL`, `absLangURL`, `relLangURL`) -- those always resolve correctly and
-consistently regardless of `relativeURLs`. It ONLY affects the automatic HTML
-post-processing pass that rewrites literal `<a href>`, `<script src>`, `<link href>`
-attribute values already present in rendered output.
+`relativeURLs` leaves Go helpers `.Permalink`, `.RelPermalink`, `absURL`, `relURL`,
+`absLangURL` and `relLangURL` unchanged. Only the rendered HTML pass rewrites values.
 
-**Real-world symptom observed in Cloudflare access logs:** thousands of 404s for
-ever-deepening, garbage URLs like
-`/tags/.net-framework-4.0/writeups/guides/practice-tests/recommendhome/checklists/js/sw-prefetch.js`.
-Root cause: `extended_head.html`/`prepend_head.html` hardcode
-`<script defer src="/js/sw-prefetch.js">`. With `relativeURLs=true`, Netlify's custom
-`404.html` (served at whatever deep URL a bot/browser requests, per SPA-style 404
-handling) still contains the SAME depth-relative reference computed for `404.html`'s
-own nominal root-level depth (`./js/sw-prefetch.js`). A client that resolves this
-relative reference against the actual (much deeper) request URL, rather than against
-`/404.html`'s own URL, computes an ever-deepening wrong path on every retry, exactly
-matching the multi-segment garbage seen in the logs.
-
-**Fix:** set `relativeURLs = false` in `config/_default/config.toml` (and remove the
-override in `config/language/en/config.toml`, which had explicitly re-set it to
-`true`, overriding the `_default` value for the primary EN build). `canonifyURLs`
-can safely stay `true` alongside `relativeURLs = false` -- confirmed with an isolated
-test that the combination produces fully-qualified absolute URLs
-(`https://example.org/js/x.js`) with no regressions to `.RelPermalink`/`relURL`
-output (those remain correctly root-relative, e.g. `/sub/`, regardless of either
-setting).
-
-**Verification after the fix:** grep the built HTML for the known-bad reference (e.g.
-`sw-prefetch`) on pages at multiple different URL depths (home, a section list page,
-a deeply-nested article) and confirm every occurrence resolves to the identical,
-fully-qualified absolute URL rather than a depth-varying relative one.
+- **Symptom.** Cloudflare logged thousands of progressively deeper 404s such as
+  `/tags/.net-framework-4.0/writeups/guides/practice-tests/recommendhome/checklists/js/sw-prefetch.js`.
+- **Cause.** `extended_head.html`/`prepend_head.html` hardcode
+  `<script defer src="/js/sw-prefetch.js">`. With `relativeURLs=true`, Hugo
+  computes `./js/sw-prefetch.js` for root-level `404.html`. Netlify serves custom
+  `404.html` at any deep request URL (SPA-style 404 handling). Clients resolve
+  against the requested URL instead of `/404.html`, adding path segments on retries.
+- **Fix.** Keep `relativeURLs = false` in `config/_default/config.toml` and
+  `config/language/en/config.toml`. The former English `true` override
+  superseded `_default`. Isolated tests confirm `canonifyURLs`
+  safely stays `true` alongside `relativeURLs = false`, yielding absolute
+  `https://example.org/js/x.js`. `.RelPermalink`/`relURL` stay root-relative
+  (e.g. `/sub/`) regardless of either setting.
+- **Verify.** Grep built HTML for `sw-prefetch` on home, a section list and a
+  deeply nested article. Expect the same fully qualified URL at every depth.
 
 ## General Lesson: Config-Level Settings That Silently Corrupt Output With No Build Signal
 
-Both bugs above share a pattern worth remembering for future audits of this repo:
-Hugo will build 100% cleanly (`--panicOnWarning`, zero errors) while silently
-producing wrong runtime output. Neither bug is detectable by running the build; both
-require diffing actual rendered HTML content against what the source templates
-clearly intend. When investigating a reported runtime symptom (missing meta tag,
-wrong URL, 404 pattern in logs), always:
+A 100% clean `--panicOnWarning` build misses both bugs. For missing meta tags,
+wrong URLs or 404 patterns in logs, compare rendered output with template intent.
 
-1. Reproduce the exact symptom in a fresh local build using the real production
-   `--config` flag.
-2. Grep the rendered output (not just the template source) for the expected content.
-3. If the source template clearly should produce X but the rendered output doesn't
-   contain X, suspect a config-level setting or a template-call mechanism issue
-   before assuming the template logic itself is wrong.
-4. Reproduce the suspected mechanism in an isolated minimal Hugo project (a few
-   files in `/tmp`) to confirm the exact behavior before touching the real repo.
+1. Reproduce the exact symptom in a fresh local build with production `--config`.
+2. Grep rendered HTML for expected content.
+3. If expected output is absent, check settings and template invocation before
+   blaming template logic.
+4. Confirm the mechanism in a minimal Hugo project under `/tmp` before repo edits.
 
 ## Current `bump.md` Policy (User Directive, 2026-09-19)
 
-Do not change `bump.md` for every content or interface commit. Use `bump.md` only
-when **at least two** of the following conditions are true:
+Use `bump.md` only when at least two conditions hold. Record which two in
+the commit or review notes before editing `bump.md`.
 
-1. The change is a critical functionality fix which affects every site variant.
-2. The content update affects every language.
-3. Updating every language version of the site is necessary for the change.
+1. A critical functionality fix affects every site variant.
+2. A content update affects every language.
+3. The change requires updating every language version.
 
-For a minor UI or front-end change, commit the source change without touching
-`bump.md`. Let the existing GitHub Actions workflows handle the normal language
-builds and deployment timing. Do not create a bump solely to force unrelated
-language builds after an ordinary content, rule, or interface change.
-
-Before touching `bump.md`, record which two conditions apply in the commit or
-review notes. If fewer than two apply, leave `bump.md` unchanged.
+With fewer than two, leave `bump.md` unchanged. Commit minor UI or front-end
+source edits without `bump.md`. Let GitHub Actions schedule normal language
+builds and deployments. Never touch `bump.md` solely to force unrelated
+language builds after ordinary content, rule or interface changes.
 
 ## Pushing a Content Fix to `master` Does Not Guarantee It Deploys (Confirmed 2026-09)
 
-The current repo has a **matrix workflow** at `.github/workflows/branch_build_hugo.yml`
-for the 16 non-English languages. Its push path filter includes `layouts/**`,
-`themes/**`, `assets/**`, `static/**`, `data/**`, and `config/_default/**`; its detect
-job rebuilds all 16 when any of these shared paths changes. The `EN_alt` workflow
-also includes `layouts/**` and `themes/**`. The legacy `EN` workflow only includes
-`bump.md` among its positive push paths, while `EN_github` includes `index.en.md`
-and `bump.md`. **Inspect the live workflow files**, rather than assuming there are
-still 19 independent per-language workflows (they were consolidated).
+Inspect live workflows. Consolidation replaced 19 independent language workflows.
 
-A shared layout-only commit therefore triggers the matrix and EN_alt, but not the
-legacy EN workflow. When the two-condition `bump.md` policy above applies, updating
-`bump.md` additionally triggers the legacy EN path and other bump-filtered outputs.
-A local merge does not fire any workflow; a future push to `master` is separately
-authorized, and the branch-build workflows can force-push generated `website-*`
-branches once triggered. Never treat a successful local merge as a live deployment.
+| Workflow | Positive push filters and effect |
+|---|---|
+| Matrix `.github/workflows/branch_build_hugo.yml` | Covers 16 non-English languages. Changes under `layouts/**`, `themes/**`, `assets/**`, `static/**`, `data/**` or `config/_default/**` make the detect job rebuild all 16. |
+| `EN_alt` | Includes `layouts/**` and `themes/**`. |
+| Legacy `EN` | Only `bump.md`. |
+| `EN_github` | Includes `index.en.md` and `bump.md`. Check the branch filter `[$default-branch]` separately. |
 
-**Do not assume** that because a workflow's path filter includes a broad pattern like
-`**/index.en.md`, every push touching any file under `content/` will fire it — path
-filters match the exact file list, and a previous unrelated push (e.g. a docs-only
-`.clinerules` commit) can coincidentally satisfy one language's filter (observed
-`Branch Build Hugo - es` and `- zh` firing on a clinerules-only commit, unrelated to
-their own path filters, likely because those two runs were still catching up from an
-earlier queued push) while genuinely missing another's. Verify via the Actions run list
-after any push whose deployment matters, rather than assuming the path filter logic
-worked as expected.
+A shared layout-only commit triggers the matrix and EN_alt, skipping legacy EN.
+When the two-condition `bump.md` policy applies, updating `bump.md` also triggers
+legacy EN and other bump-filtered outputs.
+
+Local merges trigger no workflows or deployment. Pushing to `master` requires
+separate authorization. Triggered builds might force-push generated `website-*` branches.
+
+Verify the Actions run list after every deployment-sensitive push. Filters
+match changed paths. `**/index.en.md` matches files named `index.en.md`
+across directories. Other edits under `content/` need a matching filter. Apparent matches sometimes reflect unrelated queued pushes.
+`Branch Build Hugo - es` and `- zh` appeared alongside a docs-only `.clinerules`
+commit outside their filters, likely catching up while other languages never ran.
 
 ## Ad Placement Bug Fixed Alongside This (2026-09)
 
-`layouts/partials/ads/random-eager.html` and `random-eager-floating.html` guarded
-their ad render with `{{ if and (not .IsHome) (.IsPage) }}`. `.IsPage` is `true` only
-for `kind = page` (single content pages); it is `false` for `kind = section` list
-pages. This repo has no dedicated `section.html`/`taxonomy.html`/`term.html`
-template, so every section/tag/taxonomy list page renders through the shared
-`_default/list.html`, which calls these same two ad partials. The `.IsPage` guard
-therefore silently zeroed out the eager banner ad and the floating ad on every
-list-type page on the site (`/articles/`, `/writeups/`, every `/tags/<x>/` page,
-etc.), leaving only the footer's `random-lazy.html` (which has no such restriction)
-showing on those pages. Fixed by changing the guard to `{{ if not .IsHome }}` in both
-files, matching the pattern `random-lazy.html` already used correctly.
+`layouts/partials/ads/random-eager.html` and `random-eager-floating.html` used
+`{{ if and (not .IsHome) (.IsPage) }}`. `.IsPage` returns `true` only for
+`kind = page` (single content) and `false` for `kind = section` lists.
+Without dedicated `section.html`/`taxonomy.html`/`term.html` templates, all section,
+tag and taxonomy lists call both partials through `_default/list.html`.
+
+The `.IsPage` guard hid eager banners and floating ads from `/articles/`,
+`/writeups/`, every `/tags/<x>/` and all other lists. Only the footer's
+`random-lazy.html` showed ads. Match `random-lazy.html` with
+`{{ if not .IsHome }}` in both eager partials.
 
 ## Invalid JSON-LD in `extended_footer.html` (Fixed 2026-09) and the Raw-HTML-in-Markdown Minifier Flake
 
-Two separate findings from the same investigation. Neither is a content bug in the page that
-reported the error.
+Neither failure originated in the reporting page's content.
 
 ### Finding 1: trailing comma made `OnlineBusiness` schema invalid on every page
 
-`themes/soshellofriend/layouts/partials/extended_footer.html` ended with an
-`OnlineBusiness` JSON-LD block carrying a **trailing comma** after its final property:
+`themes/soshellofriend/layouts/partials/extended_footer.html` ended its
+`OnlineBusiness` JSON-LD block with a trailing comma.
 
 ```json
 "url": "https://simeononsecurity.com",
   }
 ```
 
-Trailing commas are valid in JavaScript and invalid in JSON, so the block never passed a
-strict JSON parser. The consequence is silent: every page shipped invalid
-`application/ld+json`, so strict consumers (Google Rich Results, schema validators)
-discarded the `OnlineBusiness` schema entirely. Nothing in the build reported it.
-
-**Fix:** remove the trailing comma. Never "fix" this by disabling `--minify` or the JSON
-minifier.
+JavaScript allows trailing commas. Strict JSON rejects them. Every page shipped
+invalid `application/ld+json` without build warnings, so Google Rich Results and
+schema validators discarded `OnlineBusiness`. Remove the comma. Never disable
+`--minify` or the JSON minifier to mask the error.
 
 ### Finding 2: raw HTML in markdown is the minifier flake trigger
 
 After the comma fix, `npx hugo --minify -D --config config/language/en/config.toml`
-still failed intermittently, always naming the same page:
+still failed intermittently on the same page.
 
 ```
 failed to process "/sibling-sites/index.html": "...:8281:36": expected comma character
 or an array or object ending on line 8281 and column 36
 ```
 
-What the investigation established:
+1. **Frequency.** Identical retries passed. On the content then present,
+   2 of 9 minified builds failed (about 22 percent). `Total in ... ms` before
+   failure placed the error after complete rendering, during post-processing.
+2. **Control.** The unminified page rendered fully with valid JSON-LD in every
+   block. Only minification introduced corruption.
+3. **Misleading dump.** Hugo saves input to `$TMPDIR/hugo-transform-error<N>`.
+   The reported line 8281 had context labeled `16:` and the dump showed a
+   truncated `</s` closing tag. Verify independently.
+4. **Unique input.** Only `content/sibling-sites/index.en.md` under `content/`
+   included raw HTML, a literal `<script type="application/ld+json">` block
+   and `<u>`. All other pages used templates and shortcodes.
+5. **Positions.** One failure hit the raw `<script>` closing tag, the other
+   the immediately following MailerLite `<style type="text/css">` block.
+6. **Ads excluded.** All 43 files in `layouts/partials/ads/` had balanced
+   `div`, `span`, `a` and `style` tags and no `<script>`.
 
-1. **The failure is nondeterministic.** The identical command produced a clean build on
-   retry. Measured on the content that existed at the time: 2 failures in 9 minified
-   builds (about 22 percent). `Total in ... ms` prints before the error, so the site
-   renders fully and then dies in the post-processing pass.
-2. **The unminified render of the same page is complete and valid.** Every JSON-LD block
-   parses cleanly. The corruption is introduced by the minifier stage only.
-3. **Hugo's own debug dump is misleading.** On failure Hugo writes the input to
-   `$TMPDIR/hugo-transform-error<N>` and prints a context line whose line number does not
-   correspond to the reported position (the error said line 8281, the printed context was
-   labelled `16:`). In the dump the closing tag appeared truncated to `</s`. Do not treat
-   that dump as ground truth when diagnosing.
-4. **The page is the only page on the site that authors raw HTML in markdown.**
-   `content/sibling-sites/index.en.md` was the sole file under `content/` containing a
-   literal `<script type="application/ld+json">` block or a `<u>` tag. Every other page
-   gets its markup from templates and shortcodes.
-5. **Both failure positions land at or immediately after that raw `<script>` block.** One
-   error resolved at the block's own closing tag, the other inside the mailerlite
-   `<style type="text/css">` block which follows it directly in document order.
-6. **The ad partials were ruled out.** All 43 files under `layouts/partials/ads/` have
-   balanced `div`, `span`, `a`, and `style` tags, and none contains a `<script>`.
-
-**Rule: do not author raw HTML inside markdown content.** This is the convention rule 09
-already states ("Use shortcodes instead of raw HTML to avoid this requirement"). Put page
-schema in a template or shortcode, and use a `> **Warning:**` blockquote callout instead of
-`<u>`. The sibling-sites page had both constructs removed and now matches every other page
-in markup provenance.
+Never author raw HTML in Markdown. Follow rule 09 ("Use shortcodes instead of
+raw HTML to avoid this requirement"). Put page schema in a template or shortcode.
+Replace `<u>` with a `> **Warning:**` blockquote callout. Removing both constructs
+brought sibling-sites in line with other pages.
 
 ### Diagnosing a minifier failure on a page you just added
 
-1. **Do not assume your new content is at fault just because the error names your page.**
-   The path in the error is the page whose output was being minified, not the origin of the
-   malformed token. Retry the build once; if the second run passes, the trigger is
-   intermittent.
-2. **Compare the minified build against an unminified one.** If
-   `hugo -D --config config/language/<lang>/config.toml` (no `--minify`) renders the page
-   correctly, the content and templates are fine and the problem is in the minify stage.
-3. **Check whether the page authors raw HTML.** Run
-   `grep -rn '<[a-z]' content/<section>/<slug>/index.en.md`. If it returns a tag, that is
-   the suspect. Remove it.
-4. **Parse every JSON-LD block** using the type check below. Match both quoted and
+1. Retry once. A passing retry indicates an intermittent trigger. The error
+   names the output under minification, which might differ from the bad token's origin.
+2. Compare with `hugo -D --config config/language/<lang>/config.toml` without
+   `--minify`. A clean render isolates minification from content and template logic.
+3. Run `grep -rn '<[a-z]' content/<section>/<slug>/index.en.md`. Remove suspect raw tags.
+4. Parse every JSON-LD block with the type check below. Match both quoted and
    unquoted `type` attributes in minified output.
-5. **Check whether the failing element is inside an ad partial.** `layouts/partials/ads/`
-   is the only nondeterministic content in a build (`random-lazy.html` /
-   `random-eager.html` / `random-eager-floating.html` pick a random partial per page and
-   per build). Confirm with `grep -rn '<script' layouts/partials/ads/`. As of 2026-09 the
-   ad partials contain inline `<style>` only and **no** `<script>`, so they cannot be the
-   source of a JS or JSON minifier error.
-6. Derive the expected JSON-LD types and count from the page type and active
-   emitters. Figures, video, and other page-specific markup affect the total.
-   Follow [rule 22](22-seo-metadata-and-structured-markup.md) for the full check.
-
+5. Check whether the element comes from `layouts/partials/ads/`, the only
+   nondeterministic build content. `random-lazy.html`, `random-eager.html` and
+   `random-eager-floating.html` pick randomly per page and build. Run
+   `grep -rn '<script' layouts/partials/ads/`. In 2026-09, ads included inline
+   `<style>` only, no `<script>`, ruling out JS or JSON minifier errors from ads.
+6. Derive expected JSON-LD types and count from page type and active emitters,
+   including figures, video and other page-specific markup. Follow
+   [rule 22](22-seo-metadata-and-structured-markup.md) for the full check.
 
 ## Emitting JSON-LD From a Template Requires `jsonify` Plus `safeJS`
 
-Page-specific structured data belongs in a template, not in the markdown body (see the
-raw-HTML finding above). The author profile `Person` entity is the worked example:
-`layouts/partials/schema/author_person.html`, called from
-`layouts/partials/extended_head.html` behind
+Keep page-specific structured data in templates, outside Markdown bodies.
+For the author `Person` profile, `layouts/partials/extended_head.html` calls
+`layouts/partials/schema/author_person.html` behind
 `{{ if and .IsPage (eq .Section "authors") }}`.
 
-Build the object with `dict` and `slice` rather than hand-written JSON. That removes the
-whole class of trailing-comma and quote-escaping bugs, and it keeps every string escaped by
-Go's JSON encoder instead of by hand.
+Build new objects with `dict` and `slice`. Go's JSON encoder escapes strings
+and prevents manual quote and trailing-comma errors. Keep default HTML escaping.
 
-**The trap:** `{{ $person | jsonify }}` alone is not enough. Hugo renders templates with
-`html/template`, which treats the inside of a `<script>` element as a JavaScript context.
-The JavaScript-context escaper treats `jsonify` output as a string and emits a JS
-*string literal*. The page ends up with double-encoded JSON:
+`{{ $person | jsonify }}` alone double-encodes JSON. Hugo's `html/template`
+treats `<script>` content as JavaScript and escapes `jsonify` output as a JS
+string literal.
 
 ```
 <script type="application/ld+json">"{\"@context\":\"https://schema.org\", ...}"</script>
 ```
 
-A JSON parser accepts the outer string. JSON-LD needs the encoded object. Add the final pipe:
+Apply `safeJS` only to encoded JSON so JSON-LD receives the serialized object.
 
 ```gotemplate
 <script type="application/ld+json">{{ $person | jsonify | safeJS }}</script>
 ```
 
-Use the serialized-object pattern for new markup. Keep the JSON encoder's default HTML
-escaping and apply `safeJS` to the encoded JSON. Inspect existing hand-written blocks in
-`site_schema.html` with the same rendered-output checks.
-
-**Verification:** parse every block rather than eyeballing it. Wrap the parse in a type check,
-because a double-encoded block parses successfully as a Python `str` and a naive script
-reports it as valid:
+Parse and type-check every rendered block, including hand-written
+`site_schema.html` markup. A double-encoded outer string parses successfully
+as a Python `str`.
 
 ```python
 import re, json
@@ -320,40 +251,32 @@ for i, b in enumerate(re.findall(r'<script[^>]*application/ld\+json[^>]*>(.*?)</
     print(i, 'PARSED', [node.get('@type') for node in nodes])
 ```
 
-Also confirm the `@id` you emit matches the reference other pages use. `site_schema.html`
-points `Organization.founder` at `$baseURL + authors/simeononsecurity/#person`, so the profile
-page has to publish a `Person` with that exact `@id` for the two nodes to resolve to one
-entity.
+Match each emitted `@id` to cross-page references. `site_schema.html` points
+`Organization.founder` at `$baseURL + authors/simeononsecurity/#person`.
+Publish a profile `Person` with this exact `@id` to resolve both nodes to one entity.
 
 ## HTMLParser Checks Need Empty-Attribute Handling
 
-Python's `HTMLParser` returns `None` for a valueless attribute in minified HTML,
-including an empty `href`. Normalize attribute values before checking anchor
-targets: use `(attrs.get('href') or '').startswith('#')`, not
-`attrs.get('href', '').startswith('#')`. The latter fails when the key exists with
-a `None` value. Rerun the output audit with the corrected parser before treating
-the exception as an article rendering defect.
-
+Python's `HTMLParser` returns `None` for valueless minified attributes, including
+empty `href`. Normalize with `(attrs.get('href') or '').startswith('#')`.
+`attrs.get('href', '').startswith('#')` fails for an existing key with value
+`None`. Rerun the corrected output audit before diagnosing an article rendering defect.
 
 ## Targeted Content Builds Need Real Bundle Copies
 
-For an isolated article render, copy the page bundle into the temporary content
-directory. A directory symlink to the original bundle was skipped by Hugo
-0.163.3, producing a successful build without the article. Verify the expected
-article HTML exists before checking embeds, metadata, or images. Refresh the
-bundle copy after media generation or source edits.
+Copy the page bundle into the temporary content directory for isolated renders.
+Hugo 0.163.3 skipped a directory symlink and succeeded without the article.
+Refresh the copy after media generation or source edits. Confirm expected article
+HTML exists before checking embeds, metadata or images.
 
 ## Check Localized Prose When Heading Anchors Match
 
-Some English and translated article bundles use bold lead-ins instead of
-Markdown headings. When a release sample has no distinct localized heading,
-verify a substantial opening-prose prefix from the exact locale Markdown in
-a paragraph inside rendered `articleBody`. Compare the expected prefix with
-the English source before using it. Exclude the page title, table of contents,
-and template callouts from the evidence. Keep checking all expected headings
-when the article has them.
+Some English and translated bundles use bold lead-ins. Check all expected headings.
+If a release sample lacks a distinct localized heading, compare a substantial
+opening-prose prefix from the exact locale Markdown against English first.
+Verify the prefix in a rendered `articleBody` paragraph. Exclude titles,
+tables of contents and template callouts.
 
-When matching a rendered heading to its source for a fragment check, omit the
-`a.h-anchor[aria-hidden="true"]` permalink marker from the heading text. Read
-the destination from the heading's actual `id` and compare it with the decoded
-fragment in the referring link.
+For fragment checks, omit `a.h-anchor[aria-hidden="true"]` permalink markers
+when matching rendered heading text to source. Compare the actual heading `id`
+with the decoded fragment in the referring link.

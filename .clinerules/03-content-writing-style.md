@@ -1,9 +1,7 @@
 # Content Writing Style and Skimmable Formatting
 
-This rule defines the prose voice and markdown formatting used across every course, article,
-guide, and study page on this site. The goal is **skimming readability**: a reader should be able
-to scan the page and absorb the key terms, comparisons, and priorities without reading every
-sentence. Use the SecOT+ and SecAI+ domain pages as the canonical reference for tone and layout.
+Make key terms, comparisons and priorities easy to scan in every course, article,
+guide and study page. Follow SecOT+ and SecAI+ domain pages for tone and Markdown layout.
 
 Use [sos-write-article](../.agents/skills/sos-write-article/SKILL.md) for
 articles and guides, [sos-build-course](../.agents/skills/sos-build-course/SKILL.md)
@@ -21,27 +19,18 @@ for technical depth and tradeoffs. Use
 [sos-blooms-taxonomy-review](../.agents/skills/sos-blooms-taxonomy-review/SKILL.md)
 when the assignment checks cognitive demand and activity fit.
 
----
-
 ## Voice and Sentence Rules
 
-- Write **spartan, clear, active-voice** prose. Address the reader as "you".
-- Keep sentences short and direct. One idea per sentence.
-- **Never use em dashes (`—`).** Rewrite as two sentences or use a comma.
-- **Do not use semicolons** in prose. Split into separate sentences instead.
-- Prefer plain words over jargon, and define a term the first time it appears.
-- Do not pad. Every sentence should teach something the reader needs.
-- Mix short and medium-length sentences. Wall-to-wall short sentences read like a list.
-
----
+- Address readers as "you". Use clear, spare, active prose. Teach one necessary idea per sentence.
+- Keep sentences direct. Mix short and medium lengths to avoid a list-like rhythm.
+- Never use em dashes (`—`). Split the sentence or use a comma. Replace prose semicolons with sentence breaks.
+- Prefer plain words. Define terms on first use.
 
 ## Bloom's Taxonomy — Writing for the Right Cognitive Level
 
-Bloom's Taxonomy is a framework for categorizing educational goals. It has three domains:
-**Cognitive** (knowledge and thinking), **Affective** (attitudes and values), and **Psychomotor**
-(physical skills). This site targets the cognitive domain.
-
-The six levels of the cognitive domain, from simplest to most complex:
+Bloom's Taxonomy classifies goals as cognitive (knowledge and thinking),
+affective (attitudes and values) or psychomotor (physical skills).
+Target these six cognitive levels, simplest first.
 
 | Level | Verb examples | What the content should do |
 |-------|--------------|----------------------------|
@@ -52,155 +41,123 @@ The six levels of the cognitive domain, from simplest to most complex:
 | **Evaluate** | judge, justify, critique | State when to use it and when not to |
 | **Create** | design, build, produce | Give next steps, templates, or exercises |
 
-**Apply these levels intentionally:**
+- **Certification prep, Remember and Understand**. Define every term precisely.
+  Explain each concept in one or two sentences. Compare close terms in a table.
+- **Tutorials and guides, Apply and Analyze**. Show exact commands, explain each flag and compare approaches in a table.
+- **Playbooks and careers, Evaluate and Create**. State tradeoffs directly. End sections with actionable next steps.
 
-- Certification exam prep content targets **Remember** and **Understand**. Define every term
-  precisely. Explain the concept in one or two sentences. Provide a comparison table for closely
-  related terms.
-- Tutorial and guide content targets **Apply** and **Analyze**. Show the exact command. Explain
-  what each flag does. Compare approaches in a table.
-- Playbook and career content targets **Evaluate** and **Create**. State trade-offs directly.
-  End sections with actionable next steps.
-
-Do not mix levels within a single section. A definition list should only define. A command block
-should only demonstrate. A comparison table should only compare.
+Use one level per section. Definition lists only define, command blocks only demonstrate and comparison tables only compare.
 
 ### Expanding Explainers Into Practical Guides
 
-An expansion needs a new reader outcome beyond additional definitions. For related articles:
+Give each related page a distinct question and a new reader outcome beyond definitions.
 
-- **Define a distinct question** for each page and compare its scope with existing site coverage.
-- **Progress through the cognitive levels** with definitions, explanations, a worked action,
-  an evidence comparison, a justified choice, and a reader-created plan or record.
-- **Give exercises expected reasoning** so readers check their conclusions independently.
-- **Label illustrative examples** and distinguish expected behavior from observed results.
-- **Keep topic-specific outputs:** an access specification, app inventory, hosting plan, and
-  diagnostic record serve different tasks. Avoid repeating one generic exercise across pages.
+- Check scope against existing site coverage.
+- Progress from definitions and explanations to a worked action, evidence comparison,
+  justified choice and reader-created plan or record.
+- Include expected reasoning so readers independently check exercise conclusions.
+- Label illustrative examples. Separate expected behavior from observations.
+- Tailor exercises and outputs to each topic, e.g. access specification, app inventory,
+  hosting plan or diagnostic record. Avoid repeating generic exercises.
 
-Record the section-to-level mapping during review. Keep instructional design labels out of
-reader-facing headings unless the article explicitly teaches instructional design. Verify the
-400-word visual-break limit, scoped internal links, and actual rendered output after expansion.
+Record section-to-level mappings during review. Omit instructional design labels
+from headings unless teaching instructional design. After expansion, verify the
+400-word visual-break limit, scoped internal links and rendered output.
 
 ### Additive Revisions of Existing Articles
 
-When the user requests an additive improvement, compare the finished page with the
-original. Preserve every existing section, image, code block, example, and useful
-technical point. Correct inaccurate claims or commands in place and add the
-missing context. Do not silently remove material to shorten the page. Keep
-editorial selection tools and automated production details out of reader-facing
-prose. This does not prevent an article from discussing AI as its actual subject.
-
----
+For additive requests, compare final and original pages. Preserve every section,
+image, code block, example and useful technical point. Correct inaccurate claims
+or commands in place and supply missing context. Never silently cut material for brevity.
+Exclude editorial selection tools and production automation from reader prose.
+Discuss AI when AI is the subject.
 
 ## Text Emphasis for Skimmability
 
-Heavy, deliberate use of bold, italics, and underline is how a reader navigates a long page
-without reading every word. Treat emphasis as a navigation layer, not decoration. A reader
-skimming at speed should be able to hit every bolded term and every italic callout and reconstruct
-the key points of the entire page.
+Use frequent, deliberate emphasis for navigation. Readers should recover all key
+points from bold terms and italic callouts alone.
 
 ### Bold — the primary workhorse
 
-Use bold aggressively. Every paragraph should have at least one bolded element unless it is a
-transition sentence between sections.
+Include at least one bold element per paragraph except single-sentence transitions
+between sections. When unsure, bold the term. One or two bold phrases help readers
+skip explanations. Bold terms or short phrases, never whole sentences in ordinary prose.
 
-**Required bold uses:**
-- **Key term on first mention** — "A **programmable logic controller (PLC)** is a ruggedized
+Bold each of these.
+
+- **Key term on first mention**. "A **programmable logic controller (PLC)** is a ruggedized
   industrial computer..."
-- **Lead-in term of every bullet** in a definition list — "**Modbus** is a simple serial protocol..."
-- **Exam weight or percentage** in the intro paragraph — "**Securing AI Systems** is **40%** of..."
-- **Inline label** before metadata — "**Exam details:**", "**Prerequisites:**", "**Note:**"
-- **Conclusion or recommendation** at the end of a section — "**Use ZFS for all production storage.**"
-- **Warning or critical caveat** — "**Do not run this command on a live system.**"
-- **File names, commands, and configuration keys** inline in prose — "Edit **`/etc/hosts`** to..."
-
-**When in doubt, bold it.** A paragraph with no bold forces the reader to read every word.
-A paragraph with one or two bolded terms lets the reader skip to what matters.
-
-Do not bold whole sentences. Bold the term or the short phrase, not the explanation.
+- **Lead-in term of every bullet** in a definition list. "**Modbus** is a simple serial protocol..."
+- **Exam weight or percentage** in the intro paragraph. "**Securing AI Systems** is **40%** of..."
+- **Inline label** before metadata. "**Exam details:**", "**Prerequisites:**", "**Note:**"
+- **Conclusion or recommendation** at the end of a section. "**Use ZFS for all production storage.**"
+- **Warning or critical caveat**. "**Do not run this command on a live system.**"
+- **File names, commands, and configuration keys** inline in prose. "Edit **`/etc/hosts`** to..."
 
 ### Italics — callouts and exceptions
 
-Use italics for sentences the reader must not miss and for flagging the one thing that breaks
-the pattern.
+Italicize essential callouts and breaks in a pattern. Require italics for these cases.
 
-**Required italic uses:**
-- *Study-priority callout* on its own line — "*This domain accounts for 28% of the exam. Prioritize it.*"
-- *Exception or outlier* in a group — "*OPC UA is the outlier: it was designed with security in mind.*"
-- *Recommendation sentence* after a comparison table — "*For most deployments, choose option A.*"
-- *Time-sensitive or version note* — "*This behavior changed in version 4.2.*"
+- *Study-priority callout* on its own line. "*This domain accounts for 28% of the exam. Prioritize it.*"
+- *Exception or outlier* in a group. "*OPC UA is the outlier: it was designed with security in mind.*"
+- *Recommendation sentence* after a comparison table. "*For most deployments, choose option A.*"
+- *Time-sensitive or version note*. "*This behavior changed in version 4.2.*"
 
-Keep each italic passage to one or two sentences. Italics lose their signal value if overused
-across multiple paragraphs.
+Limit each italic passage to one or two sentences. Longer passages obscure the signal.
 
 ### Underline — use sparingly for critical warnings
 
-Standard Markdown does not render underlines. Use raw HTML `<u>` tags only for the highest-priority
-warnings where bold alone is not enough — for example, a step that causes irreversible data loss.
+Reserve underlining for the highest-priority data-loss risks where bold alone falls
+short, e.g. irreversible erasure. Limit to one or two instances per page where supported.
+Standard Markdown lacks underlining. Never insert raw HTML or `<u>` in Markdown.
+
+Avoid this `<u>` example.
 
 ```html
 <u>**Warning: this command wipes all data on the target disk.**</u>
 ```
 
-Limit underline to one or two instances per page. If every warning is underlined, none stand out.
-
-**Do not use the `<u>` tag in markdown content.** Raw HTML inside markdown is the one construct
-associated with intermittent `hugo --minify` build failures on this site (see
-`15-hugo-internal-template-overrides-and-relative-urls.md`). Use a blockquote callout instead,
-which needs no raw HTML and matches the callout style in this rule:
+With `markup.goldmark.renderer.unsafe = true`, raw HTML renders but risks intermittent
+downstream `hugo --minify` failures (see `15-hugo-internal-template-overrides-and-relative-urls.md`).
+Use a Markdown blockquote callout instead.
 
 ```markdown
 > **Warning: this command wipes all data on the target disk.**
 ```
 
-The site config does have `markup.goldmark.renderer.unsafe = true`, so raw HTML passes through
-in the rendered page. Passing rendering is not the risk. The risk is the minify stage downstream.
-
 ### Combined emphasis — bold + italic
 
-Use `***bold italic***` when a term is both a key definition and a priority callout in the same
-sentence. Reserve this for the single most important concept in a section.
+Use `***bold italic***` at most once per section to preserve visual hierarchy.
+Reserve for the most important concept when one sentence combines key definition and priority callout.
 
 ```markdown
 ***Never expose the management interface to the public internet.***
 ```
 
-Do not combine bold and italic more than once per section. Overuse collapses the visual hierarchy.
-
 ### Emphasis density targets
-
-Apply these minimum density targets when drafting:
 
 | Content type | Minimum emphasis density |
 |---|---|
-| Certification domain page | At least one bolded term per paragraph; one italic callout per `##` section |
+| Certification domain page | At least one bolded term per paragraph and one italic callout per `##` section |
 | Tutorial / guide | Bolded term on first mention of every command, flag, and file path |
 | Bullet definition list | Every bullet lead-in is bolded, no exceptions |
 | Comparison table | First column terms are bolded |
-| Warning or critical note | Bold the warning label; underline only if data loss is possible |
+| Warning or critical note | Bold the warning label. Underline only for possible data loss outside Markdown |
 
 ### Scannability test for emphasis
 
-After drafting, read only the bolded and italicized words, skipping all plain text. You should
-be able to reconstruct:
+After drafting, read only bold and italic text. Add emphasis until readers recover all four.
 
-1. The main topic of each section.
-2. Every key term introduced.
-3. Every warning or exception.
-4. The recommended action or conclusion.
-
-If you cannot, add more emphasis until the bolded/italic layer tells the complete story on its own.
-
----
+1. Each section's topic
+2. Every key term
+3. Every warning or exception
+4. The recommended action or conclusion
 
 ## Paragraphs
 
-- Limit paragraphs to two to four sentences.
-- Break as soon as the topic changes, even mid-section.
-- Never write a paragraph longer than six lines on desktop.
-- Use white space generously. Short paragraphs with breathing room are easier to read than
-  dense blocks.
-- Mix short and medium-length paragraphs for rhythm.
+- Use two to four sentences and at most six desktop lines per paragraph.
+- Break on topic changes, even mid-section.
+- Vary short and medium paragraphs. Leave generous white space for readability.
 
 **Bad (wall of text):**
 Active Directory provides centralized authentication and authorization across Windows environments.
@@ -222,12 +179,10 @@ It provides:
 
 Without it, managing hundreds of computers becomes much harder.
 
----
-
 ## Tables (for comparisons)
 
-Use a markdown table whenever you are comparing peers across a shared dimension: components,
-systems, protocols, frameworks, attacks, controls. The pattern is a two-column lookup table.
+Compare peers across a shared dimension in Markdown tables, e.g. components,
+systems, protocols, frameworks, attacks or controls. Default to two-column lookups.
 
 ```markdown
 | Protocol | Use |
@@ -236,31 +191,28 @@ systems, protocols, frameworks, attacks, controls. The pattern is a two-column l
 | **DNP3** | SCADA communications in utilities |
 ```
 
-- **Bold the term in the first column.** Keep the second column to a single tight clause.
-- Give the table a short header pair that names the relationship (Term/Definition, Attack/What
-  the attacker does, Framework/What it provides, System/Role).
-- Replace comparison paragraphs with tables whenever four or more items are being compared.
-- Keep tables to two or three columns for mobile readability. A 20-column table is unreadable.
-- When a benchmark article calls for both charts and tables, place a Markdown table next to each chart. Match units, workloads, estimates and rounding between the two. Mark projected configurations separately from measured runs.
-
----
+- Bold first-column terms. Limit the second column to one tight clause.
+- Use short headers naming relationships, e.g. Term/Definition, Attack/What the attacker does,
+  Framework/What it provides, System/Role.
+- Always replace prose comparisons of four or more items with tables.
+- Keep two or three columns for mobile. A 20-column table is unreadable.
+- When benchmarks need charts and tables, pair each chart with an adjacent Markdown table.
+  Match units, workloads, estimates and rounding. Separate projections from measured runs.
 
 ## Bullet Lists (for definitions and enumerations)
 
-Use a bullet list when defining a set of related terms that do not need a side-by-side comparison.
-**Lead each bullet with the bold term, then the definition as one clause.**
+Define related terms in bullets unless readers need side-by-side comparison.
+Lead with the bold term and define in one clause.
 
 ```markdown
 - A **sensor** measures a physical property and reports it to the control system.
 - An **actuator** converts a control signal into physical motion or action.
 ```
 
-- One bullet per concept, one clause per bullet.
-- Keep the grammatical pattern parallel across the list. All bullets start with a verb, or all
-  start with a noun, but not mixed.
-- Use bullets when you have three or more related items, pros/cons, requirements, or features.
-- Use numbered lists when order matters or steps must happen sequentially.
-- Group long uninterrupted lists by sub-heading. More than eight bullets in a row is a wall.
+- Use one concept and clause per bullet. Start consistently with verbs or nouns.
+- Use bullets for three or more related items, pros/cons, requirements or features.
+- Number ordered lists and sequential steps.
+- Group long lists under subheadings. Break runs exceeding eight bullets.
 
 **Bad (giant undifferentiated list):**
 - VLANs
@@ -284,31 +236,27 @@ Use a bullet list when defining a set of related terms that do not need a side-b
 - LVM
 - Ceph
 
----
-
 ## Headings
 
-- Add a `##` heading every 300 to 500 words.
-- Make headings descriptive enough to skim by themselves. "Why This Matters" beats "Part 2".
-- Keep headings short. Five words or fewer is the target.
-- Use headings as questions when appropriate: "What Is a PLC?" reads better than "PLCs".
-- Prefer `##` over `###`. Reach for `####` only when absolutely necessary. If you hit `#####`,
-  split the page.
-- One major topic per `##` section. Do not cram unrelated content under one heading.
+- Add a `##` every 300 to 500 words. Give each `##` section one major topic.
+- Aim for five words or fewer. Make headings clear alone. Prefer "Why This Matters" to "Part 2".
+- Ask questions where useful, e.g. "What Is a PLC?" over "PLCs".
+- Prefer `##` over `###`. Use `####` only when essential. Split pages needing `#####`.
 
 Good heading examples: `Why This Matters`, `Before You Begin`, `Common Mistakes`,
 `Performance Results`, `Security Considerations`, `Next Steps`.
 
----
-
 ## Code Blocks
 
-- Show the code first. Explain it afterward. Never explain before showing.
-- Check credential-handling command flags against primary documentation before changing examples. For BitLocker, `manage-bde -unlock D: -password` prompts for a password, while `-recoverypassword <48-digit-key>` takes the recovery password as an argument. Do not describe the former as a safe prompt for the latter.
+- Show code before explaining. Explain only important lines and skip obvious syntax.
+- Check credential flags in primary documentation before editing examples.
+  BitLocker `manage-bde -unlock D: -password` prompts for a password.
+  `-recoverypassword <48-digit-key>` takes the recovery password as an argument.
+  Never present the former as a safe prompt for the latter.
 - Specify the language on every fenced block: ` ```bash`, ` ```yaml`, ` ```json`, ` ```toml`,
   ` ```python`, ` ```powershell`, ` ```go`, ` ```xml`, ` ```ini`, ` ```text`.
-- Keep code blocks short. Split long procedures into multiple small blocks, each preceded by
-  a one-line explanation of what it does.
+- Split long procedures into short blocks. Introduce each step with one line stating its purpose.
+  Explain the code after the block.
 - Explain output in a separate block labeled ` ```text`. Never mix commands and expected
   output in the same block.
 - For before-and-after diagnostics, use a fresh output directory for each run and a
@@ -328,95 +276,85 @@ Reading package lists... Done
 Building dependency tree... Done
 ```
 
-- Explain only the important lines. Skip obvious syntax.
-- For a resumable disk-imaging exercise, create the fixture as an ordinary file in a fresh
-  temporary directory. Place known nonzero data beyond the first copy boundary. Check the
-  resumed image byte for byte and verify extracted files against checksums from the originals.
-
----
+- For resumable disk imaging exercises, create the fixture as an ordinary file in a fresh temporary directory.
+  Put known nonzero data beyond the first copy boundary. Compare the resumed image byte
+  for byte and verify extracted files against original checksums.
 
 ## Callout Boxes
 
-Use blockquote-style callouts to surface information that would get buried in prose.
+Highlight information easy to miss in prose with blockquotes at section ends or
+immediately after steps. Never interrupt explanations. Suggested labels follow.
 
-Good callout labels:
-- **Key Takeaway** — one sentence summary of the section
-- **Warning** — something that breaks or causes data loss
-- **Tip** — an optional optimization
-- **Best Practice** — the recommended approach
-- **Common Mistake** — what people get wrong
-- **Expected Result** — what success looks like after a step
-
-Place callouts at the end of a section or immediately after a step, not in the middle of
-an explanation.
-
----
+- **Key Takeaway** for a one-sentence section summary
+- **Warning** for breakage or data loss
+- **Tip** for optional optimizations
+- **Best Practice** for recommended approaches
+- **Common Mistake** for frequent errors
+- **Expected Result** for successful step outcomes
 
 ## Article and Tutorial Structure
 
 ### Reader-first article standard
 
-Apply this checklist to every new or revised article alongside the formatting rules below:
+For every new or revised article, apply these checks alongside the formatting rules.
 
-1. Choose one main reader question before writing. Name the intended reader, their goal, and the useful outcome. Check nearby site coverage so the page has a distinct purpose.
-2. Write a specific `title` that states the subject and matches the answer. On this site, front matter `title` supplies the visible H1 and HTML page title. Check both in rendered output when rendering is in scope.
-3. Open with a specific reader scenario and ask the central question in plain language. Answer the question in the next sentence or short paragraph. Before setup details, name the concrete result the reader gets from the rest of the article. The question, answer, and result should follow from the same scenario.
-4. Organize H2 and H3 headings around the reader's task. Give each section a clear purpose. Use ordered steps for procedures and concrete examples for complex ideas.
-5. Cover the question fully enough for the reader to act. For a practical guide, follow a realistic example from starting conditions through a decision, action, and verification. Include the inputs or settings the reader must supply, a completed artifact or example result, and a response to a credible failure. Add sections when a meaningful decision or check is missing. Cut filler and avoid a fixed word target.
-6. Choose a primary search phrase that describes the question. Use it naturally in the title, introduction, and a relevant heading where it fits. Add related terms only when useful. Never repeat a phrase solely for ranking.
-7. Check factual claims, dates, figures, and advice against reliable sources. Cite sources near the claims they support. Separate observed evidence, external findings, estimates, and recommendations. Add original value through firsthand experience, supported analysis, or concrete examples. Never imply firsthand testing without it.
-8. Link relevant site articles with descriptive anchor text. Link reliable external sources where they support a claim. Verify destinations under rule 06.
-9. End with a conclusion that recaps the key takeaways in fresh words and gives the reader a useful next step.
-10. Write a unique, concise `description` that describes the finished article. Review the title, H1, and description for promises the page does not fulfill. Before publishing, reread the full page for accuracy, readability, stale details, broken links, and overlap with existing articles.
+1. Pick one main question. Name the reader, goal and useful outcome. Check nearby coverage for a distinct purpose.
+2. Write a specific `title` matching subject and answer. Front matter `title` supplies both visible H1 and HTML title.
+   Check both when rendering falls within scope.
+3. Open with a specific reader scenario. Ask the central question plainly. Answer in the next sentence or short paragraph.
+   Promise a concrete result from the same scenario before setup.
+4. Organize H2 and H3 headings by reader task. Give each section one purpose. Number procedures and illustrate complex ideas.
+5. Give readers enough to act. Add missing decisions and checks. Cut filler and avoid fixed word targets.
+   For practical guides, trace a realistic example from initial conditions through decision, action and verification.
+   Supply required inputs or settings, a completed artifact or example result and a response to a credible failure.
+6. Choose a primary search phrase describing the question. Use the phrase naturally in the title, introduction and a relevant heading where appropriate.
+   Include useful related terms only. Never repeat for ranking alone.
+7. Verify claims, dates, figures and advice against reliable sources. Cite nearby. Distinguish observations,
+   external findings, estimates and recommendations. Add firsthand experience, supported analysis or concrete examples.
+   Never imply firsthand testing without direct experience.
+8. Link relevant site articles with descriptive anchors and reliable external sources supporting claims.
+   Verify destinations under rule 06.
+9. Restate takeaways in fresh words and close with a useful next step.
+10. Write a unique, concise `description` of the finished article. Check whether the article fulfills every promise in the title, H1 and description.
+    Before publishing, reread for accuracy, readability, stale details, broken links and overlap.
 
-Match the example's scale to the reader's operating environment. Include
-relevant dependencies, alternate ownership, common variations, migration, and
-recovery before treating the topic as complete. A simplified pilot belongs
-inside a realistic example when the reader still needs to plan the wider rollout.
-Separate documented real deployments from fictional scenarios and label both
-clearly. Split additional material by the decisions the reader makes.
+**Worked cases**
 
-For a practical article built around a worked case, keep one scenario from the
-opening problem to the final verification. Let each result determine the next
-check or branch. Return to the original case at the end and show the decision,
-the result that supports it, and how the reader verifies completion. Put source
-details beside the decision they explain. Keep simulation inputs, model results,
-and real-device checks distinct throughout the case.
+- Match the reader's operating scale. Cover relevant dependencies, alternate ownership, common variations,
+  migration and recovery. If readers need wider rollout planning, embed any simplified pilot in a realistic example.
+  Label documented deployments and fictional scenarios separately. Split extra material by decision.
+- Follow one scenario from opening problem through final verification. Let results drive each check or branch.
+  Close on the original decision, supporting result and completion check. Cite sources beside the decisions
+  they explain. Keep simulation inputs, model results and real-device checks distinct throughout.
 
-For articles, select only sections that serve the reader's question. The tutorial sequence below applies to tutorials and guides. Do not add prerequisites, estimated time, or troubleshooting to an article when those sections add no value.
+**Tutorial and guide sequence**
 
-Every tutorial or guide follows this sequence:
+Use every step below for tutorials and guides. For articles, include only sections serving the question.
+Omit prerequisites, estimates or troubleshooting from articles when unhelpful.
 
-1. **Short summary** — two to four sentences. What the article covers and why it matters.
-2. **Key Takeaways** — three to five bullets. What the reader will know after reading.
-3. **Prerequisites** — what the reader needs before starting.
-4. **Estimated time and difficulty** — readers appreciate knowing the commitment.
-5. **Table of Contents** — for anything over 1,500 words.
-6. **Sections** — one `##` heading per major topic. Alternate tables, bullets, and prose.
-7. **Troubleshooting** — common failure modes and how to fix them.
-8. **Next Steps** — where to go after this article.
+1. **Short summary**. Explain coverage and significance in two to four sentences.
+2. **Key Takeaways**. List learning outcomes in three to five bullets.
+3. **Prerequisites**. List starting requirements.
+4. **Estimated time and difficulty**. Set expectations for effort.
+5. **Table of Contents**. Include above 1,500 words.
+6. **Sections**. Use one `##` per major topic. Alternate tables, bullets and prose.
+7. **Troubleshooting**. Pair common failures with fixes.
+8. **Next Steps**. Direct readers onward.
 
-The "30-second skim test": a reader should understand the article's purpose, major sections,
-key conclusions, and next action within 30 seconds by scanning headings, bullets, callouts,
-tables, and images alone. If they have to read every paragraph to understand the article, it
-needs more structure.
-
----
+Apply the "30-second skim test". Add structure until headings, bullets, callouts,
+tables and images alone convey purpose, major sections, key conclusions and next action within 30 seconds.
 
 ## Front-Loading and Progressive Disclosure
 
-- Put the most important point in the first sentence of a section.
-- Answer "why should I care?" immediately. Do not make the reader hunt for the conclusion.
-- Introduce concepts only when the reader needs them. Do not explain everything at once.
-- Put caveats and limitations immediately after recommendations. Do not hide them at the end.
-- Read the opening alone. A reviewer should be able to quote the reader's question, the direct answer, and the promised result in order. Connect consecutive sentences through the same task before introducing prerequisites or returning to background.
+- Open each section with its main point and immediate relevance. Answer "why should I care?" up front.
+- Introduce concepts as needed. Follow recommendations immediately with caveats and limitations.
+- Read the opening alone. A reviewer should quote question, direct answer and promised result in order.
+  Connect successive sentences through one task before prerequisites or background.
 
 **Bad:** "Before discussing snapshots, let's first look at storage architecture..."
 
 **Better:** "VM snapshots save state instantly. Here is how to create one and where they fall
 short."
-
----
 
 ## Sections and Transitions
 
@@ -427,107 +365,81 @@ Examples of good bridges:
 - "Now that storage is configured, the next step is networking."
 - "With networking complete, the next section covers security."
 
----
-
 ## Scannability Checklist
 
-Before publishing any article or course page:
+Before publishing articles or course pages, check each item.
 
-- [ ] Is there a `##` heading every 300 to 500 words?
-- [ ] Are paragraphs four sentences or fewer?
-- [ ] Is there enough white space between sections?
-- [ ] Did I replace long prose lists with bullet points?
-- [ ] Did I replace comparison paragraphs with tables?
-- [ ] Did I include a concrete example after every abstract concept?
-- [ ] Did I highlight important information with a callout?
-- [ ] Could someone understand the article by reading only headings, bullets, and callouts?
-- [ ] Does each `##` section cover one topic only?
-- [ ] Does every code block have a language specifier?
-- [ ] Does the opening ask and answer a concrete question and give a specific reason to continue?
-- [ ] Does the worked example show what to enter or decide, what success looks like, and what to do if a check fails?
-- [ ] Do the rendered desktop and phone layouts offer frequent visual breaks and diagrams where the reader needs to trace a relationship or decision? Apply [rule 11](11-inline-image-strategy.md).
-
----
+- [ ] One topic per `##` section with a `##` every 300 to 500 words
+- [ ] At most four sentences per paragraph and ample space between sections
+- [ ] Bullets for long prose lists and tables for comparison paragraphs
+- [ ] A concrete example after every abstract concept
+- [ ] Callouts for important information
+- [ ] Headings, bullets and callouts alone explain the article
+- [ ] Language labels on all code blocks
+- [ ] Opening asks and answers a concrete question and gives a specific reason to continue
+- [ ] Worked example shows inputs or decisions, success criteria and failure response
+- [ ] Rendered desktop and phone layouts offer frequent visual breaks and diagrams
+  for tracing relationships or decisions per [rule 11](11-inline-image-strategy.md).
 
 ## Internal Links
 
-Cross-link aggressively so the course works as a connected set:
+Cross-link courses thoroughly.
 
-- Every domain page opens with a return link to the start page and closes with a `## Next Steps`
-  section linking the next sibling domain and the start page.
-- Write the opening return link as a plain link paragraph. Do not format navigation links as
-  headings, since they obscure the lesson outline for readers and search engines.
-- The start page links to every domain page, the practice test, related courses, and the official
-  objectives.
-- Use root-relative links (`/secot-plus/ot-risk-management/`), not absolute URLs, for internal pages.
-- Link the first mention of a sibling course or playbook ("[CompTIA Security+ Course](/security-plus-start/)").
-
----
+- Open every domain with a plain paragraph linking back to the start page.
+  Navigation headings obscure lesson outlines for readers and search engines.
+- Close with `## Next Steps` linking the next sibling domain and start page.
+- Link every domain, practice test, related courses and official objectives from the start page.
+- Use root-relative internal links (`/secot-plus/ot-risk-management/`). Avoid absolute URLs.
+- Link sibling courses and playbooks on first mention ("[CompTIA Security+ Course](/security-plus-start/)").
 
 ## Page Rhythm
 
-A well-formatted domain page alternates formats so nothing is a wall of text:
+Alternate domain page formats.
 
-1. Bold weighted intro paragraph + one italic priority callout.
-2. A short framing paragraph (two or three sentences).
-3. `##` heading, then a **table or bullet list**, then an optional one-line italic insight.
-4. Repeat heading + table/list blocks for each objective grouping.
-5. `## Next Steps` with links.
-
-If two consecutive sections both use tables, or both use bullets, consider varying one so the
-page stays visually scannable.
-
----
+1. Bold the exam-weight introduction. Add one italic priority callout.
+2. Frame the topic in two or three sentences.
+3. Follow a `##` heading with a table or bullets and an optional one-line italic insight.
+4. Repeat for each objective group. Consider varying consecutive tables or consecutive lists for easier scanning.
+5. Close with `## Next Steps` and links.
 
 ## Breaking Up Walls of Text with Shortcodes
 
-Shortcodes are first-class formatting tools, not extras. Use them wherever a block of prose would
-benefit from a visual break, a concrete demonstration, or a clear next action. See
-`09-hugo-shortcodes-and-partials.md` for full parameter reference.
+Use shortcodes wherever prose benefits from visual breaks, demonstrations or clear
+next actions. See `09-hugo-shortcodes-and-partials.md` for all parameters.
 
 ### Embed a relevant video with `{{< youtube >}}`
 
-When a concept is easier to show than explain, embed a video instead of writing three more
-paragraphs. Place the embed immediately after the `##` heading it supports, before the prose
-that follows.
+When a demonstration beats three more paragraphs, embed a video. Embed immediately after the
+relevant `##` heading, before prose.
 
 ```text
 {{< youtube id="USjZcfj8yxE" >}}
 ```
 
-When to use it:
-- After introducing a multi-step process where a walkthrough exists.
-- After a comparison section where a live demo clarifies the difference.
-- At the end of an introductory section as a "see it in action" supplement.
+Use directly relevant videos only. Avoid filler or tangents.
 
-Do not embed a video just to fill space. The video must be directly about the topic in that
-section, not loosely related.
+- Follow a multi-step process introduction with an available walkthrough.
+- Follow a comparison with a live demonstration clarifying differences.
+- End an introduction with a "see it in action" supplement.
 
 ### Add a relevant image or diagram with `{{< figure >}}`
 
-An image breaks the visual monotony of text and gives the reader an anchor. Use it to show
-a screenshot of output, a diagram of a system, or a photo of physical hardware.
+Break up text with output screenshots, system diagrams or physical hardware photos.
 
 ```text
 {{< figure src="cluster-overview.webp" alt="Diagram showing the three-node cluster layout" >}}
 ```
 
-Placement rules:
-- Place the figure immediately before or after the sentence it illustrates, not at the end of
-  a long section.
-- Always write descriptive `alt` text that names what is shown, not just what it is called.
-- Use `caption` when the image needs a one-line explanation that the surrounding text does not
-  already provide.
-- Images stored next to the `index.en.md` file are referenced by bare filename. External images
-  use the full `https://` URL.
-
-Do not use raw `<img>` tags or bare Markdown `![]()` syntax. Always use `{{< figure >}}`.
+- Place figures immediately before or after the illustrated sentence. Avoid distant section ends.
+- Describe visible details in `alt` text. A name alone falls short.
+- Add a one-line `caption` only when needed beyond nearby prose.
+- Use bare filenames beside `index.en.md` and full `https://` URLs for external images.
+- Always use `{{< figure >}}`. Never use raw `<img>` tags or bare Markdown `![]()`.
 
 ### Add a CTA button with `{{< centerbutton >}}` or `{{< button >}}`
 
-A CTA button makes the next action explicit. Use it when the reader should do something after
-reading a section: purchase a product, read a related guide, download a tool, or take a practice
-test.
+Make the next action explicit when readers should buy a product, read a related
+guide, download a tool or take a practice test.
 
 ```text
 {{< centerbutton href="/casp-plus-practice-test/" >}}
@@ -541,18 +453,15 @@ test.
 {{< /button >}}
 ```
 
-Placement rules:
-- Use `{{< centerbutton >}}` for standalone CTAs that deserve their own visual line. It centers
-  the button on the page.
-- Use `{{< button >}}` when the CTA sits inline with surrounding text or in a short list of links.
-- Place the button at the **end** of a section, not in the middle of an explanation.
-- One CTA per section. Multiple competing CTAs in the same section dilute both.
-- The button text must start with a verb: "Take the Practice Test", "Read the Guide", "Shop Now".
+- Center standalone CTAs on their own line with `{{< centerbutton >}}`.
+- Use `{{< button >}}` inline or in a short link list.
+- Place one CTA at section end. Avoid competing actions or interrupted explanations.
+- Start with a verb, e.g. "Take the Practice Test", "Read the Guide", "Shop Now".
 
 ### When to reach for a shortcode
 
-As a general rule: if you have written more than 400 words without any visual break other than
-headings and bullets, add a shortcode. The mix keeps readers scrolling instead of bouncing.
+As a rule, add a shortcode after more than 400 words broken only by headings or bullets
+to keep readers engaged.
 
 | Situation | Shortcode to use |
 |-----------|-----------------|
@@ -561,14 +470,13 @@ headings and bullets, add a shortcode. The mix keeps readers scrolling instead o
 | End of section with a clear next action | `{{< centerbutton >}}` |
 | Inline link that needs to stand out as a button | `{{< button >}}` |
 
-Add one shortcode check to the scannability pass: after drafting, scan for any 400-word stretch
-with no shortcode, heading, table, or code block. Break it up.
+During the post-draft scannability pass, break up every 400-word stretch lacking
+a shortcode, heading, table or code block.
 
 ## Revising Technical Course Claims
 
-When extending an existing module, correct unsupported claims in its explanation,
-comparison tables, exercises, and answer key together. An accurate supplement does
-not resolve a contradictory answer elsewhere on the page.
+When extending modules, correct unsupported claims across explanations, comparison tables,
+exercises and answer keys together. Supplements alone leave contradictions.
 
 - Distinguish **reachability, authentication, and authorization** in network examples.
 - Describe **visibility as an observation**, not a universal property of HTTPS, a
@@ -579,59 +487,50 @@ not resolve a contradictory answer elsewhere on the page.
 - Label proposed lab results as **expected reasoning**, never as measurements made
   during article preparation.
 
-After revision, check the complete module for older contradictory claims and verify
-its linked primary sources. Recheck the answer key against the revised explanation.
+Check the full revised module for lingering contradictions. Verify linked primary
+sources and match the answer key against the new explanation.
 
 ## Coding Agent Comparison Scope
 
-Compare CLI products with CLI products and GUI products with GUI products in
-cross-vendor articles. Reserve CLI-versus-GUI comparisons for interfaces from the
-same organization. Name the surface being evaluated, such as Claude Code CLI or
-GitHub Copilot in VS Code. Separate standalone editors from editor extensions
-inside GUI roundups, and distinguish the interface from the model and execution
-host. Check every comparison table against this scope before publishing.
+- Across vendors compare CLI with CLI and GUI with GUI. Compare CLI against GUI only within one organization.
+- Name each interface, e.g. Claude Code CLI or GitHub Copilot in VS Code. Distinguish interfaces from models and execution hosts.
+- Separate standalone editors from extensions in GUI roundups. Check every table against this scope before publication.
 
 ## Conclusions From Partial Benchmarks
 
-Lead personal benchmark articles with a recommendation for the tested configurations. Use GPU mappings, input-token counts, correctness outcomes, and request latency to support the choice. Avoid timestamped snapshot recaps, outcome-coverage percentages, and ledger terminology in the opening.
-
-When the user requests a general account of the testing, keep calendar dates and clock times out of the article body. Retain publication dates in front matter. Use neutral system letters for hardware mappings and remove private infrastructure identifiers.
-
-Do not narrate source artifacts or list absent fields as a substitute for analysis. Keep complete result tables and failed attempts visible. Scope recommendations to the passing routes and workloads, and explain limitations only where they change the practical choice.
+- Open personal benchmarks with a recommendation for tested configurations. Support with GPU mappings,
+  input-token counts, correctness outcomes and request latency. Omit timestamped recaps,
+  outcome-coverage percentages and ledger terminology from openings.
+- When asked for a general account of testing, omit calendar dates and clock times from body text.
+  Keep publication dates in front matter. Map hardware with neutral system letters and remove private infrastructure identifiers.
+- Analyze results. Avoid narrating source artifacts or substituting missing-field lists for analysis.
+  Show complete result tables and failed attempts. Limit recommendations to passing routes and workloads.
+  Explain limitations only where they change the practical choice.
 
 ## Original Articles From Source Material
 
-Treat supplied articles, videos, transcripts, reports, and notes as research inputs.
-Define the reader's question and build an independent outline around the answer.
-Research primary sources, reconcile conflicting evidence, and add useful analysis,
-comparisons, calculations, or practical guidance.
+Research supplied articles, videos, transcripts, reports and notes. Define the reader's
+question and outline an independent answer. Check primary sources, reconcile conflicts
+and add useful analysis, comparisons, calculations or practical guidance.
 
-- **Structure:** choose headings and argument order for the reader's needs. Avoid
-  following a source's sequence, opening, examples, and conclusion section by section.
-- **Expression:** explain the subject from verified facts and your own reasoning.
-  Sentence-by-sentence paraphrasing and synonym replacement do not produce an
-  original article. Quote distinctive wording sparingly and attribute it.
-- **Contribution:** add a supported insight, worked example, decision method, or
-  explanation beyond the source material. Label illustrative examples and assumptions.
-  Never invent testing, observations, or evidence to create apparent originality.
-- **Attribution:** cite borrowed findings, measurements, and distinctive ideas near
-  the relevant claim. Preserve credit even when rewriting the explanation. Keep
-  source introductions and commentary brief unless the user requests a review,
-  critique, summary, or other source-focused treatment.
-- **Supporting media:** place requested embeds where they support the subject and
-  include a reference entry. Avoid chapter recaps and narration about the source
-  unless those are part of the requested format.
+- **Structure**. Choose headings and argument order for readers. Avoid tracing a source's
+  opening, sequence, examples and conclusion section by section.
+- **Expression**. Explain verified facts through your own reasoning. Avoid sentence-by-sentence
+  paraphrase and synonym swaps. Quote distinctive wording sparingly with attribution.
+- **Contribution**. Add a supported insight, worked example, decision method or explanation.
+  Label illustrative examples and assumptions. Never invent tests, observations or evidence.
+- **Attribution**. Credit borrowed findings, measurements and distinctive ideas beside claims,
+  even after rewriting. Keep source introductions and commentary brief unless asked for
+  reviews, critiques, summaries or other source-focused treatments.
+- **Media**. Place requested embeds beside supporting material and include a reference entry.
+  Skip chapter recaps and source narration unless requested.
 
-Before finishing, compare the draft's outline, examples, and phrasing with its main
-sources. Rework close structural or verbal imitation, check attribution, and confirm
-the article answers its reader's question without requiring the original material.
-
+Compare the finished outline, examples and wording against main sources. Rework close
+structural or verbal imitation. Verify attribution and a complete standalone answer.
 
 ## Supplied Videos as Topic Context
 
-When the user supplies a video or transcript as context for a topic, write a
-standalone article organized around the reader's decisions and tasks. Do not
-frame the introduction or sections as a video recap, reaction, or fact-check.
-Use verified primary sources for technical claims. Omit source-video sections
-and embeds unless requested. Keep necessary source attribution brief and local
-to the supported claim. Review the full article for leftover transcript framing.
+Organize standalone articles from contextual videos or transcripts around reader decisions
+and tasks. Avoid recap, reaction and fact-check framing in introductions and sections.
+Verify technical claims with primary sources. Omit source-video sections and embeds unless
+requested. Credit sources briefly beside claims. Check the full article for transcript framing.

@@ -1,58 +1,45 @@
 # Client-Side Tools: Privacy, Recalculation, and Verification
 
-Every tool on this site lives at `content/<slug>/_index.en.md` (front matter only, with
-`layout: "<slug>"`) plus `layouts/section/<slug>.html`. The tools index is
-`content/tools/index.en.md`.
+Pair front-matter-only `content/<slug>/_index.en.md` (`layout: "<slug>"`) with
+`layouts/section/<slug>.html`. List tools in `content/tools/index.en.md`.
 
 Use [sos-build-browser-tool](../.agents/skills/sos-build-browser-tool/SKILL.md)
-when creating or fixing a utility. Use
+to create or fix utilities and
 [sos-third-party-integrations](../.agents/skills/sos-third-party-integrations/SKILL.md)
-when checking analytics activation or network requests from a tool.
-
-Two rules govern every tool. Both are hard requirements, not preferences.
-
----
+to check analytics activation or network requests. Enforce both rules below.
 
 ## Rule 1: Every Tool Runs 100% Client-Side
 
-A tool must not send user input anywhere. No `fetch`, no `XMLHttpRequest`, no remote
-`src`, no form post. This is the whole point of the offering, and the tools index states
-it publicly in the data-handling table.
-
-**When a tool genuinely cannot be local, name the exception on the page.** Two exist:
+Honor the tools index data-handling table. Never transmit user input. For local tools,
+ban `fetch`, `XMLHttpRequest`, remote `src` and form posts. When local processing
+is impossible, name the exception on the tool page. Two exist.
 
 | Tool | Exception | Why |
 |------|-----------|-----|
 | **What's My IP** | Queries `ipify.org` | The browser must ask someone for the address |
 | **Security Headers Check** | Requests a user-supplied URL | The response depends on the remote host |
 
-A tool parsing pasted input is always local. The SSL certificate tools
-work this way on purpose: a browser does not expose the TLS handshake to JavaScript, so
-reading a certificate from a live host would mean sending the hostname to a third party.
-The pages tell the reader to fetch the chain with
-`openssl s_client -connect host:443 -showcerts` and paste it.
+Always parse pasted input locally. Browsers hide the TLS handshake from JavaScript,
+so live SSL certificate lookup would disclose the hostname to a third party.
+Direct readers to run `openssl s_client -connect host:443 -showcerts` and paste
+the chain.
 
-**Audit a layout with:**
+Require zero matches for local layouts.
 
 ```bash
 grep -cE 'fetch\(|XMLHttpRequest|src="http' layouts/section/<slug>.html
 ```
 
-Zero is the only acceptable result for a local tool.
-
----
-
 ## Rule 2: Derived Values Must Recalculate on Modification
 
-**If a tool computes a checksum, hash, fingerprint, error-detection value, or any other
-derived integrity value from user input must recompute whenever the input changes. A
-button-only recompute is not acceptable.**
+Recompute checksums, hashes, fingerprints, error-detection values and all other
+integrity results whenever any contributing input changes. Never rely on a button
+alone or show stale digests beside edited data. Cover ECC, ERC, CRC, LRC, parity,
+Luhn, cryptographic hashes, HMAC, key fingerprints, certificate signatures and
+time-based codes.
 
-This covers ECC, ERC, CRC, LRC, parity, Luhn, cryptographic hashes, HMAC, key
-fingerprints, certificate signatures, and time-based codes. The reader must never see a
-stale digest next to edited data.
-
-The pattern is a debounced listener on every input feeding the computation:
+Debounce every contributing input. Clear outputs on empty input to avoid
+mid-typing errors.
 
 ```js
 (function () {
@@ -73,23 +60,18 @@ The pattern is a debounced listener on every input feeding the computation:
 })();
 ```
 
-Empty input resets the outputs rather than showing an error mid-typing.
-
 ### Analytics Fires Only on Explicit Activation
 
-Give the compute function a `track` parameter and gate the event:
+Gate the event with a `track` parameter on the compute function.
 
 ```js
 if (track !== false) { yieldToMain(sendTrackingEvent); }
 ```
 
-The button calls it with no argument, so a click still records. Every automatic path
-passes `false`. Without this gate a debounced listener fires an event per keystroke, and
-the TOTP interval fires a gtag `conversion` every 30 seconds for as long as the tab is
-open.
-
-**When adding an automatic path, check every existing caller.** A background
-`setInterval` and an initial load call are the two most often missed.
+Call without arguments on button clicks. Pass `false` on every automatic path.
+When adding one, audit all callers, especially background `setInterval` and
+initial load. Without the gate, listeners risk tracking every keystroke and
+TOTP sends a gtag `conversion` every 30 seconds while the tab stays open.
 
 ### The Integrity Tool Inventory
 
@@ -104,19 +86,17 @@ open.
 | `ssl-certificate-info` | Fingerprints, validity, key size | Auto |
 | `ssl-chain-tester` | Signature verification per link | Auto |
 
-Any new tool in this class joins the list.
-
----
+Add every new integrity tool to this list.
 
 ## Verifying a Tool Before Committing
 
-Use [rule 27](27-web-quality-and-lighthouse.md) for relevant browser audits and
-[rule 25](25-web-accessibility.md) for user flows. Follow [rule 26](26-webmcp.md)
-when the tool exposes a WebMCP interface.
+Use [rule 27](27-web-quality-and-lighthouse.md) for browser audits,
+[rule 25](25-web-accessibility.md) for user flows and
+[rule 26](26-webmcp.md) for exposed WebMCP interfaces.
 
-Unit tests in the layout are not enough. Extract the shipped JavaScript and run it.
+Supplement layout unit tests by extracting and running shipped JavaScript.
 
-**1. Syntax check.** Hugo templates inside `<script>` break `node --check`, so strip them.
+**1. Check syntax.** Strip Hugo templates inside `<script>` before `node --check`.
 
 ```python
 import re, subprocess, tempfile, os
@@ -126,141 +106,119 @@ t = tempfile.NamedTemporaryFile('w', suffix='.js', delete=False); t.write(js); t
 print(subprocess.run(['node','--check',t.name], capture_output=True, text=True).returncode)
 ```
 
-**2. Assert against a reference implementation, never against your own output.** Generate
-real artefacts and compare. Prior work used `openssl` for certificates, `ssh-keygen -lf`
-for key fingerprints, Node's `crypto` for hashes and HMAC, the published RFC 6238 vectors
-for TOTP, and the ISO/IEC 7811-2 tables for stripe encoding.
+**2. Compare real artifacts with independent references.** Never use your own
+output as expected results. Prior checks used `openssl` for certificates,
+`ssh-keygen -lf` for key fingerprints, Node's `crypto` for hashes and HMAC,
+RFC 6238 vectors for TOTP and ISO/IEC 7811-2 tables for stripe encoding.
 
-**3. Drive the recalculation through a DOM stub.** Build a stub whose `getElementById`
-returns cached elements registering listeners, dispatches `input`, waits past the debounce,
-and read the output element. Count `gtag` calls in the same run to prove the automatic
-path stays silent.
+**3. Test recalculation through a DOM stub.** Have `getElementById` return
+cached elements with registered listeners. Dispatch `input`, wait past debounce
+and read the output element. Count `gtag` calls in the same run. Expect zero
+automatic events.
 
 ```js
 el.addEventListener = (t, f) => { (el._h[t] = el._h[t] || []).push(f); };
 el.dispatch = t => { (el._h[t] || []).forEach(f => f({ target: el })); };
 ```
 
-**A stub omitting `window.crypto` produces false failures.** Both the HMAC and TOTP
-tools guard on `window.crypto.subtle` and correctly bail when it is missing, which reads
-as a broken tool when the harness is at fault. Set
-`global.window.crypto = require('crypto').webcrypto`.
+Supply `window.crypto` via `global.window.crypto = require('crypto').webcrypto`.
+HMAC and TOTP correctly stop without `window.crypto.subtle`, causing false
+failures in incomplete stubs.
 
-**4. When a test fails, decide whose bug it is before editing the tool.** Across the tools
-built so far, several failures were harness errors rather than code defects: a duplicated
-sentinel character in an expected value, a mistyped CVSS tuple, and an expectation of a
-pattern name which was never a real pattern. Two were genuine. Check the reference value
-first.
-
----
+**4. Check the reference before editing.** Past harness errors included a
+duplicate expected sentinel, mistyped CVSS tuple and nonexistent pattern name.
+Two failures were genuine tool defects. Identify which side failed first.
 
 ## Reference: ISO/IEC 7811-2 Stripe Character Encoding
 
-The two tracks use **different** character sets. Sharing one mapping produces an LRC a reader rejects.
+Keep track mappings separate. Readers reject the LRC from a shared mapping.
 
 | Track | Format | Code derivation | Start sentinel | Field separator | End sentinel |
 |-------|--------|-----------------|----------------|-----------------|--------------|
 | **1** | ALPHA, 6 data bits + odd parity | ASCII minus `0x20` | `%` = `0x05` | `^` = `0x3E` | `?` = `0x1F` |
 | **2** | BCD, 4 data bits + odd parity | low nibble of ASCII | `;` = `0x0B` | `=` = `0x0D` | `?` = `0x0F` |
 
-Track 1 maps `'A'` to `0x21`, `'0'` to `0x10`, and space to `0x00`. Track 2 maps `'0'`
-to `0x00` and `'9'` to `0x09`.
+Track 1 maps `'A'` to `0x21`, `'0'` to `0x10` and space to `0x00`.
+Track 2 maps `'0'` to `0x00` and `'9'` to `0x09`.
 
-**The LRC is a character, not a raw code.** Its data bits are the XOR of every character
-from the start sentinel through the end sentinel inclusive, and it is then offset back
-into the track's printable set:
+Emit the LRC as a printable character. XOR every character's data bits from
+start through end sentinel inclusive, then apply the track offset.
 
 ```js
 String.fromCharCode((xorOfDataValues & mask) + offset)   // offset 0x20 track 1, 0x30 track 2
 ```
 
-Parity belongs to the bits written on the stripe, not to the ASCII character, so keep it
-out of the emitted string and report it separately. Folding the parity bit into the value
-and returning it directly yields a control character on track 2 and a wrong letter on
-track 1.
+Report stripe parity separately. Including parity in the emitted ASCII string
+produces a control character on track 2 and a wrong letter on track 1.
 
-**Do not ship real card data.** Sample values use the standard test PAN
-`4111111111111111` with synthetic expiry, service code, and discretionary digits. A
-partially edited real sample still leaks: swapping the PAN while leaving the expiry,
-service code, and discretionary tail intact leaves the real values in the repository.
-Scan for fragments, not only the full number.
-
----
+Never ship real card data. Use test PAN `4111111111111111` and synthetic expiry,
+service code and discretionary digits. Replacing only the PAN leaves real values
+in the repo. Scan for fragments as well as full numbers.
 
 ## Layout Conventions for a New Tool
 
-Copy an existing layout rather than starting from scratch. The shared parts:
+Copy an existing layout. Preserve these shared elements.
 
-- `{{ define "main" }}` with `utility-frame.html` and a `main.utility-frame`
-  wrapper. Let inner panels use the width of the frame.
-- `style-append.css` preload, breadcrumbs, and the shared ad partial
-- A `<style scoped>` block with a **unique class prefix**. Scoped styles are not honoured
-  by browsers, so the rules are global. Two tools sharing a prefix is a latent collision.
-  Check with `grep -c '<prefix>-' layouts/section/<other>.html`.
-- A plain-language note stating processing happens in the browser
-- `yieldToMain` plus a `gtag` call inside `try/catch` for the tracking event
+- `{{ define "main" }}`, `utility-frame.html` and a `main.utility-frame` wrapper.
+  Let inner panels use the frame width.
+- `style-append.css` preload, breadcrumbs and shared ad partial.
+- `<style scoped>` with a unique class prefix. Browsers treat these rules as
+  global. Check collisions with `grep -c '<prefix>-' layouts/section/<other>.html`.
+- A plain-language note explaining in-browser processing.
+- `yieldToMain` and a `gtag` call inside `try/catch` for tracking.
 
-Several layouts exist in duplicate under `layouts/section/` with both a hyphen and an
-underscore (`hash-calculator` and `hash_calculator`, `password-checker` and
-`password_checker`). The project copy wins over the theme. **When fixing a bug in one,
-fix the duplicate too**, or the fix is silently absent depending on which resolves.
+Fix both hyphen and underscore copies under `layouts/section/`, such as
+`hash-calculator`/`hash_calculator` and `password-checker`/`password_checker`.
+Project files override theme copies. A single-copy fix silently disappears
+when the other resolves.
 
-Then add the tool to `content/tools/index.en.md` and, if it computes an integrity value,
-follow Rule 2.
+Add the tool to `content/tools/index.en.md`. Apply Rule 2 for integrity values.
 
 ## NAS Capacity Planner
 
-`layouts/section/nas-capacity-planner.html` serves the localized section pages at
-`/nas-capacity-planner/`. Keep its labels, help, and errors in the 17 locale files
-under `i18n/`. Add links from translations of a comparison using the same
-root-relative route so readers stay on their locale's host.
+`layouts/section/nas-capacity-planner.html` serves localized `/nas-capacity-planner/`
+sections. Keep labels, help and errors in all 17 `i18n/` locale files. Link
+translated comparisons to the same root-relative route to preserve locale hosts.
 
-Model one group of active, equal-size disks. A mirror holds one disk's worth of
-data. RAIDZ1 and a dedicated single-parity array subtract one disk's worth of
-capacity. RAIDZ2 subtracts two. Apply the reserve percentage to estimated usable
-capacity before rounding. Derive TB and TiB from the same unrounded capacity.
-The displayed minimums model the layout, and some products require more disks.
-Verify all four layouts, empty and invalid inputs, and 0% and 100% reserves.
-The planner recalculates on edits and sends no tool analytics events.
-
----
+- Model one active group of equal-size disks. Mirrors hold one disk's capacity.
+  RAIDZ1 and dedicated single-parity arrays subtract one disk's capacity.
+  RAIDZ2 subtracts two disks' capacity.
+  Display layout minimums. Some products require more disks.
+- Apply reserve percentage to estimated usable capacity before rounding.
+  Derive TB and TiB from the same unrounded value.
+- Test all four layouts, empty and invalid inputs, 0% and 100% reserves.
+  Confirm recalculation on edits and zero tool analytics events.
 
 ## Verify utility layout widths
 
-`layouts/partials/utility-frame.html` owns the shared 800px maximum width,
-1rem side gutters, and frame limits for controls and ad placeholders. Keep
-unique tool styles for controls and result displays. Wide results either wrap
-or scroll within their result area. The document should not scroll sideways.
+`layouts/partials/utility-frame.html` sets an 800px maximum width, 1rem side
+gutters and frame limits for controls and ad placeholders. Keep tool-specific
+control and result styles. Wrap or scroll wide results inside their area.
+Avoid document-level horizontal scrolling.
 
-Use `python3 tools/check_utility_layouts.py <rendered-output>` with Playwright
-and its Chromium browser installed. Render using the English alternate
-configuration. The check follows the Tools catalog and the practice quiz
-routes at 320, 390, 768, and 1440 CSS pixels. Also exercise populated tables and
-long results when changing them.
-
----
+Render with English alternate config. With Playwright and its Chromium installed,
+run `python3 tools/check_utility_layouts.py <rendered-output>`. The checker
+follows Tools catalog and practice quiz routes at 320, 390, 768 and 1440 CSS
+pixels. Exercise populated tables and long results when changing them.
 
 ## When a Full Build Is Needed
 
-Unit tests, extracted JavaScript checks, DOM recalculation tests, and a targeted
-render are enough for an isolated tool layout change. Do not run the full site
-build for every tool edit.
+For isolated tool layouts, use unit tests, extracted JavaScript checks, DOM
+recalculation tests and a targeted render. Skip routine full builds.
 
-Run a full EN build when changing shared layouts, theme overrides, shared CSS or
-JavaScript, Hugo configuration, output formats, shortcodes, resource processing,
-or another component used by many pages. An EN build renders roughly 34,000 pages
-and takes 10 to 15 minutes. It runs long past the 30 second command timeout, so
-launch it in the background and poll:
+Run a full EN build for shared layouts, theme overrides, shared CSS or JavaScript,
+Hugo configuration, output formats, shortcodes, resource processing or other
+widely shared components. Roughly 34,000 pages take 10 to 15 minutes, exceeding
+the 30 second command timeout. Launch in the background and poll.
 
 ```bash
 nohup npx hugo --minify -D --config config/language/en/config.toml --destination /tmp/en_tools > /tmp/en_tools.log 2>&1 &
 grep -o 'Total in [0-9]* ms' /tmp/en_tools.log
 ```
 
-**Do not use the top-level directory count as a progress indicator.** Nearly every page
-is nested under `articles/`, `guides/`, and similar, so the top-level count sits still
-while thousands of files are being written below it. This misled a prior session into
-killing a healthy build. Count rendered pages instead:
+Count rendered pages. Never gauge progress by top-level directories. Their
+count stays flat while thousands of files appear under `articles/`, `guides/`
+and similar directories. This once led to stopping a healthy build.
 
 ```bash
 find /tmp/en_tools -name index.html | wc -l
