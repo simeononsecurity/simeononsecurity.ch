@@ -1,7 +1,7 @@
 ---
 title: "Realización de una evaluación de riesgos para la seguridad de su organización"
 date: 2023-03-19
-lastmod: 2026-11-12
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Aprenda a realizar una evaluación exhaustiva de los riesgos de seguridad para proteger la información y los activos confidenciales de su organización."
@@ -51,6 +51,24 @@ Una vez desarrolladas las estrategias de mitigación, es crucial **implementarla
 ### Paso 8: Revisar y actualizar la evaluación de riesgos
 
 Por último, es esencial **revisar y actualizar la evaluación de riesgos** periódicamente. De este modo se garantiza que cualquier nueva amenaza o vulnerabilidad sea identificada y abordada con prontitud. Se recomienda realizar una evaluación de riesgos de seguridad anualmente o cada vez que se produzcan cambios significativos en la organización.
+
+## Entrada de registro de riesgos con ejemplo práctico
+
+En este **ejemplo ficticio**, una organización pequeña guarda facturas de clientes en una carpeta compartida. Siga los ocho pasos para registrar el riesgo de perder esos archivos. El **riesgo residual** es el riesgo que queda después de que los controles entran en vigor.
+
+**Escala de valoración para este ejemplo.** Valore la probabilidad en los próximos 12 meses como 1 (improbable), 2 (posible) o 3 (probable). Valore el impacto como 1 (interrupción menor), 2 (interrupción significativa con una solución alternativa) o 3 (interrupción crítica o pérdida material de datos). Multiplique las dos puntuaciones. Use 1–2 para Bajo, 3–4 para Medio y 6–9 para Alto. Use la escala aprobada por su organización si existe. Para orientación sobre cómo evaluar la probabilidad y el impacto, consulte la [Guía de NIST para realizar evaluaciones de riesgos](https://doi.org/10.6028/NIST.SP.800-30r1).
+| Paso de evaluación | Entrada del registro de riesgos FIN-01 |
+|---|---|
+| **1. Activo** | Carpeta compartida de facturas, usada a diario por Finanzas para la facturación y la conciliación de pagos. |
+| **2. Amenaza** | Un miembro del personal elimina accidentalmente un gran conjunto de facturas. |
+| **3. Vulnerabilidad** | El personal de Finanzas necesita acceso de escritura. La única copia de seguridad es un espejo nocturno, que copia las eliminaciones. |
+| **4. Probabilidad e impacto** | El responsable estima la probabilidad en **2**, con base en dos incidentes menores de eliminación durante el último año y ninguna eliminación masiva registrada. Impacto **3** porque perder facturas históricas detendría la conciliación. |
+| **5. Prioridad** | Valoración actual **Alta (2 × 3 = 6)**. Priorícela antes de las actualizaciones habituales del servidor de archivos. |
+| **6. Mitigación, responsable y fecha límite** | El **Gerente de Operaciones de Finanzas** es el responsable del riesgo. El administrador de TI configura una copia de seguridad nocturna separada con versionado y 90 días de retención, restringe la eliminación de copias a los administradores designados y documenta la recuperación a más tardar el **12 de febrero de 2027**. |
+| **7. Implementación y evidencia** | El administrador de TI restaura una factura anterior y la carpeta de prueba en una ubicación separada, verifica el contenido contra los registros de origen y registra el tiempo transcurrido. En este ejemplo la restauración toma tres horas, dentro del objetivo de un día hábil. |
+| **8. Riesgo residual y revisión** | Después de que la restauración sea exitosa, la probabilidad de eliminación sigue siendo **2**. El impacto baja a **2** porque Finanzas cuenta con un método probado para recuperar versiones anteriores. El riesgo residual es **Medio (2 × 2 = 4)**. Los archivos modificados desde la copia de seguridad nocturna aún requieren recuperación o reconstrucción manual. El responsable registra la decisión de aceptar el riesgo residual según la política de la organización y programa una nueva prueba de restauración para el **12 de mayo de 2027** o tras un cambio en la copia de seguridad, lo que ocurra primero. |
+
+Conserve la **valoración Alta actual** hasta que el control funcione y el responsable registre la evidencia. Si la restauración falla, deje el tratamiento abierto, registre la comprobación fallida y fije una nueva fecha de prueba.
 
 ______
 

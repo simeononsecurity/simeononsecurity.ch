@@ -1,7 +1,7 @@
 ---
 title: "Conduzione di una valutazione del rischio di sicurezza per la vostra organizzazione"
 date: 2023-03-19
-lastmod: 2026-11-12
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Scoprite come condurre un'accurata valutazione del rischio di sicurezza per proteggere le informazioni e le risorse sensibili della vostra organizzazione."
@@ -51,6 +51,24 @@ Una volta sviluppate le strategie di mitigazione, è fondamentale **attuarle eff
 ### Fase 8: Rivedere e aggiornare la valutazione dei rischi
 
 Infine, è essenziale **rivedere e aggiornare regolarmente la valutazione dei rischi**. In questo modo si garantisce che qualsiasi nuova minaccia o vulnerabilità venga identificata e affrontata tempestivamente. Si raccomanda di condurre una valutazione del rischio di sicurezza ogni anno o ogni volta che si verificano cambiamenti significativi all'interno dell'organizzazione.
+
+## Voce di registro dei rischi passo per passo
+
+In questo **esempio fictional**, una piccola organizzazione conserva le fatture dei clienti in una cartella condivisa. Segui gli otto passaggi per registrare il rischio di perdere quei file. Il **rischio residuo** è il rischio che resta dopo l'entrata in vigore dei controlli.
+
+**Scala di valutazione per questo esempio.** Valuta la probabilità nei prossimi 12 mesi come 1 (improbabile), 2 (possibile) o 3 (probabile). Valuta l'impatto come 1 (disturbo lieve), 2 (disturbo significativo con una soluzione alternativa) o 3 (disturbo critico o perdita materiale di dati). Moltiplica i due punteggi. Usa 1–2 per Basso, 3–4 per Medio e 6–9 per Alto. Usa la scala approvata dalla tua organizzazione, se esiste. Per indicazioni sulla valutazione della probabilità e dell'impatto, vedi la [Guida NIST per condurre valutazioni dei rischi](https://doi.org/10.6028/NIST.SP.800-30r1).
+| Passaggio di valutazione | Voce del registro dei rischi FIN-01 |
+|---|---|
+| **1. Risorsa** | Cartella fatture condivisa, usata ogni giorno dalla funzione Finanza per la fatturazione e la riconciliazione dei pagamenti. |
+| **2. Minaccia** | Un dipendente elimina accidentalmente un gran numero di fatture. |
+| **3. Vulnerabilità** | Il personale della Finanza ha bisogno di accesso in scrittura. L'unico backup è uno specchio notturno, che copia anche le eliminazioni. |
+| **4. Probabilità e impatto** | Il responsabile valuta la probabilità **2**, sulla base di due episodi minori di eliminazione nell'ultimo anno e di nessuna eliminazione massiva registrata. Impatto **3** perché perdere le fatture storiche bloccherebbe la riconciliazione. |
+| **5. Priorità** | Valutazione attuale **Alta (2 × 3 = 6)**. Da trattare con priorità rispetto agli aggiornamenti ordinari del server dei file. |
+| **6. Mitigazione, responsabile e scadenza** | Il **Responsabile delle operazioni finanziarie** è il proprietario del rischio. L'amministratore IT configura un backup notturno separato con versioning e 90 giorni di ritenzione, limita l'eliminazione dei backup agli amministratori designati e documenta il recupero entro il **12 febbraio 2027**. |
+| **7. Attuazione ed evidenza** | L'amministratore IT ripristina una fattura precedente e la cartella di test in una sede separata, verifica i contenuti rispetto ai record di origine e registra il tempo trascorso. In questo esempio il ripristino richiede tre ore, entro l'obiettivo di un giorno lavorativo. |
+| **8. Rischio residuo e revisione** | Dopo che il ripristino ha successo, la probabilità di cancellazione resta **2**. L'impatto scende a **2** perché Finanza dispone di un metodo testato per recuperare le versioni precedenti. Il rischio residuo è **Medio (2 × 2 = 4)**. I file modificati dopo il backup notturno richiedono ancora un recupero o una ricostruzione manuale. Il responsabile registra la decisione di accettare il rischio residuo secondo la policy dell'organizzazione e pianifica un nuovo test di ripristino per il **12 maggio 2027** o dopo una modifica del backup, a seconda di quale evento si verifica per primo. |
+
+Mantieni la **valutazione Alta attuale** finché il controllo non funziona e il responsabile non registra l'evidenza. Se il ripristino fallisce, lascia aperto il trattamento, registra il controllo fallito e fissa una nuova data di test.
 
 ______
 

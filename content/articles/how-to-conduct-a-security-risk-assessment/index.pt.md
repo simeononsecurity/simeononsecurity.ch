@@ -1,7 +1,7 @@
 ---
 title: "Como realizar uma avaliação de riscos de segurança na sua organização"
 date: 2023-03-19
-lastmod: 2026-11-12
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Saiba como realizar uma avaliação abrangente dos riscos de segurança para proteger as informações e os ativos sensíveis da sua organização."
@@ -51,6 +51,24 @@ Depois de desenvolver as estratégias de mitigação, você precisa **implement�
 ### Etapa 8: Revise e atualize a avaliação de riscos
 
 Por fim, você precisa **revisar e atualizar a avaliação de riscos** regularmente. Isso garante que novas ameaças ou vulnerabilidades sejam identificadas e tratadas prontamente. Recomenda-se realizar uma avaliação de riscos de segurança anualmente ou sempre que ocorrerem mudanças significativas na organização.
+
+## Exemplo prático de registro no mapa de riscos
+
+Neste **exemplo fictício**, uma pequena organização armazena faturas de clientes em uma pasta compartilhada. Siga os oito passos para registrar o risco de perda desses arquivos. **Risco residual** é o risco que permanece depois que os controles entram em vigor.
+
+**Escala de avaliação deste exemplo.** Avalie a probabilidade nos próximos 12 meses como 1 (improvável), 2 (possível) ou 3 (provável). Avalie o impacto como 1 (perturbação menor), 2 (perturbação significativa com uma solução alternativa) ou 3 (perturbação crítica ou perda material de dados). Multiplique as duas pontuações. Use 1–2 para Baixo, 3–4 para Médio e 6–9 para Alto. Use a escala aprovada pela sua organização, se houver uma. Para orientação sobre avaliar probabilidade e impacto, veja o [NIST Guide for Conducting Risk Assessments](https://doi.org/10.6028/NIST.SP.800-30r1).
+| Etapa de avaliação | Registro de risco FIN-01 |
+|---|---|
+| **1. Ativo** | Pasta compartilhada de faturas, usada diariamente pelo Financeiro para cobrança e conciliação de pagamentos. |
+| **2. Ameaça** | Um funcionário exclui acidentalmente um grande conjunto de faturas. |
+| **3. Vulnerabilidade** | A equipe do Financeiro precisa de acesso de escrita. O único backup é um espelho noturno, que copia as exclusões. |
+| **4. Probabilidade e impacto** | O responsável avalia a probabilidade como **2**, com base em dois incidentes menores de exclusão no último ano e nenhuma exclusão em massa registrada. Impacto **3** porque perder faturas históricas interromperia a conciliação. |
+| **5. Prioridade** | Classificação atual **Alto (2 × 3 = 6)**. Priorize antes das rotineiras atualizações do servidor de arquivos. |
+| **6. Mitigação, responsável e prazo** | O **Gerente de Operações Financeiras** é o responsável pelo risco. O administrador de TI configura um backup noturno versionado separado com retenção de 90 dias, restringe a exclusão de backups aos administradores designados e documenta a recuperação até **12 de fevereiro de 2027**. |
+| **7. Implementação e evidência** | O administrador de TI restaura uma fatura anterior e a pasta de teste para um local separado, verifica o conteúdo em relação aos registros de origem e registra o tempo decorrido. Neste exemplo, o restore leva três horas, dentro do objetivo de um dia útil. |
+| **8. Risco residual e revisão** | Depois que o restore é concluído com sucesso, a probabilidade de exclusão permanece **2**. O impacto cai para **2** porque Finanças tem um método testado para recuperar versões anteriores. O risco residual é **Médio (2 × 2 = 4)**. Os arquivos alterados desde o backup noturno ainda precisam de recuperação ou reconstrução manual. O responsável registra a decisão de aceitar o risco residual conforme a política da organização e agenda um novo teste de restore para **12 de maio de 2027** ou após uma alteração no backup, o que ocorrer primeiro. |
+
+Mantenha a **classificação atual Alta** até que o controle funcione e o responsável registre a evidência. Se o restore falhar, mantenha o tratamento aberto, registre a verificação com falha e defina uma nova data de teste.
 
 ______
 

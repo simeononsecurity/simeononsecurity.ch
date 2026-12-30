@@ -1,7 +1,7 @@
 ---
 title: "Cum să efectuați o evaluare a riscurilor de securitate în organizația dvs."
 date: 2023-03-19
-lastmod: 2026-11-12
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Aflați cum să efectuați o evaluare cuprinzătoare a riscurilor de securitate pentru a proteja informațiile și activele sensibile ale organizației."
@@ -51,6 +51,25 @@ După elaborarea strategiilor de atenuare, trebuie să le **implementați în mo
 ### Pasul 8: Revizuiți și actualizați evaluarea riscurilor
 
 În final, trebuie să **revizuiți și să actualizați evaluarea riscurilor** în mod regulat. Astfel, orice amenințări sau vulnerabilități noi sunt identificate și abordate prompt. Se recomandă efectuarea unei evaluări a riscurilor de securitate anual sau ori de câte ori au loc schimbări semnificative în organizație.
+
+## Exemplu de înregistrare în registrul de riscuri
+
+În acest **exemplu ficțional**, o organizație mică păstrează facturile clienților într-un dosar partajat. Urmați cele opt etape pentru a consemna riscul de pierdere a acelor fișiere. **Riscul rezidual** este riscul rămas după ce măsurile de control intră în vigoare.
+
+**Scala de evaluare folosită în acest exemplu.** Evaluați probabilitatea în următoarele 12 luni ca 1 (puțin probabilă), 2 (posibilă) sau 3 (probabilă). Evaluați impactul ca 1 (întrerupere minoră), 2 (întrerupere semnificativă cu o soluție de ocolire) sau 3 (întrerupere critică sau pierdere materială de date). Înmultiți cele două scoruri. Folosiți 1–2 pentru Scor mic, 3–4 pentru Mediu și 6–9 pentru Ridicat. Folosiți scala aprobată de organizația dvs. dacă există una. Pentru indicații despre evaluarea probabilității și a impactului, consultați [Ghidul NIST pentru desfășurarea evaluărilor de risc](https://doi.org/10.6028/NIST.SP.800-30r1).
+
+| Etapa de evaluare | Înregistrarea din registrul de riscuri FIN-01 |
+|---|---|
+| **1. Activ** | Dosar partajat de facturi, folosit zilnic de Departamentul Financiar pentru facturare și reconcilierea plăților. |
+| **2. Amenințare** | Un angajat șterge din greșeală un set mare de facturi. |
+| **3. Vulnerabilitate** | Angajații financiari au nevoie de acces la scriere. Singurul backup este o oglindă nocturnă, care copiază și ștergerile. |
+| **4. Probabilitate și impact** | Proprietarul evaluează probabilitatea ca **2**, pe baza a două incidente mai mici de ștergere din anul trecut și fără nicio ștergere în masă consemnată. Impactul este **3**, deoarece pierderea facturilor istorice ar opri reconcilierea. |
+| **5. Prioritate** | Evaluarea curentă este **Ridicat (2 × 3 = 6)**. Prioritizați înainte de upgrade-urile de rutină ale serverului de fișiere. |
+| **6. Măsuri de reducere, proprietar și termen** | **Managerul Operațiuni Financiare** deține riscul. Administratorul IT configurează un backup nocturn separat, cu versionare și retenție de 90 de zile, restricționează ștergerea backup-ului la administratorii desemnați și documentează recuperarea până la **12 februarie 2027**. |
+| **7. Implementare și dovezi** | Administratorul IT restabilește o factură anterioară și dosarul de test într-o locație separată, verifică conținutul față de înregistrările sursei și notează timpul scurs. În acest exemplu restabilirea durează trei ore, în interiorul obiectivului de o zi lucrătoare. |
+| **8. Riscul rezidual și revizuirea** | După ce restaurarea reușește, probabilitatea de ștergere rămâne **2**. Impactul scade la **2** deoarece Financiare are o metodă testată pentru a recupera versiunile anterioare. Riscul rezidual este **Mediu (2 × 2 = 4)**. Fișierele modificate după backupul nocturn necesită încă o recuperare sau reconstrucție manuală. Responsabilul înregistrează decizia de a accepta riscul rezidual conform politicii organizației și programează o nouă testare a restaurării pentru **12 mai 2027** sau după o modificare a backupului, în funcție de care eveniment are loc primul. |
+
+Păstrați **evaluarea curentă Ridicat** până când măsura de control funcționează și proprietarul consemnează dovezile. Dacă restabilirea eșuează, lăsați tratamentul deschis, consemnați verificarea eșuată și stabiliți o nouă dată de test.
 
 ______
 

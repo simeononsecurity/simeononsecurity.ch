@@ -1,7 +1,7 @@
 ---
 title: "Conducting a Security Risk Assessment for Your Organization"
 date: 2023-03-19
-lastmod: 2026-10-11
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Learn how to conduct a thorough security risk assessment to protect your organization's sensitive information and assets."
@@ -51,6 +51,25 @@ Once mitigation strategies have been developed, you need to **implement them eff
 ### Step 8: Review and Update the Risk Assessment
 
 Finally, you need to **review and update the risk assessment** regularly. This ensures that any new threats or vulnerabilities are identified and addressed promptly. It is recommended to conduct a security risk assessment annually or whenever significant changes occur within the organization.
+
+## Worked Risk Register Entry
+
+In this **fictional example**, a small organization stores customer invoices in a shared folder. Follow the eight steps to record the risk of losing those files. **Residual risk** is the risk remaining after the controls take effect.
+
+**Rating scale for this example.** Rate likelihood over the next 12 months as 1 (unlikely), 2 (possible), or 3 (likely). Rate impact as 1 (minor disruption), 2 (meaningful disruption with a workaround), or 3 (critical disruption or material data loss). Multiply the two scores. Use 1–2 for Low, 3–4 for Medium, and 6–9 for High. Use your organization's approved scale if one exists. For guidance on assessing likelihood and impact, see the [NIST Guide for Conducting Risk Assessments](https://doi.org/10.6028/NIST.SP.800-30r1).
+
+| Assessment step | Risk register entry FIN-01 |
+|---|---|
+| **1. Asset** | Shared invoice folder, used daily by Finance for billing and payment reconciliation. |
+| **2. Threat** | A staff member accidentally deletes a large set of invoices. |
+| **3. Vulnerability** | Finance staff need write access. The only backup is a nightly mirror, which copies deletions. |
+| **4. Likelihood and impact** | The owner judges likelihood **2**, based on two smaller deletion incidents in the past year and no recorded bulk deletion. Impact **3** because losing historical invoices would halt reconciliation. |
+| **5. Priority** | Current rating **High (2 × 3 = 6)**. Prioritize before routine file server upgrades. |
+| **6. Mitigation, owner, and due date** | The **Finance Operations Manager** owns the risk. The IT administrator sets up a separate nightly versioned backup with 90 days of retention, restricts backup deletion to designated administrators, and documents recovery by **February 12, 2027**. |
+| **7. Implementation and evidence** | The IT administrator restores an earlier invoice and the test folder to a separate location, verifies contents against the source records, and logs elapsed time. In this example the restore takes three hours, within the one-business-day objective. |
+| **8. Residual risk and review** | After the restore passes, likelihood of deletion stays **2**. Impact falls to **2** because Finance has a tested way to recover prior versions. Residual risk is **Medium (2 × 2 = 4)**. Files changed since the nightly backup still need manual recovery or reconstruction. The owner records the decision to accept the residual risk under the organization's policy and schedules a restore retest for **May 12, 2027** or after a backup change, whichever comes first. |
+
+Keep the **current High rating** until the control works and the owner records the evidence. If the restore fails, leave the treatment open, record the failed check, and set a new test date.
 
 ______
 
