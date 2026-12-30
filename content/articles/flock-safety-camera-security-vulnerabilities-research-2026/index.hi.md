@@ -10,7 +10,6 @@ tags: ["Flock Safety कमजोरियाँ", "ALPR सुरक्षा",
 cover: "/img/cover/flock-safety-camera-security-vulnerabilities-research-2026.webp"
 coverAlt: "अँधेरी पृष्ठभूमि में नीली और हरी रोशनी वाला एक उन्नत निगरानी कैमरा दिखाया गया है। उसके चारों ओर अमूर्त आकार और रेखाएँ डिजिटल सुरक्षा कमजोरियों का संकेत देती हैं।"
 coverCaption: "गंभीर सुरक्षा खामियाँ 80,000 से अधिक निगरानी कैमरों को अनधिकृत पहुँच के जोखिम में डालती हैं"
-canonical: "https://simeononsecurity.com/articles/flock-safety-camera-security-vulnerabilities-research-2026/"
 ---
 
 **50 से अधिक गंभीर सुरक्षा कमजोरियाँ देश के सबसे बड़े निजी निगरानी नेटवर्क को जोखिम में डालती हैं**

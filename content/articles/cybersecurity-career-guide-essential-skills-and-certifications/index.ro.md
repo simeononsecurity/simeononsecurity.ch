@@ -10,7 +10,6 @@ tags: ["carieră în securitate cibernetică", "locuri de muncă în securitate 
 cover: "/img/cover/cybersecurity-career-guide-essential-skills-and-certifications.webp"
 coverAlt: "Un profesionist în securitate cibernetică lucrează într-un birou modern, înconjurat de ecrane holografice cu analize de date și hărți ale amenințărilor, pe un fundal întunecat cu accente neon."
 coverCaption: "Construiește-ți cariera în securitate cibernetică în 2026"
-canonical: "https://simeononsecurity.com/articles/cybersecurity-career-guide-essential-skills-and-certifications"
 ref: ["/articles/cybersecurity-certifications-comparison-guide-2026", "/articles/building-a-career-in-cyber-security", "/articles/aws-vs-azure-vs-google-cloud-platform"]
 ---
 

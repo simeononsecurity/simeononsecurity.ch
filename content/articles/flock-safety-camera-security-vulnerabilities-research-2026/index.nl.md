@@ -10,7 +10,6 @@ tags: ["Flock Safety-kwetsbaarheden", "ALPR-beveiliging", "Camera hacken", "IoT-
 cover: "/img/cover/flock-safety-camera-security-vulnerabilities-research-2026.webp"
 coverAlt: "Een hightech bewakingscamera met felblauwe en groene accenten tegen een donkere achtergrond. Abstracte vormen en lijnen eromheen staan voor digitale beveiligingslekken."
 coverCaption: "Kritieke beveiligingsfouten stellen meer dan 80.000 bewakingscamera's bloot aan onbevoegde toegang"
-canonical: "https://simeononsecurity.com/articles/flock-safety-camera-security-vulnerabilities-research-2026/"
 ---
 
 **Meer dan 50 kritieke beveiligingskwetsbaarheden stellen het grootste particuliere bewakingsnetwerk van het land bloot**

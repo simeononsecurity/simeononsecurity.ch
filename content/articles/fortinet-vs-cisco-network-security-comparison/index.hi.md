@@ -61,7 +61,6 @@ tags:
 cover: /img/cover/fortinet-vs-cisco-network-security-comparison.webp
 coverAlt: एक चित्र जिसमें दो नेटवर्क सुरक्षा वास्तुकलाएँ दिखाई गई हैं। बाईं ओर, Fortinet के घटक जैसे FortiGate फायरवॉल और FortiSwitch जुड़े हुए हैं। दाईं ओर, Cisco के समाधान जैसे Secure Firewall और Catalyst स्विच दिखाए गए हैं, सभी एक गहरे पृष्ठभूमि के खिलाफ।
 coverCaption: अपने इन्फ्रास्ट्रक्चर के लिए सही नेटवर्क सुरक्षा प्लेटफ़ॉर्म चुनें
-canonical: https://simeononsecurity.com/articles/fortinet-vs-cisco-network-security-comparison
 ref:
 - /articles/pfsense-vs-firewalla-network-security-comparison
 - /articles/ubiquiti-unifi-vs-tp-link-omada

@@ -7,7 +7,6 @@ draft: false
 description: "BLEとWiFiを使うESP32用パッシブ検出器、Eye Spy v1.1の技術資料です。カメラ、トラッカー、ドローンなどの信号を検出します。"
 genre: ["プライバシーツール", "対監視", "IoTセキュリティ", "組み込みシステム", "セキュリティ研究", "WiFiセキュリティ", "Bluetoothセキュリティ", "ESP32プロジェクト", "ハードウェアセキュリティ", "オープンソースセキュリティ"]
 tags: ["Eye Spy", "ESP32", "M5Stack Atom Lite", "監視検出", "対監視", "BLE検出", "WiFiスキャン", "AirTag検出", "ALPR検出", "Flock Safety", "ボディカメラ検出", "ドローン検出", "OpenDroneID", "NimBLE", "NeoPixel", "SK6812", "PlatformIO", "C++", "オープンソース", "プライバシー", "パッシブBLE", "モニターモード", "OUI検出", "トラッカー検出", "Axonボディカメラ", "Ray-Ban Meta", "Samsung SmartTag", "Tileトラッカー", "隠しカメラ", "simeononsecurity"]
-canonical: "https://simeononsecurity.com/articles/eye-spy-passive-surveillance-detector-esp32-2026/"
 cover: "/img/cover/eye-spy-passive-surveillance-detector-esp32-2026.webp"
 coverAlt: "濃紺の背景に、色鮮やかな電波をまとった小型のM5Stack Atom Liteを描いたイラストです。BluetoothとWiFiによる監視検出を表しています。"
 coverCaption: ""

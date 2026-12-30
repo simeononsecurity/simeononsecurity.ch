@@ -10,7 +10,6 @@ tags: ["Vulnerabilitats de Flock Safety", "Seguretat ALPR", "Pirateria de càmer
 cover: "/img/cover/flock-safety-camera-security-vulnerabilities-research-2026.webp"
 coverAlt: "Una càmera de vigilància d'alta tecnologia apareix il·luminada en blau i verd sobre un fons fosc. Les formes i línies abstractes del voltant representen vulnerabilitats de seguretat digital."
 coverCaption: "Errors crítics de seguretat exposen més de 80.000 càmeres de vigilància a accessos no autoritzats"
-canonical: "https://simeononsecurity.com/articles/flock-safety-camera-security-vulnerabilities-research-2026/"
 ---
 
 **Més de 50 vulnerabilitats crítiques exposen la xarxa privada de vigilància més gran del país**

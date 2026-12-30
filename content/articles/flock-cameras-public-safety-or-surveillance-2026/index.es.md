@@ -10,7 +10,6 @@ tags: ["Flock Safety", "ALPR", "lectores de matrículas", "vigilancia", "privaci
 cover: "/img/cover/flock-safety-cameras-public-safety-surveillance.webp"
 coverAlt: "Una intersección oscura iluminada por una cámara de vigilancia montada en un poste, con datos de matrícula superpuestos en los coches que pasan."
 coverCaption: ""
-canonical: "https://simeononsecurity.com/articles/flock-cameras-public-safety-or-surveillance-2026/"
 ---
 
 **El debate sobre las cámaras de Flock Safety divide a las personas de una manera que casi nada más lo hace en la política tecnológica. Quienes han tenido un coche robado tienden a amarlas. Quienes estudian derecho constitucional tienden a odiarlas. Ambos están reaccionando ante algo real.**

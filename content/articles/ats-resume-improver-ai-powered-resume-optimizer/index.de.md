@@ -10,7 +10,6 @@ tags: ["ATS Resume Improver", "ATS-Optimierung", "Lebenslauf-Scanner", "KI-Leben
 cover: "/img/cover/ai-resume-optimizer-self-hosted-ats-analysis.webp"
 coverAlt: "Ein moderner Laptop auf einem Schreibtisch zeigt eine farbenfrohe Benutzeroberfläche zur Lebenslauf-Optimierung mit Grafiken und Diagrammen auf einem tiefen marineblauem Hintergrund."
 coverCaption: "ATS Resume Improver — 100% clientseitige Lebenslaufanalyse und KI-Optimierung ohne Datenerhebung."
-canonical: "https://simeononsecurity.com/articles/ats-resume-improver-ai-powered-resume-optimizer/"
 ---
 
 **Kostenlos, quelloffen und selbst hostbar. Ihr Lebenslauf berührt keinen Server, es sei denn, Sie verwenden einen KI-Anbieter. Und selbst dann geht er direkt zum KI-Anbieter, nicht zu uns.**

@@ -9,7 +9,7 @@ for HTML and structured data, [rule 27](27-web-quality-and-lighthouse.md) for br
 | `index.xml` (default RSS) | `themes/soshellofriend/layouts/_default/rss.xml` |
 | `rssall.xml`, `fulltext.xml`, `smartnews.xml`, `news.xml`, `imagessitemap.xml` | `layouts/_default/` |
 | `sitemap.xml` | `layouts/sitemap.xml` |
-| `sitemap-index.xml` | Hand-maintained `static/sitemap-index.xml`, no template |
+| `sitemap-index.xml` | `layouts/_default/index.sitemapindex.xml` |
 
 ## Validate Workflow Output and Diagnostic Builds
 
@@ -17,12 +17,33 @@ for HTML and structured data, [rule 27](27-web-quality-and-lighthouse.md) for br
    The [matrix workflow](../.github/workflows/branch_build_hugo.yml) omits `--minify`
    for Polish and Russian. To isolate leading whitespace before the XML declaration,
    add `--minify` only in a separate diagnostic destination.
-2. Run `xmllint --noout <file>.xml` on workflow-equivalent output. If only diagnostics
-   pass, report the exact workflow failure.
+2. Run `python3 tools/check_public_xml.py <destination>` and `xmllint --noout <file>.xml`
+   on workflow-equivalent output. The Netlify branch builds run the Python check before
+   packaging. Fix declaration whitespace in the template. Keep the matrix flags intact.
 3. For an automated reader's 403, inspect the matching branch artifact
    (alternate English example, `git show origin/website-en-alt:<file>.xml`).
    Record its revision. Follow [rule 28](28-website-release-verification.md)
    for public response evidence.
+
+## Publication URLs and Feed Eligibility
+
+- Publish a separate sitemap index per origin. Include the same-host regular, image
+  and News sitemaps when configured. Keep canonical mirrors out of standard and image
+  maps. Keep the shared language-alternate output aligned with rule 22.
+- Save source Markdown as UTF-8. Truncate a plain-text excerpt on Unicode characters,
+  escape it for the HTML inside CDATA, and avoid slicing rendered HTML by byte count.
+  Parse unminified Polish and Russian output before reporting a pass.
+- Include only published canonical pages with titles in RSS. For SmartNews use the
+  editorial sections and require a publication date, creator and representative
+  thumbnail per item. Keep the original article content in the SmartFormat payload.
+- Filter Google News by original publication date at build time. The
+  [Netlify edge function](../netlify/edge-functions/news-sitemap.ts) removes entries after
+  48 hours at request time and suppresses stale cache validators. Netlify branch builds
+  retain it during packaging. Test fresh, expired and future entries and verify the
+  deployed response after an authorized release.
+- Ignore embedded schema and explorer HTML in Hugo's content collection. Preserve
+  the source files for their parent shortcodes. Check that the generated site contains
+  parent markup and no standalone fragment route.
 
 ## Do Not Assume `relativeURLs = true` Breaks Feed URLs
 

@@ -61,7 +61,6 @@ tags:
 cover: /img/cover/fortinet-vs-cisco-network-security-comparison.webp
 coverAlt: 2つのネットワークセキュリティアーキテクチャを示すイラスト。左側にはFortiGateファイアウォールやFortiSwitchなどFortinetのコンポーネントが相互接続されている。右側にはSecure FirewallやCatalystスイッチなどCiscoのソリューションが暗い背景に描かれている。
 coverCaption: インフラに最適なネットワークセキュリティプラットフォームを選択する
-canonical: https://simeononsecurity.com/articles/fortinet-vs-cisco-network-security-comparison
 ref:
 - /articles/pfsense-vs-firewalla-network-security-comparison
 - /articles/ubiquiti-unifi-vs-tp-link-omada

@@ -7,7 +7,6 @@ draft: false
 description: "Análise técnica do ESP32 WiFi Canary, um sensor passivo de 2,4 GHz que deteta evil twins, desautenticação, degradações de segurança e inundações de beacons."
 genre: ["Segurança de redes", "Segurança WiFi", "Segurança IoT", "Pesquisa de segurança", "Sistemas embarcados", "Ferramentas de privacidade", "Projetos ESP32", "Segurança de hardware", "Segurança sem fios", "Segurança de código aberto"]
 tags: ["ESP32", "WiFi Canary", "M5Stack Atom Lite", "Deteção de desautenticação", "Deteção de evil twin", "Segurança WiFi", "Monitorização passiva WiFi", "Tramas de gestão 802.11", "Segurança de redes", "Segurança IoT", "NeoPixel", "SK6812", "PlatformIO", "C++", "Código aberto", "Sensor de segurança", "Deteção de ameaças sem fios", "Monitorização de BSSID", "Monitorização de SSID", "Deteção de degradação de segurança", "Deteção de inundação de beacons", "Monitorização WiFi", "LED RGB", "Modo promíscuo", "Segurança embarcada", "Segurança em viagem", "Segurança WiFi em hotéis", "WiFi em cafés", "Sensibilização para a segurança", "simeononsecurity"]
-canonical: "https://simeononsecurity.com/articles/esp32-wifi-canary-passive-wifi-threat-detection-2026/"
 cover: "/img/cover/esp32-wifi-canary-passive-wifi-threat-detection-2026.webp"
 coverAlt: "Ilustração de um pequeno dispositivo semelhante ao ESP32 WiFi Canary ligado a uma porta USB. O LED RGB brilha em várias cores para representar as capacidades de deteção de ameaças."
 coverCaption: ""

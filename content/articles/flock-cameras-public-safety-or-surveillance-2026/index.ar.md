@@ -10,7 +10,6 @@ tags: ["Flock Safety", "ALPR", "قارئات لوحات الترخيص", "الم
 cover: "/img/cover/flock-safety-cameras-public-safety-surveillance.webp"
 coverAlt: "تقاطع شوارع مظلم مضاء بكاميرا مراقبة مثبتة على عمود، مع بيانات لوحات الترخيص ظاهرة على السيارات العابرة."
 coverCaption: ""
-canonical: "https://simeononsecurity.com/articles/flock-cameras-public-safety-or-surveillance-2026/"
 ---
 
 **يُقسّم الجدل حول كاميرات Flock Safety الناس بطريقة لا يفعلها أي موضوع آخر في سياسة التكنولوجيا. مَن تعرّض لسرقة سيارته يميل إلى حبها. أما مَن يدرس القانون الدستوري فيميل إلى كرهها. وكلاهما يتفاعل مع شيء حقيقي.**

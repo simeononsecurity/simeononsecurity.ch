@@ -10,7 +10,6 @@ tags: ["Flock Finder", "Flock Safety", "ALPR", "লাইসেন্স প্�
 cover: "/img/cover/flock-finder-open-source-alpr-camera-map.webp"
 coverAlt: "একটি ইন্টারেক্টিভ মানচিত্র যা Flock Safety ALPR ক্যামেরার অবস্থান নির্দেশ করে রঙিন মার্কার প্রদর্শন করছে, একটি গাঢ় পটভূমিতে মার্কার থেকে বিমূর্ত WiFi সংকেত বিকিরিত হচ্ছে।"
 coverCaption: "Flock Finder WiGLE WiFi ডেটা এবং OUI ফিঙ্গারপ্রিন্টিং ব্যবহার করে ৪০,০০০+ সন্দেহভাজন Flock Safety ALPR ক্যামেরার মানচিত্র তৈরি করে।"
-canonical: "https://simeononsecurity.com/articles/flock-finder-alpr-surveillance-mapping-tool/"
 ---
 
 **একটি ওপেন-সোর্স নজরদারি সচেতনতা টুল যা ক্রাউডসোর্সড WiFi ডেটা ব্যবহার করে Flock Safety ALPR ক্যামেরার মানচিত্র তৈরি করে।**

@@ -10,7 +10,6 @@ tags: ["Flock Finder", "Flock Safety", "ALPR", "OUI Fingerprinting", "WiGLE", "F
 cover: "/img/cover/flock-finder-oui-false-positive-audit-2026.webp"
 coverAlt: "A dark city map crowded with red location pins that resolve into office WiFi devices while a few green pins remain as stronger detections"
 coverCaption: "An audit of 146,526 Flock Finder records exposed how a useful field observation became an overconfident map claim."
-canonical: "https://simeononsecurity.com/articles/flock-finder-oui-false-positive-audit-2026/"
 ---
 
 **We put 146,526 points on a surveillance-camera map. At least 50,278 of them were Barco ClickShare presentation systems. Conference-room hardware accounted for more than one-third of what our headline called “Cameras Mapped.”**

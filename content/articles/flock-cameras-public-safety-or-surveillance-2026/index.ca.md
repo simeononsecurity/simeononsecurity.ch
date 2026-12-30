@@ -10,7 +10,6 @@ tags: ["Flock Safety", "ALPR", "lectors de matrícules", "vigilància", "privade
 cover: "/img/cover/flock-safety-cameras-public-safety-surveillance.webp"
 coverAlt: "Una cruïlla fosca il·luminada per una càmera de vigilància muntada en un pal, amb dades de matrícules superposades als cotxes que passen."
 coverCaption: ""
-canonical: "https://simeononsecurity.com/articles/flock-cameras-public-safety-or-surveillance-2026/"
 ---
 
 **El debat sobre les càmeres de Flock Safety divideix les persones d'una manera que gairebé res més no ho fa en la política tecnològica. Els qui han tingut un cotxe robat tendeixen a estimar-les. Els qui estudien dret constitucional tendeixen a odiar-les. Ambdós reaccionen davant d'alguna cosa real.**

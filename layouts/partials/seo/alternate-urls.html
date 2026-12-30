@@ -1,0 +1,58 @@
+{{- $page := . -}}
+{{- $origins := partialCached "seo/locale-origins.html" . -}}
+{{- $urls := dict -}}
+{{- $origin := index $origins .Language.Lang -}}
+{{- if and (eq (strings.TrimSuffix "/" .Site.BaseURL) $origin) (partial "seo/indexable.html" .) -}}
+  {{- if .IsHome -}}
+    {{- range $language, $base := $origins -}}
+      {{- $urls = merge (dict $language (printf "%s/" $base)) $urls -}}
+    {{- end -}}
+  {{- else if and .File (or .IsPage .IsSection) -}}
+    {{- $urls = dict .Language.Lang .Permalink -}}
+    {{- range $language, $base := $origins -}}
+      {{- if ne $language $page.Language.Lang -}}
+        {{- $source := "" -}}
+        {{- range slice $page.File.Ext "md" "html" | uniq -}}
+          {{- $candidate := path.Join "content" $page.File.Dir (printf "%s.%s.%s" $page.File.TranslationBaseName $language .) -}}
+          {{- if and (not $source) (os.FileExists $candidate) -}}
+            {{- $source = $candidate -}}
+          {{- end -}}
+        {{- end -}}
+        {{- with $source -}}
+          {{- $metadata := partial "seo/front-matter.html" . -}}
+          {{- $path := $page.Path | urlize -}}
+          {{- if $page.IsPage -}}
+            {{- with $metadata.slug -}}
+              {{- $path = path.Join (path.Dir $path) (. | urlize) -}}
+            {{- end -}}
+          {{- end -}}
+          {{- $path = printf "%s/" (strings.TrimSuffix "/" $path) -}}
+          {{- with $metadata.url -}}
+            {{- $path = printf "/%s" (strings.TrimPrefix "/" .) -}}
+          {{- end -}}
+          {{- $target := printf "%s%s" $base $path -}}
+          {{- $published := true -}}
+          {{- with or $metadata.publishDate $metadata.publishdate $metadata.date -}}
+            {{- $date := try (time.AsTime .) -}}
+            {{- with $date.Value -}}
+              {{- $published = not (.After now) -}}
+            {{- end -}}
+          {{- end -}}
+          {{- with or $metadata.expiryDate $metadata.expirydate -}}
+            {{- $date := try (time.AsTime .) -}}
+            {{- with $date.Value -}}
+              {{- $published = and $published (or .IsZero (not (.Before now))) -}}
+            {{- end -}}
+          {{- end -}}
+          {{- if and $published (not (or $metadata.draft $metadata.sitemap_ignore $metadata.robotsdisallow)) (or (not $page.IsPage) $metadata.title) (eq $target ($metadata.canonical | default $target)) -}}
+            {{- $urls = merge (dict $language $target) $urls -}}
+          {{- end -}}
+        {{- end -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- if lt (len $urls) 2 -}}
+  {{- $urls = dict -}}
+{{- end -}}
+{{- return $urls -}}

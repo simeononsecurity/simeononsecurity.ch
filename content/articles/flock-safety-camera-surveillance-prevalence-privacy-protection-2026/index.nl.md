@@ -10,7 +10,6 @@ tags: ["Flock Safety", "ALPR-camera's", "Kentekenplaatherkenning", "Surveillance
 cover: "/img/cover/flock-safety-camera-surveillance-prevalence-privacy-protection-2026.webp"
 coverAlt: "Een illustratie van een futuristische stad met verschillende Flock Safety ALPR-camera's op palen en gebouwen gemonteerd, die passerende voertuigen vastleggen. De scène heeft een donkere achtergrond met heldere, levendige kleuren."
 coverCaption: "Begrip van en bescherming tegen wijdverspreide ALPR-surveillance in 2026"
-canonical: "https://simeononsecurity.com/articles/flock-safety-camera-surveillance-prevalence-privacy-protection-2026/"
 ---
 
 **De Opkomst van Flock Safety ALPR-surveillance en Hoe u uw Privacy Kunt Beschermen**

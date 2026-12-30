@@ -10,7 +10,6 @@ tags: ["Flock Finder", "Flock Safety", "ALPR", "车牌识别仪", "OUI 指纹识
 cover: "/img/cover/flock-finder-open-source-alpr-camera-map.webp"
 coverAlt: "交互式地图显示彩色标记，指示 Flock Safety ALPR 摄像头的位置，抽象的 WiFi 信号从标记处向外辐射，背景为深色。"
 coverCaption: "Flock Finder 利用 WiGLE WiFi 数据和 OUI 指纹识别，绘制了 40,000 多台疑似 Flock Safety ALPR 摄像头的地图。"
-canonical: "https://simeononsecurity.com/articles/flock-finder-alpr-surveillance-mapping-tool/"
 ---
 
 **一款利用众包 WiFi 数据绘制 Flock Safety ALPR 摄像头地图的开源监控感知工具。**

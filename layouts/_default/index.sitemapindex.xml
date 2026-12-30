@@ -1,0 +1,9 @@
+{{ printf "<?xml version=\"1.0\" encoding=\"UTF-8\"?>" | safeHTML }}
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <sitemap><loc>{{ "sitemap.xml" | absURL }}</loc></sitemap>
+  {{- range slice "imagessitemap" "news" }}
+    {{- with $.OutputFormats.Get . }}
+  <sitemap><loc>{{ .Permalink }}</loc></sitemap>
+    {{- end }}
+  {{- end }}
+</sitemapindex>

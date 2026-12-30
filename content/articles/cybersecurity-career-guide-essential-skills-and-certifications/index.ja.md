@@ -10,7 +10,6 @@ tags: ["サイバーセキュリティのキャリア", "2026年のサイバー�
 cover: "/img/cover/cybersecurity-career-guide-essential-skills-and-certifications.webp"
 coverAlt: "現代的なオフィスで働くサイバーセキュリティ担当者。暗い背景に、データ分析と脅威マップを示すホログラム表示と鮮やかなネオンのアクセントがある。"
 coverCaption: "2026年にサイバーセキュリティのキャリアを築く"
-canonical: "https://simeononsecurity.com/articles/cybersecurity-career-guide-essential-skills-and-certifications"
 ref: ["/articles/cybersecurity-certifications-comparison-guide-2026", "/articles/building-a-career-in-cyber-security", "/articles/aws-vs-azure-vs-google-cloud-platform"]
 ---
 

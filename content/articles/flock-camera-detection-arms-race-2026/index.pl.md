@@ -10,7 +10,6 @@ tags: ["Flock Safety", "ALPR", "Flock-You", "Wykrywanie OUI", "Żądanie probe z
 cover: "/img/cover/flock-camera-detection-techniques-2026.webp"
 coverAlt: "Miejska scena z kamerą Flock na latarni i pojazdem z zaawansowanym urządzeniem wykrywającym. Świecące sygnały pokazują bezprzewodową transmisję danych na ciemnym tle."
 coverCaption: "Jak zmieniany sprzęt Flock Safety wciąż psuje narzędzia wykrywania open source, a społeczność nadrabia zaległości"
-canonical: "https://simeononsecurity.com/articles/flock-camera-detection-arms-race-2026/"
 ---
 
 **Jeśli twój detektor Flock-You zamilkł na trasie, na której wcześniej zawsze znajdował kamery, nie wyobrażasz sobie tego, a sprzęt prawdopodobnie nie jest uszkodzony.** W ciągu ostatniego roku sprzęt i firmware kamer Flock Safety zmieniono co najmniej dwa razy, przez co przestały działać metody wykrywania społeczności. Badacze open source musieli za każdym razem odtworzyć nową sygnaturę.

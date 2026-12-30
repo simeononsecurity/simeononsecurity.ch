@@ -10,7 +10,6 @@ tags: ["Flock Safety দুর্বলতা", "ALPR নিরাপত্ত�
 cover: "/img/cover/flock-safety-camera-security-vulnerabilities-research-2026.webp"
 coverAlt: "অন্ধকার পটভূমিতে নীল ও সবুজ আলোয় একটি উন্নত নজরদারি ক্যামেরা দেখানো হয়েছে। চারপাশের বিমূর্ত আকৃতি ও রেখা ডিজিটাল নিরাপত্তার দুর্বলতা বোঝায়।"
 coverCaption: "গুরুতর নিরাপত্তা ত্রুটির কারণে ৮০,০০০-এর বেশি নজরদারি ক্যামেরায় অননুমোদিত প্রবেশ সম্ভব"
-canonical: "https://simeononsecurity.com/articles/flock-safety-camera-security-vulnerabilities-research-2026/"
 ---
 
 **৫০টিরও বেশি গুরুতর নিরাপত্তা দুর্বলতা দেশের বৃহত্তম বেসরকারি নজরদারি নেটওয়ার্ককে ঝুঁকিতে ফেলেছে**

@@ -10,7 +10,6 @@ tags: ["Flock Finder", "Flock Safety", "ALPR", "OUI-fingerprinting", "WiGLE", "F
 cover: "/img/cover/flock-finder-oui-false-positive-audit-2026.webp"
 coverAlt: "Een donkere stadskaart vol rode markeringen die kantoor-WiFi-apparaten blijken te zijn, terwijl enkele groene markeringen sterkere detecties aangeven"
 coverCaption: "Een audit van 146.526 Flock Finder-records liet zien hoe een nuttige veldwaarneming veranderde in een te stellige kaartclaim."
-canonical: "https://simeononsecurity.com/articles/flock-finder-oui-false-positive-audit-2026/"
 ---
 
 **We plaatsten 146.526 punten op een kaart met bewakingscamera’s. Minstens 50.278 daarvan waren Barco ClickShare-presentatiesystemen. Apparatuur in vergaderruimten vormde meer dan een derde van wat onze kop ‘In kaart gebrachte camera’s’ noemde.**

@@ -7,7 +7,6 @@ draft: false
 description: "تحليل تقني لـ ESP32 WiFi Canary، وهو مستشعر سلبي بتردد 2.4 غيغاهرتز لاكتشاف evil twin وإلغاء المصادقة وخفض الحماية وإغراق beacon."
 genre: ["أمن الشبكات", "أمن WiFi", "أمن إنترنت الأشياء", "أبحاث الأمن", "الأنظمة المضمنة", "أدوات الخصوصية", "مشاريع ESP32", "أمن الأجهزة", "الأمن اللاسلكي", "أمن المصادر المفتوحة"]
 tags: ["ESP32", "WiFi Canary", "M5Stack Atom Lite", "اكتشاف إلغاء المصادقة", "اكتشاف evil twin", "أمن WiFi", "مراقبة WiFi السلبية", "إطارات إدارة 802.11", "أمن الشبكات", "أمن إنترنت الأشياء", "NeoPixel", "SK6812", "PlatformIO", "C++", "مصدر مفتوح", "مستشعر أمني", "اكتشاف التهديدات اللاسلكية", "مراقبة BSSID", "مراقبة SSID", "اكتشاف خفض الحماية", "اكتشاف إغراق beacon", "مراقبة WiFi", "مصباح RGB", "الوضع promiscuous", "الأمن المضمن", "أمن السفر", "أمن WiFi الفنادق", "WiFi المقاهي", "التوعية الأمنية", "simeononsecurity"]
-canonical: "https://simeononsecurity.com/articles/esp32-wifi-canary-passive-wifi-threat-detection-2026/"
 cover: "/img/cover/esp32-wifi-canary-passive-wifi-threat-detection-2026.webp"
 coverAlt: "رسم توضيحي لجهاز صغير يشبه ESP32 WiFi Canary متصل بمنفذ USB. يضيء مصباح RGB بألوان مختلفة للدلالة على قدراته في اكتشاف التهديدات."
 coverCaption: ""

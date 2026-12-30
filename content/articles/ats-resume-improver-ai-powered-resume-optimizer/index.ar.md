@@ -10,7 +10,6 @@ tags: ["ATS Resume Improver", "تحسين ATS", "فاحص السيرة الذا�
 cover: "/img/cover/ai-resume-optimizer-self-hosted-ats-analysis.webp"
 coverAlt: "حاسوب محمول حديث على مكتب يعرض واجهة ملونة لتحسين السيرة الذاتية مع رسوم بيانية، على خلفية زرقاء داكنة."
 coverCaption: "يحلل ATS Resume Improver السير الذاتية ويحسنها بالكامل على جهازك، من دون جمع البيانات."
-canonical: "https://simeononsecurity.com/articles/ats-resume-improver-ai-powered-resume-optimizer/"
 ---
 
 **مجانية ومفتوحة المصدر ويمكن استضافتها ذاتياً. لا تصل سيرتك الذاتية إلى أي خادم إلا إذا استخدمت مزوداً للذكاء الاصطناعي. وحتى عند استخدامه، يذهب النص مباشرة إلى مزود الذكاء الاصطناعي لا إلينا.**

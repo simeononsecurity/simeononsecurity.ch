@@ -7,7 +7,6 @@ draft: false
 description: "Anàlisi tècnica d'ESP32 WiFi Canary, un sensor passiu de 2,4 GHz que detecta punts d'accés falsos, desautenticacions, degradacions de seguretat i inundacions de balises."
 genre: ["Seguretat de xarxes", "Seguretat WiFi", "Seguretat IoT", "Recerca de seguretat", "Sistemes encastats", "Eines de privadesa", "Projectes ESP32", "Seguretat de maquinari", "Seguretat sense fil", "Seguretat de codi obert"]
 tags: ["ESP32", "WiFi Canary", "M5Stack Atom Lite", "Detecció de desautenticació", "Detecció de punts d'accés falsos", "Seguretat WiFi", "Monitoratge passiu de WiFi", "Trames de gestió 802.11", "Seguretat de xarxes", "Seguretat IoT", "NeoPixel", "SK6812", "PlatformIO", "C++", "Codi obert", "Sensor de seguretat", "Detecció d'amenaces sense fil", "Monitoratge de BSSID", "Monitoratge de SSID", "Detecció de degradació de seguretat", "Detecció d'inundacions de balises", "Monitoratge WiFi", "LED RGB", "Mode promiscu", "Seguretat encastada", "Seguretat en viatges", "Seguretat WiFi d'hotels", "WiFi de cafeteries", "Conscienciació sobre seguretat", "simeononsecurity"]
-canonical: "https://simeononsecurity.com/articles/esp32-wifi-canary-passive-wifi-threat-detection-2026/"
 cover: "/img/cover/esp32-wifi-canary-passive-wifi-threat-detection-2026.webp"
 coverAlt: "Il·lustració d'un dispositiu petit semblant a ESP32 WiFi Canary, connectat a un port USB, amb un LED RGB que brilla en diversos colors i representa les seves funcions de detecció d'amenaces."
 coverCaption: ""

@@ -61,7 +61,6 @@ tags:
 cover: /img/cover/fortinet-vs-cisco-network-security-comparison.webp
 coverAlt: رسم توضيحي يظهر معماريتين لأمن الشبكات. على اليسار، مكونات فورتينت مثل جدران الحماية FortiGate وFortiSwitch متصلة ببعضها. على اليمين، حلول سيسكو مثل Secure Firewall ومحولات Catalyst مصورة، جميعها على خلفية داكنة.
 coverCaption: اختر منصة أمن الشبكات المناسبة لبنيتك التحتية
-canonical: https://simeononsecurity.com/articles/fortinet-vs-cisco-network-security-comparison
 ref:
 - /articles/pfsense-vs-firewalla-network-security-comparison
 - /articles/ubiquiti-unifi-vs-tp-link-omada

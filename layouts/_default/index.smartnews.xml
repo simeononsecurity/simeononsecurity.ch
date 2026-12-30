@@ -1,153 +1,61 @@
-{{- $pctx := . -}}
-{{- if .IsHome -}}{{ $pctx = .Site }}{{- end -}}
-{{- $pages := slice -}}
-{{- if or $.IsHome $.IsSection -}}
-{{- $pages = $pctx.RegularPages -}}
-{{- else -}}
-{{- $pages = $pctx.Pages -}}
-{{- end -}}
+{{ printf "<?xml version=\"1.0\" encoding=\"UTF-8\"?>" | safeHTML }}
+{{- $items := slice -}}
+{{- $sections := slice "articles" "writeups" "blog" "til" "guides" -}}
 {{- $limit := .Site.Config.Services.RSS.Limit -}}
-{{- if ge $limit 1 -}}
-{{- $pages = $pages | first $limit -}}
-{{- end -}}
-
-{{ $page := "" }}
-{{ $currentPageTitle := "" }}
-{{ $path := "" }}
-{{ $dir := ""}}
-
-{{- printf "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?>" | safeHTML }}
+{{- range .Site.RegularPages.ByPublishDate.Reverse -}}
+  {{- if and (in $sections .Section) (not .PublishDate.IsZero) (partial "seo/indexable.html" .) -}}
+    {{- $article := partialCached "schema/article-data.html" . .Permalink -}}
+    {{- if and $article.author.name $article.image -}}
+      {{- $items = $items | append (dict "page" . "author" $article.author.name "thumbnail" $article.image.contentUrl) -}}
+      {{- if and (ge $limit 1) (ge (len $items) $limit) -}}
+        {{- break -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end }}
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/" xmlns:snf="http://www.smartnews.be/snf">
   <channel>
-    <title>{{ if eq  .Title  .Site.Title }}{{ .Site.Title }}{{ else }}{{ with .Title }}{{.}} on {{ end }}{{ .Site.Title }}{{ end }}</title>
-    
-    {{ with .Site.Params.RssImage }}
+    <title>{{ .Site.Title }}</title>
+    <link>{{ .Permalink }}</link>
+    <description>{{ printf "%s news" .Site.Title | truncate 30 }}</description>
+    <generator>SmartFormat RSS Generator</generator>
+    <language>{{ .Site.Language.Locale | default .Language.Lang }}</language>
+    {{- $publication := now }}
+    {{- if $items }}{{ $publication = (index $items 0).page.PublishDate }}{{ end }}
+    <pubDate>{{ $publication.UTC.Format "Mon, 02 Jan 2006 15:04:05 GMT" }}</pubDate>
+    <lastBuildDate>{{ now.UTC.Format "Mon, 02 Jan 2006 15:04:05 GMT" }}</lastBuildDate>
+    <snf:logo><url>{{ "img/rectangularlogo-400x40.webp" | absURL }}</url></snf:logo>
+    <snf:darkModeLogo><url>{{ "img/rectangularlogo-400x40.webp" | absURL }}</url></snf:darkModeLogo>
+    {{- with .Site.Params.RssImage }}
     <image>
       <url>{{ . | absURL }}</url>
-      <title>SimeonOnSecurity</title>
+      <title>{{ $.Site.Title }}</title>
       <link>{{ $.Permalink }}</link>
     </image>
-    {{ end }}
-    
-    <link>{{ $.Permalink }}</link>
-
-    <description>Recent content {{ if ne  .Title  .Site.Title }}{{ with .Title }}in {{.}} {{ end }}{{ end }}on {{ .Site.Title }}</description>
-    <generator>SmartFormat RSS Generator</generator>
-    {{ with .Site.Language.Locale }}
-    <language>{{.}}</language>
-    {{end}}
-    
-    <snf:logo>
-      <url>https://simeononsecurity.com/img/rectangularlogo-400x40.webp</url>
-    </snf:logo>
-
-    <snf:darkModeLogo>
-      <url>https://simeononsecurity.com/img/rectangularlogo-400x40.webp</url>
-    </snf:darkModeLogo>
-
-    {{ with .Site.Params.Author.email }}
-      <managingEditor>{{.}}{{ with $.Site.Params.Author.name }} ({{.}}){{end}}</managingEditor>
-      <webMaster>{{.}}{{ with $.Site.Params.Author.name }} ({{.}}){{end}}</webMaster>
-    {{ end }}
-
+    {{- end }}
     <copyright>©{{ now.Format "2006" }} - SimeonOnSecurity</copyright>
-
-    {{ if not .Date.IsZero }}
-    <lastBuildDate>{{ .Date.Format "Mon, 02 Jan 2006 15:04:05 -0700" | safeHTML }}</lastBuildDate>
-    {{ end }}
-
-    {{ with .OutputFormats.Get "smartnews" }}
-        {{ printf "<atom:link href=%q rel=\"self\" type=%q />" .Permalink .MediaType | safeHTML }}
-    {{ end }}
-
-    {{ range $pages }}
-      {{ $page = . }}
-      {{ with .File }}
-        {{ $path = $page.File.Path }}
-      {{ else }}
-          {{ $path = .Path }}
-      {{ end }}
-      <item>
-        <title>{{ .Title }}</title>
-        <link>{{ .Permalink }}</link>
-        <guid>{{ .Permalink }}</guid>
-        <pubDate>{{ if .Date }}{{ .Date.Format "Mon, 02 Jan 2006 15:04:05 -0700" | safeHTML }}{{ else }}Sun, 01 Mar 2020 00:00:00 -0700{{ end }}</pubDate>
-        <status state="active">Available</status>
-        <media:status>active</media:status>
-        {{ with $.Params.Author }}
-          <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">{{ . }}</dc:creator>
-        {{ else }}
-          {{ with .Site.Params.Author.email }}
-            <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">{{ . }}</dc:creator>
-          {{ else }}
-            {{ with $.Site.Params.Author.name }}
-              <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">{{ . }}</dc:creator>
-            {{ end }}
-          {{ end }}
-        {{ end }}
-        {{ with .Site.Language.Locale }}
-            <language>{{.}}</language>
-            <dc:language>{{.}}</dc:language>
-        {{end}}
-        <category>
-          {{ if .Params.genre }}
-            {{ range $index, $genre := .Params.genre }}
-              {{ if $index }}, {{ end }}"{{ $genre }}"
-            {{ end }}
-          {{ else if .Params.tags }}
-            {{ range $index, $tag := .Params.tags }}
-              {{ if $index }}, {{ end }}"{{ $tag }}"
-            {{ end }}
-          {{ else }}
-          "cybersecurity", "security", "information security"
-          {{ end }}
-        </category>
-        <description>
-          {{ with .Description }}
-            {{ . | html }}
-          {{ else }}
-            {{ .Summary | html }}
-          {{ end }}
-        </description>
-        <content:encoded>
-        {{ `<![CDATA[` | safeHTML }}
-          {{ if .Params.Cover }}
-              {{ if .Params.UseRelativeCover }}{{ printf "<img src=\"%s%s\">" .RelPermalink .Params.Cover }}
-              {{ else }}{{ (printf "<img src=\"%s\">" (.Params.Cover | absURL)) | safeHTML }}
-              {{ end }}
-          {{ else }}
-              {{ $images := .Resources.ByType "image" }}
-              {{ $featured := $images.GetMatch "{*featured*,*cover*,*thumbnail*}" }}
-              {{ with $featured }}{{ (printf "<img src=\"%s\">" $featured.RelPermalink) | safeHTML }}{{ end }}
-          {{ end }}
-          {{ .RawContent | safeHTML | safeJS | htmlUnescape | safeHTML | markdownify | safeHTML | htmlUnescape  }}
-          {{ (printf "<a href=\"%s\">Read More at %s</a>" .Permalink $.Site.BaseURL) | safeHTML }}
-        {{ `]]>` | safeHTML }}
-        </content:encoded>
-        {{ $imgurl := "" }}
-        {{ if .Params.Cover }}
-          {{ if .Params.UseRelativeCover }}
-            {{ $imgurl = (.RelPermalink .Params.Cover) }}
-          {{ else }}
-            {{ $imgurl = (.Params.Cover) }}
-          {{ end }}
-        {{ else }}
-          {{ $images := .Resources.ByType "image" }}
-          {{ $featured := $images.GetMatch "{*featured*,*cover*,*thumbnail*}" }}
-          {{ with $featured }}
-            {{ $imgurl = ($featured.RelPermalink) }}
-          {{ end }}
-        {{ end }}
-        {{ if $imgurl }}
-          {{ $imgResource := resources.Get $imgurl }}
-          {{ if $imgResource }}
-            {{ $ext := replace $imgResource.MediaType.SubType "/" "" | lower }}
-            {{ $content := $imgResource.Content }}
-            {{ $contentLength := printf "%d" (len $content) }}
-            <enclosure url="{{ $imgResource.Permalink }}" length="{{ $contentLength }}" type="image/{{ $ext }}" />
-            <media:thumbnail url="{{ $imgResource.Permalink }}" />
-          {{ end }}
-        {{ end }}
+    {{- with .OutputFormats.Get "smartnews" }}
+    <atom:link href="{{ .Permalink }}" rel="self" type="{{ .MediaType.Type }}" />
+    {{- end }}
+    {{- range $items }}
+      {{- $item := . }}
+      {{- with .page }}
+        <item>
+          <title>{{ .Title | plainify | htmlUnescape }}</title>
+          <link>{{ .Permalink }}</link>
+          <guid>{{ .Permalink }}</guid>
+          <pubDate>{{ .PublishDate.UTC.Format "Mon, 02 Jan 2006 15:04:05 GMT" }}</pubDate>
+          <status state="active">Available</status>
+          <media:status>active</media:status>
+          <dc:creator>{{ $item.author }}</dc:creator>
+          <language>{{ .Site.Language.Locale | default .Language.Lang }}</language>
+          <dc:language>{{ .Site.Language.Locale | default .Language.Lang }}</dc:language>
+          {{- range first 5 (or .Params.genre .Params.tags (slice)) }}
+          <category>{{ . }}</category>
+          {{- end }}
+          <description>{{ or .Description .Summary | plainify | htmlUnescape }}</description>
+          <content:encoded>{{ printf "<![CDATA[<img src=\"%s\" alt=\"\">%s]]>" ($item.thumbnail | htmlEscape) (replace (string .Content) "]]>" "]]]]><![CDATA[>") | safeHTML }}</content:encoded>
+          <media:thumbnail url="{{ $item.thumbnail }}" />
           <snf:advertisement>
               <snf:adcontent>
                 {{ `<![CDATA[` | safeHTML }}
@@ -161,6 +69,7 @@
                 {{ `]]>` | safeHTML  }}
           </snf:analytics>
         </item>
-      {{ end }}
+      {{- end }}
+    {{- end }}
   </channel>
 </rss>

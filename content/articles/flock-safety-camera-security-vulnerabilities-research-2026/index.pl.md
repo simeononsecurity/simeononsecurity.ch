@@ -10,7 +10,6 @@ tags: ["Podatności Flock Safety", "Bezpieczeństwo ALPR", "Hakowanie kamer", "L
 cover: "/img/cover/flock-safety-camera-security-vulnerabilities-research-2026.webp"
 coverAlt: "Zaawansowana kamera monitoringu z niebieskimi i zielonymi podświetleniami na ciemnym tle. Otaczające ją abstrakcyjne kształty i linie symbolizują luki w zabezpieczeniach cyfrowych."
 coverCaption: "Krytyczne luki narażają ponad 80 000 kamer monitoringu na nieautoryzowany dostęp"
-canonical: "https://simeononsecurity.com/articles/flock-safety-camera-security-vulnerabilities-research-2026/"
 ---
 
 **Ponad 50 krytycznych luk w zabezpieczeniach naraża największą prywatną sieć monitoringu w kraju**

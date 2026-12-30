@@ -10,7 +10,6 @@ tags: ["Flock Safety", "ALPR", "Flock-You", "OUI検出", "ワイルドカードP
 cover: "/img/cover/flock-camera-detection-techniques-2026.webp"
 coverAlt: "街灯に設置されたFlockカメラと、高性能な検出機器を搭載した車両がある都市の風景。暗い背景に光る信号が無線データ通信を示す。"
 coverCaption: "Flock Safetyのハードウェア変更がオープンソース検出ツールを妨げ続ける仕組みと、コミュニティが追いつく方法"
-canonical: "https://simeononsecurity.com/articles/flock-camera-detection-arms-race-2026/"
 ---
 
 **以前は毎回カメラを検出できたルートでFlock-You検出器が反応しなくなっても、気のせいではありません。ハードウェアの故障でもない可能性が高いです。**過去1年でFlock Safetyのカメラハードウェアとファームウェアは少なくとも2回変更され、コミュニティの検出方法が機能しなくなりました。オープンソースの研究者は、そのたびに新しいシグネチャを解析し直しています。

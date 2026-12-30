@@ -10,7 +10,6 @@ tags: ["Flock Safety", "Caméras ALPR", "Reconnaissance de Plaques d'Immatricula
 cover: "/img/cover/flock-safety-camera-surveillance-prevalence-privacy-protection-2026.webp"
 coverAlt: "Une illustration d'une ville futuriste avec diverses caméras ALPR Flock Safety montées sur des poteaux et des bâtiments, capturant les véhicules qui passent. La scène présente un fond sombre avec des couleurs vives et vibrantes."
 coverCaption: "Comprendre et se protéger contre la surveillance ALPR généralisée en 2026"
-canonical: "https://simeononsecurity.com/articles/flock-safety-camera-surveillance-prevalence-privacy-protection-2026/"
 ---
 
 **L'essor de la surveillance ALPR par Flock Safety et comment protéger votre vie privée**

@@ -10,7 +10,6 @@ tags: ["ATS Resume Improver", "ATS Optimization", "Resume Scanner", "AI Resume",
 cover: "/img/cover/ai-resume-optimizer-self-hosted-ats-analysis.webp"
 coverAlt: "A modern laptop on a desk displaying a colorful resume optimization tool interface with graphs and charts, set against a deep navy blue background."
 coverCaption: "ATS Resume Improver — 100% client-side resume analysis and AI optimization with zero data collection."
-canonical: "https://simeononsecurity.com/articles/ats-resume-improver-ai-powered-resume-optimizer/"
 ---
 
 **Free, open-source, and self-hostable. Your resume never touches a server unless you use an AI provider — and even then, it goes directly to the AI provider, not to us.**

@@ -7,7 +7,6 @@ draft: false
 description: "Orbic RCL400 DagShell 固件技术指南，介绍安装、隐私工具、巡行扫描和研究限制。"
 genre: ["定制固件", "移动安全", "隐私工具", "网络安全", "巡行扫描", "渗透测试", "IoT 安全", "安全研究", "硬件安全", "隐私技术"]
 tags: ["DagShell", "Orbic RCL400", "定制固件", "热点安全", "隐私工具", "TTL 修正", "MAC 欺骗", "IMSI 捕获器检测", "巡行扫描", "GPS 跟踪", "Evil Twin 攻击", "强制门户", "DNS 嗅探器", "ARP 扫描器", "端口扫描器", "Raspberry Pi Companion", "WiFi 安全", "移动热点", "网络监控", "渗透测试", "安全研究", "Bluetooth 扫描", "取消认证攻击", "WiFi 扫描", "OUI 查询", "Wigle 上传", "蜂窝塔监控", "AT 命令", "防火墙管理器", "广告拦截", "TLS 加密", "RayHunter 集成", "STS Collective", "移动安全实验室", "网络分析", "隐私固件", "开源安全", "ARM 交叉编译", "嵌入式 Linux", "安全工具包", "黑客工具", "红队", "网络侦察"]
-canonical: "https://simeononsecurity.com/articles/dagshell-orbic-rcl400-custom-firmware-guide-2026/"
 cover: "/img/cover/dagshell-orbic-rcl400-custom-firmware-guide-2026.webp"
 coverAlt: "深蓝色背景上，Orbic RCL400 移动热点显示绿色界面，周围有图表和地图等抽象安全工具图案。"
 coverCaption: ""

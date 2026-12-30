@@ -104,27 +104,6 @@
 }
 </script>
 
-{{/* BreadcrumbList for author section */}}
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    {
-      "@type": "ListItem",
-      "position": 1,
-      "name": "Home",
-      "item": "{{ $baseURL }}"
-    },
-    {
-      "@type": "ListItem",
-      "position": 2,
-      "name": "{{ .Title | safeJS }}",
-      "item": "{{ .Permalink }}"
-    }
-  ]
-}
-</script>
 
 {{/* ── Tool sections → SoftwareApplication schema ── */}}
 {{ else if in $toolSections .Section }}
@@ -151,27 +130,6 @@
 }
 </script>
 
-{{/* BreadcrumbList for tool sections */}}
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    {
-      "@type": "ListItem",
-      "position": 1,
-      "name": "Home",
-      "item": "{{ $baseURL }}"
-    },
-    {
-      "@type": "ListItem",
-      "position": 2,
-      "name": "{{ .Title | safeJS }}",
-      "item": "{{ .Permalink }}"
-    }
-  ]
-}
-</script>
 
 {{/* ── Practice-test / quiz sections → LearningResource (Quiz) + BreadcrumbList ── */}}
 {{ else if or (strings.Contains .Section "practice-test") (eq .Section "quiz") }}
@@ -198,61 +156,13 @@
 }
 </script>
 
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    {
-      "@type": "ListItem",
-      "position": 1,
-      "name": "Home",
-      "item": "{{ $baseURL }}"
-    },
-    {
-      "@type": "ListItem",
-      "position": 2,
-      "name": "{{ .Title | safeJS }}",
-      "item": "{{ .Permalink }}"
-    }
-  ]
-}
-</script>
 
-{{/* ── All other sections → BreadcrumbList only ── */}}
-{{ else }}
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    {
-      "@type": "ListItem",
-      "position": 1,
-      "name": "Home",
-      "item": "{{ $baseURL }}"
-    }{{ range $i, $a := .Ancestors.Reverse }},
-    {
-      "@type": "ListItem",
-      "position": {{ add $i 2 }},
-      "name": "{{ $a.Title | safeJS }}",
-      "item": "{{ $a.Permalink }}"
-    }{{ end }},
-    {
-      "@type": "ListItem",
-      "position": {{ add (len .Ancestors) 2 }},
-      "name": "{{ .Title | safeJS }}",
-      "item": "{{ .Permalink }}"
-    }
-  ]
-}
-</script>
 {{ end }}
 
 {{/* ══════════════════════════════════════════════════════════════════════
      CONTENT PAGES — Article / BlogPosting + optional Course + BreadcrumbList
 ═══════════════════════════════════════════════════════════════════════ */}}
-{{ else if .IsPage }}
+{{ else if and .IsPage .Title }}
 
 {{ $article := partialCached "schema/article-data.html" . .Permalink }}
 
@@ -295,32 +205,10 @@
 
 <script type="application/ld+json">{{ $article | jsonify | safeJS }}</script>
 
-{{/* ── BreadcrumbList JSON-LD (complements the microdata in breadcrumbs.html) */}}
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    {
-      "@type": "ListItem",
-      "position": 1,
-      "name": "Home",
-      "item": "{{ $baseURL }}"
-    }{{ range $i, $a := .Ancestors.Reverse }},
-    {
-      "@type": "ListItem",
-      "position": {{ add $i 2 }},
-      "name": "{{ $a.Title | safeJS }}",
-      "item": "{{ $a.Permalink }}"
-    }{{ end }},
-    {
-      "@type": "ListItem",
-      "position": {{ add (len .Ancestors) 2 }},
-      "name": "{{ .Title | safeJS }}",
-      "item": "{{ .Permalink }}"
-    }
-  ]
-}
-</script>
 
+{{ end }}
+
+{{ with partialCached "schema/breadcrumb-items.html" . .Permalink }}
+  {{ $breadcrumbs := dict "@context" "https://schema.org" "@type" "BreadcrumbList" "itemListElement" . }}
+  <script type="application/ld+json">{{ $breadcrumbs | jsonify | safeJS }}</script>
 {{ end }}

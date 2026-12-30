@@ -10,7 +10,6 @@ tags: ["ATS Resume Improver", "optimización ATS", "escáner de currículum", "c
 cover: "/img/cover/ai-resume-optimizer-self-hosted-ats-analysis.webp"
 coverAlt: "Un portátil moderno en un escritorio que muestra una interfaz colorida de optimización de currículum con gráficas, sobre un fondo azul marino profundo."
 coverCaption: "ATS Resume Improver — análisis de currículum 100% del lado del cliente y optimización con IA sin recopilación de datos."
-canonical: "https://simeononsecurity.com/articles/ats-resume-improver-ai-powered-resume-optimizer/"
 ---
 
 **Gratuito, de código abierto y autoalojable. Su currículum nunca toca un servidor a menos que use un proveedor de IA. Y aun así, va directamente al proveedor de IA, no a nosotros.**

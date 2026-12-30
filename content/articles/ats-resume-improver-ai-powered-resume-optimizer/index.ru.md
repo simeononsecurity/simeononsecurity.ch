@@ -10,7 +10,6 @@ tags: ["ATS Resume Improver", "оптимизация ATS", "сканер рез
 cover: "/img/cover/ai-resume-optimizer-self-hosted-ats-analysis.webp"
 coverAlt: "Современный ноутбук на столе показывает красочный интерфейс оптимизации резюме с графиками на тёмно-синем фоне."
 coverCaption: "ATS Resume Improver анализирует и оптимизирует резюме целиком на стороне клиента и не собирает данные."
-canonical: "https://simeononsecurity.com/articles/ats-resume-improver-ai-powered-resume-optimizer/"
 ---
 
 **Бесплатный инструмент с открытым кодом, который можно разместить на собственном сервере. Ваше резюме не попадает на сервер, если вы не используете поставщика ИИ. Даже тогда текст отправляется напрямую поставщику ИИ, а не нам.**

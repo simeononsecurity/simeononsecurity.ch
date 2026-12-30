@@ -41,6 +41,9 @@ disableLanguages = [
 # Suppress deprecated function warnings and raw HTML warnings
 ignoreLogs = ['warning-goldmark-raw-html']
 
+# These HTML files are embedded by their parent content.
+ignoreFiles = ['(^|/)(pageschema|pageshema|gpu-roi-explorer)\.html$']
+
 [pagination]
 pagerSize = 5
 
@@ -146,7 +149,7 @@ includeFields = ''
   genre = 'genre'
 
 [outputs]
-home = ["HTML", "RSS", "JSON", "fulltext", "imagessitemap", "news", "smartnews", "rssall"]
+home = ["HTML", "RSS", "JSON", "fulltext", "imagessitemap", "news", "smartnews", "rssall", "sitemapindex"]
 section = ["HTML"]
 page = ["HTML"]
 sitemap = [ "Sitemap" ]
@@ -173,6 +176,12 @@ baseName = "feed"
   mediatype = "application/rss"
   rel = "fulltext"
   baseName = "fulltext"
+
+[outputFormats.sitemapindex]
+  mediaType = "application/xml"
+  rel = "sitemap"
+  baseName = "sitemap-index"
+  noUgly = true
 
 [outputFormats.imagessitemap]
   mediaType = 'application/xml'

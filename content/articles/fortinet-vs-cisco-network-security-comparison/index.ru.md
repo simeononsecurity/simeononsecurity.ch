@@ -61,7 +61,6 @@ tags:
 cover: /img/cover/fortinet-vs-cisco-network-security-comparison.webp
 coverAlt: Иллюстрация, показывающая две архитектуры сетевой безопасности. Слева компоненты Fortinet, такие как межсетевые экраны FortiGate и FortiSwitch, взаимосвязаны. Справа показаны решения Cisco, такие как Secure Firewall и коммутаторы Catalyst, на темном фоне.
 coverCaption: Выберите подходящую платформу сетевой безопасности для вашей инфраструктуры
-canonical: https://simeononsecurity.com/articles/fortinet-vs-cisco-network-security-comparison
 ref:
 - /articles/pfsense-vs-firewalla-network-security-comparison
 - /articles/ubiquiti-unifi-vs-tp-link-omada

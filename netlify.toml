@@ -72,9 +72,9 @@ Cross-Origin-Resource-Policy = "same-origin"
 # must-revalidate", forcing a full origin refetch on every single crawler
 # hit. Bot/crawler traffic re-polls these repeatedly (confirmed ~440MB/week
 # of repeat-hit bandwidth). A 30-minute edge cache absorbs that repeat load
-# while still keeping propagation delay short enough for time-sensitive feeds
-# like news.xml (Google re-polls periodically, not in real time anyway).
-# must-revalidate ensures nothing is served past the TTL without checking.
+# while keeping propagation delay short. The News edge function applies
+# its own freshness filter and cache policy to the generated news.xml.
+# must-revalidate ensures ordinary feeds are revalidated when their TTL expires.
 for = "/*.xml"
 [headers.values]
 Cache-Control = "public, s-maxage=1800, max-age=300, must-revalidate"
@@ -112,6 +112,11 @@ X-Robots-Tag = "noindex, follow"
 for = "/categories/*"
 [headers.values]
 X-Robots-Tag = "noindex, follow"
+
+[[headers]]
+for = "/carousel/*"
+[headers.values]
+X-Robots-Tag = "noindex, nofollow"
 
 [[headers]]
 for = "/admin/*"

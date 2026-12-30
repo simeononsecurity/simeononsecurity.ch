@@ -7,7 +7,6 @@ draft: false
 description: "ESP32 WiFi Canaryの技術解説。evil twin、認証解除、セキュリティのダウングレード、ビーコンフラッドを検知する2.4 GHz受動センサーです。"
 genre: ["ネットワークセキュリティ", "WiFiセキュリティ", "IoTセキュリティ", "セキュリティ研究", "組み込みシステム", "プライバシーツール", "ESP32プロジェクト", "ハードウェアセキュリティ", "無線セキュリティ", "オープンソースセキュリティ"]
 tags: ["ESP32", "WiFi Canary", "M5Stack Atom Lite", "認証解除の検知", "evil twinの検知", "WiFiセキュリティ", "WiFi受動監視", "802.11管理フレーム", "ネットワークセキュリティ", "IoTセキュリティ", "NeoPixel", "SK6812", "PlatformIO", "C++", "オープンソース", "セキュリティセンサー", "無線脅威の検知", "BSSID監視", "SSID監視", "セキュリティダウングレードの検知", "ビーコンフラッドの検知", "WiFi監視", "RGB LED", "プロミスキャスモード", "組み込みセキュリティ", "旅行時のセキュリティ", "ホテルWiFiセキュリティ", "カフェのWiFi", "セキュリティ意識", "simeononsecurity"]
-canonical: "https://simeononsecurity.com/articles/esp32-wifi-canary-passive-wifi-threat-detection-2026/"
 cover: "/img/cover/esp32-wifi-canary-passive-wifi-threat-detection-2026.webp"
 coverAlt: "USBポートに接続したESP32 WiFi Canary風の小型デバイス。脅威検知を示すようにRGB LEDがさまざまな色で光るイラスト。"
 coverCaption: ""

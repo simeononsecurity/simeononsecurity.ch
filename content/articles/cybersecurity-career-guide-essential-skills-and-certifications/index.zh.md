@@ -10,7 +10,6 @@ tags: ["网络安全职业", "2026 网络安全工作", "安全认证", "网络�
 cover: "/img/cover/cybersecurity-career-guide-essential-skills-and-certifications.webp"
 coverAlt: "一名网络安全专业人员在现代办公室工作，周围是显示数据分析和威胁地图的全息屏幕，深色背景点缀鲜艳霓虹色。"
 coverCaption: "在 2026 年开启网络安全职业生涯"
-canonical: "https://simeononsecurity.com/articles/cybersecurity-career-guide-essential-skills-and-certifications"
 ref: ["/articles/cybersecurity-certifications-comparison-guide-2026", "/articles/building-a-career-in-cyber-security", "/articles/aws-vs-azure-vs-google-cloud-platform"]
 ---
 

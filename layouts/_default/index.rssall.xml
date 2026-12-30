@@ -1,3 +1,4 @@
+{{ printf "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?>" | safeHTML }}
 {{- $pctx := . -}}
 {{- if .IsHome -}}{{ $pctx = .Site }}{{- end -}}
 {{- $pages := slice -}}
@@ -7,6 +8,13 @@
 {{- $pages = $pctx.Pages -}}
 {{- end -}}
 
+{{- $eligible := slice -}}
+{{- range $pages -}}
+  {{- if and .IsPage .Title (partial "seo/indexable.html" .) -}}
+    {{- $eligible = $eligible | append . -}}
+  {{- end -}}
+{{- end -}}
+{{- $pages = $eligible -}}
 {{ $baseURLs := slice
   "https://simeononsecurity.com"
   "https://ar.simeononsecurity.com"
@@ -32,7 +40,7 @@
 {{ $path := "" }}
 {{ $dir := ""}}
 
-{{- printf "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?>" | safeHTML }}
+
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>{{ if eq  .Title  .Site.Title }}{{ .Site.Title }}{{ else }}{{ with .Title }}{{.}} on {{ end }}{{ .Site.Title }}{{ end }}</title>

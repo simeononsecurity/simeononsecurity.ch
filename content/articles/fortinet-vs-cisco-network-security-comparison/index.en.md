@@ -10,7 +10,6 @@ tags: ["Fortinet vs Cisco", "FortiGate vs Cisco", "network security comparison",
 cover: "/img/cover/fortinet-vs-cisco-network-security-comparison.webp"
 coverAlt: "An illustration showing two network security architectures. On the left, Fortinet's components like FortiGate firewalls and FortiSwitch are interconnected. On the right, Cisco's solutions like Secure Firewall and Catalyst switches are depicted, all against a dark background."
 coverCaption: "Choose the right network security platform for your infrastructure"
-canonical: "https://simeononsecurity.com/articles/fortinet-vs-cisco-network-security-comparison"
 ref: ["/articles/pfsense-vs-firewalla-network-security-comparison", "/articles/ubiquiti-unifi-vs-tp-link-omada", "/articles/best-wifi-mesh-system-for-consumers"]
 ---
 

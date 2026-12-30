@@ -10,7 +10,6 @@ tags: ["Flock Finder", "Flock Safety", "ALPR", "بصمة OUI", "WiGLE", "إيج�
 cover: "/img/cover/flock-finder-oui-false-positive-audit-2026.webp"
 coverAlt: "خريطة مدينة داكنة مزدحمة بعلامات حمراء تبيّن أنها أجهزة WiFi مكتبية، مع بقاء بعض العلامات الخضراء لعمليات كشف أقوى"
 coverCaption: "أظهر تدقيق 146,526 سجلًا في Flock Finder كيف تحولت ملاحظة ميدانية مفيدة إلى ادعاء واثق أكثر من اللازم على الخريطة."
-canonical: "https://simeononsecurity.com/articles/flock-finder-oui-false-positive-audit-2026/"
 ---
 
 **وضعنا 146,526 نقطة على خريطة لكاميرات المراقبة. كان 50,278 منها على الأقل أنظمة عرض Barco ClickShare. شكّلت أجهزة غرف الاجتماعات أكثر من ثلث ما سمّاه عنواننا «الكاميرات المرسومة على الخريطة».**

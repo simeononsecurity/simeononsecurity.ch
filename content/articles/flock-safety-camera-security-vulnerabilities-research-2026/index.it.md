@@ -10,7 +10,6 @@ tags: ["Vulnerabilità Flock Safety", "Sicurezza ALPR", "Hacking delle telecamer
 cover: "/img/cover/flock-safety-camera-security-vulnerabilities-research-2026.webp"
 coverAlt: "Una telecamera di sorveglianza ad alta tecnologia con riflessi blu e verdi su uno sfondo scuro. Forme e linee astratte la circondano e rappresentano le vulnerabilità della sicurezza digitale."
 coverCaption: "Gravi falle di sicurezza espongono oltre 80.000 telecamere di sorveglianza ad accessi non autorizzati"
-canonical: "https://simeononsecurity.com/articles/flock-safety-camera-security-vulnerabilities-research-2026/"
 ---
 
 **Oltre 50 vulnerabilità critiche espongono la più grande rete privata di sorveglianza del Paese**

@@ -10,7 +10,6 @@ tags: ["Flock Safety", "ALPR", "Flock-You", "OUI 检测", "通配 Probe 请求",
 cover: "/img/cover/flock-camera-detection-techniques-2026.webp"
 coverAlt: "城市街景中，Flock 摄像头安装在路灯杆上，一辆车配有先进检测设备。发光信号在深色背景中表示无线数据通信。"
 coverCaption: "Flock Safety 的硬件变化如何持续打断开源检测工具，以及社区如何跟上变化"
-canonical: "https://simeononsecurity.com/articles/flock-camera-detection-arms-race-2026/"
 ---
 
 **如果你的 Flock-You 检测器在一条过去总能发现摄像头的路线突然变得毫无反应，你没有看错，硬件也很可能没有损坏。**过去一年，Flock Safety 摄像头的硬件和固件至少变化了两次，导致社区的检测方式失效。开源研究人员每次都不得不对新的特征进行逆向分析。

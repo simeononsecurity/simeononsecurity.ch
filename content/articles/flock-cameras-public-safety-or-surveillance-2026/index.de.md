@@ -10,7 +10,6 @@ tags: ["Flock Safety", "ALPR", "Kennzeichenleser", "Überwachung", "Datenschutz"
 cover: "/img/cover/flock-safety-cameras-public-safety-surveillance.webp"
 coverAlt: "Eine dunkle Straßenkreuzung, beleuchtet von einer an einem Mast montierten Überwachungskamera, mit überlagerten Kennzeichendaten auf vorbeifahrenden Autos."
 coverCaption: ""
-canonical: "https://simeononsecurity.com/articles/flock-cameras-public-safety-or-surveillance-2026/"
 ---
 
 **Die Debatte über Flock Safety-Kameras spaltet die Menschen auf eine Weise, wie es in der Technologiepolitik kaum etwas anderes tut. Wer schon einmal ein Auto gestohlen bekommen hat, neigt dazu, sie zu mögen. Wer Verfassungsrecht studiert, neigt dazu, sie zu hassen. Beide reagieren auf etwas Reales.**

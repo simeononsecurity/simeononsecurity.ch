@@ -10,7 +10,6 @@ tags: ["Flock Safety", "ALPR摄像头", "车牌识别", "监控隐私", "反监�
 cover: "/img/cover/flock-safety-camera-surveillance-prevalence-privacy-protection-2026.webp"
 coverAlt: "一幅未来城市的插图，各种Flock Safety ALPR摄像头安装在杆子和建筑物上，捕捉着经过的车辆。画面以深色背景衬托出明亮、鲜艳的色彩。"
 coverCaption: "了解并保护自己免受2026年普遍存在的ALPR监控"
-canonical: "https://simeononsecurity.com/articles/flock-safety-camera-surveillance-prevalence-privacy-protection-2026/"
 ---
 
 **Flock Safety ALPR监控的兴起及如何保护您的隐私**

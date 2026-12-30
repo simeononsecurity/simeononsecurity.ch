@@ -10,7 +10,6 @@ tags: ["карьера в кибербезопасности", "работа в 
 cover: "/img/cover/cybersecurity-career-guide-essential-skills-and-certifications.webp"
 coverAlt: "Специалист по кибербезопасности работает в современном офисе среди голографических экранов с аналитикой данных и картами угроз. Тёмный фон дополнен яркими неоновыми акцентами."
 coverCaption: "Стройте карьеру в кибербезопасности в 2026 году"
-canonical: "https://simeononsecurity.com/articles/cybersecurity-career-guide-essential-skills-and-certifications"
 ref: ["/articles/cybersecurity-certifications-comparison-guide-2026", "/articles/building-a-career-in-cyber-security", "/articles/aws-vs-azure-vs-google-cloud-platform"]
 ---
 

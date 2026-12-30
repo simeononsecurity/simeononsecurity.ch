@@ -10,7 +10,6 @@ tags: ["Vulnerabilități Flock Safety", "Securitate ALPR", "Compromiterea camer
 cover: "/img/cover/flock-safety-camera-security-vulnerabilities-research-2026.webp"
 coverAlt: "O cameră de supraveghere avansată apare pe un fundal întunecat, cu accente albastre și verzi. Formele și liniile abstracte din jur reprezintă vulnerabilități de securitate digitală."
 coverCaption: "Deficiențe critice expun peste 80.000 de camere de supraveghere la acces neautorizat"
-canonical: "https://simeononsecurity.com/articles/flock-safety-camera-security-vulnerabilities-research-2026/"
 ---
 
 **Peste 50 de vulnerabilități critice expun cea mai mare rețea privată de supraveghere din țară**

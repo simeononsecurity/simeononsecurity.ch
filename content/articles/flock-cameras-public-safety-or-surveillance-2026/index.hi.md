@@ -10,7 +10,6 @@ tags: ["Flock Safety", "ALPR", "लाइसेंस प्लेट रीड�
 cover: "/img/cover/flock-safety-cameras-public-safety-surveillance.webp"
 coverAlt: "एक खंभे पर लगे निगरानी कैमरे से प्रकाशित एक अंधेरा सड़क चौराहा, जिसमें गुजरती कारों पर लाइसेंस प्लेट डेटा ओवरले है।"
 coverCaption: ""
-canonical: "https://simeononsecurity.com/articles/flock-cameras-public-safety-or-surveillance-2026/"
 ---
 
 **Flock Safety कैमरों को लेकर बहस लोगों को उस तरह से विभाजित करती है जैसा तकनीकी नीति में शायद ही कोई और मुद्दा करता है। जिनकी कार चोरी हो चुकी है वे इन्हें पसंद करते हैं। जो संवैधानिक कानून का अध्ययन करते हैं वे इनसे नफरत करते हैं। दोनों किसी वास्तविक बात पर प्रतिक्रिया कर रहे हैं।**

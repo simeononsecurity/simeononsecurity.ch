@@ -1,0 +1,17 @@
+{{- $page := .page -}}
+{{- $canonical := $page.Params.canonical | default $page.Permalink -}}
+{{- $laterPage := false -}}
+{{- with .paginator -}}
+  {{- if gt .PageNumber 1 -}}
+    {{- $laterPage = true -}}
+    {{- $canonical = .URL | absURL -}}
+  {{- end -}}
+{{- end -}}
+<link rel="canonical" href="{{ $canonical }}">
+<meta property="og:url" content="{{ $canonical }}">
+<meta name="url" content="{{ $canonical }}">
+{{- if not $laterPage }}
+  {{- range $language, $url := partialCached "seo/alternate-urls.html" $page $page.Permalink }}
+<link rel="alternate" hreflang="{{ $language }}" href="{{ $url }}">
+  {{- end -}}
+{{- end -}}

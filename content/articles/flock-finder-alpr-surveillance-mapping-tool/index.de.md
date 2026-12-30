@@ -10,7 +10,6 @@ tags: ["Flock Finder", "Flock Safety", "ALPR", "Kennzeichenleser", "OUI-Fingerpr
 cover: "/img/cover/flock-finder-open-source-alpr-camera-map.webp"
 coverAlt: "Eine interaktive Karte mit farbigen Markierungen, die die Standorte von Flock Safety ALPR-Kameras anzeigen, mit abstrakten WLAN-Signalen, die von den Markierungen auf einem dunklen Hintergrund ausgehen."
 coverCaption: "Flock Finder kartiert über 40.000 mutmaßliche Flock Safety ALPR-Kameras mithilfe von WiGLE-WiFi-Daten und OUI-Fingerprinting."
-canonical: "https://simeononsecurity.com/articles/flock-finder-alpr-surveillance-mapping-tool/"
 ---
 
 **Ein Open-Source-Tool zur Überwachungssensibilisierung, das Flock Safety ALPR-Kameras mithilfe von per Crowdsourcing gesammelten WiFi-Daten kartiert.**

@@ -10,7 +10,6 @@ tags: ["Flock Safety","ALPR","车牌识别仪","监控","隐私","无证监控",
 cover: "/img/cover/flock-safety-cameras-public-safety-surveillance.webp"
 coverAlt: "一个黑暗的街道十字路口，路灯柱上安装的监控摄像头照亮周围，经过车辆上叠加显示着车牌数据。"
 coverCaption: ""
-canonical: "https://simeononsecurity.com/articles/flock-cameras-public-safety-or-surveillance-2026/"
 ---
 
 **围绕Flock Safety摄像头的争论，以几乎任何其他科技政策议题都难以企及的方式分裂着人们。曾经历车辆被盗的人往往对其青睐有加。研究宪法法律的人往往深恶痛绝。双方都是在对某种真实存在的东西做出反应。**

@@ -10,7 +10,6 @@ tags: ["Flock Safety", "ALPR", "lettori di targhe", "sorveglianza", "privacy", "
 cover: "/img/cover/flock-safety-cameras-public-safety-surveillance.webp"
 coverAlt: "Un incrocio buio illuminato da una telecamera di sorveglianza montata su un palo, con dati sulla targa sovrapposti alle auto di passaggio."
 coverCaption: ""
-canonical: "https://simeononsecurity.com/articles/flock-cameras-public-safety-or-surveillance-2026/"
 ---
 
 **Il dibattito sulle telecamere di Flock Safety divide le persone in un modo che quasi nient'altro fa nella politica tecnologica. Chi ha avuto un'auto rubata tende ad amarle. Chi studia il diritto costituzionale tende a odiarle. Entrambi reagiscono a qualcosa di reale.**

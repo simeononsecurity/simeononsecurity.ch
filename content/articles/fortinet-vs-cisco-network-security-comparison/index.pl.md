@@ -61,7 +61,6 @@ tags:
 cover: /img/cover/fortinet-vs-cisco-network-security-comparison.webp
 coverAlt: Ilustracja przedstawiająca dwie architektury zabezpieczeń sieciowych. Po lewej komponenty Fortinet, takie jak zapory FortiGate i FortiSwitch, połączone ze sobą. Po prawej rozwiązania Cisco, takie jak Secure Firewall i przełączniki Catalyst, na ciemnym tle.
 coverCaption: Wybierz odpowiednią platformę zabezpieczeń sieciowych dla swojej infrastruktury
-canonical: https://simeononsecurity.com/articles/fortinet-vs-cisco-network-security-comparison
 ref:
 - /articles/pfsense-vs-firewalla-network-security-comparison
 - /articles/ubiquiti-unifi-vs-tp-link-omada

@@ -10,7 +10,6 @@ tags: ["ATS Resume Improver", "Optimizare ATS", "Scanner de CV-uri", "CV cu IA",
 cover: "/img/cover/ai-resume-optimizer-self-hosted-ats-analysis.webp"
 coverAlt: "Un laptop modern pe un birou afișează o interfață colorată de optimizare a CV-urilor, cu grafice, pe un fundal albastru închis."
 coverCaption: "ATS Resume Improver analizează și optimizează CV-urile în întregime în client, fără colectare de date."
-canonical: "https://simeononsecurity.com/articles/ats-resume-improver-ai-powered-resume-optimizer/"
 ---
 
 **Gratuit, open-source și pregătit pentru găzduire proprie. CV-ul tău nu ajunge pe niciun server dacă nu folosești un furnizor de IA. Chiar și atunci, textul merge direct la furnizor, nu la noi.**

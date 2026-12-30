@@ -10,7 +10,6 @@ tags: ["carrière in cybersecurity", "cybersecuritybanen 2026", "beveiligingscer
 cover: "/img/cover/cybersecurity-career-guide-essential-skills-and-certifications.webp"
 coverAlt: "Een cybersecurityprofessional werkt in een modern kantoor, omringd door holografische schermen met data-analyses en dreigingskaarten, met heldere neonaccenten op een donkere achtergrond."
 coverCaption: "Bouw in 2026 aan je carrière in cybersecurity"
-canonical: "https://simeononsecurity.com/articles/cybersecurity-career-guide-essential-skills-and-certifications"
 ref: ["/articles/cybersecurity-certifications-comparison-guide-2026", "/articles/building-a-career-in-cyber-security", "/articles/aws-vs-azure-vs-google-cloud-platform"]
 ---
 

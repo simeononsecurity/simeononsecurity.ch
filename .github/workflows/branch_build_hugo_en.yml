@@ -55,6 +55,9 @@ jobs:
       - name: Build Hugo site
         run: hugo --cleanDestinationDir -D -E -F --minify --enableGitInfo --cacheDir /tmp/hugo_cache --config /home/runner/work/simeononsecurity.ch/simeononsecurity.ch/config/language/en/config.toml
 
+      - name: Check XML feeds and sitemaps
+        run: python3 tools/check_public_xml.py public
+
       - name: Check Netlify publish paths
         run: bash tools/check_netlify_paths.sh public
 
@@ -68,7 +71,7 @@ jobs:
 
       - name: Delete non-public folders and files
         run: |
-          find . -mindepth 1 -type d ! -path './public*' ! -path './.git*' ! -path './.github*' -print0 | xargs -0 rm -rf
+          find . -mindepth 1 -type d ! -path './public*' ! -path './.git*' ! -path './.github*' ! -path './netlify' ! -path './netlify/edge-functions' -print0 | xargs -0 rm -rf
           find . -maxdepth 1 -type f -not -name 'netlify.toml' -print0 | xargs -0 rm -f
       
       - name: Move files to root

@@ -10,7 +10,6 @@ tags: ["Flock-You প্রকল্প", "ALPR সনাক্তকরণ", "E
 cover: "/img/cover/flock-you-detection-project-counter-surveillance-hardware-guide-2026.webp"
 coverAlt: "একটি চিত্র যেখানে একটি ESP32-ভিত্তিক ডিভাইস সামনে দেখা যাচ্ছে, WiFi সংকেত স্ক্যান করছে। রঙিন তরঙ্গ বিভিন্ন সংকেত শক্তি উপস্থাপন করছে, একটি গাঢ় পটভূমির বিপরীতে।"
 coverCaption: "ALPR সার্ভেইল্যান্স ক্যামেরা সনাক্ত করার জন্য ওপেন-সোর্স হার্ডওয়্যার সমাধান"
-canonical: "https://simeononsecurity.com/articles/flock-you-detection-project-counter-surveillance-hardware-guide-2026/"
 ---
 
 **Flock-You সনাক্তকরণ ডিভাইস তৈরি এবং ব্যবহার করার সম্পূর্ণ প্রযুক্তিগত গাইড**

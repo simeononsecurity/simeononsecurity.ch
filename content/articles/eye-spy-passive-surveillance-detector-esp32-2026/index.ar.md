@@ -7,7 +7,6 @@ draft: false
 description: "مرجع تقني لـ Eye Spy v1.1، كاشف BLE وWiFi سلبي يعمل على ESP32 ويرصد الكاميرات وأجهزة التتبع والطائرات المسيّرة والإشارات المرتبطة بها."
 genre: ["أدوات الخصوصية", "مكافحة المراقبة", "أمن إنترنت الأشياء", "الأنظمة المضمنة", "أبحاث الأمن", "أمن WiFi", "أمن Bluetooth", "مشروعات ESP32", "أمن الأجهزة", "أمن البرمجيات مفتوحة المصدر"]
 tags: ["Eye Spy", "ESP32", "M5Stack Atom Lite", "رصد المراقبة", "مكافحة المراقبة", "رصد BLE", "مسح WiFi", "رصد AirTag", "رصد ALPR", "Flock Safety", "رصد كاميرات الجسم", "رصد الطائرات المسيّرة", "OpenDroneID", "NimBLE", "NeoPixel", "SK6812", "PlatformIO", "C++", "مفتوح المصدر", "الخصوصية", "BLE سلبي", "وضع المراقبة", "رصد OUI", "رصد أجهزة التتبع", "كاميرا جسم Axon", "Ray-Ban Meta", "Samsung SmartTag", "جهاز Tile للتتبع", "كاميرا مخفية", "simeononsecurity"]
-canonical: "https://simeononsecurity.com/articles/eye-spy-passive-surveillance-detector-esp32-2026/"
 cover: "/img/cover/eye-spy-passive-surveillance-detector-esp32-2026.webp"
 coverAlt: "رسم توضيحي لجهاز M5Stack Atom Lite صغير تحيط به موجات إشارات ملونة على خلفية كحلية داكنة، في إشارة إلى رصد المراقبة عبر Bluetooth وWiFi."
 coverCaption: ""

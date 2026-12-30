@@ -10,7 +10,6 @@ tags: ["Flock Safety","ALPR","cititoare de plăcuțe de înmatriculare","suprave
 cover: "/img/cover/flock-safety-cameras-public-safety-surveillance.webp"
 coverAlt: "O intersecție întunecată de stradă luminată de o cameră de supraveghere montată pe un stâlp, cu date despre plăcuțele de înmatriculare suprapuse pe mașinile care trec."
 coverCaption: ""
-canonical: "https://simeononsecurity.com/articles/flock-cameras-public-safety-or-surveillance-2026/"
 ---
 
 **Dezbaterea despre camerele Flock Safety îi împarte pe oameni într-un mod în care aproape niciun alt subiect din politica tehnologică nu o face. Cei cărora li s-a furat mașina tind să le iubească. Cei care studiază dreptul constituțional tind să le urască. Ambii reacționează la ceva real.**

@@ -15,6 +15,7 @@
       </title>
     {{ end }}
     {{ partialCached "head.html" . .Page .Page.Page .Site.Language.Lang .Language.Lang }}
+    {{ block "search-page-head" . }}{{ partial "seo/page-head.html" (dict "page" .) }}{{ end }}
   </head>
   <body class="{{ if ne $.Site.Params.defaultTheme "light" }}dark-theme{{ end }}" data-instant-intensity="viewport" data-instant-vary-accept>
     <a href="#" hreflang="{{ $languageCode }}" title="top" class="top"></a>

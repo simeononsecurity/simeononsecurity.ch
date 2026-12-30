@@ -10,7 +10,6 @@ tags: ["Flock-You ਪ੍ਰੋਜੈਕਟ", "ALPR ਖੋਜ", "ESP32-S3", "WiFi
 cover: "/img/cover/flock-you-detection-project-counter-surveillance-hardware-guide-2026.webp"
 coverAlt: "ਇੱਕ ਚਿੱਤਰ ਜਿਸ ਵਿੱਚ ਇੱਕ ESP32-ਆਧਾਰਿਤ ਡਿਵਾਈਸ ਫੋਰਗ੍ਰਾਊਂਡ ਵਿੱਚ ਦਿਖਾਈ ਦਿੰਦੀ ਹੈ, WiFi ਸਿਗਨਲ ਸਕੈਨ ਕਰ ਰਹੀ ਹੈ। ਰੰਗੀਨ ਲਹਿਰਾਂ ਵੱਖ-ਵੱਖ ਸਿਗਨਲ ਤਾਕਤਾਂ ਨੂੰ ਦਰਸਾਉਂਦੀਆਂ ਹਨ, ਇੱਕ ਹਨੇਰੀ ਪਿੱਠਭੂਮੀ ਦੇ ਵਿਰੁੱਧ।"
 coverCaption: "ALPR ਸਰਵੇਲੈਂਸ ਕੈਮਰੇ ਖੋਜਣ ਲਈ ਓਪਨ-ਸੋਰਸ ਹਾਰਡਵੇਅਰ ਹੱਲ"
-canonical: "https://simeononsecurity.com/articles/flock-you-detection-project-counter-surveillance-hardware-guide-2026/"
 ---
 
 **Flock-You ਖੋਜ ਡਿਵਾਈਸਾਂ ਬਣਾਉਣ ਅਤੇ ਵਰਤਣ ਲਈ ਪੂਰੀ ਤਕਨੀਕੀ ਗਾਈਡ**

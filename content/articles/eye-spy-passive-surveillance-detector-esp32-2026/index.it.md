@@ -7,7 +7,6 @@ draft: false
 description: "Riferimento tecnico per Eye Spy v1.1, un rilevatore passivo BLE e WiFi con ESP32 per telecamere, tracker, droni e segnali correlati."
 genre: ["Strumenti per la privacy", "Controsorveglianza", "Sicurezza IoT", "Sistemi embedded", "Ricerca sulla sicurezza", "Sicurezza WiFi", "Sicurezza Bluetooth", "Progetti ESP32", "Sicurezza hardware", "Sicurezza open source"]
 tags: ["Eye Spy", "ESP32", "M5Stack Atom Lite", "Rilevamento della sorveglianza", "Controsorveglianza", "Rilevamento BLE", "Scansione WiFi", "Rilevamento AirTag", "Rilevamento ALPR", "Flock Safety", "Rilevamento bodycam", "Rilevamento droni", "OpenDroneID", "NimBLE", "NeoPixel", "SK6812", "PlatformIO", "C++", "Software libero", "Riservatezza", "BLE passivo", "Modalità promiscuo", "Rilevamento OUI", "Rilevamento tracker", "Bodycam Axon", "Ray-Ban Meta", "Samsung SmartTag", "Tracker Tile", "Telecamera nascosta", "simeononsecurity"]
-canonical: "https://simeononsecurity.com/articles/eye-spy-passive-surveillance-detector-esp32-2026/"
 cover: "/img/cover/eye-spy-passive-surveillance-detector-esp32-2026.webp"
 coverAlt: "Illustrazione di un piccolo M5Stack Atom Lite circondato da onde di segnale colorate su sfondo blu navy scuro, a rappresentare il rilevamento della sorveglianza Bluetooth e WiFi."
 coverCaption: ""

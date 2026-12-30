@@ -10,7 +10,6 @@ tags: ["Flock Safety 漏洞", "ALPR 安全", "摄像头入侵", "物联网安全
 cover: "/img/cover/flock-safety-camera-security-vulnerabilities-research-2026.webp"
 coverAlt: "一台先进的监控摄像头出现在深色背景上，周围以蓝绿色高亮显示。抽象形状和线条代表数字安全漏洞。"
 coverCaption: "严重缺陷使超过 8 万台监控摄像头面临未经授权的访问"
-canonical: "https://simeononsecurity.com/articles/flock-safety-camera-security-vulnerabilities-research-2026/"
 ---
 
 **50 多项严重安全漏洞暴露了全国最大的私人监控网络**

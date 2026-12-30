@@ -10,7 +10,6 @@ tags: ["Flock Finder", "Flock Safety", "ALPR", "Leitor de Placa", "Impressão Di
 cover: "/img/cover/flock-finder-open-source-alpr-camera-map.webp"
 coverAlt: "Um mapa interativo exibindo marcadores coloridos indicando localizações de câmeras ALPR do Flock Safety, com sinais WiFi abstratos emanando dos marcadores sobre um fundo escuro."
 coverCaption: "O Flock Finder mapeia mais de 40.000 câmeras ALPR suspeitas do Flock Safety usando dados WiFi do WiGLE e impressão digital OUI."
-canonical: "https://simeononsecurity.com/articles/flock-finder-alpr-surveillance-mapping-tool/"
 ---
 
 **Uma ferramenta de conscientização de vigilância de código aberto que mapeia câmeras ALPR do Flock Safety usando dados WiFi coletivos.**

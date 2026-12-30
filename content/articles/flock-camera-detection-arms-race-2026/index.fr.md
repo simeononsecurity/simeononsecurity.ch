@@ -10,7 +10,6 @@ tags: ["Flock Safety", "ALPR", "Flock-You", "Détection OUI", "Requête probe wi
 cover: "/img/cover/flock-camera-detection-techniques-2026.webp"
 coverAlt: "Scène urbaine avec une caméra Flock sur un lampadaire et un véhicule équipé d'un appareil de détection avancé. Des signaux lumineux illustrent les échanges de données sans fil sur fond sombre."
 coverCaption: "Comment les changements de matériel Flock Safety déjouent les outils de détection open source, et comment la communauté les rattrape"
-canonical: "https://simeononsecurity.com/articles/flock-camera-detection-arms-race-2026/"
 ---
 
 **Si ton détecteur Flock-You reste silencieux sur un trajet où il repérait toujours des caméras, tu ne l'imagines pas et ton matériel n'est probablement pas en panne.** Le matériel et le firmware des caméras Flock Safety ont changé au moins deux fois au cours de la dernière année, ce qui a perturbé les méthodes de détection de la communauté. Les chercheurs open source ont dû reconstituer une nouvelle signature à chaque fois.

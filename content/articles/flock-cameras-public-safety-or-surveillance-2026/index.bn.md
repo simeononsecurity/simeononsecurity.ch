@@ -10,7 +10,6 @@ tags: ["Flock Safety", "ALPR", "লাইসেন্স প্লেট রি�
 cover: "/img/cover/flock-safety-cameras-public-safety-surveillance.webp"
 coverAlt: "একটি অন্ধকার রাস্তার চৌমাথায় একটি খুঁটিতে লাগানো নজরদারি ক্যামেরার আলো, যেখানে যাওয়া গাড়িগুলোর উপর লাইসেন্স প্লেটের তথ্য ওভারলে করা আছে।"
 coverCaption: ""
-canonical: "https://simeononsecurity.com/articles/flock-cameras-public-safety-or-surveillance-2026/"
 ---
 
 **Flock Safety ক্যামেরা নিয়ে বিতর্ক মানুষকে এমনভাবে বিভক্ত করে যা প্রযুক্তি নীতিতে আর কিছু করে না। যারা গাড়ি চুরির শিকার হয়েছেন তারা এগুলো পছন্দ করেন। যারা সাংবিধানিক আইন পড়েন তারা ঘৃণা করেন। উভয়পক্ষই বাস্তব কিছুর প্রতিক্রিয়া দেখাচ্ছেন।**

@@ -10,7 +10,6 @@ tags: ["المسار المهني للأمن السيبراني", "وظائف ا
 cover: "/img/cover/cybersecurity-career-guide-essential-skills-and-certifications.webp"
 coverAlt: "متخصص في الأمن السيبراني يعمل في مكتب حديث وتحيط به شاشات عرض مجسمة لتحليلات البيانات وخرائط التهديدات مع ألوان نيون زاهية على خلفية داكنة."
 coverCaption: "ابنِ مسارك المهني في الأمن السيبراني عام 2026"
-canonical: "https://simeononsecurity.com/articles/cybersecurity-career-guide-essential-skills-and-certifications"
 ref: ["/articles/cybersecurity-certifications-comparison-guide-2026", "/articles/building-a-career-in-cyber-security", "/articles/aws-vs-azure-vs-google-cloud-platform"]
 ---
 

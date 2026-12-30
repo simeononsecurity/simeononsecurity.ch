@@ -10,7 +10,6 @@ tags: ["ATS Resume Improver", "ATS অপ্টিমাইজেশন", "জ�
 cover: "/img/cover/ai-resume-optimizer-self-hosted-ats-analysis.webp"
 coverAlt: "ডেস্কের ওপর একটি আধুনিক ল্যাপটপে গ্রাফসহ রঙিন জীবনবৃত্তান্ত অপ্টিমাইজেশন ইন্টারফেস দেখা যাচ্ছে, পটভূমি গাঢ় নীল।"
 coverCaption: "ATS Resume Improver কোনো তথ্য সংগ্রহ না করে সম্পূর্ণ ক্লায়েন্ট-সাইডে জীবনবৃত্তান্ত বিশ্লেষণ ও অপ্টিমাইজ করে।"
-canonical: "https://simeononsecurity.com/articles/ats-resume-improver-ai-powered-resume-optimizer/"
 ---
 
 **বিনামূল্যে, ওপেন সোর্স এবং নিজে হোস্ট করা যায়। AI সেবাদাতা ব্যবহার না করলে আপনার জীবনবৃত্তান্ত কোনো সার্ভারে যায় না। AI সেবাদাতা ব্যবহার করলেও তথ্য সরাসরি তাদের কাছে যায়, আমাদের কাছে নয়।**

@@ -10,7 +10,6 @@ tags: ["ATS Resume Improver", "ATS最適化", "履歴書スキャナー", "AI履
 cover: "/img/cover/ai-resume-optimizer-self-hosted-ats-analysis.webp"
 coverAlt: "デスク上の新しいノートパソコンに、グラフを含むカラフルな履歴書最適化画面が表示されています。背景は濃紺です。"
 coverCaption: "ATS Resume Improverは、データを収集せず、すべてブラウザー内で履歴書を分析・最適化します。"
-canonical: "https://simeononsecurity.com/articles/ats-resume-improver-ai-powered-resume-optimizer/"
 ---
 
 **無料、オープンソース、セルフホスト対応です。AIプロバイダーを使わない限り、履歴書がサーバーに送られることはありません。AIプロバイダーを使う場合も、テキストは当社ではなくプロバイダーのAPIに直接送られます。**

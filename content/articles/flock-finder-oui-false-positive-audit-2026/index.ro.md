@@ -10,7 +10,6 @@ tags: ["Flock Finder", "Flock Safety", "ALPR", "Amprentare OUI", "WiGLE", "Rezul
 cover: "/img/cover/flock-finder-oui-false-positive-audit-2026.webp"
 coverAlt: "O hartă urbană întunecată plină de marcaje roșii care se dovedesc a fi dispozitive WiFi de birou, în timp ce câteva marcaje verzi indică detectări mai solide"
 coverCaption: "Auditul a 146.526 de înregistrări Flock Finder a arătat cum o observație utilă din teren a devenit o afirmație prea sigură pe hartă."
-canonical: "https://simeononsecurity.com/articles/flock-finder-oui-false-positive-audit-2026/"
 ---
 
 **Am plasat 146.526 de puncte pe o hartă a camerelor de supraveghere. Cel puțin 50.278 erau sisteme de prezentare Barco ClickShare. Echipamentele din sălile de conferințe reprezentau mai mult de o treime din ceea ce titlul nostru numea „camere cartografiate”.**

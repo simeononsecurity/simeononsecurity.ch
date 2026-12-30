@@ -10,7 +10,6 @@ tags: ["Flock Finder", "Flock Safety", "ALPR", "OUI-Fingerprinting", "WiGLE", "F
 cover: "/img/cover/flock-finder-oui-false-positive-audit-2026.webp"
 coverAlt: "Eine dunkle Stadtkarte voller roter Markierungen, die sich als Büro-WiFi-Geräte herausstellen, während wenige grüne Markierungen stärkere Erkennungen darstellen"
 coverCaption: "Ein Audit von 146.526 Flock-Finder-Datensätzen zeigte, wie eine nützliche Feldbeobachtung zu einer übertrieben sicheren Kartenbehauptung wurde."
-canonical: "https://simeononsecurity.com/articles/flock-finder-oui-false-positive-audit-2026/"
 ---
 
 **Wir setzten 146.526 Punkte auf eine Karte von Überwachungskameras. Mindestens 50.278 davon waren Barco-ClickShare-Präsentationssysteme. Konferenzraumtechnik machte mehr als ein Drittel dessen aus, was unsere Überschrift „Kartierte Kameras“ nannte.**

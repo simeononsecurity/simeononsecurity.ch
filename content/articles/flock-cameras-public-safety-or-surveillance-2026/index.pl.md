@@ -10,7 +10,6 @@ tags: ["Flock Safety","ALPR","czytniki tablic rejestracyjnych","inwigilacja","pr
 cover: "/img/cover/flock-safety-cameras-public-safety-surveillance.webp"
 coverAlt: "Ciemne skrzyżowanie ulic oświetlone przez kamerę monitoringu zamontowaną na słupie, z danymi tablic rejestracyjnych nałożonymi na przejeżdżające samochody."
 coverCaption: ""
-canonical: "https://simeononsecurity.com/articles/flock-cameras-public-safety-or-surveillance-2026/"
 ---
 
 **Debata wokół kamer Flock Safety dzieli ludzi jak niemal żadne inne zagadnienie w polityce technologicznej. Osoby, którym skradziono samochód, zazwyczaj je lubią. Osoby zajmujące się prawem konstytucyjnym zazwyczaj ich nienawidzą. Obie strony reagują na coś realnego.**

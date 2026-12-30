@@ -7,7 +7,6 @@ draft: false
 description: "Eye Spy v1.1 का तकनीकी संदर्भ। यह ESP32 पर चलने वाला BLE और WiFi निष्क्रिय डिटेक्टर है, जो कैमरे, ट्रैकर, ड्रोन और संबंधित संकेत पहचानता है।"
 genre: ["गोपनीयता उपकरण", "निगरानी-रोधी सुरक्षा", "IoT सुरक्षा", "एम्बेडेड सिस्टम", "सुरक्षा अनुसंधान", "WiFi सुरक्षा", "Bluetooth सुरक्षा", "ESP32 परियोजनाएँ", "हार्डवेयर सुरक्षा", "मुक्त-स्रोत सुरक्षा"]
 tags: ["Eye Spy", "ESP32", "M5Stack Atom Lite", "निगरानी पहचान", "निगरानी-रोधी सुरक्षा", "BLE पहचान", "WiFi स्कैन", "AirTag पहचान", "ALPR पहचान", "Flock Safety", "बॉडी कैमरा पहचान", "ड्रोन पहचान", "OpenDroneID", "NimBLE", "NeoPixel", "SK6812", "PlatformIO", "C++", "मुक्त स्रोत", "गोपनीयता", "निष्क्रिय BLE", "मॉनिटर मोड", "OUI पहचान", "ट्रैकर पहचान", "Axon बॉडी कैमरा", "Ray-Ban Meta", "Samsung SmartTag", "Tile ट्रैकर", "छिपा कैमरा", "simeononsecurity"]
-canonical: "https://simeononsecurity.com/articles/eye-spy-passive-surveillance-detector-esp32-2026/"
 cover: "/img/cover/eye-spy-passive-surveillance-detector-esp32-2026.webp"
 coverAlt: "गहरे नीले रंग की पृष्ठभूमि पर रंगीन संकेत तरंगों से घिरे छोटे M5Stack Atom Lite का चित्र, जो Bluetooth और WiFi निगरानी पहचान को दर्शाता है।"
 coverCaption: ""

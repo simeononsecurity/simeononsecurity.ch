@@ -10,7 +10,6 @@ tags: ["Proxmox VE 9", "Proxmox अपग्रेड", "PVE 8 से 9", "Debia
 cover: "/img/cover/proxmox-ve-8-to-9-upgrade-guide-automation.webp"
 coverAlt: "एक आधुनिक सर्वर कक्ष, जिसकी स्क्रीन पर वर्चुअल मशीन के चमकते आइकन हैं। गहरे नीले उपकरणों के बीच एक तकनीशियन लैपटॉप पर काम कर रहा है और आसपास नीले, हरे तथा बैंगनी रंग की रोशनी है।"
 coverCaption: "Proxmox VE 8 से 9 अपग्रेड: स्वचालित सहायक स्क्रिप्ट से इन-प्लेस अपग्रेड के चरण।"
-canonical: "https://simeononsecurity.com/articles/proxmox-ve-8-to-9-upgrade-guide/"
 ---
 
 **Proxmox VE 9.0, Debian 13 Trixie, kernel 6.14, QEMU 10, LXC 6 और ZFS 2.3 के साथ जारी हुआ।** यह गाइड मैनुअल इन-प्लेस अपग्रेड और एक स्वचालित Bash स्क्रिप्ट, दोनों बताती है। स्क्रिप्ट कॉन्फ़िगरेशन पहचानकर repository बदलावों, ज्ञात समस्याओं और सभी पूर्व-जांचों को संभालती है।

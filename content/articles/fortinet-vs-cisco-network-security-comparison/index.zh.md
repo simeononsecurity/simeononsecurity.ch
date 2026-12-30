@@ -61,7 +61,6 @@ tags:
 cover: /img/cover/fortinet-vs-cisco-network-security-comparison.webp
 coverAlt: 一幅展示两种网络安全架构的插图。左侧是 Fortinet 的组件，如 FortiGate 防火墙和 FortiSwitch 互联。右侧是 Cisco 的解决方案，如 Secure Firewall 和 Catalyst 交换机，背景为深色。
 coverCaption: 为您的基础设施选择合适的网络安全平台
-canonical: https://simeononsecurity.com/articles/fortinet-vs-cisco-network-security-comparison
 ref:
 - /articles/pfsense-vs-firewalla-network-security-comparison
 - /articles/ubiquiti-unifi-vs-tp-link-omada

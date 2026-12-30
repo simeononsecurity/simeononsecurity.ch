@@ -111,42 +111,32 @@
   }
 </style>
 
+{{ with partialCached "schema/breadcrumb-items.html" . .Permalink }}
 <nav class="bc-nav" aria-label="Breadcrumb">
   <ol class="bc-list" itemscope itemtype="https://schema.org/BreadcrumbList">
-
-    {{/* Home crumb — always first */}}
-    <li class="bc-item" itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
-      <a href="{{ "/" | relLangURL }}" itemprop="item" title="Home" aria-label="Home">
-        <span class="bc-home-icon" aria-hidden="true">
+    {{ $last := len . }}
+    {{ range . }}
+      {{ if gt .position 1 }}<li class="bc-sep" aria-hidden="true">›</li>{{ end }}
+      {{ if eq .position $last }}
+        <li class="bc-item bc-current" aria-current="page" itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+          <span itemprop="name" title="{{ .name }}">{{ .name }}</span>
+          <meta itemprop="item" content="{{ .item }}">
+          <meta itemprop="position" content="{{ .position }}">
+        </li>
+      {{ else }}
+        <li class="bc-item" itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+          <a href="{{ .item }}" itemprop="item" title="{{ .name }}">
+            {{ if eq .position 1 }}
+              <span class="bc-home-icon" aria-hidden="true">
           <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
         </span>
-        <span itemprop="name">Home</span>
-      </a>
-      <meta itemprop="position" content="1" />
-    </li>
-
-    {{/* Ancestor sections */}}
-    {{- range $index, $ancestor := .Ancestors.Reverse }}
-    <li class="bc-sep" aria-hidden="true">›</li>
-    <li class="bc-item" itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
-      <a href="{{ $ancestor.RelPermalink }}" itemprop="item" title="{{ $ancestor.Title }}">
-        <span itemprop="name">{{ $ancestor.Title }}</span>
-      </a>
-      <meta itemprop="position" content="{{ add $index 2 }}" />
-    </li>
-    {{- end }}
-
-    {{/* Current page — not a link, just text */}}
-    <li class="bc-sep" aria-hidden="true">›</li>
-    <li class="bc-item bc-current"
-        aria-current="page"
-        itemprop="itemListElement"
-        itemscope
-        itemtype="https://schema.org/ListItem">
-      <span itemprop="name" title="{{ .Title }}">{{ .Title }}</span>
-      <meta itemprop="item" content="{{ .Permalink }}" />
-      <meta itemprop="position" content="{{ add (len .Ancestors) 2 }}" />
-    </li>
-
+            {{ end }}
+            <span itemprop="name">{{ .name }}</span>
+          </a>
+          <meta itemprop="position" content="{{ .position }}">
+        </li>
+      {{ end }}
+    {{ end }}
   </ol>
 </nav>
+{{ end }}

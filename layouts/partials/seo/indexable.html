@@ -1,0 +1,3 @@
+{{- $canonical := .Params.canonical | default .Permalink -}}
+{{- $published := not (or .Draft (.PublishDate.After now) (and (not .ExpiryDate.IsZero) (.ExpiryDate.Before now))) -}}
+{{- return (and $published (not .Params.robotsdisallow) (not .Params.sitemap_ignore) (eq $canonical .Permalink) (or (not .IsPage) (ne (strings.TrimSpace .Title) ""))) -}}

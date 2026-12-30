@@ -10,7 +10,6 @@ tags: ["Flock Safety", "ALPR", "Flock-You", "OUI Detection", "Wildcard Probe Req
 cover: "/img/cover/flock-camera-detection-techniques-2026.webp"
 coverAlt: "An urban scene with a Flock camera on a lamppost and a vehicle equipped with a high-tech detection device. Glowing signals illustrate wireless data communication in a dark background."
 coverCaption: "How Flock Safety's shifting hardware keeps breaking open-source detection tools, and how the community keeps catching up"
-canonical: "https://simeononsecurity.com/articles/flock-camera-detection-arms-race-2026/"
 ---
 
 **If your Flock-You detector has gone quiet on a route that used to catch cameras every time, you are not imagining it, and your hardware probably is not broken.** Flock Safety's camera hardware and firmware have changed at least twice in the last year in ways that broke the community's detection methods, and open-source researchers have had to reverse-engineer a new signature each time.

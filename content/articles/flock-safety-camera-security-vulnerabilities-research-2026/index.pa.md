@@ -10,7 +10,6 @@ tags: ["Flock Safety ਕਮਜ਼ੋਰੀਆਂ", "ALPR ਸੁਰੱਖਿਆ",
 cover: "/img/cover/flock-safety-camera-security-vulnerabilities-research-2026.webp"
 coverAlt: "ਹਨੇਰੀ ਪਿੱਠਭੂਮੀ ਵਿੱਚ ਨੀਲੀ ਅਤੇ ਹਰੀ ਰੌਸ਼ਨੀ ਵਾਲਾ ਉੱਨਤ ਨਿਗਰਾਨੀ ਕੈਮਰਾ ਦਿਖਾਇਆ ਗਿਆ ਹੈ। ਆਲੇ-ਦੁਆਲੇ ਦੇ ਅਮੂਰਤ ਆਕਾਰ ਅਤੇ ਲਕੀਰਾਂ ਡਿਜ਼ਿਟਲ ਸੁਰੱਖਿਆ ਕਮਜ਼ੋਰੀਆਂ ਦਰਸਾਉਂਦੀਆਂ ਹਨ।"
 coverCaption: "ਗੰਭੀਰ ਸੁਰੱਖਿਆ ਖਾਮੀਆਂ 80,000 ਤੋਂ ਵੱਧ ਨਿਗਰਾਨੀ ਕੈਮਰਿਆਂ ਨੂੰ ਬਿਨਾਂ ਇਜਾਜ਼ਤ ਪਹੁੰਚ ਦੇ ਜੋਖਮ ਵਿੱਚ ਪਾਉਂਦੀਆਂ ਹਨ"
-canonical: "https://simeononsecurity.com/articles/flock-safety-camera-security-vulnerabilities-research-2026/"
 ---
 
 **50 ਤੋਂ ਵੱਧ ਗੰਭੀਰ ਸੁਰੱਖਿਆ ਕਮਜ਼ੋਰੀਆਂ ਦੇਸ਼ ਦੇ ਸਭ ਤੋਂ ਵੱਡੇ ਨਿੱਜੀ ਨਿਗਰਾਨੀ ਨੈੱਟਵਰਕ ਨੂੰ ਜੋਖਮ ਵਿੱਚ ਪਾਉਂਦੀਆਂ ਹਨ**

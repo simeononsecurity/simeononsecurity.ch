@@ -10,7 +10,6 @@ tags: ['Flock-Youプロジェクト', 'ALPR検知', 'ESP32-S3', 'WiFi OUI検知'
 cover: "/img/cover/flock-you-detection-project-counter-surveillance-hardware-guide-2026.webp"
 coverAlt: "前景にESP32ベースのデバイスが映り、WiFi信号をスキャンしている様子を示すイラスト。カラフルな波が異なる信号強度を表し、暗い背景に映えている。"
 coverCaption: "ALPR監視カメラを検出するためのオープンソースハードウェアソリューション"
-canonical: "https://simeononsecurity.com/articles/flock-you-detection-project-counter-surveillance-hardware-guide-2026/"
 ---
 
 **Flock-You検出デバイスの構築と使用に関する完全な技術ガイド**

@@ -7,7 +7,6 @@ draft: false
 description: "ESP32 WiFi Canary ਦੀ ਤਕਨੀਕੀ ਜਾਣਕਾਰੀ। ਇਹ 2.4 GHz ਨਿਸ਼ਕਿਰਿਆ ਸੈਂਸਰ ਦੁਸ਼ਟ ਜੁੜਵਾ ਹਮਲਾ, ਡਿਸਅਥੈਂਟੀਕੇਸ਼ਨ, ਸੁਰੱਖਿਆ ਘਟਾਉਣ ਅਤੇ ਬੀਕਨ ਫਲੱਡ ਪਛਾਣਦਾ ਹੈ।"
 genre: ["ਨੈੱਟਵਰਕ ਸੁਰੱਖਿਆ", "WiFi ਸੁਰੱਖਿਆ", "IoT ਸੁਰੱਖਿਆ", "ਸੁਰੱਖਿਆ ਖੋਜ", "ਏਮਬੈੱਡਡ ਸਿਸਟਮ", "ਪਰਦੇਦਾਰੀ ਸੰਦ", "ESP32 ਪ੍ਰੋਜੈਕਟ", "ਹਾਰਡਵੇਅਰ ਸੁਰੱਖਿਆ", "ਵਾਇਰਲੈੱਸ ਸੁਰੱਖਿਆ", "ਓਪਨ-ਸੋਰਸ ਸੁਰੱਖਿਆ"]
 tags: ["ESP32", "WiFi Canary", "M5Stack Atom Lite", "ਡਿਸਅਥੈਂਟੀਕੇਸ਼ਨ ਪਛਾਣ", "Evil twin ਪਛਾਣ", "WiFi ਸੁਰੱਖਿਆ", "WiFi ਦੀ ਨਿਸ਼ਕਿਰਿਆ ਨਿਗਰਾਨੀ", "802.11 ਪ੍ਰਬੰਧਨ ਫਰੇਮ", "ਨੈੱਟਵਰਕ ਸੁਰੱਖਿਆ", "IoT ਸੁਰੱਖਿਆ", "NeoPixel", "SK6812", "PlatformIO", "C++", "ਓਪਨ-ਸੋਰਸ", "ਸੁਰੱਖਿਆ ਸੈਂਸਰ", "ਵਾਇਰਲੈੱਸ ਖਤਰਾ ਪਛਾਣ", "BSSID ਨਿਗਰਾਨੀ", "SSID ਨਿਗਰਾਨੀ", "ਸੁਰੱਖਿਆ ਘਟਾਉਣ ਦੀ ਪਛਾਣ", "ਬੀਕਨ ਫਲੱਡ ਪਛਾਣ", "WiFi ਨਿਗਰਾਨੀ", "RGB LED", "ਪ੍ਰੋਮਿਸਕਿਊਅਸ ਮੋਡ", "ਏਮਬੈੱਡਡ ਸੁਰੱਖਿਆ", "ਯਾਤਰਾ ਸੁਰੱਖਿਆ", "ਹੋਟਲ WiFi ਸੁਰੱਖਿਆ", "ਕੈਫੇ WiFi", "ਸੁਰੱਖਿਆ ਜਾਗਰੂਕਤਾ", "simeononsecurity"]
-canonical: "https://simeononsecurity.com/articles/esp32-wifi-canary-passive-wifi-threat-detection-2026/"
 cover: "/img/cover/esp32-wifi-canary-passive-wifi-threat-detection-2026.webp"
 coverAlt: "USB ਪੋਰਟ ਵਿੱਚ ਲੱਗੇ ESP32 WiFi Canary ਵਰਗੇ ਛੋਟੇ ਯੰਤਰ ਦੀ ਤਸਵੀਰ। RGB LED ਕਈ ਰੰਗਾਂ ਵਿੱਚ ਚਮਕਦੀ ਹੈ ਅਤੇ ਖਤਰਾ ਪਛਾਣਨ ਦੀ ਸਮਰੱਥਾ ਦਰਸਾਉਂਦੀ ਹੈ।"
 coverCaption: ""

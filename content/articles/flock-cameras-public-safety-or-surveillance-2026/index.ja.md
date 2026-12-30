@@ -10,7 +10,6 @@ tags: ["Flock Safety","ALPR","ナンバープレート読取装置","監視","�
 cover: "/img/cover/flock-safety-cameras-public-safety-surveillance.webp"
 coverAlt: "電柱に設置された監視カメラに照らされた暗い交差点で、通過する車にナンバープレートデータが重ねて表示されている。"
 coverCaption: ""
-canonical: "https://simeononsecurity.com/articles/flock-cameras-public-safety-or-surveillance-2026/"
 ---
 
 **Flock Safetyカメラをめぐる議論は、テクノロジー政策において他のほとんどの問題とは異なる形で人々を二分する。車を盗まれたことがある人はこれを好む傾向がある。憲法を研究する人はこれを嫌う傾向がある。どちらも現実のものに反応している。**

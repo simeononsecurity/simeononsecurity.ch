@@ -10,7 +10,6 @@ tags: ["Уязвимости Flock Safety", "Безопасность ALPR", "В
 cover: "/img/cover/flock-safety-camera-security-vulnerabilities-research-2026.webp"
 coverAlt: "Высокотехнологичная камера наблюдения с яркими синими и зелеными бликами на темном фоне. Вокруг нее абстрактные фигуры и линии, символизирующие уязвимости цифровой безопасности."
 coverCaption: "Критические уязвимости подвергают более 80 000 камер наблюдения риску несанкционированного доступа"
-canonical: "https://simeononsecurity.com/articles/flock-safety-camera-security-vulnerabilities-research-2026/"
 ---
 
 **Более 50 критических уязвимостей угрожают крупнейшей в стране частной сети наблюдения**

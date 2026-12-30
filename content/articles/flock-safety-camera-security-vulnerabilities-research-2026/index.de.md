@@ -10,7 +10,6 @@ tags: ["Flock-Safety-Schwachstellen", "ALPR-Sicherheit", "Kamerahacking", "IoT-S
 cover: "/img/cover/flock-safety-camera-security-vulnerabilities-research-2026.webp"
 coverAlt: "Eine moderne Überwachungskamera mit blauen und grünen Lichtakzenten vor dunklem Hintergrund. Abstrakte Formen und Linien umgeben sie und stehen für digitale Sicherheitslücken."
 coverCaption: "Kritische Sicherheitslücken setzen mehr als 80.000 Überwachungskameras unbefugtem Zugriff aus"
-canonical: "https://simeononsecurity.com/articles/flock-safety-camera-security-vulnerabilities-research-2026/"
 ---
 
 **Mehr als 50 kritische Sicherheitslücken gefährden das größte private Überwachungsnetz des Landes**

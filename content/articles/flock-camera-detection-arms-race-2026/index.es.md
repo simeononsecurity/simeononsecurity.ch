@@ -10,7 +10,6 @@ tags: ["Flock Safety", "ALPR", "Flock-You", "Detección de OUI", "Solicitud prob
 cover: "/img/cover/flock-camera-detection-techniques-2026.webp"
 coverAlt: "Escena urbana con una cámara Flock en una farola y un vehículo equipado con un dispositivo avanzado de detección. Unas señales luminosas muestran la comunicación inalámbrica sobre un fondo oscuro."
 coverCaption: "Cómo los cambios de hardware de Flock Safety siguen interrumpiendo las herramientas de detección de código abierto y cómo la comunidad se pone al día"
-canonical: "https://simeononsecurity.com/articles/flock-camera-detection-arms-race-2026/"
 ---
 
 **Si tu detector Flock-You se ha quedado en silencio en una ruta donde antes detectaba cámaras cada vez, no te lo estás imaginando y probablemente el hardware no esté averiado.** El hardware y el firmware de las cámaras Flock Safety han cambiado al menos dos veces durante el último año, interrumpiendo los métodos de detección de la comunidad. Investigadores de código abierto han tenido que reconstruir una firma nueva cada vez.

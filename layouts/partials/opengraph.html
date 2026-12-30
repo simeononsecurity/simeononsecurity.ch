@@ -13,7 +13,6 @@
 <meta property="og:title" content="{{ $title }}" />
 <meta property="og:description" content="{{ $og_desc }}" />
 <meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}" />
-<meta property="og:url" content="{{ .Permalink }}" />
 {{ $og_image := "" }}
 {{ $og_image_width := "" }}
 {{ $og_image_height := "" }}
@@ -107,11 +106,6 @@
 
 <base href="{{ $.Permalink }}">
 
-{{ with .Params.canonical }}
-  <link rel="canonical" href="{{ . }}" />
-{{ else }}
-    <link rel="canonical" href="{{ .Permalink }}" />
-{{ end }}
 <meta itemprop="description" content="{{ $desc }}" />
 <meta itemprop="name" content="{{ .Site.Title }}" />
 <meta name="HandheldFriendly" content="True" />
@@ -133,7 +127,7 @@
      canary-token honeypot page. Honor it here so the page is actually kept
      out of search indexes, matching the intent already expressed by
      sitemap_ignore on the same page and robots.txt's Disallow: /admin. */}}
-{{ if .Params.robotsdisallow }}
+{{ if or .Params.robotsdisallow (and .IsPage (not .Title)) }}
 <meta name="googlebot" content="noindex,nofollow" />
 <meta name="robots" content="noindex, nofollow" />
 {{ else }}
@@ -142,7 +136,6 @@
 {{ end }}
 
 <meta name="theme-color" content="#000000" />
-<meta name="url" content="{{ .Permalink }}" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 {{- if .IsPage }}{{ $ISO8601 := "2006-01-02T15:04:05Z07:00" }}{{ if not .PublishDate.IsZero }}
 <meta itemprop="datePublished" {{ .PublishDate.UTC.Format $ISO8601 | printf "content=%q" | safeHTMLAttr }} />{{ end }}
@@ -165,7 +158,6 @@
 <meta itemprop="keywords" content="simeononsecurity, blog, {{ if .IsPage}}{{ range $index, $tag := .Params.tags }}{{ $tag }},{{ end }}{{ else }}{{ $count := 0 }}{{ range $plural, $terms := .Site.Taxonomies }}{{ range $term, $val := $terms }}{{ if lt $count 20 }}{{ printf "%s," $term }}{{ end }}{{ $count = add $count 1 }}{{ end }}{{ end }}{{ end }}" />
 {{- end }}
 
-<link rel="sitemap" type="application/xml" title="Sitemap" href="{{ .Site.BaseURL }}/sitemap.xml" />
 {{ with .OutputFormats.Get "RSS" }}
 {{ end }}
 

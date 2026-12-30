@@ -10,7 +10,6 @@ tags: ["Flock Finder", "Flock Safety", "ALPR", "OUI指纹识别", "WiGLE", "误�
 cover: "/img/cover/flock-finder-oui-false-positive-audit-2026.webp"
 coverAlt: "深色城市地图布满红色标记，这些标记最终对应办公室WiFi设备，少数绿色标记仍代表更有力的检测结果"
 coverCaption: "对146,526条Flock Finder记录的审计揭示了有用的现场观察如何演变成过度确定的地图结论。"
-canonical: "https://simeononsecurity.com/articles/flock-finder-oui-false-positive-audit-2026/"
 ---
 
 **我们在监控摄像头地图上放置了146,526个点。其中至少50,278个是Barco ClickShare演示系统。会议室设备占我们标题所称“已标注摄像头”的三分之一以上。**

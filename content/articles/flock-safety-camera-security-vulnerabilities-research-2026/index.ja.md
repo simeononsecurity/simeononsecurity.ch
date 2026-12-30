@@ -10,7 +10,6 @@ tags: ["Flock Safetyの脆弱性", "ALPRセキュリティ", "カメラのハッ
 cover: "/img/cover/flock-safety-camera-security-vulnerabilities-research-2026.webp"
 coverAlt: "暗い背景に、青と緑の光が際立つ高性能監視カメラを描いています。周囲の抽象的な形と線は、デジタルセキュリティの脆弱性を表しています。"
 coverCaption: "重大なセキュリティ欠陥により、8万台を超える監視カメラが不正アクセスの危険にさらされています"
-canonical: "https://simeononsecurity.com/articles/flock-safety-camera-security-vulnerabilities-research-2026/"
 ---
 
 **50件を超える重大なセキュリティ脆弱性が、国内最大の民間監視ネットワークを危険にさらしています**

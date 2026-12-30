@@ -10,7 +10,6 @@ tags: ["Proxmox VE versión 9", "actualización Proxmox", "PVE 8 a 9", "Versión
 cover: "/img/cover/proxmox-ve-8-to-9-upgrade-guide-automation.webp"
 coverAlt: "Una sala de servidores moderna con iconos luminosos que representan máquinas virtuales en pantallas. Un técnico trabaja en un portátil rodeado de equipos azul marino con acentos azules, verdes y morados."
 coverCaption: "Actualización de Proxmox VE 8 a 9: actualización en sitio paso a paso con un script asistente automatizado."
-canonical: "https://simeononsecurity.com/articles/proxmox-ve-8-to-9-upgrade-guide/"
 ---
 
 **Proxmox VE 9.0 se publicó sobre Debian 13 Trixie con el kernel 6.14, QEMU 10, LXC 6 y ZFS 2.3.** Esta guía cubre tanto el proceso de actualización manual en sitio como un script bash automatizado que detecta su configuración y gestiona cada cambio de repositorio, problema conocido y verificación previa.

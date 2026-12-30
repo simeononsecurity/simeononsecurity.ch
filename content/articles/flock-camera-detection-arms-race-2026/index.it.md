@@ -10,7 +10,6 @@ tags: ["Flock Safety", "ALPR", "Flock-You", "Rilevamento OUI", "Richiesta probe 
 cover: "/img/cover/flock-camera-detection-techniques-2026.webp"
 coverAlt: "Scena urbana con una telecamera Flock su un lampione e un veicolo dotato di un dispositivo avanzato di rilevamento. Segnali luminosi mostrano la comunicazione dati wireless su uno sfondo scuro."
 coverCaption: "Come l'hardware aggiornato di Flock Safety continua a interrompere gli strumenti open source e come la comunità recupera il terreno"
-canonical: "https://simeononsecurity.com/articles/flock-camera-detection-arms-race-2026/"
 ---
 
 **Se il tuo rilevatore Flock-You è diventato silenzioso su un percorso dove prima individuava sempre le telecamere, non te lo stai immaginando e probabilmente l'hardware non è guasto.** Nell'ultimo anno l'hardware e il firmware delle telecamere Flock Safety sono cambiati almeno due volte. I metodi di rilevamento della comunità si sono interrotti e i ricercatori open source hanno dovuto ricostruire ogni volta una nuova firma.

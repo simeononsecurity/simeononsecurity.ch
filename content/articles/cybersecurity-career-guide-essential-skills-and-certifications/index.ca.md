@@ -10,7 +10,6 @@ tags: ["carrera en ciberseguretat", "feines de ciberseguretat 2026", "certificac
 cover: "/img/cover/cybersecurity-career-guide-essential-skills-and-certifications.webp"
 coverAlt: "Un professional de ciberseguretat treballa en una oficina moderna, envoltat de pantalles hologràfiques amb anàlisis de dades i mapes d'amenaces, amb accents de neó sobre un fons fosc."
 coverCaption: "Construeix la teva carrera en ciberseguretat el 2026"
-canonical: "https://simeononsecurity.com/articles/cybersecurity-career-guide-essential-skills-and-certifications"
 ref: ["/articles/cybersecurity-certifications-comparison-guide-2026", "/articles/building-a-career-in-cyber-security", "/articles/aws-vs-azure-vs-google-cloud-platform"]
 ---
 

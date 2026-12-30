@@ -10,7 +10,6 @@ tags: ["Flock Finder", "Flock Safety", "ALPR", "OUI ਫਿੰਗਰਪ੍ਰਿ�
 cover: "/img/cover/flock-finder-oui-false-positive-audit-2026.webp"
 coverAlt: "ਹਨੇਰੇ ਸ਼ਹਿਰੀ ਨਕਸ਼ੇ 'ਤੇ ਬਹੁਤ ਸਾਰੇ ਲਾਲ ਪਿੰਨ ਦਫ਼ਤਰੀ WiFi ਉਪਕਰਣ ਨਿਕਲਦੇ ਹਨ, ਜਦਕਿ ਕੁਝ ਹਰੇ ਪਿੰਨ ਹੋਰ ਮਜ਼ਬੂਤ ਪਛਾਣਾਂ ਦਰਸਾਉਂਦੇ ਹਨ"
 coverCaption: "Flock Finder ਦੇ 146,526 ਰਿਕਾਰਡਾਂ ਦੇ ਆਡਿਟ ਨੇ ਦਿਖਾਇਆ ਕਿ ਲਾਭਦਾਇਕ ਮੈਦਾਨੀ ਨਿਰੀਖਣ ਨਕਸ਼ੇ ਦੇ ਵਧੇਰੇ ਪੱਕੇ ਦਾਅਵੇ ਵਿੱਚ ਕਿਵੇਂ ਬਦਲਿਆ।"
-canonical: "https://simeononsecurity.com/articles/flock-finder-oui-false-positive-audit-2026/"
 ---
 
 **ਅਸੀਂ ਨਿਗਰਾਨੀ ਕੈਮਰਿਆਂ ਦੇ ਨਕਸ਼ੇ 'ਤੇ 146,526 ਬਿੰਦੂ ਲਾਏ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਘੱਟੋ-ਘੱਟ 50,278 Barco ClickShare ਪ੍ਰਸਤੁਤੀ ਸਿਸਟਮ ਸਨ। ਕਾਨਫਰੰਸ ਕਮਰਿਆਂ ਦੇ ਉਪਕਰਣ ਉਸ ਗਿਣਤੀ ਦੇ ਤੀਜੇ ਹਿੱਸੇ ਤੋਂ ਵੱਧ ਸਨ ਜਿਸ ਨੂੰ ਸਾਡੇ ਸਿਰਲੇਖ ਨੇ “ਨਕਸ਼ੇ 'ਤੇ ਲਾਏ ਕੈਮਰੇ” ਕਿਹਾ।**

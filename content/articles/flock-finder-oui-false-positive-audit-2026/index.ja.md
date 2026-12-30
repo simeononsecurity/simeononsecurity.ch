@@ -10,7 +10,6 @@ tags: ["Flock Finder", "Flock Safety", "ALPR", "OUIフィンガープリント",
 cover: "/img/cover/flock-finder-oui-false-positive-audit-2026.webp"
 coverAlt: "暗い街の地図に赤いピンが多数あり、その多くはオフィスのWiFi機器を示しています。少数の緑のピンは、より確かな検出を示します"
 coverCaption: "146,526件のFlock Finder記録を監査し、有用な現場観察が過度に断定的な地図の主張へ変わった経緯を明らかにしました。"
-canonical: "https://simeononsecurity.com/articles/flock-finder-oui-false-positive-audit-2026/"
 ---
 
 **監視カメラの地図に146,526個の地点を載せました。そのうち少なくとも50,278件はBarco ClickShareプレゼンテーションシステムでした。会議室の機器が、見出しで「マッピング済みカメラ」とした数の3分の1以上を占めていました。**

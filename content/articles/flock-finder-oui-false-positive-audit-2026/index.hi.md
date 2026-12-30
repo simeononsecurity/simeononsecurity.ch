@@ -10,7 +10,6 @@ tags: ["Flock Finder", "Flock Safety", "ALPR", "OUI फ़िंगरप्र�
 cover: "/img/cover/flock-finder-oui-false-positive-audit-2026.webp"
 coverAlt: "गहरे रंग के शहर के मानचित्र पर कई लाल पिन हैं जो कार्यालयों के WiFi उपकरण निकलते हैं, जबकि कुछ हरे पिन अधिक मजबूत पहचान दिखाते हैं"
 coverCaption: "Flock Finder के 146,526 रिकॉर्ड के ऑडिट ने दिखाया कि उपयोगी मैदानी अवलोकन कैसे मानचित्र पर जरूरत से ज्यादा निश्चित दावे में बदल गया।"
-canonical: "https://simeononsecurity.com/articles/flock-finder-oui-false-positive-audit-2026/"
 ---
 
 **हमने निगरानी कैमरों के मानचित्र पर 146,526 बिंदु रखे। इनमें से कम से कम 50,278 Barco ClickShare प्रस्तुति प्रणालियाँ थीं। कॉन्फ़्रेंस कक्ष के उपकरण उस संख्या के एक-तिहाई से अधिक थे जिसे हमारे शीर्षक ने “मैप किए गए कैमरे” कहा।**

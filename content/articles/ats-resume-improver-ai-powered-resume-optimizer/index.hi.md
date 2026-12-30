@@ -10,7 +10,6 @@ tags: ["ATS Resume Improver", "ATS अनुकूलन", "रिज़्य�
 cover: "/img/cover/ai-resume-optimizer-self-hosted-ats-analysis.webp"
 coverAlt: "डेस्क पर रखा आधुनिक लैपटॉप ग्राफ़ और चार्ट वाला रंगीन रिज़्यूमे ऑप्टिमाइज़ेशन इंटरफ़ेस दिखा रहा है, पीछे गहरा नीला रंग है।"
 coverCaption: "ATS Resume Improver बिना डेटा संग्रह किए पूरी तरह क्लाइंट-साइड पर रिज़्यूमे का विश्लेषण और अनुकूलन करता है।"
-canonical: "https://simeononsecurity.com/articles/ats-resume-improver-ai-powered-resume-optimizer/"
 ---
 
 **मुफ़्त, ओपन सोर्स और खुद होस्ट करने योग्य। AI सेवा प्रदाता का उपयोग नहीं करने पर आपका रिज़्यूमे किसी सर्वर तक नहीं जाता। AI सेवा प्रदाता इस्तेमाल करने पर भी टेक्स्ट सीधे उसी सेवा प्रदाता को जाता है, हमें नहीं।**

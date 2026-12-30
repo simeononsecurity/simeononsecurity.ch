@@ -1,3 +1,7 @@
+{{ define "search-page-head" }}
+  {{ partial "seo/page-head.html" (dict "page" . "paginator" .Paginator) }}
+{{ end }}
+
 {{ define "main" }}
   {{ partialCached "breadcrumbs.html" . .Page .Page.Page .Site.Language.Lang .Language.Lang }}
   <br>

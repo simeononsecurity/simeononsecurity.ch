@@ -10,7 +10,6 @@ tags: ["Proxmox VE، الإصدار 9", "ترقية Proxmox", "PVE من 8 إلى
 cover: "/img/cover/proxmox-ve-8-to-9-upgrade-guide-automation.webp"
 coverAlt: "غرفة خوادم حديثة تعرض شاشاتها رموزًا مضيئة تمثل الأجهزة الافتراضية. يعمل فني على حاسوب محمول وسط معدات زرقاء داكنة بلمسات زرقاء وخضراء وبنفسجية زاهية."
 coverCaption: "ترقية Proxmox VE من الإصدار 8 إلى 9: خطوات الترقية في المكان بمساعدة نص آلي."
-canonical: "https://simeononsecurity.com/articles/proxmox-ve-8-to-9-upgrade-guide/"
 ---
 
 **صدر Proxmox VE 9.0 مع Debian 13 Trixie والنواة 6.14 وQEMU 10 وLXC 6 وZFS 2.3.** يشرح هذا الدليل مسار الترقية اليدوية في المكان، كما يشرح نص Bash آليًا يكتشف إعدادك ويتعامل مع تغييرات المستودعات والمشكلات المعروفة والفحوصات الأولية.

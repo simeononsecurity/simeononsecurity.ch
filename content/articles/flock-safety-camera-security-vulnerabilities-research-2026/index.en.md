@@ -10,7 +10,6 @@ tags: ["Flock Safety Vulnerabilities", "ALPR Security", "Camera Hacking", "IoT S
 cover: "/img/cover/flock-safety-camera-security-vulnerabilities-research-2026.webp"
 coverAlt: "A high-tech surveillance camera is depicted with bright blue and green highlights against a dark background. Abstract shapes and lines surround it, representing digital security vulnerabilities."
 coverCaption: "Critical security flaws expose 80,000+ surveillance cameras to unauthorized access"
-canonical: "https://simeononsecurity.com/articles/flock-safety-camera-security-vulnerabilities-research-2026/"
 ---
 
 **50+ Critical Security Vulnerabilities Expose Nation's Largest Private Surveillance Network**

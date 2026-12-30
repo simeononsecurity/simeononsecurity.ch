@@ -7,7 +7,6 @@ draft: false
 description: "Eye Spy v1.1 ਲਈ ਤਕਨੀਕੀ ਹਵਾਲਾ। ਇਹ ESP32 ਉੱਤੇ ਚੱਲਣ ਵਾਲਾ BLE ਅਤੇ WiFi ਨਿਸ਼ਕ੍ਰਿਯ ਖੋਜਕ ਹੈ, ਜੋ ਕੈਮਰੇ, ਟ੍ਰੈਕਰ, ਡਰੋਨ ਅਤੇ ਸੰਬੰਧਿਤ ਸੰਕੇਤ ਪਛਾਣਦਾ ਹੈ।"
 genre: ["ਪਰਦੇਦਾਰੀ ਸਾਧਨ", "ਨਿਗਰਾਨੀ-ਵਿਰੋਧੀ", "IoT ਸੁਰੱਖਿਆ", "ਏਮਬੈਡਡ ਸਿਸਟਮ", "ਸੁਰੱਖਿਆ ਖੋਜ", "WiFi ਸੁਰੱਖਿਆ", "Bluetooth ਸੁਰੱਖਿਆ", "ESP32 ਪ੍ਰੋਜੈਕਟ", "ਹਾਰਡਵੇਅਰ ਸੁਰੱਖਿਆ", "ਖੁੱਲ੍ਹੇ ਸਰੋਤ ਦੀ ਸੁਰੱਖਿਆ"]
 tags: ["Eye Spy", "ESP32", "M5Stack Atom Lite", "ਨਿਗਰਾਨੀ ਖੋਜ", "ਨਿਗਰਾਨੀ-ਵਿਰੋਧੀ", "BLE ਖੋਜ", "WiFi ਸਕੈਨਿੰਗ", "AirTag ਖੋਜ", "ALPR ਖੋਜ", "Flock Safety", "ਬਾਡੀ ਕੈਮਰਾ ਖੋਜ", "ਡਰੋਨ ਖੋਜ", "OpenDroneID", "NimBLE", "NeoPixel", "SK6812", "PlatformIO", "C++", "ਖੁੱਲ੍ਹਾ ਸਰੋਤ", "ਪਰਦੇਦਾਰੀ", "ਨਿਸ਼ਕ੍ਰਿਯ BLE", "ਮਾਨੀਟਰ ਮੋਡ", "OUI ਖੋਜ", "ਟ੍ਰੈਕਰ ਖੋਜ", "Axon ਬਾਡੀ ਕੈਮਰਾ", "Ray-Ban Meta", "Samsung SmartTag", "Tile ਟ੍ਰੈਕਰ", "ਲੁਕਿਆ ਕੈਮਰਾ", "simeononsecurity"]
-canonical: "https://simeononsecurity.com/articles/eye-spy-passive-surveillance-detector-esp32-2026/"
 cover: "/img/cover/eye-spy-passive-surveillance-detector-esp32-2026.webp"
 coverAlt: "ਗੂੜ੍ਹੇ ਨੀਲੇ ਪਿਛੋਕੜ ਉੱਤੇ ਰੰਗੀਨ ਸੰਕੇਤ-ਲਹਿਰਾਂ ਨਾਲ ਘਿਰੇ ਛੋਟੇ M5Stack Atom Lite ਯੰਤਰ ਦੀ ਤਸਵੀਰ, ਜੋ Bluetooth ਅਤੇ WiFi ਨਿਗਰਾਨੀ ਖੋਜ ਨੂੰ ਦਰਸਾਉਂਦੀ ਹੈ।"
 coverCaption: ""

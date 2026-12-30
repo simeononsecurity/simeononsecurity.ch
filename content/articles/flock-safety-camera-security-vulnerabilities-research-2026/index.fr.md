@@ -10,7 +10,6 @@ tags: ["Vulnérabilités Flock Safety", "Sécurité ALPR", "Piratage de caméras
 cover: "/img/cover/flock-safety-camera-security-vulnerabilities-research-2026.webp"
 coverAlt: "Une caméra de surveillance de haute technologie apparaît avec des reflets bleus et verts sur un fond sombre. Des formes et des lignes abstraites l'entourent pour représenter des vulnérabilités de sécurité numérique."
 coverCaption: "Des failles de sécurité critiques exposent plus de 80 000 caméras de surveillance à un accès non autorisé"
-canonical: "https://simeononsecurity.com/articles/flock-safety-camera-security-vulnerabilities-research-2026/"
 ---
 
 **Plus de 50 vulnérabilités critiques exposent le plus grand réseau privé de surveillance du pays**

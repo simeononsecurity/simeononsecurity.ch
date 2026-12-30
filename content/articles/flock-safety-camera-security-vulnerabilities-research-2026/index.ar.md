@@ -10,7 +10,6 @@ tags: ["ثغرات Flock Safety", "أمن ALPR", "اختراق الكاميرا�
 cover: "/img/cover/flock-safety-camera-security-vulnerabilities-research-2026.webp"
 coverAlt: "تظهر كاميرا مراقبة عالية التقنية بإضاءات زرقاء وخضراء على خلفية داكنة. تحيط بها أشكال وخطوط مجردة تمثل ثغرات الأمن الرقمي."
 coverCaption: "ثغرات أمنية حرجة تعرض أكثر من 80 ألف كاميرا مراقبة للوصول غير المصرح به"
-canonical: "https://simeononsecurity.com/articles/flock-safety-camera-security-vulnerabilities-research-2026/"
 ---
 
 **أكثر من 50 ثغرة أمنية حرجة تعرض أكبر شبكة مراقبة خاصة في البلاد للخطر**

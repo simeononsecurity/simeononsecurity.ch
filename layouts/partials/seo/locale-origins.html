@@ -1,0 +1,11 @@
+{{- $origins := dict -}}
+{{- $config := os.ReadFile "config/_default/config.toml" | transform.Unmarshal -}}
+{{- range $language, $_ := $config.languages -}}
+  {{- $filename := "config.toml" -}}
+  {{- if eq $language "en" -}}
+    {{- $filename = "config_alt.toml" -}}
+  {{- end -}}
+  {{- $locale := os.ReadFile (path.Join "config/language" $language $filename) | transform.Unmarshal -}}
+  {{- $origins = merge (dict $language (strings.TrimSuffix "/" $locale.baseurl)) $origins -}}
+{{- end -}}
+{{- return $origins -}}

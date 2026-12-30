@@ -10,7 +10,6 @@ tags: ["Flock Safety", "ALPR", "Flock-You", "OUI-Erkennung", "Wildcard-Probe-Anf
 cover: "/img/cover/flock-camera-detection-techniques-2026.webp"
 coverAlt: "Stadtszene mit einer Flock-Kamera an einer Straßenlaterne und einem Fahrzeug mit einem modernen Erkennungsgerät. Leuchtende Signale zeigen die drahtlose Datenkommunikation vor dunklem Hintergrund."
 coverCaption: "Wie wechselnde Flock-Safety-Hardware Open-Source-Erkennungstools immer wieder ausbremst und wie die Community aufholt"
-canonical: "https://simeononsecurity.com/articles/flock-camera-detection-arms-race-2026/"
 ---
 
 **Wenn dein Flock-You-Detektor auf einer Route verstummt ist, auf der er früher jedes Mal Kameras fand, bildest du dir das nicht ein, und deine Hardware ist wahrscheinlich nicht kaputt.** Die Kamera-Hardware und Firmware von Flock Safety haben sich im vergangenen Jahr mindestens zweimal so geändert, dass die Erkennungsmethoden der Community ausfielen. Open-Source-Forschende mussten jedes Mal eine neue Signatur zurückentwickeln.

@@ -7,7 +7,6 @@ draft: false
 description: "ESP32 WiFi Canary 技术解析。这款 2.4 GHz 被动传感器可检测 邪恶双胞胎攻击、解除认证、安全降级和信标泛洪。"
 genre: ["网络安全", "WiFi 安全", "物联网安全", "安全研究", "嵌入式系统", "隐私工具", "ESP32 项目", "硬件安全", "无线安全", "开源安全"]
 tags: ["ESP32", "WiFi Canary", "M5Stack Atom Lite", "解除认证检测", "Evil twin 检测", "WiFi 安全", "WiFi 被动监控", "802.11 管理帧", "网络安全", "物联网安全", "NeoPixel", "SK6812", "PlatformIO", "C++", "开源", "安全传感器", "无线威胁检测", "BSSID 监控", "SSID 监控", "安全降级检测", "信标泛洪检测", "WiFi 监控", "RGB LED", "混杂模式", "嵌入式安全", "旅行安全", "酒店 WiFi 安全", "咖啡馆 WiFi", "安全意识", "simeononsecurity"]
-canonical: "https://simeononsecurity.com/articles/esp32-wifi-canary-passive-wifi-threat-detection-2026/"
 cover: "/img/cover/esp32-wifi-canary-passive-wifi-threat-detection-2026.webp"
 coverAlt: "插入 USB 端口的 ESP32 WiFi Canary 风格小型设备插图。RGB LED 发出多种颜色，表示设备具备威胁检测能力。"
 coverCaption: ""

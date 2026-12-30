@@ -1,3 +1,6 @@
+# Edge source lives beside the prebuilt site on publish branches.
+/netlify/edge-functions/* /404.html 404!
+
 
 # Optional: Redirect default Netlify subdomain to primary domain
 https://simeononsecurity.netlify.com/* https://simeononsecurity.com/:splat 301!

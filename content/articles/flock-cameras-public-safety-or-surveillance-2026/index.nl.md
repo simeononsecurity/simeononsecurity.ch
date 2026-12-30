@@ -10,7 +10,6 @@ tags: ["Flock Safety","ALPR","kentekenlezers","bewaking","privacy","bewaking zon
 cover: "/img/cover/flock-safety-cameras-public-safety-surveillance.webp"
 coverAlt: "Een donker straatkruispunt verlicht door een bewakingscamera op een paal, met kentekengegevens die over passerende auto's worden weergegeven."
 coverCaption: ""
-canonical: "https://simeononsecurity.com/articles/flock-cameras-public-safety-or-surveillance-2026/"
 ---
 
 **Het debat over Flock Safety-camera's verdeelt mensen op een manier die bijna niets anders doet in het technologiebeleid. Degenen die een auto hebben laten stelen, zijn er doorgaans blij mee. Degenen die constitutioneel recht bestuderen, hebben er doorgaans een hekel aan. Beiden reageren op iets reëels.**

@@ -61,7 +61,6 @@ tags:
 cover: /img/cover/fortinet-vs-cisco-network-security-comparison.webp
 coverAlt: O ilustrație care arată două arhitecturi de securitate a rețelei. În stânga, componentele Fortinet precum firewall-urile FortiGate și FortiSwitch sunt interconectate. În dreapta, soluțiile Cisco precum Secure Firewall și switch-urile Catalyst sunt reprezentate, toate pe un fundal închis.
 coverCaption: Alege platforma de securitate a rețelei potrivită pentru infrastructura ta
-canonical: https://simeononsecurity.com/articles/fortinet-vs-cisco-network-security-comparison
 ref:
 - /articles/pfsense-vs-firewalla-network-security-comparison
 - /articles/ubiquiti-unifi-vs-tp-link-omada

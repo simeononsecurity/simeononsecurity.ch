@@ -6,6 +6,13 @@
 {{- else -}}
 {{- $pages = $pctx.Pages -}}
 {{- end -}}
+{{- $eligible := slice -}}
+{{- range $pages -}}
+  {{- if and .IsPage .Title (partial "seo/indexable.html" .) -}}
+    {{- $eligible = $eligible | append . -}}
+  {{- end -}}
+{{- end -}}
+{{- $pages = $eligible -}}
 {{- $limit := .Site.Config.Services.RSS.Limit -}}
 {{- if ge $limit 1 -}}
 {{- $pages = $pages | first $limit -}}
@@ -48,7 +55,9 @@
         {{ (printf "<br>") | safeHTML }}
         {{ (printf "<a href=\"%s\">Read the full article at %s</a>" .Permalink $.Site.BaseURL) | safeHTML }}
 
-        {{ .Content | first 2500 | safeHTML }}
+        {{/* Limit the excerpt as plain text, then encode it for the HTML inside CDATA. */}}
+        {{ $excerpt := .Content | plainify | htmlUnescape | truncate 2500 }}
+        {{ printf "<p>%s</p>" ($excerpt | htmlEscape) | safeHTML }}
 
         {{ (printf "<br>") | safeHTML }}
         {{ (printf "<a href=\"%s\">Read More at %s</a>" .Permalink $.Site.BaseURL) | safeHTML }}

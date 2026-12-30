@@ -10,7 +10,6 @@ tags: ["Flock Safety", "ALPR", "Flock-You", "OUI-detectie", "Wildcard-probeverzo
 cover: "/img/cover/flock-camera-detection-techniques-2026.webp"
 coverAlt: "Stadsbeeld met een Flock-camera aan een lantaarnpaal en een voertuig met een geavanceerd detectieapparaat. Gloeiende signalen tonen draadloze gegevensoverdracht tegen een donkere achtergrond."
 coverCaption: "Hoe veranderende hardware van Flock Safety open-source detectietools blijft breken en hoe de gemeenschap de achterstand telkens inhaalt"
-canonical: "https://simeononsecurity.com/articles/flock-camera-detection-arms-race-2026/"
 ---
 
 **Als je Flock-You-detector stil is geworden op een route waar hij eerder telkens camera's vond, beeld je je dat niet in en is je hardware waarschijnlijk niet kapot.** De hardware en firmware van Flock Safety zijn het afgelopen jaar minstens twee keer veranderd. Daardoor werkten detectiemethoden van de gemeenschap niet meer en moesten open-sourceonderzoekers telkens een nieuw kenmerk reverse-engineeren.

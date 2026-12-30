@@ -10,7 +10,6 @@ tags: ["ATS Resume Improver", "ATS 优化", "简历扫描器", "AI 简历", "Ope
 cover: "/img/cover/ai-resume-optimizer-self-hosted-ats-analysis.webp"
 coverAlt: "桌上的现代笔记本电脑显示着带图表的彩色简历优化界面，背景为深海军蓝。"
 coverCaption: "ATS Resume Improver 完全在客户端分析和优化简历，不收集数据。"
-canonical: "https://simeononsecurity.com/articles/ats-resume-improver-ai-powered-resume-optimizer/"
 ---
 
 **免费、开源并支持自行托管。除非你使用 AI 服务提供商，否则简历不会发送到任何服务器。即使使用 AI，文本也会直接发送给该服务提供商，而不会发送给我们。**

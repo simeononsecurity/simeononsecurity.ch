@@ -10,7 +10,6 @@ tags: ["Flock Safety", "Kamery ALPR", "Rozpoznawanie tablic rejestracyjnych", "P
 cover: "/img/cover/flock-safety-camera-surveillance-prevalence-privacy-protection-2026.webp"
 coverAlt: "Ilustracja futurystycznego miasta z kamerami ALPR Flock Safety zamontowanymi na słupach i budynkach, rejestrującymi przejeżdżające pojazdy. Scena przedstawia ciemne tło z jaskrawymi, żywymi kolorami."
 coverCaption: "Zrozumienie i ochrona przed powszechną inwigilacją ALPR w 2026 roku"
-canonical: "https://simeononsecurity.com/articles/flock-safety-camera-surveillance-prevalence-privacy-protection-2026/"
 ---
 
 **Wzrost inwigilacji ALPR przez Flock Safety i jak chronić swoją prywatność**

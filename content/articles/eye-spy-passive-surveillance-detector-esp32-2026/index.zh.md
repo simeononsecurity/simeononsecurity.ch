@@ -7,7 +7,6 @@ draft: false
 description: "Eye Spy v1.1技术参考。这是一款基于ESP32的BLE与WiFi被动检测器，可识别摄像头、追踪器、无人机及相关信号。"
 genre: ["隐私工具", "反监控", "物联网安全", "嵌入式系统", "安全研究", "WiFi安全", "蓝牙安全", "ESP32项目", "硬件安全", "开源安全"]
 tags: ["Eye Spy", "ESP32", "M5Stack Atom Lite", "监控检测", "反监控", "BLE检测", "WiFi扫描", "AirTag检测", "ALPR检测", "Flock Safety", "执法记录仪检测", "无人机检测", "OpenDroneID", "NimBLE", "NeoPixel", "SK6812", "PlatformIO", "C++", "开源", "隐私", "被动BLE", "监视器模式", "OUI检测", "追踪器检测", "Axon执法记录仪", "Ray-Ban Meta", "Samsung SmartTag", "Tile追踪器", "隐藏摄像头", "simeononsecurity"]
-canonical: "https://simeononsecurity.com/articles/eye-spy-passive-surveillance-detector-esp32-2026/"
 cover: "/img/cover/eye-spy-passive-surveillance-detector-esp32-2026.webp"
 coverAlt: "深蓝色背景上的小型M5Stack Atom Lite插画，周围环绕着彩色信号波，代表通过蓝牙和WiFi检测监控设备。"
 coverCaption: ""

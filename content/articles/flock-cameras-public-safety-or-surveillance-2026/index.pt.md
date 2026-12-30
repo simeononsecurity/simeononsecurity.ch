@@ -10,7 +10,6 @@ tags: ["Flock Safety","ALPR","leitores de placas veiculares","vigilância","priv
 cover: "/img/cover/flock-safety-cameras-public-safety-surveillance.webp"
 coverAlt: "Uma escura interseção de rua iluminada por uma câmera de vigilância montada em um poste, com dados de placas veiculares sobrepostos nos carros que passam."
 coverCaption: ""
-canonical: "https://simeononsecurity.com/articles/flock-cameras-public-safety-or-surveillance-2026/"
 ---
 
 **O debate sobre as câmeras Flock Safety divide as pessoas de uma forma que quase nenhum outro assunto em política tecnológica consegue. Quem teve um carro roubado tende a amá-las. Quem estuda direito constitucional tende a odiá-las. Ambos estão reagindo a algo real.**

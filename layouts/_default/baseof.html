@@ -14,6 +14,7 @@
       </title>
     {{ end }}
     {{ partialCached "head.html" . .Page .Page.Page .Site.Language.Lang .Language.Lang }}
+    {{ block "search-page-head" . }}{{ partial "seo/page-head.html" (dict "page" .) }}{{ end }}
     {{ block "image-preloads" . }}{{ end }}
   </head>
   <body class="{{ if ne $.Site.Params.defaultTheme "light" }}dark-theme{{ end }}">

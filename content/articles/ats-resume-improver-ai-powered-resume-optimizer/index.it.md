@@ -10,7 +10,6 @@ tags: ["ATS Resume Improver", "ottimizzazione ATS", "scanner CV", "CV con IA", "
 cover: "/img/cover/ai-resume-optimizer-self-hosted-ats-analysis.webp"
 coverAlt: "Un laptop moderno su una scrivania mostra un'interfaccia colorata per ottimizzare il CV con grafici, su uno sfondo blu navy scuro."
 coverCaption: "ATS Resume Improver analizza e ottimizza il CV interamente nel browser, senza raccogliere dati."
-canonical: "https://simeononsecurity.com/articles/ats-resume-improver-ai-powered-resume-optimizer/"
 ---
 
 **Gratuito, open source e installabile sul tuo server. Il CV non raggiunge mai un server, a meno che tu non usi un provider di IA. Anche in quel caso, il testo va direttamente al provider di IA, non a noi.**

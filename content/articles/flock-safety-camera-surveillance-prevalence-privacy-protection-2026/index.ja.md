@@ -10,7 +10,6 @@ tags: ["Flock Safety", "ALPRカメラ", "ナンバープレート認識", "監�
 cover: "/img/cover/flock-safety-camera-surveillance-prevalence-privacy-protection-2026.webp"
 coverAlt: "未来的な都市のイラスト。Flock Safety ALPRカメラが電柱や建物に設置され、通過する車両を捉えている。暗い背景に鮮やかな色彩が映える場面。"
 coverCaption: "2026年における広範なALPR監視の理解と対策"
-canonical: "https://simeononsecurity.com/articles/flock-safety-camera-surveillance-prevalence-privacy-protection-2026/"
 ---
 
 **Flock Safety ALPR監視の台頭とプライバシーを守る方法**

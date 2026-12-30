@@ -10,7 +10,6 @@ tags: ["Flock Safety", "ALPR", "Flock-You", "Detecció OUI", "Sol·licitud de so
 cover: "/img/cover/flock-camera-detection-techniques-2026.webp"
 coverAlt: "Escena urbana amb una càmera Flock en un fanal i un vehicle equipat amb un dispositiu de detecció avançat. Senyals lluminosos representen la comunicació de dades sense fils sobre un fons fosc."
 coverCaption: "Com els canvis de maquinari de Flock Safety continuen trencant les eines de detecció de codi obert i com la comunitat s'hi posa al dia"
-canonical: "https://simeononsecurity.com/articles/flock-camera-detection-arms-race-2026/"
 ---
 
 **Si el teu detector Flock-You ha deixat de detectar càmeres en una ruta on abans les trobava sempre, no t'ho estàs imaginant i probablement el maquinari no s'ha espatllat.** El maquinari i el microprogramari de les càmeres de Flock Safety han canviat almenys dues vegades durant l'últim any i han fet fallar els mètodes de detecció de la comunitat. Cada vegada, investigadors de codi obert han hagut d'enginyar a la inversa un senyal nou.

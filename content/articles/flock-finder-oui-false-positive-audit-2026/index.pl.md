@@ -10,7 +10,6 @@ tags: ["Flock Finder", "Flock Safety", "ALPR", "Odcisk OUI", "WiGLE", "Fałszywe
 cover: "/img/cover/flock-finder-oui-false-positive-audit-2026.webp"
 coverAlt: "Ciemna mapa miasta pełna czerwonych pinezek, które okazują się biurowymi urządzeniami WiFi, oraz kilku zielonych pinezek oznaczających mocniejsze wykrycia"
 coverCaption: "Audyt 146 526 rekordów Flock Finder pokazał, jak użyteczna obserwacja terenowa zmieniła się w zbyt pewne twierdzenie na mapie."
-canonical: "https://simeononsecurity.com/articles/flock-finder-oui-false-positive-audit-2026/"
 ---
 
 **Umieściliśmy 146 526 punktów na mapie kamer monitoringu. Co najmniej 50 278 z nich to systemy prezentacyjne Barco ClickShare. Sprzęt z sal konferencyjnych stanowił ponad jedną trzecią tego, co w nagłówku nazwaliśmy „zmapowanymi kamerami”.**

@@ -10,7 +10,6 @@ tags: ["Flock Safety", "ALPR", "license plate readers", "surveillance", "privacy
 cover: "/img/cover/flock-safety-cameras-public-safety-surveillance.webp"
 coverAlt: "A night cityscape featuring Flock Safety cameras on poles capturing images of passing vehicles. Glowing data streams connect the cameras to the cars, emphasizing a network of surveillance."
 coverCaption: ""
-canonical: "https://simeononsecurity.com/articles/flock-cameras-public-safety-or-surveillance-2026/"
 ---
 
 **The debate over Flock Safety cameras divides people in a way almost nothing else does in technology policy. Those who have had a car stolen tend to love them. Those who study constitutional law tend to hate them. Both are reacting to something real.**

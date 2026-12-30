@@ -7,6 +7,10 @@
     X-Robots-Tag: index, follow
 
 
+/carousel/*
+    X-Robots-Tag: noindex, nofollow
+
+
 /*.html
     Cache-Control: "public, max-age=3600, must-revalidate"
 
@@ -70,7 +74,7 @@
 /*.xml
     Cache-Control: "public, max-age=3600, must-revalidate"
     Access-Control-Allow-Origin: "*"
-    Content-Type: "application/xml"
+    Content-Type: application/xml
 
 
 /*.mjs

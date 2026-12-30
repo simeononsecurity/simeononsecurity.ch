@@ -7,7 +7,6 @@ draft: false
 description: "Technische gids voor DagShell-firmware op de Orbic RCL400, met installatie, privacytools, wardriving en onderzoeksbeperkingen."
 genre: ["Custom firmware", "Mobiele beveiliging", "Privacytools", "Netwerkbeveiliging", "Wardriving", "Penetratietests", "IoT-hacking", "Beveiligingsonderzoek", "Hardwarehacking", "Privacytechnologie"]
 tags: ["DagShell", "Orbic RCL400", "Custom firmware", "Hotspot-hacking", "Privacytools", "TTL-fix", "MAC-spoofing", "IMSI-catcherdetectie", "Wardriving", "GPS-tracking", "Evil Twin-aanval", "Aanmeldportaal", "DNS-sniffer", "ARP-scanner", "Poortscanner", "Raspberry Pi Companion", "WiFi-beveiliging", "Mobiele hotspot", "Netwerkbewaking", "Penetratietests", "Beveiligingsonderzoek", "Bluetooth-scannen", "Deauth-aanval", "WiFi-scannen", "OUI-opzoeken", "Wigle-upload", "Celltowerbewaking", "AT-commando's", "Firewallbeheer", "AdBlock", "TLS-versleuteling", "RayHunter-integratie", "STS Collective", "Mobiel beveiligingslab", "Netwerkanalyse", "Privacyfirmware", "Open source-beveiliging", "ARM-crosscompilatie", "Embedded Linux", "Beveiligingstoolkit", "Hackertools", "Red team", "Netwerkverkenning"]
-canonical: "https://simeononsecurity.com/articles/dagshell-orbic-rcl400-custom-firmware-guide-2026/"
 cover: "/img/cover/dagshell-orbic-rcl400-custom-firmware-guide-2026.webp"
 coverAlt: "Illustratie van een mobiele Orbic RCL400-hotspot met een groen oplichtende interface, omringd door abstracte beveiligingstools zoals grafieken en kaarten tegen een donker marineblauw vlak."
 coverCaption: ""

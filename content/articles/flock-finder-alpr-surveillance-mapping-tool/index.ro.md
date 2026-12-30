@@ -10,7 +10,6 @@ tags: ["Flock Finder", "Flock Safety", "ALPR", "Cititor Numere de Înmatriculare
 cover: "/img/cover/flock-finder-open-source-alpr-camera-map.webp"
 coverAlt: "O hartă interactivă care afișează marcatori colorați indicând locațiile camerelor ALPR Flock Safety, cu semnale WiFi abstracte emanând din marcatori pe un fundal întunecat."
 coverCaption: "Flock Finder cartografiază peste 40.000 de camere ALPR Flock Safety suspecte folosind datele WiFi WiGLE și amprenta OUI."
-canonical: "https://simeononsecurity.com/articles/flock-finder-alpr-surveillance-mapping-tool/"
 ---
 
 **Un instrument open-source de conștientizare a supravegherii care cartografiază camerele ALPR Flock Safety folosind date WiFi colectate colaborativ.**

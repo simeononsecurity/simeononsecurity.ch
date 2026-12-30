@@ -7,7 +7,6 @@ draft: false
 description: "ESP32 WiFi Canary-এর প্রযুক্তিগত বিশ্লেষণ। এই নিষ্ক্রিয় 2.4 GHz সেন্সর evil twin, deauthentication, নিরাপত্তা হ্রাস এবং beacon flood শনাক্ত করে।"
 genre: ["নেটওয়ার্ক নিরাপত্তা", "WiFi নিরাপত্তা", "IoT নিরাপত্তা", "নিরাপত্তা গবেষণা", "এম্বেডেড সিস্টেম", "গোপনীয়তার সরঞ্জাম", "ESP32 প্রকল্প", "হার্ডওয়্যার নিরাপত্তা", "ওয়্যারলেস নিরাপত্তা", "ওপেন-সোর্স নিরাপত্তা"]
 tags: ["ESP32", "WiFi Canary", "M5Stack Atom Lite", "Deauthentication শনাক্তকরণ", "Evil twin শনাক্তকরণ", "WiFi নিরাপত্তা", "নিষ্ক্রিয় WiFi পর্যবেক্ষণ", "802.11 ব্যবস্থাপনা ফ্রেম", "নেটওয়ার্ক নিরাপত্তা", "IoT নিরাপত্তা", "NeoPixel", "SK6812", "PlatformIO", "C++", "ওপেন সোর্স", "নিরাপত্তা সেন্সর", "ওয়্যারলেস হুমকি শনাক্তকরণ", "BSSID পর্যবেক্ষণ", "SSID পর্যবেক্ষণ", "নিরাপত্তা হ্রাস শনাক্তকরণ", "বীকন বন্যা শনাক্তকরণ", "WiFi পর্যবেক্ষণ", "RGB LED", "Promiscuous মোড", "এম্বেডেড নিরাপত্তা", "ভ্রমণ নিরাপত্তা", "হোটেল WiFi নিরাপত্তা", "ক্যাফের WiFi", "নিরাপত্তা সচেতনতা", "simeononsecurity"]
-canonical: "https://simeononsecurity.com/articles/esp32-wifi-canary-passive-wifi-threat-detection-2026/"
 cover: "/img/cover/esp32-wifi-canary-passive-wifi-threat-detection-2026.webp"
 coverAlt: "USB পোর্টে লাগানো ESP32 WiFi Canary-এর মতো ছোট যন্ত্রের চিত্র। RGB LED বিভিন্ন রঙে জ্বলে হুমকি শনাক্ত করার ক্ষমতা বোঝায়।"
 coverCaption: ""

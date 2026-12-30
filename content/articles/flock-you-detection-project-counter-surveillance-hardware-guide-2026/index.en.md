@@ -10,7 +10,6 @@ tags: ["Flock-You Project", "ALPR Detection", "ESP32-S3", "WiFi OUI Detection", 
 cover: "/img/cover/flock-you-detection-project-counter-surveillance-hardware-guide-2026.webp"
 coverAlt: "An illustration showing an ESP32-based device in the foreground, scanning WiFi signals. Colorful waves represent different signal strengths, set against a dark background."
 coverCaption: "Open-source hardware solutions for detecting ALPR surveillance cameras"
-canonical: "https://simeononsecurity.com/articles/flock-you-detection-project-counter-surveillance-hardware-guide-2026/"
 ---
 
 **Complete Technical Guide to Building and Using Flock-You Detection Devices**

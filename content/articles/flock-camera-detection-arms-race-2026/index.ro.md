@@ -10,7 +10,6 @@ tags: ["Flock Safety", "ALPR", "Flock-You", "Detectare OUI", "Solicitare probe w
 cover: "/img/cover/flock-camera-detection-techniques-2026.webp"
 coverAlt: "Scenă urbană cu o cameră Flock pe un stâlp și un vehicul echipat cu un dispozitiv avansat de detectare. Semnalele luminoase ilustrează comunicația wireless pe un fundal întunecat."
 coverCaption: "Cum schimbările de hardware Flock Safety continuă să strice instrumentele de detectare open-source și cum recuperează comunitatea decalajul"
-canonical: "https://simeononsecurity.com/articles/flock-camera-detection-arms-race-2026/"
 ---
 
 **Dacă detectorul tău Flock-You a amuțit pe un traseu unde înainte găsea camere de fiecare dată, nu ți se pare și probabil nici hardware-ul nu s-a stricat.** În ultimul an, hardware-ul și firmware-ul camerelor Flock Safety s-au schimbat de cel puțin două ori în moduri care au defectat metodele comunității. De fiecare dată, cercetătorii open-source au fost nevoiți să facă reverse engineering pentru un nou semn distinctiv.

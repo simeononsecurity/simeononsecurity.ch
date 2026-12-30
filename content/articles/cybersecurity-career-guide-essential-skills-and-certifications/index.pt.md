@@ -10,7 +10,6 @@ tags: ["carreira em cibersegurança", "empregos de cibersegurança 2026", "certi
 cover: "/img/cover/cybersecurity-career-guide-essential-skills-and-certifications.webp"
 coverAlt: "Profissional de cibersegurança trabalha em um escritório moderno, cercado por telas holográficas com análises de dados e mapas de ameaças, com detalhes neon vibrantes sobre um fundo escuro."
 coverCaption: "Construa sua carreira em cibersegurança em 2026"
-canonical: "https://simeononsecurity.com/articles/cybersecurity-career-guide-essential-skills-and-certifications"
 ref: ["/articles/cybersecurity-certifications-comparison-guide-2026", "/articles/building-a-career-in-cyber-security", "/articles/aws-vs-azure-vs-google-cloud-platform"]
 ---
 

@@ -10,7 +10,6 @@ tags: ["Proxmox VE 9版", "Proxmoxのアップグレード", "PVE 8から9", "De
 cover: "/img/cover/proxmox-ve-8-to-9-upgrade-guide-automation.webp"
 coverAlt: "仮想マシンを表すアイコンが画面に光る、現代的なサーバールーム。技術者がノートパソコンで作業し、濃紺の機器を青、緑、紫の鮮やかなアクセントが彩る。"
 coverCaption: "Proxmox VE 8から9へのアップグレード。自動化アシスタントスクリプトを使ったインプレース更新の手順。"
-canonical: "https://simeononsecurity.com/articles/proxmox-ve-8-to-9-upgrade-guide/"
 ---
 
 **Proxmox VE 9.0はDebian 13 Trixie、カーネル6.14、QEMU 10、LXC 6、ZFS 2.3を採用してリリースされました。** このガイドでは、手動のインプレースアップグレードと、構成を検出してリポジトリ変更、既知の問題、事前確認を処理する自動化Bashスクリプトを説明します。

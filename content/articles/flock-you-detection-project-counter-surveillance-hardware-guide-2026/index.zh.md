@@ -10,7 +10,6 @@ tags: ["Flock-You项目", "ALPR检测", "ESP32-S3", "WiFi OUI检测", "反监控
 cover: "/img/cover/flock-you-detection-project-counter-surveillance-hardware-guide-2026.webp"
 coverAlt: "一幅插图，展示前景中基于ESP32的设备正在扫描WiFi信号。彩色波纹代表不同的信号强度，背景为深色。"
 coverCaption: "用于检测ALPR监控摄像头的开源硬件解决方案"
-canonical: "https://simeononsecurity.com/articles/flock-you-detection-project-counter-surveillance-hardware-guide-2026/"
 ---
 
 **构建和使用Flock-You检测设备的完整技术指南**

@@ -12,8 +12,9 @@ Use the [SEO metadata skill](../.agents/skills/sos-seo-metadata/SKILL.md) for au
 | Surface | Owning source |
 |---|---|
 | Default HTML title and document language | [`themes/soshellofriend/layouts/_default/baseof.html`](../themes/soshellofriend/layouts/_default/baseof.html) and any layout title override |
-| Description, canonical, `robots` and `googlebot` | [`layouts/partials/opengraph.html`](../layouts/partials/opengraph.html) |
-| HTML language alternates and XML alternates | [`render-alternates.html`](../themes/soshellofriend/layouts/partials/render-alternates.html), invoked by [`extended_head.html`](../layouts/partials/extended_head.html), and [`layouts/sitemap.xml`](../layouts/sitemap.xml) |
+| Description, `robots` and `googlebot` | [`layouts/partials/opengraph.html`](../layouts/partials/opengraph.html) |
+| Canonical, Open Graph URL and HTML alternates | [`seo/page-head.html`](../layouts/partials/seo/page-head.html) |
+| Shared locale alternate set | [`seo/alternate-urls.html`](../layouts/partials/seo/alternate-urls.html), used in HTML and [`layouts/sitemap.xml`](../layouts/sitemap.xml) |
 | Crawler access and sitemap exclusions | [`layouts/_default/robots.txt`](../layouts/_default/robots.txt) and [`layouts/sitemap.xml`](../layouts/sitemap.xml) |
 
 ### Verify rendered metadata
@@ -25,9 +26,15 @@ Use the [SEO metadata skill](../.agents/skills/sos-seo-metadata/SKILL.md) for au
   `canonical`. Set nonempty front matter overrides only deliberately. Verify one absolute
   canonical per normal indexable page. Keep locale-specific canonicals for distinct translations.
   Cross-check sitemap entries, redirects and structured data URLs identifying the page.
+  Paginated listings pass the active paginator from the list layout to the uncached
+  head block. Expose one self-canonical URL on each pager. Emit locale alternates on
+  later pages only when equivalent localized pages form a reciprocal set.
 - **Alternates**. Compare HTML and sitemap sets using each locale's production config
   and output. Verify publication, absolute final URLs, equivalent content, self-references,
   return links and intended `x-default` fallback where present.
+  Resolve a sibling's route with its own front matter. An English slug override does
+  not change translated routes. Rebuild linked locale artifacts after changing a
+  translated permalink, canonical or publication status.
 - **Indexing**. Front matter `robotsdisallow` sets head `noindex, nofollow`. Audit crawl rules,
   sitemap inclusion and host `X-Robots-Tag` headers separately. For public deindexing
   via `noindex`, confirm crawlers reach the directive.

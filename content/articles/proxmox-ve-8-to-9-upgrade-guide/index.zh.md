@@ -10,7 +10,6 @@ tags: ["Proxmox VE 9", "Proxmox 升级", "PVE 8 升级到 9", "Debian Trixie", "
 cover: "/img/cover/proxmox-ve-8-to-9-upgrade-guide-automation.webp"
 coverAlt: "现代服务器机房的屏幕显示代表虚拟机的发光图标。一位技术人员在深蓝色设备间使用笔记本电脑，周围点缀蓝色、绿色和紫色灯光。"
 coverCaption: "Proxmox VE 8 升级到 9：使用自动化助手脚本进行原地升级的分步指南。"
-canonical: "https://simeononsecurity.com/articles/proxmox-ve-8-to-9-upgrade-guide/"
 ---
 
 **Proxmox VE 9.0 基于 Debian 13 Trixie 发布，采用内核 6.14、QEMU 10、LXC 6 和 ZFS 2.3。** 本指南介绍手动原地升级流程和自动化 Bash 脚本。脚本会检测配置并处理仓库变更、已知问题和升级前检查。
