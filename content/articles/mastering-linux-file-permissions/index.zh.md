@@ -3,7 +3,7 @@ title: "Linux 文件权限：完整指南"
 draft: false
 toc: true
 date: 2023-05-22
-lastmod: 2026-11-23
+lastmod: 2026-12-29
 description: "学习管理 Linux 文件权限、控制文件所有权并采用实用措施，保护文件系统。"
 tags: ["Linux 文件权限", "安全文件系统", "访问控制", "所有权", "文件权限指南", "Linux 安全", "文件系统安全", "chmod 命令", "chown 命令", "文件权限审计", "最小权限原则", "法规合规", "GDPR", "HIPAA", "权限审查", "法规文档", "系统安全", "网络安全", "加密", "用户管理"]
 cover: "/img/cover/A_cartoon-style_image_depicting_a_locked_file_cabinet.webp"
@@ -65,13 +65,43 @@ chmod u+rw file.txt
 ```bash
 chmod 750 file.txt
 ```
+
+### 验证权限变更
+
+**练习文件。** 你希望报告所有者可以读写，所属组可以读取，其他用户没有权限。请使用带 GNU Coreutils 的 Linux Shell，并准备一个可写的临时目录。用普通账户运行命令。命令会新建私有目录，只操作练习文件。
+
+```bash
+(
+  lab=$(mktemp -d) || exit 1
+  printf '%s\n' demo > "$lab/report.txt" || exit 1
+  chmod 0644 "$lab/report.txt" || exit 1
+  stat -c '%a %A' "$lab/report.txt" || exit 1
+
+  chmod o-r "$lab/report.txt" || exit 1
+  stat -c '%a %A' "$lab/report.txt" || exit 1
+  cat "$lab/report.txt"
+)
+```
+
+**预期输出。** [GNU `stat` 手册](https://www.gnu.org/software/coreutils/manual/html_node/stat-invocation.html)规定 **`%a`** 表示八进制权限模式，**`%A`** 表示符号权限模式。
+
+```text
+644 -rw-r--r--
+640 -rw-r-----
+demo
+```
+
+**核对两种表示。** 最后三位权限从 **`r--`** 变为 **`---`**，所有者仍然能读到 **`demo`**。私有的父目录阻止其他普通用户访问到该文件。若要共享报告，请检查目录的搜索权限，并在获准的测试目录中用预定读者的账户验证访问。
+
+**如果模式不同**，先检查最早失败的命令。确认 **`stat`** 是 GNU 版本，目标是刚新建的 **`report.txt`**。重试前，请另建一个临时目录。
+
 ## 文件所有权和组
 
 除了权限，Linux 还会记录每个文件和目录的所有权信息。所有权决定哪个用户和组可以控制文件。
 
 ### 用户所有权
 
-创建文件的用户就是文件所有者。所有者可以控制文件，包括更改权限、重命名、移动或删除文件。`chown` 命令用于更改文件或目录的所有者。
+创建文件的用户是文件所有者。所有者通常控制文件的权限模式。重命名、移动和删除目录项还取决于目录权限以及粘滞位等限制。参阅 [GNU 的文件模式指南](https://www.gnu.org/software/coreutils/manual/html_node/Mode-Structure.html)。`chown` 命令用于更改文件或目录的所有者。
 
 `chown` 的基本语法是：
 

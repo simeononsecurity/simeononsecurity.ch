@@ -3,7 +3,7 @@ title: "Linux File Permissions: A Comprehensive Guide"
 draft: false
 toc: true
 date: 2023-05-22
-lastmod: 2026-10-11
+lastmod: 2026-12-29
 description: "Master Linux file permissions to ensure a secure file system with this comprehensive guide covering ownership, access control, and best practices."
 tags: ["Linux file permissions", "secure file system", "access control", "ownership", "file permissions guide", "Linux security", "file system security", "chmod command", "chown command", "auditing file permissions", "Principle of Least Privilege", "regulatory compliance", "GDPR", "HIPAA", "file permissions audit", "documenting regulations", "system security", "network security", "encryption", "user management"]
 cover: "/img/cover/A_cartoon-style_image_depicting_a_locked_file_cabinet.webp"
@@ -65,13 +65,43 @@ To assign read, write, and execute permissions to the user, read and execute per
 ```bash
 chmod 750 file.txt
 ```
+
+### Verify a Mode Change
+
+**Practice file.** You want a report with owner read and write, group read, and no permissions for others. Run this in a Linux shell with GNU Coreutils and a writable temporary directory. Use your normal account. The commands create a private directory and touch only the sample file.
+
+```bash
+(
+  lab=$(mktemp -d) || exit 1
+  printf '%s\n' demo > "$lab/report.txt" || exit 1
+  chmod 0644 "$lab/report.txt" || exit 1
+  stat -c '%a %A' "$lab/report.txt" || exit 1
+
+  chmod o-r "$lab/report.txt" || exit 1
+  stat -c '%a %A' "$lab/report.txt" || exit 1
+  cat "$lab/report.txt"
+)
+```
+
+**Expected output.** The [GNU `stat` manual](https://www.gnu.org/software/coreutils/manual/html_node/stat-invocation.html) defines **`%a`** as the octal mode and **`%A`** as the symbolic mode.
+
+```text
+644 -rw-r--r--
+640 -rw-r-----
+demo
+```
+
+**Verify both views.** The last permission trio changes from **`r--`** to **`---`**, and the owner still reads **`demo`**. The private parent directory blocks other ordinary users from reaching the file. For a shared report, verify directory search permission and test access using the intended reader account in an approved test directory.
+
+**If the mode differs**, check the first failed command and confirm **`stat`** is GNU `stat` and the target is the newly created **`report.txt`**. Start in a fresh temporary directory before retrying.
+
 ## File Ownership and Group
 
 Apart from file permissions, Linux also maintains ownership information for each file and directory. The ownership determines which user and group have control over the file.
 
 ### User Ownership
 
-The user who creates a file is its owner. The owner has full control over the file, including the ability to change its permissions, rename, move, or delete it. The `chown` command is used to change the ownership of a file or directory.
+The user who creates a file is its owner. The owner normally controls the file mode. Renaming, moving, and deleting directory entries also depend on directory permissions and restrictions such as the sticky bit. See the [GNU guide to file modes](https://www.gnu.org/software/coreutils/manual/html_node/Mode-Structure.html). The `chown` command is used to change the ownership of a file or directory.
 
 The basic syntax for the `chown` command is:
 

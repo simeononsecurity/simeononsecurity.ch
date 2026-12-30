@@ -3,7 +3,7 @@ title: "Permissões de arquivos no Linux: um guia completo"
 draft: false
 toc: true
 date: 2023-05-22
-lastmod: 2026-11-23
+lastmod: 2026-12-29
 description: "Aprenda a administrar as permissões de arquivos no Linux para proteger o sistema de arquivos, controlar a propriedade e aplicar práticas recomendadas."
 tags: ["permissões de arquivos Linux", "sistema de arquivos seguro", "controle de acesso", "propriedade", "guia de permissões de arquivos", "segurança do Linux", "segurança do sistema de arquivos", "comando chmod", "comando chown", "auditoria de permissões de arquivos", "Princípio do Menor Privilégio", "conformidade regulatória", "GDPR", "HIPAA", "auditoria de permissões", "documentação de regulamentos", "segurança do sistema", "segurança de rede", "criptografia", "gerenciamento de usuários"]
 cover: "/img/cover/A_cartoon-style_image_depicting_a_locked_file_cabinet.webp"
@@ -65,13 +65,43 @@ Para conceder leitura, gravação e execução ao usuário, leitura e execução
 ```bash
 chmod 750 file.txt
 ```
+
+### Verifique uma alteração de permissões
+
+**Arquivo de prática.** Você quer um relatório com leitura e gravação para o proprietário, leitura para o grupo e nenhuma permissão para os demais. Use um shell Linux com GNU Coreutils e um diretório temporário gravável. Execute os comandos com sua conta habitual. Eles criam um diretório privado e agem apenas no arquivo de exemplo.
+
+```bash
+(
+  lab=$(mktemp -d) || exit 1
+  printf '%s\n' demo > "$lab/report.txt" || exit 1
+  chmod 0644 "$lab/report.txt" || exit 1
+  stat -c '%a %A' "$lab/report.txt" || exit 1
+
+  chmod o-r "$lab/report.txt" || exit 1
+  stat -c '%a %A' "$lab/report.txt" || exit 1
+  cat "$lab/report.txt"
+)
+```
+
+**Saída esperada.** O [manual GNU do `stat`](https://www.gnu.org/software/coreutils/manual/html_node/stat-invocation.html) define **`%a`** como o modo octal e **`%A`** como o modo simbólico.
+
+```text
+644 -rw-r--r--
+640 -rw-r-----
+demo
+```
+
+**Verifique as duas representações.** O último trio de permissões muda de **`r--`** para **`---`**, e o proprietário ainda lê **`demo`**. O diretório pai privado impede que outros usuários comuns cheguem ao arquivo. Para um relatório compartilhado, verifique a permissão de atravessar os diretórios e teste o acesso pela conta do leitor previsto em um diretório de testes aprovado.
+
+**Se o modo for diferente**, examine o primeiro comando que falhou. Confirme se **`stat`** é a versão do GNU e se o alvo é o **`report.txt`** recém-criado. Comece em um novo diretório temporário antes de tentar novamente.
+
 ## Propriedade e grupo dos arquivos
 
 Além das permissões, o Linux mantém informações de propriedade para cada arquivo e diretório. A propriedade determina quais usuário e grupo controlam o arquivo.
 
 ### Propriedade do usuário
 
-O usuário que cria um arquivo é seu proprietário. Ele controla o arquivo e pode alterar suas permissões, renomeá-lo, movê-lo ou excluí-lo. O comando `chown` altera o proprietário de um arquivo ou diretório.
+O usuário que cria um arquivo é seu proprietário. O proprietário normalmente controla o modo do arquivo. Renomear, mover ou excluir entradas também depende das permissões do diretório e de restrições como o sticky bit. Consulte o [guia GNU de modos de arquivo](https://www.gnu.org/software/coreutils/manual/html_node/Mode-Structure.html). O comando `chown` altera o proprietário de um arquivo ou diretório.
 
 A sintaxe básica de `chown` é:
 

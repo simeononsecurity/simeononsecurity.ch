@@ -3,7 +3,7 @@ title: "Uprawnienia do plików w systemie Linux: Kompleksowy przewodnik"
 draft: false
 toc: true
 date: 2023-05-22
-lastmod: 2026-11-23
+lastmod: 2026-12-29
 description: "Opanuj uprawnienia do plików w systemie Linux, aby zapewnić bezpieczny system plików dzięki temu kompleksowemu przewodnikowi obejmującemu własność, kontrolę dostępu i najlepsze praktyki."
 tags: ["Uprawnienia do plików w systemie Linux", "bezpieczny system plików", "kontrola dostępu", "własność", "przewodnik po uprawnieniach do plików", "Bezpieczeństwo systemu Linux", "bezpieczeństwo systemu plików", "polecenie chmod", "polecenie chown", "audyt uprawnień do plików", "Zasada najmniejszego przywileju", "zgodność z przepisami", "RODO", "HIPAA", "audyt uprawnień plików", "dokumentowanie regulacji", "bezpieczeństwo systemu", "bezpieczeństwo sieci", "szyfrowanie", "zarządzanie użytkownikami"]
 cover: "/img/cover/A_cartoon-style_image_depicting_a_locked_file_cabinet.webp"
@@ -65,13 +65,43 @@ Aby przypisać uprawnienia do odczytu, zapisu i wykonywania użytkownikowi, upra
 ```bash
 chmod 750 file.txt
 ```
+
+### Sprawdź zmianę uprawnień
+
+**Plik ćwiczeniowy.** Właściciel ma odczytywać i zapisywać raport, grupa tylko odczytywać, a pozostali nie mają uprawnień. Użyj powłoki w systemie Linux z GNU Coreutils oraz katalogu tymczasowego z prawem zapisu. Uruchom polecenia ze zwykłego konta. Utworzą prywatny katalog i obejmą tylko plik ćwiczeniowy.
+
+```bash
+(
+  lab=$(mktemp -d) || exit 1
+  printf '%s\n' demo > "$lab/report.txt" || exit 1
+  chmod 0644 "$lab/report.txt" || exit 1
+  stat -c '%a %A' "$lab/report.txt" || exit 1
+
+  chmod o-r "$lab/report.txt" || exit 1
+  stat -c '%a %A' "$lab/report.txt" || exit 1
+  cat "$lab/report.txt"
+)
+```
+
+**Oczekiwany wynik.** [Podręcznik GNU do `stat`](https://www.gnu.org/software/coreutils/manual/html_node/stat-invocation.html) opisuje **`%a`** jako zapis ósemkowy trybu, a **`%A`** jako zapis symboliczny.
+
+```text
+644 -rw-r--r--
+640 -rw-r-----
+demo
+```
+
+**Sprawdź oba zapisy.** Ostatni zestaw trzech uprawnień zmienia się z **`r--`** na **`---`**, a właściciel nadal odczytuje **`demo`**. Prywatny katalog nadrzędny odcina dostęp innym zwykłym użytkownikom. Przy współdzielonym raporcie sprawdź prawa przejścia przez katalogi i wypróbuj dostęp z konta docelowego czytelnika w zatwierdzonym katalogu testowym.
+
+**Jeśli tryb się różni**, sprawdź pierwsze polecenie, które zwróciło błąd. Upewnij się, że **`stat`** pochodzi z GNU, a celem jest nowo utworzony **`report.txt`**. Przed kolejną próbą użyj nowego katalogu tymczasowego.
+
 ## Własność pliku i grupa
 
 Oprócz uprawnień do plików, Linux przechowuje również informacje o własności dla każdego pliku i katalogu. Własność określa, który użytkownik i grupa mają kontrolę nad plikiem.
 
 ### Własność użytkownika
 
-Użytkownik, który tworzy plik jest jego właścicielem. Właściciel ma pełną kontrolę nad plikiem, w tym możliwość zmiany jego uprawnień, zmiany nazwy, przeniesienia lub usunięcia. Właściciel `chown` służy do zmiany właściciela pliku lub katalogu.
+Użytkownik, który tworzy plik, jest jego właścicielem. Właściciel zwykle określa tryb uprawnień pliku. Zmiana nazwy, przeniesienie i usunięcie wpisu zależą też od uprawnień katalogu i ograniczeń, takich jak bit lepkości. Zobacz [przewodnik GNU po trybach plików](https://www.gnu.org/software/coreutils/manual/html_node/Mode-Structure.html). Polecenie `chown` zmienia właściciela pliku lub katalogu.
 
 Podstawowa składnia polecenia `chown` jest polecenie:
 

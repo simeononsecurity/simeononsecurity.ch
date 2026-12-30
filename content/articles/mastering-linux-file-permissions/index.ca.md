@@ -3,7 +3,7 @@ title: "Permisos de fitxers a Linux: una guia completa"
 draft: false
 toc: true
 date: 2023-05-22
-lastmod: 2026-11-23
+lastmod: 2026-12-29
 description: "Aprèn a gestionar els permisos de fitxers a Linux per protegir el sistema de fitxers, controlar-ne la propietat i aplicar bones pràctiques."
 tags: ["permisos de fitxers Linux", "sistema de fitxers segur", "control d'accés", "propietat", "guia de permisos de fitxers", "seguretat de Linux", "seguretat del sistema de fitxers", "ordre chmod", "ordre chown", "auditoria de permisos", "Principi del mínim privilegi", "compliment normatiu", "GDPR", "HIPAA", "auditoria de permisos de fitxers", "documentació de normatives", "seguretat del sistema", "seguretat de xarxa", "xifratge", "gestió d'usuaris"]
 cover: "/img/cover/A_cartoon-style_image_depicting_a_locked_file_cabinet.webp"
@@ -65,13 +65,43 @@ Per donar lectura, escriptura i execució a l'usuari, lectura i execució al gru
 ```bash
 chmod 750 file.txt
 ```
+
+### Verifica un canvi de permisos
+
+**Fitxer de pràctica.** Vols que el propietari pugui llegir i escriure un informe, que el grup el pugui llegir i que la resta no tingui permisos. Fes servir un intèrpret d’ordres de Linux amb GNU Coreutils i un directori temporal on tinguis permís d’escriptura. Executa les ordres amb el teu compte habitual. Creen un directori privat i només actuen sobre el fitxer de prova.
+
+```bash
+(
+  lab=$(mktemp -d) || exit 1
+  printf '%s\n' demo > "$lab/report.txt" || exit 1
+  chmod 0644 "$lab/report.txt" || exit 1
+  stat -c '%a %A' "$lab/report.txt" || exit 1
+
+  chmod o-r "$lab/report.txt" || exit 1
+  stat -c '%a %A' "$lab/report.txt" || exit 1
+  cat "$lab/report.txt"
+)
+```
+
+**Sortida esperada.** El [manual de `stat` de GNU](https://www.gnu.org/software/coreutils/manual/html_node/stat-invocation.html) defineix **`%a`** com el mode octal i **`%A`** com el mode simbòlic.
+
+```text
+644 -rw-r--r--
+640 -rw-r-----
+demo
+```
+
+**Comprova les dues representacions.** El darrer grup de tres permisos passa de **`r--`** a **`---`** i el propietari encara llegeix **`demo`**. El directori pare privat impedeix que els altres usuaris ordinaris arribin al fitxer. Per a un informe compartit, verifica el permís de travessa dels directoris i prova l’accés amb el compte del lector previst en un directori de proves autoritzat.
+
+**Si el mode és diferent**, revisa la primera ordre que ha fallat. Confirma que **`stat`** és la versió de GNU i que el fitxer és el **`report.txt`** que acabes de crear. Comença en un directori temporal nou abans de tornar-ho a provar.
+
 ## Propietat dels fitxers i grups
 
 A més dels permisos, Linux conserva informació sobre la propietat de cada fitxer i directori. La propietat determina quin usuari i quin grup controlen el fitxer.
 
 ### Propietat de l'usuari
 
-L'usuari que crea un fitxer n'és el propietari. Pot controlar-lo i canviar-ne els permisos, el nom, la ubicació o eliminar-lo. L'ordre `chown` canvia el propietari d'un fitxer o directori.
+L’usuari que crea un fitxer n’és el propietari. El propietari en controla normalment el mode. Canviar el nom, moure o eliminar entrades de directori també depèn dels permisos del directori i de restriccions com el bit de supressió restringida. Consulta la [guia de GNU sobre els modes dels fitxers](https://www.gnu.org/software/coreutils/manual/html_node/Mode-Structure.html). L’ordre `chown` canvia el propietari d’un fitxer o directori.
 
 La sintaxi bàsica de `chown` és:
 

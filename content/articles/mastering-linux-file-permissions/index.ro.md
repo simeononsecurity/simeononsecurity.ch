@@ -3,7 +3,7 @@ title: "Permisiunile fișierelor în Linux: ghid complet"
 draft: false
 toc: true
 date: 2023-05-22
-lastmod: 2026-11-23
+lastmod: 2026-12-29
 description: "Învață să gestionezi permisiunile fișierelor în Linux pentru a proteja sistemul de fișiere, a controla proprietatea și a aplica practici recomandate."
 tags: ["permisiuni fișiere Linux", "sistem de fișiere securizat", "controlul accesului", "proprietate", "ghid pentru permisiuni", "securitate Linux", "securitatea sistemului de fișiere", "comanda chmod", "comanda chown", "auditul permisiunilor", "Principiul privilegiului minim", "conformitate normativă", "GDPR", "HIPAA", "audit permisiuni fișiere", "documentarea reglementărilor", "securitatea sistemului", "securitatea rețelei", "criptare", "gestionarea utilizatorilor"]
 cover: "/img/cover/A_cartoon-style_image_depicting_a_locked_file_cabinet.webp"
@@ -65,13 +65,43 @@ Pentru a acorda utilizatorului citire, scriere și execuție, grupului citire ș
 ```bash
 chmod 750 file.txt
 ```
+
+### Verifică schimbarea permisiunilor
+
+**Fișier de exercițiu.** Vrei ca proprietarul unui raport să aibă drepturi de citire și scriere, grupul doar de citire, iar ceilalți niciun drept. Folosește un shell Linux cu GNU Coreutils și un director temporar în care ai drept de scriere. Rulează comenzile din contul obișnuit. Ele creează un director privat și lucrează numai pe fișierul de probă.
+
+```bash
+(
+  lab=$(mktemp -d) || exit 1
+  printf '%s\n' demo > "$lab/report.txt" || exit 1
+  chmod 0644 "$lab/report.txt" || exit 1
+  stat -c '%a %A' "$lab/report.txt" || exit 1
+
+  chmod o-r "$lab/report.txt" || exit 1
+  stat -c '%a %A' "$lab/report.txt" || exit 1
+  cat "$lab/report.txt"
+)
+```
+
+**Rezultat așteptat.** [Manualul GNU pentru `stat`](https://www.gnu.org/software/coreutils/manual/html_node/stat-invocation.html) definește **`%a`** drept modul în octal și **`%A`** drept modul simbolic.
+
+```text
+644 -rw-r--r--
+640 -rw-r-----
+demo
+```
+
+**Verifică ambele reprezentări.** Ultimul grup de trei permisiuni trece de la **`r--`** la **`---`**, iar proprietarul citește în continuare **`demo`**. Directorul părinte privat oprește ceilalți utilizatori obișnuiți înainte să ajungă la fișier. Pentru un raport partajat, verifică dreptul de traversare a directoarelor și testează accesul din contul cititorului vizat, într-un director de test autorizat.
+
+**Dacă modul diferă**, verifică prima comandă care a eșuat. Confirmă că **`stat`** este versiunea GNU și că ținta este fișierul **`report.txt`** abia creat. Începe într-un director temporar nou înainte să reîncerci.
+
 ## Proprietatea fișierelor și grupurile
 
 Pe lângă permisiuni, Linux păstrează informații despre proprietarul fiecărui fișier și director. Proprietatea stabilește ce utilizator și grup controlează fișierul.
 
 ### Proprietatea utilizatorului
 
-Utilizatorul care creează un fișier devine proprietarul lui. Proprietarul îl controlează și îi poate modifica permisiunile, îl poate redenumi, muta sau șterge. Comanda `chown` schimbă proprietarul unui fișier sau director.
+Utilizatorul care creează un fișier devine proprietarul acestuia. Proprietarul controlează în mod normal permisiunile fișierului. Redenumirea, mutarea și ștergerea intrărilor depind și de permisiunile directorului și de restricții precum bitul de ștergere restricționată. Consultă [ghidul GNU pentru modurile fișierelor](https://www.gnu.org/software/coreutils/manual/html_node/Mode-Structure.html). Comanda `chown` schimbă proprietarul unui fișier sau director.
 
 Sintaxa de bază pentru `chown` este:
 

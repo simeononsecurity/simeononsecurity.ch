@@ -3,7 +3,7 @@ title: "Linux bestandsrechten: Een uitgebreide gids"
 draft: false
 toc: true
 date: 2023-05-22
-lastmod: 2026-11-23
+lastmod: 2026-12-29
 description: "Beheers Linux bestandspermissies om een veilig bestandssysteem te garanderen met deze uitgebreide gids over eigendom, toegangscontrole en aanbevolen werkwijzen."
 tags: ["Linux bestandspermissies", "veilig bestandssysteem", "toegangscontrole", "eigendom", "gids voor bestandsrechten", "Linux beveiliging", "veiligheid van het bestandssysteem", "chmod commando", "chown commando", "controle van bestandsrechten", "Beginsel van de minste voorrechten", "regelnaleving", "GDPR", "HIPAA", "controle van bestandsrechten", "het documenteren van regelgeving", "systeemveiligheid", "netwerkbeveiliging", "encryptie", "gebruikersbeheer"]
 cover: "/img/cover/A_cartoon-style_image_depicting_a_locked_file_cabinet.webp"
@@ -65,13 +65,43 @@ Om lees-, schrijf- en uitvoerrechten toe te kennen aan de gebruiker, lees- en ui
 ```bash
 chmod 750 file.txt
 ```
+
+### Controleer gewijzigde rechten
+
+**Oefenbestand.** Je wilt een rapport dat de eigenaar mag lezen en schrijven, de groep alleen mag lezen en anderen niet mogen gebruiken. Gebruik een Linux-shell met GNU Coreutils en een beschrijfbare tijdelijke map. Voer de opdrachten uit met je gewone account. Ze maken een privémap en werken alleen op het oefenbestand.
+
+```bash
+(
+  lab=$(mktemp -d) || exit 1
+  printf '%s\n' demo > "$lab/report.txt" || exit 1
+  chmod 0644 "$lab/report.txt" || exit 1
+  stat -c '%a %A' "$lab/report.txt" || exit 1
+
+  chmod o-r "$lab/report.txt" || exit 1
+  stat -c '%a %A' "$lab/report.txt" || exit 1
+  cat "$lab/report.txt"
+)
+```
+
+**Verwachte uitvoer.** De [GNU-handleiding voor `stat`](https://www.gnu.org/software/coreutils/manual/html_node/stat-invocation.html) gebruikt **`%a`** voor de octale modus en **`%A`** voor de symbolische modus.
+
+```text
+644 -rw-r--r--
+640 -rw-r-----
+demo
+```
+
+**Controleer beide weergaven.** Het laatste drietal verandert van **`r--`** in **`---`** en de eigenaar leest nog steeds **`demo`**. De bovenliggende privémap verhindert dat andere gewone gebruikers het bestand bereiken. Controleer bij een gedeeld rapport de doorgangsrechten op de mappen en test de toegang met het beoogde lezersaccount in een goedgekeurde testmap.
+
+**Wijkt de modus af**, controleer dan de eerste opdracht die is mislukt. Bevestig dat **`stat`** de GNU-versie is en dat je het pas aangemaakte **`report.txt`** controleert. Gebruik bij een nieuwe poging een nieuwe tijdelijke map.
+
 ## Bestandseigendom en Groep
 
 Behalve bestandspermissies houdt Linux ook eigendomsinformatie bij voor elk bestand en elke map. Het eigendom bepaalt welke gebruiker en groep controle hebben over het bestand.
 
 ### Gebruikerseigendom
 
-De gebruiker die een bestand aanmaakt is de eigenaar ervan. De eigenaar heeft de volledige controle over het bestand, inclusief de mogelijkheid om de rechten te wijzigen, het bestand te hernoemen, te verplaatsen of te verwijderen. De `chown` wordt gebruikt om het eigendom van een bestand of map te veranderen.
+De gebruiker die het bestand aanmaakt, is de eigenaar. De eigenaar bepaalt doorgaans de bestandsmodus. Het hernoemen, verplaatsen en verwijderen van mapvermeldingen hangt ook af van maprechten en beperkingen zoals de sticky bit. Zie de [GNU-uitleg over bestandsmodi](https://www.gnu.org/software/coreutils/manual/html_node/Mode-Structure.html). De opdracht `chown` wijzigt de eigenaar van een bestand of map.
 
 De basissyntaxis voor het `chown` commando is:
 

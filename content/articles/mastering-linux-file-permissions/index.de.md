@@ -3,7 +3,7 @@ title: "Linux Dateiberechtigungen: Ein umfassender Leitfaden"
 draft: false
 toc: true
 date: 2023-05-22
-lastmod: 2026-11-23
+lastmod: 2026-12-29
 description: "Beherrschen Sie die Linux-Dateiberechtigungen, um ein sicheres Dateisystem zu gewährleisten - mit diesem umfassenden Leitfaden, der Besitzverhältnisse, Zugriffskontrolle und bewährte Verfahren behandelt."
 tags: ["Linux-Dateiberechtigungen", "sicheres Dateisystem", "Zugangskontrolle", "Eigentum", "Leitfaden zu Dateiberechtigungen", "Linux-Sicherheit", "Sicherheit des Dateisystems", "chmod-Befehl", "Chown-Befehl", "Überprüfung der Dateiberechtigungen", "Grundsatz des geringsten Rechtsanspruchs", "Einhaltung von Rechtsvorschriften", "GDPR", "HIPAA", "Audit der Dateiberechtigungen", "Dokumentationsvorschriften", "Systemsicherheit", "Netzwerksicherheit", "Verschlüsselung", "Benutzerverwaltung"]
 cover: "/img/cover/A_cartoon-style_image_depicting_a_locked_file_cabinet.webp"
@@ -65,13 +65,43 @@ Um dem Benutzer Lese-, Schreib- und Ausführungsrechte, der Gruppe Lese- und Aus
 ```bash
 chmod 750 file.txt
 ```
+
+### Eine Rechteänderung prüfen
+
+**Übungsdatei.** Der Eigentümer soll einen Bericht lesen und ändern dürfen. Die Gruppe soll ihn lesen dürfen, alle anderen erhalten keine Rechte. Nutze eine Linux-Shell mit GNU Coreutils und einem beschreibbaren temporären Verzeichnis. Führe die Befehle mit deinem normalen Konto aus. Sie erstellen ein privates Verzeichnis und betreffen nur die Übungsdatei.
+
+```bash
+(
+  lab=$(mktemp -d) || exit 1
+  printf '%s\n' demo > "$lab/report.txt" || exit 1
+  chmod 0644 "$lab/report.txt" || exit 1
+  stat -c '%a %A' "$lab/report.txt" || exit 1
+
+  chmod o-r "$lab/report.txt" || exit 1
+  stat -c '%a %A' "$lab/report.txt" || exit 1
+  cat "$lab/report.txt"
+)
+```
+
+**Erwartete Ausgabe.** Laut dem [GNU-Handbuch zu `stat`](https://www.gnu.org/software/coreutils/manual/html_node/stat-invocation.html) liefert **`%a`** den Modus in Oktalschreibweise und **`%A`** in symbolischer Schreibweise.
+
+```text
+644 -rw-r--r--
+640 -rw-r-----
+demo
+```
+
+**Prüfe beide Darstellungen.** Die letzte Dreiergruppe wechselt von **`r--`** zu **`---`**. Der Eigentümer liest weiterhin **`demo`**. Das private übergeordnete Verzeichnis versperrt anderen gewöhnlichen Konten den Zugriff auf die Datei. Prüfe bei einem gemeinsam genutzten Bericht das Suchrecht für die Verzeichnisse und teste den Zugriff mit dem vorgesehenen Lesekonto in einem freigegebenen Testverzeichnis.
+
+**Wenn der Modus abweicht**, prüfe den ersten fehlgeschlagenen Befehl. Stelle sicher, dass **`stat`** die GNU-Version und das Ziel die neu erstellte Datei **`report.txt`** ist. Beginne den nächsten Versuch in einem neuen temporären Verzeichnis.
+
 ## Dateibesitz und Gruppe
 
 Abgesehen von den Dateiberechtigungen verwaltet Linux auch Eigentumsinformationen für jede Datei und jedes Verzeichnis. Die Eigentümerschaft bestimmt, welcher Benutzer und welche Gruppe die Kontrolle über die Datei hat.
 
 ### Benutzer-Eigentümerschaft
 
-Der Benutzer, der eine Datei erstellt, ist ihr Eigentümer. Der Eigentümer hat die volle Kontrolle über die Datei, einschließlich der Möglichkeit, ihre Berechtigungen zu ändern, sie umzubenennen, zu verschieben oder zu löschen. Der `chown` wird verwendet, um den Eigentümer einer Datei oder eines Verzeichnisses zu ändern.
+Wer eine Datei erstellt, ist ihr Eigentümer. Der Eigentümer bestimmt normalerweise den Dateimodus. Das Umbenennen, Verschieben und Löschen von Verzeichniseinträgen hängt auch von Verzeichnisrechten und Einschränkungen wie dem Sticky-Bit ab. Siehe die [GNU-Anleitung zum Dateimodus](https://www.gnu.org/software/coreutils/manual/html_node/Mode-Structure.html). Der Befehl `chown` ändert den Eigentümer einer Datei oder eines Verzeichnisses.
 
 Die grundlegende Syntax für den Befehl `chown` Befehl ist:
 

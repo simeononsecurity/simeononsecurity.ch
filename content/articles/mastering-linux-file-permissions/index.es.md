@@ -3,7 +3,7 @@ title: "Permisos de archivos en Linux: Una guía completa"
 draft: false
 toc: true
 date: 2023-05-22
-lastmod: 2026-11-23
+lastmod: 2026-12-29
 description: "Domine los permisos de archivos de Linux para garantizar un sistema de archivos seguro con esta completa guía que abarca la propiedad, el control de acceso y las mejores prácticas."
 tags: ["Permisos de archivos en Linux", "sistema de archivos seguro", "control de acceso", "propiedad", "guía de permisos de archivos", "Seguridad en Linux", "seguridad del sistema de archivos", "comando chmod", "comando chown", "auditoría de permisos de archivos", "Principio del menor privilegio", "cumplimiento de la normativa", "GDPR", "HIPAA", "auditoría de permisos de archivos", "documentar la normativa", "seguridad del sistema", "seguridad de la red", "codificación", "gestión de usuarios"]
 cover: "/img/cover/A_cartoon-style_image_depicting_a_locked_file_cabinet.webp"
@@ -65,13 +65,43 @@ Para asignar permisos de lectura, escritura y ejecución al usuario, permisos de
 ```bash
 chmod 750 file.txt
 ```
+
+### Verifica un cambio de permisos
+
+**Archivo de práctica.** Quieres un informe con lectura y escritura para el propietario, lectura para el grupo y ningún permiso para los demás. Usa una terminal de Linux con GNU Coreutils y un directorio temporal con permiso de escritura. Ejecuta los comandos con tu cuenta habitual. Crean un directorio privado y solo actúan sobre el archivo de prueba.
+
+```bash
+(
+  lab=$(mktemp -d) || exit 1
+  printf '%s\n' demo > "$lab/report.txt" || exit 1
+  chmod 0644 "$lab/report.txt" || exit 1
+  stat -c '%a %A' "$lab/report.txt" || exit 1
+
+  chmod o-r "$lab/report.txt" || exit 1
+  stat -c '%a %A' "$lab/report.txt" || exit 1
+  cat "$lab/report.txt"
+)
+```
+
+**Salida esperada.** El [manual de `stat` de GNU](https://www.gnu.org/software/coreutils/manual/html_node/stat-invocation.html) define **`%a`** como el modo octal y **`%A`** como el modo simbólico.
+
+```text
+644 -rw-r--r--
+640 -rw-r-----
+demo
+```
+
+**Comprueba ambas representaciones.** El último trío de permisos cambia de **`r--`** a **`---`** y el propietario sigue leyendo **`demo`**. El directorio superior privado impide que otros usuarios sin privilegios lleguen al archivo. Para un informe compartido, verifica el permiso de atravesar los directorios y comprueba el acceso desde la cuenta lectora prevista en un directorio de pruebas autorizado.
+
+**Si el modo es distinto**, revisa el primer comando que falló. Confirma que **`stat`** corresponde a GNU y que el objetivo es el **`report.txt`** recién creado. Empieza en un directorio temporal nuevo antes de repetir la prueba.
+
 ## Propiedad y grupo de archivos
 
 Aparte de los permisos de fichero, Linux también mantiene información sobre la propiedad de cada fichero y directorio. La propiedad determina qué usuario y grupo tienen control sobre el fichero.
 
 ### Propiedad del Usuario
 
-El usuario que crea un fichero es su propietario. El propietario tiene control total sobre el fichero, incluyendo la capacidad de cambiar sus permisos, renombrarlo, moverlo o borrarlo. La dirección `chown` se utiliza para cambiar la propiedad de un archivo o directorio.
+El usuario que crea un archivo es su propietario. El propietario suele controlar el modo del archivo. Cambiar el nombre, mover o eliminar entradas también depende de los permisos del directorio y de restricciones como el bit de borrado restringido. Consulta la [guía de GNU de modos de archivo](https://www.gnu.org/software/coreutils/manual/html_node/Mode-Structure.html). El comando `chown` cambia el propietario de un archivo o directorio.
 
 La sintaxis básica del comando `chown` comando es:
 

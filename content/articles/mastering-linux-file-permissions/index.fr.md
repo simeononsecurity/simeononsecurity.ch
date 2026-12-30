@@ -3,7 +3,7 @@ title: "Permissions de fichiers sous Linux : Un guide complet"
 draft: false
 toc: true
 date: 2023-05-22
-lastmod: 2026-11-23
+lastmod: 2026-12-29
 description: "Maîtrisez les autorisations de fichiers Linux pour garantir un système de fichiers sécurisé grâce à ce guide complet couvrant la propriété, le contrôle d'accès et les meilleures pratiques."
 tags: ["autorisations de fichiers Linux", "système de fichiers sécurisé", "contrôle d'accès", "propriété", "guide des autorisations de fichiers", "sécurité Linux", "sécurité du système de fichiers", "commande chmod", "commande chown", "audit des autorisations de fichiers", "Principe du moindre privilège", "conformité réglementaire", "RGPD", "HIPAA", "audit des permissions de fichiers", "documentation des réglementations", "sécurité du système", "sécurité des réseaux", "chiffrement", "gestion des utilisateurs"]
 cover: "/img/cover/A_cartoon-style_image_depicting_a_locked_file_cabinet.webp"
@@ -65,13 +65,43 @@ Pour attribuer des autorisations de lecture, d'écriture et d'exécution à l'ut
 ```bash
 chmod 750 file.txt
 ```
+
+### Vérifier un changement de permissions
+
+**Fichier d’exercice.** Vous voulez donner au propriétaire la lecture et l’écriture d’un rapport, au groupe la lecture et aux autres aucun droit. Utilisez un terminal Linux avec GNU Coreutils et un répertoire temporaire accessible en écriture. Lancez les commandes avec votre compte habituel. Elles créent un répertoire privé et touchent uniquement au fichier d’exercice.
+
+```bash
+(
+  lab=$(mktemp -d) || exit 1
+  printf '%s\n' demo > "$lab/report.txt" || exit 1
+  chmod 0644 "$lab/report.txt" || exit 1
+  stat -c '%a %A' "$lab/report.txt" || exit 1
+
+  chmod o-r "$lab/report.txt" || exit 1
+  stat -c '%a %A' "$lab/report.txt" || exit 1
+  cat "$lab/report.txt"
+)
+```
+
+**Sortie attendue.** Le [manuel GNU de `stat`](https://www.gnu.org/software/coreutils/manual/html_node/stat-invocation.html) définit **`%a`** comme le mode octal et **`%A`** comme le mode symbolique.
+
+```text
+644 -rw-r--r--
+640 -rw-r-----
+demo
+```
+
+**Vérifiez les deux représentations.** Le dernier groupe de trois droits passe de **`r--`** à **`---`** et le propriétaire lit toujours **`demo`**. Le répertoire parent privé empêche les autres utilisateurs ordinaires d’atteindre le fichier. Pour un rapport partagé, vérifiez le droit de traverser les répertoires et testez l’accès avec le compte du lecteur prévu dans un répertoire de test autorisé.
+
+**Si le mode diffère**, examinez la première commande en échec. Vérifiez que **`stat`** correspond à la version GNU et que la cible est le **`report.txt`** que vous venez de créer. Recommencez dans un nouveau répertoire temporaire.
+
 ## Propriété et groupe de fichiers
 
 Outre les autorisations de fichiers, Linux conserve également des informations sur la propriété de chaque fichier et répertoire. La propriété détermine quel utilisateur et quel groupe ont le contrôle sur le fichier.
 
 ### Propriété de l'utilisateur
 
-L'utilisateur qui crée un fichier en est le propriétaire. Le propriétaire a le contrôle total du fichier, y compris la possibilité de modifier ses autorisations, de le renommer, de le déplacer ou de le supprimer. `chown` est utilisée pour modifier la propriété d'un fichier ou d'un répertoire.
+L’utilisateur qui crée un fichier en est le propriétaire. Le propriétaire contrôle normalement son mode. Le renommage, le déplacement et la suppression d’entrées dépendent aussi des droits du répertoire et des restrictions comme le bit de suppression restreinte. Consultez le [guide GNU des modes de fichiers](https://www.gnu.org/software/coreutils/manual/html_node/Mode-Structure.html). La commande `chown` change le propriétaire d’un fichier ou d’un répertoire.
 
 La syntaxe de base de la commande `chown` est :
 
