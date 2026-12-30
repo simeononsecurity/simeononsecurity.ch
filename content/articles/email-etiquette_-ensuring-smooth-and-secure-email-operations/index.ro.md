@@ -1,7 +1,7 @@
 ---
 title: "Stăpânirea etichetei în e-mail"
 date: 2024-02-14
-lastmod: 2026-11-12
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Îmbunătățește-ți schimburile profesionale și sigure cu aceste sfaturi de etichetă pentru e-mail."
@@ -237,6 +237,22 @@ Redirecționarea e-mailurilor fără permisiune poate încălca viața privată 
 * **Gândește-te la destinatari**: stabilește dacă au nevoie să vadă mesajul. Evită destinatarii inutili, care le aglomerează inboxul și pot expune informații confidențiale.
 
 Redirecționarea fără permisiune poate avea consecințe grave. Partajează comunicările prin e-mail cu grijă și respect.
+
+#### Comunică doar detaliile de livrare
+
+**Scenariu de exercițiu.** O conversație internă pentru comanda 104 include ora livrării, o listă de telefoane ale angajaților și un atașament cu prețuri. Responsabilul conversației aprobă comunicarea către furnizor doar a numărului comenzii, orei și locului. Folosește un editor de text local și o adresă fictivă. Păstrează mesajul netrimis.
+
+1. **Începe o ciornă nouă.** Omite destinatarii vechi, mesajele citate și atașamentul. Limitează ciorna la datele aprobate, conform [definiției NIST a privilegiului minim](https://csrc.nist.gov/glossary/term/least_privilege).
+2. **Scrie o cerere precisă.** Dă furnizorului numărul comenzii și stabilește un termen pentru confirmare.
+
+| Câmp din ciornă | Conținut așteptat |
+| --- | --- |
+| **Către** | `dispatch@vendor.invalid` |
+| **Subiect** | Confirmați livrarea comenzii 104 |
+| **Mesaj** | Confirmați până luni la 15:00 dacă livrați marți la 10:00 la rampa B. Ambele ore sunt locale la locul livrării. |
+| **Copie, copie ascunsă, atașamente și istoric citat** | Gol |
+
+**Verifică ciorna.** Compară adresa destinatarului și fiecare câmp cu tabelul. Asigură-te că lista angajaților și atașamentul cu prețuri lipsesc. Dacă destinatarul sau informațiile diferă, oprește-te și verifică aprobarea înainte de a revizui ciorna. Într-un client de e-mail real, extinde detaliile destinatarului pentru a citi adresa completă înainte să te bazezi pe numele afișat.
 
 ### Ignorarea sau întârzierea răspunsurilor
 

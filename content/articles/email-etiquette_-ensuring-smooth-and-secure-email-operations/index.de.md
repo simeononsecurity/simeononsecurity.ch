@@ -1,7 +1,7 @@
 ---
 title: "E-Mail-Etikette meistern"
 date: 2024-02-14
-lastmod: 2026-11-12
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Verbessern Sie Ihre sichere und professionelle E-Mail-Kommunikation mit diesen Etikette-Tipps."
@@ -237,6 +237,22 @@ E-Mails ohne Erlaubnis weiterzuleiten, kann die Privatsphäre verletzen und rech
 * **Prüfen Sie die Empfänger**: Überlegen Sie, ob diese Personen die Nachricht wirklich benötigen. Unnötige Weiterleitungen füllen Posteingänge und können vertrauliche Informationen offenlegen.
 
 Das Weiterleiten ohne Erlaubnis kann ernste Folgen haben. Gehen Sie beim Teilen von E-Mail-Kommunikation vorsichtig und respektvoll vor.
+
+#### Nur Lieferdetails weitergeben
+
+**Übungsszenario.** Ein interner Mailverlauf zur Bestellung 104 enthält einen Liefertermin, eine Liste mit Telefonnummern von Beschäftigten und einen Preisanhang. Die verantwortliche Person gibt für den Lieferanten nur Bestellnummer, Termin und Ort frei. Verwende einen lokalen Texteditor und eine erfundene Adresse. Versende den Übungsentwurf nicht.
+
+1. **Beginne einen neuen Entwurf.** Lass frühere Empfänger, zitierte Nachrichten und den Anhang weg. Beschränke den Entwurf gemäß der [NIST-Definition des Prinzips der geringsten Rechte](https://csrc.nist.gov/glossary/term/least_privilege) auf die freigegebenen Angaben.
+2. **Formuliere eine konkrete Bitte.** Nenne die Bestellnummer und setze eine klare Frist für die Bestätigung.
+
+| Feld im Entwurf | Erwarteter Inhalt |
+| --- | --- |
+| **An** | `dispatch@vendor.invalid` |
+| **Betreff** | Bitte Lieferung zu Bestellung 104 bestätigen |
+| **Nachricht** | Bitte bestätigen Sie bis Montag um 15:00 Uhr, ob Sie am Dienstag um 10:00 Uhr an Laderampe B liefern. Beide Uhrzeiten gelten am Lieferort. |
+| **Kopie, Blindkopie, Anhänge, zitierter Verlauf** | Leer |
+
+**Prüfe den Entwurf.** Vergleiche die Empfängeradresse und jedes Feld mit der Tabelle. Die Telefonliste und der Preisanhang müssen fehlen. Weichen Empfänger oder Umfang ab, halte an und kontrolliere die Freigabe vor jeder Änderung. Öffne in einem echten Mailprogramm den Empfängereintrag und lies die vollständige Adresse, bevor du dich auf den Anzeigenamen verlässt.
 
 ### Antworten nicht ignorieren oder verzögern
 

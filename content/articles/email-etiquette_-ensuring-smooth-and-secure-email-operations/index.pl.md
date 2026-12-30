@@ -1,7 +1,7 @@
 ---
 title: "Opanuj zasady etykiety e-mailowej"
 date: 2024-02-14
-lastmod: 2026-11-12
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Poznaj zasady etykiety, które pomagają prowadzić bezpieczną i profesjonalną korespondencję e-mail."
@@ -237,6 +237,22 @@ Przekazywanie e-maili bez pozwolenia może naruszyć prywatność i prowadzić d
 * **Przemyśl listę odbiorców**: zastanów się, czy naprawdę muszą zobaczyć wiadomość. Nie dodawaj zbędnych osób, ponieważ zapełnisz ich skrzynki i możesz ujawnić poufne informacje.
 
 Przekazywanie e-maili bez pozwolenia może mieć poważne konsekwencje. Udostępniaj korespondencję ostrożnie i z szacunkiem.
+
+#### Udostępnij tylko dane dostawy
+
+**Scenariusz ćwiczenia.** Wewnętrzny wątek o zamówieniu 104 zawiera termin dostawy, listę numerów telefonów pracowników i załącznik z cenami. Osoba odpowiedzialna za wątek zezwala przekazać dostawcy wyłącznie numer zamówienia, termin i miejsce. Użyj lokalnego edytora tekstu i fikcyjnego adresu. Nie wysyłaj wersji ćwiczeniowej.
+
+1. **Utwórz nową wiadomość roboczą.** Pomiń poprzednich odbiorców, cytowane wiadomości i załącznik. Ogranicz treść do zatwierdzonych danych zgodnie z [definicją zasady najmniejszych uprawnień NIST](https://csrc.nist.gov/glossary/term/least_privilege).
+2. **Napisz konkretną prośbę.** Podaj numer zamówienia i wyznacz termin potwierdzenia.
+
+| Pole wiadomości | Oczekiwana treść |
+| --- | --- |
+| **Do** | `dispatch@vendor.invalid` |
+| **Temat** | Potwierdzenie dostawy zamówienia 104 |
+| **Treść** | Proszę potwierdzić do poniedziałku do 15:00, czy dostawa dotrze we wtorek o 10:00 na rampę B. Obie godziny podano w czasie lokalnym miejsca dostawy. |
+| **Do wiadomości, ukryta kopia, załączniki i cytowana historia** | Puste |
+
+**Sprawdź wiadomość roboczą.** Porównaj adres odbiorcy i każde pole z tabelą. Upewnij się, że nie ma listy pracowników ani załącznika z cenami. Przy innym odbiorcy lub zakresie zatrzymaj się i sprawdź zgodę przed poprawieniem treści. W rzeczywistym kliencie poczty rozwiń wpis odbiorcy i przeczytaj pełny adres, zanim zaufasz wyświetlanej nazwie.
 
 ### Nie ignoruj odpowiedzi i nie zwlekaj z nimi
 

@@ -1,7 +1,7 @@
 ---
 title: "Maîtriser l’étiquette du courrier électronique"
 date: 2024-02-14
-lastmod: 2026-11-12
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Améliorez vos échanges professionnels et sécurisés grâce à ces conseils d’étiquette du courrier électronique."
@@ -237,6 +237,22 @@ Transférer des courriels sans obtenir l’autorisation de leur expéditeur peut
 * **Choisissez les destinataires avec soin** : vérifiez qu’ils ont besoin de lire le message. Un transfert inutile encombre leur boîte et peut exposer des renseignements confidentiels.
 
 Transférer des courriels sans permission peut avoir de graves conséquences. Faites preuve de prudence et de respect lorsque vous partagez des échanges.
+
+#### Communiquer uniquement les détails de livraison
+
+**Scénario d’exercice.** Un fil interne sur la commande 104 contient un créneau de livraison, une liste de numéros de téléphone du personnel et un tarif en pièce jointe. La personne responsable du fil autorise la communication au fournisseur de la référence, du créneau et du lieu uniquement. Utilisez un éditeur de texte local et une adresse fictive. Gardez le brouillon sans l’envoyer.
+
+1. **Créez un nouveau brouillon.** Écartez les anciens destinataires, les messages cités et la pièce jointe. Limitez le brouillon aux informations autorisées en suivant la [définition du moindre privilège du NIST](https://csrc.nist.gov/glossary/term/least_privilege).
+2. **Rédigez une demande précise.** Donnez le numéro de commande et fixez un délai de confirmation.
+
+| Champ du brouillon | Contenu attendu |
+| --- | --- |
+| **À** | `dispatch@vendor.invalid` |
+| **Objet** | Confirmer la livraison de la commande 104 |
+| **Message** | Merci de confirmer avant lundi à 15 h si vous livrerez mardi à 10 h au quai B. Les deux heures sont celles du lieu de livraison. |
+| **Cc, Cci, pièces jointes, historique cité** | Vide |
+
+**Vérifiez le brouillon.** Comparez l’adresse du destinataire et chaque champ avec le tableau. Assurez-vous que la liste du personnel et le fichier de tarifs sont absents. Si le destinataire ou le périmètre diffère, arrêtez-vous et vérifiez l’autorisation avant de réviser le brouillon. Dans un véritable client de messagerie, ouvrez la fiche du destinataire pour lire l’adresse complète avant de vous fier au nom affiché.
 
 ### Ignorer ou retarder les réponses
 

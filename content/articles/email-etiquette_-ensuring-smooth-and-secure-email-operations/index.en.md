@@ -1,7 +1,7 @@
 ---
 title: "Mastering Email Etiquette"
 date: 2024-02-14
-lastmod: 2026-10-11
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Elevate Your Email Game with Etiquette Tips for Secure, Professional Exchanges. Explore How!"
@@ -237,6 +237,22 @@ Forwarding emails without obtaining proper permission can lead to privacy breach
 * **Consider the recipients**: Think about whether the recipients of the forwarded email actually need to see it. Avoid forwarding emails to unnecessary recipients, as it can clutter their inboxes and potentially expose sensitive information.
 
 Remember, forwarding emails without permission can have serious consequences, so it is important to exercise caution and respect when sharing email communications.
+
+#### Share Only the Delivery Details
+
+**Practice scenario.** An internal thread for order 104 includes a delivery slot, an employee phone list, and a pricing attachment. The thread owner approves sharing only the order reference, slot, and location with the vendor. Use a local text editor and a fictional address. Keep the exercise unsent.
+
+1. **Start a new draft.** Leave the old recipients, quoted messages, and attachment behind. Limit the draft to the approved details in line with [NIST’s definition of least privilege](https://csrc.nist.gov/glossary/term/least_privilege).
+2. **Write a specific request.** Give the vendor the order number and ask for confirmation by a named deadline.
+
+| Draft field | Expected content |
+| --- | --- |
+| **To** | `dispatch@vendor.invalid` |
+| **Subject** | Confirm delivery for order 104 |
+| **Body** | Please confirm by Monday at 15:00 whether you will deliver to Dock B on Tuesday at 10:00. Both times are local to the delivery site. |
+| **Cc, Bcc, attachments, quoted history** | Empty |
+
+**Check the draft.** Compare the recipient address and each field with the table. Verify the employee list and pricing attachment are absent. If the recipient or scope differs, stop and check the approval before revising the draft. In a real mail client, expand the recipient chip to read the full address before relying on the display name.
 
 ### Ignoring or Delaying Responses
 

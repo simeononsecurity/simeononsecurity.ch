@@ -1,7 +1,7 @@
 ---
 title: "Dominar a etiqueta do e-mail"
 date: 2024-02-14
-lastmod: 2026-11-12
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Melhore suas trocas profissionais e seguras com estas dicas de etiqueta do e-mail."
@@ -237,6 +237,22 @@ Encaminhar e-mails sem permissão pode violar a privacidade e causar problemas l
 * **Considere os destinatários**: avalie se eles realmente precisam ver a mensagem. Evite destinatários desnecessários, pois isso enche as caixas de entrada e pode expor informações confidenciais.
 
 Encaminhar e-mails sem permissão pode ter consequências graves. Tenha cuidado e respeito ao compartilhar mensagens.
+
+#### Compartilhe apenas os dados da entrega
+
+**Cenário de prática.** Uma conversa interna sobre o pedido 104 contém o horário de entrega, uma lista de telefones de funcionários e um anexo com preços. A pessoa responsável autoriza compartilhar com o fornecedor só a referência, o horário e o local. Use um editor de texto local e um endereço fictício. Mantenha o rascunho sem enviar.
+
+1. **Crie um novo rascunho.** Deixe de fora os destinatários anteriores, as mensagens citadas e o anexo. Restrinja o rascunho aos dados aprovados conforme a [definição do NIST para privilégio mínimo](https://csrc.nist.gov/glossary/term/least_privilege).
+2. **Escreva um pedido específico.** Informe o número do pedido e estabeleça um prazo para a confirmação.
+
+| Campo do rascunho | Conteúdo esperado |
+| --- | --- |
+| **Para** | `dispatch@vendor.invalid` |
+| **Assunto** | Confirme a entrega do pedido 104 |
+| **Corpo** | Confirme até segunda-feira às 15:00 se a entrega será na terça-feira às 10:00 na doca B. Os dois horários são locais do ponto de entrega. |
+| **Cópia, cópia oculta, anexos e histórico citado** | Vazio |
+
+**Confira o rascunho.** Compare o endereço do destinatário e cada campo com a tabela. Confirme a ausência da lista de funcionários e do anexo com preços. Se o destinatário ou o escopo for diferente, pare e consulte a autorização antes de ajustar o rascunho. Em um aplicativo de e-mail real, abra os detalhes do destinatário para ler o endereço completo antes de confiar no nome exibido.
 
 ### Ignorar ou atrasar respostas
 

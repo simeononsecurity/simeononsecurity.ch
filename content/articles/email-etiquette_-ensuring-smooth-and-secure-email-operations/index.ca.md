@@ -1,7 +1,7 @@
 ---
 title: "Dominar l’etiqueta del correu electrònic"
 date: 2024-02-14
-lastmod: 2026-11-12
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Millora els intercanvis professionals i segurs amb aquests consells d’etiqueta del correu electrònic."
@@ -237,6 +237,22 @@ Reenviar correus sense el permís adequat pot vulnerar la privacitat i causar pr
 * **Tingues en compte els destinataris**: pensa si realment necessiten veure el correu. Evita destinataris innecessaris, que poden omplir les safates i exposar informació confidencial.
 
 Reenviar correus sense permís pot tenir conseqüències greus. Comparteix les comunicacions amb prudència i respecte.
+
+#### Comparteix només els detalls del lliurament
+
+**Cas de pràctica.** Un fil intern sobre la comanda 104 conté una franja de lliurament, una llista de telèfons del personal i un adjunt amb preus. La persona responsable del fil autoritza compartir amb el proveïdor només la referència, l’hora i el lloc. Fes servir un editor de text local i una adreça fictícia. Deixa l’exercici sense enviar.
+
+1. **Crea un esborrany nou.** Exclou els destinataris anteriors, els missatges citats i l’adjunt. Limita l’esborrany a les dades autoritzades seguint la [definició del NIST de privilegi mínim](https://csrc.nist.gov/glossary/term/least_privilege).
+2. **Escriu una petició concreta.** Indica el número de comanda i demana confirmació abans d’una hora límit concreta.
+
+| Camp de l’esborrany | Contingut esperat |
+| --- | --- |
+| **A** | `dispatch@vendor.invalid` |
+| **Assumpte** | Confirmeu el lliurament de la comanda 104 |
+| **Cos** | Confirmeu abans de dilluns a les 15:00 si lliurareu la comanda dimarts a les 10:00 al moll B. Totes dues hores són locals del lloc de lliurament. |
+| **Còpia, còpia oculta, adjunts i historial citat** | Buit |
+
+**Comprova l’esborrany.** Compara l’adreça del destinatari i cada camp amb la taula. Comprova que no hi hagi la llista del personal ni l’adjunt de preus. Si el destinatari o l’abast no coincideixen, atura’t i revisa l’autorització abans de modificar l’esborrany. En un client de correu real, desplega la fitxa del destinatari per llegir l’adreça completa abans de fiar-te del nom visible.
 
 ### Ignorar o endarrerir les respostes
 

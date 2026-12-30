@@ -1,7 +1,7 @@
 ---
 title: "Dominar la etiqueta del correo electrónico"
 date: 2024-02-14
-lastmod: 2026-11-12
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Mejora tus correos con consejos de etiqueta para intercambios seguros y profesionales. Aprende cómo hacerlo."
@@ -237,6 +237,22 @@ Reenviar mensajes sin permiso puede vulnerar la privacidad y causar problemas le
 * **Considera quién debe recibirlo**: piensa si las personas destinatarias necesitan ver el mensaje. Evita enviarlo a personas innecesarias, ya que puedes saturar sus bandejas de entrada y exponer información confidencial.
 
 Reenviar mensajes sin permiso puede tener consecuencias graves. Comparte las comunicaciones por correo con prudencia y respeto.
+
+#### Comparte solo los detalles de entrega
+
+**Caso de práctica.** Un hilo interno del pedido 104 incluye un turno de entrega, una lista de teléfonos del personal y un adjunto con precios. El responsable del hilo autoriza compartir con el proveedor solo la referencia, la hora y el lugar. Usa un editor de texto local y una dirección ficticia. Deja el ejercicio sin enviar.
+
+1. **Abre un borrador nuevo.** Omite los destinatarios anteriores, los mensajes citados y el adjunto. Limita el borrador a los datos autorizados siguiendo la [definición del NIST sobre el mínimo privilegio](https://csrc.nist.gov/glossary/term/least_privilege).
+2. **Escribe una petición concreta.** Indica el número de pedido y solicita confirmación antes de un plazo definido.
+
+| Campo del borrador | Contenido esperado |
+| --- | --- |
+| **Para** | `dispatch@vendor.invalid` |
+| **Asunto** | Confirme la entrega del pedido 104 |
+| **Cuerpo** | Confirme antes del lunes a las 15:00 si entregará el pedido el martes a las 10:00 en el muelle B. Ambas horas corresponden al lugar de entrega. |
+| **Copia, copia oculta, adjuntos e historial citado** | Vacío |
+
+**Revisa el borrador.** Compara la dirección del destinatario y cada campo con la tabla. Comprueba que no se incluyan la lista de empleados ni el adjunto con precios. Si el destinatario o el alcance difieren, detente y consulta la autorización antes de revisar el borrador. En un programa de correo real, abre la ficha del destinatario para leer la dirección completa antes de confiar en el nombre visible.
 
 ### Ignorar o retrasar las respuestas
 

@@ -1,7 +1,7 @@
 ---
 title: "Padroneggiare l’etichetta delle email"
 date: 2024-02-14
-lastmod: 2026-11-12
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Migliora gli scambi professionali e sicuri con questi consigli sull’etichetta delle email."
@@ -237,6 +237,22 @@ Inoltrare email senza il consenso dell’autore può violare la privacy e causar
 * **Valuta i destinatari**: verifica se hanno davvero bisogno di leggere il messaggio. Evita destinatari superflui, che intasano le caselle e potrebbero esporre informazioni riservate.
 
 Inoltrare email senza permesso può avere gravi conseguenze. Condividi le comunicazioni con prudenza e rispetto.
+
+#### Condividi solo i dettagli della consegna
+
+**Scenario di esercizio.** Uno scambio interno sull’ordine 104 contiene un orario di consegna, un elenco dei telefoni del personale e un allegato con i prezzi. Chi gestisce la conversazione autorizza a comunicare al fornitore solo riferimento, orario e luogo. Usa un editor di testo locale e un indirizzo fittizio. Lascia la bozza senza inviarla.
+
+1. **Crea una nuova bozza.** Escludi i destinatari precedenti, i messaggi citati e l’allegato. Limita la bozza ai dati autorizzati secondo la [definizione NIST del principio del minimo privilegio](https://csrc.nist.gov/glossary/term/least_privilege).
+2. **Scrivi una richiesta precisa.** Fornisci il numero dell’ordine e indica una scadenza per la conferma.
+
+| Campo della bozza | Contenuto previsto |
+| --- | --- |
+| **A** | `dispatch@vendor.invalid` |
+| **Oggetto** | Conferma della consegna per l’ordine 104 |
+| **Messaggio** | Confermate entro lunedì alle 15:00 se consegnerete martedì alle 10:00 alla baia di carico B. Entrambi gli orari sono locali al luogo di consegna. |
+| **Cc, Ccn, allegati e messaggi citati** | Vuoto |
+
+**Controlla la bozza.** Confronta l’indirizzo del destinatario e ogni campo con la tabella. Verifica l’assenza dell’elenco del personale e dell’allegato con i prezzi. Se destinatario o contenuti non corrispondono, fermati e controlla l’autorizzazione prima di rivedere la bozza. In un programma di posta, apri la scheda del destinatario per leggere l’indirizzo completo prima di fidarti del nome visualizzato.
 
 ### Ignorare o ritardare le risposte
 

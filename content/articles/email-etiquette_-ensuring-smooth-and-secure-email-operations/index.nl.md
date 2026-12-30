@@ -1,7 +1,7 @@
 ---
 title: "E-mailetiquette beheersen"
 date: 2024-02-14
-lastmod: 2026-11-12
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Verbeter veilige, professionele e-mailuitwisselingen met deze tips voor e-mailetiquette."
@@ -237,6 +237,22 @@ E-mails zonder toestemming doorsturen kan de privacy schenden en juridische prob
 * **Denk na over ontvangers**: hebben zij de e-mail echt nodig? Stuur niet door naar onnodige ontvangers, want dat maakt hun inbox voller en kan vertrouwelijke informatie blootleggen.
 
 E-mails zonder toestemming doorsturen kan ernstige gevolgen hebben. Deel e-mailcommunicatie voorzichtig en met respect.
+
+#### Deel alleen de leveringsgegevens
+
+**Oefensituatie.** Een interne mailreeks over bestelling 104 bevat een levertijd, een telefoonlijst van medewerkers en een bijlage met prijzen. De verantwoordelijke geeft toestemming om alleen de referentie, tijd en locatie met de leverancier te delen. Gebruik een lokale teksteditor en een fictief adres. Verzend de oefenversie niet.
+
+1. **Maak een nieuw concept.** Laat oude ontvangers, geciteerde berichten en de bijlage weg. Beperk het concept tot de goedgekeurde gegevens volgens de [NIST-definitie van minimale rechten](https://csrc.nist.gov/glossary/term/least_privilege).
+2. **Schrijf een concreet verzoek.** Geef de leverancier het bestelnummer en noem een termijn voor bevestiging.
+
+| Veld in het concept | Verwachte inhoud |
+| --- | --- |
+| **Aan** | `dispatch@vendor.invalid` |
+| **Onderwerp** | Bevestig de levering van bestelling 104 |
+| **Bericht** | Bevestig uiterlijk maandag 15:00 of u dinsdag om 10:00 bij laadperron B levert. Beide tijden zijn lokaal op de afleverlocatie. |
+| **Kopie, blinde kopie, bijlagen en geciteerde berichten** | Leeg |
+
+**Controleer het concept.** Vergelijk het adres van de ontvanger en elk veld met de tabel. Controleer of de medewerkerslijst en prijsbijlage ontbreken. Wijkt de ontvanger of de inhoud af, stop dan en controleer de toestemming voor je het concept aanpast. Open in een echt mailprogramma de ontvangergegevens om het volledige adres te zien voordat je op de weergavenaam afgaat.
 
 ### Reacties negeren of uitstellen
 
