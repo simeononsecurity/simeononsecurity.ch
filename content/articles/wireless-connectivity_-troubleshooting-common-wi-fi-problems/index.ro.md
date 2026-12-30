@@ -1,7 +1,7 @@
 ---
 title: "Rezolvă problemele Wi-Fi: soluții practice pentru defecțiuni obișnuite"
 date: 2024-03-13
-lastmod: 2026-11-11
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Rezolvă problemele Wi-Fi cu sfaturi pentru semnal mai bun, mai puține deconectări și securitate sporită."
@@ -20,7 +20,7 @@ coverAlt: "Depanarea problemelor Wi-Fi obișnuite"
 * Înțelegerea modului în care funcționează semnalele Wi-Fi te ajută să identifici și să rezolvi problemele de conectivitate.
 * Distanța, obstacolele și interferențele pot afecta puterea semnalului Wi-Fi.
 * Viteza redusă, deconectările frecvente și raza limitată sunt probleme obișnuite.
-* Repornirea routerului, actualizarea firmware-ului și schimbarea canalului Wi-Fi ajută la depanare.
+* Compară Ethernet si Wi-Fi in aceleasi conditii de test inainte de a reporni routerul, actualiza firmware-ul, schimba canalele sau inlocui echipamentul.
 * Parolele puternice, criptarea rețelei și dezactivarea accesului la distanță îți protejează datele.
 
 ## Înțelegerea semnalelor Wi-Fi
@@ -62,7 +62,7 @@ O conexiune Wi-Fi lentă poate afecta munca și activitățile online. Înțeleg
 
 **4. Firmware-ul învechit al routerului**: Firmware-ul vechi poate afecta performanța Wi-Fi. Verifică periodic actualizările și instalează-le.
 
-**5. Congestia canalelor**: Dacă mai multe routere din apropiere folosesc același canal, pot provoca interferențe și pot reduce viteza Wi-Fi. Alege un canal mai puțin aglomerat.
+**5. Congestia canalelor**: Routerele Wi-Fi functioneaza pe canale diferite. Rețelele apropiate care impart un canal concureaza pentru timpii de aer. Ruleaza comparatia dintre conexiunea cu cablu si cea fara fir de mai jos inainte de a testa un canal mai putin aglomerat.
 
 **6. Măsurile de securitate**: Criptarea rețelei, precum WPA2, ajută la prevenirea accesului neautorizat. Totuși, poate adăuga un anumit efort de procesare și poate afecta viteza. Folosește algoritmi puternici și păstrează un echilibru între securitate și performanță.
 
@@ -98,15 +98,26 @@ Pentru a rezolva o rază Wi-Fi limitată, înțelege mai întâi cauzele. **Pute
 
 {{< figure src="limited-range.webp" alt="Ilustrație: rază limitată" >}}
 
+### Compară Ethernet si Wi-Fi
+
+Foloseste **acelasi laptop si acelasi test de viteza a internetului** pe Ethernet si pe Wi-Fi. Aceasta comparatie te ajuta sa decizi daca trebuie sa investighezi conexiunea fara fir sau o parte a retelei pe care ambele conexiuni o impart.
+
+1. **Pastreaza conditiile de test neschimbate.** Testeaza intr-o fereastra scurta de timp. Intrerupe transferurile mari unde este posibil si pastreaza setarile VPN la fel. In testul de viteza, selecteaza manual un singur server de test si foloseste-l in mod constant. Inregistreaza numele serverului, ora, viteza de descarcare, viteza de incarcare si latenta pentru fiecare rulare.
+2. **Măsoară întâi conexiunea Ethernet.** Conectează laptopul la un port LAN al routerului cu un cablu funcțional. Dezactivează Wi-Fi și confirmă că laptopul folosește Ethernet. Notează viteza negociată a legăturii Ethernet, dacă dispozitivul o afișează. Rulează testul de trei ori.
+3. **Repeta pe Wi-Fi.** Deconectează cablul Ethernet. Conectează-te la retea ta Wi-Fi obisnuita in incaperea unde apare problema. Inregistreaza incaperea si banda Wi-Fi, daca este disponibila. Foloseste acelasi browser si acelasi server pentru inca trei rulari. Pentru probleme intermittentе, repeta ambele seturi de masuratori cand simptomele reapar.
+4. **Compară dispersia.** Compară rezultatul median si rezultatele cele mai mici si cele mai mari pentru fiecare conexiune. In **exemplul fictiv** de fata, rularile pe Ethernet au descarcari de **288, 295 si 301 Mbps**, iar rularile Wi-Fi pe 5 GHz, la doua incaperi distantă, au **42, 48 si 55 Mbps**. Retesteaza Wi-Fi in apropierea routerului inainte de a schimba o setare. Un rezultat mai bun acolo indreapta spre acoperire sau interferente de-a lungul caii initiale.
+
+Daca **ambele conexiuni sunt lente**, verifica traficul comun, o viteza scazuta a linkului Ethernet, probleme ale routerului sau modemului, sau o problema a serviciului de internet sau a serverului de test. Un test de viteza a internetului masoara intreaga cale si nu identifica o cauza anume. Daca **doar Wi-Fi este sistematic lent**, testeaza o singura modificare si repeta aceleasi masuratori. Pastreaza setarea anterioara daca modificarea inrautateste rezultatul.
+
 ### Repornirea routerului
 
-Repornirea routerului rezolvă adesea [problemele obișnuite de conexiune Wi-Fi](https://www.iplocation.net/troubleshooting-wireless-driver-issues-a-step-by-step-guide). Dacă ai probleme cu conexiunea wireless, încearcă acești pași:
+Un **restart al routerului** este o verificare de efectuat după punctul de referință. Dacă doar un dispozitiv are probleme, verificați și [driver-ul său wireless](https://www.iplocation.net/troubleshooting-wireless-driver-issues-a-step-by-step-guide). Folosiți următorii pași pentru a izola problema.
 
 1. **Oprește și repornește routerul**: Scoate-l din priză, așteaptă zece secunde și conectează-l din nou. Astfel, îl resetezi și poți elimina erorile temporare.
-2. **Verifică setările Wi-Fi**: Asigură-te că dispozitivul este conectat la rețeaua corectă. Uneori se conectează din greșeală la altă rețea sau la rețeaua unui vecin.
+2. **Verifica numele retelei Wi-Fi** in setarile dispozitivului tau. Dispozitivele se reconectează uneori la o retea salvata anterior. Revino la retea ta personala inainte de a rula alt test.
 3. **Apropie-te de router**: Astfel îmbunătățești puterea semnalului. Pereții, mobilierul și alte obstacole îl pot slăbi.
 4. **Actualizează firmware-ul routerului**: Instalează cea mai recentă versiune. Producătorii lansează actualizări pentru a corecta erori și a îmbunătăți performanța.
-5. **Schimbă canalul Wi-Fi**: Dacă rețelele din apropiere provoacă interferențe, selectează alt canal. Majoritatea routerelor oferă mai multe canale.
+5. **Testeaza un canal Wi-Fi diferit** daca comparatia dintre conexiunea cu cablu si cea fara fir indica o problema wireless si retelele apropiate concureaza pentru timpii de aer. Majoritatea routerele permitschimbarea canalelor.
 
 Depanarea Wi-Fi necesită o abordare sistematică și răbdare. Acești pași rezolvă adesea problemele obișnuite de conectivitate.
 

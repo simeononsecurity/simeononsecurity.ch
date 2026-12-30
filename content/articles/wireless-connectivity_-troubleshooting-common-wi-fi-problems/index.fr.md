@@ -1,7 +1,7 @@
 ---
 title: "Résoudre les problèmes de Wi-Fi : des solutions pratiques aux pannes courantes"
 date: 2024-03-13
-lastmod: 2026-11-11
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Résolvez les problèmes de Wi-Fi avec des conseils pour renforcer le signal, éviter les coupures et améliorer la sécurité."
@@ -20,7 +20,7 @@ Aujourd'hui, la connectivité sans fil fait partie intégrante de notre quotidie
 * Comprendre le fonctionnement des signaux Wi-Fi aide à diagnostiquer et corriger les problèmes de connexion.
 * La distance, les obstacles et les interférences peuvent affaiblir le signal Wi-Fi.
 * Une vitesse lente, des coupures fréquentes et une portée limitée sont des problèmes courants.
-* Redémarrer le routeur, mettre à jour son micrologiciel et changer de canal aide au dépannage.
+* Comparez Ethernet et Wi-Fi dans les mêmes conditions de test avant de redémarrer le routeur, de mettre à jour le micrologiciel, de changer de canal ou de remplacer du matériel.
 * Des mots de passe forts, le chiffrement du réseau et la désactivation de l'accès à distance protègent vos données.
 
 ## Comprendre les signaux Wi-Fi
@@ -62,7 +62,7 @@ Une connexion Wi-Fi lente gêne le travail et les activités en ligne. Comprendr
 
 **4. Micrologiciel du routeur obsolète** : Un micrologiciel ancien peut réduire les performances du Wi-Fi. Recherchez et installez régulièrement les mises à jour.
 
-**5. Congestion des canaux** : Si plusieurs routeurs voisins utilisent le même canal, ils provoquent des interférences et ralentissent le Wi-Fi. Choisissez un canal moins encombré.
+**5. Saturation des canaux** : Les routeurs Wi-Fi fonctionnent sur différents canaux. Les réseaux voisins partageant un canal se disputent le temps d'antenne. Effectuez la comparaison filaire/sans fil ci-dessous avant de tester un canal moins encombré.
 
 **6. Mesures de sécurité** : Le chiffrement réseau, comme WPA2, protège contre les accès non autorisés. Il peut aussi ajouter une charge et réduire légèrement la vitesse. Utilisez des algorithmes robustes tout en tenant compte des performances.
 
@@ -98,15 +98,26 @@ Pour résoudre un problème de portée limitée, commencez par en comprendre les
 
 {{< figure src="limited-range.webp" alt="Illustration : portée limitée" >}}
 
+### Comparer Ethernet et le Wi-Fi
+
+Utilisez le **même ordinateur portable et le même test de débit Internet** sur Ethernet et sur Wi-Fi. Cette comparaison vous aide à décider s'il faut examiner la connexion sans fil ou une partie du réseau partagée par les deux connexions.
+
+1. **Gardez les conditions de test fixes.** Testez dans une fenêtre de temps courte. Suspendez les gros transferts lorsque c'est possible et laissez les paramètres VPN inchangés. Dans le test de débit, sélectionnez manuellement un seul serveur de test et utilisez-le tout au long. Notez le nom du serveur, l'heure, la vitesse de téléchargement, la vitesse d'envoi et la latence pour chaque exécution.
+2. **Mesurez d'abord Ethernet.** Connectez l'ordinateur portable à un port LAN du routeur avec un câble dont vous savez qu'il fonctionne. Désactivez le Wi-Fi et confirmez que l'ordinateur utilise Ethernet. Notez la vitesse de liaison Ethernet négociée si votre appareil l'affiche. Exécutez le test trois fois.
+3. **Répétez sur Wi-Fi.** Débranchez Ethernet. Rejoignez votre réseau Wi-Fi habituel dans la pièce où le problème se produit. Notez la pièce et la bande Wi-Fi si elles sont disponibles. Utilisez le même navigateur et le même serveur pour trois exécutions supplémentaires. Pour les problèmes intermittents, répétez les deux séries lorsque le symptôme réapparaît.
+4. **Comparez la dispersion.** Comparez le résultat médian ainsi que les résultats les plus bas et les plus hauts pour chaque connexion. Dans cet **exemple fictif**, les exécutions de téléchargement Ethernet donnent **288, 295 et 301 Mbit/s**, et les exécutions Wi-Fi 5 GHz à deux pièces de distance donnent **42, 48 et 55 Mbit/s**. Retestez le Wi-Fi près du routeur avant de modifier un paramètre. Un meilleur résultat là-bas indique un problème de couverture ou d'interférences le long du chemin initial.
+
+Si **les deux connexions sont lentes**, vérifiez la présence d'un trafic partagé, un débit de liaison Ethernet faible, un problème de routeur ou de modem, ou un problème lié au service Internet ou au serveur de test. Un test de débit Internet mesure l'ensemble du chemin et ne permet pas d'identifier une cause exacte. Si **seul le Wi-Fi est régulièrement lent**, testez une modification unique et répétez les mêmes mesures. Conservez le paramètre précédent si la modification dégrade le résultat.
+
 ### Redémarrer le routeur
 
-Le redémarrage du routeur résout souvent les [problèmes courants de connexion Wi-Fi](https://www.iplocation.net/troubleshooting-wireless-driver-issues-a-step-by-step-guide). En cas de problème de connexion sans fil, essayez les étapes suivantes :
+Un **redémarrage du routeur** est une vérification supplémentaire après l'établissement de référence. Si un seul appareil rencontre des problèmes, vérifiez également son [pilote sans fil](https://www.iplocation.net/troubleshooting-wireless-driver-issues-a-step-by-step-guide). Suivez les étapes ci-dessous pour isoler le problème.
 
 1. **Éteindre puis rallumer le routeur** : Débranchez-le, attendez dix secondes puis rebranchez-le. Cela réinitialise l'appareil et peut effacer des problèmes temporaires.
-2. **Vérifier les paramètres Wi-Fi** : Vérifiez que votre appareil est connecté au bon réseau. Il peut parfois se connecter par erreur à un autre réseau ou à celui d'un voisin.
+2. **Vérifiez le nom du réseau Wi-Fi** dans les paramètres de votre appareil. Les appareils se reconnectent parfois à un réseau enregistré précédemment. Revenez à votre propre réseau avant de lancer un autre test.
 3. **Se rapprocher du routeur** : Vous améliorerez ainsi la puissance du signal. Les murs, les meubles et les autres obstacles peuvent l'affaiblir.
 4. **Mettre à jour le micrologiciel du routeur** : Installez la version la plus récente. Les fabricants publient des mises à jour pour corriger les erreurs et améliorer les performances.
-5. **Changer de canal Wi-Fi** : Si des réseaux voisins créent des interférences, sélectionnez un autre canal. La plupart des routeurs permettent de choisir entre plusieurs canaux.
+5. **Testez un canal Wi-Fi différent** si la comparaison filaire/Wi-Fi indique un problème sans fil et que des réseaux voisins se disputent le temps d'antenne. La plupart des routeurs permettent de changer de canal.
 
 Le dépannage Wi-Fi demande une approche méthodique et de la patience. Ces étapes résolvent souvent les problèmes courants.
 

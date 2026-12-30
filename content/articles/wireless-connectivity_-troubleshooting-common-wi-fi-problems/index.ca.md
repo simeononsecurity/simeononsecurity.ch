@@ -1,7 +1,7 @@
 ---
 title: "Resol els problemes de Wi-Fi: solucions pràctiques als errors habituals"
 date: 2024-03-13
-lastmod: 2026-11-11
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Resol problemes de Wi-Fi amb consells per millorar el senyal, reduir les desconnexions i reforçar la seguretat."
@@ -20,7 +20,7 @@ Avui, la connectivitat sense fil forma part de la nostra vida quotidiana. El Wi-
 * Entendre com funcionen els senyals Wi-Fi ajuda a diagnosticar i resoldre problemes de connexió.
 * La distància, els obstacles i les interferències afecten la intensitat del senyal Wi-Fi.
 * La velocitat baixa, les desconnexions freqüents i l'abast limitat són problemes habituals.
-* Reiniciar el router, actualitzar-ne el firmware i canviar el canal Wi-Fi ajuda a solucionar incidències.
+* Compareu Ethernet i Wi-Fi amb les mateixes condicions de prova abans de reiniciar el router, actualitzar el firmware, canviar de canal o substituir equips.
 * Les contrasenyes fortes, el xifratge de xarxa i la desactivació de l'accés remot protegeixen les dades.
 
 ## Entendre els senyals Wi-Fi
@@ -62,7 +62,7 @@ Una connexió Wi-Fi lenta pot dificultar la feina i altres activitats en línia.
 
 **4. Firmware del router obsolet**: Un firmware antic pot reduir el rendiment del Wi-Fi. Comprova regularment si hi ha actualitzacions i instal·la-les.
 
-**5. Congestió del canal**: Si diversos routers propers utilitzen el mateix canal, poden causar interferències i alentir el Wi-Fi. Tria un canal menys congestionat.
+**5. Congestió de canal**: els routers Wi-Fi funcionen en canals diferents. Les xarxes properes que comparteixen un canal competeixen per l'ús del medi. Executeu la comparació amb cable i sense fils de sota abans de provar un canal menys congestionat.
 
 **6. Mesures de seguretat**: El xifratge de xarxa, com ara WPA2, ajuda a impedir l'accés no autoritzat. També pot afegir càrrega i afectar la velocitat. Utilitza algorismes robustos i mantén un equilibri entre seguretat i rendiment.
 
@@ -98,15 +98,26 @@ Per solucionar un abast Wi-Fi limitat, primer identifica'n les causes. La **inte
 
 {{< figure src="limited-range.webp" alt="Il·lustració: abast limitat" >}}
 
+### Compareu Ethernet i Wi-Fi
+
+Feu servir el **mateix portàtil i mateix test de velocitat d'internet** per a Ethernet i Wi-Fi. Aquesta comparació us ajuda a decidir si cal investigar la connexió sense fils o una part de la xarxa que ambdues connexions comparteixen.
+
+1. **Manteniu les condicions de prova fixes.** Proveu dins d'una finestra curta. Pausau les transferències grans quan sigui possible i mantiu els ajustos de VPN iguals. Al test de velocitat, seleccioneu manualment un servidor de prova i utilitzeu-lo durant tota la sessió. Registreu el nom del servidor, l'hora, la velocitat de baixada, la velocitat de pujada i la latència de cada execució.
+2. **Mesureu primer Ethernet.** Connecteu el portàtil a un port LAN del router amb un cable que funcioni correctament. Desactiveu el Wi-Fi i confirmeu que el portàtil utilitza Ethernet. Registreu la velocitat d'enllaç Ethernet negociada si el vostre dispositiu la mostra. Executeu el test tres vegades.
+3. **Repetiu amb Wi-Fi.** Desconnecteu Ethernet. Us connecteu a la vostra xarxa Wi-Fi habitual a l'habitació on es produeix el problema. Registreu l'habitació i la banda Wi-Fi si està disponible. Utilitzeu el mateix navegador i servidor per a tres execucions més. Per a problemes intermitents, repetiu tots dos conjunts quan torni el símptoma.
+4. **Compareu la dispersió.** Compareu el resultat central i els resultats més baix i més alt de cada connexió. En aquest **exemple fictici**, les execucions de baixada per Ethernet són **288, 295 i 301 Mbps**, i les execucions de Wi-Fi de 5 GHz a dues habitacions de distància són **42, 48 i 55 Mbps**. Torneu a provar el Wi-Fi a prop del router abans de canviar cap ajust. Un resultat més fort allí apunta cap a la cobertura o la interferència al llarg del camí original.
+
+Si **ambdues connexions són lentes**, comproveu si hi ha trànsit compartit, una velocitat d'enllaç Ethernet baixa, un problema de router o mòdem, o un problema amb el servei d'internet o el servidor de prova. Un test de velocitat d'internet mesura tot el camí i no identifica una causa exacta. Si **només el Wi-Fi és lentament de manera constant**, proveu un canvi individual i repetiu les mateixes mesures. Mantiu l'ajust anterior si el canva empitjora el resultat.
+
 ### Reiniciar el router
 
-Reiniciar el router sovint resol [problemes habituals de connexió Wi-Fi](https://www.iplocation.net/troubleshooting-wireless-driver-issues-a-step-by-step-guide). Si tens problemes amb la connexió sense fil, prova aquests passos:
+Un **reinici del router** és una comprovació a fer després del punt de referència. Si només un dispositiu té problemes, comprova també el seu [controlador sense fils](https://www.iplocation.net/troubleshooting-wireless-driver-issues-a-step-by-step-guide). Fes servir els passos següents per aïllar el problema.
 
 1. **Apaga i encén el router**: Desendolla'l, espera deu segons i torna'l a endollar. Això el reinicia i pot eliminar errors temporals.
-2. **Comprova la configuració Wi-Fi**: Verifica que el dispositiu estigui connectat a la xarxa correcta. De vegades es connecta per error a una altra xarxa o a la d'un veí.
+2. **Comproveu el nom de la xarxa Wi-Fi** a la configuració del vostre dispositiu. De vegades, els dispositius es tornen a connectar a una xarxa desada prèviament. Torneu a la vostra xarxa abans d'executar un altre test.
 3. **Acosta't al router**: Així milloraràs la intensitat del senyal. Les parets, els mobles i altres obstacles el poden debilitar.
 4. **Actualitza el firmware del router**: Instal·la'n la versió més recent. Els fabricants publiquen actualitzacions per corregir errors i millorar el rendiment.
-5. **Canvia el canal Wi-Fi**: Si les xarxes properes provoquen interferències, selecciona un altre canal. La majoria de routers permeten triar entre diversos canals.
+5. **Proveu un canal Wi-Fi diferent** si la comparació entre cable i Wi-Fi apunta a un problema sense fils i les xarxes properes competeixen per l'ús del medi. La majoria de routers us deixen canviar de canal.
 
 Solucionar problemes de Wi-Fi requereix un procés metòdic i paciència. Sovint, aquests passos resolen les incidències habituals.
 

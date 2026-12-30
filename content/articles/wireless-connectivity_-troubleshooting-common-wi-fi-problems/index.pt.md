@@ -1,7 +1,7 @@
 ---
 title: "Resolva problemas de Wi-Fi: soluções práticas para falhas comuns"
 date: 2024-03-13
-lastmod: 2026-11-11
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Resolva problemas de Wi-Fi com dicas para melhorar o sinal, reduzir desconexões e reforçar a segurança."
@@ -20,7 +20,7 @@ Na era digital, a conectividade sem fio faz parte da vida cotidiana. O Wi-Fi con
 * Entender como os sinais Wi-Fi funcionam ajuda a diagnosticar e corrigir problemas de conexão.
 * Distância, obstáculos e interferência podem afetar a intensidade do sinal Wi-Fi.
 * Baixa velocidade, desconexões frequentes e alcance limitado são problemas comuns.
-* Reiniciar o roteador, atualizar o firmware e mudar o canal Wi-Fi ajuda a solucionar falhas.
+* Compare Ethernet e Wi-Fi nas mesmas condições de teste antes de reiniciar o roteador, atualizar o firmware, mudar canais ou substituir equipamentos.
 * Senhas fortes, criptografia de rede e acesso remoto desativado protegem seus dados.
 
 ## Entender os sinais Wi-Fi
@@ -62,7 +62,7 @@ Uma conexão Wi-Fi lenta pode prejudicar o trabalho e outras atividades online. 
 
 **4. Firmware desatualizado do roteador**: Firmware antigo pode prejudicar o Wi-Fi. Verifique se há atualizações e instale-as regularmente.
 
-**5. Congestionamento do canal**: Se vários roteadores próximos usam o mesmo canal, podem causar interferência e reduzir a velocidade. Escolha um canal menos congestionado.
+**5. Congestionamento de canal**: Os roteadores Wi-Fi operam em canais diferentes. Redes próximas que compartilham um canal competem pelo tempo de uso do ar. Faça a comparação com fio e sem fio abaixo antes de testar um canal menos congestionado.
 
 **6. Medidas de segurança**: A criptografia de rede, como WPA2, ajuda a impedir acesso não autorizado. Ela também pode exigir mais processamento e afetar a velocidade. Use algoritmos fortes e equilibre segurança e desempenho.
 
@@ -98,15 +98,26 @@ Para resolver o alcance limitado do Wi-Fi, entenda primeiro suas possíveis caus
 
 {{< figure src="limited-range.webp" alt="Ilustração: alcance limitado" >}}
 
+### Compare Ethernet e Wi-Fi
+
+Use o **mesmo notebook e o mesmo teste de velocidade de internet** no Ethernet e no Wi-Fi. Essa comparação ajuda você a decidir se deve investigar a conexão sem fio ou uma parte da rede compartilhada pelas duas conexões.
+
+1. **Mantenha as condições de teste fixas.** Teste dentro de um curto intervalo. Pause transferências grandes quando prático e mantenha as configurações de VPN iguais. No teste de velocidade, selecione manualmente um servidor de teste e use-o do início ao fim. Registre o nome do servidor, a hora, a velocidade de download, a velocidade de upload e a latência de cada execução.
+2. **Meça o Ethernet primeiro.** Conecte o notebook a uma porta LAN do roteador com um cabo sabidamente funcional. Desative o Wi-Fi e confirme que o notebook está usando o Ethernet. Registre a velocidade de link Ethernet negociada se o seu dispositivo a mostrar. Execute o teste três vezes.
+3. **Repita no Wi-Fi.** Desconecte o Ethernet. Conecte-se à sua rede Wi-Fi habitual no cômodo onde o problema ocorre. Registre o cômodo e a banda do Wi-Fi, se disponível. Use o mesmo navegador e o mesmo servidor para mais três execuções. Para problemas intermitentes, repita ambos os conjuntos quando o sintoma retornar.
+4. **Compare a dispersão.** Compare o resultado do meio e os resultados mais baixo e mais alto para cada conexão. Neste **exemplo fictício**, as execuções de download no Ethernet são **288, 295 e 301 Mbps**, e as execuções no Wi-Fi de 5 GHz a dois cômodos de distância são **42, 48 e 55 Mbps**. Repita o teste do Wi-Fi perto do roteador antes de mudar uma configuração. Um resultado melhor ali aponta para cobertura ou interferência ao longo do trajeto original.
+
+Se **ambas as conexões estiverem lentas**, verifique tráfego compartilhado, uma taxa de link Ethernet baixa, defeito no roteador ou no modem, ou um problema com o serviço de internet ou com o servidor de teste. Um teste de velocidade de internet mede todo o caminho e não identifica uma causa exata. Se **apenas o Wi-Fi estiver consistentemente lento**, teste uma única mudança e repita as mesmas medições. Mantenha a configuração anterior se a mudança piorar o resultado.
+
 ### Reiniciar o roteador
 
-Reiniciar o roteador costuma resolver [problemas comuns de conexão Wi-Fi](https://www.iplocation.net/troubleshooting-wireless-driver-issues-a-step-by-step-guide). Se a conexão sem fio estiver com problemas, siga estas etapas:
+Um **reinício do roteador** é uma verificação a fazer após o baseline. Se apenas um dispositivo estiver com problemas, verifique também o seu [driver wireless](https://www.iplocation.net/troubleshooting-wireless-driver-issues-a-step-by-step-guide). Use as etapas a seguir para isolar o problema.
 
 1. **Desligue e ligue o roteador**: Desconecte-o da tomada, espere dez segundos e conecte-o novamente. Isso reinicia o aparelho e pode eliminar falhas temporárias.
-2. **Verifique as configurações de Wi-Fi**: Confirme se o dispositivo está conectado à rede correta. Às vezes ele se conecta por engano a outra rede ou à rede de um vizinho.
+2. **Verifique o nome da rede Wi-Fi** nas configurações do seu dispositivo. Às vezes, os dispositivos reconectam a uma rede salva anteriormente. Volte para a sua própria rede antes de executar outro teste.
 3. **Aproxime-se do roteador**: Isso melhora a intensidade do sinal. Paredes, móveis e outros obstáculos podem enfraquecê-lo.
 4. **Atualize o firmware do roteador**: Instale a versão mais recente. Os fabricantes lançam atualizações para corrigir erros e melhorar o desempenho.
-5. **Mude o canal Wi-Fi**: Se redes próximas causarem interferência, escolha outro canal. A maioria dos roteadores permite alternar entre vários canais.
+5. **Teste um canal Wi-Fi diferente** se a comparação entre com fio e Wi-Fi indicar um problema sem fio e se redes próximas competirem pelo tempo de uso do ar. A maioria dos roteadores permite trocar de canal.
 
 Solucionar problemas de Wi-Fi exige uma abordagem sistemática e paciência. Muitas vezes, essas etapas resolvem as falhas comuns.
 

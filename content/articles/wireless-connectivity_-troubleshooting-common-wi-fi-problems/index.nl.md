@@ -1,7 +1,7 @@
 ---
 title: "Wi-Fi-problemen oplossen: praktische oplossingen voor veelvoorkomende storingen"
 date: 2024-03-13
-lastmod: 2026-11-11
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Los Wi-Fi-problemen op met tips voor een sterker signaal, minder onderbrekingen en betere beveiliging."
@@ -20,7 +20,7 @@ In het digitale tijdperk is draadloze verbinding een vast onderdeel van ons dage
 * Als je begrijpt hoe Wi-Fi-signalen werken, kun je verbindingsproblemen herkennen en oplossen.
 * Afstand, obstakels en interferentie beïnvloeden de sterkte van je Wi-Fi-signaal.
 * Lage snelheid, frequente onderbrekingen en beperkt bereik zijn veelvoorkomende problemen.
-* De router opnieuw starten, firmware bijwerken en het Wi-Fi-kanaal wijzigen helpen bij probleemoplossing.
+* Vergelijk Ethernet en Wi-Fi onder dezelfde testomstandigheden voordat u de router opnieuw opstart, de firmware bijwerkt, kanalen wijzigt of apparatuur vervangt.
 * Sterke wachtwoorden, netwerkversleuteling en uitgeschakelde toegang op afstand beschermen je gegevens.
 
 ## Wi-Fi-signalen begrijpen
@@ -62,7 +62,7 @@ Trage Wi-Fi kan werk en online activiteiten hinderen. Als je de oorzaken begrijp
 
 **4. Verouderde routerfirmware**: Verouderde firmware kan de Wi-Fi-prestaties verminderen. Controleer regelmatig op updates en installeer deze.
 
-**5. Kanaalcongestie**: Als meerdere routers in de buurt hetzelfde kanaal gebruiken, ontstaat interferentie en wordt Wi-Fi trager. Kies een minder druk kanaal.
+**5. Kanalcongestie**: Wi-Fi-routers werken op verschillende kanalen. Netwerken in de buurt die hetzelfde kanaal delen, concurrenten om zendtijd. Voer de hieronderstaande vergelijking tussen bekabeld en draadloos uit voordat u een minder gecongesteerd kanaal test.
 
 **6. Beveiligingsmaatregelen**: Netwerkversleuteling zoals WPA2 helpt ongeoorloofde toegang voorkomen. Versleuteling vraagt ook extra verwerking en kan de snelheid beïnvloeden. Gebruik sterke algoritmen en houd rekening met zowel beveiliging als snelheid.
 
@@ -98,15 +98,26 @@ Als je Wi-Fi-netwerk een beperkt bereik heeft, onderzoek dan eerst de oorzaken. 
 
 {{< figure src="limited-range.webp" alt="Illustratie: beperkt bereik" >}}
 
+### Vergelijk Ethernet en Wi-Fi
+
+Gebruik **dezelfde laptop en dezelfde internet-snelheidstest** op Ethernet en Wi-Fi. Deze vergelijking helpt u te beslissen of u de draadloze verbinding moet onderzoeken of een deel van het netwerk dat beide verbindingen delen.
+
+1. **Houd de testomstandigheden vast.** Test binnen een kort venster. Pauzeer waar mogelijk grote overdrachten en houd de VPN-instellingen hetzelfde. Selecteer in de snelheidstest handmatig één testserver en gebruik deze gedurende de hele test. Leg voor elke run de servernaam, het tijdstip, de downloadsnelheid, de uploadsnelheid en de latentie vast.
+2. **Meet eerst Ethernet.** Sluit de laptop aan op een LAN-poort van de router met een bekende, werkende kabel. Schakel Wi-Fi uit en bevestig dat de laptop Ethernet gebruikt. Leg de onderhandelde Ethernet-verbindingssnelheid vast als uw apparaat die weergeeft. Voer de test drie keer uit.
+3. **Herhaal op Wi-Fi.** Haal de Ethernet-kabel los. Maak verbinding met uw gebruikelijke Wi-Fi-netwerk in de kamer waar het probleem optreedt. Leg de kamer en het Wi-Fi-band vast, indien beschikbaar. Gebruik dezelfde browser en server voor nog drie runs. Herhaal bij intermittente problemen beide reeksen wanneer het symptoom terugkeert.
+4. **Vergelijk de spreiding.** Vergelijk het middelste resultaat en het laagste en hoogste resultaat voor elke verbinding. In dit **fictieve voorbeeld** zijn de Ethernet-downloadruns **288, 295 en 301 Mbps**, en zijn de runs op 5 GHz Wi-Fi twee kamers verder **42, 48 en 55 Mbps**. Test Wi-Fi opnieuw bij de router voordat u een instelling wijzigt. Een sterker resultaat daar wijst op dekking of storing langs het oorspronkelijke pad.
+
+Als **beide verbindingen traag zijn**, controleer op gedeeld verkeer, een lage Ethernet-verbindingssnelheid, router- of modemproblemen, of een probleem met de internetdienst of de testserver. Een internet-snelheidstest meet het volledige pad en identificeert geen exacte oorzaak. Als **alleen Wi-Fi consequent traag is**, test één enkele wijziging en herhaal dezelfde metingen. Houd de eerdere instelling aan als de wijziging het resultaat verslechtert.
+
 ### De router opnieuw starten
 
-De router opnieuw starten lost vaak [veelvoorkomende Wi-Fi-verbindingsproblemen](https://www.iplocation.net/troubleshooting-wireless-driver-issues-a-step-by-step-guide) op. Probeer deze stappen bij problemen met de draadloze verbinding:
+Een **routerherstart** is één controle na de basisopname. Als slechts één apparaat problemen heeft, controleer dan ook de [draadloze driver](https://www.iplocation.net/troubleshooting-wireless-driver-issues-a-step-by-step-guide). Gebruik de volgende stappen om het probleem te isoleren.
 
 1. **Zet de router uit en weer aan**: Haal de stekker uit het stopcontact, wacht tien seconden en sluit hem weer aan. Zo reset je de router en wis je tijdelijke storingen.
-2. **Controleer de Wi-Fi-instellingen**: Controleer of je apparaat met het juiste netwerk is verbonden. Soms maakt het per ongeluk verbinding met een ander netwerk of dat van een buur.
+2. **Controleer de naam van het Wi-Fi-netwerk** in de instellingen van uw apparaat. Apparaten maken soms verbinding met een eerder opgeslagen netwerk. Schakel terug naar uw eigen netwerk voordat u een andere test uitvoert.
 3. **Ga dichter bij de router staan**: Zo verbeter je de signaalsterkte. Muren, meubels en andere obstakels kunnen het signaal verzwakken.
 4. **Werk de routerfirmware bij**: Installeer de nieuwste versie. Fabrikanten brengen updates uit om fouten te verhelpen en prestaties te verbeteren.
-5. **Wijzig het Wi-Fi-kanaal**: Kies een ander kanaal als naburige netwerken interferentie veroorzaken. De meeste routers bieden meerdere kanalen.
+5. **Test een ander Wi-Fi-kanaal** als de vergelijking tussen bekabeld en Wi-Fi op een draadloos probleem wijst en netwerken in de buurt concurrentie om zendtijd hebben. De meeste routers laten u kanalen wisselen.
 
 Problemen met Wi-Fi oplossen vraagt om een systematische aanpak en geduld. Met deze stappen herstel je vaak een stabiele verbinding.
 

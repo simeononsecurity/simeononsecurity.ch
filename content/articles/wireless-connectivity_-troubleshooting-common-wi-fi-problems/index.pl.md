@@ -1,7 +1,7 @@
 ---
 title: "Rozwiązywanie problemów z Wi-Fi: praktyczne sposoby na typowe usterki"
 date: 2024-03-13
-lastmod: 2026-11-11
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Rozwiąż problemy z Wi-Fi dzięki wskazówkom dotyczącym sygnału, przerw w połączeniu i bezpieczeństwa."
@@ -20,7 +20,7 @@ W dzisiejszym cyfrowym świecie łączność bezprzewodowa jest częścią codzi
 * Zrozumienie działania sygnałów Wi-Fi pomaga diagnozować i rozwiązywać problemy z połączeniem.
 * Odległość, przeszkody i zakłócenia wpływają na siłę sygnału Wi-Fi.
 * Niska prędkość, częste rozłączenia i ograniczony zasięg to typowe problemy.
-* Ponowne uruchomienie routera, aktualizacja oprogramowania i zmiana kanału Wi-Fi pomagają w diagnozie.
+* Porównaj Ethernet i Wi-Fi w tych samych warunkach testowych przed ponownym uruchomieniem routera, aktualizacją oprogramowania układowego, zmianą kanałów lub wymianą sprzętu.
 * Silne hasła, szyfrowanie sieci i wyłączenie zdalnego dostępu chronią Twoje dane.
 
 ## Jak działają sygnały Wi-Fi
@@ -62,7 +62,7 @@ Niskie prędkości Wi-Fi utrudniają pracę i inne działania w sieci. Poznanie 
 
 **4. Nieaktualne oprogramowanie routera**: Stare oprogramowanie może obniżać wydajność Wi-Fi. Regularnie sprawdzaj dostępność aktualizacji i instaluj je.
 
-**5. Zatłoczenie kanału**: Jeśli pobliskie routery korzystają z tego samego kanału, powodują zakłócenia i obniżają prędkość Wi-Fi. Wybierz mniej zatłoczony kanał.
+**5. Zatłoczenie kanału**: Routery Wi-Fi działają na różnych kanałach. Sieci w pobliżu dzielące kanał rywalizują o czas nadawania. Przeprowadź porównanie przewodowego i bezprzewodowego poniżej przed testowaniem mniej zatłoczonego kanału.
 
 **6. Zabezpieczenia**: Szyfrowanie sieci, takie jak WPA2, pomaga chronić ją przed nieautoryzowanym dostępem. Może jednak wymagać dodatkowego przetwarzania i wpływać na prędkość. Używaj silnych algorytmów i zachowaj równowagę między bezpieczeństwem a wydajnością.
 
@@ -98,15 +98,26 @@ Aby rozwiązać problem ograniczonego zasięgu Wi-Fi, najpierw poznaj jego przyc
 
 {{< figure src="limited-range.webp" alt="Ilustracja: ograniczony zasięg" >}}
 
+### Porównaj Ethernet i Wi-Fi
+
+Użyj **tego samego laptopa i tego samego testu prędkości internetu** dla Ethernet i Wi-Fi. To porównanie pomoże Ci zdecydować, czy zbadać połączenie bezprzewodowe, czy część sieci współdzieloną przez oba połączenia.
+
+1. **Utrzymaj stałe warunki testowe.** Testuj w krótkim oknie czasowym. Wstrzymaj duże transfery tam, gdzie to możliwe, i utrzymaj te same ustawienia VPN. W teście prędkości ręcznie wybierz jeden serwer testowy i używaj go przez cały czas. Zapisz nazwę serwera, godzinę, prędkość pobierania, prędkość wysyłania i opóźnienie dla każdego przebiegu.
+2. **Zmierz Ethernet najpierw.** Podłącz laptopa do portu LAN w routerze za pomocą sprawdzonego kabla. Wyłącz Wi-Fi i potwierdź, że laptop używa Ethernet. Zapisz negocjowaną prędkość łącza Ethernet, jeśli Twoje urządzenie ją wyświetla. Uruchom test trzykrotnie.
+3. **Powtórz dla Wi-Fi.** Odłącz Ethernet. Dołącz do zwykłej sieci Wi-Fi w pomieszczeniu, gdzie występuje problem. Zapisz pomieszczenie i pasmo Wi-Fi, jeśli dostępne. Użyj tej samej przeglądarki i serwera dla trzech kolejnych przebiegów. W przypadku problemów intermittentnych powtórz obie serie, gdy objaw wróci.
+4. **Porównaj rozrzut.** Porównaj wynik środkowy oraz najniższy i najwyższy wynik dla każdego połączenia. W tym **fikcyjnym przykładzie** przebiegi pobierania przez Ethernet to **288, 295 i 301 Mbps**, a przebiegi Wi-Fi 5 GHz dwa pokoje dalej to **42, 48 i 55 Mbps**. Przetestuj ponownie Wi-Fi w pobliżu routera przed zmianą ustawienia. Lepszy wynik tam wskazuje na zasięg lub zakłócenia wzdłuż oryginalnej trasy.
+
+Jeśli **oba połączenia są wolne**, sprawdź współdzielony ruch, niską prędkość łącza Ethernet, usterkę routera lub modemu, lub problem z usługą internetową lub serwerem testowym. Test prędkości internetu mierzy całą trasę i nie identyfikuje dokładnej przyczyny. Jeśli **tylko Wi-Fi jest konsekwentnie wolne**, przetestuj jedną zmianę i powtórz te same pomiary. Zachowaj poprzednie ustawienie, jeśli zmiana pogorszy wynik.
+
 ### Ponowne uruchomienie routera
 
-Ponowne uruchomienie routera często rozwiązuje [typowe problemy z połączeniem Wi-Fi](https://www.iplocation.net/troubleshooting-wireless-driver-issues-a-step-by-step-guide). Jeśli połączenie bezprzewodowe nie działa prawidłowo, wykonaj te kroki:
+**Restart routera** to jedno z kontroli po ustaleniu punktu odniesienia. Jeśli problem występuje tylko na jednym urządzeniu, sprawdź również jego [sterownik bezprzewodowy](https://www.iplocation.net/troubleshooting-wireless-driver-issues-a-step-by-step-guide). Wykonaj poniższe kroki, aby zidentyfikować przyczynę problemu.
 
 1. **Wyłącz i włącz router**: Odłącz go od zasilania, odczekaj dziesięć sekund i podłącz ponownie. Zresetuje to router i może usunąć tymczasowe usterki.
-2. **Sprawdź ustawienia Wi-Fi**: Upewnij się, że urządzenie jest połączone z właściwą siecią. Czasem przez pomyłkę łączy się z inną siecią albo siecią sąsiada.
+2. **Sprawdź nazwę sieci Wi-Fi** w ustawieniach urządzenia. Urządzenia czasem ponownie łączą się z wcześniej zapisaną siecią. Przełącz z powrotem na własną sieć przed uruchomieniem kolejnego testu.
 3. **Podejdź bliżej routera**: Poprawisz w ten sposób siłę sygnału. Ściany, meble i inne przeszkody mogą go osłabiać.
 4. **Zaktualizuj oprogramowanie routera**: Zainstaluj najnowszą wersję. Producenci publikują aktualizacje, aby naprawiać błędy i poprawiać wydajność.
-5. **Zmień kanał Wi-Fi**: Jeśli pobliskie sieci powodują zakłócenia, wybierz inny kanał. Większość routerów oferuje kilka kanałów.
+5. **Wypróbuj inny kanał Wi-Fi**, jeśli porównanie przewodowego i bezprzewodowego wskazuje na problem bezprzewodowy, a sieci w pobliżu rywalizują o czas nadawania. Większość routerów pozwala przełączyć kanały.
 
 Rozwiązywanie problemów z Wi-Fi wymaga systematycznego podejścia i cierpliwości. Te kroki często pomagają przywrócić stabilne połączenie.
 

@@ -1,7 +1,7 @@
 ---
 title: "Soluciona problemas de Wi-Fi: arreglos prácticos para fallos comunes"
 date: 2024-03-13
-lastmod: 2026-11-11
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Resuelve problemas de Wi-Fi con consejos para mejorar la señal, evitar desconexiones y reforzar la seguridad."
@@ -20,7 +20,7 @@ En la vida digital actual, la conectividad inalámbrica forma parte de nuestro d
 * Entender cómo funcionan las señales Wi-Fi ayuda a diagnosticar y solucionar problemas de conexión.
 * La distancia, los obstáculos y las interferencias afectan a la intensidad de la señal Wi-Fi.
 * La baja velocidad, las desconexiones frecuentes y el alcance limitado son problemas habituales.
-* Reiniciar el router, actualizar el firmware y cambiar el canal Wi-Fi ayuda a diagnosticar fallos.
+* Compare Ethernet y Wi-Fi bajo las mismas condiciones de prueba antes de reiniciar el router, actualizar el firmware, cambiar canales o reemplazar equipos.
 * Las contraseñas seguras, el cifrado de red y la desactivación del acceso remoto protegen tus datos.
 
 ## Cómo funcionan las señales Wi-Fi
@@ -62,7 +62,7 @@ Una conexión Wi-Fi lenta puede dificultar el trabajo y otras actividades en lí
 
 **4. Firmware desactualizado del router**: El firmware antiguo afecta al rendimiento de Wi-Fi. Busca actualizaciones con regularidad e instálalas.
 
-**5. Congestión del canal**: Si varios routers cercanos usan el mismo canal, generan interferencias y reducen la velocidad. Cambia a un canal Wi-Fi menos saturado.
+**5. Congestión de canales**: Los routers Wi-Fi operan en canales diferentes. Las redes cercanas que comparten un canal compiten por el tiempo de aire. Ejecute la comparación cableada e inalámbrica que aparece abajo antes de probar un canal menos congestionado.
 
 **6. Medidas de seguridad**: El cifrado de red, como WPA2, protege frente a accesos no autorizados. También añade cierta carga y puede afectar a la velocidad. Usa algoritmos de cifrado sólidos y busca un equilibrio entre seguridad y rendimiento.
 
@@ -98,15 +98,26 @@ Para resolver un alcance limitado, primero identifica sus posibles causas. La **
 
 {{< figure src="limited-range.webp" alt="Ilustración: alcance limitado" >}}
 
+### Compare Ethernet y Wi-Fi
+
+Use la **misma laptop y la misma prueba de velocidad de internet** en Ethernet y Wi-Fi. Esta comparación le ayuda a decidir si investigar la conexión inalámbrica o una parte de la red que ambas conexiones comparten.
+
+1. **Mantenga fijas las condiciones de prueba.** Pruebe dentro de un periodo corto. Pause transferencias grandes cuando sea posible y mantenga iguales los ajustes de VPN. En la prueba de velocidad, seleccione manualmente un servidor de prueba y úselo durante toda la prueba. Registre el nombre del servidor, la hora, la velocidad de descarga, la velocidad de subida y la latencia de cada ejecución.
+2. **Mida Ethernet primero.** Conecte la laptop a un puerto LAN del router con un cable que funcione correctamente. Desactive el Wi-Fi y confirme que la laptop usa Ethernet. Registre la velocidad de enlace Ethernet negociada si su dispositivo la muestra. Ejecute la prueba tres veces.
+3. **Repita con Wi-Fi.** Desconecte Ethernet. Conéctese a su red Wi-Fi habitual en la habitación donde ocurre el problema. Registre la habitación y la banda de Wi-Fi si está disponible. Use el mismo navegador y servidor para otras tres ejecuciones. Para problemas intermitentes, repita ambos conjuntos cuando vuelva el síntoma.
+4. **Compare la dispersión.** Compare el resultado medio y los resultados más bajo y más alto de cada conexión. En este **ejemplo ficticio**, las descargas por Ethernet son **288, 295 y 301 Mbps**, y las ejecuciones de Wi-Fi de 5 GHz a dos habitaciones de distancia son **42, 48 y 55 Mbps**. Vuelva a probar el Wi-Fi cerca del router antes de cambiar un ajuste. Un resultado mejor allí apunta a cobertura o interferencia a lo largo de la ruta original.
+
+Si **ambas conexiones son lentas**, revise tráfico compartido, una velocidad de enlace Ethernet baja, problemas del router o del módem, o un problema con el servicio de internet o el servidor de prueba. Una prueba de velocidad de internet mide toda la ruta y no identifica una causa exacta. Si **solo el Wi-Fi es lentos de forma constante**, pruebe un único cambio y repita las mismas mediciones. Conserve el ajuste anterior si el cambio empeora el resultado.
+
 ### Reiniciar el router
 
-Reiniciar el router suele resolver [problemas comunes de conexión Wi-Fi](https://www.iplocation.net/troubleshooting-wireless-driver-issues-a-step-by-step-guide). Si tienes problemas con la conexión inalámbrica, prueba estos pasos:
+Un **reinicio del router** es una comprobación adicional después de la medición base. Si solo un dispositivo tiene problemas, compruebe también su [controlador inalámbrico](https://www.iplocation.net/troubleshooting-wireless-driver-issues-a-step-by-step-guide). Siga los pasos siguientes para aislar el problema.
 
 1. **Apaga y enciende el router**: Desenchúfalo, espera diez segundos y vuelve a conectarlo. Esto restablece el dispositivo y puede eliminar fallos temporales.
-2. **Comprueba los ajustes Wi-Fi**: Verifica que tu dispositivo esté conectado a la red correcta. A veces se conecta por error a otra red o a la de un vecino.
+2. **Revise el nombre de la red Wi-Fi** en los ajustes de su dispositivo. A veces los dispositivos se reconectan a una red guardada previamente. Vuelva a su propia red antes de ejecutar otra prueba.
 3. **Acércate al router**: Así mejorarás la señal. Las paredes, los muebles y otros obstáculos pueden debilitarla.
 4. **Actualiza el firmware del router**: Instala la versión más reciente. Los fabricantes publican actualizaciones para corregir errores y mejorar el rendimiento.
-5. **Cambia el canal Wi-Fi**: Si hay interferencias de redes cercanas, selecciona otro canal. La mayoría de los routers permiten cambiar entre varios canales.
+5. **Pruebe un canal de Wi-Fi diferente** si la comparación cableada e inalámbrica apunta a un problema inalámbrico y las redes cercanas compiten por el tiempo de aire. La mayoría de los routers le permite cambiar de canal.
 
 Para solucionar problemas de Wi-Fi, sigue un proceso ordenado y ten paciencia. Así puedes resolver muchos fallos de conexión.
 

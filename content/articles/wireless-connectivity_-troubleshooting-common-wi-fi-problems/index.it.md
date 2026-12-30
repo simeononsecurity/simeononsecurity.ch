@@ -1,7 +1,7 @@
 ---
 title: "Risolvi i problemi Wi-Fi: soluzioni pratiche ai guasti più comuni"
 date: 2024-03-13
-lastmod: 2026-11-11
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Risolvi i problemi Wi-Fi con consigli per migliorare il segnale, ridurre le disconnessioni e aumentare la sicurezza."
@@ -20,7 +20,7 @@ Nell'attuale era digitale, la connettività wireless è parte integrante della v
 * Capire come funzionano i segnali Wi-Fi aiuta a diagnosticare e risolvere i problemi di connessione.
 * Distanza, ostacoli e interferenze possono ridurre la potenza del segnale Wi-Fi.
 * Velocità ridotta, disconnessioni frequenti e portata limitata sono problemi comuni.
-* Riavviare il router, aggiornare il firmware e cambiare canale Wi-Fi aiuta a risolvere i guasti.
+* Confronta Ethernet e Wi-Fi nelle stesse condizioni di test prima di riavviare il router, aggiornare il firmware, cambiare canali o sostituire le attrezzature.
 * Password robuste, crittografia di rete e accesso remoto disabilitato proteggono i dati.
 
 ## Capire i segnali Wi-Fi
@@ -62,7 +62,7 @@ Una connessione Wi-Fi lenta ostacola il lavoro e le attività online. Conoscere 
 
 **4. Firmware del router obsoleto**: Un firmware datato può ridurre le prestazioni Wi-Fi. Controlla regolarmente la disponibilità di aggiornamenti e installali.
 
-**5. Congestione del canale**: Se diversi router vicini usano lo stesso canale, possono causare interferenze e rallentare il Wi-Fi. Scegli un canale meno affollato.
+**5. Congestione del canale**: i router Wi-Fi operano su canali diversi. Le reti vicine che condividono un canale competono per il tempo di trasmissione. Esegui il confronto tra connessione cablata e wireless qui sotto prima di testare un canale meno congestionato.
 
 **6. Misure di sicurezza**: La crittografia di rete, come WPA2, protegge dagli accessi non autorizzati. Può però introdurre un carico aggiuntivo e incidere sulla velocità. Usa algoritmi robusti e bilancia sicurezza e prestazioni.
 
@@ -98,15 +98,26 @@ Per affrontare una portata Wi-Fi limitata, è utile capirne le cause. La **poten
 
 {{< figure src="limited-range.webp" alt="Illustrazione: portata limitata" >}}
 
+### Confronta Ethernet e Wi-Fi
+
+Usa lo **stesso laptop e lo stesso test di velocità internet** su Ethernet e Wi-Fi. Questo confronto ti aiuta a decidere se approfondire la connessione wireless o una parte della rete condivisa da entrambe le connessioni.
+
+1. **Mantieni fissate le condizioni di test.** Esegui il test entro un breve intervallo. Sospendi i trasferimenti di grandi dimensioni dove possibile e mantieni invariate le impostazioni VPN. Nel test di velocità, seleziona manualmente un server di test e usalo per tutta la prova. Registra il nome del server, l'ora, la velocità di download, la velocità di upload e la latenza per ogni esecuzione.
+2. **Misura prima Ethernet.** Collega il laptop a una porta LAN del router con un cavo funzionante e verificato. Disattiva il Wi-Fi e conferma che il laptop usi Ethernet. Registra la velocità di collegamento Ethernet negoziata se il tuo dispositivo la mostra. Esegui il test tre volte.
+3. **Ripeti su Wi-Fi.** Scollega Ethernet. Connettiti alla tua rete Wi-Fi abituale nella stanza in cui si verifica il problema. Registra la stanza e la banda Wi-Fi, se disponibile. Usa lo stesso browser e lo stesso server per altre tre esecuzioni. Per problemi intermittenti, ripeti entrambi i set quando il sintomo riappare.
+4. **Confronta la dispersione.** Confronta il risultato centrale e quello più basso e più alto per ciascuna connessione. In questo **esempio fittizio**, le esecuzioni di download Ethernet sono **288, 295 e 301 Mbps**, mentre le esecuzioni Wi-Fi a 5 GHz a due stanze di distanza sono **42, 48 e 55 Mbps**. Rifai il test Wi-Fi vicino al router prima di modificare un'impostazione. Un risultato migliore lì indica copertura o interferenza lungo il percorso originale.
+
+Se **entrambe le connessioni sono lente**, verifica traffico condiviso, una velocità di collegamento Ethernet bassa, problemi del router o del modem, oppure un problema con il servizio internet o il server di test. Un test di velocità internet misura l'intero percorso e non identifica una causa esatta. Se **solo il Wi-Fi è costantemente lento**, testa una singola modifica e ripeti le stesse misurazioni. Mantieni l'impostazione precedente se la modifica peggiora il risultato.
+
 ### Riavviare il router
 
-Riavviare il router spesso risolve i [problemi comuni di connessione Wi-Fi](https://www.iplocation.net/troubleshooting-wireless-driver-issues-a-step-by-step-guide). Se la connessione wireless non funziona, prova questi passaggi:
+Un **riavvio del router** è un controllo da effettuare dopo il baseline. Se solo un dispositivo ha problemi, controlla anche il suo [driver wireless](https://www.iplocation.net/troubleshooting-wireless-driver-issues-a-step-by-step-guide). Usa i passaggi seguenti per isolare il problema.
 
 1. **Spegni e riaccendi il router**: Scollegalo dall'alimentazione, attendi dieci secondi e ricollegalo. Così si reimposta il dispositivo e si eliminano alcuni problemi temporanei.
-2. **Controlla le impostazioni Wi-Fi**: Verifica che il dispositivo sia collegato alla rete corretta. A volte si collega per errore a un'altra rete o a quella di un vicino.
+2. **Controlla il nome della rete Wi-Fi** nelle impostazioni del tuo dispositivo. I dispositivi a volte si riconnettono a una rete salvata in precedenza. Torna alla tua rete prima di eseguire un altro test.
 3. **Avvicinati al router**: Così migliori il segnale. Pareti, mobili e altri ostacoli possono indebolirlo.
 4. **Aggiorna il firmware del router**: Installa la versione più recente. I produttori rilasciano aggiornamenti per correggere errori e migliorare le prestazioni.
-5. **Cambia il canale Wi-Fi**: In caso di interferenze da reti vicine, seleziona un altro canale. La maggior parte dei router offre più canali tra cui scegliere.
+5. **Prova un canale Wi-Fi diverso** se il confronto tra connessione cablata e Wi-Fi indica un problema wireless e le reti vicine competono per il tempo di trasmissione. La maggior parte dei router consente di cambiare canale.
 
 Per risolvere i problemi Wi-Fi, procedi con metodo e pazienza. Spesso questi passaggi bastano a ripristinare una connessione stabile.
 

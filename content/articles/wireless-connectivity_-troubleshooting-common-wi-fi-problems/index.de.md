@@ -1,7 +1,7 @@
 ---
 title: "Wi-Fi-Probleme lösen: Praktische Hilfe bei häufigen Störungen"
 date: 2024-03-13
-lastmod: 2026-11-11
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Beheben Sie Wi-Fi-Probleme mit Tipps für bessere Signalstärke, weniger Abbrüche und mehr Sicherheit."
@@ -20,7 +20,7 @@ Im digitalen Alltag gehört die drahtlose Verbindung zu unserem Leben. Wi-Fi ver
 * Wenn Sie verstehen, wie Wi-Fi-Signale funktionieren, können Sie Verbindungsprobleme erkennen und beheben.
 * Entfernung, Hindernisse und Störungen beeinflussen die Stärke des Wi-Fi-Signals.
 * Langsames Wi-Fi, häufige Abbrüche und eine geringe Reichweite sind verbreitete Verbindungsprobleme.
-* Ein Router-Neustart, Firmware-Updates und ein anderer Wi-Fi-Kanal helfen bei der Fehlersuche.
+* Vergleichen Sie Ethernet und WLAN unter denselben Testbedingungen, bevor Sie den Router neu starten, die Firmware aktualisieren, Kanäle wechseln oder Ausrüstung austauschen.
 * Starke Passwörter, Netzwerkverschlüsselung und deaktivierter Fernzugriff schützen Ihr Wi-Fi-Netzwerk und Ihre Daten.
 
 ## Wi-Fi-Signale verstehen
@@ -62,7 +62,7 @@ Langsames Wi-Fi kann die Arbeit und andere Online-Aktivitäten behindern. Wenn S
 
 **4. Veraltete Router-Firmware**: Veraltete Firmware kann die Wi-Fi-Leistung beeinträchtigen. Suchen Sie regelmäßig nach Updates und installieren Sie diese.
 
-**5. Kanalüberlastung**: Nutzen mehrere Router in der Nähe denselben Kanal, entstehen Störungen und langsamere Verbindungen. Wechseln Sie zu einem weniger belegten Wi-Fi-Kanal.
+**5. Kanalüberlastung**: WLAN-Router arbeiten auf verschiedenen Kanälen. In der Nähe befindliche Netzwerke, die denselben Kanal nutzen, konkurrieren um Sendezeit. Führen Sie den folgenden Vergleich zwischen kabelgebundener Verbindung und WLAN durch, bevor Sie einen weniger überlasteten Kanal testen.
 
 **6. Sicherheitsmaßnahmen**: Netzwerkverschlüsselung wie WPA2 schützt vor unbefugtem Zugriff. Sie verursacht aber etwas zusätzlichen Aufwand und kann die Geschwindigkeit beeinflussen. Wählen Sie starke Verschlüsselung und achten Sie zugleich auf ausreichende Leistung.
 
@@ -98,15 +98,26 @@ Bei geringer Wi-Fi-Reichweite sollten Sie die möglichen Ursachen kennen. Die **
 
 {{< figure src="limited-range.webp" alt="Illustration: Begrenzte Reichweite" >}}
 
+### Ethernet und WLAN vergleichen
+
+Verwenden Sie für Ethernet und WLAN **dasselbe Notebook und denselben Internet-Geschwindigkeitstest**. Dieser Vergleich hilft Ihnen zu entscheiden, ob Sie die drahtlose Verbindung oder einen Teil des Netzwerks untersuchen sollten, den beide Verbindungen gemeinsam nutzen.
+
+1. **Halten Sie die Testbedingungen konstant.** Testen Sie innerhalb eines kurzen Zeitfensters. Unterbrechen Sie große Übertragungen, soweit praktikabel, und lassen Sie die VPN-Einstellungen unverändert. Wählen Sie im Geschwindigkeitstest manuell einen Testserver aus und verwenden Sie ihn durchgehend. Notieren Sie für jeden Durchlauf den Servernamen, die Uhrzeit, die Download-Geschwindigkeit, die Upload-Geschwindigkeit und die Latenz.
+2. **Messen Sie zuerst Ethernet.** Verbinden Sie das Notebook mit einem LAN-Anschluss am Router mit einem funktionierenden Kabel. Deaktivieren Sie WLAN und vergewissern Sie sich, dass das Notebook Ethernet verwendet. Notieren Sie die ausgehandelte Ethernet-Verbindungsgeschwindigkeit, falls Ihr Gerät sie anzeigt. Führen Sie den Test dreimal aus.
+3. **Wiederholen Sie es mit WLAN.** Ziehen Sie das Ethernet-Kabel ab. Verbinden Sie sich in dem Raum, in dem das Problem auftritt, mit Ihrem üblichen WLAN-Netzwerk. Notieren Sie den Raum und, falls verfügbar, das WLAN-Frequenzband. Verwenden Sie für drei weitere Durchläufe denselben Browser und denselben Server. Bei auftretenden bzw. intermittierenden Problemen wiederholen Sie beide Messreihen, sobald das Symptom erneut auftritt.
+4. **Vergleichen Sie die Streuung.** Vergleichen Sie für jede Verbindung den mittleren Wert sowie den niedrigsten und den höchsten Wert. In diesem **fiktiven Beispiel** sind die Ethernet-Download-Durchläufe **288, 295 und 301 Mbit/s**, und die WLAN-Durchläufe im 5-GHz-Band zwei Räume entfernt sind **42, 48 und 55 Mbit/s**. Testen Sie das WLAN in der Nähe des Routers erneut, bevor Sie eine Einstellung ändern. Ein besseres Ergebnis dort deutet auf Reichweite oder Störungen entlang des ursprünglichen Pfads hin.
+
+Wenn **beide Verbindungen langsam sind**, prüfen Sie auf gemeinsam genutzten Datenverkehr, eine niedrige Ethernet-Verbindungsrate, Störungen bei Router oder Modem oder ein Problem beim Internetdienst oder beim Testserver. Ein Internet-Geschwindigkeitstest misst den gesamten Pfad und ermittelt keine genaue Ursache. Wenn **nur WLAN durchgehend langsam ist**, testen Sie eine einzelne Änderung und wiederholen Sie dieselben Messungen. Behalten Sie die vorherige Einstellung bei, wenn die Änderung das Ergebnis verschlechtert.
+
 ### Router neu starten
 
-Ein Router-Neustart behebt oft [häufige Wi-Fi-Verbindungsprobleme](https://www.iplocation.net/troubleshooting-wireless-driver-issues-a-step-by-step-guide). Gehen Sie bei Problemen mit der drahtlosen Verbindung so vor:
+Ein **Router-Neustart** ist eine Überprüfung nach der Grundmessung. Wenn nur ein Gerät Probleme hat, überprüfen Sie auch dessen [WLAN-Treiber](https://www.iplocation.net/troubleshooting-wireless-driver-issues-a-step-by-step-guide). Führen Sie die folgenden Schritte aus, um das Problem einzugrenzen.
 
 1. **Router aus- und einschalten**: Ziehen Sie den Netzstecker, warten Sie zehn Sekunden und schließen Sie ihn wieder an. Dadurch wird der Router zurückgesetzt und vorübergehende Fehler können verschwinden.
-2. **Wi-Fi-Einstellungen prüfen**: Kontrollieren Sie, ob Ihr Gerät mit dem richtigen Netzwerk verbunden ist. Manchmal verbindet es sich versehentlich mit einem anderen oder dem Netzwerk eines Nachbarn.
+2. **Überprüfen Sie den WLAN-Netzwerknamen** in den Einstellungen Ihres Geräts. Geräte verbinden sich manchmal erneut mit einem zuvor gespeicherten Netzwerk. Wechseln Sie zu Ihrem eigenen Netzwerk zurück, bevor Sie einen weiteren Test ausführen.
 3. **Näher an den Router gehen**: So verbessern Sie den Empfang. Wände, Möbel und andere Hindernisse schwächen das Wi-Fi-Signal.
 4. **Router-Firmware aktualisieren**: Installieren Sie die aktuelle Version. Hersteller veröffentlichen damit Fehlerkorrekturen und Leistungsverbesserungen.
-5. **Wi-Fi-Kanal wechseln**: Bei Störungen durch benachbarte Netzwerke wählen Sie einen anderen Kanal. Die meisten Router bieten mehrere Kanäle zur Auswahl.
+5. **Testen Sie einen anderen WLAN-Kanal**, wenn der Vergleich zwischen kabelgebundener Verbindung und WLAN auf ein drahtloses Problem hindeutet und in der Nähe befindliche Netzwerke um Sendezeit konkurrieren. Die meisten Router ermöglichen einen Kanalwechsel.
 
 Gehen Sie bei der Fehlersuche systematisch und geduldig vor. So lassen sich viele Verbindungsprobleme beheben.
 
