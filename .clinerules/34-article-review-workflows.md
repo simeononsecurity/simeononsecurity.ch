@@ -146,6 +146,12 @@ and tool permissions.
   to distinct requirement IDs and approved descriptions, e.g.
   `{"audit-1": {"source-attribution": "Distinguish article text from notes"}}`.
   The coordinator verifies each row against local originals.
+- Check the exact request against the live tool schema before submission.
+  AgentRelay's reviewer profile currently limits `review_text` to 32,000
+  characters. Share identical article excerpts by reference and omit unrelated
+  fields. Keep complete required check values and supporting evidence under
+  rule 33. Record an explicit pre-acceptance rejection when the request exceeds
+  the limit.
 - Use text reviewer profiles. Supply observed browser, visual and source
   evidence from authorized checks as each role requires. Keep browser and render checks in the
   coordinator's workspace. Mark missing evidence `UNVERIFIED` when direct access

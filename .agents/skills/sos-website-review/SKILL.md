@@ -16,6 +16,11 @@ For a requested named preset, model-backed article review or review-and-revise l
 3. Before accepting a verdict, load each assigned skill, apply evidence checks and compare dispatched excerpts with each material claim under rule 32.
 4. For expired runs, keep original state and collect terminal receipts by job ID. Use receipts to target remaining reviews on the current revision.
 
+For figure reviews, attach a transcription of the delivered labels and credit,
+the actual image width, and the visible caption at the review viewport. For
+instruction audits, preflight the exact payload against the profile limit in
+rule 34. Reference repeated article excerpts while preserving full check values.
+
 ## Coordinate other site reviews
 
 Record the surface, revision or public observation time, routes or files, locale, expected behavior and edit scope. Assign only perspectives requested by the user or owning workflow. Match skills to claims or behavior.
