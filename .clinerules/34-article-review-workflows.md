@@ -135,6 +135,10 @@ and tool permissions.
 
 **Worker evidence**
 
+- Keep the run goal separate from each role's acceptance criteria. Give each
+  reviewer only the checks supported by their assigned evidence. For example,
+  a practitioner checks the recovery steps while the media reviewer checks
+  the figure at its rendered width.
 - Read exact role skill and applicable rules locally. Supply only approved
   extracts or summaries of needed procedures. Use continuous candidate passages
   with complete in-scope procedures and code fences, including unchanged lines
