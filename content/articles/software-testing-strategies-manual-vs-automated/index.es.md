@@ -1,7 +1,7 @@
 ---
 title: "Pruebas de software manuales frente a automatizadas: Elegir la estrategia adecuada"
 date: 2023-06-03
-lastmod: 2026-11-20
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Descubra las ventajas y desventajas de las pruebas de software manuales y automatizadas para tomar una decisión informada para su organización."
@@ -13,7 +13,7 @@ coverCaption: ""
 
 **Estrategias de pruebas de software: manuales y automatizadas**
 
-Las pruebas de software son un aspecto crucial del ciclo de vida de desarrollo de software (SDLC). Garantizan que el software cumpla las normas de calidad deseadas, funcione según lo previsto y esté libre de defectos. En lo que respecta a las pruebas, existen dos estrategias principales: **pruebas manuales** y **pruebas automatizadas**. Cada estrategia tiene sus ventajas y desventajas, y conocerlas puede ayudar a las organizaciones a tomar decisiones informadas sobre su enfoque de las pruebas.
+Las pruebas de software son un aspecto crucial del ciclo de vida de desarrollo de software (SDLC). Las pruebas comprueban si el software funciona como se espera, ayudan a evaluar su calidad frente a los requisitos y revelan defectos. En lo que respecta a las pruebas, existen dos estrategias principales: **pruebas manuales** y **pruebas automatizadas**. Cada estrategia tiene sus ventajas y desventajas, y conocerlas puede ayudar a las organizaciones a tomar decisiones informadas sobre su enfoque de las pruebas.
 
 
 ### Cómo elegir una estrategia
@@ -71,6 +71,31 @@ Empieza con un conjunto pequeño y repetible de pruebas de regresión. Deja las 
 2. **Adaptabilidad limitada**: Las pruebas automatizadas suelen diseñarse para validar funcionalidades y escenarios específicos. Adaptarlas para dar cabida a cambios frecuentes o a nuevas funciones puede resultar complicado y requerir modificaciones importantes.
 
 3. **Falsos positivos y negativos**: Las pruebas automatizadas son propensas a falsos positivos (informar de defectos que no son problemas reales) o falsos negativos (omitir defectos reales). Los guiones de pruebas necesitan actualizaciones y mantenimiento periódicos para evitar tales imprecisiones.
+
+## Comprueba la regla de envío
+
+**Caso de práctica.** Una caja de prueba cobra 5 dólares de envío cuando el subtotal es inferior a 50 dólares. A partir de 50 dólares, el envío es gratis. Usa Python 3 y una carpeta local nueva. El ejemplo usa centavos enteros y funciona sin tienda ni sistema de pago.
+
+1. **Guarda el ejemplo** como **`test_shipping.py`**.
+
+   ```python
+   import unittest
+
+
+   def shipping_cents(subtotal_cents):
+       return 0 if subtotal_cents >= 5000 else 500
+
+
+   class ShippingTest(unittest.TestCase):
+       def test_free_shipping_boundary(self):
+           for subtotal, expected in ((4999, 500), (5000, 0), (5001, 0)):
+               with self.subTest(subtotal=subtotal):
+                   self.assertEqual(shipping_cents(subtotal), expected)
+   ```
+
+2. **Ejecuta la prueba automatizada** desde la carpeta con **`python3 -m unittest -v test_shipping`**. Espera una prueba aprobada que cubra tres subtotales. Cambia temporalmente **`>=`** por **`>`** en la función de ejemplo y repite la prueba. Debe fallar con **`5000`** centavos. Restaura **`>=`** y comprueba que la prueba vuelve a pasar. Si no aparece el fallo esperado, revisa el módulo y el archivo que editaste. Consulta la [documentación de `unittest` de Python](https://docs.python.org/3/library/unittest.html) para la ejecución y las aserciones.
+
+3. **Conserva una comprobación manual de la interfaz.** Si hay una tienda de pruebas, abre la vista previa con un subtotal de 49,99 dólares y súbelo a 50,00. Antes del pago, el coste del envío y el total mostrado deberían actualizarse juntos. Si la prueba unitaria pasa pero la vista previa muestra la tarifa anterior, anota cómo reproducir el problema y revisa cómo la interfaz actualiza los importes. El resultado de la interfaz es ilustrativo.
 
 ______
 

@@ -1,7 +1,7 @@
 ---
 title: "Testarea manuală sau automatizată a software-ului: Alegerea strategiei potrivite"
 date: 2023-06-03
-lastmod: 2026-11-20
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Descoperiți avantajele și dezavantajele testării manuale și automate a software-ului pentru a lua o decizie informată pentru organizația dumneavoastră."
@@ -13,7 +13,7 @@ coverCaption: ""
 
 **Strategii de testare software: manuală sau automatizată**
 
-Testarea software-ului este un aspect crucial al ciclului de viață al dezvoltării software (SDLC). Acesta asigură faptul că software-ul îndeplinește standardele de calitate dorite, funcționează conform destinației și nu prezintă defecte. Când vine vorba de testare, există două strategii principale: **testarea manuală** și **testarea automatizată**. Fiecare strategie are avantajele și dezavantajele sale, iar înțelegerea acestora poate ajuta organizațiile să ia decizii în cunoștință de cauză cu privire la abordarea lor de testare.
+Testarea software-ului este un aspect crucial al ciclului de viață al dezvoltării software (SDLC). Testele verifică dacă programele se comportă conform așteptărilor, ajută la evaluarea calității față de cerințe și scot la iveală defecte. Când vine vorba de testare, există două strategii principale: **testarea manuală** și **testarea automatizată**. Fiecare strategie are avantajele și dezavantajele sale, iar înțelegerea acestora poate ajuta organizațiile să ia decizii în cunoștință de cauză cu privire la abordarea lor de testare.
 
 
 ### Alegerea strategiei
@@ -71,6 +71,31 @@ Testarea software-ului este un aspect crucial al ciclului de viață al dezvolt�
 2. **Adaptabilitate limitată**: Testele automatizate sunt de obicei concepute pentru a valida funcționalități și scenarii specifice. Adaptarea acestora pentru a se adapta la schimbările frecvente sau la noile caracteristici poate fi o provocare și poate necesita modificări semnificative.
 
 3. **Falsi pozitive/negative**: Testele automatizate sunt predispuse la falsuri pozitive (raportarea unor defecte care nu sunt probleme reale) sau la falsuri negative (ratarea unor defecte reale). Scripturile de testare au nevoie de actualizări regulate și de întreținere pentru a evita astfel de inexactități.
+
+## Verifică regula de livrare
+
+**Scenariu de exercițiu.** O casă de probă percepe 5 dolari pentru livrare sub un subtotal de 50 de dolari. De la 50 de dolari în sus, livrarea este gratuită. Folosește Python 3 și un dosar local nou. Exemplul calculează în cenți întregi și funcționează fără magazin sau serviciu de plată.
+
+1. **Salvează exemplul** ca **`test_shipping.py`**.
+
+   ```python
+   import unittest
+
+
+   def shipping_cents(subtotal_cents):
+       return 0 if subtotal_cents >= 5000 else 500
+
+
+   class ShippingTest(unittest.TestCase):
+       def test_free_shipping_boundary(self):
+           for subtotal, expected in ((4999, 500), (5000, 0), (5001, 0)):
+               with self.subTest(subtotal=subtotal):
+                   self.assertEqual(shipping_cents(subtotal), expected)
+   ```
+
+2. **Rulează verificarea automată** din dosar cu **`python3 -m unittest -v test_shipping`**. Te aștepți la un test reușit pentru trei subtotaluri. Înlocuiește temporar **`>=`** cu **`>`** în funcție și rulează din nou testul. Cazul cu **`5000`** de cenți ar trebui să eșueze. Pune **`>=`** la loc și confirmă că testul reușește iar. Dacă nu apare eșecul așteptat, verifică modulul și fișierul modificat. [Documentația Python pentru `unittest`](https://docs.python.org/3/library/unittest.html) descrie rularea testelor și aserțiunile.
+
+3. **Verifică interfața și manual.** Dacă ai un magazin de test, deschide previzualizarea la un subtotal de 49,99 dolari și mărește-l la 50,00. Înainte de plată, tariful de livrare și totalul afișat ar trebui să se actualizeze împreună. Dacă testul unitar reușește, dar previzualizarea arată tariful vechi, notează pașii de reproducere și verifică actualizarea sumelor din interfață. Rezultatul interfeței este ilustrativ.
 
 ______
 

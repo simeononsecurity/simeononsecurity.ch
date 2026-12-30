@@ -1,7 +1,7 @@
 ---
 title: "Test del software manuale o automatizzato: Scegliere la strategia giusta"
 date: 2023-06-03
-lastmod: 2026-11-20
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Scoprite i vantaggi e gli svantaggi dei test software manuali e automatizzati per prendere una decisione consapevole per la vostra organizzazione."
@@ -13,7 +13,7 @@ coverCaption: ""
 
 **Strategie di test del software: Manuale e automatizzato**
 
-Il test del software è un aspetto cruciale del ciclo di vita dello sviluppo del software (SDLC). Assicura che il software soddisfi gli standard di qualità desiderati, funzioni come previsto e sia privo di difetti. Quando si parla di test, esistono due strategie principali: **il test manuale** e **il test automatizzato**. Ciascuna strategia presenta vantaggi e svantaggi e la loro comprensione può aiutare le organizzazioni a prendere decisioni informate sul loro approccio ai test.
+Il test del software è un aspetto cruciale del ciclo di vita dello sviluppo del software (SDLC). I test verificano il comportamento atteso del software, aiutano a valutarne la qualità rispetto ai requisiti e fanno emergere i difetti. Quando si parla di test, esistono due strategie principali: **il test manuale** e **il test automatizzato**. Ciascuna strategia presenta vantaggi e svantaggi e la loro comprensione può aiutare le organizzazioni a prendere decisioni informate sul loro approccio ai test.
 
 
 ### Scegliere una strategia
@@ -71,6 +71,31 @@ Il **test automatizzato** prevede l'utilizzo di strumenti e script specializzati
 2. **Limitata adattabilità**: I test automatizzati sono in genere progettati per convalidare funzionalità e scenari specifici. Adattarli per adattarli a cambiamenti frequenti o a nuove funzionalità può essere impegnativo e può richiedere modifiche significative.
 
 3. **Falsi positivi/negativi**: I test automatizzati sono soggetti a falsi positivi (segnalazione di difetti che non sono problemi reali) o falsi negativi (mancanza di difetti reali). Gli script di test necessitano di aggiornamenti e manutenzione regolari per evitare tali imprecisioni.
+
+## Verifica la regola di spedizione
+
+**Scenario di esercizio.** Una cassa di prova addebita 5 dollari per la spedizione con un subtotale inferiore a 50 dollari. Da 50 dollari in su la spedizione è gratuita. Usa Python 3 e una cartella locale nuova. L’esempio usa centesimi interi e funziona senza negozio o sistema di pagamento.
+
+1. **Salva l’esempio** come **`test_shipping.py`**.
+
+   ```python
+   import unittest
+
+
+   def shipping_cents(subtotal_cents):
+       return 0 if subtotal_cents >= 5000 else 500
+
+
+   class ShippingTest(unittest.TestCase):
+       def test_free_shipping_boundary(self):
+           for subtotal, expected in ((4999, 500), (5000, 0), (5001, 0)):
+               with self.subTest(subtotal=subtotal):
+                   self.assertEqual(shipping_cents(subtotal), expected)
+   ```
+
+2. **Avvia la verifica automatica** dalla cartella con **`python3 -m unittest -v test_shipping`**. È previsto un test superato su tre subtotali. Sostituisci temporaneamente **`>=`** con **`>`** nella funzione e ripeti il test. Il caso con **`5000`** centesimi deve fallire. Ripristina **`>=`** e verifica che il test torni a passare. Se l’errore previsto non si presenta, controlla il modulo e il file modificato. La [documentazione di `unittest` per Python](https://docs.python.org/3/library/unittest.html) spiega l’esecuzione e le asserzioni.
+
+3. **Mantieni un controllo manuale dell’interfaccia.** Se esiste un negozio di prova, apri l’anteprima con un subtotale di 49,99 dollari e alzalo a 50,00. Il costo di spedizione e il totale visualizzato dovrebbero aggiornarsi insieme prima del pagamento. Se il test unitario passa ma compare ancora la vecchia tariffa, annota come riprodurre il problema e verifica come l’interfaccia aggiorna i totali. Il risultato dell’interfaccia è illustrativo.
 
 ______
 

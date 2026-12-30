@@ -1,7 +1,7 @@
 ---
 title: "Estratègies de proves de programari: manuals i automatitzades"
 date: 2023-06-03
-lastmod: 2026-11-20
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Compara els avantatges i els inconvenients de les proves manuals i automatitzades per triar l’estratègia adequada."
@@ -13,7 +13,7 @@ coverCaption: ""
 
 **Estratègies de proves de programari: manuals o automatitzades**
 
-Les proves de programari són una part essencial del cicle de vida del desenvolupament de programari (SDLC). Comproven si el programari compleix els estàndards de qualitat, funciona com s’espera i no té defectes. Hi ha dues estratègies principals: **les proves manuals** i **les automatitzades**. Cadascuna té avantatges i limitacions.
+Les proves de programari són una part essencial del cicle de vida del desenvolupament de programari (SDLC). Les proves comproven si el programari es comporta com s’espera, ajuden a avaluar-ne la qualitat segons els requisits i revelen defectes. Hi ha dues estratègies principals: **les proves manuals** i **les automatitzades**. Cadascuna té avantatges i limitacions.
 
 ### Com triar una estratègia
 
@@ -62,6 +62,31 @@ Comença amb un conjunt petit i repetible de proves de regressió. Deixa les pro
 1. **Inversió inicial elevada**: cal invertir en eines, infraestructura i personal qualificat. Configurar i mantenir els marcs d’automatització també requereix temps i diners.
 2. **Adaptabilitat limitada**: les proves solen validar funcions i escenaris concrets. Adaptar-les a canvis freqüents o noves funcions pot exigir modificacions importants.
 3. **Falsos positius i negatius**: una prova pot informar d’un defecte inexistent o no detectar-ne un de real. Actualitza i mantén els scripts amb regularitat per reduir aquestes imprecisions.
+
+## Comprova la regla d’enviament
+
+**Cas de pràctica.** Una caixa de prova cobra 5 dòlars d’enviament si el subtotal és inferior a 50 dòlars. A partir de 50 dòlars, l’enviament és gratuït. Fes servir Python 3 i una carpeta local nova. L’exemple utilitza cèntims enters i funciona sense botiga ni sistema de pagament.
+
+1. **Desa l’exemple** amb el nom **`test_shipping.py`**.
+
+   ```python
+   import unittest
+
+
+   def shipping_cents(subtotal_cents):
+       return 0 if subtotal_cents >= 5000 else 500
+
+
+   class ShippingTest(unittest.TestCase):
+       def test_free_shipping_boundary(self):
+           for subtotal, expected in ((4999, 500), (5000, 0), (5001, 0)):
+               with self.subTest(subtotal=subtotal):
+                   self.assertEqual(shipping_cents(subtotal), expected)
+   ```
+
+2. **Executa la prova automatitzada** des de la carpeta amb **`python3 -m unittest -v test_shipping`**. Espera una prova superada que cobreixi tres subtotals. Canvia temporalment **`>=`** per **`>`** a la funció d’exemple, repeteix la prova i comprova que falla amb **`5000`** cèntims. Restaura **`>=`** i comprova que torna a passar. Si no apareix la fallada esperada, revisa el mòdul i el fitxer que has editat. Consulta la [documentació de `unittest` de Python](https://docs.python.org/3/library/unittest.html) per a l’execució i les assercions.
+
+3. **Mantén una comprovació manual de la interfície.** Si hi ha una botiga de proves, obre la previsualització amb un subtotal de 49,99 dòlars i apuja’l a 50,00. Abans del pagament, espera que el cost d’enviament i el total mostrat s’actualitzin alhora. Si la prova unitària passa però la previsualització conserva el cost anterior, anota els passos per reproduir-ho i revisa com s’actualitzen els totals. El resultat de la interfície és il·lustratiu.
 
 ______
 

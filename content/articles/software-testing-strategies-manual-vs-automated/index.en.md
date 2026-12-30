@@ -1,7 +1,7 @@
 ---
 title: "Manual vs. Automated Software Testing"
 date: 2023-06-03
-lastmod: 2026-10-11
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Discover the advantages and disadvantages of manual and automated software testing to make an informed decision for your organization."
@@ -13,7 +13,7 @@ coverCaption: ""
 
 **Software Testing Strategies: Manual vs. Automated**
 
-Software testing is a crucial aspect of the software development life cycle (SDLC). It ensures that the software meets the desired quality standards, functions as intended, and is free from defects. When it comes to testing, there are two primary strategies: **manual testing** and **automated testing**. Each strategy has its advantages and disadvantages, and understanding them can help organizations make informed decisions about their testing approach.
+Software testing is a crucial aspect of the software development life cycle (SDLC). Testing checks whether software behaves as intended, helps assess quality against requirements, and reveals defects. When it comes to testing, there are two primary strategies: **manual testing** and **automated testing**. Each strategy has its advantages and disadvantages, and understanding them can help organizations make informed decisions about their testing approach.
 
 ### Choosing a strategy
 
@@ -70,6 +70,31 @@ Start with a small repeatable regression set. Keep exploratory and usability che
 2. **Limited Adaptability**: Automated tests are typically designed to validate specific functionalities and scenarios. Adapting them to accommodate frequent changes or new features can be challenging and may require significant modifications.
 
 3. **False Positives/Negatives**: Automated tests are prone to false positives (reporting defects that aren't actual issues) or false negatives (missing actual defects). Test scripts need regular updates and maintenance to avoid such inaccuracies.
+
+## Check a Shipping Rule
+
+**Practice scenario.** A sample checkout charges $5 for shipping below a $50 subtotal and offers free shipping at $50 or above. Use Python 3 and a fresh local folder. The fixture uses integer cents and has no store or payment integration.
+
+1. **Save the fixture** as **`test_shipping.py`**.
+
+   ```python
+   import unittest
+
+
+   def shipping_cents(subtotal_cents):
+       return 0 if subtotal_cents >= 5000 else 500
+
+
+   class ShippingTest(unittest.TestCase):
+       def test_free_shipping_boundary(self):
+           for subtotal, expected in ((4999, 500), (5000, 0), (5001, 0)):
+               with self.subTest(subtotal=subtotal):
+                   self.assertEqual(shipping_cents(subtotal), expected)
+   ```
+
+2. **Run the automated check** from the folder with **`python3 -m unittest -v test_shipping`**. Expect one passing test covering three subtotals. Temporarily change **`>=`** to **`>`** in the sample function, rerun, and expect a failure at **`5000`** cents. Restore **`>=`** and confirm the test passes again. If the expected failure never appears, check the module and file you edited. See the [Python `unittest` documentation](https://docs.python.org/3/library/unittest.html) for the runner and assertions.
+
+3. **Keep a manual check for the interface.** If the checkout has a test storefront, use its preview at a $49.99 subtotal, then raise the subtotal to $50.00. Expect the shipping charge and displayed total to update together before payment. If the unit test passes but the preview shows the old fee, log the reproduction steps and check how the interface refreshes its totals. This interface outcome is illustrative.
 
 ______
 

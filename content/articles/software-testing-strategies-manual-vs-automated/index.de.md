@@ -1,7 +1,7 @@
 ---
 title: "Manuelle oder automatisierte Softwaretests: Die passende Strategie wählen"
 date: 2023-06-03
-lastmod: 2026-11-20
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Entdecken Sie die Vor- und Nachteile von manuellen und automatisierten Softwaretests, um eine fundierte Entscheidung für Ihr Unternehmen zu treffen."
@@ -13,7 +13,7 @@ coverCaption: ""
 
 **Strategien für Softwaretests: manuell oder automatisiert**
 
-Das Testen von Software ist ein entscheidender Aspekt des Lebenszyklus der Softwareentwicklung (SDLC). Dadurch wird sichergestellt, dass die Software die gewünschten Qualitätsstandards erfüllt, wie beabsichtigt funktioniert und frei von Fehlern ist. Für das Testen gibt es zwei Hauptstrategien: **manuelles Testen** und **automatisiertes Testen**. Jede Strategie hat ihre Vor- und Nachteile, und wenn man sie versteht, kann man fundierte Entscheidungen über den Testansatz treffen.
+Das Testen von Software ist ein entscheidender Aspekt des Lebenszyklus der Softwareentwicklung (SDLC). Tests prüfen das erwartete Verhalten, helfen bei der Bewertung der Qualität anhand der Anforderungen und zeigen Fehler auf. Für das Testen gibt es zwei Hauptstrategien: **manuelles Testen** und **automatisiertes Testen**. Jede Strategie hat ihre Vor- und Nachteile, und wenn man sie versteht, kann man fundierte Entscheidungen über den Testansatz treffen.
 
 
 ### Die passende Strategie wählen
@@ -71,6 +71,31 @@ Beginnen Sie mit einer kleinen, wiederholbaren Regressionstestsuite. Lassen Sie 
 2. **Eingeschränkte Anpassungsfähigkeit**: Automatisierte Tests sind in der Regel für die Validierung bestimmter Funktionen und Szenarien konzipiert. Ihre Anpassung an häufige Änderungen oder neue Funktionen kann eine Herausforderung darstellen und erhebliche Änderungen erfordern.
 
 3. **Falsch-Positive/Negative**: Automatisierte Tests sind anfällig für falsch positive Ergebnisse (Meldung nicht vorhandener Fehler) oder falsch negative Ergebnisse (übersehene tatsächliche Fehler). Testskripte müssen regelmäßig aktualisiert und gewartet werden, um solche Ungenauigkeiten zu vermeiden.
+
+## Versandregel prüfen
+
+**Übungsszenario.** Ein Test-Checkout berechnet bei einer Zwischensumme unter 50 US-Dollar Versandkosten von 5 US-Dollar. Ab 50 US-Dollar ist der Versand kostenlos. Verwende Python 3 und einen neuen lokalen Ordner. Das Beispiel rechnet mit ganzen Centbeträgen und ist mit keinem Shop oder Zahlungssystem verbunden.
+
+1. **Speichere das Beispiel** als **`test_shipping.py`**.
+
+   ```python
+   import unittest
+
+
+   def shipping_cents(subtotal_cents):
+       return 0 if subtotal_cents >= 5000 else 500
+
+
+   class ShippingTest(unittest.TestCase):
+       def test_free_shipping_boundary(self):
+           for subtotal, expected in ((4999, 500), (5000, 0), (5001, 0)):
+               with self.subTest(subtotal=subtotal):
+                   self.assertEqual(shipping_cents(subtotal), expected)
+   ```
+
+2. **Starte den automatisierten Test** im Ordner mit **`python3 -m unittest -v test_shipping`**. Ein Test für drei Zwischensummen sollte bestehen. Ersetze in der Beispielfunktion vorübergehend **`>=`** durch **`>`** und führe den Test erneut aus. Bei **`5000`** Cent sollte er fehlschlagen. Stelle **`>=`** wieder her und prüfe, ob der Test erneut besteht. Tritt der erwartete Fehler nicht auf, prüfe das Modul und die bearbeitete Datei. Die [Python-Dokumentation zu `unittest`](https://docs.python.org/3/library/unittest.html) erklärt den Testaufruf und die Prüfbedingungen.
+
+3. **Prüfe die Benutzeroberfläche von Hand.** Öffne, falls verfügbar, die Vorschau des Testshops mit einer Zwischensumme von 49,99 US-Dollar und erhöhe sie auf 50,00. Vor der Zahlung sollten sich Versandkosten und angezeigter Gesamtbetrag gemeinsam ändern. Besteht der Komponententest, während die Vorschau die alte Gebühr zeigt, protokolliere die Schritte zur Reproduktion und prüfe die Aktualisierung der Beträge in der Oberfläche. Das Ergebnis für die Oberfläche dient der Veranschaulichung.
 
 ______
 

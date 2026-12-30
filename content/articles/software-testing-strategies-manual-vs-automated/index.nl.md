@@ -1,7 +1,7 @@
 ---
 title: "Handmatig versus geautomatiseerd testen van software: De juiste strategie kiezen"
 date: 2023-06-03
-lastmod: 2026-11-20
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Ontdek de voor- en nadelen van handmatig en geautomatiseerd testen van software om een weloverwogen beslissing te nemen voor uw organisatie."
@@ -13,7 +13,7 @@ coverCaption: ""
 
 **Softwareteststrategieën: handmatig en geautomatiseerd**
 
-Het testen van software is een cruciaal aspect van de levenscyclus van softwareontwikkeling (SDLC). Het zorgt ervoor dat de software voldoet aan de gewenste kwaliteitsnormen, functioneert zoals bedoeld en vrij is van defecten. Bij het testen zijn er twee hoofdstrategieën: **handmatig testen** en **geautomatiseerd testen**. Elke strategie heeft zijn voor- en nadelen, en inzicht daarin kan organisaties helpen weloverwogen beslissingen te nemen over hun testaanpak.
+Het testen van software is een cruciaal aspect van de levenscyclus van softwareontwikkeling (SDLC). Tests controleren het verwachte gedrag, helpen de kwaliteit aan de eisen te toetsen en brengen fouten aan het licht. Bij het testen zijn er twee hoofdstrategieën: **handmatig testen** en **geautomatiseerd testen**. Elke strategie heeft zijn voor- en nadelen, en inzicht daarin kan organisaties helpen weloverwogen beslissingen te nemen over hun testaanpak.
 
 
 ### Een strategie kiezen
@@ -71,6 +71,31 @@ Begin met een kleine, herhaalbare regressieset. Laat verkennende en gebruiksgema
 2. **Beperkt aanpassingsvermogen**: Geautomatiseerde tests zijn typisch ontworpen om specifieke functionaliteiten en scenario's te valideren. Ze aanpassen aan frequente veranderingen of nieuwe functies kan een uitdaging zijn en aanzienlijke aanpassingen vereisen.
 
 3. **Vals positieven/negatieven**: Geautomatiseerde tests zijn gevoelig voor valse positieven (rapporteren van defecten die geen echte problemen zijn) of valse negatieven (missen van echte defecten). Testscripts moeten regelmatig worden bijgewerkt en onderhouden om dergelijke onnauwkeurigheden te voorkomen.
+
+## Test een verzendregel
+
+**Oefensituatie.** Een proefkassa rekent 5 dollar verzendkosten bij een subtotaal onder 50 dollar. Vanaf 50 dollar is de verzending gratis. Gebruik Python 3 en een nieuwe lokale map. Het voorbeeld gebruikt hele centen en heeft geen koppeling met een winkel of betaalsysteem.
+
+1. **Sla het voorbeeld op** als **`test_shipping.py`**.
+
+   ```python
+   import unittest
+
+
+   def shipping_cents(subtotal_cents):
+       return 0 if subtotal_cents >= 5000 else 500
+
+
+   class ShippingTest(unittest.TestCase):
+       def test_free_shipping_boundary(self):
+           for subtotal, expected in ((4999, 500), (5000, 0), (5001, 0)):
+               with self.subTest(subtotal=subtotal):
+                   self.assertEqual(shipping_cents(subtotal), expected)
+   ```
+
+2. **Voer de automatische test uit** vanuit de map met **`python3 -m unittest -v test_shipping`**. Verwacht één geslaagde test voor drie subtotalen. Vervang in de voorbeeldfunctie tijdelijk **`>=`** door **`>`** en voer de test opnieuw uit. De test hoort te mislukken bij **`5000`** cent. Zet **`>=`** terug en kijk of de test weer slaagt. Controleer de module en het bewerkte bestand als de verwachte fout uitblijft. Zie de [Python-documentatie over `unittest`](https://docs.python.org/3/library/unittest.html) voor de uitvoering en de controles.
+
+3. **Controleer de gebruikersinterface handmatig.** Als er een proefwinkel is, open dan het voorbeeldscherm met een subtotaal van 49,99 dollar en verhoog dit naar 50,00. Vóór betaling horen de verzendkosten en het getoonde totaal tegelijk te veranderen. Als de unit-test slaagt maar het oude bedrag zichtbaar blijft, noteer dan hoe je het probleem reproduceert en bekijk hoe de interface de bedragen ververst. Het resultaat voor de gebruikersinterface is illustratief.
 
 ______
 

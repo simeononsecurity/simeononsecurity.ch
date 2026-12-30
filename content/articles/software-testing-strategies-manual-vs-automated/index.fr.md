@@ -1,7 +1,7 @@
 ---
 title: "Tests de logiciels manuels ou automatisés : Choisir la bonne stratégie"
 date: 2023-06-03
-lastmod: 2026-11-20
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Découvrez les avantages et les inconvénients des tests de logiciels manuels et automatisés afin de prendre une décision éclairée pour votre organisation."
@@ -13,7 +13,7 @@ coverCaption: ""
 
 **Stratégies de test logiciel : manuel ou automatisé**
 
-Les tests de logiciels sont un aspect crucial du cycle de vie du développement logiciel (SDLC). Ils permettent de s'assurer que le logiciel répond aux normes de qualité souhaitées, qu'il fonctionne comme prévu et qu'il est exempt de défauts. En matière de tests, il existe deux stratégies principales : **les tests manuels** et **les tests automatisés**. Chaque stratégie a ses avantages et ses inconvénients, et leur compréhension peut aider les organisations à prendre des décisions éclairées sur leur approche des tests.
+Les tests de logiciels sont un aspect crucial du cycle de vie du développement logiciel (SDLC). Les tests vérifient le comportement attendu du logiciel, aident à évaluer sa qualité au regard des exigences et révèlent des défauts. En matière de tests, il existe deux stratégies principales : **les tests manuels** et **les tests automatisés**. Chaque stratégie a ses avantages et ses inconvénients, et leur compréhension peut aider les organisations à prendre des décisions éclairées sur leur approche des tests.
 
 
 ### Choisir une stratégie
@@ -71,6 +71,31 @@ Commencez par un petit ensemble répétable de tests de régression. Confiez les
 2. **Une adaptabilité limitée** : Les tests automatisés sont généralement conçus pour valider des fonctionnalités et des scénarios spécifiques. Les adapter à des changements fréquents ou à de nouvelles fonctionnalités peut s'avérer difficile et nécessiter des modifications importantes.
 
 3. **Faux positifs/négatifs** : Les tests automatisés sont sujets à des faux positifs (ils signalent des défauts qui ne sont pas des problèmes réels) ou à des faux négatifs (ils ne détectent pas de défauts réels). Les scripts de test doivent être régulièrement mis à jour et entretenus pour éviter de telles imprécisions.
+
+## Vérifier la règle de livraison
+
+**Scénario d’exercice.** Une caisse de démonstration facture 5 dollars de livraison sous un sous-total de 50 dollars. La livraison devient gratuite à partir de 50 dollars. Utilisez Python 3 et un nouveau dossier local. L’exemple compte en cents entiers et reste indépendant de toute boutique ou plateforme de paiement.
+
+1. **Enregistrez l’exemple** sous **`test_shipping.py`**.
+
+   ```python
+   import unittest
+
+
+   def shipping_cents(subtotal_cents):
+       return 0 if subtotal_cents >= 5000 else 500
+
+
+   class ShippingTest(unittest.TestCase):
+       def test_free_shipping_boundary(self):
+           for subtotal, expected in ((4999, 500), (5000, 0), (5001, 0)):
+               with self.subTest(subtotal=subtotal):
+                   self.assertEqual(shipping_cents(subtotal), expected)
+   ```
+
+2. **Lancez le test automatisé** depuis le dossier avec **`python3 -m unittest -v test_shipping`**. Un test portant sur trois sous-totaux doit réussir. Remplacez temporairement **`>=`** par **`>`** dans la fonction, puis relancez le test. Un échec est attendu à **`5000`** cents. Rétablissez **`>=`** et confirmez que le test réussit à nouveau. Si l’échec attendu ne se produit pas, vérifiez le module et le fichier modifié. La [documentation Python de `unittest`](https://docs.python.org/3/library/unittest.html) décrit le lancement et les assertions.
+
+3. **Gardez une vérification manuelle de l’interface.** Si une boutique de test existe, ouvrez son aperçu avec un sous-total de 49,99 dollars, puis passez à 50,00. Les frais de livraison et le total affiché devraient se mettre à jour ensemble avant le paiement. Si le test unitaire réussit mais que l’aperçu conserve l’ancien tarif, consignez les étapes de reproduction et vérifiez comment l’interface actualise les montants. Le résultat de l’interface est donné à titre d’exemple.
 
 ______
 
