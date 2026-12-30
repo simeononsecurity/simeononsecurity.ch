@@ -24,7 +24,7 @@ A Google result shows your **home address or phone number**. How do you remove t
 
 ## Decide Which Request Fits
 
-Set aside about 10 minutes to document and submit one request. Review and removal times vary. Use your Google account to track progress when Results about you is available. You need the exact result URL and the personal contact information as shown on the page.
+Set aside about 10 minutes to document and submit one request. Review and removal times vary. You need the exact result URL and the contact information as shown on the page.
 
 | What you find | Where to start |
 |---|---|
@@ -33,7 +33,7 @@ Set aside about 10 minutes to document and submit one request. Review and remova
 | You control the page where the information appears | Remove the details at the source first. Follow Google’s instructions for content on your own site. |
 | Google flags an exception or you have a legal removal issue | Read the status and use the relevant Google help or legal process. |
 
-[Google’s Results about you guidance](https://support.google.com/websearch/answer/12719076?hl=en) lists eligible contact details and policy exceptions, including information Google considers valuable to the public. [Google’s result removal guide](https://support.google.com/websearch/answer/11080680?hl=en) covers other request paths.
+Google is rolling out some **Results about you** features to adults in certain markets. If you lack access, use the detailed removal request form linked in [Google’s Results about you guidance](https://support.google.com/websearch/answer/12719076?hl=en). The same guidance lists eligible contact details and policy exceptions for information Google considers valuable to the public. [Google’s result removal guide](https://support.google.com/websearch/answer/11080680?hl=en) covers other request paths.
 
 ## Submit the Exact Search Result
 
@@ -41,11 +41,16 @@ Open the result menu next to the listing in Google Search. If the option appears
 
 Use the name and contact details exactly as shown in the listing or source page. If the page uses an old address or nickname, enter the displayed detail in the official form. Keep addresses, phone numbers and request IDs out of public posts or shared screenshots.
 
-For example, a fictional directory result points to `directory.example/profile-a` and still lists an old home address. Save that URL, submit the result through Google, and ask the directory to remove the address. This is an example of a request path and does not predict Google’s decision.
+In this example, a fictional directory still shows an old home address.
+
+1. **Check the URL.** Open `directory.example/profile-a` and verify the address still appears. Use the personal information removal form for this case.
+2. **Submit and record.** Send the exact URL to Google and keep the request ID. Ask the directory to remove the address from its page.
+3. **Verify the outcome.** If Google approves, check whether the result disappears. Open the directory URL separately and record whether the address still appears.
+4. **Follow up if denied.** If the decision cites a policy exception, read the reason and continue with the directory’s removal process if the address remains public.
 
 ## Track the Request and Recheck the Result
 
-Open **Results about you** and select the request to see its page link, submission time and request ID.
+Open **Results about you**, choose **Removal requests**, and select the request to see its page link, submission time and request ID. If you used the detailed form, use the confirmation and decision email to track the request.
 
 | Status | What to do |
 |---|---|

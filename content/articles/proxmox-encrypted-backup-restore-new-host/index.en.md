@@ -50,7 +50,7 @@ pvesm add pbs pbs-recovery \
 pvesm list pbs-recovery
 ~~~
 
-Find the encrypted snapshot using the expected **source VM ID and backup timestamp**. Copy the full value in the **Volid** column, including the storage ID and snapshot path. This listing checks which backups your account sees. A successful restore verifies key usability. If the list is empty, check the datastore, namespace and access rights first.
+Find the encrypted snapshot using the expected **source VM ID and backup timestamp**. Copy the full value in the **Volid** column. For example, `pbs-recovery:backup/vm/101/2026-12-28T02:00:00Z` identifies a snapshot of source VM `101`. Use the value from your own listing. This listing checks which backups your account sees. A successful restore verifies key usability. If the list is empty, check the datastore, namespace and access rights first.
 
 ## Restore to a New VM ID
 
@@ -58,12 +58,12 @@ Pick an unused destination VM ID and confirm your target storage ID. In this exa
 
 ~~~bash
 qmrestore 'REPLACE_WITH_BACKUP_VOLUME_ID' 920 \
-  --storage local-lvm --unique 1 --start 0
+  --storage local-lvm --unique 1 --start 0 --live-restore 0
 
 qm config 920
 ~~~
 
-The [qmrestore manual](https://pve.proxmox.com/pve-docs/qmrestore.1.html) documents the disk target, unique Ethernet address and startup options. Keep **live restore** off for this drill. Review the completed task and inspect the restored devices before boot.
+The [qmrestore manual](https://pve.proxmox.com/pve-docs/qmrestore.1.html) documents the disk target, unique Ethernet address and startup options. `--start 0` keeps the guest stopped after the restore. `--live-restore 0` disables immediate startup while the restore runs. Review the completed task and inspect the restored devices before boot.
 
 Disable start-at-boot and **disconnect all guest network adapters**. Attach an adapter only if a test needs network access and you have a lab bridge with no production uplink. Check passed-through devices and shared storage mounts before use.
 
