@@ -18,15 +18,15 @@ coverCaption: "Alege cu grijă și stochează fără efort."
 
 Sistemele de **stocare conectată la rețea (NAS)** au devenit instrumente esențiale pentru persoane și companii care vor să stocheze, să gestioneze și să acceseze eficient datele. Pentru a folosi la maximum un NAS, ai nevoie de **sistemul de operare (SO) potrivit**. Un SO NAS oferă cadrul software pentru controlul stocării, partajării fișierelor, securității și altor funcții importante. Cu atât de multe opțiuni, alegerea [**celui mai bun SO NAS**](https://simeononsecurity.com/articles/truenas-vs-unraid-what-is-the-best-nas-operating-system-and-platform/) poate fi dificilă. Acest articol compară sisteme de operare NAS populare pentru a te ajuta să iei o decizie informată.
 
-### **1. FreeNAS: putere open-source pentru pasionații de date**
+### **1. FreeNAS: Istoria unui NAS open-source** {#1-freenas-putere-open-source-pentru-pasionații-de-date}
 
-**FreeNAS** este un sistem de operare NAS open-source cunoscut pentru funcțiile robuste și fiabilitate. Bazat pe **FreeBSD**, oferă o **interfață web intuitivă** pentru gestionarea simplă a dispozitivelor NAS. Acceptă **ZFS**, un sistem de fișiere avansat care oferă integritatea datelor și funcții de stocare extinse. Funcții ZFS precum **deduplicarea datelor** și **instantaneele** ajută la gestionarea și protejarea eficientă a datelor.
+**FreeNAS** a fost un sistem de operare NAS open-source bazat pe FreeBSD. Interfața sa web gestiona spațiul de stocare și partajele de fișiere, iar sistemul de fișiere **ZFS** oferea sume de control, snapshot-uri și deduplicare opțională. Proiectul a combinat FreeNAS și TrueNAS în 2020, iar **TrueNAS CORE** a preluat rolul de succesor al FreeNAS.
 
-FreeNAS oferă multe funcții pasionaților de date și companiilor care caută o soluție accesibilă. Sistemul de fișiere **ZFS** asigură consecvența și redundanța datelor, contribuind la prevenirea pierderilor provocate de defecțiuni hardware. **Deduplicarea datelor** elimină copiile duplicate și optimizează spațiul de stocare.
+FreeNAS era îndrăgit de utilizatorii casnici și de companiile care căutau **stocare open-source**. Un pool ZFS redundanta ajuta la protejarea împotriva defectării discoanelor în limitele sale de redundanță. Deduplicarea economisea spațiu pentru încărcările de lucru cu date repetitive, pe seama unui consum suplimentar de resurse.
 
-**Interfața web ușor de folosit** simplifică administrarea FreeNAS. Poți configura pool-uri de stocare, stabili permisiuni pentru partajări și programa backupuri automate. Comunitatea FreeNAS contribuie activ la dezvoltarea platformei și oferă actualizări frecvente și îmbunătățiri continue.
+**Interfața web** FreeNAS permitea administratorilor să configureze pool-urile de stocare, să seteze permisiunile partajelor și să programeze backup-uri. Contribuțiile comunității au susținut dezvoltarea în perioada FreeNAS. Pentru o instalare nouă, folosiți recomandările producătorului privind versiunea curentă. [Starea produselor software TrueNAS](https://www.truenas.com/docs/softwarereleases/)
 
-[Site-ul oficial FreeNAS](https://www.freenas.org/)
+[Istoria proiectului FreeNAS](https://www.truenas.com/freenas/)
 
 ______
 
@@ -99,7 +99,7 @@ Pentru companiile care au nevoie de un sistem de operare NAS **de nivel enterpri
 
 ## Numele actuale și asistența
 
-Articolul include context istoric despre produse. **FreeNAS** a devenit numele familiei TrueNAS. Pentru o implementare curentă, verifică starea versiunilor furnizorului în loc să consideri acceptată o versiune sau o listă de aplicații veche. Pagina [TrueNAS Software Status](https://www.truenas.com/docs/softwarereleases/) enumeră versiunile stabile, de mentenanță și timpurii. [Ghidul ciclului de viață TrueNAS](https://www.truenas.com/docs/scale/26/gettingstarted/useragreements/softwaredevelopmentlifecycle/) precizează că proiectul nu stabilește o dată fixă de sfârșit al vieții și că recomandările sale privind starea software-ului sunt reperul principal.
+**FreeNAS și TrueNAS CORE** fac parte din aceeași istorie de produs. Pentru o implementare actuală, citiți starea versiunilor publicate de producător în loc să tratați o versiune veche sau o listă veche de aplicații ca fiind suportată. Pagina [Starea produselor software TrueNAS](https://www.truenas.com/docs/softwarereleases/) listează versiunile stabile, cele de mentenanță și cele timpurii. [Ghidul ciclului de viață TrueNAS](https://www.truenas.com/docs/scale/26/gettingstarted/useragreements/softwaredevelopmentlifecycle/) precizează că proiectul nu stabilește o dată fixă de sfârșit al vieții produsului și folosește recomandările sale despre starea versiunilor software ca autoritate.
 
 Cataloagele de aplicații, numele pluginurilor și suportul hardware se schimbă mai repede decât conceptele de stocare. Consultă documentația actuală pentru [Synology DSM](https://www.synology.com/en-global/dsm), [QNAP QTS](https://www.qnap.com/qts/5.0/en-us/), [Unraid](https://unraid.net/) și [OpenMediaVault](https://www.openmediavault.org/) înainte să instalezi o aplicație sau să cumperi un dispozitiv.
 
@@ -128,6 +128,18 @@ Alege un SO NAS pe baza configurației stocării și a cerințelor de recuperare
 
 [Ghidul CISA pentru backup 3-2-1](https://www.cisa.gov/sites/default/files/publications/data_backup_options.pdf) recomandă trei copii, două tipuri de suport și o copie în afara locației. Aplică modelul datelor NAS chiar dacă dispozitivul are redundanță.
 
+### Exemplu de migrare FreeNAS
+
+În acest **exemplu**, un mic birou își mută partajele de fișiere Windows **Projects** de la FreeNAS către un sistem TrueNAS separat. NAS-ul existent rămâne în funcțiune în timpul repetiției. Folosiți starea versiunilor software și documentația hardware a producătorului pentru a alege o versiune țintă suportată. Acest exemplu folosește o instalare proaspătă și stocare nouă. Dacă intenționați să refolosiți pool-ul existent sau să importați o veche configurație, verificați mai întâi calea suportată pentru ambele versiuni exacte.
+
+Înainte de a începe, asigurați **acces la ambele interfețe de administrare NAS**, un client Windows, un backup independent și conturi obișnuite de test pentru fiecare nivel de permisiune. **Dataset-ul** destinație este sistemul de fișiere ZFS care conține fișierele din spatele partajei. Păstrați o evidență a repetiției cu ambele versiuni de OS, data backup-ului, sumele de control așteptate și cele restabilite, precum și rezultatul pentru fiecare cont.
+
+1. **Pregătiți destinația.** Exportați vechea configurație și documentați calea partajei, grupurile și permisiunile acesteia. Păstrați configurația și orice material de recuperare a criptării într-un spațiu de stocare restricționat. Verificați că un backup separat este disponibil și că administratorul de recuperare desemnat are acces la oricare credentialuri necesare pentru restabilirea backup-ului. Creați partaja destinație sub un nume temporar și consemnați accesul așteptat pentru fiecare grupă. [Documentația TrueNAS SMB](https://www.truenas.com/docs/scale/shares/smb/)
+2. **Restabiliți un fișier.** Restabiliți o versiune cunoscută a **`project-plan.pdf`** din backup-ul independent într-un dosar de test separat, pe partaja nouă. Comparați suma sa de control SHA-256 cu suma de control consemnată pentru versiunea aflată în backup și deschideți PDF-ul de la un client. O neconcordanță sau un fișier ilizibil blochează comutarea.
+3. **Testați accesul efectiv.** Folosind conturi obișnuite separate și închizând sesiunile SMB între teste, confirmați că un editor deschide PDF-ul restabilit și salvează și șterge un fișier de lucru. Un cititor deschide PDF-ul, dar primește Acces refuzat când încearcă să creeze un fișier de lucru. Un cont aflat în afara ambelor grupe primește Acces refuzat când încearcă să deschidă PDF-ul prin calea sa. Dacă accesul diferă de plan, inspectați atât permisiunile partajei, cât și cele ale dataset-ului subiacent.
+4. **Decideți dacă comutați.** În acest exemplu, cititorul avea acces la scriere în timpul repetiției. Biroul a păstrat vechea partajă activă, a corectat permisiunile pe partaja nouă și a repetat verificările. În fereastra de comutare, opriți scrierile pe vechea partajă, copiați modificările rămase, verificați destinația față de sursă și repetați verificările de acces. Comutați mapările clienților doar după ce verificați cu succes restaurarea, copia finală și permisiunile.
+5. **Păstrați o cale de revenire.** Păstrați vechea partajă în mod doar-lectură până la fereastra de observare convenită. Dacă trebuie să comutați înapoi după ce utilizatorii încep să scrie pe destinație, opriți scrierile și reconciliați acele modificări noi înainte de redeschiderea vechii partaje.
+
 ## Verificări de alegere și recuperare NAS pentru 2026
 
 Alege un SO NAS în funcție de sistemul de fișiere, opțiunile de extindere a discurilor, instrumentele de backup și procesul de recuperare. Aplicațiile disponibile contează, dar defecțiunile de stocare și testele de restaurare contează mai mult.
@@ -147,7 +159,7 @@ Folosește [calculatorul de capacitate NAS](/nas-capacity-planner/) pentru a est
 
 ## **Concluzie:**
 
-Alegerea sistemului de operare NAS potrivit este esențială pentru a folosi la maximum stocarea conectată la rețea. Fiecare sistem comparat are funcții și avantaje pentru nevoi diferite. **FreeNAS** este o alegere bună pentru pasionații care apreciază fiabilitatea open-source. Pentru o experiență ușor de folosit și bogată în funcții, poți alege **Synology DiskStation Manager (DSM)** sau **QNAP QTS**. **Unraid** se remarcă prin flexibilitate și redundanță, iar **OpenMediaVault** este potrivit pentru o soluție casnică ușoară. Companiile cu medii Windows pot lua în calcul **Windows Storage Server**.
+Alegerea sistemului de operare NAS potrivit este esențială pentru a maximiza potențialul stocării atașate la rețea. Fiecare OS discutat în această comparație aduce funcții și puncte tari proprii, răspunzând nevoilor diferite ale utilizatorilor. Pentru stocare ZFS open-source, evaluați o versiune suportată **TrueNAS**. Tratați **FreeNAS** ca pe o sursă legacy când planificați o migrare. Utilizatorii care caută o experiență prietenoasă și bogată în funcții pot alege **Synology DiskStation Manager (DSM)** sau **QNAP QTS**. **Unraid** se remarcă prin flexibilitatea și redundanța datelor, în timp ce **OpenMediaVault** este ideal pentru utilizatorii casnici care caută o soluție ușoară. Companiile din medii Windows pot găsi valoare în **Windows Storage Server**.
 
 Când alegi, ia în calcul securitatea datelor, scalabilitatea, ușurința de utilizare și compatibilitatea cu mediul existent.
 
@@ -155,7 +167,7 @@ ______
 
 ## **Referințe:**
 
-1. [Site-ul oficial FreeNAS](https://www.freenas.org/)
+1. [Istoria proiectului FreeNAS](https://www.truenas.com/freenas/)
 2. [Synology DiskStation Manager](https://www.synology.com/en-global/dsm)
 3. [QNAP QTS](https://www.qnap.com/qts/5.0/en-us/)
 4. [Site-ul oficial Unraid](https://unraid.net/)

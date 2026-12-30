@@ -18,15 +18,15 @@ coverCaption: "谨慎选择，轻松存储。"
 
 对于个人和企业来说，**网络附加存储（NAS）是高效存储、管理和访问数据的重要工具**。要充分发挥 NAS 的作用，**你需要选择合适的操作系统（OS）**。NAS OS 提供管理存储、文件共享、安全性及其他关键功能的软件框架。选项众多，选择[**最佳 NAS OS**](https://simeononsecurity.com/articles/truenas-vs-unraid-what-is-the-best-nas-operating-system-and-platform/)并不容易。本文对比几种常见 NAS 操作系统，帮助你做出明智选择。
 
-### **1. FreeNAS：面向数据爱好者的开源强大平台**
+### **1. FreeNAS: 历史上的开源 NAS** {#1-freenas面向数据爱好者的开源强大平台}
 
-**FreeNAS** 是一款知名的开源 NAS 操作系统，以功能完善和可靠性著称。它基于 **FreeBSD**，提供**直观的 Web 界面**，方便管理 NAS 设备。它支持高级文件系统 **ZFS**，有助于保持数据完整性并提供强大的存储能力。ZFS 的**数据去重**和**快照**等功能可提升数据管理与保护效率。
+**FreeNAS** 是一个基于 FreeBSD 的开源 NAS 操作系统。它的网页界面管理存储和文件共享，其 **ZFS** 文件系统提供校验和、快照以及可选的去重功能。该项目在 2020 年将 FreeNAS 与 TrueNAS 合并，由 **TrueNAS CORE** 接替 FreeNAS。
 
-FreeNAS 为数据爱好者和寻求经济型存储方案的企业提供丰富功能。强大的 **ZFS** 文件系统确保数据一致性和冗余，帮助抵御硬件故障造成的数据丢失。**数据去重**还能移除重复数据，节省存储空间。
+FreeNAS 吸引的是寻求**开源存储**的家庭用户和企业。冗余 ZFS 池有助于在其冗余范围内防止磁盘故障。去重可以在含重复数据的工作负载上节省空间，代价是额外的资源占用。
 
-**易用的 Web 界面**让 FreeNAS 易于管理。你可以配置存储池、设置共享权限并安排自动备份。FreeNAS 社区积极参与平台开发，持续发布更新和改进。
+FreeNAS 的**网页界面**让管理员可以配置存储池、设置共享权限并安排备份计划。在 FreeNAS 时代，社区贡献支撑了该项目的开发。进行全新安装时，请采用厂商当前版本的发布建议。[TrueNAS 软件状态](https://www.truenas.com/docs/softwarereleases/)
 
-[FreeNAS 官方网站](https://www.freenas.org/)
+[FreeNAS 项目历史](https://www.truenas.com/freenas/)
 
 ______
 
@@ -99,7 +99,7 @@ ______
 
 ## 当前产品名称与支持状态
 
-本文包含历史产品背景。**FreeNAS** 后来成为 TrueNAS 产品系列的名称。部署时应查看供应商当前的发布状态，而不要将旧版本或旧应用列表视为仍受支持。 [TrueNAS Software Status](https://www.truenas.com/docs/softwarereleases/) 页面列出稳定版、维护版和早期版本。[TrueNAS 生命周期指南](https://www.truenas.com/docs/scale/26/gettingstarted/useragreements/softwaredevelopmentlifecycle/)说明项目没有设定固定的生命周期终止日期，并以其软件状态建议为准。
+**FreeNAS 与 TrueNAS CORE** 属于同一段产品历史。进行当前部署时，请阅读厂商的发布状态，而不要把旧版本或旧的应用列表当作受支持的内容。[TrueNAS 软件状态](https://www.truenas.com/docs/softwarereleases/)页面列出了稳定版、维护版和早期发布版。[TrueNAS 生命周期指南](https://www.truenas.com/docs/scale/26/gettingstarted/useragreements/softwaredevelopmentlifecycle/)指出该项目不设定固定的终止支持日期，并以其软件状态建议作为权威依据。
 
 应用目录、插件名称和硬件支持变化得比存储概念更快。安装应用或购买设备前，请查看 [Synology DSM](https://www.synology.com/en-global/dsm)、[QNAP QTS](https://www.qnap.com/qts/5.0/en-us/)、[Unraid](https://unraid.net/) 和 [OpenMediaVault](https://www.openmediavault.org/) 的最新文档。
 
@@ -128,6 +128,18 @@ ______
 
 [CISA 的 3-2-1 备份指南](https://www.cisa.gov/sites/default/files/publications/data_backup_options.pdf)建议保留三份副本、使用两种介质，并将一份放在异地。即使 NAS 具备冗余，也应将此方法用于 NAS 数据。
 
+### FreeNAS 迁移实操
+
+在这个**示例**中，一间小型办公室把它的 **Projects** Windows 文件共享从 FreeNAS 迁移到另一台独立的 TrueNAS 系统。现有 NAS 在演练期间继续提供服务。使用厂商的软件状态和硬件文档来选择受支持的目标版本。本示例采用全新安装和新的存储。如果你打算复用现有的池或导入旧配置，请先确认这两个确切版本是否都在受支持路径内。
+
+开始之前，准备好**两个 NAS 管理界面的访问权限**、一台 Windows 客户端、一份独立备份，以及每个权限级别对应的普通测试账户。目标**数据集**是 ZFS 中承载该共享所对应文件的文件系统。保留一份演练记录，写明两个系统的版本、备份日期、预期校验和与恢复后的校验和，以及每个账户的结果。
+
+1. **准备目标端。** 导出旧配置并记录其共享路径、用户组和权限。把配置文件和任何加密恢复材料存放在受限存储中。确认有一份独立备份可用，并且指定的恢复管理员能够取得恢复该备份所需的任何凭据。用一个临时名称创建目标共享，并记录每个组的预期访问权限。[TrueNAS SMB 文档](https://www.truenas.com/docs/scale/shares/smb/)
+2. **恢复一个文件。** 从独立备份中把某个已知版本的 **`project-plan.pdf`** 恢复到新共享上的一个单独测试文件夹。将它的 SHA-256 校验和与备份版本记录的校验和进行比对，并从客户端打开该 PDF。校验和不一致或文件无法读取都会阻止切换。
+3. **测试有效访问权限。** 使用各自独立的普通账户，并在每次测试之间关闭 SMB 会话，确认编辑者可以打开恢复的 PDF，并保存和删除一个临时文件。读者可以打开该 PDF，但在尝试创建临时文件时收到拒绝访问。不属于这两个组的任何账户在尝试按其路径打开该 PDF 时收到拒绝访问。如果访问结果与计划不符，请同时检查共享权限和底层数据集权限。
+4. **决定是否切换。** 在本示例中，读者在演练期间拥有写入权限。办公室保持旧共享在线，修正了新共享上的权限，并重复了各项检查。在切换窗口内，停止对旧共享的写入，复制剩余的变更，将目标端与源端进行校验，并重复访问检查。只有在恢复、最终复制和权限验证都通过后，才切换客户端映射。
+5. **保留回退路径。** 在约定的观察期内把旧共享保持为只读。如果用户在开始向目标端写入之后需要切回，请暂停写入，先核对这些新增变更，再重新开放旧共享。
+
 ## 2026 年 NAS 选择与恢复检查
 
 根据文件系统、硬盘扩展路径、备份工具和恢复流程选择 NAS OS。应用是否可用很重要，但存储故障和恢复测试更重要。
@@ -147,7 +159,7 @@ RAID 或存储池不能替代备份。至少在独立系统上保留一份副本
 
 ## **结论：**
 
-选择合适的 NAS 操作系统有助于充分发挥网络附加存储的作用。本文对比的每款系统都针对不同需求提供了独特功能和优势。重视开源可靠性的数据爱好者可考虑 **FreeNAS**。寻求易用且功能丰富体验的用户可选择 **Synology DiskStation Manager (DSM)** 或 **QNAP QTS**。**Unraid** 以灵活性和数据冗余见长，**OpenMediaVault** 适合寻找轻量家用方案的用户。使用 Windows 环境的企业可考虑 **Windows Storage Server**。
+选择合适的 NAS 操作系统对于充分发挥网络附加存储的潜力至关重要。本次对比中讨论的每个操作系统都有各自独特的功能和优势，面向不同的用户需求。对于开源 ZFS 存储，请评估受支持的 **TrueNAS** 版本。在规划迁移时，把 **FreeNAS** 视为历史遗留来源。寻求易用且功能丰富的体验的用户可以选择 **Synology DiskStation Manager (DSM)** 或 **QNAP QTS**。**Unraid** 以其灵活性和数据冗余脱颖而出，而 **OpenMediaVault** 适合寻找轻量方案的家用用户。处于 Windows 环境中的企业可能会发现 **Windows Storage Server** 具有价值。
 
 做决定时，请考虑数据安全、扩展能力、易用性以及与现有环境的兼容性。
 
@@ -155,7 +167,7 @@ ______
 
 ## **参考资料：**
 
-1. [FreeNAS 官方网站](https://www.freenas.org/)
+1. [FreeNAS 项目历史](https://www.truenas.com/freenas/)
 2. [Synology DiskStation Manager](https://www.synology.com/en-global/dsm)
 3. [QNAP QTS](https://www.qnap.com/qts/5.0/en-us/)
 4. [Unraid 官方网站](https://unraid.net/)

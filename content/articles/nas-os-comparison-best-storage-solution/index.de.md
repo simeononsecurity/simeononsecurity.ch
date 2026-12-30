@@ -18,15 +18,15 @@ coverCaption: "Wähle sorgfältig und speichere mühelos."
 
 **Network-Attached-Storage-Systeme (NAS)** sind für Privatpersonen und Unternehmen zu wichtigen Werkzeugen geworden, um Daten effizient zu speichern, zu verwalten und darauf zuzugreifen. Damit du das Potenzial eines NAS voll ausschöpfst, brauchst du das **passende Betriebssystem (OS)**. Ein NAS-Betriebssystem stellt die Software bereit, mit der du Speicher, Dateifreigaben, Sicherheit und weitere wichtige Funktionen verwaltest. Bei der großen Auswahl kann die Suche nach dem [**besten NAS-Betriebssystem**](https://simeononsecurity.com/articles/truenas-vs-unraid-what-is-the-best-nas-operating-system-and-platform/) schwierig sein. Dieser Artikel vergleicht beliebte NAS-Betriebssysteme und hilft dir bei einer fundierten Entscheidung.
 
-### **1. FreeNAS: Open-Source-Leistung für Datenbegeisterte**
+### **1. FreeNAS: historische Open-Source-NAS** {#1-freenas-open-source-leistung-für-datenbegeisterte}
 
-**FreeNAS** ist ein bekanntes Open-Source-NAS-Betriebssystem mit umfangreichen Funktionen und hoher Zuverlässigkeit. Es basiert auf **FreeBSD** und bietet eine **intuitive Weboberfläche**, über die du NAS-Geräte einfach verwaltest. Die Unterstützung von **ZFS**, einem fortschrittlichen Dateisystem, ermöglicht eine hohe Datenintegrität und leistungsfähige Speicherfunktionen. Dazu gehören **Deduplizierung** und **Snapshots**, die eine effiziente Datenverwaltung und einen besseren Schutz erlauben.
+**FreeNAS** war ein auf FreeBSD basierendes, dargebotsfreies (Open-Source-)NAS-Betriebssystem. Seine Web-Oberfläche verwaltete Speicher und Dateifreigaben, und sein **ZFS**-Dateisystem bot Prüfsummen, Snapshots und optionale Deduplizierung. Das Projekt vereinte FreeNAS und TrueNAS im Jahr 2020, wobei **TrueNAS CORE** FreeNAS ablöste.
 
-FreeNAS bietet viele Funktionen für Datenbegeisterte und Unternehmen, die eine kostengünstige Speicherlösung suchen. Das leistungsfähige **ZFS**-Dateisystem sorgt für Datenkonsistenz und Redundanz. So schützt es vor Datenverlust durch Hardwarefehler. Außerdem spart **Deduplizierung** Speicherplatz, indem sie doppelte Daten entfernt.
+FreeNAS sprach Heimnutzer und Unternehmen an, die **Open-Source-Speicher** suchten. Ein redundanter ZFS-Pool half beim Schutz vor Laufwerk-Ausfällen innerhalb seiner Redundanzgrenzen. Deduplizierung sparte bei Workloads mit wiederholten Daten Speicherplatz, auf Kosten eines höheren Ressourcenverbrauchs.
 
-Die Verwaltung eines FreeNAS-Systems ist dank der **benutzerfreundlichen Weboberfläche** einfach. Du kannst Speicherpools konfigurieren, Freigabeberechtigungen festlegen und automatische Backups planen. Die FreeNAS-Community arbeitet aktiv an der Plattform mit. Dadurch erscheinen regelmäßig Aktualisierungen und Verbesserungen.
+Die FreeNAS-**Web-Oberfläche** erlaubte Administratoren, Speicher-Pools zu konfigurieren, Freigabeberechtigungen festzulegen und Sicherungen zu planen. Community-Beiträge unterstützten die Entwicklung in der FreeNAS-Zeit. Verwenden Sie für eine Neuinstallation die aktuellen Release-Empfehlungen des Anbieters. [Status der TrueNAS-Software](https://www.truenas.com/docs/softwarereleases/)
 
-[Offizielle FreeNAS-Website](https://www.freenas.org/)
+[Projektgeschichte von FreeNAS](https://www.truenas.com/freenas/)
 
 ______
 
@@ -99,7 +99,7 @@ Die **Integration mit Windows Active Directory** vereinfacht die Benutzerauthent
 
 ## Aktuelle Produktnamen und Support
 
-Dieser Artikel enthält historischen Produktkontext. **FreeNAS** wurde zum Namen der TrueNAS-Produktfamilie. Prüfe vor einer aktuellen Bereitstellung den Veröffentlichungsstatus des Anbieters, statt eine alte Version oder Anwendungsliste als unterstützt anzusehen. Die Seite [TrueNAS Software Status](https://www.truenas.com/docs/softwarereleases/) führt stabile, Wartungs- und Vorabversionen auf. Der [TrueNAS-Leitfaden zum Softwarelebenszyklus](https://www.truenas.com/docs/scale/26/gettingstarted/useragreements/softwaredevelopmentlifecycle/) erklärt, dass das Projekt kein festes Supportende festlegt und seine Empfehlungen zum Softwarestatus als maßgeblich gelten.
+**FreeNAS und TrueNAS CORE** gehören zur gleichen Produkthistorie. Lesen Sie für einen aktuellen Einsatz den Release-Status des Anbieters, statt eine alte Version oder eine alte Anwendungsliste als unterstützt zu betrachten. Die Seite [Status der TrueNAS-Software](https://www.truenas.com/docs/softwarereleases/) listet stabile, Wartungs- und Early Releases. Der [Leitfaden zum TrueNAS-Lebenszyklus](https://www.truenas.com/docs/scale/26/gettingstarted/useragreements/softwaredevelopmentlifecycle/) legt dar, dass das Projekt kein festes End-of-Datum setzt und seine Empfehlungen zum Softwarestatus als maßgeblich ansieht.
 
 Anwendungskataloge, Plugin-Namen und Hardwareunterstützung ändern sich schneller als Speicherkonzepte. Prüfe vor der Installation einer App oder dem Kauf eines Geräts die aktuelle Dokumentation für [Synology DSM](https://www.synology.com/en-global/dsm), [QNAP QTS](https://www.qnap.com/qts/5.0/en-us/), [Unraid](https://unraid.net/) und [OpenMediaVault](https://www.openmediavault.org/).
 
@@ -128,6 +128,18 @@ Wähle ein NAS-Betriebssystem anhand des Speicherlayouts und der Wiederherstellu
 
 Die [CISA-Anleitung zur 3-2-1-Sicherung](https://www.cisa.gov/sites/default/files/publications/data_backup_options.pdf) empfiehlt drei Kopien auf zwei Medientypen, davon eine an einem anderen Standort. Nutze dieses Modell auch für NAS-Daten, selbst wenn das NAS Redundanz bietet.
 
+### Durchgeführte FreeNAS-Migration
+
+In diesem **Beispiel** verlegt ein kleines Büro seine Windows-Dateifreigabe **Projekte** von FreeNAS auf ein separates TrueNAS-System. Der bestehende NAS bleibt während der Übung in Betrieb. Wählen Sie ein unterstütztes Ziel-Release anhand des Softwarestatus und der Hardware-Dokumentation des Anbieters. Dieses Beispiel verwendet eine Neuinstallation und neuen Speicher. Wenn Sie beabsichtigen, den bestehenden Pool wiederzuverwenden oder eine alte Konfiguration zu importieren, prüfen Sie zuerst den unterstützten Pfad für beide exakten Versionen.
+
+Stellen Sie vorab **Zugriff auf beide NAS-Admin-Oberflächen** sicher. Bereiten Sie einen Windows-Client, eine unabhängige Sicherung und Standardkonten für jede getestete Berechtigungsstufe vor. Der Ziel-**Datensatz** ist das ZFS-Dateisystem, in dem sich die Dateien hinter der Freigabe befinden. Führen Sie ein Übungsprotokoll mit beiden Betriebssystemversionen, dem Sicherungsdatum, den erwarteten und Prüfsummen nach der Wiederherstellung sowie dem Ergebnis jedes Kontos.
+
+1. **Ziel vorbereiten.** Exportieren Sie die alte Konfiguration und dokumentieren Sie Freigabepfad, Gruppen und Berechtigungen. Bewahren Sie Konfiguration und eventuelles Verschlüsselungs-Wiederherstellungsmaterial in einem eingeschränkten Speicher auf. Vergewissern Sie sich, dass eine separate Sicherung verfügbar ist und der benannte Wiederherstellungsadministrator Zugriff auf alle Zugangsdaten hat, die zur Wiederherstellung der Sicherung erforderlich sind. Erstellen Sie die Ziel-Freigabe unter einem temporären Namen und dokumentieren Sie den erwarteten Zugriff für jede Gruppe. [TrueNAS-SMB-Dokumentation](https://www.truenas.com/docs/scale/shares/smb/)
+2. **Eine Datei wiederherstellen.** Stellen Sie eine bekannte Version von **`project-plan.pdf`** aus der unabhängigen Sicherung in einen separaten Testordner auf der neuen Freigabe wieder her. Vergleichen Sie deren SHA-256-Prüfsumme mit der für die gesicherte Version aufgezeichneten Prüfsumme und öffnen Sie das PDF von einem Client aus. Eine Abweichung oder eine nicht lesbare Datei blockiert die Umstellung.
+3. **Effektiven Zugriff testen.** Verwenden Sie getrennte gewöhnliche Konten und schließen Sie SMB-Sitzungen zwischen den Tests, und bestätigen Sie, dass ein Bearbeiter das wiederhergestellte PDF öffnet sowie eine temporäre Datei speichert und löscht. Ein Leser öffnet das PDF, erhält jedoch „Zugriff verweigert“, wenn er versucht, eine temporäre Datei zu erstellen. Ein Konto außerhalb beider Gruppen erhält „Zugriff verweigert“, wenn es versucht, das PDF über seinen Pfad zu öffnen. Weicht der Zugriff vom Plan ab, prüfen Sie sowohl die Freigabe- als auch die zugrunde liegenden Datensatz-Berechtigungen.
+4. **Entscheiden, ob umgestellt wird.** In diesem Beispiel hatte der Leser während der Übung Schreibzugriff. Das Büro ließ die alte Freigabe aktiv, korrigierte die Berechtigungen auf der neuen Freigabe und wiederholte die Prüfungen. Während des Umstellungsfensters stoppen Sie Schreibvorgänge auf die alte Freigabe, kopieren Sie die verbleibenden Änderungen, überprüfen Sie das Ziel gegen die Quelle und wiederholen Sie die Zugriffsprüfungen. Schalten Sie Client-Zuordnungen erst um, wenn Wiederherstellung, abschließender Kopiervorgang und Berechtigungen bestanden wurden.
+5. **Rollback-Pfad beibehalten.** Behalten Sie die alte Freigabe bis zum vereinbarten Beobachtungsfenster schreibgeschützt bei. Wenn Sie nach Beginn der Schreibvorgänge der Nutzer auf das Ziel zurückwechseln müssen, pausieren Sie Schreibvorgänge und gleichen Sie diese neuen Änderungen ab, bevor Sie die alte Freigabe wieder öffnen.
+
 ## NAS-Auswahl und Wiederherstellungsprüfungen 2026
 
 Wähle ein NAS-Betriebssystem anhand von Dateisystem, Erweiterungsmöglichkeiten, Backup-Werkzeugen und Wiederherstellungsprozess. Verfügbare Apps sind wichtig, aber Laufwerksausfälle und getestete Wiederherstellungen sind wichtiger.
@@ -147,7 +159,7 @@ Schätze mit dem [NAS-Kapazitätsplaner](/nas-capacity-planner/) den Speicherpla
 
 ## **Fazit:**
 
-Die Wahl des passenden NAS-Betriebssystems ist entscheidend, damit du das Potenzial deines Netzwerkspeichers ausschöpfst. Jedes hier verglichene System bietet eigene Stärken für unterschiedliche Anforderungen. Für Datenbegeisterte, die Open-Source-Zuverlässigkeit schätzen, ist **FreeNAS** eine gute Wahl. Wer ein benutzerfreundliches System mit vielen Funktionen sucht, kann **Synology DiskStation Manager (DSM)** oder **QNAP QTS** wählen. **Unraid** bietet Flexibilität und Datenredundanz. **OpenMediaVault** eignet sich für Privatanwender, die eine schlanke Lösung suchen. Unternehmen in Windows-Umgebungen können vom **Windows Storage Server** profitieren.
+Die Auswahl des richtigen NAS-Betriebssystems ist entscheidend, um das Potenzial Ihres netzgebundenen Speichers maximal auszuschöpfen. Jedes in diesem Vergleich behandelte Betriebssystem bietet einzigartige Funktionen und Stärken und spricht unterschiedliche Nutzerbedürfnisse an. Für Open-Source-ZFS-Speicher bewerten Sie ein unterstütztes **TrueNAS**-Release. Betrachten Sie **FreeNAS** bei der Planung einer Migration als Legacy-Quelle. Nutzer, die eine benutzerfreundliche und funktionsreiche Erfahrung suchen, können zu **Synology DiskStation Manager (DSM)** oder **QNAP QTS** greifen. **Unraid** hebt sich durch seine Flexibilität und Datenspeicherung/Redundanz hervor, während **OpenMediaVault** ideal für Heimnutzer ist, die eine lightweight-Lösung suchen. Unternehmen in Windows-Umgebungen können Nutzen aus dem **Windows Storage Server** ziehen.
 
 Berücksichtige bei deiner Entscheidung Datensicherheit, Skalierbarkeit, Bedienbarkeit und Kompatibilität mit deiner vorhandenen Umgebung.
 
@@ -155,7 +167,7 @@ ______
 
 ## **Quellen:**
 
-1. [Offizielle FreeNAS-Website](https://www.freenas.org/)
+1. [Projektgeschichte von FreeNAS](https://www.truenas.com/freenas/)
 2. [Synology DiskStation Manager](https://www.synology.com/en-global/dsm)
 3. [QNAP QTS](https://www.qnap.com/qts/5.0/en-us/)
 4. [Offizielle Unraid-Website](https://unraid.net/)

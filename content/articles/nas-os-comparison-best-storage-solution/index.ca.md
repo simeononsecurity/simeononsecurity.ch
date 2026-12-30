@@ -18,15 +18,15 @@ coverCaption: "Trieu bé i emmagatzemeu sense complicacions."
 
 Els sistemes d’**emmagatzematge connectat a la xarxa (NAS)** s’han convertit en eines essencials perquè particulars i empreses desin, gestionin i consultin les dades amb eficiència. Per aprofitar tot el potencial d’un NAS, necessiteu el **sistema operatiu (SO) adequat**. Un SO NAS proporciona el marc de programari per controlar l’emmagatzematge, la compartició de fitxers, la seguretat i altres funcions importants. Amb tantes opcions, triar el [**millor SO NAS**](https://simeononsecurity.com/articles/truenas-vs-unraid-what-is-the-best-nas-operating-system-and-platform/) pot resultar difícil. Aquest article compara diversos sistemes operatius NAS populars per ajudar-vos a prendre una decisió informada.
 
-### **1. FreeNAS: potència de codi obert per als apassionats de les dades**
+### **1. FreeNAS: l'històric NAS de codi obert** {#1-freenas-potència-de-codi-obert-per-als-apassionats-de-les-dades}
 
-**FreeNAS** és un sistema operatiu NAS de codi obert conegut per les funcions robustes i la fiabilitat. Basat en **FreeBSD**, ofereix una **interfície web intuïtiva** que facilita la gestió dels dispositius NAS. La compatibilitat amb **ZFS**, un sistema de fitxers avançat, permet mantenir la integritat de les dades i oferir funcions d’emmagatzematge avançades. La **deduplicació de dades** i les **instantànies** de ZFS ajuden a gestionar i protegir les dades amb eficiència.
+**FreeNAS** era un sistema operatiu NAS de codi obert basat en FreeBSD. La seva interfície web gestionava l'emmagatzematge i els recursos compartits d'arxius, i el seu sistema de fitxers **ZFS** oferia sumes de comprovació, instantànies i desdupificació opcional. El projecte va unir FreeNAS i TrueNAS el 2020, amb **TrueNAS CORE** com a successor de FreeNAS.
 
-FreeNAS ofereix moltes funcions als apassionats de les dades i a les empreses que busquen una solució econòmica. El potent sistema de fitxers **ZFS** garanteix la coherència i la redundància de les dades, i ajuda a evitar-ne la pèrdua per fallades de maquinari. La **deduplicació de dades** elimina dades repetides i optimitza l’espai d’emmagatzematge.
+FreeNAS agradava als usuaris domèstics i a les empreses que buscaven **emmagatzematge de codi obert**. Un grup ZFS redundant ajudava a protegir contra fallades de discs dins dels límits de la seva redundància. La desdupificació estalviava espai en càrregues de treball amb dades repetides, al costat d'un ús addicional de recursos.
 
-La **interfície web fàcil d’utilitzar** simplifica la gestió de FreeNAS. Podeu configurar grups d’emmagatzematge, permisos de compartició i còpies de seguretat automàtiques. La comunitat FreeNAS contribueix activament al desenvolupament de la plataforma i hi aporta actualitzacions freqüents i millores contínues.
+La **interfície web** de FreeNAS permetia als administradors configurar grups d'emmagatzematge, definir permisos dels recursos compartits i planificar còpies de seguretat. Les contribucions de la comunitat van suportar el desenvolupament durant l'era del FreeNAS. Per a una instal·lació nova, utilitzeu les recomanacions de la versió actual del proveïdor. [Estat del programari TrueNAS](https://www.truenas.com/docs/softwarereleases/)
 
-[Lloc web oficial de FreeNAS](https://www.freenas.org/)
+[Història del projecte FreeNAS](https://www.truenas.com/freenas/)
 
 ______
 
@@ -99,7 +99,7 @@ La **integració amb Windows Active Directory** simplifica l’autenticació del
 
 ## Noms actuals i assistència
 
-Aquest article inclou context històric dels productes. **FreeNAS** va passar a ser el nom de la família TrueNAS. Per a una implementació actual, consulteu l’estat de les versions del proveïdor en lloc de considerar compatible una versió antiga o una llista d’aplicacions anterior. La pàgina [TrueNAS Software Status](https://www.truenas.com/docs/softwarereleases/) enumera versions estables, de manteniment i inicials. La [guia del cicle de vida de TrueNAS](https://www.truenas.com/docs/scale/26/gettingstarted/useragreements/softwaredevelopmentlifecycle/) explica que el projecte no fixa una data de final de vida i que les recomanacions sobre l’estat del programari en són la referència.
+**FreeNAS i TrueNAS CORE** pertanyen a la mateixa història de producte. Per a un desplegament actual, llegiu l'estat de versions del proveïdor en lloc de tractar una versió antiga o una llista d'aplicacions antiga com a compatible. La pàgina [Estat del programari TrueNAS](https://www.truenas.com/docs/softwarereleases/) llista les versions estables, de manteniment i preliminars. La [guia del cicle de vida de TrueNAS](https://www.truenas.com/docs/scale/26/gettingstarted/useragreements/softwaredevelopmentlifecycle/) indica que el projecte no estableix una data fixa de fi de suport i utilitza les seves recomanacions d'estat del programari com a referència.
 
 Els catàlegs d’aplicacions, els noms dels complements i la compatibilitat del maquinari canvien més de pressa que els conceptes d’emmagatzematge. Consulteu la documentació actual de [Synology DSM](https://www.synology.com/en-global/dsm), [QNAP QTS](https://www.qnap.com/qts/5.0/en-us/), [Unraid](https://unraid.net/) i [OpenMediaVault](https://www.openmediavault.org/) abans d’instal·lar una aplicació o comprar un dispositiu.
 
@@ -128,6 +128,18 @@ Trieu un sistema operatiu NAS segons la disposició de l’emmagatzematge i els 
 
 La [guia de còpies 3-2-1 de la CISA](https://www.cisa.gov/sites/default/files/publications/data_backup_options.pdf) recomana tres còpies, dos tipus de suport i una còpia fora de les instal·lacions. Apliqueu el model a les dades del NAS, encara que tingui redundància.
 
+### Migració de FreeNAS resolta
+
+En aquest **exemple**, una petita oficina trasllada el recurs compartit d'arxius de Windows **Projectes** de FreeNAS a un sistema TrueNAS separat. El NAS existent continua en servei durant l'assaig. Utilitzeu l'estat del programari i la documentació de hardware del proveïdor per triar una versió de destinació compatible. Aquest exemple utilitza una instal·lació nua i emmagatzematge nou. Si teniu previst reutilitzar el grup existent o importar una configuració antiga, comproveu primer el camí compatible per a les dues versions exactes.
+
+Abans de començar, organitzeu l'**accés a les dues interfícies d'administració del NAS**, un client Windows, una còpia de seguretat independent i comptes d'assaig habituals per a cada nivell de permís. El **conjunt de dades** de destinació és el sistema de fitxers ZFS que conté els darrers darrers del recurs compartit. Maintain one rehearsal record with both OS versions, the backup date, the expected and restored checksums, and each account's result.
+
+1. **Preparar la destinació.** Exporteu la configuració antiga i documenteu el camí del recurs compartit, els grups i els permisos. Conserveu la configuració i qualsevol material de recuperació de xifratge en un emmagatzematge restringit. Verifiqueu que hi ha una còpia de seguretat separada disponible i que l'administrador designat per a la recuperació té accés a les credencials necessàries per restaurar la còpia. Creeu el recurs compartit de destinació amb un nom temporal i registreu l'accés esperat per a cada grup. [Documentació SMB de TrueNAS](https://www.truenas.com/docs/scale/shares/smb/)
+2. **Restaurar un fitxer.** Restoreu una versió coneguda de **`project-plan.pdf`** des de la còpia de seguretat independent a una carpeta d'assaig separada al nou recurs compartit. Compareu la seva suma de comprovació SHA-256 amb la registrada per a la versió copiada i obriu el PDF des d'un client. Una discrepancia o un fitxer il·legible bloqueja el canvi.
+3. **Provar l'accés eficient.** Amb comptes habituals separats i tancant les sessions SMB entre proves, confirmeu que un editor obre el PDF restaurat i desa i elimina un fitxer provisional. Un lector obre el PDF però rep Accés denegat en intentar crear un fitxer provisional. Un compte fora de tots dos grups rep Accés denegat en intentar obrir el PDF pel seu camí. Si l'accés difereix del previst, inspeccioneu els permisos tant del recurs compartit com del conjunt de dades subjacent.
+4. **Decidir si cal fer el canvi.** En aquest exemple, el lector tenia accés d'escriptura durant l'assaig. L'oficina va mantenir el vell recurs compartit actiu, va corregir els permisos al nou recurs compartit i va repetir les comprovacions. Durant la finestra de canvi, atureu les escriptures al vell recurs compartit, copieu els canvis restants, verifiqueu la destinació contra l'origen i repetiu les comprovacions d'accés. Canvieu les connexions de les unitats de xarxa als clients només després que la restauració, la còpia final i els permisos passin.
+5. **Mantenir un camí de reversió.** Conserveu el vell recurs compartit en només lectura durant la finestra d'observació acordada. Si cal tornar enrere després que els usuaris comencin a escriure a la destinació, pauseu les escriptures i concilieu aquests nous canvis abans de reobrir el vell recurs compartit.
+
 ## Comprovacions de selecció i recuperació NAS de 2026
 
 Trieu el sistema operatiu NAS segons el sistema de fitxers, les opcions d’ampliació, les eines de còpia de seguretat i el procés de recuperació. La disponibilitat d’aplicacions importa, però les fallades d’emmagatzematge i les proves de restauració importen més.
@@ -147,7 +159,7 @@ Fes servir la [calculadora de capacitat NAS](/nas-capacity-planner/) per estimar
 
 ## **Conclusió:**
 
-Triar el sistema operatiu NAS adequat és essencial per aprofitar al màxim l’emmagatzematge connectat a la xarxa. Cada sistema d’aquesta comparativa té funcions i punts forts propis per a necessitats diferents. **FreeNAS** és una bona opció per als apassionats de les dades que valoren la fiabilitat del codi obert. Si voleu una experiència fàcil d’utilitzar i completa, podeu triar **Synology DiskStation Manager (DSM)** o **QNAP QTS**. **Unraid** destaca per la flexibilitat i la redundància de dades, mentre que **OpenMediaVault** és ideal per a qui busca una solució lleugera per a casa. Les empreses amb entorns Windows poden trobar útil **Windows Storage Server**.
+Triar el sistema operatiu NAS adequat és essencial per maximitzar el potencial del vostre emmagatzematge xarxa. Cada SO analitzat en aquesta comparativa ofereix característiques i punts forts únics, adaptats a necessitats d'usuari diferents. Per a emmagatzematge ZFS de codi obert, avalueu una versió compatible de **TrueNAS**. Tracteu **FreeNAS** com a font heretada en planificar una migració. Els usuaris que busquen una experiència senzilla i completa poden optar per **Synology DiskStation Manager (DSM)** o **QNAP QTS**. **Unraid** destaca per la seva flexibilitat i redundància de dades, mentre que **OpenMediaVault** és ideal per a usuaris domèstics que busquen una solució lleugera. Les empreses en entorns Windows poden trobar valor al **Windows Storage Server**.
 
 A l’hora de decidir, tingueu en compte la seguretat de les dades, l’escalabilitat, la facilitat d’ús i la compatibilitat amb l’entorn actual.
 
@@ -155,7 +167,7 @@ ______
 
 ## **Referències:**
 
-1. [Lloc web oficial de FreeNAS](https://www.freenas.org/)
+1. [Història del projecte FreeNAS](https://www.truenas.com/freenas/)
 2. [Synology DiskStation Manager](https://www.synology.com/en-global/dsm)
 3. [QNAP QTS](https://www.qnap.com/qts/5.0/en-us/)
 4. [Lloc web oficial d’Unraid](https://unraid.net/)

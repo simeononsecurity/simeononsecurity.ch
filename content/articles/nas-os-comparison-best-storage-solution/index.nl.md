@@ -18,15 +18,15 @@ coverCaption: "Kies bewust en sla eenvoudig op."
 
 **Network-attached storage (NAS)** is een belangrijk hulpmiddel geworden voor particulieren en bedrijven die gegevens efficiënt willen opslaan, beheren en gebruiken. Om een NAS optimaal te benutten, heb je het juiste **besturingssysteem (OS)** nodig. Een NAS-OS levert de software voor opslagbeheer, bestandsdeling, beveiliging en andere belangrijke functies. Door het grote aanbod is het lastig om het [**beste NAS-OS**](https://simeononsecurity.com/articles/truenas-vs-unraid-what-is-the-best-nas-operating-system-and-platform/) te kiezen. Dit artikel vergelijkt populaire NAS-besturingssystemen en helpt je een goed onderbouwde keuze te maken.
 
-### **1. FreeNAS: open-sourcekracht voor data-enthousiastelingen**
+### **1. FreeNAS: historische open-source NAS** {#1-freenas-open-sourcekracht-voor-data-enthousiastelingen}
 
-**FreeNAS** is een bekend open-source NAS-besturingssysteem met uitgebreide functies en een goede reputatie op het gebied van betrouwbaarheid. Het is gebaseerd op **FreeBSD** en heeft een **intuïtieve webinterface** waarmee je NAS-apparaten eenvoudig beheert. Ondersteuning voor **ZFS**, een geavanceerd bestandssysteem, biedt sterke gegevensintegriteit en uitgebreide opslagmogelijkheden. ZFS-functies zoals **gegevensdeduplicatie** en **snapshots** ondersteunen efficiënt beheer en bescherming van gegevens.
+**FreeNAS** was een op FreeBSD gebaseerd, open-source NAS-besturingssysteem. De webinterface beheerde opslag en bestandspshares, en het **ZFS**-bestandssysteem bood checksums, snapshots en optionele deduplicatie. Het project voegde FreeNAS en TrueNAS in 2020 samen, waarbij **TrueNAS CORE** FreeNAS opvolgde.
 
-FreeNAS biedt veel functies aan data-enthousiastelingen en bedrijven die een betaalbare opslagoplossing zoeken. Het krachtige **ZFS**-bestandssysteem zorgt voor consistentie en redundantie en helpt gegevensverlies door hardwarestoringen te voorkomen. **Gegevensdeduplicatie** verwijdert dubbele gegevens en bespaart opslagruimte.
+FreeNAS sprak thuisgebruikers en bedrijven aan die op zoek waren naar **open-source opslag**. Een redundante ZFS-pool hielp bescherming te bieden tegen schijfuitval binnen de redundantiegrenzen van de pool. Deduplicatie bespaarde ruimte bij workloads met herhaalde gegevens, ten koste van extra resourcegebruik.
 
-De **gebruiksvriendelijke webinterface** maakt FreeNAS eenvoudig te beheren. Je stelt opslagpools en deelmachtigingen in en plant automatische back-ups. De FreeNAS-community draagt actief bij aan de ontwikkeling van het platform, waardoor het geregeld updates en verbeteringen krijgt.
+Met de **webinterface** van FreeNAS konden beheerders opslagpools configureren, sharrechten instellen en back-ups inplannen. Bijdragen uit de community ondersteunden de ontwikkeling tijdens het FreeNAS-tijdperk. Gebruik voor een nieuwe installatie de aanbevelingen van de leverancier voor de actuele release. [TrueNAS Software Status](https://www.truenas.com/docs/softwarereleases/)
 
-[Officiële website van FreeNAS](https://www.freenas.org/)
+[Projectgeschiedenis van FreeNAS](https://www.truenas.com/freenas/)
 
 ______
 
@@ -99,7 +99,7 @@ Met **opslaglagen** deel je gegevens in naar belang en toegangsfrequentie. Veelg
 
 ## Huidige namen en ondersteuning
 
-Dit artikel bevat historische productinformatie. **FreeNAS** werd de naam van de TrueNAS-productfamilie. Controleer voor een huidige implementatie de actuele releasestatus van de leverancier. Beschouw een oude versie of app-lijst niet als ondersteund. De pagina [TrueNAS Software Status](https://www.truenas.com/docs/softwarereleases/) vermeldt stabiele, onderhouds- en vroege releases. De [TrueNAS-levenscyclusgids](https://www.truenas.com/docs/scale/26/gettingstarted/useragreements/softwaredevelopmentlifecycle/) zegt dat het project geen vaste einddatum bepaalt en zijn aanbevelingen over softwarestatus als uitgangspunt gebruikt.
+**FreeNAS en TrueNAS CORE** behoren tot hetzelfde productverhaal. Lees voor een huidige implementatie de releasestatus van de leverancier, in plaats van een oude versie of oude applicatielijst als ondersteund te beschouwen. De pagina [TrueNAS Software Status](https://www.truenas.com/docs/softwarereleases/) somt stabiele releases, onderhoudsversies en voorlopige releases op. In de [handleiding voor de levenscyclus van TrueNAS](https://www.truenas.com/docs/scale/26/gettingstarted/useragreements/softwaredevelopmentlifecycle/) staat dat het project geen vaste end-of-life-datum hanteert en de softwarestatusaanbevelingen van de leverancier als autoritatieve bron gebruikt.
 
 Appcatalogi, plug-inbenamingen en hardwareondersteuning veranderen sneller dan opslagconcepten. Controleer de actuele documentatie voor [Synology DSM](https://www.synology.com/en-global/dsm), [QNAP QTS](https://www.qnap.com/qts/5.0/en-us/), [Unraid](https://unraid.net/) en [OpenMediaVault](https://www.openmediavault.org/) voordat je een app installeert of een apparaat koopt.
 
@@ -128,6 +128,18 @@ Kies een NAS-OS op basis van de opslagindeling en herstelvereisten. Een lijst me
 
 De [CISA-richtlijn voor 3-2-1-back-ups](https://www.cisa.gov/sites/default/files/publications/data_backup_options.pdf) adviseert drie kopieën, twee mediatypen en één kopie op een andere locatie. Pas dit model ook op NAS-gegevens toe als de NAS redundantie heeft.
 
+### Uitgewerkte FreeNAS-migratie
+
+In dit **voorbeeld** verplaatst een klein kantoor zijn Windows-bestandsshare **Projects** van FreeNAS naar een apart TrueNAS-systeem. De bestaande NAS blijft tijdens de repetitie in gebruik. Gebruik de softwarestatus en de hardwaredocumentatie van de leverancier om een ondersteunde doelrelease te kiezen. Dit voorbeeld gebruikt een nieuwe installatie en nieuwe opslag. Als u van plan bent de bestaande pool opnieuw te gebruiken of een oude configuratie te importeren, controleer dan eerst het ondersteunde pad voor beide exacte versies.
+
+Regel voordat u begint **toegang tot beide NAS-beheeromgevingen**, een Windows-client, een onafhankelijke back-up en gewone testaccounts voor elk permissieniveau. De **doeldataset** is het ZFS-bestandssysteem met de bestanden achter de share. Houd een repetitieverslag bij met beide OS-versies, de back-updatum, de verwachte en herstelde checksums en het resultaat van elk account.
+
+1. **Bereid het doelsysteem voor.** Exporteer de oude configuratie en documenteer het pad van de share, de groepen en de permissies. Bewaar de configuratie en eventueel versleutelingsherstelmaterialen in een afgesloten opslag. Controleer of een aparte back-up beschikbaar is en of de aangewezen herstelbeheerder toegang heeft tot de inloggegevens die nodig zijn om de back-up te herstellen. Maak de share op het doelsysteem aan onder een tijdelijke naam en leg de verwachte toegang per groep vast. [TrueNAS SMB-documentatie](https://www.truenas.com/docs/scale/shares/smb/)
+2. **Herstel een bestand.** Herstel een bekende versie van **`project-plan.pdf`** uit de onafhankelijke back-up naar een aparte testmap op de nieuwe share. Vergelijk de SHA-256-checksum ervan met de checksum die is vastgelegd voor de gearchiveerde versie en open de PDF vanaf een client. Een afwijking of een onleesbaar bestand blokkeert de overschakeling.
+3. **Test de effectieve toegang.** Gebruik aparte gewone accounts en sluit SMB-sessies tussen de tests, en bevestig dat een redacteur de herstelde PDF opent, een tijdelijk bestand opslaat en verwijdert. Een lezer opent de PDF maar krijgt Melding toegang geweigerd bij de poging een tijdelijk bestand aan te maken. Een account buiten beide groepen krijgt Melding toegang geweigerd bij de poging de PDF via het pad te openen. Wijkt de toegang af van het plan, controleer dan zowel de machtigingen van de share als die van de onderliggende dataset.
+4. **Beslis of u overschakelt.** In dit voorbeeld had de lezer tijdens de repetitie schrijftoegang. Het kantoor hield de oude share actief, corrigeerde de permissies op de nieuwe share en herhaalde de controles. Stop tijdens het overschakelvenster schrijfacties naar de oude share, kopieer de resterende wijzigingen, verifieer het doelsysteem aan de hand van de bron en herhaal de toegangstests. Schakel client-mappingen pas over nadat het herstel, de laatste kopie en de permissies zijn goedgekeurd.
+5. **Houd een terugweg aan.** Houd de oude share gedurende de afgesproken observatieperiode read-only behouden. Als u moet terugschakelen nadat gebruikers naar het doelsysteem gaan schrijven, pauzeer schrijfacties en verwerk die nieuwe wijzigingen voordat u de oude share weer opent.
+
 ## NAS-keuze en herstelcontroles voor 2026
 
 Kies een NAS-OS op basis van het bestandssysteem, uitbreidingsmogelijkheden, back-upsoftware en herstelproces. De beschikbaarheid van apps is relevant, maar opslagstoringen en hersteltests wegen zwaarder.
@@ -147,7 +159,7 @@ Gebruik de [NAS-capaciteitsplanner](/nas-capacity-planner/) om de opslagruimte v
 
 ## **Conclusie:**
 
-Het juiste NAS-besturingssysteem kiezen is belangrijk om netwerkopslag optimaal te benutten. Elk systeem in deze vergelijking heeft eigen sterke punten voor verschillende behoeften. **FreeNAS** is een goede keuze voor data-enthousiastelingen die open-sourcebetrouwbaarheid waarderen. Wie gebruiksgemak en veel functies zoekt, kan **Synology DiskStation Manager (DSM)** of **QNAP QTS** kiezen. **Unraid** onderscheidt zich met flexibiliteit en gegevensredundantie. **OpenMediaVault** past bij thuisgebruikers die een lichtgewicht oplossing zoeken. Bedrijven met Windows-omgevingen kunnen baat hebben bij **Windows Storage Server**.
+Het kiezen van het juiste NAS-besturingssysteem is essentieel om het potentieel van uw netwerksysteembewaring (NAS) maximaal benutten. Elk besturingssysteem in deze vergelijking biedt unieke functies en sterktepunten en is gericht op andere gebruikersbehoeften. Beoordeel voor open-source ZFS-opslag een ondersteunde **TrueNAS**-release. Beschouw **FreeNAS** als een legacy-bron bij het plannen van een migratie. Gebruikers die een gebruiksvriendelijke en functierijke ervaring zoeken, kunnen kiezen voor **Synology DiskStation Manager (DSM)** of **QNAP QTS**. **Unraid** valt op door zijn flexibiliteit en gegevensredundantie, terwijl **OpenMediaVault** ideaal is voor thuisgebruikers die een lichtgewicht oplossing zoeken. Bedrijven in Windows-omgevingen kunnen waarde vinden in de **Windows Storage Server**.
 
 Houd bij je keuze rekening met gegevensbeveiliging, schaalbaarheid, gebruiksgemak en compatibiliteit met je bestaande omgeving.
 
@@ -155,7 +167,7 @@ ______
 
 ## **Bronnen:**
 
-1. [Officiële website van FreeNAS](https://www.freenas.org/)
+1. [Projectgeschiedenis van FreeNAS](https://www.truenas.com/freenas/)
 2. [Synology DiskStation Manager](https://www.synology.com/en-global/dsm)
 3. [QNAP QTS](https://www.qnap.com/qts/5.0/en-us/)
 4. [Officiële website van Unraid](https://unraid.net/)

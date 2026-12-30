@@ -19,15 +19,15 @@ coverCaption: "Choose wisely, store effortlessly."
 **Network-Attached Storage (NAS)** systems have become essential tools for individuals and businesses alike to store, manage, and access their data efficiently. To fully use the potential of a NAS, you need to have the **best operating system (OS)** running on it. A NAS OS provides the necessary software framework to control data storage, file sharing, security, and other essential functions. With numerous NAS OS options available, choosing the [**best NAS OS**](https://simeononsecurity.com/articles/truenas-vs-unraid-what-is-the-best-nas-operating-system-and-platform/) can be a daunting task. This article aims to compare and contrast some popular NAS operating systems, helping you make an informed decision.
 
 
-### **1. FreeNAS: Open-Source Powerhouse for Data Enthusiasts**
+### **1. FreeNAS: Historical Open-Source NAS** {#1-freenas-open-source-powerhouse-for-data-enthusiasts}
 
-**FreeNAS** is a prominent open-source NAS operating system known for its robust features and reliability. Developed based on **FreeBSD**, FreeNAS provides an **intuitive web interface** that makes it easy for users to manage their NAS devices. Its support for **ZFS**, a advanced file system, allows for excellent data integrity and advanced storage capabilities. ZFS features such as **data deduplication** and **snapshots** enable efficient data management and protection.
+**FreeNAS** was a FreeBSD-based, open-source NAS operating system. Its web interface managed storage and file shares, and its **ZFS** filesystem provided checksums, snapshots, and optional deduplication. The project combined FreeNAS and TrueNAS in 2020, with **TrueNAS CORE** succeeding FreeNAS.
 
-FreeNAS offers many features suitable for data enthusiasts and businesses seeking a cost-effective storage solution. The powerful **ZFS** file system ensures data consistency and redundancy, protecting against data loss due to hardware failures. Also, **data deduplication** eliminates duplicate data, optimizing storage space use.
+FreeNAS appealed to home users and businesses seeking **open-source storage**. A redundant ZFS pool helped protect against drive failures within its redundancy limits. Deduplication saved space on workloads with repeated data, at the cost of additional resource use.
 
-Managing a FreeNAS system is straightforward with its **user-friendly web interface**, which allows users to configure storage pools, set up sharing permissions, and schedule automated backups effortlessly. On top of that, the FreeNAS community actively contributes to the platform's development, resulting in frequent updates and continuous improvement.
+The FreeNAS **web interface** let administrators configure storage pools, set share permissions, and schedule backups. Community contributions supported development during the FreeNAS era. For a new installation, use the vendor's current release recommendations. [TrueNAS Software Status](https://www.truenas.com/docs/softwarereleases/)
 
-[FreeNAS Official Website](https://www.freenas.org/)
+[FreeNAS project history](https://www.truenas.com/freenas/)
 
 ______
 
@@ -101,7 +101,7 @@ The **storage tiering** capability in Windows Storage Server allows users to cla
 
 ## Current Names and Support
 
-This article includes historical product context. **FreeNAS** became the TrueNAS family name. For a current deployment, read the vendor's release status instead of treating an old version or old application list as supported. The [TrueNAS Software Status](https://www.truenas.com/docs/softwarereleases/) page lists stable, maintenance, and early releases. The [TrueNAS lifecycle guide](https://www.truenas.com/docs/scale/26/gettingstarted/useragreements/softwaredevelopmentlifecycle/) states the project does not set a fixed end-of-life date and uses its software status recommendations as the authority.
+**FreeNAS and TrueNAS CORE** belong to the same product history. For a current deployment, read the vendor's release status instead of treating an old version or old application list as supported. The [TrueNAS Software Status](https://www.truenas.com/docs/softwarereleases/) page lists stable, maintenance, and early releases. The [TrueNAS lifecycle guide](https://www.truenas.com/docs/scale/26/gettingstarted/useragreements/softwaredevelopmentlifecycle/) states the project does not set a fixed end-of-life date and uses its software status recommendations as the authority.
 
 Vendor application catalogs, plugin names, and hardware support change faster than storage concepts. Check the current documentation for [Synology DSM](https://www.synology.com/en-global/dsm), [QNAP QTS](https://www.qnap.com/qts/5.0/en-us/), [Unraid](https://unraid.net/), and [OpenMediaVault](https://www.openmediavault.org/) before installing an app or buying a device.
 
@@ -130,6 +130,17 @@ Use the storage layout and recovery requirements to choose a NAS OS. A feature l
 
 The [CISA 3-2-1 backup guidance](https://www.cisa.gov/sites/default/files/publications/data_backup_options.pdf) recommends three copies, two media types, and one offsite copy. Apply the model to NAS data even when the NAS has redundancy.
 
+### Worked FreeNAS Migration
+
+In this **example**, a small office moves its **Projects** Windows file share from FreeNAS to a separate TrueNAS system. The existing NAS stays in service during the rehearsal. Use the vendor's software status and hardware documentation to choose a supported target release. This example uses a fresh installation and new storage. If you plan to reuse the existing pool or import an old configuration, check the supported path for both exact versions first.
+
+Before you start, arrange **access to both NAS admin interfaces**, a Windows client, an independent backup, and ordinary test accounts for each permission level. The destination **dataset** is the ZFS filesystem holding the files behind the share. Keep a rehearsal record with both OS versions, the backup date, the expected and restored checksums, and each account's result.
+
+1. **Prepare the destination.** Export the old configuration and document its share path, groups, and permissions. Keep configuration and any encryption recovery material in restricted storage. Verify a separate backup is available and the designated recovery administrator has access to any credentials required to restore the backup. Create the destination share under a temporary name and record the expected access for each group. [TrueNAS SMB documentation](https://www.truenas.com/docs/scale/shares/smb/)
+2. **Restore a file.** Restore a known version of **`project-plan.pdf`** from the independent backup to a separate test folder on the new share. Compare its SHA-256 checksum with the checksum recorded for the backed-up version and open the PDF from a client. A mismatch or unreadable file blocks the cutover.
+3. **Test effective access.** Using separate ordinary accounts and closing SMB sessions between tests, confirm an editor opens the restored PDF and saves and deletes a scratch file. A reader opens the PDF but receives Access Denied when attempting to create a scratch file. An account outside both groups receives Access Denied when attempting to open the PDF by its path. If access differs from the plan, inspect both the share and underlying dataset permissions.
+4. **Decide whether to switch.** In this example, the reader had write access during rehearsal. The office kept the old share live, corrected permissions on the new share, and repeated the checks. During the cutover window, stop writes to the old share, copy the remaining changes, verify the destination against the source, and repeat the access checks. Switch client mappings only after the restore, final copy, and permissions pass.
+5. **Keep a rollback path.** Retain the old share read-only through the agreed observation window. If you need to switch back after users start writing to the destination, pause writes and reconcile those new changes before reopening the old share.
 
 
 ## 2026 NAS Selection and Recovery Checks
@@ -151,7 +162,7 @@ Use the [NAS Capacity Planner](/nas-capacity-planner/) to estimate storage for e
 
 ## **Conclusion:**
 
-Selecting the right NAS operating system is vital for maximizing the potential of your network-attached storage. Each OS discussed in this comparison offers unique features and strengths, catering to different user needs. For data enthusiasts who value open-source reliability, **FreeNAS** is an excellent choice. Users seeking a user-friendly and feature-rich experience can opt for **Synology DiskStation Manager (DSM)** or **QNAP QTS**. **Unraid** stands out for its flexibility and data redundancy, while **OpenMediaVault** is ideal for home users looking for a lightweight solution. Businesses in Windows environments may find value in the **Windows Storage Server**.
+Selecting the right NAS operating system is vital for maximizing the potential of your network-attached storage. Each OS discussed in this comparison offers unique features and strengths, catering to different user needs. For open-source ZFS storage, evaluate a supported **TrueNAS** release. Treat **FreeNAS** as a legacy source when planning a migration. Users seeking a user-friendly and feature-rich experience can opt for **Synology DiskStation Manager (DSM)** or **QNAP QTS**. **Unraid** stands out for its flexibility and data redundancy, while **OpenMediaVault** is ideal for home users looking for a lightweight solution. Businesses in Windows environments may find value in the **Windows Storage Server**.
 
 Remember, when making your decision, consider factors like data security, scalability, ease of use, and compatibility with your existing setup.
 
@@ -159,7 +170,7 @@ ______
 
 ## **References:**
 
-1. [FreeNAS Official Website](https://www.freenas.org/)
+1. [FreeNAS project history](https://www.truenas.com/freenas/)
 2. [Synology DiskStation Manager](https://www.synology.com/en-global/dsm)
 3. [QNAP QTS](https://www.qnap.com/qts/5.0/en-us/)
 4. [Unraid Official Website](https://unraid.net/)
