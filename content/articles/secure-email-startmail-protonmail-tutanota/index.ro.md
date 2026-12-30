@@ -1,7 +1,7 @@
 ---
 title: "Comparație între serviciile de e-mail securizat: StartMail versus ProtonMail și Tutanota"
 date: 2023-08-24
-lastmod: 2026-11-29
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Află ce serviciu de e-mail securizat ți se potrivește. Compară StartMail, ProtonMail și Tutanota în privința confidențialității, securității și funcțiilor."
@@ -53,7 +53,7 @@ Cu servicii precum [**StartMail**](https://www.startmail.com/), [**ProtonMail**]
 
 Printre îmbunătățirile recente se numără:
 
-- **Aplicații mobile îmbunătățite**: aplicații native pentru iOS și Android, cu performanță mai bună și acces offline.
+- **Aplicatii mobile**: StartMail ofera aplicatii native pentru iOS si Android. [Documentatia aplicatiei mobile StartMail](https://support.startmail.com/hc/en-us/articles/38992150701469-The-StartMail-App-for-iOS-and-Android)
 - **Administrarea avansată a aliasurilor**: creează până la 100 de adrese de unică folosință, cu date de expirare personalizate.
 - **Gestionarea îmbunătățită a cheilor PGP**: import și export simplificate, cu descoperirea automată a cheilor.
 - **Integrarea calendarului**: calendar securizat și criptat, cu programarea întâlnirilor.
@@ -196,7 +196,7 @@ Alegerea între **StartMail și ProtonMail** înseamnă compararea a doi furnizo
 - Ușor de învățat pentru utilizatorii care migrează de la Gmail sau Outlook.
 - Interfață excelentă pentru administrarea aliasurilor.
 - Design orientat spre desktop și aplicații mobile adaptabile.
-- Încărcare rapidă și puține elemente care distrag atenția.
+- Inglobare vizuala minima
 - Structură tradițională de foldere, familiară pentru majoritatea utilizatorilor.
 
 **Interfața ProtonMail**:
@@ -265,22 +265,16 @@ Alegerea între **StartMail și ProtonMail** înseamnă compararea a doi furnizo
 ### Performanță și fiabilitate
 
 **Performanța StartMail**:
-- Timp mediu de trimitere a e-mailului: 1–2 secunde.
-- Disponibilitatea serverelor: 99,9% (date din 2026).
-- Timpul de încărcare a aplicației web: sub 2 secunde.
-- Reactivitatea aplicației mobile: excelentă.
-- Sincronizare IMAP: foarte rapidă, datorită suportului nativ.
-- Căutare: rapidă, dar de bază.
+- Cifre anterioare, neverificate: 1–2 secunde pentru trimitere, sub 2 secunde pentru incarcarea aplicatiei web si 99.9% disponibilitate. Fereastra de masurare si modul de calcul nu sunt disponibile.
+- IMAP nativ suporta clienti terti. Testeaza viteza de sincronizare a cutiei postale separat de viteza webmail. [Setarile IMAP si SMTP StartMail](https://support.startmail.com/hc/en-us/articles/360006596718-Server-addresses)
+- Testeaza capacitatea de raspuns pe mobil si cautarea cu aceleasi sarcini din casuta primirii pe care te astepti sa le folosesti.
 
 **Performanța ProtonMail**:
-- Timp mediu de trimitere a e-mailului: 2–3 secunde.
-- Disponibilitatea serverelor: 99,95% (date din 2026).
-- Timpul de încărcare a aplicației web: 2–3 secunde, parțial din cauza funcțiilor suplimentare.
-- Reactivitatea aplicației mobile: excelentă.
-- Bridge: performanță bună, dar configurarea este mai complexă.
-- Căutare: excelentă, cu căutare criptată în text integral.
+- Cifre anterioare, neverificate: 2–3 secunde pentru trimitere, 2–3 secunde pentru incarcarea aplicatiei web si 99.95% disponibilitate. Fereastra de masurare si modul de calcul nu sunt disponibile.
+- **Proton Mail Bridge** adauga o componenta separata la configurarea clientului terț. Masoara sincronizarea prin Bridge separat de performanta webmail sau a aplicatiei native.
+- Cautarea in continutul mesajelor necesita construirea unui index local in clientul web. Inregistreaza starea indexului la masurarea cautarii. [Documentatia cautarii mesajelor Proton Mail](https://proton.me/support/search-message-content)
 
-**Verdict**: StartMail este puțin mai rapid pentru operațiuni de bază. ProtonMail oferă funcții avansate cu un cost mic de performanță. Ambele servicii sunt foarte fiabile.
+**Limita comparatiei.** Cifrele anterioare nu sustin nici un clasament al vitezei, nici o comparatie a fiabilitatii. Disponibilitatea necesita o perioada de monitorizare documentata si criterii consecvente pentru intreruperi.
 
 ### Asistența pentru clienți
 
@@ -327,7 +321,7 @@ Alegerea între **StartMail și ProtonMail** înseamnă compararea a doi furnizo
 - Ai nevoie de multe aliasuri, până la 100 de adrese de unică folosință.
 - Preferi IMAP/SMTP nativ pentru clienți desktop.
 - Ești confortabil cu plata anuală.
-- Prioritizezi viteza și simplitatea în locul unui număr mare de funcții.
+- Apreciezi o aranjare simpla in fata unui set mai amplu de functii
 - Ai nevoie de o implementare PFS solidă.
 - Nu ai nevoie de VPN sau stocare cloud integrată.
 
@@ -390,11 +384,11 @@ Să comparăm toți cei trei furnizori în mai multe domenii importante.
 - **Accesul furnizorului**: ProtonMail (fără accesul furnizorului) = Tutanota (pe client) > StartMail (criptare în repaus).
 - **Breșe de date**: toate trei stochează date criptate, reducând impactul unei breșe.
 
-### Teste de performanță (2026)
+### Masuratori de performanta si metoda de test {#teste-de-performanță-2026}
 
-Pe baza testelor independente:
+**Cifre anterioare, neverificate.** Acest tabel pastreaza cifrese listate anterior in acest ghid. Datele testelor, conditiile si rularile individuale nu sunt disponibile. Aceste valori nu stabilesc rezultate de referinta, variatie intre rulari sau un clasament al furnizorilor.
 
-| Metrică | StartMail | ProtonMail | Tutanota |
+| Metrica anterioara (neverificata) | StartMail | ProtonMail | Tutanota |
 |--------|-----------|------------|----------|
 | **Încărcarea aplicației web** | 1,8 s | 2,5 s | 2,2 s |
 | **Trimiterea unui e-mail** | 1,5 s | 2,3 s | 2,0 s |
@@ -403,7 +397,43 @@ Pe baza testelor independente:
 | **Încărcarea atașamentului (10 MB)** | 3,2 s | 4,1 s | 3,8 s |
 | **Timpul de răspuns al serverului** | 145 ms | 210 ms | 180 ms |
 
-**Verdict de performanță**: StartMail este cel mai rapid pentru operațiuni simple, Tutanota oferă un echilibru bun, iar ProtonMail sacrifică puțină viteză pentru funcții suplimentare.
+#### Metoda de test repetabila
+
+**Configurarea.** Foloseste cutii postale de test dedicate pe planuri comparabile si un singur destinatar controlat pentru mesaje fictive. Foloseste acelasi computer, aceeasi versiune de browser, acelasi telefon, aceeasi retea si aceeasi regiune de test pentru toti furnizorii. Inregistreaza data, planul, versiunile clientului si ale sistemului de operare, tipul conexiunii si instrumentul de cronometrare. Pentru actiunile vizibile ale aplicatiei, foloseste o inregistrare de ecran si citeste marcajele de timp pentru cadrul de inceput si cel de sfarsit.
+
+**Sarcina de lucru.** Incarca aceleasi 1.000 de mesaje sintetice cu potriviri cunoscute pentru o cautare dupa subiect. Asteapta terminarea oricaror indexuri locale. Foloseste acelasi text al mesajului, fara atasament, pentru testul de trimitere. Foloseste acelasi atasament fictiv de **10 MB (10.000.000 de octeti)** pentru testul de incarcare. Foloseste webmail pentru toate actiunile din casuta de primire pe desktop, astfel incat comparatia sa nu amestece webmail cu IMAP sau Bridge.
+
+| Metrica | Evenimente de inceput si sfarsit |
+|---|---|
+| **Incarcarea aplicatiei web** | De la reincarcarea unei casute de primire deja autentificate pana la o lista de mesaje populata si interactiva. Pentru rularile la rece, sterge doar cache-ul HTTP al browserului inainte de fiecare rulare. Pastreaza cookie-urile si datele locale de cautare. Pentru rularile la cald, incarca o data cache-ul cu o incarcare a casutei de primire nemasurata inainte de fiecare rulare. |
+| **Trimiterea emailului** | De la apasarea pe Trimite pana cand dosarul Trimise ale expeditorului afiseaza mesajul fictiv etichetat unic. Confirma sosirea in aceeasi cutie postala controlata. Inregistreaza intarzierea de livrare catre destinatar ca metrica separata, daca este masurata. |
+| **Cautare, 1.000 de mesaje** | De la trimiterea interogarii pana la o lista stabila de rezultate cu potrivile asteptate. Foloseste acelasi domeniu de cautare si verifica numarul de rezultate. Cronometreaza crearea indexului separat. |
+| **Pornirea aplicatiei mobile** | De la lansarea aplicatiei native autentificate, dupa inchiderea procesului acesteia, pana la o casuta de primire populata si interactiva. Pastreaza telefonul, starea aplicatiei si conditiile de sincronizare neschimbate. |
+| **Incarcarea unui atasament de 10 MB** | De la confirmarea aceluiasi fisier in selectorul de fisiere pana cand ciorna afiseaza incarcarea completa, gata de trimitere. Pastreaza modul mesajului neschimbat si raporteaza orice limite ale furnizorului sau esecuri. |
+| **Timp HTTP pana la primul octet** | De la inceperea unei cereri HTTPS pana la primirea primului octet de raspuns. Inregistreaza punctul exact de final, starea, protocolul, reutilizarea conexiunii si tratarea redirectionarilor. Punctele publice de autentificare isi masoara caiile de cereri publice, separat de actiunile din casuta de primire si de timpul de procesare din spate. |
+
+Ruleaza **o rulare de practica ne Cronometrata si zece rulari masurate** pentru fiecare conditie comparabila. Schimba ordinea furnizorilor intre rulari si inregistreaza duratele, timeout-urile, erorile si verificarile rezultatelor pentru fiecare incercare. Pastreaza jurnalul original al rularilor. Raporteaza numarul de incercari si cele reusite, mediana si intervalul minim–maxim intre rularile reusite pentru fiecare furnizor si metrica. Include esecurile langa dispersie. Marcheaza separat operatiile nesuportate sau cu domeniu diferit, in loc sa completezi lipsurile cu estimari.
+
+**Exemplu lucrat, timpi de trimitere fictivi.** Presupunem ca zece incercari produc noua timpi reusiti de **0,9, 1,0, 1,1, 1,1, 1,2, 1,3, 1,4, 1,4 si 1,7 secunde**, plus un timeout. Raporteaza **9 din 10 reusite**, o **mediana de 1,2 secunde**, un **interval de 0,9–1,7 secunde** si **un timeout**. Foloseste un rand de rezultat ca acesta pentru fiecare furnizor si conditie.
+
+#### Rezultatele timpului de raspuns la autentificarea publica
+
+Pe **29 decembrie 2026**, un computer macOS 26.7.3 a rulat cereri HTTPS GET neautentificate cu **curl 8.7.1** intre 22:59:12 si 22:59:58 UTC. Fiecare cerere a pornit un proces curl nou, nu a urmat redirectionari, a folosit o limita de conectare de 5 secunde si un timeout total de 10 secunde si a rulat cu cel putin o secunda dupa cererea anterioara. Furnizorul de inceput a fost rotat intre rulari. Tabelul exclude o cerere de practica pentru fiecare furnizor. Toate cele 30 de cereri cronometrate au returnat HTTP 200 prin HTTP/2.
+
+| Punct de final public | Rulari reusite | Mediana si interval |
+|---|---:|---|
+| **[Autentificare StartMail](https://mail.startmail.com/)** | 10/10 | 359 ms (340–481 ms) |
+| **[Autentificare Proton Mail](https://account.proton.me/mail)** | 10/10 | 361 ms (342–409 ms) |
+| **[Autentificare Tuta](https://app.tuta.com/)** | 10/10 | 382 ms (374–400 ms) |
+
+Seteaza **`url`** la punctul de final public pentru fiecare cerere. Ultimul camp raporteaza timpul pana la primul octet, in secunde. [Campurile de cronometrare curl 8.7.1](https://github.com/curl/curl/blob/curl-8_7_1/docs/cmdline-opts/write-out.md)
+
+```bash
+curl -q --silent --show-error --http2 --connect-timeout 5 --max-time 10 \
+  --output /dev/null --write-out '%{response_code} %{http_version} %{time_starttransfer}\n' "$url"
+```
+
+**Intervalurile de timp publice se suprapun**. Aceste măsurători includ configurarea conexiunii și timpul până la primul byte de răspuns. Încărcarea casutei poștale după autentificare, trimiterea, căutarea, pornirea aplicației și încărcarea rămân nemăsurate. Folosiți comparațiile de funcții și planuri din acest ghid până când veți avea rezultate pentru sarcinile pe care le rulați.
 
 ### Comparația politicilor de confidențialitate
 
@@ -698,7 +728,7 @@ Toate cele trei servicii, [**StartMail**](https://www.startmail.com/), [**Proton
 - Vrei e-mail securizat simplu, fără complexitate.
 - Ai nevoie de gestionare excelentă a aliasurilor (100 de adrese de unică folosință).
 - Preferi suport IMAP/SMTP nativ pentru clienți desktop.
-- Pui viteza și simplitatea înaintea numărului mare de funcții.
+- Apreciezi o aranjare simpla in fata unui set mai amplu de functii
 - Ești de acord cu un serviciu plătit (69,99 USD/an).
 - Ai nevoie de implementarea PFS pentru protejarea sesiunilor trecute.
 
@@ -725,7 +755,7 @@ Toate cele trei servicii, [**StartMail**](https://www.startmail.com/), [**Proton
 Pentru comparația **StartMail versus ProtonMail**:
 
 - **ProtonMail câștigă la**: preț (plan gratuit), arhitectură de criptare (fără accesul furnizorului), jurisdicție (legea elvețiană), varietatea funcțiilor (suită integrată) și transparența open source.
-- **StartMail câștigă la**: simplitate, suport IMAP nativ, administrarea aliasurilor, viteză și prețuri clare.
+- **StartMail castiga la**: Simplitate, suport nativ IMAP, gestionarea pseudonimelor, tarifare usoara
 
 **Câștigător general**: **ProtonMail** este alegerea mai bună pentru majoritatea utilizatorilor datorită planului gratuit, arhitecturii superioare și setului complet de funcții. **StartMail** este excelent pentru utilizatorii care prioritizează simplitatea și integrarea nativă cu clienții de e-mail, nu funcțiile avansate.
 

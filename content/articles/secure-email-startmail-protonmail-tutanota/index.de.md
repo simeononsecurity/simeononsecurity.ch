@@ -1,7 +1,7 @@
 ---
 title: "Sichere E-Mail im Vergleich: StartMail im Vergleich zu ProtonMail und Tutanota"
 date: 2023-08-24
-lastmod: 2026-11-29
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Finde den passenden sicheren E-Mail-Dienst. Vergleiche StartMail, ProtonMail und Tutanota in puncto Datenschutz, Sicherheit und Funktionen."
@@ -53,7 +53,7 @@ Mit Diensten wie [**StartMail**](https://www.startmail.com/), [**ProtonMail**](h
 
 Zu den jüngsten Verbesserungen gehören:
 
-- **Verbesserte mobile Apps**: native iOS- und Android-Apps mit besserer Leistung und Offline-Zugriff.
+- **Mobile Apps**: StartMail bietet native Apps für iOS und Android. [StartMail-Dokumentation zur mobilen App](https://support.startmail.com/hc/en-us/articles/38992150701469-The-StartMail-App-for-iOS-and-Android)
 - **Erweiterte Aliasverwaltung**: Erstelle bis zu 100 Wegwerf-Adressen mit individuellen Ablaufdaten.
 - **Verbesserte Verwaltung von PGP-Schlüsseln**: einfacherer Import und Export sowie automatische Schlüsselerkennung.
 - **Kalenderintegration**: ein sicherer, verschlüsselter Kalender mit Terminplanung.
@@ -196,7 +196,7 @@ Bei der Wahl zwischen **StartMail und ProtonMail** stehen zwei gute, aber unters
 - Leicht zu erlernen für Nutzer, die von Gmail oder Outlook wechseln.
 - Hervorragende Aliasverwaltung.
 - Desktoporientiertes Design und responsive mobile Apps.
-- Schnelle Ladezeiten und wenig Ablenkung.
+- Wenig visueller Ballast
 - Eine traditionelle Ordnerstruktur, die den meisten Nutzern vertraut ist.
 
 **ProtonMail-Oberfläche**:
@@ -265,22 +265,16 @@ Bei der Wahl zwischen **StartMail und ProtonMail** stehen zwei gute, aber unters
 ### Leistung und Zuverlässigkeit
 
 **Leistung von StartMail**:
-- Durchschnittliche Versandzeit: 1–2 Sekunden.
-- Serververfügbarkeit: 99,9 Prozent (Daten von 2026).
-- Ladezeit der Web-App: unter 2 Sekunden.
-- Reaktionsfähigkeit der mobilen App: ausgezeichnet.
-- IMAP-Synchronisierung: mit nativer Unterstützung sehr schnell.
-- Suche: schnell, aber grundlegend.
+- Frühere Zahlen, ungeprüft: 1–2 Sekunden zum Senden, unter 2 Sekunden zum Laden der Web-App und 99,9 % Verfügbarkeit. Das Messfenster und die Berechnung sind nicht verfügbar.
+- Natives IMAP unterstützt Third-Party-Clients. Testen Sie die Synchronisierungsgeschwindigkeit des Postfachs getrennt von der Webmail-Geschwindigkeit. [StartMail IMAP- und SMTP-Einstellungen](https://support.startmail.com/hc/en-us/articles/360006596718-Server-addresses)
+- Testen Sie die mobile Reaktionsfähigkeit und die Suche mit denselben Postfacheaufgaben, die Sie voraussichtlich verwenden werden.
 
 **Leistung von ProtonMail**:
-- Durchschnittliche Versandzeit: 2–3 Sekunden.
-- Serververfügbarkeit: 99,95 Prozent (Daten von 2026).
-- Ladezeit der Web-App: 2–3 Sekunden, unter anderem wegen des größeren Funktionsumfangs.
-- Reaktionsfähigkeit der mobilen App: ausgezeichnet.
-- Bridge: gute Leistung, aber zusätzliche Komplexität.
-- Suche: ausgezeichnete verschlüsselte Volltextsuche.
+- Frühere Zahlen, ungeprüft: 2–3 Sekunden zum Senden, 2–3 Sekunden zum Laden der Web-App und 99,95 % Verfügbarkeit. Das Messfenster und die Berechnung sind nicht verfügbar.
+- **Proton Mail Bridge** fügt der Einrichtung eines Third-Party-Clients eine separate Komponente hinzu. Messen Sie die Bridge-Synchronisierung getrennt von der Leistung von Webmail oder nativer App.
+- Die Suche im Nachrichteninhalt erfordert den Aufbau eines lokalen Index im Webclient. Notieren Sie den Indexzustand beim Messen der Suche. [Proton Mail-Dokumentation zur Nachrichtensuche](https://proton.me/support/search-message-content)
 
-**Fazit**: StartMail ist bei einfachen Aufgaben etwas schneller. ProtonMail bietet mehr erweiterte Funktionen mit einem geringen Leistungsaufwand. Beide Dienste sind sehr zuverlässig.
+**Grenze des Vergleichs.** Die früheren Zahlen stützen weder ein Geschwindigkeitsranking noch einen Vergleich der Zuverlässigkeit. Die Verfügbarkeit benötigt einen dokumentierten Überwachungszeitraum und einheitliche Ausfallkriterien.
 
 ### Kundenservice
 
@@ -327,7 +321,7 @@ Bei der Wahl zwischen **StartMail und ProtonMail** stehen zwei gute, aber unters
 - eine umfangreiche Aliasverwaltung mit bis zu 100 Wegwerf-Adressen brauchst.
 - native IMAP-/SMTP-Unterstützung für Desktop-Clients bevorzugst.
 - mit jährlicher Zahlung einverstanden bist.
-- Geschwindigkeit und Einfachheit gegenüber vielen Funktionen bevorzugst.
+- Sie legen mehr Wert auf ein einfaches Layout als auf eine größere Funktionsvielfalt
 - eine starke PFS-Implementierung benötigst.
 - kein integriertes VPN und keinen Cloud-Speicher brauchst.
 
@@ -390,11 +384,11 @@ Vergleichen wir nun die drei Anbieter in wichtigen Bereichen.
 - **Zugriff des Anbieters**: ProtonMail (ohne Anbieterzugriff) = Tutanota (clientseitig) > StartMail (verschlüsselte Speicherung).
 - **Datenpannen**: Alle drei speichern verschlüsselte Daten, wodurch sich die Folgen eines Vorfalls verringern.
 
-### Leistungsbenchmarks (2026)
+### Leistungsmessungen und Testmethodik {#leistungsbenchmarks-2026}
 
-Auf Grundlage unabhängiger Tests:
+**Frühere Zahlen, ungeprüft.** Diese Tabelle behält die zuvor in diesem Leitfaden aufgeführten Zahlen bei. Die Testdaten, Bedingungen und einzelnen Durchläufe sind nicht verfügbar. Diese Werte belegen weder Benchmark-Ergebnisse noch Schwankungen zwischen Testläufen oder eine Rangfolge der Anbieter.
 
-| Messwert | StartMail | ProtonMail | Tutanota |
+| Frühere Kennzahl (ungeprüft) | StartMail | ProtonMail | Tutanota |
 |--------|-----------|------------|----------|
 | **Ladezeit der Web-App** | 1,8 s | 2,5 s | 2,2 s |
 | **E-Mail-Versand** | 1,5 s | 2,3 s | 2,0 s |
@@ -403,7 +397,43 @@ Auf Grundlage unabhängiger Tests:
 | **Upload eines Anhangs (10 MB)** | 3,2 s | 4,1 s | 3,8 s |
 | **Serverantwortzeit** | 145 ms | 210 ms | 180 ms |
 
-**Leistungsfazit**: StartMail ist bei einfachen Vorgängen am schnellsten, Tutanota bietet einen guten Mittelweg und ProtonMail tauscht etwas Geschwindigkeit gegen zusätzliche Funktionen.
+#### Wiederholbare Testmethodik
+
+**Aufbau.** Verwenden Sie eigene Testpostfächer auf vergleichbaren Tarifen und einen kontrollierten Empfänger für Testnachrichten. Verwenden Sie für alle Anbieter denselben Computer, dieselbe Browser-Version, dasselbe Telefon, dasselbe Netzwerk und dieselbe Testregion. Halten Sie Datum, Tarif, Client- und Betriebssystemversionen, Verbindungstyp und Messwerkzeug fest. Für sichtbare App-Vorgänge verwenden Sie eine Bildschirmaufnahme und lesen Sie die Zeitstempel für die Start- und Stoppbilder ab.
+
+**Arbeitslast.** Laden Sie dieselben 1.000 synthetischen Nachrichten mit bekannten Treffern für eine Betreffzeilensuche. Warten Sie ab, bis alle lokalen Indizes fertig sind. Verwenden Sie für den Sendetest denselben Nachrichtentext ohne Anhang. Verwenden Sie für den Upload-Test denselben Testanhang von **10 MB (10.000.000 Byte)**. Verwenden Sie für alle Desktop-Postfachvorgänge Webmail, damit der Vergleich Webmail nicht mit IMAP oder Bridge vermischt.
+
+| Kennzahl | Start- und Stopp-Ereignisse |
+|---|---|
+| **Laden der Web-App** | Von dem Neuladen eines bereits angemeldeten Postfachs bis zu einer gefüllten, interaktiven Nachrichtenliste. Bei kalten Durchläufen löschen Sie vor jedem Durchlauf nur den HTTP-Cache des Browsers. Behalten Sie Cookies und lokale Suchdaten bei. Bei warmen Durchläufen füllen Sie den Cache vor jedem Durchlauf mit einem nicht gemessenen Postfachladen. |
+| **E-Mail senden** | Von Ihrem Klick auf Senden bis dazu, dass der Ordner „Gesendet“ des Absenders die eindeutig beschriftete Testnachricht anzeigt. Bestätigen Sie den Eingang im selben kontrollierten Postfach. Erfassen Sie die Zustellverzögerung beim Empfänger als separate Kennzahl, wenn gemessen. |
+| **Suche, 1.000 Nachrichten** | Von der Abfrageübergabe bis zu einer stabilen Ergebnisliste mit den erwarteten Treffern. Verwenden Sie denselben Suchbereich und überprüfen Sie die Anzahl der Ergebnisse. Messen Sie die Indexerstellung getrennt. |
+| **Start der mobilen App** | Vom Starten der angemeldeten nativen App nach dem Beenden ihres Prozesses bis zu einem gefüllten, interaktiven Postfach. Halten Sie Telefon, App-Zustand und Synchronisationsbedingungen konstant. |
+| **Upload eines 10-MB-Anhangs** | Von der Bestätigung derselben Datei im Auswahldialog bis dazu, dass der Entwurf den abgeschlossenen Upload anzeigt und versandbereit ist. Halten Sie den Nachrichtenmodus fest und melden Sie eventuelle Anbietergrenzen oder Fehler. |
+| **HTTP-Zeit bis zum ersten Byte** | Vom Start einer HTTPS-Anfrage bis zum Empfang des ersten Antwortbytes. Halten Sie Endpunkt, Status, Protokoll, Wiederverwendung der Verbindung und Umgang mit Weiterleitungen genau fest. Öffentliche Anmelde-Endpunkte messen ihre öffentlichen Anfragepfade, getrennt von Postfachvorgängen und Backend-Verarbeitungszeit. |
+
+Führen Sie pro vergleichbarer Bedingung **eine ungetimte Übungsrunde und zehn gemessene Runden** durch. Wechseln Sie die Anbieterreihenfolge über die Runden hinweg und erfassen Sie Dauer, Timeouts, Fehler und Ergebnisprüfungen für jeden Versuch. Bewahren Sie das ursprüngliche Durchführungsprotokoll auf. Melden Sie die Zahl der Versuche und erfolgreichen Durchläufe, den Median und die Spanne Minimum–Maximum unter den erfolgreichen Durchläufen für jeden Anbieter und jede Kennzahl. Führen Sie Fehler gemeinsam mit der Streuung auf. Kennzeichnen nicht unterstützte oder anders abgegrenzte Vorgänge separat, anstatt Lücken mit Schätzungen zu füllen.
+
+**Durchgerechnetes Beispiel, fiktive Sendezeiten.** Angenommen, zehn Versuche ergeben neun erfolgreiche Zeiten von **0,9, 1,0, 1,1, 1,1, 1,2, 1,3, 1,4, 1,4 und 1,7 Sekunden** plus ein Timeout. Melden Sie **9 von 10 erfolgreich**, einen **Median von 1,2 Sekunden**, eine **Spanne von 0,9–1,7 Sekunden** und **ein Timeout**. Verwenden Sie für jeden Anbieter und jede Bedingung eine Ergebniszelle wie diese.
+
+#### Ergebnisse zur Antwortzeit der öffentlichen Anmeldung
+
+Am **29. Dezember 2026** führte ein macOS-26.7.3-Computer von 22:59:12 bis 22:59:58 UTC aus nicht authentifizierten HTTPS-GET-Anfragen mit **curl 8.7.1** Tests durch. Jede Anfrage startete einen neuen curl-Prozess, folgte keinen Weiterleitungen, verwendete ein Verbindungslimit von 5 Sekunden und ein Gesamt-Timeout von 10 Sekunden und wurde mindestens eine Sekunde nach der vorherigen Anfrage ausgeführt. Der startende Anbieter wurde über die Runden hinweg gewechselt. Die Tabelle lässt eine Übungsanfrage pro Anbieter außer Acht. Alle 30 gemessenen Anfragen lieferten HTTP 200 über HTTP/2.
+
+| Öffentlicher Endpunkt | Erfolgreiche Durchläufe | Median und Spanne |
+|---|---:|---|
+| **[StartMail-Anmeldung](https://mail.startmail.com/)** | 10/10 | 359 ms (340–481 ms) |
+| **[Proton Mail-Anmeldung](https://account.proton.me/mail)** | 10/10 | 361 ms (342–409 ms) |
+| **[Tuta-Anmeldung](https://app.tuta.com/)** | 10/10 | 382 ms (374–400 ms) |
+
+Setzen Sie **`url`** für jede Anfrage auf den öffentlichen Endpunkt. Das letzte Feld gibt die Zeit bis zum ersten Byte in Sekunden an. [curl-Zeitfelder von curl 8.7.1](https://github.com/curl/curl/blob/curl-8_7_1/docs/cmdline-opts/write-out.md)
+
+```bash
+curl -q --silent --show-error --http2 --connect-timeout 5 --max-time 10 \
+  --output /dev/null --write-out '%{response_code} %{http_version} %{time_starttransfer}\n' "$url"
+```
+
+Die **öffentlichen Zeitangaben überschneiden sich**. Diese Messungen beinhalten den Verbindungsaufbau und die Zeit bis zum ersten Antwort-Byte. Das Laden des Postfachs nach der Anmeldung, das Senden, die Suche, das Starten von Apps und das Hochladen wurden nicht gemessen. Verwenden Sie die Funktions- und Tarifvergleiche dieses Leitfadens, bis Sie Ergebnisse für die Aufgaben vorliegen haben, die Sie tatsächlich ausführen.
 
 ### Vergleich der Datenschutzrichtlinien
 
@@ -698,7 +728,7 @@ Alle drei Dienste, [**StartMail**](https://www.startmail.com/), [**ProtonMail**]
 - sichere E-Mail ohne unnötige Komplexität möchtest.
 - eine gute Aliasverwaltung mit 100 Wegwerf-Adressen brauchst.
 - native IMAP-/SMTP-Unterstützung für Desktop-Clients bevorzugst.
-- Geschwindigkeit und Einfachheit gegenüber einem großen Funktionsumfang priorisierst.
+- Wert auf ein einfaches Layout statt auf eine größere Funktionsvielfalt legt
 - mit einem kostenpflichtigen Dienst ohne Gratis-Tarif (69,99 US-Dollar/Jahr) einverstanden bist.
 - PFS zum Schutz früherer Sitzungen brauchst.
 
@@ -725,7 +755,7 @@ Alle drei Dienste, [**StartMail**](https://www.startmail.com/), [**ProtonMail**]
 Im direkten Vergleich **StartMail im Vergleich zu ProtonMail**:
 
 - **ProtonMail liegt vorn bei**: Preis (kostenloser Tarif), Verschlüsselungsarchitektur (ohne Anbieterzugriff), Gerichtsbarkeit (Schweizer Recht), Funktionsumfang (integrierte Suite) und Transparenz durch Open Source.
-- **StartMail liegt vorn bei**: Einfachheit, nativer IMAP-Unterstützung, Aliasverwaltung, Geschwindigkeit und übersichtlichen Preisen.
+- **StartMail punktet bei**: Einfachheit, native IMAP-Unterstützung, Alias-Verwaltung, unkomplizierte Preise
 
 **Gesamtsieger**: **ProtonMail** ist dank kostenlosem Tarif, starker Architektur und umfassendem Funktionsumfang für die meisten Nutzer die bessere Wahl. **StartMail** ist eine gute Wahl, wenn Einfachheit und native Integration in E-Mail-Programme wichtiger sind als zusätzliche Funktionen.
 

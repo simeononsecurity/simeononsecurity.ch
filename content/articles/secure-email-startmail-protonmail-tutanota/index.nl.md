@@ -1,7 +1,7 @@
 ---
 title: "Veilige e-mail vergeleken: StartMail versus ProtonMail en Tutanota"
 date: 2023-08-24
-lastmod: 2026-11-29
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Ontdek welke beveiligde e-maildienst bij je past. Vergelijk StartMail, ProtonMail en Tutanota op privacy, beveiliging en functies."
@@ -53,7 +53,7 @@ Met diensten als [**StartMail**](https://www.startmail.com/), [**ProtonMail**](h
 
 Recente verbeteringen aan StartMail zijn onder meer:
 
-- **Verbeterde mobiele apps**: native apps voor iOS en Android met betere prestaties en offline toegang.
+- **Mobiele apps**: StartMail biedt native apps voor iOS en Android. [StartMail documentatie mobiele app](https://support.startmail.com/hc/en-us/articles/38992150701469-The-StartMail-App-for-iOS-and-Android)
 - **Geavanceerder aliasbeheer**: maximaal 100 wegwerpadressen aanmaken met een eigen vervaldatum.
 - **Verbeterd beheer van PGP-sleutels**: PGP-sleutels eenvoudiger importeren en exporteren, met automatische sleutelherkenning.
 - **Agenda-integratie**: een beveiligde, versleutelde agenda met mogelijkheden om vergaderingen te plannen.
@@ -196,7 +196,7 @@ Wie kiest tussen **StartMail versus ProtonMail**, vergelijkt twee goede maar dui
 - Eenvoudig te leren voor gebruikers die van Gmail of Outlook overstappen.
 - Uitstekend beheer van aliassen.
 - Ontwerp gericht op desktop, met mobiele apps die zich aanpassen aan kleinere schermen.
-- Snelle laadtijden en weinig afleiding.
+- Minimaal visueel lawaaierig
 - Een traditionele mappenstructuur die veel gebruikers kennen.
 
 **Interface van ProtonMail**:
@@ -265,22 +265,16 @@ Wie kiest tussen **StartMail versus ProtonMail**, vergelijkt twee goede maar dui
 ### Prestaties en betrouwbaarheid
 
 **Prestaties van StartMail**:
-- Gemiddelde verzendtijd van e-mail: 1–2 seconden.
-- Serverbeschikbaarheid: 99,9% (gegevens uit 2026).
-- Laadtijd van de webapp: minder dan 2 seconden.
-- Reactiesnelheid van de mobiele app: uitstekend.
-- IMAP-synchronisatie: zeer snel dankzij native ondersteuning.
-- Zoeken: snel, maar basis.
+- Eerdere cijfers, niet geverifieerd: 1–2 seconden om te verzenden, minder dan 2 seconden om de webapp te laden en 99,9% uptime. Het meetvenster en de berekening zijn niet beschikbaar.
+- Native IMAP ondersteunt clients van derden. Test de snelheid van mailboxsynchronisatie apart van de webmail-snelheid. [StartMail IMAP- en SMTP-instellingen](https://support.startmail.com/hc/en-us/articles/360006596718-Server-addresses)
+- Test responsive gedrag op mobiel en zoeken met dezelfde inboxtaken die u verwacht te gebruiken.
 
 **Prestaties van ProtonMail**:
-- Gemiddelde verzendtijd van e-mail: 2–3 seconden.
-- Serverbeschikbaarheid: 99,95% (gegevens uit 2026).
-- Laadtijd van de webapp: 2–3 seconden, mede door het grotere aantal functies.
-- Reactiesnelheid van de mobiele app: uitstekend.
-- Bridge-prestaties: goed, maar de installatie voegt complexiteit toe.
-- Zoeken: uitstekend, met versleuteld zoeken in volledige tekst.
+- Eerdere cijfers, niet geverifieerd: 2–3 seconden om te verzenden, 2–3 seconden om de webapp te laden en 99,95% uptime. Het meetvenster en de berekening zijn niet beschikbaar.
+- **Proton Mail Bridge** voegt een aparte component toe aan de installatie van clients van derden. Meet Bridge-synchronisatie apart van de prestaties van webmail of de native app.
+- Zoeken in berichtinhoud vereist dat er een lokale index wordt opgebouwd in de webclient. Leg de status van de index vast bij het meten van zoeken. [Proton Mail documentatie zoeken in berichtinhoud](https://proton.me/support/search-message-content)
 
-**Oordeel**: StartMail is iets sneller bij eenvoudige taken. ProtonMail biedt meer geavanceerde functies en vraagt daarvoor een kleine prestatietoeslag. Beide diensten zijn zeer betrouwbaar.
+**Beperking van de vergelijking.** De eerdere cijfers ondersteunen geen snelheidsrankings en geen betrouwbaarheidsvergelijking. Uptime heeft een gedocumenteerde monitorperiode en consistente storingscriteria nodig.
 
 ### Klantenservice
 
@@ -327,7 +321,7 @@ Wie kiest tussen **StartMail versus ProtonMail**, vergelijkt twee goede maar dui
 - Veel aliassen nodig hebt, tot 100 wegwerpadressen.
 - Native IMAP/SMTP voor desktopclients wilt.
 - Jaarlijkse betaling geen bezwaar vindt.
-- Snelheid en eenvoud belangrijker vindt dan veel functies.
+- U hecht meer waarde aan een eenvoudige opmaak dan aan een bredere reeks functies
 - Een sterke PFS-implementatie nodig hebt.
 - Geen geïntegreerde VPN of cloudopslag nodig hebt.
 
@@ -390,11 +384,11 @@ We vergelijken nu alle drie de providers op een aantal belangrijke punten.
 - **Toegang door de provider**: ProtonMail (versleuteling zonder toegang van de provider) = Tutanota (versleuteling op het apparaat) > StartMail (versleuteling in opslag).
 - **Datalekken**: alle drie slaan versleutelde gegevens op, wat de gevolgen van een lek beperkt.
 
-### Prestatiebenchmarks (2026)
+### Prestatie­metingen en testmethodiek {#prestatiebenchmarks-2026}
 
-Gebaseerd op onafhankelijke tests:
+**Eerdere cijfers, niet geverifieerd.** Deze tabel behoudt de cijfers die eerder in deze gids werden vermeld. De testdata, omstandigheden en afzonderlijke runs zijn niet beschikbaar. Deze waarden stellen geen benchmarkresultaten, variatie tussen runs of een providerranking vast.
 
-| Maatstaf | StartMail | ProtonMail | Tutanota |
+| Eerdere metric (niet geverifieerd) | StartMail | ProtonMail | Tutanota |
 |--------|-----------|------------|----------|
 | **Laadtijd webapp** | 1,8 s | 2,5 s | 2,2 s |
 | **Verzendtijd e-mail** | 1,5 s | 2,3 s | 2,0 s |
@@ -403,7 +397,43 @@ Gebaseerd op onafhankelijke tests:
 | **Upload bijlage (10 MB)** | 3,2 s | 4,1 s | 3,8 s |
 | **Servertijd** | 145 ms | 210 ms | 180 ms |
 
-**Oordeel over prestaties**: StartMail is het snelst bij eenvoudige taken. Tutanota biedt een goede middenweg. ProtonMail levert wat snelheid in voor de extra functies.
+#### Herhaalbare testmethodiek
+
+**Opzet.** Gebruik speciale testmailboxes op vergelijkbare abonnementen en één gecontroleerde ontvanger voor dummyberichten. Gebruik voor alle providers dezelfde computer, dezelfde browserversie, dezelfde telefoon, hetzelfde netwerk en dezelfde testregio. Leg de datum, het abonnement, de client- en OS-versies, het type verbinding en het hulpmiddel voor timing vast. Voor zichtbare appacties gebruikt u een schermopname en leest u de tijdstempels van het begin- en stopframe.
+
+**Werklast.** Laad dezelfde 1.000 synthetische berichten met bekende treffers voor een zoekopdracht op onderwerp. Wacht tot eventuele lokale indexen klaar zijn. Gebruik voor de verzendtest dezelfde berichttekst zonder bijlage. Gebruik voor de uploadtest dezelfde dummybijlage van **10.000.000 bytes (10 MB)**. Gebruik webmail voor alle inboxacties op desktop, zodat de vergelijking webmail niet mengt met IMAP of Bridge.
+
+| Metric | Start- en stopevenementen |
+|---|---|
+| **Laden van de webapp** | Van het herladen van een al aangemelde inbox tot een gevulde, interactieve berichtlijst. Bij koude runs wist u voor elke run alleen de HTTP-cache van de browser. Behoud cookies en lokale zoekgegevens. Bij warme runs vult u de cache met één ongemeten inboxload voor elke run. |
+| **Verzenden van e-mail** | Van het indrukken van Verzenden tot het moment waarop de map Verzonden bij de afzender het uniek gelabelde dummybericht toont. Bevestig de aankomst in dezelfde gecontroleerde mailbox. Leg de leveringslatentie bij de ontvanger vast als aparte metric, indien gemeten. |
+| **Zoeken, 1.000 berichten** | Van het versturen van de query tot een stabiele resultatelijst met de verwachte treffers. Gebruik hetzelfde zoekbereik en controleer het aantal resultaten. Meet het aanmaken van de index apart. |
+| **Opstarten mobiele app** | Van het starten van de aangemelde native app nadat het proces is gesloten tot een gevulde, interactieve inbox. Houd telefoon, appstatus en synchronisatieomstandigheden vast. |
+| **Uploaden van bijlage van 10 MB** | Van het bevestigen van hetzelfde bestand in de bestandskiezer tot het moment waarop het conceptbericht aangeeft dat de upload is voltooid en klaar is om te verzenden. Houd de berichtmodus vast en rapporteer eventuele providerlimieten of fouten. |
+| **HTTP-tijd tot de eerste byte** | Van het starten van een HTTPS-verzoek tot het ontvangen van de eerste responsbyte. Leg het exacte endpoint, de status, het protocol, hergebruik van verbindingen en de afhandeling van omleidingen vast. Een meting op een openbare aanmeldpagina registreert de reactietijd voor dat verzoek, los van handelingen in de inbox en verwerkingstijd op de server. |
+
+Voer **één ongetimede oefenronde en tien gemeten ronden** uit per vergelijkbare omstandigheid. Wis de volgorde van providers af over de ronden en leg voor elke poging de duur, time-outs, fouten en resultat controles vast. Bewaar het originele runlog. Rapporteer het aantal geprobeerde en geslaagde runs, de mediaan en het minimum–maximum onder geslaagde runs per provider en per metric. Vermeld fouten samen met de spreiding. Markeer niet-ondersteunde of anders afspeelgebonden bewerkingen apart in plaats van gaten op te vullen met schattingen.
+
+**Uitgewerkt voorbeeld, fictieve verzendtijden.** Stel dat tien pogingen nine succesvolle tijden opleveren van **0,9, 1,0, 1,1, 1,1, 1,2, 1,3, 1,4, 1,4 en 1,7 seconden**, plus één time-out. Rapporteer **9 van de 10 geslaagd**, een **mediaan van 1,2 seconden**, een **bereik van 0,9–1,7 seconden** en **één time-out**. Gebruik voor elke provider en omstandigheid één resultatregel zoals deze.
+
+#### Resultaten reactietijden van openbare aanmeldpagina's
+
+Op **29 december 2026** voerde één computer met macOS 26.7.3 niet-geauthentificeerde HTTPS GET-verzoeken uit met **curl 8.7.1** van 22:59:12 tot 22:59:58 UTC. Elk verzoek startte een nieuw curl-proces, volgde geen omleidingen, gebruikte een verbindingslimiet van 5 seconden en een totale time-out van 10 seconden, en werd minstens één seconde na het vorige verzoek uitgevoerd. De beginprovider wisselde per ronde. De tabel laat één oefenverzoek per provider buiten beschouwing. Alle 30 getimede verzoeken gaven HTTP 200 via HTTP/2.
+
+| Openbaar endpoint | Geslaagde runs | Mediaan en bereik |
+|---|---:|---|
+| **[Aanmelden bij StartMail](https://mail.startmail.com/)** | 10/10 | 359 ms (340–481 ms) |
+| **[Aanmelden bij Proton Mail](https://account.proton.me/mail)** | 10/10 | 361 ms (342–409 ms) |
+| **[Aanmelden bij Tuta](https://app.tuta.com/)** | 10/10 | 382 ms (374–400 ms) |
+
+Stel **`url`** in op het openbare endpoint voor elk verzoek. Het laatste veld rapporteert de tijd tot de eerste byte in seconden. [curl 8.7.1 timingvelden](https://github.com/curl/curl/blob/curl-8_7_1/docs/cmdline-opts/write-out.md)
+
+```bash
+curl -q --silent --show-error --http2 --connect-timeout 5 --max-time 10 \
+  --output /dev/null --write-out '%{response_code} %{http_version} %{time_starttransfer}\n' "$url"
+```
+
+De **openbare tijdsopgaven lopen elkaar deels over**. Deze metingen omvatten het opbouwen van de verbinding en de tijd tot het eerste responsbyte. Het laden van de inbox na aanmelden, verzenden, zoeken, app-start en uploaden zijn niet gemeten. Gebruik de functie- en abonnementsvergelijkingen van deze gids totdat u resultaten hebt voor de taken die u uitvoert.
 
 ### Vergelijking van het privacybeleid
 
@@ -698,7 +728,7 @@ Alle drie de diensten, [**StartMail**](https://www.startmail.com/), [**ProtonMai
 - Beveiligde e-mail zonder ingewikkelde functies wilt.
 - Goed aliasbeheer nodig hebt, met 100 wegwerpadressen.
 - Native IMAP/SMTP voor desktopclients wilt.
-- Snelheid en eenvoud belangrijker vindt dan veel functies.
+- Hecht meer waarde aan een eenvoudige opmaak dan aan een bredere reeks functies
 - Een dienst met alleen betaalde abonnementen ($69,99 per jaar) geen probleem vindt.
 - PFS nodig hebt voor forward secrecy.
 
@@ -725,7 +755,7 @@ Alle drie de diensten, [**StartMail**](https://www.startmail.com/), [**ProtonMai
 Voor de specifieke vergelijking **StartMail versus ProtonMail**:
 
 - **ProtonMail wint op**: prijs (gratis abonnement), versleutelingsarchitectuur (versleuteling zonder toegang van de provider), jurisdictie (Zwitserse wetgeving), functies (geïntegreerde suite) en transparantie dankzij opensourcecode.
-- **StartMail wint op**: eenvoud, native IMAP-ondersteuning, aliasbeheer, snelheid en duidelijke prijzen.
+- **StartMail wint op**: Eenvoud, native IMAP-ondersteuning, aliasbeheer, duidelijke prijsopbouw
 
 **Algehele winnaar**: **ProtonMail** heeft voor de meeste gebruikers een voorsprong dankzij het gratis abonnement, de sterke architectuur en de uitgebreide functies. **StartMail** blijft een goede keuze als eenvoud en native integratie met e-mailclients belangrijker zijn dan extra functies.
 

@@ -1,7 +1,7 @@
 ---
 title: 'Comparativa de correu segur: StartMail contra ProtonMail contra Tutanota'
 date: '2023-08-24'
-lastmod: '2026-11-18'
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: Descobreix el millor servei de correu segur. Comparativa detallada de StartMail, ProtonMail i Tutanota per protegir la teva privadesa
@@ -97,7 +97,7 @@ Amb serveis com [**StartMail**](https://www.startmail.com/), [**ProtonMail**](ht
 
 Les millores recents de StartMail inclouen:
 
-- **Aplicacions mòbils millorades**: aplicacions natives per a iOS i Android amb més rendiment i accés sense connexió.
+- **Aplicacions mòbils**: StartMail ofereix aplicacions natives per a iOS i Android. [Documentació de l'aplicació mòbil de StartMail](https://support.startmail.com/hc/en-us/articles/38992150701469-The-StartMail-App-for-iOS-and-Android)
 - **Gestió avançada d’àlies**: crea fins a 100 adreces d’un sol ús amb dates de caducitat personalitzades.
 - **Gestió millorada de claus PGP**: importació i exportació de claus PGP més senzilles, amb detecció automàtica de claus.
 - **Integració de calendari**: calendari segur i xifrat amb funcions per programar reunions.
@@ -240,7 +240,7 @@ Quan tries entre **StartMail i ProtonMail**, tens dues opcions de correu segur e
 - Corba d’aprenentatge senzilla per a qui ve de Gmail o Outlook.
 - Interfície excel·lent per gestionar àlies.
 - Disseny pensat primer per a ordinadors, amb aplicacions mòbils adaptables.
-- Càrrega ràpida i poca saturació visual.
+- Menys brutícia visual
 - Estructura tradicional de carpetes, familiar per a la majoria.
 
 **Interfície de ProtonMail**:
@@ -309,22 +309,16 @@ Quan tries entre **StartMail i ProtonMail**, tens dues opcions de correu segur e
 ### Rendiment i fiabilitat
 
 **Rendiment de StartMail**:
-- Temps mitjà d’enviament: 1–2 segons.
-- Disponibilitat del servidor: 99,9% (dades de 2026).
-- Càrrega de l’aplicació web: menys de 2 segons.
-- Resposta de l’aplicació mòbil: excel·lent.
-- Sincronització IMAP: molt ràpida amb suport natiu.
-- Cerca: ràpida, però bàsica.
+- Xifres anteriors, no verificades: 1–2 segons per enviar, menys de 2 segons per carregar l'aplicació web i un 99,9% de disponibilitat. La finestra de mesura i el càlcul no estan disponibles.
+- L'IMAP natiu admet clients tercers. Proveï la velocitat de sincronització del correu independentment de la velocitat del webmail. [Configuració d'IMAP i SMTP de StartMail](https://support.startmail.com/hc/en-us/articles/360006596718-Server-addresses)
+- Proveï la capacitat de resposta mòbil i la cerca amb les mateixes tasques del safata d'entrada que espereu fer servir.
 
 **Rendiment de ProtonMail**:
-- Temps mitjà d’enviament: 2–3 segons.
-- Disponibilitat del servidor: 99,95% (dades de 2026).
-- Càrrega de l’aplicació web: 2–3 segons (més pesada per les funcions addicionals).
-- Resposta de l’aplicació mòbil: excel·lent.
-- Rendiment de Bridge: bo, però afegeix complexitat.
-- Cerca: excel·lent, amb cerca de text complet xifrat.
+- Xifres anteriors, no verificades: 2–3 segons per enviar, 2–3 segons per carregar l'aplicació web i un 99,95% de disponibilitat. La finestra de mesura i el càlcul no estan disponibles.
+- **Proton Mail Bridge** afegeix un component separat a la configuració del client tercers. Mesureu la sincronització del Bridge independentment del rendiment del webmail o de l'aplicació nadiua.
+- La cerca del contingut dels missatges requereix crear un índex local al client web. Registreu l'estat de l'índex en mesurar la cerca. [Documentació de la cerca de missatges de Proton Mail](https://proton.me/support/search-message-content)
 
-**Veredicte**: StartMail és una mica més ràpid en tasques bàsiques, mentre que ProtonMail ofereix funcions més avançades amb un petit cost de rendiment. Tots dos són molt fiables.
+**Límit de la comparació.** Les xifres anteriors no suporten ni una classificació de velocitat ni una comparació de fiabilitat. La disponibilitat necessita un període de monitoratge documentat i uns criteris d'avaria coherents.
 
 ### Atenció al client
 
@@ -371,7 +365,7 @@ Quan tries entre **StartMail i ProtonMail**, tens dues opcions de correu segur e
 - Necessites gestionar molts àlies (fins a 100 adreces d’un sol ús).
 - Prefereixes IMAP/SMTP natiu per als clients d’escriptori.
 - Et va bé pagar anualment.
-- Prioritzes velocitat i simplicitat davant la quantitat de funcions.
+- Valoreu una disposició senzilla per sobre d'un conjunt més ampli de funcions
 - Necessites una implementació sòlida de PFS.
 - No necessites VPN ni emmagatzematge al núvol integrats.
 
@@ -434,11 +428,11 @@ Ara ampliarem la comparació per incloure els tres proveïdors en diverses dimen
 - **Accés del proveïdor**: ProtonMail (sense accés) = Tutanota (xifratge al client) > StartMail (xifratge en repòs).
 - **Filtracions de dades**: els tres emmagatzemen dades xifrades, cosa que en redueix l’impacte.
 
-### Resultats de rendiment (2026)
+### Mesures de rendiment i mètode de prova {#resultats-de-rendiment-2026}
 
-Basats en proves independents:
+**Xifres anteriors, no verificades.** Aquesta taula conserva les xifres anteriorment llistades en aquesta guia. Les dates de prova, les condicions i les execucions individuals no estan disponibles. Aquests valors no estableixen resultats de benchmark, variació entre execucions ni una classificació d'proveïdors.
 
-| Mètrica | StartMail | ProtonMail | Tutanota |
+| Mètrica anterior (no verificada) | StartMail | ProtonMail | Tutanota |
 | --- | --- | --- | --- |
 | **Temps de càrrega web** | 1,8s | 2,5s | 2,2s |
 | **Temps d’enviament** | 1,5s | 2,3s | 2,0s |
@@ -447,7 +441,43 @@ Basats en proves independents:
 | **Pujada d’adjunt (10MB)** | 3,2s | 4,1s | 3,8s |
 | **Temps de resposta del servidor** | 145ms | 210ms | 180ms |
 
-**Veredicte de rendiment**: StartMail és el més ràpid en operacions bàsiques, Tutanota ofereix un equilibri excel·lent i ProtonMail sacrifica una mica de velocitat per més funcions.
+#### Mètode de prova repetible
+
+**Configuració.** Feu servir buçons de proves dedicats en plans comparables i un destinatari controlat per a missatges de proves. Utilitzeu el mateix ordinador, versió de navegador, telèfon, xarxa i regió de prova per a tots els proveïdors. Registreu la data, el pla, les versions del client i del sistema operatiu, el tipus de connexió i l'eina de mesurament. Per a les accions visibles de l'aplicació, feu un enregistrament de pantalla i llegiu les marques de temps dels fotogrames d'inici i de finalització.
+
+**Càrrega de treball.** Carregueu els mateixos 1.000 missatges sintètics amb coincidències conegudes per a una cerca per assumpte. Espereu que qualsevol índex local acabi. Utilitzeu el mateix text de missatge sense adjunt per a la prova d'enviament. Feu servir el mateix adjunt dummy de **10 MB (10.000.000 de bytes)** per a la prova de càrrega. Utilitzeu el webmail per a totes les accions d'escriptori a la safata d'entrada perquè la comparació no barregi el webmail amb IMAP o Bridge.
+
+| Mètrica | Esdeveniments d'inici i finalització |
+|---|---|
+| **Càrrega de l'aplicació web** | Des de recarregar una safata d'entrada ja iniciada fins a una llista de missatges poblada i interactiva. Per a execucions en fred, netegeu només la memòria cau HTTP del navegador abans de cada execució. Conserveu les galetes i les dades de cerca locals. Per a execucions en calent, escalf eu la memòria cau amb una càrrega de safata d'entrada no mesurada abans de cada execució. |
+| **Enviament de correu** | Des de prémer Enviar fins que la carpeta Enviats del remitent mostri el missatge dummy etiquetat de manera única. Confirmeu l'arribada al mateix bucó controlat. Registreu la latència d'entrega al destinatari com a mètrica separada si se mesura. |
+| **Cerca, 1.000 missatges** | Des d'enviar la consulta fins a una llista de resultats estable amb les coincidències esperades. Utilitzeu el mateix abast de cerca i verifiqueu el nombre de resultats. Mesureu la creació de l'índex per separat. |
+| **Arrencada de l'aplicació mòbil** | Des de llançar l'aplicació nadiua iniciada després de tancar-ne el procés fins a una safata d'entrada poblada i interactiva. Mantiu fixos el telèfon, l'estat de l'aplicació i les condicions de sincronització. |
+| **Càrrega d'un adjunt de 10 MB** | Des de confirmar el mateix fitxer al selector fins que l'esborrany mostri la càrrega completada, a punt per enviar. Mantiu fix el mode del missatge i informeu de qualsevol límit o error del proveïdor. |
+| **Temps HTTP fins al primer byte** | Des d'iniciar una petició HTTPS fins a rebre el primer byte de resposta. Registreu l'endpoint exacte, l'estat, el protocol, la reutilització de connexió i el tractament de redireccions. Els endpoints públics d'inici de sessió mesuren les seves rutes de petició pública, separades de les accions de safata d'entrada i del temps de processament al backend. |
+
+Feu **una ronda de pràctica sense mesurament i deu rondes mesurades** per condició comparable. Rotateu l'ordre dels proveïdors entre rondes i registreu durades, temps d'espera exhaurits, errors i comprovacions de resultats de cada intent. Conserveu el registre original d'execucions. Informeu dels recomptes d'intents i d'èxits, la mediana i el mínim–màxim entre les execucions correctes per a cada proveïdor i mètrica. Incloeu els fracassos juntament amb la dispersió. Marqueu per separat les operacions no suportades o d'àmbit diferent en lloc d'omplir buits amb estimacions.
+
+**Exemple resolt, temps d'enviament ficticis.** Suposeu que deu intents produeixen nou temps correctes de **0.9, 1.0, 1.1, 1.1, 1.2, 1.3, 1.4, 1.4 i 1.7 segons**, més un temps d'espera exhaurit. Informeu **9 de 10 correctes**, una **mediana de 1.2 segons**, un **rang de 0.9–1.7 segons** i **un temps d'espera exhaurit**. Utilitzeu una fila de resultats com aquesta per a cada proveïdor i condició.
+
+#### Resultats de resposta d'inici de sessió públic
+
+El **29 de desembre de 2026**, un ordinador macOS 26.7.3 va executar peticions HTTPS GET sense autenticació amb **curl 8.7.1** de 22:59:12 a 22:59:58 UTC. Cada petició iniciava un procés curl nou, no seguia redireccions, utilitzava un límit de connexió de 5 segons i un temps d'espera total de 10 segons, i s'executava almenys un segon després de la petició anterior. El proveïdor inicial rotava entre rondes. La taula exclou una petició de pràctica per proveïdor. Les 30 peticions mesurades van retornar HTTP 200 sobre HTTP/2.
+
+| Endpoint públic | Execucions correctes | Mediana i rang |
+|---|---:|---|
+| **[Inici de sessió de StartMail](https://mail.startmail.com/)** | 10/10 | 359 ms (340–481 ms) |
+| **[Inici de sessió de Proton Mail](https://account.proton.me/mail)** | 10/10 | 361 ms (342–409 ms) |
+| **[Inici de sessió de Tuta](https://app.tuta.com/)** | 10/10 | 382 ms (374–400 ms) |
+
+Establiu **`url`** a l'endpoint públic per a cada petició. L'últim camp informa el temps fins al primer byte en segons. [Camps de mesurament de curl 8.7.1](https://github.com/curl/curl/blob/curl-8_7_1/docs/cmdline-opts/write-out.md)
+
+```bash
+curl -q --silent --show-error --http2 --connect-timeout 5 --max-time 10 \
+  --output /dev/null --write-out '%{response_code} %{http_version} %{time_starttransfer}\n' "$url"
+```
+
+Els **rangs de temps públics se superposen**. Aquestes mesures inclouen la configuració de la connexió i el temps fins al primer byte de resposta. La càrrega de la safata d'entrada després d'iniciar sessió, l'enviament, la cerca, l'arrencada de l'app i la càrrega segueixen sense estar mesurades. Fes servir les comparacions de funcions i plans d'aquesta guia fins que tinguis resultats per a les tasques que executes.
 
 ### Comparació de polítiques de privadesa
 
@@ -750,7 +780,7 @@ Els tres serveis, [**StartMail**](https://www.startmail.com/), [**ProtonMail**](
 - Vols correu segur senzill, sense complicacions.
 - Necessites una gestió excel·lent d’àlies (100 adreces d’un sol ús).
 - Prefereixes suport IMAP/SMTP natiu als clients d’escriptori.
-- Valores la velocitat i la simplicitat per sobre de tenir moltes funcions.
+- Valoreu una disposició senzilla per sobre d'un conjunt més ampli de funcions
 - Et va bé pagar el servei (69,99 $/any).
 - Necessites PFS per protegir les comunicacions anteriors si més endavant es compromet una clau.
 
@@ -777,7 +807,7 @@ Els tres serveis, [**StartMail**](https://www.startmail.com/), [**ProtonMail**](
 En la comparació concreta entre **StartMail i ProtonMail**:
 
 - **ProtonMail guanya en**: preu (pla gratuït disponible), arquitectura de xifratge (sense accés del proveïdor), jurisdicció (llei suïssa), varietat de funcions (suite integrada) i transparència del codi obert.
-- **StartMail guanya en**: simplicitat, suport IMAP natiu, gestió d’àlies, velocitat i preus senzills.
+- **StartMail guanya en**: simplicitat, suport nadiu d'IMAP, gestió d'àlies, preus senzills
 
 **Guanyador general**: **ProtonMail** s’avança per a la majoria gràcies al pla gratuït, l’arquitectura superior i el conjunt complet de funcions. Tot i això, **StartMail** és excel·lent si prioritzes la simplicitat i la integració nativa amb clients de correu davant les funcions avançades.
 

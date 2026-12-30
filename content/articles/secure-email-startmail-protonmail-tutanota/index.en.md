@@ -1,7 +1,7 @@
 ---
 title: "Secure Email Showdown: StartMail vs ProtonMail vs Tutanota"
 date: 2023-08-24
-lastmod: 2026-10-10
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Discover the best secure email service! A detailed comparison of StartMail, ProtonMail, and Tutanota, ensuring your privacy online"
@@ -53,7 +53,7 @@ By using services like [**StartMail**](https://www.startmail.com/), [**ProtonMai
 
 Recent improvements to StartMail include:
 
-- **Enhanced Mobile Apps**: Native iOS and Android apps with improved performance and offline access
+- **Mobile Apps**: StartMail offers native apps for iOS and Android. [StartMail mobile app documentation](https://support.startmail.com/hc/en-us/articles/38992150701469-The-StartMail-App-for-iOS-and-Android)
 - **Advanced Alias Management**: Create up to 100 disposable email addresses with custom expiration dates
 - **Improved PGP Key Management**: simplified import/export of PGP keys with automated key discovery
 - **Calendar Integration**: Secure encrypted calendar with meeting scheduling capabilities
@@ -196,7 +196,7 @@ When choosing between **StartMail vs ProtonMail**, users face two excellent but 
 - Easy learning curve for users migrating from Gmail or Outlook
 - Excellent alias management interface
 - Desktop-first design with responsive mobile apps
-- Fast loading times with minimal clutter
+- Minimal visual clutter
 - Traditional folder structure familiar to most users
 
 **ProtonMail Interface**:
@@ -265,22 +265,16 @@ When choosing between **StartMail vs ProtonMail**, users face two excellent but 
 ### Performance and Reliability
 
 **StartMail Performance**:
-- Average email send time: 1-2 seconds
-- Server uptime: 99.9% (2026 data)
-- Web app load time: <2 seconds
-- Mobile app responsiveness: Excellent
-- IMAP sync speed: Very fast with native support
-- Search functionality: Fast but basic
+- Earlier figures, unverified: 1–2 seconds to send, under 2 seconds to load the web app, and 99.9% uptime. The measurement window and calculation are unavailable.
+- Native IMAP supports third-party clients. Test mailbox sync speed separately from webmail speed. [StartMail IMAP and SMTP settings](https://support.startmail.com/hc/en-us/articles/360006596718-Server-addresses)
+- Test mobile responsiveness and search with the same inbox tasks you expect to use.
 
 **ProtonMail Performance**:
-- Average email send time: 2-3 seconds
-- Server uptime: 99.95% (2026 data)
-- Web app load time: 2-3 seconds (heavier due to features)
-- Mobile app responsiveness: Excellent
-- Bridge performance: Good but adds complexity
-- Search functionality: Excellent with full-text encrypted search
+- Earlier figures, unverified: 2–3 seconds to send, 2–3 seconds to load the web app, and 99.95% uptime. The measurement window and calculation are unavailable.
+- **Proton Mail Bridge** adds a separate component to third-party client setup. Measure Bridge sync separately from webmail or native app performance.
+- Message content search requires building a local index in the web client. Record index state when measuring search. [Proton Mail message search documentation](https://proton.me/support/search-message-content)
 
-**Verdict**: StartMail is slightly faster for basic operations, while ProtonMail offers more advanced features at the cost of minor performance overhead. Both are highly reliable.
+**Comparison limit.** The earlier figures support neither a speed ranking nor a reliability comparison. Uptime needs a documented monitoring period and consistent outage criteria.
 
 ### Customer Support
 
@@ -327,7 +321,7 @@ When choosing between **StartMail vs ProtonMail**, users face two excellent but 
 - You need extensive alias management (up to 100 disposable addresses)
 - You prefer native IMAP/SMTP for desktop email clients
 - You're comfortable with annual payment only
-- You value speed and simplicity over feature richness
+- You value a simple layout over a broader set of features
 - You need strong PFS implementation
 - You don't need integrated VPN or cloud storage
 
@@ -390,11 +384,11 @@ Now let's expand the comparison to include all three providers across key dimens
 - **Service Provider Access**: ProtonMail (zero-access) = Tutanota (client-side) > StartMail (encrypted at rest)
 - **Data Breaches**: All three store encrypted data, minimizing breach impact
 
-### Performance Benchmarks (2026)
+### Performance Measurements and Test Method {#performance-benchmarks-2026}
 
-Based on independent testing:
+**Earlier figures, unverified.** This table preserves the figures previously listed in this guide. The test dates, conditions, and individual runs are unavailable. These values do not establish benchmark results, variation across runs, or a provider ranking.
 
-| Metric | StartMail | ProtonMail | Tutanota |
+| Earlier metric (unverified) | StartMail | ProtonMail | Tutanota |
 |--------|-----------|------------|----------|
 | **Web App Load Time** | 1.8s | 2.5s | 2.2s |
 | **Email Send Time** | 1.5s | 2.3s | 2.0s |
@@ -403,7 +397,43 @@ Based on independent testing:
 | **Attachment Upload (10MB)** | 3.2s | 4.1s | 3.8s |
 | **Server Response Time** | 145ms | 210ms | 180ms |
 
-**Performance Verdict**: StartMail is fastest for basic operations, Tutanota offers excellent middle ground, ProtonMail trades some speed for additional features.
+#### Repeatable Test Method
+
+**Setup.** Use dedicated test mailboxes on comparable plans and one controlled recipient for dummy messages. Use the same computer, browser version, phone, network, and test region for all providers. Record the date, plan, client and OS versions, connection type, and timing tool. For visible app actions, use a screen recording and read the timestamps for the start and stop frames.
+
+**Workload.** Load the same 1,000 synthetic messages with known matches for a subject search. Wait for any local indexes to finish. Use the same message text without an attachment for the send test. Use the same **10 MB (10,000,000-byte)** dummy attachment for the upload test. Use webmail for all desktop inbox actions so the comparison does not mix webmail with IMAP or Bridge.
+
+| Metric | Start and stop events |
+|---|---|
+| **Web app load** | From reloading an already signed-in inbox to a populated, interactive message list. For cold runs, clear only the browser's HTTP cache before each run. Keep cookies and local search data. For warm runs, prime the cache with one unmeasured inbox load before each run. |
+| **Email send** | From pressing Send to the sender's Sent folder showing the uniquely labeled dummy message. Confirm arrival in the same controlled mailbox. Record recipient delivery latency as a separate metric if measured. |
+| **Search, 1,000 messages** | From submitting the query to a stable result list with the expected matches. Use the same search scope and verify the result count. Time index creation separately. |
+| **Mobile app start** | From launching the signed-in native app after closing its process to a populated, interactive inbox. Keep the phone, app state, and sync conditions fixed. |
+| **10 MB attachment upload** | From confirming the same file in the picker to the draft showing the upload complete, ready to send. Keep the message mode fixed and report any provider limits or failures. |
+| **HTTP time to first byte** | From starting an HTTPS request to receiving the first response byte. Record the exact endpoint, status, protocol, connection reuse, and redirect handling. Public sign-in endpoints measure their public request paths, separate from inbox actions and backend processing time. |
+
+Run **one untimed practice round and ten measured rounds** per comparable condition. Rotate provider order across rounds and record durations, timeouts, errors, and result checks for every attempt. Keep the original run log. Report the attempted and successful counts, median, and minimum–maximum among successful runs for each provider and metric. Include failures alongside the spread. Mark unsupported or differently scoped operations separately rather than filling gaps with estimates.
+
+**Worked example, fictional send times.** Suppose ten attempts produce nine successful times of **0.9, 1.0, 1.1, 1.1, 1.2, 1.3, 1.4, 1.4, and 1.7 seconds**, plus one timeout. Report **9 of 10 successful**, a **1.2-second median**, a **0.9–1.7-second range**, and **one timeout**. Use one result row like this for each provider and condition.
+
+#### Public Sign-In Response Results
+
+On **December 29, 2026**, one macOS 26.7.3 computer ran unauthenticated HTTPS GET requests with **curl 8.7.1** from 22:59:12 to 22:59:58 UTC. Each request started a new curl process, followed no redirects, used a 5-second connect limit and a 10-second total timeout, and ran at least one second after the previous request. The starting provider rotated between rounds. The table excludes one practice request per provider. All 30 timed requests returned HTTP 200 over HTTP/2.
+
+| Public endpoint | Successful runs | Median and range |
+|---|---:|---|
+| **[StartMail sign-in](https://mail.startmail.com/)** | 10/10 | 359 ms (340–481 ms) |
+| **[Proton Mail sign-in](https://account.proton.me/mail)** | 10/10 | 361 ms (342–409 ms) |
+| **[Tuta sign-in](https://app.tuta.com/)** | 10/10 | 382 ms (374–400 ms) |
+
+Set **`url`** to the public endpoint for each request. The last field reports time to first byte in seconds. [curl 8.7.1 timing fields](https://github.com/curl/curl/blob/curl-8_7_1/docs/cmdline-opts/write-out.md)
+
+```bash
+curl -q --silent --show-error --http2 --connect-timeout 5 --max-time 10 \
+  --output /dev/null --write-out '%{response_code} %{http_version} %{time_starttransfer}\n' "$url"
+```
+
+The **public timing ranges overlap**. These measurements include connection setup and the time until the first response byte. Signed-in inbox load, sending, search, app startup, and upload remain unmeasured. Use this guide's feature and plan comparisons until you have results for the tasks you run.
 
 ### Privacy Policy Comparison
 
@@ -706,7 +736,7 @@ Wrapping up, all three email services, [**StartMail**](https://www.startmail.com
 - Want straightforward secure email without complexity
 - Need excellent alias management (100 disposable addresses)
 - Prefer native IMAP/SMTP support for desktop clients
-- Value speed and simplicity over feature abundance
+- Value a simple layout over a broader set of features
 - Are comfortable with paid-only service ($69.99/year)
 - Need PFS implementation for forward secrecy
 
@@ -733,7 +763,7 @@ Wrapping up, all three email services, [**StartMail**](https://www.startmail.com
 For the specific **StartMail vs ProtonMail** comparison:
 
 - **ProtonMail wins on**: Price (free tier available), encryption architecture (zero-access), jurisdiction (Swiss law), feature richness (integrated suite), open-source transparency
-- **StartMail wins on**: Simplicity, native IMAP support, alias management, speed, straightforward pricing
+- **StartMail wins on**: Simplicity, native IMAP support, alias management, straightforward pricing
 
 **Overall Winner**: **ProtonMail** edges ahead for most users due to its free tier, superior architecture, and comprehensive feature set. However, **StartMail** is excellent for users prioritizing simplicity and native email client integration over advanced features.
 

@@ -1,7 +1,7 @@
 ---
 title: "Comparativa de correo electrónico seguro: StartMail frente a ProtonMail y Tutanota"
 date: 2023-08-24
-lastmod: 2026-11-29
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Descubre qué servicio de correo seguro se adapta a ti. Compara StartMail, ProtonMail y Tutanota en privacidad, seguridad y funciones."
@@ -53,7 +53,7 @@ Con servicios como [**StartMail**](https://www.startmail.com/), [**ProtonMail**]
 
 Entre las mejoras recientes se incluyen:
 
-- **Aplicaciones móviles mejoradas**: aplicaciones nativas para iOS y Android con mejor rendimiento y acceso sin conexión.
+- **Aplicaciones móviles**: StartMail ofrece aplicaciones nativas para iOS y Android. [Documentación de la aplicación móvil de StartMail](https://support.startmail.com/hc/en-us/articles/38992150701469-The-StartMail-App-for-iOS-and-Android)
 - **Gestión avanzada de alias**: crea hasta 100 direcciones desechables con fechas de caducidad personalizadas.
 - **Mejor gestión de claves PGP**: importación y exportación más sencillas y detección automática de claves.
 - **Integración de calendario**: calendario seguro y cifrado con planificación de reuniones.
@@ -196,7 +196,7 @@ Al elegir entre **StartMail y ProtonMail**, se comparan dos buenos proveedores d
 - Fácil de aprender para quienes migran desde Gmail u Outlook.
 - Excelente interfaz de gestión de alias.
 - Diseño centrado en escritorio y aplicaciones móviles adaptables.
-- Carga rápida y pocas distracciones.
+- Mínimo desorden visual
 - Estructura tradicional de carpetas conocida por la mayoría de los usuarios.
 
 **Interfaz de ProtonMail**:
@@ -265,22 +265,16 @@ Al elegir entre **StartMail y ProtonMail**, se comparan dos buenos proveedores d
 ### Rendimiento y fiabilidad
 
 **Rendimiento de StartMail**:
-- Tiempo medio de envío: 1–2 segundos.
-- Disponibilidad del servidor: 99,9 % (datos de 2026).
-- Tiempo de carga de la aplicación web: menos de 2 segundos.
-- Respuesta de la aplicación móvil: excelente.
-- Sincronización IMAP: muy rápida gracias a la compatibilidad nativa.
-- Búsqueda: rápida, aunque básica.
+- Cifras anteriores, sin verificar: 1–2 segundos para enviar, menos de 2 segundos para cargar la aplicación web y 99.9% de disponibilidad. La ventana de medición y el cálculo no están disponibles.
+- El IMAP nativo admite clientes de terceros. Pruebe la velocidad de sincronización del buzón por separado de la velocidad del webmail. [Configuración de IMAP y SMTP de StartMail](https://support.startmail.com/hc/en-us/articles/360006596718-Server-addresses)
+- Pruebe la capacidad de respuesta móvil y la búsqueda con las mismas tareas del buzón que espera usar.
 
 **Rendimiento de ProtonMail**:
-- Tiempo medio de envío: 2–3 segundos.
-- Disponibilidad del servidor: 99,95 % (datos de 2026).
-- Tiempo de carga de la aplicación web: 2–3 segundos, en parte por sus más funciones.
-- Respuesta de la aplicación móvil: excelente.
-- Bridge: buen rendimiento, pero aumenta la complejidad.
-- Búsqueda: excelente, con búsqueda cifrada de texto completo.
+- Cifras anteriores, sin verificar: 2–3 segundos para enviar, 2–3 segundos para cargar la aplicación web y 99.95% de disponibilidad. La ventana de medición y el cálculo no están disponibles.
+- **Proton Mail Bridge** añade un componente aparte a la configuración del cliente de terceros. Mida la sincronización de Bridge por separado del rendimiento del webmail o de la aplicación nativa.
+- La búsqueda del contenido de los mensajes requiere crear un índice local en el cliente web. Registre el estado del índice al medir la búsqueda. [Documentación de búsqueda de mensajes de Proton Mail](https://proton.me/support/search-message-content)
 
-**Veredicto**: StartMail es un poco más rápido en las operaciones básicas. ProtonMail ofrece funciones avanzadas con un pequeño coste de rendimiento. Ambos servicios son muy fiables.
+**Límite de la comparación.** Las cifras anteriores no respaldan ni una clasificación de velocidad ni una comparación de fiabilidad. La disponibilidad requiere un periodo de monitoreo documentado y criterios de interrupción consistentes.
 
 ### Atención al cliente
 
@@ -327,7 +321,7 @@ Al elegir entre **StartMail y ProtonMail**, se comparan dos buenos proveedores d
 - Necesitas muchos alias, hasta 100 direcciones desechables.
 - Prefieres IMAP/SMTP nativo para clientes de escritorio.
 - Aceptas pagar anualmente.
-- Priorizas la velocidad y la sencillez frente a una gran cantidad de funciones.
+- Usted valora un diseño sencillo por encima de un conjunto más amplio de funciones
 - Necesitas una implementación sólida de PFS.
 - No necesitas VPN ni almacenamiento en la nube integrados.
 
@@ -390,11 +384,11 @@ Comparemos ahora los tres proveedores en varias dimensiones importantes.
 - **Acceso del proveedor**: ProtonMail (sin acceso del proveedor) = Tutanota (cifrado en el dispositivo) > StartMail (cifrado en reposo).
 - **Filtraciones de datos**: los tres almacenan datos cifrados, lo que reduce el impacto de una filtración.
 
-### Pruebas de rendimiento (2026)
+### Mediciones de rendimiento y método de prueba {#pruebas-de-rendimiento-2026}
 
-Según pruebas independientes:
+**Cifras anteriores, sin verificar.** Esta tabla conserva las cifras que antes se listaban en esta guía. Las fechas de prueba, las condiciones y las ejecuciones individuales no están disponibles. Estos valores no establecen resultados de referencia, variación entre ejecuciones ni una clasificación de proveedores.
 
-| Métrica | StartMail | ProtonMail | Tutanota |
+| Métrica anterior (sin verificar) | StartMail | ProtonMail | Tutanota |
 |--------|-----------|------------|----------|
 | **Carga de la aplicación web** | 1,8 s | 2,5 s | 2,2 s |
 | **Envío de correo** | 1,5 s | 2,3 s | 2,0 s |
@@ -403,7 +397,43 @@ Según pruebas independientes:
 | **Carga de adjunto (10 MB)** | 3,2 s | 4,1 s | 3,8 s |
 | **Tiempo de respuesta del servidor** | 145 ms | 210 ms | 180 ms |
 
-**Veredicto de rendimiento**: StartMail es el más rápido en operaciones básicas, Tutanota ofrece un buen equilibrio y ProtonMail sacrifica algo de velocidad a cambio de más funciones.
+#### Método de prueba repetible
+
+**Configuración.** Use buzones de prueba dedicados en planes comparables y un destinatario controlado para mensajes ficticios. Use la misma computadora, versión del navegador, teléfono, red y región de prueba para todos los proveedores. Registre la fecha, el plan, las versiones del cliente y del sistema operativo, el tipo de conexión y la herramienta de medición. Para acciones visibles en la aplicación, use una grabación de pantalla y lea las marcas de tiempo de los fotogramas inicial y final.
+
+**Carga de trabajo.** Cargue los mismos 1.000 mensajes sintéticos con coincidencias conocidas para una búsqueda por asunto. Espere a que los índices locales terminen. Use el mismo texto de mensaje sin adjunto para la prueba de envío. Use el mismo adjunto ficticio de **10 MB (10.000.000 de bytes)** para la prueba de subida. Use el webmail para todas las acciones del buzón en escritorio para que la comparación no mezcle el webmail con IMAP o Bridge.
+
+| Métrica | Eventos de inicio y fin |
+|---|---|
+| **Carga de la aplicación web** | Desde recargar un buzón ya identificado hasta una lista de mensajes poblada e interactiva. Para ejecuciones en frío, borre solo la caché HTTP del navegador antes de cada ejecución. Conserve las cookies y los datos locales de búsqueda. Para ejecuciones en caliente, prepare la caché con una carga del buzón sin medición antes de cada ejecución. |
+| **Envío de correo** | Desde pulsar Enviar hasta que la carpeta Enviados del remitente muestre el mensaje ficticio con etiqueta única. Confirme la llegada en el mismo buzón controlado. Registre la latencia de entrega al destinatario como una métrica aparte si se mide. |
+| **Búsqueda, 1.000 mensajes** | Desde enviar la consulta hasta una lista de resultados estable con las coincidencias esperadas. Use el mismo alcance de búsqueda y verifique el número de resultados. Mida por separado la creación del índice. |
+| **Inicio de la aplicación móvil** | Desde abrir la aplicación nativa ya identificada después de cerrar su proceso hasta un buzón poblado e interactivo. Mantenga fijos el teléfono, el estado de la aplicación y las condiciones de sincronización. |
+| **Subida de adjunto de 10 MB** | Desde confirmar el mismo archivo en el selector hasta que el borrador muestre la subida completa y listo para enviar. Mantenga fijo el modo del mensaje e informe de los límites o fallos del proveedor. |
+| **Tiempo HTTP hasta el primer byte** | Desde iniciar una solicitud HTTPS hasta recibir el primer byte de respuesta. Registre el endpoint exacto, el estado, el protocolo, la reutilización de la conexión y el manejo de redirecciones. Los endpoints públicos de inicio de sesión miden sus rutas de solicitud públicas, aparte de las acciones del buzón y del tiempo de procesamiento del backend. |
+
+Ejecute **una ronda de práctica sin medición y diez rondas medidas** por condición comparable. Alterne el orden de los proveedores entre rondas y registre duraciones, tiempos de espera, errores y verificaciones de resultados en cada intento. Conserve el registro original de la ejecución. Informe los conteos de intentos y aciertos, la mediana y el mínimo–máximo entre las ejecuciones exitosas para cada proveedor y métrica. Incluya los fallos junto con la dispersión. Marque por separado las operaciones no admitidas o con alcance distinto en lugar de llenar vacíos con estimaciones.
+
+**Ejemplo resuelto, tiempos de envío ficticios.** Suponga que diez intentos producen nueve tiempos exitosos de **0.9, 1.0, 1.1, 1.1, 1.2, 1.3, 1.4, 1.4 y 1.7 segundos**, más un tiempo de espera agotado. Informe **9 de 10 exitosos**, una **mediana de 1.2 segundos**, un **rango de 0.9–1.7 segundos** y **un tiempo de espera agotado**. Use una fila de resultados como esta para cada proveedor y condición.
+
+#### Resultados de respuesta del inicio de sesión público
+
+El **29 de diciembre de 2026**, una computadora con macOS 26.7.3 ejecutó solicitudes HTTPS GET sin autenticación con **curl 8.7.1** de 22:59:12 a 22:59:58 UTC. Cada solicitud inició un proceso nuevo de curl, no siguió redirecciones, usó un límite de conexión de 5 segundos y un tiempo de espera total de 10 segundos, y se ejecutó al menos un segundo después de la solicitud anterior. El proveedor inicial rotó entre rondas. La tabla excluye una solicitud de práctica por proveedor. Las 30 solicitudes medidas devolvieron HTTP 200 sobre HTTP/2.
+
+| Endpoint público | Ejecuciones exitosas | Mediana y rango |
+|---|---:|---|
+| **[Inicio de sesión de StartMail](https://mail.startmail.com/)** | 10/10 | 359 ms (340–481 ms) |
+| **[Inicio de sesión de Proton Mail](https://account.proton.me/mail)** | 10/10 | 361 ms (342–409 ms) |
+| **[Inicio de sesión de Tuta](https://app.tuta.com/)** | 10/10 | 382 ms (374–400 ms) |
+
+Establezca **`url`** en el endpoint público para cada solicitud. El último campo informa el tiempo hasta el primer byte en segundos. [Campos de medición de curl 8.7.1](https://github.com/curl/curl/blob/curl-8_7_1/docs/cmdline-opts/write-out.md)
+
+```bash
+curl -q --silent --show-error --http2 --connect-timeout 5 --max-time 10 \
+  --output /dev/null --write-out '%{response_code} %{http_version} %{time_starttransfer}\n' "$url"
+```
+
+Los **rangos de tiempo públicos se superponen**. Estas mediciones incluyen el establecimiento de la conexión y el tiempo hasta el primer byte de respuesta. La carga de la bandeja de entrada tras iniciar sesión, el envío, la búsqueda, el inicio de aplicaciones y la subida no se han medido. Utilice las comparaciones de funciones y planes de esta guía hasta que tenga resultados para las tareas que realiza.
 
 ### Comparación de políticas de privacidad
 
@@ -698,7 +728,7 @@ Los tres servicios, [**StartMail**](https://www.startmail.com/), [**ProtonMail**
 - Quieres un correo seguro y sencillo.
 - Necesitas una gestión excelente de alias (100 direcciones desechables).
 - Prefieres compatibilidad nativa con IMAP/SMTP para clientes de escritorio.
-- Valoras la rapidez y la sencillez por encima de muchas funciones.
+- Valore un diseño sencillo por encima de un conjunto más amplio de funciones
 - Aceptas un servicio solo de pago (69,99 $ al año).
 - Necesitas PFS para proteger sesiones anteriores.
 
@@ -725,7 +755,7 @@ Los tres servicios, [**StartMail**](https://www.startmail.com/), [**ProtonMail**
 Para la comparación específica **StartMail frente a ProtonMail**:
 
 - **ProtonMail destaca en**: precio (plan gratuito), arquitectura de cifrado (sin acceso del proveedor), jurisdicción (ley suiza), variedad de funciones (suite integrada) y transparencia de código abierto.
-- **StartMail destaca en**: sencillez, IMAP nativo, gestión de alias, velocidad y precios claros.
+- **StartMail gana en**: Sencillez, soporte nativo de IMAP, gestión de alias, precios sencillos
 
 **Ganador general**: **ProtonMail** es la mejor opción para la mayoría por su plan gratuito, su sólida arquitectura y sus funciones completas. **StartMail** es excelente si priorizas la sencillez y la integración nativa con clientes de correo frente a funciones más avanzadas.
 
