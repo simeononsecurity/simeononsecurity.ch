@@ -1,7 +1,7 @@
 ---
 title: "Vor- und Nachteile der biometrischen Authentifizierung für die Zugangskontrolle"
 date: 2023-04-01
-lastmod: 2026-11-20
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Bewerten Sie die biometrische Authentifizierung anhand von Genauigkeit, Privatsphäre, Spoofing-Risiken, Ausweichzugang, Datenspeicherung und praktischen Kontrollen bei der Einführung."
@@ -25,11 +25,11 @@ ______
 
 ### Erhöhte Sicherheit
 
-**Biometrische Authentifizierung** bietet ein höheres Maß an Sicherheit im Vergleich zu herkömmlichen Methoden wie Passwörtern oder PINs, die leicht vergessen, verloren oder gestohlen werden können. Da biometrische Daten für jede Person einzigartig sind, ist es viel schwieriger, sie zu fälschen oder zu replizieren.
+**Biometrische Authentifizierung** verringert die Abhängigkeit von Passwörtern oder PINs, die Nutzer vergessen oder weitergeben könnten. Die Sicherheit hängt vom Sensor, den Abgleichregeln, der Resistenz gegen Spoofing und der Stärke des Fallback-Verfahrens ab.
 
 ### Verbesserte Benutzerfreundlichkeit
 
-Die biometrische Authentifizierung kann eine schnellere und bequemere Benutzererfahrung bieten. Die Benutzer müssen sich nicht mehr an komplexe Passwörter erinnern oder physische Token mit sich führen, wodurch das Risiko, aus einem System ausgesperrt zu werden, verringert wird.
+**Biometrische Authentifizierung** vereinfacht die routinehafte Anmeldung, wenn Personen beim ersten Versuch erfolgreich sind. Nutzer verbringen weniger Zeit mit der Eingabe von Passwörtern oder dem Vorzeigen eines Tokens. Halten Sie eine genehmigte alternative Methode für Registrierungsprobleme und Aussperrungen bereit.
 
 ### Optimierte Arbeitsabläufe
 
@@ -66,6 +66,23 @@ Stellen Sie sicher, dass biometrische Authentifizierungssysteme regelmäßig get
 ### Datenschutz- und Sicherheitsrichtlinien
 
 Entwicklung und Durchsetzung klarer Datenschutz- und Sicherheitsrichtlinien für biometrische Daten, einschließlich sicherer Speicherung, Zugangskontrolle und Datenaufbewahrung.
+
+### Pilot-Checkliste für eine Tür
+
+Beginnen Sie mit **einem besetzten Eingang** und einer kleinen Gruppe autorisierter Freiwilliger. Bestehender Badge-Zugriff bleibt verfügbar. Erfassen Sie das Lesegerätemodell, die Softwareversion, das Wiederholungslimit und die Pilotdaten. Lassen Sie den Zugriffseigentümer der Tür die Akzeptanzgrenzen vor dem Test genehmigen.
+
+| Pilotprüfung | Was ist zu überprüfen |
+|---|---|
+| **Fehlgeschlagene Registrierung** | Protokollieren Sie, wie viele Freiwillige nach den erlaubten Wiederholungen die Registrierung nicht abschließen können. Zählen Sie fehlgeschlagene Registrierungen getrennt von abgelehnten Zutrittsversuchen. Bieten Sie sofort den genehmigten Zugang per Ausweis an und vergewissern Sie sich, dass die Person mit dem richtigen Zugriff eintritt. |
+| **Falsche Ablehnung** | Testen Sie registrierte Freiwillige unter normalen Eintrittsbedingungen. Erfassen Sie echte Erstversuche, Ablehnungen und Wiederholungen getrennt. Berechnen Sie die Ablehnungsrate beim Erstversuch als abgelehnte Erstversuche geteilt durch echte Erstversuche. Erfassen Sie die Anzahl neben der Rate. |
+| **Fallback-Zugang** | Simulieren Sie die Nichtverfügbarkeit des Lesegeräts während einer besetzten Übung. Halten Sie Notausgangswege funktionsfähig. Vergewissern Sie sich, dass ein autorisierter Freiwilliger mit dem vorhandenen Badge oder einer genehmigten besetzten Identitätsprüfung eintritt. Verwenden Sie eine Testidentität ohne Zugriff, um zu verifizieren, dass das Personal den Eintritt verweigert. Erfassen Sie die Zeit vom fehlgeschlagenen Versuch bis zum wiederhergestellten Zugriff. |
+| **Zuständigkeit für Wiederherstellung** | Übertragen Sie dem Gebäudesicherheitsdienst die Zuständigkeit für Türzugang und Identitätsprüfung. Weisen Sie dem Systemadministrator zu, das Lesegerät zu reparieren oder den Nutzer nach der Verifizierung neu zu registrieren. Öffnen Sie im Rahmen der Übung einen Wiederherstellungsfall und bestätigen Sie, dass beide Teams Identitätsprüfung, Übergabe, Lösung und Abschluss protokollieren. Erfassen Sie die Kontaktaufnahme außerhalb der Geschäftszeiten.
+
+Verwenden Sie **Teilnehmercodes** in den Pilotprotokollen. Halten Sie rohe biometrische Proben von den Ergebnissen fern. Entfernen Sie am Ende die Pilotvorlagen gemäß der vereinbarten Aufbewahrungsrichtlinie und dokumentieren Sie die Entsorgung.
+
+**Beispielentscheidung.** Ein Pilot erfordert mindestens **90 % Registrierung** und höchstens **5 % falsche Ablehnungen bei echten Erstversuchen**. Wenn sich 18 von 20 Freiwilligen registrieren und registrierte Freiwillige bei 100 Erstversuchen 4 falsche Ablehnungen erhalten, erfassen Sie zwei fehlgeschlagene Registrierungen und eine Rate von 4 % falscher Ablehnungen. Beide Werte erfüllen die Beispielgrenzen. Verlangen Sie, dass Fallback- und Wiederherstellungsübung bestanden werden, bevor Sie ausweiten. Ein kleiner Pilot belegt keine systemweite Fehlerrate.
+
+Fahren Sie nur fort, wenn die **Registrierungs- und Ablehnungsergebnisse** die festgelegten Grenzen erfüllen, der genehmigte Fallback funktioniert und die Verantwortlichen für Wiederherstellung die Übung abschließen. Scheitert ein Kriterium, belassen Sie den Badge-Zugriff als Standard und wiederholen Sie die betroffenen Prüfungen nach Korrektur.
 
 ______
 

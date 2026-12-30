@@ -1,7 +1,7 @@
 ---
 title: "Avantages et inconvénients de l'authentification biométrique pour l'accès"
 date: 2023-04-01
-lastmod: 2026-11-20
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Évaluez l’authentification biométrique selon la précision, la confidentialité, les risques d’usurpation, les solutions d’accès de secours, le stockage des données et les contrôles pratiques de déploiement."
@@ -25,11 +25,11 @@ ______
 
 ### Sécurité renforcée
 
-**L'authentification biométrique** offre un niveau de sécurité plus élevé que les méthodes traditionnelles telles que les mots de passe ou les codes PIN, qui peuvent être facilement oubliés, perdus ou volés. Les données biométriques étant propres à chaque individu, il est beaucoup plus difficile de les falsifier ou de les reproduire.
+L'**authentification biométrique** réduit la dépendance aux mots de passe ou aux code PIN que les utilisateurs peuvent oublier ou divulguer. La sécurité dépend du capteur, des règles d'appariement, de la résistance à l'usurpation et de la robustesse de la procédure de repli.
 
 ### Amélioration de l'expérience de l'utilisateur
 
-L'authentification biométrique peut offrir à l'utilisateur une expérience plus rapide et plus pratique. Les utilisateurs n'ont plus besoin de se souvenir de mots de passe complexes ou de porter des jetons physiques, ce qui réduit le risque d'être bloqué hors d'un système.
+L'**authentification biométrique** simplifie les accès quotidiens lorsque les personnes réussissent dès la première tentative. Les utilisateurs passent moins de temps à saisir des mots de passe ou à présenter un jeton. Gardez une méthode de remplacement approuvée à disposition pour les problèmes d'inscription et les verrouillages.
 
 ### Rationalisation des flux de travail
 
@@ -66,6 +66,23 @@ Veillez à ce que les systèmes d'authentification biométrique soient réguliè
 ### Politiques de confidentialité et de sécurité
 
 Élaborer et appliquer des politiques claires en matière de confidentialité et de sécurité des données biométriques, notamment en ce qui concerne la sécurité du stockage, le contrôle de l'accès et la conservation des données.
+
+### Liste de vérification d'un essai pilote sur une porte
+
+Commencez par **une entrée avec personnel** et un petit groupe de volontaires autorisés. Conservez l'accès par badge existant. Consignez le modèle du lecteur, la version du logiciel, la limite de tentatives et les dates de l'essai pilote. Faites approuver par le responsable de l'accès à la porte les seuils d'acceptation avant les tests.
+
+| Vérification du pilote | Ce qu'il faut contrôler |
+|---|---|
+| **Échec d'inscription** | Notez combien de volontaires échouent à s'inscrire après les tentatives autorisées. Comptez les inscriptions échouées séparément des tentatives d'entrée refusées. Proposez immédiatement la voie par badge approuvée et vérifiez que la personne entre avec les droits appropriés. |
+| **Rejet abusif** | Testez les volontaires inscrits dans des conditions d'entrée normales. Consignez séparément les premières tentatives légitimes, les rejets et les nouvelles tentatives. Calculez le taux de rejet à la première tentative en divisant les premières tentatives refusées par les premières tentatives légitimes. Enregistrez les effectifs avec le taux. |
+| **Accès de repli** | Simulez l'indisponibilité du lecteur lors d'un exercice avec personnel. Gardez les issues de secours opérationnelles. Vérifiez qu'un volontaire autorisé entre avec le badge existant ou une vérification d'identité assistée approuvée. Utilisez une identité de test sans droits pour vérifier que le personnel refuse l'entrée. Consignez le délai entre la tentative échouée et le rétablissement de l'accès. |
+| **Responsabilité de la récupération** | Confiez à la Sûreté des installations la responsabilité de l'accès aux portes et de la vérification d'identité. Confiez à l'administrateur système la réparation du lecteur ou la réinscription de l'utilisateur après vérification. Ouvrez un dossier de récupération pendant l'exercice et confirmez que les deux équipes consignent la vérification d'identité, le transfert, la résolution et la clôture. Notez le contact en dehors des heures de travail. |
+
+Utilisez des **codes de participant** dans les journaux du pilote. Ne conservez pas les échantillons biométriques bruts dans les résultats. À la fin, supprimez les modèles pilotes conformément à la politique de conservation convenue et consignez leur élimination.
+
+**Exemple de décision.** Un pilote exige au moins **90 % d'inscriptions réussies** et au plus **5 % de rejets abusifs sur les premières tentatives légitimes**. Si 18 volontaires sur 20 parviennent à s'inscrire et que les volontaires inscrits subissent 4 rejets abusifs en 100 premières tentatives, consignez deux échecs d'inscription et un taux de rejet abusif de 4 %. Les deux taux respectent les seuils de l'exemple. Exigez la réussite de l'exercice de repli et de récupération avant de généraliser. Un petit pilote n'établit pas un taux d'erreur à l'échelle du système.
+
+Ne poursuivez que si les **résultats d'inscription et de rejet** respectent les seuils fixés à l'avance, que la solution de repli approuvée fonctionne et que les responsables de la récupération achèvent l'exercice. Si un jalon échoue, conservez l'accès par badge comme méthode par défaut et répétez les vérifications concernées après correction.
 
 ______
 

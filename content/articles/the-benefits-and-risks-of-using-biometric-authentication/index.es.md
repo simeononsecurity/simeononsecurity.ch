@@ -1,7 +1,7 @@
 ---
 title: "Ventajas y desventajas de la autenticación biométrica para el acceso"
 date: 2023-04-01
-lastmod: 2026-11-20
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Evalúe la autenticación biométrica según la precisión, la privacidad, el riesgo de suplantación, el acceso alternativo, el almacenamiento de datos y los controles prácticos de implementación."
@@ -25,11 +25,11 @@ ______
 
 ### Mayor seguridad
 
-**La autenticación biométrica** ofrece un mayor nivel de seguridad en comparación con métodos tradicionales como las contraseñas o los PIN, que pueden olvidarse, perderse o ser robados con facilidad. Dado que los datos biométricos son únicos para cada individuo, es mucho más difícil falsificarlos o replicarlos.
+La **autenticación biométrica** reduce la dependencia de contraseñas o PIN que los usuarios podrían olvidar o divulgar. La seguridad depende del sensor, de las reglas de coincidencia, de la resistencia a la suplantación y de la solidez del procedimiento alternativo.
 
 ### Experiencia de usuario mejorada
 
-La autenticación biométrica puede proporcionar una experiencia de usuario más rápida y cómoda. Los usuarios ya no tienen que recordar contraseñas complejas ni llevar consigo tokens físicos, lo que reduce el riesgo de quedarse fuera de un sistema.
+La **autenticación biométrica** simplifica el acceso rutinario cuando las personas lo logran al primer intento. Los usuarios dedican menos tiempo a introducir contraseñas o presentar un token. Mantenga disponible un método alternativo aprobado para problemas de registro y bloqueos.
 
 ### Flujos de trabajo simplificados
 
@@ -66,6 +66,23 @@ Asegúrese de que los sistemas de autenticación biométrica se prueban y actual
 ### Políticas de privacidad y seguridad
 
 Desarrollar y aplicar políticas claras de privacidad y seguridad para los datos biométricos, incluido el almacenamiento seguro, el control de acceso y la retención de datos.
+
+### Lista de verificación piloto para una puerta
+
+Empiece con **una entrada con personal** y un pequeño grupo de voluntarios autorizados. Mantenga disponible el acceso con tarjeta existente. Registre el modelo del lector, la versión del software, el límite de reintentos y las fechas del piloto. El responsable del acceso de la puerta debe aprobar los límites de aceptación antes de las pruebas.
+
+| Comprobación del piloto | Qué verificar |
+|---|---|
+| **Registro fallido** | Registre cuántos voluntarios no logran registrarse después de los reintentos permitidos. Cuente los registros fallidos por separado de los intentos de entrada rechazados. Ofrezca de inmediato la ruta con tarjeta aprobada y verifique que la persona entra con el acceso correcto. |
+| **Rechazo indebido** | Pruebe a los voluntarios registrados en condiciones normales de entrada. Registre por separado los primeros intentos genuinos, los rechazos y los reintentos. Calcule la tasa de rechazo en el primer intento como los primeros intentos rechazados divididos entre los primeros intentos genuinos. Registre las cifras junto con la tasa. |
+| **Acceso alternativo** | Simule la indisponibilidad del lector durante un simulacro con personal. Mantenga operativas las rutas de salida de emergencia. Verifique que un voluntario autorizado entra usando la tarjeta existente o una verificación de identidad aprobada con personal. Use una identidad de prueba sin acceso para verificar que el personal niega la entrada. Registre el tiempo desde el intento fallido hasta la restauración del acceso. |
+| **Responsabilidad de recuperación** | Asigne a Seguridad de Instalaciones la responsabilidad del acceso a la puerta y de verificar la identidad. Asigne al administrador del sistema reparar el lector o registrar de nuevo al usuario después de la verificación. Abra un caso de recuperación en el simulacro y confirme que ambos equipos registran la verificación de identidad, el traspaso, la resolución y el cierre. Registre el contacto fuera de horario. |
+
+Use **códigos de participante** en los registros del piloto. Mantenga las muestras biométricas sin procesar fuera de los resultados. Al final, elimine las plantillas del piloto según la política de retención acordada y registre la disposición.
+
+**Ejemplo de decisión.** Un piloto exige al menos un **90% de registro** y como máximo un **5% de rechazos indebidos en primeros intentos genuinos**. Si 18 de 20 voluntarios se registran y los voluntarios registrados reciben 4 rechazos indebidos en 100 primeros intentos, registre dos fallos de registro y una tasa de rechazo indebido del 4%. Ambas tasas cumplen los límites del ejemplo. Exija que el simulacro de acceso alternativo y recuperación apruebe antes de ampliar. Un piloto pequeño no establece una tasa de error para todo el sistema.
+
+Proceda solo si los **resultados de registro y rechazo** cumplen los límites predefinidos, el método alternativo aprobado funciona y los responsables de la recuperación completan el simulacro. Si alguna puerta falla, mantenga el acceso con tarjeta como opción predeterminada y repita las comprobaciones afectadas después de la corrección.
 
 ______
 

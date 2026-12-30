@@ -1,7 +1,7 @@
 ---
 title: "Voor- en nadelen van biometrische authenticatie voor toegang"
 date: 2023-04-01
-lastmod: 2026-11-20
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Beoordeel biometrische authenticatie op nauwkeurigheid, privacy, spoofingrisico, alternatieve toegang, gegevensopslag en praktische implementatiecontroles."
@@ -25,11 +25,11 @@ ______
 
 ### Verbeterde beveiliging
 
-**Biometrische authenticatie** biedt een hoger beveiligingsniveau dan traditionele methoden zoals wachtwoorden of PIN's, die gemakkelijk vergeten, verloren of gestolen kunnen worden. Aangezien biometrische gegevens uniek zijn voor elk individu, zijn ze veel moeilijker te vervalsen of te kopiëren.
+**Biometrische authenticatie** vermindert de afhankelijkheid van wachtwoorden of PIN's die gebruikers kunnen vergeten of prijsgeven. De veiligheid hangt af van de sensor, de matchingregels, de weerstand tegen spoofing en de sterkte van de terugvalprocedure.
 
 ### Verbeterde gebruikerservaring
 
-Biometrische authenticatie kan een snellere en handigere gebruikerservaring opleveren. Gebruikers hoeven niet langer complexe wachtwoorden te onthouden of fysieke tokens bij zich te dragen, waardoor het risico om van een systeem te worden buitengesloten afneemt.
+**Biometrische authenticatie** vereenvoudigt de dagelijkse toegang wanneer mensen bij de eerste poging slagen. Gebruikers besteden minder tijd aan het invoeren van wachtwoorden of het presenteren van een token. Houd een goedgekeurde alternatieve methode beschikbaar voor problemen bij registratie en uitsluitingen.
 
 ### Vereenvoudigde werkstromen
 
@@ -66,6 +66,23 @@ Zorg ervoor dat systemen voor biometrische authenticatie regelmatig worden getes
 ### Beleid ter bescherming van de persoonlijke levenssfeer en gegevensbeveiliging
 
 Een duidelijk beleid voor de bescherming van persoonsgegevens en gegevensbeveiliging voor biometrische gegevens ontwikkelen en handhaven, met inbegrip van veilige opslag, toegangscontrole en het bewaren van gegevens.
+
+### Pilotchecklist voor één deur
+
+Begin met **één bemande ingang** en een kleine groep geautoriseerde vrijwilligers. Houd de bestaande badge-toegang beschikbaar. Leg het leesmodel, de softwareversie, de limiet voor nieuwe pogingen en de pilotdata vast. Laat de eigenaar van de deurtoegang de acceptatiecriteria goedkeuren vóór de tests.
+
+| Pilotcontrole | Wat te verifiëren |
+|---|---|
+| **Failed enrollment** | Leg vast hoeveel vrijwilligers er na de toegestane nieuwe pogingen niet ingeschreven raken. Tel mislukte inschrijvingen apart van geweigerde toegangspogingen. Bied direct de goedgekeurde badge-route aan en verifieer dat de persoon met de juiste toegang naar binnen komt. |
+| **False rejection** | Test ingeschreven vrijwilligers onder normale intoegangsomstandigheden. Leg echte eerste pogingen, afwijzingen en nieuwe pogingen apart vast. Bereken het afwijzingspercentage bij eerste pogingen als geweigerde eerste pogingen gedeeld door echte eerste pogingen. Leg de aantallen vast naast dat percentage. |
+| **Alternatieve toegang** | Simuleer dat de lezer niet beschikbaar is tijdens een bemande oefening. Houd nooduitgangen bruikbaar. Verifieer dat een bevoegde vrijwilliger naar binnen komt met de bestaande badge of via een goedgekeurde identiteitscontrole door personeel. Gebruik een testidentiteit zonder toegang om te verifiëren dat medewerkers de toegang weigeren. Leg de tijd vast vanaf de mislukte poging tot herstelde toegang. |
+| **Verantwoordelijkheid voor herstel** | Wijs Facilities Security aan als eigenaar van deurtoegang en identiteitscontrole. Wijs de systeembeheerder aan om de lezer te repareren of de gebruiker opnieuw in te schrijven na verificatie. Open tijdens de oefening één herstelgeval en bevestig dat beide teams de identiteitscontrole, overdracht, oplossing en afsluiting vastleggen. Leg het contact buiten kantooruren vast. |
+
+Gebruik **deelnemercodes** in pilotlogs. Bewaar ruwe biometrische monsters niet in de resultaten. Verwijder aan het einde de pilottemplates volgens de afgesproken bewaartermijn en leg de verwerking vast.
+
+**Voorbeeldbeslissing.** Een pilot vereist minimaal **90% inschrijving** en maximaal **5% onterechte afwijzingen bij echte eerste pogingen**. Als 18 van de 20 vrijwilligers zich inschrijven en ingeschreven vrijwilligers 4 onterechte afwijzingen krijgen in 100 eerste pogingen, leg dan twee mislukte inschrijvingen en een onterecht afwijzingspercentage van 4% vast. Beide percentages voldoen aan de voorbeeldcriteria. Laat de terugval- en herstel-oefening slagen voordat u uitbreidt. Een kleine pilot established geen systeembrede foutpercentage.
+
+Ga alleen verder als de **inschrijvings- en afwijzingsresultaten** de vooraf vastgestelde criteria halen, de goedgekeurde terugval werkt en de eigenaren van het herstel de oefening afronden. Faalt een van de poortcriteria, houd dan badge-toegang als standaard aan en herhaal de betrokken controles na correctie.
 
 ______
 

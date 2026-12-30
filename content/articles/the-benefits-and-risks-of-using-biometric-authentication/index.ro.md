@@ -1,7 +1,7 @@
 ---
 title: "Avantajele și dezavantajele autentificării biometrice pentru acces"
 date: 2023-04-01
-lastmod: 2026-11-20
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Evaluați autentificarea biometrică în funcție de acuratețe, confidențialitate, riscul de falsificare, accesul de rezervă, stocarea datelor și controalele practice de implementare."
@@ -25,11 +25,11 @@ ______
 
 ### Securitate sporită
 
-**Autentificarea biometrică** oferă un nivel mai ridicat de securitate în comparație cu metodele tradiționale, cum ar fi parolele sau codurile PIN, care pot fi ușor de uitat, pierdut sau furat. Deoarece datele biometrice sunt unice pentru fiecare individ, sunt mult mai greu de falsificat sau de reprodus.
+**Autentificarea biometrică** reduce dependența de parole sau PIN-uri pe care utilizatorii le-ar putea uita sau le-ar putea dezvălui. Securitatea depinde de senzor, de regulile de potrivire, de rezistența la spoofing și de robustețea procedurii de rezervă.
 
 ### Experiență îmbunătățită a utilizatorului
 
-Autentificarea biometrică poate oferi o experiență mai rapidă și mai convenabilă pentru utilizator. Utilizatorii nu mai trebuie să-și amintească parole complexe sau să poarte asupra lor jetoane fizice, reducând astfel riscul de a fi blocați în afara unui sistem.
+**Autentificarea biometrică** simplifică intrarea de zi cu zi când oamenii reușesc din prima încercare. Utilizatorii petrec mai puțin timp introducerii parolelor sau prezentării unui token. Păstrați disponibilă o metodă alternativă aprobată pentru problemele de înregistrare și pentru deblocări.
 
 ### Fluxuri de lucru simplificate
 
@@ -66,6 +66,23 @@ Asigurați-vă că sistemele de autentificare biometrică sunt testate și actua
 ### Politici de confidențialitate și securitate
 
 Elaborați și aplicați politici clare de confidențialitate și securitate pentru datele biometrice, inclusiv stocarea sigură, controlul accesului și păstrarea datelor.
+
+### Listă de verificare pentru un proiect pilot pe o ușă
+
+Începeți cu **o intrare supravegheată de personal** și cu un set mic de voluntari autorizați. Păstrați accesul existent prin badge disponibil. Consemnați modelul cititorului, versiunea software, limita de reîncercări și datele pilotului. Proprietarul accesului pentru ușa respectivă trebuie să aprobe limitele de acceptare înainte de testare.
+
+| Verificare în pilot | Ce trebuie confirmat |
+|---|---|
+| **Înregistrare eșuată** | Notați câți voluntari nu reușesc să se înregistreze după reîncercările permise. Numărați înregistrările eșuate separat de încercările de intrare respinse. Oferiți imediat calea cu badge aprobat și verificați că persoana intră cu accesul corect. |
+| **Respingere falsă** | Testați voluntarii înregistrați în condiții normale de intrare. Notați separat încercările genuine din prima tentativă, respingerile și reîncercările. Calculați rata de respingere la prima tentativă ca numărul primelor tentative respinse împărțit la numărul primelor tentative genuine. Notați numerele alături de rată. |
+| **Acces de rezervă** | Simulați indisponibilitatea cititorului în timpul unei exerciții supravegheate de personal. Păstrați căile de evacuare operaționale. Verificați că un voluntar autorizat intră folosind badge-ul existent sau o verificare a identității aprobată, efectuată de personal. Folosiți o identitate de test fără acces pentru a verifica dacă angajații refuză intrarea. Notați timpul scurs de la încercarea eșuată până la restabilirea accesului. |
+| **Proprietatea recuperării** | Încărcați Securitatea Facilităților cu responsabilitatea accesului în ușă și a verificării identității. Încărcați administratorul sistemului cu repararea cititorului sau cu reînregistrarea utilizatorului după verificare. Deschideți un singur caz de recuperare în exercițiu și confirmați că ambele echipe consemnează verificarea identității, predarea, rezolvarea și închiderea. Notați persoana de contact pentru în afara orelor de lucru. |
+
+Folosiți **coduri de participant** în jurnalele pilotului. Nu includeți mostre biometrice brute în rezultate. La final, eliminați șabloanele pilot conform politicii de retenție convenite și consemnați dispoziția lor.
+
+**Exemplu de decizie.** Un pilot cere cel puțin **90% rată de înregistrare** și cel mult **5% respingeri false pe tentativele genuine din prima încercare**. Dacă 18 dintre 20 de voluntari se înregistrează și voluntarii înregistrați primesc 4 respingeri false în 100 de tentative inițiale, consemnați două eșecuri de înregistrare și o rată de respingere falsă de 4%. Ambele rates respectă limitele din exemplu. Cereti ca exercițiul de rezervă și recuperare să treacă înainte de a extinde. Un pilot mic nu stabilește o rată de eroare la scara întregului sistem.
+
+Continuați doar dacă **rezultatele privind înregistrarea și respingerile** respectă limitele stabilite dinainte, măsura de rezervă aprobată funcționează și proprietarii recuperării finalizează exercițiul. Dacă vreuna poarta eșuează, păstrați accesul cu badge ca implicit și repetați verificările afectate după corecție.
 
 ______
 

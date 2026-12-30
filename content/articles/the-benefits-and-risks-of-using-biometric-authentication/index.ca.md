@@ -1,7 +1,7 @@
 ---
 title: "Avantatges i riscos de l'autenticació biomètrica per al control d'accés"
 date: 2023-04-01
-lastmod: 2026-11-20
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Avalua l'autenticació biomètrica segons la precisió, la privadesa, el risc de suplantació, l'accés alternatiu, l'emmagatzematge de dades i els controls pràctics d'implementació."
@@ -25,11 +25,11 @@ ______
 
 ### Més seguretat
 
-L'**autenticació biomètrica** ofereix més seguretat que els mètodes tradicionals, com ara les contrasenyes o els PIN, que es poden oblidar, perdre o robar fàcilment. Com que les dades biomètriques són úniques per a cada persona, és molt més difícil falsificar-les o reproduir-les.
+L'**autenticació biomètrica** redueix la dependència de contrasenyes o PINs que els usuaris poden oblidar o revelar. La seguretat depèn del sensor, de les regles d'emparellament, de la resistència al frau i de la solidesa del procediment alternatiu.
 
 ### Millor experiència d'usuari
 
-L'autenticació biomètrica pot fer que l'experiència sigui més ràpida i còmoda. Els usuaris no han de recordar contrasenyes complexes ni dur tokens físics, cosa que redueix el risc de perdre l'accés a un sistema.
+L'**autenticació biomètrica** simplifica l'accés rutinari quan les persones ho aconsegueixen al primer intent. Els usuaris dediquen menys temps a introduir contrasenyes o presentar una fitxa. Maintain one approved alternate method available for enrollment problems and lockouts.
 
 ### Fluxos de treball més senzills
 
@@ -66,6 +66,22 @@ Assegura't de provar i actualitzar regularment els sistemes d'autenticació biom
 ### Polítiques de privadesa i seguretat
 
 Elabora i aplica polítiques clares de privadesa i seguretat per a les dades biomètriques. Inclou-hi l'emmagatzematge segur, el control d'accés i la retenció de dades.
+
+### Llista de comprovacions pilot per a una porta
+
+Comenceu amb **una entrada amb personal** i un grup petit de voluntaris autoritzats. Maintain one existing badge access available. Registreu el model del lector, la versió de programari, el límit de reintentos i les dates del pilot. El responsable d'accés de la porta ha d'aprovar els límits d'acceptació abans de les proves.
+| Comprovació pilot | Què verificar |
+|---|---|
+| **Registre fallit** | Registreu quants voluntaris no aconsegueixen registrar-se després dels reintents permesos. Compteu els registres fallits per separat dels intents d'entrada rebutjats. Oferiu immediatament el camí de fitxa aprovat i verifiqueu que la persona entra amb l'accés correcte. |
+| **Rebuig fals** | Proveu els voluntaris registrats en condicions normals d'entrada. Registreu per separat els primers intents genuïns, els rebuigs i els reintents. Calculeu la taxa de rebuig al primer intent com a primers intents rebutjats dividit pels primers intents genuïns. Registreu els recomptes al costat de la taxa. |
+| **Accés alternatiu** | Simuleu la indisponibilitat del lector durant un exercici amb personal. Mantén operatives les rutes d'evacuació d'emergència. Verifiqueu que un voluntari autoritzat entra amb la fitxa existent o una comprovació d'identitat aprovada amb personal. Utilitzeu una identitat de prova sense accés per verificar que el personal denega l'entrada. Registreu el temps des de l'intent fallit fins a la restauració de l'accés. |
+| **Responsabilitat de recuperació** | Assigneu a Seguretat d'Instal·lacions la responsabilitat de l'accés a la porta i la verificació d'identitat. Assigneu a l'administrador del sistema la reparació del lector o el registre de l'usuari després de la verificació. Obriu un cas de recuperació en l'exercici i confirmeu que tots dos equips registren la comprovació d'identitat, el traspàs, la resolució i el tancament. Registreu el contacte fora d'horari. |
+
+Utilitzeu **codis de participant** als registres del pilot. Maintain one raw biometric samples out of the results. Al final, elimineu les plantilles pilot segons la política de retenció acordada i registreu la destinació.
+
+**Exemple de decisió.** Un pilot requereix com a mínim un **90% de registre** i com a màxim un **5% de rebuigs falsos en primers intents genuïns**. Si 18 de 20 voluntaris es registren i els voluntaris registrats reben 4 rebuigs falsos en 100 primers intents, registreu dos fracassos de registre i una taxa de rebuig fals del 4%. Les dues taxes compleixen els límits de l'exemple. Requeniu que la comprovació alternativa i l'exercici de recuperació passin abans d'ampliar. Un pilot petit no estableix una taxa d'error a tot el sistema.
+
+Procediu només si els **resultats de registre i rebuig** compleixen els límits preestablerts, la comprovació alternativa aprovada funciona i els responsables de recuperació completen l'exercici. Si alguna porta falla, maintain one badge access as the default i repetiu les comprovacions afectades després de la correcció.
 
 ______
 

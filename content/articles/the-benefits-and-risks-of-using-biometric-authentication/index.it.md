@@ -1,7 +1,7 @@
 ---
 title: "Vantaggi e svantaggi dell'autenticazione biometrica per l'accesso"
 date: 2023-04-01
-lastmod: 2026-11-20
+lastmod: 2026-12-29
 toc: true
 draft: false
 description: "Valutate l’autenticazione biometrica in base a precisione, privacy, rischio di spoofing, accesso alternativo, archiviazione dei dati e controlli pratici di implementazione."
@@ -25,11 +25,11 @@ ______
 
 ### Maggiore sicurezza
 
-**L'autenticazione biometrica** offre un livello di sicurezza superiore rispetto ai metodi tradizionali come password o PIN, che possono essere facilmente dimenticati, persi o rubati. Poiché i dati biometrici sono unici per ogni individuo, è molto più difficile falsificarli o replicarli.
+L'**autenticazione biometrica** riduce la dipendenza da password o PIN che gli utenti potrebbero dimenticare o rivelare. La sicurezza dipende dal sensore, dalle regole di corrispondenza, dalla resistenza al falsificamento e dalla solidità della procedura di riserva.
 
 ### Esperienza utente migliorata
 
-L'autenticazione biometrica può offrire all'utente un'esperienza più rapida e comoda. Gli utenti non devono più ricordare password complesse o portare con sé token fisici, riducendo il rischio di rimanere bloccati fuori da un sistema.
+L'**autenticazione biometrica** semplifica l'accesso di routine quando le persone riescono al primo tentativo. Gli utenti dedicano meno tempo a inserire password o presentare un token. Mantieni disponibile un metodo alternativo approvato per i problemi di registrazione e i blocchi.
 
 ### Flussi di lavoro semplificati
 
@@ -66,6 +66,21 @@ Assicurarsi che i sistemi di autenticazione biometrica siano regolarmente testat
 ### Politiche sulla riservatezza e sulla sicurezza
 
 Sviluppare e applicare politiche chiare sulla privacy e sulla sicurezza dei dati biometrici, tra cui l'archiviazione sicura, il controllo degli accessi e la conservazione dei dati.
+
+### Checklist pilota per una porta
+
+Inizia con **un ingresso presidiato** e un piccolo gruppo di volontari autorizzati. Mantieni disponibile l'accesso con badge esistente. Registra il modello del lettore, la versione del software, il limite di tentativi e le date del pilota. Fai approvare al responsabile dell'accesso della porta i limiti di accettazione prima dei test.
+| Controllo pilota | Cosa verificare |
+|---|---|
+| **Registrazione fallita** | Registra quanti volontari non riescono a registrarsi dopo i tentativi consentiti. Conta le registrazioni fallite separatamente dai tentativi di ingresso respinti. Offri subito il percorso con badge approvato e verifica che la persona entri con l'accesso corretto. |
+| **Respinto errato** | Metti alla prova i volontari registrati in condizioni normali di ingresso. Registra separatamente i primi tentativi autentici, i respinti e i nuovi tentativi. Calcola il tasso di respinti al primo tentativo come primi tentativi respinti diviso primi tentativi autentici. Registra i conteggi insieme al tasso. |
+| **Accesso di riserva** | Simula l'indisponibilità del lettore durante un'esercitazione presidiata. Mantieni operative le uscite di emergenza. Verifica che un volontario autorizzato entri usando il badge esistente o un controllo di identità presidiato approvato. Usa un'identità di test senza accesso per verificare che il personale neghi l'ingresso. Registra il tempo dal tentativo fallito al ripristino dell'accesso. |
+| **Proprietà del recupero** | Assegna alla Sicurezza delle strutture la titolarità dell'accesso alle porte e la verifica dell'identità. Assegna all'amministratore di sistema la riparazione del lettore o la nuova registrazione dell'utente dopo la verifica. Apri un caso di recupero durante l'esercitazione e conferma che entrambe le squadre registino il controllo d'identità, il passaggio di consegne, la soluzione e la chiusura. Registra il contatto fuori orario. |
+
+Usa **codici dei partecipanti** nei registri del pilota. Tieni i campioni biometrici grezzi fuori dai risultati. Alla fine, rimuovi i modelli pilota secondo la politica di ritenzione concordata e registra lo smaltimento.
+**Esempio di decisione.** Un pilota richiede almeno il **90% di registrazione** e al massimo il **5% di respinti errati sui primi tentativi autentici**. Se 18 su 20 volontari si registrano e i volontari registrati ricevono 4 respinti errati in 100 primi tentativi, registra due fallimenti di registrazione e un tasso di respinto errato del 4%. Entrambi i tassi rispettano i limiti dell'esempio. Richiedi che l'esercitazione di riserva e recupero sia superata prima di estendere. Un pilota ridotto non stabilisce un tasso di errore a livello di sistema.
+
+Procedi solo se **i risultati di registrazione e respinti** rispettano i limiti prefissati, la procedura di riserva approvata funziona e i responsabili del recupero completano l'esercitazione. Se un gate fallisce, mantieni l'accesso con badge come opzione predefinita e ripeti i controlli interessati dopo la correzione.
 
 ______
 
