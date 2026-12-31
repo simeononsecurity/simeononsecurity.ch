@@ -59,6 +59,8 @@ You hold AI to ethical standards. These principles appear throughout the objecti
 - **Accountability** assigns clear, named responsibility for the system's outcomes.
 - **Consistency** ensures the model produces stable, repeatable results for similar inputs.
 
+**Measure agreement across runs (4.2).** Use the same ten synthetic test records in the same order and keep the configuration fixed. Encode the approved reference decisions as `1011010010`. Two model runs produce `0111010010` and `1000010010`. Each matches eight reference decisions. The runs agree with one another on only six records and differ on records 1 through 4. Report correctness against the reference and repeat-run agreement as separate measures. [NIST AI Risk Management Framework, Measure](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf)
+
 Two supporting practices reinforce these principles:
 
 - **Differential privacy** limits how much one person's data affects an output under a defined privacy budget. Implementation choices, repeated queries, and other released data still need review. It does not guarantee that no person can be identified.
@@ -131,6 +133,8 @@ A team wants to transcribe support calls in a dedicated vendor tenant. The contr
 | **Map** | Diagram showing who receives recordings and transcripts |
 | **Measure** | Missed negations per 100 test calls for each language |
 | **Manage** | Decision to require manual confirmation and a date to retest |
+
+**Check the denominator before approving the pilot (4.2).** Two synthetic cohorts have 100 calls each. Forty calls in A contain one true negation each, and the transcription misses two. Ten calls in B contain one each, and it misses one. The other calls contain zero negations. A has two misses per 100 calls and B has one. Among calls with a true negation, the miss rates are 5% for A and 10% for B. B exceeds a fictional maximum of 8% per true negation. Keep manual confirmation in place and repeat with larger comparable groups before drawing conclusions about the difference. [NIST AI Risk Management Framework, Measure](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf)
 
 These records support a **risk review**. A separate legal review determines which duties apply to each proposed use.
 
