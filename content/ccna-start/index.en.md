@@ -1,9 +1,9 @@
 ---
-title: "Cisco CCNA 200-301 Course: v1.1 and v2.0"
+title: "Cisco CCNA 200-301 v1.1 and v2.0 Course and Labs"
 date: 2025-01-01
 toc: true
 draft: false
-description: "Build a Packet Tracer network and run route and counter worksheets. Choose the v1.1 or v2.0 CCNA objective review."
+description: "Build a CCNA 200-301 Packet Tracer network. Practice v1.1 and v2.0 topics with routing, interface counters, and wireless client records."
 lastmod: 2026-12-31
 genre: ["Cisco CCNA Course", "Networking Certification", "Network Fundamentals", "Routing and Switching", "Network Security", "Cisco Certification", "IP Connectivity", "Network Automation", "Wireless Networking", "IT Networking"]
 tags: ["Cisco CCNA", "200-301", "networking", "routing", "switching", "OSPF", "VLANs", "spanning tree", "subnetting", "IPv4", "IPv6", "NAT", "DHCP", "DNS", "ACLs", "network security", "wireless", "automation", "Ansible", "SDN", "Cisco certification"]
@@ -18,6 +18,8 @@ Cisco lists CCNA 200-301 v1.1 through February 2, 2027, with v2.0 starting Febru
 You need basic IP addressing and command-line familiarity. If subnet masks, gateways, or a switch port are new terms, work through [Network+ fundamentals](/network-plus-start/) first. Set aside six sessions of 60 to 90 minutes plus a final fault exercise. Work only in a simulator or equipment you own and have permission to configure.
 
 Check [Cisco's certification schedule](https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccna/index.html) for the last v1.1 test date and the first v2.0 test date.
+
+For v2.0 objectives 1.5 and 1.6, use [three wireless client cases](/ccna/network-fundamentals-osi-tcp-ip-switching/#compare-wireless-client-records) to separate authentication, address assignment and radio performance problems.
 
 ## Set up Cisco Packet Tracer
 

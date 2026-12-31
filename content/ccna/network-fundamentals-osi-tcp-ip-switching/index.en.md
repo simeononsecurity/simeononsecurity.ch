@@ -173,6 +173,27 @@ Only 12 W remain, so the switch falls 8 W short even though the port supports 20
 
 For v2.0 2.2.b, the power check supports both AP designs. After startup, confirm that a standalone AP is reachable for local management. For a controller-based AP, also verify that the intended controller registers it.
 
+### Compare wireless client records
+
+For each case, write down the first failed check and the evidence you would collect next. Use the supplied records for CCNA v2.0 objectives 1.5.a through 1.5.d and 1.6.
+
+**1. Which profile fits the WLAN?** The staff network requires WPA3-Enterprise with certificate-based EAP-TLS. A macOS laptop authenticates and receives a lease. A Windows laptop at the same desk sees the network but has a saved WPA3-Personal profile. Should you request a new lease first?
+
+No. WPA3-Personal uses SAE for password authentication. The staff network expects 802.1X with a client certificate. Check the approved enterprise profile, client certificate and trusted authentication server settings. Verify successful authentication before checking the lease.
+
+**2. Where did the address request stop?** A Linux laptop on the same WLAN passes authentication. Policy assigns VLAN 30. The client sends DHCPDISCOVER, but no DHCPOFFER reaches the client. A macOS laptop on VLAN 20 receives a lease. Does the working laptop rule out a DHCP problem?
+
+No. The lease proves service on VLAN 20 alone. Compare the Linux client's assigned VLAN with the expected policy. For a remote DHCP server, check whether the VLAN 30 relay forwarded the request and whether the server logged an offer. An offer at the server narrows the next check to the return path.
+
+**3. Which band meets the desk target?** The same receiver sampled two 20 MHz channels at the desk under similar loads. For this exercise, require a signal-to-noise ratio (SNR) of at least 25 dB and fewer than 10% retries. Subtract the noise floor from the received signal.
+
+| Band and channel | Signal | Noise floor | Retries |
+|---|---:|---:|---:|
+| 2.4 GHz, channel 1 | −55 dBm | −72 dBm | 18% |
+| 5 GHz, channel 36 | −63 dBm | −92 dBm | 4% |
+
+Choose 5 GHz. Channel 36 gives `−63 − (−92) = 29 dB` with 4% retries. Channel 1 has a stronger signal but only `−55 − (−72) = 17 dB` with 18% retries. A nearby radio on overlapping channel 3 is one possible source of interference. Compare its airtime with retry spikes before blaming the radio. SNR alone identifies no source.
+
 ## Next Steps
 
 Build switched networks in [Network Access](/ccna/network-access-vlans-spanning-tree-wireless/), then route between them in [IP Connectivity](/ccna/ip-connectivity-routing-ospf-static-routes/). Review [tips for passing certification exams](/articles/tips-and-tricks-for-passing-comptia-exams/) and return to the [Cisco CCNA Course](/ccna-start/).
