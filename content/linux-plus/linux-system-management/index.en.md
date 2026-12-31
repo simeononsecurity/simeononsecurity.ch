@@ -565,6 +565,22 @@ Choose a **recovery method** based on the source.
 
 *Omit the hidden file from a second test archive.* Restore into another empty directory. Your comparison should report a missing name even if extraction succeeded. Retain the source until a fresh restore passes all three checks.
 
+### Verify a fixed-length copy (1.6)
+
+Run this in a disposable shell. The input and outputs are regular files in a new temporary directory. Keep device paths out of the exercise.
+
+```bash
+lab_dir=$(mktemp -d) || exit 1
+printf 'BOOTDATA' > "$lab_dir/source.img"
+dd if="$lab_dir/source.img" of="$lab_dir/full.img" bs=4 count=2
+dd if="$lab_dir/source.img" of="$lab_dir/short.img" bs=4 count=1
+wc -c "$lab_dir/source.img" "$lab_dir/full.img" "$lab_dir/short.img"
+cmp "$lab_dir/source.img" "$lab_dir/full.img"
+cmp "$lab_dir/source.img" "$lab_dir/short.img"
+```
+
+Expect 8, 8 and 4 bytes in that order. Both copy commands succeed. Only the full copy passes the byte comparison. A successful exit confirms the requested copy operation, so check the intended length as a separate step. Use `rsync` for a file tree and a recovery tool with a mapfile when the source has unreadable areas. [GNU dd manual](https://www.gnu.org/software/coreutils/manual/html_node/dd-invocation.html)
+
 ## Plan a VM move (1.7)
 
 A **bare-metal** installation uses hardware directly. A virtual machine receives assigned CPUs, RAM, storage and network interfaces. **Nested virtualization** exposes virtualization support inside a guest. **libvirt** manages guests through interfaces such as **`virsh`** and the graphical **virt-manager**.

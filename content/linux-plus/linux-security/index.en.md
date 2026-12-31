@@ -230,6 +230,10 @@ Restore the enforcing state after any approved, temporary permissive test. Recor
 
 *If a label correction disappears after relabeling, check the persistent file context mapping.* **`chcon`** changes a current label. An approved **`semanage fcontext`** mapping supplies the expected label for **`restorecon`**.
 
+**Choose a label repair before a policy change (3.3).** An enforcing lab host records a denied read by an Apache worker in the `httpd_t` domain. The object at `/var/www/html/index.html` has type `user_home_t`. The approved file-context mapping expects `httpd_sys_content_t`, and ordinary file permissions already allow the read. Should you load a rule proposed by `audit2allow`?
+
+Restore the expected label and repeat the same request with enforcement enabled. Expect the file to load without a new denial for that read. Compare the denial timestamp with the retest time so an old record does not look like a current failure. Keep the existing policy if the corrected label resolves the problem. [Red Hat SELinux troubleshooting](https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9/html/using_selinux/troubleshooting-problems-related-to-selinux_using-selinux)
+
 ## Host Firewalls
 
 Control traffic at the host with one of three tools.
@@ -342,6 +346,16 @@ A lost laptop and an untrusted web certificate require different controls.
 | **Changed content** | Compare a SHA-256 digest with a trusted reference. Use HMAC when producer and verifier share a secret and need message authentication. |
 
 **Certificate check.** Treat the self-signed example above as an isolated exercise. For a public service, choose a no-cost or commercial issuer trusted by intended clients. Check the name, dates, intermediate chain and trusted root. *Retire obsolete protocols and weak algorithms after testing supported clients against the replacement policy.*
+
+**Read three client results (3.5).** A lab server accepts TLS 1.3 only. The client trusts the lab certificate, which lists `lab.example.test` as a DNS name. For each probe, keep certificate and hostname verification enabled.
+
+| Probe | Expected evidence |
+|---|---|
+| TLS 1.3 client checks `lab.example.test` | The handshake succeeds and reports TLS 1.3. |
+| TLS 1.3 client checks `other.example.test` | The client rejects the hostname even though it trusts the certificate. |
+| TLS 1.2-only client checks `lab.example.test` | The endpoints share no permitted protocol version. The handshake fails before the certificate name is verified. |
+
+Record the negotiated version or exact error. Update the incompatible client for the version failure. Check the intended name and certificate assignment for the hostname failure. [OpenSSL client manual](https://docs.openssl.org/3.5/man1/openssl-s_client/)
 
 ## Review an audit finding (3.6)
 
