@@ -1,7 +1,7 @@
 ---
 title: "Dev Home 已停止支持，如何在 Windows 11 中设置 Dev Drive"
 date: 2023-06-15
-lastmod: 2026-12-29
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Microsoft 于 2025 年 5 月结束了对 Dev Home 的支持。本文介绍如何在 Windows 11 的设置中创建 Dev Drive。"
@@ -12,6 +12,8 @@ coverCaption: ""
 ---
 
 Microsoft 于 2025 年 5 月结束了对 Dev Home 的支持。Windows 11 仍提供 Dev Drive。无需安装 Dev Home，直接在 **Windows 设置**中即可创建。
+
+{{< section-alias "dev-drive为-windows-开发人员优化存储" "dev-drive-的主要功能" >}}
 
 ## 在 Windows 11 的设置中创建 Dev Drive
 
@@ -25,11 +27,15 @@ Dev Drive 是一种基于复原文件系统 (ReFS) 的存储卷，针对开发�
 
 如果未显示**创建开发人员驱动器**，请检查 Windows 更新并重启电脑。如果电脑由单位管理，请向管理员确认策略是否允许使用 Dev Drive。
 
+{{< section-alias "dev-homewindows-开发人员的控制中心" "dev-home-的主要功能" >}}
+
 ## Dev Home 曾提供哪些功能
 
 Dev Home 曾是面向 Windows 开发人员的仪表板。它的小组件显示 CPU、GPU、内存、网络和 GitHub 的活动。开发人员可以通过计算机配置工具安装应用、克隆仓库、应用 WinGet 配置并创建 Dev Drive。[2023 年发布视频](https://www.youtube.com/watch?v=bC-60KNgLuE)介绍了当时的 Dev Home 应用。
 
 {{< youtube id="bC-60KNgLuE" >}}
+
+{{< section-alias "结论" >}}
 
 ## 参考资料
 

@@ -3,7 +3,7 @@ title: "Com executar Honeygain amb Docker"
 draft: false
 toc: true
 date: 2023-06-01
-lastmod: 2026-12-29
+lastmod: 2026-12-31
 description: "Executa Honeygain amb Docker. Consulta els límits de dispositius, verifica el registre i deixa de compartir."
 tags: ["Honeygain", "Docker", "compartició d’Internet", "IP residencial", "amplada de banda"]
 cover: "/img/cover/An_animated_illustration_depicting_a_person_connecting_their_internet.webp"
@@ -13,11 +13,15 @@ coverCaption: ""
 
 Honeygain comparteix la teva connexió a Internet amb els seus clients i abona al teu compte l’import corresponent al trànsit que compleix els requisits. Els ingressos varien segons la demanda a la teva regió. Fes servir la imatge oficial de Docker per iniciar un únic contenidor, comprovar que Honeygain ha registrat el dispositiu i deixar de compartir la connexió quan vulguis. [Per què varien els ingressos de Honeygain](https://support.honeygain.com/hc/en-us/articles/30688325839644-Why-do-my-earnings-change)
 
+{{< section-alias "installa-honey-gain-guanya-ingressos-passius-compartint-la-teva-internet" "instruccions-alternatives-per-a-raspberry-pi" >}}
+
 ## Plataformes compatibles i límits de dispositius
 
 La imatge oficial de Honeygain funciona en contenidors Linux. L’etiqueta `latest` inclou `linux/amd64`, `linux/386`, `linux/arm64` i `linux/arm/v7`. Comprova l’arquitectura de l’equip que executa Docker abans de baixar la imatge. A Windows o macOS, fes servir Docker Desktop amb contenidors Linux. Si fas servir una Raspberry Pi, comprova tant l’arquitectura del sistema operatiu instal·lat com la de la placa. [Imatge oficial](https://hub.docker.com/r/honeygain/honeygain) · [Etiquetes publicades de la imatge](https://hub.docker.com/r/honeygain/honeygain/tags)
 
 Honeygain permet **un dispositiu que comparteixi la connexió per cada adreça IP pública** i **fins a 10 dispositius que comparteixin la connexió alhora per compte**. Els contenidors i les aplicacions de la mateixa connexió estan subjectes al mateix límit. Executa Honeygain només en una connexió que tinguis permís per compartir. [Límits de dispositius de Honeygain](https://support.honeygain.com/hc/en-us/articles/30688346556956-How-many-devices-can-I-use-and-how-do-I-manage-them)
+
+{{< section-alias "crea-un-compte-a-honey-gain" >}}
 
 ## Crea un compte de Honeygain
 
@@ -31,6 +35,8 @@ Instal·la Docker Engine a Linux o Docker Desktop en un equip compatible amb Win
 docker pull honeygain/honeygain
 docker run --rm honeygain/honeygain -tou-get
 ```
+
+{{< section-alias "installa-el-contenidor-docker" "tutorial-en-vídeo" >}}
 
 ## Inicia el contenidor
 
@@ -58,6 +64,8 @@ Comprova que aparegui l’estat `Up` (en execució). Inicia la sessió al tauler
 ```bash
 docker logs --tail 50 honeygain
 ```
+
+{{< section-alias "conclusió" >}}
 
 ## Deixa de compartir la connexió
 

@@ -1,7 +1,7 @@
 ---
 title: "NIST SP 800-88 Rev. 2: guía de saneamiento de medios"
 date: 2023-02-11
-lastmod: 2026-12-29
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Elige Clear, Purge o Destroy para discos duros, SSD y memorias flash extraíbles. Verifica y documenta el resultado."
@@ -12,6 +12,8 @@ coverCaption: ""
 ---
 
 Los archivos sensibles pueden seguir siendo recuperables en algunos discos duros, SSD y memorias USB retirados tras un borrado normal o un formateo rápido. ¿Cómo sanear tu dispositivo antes de reutilizarlo o desecharlo? Elige **Clear, Purge o Destroy** según la tecnología de almacenamiento, la sensibilidad de los datos, el destino y la política de tu organización. [NIST SP 800-88 Rev. 2](https://csrc.nist.gov/pubs/sp/800/88/r2/final) sustituyó a la revisión 1 en septiembre de 2025.
+
+{{< section-alias "por-qué-sanitizar-los-soportes-extraíbles" "métodos-de-destrucción-de-nist-800-88-revision-1" "destrucción-física" "clear-borrado" "purge-purga" >}}
 
 ## Limpieza, purga y destrucción
 
@@ -29,6 +31,8 @@ La Rev. 2 establece el marco de decisión y de evaluación. Para las técnicas d
 - **Disco óptico.** Si ninguna técnica lógica aprobada ofrece la protección requerida, como al tratar un CD, DVD o disco Blu-ray grabable una sola vez, usa un proceso de destrucción aprobado para medios ópticos.
 
 Usa el **borrado criptográfico** solo si un cifrado adecuado protegió todos los datos objetivo desde el principio o desde el último saneamiento eficaz, y el procedimiento sanea todas las copias de claves pertinentes, incluidas las copias de seguridad recuperables y las depositadas en custodia. Comprueba las garantías de la implementación y la cobertura de las claves. Consulta la [Rev. 2, sección 3.2](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-88r2.pdf).
+
+{{< section-alias "conclusión" >}}
 
 ## Verifica, valida y documenta
 

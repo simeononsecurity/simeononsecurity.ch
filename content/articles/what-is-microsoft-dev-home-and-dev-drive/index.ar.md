@@ -1,7 +1,7 @@
 ---
 title: "انتهاء دعم Dev Home وإعداد Dev Drive في Windows 11"
 date: 2023-06-15
-lastmod: 2026-12-29
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "أنهت Microsoft دعم Dev Home في مايو 2025. تعرّف على إعداد Dev Drive من إعدادات Windows 11."
@@ -12,6 +12,8 @@ coverCaption: ""
 ---
 
 أنهت Microsoft دعم Dev Home في مايو 2025. لا يزال Dev Drive متاحًا في Windows 11. يمكنك إنشاء واحد من **إعدادات Windows** دون تثبيت Dev Home.
+
+{{< section-alias "dev-drive-تخزين-محسن-لمطوري-windows" "الميزات-الأساسية-في-dev-drive" >}}
 
 ## إعداد Dev Drive من إعدادات Windows 11
 
@@ -25,11 +27,15 @@ Dev Drive وحدة تخزين تستند إلى نظام الملفات المر
 
 إذا لم يظهر خيار **إنشاء محرك أقراص تطوير** (Create dev drive)، فتحقق من تحديثات Windows وأعد تشغيل الكمبيوتر. إذا كان الكمبيوتر خاضعًا لإدارة جهة العمل، فاسأل المسؤول عما إذا كانت السياسة تسمح باستخدام Dev Drive.
 
+{{< section-alias "dev-home-مركز-التحكم-لمطوري-windows" "الميزات-الأساسية-في-dev-home" >}}
+
 ## ما الوظائف التي كان يوفرها Dev Home؟
 
 كان Dev Home لوحة معلومات لمطوري Windows. كانت عناصر واجهته تعرض نشاط المعالج (CPU)، ومعالج الرسوميات (GPU)، والذاكرة، والشبكة، وGitHub. ساعدت أدوات تهيئة الأجهزة فيه المطورين على تثبيت التطبيقات، واستنساخ المستودعات، وتطبيق تكوين WinGet، وإنشاء Dev Drive. يعرّفك [فيديو الإطلاق من عام 2023](https://www.youtube.com/watch?v=bC-60KNgLuE) بتطبيق Dev Home السابق.
 
 {{< youtube id="bC-60KNgLuE" >}}
+
+{{< section-alias "الخلاصة" >}}
 
 ## المراجع
 

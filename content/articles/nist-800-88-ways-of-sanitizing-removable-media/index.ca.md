@@ -1,7 +1,7 @@
 ---
 title: "NIST SP 800-88 Rev. 2: guia de sanejament de suports"
 date: 2023-02-11
-lastmod: 2026-12-29
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Tria Clear, Purge o Destroy per a discs durs, SSD i memòries flaix extraïbles. Verifica i documenta el resultat."
@@ -12,6 +12,8 @@ coverCaption: ""
 ---
 
 Després d’esborrar fitxers o fer una formatació ràpida, encara es poden recuperar dades sensibles en alguns discs durs, SSD i memòries USB retirats. Com has de sanejar el dispositiu abans de reutilitzar-lo o descartar-lo? Tria **Clear, Purge o Destroy** segons la tecnologia, la sensibilitat de les dades, la destinació i la política de l’organització. La publicació [NIST SP 800-88 Rev. 2](https://csrc.nist.gov/pubs/sp/800/88/r2/final) va substituir la revisió 1 el setembre de 2025.
+
+{{< section-alias "per-què-cal-sanejar-els-suports-extraïbles" "tipus-de-destrucció-de-nist-800-88-revision-1" "destrucció-física" "clear" "purge" >}}
 
 ## Neteja, purga i destrucció
 
@@ -29,6 +31,8 @@ La Rev. 2 estableix el marc de decisió i d’avaluació. Per a les tècniques e
 - **Disc òptic.** Si cap tècnica lògica aprovada ofereix la protecció requerida, com en un CD, un DVD o un disc Blu-ray enregistrable una sola vegada, fes servir un procés de destrucció aprovat per a suports òptics.
 
 Aplica l’**esborrament criptogràfic** només si un xifratge adequat ha protegit totes les dades objectiu des del principi o des del darrer sanejament eficaç, i el procés saneja totes les còpies de les claus pertinents, incloses les còpies de seguretat recuperables i les dipositades en custòdia. Comprova les garanties de la implementació i quines claus cobreix. Consulta la [Rev. 2, secció 3.2](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-88r2.pdf).
+
+{{< section-alias "conclusió" >}}
 
 ## Verifica, valida i documenta
 

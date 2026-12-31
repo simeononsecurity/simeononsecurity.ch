@@ -1,7 +1,7 @@
 ---
 title: "Tailscale a Headscale"
 date: 2026-05-24
-lastmod: 2026-12-29
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Porównaj Tailscale i Headscale pod względem modelu hostingu, zarządzania tożsamością, funkcji, kosztów, obsługi i wsparcia, aby wybrać sieć VPN typu mesh opartą na WireGuard, która odpowiada Twoim potrzebom."
@@ -64,6 +64,8 @@ ______
 | **Koszty** | Opłaty za plan i użycie, jeśli obowiązują | Hosting, przepustowość i czas pracy personelu |
 
 ______
+
+{{< section-alias "plany-i-rozwój" "plany-rozwoju-tailscale-2026" "stan-rozwoju-headscale-2026" >}}
 
 ## Szczegółowe porównanie funkcji
 
@@ -128,6 +130,8 @@ ______
 
 ## Porównanie wydajności
 
+{{< section-alias "testy-wydajności-w-rzeczywistych-warunkach-2026" "testy-przepustowości-połączenia-bezpośrednie" "testy-opóźnień" >}}
+
 ### Opóźnienia i przepustowość
 
 **Połączenia bezpośrednie** przesyłają ruch WireGuard między urządzeniami przez UDP. Przy tych samych punktach końcowych, wersjach klientów i warunkach sieciowych sama zmiana serwera koordynacyjnego nie daje podstaw do przewidywania różnicy prędkości. Na wynik wpływają też procesory punktów końcowych, przepustowość ścieżki i warunki sieciowe. Bezpośrednie ścieżki zwykle zapewniają mniejsze opóźnienie i większą przepustowość, ponieważ omijają przekaźnik. [Typy połączeń w Tailscale](https://tailscale.com/docs/reference/connection-types)
@@ -135,6 +139,8 @@ ______
 **Połączenia przez przekaźnik** przesyłają ten sam ruch szyfrowany od końca do końca przez inne urządzenie. Klienci Tailscale zwykle zaczynają od połączenia przez **DERP**, a następnie próbują połączyć się bezpośrednio przez UDP. Jeśli nie nawiążą bezpośredniego połączenia, używają skonfigurowanego i osiągalnego przekaźnika **Peer Relay**, o ile jest dostępny. W przeciwnym razie nadal korzystają z DERP. Odległość, dostępne pasmo i obciążenie przekaźnika wpływają na opóźnienie i rzeczywistą szybkość przesyłania. Headscale domyślnie używa mapy DERP Tailscale. Możesz także dodać wbudowany lub własny przekaźnik. Jeśli usuniesz wszystkie pozostałe przekaźniki, jeden wbudowany serwer DERP stanie się pojedynczym punktem awarii. [Konfiguracja DERP w Headscale](https://headscale.net/stable/ref/derp/)
 
 Aby porównać własne ścieżki, uruchom `tailscale ping <peer>` i sprawdź `tailscale status` w trakcie przesyłania. Pierwsza odpowiedź przez DERP, a następnie odpowiedź bezpośrednia wskazują zmianę ścieżki. Powtórz ten sam transfer między tymi samymi punktami końcowymi, przy tych samych wersjach klientów i w tym samym kierunku. Dla każdej potwierdzonej ścieżki osobno zapisz czas przesłania w obie strony i rzeczywistą szybkość przesyłania. Jeśli ruch nadal przechodzi przez przekaźnik, uruchom `tailscale netcheck` na obu punktach końcowych. [Dokumentacja wiersza poleceń Tailscale](https://tailscale.com/docs/reference/tailscale-cli)
+
+{{< section-alias "wykorzystanie-zasobów" >}}
 
 ### Skalowalność
 
@@ -240,6 +246,8 @@ ______
 **Headscale.** Przed aktualizacją zatrzymaj usługę i zapisz kopię zapasową bazy danych i konfiguracji na innym hoście. Uwzględnij osobno przechowywane pliki reguł, klucze serwera i wszelkie sekrety TLS lub OIDC spoza standardowych katalogów. Przechodź kolejno przez stabilne wersje pośrednie zgodnie z dokumentacją, używaj najnowszego wydania poprawkowego każdej z nich i sprawdzaj informacje o wydaniu pod kątem zmian konfiguracji. Przetestuj przywrócenie stanu bazy danych i odpowiadającej mu konfiguracji, zanim zaczniesz polegać na kopii zapasowej. Po przywróceniu działania sprawdź rejestrację, reguły dostępu, trasy, DNS i połączenie przez przekaźnik. [Przewodnik po aktualizacjach i kopiach zapasowych Headscale](https://headscale.net/stable/setup/upgrade/)
 
 Jeśli samodzielnie utrzymujesz Headscale, przećwicz awarię serwera, korzystając z [instrukcji tworzenia kopii zapasowej i odtwarzania Headscale](/articles/headscale-backup-restore-drill/).
+
+**Monitorowanie.** Wyznacz osobę do sprawdzania dostępności płaszczyzny sterowania, terminów ważności certyfikatów TLS i nieudanych kopii zapasowych. Wysyłaj alerty kanałem niezależnym od serwera Headscale. Zachowaj [punkt końcowy metryk Headscale](https://headscale.net/stable/ref/debug/) jako prywatny.
 
 ______
 

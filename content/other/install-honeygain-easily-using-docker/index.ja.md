@@ -3,7 +3,7 @@ title: "Docker で Honeygain を実行する方法"
 draft: false
 toc: true
 date: 2023-06-01
-lastmod: 2026-12-29
+lastmod: 2026-12-31
 description: "Docker で Honeygain を実行し、端末数の上限と登録を確認します。必要に応じて共有を停止する手順も紹介します。"
 tags: ["Honeygain", "Docker", "インターネット接続の共有", "家庭用回線の IP アドレス", "帯域幅"]
 cover: "/img/cover/An_animated_illustration_depicting_a_person_connecting_their_internet.webp"
@@ -13,11 +13,15 @@ coverCaption: ""
 
 Honeygain は、あなたのインターネット接続を顧客と共有し、対象となる通信量に応じてアカウントに報酬を加算します。報酬は地域の需要によって変わります。公式 Docker イメージでコンテナを 1 つ起動し、Honeygain に端末が登録されたことを確認します。共有は必要なときに停止できます。 [Honeygain の報酬が変動する理由](https://support.honeygain.com/hc/en-us/articles/30688325839644-Why-do-my-earnings-change)
 
+{{< section-alias "install-honey-gainインターネットを共有することで受動的な収入を得る" "raspberry-pi用代替説明書" >}}
+
 ## 対応環境と端末数の上限
 
 Honeygain の公式イメージは Linux コンテナで動作します。`latest` タグには `linux/amd64`、`linux/386`、`linux/arm64`、`linux/arm/v7` が掲載されています。イメージを取得する前に、Docker ホストのアーキテクチャを確認してください。Windows または macOS では、Docker Desktop を Linux コンテナモードで使用します。Raspberry Pi では、ボードとインストール済みの OS の両方のアーキテクチャを確認してください。 [公式イメージ](https://hub.docker.com/r/honeygain/honeygain) · [公開されているイメージタグ](https://hub.docker.com/r/honeygain/honeygain/tags)
 
 Honeygain で共有できるのは、**グローバル IP アドレスごとに稼働中の端末 1 台**、かつ**1 アカウントにつき同時に最大 10 台**です。同じ回線を使うコンテナとアプリには、共通の上限が適用されます。Honeygain は共有の許可を得た回線でのみ実行してください。 [Honeygain の端末数制限](https://support.honeygain.com/hc/en-us/articles/30688346556956-How-many-devices-can-I-use-and-how-do-I-manage-them)
+
+{{< section-alias "ハニーゲインアカウントを作成する" >}}
 
 ## Honeygain アカウントを作成する
 
@@ -31,6 +35,8 @@ Linux には Docker Engine を、対応する Windows または macOS ホスト�
 docker pull honeygain/honeygain
 docker run --rm honeygain/honeygain -tou-get
 ```
+
+{{< section-alias "docker-containerをインストールします" "dockerのインストール" "ビデオチュートリアル" >}}
 
 ## コンテナを起動する
 
@@ -58,6 +64,8 @@ docker ps --filter 'name=^/honeygain$'
 ```bash
 docker logs --tail 50 honeygain
 ```
+
+{{< section-alias "結論" >}}
 
 ## 共有を停止する
 

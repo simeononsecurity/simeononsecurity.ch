@@ -1,7 +1,7 @@
 ---
 title: "Tailscale frente a Headscale"
 date: 2026-05-24
-lastmod: 2026-12-29
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Compara Tailscale y Headscale por su modelo de alojamiento, gestión de identidades, funciones, costes, operación y soporte para elegir una VPN en malla con WireGuard que se ajuste a tus necesidades."
@@ -64,6 +64,8 @@ ______
 | **Costes** | Cuota del plan y cargos por uso cuando correspondan | Alojamiento, ancho de banda y tiempo del personal |
 
 ______
+
+{{< section-alias "planes-de-desarrollo" "planes-de-tailscale-2026" "estado-de-headscale-2026" >}}
 
 ## Comparación detallada de funciones
 
@@ -128,6 +130,8 @@ ______
 
 ## Comparación de rendimiento
 
+{{< section-alias "pruebas-de-rendimiento-en-condiciones-reales-2026" "pruebas-de-velocidad-de-transferencia-entre-pares" "pruebas-de-latencia" >}}
+
 ### Latencia y velocidad de transferencia
 
 Las **conexiones directas** transportan el tráfico WireGuard entre pares por UDP. Con los mismos dispositivos, versiones de cliente y condiciones de red, el cambio de servidor de coordinación por sí solo no permite predecir una diferencia de velocidad. Influyen el procesador de cada dispositivo, la capacidad del trayecto y las condiciones de la red. Los trayectos directos suelen ofrecer menor latencia y mayor caudal porque evitan el salto por un relé. [Tipos de conexión en Tailscale](https://tailscale.com/docs/reference/connection-types)
@@ -135,6 +139,8 @@ Las **conexiones directas** transportan el tráfico WireGuard entre pares por UD
 Las **conexiones mediante relé** transportan el mismo tráfico cifrado de extremo a extremo a través de otro dispositivo. Los clientes de Tailscale suelen empezar por **DERP** y después intentan conectarse directamente por UDP. Si falla la conexión directa, usan un **Peer Relay** configurado y accesible, si existe. De lo contrario, siguen usando DERP. La distancia, el ancho de banda disponible y la carga del relé influyen en la latencia y el caudal. Headscale usa por defecto el mapa DERP de Tailscale. También permite añadir un relé integrado o relés personalizados. Si eliminas todos los demás relés, un único servidor DERP integrado se convierte en un punto único de fallo. [Configuración DERP en Headscale](https://headscale.net/stable/ref/derp/)
 
 Para comparar tus trayectos, ejecuta `tailscale ping <peer>` y consulta `tailscale status` durante la transferencia. Si una primera respuesta por DERP va seguida de una respuesta directa, ha cambiado el trayecto. Repite la misma transferencia con los mismos dispositivos y versiones de cliente, en el mismo sentido. Registra por separado el tiempo de ida y vuelta y el caudal de cada trayecto confirmado. Si el tráfico sigue pasando por un relé, ejecuta `tailscale netcheck` en ambos dispositivos. [Referencia de la línea de comandos de Tailscale](https://tailscale.com/docs/reference/tailscale-cli)
+
+{{< section-alias "uso-de-recursos" >}}
 
 ### Escalabilidad
 
@@ -240,6 +246,8 @@ ______
 **Headscale.** Antes de actualizar, detén el servicio y guarda una copia de la base de datos y la configuración fuera del servidor. Incluye los archivos de políticas y las claves del servidor que se almacenen por separado, así como los secretos TLS u OIDC que estén fuera de los directorios habituales. Sigue las versiones menores estables en el orden documentado, usa el último parche de cada una y consulta los cambios de configuración en las notas de versión. Prueba la restauración de un estado coherente de la base de datos y la configuración antes de depender de la copia. Tras la recuperación, verifica el registro, las reglas de acceso, las rutas, el DNS y una conexión mediante relé. [Guía de actualización y copias de seguridad de Headscale](https://headscale.net/stable/setup/upgrade/)
 
 Si gestionas el plano de control, practica la [copia de seguridad y restauración de Headscale en un servidor de reemplazo](/articles/headscale-backup-restore-drill/).
+
+**Supervisión.** Asigna a una persona la tarea de comprobar el acceso al plano de control, el vencimiento de los certificados TLS y los fallos en las copias de seguridad. Envía alertas por un canal independiente del servidor Headscale. Mantén privado el [punto de acceso a las métricas de Headscale](https://headscale.net/stable/ref/debug/).
 
 ______
 

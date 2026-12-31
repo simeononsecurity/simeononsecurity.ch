@@ -3,7 +3,7 @@ title: "如何用 Docker 运行 Honeygain"
 draft: false
 toc: true
 date: 2023-06-01
-lastmod: 2026-12-29
+lastmod: 2026-12-31
 description: "在 Docker 中运行 Honeygain，查看设备限制，确认设备注册并停止共享。"
 tags: ["Honeygain", "Docker", "网络共享", "住宅 IP", "带宽"]
 cover: "/img/cover/An_animated_illustration_depicting_a_person_connecting_their_internet.webp"
@@ -13,11 +13,15 @@ coverCaption: ""
 
 Honeygain 将你的互联网连接共享给其客户，并按符合条件的流量向你的账户计入收益。收益随所在地区的需求变化。使用官方 Docker 镜像启动一个容器，检查 Honeygain 是否已注册该设备，并按需停止共享。 [Honeygain 收益为何变化](https://support.honeygain.com/hc/en-us/articles/30688325839644-Why-do-my-earnings-change)
 
+{{< section-alias "install-honey-gain通过分享你的互联网赚取被动收入" "raspberry-pi-的替代说明" >}}
+
 ## 支持的平台和设备限制
 
 Honeygain 官方镜像以 Linux 容器运行。`latest` 标签列出了 `linux/amd64`、`linux/386`、`linux/arm64` 和 `linux/arm/v7`。拉取镜像前，请检查 Docker 主机的架构。在 Windows 或 macOS 上，使用 Docker Desktop 的 Linux 容器模式。若使用 Raspberry Pi，请同时检查主板架构和已安装的操作系统架构。 [官方镜像](https://hub.docker.com/r/honeygain/honeygain) · [已发布的镜像标签](https://hub.docker.com/r/honeygain/honeygain/tags)
 
 Honeygain 允许**每个公网 IP 地址有一台正在共享的设备**，并且**每个账户最多允许 10 台设备同时共享**。使用同一连接的容器和应用共用这一限制。请只在你有权共享的连接上运行 Honeygain。 [Honeygain 设备限制](https://support.honeygain.com/hc/en-us/articles/30688346556956-How-many-devices-can-I-use-and-how-do-I-manage-them)
+
+{{< section-alias "创建-honey-gain-账户" >}}
 
 ## 创建 Honeygain 账户
 
@@ -31,6 +35,8 @@ Honeygain 允许**每个公网 IP 地址有一台正在共享的设备**，并�
 docker pull honeygain/honeygain
 docker run --rm honeygain/honeygain -tou-get
 ```
+
+{{< section-alias "安装-docker-容器" "视频教程" >}}
 
 ## 启动容器
 
@@ -58,6 +64,8 @@ docker ps --filter 'name=^/honeygain$'
 ```bash
 docker logs --tail 50 honeygain
 ```
+
+{{< section-alias "结论" >}}
 
 ## 停止共享
 

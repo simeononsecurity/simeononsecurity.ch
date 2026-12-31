@@ -1,7 +1,7 @@
 ---
 title: "NIST SP 800-88 Rev. 2: gids voor het veilig wissen van opslagmedia"
 date: 2023-02-11
-lastmod: 2026-12-29
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Kies Clear, Purge of Destroy voor HDD’s, SSD’s en verwisselbaar flashgeheugen. Controleer en registreer het resultaat."
@@ -12,6 +12,8 @@ coverCaption: ""
 ---
 
 Na gewoon verwijderen of snel formatteren zijn gevoelige bestanden soms nog terug te halen op afgedankte harde schijven, SSD’s en USB-sticks. Hoe maak je jouw opslagmedium veilig voor hergebruik of afvoer? Kies **Clear, Purge of Destroy** op basis van de opslagtechnologie, de gevoeligheid van de gegevens, de bestemming en het organisatiebeleid. [NIST SP 800-88 Rev. 2](https://csrc.nist.gov/pubs/sp/800/88/r2/final) verving revisie 1 in september 2025.
+
+{{< section-alias "waarom-verwijderbare-media-veilig-wissen" "methoden-uit-nist-800-88-revision-1" "fysieke-vernietiging" "clear-wissen" "purge-grondige-reiniging" >}}
 
 ## Logisch wissen, grondig wissen en vernietigen
 
@@ -29,6 +31,8 @@ Rev. 2 beschrijft hoe je een methode kiest en het resultaat beoordeelt. Raadplee
 - **Optische schijf.** Als geen goedgekeurde logische techniek de vereiste bescherming biedt, bijvoorbeeld bij een eenmalig beschrijfbare cd, dvd of Blu-ray-disc, gebruik je een goedgekeurde vernietigingsmethode voor optische media.
 
 Gebruik **cryptografisch wissen** alleen als passende versleuteling vanaf het begin of sinds de laatste effectieve sanering alle doelgegevens beschermde en de procedure alle relevante sleutelkopieën wist, inclusief herstelbare reservekopieën en in bewaring gegeven kopieën. Controleer de betrouwbaarheid van de implementatie en welke sleutels de procedure afdekt. Zie [Rev. 2, paragraaf 3.2](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-88r2.pdf).
+
+{{< section-alias "conclusie" >}}
 
 ## Verifieer, valideer en registreer
 

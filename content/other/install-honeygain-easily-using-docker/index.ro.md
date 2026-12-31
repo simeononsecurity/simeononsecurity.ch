@@ -3,7 +3,7 @@ title: "Cum rulezi Honeygain cu Docker"
 draft: false
 toc: true
 date: 2023-06-01
-lastmod: 2026-12-29
+lastmod: 2026-12-31
 description: "Rulează Honeygain cu Docker. Verifică limitele de dispozitive și înregistrarea, apoi oprește partajarea."
 tags: ["Honeygain", "Docker", "partajarea conexiunii la internet", "IP rezidențial", "lățime de bandă"]
 cover: "/img/cover/An_animated_illustration_depicting_a_person_connecting_their_internet.webp"
@@ -13,11 +13,15 @@ coverCaption: ""
 
 Honeygain partajează conexiunea ta la internet cu clienții săi și îți creditează contul pentru traficul eligibil. Câștigurile variază în funcție de cererea din regiunea ta. Folosește imaginea Docker oficială pentru a porni un singur container, a verifica dacă Honeygain a înregistrat dispozitivul și a opri partajarea când dorești. [De ce variază câștigurile din Honeygain](https://support.honeygain.com/hc/en-us/articles/30688325839644-Why-do-my-earnings-change)
 
+{{< section-alias "instalați-honey-gain-câștigați-venituri-pasive-prin-partajarea-internetului-dvs" "instrucțiuni-alternative-pentru-raspberry-pi" >}}
+
 ## Platforme acceptate și limite privind numărul de dispozitive
 
 Imaginea oficială Honeygain rulează în containere Linux. Eticheta `latest` listează `linux/amd64`, `linux/386`, `linux/arm64` și `linux/arm/v7`. Verifică arhitectura sistemului pe care rulezi Docker înainte să descarci imaginea. Pe Windows sau macOS, folosește Docker Desktop cu containere Linux. Pe Raspberry Pi, verifică atât arhitectura sistemului de operare instalat, cât și pe cea a plăcii. [Imaginea oficială](https://hub.docker.com/r/honeygain/honeygain) · [Etichetele publicate pentru imagine](https://hub.docker.com/r/honeygain/honeygain/tags)
 
 Honeygain permite **un dispozitiv care partajează conexiunea pentru fiecare adresă IP publică** și **cel mult 10 dispozitive care partajează conexiunea simultan pe același cont**. Containerele și aplicațiile de pe aceeași conexiune se încadrează în aceeași limită. Rulează Honeygain doar pe o conexiune pe care ai permisiunea să o partajezi. [Limitele Honeygain privind numărul de dispozitive](https://support.honeygain.com/hc/en-us/articles/30688346556956-How-many-devices-can-I-use-and-how-do-I-manage-them)
+
+{{< section-alias "creați-un-cont-honey-gain" >}}
 
 ## Creează un cont Honeygain
 
@@ -31,6 +35,8 @@ Instalează Docker Engine pe Linux sau Docker Desktop pe un sistem Windows ori m
 docker pull honeygain/honeygain
 docker run --rm honeygain/honeygain -tou-get
 ```
+
+{{< section-alias "instalați-containerul-docker" "instalați-docker" "tutorial-video" >}}
 
 ## Pornește containerul
 
@@ -58,6 +64,8 @@ Verifică dacă apare starea `Up` (în execuție). Autentifică-te în panoul Ho
 ```bash
 docker logs --tail 50 honeygain
 ```
+
+{{< section-alias "concluzie" >}}
 
 ## Oprește partajarea
 

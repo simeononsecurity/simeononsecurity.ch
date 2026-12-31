@@ -1,7 +1,7 @@
 ---
 title: "Tailscale comparat cu Headscale"
 date: 2026-05-24
-lastmod: 2026-12-29
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Compară Tailscale și Headscale după modelul de găzduire, gestionarea identității, funcționalități, costuri, administrare și asistență pentru a alege un VPN de tip mesh bazat pe WireGuard, potrivit nevoilor tale."
@@ -64,6 +64,8 @@ ______
 | **Costuri** | Tarife de abonament și de utilizare, după caz | Găzduire, lățime de bandă și timpul echipei |
 
 ______
+
+{{< section-alias "planuri-și-stadiul-dezvoltării" "planurile-tailscale-2026" "stadiul-headscale-2026" >}}
 
 ## Comparație detaliată a funcționalităților
 
@@ -128,6 +130,8 @@ ______
 
 ## Comparația performanței
 
+{{< section-alias "teste-de-performanță-în-condiții-reale-2026" "teste-de-debit-conexiuni-directe-între-dispozitive" "teste-de-latență" >}}
+
 ### Latență și debit
 
 **Conexiunile directe** transportă traficul WireGuard de la un nod la altul prin UDP. Dacă păstrezi aceleași noduri, versiuni de client și condiții de rețea, schimbarea serverului de coordonare nu este suficientă pentru a anticipa o diferență de viteză. Procesoarele nodurilor, capacitatea traseului și condițiile de rețea influențează în continuare rezultatul. Căile directe au de obicei latență mai mică și debit mai mare, deoarece evită trecerea prin releu. [Tipurile de conexiuni Tailscale](https://tailscale.com/docs/reference/connection-types)
@@ -135,6 +139,8 @@ ______
 **Conexiunile prin releu** transportă același trafic criptat de la un capăt la altul printr-un alt dispozitiv. Clienții Tailscale încep de obicei prin **DERP**, apoi încearcă o conexiune directă prin UDP. Dacă legătura directă eșuează, folosesc un **Peer Relay** configurat, dacă este disponibil și accesibil. În caz contrar, continuă să folosească DERP. Distanța, lățimea de bandă disponibilă și sarcina releului influențează latența și debitul. În mod implicit, Headscale folosește lista releelor DERP de la Tailscale. Poți adăuga relee integrate sau proprii. Dacă elimini toate celelalte relee, singurul server DERP integrat devine un punct unic de defecțiune. [Configurarea DERP în Headscale](https://headscale.net/stable/ref/derp/)
 
 Pentru a compara traseele din rețeaua ta, rulează `tailscale ping <peer>` și verifică `tailscale status` în timpul transferului. Dacă după primul răspuns prin DERP primești un răspuns direct, traseul s-a schimbat. Repetă același transfer între aceleași noduri, cu aceleași versiuni ale clienților și în aceeași direcție. Notează separat timpul dus-întors și debitul pentru fiecare traseu confirmat. Dacă traficul continuă să treacă prin releu, rulează `tailscale netcheck` la ambele capete. [Referința comenzilor Tailscale](https://tailscale.com/docs/reference/tailscale-cli)
+
+{{< section-alias "consum-de-resurse" >}}
 
 ### Scalabilitate
 
@@ -240,6 +246,8 @@ ______
 **Headscale.** Înainte de actualizare, oprește serviciul și salvează copii de rezervă ale bazei de date și ale configurației pe altă gazdă. Include fișierele cu politici stocate separat, cheile serverului și secretele TLS sau OIDC păstrate în afara directoarelor standard. Parcurge în ordine versiunile minore stabile specificate în documentație. Folosește cea mai recentă versiune de corecție pentru fiecare și verifică în notele de lansare modificările de configurație. Înainte de a te baza pe copia de rezervă, verifică dacă poți restaura baza de date și configurația corespunzătoare aceluiași moment. După recuperare, verifică înregistrarea, regulile de acces, rutele, DNS și o conexiune prin releu. [Ghidul Headscale pentru actualizări și copii de rezervă](https://headscale.net/stable/setup/upgrade/)
 
 Dacă administrezi planul de control, exersează [salvarea și restaurarea Headscale pe un server de înlocuire](/articles/headscale-backup-restore-drill/).
+
+**Monitorizare.** Desemnează o persoană care să verifice accesibilitatea planului de control, expirarea certificatelor TLS și eșecurile copiilor de rezervă. Trimite alertele printr-un canal independent de serverul Headscale. Păstrează privat [punctul de acces la metricile Headscale](https://headscale.net/stable/ref/debug/).
 
 ______
 

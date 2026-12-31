@@ -1,7 +1,7 @@
 ---
 title: "NIST SP 800-88 Rev. 2 存储介质数据清除指南"
 date: 2023-02-11
-lastmod: 2026-12-29
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "按照 NIST SP 800-88 Rev. 2 为硬盘、固态硬盘和可移动闪存选择清除、净化或销毁，并核验和记录结果。"
@@ -12,6 +12,8 @@ coverCaption: ""
 ---
 
 普通删除或快速格式化后，部分退役硬盘、固态硬盘和 USB 闪存盘上的敏感文件仍可恢复。应如何在重复使用或处置前清除数据？请根据存储技术、数据敏感程度、介质去向和组织政策，选择下列方法之一。**清除（Clear）、净化（Purge）和销毁（Destroy）**。[NIST SP 800-88 Rev. 2](https://csrc.nist.gov/pubs/sp/800/88/r2/final) 于 2025 年 9 月取代了第 1 版。
+
+{{< section-alias "为什么要清除可移动介质" "nist-800-88-revision-1中的销毁类型" "物理销毁" "清除clear" "净化purge" >}}
 
 ## 清除（Clear）、净化（Purge）和销毁（Destroy）
 
@@ -29,6 +31,8 @@ coverCaption: ""
 - **光盘。** 没有获批准的逻辑技术能达到所需的保护水平时，例如处理一次写入型 CD、DVD 或蓝光光盘，请采用获批准且适合光学介质的销毁技术。
 
 仅当所有目标数据从写入之初或自上次有效清除以来均受到适当加密保护，且规程能清除密钥的所有相关副本（包括可恢复的备份或托管副本）时，才使用**加密擦除**。选择技术之前，请核实实现的可信程度和密钥覆盖范围。参见[第 2 版第 3.2 节](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-88r2.pdf)。
+
+{{< section-alias "结论" >}}
 
 ## 核验执行、确认结果并记录
 

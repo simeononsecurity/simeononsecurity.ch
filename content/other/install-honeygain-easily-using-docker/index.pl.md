@@ -3,7 +3,7 @@ title: "Jak uruchomić Honeygain w Dockerze"
 draft: false
 toc: true
 date: 2023-06-01
-lastmod: 2026-12-29
+lastmod: 2026-12-31
 description: "Uruchom Honeygain w Dockerze. Sprawdź limity urządzeń, potwierdź rejestrację i zakończ udostępnianie."
 tags: ["Honeygain", "Docker", "udostępnianie internetu", "domowy adres IP", "przepustowość"]
 cover: "/img/cover/An_animated_illustration_depicting_a_person_connecting_their_internet.webp"
@@ -13,11 +13,15 @@ coverCaption: ""
 
 Honeygain udostępnia Twoje łącze internetowe swoim klientom i nalicza środki na Twoim koncie za kwalifikujący się ruch. Zarobki zależą od popytu w Twoim regionie. Użyj oficjalnego obrazu Dockera, aby uruchomić jeden kontener, sprawdzić rejestrację urządzenia i zakończyć udostępnianie w dowolnej chwili. [Dlaczego zarobki w Honeygain się zmieniają](https://support.honeygain.com/hc/en-us/articles/30688325839644-Why-do-my-earnings-change)
 
+{{< section-alias "zainstaluj-honey-gain-zarabiaj-pasywnie-dzieląc-się-swoim-internetem" "alternatywne-instrukcje-dla-raspberry-pi" >}}
+
 ## Obsługiwane platformy i limity urządzeń
 
 Oficjalny obraz Honeygain działa jako kontener linuksowy. Tag `latest` obejmuje `linux/amd64`, `linux/386`, `linux/arm64` i `linux/arm/v7`. Sprawdź architekturę hosta Dockera przed pobraniem obrazu. W Windows lub macOS użyj Docker Desktop z kontenerami linuksowymi. Na Raspberry Pi sprawdź zarówno model płytki, jak i architekturę zainstalowanego systemu operacyjnego. [Oficjalny obraz](https://hub.docker.com/r/honeygain/honeygain) · [Opublikowane tagi obrazu](https://hub.docker.com/r/honeygain/honeygain/tags)
 
 Honeygain dopuszcza **jedno aktywnie udostępniające urządzenie na publiczny adres IP** i **do 10 urządzeń udostępniających jednocześnie na konto**. Kontenery i aplikacje na tym samym łączu podlegają temu samemu limitowi. Uruchamiaj Honeygain tylko na łączu, które masz prawo udostępniać. [Limity urządzeń Honeygain](https://support.honeygain.com/hc/en-us/articles/30688346556956-How-many-devices-can-I-use-and-how-do-I-manage-them)
+
+{{< section-alias "utwórz-konto-honey-gain" >}}
 
 ## Utwórz konto Honeygain
 
@@ -31,6 +35,8 @@ Zainstaluj Docker Engine w Linuksie lub Docker Desktop w obsługiwanym systemie 
 docker pull honeygain/honeygain
 docker run --rm honeygain/honeygain -tou-get
 ```
+
+{{< section-alias "zainstaluj-kontener-docker" "samouczek-wideo" >}}
 
 ## Uruchom kontener
 
@@ -58,6 +64,8 @@ Sprawdź, czy stan to `Up` (uruchomiony). Zaloguj się do panelu Honeygain i zna
 ```bash
 docker logs --tail 50 honeygain
 ```
+
+{{< section-alias "wnioski" >}}
 
 ## Zakończ udostępnianie
 

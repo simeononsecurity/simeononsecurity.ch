@@ -1,7 +1,7 @@
 ---
 title: "DoD 5220.22-M-overschrijving en actuele gegevenssanering"
 date: 2023-02-12
-lastmod: 2026-12-29
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Wat het oude DoD 5220.22-M-overschrijfprofiel betekende en hoe je nu een saneringsmethode kiest en controleert."
@@ -13,11 +13,15 @@ coverCaption: ""
 
 Je wisprogramma biedt een **DoD 5220.22-M**-profiel. Is dit geschikt voordat je een afgeschreven schijf vrijgeeft? Het label verwijst naar een historisch overschrijfprofiel. Kies een techniek op basis van het apparaat, de gevoeligheid van de gegevens, de bestemming en de regels voor de gegevensdrager. [NIST SP 800-88 Rev. 2](https://csrc.nist.gov/pubs/sp/800/88/r2/final) geeft het actuele kader voor de sanering van gegevensdragers.
 
+{{< section-alias "wat-is-de-dod-522022-m-specificatie" "waarom-is-de-dod-522022-m-specificatie-belangrijk" >}}
+
 ## Wat het historische label betekende
 
 DoD 5220.22-M was het **operationele handboek van het Amerikaanse nationale programma voor industriële veiligheid (NISPOM)**. Een oude wis- en saneringsmatrix noemde een overschrijfvolgorde voor magnetische schijven waarop die methode van toepassing was. De reeks schreef een teken, het complement daarvan en een willekeurig teken, en verifieerde daarna het resultaat. De matrix sloot deze methode uit voor dragers met als Top Secret geclassificeerde informatie. Zie [de historische NISPOM-matrix, methode d](https://allegrosupport.com/products/d522022m.pdf).
 
 Het Amerikaanse ministerie van Defensie verwijderde de overschrijfspecificaties in 2006 uit het handboek. De huidige [NISPOM-regel, 32 CFR deel 117](https://www.ecfr.gov/current/title-32/subtitle-A/chapter-I/subchapter-D/part-117) regelt de bescherming van gerubriceerde informatie binnen het nationale programma voor industriële veiligheid. Volg voor gerubriceerde dragers binnen de reikwijdte van de regel de toepasselijke contracteisen en aanwijzingen van de bevoegde veiligheidsinstantie. Zie §§ 117.15(g) en 117.18 en [NIST Rev. 2, paragraaf 3.1.1, voetnoot 5](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-88r2.pdf).
+
+{{< section-alias "de-dod-522022-m-specificatie-toepassen" "hoe-wordt-de-dod-522022-m-specificatie-gebruikt" "voorbeelden-van-gegevenssaneringssoftware-die-voldoet-aan-dod-522022-m" >}}
 
 ## Kies een actuele methode en een hulpmiddel
 
@@ -26,6 +30,8 @@ Het Amerikaanse ministerie van Defensie verwijderde de overschrijfspecificaties 
 - **Bewijs uit het hulpmiddel.** Controleer het precieze model en de interface, de bestreken opslaggebieden, gemelde fouten en de gegevens die het hulpmiddel vastlegt. Een leveranciersprofiel of het aantal rondes op zichzelf toont geen naleving of effectieve sanering aan.
 
 De [NIST-gids Rev. 2 voor sanering van gegevensdragers](/articles/nist-800-88-ways-of-sanitizing-removable-media/) legt uit hoe je kiest tussen Clear (wissen), Purge (grondig schonen) en Destroy (vernietigen). De gids behandelt ook de voorwaarden voor cryptografisch wissen en de apparaatnormen waarnaar revisie 2 verwijst.
+
+{{< section-alias "naleving-van-de-dod-522022-m-specificatie" "conclusie" >}}
 
 ## Verifieer het resultaat voor vrijgave
 

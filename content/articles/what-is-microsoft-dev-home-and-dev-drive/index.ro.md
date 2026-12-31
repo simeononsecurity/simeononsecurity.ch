@@ -1,7 +1,7 @@
 ---
 title: "Sfârșitul asistenței pentru Dev Home și configurarea Dev Drive în Windows 11"
 date: 2023-06-15
-lastmod: 2026-12-29
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Microsoft a încheiat asistența pentru Dev Home în mai 2025. Creează un volum Dev Drive din Setări în Windows 11."
@@ -12,6 +12,8 @@ coverCaption: ""
 ---
 
 Microsoft a încheiat asistența pentru Dev Home în mai 2025. Dev Drive este încă disponibil în Windows 11. Poți crea un astfel de volum din **Setările Windows**, fără să instalezi Dev Home.
+
+{{< section-alias "dev-drive-stocare-îmbunătățită-pentru-dezvoltatorii-windows" "caracteristici-cheie-ale-dev-drive" >}}
 
 ## Configurează Dev Drive în Windows 11
 
@@ -25,11 +27,15 @@ Pentru a folosi o partiție fizică, alege **Redimensionează un volum existent*
 
 Dacă nu apare opțiunea **Creează un volum Dev Drive** (Create dev drive), verifică actualizările Windows și repornește calculatorul. Dacă organizația ta gestionează calculatorul, întreabă administratorul dacă politica permite folosirea Dev Drive.
 
+{{< section-alias "dev-home-centrul-de-control-pentru-dezvoltatorii-windows" "caracteristici-cheie-ale-dev-home" >}}
+
 ## La ce servea Dev Home
 
 Dev Home era un panou de control pentru dezvoltatorii care lucrau în Windows. Widgeturile afișau date despre procesor, GPU, memorie și rețea, precum și activitatea din GitHub. Instrumentele de configurare îi ajutau pe dezvoltatori să instaleze aplicații, să cloneze depozite, să aplice o configurație WinGet și să creeze un volum Dev Drive. [Videoclipul de lansare din 2023](https://www.youtube.com/watch?v=bC-60KNgLuE) prezintă fosta aplicație Dev Home.
 
 {{< youtube id="bC-60KNgLuE" >}}
+
+{{< section-alias "concluzie" >}}
 
 ## Referințe
 

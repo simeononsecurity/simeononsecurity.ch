@@ -1,7 +1,7 @@
 ---
 title: "Visual Studio Code et Visual Studio : le comparatif"
 date: 2026-05-24
-lastmod: 2026-12-29
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Choisissez entre Visual Studio Code et Visual Studio selon votre système, votre projet, la compilation et le débogage."
@@ -12,7 +12,11 @@ coverAlt: "Illustration d’un ordinateur portable et d’un moniteur affichant 
 coverCaption: ""
 ---
 
+{{< section-alias "introduction" >}}
+
 Votre prochain dépôt pourrait contenir un service TypeScript sous Linux ou une application de bureau Windows avec un concepteur visuel. Quel outil installer ? Choisissez **Visual Studio Code** si vous cherchez un éditeur multiplateforme à configurer selon le dépôt. Choisissez **Visual Studio** si vous cherchez un environnement de développement intégré (IDE) sous Windows qui réunit les outils de projet, les concepteurs et les fonctions de diagnostic nécessaires. Ce comparatif vous aide à vérifier votre choix lors de la première compilation et de la première session de débogage.
+
+{{< section-alias "comprendre-les-outils" "disponibilité-des-plateformes" "configuration-requise-2026" "visual-studio-code-1" "visual-studio-2022" "recommandations-dusage" >}}
 
 ## Visual Studio Code et Visual Studio en un coup d’œil {#visual-studio-code-vs-visual-studio--différences-clés-en-un-coup-dœil}
 
@@ -25,11 +29,19 @@ Votre prochain dépôt pourrait contenir un service TypeScript sous Linux ou une
 
 Vérifiez les exigences actuelles du système d’exploitation et du matériel avant l’installation. [Configuration requise pour Visual Studio Code](https://code.visualstudio.com/docs/supporting/requirements) · [Configuration requise pour Visual Studio 2026](https://learn.microsoft.com/en-us/visualstudio/releases/2026/vs-system-requirements)
 
+**Travail dans le navigateur.** Utilisez [VS Code pour le web](https://code.visualstudio.com/docs/setup/vscode-web) pour parcourir un dépôt et effectuer de petites modifications. Pour utiliser un terminal, un débogueur ou une extension qui exige un environnement d'exécution local, passez à l'application de bureau ou à un environnement de développement distant.
+
+**Visual Studio 2022.** Si votre équipe dépend de cette version, consultez la [configuration requise pour Visual Studio 2022](https://learn.microsoft.com/en-us/visualstudio/releases/2022/system-requirements). Vérifiez les éditions de Windows prises en charge, l'architecture du processeur et l'espace de stockage requis pour vos charges de travail.
+
+{{< section-alias "quest-ce-que-visual-studio-code-" "support-de-visual-studio-code" "points-forts-de-visual-studio-code" >}}
+
 ## Choisir Visual Studio Code pour suivre le mode de travail du dépôt {#choisissez-visual-studio-code-si-}
 
 Commencez par VS Code si le dépôt explique déjà comment compiler, tester et exécuter le projet depuis un terminal. Pour un service TypeScript, ouvrez le dépôt, installez la version de l’environnement d’exécution indiquée par le projet et lancez la commande de test documentée. Placez un point d’arrêt dans une fonction de traitement des requêtes, puis envoyez une requête de test locale. En cas d’échec du test ou du débogage, vérifiez d’abord l’environnement d’exécution et le répertoire de travail utilisés par l’éditeur.
 
 Les équipes qui travaillent sous Linux ont une autre possibilité. Les [extensions de développement à distance de VS Code](https://code.visualstudio.com/docs/remote/remote-overview) permettent de modifier le code pendant que les outils du projet s’exécutent dans WSL, dans un conteneur ou sur un hôte SSH. La licence de la distribution Microsoft de VS Code permet un usage privé et commercial gratuit. Les extensions, dont C# Dev Kit, ont leurs propres conditions. [Questions fréquentes sur la licence de VS Code](https://code.visualstudio.com/docs/supporting/faq) · [Questions fréquentes sur la licence de C# Dev Kit](https://code.visualstudio.com/docs/csharp/cs-dev-kit-faq)
+
+{{< section-alias "quest-ce-que-visual-studio-" "support-de-visual-studio" "points-forts-de-visual-studio" >}}
 
 ## Choisir Visual Studio pour les projets Windows qui exigent un IDE {#choisissez-visual-studio-si-}
 
@@ -37,9 +49,13 @@ Commencez par Visual Studio si le projet nécessite un concepteur d’applicatio
 
 Si Visual Studio convient au projet, vérifiez les droits d’utilisation et les fonctions requises dans le [guide des éditions Visual Studio Community, Professional et Enterprise](/articles/visual-studio-code-vs-visual-studio-community-and-enterprise/).
 
+{{< section-alias "peuvent-ils-coexister-" >}}
+
 ## Utiliser les deux outils selon la tâche {#approche-hybride--utilisez-les-deux}
 
 Sous Windows, vous pourriez utiliser VS Code pour les scripts et la documentation et ouvrir le même dépôt dans Visual Studio pour la solution de bureau. Documentez les commandes de compilation et de test dans le dépôt pour que l’équipe obtienne le même résultat attendu avec les deux outils. Pour un nouveau projet, essayez une compilation complète à partir de zéro, une exécution des tests et un point d’arrêt dans votre environnement habituel avant de fixer un éditeur ou un IDE pour l’équipe.
+
+{{< section-alias "expérience-de-développement" "support-des-langages-et-frameworks" "fonctionnalités-de-productivité" "intégration-cloud-et-devops" >}}
 
 ## Comparez la configuration des projets, les tests et le diagnostic {#comparaison-fonction-par-fonction}
 
@@ -55,11 +71,15 @@ Dans VS Code, choisissez `launch` pour démarrer le programme avec le débogueur
 
 Dans Visual Studio, lancez le projet sélectionné ou attachez le débogueur à un processus en cours. Utilisez l’Explorateur de tests pour exécuter et déboguer les tests des projets pris en charge. Si aucun test ne s’affiche, compilez le projet de tests et vérifiez le framework ou son adaptateur. Utilisez le profileur de performances pour mesurer l’usage du processeur ou de la mémoire sur une charge reproductible. [Attacher le débogueur à un processus dans Visual Studio](https://learn.microsoft.com/en-us/visualstudio/debugger/attach-to-running-processes-with-the-visual-studio-debugger) · [Explorateur de tests](https://learn.microsoft.com/en-us/visualstudio/test/run-unit-tests-with-test-explorer) · [Outils de profilage de Visual Studio](https://learn.microsoft.com/en-us/visualstudio/profiling/profiling-feature-tour)
 
+{{< section-alias "comparaison-des-prix-2026" "visual-studio-code" "visual-studio" "extensions-visual-studio-code-2026" "extensions-visual-studio" "communauté-et-support" "communauté-visual-studio-code" "communauté-visual-studio" "feuille-de-route-future-2026" "feuille-de-route-de-visual-studio-code" "feuille-de-route-de-visual-studio" "références" >}}
+
 ## Vérifiez les extensions et les exigences liées aux éditions {#écosystème-dextensions}
 
 Dans VS Code, commencez par les extensions de langage, de test ou de développement à distance nécessaires au dépôt. Consignez les recommandations de l’équipe dans `.vscode/extensions.json`. Vérifiez les éditeurs des extensions et passez en revue les tâches avant d’accorder votre confiance à un dépôt inconnu. Dans Visual Studio, installez d’abord la charge de travail du projet, puis ajoutez une extension pour un besoin précis. Vérifiez la licence de chaque extension en plus de celle de l’éditeur ou de l’IDE. [Recommandations d’extensions dans VS Code](https://code.visualstudio.com/docs/configure/extensions/extension-marketplace) · [Confiance des espaces de travail dans VS Code](https://code.visualstudio.com/docs/editing/workspaces/workspace-trust)
 
 Si l’équipe a besoin d’une fonction de test ou de diagnostic précise dans Visual Studio, vérifiez l’édition et la charge de travail avant l’achat. Comparez le coût de la licence autonome et celui de l’abonnement selon les fonctions que les développeurs utiliseront. [Comparatif des éditions de Visual Studio par Microsoft](https://visualstudio.microsoft.com/vs/compare/)
+
+{{< section-alias "migration-de-visual-studio-vers-vs-code" "migration-de-vs-code-vers-visual-studio" "expériences-réelles-des-développeurs-données-enquête-2026" "satisfaction-des-développeurs" "cas-dutilisation-principaux-enquête-développeurs" "conclusion" >}}
 
 ## Testez le passage d’un outil à l’autre {#migration-et-coexistence}
 
@@ -69,8 +89,10 @@ Partez d’une copie propre du même commit. Prenez par exemple un dépôt qui s
 2. **Passage à Visual Studio.** Ouvrez la solution du client sous Windows, installez la charge de travail de bureau et choisissez le client comme projet de démarrage. Compilez, lancez les tests, ouvrez un formulaire dans le concepteur et vérifiez un point d’arrêt dans un gestionnaire de clic. Si le concepteur ne s’ouvre pas, vérifiez la charge de travail, le SDK et les références.
 3. **Consignez le résultat.** Notez les commandes de compilation et de test, les outils requis et les résultats des points d’arrêt dans le README d’équipe. Gardez les deux outils si le service passe les vérifications dans VS Code et si le client dépend toujours du concepteur Visual Studio.
 
+{{< section-alias "temps-de-démarrage" "utilisation-mémoire" "utilisation-cpu" >}}
+
 ## Mesurez les performances sur votre dépôt {#comparaison-des-performances-benchmarks-2026}
 
 Si la durée de démarrage ou la consommation de ressources compte, utilisez le même commit, le même poste, le même SDK et la même commande de compilation. Distinguez les démarrages à froid et à chaud et notez les extensions ou les charges de travail chargées. Mesurez le temps de l’ouverture du projet à la première compilation réussie, au premier test réussi et au premier arrêt sur un point d’arrêt. Mesurez la compilation séparément pour distinguer sa durée du démarrage de l’éditeur.
 
-{{< youtube id="rUCl_EivGPE" >}}
+[Voir la comparaison entre Visual Studio Code et Visual Studio (Everything C#)](https://www.youtube.com/watch?v=rUCl_EivGPE).

@@ -1,7 +1,7 @@
 ---
 title: "NIST SP 800-88 Rev. 2 Media Sanitization Guide"
 date: 2023-02-11
-lastmod: 2026-12-29
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Choose Clear, Purge, or Destroy for HDDs, SSDs, and removable flash under NIST SP 800-88 Rev. 2. Verify and document the result."
@@ -12,6 +12,8 @@ coverCaption: ""
 ---
 
 Ordinary deletion or quick formatting leaves sensitive files recoverable on some retired hard drives, SSDs, and USB drives. How should you sanitize yours before reuse or disposal? Choose **Clear, Purge, or Destroy** based on the storage technology, data sensitivity, destination, and organizational policy. [NIST SP 800-88 Rev. 2](https://csrc.nist.gov/pubs/sp/800/88/r2/final) superseded Revision 1 in September 2025.
+
+{{< section-alias "why-sanitize-removable-media" "nist-800-88-revision-1-types-of-destruction" "physical-destruction" "clearing" "purging" >}}
 
 ## Clear, Purge, and Destroy
 
@@ -29,6 +31,8 @@ Rev. 2 gives the decision and assurance framework. For device-specific technique
 - **Optical disc.** When an approved logical technique cannot provide the required protection, such as for a write-once CD, DVD, or Blu-ray disc, use approved destruction suited to optical media.
 
 Rely on **cryptographic erase** only if suitable encryption protected all target data from the start or since the last effective sanitization, and the procedure sanitizes every relevant key copy, including recoverable backups or escrow copies. Confirm implementation assurance and key coverage before selecting the technique. See [Rev. 2, section 3.2](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-88r2.pdf).
+
+{{< section-alias "conclusion" >}}
 
 ## Verify, validate, and record
 

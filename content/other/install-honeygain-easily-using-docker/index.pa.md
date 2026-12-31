@@ -3,7 +3,7 @@ title: "Docker ਨਾਲ Honeygain ਕਿਵੇਂ ਚਲਾਈਏ"
 draft: false
 toc: true
 date: 2023-06-01
-lastmod: 2026-12-29
+lastmod: 2026-12-31
 description: "Docker ਨਾਲ Honeygain ਚਲਾਓ। ਡਿਵਾਈਸਾਂ ਦੀਆਂ ਸੀਮਾਵਾਂ ਵੇਖੋ, ਰਜਿਸਟ੍ਰੇਸ਼ਨ ਦੀ ਪੁਸ਼ਟੀ ਕਰੋ ਅਤੇ ਸਾਂਝ ਬੰਦ ਕਰੋ।"
 tags: ["Honeygain", "Docker", "ਇੰਟਰਨੈੱਟ ਕਨੈਕਸ਼ਨ ਦੀ ਸਾਂਝ", "ਘਰੇਲੂ ਕਨੈਕਸ਼ਨ ਦਾ IP ਪਤਾ", "ਬੈਂਡਵਿਡਥ"]
 cover: "/img/cover/An_animated_illustration_depicting_a_person_connecting_their_internet.webp"
@@ -13,11 +13,15 @@ coverCaption: ""
 
 Honeygain ਤੁਹਾਡਾ ਇੰਟਰਨੈੱਟ ਕਨੈਕਸ਼ਨ ਆਪਣੇ ਗਾਹਕਾਂ ਨਾਲ ਸਾਂਝਾ ਕਰਦਾ ਹੈ ਅਤੇ ਯੋਗ ਡਾਟਾ ਟ੍ਰੈਫਿਕ ਲਈ ਕਮਾਈ ਤੁਹਾਡੇ ਖਾਤੇ ਵਿੱਚ ਜਮ੍ਹਾਂ ਕਰਦਾ ਹੈ। ਕਮਾਈ ਤੁਹਾਡੇ ਖੇਤਰ ਦੀ ਮੰਗ ਨਾਲ ਬਦਲਦੀ ਹੈ। ਅਧਿਕਾਰਤ Docker ਇਮੇਜ ਨਾਲ ਇੱਕ ਕੰਟੇਨਰ ਚਲਾਓ, ਜਾਂਚੋ ਕਿ Honeygain ਨੇ ਡਿਵਾਈਸ ਰਜਿਸਟਰ ਕੀਤੀ ਹੈ ਅਤੇ ਜਦੋਂ ਚਾਹੋ ਸਾਂਝ ਬੰਦ ਕਰੋ। [Honeygain ਦੀ ਕਮਾਈ ਕਿਉਂ ਬਦਲਦੀ ਹੈ](https://support.honeygain.com/hc/en-us/articles/30688325839644-Why-do-my-earnings-change)
 
+{{< section-alias "ਹਨ-ਗਨ-ਇਸਟਲ-ਕਰ-ਆਪਣ-ਇਟਰਨਟ-ਸਝ-ਕਰਕ-ਪਸਵ-ਆਮਦਨ-ਕਮਓ" "ਰਸਪਬਰ-ਪਈ-ਲਈ-ਵਕਲਪ-ਨਰਦਸ" >}}
+
 ## ਸਮਰਥਿਤ ਪਲੇਟਫਾਰਮ ਅਤੇ ਡਿਵਾਈਸਾਂ ਦੀਆਂ ਸੀਮਾਵਾਂ
 
 Honeygain ਦੀ ਅਧਿਕਾਰਤ ਇਮੇਜ Linux ਕੰਟੇਨਰਾਂ ਵਿੱਚ ਚੱਲਦੀ ਹੈ। `latest` ਟੈਗ ਵਿੱਚ `linux/amd64`, `linux/386`, `linux/arm64` ਅਤੇ `linux/arm/v7` ਦਰਜ ਹਨ। ਇਮੇਜ ਡਾਊਨਲੋਡ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਆਪਣੇ Docker ਹੋਸਟ ਦੀ ਆਰਕੀਟੈਕਚਰ ਜਾਂਚੋ। Windows ਜਾਂ macOS ਉੱਤੇ Docker Desktop ਨੂੰ Linux ਕੰਟੇਨਰ ਮੋਡ ਵਿੱਚ ਵਰਤੋ। Raspberry Pi ਉੱਤੇ ਬੋਰਡ ਅਤੇ ਇੰਸਟਾਲ ਕੀਤੇ ਓਪਰੇਟਿੰਗ ਸਿਸਟਮ ਦੋਵਾਂ ਦੀ ਆਰਕੀਟੈਕਚਰ ਜਾਂਚੋ। [ਅਧਿਕਾਰਤ ਇਮੇਜ](https://hub.docker.com/r/honeygain/honeygain) · [ਇਮੇਜ ਦੇ ਪ੍ਰਕਾਸ਼ਿਤ ਟੈਗ](https://hub.docker.com/r/honeygain/honeygain/tags)
 
 Honeygain **ਹਰ ਜਨਤਕ IP ਪਤੇ ਉੱਤੇ ਇੱਕ ਡਿਵਾਈਸ ਤੋਂ ਸਰਗਰਮ ਸਾਂਝ** ਅਤੇ **ਹਰ ਖਾਤੇ ਵਿੱਚ ਇੱਕੋ ਸਮੇਂ ਵੱਧ ਤੋਂ ਵੱਧ ੧੦ ਡਿਵਾਈਸਾਂ ਤੋਂ ਸਾਂਝ** ਦੀ ਇਜਾਜ਼ਤ ਦਿੰਦਾ ਹੈ। ਇੱਕੋ ਕਨੈਕਸ਼ਨ ਵਰਤ ਰਹੇ ਕੰਟੇਨਰਾਂ ਅਤੇ ਐਪਾਂ ਉੱਤੇ ਇਹ ਸੀਮਾ ਸਾਂਝੇ ਤੌਰ ਉੱਤੇ ਲਾਗੂ ਹੁੰਦੀ ਹੈ। Honeygain ਸਿਰਫ਼ ਉਸ ਕਨੈਕਸ਼ਨ ਉੱਤੇ ਚਲਾਓ ਜਿਸ ਨੂੰ ਸਾਂਝਾ ਕਰਨ ਦੀ ਤੁਹਾਨੂੰ ਇਜਾਜ਼ਤ ਹੈ। [Honeygain ਦੀਆਂ ਡਿਵਾਈਸ ਸੀਮਾਵਾਂ](https://support.honeygain.com/hc/en-us/articles/30688346556956-How-many-devices-can-I-use-and-how-do-I-manage-them)
+
+{{< section-alias "ਹਨ-ਗਨ-ਖਤ-ਬਣਓ" >}}
 
 ## Honeygain ਖਾਤਾ ਬਣਾਓ
 
@@ -31,6 +35,8 @@ Linux ਉੱਤੇ Docker Engine ਜਾਂ ਸਮਰਥਿਤ Windows ਜਾਂ 
 docker pull honeygain/honeygain
 docker run --rm honeygain/honeygain -tou-get
 ```
+
+{{< section-alias "ਡਕਰ-ਕਟਨਰ-ਇਸਟਲ-ਕਰ" "ਡਕਰ-ਇਸਟਲ-ਕਰ" "ਵਡਓ-ਟਊਟਰਅਲ" >}}
 
 ## ਕੰਟੇਨਰ ਚਲਾਓ
 
@@ -58,6 +64,8 @@ docker ps --filter 'name=^/honeygain$'
 ```bash
 docker logs --tail 50 honeygain
 ```
+
+{{< section-alias "ਨਤਜ" >}}
 
 ## ਸਾਂਝ ਬੰਦ ਕਰੋ
 

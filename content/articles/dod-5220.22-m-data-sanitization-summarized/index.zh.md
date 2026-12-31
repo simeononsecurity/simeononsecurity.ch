@@ -1,7 +1,7 @@
 ---
 title: "DoD 5220.22-M 覆写与现行存储介质净化方法"
 date: 2023-02-12
-lastmod: 2026-12-29
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "了解旧版 DoD 5220.22-M 覆写预设的含义，以及如何选择和验证现行存储介质净化方法。"
@@ -13,11 +13,15 @@ coverCaption: ""
 
 磁盘擦除工具提供了 **DoD 5220.22-M** 预设。退役硬盘移交前，应当使用该预设吗？这个名称指的是一种旧版覆写配置。选用技术时，应考虑设备、数据敏感性、介质去向和适用规定。[NIST SP 800-88 Rev. 2](https://csrc.nist.gov/pubs/sp/800/88/r2/final) 给出了目前的存储介质净化框架。
 
+{{< section-alias "什么是-dod-522022-m-规范" "为什么-dod-522022-m-规范很重要" >}}
+
 ## 旧版名称的含义
 
 DoD 5220.22-M 曾是美国的**国家工业安全计划操作手册（NISPOM）**。早期清除与净化矩阵曾列出适用于特定磁性硬盘的覆写顺序：依次写入一个字符、将该字符逐位取反所得的值以及一个随机字符，随后验证结果。该矩阵禁止将这种方法用于净化含有绝密信息的介质。参见 [NISPOM 历史矩阵中的方法 d](https://allegrosupport.com/products/d522022m.pdf)。
 
 美国国防部于 2006 年从手册中删除了覆写规范。现行 [NISPOM 规章（美国《联邦法规汇编》第 32 编第 117 部分）](https://www.ecfr.gov/current/title-32/subtitle-A/chapter-I/subchapter-D/part-117) 规定了美国国家工业安全计划中涉密信息的保护要求。对规章涵盖的涉密介质，应遵守适用的合同要求及主管安全机构的指导。参见第 117.15(g) 和 117.18 节，以及 [NIST 第 2 版第 3.1.1 节脚注 5](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-88r2.pdf)。
+
+{{< section-alias "实施-dod-522022-m-规范" "dod-522022-m-规范如何使用" "符合-dod-522022-m-的数据清除软件示例" >}}
 
 ## 选择现行方法和工具
 
@@ -26,6 +30,8 @@ DoD 5220.22-M 曾是美国的**国家工业安全计划操作手册（NISPOM）*
 - **工具提供的证据。** 核对具体型号和接口、覆盖的存储区域、报告的错误以及工具生成的记录。仅凭厂商预设或覆写次数，无法证明合规或有效净化。
 
 [NIST 第 2 版存储介质净化指南](/articles/nist-800-88-ways-of-sanitizing-removable-media/) 介绍了如何在 Clear（清除）、Purge（彻底净化）和 Destroy（销毁）之间选择，还说明了加密擦除的前提条件及第 2 版引用的设备标准。
+
+{{< section-alias "遵守-dod-522022-m-规范" "结论" >}}
 
 ## 移交前验证结果
 

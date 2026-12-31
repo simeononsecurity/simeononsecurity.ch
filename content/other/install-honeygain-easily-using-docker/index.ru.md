@@ -3,7 +3,7 @@ title: "Как запустить Honeygain в Docker"
 draft: false
 toc: true
 date: 2023-06-01
-lastmod: 2026-12-29
+lastmod: 2026-12-31
 description: "Запустите Honeygain в Docker. Проверьте лимиты и регистрацию устройств, затем остановите передачу трафика."
 tags: ["Honeygain", "Docker", "общий доступ к интернету", "IP домашнего подключения", "пропускная способность"]
 cover: "/img/cover/An_animated_illustration_depicting_a_person_connecting_their_internet.webp"
@@ -13,11 +13,15 @@ coverCaption: ""
 
 Honeygain предоставляет своим клиентам доступ к вашему интернет-соединению и начисляет вознаграждение на ваш аккаунт за подходящий трафик. Доход зависит от спроса в вашем регионе. Используйте официальный образ Docker, чтобы запустить один контейнер, проверить регистрацию устройства и при необходимости прекратить передачу трафика. [Почему меняется доход в Honeygain](https://support.honeygain.com/hc/en-us/articles/30688325839644-Why-do-my-earnings-change)
 
+{{< section-alias "установить-honey-gain-получайте-пассивный-доход-делясь-своим-интернетом" "альтернативные-инструкции-для-raspberry-pi" >}}
+
 ## Поддерживаемые платформы и лимиты устройств
 
 Официальный образ Honeygain запускается как контейнер Linux. Для тега `latest` указаны архитектуры `linux/amd64`, `linux/386`, `linux/arm64` и `linux/arm/v7`. Перед загрузкой образа проверьте архитектуру хоста Docker. В Windows или macOS используйте Docker Desktop с контейнерами Linux. На Raspberry Pi проверьте как модель платы, так и архитектуру установленной операционной системы. [Официальный образ](https://hub.docker.com/r/honeygain/honeygain) · [Опубликованные теги образа](https://hub.docker.com/r/honeygain/honeygain/tags)
 
 Honeygain разрешает **одному устройству передавать трафик с каждого публичного IP-адреса** и **до 10 устройств, передающих трафик одновременно, на один аккаунт**. На контейнеры и приложения, использующие одно подключение, распространяется один и тот же лимит. Запускайте Honeygain только на подключении, которым вам разрешено делиться. [Лимиты устройств Honeygain](https://support.honeygain.com/hc/en-us/articles/30688346556956-How-many-devices-can-I-use-and-how-do-I-manage-them)
+
+{{< section-alias "создайте-учетную-запись-honey-gain" >}}
 
 ## Создайте аккаунт Honeygain
 
@@ -31,6 +35,8 @@ Honeygain разрешает **одному устройству передав�
 docker pull honeygain/honeygain
 docker run --rm honeygain/honeygain -tou-get
 ```
+
+{{< section-alias "установите-контейнер-docker" "видеоурок" >}}
 
 ## Запустите контейнер
 
@@ -58,6 +64,8 @@ docker ps --filter 'name=^/honeygain$'
 ```bash
 docker logs --tail 50 honeygain
 ```
+
+{{< section-alias "заключение" >}}
 
 ## Прекратите передачу трафика
 

@@ -1,7 +1,7 @@
 ---
 title: "NIST SP 800-88 Rev. 2: guida alla sanitizzazione dei supporti"
 date: 2023-02-11
-lastmod: 2026-12-29
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Scegli Clear, Purge o Destroy per HDD, SSD e unità flash rimovibili. Verifica e documenta il risultato."
@@ -12,6 +12,8 @@ coverCaption: ""
 ---
 
 Dopo una normale cancellazione o una formattazione rapida, i file sensibili possono restare recuperabili su alcuni dischi rigidi, SSD e chiavette USB dismessi. Come sanitizzare il dispositivo prima del riutilizzo o dello smaltimento? Scegli **Clear, Purge o Destroy** in base alla tecnologia, alla sensibilità dei dati, alla destinazione e alle regole della tua organizzazione. La pubblicazione [NIST SP 800-88 Rev. 2](https://csrc.nist.gov/pubs/sp/800/88/r2/final) ha sostituito la revisione 1 nel settembre 2025.
+
+{{< section-alias "perché-sanificare-i-supporti-rimovibili" "tipi-di-distruzione-in-nist-800-88-revision-1" "distruzione-fisica" "clear-cancellazione" "purge" >}}
 
 ## Cancellazione logica, bonifica e distruzione
 
@@ -29,6 +31,8 @@ La Rev. 2 definisce i criteri di scelta e di verifica. Per le tecniche specifich
 - **Disco ottico.** Se nessuna tecnica logica approvata raggiunge la protezione richiesta, per esempio su CD, DVD o Blu-ray registrabili una sola volta, usa un processo di distruzione approvato per supporti ottici.
 
 Ricorri alla **cancellazione crittografica** solo se una cifratura adeguata ha protetto tutti i dati interessati dall’inizio o dall’ultima sanitizzazione efficace e il processo sanitizza tutte le copie delle chiavi pertinenti, incluse le copie recuperabili di backup o in custodia. Verifica l’affidabilità dell’implementazione e quali chiavi sono coperte. Consulta la [Rev. 2, sezione 3.2](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-88r2.pdf).
+
+{{< section-alias "conclusione" >}}
 
 ## Verifica, convalida e documenta
 

@@ -1,7 +1,7 @@
 ---
 title: "Fi del suport de Dev Home i configuració de Dev Drive al Windows 11"
 date: 2023-06-15
-lastmod: 2026-12-29
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Microsoft va deixar de donar suport a Dev Home el maig del 2025. Crea un Dev Drive a la configuració del Windows 11."
@@ -12,6 +12,8 @@ coverCaption: ""
 ---
 
 Microsoft va deixar de donar suport a Dev Home el maig del 2025. Dev Drive continua disponible al Windows 11. Pots crear una unitat de desenvolupament des de la **Configuració del Windows** sense instal·lar Dev Home.
+
+{{< section-alias "dev-drive-emmagatzematge-avançat-per-a-desenvolupadors-de-windows" "funcions-principals-de-dev-drive" >}}
 
 ## Configura Dev Drive al Windows 11
 
@@ -25,11 +27,15 @@ Per fer servir una partició física, tria **Redimensiona un volum existent** (R
 
 Si no apareix **Crea una unitat de desenvolupament** (Create dev drive), cerca actualitzacions del Windows i reinicia l’ordinador. Si la teva organització gestiona l’ordinador, pregunta a l’administrador si la política permet fer servir Dev Drive.
 
+{{< section-alias "dev-home-el-centre-de-control-per-a-desenvolupadors-de-windows" "funcions-principals-de-dev-home" >}}
+
 ## Per a què servia Dev Home
 
 Dev Home era un tauler per a desenvolupadors del Windows. Els ginys mostraven dades de la CPU, la GPU, la memòria i la xarxa, així com l’activitat de GitHub. Les eines de configuració permetien instal·lar aplicacions, clonar repositoris, aplicar una configuració de WinGet i crear una unitat de desenvolupament. El [vídeo de llançament del 2023](https://www.youtube.com/watch?v=bC-60KNgLuE) presenta l’antiga aplicació Dev Home.
 
 {{< youtube id="bC-60KNgLuE" >}}
+
+{{< section-alias "conclusió" >}}
 
 ## Referències
 

@@ -1,7 +1,7 @@
 ---
 title: "NIST SP 800-88 Rev. 2: ghid de sanitizare a mediilor de stocare"
 date: 2023-02-11
-lastmod: 2026-12-29
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Alege Clear, Purge sau Destroy pentru HDD-uri, SSD-uri și memorii flash detașabile. Verifică și documentează rezultatul."
@@ -12,6 +12,8 @@ coverCaption: ""
 ---
 
 După o ștergere obișnuită sau o formatare rapidă, fișierele sensibile pot rămâne recuperabile pe unele HDD-uri, SSD-uri și memorii USB scoase din uz. Cum sanitizezi dispozitivul înainte de reutilizare sau eliminare? Alege **Clear, Purge sau Destroy** în funcție de tehnologia de stocare, sensibilitatea datelor, destinație și politica organizației. [NIST SP 800-88 Rev. 2](https://csrc.nist.gov/pubs/sp/800/88/r2/final) a înlocuit revizia 1 în septembrie 2025.
+
+{{< section-alias "de-ce-să-sanitizezi-mediile-detașabile" "tipuri-de-distrugere-din-nist-800-88-revision-1" "distrugere-fizică" "clear" "purge" >}}
 
 ## Curățare, purjare și distrugere
 
@@ -29,6 +31,8 @@ Rev. 2 stabilește cadrul de alegere și evaluare. Pentru tehnici specifice disp
 - **Disc optic.** Dacă nicio tehnică logică aprobată nu asigură protecția necesară, de exemplu pe un CD, DVD sau Blu-ray inscriptibil o singură dată, folosește un proces aprobat de distrugere a mediilor optice.
 
 Folosește **ștergerea criptografică** doar dacă o criptare adecvată a protejat toate datele vizate de la început sau de la ultima sanitizare eficientă și procedura sanitizează toate copiile relevante ale cheilor, inclusiv copiile de siguranță recuperabile și cele păstrate în custodie. Confirmă că implementarea oferă garanțiile necesare și identifică cheile acoperite. Consultă [Rev. 2, secțiunea 3.2](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-88r2.pdf).
+
+{{< section-alias "concluzie" >}}
 
 ## Verifică, validează și documentează
 

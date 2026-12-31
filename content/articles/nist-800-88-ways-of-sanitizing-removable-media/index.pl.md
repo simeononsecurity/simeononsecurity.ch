@@ -1,7 +1,7 @@
 ---
 title: "NIST SP 800-88 Rev. 2. Przewodnik po bezpiecznym usuwaniu danych z nośników"
 date: 2023-02-11
-lastmod: 2026-12-29
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Dobierz Clear, Purge lub Destroy dla HDD, SSD i wymiennych nośników flash. Zweryfikuj i udokumentuj wynik."
@@ -12,6 +12,8 @@ coverCaption: ""
 ---
 
 Zwykłe usunięcie plików lub szybkie formatowanie nie zapobiega odzyskaniu poufnych danych z niektórych wycofanych dysków twardych, dysków SSD i pamięci USB. Jak bezpiecznie usunąć dane przed ponownym użyciem lub utylizacją nośnika? Wybierz **czyszczenie (Clear), gruntowne usunięcie danych (Purge) lub zniszczenie (Destroy)** odpowiednio do technologii zapisu, poufności danych, miejsca przekazania nośnika i zasad organizacji. We wrześniu 2025 r. [druga wersja dokumentu NIST SP 800-88](https://csrc.nist.gov/pubs/sp/800/88/r2/final) zastąpiła pierwszą.
+
+{{< section-alias "dlaczego-należy-sanityzować-nośniki-wymienne" "metody-niszczenia-według-nist-800-88-revision-1" "fizyczne-niszczenie" "clear-czyszczenie" "purge-głębokie-czyszczenie" >}}
 
 ## Czyszczenie (Clear), gruntowne usunięcie danych (Purge) i zniszczenie (Destroy)
 
@@ -29,6 +31,8 @@ Wersja 2 określa zasady wyboru metody i oceny skuteczności. Techniki właściw
 - **Płyta optyczna.** Jeśli żadna zatwierdzona technika logiczna nie zapewnia wymaganego poziomu ochrony, na przykład na płycie jednokrotnego zapisu CD, DVD lub Blu-ray, użyj zatwierdzonej techniki niszczenia nośników optycznych.
 
 Stosuj **kasowanie kryptograficzne** tylko wtedy, gdy wszystkie dane objęte procedurą są odpowiednio szyfrowane od początku lub od ostatniego skutecznego usunięcia danych. Procedura musi bezpiecznie usunąć wszystkie istotne kopie kluczy, również odzyskiwalne kopie zapasowe i kopie przechowywane w depozycie. Przed wyborem techniki potwierdź wiarygodność jej implementacji i zakres kluczy. Zobacz [wersję 2, sekcję 3.2](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-88r2.pdf).
+
+{{< section-alias "wnioski" >}}
 
 ## Zweryfikuj wykonanie, oceń wynik i udokumentuj postępowanie
 

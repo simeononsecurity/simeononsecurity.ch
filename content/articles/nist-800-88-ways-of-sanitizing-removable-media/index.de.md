@@ -1,7 +1,7 @@
 ---
 title: "NIST SP 800-88 Rev. 2: Leitfaden zur Datenträgerbereinigung"
 date: 2023-02-11
-lastmod: 2026-12-29
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Clear, Purge oder Destroy für HDDs, SSDs und wechselbare Flash-Speicher. Prüfen und dokumentieren Sie das Ergebnis."
@@ -12,6 +12,8 @@ coverCaption: ""
 ---
 
 Nach dem Löschen von Dateien oder einer Schnellformatierung lassen sich vertrauliche Daten auf manchen ausgemusterten Festplatten, SSDs und USB-Sticks wiederherstellen. Wie bereinigen Sie den Datenträger vor der Wiederverwendung oder Entsorgung? Wählen Sie je nach Speichertechnik, Schutzbedarf, Verbleib und internen Vorgaben **Clear, Purge oder Destroy**. [NIST SP 800-88 Rev. 2](https://csrc.nist.gov/pubs/sp/800/88/r2/final) löste Revision 1 im September 2025 ab.
+
+{{< section-alias "warum-sollten-sie-wechselbare-datenträger-bereinigen" "methoden-aus-nist-800-88-revision-1" "physische-zerstörung" "clear-löschen" "purge" >}}
 
 ## Logisches Löschen, Bereinigen und Vernichten
 
@@ -29,6 +31,8 @@ Rev. 2 beschreibt die Auswahl und Prüfung der Verfahren. Nutzen Sie für gerät
 - **Optischer Datenträger.** Erreicht kein zugelassenes logisches Verfahren das erforderliche Schutzniveau, etwa bei einer nur einmal beschreibbaren CD, DVD oder Blu-ray-Disc, verwenden Sie ein zugelassenes Vernichtungsverfahren für optische Medien.
 
 Nutzen Sie **kryptografisches Löschen** nur, wenn eine geeignete Verschlüsselung alle Zieldaten von Anfang an oder seit der letzten wirksamen Bereinigung geschützt hat und das Verfahren sämtliche relevanten Schlüsselkopien bereinigt, einschließlich wiederherstellbarer Sicherungen oder hinterlegter Kopien. Prüfen Sie die Vertrauenswürdigkeit der Implementierung und die erfassten Schlüssel. Siehe [Rev. 2, Abschnitt 3.2](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-88r2.pdf).
+
+{{< section-alias "schlussfolgerung" >}}
 
 ## Ausführung prüfen, Ergebnis bewerten und dokumentieren
 

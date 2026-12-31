@@ -3,7 +3,7 @@ title: "Docker पर Honeygain कैसे चलाएँ"
 draft: false
 toc: true
 date: 2023-06-01
-lastmod: 2026-12-29
+lastmod: 2026-12-31
 description: "Docker पर Honeygain चलाएँ। डिवाइस की सीमाएँ देखें, पंजीकरण की पुष्टि करें और साझाकरण बंद करें।"
 tags: ["Honeygain", "Docker", "इंटरनेट साझाकरण", "घरेलू कनेक्शन का IP पता", "बैंडविड्थ"]
 cover: "/img/cover/An_animated_illustration_depicting_a_person_connecting_their_internet.webp"
@@ -13,11 +13,15 @@ coverCaption: ""
 
 Honeygain आपका इंटरनेट कनेक्शन अपने ग्राहकों के साथ साझा करता है और पात्र ट्रैफ़िक के लिए आपके खाते में कमाई जमा करता है। कमाई आपके क्षेत्र की माँग पर निर्भर करती है। आधिकारिक Docker इमेज से एक कंटेनर शुरू करें, जाँचें कि Honeygain ने डिवाइस पंजीकृत किया है, और जब चाहें साझाकरण बंद करें। [Honeygain की कमाई क्यों बदलती है](https://support.honeygain.com/hc/en-us/articles/30688325839644-Why-do-my-earnings-change)
 
+{{< section-alias "honey-gain-इसटल-कर-अपन-इटरनट-सझ-करक-नषकरय-आय-कमए" "raspberry-pi-क-लए-वकलपक-नरदश" >}}
+
 ## समर्थित प्लेटफ़ॉर्म और डिवाइस की सीमाएँ
 
 Honeygain की आधिकारिक इमेज Linux कंटेनर में चलती है। `latest` टैग में `linux/amd64`, `linux/386`, `linux/arm64` और `linux/arm/v7` सूचीबद्ध हैं। इमेज डाउनलोड करने से पहले अपने Docker होस्ट की आर्किटेक्चर जाँचें। Windows या macOS पर Linux कंटेनर के साथ Docker Desktop इस्तेमाल करें। Raspberry Pi पर बोर्ड और इंस्टॉल किए गए ऑपरेटिंग सिस्टम, दोनों की आर्किटेक्चर जाँचें। [आधिकारिक इमेज](https://hub.docker.com/r/honeygain/honeygain) · [इमेज के प्रकाशित टैग](https://hub.docker.com/r/honeygain/honeygain/tags)
 
 Honeygain **हर सार्वजनिक IP पते पर एक डिवाइस से सक्रिय साझाकरण** और **एक खाते से एक समय में अधिकतम 10 डिवाइस से साझाकरण** की अनुमति देता है। एक ही कनेक्शन इस्तेमाल करने वाले ऐप और कंटेनर पर यही सीमा मिलकर लागू होती है। Honeygain उसी कनेक्शन पर चलाएँ जिसे साझा करने की आपको अनुमति है। [Honeygain पर डिवाइस की सीमाएँ](https://support.honeygain.com/hc/en-us/articles/30688346556956-How-many-devices-can-I-use-and-how-do-I-manage-them)
+
+{{< section-alias "honey-gain-खत-बनए" >}}
 
 ## Honeygain खाता बनाएँ
 
@@ -31,6 +35,8 @@ Linux पर Docker Engine इंस्टॉल करें या समर�
 docker pull honeygain/honeygain
 docker run --rm honeygain/honeygain -tou-get
 ```
+
+{{< section-alias "docker-कटनर-इसटल-कर" "वडय-टयटरयल" >}}
 
 ## कंटेनर शुरू करें
 
@@ -58,6 +64,8 @@ docker ps --filter 'name=^/honeygain$'
 ```bash
 docker logs --tail 50 honeygain
 ```
+
+{{< section-alias "नषकरष" >}}
 
 ## साझाकरण बंद करें
 

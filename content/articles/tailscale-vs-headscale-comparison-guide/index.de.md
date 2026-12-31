@@ -1,7 +1,7 @@
 ---
 title: "Tailscale im Vergleich mit Headscale"
 date: 2026-05-24
-lastmod: 2026-12-29
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Vergleichen Sie Tailscale und Headscale nach Hosting-Modell, Identitätsverwaltung, Funktionen, Kosten, Betrieb und Support, um ein passendes WireGuard-Mesh-VPN zu wählen."
@@ -64,6 +64,8 @@ ______
 | **Kosten** | Tarif- und gegebenenfalls Nutzungsgebühren | Hosting, Bandbreite und Arbeitszeit |
 
 ______
+
+{{< section-alias "geplante-funktionen-und-entwicklungsstand" "tailscale-roadmap-2026" "entwicklungsstand-von-headscale-2026" >}}
 
 ## Detaillierter Funktionsvergleich
 
@@ -128,6 +130,8 @@ ______
 
 ## Leistungsvergleich
 
+{{< section-alias "leistungsmessungen-unter-praxisbedingungen-2026" "durchsatztests-peer-to-peer" "latenztests" >}}
+
 ### Latenz und Durchsatz
 
 **Direkte Verbindungen** transportieren WireGuard-Daten unmittelbar zwischen den Geräten über UDP. Bei denselben Geräten, Client-Versionen und Netzwerkbedingungen lässt sich aus einem Wechsel des Koordinierungsservers allein kein Geschwindigkeitsunterschied ableiten. Die CPU-Leistung der Geräte, die Kapazität des Datenpfads und die Netzwerkbedingungen beeinflussen das Ergebnis. Direkte Pfade liefern meist geringere Latenz und höheren Durchsatz, da der Umweg über ein Relay entfällt. [Verbindungsarten in Tailscale](https://tailscale.com/docs/reference/connection-types)
@@ -135,6 +139,8 @@ ______
 **Weitergeleitete Verbindungen** übertragen dieselben Ende-zu-Ende-verschlüsselten Daten über ein weiteres Gerät. Die Tailscale-Clients verbinden sich üblicherweise zunächst über **DERP** und versuchen dann einen direkten UDP-Pfad. Schlägt die direkte Verbindung fehl, nutzen sie ein eingerichtetes und erreichbares **Peer Relay**, sofern eines verfügbar ist. Andernfalls bleiben sie bei DERP. Entfernung, verfügbare Bandbreite und Auslastung des Relays beeinflussen Latenz und Durchsatz. Headscale nutzt standardmäßig die DERP-Liste von Tailscale. Sie können ein integriertes Relay oder eigene Relays ergänzen. Wenn Sie alle anderen Relays entfernen, hängt der Ausweichpfad allein vom integrierten DERP-Server ab. [DERP-Konfiguration in Headscale](https://headscale.net/stable/ref/derp/)
 
 Führen Sie zum Vergleich Ihrer Datenpfade `tailscale ping <peer>` aus und prüfen Sie während der Übertragung `tailscale status`. Folgt auf eine anfängliche DERP-Antwort eine direkte Antwort, hat sich der Datenpfad geändert. Wiederholen Sie dieselbe Übertragung mit denselben Geräten und Client-Versionen in derselben Richtung. Erfassen Sie Umlaufzeit und Durchsatz für jeden bestätigten Pfad getrennt. Führen Sie auf beiden Geräten `tailscale netcheck` aus, wenn der Verkehr weiterhin über ein Relay läuft. [Tailscale-Kommandozeilenreferenz](https://tailscale.com/docs/reference/tailscale-cli)
+
+{{< section-alias "ressourcenverbrauch" >}}
 
 ### Skalierbarkeit
 
@@ -240,6 +246,8 @@ ______
 **Headscale.** Stoppen Sie vor einer Aktualisierung den Dienst und sichern Sie Datenbank und Konfiguration außerhalb des Hosts. Sichern Sie separat gespeicherte Richtliniendateien und Serverschlüssel sowie TLS- oder OIDC-Geheimnisse außerhalb der Standardverzeichnisse. Installieren Sie die stabilen Minor-Versionen in der dokumentierten Reihenfolge. Verwenden Sie jeweils das neueste Patch-Release und prüfen Sie die Versionshinweise auf Konfigurationsänderungen. Testen Sie die Wiederherstellung mit einem zusammengehörigen Datenbank- und Konfigurationsstand, bevor Sie sich auf die Sicherung verlassen. Prüfen Sie nach der Wiederherstellung Registrierung, Zugriffsregeln, Routen, DNS und eine Verbindung über ein Relay. [Headscale-Leitfaden zu Aktualisierung und Sicherung](https://headscale.net/stable/setup/upgrade/)
 
 Wenn du Headscale selbst betreibst, übe den Ausfall mit der [Anleitung zur Sicherung und Wiederherstellung von Headscale](/articles/headscale-backup-restore-drill/).
+
+**Überwachung.** Benenne eine zuständige Person, die die Erreichbarkeit der Steuerungsebene, den Ablauf der TLS-Zertifikate und fehlgeschlagene Sicherungen prüft. Sende Warnmeldungen über einen vom Headscale-Server unabhängigen Kanal. Halte den [Metrik-Endpunkt von Headscale](https://headscale.net/stable/ref/debug/) privat.
 
 ______
 

@@ -1,7 +1,7 @@
 ---
 title: "Fin del soporte de Dev Home y configuración de Dev Drive en Windows 11"
 date: 2023-06-15
-lastmod: 2026-12-29
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Microsoft dejó de dar soporte a Dev Home en mayo de 2025. Crea una unidad de desarrollo en Configuración de Windows 11."
@@ -12,6 +12,8 @@ coverCaption: ""
 ---
 
 Microsoft dejó de dar soporte a Dev Home en mayo de 2025. Dev Drive sigue disponible en Windows 11. Puedes crear una unidad de desarrollo desde **Configuración de Windows** sin instalar Dev Home.
+
+{{< section-alias "dev-drive-almacenamiento-mejorado-para-desarrolladores-de-windows" "características-principales-de-dev-drive" >}}
 
 ## Configurar Dev Drive en Windows 11
 
@@ -25,11 +27,15 @@ Si prefieres usar una partición física, elige **Cambiar el tamaño de un volum
 
 Si no aparece **Crear unidad de desarrollo**, busca actualizaciones de Windows y reinicia el equipo. Si tu organización administra el equipo, pregunta al administrador si la directiva permite usar Dev Drive.
 
+{{< section-alias "dev-home-el-centro-de-control-para-desarrolladores-de-windows" "características-principales-de-dev-home" >}}
+
 ## Para qué servía Dev Home
 
 Dev Home era un panel para desarrolladores de Windows. Sus widgets mostraban datos de CPU, GPU, memoria y red, además de actividad de GitHub. Sus herramientas de configuración permitían instalar aplicaciones, clonar repositorios, aplicar una configuración de WinGet y crear una unidad de desarrollo. El [vídeo de lanzamiento de 2023](https://www.youtube.com/watch?v=bC-60KNgLuE) presenta la antigua aplicación Dev Home.
 
 {{< youtube id="bC-60KNgLuE" >}}
+
+{{< section-alias "conclusión" >}}
 
 ## Referencias
 

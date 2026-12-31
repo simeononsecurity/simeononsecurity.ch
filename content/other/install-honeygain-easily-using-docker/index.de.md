@@ -3,7 +3,7 @@ title: "Honeygain mit Docker ausführen"
 draft: false
 toc: true
 date: 2023-06-01
-lastmod: 2026-12-29
+lastmod: 2026-12-31
 description: "Starte Honeygain mit Docker. Prüfe Gerätelimits und Registrierung und beende die Freigabe."
 tags: ["Honeygain", "Docker", "Internetfreigabe", "Privatanschluss-IP", "Bandbreite"]
 cover: "/img/cover/An_animated_illustration_depicting_a_person_connecting_their_internet.webp"
@@ -13,11 +13,15 @@ coverCaption: ""
 
 Honeygain gibt deine Internetverbindung für seine Kunden frei und schreibt deinem Konto eine Vergütung für anrechenbaren Datenverkehr gut. Der Ertrag hängt von der Nachfrage in deiner Region ab. Nutze das offizielle Docker-Image, um einen Container zu starten, die Geräteregistrierung zu prüfen und die Freigabe bei Bedarf zu beenden. [Warum die Honeygain-Erträge schwanken](https://support.honeygain.com/hc/en-us/articles/30688325839644-Why-do-my-earnings-change)
 
+{{< section-alias "installieren-sie-honey-gain-verdienen-sie-passives-einkommen-indem-sie-ihr-internet-teilen" "alternative-anleitungen-für-raspberry-pi" >}}
+
 ## Unterstützte Plattformen und Gerätelimits
 
 Das offizielle Honeygain-Image läuft als Linux-Container. Der Tag `latest` listet `linux/amd64`, `linux/386`, `linux/arm64` und `linux/arm/v7`. Prüfe die Architektur deines Docker-Hosts vor dem Herunterladen. Nutze unter Windows oder macOS Docker Desktop mit Linux-Containern. Prüfe bei einem Raspberry Pi sowohl die Platine als auch die Architektur des installierten Betriebssystems. [Offizielles Image](https://hub.docker.com/r/honeygain/honeygain) · [Veröffentlichte Image-Tags](https://hub.docker.com/r/honeygain/honeygain/tags)
 
 Honeygain erlaubt **ein aktiv freigebendes Gerät pro öffentlicher IP-Adresse** und **bis zu 10 gleichzeitig freigebende Geräte pro Konto**. Für Container und Apps am selben Anschluss gilt dasselbe Limit. Führe Honeygain nur an einem Anschluss aus, den du freigeben darfst. [Gerätelimits bei Honeygain](https://support.honeygain.com/hc/en-us/articles/30688346556956-How-many-devices-can-I-use-and-how-do-I-manage-them)
+
+{{< section-alias "erstellen-sie-ein-honey-gain-konto" >}}
 
 ## Honeygain-Konto erstellen
 
@@ -31,6 +35,8 @@ Installiere Docker Engine unter Linux oder Docker Desktop auf einem unterstützt
 docker pull honeygain/honeygain
 docker run --rm honeygain/honeygain -tou-get
 ```
+
+{{< section-alias "installieren-sie-den-docker-container" "video-tutorial" >}}
 
 ## Container starten
 
@@ -58,6 +64,8 @@ Prüfe, ob der Status `Up` (läuft) lautet. Melde dich beim Honeygain-Dashboard 
 ```bash
 docker logs --tail 50 honeygain
 ```
+
+{{< section-alias "schlussfolgerung" >}}
 
 ## Freigabe beenden
 

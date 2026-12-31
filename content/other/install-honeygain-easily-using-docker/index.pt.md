@@ -3,7 +3,7 @@ title: "Como executar o Honeygain com Docker"
 draft: false
 toc: true
 date: 2023-06-01
-lastmod: 2026-12-29
+lastmod: 2026-12-31
 description: "Execute o Honeygain com Docker. Confira os limites de dispositivos, confirme o cadastro e pare de compartilhar."
 tags: ["Honeygain", "Docker", "compartilhamento de internet", "IP residencial", "largura de banda"]
 cover: "/img/cover/An_animated_illustration_depicting_a_person_connecting_their_internet.webp"
@@ -13,11 +13,15 @@ coverCaption: ""
 
 O Honeygain compartilha sua conexão de internet com os clientes do serviço e credita na sua conta o valor correspondente ao tráfego elegível. Os ganhos variam conforme a demanda na sua região. Use a imagem oficial do Docker para iniciar um único contêiner, verificar se o Honeygain cadastrou o dispositivo e parar de compartilhar a conexão quando quiser. [Por que os ganhos no Honeygain variam](https://support.honeygain.com/hc/en-us/articles/30688325839644-Why-do-my-earnings-change)
 
+{{< section-alias "instale-honey-gain-ganhe-renda-passiva-compartilhando-sua-internet" "instruções-alternativas-para-raspberry-pi" >}}
+
 ## Plataformas compatíveis e limites de dispositivos
 
 A imagem oficial do Honeygain roda em contêineres Linux. A etiqueta `latest` lista `linux/amd64`, `linux/386`, `linux/arm64` e `linux/arm/v7`. Confira a arquitetura da máquina que executa o Docker antes de baixar a imagem. No Windows ou macOS, use o Docker Desktop com contêineres Linux. No Raspberry Pi, confira a arquitetura do sistema operacional instalado e a da placa. [Imagem oficial](https://hub.docker.com/r/honeygain/honeygain) · [Etiquetas publicadas da imagem](https://hub.docker.com/r/honeygain/honeygain/tags)
 
 O Honeygain permite **um dispositivo compartilhando a conexão por endereço IP público** e **até 10 dispositivos compartilhando a conexão ao mesmo tempo por conta**. Contêineres e aplicativos na mesma conexão estão sujeitos ao mesmo limite. Execute o Honeygain apenas em uma conexão que você tem autorização para compartilhar. [Limites de dispositivos do Honeygain](https://support.honeygain.com/hc/en-us/articles/30688346556956-How-many-devices-can-I-use-and-how-do-I-manage-them)
+
+{{< section-alias "crie-uma-conta-no-honey-gain" >}}
 
 ## Crie uma conta no Honeygain
 
@@ -31,6 +35,8 @@ Instale o Docker Engine no Linux ou o Docker Desktop em uma máquina compatível
 docker pull honeygain/honeygain
 docker run --rm honeygain/honeygain -tou-get
 ```
+
+{{< section-alias "instale-o-container-docker" "tutorial-em-vídeo" >}}
 
 ## Inicie o contêiner
 
@@ -58,6 +64,8 @@ Verifique se o estado `Up` (em execução) aparece. Entre no painel do Honeygain
 ```bash
 docker logs --tail 50 honeygain
 ```
+
+{{< section-alias "conclusão" >}}
 
 ## Pare de compartilhar a conexão
 

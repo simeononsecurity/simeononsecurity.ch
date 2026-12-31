@@ -1,7 +1,7 @@
 ---
 title: "Tailscale em comparação com Headscale"
 date: 2026-05-24
-lastmod: 2026-12-29
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Compare o Tailscale e o Headscale quanto ao alojamento, à gestão de identidades, às funcionalidades, aos custos, à operação e ao suporte para escolher uma VPN em malha WireGuard adequada às suas necessidades."
@@ -64,6 +64,8 @@ ______
 | **Custos** | Preço do plano e encargos de utilização, quando aplicáveis | Alojamento, largura de banda e tempo da equipa |
 
 ______
+
+{{< section-alias "roteiro-e-desenvolvimento-futuro" "roteiro-do-tailscale-2026" "estado-do-headscale-2026" >}}
 
 ## Comparação detalhada de funcionalidades
 
@@ -128,6 +130,8 @@ ______
 
 ## Comparação de desempenho
 
+{{< section-alias "testes-de-desempenho-em-condições-reais-2026" "testes-de-débito-entre-pares" "testes-de-latência" >}}
+
 ### Latência e débito
 
 As **ligações diretas** transportam o tráfego WireGuard entre pares por UDP. Com os mesmos dispositivos, versões do cliente e condições de rede, a troca do servidor de coordenação por si só não permite prever uma diferença de velocidade. O processador dos dispositivos, a capacidade do percurso e as condições da rede influenciam o resultado. Os percursos diretos costumam ter menor latência e maior débito, pois evitam a passagem pelo retransmissor. [Tipos de ligação no Tailscale](https://tailscale.com/docs/reference/connection-types)
@@ -135,6 +139,8 @@ As **ligações diretas** transportam o tráfego WireGuard entre pares por UDP. 
 As **ligações por retransmissão** transportam o mesmo tráfego cifrado de ponta a ponta através de outro dispositivo. Os clientes Tailscale começam normalmente por **DERP** e depois tentam uma ligação direta por UDP. Se falhar, usam um **Peer Relay** configurado e acessível, quando disponível. Caso contrário, continuam a usar DERP. A distância, a largura de banda disponível e a carga do retransmissor afetam a latência e o débito. O Headscale usa o mapa DERP do Tailscale por predefinição. Também pode adicionar retransmissores integrados ou personalizados. Se remover todos os outros retransmissores, um único servidor DERP integrado torna-se um ponto único de falha. [Configuração DERP no Headscale](https://headscale.net/stable/ref/derp/)
 
 Para comparar os percursos, execute `tailscale ping <peer>` e consulte `tailscale status` durante a transferência. Uma resposta inicial por DERP seguida de uma resposta direta indica uma mudança de percurso. Repita a mesma transferência com os mesmos dispositivos, versões do cliente e sentido. Registe separadamente o tempo de ida e volta e o débito de cada percurso confirmado. Se o tráfego continuar a passar por um retransmissor, execute `tailscale netcheck` nos dois dispositivos. [Referência da linha de comandos do Tailscale](https://tailscale.com/docs/reference/tailscale-cli)
+
+{{< section-alias "utilização-de-recursos" >}}
 
 ### Escalabilidade
 
@@ -240,6 +246,8 @@ ______
 **Headscale.** Antes de atualizar, pare o serviço e guarde uma cópia da base de dados e da configuração fora do servidor. Inclua os ficheiros de políticas e as chaves do servidor guardados separadamente, bem como os segredos TLS ou OIDC fora dos diretórios habituais. Siga a ordem documentada das versões menores estáveis, use a correção mais recente de cada uma e consulte as notas de versão para identificar alterações na configuração. Teste o restauro de um estado coerente da base de dados e da configuração antes de depender da cópia. Após a recuperação, verifique o registo, as regras de acesso, as rotas, o DNS e uma ligação por retransmissão. [Guia de atualização e cópias de segurança do Headscale](https://headscale.net/stable/setup/upgrade/)
 
 Se gerir o plano de controlo, faça o [exercício de cópia de segurança e restauro do Headscale num servidor de substituição](/articles/headscale-backup-restore-drill/).
+
+**Monitoramento.** Designe uma pessoa para verificar a disponibilidade do plano de controle, a validade dos certificados TLS e falhas nos backups. Envie alertas por um canal independente do servidor Headscale. Mantenha privado o [endpoint de métricas do Headscale](https://headscale.net/stable/ref/debug/).
 
 ______
 

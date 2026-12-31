@@ -1,7 +1,7 @@
 ---
 title: "Tailscale vs Headscale"
 date: 2026-05-24
-lastmod: 2026-12-29
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Compare Tailscale and Headscale by hosting model, identity, features, cost, operations, and support to choose a WireGuard mesh VPN for your needs."
@@ -64,6 +64,8 @@ ______
 | **Costs** | Plan and usage charges, where applicable | Hosting, bandwidth, and staff time |
 
 ______
+
+{{< section-alias "future-roadmap-and-development" "tailscale-roadmap-2026" "headscale-status-2026" >}}
 
 ## Detailed Feature Comparison
 
@@ -128,6 +130,8 @@ ______
 
 ## Performance Comparison
 
+{{< section-alias "real-world-performance-benchmarks-2026" "throughput-tests-peer-to-peer" "latency-tests" >}}
+
 ### Latency and Throughput
 
 **Direct connections** carry WireGuard traffic peer to peer over UDP. With the same endpoints, client versions, and network conditions, a change of coordination server alone gives no basis for predicting a speed difference. Endpoint CPU, path capacity, and network conditions still affect the result. Direct paths usually have lower latency and higher throughput because they avoid the relay hop. [Tailscale connection types](https://tailscale.com/docs/reference/connection-types)
@@ -135,6 +139,8 @@ ______
 **Relayed connections** carry the same end-to-end encrypted traffic through another device. Tailscale clients normally start on **DERP**, then try a direct UDP path. If direct connectivity fails, they use a reachable, configured **Peer Relay** when available. Otherwise, they stay on DERP. Distance, available bandwidth, and relay load affect latency and throughput. Headscale uses Tailscale's DERP map by default. You also have the option to add embedded or custom relays. If you remove all other relays, a single embedded DERP server is a single point of failure. [Headscale DERP configuration](https://headscale.net/stable/ref/derp/)
 
 To compare your own paths, run `tailscale ping <peer>` and check `tailscale status` during the transfer. An initial DERP reply followed by a direct reply indicates a path change. Repeat the same transfer with the same endpoints, client versions, and direction. Record round-trip time and throughput for each confirmed path separately. Use `tailscale netcheck` on both endpoints if traffic stays relayed. [Tailscale CLI reference](https://tailscale.com/docs/reference/tailscale-cli)
+
+{{< section-alias "resource-usage" >}}
 
 ### Scalability
 
@@ -240,6 +246,8 @@ ______
 **Headscale.** Before an upgrade, stop the service and make an off-host backup of the database and configuration. Include separately stored policy files, server keys, and any TLS or OIDC secrets outside the standard directories. Follow the documented stable minor releases in order, use the latest patch of each, and check release notes for configuration changes. Test restoring matching database and configuration state before relying on the backup. After recovery, verify enrollment, access rules, routes, DNS, and a relayed connection. [Headscale upgrade and backup guide](https://headscale.net/stable/setup/upgrade/)
 
 For a SQLite deployment, run the [Headscale backup and restore drill](/articles/headscale-backup-restore-drill/) before you need to recover the control plane.
+
+**Monitoring.** Assign an operator to check control-plane reachability, TLS certificate expiry, and failed backups. Send alerts through a channel independent of the Headscale server. Keep the [Headscale metrics endpoint](https://headscale.net/stable/ref/debug/) private.
 
 ______
 

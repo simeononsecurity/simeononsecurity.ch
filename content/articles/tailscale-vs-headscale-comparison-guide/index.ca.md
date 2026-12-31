@@ -1,7 +1,7 @@
 ---
 title: "Comparació entre Tailscale i Headscale"
 date: 2026-05-24
-lastmod: 2026-12-29
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Compara Tailscale i Headscale segons el model d'allotjament, la identitat, les funcions, el cost, les operacions i l'assistència per triar una VPN de malla basada en WireGuard que s'adapti a les teves necessitats."
@@ -64,6 +64,8 @@ ______
 | **Costos** | Quotes del pla i càrrecs per ús, si escau | Allotjament, amplada de banda i temps del personal |
 
 ______
+
+{{< section-alias "full-de-ruta-i-desenvolupament-futur" "full-de-ruta-de-tailscale-2026" "estat-de-headscale-2026" >}}
 
 ## Comparació detallada de funcions
 
@@ -128,6 +130,8 @@ ______
 
 ## Comparació del rendiment
 
+{{< section-alias "proves-de-rendiment-en-condicions-reals-2026" "proves-de-taxa-de-transferència-entre-iguals" "proves-de-latència" >}}
+
 ### Latència i taxa de transferència
 
 Les **connexions directes** transporten trànsit WireGuard entre iguals per UDP. Amb els mateixos dispositius finals, versions del client i condicions de xarxa, un canvi de servidor de coordinació per si sol no permet predir una diferència de velocitat. La CPU dels dispositius finals, la capacitat del camí i les condicions de xarxa també influeixen en el resultat. Els camins directes solen oferir menys latència i més cabal perquè eviten el pas pel relé. [Tipus de connexió de Tailscale](https://tailscale.com/docs/reference/connection-types)
@@ -135,6 +139,8 @@ Les **connexions directes** transporten trànsit WireGuard entre iguals per UDP.
 Les **connexions amb repetidor** transporten el mateix trànsit xifrat d'extrem a extrem a través d'un altre dispositiu. Els clients de Tailscale normalment comencen amb **DERP** i després proven un camí directe per UDP. Si la connexió directa falla, fan servir un **Peer Relay** configurat i accessible, si n'hi ha cap de disponible. Si no, continuen fent servir DERP. La distància, l'amplada de banda disponible i la càrrega del repetidor influeixen en la latència i la taxa de transferència. Headscale fa servir per defecte el mapa DERP de Tailscale. També pots afegir repetidors integrats o personalitzats. Si elimines tots els altres repetidors, un únic servidor DERP integrat es converteix en un punt únic de fallada. [Configuració de DERP a Headscale](https://headscale.net/stable/ref/derp/)
 
 Per comparar els teus camins de xarxa, executa `tailscale ping <peer>` i consulta `tailscale status` durant la transferència. Una resposta inicial per DERP seguida d'una resposta directa indica un canvi de camí. Repeteix la mateixa transferència amb els mateixos dispositius finals, versions del client i sentit de transferència. Registra el temps d'anada i tornada i la taxa de transferència per separat per a cada camí confirmat. Executa `tailscale netcheck` als dos dispositius finals si el trànsit continua passant per un repetidor. [Referència de la línia d'ordres de Tailscale](https://tailscale.com/docs/reference/tailscale-cli)
+
+{{< section-alias "ús-de-recursos" >}}
 
 ### Escalabilitat
 
@@ -240,6 +246,8 @@ ______
 **Headscale.** Abans d'actualitzar, atura el servei i desa una còpia de seguretat de la base de dades i la configuració en un altre equip. Inclou els fitxers de política que es desen per separat, les claus del servidor i els secrets TLS o OIDC que tinguis fora dels directoris estàndard. Passa per les versions menors estables en l'ordre documentat, fes servir l'última revisió de cada versió i consulta les notes de versió per saber si hi ha canvis de configuració. Prova de restaurar conjuntament la base de dades i la configuració corresponent abans de confiar en la còpia. Després de la recuperació, comprova el registre de dispositius, les regles d'accés, les rutes, el DNS i una connexió amb repetidor. [Guia d'actualització i còpies de seguretat de Headscale](https://headscale.net/stable/setup/upgrade/)
 
 Si t'encarregues del pla de control, practica la [còpia de seguretat i la restauració de Headscale en un servidor de substitució](/articles/headscale-backup-restore-drill/).
+
+**Monitoratge.** Assigna a una persona la comprovació de l'accessibilitat del pla de control, la caducitat dels certificats TLS i les còpies de seguretat fallides. Envia els avisos per un canal independent del servidor Headscale. Mantén en privat el [punt d'accés a les mètriques de Headscale](https://headscale.net/stable/ref/debug/).
 
 ______
 

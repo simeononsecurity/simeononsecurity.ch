@@ -1,7 +1,7 @@
 ---
 title: "NIST SP 800-88 rév. 2 : guide d’assainissement des supports"
 date: 2023-02-11
-lastmod: 2026-12-29
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Choisissez Clear, Purge ou Destroy pour les HDD, SSD et supports flash amovibles. Vérifiez et consignez le résultat."
@@ -12,6 +12,8 @@ coverCaption: ""
 ---
 
 Une suppression ordinaire ou un formatage rapide laisse parfois des fichiers sensibles récupérables sur les disques durs, les SSD et les clés USB mis hors service. Comment assainir votre support avant de le réutiliser ou de le mettre au rebut ? Choisissez **Clear, Purge ou Destroy** selon la technologie, la sensibilité des données, la destination du support et les règles de votre organisation. La publication [NIST SP 800-88 rév. 2](https://csrc.nist.gov/pubs/sp/800/88/r2/final) a remplacé la révision 1 en septembre 2025.
+
+{{< section-alias "pourquoi-assainir-les-supports-amovibles-" "méthodes-de-destruction-de-nist-800-88-revision-1" "destruction-physique" "clear-effacement" "purge" >}}
 
 ## Effacement logique, purge et destruction
 
@@ -29,6 +31,8 @@ La rév. 2 définit le cadre de décision et d’assurance. Pour les techniques 
 - **Disque optique.** Si aucune technique logique approuvée n’atteint le niveau de protection exigé, par exemple pour un CD, un DVD ou un disque Blu-ray enregistrable une seule fois, choisissez un procédé approuvé de destruction des disques optiques.
 
 Recourez à l’**effacement cryptographique** uniquement si un chiffrement adéquat a protégé toutes les données visées dès le départ ou depuis le dernier assainissement efficace, et si le procédé assainit toutes les copies de clés pertinentes, y compris les sauvegardes récupérables et les copies sous séquestre. Vérifiez les garanties de l’implémentation et la couverture des clés. Voir [rév. 2, section 3.2](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-88r2.pdf).
+
+{{< section-alias "conclusion" >}}
 
 ## Vérifier, valider et consigner
 

@@ -3,7 +3,7 @@ title: "How to Run Honeygain with Docker"
 draft: false
 toc: true
 date: 2023-06-01
-lastmod: 2026-12-29
+lastmod: 2026-12-31
 description: "Run Honeygain in Docker. Check device limits, confirm registration, and stop sharing."
 tags: ["Honeygain", "Docker", "internet sharing", "residential IP", "bandwidth"]
 cover: "/img/cover/An_animated_illustration_depicting_a_person_connecting_their_internet.webp"
@@ -13,11 +13,15 @@ coverCaption: ""
 
 Honeygain shares your internet connection with its customers and credits your account for eligible traffic. Earnings vary with demand in your region. Use the official Docker image to start one container, check that Honeygain registered the device, and stop sharing when you choose. [Why Honeygain earnings change](https://support.honeygain.com/hc/en-us/articles/30688325839644-Why-do-my-earnings-change)
 
+{{< section-alias "install-honey-gain-earn-passive-income-by-sharing-your-internet" "alternate-instructions-for-raspberry-pi" >}}
+
 ## Supported platforms and device limits
 
 Honeygain's official image runs Linux containers. The `latest` tag lists `linux/amd64`, `linux/386`, `linux/arm64`, and `linux/arm/v7`. Check your Docker host's architecture before pulling the image. On Windows or macOS, use Docker Desktop with Linux containers. On a Raspberry Pi, check the installed OS architecture as well as the board. [Official image](https://hub.docker.com/r/honeygain/honeygain) · [Published image tags](https://hub.docker.com/r/honeygain/honeygain/tags)
 
 Honeygain allows **one active sharing device per public IP address** and **up to 10 devices sharing at once per account**. Containers and apps on the same connection share the same limit. Run Honeygain only on a connection you have permission to share. [Honeygain device limits](https://support.honeygain.com/hc/en-us/articles/30688346556956-How-many-devices-can-I-use-and-how-do-I-manage-them)
+
+{{< section-alias "create-a-honey-gain-account" >}}
 
 ## Create a Honeygain account
 
@@ -31,6 +35,8 @@ Install Docker Engine on Linux or Docker Desktop on a supported Windows or macOS
 docker pull honeygain/honeygain
 docker run --rm honeygain/honeygain -tou-get
 ```
+
+{{< section-alias "install-the-docker-container" "video-tutorial" >}}
 
 ## Start the container
 
@@ -58,6 +64,8 @@ Check for an `Up` status. Sign in to the Honeygain dashboard and look for the na
 ```bash
 docker logs --tail 50 honeygain
 ```
+
+{{< section-alias "conclusion" >}}
 
 ## Stop sharing
 

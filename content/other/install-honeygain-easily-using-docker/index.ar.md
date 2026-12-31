@@ -3,7 +3,7 @@ title: "كيفية تشغيل Honeygain باستخدام Docker"
 draft: false
 toc: true
 date: 2023-06-01
-lastmod: 2026-12-29
+lastmod: 2026-12-31
 description: "شغّل Honeygain باستخدام Docker. راجع حدود الأجهزة وتحقق من التسجيل وأوقف المشاركة."
 tags: ["Honeygain", "Docker", "مشاركة اتصال الإنترنت", "عنوان IP سكني", "عرض النطاق الترددي"]
 cover: "/img/cover/An_animated_illustration_depicting_a_person_connecting_their_internet.webp"
@@ -13,11 +13,15 @@ coverCaption: ""
 
 يشارك Honeygain اتصالك بالإنترنت مع عملائه ويضيف رصيدًا إلى حسابك مقابل حركة البيانات المؤهلة. تتغير الأرباح تبعًا للطلب في منطقتك. استخدم صورة Docker الرسمية لتشغيل حاوية واحدة، وتحقق من تسجيل جهازك في Honeygain، وأوقف المشاركة متى شئت. [لماذا تتغير أرباح Honeygain](https://support.honeygain.com/hc/en-us/articles/30688325839644-Why-do-my-earnings-change)
 
+{{< section-alias "قم-بتثبيت-honey-gain-اكسب-دخلا-سلبيا-بمشاركة-الإنترنت-الخاص-بك" "تعليمات-بديلة-لـ-raspberry-pi" >}}
+
 ## المنصات المدعومة وحدود الأجهزة
 
 تعمل صورة Honeygain الرسمية في حاويات Linux. يسرد الوسم `latest` المعماريات `linux/amd64` و`linux/386` و`linux/arm64` و`linux/arm/v7`. تحقّق من معمارية المضيف الذي يشغّل Docker قبل سحب الصورة. على Windows أو macOS، استخدم Docker Desktop مع حاويات Linux. على Raspberry Pi، تحقّق من معمارية نظام التشغيل المثبّت إلى جانب معمارية اللوحة. [الصورة الرسمية](https://hub.docker.com/r/honeygain/honeygain) · [وسوم الصورة المنشورة](https://hub.docker.com/r/honeygain/honeygain/tags)
 
 يسمح Honeygain بـ **جهاز واحد يشارك بنشاط لكل عنوان IP عام** و**بما يصل إلى 10 أجهزة تشارك في الوقت نفسه لكل حساب**. يسري الحد نفسه على الحاويات والتطبيقات التي تستخدم الاتصال نفسه. شغّل Honeygain على اتصال لديك إذن بمشاركته فقط. [حدود الأجهزة في Honeygain](https://support.honeygain.com/hc/en-us/articles/30688346556956-How-many-devices-can-I-use-and-how-do-I-manage-them)
+
+{{< section-alias "أنشئ-حساب-honey-gain" >}}
 
 ## إنشاء حساب Honeygain
 
@@ -31,6 +35,8 @@ coverCaption: ""
 docker pull honeygain/honeygain
 docker run --rm honeygain/honeygain -tou-get
 ```
+
+{{< section-alias "تثبيت-الحاوية-docker" "فيديو-تعليمي" >}}
 
 ## تشغيل الحاوية
 
@@ -58,6 +64,8 @@ docker ps --filter 'name=^/honeygain$'
 ```bash
 docker logs --tail 50 honeygain
 ```
+
+{{< section-alias "الخلاصة" >}}
 
 ## إيقاف المشاركة
 

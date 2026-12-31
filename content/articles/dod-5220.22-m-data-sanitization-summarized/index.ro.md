@@ -1,7 +1,7 @@
 ---
 title: "Suprascrierea DoD 5220.22-M și metodele actuale de sanitizare a suporturilor"
 date: 2023-02-12
-lastmod: 2026-12-29
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Ce însemna suprascrierea DoD 5220.22-M și cum să alegi și să verifici o metodă actuală de sanitizare a suporturilor."
@@ -13,11 +13,15 @@ coverCaption: ""
 
 Instrumentul de ștergere a discurilor oferă un profil **DoD 5220.22-M**. Este potrivit înainte de a elibera o unitate scoasă din uz? Denumirea indică un profil istoric de suprascriere. Alege tehnica în funcție de dispozitiv, sensibilitatea datelor, destinație și regulile aplicabile suportului. [NIST SP 800-88 Rev. 2](https://csrc.nist.gov/pubs/sp/800/88/r2/final) descrie cadrul actual pentru sanitizarea suporturilor.
 
+{{< section-alias "ce-este-specificația-dod-522022-m" "de-ce-este-importantă-specificația-dod-522022-m" >}}
+
 ## Ce însemna denumirea istorică
 
 DoD 5220.22-M era **manualul de operare al programului național de securitate industrială al Statelor Unite (NISPOM)**. Un tabel mai vechi de ștergere și sanitizare prevedea o secvență de suprascriere pentru discurile magnetice eligibile. Secvența scria un caracter, complementul acestuia și un caracter aleatoriu, apoi verifica rezultatul. Tabelul interzicea această metodă pentru suporturile cu informații încadrate la nivelul american Top Secret. Consultă [tabelul istoric NISPOM, metoda d](https://allegrosupport.com/products/d522022m.pdf).
 
 Departamentul Apărării al Statelor Unite a eliminat specificațiile de suprascriere din manual în 2006. [Norma NISPOM, 32 CFR partea 117](https://www.ecfr.gov/current/title-32/subtitle-A/chapter-I/subchapter-D/part-117) reglementează în prezent protecția informațiilor clasificate în programul național de securitate industrială. Pentru suporturile clasificate vizate de normă, respectă cerințele contractuale aplicabile și îndrumările autorității de securitate competente. Consultă secțiunile 117.15(g) și 117.18 și [NIST Rev. 2, secțiunea 3.1.1, nota de subsol 5](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-88r2.pdf).
+
+{{< section-alias "implementarea-specificației-dod-522022-m" "cum-este-folosită-specificația-dod-522022-m" "exemple-de-software-de-sanitizare-a-datelor-conform-dod-522022-m" >}}
 
 ## Alege o metodă și un instrument actuale
 
@@ -26,6 +30,8 @@ Departamentul Apărării al Statelor Unite a eliminat specificațiile de suprasc
 - **Dovezi produse de instrument.** Verifică modelul exact și interfața, zonele acoperite, erorile raportate și înregistrările generate. Un profil de la producător sau numărul de treceri nu demonstrează singur conformitatea ori eficiența sanitizării.
 
 [Ghidul NIST Rev. 2 privind sanitizarea suporturilor](/articles/nist-800-88-ways-of-sanitizing-removable-media/) explică alegerea între Clear (ștergere), Purge (purjare) și Destroy (distrugere), cerințele prealabile pentru ștergerea criptografică și standardele pentru dispozitive la care trimite revizia 2.
+
+{{< section-alias "conformitatea-cu-specificația-dod-522022-m" "concluzie" >}}
 
 ## Verifică rezultatul înainte de eliberarea suportului
 

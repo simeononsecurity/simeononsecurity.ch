@@ -1,7 +1,7 @@
 ---
 title: "Tailscale 与 Headscale 对比"
 date: 2026-05-24
-lastmod: 2026-12-29
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "从托管模式、身份管理、功能、成本、运维和支持等方面比较 Tailscale 与 Headscale，帮助你选择符合需求的 WireGuard 网状 VPN。"
@@ -64,6 +64,8 @@ ______
 | **成本** | 按适用方案和用量收费 | 托管费、带宽费和人员工时 |
 
 ______
+
+{{< section-alias "未来路线图和开发进展" "tailscale-路线图2026-年" "headscale-开发进展2026-年" >}}
 
 ## 功能详解与对比
 
@@ -128,6 +130,8 @@ ______
 
 ## 性能对比
 
+{{< section-alias "实测性能基准2026-年" "吞吐量测试点对点" "延迟测试" >}}
+
 ### 延迟与吞吐量
 
 **直连**通过 UDP 在对等节点之间传输 WireGuard 流量。当端点、客户端版本和网络条件相同时，仅更换协调服务器不足以判断速度是否会变化。端点 CPU、路径容量和网络条件仍会影响结果。直连路径省去了中继这一跳，通常延迟更低，吞吐量更高。 [Tailscale 连接类型](https://tailscale.com/docs/reference/connection-types)
@@ -135,6 +139,8 @@ ______
 **中继连接**通过另一台设备传输同样经过端到端加密的流量。Tailscale 客户端通常先通过 **DERP** 建立连接，再尝试通过 UDP 直连。如果直连失败，且有已配置并可访问的 **Peer Relay**，客户端就会使用该中继。没有可用的 Peer Relay 时，客户端继续使用 DERP。距离、可用带宽和中继负载都会影响延迟和吞吐量。Headscale 默认使用 Tailscale 的 DERP 服务器列表，也可以添加内置或自定义中继。如果移除其他所有中继，唯一的内置 DERP 服务器就会成为单点故障。[Headscale DERP 配置](https://headscale.net/stable/ref/derp/)
 
 要比较自己的网络路径，请运行 `tailscale ping <peer>`，并在传输期间检查 `tailscale status`。如果先收到 DERP 回复，随后收到直连回复，则表示路径已发生切换。使用相同的端点、客户端版本和传输方向重复同一传输。分别记录各条已确认路径的往返时间和吞吐量。如果流量始终通过中继，请在两个端点上运行 `tailscale netcheck`。[Tailscale 命令行参考](https://tailscale.com/docs/reference/tailscale-cli)
+
+{{< section-alias "资源占用" >}}
 
 ### 可扩展性
 
@@ -240,6 +246,8 @@ ______
 **Headscale。** 升级前，停止服务，并将数据库和配置备份到其他主机。把单独存放的策略文件、服务器密钥，以及存放在标准目录之外的 TLS 或 OIDC 机密一并备份。按文档所列顺序升级各个稳定次版本，使用每个次版本的最新补丁，并查阅发行说明中的配置变更。依赖备份之前，测试能否恢复相互匹配的数据库与配置。恢复后，验证设备注册、访问规则、路由、DNS，以及一条中继连接。[Headscale 升级和备份指南](https://headscale.net/stable/setup/upgrade/)
 
 如果你负责运营控制平面，请演练如何[备份 Headscale 并在替换主机上恢复](/articles/headscale-backup-restore-drill/)。
+
+**监控。** 指定负责人检查控制平面是否可达、TLS 证书是否即将到期，以及备份是否失败。通过独立于 Headscale 服务器的渠道发送告警。[Headscale 指标端点](https://headscale.net/stable/ref/debug/)仅供内部访问。
 
 ______
 

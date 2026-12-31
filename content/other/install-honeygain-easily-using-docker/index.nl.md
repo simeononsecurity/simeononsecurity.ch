@@ -3,7 +3,7 @@ title: "Honeygain draaien met Docker"
 draft: false
 toc: true
 date: 2023-06-01
-lastmod: 2026-12-29
+lastmod: 2026-12-31
 description: "Draai Honeygain in Docker. Controleer de apparaatlimieten en registratie en stop met delen."
 tags: ["Honeygain", "Docker", "internet delen", "residentieel IP-adres", "bandbreedte"]
 cover: "/img/cover/An_animated_illustration_depicting_a_person_connecting_their_internet.webp"
@@ -13,11 +13,15 @@ coverCaption: ""
 
 Honeygain deelt je internetverbinding met zijn klanten en schrijft tegoed bij voor verkeer dat meetelt. Je opbrengst hangt af van de vraag in je regio. Gebruik de officiële Docker-image om één container te starten, de registratie van het apparaat te controleren en het delen te stoppen wanneer je wilt. [Waarom je opbrengst bij Honeygain varieert](https://support.honeygain.com/hc/en-us/articles/30688325839644-Why-do-my-earnings-change)
 
+{{< section-alias "installeer-honey-gain-verdien-passief-inkomen-door-uw-internet-te-delen" "alternatieve-instructies-voor-raspberry-pi" >}}
+
 ## Ondersteunde platforms en apparaatlimieten
 
 De officiële Honeygain-image draait als Linux-container. De tag `latest` vermeldt `linux/amd64`, `linux/386`, `linux/arm64` en `linux/arm/v7`. Controleer de architectuur van je Docker-host voordat je de image ophaalt. Gebruik op Windows of macOS Docker Desktop met Linux-containers. Controleer op een Raspberry Pi zowel het model van het bord als de architectuur van het geïnstalleerde besturingssysteem. [Officiële image](https://hub.docker.com/r/honeygain/honeygain) · [Gepubliceerde imagetags](https://hub.docker.com/r/honeygain/honeygain/tags)
 
 Honeygain staat **één actief delend apparaat per openbaar IP-adres** en **maximaal 10 gelijktijdig delende apparaten per account** toe. Containers en apps op dezelfde verbinding vallen onder dezelfde limiet. Gebruik Honeygain alleen op een verbinding die je mag delen. [Apparaatlimieten van Honeygain](https://support.honeygain.com/hc/en-us/articles/30688346556956-How-many-devices-can-I-use-and-how-do-I-manage-them)
+
+{{< section-alias "maak-een-honey-gain-account-aan" >}}
 
 ## Maak een Honeygain-account aan
 
@@ -31,6 +35,8 @@ Installeer Docker Engine op Linux of Docker Desktop op een ondersteunde Windows-
 docker pull honeygain/honeygain
 docker run --rm honeygain/honeygain -tou-get
 ```
+
+{{< section-alias "installeer-de-docker-container" "docker-installeren" "video-tutorial" >}}
 
 ## Start de container
 
@@ -58,6 +64,8 @@ Controleer of de status `Up` (draait) is. Meld je aan bij het Honeygain-dashboar
 ```bash
 docker logs --tail 50 honeygain
 ```
+
+{{< section-alias "conclusie" >}}
 
 ## Stop met delen
 

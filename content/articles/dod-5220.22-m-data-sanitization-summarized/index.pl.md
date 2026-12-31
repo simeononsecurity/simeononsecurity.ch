@@ -1,7 +1,7 @@
 ---
 title: "Nadpisywanie DoD 5220.22-M i obecne metody oczyszczania nośników"
 date: 2023-02-12
-lastmod: 2026-12-29
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Co oznaczał profil DoD 5220.22-M i jak wybrać oraz zweryfikować aktualną metodę oczyszczania nośników."
@@ -13,11 +13,15 @@ coverCaption: ""
 
 Program do kasowania dysków oferuje profil **DoD 5220.22-M**. Czy warto go użyć przed przekazaniem wycofanego dysku? Ta nazwa oznacza dawny profil nadpisywania. Dobierz technikę do urządzenia, wrażliwości danych, dalszego przeznaczenia nośnika i obowiązujących wymagań. [NIST SP 800-88 Rev. 2](https://csrc.nist.gov/pubs/sp/800/88/r2/final) przedstawia aktualne zasady oczyszczania nośników.
 
+{{< section-alias "czym-jest-specyfikacja-dod-522022-m" "dlaczego-specyfikacja-dod-522022-m-jest-ważna" >}}
+
 ## Co oznaczała historyczna nazwa
 
 DoD 5220.22-M był **podręcznikiem operacyjnym amerykańskiego krajowego programu bezpieczeństwa przemysłowego (NISPOM)**. Dawna tabela kasowania i oczyszczania określała kolejność nadpisywania dla objętych nią dysków magnetycznych. Polegała ona na zapisaniu znaku, jego dopełnienia i losowego znaku, po czym weryfikowano wynik. Tabela zabraniała oczyszczania w ten sposób nośników z informacjami o klauzuli „ściśle tajne”. Zobacz [historyczną tabelę NISPOM, technika d](https://allegrosupport.com/products/d522022m.pdf).
 
 Departament Obrony USA usunął z podręcznika specyfikacje nadpisywania w 2006 r. Obecne [przepisy NISPOM, część 117 tytułu 32 CFR](https://www.ecfr.gov/current/title-32/subtitle-A/chapter-I/subchapter-D/part-117) regulują ochronę informacji niejawnych w krajowym programie bezpieczeństwa przemysłowego. W przypadku nośników objętych przepisami przestrzegaj wymagań umowy i wytycznych właściwego organu bezpieczeństwa. Zobacz § 117.15(g), § 117.18 i [NIST, wydanie zmienione 2, punkt 3.1.1, przypis 5](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-88r2.pdf).
+
+{{< section-alias "wdrażanie-specyfikacji-dod-522022-m" "jak-stosuje-się-specyfikację-dod-522022-m" "przykłady-oprogramowania-do-sanitacji-danych-zgodnego-z-dod-522022-m" >}}
 
 ## Wybierz aktualną metodę i narzędzie
 
@@ -26,6 +30,8 @@ Departament Obrony USA usunął z podręcznika specyfikacje nadpisywania w 2006 
 - **Dowody z narzędzia.** Sprawdź dokładny model i interfejs, obszary objęte operacją, zgłoszone błędy i rejestry tworzone przez narzędzie. Sam profil producenta lub liczba cykli nie dowodzą zgodności ani skuteczności oczyszczania.
 
 [Przewodnik po oczyszczaniu nośników na podstawie wydania zmienionego 2 NIST](/articles/nist-800-88-ways-of-sanitizing-removable-media/) wyjaśnia, jak wybrać między Clear (kasowanie), Purge (gruntowne oczyszczenie) i Destroy (zniszczenie). Omawia również warunki kasowania kryptograficznego oraz normy dla urządzeń przywołane w wydaniu zmienionym 2.
+
+{{< section-alias "zgodność-ze-specyfikacją-dod-522022-m" "podsumowanie" >}}
 
 ## Sprawdź wynik przed przekazaniem nośnika
 

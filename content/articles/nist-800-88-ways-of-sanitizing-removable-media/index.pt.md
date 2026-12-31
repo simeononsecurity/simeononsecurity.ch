@@ -1,7 +1,7 @@
 ---
 title: "NIST SP 800-88 Rev. 2: guia de sanitização de mídias"
 date: 2023-02-11
-lastmod: 2026-12-29
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Escolha Clear, Purge ou Destroy para HDs, SSDs e mídias flash removíveis. Verifique e documente o resultado."
@@ -12,6 +12,8 @@ coverCaption: ""
 ---
 
 Após uma exclusão comum ou uma formatação rápida, arquivos sensíveis ainda podem ser recuperados de alguns HDs, SSDs e pendrives desativados. Como sanitizar seu dispositivo antes de reutilizá-lo ou descartá-lo? Escolha **Clear, Purge ou Destroy** de acordo com a tecnologia, a sensibilidade dos dados, a destinação e a política da organização. O [NIST SP 800-88 Rev. 2](https://csrc.nist.gov/pubs/sp/800/88/r2/final) substituiu a revisão 1 em setembro de 2025.
+
+{{< section-alias "por-que-sanitizar-mídias-removíveis" "tipos-de-destruição-da-nist-800-88-revision-1" "destruição-física" "clear" "purge" >}}
 
 ## Limpeza, purga e destruição
 
@@ -29,6 +31,8 @@ A Rev. 2 estabelece a estrutura de decisão e avaliação. Para técnicas espec�
 - **Disco óptico.** Se nenhuma técnica lógica aprovada oferecer a proteção exigida, como no caso de um CD, DVD ou Blu-ray gravável uma única vez, use um método de destruição aprovado para mídias ópticas.
 
 Use o **apagamento criptográfico** apenas se a criptografia adequada tiver protegido todos os dados-alvo desde o início ou desde a última sanitização efetiva, e se o procedimento sanitizar todas as cópias relevantes das chaves, incluindo cópias de segurança recuperáveis ou em custódia. Confirme a confiabilidade da implementação e quais chaves são cobertas. Consulte a [Rev. 2, seção 3.2](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-88r2.pdf).
+
+{{< section-alias "conclusão" >}}
 
 ## Verifique, valide e documente
 

@@ -1,7 +1,7 @@
 ---
 title: "Tailscale e Headscale a confronto"
 date: 2026-05-24
-lastmod: 2026-12-29
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Confronta Tailscale e Headscale per modello di hosting, gestione delle identità, funzionalità, costi, operatività e supporto, e scegli la VPN mesh basata su WireGuard più adatta alle tue esigenze."
@@ -64,6 +64,8 @@ ______
 | **Costi** | Tariffe del piano e costi a consumo, ove previsti | Hosting, larghezza di banda e tempo del personale |
 
 ______
+
+{{< section-alias "sviluppi-futuri-e-piano-di-lavoro" "piano-di-sviluppo-di-tailscale-2026" "stato-di-headscale-2026" >}}
 
 ## Confronto dettagliato delle funzionalità
 
@@ -128,6 +130,8 @@ ______
 
 ## Confronto delle prestazioni
 
+{{< section-alias "benchmark-delle-prestazioni-in-condizioni-reali-2026" "test-della-velocità-di-trasferimento-peer-to-peer" "test-di-latenza" >}}
+
 ### Latenza e velocità di trasferimento
 
 Le **connessioni dirette** trasportano il traffico WireGuard tra peer tramite UDP. A parità di endpoint, versioni client e condizioni di rete, cambiare il solo server di coordinamento non permette di prevedere una differenza di velocità. La CPU degli endpoint, la capacità del percorso e le condizioni di rete influiscono comunque sul risultato. I percorsi diretti hanno di solito una latenza inferiore e una velocità di trasferimento maggiore perché evitano il passaggio dal relay. [Tipi di connessione di Tailscale](https://tailscale.com/docs/reference/connection-types)
@@ -135,6 +139,8 @@ Le **connessioni dirette** trasportano il traffico WireGuard tra peer tramite UD
 Le **connessioni tramite relay** trasportano lo stesso traffico cifrato da un capo all'altro passando per un altro dispositivo. I client Tailscale iniziano normalmente su **DERP**, poi tentano un percorso diretto tramite UDP. Se la connessione diretta non riesce, usano un **Peer Relay** configurato e raggiungibile, quando disponibile. Altrimenti continuano a usare DERP. La distanza, la larghezza di banda disponibile e il carico del relay influiscono sulla latenza e sulla velocità effettiva di trasferimento. Per impostazione predefinita, Headscale usa la mappa DERP di Tailscale. Puoi anche aggiungere relay integrati o personalizzati. Se rimuovi tutti gli altri relay, un solo server DERP integrato costituisce un singolo punto di guasto. [Configurazione DERP in Headscale](https://headscale.net/stable/ref/derp/)
 
 Per confrontare i tuoi percorsi, esegui `tailscale ping <peer>` e controlla `tailscale status` durante il trasferimento. Una risposta iniziale via DERP seguita da una risposta diretta indica un cambio di percorso. Ripeti lo stesso trasferimento con gli stessi endpoint, le stesse versioni client e nella stessa direzione. Registra separatamente il tempo di andata e ritorno e la velocità effettiva di trasferimento per ogni percorso confermato. Se il traffico continua a passare tramite un relay, esegui `tailscale netcheck` su entrambi gli endpoint. [Riferimento della riga di comando di Tailscale](https://tailscale.com/docs/reference/tailscale-cli)
+
+{{< section-alias "utilizzo-delle-risorse" >}}
 
 ### Scalabilità
 
@@ -240,6 +246,8 @@ ______
 **Headscale.** Prima di aggiornare, arresta il servizio e salva una copia di sicurezza del database e della configurazione su un altro host. Includi i file dei criteri conservati separatamente, le chiavi del server e gli eventuali segreti TLS o OIDC fuori dalle directory standard. Segui nell'ordine le versioni minori stabili indicate nella documentazione, usa l'ultima patch di ciascuna e consulta le note di rilascio per eventuali modifiche alla configurazione. Prima di fare affidamento sulla copia, prova a ripristinare insieme lo stato del database e la configurazione corrispondente. Dopo il ripristino, verifica la registrazione, le regole di accesso, le rotte, il DNS e una connessione tramite relay. [Guida di Headscale agli aggiornamenti e alle copie di sicurezza](https://headscale.net/stable/setup/upgrade/)
 
 Se gestisci il piano di controllo, prova il [backup e ripristino di Headscale su un server sostitutivo](/articles/headscale-backup-restore-drill/).
+
+**Monitoraggio.** Assegna a un operatore il controllo della raggiungibilità del piano di controllo, della scadenza dei certificati TLS e degli errori di backup. Invia gli avvisi tramite un canale indipendente dal server Headscale. Mantieni privato l'[endpoint delle metriche di Headscale](https://headscale.net/stable/ref/debug/).
 
 ______
 

@@ -1,7 +1,7 @@
 ---
 title: "Tailscale versus Headscale"
 date: 2026-05-24
-lastmod: 2026-12-29
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Vergelijk Tailscale en Headscale op hostingmodel, identiteitsbeheer, functies, kosten, beheer en ondersteuning om een WireGuard-mesh-VPN te kiezen die bij je past."
@@ -64,6 +64,8 @@ ______
 | **Kosten** | Abonnements- en gebruikskosten, indien van toepassing | Hosting, bandbreedte en personeelsuren |
 
 ______
+
+{{< section-alias "toekomstplannen-en-ontwikkeling" "ontwikkelplannen-van-tailscale-2026" "stand-van-zaken-bij-headscale-2026" >}}
 
 ## Uitgebreide functievergelijking
 
@@ -128,6 +130,8 @@ ______
 
 ## Prestatievergelijking
 
+{{< section-alias "prestatiemetingen-in-de-praktijk-2026" "doorvoertests-peer-to-peer" "latentietests" >}}
+
 ### Latentie en doorvoersnelheid
 
 **Directe verbindingen** voeren WireGuard-verkeer rechtstreeks tussen de apparaten via UDP. Bij dezelfde eindpunten, clientversies en netwerkomstandigheden biedt een andere coördinatieserver op zichzelf geen basis voor een snelheidsvoorspelling. De CPU van de eindpunten, de capaciteit van het netwerkpad en de netwerkomstandigheden beïnvloeden het resultaat ook. Directe paden hebben doorgaans minder vertraging en een hogere doorvoersnelheid doordat ze geen tussenstop bij een relay maken. [Verbindingstypen in Tailscale](https://tailscale.com/docs/reference/connection-types)
@@ -135,6 +139,8 @@ ______
 **Verbindingen via een relay** voeren hetzelfde eind-tot-eind versleutelde verkeer via een ander apparaat. Tailscale-clients beginnen normaal via **DERP** en proberen daarna een direct pad via UDP. Mislukt de directe verbinding, dan gebruiken ze een bereikbare, ingestelde **Peer Relay** als die beschikbaar is. Anders blijven ze DERP gebruiken. Afstand, beschikbare bandbreedte en belasting van de relay beïnvloeden de vertraging en doorvoersnelheid. Headscale gebruikt standaard de DERP-kaart van Tailscale. Je kunt ook ingebouwde of eigen relays toevoegen. Als je alle andere relays verwijdert, valt al het doorgestuurde verkeer weg zodra die ene ingebouwde DERP-server uitvalt. [DERP-configuratie in Headscale](https://headscale.net/stable/ref/derp/)
 
 Voer `tailscale ping <peer>` uit en bekijk `tailscale status` tijdens de overdracht om je eigen netwerkpaden te vergelijken. Een eerste antwoord via DERP gevolgd door een direct antwoord wijst op een verandering van pad. Herhaal dezelfde overdracht met dezelfde eindpunten, clientversies en overdrachtsrichting. Noteer de heen-en-terugtijd en doorvoersnelheid apart voor elk bevestigd pad. Voer `tailscale netcheck` uit op beide eindpunten als het verkeer via een relay blijft lopen. [Naslag voor de Tailscale-opdrachtregel](https://tailscale.com/docs/reference/tailscale-cli)
+
+{{< section-alias "verbruik-van-systeembronnen" >}}
 
 ### Schaalbaarheid
 
@@ -240,6 +246,8 @@ ______
 **Headscale.** Stop voor een update de dienst en maak op een andere host een back-up van de database en configuratie. Neem apart opgeslagen beleidsbestanden, serversleutels en eventuele TLS- of OIDC-geheimen buiten de standaardmappen mee. Doorloop de gedocumenteerde stabiele tussenversies in volgorde, gebruik de nieuwste patch van elke versie en lees de releaseopmerkingen voor configuratiewijzigingen. Test het herstel van de databasestatus en bijbehorende configuratie voordat je op de back-up vertrouwt. Controleer na herstel de registratie, toegangsregels, routes, DNS en een verbinding via een relay. [Handleiding voor updates en back-ups van Headscale](https://headscale.net/stable/setup/upgrade/)
 
 Beheer je Headscale zelf, oefen dan een serveruitval met de [handleiding voor back-up en herstel van Headscale](/articles/headscale-backup-restore-drill/).
+
+**Bewaking.** Wijs iemand aan om de bereikbaarheid van het besturingsvlak, het verlopen van TLS-certificaten en mislukte back-ups te controleren. Stuur meldingen via een kanaal dat onafhankelijk is van de Headscale-server. Houd het [Headscale-eindpunt voor meetgegevens](https://headscale.net/stable/ref/debug/) privé.
 
 ______
 

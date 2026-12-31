@@ -1,7 +1,7 @@
 ---
 title: "Sovrascrittura DoD 5220.22-M e sanificazione attuale dei supporti"
 date: 2023-02-12
-lastmod: 2026-12-29
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Che cosa indicava la sovrascrittura DoD 5220.22-M e come scegliere e verificare una sanificazione attuale dei supporti."
@@ -13,11 +13,15 @@ coverCaption: ""
 
 Il tuo strumento di cancellazione dei dischi offre il profilo **DoD 5220.22-M**. È adatto prima di cedere un’unità dismessa? La sigla indica un vecchio profilo di sovrascrittura. Scegli la tecnica in base al dispositivo, alla sensibilità dei dati, alla destinazione del supporto e alle norme applicabili. [NIST SP 800-88 Rev. 2](https://csrc.nist.gov/pubs/sp/800/88/r2/final) descrive il quadro attuale per la sanificazione dei supporti.
 
+{{< section-alias "cosè-la-specifica-dod-522022-m" "perché-la-specifica-dod-522022-m-è-importante" >}}
+
 ## Cosa indicava il nome storico
 
 DoD 5220.22-M era il **manuale operativo del programma nazionale statunitense di sicurezza industriale (NISPOM)**. Una vecchia matrice di cancellazione e sanificazione indicava una sequenza di sovrascrittura per i dischi magnetici a cui si applicava. La sequenza scriveva un carattere, il suo complemento e un carattere casuale, poi verificava il risultato. La matrice escludeva il metodo per i supporti contenenti informazioni classificate come Segretissimo. Vedi [la matrice storica del NISPOM, metodo d](https://allegrosupport.com/products/d522022m.pdf).
 
 Nel 2006 il Dipartimento della Difesa degli Stati Uniti ha tolto dal manuale le specifiche di sovrascrittura. L’attuale [norma NISPOM, 32 CFR parte 117](https://www.ecfr.gov/current/title-32/subtitle-A/chapter-I/subchapter-D/part-117) disciplina la protezione delle informazioni classificate nel programma nazionale di sicurezza industriale. Per i supporti classificati che rientrano nella norma, segui gli obblighi contrattuali applicabili e le indicazioni dell’autorità di sicurezza competente. Vedi §§ 117.15(g) e 117.18 e [NIST Rev. 2, sezione 3.1.1, nota 5](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-88r2.pdf).
+
+{{< section-alias "implementazione-della-specifica-dod-522022-m" "come-viene-utilizzata-la-specifica-dod-522022-m" "esempi-di-software-per-la-sanificazione-dei-dati-conformi-alla-dod-522022-m" >}}
 
 ## Scegli un metodo e uno strumento attuali
 
@@ -26,6 +30,8 @@ Nel 2006 il Dipartimento della Difesa degli Stati Uniti ha tolto dal manuale le 
 - **Evidenze prodotte dallo strumento.** Controlla il modello esatto e l’interfaccia, le aree coperte, gli errori segnalati e i registri prodotti. Un profilo del produttore o il numero di passate, da soli, non dimostrano la conformità o l’efficacia della sanificazione.
 
 La [guida NIST Rev. 2 alla sanificazione dei supporti](/articles/nist-800-88-ways-of-sanitizing-removable-media/) spiega come scegliere tra Clear (cancellazione), Purge (bonifica) e Destroy (distruzione), quali requisiti valgono per la cancellazione crittografica e a quali norme per i dispositivi rimanda la revisione 2.
+
+{{< section-alias "conformità-alla-specifica-dod-522022-m" "conclusione" >}}
 
 ## Verifica il risultato prima di cedere il supporto
 

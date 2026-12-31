@@ -56,6 +56,14 @@ or `{{< shortcode-name >}}inner content{{< /shortcode-name >}}`.
 `{{< >}}` passes inner content as raw HTML. Use `{{% %}}` to parse inner
 Markdown before passing content to the template. Default to `{{< >}}`.
 
+### Preserve older section links with `section-alias`
+
+Place `{{< section-alias "previous-id" "another-old-id" >}}` on its own line
+immediately above the current section serving the same reader task. Pass the
+exact historical IDs, including localized spelling. The shortcode adds scroll
+targets without adding headings or table-of-contents entries. Compare the old
+and new renders and check that each preserved ID appears exactly once.
+
 ### `figure` — Images with schema and smart link handling
 
 **Required:** `src`, `alt`

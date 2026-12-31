@@ -1,7 +1,7 @@
 ---
 title: "Dev Home のサポート終了と Windows 11 での Dev Drive の設定"
 date: 2023-06-15
-lastmod: 2026-12-29
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Microsoft は 2025 年 5 月に Dev Home のサポートを終了しました。Windows 11 の設定で Dev Drive を作成する手順を紹介します。"
@@ -12,6 +12,8 @@ coverCaption: ""
 ---
 
 Microsoft は 2025 年 5 月に Dev Home のサポートを終了しました。Dev Drive は引き続き Windows 11 で利用できます。Dev Home をインストールしなくても、**Windows の設定**から作成できます。
+
+{{< section-alias "dev-drivewindows開発者向けストレージの強化" "dev-driveの主な機能" >}}
 
 ## Windows 11 の設定で Dev Drive を作成する
 
@@ -25,11 +27,15 @@ Dev Drive は、開発作業向けに最適化された、回復性のあるフ�
 
 **開発ドライブの作成**が表示されない場合は、Windows の更新プログラムを確認し、PC を再起動します。職場が管理する PC では、ポリシーで Dev Drive の使用が許可されているか、管理者に確認してください。
 
+{{< section-alias "dev-home-windows開発者向けコントロールセンター" "dev-homeの主な機能" >}}
+
 ## Dev Home でできたこと
 
 Dev Home は、Windows 開発者向けのダッシュボードでした。ウィジェットには CPU、GPU、メモリ、ネットワーク、GitHub の動作状況が表示されていました。マシン構成ツールを使うと、アプリのインストール、リポジトリのクローン、WinGet 構成の適用、Dev Drive の作成ができました。[2023 年の公開時の動画](https://www.youtube.com/watch?v=bC-60KNgLuE)は、当時の Dev Home アプリを紹介しています。
 
 {{< youtube id="bC-60KNgLuE" >}}
+
+{{< section-alias "まとめ" "参考文献" >}}
 
 ## 参考資料
 

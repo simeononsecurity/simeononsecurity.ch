@@ -1,7 +1,7 @@
 ---
 title: "Dev Home का समर्थन बंद और Windows 11 में Dev Drive का सेटअप"
 date: 2023-06-15
-lastmod: 2026-12-29
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Microsoft ने मई 2025 में Dev Home का समर्थन बंद किया। Windows 11 की सेटिंग से Dev Drive बनाएँ।"
@@ -12,6 +12,8 @@ coverCaption: ""
 ---
 
 Microsoft ने मई 2025 में Dev Home का समर्थन बंद कर दिया। Windows 11 में Dev Drive अब भी उपलब्ध है। Dev Home इंस्टॉल किए बिना इसे **Windows सेटिंग** से बनाएँ।
+
+{{< section-alias "dev-drive-windows-डवलपर-क-लए-बहतर-सटरज" "dev-drive-क-मखय-सवधए" >}}
 
 ## Windows 11 की सेटिंग में Dev Drive का सेटअप करें
 
@@ -25,11 +27,15 @@ Dev Drive, Resilient File System (ReFS) पर आधारित स्टो�
 
 अगर **डेव ड्राइव बनाएँ** (Create dev drive) विकल्प दिखाई न दे, तो Windows के अपडेट देखें और कंप्यूटर रीस्टार्ट करें। अगर आपका पीसी आपके कार्यस्थल के प्रबंधन में है, तो एडमिन से पूछें कि नीति के तहत Dev Drive की अनुमति है या नहीं।
 
+{{< section-alias "dev-home-windows-डवलपर-क-नयतरण-कदर" "dev-home-क-मखय-सवधए" >}}
+
 ## Dev Home पहले किस काम आता था
 
 Dev Home, Windows डेवलपरों के लिए एक डैशबोर्ड था। इसके विजेट CPU, GPU, मेमोरी, नेटवर्क और GitHub की गतिविधि दिखाते थे। मशीन कॉन्फ़िगरेशन टूल से डेवलपर ऐप इंस्टॉल कर सकते थे, रिपॉज़िटरी क्लोन कर सकते थे, WinGet कॉन्फ़िगरेशन लागू कर सकते थे और Dev Drive बना सकते थे। [2023 का लॉन्च वीडियो](https://www.youtube.com/watch?v=bC-60KNgLuE) पुराने Dev Home ऐप का परिचय देता है।
 
 {{< youtube id="bC-60KNgLuE" >}}
+
+{{< section-alias "नषकरष" >}}
 
 ## संदर्भ
 
