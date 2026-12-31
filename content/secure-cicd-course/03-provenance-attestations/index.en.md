@@ -1,10 +1,10 @@
 ---
 title: "SLSA Provenance and GitHub Artifact Attestations"
 date: 2026-10-10
-lastmod: 2026-10-14
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Read SLSA build provenance, create a GitHub artifact attestation, and verify digest, source, and workflow identity."
+description: "Match an artifact name and digest to its provenance subject, compare source and workflow, and verify a hosted GitHub attestation."
 genre: ["Software Engineering", "Cybersecurity", "DevOps"]
 tags: ["SLSA provenance", "GitHub artifact attestation", "release verification", "gh attestation", "build integrity"]
 cover: "/img/cover/secure-cicd-provenance-attestations.webp"
@@ -65,6 +65,26 @@ Suppose the release owner requires **one verified statement** to match the artif
 **Expected decision.** Hold the release. A fails the workflow check. B fails the builder check. Matching the builder from A with the workflow from B would describe a build neither statement documents.
 
 **Recheck a replacement.** Statement C passes signature verification and matches the approved source, builder and workflow, but names the digest of a different package. Keep the hold on the original package. A verified statement matching the original bytes and all required fields together clears this provenance check. Record the statement identifier and the artifact digest together for the next reviewer.
+
+### Match the digest to the named artifact
+
+A build might produce several files. The local release policy selects `release-good.txt`. For these fixtures, the policy requires exactly one subject with that name and compares the SHA-256 digest on the same entry with the file you received. The list position has no role in the check.
+
+Open the two additional provenance fixtures. Find `release-good.txt` in each `subject` array and predict the result. Then run both checks from the extracted [lab archive](/downloads/secure-cicd-lab.zip).
+
+```bash
+python3 inspect_packet.py sample-provenance-multiple-subjects.json
+python3 inspect_packet.py sample-provenance-wrong-subject-digest.json
+```
+
+| Fixture | Where the downloaded file's digest appears | Expected local result |
+|---|---|---|
+| Multiple subjects | On the second subject, `release-good.txt` | `digest: MATCH`, exit code `0` |
+| Wrong subject digest | On the first subject, `other-output.txt` | `digest: MISMATCH`, `HOLD`, exit code `1` |
+
+The other four comparisons match in both runs. In the mismatch case, a review based on the first subject would pass the wrong entry. Record the selected artifact name, digest on its subject, exit code, and decision. Keep signature verification marked `not run` for both unsigned fixtures.
+
+The lab's artifact-name rule comes from `release-policy.json`. In a real release, apply the expected subject naming rule for your artifact type and verify the attestation with your trusted verifier. The local checker reads source from the sole resolved dependency in each fixture. For a real build with several dependencies, identify the approved source by the trusted build type and provenance policy.
 
 ## Create a Hosted Attestation
 

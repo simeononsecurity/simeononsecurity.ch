@@ -1,7 +1,7 @@
 ---
 title: "Secure Release Gate Reference Packet"
 date: 2026-10-10
-lastmod: 2026-10-14
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Compare a completed local release decision packet with the Secure CI/CD capstone evidence and decision rules."
@@ -37,6 +37,8 @@ The release job uses `subject-path` and does not create a linked artifact storag
 ## Provenance and Tampering
 
 **Policy check:** `inspect_packet.py` reports five matching fields for `sample-provenance.json`. The statement is unsigned, so signature verification is **not run**. The wrong-source fixture reports `source: MISMATCH`, `HOLD`, and exit code 1.
+
+**Subject check:** The [multiple-subject fixture](/secure-cicd-course/03-provenance-attestations/#match-the-digest-to-the-named-artifact) reports `digest: MATCH` and exit code `0` because its second subject associates `release-good.txt` with the received file's digest. The wrong-subject fixture reports `digest: MISMATCH`, `HOLD`, and exit code `1` because the digest appears only on `other-output.txt`. For both rows, signature verification is `not run`.
 
 **Integrity check:** `verify_release.py release-good.txt` reports `PASS` and exit code 0. `verify_release.py release-tampered.txt` reports `FAIL: digest mismatch` and exit code 1. The tampered file adds a telemetry URL line. The integrity gate rejects that file.
 

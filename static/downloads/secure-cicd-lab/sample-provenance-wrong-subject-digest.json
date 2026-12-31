@@ -1,0 +1,41 @@
+{
+  "fixture": "illustrative, unsigned statement with the expected digest under a different subject name",
+  "_type": "https://in-toto.io/Statement/v1",
+  "subject": [
+    {
+      "name": "other-output.txt",
+      "digest": {
+        "sha256": "82637d3ccf11d6255d187b6cc8bf2023c5b7a6aa44a636feba792bcc580310f2"
+      }
+    },
+    {
+      "name": "release-good.txt",
+      "digest": {
+        "sha256": "4507b39fa16966bc47a52b68b2377204b3f336b6f50631ae13bc7898494b5c8c"
+      }
+    }
+  ],
+  "predicateType": "https://slsa.dev/provenance/v1",
+  "predicate": {
+    "buildDefinition": {
+      "buildType": "https://build.example.invalid/workflow/v1",
+      "externalParameters": {
+        "workflow": ".github/workflows/release.yml",
+        "ref": "refs/tags/v1.0.0"
+      },
+      "resolvedDependencies": [
+        {
+          "uri": "https://github.com/example/workshop-calculator",
+          "digest": {
+            "gitCommit": "1111111111111111111111111111111111111111"
+          }
+        }
+      ]
+    },
+    "runDetails": {
+      "builder": {
+        "id": "https://build.example.invalid/runner"
+      }
+    }
+  }
+}

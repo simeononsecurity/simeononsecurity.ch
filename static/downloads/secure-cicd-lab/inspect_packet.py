@@ -7,6 +7,12 @@ import sys
 
 
 ROOT = Path(__file__).resolve().parent
+PROVENANCE_FIXTURES = (
+    "sample-provenance.json",
+    "sample-provenance-wrong-source.json",
+    "sample-provenance-multiple-subjects.json",
+    "sample-provenance-wrong-subject-digest.json",
+)
 
 
 def read(name: str) -> dict:
@@ -15,8 +21,8 @@ def read(name: str) -> dict:
 
 def main() -> int:
     provenance_name = sys.argv[1] if len(sys.argv) == 2 else "sample-provenance.json"
-    if provenance_name not in {"sample-provenance.json", "sample-provenance-wrong-source.json"}:
-        print("Usage: python3 inspect_packet.py [sample-provenance-wrong-source.json]")
+    if len(sys.argv) > 2 or provenance_name not in PROVENANCE_FIXTURES:
+        print("Usage: python3 inspect_packet.py [" + " | ".join(PROVENANCE_FIXTURES) + "]")
         return 2
     policy = read("release-policy.json")
     dependencies = read("sample-dependency-change.json")
@@ -24,7 +30,9 @@ def main() -> int:
     scorecard = read("sample-scorecard.json")
     provenance = read(provenance_name)
     actual_digest = sha256((ROOT / policy["artifact"]).read_bytes()).hexdigest()
-    statement_digest = provenance["subject"][0]["digest"]["sha256"]
+    named_subjects = [
+        subject for subject in provenance["subject"] if subject["name"] == policy["artifact"]
+    ]
     build = provenance["predicate"]["buildDefinition"]
     source = build["resolvedDependencies"][0]["uri"]
     inputs = build["externalParameters"]
@@ -34,7 +42,8 @@ def main() -> int:
     print("SBOM component count:", len(sbom["components"]))
     print("Scorecard fixture:", scorecard["check"], scorecard["score"])
     checks = {
-        "digest": actual_digest == statement_digest,
+        "digest": len(named_subjects) == 1
+        and actual_digest == named_subjects[0]["digest"].get("sha256"),
         "source": source == policy["source_repository"],
         "ref": inputs["ref"] == policy["source_ref"],
         "workflow": inputs["workflow"] == policy["workflow"],

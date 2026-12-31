@@ -1,10 +1,10 @@
 ---
-title: "Secure CI/CD and Software Supply Chains: Release Verification Course"
+title: "Secure CI/CD Course: Supply Chain and Artifact Verification"
 date: 2026-10-10
 lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Review dependencies, SBOMs, pipeline permissions, and SLSA provenance. Use attestation evidence and release policy to make a release decision."
+description: "Review dependencies, SBOMs, and pipeline permissions. Match artifacts to SLSA provenance subjects and test a release decision locally."
 genre: ["Software Engineering", "Cybersecurity", "DevOps"]
 tags: ["secure CI/CD course", "software supply chain", "SBOM", "SLSA provenance", "artifact attestation", "OpenSSF Scorecard"]
 course_landing: true
@@ -36,6 +36,8 @@ After the course, you will:
 - **Reject a changed release** in a controlled local investigation.
 
 In Lesson 3, [compare two provenance statements](/secure-cicd-course/03-provenance-attestations/#evaluate-two-claims-about-the-same-release) and decide whether either statement satisfies the complete release policy.
+
+Run the [multi-subject provenance exercise](/secure-cicd-course/03-provenance-attestations/#match-the-digest-to-the-named-artifact) to check which subject names your release and whether its digest matches the downloaded bytes.
 
 ## Lesson Order
 

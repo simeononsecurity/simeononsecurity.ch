@@ -1,7 +1,7 @@
 ---
 title: "Cloud IAM and Zero Trust Capstone"
 date: 2026-10-10
-lastmod: 2026-10-14
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Review synthetic cloud access, design a least-privilege target state, test the offline simulator or a provider sandbox, and submit closure evidence."
@@ -54,6 +54,8 @@ Download [the Python simulator](/downloads/cloud-iam-zero-trust-course/policy_te
 - A boundary statement which labels AWS, Azure, Google Cloud, and live tenant closure `not run`
 
 **A paper preflight and teardown plan earns partial lab-closure credit.** Full offline lab-closure credit requires executed simulator evidence.
+
+**Extend your evidence with the [overlapping rules exercise](/cloud-iam-zero-trust-course/06-disposable-cloud-lab/#test-overlapping-allow-and-deny-rules).** Compare the `iam:set-policy` row in `simulator-evidence.json` and `overlap-evidence.json`. Include the fixture hash and observed reason from each run. Explain why the permission remains denied in the second run, then identify the excessive allow your migration should remove. Record the report read as a separate regression check.
 
 ## Constraints
 

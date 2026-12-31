@@ -1,7 +1,7 @@
 ---
 title: "Cloud IAM and Zero Trust Capstone Answer Key"
 date: 2026-10-10
-lastmod: 2026-10-11
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Review the Cloud IAM and Zero Trust capstone reference design, evidence boundaries, simulator results, migration order, and scoring requirements."
@@ -122,6 +122,8 @@ Use [the maintained simulator](/downloads/cloud-iam-zero-trust-course/policy_tea
 Full offline lab-closure credit requires the learner's own terminal output, exit code `0`, evidence JSON, and absent work folder. A paper preflight and teardown plan earns at most **5 of 10** lab-closure points. The simulator proves local fixture behavior only. AWS, Azure, Google Cloud, and live tenant closure stay `not run`.
 
 The [provider and offline lab](/cloud-iam-zero-trust-course/06-disposable-cloud-lab/) supplies exact commands and troubleshooting steps.
+
+**Overlapping rules result.** The [supplemental run](/cloud-iam-zero-trust-course/06-disposable-cloud-lab/#test-overlapping-allow-and-deny-rules) records `iam:set-policy` as `deny` with reason `explicit deny` even though the fixture also allows the action. The read still passes before revocation. After revocation, the read returns an `implicit deny`. Remove the excessive administration allow from the target design and preserve report-read access. Compare both fixture hashes so the packet shows which evidence came from the overlapping rules case.
 
 ## Review Gate
 

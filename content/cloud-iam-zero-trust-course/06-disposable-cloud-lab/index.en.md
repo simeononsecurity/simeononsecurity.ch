@@ -1,10 +1,10 @@
 ---
 title: "Cloud IAM Lesson 6: Disposable Provider Lab"
 date: 2026-10-10
-lastmod: 2026-10-14
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Run a deterministic offline IAM simulator or create a read-only identity in one cloud sandbox, then record policy and teardown evidence."
+description: "Test overlapping IAM rules and revocation offline, or create a read-only identity in one cloud sandbox and record teardown evidence."
 genre: ["Cloud Security", "Identity and Access Management", "Security Lab"]
 tags: ["disposable cloud lab", "AWS IAM CLI", "Azure managed identity", "Google Cloud service account", "cloud teardown", "least privilege lab"]
 cover: "/img/cover/disposable-cloud-iam-lab.webp"
@@ -80,6 +80,33 @@ The process exits with code `0`. The final shell test also exits with code `0`. 
 In the supplied fixture, compare the `reason` fields in the evidence file. Expect **explicit deny** for `iam:set-policy` because the action appears on the deny list. Expect **implicit deny** for `reports:read` after revocation because the simulator clears the allow list. The request names stay visible even when both outcomes read `deny`.
 
 The simulator checks action names. The principal and resource appear in the evidence as labels. Changing a label alone leaves the decision logic unchanged, so record resource isolation and trust-claim checks separately.
+
+### Test overlapping allow and deny rules
+
+The payroll build needs `reports:read`. A broader grant adds `iam:set-policy` to the allow list while the deny list still includes the same action. Download the [overlapping rules fixture](/downloads/cloud-iam-zero-trust-course/policy-fixtures-overlapping-rules.json), open its two policy lists, and predict the result for each action before running the simulator.
+
+```bash
+python3 policy_teardown_simulator.py \
+  --fixture policy-fixtures-overlapping-rules.json \
+  --workdir overlap-state \
+  --evidence overlap-evidence.json
+overlap_rc=$?
+printf 'Simulator exit code: %s\n' "$overlap_rc"
+python3 -m json.tool overlap-evidence.json
+test ! -e overlap-state
+```
+
+In PowerShell, run the simulator command on one line and capture `$LASTEXITCODE` immediately. Check cleanup with `if (Test-Path overlap-state) { throw "overlap-state still exists" }`.
+
+| Evidence row | Expected decision | Reason in the JSON |
+|---|---|---|
+| Read before revocation | Allow | `explicit allow` |
+| Policy administration, listed in both rules | Deny | `explicit deny` |
+| Read after revocation | Deny | `implicit deny` |
+
+Expect exit code `0`, `RESULT PASS checks=4/4`, and an absent `overlap-state` folder. Compare both evidence files. The fixture hashes differ and the decisions agree. Explain why this run proves precedence in the simulator while the original run tests only an action with an explicit deny and no competing allow.
+
+Record a remediation decision in your lab notes. Remove the unnecessary administration grant from the proposed access design, retain the deny where policy calls for a guardrail, and retest the report read after the change. For a live provider, document the policy layers, principal, resource and conditions used in each test. The action-list fixture supplies no provider evaluation evidence.
 
 ### Offline Troubleshooting
 

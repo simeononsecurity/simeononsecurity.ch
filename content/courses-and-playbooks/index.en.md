@@ -40,8 +40,8 @@ We offer practical skills courses, career playbooks, certification study paths, 
 - #### [Local AI Course: Run, Benchmark, and Secure a Server](/local-ai-secure-server-course-start/) {#local-ai-from-first-model-to-secure-server}
 - #### [Hermes Agent and Local AI: Brokerized Agentic Workflow](/hermes-local-ai-broker-course-start/)
 - #### [Detection Engineering and Incident Response Course with Alert Tuning](/detection-engineering-incident-response-course-start/) {#detection-engineering-and-incident-response-course}
-- #### [Cloud IAM and Zero Trust Course with Access and Revocation Labs](/cloud-iam-zero-trust-course-start/) {#cloud-iam-and-zero-trust-lab-course}
-- #### [Secure CI/CD and Software Supply Chains: Release Verification Course](/secure-cicd-course-start/) {#secure-cicd-and-software-supply-chains-course}
+- #### [Cloud IAM and Zero Trust Course: Policy and Revocation Labs](/cloud-iam-zero-trust-course-start/) {#cloud-iam-and-zero-trust-lab-course}
+- #### [Secure CI/CD Course: Supply Chain and Artifact Verification](/secure-cicd-course-start/) {#secure-cicd-and-software-supply-chains-course}
 
 ---
 
