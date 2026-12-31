@@ -1,7 +1,7 @@
 ---
 title: "Ubiquiti UniFi Express: обзор компактного шлюза с точкой доступа WiFi 6"
 date: 2024-01-03
-lastmod: 2026-11-08
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Обзор UniFi Express как компактного шлюза со встроенной точкой доступа WiFi 6 и простым управлением."
@@ -16,6 +16,8 @@ ref: ["/articles/the-ideal-ubiquiti-unifi-networking-setup-both-simple-and-advan
 
 На быстро меняющемся рынке сетевых решений UniFi Express от Ubiquiti выделяется как компактный, но мощный шлюз со встроенной точкой доступа WiFi 6. В этом подробном обзоре рассматриваются характеристики, функции и сравнение UniFi Express с другими устройствами, а также его пригодность для домашних сетей и небольших компаний.
 
+**Проверьте номер модели перед покупкой.** Первый [UniFi Express (UX)](https://techspecs.ui.com/unifi/cloud-gateways/ux) управляет четырьмя дополнительными устройствами UniFi. Ubiquiti указывает критические исправления безопасности и отдельные улучшения для ветки UniFi Network 9.0. Для Network 9.1 или новее сравните с [UniFi Express 7 (UX7)](https://techspecs.ui.com/unifi/cloud-gateways/ux7), в характеристиках которого указаны управление от 30 устройств, обнаружение и предотвращение вторжений. Коммутаторы и точки доступа, подключаемые к контроллеру, считайте отдельно от телефонов и ноутбуков в Wi-Fi. Пять дополнительных устройств UniFi превышают лимит первого UX.
+
 ## Знакомство с UniFi Express
 
 UniFi Express упрощает управление сетью, объединяя межсетевой экран нового поколения, функции с учетом приложений и встроенную точку доступа WiFi 6 в компактном корпусе. В обзоре рассматриваются возможности и ограничения устройства, а также его место среди других шлюзов UniFi.
@@ -26,9 +28,9 @@ ______
 
 ## Технические характеристики UniFi Express
 
-{{< figure src="sos-unifi-express.webp" alt="Ubiquiti UniFi Express" caption="Ubiquiti UniFi Express" link="https://amzn.to/418yMvj" >}}
+{{< figure src="sos-unifi-express.webp" alt="Первая модель Ubiquiti UniFi Express (UX)" caption="Первая модель Ubiquiti UniFi Express (UX)" link="https://amzn.to/418yMvj" >}}
 
-В UniFi Express установлен двухъядерный процессор ARM Cortex-A53 с частотой 1 ГГц и 1 ГБ памяти DDR3L. Дисплей диагональю 0,9 дюйма показывает текущие сведения и дополняет технические характеристики устройства. Максимальная пропускная способность составляет 1 Гбит/с, но есть ограничения: функции Suspicious Activity отсутствуют, а устройство поддерживает только 5 устройств UniFi.
+В UniFi Express установлен двухъядерный процессор ARM Cortex-A53 с частотой 1 ГГц и 1 ГБ памяти DDR3L. Дисплей диагональю 0,9 дюйма показывает текущие сведения и дополняет технические характеристики устройства. Максимальная пропускная способность составляет 1 Гбит/с, но есть ограничения: функции Suspicious Activity отсутствуют, а устройство поддерживает только 4 устройств UniFi.
 
 - **Процессор:** двухъядерный ARM Cortex-A53, 1 ГГц
 - **Память:** 1 ГБ DDR3L
@@ -65,6 +67,8 @@ ______
 {{< figure src="sos-unifi-express-vs-unifi-gateway-lite.webp" alt="Ubiquiti UniFi Express в сравнении с Ubiquiti UniFi Gateway Lite" caption="Ubiquiti UniFi Express в сравнении с Ubiquiti UniFi Gateway Lite" link="https://amzn.to/3uPFKta" >}}
 
 Сравнение UniFi Express, UniFi Gateway Lite, UniFi Dream Router (UDR) и UniFi Dream Machine Pro (UDM Pro/SE) от Ubiquiti помогает выбрать шлюз для конкретных сетевых задач.
+
+Цены ниже приведены для исторического сравнения. Проверьте модель и актуальную страницу товара перед сравнением предложений.
 
 ### UniFi Express
 

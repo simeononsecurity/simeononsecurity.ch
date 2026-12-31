@@ -1,7 +1,7 @@
 ---
 title: "Ubiquiti UniFi Express: review van een compacte gateway en WiFi 6-accesspoint"
 date: 2024-01-03
-lastmod: 2026-11-08
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Lees onze review van UniFi Express als compacte gateway met een WiFi 6-accesspoint en eenvoudig beheer."
@@ -16,6 +16,8 @@ ref: ["/articles/the-ideal-ubiquiti-unifi-networking-setup-both-simple-and-advan
 
 In de snel veranderende wereld van netwerkoplossingen is Ubiquiti UniFi Express een opvallende kandidaat. Het apparaat combineert een compacte, krachtige gateway met een WiFi 6-accesspoint. Deze uitgebreide review bespreekt de specificaties, functies en verschillen met andere apparaten, en bekijkt of UniFi Express geschikt is voor thuisnetwerken en kleine bedrijven.
 
+**Controleer het modelnummer voor je koopt.** De oorspronkelijke [UniFi Express (UX)](https://techspecs.ui.com/unifi/cloud-gateways/ux) beheert vier extra UniFi-apparaten. Ubiquiti noemt kritieke beveiligingscorrecties en geselecteerde verbeteringen voor de UniFi Network 9.0-reeks. Vergelijk voor Network 9.1 of later de [UniFi Express 7 (UX7)](https://techspecs.ui.com/unifi/cloud-gateways/ux7), volgens de specificaties geschikt voor minstens 30 beheerde apparaten en inbraakdetectie en -preventie. Tel switches en toegangspunten die je aan de controller toevoegt apart van telefoons en laptops op wifi. Vijf extra UniFi-apparaten overschrijden de limiet van de oorspronkelijke UX.
+
 ## Ontdek UniFi Express
 
 UniFi Express maakt netwerkbeheer eenvoudiger door een firewall van de nieuwste generatie, applicatiebewuste functies en een ingebouwd WiFi 6-accesspoint te combineren in een slank, compact ontwerp. Deze review onderzoekt de mogelijkheden en beperkingen en vergelijkt het apparaat met andere UniFi-gateways.
@@ -26,9 +28,9 @@ ______
 
 ## Technische mogelijkheden: specificaties van UniFi Express
 
-{{< figure src="sos-unifi-express.webp" alt="Ubiquiti UniFi Express" caption="Ubiquiti UniFi Express" link="https://amzn.to/418yMvj" >}}
+{{< figure src="sos-unifi-express.webp" alt="Oorspronkelijk model van Ubiquiti UniFi Express (UX)" caption="Oorspronkelijk model van Ubiquiti UniFi Express (UX)" link="https://amzn.to/418yMvj" >}}
 
-Onder de motorkap heeft UniFi Express een dual-core ARM Cortex-A53-processor op 1 GHz en 1 GB DDR3L-geheugen. Het scherm van 0,9 inch toont actuele informatie en vormt een opvallend onderdeel van de technische uitrusting. De maximale doorvoer is 1 Gbps, maar er zijn beperkingen: functies voor Suspicious Activity ontbreken en het apparaat ondersteunt maar 5 UniFi-apparaten.
+Onder de motorkap heeft UniFi Express een dual-core ARM Cortex-A53-processor op 1 GHz en 1 GB DDR3L-geheugen. Het scherm van 0,9 inch toont actuele informatie en vormt een opvallend onderdeel van de technische uitrusting. De maximale doorvoer is 1 Gbps, maar er zijn beperkingen: functies voor Suspicious Activity ontbreken en het apparaat ondersteunt maar 4 UniFi-apparaten.
 
 - **CPU:** dual-core ARM Cortex-A53 op 1 GHz
 - **Geheugen:** 1 GB DDR3L
@@ -65,6 +67,8 @@ ______
 Door UniFi Express te vergelijken met UniFi Gateway Lite, UniFi Dream Router (UDR) en UniFi Dream Machine Pro (UDM Pro/SE) krijg je inzicht in welke gateway bij jouw netwerkbehoeften past.
 
 {{< figure src="sos-unifi-express-vs-unifi-gateway-lite.webp" alt="Ubiquiti UniFi Express vergeleken met Ubiquiti UniFi Gateway Lite" caption="Ubiquiti UniFi Express vergeleken met Ubiquiti UniFi Gateway Lite" link="https://amzn.to/3uPFKta" >}}
+
+De prijzen hieronder zijn historische referentiepunten. Controleer het model en de actuele productpagina voordat je aanbiedingen vergelijkt.
 
 ### UniFi Express
 

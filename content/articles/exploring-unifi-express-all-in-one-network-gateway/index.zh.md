@@ -1,7 +1,7 @@
 ---
 title: "Ubiquiti UniFi Express：紧凑型网关与 WiFi 6 接入点评测"
 date: 2024-01-03
-lastmod: 2026-11-08
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "评测 UniFi Express 这款集成 WiFi 6 接入点、管理方式简便的紧凑型网关。"
@@ -16,6 +16,8 @@ ref: ["/articles/the-ideal-ubiquiti-unifi-networking-setup-both-simple-and-advan
 
 在快速发展的网络解决方案领域，Ubiquiti 的 UniFi Express 凭借紧凑、高性能的网关和 WiFi 6 接入点脱颖而出。本评测介绍其规格、功能及与其他设备的区别，并分析它是否适合家庭和小型企业网络。
 
+**购买前先核对型号。** 初代 [UniFi Express (UX)](https://techspecs.ui.com/unifi/cloud-gateways/ux) 可管理四台额外的 UniFi 设备。Ubiquiti 表示 UniFi Network 9.0 分支会收到关键安全修复和部分功能改进。若需要 Network 9.1 或更新版本，请比较 [UniFi Express 7 (UX7)](https://techspecs.ui.com/unifi/cloud-gateways/ux7)，其规格列出至少 30 台受管设备，并支持入侵检测和防御。计划接入控制器的交换机和无线接入点，应与连接 Wi-Fi 的手机和笔记本电脑分开计数。五台额外的 UniFi 设备超过了初代 UX 的上限。
+
 ## UniFi Express 简介
 
 UniFi Express 将新一代防火墙、应用感知功能和内置 WiFi 6 接入点集成在简洁紧凑的机身中，简化了网络管理。本评测将分析它的功能和限制，并与其他 UniFi 网关进行比较。
@@ -26,9 +28,9 @@ ______
 
 ## 技术性能：UniFi Express 规格
 
-{{< figure src="sos-unifi-express.webp" alt="Ubiquiti UniFi Express" caption="Ubiquiti UniFi Express" link="https://amzn.to/418yMvj" >}}
+{{< figure src="sos-unifi-express.webp" alt="初代 Ubiquiti UniFi Express（UX）" caption="初代 Ubiquiti UniFi Express（UX）" link="https://amzn.to/418yMvj" >}}
 
-UniFi Express 配备 1 GHz 双核 ARM Cortex-A53 CPU 和 1 GB DDR3L 内存。0.9 英寸显示屏可显示实时信息。其最高吞吐量为 1 Gbps，但也有一些限制：缺少 Suspicious Activity 功能，且最多仅支持 5 台 UniFi 设备。
+UniFi Express 配备 1 GHz 双核 ARM Cortex-A53 CPU 和 1 GB DDR3L 内存。0.9 英寸显示屏可显示实时信息。其最高吞吐量为 1 Gbps，但也有一些限制：缺少 Suspicious Activity 功能，且最多仅支持 4 台 UniFi 设备。
 
 - **CPU：** 1 GHz 双核 ARM Cortex-A53
 - **内存：** 1 GB DDR3L
@@ -65,6 +67,8 @@ ______
 {{< figure src="sos-unifi-express-vs-unifi-gateway-lite.webp" alt="Ubiquiti UniFi Express 与 Ubiquiti UniFi Gateway Lite 对比" caption="Ubiquiti UniFi Express 与 Ubiquiti UniFi Gateway Lite 对比" link="https://amzn.to/3uPFKta" >}}
 
 比较 Ubiquiti 的 UniFi Express、UniFi Gateway Lite、UniFi Dream Router (UDR) 和 UniFi Dream Machine Pro (UDM Pro/SE)，有助于根据不同网络需求选择合适的网关。
+
+下列价格仅作历史参考。比较报价前，请核对型号和当前商品页面。
 
 ### UniFi Express
 

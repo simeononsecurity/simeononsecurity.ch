@@ -1,7 +1,7 @@
 ---
 title: "Ubiquiti UniFi Express: مراجعة بوابة مدمجة ونقطة وصول WiFi 6"
 date: 2024-01-03
-lastmod: 2026-11-08
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "مراجعة UniFi Express بوصفه بوابة مدمجة تضم نقطة وصول WiFi 6 وتوفر إدارة مبسطة."
@@ -16,6 +16,8 @@ ref: ["/articles/the-ideal-ubiquiti-unifi-networking-setup-both-simple-and-advan
 
 في سوق حلول الشبكات سريع التطور، يبرز UniFi Express من Ubiquiti بصفته بوابة مدمجة وقوية مزودة بنقطة وصول WiFi 6. تستعرض هذه المراجعة المواصفات والميزات والفروق عن الأجهزة الأخرى، وتوضح مدى ملاءمة UniFi Express للشبكات المنزلية وشبكات الشركات الصغيرة.
 
+**تحقق من رقم الطراز قبل الشراء.** يدير [UniFi Express (UX)](https://techspecs.ui.com/unifi/cloud-gateways/ux) الأصلي أربعة أجهزة UniFi إضافية. تذكر Ubiquiti إصلاحات أمنية حرجة وتحسينات مختارة لفرع UniFi Network 9.0. إذا احتجت إلى الإصدار 9.1 أو أحدث، فقارن مع [UniFi Express 7 (UX7)](https://techspecs.ui.com/unifi/cloud-gateways/ux7)، الذي تدعمه المواصفات لإدارة 30 جهازاً أو أكثر وكشف التسلل ومنعه. احسب المحولات ونقاط الوصول التي ستضمها إلى وحدة الإدارة بصورة منفصلة عن الهواتف والحواسيب المتصلة لاسلكياً. خمسة أجهزة UniFi إضافية تتجاوز حد UX.
+
 ## نظرة على UniFi Express
 
 يبسّط UniFi Express إدارة الشبكة من خلال الجمع بين جدار حماية من الجيل التالي، وميزات تراعي التطبيقات، ونقطة وصول WiFi 6 مدمجة ضمن تصميم نحيف ومدمج. تستعرض هذه المراجعة قدراته وحدوده وتقارنه ببوابات UniFi الأخرى.
@@ -26,9 +28,9 @@ ______
 
 ## الإمكانات التقنية: مواصفات UniFi Express
 
-{{< figure src="sos-unifi-express.webp" alt="Ubiquiti UniFi Express" caption="Ubiquiti UniFi Express" link="https://amzn.to/418yMvj" >}}
+{{< figure src="sos-unifi-express.webp" alt="طراز Ubiquiti UniFi Express الأصلي (UX)" caption="طراز Ubiquiti UniFi Express الأصلي (UX)" link="https://amzn.to/418yMvj" >}}
 
-يضم UniFi Express معالج ARM Cortex-A53 ثنائي النواة بتردد 1 GHz وذاكرة DDR3L بسعة 1 GB. تعرض الشاشة ذات القياس 0.9 بوصة معلومات آنية وتكمل المواصفات التقنية للجهاز. يبلغ الحد الأقصى لمعدل النقل 1 Gbps، لكن توجد قيود: لا تتوفر ميزات Suspicious Activity، ولا يدعم الجهاز سوى 5 أجهزة UniFi.
+يضم UniFi Express معالج ARM Cortex-A53 ثنائي النواة بتردد 1 GHz وذاكرة DDR3L بسعة 1 GB. تعرض الشاشة ذات القياس 0.9 بوصة معلومات آنية وتكمل المواصفات التقنية للجهاز. يبلغ الحد الأقصى لمعدل النقل 1 Gbps، لكن توجد قيود: لا تتوفر ميزات Suspicious Activity، ولا يدعم الجهاز سوى 4 أجهزة UniFi.
 
 - **المعالج:** ARM Cortex-A53 ثنائي النواة بتردد 1 GHz
 - **الذاكرة:** 1 GB DDR3L
@@ -65,6 +67,8 @@ ______
 {{< figure src="sos-unifi-express-vs-unifi-gateway-lite.webp" alt="مقارنة Ubiquiti UniFi Express مع Ubiquiti UniFi Gateway Lite" caption="مقارنة Ubiquiti UniFi Express مع Ubiquiti UniFi Gateway Lite" link="https://amzn.to/3uPFKta" >}}
 
 تساعد مقارنة UniFi Express وUniFi Gateway Lite وUniFi Dream Router (UDR) وUniFi Dream Machine Pro (UDM Pro/SE) من Ubiquiti على اختيار البوابة المناسبة لاحتياجات الشبكة المختلفة.
+
+الأسعار أدناه مرجع تاريخي. تحقق من الطراز وعرضه الحالي قبل مقارنة العروض.
 
 ### UniFi Express
 

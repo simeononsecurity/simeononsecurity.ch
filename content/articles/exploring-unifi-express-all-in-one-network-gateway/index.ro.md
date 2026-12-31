@@ -1,7 +1,7 @@
 ---
 title: "Ubiquiti UniFi Express: recenzie pentru gateway-ul compact cu punct de acces WiFi 6"
 date: 2024-01-03
-lastmod: 2026-11-08
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Recenzie a UniFi Express, un gateway compact cu punct de acces WiFi 6 și administrare simplificată."
@@ -16,6 +16,8 @@ ref: ["/articles/the-ideal-ubiquiti-unifi-networking-setup-both-simple-and-advan
 
 Într-o piață a soluțiilor de rețea care evoluează rapid, UniFi Express de la Ubiquiti se remarcă printr-un gateway compact și performant, cu punct de acces WiFi 6. Această recenzie detaliată analizează specificațiile, funcțiile și diferențele față de alte dispozitive și evaluează dacă UniFi Express este potrivit pentru rețele de acasă și afaceri mici.
 
+**Verifică numărul modelului înainte de cumpărare.** [UniFi Express (UX)](https://techspecs.ui.com/unifi/cloud-gateways/ux) original gestionează patru dispozitive UniFi suplimentare. Ubiquiti menționează corecții critice de securitate și anumite îmbunătățiri pentru ramura UniFi Network 9.0. Pentru Network 9.1 sau o versiune ulterioară, compară cu [UniFi Express 7 (UX7)](https://techspecs.ui.com/unifi/cloud-gateways/ux7), care indică cel puțin 30 de dispozitive gestionate și detecție și prevenire a intruziunilor. Numără separat comutatoarele și punctele de acces de adoptat față de telefoanele și laptopurile conectate prin Wi-Fi. Cinci dispozitive UniFi suplimentare depășesc limita modelului UX original.
+
 ## Prezentarea UniFi Express
 
 UniFi Express simplifică administrarea rețelei prin integrarea unui firewall de generație nouă, a funcțiilor care țin cont de aplicații și a unui punct de acces WiFi 6 într-un design elegant și compact. Recenzia analizează capacitățile și limitele dispozitivului și îl compară cu alte gateway-uri UniFi.
@@ -26,9 +28,9 @@ ______
 
 ## Specificații tehnice pentru UniFi Express
 
-{{< figure src="sos-unifi-express.webp" alt="Ubiquiti UniFi Express" caption="Ubiquiti UniFi Express" link="https://amzn.to/418yMvj" >}}
+{{< figure src="sos-unifi-express.webp" alt="Modelul original Ubiquiti UniFi Express (UX)" caption="Modelul original Ubiquiti UniFi Express (UX)" link="https://amzn.to/418yMvj" >}}
 
-UniFi Express are un procesor ARM Cortex-A53 dual-core la 1 GHz și 1 GB de memorie DDR3L. Ecranul de 0,9 inchi afișează informații în timp real și completează specificațiile tehnice. Debitul maxim este de 1 Gbps, dar există limitări: funcțiile Suspicious Activity lipsesc, iar dispozitivul acceptă doar 5 dispozitive UniFi.
+UniFi Express are un procesor ARM Cortex-A53 dual-core la 1 GHz și 1 GB de memorie DDR3L. Ecranul de 0,9 inchi afișează informații în timp real și completează specificațiile tehnice. Debitul maxim este de 1 Gbps, dar există limitări: funcțiile Suspicious Activity lipsesc, iar dispozitivul acceptă doar 4 dispozitive UniFi.
 
 - **CPU:** ARM Cortex-A53 dual-core la 1 GHz
 - **Memorie:** 1 GB DDR3L
@@ -65,6 +67,8 @@ ______
 {{< figure src="sos-unifi-express-vs-unifi-gateway-lite.webp" alt="Ubiquiti UniFi Express comparat cu Ubiquiti UniFi Gateway Lite" caption="Ubiquiti UniFi Express comparat cu Ubiquiti UniFi Gateway Lite" link="https://amzn.to/3uPFKta" >}}
 
 Comparația dintre UniFi Express, UniFi Gateway Lite, UniFi Dream Router (UDR) și UniFi Dream Machine Pro (UDM Pro/SE) de la Ubiquiti ajută la alegerea gateway-ului potrivit pentru diferite cerințe de rețea.
+
+Prețurile de mai jos sunt repere istorice. Verifică modelul și pagina actuală înainte de a compara ofertele.
 
 ### UniFi Express
 

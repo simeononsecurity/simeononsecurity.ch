@@ -1,7 +1,7 @@
 ---
 title: "Ubiquiti UniFi Express : test d'une passerelle compacte avec point d'accès WiFi 6"
 date: 2024-01-03
-lastmod: 2026-11-08
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Test de UniFi Express, une passerelle compacte avec point d'accès WiFi 6 et gestion simplifiée."
@@ -16,6 +16,8 @@ ref: ["/articles/the-ideal-ubiquiti-unifi-networking-setup-both-simple-and-advan
 
 Dans un secteur des réseaux en évolution rapide, UniFi Express d'Ubiquiti se distingue par son format compact et son association d'une passerelle performante et d'un point d'accès WiFi 6. Ce test détaillé examine ses caractéristiques, ses fonctions et ses différences avec d'autres appareils, puis évalue son intérêt pour les réseaux domestiques et les petites entreprises.
 
+**Vérifiez le numéro de modèle avant l’achat.** L’[UniFi Express (UX)](https://techspecs.ui.com/unifi/cloud-gateways/ux) d’origine gère quatre appareils UniFi supplémentaires. Ubiquiti indique que la branche UniFi Network 9.0 reçoit des correctifs critiques et certaines améliorations. Pour Network 9.1 ou ultérieur, comparez l’[UniFi Express 7 (UX7)](https://techspecs.ui.com/unifi/cloud-gateways/ux7), annoncé pour au moins 30 appareils gérés et avec détection et prévention des intrusions. Comptez à part les commutateurs et points d’accès à adopter, indépendamment des téléphones et ordinateurs connectés en Wi-Fi. Cinq appareils UniFi supplémentaires dépassent la limite de l’UX d’origine.
+
 ## Présentation de UniFi Express
 
 UniFi Express simplifie la gestion réseau en réunissant un pare-feu de nouvelle génération, des fonctions adaptées aux applications et un point d'accès WiFi 6 intégré dans un boîtier compact et élégant. Ce test examine ses capacités et ses limites, puis le compare aux autres passerelles UniFi.
@@ -26,9 +28,9 @@ ______
 
 ## Performances techniques : caractéristiques de UniFi Express
 
-{{< figure src="sos-unifi-express.webp" alt="Ubiquiti UniFi Express" caption="Ubiquiti UniFi Express" link="https://amzn.to/418yMvj" >}}
+{{< figure src="sos-unifi-express.webp" alt="Modèle d’origine Ubiquiti UniFi Express (UX)" caption="Modèle d’origine Ubiquiti UniFi Express (UX)" link="https://amzn.to/418yMvj" >}}
 
-UniFi Express intègre un processeur ARM Cortex-A53 à deux cœurs cadencé à 1 GHz et 1 Go de mémoire DDR3L. Son écran de 0,9 pouce affiche des informations en temps réel et complète ses caractéristiques techniques. Le débit maximal atteint 1 Gbit/s. Certaines limites sont à prendre en compte : les fonctions Suspicious Activity sont absentes et l'appareil ne prend en charge que 5 appareils UniFi.
+UniFi Express intègre un processeur ARM Cortex-A53 à deux cœurs cadencé à 1 GHz et 1 Go de mémoire DDR3L. Son écran de 0,9 pouce affiche des informations en temps réel et complète ses caractéristiques techniques. Le débit maximal atteint 1 Gbit/s. Certaines limites sont à prendre en compte : les fonctions Suspicious Activity sont absentes et l'appareil ne prend en charge que 4 appareils UniFi.
 
 - **Processeur :** ARM Cortex-A53 à deux cœurs, 1 GHz
 - **Mémoire :** 1 Go DDR3L
@@ -65,6 +67,8 @@ ______
 {{< figure src="sos-unifi-express-vs-unifi-gateway-lite.webp" alt="Ubiquiti UniFi Express comparé à Ubiquiti UniFi Gateway Lite" caption="Ubiquiti UniFi Express comparé à Ubiquiti UniFi Gateway Lite" link="https://amzn.to/3uPFKta" >}}
 
 La comparaison entre UniFi Express, UniFi Gateway Lite, UniFi Dream Router (UDR) et UniFi Dream Machine Pro (UDM Pro/SE) permet de choisir la passerelle adaptée aux besoins du réseau.
+
+Les prix ci-dessous sont des repères historiques. Vérifiez le modèle et la fiche actuelle avant de comparer les offres.
 
 ### UniFi Express
 

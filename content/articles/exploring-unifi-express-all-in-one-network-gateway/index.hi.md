@@ -1,7 +1,7 @@
 ---
 title: "Ubiquiti UniFi Express: WiFi 6 एक्सेस पॉइंट वाले कॉम्पैक्ट गेटवे की समीक्षा"
 date: 2024-01-03
-lastmod: 2026-11-08
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "WiFi 6 एक्सेस पॉइंट और सरल प्रबंधन वाले कॉम्पैक्ट गेटवे UniFi Express की समीक्षा।"
@@ -16,6 +16,8 @@ ref: ["/articles/the-ideal-ubiquiti-unifi-networking-setup-both-simple-and-advan
 
 तेजी से बदलते नेटवर्किंग समाधानों के बीच Ubiquiti का UniFi Express एक उल्लेखनीय विकल्प है। इसमें कॉम्पैक्ट, शक्तिशाली गेटवे के साथ WiFi 6 एक्सेस पॉइंट मिलता है। यह विस्तृत समीक्षा विनिर्देशों, सुविधाओं और दूसरे उपकरणों से तुलना बताती है, और घर तथा छोटे व्यवसाय के नेटवर्क के लिए इसकी उपयुक्तता पर चर्चा करती है।
 
+**खरीदने से पहले मॉडल नंबर जाँचें।** मूल [UniFi Express (UX)](https://techspecs.ui.com/unifi/cloud-gateways/ux) चार अतिरिक्त UniFi डिवाइस संभालता है। Ubiquiti के अनुसार UniFi Network 9.0 शाखा को गंभीर सुरक्षा सुधार और कुछ फ़ीचर सुधार मिलते हैं। Network 9.1 या नए संस्करण के लिए [UniFi Express 7 (UX7)](https://techspecs.ui.com/unifi/cloud-gateways/ux7) से तुलना करें। इसकी विशिष्टताओं में कम से कम 30 प्रबंधित डिवाइस और घुसपैठ की पहचान तथा रोकथाम हैं। जिन स्विच और ऐक्सेस पॉइंट को नियंत्रक में जोड़ना है, उन्हें वाई-फ़ाई पर जुड़े फ़ोन और लैपटॉप से अलग गिनें। पाँच अतिरिक्त UniFi डिवाइस मूल UX की सीमा से अधिक हैं।
+
 ## UniFi Express का परिचय
 
 UniFi Express एक आकर्षक, कॉम्पैक्ट डिज़ाइन में अगली पीढ़ी का फ़ायरवॉल, एप्लिकेशन-अवेयर सुविधाएँ और अंतर्निर्मित WiFi 6 एक्सेस पॉइंट जोड़कर नेटवर्क प्रबंधन सरल बनाता है। यह समीक्षा इसकी क्षमताओं और सीमाओं का विश्लेषण करती है और इसे दूसरे UniFi गेटवे से तुलना करती है।
@@ -26,9 +28,9 @@ ______
 
 ## तकनीकी खूबियाँ: UniFi Express के विनिर्देश
 
-{{< figure src="sos-unifi-express.webp" alt="Ubiquiti UniFi Express" caption="Ubiquiti UniFi Express" link="https://amzn.to/418yMvj" >}}
+{{< figure src="sos-unifi-express.webp" alt="Ubiquiti UniFi Express का मूल मॉडल (UX)" caption="Ubiquiti UniFi Express का मूल मॉडल (UX)" link="https://amzn.to/418yMvj" >}}
 
-UniFi Express में 1 GHz पर चलने वाला डुअल-कोर ARM Cortex-A53 CPU और 1 GB DDR3L मेमोरी है। इसका 0.9-इंच डिस्प्ले रीयल-टाइम जानकारी दिखाता है। अधिकतम थ्रूपुट 1 Gbps है, लेकिन कुछ सीमाएँ हैं: Suspicious Activity सुविधाएँ उपलब्ध नहीं हैं और यह केवल 5 UniFi डिवाइस का समर्थन करता है।
+UniFi Express में 1 GHz पर चलने वाला डुअल-कोर ARM Cortex-A53 CPU और 1 GB DDR3L मेमोरी है। इसका 0.9-इंच डिस्प्ले रीयल-टाइम जानकारी दिखाता है। अधिकतम थ्रूपुट 1 Gbps है, लेकिन कुछ सीमाएँ हैं: Suspicious Activity सुविधाएँ उपलब्ध नहीं हैं और यह केवल 4 UniFi डिवाइस का समर्थन करता है।
 
 - **CPU:** 1 GHz डुअल-कोर ARM Cortex-A53
 - **मेमोरी:** 1 GB DDR3L
@@ -65,6 +67,8 @@ ______
 {{< figure src="sos-unifi-express-vs-unifi-gateway-lite.webp" alt="Ubiquiti UniFi Express और Ubiquiti UniFi Gateway Lite की तुलना" caption="Ubiquiti UniFi Express और Ubiquiti UniFi Gateway Lite की तुलना" link="https://amzn.to/3uPFKta" >}}
 
 Ubiquiti के UniFi Express, UniFi Gateway Lite, UniFi Dream Router (UDR) और UniFi Dream Machine Pro (UDM Pro/SE) की तुलना करने से अलग-अलग नेटवर्क आवश्यकताओं के लिए सही गेटवे चुनने में मदद मिलती है।
+
+नीचे दी गई कीमतें पुराने संदर्भ के लिए हैं। ऑफ़रों की तुलना से पहले मॉडल और मौजूदा सूची देखें।
 
 ### UniFi Express
 

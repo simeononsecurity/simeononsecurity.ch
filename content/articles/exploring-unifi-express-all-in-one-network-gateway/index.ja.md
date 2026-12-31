@@ -1,7 +1,7 @@
 ---
 title: "Ubiquiti UniFi Express：コンパクトなゲートウェイとWiFi 6アクセスポイントのレビュー"
 date: 2024-01-03
-lastmod: 2026-11-08
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "WiFi 6アクセスポイントを備えたコンパクトなゲートウェイ、UniFi Expressの機能と簡単な管理方法を紹介します。"
@@ -16,6 +16,8 @@ ref: ["/articles/the-ideal-ubiquiti-unifi-networking-setup-both-simple-and-advan
 
 ネットワークソリューションが急速に進化する中、UbiquitiのUniFi Expressは、コンパクトながら高性能なゲートウェイとWiFi 6アクセスポイントを備えた製品です。このレビューでは、仕様や機能、他製品との比較を取り上げ、家庭や小規模事業者のネットワークに適しているかを説明します。
 
+**購入前に型番を確認してください。** 初代 [UniFi Express (UX)](https://techspecs.ui.com/unifi/cloud-gateways/ux) は追加の UniFi 機器を4台管理します。Ubiquiti は UniFi Network 9.0 系で重大なセキュリティ修正と一部の改善を提供すると案内しています。Network 9.1 以降が必要なら、30台以上の管理と侵入検知・防御に対応する [UniFi Express 7 (UX7)](https://techspecs.ui.com/unifi/cloud-gateways/ux7) と比較します。管理に追加するスイッチやアクセスポイントと、Wi-FiにつなぐスマートフォンやノートPCは別に数えます。追加が5台なら初代 UX の上限を超えます。
+
 ## UniFi Expressの概要
 
 UniFi Expressは、次世代ファイアウォール、アプリケーション認識機能、内蔵WiFi 6アクセスポイントをスリムでコンパクトな筐体にまとめ、ネットワーク管理を簡素化します。このレビューでは、機能と制限を詳しく見て、他のUniFiゲートウェイと比較します。
@@ -26,9 +28,9 @@ ______
 
 ## 技術仕様：UniFi Expressのスペック
 
-{{< figure src="sos-unifi-express.webp" alt="Ubiquiti UniFi Express" caption="Ubiquiti UniFi Express" link="https://amzn.to/418yMvj" >}}
+{{< figure src="sos-unifi-express.webp" alt="初代 Ubiquiti UniFi Express (UX)" caption="初代 Ubiquiti UniFi Express (UX)" link="https://amzn.to/418yMvj" >}}
 
-UniFi Expressには、1 GHzで動作するデュアルコアARM Cortex-A53 CPUと1 GBのDDR3Lメモリが搭載されています。0.9インチのディスプレイにはリアルタイム情報が表示されます。最大スループットは1 Gbpsですが、Suspicious Activity機能がなく、UniFiデバイスのサポート数が5台に限られるなどの制約があります。
+UniFi Expressには、1 GHzで動作するデュアルコアARM Cortex-A53 CPUと1 GBのDDR3Lメモリが搭載されています。0.9インチのディスプレイにはリアルタイム情報が表示されます。最大スループットは1 Gbpsですが、Suspicious Activity機能がなく、UniFiデバイスのサポート数が4台に限られるなどの制約があります。
 
 - **CPU：** 1 GHzデュアルコアARM Cortex-A53
 - **メモリ：** 1 GB DDR3L
@@ -65,6 +67,8 @@ ______
 {{< figure src="sos-unifi-express-vs-unifi-gateway-lite.webp" alt="Ubiquiti UniFi ExpressとUbiquiti UniFi Gateway Liteの比較" caption="Ubiquiti UniFi ExpressとUbiquiti UniFi Gateway Liteの比較" link="https://amzn.to/3uPFKta" >}}
 
 UbiquitiのUniFi Express、UniFi Gateway Lite、UniFi Dream Router (UDR)、UniFi Dream Machine Pro (UDM Pro/SE)を比較すると、ネットワークの要件に合うゲートウェイを選びやすくなります。
+
+以下の価格は当時の参考値です。比較する前に、型番と現在の製品ページを確認してください。
 
 ### UniFi Express
 
