@@ -1,10 +1,10 @@
 ---
 title: "CompTIA SecAI+ (CY0-001): AI-assisted Security"
 date: 2025-01-01
-lastmod: 2026-12-30
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Master AI-assisted security for the CompTIA SecAI+ CY0-001 exam. Learn AI-enabled security tools, defensive use cases, security automation, CI/CD integration, and how attackers weaponize AI for deepfakes, social engineering, and automated attack generation."
+description: "Study SecAI+ CY0-001 defensive tools and AI-assisted automation. Compare source and package scans, workflow tests, and rollback evidence."
 genre: ["CompTIA SecAI+ Course", "AI-assisted Security", "Security Automation", "Threat Detection", "Deepfakes", "Offensive AI", "AI Security", "CY0-001", "SOAR", "Cybersecurity"]
 tags: ["CompTIA SecAI+", "CY0-001", "AI security tools", "anomaly detection", "pattern recognition", "threat modeling", "incident management", "fraud detection", "low-code automation", "no-code automation", "Model Context Protocol", "MCP server", "CI/CD code scanning", "software composition analysis", "deepfake", "disinformation", "AI social engineering", "AI-generated malware", "payload generation", "automated attack generation", "AI honeypot"]
 cover: "/img/cover/comptia-secai-plus-ai-assisted-security.webp"
@@ -125,6 +125,18 @@ An agent drafts a ticket from a synthetic alert. A retry delivers the same event
 3. **Model test.** Compare the draft with the alert. Reject any draft claiming an analyst approved closure without an approval record.
 
 **Release decision.** Block promotion if two tickets appear. If a limited rollout reveals the same fault, pause writes and restore the previous workflow. Reconcile duplicate tickets separately. Rolling back software leaves records already written in the ticket system.
+
+### Rehearse a rollback with a changed record format (3.3)
+
+A candidate alert workflow writes revision 2 records. The previous workflow accepts revision 1 only. The change owner requires rollback to resume processing without losing any accepted alerts.
+
+| Supplied test result | What passed | What to decide |
+|---|---|---|
+| Unit test for the revision 2 parser | The parser accepts the required fields and rejects a missing event ID. | Keep the result with the candidate build. |
+| Regression and model tests on the candidate | The expected alerts reach the right queue. Each draft preserves its alert's reference and uses the approved facts. | The candidate passes these checks. |
+| Rollback rehearsal with a queued revision 2 record | The previous worker starts, then rejects the queued record. | Hold promotion. The restore fails the processing requirement. |
+
+**Define the next test.** Ask the owner to choose an approved recovery plan, such as an approved fallback worker tested on both formats or pausing new writes and draining revision 2 records before restoring the old worker. In the rehearsal, keep the same event IDs. Verify every accepted alert has one downstream record and that any paused inputs have a documented owner and recovery path. Record which build, model, and record revisions the result covers. The change owner reviews this evidence before authorizing deployment or automated rollback.
 
 ## Offensive Misuse of AI
 

@@ -1,10 +1,10 @@
 ---
 title: "CompTIA SecAI+ (CY0-001)"
 date: 2025-01-01
-lastmod: 2026-12-30
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Master AI governance, risk, and compliance for the CompTIA SecAI+ CY0-001 exam. Learn AI governance structures, AI roles, responsible AI principles, AI-specific risks, shadow AI, and frameworks like the EU AI Act, OECD, ISO, and NIST AI RMF."
+description: "Study SecAI+ CY0-001 AI governance, roles, and responsible use. Check independent model evaluation, privacy budgets, and vendor evidence."
 genre: ["CompTIA SecAI+ Course", "AI Governance", "Risk Management", "Compliance", "Responsible AI", "AI Ethics", "AI Security", "CY0-001", "NIST AI RMF", "EU AI Act"]
 tags: ["CompTIA SecAI+", "CY0-001", "AI governance", "AI Center of Excellence", "responsible AI", "fairness", "transparency", "explainability", "accountability", "consistency", "shadow AI", "shadow IT", "EU AI Act", "OECD AI Principles", "ISO AI standards", "NIST AI RMF", "differential privacy", "data sovereignty", "sensitive data governance", "third-party compliance", "AI risk management"]
 cover: "/img/cover/comptia-secai-plus-ai-governance-risk-compliance.webp"
@@ -45,6 +45,20 @@ Securing and governing AI takes a team with clear divisions of labor. Know who b
 | **AI auditor** | Independently reviews AI systems for compliance and quality |
 
 *Separate the builders from the reviewers. The AI auditor and AI risk analyst provide independent oversight, so they should not report to the team shipping the model they review.*
+
+### Assign owners for an independent evaluation (4.1 and 4.2)
+
+A help desk model scores 96% on a validation set. A reviewer finds incident `LAB-17` in the training inventory and a paraphrase of the same incident in the validation inventory. The files have different SHA-256 digests. The release policy requires validation on incidents absent from training.
+
+| Assigned role | Evidence to produce |
+|---|---|
+| Data engineer | Trace original and derived records to the source incident ID. Build train and validation inventories with distinct incident IDs. |
+| Data scientist | Rerun the evaluation on the corrected validation set and record the result by request category. |
+| MLOps engineer | Bind the evaluation receipt to the candidate model and the corrected dataset revision in the release pipeline. |
+| AI risk analyst | Assess the risk of relying on the original score and record who owns the release decision. |
+| AI auditor | Independently check the two inventories, evaluation receipt, and approval against the stated release policy. |
+
+**Hold the release.** Different digests identify different file bytes. The shared incident ID identifies overlapping source material. Keep the original result in the review record with its limit. Resume the release decision when the corrected evaluation and independent review satisfy the policy. [NIST AI Risk Management Framework, Govern and Measure](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf)
 
 ## Responsible AI Principles
 
