@@ -1,6 +1,7 @@
 ---
 title: "CEH v13: Hacking Wireless Networks"
 date: 2025-01-01
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Master hacking wireless networks for the EC-Council Certified Ethical Hacker (CEH v13) exam. Learn Wi-Fi encryption, WPA2 handshake capture, evil twin attacks, Bluetooth threats, and WPA3 defenses."
@@ -75,6 +76,8 @@ Protected Management Frames (802.11w/PMF) help protect selected robust managemen
 ## Distinguish personal and enterprise authentication
 
 The **WPA2** passphrase example above applies to WPA2-Personal with a shared secret. WPA2-Enterprise uses 802.1X and an Extensible Authentication Protocol (EAP) method. With EAP-TLS, the client and authentication server present certificates. There is no shared Wi-Fi passphrase to assess in this configuration.
+
+**Compare two managed clients.** After a scheduled certificate renewal, updated devices connect and a kiosk with the previous trust profile reports an unknown issuer. Compare the kiosk's installed profile revision, expected server identity and certificate chain with the approved renewal record. If the access point and identity match inventory, have the device owner apply the approved profile and record a successful connection. Escalate an unrecognized access point or unexpected certificate identity as a separate observation.
 
 A **wireless intrusion detection system (WIDS)** flags an unfamiliar access point advertising the office network name. Compare the radio identifier, location, and enrollment record with the controller inventory. *A recently replaced access point and an unauthorized device both warrant investigation until the owner reconciles the records.*
 

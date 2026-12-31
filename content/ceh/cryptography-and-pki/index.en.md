@@ -4,7 +4,7 @@ date: 2025-01-01
 toc: true
 draft: false
 description: "Master cryptography and PKI for the EC-Council Certified Ethical Hacker (CEH v13) exam. Learn symmetric and asymmetric encryption, PKI components, crypto attacks, the TLS handshake, and key management."
-lastmod: 2026-10-10
+lastmod: 2026-12-31
 genre: ["EC-Council CEH Course", "Ethical Hacking", "Penetration Testing", "Offensive Security", "Cybersecurity", "Network Security", "Security Testing", "Hacking Techniques", "CEH Certification", "Information Security"]
 tags: ["CEH", "CEH v13", "ethical hacking", "EC-Council", "penetration testing", "cryptography and pki", "offensive security", "cybersecurity", "hacking", "security testing"]
 cover: "/img/cover/ceh-v13-cryptography-pki-illustration.webp"
@@ -92,6 +92,8 @@ A traveler carries a laptop and emails a confidential attachment. **Full-disk en
 ## Choose the tool for the evidence
 
 A certificate inspection tool such as OpenSSL shows the subject identities, issuer, validity and permitted key use. A TLS client records the presented chain and negotiated protocol for one connection. A digest tool compares file contents with a trusted reference digest. Matching digests support an integrity check. Verify the approval and origin of the reference separately before trusting the file.
+
+**Check the service identity after renewal.** An internal client requests `billing.example`. The presented certificate chains to the approved issuer and is within its validity dates. Its subject alternative names list only `reports.example`. The check fails for the requested service identity. Record the expected name and presented names, then ask the service owner to install the approved billing certificate and repeat the validation with the same client trust policy.
 
 ## Next Steps
 

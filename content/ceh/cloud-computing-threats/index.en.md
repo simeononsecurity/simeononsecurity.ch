@@ -1,6 +1,7 @@
 ---
 title: "CEH v13: Cloud Computing Threats"
 date: 2025-01-01
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Master cloud computing threats for the EC-Council Certified Ethical Hacker (CEH v13) exam. Learn the shared responsibility model, cloud misconfigurations, IAM weaknesses, ScoutSuite, Pacu, container escape, and CSPM."
@@ -97,6 +98,8 @@ Cloud security posture management (CSPM) tools detect and report configuration r
 ## Identify the container boundary
 
 A container image packages the application and its dependencies. A running container uses an isolated process environment and generally shares the host kernel. A virtual machine has its own guest kernel. When reviewing a container finding, identify the running image, workload identity, host or node, and exposed mounts. A patched image in a registry gives no assurance that existing replicas use it.
+
+**Verify a rollout with three replicas.** The registry lists an approved patched digest. An inventory export shows two running replicas use that digest and one still runs the previous digest. Keep the finding open for the third replica. Ask the workload owner to verify the rollout and record the digest, workload identity and timestamp for each running replica. Check whether an attached volume or runtime configuration changes the result of the original finding.
 
 ## Next Steps
 
