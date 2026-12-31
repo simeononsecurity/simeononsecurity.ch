@@ -93,6 +93,18 @@ You test software with several methods because each finds different flaws.
 
 **SAST** finds some flaws early but produces false positives. **DAST** observes the paths exercised during testing. **SCA** flags known issues in identified dependencies. Combine the methods with code review, architecture review, and focused tests. No combination guarantees full coverage.
 
+### Match application tests to a release
+
+**April 2024 and April 2027, objective 8.2.** A release gate requires static analysis of the approved source and a running test of the export feature. The brief says a reporting user must receive a sample export and an unassigned user must receive a denial with no export. Both requests use fictional records in an approved test environment.
+
+| Evidence | Target and scope |
+|---|---|
+| **Static report** | No high-severity findings in the approved source revision |
+| **Dynamic report** | No findings on the current release candidate. The run covered the sign-in page only. |
+| **Export test** | Both expected outcomes passed on the previous release candidate |
+
+**Keep the release gate open.** Static analysis and sign-in testing cover different parts of the requirement. The export result belongs to an earlier build. Repeat both export checks on the current candidate. Record the build identity, test role, decision and export result. Report which paths passed and which paths still lack evidence.
+
 ## Assessing Acquired Software
 
 Most organizations buy more software than they build, so you assess what you acquire.

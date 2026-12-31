@@ -4,7 +4,7 @@ date: 2025-01-01
 lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Study eight CISSP domains and both exam outlines. Practice security-label decisions, access enforcement, and configuration review."
+description: "Study eight CISSP domains and both exam outlines. Practice security labels, access enforcement, configuration review, and release decisions."
 genre: ["ISC2 CISSP Course", "Cybersecurity Certification", "Security Management", "Security Architecture", "Risk Management", "ISC2 Certification", "Information Security", "Security Operations", "Network Security", "Identity Management"]
 tags: ["ISC2 CISSP", "CISSP", "security and risk management", "asset security", "security architecture", "network security", "identity and access management", "security assessment", "security operations", "software development security", "cryptography", "risk management", "ISC2 certification"]
 course_landing: true
@@ -219,3 +219,5 @@ Use the numbered objectives above for the lesson sequence. Keep separate records
 | 8 | [Review a hosted function](/cissp/software-development-security/#review-a-hosted-function-april-2027-objectives-82-and-84) | Runtime and dependency owners, deployed component evidence and the acceptance decision. |
 
 For examples that use supplied evidence, record your interpretation and the missing check. For a live control check, use an approved test environment and preserve the observed result.
+
+Use the [patch pilot decision](/cissp/security-operations/#decide-whether-to-expand-a-patch-pilot) and the [application test review](/cissp/software-development-security/#match-application-tests-to-a-release) to compare successful checks with an unmet rollout requirement. Both exercises apply to the April 2024 and April 2027 outlines.

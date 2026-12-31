@@ -138,6 +138,18 @@ An incident affects a records service during a holiday. A vendor supplies a fix 
 3. **Control the change (7.9).** Use the emergency approval path. Capture the previous configuration, pilot the fix and define the rollback trigger before rollout. Record any deviation from normal review.
 4. **Verify recovery (7.10 to 7.13).** Check the installed version, repeat the control check and reconcile a sample transaction with the process owner. Compare elapsed time and the restored data point with the recovery objectives. Schedule a follow-up exercise if the incident left the alternate site untested.
 
+### Decide whether to expand a patch pilot
+
+**April 2024 and April 2027, objectives 7.8 and 7.9.** An emergency change approves a patch on one pilot node. The release plan requires the patched build and a successful test invoice before any rollout to the second node. The change record says to drain the pilot from service if invoice processing fails.
+
+| Record | Observed result |
+|---|---|
+| **Patch inventory** | Pilot runs the fixed build. The second node runs the previous build. |
+| **Pilot service check** | Health check replies. A synthetic invoice remains queued past the acceptance deadline. |
+| **Release record** | One pilot approval. No approval for the second node. |
+
+**Stop expansion and follow the drain plan.** The installed build satisfies the pilot version check. The missing invoice result fails the change acceptance test. Record the second node as open and keep the existing mitigation in place. Compare invoice acceptance at the next pilot with the documented pass condition. Require a fresh rollout decision after both checks pass.
+
 ## Recovery, Disaster Recovery, and Continuity
 
 You plan for failure so the business survives it. Two metrics drive every recovery decision:
