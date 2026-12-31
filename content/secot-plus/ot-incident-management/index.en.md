@@ -116,6 +116,8 @@ Finally, **root cause analysis (RCA)** examines contributing causes so the team 
 
 **Process evidence**. Historian samples show how a value changed. A sequence-of-events record orders discrete state changes, such as an alarm followed by an acknowledgment. Operator logs explain what staff observed and why they acted. Compare clock accuracy and sampling intervals before inferring which event came first.
 
+**Reconcile the source and forwarded records (6.4 and 6.5).** Compare two synthetic exports from the same closed time window. The source lists event IDs `101, 102, 103, 104`. The forwarded log lists `101, 102, 102, 104`. Forwarding is expected to preserve each unique ID exactly once. Both exports have four rows. The forwarded export lacks `103` and repeats `102`. Preserve both records and request evidence from the forwarding path. The row counts leave the cause unresolved. [NIST OT security guide](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-82r3.pdf)
+
 **Triage and scope (6.4)** answer different questions. Triage ranks urgency by immediate danger and loss of critical functions. Scoping identifies affected sites, devices, accounts and time periods. Escalate a credible safety concern before waiting for a complete asset list.
 
 **Evidence scope**. Separate volatile memory on a workstation, server or embedded device from persistent disk and registry records. Collection on a running controller risks disrupting the process. Use existing records when safe acquisition lacks approval. Record the missing evidence and its effect on confidence.

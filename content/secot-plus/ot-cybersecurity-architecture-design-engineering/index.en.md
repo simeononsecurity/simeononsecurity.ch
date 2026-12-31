@@ -50,6 +50,8 @@ A secure design also needs records and predictable timing. **Auditability** help
 
 **Design check (4.1)**. Two redundant servers share one power supply. Loss of either server leaves a spare, but loss of the supply stops both. Check common dependencies and measure failover time against the process deadline before accepting a high-availability claim.
 
+**Measure the service and data gaps separately (4.1).** A tabletop reporting-service drill records the last recoverable data at 09:42, the outage at 10:00 and verified service at 10:24, all on the same clock. A 30-minute recovery time objective passes at 24 minutes. A 15-minute recovery point objective fails because the recoverable point is 18 minutes before the outage. Record the interval for reconciliation and repeat the drill after the data protection change. [NIST OT security guide](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-82r3.pdf)
+
 ## Physical Access Control
 
 Physical security is a frontline OT control because touching a device often defeats network defenses. You layer perimeter, room, and cabinet controls.
