@@ -26,11 +26,11 @@ For lessons and the CS0-004 V4 checklist, start with the [CySA+ course](/cysa-pl
 | [Security+ SY0-801 Practice Test](/security-plus-sy0-801-practice-test/) | Original scenarios mapped to SY0-801 objectives. Find control and evidence decisions in the [SY0-801 course](/security-plus-sy0-801-start/). |
 | [CompTIA Security+ SY0-701 Objective Review](/security-plus-sy0-701-practice-test/) | One scenario for each of the 28 numbered SY0-701 objectives. Work through [Harbor Library cases](/security-plus-start/) on access controls, backup power, and asset ownership. |
 | [General Security+ Practice Test](/security-plus-practice-test/) | Original question bank, not mapped to a specific exam version. |
-| [CompTIA Linux+ XK0-006 Objective Review](/linux-plus-xk0-006-practice-test/) | One scenario for each of the 29 numbered objectives. Practice storage, recovery, and service diagnosis in the [Linux+ administration labs](/linux-plus-start/). |
+| [CompTIA Linux+ XK0-006 Objective Review](/linux-plus-xk0-006-practice-test/) | One scenario for each of the 29 numbered objectives. Practice file permissions, recovery, and service diagnosis in the [Linux+ administration labs](/linux-plus-start/). |
 | [CompTIA's Linux Plus - Practice Test](/linux-plus-practice-test)   |  Practice test for CompTIA's Linux Plus certification. |
 | [CompTIA CySA+ CS0-004 V4 Practice Test](/cysa-plus-cs0-004-practice-test/) | Original questions mapped to all 15 numbered objectives. The [CySA+ course](/cysa-plus-start/) adds log triage, evidence preservation, and supplier deadline cases. |
 | [CompTIA CySA+ CS0-003 V3 Legacy Practice Test](/cysa-plus-practice-test) | Recall practice for the former CS0-003 V3 edition. |
-| [CompTIA PenTest+ PT0-003 Defensive Review](/pentest-plus-pt0-003-defensive-review/) | One defensive judgment scenario linked to each of the 26 numbered PT0-003 objectives. |
+| [CompTIA PenTest+ PT0-003 Defensive Review](/pentest-plus-pt0-003-defensive-review/) | One defensive judgment scenario for each of the 26 numbered PT0-003 objectives. Find retest and cleanup cases in the [PenTest+ course](/pentest-plus-start/). |
 | [CompTIA's PenTest+ - Practice Test](/pentest-plus-practice-test)   |  Practice test for CompTIA's PenTest+ (PT0-003) certification. |
 | [CompTIA SecurityX CAS-005 Objective Review](/securityx-cas-005-practice-test/) | One scenario for each of the 23 numbered CAS-005 objectives. Find recovery, cloud policy, and event validation cases in the [SecurityX course](/casp-plus-start/). |
 | [CompTIA SecurityX Supplementary Practice Test](/casp-plus-practice-test) | General recall. Use the separate CAS-005 review for numbered feedback. |
@@ -47,7 +47,7 @@ For lessons and the CS0-004 V4 checklist, start with the [CySA+ course](/cysa-pl
 
 | EC-Council Certification Practice Tests      |  Description                      |
 |----------------------------------------------|------------------------|
-| [EC-Council CEH Blueprint 5.0 Defensive Review](/ceh-blueprint-5-defensive-review/) | One defensive judgment scenario for each of the nine CEH Blueprint 5.0 domains. |
+| [EC-Council CEH Blueprint 5.0 Defensive Review](/ceh-blueprint-5-defensive-review/) | One defensive judgment scenario for each of the nine CEH Blueprint 5.0 domains. Find incident and control examples in the [CEH course](/ceh-start/). |
 | [EC-Council's Certified Ethical Hacker (CEH) - Practice Test](/ceh-practice-test) | Practice test for EC-Council's CEH certification. |
 
 | ISC2 Certification Practice Tests            | Description                       |
