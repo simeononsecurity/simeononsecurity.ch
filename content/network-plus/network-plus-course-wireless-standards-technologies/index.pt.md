@@ -104,8 +104,8 @@ Confira a regulamentação e a compatibilidade ao mudar a configuração. Valide
 
 ## Referências
 
-- [Federal Communications Commission (FCC)](https://www.fcc.gov/)
-- [Wi-Fi Alliance](https://www.wi-fi.org/)
+- [Comissão Federal de Comunicações dos Estados Unidos (FCC)](https://www.fcc.gov/)
+- [Certificações da Wi-Fi Alliance](https://www.wi-fi.org/)
 
 ## Identifique a rede sem fio e o ponto de acesso (objetivo 2.3)
 

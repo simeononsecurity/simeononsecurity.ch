@@ -84,9 +84,9 @@ ______
 | WPA2-Enterprise | 通过身份验证服务器使用 802.1X/EAP | 拥有独立凭据的受管理用户 |
 | WPA3-Enterprise | 采用 WPA3 保护的 802.1X/EAP | 设备和基础设施兼容的受管理用户 |
 
-- **WiFi保护访问（WPA）/WPA2个人**：这些加密标准使用高级加密标准（AES）或时态密钥完整性协议（TKIP）来保护个人使用的网络通信。
+**WiFi保护访问（WPA）/WPA2个人** 早期 WPA-Personal 通常采用 TKIP 和共享口令。WPA2-Personal 应使用基于 AES 的 CCMP。
 
-- **WPA/WPA2 企业**：这种加密标准使用 AES 或 TKIP，通常用于企业环境，提供更强的安全性和验证机制。
+**WPA/WPA2 企业** 早期 WPA-Enterprise 也使用 TKIP，并通过 802.1X 和认证服务器验证身份。WPA2-Enterprise 应使用基于 AES 的 CCMP。
 
 ### SSID 配置
 
@@ -128,8 +128,8 @@ SSID 是客户端看到的无线网络名称。在扩展服务集中，多个接
 
 ## 参考文献
 
-- [Federal Communications Commission (FCC)](https://www.fcc.gov/)
-- [WiFi Alliance](https://www.wi-fi.org/)
+- [美国联邦通信委员会（FCC）](https://www.fcc.gov/)
+- [Wi-Fi Alliance 认证项目](https://www.wi-fi.org/)
 
 ## 后续学习
 

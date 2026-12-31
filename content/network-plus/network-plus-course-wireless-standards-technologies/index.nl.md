@@ -84,9 +84,9 @@ Kies authenticatie en versleuteling samen. Geef bij nieuwe netwerken de voorkeur
 | WPA2-Enterprise | 802.1X/EAP met een authenticatieserver | Beheerde gebruikers met individuele inloggegevens |
 | WPA3-Enterprise | 802.1X/EAP met WPA3-beveiliging | Beheerde gebruikers met compatibele apparaten en infrastructuur |
 
-- **WiFi Protected Access (WPA)/WPA2 Personal**: Deze versleutelingsstandaarden gebruiken de Advanced Encryption Standard (AES) of Temporal Key Integrity Protocol (TKIP) om netwerkcommunicatie voor persoonlijk gebruik te beveiligen.
+**WiFi Protected Access (WPA)/WPA2 Personal** Vroege WPA-Personal-netwerken gebruikten doorgaans TKIP met een gedeelde wachtzin. Gebruik bij WPA2-Personal CCMP met AES.
 
-- **WPA/WPA2 Enterprise**: Deze versleutelingsstandaard, die gebruik maakt van AES of TKIP, wordt vaak gebruikt in bedrijfsomgevingen en biedt verbeterde beveiligings- en verificatiemechanismen.
+**WPA/WPA2 Enterprise** Vroege WPA-Enterprise-netwerken gebruikten ook TKIP, met 802.1X en een authenticatieserver. Gebruik bij WPA2-Enterprise CCMP met AES.
 
 ### SSID-configuraties
 
@@ -128,8 +128,8 @@ Een **zelfstandig AP** bewaart zijn eigen configuratie. Een **lichtgewicht AP** 
 
 ## Referenties
 
-- [Federal Communications Commission (FCC)](https://www.fcc.gov/)
-- [WiFi Alliance](https://www.wi-fi.org/)
+- [Amerikaanse federale communicatiecommissie (FCC)](https://www.fcc.gov/)
+- [Certificeringen van Wi-Fi Alliance](https://www.wi-fi.org/)
 
 ## Volgende stappen
 

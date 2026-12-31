@@ -84,9 +84,9 @@ Dobierz razem uwierzytelnianie i szyfrowanie. W nowej sieci wybierz WPA3, jeśli
 | WPA2-Enterprise | 802.1X/EAP z serwerem uwierzytelniania | Zarządzani użytkownicy z indywidualnymi danymi uwierzytelniającymi |
 | WPA3-Enterprise | 802.1X/EAP z zabezpieczeniami WPA3 | Zarządzani użytkownicy ze zgodnymi urządzeniami i infrastrukturą |
 
-- **WiFi Protected Access (WPA)/WPA2 Personal**: Te standardy szyfrowania wykorzystują Advanced Encryption Standard (AES) lub Temporal Key Integrity Protocol (TKIP) do zabezpieczenia komunikacji sieciowej do użytku osobistego.
+**WiFi Protected Access (WPA)/WPA2 Personal** Wczesne sieci WPA-Personal zwykle stosowały TKIP i wspólne hasło. W WPA2-Personal stosuj CCMP z AES.
 
-- **WPA/WPA2 Enterprise**: Ten standard szyfrowania, wykorzystujący AES lub TKIP, jest powszechnie stosowany w środowiskach korporacyjnych, zapewniając zwiększone bezpieczeństwo i mechanizmy uwierzytelniania.
+**WPA/WPA2 Enterprise** Wczesne sieci WPA-Enterprise również korzystały z TKIP, wraz z 802.1X i serwerem uwierzytelniającym. W WPA2-Enterprise stosuj CCMP z AES.
 
 ### Konfiguracje SSID
 
@@ -128,8 +128,8 @@ Zaplanuj na papierze drugi AP dla pracowników. Pozostaw oddzielny AP IoT ze wsp
 
 ## Referencje
 
-- [Federal Communications Commission (FCC)](https://www.fcc.gov/)
-- [WiFi Alliance](https://www.wi-fi.org/)
+- [Federalna Komisja Łączności USA (FCC)](https://www.fcc.gov/)
+- [Certyfikacje Wi-Fi Alliance](https://www.wi-fi.org/)
 
 ## Dalsza nauka
 

@@ -84,9 +84,9 @@ Alege împreună autentificarea și criptarea. Preferă WPA3 într-o rețea nou�
 | WPA2-Enterprise | 802.1X/EAP cu un server de autentificare | Utilizatori administrați cu date individuale de autentificare |
 | WPA3-Enterprise | 802.1X/EAP cu protecțiile WPA3 | Utilizatori administrați cu dispozitive și infrastructură compatibile |
 
-- **WiFi Protected Access (WPA)/WPA2 Personal**: Aceste standarde de criptare utilizează Standardul de criptare avansată (AES) sau Protocolul de integritate a cheilor temporale (TKIP) pentru a securiza comunicațiile în rețea pentru uz personal.
+**WiFi Protected Access (WPA)/WPA2 Personal** Primele rețele WPA-Personal foloseau de obicei TKIP cu o frază de acces partajată. Pentru WPA2-Personal folosește CCMP cu AES.
 
-- **WPA/WPA2 Enterprise**: Acest standard de criptare, care utilizează AES sau TKIP, este utilizat în mod obișnuit în mediile de întreprindere, oferind mecanisme de securitate și autentificare îmbunătățite.
+**WPA/WPA2 Enterprise** Primele rețele WPA-Enterprise foloseau și ele TKIP, împreună cu 802.1X și un server de autentificare. Pentru WPA2-Enterprise folosește CCMP cu AES.
 
 ### Configurații SSID
 
@@ -128,8 +128,8 @@ Un **AP autonom** păstrează configurația proprie. Un **AP simplificat** prime
 
 ## Referințe
 
-- [Federal Communications Commission (FCC)](https://www.fcc.gov/)
-- [WiFi Alliance](https://www.wi-fi.org/)
+- [Comisia Federală pentru Comunicații din SUA (FCC)](https://www.fcc.gov/)
+- [Certificările Wi-Fi Alliance](https://www.wi-fi.org/)
 
 ## Pașii următori
 

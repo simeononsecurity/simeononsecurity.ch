@@ -104,8 +104,8 @@ ______
 
 ## संदर्भ
 
-- [Federal Communications Commission (FCC)](https://www.fcc.gov/)
-- [Wi-Fi Alliance](https://www.wi-fi.org/)
+- [अमेरिका का संघीय संचार आयोग (FCC)](https://www.fcc.gov/)
+- [Wi-Fi Alliance के प्रमाणन](https://www.wi-fi.org/)
 
 ## वायरलेस नेटवर्क और एक्सेस पॉइंट पहचानें (लक्ष्य 2.3)
 

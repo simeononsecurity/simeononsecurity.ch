@@ -104,8 +104,8 @@ Revisa la normativa i la compatibilitat de l’equip quan es modifiqui la config
 
 ## Referències
 
-- [Federal Communications Commission (FCC)](https://www.fcc.gov/)
-- [Wi-Fi Alliance](https://www.wi-fi.org/)
+- [Comissió Federal de Comunicacions dels Estats Units (FCC)](https://www.fcc.gov/)
+- [Certificacions de Wi-Fi Alliance](https://www.wi-fi.org/)
 
 ## Identifica la xarxa sense fil i el punt d’accés (objectiu 2.3)
 

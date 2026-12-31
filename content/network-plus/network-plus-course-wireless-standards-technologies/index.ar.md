@@ -104,8 +104,8 @@ ______
 
 ## المراجع
 
-- [Federal Communications Commission (FCC)](https://www.fcc.gov/)
-- [Wi-Fi Alliance](https://www.wi-fi.org/)
+- [هيئة الاتصالات الفيدرالية الأمريكية (FCC)](https://www.fcc.gov/)
+- [اعتمادات Wi-Fi Alliance](https://www.wi-fi.org/)
 
 ## تحديد الشبكة اللاسلكية ونقطة الوصول (الهدف 2.3)
 

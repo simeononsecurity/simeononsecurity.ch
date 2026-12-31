@@ -84,9 +84,9 @@ ______
 | WPA2-Enterprise | 認証サーバーを使う 802.1X/EAP | 個別の資格情報を使う管理対象の利用者 |
 | WPA3-Enterprise | WPA3 の保護を備えた 802.1X/EAP | 対応する端末と基盤を使う管理対象の利用者 |
 
-- **WiFi Protected Access (WPA)/WPA2 Personal**：これらの暗号化規格は、Advanced Encryption Standard（AES）またはTemporal Key Integrity Protocol（TKIP）を使用して、個人用のネットワーク通信を保護します。
+**WiFi Protected Access (WPA)/WPA2 Personal** 初期の WPA-Personal は通常、共有パスフレーズと TKIP を使用しました。WPA2-Personal では AES ベースの CCMP を使用します。
 
-- **WPA/WPA2 Enterprise**：AESまたはTKIPを使用するこの暗号化規格は、企業環境で一般的に使用され、強化されたセキュリティと認証メカニズムを提供します。
+**WPA/WPA2 Enterprise** 初期の WPA-Enterprise は TKIP と 802.1X、認証サーバーを使用しました。WPA2-Enterprise では AES ベースの CCMP を使用します。
 
 ### SSID コンフィギュレーション
 
@@ -128,8 +128,8 @@ SSID は端末に見えるネットワーク名です。拡張サービスセッ
 
 ## 参考文献
 
-- [Federal Communications Commission (FCC)](https://www.fcc.gov/)
-- [WiFi Alliance](https://www.wi-fi.org/)
+- [米国連邦通信委員会（FCC）](https://www.fcc.gov/)
+- [Wi-Fi Alliance の認証制度](https://www.wi-fi.org/)
 
 ## 次の学習項目
 

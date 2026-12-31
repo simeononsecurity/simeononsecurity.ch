@@ -104,8 +104,8 @@ ______
 
 ## ਹਵਾਲੇ
 
-- [Federal Communications Commission (FCC)](https://www.fcc.gov/)
-- [Wi-Fi Alliance](https://www.wi-fi.org/)
+- [ਅਮਰੀਕਾ ਦਾ ਸੰਘੀ ਸੰਚਾਰ ਕਮਿਸ਼ਨ (FCC)](https://www.fcc.gov/)
+- [Wi-Fi Alliance ਦੇ ਪ੍ਰਮਾਣੀਕਰਨ](https://www.wi-fi.org/)
 
 ## ਵਾਇਰਲੈੱਸ ਨੈੱਟਵਰਕ ਅਤੇ ਐਕਸੈੱਸ ਪੁਆਇੰਟ ਦੀ ਪਛਾਣ ਕਰੋ (ਉਦੇਸ਼ 2.3)
 

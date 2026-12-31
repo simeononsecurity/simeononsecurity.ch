@@ -104,8 +104,8 @@ ______
 
 ## তথ্যসূত্র
 
-- [Federal Communications Commission (FCC)](https://www.fcc.gov/)
-- [Wi-Fi Alliance](https://www.wi-fi.org/)
+- [যুক্তরাষ্ট্রের যোগাযোগ কমিশন (FCC)](https://www.fcc.gov/)
+- [Wi-Fi Alliance-এর সনদ কর্মসূচি](https://www.wi-fi.org/)
 
 ## বেতার নেটওয়ার্ক ও অ্যাক্সেস পয়েন্ট শনাক্ত করুন (লক্ষ্য 2.3)
 

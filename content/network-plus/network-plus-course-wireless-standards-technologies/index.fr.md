@@ -84,9 +84,9 @@ Choisissez ensemble l’authentification et le chiffrement. Privilégiez WPA3 po
 | WPA2-Enterprise | 802.1X/EAP avec un serveur d’authentification | Utilisateurs gérés avec des identifiants individuels |
 | WPA3-Enterprise | 802.1X/EAP avec les protections WPA3 | Utilisateurs gérés avec des appareils et une infrastructure compatibles |
 
-- **WiFi Protected Access (WPA)/WPA2 Personal** : Ces normes de cryptage utilisent l'Advanced Encryption Standard (AES) ou le Temporal Key Integrity Protocol (TKIP) pour sécuriser les communications réseau à usage personnel.
+**WiFi Protected Access (WPA)/WPA2 Personal** Les premiers réseaux WPA-Personal utilisaient généralement TKIP avec une phrase secrète partagée. En WPA2-Personal, utilisez CCMP avec AES.
 
-- **WPA/WPA2 Enterprise** : Cette norme de cryptage, qui utilise l'AES ou le TKIP, est couramment utilisée dans les environnements d'entreprise et offre des mécanismes de sécurité et d'authentification renforcés.
+**WPA/WPA2 Enterprise** Les premiers réseaux WPA-Enterprise utilisaient aussi TKIP, avec 802.1X et un serveur d’authentification. En WPA2-Enterprise, utilisez CCMP avec AES.
 
 ### Configurations SSID
 
@@ -128,8 +128,8 @@ Un **AP autonome** conserve sa configuration. Un **AP léger** reçoit les règl
 
 ## Références
 
-- [Federal Communications Commission (FCC)](https://www.fcc.gov/)
-- [WiFi Alliance](https://www.wi-fi.org/)
+- [Commission fédérale des communications des États-Unis (FCC)](https://www.fcc.gov/)
+- [Certifications de la Wi-Fi Alliance](https://www.wi-fi.org/)
 
 ## Étapes suivantes
 
