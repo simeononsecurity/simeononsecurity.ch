@@ -245,6 +245,22 @@ Internet Protocol Flow Information Export (IPFIX) records flow summaries from su
 
 **Separate connection evidence from an application decision (4.8).** A flow record shows traffic to the dispatch proxy during the same minute as application request R42. The application audit entry attributes R42 to `support-7` and gives the export result as denied. Use the audit entry to report the denied request. The flow record supports network activity during the interval and does not identify which request or content crossed the link. Look for an application trace ID or a time-matched proxy record before linking the two records.
 
+## Reconcile a tablet handoff
+
+The equipment desk assigns tablets by device serial number. Staff sometimes swap carrying cases. Before releasing a tablet, the desk needs a signed receipt for the device and the name of the team responsible for maintenance.
+
+| Record | Evidence |
+|---|---|
+| Approved loan | Dispatch borrows tablet T42 from Stores for seven days. Stores keeps patch responsibility. |
+| Signed receipt | The dispatcher signed for carrying case C8. The device field is blank. |
+| Physical check | The dispatcher opens C8 at the desk. The tablet inside bears serial T24. |
+
+**Which tablet should you assign to Dispatch?** Decide what to do with both inventory records before anyone leaves the desk.
+
+**Worked answer (4.2).** Assign neither tablet yet. The receipt identifies a case, and the approval covers a different device. Keep T24 at the desk, record the discrepancy and check its current assignment. Ask Stores to locate T42 and compare the serial on the device with the loan approval.
+
+If Stores supplies T42, obtain a receipt naming T42, the dispatcher and the due date. Record Dispatch as the borrower and Stores as the patch owner. If T42 stays missing, follow the missing-device procedure. A receipt for T24 would leave T42 unaccounted for.
+
 ## Next Steps
 
 *Practice explaining why your choice fits before checking the answer.*

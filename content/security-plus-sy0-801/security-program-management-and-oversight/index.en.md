@@ -189,6 +189,21 @@ Hybrid staff need the same reporting route on home and office days. Rehearse app
 
 In a short exercise, a staff member finds an unapproved charging cable near a shared computer while a caller asks for details about the next work shift. Practice situational awareness by reporting the cable without connecting it. Practice operational security by limiting release of schedules and verifying the caller through the organization’s approved contact process. Add emerging scenarios to training when a new tool or work pattern creates a measurable change in exposure.
 
+## Measure reporting after training
+
+The training team wants at least 75% of drill recipients to report a simulated request through the approved channel within ten minutes. Count each person once. Both drills used the same scenario and time limit.
+
+| Drill | Recipients | Reports received | Distinct recipients who reported correctly within ten minutes |
+|---|---:|---:|---:|
+| Before training | 80 | 60 | 48 |
+| After training | 100 | 86 | 70 |
+
+**Did the team meet its target?** Write a one-sentence result for the manager. Explain why dividing 86 by 100 gives the wrong answer.
+
+**Worked answer (5.6).** “Timely reporting rose from 60% (48 of 80) to 70% (70 of 100), a gain of 10 percentage points, five points short of our target.”
+
+The 86 reports count submissions. Only 70 people met the scoring rule. Check for duplicate, late or misdirected reports before deciding what went wrong. Five more people needed to report correctly on time. Rehearse the reporting step and repeat the drill with comparable groups. The two rates alone do not establish whether training caused the change.
+
 ## Next Steps
 
 - **Review:** Revisit [Security Operations](/security-plus-sy0-801/security-operations/) for control implementation and investigation.

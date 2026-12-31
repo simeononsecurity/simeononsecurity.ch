@@ -148,6 +148,16 @@ Draft a short approval note. Identify one security goal and the applicable contr
 
 **Check your reasoning:** A signature lets readers verify the table against a publisher key distributed through a separate trusted channel. Enforcing signature verification before import is a preventive integrity control. Validate the first billing run against approved test totals and stop before new writes if the totals disagree. If new records exist, reconcile or restore them using a tested plan rather than rolling back binaries alone.
 
+## Choose a substitute for secure print release
+
+Payroll policy requires staff to keep payslips out of unattended trays. The new office printer lacks badge release until Friday. The security owner permits a temporary alternative only if someone checks each recipient’s identity before handing over a payslip.
+
+**Which proposal meets the requirement for both shifts?** One team proposes a warning sign and an hourly tray check. Another proposes routing all payroll jobs to a locked room where a clerk collects each printout immediately and checks staff IDs. The clerk leaves at 4 p.m. The evening shift starts at 6 p.m.
+
+**Worked answer (1.1).** Neither proposal covers both shifts as written. The sign gives instructions and the hourly check finds abandoned pages after exposure. The clerk provides a **compensating control** during staffed hours by keeping pages under supervision and verifying recipients. A person performs the check, so its category is operational.
+
+Hold evening jobs before printing until an authorized clerk takes duty. If evening staff need immediate pickup, arrange a second clerk before approving the exception. End the exception after a test with a dummy payslip confirms the printer holds the job until the intended recipient presents the right badge.
+
 ## Next Steps
 
 Continue to [Threats, Vulnerabilities, and Attacks](/security-plus-sy0-801/threats-vulnerabilities-and-attacks/), try the [SY0-801 practice test](/security-plus-sy0-801-practice-test/), or return to the [Security+ course start page](/security-plus-sy0-801-start/).

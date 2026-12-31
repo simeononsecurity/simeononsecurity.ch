@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Security+ Course (SY0-801)"
+title: "CompTIA Security+ SY0-801 Course and Control Cases"
 date: 2025-01-01
-lastmod: 2026-11-21
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Study all five CompTIA Security+ SY0-801 domains with applied lessons, worked decisions, and a separate bank of original practice questions."
+description: "Study five Security+ SY0-801 domains. Choose compensating controls, reconcile asset handoffs, and measure awareness reporting."
 genre: ["cybersecurity", "certification", "Security+"]
 tags: ["CompTIA Security+", "SY0-801", "security fundamentals", "security architecture", "security operations", "risk management"]
 course_landing: true
@@ -17,6 +17,8 @@ coverCaption: "Study all five CompTIA Security+ SY0-801 domains"
 **CompTIA Security+ SY0-801 (V8)** covers the decisions security administrators make about controls, threats, architecture, operations, and risk. Use this course to learn the concepts, practice making those decisions, and check your reasoning against the published objectives. The [SY0-701 course](/security-plus-start/) remains available separately.
 
 *CompTIA recommends two years of hands-on security administration experience. The exercises here use fictional situations and do not require access to an employer's systems.*
+
+**Practice with supplied records.** Check [a substitute for secure print release](/security-plus-sy0-801/general-security-concepts/#choose-a-substitute-for-secure-print-release), [a tablet handoff](/security-plus-sy0-801/security-operations/#reconcile-a-tablet-handoff), and [training report metrics](/security-plus-sy0-801/security-program-management-and-oversight/#measure-reporting-after-training).
 
 | Domain | Lesson | Exam Weight |
 |---|---|---:|
