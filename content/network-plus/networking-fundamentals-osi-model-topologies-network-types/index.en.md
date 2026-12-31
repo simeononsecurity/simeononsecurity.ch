@@ -1,7 +1,7 @@
 ---
 title: "CompTIA Network+ N10-009: OSI and Modern Networks"
 date: 2023-07-01
-lastmod: 2026-10-21
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Learn Network Skills for CompTIA Network+ N10-009 through PDUs, MAC and IP addressing, encapsulation, a controlled fault, saved evidence, and recovery proof."
@@ -26,7 +26,7 @@ The **OSI (Open Systems Interconnection) model** is a conceptual framework that 
 
 1. **Layer 1 - Physical**: The physical layer deals with the actual transmission and reception of raw bit streams over physical media such as copper wires, fiber-optic cables, or wireless connections.
 
-2. **Layer 2 - Data Link**: The data link layer is responsible for establishing and terminating connections between network devices. It also handles error detection and correction to ensure reliable data transmission.
+2. **Layer 2 - Data Link**: The data link layer carries frames between directly connected network interfaces. Ethernet receivers use the frame check sequence to detect corruption and discard frames that fail the check.
 
 3. **Layer 3 - Network**: The network layer facilitates the routing of data packets from the source to the destination across multiple network nodes. It addresses issues related to **network congestion**, **packet routing**, and **IP addressing**.
 
@@ -46,11 +46,11 @@ Data encapsulation is the process of adding protocol-specific headers and traile
 
 Within the OSI model context, the following elements contribute to data encapsulation and decapsulation:
 
-- **Ethernet Header**: The Ethernet header contains information such as the MAC addresses of the source and destination devices, the Ethernet protocol type, and error-checking mechanisms.
+- **Ethernet Header**: The Ethernet header contains source and destination MAC addresses and a type or length field. The frame check sequence sits in the trailer.
 
 - **Internet Protocol (IP) Header**: The IP header includes the source and destination IP addresses, packet identification, time-to-live, and other essential parameters for IP-based communication.
 
-- **Transmission Control Protocol (TCP)/User Datagram Protocol (UDP) Headers**: TCP and UDP headers contain port numbers, sequence numbers, checksums, and other relevant information necessary for transport layer communication.
+- **Transmission Control Protocol (TCP)/User Datagram Protocol (UDP) Headers**: Both headers carry ports and a checksum field. TCP includes a sequence number. UDP includes a length field.
 
 - **TCP Flags**: TCP flags indicate specific control functions and options during a TCP session. They include flags for establishing connections, acknowledging data, terminating connections, and more.
 
@@ -210,6 +210,8 @@ PC-A requests a page from SRV1 across R1. The wiring forms a **star** around eac
 | Session, presentation and application | Session continuity, text encoding and an HTTP response illustrate three different functions. A working TCP connection alone proves none of them. |
 
 **Check your diagnosis.** A browser receives HTTP success but displays unreadable characters. Compare the declared and actual text encodings first. The OSI presentation layer describes this function even when application software performs the decoding.
+
+**Separate two observations (1.1).** A switch reports eight new receive FCS errors. Those errors show failed integrity checks. Compare counters at both ends and inspect the link before assigning a cause. A supplied UDP header has ports, length and a checksum but lacks a sequence field. This is normal. Check application sequence metadata, if present, before inferring that messages arrived out of order.
 
 ## Next Steps
 

@@ -1,7 +1,7 @@
 ---
 title: "CompTIA Network+ N10-009: Cabling and Addressing"
 date: 2023-07-02
-lastmod: 2026-10-21
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Learn cabling and addressing for Network+ N10-009 through copper, fiber, DAC, AOC, a controlled fault, saved evidence, and recovery proof in a lab."
@@ -99,7 +99,7 @@ IP addressing is a fundamental aspect of network communication, enabling devices
 
 ### **IPv4 Subnetting**
 
-- **Classless Inter-Domain Routing (CIDR)** notation allows for more flexible allocation of IP addresses by using variable-length subnet masks (VLSM).
+- **Classless Inter-Domain Routing (CIDR)** uses an explicit prefix length such as `/26`. **Variable-length subnet masking (VLSM)** allocates subnets with different prefix lengths inside one address block.
 - IPv4 subnetting involves dividing the IP address space into smaller subnetworks, improving address utilization and network efficiency.
 
 ### **IPv6 Concepts**
@@ -121,7 +121,7 @@ IP addressing schemes define how IP addresses are assigned and organized within 
 
 - **Classful Addressing:** This addressing scheme divides IP addresses into classes, including Class A, Class B, and Class C. Each class has a predefined range of network and host addresses.
 
-- **Classless Inter-Domain Routing (CIDR):** CIDR allows for more flexible allocation of IP addresses by using variable-length subnet masks (VLSM). It provides greater scalability and efficient address utilization.
+- **Classless Inter-Domain Routing (CIDR):** CIDR describes an address block by its prefix length independently of legacy address classes. Subnets within that block may use equal or different prefix lengths.
 
 - **Private IP Addressing:** Private IP addressing allows the use of reserved IP address ranges for internal networks, as defined by [RFC 1918](https://tools.ietf.org/html/rfc1918). These private IP addresses are not routable over the internet and are commonly used in home and office networks.
 
@@ -176,6 +176,8 @@ Use the documentation block `192.0.2.0/24` on paper. Allocate space for 50 inter
 | 12 | `192.0.2.64/28`, `255.255.255.240` | `.65` through `.78` | `.79` |
 
 **Check your boundary.** Would `192.0.2.80` work as the second gateway? No. The next /28 starts there. Pick an unused address inside the second usable range.
+
+**Distinguish notation from allocation (1.7).** Splitting a `/24` into four equal `/26` networks uses CIDR notation and equal masks. The `/26` and `/28` pair above uses different masks inside one block, so the allocation demonstrates VLSM.
 
 **RFC 1918** covers `10.0.0.0/8`, `172.16.0.0/12` and `192.168.0.0/16`. An address outside those ranges still needs a special-use check before you classify the address as public. The exercise block belongs to documentation space.
 

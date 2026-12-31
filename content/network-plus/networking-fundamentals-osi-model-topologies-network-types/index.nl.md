@@ -25,7 +25,7 @@ Het **OSI (Open Systems Interconnection) model** is een conceptueel raamwerk dat
 
 1. **Laag 1 - Fysiek**: De fysieke laag behandelt de feitelijke overdracht en ontvangst van ruwe bitstromen over fysieke media zoals koperdraden, glasvezelkabels of draadloze verbindingen.
 
-2. **Laag 2 - Gegevensverbinding**: De datalinklaag is verantwoordelijk voor het tot stand brengen en beëindigen van verbindingen tussen netwerkapparaten. Deze laag zorgt ook voor foutdetectie en -correctie om een betrouwbare gegevensoverdracht te garanderen.
+2. **Laag 2 - Gegevensverbinding**: De datalinklaag vervoert frames tussen rechtstreeks verbonden netwerkinterfaces. Ethernet-ontvangers gebruiken de framecontrolereeks om beschadigingen op te sporen en verwerpen frames die de controle niet doorstaan.
 
 3. **Laag 3 - Netwerk**: De netwerklaag vergemakkelijkt de routering van gegevenspakketten van de bron naar de bestemming over meerdere netwerkknooppunten. Deze laag behandelt problemen met **netwerkcongestie**, **packetrouting** en **IP-adressering**.
 
@@ -45,11 +45,11 @@ Gegevensinkapseling is het proces van het toevoegen van protocol-specifieke head
 
 Binnen de context van het OSI-model dragen de volgende elementen bij aan het inkapselen en inkapselen van gegevens:
 
-- **Ethernet koptekst**: De Ethernet header bevat informatie zoals de MAC-adressen van de bron- en bestemmingsapparaten, het Ethernetprotocoltype en mechanismen voor foutcontrole.
+- **Ethernet koptekst**: De Ethernet-kop bevat de MAC-adressen van bron en bestemming en een veld voor het type of de lengte. De framecontrolereeks staat in het sluitstuk van het frame.
 
 - **Internet Protocol (IP)-header**: De IP-header bevat de IP-adressen van bron en bestemming, pakketidentificatie, time-to-live en andere essentiële parameters voor IP-gebaseerde communicatie.
 
-- TCP (Transmission Control Protocol)/User Datagram Protocol (UDP) Headers**: TCP en UDP headers bevatten poortnummers, volgnummers, controlesommen en andere relevante informatie die nodig is voor communicatie op de transportlaag.
+- **TCP (Transmission Control Protocol)/User Datagram Protocol (UDP) Headers**: Beide koppen bevatten poortnummers en een veld voor de controlesom. TCP bevat een volgnummer. UDP bevat een lengteveld.
 
 - TCP-vlaggen**: TCP-flags geven specifieke controlefuncties en opties aan tijdens een TCP-sessie. Ze bevatten vlaggen voor het tot stand brengen van verbindingen, het bevestigen van gegevens, het beëindigen van verbindingen en meer.
 
@@ -204,6 +204,8 @@ PC-A vraagt via R1 een pagina op van SRV1. De bekabeling vormt een **ster** rond
 | Sessie, presentatie en toepassing | Sessiecontinuïteit, tekstcodering en een HTTP-antwoord zijn drie verschillende functies. Alleen een werkende TCP-verbinding bewijst geen van drieën. |
 
 **Toets je diagnose.** Een browser krijgt een succesvolle HTTP-reactie maar toont onleesbare tekens. Vergelijk eerst de opgegeven tekstcodering met de werkelijke codering. De OSI-presentatielaag beschrijft deze functie, ook als de toepassing zelf decodeert.
+
+**Houd twee waarnemingen uit elkaar (1.1).** Een switch meldt acht nieuwe FCS-fouten bij ontvangst. Deze fouten wijzen op mislukte integriteitscontroles. Vergelijk de tellers aan beide uiteinden en inspecteer de verbinding voordat je de oorzaak vaststelt. De meegeleverde UDP-kop bevat poortnummers, lengte en controlesom. Het ontbreken van een veld voor het volgnummer is normaal. Controleer eerst of de toepassing metadata over de volgorde bijhoudt en raadpleeg die voordat je concludeert dat berichten in de verkeerde volgorde aankwamen.
 
 Referenties:
 - [OSI Model - Cisco](https://learningnetwork.cisco.com/s/article/osi-model-reference-chart)

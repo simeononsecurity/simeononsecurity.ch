@@ -25,7 +25,7 @@ El **modelo OSI (Interconexión de Sistemas Abiertos)** es un marco conceptual q
 
 1. **Capa 1 - Física**: La capa física se ocupa de la transmisión y recepción de flujos de bits en bruto a través de medios físicos como cables de cobre, cables de fibra óptica o conexiones inalámbricas.
 
-2. **Capa 2 - Enlace de datos**: La capa de enlace de datos se encarga de establecer y terminar las conexiones entre los dispositivos de red. También se encarga de la detección y corrección de errores para garantizar una transmisión de datos fiable.
+2. **Capa 2 - Enlace de datos**: La capa de enlace de datos transporta tramas entre interfaces de red conectadas directamente. Los receptores Ethernet usan la secuencia de verificación de trama para detectar daños y descartan las tramas que no superan la comprobación.
 
 3. **Capa 3 - Red**: La capa de red facilita el encaminamiento de paquetes de datos desde el origen hasta el destino a través de múltiples nodos de red. Se ocupa de los problemas relacionados con la **congestión de la red**, el **enrutamiento de paquetes** y el **direccionamiento IP**.
 
@@ -45,11 +45,11 @@ La encapsulación de datos es el proceso de añadir cabeceras y remolques espec�
 
 En el contexto del modelo OSI, los siguientes elementos contribuyen a la encapsulación y desencapsulación de datos:
 
-- **Cabecera Ethernet**: La cabecera Ethernet contiene información como las direcciones MAC de los dispositivos de origen y destino, el tipo de protocolo Ethernet y mecanismos de comprobación de errores.
+- **Cabecera Ethernet**: La cabecera Ethernet contiene las direcciones MAC de origen y destino y un campo de tipo o longitud. La secuencia de verificación está en la cola de la trama.
 
 - Cabecera del Protocolo de Internet (IP): La cabecera IP incluye las direcciones IP de origen y destino, la identificación del paquete, el tiempo de vida y otros parámetros esenciales para la comunicación basada en IP.
 
-- Cabeceras del Protocolo de Control de Transmisión (TCP)/Protocolo de Datagramas de Usuario (UDP)**: Las cabeceras TCP y UDP contienen números de puerto, números de secuencia, sumas de comprobación y otra información relevante necesaria para la comunicación en la capa de transporte.
+- **Cabeceras del Protocolo de Control de Transmisión (TCP)/Protocolo de Datagramas de Usuario (UDP)**: Ambas cabeceras incluyen números de puerto y un campo de suma de comprobación. TCP incluye un número de secuencia. UDP incluye un campo de longitud.
 
 - Indicadores TCP**: Las banderas TCP indican funciones de control y opciones específicas durante una sesión TCP. Incluyen indicadores para establecer conexiones, confirmar datos, finalizar conexiones, etc.
 
@@ -204,6 +204,8 @@ PC-A solicita una página a SRV1 por R1. El cableado forma una **estrella** alre
 | Sesión, presentación y aplicación | Continuidad de sesión, codificación de texto y respuesta HTTP ilustran tres funciones distintas. Una conexión TCP operativa no demuestra ninguna por sí sola. |
 
 **Comprueba el diagnóstico.** El navegador recibe una respuesta HTTP de éxito pero muestra caracteres ilegibles. Compara primero la codificación declarada con la real. La capa de presentación OSI describe esta función aunque la aplicación decodifique el texto.
+
+**Distingue dos observaciones (1.1).** Un conmutador registra ocho errores FCS nuevos en recepción. Estos errores indican fallos en la comprobación de integridad. Compara los contadores de ambos extremos e inspecciona el enlace antes de atribuir el fallo a una causa. La cabecera UDP del ejemplo contiene puertos, longitud y suma de comprobación. Es normal que carezca de campo de secuencia. Antes de concluir que los mensajes llegaron desordenados, consulta los metadatos de secuencia de la aplicación, si existen.
 
 Referencias:
 - [OSI Model - Cisco](https://learningnetwork.cisco.com/s/article/osi-model-reference-chart)

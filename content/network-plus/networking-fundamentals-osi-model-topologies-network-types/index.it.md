@@ -25,7 +25,7 @@ Il **modello OSI (Open Systems Interconnection)** è un quadro concettuale che d
 
 1. **Livello 1 - Fisico**: Il livello fisico si occupa dell'effettiva trasmissione e ricezione di flussi di bit grezzi su supporti fisici come fili di rame, cavi in fibra ottica o connessioni wireless.
 
-2. 2. **Livello 2 - Collegamento dati**: Il livello di collegamento dati è responsabile della creazione e della terminazione delle connessioni tra i dispositivi di rete. Gestisce inoltre il rilevamento e la correzione degli errori per garantire una trasmissione affidabile dei dati.
+2. **Livello 2 - Collegamento dati**: Il livello di collegamento dati trasporta le trame tra interfacce di rete collegate direttamente. I ricevitori Ethernet usano la sequenza di controllo della trama per rilevare alterazioni e scartano le trame che non superano la verifica.
 
 3. **Livello 3 - Rete**: Il livello di rete facilita l'instradamento dei pacchetti di dati dalla sorgente alla destinazione attraverso più nodi di rete. Si occupa di problemi legati alla **congestione della rete**, all'instradamento dei pacchetti** e all'**indirizzamento IP**.
 
@@ -45,11 +45,11 @@ L'incapsulamento dei dati è il processo di aggiunta di intestazioni e trailer s
 
 Nel contesto del modello OSI, i seguenti elementi contribuiscono all'incapsulamento e al decapsulamento dei dati:
 
-- **Intestazione Ethernet**: L'intestazione Ethernet contiene informazioni quali gli indirizzi MAC dei dispositivi di origine e di destinazione, il tipo di protocollo Ethernet e i meccanismi di controllo degli errori.
+- **Intestazione Ethernet**: L’intestazione Ethernet contiene gli indirizzi MAC di origine e destinazione e un campo di tipo o lunghezza. La sequenza di controllo si trova nella coda della trama.
 
 - **Internet Protocol (IP) Header**: L'intestazione IP comprende gli indirizzi IP di origine e di destinazione, l'identificazione del pacchetto, il time-to-live e altri parametri essenziali per la comunicazione basata su IP.
 
-- **Intestazioni TCP (Transmission Control Protocol)/User Datagram Protocol (UDP)**: Le intestazioni TCP e UDP contengono numeri di porta, numeri di sequenza, checksum e altre informazioni importanti necessarie per la comunicazione a livello di trasporto.
+- **Intestazioni TCP (Transmission Control Protocol)/User Datagram Protocol (UDP)**: Entrambe le intestazioni contengono numeri di porta e un campo per la somma di controllo. TCP include un numero di sequenza. UDP include un campo di lunghezza.
 
 - **Bandiere TCP**: I flag TCP indicano funzioni e opzioni di controllo specifiche durante una sessione TCP. Comprendono flag per stabilire connessioni, riconoscere i dati, terminare le connessioni e altro ancora.
 
@@ -204,6 +204,8 @@ PC-A richiede una pagina a SRV1 tramite R1. Il cablaggio forma una **stella** in
 | Sessione, presentazione e applicazione | Continuità della sessione, codifica del testo e risposta HTTP illustrano tre funzioni diverse. Una connessione TCP funzionante da sola non ne dimostra nessuna. |
 
 **Verifica la diagnosi.** Il browser riceve una risposta HTTP positiva ma mostra caratteri illeggibili. Confronta prima la codifica dichiarata con quella effettiva. Il livello di presentazione OSI descrive questa funzione anche se la decodifica avviene nell’applicazione.
+
+**Distingui due osservazioni (1.1).** Uno switch segnala otto nuovi errori FCS in ricezione. Questi errori indicano il mancato superamento dei controlli di integrità. Confronta i contatori alle due estremità e controlla il collegamento prima di stabilire la causa. L’intestazione UDP fornita contiene porte, lunghezza e somma di controllo. L’assenza di un campo di sequenza è normale. Prima di concludere che i messaggi siano arrivati fuori ordine, consulta i metadati di sequenza dell’applicazione, se disponibili.
 
 Riferimenti:
 - [OSI Model - Cisco](https://learningnetwork.cisco.com/s/article/osi-model-reference-chart)

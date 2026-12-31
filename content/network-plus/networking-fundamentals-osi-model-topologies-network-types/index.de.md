@@ -25,7 +25,7 @@ Das **OSI (Open Systems Interconnection)-Modell** ist ein konzeptioneller Rahmen
 
 1. **Schicht 1 - Physikalisch**: Die physikalische Schicht befasst sich mit der eigentlichen Übertragung und dem Empfang von Rohdatenströmen über physikalische Medien wie Kupferleitungen, Glasfaserkabel oder drahtlose Verbindungen.
 
-2. **Schicht 2 - Datenverbindung**: Die Datenverbindungsschicht ist für den Aufbau und die Beendigung von Verbindungen zwischen Netzgeräten zuständig. Sie übernimmt auch die Fehlererkennung und -korrektur, um eine zuverlässige Datenübertragung zu gewährleisten.
+2. **Schicht 2 - Datenverbindung**: Die Sicherungsschicht überträgt Rahmen zwischen direkt verbundenen Netzwerkschnittstellen. Ethernet-Empfänger erkennen beschädigte Rahmen anhand der Rahmenprüfsequenz und verwerfen Rahmen, die die Prüfung nicht bestehen.
 
 3. **Schicht 3 - Netzwerk**: Die Netzwerkschicht erleichtert die Weiterleitung von Datenpaketen von der Quelle zum Ziel über mehrere Netzwerkknoten hinweg. Sie befasst sich mit Problemen im Zusammenhang mit **Netzüberlastung**, **Paketweiterleitung** und **IP-Adressierung**.
 
@@ -45,11 +45,11 @@ Unter Datenkapselung versteht man das Hinzufügen von protokollspezifischen Head
 
 Im Kontext des OSI-Modells tragen die folgenden Elemente zur Datenkapselung und -entkapselung bei:
 
-- **Ethernet-Header**: Der Ethernet-Header enthält Informationen wie die MAC-Adressen der Quell- und Zielgeräte, den Typ des Ethernet-Protokolls und Fehlerkontrollmechanismen.
+- **Ethernet-Header**: Der Ethernet-Header enthält die MAC-Adressen von Quelle und Ziel sowie ein Typ- oder Längenfeld. Die Rahmenprüfsequenz steht im Schlussteil des Rahmens.
 
 - **Internet-Protokoll (IP)-Kopfzeile**: Der IP-Header enthält die Quell- und Ziel-IP-Adressen, die Paketidentifikation, die Time-to-Live und andere wichtige Parameter für die IP-basierte Kommunikation.
 
-- **Transmission Control Protocol (TCP)/User Datagram Protocol (UDP)-Kopfzeilen**: TCP- und UDP-Header enthalten Portnummern, Sequenznummern, Prüfsummen und andere relevante Informationen, die für die Kommunikation auf der Transportschicht erforderlich sind.
+- **Transmission Control Protocol (TCP)/User Datagram Protocol (UDP)-Kopfzeilen**: Beide Header enthalten Portnummern und ein Prüfsummenfeld. TCP enthält eine Sequenznummer. UDP enthält ein Längenfeld.
 
 - **TCP-Flaggen**: TCP-Flags kennzeichnen spezifische Kontrollfunktionen und Optionen während einer TCP-Sitzung. Dazu gehören Flags für den Aufbau von Verbindungen, die Bestätigung von Daten, das Beenden von Verbindungen und mehr.
 
@@ -204,6 +204,8 @@ PC-A fordert über R1 eine Seite von SRV1 an. Die Verkabelung bildet um jeden Zu
 | Sitzung, Darstellung und Anwendung | Sitzungsfortbestand, Textkodierung und HTTP-Antwort zeigen drei Funktionen. Eine funktionierende TCP-Verbindung allein belegt keine davon. |
 
 **Diagnose prüfen.** Der Browser erhält eine HTTP-Erfolgsmeldung, zeigt aber unlesbare Zeichen. Vergleichen Sie zuerst angegebene und tatsächliche Textkodierung. Die OSI-Darstellungsschicht beschreibt diese Funktion auch dann, wenn die Anwendung selbst dekodiert.
+
+**Zwei Beobachtungen unterscheiden (1.1).** Ein Switch meldet beim Empfang acht neue FCS-Fehler. Bei diesen Rahmen ist die Integritätsprüfung fehlgeschlagen. Vergleichen Sie die Zähler an beiden Enden und prüfen Sie die Verbindung, bevor Sie die Ursache bestimmen. Der vorliegende UDP-Header enthält Portnummern, Länge und Prüfsumme. Ein Feld für die Sequenznummer fehlt bei UDP grundsätzlich. Prüfen Sie gegebenenfalls die Metadaten der Anwendung zur Reihenfolge, bevor Sie auf eine vertauschte Nachrichtenfolge schließen.
 
 Referenzen:
 - [OSI Model - Cisco](https://learningnetwork.cisco.com/s/article/osi-model-reference-chart)

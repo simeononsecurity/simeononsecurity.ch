@@ -25,7 +25,7 @@ Modelul **OSI (Open Systems Interconnection)** este un cadru conceptual care def
 
 1. **Nivelul 1 - fizic**: Nivelul fizic se ocupă de transmiterea și recepția efectivă a fluxurilor de biți brute pe suporturi fizice, cum ar fi firele de cupru, cablurile de fibră optică sau conexiunile fără fir.
 
-2. **Livelul 2 - Legătura de date**: Stratul de legătură de date este responsabil de stabilirea și terminarea conexiunilor între dispozitivele de rețea. De asemenea, se ocupă de detectarea și corectarea erorilor pentru a asigura o transmisie fiabilă a datelor.
+2. **Nivelul 2 - Legătura de date**: Stratul legăturii de date transportă cadre între interfețe de rețea conectate direct. Receptoarele Ethernet folosesc secvența de verificare a cadrului pentru a detecta erori și elimină cadrele care nu trec verificarea.
 
 3. **Nivelul 3 - Rețea**: Stratul rețea facilitează rutarea pachetelor de date de la sursă la destinație prin mai multe noduri de rețea. Acesta abordează probleme legate de **congestia rețelei**, **rutarea pachetelor** și **adresarea IP**.
 
@@ -45,11 +45,11 @@ Modelul **OSI (Open Systems Interconnection)** este un cadru conceptual care def
 
 În contextul modelului OSI, următoarele elemente contribuie la încapsularea și decapsularea datelor:
 
-- **Eheader Ethernet**: Antetul Ethernet conține informații precum adresele MAC ale dispozitivelor sursă și destinație, tipul de protocol Ethernet și mecanismele de verificare a erorilor.
+- **Antet Ethernet**: Antetul Ethernet conține adresele MAC ale sursei și destinației și un câmp pentru tip sau lungime. Secvența de verificare se află în partea finală a cadrului.
 
 - **În antetul protocolului Internet (IP)**: Antetul IP include adresele IP sursă și destinație, identificarea pachetului, time-to-live și alți parametri esențiali pentru comunicarea bazată pe IP.
 
-- **Capitoletul Protocolului de control al transmisiunii (TCP)/Protocolul de control al datelor de utilizator (UDP)**: Capetele TCP și UDP conțin numere de port, numere de secvență, sume de control și alte informații relevante necesare pentru comunicarea la nivelul de transport.
+- **Antetele protocolului de control al transmisiei (TCP) și protocolului datagramelor utilizatorului (UDP)**: Ambele antete conțin numere de port și un câmp pentru suma de control. TCP include un număr de secvență. UDP include un câmp pentru lungime.
 
 - **TCP Flags**: Stegulețele TCP indică funcții de control și opțiuni specifice în timpul unei sesiuni TCP. Acestea includ indicatori pentru stabilirea conexiunilor, confirmarea datelor, terminarea conexiunilor și altele.
 
@@ -204,6 +204,8 @@ PC-A solicită o pagină de la SRV1 prin R1. Cablarea formează o **stea** în j
 | Sesiune, prezentare și aplicație | Continuitatea sesiunii, codarea textului și un răspuns HTTP ilustrează funcții distincte. O conexiune TCP funcțională nu dovedește singură niciuna dintre ele. |
 
 **Verifică diagnosticul.** Navigatorul primește un răspuns HTTP de succes, dar afișează caractere ilizibile. Compară întâi codarea declarată cu cea reală. Nivelul de prezentare OSI descrie această funcție chiar dacă aplicația face decodarea.
+
+**Deosebește două observații (1.1).** Un comutator raportează opt erori FCS noi la recepție. Aceste erori indică verificări de integritate eșuate. Compară contoarele de la ambele capete și inspectează legătura înainte de a stabili cauza. Antetul UDP din exemplu conține porturile, lungimea și suma de control. Absența unui câmp pentru numărul de secvență este normală. Înainte de a concluziona că mesajele au sosit în altă ordine, verifică metadatele aplicației privind ordinea mesajelor, dacă există.
 
 Referințe:
 - [OSI Model - Cisco](https://learningnetwork.cisco.com/s/article/osi-model-reference-chart)

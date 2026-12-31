@@ -25,7 +25,7 @@ Le modèle **OSI (Open Systems Interconnection)** est un cadre conceptuel qui d�
 
 1. **Couche 1 - Physique** : La couche physique traite de la transmission et de la réception de flux de bits bruts sur des supports physiques tels que des fils de cuivre, des câbles à fibres optiques ou des connexions sans fil.
 
-2. **Couche 2 - Liaison de données** : La couche liaison de données est responsable de l'établissement et de la terminaison des connexions entre les périphériques du réseau. Elle gère également la détection et la correction des erreurs afin de garantir une transmission fiable des données.
+2. **Couche 2 - Liaison de données** : La couche liaison de données transporte les trames entre des interfaces réseau directement reliées. Les récepteurs Ethernet utilisent la séquence de contrôle de trame pour détecter les altérations et rejettent les trames qui échouent au contrôle.
 
 3. **Couche 3 - Réseau** : La couche réseau facilite l'acheminement des paquets de données de la source à la destination à travers plusieurs nœuds du réseau. Elle traite les problèmes liés à la **congestion du réseau**, à l'**acheminement des paquets** et à l'**adressage IP**.
 
@@ -45,11 +45,11 @@ L'encapsulation des données est le processus qui consiste à ajouter des en-tê
 
 Dans le contexte du modèle OSI, les éléments suivants contribuent à l'encapsulation et à la décapsulation des données :
 
-- **En-tête Ethernet** : L'en-tête Ethernet contient des informations telles que les adresses MAC des appareils source et destination, le type de protocole Ethernet et les mécanismes de contrôle des erreurs.
+- **En-tête Ethernet** : L’en-tête Ethernet contient les adresses MAC source et destination et un champ de type ou de longueur. La séquence de contrôle figure en fin de trame.
 
 - En-tête du protocole Internet (IP)** : L'en-tête IP comprend les adresses IP de la source et de la destination, l'identification des paquets, le temps de vie et d'autres paramètres essentiels pour la communication basée sur IP.
 
-- En-tête du protocole de contrôle de transmission (TCP)/protocole de datagramme de l'utilisateur (UDP)** : Les en-têtes TCP et UDP contiennent les numéros de port, les numéros de séquence, les sommes de contrôle et d'autres informations pertinentes nécessaires à la communication de la couche transport.
+- **En-tête du protocole de contrôle de transmission (TCP)/protocole de datagramme de l'utilisateur (UDP)** : Les deux en-têtes contiennent des numéros de port et un champ de somme de contrôle. TCP inclut un numéro de séquence. UDP inclut un champ de longueur.
 
 - Drapeaux TCP** : Les drapeaux TCP indiquent des fonctions de contrôle et des options spécifiques au cours d'une session TCP. Il s'agit notamment de drapeaux permettant d'établir des connexions, d'accuser réception de données, de mettre fin à des connexions, etc.
 
@@ -204,6 +204,8 @@ PC-A demande une page à SRV1 via R1. Le câblage forme une **étoile** autour d
 | Session, présentation et application | La continuité de session, le codage du texte et une réponse HTTP illustrent trois fonctions distinctes. Une connexion TCP opérationnelle seule n’en prouve aucune. |
 
 **Contrôlez le diagnostic.** Le navigateur reçoit une réponse HTTP positive mais affiche des caractères illisibles. Comparez d’abord le codage déclaré au codage réel. La couche de présentation OSI décrit cette fonction même si l’application décode le texte.
+
+**Distinguez deux observations (1.1).** Un commutateur signale huit nouvelles erreurs FCS en réception. Ces erreurs indiquent des échecs du contrôle d’intégrité. Comparez les compteurs aux deux extrémités et inspectez la liaison avant de déterminer la cause. L’en-tête UDP fourni contient les ports, la longueur et une somme de contrôle. L’absence de champ de séquence est normale. Avant de conclure que les messages sont arrivés dans le désordre, consultez les métadonnées de séquence de l’application, si elles existent.
 
 Références :
 - [OSI Model - Cisco](https://learningnetwork.cisco.com/s/article/osi-model-reference-chart)

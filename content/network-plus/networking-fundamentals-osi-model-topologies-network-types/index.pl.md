@@ -25,7 +25,7 @@ Model **OSI (Open Systems Interconnection)** to ramy koncepcyjne, które definiu
 
 1. **Warstwa 1 - Fizyczna**: Warstwa fizyczna zajmuje się faktyczną transmisją i odbiorem nieprzetworzonych strumieni bitów za pośrednictwem mediów fizycznych, takich jak przewody miedziane, kable światłowodowe lub połączenia bezprzewodowe.
 
-2. **Warstwa 2 - Łącza danych**: Warstwa łącza danych jest odpowiedzialna za ustanawianie i kończenie połączeń między urządzeniami sieciowymi. Obsługuje również wykrywanie i korekcję błędów, aby zapewnić niezawodną transmisję danych.
+2. **Warstwa 2 - Łącza danych**: Warstwa łącza danych przenosi ramki między bezpośrednio połączonymi interfejsami sieciowymi. Odbiorniki Ethernet wykrywają uszkodzenia za pomocą sekwencji kontrolnej ramki i odrzucają ramki, które nie przeszły kontroli.
 
 3. **Warstwa 3 - Sieć**: Warstwa sieci ułatwia trasowanie pakietów danych od źródła do miejsca docelowego przez wiele węzłów sieci. Zajmuje się kwestiami związanymi z **przeciążeniem sieci**, **routingiem pakietów** i **adresowaniem IP**.
 
@@ -45,11 +45,11 @@ Enkapsulacja danych to proces dodawania nagłówków i zwiastunów specyficznych
 
 W kontekście modelu OSI następujące elementy przyczyniają się do enkapsulacji i dekapsulacji danych:
 
-- **Nagłówek Ethernet**: Nagłówek Ethernet zawiera informacje takie jak adresy MAC urządzeń źródłowych i docelowych, typ protokołu Ethernet i mechanizmy sprawdzania błędów.
+- **Nagłówek Ethernet**: Nagłówek Ethernet zawiera źródłowy i docelowy adres MAC oraz pole typu lub długości. Sekwencja kontrolna znajduje się w stopce ramki.
 
 - **Nagłówek protokołu internetowego (IP)**: Nagłówek IP zawiera źródłowy i docelowy adres IP, identyfikację pakietu, czas życia i inne istotne parametry dla komunikacji opartej na protokole IP.
 
-- Nagłówki **Transmission Control Protocol (TCP)/User Datagram Protocol (UDP)**: Nagłówki TCP i UDP zawierają numery portów, numery sekwencyjne, sumy kontrolne i inne istotne informacje niezbędne do komunikacji w warstwie transportowej.
+- Nagłówki **Transmission Control Protocol (TCP)/User Datagram Protocol (UDP)**: Oba nagłówki zawierają numery portów i pole sumy kontrolnej. TCP zawiera numer sekwencyjny. UDP zawiera pole długości.
 
 - Flagi TCP**: Flagi TCP wskazują konkretne funkcje kontrolne i opcje podczas sesji TCP. Obejmują one flagi do nawiązywania połączeń, potwierdzania danych, kończenia połączeń i inne.
 
@@ -204,6 +204,8 @@ PC-A żąda strony z SRV1 przez R1. Okablowanie tworzy **gwiazdę** wokół każ
 | Sesji, prezentacji i aplikacji | Ciągłość sesji, kodowanie tekstu i odpowiedź HTTP ilustrują różne funkcje. Samo działające połączenie TCP nie dowodzi żadnej z nich. |
 
 **Sprawdź diagnozę.** Przeglądarka otrzymuje potwierdzenie sukcesu HTTP, ale wyświetla nieczytelne znaki. Najpierw porównaj deklarowane i rzeczywiste kodowanie tekstu. Warstwa prezentacji OSI opisuje tę funkcję także wtedy, gdy tekst dekoduje aplikacja.
+
+**Rozróżnij dwie obserwacje (1.1).** Przełącznik zgłasza osiem nowych błędów FCS przy odbiorze. Oznaczają one nieudaną kontrolę integralności. Zanim ustalisz przyczynę, porównaj liczniki na obu końcach łącza i sprawdź stan łącza. Podany nagłówek UDP zawiera numery portów, długość i sumę kontrolną. Brak pola numeru sekwencyjnego jest normalny. Zanim uznasz, że wiadomości dotarły w złej kolejności, sprawdź metadane aplikacji dotyczące kolejności, jeśli są dostępne.
 
 Odniesienia:
 - [OSI Model - Cisco](https://learningnetwork.cisco.com/s/article/osi-model-reference-chart)
