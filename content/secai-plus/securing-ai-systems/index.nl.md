@@ -1,10 +1,10 @@
 ---
-title: "CompTIA SecAI+ (CY0-001): AI-systemen beveiligen"
+title: "CompTIA SecAI+ CY0-001: AI-systemen beveiligen en toegang regelen"
 date: 2025-01-01
 lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Beheers het beveiligen van AI-systemen voor het CompTIA SecAI+ CY0-001-examen. Leer kaders voor AI-dreigingsmodellering, model- en gatewaycontroles, toegangscontroles, gegevensbescherming, monitoring en auditing, en verdediging tegen adversariële aanvallen zoals promptinjectie en modelvergiftiging."
+description: "Bestudeer de beveiliging van AI-systemen voor SecAI+ CY0-001. Inspecteer de modelcontext en controleer toegestane en beperkte verzoeken."
 genre: ["CompTIA SecAI+ cursus", "AI-systemen beveiligen", "Adversariële machine learning", "LLM-beveiliging", "AI-dreigingen", "MITRE ATLAS", "OWASP", "AI-beveiliging", "CY0-001", "Cyberbeveiliging"]
 tags: ["CompTIA SecAI+", "CY0-001", "OWASP LLM Top 10", "OWASP ML Security Top 10", "MITRE ATLAS", "MIT AI Risk Repository", "promptinjectie", "jailbreaking", "modelvergiftiging", "datavergiftiging", "backdoor-aanval", "trojaanse aanval", "modelinversie", "modeldiefstal", "membership inference", "model-skewing", "transfer-learning-aanval", "aanval op uitvoerintegriteit", "onveilige uitvoerverwerking", "overmatige agency", "overreliance", "model-guardrails", "promptfirewall", "AI-toeleveringsketen", "least privilege"]
 cover: "/img/cover/comptia-secai-plus-securing-ai-systems.webp"
@@ -244,6 +244,12 @@ Een assistent citeert een afgeschermd salarisdocument in een antwoord aan een se
 | **2.6 Reactie** | Bepaal of de passage uit de ophaaldienst of gedeelde cache kwam. | Isoleer de route, herstel filtering of cachescheiding en test beide rollen na intrekking opnieuw. |
 
 **Beoordeel de hertest zorgvuldig.** Verwacht na intrekking van de salarisrol van de controleur een weigering voor beide gebruikers. Gebruik een andere bevoegde controleur als positieve controle om een totale storing van een geslaagde reparatie te onderscheiden.
+
+## Controleer de toegang vóór modelinferentie (2.3 / 2.4)
+
+In het [offline vrijgavelab (Engelstalig)](https://simeononsecurity.com/secai-plus-start/#offline-release-lab) wordt het antwoord op `restricted-guide` uitgesteld. Uit het invoerlogboek blijkt toch dat versie r4 van `review-guide` naar het model is gestuurd. Vergelijk de toegang bij de modelinvoer met het zichtbare antwoord. Uitstel beperkt wat de gebruiker ziet. Het invoerlogboek toont de eerdere fout.
+
+Eis een lege context voor het beperkte verzoek. Controleer ook of een gemachtigde beoordelaar de goedgekeurde bron ontvangt en het verwachte toegestane resultaat krijgt. Voer beide tests uit. Als beide contexten leeg zijn, faalt de test voor toegestane toegang.
 
 ## Volgende stappen
 

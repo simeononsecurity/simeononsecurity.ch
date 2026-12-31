@@ -1,10 +1,10 @@
 ---
-title: "CompTIA SecAI+ (CY0-001): protegir els sistemes d'IA"
+title: "CompTIA SecAI+ CY0-001: Seguretat dels sistemes d’IA i control d’accés"
 date: 2025-01-01
 lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Domineu la protecció dels sistemes d'IA per a l'examen CompTIA SecAI+ CY0-001. Apreneu marcs de modelització d'amenaces d'IA, controls de model i de passarel·la, controls d'accés, protecció de dades, monitoratge i auditoria, i defenses contra atacs adversaris com la injecció de prompts i l'enverinament de models."
+description: "Repassa la seguretat dels sistemes d’IA per a SecAI+ CY0-001. Examina el context del model i comprova les sol·licituds autoritzades i restringides."
 genre: ["Curs CompTIA SecAI+", "Protegir els sistemes d'IA", "Aprenentatge automàtic adversarial", "Seguretat d'LLM", "Amenaces d'IA", "MITRE ATLAS", "OWASP", "Seguretat de la IA", "CY0-001", "Ciberseguretat"]
 tags: ["CompTIA SecAI+", "CY0-001", "OWASP LLM Top 10", "OWASP ML Security Top 10", "MITRE ATLAS", "MIT AI Risk Repository", "injecció de prompts", "jailbreaking", "enverinament de models", "enverinament de dades", "atac de porta del darrere", "atac troià", "inversió de model", "robatori de model", "inferència de pertinença", "esbiaixament de model", "atac d'aprenentatge per transferència", "atac a la integritat de la sortida", "tractament insegur de sortides", "agència excessiva", "dependència excessiva", "barreres de seguretat del model", "tallafocs de prompts", "cadena de subministrament d'IA", "privilegi mínim"]
 cover: "/img/cover/comptia-secai-plus-securing-ai-systems.webp"
@@ -244,6 +244,12 @@ Un assistent cita un document salarial restringit en respondre a un usuari de su
 | **2.6 Resposta** | Distingeix entre recuperació i memòria cau compartida com a origen. | Aïlla la via afectada, corregeix el filtratge o l'aïllament de la memòria cau i repeteix ambdós controls després de revocar el rol. |
 
 **Interpreta la repetició amb cura.** En revocar el rol de nòmines del revisor, tots dos usuaris han de rebre una denegació. Fes servir un altre revisor autoritzat com a control positiu per distingir una caiguda total d'una correcció eficaç.
+
+## Comprova l’accés abans de la inferència (2.3 / 2.4)
+
+Al [laboratori de publicació fora de línia (en anglès)](https://simeononsecurity.com/secai-plus-start/#offline-release-lab), la sol·licitud `restricted-guide` té una resposta ajornada. El registre d’entrada mostra que el context enviat al model conté `review-guide` a la revisió r4. Comprova l’accés al punt d’entrada del model i compara’l amb la resposta visible. L’ajornament limita què veu l’usuari, però el registre revela l’error anterior.
+
+Exigeix un context buit per a la sol·licitud restringida. Comprova també que el revisor autoritzat rep la font aprovada i obté el resultat permès. Executa totes dues proves. Si tots dos contextos són buits, falla la prova del cas autoritzat.
 
 ## Passos següents
 

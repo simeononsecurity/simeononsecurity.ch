@@ -1,10 +1,10 @@
 ---
-title: "CompTIA SecAI+ (CY0-001): Securing AI Systems"
+title: "CompTIA SecAI+ CY0-001: AI System Security and Access Controls"
 date: 2025-01-01
 lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Master securing AI systems for the CompTIA SecAI+ CY0-001 exam. Learn AI threat-modeling frameworks, model and gateway controls, access controls, data protection, monitoring and auditing, and defenses against adversarial attacks like prompt injection and model poisoning."
+description: "Study AI system security for CompTIA SecAI+ CY0-001. Inspect model context and test authorized and restricted requests in an offline release lab."
 genre: ["CompTIA SecAI+ Course", "Securing AI Systems", "Adversarial Machine Learning", "LLM Security", "AI Threats", "MITRE ATLAS", "OWASP", "AI Security", "CY0-001", "Cybersecurity"]
 tags: ["CompTIA SecAI+", "CY0-001", "OWASP LLM Top 10", "OWASP ML Security Top 10", "MITRE ATLAS", "MIT AI Risk Repository", "prompt injection", "jailbreaking", "model poisoning", "data poisoning", "backdoor attack", "trojan attack", "model inversion", "model theft", "membership inference", "model skewing", "transfer learning attack", "output integrity attack", "insecure output handling", "excessive agency", "overreliance", "model guardrails", "prompt firewall", "AI supply chain", "least privilege"]
 cover: "/img/cover/comptia-secai-plus-securing-ai-systems.webp"

@@ -1,10 +1,10 @@
 ---
-title: "CompTIA SecAI+ (CY0-001)：保护 AI 系统"
+title: "CompTIA SecAI+ CY0-001: AI 系统安全与访问控制"
 date: 2025-01-01
 lastmod: 2026-12-31
 toc: true
 draft: false
-description: "为 CompTIA SecAI+ CY0-001 考试掌握保护 AI 系统的方法。学习 AI 威胁建模框架、模型与网关控制、访问控制、数据保护、监控与审计，以及针对提示注入和模型投毒等对抗性攻击的防御。"
+description: "学习 SecAI+ CY0-001 的 AI 系统安全知识。检查模型上下文，验证获准请求和受限请求的处理结果。"
 genre: ["CompTIA SecAI+ 课程", "保护 AI 系统", "对抗性机器学习", "LLM 安全", "AI 威胁", "MITRE ATLAS", "OWASP", "AI 安全", "CY0-001", "网络安全"]
 tags: ["CompTIA SecAI+", "CY0-001", "OWASP LLM Top 10", "OWASP ML Security Top 10", "MITRE ATLAS", "MIT AI Risk Repository", "提示注入", "越狱", "模型投毒", "数据投毒", "后门攻击", "木马攻击", "模型反演", "模型窃取", "成员推断", "模型偏斜", "迁移学习攻击", "输出完整性攻击", "不安全的输出处理", "过度代理", "过度依赖", "模型护栏", "提示防火墙", "AI 供应链", "最小权限"]
 cover: "/img/cover/comptia-secai-plus-securing-ai-systems.webp"
@@ -244,6 +244,12 @@ AI 系统扩大了攻击面。模型、训练数据、提示、输出、对输�
 | **2.6 响应** | 判断段落来自检索还是共享缓存。 | 隔离受影响路径，修正过滤或缓存隔离，撤权后再次测试两个角色。 |
 
 **谨慎解读复测结果。** 撤销审核员的薪资角色后，两名用户都应被拒绝。另用一名获授权的审核员做阳性对照，避免把服务全面中断误判为修复成功。
+
+## 在模型推理前检查访问权限 (2.3 / 2.4)
+
+在[离线发布实验（英文）](https://simeononsecurity.com/secai-plus-start/#offline-release-lab)中，`restricted-guide` 的回答显示为暂缓。输入记录却显示，送入模型的上下文包含 r4 版的 `review-guide`。比较模型入口处的访问情况与用户看到的答案。暂缓回答限制了用户看到的信息，输入记录则揭示了前一环节的处理错误。
+
+要求受限请求的上下文为空，同时检查获授权的审核者是否收到获批来源并得到预期的允许结果。运行两项测试。如果两个请求的上下文都为空，则授权访问测试失败。
 
 ## 下一步
 

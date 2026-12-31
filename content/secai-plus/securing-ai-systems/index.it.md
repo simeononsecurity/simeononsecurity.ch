@@ -1,10 +1,10 @@
 ---
-title: "CompTIA SecAI+ (CY0-001): proteggere i sistemi di IA"
+title: "CompTIA SecAI+ CY0-001: Sicurezza dei sistemi di IA e controllo degli accessi"
 date: 2025-01-01
 lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Padroneggia la protezione dei sistemi di IA per l'esame CompTIA SecAI+ CY0-001. Impara i framework di modellazione delle minacce all'IA, i controlli del modello e del gateway, i controlli di accesso, la protezione dei dati, il monitoraggio e la verifica, e le difese contro attacchi avversariali come l'iniezione di prompt e l'avvelenamento del modello."
+description: "Studia la sicurezza dei sistemi di IA per SecAI+ CY0-001. Esamina il contesto del modello e verifica le richieste autorizzate e soggette a restrizioni."
 genre: ["Corso CompTIA SecAI+", "Protezione dei sistemi di IA", "Machine learning avversariale", "Sicurezza degli LLM", "Minacce all'IA", "MITRE ATLAS", "OWASP", "Sicurezza dell'IA", "CY0-001", "Cybersecurity"]
 tags: ["CompTIA SecAI+", "CY0-001", "OWASP LLM Top 10", "OWASP ML Security Top 10", "MITRE ATLAS", "MIT AI Risk Repository", "iniezione di prompt", "jailbreaking", "avvelenamento del modello", "avvelenamento dei dati", "attacco backdoor", "attacco trojan", "inversione del modello", "furto del modello", "inferenza di appartenenza", "distorsione del modello", "attacco con transfer learning", "attacco all'integrità dell'output", "gestione non sicura dell'output", "agenzia eccessiva", "affidamento eccessivo", "guardrail del modello", "firewall per prompt", "catena di fornitura dell'IA", "privilegio minimo"]
 cover: "/img/cover/comptia-secai-plus-securing-ai-systems.webp"
@@ -244,6 +244,12 @@ Un assistente cita un documento salariale riservato rispondendo a un utente del 
 | **2.6 Risposta** | Distingui recupero e cache condivisa come origine. | Isola il percorso, correggi il filtraggio o l'isolamento della cache e ripeti entrambe le verifiche dopo la revoca. |
 
 **Interpreta con cura la nuova prova.** Dopo la revoca del ruolo paghe al revisore, aspettati il rifiuto per entrambi gli utenti. Usa un altro revisore autorizzato come controllo positivo per distinguere un guasto totale da una correzione efficace.
+
+## Verificare l’accesso prima dell’inferenza (2.3 / 2.4)
+
+Nel [laboratorio di rilascio offline (in inglese)](https://simeononsecurity.com/secai-plus-start/#offline-release-lab), la risposta a `restricted-guide` risulta rinviata. Il registro di input mostra comunque `review-guide` alla revisione r4 nel contesto inviato al modello. Confronta l’accesso all’ingresso del modello con la risposta visibile. Il rinvio limita ciò che vede l’utente, mentre il registro mostra l’errore precedente.
+
+Richiedi un contesto vuoto per la richiesta soggetta a restrizioni. Controlla anche che chi ha i permessi di revisione riceva la fonte approvata e ottenga l’esito consentito. Esegui entrambe le prove. Se entrambi i contesti sono vuoti, la prova per l’accesso autorizzato fallisce.
 
 ## Passi successivi
 

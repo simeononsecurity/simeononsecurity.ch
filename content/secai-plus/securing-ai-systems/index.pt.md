@@ -1,10 +1,10 @@
 ---
-title: "CompTIA SecAI+ (CY0-001): Protegendo sistemas de IA"
+title: "CompTIA SecAI+ CY0-001: Segurança de sistemas de IA e controle de acesso"
 date: 2025-01-01
 lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Domine a proteção de sistemas de IA para o exame CompTIA SecAI+ CY0-001. Aprenda frameworks de modelagem de ameaças de IA, controles de modelo e de gateway, controles de acesso, proteção de dados, monitoramento e auditoria, e defesas contra ataques adversariais como injeção de prompt e envenenamento de modelo."
+description: "Estude a segurança de sistemas de IA para SecAI+ CY0-001. Verifique o contexto do modelo e teste solicitações autorizadas e restritas."
 genre: ["Curso CompTIA SecAI+", "Proteção de Sistemas de IA", "Aprendizado de Máquina Adversarial", "Segurança de LLM", "Ameaças de IA", "MITRE ATLAS", "OWASP", "Segurança de IA", "CY0-001", "Segurança Cibernética"]
 tags: ["CompTIA SecAI+", "CY0-001", "OWASP LLM Top 10", "OWASP ML Security Top 10", "MITRE ATLAS", "MIT AI Risk Repository", "injeção de prompt", "jailbreaking", "envenenamento de modelo", "envenenamento de dados", "ataque de backdoor", "ataque de trojan", "inversão de modelo", "roubo de modelo", "inferência de associação", "distorção de modelo", "ataque de aprendizado por transferência", "ataque à integridade da saída", "tratamento inseguro de saída", "agência excessiva", "dependência excessiva", "guardrails de modelo", "firewall de prompt", "cadeia de suprimentos de IA", "privilégio mínimo"]
 cover: "/img/cover/comptia-secai-plus-securing-ai-systems.webp"
@@ -244,6 +244,12 @@ Um assistente cita um documento salarial restrito ao responder a um usuário da 
 | **2.6 Resposta** | Distinga recuperação de cache compartilhado como origem. | Isole a via afetada, corrija a filtragem ou o isolamento do cache e repita as duas verificações após a revogação. |
 
 **Interprete o novo teste com cuidado.** Após revogar a função do revisor da folha, espere recusa para ambos os usuários. Use outro revisor autorizado como controle positivo para distinguir uma interrupção total de uma correção eficaz.
+
+## Verifique o acesso antes da inferência (2.3 / 2.4)
+
+No [laboratório de liberação offline (em inglês)](https://simeononsecurity.com/secai-plus-start/#offline-release-lab), a resposta a `restricted-guide` aparece como adiada. O registro de entrada mostra que o contexto enviado ao modelo contém `review-guide` na revisão r4. Compare o acesso na entrada do modelo com a resposta visível. O adiamento limita o que a pessoa usuária vê, enquanto o registro mostra a falha anterior.
+
+Exija um contexto vazio para a solicitação restrita. Verifique também se a pessoa revisora autorizada recebe a fonte aprovada e obtém o resultado permitido. Execute os dois testes. Se ambos os contextos estiverem vazios, o teste do acesso autorizado falha.
 
 ## Próximos passos
 

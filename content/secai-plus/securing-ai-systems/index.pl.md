@@ -1,10 +1,10 @@
 ---
-title: "CompTIA SecAI+ (CY0-001): zabezpieczanie systemów AI"
+title: "CompTIA SecAI+ CY0-001: Zabezpieczanie systemów AI i kontrola dostępu"
 date: 2025-01-01
 lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Opanuj zabezpieczanie systemów AI do egzaminu CompTIA SecAI+ CY0-001. Poznaj frameworki modelowania zagrożeń AI, kontrolę modeli i bram, kontrole dostępu, ochronę danych, monitorowanie i audyt oraz obronę przed atakami przeciwstawnymi, takimi jak wstrzykiwanie promptów i zatruwanie modeli."
+description: "Poznaj zabezpieczenia systemów AI do egzaminu SecAI+ CY0-001. Sprawdź kontekst modelu oraz żądania z uprawnieniami i ograniczeniami."
 genre: ["Kurs CompTIA SecAI+", "Zabezpieczanie systemów AI", "Przeciwstawne uczenie maszynowe", "Bezpieczeństwo LLM", "Zagrożenia AI", "MITRE ATLAS", "OWASP", "Bezpieczeństwo AI", "CY0-001", "Cyberbezpieczeństwo"]
 tags: ["CompTIA SecAI+", "CY0-001", "OWASP LLM Top 10", "OWASP ML Security Top 10", "MITRE ATLAS", "MIT AI Risk Repository", "wstrzykiwanie promptów", "jailbreak", "zatruwanie modelu", "zatruwanie danych", "atak backdoor", "atak trojański", "inwersja modelu", "kradzież modelu", "wnioskowanie o członkostwie", "przekrzywianie modelu", "atak przez uczenie transferowe", "atak na integralność wyników", "niebezpieczna obsługa wyników", "nadmierna autonomia", "nadmierne zaufanie", "zabezpieczenia modelu", "firewall promptów", "łańcuch dostaw AI", "zasada najmniejszych uprawnień"]
 cover: "/img/cover/comptia-secai-plus-securing-ai-systems.webp"
@@ -244,6 +244,12 @@ Asystent cytuje chroniony dokument płacowy w odpowiedzi użytkownikowi pomocy t
 | **2.6 Reakcja** | Ustal, czy źródłem jest wyszukiwarka czy wspólna pamięć podręczna. | Odizoluj ścieżkę, popraw filtrowanie lub izolację pamięci i po cofnięciu uprawnień powtórz oba testy. |
 
 **Ostrożnie oceń ponowny test.** Po odebraniu kontrolerowi roli płacowej oczekuj odmowy dla obu użytkowników. Użyj innego uprawnionego kontrolera jako kontroli dodatniej, aby odróżnić pełną awarię od udanej naprawy.
+
+## Sprawdź dostęp przed wnioskowaniem modelu (2.3 / 2.4)
+
+W [ćwiczeniu wdrożeniowym offline (po angielsku)](https://simeononsecurity.com/secai-plus-start/#offline-release-lab) odpowiedź na `restricted-guide` ma status odroczonej. Rejestr wejścia pokazuje mimo to, że kontekst modelu zawiera dokument `review-guide` w wersji r4. Porównaj dostęp na wejściu modelu z widoczną odpowiedzią. Odroczenie ogranicza informacje wyświetlone użytkownikowi, a rejestr ujawnia wcześniejszy błąd.
+
+Wymagaj pustego kontekstu dla żądania z ograniczonym dostępem. Sprawdź też, czy uprawniony recenzent otrzyma zatwierdzone źródło i uzyska dozwolony wynik. Wykonaj oba testy. Jeśli oba konteksty są puste, test dla uprawnionego dostępu kończy się niepowodzeniem.
 
 ## Następne kroki
 

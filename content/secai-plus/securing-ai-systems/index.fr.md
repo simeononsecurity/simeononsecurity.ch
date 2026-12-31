@@ -1,10 +1,10 @@
 ---
-title: "CompTIA SecAI+ (CY0-001) : sécuriser les systèmes d'IA"
+title: "CompTIA SecAI+ CY0-001: Sécurité des systèmes d’IA et contrôle des accès"
 date: 2025-01-01
 lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Maîtrisez la sécurisation des systèmes d'IA pour l'examen CompTIA SecAI+ CY0-001. Apprenez les cadres de modélisation des menaces liées à l'IA, les contrôles des modèles et des passerelles, les contrôles d'accès, la protection des données, la surveillance et l'audit, ainsi que les défenses contre les attaques adverses comme l'injection d'invites et l'empoisonnement de modèles."
+description: "Étudiez la sécurité des systèmes d’IA pour SecAI+ CY0-001. Examinez le contexte du modèle et testez les requêtes autorisées et restreintes."
 genre: ["Cours CompTIA SecAI+", "Sécurisation des systèmes d'IA", "Apprentissage automatique adverse", "Sécurité des LLM", "Menaces liées à l'IA", "MITRE ATLAS", "OWASP", "Sécurité de l'IA", "CY0-001", "Cybersécurité"]
 tags: ["CompTIA SecAI+", "CY0-001", "OWASP LLM Top 10", "OWASP ML Security Top 10", "MITRE ATLAS", "MIT AI Risk Repository", "injection d'invites", "évasion des protections", "empoisonnement de modèle", "empoisonnement des données", "attaque par porte dérobée", "attaque par cheval de Troie", "inversion de modèle", "vol de modèle", "inférence d'appartenance", "déformation du modèle", "attaque par apprentissage par transfert", "attaque sur l'intégrité des sorties", "gestion non sécurisée des sorties", "agence excessive", "dépendance excessive", "garde-fous du modèle", "pare-feu d'invites", "chaîne d'approvisionnement de l'IA", "moindre privilège"]
 cover: "/img/cover/comptia-secai-plus-securing-ai-systems.webp"
@@ -244,6 +244,12 @@ Un assistant cite un document de paie restreint en répondant à un utilisateur 
 | **2.6 Réponse** | Distinguez récupération et cache partagé comme origine. | Isolez le parcours, corrigez le filtrage ou l’isolation du cache et répétez les deux tests après révocation. |
 
 **Interprétez le nouveau test avec soin.** Après révocation du rôle de paie du contrôleur, les deux utilisateurs doivent se voir refuser l’accès. Utilisez un autre contrôleur autorisé comme témoin positif pour distinguer une panne totale d’une correction efficace.
+
+## Vérifier les droits avant l’inférence (2.3 / 2.4)
+
+Dans le [laboratoire de mise en service hors ligne (en anglais)](https://simeononsecurity.com/secai-plus-start/#offline-release-lab), la réponse à `restricted-guide` est indiquée comme différée. Le journal d’entrée montre pourtant que le modèle a reçu `review-guide` en version r4. Comparez les droits à l’entrée du modèle avec la réponse visible. Le report limite ce que voit l’utilisateur, tandis que le journal révèle le défaut en amont.
+
+Exigez un contexte vide pour la requête restreinte. Vérifiez aussi que la personne chargée de la revue dispose des droits requis, reçoit la source approuvée et obtient le résultat attendu. Exécutez les deux essais. Un contexte vide pour les deux requêtes fait échouer le contrôle d’accès autorisé.
 
 ## Étapes suivantes
 

@@ -1,10 +1,10 @@
 ---
-title: "CompTIA SecAI+ (CY0-001): Securizarea sistemelor de IA"
+title: "CompTIA SecAI+ CY0-001: Securizarea sistemelor IA și controlul accesului"
 date: 2025-01-01
 lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Stăpâniți securizarea sistemelor de IA pentru examenul CompTIA SecAI+ CY0-001. Învățați cadre de modelare a amenințărilor IA, controale de model și gateway, controale de acces, protecția datelor, monitorizare și audit și apărarea împotriva atacurilor adversariale precum injecția de prompt și otrăvirea modelului."
+description: "Studiază securizarea sistemelor IA pentru SecAI+ CY0-001. Verifică ce context ajunge la model pentru cereri autorizate și pentru cele restricționate."
 genre: ["Curs CompTIA SecAI+", "Securizarea sistemelor de IA", "Învățare automată adversarială", "Securitatea LLM", "Amenințări IA", "MITRE ATLAS", "OWASP", "Securitatea IA", "CY0-001", "Securitate cibernetică"]
 tags: ["CompTIA SecAI+", "CY0-001", "OWASP LLM Top 10", "OWASP ML Security Top 10", "MITRE ATLAS", "MIT AI Risk Repository", "injecție de prompt", "jailbreaking", "otrăvirea modelului", "otrăvirea datelor", "atac cu backdoor", "atac troian", "inversarea modelului", "furtul modelului", "inferența de apartenență", "denaturarea modelului", "atac prin învățare prin transfer", "atac asupra integrității rezultatelor", "gestionarea nesigură a rezultatelor", "agenție excesivă", "supraîncredere", "garduri de protecție ale modelului", "firewall de prompturi", "lanțul de aprovizionare al IA", "privilegiu minim"]
 cover: "/img/cover/comptia-secai-plus-securing-ai-systems.webp"
@@ -244,6 +244,12 @@ Un asistent citează un document salarial restricționat într-un răspuns cătr
 | **2.6 Răspuns** | Stabilește dacă pasajul provine din recuperare sau din memoria cache comună. | Izolează traseul, corectează filtrarea sau separarea memoriei cache și repetă ambele verificări după revocare. |
 
 **Interpretează atent retestarea.** După revocarea rolului salarial al verificatorului, așteaptă refuz pentru ambii utilizatori. Folosește alt verificator autorizat drept control pozitiv pentru a distinge o întrerupere totală de o remediere reușită.
+
+## Verifică accesul înainte de inferență (2.3 / 2.4)
+
+În [laboratorul de lansare offline (în engleză)](https://simeononsecurity.com/secai-plus-start/#offline-release-lab), răspunsul la `restricted-guide` apare ca amânat. Jurnalul de intrare arată totuși că modelul a primit `review-guide` în versiunea r4. Compară accesul la intrarea modelului cu răspunsul vizibil. Amânarea limitează ce vede utilizatorul, iar jurnalul arată eroarea anterioară.
+
+Cere un context gol pentru cererea restricționată. Verifică și dacă evaluatorul autorizat primește sursa aprobată și obține rezultatul permis. Rulează ambele teste. Dacă ambele contexte sunt goale, testul pentru accesul autorizat eșuează.
 
 ## Pașii următori
 

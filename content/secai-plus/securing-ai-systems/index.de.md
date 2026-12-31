@@ -1,10 +1,10 @@
 ---
-title: "CompTIA SecAI+ (CY0-001): KI-Systeme absichern"
+title: "CompTIA SecAI+ CY0-001: KI-Systeme absichern und Zugriffe kontrollieren"
 date: 2025-01-01
 lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Meistere das Absichern von KI-Systemen für die Prüfung CompTIA SecAI+ CY0-001. Lerne Bedrohungsmodellierungs-Rahmenwerke für KI, Modell- und Gateway-Kontrollen, Zugriffskontrollen, Datenschutz, Überwachung und Auditierung sowie Abwehr gegen gegnerische Angriffe wie Prompt-Injection und Modellvergiftung."
+description: "Lerne, KI-Systeme für SecAI+ CY0-001 abzusichern. Prüfe im Freigabelabor den Modellkontext für erlaubte und eingeschränkte Anfragen."
 genre: ["CompTIA SecAI+ Kurs", "KI-Systeme absichern", "Gegnerisches maschinelles Lernen", "LLM-Sicherheit", "KI-Bedrohungen", "MITRE ATLAS", "OWASP", "KI-Sicherheit", "CY0-001", "Cybersicherheit"]
 tags: ["CompTIA SecAI+", "CY0-001", "OWASP LLM Top 10", "OWASP ML Security Top 10", "MITRE ATLAS", "MIT AI Risk Repository", "Prompt-Injection", "Jailbreaking", "Modellvergiftung", "Datenvergiftung", "Backdoor-Angriff", "Trojaner-Angriff", "Modellinversion", "Modelldiebstahl", "Membership-Inferenz", "Modellverzerrung", "Transfer-Learning-Angriff", "Angriff auf die Ausgabeintegrität", "unsichere Ausgabeverarbeitung", "übermäßige Handlungsvollmacht", "Übervertrauen", "Modell-Leitplanken", "Prompt-Firewall", "KI-Lieferkette", "geringste Rechte"]
 cover: "/img/cover/comptia-secai-plus-securing-ai-systems.webp"
@@ -244,6 +244,12 @@ Ein Assistent zitiert in einer Antwort an einen Helpdesk-Nutzer ein geschütztes
 | **2.6 Reaktion** | Kläre, ob die Passage aus dem Abruf oder dem gemeinsamen Cache stammt. | Grenze den Pfad ein, korrigiere Filterung oder Cache-Trennung und prüfe beide Rollen nach Entzug erneut. |
 
 **Nachtest vorsichtig auswerten.** Nach Entzug der Gehaltsrolle des Prüfers müssen beide Nutzer eine Ablehnung erhalten. Nutze einen weiteren berechtigten Prüfer als Positivkontrolle, damit ein Totalausfall nicht als erfolgreiche Korrektur gilt.
+
+## Zugriff vor der Modellinferenz prüfen (2.3 / 2.4)
+
+Im [Offline-Freigabelabor (auf Englisch)](https://simeononsecurity.com/secai-plus-start/#offline-release-lab) wurde die Antwort auf `restricted-guide` zurückgestellt. Laut Eingabeprotokoll erhielt das Modell dennoch `review-guide` in Version r4 als Kontext. Prüfe den Zugriff am Modelleingang und vergleiche ihn mit der sichtbaren Antwort. Die Zurückstellung begrenzt, was der Nutzer sieht. Das Eingabeprotokoll zeigt den vorgelagerten Verarbeitungsfehler.
+
+Verlange für die eingeschränkte Anfrage einen leeren Kontext. Prüfe auch, ob die berechtigte Person die freigegebene Quelle erhält und das erwartete zulässige Ergebnis bekommt. Führe beide Tests durch. Bei leerem Kontext für beide Anfragen schlägt der Test für den berechtigten Zugriff fehl.
 
 ## Nächste Schritte
 

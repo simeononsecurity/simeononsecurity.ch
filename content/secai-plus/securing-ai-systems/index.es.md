@@ -1,10 +1,10 @@
 ---
-title: "CompTIA SecAI+ (CY0-001): proteger los sistemas de IA"
+title: "CompTIA SecAI+ CY0-001: Seguridad de sistemas de IA y control de acceso"
 date: 2025-01-01
 lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Domina la protección de sistemas de IA para el examen CompTIA SecAI+ CY0-001. Aprende marcos de modelado de amenazas de IA, controles de modelos y pasarelas, controles de acceso, protección de datos, monitoreo y auditoría, y defensas contra ataques adversarios como la inyección de prompts y el envenenamiento de modelos."
+description: "Estudia la seguridad de sistemas de IA para SecAI+ CY0-001. Examina el contexto del modelo y verifica las solicitudes autorizadas y restringidas."
 genre: ["Curso CompTIA SecAI+", "Protección de sistemas de IA", "Aprendizaje automático adversario", "Seguridad de LLM", "Amenazas de IA", "MITRE ATLAS", "OWASP", "Seguridad de IA", "CY0-001", "Ciberseguridad"]
 tags: ["CompTIA SecAI+", "CY0-001", "OWASP LLM Top 10", "OWASP ML Security Top 10", "MITRE ATLAS", "MIT AI Risk Repository", "inyección de prompts", "jailbreaking", "envenenamiento de modelos", "envenenamiento de datos", "ataque de puerta trasera", "ataque troyano", "inversión de modelos", "robo de modelos", "inferencia de pertenencia", "desviación de modelos", "ataque por aprendizaje por transferencia", "ataque a la integridad de la salida", "manejo inseguro de salidas", "agencia excesiva", "dependencia excesiva", "barreras de protección de modelos", "firewall de prompts", "cadena de suministro de IA", "privilegio mínimo"]
 cover: "/img/cover/comptia-secai-plus-securing-ai-systems.webp"
@@ -244,6 +244,12 @@ Un asistente cita un documento salarial restringido al responder a un usuario de
 | **2.6 Respuesta** | Distingue recuperación y caché compartida como origen. | Aísla la vía afectada, corrige el filtrado o aislamiento de caché y repite ambas pruebas tras revocar el rol. |
 
 **Interpreta la repetición con cuidado.** Al revocar el rol de nóminas del revisor, ambos usuarios deben recibir una denegación. Usa otro revisor autorizado como control positivo para distinguir una caída total de una corrección eficaz.
+
+## Comprueba el acceso antes de la inferencia (2.3 / 2.4)
+
+En el [laboratorio de publicación sin conexión (en inglés)](https://simeononsecurity.com/secai-plus-start/#offline-release-lab), la respuesta a `restricted-guide` figura como aplazada. El registro de entrada muestra que el modelo recibió `review-guide` en la revisión r4. Compara el acceso en el punto de entrada del modelo con la respuesta visible. El aplazamiento limita lo que ve el usuario, mientras que el registro revela el fallo anterior.
+
+Exige un contexto vacío para la solicitud restringida. Comprueba también que la persona revisora autorizada recibe la fuente aprobada y obtiene el resultado permitido. Ejecuta las dos pruebas. Si los dos contextos están vacíos, falla el caso de acceso autorizado.
 
 ## Próximos pasos
 
