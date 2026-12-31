@@ -114,7 +114,9 @@ NDP maakt het mogelijk routers op het netwerk te ontdekken, zodat apparaten de I
 
 #### Detectie van onbereikbare buren (NUD)
 
-Een andere belangrijke functie van NDP is Neighbor Unreachability Detection (NUD). NUD houdt continu de bereikbaarheid van naburige apparaten op het netwerk in de gaten. Als een apparaat onbereikbaar wordt of niet reageert, kan NDP de routeringstabel bijwerken en een alternatieve route selecteren. Dit helpt om een betrouwbare netwerkverbinding te behouden door dynamisch aan te passen aan veranderingen in de netwerktopologie.
+Detectie van onbereikbare buren (NUD) controleert tijdens IPv6-verkeer of de volgende hop nog bereikbaar is. Voortgang in een hoger protocol of een aangevraagde aankondiging van de buur bevestigt de bereikbaarheid. Zonder bevestiging stuurt de zender unicast-verzoeken naar de buur. Na mislukte pogingen hoort de vermelding uit de buurcache te verdwijnen. Bij een volgend pakket kan de host de volgende hop opnieuw kiezen, eventueel via een andere geschikte standaardrouter. [RFC 4861, paragraaf 7.3.3](https://www.rfc-editor.org/rfc/rfc4861#section-7.3.3)
+
+**Controleer de buur vóór de route.** PC-A heeft een geldige IPv6-standaardroute en de gatewayvermelding is `STALE`. De vorige bevestiging is verlopen. Stuur een testpakket en kijk naar voortgang in hogere lagen of naar verzoeken en antwoorden. Controleer bij uitblijvende antwoorden eerst de verbinding en de toegestane standaardrouters voordat je routes wijzigt.
 
 #### Detectie van Dubbele Adressen (DAD)
 

@@ -114,7 +114,9 @@ NDP facilita el descobriment de routers a la xarxa, permetent als dispositius ob
 
 #### Detecció d'Inaccessibilitat de Veïns (NUD)
 
-Una altra funció crítica de NDP és la Detecció d'Inaccessibilitat de Veïns (NUD). NUD supervisa contínuament l'accessibilitat dels dispositius veïns a la xarxa. Si un dispositiu es torna inabastable o no respon, NDP pot actualitzar la taula d'encaminament i seleccionar un camí alternatiu. Això ajuda a mantenir una connexió de xarxa fiable adaptant-se dinàmicament als canvis en la topologia de la xarxa.
+La detecció de veïns inaccessibles (NUD) verifica que el salt següent IPv6 segueix accessible mentre hi circula trànsit. El progrés d’un protocol superior o un anunci de veí sol·licitat en confirma l’abast. Si no hi ha confirmació, l’emissor fa sol·licituds de veí unicast. Si s’esgoten els intents, convé suprimir l’entrada de la memòria cau. Amb un altre paquet es pot tornar a triar el salt següent, inclòs un altre encaminador predeterminat apte. [RFC 4861, secció 7.3.3](https://www.rfc-editor.org/rfc/rfc4861#section-7.3.3)
+
+**Comprova el veí abans de la ruta.** PC-A té una ruta IPv6 predeterminada vàlida i l’entrada de la passarel·la està en estat `STALE`. Ha caducat la confirmació anterior. Envia un paquet de prova i cerca progrés a la capa superior o sol·licituds i respostes. Si la passarel·la no respon a les comprovacions, revisa l’enllaç i les entrades d’encaminadors predeterminats autoritzats abans de canviar les rutes.
 
 #### Detecció d'Adreces Duplicades (DAD)
 

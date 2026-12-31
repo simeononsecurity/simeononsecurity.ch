@@ -114,7 +114,9 @@ NDP erleichtert die Erkennung von Routern im Netzwerk, sodass Geräte die IPv6-A
 
 #### Neighbor Unreachability Detection (NUD)
 
-Eine weitere wichtige Funktion von NDP ist die Neighbor Unreachability Detection (NUD). NUD überwacht kontinuierlich die Erreichbarkeit benachbarter Geräte im Netzwerk. Wenn ein Gerät nicht mehr erreichbar ist oder nicht antwortet, kann NDP die Routing-Tabelle aktualisieren und einen alternativen Pfad auswählen. Dies trägt dazu bei, eine zuverlässige Netzwerkverbindung aufrechtzuerhalten, indem es sich dynamisch an Änderungen in der Netzwerktopologie anpasst.
+Die Erkennung nicht erreichbarer Nachbarn (NUD) prüft beim Senden, ob der nächste IPv6-Hop erreichbar bleibt. Fortschritt eines höheren Protokolls oder eine angeforderte Neighbor Advertisement bestätigt die Erreichbarkeit. Ohne Bestätigung sendet der Absender gezielte Neighbor Solicitations per Unicast. Schlagen die Wiederholungen fehl, soll der Eintrag aus dem Nachbarcache entfernt werden. Ein weiteres Paket kann die Wahl des nächsten Hops erneut auslösen, auch über einen anderen zulässigen Standardrouter. [RFC 4861, Abschnitt 7.3.3](https://www.rfc-editor.org/rfc/rfc4861#section-7.3.3)
+
+**Nachbar vor Route prüfen.** PC-A hat eine gültige IPv6-Standardroute. Der Eintrag für das Gateway steht auf `STALE`. Die frühere Bestätigung ist damit abgelaufen. Senden Sie ein Testpaket und prüfen Sie Protokollfortschritt oder Nachbaranfragen und Antworten. Antwortet das Gateway nicht auf die Prüfungen, kontrollieren Sie den Link und die zugelassenen Standardrouter, bevor Sie Routen ändern.
 
 #### Duplikaterkennung von Adressen (DAD)
 

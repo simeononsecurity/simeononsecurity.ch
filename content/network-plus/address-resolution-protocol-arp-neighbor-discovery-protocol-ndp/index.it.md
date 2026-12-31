@@ -114,7 +114,9 @@ NDP facilita la scoperta dei router sulla rete, permettendo ai dispositivi di ot
 
 #### Rilevamento di Dispositivi Non Raggiungibili (NUD)
 
-Un'altra funzione critica di NDP è il Neighbor Unreachability Detection (NUD). NUD monitora continuamente la raggiungibilità dei dispositivi vicini sulla rete. Se un dispositivo diventa irraggiungibile o non risponde, NDP può aggiornare la tabella di routing e selezionare un percorso alternativo. Questo aiuta a mantenere una connessione di rete affidabile adattandosi dinamicamente ai cambiamenti nella topologia di rete.
+Il rilevamento dei vicini irraggiungibili (NUD) verifica se il prossimo salto IPv6 resta raggiungibile mentre si invia traffico. L’avanzamento di un protocollo superiore o un annuncio del vicino sollecitato conferma la raggiungibilità. In assenza di conferma si inviano richieste unicast al vicino. Dopo i tentativi falliti si dovrebbe eliminare la voce dalla cache. Un nuovo pacchetto può avviare un’altra selezione del prossimo salto, anche tramite un diverso router predefinito idoneo. [RFC 4861, sezione 7.3.3](https://www.rfc-editor.org/rfc/rfc4861#section-7.3.3)
+
+**Verifica il vicino prima della rotta.** PC-A ha una rotta IPv6 predefinita valida e la voce del gateway è `STALE`. La conferma precedente è scaduta. Invia un pacchetto di test e osserva la risposta del protocollo superiore o le richieste e risposte del vicino. Se il gateway non risponde alle sonde, controlla il collegamento e i router predefiniti autorizzati prima di cambiare rotta.
 
 #### Rilevamento di Indirizzi Duplicati (DAD)
 

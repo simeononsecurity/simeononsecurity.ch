@@ -66,7 +66,9 @@ NDP facilitates the discovery of routers on the network, allowing devices to obt
 
 #### Neighbor Unreachability Detection (NUD)
 
-Another critical function of NDP is Neighbor Unreachability Detection (NUD). NUD continuously monitors the reachability of neighboring devices on the network. If a device becomes unreachable or fails to respond, NDP can update the routing table and select an alternative path. This helps maintain a reliable network connection by dynamically adapting to changes in the network topology.
+Neighbor Unreachability Detection (NUD) checks whether an IPv6 next hop remains reachable while traffic uses that neighbor. The host can learn reachability from upper-layer progress or a solicited Neighbor Advertisement. If confirmation is absent, the sender probes the neighbor with unicast Neighbor Solicitations. After retries fail, the sender should remove the neighbor-cache entry. A subsequent packet may trigger next-hop selection again, including a different eligible default router. [RFC 4861, section 7.3.3](https://www.rfc-editor.org/rfc/rfc4861#section-7.3.3)
+
+**Check the neighbor before the route.** PC-A has a valid IPv6 default route and the gateway's neighbor entry is `STALE`. That state means the old confirmation has aged. Send a test packet and look for upper-layer progress or for solicitations and replies. If the gateway never answers the probes, inspect the link and the approved default-router entries before changing routes.
 
 #### Duplicate Address Detection (DAD)
 

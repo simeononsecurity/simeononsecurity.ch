@@ -114,7 +114,9 @@ NDP ułatwia wykrywanie routerów w sieci, pozwalając urządzeniom uzyskać adr
 
 #### Wykrywanie niedostępności sąsiadów (NUD)
 
-Kolejną istotną funkcją NDP jest wykrywanie niedostępności sąsiadów (NUD). NUD stale monitoruje dostępność sąsiednich urządzeń w sieci. Jeśli urządzenie stanie się niedostępne lub nie odpowiada, NDP może zaktualizować tablicę routingu i wybrać alternatywną ścieżkę. Pomaga to utrzymać niezawodne połączenie sieciowe, dynamicznie dostosowując się do zmian w topologii sieci.
+Wykrywanie niedostępności sąsiadów (NUD) sprawdza osiągalność następnego skoku IPv6 podczas wysyłania ruchu. Potwierdzeniem jest postęp protokołu wyższej warstwy lub oczekiwane ogłoszenie sąsiada. Gdy potwierdzenia nie ma, nadawca wysyła zapytania do sąsiada w trybie unicast. Po nieudanych próbach należy usunąć wpis z pamięci sąsiadów. Kolejny pakiet może zapoczątkować ponowny wybór następnego skoku, w tym innego dostępnego routera domyślnego. [RFC 4861, sekcja 7.3.3](https://www.rfc-editor.org/rfc/rfc4861#section-7.3.3)
+
+**Sprawdź sąsiada przed trasą.** PC-A ma prawidłową domyślną trasę IPv6. Wpis bramy ma stan `STALE`, czyli poprzednie potwierdzenie wygasło. Wyślij pakiet testowy. Sprawdź postęp protokołu wyższej warstwy albo zapytania i odpowiedzi. Jeśli brama nie odpowiada na próby, sprawdź łącze i zatwierdzone routery domyślne przed zmianą tras.
 
 #### Wykrywanie Duplikatów Adresów (DAD)
 

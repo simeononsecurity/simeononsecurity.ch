@@ -114,7 +114,9 @@ NDP facilita el descubrimiento de enrutadores en la red, permitiendo a los dispo
 
 #### Detección de Inaccesibilidad de Vecinos (NUD)
 
-Otra función crítica de NDP es la Detección de Inaccesibilidad de Vecinos (NUD). NUD monitorea continuamente la accesibilidad de los dispositivos vecinos en la red. Si un dispositivo se vuelve inaccesible o no responde, NDP puede actualizar la tabla de enrutamiento y seleccionar una ruta alternativa. Esto ayuda a mantener una conexión de red fiable adaptándose dinámicamente a los cambios en la topología de la red.
+La detección de vecinos inalcanzables (NUD) comprueba si el siguiente salto IPv6 sigue accesible mientras se envía tráfico. El progreso de un protocolo superior o un anuncio de vecino solicitado confirma el alcance. Sin confirmación, el emisor prueba al vecino mediante solicitudes unicast. Al agotarse los intentos, debe retirar la entrada de la caché. Un nuevo paquete puede provocar otra selección del siguiente salto, incluso mediante otro router predeterminado apto. [RFC 4861, sección 7.3.3](https://www.rfc-editor.org/rfc/rfc4861#section-7.3.3)
+
+**Comprueba el vecino antes de la ruta.** PC-A tiene una ruta predeterminada IPv6 válida y el vecino de la puerta de enlace está en `STALE`. Su confirmación anterior ha caducado. Envía un paquete de prueba y busca progreso de las capas altas o solicitudes y respuestas. Si la puerta de enlace no responde a las pruebas, revisa el enlace y los routers predeterminados aprobados antes de cambiar rutas.
 
 #### Detección de Direcciones Duplicadas (DAD)
 

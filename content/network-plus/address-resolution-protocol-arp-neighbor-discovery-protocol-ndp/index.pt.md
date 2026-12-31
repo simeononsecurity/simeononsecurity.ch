@@ -114,7 +114,9 @@ O NDP facilita a descoberta de roteadores na rede, permitindo que os dispositivo
 
 #### Detecção de Indisponibilidade de Vizinhos (NUD)
 
-Outra função crítica do NDP é a Detecção de Indisponibilidade de Vizinhos (NUD). O NUD monitora continuamente a acessibilidade dos dispositivos vizinhos na rede. Se um dispositivo se tornar inacessível ou não responder, o NDP pode atualizar a tabela de roteamento e selecionar um caminho alternativo. Isso ajuda a manter uma conexão de rede confiável, adaptando-se dinamicamente às mudanças na topologia da rede.
+A detecção de vizinhos inalcançáveis (NUD) verifica se o próximo salto IPv6 continua acessível durante o envio de tráfego. O avanço de um protocolo superior ou um anúncio de vizinho solicitado confirma o alcance. Na falta de confirmação, o remetente envia solicitações unicast ao vizinho. Após tentativas sem resposta, a entrada da cache deve ser removida. Um novo pacote pode provocar outra escolha do próximo salto, inclusive de outro roteador padrão elegível. [RFC 4861, seção 7.3.3](https://www.rfc-editor.org/rfc/rfc4861#section-7.3.3)
+
+**Verifique o vizinho antes da rota.** PC-A tem uma rota IPv6 padrão válida e a entrada do gateway está em `STALE`. A confirmação anterior venceu. Envie um pacote de teste e procure avanço da camada superior ou solicitações e respostas. Se o gateway não responder às sondagens, verifique o enlace e os roteadores padrão aprovados antes de alterar as rotas.
 
 #### Detecção de Endereço Duplicado (DAD)
 

@@ -114,7 +114,9 @@ NDP facilitează descoperirea routerelor din rețea, permițând dispozitivelor 
 
 #### Detectarea Inaccesibilității Vecinilor (NUD)
 
-O altă funcție critică a NDP este Detectarea Inaccesibilității Vecinilor (NUD). NUD monitorizează continuu accesibilitatea dispozitivelor vecine din rețea. Dacă un dispozitiv devine inaccesibil sau nu răspunde, NDP poate actualiza tabela de rutare și selecta o cale alternativă. Aceasta ajută la menținerea unei conexiuni de rețea fiabile prin adaptarea dinamică la schimbările din topologia rețelei.
+Detectarea vecinilor inaccesibili (NUD) verifică accesibilitatea următorului salt IPv6 în timpul trimiterii traficului. Confirmarea vine din progresul unui protocol superior sau dintr-un anunț de vecin solicitat. În lipsa confirmării, emițătorul trimite solicitări unicast către vecin. După încercări nereușite, intrarea ar trebui eliminată din memoria vecinilor. Următorul pachet poate declanșa o nouă alegere a saltului următor, inclusiv alt router implicit eligibil. [RFC 4861, secțiunea 7.3.3](https://www.rfc-editor.org/rfc/rfc4861#section-7.3.3)
+
+**Verifică vecinul înainte de rută.** PC-A are o rută IPv6 implicită validă și intrarea gateway-ului este `STALE`. Confirmarea anterioară a expirat. Trimite un pachet de test și urmărește progresul protocolului superior sau solicitările și răspunsurile. Dacă gateway-ul nu răspunde, verifică legătura și routerele implicite aprobate înainte de schimbarea rutelor.
 
 #### Detectarea Adreselor Duplicat (DAD)
 
