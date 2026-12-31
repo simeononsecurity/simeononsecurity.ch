@@ -18,6 +18,8 @@ The CySA+ practice bank follows legacy CS0-003. For CS0-004 V4 instruction and t
 
 | CompTIA Certification Practice Tests          | Description                       |
 |----------------------------------------------|------------------------|
+| [CompTIA A+ Core 1 (220-1201) objective review](/a-plus-220-1201-practice-test/) | One scenario for each of the 27 numbered Core 1 objectives. |
+| [CompTIA A+ Core 2 (220-1202) objective review](/a-plus-220-1202-practice-test/) | One scenario for each of the 36 numbered Core 2 objectives. |
 | [CompTIA's A Plus - Practice Test](/a-plus-practice-test)        |  Practice test for CompTIA's A Plus certification. |
 | [CompTIA's Network Plus - Practice Test](/network-plus-practice-test) |  Practice test for CompTIA's Network Plus certification. |
 | [Security+ SY0-801 Practice Test](/security-plus-sy0-801-practice-test/) | Original scenarios mapped to SY0-801 objectives. See the [SY0-801 course](/security-plus-sy0-801-start/). |
@@ -49,6 +51,8 @@ The CySA+ practice bank follows legacy CS0-003. For CS0-004 V4 instruction and t
 
 
 ## CompTIA Certification Practice Tests
+### [CompTIA A+ Core 1 (220-1201) objective review](/a-plus-220-1201-practice-test/)
+### [CompTIA A+ Core 2 (220-1202) objective review](/a-plus-220-1202-practice-test/)
 ### [CompTIA's A Plus - Practice Test](/a-plus-practice-test)
 ### [CompTIA's Network Plus - Practice Test](/network-plus-practice-test)
 ### [Security+ SY0-801 Practice Test](/security-plus-sy0-801-practice-test/)

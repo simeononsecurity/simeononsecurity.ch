@@ -30,6 +30,8 @@ coverCaption: "Master CompTIA A+ and Launch Your IT Career"
 ## Resources
 
 - [Tips for Passing CompTIA Exams](/articles/tips-and-tricks-for-passing-comptia-exams/)
+- [Core 1 (220-1201) objective review](/a-plus-220-1201-practice-test/)
+- [Core 2 (220-1202) objective review](/a-plus-220-1202-practice-test/)
 - [CompTIA A+ Practice Test](/a-plus-practice-test/)
 - [Official 220-1201 Exam Objectives](https://partners.comptia.org/docs/default-source/resources/comptia-a-220-1201-exam-objectives)
 - [Official 220-1202 Exam Objectives](https://partners.comptia.org/docs/default-source/resources/comptia-a-220-1202-exam-objectives)
@@ -170,6 +172,8 @@ The 220-1202 Core 2 exam now includes **basic AI concepts** you should know:
 -----
 
 Use the current [CompTIA A+ exam objectives](https://www.comptia.org/en-us/certifications/a/) as a checklist beside this course. The lessons and practice test do not replace hands-on support practice. Review all modules, complete the practice test, and explore [courses and playbooks](/courses-and-playbooks/) for additional study paths. When you feel ready, take the [CompTIA A+ Practice Test](/a-plus-practice-test/) to measure your progress before exam day.
+
+Use the [Core 1 (220-1201) objective review](/a-plus-220-1201-practice-test/) or [Core 2 (220-1202) objective review](/a-plus-220-1202-practice-test/) for one scenario per numbered objective in your exam. The 92-question practice test above provides general recall questions.
 
 ## Numbered Objective Crosswalk
 

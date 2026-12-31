@@ -1,0 +1,398 @@
+[
+  {
+    "question": "Two recording devices support only FAT32 and exFAT for reading and writing. A single 7 GiB recording must stay intact. Which storage choice meets both requirements?",
+    "answers": {
+      "A": "A FAT32 volume with 32 GiB free",
+      "B": "A FAT32 volume with larger clusters",
+      "C": "An NTFS volume with 12 GiB free",
+      "D": "An exFAT volume with 12 GiB free"
+    },
+    "correctanswer": "D",
+    "reasoning": "220-1202 objective 1.1 (Operating Systems). exFAT supports the file size on both devices. Free space and cluster size leave the FAT32 per-file limit unchanged."
+  },
+  {
+    "question": "An installer shows an unformatted partition of the correct size on a new disk. Which step creates a filesystem inside this partition?",
+    "answers": {
+      "A": "Change the partition style",
+      "B": "Assign a drive letter",
+      "C": "Format the selected volume",
+      "D": "Extend the existing partition"
+    },
+    "correctanswer": "C",
+    "reasoning": "220-1202 objective 1.2 (Operating Systems). Formatting creates the filesystem. Partitioning defines the boundaries of storage regions."
+  },
+  {
+    "question": "A Windows 11 Home PC connects to other desktops. A technician now needs this PC to host incoming sessions using built-in Remote Desktop. What is the lowest suitable edition among these choices?",
+    "answers": {
+      "A": "Windows 11 Home",
+      "B": "Windows 11 Pro",
+      "C": "Windows 11 Enterprise",
+      "D": "Windows 11 Home N"
+    },
+    "correctanswer": "B",
+    "reasoning": "220-1202 objective 1.3 (Operating Systems). Pro adds Remote Desktop hosting. A successful outbound session only demonstrates client support."
+  },
+  {
+    "question": "A Windows inventory job ran at noon instead of midnight. Which tool shows the configured trigger and last run result together?",
+    "answers": {
+      "A": "Event Viewer",
+      "B": "Task Scheduler",
+      "C": "Task Manager",
+      "D": "Performance Monitor"
+    },
+    "correctanswer": "B",
+    "reasoning": "220-1202 objective 1.4 (Operating Systems). Task Scheduler exposes the job definition and result. Event Viewer helps confirm when the job ran."
+  },
+  {
+    "question": "A help desk analyst has an active Windows connection and needs the owning process ID beside the network endpoints. Which command provides both?",
+    "answers": {
+      "A": "ipconfig /all",
+      "B": "net use",
+      "C": "netstat -ano",
+      "D": "hostname"
+    },
+    "correctanswer": "C",
+    "reasoning": "220-1202 objective 1.5 (Operating Systems). netstat -ano lists network connections and their owning process IDs. ipconfig reports adapter configuration."
+  },
+  {
+    "question": "File Explorer opens a local report when you browse to its folder. Search misses new reports only in this folder. Which Windows setting shows whether the folder belongs to the search index?",
+    "answers": {
+      "A": "Indexing Options",
+      "B": "File Explorer Options",
+      "C": "Internet Options",
+      "D": "Storage settings"
+    },
+    "correctanswer": "A",
+    "reasoning": "220-1202 objective 1.6 (Operating Systems). Indexing Options lists included locations. File Explorer visibility settings control what appears while browsing."
+  },
+  {
+    "question": "A statically configured workstation reaches local peers by address. The routing table has no specific route to a remote office subnet. Which setting supplies the next hop for traffic outside the local subnet?",
+    "answers": {
+      "A": "Preferred DNS server",
+      "B": "Default gateway",
+      "C": "Local IPv4 address",
+      "D": "Primary DNS suffix"
+    },
+    "correctanswer": "B",
+    "reasoning": "220-1202 objective 1.7 (Operating Systems). The default gateway handles destinations without a more specific route. DNS settings help with name resolution."
+  },
+  {
+    "question": "A Mac user has several desktops open. An editor appears in the Dock, but its window is missing from the current desktop. Which feature shows the Spaces bar so the user can check the other desktops?",
+    "answers": {
+      "A": "Spotlight Search",
+      "B": "Finder Recents",
+      "C": "Disk Utility",
+      "D": "Mission Control"
+    },
+    "correctanswer": "D",
+    "reasoning": "220-1202 objective 1.8 (Operating Systems). Mission Control shows the Spaces bar. Select another Space to inspect its windows."
+  },
+  {
+    "question": "A Linux laptop slows every few seconds. Which command gives a continuously refreshed view of CPU use by process without a separate monitoring loop?",
+    "answers": {
+      "A": "ps",
+      "B": "pwd",
+      "C": "top",
+      "D": "df"
+    },
+    "correctanswer": "C",
+    "reasoning": "220-1202 objective 1.9 (Operating Systems). top refreshes process statistics. A single ps invocation gives one snapshot."
+  },
+  {
+    "question": "An animation package requires 16 GB of system RAM and 6 GB of dedicated graphics memory. A PC has 24 GB of system RAM and 4 GB of dedicated graphics memory. Which change addresses the shortfall?",
+    "answers": {
+      "A": "Install a supported GPU with 8 GB of VRAM",
+      "B": "Increase installed system RAM to 32 GB",
+      "C": "Reserve 8 GB of system RAM for shared graphics",
+      "D": "Increase the system paging file by 8 GB"
+    },
+    "correctanswer": "A",
+    "reasoning": "220-1202 objective 1.10 (Operating Systems). The graphics adapter falls short by 2 GB of dedicated memory. Shared memory does not satisfy this requirement."
+  },
+  {
+    "question": "A new employee appears in the cloud directory and signs in successfully. The assigned plan includes document storage only. What should the administrator check before waiting for a mailbox to appear?",
+    "answers": {
+      "A": "Membership in a shared document library",
+      "B": "Selection of a local sync folder",
+      "C": "Permission to schedule video meetings",
+      "D": "Assignment of an email service license"
+    },
+    "correctanswer": "D",
+    "reasoning": "220-1202 objective 1.11 (Operating Systems). Successful sign-in confirms account access. Mailbox provisioning also requires an email service license."
+  },
+  {
+    "question": "A repair vendor needs elevated access for a two-hour maintenance window. The auditor requires a record of the temporary access grant. Which control best fits both requirements?",
+    "answers": {
+      "A": "Privileged access management",
+      "B": "Single sign-on federation",
+      "C": "Mobile device management",
+      "D": "Data loss prevention"
+    },
+    "correctanswer": "A",
+    "reasoning": "220-1202 objective 2.1 (Security). Privileged access management supports temporary administrative grants and access logging. Single sign-on simplifies authentication."
+  },
+  {
+    "question": "An editor has Change permission on a Windows share and Read permission on the underlying NTFS folder and its files. No other grants or denies apply. Which action should succeed over the share?",
+    "answers": {
+      "A": "Save changes to an existing file",
+      "B": "Rename a file inside the folder",
+      "C": "Create a file inside the folder",
+      "D": "Open an existing file for reading"
+    },
+    "correctanswer": "D",
+    "reasoning": "220-1202 objective 2.2 (Security). Network access must satisfy both permission sets. NTFS limits this editor to reading despite the broader share permission."
+  },
+  {
+    "question": "A wireless network allows both TKIP and AES under WPA2. Which observation confirms a laptop negotiated the required AES-based protection for its current session?",
+    "answers": {
+      "A": "The client reports CCMP as the active cipher",
+      "B": "The router lists AES among permitted ciphers",
+      "C": "The laptop lists WPA2 as the security protocol",
+      "D": "The saved profile offers both cipher choices"
+    },
+    "correctanswer": "A",
+    "reasoning": "220-1202 objective 2.3 (Security). The negotiated cipher describes the active connection. The list of allowed ciphers leaves the choice unresolved."
+  },
+  {
+    "question": "A help desk receives reports of suspicious attachments delivered to several mailboxes. Which control should administrators review for filtering attachments before delivery?",
+    "answers": {
+      "A": "Endpoint antivirus scanner",
+      "B": "Host firewall policy",
+      "C": "Email security gateway",
+      "D": "Browser extension manager"
+    },
+    "correctanswer": "C",
+    "reasoning": "220-1202 objective 2.4 (Security). An email security gateway inspects messages before delivery. Endpoint controls address content reaching the device."
+  },
+  {
+    "question": "A supplier asks for payment to a new bank account in an existing email thread. Which action provides independent verification before payment?",
+    "answers": {
+      "A": "Reply to the sender asking for written confirmation",
+      "B": "Call the supplier using the approved vendor directory",
+      "C": "Call the number supplied in the change request",
+      "D": "Compare the email signature with the prior message"
+    },
+    "correctanswer": "B",
+    "reasoning": "220-1202 objective 2.5 (Security). A known contact path keeps verification independent of the disputed message. A familiar thread alone leaves the sender's authority uncertain."
+  },
+  {
+    "question": "A small office has verified a malware infection. Its approved response plan follows the Core 2 sequence. Which action follows verification and precedes remediation?",
+    "answers": {
+      "A": "Update its anti-malware software",
+      "B": "Schedule its recurring scans",
+      "C": "Conduct the end-user briefing",
+      "D": "Quarantine the affected computer"
+    },
+    "correctanswer": "D",
+    "reasoning": "220-1202 objective 2.6 (Security). Quarantine limits further exposure during recovery. Updates, scheduled scans and user education come later in the sequence."
+  },
+  {
+    "question": "A school wants to restrict changes to firmware settings while keeping Windows sign-in separate. Which credential should the technician configure?",
+    "answers": {
+      "A": "UEFI setup password",
+      "B": "Windows account password",
+      "C": "Drive recovery password",
+      "D": "Local administrator password"
+    },
+    "correctanswer": "A",
+    "reasoning": "220-1202 objective 2.7 (Security). A UEFI setup password restricts firmware configuration changes. Windows credentials govern operating system access."
+  },
+  {
+    "question": "An employee loses a personal phone enrolled for work. The organization authorizes removal of business data only. What should the technician verify before acting?",
+    "answers": {
+      "A": "The last backup includes the owner's personal photos",
+      "B": "The remote action targets only the work profile",
+      "C": "The phone has a current screen lock policy",
+      "D": "The enrolled phone supports a full factory reset"
+    },
+    "correctanswer": "B",
+    "reasoning": "220-1202 objective 2.8 (Security). On a personal device, removal must stay within the authorized work profile. A backup or device lock gives no assurance about wipe scope."
+  },
+  {
+    "question": "A company plans to reuse a solid-state drive. Its reuse policy requires documented sanitization. Which record best supports release to the next owner?",
+    "answers": {
+      "A": "A verified result for an approved SSD sanitization method",
+      "B": "A completed quick format with a new volume label",
+      "C": "A report of an empty directory on the new volume",
+      "D": "A completed degaussing cycle for the drive serial number"
+    },
+    "correctanswer": "A",
+    "reasoning": "220-1202 objective 2.9 (Security). Verify sanitization against the exact medium. Formatting changes filesystem structures, and degaussing targets magnetic storage."
+  },
+  {
+    "question": "A cafe needs guest Wi-Fi with internet access and isolation from staff storage. A private test share responds from a staff device. Which test from an authorized guest device checks both requirements?",
+    "answers": {
+      "A": "Join the guest network and confirm the router assigns an address",
+      "B": "Load a public page and confirm a second public page also opens",
+      "C": "Load a public page and confirm the private test share is unreachable",
+      "D": "Join the staff network and confirm the private test share opens"
+    },
+    "correctanswer": "C",
+    "reasoning": "220-1202 objective 2.10 (Security). The guest device must reach the internet while remaining isolated from private resources. An address lease alone tests neither condition."
+  },
+  {
+    "question": "A shared browser shows an outdated logo after a website update. The user needs to keep the current sign-in session. Which site data should the technician clear first?",
+    "answers": {
+      "A": "Authentication cookies",
+      "B": "Saved login credentials",
+      "C": "Browsing history entries",
+      "D": "Cached images and files"
+    },
+    "correctanswer": "D",
+    "reasoning": "220-1202 objective 2.11 (Security). The cache stores site assets such as images. Removing authentication cookies risks ending the session."
+  },
+  {
+    "question": "A PC reaches the Windows sign-in screen promptly. One employee then waits four minutes for a desktop. A second authorized account loads in seconds. Where should troubleshooting focus first?",
+    "answers": {
+      "A": "The workstation's firmware boot order",
+      "B": "The system disk's boot partition layout",
+      "C": "The workstation's shared display driver",
+      "D": "The employee's startup items and mapped drives"
+    },
+    "correctanswer": "D",
+    "reasoning": "220-1202 objective 3.1 (Software Troubleshooting). The delay follows one profile after sign-in. Compare its startup items and network resources before considering system repairs."
+  },
+  {
+    "question": "A tablet stays in portrait mode in one scheduling app. Rotation lock is off and the photo viewer rotates normally. What should the technician check next?",
+    "answers": {
+      "A": "The scheduling app's landscape support",
+      "B": "The tablet's motion sensor calibration",
+      "C": "The global rotation lock setting",
+      "D": "The tablet's display cable connection"
+    },
+    "correctanswer": "A",
+    "reasoning": "220-1202 objective 3.2 (Software Troubleshooting). Rotation works in a second app. Confirm whether the affected screen supports landscape mode before investigating hardware."
+  },
+  {
+    "question": "A phone reaches its monthly cellular data limit soon after a backup app update. Which comparison best tests whether backups explain the increase?",
+    "answers": {
+      "A": "Backup app cellular use versus carrier totals for the same dates",
+      "B": "Total device storage against the backup quota",
+      "C": "Home Wi-Fi traffic against the cellular allowance",
+      "D": "Current signal strength against the carrier coverage map"
+    },
+    "correctanswer": "A",
+    "reasoning": "220-1202 objective 3.3 (Software Troubleshooting). Match per-app cellular use to the carrier's dates and volume. The update date alone provides weak evidence of the cause."
+  },
+  {
+    "question": "A desktop notification claims antivirus protection has expired. The user had a browser open. Which check best verifies the warning without interacting with the alert?",
+    "answers": {
+      "A": "Compare the browser version with the latest release number",
+      "B": "Compare the system clock with an approved time source",
+      "C": "Compare the list of extensions with last week's inventory",
+      "D": "Check the sender and open the approved security console separately"
+    },
+    "correctanswer": "D",
+    "reasoning": "220-1202 objective 3.4 (Software Troubleshooting). A website notification might resemble an antivirus warning. Open the approved security console independently to check protection status."
+  },
+  {
+    "question": "A technician has an asset tag for a server due for retirement. Which record best identifies the services depending on this server?",
+    "answers": {
+      "A": "Configuration management database",
+      "B": "Hardware purchase register",
+      "C": "Manufacturer warranty record",
+      "D": "Software installation checklist"
+    },
+    "correctanswer": "A",
+    "reasoning": "220-1202 objective 4.1 (Operational Procedures). A CMDB records relationships between assets and services. A purchase register identifies equipment and acquisition details."
+  },
+  {
+    "question": "A change request includes a tested backup and an installation window. The reviewer still needs the point when staff must revert and the person responsible. Which section needs completion?",
+    "answers": {
+      "A": "Impact assessment",
+      "B": "Rollback plan",
+      "C": "Backup inventory",
+      "D": "Acceptance test results"
+    },
+    "correctanswer": "B",
+    "reasoning": "220-1202 objective 4.2 (Operational Procedures). A rollback plan specifies who restores service, what triggers reversal and the latest safe start time."
+  },
+  {
+    "question": "A Monday full backup precedes nightly differential backups on Tuesday through Thursday. What is the smallest set needed to restore Thursday night's state?",
+    "answers": {
+      "A": "Wednesday and Thursday differentials",
+      "B": "Monday full and Wednesday differential",
+      "C": "Tuesday through Thursday differentials",
+      "D": "Monday full and Thursday differential"
+    },
+    "correctanswer": "D",
+    "reasoning": "220-1202 objective 4.3 (Operational Procedures). Thursday's differential includes changes since Monday's full backup. Earlier differentials add no required steps."
+  },
+  {
+    "question": "A technician has isolated power according to the repair manual and will handle a new memory module. Which equipment protects the module from static discharge during installation?",
+    "answers": {
+      "A": "An antistatic bag and storage carton",
+      "B": "A surge suppressor and power strip",
+      "C": "An ESD wrist strap and grounded mat",
+      "D": "A pair of safety glasses and gloves"
+    },
+    "correctanswer": "C",
+    "reasoning": "220-1202 objective 4.4 (Operational Procedures). The strap and mat control static during handling. An antistatic bag protects a component while packaged."
+  },
+  {
+    "question": "A maintenance team needs the manufacturer's handling and disposal precautions for a leaking printer consumable. Which reference should the team consult first?",
+    "answers": {
+      "A": "The printer's preventive service log",
+      "B": "The recycler's collection calendar",
+      "C": "The consumable's safety data sheet",
+      "D": "The cartridge's warranty agreement"
+    },
+    "correctanswer": "C",
+    "reasoning": "220-1202 objective 4.5 (Operational Procedures). The safety data sheet covers material hazards and handling precautions. Collection schedules address pickup logistics."
+  },
+  {
+    "question": "A design firm wants to transfer an application from a retired laptop to a replacement. Activation succeeds on the new laptop. Which evidence establishes transfer rights?",
+    "answers": {
+      "A": "The activation log and current product version",
+      "B": "The installer receipt and package checksum",
+      "C": "The applicable license terms and purchase record",
+      "D": "The device inventory and warranty expiration"
+    },
+    "correctanswer": "C",
+    "reasoning": "220-1202 objective 4.6 (Operational Procedures). The license agreement defines transfer rights. The purchase record identifies the entitlement held by the firm."
+  },
+  {
+    "question": "A receptionist says a failed scanner has delayed six appointments. Which opening response acknowledges the impact and gives a clear next step without promising a repair time?",
+    "answers": {
+      "A": "I will review the logs. The scanner should work in ten minutes.",
+      "B": "I understand the delay. I will check for an available backup scanner.",
+      "C": "I understand the delay. These scanners often fail during busy shifts.",
+      "D": "I will check the queue. Someone must have selected the wrong device."
+    },
+    "correctanswer": "B",
+    "reasoning": "220-1202 objective 4.7 (Operational Procedures). Offering a backup scanner addresses the disruption without assigning blame or guessing a repair time."
+  },
+  {
+    "question": "An approved deployment script retries a failed installation every second. The pilot PC slows down as each attempt starts another process. Which revision most directly limits resource use during repeated failures?",
+    "answers": {
+      "A": "Record each attempt in a separate log file",
+      "B": "Start each attempt in a new shell session",
+      "C": "Cap retries and stop after repeated failures",
+      "D": "Move the same retry loop to an evening schedule"
+    },
+    "correctanswer": "C",
+    "reasoning": "220-1202 objective 4.8 (Operational Procedures). A retry limit bounds the number of failed attempts. Logging or rescheduling leaves the loop running."
+  },
+  {
+    "question": "A remote technician needs to observe a single application error. The user must retain control and keep other windows private. Which support method grants the least access?",
+    "answers": {
+      "A": "Share the entire desktop in view-only mode",
+      "B": "Share the application window in view-only mode",
+      "C": "Grant interactive control of the application",
+      "D": "Grant access to a remote desktop session"
+    },
+    "correctanswer": "B",
+    "reasoning": "220-1202 objective 4.9 (Operational Procedures). Sharing one window limits visibility. View-only access leaves keyboard and mouse control with the user."
+  },
+  {
+    "question": "An AI assistant gives different priorities to two tickets with equal impact and urgency. The only difference is the writers' tone. What should the reviewer do first?",
+    "answers": {
+      "A": "Accept the higher priority as evidence of greater urgency",
+      "B": "Apply the severity matrix and flag possible wording bias",
+      "C": "Use the longer ticket as the reference for both priorities",
+      "D": "Average the two suggested priorities before assigning staff"
+    },
+    "correctanswer": "B",
+    "reasoning": "220-1202 objective 4.10 (Operational Procedures). Equal conditions warrant consistent scoring under the same policy. A difference tied to tone calls for a bias review."
+  }
+]

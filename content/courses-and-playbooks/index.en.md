@@ -81,6 +81,8 @@ We offer practical skills courses, career playbooks, certification study paths, 
 
 **CySA+ practice bank:** The linked questions follow legacy CS0-003. Use the CS0-004 course objectives to plan current exam study.
 
+- [CompTIA A+ Core 1 (220-1201) objective review](/a-plus-220-1201-practice-test/)
+- [CompTIA A+ Core 2 (220-1202) objective review](/a-plus-220-1202-practice-test/)
 - [CompTIA A+ Practice Test](/a-plus-practice-test/)
 - [CompTIA Network+ Practice Test](/network-plus-practice-test/)
 - [Cisco CCNA Practice Test](/ccna-practice-test/)
