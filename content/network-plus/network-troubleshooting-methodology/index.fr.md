@@ -1,9 +1,10 @@
 ---
-title: "Cours Réseau Plus : Méthodologie de dépannage des réseaux"
+title: "CompTIA Network+ N10-009 : diagnostic réseau et vérification du rétablissement"
 date: 2023-07-27
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Un guide complet de la méthodologie de dépannage des réseaux, comprenant les étapes, les outils et les meilleures pratiques pour résoudre les problèmes de réseau de manière efficace et efficiente."
+description: "Préparez N10-009 avec des hypothèses concurrentes et une panne contrôlée de passerelle. Vérifiez le rétablissement avant de clore le ticket."
 genre: ["Enseignement des technologies de l'information", "Dépannage du réseau", "Certification de réseau", "Formation informatique", "Réseaux informatiques", "Compétences informatiques", "Connaissances techniques", "Professionnels de l'informatique", "Concepts de mise en réseau", "Soutien au réseau"]
 tags: ["méthodologie de dépannage des réseaux", "problèmes de réseau", "Professionnels de l'informatique", "Modèle OSI", "outils de réseau", "étapes de dépannage", "performance du réseau", "Compétences informatiques", "résolution de problèmes", "diagnostic du réseau", "documenter le dépannage", "configuration du réseau", "collaboration des utilisateurs", "les réglementations gouvernementales", "normes industrielles", "PCI DSS", "HIPAA", "GDPR", "documentation du réseau", "l'amélioration continue", "base de connaissances du réseau", "fonctionnalité du système", "mesures préventives", "optimisation des performances du réseau", "outils de dépannage du réseau", "connectivité du réseau", "Cours de formation en informatique", "processus de dépannage du réseau", "techniques de dépannage des réseaux", "meilleures pratiques en matière de soutien au réseau", "guide de dépannage du réseau"]
 cover: "/img/cover/An_illustration_depicting_a_network_engineer_u.webp"
@@ -51,7 +52,7 @@ ______
 
 La théorie de la cause étant confirmée, l'étape suivante consiste à **établir un plan d'action** pour résoudre le problème. Ce plan doit inclure les étapes, les procédures et les ressources nécessaires pour résoudre le problème. Il est important de prendre en compte les **effets potentiels** de la solution proposée sur le réseau et ses utilisateurs.
 
-Dans certains cas, la résolution peut impliquer des changements de configuration, le remplacement de matériel défectueux ou la mise à jour de micrologiciels ou de logiciels. Il est essentiel de suivre les **meilleures pratiques** et d'adhérer à toutes les **réglementations gouvernementales** ou **normes industrielles** pertinentes au cours du processus de dépannage. La conformité à des réglementations telles que **PCI DSS**, **HIPAA** ou **GDPR** garantit la sécurité et l'intégrité du réseau.
+Dans certains cas, la résolution peut impliquer des changements de configuration, le remplacement de matériel défectueux ou la mise à jour de micrologiciels ou de logiciels. Il est essentiel de suivre les **meilleures pratiques** et d'adhérer à toutes les **réglementations gouvernementales** ou **normes industrielles** pertinentes au cours du processus de dépannage. Appliquez **PCI DSS** aux systèmes de paiement concernés et les obligations **HIPAA** ou **RGPD** applicables aux données. Consignez les contrôles requis et vérifiez-les après la modification. [Exigences de PCI DSS](https://www.pcisecuritystandards.org/standards/pci-dss/) · [Règle de sécurité HIPAA](https://www.hhs.gov/hipaa/for-professionals/security/index.html) · [Article 32 du RGPD](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32016R0679)
 
 ______
 
@@ -105,3 +106,39 @@ Pour le premier, un cordon de brassage vérifié rétablit la liaison et l’uti
 
 
 - [Objectifs actuels du N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
+## Étapes suivantes
+
+Poursuivez avec [Diagnostic des problèmes de connexion par câble (en anglais)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/) ou revenez au [cours Network+](/network-plus-start/).
+
+## Atelier progressif, étape 27 : méthode de diagnostic
+
+Étendez la [topologie commune du cours](/network-plus-start/#laboratoire-progressif-n10-009) dans une copie isolée du simulateur. Enregistrez l’état initial sous le nom `27-before`.
+
+Produisez un schéma, une configuration, une capture, un journal, un ticket ou un compte rendu de test. Couvrez le périmètre, la sécurité, l’état initial, les hypothèses, les tests, l’approbation, le retour arrière, la vérification, la confirmation de l’utilisateur, l’escalade et la documentation. Associez chaque choix à R1, R2, SW1, SW2, AP1, SRV1 ou à un terminal. Notez le résultat attendu et le résultat observé.
+
+### Introduire une panne et rétablir le service
+
+Utilisez une panne choisie par un camarade. Testez d’abord une hypothèse erronée, corrigez la cause étayée par les preuves, puis rétablissez l’état initial.
+
+### Document à remettre et critère de réussite
+
+Remettez `27-network-troubleshooting-methodology.md` avec l’objectif, les nœuds touchés, le risque, le retour arrière et les preuves de l’état initial, de la panne, du rétablissement et du nettoyage.
+
+Réussite. Le compte rendu couvre chaque thème, étaye le diagnostic et apporte la preuve de la remise en service et du nettoyage.
+
+[Étape précédente](/network-plus/network-plus-course-network-software-tools-commands/) | [Étape suivante (en anglais)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/)
+
+### Procédure reproductible et exemple de ticket
+
+Configurez `10.10.10.254` comme passerelle de PC-A pour créer la panne de laboratoire. Comparez cette valeur à l’état initial. Si le test direct par adresse échoue, examinez le chemin réseau avant le DNS. Exemple de début de ticket : `scope PC-A beyond local subnet, safety no production access, baseline gateway 10.10.10.1, direct-IP test failed, observed gateway 10.10.10.254, gateway mismatch supported by ipconfig`. Corrigez la passerelle, vérifiez l’accès à SRV1 et à l’interface de bouclage de R2, notez la confirmation de l’utilisateur et restaurez le fichier initial.
+
+### Décider de la clôture du ticket (objectif 5.1)
+
+Utilisez les résultats fournis d’une agence simulée. SRV1 héberge `portal.lab.example` et répond normalement à ICMP. Après avoir restauré la passerelle de PC-A à `10.10.10.1`, PC-A atteint SRV1 à `10.10.30.10` et l’interface de bouclage de R2 à `198.51.100.1`. L’utilisateur constate toujours une erreur de résolution du nom. Consignez le rétablissement de la connectivité IP et laissez le ticket ouvert. Comparez le serveur DNS configuré et l’enregistrement attendu avec la réponse réelle. Transmettez le ticket au responsable du DNS si la correction dépasse votre autorisation.
+
+Le responsable du DNS corrige l’enregistrement de test. PC-A résout le nom vers SRV1 et l’utilisateur termine sa tâche initiale. Notez le résultat et l’heure du test par adresse, la réponse DNS corrigée, le résultat de l’application et la confirmation de l’utilisateur. Mettez à jour les notes de référence ou l’alerte d’écart de passerelle. Clôturez le ticket après avoir sauvegardé les preuves du rétablissement et du nettoyage.
+
+### Référence principale
+
+- [Objectifs de l’examen CompTIA Network+ N10-009](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)

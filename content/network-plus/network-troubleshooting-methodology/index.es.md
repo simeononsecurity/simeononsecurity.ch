@@ -1,9 +1,10 @@
 ---
-title: "Curso Network Plus: Metodología de resolución de problemas de red"
+title: "CompTIA Network+ N10-009: diagnóstico de redes y verificación de la recuperación"
 date: 2023-07-27
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Una guía completa sobre la metodología de solución de problemas de red, que incluye pasos, herramientas y mejores prácticas para resolver problemas de red de forma eficiente y eficaz."
+description: "Practica el diagnóstico para N10-009. Prueba hipótesis, corrige el fallo de puerta de enlace y verifica el servicio antes de cerrar el caso."
 genre: ["Educación en TI", "Solución de problemas de red", "Certificación de redes", "Formación en TI", "Redes informáticas", "Competencias informáticas", "Conocimientos técnicos", "Profesionales de TI", "Conceptos de red", "Soporte de red"]
 tags: ["metodología de resolución de problemas de red", "problemas de red", "Profesionales informáticos", "Modelo OSI", "herramientas de red", "pasos para solucionar problemas", "rendimiento de la red", "Conocimientos informáticos", "resolución de problemas", "diagnóstico de redes", "documentar la resolución de problemas", "configuración de red", "colaboración entre usuarios", "normativa gubernamental", "normas del sector", "PCI DSS", "HIPAA", "GDPR", "documentación de la red", "mejora continua", "base de conocimientos de la red", "funcionalidad del sistema", "medidas preventivas", "optimización del rendimiento de la red", "herramientas de solución de problemas de red", "conectividad de red", "Curso de formación en TI", "proceso de solución de problemas de red", "técnicas de solución de problemas de red", "mejores prácticas de soporte de red", "guía de solución de problemas de red"]
 cover: "/img/cover/An_illustration_depicting_a_network_engineer_u.webp"
@@ -51,7 +52,7 @@ ______
 
 Con una teoría confirmada de la causa, el siguiente paso es **establecer un plan de acción** para resolver el problema. Este plan debe incluir los pasos, procedimientos y recursos necesarios para solucionar el problema. Es importante tener en cuenta los **efectos potenciales** de la solución propuesta sobre la red y sus usuarios.
 
-En algunos casos, la solución puede implicar realizar cambios de configuración, sustituir el hardware defectuoso o actualizar el firmware o el software. Es crucial seguir las **mejores prácticas** y adherirse a cualquier **normativa gubernamental** o **estándar industrial** relevante durante el proceso de resolución de problemas. El cumplimiento de normativas como **PCI DSS**, **HIPAA** o **GDPR** garantiza la seguridad e integridad de la red.
+En algunos casos, la solución puede implicar realizar cambios de configuración, sustituir el hardware defectuoso o actualizar el firmware o el software. Es crucial seguir las **mejores prácticas** y adherirse a cualquier **normativa gubernamental** o **estándar industrial** relevante durante el proceso de resolución de problemas. Aplica **PCI DSS** a los sistemas de pago dentro de su alcance y las obligaciones de **HIPAA** o **RGPD** que correspondan a los datos. Documenta los controles y compruébalos después del cambio. [Requisitos de PCI DSS](https://www.pcisecuritystandards.org/standards/pci-dss/) · [Regla de seguridad de HIPAA](https://www.hhs.gov/hipaa/for-professionals/security/index.html) · [Artículo 32 del RGPD](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32016R0679)
 
 ______
 
@@ -105,3 +106,39 @@ En el primer caso, un cable de conexión probado restablece el enlace y el usuar
 
 
 - [Objetivos vigentes del N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
+## Siguientes pasos
+
+Continúa con [Diagnóstico de problemas de conectividad por cable (en inglés)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/) o vuelve al [curso Network+](/network-plus-start/).
+
+## Laboratorio progresivo, punto de control 27: método de diagnóstico
+
+Amplía la [topología compartida del curso](/network-plus-start/#laboratorio-progresivo-n10-009) en una copia aislada del simulador. Guarda el estado inicial con el nombre `27-before`.
+
+Prepara un diagrama, una configuración, una captura, un registro, un ticket o un informe de pruebas. Incluye alcance, seguridad, estado inicial, hipótesis, pruebas, aprobación, reversión, verificación, confirmación del usuario, escalado y documentación. Vincula cada decisión con R1, R2, SW1, SW2, AP1, SRV1 o un equipo de la topología. Registra el resultado esperado y el observado.
+
+### Introducir un fallo y recuperarse
+
+Usa un fallo que elija un compañero. Prueba primero una hipótesis equivocada, corrige la causa respaldada por las pruebas y restaura el estado inicial.
+
+### Entrega y criterio de aprobación
+
+Entrega `27-network-troubleshooting-methodology.md` con propósito, nodos afectados, riesgo, reversión y pruebas del estado inicial, el fallo, la recuperación y la limpieza.
+
+Aprobado. El registro cubre todos los temas, respalda el diagnóstico y demuestra la recuperación del servicio y la limpieza.
+
+[Punto de control anterior](/network-plus/network-plus-course-network-software-tools-commands/) | [Punto de control siguiente (en inglés)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/)
+
+### Recorrido reproducible y ejemplo de ticket
+
+Pon la puerta de enlace de PC-A en `10.10.10.254` para crear el fallo de laboratorio. Compara con el valor inicial. Si falla la prueba por dirección directa, investiga la ruta de red antes del DNS. Ejemplo de inicio del ticket: `scope PC-A beyond local subnet, safety no production access, baseline gateway 10.10.10.1, direct-IP test failed, observed gateway 10.10.10.254, gateway mismatch supported by ipconfig`. Corrige la puerta de enlace, verifica SRV1 y la interfaz de bucle invertido de R2, registra la confirmación del usuario y restaura el archivo inicial.
+
+### Decidir si se cierra el ticket (objetivo 5.1)
+
+Usa los resultados suministrados de una sucursal simulada. SRV1 sirve `portal.lab.example` y normalmente responde a ICMP. Tras restaurar la puerta de enlace de PC-A a `10.10.10.1`, ese equipo llega a SRV1 en `10.10.30.10` y a la interfaz de bucle invertido de R2 en `198.51.100.1`. El usuario sigue recibiendo un error de resolución de nombres. Anota que la conectividad IP se ha recuperado y mantén el ticket abierto. Compara el servidor DNS configurado y el registro esperado con la respuesta recibida. Escala al responsable de DNS si la corrección supera tu autorización.
+
+El responsable de DNS corrige el registro de prueba. PC-A resuelve el nombre a SRV1 y el usuario completa la tarea original. Guarda el resultado y la hora de la prueba por dirección, la respuesta de nombre corregida, la prueba de la aplicación y la confirmación del usuario. Actualiza las notas del estado inicial o la alerta de puerta de enlace incorrecta. Cierra el ticket después de guardar las pruebas de recuperación y limpieza.
+
+### Referencia principal
+
+- [Objetivos del examen CompTIA Network+ N10-009](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)

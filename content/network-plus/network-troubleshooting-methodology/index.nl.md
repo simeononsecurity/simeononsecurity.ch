@@ -1,9 +1,10 @@
 ---
-title: "Netwerk Plus Cursus: Methode voor het oplossen van netwerkproblemen"
+title: "CompTIA Network+ N10-009: netwerkproblemen oplossen en herstel verifiëren"
 date: 2023-07-27
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Een uitgebreide gids voor methodologie voor het oplossen van netwerkproblemen, inclusief stappen, tools en best practices voor het efficiënt en effectief oplossen van netwerkproblemen."
+description: "Oefen voor N10-009 met concurrerende hypotheses en een gecontroleerde gatewaystoring. Toon herstel aan voordat je een melding sluit."
 genre: ["IT-onderwijs", "Problemen met netwerken oplossen", "Netwerkcertificering", "IT-opleiding", "Computernetwerken", "IT-vaardigheden", "Technische kennis", "IT-professionals", "Netwerkconcepten", "Netwerkondersteuning"]
 tags: ["methodologie voor het oplossen van netwerkproblemen", "netwerkproblemen", "IT-professionals", "OSI-model", "netwerkgereedschappen", "stappen voor probleemoplossing", "netwerkprestaties", "IT-vaardigheden", "probleemoplossend", "netwerkdiagnostiek", "probleemoplossing documenteren", "netwerkconfiguratie", "samenwerking tussen gebruikers", "overheidsvoorschriften", "industrienormen", "PCI DSS", "HIPAA", "GDPR", "netwerkdocumentatie", "voortdurende verbetering", "kennisbank netwerk", "systeemfunctionaliteit", "preventieve maatregelen", "optimalisatie van netwerkprestaties", "tools voor het oplossen van netwerkproblemen", "netwerkconnectiviteit", "IT-opleiding", "Proces voor probleemoplossing bij netwerken", "technieken voor probleemoplossing in netwerken", "best practices voor netwerkondersteuning", "gids voor probleemoplossing voor netwerken"]
 cover: "/img/cover/An_illustration_depicting_a_network_engineer_u.webp"
@@ -51,7 +52,7 @@ ______
 
 Met een bevestigde theorie over de oorzaak is de volgende stap het **vaststellen van een actieplan** om het probleem op te lossen. Dit plan moet de noodzakelijke stappen, procedures en middelen bevatten die nodig zijn om het probleem op te lossen. Het is belangrijk om rekening te houden met de **potentiële effecten** van de voorgestelde oplossing op het netwerk en de gebruikers.
 
-In sommige gevallen kan de oplossing bestaan uit het wijzigen van de configuratie, het vervangen van defecte hardware of het updaten van firmware of software. Het is van cruciaal belang om **best practices** te volgen en te voldoen aan alle relevante **overheidsvoorschriften** of **industrienormen** tijdens het oplossen van problemen. Naleving van voorschriften zoals **PCI DSS**, **HIPAA** of **GDPR** garandeert de veiligheid en integriteit van het netwerk.
+In sommige gevallen kan de oplossing bestaan uit het wijzigen van de configuratie, het vervangen van defecte hardware of het updaten van firmware of software. Het is van cruciaal belang om **beproefde werkwijzen** te volgen en te voldoen aan alle relevante **overheidsvoorschriften** of **industrienormen** tijdens het oplossen van problemen. Pas **PCI DSS** toe op betaalsystemen die binnen het toepassingsgebied vallen. Volg de **HIPAA**- of **AVG**-verplichtingen voor de betrokken gegevens. Leg de vereiste maatregelen vast en controleer ze na de wijziging. [PCI DSS-vereisten](https://www.pcisecuritystandards.org/standards/pci-dss/) · [HIPAA-beveiligingsregel](https://www.hhs.gov/hipaa/for-professionals/security/index.html) · [Artikel 32 van de AVG](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32016R0679)
 
 ______
 
@@ -105,3 +106,39 @@ Bij de eerste herstelt een geteste patchkabel de verbinding en voltooit de gebru
 
 
 - [Huidige examendoelen N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
+## Volgende stappen
+
+Ga verder met [Problemen met kabelverbindingen opsporen (Engels)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/) of keer terug naar de [Network+-cursus](/network-plus-start/).
+
+## Praktijklab, stap 27: diagnosemethode
+
+Breid de [gedeelde cursustopologie](/network-plus-start/#opbouwend-n10-009-lab) uit in een geïsoleerde kopie van de simulator. Sla de beginsituatie op als `27-before`.
+
+Maak een diagram, configuratie, opname, logboek, melding of testverslag. Behandel reikwijdte, veiligheid, beginsituatie, hypotheses, tests, goedkeuring, terugdraaien, verificatie, gebruikersbevestiging, escalatie en documentatie. Koppel elke keuze aan R1, R2, SW1, SW2, AP1, SRV1 of een eindpunt. Leg het verwachte en het waargenomen resultaat vast.
+
+### Storing invoeren en herstellen
+
+Gebruik een storing die iemand anders heeft gekozen. Test eerst een onjuiste hypothese, herstel de door het bewijs gesteunde oorzaak en zet de beginsituatie terug.
+
+### Inleveren en beoordelingscriterium
+
+Lever `27-network-troubleshooting-methodology.md` in met doel, betrokken knooppunten, risico, terugdraaiprocedure en bewijs van beginsituatie, storing, herstel en opruiming.
+
+Geslaagd. Je verslag behandelt alle onderwerpen, onderbouwt de diagnose en toont aan dat de dienst is hersteld en de testwijzigingen zijn verwijderd.
+
+[Vorige stap](/network-plus/network-plus-course-network-software-tools-commands/) | [Volgende stap (Engels)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/)
+
+### Herhaalbare uitvoering en ingevulde melding
+
+Stel de gateway van PC-A in op `10.10.10.254` om de labstoring te veroorzaken. Vergelijk de instelling met de beginsituatie. Als een rechtstreekse adrestest mislukt, onderzoek je het netwerkpad vóór DNS. Voorbeeld van een eerste registratie: `scope PC-A beyond local subnet, safety no production access, baseline gateway 10.10.10.1, direct-IP test failed, observed gateway 10.10.10.254, gateway mismatch supported by ipconfig`. Herstel de gateway, controleer SRV1 en de loopback van R2, leg de gebruikersbevestiging vast en zet het bestand uit de beginsituatie terug.
+
+### Bepalen of de melding gesloten mag worden (doelstelling 5.1)
+
+Gebruik de gegeven resultaten uit een gesimuleerde vestiging. SRV1 levert `portal.lab.example` en beantwoordt normaal ICMP. Nadat de gateway van PC-A is teruggezet naar `10.10.10.1`, bereikt PC-A SRV1 op `10.10.30.10` en de loopback van R2 op `198.51.100.1`. De gebruiker ziet nog steeds een fout bij naamomzetting. Noteer dat IP-bereikbaarheid is hersteld en houd de melding open. Vergelijk de geconfigureerde DNS-server en het verwachte record met het werkelijke antwoord. Stuur de melding naar de DNS-beheerder als de correctie buiten je bevoegdheid valt.
+
+De DNS-beheerder herstelt het testrecord. PC-A vindt het adres van SRV1 bij de naam en de gebruiker voltooit de oorspronkelijke taak. Noteer uitslag en tijdstip van de adrestest, het gecorrigeerde DNS-antwoord, het resultaat van de toepassing en de gebruikersbevestiging. Werk de basisnotities of de melding over een afwijkende gateway bij. Sluit de melding zodra het bewijs voor herstel en opruiming is opgeslagen.
+
+### Belangrijkste bron
+
+- [Doelstellingen voor het CompTIA Network+ N10-009-examen](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)

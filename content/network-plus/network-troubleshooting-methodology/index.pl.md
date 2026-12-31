@@ -1,9 +1,10 @@
 ---
-title: "Kurs Network Plus: Metodologia rozwiązywania problemów sieciowych"
+title: "CompTIA Network+ N10-009: diagnozowanie sieci i weryfikacja przywrócenia usługi"
 date: 2023-07-27
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Kompleksowy przewodnik po metodologii rozwiązywania problemów sieciowych, w tym kroki, narzędzia i najlepsze praktyki w zakresie wydajnego i skutecznego rozwiązywania problemów sieciowych."
+description: "Przećwicz konkurencyjne hipotezy i kontrolowaną usterkę bramy do N10-009. Zweryfikuj przywrócenie usługi przed zamknięciem zgłoszenia."
 genre: ["Edukacja informatyczna", "Rozwiązywanie problemów z siecią", "Certyfikacja sieci", "Szkolenie IT", "Sieci komputerowe", "Umiejętności informatyczne", "Wiedza techniczna", "Specjaliści IT", "Koncepcje sieciowe", "Wsparcie sieciowe"]
 tags: ["metodologia rozwiązywania problemów z siecią", "problemy z siecią", "Specjaliści IT", "Model OSI", "narzędzia sieciowe", "kroki rozwiązywania problemów", "wydajność sieci", "Umiejętności informatyczne", "rozwiązywanie problemów", "diagnostyka sieci", "dokumentowanie rozwiązywania problemów", "konfiguracja sieci", "współpraca użytkowników", "regulacje rządowe", "standardy branżowe", "PCI DSS", "HIPAA", "RODO", "dokumentacja sieciowa", "ciągłe doskonalenie", "sieciowa baza wiedzy", "funkcjonalność systemu", "środki zapobiegawcze", "optymalizacja wydajności sieci", "narzędzia do rozwiązywania problemów z siecią", "łączność sieciowa", "Szkolenie IT", "proces rozwiązywania problemów z siecią", "techniki rozwiązywania problemów z siecią", "najlepsze praktyki wsparcia sieciowego", "przewodnik rozwiązywania problemów z siecią"]
 cover: "/img/cover/An_illustration_depicting_a_network_engineer_u.webp"
@@ -51,7 +52,7 @@ ______
 
 Mając potwierdzoną teorię przyczyny, następnym krokiem jest **ustalenie planu działania** w celu rozwiązania problemu. Plan ten powinien zawierać niezbędne kroki, procedury i zasoby wymagane do rozwiązania problemu. Ważne jest, aby wziąć pod uwagę **potencjalne skutki** proponowanego rozwiązania dla sieci i jej użytkowników.
 
-W niektórych przypadkach rozwiązanie może wymagać wprowadzenia zmian w konfiguracji, wymiany wadliwego sprzętu lub aktualizacji oprogramowania układowego lub oprogramowania. Kluczowe jest przestrzeganie **najlepszych praktyk** i wszelkich odpowiednich **przepisów rządowych** lub **standardów branżowych** podczas procesu rozwiązywania problemów. Zgodność z przepisami takimi jak **PCI DSS**, **HIPAA** czy **GDPR** zapewnia bezpieczeństwo i integralność sieci.
+W niektórych przypadkach rozwiązanie może wymagać wprowadzenia zmian w konfiguracji, wymiany wadliwego sprzętu lub aktualizacji oprogramowania układowego lub oprogramowania. Kluczowe jest przestrzeganie **najlepszych praktyk** i wszelkich odpowiednich **przepisów rządowych** lub **standardów branżowych** podczas procesu rozwiązywania problemów. Stosuj **PCI DSS** w objętych nim systemach płatności kartą i przestrzegaj obowiązków **HIPAA** lub **RODO** mających zastosowanie do danych. Zapisz wymagane zabezpieczenia i sprawdź je po zmianie. [Wymagania PCI DSS](https://www.pcisecuritystandards.org/standards/pci-dss/) · [Reguła bezpieczeństwa HIPAA](https://www.hhs.gov/hipaa/for-professionals/security/index.html) · [Artykuł 32 RODO](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32016R0679)
 
 ______
 
@@ -105,3 +106,39 @@ W pierwszej sprawie sprawny przewód krosowy przywraca łącze, a użytkownik ko
 
 
 - [Aktualne cele egzaminu N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
+## Dalsza nauka
+
+Przejdź do [diagnozowania problemów z połączeniami kablowymi (po angielsku)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/) lub wróć do [kursu Network+](/network-plus-start/).
+
+## Laboratorium, etap 27: metoda diagnozowania
+
+Rozbuduj [wspólną topologię kursu](/network-plus-start/#stopniowe-laboratorium-n10-009) w odizolowanej kopii symulatora. Zapisz stan początkowy jako `27-before`.
+
+Przygotuj schemat, konfigurację, zapis przechwyconego ruchu, dziennik, zgłoszenie lub protokół testu. Uwzględnij zakres, bezpieczeństwo, stan początkowy, hipotezy, próby, zgodę na zmianę, wycofanie zmiany, weryfikację, potwierdzenie użytkownika, przekazanie sprawy i dokumentację. Powiąż każdą decyzję z R1, R2, SW1, SW2, AP1, SRV1 lub urządzeniem końcowym. Zapisz wyniki oczekiwane i zaobserwowane.
+
+### Wprowadź usterkę i przywróć usługę
+
+Wykorzystaj usterkę wskazaną przez drugą osobę. Najpierw sprawdź błędną hipotezę. Usuń przyczynę potwierdzoną dowodami i przywróć stan początkowy.
+
+### Dokument do oddania i warunek zaliczenia
+
+Oddaj `27-network-troubleshooting-methodology.md` z celem, objętymi zmianą węzłami, ryzykiem, sposobem wycofania zmiany oraz dowodami stanu początkowego, usterki, przywrócenia usługi i usunięcia zmian testowych.
+
+Zaliczenie. Dokument obejmuje wszystkie tematy, uzasadnia diagnozę i pokazuje przywrócenie usługi oraz usunięcie zmian testowych.
+
+[Poprzedni etap](/network-plus/network-plus-course-network-software-tools-commands/) | [Następny etap (po angielsku)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/)
+
+### Powtarzalna procedura i przykład zgłoszenia
+
+Ustaw bramę PC-A na `10.10.10.254`, aby wywołać usterkę laboratoryjną. Porównaj ustawienie ze stanem początkowym. Jeśli test pod adresem IP się nie powiedzie, sprawdź trasę sieciową przed DNS. Przykładowy początek zgłoszenia: `scope PC-A beyond local subnet, safety no production access, baseline gateway 10.10.10.1, direct-IP test failed, observed gateway 10.10.10.254, gateway mismatch supported by ipconfig`. Popraw bramę, sprawdź SRV1 i adres pętli zwrotnej R2, zapisz potwierdzenie użytkownika i przywróć plik początkowy.
+
+### Zdecyduj, czy zamknąć zgłoszenie (cel 5.1)
+
+Skorzystaj z podanych wyników dla symulowanego oddziału. SRV1 obsługuje `portal.lab.example` i zwykle odpowiada na ICMP. Po przywróceniu bramy PC-A na `10.10.10.1`, PC-A łączy się z SRV1 pod adresem `10.10.30.10` i z pętlą zwrotną R2 pod adresem `198.51.100.1`. Użytkownik nadal widzi błąd rozpoznawania nazw. Odnotuj przywrócenie dostępu po IP i pozostaw zgłoszenie otwarte. Porównaj ustawiony serwer DNS i oczekiwany rekord z odpowiedzią. Przekaż sprawę administratorowi DNS, jeśli poprawka wykracza poza twoje uprawnienia.
+
+Administrator DNS poprawia rekord testowy. PC-A znajduje adres SRV1 na podstawie nazwy, a użytkownik kończy pierwotne zadanie. Zapisz wynik i godzinę testu po adresie, poprawną odpowiedź na nazwę, działanie aplikacji i potwierdzenie użytkownika. Zaktualizuj opis stanu początkowego lub alert dotyczący rozbieżności bramy. Zamknij zgłoszenie po zapisaniu dowodów przywrócenia usługi i usunięcia zmian testowych.
+
+### Główne źródło
+
+- [Cele egzaminu CompTIA Network+ N10-009](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)

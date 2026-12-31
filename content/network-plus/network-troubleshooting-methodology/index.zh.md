@@ -1,9 +1,10 @@
 ---
-title: "Network Plus 课程：网络故障排除方法"
+title: "CompTIA Network+ N10-009：网络故障排除与服务恢复验证"
 date: 2023-07-27
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "网络故障排除方法综合指南，包括高效解决网络问题的步骤、工具和最佳实践。"
+description: "通过竞争假设、受控的网关故障和恢复验证为 N10-009 做准备。取得恢复证据后再关闭工单。"
 genre: ["信息技术教育", "网络故障排除", "网络认证", "IT 培训", "计算机网络", "信息技术技能", "技术知识", "信息技术专业人员", "网络概念", "网络支持"]
 tags: ["网络故障排除方法", "网络问题", "信息技术专业人员", "OSI 模型", "网络工具", "故障排除步骤", "网络性能", "信息技术技能", "解决问题", "网络诊断", "记录故障排除", "网络配置", "用户协作", "政府法规", "行业标准", "PCI DSS", "HIPAA", "GDPR", "网络文档", "持续改进", "网络知识库", "系统功能", "预防措施", "网络性能优化", "网络故障排除工具", "网络连接", "信息技术培训课程", "网络故障排除流程", "网络故障排除技术", "网络支持最佳实践", "网络故障排除指南"]
 cover: "/img/cover/An_illustration_depicting_a_network_engineer_u.webp"
@@ -51,7 +52,7 @@ ______
 
 有了确定的原因理论，下一步就是制定解决问题的**行动计划**。该计划应包括解决问题所需的必要步骤、程序和资源。重要的是要考虑建议的解决方案对网络及其用户的**潜在影响**。
 
-在某些情况下，解决方案可能涉及更改配置、更换故障硬件或更新固件或软件。在故障排除过程中，遵循**最佳实践**并遵守任何相关的**政府法规**或**行业标准**至关重要。遵守**PCI DSS**、**HIPAA**或**GDPR**等法规可确保网络的安全性和完整性。
+在某些情况下，解决方案可能涉及更改配置、更换故障硬件或更新固件或软件。在故障排除过程中，遵循**最佳实践**并遵守任何相关的**政府法规**或**行业标准**至关重要。对适用的支付卡系统实施 **PCI DSS**，并遵守适用于相关数据的 **HIPAA** 或 **GDPR** 义务。记录所需的控制措施，并在变更后验证其运作。[PCI DSS 要求](https://www.pcisecuritystandards.org/standards/pci-dss/) · [HIPAA 安全规则](https://www.hhs.gov/hipaa/for-professionals/security/index.html) · [GDPR 第 32 条](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32016R0679)
 
 ______
 
@@ -105,3 +106,39 @@ ping 失败有多种解释。将无应答视为路径中断的证据之前，先
 
 
 - [N10-009 最新考试目标 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
+## 后续学习
+
+继续阅读[排查线缆连接问题（英语）](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/)，或返回 [Network+ 课程](/network-plus-start/)。
+
+## 渐进式实验第 27 关：故障排除方法
+
+在隔离的模拟器副本中扩展[课程共用拓扑](/network-plus-start/#渐进式-n10-009-实验)。将更改前的状态保存为 `27-before`。
+
+制作一份拓扑图、配置、捕获记录、日志、工单或测试记录，涵盖范围、安全、基线、假设、测试、审批、回退、验证、用户确认、上报和文档记录。将每项选择对应到 R1、R2、SW1、SW2、AP1、SRV1 或拓扑中的终端，并记录预期结果和实际结果。
+
+### 设置故障并恢复服务
+
+请同学选择一处故障。先验证一个错误假设，再修复证据支持的原因，最后恢复基线。
+
+### 提交内容与通过条件
+
+提交 `27-network-troubleshooting-methodology.md`，说明目标、受影响的节点、风险和回退办法，并附上初始状态、故障、恢复和清理测试改动的证据。
+
+通过。记录涵盖各项主题，有证据支持诊断，并证明所需服务已恢复、测试改动已清理。
+
+[上一关](/network-plus/network-plus-course-network-software-tools-commands/) | [下一关（英语）](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/)
+
+### 可复现的操作与工单示例
+
+将 PC-A 的网关设为 `10.10.10.254`，在实验中引入固定故障。将配置值与基线对比。若直连地址测试失败，先检查网络路径再查 DNS。工单开头示例：`scope PC-A beyond local subnet, safety no production access, baseline gateway 10.10.10.1, direct-IP test failed, observed gateway 10.10.10.254, gateway mismatch supported by ipconfig`。修正网关，验证到 SRV1 和 R2 环回接口的连接，记录用户确认并恢复基线文件。
+
+### 判断是否关闭工单（目标 5.1）
+
+使用模拟分支机构提供的结果。SRV1 提供 `portal.lab.example` 服务并正常响应 ICMP。PC-A 的网关恢复为 `10.10.10.1` 后，PC-A 能访问 `10.10.30.10` 上的 SRV1 和 `198.51.100.1` 上的 R2 环回接口。用户仍收到名称解析错误。记录 IP 连通性已恢复，保持工单打开。将已配置的 DNS 服务器和预期记录与实际响应对照。若更正超出权限，将问题交给 DNS 管理员。
+
+DNS 管理员更正测试记录。PC-A 通过名称解析到 SRV1，用户完成原来的任务。记录地址测试结果和时间、更正后的名称响应、应用结果及用户确认。更新基线说明或网关不匹配告警。保存恢复与清理的证据后关闭工单。
+
+### 主要参考资料
+
+- [CompTIA Network+ N10-009 考试目标](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)

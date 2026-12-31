@@ -1,9 +1,10 @@
 ---
-title: "Curs Network Plus: Metodologie de depanare a rețelei"
+title: "CompTIA Network+ N10-009: depanarea rețelelor și verificarea restabilirii serviciului"
 date: 2023-07-27
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Un ghid cuprinzător al metodologiei de depanare a rețelelor, inclusiv pași, instrumente și cele mai bune practici pentru rezolvarea eficientă și eficace a problemelor de rețea."
+description: "Exersează depanarea pentru N10-009. Testează ipoteze, corectează poarta de acces și verifică serviciul înainte de închiderea tichetului."
 genre: ["Educație IT", "Depanarea rețelei", "Certificare de rețea", "Formare IT", "Rețele de calculatoare", "Competențe IT", "Cunoștințe tehnice", "Profesioniști IT", "Concepte de rețea", "Suport de rețea"]
 tags: ["metodologia de depanării rețelelor", "probleme de rețea", "Profesioniști IT", "Modelul OSI", "instrumente de rețea", "măsuri de depanare", "performanța rețelei", "Competențe IT", "rezolvarea problemelor", "diagnosticarea rețelei", "documentarea depanării", "configurația rețelei", "colaborarea între utilizatori", "reglementări guvernamentale", "standarde industriale", "PCI DSS", "HIPAA", "GDPR", "documentația rețelei", "îmbunătățire continuă", "baza de cunoștințe a rețelei", "funcționalitatea sistemului", "măsuri preventive", "optimizarea performanței rețelei", "instrumente de depanare a rețelei", "conectivitatea rețelei", "Curs de formare IT", "procesul de depanării rețelei", "tehnici de depanare a rețelei", "cele mai bune practici de asistență în rețea", "ghid de depanare a rețelei"]
 cover: "/img/cover/An_illustration_depicting_a_network_engineer_u.webp"
@@ -51,7 +52,7 @@ ______
 
 Cu o teorie confirmată a cauzei, următorul pas este să **stabiliți un plan de acțiune** pentru a rezolva problema. Acest plan trebuie să includă pașii, procedurile și resursele necesare pentru a rezolva problema. Este important să luați în considerare **efectele potențiale** ale soluției propuse asupra rețelei și a utilizatorilor acesteia.
 
-În unele cazuri, rezolvarea poate implica efectuarea unor modificări de configurare, înlocuirea hardware-ului defect sau actualizarea firmware-ului sau a software-ului. Este esențial să urmați **cele mai bune practici** și să respectați orice **reglementări guvernamentale** sau **standarde industriale** relevante în timpul procesului de depanare. Respectarea unor reglementări precum **PCI DSS**, **HIPAA** sau **GDPR** asigură securitatea și integritatea rețelei.
+În unele cazuri, rezolvarea poate implica efectuarea unor modificări de configurare, înlocuirea hardware-ului defect sau actualizarea firmware-ului sau a software-ului. Este esențial să urmați **cele mai bune practici** și să respectați orice **reglementări guvernamentale** sau **standarde industriale** relevante în timpul procesului de depanare. Aplică **PCI DSS** în sistemele de plăți cu cardul aflate în domeniul standardului și obligațiile **HIPAA** sau **RGPD** care se aplică datelor în cauză. Documentează măsurile obligatorii și verifică-le după modificare. [Cerințele PCI DSS](https://www.pcisecuritystandards.org/standards/pci-dss/) · [Regula de securitate HIPAA](https://www.hhs.gov/hipaa/for-professionals/security/index.html) · [Articolul 32 din RGPD](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32016R0679)
 
 ______
 
@@ -105,3 +106,39 @@ Doi utilizatori sună după mutarea birourilor. Primul raportează un indicator 
 
 
 - [Obiective actuale N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
+## Pașii următori
+
+Continuă cu [Depanarea conexiunilor prin cablu (în engleză)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/) sau revino la [cursul Network+](/network-plus-start/).
+
+## Laborator progresiv, etapa 27: metoda de depanare
+
+Extinde [topologia comună a cursului](/network-plus-start/#laborator-progresiv-n10-009) într-o copie izolată a simulatorului. Salvează starea inițială sub numele `27-before`.
+
+Creează o diagramă, o configurație, o captură, un jurnal, un tichet sau un raport de test. Include domeniul de lucru, siguranța, starea inițială, ipotezele, testele, aprobarea, revenirea, verificarea, confirmarea utilizatorului, escaladarea și documentarea. Asociază fiecare decizie cu R1, R2, SW1, SW2, AP1, SRV1 sau un dispozitiv final. Notează rezultatul așteptat și pe cel observat.
+
+### Introdu o defecțiune și restabilește serviciul
+
+Folosește o defecțiune aleasă de un coleg. Testează mai întâi o ipoteză greșită, corectează cauza susținută de dovezi și restabilește starea inițială.
+
+### Documentul de predat și criteriul de promovare
+
+Predă `27-network-troubleshooting-methodology.md` cu scopul, nodurile afectate, riscul, procedura de revenire și dovezile privind starea inițială, defecțiunea, restabilirea serviciului și eliminarea modificărilor de test.
+
+Promovat. Raportul acoperă toate temele, susține diagnosticul prin dovezi, arată restabilirea serviciului și confirmă eliminarea modificărilor de test.
+
+[Etapa anterioară](/network-plus/network-plus-course-network-software-tools-commands/) | [Etapa următoare (în engleză)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/)
+
+### Procedură repetabilă și exemplu de tichet
+
+Setează poarta de acces a lui PC-A la `10.10.10.254` pentru a introduce defecțiunea de laborator. Compară setarea cu starea inițială. Dacă testul prin adresă directă eșuează, verifică traseul prin rețea înainte de DNS. Exemplu pentru începutul tichetului: `scope PC-A beyond local subnet, safety no production access, baseline gateway 10.10.10.1, direct-IP test failed, observed gateway 10.10.10.254, gateway mismatch supported by ipconfig`. Corectează poarta de acces, verifică SRV1 și interfața de buclă locală a lui R2, notează confirmarea utilizatorului și restabilește fișierul inițial.
+
+### Decide dacă închizi tichetul (obiectivul 5.1)
+
+Folosește rezultatele furnizate pentru o filială simulată. SRV1 găzduiește `portal.lab.example` și răspunde în mod normal la ICMP. După restabilirea porții de acces a lui PC-A la `10.10.10.1`, PC-A ajunge la SRV1 la `10.10.30.10` și la interfața de buclă locală a lui R2 la `198.51.100.1`. Utilizatorul primește în continuare o eroare de rezolvare a numelui. Înregistrează restabilirea conectivității IP și menține tichetul deschis. Compară serverul DNS configurat și înregistrarea așteptată cu răspunsul real. Trimite cazul responsabilului DNS dacă remedierea îți depășește autorizarea.
+
+Responsabilul DNS corectează înregistrarea de test. PC-A rezolvă numele la adresa lui SRV1 și utilizatorul își finalizează sarcina inițială. Notează rezultatul și ora testului prin adresă, răspunsul DNS corectat, rezultatul aplicației și confirmarea utilizatorului. Actualizează notițele despre starea inițială sau alerta pentru nepotrivirea porții de acces. Închide tichetul după ce salvezi dovezile restabilirii serviciului și ale eliminării modificărilor de test.
+
+### Sursa principală
+
+- [Obiectivele examenului CompTIA Network+ N10-009](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)

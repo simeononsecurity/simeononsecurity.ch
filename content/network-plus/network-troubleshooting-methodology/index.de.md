@@ -1,9 +1,10 @@
 ---
-title: "Netzwerk-Plus-Kurs: Methodik der Netzwerk-Fehlersuche"
+title: "CompTIA Network+ N10-009: Fehlersuche im Netzwerk und Kontrolle der Wiederherstellung"
 date: 2023-07-27
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Ein umfassender Leitfaden zur Methodik der Fehlersuche im Netzwerk, einschließlich Schritten, Tools und bewährten Verfahren zur effizienten und effektiven Lösung von Netzwerkproblemen."
+description: "Prüfe für N10-009 konkurrierende Hypothesen und einen kontrollierten Gateway-Fehler. Belege die Wiederherstellung vor dem Abschluss des Tickets."
 genre: ["IT-Ausbildung", "Netzwerk-Fehlerbehebung", "Netzwerk-Zertifizierung", "IT-Ausbildung", "Computer-Netzwerke", "IT-Kenntnisse", "Technische Kenntnisse", "IT-Fachleute", "Vernetzungskonzepte", "Netzwerk-Unterstützung"]
 tags: ["Methodik der Fehlersuche im Netzwerk", "Netzwerkfragen", "IT-Fachleute", "OSI-Modell", "Netzwerk-Tools", "Schritte zur Fehlerbehebung", "Netzleistung", "IT-Kenntnisse", "Problemlösung", "Netzwerkdiagnose", "Dokumentation der Fehlersuche", "Netzwerkkonfiguration", "Benutzerkollaboration", "staatliche Vorschriften", "Industriestandards", "PCI DSS", "HIPAA", "GDPR", "Netzdokumentation", "ständige Verbesserung", "Netzwerk-Wissensbasis", "Systemfunktionalität", "Vorbeugende Maßnahmen", "Optimierung der Netzleistung", "Tools zur Fehlersuche im Netzwerk", "Netzwerkkonnektivität", "IT-Schulung", "Prozess der Fehlersuche im Netzwerk", "Techniken zur Fehlersuche im Netzwerk", "Bewährte Praktiken der Netzwerkunterstützung", "Leitfaden zur Fehlersuche im Netzwerk"]
 cover: "/img/cover/An_illustration_depicting_a_network_engineer_u.webp"
@@ -51,7 +52,7 @@ ______
 
 Nach der Bestätigung der Theorie über die Ursache besteht der nächste Schritt in der **Aufstellung eines Aktionsplans** zur Lösung des Problems. Dieser Plan sollte die notwendigen Schritte, Verfahren und Ressourcen enthalten, die zur Behebung des Problems erforderlich sind. Es ist wichtig, die **potenziellen Auswirkungen** der vorgeschlagenen Lösung auf das Netzwerk und seine Benutzer zu berücksichtigen.
 
-In einigen Fällen kann die Lösung Konfigurationsänderungen, den Austausch fehlerhafter Hardware oder die Aktualisierung von Firmware oder Software erfordern. Es ist von entscheidender Bedeutung, während des Fehlerbehebungsprozesses **beste Praktiken** zu befolgen und alle relevanten **Regierungsvorschriften** oder **Industriestandards** einzuhalten. Die Einhaltung von Vorschriften wie **PCI DSS**, **HIPAA** oder **GDPR** gewährleistet die Sicherheit und Integrität des Netzwerks.
+In einigen Fällen kann die Lösung Konfigurationsänderungen, den Austausch fehlerhafter Hardware oder die Aktualisierung von Firmware oder Software erfordern. Es ist von entscheidender Bedeutung, während des Fehlerbehebungsprozesses **beste Praktiken** zu befolgen und alle relevanten **Regierungsvorschriften** oder **Industriestandards** einzuhalten. Wende **PCI DSS** auf Zahlungssysteme im Geltungsbereich an und beachte die für die Daten geltenden Pflichten aus **HIPAA** oder **DSGVO**. Dokumentiere die Kontrollen und prüfe sie nach der Änderung. [Anforderungen nach PCI DSS](https://www.pcisecuritystandards.org/standards/pci-dss/) · [HIPAA-Sicherheitsregel](https://www.hhs.gov/hipaa/for-professionals/security/index.html) · [Artikel 32 der DSGVO](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32016R0679)
 
 ______
 
@@ -105,3 +106,39 @@ Beim ersten Fall stellt ein geprüftes Patchkabel die Verbindung wieder her und 
 
 
 - [Aktuelle Prüfungsziele für N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
+## Nächste Schritte
+
+Lies [Kabelverbindungen prüfen (auf Englisch)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/) oder kehre zum [Network+-Kurs](/network-plus-start/) zurück.
+
+## Aufbauendes Labor, Station 27: Fehlersuche
+
+Erweitere die [gemeinsame Kurstopologie](/network-plus-start/#aufbauendes-n10-009-labor) in einer isolierten Kopie des Simulators. Speichere den Ausgangszustand als `27-before`.
+
+Erstelle ein Diagramm, eine Konfiguration, eine Aufzeichnung, ein Protokoll, ein Ticket oder einen Testbericht. Decke Umfang, Sicherheit, Ausgangszustand, Hypothesen, Tests, Freigabe, Rücknahme, Verifikation, Nutzerbestätigung, Eskalation und Dokumentation ab. Beziehe jede Entscheidung auf R1, R2, SW1, SW2, AP1, SRV1 oder ein Endgerät. Notiere Erwartung und Beobachtung.
+
+### Störung einführen und beheben
+
+Nutze einen Fehler, den jemand anderes auswählt. Prüfe zuerst eine falsche Hypothese, behebe die durch Belege gestützte Ursache und stelle den Ausgangszustand wieder her.
+
+### Abgabe und Bestehensbedingung
+
+Reiche `27-network-troubleshooting-methodology.md` ein. Nenne Zweck, betroffene Knoten, Risiko, Rücknahme und Belege für Ausgangslage, Störung, Wiederherstellung und Entfernung der Teständerungen.
+
+Bestanden. Alle Themen sind abgedeckt, Nachweise stützen die Diagnose und belegen den wiederhergestellten Dienst und die Bereinigung.
+
+[Vorherige Aufgabe](/network-plus/network-plus-course-network-software-tools-commands/) | [Nächste Aufgabe (auf Englisch)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/)
+
+### Nachvollziehbarer Ablauf mit Ticketbeispiel
+
+Setze das Gateway von PC-A für die Laborstörung auf `10.10.10.254`. Vergleiche die Einstellung mit dem Ausgangszustand. Schlägt der Test per IP-Adresse fehl, untersuche den Netzpfad vor DNS. Beispiel für den Ticketbeginn: `scope PC-A beyond local subnet, safety no production access, baseline gateway 10.10.10.1, direct-IP test failed, observed gateway 10.10.10.254, gateway mismatch supported by ipconfig`. Korrigiere das Gateway, prüfe SRV1 und die Loopback-Schnittstelle von R2, dokumentiere die Nutzerbestätigung und stelle die Ausgangsdatei wieder her.
+
+### Über den Abschluss des Tickets entscheiden (Ziel 5.1)
+
+Nutze die vorgegebenen Ergebnisse einer simulierten Niederlassung. SRV1 stellt `portal.lab.example` bereit und antwortet normalerweise auf ICMP. Nach der Korrektur des Gateways von PC-A auf `10.10.10.1` erreicht PC-A SRV1 unter `10.10.30.10` und R2 unter seiner Loopback-Adresse `198.51.100.1`. Der Nutzer erhält weiterhin einen Fehler bei der Namensauflösung. Vermerke die wiederhergestellte IP-Erreichbarkeit, lass das Ticket offen und vergleiche den eingestellten DNS-Server und den erwarteten Eintrag mit der tatsächlichen Antwort. Gib den Fall an die DNS-Verantwortlichen weiter, wenn die Korrektur außerhalb deiner Befugnis liegt.
+
+Die DNS-Verantwortlichen korrigieren den Testeintrag. PC-A löst den Namen zu SRV1 auf und der Nutzer beendet seine ursprüngliche Aufgabe. Protokolliere Ergebnis und Zeit des Adresstests, die korrigierte Namensantwort, den Anwendungstest und die Nutzerbestätigung. Aktualisiere die Basisdokumentation oder den Alarm für eine Gateway-Abweichung. Schließe das Ticket, sobald Wiederherstellung und Bereinigung belegt sind.
+
+### Zentrale Quellen
+
+- [CompTIA Network+: Prüfungsziele für N10-009](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)

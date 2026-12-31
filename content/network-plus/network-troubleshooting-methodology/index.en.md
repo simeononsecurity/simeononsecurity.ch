@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009: Troubleshooting Method"
+title: "CompTIA Network+ N10-009: Network Troubleshooting and Recovery Verification"
 date: 2023-07-27
-lastmod: 2026-10-21
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Learn Network Skills for CompTIA Network+ N10-009 through scope, safety, baseline, theories, a controlled fault, saved evidence, and recovery proof."
+description: "Practice N10-009 troubleshooting with competing theories, a controlled gateway fault, and evidence to verify recovery before closing a ticket."
 genre: ["CompTIA Network+", "N10-009", "Networking", "Certification Course"]
 tags: ["CompTIA Network+", "N10-009", "Troubleshooting Method", "network lab", "network troubleshooting", "exam prep"]
 cover: "/img/cover/An_illustration_depicting_a_network_engineer_u.webp"
@@ -52,7 +52,7 @@ ______
 
 With a confirmed theory of the cause, the next step is to **establish a plan of action** to resolve the problem. This plan should include the necessary steps, procedures, and resources required to fix the issue. It's important to consider the **potential effects** of the proposed solution on the network and its users.
 
-In some cases, the resolution may involve making configuration changes, replacing faulty hardware, or updating firmware or software. It's crucial to follow **best practices** and adhere to any relevant **government regulations** or **industry standards** during the troubleshooting process. Compliance with regulations such as **PCI DSS**, **HIPAA**, or **GDPR** ensures the security and integrity of the network.
+In some cases, the resolution may involve making configuration changes, replacing faulty hardware, or updating firmware or software. It's crucial to follow **best practices** and adhere to any relevant **government regulations** or **industry standards** during the troubleshooting process. Apply **PCI DSS** to in-scope payment-card systems and follow applicable **HIPAA** or **GDPR** obligations for the data involved. Record the required controls and verify their operation after the change. [PCI DSS requirements](https://www.pcisecuritystandards.org/standards/pci-dss/) · [HIPAA Security Rule](https://www.hhs.gov/hipaa/for-professionals/security/index.html) · [GDPR Article 32](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32016R0679)
 
 ______
 
@@ -129,7 +129,13 @@ Submit **`27-network-troubleshooting-methodology.md`** with purpose, affected no
 
 ### Reproducible route and filled sample
 
-Use fixed fault: PC-A gateway `10.10.10.254`. Completed ticket start: `scope PC-A beyond local subnet, safety no production access, baseline gateway 10.10.10.1, theory 1 DNS failure rejected by failed direct-IP ping, theory 2 gateway mismatch supported by ipconfig`. Repair the gateway, verify SRV1 and R2 loopback, record user confirmation, and restore the baseline file.
+Use a fixed lab fault: set the PC-A gateway to `10.10.10.254`. Compare the configured gateway with the baseline. A failed direct-address test supports investigating the network path before DNS. Record the ticket start: `scope PC-A beyond local subnet, safety no production access, baseline gateway 10.10.10.1, direct-IP test failed, observed gateway 10.10.10.254, gateway mismatch supported by ipconfig`. Repair the gateway, verify SRV1 and R2 loopback, record user confirmation and restore the baseline file.
+
+### Decide whether to close the ticket (objective 5.1)
+
+Use these supplied results for a simulated branch. SRV1 serves `portal.lab.example` and normally answers ICMP. After restoring PC-A's gateway to `10.10.10.1`, PC-A reaches SRV1 at `10.10.30.10` and the R2 loopback at `198.51.100.1`. The user still gets a name-resolution error. Record IP reachability as recovered and keep the ticket open. Compare the configured DNS server and the expected record with the actual response. Escalate to the DNS owner if correction exceeds your authorization.
+
+The DNS owner corrects the test record. PC-A now resolves the name to SRV1 and the user completes the original task. Record the result and time of the address test, the corrected name response, the successful application result and the user confirmation. Update the baseline notes or alert for the detected gateway mismatch. Close the ticket after recovery evidence and cleanup are saved.
 
 ### Primary reference
 
