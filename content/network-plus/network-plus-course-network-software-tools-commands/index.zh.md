@@ -128,6 +128,18 @@ ______
 
 网络软件工具和命令行实用程序通常配有丰富的文档和培训资源。利用这些资源熟悉所用工具的功能和能力。CompTIA Network+ 考试考生可以参考官方的 CompTIA Network+ 考试目标和学习资料，深入了解网络工具和命令。
 
+## 可重复的网络服务诊断流程
+
+1. 核对接口状态与分配的地址。 (`ipconfig /all`, `ip addr`)
+2. 测试本地网关与获准的 IP 目标。 (`ping <gateway-address>`, `ping <approved-test-address>`)
+3. 向已知解析器查询名称，将 DNS 回答与预期结果比对。 (`nslookup example.com`, `dig example.com`)
+4. 追踪路径并找到监听本地端口的进程。 (`route`, `ip route`, `tracert example.com`, `traceroute example.com`, `netstat -ano`, `ss -tulpn`)
+5. 捕获数据包前先确定问题和范围。 (Wireshark, `tcpdump`)
+
+第三跳没有响应，第四跳和目的端却有响应。本记录中的转发继续进行。部分路由器会限制 ICMP 响应。报告故障前先验证服务本身。 [RFC 1812](https://www.rfc-editor.org/rfc/rfc1812.html#section-4.3.2.8)
+
+[Microsoft nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) · [Microsoft netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat)
+
 ______
 
 ## 结论

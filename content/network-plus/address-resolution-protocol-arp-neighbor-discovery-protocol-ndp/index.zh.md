@@ -170,6 +170,19 @@ NDP在IPv6网络的无状态地址自动配置（SLAAC）过程中起着关键�
 
 有关ARP和NDP问题排查的更多信息，请参考相应操作系统或网络设备制造商提供的文档和资源。
 
+## 检查邻居缓存与网络保护措施
+
+先检查接口、VLAN、前缀和网关。清理缓存条目前，记录状态和 MAC 地址。
+
+- Windows: `arp -a`, `Get-NetNeighbor -AddressFamily IPv4`, `Get-NetNeighbor -AddressFamily IPv6`
+- Linux: `ip neigh show`, `ip -6 neigh show`, `ip -s neigh show`
+
+`REACHABLE`, `STALE`, `DELAY`, `PROBE`, `FAILED`, `INCOMPLETE`
+
+将 MAC 地址与设备清单和交换机转发表比对。解析不成功时，在受影响链路上寻找未获回复的请求。
+
+DAI 根据适用的地址绑定检查 ARP。RA Guard 依据端口角色与交换机功能过滤路由器通告。分别验证两项措施。 [RFC 6105](https://www.rfc-editor.org/rfc/rfc6105.html)
+
 ## 结论：理解网络通信中的ARP和NDP
 
 总之，**地址解析协议（ARP）**和**邻居发现协议（NDP）**在网络通信和地址解析中发挥着关键作用。通过理解ARP的工作原理，您可以排查并优化网络连接。

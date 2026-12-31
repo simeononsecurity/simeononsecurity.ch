@@ -170,6 +170,19 @@ Recordeu que la resolució de problemes de xarxa requereix un enfocament sistem�
 
 Per a més informació sobre la resolució de problemes amb ARP i NDP, consulteu la documentació i els recursos proporcionats pel sistema operatiu o els fabricants dels equips de xarxa corresponents.
 
+## Comprovacions del veïnat i controls de xarxa
+
+Confirma interfície, VLAN, prefix i passarel·la abans de mirar la memòria cau. Anota l’estat i el MAC abans de buidar-la.
+
+- Windows: `arp -a`, `Get-NetNeighbor -AddressFamily IPv4`, `Get-NetNeighbor -AddressFamily IPv6`
+- Linux: `ip neigh show`, `ip -6 neigh show`, `ip -s neigh show`
+
+`REACHABLE`, `STALE`, `DELAY`, `PROBE`, `FAILED`, `INCOMPLETE`
+
+Compara cada MAC amb l’inventari i la taula del commutador. Si la resolució falla, cerca una petició sense resposta a l’enllaç afectat.
+
+DAI avalua respostes ARP d’acord amb les vinculacions aplicables. RA Guard filtra anuncis de router en ports definits segons les capacitats del commutador. Verifica cada control. [RFC 6105](https://www.rfc-editor.org/rfc/rfc6105.html)
+
 ## Conclusió: Entenent ARP i NDP en la Comunicació de Xarxa
 
 En conclusió, el **Protocol de Resolució d'Adreces (ARP)** i el **Protocol de Descobriment de Veïns (NDP)** tenen un paper crucial en la comunicació de xarxa i la resolució d'adreces. Entenent com funciona ARP, podeu resoldre problemes i optimitzar la connectivitat de la xarxa.

@@ -128,6 +128,18 @@ Beim Analysieren von Netzwerkverkehr oder der Fehlerbehebung bei Routing-Problem
 
 Netzwerksoftware-Tools und Kommandozeilen-Dienstprogramme verfügen oft über umfangreiche Dokumentationen und Schulungsressourcen. Nutzen Sie diese Ressourcen, um sich mit den Funktionen und Möglichkeiten der von Ihnen verwendeten Tools vertraut zu machen. Kandidaten für die CompTIA Network+ Prüfung können auf die offiziellen CompTIA Network+ Prüfungsziele und Lernmaterialien für eine vertiefte Behandlung von Netzwerk-Tools und Befehlen zurückgreifen.
 
+## Wiederholbarer Ablauf zur Dienstdiagnose
+
+1. Prüfen Sie Schnittstelle und zugewiesene Adresse. (`ipconfig /all`, `ip addr`)
+2. Testen Sie das Gateway und ein freigegebenes IP-Ziel. (`ping <gateway-address>`, `ping <approved-test-address>`)
+3. Fragen Sie einen bekannten Resolver nach dem Namen und vergleichen Sie die Sollantwort. (`nslookup example.com`, `dig example.com`)
+4. Verfolgen Sie den Pfad und ordnen Sie lokale Ports den lauschenden Prozessen zu. (`route`, `ip route`, `tracert example.com`, `traceroute example.com`, `netstat -ano`, `ss -tulpn`)
+5. Legen Sie Frage und Umfang vor dem Paketmitschnitt fest. (Wireshark, `tcpdump`)
+
+Hop drei antwortet nicht, Hop vier und das Ziel antworten. Im Beispiel wurden Pakete weitergeleitet. Router können ICMP-Antworten begrenzen. Prüfen Sie den Dienst selbst, bevor Sie einen Ausfall melden. [RFC 1812](https://www.rfc-editor.org/rfc/rfc1812.html#section-4.3.2.8)
+
+[Microsoft nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) · [Microsoft netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat)
+
 ______
 
 ## Fazit

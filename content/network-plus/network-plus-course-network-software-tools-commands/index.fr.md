@@ -128,6 +128,18 @@ Lors de l’analyse du trafic réseau ou du dépannage des problèmes de routage
 
 Les outils logiciels réseau et les utilitaires en ligne de commande disposent souvent d’une documentation et de ressources de formation étendues. Profitez de ces ressources pour vous familiariser avec les fonctionnalités et capacités des outils que vous utilisez. Les candidats à l’examen CompTIA Network+ peuvent se référer aux objectifs officiels de l’examen CompTIA Network+ et aux supports d’étude pour une couverture approfondie des outils et commandes réseau.
 
+## Séquence reproductible pour diagnostiquer un service
+
+1. Vérifiez l’état de l’interface et l’adresse attribuée. (`ipconfig /all`, `ip addr`)
+2. Testez la passerelle et une destination IP autorisée. (`ping <gateway-address>`, `ping <approved-test-address>`)
+3. Interrogez un résolveur connu et comparez la réponse DNS attendue. (`nslookup example.com`, `dig example.com`)
+4. Suivez le trajet et repérez les processus à l’écoute sur les ports locaux. (`route`, `ip route`, `tracert example.com`, `traceroute example.com`, `netstat -ano`, `ss -tulpn`)
+5. Définissez la question et le périmètre avant la capture de paquets. (Wireshark, `tcpdump`)
+
+Le troisième saut reste silencieux. Le quatrième et la destination répondent. Le trafic de cette trace a continué. Certains routeurs limitent les réponses ICMP. Testez le service demandé avant de signaler une panne. [RFC 1812](https://www.rfc-editor.org/rfc/rfc1812.html#section-4.3.2.8)
+
+[Microsoft nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) · [Microsoft netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat)
+
 ______
 
 ## Conclusion

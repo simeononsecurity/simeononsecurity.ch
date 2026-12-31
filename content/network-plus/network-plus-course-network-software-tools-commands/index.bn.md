@@ -128,6 +128,18 @@ ______
 
 নেটওয়ার্ক সফটওয়্যার টুল এবং কমান্ড লাইন ইউটিলিটিগুলির ব্যাপক ডকুমেন্টেশন এবং প্রশিক্ষণ সম্পদ উপলব্ধ থাকে। এই সম্পদগুলি ব্যবহার করে আপনি যে টুলগুলি ব্যবহার করেন তাদের বৈশিষ্ট্য এবং সক্ষমতার সাথে পরিচিত হতে পারেন। CompTIA Network+ পরীক্ষার প্রার্থীরা অফিসিয়াল CompTIA Network+ পরীক্ষার উদ্দেশ্য এবং অধ্যয়ন সামগ্রী থেকে নেটওয়ার্ক টুল এবং কমান্ডের বিস্তারিত তথ্য পেতে পারেন।
 
+## সেবা নির্ণয়ের পুনরাবৃত্তিযোগ্য ধাপ
+
+1. ইন্টারফেসের অবস্থা ও দেওয়া ঠিকানা দেখুন। (`ipconfig /all`, `ip addr`)
+2. স্থানীয় গেটওয়ে ও অনুমোদিত IP গন্তব্য পরীক্ষা করুন। (`ping <gateway-address>`, `ping <approved-test-address>`)
+3. পরিচিত রিজলভারকে নাম জিজ্ঞেস করে প্রত্যাশিত DNS উত্তরের সঙ্গে মেলান। (`nslookup example.com`, `dig example.com`)
+4. পথ অনুসরণ করুন ও স্থানীয় পোর্টে কোন প্রক্রিয়া শুনছে দেখুন। (`route`, `ip route`, `tracert example.com`, `traceroute example.com`, `netstat -ano`, `ss -tulpn`)
+5. প্যাকেট ক্যাপচারের আগে প্রশ্ন ও কাজের সীমা ঠিক করুন। (Wireshark, `tcpdump`)
+
+তৃতীয় হপ উত্তর দেয় না, কিন্তু চতুর্থ হপ ও গন্তব্য উত্তর দেয়। এই রেকর্ডে প্যাকেট সামনে গেছে। কিছু রাউটার ICMP উত্তর সীমিত করে। বিভ্রাট বলার আগে সেবাটি পরীক্ষা করুন। [RFC 1812](https://www.rfc-editor.org/rfc/rfc1812.html#section-4.3.2.8)
+
+[Microsoft nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) · [Microsoft netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat)
+
 ______
 
 ## উপসংহার

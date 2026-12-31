@@ -170,6 +170,19 @@ Rețineți că depanarea problemelor de rețea necesită o abordare sistematică
 
 Pentru mai multe informații despre depanarea problemelor ARP și NDP, consultați documentația și resursele furnizate de sistemul de operare respectiv sau de producătorii echipamentelor de rețea.
 
+## Verifică memoria vecinilor și controalele de rețea
+
+Verifică interfața, VLAN-ul, prefixul și gateway-ul înaintea memoriei. Notează starea și adresa MAC înainte să ștergi o intrare.
+
+- Windows: `arp -a`, `Get-NetNeighbor -AddressFamily IPv4`, `Get-NetNeighbor -AddressFamily IPv6`
+- Linux: `ip neigh show`, `ip -6 neigh show`, `ip -s neigh show`
+
+`REACHABLE`, `STALE`, `DELAY`, `PROBE`, `FAILED`, `INCOMPLETE`
+
+Compară MAC-ul cu inventarul și tabela comutatorului. Dacă rezoluția eșuează, caută pe legătura afectată o solicitare fără răspuns.
+
+DAI verifică ARP cu legăturile de adrese aplicabile. RA Guard filtrează anunțurile routerului în funcție de rolul portului și suport. Verifică separat fiecare control. [RFC 6105](https://www.rfc-editor.org/rfc/rfc6105.html)
+
 ## Concluzie: Înțelegerea ARP și NDP în Comunicarea de Rețea
 
 În concluzie, **Protocolul de Rezolvare a Adreselor (ARP)** și **Protocolul de Descoperire a Vecinilor (NDP)** joacă roluri cruciale în comunicarea de rețea și rezolvarea adreselor. Prin înțelegerea modului în care funcționează ARP, puteți depana și optimiza conectivitatea rețelei.

@@ -128,6 +128,18 @@ Atunci când analizați traficul de rețea sau depanați probleme de rutare, în
 
 Uneltele software de rețea și utilitarele din linia de comandă dispun adesea de documentație extinsă și resurse de instruire disponibile. Profitați de aceste resurse pentru a vă familiariza cu funcțiile și capabilitățile uneltelor pe care le utilizați. Candidații pentru examenul CompTIA Network+ pot consulta obiectivele oficiale ale examenului și materialele de studiu pentru o acoperire detaliată a uneltelor și comenzilor de rețea.
 
+## Secvență repetabilă de diagnosticare a unui serviciu
+
+1. Verifică starea interfeței și adresa alocată. (`ipconfig /all`, `ip addr`)
+2. Testează gateway-ul și o destinație IP aprobată. (`ping <gateway-address>`, `ping <approved-test-address>`)
+3. Interoghează un rezolvor cunoscut și compară răspunsul DNS așteptat. (`nslookup example.com`, `dig example.com`)
+4. Urmărește traseul și asociază porturile locale cu procesele în ascultare. (`route`, `ip route`, `tracert example.com`, `traceroute example.com`, `netstat -ano`, `ss -tulpn`)
+5. Stabilește întrebarea și limitele înainte de capturarea pachetelor. (Wireshark, `tcpdump`)
+
+Al treilea salt tace. Al patrulea și destinația răspund. Traficul din acest exemplu a mers mai departe. Routerele limitează uneori răspunsurile ICMP. Testează serviciul înainte să declari o întrerupere. [RFC 1812](https://www.rfc-editor.org/rfc/rfc1812.html#section-4.3.2.8)
+
+[Microsoft nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) · [Microsoft netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat)
+
 ______
 
 ## Concluzie

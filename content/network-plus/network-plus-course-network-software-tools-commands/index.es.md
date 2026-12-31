@@ -128,6 +128,18 @@ Al analizar el tráfico de red o solucionar problemas de enrutamiento, es esenci
 
 Las herramientas de software de red y las utilidades de línea de comandos suelen contar con documentación extensa y recursos de capacitación disponibles. Aproveche estos recursos para familiarizarse con las características y capacidades de las herramientas que utiliza. Los candidatos al examen CompTIA Network+ pueden consultar los objetivos oficiales del examen y materiales de estudio para una cobertura profunda de herramientas y comandos de red.
 
+## Secuencia repetible para diagnosticar un servicio
+
+1. Verifica el estado de la interfaz y la dirección asignada. (`ipconfig /all`, `ip addr`)
+2. Prueba la puerta de enlace y un destino IP autorizado. (`ping <gateway-address>`, `ping <approved-test-address>`)
+3. Consulta el nombre a un resolvedor conocido y compara la respuesta esperada. (`nslookup example.com`, `dig example.com`)
+4. Traza el camino e identifica qué procesos escuchan en los puertos locales. (`route`, `ip route`, `tracert example.com`, `traceroute example.com`, `netstat -ano`, `ss -tulpn`)
+5. Define la pregunta y el alcance antes de capturar paquetes. (Wireshark, `tcpdump`)
+
+El salto tres no responde. El cuatro y el destino sí lo hacen. Los paquetes del registro avanzaron. Algunos routers limitan respuestas ICMP. Prueba el servicio antes de declarar un fallo. [RFC 1812](https://www.rfc-editor.org/rfc/rfc1812.html#section-4.3.2.8)
+
+[Microsoft nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) · [Microsoft netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat)
+
 ______
 
 ## Conclusión

@@ -170,6 +170,19 @@ NDPの仕組みとIPv4ネットワークにおけるARPとの関係を理解す�
 
 ARPおよびNDPの問題解決に関する詳細は、各オペレーティングシステムやネットワーク機器メーカーが提供するドキュメントやリソースを参照してください。
 
+## 近隣キャッシュとネットワーク保護を確認する
+
+キャッシュの前にインターフェース、VLAN、プレフィックス、ゲートウェイを確認します。項目を消す前に状態とMACアドレスを記録します。
+
+- Windows: `arp -a`, `Get-NetNeighbor -AddressFamily IPv4`, `Get-NetNeighbor -AddressFamily IPv6`
+- Linux: `ip neigh show`, `ip -6 neigh show`, `ip -s neigh show`
+
+`REACHABLE`, `STALE`, `DELAY`, `PROBE`, `FAILED`, `INCOMPLETE`
+
+MACアドレスを台帳とスイッチの転送テーブルで照合します。アドレス解決に失敗した場合は、該当リンクで応答のない要求を探します。
+
+DAIは適用されるアドレスの対応情報でARPを検査します。RAガードはポートの役割とスイッチの対応状況に従ってルーター広告を絞ります。保護機能を個別に点検します。 [RFC 6105](https://www.rfc-editor.org/rfc/rfc6105.html)
+
 ## 結論：ネットワーク通信におけるARPとNDPの理解
 
 結論として、**Address Resolution Protocol（ARP）**と**Neighbor Discovery Protocol（NDP）**はネットワーク通信とアドレス解決において重要な役割を果たします。ARPの仕組みを理解することで、ネットワーク接続のトラブルシューティングや最適化が可能になります。

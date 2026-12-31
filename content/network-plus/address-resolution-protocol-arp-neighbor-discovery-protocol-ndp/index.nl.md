@@ -170,6 +170,19 @@ Onthoud dat het oplossen van netwerkproblemen een systematische aanpak vereist, 
 
 Voor meer informatie over het oplossen van ARP- en NDP-problemen kunt u de documentatie en bronnen raadplegen die worden aangeboden door het betreffende besturingssysteem of de fabrikanten van netwerkapparatuur.
 
+## Controleer buurcache en netwerkbeveiliging
+
+Controleer interface, VLAN, prefix en gateway vóór de cache. Schrijf de status en het MAC-adres op voordat je een vermelding verwijdert.
+
+- Windows: `arp -a`, `Get-NetNeighbor -AddressFamily IPv4`, `Get-NetNeighbor -AddressFamily IPv6`
+- Linux: `ip neigh show`, `ip -6 neigh show`, `ip -s neigh show`
+
+`REACHABLE`, `STALE`, `DELAY`, `PROBE`, `FAILED`, `INCOMPLETE`
+
+Vergelijk het MAC-adres met de inventaris en de tabel van de switch. Zoek bij mislukte resolutie op de verbinding naar een verzoek zonder antwoord.
+
+DAI controleert ARP aan de hand van geldige bindingen. RA Guard filtert routeraankondigingen volgens poortrol en ondersteuning. Test de maatregelen afzonderlijk. [RFC 6105](https://www.rfc-editor.org/rfc/rfc6105.html)
+
 ## Conclusie: Begrip van ARP en NDP in Netwerkcommunicatie
 
 Samenvattend spelen het **Address Resolution Protocol (ARP)** en het **Neighbor Discovery Protocol (NDP)** cruciale rollen in netwerkcommunicatie en adresresolutie. Door te begrijpen hoe ARP werkt, kunt u netwerkconnectiviteit oplossen en optimaliseren.

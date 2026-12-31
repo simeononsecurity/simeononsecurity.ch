@@ -170,6 +170,19 @@ Ricorda che la risoluzione dei problemi di rete richiede un approccio sistematic
 
 Per ulteriori informazioni sulla risoluzione dei problemi di ARP e NDP, consulta la documentazione e le risorse fornite dal sistema operativo o dai produttori dell'equipaggiamento di rete.
 
+## Verifica la cache dei vicini e i controlli di rete
+
+Controlla interfaccia, VLAN, prefisso e gateway prima della cache. Annota stato e indirizzo MAC prima di eliminare una voce.
+
+- Windows: `arp -a`, `Get-NetNeighbor -AddressFamily IPv4`, `Get-NetNeighbor -AddressFamily IPv6`
+- Linux: `ip neigh show`, `ip -6 neigh show`, `ip -s neigh show`
+
+`REACHABLE`, `STALE`, `DELAY`, `PROBE`, `FAILED`, `INCOMPLETE`
+
+Confronta il MAC con l’inventario e la tabella dello switch. Se la risoluzione fallisce, cerca sul collegamento una richiesta senza risposta.
+
+DAI controlla ARP con le associazioni pertinenti. RA Guard filtra gli annunci di router in base al ruolo delle porte e al supporto dello switch. Verifica i controlli separatamente. [RFC 6105](https://www.rfc-editor.org/rfc/rfc6105.html)
+
 ## Conclusione: Comprendere ARP e NDP nella Comunicazione di Rete
 
 In conclusione, il **Protocollo di Risoluzione Indirizzi (ARP)** e il **Protocollo di Scoperta dei Vicini (NDP)** svolgono ruoli cruciali nella comunicazione di rete e nella risoluzione degli indirizzi. Comprendendo come funziona ARP, puoi risolvere problemi e ottimizzare la connettività di rete.

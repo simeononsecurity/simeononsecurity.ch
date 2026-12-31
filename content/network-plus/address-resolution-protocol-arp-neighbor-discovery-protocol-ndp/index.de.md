@@ -170,6 +170,19 @@ Denken Sie daran, dass die Fehlerbehebung bei Netzwerkproblemen einen systematis
 
 Für weitere Informationen zur Fehlerbehebung bei ARP- und NDP-Problemen konsultieren Sie die Dokumentation und Ressourcen der jeweiligen Betriebssysteme oder Hersteller von Netzwerkausrüstung.
 
+## Nachbarcache prüfen und Schutzfunktionen einordnen
+
+Prüfen Sie Schnittstelle, VLAN, Präfix und Gateway vor dem Cache. Notieren Sie Zustand und MAC-Adresse, bevor Sie einen Eintrag löschen.
+
+- Windows: `arp -a`, `Get-NetNeighbor -AddressFamily IPv4`, `Get-NetNeighbor -AddressFamily IPv6`
+- Linux: `ip neigh show`, `ip -6 neigh show`, `ip -s neigh show`
+
+`REACHABLE`, `STALE`, `DELAY`, `PROBE`, `FAILED`, `INCOMPLETE`
+
+Vergleichen Sie die MAC-Adresse mit Inventar und Weiterleitungstabelle. Suchen Sie bei fehlender Auflösung auf dem betroffenen Link nach Anfragen ohne Antwort.
+
+DAI prüft ARP gegen passende Adressbindungen. RA Guard filtert Routerankündigungen je nach Portrolle und Switch-Unterstützung. Prüfen Sie beide Funktionen getrennt. [RFC 6105](https://www.rfc-editor.org/rfc/rfc6105.html)
+
 ## Fazit: Verständnis von ARP und NDP in der Netzwerkkommunikation
 
 Zusammenfassend spielen das **Address Resolution Protocol (ARP)** und das **Neighbor Discovery Protocol (NDP)** eine entscheidende Rolle in der Netzwerkkommunikation und Adressauflösung. Durch das Verständnis der Funktionsweise von ARP können Sie Netzwerkverbindungen besser diagnostizieren und optimieren.

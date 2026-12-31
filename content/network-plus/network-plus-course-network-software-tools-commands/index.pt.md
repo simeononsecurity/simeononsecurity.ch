@@ -128,6 +128,18 @@ Ao analisar o tráfego de rede ou solucionar problemas de roteamento, entender a
 
 Ferramentas de software de rede e utilitários de linha de comando frequentemente possuem documentação extensa e recursos de treinamento disponíveis. Aproveite esses recursos para se familiarizar com os recursos e capacidades das ferramentas que você usa. Candidatos ao exame CompTIA Network+ podem consultar os objetivos oficiais do exame CompTIA Network+ e materiais de estudo para uma cobertura aprofundada das ferramentas e comandos de rede.
 
+## Sequência repetível de diagnóstico de um serviço
+
+1. Verifique o estado da interface e o endereço atribuído. (`ipconfig /all`, `ip addr`)
+2. Teste o gateway e um destino IP aprovado. (`ping <gateway-address>`, `ping <approved-test-address>`)
+3. Consulte um resolvedor conhecido e compare a resposta DNS esperada. (`nslookup example.com`, `dig example.com`)
+4. Trace o caminho e relacione as portas locais aos processos em escuta. (`route`, `ip route`, `tracert example.com`, `traceroute example.com`, `netstat -ano`, `ss -tulpn`)
+5. Defina a pergunta e o escopo antes de capturar pacotes. (Wireshark, `tcpdump`)
+
+O terceiro salto não responde. O quarto e o destino respondem. O tráfego desse registro continuou. Roteadores às vezes limitam respostas ICMP. Teste o serviço antes de declarar uma falha. [RFC 1812](https://www.rfc-editor.org/rfc/rfc1812.html#section-4.3.2.8)
+
+[Microsoft nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) · [Microsoft netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat)
+
 ______
 
 ## Conclusão

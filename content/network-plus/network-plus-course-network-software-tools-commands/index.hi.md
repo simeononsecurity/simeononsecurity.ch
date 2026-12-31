@@ -128,6 +128,18 @@ ______
 
 नेटवर्क सॉफ़्टवेयर उपकरण और कमांड लाइन यूटिलिटीज़ के लिए अक्सर व्यापक दस्तावेज़ीकरण और प्रशिक्षण संसाधन उपलब्ध होते हैं। इन संसाधनों का लाभ उठाएं ताकि आप जिन उपकरणों का उपयोग करते हैं उनकी विशेषताओं और क्षमताओं से परिचित हो सकें। CompTIA Network+ परीक्षा के उम्मीदवार आधिकारिक CompTIA Network+ परीक्षा उद्देश्यों और अध्ययन सामग्री का संदर्भ लेकर नेटवर्क उपकरणों और कमांड का गहन कवरेज प्राप्त कर सकते हैं।
 
+## सेवा के निदान की दोहराने योग्य प्रक्रिया
+
+1. इंटरफ़ेस की स्थिति और दिया गया पता जाँचें। (`ipconfig /all`, `ip addr`)
+2. गेटवे और किसी स्वीकृत IP गंतव्य की जाँच करें। (`ping <gateway-address>`, `ping <approved-test-address>`)
+3. मालूम रिज़ॉल्वर से नाम पूछें और DNS उत्तर को अपेक्षित उत्तर से मिलाएँ। (`nslookup example.com`, `dig example.com`)
+4. रास्ता ट्रेस करें और स्थानीय पोर्ट पर सुन रहे प्रोसेस देखें। (`route`, `ip route`, `tracert example.com`, `traceroute example.com`, `netstat -ano`, `ss -tulpn`)
+5. पैकेट कैप्चर से पहले सवाल और दायरा तय करें। (Wireshark, `tcpdump`)
+
+तीसरा हॉप जवाब नहीं देता, लेकिन चौथा हॉप और गंतव्य जवाब देते हैं। इस रिकॉर्ड का ट्रैफ़िक आगे गया। कुछ राउटर ICMP जवाब सीमित करते हैं। आउटेज बताने से पहले सेवा जाँचें। [RFC 1812](https://www.rfc-editor.org/rfc/rfc1812.html#section-4.3.2.8)
+
+[Microsoft nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) · [Microsoft netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat)
+
 ______
 
 ## निष्कर्ष

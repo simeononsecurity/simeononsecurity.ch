@@ -128,6 +128,18 @@ ______
 
 غالبًا ما تتوفر وثائق وموارد تدريبية واسعة لأدوات برامج الشبكة وأدوات سطر الأوامر. استفد من هذه الموارد لتتعرف على ميزات وقدرات الأدوات التي تستخدمها. يمكن لمترشحي امتحان CompTIA Network+ الرجوع إلى أهداف الامتحان الرسمية ومواد الدراسة لتغطية معمقة لأدوات وأوامر الشبكة.
 
+## تسلسل قابل للتكرار لتشخيص خدمة الشبكة
+
+1. افحص حالة الواجهة والعنوان المخصص لها. (`ipconfig /all`, `ip addr`)
+2. اختبر البوابة ووجهة IP مصرحًا بها. (`ping <gateway-address>`, `ping <approved-test-address>`)
+3. استعلم من محلّل معروف وقارن إجابة DNS بالمتوقعة. (`nslookup example.com`, `dig example.com`)
+4. تتبّع المسار وحدد العمليات التي تستمع على المنافذ المحلية. (`route`, `ip route`, `tracert example.com`, `traceroute example.com`, `netstat -ano`, `ss -tulpn`)
+5. حدّد السؤال ونطاق الالتقاط قبل حفظ الحزم. (Wireshark, `tcpdump`)
+
+لا ترد القفزة الثالثة، بينما ترد الرابعة والوجهة. استمر تمرير الحركة في هذا السجل. تحد بعض الموجّهات من إجابات ICMP. اختبر الخدمة نفسها قبل إعلان انقطاع. [RFC 1812](https://www.rfc-editor.org/rfc/rfc1812.html#section-4.3.2.8)
+
+[Microsoft nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) · [Microsoft netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat)
+
 ______
 
 ## الخلاصة

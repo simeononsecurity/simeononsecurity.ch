@@ -128,6 +128,18 @@ Quando si analizza il traffico di rete o si risolvono problemi di instradamento,
 
 Gli strumenti software di rete e le utility da riga di comando spesso dispongono di ampia documentazione e risorse di formazione disponibili. Approfitta di queste risorse per familiarizzare con le funzionalità e le capacità degli strumenti che usi. I candidati all'esame CompTIA Network+ possono fare riferimento agli obiettivi ufficiali dell'esame CompTIA Network+ e ai materiali di studio per una copertura approfondita degli strumenti e comandi di rete.
 
+## Sequenza ripetibile per diagnosticare un servizio
+
+1. Controlla lo stato dell’interfaccia e l’indirizzo assegnato. (`ipconfig /all`, `ip addr`)
+2. Verifica il gateway e una destinazione IP autorizzata. (`ping <gateway-address>`, `ping <approved-test-address>`)
+3. Interroga un resolver noto e confronta la risposta DNS prevista. (`nslookup example.com`, `dig example.com`)
+4. Segui il percorso e identifica i processi in ascolto sulle porte locali. (`route`, `ip route`, `tracert example.com`, `traceroute example.com`, `netstat -ano`, `ss -tulpn`)
+5. Definisci la domanda e l’ambito prima di catturare pacchetti. (Wireshark, `tcpdump`)
+
+Il terzo salto tace. Il quarto e la destinazione rispondono. I pacchetti della traccia sono proseguiti. Alcuni router limitano le risposte ICMP. Verifica il servizio prima di dichiarare un guasto. [RFC 1812](https://www.rfc-editor.org/rfc/rfc1812.html#section-4.3.2.8)
+
+[Microsoft nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) · [Microsoft netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat)
+
 ______
 
 ## Conclusione

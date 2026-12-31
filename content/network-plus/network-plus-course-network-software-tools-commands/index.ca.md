@@ -128,6 +128,18 @@ Quan analitzis el trànsit de xarxa o resolguis problemes de ruteig, entendre la
 
 Les eines de programari de xarxa i les utilitats de línia de comandes sovint disposen de documentació extensa i recursos de formació. Aprofita aquests recursos per familiaritzar-te amb les funcions i capacitats de les eines que utilitzes. Els candidats a l'examen CompTIA Network+ poden consultar els objectius oficials de l'examen i materials d'estudi per a una cobertura detallada de les eines i comandes de xarxa.
 
+## Seqüència repetible per diagnosticar un servei
+
+1. Comprova la interfície i l’adreça assignada. (`ipconfig /all`, `ip addr`)
+2. Prova la passarel·la i una destinació IP aprovada. (`ping <gateway-address>`, `ping <approved-test-address>`)
+3. Comprova el nom amb un resolutor conegut i compara la resposta esperada. (`nslookup example.com`, `dig example.com`)
+4. Traça el camí i comprova quins processos escolten als ports locals. (`route`, `ip route`, `tracert example.com`, `traceroute example.com`, `netstat -ano`, `ss -tulpn`)
+5. Defineix una pregunta i l’abast abans de capturar paquets. (Wireshark, `tcpdump`)
+
+El salt tres no respon, però el quatre i la destinació sí. El trànsit d’aquest registre va continuar. Alguns encaminadors limiten respostes ICMP. Verifica el servei amb una petició pròpia abans d’informar d’una avaria. [RFC 1812](https://www.rfc-editor.org/rfc/rfc1812.html#section-4.3.2.8)
+
+[Microsoft nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) · [Microsoft netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat)
+
 ______
 
 ## Conclusió

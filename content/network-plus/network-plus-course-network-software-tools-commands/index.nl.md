@@ -128,6 +128,18 @@ Bij het analyseren van netwerkverkeer of het oplossen van routeringsproblemen is
 
 Netwerksoftwarehulpmiddelen en commandoregelprogramma's hebben vaak uitgebreide documentatie en trainingsbronnen beschikbaar. Maak gebruik van deze bronnen om vertrouwd te raken met de functies en mogelijkheden van de tools die u gebruikt. Kandidaten voor het CompTIA Network+ examen kunnen verwijzen naar de officiële CompTIA Network+ examendoelstellingen en studiematerialen voor diepgaande behandeling van netwerktools en commando's.
 
+## Herhaalbare volgorde voor diagnose van een netwerkdienst
+
+1. Controleer de interfacestatus en het toegewezen adres. (`ipconfig /all`, `ip addr`)
+2. Test de lokale gateway en een toegestaan IP-doel. (`ping <gateway-address>`, `ping <approved-test-address>`)
+3. Bevraag een bekende resolver en vergelijk het verwachte DNS-antwoord. (`nslookup example.com`, `dig example.com`)
+4. Volg het pad en koppel luisterende poorten aan lokale processen. (`route`, `ip route`, `tracert example.com`, `traceroute example.com`, `netstat -ano`, `ss -tulpn`)
+5. Stel de vraag en grenzen vast vóór de pakketopname. (Wireshark, `tcpdump`)
+
+De derde hop antwoordt niet. De vierde hop en de bestemming wel. In dit voorbeeld werden pakketten verder doorgestuurd. Routers beperken soms ICMP-antwoorden. Controleer de dienst zelf vóór je een storing meldt. [RFC 1812](https://www.rfc-editor.org/rfc/rfc1812.html#section-4.3.2.8)
+
+[Microsoft nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) · [Microsoft netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat)
+
 ______
 
 ## Conclusie

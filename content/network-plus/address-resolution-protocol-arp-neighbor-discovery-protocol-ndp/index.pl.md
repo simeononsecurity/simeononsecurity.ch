@@ -170,6 +170,19 @@ Pamiętaj, że rozwiązywanie problemów sieciowych wymaga systematycznego podej
 
 Aby uzyskać więcej informacji na temat rozwiązywania problemów z ARP i NDP, zapoznaj się z dokumentacją i zasobami udostępnianymi przez odpowiednie systemy operacyjne lub producentów sprzętu sieciowego.
 
+## Sprawdź pamięć sąsiadów i zabezpieczenia sieci
+
+Sprawdź interfejs, VLAN, prefiks i bramę przed pamięcią sąsiadów. Zapisz stan i adres MAC przed usunięciem wpisu.
+
+- Windows: `arp -a`, `Get-NetNeighbor -AddressFamily IPv4`, `Get-NetNeighbor -AddressFamily IPv6`
+- Linux: `ip neigh show`, `ip -6 neigh show`, `ip -s neigh show`
+
+`REACHABLE`, `STALE`, `DELAY`, `PROBE`, `FAILED`, `INCOMPLETE`
+
+Porównaj MAC z ewidencją i tablicą przełącznika. Przy problemach z rozwiązywaniem adresów szukaj na łączu zapytania bez odpowiedzi.
+
+DAI sprawdza ARP na podstawie właściwych powiązań adresów. RA Guard filtruje ogłoszenia routera zależnie od roli portu i obsługi sprzętowej. Sprawdź każdy mechanizm osobno. [RFC 6105](https://www.rfc-editor.org/rfc/rfc6105.html)
+
 ## Podsumowanie: Zrozumienie ARP i NDP w komunikacji sieciowej
 
 Podsumowując, **protokół Address Resolution Protocol (ARP)** oraz **protokół Neighbor Discovery Protocol (NDP)** odgrywają kluczowe role w komunikacji sieciowej i rozwiązywaniu adresów. Zrozumienie działania ARP pozwala na diagnozowanie i optymalizację łączności sieciowej.

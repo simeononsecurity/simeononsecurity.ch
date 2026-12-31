@@ -128,6 +128,18 @@ Podczas analizy ruchu sieciowego lub rozwiązywania problemów z trasowaniem, zr
 
 Narzędzia programowe i polecenia wiersza poleceń często mają obszerną dokumentację i dostępne materiały szkoleniowe. Wykorzystaj te zasoby, aby zapoznać się z funkcjami i możliwościami używanych narzędzi. Kandydaci na egzamin CompTIA Network+ mogą odwołać się do oficjalnych celów egzaminu CompTIA Network+ oraz materiałów do nauki, aby uzyskać dogłębne omówienie narzędzi i poleceń sieciowych.
 
+## Powtarzalna kolejność diagnozowania usługi
+
+1. Sprawdź stan interfejsu i przydzielony adres. (`ipconfig /all`, `ip addr`)
+2. Sprawdź bramę oraz zatwierdzone miejsce docelowe IP. (`ping <gateway-address>`, `ping <approved-test-address>`)
+3. Zapytaj znany resolwer i porównaj odpowiedź DNS z oczekiwaną. (`nslookup example.com`, `dig example.com`)
+4. Prześledź trasę i sprawdź procesy nasłuchujące na portach lokalnych. (`route`, `ip route`, `tracert example.com`, `traceroute example.com`, `netstat -ano`, `ss -tulpn`)
+5. Określ pytanie i zakres przed rejestracją pakietów. (Wireshark, `tcpdump`)
+
+Trzeci skok nie odpowiada, lecz czwarty i cel odpowiadają. Ruch z tego śladu był przekazywany dalej. Routery czasem ograniczają odpowiedzi ICMP. Przetestuj usługę przed zgłoszeniem awarii. [RFC 1812](https://www.rfc-editor.org/rfc/rfc1812.html#section-4.3.2.8)
+
+[Microsoft nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) · [Microsoft netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat)
+
 ______
 
 ## Podsumowanie

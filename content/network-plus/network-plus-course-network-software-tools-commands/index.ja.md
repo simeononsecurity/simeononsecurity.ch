@@ -128,6 +128,18 @@ ______
 
 ネットワークソフトウェアツールやコマンドラインユーティリティには、豊富なドキュメントやトレーニングリソースが用意されていることが多いです。これらのリソースを活用して、使用するツールの機能や能力に慣れてください。CompTIA Network+試験の受験者は、公式のCompTIA Network+試験目標や学習資料を参照して、ネットワークツールとコマンドの詳細な内容を学ぶことができます。
 
+## サービス障害を診断する手順
+
+1. インターフェースの状態と割り当てアドレスを確認します。 (`ipconfig /all`, `ip addr`)
+2. ゲートウェイと許可されたIP宛先を試験します。 (`ping <gateway-address>`, `ping <approved-test-address>`)
+3. 既知のリゾルバーに名前を問い合わせ、DNS回答を期待値と照合します。 (`nslookup example.com`, `dig example.com`)
+4. 経路を追跡し、ローカルポートで待ち受けるプロセスを確認します。 (`route`, `ip route`, `tracert example.com`, `traceroute example.com`, `netstat -ano`, `ss -tulpn`)
+5. キャプチャ前に調べる項目と対象範囲を決めます。 (Wireshark, `tcpdump`)
+
+第3ホップは応答せず、第4ホップと宛先には応答があります。この記録では転送が続きました。一部のルーターはICMP応答を制限します。障害と判断する前にサービスを試験します。 [RFC 1812](https://www.rfc-editor.org/rfc/rfc1812.html#section-4.3.2.8)
+
+[Microsoft nslookup](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) · [Microsoft netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat)
+
 ______
 
 ## 結論
