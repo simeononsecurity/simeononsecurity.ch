@@ -1,9 +1,10 @@
 ---
 title: "Linux+ XK0-006 Security"
 date: 2025-01-01
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Master Linux security for the CompTIA Linux+ XK0-006 exam. Learn permissions, special bits, ACLs, sudo, PAM, SSH hardening, SELinux, AppArmor, firewalls, auditing, OpenSSL, and gpg with real examples."
+description: "Practice Linux+ XK0-006 security with permission and policy checks, service hardening, audit evidence, and a media sanitization decision."
 genre: ["CompTIA Linux+ Course", "Linux Security", "System Hardening", "Access Control", "SELinux", "Firewall Configuration", "SSH Hardening", "PKI", "Linux Certification", "Cybersecurity"]
 tags: ["CompTIA Linux+", "XK0-006", "Linux security", "file permissions", "chmod", "ACLs", "sudo", "PAM", "SSH", "SELinux", "AppArmor", "firewalld", "nftables", "iptables", "auditd", "OpenSSL", "gpg", "hardening"]
 cover: "/img/cover/comptia-linux-security-file-permissions-access-control.webp"
@@ -390,6 +391,20 @@ A scanner flags an old package version. Record the **CVE identifier** for the vu
 4. **Plan retirement.** File overwrites with **`shred`**, block copies with **`dd`** and destructive write tests with **`badblocks`** provide no general assurance across flash remapping, snapshots or backups. Use the approved media-specific sanitization method. Cryptographic erasure requires prior encryption and control of every recoverable key copy.
 
 *Close the finding only after recording the fixed build, effective service configuration and verification evidence.*
+
+### Decide whether to accept a media sanitization record (3.6)
+
+An organization plans to transfer an SSD out of its custody. The asset record identifies `LAB-SSD-A`, whose contents also appear in a retained VM snapshot. The policy requires an approved purge process for the device and a separate disposition for the snapshot. Review the supplied records. No media commands are needed for this exercise.
+
+| Supplied record | What the record supports | Disposition |
+|---|---|---|
+| `shred` completed on a file in the VM | The guest reported a file overwrite. The snapshot might still contain an older copy. | Keep the snapshot disposition open. |
+| `badblocks -w` reported no errors | A destructive write-mode diagnostic completed. | A passing diagnostic supplies no evidence of an approved purge. |
+| The `dd if=/dev/urandom` job completed writing its target | The program reported a write to its addressed target. The output supplies no check of SSD remapped areas or the retained snapshot. | Ask for the approved method for this device and its completion evidence. |
+| Cryptographic erasure record, with a recoverable backup of the media encryption key | The retained key copy leaves a recovery path for encrypted data. | Keep the device disposition open. Review key recovery and encryption coverage with the custodian. |
+| A purge certificate lists `LAB-SSD-B` | The certificate identifies a different device. | Reconcile the physical asset and certificate before transfer. |
+
+**Expected decision.** Keep `LAB-SSD-A` in custody. To close the device record, match its serial number to the approved technique and verify successful completion without unresolved errors. Then have the responsible reviewer validate whether the method and result satisfy the required confidentiality level. Track the snapshot separately until its disposition is authorized and evidenced. [NIST media sanitization guidance, sections 4.5.1 and 4.5.2 and Appendix C](https://csrc.nist.gov/pubs/sp/800/88/r2/final) · [GNU shred manual](https://www.gnu.org/software/coreutils/manual/html_node/shred-invocation.html) · [badblocks manual](https://man7.org/linux/man-pages/man8/badblocks.8.html)
 
 ## Verify the Effective Rule, Policy and Audit Trail (3.2 to 3.4 and 3.6)
 
