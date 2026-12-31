@@ -1,9 +1,10 @@
 ---
-title: "Netzwerk-Plus-Kurs: Erforschung drahtloser Standards und Technologien"
+title: "CompTIA Network+ N10-009: WLAN-Standards und Kanalplanung"
 date: 2023-07-11
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Lernen Sie die verschiedenen 802.11-Standards, Frequenzen, Reichweiten und Verschlüsselungen in drahtlosen Netzwerken kennen, um sich auf die Network+-Zertifizierungsprüfung von CompTIA vorzubereiten."
+description: "Vergleiche WLAN-Standards, PHY-Datenraten und Durchsatz. Plane Funkkanäle und beurteile Roaming anhand von Messwerten für N10-009."
 genre: ["Technologie", "Vernetzung", "Drahtlose Vernetzung", "Zertifizierungsprüfung", "CompTIA Network+", "IT-Ausbildung", "IT-Zertifizierung", "Drahtlose Normen", "Drahtlose Technologien", "Informationstechnologie"]
 tags: ["CompTIA Netzwerk Plus", "Network+ Zertifizierungsprüfung", "Drahtlose Normen", "Drahtlose Technologien", "802.11a", "802.11b", "802.11g", "802.11n", "802.11ac", "802.11ax", "Wi-Fi 4", "Wi-Fi 5", "Wi-Fi 6", "Frequenzen", "Range", "Channel Bonding", "Antennenarten", "Verschlüsselungsstandards", "SSID-Konfigurationen", "Drahtlose Vernetzung", "Prüfung zum drahtlosen Netzwerk", "Schulung zum drahtlosen Netzwerk", "Zertifizierung für drahtlose Netzwerke", "Drahtlose Netzwerktechnologie", "Sicherheit drahtloser Netzwerke", "Leistung des drahtlosen Netzwerks", "Drahtlose Netzwerkprotokolle", "Konfiguration des drahtlosen Netzwerks", "Fehlerbehebung bei drahtlosen Netzwerken", "Bewährte Praktiken für drahtlose Netzwerke"]
 cover: "/img/cover/A_cartoon_illustration_showcasing_different_wi.webp"
@@ -22,14 +23,17 @@ ______
 Die 802.11-Standards, gemeinhin als Wi-Fi bekannt, definieren die Spezifikationen für drahtlose lokale Netzwerke (WLANs).
 Im Folgenden werden einige der am weitesten verbreiteten 802.11-Standards näher erläutert:
 
-| Standard | Einführungsjahr | Frequenzbereich | Maximale Datenrate |
-|-----------|-------------------|-----------------|-------------------|
-| 802.11a | 1999 | 5GHz | 54 Mbps |
-| 802.11b | 1999 | 2,4GHz | 11 Mbps |
+| Standard | Jahr | Frequenzband | Maximale PHY-Datenrate |
+| --- | --- | --- | --- |
+| 802.11a | 1999 | 5 GHz | 54 Mbit/s |
+| 802.11b | 1999 | 2,4 GHz | 11 Mbit/s |
 | 802.11g | 2003 | 2,4 GHz | 54 Mbit/s |
-| 802.11n | 2009 | 2,4GHz/5GHz | Bis zu 600 Mbit/s |
-| 802.11ac | 2014 | 5GHz | Bis zu 6,77 Gbps |
-| 802.11ax | 2019 | 2,4GHz/5GHz | Bis zu 9,6 Gbit/s |
+| 802.11n | 2009 | 2,4 GHz / 5 GHz | Bis zu 600 Mbit/s |
+| 802.11ac | 2013 | 5 GHz | Bis zu 6,93 Gbit/s |
+| 802.11ax (Wi-Fi 6) | 2019 (Zertifizierung) | 2,4 GHz / 5 GHz | Bis zu 9,6 Gbit/s |
+| 802.11ax (Wi-Fi 6E) | 2021 (Zertifizierung) | 6 GHz (Erweiterung) | Bis zu 9,6 Gbit/s |
+
+IEEE veröffentlichte [802.11ac 2013](https://ieeexplore.ieee.org/document/7797535/) und [802.11ax 2021](https://standards.ieee.org/ieee/802.11ax/7180/). Die letzten beiden Tabellenzeilen nennen den Start der [Wi-Fi-6-Zertifizierung](https://www.wi-fi.org/news-events/newsroom/wi-fi-certified-6-delivers-new-wi-fi-era) und der [Wi-Fi-6E-Zertifizierung](https://www.wi-fi.org/news-events/newsroom/wi-fi-alliance-delivers-wi-fi-6e-certification-program). Wi-Fi 6E erweitert 802.11ax auf 6 GHz. Prüfe örtliche Vorgaben und den Gerätesupport vor der Aktivierung. Die Tabelle nennt Obergrenzen der physikalischen Schicht. Ein 802.11ac-Client mit einem räumlichen Datenstrom erreicht bei 80 MHz unter idealen Bedingungen knapp 433 Mbit/s, selbst an einem Zugangspunkt mit acht Datenströmen. Bei 160 MHz und acht Datenströmen liegt das theoretische Maximum bei 6,93 Gbit/s. Vergleiche die ausgehandelte Datenrate mit dem gemessenen Anwendungsdurchsatz. Notiere Kanalbreite, Datenströme, Störungen und Auslastung. [Datentabelle zu 802.11ac](https://www.qualcomm.com/content/dam/qcomm-martech/dm-assets/documents/Research_IEEE802.11ac_The_Next_Evolution_of_Wi_Fi.v2.20120511.pdf)
 
 ______
 

@@ -1,9 +1,10 @@
 ---
-title: "Cours Réseau Plus : Exploration des normes et technologies sans fil"
+title: "CompTIA Network+ N10-009 : normes Wi-Fi et planification des canaux"
 date: 2023-07-11
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Découvrez les différentes normes 802.11, les fréquences, la portée et le cryptage des réseaux sans fil pour vous préparer à l'examen de certification Network+ de CompTIA."
+description: "Comparez les normes Wi-Fi, les débits PHY et le débit mesuré. Planifiez les canaux et évaluez l’itinérance à partir de mesures pour N10-009."
 genre: ["Technologie", "Mise en réseau", "Réseau sans fil", "Examen de certification", "CompTIA Network+", "Formation informatique", "Certification informatique", "Normes sans fil", "Technologies sans fil", "Technologie de l'information"]
 tags: ["CompTIA Network Plus", "Examen de certification Network+", "Normes sans fil", "Technologies sans fil", "802.11a", "802.11b", "802.11g", "802.11n", "802.11ac", "802.11ax", "Wi-Fi 4", "Wi-Fi 5", "Wi-Fi 6", "Fréquences", "Range", "Collage des canaux", "Types d'antennes", "Normes de cryptage", "Configurations SSID", "Réseau sans fil", "Examen sur les réseaux sans fil", "Formation sur les réseaux sans fil", "Certification des réseaux sans fil", "Technologie des réseaux sans fil", "Sécurité des réseaux sans fil", "Performance des réseaux sans fil", "Protocoles de réseaux sans fil", "Configuration du réseau sans fil", "Dépannage des réseaux sans fil", "Meilleures pratiques pour les réseaux sans fil"]
 cover: "/img/cover/A_cartoon_illustration_showcasing_different_wi.webp"
@@ -22,14 +23,17 @@ ______
 Les normes 802.11, communément appelées Wi-Fi, définissent les spécifications des réseaux locaux sans fil (WLAN).
 Examinons quelques-unes des normes 802.11 les plus répandues :
 
-| Norme | Année d'introduction | Plage de fréquences | Débit maximal
-|-----------|-------------------|-----------------|-------------------|
-802.11a | 1999 | 5GHz | 54 Mbps | 802.11a | 1999 | 5GHz | 54 Mbps | 802.11b | 1999 | 5GHz | 54 Mbps
-802.11b | 1999 | 2.4GHz | 11 Mbps | 802.11a | 1999 | 5GHz | 54 Mbps | 802.11g | 2003 | 5GHz | 54 Mbps
-802.11g | 2003 | 2.4GHz | 54 Mbps | 802.11b | 1999 | 2.4GHz | 11 Mbps
-802.11n | 2009 | 2.4GHz/5GHz | Jusqu'à 600 Mbps | 802.11ac | 2014 | Jusqu'à 600 Mbps | 802.11ac | 2014 | Jusqu'à 600 Mbps
-802.11ac | 2014 | 5GHz | Jusqu'à 6,77 Gbps | 802.11ac | 2014 | 5GHz | Jusqu'à 6,77 Gbps | 802.11ax | 2019
-802.11ax | 2019 | 2.4GHz/5GHz | Jusqu'à 9.6 Gbps | 802.11n | 2009 | 2.4GHz/5GHz | Jusqu'à 600 Mbps
+| Norme | Année | Bande de fréquences | Débit physique maximal (PHY) |
+| --- | --- | --- | --- |
+| 802.11a | 1999 | 5 GHz | 54 Mbit/s |
+| 802.11b | 1999 | 2,4 GHz | 11 Mbit/s |
+| 802.11g | 2003 | 2,4 GHz | 54 Mbit/s |
+| 802.11n | 2009 | 2,4 GHz / 5 GHz | Jusqu’à 600 Mbit/s |
+| 802.11ac | 2013 | 5 GHz | Jusqu’à 6,93 Gbit/s |
+| 802.11ax (Wi-Fi 6) | 2019 (certification) | 2,4 GHz / 5 GHz | Jusqu’à 9,6 Gbit/s |
+| 802.11ax (Wi-Fi 6E) | 2021 (certification) | 6 GHz (extension) | Jusqu’à 9,6 Gbit/s |
+
+L’IEEE a publié [802.11ac en 2013](https://ieeexplore.ieee.org/document/7797535/) et [802.11ax en 2021](https://standards.ieee.org/ieee/802.11ax/7180/). Les deux dernières dates du tableau marquent le lancement des [certifications Wi-Fi 6](https://www.wi-fi.org/news-events/newsroom/wi-fi-certified-6-delivers-new-wi-fi-era) et [Wi-Fi 6E](https://www.wi-fi.org/news-events/newsroom/wi-fi-alliance-delivers-wi-fi-6e-certification-program). Le Wi-Fi 6E étend 802.11ax à la bande des 6 GHz. Vérifiez la réglementation locale et la compatibilité des appareils avant d’activer cette bande. Le tableau indique les plafonds de la couche physique. Avec un canal de 80 MHz et un seul flux spatial, un client 802.11ac atteint environ 433 Mbit/s au niveau physique dans des conditions idéales, même si le point d’accès gère huit flux. Le maximum théorique de 6,93 Gbit/s demande huit flux et 160 MHz. Comparez le débit négocié au débit applicatif mesuré. Relevez la largeur, les flux, les interférences et la charge. [Tableau des débits 802.11ac](https://www.qualcomm.com/content/dam/qcomm-martech/dm-assets/documents/Research_IEEE802.11ac_The_Next_Evolution_of_Wi_Fi.v2.20120511.pdf)
 
 ______
 

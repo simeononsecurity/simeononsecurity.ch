@@ -1,9 +1,10 @@
 ---
-title: "Curso Network Plus: Exploración de normas y tecnologías inalámbricas"
+title: "CompTIA Network+ N10-009: estándares inalámbricos y planificación de canales"
 date: 2023-07-11
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Descubra los diferentes estándares 802.11, frecuencias, alcance y cifrado en redes inalámbricas para prepararse para el examen de certificación Network+ de CompTIA."
+description: "Compara los estándares Wi-Fi, las tasas PHY y el rendimiento. Planifica canales y evalúa la itinerancia con mediciones para N10-009."
 genre: ["Tecnología", "Red", "Redes inalámbricas", "Examen de certificación", "CompTIA Network+", "Formación en TI", "Certificación informática", "Normas inalámbricas", "Tecnologías inalámbricas", "Tecnologías de la información"]
 tags: ["CompTIA Network Plus", "Examen de certificación Network", "Normas inalámbricas", "Tecnologías inalámbricas", "802.11a", "802.11b", "802.11g", "802.11n", "802.11ac", "802.11ax", "Wi-Fi 4", "Wi-Fi 5", "Wi-Fi 6", "Frecuencias", "Gama", "Vinculación de canales", "Tipos de antena", "Normas de cifrado", "Configuraciones SSID", "Redes inalámbricas", "Examen de redes inalámbricas", "Formación sobre redes inalámbricas", "Certificación de redes inalámbricas", "Tecnología de redes inalámbricas", "Seguridad de redes inalámbricas", "Rendimiento de la red inalámbrica", "Protocolos de redes inalámbricas", "Configuración de la red inalámbrica", "Resolución de problemas de redes inalámbricas", "Buenas prácticas para redes inalámbricas"]
 cover: "/img/cover/A_cartoon_illustration_showcasing_different_wi.webp"
@@ -22,14 +23,17 @@ ______
 Los estándares 802.11, comúnmente conocidos como Wi-Fi, definen las especificaciones de las redes de área local inalámbricas (WLAN).
 Profundicemos en algunos de los estándares 802.11 más extendidos:
 
-| Estándar | Año de introducción | Rango de frecuencias | Velocidad máxima de transmisión de datos |
-|-----------|-------------------|-----------------|-------------------|
-| 802.11a 1999 5GHz 54 Mbps
-| 802.11b 1999 2.4GHz 11 Mbps
-| 802.11g 2003 2,4 GHz 54 Mbps
-| 802.11n 2009 2,4 GHz/5 GHz hasta 600 Mbps
-| 802.11ac 2014 5 GHz Hasta 6,77 Gbps
-| 802.11ax 2019 2,4 GHz/5 GHz Hasta 9,6 Gbps
+| Estándar | Año | Banda de frecuencia | Tasa física máxima (PHY) |
+| --- | --- | --- | --- |
+| 802.11a | 1999 | 5 GHz | 54 Mbit/s |
+| 802.11b | 1999 | 2,4 GHz | 11 Mbit/s |
+| 802.11g | 2003 | 2,4 GHz | 54 Mbit/s |
+| 802.11n | 2009 | 2,4 GHz / 5 GHz | Hasta 600 Mbit/s |
+| 802.11ac | 2013 | 5 GHz | Hasta 6,93 Gbit/s |
+| 802.11ax (Wi-Fi 6) | 2019 (certificación) | 2,4 GHz / 5 GHz | Hasta 9,6 Gbit/s |
+| 802.11ax (Wi-Fi 6E) | 2021 (certificación) | 6 GHz (extensión) | Hasta 9,6 Gbit/s |
+
+IEEE publicó [802.11ac en 2013](https://ieeexplore.ieee.org/document/7797535/) y [802.11ax en 2021](https://standards.ieee.org/ieee/802.11ax/7180/). Los dos últimos años de la tabla indican el inicio de la [certificación Wi-Fi 6](https://www.wi-fi.org/news-events/newsroom/wi-fi-certified-6-delivers-new-wi-fi-era) y de la [certificación Wi-Fi 6E](https://www.wi-fi.org/news-events/newsroom/wi-fi-alliance-delivers-wi-fi-6e-certification-program). Wi-Fi 6E amplía 802.11ax a la banda de 6 GHz. Comprueba las reglas locales y la compatibilidad de los equipos antes de habilitarla. Las tasas de la tabla son máximos de la capa física. En un canal de 80 MHz, un cliente 802.11ac con un flujo espacial alcanza unos 433 Mbit/s PHY en condiciones ideales, incluso si el punto de acceso admite ocho flujos. El máximo teórico es de 6,93 Gbit/s con ocho flujos y 160 MHz. Compara la tasa negociada con el rendimiento de la aplicación y anota el ancho de canal, los flujos, las interferencias y la carga. [Tasas de 802.11ac](https://www.qualcomm.com/content/dam/qcomm-martech/dm-assets/documents/Research_IEEE802.11ac_The_Next_Evolution_of_Wi_Fi.v2.20120511.pdf)
 
 ______
 

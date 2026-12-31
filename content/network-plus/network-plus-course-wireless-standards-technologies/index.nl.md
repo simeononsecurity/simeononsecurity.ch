@@ -1,9 +1,10 @@
 ---
-title: "Netwerk Plus Cursus: Verkennen van draadloze standaarden en technologieën"
+title: "CompTIA Network+ N10-009: wifi-standaarden en kanaalplanning"
 date: 2023-07-11
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Ontdek de verschillende 802.11 standaarden, frequenties, bereik en encryptie in draadloze netwerken ter voorbereiding op het CompTIA Network+ certificeringsexamen."
+description: "Vergelijk wifi-standaarden, PHY-snelheden en gemeten doorvoer. Plan kanalen en beoordeel roaming met meetgegevens voor N10-009."
 genre: ["Technologie", "Netwerken", "Draadloze netwerken", "Certificeringsexamen", "CompTIA Netwerk+", "IT-opleiding", "IT-certificering", "Draadloze standaarden", "Draadloze technologieën", "Informatie Technologie"]
 tags: ["CompTIA Netwerk Plus", "Netwerk+ Certificeringsexamen", "Draadloze standaarden", "Draadloze technologieën", "802.11a", "802.11b", "802.11g", "802.11n", "802.11ac", "802.11ax", "Wi-Fi 4", "Wi-Fi 5", "Wi-Fi 6", "Frequenties", "Bereik", "Kanaalverbinding", "Typen antennes", "Encryptienormen", "SSID-configuraties", "Draadloze netwerken", "Examen draadloos netwerk", "Draadloze netwerk training", "Certificering draadloos netwerk", "Draadloze netwerktechnologie", "Draadloze netwerkbeveiliging", "Draadloze netwerkprestaties", "Protocollen voor draadloze netwerken", "Configuratie draadloos netwerk", "Problemen met draadloze netwerken oplossen", "Beste praktijken voor draadloze netwerken"]
 cover: "/img/cover/A_cartoon_illustration_showcasing_different_wi.webp"
@@ -22,14 +23,17 @@ ______
 De 802.11 standaarden, beter bekend als Wi-Fi, definiëren de specificaties voor draadloze lokale netwerken (WLAN's).
 Laten we eens kijken naar enkele van de meest voorkomende 802.11 standaarden:
 
-| Standaard | Jaar van introductie | Frequentiebereik | Maximale Gegevenssnelheid |
-|-----------|-------------------|-----------------|-------------------|
-| 802.11a | 1999 | 5GHz | 54 Mbps |
-| 802.11b | 1999 | 2,4GHz | 11 Mbps |
-| 802.11g | 2003 | 2,4GHz | 54 Mbps |
-| 802.11n | 2009 | 2,4GHz/5GHz | Tot 600 Mbps |
-| 802.11ac | 2014 | 5GHz | Tot 6,77 Gbps |
-| 802.11ax | 2019 | 2,4GHz/5GHz | Tot 9,6 Gbps |
+| Standaard | Jaar | Frequentieband | Maximale snelheid van de fysieke laag (PHY) |
+| --- | --- | --- | --- |
+| 802.11a | 1999 | 5 GHz | 54 Mbit/s |
+| 802.11b | 1999 | 2,4 GHz | 11 Mbit/s |
+| 802.11g | 2003 | 2,4 GHz | 54 Mbit/s |
+| 802.11n | 2009 | 2,4 GHz / 5 GHz | Tot 600 Mbit/s |
+| 802.11ac | 2013 | 5 GHz | Tot 6,93 Gbit/s |
+| 802.11ax (Wi-Fi 6) | 2019 (certificering) | 2,4 GHz / 5 GHz | Tot 9,6 Gbit/s |
+| 802.11ax (Wi-Fi 6E) | 2021 (certificering) | 6 GHz (uitbreiding) | Tot 9,6 Gbit/s |
+
+IEEE publiceerde [802.11ac in 2013](https://ieeexplore.ieee.org/document/7797535/) en [802.11ax in 2021](https://standards.ieee.org/ieee/802.11ax/7180/). De laatste twee jaartallen verwijzen naar de start van [Wi-Fi 6-certificering](https://www.wi-fi.org/news-events/newsroom/wi-fi-certified-6-delivers-new-wi-fi-era) en [Wi-Fi 6E-certificering](https://www.wi-fi.org/news-events/newsroom/wi-fi-alliance-delivers-wi-fi-6e-certification-program). Wi-Fi 6E breidt 802.11ax uit naar 6 GHz. Controleer lokale regels en apparaatondersteuning voordat je de band inschakelt. De tabel toont maxima van de fysieke laag. Op 80 MHz haalt een 802.11ac-client met één ruimtelijke stroom onder ideale omstandigheden ongeveer 433 Mbit/s PHY, zelfs bij een toegangspunt met acht stromen. Het theoretische maximum van 6,93 Gbit/s vereist 160 MHz en acht stromen. Vergelijk de onderhandelde snelheid met de gemeten doorvoer van de toepassing en noteer breedte, stromen, interferentie en belasting. [Snelheidstabel voor 802.11ac](https://www.qualcomm.com/content/dam/qcomm-martech/dm-assets/documents/Research_IEEE802.11ac_The_Next_Evolution_of_Wi_Fi.v2.20120511.pdf)
 
 ______
 

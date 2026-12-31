@@ -1,9 +1,10 @@
 ---
-title: "Corso Network Plus: Esplorazione degli standard e delle tecnologie wireless"
+title: "CompTIA Network+ N10-009: standard Wi-Fi e pianificazione dei canali"
 date: 2023-07-11
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Scoprite i diversi standard 802.11, le frequenze, la portata e la crittografia delle reti wireless per prepararvi all'esame di certificazione Network+ di CompTIA."
+description: "Confronta standard Wi-Fi, velocità PHY e traffico effettivo. Pianifica i canali e valuta il roaming con misurazioni per N10-009."
 genre: ["Tecnologia", "Collegamento in rete", "Rete wireless", "Esame di certificazione", "CompTIA Network+", "Formazione IT", "Certificazione IT", "Standard wireless", "Tecnologie wireless", "Tecnologia dell'informazione"]
 tags: ["Rete CompTIA Plus", "Esame di certificazione Network+", "Standard wireless", "Tecnologie wireless", "802.11a", "802.11b", "802.11g", "802.11n", "802.11ac", "802.11ax", "Wi-Fi 4", "Wi-Fi 5", "Wi-Fi 6", "Frequenze", "Gamma", "Legame dei canali", "Tipi di antenna", "Standard di crittografia", "Configurazioni SSID", "Rete wireless", "Esame di rete wireless", "Formazione sulle reti wireless", "Certificazione di rete wireless", "Tecnologia di rete wireless", "Sicurezza delle reti wireless", "Prestazioni della rete wireless", "Protocolli di rete wireless", "Configurazione della rete wireless", "Risoluzione dei problemi della rete wireless", "Migliori pratiche per le reti wireless"]
 cover: "/img/cover/A_cartoon_illustration_showcasing_different_wi.webp"
@@ -22,14 +23,17 @@ ______
 Gli standard 802.11, comunemente noti come Wi-Fi, definiscono le specifiche per le reti locali wireless (WLAN).
 Approfondiamo alcuni degli standard 802.11 più diffusi:
 
-| Standard | Anno di introduzione | Intervallo di frequenza | Velocità massima di trasmissione dei dati
-|-----------|-------------------|-----------------|-------------------|
-| 802.11a | 1999 | 5GHz | 54 Mbps |
-| 802.11b | 1999 | 2.4GHz | 11 Mbps |
-| 802.11g | 2003 | 2,4GHz | 54 Mbps |
-| 802.11n | 2009 | 2,4GHz/5GHz | Fino a 600 Mbps |
-| 802.11ac | 2014 | 5GHz | Fino a 6,77 Gbps |
-| 802.11ax | 2019 | 2,4GHz/5GHz | Fino a 9,6 Gbps |
+| Standard | Anno | Banda di frequenza | Velocità massima al livello fisico (PHY) |
+| --- | --- | --- | --- |
+| 802.11a | 1999 | 5 GHz | 54 Mbit/s |
+| 802.11b | 1999 | 2,4 GHz | 11 Mbit/s |
+| 802.11g | 2003 | 2,4 GHz | 54 Mbit/s |
+| 802.11n | 2009 | 2,4 GHz / 5 GHz | Fino a 600 Mbit/s |
+| 802.11ac | 2013 | 5 GHz | Fino a 6,93 Gbit/s |
+| 802.11ax (Wi-Fi 6) | 2019 (certificazione) | 2,4 GHz / 5 GHz | Fino a 9,6 Gbit/s |
+| 802.11ax (Wi-Fi 6E) | 2021 (certificazione) | 6 GHz (estensione) | Fino a 9,6 Gbit/s |
+
+IEEE ha pubblicato [802.11ac nel 2013](https://ieeexplore.ieee.org/document/7797535/) e [802.11ax nel 2021](https://standards.ieee.org/ieee/802.11ax/7180/). Le ultime due date indicano l’avvio delle certificazioni [Wi-Fi 6](https://www.wi-fi.org/news-events/newsroom/wi-fi-certified-6-delivers-new-wi-fi-era) e [Wi-Fi 6E](https://www.wi-fi.org/news-events/newsroom/wi-fi-alliance-delivers-wi-fi-6e-certification-program). Wi-Fi 6E estende 802.11ax a 6 GHz. Verifica le norme locali e la compatibilità dei dispositivi prima di attivare la banda. La tabella riporta i limiti del livello fisico. Con un canale da 80 MHz e un solo flusso spaziale, un client 802.11ac raggiunge circa 433 Mbit/s PHY in condizioni ideali, anche su un access point a otto flussi. Il limite teorico di 6,93 Gbit/s richiede otto flussi e 160 MHz. Confronta la velocità negoziata con il traffico applicativo misurato e annota larghezza, flussi, interferenze e carico. [Velocità di 802.11ac](https://www.qualcomm.com/content/dam/qcomm-martech/dm-assets/documents/Research_IEEE802.11ac_The_Next_Evolution_of_Wi_Fi.v2.20120511.pdf)
 
 ______
 

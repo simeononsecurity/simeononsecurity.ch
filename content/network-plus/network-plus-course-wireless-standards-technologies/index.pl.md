@@ -1,9 +1,10 @@
 ---
-title: "Kurs Network Plus: Odkrywanie standardów i technologii bezprzewodowych"
+title: "CompTIA Network+ N10-009: standardy Wi-Fi i planowanie kanałów"
 date: 2023-07-11
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Odkryj różne standardy 802.11, częstotliwości, zasięg i szyfrowanie w sieciach bezprzewodowych, aby przygotować się do egzaminu certyfikacyjnego CompTIA Network+."
+description: "Porównaj standardy Wi-Fi, szybkość PHY i zmierzoną przepustowość. Zaplanuj kanały i oceń roaming na podstawie pomiarów do N10-009."
 genre: ["Technologia", "Tworzenie sieci", "Sieć bezprzewodowa", "Egzamin certyfikacyjny", "CompTIA Network+", "Szkolenie IT", "Certyfikacja IT", "Standardy bezprzewodowe", "Technologie bezprzewodowe", "Technologia informacyjna"]
 tags: ["CompTIA Network Plus", "Egzamin certyfikacyjny Network+", "Standardy bezprzewodowe", "Technologie bezprzewodowe", "802.11a", "802.11b", "802.11g", "802.11n", "802.11ac", "802.11ax", "Wi-Fi 4", "Wi-Fi 5", "Wi-Fi 6", "Częstotliwości", "Zasięg", "Łączenie kanałów", "Typy anten", "Standardy szyfrowania", "Konfiguracje SSID", "Sieć bezprzewodowa", "Egzamin z sieci bezprzewodowej", "Szkolenie w zakresie sieci bezprzewodowych", "Certyfikacja sieci bezprzewodowej", "Technologia sieci bezprzewodowej", "Bezpieczeństwo sieci bezprzewodowej", "Wydajność sieci bezprzewodowej", "Protokoły sieci bezprzewodowych", "Konfiguracja sieci bezprzewodowej", "Rozwiązywanie problemów z siecią bezprzewodową", "Najlepsze praktyki dotyczące sieci bezprzewodowych"]
 cover: "/img/cover/A_cartoon_illustration_showcasing_different_wi.webp"
@@ -22,14 +23,17 @@ ______
 Standardy 802.11, powszechnie znane jako Wi-Fi, definiują specyfikacje bezprzewodowych sieci lokalnych (WLAN).
 Przyjrzyjmy się niektórym z najbardziej rozpowszechnionych standardów 802.11:
 
-| Standard | Rok wprowadzenia | Zakres częstotliwości | Maksymalna szybkość transmisji danych |
-|-----------|-------------------|-----------------|-------------------|
-| 802.11a | 1999 | 5GHz | 54 Mbps |
-| 802.11b | 1999 | 2.4GHz | 11 Mbps |
-| 802.11g | 2003 | 2.4GHz | 54 Mbps |
-| 802.11n | 2009 | 2.4GHz/5GHz | Do 600 Mbps |
-| 802.11ac | 2014 | 5GHz | Do 6.77 Gbps |
-| 802.11ax | 2019 | 2.4GHz/5GHz | Do 9.6 Gbps |
+| Standard | Rok | Pasmo częstotliwości | Maksymalna szybkość warstwy fizycznej (PHY) |
+| --- | --- | --- | --- |
+| 802.11a | 1999 | 5 GHz | 54 Mb/s |
+| 802.11b | 1999 | 2,4 GHz | 11 Mb/s |
+| 802.11g | 2003 | 2,4 GHz | 54 Mb/s |
+| 802.11n | 2009 | 2,4 GHz / 5 GHz | Do 600 Mb/s |
+| 802.11ac | 2013 | 5 GHz | Do 6,93 Gb/s |
+| 802.11ax (Wi-Fi 6) | 2019 (certyfikacja) | 2,4 GHz / 5 GHz | Do 9,6 Gb/s |
+| 802.11ax (Wi-Fi 6E) | 2021 (certyfikacja) | 6 GHz (rozszerzenie) | Do 9,6 Gb/s |
+
+IEEE opublikowało [802.11ac w 2013 r.](https://ieeexplore.ieee.org/document/7797535/) i [802.11ax w 2021 r.](https://standards.ieee.org/ieee/802.11ax/7180/). Dwa ostatnie lata w tabeli oznaczają rozpoczęcie certyfikacji [Wi-Fi 6](https://www.wi-fi.org/news-events/newsroom/wi-fi-certified-6-delivers-new-wi-fi-era) i [Wi-Fi 6E](https://www.wi-fi.org/news-events/newsroom/wi-fi-alliance-delivers-wi-fi-6e-certification-program). Wi-Fi 6E rozszerza 802.11ax na pasmo 6 GHz. Przed włączeniem pasma sprawdź lokalne przepisy i obsługę przez sprzęt. Tabela pokazuje granice warstwy fizycznej. W idealnych warunkach klient 802.11ac z jednym strumieniem przestrzennym osiąga około 433 Mb/s PHY na kanale 80 MHz, nawet jeśli punkt dostępowy obsługuje osiem strumieni. Do teoretycznego maksimum 6,93 Gb/s potrzeba ośmiu strumieni i 160 MHz. Porównaj wynegocjowaną szybkość z pomiarem przepustowości aplikacji. Zapisz szerokość kanału, liczbę strumieni, zakłócenia i obciążenie. [Tabela szybkości 802.11ac](https://www.qualcomm.com/content/dam/qcomm-martech/dm-assets/documents/Research_IEEE802.11ac_The_Next_Evolution_of_Wi_Fi.v2.20120511.pdf)
 
 ______
 

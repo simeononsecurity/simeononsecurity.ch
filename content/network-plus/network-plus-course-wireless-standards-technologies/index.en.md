@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009: Wireless Standards"
+title: "CompTIA Network+ N10-009: Wireless Standards and Channel Planning"
 date: 2023-07-11
 toc: true
 draft: false
-description: "Compare N10-009 wireless standards, bands, channels, security, antennas, roaming, and survey evidence through a measured RF planning exercise."
-lastmod: 2026-10-21
+description: "Compare Wi-Fi standards, PHY rates and measured throughput. Plan RF channels and verify roaming with the N10-009 lab evidence."
+lastmod: 2026-12-31
 genre: ["CompTIA Network+", "N10-009", "Networking", "Certification Course"]
 tags: ["CompTIA Network+", "N10-009", "Wireless Standards", "network lab", "network troubleshooting", "exam prep"]
 cover: "/img/cover/A_cartoon_illustration_showcasing_different_wi.webp"
@@ -23,17 +23,17 @@ ______
 The 802.11 standards, commonly known as Wi-Fi, define the specifications for wireless local area networks (WLANs). 
 Let's delve into some of the most prevalent 802.11 standards:
 
-| Standard  | Introduction Year | Frequency Range | Maximum Data Rate |
-|-----------|-------------------|-----------------|-------------------|
-| 802.11a   | 1999              | 5GHz            | 54 Mbps           |
-| 802.11b   | 1999              | 2.4GHz          | 11 Mbps           |
-| 802.11g   | 2003              | 2.4GHz          | 54 Mbps           |
-| 802.11n   | 2009              | 2.4GHz/5GHz     | Up to 600 Mbps    |
-| 802.11ac  | 2014              | 5GHz            | Up to 6.77 Gbps   |
-| 802.11ax (Wi-Fi 6) | 2019        | 2.4GHz/5GHz     | Up to 9.6 Gbps    |
-| 802.11ax (Wi-Fi 6E) | 2021       | 6GHz            | Up to 9.6 Gbps across supported bands |
+| Standard | Milestone year | Frequency band | Maximum PHY data rate |
+| --- | --- | --- | --- |
+| 802.11a | 1999 | 5 GHz | 54 Mbps |
+| 802.11b | 1999 | 2.4 GHz | 11 Mbps |
+| 802.11g | 2003 | 2.4 GHz | 54 Mbps |
+| 802.11n | 2009 | 2.4 GHz / 5 GHz | Up to 600 Mbps |
+| 802.11ac | 2013 | 5 GHz | Up to 6.93 Gbps |
+| 802.11ax (Wi-Fi 6) | 2019 (certification) | 2.4 GHz / 5 GHz | Up to 9.6 Gbps |
+| 802.11ax (Wi-Fi 6E) | 2021 (certification) | 6 GHz (extension) | Up to 9.6 Gbps |
 
-These rates are theoretical PHY ceilings. Real throughput depends on channel width, signal quality, client capability, interference, and network load. Wi-Fi 6E extends 802.11ax into the 6 GHz band. It is not a new 802.11 amendment. Check local rules and device support before enabling 6 GHz.
+IEEE published [802.11ac in 2013](https://ieeexplore.ieee.org/document/7797535/) and [802.11ax in 2021](https://standards.ieee.org/ieee/802.11ax/7180/). The 2019 and 2021 milestones in the last two rows are the launches of [Wi-Fi 6 certification](https://www.wi-fi.org/news-events/newsroom/wi-fi-certified-6-delivers-new-wi-fi-era) and [Wi-Fi 6E certification](https://www.wi-fi.org/news-events/newsroom/wi-fi-alliance-delivers-wi-fi-6e-certification-program). Wi-Fi 6E extends 802.11ax into 6 GHz. Check local rules and device support before enabling the band. The rates above are physical-layer ceilings. At 80 MHz, a one-stream 802.11ac client peaks at about 433 Mbps PHY under ideal conditions, even when the AP supports eight streams. At 160 MHz with eight streams the theoretical ceiling is 6.93 Gbps. Compare a negotiated link rate with measured application throughput and record client streams, width, interference and load. [802.11ac rate table](https://www.qualcomm.com/content/dam/qcomm-martech/dm-assets/documents/Research_IEEE802.11ac_The_Next_Evolution_of_Wi_Fi.v2.20120511.pdf)
 
 ______
 

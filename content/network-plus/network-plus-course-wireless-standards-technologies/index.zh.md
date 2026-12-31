@@ -1,9 +1,10 @@
 ---
-title: "Network Plus 课程：探索无线标准和技术"
+title: "CompTIA Network+ N10-009：Wi-Fi 标准与信道规划"
 date: 2023-07-11
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "了解无线网络中不同的 802.11 标准、频率、范围和加密，为参加 CompTIA 的 Network+ 认证考试做好准备。"
+description: "比较 Wi-Fi 标准、PHY 速率和实测吞吐量。根据测量数据规划信道并核查漫游，准备 N10-009 考试。"
 genre: ["技术", "联网", "无线网络", "认证考试", "CompTIA Network+", "IT 培训", "IT 认证", "无线标准", "无线技术", "信息技术"]
 tags: ["CompTIA Network Plus", "Network+ 认证考试", "无线标准", "无线技术", "802.11a", "802.11b", "802.11g", "802.11n", "802.11ac", "802.11ax", "Wi-Fi 4", "Wi-Fi 5", "Wi-Fi 6", "频率", "范围", "通道粘接", "天线类型", "加密标准", "SSID 配置", "无线网络", "无线网络考试", "无线网络培训", "无线网络认证", "无线网络技术", "无线网络安全", "无线网络性能", "无线网络协议", "无线网络配置", "无线网络故障排除", "无线网络最佳实践"]
 cover: "/img/cover/A_cartoon_illustration_showcasing_different_wi.webp"
@@ -22,14 +23,17 @@ ______
 802.11 标准（通常称为 Wi-Fi）定义了无线局域网（WLAN）的规格。
 让我们深入了解一些最普遍的 802.11 标准：
 
-| 标准 | 引入年份 | 频率范围 | 最大数据传输速率 | 802.11 标准。
-|-----------|-------------------|-----------------|-------------------|
-| 802.11a | 1999 | 5GHz | 54 Mbps | 802.11a | 1999 | 5GHz | 54 Mbps | 802.11b
-| 802.11b | 1999 | 2.4GHz | 11 Mbps | | 802.11g | 1999 | 2.4GHz | 11 Mbps | | 802.11a
-| 802.11g | 2003 | 2.4GHz | 54 Mbps
-| 802.11n | 2009 | 2.4GHz/5GHz | 最高 600 Mbps
-| 802.11ac | 2014 | 5GHz | 最高 6.77 Gbps
-| 802.11ax | 2019 | 2.4GHz/5GHz | 高达 9.6 Gbps
+| 标准 | 年份 | 频段 | 最大物理层速率（PHY） |
+| --- | --- | --- | --- |
+| 802.11a | 1999 | 5 GHz | 54 Mbit/s |
+| 802.11b | 1999 | 2.4 GHz | 11 Mbit/s |
+| 802.11g | 2003 | 2.4 GHz | 54 Mbit/s |
+| 802.11n | 2009 | 2.4 GHz / 5 GHz | 最高 600 Mbit/s |
+| 802.11ac | 2013 | 5 GHz | 最高 6.93 Gbit/s |
+| 802.11ax (Wi-Fi 6) | 2019 (认证启动) | 2.4 GHz / 5 GHz | 最高 9.6 Gbit/s |
+| 802.11ax (Wi-Fi 6E) | 2021 (认证启动) | 6 GHz (频段扩展) | 最高 9.6 Gbit/s |
+
+IEEE 在 [2013 年发布 802.11ac](https://ieeexplore.ieee.org/document/7797535/)，在 [2021 年发布 802.11ax](https://standards.ieee.org/ieee/802.11ax/7180/)。表中最后两个年份分别指 [Wi-Fi 6 认证](https://www.wi-fi.org/news-events/newsroom/wi-fi-certified-6-delivers-new-wi-fi-era)与 [Wi-Fi 6E 认证](https://www.wi-fi.org/news-events/newsroom/wi-fi-alliance-delivers-wi-fi-6e-certification-program)启动。Wi-Fi 6E 将 802.11ax 扩展至 6 GHz。启用该频段前，核对当地规定和设备支持情况。表中给出物理层的速率上限。即使接入点支持八条空间流，仅有一条空间流的 802.11ac 客户端在 80 MHz 信道的理想条件下，PHY 速率上限也约为 433 Mbit/s。达到 6.93 Gbit/s 的理论上限需要八条空间流和 160 MHz 信道。比较协商的链路速率与实测的应用吞吐量，并记录信道宽度、空间流数、干扰和负载。[802.11ac 速率表](https://www.qualcomm.com/content/dam/qcomm-martech/dm-assets/documents/Research_IEEE802.11ac_The_Next_Evolution_of_Wi_Fi.v2.20120511.pdf)
 
 ______
 

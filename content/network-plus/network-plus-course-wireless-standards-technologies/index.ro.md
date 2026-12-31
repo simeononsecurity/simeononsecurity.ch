@@ -1,9 +1,10 @@
 ---
-title: "Curs Network Plus: Explorarea standardelor și tehnologiilor wireless"
+title: "CompTIA Network+ N10-009: standarde Wi-Fi și planificarea canalelor"
 date: 2023-07-11
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Descoperiți diferitele standarde 802.11, frecvențele, raza de acțiune și criptarea în rețelele wireless pentru a vă pregăti pentru examenul de certificare Network+ de la CompTIA."
+description: "Compară standardele Wi-Fi, ratele PHY și debitul măsurat. Planifică frecvențele și evaluează trecerea între punctele de acces cu măsurători pentru N10-009."
 genre: ["Tehnologie", "Rețea", "Rețele fără fir", "Examen de certificare", "CompTIA Network+", "Formare IT", "Certificare IT", "Standardele wireless", "Tehnologii fără fir", "Tehnologia informației"]
 tags: ["CompTIA Network Plus", "Network+ Examen de certificare", "Standardele wireless", "Tehnologii fără fir", "802.11a", "802.11b", "802.11g", "802.11n", "802.11ac", "802.11ax", "Wi-Fi 4", "Wi-Fi 5", "Wi-Fi 6", "Frecvențe", "Gama", "Lipirea canalelor", "Tipuri de antene", "Standarde de criptare", "Configurații SSID", "Rețele fără fir", "Examen de rețea fără fir", "Formare în domeniul rețelelor fără fir", "Certificare pentru rețele wireless", "Tehnologia rețelelor fără fir", "Securitatea rețelelor fără fir", "Performanța rețelei wireless", "Protocoale de rețea fără fir", "Configurarea rețelei fără fir", "Depanarea rețelei wireless", "Cele mai bune practici de rețea wireless"]
 cover: "/img/cover/A_cartoon_illustration_showcasing_different_wi.webp"
@@ -22,14 +23,17 @@ ______
 Standardele 802.11, cunoscute sub numele de Wi-Fi, definesc specificațiile pentru rețelele locale fără fir (WLAN).
 Să analizăm câteva dintre cele mai răspândite standarde 802.11:
 
-Standard | Standard | An de introducere | Interval de frecvență | Rata maximă de date |
-|-----------|-------------------|-----------------|-------------------|
-| 802.11a | 1999 | 5GHz | 54 Mbps |
-802.11b | 1999 | 2,4 GHz | 11 Mbps | 802.11b | 1999 | 2,4 GHz | 11 Mbps | 802.11b | 1999 | 2,4 GHz | 11 Mbps
-| 802.11g | 2003 | 2.4GHz | 54 Mbps |
-| 802.11n | 2009 | 2.4GHz/5GHz | Până la 600 Mbps |
-802.11ac | 2014 | 5GHz | Până la 6,77 Gbps | 802.11ac | 2014 | 5GHz | Până la 6,77 Gbps
-802.11ax | 2019 | 2,4GHz/5GHz | Până la 9,6 Gbps | 802.11ax | 2019 | 2,4GHz/5GHz | Până la 9,6 Gbps
+| Standard | An | Bandă de frecvență | Rata maximă la nivel fizic (PHY) |
+| --- | --- | --- | --- |
+| 802.11a | 1999 | 5 GHz | 54 Mbit/s |
+| 802.11b | 1999 | 2,4 GHz | 11 Mbit/s |
+| 802.11g | 2003 | 2,4 GHz | 54 Mbit/s |
+| 802.11n | 2009 | 2,4 GHz / 5 GHz | Până la 600 Mbit/s |
+| 802.11ac | 2013 | 5 GHz | Până la 6,93 Gbit/s |
+| 802.11ax (Wi-Fi 6) | 2019 (certificare) | 2,4 GHz / 5 GHz | Până la 9,6 Gbit/s |
+| 802.11ax (Wi-Fi 6E) | 2021 (certificare) | 6 GHz (extensie) | Până la 9,6 Gbit/s |
+
+IEEE a publicat [802.11ac în 2013](https://ieeexplore.ieee.org/document/7797535/) și [802.11ax în 2021](https://standards.ieee.org/ieee/802.11ax/7180/). Ultimii doi ani din tabel marchează lansarea certificărilor [Wi-Fi 6](https://www.wi-fi.org/news-events/newsroom/wi-fi-certified-6-delivers-new-wi-fi-era) și [Wi-Fi 6E](https://www.wi-fi.org/news-events/newsroom/wi-fi-alliance-delivers-wi-fi-6e-certification-program). Wi-Fi 6E extinde 802.11ax în banda de 6 GHz. Înainte de activare, verifică reglementările locale și compatibilitatea echipamentelor. Tabelul indică limitele stratului fizic. Pe un canal de 80 MHz, un client 802.11ac cu un singur flux spațial atinge aproximativ 433 Mbit/s PHY în condiții ideale, chiar dacă punctul de acces acceptă opt fluxuri. Maximumul teoretic de 6,93 Gbit/s necesită opt fluxuri și 160 MHz. Compară rata negociată cu debitul măsurat la nivel de aplicație și notează lățimea canalului, fluxurile, interferențele și încărcarea. [Tabelul ratelor 802.11ac](https://www.qualcomm.com/content/dam/qcomm-martech/dm-assets/documents/Research_IEEE802.11ac_The_Next_Evolution_of_Wi_Fi.v2.20120511.pdf)
 
 ______
 
