@@ -1,7 +1,7 @@
 ---
 title: "CompTIA SecAI+ (CY0-001): zabezpieczanie systemów AI"
 date: 2025-01-01
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Opanuj zabezpieczanie systemów AI do egzaminu CompTIA SecAI+ CY0-001. Poznaj frameworki modelowania zagrożeń AI, kontrolę modeli i bram, kontrole dostępu, ochronę danych, monitorowanie i audyt oraz obronę przed atakami przeciwstawnymi, takimi jak wstrzykiwanie promptów i zatruwanie modeli."
@@ -100,7 +100,7 @@ Chronisz dane w trzech stanach i ograniczasz ilość wrażliwych danych, które 
 Zmniejszasz też ryzyko związane z samymi danymi, zanim dotrą do modelu:
 
 - **Anonimizacja danych** ma na celu ograniczenie powiązań z osobą. Usunięcie samych bezpośrednich identyfikatorów nie eliminuje ryzyka ponownej identyfikacji. Oceń identyfikatory pośrednie i zamierzony kontekst udostępnienia. Zobacz [NIST IR 8053](https://csrc.nist.gov/Pubs/ir/8053/Final).
-- **Etykiety klasyfikacji danych** oznaczają dane według wrażliwości, aby kontrole stosowały się automatycznie.
+- **Etykiety klasyfikacji danych** wskazują poziom wrażliwości. O tym, dokąd trafiają dane, decydują zasady i mechanizm ich egzekwowania w punkcie kontroli.
 - **Redakcja danych** trwale usuwa wrażliwe treści z rekordu.
 - **Maskowanie danych** ukrywa wrażliwe wartości znakami zastępczymi, zachowując format.
 - **Minimalizacja danych** polega na zbieraniu i przechowywaniu tylko danych ściśle niezbędnych.
@@ -108,6 +108,8 @@ Zmniejszasz też ryzyko związane z samymi danymi, zanim dotrą do modelu:
 *Minimalizacja to najtańsza kontrola. Wrażliwe dane, których nigdy nie zebrałeś, nie mogą wyciec, nie można ich wywnioskować ani ukraść.*
 
 **Sprawdź identyfikatory pośrednie (2.4).** Zgłoszenie pomija nazwisko pracownika, lecz wymienia jedynego kierownika nocnej zmiany w małym oddziale. Współpracownik rozpoznaje autora. Usuń zmianę i oddział, jeśli potrzebujesz tylko kategorii błędu. Oceń pozostałe pola łącznie, zanim uznasz próbkę za anonimową.
+
+**Sprawdź kierowanie danych według klasyfikacji (2.4).** Dwa syntetyczne pliki testowe mają poprawne etykiety, odpowiednio Public (publiczny) i Restricted (ograniczony dostęp). Zasady zezwalają na przesyłanie do zewnętrznego modelu wyłącznie plików Public, lecz dziennik audytu pokazuje, że oba pliki dotarły do modelu. Wstrzymaj przesyłanie tą trasą i sprawdź egzekwowanie zasad przed wnioskowaniem. Po ponownym teście oczekuj jednego wywołania modelu dla Public, zera dla Restricted i wpisu o odmowie na podstawie zasad.
 
 ## Monitorowanie i audyt
 
@@ -139,6 +141,8 @@ Audytujesz też model pod kątem jakości i zgodności:
 *Monitorowanie kosztów to kontrola bezpieczeństwa, nie tylko finansowa. Nagły skok wydatków często jest pierwszym widocznym znakiem ataku denial-of-service na model lub wycieku klucza API.*
 
 **Zbadaj skok kosztów (2.5 i 2.6).** Usługa obsługuje 100 żądań na godzinę przed wydaniem i po nim. Średnia odpowiedź rośnie z 200 do 800 tokenów. Łączna liczba rośnie czterokrotnie z 20 000 do 80 000 tokenów na godzinę przy stałej częstotliwości żądań. Zanim podejrzysz nadużycie, porównaj długości według wersji modelu i nadawcy.
+
+**Sprawdź zapisane zdarzenie i uprawnienia do odczytu (2.5).** Dodaj unikatowy znacznik `TEST-PRIVATE-482` do zgłoszenia testowego w trybie offline. Zapis zdarzenia powinien zawierać identyfikator żądania, czas i decyzję wynikającą z zasad, bez znacznika. Sprawdź, czy zdarzenie widnieje w eksporcie uprawnionego audytora i czy zwykły użytkownik testowy otrzymuje odmowę dostępu do tego samego wpisu. Obecność znacznika wskazuje na błąd oczyszczania danych. Nieuprawniony odczyt oznacza błąd kontroli dostępu.
 
 Jeśli odpowiedzi wydłużyły się po zmianie szablonu, **przetestuj limit tokenów odpowiedzi** na przykładach. Sprawdź, czy krótsze odpowiedzi zawierają wymagane dowody. Sam limit częstotliwości nie skraca odpowiedzi.
 
@@ -208,7 +212,9 @@ Analizując dowody ataku, wybierasz kontrole kompensujące, które bezpośrednio
 | **Szyfrowanie** | Podsłuch lub manipulacja w tranzycie oraz ekspozycja przechowywanych danych. Nie zapobiega wnioskowaniu z autoryzowanych wyników. |
 | **Ograniczanie szybkości** | Denial-of-service na model, kradzież modelu, wnioskowanie o członkostwie |
 
-*Scenariusze egzaminacyjne podają objawy i proszą o rozwiązanie. Przeczytaj dowody, nazwij atak, a następnie wybierz z tej tabeli kontrolę, która go zatrzymuje. Najlepsza pojedyncza odpowiedź to ta skierowana na konkretną opisaną technikę.*
+*Na podstawie dowodów wybierz zabezpieczenie, sprawdź jego skuteczność i zapisz, jakie ryzyko pozostaje.*
+
+**Sprawdź liczbę żądań i dostępny czas przetwarzania (2.6).** Usługa dopuszcza dziesięć żądań na minutę. Procesy robocze mają w tym czasie łącznie 240 sekund na przetwarzanie. Każde z ośmiu przyjętych zadań wymaga 35 sekund pracy jednego procesu, co daje łącznie 280 sekund. Liczba żądań mieści się w limicie, lecz brakuje 40 sekund pracy procesów. Ogranicz nakład pracy na żądanie i wykonaj reprezentatywne krótkie oraz długie żądania. Porównaj czas oczekiwania w kolejce z celem usługi i sprawdź, czy zatwierdzone odpowiedzi nadal zawierają wymagane informacje.
 
 ## Cele egzaminu dotyczące danych w użyciu i priorytetów ryzyka modelu
 

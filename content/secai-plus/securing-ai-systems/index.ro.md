@@ -1,7 +1,7 @@
 ---
 title: "CompTIA SecAI+ (CY0-001): Securizarea sistemelor de IA"
 date: 2025-01-01
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Stăpâniți securizarea sistemelor de IA pentru examenul CompTIA SecAI+ CY0-001. Învățați cadre de modelare a amenințărilor IA, controale de model și gateway, controale de acces, protecția datelor, monitorizare și audit și apărarea împotriva atacurilor adversariale precum injecția de prompt și otrăvirea modelului."
@@ -100,7 +100,7 @@ Protejați datele în toate cele trei stări și reduceți cât de multe date se
 Reduceți și riscul datelor în sine înainte ca acestea să ajungă la model:
 
 - **Anonimizarea datelor** urmărește să reducă legăturile cu o persoană. Eliminarea doar a identificatorilor direcți nu înlătură riscul de reidentificare. Evaluați identificatorii indirecți și contextul de publicare prevăzut. Consultați [NIST IR 8053](https://csrc.nist.gov/Pubs/ir/8053/Final).
-- **Etichetele de clasificare a datelor** marchează datele după sensibilitate, astfel încât controalele să se aplice automat.
+- **Etichetele de clasificare a datelor** indică nivelul de sensibilitate. Politica și mecanismul de aplicare a acesteia la punctul de control determină destinația datelor.
 - **Redactarea datelor** elimină definitiv conținutul sensibil dintr-o înregistrare.
 - **Mascarea datelor** ascunde valorile sensibile cu caractere substitutive, păstrând formatul.
 - **Minimizarea datelor** colectează și păstrează doar datele strict necesare.
@@ -108,6 +108,8 @@ Reduceți și riscul datelor în sine înainte ca acestea să ajungă la model:
 *Minimizarea este cel mai ieftin control. Datele sensibile pe care nu le-ați colectat niciodată nu pot scăpa, nu pot fi deduse și nu pot fi furate.*
 
 **Verifică identificatorii indirecți (2.4).** Un tichet omite numele angajatului dar menționează unicul șef de tură de noapte al unei filiale mici. Un coleg recunoaște autorul. Elimină tura și filiala dacă ai nevoie doar de categoria erorii. Evaluează câmpurile rămase împreună înainte să consideri eșantionul anonim.
+
+**Verifică rutarea în funcție de clasificare (2.4).** Două fișiere sintetice au etichete valide, unul Public (public), celălalt Restricted (acces restricționat). Politica permite doar fișiere Public pe ruta către un model extern, dar jurnalul de audit arată că ambele au ajuns la model. Suspendă ruta și verifică aplicarea politicii înainte de inferență. La repetarea testului, așteaptă-te la un apel al modelului pentru Public, zero apeluri pentru Restricted și o înregistrare a refuzului impus de politică.
 
 ## Monitorizare și audit
 
@@ -139,6 +141,8 @@ Auditați de asemenea modelul pentru calitate și conformitate:
 *Monitorizarea costurilor este un control de securitate, nu doar unul financiar. O creștere bruscă a cheltuielilor este adesea primul semn vizibil al unui atac de denegare a serviciului asupra modelului sau al unei chei API scurse.*
 
 **Investighează un vârf de costuri (2.5 și 2.6).** Un serviciu procesează 100 de cereri pe oră înainte și după o lansare. Ieșirea medie crește de la 200 la 800 de tokeni per cerere. Volumul se cvadruplează de la 20.000 la 80.000 de tokeni pe oră la frecvență constantă. Compară lungimile după versiunea modelului și solicitant înainte să atribui creșterea abuzului.
+
+**Testează evenimentul stocat și permisiunile de acces (2.5).** Adaugă marcajul unic `TEST-PRIVATE-482` într-un tichet de test offline. Evenimentul stocat trebuie să păstreze identificatorul cererii, ora și decizia luată în baza politicii, fără marcaj. Verifică dacă evenimentul apare în exportul auditorului autorizat și dacă sistemul refuză unui utilizator obișnuit de test accesul la aceeași înregistrare. Prezența marcajului indică o eroare de curățare a datelor. Citirea neautorizată indică o eroare de control al accesului.
 
 Dacă răspunsurile se lungesc după modificarea unui șablon, **testează o limită de tokeni per răspuns** pe exemple. Verifică dacă răspunsurile scurte păstrează dovezile necesare. Limitarea frecvenței nu scurtează răspunsurile.
 
@@ -208,7 +212,9 @@ Când analizați dovezile unui atac, alegeți controale compensatorii care contr
 | **Criptarea** | Interceptarea sau manipularea în tranzit și expunerea datelor stocate. Nu împiedică inferența din rezultate autorizate. |
 | **Limitarea ratei** | Denegarea serviciului modelului, furtul modelului, inferența de apartenență |
 
-*Scenariile de examen vă oferă simptome și cer soluția. Citiți dovezile, numiți atacul, apoi alegeți din acest tabel controlul care îl oprește. Cel mai bun răspuns unic este cel orientat spre tehnica specifică descrisă.*
+*Alege o măsură de control pe baza dovezilor, testează efectul acesteia și consemnează expunerea rămasă.*
+
+**Verifică timpul de procesare disponibil și numărul de cereri (2.6).** Un serviciu permite zece cereri pe minut. În acel minut, procesele de lucru dispun în total de 240 de secunde de procesare. Fiecare dintre cele opt sarcini acceptate necesită 35 de secunde din timpul unui proces, în total 280 de secunde. Limita numerică permite întregul lot, dar necesarul depășește capacitatea cu 40 de secunde de procesare. Limitează volumul de lucru per cerere și rulează cereri reprezentative, scurte și lungi. Compară timpul de așteptare în coadă cu obiectivul serviciului și verifică dacă răspunsurile aprobate conțin în continuare informațiile necesare.
 
 ## Obiective de examen despre datele în uz și prioritizarea riscurilor modelului
 

@@ -1,7 +1,7 @@
 ---
 title: "CompTIA SecAI+ (CY0-001): proteger los sistemas de IA"
 date: 2025-01-01
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Domina la protección de sistemas de IA para el examen CompTIA SecAI+ CY0-001. Aprende marcos de modelado de amenazas de IA, controles de modelos y pasarelas, controles de acceso, protección de datos, monitoreo y auditoría, y defensas contra ataques adversarios como la inyección de prompts y el envenenamiento de modelos."
@@ -100,7 +100,7 @@ Proteges los datos en sus tres estados y reduces la cantidad de datos sensibles 
 También reduces el riesgo de los datos en sí antes de que lleguen al modelo:
 
 - La **anonimización de datos** busca reducir los vínculos con una persona. Eliminar solo los identificadores directos no elimina el riesgo de reidentificación. Evalúa los identificadores indirectos y el contexto de publicación previsto. Consulta [NIST IR 8053](https://csrc.nist.gov/Pubs/ir/8053/Final).
-- Las **etiquetas de clasificación de datos** marcan los datos por sensibilidad para que los controles se apliquen automáticamente.
+- Las **etiquetas de clasificación de datos** indican el nivel de sensibilidad. La política y el mecanismo que la aplica determinan adónde se envían los datos.
 - La **redacción de datos** elimina de forma permanente el contenido sensible de un registro.
 - El **enmascaramiento de datos** oculta los valores sensibles con caracteres sustitutos y conserva el formato.
 - La **minimización de datos** recopila y conserva solo los datos estrictamente necesarios.
@@ -108,6 +108,8 @@ También reduces el riesgo de los datos en sí antes de que lleguen al modelo:
 *La minimización es el control más barato. Los datos sensibles que nunca recopilaste no pueden filtrarse, no pueden inferirse y no pueden robarse.*
 
 **Revisa los identificadores indirectos (2.4).** Una incidencia omite el nombre del empleado, pero menciona al único supervisor nocturno de una sucursal pequeña. Un colega reconoce al autor. Elimina turno y sucursal si solo necesitas la categoría del error. Evalúa juntos los campos restantes antes de considerar anónima la muestra.
+
+**Comprueba el enrutamiento según la clasificación (2.4).** Dos archivos con datos sintéticos tienen etiquetas válidas, uno público (Public) y otro restringido (Restricted). La política solo permite enviar archivos públicos a un modelo externo, pero el registro de auditoría muestra que ambos llegaron al modelo. Suspende esa ruta y comprueba si la política se aplica antes de la inferencia. Al repetir la prueba, espera una llamada al modelo para el archivo público, ninguna para el restringido y un rechazo registrado por aplicación de la política.
 
 ## Monitoreo y auditoría
 
@@ -139,6 +141,8 @@ También auditas el modelo en cuanto a calidad y cumplimiento:
 *El monitoreo de costos es un control de seguridad, no solo financiero. Un pico repentino de gasto suele ser la primera señal visible de un ataque de denegación de servicio a un modelo o de una clave de API filtrada.*
 
 **Investiga un pico de gasto (2.5 y 2.6).** Un servicio recibe 100 solicitudes por hora antes y después de una actualización. La salida media sube de 200 a 800 tokens por solicitud. El volumen se cuadruplica de 20 000 a 80 000 tokens por hora con frecuencia constante. Compara longitudes por versión del modelo y solicitante antes de atribuir el aumento a abusos.
+
+**Comprueba el evento almacenado y sus permisos (2.5).** Añade el marcador único `TEST-PRIVATE-482` a un ticket de prueba sin conexión. El evento almacenado debe conservar el ID de la solicitud, la hora y la decisión de la política sin el marcador. Confirma que el evento aparece en la exportación del auditor autorizado y que se deniega el acceso al mismo registro a un usuario de prueba común. Si se conserva el marcador, falló la eliminación de datos sensibles del registro. Si alguien lee el registro sin permiso, falló el control de acceso.
 
 Si las respuestas se alargan tras cambiar una plantilla, **prueba un límite de tokens de respuesta** con ejemplos. Comprueba si conservan las pruebas necesarias. Limitar la frecuencia de solicitudes no acorta la salida.
 
@@ -208,7 +212,9 @@ Cuando analizas las pruebas de un ataque, eliges controles compensatorios que co
 | **Cifrado** | Escuchas o manipulación en tránsito y exposición de datos almacenados. No impide la inferencia a partir de salidas autorizadas. |
 | **Limitación de velocidad** | Denegación de servicio de modelos, robo de modelos, inferencia de pertenencia |
 
-*Los escenarios del examen te dan síntomas y te piden la solución. Lee las pruebas, nombra el ataque y luego elige el control de esta tabla que lo detiene. La mejor respuesta única es la dirigida a la técnica específica descrita.*
+*Elige un control a partir de las pruebas, comprueba su efecto y documenta el riesgo residual.*
+
+**Comprueba la capacidad de procesamiento y el número de solicitudes (2.6).** Un servicio permite diez solicitudes por minuto. Los procesos de trabajo disponen en conjunto de 240 segundos de procesamiento en ese intervalo. Cada una de las ocho tareas aceptadas requiere 35 segundos, 280 en total. El límite de solicitudes admite el lote, pero la demanda supera la capacidad en 40 segundos de procesamiento. Limita el trabajo por solicitud y ejecuta una muestra representativa de solicitudes cortas y largas. Compara el tiempo de espera en la cola con el objetivo del servicio y verifica que las respuestas aprobadas sigan incluyendo la información necesaria.
 
 ## Objetivos del examen sobre datos en uso y prioridades de riesgo del modelo
 

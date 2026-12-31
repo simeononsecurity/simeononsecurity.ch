@@ -1,7 +1,7 @@
 ---
 title: "CompTIA SecAI+ (CY0-001): Securing AI Systems"
 date: 2025-01-01
-lastmod: 2026-12-30
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Master securing AI systems for the CompTIA SecAI+ CY0-001 exam. Learn AI threat-modeling frameworks, model and gateway controls, access controls, data protection, monitoring and auditing, and defenses against adversarial attacks like prompt injection and model poisoning."
@@ -100,7 +100,7 @@ You protect data in all three states and reduce how much sensitive data the mode
 You also de-risk the data itself before it ever reaches the model:
 
 - **Data anonymization** seeks to reduce links to a person. Removing direct identifiers alone does not eliminate re-identification risk. Assess indirect identifiers and the intended release context. See [NIST IR 8053](https://csrc.nist.gov/Pubs/ir/8053/Final).
-- **Data classification labels** tag data by sensitivity so controls apply automatically.
+- **Data classification labels** record sensitivity. A policy and its enforcement point determine where the data goes.
 - **Data redaction** permanently removes sensitive content from a record.
 - **Data masking** hides sensitive values with substitute characters while preserving format.
 - **Data minimization** collects and retains only the data that is strictly needed.
@@ -108,6 +108,8 @@ You also de-risk the data itself before it ever reaches the model:
 *Minimization is the cheapest control. Sensitive data you never collected cannot leak, cannot be inferred, and cannot be stolen.*
 
 **Check indirect identifiers (2.4).** A ticket omits the employee's name but lists the only night supervisor at a small branch. A colleague still knows who filed the report. Remove the shift and branch if the task only needs the error category. Test the remaining fields together before treating the sample as anonymous.
+
+**Check routing by classification (2.4).** A synthetic Public file and a synthetic Restricted file both have valid labels. Policy permits only Public files on an external model route, but the audit record shows both reached the model. Suspend the route and check enforcement before inference. In the retest, expect one Public invocation, zero Restricted invocations and a recorded policy denial.
 
 ## Monitoring and Auditing
 
@@ -139,6 +141,8 @@ You also audit the model for quality and compliance:
 *Cost monitoring is a security control, not just a finance one. A sudden spend spike is often the first visible sign of a model denial-of-service attack or a leaked API key.*
 
 **Investigate a cost spike (2.5 and 2.6).** A service handles 100 requests per hour before and after a release. Average output rises from 200 to 800 tokens per request. Output volume quadruples from 20,000 to 80,000 tokens per hour while the request rate stays flat. Compare response lengths by model version and caller before attributing the increase to abuse.
+
+**Test the stored event and its permissions (2.5).** Give an offline test ticket the unique marker `TEST-PRIVATE-482`. The stored event should retain the request ID, time and policy decision without the marker. Confirm the event appears in the authorized auditor's export and that an ordinary test user receives a denial for the same record. A stored marker signals a sanitization failure. Unauthorized reading signals an access control failure.
 
 If longer responses start with a template change, **test a response token limit** on sample cases. Check whether the shorter answers still include the required evidence. A request rate limit alone leaves output length unchanged.
 
@@ -208,7 +212,9 @@ When you analyze the evidence of an attack, you choose compensating controls tha
 | **Encryption** | Eavesdropping or tampering in transit and exposure of stored data. It does not prevent inference from authorized outputs. |
 | **Rate limiting** | Model denial of service, model theft, membership inference |
 
-*Exam scenarios give you symptoms and ask for the fix. Read the evidence, name the attack, then pick the control from this table that stops it. The single best answer is the one aimed at the specific technique described.*
+*Use the evidence to select a control, then test its effect and record the exposure the control leaves.*
+
+**Check the processing budget as well as request count (2.6).** A service permits ten requests per minute and has 240 worker-seconds available in that interval. Eight accepted jobs each require 35 worker-seconds, totaling 280. Count-based limits permit the batch while demand exceeds capacity by 40 worker-seconds. Bound per-request work and run representative short and long requests. Verify queue delay against the service target and check that approved answers still include the required information.
 
 ## Exam objective expansion: data use and model-risk prioritization
 

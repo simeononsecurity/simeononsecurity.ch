@@ -1,7 +1,7 @@
 ---
 title: "CompTIA SecAI+ (CY0-001): proteggere i sistemi di IA"
 date: 2025-01-01
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Padroneggia la protezione dei sistemi di IA per l'esame CompTIA SecAI+ CY0-001. Impara i framework di modellazione delle minacce all'IA, i controlli del modello e del gateway, i controlli di accesso, la protezione dei dati, il monitoraggio e la verifica, e le difese contro attacchi avversariali come l'iniezione di prompt e l'avvelenamento del modello."
@@ -100,7 +100,7 @@ Proteggi i dati in tutti e tre gli stati e riduci quanti dati sensibili il model
 Riduci anche il rischio dei dati stessi prima che raggiungano il modello:
 
 - **L'anonimizzazione dei dati** cerca di ridurre i collegamenti a una persona. Rimuovere solo gli identificatori diretti non elimina il rischio di reidentificazione. Valuta gli identificatori indiretti e il contesto di rilascio previsto. Vedi [NIST IR 8053](https://csrc.nist.gov/Pubs/ir/8053/Final).
-- **Le etichette di classificazione dei dati** contrassegnano i dati per sensibilità, così i controlli si applicano automaticamente.
+- **Le etichette di classificazione dei dati** indicano il livello di sensibilità. La politica e il meccanismo che la applica determinano la destinazione dei dati.
 - **La redazione dei dati** rimuove in modo permanente i contenuti sensibili da un record.
 - **La mascheratura dei dati** nasconde i valori sensibili con caratteri sostitutivi preservando il formato.
 - **La minimizzazione dei dati** raccoglie e conserva solo i dati strettamente necessari.
@@ -108,6 +108,8 @@ Riduci anche il rischio dei dati stessi prima che raggiungano il modello:
 *La minimizzazione è il controllo più economico. I dati sensibili che non hai mai raccolto non possono trapelare, non possono essere dedotti e non possono essere rubati.*
 
 **Verifica gli identificatori indiretti (2.4).** Una segnalazione omette il nome del dipendente ma cita l'unico supervisore notturno di una piccola filiale. Un collega riconosce l'autore. Elimina turno e filiale se serve solo la categoria dell'errore. Valuta insieme i campi rimasti prima di considerare anonimo il campione.
+
+**Verifica l’instradamento in base alla classificazione (2.4).** Due file con dati sintetici hanno etichette valide, uno pubblico (Public) e uno riservato (Restricted). La politica consente di inviare al modello esterno solo i file pubblici, ma il registro di controllo mostra che entrambi hanno raggiunto il modello. Sospendi questo percorso e verifica che la politica venga applicata prima dell’inferenza. Quando ripeti la prova, aspettati una chiamata al modello per il file pubblico, nessuna per quello riservato e un rifiuto registrato in base alla politica.
 
 ## Monitoraggio e verifica
 
@@ -139,6 +141,8 @@ Verifichi anche il modello per qualità e conformità:
 *Il monitoraggio dei costi è un controllo di sicurezza, non solo finanziario. Un picco improvviso di spesa è spesso il primo segno visibile di un attacco denial of service al modello o di una chiave API trapelata.*
 
 **Indaga su un picco di costi (2.5 e 2.6).** Un servizio gestisce 100 richieste all'ora prima e dopo un rilascio. L'output medio sale da 200 a 800 token per richiesta. Il volume quadruplica da 20.000 a 80.000 token all'ora a frequenza costante. Confronta le lunghezze per versione del modello e chiamante prima di attribuire l'aumento ad abusi.
+
+**Verifica l’evento archiviato e i permessi di accesso (2.5).** Aggiungi il marcatore univoco `TEST-PRIVATE-482` a un ticket di prova offline. L’evento archiviato deve conservare l’ID della richiesta, l’ora e la decisione prevista dalla politica senza il marcatore. Verifica che l’evento compaia nei dati esportati dal revisore autorizzato e che il sistema neghi a un normale utente di prova l’accesso allo stesso record. Se il marcatore rimane, la rimozione dei dati sensibili dal registro è fallita. Una lettura non autorizzata indica un problema nel controllo degli accessi.
 
 Se le risposte si allungano dopo una modifica al testo predefinito, **prova un limite di token per risposta** su casi di esempio. Verifica se le risposte brevi conservano le prove necessarie. Limitare la frequenza non accorcia le risposte.
 
@@ -208,7 +212,9 @@ Quando analizzi le prove di un attacco, scegli controlli compensativi che contra
 | **Crittografia** | Intercettazione o manomissione in transito ed esposizione dei dati archiviati. Non impedisce l'inferenza dagli output autorizzati. |
 | **Limitazione della frequenza** | Denial of service del modello, furto del modello, inferenza di appartenenza |
 
-*Gli scenari d'esame ti danno sintomi e chiedono la correzione. Leggi le prove, nomina l'attacco, poi scegli da questa tabella il controllo che lo ferma. La risposta migliore è quella mirata alla tecnica specifica descritta.*
+*Scegli un controllo in base alle prove, verificane l’effetto e documenta il rischio residuo.*
+
+**Verifica la capacità di elaborazione e il numero di richieste (2.6).** Un servizio consente dieci richieste al minuto. In questo intervallo i processi di lavoro dispongono complessivamente di 240 secondi di elaborazione. Le otto attività accettate richiedono 35 secondi ciascuna, per un totale di 280. Il limite sul numero di richieste ammette l’intero gruppo, ma la domanda supera la capacità di 40 secondi di elaborazione. Limita il lavoro per richiesta ed esegui un campione rappresentativo di richieste brevi e lunghe. Confronta il tempo di attesa in coda con l’obiettivo del servizio e verifica che le risposte approvate contengano ancora le informazioni richieste.
 
 ## Obiettivi d'esame su dati in uso e priorità dei rischi del modello
 

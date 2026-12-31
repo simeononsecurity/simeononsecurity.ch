@@ -1,7 +1,7 @@
 ---
 title: "CompTIA SecAI+ (CY0-001): AI-systemen beveiligen"
 date: 2025-01-01
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Beheers het beveiligen van AI-systemen voor het CompTIA SecAI+ CY0-001-examen. Leer kaders voor AI-dreigingsmodellering, model- en gatewaycontroles, toegangscontroles, gegevensbescherming, monitoring en auditing, en verdediging tegen adversariële aanvallen zoals promptinjectie en modelvergiftiging."
@@ -100,7 +100,7 @@ U beschermt data in alle drie de toestanden en vermindert hoeveel gevoelige data
 U verlaagt ook het risico van de data zelf voordat die het model ooit bereikt:
 
 - **Gegevensanonimisering** probeert verbanden met een persoon te verminderen. Alleen directe identificatoren verwijderen elimineert het risico op heridentificatie niet. Beoordeel indirecte identificatoren en de bedoelde publicatiecontext. Zie [NIST IR 8053](https://csrc.nist.gov/Pubs/ir/8053/Final).
-- **Labels voor gegevensclassificatie** markeren data naar gevoeligheid zodat controles automatisch worden toegepast.
+- **Labels voor gegevensclassificatie** geven de gevoeligheid aan. Het beleid en de controle op het punt waar dit beleid wordt afgedwongen, bepalen waar de gegevens naartoe gaan.
 - **Gegevensredactie** verwijdert gevoelige inhoud permanent uit een record.
 - **Gegevensmaskering** verbergt gevoelige waarden met vervangende tekens terwijl het formaat behouden blijft.
 - **Gegevensminimalisering** verzamelt en bewaart alleen de data die strikt nodig is.
@@ -108,6 +108,8 @@ U verlaagt ook het risico van de data zelf voordat die het model ooit bereikt:
 *Minimalisering is de goedkoopste controle. Gevoelige data die u nooit hebt verzameld, kan niet lekken, niet worden afgeleid en niet worden gestolen.*
 
 **Controleer indirecte identificatie (2.4).** Een ticket vermeldt geen naam, maar wel de enige nachtdienstleider van een klein filiaal. Een collega herkent de melder. Verwijder dienst en filiaal als alleen de foutcategorie nodig is. Test de resterende velden samen voordat je de steekproef anoniem noemt.
+
+**Controleer de routering per klasse (2.4).** Twee synthetische testbestanden hebben elk een geldig label, Public (openbaar) en Restricted (beperkte toegang). Het beleid staat alleen Public toe op de route naar een extern model. Volgens het auditlog bereikten beide bestanden het model. Schort de route op en controleer of het systeem het beleid vóór de inferentie afdwingt. Verwacht bij de hertest één modelaanroep voor Public, nul voor Restricted en een geregistreerde weigering op grond van het beleid.
 
 ## Monitoring en auditing
 
@@ -139,6 +141,8 @@ U controleert het model ook op kwaliteit en naleving:
 *Kostenmonitoring is een beveiligingscontrole, niet alleen een financiële. Een plotselinge uitgavenpiek is vaak het eerste zichtbare teken van een denial-of-service-aanval op een model of een gelekt API-sleutel.*
 
 **Onderzoek een kostenpiek (2.5 en 2.6).** Een dienst verwerkt vóór en na een release 100 verzoeken per uur. De gemiddelde uitvoer stijgt van 200 naar 800 tokens per verzoek. Het volume verviervoudigt van 20.000 naar 80.000 tokens per uur bij gelijke frequentie. Vergelijk antwoordlengten per modelversie en aanvrager voordat je misbruik vermoedt.
+
+**Test de opgeslagen gebeurtenis en de toegangsrechten (2.5).** Geef een offline testticket de unieke markering `TEST-PRIVATE-482`. De opgeslagen gebeurtenis hoort de verzoek-ID, het tijdstip en de beleidsbeslissing te bevatten zonder de markering. Controleer of de gebeurtenis in de export van de bevoegde auditor staat en of een gewone testgebruiker geen toegang krijgt tot dezelfde registratie. Een opgeslagen markering wijst op gebrekkige gegevensopschoning. Onbevoegde leestoegang wijst op een fout in de toegangscontrole.
 
 Worden antwoorden langer na een sjabloonwijziging, **test dan een tokenlimiet per antwoord** met voorbeeldgevallen. Controleer of kortere antwoorden het vereiste bewijs bevatten. Alleen de verzoekfrequentie beperken verkort de uitvoer niet.
 
@@ -208,7 +212,9 @@ Wanneer u het bewijs van een aanval analyseert, kiest u compenserende controles 
 | **Versleuteling** | Afluisteren of manipuleren onderweg en blootstelling van opgeslagen data. Het voorkomt geen afleiding uit geautoriseerde uitvoer. |
 | **Snelheidsbeperking** | Model denial of service, modeldiefstal, membership inference |
 
-*Examenscenario's geven u symptomen en vragen om de oplossing. Lees het bewijs, benoem de aanval en kies dan de controle uit deze tabel die hem stopt. Het enkele beste antwoord is gericht op de specifieke beschreven techniek.*
+*Kies op basis van het bewijs een maatregel, test het effect en leg vast welke risico’s overblijven.*
+
+**Controleer naast het aantal verzoeken ook de beschikbare verwerkingstijd (2.6).** Een dienst staat tien verzoeken per minuut toe. De werkprocessen hebben samen 240 seconden verwerkingstijd per minuut. Acht geaccepteerde taken vragen elk 35 seconden van een werkproces, samen 280 seconden. De taken vallen binnen de aantalslimiet maar vragen 40 seconden meer dan beschikbaar is. Beperk het werk per verzoek en voer representatieve korte en lange verzoeken uit. Toets de wachttijd in de wachtrij aan de servicedoelstelling en controleer of goedgekeurde antwoorden nog alle vereiste informatie bevatten.
 
 ## Examendoelen rond gegevensgebruik en prioritering van modelrisico’s
 

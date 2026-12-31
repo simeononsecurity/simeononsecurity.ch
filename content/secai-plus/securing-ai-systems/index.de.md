@@ -1,7 +1,7 @@
 ---
 title: "CompTIA SecAI+ (CY0-001): KI-Systeme absichern"
 date: 2025-01-01
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Meistere das Absichern von KI-Systemen für die Prüfung CompTIA SecAI+ CY0-001. Lerne Bedrohungsmodellierungs-Rahmenwerke für KI, Modell- und Gateway-Kontrollen, Zugriffskontrollen, Datenschutz, Überwachung und Auditierung sowie Abwehr gegen gegnerische Angriffe wie Prompt-Injection und Modellvergiftung."
@@ -100,7 +100,7 @@ Du schützt Daten in allen drei Zuständen und verringerst, wie viele sensible D
 Außerdem entschärfst du die Daten selbst, bevor sie das Modell erreichen:
 
 - **Datenanonymisierung** soll Bezüge zu einer Person verringern. Das Entfernen direkter Identifikatoren allein beseitigt das Risiko der Re-Identifikation nicht. Bewerte indirekte Identifikatoren und den geplanten Veröffentlichungskontext. Siehe [NIST IR 8053](https://csrc.nist.gov/Pubs/ir/8053/Final).
-- **Datenklassifizierungs-Labels** markieren Daten nach Sensibilität, damit Kontrollen automatisch greifen.
+- **Klassifizierungskennzeichnungen** geben an, wie sensibel die Daten sind. Eine Richtlinie und die Stelle, die sie durchsetzt, bestimmen, wohin die Daten gelangen.
 - **Datenredaktion** entfernt sensible Inhalte dauerhaft aus einem Datensatz.
 - **Datenmaskierung** verbirgt sensible Werte mit Ersatzzeichen und behält das Format bei.
 - **Datenminimierung** erfasst und behält nur die Daten, die unbedingt nötig sind.
@@ -108,6 +108,8 @@ Außerdem entschärfst du die Daten selbst, bevor sie das Modell erreichen:
 *Minimierung ist die günstigste Kontrolle. Sensible Daten, die du nie erfasst hast, können nicht abfließen, nicht abgeleitet und nicht gestohlen werden.*
 
 **Indirekte Kennzeichen prüfen (2.4).** Ein Ticket nennt keinen Namen, aber die einzige Nachtschichtleitung einer kleinen Filiale. Ein Kollege erkennt die meldende Person. Entferne Schicht und Filiale, falls nur die Fehlerkategorie zählt. Prüfe alle übrigen Felder zusammen, bevor du die Stichprobe als anonym einstufst.
+
+**Weiterleitung nach Datenklasse prüfen (2.4).** Zwei synthetische Testdateien sind korrekt als öffentlich (Public) und eingeschränkt (Restricted) gekennzeichnet. Die Richtlinie erlaubt nur öffentliche Dateien auf dem Weg zum externen Modell. Laut Prüfprotokoll haben beide Dateien das Modell erreicht. Sperre diesen Übertragungsweg und prüfe, ob die Richtlinie vor der Inferenz greift. Beim erneuten Test erwartest du einen Modellaufruf für die öffentliche Datei, keinen für die eingeschränkte Datei und eine protokollierte Ablehnung aufgrund der Richtlinie.
 
 ## Überwachung und Auditierung
 
@@ -139,6 +141,8 @@ Außerdem prüfst du das Modell auf Qualität und Compliance:
 *Kostenüberwachung ist eine Sicherheitskontrolle, nicht nur eine Finanzkontrolle. Ein plötzlicher Ausgabenausschlag ist oft das erste sichtbare Zeichen eines Denial-of-Service-Angriffs auf ein Modell oder eines abgeflossenen API-Schlüssels.*
 
 **Kostenspitze untersuchen (2.5 und 2.6).** Ein Dienst verarbeitet vor und nach einer Freigabe 100 Anfragen pro Stunde. Die mittlere Ausgabe steigt von 200 auf 800 Token pro Anfrage. Bei gleicher Anfragerate vervierfacht sich die Ausgabe von 20.000 auf 80.000 Token pro Stunde. Vergleiche Antwortlängen je Modellversion und Aufrufer, bevor du Missbrauch vermutest.
+
+**Gespeichertes Ereignis und Zugriffsrechte prüfen (2.5).** Füge einem Offline-Testticket die eindeutige Markierung `TEST-PRIVATE-482` hinzu. Das gespeicherte Ereignis soll Anfrage-ID, Zeitpunkt und Richtlinienentscheidung ohne die Markierung enthalten. Prüfe, ob das Ereignis im Export des berechtigten Prüfers erscheint und einem gewöhnlichen Testnutzer der Zugriff auf denselben Eintrag verweigert wird. Bleibt die Markierung erhalten, ist die Protokollbereinigung fehlgeschlagen. Unbefugter Lesezugriff weist auf einen Fehler in der Zugriffskontrolle hin.
 
 Werden Antworten nach einer Vorlagenänderung länger, **teste eine Token-Obergrenze für Antworten** an Beispielfällen. Prüfe, ob kürzere Antworten die nötigen Belege enthalten. Eine Begrenzung der Anfragerate allein verkürzt keine Ausgabe.
 
@@ -208,7 +212,9 @@ Wenn du die Beweise eines Angriffs auswertest, wählst du kompensierende Kontrol
 | **Verschlüsselung** | Abhören oder Manipulation bei der Übertragung und Offenlegung gespeicherter Daten. Sie verhindert keine Rückschlüsse aus autorisierten Ausgaben. |
 | **Ratenbegrenzung** | Modell-Denial-of-Service, Modelldiebstahl, Membership-Inferenz |
 
-*Prüfungsszenarien liefern Symptome und verlangen die Lösung. Lies die Beweise, benenne den Angriff und wähle dann die Kontrolle aus dieser Tabelle, die ihn stoppt. Die beste einzelne Antwort zielt auf die beschriebene Technik.*
+*Wähle anhand der Belege eine Schutzmaßnahme aus, prüfe ihre Wirkung und dokumentiere das Restrisiko.*
+
+**Verarbeitungskapazität und Anzahl der Anfragen prüfen (2.6).** Ein Dienst erlaubt zehn Anfragen pro Minute. In dieser Zeit stehen allen Arbeitsprozessen zusammen 240 Sekunden Rechenzeit zur Verfügung. Acht angenommene Aufträge benötigen jeweils 35 Sekunden, insgesamt also 280. Die Anzahl liegt im erlaubten Bereich, der Bedarf übersteigt die Kapazität aber um 40 Sekunden Rechenzeit. Begrenze den Aufwand pro Anfrage und teste eine repräsentative Auswahl kurzer und langer Anfragen. Vergleiche die Wartezeit in der Warteschlange mit dem Zielwert des Dienstes und prüfe, ob freigegebene Antworten weiterhin alle erforderlichen Angaben enthalten.
 
 ## Prüfungsziele zur Datennutzung und Priorisierung von Modellrisiken
 

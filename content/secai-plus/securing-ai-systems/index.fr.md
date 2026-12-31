@@ -1,7 +1,7 @@
 ---
 title: "CompTIA SecAI+ (CY0-001) : sécuriser les systèmes d'IA"
 date: 2025-01-01
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Maîtrisez la sécurisation des systèmes d'IA pour l'examen CompTIA SecAI+ CY0-001. Apprenez les cadres de modélisation des menaces liées à l'IA, les contrôles des modèles et des passerelles, les contrôles d'accès, la protection des données, la surveillance et l'audit, ainsi que les défenses contre les attaques adverses comme l'injection d'invites et l'empoisonnement de modèles."
@@ -100,7 +100,7 @@ Vous protégez les données dans les trois états et vous réduisez la quantité
 Vous réduisez aussi le risque des données elles-mêmes avant qu'elles atteignent le modèle :
 
 - **L'anonymisation des données** vise à réduire les liens avec une personne. Supprimer les identifiants directs ne suffit pas à éliminer le risque de réidentification. Évaluez les identifiants indirects et le contexte de diffusion prévu. Voir [NIST IR 8053](https://csrc.nist.gov/Pubs/ir/8053/Final).
-- **Les étiquettes de classification des données** marquent les données selon leur sensibilité pour que les contrôles s'appliquent automatiquement.
+- **Les étiquettes de classification des données** indiquent le degré de sensibilité. La politique et le dispositif qui l’applique déterminent la destination des données.
 - **La rédaction des données** supprime définitivement le contenu sensible d'un enregistrement.
 - **Le masquage des données** cache les valeurs sensibles par des caractères de remplacement tout en conservant le format.
 - **La minimisation des données** collecte et conserve uniquement les données strictement nécessaires.
@@ -108,6 +108,8 @@ Vous réduisez aussi le risque des données elles-mêmes avant qu'elles atteigne
 *La minimisation est le contrôle le moins coûteux. Les données sensibles que vous n'avez jamais collectées ne peuvent pas fuir, ne peuvent pas être déduites et ne peuvent pas être volées.*
 
 **Vérifier les identifiants indirects (2.4).** Un ticket omet le nom du salarié mais mentionne le seul responsable de nuit d’une petite agence. Un collègue reconnaît l’auteur. Retirez le créneau et l’agence si seule la catégorie d’erreur importe. Testez ensemble les champs restants avant de considérer l’échantillon comme anonyme.
+
+**Vérifier le routage selon la classification (2.4).** Deux fichiers de données synthétiques portent des étiquettes valides, l’un public (Public) et l’autre à diffusion restreinte (Restricted). La politique réserve la voie d’accès au modèle externe aux fichiers publics. Le journal d’audit indique pourtant que les deux fichiers ont atteint le modèle. Suspendez cette voie d’accès et vérifiez que la politique s’applique avant l’inférence. Lors du nouvel essai, attendez-vous à un appel au modèle pour le fichier public, aucun pour le fichier à diffusion restreinte et un refus consigné au titre de la politique.
 
 ## Surveillance et audit
 
@@ -139,6 +141,8 @@ Vous auditez aussi le modèle pour la qualité et la conformité :
 *La surveillance des coûts est un contrôle de sécurité, pas seulement une affaire de finances. Un pic soudain de dépenses est souvent le premier signe visible d'une attaque par déni de service sur un modèle ou d'une clé API divulguée.*
 
 **Examiner un pic de coûts (2.5 et 2.6).** Un service traite 100 requêtes par heure avant et après une mise à jour. La sortie moyenne passe de 200 à 800 jetons par requête. Le volume quadruple de 20 000 à 80 000 jetons par heure à fréquence constante. Comparez les longueurs par version du modèle et par appelant avant de conclure à un abus.
+
+**Tester l’événement enregistré et ses droits d’accès (2.5).** Ajoutez le marqueur unique `TEST-PRIVATE-482` à un ticket de test hors ligne. L’événement enregistré doit conserver l’identifiant de la requête, l’heure et la décision prise en application de la politique, sans le marqueur. Vérifiez que l’événement figure dans l’export de l’auditeur habilité et que le système refuse l’accès au même enregistrement à un utilisateur de test ordinaire. La présence du marqueur indique un défaut de nettoyage du journal. Une lecture non autorisée indique un défaut de contrôle d’accès.
 
 Si les réponses s’allongent après modification d’un gabarit, **testez un plafond de jetons par réponse** sur des exemples. Vérifiez si les réponses courtes conservent les preuves requises. Limiter la fréquence ne réduit pas la longueur.
 
@@ -208,7 +212,9 @@ Quand vous analysez les preuves d'une attaque, vous choisissez des contrôles co
 | **Chiffrement** | Écoute ou altération en transit et exposition des données stockées. Il n'empêche pas l'inférence à partir de sorties autorisées. |
 | **Limitation de débit** | Déni de service du modèle, vol de modèle, inférence d'appartenance |
 
-*Les scénarios d'examen vous donnent des symptômes et demandent la correction. Lisez les preuves, nommez l'attaque, puis choisissez dans ce tableau le contrôle qui la neutralise. La meilleure réponse unique est celle qui vise la technique précise décrite.*
+*Choisissez une mesure de protection à partir des éléments observés, testez son effet et consignez le risque résiduel.*
+
+**Vérifier la capacité de traitement et le nombre de requêtes (2.6).** Un service autorise dix requêtes par minute. Les processus disposent au total de 240 secondes de traitement pendant cet intervalle. Les huit tâches acceptées exigent chacune 35 secondes, soit 280 au total. Le nombre de requêtes respecte la limite, mais la demande dépasse la capacité de 40 secondes de traitement. Limitez le travail par requête et lancez un échantillon représentatif de requêtes courtes et longues. Comparez le temps passé dans la file d’attente à l’objectif du service et vérifiez que les réponses approuvées contiennent toujours les informations requises.
 
 ## Objectifs d’examen sur les données en cours de traitement et la hiérarchisation des risques du modèle
 

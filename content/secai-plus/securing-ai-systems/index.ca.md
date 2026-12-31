@@ -1,7 +1,7 @@
 ---
 title: "CompTIA SecAI+ (CY0-001): protegir els sistemes d'IA"
 date: 2025-01-01
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Domineu la protecció dels sistemes d'IA per a l'examen CompTIA SecAI+ CY0-001. Apreneu marcs de modelització d'amenaces d'IA, controls de model i de passarel·la, controls d'accés, protecció de dades, monitoratge i auditoria, i defenses contra atacs adversaris com la injecció de prompts i l'enverinament de models."
@@ -100,7 +100,7 @@ Protegiu les dades en els tres estats i reduïu quantes dades sensibles veu el m
 També reduïu el risc de les dades mateixes abans que arribin al model:
 
 - **L'anonimització de dades** busca reduir els vincles amb una persona. Eliminar només els identificadors directes no elimina el risc de reidentificació. Avalueu els identificadors indirectes i el context de publicació previst. Vegeu [NIST IR 8053](https://csrc.nist.gov/Pubs/ir/8053/Final).
-- **Les etiquetes de classificació de dades** marquen les dades per sensibilitat perquè els controls s'apliquin automàticament.
+- **Les etiquetes de classificació de dades** indiquen el grau de sensibilitat. La política i el mecanisme que l’aplica determinen on s’envien les dades.
 - **La redacció de dades** elimina permanentment el contingut sensible d'un registre.
 - **L'emmascarament de dades** amaga els valors sensibles amb caràcters substituts mentre conserva el format.
 - **La minimització de dades** recull i reté només les dades estrictament necessàries.
@@ -108,6 +108,8 @@ També reduïu el risc de les dades mateixes abans que arribin al model:
 *La minimització és el control més barat. Les dades sensibles que mai no heu recollit no es poden filtrar, no es poden inferir i no es poden robar.*
 
 **Revisa els identificadors indirectes (2.4).** Una incidència omet el nom de l'empleat, però esmenta l'únic supervisor de nit d'una sucursal petita. Un company reconeix l'autor. Elimina torn i sucursal si només necessites la categoria de l'error. Avalua conjuntament els camps restants abans de considerar anònima la mostra.
+
+**Comprova l’encaminament segons la classificació (2.4).** Dos fitxers amb dades sintètiques tenen etiquetes vàlides, un de públic (Public) i un de restringit (Restricted). La política només permet enviar fitxers públics a un model extern, però el registre d’auditoria indica que tots dos hi han arribat. Suspèn aquesta via i comprova si s’aplica la política abans de la inferència. En repetir la prova, espera una crida al model per al fitxer públic, cap per al restringit i una denegació registrada per aplicació de la política.
 
 ## Monitoratge i auditoria
 
@@ -139,6 +141,8 @@ També auditeu el model per qualitat i compliment:
 *El monitoratge de costos és un control de seguretat, no només financer. Un pic sobtat de despesa sovint és el primer senyal visible d'un atac de denegació de servei al model o d'una clau d'API filtrada.*
 
 **Investiga un pic de despesa (2.5 i 2.6).** Un servei rep 100 sol·licituds per hora abans i després d'una actualització. La sortida mitjana puja de 200 a 800 tokens per sol·licitud. El volum es quadruplica de 20.000 a 80.000 tokens per hora amb freqüència constant. Compara longituds per versió del model i sol·licitant abans d'atribuir l'augment a abusos.
+
+**Comprova l’esdeveniment desat i els permisos d’accés (2.5).** Afegeix el marcador únic `TEST-PRIVATE-482` a un tiquet de prova sense connexió. L’esdeveniment desat ha de conservar l’ID de la sol·licitud, l’hora i la decisió de la política sense el marcador. Comprova que l’esdeveniment apareix a l’exportació de l’auditor autoritzat i que es denega l’accés al mateix registre a un usuari de prova ordinari. Si el marcador es conserva, ha fallat la depuració del registre. Si algú el llegeix sense permís, ha fallat el control d’accés.
 
 Si les respostes s'allarguen després de canviar una plantilla, **prova un límit de tokens de resposta** amb exemples. Comprova si conserven les proves necessàries. Limitar la freqüència no escurça les respostes.
 
@@ -208,7 +212,9 @@ Quan analitzeu les proves d'un atac, trieu controls compensatoris que contradigu
 | **Xifratge** | Escolta o manipulació en trànsit i exposició de dades emmagatzemades. No impedeix la inferència a partir de sortides autoritzades. |
 | **Limitació de taxes** | Denegació de servei al model, robatori de model, inferència de pertinença |
 
-*Els escenaris de l'examen us donen símptomes i us demanen la solució. Llegiu les proves, identifiqueu l'atac i trieu el control d'aquesta taula que l'atura. La millor resposta única és la que apunta a la tècnica específica descrita.*
+*Tria un control a partir de les proves, comprova’n l’efecte i documenta el risc residual.*
+
+**Comprova la capacitat de processament i el nombre de sol·licituds (2.6).** Un servei permet deu sol·licituds per minut. Els processos de treball disposen en conjunt de 240 segons de processament en aquest interval. Cadascuna de les vuit tasques acceptades requereix 35 segons, 280 en total. El límit de sol·licituds admet el lot, però la demanda supera la capacitat en 40 segons de processament. Limita la feina per sol·licitud i executa una mostra representativa de sol·licituds curtes i llargues. Compara el temps d’espera a la cua amb l’objectiu del servei i comprova que les respostes aprovades encara inclouen la informació necessària.
 
 ## Objectius de l'examen sobre dades en ús i priorització de riscos del model
 
