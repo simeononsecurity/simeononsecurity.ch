@@ -69,6 +69,8 @@ You read the symptoms of core component failure.
 You catch storage failure before data is lost.
 
 - **Grinding or clicking noises** signal a failing mechanical HDD. Back up immediately.
+  - **Never start a backup on a drive showing mechanical distress.** Occasional soft clicks during normal reads differ from new, repeated hard clicks or grinding.
+  - **For a suspect standalone drive**, stop access and power down safely. Check existing backups from another system. If any needed files lack a verified copy, escalate for recovery before anyone powers the drive back on.
 - **S.M.A.R.T. failures** warn that a drive is degrading.
 - **RAID not found** points to a failed controller or member drive.
 - **Slow read/write** suggests a dying drive or full disk.
@@ -126,6 +128,7 @@ You handle the special risks of sealed devices.
 
 - A **swollen battery** is a fire hazard. Stop using the device and replace it.
 - **Cracked screens** need digitizer and panel replacement.
+  - **Check the model's service guide.** Replace both together only if the repair requires a complete assembly or both parts have failed. A crack alone proves neither touch sensor nor display panel failure.
 - **Liquid damage** calls for power-off and professional cleaning.
 - **Poor battery life** can mean a worn battery or a rogue app.
 - **Overheating** points to heavy load, a failing battery, or a charging fault.

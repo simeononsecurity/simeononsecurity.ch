@@ -94,6 +94,7 @@ coverCaption: "Master CompTIA A+ and Launch Your IT Career"
 ### [Hardware and Network Troubleshooting](/a-plus/hardware-network-troubleshooting-core1/)
 
 - Apply the **troubleshooting methodology**: identify the problem, establish a theory, test the theory, plan, implement, verify, and document
+  - **For support practice only.** CompTIA excludes this sequence from the exam. For objectives **5.1 through 5.6**, practice choosing the next safe check from the symptoms in each scenario.
 - Troubleshoot **motherboards, RAM, CPUs, and power**, including POST beeps, no power, overheating, and capacitor swelling
 - Troubleshoot **drive and RAID issues**, including grinding noises, data loss, RAID failure, and S.M.A.R.T. failures
 - Troubleshoot **video, projector, and display issues**, including dead pixels, burn-in, dim image, and distorted output
@@ -126,6 +127,7 @@ coverCaption: "Master CompTIA A+ and Launch Your IT Career"
 - Summarize **types of malware**, including Trojans, rootkits, ransomware, keyloggers, cryptominers, and fileless malware
 - Compare and contrast **social engineering attacks and threats**, including phishing, vishing, smishing, tailgating, DoS/DDoS, and SQL injection
 - Implement **SOHO malware removal** following the seven-step CompTIA process
+  - **For 220-1202 objective 2.6, use ten actions.** The seven groups in the lesson serve as a memory aid. Check your response against all ten actions in the Core 2 version 4.0 PDF, including the two Windows Home recovery steps.
 - Apply **workstation hardening** including data-at-rest encryption, password policies, account management, and disabling unused services
 - Compare and contrast **data destruction methods**, including drilling, shredding, degaussing, and certified recycling
 

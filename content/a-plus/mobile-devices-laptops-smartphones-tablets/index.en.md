@@ -31,6 +31,8 @@ You replace failed parts inside laptops. Unlike desktops, laptop parts are small
 | **Storage** | M.2 NVMe, 2.5-inch SATA, or soldered storage |
 | **Wireless card** | Mini-PCIe or M.2 with antenna leads |
 
+**If the battery swells, stop using and charging the laptop.** Leave the case closed and arrange qualified service under the manufacturer's damaged-battery procedure. Never press the case flat or pry out a swollen cell.
+
 Always power down, unplug, and use an **ESD strap** before opening a laptop. *Document screw locations because they vary in length and placement.*
 
 ### Check replacement options (1.1)

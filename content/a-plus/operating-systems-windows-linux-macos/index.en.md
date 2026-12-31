@@ -35,6 +35,8 @@ You match the OS and filesystem to the device.
 
 **NTFS** supports permissions, encryption, and large files. **FAT32** is universal but caps files at 4 GB. **exFAT** removes that cap for large external drives.
 
+**Check compatibility and file size separately.** Verify read and write support on both devices. A single file exactly **4 GiB** in size exceeds the FAT32 limit even on an empty drive.
+
 **Choose a platform by its workload.** For a workstation, check whether the required desktop application supports Windows, macOS or Linux. A browser-based application on Chrome OS still needs a plan for offline work. For a phone or tablet, check the mobile release separately. An iPhone runs iOS, an iPad runs iPadOS and an Android device needs a compatible Android package.
 
 **Check the storage role.** ReFS adds corruption detection for supported Windows storage workloads. APFS supports snapshots on a Mac. For Linux, ext4 suits general desktop storage, while XFS handles large files and concurrent writes well. Before sharing an external disk, verify both systems support reading and writing the selected format.

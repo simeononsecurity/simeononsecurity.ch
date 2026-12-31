@@ -138,4 +138,6 @@ An office uploads a 2 GB training file once. Six branches each download one comp
 
 ## Next Steps
 
+**Taking the lessons in order?** You have finished domain 4 of 5. The completion statement below applies only after you finish Hardware and Network Troubleshooting, objectives **5.1 through 5.6**.
+
 You have now covered all five Core 1 domains. Consolidate with [Hardware and Network Troubleshooting](/a-plus/hardware-network-troubleshooting-core1/), then begin Core 2 with [Operating Systems](/a-plus/operating-systems-windows-linux-macos/). Review [Hardware Components](/a-plus/hardware-components-cpu-ram-storage-motherboards/) for virtualization hardware. Return to the [CompTIA A+ Course](/a-plus-start/).
