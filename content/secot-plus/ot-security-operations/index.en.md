@@ -4,7 +4,7 @@ date: 2025-01-01
 lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Study SecOT+ SOT-001 operations. Review asset records, patch dependencies, access requests and media disposal."
+description: "Study SecOT+ SOT-001 operations. Reconcile asset records, align monitoring timestamps, and verify remediation and media disposal."
 genre: ["CompTIA SecOT+ Course", "OT Security Operations", "Asset Inventory", "SIEM", "Vulnerability Management", "Threat Hunting", "Patch Management", "Operational Technology", "SOT-001", "Cybersecurity"]
 tags: ["CompTIA SecOT+", "SOT-001", "asset inventory", "passive discovery", "active discovery", "configuration management database", "SIEM", "SOAR", "baselining", "threat hunting", "patch management", "compensating control", "software bill of materials", "vulnerability triage", "removable media scanning", "write blocker", "sanitization kiosk"]
 cover: "/img/cover/comptia-secot-ot-security-operations-control-room.webp"
@@ -107,6 +107,20 @@ An **intrusion detection alert** repeats during each approved backup. The firewa
 **Network evidence**. Switch counters show local interface errors. Router records show changes to the forwarding path. An edge gateway records link interruptions at the site boundary. If the firewall allowed the approved transfer and a switch recorded new errors, investigate the link before changing firewall rules.
 
 **Host evidence**. Compare operating system service events with the backup application’s completion record. Endpoint protection platform (EPP) logs show prevention decisions. Endpoint detection and response (EDR) records help reconstruct process activity. If prevention interrupted an approved job, review EPP policy with the software owner. Check EDR response policy separately for actions affecting workstation availability.
+
+### Align an OT event timeline (5.2)
+
+A process display reported a timeout during an approved transfer from 10:15:00 to 10:15:15 UTC. In this example, the display's clock was nine seconds slow. The switch and log collector use synchronized UTC. Use the measured offset from the same observation window and keep the original timestamps in your record.
+
+| Supplied record | Displayed time | Time on the shared timeline |
+|---|---|---|
+| Switch records new receive errors on the monitored path | 10:15:01 UTC | 10:15:01 UTC |
+| Display records an application timeout | 10:14:58, local clock | 10:15:07 UTC |
+| Collector receives the timeout record | 10:15:20 UTC | 10:15:20 UTC |
+
+**Expected reading.** The switch errors preceded the timeout by six seconds. The collector received the record 13 seconds after the corrected event time. The order supports investigating the monitored link. Confirm the switch interface carries the affected traffic and compare the application's recovery record before attributing the timeout.
+
+**Tuning decision.** The reviewer finds an alert grouped by collector receipt time instead of event time. Test the revised correlation rule with the late record and a separate timeout whose corrected event time is 10:15:42 UTC. The first belongs to the transfer window. The second stays visible as a separate alert. Flag unsynchronized sources as uncertain when the offset is missing or stale. [NIST Guide to Operational Technology Security, time synchronization](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-82r3.pdf)
 
 ## Vulnerability Management
 

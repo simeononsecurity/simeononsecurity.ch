@@ -4,7 +4,7 @@ date: 2025-01-01
 lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Study SecOT+ SOT-001 architecture. Check response times, network segmentation, device hardening and access controls."
+description: "Study SecOT+ SOT-001 architecture. Check response times, network boundaries, device hardening, and recovery access evidence."
 genre: ["CompTIA SecOT+ Course", "OT Architecture", "Network Segmentation", "Industrial DMZ", "Zones and Conduits", "Device Hardening", "Defense in Depth", "Operational Technology", "SOT-001", "Cybersecurity"]
 tags: ["CompTIA SecOT+", "SOT-001", "defense in depth", "least privilege", "industrial DMZ", "zones and conduits", "data diode", "unidirectional gateway", "network segmentation", "VLAN", "Secure Boot", "TPM", "jump box", "RBAC", "ABAC", "multifactor authentication", "privileged access management"]
 cover: "/img/cover/comptia-secot-cybersecurity-architecture-design.webp"
@@ -215,6 +215,18 @@ A **jump box** or **bastion host** is a hardened, controlled gateway that admini
 **Protocol choice** depends on the system. RADIUS commonly handles network admission. TACACS+ supports per-command authorization on compatible management devices. Verify the approved role, session record and expiry together. A successful sign-in alone does not establish command authorization.
 
 **Directory controls** serve different purposes. Group Policy distributes configuration to selected users or computers. Single sign-on lets users reuse an authenticated session across approved applications. Verify access rights in each application and test any policy change against workstation requirements before broad rollout.
+
+### Review the recovery account after a directory outage (4.6)
+
+A tabletop exercise assumes the directory is unreachable. The approved recovery plan gives a designated operator temporary local console access to restore the operator display. The policy requires a named approval and excludes remote access for this role. Review the supplied records before signing off.
+
+| Supplied record | Decision |
+|---|---|
+| The recovery console records the approved display action, and a privileged access management record identifies the operator and expiry. | The approved scope and attribution have supporting evidence. Check the post-exercise account status. |
+| The historian service identity appears in a successful interactive console logon. | Flag unexpected use of the service account. Refer the record to the identity owner for review. |
+| An older shared recovery identity appears in the console log. Its approval record has no person or session ID. | Leave attribution unresolved. Require the site policy's named approval evidence before counting this route as validated. |
+
+**Verify closure.** Ask the owner to show that temporary privileges ended and normal named sign-in works again. Match the approval and performer to the action and time in the preserved local log. A restored display proves the service outcome. Account expiry and attribution need their own evidence. [NIST Guide to Operational Technology Security](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-82r3.pdf)
 
 ## Final SOT-001 objective expansion: engineering and access
 
