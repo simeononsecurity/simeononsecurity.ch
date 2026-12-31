@@ -209,6 +209,8 @@ The **Purdue Model** (ICS reference architecture) organizes OT into five levels:
 
 ### IoT and Embedded Systems
 
+Treat the limitations below as risks to verify for each model. Check who has permission to install updates and whether the device supports disabling unused network interfaces. [NISTIR 8259A](https://nvlpubs.nist.gov/nistpubs/ir/2020/NIST.IR.8259A.pdf) lists both capabilities.
+
 - **IoT devices** ship with weak defaults, minimal update mechanisms, and no EDR. Segment them on a dedicated VLAN and monitor traffic behavior.
 - **SoC and embedded systems** have constrained resources. Secure the network perimeter around them and apply firmware signing.
 
@@ -291,6 +293,8 @@ Quantum computers running Shor's algorithm can break RSA, ECC, and Diffie-Hellma
 | **Sensitive data in database** | Tokenization | Token has no mathematical relation to original |
 | **Software distribution** | Code signing (Authenticode, GPG) | Checks integrity and the signing key. Validate signer identity and key control separately. |
 | **Long-term data confidentiality** | Post-quantum hybrid | Combine classical + PQC during migration period |
+
+The **tokenization** row describes a randomly assigned lookup token. A payment processor might instead derive a token from the card number using a cryptographic function. For a reversible design, identify who controls the lookup table or the key needed to recover the number. [PCI SSC Tokenization Product Security Guidelines](https://www.pcisecuritystandards.org/documents/Tokenization_Product_Security_Guidelines.pdf)
 
 **Distinguish key establishment from signing (3.7 and 3.8).** A key encapsulation mechanism establishes a shared secret for use by a protocol. The sender does not supply an arbitrary file key for ML-KEM to transport. For a signed firmware update, verify the approved signing identity, artifact integrity and permitted version before installation. Signing alone leaves the package contents visible.
 

@@ -36,6 +36,8 @@ You place controls where traffic flows so each inspects the traffic it is design
 | **CDN** | At the global edge | Caches content; absorbs volumetric DDoS |
 | **Proxy / web proxy** | Between users and internet | Inspects and filters outbound web traffic |
 
+**WAF coverage depends on the enabled rules.** A rule for a common injection pattern gives no guarantee of full OWASP Top 10 coverage. Check which requests the [web application firewall](https://owasp.org/www-community/Web_Application_Firewall) inspects and which rules enforce a block.
+
 **Check the observation point (2.1).** A network tap copies traffic from one link. A collector receives logs or flows from configured sources. An authorized vulnerability scanner assesses systems within its approved scope. A tap upstream of TLS termination sees encrypted application data. Use gateway and application logs to establish which account requested a record and whether the service allowed access. A web application firewall (WAF) alone offers no assurance of record-level authorization.
 
 ### Network Topology Patterns
@@ -182,6 +184,8 @@ You design identity so employees authenticate once and access all systems.
 - **SCIM** (System for Cross-domain Identity Management) automates user provisioning and deprovisioning across systems so a terminated employee loses access everywhere within minutes.
 
 **Check each relying party (2.4).** Single sign-on reuses an authenticated session. Each application should validate the issuer and its own intended audience. Provisioning schedules, connector errors and existing application sessions affect removal time. After a role change, compare directory state, downstream entitlements and a request from an existing session.
+
+For example, payroll and benefits use separate [OpenID Connect clients](https://openid.net/specs/openid-connect-core-1_0.html). If an ID token lists only payroll in its audience (`aud`), benefits must reject the token even when both applications trust the same identity provider.
 
 ### Reconcile physical and logical access (2.4)
 

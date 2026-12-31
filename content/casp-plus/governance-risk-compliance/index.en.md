@@ -100,6 +100,7 @@ After calculating ALE, you choose one of four responses:
 A **Business Impact Analysis (BIA)** identifies critical processes and quantifies what downtime costs. Key outputs:
 
 - **RTO** (Recovery Time Objective) — maximum tolerable downtime before business impact becomes unacceptable.
+- **Maximum tolerable downtime (MTD)** covers the entire business interruption. Apply the RTO above to the system resource. Reserve time within the MTD for work after restoration, such as reconciling orders. [NIST SP 800-34 Rev. 1](https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-34r1.pdf)
 - **RPO** (Recovery Point Objective) — maximum acceptable data loss measured in time.
 - **MTBF** (Mean Time Between Failures) — average uptime between failures; higher is better.
 - **MTTR** (Mean Time to Repair) — average time to restore service after failure; lower is better.

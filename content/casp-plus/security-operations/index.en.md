@@ -180,6 +180,8 @@ You share IOCs in standard formats so automation and partner organizations can a
 | **YARA** | Pattern matching to identify malware files and processes by strings or byte patterns | Custom |
 | **Snort / Suricata** | Network intrusion detection signatures | Rule-based |
 
+**Check conversion support first.** A [Sigma backend](https://sigmahq.io/docs/digging-deeper/backends.html) translates a rule into a specific query language. If your SIEM lacks a compatible backend, plan a manual translation and review before testing the rule.
+
 *STIX describes the intelligence; TAXII moves it. Both appear on the exam together.*
 
 **Validate a translated detection (4.1 and 4.3).** A shared Sigma rule expects a process creation event with a parent image. The destination log stores only the child name. A successful conversion leaves the rule without a required field. Check a known matching event and a benign comparison. Mark the hunt inconclusive until the relevant telemetry reaches the search platform.
