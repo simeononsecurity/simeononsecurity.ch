@@ -75,6 +75,8 @@ Know the agreement types:
 | **NDA** | Protects confidential information |
 | **BPA** | Terms between business partners |
 
+**Check the response-time agreement (5.3).** The SLA requires a first response within one hour for at least 98% of eligible support tickets. The monthly report shows 97 timely first responses out of 100 eligible tickets. The observed 97% misses the target by one percentage point. Check the received and first-response timestamps and apply only the exclusions defined in the agreement. If the result holds, record it as a missed target and ask the contract owner to review the remedy and corrective plan.
+
 ## Compliance and Privacy
 
 Compliance work evaluates whether defined activities meet specified requirements within an assessed scope and time period. An audit result does not prove that every system is secure or will remain compliant.
