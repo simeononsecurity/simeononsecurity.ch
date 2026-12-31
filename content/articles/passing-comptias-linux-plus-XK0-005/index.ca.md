@@ -1,7 +1,7 @@
 ---
 title: "Consells per aprovar CompTIA Linux+ XK0-005"
 date: 2023-02-23
-lastmod: 2026-11-15
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Aprèn consells per preparar-te per a l'examen CompTIA Linux+ XK0-005 i avançar en la teva carrera professional amb Linux."
@@ -12,7 +12,7 @@ coverCaption: ""
 ---
 **Consells per aprovar CompTIA Linux+ XK0-005**
 
-La certificació CompTIA Linux+ és una de les més sol·licitades en l'àmbit de les TI. Valida les habilitats dels professionals que treballen amb sistemes operatius Linux. L'examen XK0-005 avalua els coneixements necessaris per configurar, supervisar i resoldre problemes de sistemes Linux. Aquests consells t'ajudaran a preparar-te.
+CompTIA Linux+ valida les competències professionals en Linux. L’examen anterior XK0-005 avaluava la configuració, la supervisió i la resolució de problemes. Els mètodes d’estudi de la guia continuen sent útils, però els quatre àmbits corresponen al XK0-005. Consulta els [objectius oficials del XK0-006 V8](https://lecbyo.files.cmp.optimizely.com/download/90b9ac985c0e11f0b004a2a93c999a21). Comprova el codi XK0-006 abans de reservar o comprar materials i utilitza els cinc àmbits com a llista d’estudi.
 
 ## 1. Entén els objectius de l'examen
 

@@ -1,7 +1,7 @@
 ---
 title: "Tips and Tricks for Passing CompTIA's Linux+ XK0-005"
 date: 2023-02-23
-lastmod: 2026-10-11
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Learn valuable tips and tricks to help you pass the CompTIA Linux+ XK0-005 exam and advance your career as a Linux professional."
@@ -12,7 +12,7 @@ coverCaption: ""
 ---
 **Tips and Tricks for Passing CompTIA's Linux+ XK0-005**
 
-CompTIA Linux+ certification is one of the most sought-after certifications in the field of IT. This certification is designed to validate the skills of IT professionals in working with Linux operating systems. The Linux+ certification exam XK0-005 is the latest version of this exam and validates the skills and knowledge required to configure, monitor, and troubleshoot Linux systems. Here are some tips and tricks to help you pass the CompTIA Linux+ XK0-005 exam.
+CompTIA Linux+ validates the skills IT professionals use to work with Linux. The retired XK0-005 exam tested configuration, monitoring, and troubleshooting. The study methods below still apply, but its four-domain outline belongs to XK0-005. For the current Linux+ exam, use the [official XK0-006 V8 objectives](https://lecbyo.files.cmp.optimizely.com/download/90b9ac985c0e11f0b004a2a93c999a21). Before booking or buying study materials, verify the XK0-006 code and use its five domains as your checklist.
 
 ## 1. Understand the Exam Objectives
 

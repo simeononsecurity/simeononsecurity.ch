@@ -1,7 +1,7 @@
 ---
 title: "通过 CompTIA Linux+ XK0-005 考试的技巧和窍门"
 date: 2023-02-23
-lastmod: 2026-11-15
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "学习宝贵的技巧和窍门，帮助您通过 CompTIA Linux+ XK0-005 考试，并提升您作为 Linux 专业人士的职业生涯。"
@@ -12,7 +12,7 @@ coverCaption: ""
 ---
 **通过 CompTIA Linux+ XK0-005 考试的技巧和窍门**
 
-CompTIA Linux+ 认证是 IT 领域最热门的认证之一。该认证旨在验证 IT 专业人员使用 Linux 操作系统的技能。Linux+ 认证考试 XK0-005 是该考试的最新版本，可验证配置、监控和疑难排解 Linux 系统所需的技能和知识。下面是一些帮助您通过 CompTIA Linux+ XK0-005 考试的技巧和窍门。
+CompTIA Linux+ 认证验证从业者使用 Linux 的技能。旧版 XK0-005 考查配置、监控和故障排除。下文的学习方法仍可参考，但四个领域属于 XK0-005。准备现行考试时，请查阅 [XK0-006 V8 官方考试目标](https://lecbyo.files.cmp.optimizely.com/download/90b9ac985c0e11f0b004a2a93c999a21)。预约或购买学习资料前，请核对 XK0-006 考试代码，并用其五个领域制定学习清单。
 
 ## 1.了解考试目标
 
