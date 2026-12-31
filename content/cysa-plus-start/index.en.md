@@ -1,10 +1,10 @@
 ---
-title: "CompTIA CySA+ CS0-004 V4 Course and Practice"
+title: "CompTIA CySA+ CS0-004 V4 Course and Analyst Cases"
 date: 2025-01-01
 lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Study CySA+ CS0-004 V4 operations, vulnerability management, incident response, and reporting. Review all 15 objectives."
+description: "Review all 15 CySA+ CS0-004 objectives. Practice sign-in triage, evidence preservation, supplier escalation, and vulnerability decisions."
 genre: ["CompTIA CySA+ Course", "Cybersecurity Analyst", "Security Operations", "Vulnerability Management", "Incident Response", "CompTIA Certification", "SIEM", "Threat Intelligence", "Threat Hunting", "Security Analysis"]
 tags: ["CompTIA CySA+", "CS0-004", "cybersecurity analyst", "security operations", "vulnerability management", "incident response", "threat intelligence", "threat hunting", "SIEM", "log analysis", "digital forensics", "reporting", "compliance", "CompTIA certification"]
 course_landing: true
@@ -29,6 +29,8 @@ CompTIA launched CS0-004 V4 on June 23, 2026, and retired the English CS0-003 ex
 ### Current CS0-004 study checkpoints
 
 Use the fictional billing and mailbox cases from the lessons. Write your answer first, then compare with the evidence in the matching lesson and record which detail determined your choice.
+
+Start with [sign-in and mailbox records](/cysa-plus/security-operations/#compare-the-sign-in-and-mailbox-records-12). Then compare [mailbox restoration with a legal hold](/cysa-plus/incident-response-management/#check-the-hold-before-closing-the-ticket-33) and [the supplier acknowledgement with the repair deadline](/cysa-plus/reporting-and-communication/#separate-the-supplier-response-from-the-repair-41).
 
 | Objective | Check yourself |
 |---|---|

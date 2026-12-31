@@ -87,6 +87,12 @@ A fictional billing team verified 18 of 20 high-risk fixes within seven days. La
 
 Give finance the expected interruption and fallback. Give engineering the affected builds and verification criteria. Give the risk owner the exception expiry and the decision still needed.
 
+### Separate the supplier response from the repair (4.1)
+
+Only the supplier has contractual approval to install the billing update. The SLA requires acknowledgement within 60 minutes of receipt. The supplier received the ticket at 09:10 UTC and acknowledged receipt at 09:55. At noon the team's seven-day verification deadline passed without an installation date. Which deadline did the team miss?
+
+The supplier met the **acknowledgement SLA** in 45 minutes. Report the missed **internal verification deadline** and escalate the scheduling delay to the service owner. Ask the supplier for an installation window and assign engineering to maintain temporary access restrictions. Give finance the expected billing outage and fallback procedure before the restart. Keep the finding open until engineering verifies the installed build and tests invoice processing.
+
 ## Communicate a suspected mailbox compromise (4.2)
 
 The incident lead declares an incident when the confirmed unauthorized forwarding rule meets the organization's response criteria. Escalate suspected payment fraud to finance immediately. If the mailbox is under investigation, use a separate approved channel and verify recipients before sharing evidence.

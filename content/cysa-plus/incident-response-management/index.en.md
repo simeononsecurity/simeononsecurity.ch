@@ -142,6 +142,12 @@ For **root cause analysis**, separate the forwarding path from the reason an una
 
 Assign the **corrective action** to the policy owner. Require a group coverage check after each reorganization. Verify coverage on the next change and retain the result with the incident record.
 
+### Check the hold before closing the ticket (3.3)
+
+In a tabletop exercise, the service owner approves mailbox restoration. A **legal hold** covers yesterday's mailbox export and message traces from 08:00 to 12:00 UTC. The custody inventory lists a complete export and traces ending at 11:00. Routine cleanup starts in ten minutes. What needs attention first?
+
+**Keep the covered records out of cleanup.** Ask the evidence custodian to preserve the source records, retrieve the missing hour of traces and document coverage and custody. If the traces are unavailable, record the gap and notify the legal team. Restoration approval covers service access only. Require documented release from the designated legal owner before returning covered records to routine retention.
+
 ## Next Steps
 
 Incident response draws on [Security Operations](/cysa-plus/security-operations/) detection and [Vulnerability Management](/cysa-plus/vulnerability-management/) findings. Document the outcome with [Reporting and Communication](/cysa-plus/reporting-and-communication/). Return to the [CompTIA CySA+ Course](/cysa-plus-start/).

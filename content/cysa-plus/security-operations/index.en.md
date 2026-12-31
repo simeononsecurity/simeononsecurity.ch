@@ -194,6 +194,12 @@ Suppose a laptop process reads 40 invoices and sends 12 MB to a storage service.
 
 The **application audit log** shows a billing user exporting 40 invoices after months of single-invoice requests. Check for an approved month-end task. Separately, a cloud audit event shows a new public sharing policy on the destination. The owner denies approving the change. Record the **unauthorized configuration** and review access logs for signs of resource compromise. Public access alone leaves actual downloads unknown.
 
+### Compare the sign-in and mailbox records (1.2)
+
+Two sign-ins for a billing clerk appear 2,000 miles apart at 09:00 and 09:04 UTC. Both source addresses match approved VPN exits. The gateway log ties both sign-in connections to the clerk's managed laptop and records the exit switch at 09:03. At 09:06 the mailbox audit log shows a new rule forwarding invoices to an external address. The clerk's change ticket authorizes a copy to an internal archive. Which finding needs escalation?
+
+The exit switch explains the **impossible travel** alert. A copying error might explain the unexpected address, but the destination falls outside approval. **Escalate the forwarding rule** to the mail owner. Match the rule change to a session and check message traces for external delivery. The rule alone proves neither account compromise nor delivery.
+
 ## Choose evidence for the payment investigation (1.3)
 
 Use approved local copies or existing reports. Keep private messages, files, identifiers and hashes out of public services unless disclosure has approval.
