@@ -253,6 +253,16 @@ For encryption techniques, use symmetric encryption such as AES to protect store
 
 Suppose the draft claims a completed payment based on a forwarding rule. Treat the unsupported claim as a hallucination. Mark payment status unknown until finance supplies a transaction record. Reject instructions embedded in message text and exclude unverified feedback from training data. Send verified facts and outstanding questions to the incident lead.
 
+**Correct a misattributed export (1.6).** The draft says `analyst-a` executed export `EX-18`. Compare these supplied records from the same application and identity tenant.
+
+| Record | Evidence |
+|---|---|
+| Case ticket | `EX-18`, requester `analyst-a` |
+| Application audit event | `EX-18`, session `S-42`, export completed |
+| Verified identity record | Session `S-42`, authenticated account `analyst-b`, active at the event time |
+
+Keep `analyst-a` as the requester and record that the application attributes the completed export to `analyst-b`'s session. Cite the matching export and session identifiers. Retain the original draft and evidence, and leave the human operator unconfirmed if the available records only attribute the action to the account.
+
 ## Next Steps
 
 Detection feeds straight into [Vulnerability Management](/cysa-plus/vulnerability-management/) and [Incident Response](/cysa-plus/incident-response-management/). Communicate what you find using [Reporting and Communication](/cysa-plus/reporting-and-communication/). Return to the [CompTIA CySA+ Course](/cysa-plus-start/).

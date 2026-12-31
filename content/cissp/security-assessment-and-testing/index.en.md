@@ -141,6 +141,8 @@ An approved **attack simulation** report lists three expected alerts. The monito
 
 The evidence supports **two confirmed alerts and one unresolved outcome**. Ask the exercise owner for delivery records before attributing the gap to the detector. A scheduled simulation provides evidence for the cases and time window covered.
 
+**Read the scope before relying on an assessment report (6.2).** An approved report covers six of eight applications listed in the assurance plan. Five met the control criteria, one requires remediation, and the remaining two were outside the engagement. Report 75% assessment coverage, five passing results, one open finding, and two applications with no result. Ask the assurance owner for a separately authorized assessment of the omitted applications. Keep the report's environment, build and test dates with every result so a later software release does not inherit approval by assumption.
+
 **Code review and testing** answer separate questions. A reviewer confirms the approved logging change in the source. A test report links the deployed build to a sample event and the resulting log entry. A source approval alone leaves event delivery unverified.
 
 For the audit, compare the exercise approval, recorded results and exception decision with the written requirement. If the review identifies a supplier issue, follow the **responsible disclosure** process. Send the minimum necessary evidence through the approved private channel, track acknowledgment and agree on a follow-up date. Keep notification deadlines separate from the repair schedule.
