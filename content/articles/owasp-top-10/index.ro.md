@@ -1,7 +1,7 @@
 ---
 title: "Top 10 OWASP: Riscuri critice pentru securitatea aplicațiilor web"
 date: 2023-02-17
-lastmod: 2026-11-24
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Aflați care sunt cele mai importante riscuri de securitate pentru aplicațiile web cu OWASP Top 10 și cum să vă protejați împotriva lor"
@@ -17,7 +17,7 @@ Securitatea aplicațiilor web este un aspect critic al dezvoltării web, dar est
 
 ## Lista OWASP Top 10
 
-Versiunea actuală a OWASP Top 10 a fost publicată în 2017 și include următoarele riscuri:
+Consultă [ediția din 2025 a OWASP Top 10](https://top10.owasp.org/2025/) pentru denumirile și clasamentul actual al categoriilor. Cele zece subiecte de mai jos păstrează ordinea didactică anterioară a ghidului, diferită de clasamentul oficial. Când documentezi o constatare, precizează ediția și categoria. De exemplu, o deficiență a controlului accesului se încadrează în A01:2025. De exemplu, [lista oficială din 2017](https://owasp.github.io/www-project-top-ten/2017/Top_10) plasa injectarea de scripturi între site-uri (XSS) pe locul șapte. Ghidul o tratează ca al treilea subiect.
 
 1. **Injecție**
 2. **Autentificare și gestionare a sesiunilor întrerupte**

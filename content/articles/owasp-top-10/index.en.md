@@ -1,7 +1,7 @@
 ---
 title: "OWASP Top 10: Critical Web Application Security Risks"
 date: 2023-02-17
-lastmod: 2026-10-11
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Learn about the most critical web application security risks with the OWASP Top 10 and how to protect against them"
@@ -17,7 +17,7 @@ Web application security is a critical aspect of web development, but it's often
 
 ## The OWASP Top 10 List
 
-The current version of the OWASP Top 10 was published in 2017, and it includes the following risks:
+Use the [OWASP Top 10:2025 release](https://top10.owasp.org/2025/) for current category names and rankings. The ten topics below preserve this guide’s earlier teaching sequence, which differs from the official rankings. When you document a finding, cite the edition and category together. For example, an access-control finding maps to A01:2025, Broken Access Control. For example, the [official 2017 list](https://owasp.github.io/www-project-top-ten/2017/Top_10) ranked cross-site scripting (XSS) seventh. This guide discusses it third.
 
 1. **Injection**
 2. **Broken Authentication and Session Management**

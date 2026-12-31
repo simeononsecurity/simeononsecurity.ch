@@ -1,7 +1,7 @@
 ---
 title: "OWASP Top 10: Kritische Sicherheitsrisiken bei Webanwendungen"
 date: 2023-02-17
-lastmod: 2026-11-24
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Lernen Sie mit den OWASP Top 10 die wichtigsten Sicherheitsrisiken für Webanwendungen kennen und erfahren Sie, wie Sie sich davor schützen können"
@@ -17,7 +17,7 @@ genre: ["Sicherheit von Webanwendungen", "OWASP Top 10", "Injektionsangriffe", "
 
 ## Die OWASP-Top-10-Liste
 
-**Die** aktuelle Version der OWASP Top 10 wurde 2017 veröffentlicht und enthält die folgenden Risiken:
+Nutze die [**Ausgabe 2025 der OWASP Top 10**](https://top10.owasp.org/2025/) für die aktuellen Kategorienamen und ihre Rangfolge. Die zehn Themen unten folgen der früheren Lernreihenfolge dieses Leitfadens, die von der offiziellen Rangfolge abweicht. Gib bei einem Befund sowohl die Ausgabe als auch die Kategorie an. Eine fehlerhafte Zugriffskontrolle fällt zum Beispiel unter A01:2025. So führte die [offizielle Liste von 2017](https://owasp.github.io/www-project-top-ten/2017/Top_10) Cross-Site Scripting (XSS) auf Rang sieben. Dieser Leitfaden behandelt es an dritter Stelle.
 
 1. **Injektion**
 2. **Beschädigte Authentifizierung und Sitzungsmanagement**

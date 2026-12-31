@@ -1,7 +1,7 @@
 ---
 title: "OWASP Top 10：关键网络应用程序安全风险"
 date: 2023-02-17
-lastmod: 2026-12-02
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "了解 OWASP Top 10 中最关键的网络应用程序安全风险，以及如何防范这些风险"
@@ -17,7 +17,7 @@ coverCaption: ""
 
 ## OWASP 十大风险列表
 
-当前版本的 OWASP Top 10 于 2017 年发布，包含以下风险：
+请查阅 [OWASP Top 10 2025 版](https://top10.owasp.org/2025/)，了解当前类别名称和排名。下文的十个主题沿用本指南原有的教学顺序，与官方排名不同。记录安全问题时，请同时注明版本和类别。例如，访问控制失效属于 A01:2025。 例如，[2017 年官方榜单](https://owasp.github.io/www-project-top-ten/2017/Top_10) 将跨站脚本（XSS）列在第七位，本指南则将其作为第三个主题讲解。
 
 1. **注入攻击**
 2. **身份验证和会话管理失效**

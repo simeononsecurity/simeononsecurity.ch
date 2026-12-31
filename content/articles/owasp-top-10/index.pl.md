@@ -1,7 +1,7 @@
 ---
 title: "OWASP Top 10: Krytyczne zagrożenia bezpieczeństwa aplikacji internetowych"
 date: 2023-02-17
-lastmod: 2026-11-24
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Dowiedz się o najbardziej krytycznych zagrożeniach bezpieczeństwa aplikacji internetowych z OWASP Top 10 i jak się przed nimi chronić"
@@ -17,7 +17,7 @@ genre: ["Bezpieczeństwo aplikacji internetowych", "OWASP Top 10", "Ataki typu i
 
 ## Lista OWASP Top 10
 
-**Aktualna** wersja OWASP Top 10 została opublikowana w 2017 roku i obejmuje następujące zagrożenia:
+Sprawdź [**wydanie OWASP Top 10 z 2025 r.**](https://top10.owasp.org/2025/), aby poznać aktualne nazwy i kolejność kategorii. Dziesięć tematów poniżej zachowuje wcześniejszy układ dydaktyczny poradnika, który różni się od oficjalnego rankingu. Dokumentując ustalenie, podaj wydanie i kategorię. Na przykład błąd kontroli dostępu należy do A01:2025. Na przykład [oficjalna lista z 2017 r.](https://owasp.github.io/www-project-top-ten/2017/Top_10) umieszczała wstrzykiwanie skryptów między witrynami (XSS) na siódmym miejscu. Ten poradnik omawia je jako trzeci temat.
 
 1. **Injection**.
 2. **Złamane uwierzytelnianie i zarządzanie sesją**

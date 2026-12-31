@@ -1,7 +1,7 @@
 ---
 title: "OWASP Top 10 : Risques critiques pour la sécurité des applications web"
 date: 2023-02-17
-lastmod: 2026-11-24
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Découvrez les risques les plus critiques en matière de sécurité des applications web avec le Top 10 de l'OWASP et comment vous en protéger"
@@ -17,7 +17,7 @@ genre: ["Sécurité des applications web", "Top 10 de l'OWASP", "Attaques par in
 
 ## La liste des 10 premiers risques de l'OWASP
 
-**La** version actuelle du Top 10 de l'OWASP a été publiée en 2017, et elle comprend les risques suivants :
+Consultez l’[**édition 2025 du Top 10 de l’OWASP**](https://top10.owasp.org/2025/) pour connaître les noms et le classement actuels des catégories. Les dix sujets ci-dessous suivent l’ancien ordre pédagogique du guide, qui diffère du classement officiel. Lorsque vous documentez un constat, indiquez l’édition et la catégorie. Par exemple, un défaut de contrôle d’accès relève d’A01:2025. Par exemple, la [liste officielle de 2017](https://owasp.github.io/www-project-top-ten/2017/Top_10) plaçait les scripts intersites (XSS) au septième rang. Ce guide les traite en troisième position.
 
 1. **Injection**
 2. **Bris d'authentification et de gestion de session**

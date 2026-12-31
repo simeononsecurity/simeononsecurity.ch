@@ -1,7 +1,7 @@
 ---
 title: "OWASP Top 10: Kritieke beveiligingsrisico's voor webtoepassingen"
 date: 2023-02-17
-lastmod: 2026-11-24
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Leer meer over de meest kritieke beveiligingsrisico's voor webtoepassingen met de OWASP Top 10 en hoe u zich hiertegen kunt beschermen"
@@ -17,7 +17,7 @@ genre: ["Beveiliging van webtoepassingen", "OWASP top 10", "Injectieaanvallen", 
 
 ## De OWASP Top 10-lijst
 
-**De** huidige versie van de OWASP Top 10 werd gepubliceerd in 2017 en bevat de volgende risico's:
+Raadpleeg de [**editie 2025 van de OWASP Top 10**](https://top10.owasp.org/2025/) voor de huidige namen en rangschikking van de categorieën. De tien onderwerpen hieronder volgen de oude leerorde van deze gids, die afwijkt van de officiële rangschikking. Noteer bij een bevinding zowel de editie als de categorie. Een gebrek in de toegangscontrole valt bijvoorbeeld onder A01:2025. Zo stond cross-site scripting (XSS) in de [officiële lijst van 2017](https://owasp.github.io/www-project-top-ten/2017/Top_10) op de zevende plaats. Deze gids behandelt het als derde onderwerp.
 
 1. **Injectie**
 2. **Gebroken authenticatie en sessiebeheer**
