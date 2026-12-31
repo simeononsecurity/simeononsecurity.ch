@@ -38,7 +38,7 @@ For current topic labels, use the [N10-009 version 6.0 PDF](https://lecbyo.files
 
 {{< figure src="networking-fundamentals-osi-model.webp" alt="An informative graphic displaying interconnected network nodes, illustrating the OSI model layers and their functions. Each layer is color-coded and labeled, creating a visual guide for understanding the layers and their interactions." caption="Navigating the Network Layers: A Visual Guide to OSI Model Fundamentals." >}}
 
-### [Introduction to Networking Fundamentals](/network-plus/networking-fundamentals-osi-model-topologies-network-types/)
+### [OSI Packet Tracing and Network Design](/network-plus/networking-fundamentals-osi-model-topologies-network-types/) {#introduction-to-networking-fundamentals}
 
 - Introduction to the importance of Networking Fundamentals
 - Overview of the OSI model and encapsulation concepts
@@ -52,6 +52,7 @@ For current topic labels, use the [N10-009 version 6.0 PDF](https://lecbyo.files
 - Comparing and contrasting LAN, WAN, MAN, PAN, and WLAN
 - Understanding the scope and typical use cases for each network type
 - Differentiating between client-server and peer-to-peer networks
+- Tracing ICMP and HTTP through a router, checking uplink recovery, and comparing modern network designs
 
 ### [Cables, Connectors, and IP Addressing](/network-plus/cables-connectors-ip-addressing-guide/)
 

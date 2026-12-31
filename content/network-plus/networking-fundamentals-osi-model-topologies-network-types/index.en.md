@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009: OSI and Modern Networks"
+title: "CompTIA Network+ N10-009: OSI Packet Tracing and Network Design"
 date: 2023-07-01
 lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Learn Network Skills for CompTIA Network+ N10-009 through PDUs, MAC and IP addressing, encapsulation, a controlled fault, saved evidence, and recovery proof."
+description: "Trace ICMP and HTTP across a router, test an uplink failure, and choose modern network designs for CompTIA Network+ N10-009."
 genre: ["CompTIA Network+", "N10-009", "Networking", "Certification Course"]
 tags: ["CompTIA Network+", "N10-009", "OSI and Modern Networks", "network lab", "network troubleshooting", "exam prep"]
 cover: "/img/cover/A_symbolic_illustration_of_interconnected_nodes.webp"
@@ -237,7 +237,34 @@ Submit **`02-networking-fundamentals-osi-model-topologies-network-types.md`** wi
 
 ### Reproducible route and filled sample
 
-Use **Simulation Mode**. Filter ARP, ICMP, IPv4, TCP, and HTTP. Send a Simple PDU from PC-A to SRV1 and open each event. A correct record shows Ethernet source and destination changing at R1 while `10.10.10.10` and `10.10.30.10` remain the end addresses. Study SD-WAN, VXLAN, zero-touch provisioning, zero trust, SASE, SSE, and NAT64 through the supplied concept record. Packet Tracer does not implement those services in this baseline.
+Use **Simulation Mode**. From PC-A, send a Simple PDU to SRV1 to generate an ICMP echo request. If an address is unresolved, ARP may appear first. Step through the events and compare the incoming and outgoing PDU details at R1. Expect the Ethernet source and destination addresses to change at R1 while `10.10.10.10` and `10.10.30.10` remain the IPv4 endpoints in this lab. The IPv4 TTL decreases when R1 forwards the packet.
+
+In a separate run, enable HTTP on SRV1 and use the PC-A web browser to open `http://10.10.30.10/`. Include TCP and HTTP events in the filter. Record the TCP handshake, the HTTP request and the returned page. A successful echo confirms IP reachability under the lab policy. The loaded page is the evidence for web service recovery. [Cisco Simple PDU lab](https://contenthub.netacad.com/legacy/I2PT/1.1/en/course/files/3.1.1.3%20Packet%20Tracer%20-%20Explore%20Network%20Functionality%20Using%20PDUs.pdf) · [Cisco HTTP simulation lab](https://www.netacad.com/authoring-resources/courses/ff9e491c-49be-4734-803e-a79e6e83dab1/81e2c0bd-a702-5664-a945-dd7059cb0735/en-US/assets/3.5.5-packet-tracer---investigate-the-tcp-ip-and-osi-models-in-action.pdf_en-US_fc8920d4-7025-4939-b4b8-fcb9039dda8b.pdf)
+
+Study SD-WAN, VXLAN, zero-touch provisioning, zero trust, SASE, SSE, and NAT64 through the design record below. Packet Tracer does not implement those services in this baseline.
+
+### Compare the outage across topology designs (objective 1.6)
+
+Mark the path from PC-A through SW1 and R1 to SRV1. Take down only the SW1 uplink to R1 in your simulator copy. A user in VLAN 10 loses that routed path. The second SW1-to-SW2 link serves a different purpose and supplies no independent gateway. Check reachability and page load before the change, during the outage, and after restoration.
+
+On paper, draw a partial mesh with an alternate path to the gateway and a full mesh with direct links between all drawn nodes. For each drawing, cross out one link and trace a surviving path. Then remove the only router and repeat. Extra links give alternate paths only if forwarding and routing use them. A sole gateway remains a failure point.
+
+### Choose a modern network design (objective 1.8)
+
+Use these supplied requirements to fill the design portion of your checkpoint. Treat the proposed extensions as paper designs. Record which part of the shared topology represents each requirement and which observation would prove acceptance.
+
+| Supplied requirement | Design decision | Acceptance evidence |
+|---|---|---|
+| R2 has fiber and cellular paths. Voice has a loss target. | SD-WAN selects a WAN path by application policy and measured conditions. | The voice path changes after the preferred link exceeds the loss target. |
+| Two sites must carry a tenant Ethernet segment across a routed data center interconnect. | VXLAN encapsulates the tenant’s frames across the routed underlay. | Both endpoints use the expected tenant identifier. A different tenant remains isolated. |
+| A replacement SW2 should enroll using its approved inventory record. | Zero-touch provisioning assigns configuration after device authentication. | Inventory and enrollment records agree on device, site and configuration revision. |
+| A remote operator needs read-only access to the management dashboard. | Zero trust checks user, device and requested action under explicit policy. | An approved read succeeds and a configuration change is denied. |
+| Remote users need web filtering and controlled application access. A branch also needs WAN path selection. | SSE supplies the security services. SASE combines them with WAN networking. | The security policy applies to both. The branch also records WAN path selection. |
+| PC-A and SRV1 need to support both address families during migration. | Dual stack runs IPv4 and IPv6 alongside each other. | The intended service succeeds over each family in separate checks. |
+| IPv6 traffic must cross an intermediate IPv4-only segment between compatible routers. | An IPv6-over-IPv4 tunnel carries IPv6 through the IPv4 network. | The capture shows an outer IPv4 header and the inner IPv6 packet. |
+| An IPv6-only endpoint needs an IPv4-only service by name. | DNS64 supplies a synthetic IPv6 address and NAT64 translates the flow to IPv4. | Verify the DNS answer, the translated IPv4 flow and the service response. |
+
+For a fuller branch example, read [modern cloud network decisions](/network-plus/cloud-computing-infrastructure-concepts/#choose-a-policy-for-a-new-branch-objective-18).
 
 ### Primary reference
 
