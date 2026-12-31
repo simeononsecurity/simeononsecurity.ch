@@ -26,6 +26,8 @@ coverCaption: "Versterk je netwerkcarrière"
 
 ## Bronnen
 
+Raadpleeg de [PDF van N10-009, versie 6.0](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652) voor de actuele onderwerpnamen. De AzureEdge-link hieronder gaat naar versie 4.0.
+
 - [Tips om CompTIA-examens te halen](/articles/tips-and-tricks-for-passing-comptia-exams/)
 - [Network+ oefentest](/network-plus-practice-test/)
 - [Officiële examendoelstellingen voor Network+ N10-009](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)

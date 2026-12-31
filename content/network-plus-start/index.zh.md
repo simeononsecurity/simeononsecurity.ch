@@ -26,6 +26,8 @@ coverCaption: "助力你的网络职业生涯"
 
 ## 学习资源
 
+请查阅[N10-009 第 6.0 版目标（PDF）](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)确认现行主题名称。下方的 AzureEdge 链接指向旧版 4.0。
+
 - [通过 CompTIA 考试的技巧](/articles/tips-and-tricks-for-passing-comptia-exams/)
 - [Network+ 练习测试](/network-plus-practice-test/)
 - [官方 Network+ N10-009 考试目标](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)

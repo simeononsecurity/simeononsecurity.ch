@@ -26,6 +26,8 @@ coverCaption: "Dai impulso alla tua carriera nelle reti"
 
 ## Risorse
 
+Per i nomi aggiornati degli argomenti, consulta il [PDF di N10-009, versione 6.0](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652). Il link AzureEdge qui sotto rimanda alla versione 4.0.
+
 - [Suggerimenti per superare gli esami CompTIA](/articles/tips-and-tricks-for-passing-comptia-exams/)
 - [Test di pratica Network+](/network-plus-practice-test/)
 - [Obiettivi ufficiali dell'esame Network+ N10-009](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)

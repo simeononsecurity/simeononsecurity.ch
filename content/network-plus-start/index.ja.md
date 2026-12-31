@@ -26,6 +26,8 @@ coverCaption: "ネットワーキングのキャリアを後押しする"
 
 ## リソース
 
+現在のトピック名は[N10-009の第6.0版（PDF）](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)で確認してください。下の AzureEdge リンクは旧版の 4.0 を参照しています。
+
 - [CompTIA試験に合格するためのヒント](/articles/tips-and-tricks-for-passing-comptia-exams/)
 - [Network+ 練習テスト](/network-plus-practice-test/)
 - [公式Network+ N10-009試験目標](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)

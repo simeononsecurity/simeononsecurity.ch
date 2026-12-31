@@ -26,6 +26,8 @@ coverCaption: "Укрепите свою карьеру в сетях"
 
 ## Ресурсы
 
+Актуальные названия тем приведены в документе [N10-009, версия 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652). Ссылка AzureEdge ниже ведёт к версии 4.0.
+
 - [Советы по сдаче экзаменов CompTIA](/articles/tips-and-tricks-for-passing-comptia-exams/)
 - [Практический тест Network+](/network-plus-practice-test/)
 - [Официальные цели экзамена Network+ N10-009](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)

@@ -26,11 +26,13 @@ coverCaption: "Impulsa la teva carrera en xarxes"
 
 ## Recursos
 
+Per als noms actuals dels temes, consulta els objectius del document [N10-009, versió 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652). L’enllaç d’AzureEdge de sota correspon a la versió 4.0.
+
 - [Consells per aprovar els exàmens CompTIA](/articles/tips-and-tricks-for-passing-comptia-exams/)
 - [Prova de pràctica de Network+](/network-plus-practice-test/)
 - [Objectius oficials de l'examen Network+ N10-009](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
 - [Vídeos de Network Plus de Professor Messer](https://www.youtube.com/watch?v=As6g6IXcVa4&list=PLG49S3nxzAnlCJiCrOYuRYb6cne864a7G/)
-- [Recursos d'aprenentatge addicionals](/recommendations/learning_resources/)
+- [Recursos d'aprenentatge addicionals (en anglès)](https://simeononsecurity.com/recommendations/learning_resources/)
 
 ## Domini 1: Conceptes de xarxa (23%)
 

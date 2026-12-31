@@ -26,6 +26,8 @@ coverCaption: "Consolidează-ți cariera în rețelistică"
 
 ## Resurse
 
+Consultă [N10-009, versiunea 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652) pentru denumirile actuale ale subiectelor. Linkul AzureEdge de mai jos duce la versiunea 4.0.
+
 - [Sfaturi pentru promovarea examenelor CompTIA](/articles/tips-and-tricks-for-passing-comptia-exams/)
 - [Test de practică Network+](/network-plus-practice-test/)
 - [Obiectivele oficiale ale examenului Network+ N10-009](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)

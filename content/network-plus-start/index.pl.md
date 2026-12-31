@@ -26,6 +26,8 @@ coverCaption: "Rozwijaj swoją karierę w sieciach komputerowych"
 
 ## Zasoby
 
+Aktualne nazwy tematów znajdziesz w dokumencie [N10-009, wersja 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652). Poniższe łącze AzureEdge prowadzi do wersji 4.0.
+
 - [Wskazówki dotyczące zdawania egzaminów CompTIA](/articles/tips-and-tricks-for-passing-comptia-exams/)
 - [Test praktyczny Network+](/network-plus-practice-test/)
 - [Oficjalne cele egzaminu Network+ N10-009](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)

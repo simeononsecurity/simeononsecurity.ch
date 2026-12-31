@@ -26,6 +26,8 @@ coverCaption: "Stärke deine Netzwerk-Karriere"
 
 ## Ressourcen
 
+Die aktuellen Themenbezeichnungen stehen im Dokument [N10-009, Version 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652). Der AzureEdge-Link unten führt zur Version 4.0.
+
 - [Tipps zum Bestehen von CompTIA-Prüfungen](/articles/tips-and-tricks-for-passing-comptia-exams/)
 - [Network+ Übungstest (auf Englisch)](/network-plus-practice-test/)
 - [Offizielle Prüfungsziele für Network+ N10-009](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)

@@ -26,11 +26,13 @@ coverCaption: "مكّن مسيرتك في مجال الشبكات"
 
 ## الموارد
 
+لأسماء الموضوعات الحالية، استخدم [أهداف N10-009، الإصدار 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652). يشير رابط AzureEdge أدناه إلى الإصدار 4.0.
+
 - [نصائح لاجتياز اختبارات CompTIA](/articles/tips-and-tricks-for-passing-comptia-exams/)
 - [اختبار تدريبي لـ Network+](/network-plus-practice-test/)
 - [أهداف اختبار Network+ N10-009 الرسمية](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
 - [فيديوهات Network Plus من Professor Messer](https://www.youtube.com/watch?v=As6g6IXcVa4&list=PLG49S3nxzAnlCJiCrOYuRYb6cne864a7G/)
-- [موارد تعلم إضافية](/recommendations/learning_resources/)
+- [موارد تعلم إضافية (بالإنجليزية)](https://simeononsecurity.com/recommendations/learning_resources/)
 
 ## النطاق 1: مفاهيم الشبكات (23%)
 

@@ -26,11 +26,13 @@ coverCaption: "আপনার নেটওয়ার্কিং ক্যা
 
 ## সম্পদ
 
+বিষয়গুলির বর্তমান নামের জন্য [N10-009 উদ্দেশ্য, সংস্করণ 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652) দেখুন। নিচের AzureEdge লিংকটি 4.0 সংস্করণের।
+
 - [CompTIA পরীক্ষায় পাসের টিপস](/articles/tips-and-tricks-for-passing-comptia-exams/)
 - [Network+ অনুশীলন পরীক্ষা](/network-plus-practice-test/)
 - [সরকারি Network+ N10-009 পরীক্ষার উদ্দেশ্য](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
 - [Professor Messer-এর Network Plus ভিডিও](https://www.youtube.com/watch?v=As6g6IXcVa4&list=PLG49S3nxzAnlCJiCrOYuRYb6cne864a7G/)
-- [অতিরিক্ত শিক্ষার সম্পদ](/recommendations/learning_resources/)
+- [অতিরিক্ত শিক্ষার সম্পদ (ইংরেজিতে)](https://simeononsecurity.com/recommendations/learning_resources/)
 
 ## ডোমেইন 1: নেটওয়ার্কিং ধারণা (23%)
 

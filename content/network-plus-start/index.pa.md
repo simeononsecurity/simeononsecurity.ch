@@ -26,11 +26,13 @@ coverCaption: "ਆਪਣੇ ਨੈੱਟਵਰਕਿੰਗ ਕਰੀਅਰ ਨ�
 
 ## ਸਰੋਤ
 
+ਵਿਸ਼ਿਆਂ ਦੇ ਮੌਜੂਦਾ ਨਾਮਾਂ ਲਈ [N10-009 ਉਦੇਸ਼, ਸੰਸਕਰਣ 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652) ਵੇਖੋ। ਹੇਠਾਂ ਦਿੱਤਾ AzureEdge ਲਿੰਕ 4.0 ਸੰਸਕਰਣ ਦਾ ਹੈ।
+
 - [CompTIA ਪਰੀਖਿਆਵਾਂ ਪਾਸ ਕਰਨ ਦੇ ਸੁਝਾਅ](/articles/tips-and-tricks-for-passing-comptia-exams/)
 - [Network+ ਅਭਿਆਸ ਪਰੀਖਿਆ](/network-plus-practice-test/)
 - [ਅਧਿਕਾਰਤ Network+ N10-009 ਪਰੀਖਿਆ ਉਦੇਸ਼](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
 - [Professor Messer ਦੇ Network Plus ਵੀਡੀਓ](https://www.youtube.com/watch?v=As6g6IXcVa4&list=PLG49S3nxzAnlCJiCrOYuRYb6cne864a7G/)
-- [ਵਾਧੂ ਸਿੱਖਣ ਦੇ ਸਰੋਤ](/recommendations/learning_resources/)
+- [ਵਾਧੂ ਸਿੱਖਣ ਦੇ ਸਰੋਤ (ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ)](https://simeononsecurity.com/recommendations/learning_resources/)
 
 ## ਡੋਮੇਨ 1: ਨੈੱਟਵਰਕਿੰਗ ਸੰਕਲਪ (23%)
 

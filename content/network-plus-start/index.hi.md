@@ -26,11 +26,13 @@ coverCaption: "अपने नेटवर्किंग करियर क�
 
 ## संसाधन
 
+विषयों के मौजूदा नामों के लिए [N10-009 उद्देश्य, संस्करण 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652) देखें। नीचे दिया गया AzureEdge लिंक संस्करण 4.0 का है।
+
 - [CompTIA परीक्षाओं में सफल होने के सुझाव](/articles/tips-and-tricks-for-passing-comptia-exams/)
 - [Network+ अभ्यास परीक्षा](/network-plus-practice-test/)
 - [आधिकारिक Network+ N10-009 परीक्षा उद्देश्य](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
 - [Professor Messer के Network Plus वीडियो](https://www.youtube.com/watch?v=As6g6IXcVa4&list=PLG49S3nxzAnlCJiCrOYuRYb6cne864a7G/)
-- [अतिरिक्त सीखने के संसाधन](/recommendations/learning_resources/)
+- [अतिरिक्त सीखने के संसाधन (अंग्रेज़ी में)](https://simeononsecurity.com/recommendations/learning_resources/)
 
 ## डोमेन 1: नेटवर्किंग अवधारणाएँ (23%)
 

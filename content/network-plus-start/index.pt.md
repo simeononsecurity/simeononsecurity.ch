@@ -26,11 +26,13 @@ coverCaption: "Impulsione sua carreira em redes"
 
 ## Recursos
 
+Consulte o documento [N10-009, versão 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652) para ver os nomes atuais dos tópicos. O link da AzureEdge abaixo leva à versão 4.0.
+
 - [Dicas para passar nos exames CompTIA](/articles/tips-and-tricks-for-passing-comptia-exams/)
 - [Teste de prática Network+](/network-plus-practice-test/)
 - [Objetivos oficiais do exame Network+ N10-009](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
 - [Vídeos Network Plus do Professor Messer](https://www.youtube.com/watch?v=As6g6IXcVa4&list=PLG49S3nxzAnlCJiCrOYuRYb6cne864a7G/)
-- [Recursos adicionais de aprendizagem](/recommendations/learning_resources/)
+- [Recursos adicionais de aprendizagem (em inglês)](https://simeononsecurity.com/recommendations/learning_resources/)
 
 ## Domínio 1: Conceitos de Redes (23%)
 
