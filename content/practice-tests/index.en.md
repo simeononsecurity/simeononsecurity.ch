@@ -34,9 +34,9 @@ For lessons and the CS0-004 V4 checklist, start with the [CySA+ course](/cysa-pl
 | [CompTIA's PenTest+ - Practice Test](/pentest-plus-practice-test)   |  Practice test for CompTIA's PenTest+ (PT0-003) certification. |
 | [CompTIA SecurityX CAS-005 Objective Review](/securityx-cas-005-practice-test/) | One scenario for each of the 23 numbered CAS-005 objectives. Find recovery, cloud policy, and event validation cases in the [SecurityX course](/casp-plus-start/). |
 | [CompTIA SecurityX Supplementary Practice Test](/casp-plus-practice-test) | General recall. Use the separate CAS-005 review for numbered feedback. |
-| [CompTIA SecAI+ CY0-001 Objective Review](/secai-plus-cy0-001-practice-test/) | One scenario for each of the 15 numbered CY0-001 objectives. Find authorization, dependency, and privacy cases in the [SecAI+ course](/secai-plus-start/). |
+| [CompTIA SecAI+ CY0-001 Objective Review](/secai-plus-cy0-001-practice-test/) | One scenario for each of the 15 numbered CY0-001 objectives. Find rollback, independent evaluation, authorization, dependency, and privacy cases in the [SecAI+ course](/secai-plus-start/). |
 | [CompTIA's SecAI+ - Practice Test](/secai-plus-practice-test)   |  Practice test for CompTIA's SecAI+ (CY0-001) certification. |
-| [CompTIA SecOT+ SOT-001 Objective Review](/secot-plus-sot-001-practice-test/) | One scenario for each of the 31 numbered SOT-001 objectives. Find audit, response timing, and notice cases in the [SecOT+ course](/secot-plus-start/). |
+| [CompTIA SecOT+ SOT-001 Objective Review](/secot-plus-sot-001-practice-test/) | One scenario for each of the 31 numbered SOT-001 objectives. Find recovery access, event correlation, and notice cases in the [SecOT+ course](/secot-plus-start/). |
 | [CompTIA's SecOT+ - Practice Test](/secot-plus-practice-test)   |  Practice test for CompTIA's SecOT+ (SOT-001) certification. |
 
 | Cisco Certification Practice Tests           | Description                       |

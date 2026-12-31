@@ -59,8 +59,8 @@ We offer practical skills courses, career playbooks, certification study paths, 
 - #### [CompTIA CySA+ CS0-004 V4 Course and Analyst Cases](/cysa-plus-start/) {#comptia-cysa-course-cs0-003}
 - #### [CompTIA PenTest+ PT0-003 Course and Defensive Cases](/pentest-plus-start/) {#comptia-pentest-course-pt0-003}
 - #### [CompTIA SecurityX CAS-005 Course and Control Cases](/casp-plus-start/) {#comptia-securityx--casp-course-cas-005}
-- #### [CompTIA SecAI+ CY0-001 Course and Defensive AI Cases](/secai-plus-start/) {#comptia-secai-course-cy0-001}
-- #### [CompTIA SecOT+ SOT-001 Course and OT Security Cases](/secot-plus-start/) {#comptia-secot-course-sot-001}
+- #### [CompTIA SecAI+ CY0-001: Defensive AI and Governance Cases](/secai-plus-start/) {#comptia-secai-course-cy0-001}
+- #### [CompTIA SecOT+ SOT-001: Safety and Operational Security Cases](/secot-plus-start/) {#comptia-secot-course-sot-001}
 
 ### Cisco Courses
 
