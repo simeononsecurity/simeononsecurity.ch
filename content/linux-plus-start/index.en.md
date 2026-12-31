@@ -92,6 +92,8 @@ In the [Python interpreter exercise](/linux-plus/scripting-containers-automation
 
 In the [media sanitization exercise](/linux-plus/linux-security/#decide-whether-to-accept-a-media-sanitization-record-36), decide whether a device retirement record proves the approved outcome for the specific drive and its retained snapshot.
 
+Compare [local listeners and remote service records](/linux-plus/linux-system-management/#compare-local-listeners-and-remote-service-records-14), then explain a [changed address mapping](/linux-plus/linux-troubleshooting/#explain-a-changed-address-mapping-53) using lease and switch records.
+
 ## Check Your Work
 
 A reviewer should be able to follow your lab log without guessing the host, command order, or expected result. For each domain, include the initial state, task, command or UI path, observed output, one failure and its cause, verification, and rollback. Redact credentials and personal data. A successful command with no read-back does not show the final state.

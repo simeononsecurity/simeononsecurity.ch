@@ -344,6 +344,18 @@ On a **Netplan** host, inspect the YAML under **`/etc/netplan`** and identify th
 
 **Dual-stack check.** In an approved lab, compare **`ping -4`** and **`ping -6`** results for the same dual-stack host. Modern iputils combines the older **`ping6`** function into **`ping`**. If only IPv6 echo fails, check the IPv6 address and route, then compare the application result before declaring an outage.
 
+### Compare local listeners and remote service records (1.4)
+
+The inventory service should accept requests from the administration network. The guest network should have no access. Review these supplied records for one server and time window.
+
+| Record | Observation | What to check next |
+|---|---|---|
+| Local `ss` output | The inventory process is listening on the server's management address. | Match the bound address to the service configuration. |
+| Nmap inventory from the administration network | The expected TCP service reports `open`. | Check an approved application response for the same destination. |
+| Nmap inventory from the guest network | The same TCP service reports `filtered`. | Look for the matching decision in firewall logs and the rule that applies to the guest path. |
+
+The local record confirms a listening socket. The administration result supports remote reachability from one network. The guest result leaves the port's listening state uncertain from that vantage point. A matching deny log and effective guest rule establish the policy decision. Record the source network, destination, time window and any missing evidence before closing the ticket. [Nmap port state definitions](https://nmap.org/book/man-port-scanning-basics.html)
+
 ## Process and Service Management
 
 Every running program is a **process** with a PID. You list, prioritize, and signal them.

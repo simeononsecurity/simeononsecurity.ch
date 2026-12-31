@@ -1,6 +1,7 @@
 ---
 title: "Linux+ XK0-006 Troubleshooting"
 date: 2025-01-01
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Master Linux troubleshooting for the CompTIA Linux+ XK0-006 exam. Diagnose storage, network, DNS, CPU, memory, authentication, boot, service, and package problems with real commands."
@@ -86,6 +87,18 @@ A workstation loses access after a lease renewal. **Start at the interface** and
 4. **Only one application fails.** Compare the listening address, host firewall policy and service logs from the same time window. Test each address family separately.
 
 *If a fixed-address device and a DHCP client claim one address, correct the allocation conflict and verify stable ownership after renewal.*
+
+### Explain a changed address mapping (5.3)
+
+Three tickets report a brief connection failure. In each, compare the affected VLAN, time window, approved device inventory and service recovery. Decide which record supports a repair and which needs escalation.
+
+| Supplied records | Decision |
+|---|---|
+| DHCP granted a workstation an address already configured on a printer. Two saved neighbor records show the same IPv4 address with different MAC addresses. | Treat it as a duplicate allocation. Correct the conflicting assignment, then check the new lease, stable neighbor mapping and restored service. |
+| The gateway virtual IP and virtual MAC stay the same. The switch learns the virtual MAC on the standby router's approved port immediately after a scheduled VRRP failover. | The topology change matches the approved failover. Confirm the new active router and service reachability. |
+| The switch learns a known server MAC on an unassigned access port. No approved failover or move explains the change. | Preserve the switch, lease and host records and escalate a suspected identity conflict. A single port-learning event cannot establish deliberate spoofing. |
+
+Record the observed address-to-MAC mapping separately from the switch's observed MAC-to-port mapping. They answer different questions. Verify authorized owners before asking for a change to an address, port policy or device configuration. [IPv4 address conflict detection](https://www.rfc-editor.org/rfc/rfc5227.html) · [VRRP virtual router MAC address](https://www.rfc-editor.org/rfc/rfc9568.html#section-7.3)
 
 ## DNS Resolution
 
