@@ -97,6 +97,8 @@ You install the right memory for the board and workload.
 
 *Install matched pairs in the correct colored slots to enable dual-channel mode.*
 
+**Does DDR5 meet the ECC requirement (3.3)?** A desktop workstation requires system-level ECC. A quote lists a non-ECC DDR5 module with on-die ECC. Reject the substitution. On-die correction protects data inside each memory chip. Before approving the build, verify support for the ECC module, processor, motherboard and firmware together. [Kingston ECC memory guide](https://www.kingston.com/en/blog/servers-and-data-centers/what-is-ecc-memory-ssd-enterprise)
+
 ## Storage Devices
 
 You choose storage by speed, interface, and form factor.

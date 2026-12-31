@@ -76,6 +76,8 @@ For daily work, use a **standard account**. Leave Guest disabled and treat Power
 
 **Protection check.** For stale Defender definitions, request the approved security intelligence update and verify the new version and timestamp. Confirm antivirus and the active firewall profile report protection enabled. A managed exception needs an owner and an end time. After authorized maintenance, verify protection resumes and retest the approved application.
 
+**Check the active provider (2.2).** A Windows 11 PC shows Defender Antivirus inactive. In Windows Security, open **Settings** and **Manage providers**. If an approved alternative handles antivirus protection, verify its health and update status. Check the firewall provider and active profile separately. Escalate missing required protection before handoff. [Windows Security app settings](https://support.microsoft.com/en-us/windows/security/windows-security/windows-security-app-settings) and [Microsoft Defender compatibility](https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-antivirus-compatibility)
+
 ## Wireless Security Protocols
 
 You pick the strongest protocol the hardware supports.
@@ -164,6 +166,8 @@ You **harden workstations** with data-at-rest encryption, strong password polici
 ### Plan a safe recovery (2.6–2.8)
 
 **Check the response plan first.** The ten actions listed later in this lesson describe the Windows Home study scenario. Disabling System Restore risks losing existing restore points. Preserve required evidence and confirm an authorized recovery path before changing recovery settings. An approved recovery console or preinstallation environment supports offline work when the installed OS is unreliable.
+
+**Create a recovery point (2.6).** After approved remediation and verification on a Windows Home practice PC, search Start for **Create a restore point**. On the **System Protection** tab, select the Windows drive. If protection is off, choose **Configure**, turn on system protection, set the approved disk limit and select **Apply**. Choose **Create**, enter a description and select **Create** again. Record the result. A restore point protects system settings. Keep a separate backup of personal files. [Microsoft System Protection guide](https://support.microsoft.com/en-us/windows/experience/backup-recovery/system-protection)
 
 Before returning a workstation, verify **scheduled scans**, definition updates and the firewall profile. Disable unused guest access, enforce the assigned screen timeout and log-in schedule, and lock the laptop when unattended. Keep passwords and personally identifiable information out of tickets.
 
@@ -255,6 +259,8 @@ The existing seven-step teaching sequence groups several actions. The 220-1202 o
 ### Data destruction choices
 
 Choose a method for the media and sanitization goal. Wiping or cryptographic erase can address supported storage when the process verifies completion and key handling. Degaussing applies to magnetic media and does not sanitize most solid-state drives. Physical methods include shredding, drilling, crushing, or pulverizing according to the approved standard. Track custody and obtain disposal evidence when required.
+
+**Check the disposal claim (2.9).** A recycler marks a hybrid drive destroyed after degaussing. Hold the disposition open. Degaussing leaves flash storage untreated and fails to establish destruction. Ask for evidence of an approved method covering every storage component and the required sanitization outcome. [NIST media sanitization guide](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-88r2.pdf)
 
 Ordinary formatting changes filesystem structures and does not establish that prior data is unrecoverable. For disposal or reuse, select a sanitization method approved for the exact media, verify completion, and retain the required record. Do not treat a successful format command as proof of secure erasure.
 
