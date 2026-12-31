@@ -95,9 +95,9 @@ Różne urządzenia odgrywają określone role w sieci i mają różne funkcje, 
 
 - **Routery**: Routery są odpowiedzialne za kierowanie ruchem pomiędzy różnymi sieciami. Działają one w warstwie sieciowej (warstwa 3) i wykorzystują protokoły routingu do określenia najlepszej ścieżki transmisji danych.
 
-- Przełączniki**: Przełączniki działają w warstwie łącza danych (warstwa 2) i ułatwiają komunikację między urządzeniami w sieci lokalnej (LAN). Używają adresów MAC do przekazywania pakietów danych do zamierzonego odbiorcy.
+- **Przełączniki**: Przełączniki działają w warstwie łącza danych (warstwa 2) i ułatwiają komunikację między urządzeniami w sieci lokalnej (LAN). Używają adresów MAC do przekazywania pakietów danych do zamierzonego odbiorcy.
 
-- Firewalle**: Firewalle chronią sieci przed nieautoryzowanym dostępem i złośliwym ruchem. Egzekwują one zasady bezpieczeństwa poprzez inspekcję ruchu sieciowego i zezwalanie lub blokowanie określonych połączeń w oparciu o wcześniej zdefiniowane reguły.
+- **Firewalle**: Firewalle chronią sieci przed nieautoryzowanym dostępem i złośliwym ruchem. Egzekwują one zasady bezpieczeństwa poprzez inspekcję ruchu sieciowego i zezwalanie lub blokowanie określonych połączeń w oparciu o wcześniej zdefiniowane reguły.
 
 - **Balansery obciążenia**: Load balancery rozdzielają przychodzący ruch sieciowy na wiele serwerów w celu optymalizacji wykorzystania zasobów, poprawy wydajności i zapewnienia wysokiej dostępności.
 

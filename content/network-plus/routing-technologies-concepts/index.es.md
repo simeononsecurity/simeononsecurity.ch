@@ -93,15 +93,15 @@ La calidad de servicio (QoS) se refiere a la capacidad de una red para priorizar
 
 Los distintos dispositivos desempeñan funciones específicas en una red y tienen características diversas que los hacen adecuados para tareas concretas. Comparemos y contrastemos algunos dispositivos de red comunes y analicemos su ubicación adecuada:
 
-- Enrutadores**: Los routers se encargan de dirigir el tráfico entre diferentes redes. Funcionan en la capa de red (Capa 3) y utilizan protocolos de encaminamiento para determinar la mejor ruta para la transmisión de datos.
+- **Enrutadores**: Los routers se encargan de dirigir el tráfico entre diferentes redes. Funcionan en la capa de red (Capa 3) y utilizan protocolos de encaminamiento para determinar la mejor ruta para la transmisión de datos.
 
-- Conmutadores**: Los conmutadores operan en la capa de enlace de datos (Capa 2) y facilitan la comunicación entre dispositivos dentro de una red de área local (LAN). Utilizan las direcciones MAC para reenviar los paquetes de datos a su destinatario.
+- **Conmutadores**: Los conmutadores operan en la capa de enlace de datos (Capa 2) y facilitan la comunicación entre dispositivos dentro de una red de área local (LAN). Utilizan las direcciones MAC para reenviar los paquetes de datos a su destinatario.
 
-- Cortafuegos**: Los cortafuegos protegen las redes de accesos no autorizados y tráfico malicioso. Aplican políticas de seguridad inspeccionando el tráfico de red y permitiendo o bloqueando conexiones específicas basándose en reglas predefinidas.
+- **Cortafuegos**: Los cortafuegos protegen las redes de accesos no autorizados y tráfico malicioso. Aplican políticas de seguridad inspeccionando el tráfico de red y permitiendo o bloqueando conexiones específicas basándose en reglas predefinidas.
 
-- Equilibradores de carga**: Los equilibradores de carga distribuyen el tráfico de red entrante entre varios servidores para optimizar la utilización de los recursos, mejorar el rendimiento y garantizar una alta disponibilidad.
+- **Equilibradores de carga**: Los equilibradores de carga distribuyen el tráfico de red entrante entre varios servidores para optimizar la utilización de los recursos, mejorar el rendimiento y garantizar una alta disponibilidad.
 
-- Puntos de acceso**: Los puntos de acceso (AP) proporcionan conectividad inalámbrica a los dispositivos de una red. Permiten la comunicación inalámbrica mediante la transmisión y recepción de datos entre los dispositivos inalámbricos y la red cableada.
+- **Puntos de acceso**: Los puntos de acceso (AP) proporcionan conectividad inalámbrica a los dispositivos de una red. Permiten la comunicación inalámbrica mediante la transmisión y recepción de datos entre los dispositivos inalámbricos y la red cableada.
 
 La ubicación de estos dispositivos depende de la arquitectura y los requisitos de la red. **Los enrutadores** suelen situarse en el perímetro de la red para gestionar el tráfico entre redes. **Los conmutadores** se instalan dentro de las LAN para conectar dispositivos y facilitar la comunicación local. **Los cortafuegos** se colocan entre las redes para protegerlas de amenazas externas. **Los equilibradores de carga** se colocan delante de los servidores web para distribuir el tráfico de forma eficiente. **Los puntos de acceso** se colocan estratégicamente para proporcionar cobertura inalámbrica en las zonas deseadas.
 

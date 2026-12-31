@@ -95,13 +95,13 @@ Verschillende apparaten spelen een specifieke rol in een netwerk en hebben versc
 
 - **Routers**: Routers zijn verantwoordelijk voor het sturen van verkeer tussen verschillende netwerken. Ze werken op de netwerklaag (Laag 3) en gebruiken routeringsprotocollen om het beste pad voor gegevensoverdracht te bepalen.
 
-- Schakelaars**: Switches werken op de datalinklaag (laag 2) en vergemakkelijken de communicatie tussen apparaten binnen een lokaal netwerk (LAN). Ze gebruiken MAC-adressen om gegevenspakketten door te sturen naar de beoogde ontvanger.
+- **Schakelaars**: Switches werken op de datalinklaag (laag 2) en vergemakkelijken de communicatie tussen apparaten binnen een lokaal netwerk (LAN). Ze gebruiken MAC-adressen om gegevenspakketten door te sturen naar de beoogde ontvanger.
 
-- Firewalls**: Firewalls beschermen netwerken tegen ongeautoriseerde toegang en kwaadwillig verkeer. Ze dwingen beveiligingsbeleid af door netwerkverkeer te inspecteren en specifieke verbindingen toe te staan of te blokkeren op basis van vooraf gedefinieerde regels.
+- **Firewalls**: Firewalls beschermen netwerken tegen ongeautoriseerde toegang en kwaadwillig verkeer. Ze dwingen beveiligingsbeleid af door netwerkverkeer te inspecteren en specifieke verbindingen toe te staan of te blokkeren op basis van vooraf gedefinieerde regels.
 
-- Loadbalancers**: Load balancers verdelen inkomend netwerkverkeer over meerdere servers om het gebruik van bronnen te optimaliseren, prestaties te verbeteren en een hoge beschikbaarheid te garanderen.
+- **Loadbalancers**: Load balancers verdelen inkomend netwerkverkeer over meerdere servers om het gebruik van bronnen te optimaliseren, prestaties te verbeteren en een hoge beschikbaarheid te garanderen.
 
-- Toegangspunten**: Access points (AP's) bieden draadloze connectiviteit aan apparaten binnen een netwerk. Ze maken draadloze communicatie mogelijk door gegevens te verzenden en te ontvangen tussen draadloze apparaten en het bekabelde netwerk.
+- **Toegangspunten**: Access points (AP's) bieden draadloze connectiviteit aan apparaten binnen een netwerk. Ze maken draadloze communicatie mogelijk door gegevens te verzenden en te ontvangen tussen draadloze apparaten en het bekabelde netwerk.
 
 De plaatsing van deze apparaten hangt af van de netwerkarchitectuur en de vereisten. **Routers** worden meestal aan de rand van het netwerk geplaatst om verkeer tussen netwerken af te handelen. **Switches** worden binnen LAN's geplaatst om apparaten met elkaar te verbinden en lokale communicatie te vergemakkelijken. **Firewalls** worden tussen netwerken geplaatst om bescherming te bieden tegen bedreigingen van buitenaf. **Load balancers** worden voor webservers geplaatst om het verkeer efficiënt te verdelen. **Toegangspunten** worden strategisch geplaatst om draadloze dekking te bieden in de gewenste gebieden.
 
@@ -111,7 +111,7 @@ ______
 
 Inzicht in **routing technologieën en concepten** is cruciaal voor netwerkbeheerders en IT-professionals. **Dynamische routeringsprotocollen** zoals **RIP, OSPF, EIGRP en BGP** automatiseren het proces van het uitwisselen van routeringsinformatie en passen zich aan netwerkveranderingen aan. **Link state, afstandsvector en hybride routeringsprotocollen** bieden verschillende benaderingen om optimale routes te bepalen. **Statische routering en standaardroutes** bieden handmatige controle over routeringsbeslissingen. **Bandbreedtebeheer** technieken zoals **traffic shaping en QoS** zorgen voor een efficiënt netwerkgebruik. Het op de juiste manier vergelijken en plaatsen van netwerkapparaten verbetert de netwerkprestaties en -beveiliging.
 
-Door routingtechnologieën en -concepten** te beheersen, kunnen netwerkbeheerders **robuuste en efficiënte netwerken** bouwen die voldoen aan de eisen van moderne connectiviteit.
+Door **routingtechnologieën en -concepten** te beheersen, kunnen netwerkbeheerders **robuuste en efficiënte netwerken** bouwen die voldoen aan de eisen van moderne connectiviteit.
 
 ## Examendoelen voor routekeuze en redundante gateways
 

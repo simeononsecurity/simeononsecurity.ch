@@ -95,13 +95,13 @@ I diversi dispositivi svolgono ruoli specifici in una rete e hanno caratteristic
 
 - **Router**: I router sono responsabili dell'indirizzamento del traffico tra reti diverse. Operano a livello di rete (Layer 3) e utilizzano protocolli di routing per determinare il percorso migliore per la trasmissione dei dati.
 
-- Switch**: Gli switch operano a livello di collegamento dati (Layer 2) e facilitano la comunicazione tra i dispositivi di una rete locale (LAN). Utilizzano gli indirizzi MAC per inoltrare i pacchetti di dati al destinatario previsto.
+- **Switch**: Gli switch operano a livello di collegamento dati (Layer 2) e facilitano la comunicazione tra i dispositivi di una rete locale (LAN). Utilizzano gli indirizzi MAC per inoltrare i pacchetti di dati al destinatario previsto.
 
 - **Firewall**: I firewall proteggono le reti da accessi non autorizzati e traffico dannoso. Applicano i criteri di sicurezza ispezionando il traffico di rete e consentendo o bloccando connessioni specifiche in base a regole predefinite.
 
-- Bilanciatori di carico**: I bilanciatori di carico distribuiscono il traffico di rete in entrata su più server per ottimizzare l'utilizzo delle risorse, migliorare le prestazioni e garantire un'elevata disponibilità.
+- **Bilanciatori di carico**: I bilanciatori di carico distribuiscono il traffico di rete in entrata su più server per ottimizzare l'utilizzo delle risorse, migliorare le prestazioni e garantire un'elevata disponibilità.
 
-- Punti di accesso**: I punti di accesso (AP) forniscono connettività wireless ai dispositivi di una rete. Consentono la comunicazione wireless trasmettendo e ricevendo dati tra i dispositivi wireless e la rete cablata.
+- **Punti di accesso**: I punti di accesso (AP) forniscono connettività wireless ai dispositivi di una rete. Consentono la comunicazione wireless trasmettendo e ricevendo dati tra i dispositivi wireless e la rete cablata.
 
 La collocazione di questi dispositivi dipende dall'architettura e dai requisiti della rete. I **Router** sono generalmente collocati sul perimetro della rete per gestire il traffico tra le reti. Gli **interruttori** sono distribuiti all'interno delle LAN per collegare i dispositivi e facilitare la comunicazione locale. I **Firewall** sono posizionati tra le reti per proteggere dalle minacce esterne. I **bilanciatori di carico** sono posizionati davanti ai server web per distribuire il traffico in modo efficiente. Gli **Access Point** sono posizionati strategicamente per fornire una copertura wireless nelle aree desiderate.
 

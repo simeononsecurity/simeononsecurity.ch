@@ -95,15 +95,15 @@ Différents dispositifs jouent des rôles spécifiques dans un réseau et prése
 
 - **Routers** : Les routeurs sont chargés de diriger le trafic entre les différents réseaux. Ils opèrent au niveau de la couche réseau (couche 3) et utilisent des protocoles de routage pour déterminer le meilleur chemin pour la transmission des données.
 
-- Commutateurs** : Les commutateurs fonctionnent au niveau de la couche liaison de données (couche 2) et facilitent la communication entre les appareils au sein d'un réseau local (LAN). Ils utilisent les adresses MAC pour transmettre les paquets de données à leur destinataire.
+- **Commutateurs** : Les commutateurs fonctionnent au niveau de la couche liaison de données (couche 2) et facilitent la communication entre les appareils au sein d'un réseau local (LAN). Ils utilisent les adresses MAC pour transmettre les paquets de données à leur destinataire.
 
-- Pare-feu** : Les pare-feu protègent les réseaux contre les accès non autorisés et le trafic malveillant. Ils mettent en œuvre des politiques de sécurité en inspectant le trafic réseau et en autorisant ou en bloquant des connexions spécifiques sur la base de règles prédéfinies.
+- **Pare-feu** : Les pare-feu protègent les réseaux contre les accès non autorisés et le trafic malveillant. Ils mettent en œuvre des politiques de sécurité en inspectant le trafic réseau et en autorisant ou en bloquant des connexions spécifiques sur la base de règles prédéfinies.
 
-- Équilibreurs de charge** : Les répartiteurs de charge distribuent le trafic réseau entrant sur plusieurs serveurs afin d'optimiser l'utilisation des ressources, d'améliorer les performances et d'assurer une haute disponibilité.
+- **Équilibreurs de charge** : Les répartiteurs de charge distribuent le trafic réseau entrant sur plusieurs serveurs afin d'optimiser l'utilisation des ressources, d'améliorer les performances et d'assurer une haute disponibilité.
 
-- Points d'accès** : Les points d'accès (AP) fournissent une connectivité sans fil aux appareils au sein d'un réseau. Ils permettent la communication sans fil en transmettant et en recevant des données entre les appareils sans fil et le réseau câblé.
+- **Points d'accès** : Les points d'accès (AP) fournissent une connectivité sans fil aux appareils au sein d'un réseau. Ils permettent la communication sans fil en transmettant et en recevant des données entre les appareils sans fil et le réseau câblé.
 
-L'emplacement de ces dispositifs dépend de l'architecture et des besoins du réseau. Les **routeurs** sont généralement placés à la périphérie du réseau pour gérer le trafic entre les réseaux. Les **commutateurs** sont déployés au sein des réseaux locaux pour connecter les appareils et faciliter la communication locale. **Les pare-feu sont placés entre les réseaux pour les protéger contre les menaces extérieures. Les **équilibreurs de charge** sont placés devant les serveurs web pour répartir efficacement le trafic. Les **points d'accès** sont placés stratégiquement pour fournir une couverture sans fil dans les zones souhaitées.
+L'emplacement de ces dispositifs dépend de l'architecture et des besoins du réseau. Les **routeurs** sont généralement placés à la périphérie du réseau pour gérer le trafic entre les réseaux. Les **commutateurs** sont déployés au sein des réseaux locaux pour connecter les appareils et faciliter la communication locale. Les **pare-feu** sont placés entre les réseaux pour les protéger contre les menaces extérieures. Les **équilibreurs de charge** sont placés devant les serveurs web pour répartir efficacement le trafic. Les **points d'accès** sont placés stratégiquement pour fournir une couverture sans fil dans les zones souhaitées.
 
 ______
 
