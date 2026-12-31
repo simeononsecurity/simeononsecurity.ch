@@ -173,9 +173,13 @@ For a powered AP with a slow uplink, read the cable certification report. For a 
 - **Termination.** A split pair preserves pin continuity but mixes conductors from different twisted pairs. A simple continuity test misses the resulting crosstalk. Check the wire map and near-end crosstalk results.
 - **Counters.** Record changes over the same interval on both ends. Rising CRC errors during traffic justify checking the physical path. Rising output drops with clean CRC counters point first toward queue pressure. Repeat the workload after one approved correction.
 
+**Check counter continuity.** Two polls show 920 input errors and then 12 on the same interface. The recorded `ifCounterDiscontinuityTime` changed. Discard the interval and check `sysUpTime` for a restart. With stable counters, the next reading of 19 gives seven new input errors. Check the CRC counter separately before blaming the cable. [Interfaces Group MIB](https://www.rfc-editor.org/rfc/rfc2863.html#section-3.1.5)
+
 ### Match the cable to the environment (objective 5.2)
 
 **Shielded twisted pair (STP)** needs compatible terminations and a bonding design. **Unshielded twisted pair (UTP)** relies on pair twisting without a surrounding shield. Near a motor, compare error changes with operating times and ask the installer to check separation and bonding before replacing equipment. Here STP describes cable construction. In a switch topology, STP means Spanning Tree Protocol.
+
+**Check both distances.** A proposed 40GBASE-T Category 8 run uses 26 m of fixed cabling and two 2 m patch cords. The channel totals 30 m. The permanent link exceeds its 24 m limit by 2 m. The channel length passes and the permanent link fails. [Fluke Category 8 specifications](https://www.flukenetworks.com/knowledge-base/applicationstandards-articles-copper/category-8-cabling-fact-sheet.html)
 
 ### Read a duplex fiber test record (objective 5.2)
 

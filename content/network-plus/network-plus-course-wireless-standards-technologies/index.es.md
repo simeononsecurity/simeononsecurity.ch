@@ -109,6 +109,8 @@ Un **AP autónomo** conserva su configuración. Un **AP ligero** recibe polític
 
 **Caso de itinerancia.** Un portátil cambia de oficina. La señal sigue fuerte, cambia el BSSID y falla la autenticación. Revisa primero el perfil de seguridad y los registros de autenticación del segundo AP. Si la autenticación funciona y se pierde la puerta de enlace, compara las asignaciones VLAN. Para calcular la relación señal-ruido (SNR) en dB, resta el ruido en dBm de la potencia recibida en dBm. En el almacén resulta `−74 − (−89) = 15 dB`.
 
+**¿Qué canal conviene elegir?** Las mediciones de señal y ruido describen la calidad de la recepción. Usa un análisis del espectro para comprobar la ocupación de los canales y consulta el inventario de AP para ver los canales asignados a los AP cercanos. En otro ejemplo ficticio, cuatro AP próximos disponen de cuatro canales contiguos permitidos de 20 MHz cada uno dentro de un bloque de 80 MHz. Si asignas el bloque completo a cada AP, los cuatro tendrán que reutilizar el mismo canal. Empieza con un canal distinto de 20 MHz por AP. Antes de aprobar el plan, compara la tasa de transferencia efectiva, los reintentos y el tiempo de ocupación del canal en hora punta. [Guía de Cisco Meraki para redes Wi-Fi de alta densidad](https://documentation.meraki.com/Platform_Management/Dashboard_Administration/Design_and_Configure/Architectures_and_Best_Practices/Cisco_Meraki_Best_Practice_Design/High_Density_Wi-Fi_Deployments)
+
 ## Referencias
 
 - [Federal Communications Commission (FCC)](https://www.fcc.gov/)

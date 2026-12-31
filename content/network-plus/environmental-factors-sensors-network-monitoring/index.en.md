@@ -119,6 +119,8 @@ The port side faces the cold aisle. Choose **port-side intake** for this airflow
 
 **Power check.** Each of two independent feeds supports an approved 900 W equipment load at the required voltage. Existing equipment draws 680 W and the proposed switch adds up to 260 W including its attached devices. During a feed failure, the surviving feed would carry 940 W. Reject the design by 40 W even if normal operation splits the load evenly. Recheck UPS runtime and circuit limits with facilities staff.
 
+**Check runtime separately from capacity.** A separate rack needs ten minutes of battery power. Eaton's 5P1500R-L table lists 11 minutes at 550 W and nine minutes at 660 W. A 110 W addition stays below the 1,100 W output rating and misses the runtime target by one minute. Reject the expansion as proposed. Check battery age, temperature and configuration before accepting a runtime estimate. [Eaton runtime table](https://www.eaton.com/content/dam/eaton/products/backup-power-ups-surge-it-power-distribution/backup-power-ups/eaton-5p-ups/technical-specifications/Eaton-5P-Lithium-ion-TechSpecs-TD153021EN.pdf)
+
 ### Check the room before accepting equipment (objective 2.4)
 
 An example power supply accepts **200 to 240 V**. The proposed outlet provides **120 V**. Reject the placement even with spare wattage. Have qualified facilities staff verify the correct supply and distribution path.

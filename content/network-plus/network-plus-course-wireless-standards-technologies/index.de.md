@@ -109,6 +109,8 @@ Ein **autonomer AP** speichert seine Konfiguration selbst. Ein **zentral gesteue
 
 **Roaming-Beispiel.** Ein Laptop wechselt das Büro. Das Signal bleibt stark, die BSSID wechselt, die Authentifizierung scheitert. Prüfen Sie zuerst Sicherheitsprofil und Authentifizierungsprotokolle des zweiten AP. Gelingt die Anmeldung, aber das Gateway fehlt, vergleichen Sie die VLAN-Zuordnungen. Ziehen Sie für den Signal-Rausch-Abstand (SNR) in dB den Rauschpegel in dBm von der Empfangsleistung in dBm ab. Für das Lager ergibt sich `−74 − (−89) = 15 dB`.
 
+**Welcher Kanal eignet sich am besten?** Die Messwerte für Signalstärke und Rauschen beschreiben die Empfangsqualität. Prüfen Sie die Kanalbelegung mit einer Spektrumanalyse und die Kanalzuweisungen benachbarter APs im AP-Inventar. In einem weiteren fiktiven Beispiel stehen vier benachbarten APs vier zugelassene, direkt aneinandergrenzende Kanäle mit je 20 MHz in einem Block von 80 MHz zur Verfügung. Weisen Sie jedem AP den gesamten Block zu, nutzen alle vier zwangsläufig denselben Kanal. Beginnen Sie mit einem eigenen Kanal von 20 MHz pro AP. Vergleichen Sie vor der Freigabe den Datendurchsatz, die Zahl der Übertragungswiederholungen und die belegte Funkzeit zur Hauptverkehrszeit. [Leitfaden von Cisco Meraki für WLANs mit hoher Gerätedichte](https://documentation.meraki.com/Platform_Management/Dashboard_Administration/Design_and_Configure/Architectures_and_Best_Practices/Cisco_Meraki_Best_Practice_Design/High_Density_Wi-Fi_Deployments)
+
 ## Referenzen
 
 - [Federal Communications Commission (FCC)](https://www.fcc.gov/)

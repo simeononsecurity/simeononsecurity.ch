@@ -114,6 +114,8 @@ Interpret each result narrowly. A successful ping proves a reply to ICMP from on
 | **What crossed the interface?** | Wireshark or `tcpdump` | Save a short pcapng capture with a documented filter. |
 | **Which hosts expose a service?** | Nmap | Scan only systems you own or have permission to assess. |
 
+**Read a saved trace.** Hop three gives no reply. Hop four and the destination respond. Record a missing reply at hop three and check the application endpoint before diagnosing an outage. Routers sometimes limit ICMP Time Exceeded messages. A later hop's reply shows forwarding continued beyond the gap in this trace. [IPv4 router ICMP rate limits](https://www.rfc-editor.org/rfc/rfc1812.html#section-4.3.2.8)
+
 The [Microsoft `nslookup` reference](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup) and [Microsoft `netstat` reference](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat) document current Windows syntax. The [Nmap reference](https://nmap.org/book/man.html) documents scan behavior and options. Tool output describes an observation at one time. Record the timestamp, interface, source address, target, command, and result.
 
 ______

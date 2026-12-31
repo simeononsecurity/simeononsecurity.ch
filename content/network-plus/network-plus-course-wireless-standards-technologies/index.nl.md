@@ -109,6 +109,8 @@ Een **zelfstandig AP** bewaart zijn eigen configuratie. Een **lichtgewicht AP** 
 
 **Overdracht tussen AP’s.** Een laptop gaat naar een ander kantoor. Het signaal blijft sterk, de BSSID verandert en de authenticatie mislukt. Controleer eerst het beveiligingsprofiel en de authenticatielogboeken van het tweede AP. Lukt aanmelden maar verdwijnt de gateway, vergelijk dan de VLAN-toewijzingen. Trek ruis in dBm af van ontvangen vermogen in dBm voor de signaal-ruisverhouding (SNR) in dB. In het magazijn geeft dit `−74 − (−89) = 15 dB`.
 
+**Welk kanaal kies je?** Metingen van signaalsterkte en ruis geven de ontvangstkwaliteit weer. Controleer de kanaalbezetting met een spectrumanalyse en zoek in de AP-inventaris op welke kanalen aan naburige AP’s zijn toegewezen. In een ander fictief voorbeeld beschikken vier naburige AP’s over vier toegestane, aaneengesloten kanalen van elk 20 MHz in één blok van 80 MHz. Als je elk AP het hele blok toewijst, moeten alle vier hetzelfde kanaal gebruiken. Begin met een apart kanaal van 20 MHz per AP. Vergelijk vóór goedkeuring van het plan de effectieve doorvoersnelheid, het aantal hertransmissies en de kanaalbezetting tijdens het drukste uur. [Handleiding van Cisco Meraki voor wifinetwerken met een hoge apparaatdichtheid](https://documentation.meraki.com/Platform_Management/Dashboard_Administration/Design_and_Configure/Architectures_and_Best_Practices/Cisco_Meraki_Best_Practice_Design/High_Density_Wi-Fi_Deployments)
+
 ## Referenties
 
 - [Federal Communications Commission (FCC)](https://www.fcc.gov/)

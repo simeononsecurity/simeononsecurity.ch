@@ -109,6 +109,8 @@ SSID 是客户端看到的无线网络名称。在扩展服务集中，多个接
 
 **漫游案例。** 笔记本电脑从一间办公室移到另一间。信号仍强，BSSID 改变后身份验证失败。先检查第二台 AP 的安全配置和身份验证日志。若身份验证成功但网关不可达，则比较 VLAN 分配。从接收功率（dBm）中减去噪声（dBm），得到信噪比（SNR，单位 dB）。仓库的测量结果为 `−74 − (−89) = 15 dB`。
 
+**该选哪个信道？** 信号和噪声的测量值反映接收状况。结合频谱调查结果和 AP 清单，检查各信道的占用情况以及附近 AP 的信道分配。另举一个假设的例子。4 台相邻的 AP 可使用同一个 80 MHz 频块内的 4 个相邻信道，每个信道的带宽为 20 MHz。如果给每台 AP 分配整个频块，4 台 AP 就必须复用相同的信道。先给每台 AP 分配一个不同的 20 MHz 信道，再比较繁忙时段的吞吐量、重传次数和空口占用时间，然后决定是否采用该方案。 [Cisco Meraki 高密度 Wi-Fi 部署指南](https://documentation.meraki.com/Platform_Management/Dashboard_Administration/Design_and_Configure/Architectures_and_Best_Practices/Cisco_Meraki_Best_Practice_Design/High_Density_Wi-Fi_Deployments)
+
 ## 参考文献
 
 - [Federal Communications Commission (FCC)](https://www.fcc.gov/)

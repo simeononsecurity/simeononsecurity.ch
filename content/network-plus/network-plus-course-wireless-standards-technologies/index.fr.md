@@ -109,6 +109,8 @@ Un **AP autonome** conserve sa configuration. Un **AP léger** reçoit les règl
 
 **Cas d’itinérance.** Un portable change de bureau. Le signal reste fort, le BSSID change et l’authentification échoue. Vérifiez d’abord le profil de sécurité et les journaux d’authentification du second AP. Si l’authentification réussit mais que la passerelle devient inaccessible, comparez les affectations VLAN. Pour obtenir le rapport signal sur bruit (SNR) en dB, soustrayez le bruit en dBm de la puissance reçue en dBm. Dans la réserve, le relevé donne `−74 − (−89) = 15 dB`.
 
+**Quel canal choisir ?** Les mesures du signal et du bruit indiquent la qualité de réception. Vérifiez l’occupation des canaux par une analyse du spectre et consultez l’inventaire des AP pour connaître les canaux attribués aux AP voisins. Dans un autre scénario fictif, quatre AP voisins disposent de quatre canaux contigus autorisés de 20 MHz chacun dans un bloc de 80 MHz. Attribuer le bloc entier à chaque AP oblige les quatre à réutiliser le même canal. Commencez par attribuer un canal distinct de 20 MHz à chaque AP. Avant de valider le plan, comparez le débit utile, le nombre de retransmissions et le temps d’occupation du canal à l’heure de pointe. [Guide Cisco Meraki des réseaux Wi-Fi à haute densité](https://documentation.meraki.com/Platform_Management/Dashboard_Administration/Design_and_Configure/Architectures_and_Best_Practices/Cisco_Meraki_Best_Practice_Design/High_Density_Wi-Fi_Deployments)
+
 ## Références
 
 - [Federal Communications Commission (FCC)](https://www.fcc.gov/)

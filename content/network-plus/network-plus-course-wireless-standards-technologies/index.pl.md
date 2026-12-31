@@ -109,6 +109,8 @@ Zaplanuj na papierze drugi AP dla pracowników. Pozostaw oddzielny AP IoT ze wsp
 
 **Przejście między AP.** Laptop zmienia biuro. Sygnał pozostaje silny, zmienia się BSSID i uwierzytelnianie zawodzi. Najpierw porównaj profil zabezpieczeń i dzienniki uwierzytelniania drugiego AP. Gdy logowanie działa, lecz klient traci bramę, porównaj przydziały VLAN. Aby obliczyć stosunek sygnału do szumu (SNR) w dB, odejmij szum w dBm od mocy odebranej w dBm. Dla magazynu wynik wynosi `−74 − (−89) = 15 dB`.
 
+**Który kanał wybrać?** Pomiary poziomu sygnału i szumu opisują warunki odbioru. Na podstawie pomiarów widma i wykazu AP sprawdź zajętość kanałów oraz ich przydział do sąsiednich AP. W osobnym, fikcyjnym przykładzie dla 4 pobliskich AP dostępne są 4 dozwolone, sąsiadujące ze sobą kanały o szerokości 20 MHz w jednym bloku 80 MHz. Przydzielenie całego bloku każdemu AP wymusza ponowne wykorzystanie tych samych kanałów. Na początek przydziel każdemu AP inny kanał o szerokości 20 MHz. Przed zatwierdzeniem planu porównaj rzeczywistą przepustowość, liczbę retransmisji i czas zajęcia kanału w godzinie szczytu. [Poradnik Cisco Meraki dotyczący sieci Wi-Fi o dużej gęstości klientów](https://documentation.meraki.com/Platform_Management/Dashboard_Administration/Design_and_Configure/Architectures_and_Best_Practices/Cisco_Meraki_Best_Practice_Design/High_Density_Wi-Fi_Deployments)
+
 ## Referencje
 
 - [Federal Communications Commission (FCC)](https://www.fcc.gov/)

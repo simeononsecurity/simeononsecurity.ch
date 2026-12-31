@@ -59,6 +59,8 @@ Connectors and termination standards are crucial for establishing physical conne
 
 - **Ultra-Physical Contact (UPC):** UPC connectors have a flat end face and are widely used in fiber optic systems.
 
+**Check the polish before mating fiber.** Here, flat means non-angled. A UPC end face is slightly rounded. An LC/APC jumper and an LC/UPC port share the LC body style and have incompatible contact surfaces. Match the specified polish at each end to avoid damage. [Fluke fiber connector guide](https://www.flukenetworks.com/blog/cabling-chronicles/101-series-what-apc-connector-and-how-do-i-test-it)
+
 - **F-type Connector:** F-type connectors are used in coaxial cables, primarily for cable television and satellite TV connections.
 
 - **Transceivers/Media Converters:** Transceivers are devices that convert electrical signals to optical signals and vice versa. They are used to connect different types of media, such as fiber to copper or fiber to Ethernet. Common transceiver types include Small Form-Factor Pluggable (SFP), Enhanced Form-Factor Pluggable (SFP+), Quad Small Form-Factor Pluggable (QSFP), and Enhanced Quad Small Form-Factor Pluggable (QSFP+).
@@ -66,6 +68,8 @@ Connectors and termination standards are crucial for establishing physical conne
 #### Termination Standards
 
 - **TIA/EIA-568A and TIA/EIA-568B:** These are termination standards for twisted pair cables. They define the wiring scheme for Ethernet connections. TIA/EIA-568B is the most commonly used standard.
+
+**Read the wiring record.** T568A and T568B name pin assignments. They exchange the orange and green pairs. A straight-through office run specified as T568B at both ends has T568A at one end. Record crossed pairs. A split pair has a different result. Pin continuity passes while conductors lose their intended pairing. [Twisted-pair pin assignments](https://www.flukenetworks.com/knowledge-base/application-or-standards-articles-copper/differences-between-wiring-codes-t568a-vs.html) and [wire map testing](https://www.flukenetworks.com/blog/cabling-chronicles/wire-map-testing-it-s-not-all-about-color)
 
 #### Fiber Types
 

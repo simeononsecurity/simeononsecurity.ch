@@ -155,6 +155,8 @@ Submit **`09-wireless-channel-plan.md`** with purpose, affected nodes, risk, rol
 
 Packet Tracer supplies association evidence, not a calibrated RF survey. Use this floor-plan sample: `Lobby -55/-92/37 dB, Office -62/-91/29 dB, Conference -67/-90/23 dB, Storage -74/-89/15 dB, Hall -59/-92/33 dB, Exterior -78/-88/10 dB`, formatted as RSSI, noise, and SNR. Choose channels and widths from the record. Mark every value as supplied, not observed.
 
+**Which channel wins?** The six signal and noise readings describe reception. Use a spectrum survey and AP inventory for channel occupancy and neighboring AP assignments. In a separate fictional plan, four nearby APs share four permitted adjacent 20 MHz channels in one 80 MHz block. Assigning the whole block to each AP forces channel reuse. Start with one 20 MHz channel per AP and compare busy-hour throughput, retries and airtime before accepting the plan. [Cisco Meraki high-density Wi-Fi guide](https://documentation.meraki.com/Platform_Management/Dashboard_Administration/Design_and_Configure/Architectures_and_Best_Practices/Cisco_Meraki_Best_Practice_Design/High_Density_Wi-Fi_Deployments)
+
 ### Primary references
 
 - [CompTIA Network+ N10-009 exam objectives](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)

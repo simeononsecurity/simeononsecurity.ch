@@ -109,6 +109,8 @@ SSID は端末に見えるネットワーク名です。拡張サービスセッ
 
 **ローミングの例。** ノート PC が別の部屋に移動し、信号は強いまま BSSID が変わり、認証に失敗しました。まず二台目の AP のセキュリティ設定と認証ログを確認します。認証に成功してもゲートウェイに届かなければ VLAN 割り当てを比較します。受信電力（dBm）から雑音（dBm）を引くと信号対雑音比（SNR、dB）が求まります。倉庫の測定値では `−74 − (−89) = 15 dB` です。
 
+**どのチャネルを選びますか？** 信号と雑音の測定値は受信状態を示します。スペクトル調査の結果と AP の一覧を照らし合わせて、各チャネルの使用状況と周辺の AP への割り当てを確認します。別の架空の例では、近接する 4 台の AP に対し、幅 80 MHz の 1 ブロック内で隣り合う 4 つの 20 MHz チャネルが使用可能です。各 AP にブロック全体を割り当てると、どの AP も同じチャネルを使うことになります。まず各 AP に異なる 20 MHz チャネルを 1 つずつ割り当て、混雑時のスループット、再送回数、電波の占有時間を比較してから計画を採用するか決めます。 [Cisco Meraki の高密度 Wi-Fi 設計ガイド](https://documentation.meraki.com/Platform_Management/Dashboard_Administration/Design_and_Configure/Architectures_and_Best_Practices/Cisco_Meraki_Best_Practice_Design/High_Density_Wi-Fi_Deployments)
+
 ## 参考文献
 
 - [Federal Communications Commission (FCC)](https://www.fcc.gov/)
