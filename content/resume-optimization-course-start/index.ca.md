@@ -1,10 +1,10 @@
 ---
-title: "Curs d'optimització del currículum"
+title: "Curs d’optimització del currículum: adaptació i pràctica de presentació"
 lastmod: 2026-12-31
 date: 2026-07-22
 toc: true
 draft: false
-description: "Escriu un currículum fidel a la teva experiència, revisa els fitxers PDF i Word i assaja l’enviament amb la documentació d’una candidatura fictícia."
+description: "Adapta un currículum a una oferta fictícia, revisa els fitxers PDF i Word i comprova que el justificant simulat correspon a la candidatura prevista."
 genre: ["Desenvolupament de carrera", "Redacció de currículums", "Cerca de feina", "Desenvolupament professional", "Productivitat"]
 tags: ["optimització del currículum", "currículum ATS", "curs de redacció de currículums", "superar l'ATS", "optimització de paraules clau", "format del currículum", "carta de presentació", "curs de cerca de feina", "desenvolupament de carrera", "consells per al currículum", "sistema de seguiment de candidats", "curs de currículum", "currículum amb IA", "ATS Resume Improver", "paraules clau del currículum", "vinyetes del currículum", "redacció de cartes de presentació", "adaptació del currículum", "llista de comprovació del currículum", "preparació d'entrevistes"]
 course_landing: true
@@ -39,6 +39,8 @@ Fes servir aquest material als mòduls 5, 7, 8 i 9 si prefereixes evitar ofertes
 Adapta un currículum mestre a l’oferta. Conserva una variant només si una altra família professional exigeix un enfocament diferent. Canvia l’ordre, la redacció i l’èmfasi sense alterar l’experiència ni els resultats.
 
 L’orientació anterior de 3 o 4 versions de base es concreta així: comença amb una versió completa i reserva les variants per a famílies professionals diferents. Evita duplicar fitxers sense un públic definit i canvis justificats amb proves.
+
+**Comprova una afirmació als dos fitxers exportats.** El document mestre diu que en Jordan ha completat la formació d’A+, però el PDF afirma que té la certificació A+ i el DOCX indica la formació. Corregeix l’afirmació sense suport al fitxer d’origen i torna a exportar. Obre tots dos fitxers i revisa la línia corregida. Comprova el nom del fitxer i la referència de l’oferta al registre simulat. El justificant indica l’estat de la presentació. Els fitxers exportats mostren què has declarat.
 
 ______
 

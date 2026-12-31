@@ -1,10 +1,10 @@
 ---
-title: "Cours d'optimisation de CV"
+title: "Cours d’optimisation de CV : adaptation et exercice de candidature"
 lastmod: 2026-12-31
 date: 2026-07-22
 toc: true
 draft: false
-description: "Rédigez un CV fidèle à votre parcours, vérifiez les fichiers PDF et Word et entraînez-vous à envoyer un dossier de candidature fictif."
+description: "Adaptez votre CV à une offre fictive, examinez les fichiers PDF et Word et vérifiez que l’accusé de réception simulé correspond à la candidature prévue."
 genre: ["Développement de carrière", "Rédaction de CV", "Recherche d'emploi", "Développement professionnel", "Productivité"]
 tags: ["optimisation de CV", "CV pour ATS", "cours de rédaction de CV", "passer les ATS", "optimisation des mots-clés", "mise en forme du CV", "lettre de motivation", "cours de recherche d'emploi", "développement de carrière", "conseils de CV", "système de suivi des candidatures", "cours de CV", "CV et IA", "ATS Resume Improver", "mots-clés du CV", "puces du CV", "rédaction de lettre de motivation", "adaptation du CV", "liste de vérification du CV", "préparation à l'entretien"]
 course_landing: true
@@ -39,6 +39,8 @@ Pour les modules 5, 7, 8 et 9, utilisez ce dossier si vous préférez éviter un
 Adaptez un CV maître à l’offre. Gardez une variante seulement pour une autre famille de métiers exigeant un angle différent. Modifiez l’ordre, la formulation et les priorités sans changer les expériences ni les résultats.
 
 Précision sur les 3 à 4 versions de base conseillées précédemment : partez d’un seul CV complet et réservez les variantes aux métiers distincts. Chaque copie exige un public précis et des changements étayés.
+
+**Vérifiez une affirmation dans les deux exports.** Le document maître indique que Jordan a suivi la formation A+. Le PDF affirme que Jordan détient la certification A+, tandis que le DOCX mentionne la formation. Corrigez l’affirmation non étayée dans le fichier source et exportez de nouveau. Ouvrez les deux fichiers et vérifiez la ligne corrigée. Contrôlez le nom du fichier et la référence du poste dans le dossier de candidature simulé. L’accusé de réception indique l’état de la candidature. Les fichiers exportés montrent les affirmations transmises.
 
 ______
 

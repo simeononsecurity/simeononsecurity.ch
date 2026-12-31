@@ -1,10 +1,10 @@
 ---
-title: "Kurs zur Optimierung des Lebenslaufs"
+title: "Kurs zur Lebenslaufoptimierung: Anpassung und Bewerbungspraxis"
 lastmod: 2026-12-31
 date: 2026-07-22
 toc: true
 draft: false
-description: "Schreiben Sie einen wahrheitsgemäßen Lebenslauf, prüfen Sie PDF- und Word-Dateien und üben Sie das Einreichen einer Bewerbung mit fiktiven Unterlagen."
+description: "Passe einen Lebenslauf an eine fiktive Stellenanzeige an, prüfe die PDF- und Word-Dateien und gleiche den simulierten Eingangsbeleg mit der vorgesehenen Bewerbung ab."
 genre: ["Berufliche Entwicklung", "Lebenslauf schreiben", "Jobsuche", "Professionelle Entwicklung", "Produktivität"]
 tags: ["Lebenslauf optimieren", "ATS-Lebenslauf", "Kurs zum Lebenslauf schreiben", "ATS bestehen", "Keyword-Optimierung", "Lebenslauf formatieren", "Anschreiben", "Kurs zur Jobsuche", "berufliche Entwicklung", "Lebenslauf-Tipps", "Bewerbermanagement-System", "Lebenslauf-Kurs", "KI-Lebenslauf", "ATS Resume Improver", "Lebenslauf-Keywords", "Lebenslauf-Stichpunkte", "Anschreiben verfassen", "Lebenslauf anpassen", "Lebenslauf-Checkliste", "Interviewvorbereitung"]
 course_landing: true
@@ -39,6 +39,8 @@ Nutze in den Modulen 5, 7, 8 und 9 statt echter Unterlagen diese realistische St
 Passe einen vollständigen Lebenslauf an. Pflege eine Variante nur bei anderen Berufsfeldern mit eigenen Schwerpunkten. Ändere Reihenfolge, Wortwahl und Gewichtung, nie Erfahrung oder Ergebnisse.
 
 Zur früheren Empfehlung von 3 bis 4 Grundversionen: Beginne mit einer vollständigen Vorlage. Verwende Varianten nur für unterschiedliche Berufsfelder. Vermeide Kopien ohne klare Zielgruppe und belegte Änderungen.
+
+**Prüfe eine Angabe in beiden Exportdateien.** In der Vorlage steht, dass Jordan einen A+-Kurs abgeschlossen hat. In der PDF-Datei steht, Jordan sei A+-zertifiziert, während die DOCX-Datei den Kurs nennt. Korrigiere die unbelegte Angabe in der Quelldatei und exportiere erneut. Öffne beide Dateien und prüfe die korrigierte Zeile. Gleiche Dateiname und Stellennummer mit dem simulierten Bewerbungsprotokoll ab. Der Eingangsbeleg zeigt den Bewerbungsstatus. Die Exportdateien zeigen die eingereichten Angaben.
 
 ______
 

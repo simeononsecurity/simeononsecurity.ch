@@ -1,10 +1,10 @@
 ---
-title: "Kurs optymalizacji CV"
+title: "Kurs optymalizacji CV: dopasowanie i próbne zgłoszenie"
 lastmod: 2026-12-31
 date: 2026-07-22
 toc: true
 draft: false
-description: "Napisz zgodne z prawdą CV, sprawdź pliki PDF i dokumenty programu Word, a następnie przećwicz wysyłanie zgłoszenia z fikcyjnym zestawem dokumentów aplikacyjnych."
+description: "Dopasuj CV do fikcyjnej oferty, sprawdź pliki PDF i Word oraz upewnij się, że próbne potwierdzenie dotyczy właściwego zgłoszenia."
 genre: ["Rozwój kariery", "Pisanie CV", "Poszukiwanie pracy", "Rozwój zawodowy", "Produktywność"]
 tags: ["optymalizacja CV", "CV pod ATS", "kurs pisania CV", "pokonanie ATS", "optymalizacja słów kluczowych", "formatowanie CV", "list motywacyjny", "kurs poszukiwania pracy", "rozwój kariery", "wskazówki do CV", "system śledzenia aplikacji", "kurs CV", "CV z AI", "ATS Resume Improver", "słowa kluczowe w CV", "punkty w CV", "pisanie listu motywacyjnego", "dopasowanie CV", "lista kontrolna CV", "przygotowanie do rozmowy"]
 course_landing: true
@@ -39,6 +39,8 @@ W modułach 5, 7, 8 i 9 zamiast prawdziwych dokumentów wykorzystaj realistyczne
 Dostosuj jedno pełne CV do oferty. Zachowaj wariant tylko dla innej grupy stanowisk wymagającej innych akcentów. Zmieniaj kolejność, słowa i nacisk, zachowując doświadczenie i wyniki.
 
 Doprecyzowanie wcześniejszej rady o 3 lub 4 wersjach bazowych: zacznij od jednej pełnej wersji. Twórz warianty jedynie dla różnych grup stanowisk. Unikaj kopii bez określonego odbiorcy i uzasadnionych zmian.
+
+**Sprawdź jedną informację w obu wyeksportowanych plikach.** Główny dokument podaje, że Jordan ukończył kurs A+. PDF przypisuje mu certyfikat A+, a DOCX wymienia ukończony kurs. Popraw niepotwierdzoną informację w pliku źródłowym i wyeksportuj dokument ponownie. Otwórz oba pliki i sprawdź poprawiony wiersz. Porównaj nazwę pliku oraz numer referencyjny oferty z zapisem próbnego zgłoszenia. Potwierdzenie pokazuje status zgłoszenia. Wyeksportowane pliki pokazują treść, którą przesłano.
 
 ______
 

@@ -1,10 +1,10 @@
 ---
-title: "Curso de optimización de currículums"
+title: "Curso de optimización del currículum: adaptación y práctica de envío"
 lastmod: 2026-12-31
 date: 2026-07-22
 toc: true
 draft: false
-description: "Escribe un currículum fiel a tu experiencia, revisa archivos PDF y Word y practica el envío con los documentos de una candidatura ficticia."
+description: "Adapta tu currículum a una oferta ficticia, revisa los archivos PDF y Word y comprueba que el acuse de recibo simulado corresponde a la candidatura prevista."
 genre: ["Desarrollo de carrera", "Redacción de currículums", "Búsqueda de empleo", "Desarrollo profesional", "Productividad"]
 tags: ["optimización de currículums", "currículum ATS", "curso de redacción de currículums", "superar el ATS", "optimización de palabras clave", "formato de currículum", "carta de presentación", "curso de búsqueda de empleo", "desarrollo de carrera", "consejos para currículums", "sistema de seguimiento de candidatos", "curso de currículum", "currículum con IA", "ATS Resume Improver", "palabras clave del currículum", "viñetas del currículum", "redacción de cartas de presentación", "adaptar el currículum", "lista de verificación del currículum", "preparación de entrevistas"]
 course_landing: true
@@ -39,6 +39,8 @@ Usa este material en los módulos 5, 7, 8 y 9 si prefieres evitar ofertas o curr
 Adapta un currículo maestro a la oferta. Conserva una variante solo si otra familia profesional exige un enfoque distinto. Cambia el orden, la redacción y el énfasis sin alterar la experiencia ni los resultados.
 
 La recomendación anterior de 3 o 4 versiones base se aclara así: empieza con una versión completa y reserva las variantes para familias profesionales distintas. Evita duplicar archivos sin un público definido y cambios respaldados por pruebas.
+
+**Comprueba una afirmación en ambos archivos exportados.** El documento maestro indica que Jordan completó la formación de A+. El PDF afirma que tiene la certificación A+, mientras que el DOCX solo menciona la formación. Corrige la afirmación sin respaldo en el archivo de origen y vuelve a exportar. Abre ambos archivos y revisa la línea corregida. Comprueba el nombre del archivo y la referencia de la vacante en el registro simulado. El acuse de recibo indica el estado de la candidatura. Los archivos exportados muestran las afirmaciones que has presentado.
 
 ______
 

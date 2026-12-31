@@ -1,10 +1,10 @@
 ---
-title: "Curs de optimizare a CV-ului"
+title: "Curs de optimizare a CV-ului: adaptare și exercițiu de depunere"
 lastmod: 2026-12-31
 date: 2026-07-22
 toc: true
 draft: false
-description: "Scrie un CV care reflectă fidel experiența ta, verifică fișierele PDF și Word și simulează trimiterea unui dosar de candidatură fictiv."
+description: "Adaptează CV-ul la un anunț fictiv, verifică fișierele PDF și Word și compară confirmarea simulată cu candidatura pregătită."
 genre: ["Dezvoltare profesională", "Scrierea CV-ului", "Căutarea unui loc de muncă", "Dezvoltare personală", "Productivitate"]
 tags: ["optimizarea CV-ului", "CV pentru ATS", "curs de scriere a CV-ului", "trecerea de ATS", "optimizarea cuvintelor cheie", "formatarea CV-ului", "scrisoare de intenție", "curs de căutare a unui loc de muncă", "dezvoltare profesională", "sfaturi pentru CV", "sistem de urmărire a candidaților", "curs de CV", "CV cu AI", "ATS Resume Improver", "cuvinte cheie în CV", "puncte cheie în CV", "scrierea scrisorii de intenție", "adaptarea CV-ului", "listă de verificare pentru CV", "pregătirea interviului"]
 course_landing: true
@@ -39,6 +39,8 @@ Pentru o analiză aprofundată a instrumentului, citește: **[ATS Resume Improve
 Adaptează un CV principal la anunț. Păstrează o variantă numai dacă altă familie de posturi cere priorități diferite. Schimbă ordinea, formularea și accentul fără a modifica experiența sau rezultatele.
 
 Precizare privind sugestia anterioară de 3 sau 4 versiuni de bază: începe cu una completă și rezervă variantele pentru familii distincte de posturi. Evită copiile fără public clar și modificări susținute de dovezi.
+
+**Verifică o afirmație în ambele fișiere exportate.** Documentul principal spune că Jordan a terminat cursul A+. PDF-ul afirmă că Jordan deține certificarea A+, iar DOCX-ul menționează cursul. Corectează afirmația fără dovezi în fișierul sursă și exportă din nou. Deschide ambele fișiere și verifică rândul corectat, apoi compară numele fișierului și codul postului cu evidența simulată a candidaturii. Confirmarea arată starea depunerii. Fișierele exportate arată ce informații ai declarat.
 
 ______
 

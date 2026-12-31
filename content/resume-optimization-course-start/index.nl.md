@@ -1,10 +1,10 @@
 ---
-title: "Cursus cv-optimalisatie"
+title: "Cursus cv-optimalisatie: aanpassen en solliciteren oefenen"
 lastmod: 2026-12-31
 date: 2026-07-22
 toc: true
 draft: false
-description: "Schrijf een waarheidsgetrouw cv, controleer je pdf- en Word-bestanden en oefen het indienen van een sollicitatie met een fictief sollicitatiedossier."
+description: "Pas je cv aan een fictieve vacature aan, controleer de PDF- en Word-bestanden en kijk of de gesimuleerde ontvangstbevestiging bij de bedoelde sollicitatie hoort."
 genre: ["Loopbaanontwikkeling", "Cv schrijven", "Werk zoeken", "Professionele ontwikkeling", "Productiviteit"]
 tags: ["cv-optimalisatie", "ATS-cv", "cursus cv schrijven", "ATS verslaan", "keyword-optimalisatie", "cv-opmaak", "sollicitatiebrief", "cursus werk zoeken", "loopbaanontwikkeling", "cv-tips", "sollicitatievolgsysteem", "cv-cursus", "AI-cv", "ATS Resume Improver", "cv-keywords", "cv-bullets", "sollicitatiebrief schrijven", "cv afstemmen", "cv-checklist", "sollicitatiegesprek voorbereiden"]
 course_landing: true
@@ -39,6 +39,8 @@ Gebruik in modules 5, 7, 8 en 9 desgewenst deze realistische vacature, onderbouw
 Pas één volledig basis-cv aan de vacature aan. Bewaar alleen een variant als een andere functiegroep andere accenten vereist. Wijzig volgorde, formulering en nadruk zonder ervaring of resultaten te veranderen.
 
 Ter verduidelijking van het eerdere advies over 3 tot 4 basisversies: begin met één volledig cv en maak alleen varianten voor verschillende functiegroepen. Vermijd kopieën zonder duidelijke doelgroep en onderbouwde wijzigingen.
+
+**Controleer één bewering in beide geëxporteerde bestanden.** In de hoofdversie staat dat Jordan de A+-opleiding heeft afgerond. Het PDF-bestand noemt een A+-certificering, terwijl het DOCX-bestand de opleiding vermeldt. Corrigeer de onbewezen bewering in het bronbestand en exporteer opnieuw. Open beide bestanden en controleer de aangepaste regel. Vergelijk ook de bestandsnaam en het vacaturenummer met het gesimuleerde sollicitatierecord. De ontvangstbevestiging geeft de status aan. De bestanden tonen welke beweringen je hebt ingediend.
 
 ______
 

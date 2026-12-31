@@ -1,10 +1,10 @@
 ---
-title: "Curso de Otimização de Currículo"
+title: "Curso de otimização de currículo: adaptação e prática de envio"
 lastmod: 2026-12-31
 date: 2026-07-22
 toc: true
 draft: false
-description: "Escreva um currículo fiel à sua experiência, confira os arquivos PDF e Word e simule o envio de uma candidatura com um conjunto de documentos fictícios."
+description: "Adapte o currículo a uma vaga fictícia, revise os arquivos PDF e Word e confira se o comprovante simulado corresponde à candidatura pretendida."
 genre: ["Desenvolvimento de Carreira", "Redação de Currículo", "Busca de Emprego", "Desenvolvimento Profissional", "Produtividade"]
 tags: ["otimização de currículo", "currículo para ATS", "curso de redação de currículo", "vencer o ATS", "otimização de palavras-chave", "formatação de currículo", "carta de apresentação", "curso de busca de emprego", "desenvolvimento de carreira", "dicas de currículo", "sistema de rastreamento de candidatos", "curso de currículo", "currículo com IA", "ATS Resume Improver", "palavras-chave de currículo", "tópicos de currículo", "redação de carta de apresentação", "adaptação de currículo", "lista de verificação de currículo", "preparação para entrevista"]
 course_landing: true
@@ -39,6 +39,8 @@ Nos módulos 5, 7, 8 e 9, use este material se preferir evitar anúncios ou curr
 Adapte um currículo mestre à vaga. Guarde uma variante apenas se outra família profissional exigir foco diferente. Altere a ordem, a redação e o destaque sem mudar experiências nem resultados.
 
 A sugestão anterior de 3 a 4 versões básicas fica assim: comece com uma versão completa e reserve variantes para famílias profissionais distintas. Evite duplicar arquivos sem público definido e mudanças fundamentadas em evidências.
+
+**Confira uma afirmação nos dois arquivos exportados.** O currículo principal informa que Jordan concluiu o curso de A+. O PDF afirma que Jordan tem a certificação A+, enquanto o DOCX menciona o curso. Corrija a informação sem respaldo no arquivo de origem e exporte novamente. Abra os dois arquivos e confira a linha corrigida. Compare o nome do arquivo e o código da vaga com o registro simulado da candidatura. O comprovante indica a situação do envio. Os arquivos exportados mostram o que foi declarado.
 
 ______
 

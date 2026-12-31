@@ -1,10 +1,10 @@
 ---
-title: "Corso di ottimizzazione del curriculum"
+title: "Corso di ottimizzazione del curriculum: adattamento e prova di invio"
 lastmod: 2026-12-31
 date: 2026-07-22
 toc: true
 draft: false
-description: "Scrivi un curriculum fedele alla tua esperienza, controlla i file PDF e Word e simula l’invio con i documenti di una candidatura fittizia."
+description: "Adatta il curriculum a un annuncio fittizio, controlla i file PDF e Word e verifica che la ricevuta simulata corrisponda alla candidatura prevista."
 genre: ["Sviluppo professionale", "Scrittura del curriculum", "Ricerca di lavoro", "Crescita professionale", "Produttività"]
 tags: ["ottimizzazione del curriculum", "curriculum ATS", "corso di scrittura del curriculum", "superare l'ATS", "ottimizzazione delle parole chiave", "formattazione del curriculum", "lettera di presentazione", "corso di ricerca di lavoro", "sviluppo professionale", "consigli sul curriculum", "sistema di tracciamento delle candidature", "corso sul curriculum", "curriculum con IA", "ATS Resume Improver", "parole chiave del curriculum", "elenchi puntati del curriculum", "scrittura della lettera di presentazione", "personalizzazione del curriculum", "lista di controllo del curriculum", "preparazione al colloquio"]
 course_landing: true
@@ -39,6 +39,8 @@ Nei moduli 5, 7, 8 e 9 usa questo materiale se preferisci evitare annunci o CV r
 Adatta un CV principale all’annuncio. Conserva una variante solo se un’altra famiglia professionale richiede priorità diverse. Cambia ordine, formulazione e rilievo senza alterare esperienze o risultati.
 
 Il precedente suggerimento di 3 o 4 versioni di base si precisa così: parti da una versione completa e riserva le varianti a famiglie professionali distinte. Evita copie prive di destinatari precisi e modifiche documentate.
+
+**Verifica un’affermazione in entrambi i file esportati.** Il documento principale indica che Jordan ha completato la formazione A+. Il PDF afferma che Jordan ha ottenuto la certificazione A+, mentre il DOCX riporta la formazione. Correggi l’affermazione priva di riscontro nel file sorgente e ripeti l’esportazione. Apri entrambi i file e controlla la riga corretta. Verifica il nome del file e il riferimento della posizione nel registro di candidatura simulato. La ricevuta indica lo stato dell’invio. I file esportati mostrano le affermazioni presentate.
 
 ______
 
