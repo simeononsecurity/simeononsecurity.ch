@@ -72,6 +72,29 @@ umask 027    # group loses write, others lose everything
 
 **Calculate from the requested mode (3.3).** Without a parent directory default ACL, a `0027` mask yields `0640` from a file request of `0666`, `0750` from a directory request of `0777` and `0600` from a private file request of `0600`. The calculation clears masked bits and leaves unrequested permissions clear. With a Linux parent default ACL, the inherited ACL takes the place of the umask and the requested mode still limits the result. [Linux `umask` reference](https://man7.org/linux/man-pages/man2/umask.2.html)
 
+### Verify permissions on new and existing files (3.3)
+
+In your Linux lab, run the exercise under Bash in a temporary location without inherited default ACLs. The grouped commands run in a **subshell**, so each `umask` change applies only to the exercise. [GNU stat reference](https://www.gnu.org/software/coreutils/manual/html_node/stat-invocation.html)
+
+```bash
+(
+  set -e
+  permissions_lab=$(mktemp -d)
+  cd "$permissions_lab"
+  umask 077
+  : > personal.txt
+  umask 027
+  : > team.txt
+  mkdir team
+  stat -c '%a %n' personal.txt team.txt team
+  printf 'Practice directory: %s\n' "$permissions_lab"
+)
+```
+
+**Expected modes.** `personal.txt` stays at `600`. The file was created under `077`. The new `team.txt` reads `640`, and the directory `team` reads `750`. The mask removes the disallowed bits from the creation request. Changing the mask leaves existing file modes unchanged. If a new mode differs, check for inherited ACLs and confirm the file was created inside the printed directory.
+
+The temporary parent directory stays private. Mode `750` on its child does not grant another user access through the parent. Verify permissions at each path component before treating a directory as shared.
+
 ## Special Permissions: SUID, SGID, Sticky Bit
 
 Three special bits change how files and directories behave.

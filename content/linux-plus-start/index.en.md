@@ -4,7 +4,7 @@ date: 2025-01-01
 lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Practice all 29 Linux+ XK0-006 objectives in an Ubuntu 24.04 lab. Verify restored files and hard links, then diagnose service and storage failures."
+description: "Practice the 29 Linux+ XK0-006 objectives with an Ubuntu 24.04 lab. Verify restored files, hard links, file modes, and service behavior."
 genre: ["CompTIA Linux+ Course", "Linux Certification", "System Administration", "Linux Security", "Shell Scripting", "CompTIA Certification", "DevOps", "Container Technologies", "Linux Troubleshooting", "Open Source"]
 tags: ["CompTIA Linux+", "XK0-006", "Linux", "system administration", "shell scripting", "bash", "security", "containers", "Docker", "Kubernetes", "automation", "troubleshooting", "file systems", "permissions", "networking", "CompTIA certification", "open source"]
 course_landing: true
@@ -15,9 +15,9 @@ coverCaption: "Master CompTIA Linux+ and Advance Your Linux Administration Skill
 ---
 
 
-**CompTIA Linux+ v8 uses exam XK0-006.** This course follows its five domains. The former XK0-005 exam used four domains with different weights. Check the [official XK0-006 objectives](https://lecbyo.files.cmp.optimizely.com/download/4ae79a48529711f08baa4a1390fb0d85) before you study. Use the objectives as a checklist because this course includes selected examples, not every command or scenario in the blueprint.
+**CompTIA Linux+ v8 uses exam XK0-006.** This course follows its five domains. The former XK0-005 exam used four domains with different weights. Use the [final XK0-006 version 5.0 objectives](https://lecbyo.files.cmp.optimizely.com/download/90b9ac985c0e11f0b004a2a93c999a21) as the study checklist for commands and scenarios beyond the lesson exercises.
 
-For current exam study, follow the [final XK0-006 version 5.0 objectives](https://lecbyo.files.cmp.optimizely.com/download/90b9ac985c0e11f0b004a2a93c999a21). The opening link points to the version 3.0 draft.
+The [version 3.0 draft](https://lecbyo.files.cmp.optimizely.com/download/4ae79a48529711f08baa4a1390fb0d85) remains available for historical reference.
 
 You need a disposable Linux virtual machine, a non-root account with authorized sudo access, a snapshot, and a terminal. The examples use Debian or Ubuntu where noted. Package names and service units differ by distribution. Never practice partitioning, firewall changes, or account lockout on a production host. Record commands, output, changes, and rollback in a private lab log.
 
@@ -86,6 +86,8 @@ Use the [storage performance worksheet](/linux-plus/linux-system-management/#com
 
 In the [hard-link restore lab](/linux-plus/linux-system-management/#preserve-hard-links-during-a-restore-16), compare file contents and inode identity. Record which restore preserves both names as links to the same file.
 
+In the [file creation exercise](/linux-plus/linux-security/#verify-permissions-on-new-and-existing-files-33), compare a file created under the old mask with new files and directories. Check the effective mode before treating a path as shared.
+
 ## Check Your Work
 
 A reviewer should be able to follow your lab log without guessing the host, command order, or expected result. For each domain, include the initial state, task, command or UI path, observed output, one failure and its cause, verification, and rollback. Redact credentials and personal data. A successful command with no read-back does not show the final state.
@@ -95,7 +97,7 @@ Use the [Linux+ practice test](/linux-plus-practice-test/) to find recall gaps. 
 ## Resources
 
 - [Final XK0-006 V8 objectives, version 5.0 PDF](https://lecbyo.files.cmp.optimizely.com/download/90b9ac985c0e11f0b004a2a93c999a21)
-- [CompTIA Linux+ XK0-006 objectives](https://lecbyo.files.cmp.optimizely.com/download/4ae79a48529711f08baa4a1390fb0d85)
+- [Historical XK0-006 draft objectives, version 3.0](https://lecbyo.files.cmp.optimizely.com/download/4ae79a48529711f08baa4a1390fb0d85)
 - [CompTIA exam study tips](/articles/tips-and-tricks-for-passing-comptia-exams/)
 - [XK0-006 objective review](/linux-plus-xk0-006-practice-test/)
 - [Linux+ practice test](/linux-plus-practice-test/)
