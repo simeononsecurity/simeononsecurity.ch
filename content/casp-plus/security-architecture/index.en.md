@@ -183,6 +183,8 @@ You design identity so employees authenticate once and access all systems.
 - **SSO** lets a user authenticate once to an IdP and receive a token accepted by all connected apps.
 - **SCIM** (System for Cross-domain Identity Management) automates user provisioning and deprovisioning across systems so a terminated employee loses access everywhere within minutes.
 
+**Measure revocation (2.4).** Treat removal within minutes as a target. A SCIM acknowledgment records a provisioning result. Verify when each application denies a new sign-in and when existing sessions lose access. Record both times. [SCIM user schema](https://www.rfc-editor.org/rfc/rfc7643#section-4.1.1) and [NIST session requirements](https://pages.nist.gov/800-63-4/sp800-63b.html)
+
 **Check each relying party (2.4).** Single sign-on reuses an authenticated session. Each application should validate the issuer and its own intended audience. Provisioning schedules, connector errors and existing application sessions affect removal time. After a role change, compare directory state, downstream entitlements and a request from an existing session.
 
 For example, payroll and benefits use separate [OpenID Connect clients](https://openid.net/specs/openid-connect-core-1_0.html). If an ID token lists only payroll in its audience (`aud`), benefits must reject the token even when both applications trust the same identity provider.

@@ -218,6 +218,8 @@ CompTIA uses the **PICERL** model for incident response:
 
 Evidence must be collected from most volatile to least volatile to maximize what you capture.
 
+**Set the collection order.** Use the table as an example. Protect people and essential operations first. Within the approved response plan, weigh evidence value, volatility and collection effort. The first row assumes separate platform support for register and cache evidence. Volatility analyzes saved memory images. [Order of volatility](https://www.rfc-editor.org/rfc/rfc3227#section-2.1), [NIST forensic guidance](https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-86.pdf) and [Volatility documentation](https://volatility3.readthedocs.io/en/latest/getting-started-windows-tutorial.html)
+
 | Order | Data type | How to collect |
 |-------|-----------|---------------|
 | 1 | CPU registers, cache | Memory acquisition tool (Volatility/LiME) |

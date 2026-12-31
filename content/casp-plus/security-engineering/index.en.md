@@ -121,6 +121,8 @@ You troubleshoot and harden the protocols that keep traffic authentic and confid
 | **TLS 1.3** | Traffic confidentiality and integrity | Watch for weak cipher suites and expired certificates |
 | **HSTS** | Forces HTTPS; prevents downgrade | Preload list requires minimum 1-year max-age |
 
+**Interpret the checks (3.3).** `dig +dnssec` requests DNSSEC records. Their presence leaves validation unproven. For SPF, count evaluated DNS-dependent mechanisms and modifiers across the policy, including evaluated `include` and `redirect` terms. Exceeding ten of those terms returns `permerror`. [BIND DNSSEC guide](https://bind9.readthedocs.io/en/stable/dnssec-guide.html) and [SPF evaluation limits](https://www.rfc-editor.org/rfc/rfc7208#section-4.6.4)
+
 ```bash
 # Check a domain's email authentication records during troubleshooting
 dig +short TXT example.com | grep "v=spf"
