@@ -123,12 +123,12 @@ Use este registro fictício de **FHRP** na etapa. Os dois gateways existem apena
 
 | Observação | Antes da manutenção | Durante a manutenção |
 |---|---|---|
-| Gateway A | Ativo | Fora de serviço |
-| Gateway B | Em espera | Ativo |
+| Roteador A | Ativo | Fora de serviço |
+| Roteador B | Em espera | Ativo |
 | Gateway do cliente | VIP compartilhado | O mesmo VIP |
 | Solicitação do cliente a um serviço remoto | Sucesso | Tempo de espera esgotado |
 
-**Decisão.** A função mudou como esperado, mas o serviço ainda não voltou. Verifique a rota de saída do gateway B e o caminho de retorno. Mantenha o VIP no cliente e repita o pedido ao serviço depois do reparo.
+**Decisão.** A função mudou como esperado, mas o serviço ainda não voltou. Verifique a rota de saída do roteador B e o caminho de retorno. Mantenha o VIP no cliente e repita o pedido ao serviço depois do reparo.
 
 ### Decida qual rota é instalada e qual encaminha (objetivo 2.1)
 

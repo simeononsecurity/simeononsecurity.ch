@@ -30,11 +30,11 @@ RIP est un protocole à vecteur de distance dont la métrique par défaut compte
 
 ### Open Shortest Path First (OSPF)
 
-OSPF applique l’algorithme de Dijkstra et additionne les coûts de sortie des interfaces. Le chemin de plus faible coût total est préféré. Certains équipements calculent le coût par défaut à partir du débit. Vérifiez le débit de référence et les coûts configurés. [RFC 2328, section 16](https://www.rfc-editor.org/rfc/rfc2328#section-16)
+OSPF applique l’algorithme de Dijkstra et additionne les coûts de sortie des interfaces. Le chemin de plus faible coût total est préféré. Certains équipements calculent le coût par défaut à partir du débit. Vérifiez le débit de référence et les coûts configurés. [Section 16 du RFC 2328](https://www.rfc-editor.org/rfc/rfc2328#section-16)
 
 ### Protocole de routage de passerelle intérieure amélioré (EIGRP)
 
-Cisco a développé EIGRP, un protocole avancé à vecteur de distance. Certains supports le qualifient d’hybride. Il emploie l’algorithme DUAL et gère le partage sur des chemins de coûts différents et l’agrégation de routes.
+Cisco a développé EIGRP, un protocole avancé à vecteur de distance. Certains manuels le qualifient d’hybride. Il emploie l’algorithme DUAL et gère le partage sur des chemins de coûts différents et l’agrégation de routes.
 
 ### Protocole de passerelle frontalière (BGP)
 
