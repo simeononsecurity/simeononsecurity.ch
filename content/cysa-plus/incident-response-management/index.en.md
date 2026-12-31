@@ -1,7 +1,7 @@
 ---
 title: "CySA+ CS0-004 Incident Response and Management"
 date: 2025-01-01
-lastmod: 2026-12-30
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Master incident response and digital forensics for the CompTIA CySA+ CS0-004 exam. Learn the IR lifecycle, containment, chain of custody, memory and disk forensics, malware analysis, and recovery."
@@ -88,7 +88,7 @@ Remove the threat, then restore safely:
 
 ## Coordination and Review
 
-Coordinate with **legal**, **HR**, and **executives** during response, and meet **breach notification** obligations on time. After recovery, run a **post-incident review** that captures what worked, what failed, and which controls to add. Apply threat hunting to confirm the attacker is fully evicted.
+Coordinate with **legal**, **HR**, and **executives** during response, and meet **breach notification** obligations on time. After recovery, run a **post-incident review** that captures what worked, what failed, and which controls to add. Hunt for recurrence across the defined systems and time window. Record observation gaps and evidence for the recovery decision.
 
 **Check whether the evidence supports release (3.2 and 3.3).** The mailbox review finds no further unauthorized changes in the records examined. One endpoint stopped reporting during the incident. Document the missing interval and assign the endpoint review to its owner. Keep release pending if the required monitoring evidence is missing. A clean search covers the records examined. [NIST incident response recovery guidance](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-61r3.pdf)
 

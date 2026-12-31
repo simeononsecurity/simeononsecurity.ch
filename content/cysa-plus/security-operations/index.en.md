@@ -1,7 +1,7 @@
 ---
 title: "CySA+ CS0-004 Security Operations and Threat Intelligence"
 date: 2025-01-01
-lastmod: 2026-12-30
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Master security operations and threat intelligence for the CompTIA CySA+ CS0-004 exam. Learn the SOC, threat intelligence, MITRE ATT&CK, log analysis, SIEM tuning, traffic analysis, and threat hunting."
@@ -24,7 +24,7 @@ A **SOC** monitors and responds around the clock. Analysts work in tiers:
 - **Tier 2** investigates and contains
 - **Tier 3** hunts, reverse-engineers, and tunes detections
 
-An alert moves through a lifecycle: **generation, triage, investigation, escalation or closure**. *Most alerts are false positives, so your triage skill decides how much real work reaches Tier 2.*
+An alert moves through a lifecycle: **generation, triage, investigation, escalation or closure**. Record the evidence for confirmed, false and unresolved outcomes.
 
 Measure the **share of false alerts** in your own queue before assuming a majority. If analysts clear 12 of 60 alerts as false, confirm 18 and leave 30 unresolved, only 20% of the queue has a confirmed false verdict. Keep the unresolved group separate.
 
@@ -92,7 +92,7 @@ IF failed_logins > 10 from one source IN 1 minute
 THEN raise "possible brute force success"
 ```
 
-A Splunk-style query that finds the same pattern:
+A Splunk-style query that counts failed sign-ins over the selected search period:
 
 *The query below checks only the failure count.* To verify the **full sequence**, check event times and the later success in the source records.
 
@@ -122,11 +122,11 @@ sudo tcpdump -n -i eth0 'tcp port 443 and host 203.0.113.10'
 
 ## Email and Phishing Triage
 
-Most intrusions start with email. Read the **headers** to trace the true sender and check authentication:
+Read the **message headers** and delivery records to assess the sending path and authentication results:
 
-- **SPF** confirms the sending server is authorized
-- **DKIM** signs the message so tampering shows
-- **DMARC** tells receivers what to do when SPF or DKIM fails
+- **SPF** checks whether the connecting host is authorized to send for the evaluated envelope identity.
+- **DKIM** validates the signature for the included headers and covered body content against the signing domain.
+- **DMARC policy** communicates the domain owner's requested treatment for messages that fail DMARC evaluation.
 - **DMARC** checks whether passing SPF or DKIM results align with the visible `From` domain, then tells receivers how to handle failures
 
 *A failed DMARC result on a message claiming to be from your CEO is a strong phishing signal.*
