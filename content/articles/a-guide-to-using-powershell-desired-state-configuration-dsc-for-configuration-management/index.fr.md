@@ -1,7 +1,7 @@
 ---
 title: "PowerShell DSC : Guide de démarrage"
 date: 2023-04-02
-lastmod: 2026-11-12
+lastmod: 2026-12-30
 toc: true
 draft: false
 description: "Découvrez la puissance de PowerShell Desired State Configuration (DSC) pour automatiser et gérer les configurations du système pour un environnement sécurisé et conforme."
@@ -29,7 +29,9 @@ PowerShell Desired State Configuration (**DSC**) est un **langage déclaratif** 
 
 ### Installation de PowerShell DSC
 
-Pour commencer à utiliser PowerShell DSC, vous devez installer le **Windows Management Framework (WMF)**. WMF est un paquetage qui inclut PowerShell, DSC et d'autres outils de gestion essentiels. Vous pouvez télécharger la dernière version de WMF à partir de l'adresse suivante [Microsoft Download Center](https://www.microsoft.com/en-us/download/details.aspx?id=54616)
+Utilisez **Windows PowerShell 5.1 et DSC 1.1** pour l’exemple IIS ci-dessous. Windows PowerShell fournit DSC. Sur les anciennes versions de Windows, utilisez [Windows Management Framework 5.1](https://www.microsoft.com/en-us/download/details.aspx?id=54616) seulement si la page de téléchargement liste votre système et si vous devez mettre Windows PowerShell à niveau vers la version 5.1.
+
+Pour les nouvelles configurations sous Windows, Linux ou macOS, évaluez **Microsoft DSC v3**. L’outil `dsc` lit du JSON ou du YAML et s’exécute à la demande sans gestionnaire de configuration local. L’exemple IIS ci-dessous utilise PowerShell et MOF. Consultez le [guide des ressources et adaptateurs de DSC v3](https://learn.microsoft.com/en-us/powershell/dsc/overview?view=dsc-3.0) avant de le porter.
 
 ______
 
@@ -88,7 +90,7 @@ Le National Institute of Standards and Technology (NIST) fournit des lignes dire
 
 ### Loi fédérale sur la gestion de la sécurité de l'information (FISMA)
 
-La loi fédérale sur la gestion de la sécurité de l'information [FISMA](https://www.dhs.gov/cisa/federal-information-security-modernization-act) exige des agences fédérales qu'elles mettent en œuvre un cadre complet pour garantir l'efficacité de leurs contrôles de sécurité de l'information. La gestion de la configuration est un élément clé de la conformité FISMA, et PowerShell DSC peut jouer un rôle essentiel en aidant les organisations à répondre à ces exigences.
+La loi fédérale sur la gestion de la sécurité de l'information [FISMA](https://www.cisa.gov/topics/cyber-threats-and-advisories/federal-information-security-modernization-act) exige des agences fédérales qu'elles mettent en œuvre un cadre complet pour garantir l'efficacité de leurs contrôles de sécurité de l'information. La gestion de la configuration est un élément clé de la conformité FISMA, et PowerShell DSC peut jouer un rôle essentiel en aidant les organisations à répondre à ces exigences.
 ______
 
 ## Conclusion
@@ -100,7 +102,7 @@ ______
 
 - [Documentation officielle de PowerShell Desired State Configuration (DSC)](https://learn.microsoft.com/en-us/powershell/dsc/getting-started/wingettingstarted?view=dsc-1.1)
 - [NIST SP 800-53 - Security and Privacy Controls for Federal Information Systems and Organizations](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf)
-- [Federal Information Security Management Act (FISMA)](https://www.dhs.gov/cisa/federal-information-security-modernization-act)
+- [Federal Information Security Management Act (FISMA)](https://www.cisa.gov/topics/cyber-threats-and-advisories/federal-information-security-modernization-act)
 - [Pester - framework de test pour PowerShell](https://github.com/pester/Pester)
 - [Guide du débutant pour utiliser le chiffrement afin de protéger les données](https://simeononsecurity.com/articles/a-beginners-guide-to-using-encryption-for-data-protection/)
 - [Bonnes pratiques pour installer des correctifs de sécurité sous Windows](https://simeononsecurity.com/articles/best-practices-for-installing-security-patches-on-windows/)

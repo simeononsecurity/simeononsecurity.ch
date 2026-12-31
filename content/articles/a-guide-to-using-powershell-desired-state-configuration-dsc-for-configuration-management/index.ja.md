@@ -1,7 +1,7 @@
 ---
 title: "PowerShell DSC：スタートガイド"
 date: 2023-04-02
-lastmod: 2026-12-02
+lastmod: 2026-12-30
 toc: true
 draft: false
 description: "PowerShell Desired State Configuration (DSC)を使用して、安全でコンプライアンスに準拠した環境のためのシステム構成を自動化および管理する方法を説明します。"
@@ -29,7 +29,9 @@ PowerShell Desired State Configuration (**DSC**) は、PowerShell に組み込�
 
 ### PowerShell DSCのインストール
 
-PowerShell DSCを使い始めるには、**Windows Management Framework** (WMF)をインストールする必要があります。WMFは、PowerShell、DSC、その他の必須管理ツールを含むパッケージです。WMFの最新版は、以下のサイトからダウンロードできます。 [Microsoft Download Center](https://www.microsoft.com/en-us/download/details.aspx?id=54616)
+以下の IIS の例では **Windows PowerShell 5.1 と DSC 1.1** を使用します。DSC は Windows PowerShell に含まれます。古い Windows では、ダウンロードページに対象 OS が掲載されていて、Windows PowerShell を 5.1 に更新する必要がある場合に限り、[Windows Management Framework 5.1](https://www.microsoft.com/en-us/download/details.aspx?id=54616)を使用してください。
+
+Windows、Linux、macOS の新規構成では **Microsoft DSC v3** を検討してください。`dsc` ツールは JSON または YAML を読み込み、ローカル構成マネージャーなしで必要なときに実行します。以下の IIS の例は PowerShell と MOF を使います。移植する前に [DSC v3 のリソースとアダプターのガイド](https://learn.microsoft.com/en-us/powershell/dsc/overview?view=dsc-3.0)を確認してください。
 
 ______
 
@@ -88,7 +90,7 @@ ______
 
 ### 連邦情報セキュリティ管理法(FISMA)
 
-連邦情報セキュリティ管理法 [FISMA](https://www.dhs.gov/cisa/federal-information-security-modernization-act)は、連邦政府機関に対して、情報セキュリティ管理の有効性を確保するための包括的な枠組みを導入することを求めています。構成管理は FISMA コンプライアンスの重要な要素であり、PowerShell DSC は、組織がこれらの要件を満たすために不可欠な役割を果たすことができる。
+連邦情報セキュリティ管理法 [FISMA](https://www.cisa.gov/topics/cyber-threats-and-advisories/federal-information-security-modernization-act)は、連邦政府機関に対して、情報セキュリティ管理の有効性を確保するための包括的な枠組みを導入することを求めています。構成管理は FISMA コンプライアンスの重要な要素であり、PowerShell DSC は、組織がこれらの要件を満たすために不可欠な役割を果たすことができる。
 ______
 
 ## 結論
@@ -100,7 +102,7 @@ ______
 
 - [PowerShell Desired State Configuration (DSC) の公式ドキュメント](https://learn.microsoft.com/en-us/powershell/dsc/getting-started/wingettingstarted?view=dsc-1.1)
 - [NIST SP 800-53 - Security and Privacy Controls for Federal Information Systems and Organizations](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf)
-- [Federal Information Security Management Act (FISMA)](https://www.dhs.gov/cisa/federal-information-security-modernization-act)
+- [Federal Information Security Management Act (FISMA)](https://www.cisa.gov/topics/cyber-threats-and-advisories/federal-information-security-modernization-act)
 - [Pester - PowerShell 用テストフレームワーク](https://github.com/pester/Pester)
 - [データ保護のための暗号化入門](https://simeononsecurity.com/articles/a-beginners-guide-to-using-encryption-for-data-protection/)
 - [Windows にセキュリティパッチをインストールする際のベストプラクティス](https://simeononsecurity.com/articles/best-practices-for-installing-security-patches-on-windows/)

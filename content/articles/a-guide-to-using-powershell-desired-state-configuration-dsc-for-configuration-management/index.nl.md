@@ -1,7 +1,7 @@
 ---
 title: "PowerShell DSC: een startgids"
 date: 2023-04-02
-lastmod: 2026-11-12
+lastmod: 2026-12-30
 toc: true
 draft: false
 description: "Ontdek de kracht van PowerShell Desired State Configuration (DSC) om systeemconfiguraties te automatiseren en te beheren voor een veilige en conforme omgeving."
@@ -29,7 +29,9 @@ PowerShell Desired State Configuration (**DSC**) is een **declaratieve taal** in
 
 ### Installatie van PowerShell DSC
 
-Om met PowerShell DSC aan de slag te gaan, moet u het **Windows Management Framework (WMF)** installeren. WMF is een pakket dat PowerShell, DSC en andere essentiële beheertools bevat. U kunt de laatste versie van WMF downloaden van de [Microsoft Download Center](https://www.microsoft.com/en-us/download/details.aspx?id=54616)
+Gebruik **Windows PowerShell 5.1 en DSC 1.1** voor het IIS-voorbeeld hieronder. DSC is onderdeel van Windows PowerShell. Gebruik op oudere Windows-versies [Windows Management Framework 5.1](https://www.microsoft.com/en-us/download/details.aspx?id=54616) alleen als je besturingssysteem op de downloadpagina staat en je Windows PowerShell moet bijwerken naar versie 5.1.
+
+Overweeg **Microsoft DSC v3** voor nieuwe configuraties op Windows, Linux of macOS. Het hulpprogramma `dsc` leest JSON of YAML en draait op verzoek zonder lokaal configuratiebeheer. Het IIS-voorbeeld hieronder gebruikt PowerShell en MOF. Lees de [handleiding voor DSC v3-resources en adapters](https://learn.microsoft.com/en-us/powershell/dsc/overview?view=dsc-3.0) voordat je het voorbeeld omzet.
 
 ______
 
@@ -88,7 +90,7 @@ Het National Institute of Standards and Technology (NIST) geeft richtlijnen voor
 
 ### Federal Information Security Management Act (FISMA)
 
-De Federal Information Security Management Act [FISMA](https://www.dhs.gov/cisa/federal-information-security-modernization-act) vereist dat federale instanties een uitgebreid kader implementeren om de effectiviteit van hun informatiebeveiligingscontroles te waarborgen. Configuratiebeheer is een belangrijk onderdeel van FISMA-naleving en PowerShell DSC kan een essentiële rol spelen om organisaties te helpen aan deze vereisten te voldoen.
+De Federal Information Security Management Act [FISMA](https://www.cisa.gov/topics/cyber-threats-and-advisories/federal-information-security-modernization-act) vereist dat federale instanties een uitgebreid kader implementeren om de effectiviteit van hun informatiebeveiligingscontroles te waarborgen. Configuratiebeheer is een belangrijk onderdeel van FISMA-naleving en PowerShell DSC kan een essentiële rol spelen om organisaties te helpen aan deze vereisten te voldoen.
 ______
 
 ## Conclusie
@@ -100,7 +102,7 @@ ______
 
 - [Officiële documentatie van PowerShell Desired State Configuration (DSC)](https://learn.microsoft.com/en-us/powershell/dsc/getting-started/wingettingstarted?view=dsc-1.1)
 - [NIST SP 800-53 - Security and Privacy Controls for Federal Information Systems and Organizations](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf)
-- [Federal Information Security Management Act (FISMA)](https://www.dhs.gov/cisa/federal-information-security-modernization-act)
+- [Federal Information Security Management Act (FISMA)](https://www.cisa.gov/topics/cyber-threats-and-advisories/federal-information-security-modernization-act)
 - [Pester - testframework voor PowerShell](https://github.com/pester/Pester)
 - [Een beginnersgids voor versleuteling ter bescherming van gegevens](https://simeononsecurity.com/articles/a-beginners-guide-to-using-encryption-for-data-protection/)
 - [Aanbevolen werkwijzen voor het installeren van beveiligingspatches op Windows](https://simeononsecurity.com/articles/best-practices-for-installing-security-patches-on-windows/)

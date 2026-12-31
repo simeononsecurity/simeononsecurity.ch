@@ -28,7 +28,7 @@ tags:
 cover: /img/cover/a-guide-to-using-powershell-desired-state-configuration-dsc-for-configuration-management.webp
 coverAlt: Una il·lustració amb un terminal PowerShell estilitzat amb símbols abstractes al seu voltant, que representen la gestió de configuració i l'automatització, sobre un fons blau marí intens.
 coverCaption: ''
-lastmod: 2026-10-08
+lastmod: 2026-12-30
 ---
 
 **Una Guia per Utilitzar PowerShell Desired State Configuration (DSC) per a la Gestió de Configuració**
@@ -49,7 +49,9 @@ PowerShell Desired State Configuration (**DSC**) és un **llenguatge declaratiu*
 
 ### Instal·lació de PowerShell DSC
 
-Per començar amb PowerShell DSC, necessitaràs instal·lar el **Windows Management Framework (WMF)**. WMF és un paquet que inclou PowerShell, DSC i altres eines de gestió essencials. Pots descarregar l'última versió de WMF des del [Centre de Descàrregues de Microsoft](https://www.microsoft.com/en-us/download/details.aspx?id=54616).
+Fes servir **Windows PowerShell 5.1 i DSC 1.1** per a l'exemple d'IIS següent. Windows PowerShell inclou DSC. En versions antigues de Windows, instal·la [Windows Management Framework 5.1](https://www.microsoft.com/en-us/download/details.aspx?id=54616) només si el teu sistema operatiu consta a la pàgina de baixada i et cal actualitzar Windows PowerShell a la versió 5.1.
+
+Per a configuracions noves de Windows, Linux o macOS, valora **Microsoft DSC v3**. L'eina `dsc` llegeix JSON o YAML i s'executa sota demanda sense un gestor de configuració local. L'exemple d'IIS següent fa servir PowerShell i MOF. Consulta la [guia de recursos i adaptadors de DSC v3](https://learn.microsoft.com/en-us/powershell/dsc/overview?view=dsc-3.0) abans de migrar-lo.
 
 ______
 
@@ -108,7 +110,7 @@ El National Institute of Standards and Technology (NIST) proporciona directrius 
 
 ### Federal Information Security Management Act (FISMA)
 
-La Federal Information Security Management Act [FISMA](https://www.dhs.gov/cisa/federal-information-security-modernization-act) exigeix que les agències federals implementin un marc integral per assegurar l'efectivitat dels seus controls de seguretat de la informació. La gestió de configuració és un component clau per al compliment de FISMA, i PowerShell DSC pot jugar un paper essencial ajudant les organitzacions a complir aquests requisits.
+La Federal Information Security Management Act [FISMA](https://www.cisa.gov/topics/cyber-threats-and-advisories/federal-information-security-modernization-act) exigeix que les agències federals implementin un marc integral per assegurar l'efectivitat dels seus controls de seguretat de la informació. La gestió de configuració és un component clau per al compliment de FISMA, i PowerShell DSC pot jugar un paper essencial ajudant les organitzacions a complir aquests requisits.
 ______
 
 ## Conclusió
@@ -120,7 +122,7 @@ ______
 
 - [Documentació oficial de PowerShell Desired State Configuration (DSC)](https://learn.microsoft.com/en-us/powershell/dsc/getting-started/wingettingstarted?view=dsc-1.1)
 - [NIST SP 800-53 - Controls de Seguretat i Privacitat per a Sistemes i Organitzacions Federals](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf)
-- [Federal Information Security Management Act (FISMA)](https://www.dhs.gov/cisa/federal-information-security-modernization-act)
+- [Federal Information Security Management Act (FISMA)](https://www.cisa.gov/topics/cyber-threats-and-advisories/federal-information-security-modernization-act)
 - [Pester - Marc de Proves per PowerShell](https://github.com/pester/Pester)
 - [Guia per a Principiants sobre l'Ús de Xifrat per a la Protecció de Dades](https://simeononsecurity.com/articles/a-beginners-guide-to-using-encryption-for-data-protection/)
 - [Millors Pràctiques per Instal·lar Pegats de Seguretat a Windows](https://simeononsecurity.com/articles/best-practices-for-installing-security-patches-on-windows/)

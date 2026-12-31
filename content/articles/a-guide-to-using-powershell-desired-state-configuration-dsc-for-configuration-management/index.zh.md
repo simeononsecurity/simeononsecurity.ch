@@ -28,7 +28,7 @@ tags:
 cover: /img/cover/a-guide-to-using-powershell-desired-state-configuration-dsc-for-configuration-management.webp
 coverAlt: 一幅插图，展示了一个风格化的 PowerShell 终端，周围环绕抽象符号，象征配置管理和自动化，背景为深海军蓝色。
 coverCaption: ''
-lastmod: 2026-10-08
+lastmod: 2026-12-30
 ---
 
 **使用 PowerShell 期望状态配置（DSC）进行配置管理指南**
@@ -49,7 +49,9 @@ PowerShell 期望状态配置（**DSC**）是一种内置于 PowerShell 的**声
 
 ### 安装 PowerShell DSC
 
-要开始使用 PowerShell DSC，您需要安装**Windows 管理框架（WMF）**。WMF 是一个包含 PowerShell、DSC 及其他关键管理工具的软件包。您可以从[微软下载中心](https://www.microsoft.com/en-us/download/details.aspx?id=54616)下载最新版本的 WMF。
+下面的 IIS 示例请使用 **Windows PowerShell 5.1 和 DSC 1.1**。Windows PowerShell 自带 DSC。如果使用较旧的 Windows，只有在下载页列出你的操作系统且需要将 Windows PowerShell 升级到 5.1 时，才使用 [Windows Management Framework 5.1](https://www.microsoft.com/en-us/download/details.aspx?id=54616)。
+
+在 Windows、Linux 或 macOS 上新建配置时，可以评估 **Microsoft DSC v3**。`dsc` 工具读取 JSON 或 YAML，按需运行，无须本地配置管理器。下方的 IIS 示例使用 PowerShell 和 MOF。迁移前请查看 [DSC v3 资源与适配器指南](https://learn.microsoft.com/en-us/powershell/dsc/overview?view=dsc-3.0)。
 
 ______
 
@@ -108,7 +110,7 @@ ______
 
 ### 联邦信息安全管理法案（FISMA）
 
-联邦信息安全管理法案 [FISMA](https://www.dhs.gov/cisa/federal-information-security-modernization-act) 要求联邦机构实施全面框架，以确保其信息安全控制的有效性。配置管理是 FISMA 合规的关键组成部分，PowerShell DSC 在帮助组织满足这些要求方面发挥着重要作用。
+联邦信息安全管理法案 [FISMA](https://www.cisa.gov/topics/cyber-threats-and-advisories/federal-information-security-modernization-act) 要求联邦机构实施全面框架，以确保其信息安全控制的有效性。配置管理是 FISMA 合规的关键组成部分，PowerShell DSC 在帮助组织满足这些要求方面发挥着重要作用。
 ______
 
 ## 结论
@@ -120,7 +122,7 @@ ______
 
 - [PowerShell 期望状态配置（DSC）官方文档](https://learn.microsoft.com/en-us/powershell/dsc/getting-started/wingettingstarted?view=dsc-1.1)
 - [NIST SP 800-53 - 联邦信息系统和组织的安全与隐私控制](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf)
-- [联邦信息安全管理法案（FISMA）](https://www.dhs.gov/cisa/federal-information-security-modernization-act)
+- [联邦信息安全管理法案（FISMA）](https://www.cisa.gov/topics/cyber-threats-and-advisories/federal-information-security-modernization-act)
 - [Pester - PowerShell 测试框架](https://github.com/pester/Pester)
 - [数据保护加密初学者指南](https://simeononsecurity.com/articles/a-beginners-guide-to-using-encryption-for-data-protection/)
 - [Windows 安全补丁安装最佳实践](https://simeononsecurity.com/articles/best-practices-for-installing-security-patches-on-windows/)

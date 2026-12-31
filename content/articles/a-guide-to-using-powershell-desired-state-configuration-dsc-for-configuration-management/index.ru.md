@@ -1,7 +1,7 @@
 ---
 title: "PowerShell DSC: начальное руководство"
 date: 2023-04-02
-lastmod: 2026-11-12
+lastmod: 2026-12-30
 toc: true
 draft: false
 description: "Познакомьтесь с возможностями PowerShell Desired State Configuration (DSC) для автоматизации и управления конфигурациями системы в целях обеспечения безопасности и соответствия требованиям среды."
@@ -29,7 +29,9 @@ PowerShell Desired State Configuration (**DSC**) - это **декларатив
 
 ### Установка PowerShell DSC
 
-Для начала работы с PowerShell DSC необходимо установить **Windows Management Framework (WMF)**. WMF - это пакет, включающий PowerShell, DSC и другие необходимые инструменты управления. Последнюю версию WMF можно загрузить с сайта [Microsoft Download Center](https://www.microsoft.com/en-us/download/details.aspx?id=54616)
+Для примера с IIS ниже используйте **Windows PowerShell 5.1 и DSC 1.1**. DSC входит в Windows PowerShell. В старых выпусках Windows используйте [Windows Management Framework 5.1](https://www.microsoft.com/en-us/download/details.aspx?id=54616), только если ваша система указана на странице загрузки и требуется обновить Windows PowerShell до 5.1.
+
+Для новых конфигураций на Windows, Linux или macOS рассмотрите **Microsoft DSC v3**. Утилита `dsc` читает JSON или YAML и запускается по запросу без локального диспетчера конфигурации. В примере IIS ниже используются PowerShell и MOF. Перед переносом изучите [руководство по ресурсам и адаптерам DSC v3](https://learn.microsoft.com/en-us/powershell/dsc/overview?view=dsc-3.0).
 
 ______
 
@@ -88,7 +90,7 @@ ______
 
 ### Федеральный закон об управлении информационной безопасностью (FISMA)
 
-Федеральный закон об управлении информационной безопасностью [FISMA](https://www.dhs.gov/cisa/federal-information-security-modernization-act) требует от федеральных агентств внедрения комплексной системы обеспечения эффективности средств контроля информационной безопасности. Управление конфигурациями является ключевым компонентом соответствия требованиям FISMA, и PowerShell DSC может сыграть важную роль в обеспечении соответствия организаций этим требованиям.
+Федеральный закон об управлении информационной безопасностью [FISMA](https://www.cisa.gov/topics/cyber-threats-and-advisories/federal-information-security-modernization-act) требует от федеральных агентств внедрения комплексной системы обеспечения эффективности средств контроля информационной безопасности. Управление конфигурациями является ключевым компонентом соответствия требованиям FISMA, и PowerShell DSC может сыграть важную роль в обеспечении соответствия организаций этим требованиям.
 ______
 
 ## Заключение
@@ -100,7 +102,7 @@ ______
 
 - [Официальная документация PowerShell Desired State Configuration (DSC)](https://learn.microsoft.com/en-us/powershell/dsc/getting-started/wingettingstarted?view=dsc-1.1)
 - [NIST SP 800-53 - Security and Privacy Controls for Federal Information Systems and Organizations](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf)
-- [Federal Information Security Management Act (FISMA)](https://www.dhs.gov/cisa/federal-information-security-modernization-act)
+- [Federal Information Security Management Act (FISMA)](https://www.cisa.gov/topics/cyber-threats-and-advisories/federal-information-security-modernization-act)
 - [Pester - платформа тестирования PowerShell](https://github.com/pester/Pester)
 - [Руководство для начинающих по шифрованию данных для их защиты](https://simeononsecurity.com/articles/a-beginners-guide-to-using-encryption-for-data-protection/)
 - [Рекомендации по установке обновлений безопасности в Windows](https://simeononsecurity.com/articles/best-practices-for-installing-security-patches-on-windows/)

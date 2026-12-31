@@ -28,7 +28,7 @@ tags:
 cover: /img/cover/a-guide-to-using-powershell-desired-state-configuration-dsc-for-configuration-management.webp
 coverAlt: رسم توضيحي يظهر محطة PowerShell بأسلوب مميز مع رموز مجردة حولها، تمثل إدارة التكوين والأتمتة، على خلفية زرقاء داكنة.
 coverCaption: ''
-lastmod: 2026-10-08
+lastmod: 2026-12-30
 ---
 
 **دليل لاستخدام PowerShell Desired State Configuration (DSC) لإدارة التكوين**
@@ -49,7 +49,9 @@ PowerShell Desired State Configuration (**DSC**) هو **لغة وصفية** مد
 
 ### تثبيت PowerShell DSC
 
-للبدء مع PowerShell DSC، ستحتاج إلى تثبيت **إطار إدارة ويندوز (WMF)**. WMF هو حزمة تشمل PowerShell، DSC، وأدوات إدارة أساسية أخرى. يمكنك تنزيل أحدث إصدار من WMF من [مركز تنزيل مايكروسوفت](https://www.microsoft.com/en-us/download/details.aspx?id=54616).
+استخدم **Windows PowerShell 5.1 وDSC 1.1** لمثال IIS أدناه. يأتي DSC مع Windows PowerShell. في إصدارات Windows الأقدم، استخدم [Windows Management Framework 5.1](https://www.microsoft.com/en-us/download/details.aspx?id=54616) إذا كان نظامك مدرجًا في صفحة التنزيل وكنت بحاجة إلى ترقية Windows PowerShell إلى 5.1.
+
+للتهيئات الجديدة على Windows أو Linux أو macOS، قيّم **Microsoft DSC v3**. تقرأ أداة `dsc` ملفات JSON أو YAML وتعمل عند الطلب من دون مدير تكوين محلي. يستخدم مثال IIS أدناه PowerShell وMOF. راجع [دليل موارد DSC v3 ومهايئاته](https://learn.microsoft.com/en-us/powershell/dsc/overview?view=dsc-3.0) قبل نقل المثال.
 
 ______
 
@@ -108,7 +110,7 @@ ______
 
 ### قانون إدارة أمن المعلومات الفيدرالي (FISMA)
 
-يتطلب قانون إدارة أمن المعلومات الفيدرالي [FISMA](https://www.dhs.gov/cisa/federal-information-security-modernization-act) من الوكالات الفيدرالية تنفيذ إطار شامل لضمان فعالية ضوابط أمن المعلومات الخاصة بها. إدارة التكوين هي مكون رئيسي للامتثال لـ FISMA، ويمكن لـ PowerShell DSC أن يلعب دورًا أساسيًا في مساعدة المؤسسات على تلبية هذه المتطلبات.
+يتطلب قانون إدارة أمن المعلومات الفيدرالي [FISMA](https://www.cisa.gov/topics/cyber-threats-and-advisories/federal-information-security-modernization-act) من الوكالات الفيدرالية تنفيذ إطار شامل لضمان فعالية ضوابط أمن المعلومات الخاصة بها. إدارة التكوين هي مكون رئيسي للامتثال لـ FISMA، ويمكن لـ PowerShell DSC أن يلعب دورًا أساسيًا في مساعدة المؤسسات على تلبية هذه المتطلبات.
 ______
 
 ## الخاتمة
@@ -120,7 +122,7 @@ ______
 
 - [التوثيق الرسمي لـ PowerShell Desired State Configuration (DSC)](https://learn.microsoft.com/en-us/powershell/dsc/getting-started/wingettingstarted?view=dsc-1.1)
 - [NIST SP 800-53 - ضوابط الأمان والخصوصية للأنظمة والمعلومات الفيدرالية](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf)
-- [قانون إدارة أمن المعلومات الفيدرالي (FISMA)](https://www.dhs.gov/cisa/federal-information-security-modernization-act)
+- [قانون إدارة أمن المعلومات الفيدرالي (FISMA)](https://www.cisa.gov/topics/cyber-threats-and-advisories/federal-information-security-modernization-act)
 - [Pester - إطار اختبار PowerShell](https://github.com/pester/Pester)
 - [دليل المبتدئين لاستخدام التشفير لحماية البيانات](https://simeononsecurity.com/articles/a-beginners-guide-to-using-encryption-for-data-protection/)
 - [أفضل الممارسات لتثبيت تصحيحات الأمان على ويندوز](https://simeononsecurity.com/articles/best-practices-for-installing-security-patches-on-windows/)

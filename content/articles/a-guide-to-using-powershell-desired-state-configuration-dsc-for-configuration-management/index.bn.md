@@ -28,7 +28,7 @@ tags:
 cover: /img/cover/a-guide-to-using-powershell-desired-state-configuration-dsc-for-configuration-management.webp
 coverAlt: একটি চিত্র যেখানে একটি স্টাইলাইজড PowerShell টার্মিনাল এবং এর চারপাশে বিমূর্ত প্রতীক রয়েছে, যা কনফিগারেশন ম্যানেজমেন্ট এবং অটোমেশনকে প্রতিনিধিত্ব করে, গভীর নেভি ব্যাকগ্রাউন্ডে স্থাপিত।
 coverCaption: ''
-lastmod: 2026-12-02
+lastmod: 2026-12-30
 ---
 
 **কনফিগারেশন ম্যানেজমেন্টের জন্য PowerShell Desired State Configuration (DSC) ব্যবহারের একটি গাইড**
@@ -49,7 +49,9 @@ PowerShell Desired State Configuration (**DSC**) হল PowerShell-এ নির
 
 ### PowerShell DSC ইনস্টল করা
 
-PowerShell DSC শুরু করতে, আপনাকে **Windows Management Framework (WMF)** ইনস্টল করতে হবে। WMF একটি প্যাকেজ যা PowerShell, DSC এবং অন্যান্য গুরুত্বপূর্ণ ম্যানেজমেন্ট টুল অন্তর্ভুক্ত করে। আপনি সর্বশেষ WMF সংস্করণ [Microsoft Download Center](https://www.microsoft.com/en-us/download/details.aspx?id=54616) থেকে ডাউনলোড করতে পারেন।
+নিচের IIS উদাহরণে **Windows PowerShell 5.1 ও DSC 1.1** ব্যবহার করুন। Windows PowerShell-এর সঙ্গে DSC থাকে। পুরোনো Windows-এ [Windows Management Framework 5.1](https://www.microsoft.com/en-us/download/details.aspx?id=54616) তখনই ব্যবহার করুন, যখন ডাউনলোড পাতায় আপনার অপারেটিং সিস্টেম তালিকাভুক্ত এবং Windows PowerShell-কে 5.1-এ উন্নীত করা দরকার।
+
+নতুন Windows, Linux বা macOS কনফিগারেশনের জন্য **Microsoft DSC v3** বিবেচনা করুন। `dsc` টুল JSON বা YAML পড়ে এবং স্থানীয় কনফিগারেশন ম্যানেজার ছাড়াই চাহিদামতো চলে। নিচের IIS উদাহরণে PowerShell ও MOF ব্যবহৃত হয়েছে। উদাহরণটি স্থানান্তরের আগে [DSC v3-এর রিসোর্স ও অ্যাডাপ্টার নির্দেশনা](https://learn.microsoft.com/en-us/powershell/dsc/overview?view=dsc-3.0) দেখুন।
 
 ______
 
@@ -108,7 +110,7 @@ ______
 
 ### ফেডারেল ইনফরমেশন সিকিউরিটি ম্যানেজমেন্ট অ্যাক্ট (FISMA)
 
-ফেডারেল ইনফরমেশন সিকিউরিটি ম্যানেজমেন্ট অ্যাক্ট [FISMA](https://www.dhs.gov/cisa/federal-information-security-modernization-act) ফেডারেল সংস্থাগুলোকে তাদের তথ্য নিরাপত্তা নিয়ন্ত্রণের কার্যকারিতা নিশ্চিত করার জন্য একটি বিস্তৃত কাঠামো বাস্তবায়ন করতে বাধ্য করে। কনফিগারেশন ম্যানেজমেন্ট FISMA সম্মতির একটি মূল উপাদান, এবং PowerShell DSC প্রতিষ্ঠানগুলোকে এই প্রয়োজনীয়তা পূরণে গুরুত্বপূর্ণ ভূমিকা রাখতে পারে।
+ফেডারেল ইনফরমেশন সিকিউরিটি ম্যানেজমেন্ট অ্যাক্ট [FISMA](https://www.cisa.gov/topics/cyber-threats-and-advisories/federal-information-security-modernization-act) ফেডারেল সংস্থাগুলোকে তাদের তথ্য নিরাপত্তা নিয়ন্ত্রণের কার্যকারিতা নিশ্চিত করার জন্য একটি বিস্তৃত কাঠামো বাস্তবায়ন করতে বাধ্য করে। কনফিগারেশন ম্যানেজমেন্ট FISMA সম্মতির একটি মূল উপাদান, এবং PowerShell DSC প্রতিষ্ঠানগুলোকে এই প্রয়োজনীয়তা পূরণে গুরুত্বপূর্ণ ভূমিকা রাখতে পারে।
 ______
 
 ## উপসংহার
@@ -120,7 +122,7 @@ ______
 
 - [PowerShell Desired State Configuration (DSC) অফিসিয়াল ডকুমেন্টেশন](https://learn.microsoft.com/en-us/powershell/dsc/getting-started/wingettingstarted?view=dsc-1.1)
 - [NIST SP 800-53 - ফেডারেল তথ্য সিস্টেম এবং সংস্থার জন্য নিরাপত্তা ও গোপনীয়তা নিয়ন্ত্রণ](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf)
-- [ফেডারেল ইনফরমেশন সিকিউরিটি ম্যানেজমেন্ট অ্যাক্ট (FISMA)](https://www.dhs.gov/cisa/federal-information-security-modernization-act)
+- [ফেডারেল ইনফরমেশন সিকিউরিটি ম্যানেজমেন্ট অ্যাক্ট (FISMA)](https://www.cisa.gov/topics/cyber-threats-and-advisories/federal-information-security-modernization-act)
 - [Pester - PowerShell টেস্টিং ফ্রেমওয়ার্ক](https://github.com/pester/Pester)
 - [ডেটা সুরক্ষার জন্য এনক্রিপশন ব্যবহারের জন্য একজন শিক্ষানবিশের গাইড](https://simeononsecurity.com/articles/a-beginners-guide-to-using-encryption-for-data-protection/)
 - [Windows-এ সিকিউরিটি প্যাচ ইনস্টল করার সেরা অনুশীলন](https://simeononsecurity.com/articles/best-practices-for-installing-security-patches-on-windows/)
