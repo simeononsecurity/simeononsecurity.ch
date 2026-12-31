@@ -96,6 +96,8 @@ coverAlt: "An abstract digital illustration of an AI brain network intertwined w
 
 Work through all four domains, then test your readiness with the [CompTIA SecAI+ Practice Test](/secai-plus-practice-test/) before exam day. *SecAI+ pairs well with Security+, CySA+, and PenTest+, so review those foundations if you need them.* For more certification courses and hands-on playbooks, visit [Courses and Playbooks](/courses-and-playbooks/).
 
+The [CompTIA SecAI+ CY0-001 Objective Review](/secai-plus-cy0-001-practice-test/) adds one scenario for each of the 15 numbered objectives. Use the feedback to revisit model evaluation, access controls, evidence handling and AI governance.
+
 ## Numbered CY0-001 objective crosswalk
 
 Use the [official SecAI+ CY0-001 objectives PDF](https://lecbyo.files.cmp.optimizely.com/download/856bb680aa9f11f09c4adeeca108c729) to check each numbered objective and its detailed bullets. The table maps the published objective groups to lessons. A link does not establish complete coverage of every item or scenario.

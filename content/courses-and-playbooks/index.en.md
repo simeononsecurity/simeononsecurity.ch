@@ -98,6 +98,7 @@ We offer practical skills courses, career playbooks, certification study paths, 
 - [CompTIA PenTest+ Practice Test](/pentest-plus-practice-test/)
 - [CompTIA SecurityX CAS-005 Objective Review](/securityx-cas-005-practice-test/)
 - [CompTIA SecurityX (CASP+) Practice Test](/casp-plus-practice-test/)
+- [CompTIA SecAI+ CY0-001 Objective Review](/secai-plus-cy0-001-practice-test/)
 - [CompTIA SecAI+ Practice Test](/secai-plus-practice-test/)
 - [CompTIA SecOT+ Practice Test](/secot-plus-practice-test/)
 - [EC-Council CEH Practice Test](/ceh-practice-test/)
