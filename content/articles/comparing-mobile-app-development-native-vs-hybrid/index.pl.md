@@ -1,7 +1,7 @@
 ---
 title: "Natywne a hybrydowe tworzenie aplikacji mobilnych: Kompleksowe porównanie"
 date: 2023-06-07
-lastmod: 2026-12-30
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Poznaj różnice i zalety natywnego i hybrydowego podejścia do tworzenia aplikacji, aby dokonać świadomego wyboru dla następnego projektu."
@@ -16,7 +16,7 @@ Rozwój aplikacji mobilnych odnotował znaczny wzrost na przestrzeni lat, zapewn
 
 {{< youtube id="xOGyR6ibez0" >}}
 
-## Native App Development
+## Tworzenie aplikacji natywnych {#native-app-development}
 
 {{< youtube id="FheOKl6DvsA" >}}
 

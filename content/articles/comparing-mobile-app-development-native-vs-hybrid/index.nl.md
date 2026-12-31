@@ -1,7 +1,7 @@
 ---
 title: "Ontwikkeling van native vs. hybride mobiele apps: Een uitgebreide vergelijking"
 date: 2023-06-07
-lastmod: 2026-12-30
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Ontdek de verschillen en voordelen van native en hybride app-ontwikkeling om een weloverwogen keuze te maken voor uw volgende project."
@@ -16,7 +16,7 @@ De ontwikkeling van mobiele apps is in de loop der jaren sterk gegroeid en biedt
 
 {{< youtube id="xOGyR6ibez0" >}}
 
-## Native App Development
+## Native apps ontwikkelen {#native-app-development}
 
 {{< youtube id="FheOKl6DvsA" >}}
 
