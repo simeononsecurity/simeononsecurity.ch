@@ -3,7 +3,7 @@ title: "Notions de réseau : sous-réseaux, découpage en sous-réseaux et conce
 draft: false
 toc: true
 date: 2023-07-23
-lastmod: 2026-11-13
+lastmod: 2026-12-30
 description: "Découvrez les bases des sous-réseaux, du découpage en sous-réseaux et des VLAN pour gérer efficacement votre réseau et renforcer sa sécurité."
 genre: ["Notions de réseau", "Découpage en sous-réseaux", "VLAN", "Gestion réseau", "Sécurité réseau", "Adressage IP", "Segmentation réseau", "Utilisation efficace des ressources", "Performances réseau", "IPv4"]
 tags: ["notions de réseau", "sous-réseaux", "découpage en sous-réseaux", "VLAN", "gestion réseau", "sécurité réseau", "adressage IP", "segmentation réseau", "utilisation efficace des ressources", "performances réseau", "IPv4", "configuration de sous-réseau", "masques de sous-réseau", "attribution d’adresses IP", "communication inter-VLAN", "ports de commutateur", "configuration VLAN", "interfaces VLAN", "connectivité réseau", "réseaux subdivisés", "domaines de diffusion", "mesures de sécurité", "plage d’adresses IP", "exemples de sous-réseaux", "déploiement VLAN", "administration réseau", "configuration de commutateur", "configuration de routeur", "évolutivité réseau", "communication et transfert de données", "réseaux efficaces"]
@@ -60,7 +60,7 @@ Supposons que nous disposions de la plage 192.168.0.0/24 et souhaitions créer q
 
 1. **Étape 1 : Définir les besoins du réseau :** Il nous faut quatre sous-réseaux avec le même nombre d’hôtes.
 
-2. **Étape 2 : Choisir un plan d’adressage IP :** Nous choisissons un masque /26, qui fournit 64 adresses par sous-réseau.
+2. **Étape 2 : Choisir un plan d’adressage IP :** Le masque `/26` donne 64 adresses au total, dont 62 utilisables par les hôtes dans chaque sous-réseau.
 
 3. **Étape 3 : Calculer les masques de sous-réseau :** Le masque /26 est 255.255.255.192.
 
@@ -72,6 +72,40 @@ Supposons que nous disposions de la plage 192.168.0.0/24 et souhaitions créer q
    - sous-réseau 4: 192.168.0.192/26
 
 5. **Étape 5 : Tester et vérifier :** Nous vérifions la connectivité entre les appareils de chaque sous-réseau.
+
+#### Vérifier les quatre plages `/26`
+
+Supposons qu'une feuille de planification réserve quatre réseaux de même taille et indique `.63` comme dernière adresse utilisable du premier sous-réseau. Vérifiez les limites avec Python 3 avant d'attribuer les adresses. L'exercice fonctionne hors ligne avec les [adresses de documentation de la RFC 5737](https://www.rfc-editor.org/rfc/rfc5737.html) à la place des adresses privées ci-dessus. Il vous faut Python 3 et un terminal.
+
+Enregistrez le code sous `check_subnets.py`, puis lancez `python3 check_subnets.py`.
+
+```python
+from ipaddress import ip_address, ip_network
+
+parent = ip_network("192.0.2.0/24")
+subnets = list(parent.subnets(new_prefix=26))
+for subnet in subnets:
+    hosts = list(subnet.hosts())
+    print(subnet, hosts[0], hosts[-1], subnet.broadcast_address, len(hosts))
+
+first = subnets[0]
+for candidate in ("192.0.2.62", "192.0.2.63", "192.0.2.64"):
+    print(candidate, ip_address(candidate) in first.hosts())
+```
+
+Les quatre premières lignes se lisent dans cet ordre : préfixe, premier hôte, dernier hôte, adresse de diffusion et nombre d'adresses d'hôte utilisables. Les trois dernières testent la borne supérieure de la première plage.
+
+```text
+192.0.2.0/26 192.0.2.1 192.0.2.62 192.0.2.63 62
+192.0.2.64/26 192.0.2.65 192.0.2.126 192.0.2.127 62
+192.0.2.128/26 192.0.2.129 192.0.2.190 192.0.2.191 62
+192.0.2.192/26 192.0.2.193 192.0.2.254 192.0.2.255 62
+192.0.2.62 True
+192.0.2.63 False
+192.0.2.64 False
+```
+
+Inscrivez `.62` dans la feuille. `.63` est l'adresse de diffusion et `.64` commence le sous-réseau suivant. Si le résultat diffère, vérifiez le préfixe parent `/24`, le nouveau préfixe `/26` et l'utilisation de `hosts()` pour exclure les adresses de réseau et de diffusion. La [référence Python d'`ipaddress`](https://docs.python.org/3/library/ipaddress.html) décrit ce comportement. Le calcul vérifie le plan d'adressage. Vérifiez séparément l'appartenance au VLAN et le routage lorsque vous déployez le plan sur un réseau autorisé.
 
 ### Tableaux utiles de découpage en sous-réseaux
 
@@ -112,6 +146,8 @@ Supposons que nous disposions de la plage 192.168.0.0/24 et souhaitions créer q
 | /0 | 0.0.0.0 | 4,294,967,296 | 4,294,967,294 |
 
 #### Tableau des sous-réseaux utilisables
+
+Le tableau compte les blocs théoriques par longueur de préfixe dans tout l'espace IPv4. Dans un bloc parent, soustrayez la longueur de son préfixe de celle du préfixe enfant, puis élevez deux à cette puissance. Un `/24` divisé en blocs `/26` donne `2^(26 − 24) = 4` sous-réseaux.
 
 | Notation CIDR | Nombre de sous-réseaux utilisables |
 |---------------|-------------------------|
@@ -221,17 +257,19 @@ La configuration d’un VLAN suit généralement ces étapes :
 
 ### Tableau des VLAN réservés
 
+Les plages propres à Cisco suivent le [guide de configuration des VLAN pour Catalyst 9000](https://www.cisco.com/c/en/us/td/docs/switches/lan/c9000/lyr2-fwd/vlan/vlan-configuration-guide/configure-vlan.html). Consultez la documentation et la configuration active de votre modèle de commutateur pour confirmer le VLAN de gestion et les identifiants pris en charge.
+
 | Étiquettes VLAN | Description |
 |-------------------|----------------------------------------------------|
 | VLAN 0 | ID VLAN réservé, ne pas utiliser |
 | VLAN 1 | VLAN par défaut de nombreux équipements réseau |
-| VLAN 2 | VLAN par défaut pour le trafic de gestion |
-| VLAN 3-4 | ID VLAN réservés |
-| VLAN 5 | Réservé à l’ID VLAN Token Ring |
-| VLAN 6-1001 | ID VLAN réservés |
-| VLAN 1002-1005 | VLAN par défaut de Cisco pour des usages spécifiques |
-| VLAN 1006-1024 | ID VLAN réservés |
-| VLAN 1025-4094 | Réservé à la plage VLAN étendue |
+| VLAN 2 | VLAN configurable de la plage normale |
+| VLAN 3-4 | VLAN configurable de la plage normale |
+| VLAN 5 | VLAN configurable de la plage normale |
+| VLAN 6-1001 | VLAN configurable de la plage normale |
+| VLAN 1002-1005 | Réservés par Cisco aux anciens VLAN Token Ring et FDDI |
+| VLAN 1006-1024 | Plage étendue soumise aux limites du commutateur et de VTP |
+| VLAN 1025-4094 | Plage étendue soumise aux limites du commutateur et de VTP |
 | VLAN 4095 | ID VLAN réservé, ne pas utiliser |
 
 ## Conclusion

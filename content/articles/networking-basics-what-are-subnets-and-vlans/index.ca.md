@@ -3,7 +3,7 @@ title: "Conceptes bàsics de xarxes: subxarxes, divisió en subxarxes i disseny 
 draft: false
 toc: true
 date: 2023-07-23
-lastmod: 2026-11-13
+lastmod: 2026-12-30
 description: "Aprèn els conceptes bàsics de subxarxes i VLAN per gestionar les xarxes amb eficiència i més seguretat."
 genre: ["Conceptes bàsics de xarxes", "Divisió en subxarxes", "VLAN", "Gestió de xarxes", "Seguretat de xarxes", "Adreçament IP", "Segmentació de xarxa", "Ús eficient dels recursos", "Rendiment de xarxa", "IPv4"]
 tags: ["conceptes bàsics de xarxes", "subxarxes", "divisió en subxarxes", "VLAN", "gestió de xarxes", "seguretat de xarxes", "adreçament IP", "segmentació de xarxa", "ús eficient dels recursos", "rendiment de xarxa", "IPv4", "configuració de subxarxes", "màscares de subxarxa", "assignació d’adreces IP", "comunicació entre VLAN", "ports del commutador", "configuració VLAN", "interfícies VLAN", "connectivitat de xarxa", "xarxes subdividides", "dominis de difusió", "mesures de seguretat", "rang d’adreces IP", "exemples de subxarxes", "desplegament VLAN", "administració de xarxa", "configuració de commutador", "configuració d’encaminador", "escalabilitat de xarxa", "comunicació i transferència de dades", "xarxes eficients"]
@@ -60,7 +60,7 @@ Suposem que tenim el rang IP 192.168.0.0/24 i volem crear quatre subxarxes amb e
 
 1. **Pas 1: Determina els requisits de xarxa:** Necessitem quatre subxarxes amb el mateix nombre de hosts.
 
-2. **Pas 2: Tria un esquema d’adreçament IP:** Triem una màscara /26, que permet 64 adreces per subxarxa.
+2. **Pas 2: Tria un esquema d’adreçament IP:** La màscara `/26` dona 64 adreces totals i 62 adreces d'host utilitzables per subxarxa.
 
 3. **Pas 3: Calcula les màscares de subxarxa:** La màscara /26 és 255.255.255.192.
 
@@ -72,6 +72,40 @@ Suposem que tenim el rang IP 192.168.0.0/24 i volem crear quatre subxarxes amb e
    - subxarxa 4: 192.168.0.192/26
 
 5. **Pas 5: Prova i verifica:** Comprovem la connectivitat entre els dispositius de cada subxarxa.
+
+#### Comprova els quatre intervals `/26`
+
+Suposa que un full de planificació reserva quatre xarxes iguals i indica `.63` com a darrera adreça utilitzable de la primera subxarxa. Comprova els límits amb Python 3 abans d'assignar les adreces. L'exercici funciona sense connexió i fa servir [adreces de documentació de l'RFC 5737](https://www.rfc-editor.org/rfc/rfc5737.html) en lloc de les adreces privades anteriors. Només et calen Python 3 i un terminal.
+
+Desa el codi com a `check_subnets.py` i executa `python3 check_subnets.py`.
+
+```python
+from ipaddress import ip_address, ip_network
+
+parent = ip_network("192.0.2.0/24")
+subnets = list(parent.subnets(new_prefix=26))
+for subnet in subnets:
+    hosts = list(subnet.hosts())
+    print(subnet, hosts[0], hosts[-1], subnet.broadcast_address, len(hosts))
+
+first = subnets[0]
+for candidate in ("192.0.2.62", "192.0.2.63", "192.0.2.64"):
+    print(candidate, ip_address(candidate) in first.hosts())
+```
+
+Les primeres quatre línies mostren el prefix, el primer i l'últim host, l'adreça de difusió i el nombre d'adreces d'host utilitzables. Les tres últimes comproven el límit superior del primer interval.
+
+```text
+192.0.2.0/26 192.0.2.1 192.0.2.62 192.0.2.63 62
+192.0.2.64/26 192.0.2.65 192.0.2.126 192.0.2.127 62
+192.0.2.128/26 192.0.2.129 192.0.2.190 192.0.2.191 62
+192.0.2.192/26 192.0.2.193 192.0.2.254 192.0.2.255 62
+192.0.2.62 True
+192.0.2.63 False
+192.0.2.64 False
+```
+
+Corregeix el full amb `.62`. `.63` és l'adreça de difusió i `.64` inicia la subxarxa següent. Si el resultat és diferent, revisa el prefix pare `/24`, el nou prefix `/26` i l'ús de `hosts()` per excloure les adreces de xarxa i de difusió. La [referència d'`ipaddress` de Python](https://docs.python.org/3/library/ipaddress.html) ho explica. El càlcul comprova el pla d'adreces. Comprova l'assignació a la VLAN i l'encaminament per separat quan apliquis el pla en una xarxa autoritzada.
 
 ### Taules útils de divisió en subxarxes
 
@@ -112,6 +146,8 @@ Suposem que tenim el rang IP 192.168.0.0/24 i volem crear quatre subxarxes amb e
 | /0 | 0.0.0.0 | 4,294,967,296 | 4,294,967,294 |
 
 #### Taula de subxarxes utilitzables
+
+La taula compta els blocs teòrics de cada longitud de prefix a tot l'espai IPv4. Dins un bloc pare, resta la longitud del prefix pare de la longitud del prefix fill i eleva dos a aquesta potència. Un `/24` dividit en blocs `/26` dona `2^(26 − 24) = 4` subxarxes.
 
 | Notació CIDR | Nombre de subxarxes utilitzables |
 |---------------|-------------------------|
@@ -221,17 +257,19 @@ Per configurar una VLAN, normalment se segueixen aquests passos:
 
 ### Taula de VLAN reservades
 
+Els intervals específics de Cisco segueixen la [guia de configuració de VLAN de Catalyst 9000](https://www.cisco.com/c/en/us/td/docs/switches/lan/c9000/lyr2-fwd/vlan/vlan-configuration-guide/configure-vlan.html). Consulta la documentació i la configuració en execució del teu model de commutador per confirmar la VLAN de gestió i els identificadors compatibles.
+
 | Etiquetes VLAN | Descripció |
 |-------------------|----------------------------------------------------|
 | VLAN 0 | ID de VLAN reservat, no s’ha d’utilitzar |
 | VLAN 1 | VLAN per defecte de molts dispositius de xarxa |
-| VLAN 2 | VLAN per defecte per al trànsit de gestió |
-| VLAN 3-4 | ID de VLAN reservats |
-| VLAN 5 | Reservat per a l’ID VLAN Token Ring |
-| VLAN 6-1001 | ID de VLAN reservats |
-| VLAN 1002-1005 | VLAN per defecte que Cisco fa servir per a usos específics |
-| VLAN 1006-1024 | ID de VLAN reservats |
-| VLAN 1025-4094 | Reservat per al rang VLAN ampliat |
+| VLAN 2 | VLAN configurable de l'interval normal |
+| VLAN 3-4 | VLAN configurable de l'interval normal |
+| VLAN 5 | VLAN configurable de l'interval normal |
+| VLAN 6-1001 | VLAN configurable de l'interval normal |
+| VLAN 1002-1005 | Reservats per Cisco per a les VLAN antigues de Token Ring i FDDI |
+| VLAN 1006-1024 | Interval ampliat, subjecte als límits del commutador i de VTP |
+| VLAN 1025-4094 | Interval ampliat, subjecte als límits del commutador i de VTP |
 | VLAN 4095 | ID de VLAN reservat, no s’ha d’utilitzar |
 
 ## Conclusió

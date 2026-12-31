@@ -3,7 +3,7 @@ title: "Networking Basics: Subnets, Subnetting, and VLAN Design"
 draft: false
 toc: true
 date: 2023-07-23
-lastmod: 2026-10-21
+lastmod: 2026-12-30
 description: "Learn the essentials of subnets, subnetting, and VLANs for efficient network management and enhanced security"
 genre: ["Networking Basics", "Subnetting", "VLANs", "Network Management", "Network Security", "IP Addressing", "Network Segmentation", "Efficient Resource use", "Network Performance", "IPv4"]
 tags: ["networking basics", "subnets", "subnetting", "VLANs", "network management", "network security", "IP addressing", "network segmentation", "efficient resource use", "network performance", "IPv4", "subnet configuration", "subnet masks", "IP address allocation", "inter-VLAN communication", "switch ports", "VLAN configuration", "VLAN interfaces", "network connectivity", "subnetworks", "broadcast domains", "security measures", "IP address range", "subnet examples", "VLAN deployment", "network administration", "switch configuration", "router configuration", "network scalability", "communication and data transfer", "efficient networks"]
@@ -60,7 +60,7 @@ Suppose we have the IP address range 192.168.0.0/24, and we want to create four 
 
 1. **Step 1: Determine Network Requirements:** We need four subnets with equal numbers of hosts.
 
-2. **Step 2: Choose an IP Addressing Scheme:** We decide to use a /26 subnet mask, which allows for 64 hosts per subnet.
+2. **Step 2: Choose an IP Addressing Scheme:** We decide to use a /26 subnet mask, which gives 64 total addresses and 62 usable host addresses per subnet.
 
 3. **Step 3: Calculate Subnet Masks:** With a /26 subnet mask, we have a subnet mask of 255.255.255.192.
 
@@ -72,6 +72,40 @@ Suppose we have the IP address range 192.168.0.0/24, and we want to create four 
    - Subnet 4: 192.168.0.192/26
 
 5. **Step 5: Test and Verify:** We validate the subnet configuration by checking network connectivity between devices within each subnet.
+
+#### Verify the four `/26` ranges
+
+Suppose a worksheet reserves four equal networks and lists `.63` as the first subnet's last usable address. Check the boundaries in Python 3 before assigning any addresses. This exercise runs offline and uses [RFC 5737 documentation addresses](https://www.rfc-editor.org/rfc/rfc5737.html) in place of the private addresses above. You only need Python 3 and a terminal.
+
+Save the following as `check_subnets.py`, then run `python3 check_subnets.py`.
+
+```python
+from ipaddress import ip_address, ip_network
+
+parent = ip_network("192.0.2.0/24")
+subnets = list(parent.subnets(new_prefix=26))
+for subnet in subnets:
+    hosts = list(subnet.hosts())
+    print(subnet, hosts[0], hosts[-1], subnet.broadcast_address, len(hosts))
+
+first = subnets[0]
+for candidate in ("192.0.2.62", "192.0.2.63", "192.0.2.64"):
+    print(candidate, ip_address(candidate) in first.hosts())
+```
+
+Each of the first four lines shows the prefix, first host, last host, broadcast address, and usable host count. The final three lines test the first range's upper boundary.
+
+```text
+192.0.2.0/26 192.0.2.1 192.0.2.62 192.0.2.63 62
+192.0.2.64/26 192.0.2.65 192.0.2.126 192.0.2.127 62
+192.0.2.128/26 192.0.2.129 192.0.2.190 192.0.2.191 62
+192.0.2.192/26 192.0.2.193 192.0.2.254 192.0.2.255 62
+192.0.2.62 True
+192.0.2.63 False
+192.0.2.64 False
+```
+
+Correct the worksheet to `.62`. The address `.63` is the broadcast address and `.64` starts the next subnet. If your result differs, check the parent prefix `/24`, the new prefix `/26`, and whether you used `hosts()` to exclude the network and broadcast addresses. [Python's `ipaddress` reference](https://docs.python.org/3/library/ipaddress.html) documents this behavior. The calculation verifies the address plan. Verify VLAN membership and routing separately when you implement the plan on an authorized network.
 
 ### Useful Subnetting Tables
 
@@ -112,6 +146,8 @@ Suppose we have the IP address range 192.168.0.0/24, and we want to create four 
 | /0 | 0.0.0.0 | 4,294,967,296 | 4,294,967,294 |
 
 #### Usable Subnets Table
+
+The table counts theoretical blocks of each prefix size across the full IPv4 address space. For subnets within one parent block, subtract the parent prefix length from the child prefix length and raise two to that power. A `/24` split into `/26` blocks yields `2^(26 − 24) = 4` subnets.
 
 | CIDR Notation | Number of Usable Subnets |
 |---------------|-------------------------|
@@ -220,17 +256,20 @@ To configure a VLAN, the following steps are generally followed:
 5. **Test and Verify:** Validate the VLAN configuration by testing network connectivity between devices within each VLAN.
 
 ### Reserved VLAN Table
+
+The Cisco-specific ranges below follow the [Catalyst 9000 VLAN configuration guide](https://www.cisco.com/c/en/us/td/docs/switches/lan/c9000/lyr2-fwd/vlan/vlan-configuration-guide/configure-vlan.html). Check the documentation and running configuration for your switch model to confirm its management VLAN and supported IDs.
+
 | Claimed VLAN Tags | Description |
 |-------------------|----------------------------------------------------|
 | VLAN 0 | Reserved VLAN ID and shouldn't be used |
 | VLAN 1 | Default VLAN for many network devices |
-| VLAN 2 | Default VLAN for management traffic |
-| VLAN 3-4 | Reserved VLAN IDs |
-| VLAN 5 | Reserved for Token Ring VLAN ID |
-| VLAN 6-1001 | Reserved VLAN IDs |
-| VLAN 1002-1005 | Default VLANs used by Cisco for specific purposes |
-| VLAN 1006-1024 | Reserved VLAN IDs |
-| VLAN 1025-4094 | Reserved for extended range VLANs |
+| VLAN 2 | Configurable normal-range VLAN |
+| VLAN 3-4 | Configurable normal-range VLAN |
+| VLAN 5 | Configurable normal-range VLAN |
+| VLAN 6-1001 | Configurable normal-range VLAN |
+| VLAN 1002-1005 | Reserved by Cisco for legacy Token Ring and FDDI VLANs |
+| VLAN 1006-1024 | Extended range, subject to switch and VTP limits |
+| VLAN 1025-4094 | Extended range, subject to switch and VTP limits |
 | VLAN 4095 | Reserved VLAN ID and shouldn't be used |
 
 ## Conclusion

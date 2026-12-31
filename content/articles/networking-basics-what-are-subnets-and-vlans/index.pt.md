@@ -3,7 +3,7 @@ title: "Fundamentos de redes: sub-redes, divisão em sub-redes e projeto de VLAN
 draft: false
 toc: true
 date: 2023-07-23
-lastmod: 2026-11-13
+lastmod: 2026-12-30
 description: "Aprenda os fundamentos de sub-redes, divisão em sub-redes e VLAN para administrar redes com eficiência e reforçar a segurança."
 genre: ["Fundamentos de redes", "Divisão em sub-redes", "VLAN", "Gestão de redes", "Segurança de redes", "Endereçamento IP", "Segmentação de rede", "Uso eficiente de recursos", "Desempenho de rede", "IPv4"]
 tags: ["fundamentos de redes", "sub-redes", "divisão em sub-redes", "VLAN", "gestão de redes", "segurança de redes", "endereçamento IP", "segmentação de rede", "uso eficiente de recursos", "desempenho de rede", "IPv4", "configuração de sub-rede", "máscaras de sub-rede", "alocação de endereços IP", "comunicação entre VLAN", "portas de switch", "configuração de VLAN", "interfaces VLAN", "conectividade de rede", "redes subdivididas", "domínios de broadcast", "medidas de segurança", "intervalo de endereços IP", "exemplos de sub-rede", "implantação de VLAN", "administração de rede", "configuração de switch", "configuração de roteador", "escalabilidade de rede", "comunicação e transferência de dados", "redes eficientes"]
@@ -60,7 +60,7 @@ Suponha que temos o intervalo IP 192.168.0.0/24 e queremos criar quatro sub-rede
 
 1. **Etapa 1: Determine os requisitos da rede:** Precisamos de quatro sub-redes com o mesmo número de hosts.
 
-2. **Etapa 2: Escolha um esquema de endereçamento IP:** Escolhemos uma máscara /26, que permite 64 endereços por sub-rede.
+2. **Etapa 2: Escolha um esquema de endereçamento IP:** A máscara `/26` oferece 64 endereços ao todo, dos quais 62 podem ser usados por hosts em cada sub-rede.
 
 3. **Etapa 3: Calcule as máscaras de sub-rede:** A máscara /26 é 255.255.255.192.
 
@@ -72,6 +72,40 @@ Suponha que temos o intervalo IP 192.168.0.0/24 e queremos criar quatro sub-rede
    - sub-rede 4: 192.168.0.192/26
 
 5. **Etapa 5: Teste e verifique:** Conferimos a conectividade entre dispositivos de cada sub-rede.
+
+#### Verifica os quatro intervalos `/26`
+
+Suponha que uma folha de cálculo reserve quatro redes do mesmo tamanho e indique `.63` como o último endereço utilizável da primeira sub-rede. Verifica os limites com Python 3 antes de atribuir endereços. O exercício funciona sem ligação e usa [endereços para documentação da RFC 5737](https://www.rfc-editor.org/rfc/rfc5737.html) no lugar dos endereços privados anteriores. Precisas de Python 3 e de um terminal.
+
+Guarda o código como `check_subnets.py` e executa `python3 check_subnets.py`.
+
+```python
+from ipaddress import ip_address, ip_network
+
+parent = ip_network("192.0.2.0/24")
+subnets = list(parent.subnets(new_prefix=26))
+for subnet in subnets:
+    hosts = list(subnet.hosts())
+    print(subnet, hosts[0], hosts[-1], subnet.broadcast_address, len(hosts))
+
+first = subnets[0]
+for candidate in ("192.0.2.62", "192.0.2.63", "192.0.2.64"):
+    print(candidate, ip_address(candidate) in first.hosts())
+```
+
+As quatro primeiras linhas mostram o prefixo, o primeiro e o último host, o endereço de difusão e o número de endereços de host utilizáveis. As três últimas testam o limite superior do primeiro intervalo.
+
+```text
+192.0.2.0/26 192.0.2.1 192.0.2.62 192.0.2.63 62
+192.0.2.64/26 192.0.2.65 192.0.2.126 192.0.2.127 62
+192.0.2.128/26 192.0.2.129 192.0.2.190 192.0.2.191 62
+192.0.2.192/26 192.0.2.193 192.0.2.254 192.0.2.255 62
+192.0.2.62 True
+192.0.2.63 False
+192.0.2.64 False
+```
+
+Corrige o valor na folha de cálculo para `.62`. `.63` é o endereço de difusão e `.64` inicia a próxima sub-rede. Se o resultado for diferente, verifica o prefixo pai `/24`, o novo prefixo `/26` e o uso de `hosts()` para excluir os endereços de rede e de difusão. A [referência de `ipaddress` do Python](https://docs.python.org/3/library/ipaddress.html) descreve esse comportamento. O cálculo verifica o plano de endereçamento. Verifica a associação à VLAN e o encaminhamento separadamente ao aplicar o plano em uma rede autorizada.
 
 ### Tabelas úteis de divisão em sub-redes
 
@@ -112,6 +146,8 @@ Suponha que temos o intervalo IP 192.168.0.0/24 e queremos criar quatro sub-rede
 | /0 | 0.0.0.0 | 4,294,967,296 | 4,294,967,294 |
 
 #### Tabela de sub-redes utilizáveis
+
+A tabela conta os blocos teóricos por comprimento de prefixo em todo o espaço IPv4. Dentro de um bloco pai, subtrai o comprimento do prefixo pai do comprimento do prefixo filho e eleva dois à potência resultante. Um `/24` dividido em blocos `/26` produz `2^(26 − 24) = 4` sub-redes.
 
 | Notação CIDR | Número de sub-redes utilizáveis |
 |---------------|-------------------------|
@@ -221,17 +257,19 @@ A configuração de uma VLAN geralmente segue estas etapas:
 
 ### Tabela de VLAN reservadas
 
+Os intervalos específicos da Cisco seguem o [guia de configuração de VLAN para Catalyst 9000](https://www.cisco.com/c/en/us/td/docs/switches/lan/c9000/lyr2-fwd/vlan/vlan-configuration-guide/configure-vlan.html). Consulta a documentação e a configuração em execução do teu modelo de comutador para confirmar a VLAN de gestão e os IDs suportados.
+
 | Tags VLAN | Descrição |
 |-------------------|----------------------------------------------------|
 | VLAN 0 | ID VLAN reservado, não deve ser usado |
 | VLAN 1 | VLAN padrão de muitos dispositivos de rede |
-| VLAN 2 | VLAN padrão para tráfego de gerenciamento |
-| VLAN 3-4 | IDs VLAN reservados |
-| VLAN 5 | Reservado para ID VLAN de Token Ring |
-| VLAN 6-1001 | IDs VLAN reservados |
-| VLAN 1002-1005 | VLANs padrão da Cisco para fins específicos |
-| VLAN 1006-1024 | IDs VLAN reservados |
-| VLAN 1025-4094 | Reservado para a faixa VLAN estendida |
+| VLAN 2 | VLAN configurável do intervalo normal |
+| VLAN 3-4 | VLAN configurável do intervalo normal |
+| VLAN 5 | VLAN configurável do intervalo normal |
+| VLAN 6-1001 | VLAN configurável do intervalo normal |
+| VLAN 1002-1005 | Reservados pela Cisco para VLAN antigas de Token Ring e FDDI |
+| VLAN 1006-1024 | Intervalo alargado, sujeito aos limites do comutador e de VTP |
+| VLAN 1025-4094 | Intervalo alargado, sujeito aos limites do comutador e de VTP |
 | VLAN 4095 | ID VLAN reservado, não deve ser usado |
 
 ## Conclusão

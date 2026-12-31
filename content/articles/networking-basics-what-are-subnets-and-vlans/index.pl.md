@@ -3,7 +3,7 @@ title: "Podstawy sieci: podsieci, podział na podsieci i projekt VLAN"
 draft: false
 toc: true
 date: 2023-07-23
-lastmod: 2026-11-13
+lastmod: 2026-12-30
 description: "Poznaj podstawy podsieci, podziału na podsieci i VLAN-ów, aby sprawniej zarządzać siecią i lepiej ją zabezpieczać."
 genre: ["Podstawy sieci", "Podział na podsieci", "VLAN-y", "Zarządzanie siecią", "Bezpieczeństwo sieci", "Adresacja IP", "Segmentacja sieci", "Efektywne wykorzystanie zasobów", "Wydajność sieci", "IPv4"]
 tags: ["podstawy sieci", "podsieci", "podział na podsieci", "VLAN-y", "zarządzanie siecią", "bezpieczeństwo sieci", "adresacja IP", "segmentacja sieci", "efektywne wykorzystanie zasobów", "wydajność sieci", "IPv4", "konfiguracja podsieci", "maski podsieci", "przydzielanie adresów IP", "komunikacja między VLAN-ami", "porty przełącznika", "konfiguracja VLAN", "interfejsy VLAN", "łączność sieciowa", "sieci podrzędne", "domeny rozgłoszeniowe", "zabezpieczenia", "zakres adresów IP", "przykłady podsieci", "wdrażanie VLAN", "administracja siecią", "konfiguracja przełącznika", "konfiguracja routera", "skalowalność sieci", "komunikacja i przesyłanie danych", "wydajne sieci"]
@@ -60,7 +60,7 @@ Załóżmy, że mamy zakres adresów IP 192.168.0.0/24 i chcemy utworzyć cztery
 
 1. **Krok 1: Określ wymagania sieci:** Potrzebujemy czterech podsieci z równą liczbą hostów.
 
-2. **Krok 2: Wybierz schemat adresacji IP:** Wybieramy maskę /26, która pozwala uzyskać 64 adresy w każdej podsieci.
+2. **Krok 2: Wybierz schemat adresacji IP:** Maska `/26` daje 64 adresy ogółem, w tym 62 użyteczne adresy hostów w podsieci.
 
 3. **Krok 3: Oblicz maski podsieci:** Maska /26 ma postać 255.255.255.192.
 
@@ -72,6 +72,40 @@ Załóżmy, że mamy zakres adresów IP 192.168.0.0/24 i chcemy utworzyć cztery
    - podsieć 4: 192.168.0.192/26
 
 5. **Krok 5: Przetestuj i zweryfikuj:** Sprawdzamy łączność między urządzeniami w każdej podsieci.
+
+#### Sprawdź cztery zakresy `/26`
+
+Załóżmy, że arkusz planowania rezerwuje cztery równe sieci i wskazuje `.63` jako ostatni użyteczny adres pierwszej podsieci. Sprawdź granice w Pythonie 3 przed przydzieleniem adresów. Ćwiczenie działa offline i korzysta z [adresów dokumentacyjnych RFC 5737](https://www.rfc-editor.org/rfc/rfc5737.html) zamiast wcześniejszych adresów prywatnych. Potrzebujesz Pythona 3 i terminala.
+
+Zapisz kod jako `check_subnets.py` i uruchom `python3 check_subnets.py`.
+
+```python
+from ipaddress import ip_address, ip_network
+
+parent = ip_network("192.0.2.0/24")
+subnets = list(parent.subnets(new_prefix=26))
+for subnet in subnets:
+    hosts = list(subnet.hosts())
+    print(subnet, hosts[0], hosts[-1], subnet.broadcast_address, len(hosts))
+
+first = subnets[0]
+for candidate in ("192.0.2.62", "192.0.2.63", "192.0.2.64"):
+    print(candidate, ip_address(candidate) in first.hosts())
+```
+
+Pierwsze cztery wiersze pokazują prefiks, pierwszego i ostatniego hosta, adres rozgłoszeniowy i liczbę dostępnych adresów hostów. Trzy ostatnie sprawdzają górną granicę pierwszego zakresu.
+
+```text
+192.0.2.0/26 192.0.2.1 192.0.2.62 192.0.2.63 62
+192.0.2.64/26 192.0.2.65 192.0.2.126 192.0.2.127 62
+192.0.2.128/26 192.0.2.129 192.0.2.190 192.0.2.191 62
+192.0.2.192/26 192.0.2.193 192.0.2.254 192.0.2.255 62
+192.0.2.62 True
+192.0.2.63 False
+192.0.2.64 False
+```
+
+Popraw arkusz na `.62`. `.63` to adres rozgłoszeniowy, a `.64` rozpoczyna następną podsieć. W razie innego wyniku sprawdź prefiks nadrzędny `/24`, nowy prefiks `/26` i użycie `hosts()` do pominięcia adresów sieciowego i rozgłoszeniowego. Opis zawiera [dokumentacja `ipaddress` dla Pythona](https://docs.python.org/3/library/ipaddress.html). Obliczenie weryfikuje plan adresacji. Przynależność do VLAN i routing sprawdź osobno przy wdrożeniu w sieci, do której masz uprawnienia.
 
 ### Przydatne tabele podziału na podsieci
 
@@ -112,6 +146,8 @@ Załóżmy, że mamy zakres adresów IP 192.168.0.0/24 i chcemy utworzyć cztery
 | /0 | 0.0.0.0 | 4,294,967,296 | 4,294,967,294 |
 
 #### Tabela dostępnych podsieci
+
+Tabela liczy teoretyczne bloki według długości prefiksu w całej przestrzeni IPv4. W bloku nadrzędnym odejmij długość jego prefiksu od długości prefiksu potomnego i podnieś dwa do tej potęgi. Podział `/24` na bloki `/26` daje `2^(26 − 24) = 4` podsieci.
 
 | Notacja CIDR | Liczba dostępnych podsieci |
 |---------------|-------------------------|
@@ -221,17 +257,19 @@ Konfiguracja VLAN zwykle obejmuje te kroki:
 
 ### Tabela zarezerwowanych VLAN-ów
 
+Poniższe zakresy Cisco pochodzą z [instrukcji konfiguracji VLAN dla Catalyst 9000](https://www.cisco.com/c/en/us/td/docs/switches/lan/c9000/lyr2-fwd/vlan/vlan-configuration-guide/configure-vlan.html). Sprawdź dokumentację i bieżącą konfigurację modelu przełącznika, aby potwierdzić VLAN zarządzający i obsługiwane identyfikatory.
+
 | Znaczniki VLAN | Opis |
 |-------------------|----------------------------------------------------|
 | VLAN 0 | Zarezerwowany identyfikator VLAN, nie używać |
 | VLAN 1 | Domyślny VLAN wielu urządzeń sieciowych |
-| VLAN 2 | Domyślny VLAN dla ruchu zarządzającego |
-| VLAN 3-4 | Zarezerwowane identyfikatory VLAN |
-| VLAN 5 | Zarezerwowany dla identyfikatora VLAN Token Ring |
-| VLAN 6-1001 | Zarezerwowane identyfikatory VLAN |
-| VLAN 1002-1005 | Domyślne VLAN-y Cisco do określonych celów |
-| VLAN 1006-1024 | Zarezerwowane identyfikatory VLAN |
-| VLAN 1025-4094 | Zarezerwowane dla rozszerzonego zakresu VLAN |
+| VLAN 2 | Konfigurowalny VLAN z zakresu podstawowego |
+| VLAN 3-4 | Konfigurowalny VLAN z zakresu podstawowego |
+| VLAN 5 | Konfigurowalny VLAN z zakresu podstawowego |
+| VLAN 6-1001 | Konfigurowalny VLAN z zakresu podstawowego |
+| VLAN 1002-1005 | Zarezerwowane przez Cisco dla starszych VLAN Token Ring i FDDI |
+| VLAN 1006-1024 | Zakres rozszerzony z ograniczeniami przełącznika i VTP |
+| VLAN 1025-4094 | Zakres rozszerzony z ograniczeniami przełącznika i VTP |
 | VLAN 4095 | Zarezerwowany identyfikator VLAN, nie używać |
 
 ## Podsumowanie

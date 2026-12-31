@@ -3,7 +3,7 @@ title: "Netwerkbasis: subnetten, indeling van subnetten en VLAN-ontwerp"
 draft: false
 toc: true
 date: 2023-07-23
-lastmod: 2026-11-13
+lastmod: 2026-12-30
 description: "Leer de basis van subnetten, indeling van subnetten en VLAN’s voor efficiënt netwerkbeheer en betere beveiliging."
 genre: ["Netwerkbasisprincipes", "Subnetverdeling", "VLAN’s", "Netwerkbeheer", "Netwerkbeveiliging", "IP-adressering", "Netwerksegmentatie", "Efficiënt gebruik van bronnen", "Netwerkprestaties", "IPv4"]
 tags: ["netwerkbasisprincipes", "subnetten", "subnetverdeling", "VLAN’s", "netwerkbeheer", "netwerkbeveiliging", "IP-adressering", "netwerksegmentatie", "efficiënt gebruik van bronnen", "netwerkprestaties", "IPv4", "subnetconfiguratie", "subnetmaskers", "IP-adrestoewijzing", "communicatie tussen VLAN’s", "switchpoorten", "VLAN-configuratie", "VLAN-koppelvlakken", "netwerkverbinding", "subnetwerken", "broadcastdomeinen", "beveiligingsmaatregelen", "IP-adresbereik", "subnetvoorbeelden", "VLAN-implementatie", "netwerkbeheer", "switchconfiguratie", "routerconfiguratie", "netwerkschaalbaarheid", "communicatie en gegevensoverdracht", "efficiënte netwerken"]
@@ -60,7 +60,7 @@ Stel dat we het IP-adresbereik 192.168.0.0/24 hebben en vier subnetten met evenv
 
 1. **Stap 1: Bepaal de netwerkvereisten:** We hebben vier subnetten met evenveel hosts nodig.
 
-2. **Stap 2: Kies een IP-adresseringsschema:** We kiezen een subnetmasker van /26. Daarmee zijn 64 adressen per subnetwerk mogelijk.
+2. **Stap 2: Kies een IP-adresseringsschema:** Het masker `/26` levert per subnet 64 adressen op, waarvan 62 bruikbaar zijn voor hosts.
 
 3. **Stap 3: Bereken subnetmaskers:** Bij een /26-subnetmasker hoort het masker 255.255.255.192.
 
@@ -72,6 +72,40 @@ Stel dat we het IP-adresbereik 192.168.0.0/24 hebben en vier subnetten met evenv
    - subnetwerk 4: 192.168.0.192/26
 
 5. **Stap 5: Test en controleer:** We controleren de netwerkverbinding tussen apparaten binnen elk subnetwerk.
+
+#### Controleer de vier `/26`-bereiken
+
+Stel dat een werkblad vier even grote netwerken reserveert en `.63` als laatste bruikbare adres van het eerste subnet vermeldt. Controleer de grenzen met Python 3 voordat je adressen toewijst. Deze oefening werkt offline met [documentatieadressen uit RFC 5737](https://www.rfc-editor.org/rfc/rfc5737.html) in plaats van de privé-adressen hierboven. Je hebt Python 3 en een terminal nodig.
+
+Sla de code op als `check_subnets.py` en voer `python3 check_subnets.py` uit.
+
+```python
+from ipaddress import ip_address, ip_network
+
+parent = ip_network("192.0.2.0/24")
+subnets = list(parent.subnets(new_prefix=26))
+for subnet in subnets:
+    hosts = list(subnet.hosts())
+    print(subnet, hosts[0], hosts[-1], subnet.broadcast_address, len(hosts))
+
+first = subnets[0]
+for candidate in ("192.0.2.62", "192.0.2.63", "192.0.2.64"):
+    print(candidate, ip_address(candidate) in first.hosts())
+```
+
+De eerste vier regels tonen het voorvoegsel, de eerste en laatste host, het broadcastadres en het aantal bruikbare hostadressen. De laatste drie toetsen de bovengrens van het eerste bereik.
+
+```text
+192.0.2.0/26 192.0.2.1 192.0.2.62 192.0.2.63 62
+192.0.2.64/26 192.0.2.65 192.0.2.126 192.0.2.127 62
+192.0.2.128/26 192.0.2.129 192.0.2.190 192.0.2.191 62
+192.0.2.192/26 192.0.2.193 192.0.2.254 192.0.2.255 62
+192.0.2.62 True
+192.0.2.63 False
+192.0.2.64 False
+```
+
+Wijzig het werkblad naar `.62`. `.63` is het broadcastadres en `.64` begint het volgende subnet. Klopt de uitvoer niet, controleer dan het bovenliggende voorvoegsel `/24`, het nieuwe voorvoegsel `/26` en het gebruik van `hosts()` om het netwerk- en broadcastadres uit te sluiten. De [Python-naslag voor `ipaddress`](https://docs.python.org/3/library/ipaddress.html) beschrijft dit gedrag. De berekening controleert het adresplan. Controleer VLAN-lidmaatschap en routering apart wanneer je het plan toepast op een netwerk waarvoor je toestemming hebt.
 
 ### Handige subnettingtabellen
 
@@ -112,6 +146,8 @@ Stel dat we het IP-adresbereik 192.168.0.0/24 hebben en vier subnetten met evenv
 | /0 | 0.0.0.0 | 4,294,967,296 | 4,294,967,294 |
 
 #### Tabel met bruikbare subnetten
+
+De tabel telt de theoretische blokken per voorvoegsellengte in de hele IPv4-adresruimte. Trek binnen een bovenliggend blok de oorspronkelijke voorvoegsellengte af van de nieuwe lengte en verhef twee tot die macht. Uit één `/24` ontstaan `2^(26 − 24) = 4` subnetten van het type `/26`.
 
 | CIDR-notatie | Aantal bruikbare subnetten |
 |---------------|-------------------------|
@@ -221,17 +257,19 @@ Voor het configureren van een VLAN worden doorgaans deze stappen gevolgd:
 
 ### Tabel met gereserveerde VLAN’s
 
+De Cisco-specifieke bereiken hieronder volgen de [VLAN-configuratiehandleiding voor Catalyst 9000](https://www.cisco.com/c/en/us/td/docs/switches/lan/c9000/lyr2-fwd/vlan/vlan-configuration-guide/configure-vlan.html). Controleer de documentatie en actieve configuratie van je switchmodel voor het beheer-VLAN en de ondersteunde ID's.
+
 | VLAN-tags | Beschrijving |
 |-------------------|----------------------------------------------------|
 | VLAN 0 | Gereserveerde VLAN-ID, niet gebruiken |
 | VLAN 1 | Standaard-VLAN voor veel netwerkapparaten |
-| VLAN 2 | Standaard-VLAN voor beheerstransport |
-| VLAN 3-4 | Gereserveerde VLAN-ID’s |
-| VLAN 5 | Gereserveerd voor Token Ring-VLAN-ID |
-| VLAN 6-1001 | Gereserveerde VLAN-ID’s |
-| VLAN 1002-1005 | Standaard-VLAN’s die Cisco voor specifieke doelen gebruikt |
-| VLAN 1006-1024 | Gereserveerde VLAN-ID’s |
-| VLAN 1025-4094 | Gereserveerd voor uitgebreid VLAN-bereik |
+| VLAN 2 | Configureerbaar VLAN in het normale bereik |
+| VLAN 3-4 | Configureerbaar VLAN in het normale bereik |
+| VLAN 5 | Configureerbaar VLAN in het normale bereik |
+| VLAN 6-1001 | Configureerbaar VLAN in het normale bereik |
+| VLAN 1002-1005 | Door Cisco gereserveerd voor oude Token Ring- en FDDI-VLAN's |
+| VLAN 1006-1024 | Uitgebreid bereik, afhankelijk van de beperkingen van switch en VTP |
+| VLAN 1025-4094 | Uitgebreid bereik, afhankelijk van de beperkingen van switch en VTP |
 | VLAN 4095 | Gereserveerde VLAN-ID, niet gebruiken |
 
 ## Conclusie

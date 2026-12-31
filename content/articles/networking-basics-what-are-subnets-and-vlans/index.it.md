@@ -3,7 +3,7 @@ title: "Fondamenti di rete: cosa sono le sottoreti e le VLAN"
 draft: false
 toc: true
 date: 2023-07-23
-lastmod: 2026-11-13
+lastmod: 2026-12-30
 description: "Scopri le basi delle sottoreti e delle VLAN, come suddividere una rete e come migliorarne l’efficienza e la sicurezza."
 genre: ["Fondamenti di rete", "Suddivisione in subnet", "VLAN", "Gestione della rete", "Sicurezza della rete", "Indirizzamento IP", "Segmentazione della rete", "Uso efficiente delle risorse", "Prestazioni di rete", "IPv4"]
 tags: ["fondamenti di rete", "sottorete", "suddivisione in subnet", "VLAN", "gestione della rete", "sicurezza della rete", "indirizzamento IP", "segmentazione della rete", "uso efficiente delle risorse", "prestazioni di rete", "IPv4", "configurazione sottorete", "maschere di sottorete", "assegnazione indirizzi IP", "comunicazione inter-VLAN", "porte switch", "configurazione VLAN", "interfacce VLAN", "connettività di rete", "sottoreti", "domini di broadcast", "misure di sicurezza", "intervallo indirizzi IP", "esempi di sottorete", "distribuzione VLAN", "amministrazione di rete", "configurazione switch", "configurazione router", "scalabilità di rete", "comunicazione e trasferimento dati", "reti efficienti"]
@@ -60,7 +60,7 @@ Supponiamo di avere l’intervallo IP 192.168.0.0/24 e di voler creare quattro s
 
 1. **Passaggio 1: Definisci i requisiti della rete:** Servono quattro sottoreti con lo stesso numero di host.
 
-2. **Passaggio 2: Scegli uno schema di indirizzamento IP:** Scegliamo una maschera /26, che consente 64 indirizzi per sottorete.
+2. **Passaggio 2: Scegli uno schema di indirizzamento IP:** La maschera `/26` offre 64 indirizzi totali, di cui 62 utilizzabili dagli host per ogni sottorete.
 
 3. **Passaggio 3: Calcola le maschere di sottorete:** La maschera /26 è 255.255.255.192.
 
@@ -72,6 +72,40 @@ Supponiamo di avere l’intervallo IP 192.168.0.0/24 e di voler creare quattro s
    - sottorete 4: 192.168.0.192/26
 
 5. **Passaggio 5: Testa e verifica:** Verifichiamo la connettività tra i dispositivi di ogni sottorete.
+
+#### Verifica i quattro intervalli `/26`
+
+Supponi che un foglio di pianificazione riservi quattro reti uguali e indichi `.63` come ultimo indirizzo utilizzabile della prima sottorete. Controlla i limiti con Python 3 prima di assegnare gli indirizzi. L'esercizio si svolge senza connessione e usa gli [indirizzi di documentazione di RFC 5737](https://www.rfc-editor.org/rfc/rfc5737.html) al posto degli indirizzi privati precedenti. Servono solo Python 3 e un terminale.
+
+Salva il codice come `check_subnets.py`, quindi esegui `python3 check_subnets.py`.
+
+```python
+from ipaddress import ip_address, ip_network
+
+parent = ip_network("192.0.2.0/24")
+subnets = list(parent.subnets(new_prefix=26))
+for subnet in subnets:
+    hosts = list(subnet.hosts())
+    print(subnet, hosts[0], hosts[-1], subnet.broadcast_address, len(hosts))
+
+first = subnets[0]
+for candidate in ("192.0.2.62", "192.0.2.63", "192.0.2.64"):
+    print(candidate, ip_address(candidate) in first.hosts())
+```
+
+Le prime quattro righe mostrano prefisso, primo host, ultimo host, indirizzo di broadcast e numero di indirizzi host utilizzabili. Le ultime tre verificano il limite superiore del primo intervallo.
+
+```text
+192.0.2.0/26 192.0.2.1 192.0.2.62 192.0.2.63 62
+192.0.2.64/26 192.0.2.65 192.0.2.126 192.0.2.127 62
+192.0.2.128/26 192.0.2.129 192.0.2.190 192.0.2.191 62
+192.0.2.192/26 192.0.2.193 192.0.2.254 192.0.2.255 62
+192.0.2.62 True
+192.0.2.63 False
+192.0.2.64 False
+```
+
+Correggi il foglio in `.62`. `.63` è l'indirizzo di broadcast e `.64` apre la sottorete successiva. Se il risultato è diverso, controlla il prefisso padre `/24`, il nuovo prefisso `/26` e l'uso di `hosts()` per escludere gli indirizzi di rete e broadcast. Il [riferimento Python per `ipaddress`](https://docs.python.org/3/library/ipaddress.html) descrive il comportamento. Il calcolo verifica il piano di indirizzamento. Verifica separatamente appartenenza alla VLAN e instradamento quando applichi il piano in una rete autorizzata.
 
 ### Tabelle utili per la suddivisione in sottoreti
 
@@ -112,6 +146,8 @@ Supponiamo di avere l’intervallo IP 192.168.0.0/24 e di voler creare quattro s
 | /0 | 0.0.0.0 | 4,294,967,296 | 4,294,967,294 |
 
 #### Tabella delle sottoreti utilizzabili
+
+La tabella conta i blocchi teorici per lunghezza di prefisso nell'intero spazio IPv4. All'interno di un blocco padre, sottrai la lunghezza del prefisso padre da quella del prefisso figlio ed eleva due a tale potenza. Un `/24` diviso in blocchi `/26` produce `2^(26 − 24) = 4` sottoreti.
 
 | Notazione CIDR | Numero di sottoreti utilizzabili |
 |---------------|-------------------------|
@@ -221,17 +257,19 @@ In genere, la configurazione di una VLAN segue questi passaggi:
 
 ### Tabella delle VLAN riservate
 
+Gli intervalli specifici di Cisco seguono la [guida alla configurazione delle VLAN per Catalyst 9000](https://www.cisco.com/c/en/us/td/docs/switches/lan/c9000/lyr2-fwd/vlan/vlan-configuration-guide/configure-vlan.html). Controlla la documentazione e la configurazione in uso del tuo modello di switch per verificare la VLAN di gestione e gli ID supportati.
+
 | Tag VLAN | Descrizione |
 |-------------------|----------------------------------------------------|
 | VLAN 0 | ID VLAN riservato, da non usare |
 | VLAN 1 | VLAN predefinita per molti dispositivi di rete |
-| VLAN 2 | VLAN predefinita per il traffico di gestione |
-| VLAN 3-4 | ID VLAN riservati |
-| VLAN 5 | Riservato all’ID VLAN Token Ring |
-| VLAN 6-1001 | ID VLAN riservati |
-| VLAN 1002-1005 | VLAN predefinite Cisco per scopi specifici |
-| VLAN 1006-1024 | ID VLAN riservati |
-| VLAN 1025-4094 | Riservato all’intervallo VLAN esteso |
+| VLAN 2 | VLAN configurabile nell'intervallo normale |
+| VLAN 3-4 | VLAN configurabile nell'intervallo normale |
+| VLAN 5 | VLAN configurabile nell'intervallo normale |
+| VLAN 6-1001 | VLAN configurabile nell'intervallo normale |
+| VLAN 1002-1005 | Riservati da Cisco alle VLAN Token Ring e FDDI precedenti |
+| VLAN 1006-1024 | Intervallo esteso, soggetto ai limiti dello switch e di VTP |
+| VLAN 1025-4094 | Intervallo esteso, soggetto ai limiti dello switch e di VTP |
 | VLAN 4095 | ID VLAN riservato, da non usare |
 
 ## Conclusione

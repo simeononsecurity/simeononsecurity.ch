@@ -3,7 +3,7 @@ title: "Netzwerkgrundlagen: Subnetze, Subnetzbildung und VLAN-Design"
 draft: false
 toc: true
 date: 2023-07-23
-lastmod: 2026-11-13
+lastmod: 2026-12-30
 description: "Erfahren Sie mehr über Subnetze, Subnetzbildung und VLANs für eine effiziente Netzwerkverwaltung und höhere Sicherheit."
 genre: ["Netzwerkgrundlagen", "Subnetzbildung", "VLANs", "Netzwerkverwaltung", "Netzwerksicherheit", "IP-Adressierung", "Netzwerksegmentierung", "Effiziente Ressourcennutzung", "Netzwerkleistung", "IPv4"]
 tags: ["Netzwerkgrundlagen", "Subnetze", "subnetzbildung", "VLANs", "Netzwerkverwaltung", "Netzwerksicherheit", "IP-Adressierung", "Netzwerksegmentierung", "effiziente Ressourcennutzung", "Netzwerkleistung", "IPv4", "Subnetzkonfiguration", "Subnetzmasken", "IP-Adresszuweisung", "VLAN-übergreifende Kommunikation", "Switchports", "VLAN-Konfiguration", "VLAN-Schnittstellen", "Netzwerkverbindung", "Teilnetze", "Broadcast-Domänen", "Sicherheitsmaßnahmen", "IP-Adressbereich", "Subnetzbeispiele", "VLAN-Bereitstellung", "Netzwerkadministration", "Switchkonfiguration", "Routerkonfiguration", "Netzwerkskalierbarkeit", "Kommunikation und Datenübertragung", "effiziente Netzwerke"]
@@ -60,7 +60,7 @@ Angenommen, wir haben den IP-Adressbereich 192.168.0.0/24 und möchten vier Subn
 
 1. **Schritt 1: Netzwerkanforderungen bestimmen:** Wir benötigen vier Subnetze mit gleich vielen Hosts.
 
-2. **Schritt 2: IP-Adressierungsschema wählen:** Wir wählen eine /26-Maske. Damit sind 64 Adressen pro Subnetz möglich.
+2. **Schritt 2: IP-Adressierungsschema wählen:** Eine `/26`-Maske ergibt 64 Adressen insgesamt und 62 nutzbare Hostadressen pro Subnetz.
 
 3. **Schritt 3: Subnetzmasken berechnen:** Die Maske für /26 lautet 255.255.255.192.
 
@@ -72,6 +72,40 @@ Angenommen, wir haben den IP-Adressbereich 192.168.0.0/24 und möchten vier Subn
    - Subnetz 4: 192.168.0.192/26
 
 5. **Schritt 5: Testen und prüfen:** Wir prüfen die Netzwerkverbindung zwischen Geräten innerhalb jedes Subnetzes.
+
+#### Vier `/26`-Bereiche prüfen
+
+Angenommen, ein Planungsblatt reserviert vier gleich große Netze und nennt `.63` als letzte nutzbare Adresse im ersten Subnetz. Prüfen Sie die Grenzen mit Python 3, bevor Sie Adressen vergeben. Die Übung läuft offline und verwendet [Dokumentationsadressen nach RFC 5737](https://www.rfc-editor.org/rfc/rfc5737.html) statt der privaten Adressen oben. Sie benötigen Python 3 und ein Terminal.
+
+Speichern Sie den Code als `check_subnets.py` und führen Sie `python3 check_subnets.py` aus.
+
+```python
+from ipaddress import ip_address, ip_network
+
+parent = ip_network("192.0.2.0/24")
+subnets = list(parent.subnets(new_prefix=26))
+for subnet in subnets:
+    hosts = list(subnet.hosts())
+    print(subnet, hosts[0], hosts[-1], subnet.broadcast_address, len(hosts))
+
+first = subnets[0]
+for candidate in ("192.0.2.62", "192.0.2.63", "192.0.2.64"):
+    print(candidate, ip_address(candidate) in first.hosts())
+```
+
+Die ersten vier Zeilen zeigen Präfix, ersten und letzten Host, Broadcast-Adresse und die Zahl nutzbarer Hostadressen. Die letzten drei Zeilen prüfen die obere Grenze des ersten Bereichs.
+
+```text
+192.0.2.0/26 192.0.2.1 192.0.2.62 192.0.2.63 62
+192.0.2.64/26 192.0.2.65 192.0.2.126 192.0.2.127 62
+192.0.2.128/26 192.0.2.129 192.0.2.190 192.0.2.191 62
+192.0.2.192/26 192.0.2.193 192.0.2.254 192.0.2.255 62
+192.0.2.62 True
+192.0.2.63 False
+192.0.2.64 False
+```
+
+Korrigieren Sie den Eintrag zu `.62`. `.63` ist die Broadcast-Adresse, `.64` beginnt das nächste Subnetz. Prüfen Sie bei abweichendem Ergebnis das übergeordnete Präfix `/24`, das neue Präfix `/26` und den Aufruf von `hosts()`, der Netz- und Broadcast-Adresse ausschließt. Die [Python-Referenz zu `ipaddress`](https://docs.python.org/3/library/ipaddress.html) erläutert das Verhalten. Die Rechnung prüft den Adressplan. Prüfen Sie VLAN-Zuordnung und Routing separat, wenn Sie den Plan in einem autorisierten Netz umsetzen.
 
 ### Nützliche Tabellen zur Subnetzbildung
 
@@ -112,6 +146,8 @@ Angenommen, wir haben den IP-Adressbereich 192.168.0.0/24 und möchten vier Subn
 | /0 | 0.0.0.0 | 4,294,967,296 | 4,294,967,294 |
 
 #### Tabelle nutzbarer Subnetze
+
+Die Tabelle zählt theoretische Blöcke je Präfixlänge im gesamten IPv4-Adressraum. Innerhalb eines übergeordneten Blocks ziehen Sie dessen Präfixlänge von der Länge des neuen Präfixes ab und potenzieren zwei mit der Differenz. Aus einem `/24` werden bei einer Aufteilung in `/26`-Blöcke `2^(26 − 24) = 4` Subnetze.
 
 | CIDR-Notation | Anzahl nutzbarer Subnetze |
 |---------------|-------------------------|
@@ -221,17 +257,19 @@ Für die Konfiguration eines VLANs sind meist folgende Schritte nötig:
 
 ### Tabelle reservierter VLANs
 
+Die Cisco-spezifischen Bereiche folgen dem [VLAN-Konfigurationsleitfaden für Catalyst 9000](https://www.cisco.com/c/en/us/td/docs/switches/lan/c9000/lyr2-fwd/vlan/vlan-configuration-guide/configure-vlan.html). Prüfen Sie in der Dokumentation und in der laufenden Konfiguration Ihres Switchmodells das Verwaltungs-VLAN und die unterstützten IDs.
+
 | VLAN-Tags | Beschreibung |
 |-------------------|----------------------------------------------------|
 | VLAN 0 | Reservierte VLAN-ID, nicht verwenden |
 | VLAN 1 | Standard-VLAN vieler Netzwerkgeräte |
-| VLAN 2 | Standard-VLAN für Verwaltungsverkehr |
-| VLAN 3-4 | Reservierte VLAN-IDs |
-| VLAN 5 | Für Token-Ring-VLAN-ID reserviert |
-| VLAN 6-1001 | Reservierte VLAN-IDs |
-| VLAN 1002-1005 | Cisco-Standard-VLANs für bestimmte Zwecke |
-| VLAN 1006-1024 | Reservierte VLAN-IDs |
-| VLAN 1025-4094 | Für den erweiterten VLAN-Bereich reserviert |
+| VLAN 2 | Konfigurierbares VLAN im Normalbereich |
+| VLAN 3-4 | Konfigurierbares VLAN im Normalbereich |
+| VLAN 5 | Konfigurierbares VLAN im Normalbereich |
+| VLAN 6-1001 | Konfigurierbares VLAN im Normalbereich |
+| VLAN 1002-1005 | Von Cisco für ältere Token-Ring- und FDDI-VLANs reserviert |
+| VLAN 1006-1024 | Erweiterter Bereich mit Einschränkungen durch Switch und VTP |
+| VLAN 1025-4094 | Erweiterter Bereich mit Einschränkungen durch Switch und VTP |
 | VLAN 4095 | Reservierte VLAN-ID, nicht verwenden |
 
 ## Fazit

@@ -3,7 +3,7 @@ title: "Noțiuni de bază despre rețele: subrețele, împărțire în subrețel
 draft: false
 toc: true
 date: 2023-07-23
-lastmod: 2026-11-13
+lastmod: 2026-12-30
 description: "Învață bazele subrețelelor, subnetării și VLAN-urilor pentru administrarea eficientă și securizarea rețelelor."
 genre: ["Noțiuni de bază despre rețele", "Împărțire în subrețele", "VLAN-uri", "Administrarea rețelei", "Securitatea rețelei", "Adresare IP", "Segmentarea rețelei", "Utilizarea eficientă a resurselor", "Performanța rețelei", "IPv4"]
 tags: ["noțiuni de bază despre rețele", "subrețele", "împărțire în subrețele", "VLAN-uri", "administrarea rețelei", "securitatea rețelei", "adresare IP", "segmentarea rețelei", "utilizarea eficientă a resurselor", "performanța rețelei", "IPv4", "configurarea subrețelei", "măști de subrețea", "alocarea adreselor IP", "comunicare între VLAN-uri", "porturi switch", "configurare VLAN", "interfețe VLAN", "conectivitate de rețea", "rețele subdivizate", "domenii de broadcast", "măsuri de securitate", "interval de adrese IP", "exemple de subrețele", "implementare VLAN", "administrarea rețelelor", "configurare switch", "configurare router", "scalabilitatea rețelei", "comunicare și transfer de date", "rețele eficiente"]
@@ -60,7 +60,7 @@ Să presupunem că avem intervalul IP 192.168.0.0/24 și dorim să creăm patru 
 
 1. **Pasul 1: Stabilește cerințele rețelei:** Avem nevoie de patru subrețele cu același număr de gazde.
 
-2. **Pasul 2: Alege schema de adresare IP:** Alegem o mască /26, care oferă 64 de adrese pentru fiecare subrețea.
+2. **Pasul 2: Alege schema de adresare IP:** Masca `/26` oferă 64 de adrese în total și 62 de adrese utilizabile de gazde în fiecare subrețea.
 
 3. **Pasul 3: Calculează măștile de subrețea:** Masca /26 este 255.255.255.192.
 
@@ -72,6 +72,40 @@ Să presupunem că avem intervalul IP 192.168.0.0/24 și dorim să creăm patru 
    - subrețea 4: 192.168.0.192/26
 
 5. **Pasul 5: Testează și verifică:** Verificăm conectivitatea între dispozitivele din fiecare subrețea.
+
+#### Verifică cele patru intervale `/26`
+
+Presupune că o fișă de planificare rezervă patru rețele egale și trece `.63` ca ultimă adresă utilizabilă în prima subrețea. Verifică limitele cu Python 3 înainte de alocarea adreselor. Exercițiul rulează fără conexiune și folosește [adrese pentru documentație din RFC 5737](https://www.rfc-editor.org/rfc/rfc5737.html) în locul adreselor private de mai sus. Ai nevoie de Python 3 și de un terminal.
+
+Salvează codul ca `check_subnets.py`, apoi rulează `python3 check_subnets.py`.
+
+```python
+from ipaddress import ip_address, ip_network
+
+parent = ip_network("192.0.2.0/24")
+subnets = list(parent.subnets(new_prefix=26))
+for subnet in subnets:
+    hosts = list(subnet.hosts())
+    print(subnet, hosts[0], hosts[-1], subnet.broadcast_address, len(hosts))
+
+first = subnets[0]
+for candidate in ("192.0.2.62", "192.0.2.63", "192.0.2.64"):
+    print(candidate, ip_address(candidate) in first.hosts())
+```
+
+Primele patru rânduri afișează prefixul, prima și ultima gazdă, adresa de difuzare și numărul adreselor de gazdă utilizabile. Ultimele trei testează limita superioară a primului interval.
+
+```text
+192.0.2.0/26 192.0.2.1 192.0.2.62 192.0.2.63 62
+192.0.2.64/26 192.0.2.65 192.0.2.126 192.0.2.127 62
+192.0.2.128/26 192.0.2.129 192.0.2.190 192.0.2.191 62
+192.0.2.192/26 192.0.2.193 192.0.2.254 192.0.2.255 62
+192.0.2.62 True
+192.0.2.63 False
+192.0.2.64 False
+```
+
+Corectează valoarea din fișă la `.62`. `.63` este adresa de difuzare, iar `.64` începe următoarea subrețea. La un rezultat diferit, verifică prefixul părinte `/24`, noul prefix `/26` și folosirea `hosts()` pentru a exclude adresele de rețea și de difuzare. [Referința Python pentru `ipaddress`](https://docs.python.org/3/library/ipaddress.html) descrie acest comportament. Calculul verifică planul de adresare. Verifică separat apartenența la VLAN și rutarea atunci când aplici planul într-o rețea autorizată.
 
 ### Tabele utile de împărțire în subrețele
 
@@ -112,6 +146,8 @@ Să presupunem că avem intervalul IP 192.168.0.0/24 și dorim să creăm patru 
 | /0 | 0.0.0.0 | 4,294,967,296 | 4,294,967,294 |
 
 #### Tabelul subrețelelor utilizabile
+
+Tabelul numără blocurile teoretice pentru fiecare lungime de prefix din întreg spațiul IPv4. Într-un bloc părinte, scade lungimea prefixului părinte din lungimea celui nou și ridică doi la puterea obținută. Împărțirea unui `/24` în blocuri `/26` dă `2^(26 − 24) = 4` subrețele.
 
 | Notație CIDR | Număr de subrețele utilizabile |
 |---------------|-------------------------|
@@ -221,17 +257,19 @@ Configurarea unui VLAN urmează, de obicei, acești pași:
 
 ### Tabelul VLAN-urilor rezervate
 
+Intervalele specifice Cisco urmează [ghidul de configurare VLAN pentru Catalyst 9000](https://www.cisco.com/c/en/us/td/docs/switches/lan/c9000/lyr2-fwd/vlan/vlan-configuration-guide/configure-vlan.html). Consultă documentația și configurația activă a modelului de comutator pentru a confirma VLAN-ul de administrare și identificatorii acceptați.
+
 | Etichete VLAN | Descriere |
 |-------------------|----------------------------------------------------|
 | VLAN 0 | ID VLAN rezervat, nu trebuie folosit |
 | VLAN 1 | VLAN implicit pentru multe dispozitive de rețea |
-| VLAN 2 | VLAN implicit pentru traficul de administrare |
-| VLAN 3-4 | ID-uri VLAN rezervate |
-| VLAN 5 | Rezervat pentru ID-ul VLAN Token Ring |
-| VLAN 6-1001 | ID-uri VLAN rezervate |
-| VLAN 1002-1005 | VLAN-uri implicite Cisco pentru scopuri specifice |
-| VLAN 1006-1024 | ID-uri VLAN rezervate |
-| VLAN 1025-4094 | Rezervat pentru intervalul VLAN extins |
+| VLAN 2 | VLAN configurabil din intervalul normal |
+| VLAN 3-4 | VLAN configurabil din intervalul normal |
+| VLAN 5 | VLAN configurabil din intervalul normal |
+| VLAN 6-1001 | VLAN configurabil din intervalul normal |
+| VLAN 1002-1005 | Rezervate de Cisco pentru VLAN-uri vechi Token Ring și FDDI |
+| VLAN 1006-1024 | Interval extins, în limitele comutatorului și VTP |
+| VLAN 1025-4094 | Interval extins, în limitele comutatorului și VTP |
 | VLAN 4095 | ID VLAN rezervat, nu trebuie folosit |
 
 ## Concluzie
