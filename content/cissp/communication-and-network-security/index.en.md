@@ -18,6 +18,8 @@ coverCaption: "Master Communication and Network Security for the CISSP Exam"
 
 Networks carry every byte your organization values. A flat, trusting network lets one compromised host reach everything. A segmented, encrypted, monitored network contains the damage. This domain teaches you to design the second kind.
 
+The opening weight follows the April 2024 outline. For exams from **April 15, 2027**, [ISC2 assigns 12.8% to Domain 4](https://edge.sitecorecloud.io/internationf173-xmc4e73-prodbc0f-9660/media/Project/ISC2/Main/Media/documents/exam-outlines/2027/EXAMS-CISSP-Exam-Outline-English-RB-Revised-1016-ENU-2.pdf). The clinic policy exercise below covers software-defined security and remote work.
+
 ## The OSI and TCP/IP Models
 
 You must know the **OSI model** layers cold because the exam describes attacks and controls by layer.
@@ -172,6 +174,14 @@ For the outline’s **InfiniBand over Ethernet** topic, distinguish a native Inf
 A clinic exchanges routes with a provider through **peering**. On ingress, accept only agreed route announcements from the peer. On egress, advertise only the clinic’s approved prefixes. A separate **traffic policy** governs which applications send and receive data across the link.
 
 *If a call reaches the clinic but audio fails in one direction, trace the return path.* Compare routing decisions with firewall logs for each direction before changing access rules.
+
+## Verify a remote clinic policy for April 2027 (4.1 and 4.3)
+
+**Software-defined security** expresses controls as policies for software to enforce. A clinic allows remote clinicians to join assigned video visits from managed laptops. Its policy denies access from guest devices. A network controller selects routes, while the access service checks identity and device status.
+
+*The clinician joins a test visit. A guest device also joins. Does the policy pass?* No. The working route proves reachability. Compare the approved policy revision with the revision active at the enforcement point. Check the recorded decision for each device using fictional appointments.
+
+An **intrusion detection system (IDS)** reports suspicious traffic. An inline **intrusion prevention system (IPS)** also blocks traffic under configured rules. A detection alert alone leaves the access decision unresolved. Check admission records for the remote participant and the meeting room separately.
 
 ## Next Steps
 

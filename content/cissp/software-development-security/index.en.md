@@ -16,7 +16,11 @@ coverCaption: "Master Software Development Security for the CISSP Exam"
 
 **Software Development Security** is **10%** of the **ISC2 CISSP** exam. This module covers building security into software and judging the safety of code you buy or borrow. *Security is cheapest when designed into the development process from the start, so the exam rewards "shift left" thinking.*
 
+The **10%** weight follows the April 2024 outline. For exams starting April 15, 2027, use **11.2%** and the [updated CISSP study guide](/cissp-start/#prepare-for-the-april-2027-cissp-outline).
+
 Most breaches trace back to a software flaw someone could have caught earlier. A bug found in design costs little to fix. The same bug found in production costs a hundred times more and may already be exploited. This domain teaches you to find flaws early and keep them out.
+
+**Treat the opening comparison as illustrative.** Incident prevalence and repair costs depend on the dataset, system and release. Measure stage of detection, rework and production impact before using a cost ratio in a business case.
 
 ## The Secure Software Development Life Cycle
 
@@ -136,11 +140,24 @@ A vendor offers three ways to run an invoice export. Under **IaaS**, your team g
 
 Treat **software-defined security** rules as versioned code. For example, a policy permits the worker to write only to its assigned storage location. Require peer review and test an allowed write and a denied write with fictional records before release. Record the policy revision, decision and deployment identity. If the runtime policy differs from the reviewed version, pause the rollout and reconcile the difference.
 
-## Check secure development evidence (April 2027 objective 8.5)
+## Check secure development evidence (April 2027 objective 8.1) {#check-secure-development-evidence-april-2027-objective-85}
 
 The Secure Software Development Framework (SSDF) organizes secure development practices across the lifecycle. A software bill of materials (SBOM) lists declared components and their relationships for a specific artifact or release. Check both the development process and the evidence attached to the build. [NIST Secure Software Development Framework](https://csrc.nist.gov/pubs/sp/800/218/final)
 
 **Decision check.** A release has an SBOM from the previous build. Confirm which artifact the record describes, regenerate or reconcile it for the intended build, and check the project’s required review and release approvals. An inventory alone gives no evidence that the required development practices ran.
+
+**Shift left** by defining the invoice owner’s access rule before implementation. During design review, specify the expected result for an authorized customer and a different customer. Run both checks in continuous integration and repeat them against the release candidate. Measure rework on your own releases before adopting a cost multiplier.
+
+## Review a hosted function (April 2027 objectives 8.2 and 8.4)
+
+A supplier offers the invoice worker as **function as a service (FaaS)**. An event starts the function on a provider-managed platform. Before approval, check the contract for runtime patch duties and identify who maintains the function code, dependencies, trigger permissions and access to invoice storage.
+
+| Supplier claim | Follow-up question |
+|---|---|
+| The code uses **object-oriented** design. | Which language and runtime enforce memory safety? Objects organize state and behavior. **Memory safety** concerns access within valid bounds and object lifetimes, including any native libraries. |
+| The supplier lists open-source components in an **SBOM**. | Did **software composition analysis (SCA)** cover the versions in the deployed function? Compare the findings with the release inventory, review accepted exceptions and assign follow-up owners. |
+
+**Decision check.** The platform team confirms a runtime update, but the supplier has no record of the library versions bundled with the function. Keep the dependency review open. Request the inventory and assessment for the deployed build before accepting the supplier’s claim.
 
 ## Next Steps
 

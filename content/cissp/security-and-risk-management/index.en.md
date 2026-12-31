@@ -16,6 +16,8 @@ coverCaption: "Master Security and Risk Management for the CISSP Exam"
 
 **Security and Risk Management** is **16%** of the **ISC2 CISSP** exam, the single largest domain. This module covers the managerial foundation of the whole certification: ethics, core security concepts, governance, compliance, and risk. *The CISSP thinks like a manager, not a technician. When two answers seem right, pick the one that protects the organization and follows policy.*
 
+**Exam date.** The 16% weight above follows the April 15, 2024 outline. The outline effective April 15, 2027 names this domain **Security Governance and Risk Management** and assigns **13.6%**, tied with Identity and Access Management.
+
 ## Professional Ethics
 
 You promote **professional ethics** above all else. The **ISC2 Code of Professional Ethics** has four canons you must apply in order:
@@ -67,6 +69,8 @@ You understand the **investigation types** because each has a different burden o
 - **Civil** - disputes between parties, "preponderance of evidence"
 - **Regulatory** - a government regulator enforcing rules
 - **Industry standards** - frameworks like PCI DSS
+
+**Follow the exam edition.** The list above follows the April 2024 outline. For April 2027, study the four investigation types under 1.5 and review requirements such as PCI DSS under 1.4.
 
 **Jurisdiction matters (1.4 and 1.5).** The civil and criminal examples above describe common US trial standards. At intake, identify who owns the inquiry, which records need preservation and who has authority to release them. Ask counsel to check privacy, licensing, export restrictions and cross-border transfer obligations before sharing evidence with a foreign supplier.
 
@@ -157,6 +161,20 @@ A supplier plans to move payroll processing abroad. Ask the governance committee
 | **How should a system owner select, assess and monitor controls?** | The NIST Risk Management Framework connects these activities across the system lifecycle. |
 
 *Check binding requirements first.* A payroll supplier accepting card payments for another service still needs a **PCI DSS scope assessment** for the relevant payment environment. An enterprise governance review alone does not establish payment security compliance.
+
+## Review a supplier’s decisions under the April 2027 outline
+
+*A payroll supplier’s AI flags a worker for fraud. Should payroll withhold pay on the score alone?* **Pause the recommendation (1.1).** Have an authorized reviewer check the source records, give the worker a way to challenge errors and restrict access to the case. Compare false alarms across groups using approved data to check for unfair outcomes.
+
+- **Governance and reputation (1.3 and 1.11).** Wrongful accusations by a supplier put employee trust in your organization at risk. Before renewal, ask for evidence of corrected decisions. Assign a committee member to review unresolved appeals each quarter.
+- **Contractor access (1.8).** A service-level agreement (SLA) requires removal within one hour of the sponsor’s notice. Compare the notice time with the time access ended. A ticket acknowledgment alone proves only receipt.
+- **Training (1.12).** Ask payroll staff and worker representatives where reporting stalled. Revise the exercise and compare the proportion of disputed cases routed to a reviewer on time before and after the change.
+
+### Check which obligations apply (1.4, 1.5 and 1.9)
+
+**HIPAA** is the US Health Insurance Portability and Accountability Act. For a hospital’s claims service, first establish whether the hospital is a covered entity and the supplier acts as a business associate. For regulated entities, assess risks to the confidentiality, integrity and availability of electronic protected health information. A risk framework helps organize the assessment. The law defines the duties.
+
+The April 2027 investigation list covers **administrative, criminal, civil and regulatory** matters. Check industry standards separately under compliance requirements (1.4).
 
 ## Next Steps
 

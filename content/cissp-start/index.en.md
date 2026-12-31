@@ -196,4 +196,21 @@ ISC2 starts using the [April 15, 2027 English outline](https://edge.sitecoreclou
 | 7. Security Operations | 13% | 12.8% |
 | 8. Software Development Security | 10% | 11.2% |
 
-Start with the added decisions on [cloud-native protection (2.6)](/cissp/asset-security/#review-cloud-native-asset-evidence-april-2027-objective-26), [passkey enrollment (5.6)](/cissp/identity-and-access-management/#verify-passkey-enrollment-april-2027-objective-56), and [SSDF and SBOM evidence (8.5)](/cissp/software-development-security/#check-secure-development-evidence-april-2027-objective-85). Compare every subordinate topic with the published outline before relying on the course for April 2027 coverage.
+Start with the added decisions on [cloud-native protection (2.6)](/cissp/asset-security/#review-cloud-native-asset-evidence-april-2027-objective-26), [passkey enrollment (5.2)](/cissp/identity-and-access-management/#verify-passkey-enrollment-april-2027-objective-56), and [SSDF and SBOM evidence (8.1)](/cissp/software-development-security/#check-secure-development-evidence-april-2027-objective-85). Compare every subordinate topic with the published outline before relying on the course for April 2027 coverage.
+
+### Work through the April 2027 lesson checks
+
+Use the numbered objectives above for the lesson sequence. Keep separate records for the two editions, since an objective with the same number might have different examples or acceptance criteria.
+
+| Domain | Lesson check | Evidence to record |
+|---|---|---|
+| 1 | [Review a supplier’s decisions](/cissp/security-and-risk-management/#review-a-suppliers-decisions-under-the-april-2027-outline) | Approved review, appeal and measurement process for an AI-assisted decision. |
+| 2 | [Handle paper and electronic records](/cissp/asset-security/#handle-paper-and-electronic-benefits-forms-april-2027-objectives-22-24-and-25) | Classification, protection and retention for each copy. |
+| 3 | [Review a factory upgrade](/cissp/security-architecture-and-engineering/#review-a-factory-upgrade-for-april-2027-31-and-35) | Approval roles, fallback behavior and evidence for the deployed version. |
+| 4 | [Verify a remote clinic policy](/cissp/communication-and-network-security/#verify-a-remote-clinic-policy-for-april-2027-41-and-43) | Approved and denied access decisions for the same fictional service. |
+| 5 | [Test a technician’s access](/cissp/identity-and-access-management/#test-a-technicians-access-under-the-april-2027-outline) | Successful authentication and separate allow and deny records. |
+| 6 | [Review an exercise report](/cissp/security-assessment-and-testing/#review-an-exercise-report-for-april-2027-62-through-64) | Confirmed outcomes, an unresolved event and the record needed to resolve it. |
+| 7 | [Measure recovery](/cissp/security-operations/#measure-recovery-april-2027-objectives-710-through-713) | MTBF and MTTR calculations, a target exception and communication results. |
+| 8 | [Review a hosted function](/cissp/software-development-security/#review-a-hosted-function-april-2027-objectives-82-and-84) | Runtime and dependency owners, deployed component evidence and the acceptance decision. |
+
+For examples that use supplied evidence, record your interpretation and the missing check. For a live control check, use an approved test environment and preserve the observed result.

@@ -16,6 +16,8 @@ coverCaption: "Master Identity and Access Management for the CISSP Exam"
 
 **Identity and Access Management** is **13%** of the **ISC2 CISSP** exam. This module covers how you prove who someone is and control what they can reach across the full identity lifecycle. *Access control models are a frequent exam topic, so know each one's differences and who sets the permissions.*
 
+**Exam date.** The 13% weight above follows the April 15, 2024 outline. The outline effective April 15, 2027 assigns **13.6%** to this domain.
+
 Access control answers three questions for every request: who are you, what are you allowed to do, and is this attempt accountable. Get identity wrong and every other control fails, because an attacker with valid credentials walks through your defenses unchallenged.
 
 ## Identity and Access Concepts
@@ -45,6 +47,8 @@ You authenticate using one or more **factors**. Combining factors from different
 True **MFA** combines categories. A password plus a PIN is *not* MFA because both are knowledge factors. A password plus a hardware token is MFA.
 
 **Passwordless** authentication removes the weakest factor, the password, and uses possession and inherence instead. **FIDO2** and **passkeys** use public-key cryptography so no shared secret can be phished or stolen from a server. For traditional passwords, follow strong practices covered in [how to create strong passwords](/articles/how-to-create-strong-passwords/).
+
+**Check how the passkey verifies the user.** The credential demonstrates control of the enrolled key. A local PIN supplies a knowledge check. A fingerprint supplies an inherence check. Verify the relying party’s user-verification policy before counting the factors.
 
 Biometric systems are rated by two error types. The **False Acceptance Rate (FAR)** measures impostors let in. The **False Rejection Rate (FRR)** measures valid users turned away. The **Crossover Error Rate (CER)**, where FAR equals FRR, measures overall accuracy, and a lower CER is better.
 
@@ -128,11 +132,21 @@ Apply **authentication, authorization and accounting (AAA)** to the support sess
 
 *Who owns the nightly diagnostics job after the technician leaves?* Give the **service account** a named owner and only the permissions the job needs. Inventory dependent jobs before rotating credentials. Confirm the next scheduled run succeeds and retire unused accounts after checking dependencies.
 
-## Verify passkey enrollment (April 2027 objective 5.6)
+## Verify passkey enrollment (April 2027 objective 5.2) {#verify-passkey-enrollment-april-2027-objective-56}
+
+**Fast Identity Online (FIDO)** standards support passwordless sign-in with passkeys. A local PIN or biometric check unlocks the authenticator when user verification is required. The portal receives a signed response with a verification flag. The platform and authenticator handle the local PIN or biometric check.
 
 WebAuthn lets a relying party register and verify a public-key credential scoped to that relying party. A passkey is a credential used through this sign-in mechanism. Verify enrollment under the intended account and check the relying party, user-verification policy and recovery mechanism before permitting access. [W3C Web Authentication specification](https://www.w3.org/TR/webauthn-3/)
 
 **Decision check.** An employee successfully enrolls a passkey for a test portal, but the help desk still offers a weaker recovery path for the production account. Verify separate production enrollment and review the help desk identity check. Record a successful sign-in and an approved recovery test.
+
+## Test a technician’s access under the April 2027 outline
+
+- **Protect the identity (5.1).** A technician’s permission to view equipment status gives no authority to create another identity or reset a colleague’s authenticator. Review who holds those rights and revoke them when the assignment ends.
+- **Compare access decisions (5.4).** Rule-based access control (RuBAC) enforces a fixed maintenance window. Risk-Adaptable Access Control (RAdAC) weighs operational need against current security risk. For a device with an overdue security check, policy might defer routine work but permit supervised, read-only diagnostics during a patient safety incident.
+- **Review privileges (5.5).** Apply the principle of least privilege (PoLP) to administrator groups. Compare approved membership periods with audit records of privileged actions. Review system and service accounts against their current duties and owners, even when no employee signs in.
+
+*Does a successful sign-in prove the application enforces the support role?* **Test authentication and authorization separately (5.6).** In a test account, sign in with the enrolled passkey. Verify access to assigned equipment status and a denial for an unrelated billing record. Match both results to the account, requested resource and time in the audit log.
 
 ## Next Steps
 

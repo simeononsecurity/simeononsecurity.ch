@@ -18,6 +18,8 @@ coverCaption: "Master Security Architecture and Engineering for the CISSP Exam"
 
 A secure system is engineered, not bolted on. You decide the trust boundaries, the controls, and the failure behavior before the first line of code or the first server rack. This domain rewards understanding why a control exists more than memorizing the control itself.
 
+The opening weight follows the April 2024 outline. For exams from **April 15, 2027**, [ISC2 assigns 12.8% to Domain 3](https://edge.sitecorecloud.io/internationf173-xmc4e73-prodbc0f-9660/media/Project/ISC2/Main/Media/documents/exam-outlines/2027/EXAMS-CISSP-Exam-Outline-English-RB-Revised-1016-ENU-2.pdf). The factory review below includes the 2027 additions.
+
 ## Secure Design Principles
 
 **Secure design principles** are the rules you apply to every architecture decision. They keep a system safe even when one control fails.
@@ -194,6 +196,33 @@ Keep the collector small. Separate approval of alarm thresholds from deployment 
 A temperature sensor sends readings in Celsius. The alarm service expects Fahrenheit. Both components pass their own tests. An **integration test** sends a known reading across the interface and checks the value shown to the operator. For example, 40 °C should display as 104 °F.
 
 *If the display reads 40 °F, stop the transition.* Agree on units at the interface, correct the conversion and repeat the **acceptance check** with the operators before handover.
+
+## Review a factory upgrade for April 2027 (3.1 and 3.5)
+
+The factory plans to replace its reporting service. Use a **well-architected framework** to review security, reliability and operating cost together. A cheaper design depends on a single cloud connection. Reject the design if losing the link also silences local alarms.
+
+| Requirement | Evidence to request |
+|---|---|
+| **Separation of duties** | One engineer proposes a change and a different person approves the proposal. |
+| **Rotation of duties** | Qualified reviewers alternate on a schedule. Check who reviewed each period. |
+| **Two-person integrity** | Two authorized people must participate together in a protected action. Alternating single reviewers across shifts leaves each person acting alone. |
+| **Privacy-enhancing technology** | Replace operator names in analytics with pseudonyms. Restrict access to the identity mapping because the records remain linkable. |
+
+**Operational technology (OT)** monitors or controls physical processes. An autonomous controller makes decisions without waiting for an operator. Define its permitted actions, safe response to stale readings and conditions for human intervention. If the reporting service runs on a **function as a service (FaaS)** platform, keep the local safety decision independent of the cloud function.
+
+**Supply chain risk** extends to the replacement controller. Confirm the supplier, approved software release, update owner and support period before acceptance. For a proposed **quantum computing** service, classify the job inputs and results. Determine where the provider stores each copy and who has access before approving any production data.
+
+### Check the approval record after handover (3.6, 3.9 and 3.10)
+
+A firmware publisher distributes a public verification key through a certificate. Verify the trusted issuer, intended signer and permitted key use. Restrict signing rights to the release service. For a disputed release, retain the signed artifact, approval record and evidence of key custody. A valid signature alone leaves the approver’s authority unresolved.
+
+For a wiring change, the **intermediate distribution frame (IDF)** connects local cabling to the building backbone. Compare the technician’s approved work area with the closet entry log. Permission to service the IDF leaves access to the evidence room outside the work order.
+
+**Continuous security review** repeats the acceptance checks as dependencies change. After a supplier update, compare the deployed version and access grants with the approved record. Repeat the temperature conversion check and assign any discrepancy to an owner before accepting the change.
+
+### Additional risk labels in the April 2027 outline (3.7)
+
+The outline adds **zero-day attacks** and **artificial intelligence threats**. The AI examples include adversarial AI, model poisoning and deepfakes. An unexpected prediction, an unauthorized change to training data and a fabricated approval recording raise different questions about reliability, data integrity and identity. None alone establishes a failure of encryption.
 
 ## Next Steps
 

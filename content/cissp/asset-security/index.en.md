@@ -16,6 +16,8 @@ coverCaption: "Master Asset Security for the CISSP Exam"
 
 **Asset Security** is **10%** of the **ISC2 CISSP** exam. This module covers how you classify, handle, and protect information and assets across their full lifecycle. *You cannot protect what you have not classified. Classification drives every control that follows.*
 
+**Exam date.** The 10% weight above follows the April 15, 2024 outline. The outline effective April 15, 2027 assigns **12%** to this domain.
+
 ## Information and Asset Classification
 
 You **classify** information and assets by their value and sensitivity. Classification decides how much protection each asset needs, so you spend money where it matters.
@@ -108,6 +110,15 @@ Scope the applicable privacy and security requirements before selecting a contro
 A new payroll service runs in two cloud accounts. The Cloud-Native Application Protection Platform (CNAPP) reports only the first account. Record which assets the tool sees, which controls it checks and when the findings were collected. Compare the connected account list and asset counts with the authoritative cloud inventory.
 
 **Decision check.** One covered account has zero high-risk findings and the other account is disconnected. Record the disconnected account as an evidence gap. Confirm data classification, required controls and the assigned owner before closing the review.
+
+## Handle paper and electronic benefits forms (April 2027 objectives 2.2, 2.4 and 2.5)
+
+*A clerk prints a form from the encrypted benefits portal. Which protections follow the copy?* The classification still applies. Portal permissions and encryption stop protecting the information on paper.
+
+- **Physical handling.** Collect the printout promptly, store the form in a locked cabinet and record who accepts delivery. Check the retention schedule and any legal hold before using approved confidential shredding.
+- **Digital handling.** Restrict portal access by role. Verify encryption in transit and at rest, including stored exports.
+
+The **data management policy** sets collection limits, correction duties, retention periods and destruction rules for both copies. The **asset management policy** assigns responsibility for inventory, reassignment, support and retirement of the kiosk and printer. Retain the printer while the office needs the device and support meets policy. Before retirement, check for stored jobs and record the disposition of the storage media.
 
 ## Next Steps
 

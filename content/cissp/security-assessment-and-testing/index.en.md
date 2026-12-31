@@ -18,6 +18,8 @@ coverCaption: "Master Security Assessment and Testing for the CISSP Exam"
 
 A control you never test is a control you only hope works. Assessment and testing close the gap between policy on paper and security in practice. You design the strategy, run the tests, gather the data, and report findings that drive real fixes.
 
+The opening weight follows the April 2024 outline. For exams from **April 15, 2027**, [ISC2 assigns 11.2% to Domain 6](https://edge.sitecorecloud.io/internationf173-xmc4e73-prodbc0f-9660/media/Project/ISC2/Main/Media/documents/exam-outlines/2027/EXAMS-CISSP-Exam-Outline-English-RB-Revised-1016-ENU-2.pdf). The reporting exercise below covers both test and audit results.
+
 ## Assessment, Test, and Audit Strategies
 
 You design a strategy before you test so the work is repeatable and defensible.
@@ -132,6 +134,16 @@ A team reports 12 successful backup jobs. Only nine have documented restores. **
 Use a synthetic transaction with fictional records to measure service recovery against an agreed benchmark. Check the user interface, application programming interface (API) and network path separately. If the backup site answers network requests but the transaction fails, report which business function still lacks recovery evidence.
 
 Reconcile technical logs with management approvals, staff training records and the business continuity exercise report. Assign a remediation owner and retest date. For an accepted exception, record the approving authority, expiry and interim control.
+
+## Review an exercise report for April 2027 (6.2 through 6.4)
+
+An approved **attack simulation** report lists three expected alerts. The monitoring team received two. The third event has no collection record. *How many alerts did the detector miss?*
+
+The evidence supports **two confirmed alerts and one unresolved outcome**. Ask the exercise owner for delivery records before attributing the gap to the detector. A scheduled simulation provides evidence for the cases and time window covered.
+
+**Code review and testing** answer separate questions. A reviewer confirms the approved logging change in the source. A test report links the deployed build to a sample event and the resulting log entry. A source approval alone leaves event delivery unverified.
+
+For the audit, compare the exercise approval, recorded results and exception decision with the written requirement. If the review identifies a supplier issue, follow the **responsible disclosure** process. Send the minimum necessary evidence through the approved private channel, track acknowledgment and agree on a follow-up date. Keep notification deadlines separate from the repair schedule.
 
 ## Next Steps
 

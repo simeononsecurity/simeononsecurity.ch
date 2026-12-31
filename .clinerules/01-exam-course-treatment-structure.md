@@ -98,6 +98,15 @@ Verify with `grep` after cloning.
   Otherwise Hugo searches the page's content type and risks silent fallback to the generic section.
   Verify the quiz UI in the rendered page using the production configuration.
 
+## Verify Objectives in Multi-Column Outlines
+
+A PDF text extraction may place column headings together or mix bullet groups.
+Before assigning a numbered objective to a lesson or an assessment item, check
+the official PDF page and the position of the heading and bullet. Compare an
+independent extraction to catch omitted or merged bullets. Record the edition,
+page and any unclear label. When correcting an objective number in an existing
+heading, preserve the section anchor and correct the text of referring links.
+
 ## Exam Retirement and Replacement
 
 - Confirm codes, objectives, retirement dates and replacement availability with the vendor.

@@ -16,6 +16,8 @@ coverCaption: "Master Security Operations for the CISSP Exam"
 
 **Security Operations** is **13%** of the **ISC2 CISSP** exam. This module covers the daily work of running security: monitoring systems, handling incidents, recovering from disaster, and keeping the business running. *This is the operational heart of the security program, where policy meets practice.*
 
+The **13%** weight follows the April 2024 outline. For exams starting April 15, 2027, use **12.8%** and the [updated CISSP study guide](/cissp-start/#prepare-for-the-april-2027-cissp-outline).
+
 Operations is where security lives or dies. A perfect architecture means nothing if nobody watches the logs, responds to alerts, or tests the backups. This domain teaches you to run security as an ongoing discipline, not a one-time project.
 
 ## Investigations and Digital Forensics
@@ -190,6 +192,35 @@ Name an accountable owner to report each test's status, evidence, exceptions, an
 An **allowlist** permits approved entries and rejects other entries by default. A **denylist** blocks named entries and leaves unlisted entries subject to the remaining policy. For a kiosk with three approved applications, an allowlist also stops an unfamiliar fourth application. Plan an approval path for software updates.
 
 A **web application firewall (WAF)** inspects HTTP requests where application content is visible. A network firewall might permit HTTPS to a server while the WAF rejects an unexpected request method. The application still needs to check whether the signed-in user owns the requested record.
+
+## Review a payroll alert (April 2027 objectives 7.2, 7.4, 7.5 and 7.7)
+
+A **data loss prevention (DLP)** rule flags a payroll export headed to an unfamiliar destination. The alert records a policy match. Check the recorded action and transfer status before reporting whether any data left the organization.
+
+| Question | Evidence to request |
+|---|---|
+| Who reviewed the alert? | A **security orchestration, automation and response (SOAR)** workflow links the original alert to a case, assigns a reviewer and records approvals. Check the acknowledgment and escalation times. |
+| Which systems saw the event? | **Endpoint detection and response (EDR)** records activity on the workstation. **Extended detection and response (XDR)** correlates available endpoint, identity and other telemetry. Check which sources supplied records. |
+| Which provider owns the response? | A **managed security service provider (MSSP)** triages alerts within its contract. A **distributed denial-of-service (DDoS) scrubbing service** filters disruptive traffic to preserve availability. Check the contracted scope before routing the case. |
+
+**Defense in depth** combines independent controls. Limit export privileges, require separate approval and monitor transfers. If the approval workflow fails, check whether the other controls still restrict access and record events.
+
+**Protect the evidence copy.** Restrict the analyst’s workspace while records are in use. Encrypt the transfer and the stored archive. Before media reuse or disposal, check retention and legal holds, then document the approved sanitization method and verification.
+
+## Measure recovery (April 2027 objectives 7.10 through 7.13)
+
+An **immutable backup** restricts alteration or deletion for a retention period. **Encryption** protects confidentiality. Check both properties independently. Restore a sample into an isolated location with authorized key access and compare the recovered records with the expected inventory.
+
+In a fictional service report, two failures interrupt **300 operating hours**. The team resolves the incidents in 30 and 90 minutes. Its baseline is 180 operating hours between failures and 45 minutes to resolve an incident.
+
+| Measure | Calculation | Comparison |
+|---|---|---|
+| **Mean time between failures (MTBF)** | 300 operating hours divided by 2 failures gives 150 hours | Failures occurred more often than in the baseline. |
+| **Mean time to resolve (MTTR)** | 120 minutes divided by 2 incidents gives 60 minutes | Resolution took 15 minutes longer on average. |
+
+*Did both incidents meet a 75-minute resolution target?* **No.** The 60-minute average met the target. The 90-minute incident exceeded it. Use the same start and end events for each interval. Track service restoration separately if resolution includes work after service returns.
+
+**Exercise check.** During a parallel test, a simulated outage interrupts the normal staff messaging channel. Send urgent safety instructions first through the designated alternate channel. Record the internal recovery update and assign a spokesperson to rehearse any required external notice with fictional recipients. Compare delivery times and missed acknowledgments before revising the plan.
 
 ## Next Steps
 
