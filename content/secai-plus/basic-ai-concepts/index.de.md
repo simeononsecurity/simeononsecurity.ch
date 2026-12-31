@@ -1,10 +1,10 @@
 ---
-title: "CompTIA SecAI+ (CY0-001)"
+title: "CompTIA SecAI+ CY0-001: KI-Grundlagen und Quellenprüfung"
 date: 2025-01-01
 lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Meistere die grundlegenden KI-Konzepte für die Prüfung CompTIA SecAI+ CY0-001. Lerne maschinelles Lernen, Deep Learning, Transformer, Sprachmodelle, Prompt-Engineering, Modelloptimierung, Datensicherheit, RAG und den sicheren KI-Lebenszyklus."
+description: "Lerne die KI-Grundlagen für SecAI+ CY0-001. Vergleiche im Freigabelabor den abgerufenen Stand eines Dokuments mit der freigegebenen Version."
 genre: ["CompTIA SecAI+ Kurs", "KI-Konzepte", "Maschinelles Lernen", "Deep Learning", "Große Sprachmodelle", "Generative KI", "Datenverwaltung", "KI-Sicherheit", "CY0-001", "Künstliche Intelligenz"]
 tags: ["CompTIA SecAI+", "CY0-001", "maschinelles Lernen", "Deep Learning", "Transformer", "generative KI", "große Sprachmodelle", "kleine Sprachmodelle", "Prompt-Engineering", "System-Prompts", "Fine-Tuning", "Quantisierung", "Pruning", "retrieval-augmentierte Generierung", "Embeddings", "Vektorspeicher", "Daten-Lineage", "Daten-Provenienz", "Datenintegrität", "KI-Lebenszyklus", "Human-in-the-Loop", "KI-Grundlagen"]
 cover: "/img/cover/futuristic-data-center-cloud-computing-illustration.webp"
@@ -177,6 +177,12 @@ Die Validierung mit zurückgehaltenen Daten prüft vor der Freigabe die Verallge
 Generative gegnerische Netzwerke (GANs) erzeugen synthetische Medien und Deepfakes. Auch Diffusionsmodelle und andere generative Modelle erstellen oder verändern Medien. Die Modellfamilie liefert Kontext, beweist aber keine Echtheit von Bildern, Stimmen oder Videos.
 
 JSON und XML erlauben Schemata und Validierung ohne universelles Pflichtschema. Mit JSON Schema und XML Schema legst du Struktur, Typen und Einschränkungen pro Anwendung fest. Prüfe gegen das vom Zielsystem erwartete Schema und bewahre fehlerhafte oder unerwartete Eingaben zur sicheren Analyse auf.
+
+## Version der abgerufenen Quelle prüfen (1.2)
+
+Vergleiche im [Offline-Freigabelabor (auf Englisch)](https://simeononsecurity.com/secai-plus-start/#offline-release-lab) die Anfrage `public-guide` mit der Liste freigegebener Dokumente. Die Antwort klingt plausibel. Das Modell erhielt den Supportleitfaden in Version r2, obwohl die Richtlinie r3 verlangt.
+
+Halte die Anfrage, die Dokument-ID sowie die beobachtete und die freigegebene Version fest. Lass die für den Abruf verantwortliche Person bestätigen, welche Fassung das Modell erhalten hat. Die Dokument-ID bezeichnet das Dokument, die Version die konkrete Fassung. Erwarte im Wiederholungstest `support-guide` in Version r3 und eine Antwort über den freigegebenen Pfad.
 
 ## Nächste Schritte
 

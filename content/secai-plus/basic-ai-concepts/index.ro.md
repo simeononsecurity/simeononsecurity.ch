@@ -1,10 +1,10 @@
 ---
-title: "CompTIA SecAI+ (CY0-001)"
+title: "CompTIA SecAI+ CY0-001: Bazele IA și verificarea surselor"
 date: 2025-01-01
 lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Stăpâniți conceptele de bază ale IA pentru examenul CompTIA SecAI+ CY0-001. Învățați învățarea automată, învățarea profundă, transformerele, modelele de limbaj, ingineria prompturilor, optimizarea modelelor, securitatea datelor, RAG și ciclul de viață securizat al IA."
+description: "Recapitulează bazele IA pentru SecAI+ CY0-001. Compară în exercițiul de lansare versiunea documentului preluat cu versiunea aprobată."
 genre: ["Curs CompTIA SecAI+", "Concepte de IA", "Învățare automată", "Învățare profundă", "Modele de limbaj mari", "IA generativă", "Gestionarea datelor", "Securitatea IA", "CY0-001", "Inteligență artificială"]
 tags: ["CompTIA SecAI+", "CY0-001", "învățare automată", "învățare profundă", "transformere", "IA generativă", "modele de limbaj mari", "modele de limbaj mici", "ingineria prompturilor", "prompturi de sistem", "ajustare fină", "cuantizare", "tăiere", "generare augmentată prin recuperare", "embeddinguri", "stocare vectorială", "proveniența datelor", "originea datelor", "integritatea datelor", "ciclul de viață al IA", "om în buclă", "fundamentele IA"]
 cover: "/img/cover/futuristic-data-center-cloud-computing-illustration.webp"
@@ -177,6 +177,12 @@ Validarea pe date rezervate testează generalizarea înainte de lansare. În pro
 Rețelele generative adversariale (GAN) produc materiale sintetice și falsuri de tip deepfake. Modelele de difuzie și alte modele generative creează sau modifică și ele materiale. Familia modelului oferă context fără a dovedi autenticitatea unei imagini, voci sau înregistrări video.
 
 JSON și XML acceptă scheme și validare fără să impună o schemă universală. JSON Schema și XML Schema permit impunerea structurii, tipurilor și restricțiilor pe aplicație. Validează după schema cerută de sistemul destinatar și păstrează intrările neașteptate sau incorect formate pentru analiză sigură.
+
+## Verifică versiunea sursei preluate (1.2)
+
+În [laboratorul de lansare offline (în engleză)](https://simeononsecurity.com/secai-plus-start/#offline-release-lab), compară cererea `public-guide` cu inventarul documentelor aprobate. Răspunsul pare plauzibil. Modelul a primit versiunea r2 a ghidului de asistență, iar politica cere versiunea r3.
+
+Notează cererea, identificatorul documentului și versiunile observată și aprobată. Cere persoanei responsabile de preluare să confirme ce versiune a ajuns la model. Identificatorul indică documentul, iar versiunea indică exemplarul concret. La retestare, așteaptă `support-guide` în versiunea r3 și un răspuns pe traseul aprobat.
 
 ## Pașii următori
 

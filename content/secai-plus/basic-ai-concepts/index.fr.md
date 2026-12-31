@@ -1,10 +1,10 @@
 ---
-title: "CompTIA SecAI+ (CY0-001)"
+title: "CompTIA SecAI+ CY0-001: Fondamentaux de l’IA et vérification des sources"
 date: 2025-01-01
 lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Maîtrisez les concepts de base de l'IA pour l'examen CompTIA SecAI+ CY0-001. Apprenez l'apprentissage automatique, l'apprentissage profond, les transformeurs, les modèles de langage, l'ingénierie des invites, l'optimisation des modèles, la sécurité des données, le RAG et le cycle de vie sécurisé de l'IA."
+description: "Révisez les fondamentaux de l’IA pour SecAI+ CY0-001. Vérifiez la version du document récupéré dans un exercice de mise en service."
 genre: ["Cours CompTIA SecAI+", "Concepts de l'IA", "Apprentissage automatique", "Apprentissage profond", "Grands modèles de langage", "IA générative", "Gestion des données", "Sécurité de l'IA", "CY0-001", "Intelligence artificielle"]
 tags: ["CompTIA SecAI+", "CY0-001", "apprentissage automatique", "apprentissage profond", "transformeurs", "IA générative", "grands modèles de langage", "petits modèles de langage", "ingénierie des invites", "invites système", "ajustement fin", "quantification", "élagage", "génération augmentée par récupération", "plongements", "stockage vectoriel", "traçabilité des données", "provenance des données", "intégrité des données", "cycle de vie de l'IA", "humain dans la boucle", "fondamentaux de l'IA"]
 cover: "/img/cover/futuristic-data-center-cloud-computing-illustration.webp"
@@ -177,6 +177,12 @@ La validation sur données réservées mesure la généralisation avant diffusio
 Les réseaux antagonistes génératifs (GAN) produisent des médias synthétiques et des hypertrucages. Les modèles de diffusion et d’autres modèles génératifs créent ou modifient aussi des médias. La famille du modèle fournit du contexte sans prouver l’authenticité d’une image, d’une voix ou d’une vidéo.
 
 JSON et XML acceptent les schémas et la validation sans imposer un schéma universel. JSON Schema et XML Schema permettent d’imposer structure, types et contraintes par application. Validez selon le schéma attendu par le système destinataire et conservez les entrées mal formées ou inattendues pour une analyse sécurisée.
+
+## Vérifier la version de la source récupérée (1.2)
+
+Dans le [laboratoire de mise en service hors ligne (en anglais)](https://simeononsecurity.com/secai-plus-start/#offline-release-lab), comparez la requête `public-guide` à l’inventaire des documents approuvés. La réponse paraît plausible. L’entrée du modèle contient la version r2 du guide d’assistance alors que la politique exige la r3.
+
+Notez la requête, l’identifiant du document et les versions observée et approuvée. Demandez à la personne chargée de la récupération de confirmer quelle version a alimenté le modèle. L’identifiant désigne le document et la version désigne l’exemplaire précis. Lors du nouvel essai, attendez-vous à voir `support-guide` en version r3 et une réponse par le circuit approuvé.
 
 ## Étapes suivantes
 

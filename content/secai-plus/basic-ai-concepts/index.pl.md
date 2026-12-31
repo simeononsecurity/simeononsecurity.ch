@@ -1,10 +1,10 @@
 ---
-title: "CompTIA SecAI+ (CY0-001)"
+title: "CompTIA SecAI+ CY0-001: Podstawy AI i weryfikacja źródeł"
 date: 2025-01-01
 lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Opanuj podstawowe pojęcia AI do egzaminu CompTIA SecAI+ CY0-001. Poznaj uczenie maszynowe, głębokie uczenie, transformery, modele językowe, inżynierię promptów, optymalizację modeli, bezpieczeństwo danych, RAG i bezpieczny cykl życia AI."
+description: "Powtórz podstawy AI przed egzaminem SecAI+ CY0-001. Porównaj wersję pobranego dokumentu z zatwierdzoną wersją podczas ćwiczenia wdrożeniowego."
 genre: ["Kurs CompTIA SecAI+", "Pojęcia AI", "Uczenie maszynowe", "Głębokie uczenie", "Duże modele językowe", "Generatywna AI", "Zarządzanie danymi", "Bezpieczeństwo AI", "CY0-001", "Sztuczna inteligencja"]
 tags: ["CompTIA SecAI+", "CY0-001", "uczenie maszynowe", "głębokie uczenie", "transformery", "generatywna AI", "duże modele językowe", "małe modele językowe", "inżynieria promptów", "prompty systemowe", "dostrajanie", "kwantyzacja", "przycinanie", "generowanie wspomagane wyszukiwaniem", "osadzenia", "przechowywanie wektorów", "rodowód danych", "proweniencja danych", "integralność danych", "cykl życia AI", "człowiek w pętli", "podstawy AI"]
 cover: "/img/cover/futuristic-data-center-cloud-computing-illustration.webp"
@@ -177,6 +177,12 @@ Walidacja na odłożonych danych sprawdza uogólnianie przed wydaniem. W produkc
 Generatywne sieci przeciwstawne (GAN) tworzą syntetyczne media i deepfake’i. Modele dyfuzyjne i inne modele generatywne także tworzą lub zmieniają media. Rodzina modelu dostarcza kontekstu bez potwierdzania autentyczności obrazu, głosu czy filmu.
 
 JSON i XML obsługują schematy i walidację bez wymogu jednego uniwersalnego schematu. JSON Schema i XML Schema narzucają strukturę, typy i ograniczenia dla aplikacji. Sprawdzaj zgodność ze schematem odbiorcy i zachowaj błędne lub nieoczekiwane dane do bezpiecznej analizy.
+
+## Sprawdź wersję pobranego źródła (1.2)
+
+W [ćwiczeniu wdrożeniowym offline (po angielsku)](https://simeononsecurity.com/secai-plus-start/#offline-release-lab) porównaj żądanie `public-guide` z wykazem zatwierdzonych dokumentów. Odpowiedź wydaje się wiarygodna. Wejście modelu zawiera wersję r2 poradnika pomocy, a zasady wymagają wersji r3.
+
+Zapisz żądanie, identyfikator dokumentu oraz wersję zaobserwowaną i zatwierdzoną. Poproś osobę odpowiedzialną za pobieranie treści o potwierdzenie wersji przekazanej do modelu. Identyfikator wskazuje dokument, a numer wersji wskazuje jego konkretną kopię. W ponownym teście oczekuj `support-guide` w wersji r3 oraz odpowiedzi uzyskanej zatwierdzoną ścieżką.
 
 ## Następne kroki
 

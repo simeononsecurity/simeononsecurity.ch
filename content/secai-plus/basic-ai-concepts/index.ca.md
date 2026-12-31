@@ -1,10 +1,10 @@
 ---
-title: "CompTIA SecAI+ (CY0-001)"
+title: "CompTIA SecAI+ CY0-001: Fonaments de la IA i verificació de fonts"
 date: 2025-01-01
 lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Domineu els conceptes bàsics de la IA per a l'examen CompTIA SecAI+ CY0-001. Apreneu aprenentatge automàtic, aprenentatge profund, transformadors, models de llenguatge, enginyeria de prompts, optimització de models, seguretat de dades, RAG i el cicle de vida segur de la IA."
+description: "Repassa els fonaments de la IA per a SecAI+ CY0-001. Compara la revisió del document recuperat amb la revisió autoritzada en un exercici de publicació."
 genre: ["Curs CompTIA SecAI+", "Conceptes d'IA", "Aprenentatge automàtic", "Aprenentatge profund", "Models de llenguatge grans", "IA generativa", "Gestió de dades", "Seguretat de la IA", "CY0-001", "Intel·ligència artificial"]
 tags: ["CompTIA SecAI+", "CY0-001", "aprenentatge automàtic", "aprenentatge profund", "transformadors", "IA generativa", "models de llenguatge grans", "models de llenguatge petits", "enginyeria de prompts", "prompts de sistema", "ajust fi", "quantització", "poda", "generació augmentada per recuperació", "incrustacions vectorials", "emmagatzematge vectorial", "llinatge de dades", "procedència de dades", "integritat de dades", "cicle de vida de la IA", "humà en el bucle", "fonaments de la IA"]
 cover: "/img/cover/futuristic-data-center-cloud-computing-illustration.webp"
@@ -177,6 +177,12 @@ La validació amb dades reservades mesura la generalització abans del llançame
 Les xarxes generatives antagòniques (GAN) produeixen contingut sintètic i hipertrucatges. Els models de difusió i altres models generatius també creen o modifiquen contingut. La família del model aporta context sense demostrar l'autenticitat d'una imatge, una veu o un vídeo.
 
 JSON i XML admeten esquemes i validació sense exigir un esquema universal. JSON Schema i XML Schema permeten imposar estructures, tipus i restriccions per aplicació. Valida amb l'esquema esperat pel sistema receptor i conserva de manera segura les entrades inesperades o mal formades per analitzar-les.
+
+## Verifica la revisió de la font recuperada (1.2)
+
+Al [laboratori de publicació fora de línia (en anglès)](https://simeononsecurity.com/secai-plus-start/#offline-release-lab), compara la sol·licitud `public-guide` amb l’inventari de documents aprovats. La resposta sembla plausible. L’entrada del model fa servir la revisió r2 de la guia de suport i la política exigeix la r3.
+
+Anota la sol·licitud, l’identificador del document i les revisions observada i aprovada. Demana al responsable de la recuperació quina versió ha rebut el model. L’identificador confirma de quin document es tracta i la revisió indica la còpia concreta. A la repetició de la prova, espera `support-guide` a la revisió r3 i una resposta pel flux aprovat.
 
 ## Passos següents
 

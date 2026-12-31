@@ -1,10 +1,10 @@
 ---
-title: "CompTIA SecAI+ (CY0-001)"
+title: "CompTIA SecAI+ CY0-001: AI-basisbegrippen en broncontrole"
 date: 2025-01-01
 lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Beheers de basisconcepten van AI voor het CompTIA SecAI+ CY0-001-examen. Leer machine learning, deep learning, transformers, taalmodellen, prompt engineering, modeloptimalisatie, gegevensbeveiliging, RAG en de veilige AI-levenscyclus."
+description: "Herhaal de AI-basisbegrippen voor SecAI+ CY0-001. Vergelijk in het vrijgavelab de opgehaalde documentversie met de goedgekeurde versie."
 genre: ["CompTIA SecAI+ cursus", "AI-concepten", "Machine learning", "Deep learning", "Grote taalmodellen", "Generatieve AI", "Gegevensbeheer", "AI-beveiliging", "CY0-001", "Kunstmatige intelligentie"]
 tags: ["CompTIA SecAI+", "CY0-001", "machine learning", "deep learning", "transformers", "generatieve AI", "grote taalmodellen", "kleine taalmodellen", "prompt engineering", "systeemprompts", "fine-tuning", "quantisatie", "pruning", "retrieval-augmented generation", "embeddings", "vectoropslag", "data-herkomst", "data-provenance", "gegevensintegriteit", "AI-levenscyclus", "human-in-the-loop", "AI-grondbeginselen"]
 cover: "/img/cover/futuristic-data-center-cloud-computing-illustration.webp"
@@ -177,6 +177,12 @@ Validatie met achtergehouden gegevens toetst vóór vrijgave de generalisatie. C
 Generatieve netwerken met twee concurrerende delen (GAN’s) produceren synthetische media en deepfakes. Diffusiemodellen en andere generatieve modellen maken of wijzigen ook media. De modelfamilie geeft context zonder de echtheid van beeld, stem of video te bewijzen.
 
 JSON en XML ondersteunen schema’s en validatie zonder één universeel schema te eisen. JSON Schema en XML Schema leggen structuur, typen en beperkingen per toepassing op. Valideer volgens het schema van het ontvangende systeem en bewaar misvormde of onverwachte invoer voor veilige analyse.
+
+## Controleer de versie van de opgehaalde bron (1.2)
+
+Vergelijk in het [offline vrijgavelab (Engelstalig)](https://simeononsecurity.com/secai-plus-start/#offline-release-lab) het verzoek `public-guide` met de lijst van goedgekeurde documenten. Het antwoord klinkt aannemelijk. Het model kreeg versie r2 van de ondersteuningsgids, terwijl het beleid r3 vereist.
+
+Noteer het verzoek, de document-ID en de waargenomen en goedgekeurde versies. Vraag de verantwoordelijke voor het ophalen welke versie het model heeft ontvangen. De ID identificeert het document en het versienummer wijst de gebruikte kopie aan. Verwacht bij de hertest `support-guide` op versie r3 en een antwoord via het goedgekeurde pad.
 
 ## Volgende stappen
 

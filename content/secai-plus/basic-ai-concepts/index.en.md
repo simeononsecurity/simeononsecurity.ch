@@ -1,10 +1,10 @@
 ---
-title: "CompTIA SecAI+ (CY0-001)"
+title: "CompTIA SecAI+ CY0-001: AI Fundamentals and Source Verification"
 date: 2025-01-01
-lastmod: 2026-12-30
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Master basic AI concepts for the CompTIA SecAI+ CY0-001 exam. Learn machine learning, deep learning, transformers, language models, prompt engineering, model optimization, data security, RAG, and the secure AI lifecycle."
+description: "Study AI fundamentals for CompTIA SecAI+ CY0-001. Verify the retrieved document revision against the approved source in an offline release lab."
 genre: ["CompTIA SecAI+ Course", "AI Concepts", "Machine Learning", "Deep Learning", "Large Language Models", "Generative AI", "Data Management", "AI Security", "CY0-001", "Artificial Intelligence"]
 tags: ["CompTIA SecAI+", "CY0-001", "machine learning", "deep learning", "transformers", "generative AI", "large language models", "small language models", "prompt engineering", "system prompts", "fine-tuning", "quantization", "pruning", "retrieval-augmented generation", "embeddings", "vector storage", "data lineage", "data provenance", "data integrity", "AI lifecycle", "human-in-the-loop", "AI fundamentals"]
 cover: "/img/cover/futuristic-data-center-cloud-computing-illustration.webp"

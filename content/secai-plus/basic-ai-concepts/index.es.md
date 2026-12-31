@@ -1,10 +1,10 @@
 ---
-title: "CompTIA SecAI+ (CY0-001)"
+title: "CompTIA SecAI+ CY0-001: Fundamentos de IA y verificación de fuentes"
 date: 2025-01-01
 lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Domina los conceptos básicos de IA para el examen CompTIA SecAI+ CY0-001. Aprende aprendizaje automático, aprendizaje profundo, transformadores, modelos de lenguaje, ingeniería de prompts, optimización de modelos, seguridad de datos, RAG y el ciclo de vida seguro de la IA."
+description: "Repasa los fundamentos de IA para SecAI+ CY0-001. Comprueba en el laboratorio de publicación si la versión recuperada coincide con la aprobada."
 genre: ["Curso CompTIA SecAI+", "Conceptos de IA", "Aprendizaje automático", "Aprendizaje profundo", "Modelos de lenguaje grandes", "IA generativa", "Gestión de datos", "Seguridad de IA", "CY0-001", "Inteligencia artificial"]
 tags: ["CompTIA SecAI+", "CY0-001", "aprendizaje automático", "aprendizaje profundo", "transformadores", "IA generativa", "modelos de lenguaje grandes", "modelos de lenguaje pequeños", "ingeniería de prompts", "prompts de sistema", "ajuste fino", "cuantización", "poda", "generación aumentada por recuperación", "embeddings", "almacenamiento vectorial", "linaje de datos", "procedencia de datos", "integridad de datos", "ciclo de vida de la IA", "humano en el bucle", "fundamentos de IA"]
 cover: "/img/cover/futuristic-data-center-cloud-computing-illustration.webp"
@@ -177,6 +177,12 @@ La validación con datos reservados mide la generalización antes del lanzamient
 Las redes generativas antagónicas (GAN) producen contenido sintético y ultrafalsificaciones. Los modelos de difusión y otros modelos generativos también crean o modifican contenido. La familia del modelo aporta contexto sin demostrar la autenticidad de una imagen, voz o grabación de vídeo.
 
 JSON y XML admiten esquemas y validación sin exigir un esquema universal. JSON Schema y XML Schema permiten imponer estructura, tipos y restricciones por aplicación. Valida con el esquema esperado por el sistema receptor y conserva de forma segura las entradas inesperadas o mal formadas para analizarlas.
+
+## Verifica la versión de la fuente recuperada (1.2)
+
+En el [laboratorio de publicación sin conexión (en inglés)](https://simeononsecurity.com/secai-plus-start/#offline-release-lab), compara la solicitud `public-guide` con el inventario de documentos aprobados. La respuesta parece plausible, pero el modelo recibió la revisión r2 de la guía de soporte. La política exige la r3.
+
+Anota la solicitud, el identificador del documento y las revisiones observada y aprobada. Pide a la persona responsable de la recuperación que confirme qué versión recibió el modelo. El identificador distingue el documento y la revisión distingue la copia. En la repetición de la prueba, espera `support-guide` en la revisión r3 y una respuesta por la vía autorizada.
 
 ## Próximos pasos
 

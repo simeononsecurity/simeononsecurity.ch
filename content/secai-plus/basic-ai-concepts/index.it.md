@@ -1,10 +1,10 @@
 ---
-title: "CompTIA SecAI+ (CY0-001)"
+title: "CompTIA SecAI+ CY0-001: Fondamenti di IA e verifica delle fonti"
 date: 2025-01-01
 lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Padroneggia i concetti di base dell'IA per l'esame CompTIA SecAI+ CY0-001. Impara machine learning, deep learning, transformer, modelli linguistici, prompt engineering, ottimizzazione dei modelli, sicurezza dei dati, RAG e il ciclo di vita sicuro dell'IA."
+description: "Studia i fondamenti di IA per SecAI+ CY0-001. Confronta la revisione del documento recuperato con quella approvata nell’esercizio di rilascio."
 genre: ["Corso CompTIA SecAI+", "Concetti di IA", "Machine learning", "Deep learning", "Modelli linguistici di grandi dimensioni", "IA generativa", "Gestione dei dati", "Sicurezza dell'IA", "CY0-001", "Intelligenza artificiale"]
 tags: ["CompTIA SecAI+", "CY0-001", "machine learning", "deep learning", "transformer", "IA generativa", "modelli linguistici di grandi dimensioni", "modelli linguistici di piccole dimensioni", "prompt engineering", "prompt di sistema", "fine-tuning", "quantizzazione", "potatura dei pesi", "generazione aumentata dal recupero", "embedding", "archiviazione vettoriale", "tracciabilità dei dati", "provenienza dei dati", "integrità dei dati", "ciclo di vita dell'IA", "human-in-the-loop", "fondamenti dell'IA"]
 cover: "/img/cover/futuristic-data-center-cloud-computing-illustration.webp"
@@ -177,6 +177,12 @@ La convalida sui dati riservati misura la generalizzazione prima del rilascio. I
 Le reti generative avversarie (GAN) producono contenuti sintetici e deepfake. Anche i modelli di diffusione e altri modelli generativi creano o alterano contenuti. La famiglia del modello fornisce contesto senza provare l'autenticità di un'immagine, una voce o un video.
 
 JSON e XML consentono schemi e convalida senza richiedere uno schema universale. JSON Schema e XML Schema permettono di imporre struttura, tipi e vincoli per applicazione. Convalida con lo schema previsto dal sistema ricevente e conserva gli input inattesi o malformati per analizzarli in sicurezza.
+
+## Verificare la revisione della fonte recuperata (1.2)
+
+Nel [laboratorio di rilascio offline (in inglese)](https://simeononsecurity.com/secai-plus-start/#offline-release-lab), confronta la richiesta `public-guide` con l’inventario dei documenti approvati. La risposta sembra plausibile. L’input del modello contiene la revisione r2 della guida di assistenza, mentre la policy richiede la r3.
+
+Registra la richiesta, l’identificativo del documento e le revisioni osservata e approvata. Chiedi al responsabile del recupero quale versione ha ricevuto il modello. L’identificativo distingue il documento e la revisione distingue la copia. Nella verifica successiva, aspettati `support-guide` alla revisione r3 e una risposta dal percorso approvato.
 
 ## Passi successivi
 

@@ -1,10 +1,10 @@
 ---
-title: "CompTIA SecAI+ (CY0-001)"
+title: "CompTIA SecAI+ CY0-001: AI 基础与来源核验"
 date: 2025-01-01
 lastmod: 2026-12-31
 toc: true
 draft: false
-description: "为 CompTIA SecAI+ CY0-001 考试掌握基础 AI 概念。学习机器学习、深度学习、Transformer、语言模型、提示工程、模型优化、数据安全、RAG 以及安全 AI 生命周期。"
+description: "复习 SecAI+ CY0-001 所需的 AI 基础知识。在发布练习中核对检索到的文档版本是否与批准版本一致。"
 genre: ["CompTIA SecAI+ 课程", "AI 概念", "机器学习", "深度学习", "大型语言模型", "生成式 AI", "数据管理", "AI 安全", "CY0-001", "人工智能"]
 tags: ["CompTIA SecAI+", "CY0-001", "机器学习", "深度学习", "Transformer", "生成式 AI", "大型语言模型", "小型语言模型", "提示工程", "系统提示", "微调", "量化", "剪枝", "检索增强生成", "嵌入", "向量存储", "数据血缘", "数据来源", "数据完整性", "AI 生命周期", "人在回路", "AI 基础"]
 cover: "/img/cover/futuristic-data-center-cloud-computing-illustration.webp"
@@ -177,6 +177,12 @@ RAG 将检索结果加入上下文，但无法保证事实正确或提供引文�
 生成对抗网络（GAN）能制作合成媒体和深度伪造内容。扩散模型及其他生成模型也能创建或修改媒体。模型类别只提供背景信息，无法证明图像、声音或视频的真实性。
 
 JSON 和 XML 都支持模式定义和验证，无需所有文件共用同一模式。JSON Schema 和 XML Schema 能为具体应用规定结构、类型和约束。按接收系统预期的模式验证，并保留格式错误或意外的输入以供安全分析。
+
+## 核验检索到的来源版本 (1.2)
+
+在[离线发布实验（英文）](https://simeononsecurity.com/secai-plus-start/#offline-release-lab)中，将 `public-guide` 请求与获批文档清单进行核对。答案看似合理，但模型收到的是支持指南的 r2 版，而策略要求使用 r3 版。
+
+记录请求、文档 ID、实际版本和批准版本。请检索负责人确认模型收到了哪个版本。文档 ID 标识文档，版号标识具体副本。复测时，应看到系统通过已批准的路径使用 r3 版的 `support-guide` 并返回答案。
 
 ## 下一步
 
