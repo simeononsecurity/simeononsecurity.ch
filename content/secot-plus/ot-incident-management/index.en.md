@@ -1,7 +1,7 @@
 ---
 title: "CompTIA SecOT+ (SOT-001): OT Incident Management"
 date: 2025-01-01
-lastmod: 2026-12-30
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Master OT incident management from draft CompTIA SecOT+ SOT-001 topics. Learn the PICERL model, ICS4ICS, response plans and playbooks, exercises, OT-specific incident effects like loss of view and control, forensics, and containment through recovery."
@@ -193,7 +193,7 @@ You stop the spread, remove the threat, and restore safe operation in order.
 
 - **Restoration** returns systems to a known good state.
 - A **bare metal restore** rebuilds a system from the ground up.
-- A **hot swap** replaces failed hardware with minimal downtime.
+- A **hot swap** replaces supported hardware while the host stays powered.
 - **Process validation** confirms the process runs correctly before going live.
 - A **redesign** addresses the identified weakness. Validate the change and monitor for related failure paths.
 
@@ -204,6 +204,8 @@ After the incident, you close the loop.
 - **Mandatory reporting** satisfies **regulatory**, **insurance**, **emergency notification**, and **contractual** duties.
 
 **Recovery choice (6.6)**. Quarantine limits contact while evidence and scope remain uncertain. If safe eradication on a critical device is infeasible, retain approved containment and plan replacement or a rebuild from trusted media. A hot swap requires explicit equipment support and site approval. Confirm process acceptance with operations before returning service.
+
+**Check equipment support before replacing a module (6.6).** A redundant unit is available and the swap would take five minutes. The service manual requires power removal from the affected host. Rule out a hot swap and refer the job to authorized maintenance for the approved isolation and recovery plan. Confirm the alternate unit supports the required process before scheduling downtime.
 
 **Check the restored display (6.6).** The display starts normally, but its latest sample predates the outage. Keep the return-to-service decision open. Confirm the recovery team verified the backup before use. Ask operations to compare fresh readings with an approved independent source and confirm alarm behavior against site acceptance criteria. Record the results and the authorized release decision. [NIST incident response recommendations](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-61r3.pdf)
 

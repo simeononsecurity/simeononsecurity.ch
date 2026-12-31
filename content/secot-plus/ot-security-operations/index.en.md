@@ -1,7 +1,7 @@
 ---
 title: "CompTIA SecOT+ (SOT-001): OT Security Operations"
 date: 2025-01-01
-lastmod: 2026-12-30
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Master OT security operations from draft CompTIA SecOT+ SOT-001 topics. Learn asset inventory and discovery, data collection with SIEM and SOAR, baselining and threat hunting, vulnerability management, patching with compensating controls, and removable media security."
@@ -159,6 +159,8 @@ When a patch is not viable, you reach for alternatives and disciplined process.
 
 **Remediation timeline (5.3)**. Operations schedules planned downtime after batch completion. Engineering confirms spare and backup availability, rehearses the restore and records the recovery time. If the implementation window leaves too little time for rollback, defer the change and document temporary controls, owner and review date.
 
+**Check the patch dependency (5.3).** A patch applies to the installed release and requires runtime 4. The approved operator application supports only runtime 3. Record the patch as available and applicable, with deployment blocked. Ask the supplier to confirm a supported combination and have operations validate its readings and alarms on representative equipment before scheduling the change.
+
 **After implementation**, compare the installed build with the supplier’s fixed release. Ask operations to validate expected readings and alarm behavior under the approved test plan. Keep the ticket open if either the software check or process check fails.
 
 **Implementation record**. During the authorized window, the change owner records the starting version, approved package, responsible technician and actual start time. Compare progress with the rollback deadline. If validation will run past the decision point, invoke the approved change plan while enough time remains for recovery.
@@ -178,7 +180,7 @@ For **removable media**, you apply a chain of controls.
 For **mobile devices**, you manage who and what connects.
 
 - Devices include **corporate** and **third-party** hardware, **calibration equipment**, **phones**, **tablets**, and **wearables**.
-- **Device-to-network authentication** proves a device is allowed before it joins.
+- **Device-to-network authentication** verifies device identity during admission. Authorization determines where and when the device may connect.
 - **Security validation** and **posture checks** confirm a device meets requirements before it connects.
 - **External connections** are controlled whether **persistent** or **temporary**, and **geolocation** can restrict where a device is allowed to operate.
 
@@ -187,6 +189,8 @@ For **mobile devices**, you manage who and what connects.
 A **third-party laptop** arrives with a calibration tool and a sealed drive. Match the seal number and condition to custody records. Hold mismatched media for review. Check corporate-owned and contractor compute devices against the approved posture requirements, including support status and protection updates.
 
 **Device and network authentication** work in both directions. Verify the device credential and the intended network identity where supported. Expire temporary access after the job and review persistent connections on a schedule. Geolocation adds context but does not establish identity.
+
+**Check the work order separately from the certificate (5.5).** A contractor's laptop presents a valid certificate and meets posture requirements. The work order approves Area A, and the request is for Area B. Deny the requested access and record the device, approved area and access window. Refer the mismatch to the authorization owner.
 
 **Data loss detection** applies throughout use. Compare authorized transfers with recorded exports. Use a write blocker when preserving original evidence, track custody in secure physical storage and verify sanitization or destruction at retirement.
 
