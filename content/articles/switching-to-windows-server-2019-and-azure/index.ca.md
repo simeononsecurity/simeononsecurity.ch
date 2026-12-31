@@ -1,7 +1,7 @@
 ---
 title: "Windows Server 2019 o Azure: quina opció et convé?"
 date: 2023-02-08
-lastmod: 2026-11-18
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Compara l’actualització a Windows Server 2019 amb el pas a Azure pel que fa a seguretat, rendiment, integració, suport i adequació."
@@ -25,6 +25,8 @@ En l’entorn empresarial actual, que canvia de pressa, **les organitzacions bus
 
 Abans de triar, documenta les dependències de les càrregues de treball, els objectius de recuperació, la ubicació de les dades i una estimació de costos a tres anys.
 
+Per a un desplegament nou, compareu [Windows Server 2025](https://learn.microsoft.com/en-us/lifecycle/products/windows-server-2025), amb suport ampliat fins al 15 de novembre de 2034. Manteniu 2019 entre les opcions si és l'única versió certificada pel proveïdor de l'aplicació. Anoteu la versió admesa i comproveu la [ruta d'actualització](https://learn.microsoft.com/en-us/windows-server/get-started/install-upgrade-migrate) de la versió i dels rols de servidor abans de triar entre l'actualització in situ i la migració.
+
 ### Per què actualitzar a Server 2019?
 
 1. **Seguretat millorada**: Server 2019 incorpora diverses millores de seguretat que el fan més segur que el seu predecessor, Server 2012. Per exemple, inclou **Windows Defender Advanced Threat Protection (ATP)**, una solució de seguretat completa que ajuda a protegir contra amenaces cibernètiques sofisticades.
@@ -33,15 +35,15 @@ Abans de triar, documenta les dependències de les càrregues de treball, els ob
 
 3. **Millor integració amb Azure**: Server 2019 està dissenyat per funcionar bé amb Azure, cosa que facilita el trasllat de les càrregues de treball locals al núvol. Aquesta integració permet aprofitar **l’escalabilitat i la rendibilitat d’Azure** i conservar el control de la infraestructura local.
 
-4. **Suport a llarg termini**: Microsoft donarà suport a Server 2019 fins al 2029. Això permetrà que les organitzacions continuïn rebent actualitzacions de seguretat i correccions d’errors durant més temps. En canvi, el suport de Server 2012 acabarà el 2023; després, les organitzacions deixaran de rebre aquestes actualitzacions i correccions.
+4. **Suport a llarg termini**: El suport estàndard de [Windows Server 2019](https://learn.microsoft.com/en-us/lifecycle/products/windows-server-2019) va acabar el 10 de gener de 2024. El suport ampliat ofereix actualitzacions de seguretat fins al 10 de gener de 2029. El suport ampliat de Windows Server 2012 i 2012 R2 va acabar el 10 d'octubre de 2023. El [calendari d'actualitzacions de seguretat ampliades](https://learn.microsoft.com/en-us/windows-server/get-started/extended-security-updates-overview) fixa el 13 d'octubre de 2026 com a fi del programa de tres anys.
 
 ### Per què passar a Azure?
 
 1. **Escalabilitat**: Azure és una plataforma al núvol molt escalable que permet ampliar la infraestructura de TI de manera ràpida i senzilla quan canvien les necessitats. Així, les organitzacions poden respondre ràpidament a les necessitats canviants del negoci sense preocupar-se pels límits de la infraestructura local.
 
-2. **Rendibilitat**: Azure és una **solució rendible per a organitzacions de qualsevol mida**. En eliminar la necessitat de mantenir el maquinari i el programari, les organitzacions poden reduir els costos de TI i centrar-se a fer créixer el negoci.
+2. **Rendibilitat**: A Azure, Microsoft manté el maquinari. Compareu els costos a tres anys de còmput, llicències, emmagatzematge, còpies de seguretat, xarxa, transferència de dades i administració amb l'opció local.
 
-3. **Fiabilitat més alta**: Azure està dissenyat per oferir alta disponibilitat i recuperació davant desastres. Això permet tenir la confiança que les dades sempre estaran disponibles i protegides, fins i tot si es produeix un desastre.
+3. **Fiabilitat més alta**: Azure ofereix serveis d'alta disponibilitat i recuperació de desastres. Trieu la redundància adequada, proveu una restauració i anoteu el temps de recuperació. Segons el [model de responsabilitat compartida](https://learn.microsoft.com/en-us/azure/security/fundamentals/shared-responsibility), el vostre equip continua aplicant els pedaços al sistema operatiu convidat de les màquines virtuals d'Azure.
 
 4. **Anàlisi avançada**: Azure inclou **eines d’anàlisi avançada**, com ara Azure Machine Learning i Azure Stream Analytics, que permeten obtenir informació útil de les dades de manera ràpida i senzilla. Això pot ajudar les organitzacions a prendre decisions empresarials més ben informades i a millorar la seva competitivitat general.
 

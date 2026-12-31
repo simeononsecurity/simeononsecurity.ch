@@ -1,7 +1,7 @@
 ---
 title: "Windows Server 2019 ou Azure: qual opção é a melhor para você?"
 date: 2023-02-08
-lastmod: 2026-11-18
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Compare a atualização para o Windows Server 2019 com a migração para o Azure em segurança, desempenho, integração, suporte e adequação."
@@ -25,6 +25,8 @@ No ambiente empresarial atual, que muda rapidamente, **as organizações buscam 
 
 Documente as dependências das cargas de trabalho, as metas de recuperação, a localização dos dados e uma estimativa de custos para três anos antes de escolher um caminho.
 
+Para uma nova implantação, compare com o [Windows Server 2025](https://learn.microsoft.com/en-us/lifecycle/products/windows-server-2025), que tem suporte estendido até 15 de novembro de 2034. Considere o 2019 se o fornecedor só certificar essa versão para o aplicativo. Registre a versão de destino aceita e verifique o [caminho de atualização](https://learn.microsoft.com/en-us/windows-server/get-started/install-upgrade-migrate) da versão atual e das funções do servidor antes de escolher uma atualização no local ou uma migração.
+
 ### Por que atualizar para o Server 2019?
 
 1. **Segurança aprimorada**: O Server 2019 inclui várias melhorias de segurança que o tornam mais seguro que seu antecessor, o Server 2012. Por exemplo, ele inclui o **Windows Defender Advanced Threat Protection (ATP)**, uma solução abrangente que ajuda a proteger contra ameaças cibernéticas sofisticadas.
@@ -33,15 +35,15 @@ Documente as dependências das cargas de trabalho, as metas de recuperação, a 
 
 3. **Melhor integração com o Azure**: O Server 2019 foi projetado para funcionar bem com o Azure, facilitando a migração de cargas de trabalho locais para a nuvem. Essa integração permite aproveitar a **escalabilidade e o custo-benefício do Azure** sem perder o controle da infraestrutura local.
 
-4. **Suporte de longo prazo**: A Microsoft oferecerá suporte ao Server 2019 até 2029. Assim, as organizações continuarão recebendo atualizações de segurança e correções de bugs por mais tempo. Em comparação, o suporte ao Server 2012 terminará em 2023. Depois disso, as organizações não receberão atualizações de segurança nem correções de bugs.
+4. **Suporte de longo prazo**: O suporte principal do [Windows Server 2019](https://learn.microsoft.com/en-us/lifecycle/products/windows-server-2019) terminou em 10 de janeiro de 2024. O suporte estendido fornece atualizações de segurança até 10 de janeiro de 2029. O suporte estendido do Windows Server 2012 e 2012 R2 terminou em 10 de outubro de 2023. O [cronograma das atualizações de segurança estendidas](https://learn.microsoft.com/en-us/windows-server/get-started/extended-security-updates-overview) indica 13 de outubro de 2026 como o fim do programa de três anos.
 
 ### Por que migrar para o Azure?
 
 1. **Escalabilidade**: O Azure é uma plataforma de nuvem altamente escalável que permite aumentar a infraestrutura de TI de maneira rápida e fácil conforme as necessidades mudam. Isso ajuda as organizações a responder rapidamente às mudanças nos negócios sem se preocupar com os limites da infraestrutura local.
 
-2. **Custo-benefício**: O Azure é uma **solução econômica para organizações de todos os portes**. Ao eliminar a necessidade de manutenção de hardware e software, as organizações podem reduzir os custos de TI e se concentrar no crescimento dos negócios.
+2. **Custo-benefício**: No Azure, a Microsoft mantém o hardware. Compare os custos de três anos de computação, licenças, armazenamento, backups, rede, transferência de dados e administração com os da opção local.
 
-3. **Maior confiabilidade**: O Azure foi projetado para oferecer alta disponibilidade e recuperação de desastres. Assim, as organizações podem confiar que seus dados estarão disponíveis e protegidos, mesmo em caso de desastre.
+3. **Maior confiabilidade**: O Azure oferece serviços de alta disponibilidade e recuperação de desastres. Escolha a redundância para a carga, teste uma restauração e registre o tempo de recuperação. Pelo [modelo de responsabilidade compartilhada](https://learn.microsoft.com/en-us/azure/security/fundamentals/shared-responsibility), sua equipe ainda aplica as correções ao sistema operacional convidado das máquinas virtuais do Azure.
 
 4. **Análise avançada**: O Azure inclui **ferramentas avançadas de análise**, como Azure Machine Learning e Azure Stream Analytics, que ajudam as organizações a obter insights dos dados com rapidez e facilidade. Isso pode ajudar a tomar decisões empresariais mais bem informadas e melhorar a competitividade geral.
 

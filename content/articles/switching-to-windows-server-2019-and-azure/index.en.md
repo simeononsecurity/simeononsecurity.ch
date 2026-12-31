@@ -1,7 +1,7 @@
 ---
 title: "Windows Server 2019 vs Azure: Which Is Right for You?"
 date: 2023-02-08
-lastmod: 2026-10-11
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Compare upgrading to Windows Server 2019 with moving to Azure, including security, performance, integration, support, and fit."
@@ -25,6 +25,8 @@ In today's fast-paced business environment, **organizations are always looking f
 
 Document workload dependencies, recovery targets, data location, and a three-year cost estimate before selecting a path.
 
+For a new deployment, compare [Windows Server 2025](https://learn.microsoft.com/en-us/lifecycle/products/windows-server-2025), with extended support through November 15, 2034. Keep 2019 in the shortlist when an application vendor still certifies only 2019. Record the vendor's supported target and confirm the [upgrade path](https://learn.microsoft.com/en-us/windows-server/get-started/install-upgrade-migrate) for your current version and server roles before choosing an in-place upgrade or a migration.
+
 ### Why Upgrade to Server 2019?
 
 1. **Enhanced Security**: Server 2019 includes several security enhancements that make it more secure than its predecessor, Server 2012. For example, it includes **Windows Defender Advanced Threat Protection (ATP)**, which is a comprehensive security solution that helps protect against sophisticated cyber threats.
@@ -33,15 +35,15 @@ Document workload dependencies, recovery targets, data location, and a three-yea
 
 3. **Better Integration with Azure**: Server 2019 is designed to work smoothly with Azure, making it easier for organizations to move their on-premise workloads to the cloud. This integration allows organizations to take advantage of the **scalability and cost-effectiveness of Azure** while still maintaining control over their on-premise infrastructure.
 
-4. **Long-Term Support**: Server 2019 will receive support from Microsoft until 2029, which means organizations can continue to receive security updates and bug fixes for a longer period of time. In comparison, Server 2012 will only receive support until 2023, after which organizations will no longer receive security updates or bug fixes.
+4. **Long-Term Support**: [Windows Server 2019](https://learn.microsoft.com/en-us/lifecycle/products/windows-server-2019) left mainstream support on January 10, 2024. Extended support provides security updates through January 10, 2029. Windows Server 2012 and 2012 R2 left extended support on October 10, 2023. The [Extended Security Updates schedule](https://learn.microsoft.com/en-us/windows-server/get-started/extended-security-updates-overview) lists October 13, 2026 as the end of the three-year program.
 
 ### Why Switch to Azure?
 
 1. **Scalability**: Azure is a highly scalable cloud platform that allows organizations to quickly and easily scale their IT infrastructure as their needs change. This means organizations can respond quickly to changing business needs without having to worry about the limitations of their on-premise infrastructure.
 
-2. **Cost-Effectiveness**: Azure is a **cost-effective solution for organizations of all sizes**. By eliminating the need for hardware and software maintenance, organizations can reduce their IT costs and focus on growing their business.
+2. **Cost-Effectiveness**: Azure shifts hardware maintenance to Microsoft. Compare the three-year costs of compute, licensing, storage, backups, networking, data transfer, and administration against your local option.
 
-3. **Increased Reliability**: Azure is designed for high availability and disaster recovery, which means organizations can be confident that their data is always available and protected, even in the event of a disaster.
+3. **Increased Reliability**: Azure offers high-availability and disaster recovery services. Choose redundancy for the workload, test a restore, and record recovery time. Under the [shared responsibility model](https://learn.microsoft.com/en-us/azure/security/fundamentals/shared-responsibility), your team still owns guest OS patching for Azure virtual machines.
 
 4. **Advanced Analytics**: Azure includes **advanced analytics tools**, such as Azure Machine Learning and Azure Stream Analytics, that allow organizations to quickly and easily gain insights into their data. This can help organizations make better-informed business decisions and improve their overall competitiveness.
 

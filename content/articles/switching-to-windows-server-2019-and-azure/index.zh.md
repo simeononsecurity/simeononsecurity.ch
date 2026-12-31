@@ -1,7 +1,7 @@
 ---
 title: "升级到 Windows Server 2019 或转向 Azure：哪种方案适合您的企业？"
 date: 2023-02-08
-lastmod: 2026-11-18
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "本文探讨了升级到 Server 2019 或切换到 Azure 的好处，包括改进的安全性、性能、集成和支持，以帮助企业做出最适合其 IT 基础架构的决定。"
@@ -25,6 +25,8 @@ coverCaption: ""
 
 选择方案前，请记录工作负载依赖项、恢复目标、数据位置和三年成本估算。
 
+如果是新部署，请比较 [Windows Server 2025](https://learn.microsoft.com/en-us/lifecycle/products/windows-server-2025)，其扩展支持持续到 2034 年 11 月 15 日。如果应用程序供应商只认证了 2019 版，请把它保留在备选方案中。记录供应商支持的目标版本，确认当前版本和服务器角色的[升级路径](https://learn.microsoft.com/en-us/windows-server/get-started/install-upgrade-migrate)，再选择就地升级或迁移。
+
 ### 为什么要升级到 Server 2019？
 
 1. **增强安全性**：Server 2019 包含多项安全增强功能，使其比上一代产品 Server 2012 更加安全。例如，它包括**Windows Defender 高级威胁防护（ATP）**，这是一个全面的安全解决方案，有助于防范复杂的网络威胁。
@@ -33,15 +35,15 @@ coverCaption: ""
 
 3. **与 Azure 更好地集成**：Server 2019旨在与Azure无缝协作，使企业能够更轻松地将内部工作负载迁移到云中。这种集成使企业能够利用 Azure 的**可扩展性和成本效益**，同时仍然保持对内部基础架构的控制。
 
-4. **长期支持**：Server 2019将获得微软直到2029年的支持，这意味着企业可以在更长的时间内持续获得安全更新和漏洞修复。相比之下，Server 2012 只支持到 2023 年，之后企业将不再收到安全更新或漏洞修复。
+4. **长期支持**：[Windows Server 2019](https://learn.microsoft.com/en-us/lifecycle/products/windows-server-2019) 的主流支持于 2024 年 1 月 10 日结束。扩展支持提供安全更新至 2029 年 1 月 10 日。Windows Server 2012 和 2012 R2 的扩展支持于 2023 年 10 月 10 日结束。[扩展安全更新日程](https://learn.microsoft.com/en-us/windows-server/get-started/extended-security-updates-overview)显示，这项为期三年的计划于 2026 年 10 月 13 日结束。
 
 ### 为什么要转向 Azure？
 
 1. **可扩展性**：Azure 是一个高度可扩展的云平台，允许企业根据需求变化快速、轻松地扩展其 IT 基础设施。这意味着企业可以快速响应不断变化的业务需求，而不必担心内部基础架构的局限性。
 
-2. **成本效益**：对于各种规模的组织而言，Azure 都是**具成本效益的解决方案**。通过消除对硬件和软件维护的需求，企业可以降低 IT 成本，集中精力发展业务。
+2. **成本效益**：Azure 的硬件由 Microsoft 维护。将计算、许可、存储、备份、网络、数据传输和管理的三年成本与本地方案比较。
 
-3. **提高可靠性**：Azure 专为高可用性和灾难恢复而设计，这意味着组织可以确信，即使发生灾难，其数据也始终可用并受到保护。
+3. **提高可靠性**：Azure 提供高可用性和灾难恢复服务。根据工作负载选择冗余方案，测试恢复并记录恢复时间。根据[共同责任模型](https://learn.microsoft.com/en-us/azure/security/fundamentals/shared-responsibility)，Azure 虚拟机来宾操作系统的补丁仍由你的团队负责。
 
 4. **高级分析**：Azure 包括**先进的分析工具**，如 Azure 机器学习和 Azure 流分析，使企业能够快速、轻松地深入了解其数据。这可以帮助企业做出更明智的业务决策，提高整体竞争力。
 

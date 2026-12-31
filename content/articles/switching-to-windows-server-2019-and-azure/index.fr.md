@@ -1,7 +1,7 @@
 ---
 title: "Passer à Windows Server 2019 ou à Azure : Quelle option convient le mieux à votre entreprise ?"
 date: 2023-02-08
-lastmod: 2026-11-18
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Cet article explore les avantages de la mise à niveau vers Server 2019 ou du passage à Azure, notamment l'amélioration de la sécurité, des performances, de l'intégration et de l'assistance, afin d'aider les entreprises à prendre la meilleure décision pour leur infrastructure informatique."
@@ -25,6 +25,8 @@ Dans l'environnement commercial actuel, qui évolue rapidement, **les organisati
 
 Avant de choisir, documentez les dépendances des charges de travail, les objectifs de reprise, l’emplacement des données et une estimation des coûts sur trois ans.
 
+Pour un nouveau déploiement, comparez [Windows Server 2025](https://learn.microsoft.com/en-us/lifecycle/products/windows-server-2025), dont le support étendu court jusqu’au 15 novembre 2034. Gardez 2019 parmi les options si l’éditeur ne certifie que cette version pour votre application. Consignez la version admise et vérifiez le [chemin de mise à niveau](https://learn.microsoft.com/en-us/windows-server/get-started/install-upgrade-migrate) de votre version et des rôles serveur avant de choisir entre mise à niveau sur place et migration.
+
 ### Pourquoi passer à Server 2019 ?
 
 1. **Sécurité renforcée** : Server 2019 comprend plusieurs améliorations en matière de sécurité qui le rendent plus sûr que son prédécesseur, Server 2012. Par exemple, il inclut **Windows Defender Advanced Threat Protection (ATP)**, une solution de sécurité complète qui aide à se protéger contre les cybermenaces sophistiquées.
@@ -33,15 +35,15 @@ Avant de choisir, documentez les dépendances des charges de travail, les object
 
 3. **Meilleure intégration avec Azure** : Server 2019 est conçu pour fonctionner de manière transparente avec Azure, ce qui permet aux entreprises de déplacer plus facilement leurs charges de travail sur site vers le cloud. Cette intégration permet aux entreprises de profiter de **l'évolutivité et de la rentabilité d'Azure** tout en gardant le contrôle de leur infrastructure sur site.
 
-4. **Support à long terme** : Server 2019 bénéficiera du support de Microsoft jusqu'en 2029, ce qui signifie que les organisations peuvent continuer à recevoir des mises à jour de sécurité et des corrections de bogues pendant une période plus longue. En comparaison, Server 2012 ne bénéficiera d'un support que jusqu'en 2023, après quoi les organisations ne recevront plus de mises à jour de sécurité ni de corrections de bogues.
+4. **Support à long terme** Le support standard de [Windows Server 2019](https://learn.microsoft.com/en-us/lifecycle/products/windows-server-2019) a pris fin le 10 janvier 2024. Le support étendu fournit des mises à jour de sécurité jusqu’au 10 janvier 2029. Le support étendu de Windows Server 2012 et 2012 R2 a pris fin le 10 octobre 2023. Le [calendrier des mises à jour de sécurité étendues](https://learn.microsoft.com/en-us/windows-server/get-started/extended-security-updates-overview) fixe la fin du programme de trois ans au 13 octobre 2026.
 
 ### Pourquoi passer à Azure ?
 
 1. **L'évolutivité** : Azure est une plateforme en nuage hautement évolutive qui permet aux entreprises d'adapter rapidement et facilement leur infrastructure informatique à l'évolution de leurs besoins. Cela signifie que les entreprises peuvent répondre rapidement à l'évolution de leurs besoins sans avoir à se soucier des limites de leur infrastructure sur site.
 
-2. **Rentabilité** : Azure est une solution **rentable pour les entreprises de toutes tailles**. En éliminant le besoin de maintenance matérielle et logicielle, les entreprises peuvent réduire leurs coûts informatiques et se concentrer sur la croissance de leur activité.
+2. **Rentabilité** Dans Azure, Microsoft assure la maintenance matérielle. Comparez au déploiement local les coûts sur trois ans du calcul, des licences, du stockage, des sauvegardes, du réseau, des transferts et de l’administration.
 
-3. **Fiabilité accrue** : Azure est conçu pour la haute disponibilité et la reprise après sinistre, ce qui signifie que les entreprises peuvent être sûres que leurs données sont toujours disponibles et protégées, même en cas de sinistre.
+3. **Fiabilité accrue** Azure propose des services de haute disponibilité et de reprise après sinistre. Choisissez la redondance adaptée, testez une restauration et mesurez sa durée. Selon le [modèle de responsabilité partagée](https://learn.microsoft.com/en-us/azure/security/fundamentals/shared-responsibility), votre équipe reste chargée des correctifs du système invité des machines virtuelles Azure.
 
 4. **Analyse avancée** : Azure comprend des **outils analytiques avancés**, tels que Azure Machine Learning et Azure Stream Analytics, qui permettent aux entreprises d'obtenir rapidement et facilement des informations sur leurs données. Cela peut aider les organisations à prendre des décisions commerciales plus éclairées et à améliorer leur compétitivité globale.
 

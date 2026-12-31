@@ -1,7 +1,7 @@
 ---
 title: "Upgraden naar Windows Server 2019 of overstappen naar Azure: Welke optie is de juiste voor uw bedrijf?"
 date: 2023-02-08
-lastmod: 2026-11-18
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Dit artikel onderzoekt de voordelen van upgraden naar Server 2019 of overstappen naar Azure, waaronder verbeterde beveiliging, prestaties, integratie en ondersteuning, om organisaties te helpen de beste beslissing te nemen voor hun IT-infrastructuur."
@@ -25,6 +25,8 @@ In de huidige snelle bedrijfsomgeving zijn **organisaties altijd op zoek naar ma
 
 Leg vóór je een keuze maakt de workloadafhankelijkheden, hersteldoelen, gegevenslocatie en een kostenraming voor drie jaar vast.
 
+Vergelijk bij een nieuwe implementatie [Windows Server 2025](https://learn.microsoft.com/en-us/lifecycle/products/windows-server-2025), met uitgebreide ondersteuning tot 15 november 2034. Houd 2019 in beeld als de leverancier alleen die versie voor je toepassing certificeert. Leg de ondersteunde doelversie vast en controleer het [upgradepad](https://learn.microsoft.com/en-us/windows-server/get-started/install-upgrade-migrate) voor je versie en serverrollen voordat je kiest voor een upgrade op dezelfde installatie of een migratie.
+
 ### Waarom upgraden naar Server 2019?
 
 1. **Geavanceerde beveiliging**: Server 2019 bevat verschillende beveiligingsverbeteringen die het veiliger maken dan zijn voorganger, Server 2012. Het bevat bijvoorbeeld **Windows Defender Advanced Threat Protection (ATP)**, een uitgebreide beveiligingsoplossing die bescherming biedt tegen geavanceerde cyberbedreigingen.
@@ -33,15 +35,15 @@ Leg vóór je een keuze maakt de workloadafhankelijkheden, hersteldoelen, gegeve
 
 3. **Betere integratie met Azure**: Server 2019 is ontworpen om naadloos samen te werken met Azure, waardoor het voor organisaties makkelijker wordt om hun on-premise workloads naar de cloud te verplaatsen. Dankzij deze integratie kunnen organisaties profiteren van de **schaalbaarheid en kosteneffectiviteit van Azure** terwijl ze toch de controle over hun on-premise infrastructuur behouden.
 
-4. **Lange termijn ondersteuning**: Server 2019 krijgt ondersteuning van Microsoft tot 2029, wat betekent dat organisaties gedurende een langere periode beveiligingsupdates en bugfixes kunnen blijven ontvangen. Ter vergelijking: Server 2012 krijgt slechts ondersteuning tot 2023, waarna organisaties geen beveiligingsupdates of bugfixes meer ontvangen.
+4. **Lange termijn ondersteuning**: De reguliere ondersteuning voor [Windows Server 2019](https://learn.microsoft.com/en-us/lifecycle/products/windows-server-2019) eindigde op 10 januari 2024. Tijdens de uitgebreide ondersteuning verschijnen beveiligingsupdates tot 10 januari 2029. De uitgebreide ondersteuning voor Windows Server 2012 en 2012 R2 eindigde op 10 oktober 2023. Volgens het [schema voor uitgebreide beveiligingsupdates](https://learn.microsoft.com/en-us/windows-server/get-started/extended-security-updates-overview) eindigde het driejarige programma op 13 oktober 2026.
 
 ### Waarom overstappen naar Azure?
 
 1. **Schaalbaarheid**: Azure is een zeer schaalbaar cloudplatform waarmee organisaties hun IT-infrastructuur snel en gemakkelijk kunnen schalen als hun behoeften veranderen. Dit betekent dat organisaties snel kunnen reageren op veranderende bedrijfsbehoeften zonder zich zorgen te hoeven maken over de beperkingen van hun on-premise infrastructuur.
 
-2. **Kosteneffectiviteit**: Azure is een **kosteneffectieve oplossing voor organisaties van elke omvang**. Door de noodzaak van hardware- en softwareonderhoud weg te nemen, kunnen organisaties hun IT-kosten verlagen en zich richten op de groei van hun bedrijf.
+2. **Kosteneffectiviteit**: In Azure onderhoudt Microsoft de hardware. Vergelijk de kosten van rekenkracht, licenties, opslag, back-ups, netwerk, gegevensoverdracht en beheer over drie jaar met de lokale optie.
 
-3. **Verhoogde betrouwbaarheid**: Azure is ontworpen voor hoge beschikbaarheid en noodherstel, wat betekent dat organisaties erop kunnen vertrouwen dat hun gegevens altijd beschikbaar en beschermd zijn, zelfs in het geval van een ramp.
+3. **Verhoogde betrouwbaarheid**: Azure biedt diensten voor hoge beschikbaarheid en noodherstel. Kies passende redundantie, test een herstel en noteer de hersteltijd. Volgens het [model voor gedeelde verantwoordelijkheid](https://learn.microsoft.com/en-us/azure/security/fundamentals/shared-responsibility) blijft je team verantwoordelijk voor patches op het gastbesturingssysteem van virtuele machines in Azure.
 
 4. **Geavanceerde analyses**: Azure bevat **geavanceerde analysetools**, zoals Azure Machine Learning en Azure Stream Analytics, waarmee organisaties snel en gemakkelijk inzicht kunnen krijgen in hun gegevens. Dit kan organisaties helpen beter geïnformeerde zakelijke beslissingen te nemen en hun algehele concurrentiepositie te verbeteren.
 

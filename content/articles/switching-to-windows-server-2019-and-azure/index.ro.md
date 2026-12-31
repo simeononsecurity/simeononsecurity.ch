@@ -1,7 +1,7 @@
 ---
 title: "Actualizați la Windows Server 2019 sau treceți la Azure: Care este opțiunea potrivită pentru afacerea dumneavoastră?"
 date: 2023-02-08
-lastmod: 2026-11-18
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Acest articol analizează beneficiile actualizării la Server 2019 sau ale trecerii la Azure, inclusiv îmbunătățirea securității, performanței, integrării și asistenței, pentru a ajuta organizațiile să ia cea mai bună decizie pentru infrastructura lor IT."
@@ -25,6 +25,8 @@ coverCaption: ""
 
 Înainte de a alege, documentează dependențele sarcinilor de lucru, obiectivele de recuperare, locația datelor și o estimare a costurilor pe trei ani.
 
+Pentru o instalare nouă, compară cu [Windows Server 2025](https://learn.microsoft.com/en-us/lifecycle/products/windows-server-2025), care are asistență extinsă până la 15 noiembrie 2034. Păstrează versiunea 2019 între opțiuni dacă furnizorul aplicației o certifică doar pe aceasta. Notează versiunea acceptată și verifică [traseul de upgrade](https://learn.microsoft.com/en-us/windows-server/get-started/install-upgrade-migrate) pentru versiunea și rolurile actuale înainte să alegi între upgrade pe loc și migrare.
+
 ### De ce să faceți upgrade la Server 2019?
 
 1. **Securitate sporită**: Server 2019 include mai multe îmbunătățiri de securitate care îl fac mai sigur decât predecesorul său, Server 2012. De exemplu, include **Windows Defender Advanced Threat Protection (ATP)**, care este o soluție de securitate cuprinzătoare care ajută la protecția împotriva amenințărilor cibernetice sofisticate.
@@ -33,15 +35,15 @@ coverCaption: ""
 
 3. **O mai bună integrare cu Azure**: Server 2019 este conceput pentru a funcționa fără probleme cu Azure, facilitând mutarea în cloud a volumelor de lucru de la fața locului de către organizații. Această integrare permite organizațiilor să profite de **scalabilitatea și rentabilitatea Azure**, păstrând în același timp controlul asupra infrastructurii lor locale.
 
-4. **Suport pe termen lung**: Server 2019 va beneficia de asistență din partea Microsoft până în 2029, ceea ce înseamnă că organizațiile pot continua să primească actualizări de securitate și remedieri de erori pentru o perioadă mai lungă de timp. În comparație, Server 2012 va primi suport doar până în 2023, după care organizațiile nu vor mai primi actualizări de securitate sau remedieri de erori.
+4. **Suport pe termen lung**: Asistența standard pentru [Windows Server 2019](https://learn.microsoft.com/en-us/lifecycle/products/windows-server-2019) s-a încheiat la 10 ianuarie 2024. Asistența extinsă oferă actualizări de securitate până la 10 ianuarie 2029. Asistența extinsă pentru Windows Server 2012 și 2012 R2 s-a încheiat la 10 octombrie 2023. [Calendarul actualizărilor de securitate extinse](https://learn.microsoft.com/en-us/windows-server/get-started/extended-security-updates-overview) stabilește 13 octombrie 2026 ca dată de final a programului de trei ani.
 
 ### De ce să treci la Azure?
 
 1. **Scalabilitate**: Azure este o platformă cloud extrem de scalabilă care permite organizațiilor să își extindă rapid și ușor infrastructura IT pe măsură ce nevoile lor se schimbă. Acest lucru înseamnă că organizațiile pot răspunde rapid la nevoile de afaceri în schimbare, fără a fi nevoite să își facă griji cu privire la limitările infrastructurii lor locale.
 
-2. **Eficiența costurilor**: Azure este o **soluție eficientă din punct de vedere al costurilor pentru organizațiile de toate dimensiunile**. Prin eliminarea necesității de întreținere hardware și software, organizațiile își pot reduce costurile IT și se pot concentra pe creșterea afacerii lor.
+2. **Eficiența costurilor**: În Azure, Microsoft întreține echipamentul. Compară cu opțiunea locală costurile pe trei ani pentru calcul, licențe, stocare, copii de siguranță, rețea, transfer de date și administrare.
 
-3. **Fiabilitate crescută**: Azure este proiectat pentru disponibilitate ridicată și recuperare în caz de dezastru, ceea ce înseamnă că organizațiile pot fi sigure că datele lor sunt întotdeauna disponibile și protejate, chiar și în cazul unui dezastru.
+3. **Fiabilitate crescută**: Azure oferă servicii de disponibilitate ridicată și recuperare în caz de dezastru. Alege redundanța potrivită, testează restaurarea și notează durata. Conform [modelului de responsabilitate partajată](https://learn.microsoft.com/en-us/azure/security/fundamentals/shared-responsibility), echipa ta răspunde în continuare de corecțiile sistemului de operare invitat din mașinile virtuale Azure.
 
 4. **Analize avansate**: Azure include **instrumente de analiză avansată**, cum ar fi Azure Machine Learning și Azure Stream Analytics, care permit organizațiilor să obțină rapid și ușor informații despre datele lor. Acest lucru poate ajuta organizațiile să ia decizii de afaceri mai bine informate și să își îmbunătățească competitivitatea generală.
 
