@@ -1,10 +1,10 @@
 ---
-title: "Curso Prático de Fluxo de Trabalho com IA: ChatGPT e Agentes de Codificação"
+title: "Curso prático de fluxos com IA: código, testes e transferência de trabalho"
 date: 2026-10-10
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Construa um fluxo de trabalho de IA confiável com ChatGPT, Claude, agentes de codificação, AGENTS.md, ferramentas MCP, controle de contexto, delegação e resultados verificados."
+description: "Use o ChatGPT e agentes de programação para delimitar uma tarefa, testar uma alteração em um laboratório local e verificar a transferência para outra sessão pelo código-fonte e pela saída."
 educationallevel: "Iniciante"
 genre: ["Inteligência Artificial", "Engenharia de Software", "Produtividade"]
 tags: ["curso de fluxo de trabalho com IA", "como usar IA de forma eficaz", "curso ChatGPT", "curso Claude", "Codex CLI", "Claude Code", "OpenCode", "servidor MCP", "agentes de IA", "gerenciamento de janela de contexto"]
@@ -88,6 +88,8 @@ coverCaption: ""
 **Um resultado conectado completo** inclui um diff de código limitado aos arquivos permitidos, testes aprovados, uma contagem padrão de 4, JSON válido com duas tarefas abertas e duas concluídas, um erro para formato inválido e uma sessão nova que nomeia a fonte e o resultado. Uma ferramenta configurada ou uma mensagem de agente sozinha não aprova um ponto de verificação.
 
 Na passagem de trabalho para uma nova sessão, peça que ela identifique o arquivo do laboratório e o requisito antes de abrir a alteração. Compare a resposta com o requisito registrado e confira os três resultados do projeto final com a saída salva dos comandos. Se algum recurso estava indisponível, mostre as evidências alternativas e indique qual ponto da trilha conectada ainda precisa de verificação.
+
+**Confira a transferência de trabalho após uma alteração.** O registro indica que a verificação de JSON passou, mas o log de comandos é anterior à edição final. Mantenha a verificação em aberto. Execute a mesma verificação na revisão final, registre o comando e o código de saída e atualize o registro. Assim, a próxima sessão saberá qual revisão passou.
 
 ## Continue depois deste curso
 

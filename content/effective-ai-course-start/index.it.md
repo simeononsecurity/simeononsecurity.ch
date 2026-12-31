@@ -1,10 +1,10 @@
 ---
-title: "Corso pratico sui flussi di lavoro AI: ChatGPT e agenti di coding"
+title: "Corso pratico sui flussi con l’IA: codice, test e passaggio di consegne"
 date: 2026-10-10
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Costruisci un flusso di lavoro AI affidabile con ChatGPT, Claude, agenti di coding, AGENTS.md, strumenti MCP, controllo del contesto, delega e risultati verificati."
+description: "Usa ChatGPT e gli agenti di programmazione per delimitare un compito, provare una modifica in un laboratorio locale e verificare il passaggio a una nuova sessione tramite sorgente e output."
 educationallevel: "Principiante"
 genre: ["Intelligenza artificiale", "Ingegneria del software", "Produttività"]
 tags: ["corso sui flussi di lavoro AI", "come usare l'AI in modo efficace", "corso ChatGPT", "corso Claude", "Codex CLI", "Claude Code", "OpenCode", "server MCP", "agenti AI", "gestione della finestra di contesto"]
@@ -88,6 +88,8 @@ coverCaption: ""
 **Un risultato connesso completo** include un diff di codice limitato ai file consentiti, test superati, un conteggio predefinito di 4, JSON valido con due attività aperte e due completate, un errore per un formato non valido e una sessione nuova che indica fonte e risultato. Un messaggio di uno strumento o di un agente configurato da solo non supera un punto di controllo.
 
 Al passaggio di consegne, chiedi alla nuova sessione di indicare il file del laboratorio e il requisito prima di aprire la modifica. Confronta la risposta con il requisito registrato, poi verifica i tre risultati del progetto finale usando gli esiti salvati dei comandi. Se mancava una funzione, mostra le prove alternative e indica quale punto del percorso connesso resta da verificare.
+
+**Ripeti la verifica del passaggio di consegne dopo una modifica.** Il passaggio di consegne riporta un controllo JSON riuscito, ma il registro dei comandi precede l’ultima modifica. Lascia aperto il controllo. Ripetilo sulla revisione finale e registra il comando e il codice di uscita. Aggiorna il passaggio di consegne affinché la sessione successiva sappia quale revisione ha superato il controllo.
 
 ## Continua dopo questo corso
 

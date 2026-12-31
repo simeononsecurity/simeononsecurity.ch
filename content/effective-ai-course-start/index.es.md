@@ -1,10 +1,10 @@
 ---
-title: "Curso práctico de flujo de trabajo con IA: ChatGPT y agentes de programación"
+title: "Curso práctico de flujos con IA: programación, pruebas y traspaso"
 date: 2026-10-10
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Crea un flujo de trabajo de IA fiable con ChatGPT, Claude, agentes de programación, AGENTS.md, herramientas MCP, control del contexto, delegación y resultados verificados."
+description: "Usa ChatGPT y agentes de programación para delimitar una tarea, probar un cambio en un laboratorio local y verificar el traspaso a una nueva sesión con el código fuente y la salida."
 educationallevel: "Principiante"
 genre: ["Inteligencia artificial", "Ingeniería de software", "Productividad"]
 tags: ["curso de flujo de trabajo con IA", "cómo usar la IA de forma eficaz", "curso de ChatGPT", "curso de Claude", "Codex CLI", "Claude Code", "OpenCode", "servidor MCP", "agentes de IA", "gestión de la ventana de contexto"]
@@ -88,6 +88,8 @@ coverCaption: ""
 **Un resultado conectado completo** incluye un diff de código limitado a los archivos permitidos, pruebas que pasan, un recuento predeterminado de 4, JSON válido con dos tareas abiertas y dos terminadas, un error para un formato no válido y una sesión nueva que nombra la fuente y el resultado. Una herramienta configurada o un mensaje de agente por sí solo no supera un punto de control.
 
 Al pasar el trabajo a una sesión nueva, pídele que identifique el archivo del laboratorio y el requisito antes de abrir el cambio. Compara su respuesta con el requisito registrado y coteja los tres resultados del proyecto final con la salida guardada de los comandos. Si alguna función no estaba disponible, muestra las pruebas alternativas e indica qué punto de la ruta conectada falta verificar.
+
+**Vuelve a comprobar el traspaso después de un cambio.** El registro de traspaso indica que la comprobación de JSON pasó, pero el registro de comandos es anterior a la edición final. Deja abierta la comprobación. Repítela sobre la revisión definitiva, registra el comando y el código de salida y actualiza el traspaso. Así, la siguiente sesión sabrá qué revisión superó la prueba.
 
 ## Continúa después de este curso
 

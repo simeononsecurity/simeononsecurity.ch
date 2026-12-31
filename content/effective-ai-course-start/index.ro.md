@@ -1,10 +1,10 @@
 ---
-title: "Curs practic de flux de lucru cu AI: ChatGPT și agenți de codare"
+title: "Curs practic de fluxuri cu IA: programare, testare și predarea lucrului"
 date: 2026-10-10
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Construiește un flux de lucru AI de încredere cu ChatGPT, Claude, agenți de codare, AGENTS.md, instrumente MCP, controlul contextului, delegare și rezultate verificate."
+description: "Folosește ChatGPT și agenți de programare pentru a delimita o sarcină, a testa local o modificare și a verifica predarea către o sesiune nouă pe baza sursei și a rezultatelor."
 educationallevel: "Începător"
 genre: ["Inteligență artificială", "Inginerie software", "Productivitate"]
 tags: ["curs de flux de lucru AI", "cum să folosești AI eficient", "curs ChatGPT", "curs Claude", "Codex CLI", "Claude Code", "OpenCode", "server MCP", "agenți AI", "gestionarea ferestrei de context"]
@@ -88,6 +88,8 @@ coverCaption: ""
 **Un rezultat conectat complet** include un diff de cod limitat la fișierele permise, teste care trec, un număr implicit de 4, JSON valid cu două sarcini deschise și două finalizate, o eroare pentru un format invalid și o sesiune nouă care numește sursa și rezultatul. Un instrument configurat sau un mesaj de agent singur nu trece un punct de control.
 
 La predarea lucrării către o sesiune nouă, cere-i să identifice fișierul de laborator și cerința înainte de a deschide modificarea. Compară răspunsul cu cerința consemnată, apoi verifică cele trei rezultate ale proiectului final folosind ieșirile salvate ale comenzilor. Dacă o funcție nu era disponibilă, prezintă dovezile alternative și indică punctul de control din traseul conectat care mai trebuie verificat.
+
+**Verifică din nou predarea după o modificare.** Înregistrarea predării arată că verificarea JSON a trecut, dar jurnalul de comenzi este anterior ultimei editări. Lasă verificarea deschisă. Repetă același control pe revizia finală și consemnează comanda și codul de ieșire. Actualizează înregistrarea, astfel încât sesiunea următoare să știe ce revizie a trecut verificarea.
 
 ## Continuă după acest curs
 

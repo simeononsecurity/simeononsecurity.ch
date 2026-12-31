@@ -1,10 +1,10 @@
 ---
-title: "Praktischer KI-Workflow-Kurs: ChatGPT und Coding-Agents"
+title: "Praxiskurs für KI-Workflows: Programmieren, Testen und Übergabe"
 date: 2026-10-10
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Baue einen verlässlichen KI-Workflow mit ChatGPT, Claude, Coding-Agents, AGENTS.md, MCP-Werkzeugen, Kontextkontrolle, Delegation und geprüften Ergebnissen."
+description: "Grenze mit ChatGPT und Programmieragenten eine Aufgabe ein, teste eine Änderung im lokalen Labor und prüfe die Übergabe an eine neue Sitzung anhand von Quellcode und Ausgabe."
 educationallevel: "Einsteiger"
 genre: ["Künstliche Intelligenz", "Softwareentwicklung", "Produktivität"]
 tags: ["KI-Workflow-Kurs", "KI effektiv nutzen", "ChatGPT-Kurs", "Claude-Kurs", "Codex CLI", "Claude Code", "OpenCode", "MCP-Server", "KI-Agents", "Kontextfenster verwalten"]
@@ -88,6 +88,8 @@ coverCaption: ""
 **Ein vollständiges verbundenes Ergebnis** enthält einen Code-Diff, der auf die erlaubten Dateien begrenzt ist, bestandene Tests, einen Standardzähler von 4, gültiges JSON mit zwei offenen und zwei erledigten Aufgaben, einen Fehler bei ungültigem Format und eine frische Sitzung, die Quelle und Ergebnis nennt. Ein konfiguriertes Werkzeug oder eine Agent-Meldung allein besteht keinen Prüfpunkt.
 
 Bitte bei der Übergabe die neue Sitzung, vor dem Öffnen der Änderung die Labordatei und die Anforderung zu nennen. Vergleiche die Antwort mit der dokumentierten Anforderung. Gleiche dann die drei Ergebnisse des Abschlussprojekts mit den gespeicherten Befehlsausgaben ab. Falls eine Funktion fehlte, zeige die Ersatznachweise und benenne den noch offenen Prüfpunkt im verbundenen Lernpfad.
+
+**Prüfe die Übergabe nach einer Änderung erneut.** Die Übergabe meldet eine bestandene JSON-Prüfung. Das Befehlsprotokoll stammt jedoch von vor der letzten Änderung. Lass den Prüfpunkt offen. Wiederhole die Prüfung mit der endgültigen Revision und notiere den Befehl und den Rückgabecode. Aktualisiere die Übergabe, damit die nächste Sitzung erkennt, welche Revision die Prüfung bestanden hat.
 
 ## Nach diesem Kurs weitermachen
 

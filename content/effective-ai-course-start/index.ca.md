@@ -1,10 +1,10 @@
 ---
-title: "Curs pràctic de fluxos de treball amb IA: ChatGPT i agents de codi"
+title: "Curs pràctic de fluxos amb IA: programació, proves i traspàs"
 date: 2026-10-10
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Construeix un flux de treball d'IA fiable amb ChatGPT, Claude, agents de codi, AGENTS.md, eines MCP, control del context, delegació i resultats verificats."
+description: "Utilitza ChatGPT i agents de programació per delimitar una tasca, provar un canvi en un laboratori local i verificar el traspàs a una sessió nova amb el codi font i la sortida."
 educationallevel: "Principiant"
 genre: ["Intel·ligència artificial", "Enginyeria del programari", "Productivitat"]
 tags: ["curs de flux de treball amb IA", "com fer servir la IA de manera eficaç", "curs de ChatGPT", "curs de Claude", "Codex CLI", "Claude Code", "OpenCode", "servidor MCP", "agents d'IA", "gestió de la finestra de context"]
@@ -88,6 +88,8 @@ coverCaption: ""
 **Un resultat connectat complet** inclou un diff de codi limitat als fitxers permesos, proves que passen, un recompte per defecte de 4, un JSON vàlid amb dues tasques obertes i dues de fetes, un error per a un format no vàlid i una sessió nova que anomena la font i el resultat. Una eina configurada o un missatge d'agent sol no supera un punt de control.
 
 Quan passis la feina a una sessió nova, demana-li que identifiqui el fitxer del laboratori i el requisit abans d’obrir el canvi. Compara la resposta amb el requisit registrat i contrasta els tres resultats del projecte final amb la sortida desada de les ordres. Si faltava alguna funció, mostra les proves alternatives i indica quin punt del recorregut connectat encara cal verificar.
+
+**Repeteix la comprovació del traspàs després d’un canvi.** El traspàs indica que la comprovació de JSON ha passat, però el registre d’ordres és anterior a l’edició final. Deixa pendent la comprovació. Repeteix-la sobre la revisió definitiva, anota l’ordre i el codi de sortida i actualitza el traspàs. Així, la sessió següent sabrà quina revisió ha superat la prova.
 
 ## Continua després d'aquest curs
 

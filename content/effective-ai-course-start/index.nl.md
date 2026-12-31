@@ -1,10 +1,10 @@
 ---
-title: "Praktische AI-workflowcursus: ChatGPT en codingagents"
+title: "Praktische AI-workflowcursus: programmeren, testen en overdragen"
 date: 2026-10-10
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Bouw een betrouwbare AI-workflow met ChatGPT, Claude, codingagents, AGENTS.md, MCP-tools, contextbeheersing, delegatie en gecontroleerde resultaten."
+description: "Gebruik ChatGPT en programmeeragenten om een taak af te bakenen, een wijziging lokaal te testen en de overdracht naar een nieuwe sessie te toetsen aan de broncode en uitvoer."
 educationallevel: "Beginner"
 genre: ["Kunstmatige intelligentie", "Softwareontwikkeling", "Productiviteit"]
 tags: ["AI-workflowcursus", "AI effectief gebruiken", "ChatGPT-cursus", "Claude-cursus", "Codex CLI", "Claude Code", "OpenCode", "MCP-server", "AI-agents", "contextvenster beheren"]
@@ -88,6 +88,8 @@ coverCaption: ""
 **Een volledig verbonden resultaat** bevat een codediff die beperkt blijft tot de toegestane bestanden, geslaagde tests, een standaardaantal van 4, geldige JSON met twee open en twee afgeronde taken, een foutmelding bij een ongeldig formaat en een nieuwe sessie die de bron en de uitkomst benoemt. Een ingerichte tool of een bericht van een agent alleen levert geen geslaagd controlepunt op.
 
 Vraag bij de overdracht aan de nieuwe sessie om het labbestand en de eis te noemen voordat je de wijziging opent. Vergelijk het antwoord met de vastgelegde eis. Controleer daarna de drie uitkomsten van de eindopdracht aan de hand van de bewaarde opdrachtuitvoer. Als een functie ontbrak, toon dan het vervangende bewijs en geef aan welk controlepunt van de verbonden route nog openstaat.
+
+**Controleer de overdracht na een wijziging opnieuw.** De overdracht vermeldt een geslaagde JSON-controle, maar het opdrachtenlogboek dateert van vóór de laatste bewerking. Laat het controlepunt open. Voer dezelfde controle uit op de definitieve revisie en noteer de opdracht en afsluitcode. Werk de overdracht bij zodat de volgende sessie weet welke revisie de controle heeft doorstaan.
 
 ## Verder na deze cursus
 

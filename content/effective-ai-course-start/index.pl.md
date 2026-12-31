@@ -1,10 +1,10 @@
 ---
-title: "Praktyczny kurs pracy z AI: ChatGPT i agenty kodujące"
+title: "Praktyczny kurs pracy z AI: kodowanie, testy i przekazywanie zadań"
 date: 2026-10-10
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Zbuduj niezawodny przepływ pracy z AI przy użyciu ChatGPT, Claude, agentów kodujących, AGENTS.md, narzędzi MCP, kontroli kontekstu, delegowania i weryfikowanych wyników."
+description: "Za pomocą ChatGPT i agentów programistycznych ustal zakres zadania, przetestuj zmianę lokalnie i sprawdź przekazanie do nowej sesji na podstawie kodu źródłowego i wyniku."
 educationallevel: "Początkujący"
 genre: ["Sztuczna inteligencja", "Inżynieria oprogramowania", "Produktywność"]
 tags: ["kurs pracy z AI", "jak skutecznie korzystać z AI", "kurs ChatGPT", "kurs Claude", "Codex CLI", "Claude Code", "OpenCode", "serwer MCP", "agenci AI", "zarządzanie oknem kontekstu"]
@@ -88,6 +88,8 @@ coverCaption: ""
 **Kompletny wynik połączony** obejmuje diff kodu ograniczony do dozwolonych plików, przechodzące testy, domyślną liczbę 4, poprawny JSON z dwoma otwartymi i dwoma ukończonymi zadaniami, błąd dla nieprawidłowego formatu oraz nową sesję wskazującą źródło i wynik. Skonfigurowane narzędzie lub sama wiadomość agenta nie zalicza punktu kontrolnego.
 
 Przekazując pracę do nowej sesji, poproś o wskazanie pliku z laboratorium i wymagania przed otwarciem zmiany. Porównaj odpowiedź z zapisanym wymaganiem, a potem sprawdź trzy wyniki projektu końcowego na podstawie zachowanych wyników poleceń. Jeśli jakiejś funkcji brakowało, przedstaw zastępcze dowody i wskaż punkt kontrolny ścieżki połączonej, który nadal wymaga weryfikacji.
+
+**Sprawdź przekazanie ponownie po zmianie.** Zapis przekazania wskazuje pomyślną kontrolę JSON, ale dziennik poleceń pochodzi sprzed ostatniej edycji. Pozostaw punkt kontroli otwarty. Wykonaj tę samą kontrolę na ostatecznej rewizji, zapisz polecenie i kod zakończenia, a następnie zaktualizuj zapis przekazania. Kolejna sesja powinna wiedzieć, która rewizja przeszła kontrolę.
 
 ## Co dalej po tym kursie
 

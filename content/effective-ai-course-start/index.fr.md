@@ -1,10 +1,10 @@
 ---
-title: "Cours pratique de workflows IA : ChatGPT et agents de codage"
+title: "Cours pratique de travail avec l’IA : code, tests et passation"
 date: 2026-10-10
-lastmod: 2026-12-08
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Construisez un workflow IA fiable avec ChatGPT, Claude, des agents de codage, AGENTS.md, des outils MCP, le contrôle du contexte, la délégation et des résultats vérifiés."
+description: "Utilisez ChatGPT et des agents de programmation pour délimiter une tâche, tester une modification en local et vérifier la passation à une nouvelle session à partir du code source et de la sortie."
 educationallevel: "Débutant"
 genre: ["Intelligence artificielle", "Ingénierie logicielle", "Productivité"]
 tags: ["cours de workflow IA", "comment utiliser l'IA efficacement", "cours ChatGPT", "cours Claude", "Codex CLI", "Claude Code", "OpenCode", "serveur MCP", "agents IA", "gestion de la fenêtre de contexte"]
@@ -88,6 +88,8 @@ coverCaption: ""
 **Un résultat connecté complet** comprend un diff de code limité aux fichiers autorisés, des tests qui passent, un décompte par défaut de 4, un JSON valide avec deux tâches ouvertes et deux tâches terminées, une erreur pour un format invalide et une session neuve qui nomme la source et le résultat. Un outil configuré ou un message d'agent seul ne valide pas un point de contrôle.
 
 Lors du passage de relais à une nouvelle session, demandez-lui de nommer le fichier du laboratoire et l’exigence avant d’ouvrir la modification. Comparez sa réponse à l’exigence consignée, puis confrontez les trois résultats du projet final aux sorties enregistrées des commandes. Si une fonction manquait, présentez les preuves de substitution et précisez quel point du parcours connecté reste à vérifier.
+
+**Vérifiez de nouveau la passation après une modification.** La passation indique que la vérification JSON a réussi, mais le journal des commandes précède la dernière modification. Laissez ce point de contrôle ouvert. Relancez la même vérification sur la révision finale et consignez la commande et son code de sortie. Actualisez la passation pour que la session suivante sache quelle révision a réussi.
 
 ## Continuer après ce cours
 
