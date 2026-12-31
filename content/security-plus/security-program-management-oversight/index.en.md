@@ -1,7 +1,7 @@
 ---
 title: "Security+ SY0-701 Security Program Management"
 date: 2025-01-01
-lastmod: 2026-10-10
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Work a SY0-701 risk register with loss estimates, vendor review, recovery targets, audit evidence, and a measured awareness exercise."
@@ -134,6 +134,8 @@ Add one vendor question: who can access the backup, how is access logged, and ho
 
 Write a policy statement, a mandatory standard, a step-by-step procedure, and an optional guideline for the export workflow. For audit evidence, name the owner, control, scope, test date, result, and exception. For awareness, run a tabletop with synthetic phishing messages and measure both reporting rate and quality of reports. Do not send simulated phishing to real staff without authorization.
 
+**Use the current scope checklist.** The [SY0-701 version 5.0 PDF](https://assets.ctfassets.net/82ripq7fjls2/6TYWUym0Nudqa8nGEnegjG/0f9b974d3b1837fe85ab8e6553f4d623/CompTIA-Security-Plus-SY0-701-Exam-Objectives.pdf) lists the individual exam topics. The older Partner Resources link below opens the general catalog.
+
 Pass when your register records a decision owner, assumptions and uncertainty, vendor evidence, a measured recovery test, and an exception or follow-up for any failed control. [NIST CSF 2.0](https://www.nist.gov/cyberframework) includes governance. [PCI SSC](https://www.pcisecuritystandards.org/standards/pci-dss/) defines PCI DSS as an industry standard for payment account data; determine applicability from the actual payment environment rather than assuming it covers every library system. Match your study notes to the [CompTIA SY0-701 objectives](https://partners.comptia.org/docs/default-source/resources/comptia-security-sy0-701-exam-objectives-(4-0).pdf).
 
 ## Exam objective expansion: risk evidence and program measures
@@ -169,6 +171,8 @@ Risk appetite states the broad amount and type of risk leadership accepts while 
 
 Mean time to repair (MTTR) measures average time to restore a failed service or component under the chosen reporting definition. Mean time between failures (MTBF) estimates average operating time between failures for a repairable component. Compare both with a stated target and observation window. A lower MTTR does not erase repeated failures, and MTBF is not a guarantee of future uptime.
 
+**Check the average and the slowest repair (5.2).** A repairable service ran over a 720-hour observation window with three failures. Repairs lasted one, two and three hours with no overlap or other downtime. Operating time was 714 hours, so the estimated MTBF is 238 hours under a constant failure-rate model. MTTR is two hours. The three-hour repair still missed a two-hour limit for each outage. [NIST reliability and repair-rate estimation](https://www.itl.nist.gov/div898/handbook/apr/section4/apr451.htm)
+
 Privacy duties depend on jurisdiction, covered data, organization role, processing purpose, and applicable law or contract. Location alone does not determine which privacy rule applies. A controller determines purposes and means of processing; a processor handles data on the controller's instructions, subject to the governing terms and law. For an erasure request, verify identity and scope, then check legal retention duties and holds before deleting. Record the decision, exception basis, and review owner.
 
 ## Govern a new library application (objectives 5.1 through 5.4)
@@ -187,6 +191,8 @@ A board sets direction. A committee tracks policy decisions and exceptions. Gove
 A controller determines the purpose and means of personal data processing. A processor handles the data under the controller's instructions. An internal data owner sets classification and permitted use. A steward maintains definitions and quality. A custodian applies storage or access controls. Verify which legal, regulatory and industry duties apply at each relevant jurisdiction before approving policy changes.
 
 Choose a key risk indicator with an owner and threshold, such as the number of unapproved privileged accounts. Record its measured value in the risk report. An exception is a documented departure from a requirement, normally for a defined period. An exemption excludes a case from the requirement under specified conditions. Link either approval to its residual risk and review date.
+
+**Apply the risk threshold to the rate (5.2).** Escalate to the records lead when at least 2% of reviews due in a month are overdue. April has two overdue of 100 due. May has three overdue of 200 due. April reaches the threshold at 2% and May stays below at 1.5%. Assign the overdue reviews for follow-up and report each month's count and denominator. [NIST guidance on cybersecurity risk indicators](https://nvlpubs.nist.gov/nistpubs/ir/2025/NIST.IR.8286r1.pdf)
 
 ## Review Vendor Terms and Compliance Records (5.3 and 5.4)
 

@@ -1,7 +1,7 @@
 ---
 title: "Security+ SY0-701 Threats, Vulnerabilities, and Mitigations"
 date: 2025-01-01
-lastmod: 2026-10-10
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Trace a synthetic phishing-to-export chain for SY0-701. Separate evidence from assumptions, select layered controls, and test residual risk."
@@ -108,6 +108,8 @@ Continue the fictional Harbor Library case. An employee receives a message askin
 Build a six-column worksheet: observation and timestamp, attack vector, exploited weakness, possible impact, control, and validation. For example, the message is a possible phishing vector; the attachment execution needs verification through endpoint telemetry. The export suggests a confidentiality risk, but you still need destination, owner, and authorization evidence.
 
 Choose at least three layered controls: block or isolate risky attachments, use phishing-resistant MFA for the archive role, and restrict exports by role and destination. Add monitoring for unusual exports and a tested backup for recovery. Explain which control is preventive, detective, or corrective. State a residual risk: an authorized user or compromised endpoint might still misuse permitted access. Validate with synthetic negative and positive access cases; mark them unrun if no disposable lab exists.
+
+**Use the current scope checklist.** The [SY0-701 version 5.0 PDF](https://assets.ctfassets.net/82ripq7fjls2/6TYWUym0Nudqa8nGEnegjG/0f9b974d3b1837fe85ab8e6553f4d623/CompTIA-Security-Plus-SY0-701-Exam-Objectives.pdf) lists the individual exam topics. The older Partner Resources link below opens the general catalog.
 
 Pass when the worksheet distinguishes indicator from conclusion, avoids naming a threat actor without evidence, names an owner for each control, and gives a test which would show a control working. Review the [CompTIA SY0-701 objectives](https://partners.comptia.org/docs/default-source/resources/comptia-security-sy0-701-exam-objectives-(4-0).pdf) and [NIST CSF 2.0](https://www.nist.gov/cyberframework).
 

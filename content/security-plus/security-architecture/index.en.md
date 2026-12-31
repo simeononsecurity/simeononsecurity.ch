@@ -1,7 +1,7 @@
 ---
 title: "CompTIA Security+ (SY0-701): Security Architecture"
 date: 2025-01-01
-lastmod: 2026-10-10
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Design a segmented SY0-701 lab for a library export. Compare cloud duties, data states, firewall rules, and tested recovery evidence."
@@ -137,6 +137,8 @@ Choose a recovery target: restore member records within 8 hours with no more tha
 
 Pass when your diagram shows no public path to the records database, your matrix assigns six controls or duties to an owner, and your restore evidence would show whether both targets were met.
 
+**Use the current scope checklist.** The [SY0-701 version 5.0 PDF](https://assets.ctfassets.net/82ripq7fjls2/6TYWUym0Nudqa8nGEnegjG/0f9b974d3b1837fe85ab8e6553f4d623/CompTIA-Security-Plus-SY0-701-Exam-Objectives.pdf) lists the individual exam topics. The older Partner Resources link below opens the general catalog.
+
 References: [CompTIA SY0-701 exam objectives](https://partners.comptia.org/docs/default-source/resources/comptia-security-sy0-701-exam-objectives-(4-0).pdf) and [NIST Cybersecurity Framework 2.0](https://www.nist.gov/cyberframework).
 
 ## Worked design and score key
@@ -185,12 +187,16 @@ For a hosted catalog, name the provider or contractor responsible for each layer
 
 Classify records by the impact of disclosure, modification or loss. Public catalog metadata is public. A restricted member export includes private records. A legal hold or sector rule can make particular information regulated. Trade secrets, licensed intellectual property and financial information have distinct access obligations. Apply the same analysis to human-readable documents and machine-readable data such as application event records.
 
+**Classify the data in either format (3.3).** A CSV row containing a member ID and preferred contact method is readable as text and structured for software. A binary export of the same fields requires a reader or decoder. Both copies contain the same restricted data. Grant access by approved purpose and role. [NIST definition of machine-readable data](https://csrc.nist.gov/glossary/term/machine_readable)
+
 | Recovery choice | Evidence to collect |
 |---|---|
 | Geographically dispersed copies | Map backup and recovery sites to their network, identity and power dependencies. Choose locations with independent failure risks and verify permitted data locations. |
 | Onsite and offsite backups | Use onsite copies for fast recovery and an independent offsite copy for site loss. Review frequency against RPO. Check encryption and recovery key access in the restore exercise. |
 | Alternate staff and supplier capacity | Record who restores service, which systems and facilities are available, and whether enough people and equipment remain to handle the expected workload. |
 | Tabletop, simulation and failover test | A tabletop checks decisions and responsibilities. A simulation checks selected behaviors with staged inputs. A failover test measures whether the alternate service takes over and when users regain access. |
+
+**Find the recovery bottleneck (3.4).** The restored service receives 60 returns an hour. Two staff members handle 24 each, the application handles 72 and the branch link supports 42. Every return needs all three stages. Staff capacity is 48, but the link limits throughput to 42. Starting from an empty queue, 18 returns accumulate each hour. A faster link alone leaves staff capacity 12 returns an hour below demand. [NIST contingency planning guide](https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-34r1.pdf)
 
 ## Review a Second Catalog Provider (3.1 to 3.4)
 

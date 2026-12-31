@@ -1,7 +1,7 @@
 ---
 title: "CompTIA Security+ (SY0-701): General Security Concepts"
 date: 2025-01-01
-lastmod: 2026-10-10
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Learn SY0-701 security controls, identity, change review, cryptography, and PKI through a local evidence and control-selection exercise."
@@ -128,6 +128,8 @@ Choose cryptography by purpose and data layer. Full-disk encryption protects a p
 
 For certificates, distinguish a self-signed certificate from a publicly trusted one by how the relying party establishes trust, not by whether the server is public or private. Check the subject names, validity period, chain, root of trust, and revocation status. A CSR requests issuance and does not itself prove a certificate is trusted. Use tokenization or masking when reducing exposure is more appropriate than encrypting the original value. These choices supplement the control matrix above. Compare each choice with the exact terms in the [SY0-701 objective list](https://assets.ctfassets.net/82ripq7fjls2/6TYWUym0Nudqa8nGEnegjG/0f9b974d3b1837fe85ab8e6553f4d623/CompTIA-Security-Plus-SY0-701-Exam-Objectives.pdf).
 
+**Use the current scope checklist.** The [SY0-701 version 5.0 PDF](https://assets.ctfassets.net/82ripq7fjls2/6TYWUym0Nudqa8nGEnegjG/0f9b974d3b1837fe85ab8e6553f4d623/CompTIA-Security-Plus-SY0-701-Exam-Objectives.pdf) lists the individual exam topics. The older Partner Resources link below opens the general catalog.
+
 Reference: [CompTIA SY0-701 exam objectives](https://partners.comptia.org/docs/default-source/resources/comptia-security-sy0-701-exam-objectives-(4-0).pdf) and [NIST digital identity guidelines](https://pages.nist.gov/800-63-4/).
 
 ## Worked checkpoint and score key
@@ -173,6 +175,8 @@ The policy engine evaluates identity, resource labels and current device or sess
 ## Plan the Test Evidence for a Change (1.3)
 
 The change owner keeps the approved plan, expected outcomes and observed test results. Ask stakeholders which scheduled exports or integrations must pause during the change. A service restart affects that service's connections. An application restart might leave related services running, although dependent tasks could still fail. Run the existing standard operating procedure against a synthetic export before changing permissions. Keep older client versions in the dependency inventory and include them in the maintenance plan when they remain supported.
+
+**Match the test to the version (1.3).** Suppose a later synthetic `CHG-04` test record shows a staff read allowed and a contractor read denied under folder rule version 7. Version 8 changes the rule. Hold approval for version 8 and mark both checks unrun for that candidate. Repeat them with the synthetic accounts and record the rule version, tester, time and result. The version 7 record still describes the earlier candidate. [NIST configuration change guidance](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-128.pdf)
 
 Use an allow list for the two approved export destinations. Use a deny list for known prohibited destinations when other paths remain legitimate. Test an authorized transfer and one denied transfer with synthetic data. Record which dependencies and user activities need a restart, a pause or an exception.
 

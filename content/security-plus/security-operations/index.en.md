@@ -1,7 +1,7 @@
 ---
 title: "CompTIA Security+ (SY0-701): Security Operations"
 date: 2025-01-01
-lastmod: 2026-10-10
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Triage synthetic SY0-701 access logs, set an asset baseline, restrict identities, track a vulnerability, and preserve incident evidence."
@@ -139,6 +139,8 @@ The `192.0.2.0/24` block is reserved for examples. The log suggests a successful
 Choose an initial decision. If the owner denies the activity or no approved change exists, escalate through the incident process and consider disabling the account under local policy. If the owner confirms authorized maintenance, document the evidence and close or continue monitoring. Do not automate account disabling from one synthetic alert.
 
 Build a five-row operations board for this case: asset inventory entry, approved baseline, IAM rule, one vulnerability ticket, and backup status. For the vulnerability ticket, include affected version, evidence, severity with context, owner, due date, fix, and verification result. For the IAM rule, the `archive` role should read only the data needed for its job, with separate write or export approval. Mark a denied access test as unrun unless you perform it in a disposable lab.
+
+**Use the current scope checklist.** The [SY0-701 version 5.0 PDF](https://assets.ctfassets.net/82ripq7fjls2/6TYWUym0Nudqa8nGEnegjG/0f9b974d3b1837fe85ab8e6553f4d623/CompTIA-Security-Plus-SY0-701-Exam-Objectives.pdf) lists the individual exam topics. The older Partner Resources link below opens the general catalog.
 
 Pass when your triage record separates observations from conclusions, identifies who receives an escalation, includes an evidence digest and custody notes, and shows a tracked fix with verification. The [NIST incident response guide](https://csrc.nist.gov/pubs/sp/800/61/r3/final) gives a response framework. Review the [CompTIA SY0-701 objectives](https://partners.comptia.org/docs/default-source/resources/comptia-security-sy0-701-exam-objectives-(4-0).pdf) for exam scope.
 
