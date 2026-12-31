@@ -44,6 +44,8 @@ Network designs scale from a small office to a data center.
 - **Spine-leaf** gives predictable latency in modern data centers.
 - **SOHO** covers a small office or home office network.
 
+**Trace a small office connection (v1.1 1.2.e).** A provider handoff connects to the office router. A switch links wired stations and an access point links Wi-Fi devices. One appliance might perform all three local roles. If a wired computer still reaches the internet while every wireless client loses service, check the access point and wireless settings first. Mark the device that owns each function on your diagram.
+
 Draw two leaf switches and two spines for **objective 1.2.c**. In [Cisco's two-tier spine-leaf design](https://www.cisco.com/c/en/us/td/docs/dcn/whitepapers/cisco-application-centric-infrastructure-design-guide.html), each leaf connects to both spines. Attach one server to each leaf and trace the two paths between servers. Both paths cross one spine, so losing one spine leaves a path through the other. Equal hop counts alone give no guarantee of equal delay under load.
 
 Cabling choice depends on distance and speed. **Single-mode fiber** carries signals the farthest, **multimode fiber** suits shorter runs, and **copper** works for short links inside a building. Watch for **duplex mismatch**, **speed mismatch**, collisions, and errors when a link misbehaves.

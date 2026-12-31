@@ -186,6 +186,8 @@ ipv6 route 2001:db8:3::/64 2001:db8:2::2 200
 
 Return to the saved Lab 3 topology. Record `show ip ospf interface g0/1` on R1 and the equivalent for R2 G0/0. On broadcast Ethernet, identify the elected DR and BDR. A higher-priority router arriving after the election does not displace a healthy DR.
 
+**Predict the next election (v1.1 3.4.c).** In a shared broadcast lab, R1 is the designated router and R2 its backup. R3 joins with a higher priority and reaches both. R1 and R2 keep their roles. If R1 leaves, R2 becomes DR and R3 becomes BDR when it is the only remaining eligible backup candidate. Priority zero makes a router ineligible for either role. Compare the reported roles before and after the change. [OSPFv2 election rules](https://www.rfc-editor.org/rfc/rfc2328#section-9.4)
+
 In a copy, apply `ip ospf network point-to-point` at both ends of this two-router link. After convergence, expect a FULL adjacency without DR or BDR roles. Compare network type, router IDs and the remote prefixes with the broadcast baseline. Restore the saved copy before Lab 4.
 
 ## Add an IPv6 OSPF area for CCNA v2.0 (3.3–3.4)

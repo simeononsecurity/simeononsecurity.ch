@@ -35,6 +35,8 @@ Switch(config-if)# switchport access vlan 10
 
 The **default VLAN** is VLAN 1, and best practice moves user traffic off it. Verify your work with `show vlan brief`.
 
+**Record the default access VLAN before changing it (v1.1 2.1.b).** In a fresh switch copy, choose an unused access port without an explicit VLAN assignment. Confirm `show interfaces g0/1 switchport` reports access VLAN 1 before using the example above on that port. After assignment, expect access VLAN 10. Compare the port membership in `show vlan brief` and restore the lab copy. [Cisco Catalyst 9300 VLAN guide](https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-15/configuration_guide/vlan/b_1715_vlan_9300_cg/configuring_vlans.html)
+
 ## Trunking and Discovery
 
 A **trunk** carries many VLANs between switches using **802.1Q** tagging. The **native VLAN** rides untagged, so match it on both ends.
