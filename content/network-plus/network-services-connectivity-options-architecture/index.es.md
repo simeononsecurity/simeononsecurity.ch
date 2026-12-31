@@ -11,7 +11,7 @@ coverAlt: "Una ilustración de dibujos animados que muestra varios componentes d
 coverCaption: "Libere el poder de los servicios de red y la conectividad en la nube"
 ---
 
-#### [Click Here to Return To the Network Plus Course Page](/network-plus-start)
+#### [Volver al curso de Network+](/network-plus-start) {#click-here-to-return-to-the-network-plus-course-page}
 
 ## Introducción
 

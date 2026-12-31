@@ -11,7 +11,7 @@ coverAlt: "さまざまなネットワーク・コンポーネントとクラウ
 coverCaption: "ネットワークサービスとクラウド接続のパワーを引き出す"
 ---
 
-#### [Click Here to Return To the Network Plus Course Page](/network-plus-start)
+#### [Network+ コースに戻る](/network-plus-start) {#click-here-to-return-to-the-network-plus-course-page}
 
 #はじめに
 

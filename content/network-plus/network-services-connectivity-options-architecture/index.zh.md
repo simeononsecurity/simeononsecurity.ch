@@ -11,7 +11,7 @@ coverAlt: "展示各种网络组件和云连接选项的卡通插图"
 coverCaption: "释放网络服务和云连接的力量"
 ---
 
-#### [Click Here to Return To the Network Plus Course Page](/network-plus-start)
+#### [返回 Network+ 课程](/network-plus-start) {#click-here-to-return-to-the-network-plus-course-page}
 
 ## 简介
 
