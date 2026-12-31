@@ -40,6 +40,16 @@ Controls also have a **function**:
 | **Compensating** | An alternative used in place of a required baseline control when it gives comparable protection |
 | **Directive** | Guides behavior (policy) |
 
+### Classify the temporary entry check (1.1)
+
+The library requires a badge reader to admit only authorized staff to the records room. During repairs, a sign says “Show your badge to the guard.” A second notice warns of disciplinary action for unauthorized entry. A guard checks each photo badge against the current access list and refuses entry on a mismatch. Which measure replaces the reader?
+
+The approved exception requires continuous coverage during opening hours. The shift log shows an unlocked door and no guard from 11:50 to noon. Does the replacement meet the requirement?
+
+The first sign gives staff a **directive**. The warning serves as a **deterrent** by discouraging violations. The guard performs an **operational** control with a **preventive** function. Only the guard checks authorization before entry.
+
+**Reject the arrangement as a compensating control.** The ten-minute gap leaves entry unchecked. Arrange approved relief during breaks and verify coverage in the next shift log before accepting the replacement.
+
 ## Fundamental Security Concepts
 
 You protect the **CIA triad**:

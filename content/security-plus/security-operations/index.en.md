@@ -203,6 +203,12 @@ For enterprise Wi-Fi, distinguish RADIUS as the service commonly handling authen
 
 Reconcile asset enumeration and inventory records after procurement, reassignment and disposal. A hardware disposal certificate documents the vendor's claimed method and scope. Check it against device identifiers, data retention and any legal hold before closing the asset record.
 
+### Reconcile a loaner record (4.2)
+
+The inventory lists laptop L17 as a public loaner owned by the lending team. A signed transfer assigns L17 to the records team for restricted member files. A device scan finds L17 on the staff network under a temporary worker's account. Library policy assigns ownership to the receiving team and classifies each device by the most sensitive data approved for use. Which fields need correction?
+
+Match the asset identifier to the signed transfer. Update the owner to **Records team** and the classification to **Restricted**. List the observed account separately. The scan confirms the device's presence and account, while the signed transfer establishes responsibility. Remove L17 from the public lending pool and verify the restricted-device baseline before allowing member files on the laptop.
+
 ## Triage a Finding Across Data Sources (4.3, 4.4 and 4.9)
 
 | Finding source | What to verify |

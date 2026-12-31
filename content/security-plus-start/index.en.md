@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Security+ Course (SY0-701)"
+title: "CompTIA Security+ SY0-701 Course and Harbor Library Cases"
 date: 2025-01-01
-lastmod: 2026-10-10
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Study all five Security+ SY0-701 domains through a safe library case, evidence worksheets, control decisions, log triage, and a final assessment."
+description: "Study five Security+ SY0-701 domains through Harbor Library cases. Check control coverage, backup power, and asset ownership."
 genre: ["CompTIA Security+ Course", "Cybersecurity Certification", "Security Fundamentals", "Threat Analysis", "Security Architecture", "CompTIA Certification", "Information Security", "Risk Management", "Incident Response", "Security Operations"]
 tags: ["CompTIA Security+", "SY0-701", "security fundamentals", "threats", "vulnerabilities", "security architecture", "security operations", "risk management", "compliance", "cryptography", "PKI", "network security", "identity management", "incident response", "security controls", "CompTIA certification"]
 course_landing: true
@@ -34,6 +34,8 @@ The [official SY0-701 objectives, version 5.0 PDF](https://assets.ctfassets.net/
 CompTIA launched SY0-801 in November 2026. English SY0-701 retirement is June 11, 2027. Japanese, Portuguese, Spanish, and Thai SY0-701 retirement is August 13, 2027. Verify dates on the [SY0-701 page](https://www.comptia.org/en-us/certifications/security/v7/) and [current SY0-801 page](https://www.comptia.org/en-us/certifications/security/v8/) before choosing an exam version.
 
 The [CompTIA Security+ SY0-701 Objective Review](/security-plus-sy0-701-practice-test/) adds one scenario for each of the 28 numbered objectives. Use the feedback with the Harbor Library lessons. The SY0-801 course has its own objective map and practice test.
+
+**Practice with Harbor Library records.** Classify [a temporary entry check](/security-plus/general-security-concepts/#classify-the-temporary-entry-check-11), calculate [the power transfer margin](/security-plus/security-architecture/#check-the-power-transfer-margin-34), and reconcile [a loaner inventory record](/security-plus/security-operations/#reconcile-a-loaner-record-42).
 
 ## Practice Bank Scope
 

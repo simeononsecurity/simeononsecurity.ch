@@ -169,6 +169,12 @@ A snapshot captures a point-in-time view for rollback, subject to the platform's
 
 Secure Access Service Edge (SASE) combines network connectivity and security capabilities delivered as a service. SD-WAN steers traffic across multiple WAN links using centralized policy and path selection. SD-WAN can be a component in a SASE design, but it does not by itself provide the full set of SASE security services. Map identity, inspection, policy enforcement, and failure behavior to the service that provides each control.
 
+### Check the power transfer margin (3.4)
+
+A branch requires 30 seconds of battery reserve after its generator takes the load. At the tested load, the UPS provides 90 seconds of battery power. A fictional exercise log shows utility power lost at 14:00:00, the generator running at 14:00:42 and the transfer complete at 14:01:08. Does the branch pass?
+
+**The branch misses its reserve target by 8 seconds.** The UPS carries the load through transfer for 68 seconds, leaving 22 seconds. Using the engine start time would give 48 seconds and a false pass. Ask facilities to review the delay and repeat the approved test at the same load. With 90 seconds available, transfer must finish within 60 seconds.
+
 ### Separate location restrictions from recovery design (objectives 3.3 and 3.4)
 
 The library licenses a digital collection. The publisher’s **intellectual property** terms restrict where the library distributes copies. Geolocation estimates where a request originates. VPNs and mobile networks introduce uncertainty. Check geographic restrictions on replicas and backups separately from reader eligibility.
