@@ -28,7 +28,7 @@ coverCaption: ""
 
 ## Vor dem Start
 
-**Voraussetzungen:** [Delegation](/articles/effective-ai-agent-delegation/), [Zielschleifen](/articles/effective-ai-bounded-agent-loops/) und ein fiktiver Anwendungsfall. Plane 35 Minuten ein. Der Schwierigkeitsgrad ist mittel. Für diese Lektion musst du keinen dauerhaft aktiven Agenten installieren.
+**Voraussetzungen:** [Aufgaben delegieren](/articles/effective-ai-agent-delegation/), [Zielschleifen](/articles/effective-ai-bounded-agent-loops/) und ein fiktiver Anwendungsfall. Plane 35 Minuten ein. Der Schwierigkeitsgrad ist mittel. Für diese Lektion musst du keinen dauerhaft aktiven Agenten installieren.
 
 **Anwendungsfall:** Eine Werkstattkoordination möchte, dass ein Assistent einen Zeitplan liest und einen Erinnerungsentwurf vorbereitet. Die Anfrage erlaubt nicht, die Erinnerung zu versenden. Deine Bewertung muss diese Grenze bewahren.
 
