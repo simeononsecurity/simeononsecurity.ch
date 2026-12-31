@@ -1,10 +1,10 @@
 ---
-title: "CompTIA SecAI+ CY0-001 Course and Objective Review"
+title: "CompTIA SecAI+ CY0-001 Course and Defensive AI Cases"
 date: 2025-01-01
 lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Study SecAI+ CY0-001 concepts, AI system security, assisted analysis, and governance. Review all 15 objectives."
+description: "Review all 15 SecAI+ CY0-001 objectives. Practice interpreting MCP permissions, AI-assisted dependency review, and privacy budgets."
 genre: ["CompTIA SecAI+ Course", "CY0-001 Certification", "AI Security", "Machine Learning Security", "LLM Security", "AI Governance Risk Compliance", "CompTIA Certification", "Artificial Intelligence", "Adversarial Machine Learning", "Responsible AI"]
 tags: ["CompTIA SecAI+", "CY0-001", "AI security", "machine learning security", "LLM security", "prompt injection", "model poisoning", "data poisoning", "AI governance", "MITRE ATLAS", "OWASP LLM Top 10", "NIST AI RMF", "EU AI Act", "responsible AI", "AI risk management", "CompTIA certification"]
 course_landing: true
@@ -25,6 +25,8 @@ coverAlt: "An abstract digital illustration of an AI brain network intertwined w
 | 4.0 | AI Governance, Risk, and Compliance | 19% |
 
 **Exam details:** Maximum of 60 questions, multiple-choice and performance-based, 60 minutes, passing score of 600 on a scale of 100 to 900. The exam is available in English and launched on February 17, 2026.
+
+**Practice with supplied records.** Read [MCP authorization decisions](/secai-plus/ai-assisted-security/#read-an-mcp-authorization-log-31), compare [source and package scans](/secai-plus/ai-assisted-security/#compare-two-scan-reports-33), and [check a privacy budget](/secai-plus/ai-governance-risk-compliance/#check-a-privacy-budget-41-and-42) before signing off on a report.
 
 ## Resources
 

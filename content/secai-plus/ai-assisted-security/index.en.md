@@ -35,6 +35,22 @@ A **Model Context Protocol (MCP) server** gives AI tools standardized access to 
 
 *The MCP server is a favorite exam target. It is the bridge that lets an assistant reach real systems, so it needs least privilege, scoped tokens, and monitoring just like any other integration.*
 
+### Read an MCP authorization log (3.1)
+
+A support assistant has **read-only access** to assigned tickets. In a simulated review, the assistant reads an assigned test ticket and declines to close the ticket. The server log shows one read and no closure request. *Has the server enforced the write restriction?*
+
+**Evidence still needed.** The assistant declined before the server evaluated a write. Review these authorization test records for the same assistant identity and policy version. Both synthetic tickets start open.
+
+| Test record | Server decision | Ticket after test |
+|---|---|---|
+| **Read assigned ticket A** | Allow | Open |
+| **Close assigned ticket A** | Deny | Open |
+| **Read unassigned ticket B** | Deny | Open |
+
+**Record your verdict.** All three checks pass. The server allows the assigned read, refuses a write on the same ticket and denies access to the unassigned ticket. A server denying every request would fail the first check.
+
+**Try one change.** Suppose the closure decision reads “Allow” and the ticket stays open because a queue failed. Reject the permission test. A downstream failure prevented the change after the server granted excessive access.
+
 ## Defensive Use Cases
 
 AI accelerates the core detection and analysis work of a security team.
@@ -85,6 +101,20 @@ AI strengthens secure development when you build it directly into the continuous
 | **Automated deployment/rollback** | Ships passing builds and reverts failing ones without manual steps |
 
 *Model testing belongs in the pipeline now too. Treat the model like any other build artifact, with tests that gate its promotion to production.*
+
+### Compare two scan reports (3.3)
+
+An AI reviewer recommends releasing **build 42** because the source scan passed. In this example, policy prohibits version 2 of a document library. The developer removed the library from the application’s list of direct dependencies. *Does the packaged application meet policy?*
+
+| Evidence for build 42 | Result |
+|---|---|
+| **Source scan** | No findings in the application code |
+| **Software composition analysis** | The package contains library versions 2 and 3 |
+| **Dependency tree** | A reporting plug-in still requires version 2 |
+
+**Hold build 42.** The plug-in brings in version 2 as a **transitive dependency**. The clean source scan leaves the contents of the package unresolved. Ask the owner to update or replace the plug-in and rebuild.
+
+**Check the replacement.** The owner submits build 43 with a clean component report for build 41. Keep the finding open until the report identifies build 43 and its inventory shows no version 2. Run the report export test again to check whether the plug-in change preserved the feature.
 
 ### Test a ticket workflow (3.3)
 

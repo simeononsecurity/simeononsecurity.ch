@@ -68,6 +68,20 @@ Two supporting practices reinforce these principles:
 
 *Transparency and explainability sound alike but differ. Transparency is being open about how the overall system works, while explainability is justifying one specific output.*
 
+### Check a privacy budget (4.1 and 4.2)
+
+A team publishes differentially private statistics about the same people. Its annual **privacy budget** is 1.0. Under this example policy, add each release’s **epsilon (ε)** to bound cumulative privacy loss. *Which report should the team hold?*
+
+| Report | Requested ε | Release record |
+|---|---|---|
+| **Call volume** | 0.4 | Published |
+| **Wait times** | 0.4 | Published |
+| **Repeat calls** | 0.3 | Pending |
+
+**Hold the repeat-call report.** The two published reports used 0.8, leaving 0.2. The proposed total of 1.1 exceeds the limit by 0.1. The sum gives an upper bound on privacy loss. Epsilon does not represent a probability of identification. [NIST guidance on differential privacy](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-226.pdf)
+
+**Verify the decision.** The AI governance engineer configures the publication check to reject the pending report and record the reason. The AI auditor independently compares the decision log with the publication inventory. Expect two published reports and one denial. If the third report appears in the inventory, pause further releases and investigate the discrepancy.
+
 ## AI Risks
 
 AI introduces risks beyond traditional IT, and leadership expects you to name and rank them.
@@ -106,12 +120,12 @@ You comply with a growing body of AI regulation and guidance. Know what each one
 You decide what AI the organization trusts, where its data goes, and who is allowed to use which model.
 
 - **Sanctioned AI** is formally approved for use, while **unsanctioned AI** is used without approval.
-- A **private model** is hosted internally so data stays under organizational control, while a **public model** is a third-party service that may retain or expose submitted data.
+- In a **private model** deployment, an organization restricts access to authorized users, whether the organization or a vendor hosts the model. A **public model** service offers access to the general public. Check retention and training terms for either service.
 - **Sensitive data governance** sets rules for what data may be sent to which models, enforced through classification labels and policy.
 - **Third-party compliance evaluation** assesses a vendor's AI controls and certifications against your requirements before you adopt their tool.
-- **Data sovereignty** is the principle that data is governed by the laws of the country where it physically resides.
+- **Data sovereignty** concerns which jurisdictions have authority over the data. **Data residency** describes where the data resides. Document storage, processing and remote access locations for legal review.
 
-*Sensitive data governance and the private-versus-public model choice work together. Confidential data belongs in a private or sanctioned model, never pasted into a public chatbot that may train on it.*
+**Decision check (4.3).** Your organization sanctions a dedicated vendor tenant for synthetic calls only. A supervisor wants to upload a confidential customer recording because the vendor stores files locally. *Should you approve the upload?* **No.** The tenant separates your organization from other customers. The approval excludes real recordings. Local storage alone does not settle which laws apply if support staff access recordings abroad. Keep using synthetic calls while counsel reviews access and the data owner evaluates the proposed use.
 
 ## Decide whether to approve an external transcription service
 
