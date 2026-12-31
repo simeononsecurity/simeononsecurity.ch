@@ -228,6 +228,10 @@ Use a known IOS XE lab image and an approved inventory containing only the lab r
 
 Expect one nested result per command. The first response identifies the device software. The second matches the interface summary. If either call fails, record the missing evidence and verify SSH access and the target inventory before retrying. An SSH failure or an empty result leaves the device health unresolved. Read the same commands at the lab console to verify the collected values.
 
+**Trace a forwarding decision (v1.1 6.3.a).** In this lab, a controller selects paths and a switch keeps installed forwarding entries until they expire. The controller connection drops. A packet for an existing destination reaches the receiver, while a request for a new path stays pending. Which observation tests each plane?
+
+The switch used an existing entry in the **data plane**. The pending path needs a **control plane** decision. After the controller reconnects, verify the switch installs the new entry and the receiver gets a test packet. Record both results because an installed entry alone gives no proof of delivery.
+
 ## Next Steps
 
 You have now covered all six CCNA domains. Reinforce the foundations in [Network Fundamentals](/ccna/network-fundamentals-osi-tcp-ip-switching/), practice automation with the [Ansible for beginners guide](/articles/ansible-for-beginners/), and test your readiness with the [Cisco CCNA Practice Test](/ccna-practice-test/). Explore more learning paths in [Courses and Playbooks](/courses-and-playbooks/) and return to the [Cisco CCNA Course](/ccna-start/).

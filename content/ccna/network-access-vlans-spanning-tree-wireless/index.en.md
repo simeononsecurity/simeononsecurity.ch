@@ -214,6 +214,10 @@ Use `spanning-tree mode rapid-pvst` on the isolated switches, `spanning-tree vla
 
 **Read a redundant path (both versions 2.5).** Draw a triangle between S1, S2 and S3. All three links carry VLAN 130 and have equal path cost. S1 has the lowest bridge ID and S2 has the next lowest. S3 reports `Root FWD` toward S1 and `Altn BLK` toward S2. The second link is on standby. If S1 fails and S2 becomes root, expect the surviving S3 link to show `Root FWD` after convergence. A `BKN*` entry marked `*ROOT_Inc` indicates a root inconsistency. Check the planned root and neighbor before changing any guard. [Catalyst 9300 Layer 2 command reference](https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-15/command_reference/b_1715_9300_cr/layer_2_3_commands.html)
 
+**Find the missing VLAN path (v2.0 2.1.b and 2.1.d).** Use the separate lab from above with `192.0.2.1/24` on S1's VLAN 130 switch virtual interface (SVI) and `192.0.2.20/24` on the test client. VLAN 130 is active on both lab switches, and the client uses an access port in VLAN 130 on S2. S1 has no connected access ports in VLAN 130. Its SVI is enabled, but the line protocol is down. The only trunk between S1 and S2 permits VLANs 10 and 20.
+
+Which setting should you change first? Add VLAN 130 to the allowed list at both ends, preserving 10 and 20. With default settings in this lab, S1 needs at least one port forwarding traffic for VLAN 130 before the SVI comes up. Verify the trunk forwards VLAN 130, then confirm the SVI is up and the client reaches `192.0.2.1`.
+
 ## Next Steps
 
 Route between your VLANs in [IP Connectivity](/ccna/ip-connectivity-routing-ospf-static-routes/), then secure access in [Security Fundamentals](/ccna/security-fundamentals-acls-vpn-layer2-security/). Review the foundations in [Network Fundamentals](/ccna/network-fundamentals-osi-tcp-ip-switching/) and return to the [Cisco CCNA Course](/ccna-start/).

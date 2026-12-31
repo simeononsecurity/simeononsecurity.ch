@@ -167,6 +167,12 @@ On Windows, macOS and Linux, capture the same minimum evidence from the client a
 
 **Choose a band from the evidence (v1.1 1.11, v2.0 1.5).** In a US office, two nearby 20 MHz radios use overlapping 2.4 GHz channels 1 and 3. Compare utilization on 1, 6 and 11 before choosing separate channels. A dual-band client performs better on 5 GHz near the access point, but retries rise behind a concrete wall. Compare signal, noise and retries on both bands at the desk. A quiet channel still needs adequate coverage. [Cisco wireless RF guide](https://www.cisco.com/c/en/us/td/docs/wireless/controller/9800/technical-reference/wireless-rf-reference-guide.html)
 
+**Check the power budget (v1.1 1.1.h).** A lab switch has a 120 W Power over Ethernet (PoE) budget and has already allocated 108 W. A new access point needs a 20 W allocation on a port rated for 30 W. The switch reports a power denial. Would a different port on the same budget help?
+
+Only 12 W remain, so the switch falls 8 W short even though the port supports 20 W. Choose a compatible lab switch with at least 20 W available. Verify the allocation and access point startup before testing the management VLAN.
+
+For v2.0 2.2.b, the power check supports both AP designs. After startup, confirm that a standalone AP is reachable for local management. For a controller-based AP, also verify that the intended controller registers it.
+
 ## Next Steps
 
 Build switched networks in [Network Access](/ccna/network-access-vlans-spanning-tree-wireless/), then route between them in [IP Connectivity](/ccna/ip-connectivity-routing-ospf-static-routes/). Review [tips for passing certification exams](/articles/tips-and-tricks-for-passing-comptia-exams/) and return to the [Cisco CCNA Course](/ccna-start/).
