@@ -1,11 +1,11 @@
 ---
 title: "CompTIA A+ (220-1202): Security"
 date: 2025-01-01
-lastmod: 2026-10-21
+lastmod: 2026-12-31
 weight: 7
 toc: true
 draft: false
-description: "Master security for the CompTIA A+ 220-1202 Core 2 exam. Learn physical and logical security, Windows security settings, wireless protocols, malware, social engineering, and hardening."
+description: "Study CompTIA A+ 220-1202 security. Check antivirus and firewall status, verify a Windows restore point, and review wireless security and hardening."
 genre: ["CompTIA A+ Course", "Security", "Malware", "Wireless Security", "Windows Security", "IT Support", "CompTIA Certification", "Help Desk", "Social Engineering", "Cybersecurity"]
 tags: ["CompTIA A+", "220-1202", "security", "physical security", "MFA", "BitLocker", "NTFS permissions", "WPA3", "malware", "ransomware", "phishing", "social engineering", "hardening", "data destruction"]
 cover: "/img/cover/comptia-a-plus-security-physical-logical-wireless-malware.webp"
@@ -77,6 +77,18 @@ For daily work, use a **standard account**. Leave Guest disabled and treat Power
 **Protection check.** For stale Defender definitions, request the approved security intelligence update and verify the new version and timestamp. Confirm antivirus and the active firewall profile report protection enabled. A managed exception needs an owner and an end time. After authorized maintenance, verify protection resumes and retest the approved application.
 
 **Check the active provider (2.2).** A Windows 11 PC shows Defender Antivirus inactive. In Windows Security, open **Settings** and **Manage providers**. If an approved alternative handles antivirus protection, verify its health and update status. Check the firewall provider and active profile separately. Escalate missing required protection before handoff. [Windows Security app settings](https://support.microsoft.com/en-us/windows/security/windows-security/windows-security-app-settings) and [Microsoft Defender compatibility](https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-antivirus-compatibility)
+
+### Verify protection on the connected network (2.2)
+
+A technician returns a Windows 11 laptop after maintenance. The baseline requires the assigned real-time antivirus provider and an enabled firewall for the active network. Decide whether each handoff passes.
+
+| Laptop | Antivirus evidence | Firewall evidence | Expected handoff |
+|---|---|---|---|
+| A | Defender is off. No approved replacement provider appears. | Public is active and the Public firewall is on. | Hold for missing antivirus protection. |
+| B | An approved provider is active, with real-time scanning on and current security intelligence. | Public is active and off. Private is on. | Hold for the disabled active firewall profile. |
+| C | Defender is the assigned provider. Real-time protection is on and its security intelligence is current. | Public is active and the Public firewall is on. | Pass these two checks. |
+
+On an authorized unmanaged practice PC assigned to use Defender, open **Virus & threat protection** and **Manage settings**. If real-time protection is off, turn protection on and check the resulting state. In **Firewall & network protection**, select the active profile and confirm **Microsoft Defender Firewall** is on. Enable the profile firewall if the approved practice configuration requires Windows Firewall and shows it off. If policy controls either setting, record the provider, profile and observed state and send the ticket to the control owner. Repeat the checks after the authorized correction. [Defender protection settings](https://support.microsoft.com/en-us/windows/virus-and-threat-protection-in-the-windows-security-app-1362f4cd-d71a-b52a-0b66-c2820032b65e) · [Windows Firewall profiles](https://support.microsoft.com/en-us/windows/firewall-and-network-protection-in-the-windows-security-app-ec0844f7-aebd-0583-67fe-601ecf5d774f)
 
 ## Wireless Security Protocols
 
@@ -168,6 +180,10 @@ You **harden workstations** with data-at-rest encryption, strong password polici
 **Check the response plan first.** The ten actions listed later in this lesson describe the Windows Home study scenario. Disabling System Restore risks losing existing restore points. Preserve required evidence and confirm an authorized recovery path before changing recovery settings. An approved recovery console or preinstallation environment supports offline work when the installed OS is unreliable.
 
 **Create a recovery point (2.6).** After approved remediation and verification on a Windows Home practice PC, search Start for **Create a restore point**. On the **System Protection** tab, select the Windows drive. If protection is off, choose **Configure**, turn on system protection, set the approved disk limit and select **Apply**. Choose **Create**, enter a description and select **Create** again. Record the result. A restore point protects system settings. Keep a separate backup of personal files. [Microsoft System Protection guide](https://support.microsoft.com/en-us/windows/experience/backup-recovery/system-protection)
+
+**Verify a new restore point.** On a clean Windows Home practice PC or VM, use the controls above to create a point labeled `A+ recovery verification`. Record the system drive's protection status and the creation result. Open **System Restore** from **System Protection**, advance to the restore point list, and look for the matching description and current timestamp. Select **Show more restore points** if the option appears and the point is missing. Exit the wizard with **Cancel** after inspection. [Microsoft System Restore guide](https://support.microsoft.com/en-us/windows/experience/backup-recovery/system-restore)
+
+**Review a failed handoff.** The ticket shows System Protection on for the Windows drive. The restore point list shows only a point from before remediation. Keep the recovery action open. Check the creation result, confirm the selected drive's settings and available disk space, and retry after correcting the reported cause. Close this check when the new point appears with its description and timestamp. Record restoration and malware clearance separately.
 
 Before returning a workstation, verify **scheduled scans**, definition updates and the firewall profile. Disable unused guest access, enforce the assigned screen timeout and log-in schedule, and lock the laptop when unattended. Keep passwords and personally identifiable information out of tickets.
 

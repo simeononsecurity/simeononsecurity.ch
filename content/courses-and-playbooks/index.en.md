@@ -52,7 +52,7 @@ We offer practical skills courses, career playbooks, certification study paths, 
 **Choose by exam code.** Match your booking to the edition listed below and use the course hub for the published objective checklist and matching review.
 
 - #### [CompTIA Network+ N10-009 Course and Troubleshooting Labs](/network-plus-start/) {#comptia-network-course-n10-009}
-- #### [CompTIA A+ V15 Course: Core 1 and Core 2 Support Cases](/a-plus-start/) {#comptia-a-course-220-1201-and-220-1202}
+- #### [CompTIA A+ V15 Course: Core 1 and Core 2 Support Practice](/a-plus-start/) {#comptia-a-course-220-1201-and-220-1202}
 - #### [CompTIA Security+ SY0-801 Course and Control Cases](/security-plus-sy0-801-start/) {#comptia-security-course-sy0-801}
 - #### [CompTIA Security+ SY0-701 Course and Harbor Library Cases](/security-plus-start/) {#comptia-security-course-sy0-701}
 - #### [CompTIA Linux+ V8 (XK0-006) Course and Administration Labs](/linux-plus-start/) {#comptia-linux-course-xk0-005}
