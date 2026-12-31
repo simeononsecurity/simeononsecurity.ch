@@ -48,7 +48,7 @@ The linked CISSP practice bank contains 113 entries, including 60 distinct promp
 - [CISSP Practice Test](/cissp-practice-test/)
 - [Tips for Passing Certification Exams](/articles/tips-and-tricks-for-passing-comptia-exams/)
 - [Official CISSP Exam Outline](https://www.isc2.org/certifications/cissp)
-- [Guide to Earning the ISC2 CISSP Certification](/cyber-security-career-playbook/cyber-security-certifications-degrees-and-certificates/certifications/a-guide-to-earning-the-ISC2-cissp-certification/)
+- [Guide to Earning the ISC2 CISSP Certification](/cyber-security-career-playbook/cyber-security-certifications-degrees-and-certificates/certifications/a-guide-to-earning-the-isc2-cissp-certification/)
 - [Cybersecurity Career Playbook](/cyber-security-career-playbook-start/)
 - [Additional Learning Resources](/recommendations/learning_resources/)
 

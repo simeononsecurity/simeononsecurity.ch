@@ -1,10 +1,10 @@
 ---
 title: "Lesson 4: Auto-Routing AI Requests: Mix Local and Cloud Models Behind One API"
 date: 2026-10-21
-lastmod: 2026-10-21
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Send one auto request and let the broker, not the agent, pick a local GPU model or a remote premium model using capability filtering, cost tiers, cascade, latency budgets, and placement pinning."
+description: "Route requests across local and hosted models. Apply capability, latency, and placement rules, then compare the cost per accepted task."
 genre: ["Local AI", "AI Infrastructure", "Self-Hosted AI", "Developer Tools"]
 tags: ["auto routing AI", "AI model router", "local and cloud AI", "model auto", "OpenAI-compatible broker", "LLM router", "self-hosted AI", "cost-based routing", "cascade routing", "latency budget", "data residency", "placement pinning", "capability filtering", "GBNF classifier", "heuristic router", "cost tier", "model registry", "Ollama", "vLLM", "llama.cpp", "local LLM", "AI broker", "hybrid AI routing", "LLM cost optimization", "AI gateway", "fail-closed routing"]
 cover: "/img/cover/ai-auto-router-local-cloud-mix-2026.webp"
@@ -158,6 +158,17 @@ This table is the core of the article. Each row maps a request class to a prefer
 
 Read the table as a policy worksheet. For each class your agents send, pick the tier and the mechanism which enforces it. The mechanisms compose. A single request matches a placement rule, a latency budget, and a cost tier at once.
 
+### Compare cost per accepted task {#compare-cost-per-accepted-task}
+
+Use the same rubric for local and hosted results. In this example, both routes produce 20 acceptable results from the same task set. Record energy or API charges for the whole run, including failed attempts and retries.
+
+| Route | Supplied cost evidence | Run cost | Cost per accepted task |
+|---|---|---:|---:|
+| Local | 120 watts above idle for 30 minutes at $0.20 per kWh | $0.012 | $0.0006 |
+| Hosted | $0.24 in recorded request charges | $0.24 | $0.012 |
+
+The local run adds 0.06 kWh. This comparison covers incremental run cost. For a hardware purchase, also account for hardware, standby power, and maintenance over the ownership period. Make the routing comparison only among routes that satisfy your capability, latency, and data placement requirements.
+
 ## A Worked Example: Cheap Local Plus Premium Cloud
 
 This example shows the thesis directly. Two backends, one virtual `auto` model, and the broker alone deciding local or premium.
@@ -253,6 +264,6 @@ Use a synthetic ticket to trace three cases. With the home backend available, ex
 - Fan one request out to many agent profiles in [Hermes Bot Profiles and Fan-Out](/hermes-local-ai-broker-course/07-bot-profiles-fan-out/).
 - See the whole series in [Hermes Agent and Local AI: A Brokerized Workflow](/hermes-local-ai-broker-course-start/).
 - Compare local and hosted model capability in [Local AI vs ChatGPT](/articles/local-ai-vs-chatgpt-how-close-are-we/).
-- Weigh the GPU economics in [GPU ROI for Qwen 27B](/articles/gpu-roi-qwen27b-mining-vs-api-roi-2026/).
+- Compare ownership and rental costs in the [local AI hardware guide](/articles/local-ai-model-gpu-context-guide/#local-hardware-or-rental-gpu).
 
 Continue with [Lesson 5: Tailscale Aperture, the Private Edge](/hermes-local-ai-broker-course/05-tailscale-aperture-private-edge/).
