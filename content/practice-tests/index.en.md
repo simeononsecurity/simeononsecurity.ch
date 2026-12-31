@@ -24,6 +24,7 @@ For lessons and the CS0-004 V4 checklist, start with the [CySA+ course](/cysa-pl
 | [CompTIA's A Plus - Practice Test](/a-plus-practice-test)        |  Practice test for CompTIA's A Plus certification. |
 | [CompTIA's Network Plus - Practice Test](/network-plus-practice-test) | Review networking topics. The [N10-009 course](/network-plus-start/) adds a three-fault practical final, supplied transcripts, and an IPv6 return-path exercise. |
 | [Security+ SY0-801 Practice Test](/security-plus-sy0-801-practice-test/) | Original scenarios mapped to SY0-801 objectives. Find control and evidence decisions in the [SY0-801 course](/security-plus-sy0-801-start/). |
+| [Security+ SY0-801 Transit Dispatch Practical Final](/security-plus-sy0-801-start/#transit-dispatch-practical-final) | Five-domain exercise with supplied records, a worked handoff, and a scoring rubric. |
 | [CompTIA Security+ SY0-701 Objective Review](/security-plus-sy0-701-practice-test/) | One scenario for each of the 28 numbered SY0-701 objectives. Work through [Harbor Library cases](/security-plus-start/) on access controls, backup power, and asset ownership. |
 | [General Security+ Practice Test](/security-plus-practice-test/) | Original question bank, not mapped to a specific exam version. |
 | [CompTIA Linux+ XK0-006 Objective Review](/linux-plus-xk0-006-practice-test/) | One scenario for each of the 29 numbered objectives. Practice file permissions, recovery, service diagnosis, Python compatibility, and media sanitization in the [Linux+ labs](/linux-plus-start/). |

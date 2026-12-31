@@ -53,7 +53,7 @@ We offer practical skills courses, career playbooks, certification study paths, 
 
 - #### [CompTIA Network+ N10-009 Course and Troubleshooting Labs](/network-plus-start/) {#comptia-network-course-n10-009}
 - #### [CompTIA A+ V15 Course: Core 1 and Core 2 Support Practice](/a-plus-start/) {#comptia-a-course-220-1201-and-220-1202}
-- #### [CompTIA Security+ SY0-801 Course and Control Cases](/security-plus-sy0-801-start/) {#comptia-security-course-sy0-801}
+- #### [CompTIA Security+ SY0-801 Course and Practical Final](/security-plus-sy0-801-start/) {#comptia-security-course-sy0-801}
 - #### [CompTIA Security+ SY0-701 Course and Harbor Library Cases](/security-plus-start/) {#comptia-security-course-sy0-701}
 - #### [CompTIA Linux+ XK0-006: Administration and Automation Labs](/linux-plus-start/) {#comptia-linux-course-xk0-005}
 - #### [CompTIA CySA+ CS0-004 V4 Course and Offline Analyst Lab](/cysa-plus-start/) {#comptia-cysa-course-cs0-003}
