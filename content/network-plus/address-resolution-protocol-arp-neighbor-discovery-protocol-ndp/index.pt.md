@@ -100,7 +100,7 @@ Entender como o ARP funciona é essencial para administradores e engenheiros de 
 
 Em redes IPv6, o Protocolo de Descoberta de Vizinhos (NDP) é usado para realizar funções semelhantes ao ARP em redes IPv4. O NDP fornece resolução de endereços, descoberta de roteadores, detecção de indisponibilidade de vizinhos e detecção de endereços duplicados em redes IPv6.
 
-### Como o ARP Funciona: Entendendo as Funções do NDP
+### Como o NDP funciona {#como-o-arp-funciona-entendendo-as-funções-do-ndp}
 
 O Protocolo de Descoberta de Vizinhos (NDP) é um componente crucial das redes IPv6, desempenhando funções semelhantes ao Protocolo de Resolução de Endereços (ARP) em redes IPv4. Neste artigo, exploraremos o funcionamento interno do NDP e suas funções principais, fornecendo explicações claras e exemplos.
 
@@ -126,7 +126,7 @@ Essas funções contribuem coletivamente para o funcionamento suave das redes IP
 
 Para informações mais detalhadas e exemplos, você pode consultar a [Especificação do Protocolo de Descoberta de Vizinhos IPv6](https://tools.ietf.org/html/rfc4861) fornecida pelo Internet Engineering Task Force (IETF).
 
-### Como o ARP Funciona: Entendendo as Mensagens do NDP e o SLAAC
+### Mensagens do NDP e SLAAC {#como-o-arp-funciona-entendendo-as-mensagens-do-ndp-e-o-slaac}
 
 Para entender como o Protocolo de Resolução de Endereços (ARP) funciona em redes IPv4, é importante explorar as funções do Protocolo de Descoberta de Vizinhos (NDP) em redes IPv6. O NDP usa diferentes tipos de mensagens para executar suas funções, proporcionando comunicação eficiente na rede. Vamos aprofundar nos detalhes das mensagens do NDP e sua importância.
 

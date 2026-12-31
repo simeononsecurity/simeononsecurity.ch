@@ -126,7 +126,7 @@ Diese Funktionen tragen gemeinsam zum reibungslosen Betrieb von IPv6-Netzwerken 
 
 Für detailliertere Informationen und Beispiele können Sie die [IPv6 Neighbor Discovery Protocol Specification](https://tools.ietf.org/html/rfc4861) der Internet Engineering Task Force (IETF) konsultieren.
 
-### Wie ARP funktioniert: Verständnis von NDP-Nachrichten und SLAAC
+### NDP-Nachrichten und SLAAC {#wie-arp-funktioniert-verständnis-von-ndp-nachrichten-und-slaac}
 
 Um zu verstehen, wie das Address Resolution Protocol (ARP) in IPv4-Netzwerken funktioniert, ist es wichtig, die Funktionen des Neighbor Discovery Protocol (NDP) in IPv6-Netzwerken zu untersuchen. NDP verwendet verschiedene Nachrichtentypen, um seine Funktionen auszuführen und eine effiziente Netzwerkkommunikation zu ermöglichen. Lassen Sie uns die Details der NDP-Nachrichten und ihre Bedeutung näher betrachten.
 

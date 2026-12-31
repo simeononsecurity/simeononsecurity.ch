@@ -126,7 +126,7 @@ NDPはネットワーク上のルーターを探索する機能を提供し、�
 
 詳細な情報や例については、Internet Engineering Task Force（IETF）が提供する[IPv6 Neighbor Discovery Protocol Specification](https://tools.ietf.org/html/rfc4861)を参照してください。
 
-### ARPの仕組み：NDPメッセージとSLAACの理解
+### NDP メッセージと SLAAC {#arpの仕組みndpメッセージとslaacの理解}
 
 IPv4ネットワークにおけるAddress Resolution Protocol（ARP）の仕組みを理解するためには、IPv6ネットワークでのNeighbor Discovery Protocol（NDP）の機能を探ることが重要です。NDPはその機能を実行するために異なるメッセージタイプを使用し、効率的なネットワーク通信を提供します。NDPメッセージの詳細とその重要性を見ていきましょう。
 
