@@ -3,7 +3,7 @@ title: "EC-Council CEH v13 Course and Defensive Evidence Cases"
 date: 2025-01-01
 toc: true
 draft: false
-description: "Trace 20 CEH v13 modules to nine Blueprint 5.0 domains. Review supplied incident records, check control results, and verify remediation."
+description: "Trace 20 CEH v13 modules to nine Blueprint 5.0 domains. Review incident records, verify remediation, and work through a cryptographic advisory."
 lastmod: 2026-12-31
 genre: ["CEH Course", "Certified Ethical Hacker", "Ethical Hacking", "Penetration Testing", "EC-Council Certification", "Network Security", "Web Application Security", "Malware Analysis", "Social Engineering", "Cryptography"]
 tags: ["CEH", "CEH v13", "Certified Ethical Hacker", "ethical hacking", "footprinting", "reconnaissance", "scanning", "enumeration", "system hacking", "malware", "social engineering", "denial of service", "session hijacking", "web server hacking", "SQL injection", "wireless hacking", "cloud security", "cryptography", "IoT security", "EC-Council"]
@@ -40,7 +40,7 @@ The [EC-Council CEH Blueprint 5.0 Defensive Review](/ceh-blueprint-5-defensive-r
 
 The module lists summarize **vendor curriculum topics**. For worked practice in this guide, use the linked lesson decisions and the defensive review. In Domain 5, [compare origin and cache records](/ceh/hacking-web-applications/#check-whether-a-shared-cache-preserves-account-boundaries) before closing a report about exposure across accounts.
 
-The [defensive evidence cases](#defensive-evidence-cases) give you supplied reports to interpret across seven of the blueprint domains.
+The [defensive evidence cases](#defensive-evidence-cases) give you supplied reports to interpret across eight of the blueprint domains.
 
 ### Review a missed defensive decision
 
@@ -71,6 +71,7 @@ For each supplied record, name the affected asset or identity, the observation t
 | 6. Wireless Network Hacking | [Wireless incident observations](/ceh/hacking-wireless-networks/#reconcile-wireless-incident-with-policy) |
 | 7. Mobile Platform, IoT, and OT Hacking | [Mobile integrity](/ceh/hacking-mobile-platforms/#review-two-mobile-integrity-results), [device and process evidence](/ceh/iot-ot-hacking/#escalate-device-identity-and-process-visibility) |
 | 8. Cloud Computing | [Cloud access verification](/ceh/cloud-computing-threats/#verify-affected-cloud-access-decision) |
+| 9. Cryptography | [Signing policy and archival verification](/ceh/cryptography-and-pki/#respond-to-a-cryptographic-advisory) |
 
 Record these results as defensive evidence practice. Use the official blueprint to track remaining exam topics and the kind of assessment each requires.
 
@@ -266,6 +267,7 @@ Record these results as defensive evidence practice. Use the official blueprint 
 - Analyze common **cryptographic attacks** including brute force, birthday attacks, and padding oracle attacks
 - Understand **TLS/SSL handshake processes** and how weak cipher suites expose encrypted traffic
 - Apply cryptographic best practices including **key management, forward secrecy**, and algorithm selection
+- [Respond to a cryptographic advisory](/ceh/cryptography-and-pki/#respond-to-a-cryptographic-advisory) by separating new signing, failover, and legacy verification evidence
 
 -----
 

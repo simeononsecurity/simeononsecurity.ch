@@ -1,9 +1,9 @@
 ---
-title: "CEH v13: Cryptography and PKI"
+title: "CEH v13: Cryptography, PKI, and Advisory Response"
 date: 2025-01-01
 toc: true
 draft: false
-description: "Master cryptography and PKI for the EC-Council Certified Ethical Hacker (CEH v13) exam. Learn symmetric and asymmetric encryption, PKI components, crypto attacks, the TLS handshake, and key management."
+description: "Study CEH v13 cryptography and PKI. Use a supplied advisory and signing inventory to scope a change, verify failover, and preserve archive access."
 lastmod: 2026-12-31
 genre: ["EC-Council CEH Course", "Ethical Hacking", "Penetration Testing", "Offensive Security", "Cybersecurity", "Network Security", "Security Testing", "Hacking Techniques", "CEH Certification", "Information Security"]
 tags: ["CEH", "CEH v13", "ethical hacking", "EC-Council", "penetration testing", "cryptography and pki", "offensive security", "cybersecurity", "hacking", "security testing"]
@@ -96,6 +96,23 @@ A certificate inspection tool such as OpenSSL shows the subject identities, issu
 **Check the service identity after renewal.** An internal client requests `billing.example`. The presented certificate chains to the approved issuer and is within its validity dates. Its subject alternative names list only `reports.example`. The check fails for the requested service identity. Record the expected name and presented names, then ask the service owner to install the approved billing certificate and repeat the validation with the same client trust policy.
 
 **Prove retirement after a key rotation.** In a recovery exercise, the primary TLS terminator serves the replacement certificate. The standby still presents the certificate associated with the retired private key. Mark the rotation incomplete until the standby uses the approved replacement too. Record the presented certificate identifiers, validated service name and result at each termination point. Test the approved failover path and check revocation status according to the issuer's process and your client's trust policy.
+
+## Respond to a cryptographic advisory {#respond-to-a-cryptographic-advisory}
+
+Cryptanalysis examines whether cryptographic protection holds under stated assumptions. As a defender, read the resulting advisory for the **affected use, configuration, and cutoff date**. Match those facts to your inventory. Record whether the advisory addresses an algorithm, an implementation, or a specific key. Each calls for different remediation. [NIST key management guidance](https://csrc.nist.gov/pubs/sp/800/57/pt1/r5/final) describes key inventories, compromise, and lifecycle responsibilities.
+
+### Worked case with supplied records
+
+A fictional issuer ends new signature generation under profile `SIGN-1` at 18:00 UTC. Your policy permits an archive to verify earlier signatures under a documented legacy exception. The issuer reports no affected private keys. The release manager approves profile `SIGN-2` for new signatures.
+
+| Record | Observed result | Decision |
+|---|---|---|
+| Primary signer, 18:10 UTC | A new release carries a valid signature under `SIGN-2`. | Record a pass for this signing path. Save the signer ID and the verifier's policy result. |
+| Standby signer, 18:12 UTC | A new release still uses `SIGN-1`. Its certificate was renewed before the test. | Hold release from the standby. Renewal left the prohibited profile in use. |
+| Archive verifier, 18:15 UTC | An older artifact has trusted evidence of signing before cutoff and passes the archival exception. | Retain verification for this artifact under the documented exception. |
+| Archive verifier, 18:16 UTC | A second artifact verifies under `SIGN-1` but lacks trusted evidence of its signing time. | Leave the exception unverified. A valid signature alone does not establish when the artifact was signed. |
+
+**Close the change after a failover retest.** The signing owner updates the standby and records a new signature under `SIGN-2` from each path. The verification owner confirms the normal release policy accepts both results and rejects a new `SIGN-1` signature, using the supplied records. Retest the archive separately with one eligible record and one without evidence of signing time. Keep the advisory version and each result with the release decision.
 
 ## Next Steps
 
