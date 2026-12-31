@@ -42,6 +42,8 @@ Network designs scale from a small office to a data center.
 - **Spine-leaf** gives predictable latency in modern data centers.
 - **SOHO** covers a small office or home office network.
 
+Draw two leaf switches and two spines for **objective 1.2.c**. In [Cisco's two-tier spine-leaf design](https://www.cisco.com/c/en/us/td/docs/dcn/whitepapers/cisco-application-centric-infrastructure-design-guide.html), each leaf connects to both spines. Attach one server to each leaf and trace the two paths between servers. Both paths cross one spine, so losing one spine leaves a path through the other. Equal hop counts alone give no guarantee of equal delay under load.
+
 Cabling choice depends on distance and speed. **Single-mode fiber** carries signals the farthest, **multimode fiber** suits shorter runs, and **copper** works for short links inside a building. Watch for **duplex mismatch**, **speed mismatch**, collisions, and errors when a link misbehaves.
 
 ## TCP Versus UDP
@@ -70,6 +72,8 @@ You must configure and verify **IPv4 addressing and subnetting**. Private ranges
 - **Unique local** is private, similar to RFC 1918.
 - **Link local** (FE80::/10) is automatic and stays on the local link.
 - **Multicast** and **anycast** deliver to groups and to the nearest member.
+
+For **objectives 1.9.b and 1.9.c**, ask how many interfaces should receive one packet. If two DNS servers share an **anycast** address, routing selects one server. “Nearest” means the best path according to the routing protocol, regardless of geographic distance. A **multicast** packet targets every interface in the group within the packet's scope. See [RFC 4291 on IPv6 addressing](https://www.rfc-editor.org/rfc/rfc4291).
 
 ```text
 ! Assign an IPv4 address and an IPv6 address to an interface
