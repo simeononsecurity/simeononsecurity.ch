@@ -174,6 +174,14 @@ For an isolated IOS XE router with preconfigured lab server groups, set a privat
 
 For RA Guard, create the policies `ipv6 nd raguard policy LAB-HOST` with `device-role host` and `ipv6 nd raguard policy LAB-ROUTER` with `device-role router`. Apply each with `ipv6 nd raguard attach-policy` and the matching policy name on its designated port. Verify the applied policies against the topology, reconnect the test client so it solicits a fresh advertisement, and verify the learned default router and lifetime. Record the observed result before restoring the original copy.
 
+## Compare IPv4 ACL forms (v1.1 5.6, v2.0 4.6)
+
+**Standard ACL on the server path.** Use a clean Lab 3 routing copy with static client addresses, no address translation and the Lab 5 HTTP service enabled. Check both clients reach SRV1 by ping and HTTP before each run. On R2, place `access-list 15 deny 10.10.20.0 0.0.0.255` before `access-list 15 permit any`. Under G0/1 toward SRV1, apply `ip access-group 15 out`. Expect PC-B to lose both ping and HTTP to SRV1 while PC-A retains both. A standard list filters by source address.
+
+**Named standard ACL.** Start again from the clean baseline. Use `ip access-list standard STAFF_PATH`, then `deny 10.10.20.0 0.0.0.255` and `permit any`. Apply `ip access-group STAFF_PATH out` under the same interface. Predict the same results. Check the attachment with `show running-config interface g0/1` and the rule counts with `show ip access-lists` where supported.
+
+**Numbered extended ACL.** In another clean copy, add `access-list 115 deny tcp 10.10.20.0 0.0.0.255 host 198.51.100.10 eq 80` and `access-list 115 permit ip any any` on R1. Under G0/0.20, use `ip access-group 115 in`. Repeat the Lab 5 matrix. PC-B should retain ping to SRV1 while its HTTP request fails. The list type controls which fields you match. A name or number identifies the list. Record device results separately from predictions and restore the baseline. [Cisco IP access list guide](https://www.cisco.com/c/en/us/support/docs/security/ios-firewall/23602-confaccesslists.html)
+
 ## Next Steps
 
 Finish the blueprint with [Automation and Programmability](/ccna/automation-programmability-apis-ansible-sdwan/), built on the services from [IP Services](/ccna/ip-services-nat-dhcp-qos-snmp/). Strengthen your fundamentals with the [CompTIA Security+ Course](/security-plus-start/) and return to the [Cisco CCNA Course](/ccna-start/).

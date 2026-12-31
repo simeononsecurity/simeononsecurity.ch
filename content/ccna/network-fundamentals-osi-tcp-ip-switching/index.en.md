@@ -163,6 +163,8 @@ Record the link, the assigned prefix and the expected first hop before changing 
 
 On Windows, macOS and Linux, capture the same minimum evidence from the client adapter and route views. Include the address and prefix, default route, connected SSID and negotiated security mode where available. Verify the default gateway by address before comparing a DNS lookup. For an RF issue, record band, channel width, signal and interference for the same location and interval.
 
+**Choose a band from the evidence (v1.1 1.11, v2.0 1.5).** In a US office, two nearby 20 MHz radios use overlapping 2.4 GHz channels 1 and 3. Compare utilization on 1, 6 and 11 before choosing separate channels. A dual-band client performs better on 5 GHz near the access point, but retries rise behind a concrete wall. Compare signal, noise and retries on both bands at the desk. A quiet channel still needs adequate coverage. [Cisco wireless RF guide](https://www.cisco.com/c/en/us/td/docs/wireless/controller/9800/technical-reference/wireless-rf-reference-guide.html)
+
 ## Next Steps
 
 Build switched networks in [Network Access](/ccna/network-access-vlans-spanning-tree-wireless/), then route between them in [IP Connectivity](/ccna/ip-connectivity-routing-ospf-static-routes/). Review [tips for passing certification exams](/articles/tips-and-tricks-for-passing-comptia-exams/) and return to the [Cisco CCNA Course](/ccna-start/).

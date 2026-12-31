@@ -212,6 +212,10 @@ Check the OSPFv3 neighbor for FULL state and the IPv6 routing table for R2’s l
 
 **Interpret a redundant gateway.** HSRP reports an active and standby router. VRRP reports the active router and backup routers, with some device output calling the active router the master. On both, compare the virtual IP, the role on each device and the endpoint’s configured default gateway. A failover reading needs two observations, before and after the role changes. A healthy election alone leaves upstream routing and end-to-end connectivity unverified.
 
+**Troubleshoot the selected route (v1.1 3.2–3.3, v2.0 3.2).** Both links are up. The routing table on R1 shows a primary IPv6 `/64` through G0/0 and an unexpected `/128` through G0/1 at distance 200. Only the server address follows G0/1. The installed `/128` is the longest match for the server. Its administrative distance applies to competition between routes to the same prefix. Compare both prefixes and next hops before testing link failover. [Cisco route selection guide](https://www.cisco.com/c/en/us/support/docs/ip/enhanced-interior-gateway-routing-protocol-eigrp/8651-21.html)
+
+**Read a gateway handoff (v2.0 3.4).** Use a separate `192.0.2.0/24` LAN with client `192.0.2.20`. The redundant group uses virtual address `192.0.2.1`. R1 at `192.0.2.2` was active. R2 at `192.0.2.3` now holds the active role. The client still uses `192.0.2.2` as its default gateway. Set the client to the approved virtual address in the exercise and test its connection to the remote service after failover. Record the client gateway, group role and service result as separate checks.
+
 ## Next Steps
 
 Add network services in [IP Services](/ccna/ip-services-nat-dhcp-qos-snmp/) and protect your routers in [Security Fundamentals](/ccna/security-fundamentals-acls-vpn-layer2-security/). Review the switching base in [Network Access](/ccna/network-access-vlans-spanning-tree-wireless/) and return to the [Cisco CCNA Course](/ccna-start/).
