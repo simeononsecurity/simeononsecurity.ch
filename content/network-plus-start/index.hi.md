@@ -257,7 +257,7 @@ coverCaption: "अपने नेटवर्किंग करियर क�
 - सामान्य केबल समस्याओं का निवारण: क्षय, हस्तक्षेप, ग़लत पिनआउट, ख़राब पोर्ट, ओपन और शॉर्ट आदि
 - केबल निवारण के ज़रूरी टूल: केबल क्रिंपर, पंचडाउन टूल, टोन जनरेटर, केबल टेस्टर आदि
 
-### [नेटवर्क सॉफ़्टवेयर टूल और कमांड](/network-plus/network-plus-course-network-software-tools-commands/)
+### [नेटवर्क टूल और गेटवे की बहाली](/network-plus/network-plus-course-network-software-tools-commands/) {#नटवरक-सफटवयर-टल-और-कमड}
 - ज़रूरी नेटवर्क सॉफ़्टवेयर टूल की जाँच: WiFi विश्लेषक, प्रोटोकॉल विश्लेषक, बैंडविड्थ स्पीड टेस्टर आदि
 - कमांड लाइन टूल की समझ: ping, ipconfig/ifconfig/ip, nslookup/dig, traceroute/tracert आदि
 - निवारण के लिए बुनियादी नेटवर्क प्लेटफ़ॉर्म कमांड: show interface, show config, show route आदि

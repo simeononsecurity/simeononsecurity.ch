@@ -257,7 +257,7 @@ Per i nomi aggiornati degli argomenti, consulta il [PDF di N10-009, versione 6.0
 - Risoluzione dei problemi comuni dei cavi: attenuazione, interferenze, pinout errato, porte guaste, open e short e altro
 - Strumenti essenziali per la risoluzione dei problemi dei cavi: crimpatrice, punchdown tool, tone generator, cable tester e altro
 
-### [Strumenti e comandi software di rete](/network-plus/network-plus-course-network-software-tools-commands/)
+### [Strumenti di rete e ripristino del gateway](/network-plus/network-plus-course-network-software-tools-commands/) {#strumenti-e-comandi-software-di-rete}
 - Esplorazione degli strumenti software di rete essenziali: analizzatore WiFi, analizzatore di protocollo, tester di velocità della larghezza di banda e altro
 - Comprensione degli strumenti da riga di comando: ping, ipconfig/ifconfig/ip, nslookup/dig, traceroute/tracert e altro
 - Comandi di base della piattaforma di rete per la risoluzione dei problemi: show interface, show config, show route e altro

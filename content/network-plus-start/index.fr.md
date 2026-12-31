@@ -257,7 +257,7 @@ Consultez le document [N10-009, version 6.0 (PDF)](https://lecbyo.files.cmp.opti
 - Dépannage des problèmes de câbles courants : affaiblissement, interférences, brochage incorrect, ports défectueux, circuit ouvert ou court-circuit, etc.
 - Outils essentiels pour le dépannage des câbles : pince à sertir, outil punchdown, générateur de tonalité, testeur de câble, etc.
 
-### [Outils logiciels et commandes réseau](/network-plus/network-plus-course-network-software-tools-commands/)
+### [Outils réseau et rétablissement de la passerelle](/network-plus/network-plus-course-network-software-tools-commands/) {#outils-logiciels-et-commandes-réseau}
 - Exploration des outils logiciels réseau essentiels : analyseur Wi-Fi, analyseur de protocoles, testeur de débit, etc.
 - Compréhension des outils en ligne de commande : ping, ipconfig/ifconfig/ip, nslookup/dig, traceroute/tracert, etc.
 - Commandes de base des plateformes réseau pour le dépannage : show interface, show config, show route, etc.

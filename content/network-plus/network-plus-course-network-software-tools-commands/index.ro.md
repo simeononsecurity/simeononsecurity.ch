@@ -1,9 +1,9 @@
 ---
-title: "Curs Network Plus: Stăpânirea uneltelor software de rețea..."
+title: "CompTIA Network+ N10-009: Instrumente de rețea și restabilirea gateway-ului"
 date: 2023-07-29
 toc: true
 draft: false
-description: Explorează uneltele software esențiale pentru rețea și utilitarele din linia de comandă, învață cum să le folosești și să rezolvi probleme ca un profesionist cu acest curs cuprinzător pentru examenul de certificare Network+.
+description: "Înregistrează adrese, vecini, rute, DNS și teste de cale. Dovedește remedierea după o configurare greșită a gateway-ului."
 genre:
 - Rețelistică
 - Unelte de rețea
@@ -48,7 +48,7 @@ tags:
 cover: /img/cover/An_engaging_cartoon-style_illustration_showing_a_network_professional.webp
 coverAlt: O ilustrație captivantă în stil desen animat care arată un profesionist în rețea folosind cu încredere diverse unelte și comenzi pentru a depana o rețea.
 coverCaption: Îmbunătățește-ți abilitățile de depanare a rețelei!
-lastmod: 2026-10-08
+lastmod: 2026-12-31
 ---
 
 #### [Click aici pentru a reveni la pagina cursului Network Plus](/network-plus-start)
@@ -175,3 +175,29 @@ Graficul arată cereri fără răspunsuri. Responsabilul serviciului confirmă t
 | Este ocupat canalul radio? | Un analizor Wi-Fi arată rețelele apropiate, canalele și nivelurile semnalului. Compară datele cu contoarele pentru timpul de ocupare a mediului radio de pe punctul de acces. Un test de viteză măsoară debitul pe traseul ales. |
 
 **Decizie.** În exemplu, monitorul a înregistrat doar sensul cererilor. Notează lacuna de monitorizare și compară un eșantion bidirecțional autorizat cu aceeași tranzacție din jurnalul aplicației. Păstrează numai datele autorizate.
+
+## Laborator progresiv, etapa 26: instrumente de rețea
+
+Deschide [topologia comună](/network-plus-start/#laborator-progresiv-n10-009) într-o copie izolată a simulatorului. Salvează `26-before`.
+
+**Scop și sarcini.** Creează un dosar de dovezi cu ore în UTC. Notează adrese, vecini, rute, rezultate DNS, socketuri și teste de cale. Adaugă un flux autorizat și rezultatul dat pentru SRV1. Notează platforma, comanda, rezultatul așteptat, observația și interpretarea.
+
+### Defecțiune și remediere
+
+Configurează pe PC-A un gateway implicit greșit. Verifică separat legătura locală, ruta, DNS și serviciul. Restabilește gateway-ul, verifică serviciul și oprește capturarea.
+
+### Livrabil și criteriu de promovare
+
+Predă **`26-tool-transcript.txt`** cu scopul, nodurile, riscul, revenirea, dovezile inițiale, ale defectului și ale remedierii și confirmarea curățării. Susține diagnosticul prin teste limitate la laborator.
+
+[Etapa anterioară (în engleză)](https://simeononsecurity.com/network-plus/network-plus-course-asset-disposal-sanitization-network-security/) | [Etapa următoare](/network-plus/network-troubleshooting-methodology/)
+
+### Procedură repetabilă
+
+Rulează `ipconfig /all`, `arp -a`, `ping 10.10.30.10`, `tracert 198.51.100.1` și `nslookup app.lab.example` la consola PC-A din Packet Tracer. Folosește comenzile `show` de pe router și comutator din topologia comună. Înregistrează pachetele în **modul de simulare**. Linia furnizată `10.10.30.10 tcp/80 open http` descrie un serviciu observat. Pentru a confirma o vulnerabilitate trebuie examinate dovezi separate.
+
+### Referințe de examen
+
+- [Obiectivele examenului CompTIA Network+ N10-009](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [Obiectivele N10-009 în vigoare, versiunea 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+- [Nmap](https://nmap.org/book/man.html)

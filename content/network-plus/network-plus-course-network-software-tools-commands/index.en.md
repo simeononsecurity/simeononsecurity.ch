@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009: Network Tools"
+title: "CompTIA Network+ N10-009: Network Tools and Gateway Recovery"
 date: 2023-07-29
-lastmod: 2026-10-21
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Use scoped address, route, DNS, socket, scan, and packet tools against the course topology, then save expected output and diagnose one fault."
+description: "Record address, route, DNS, socket and packet evidence. Diagnose an incorrect gateway and prove service recovery for N10-009."
 genre: ["CompTIA Network+", "N10-009", "Networking", "Certification Course"]
 tags: ["CompTIA Network+", "N10-009", "Network Tools", "network lab", "network troubleshooting", "exam prep"]
 cover: "/img/cover/An_engaging_cartoon-style_illustration_showing_a_network_professional.webp"

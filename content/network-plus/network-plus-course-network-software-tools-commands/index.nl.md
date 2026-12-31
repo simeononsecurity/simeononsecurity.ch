@@ -1,9 +1,9 @@
 ---
-title: "Network Plus Cursus: Beheersing van Netwerksoftwaretools..."
+title: "CompTIA Network+ N10-009: Netwerkhulpmiddelen en herstel van de gateway"
 date: 2023-07-29
 toc: true
 draft: false
-description: Ontdek essentiële netwerksoftwaretools en commandoregelhulpmiddelen, leer hun gebruik en los problemen op als een professional met deze uitgebreide Network+ Certificeringsexamen cursus.
+description: "Leg adressen, buren, routes, DNS en padtests vast. Bewijs het herstel na een verkeerde gatewayinstelling."
 genre:
 - Netwerken
 - Netwerktools
@@ -48,7 +48,7 @@ tags:
 cover: /img/cover/An_engaging_cartoon-style_illustration_showing_a_network_professional.webp
 coverAlt: Een boeiende illustratie in cartoonstijl die een netwerkprofessional toont die vol vertrouwen verschillende tools en commando's gebruikt om een netwerk te troubleshooten.
 coverCaption: Versterk je vaardigheden in netwerktroubleshooting!
-lastmod: 2026-10-08
+lastmod: 2026-12-31
 ---
 
 #### [Klik hier om terug te keren naar de Network Plus cursuspagina](/network-plus-start)
@@ -175,3 +175,29 @@ De grafiek toont verzoeken zonder antwoorden. De dienstbeheerder meldt geslaagde
 | Is het draadloze kanaal bezet? | Een wifi-analyser toont netwerken in de buurt, kanalen en signaalsterkten. Vergelijk die met de tellers voor zendtijdgebruik op het toegangspunt. Een snelheidstest meet de doorvoersnelheid over het gekozen pad. |
 
 **Besluit.** In dit voorbeeld registreerde de monitor alleen de richting van de verzoeken. Noteer de meetlacune en vergelijk een goedgekeurde steekproef van beide richtingen met dezelfde transactie in het toepassingslogboek. Bewaar alleen toegestane gegevens.
+
+## Doorlopend practicum, stap 26: netwerkhulpmiddelen
+
+Open de [gedeelde topologie](/network-plus-start/#opbouwend-n10-009-lab) in een geïsoleerde kopie van de simulator. Sla `26-before` op.
+
+**Doel en taken.** Maak een bewijsmap met UTC-tijden. Leg adressen, buurcache, routes, DNS, sockets en padtests vast. Voeg een goedgekeurde gegevensstroom en de aangeleverde meting voor SRV1 toe. Noteer platform, opdracht, verwachting, waarneming en interpretatie.
+
+### Storing en herstel
+
+Stel op PC-A een verkeerde standaardgateway in. Controleer de lokale verbinding, de route, DNS en de dienst afzonderlijk. Herstel de gateway, test de dienst en stop de opname.
+
+### Inleveren en slaagcriterium
+
+Lever **`26-tool-transcript.txt`** in met doel, betrokken apparatuur, risico, terugdraaiplan, bewijs van beginsituatie, storing en herstel en bevestiging van opruimen. Onderbouw de diagnose met metingen binnen de afgesproken reikwijdte.
+
+[Vorige stap (Engels)](https://simeononsecurity.com/network-plus/network-plus-course-asset-disposal-sanitization-network-security/) | [Volgende stap](/network-plus/network-troubleshooting-methodology/)
+
+### Herhaalbare procedure
+
+Gebruik `ipconfig /all`, `arp -a`, `ping 10.10.30.10`, `tracert 198.51.100.1` en `nslookup app.lab.example` in de console op PC-A in Packet Tracer. Gebruik op router en switch de `show`-opdrachten uit de gedeelde topologie. Leg pakketten vast in **simulatiemodus**. De aangeleverde regel `10.10.30.10 tcp/80 open http` is een waarneming van een dienst. Voor bewijs van een kwetsbaarheid is afzonderlijk onderzoek nodig.
+
+### Examenbronnen
+
+- [Examendoelen CompTIA Network+ N10-009](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [Geldende N10-009-examendoelen, versie 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+- [Nmap](https://nmap.org/book/man.html)

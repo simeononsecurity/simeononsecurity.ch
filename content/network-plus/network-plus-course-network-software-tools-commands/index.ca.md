@@ -1,9 +1,9 @@
 ---
-title: "Curs Network Plus: Domina les Eines de Programari de Xarxa..."
+title: "CompTIA Network+ N10-009: Eines de xarxa i recuperació de la passarel·la"
 date: 2023-07-29
 toc: true
 draft: false
-description: Explora les eines essencials de programari de xarxa i utilitats de línia de comandes, aprèn el seu ús i resol problemes com un professional amb aquest curs complet per a la Certificació Network+.
+description: "Registra adreces, veïns, rutes, DNS i proves de camí. Demostra la recuperació després d’un error de passarel·la."
 genre:
 - Xarxes
 - Eines de Xarxa
@@ -48,7 +48,7 @@ tags:
 cover: /img/cover/An_engaging_cartoon-style_illustration_showing_a_network_professional.webp
 coverAlt: Una il·lustració atractiva en estil dibuixos animats que mostra un professional de xarxa utilitzant amb confiança diverses eines i comandes per resoldre problemes en una xarxa.
 coverCaption: Potencia les teves habilitats per resoldre problemes de xarxa!
-lastmod: 2026-10-08
+lastmod: 2026-12-31
 ---
 
 #### [Fes Clic Aquí per Tornar a la Pàgina del Curs Network Plus](/network-plus-start)
@@ -175,3 +175,29 @@ El gràfic mostra peticions sense respostes. El responsable del servei confirma 
 | El canal sense fil està ocupat? | Un analitzador Wi-Fi mostra les xarxes properes, els canals i els nivells de senyal. Compara les dades amb els comptadors de temps d’ocupació del medi del punt d’accés. Una prova de velocitat mesura el cabal al camí triat. |
 
 **Decisió.** A l’exemple, el monitor només ha registrat el sentit de les peticions. Documenta el buit de monitoratge i compara una mostra bidireccional autoritzada amb la mateixa transacció al registre de l’aplicació. Desa només les dades autoritzades.
+
+## Laboratori progressiu, etapa 26: eines de xarxa
+
+Obre la [topologia compartida](/network-plus-start/#laboratori-progressiu-n10-009) en una còpia aïllada del simulador. Desa `26-before`.
+
+**Objectiu i tasques.** Crea una carpeta de proves amb marques de temps UTC. Anota adreces, memòria cau de veïns, rutes, DNS, sòcols i proves de camí. Inclou un flux autoritzat i el resultat donat per a SRV1. Inclou plataforma, ordre, resultat esperat, resultat observat i interpretació.
+
+### Avaria i recuperació
+
+Posa a PC-A una passarel·la predeterminada incorrecta. Comprova separadament l’enllaç local, la ruta, el DNS i el servei. Recupera la passarel·la, prova el servei i atura la captura.
+
+### Lliurament i criteri de superació
+
+Lliura **`26-tool-transcript.txt`** amb l’objectiu, els nodes, el risc, la reversió, les proves abans, durant i després de l’avaria i la confirmació de neteja. Justifica el diagnòstic amb comprovacions acotades al laboratori.
+
+[Etapa anterior (en anglès)](https://simeononsecurity.com/network-plus/network-plus-course-asset-disposal-sanitization-network-security/) | [Etapa següent](/network-plus/network-troubleshooting-methodology/)
+
+### Procediment repetible
+
+Executa `ipconfig /all`, `arp -a`, `ping 10.10.30.10`, `tracert 198.51.100.1` i `nslookup app.lab.example` a la consola de PC-A de Packet Tracer. Empra les ordres `show` de la topologia compartida a l’encaminador i al commutador. Registra paquets en **mode de simulació**. La línia donada `10.10.30.10 tcp/80 open http` descriu un servei observat. Per confirmar una vulnerabilitat caldrien proves addicionals.
+
+### Referències principals
+
+- [Objectius de l’examen CompTIA Network+ N10-009](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [Objectius vigents del N10-009, versió 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+- [Nmap](https://nmap.org/book/man.html)

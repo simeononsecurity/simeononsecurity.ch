@@ -1,9 +1,9 @@
 ---
-title: "ネットワークプラスコース：ネットワークソフトウェアツールのマスター..."
+title: "CompTIA Network+ N10-009：ネットワークツールとゲートウェイの復旧"
 date: 2023-07-29
 toc: true
 draft: false
-description: 必須のネットワークソフトウェアツールとコマンドラインユーティリティを探求し、その使い方を学び、プロのようにトラブルシューティングするための包括的なNetwork+認定試験コースです。
+description: "アドレス、近隣、経路、DNS、経路試験を記録し、ゲートウェイ設定の修正後に復旧を確認します。"
 genre:
 - ネットワーキング
 - ネットワークツール
@@ -48,7 +48,7 @@ tags:
 cover: /img/cover/An_engaging_cartoon-style_illustration_showing_a_network_professional.webp
 coverAlt: ネットワークの専門家が自信を持ってさまざまなツールやコマンドを使い、ネットワークのトラブルシューティングを行っている様子を描いた魅力的な漫画風イラスト。
 coverCaption: ネットワークトラブルシューティングスキルを強化しよう！
-lastmod: 2026-10-08
+lastmod: 2026-12-31
 ---
 
 #### [ネットワークプラスコースページに戻るにはこちらをクリック](/network-plus-start)
@@ -175,3 +175,29 @@ LLDP はメーカーに依存しない IEEE のリンク層検出プロトコル
 | 無線チャネルは混雑しているか。 | Wi-Fi アナライザーで周辺のネットワーク、チャネル、信号強度を調べ、アクセスポイントの電波使用時間カウンターと比較します。速度テストは選んだ経路の実効速度を測ります。 |
 
 **判断。** この例では要求方向しか記録していません。監視の抜けを記録し、許可された双方向の標本をアプリケーションログの同じ取引と照合します。保存するデータは許可範囲に限定してください。
+
+## 段階別ラボ26：ネットワークツール
+
+シミュレーターの分離されたコピーで[共通トポロジー](/network-plus-start/#段階的なn10-009ラボ)を開きます。 `26-before` を保存します。
+
+**目的と作業。** UTC時刻を付けた証拠用フォルダーを作成します。アドレス、近隣キャッシュ、経路、DNS、ソケット、経路試験を記録します。承認済み通信フローとSRV1の提供データを添えます。プラットフォーム、コマンド、期待値、観測値、解釈を記載します。
+
+### 障害の再現と復旧
+
+PC-Aに誤ったデフォルトゲートウェイを設定します。ローカルリンク、経路、DNS、サービスを個別に確認します。ゲートウェイを元に戻し、サービスを再試験してキャプチャを終了します。
+
+### 提出物と合格基準
+
+**`26-tool-transcript.txt`** に目的、影響機器、リスク、切り戻し、変更前、障害時、復旧後の証拠と片付けを記録します。ラボで許可された検査の結果を根拠に診断を説明します。
+
+[前の段階（英語）](https://simeononsecurity.com/network-plus/network-plus-course-asset-disposal-sanitization-network-security/) | [次の段階](/network-plus/network-troubleshooting-methodology/)
+
+### 再現手順
+
+Packet TracerのPC-Aのコマンドプロンプトで `ipconfig /all`、`arp -a`、`ping 10.10.30.10`、`tracert 198.51.100.1`、`nslookup app.lab.example` を実行します。ルーターとスイッチには共通トポロジーの `show` コマンドを使います。**シミュレーションモード**でパケットを記録します。提供された `10.10.30.10 tcp/80 open http` は観測されたサービスを示します。脆弱性の確認には別の証拠が必要です。
+
+### 試験資料
+
+- [CompTIA Network+ N10-009試験目標](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [現行N10-009試験目標、バージョン6.0（PDF）](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+- [Nmap](https://nmap.org/book/man.html)

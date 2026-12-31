@@ -1,9 +1,9 @@
 ---
-title: "Curso Network Plus: Dominando las Herramientas de Software de Red..."
+title: "CompTIA Network+ N10-009: Herramientas de red y recuperación de la puerta de enlace"
 date: 2023-07-29
 toc: true
 draft: false
-description: Explora las herramientas esenciales de software de red y utilidades de línea de comandos, aprende su uso y soluciona problemas como un profesional con este curso completo para el Examen de Certificación Network+.
+description: "Registra direcciones, vecinos, rutas, DNS y pruebas del camino. Demuestra la recuperación tras corregir una puerta de enlace."
 genre:
 - Redes
 - Herramientas de Red
@@ -48,7 +48,7 @@ tags:
 cover: /img/cover/An_engaging_cartoon-style_illustration_showing_a_network_professional.webp
 coverAlt: Una ilustración atractiva en estilo caricatura que muestra a un profesional de redes usando con confianza varias herramientas y comandos para solucionar problemas de una red.
 coverCaption: ¡Potencia tus habilidades para solucionar problemas de red!
-lastmod: 2026-10-08
+lastmod: 2026-12-31
 ---
 
 #### [Haz Clic Aquí para Volver a la Página del Curso Network Plus](/network-plus-start)
@@ -175,3 +175,29 @@ El gráfico muestra solicitudes sin respuestas, aunque el responsable del servic
 | ¿Está ocupado el canal inalámbrico? | Un analizador Wi-Fi muestra redes cercanas, canales y niveles de señal. Compáralos con los contadores de tiempo de uso del medio del punto de acceso. Una prueba de velocidad mide el rendimiento de la ruta elegida. |
 
 **Decisión.** En este ejemplo solo se registró el sentido de las solicitudes. Documenta la laguna de supervisión y compara una muestra bidireccional autorizada con la misma transacción del registro de la aplicación. Conserva solo los datos autorizados.
+
+## Laboratorio progresivo, etapa 26: herramientas de red
+
+Abre la [topología compartida](/network-plus-start/#laboratorio-progresivo-n10-009) en una copia aislada del simulador. Guarda `26-before`.
+
+**Objetivo y tareas.** Crea una carpeta de evidencias con hora UTC. Registra direcciones, caché de vecinos, rutas, DNS, sockets y pruebas del camino. Añade un flujo autorizado y el resultado facilitado sobre SRV1. Anota plataforma, comando, resultado esperado, resultado observado e interpretación.
+
+### Fallo y recuperación
+
+Configura una puerta de enlace incorrecta en PC-A. Verifica por separado enlace local, ruta, DNS y servicio. Restaura la puerta de enlace, prueba el servicio y detén la captura.
+
+### Entrega y criterio de aprobación
+
+Entrega **`26-tool-transcript.txt`** con propósito, nodos, riesgo, reversión, evidencia inicial, de fallo y de recuperación y confirmación de limpieza. Justifica el diagnóstico con pruebas limitadas al ámbito del laboratorio.
+
+[Etapa anterior (en inglés)](https://simeononsecurity.com/network-plus/network-plus-course-asset-disposal-sanitization-network-security/) | [Etapa siguiente](/network-plus/network-troubleshooting-methodology/)
+
+### Procedimiento repetible
+
+Ejecuta `ipconfig /all`, `arp -a`, `ping 10.10.30.10`, `tracert 198.51.100.1` y `nslookup app.lab.example` en la consola de PC-A en Packet Tracer. Usa los comandos `show` de la topología compartida en el router y el conmutador. Registra los paquetes en el **modo de simulación**. La fila facilitada `10.10.30.10 tcp/80 open http` describe un servicio observado. Para acreditar una vulnerabilidad harían falta pruebas adicionales.
+
+### Referencias del examen
+
+- [Objetivos del examen CompTIA Network+ N10-009](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [Objetivos vigentes del N10-009, versión 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+- [Nmap](https://nmap.org/book/man.html)

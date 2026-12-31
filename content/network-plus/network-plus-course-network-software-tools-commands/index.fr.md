@@ -1,9 +1,9 @@
 ---
-title: "Cours Network Plus : Maîtriser les outils logiciels réseau..."
+title: "CompTIA Network+ N10-009 : Outils réseau et rétablissement de la passerelle"
 date: 2023-07-29
 toc: true
 draft: false
-description: Explorez les outils logiciels réseau essentiels et les utilitaires en ligne de commande, apprenez leur utilisation et dépannez comme un pro grâce à ce cours complet pour la certification Network+.
+description: "Relevez adresses, voisins, routes, DNS et essais de chemin. Prouvez le rétablissement après une erreur de passerelle."
 genre:
 - Réseautage
 - Outils réseau
@@ -48,7 +48,7 @@ tags:
 cover: /img/cover/An_engaging_cartoon-style_illustration_showing_a_network_professional.webp
 coverAlt: Une illustration engageante de style dessin animé montrant un professionnel réseau utilisant avec confiance divers outils et commandes pour dépanner un réseau.
 coverCaption: Renforcez vos compétences en dépannage réseau !
-lastmod: 2026-10-08
+lastmod: 2026-12-31
 ---
 
 #### [Cliquez ici pour revenir à la page du cours Network Plus](/network-plus-start)
@@ -175,3 +175,29 @@ Le graphique montre des requêtes sans réponse. Le responsable du service confi
 | Le canal sans fil est-il occupé ? | Un analyseur Wi-Fi affiche les réseaux proches, les canaux et les niveaux de signal. Comparez ces données aux compteurs de temps d’occupation radio du point d’accès. Un test de vitesse mesure le débit sur le trajet choisi. |
 
 **Décision.** Dans cet exemple, la sonde a enregistré uniquement le sens des requêtes. Signalez la lacune de supervision, puis comparez un échantillon bidirectionnel autorisé à la même transaction dans le journal applicatif. Ne conservez que les données autorisées.
+
+## Atelier progressif, étape 26 : outils réseau
+
+Ouvrez la [topologie commune](/network-plus-start/#laboratoire-progressif-n10-009) dans une copie isolée du simulateur. Enregistrez `26-before`.
+
+**Objectif et tâches.** Créez un dossier de preuves horodatées en UTC. Relevez les adresses, le cache des voisins, les routes, les réponses DNS, les sockets et les tests de chemin. Ajoutez un flux autorisé et le résultat fourni pour SRV1. Notez la plateforme, la commande, le résultat attendu, celui observé et votre interprétation.
+
+### Panne et rétablissement
+
+Indiquez une mauvaise passerelle par défaut à PC-A. Vérifiez séparément la liaison locale, le chemin, le DNS et le service. Corrigez la passerelle, retestez le service et arrêtez la capture.
+
+### Travail à remettre et critère de réussite
+
+Remettez **`26-tool-transcript.txt`** avec l’objectif, les nœuds, le risque, le retour arrière, les preuves avant, pendant et après l’incident et la confirmation du nettoyage. Étayez le diagnostic avec des vérifications limitées au laboratoire.
+
+[Étape précédente (en anglais)](https://simeononsecurity.com/network-plus/network-plus-course-asset-disposal-sanitization-network-security/) | [Étape suivante](/network-plus/network-troubleshooting-methodology/)
+
+### Procédure reproductible
+
+Exécutez `ipconfig /all`, `arp -a`, `ping 10.10.30.10`, `tracert 198.51.100.1` et `nslookup app.lab.example` dans la console de PC-A sous Packet Tracer. Utilisez les commandes `show` de la topologie commune sur le routeur et le commutateur. Relevez les paquets en **mode simulation**. La ligne fournie `10.10.30.10 tcp/80 open http` décrit un service observé. La démonstration d’une vulnérabilité demande des preuves distinctes.
+
+### Références de l’examen
+
+- [Objectifs de l’examen CompTIA Network+ N10-009](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [Objectifs en vigueur du N10-009, version 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+- [Nmap](https://nmap.org/book/man.html)

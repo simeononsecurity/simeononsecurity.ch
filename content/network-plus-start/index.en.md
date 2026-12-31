@@ -257,7 +257,7 @@ For current topic labels, use the [N10-009 version 6.0 PDF](https://lecbyo.files
 - Troubleshooting common cable issues: Attenuation, interference, incorrect pinout, bad ports, open/short, and more
 - Essential tools for cable troubleshooting: Cable crimper, punchdown tool, tone generator, cable tester, and more
 
-### [Network Software Tools and Commands](/network-plus/network-plus-course-network-software-tools-commands/)
+### [Network Tools and Gateway Recovery](/network-plus/network-plus-course-network-software-tools-commands/) {#network-software-tools-and-commands}
 - Exploring essential network software tools: WiFi analyzer, protocol analyzer, bandwidth speed tester, and more
 - Understanding command line tools: ping, ipconfig/ifconfig/ip, nslookup/dig, traceroute/tracert, and more
 - Basic network platform commands for troubleshooting: show interface, show config, show route, and more

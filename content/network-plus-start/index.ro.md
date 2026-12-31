@@ -257,7 +257,7 @@ Consultă [N10-009, versiunea 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com
 - Depanarea problemelor comune de cablare: atenuare, interferență, pinout incorect, porturi defecte, circuit deschis sau scurt și altele
 - Instrumente esențiale pentru depanarea cablurilor: clește de sertizat, instrument de impact, generator de ton, tester de cabluri și altele
 
-### [Instrumente software și comenzi de rețea](/network-plus/network-plus-course-network-software-tools-commands/)
+### [Instrumente de rețea și restabilirea gateway-ului](/network-plus/network-plus-course-network-software-tools-commands/) {#instrumente-software-și-comenzi-de-rețea}
 - Explorarea instrumentelor software esențiale de rețea: analizor WiFi, analizor de protocol, tester de viteză a lățimii de bandă și altele
 - Înțelegerea instrumentelor din linia de comandă: ping, ipconfig/ifconfig/ip, nslookup/dig, traceroute/tracert și altele
 - Comenzi de bază ale platformelor de rețea pentru depanare: show interface, show config, show route și altele

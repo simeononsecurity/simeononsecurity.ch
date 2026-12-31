@@ -257,7 +257,7 @@ coverCaption: "ネットワーキングのキャリアを後押しする"
 - 一般的なケーブル問題のトラブルシューティング: 減衰、干渉、誤ったピン配列、不良ポート、オープン・ショートなど
 - ケーブルのトラブルシューティングに必要なツール: ケーブル圧着工具、パンチダウンツール、トーンジェネレーター、ケーブルテスターなど
 
-### [ネットワークソフトウェアツールとコマンド](/network-plus/network-plus-course-network-software-tools-commands/)
+### [ネットワークツールとゲートウェイの復旧](/network-plus/network-plus-course-network-software-tools-commands/) {#ネットワークソフトウェアツールとコマンド}
 - 必須のネットワークソフトウェアツールの検討: WiFiアナライザー、プロトコルアナライザー、帯域速度テスターなど
 - コマンドラインツールの理解: ping、ipconfig/ifconfig/ip、nslookup/dig、traceroute/tracertなど
 - トラブルシューティング向けの基本的なネットワークプラットフォームコマンド: show interface、show config、show routeなど

@@ -1,9 +1,9 @@
 ---
-title: "Network Plus Kurs: Beherrschung von Netzwerk-Software-Tools..."
+title: "CompTIA Network+ N10-009: Netzwerkwerkzeuge und Gateway-Wiederherstellung"
 date: 2023-07-29
 toc: true
 draft: false
-description: Entdecken Sie wesentliche Netzwerk-Software-Tools und Kommandozeilen-Dienstprogramme, lernen Sie deren Anwendung und beheben Sie Probleme wie ein Profi mit diesem umfassenden Network+ Zertifizierungsprüfungskurs.
+description: "Erfassen Sie Adressen, Nachbarn, Routen, DNS und Pfaddaten und belegen Sie die Wiederherstellung eines falschen Gateways."
 genre:
 - Netzwerke
 - Netzwerk-Tools
@@ -48,7 +48,7 @@ tags:
 cover: /img/cover/An_engaging_cartoon-style_illustration_showing_a_network_professional.webp
 coverAlt: Eine ansprechende Illustration im Cartoon-Stil zeigt einen Netzwerkprofi, der selbstbewusst verschiedene Tools und Befehle verwendet, um ein Netzwerk zu beheben.
 coverCaption: Stärken Sie Ihre Fähigkeiten zur Netzwerk-Fehlerbehebung!
-lastmod: 2026-10-08
+lastmod: 2026-12-31
 ---
 
 #### [Hier klicken, um zur Network Plus Kursseite zurückzukehren](/network-plus-start)
@@ -175,3 +175,29 @@ Die Überwachungsgrafik zeigt Anfragen ohne Antworten. Der Dienstverantwortliche
 | Ist der Funkkanal belegt? | Ein WLAN-Analysator zeigt benachbarte Netze, Kanäle und Signalpegel. Vergleichen Sie diese mit den Zählern zur Funkzeitbelegung am Zugangspunkt. Ein Geschwindigkeitstest misst den Durchsatz auf dem gewählten Pfad. |
 
 **Entscheidung.** Im Beispiel erfasste die Überwachung nur die Anfragerichtung. Dokumentieren Sie die Messlücke und vergleichen Sie eine genehmigte bidirektionale Stichprobe mit derselben Transaktion im Anwendungsprotokoll. Speichern Sie nur genehmigte Daten.
+
+## Aufbauendes Labor, Station 26: Netzwerkwerkzeuge
+
+Öffnen Sie die [gemeinsame Topologie](/network-plus-start/#aufbauendes-n10-009-labor) in einer isolierten Simulatorkopie. Speichern Sie `26-before`.
+
+**Ziel und Aufgaben.** Legen Sie einen Nachweisordner mit UTC-Zeitangaben an. Erfassen Sie Adressen, Nachbarcache, Routen, DNS, Sockets und Pfadtests. Ergänzen Sie einen genehmigten Datenfluss und den vorgegebenen Befund zu SRV1. Notieren Sie Plattform, Befehl, Soll, Ist und Interpretation.
+
+### Fehler und Wiederherstellung
+
+Tragen Sie auf PC-A ein falsches Standardgateway ein. Prüfen Sie den lokalen Link, die Route, DNS und den Dienst getrennt. Korrigieren Sie das Gateway, testen Sie den Dienst erneut und beenden Sie den Mitschnitt.
+
+### Abgabe und Bestehensgrenze
+
+Reichen Sie **`26-tool-transcript.txt`** mit Ziel, Knoten, Risiko, Rücknahme, Ausgangszustand, Fehler, Wiederherstellung und Bereinigung ein. Belegen Sie die Diagnose mit zulässigen Prüfungen und gespeicherten Ergebnissen.
+
+[Vorherige Station (auf Englisch)](https://simeononsecurity.com/network-plus/network-plus-course-asset-disposal-sanitization-network-security/) | [Nächste Station](/network-plus/network-troubleshooting-methodology/)
+
+### Wiederholbarer Ablauf
+
+Führen Sie in der Packet-Tracer-Eingabeaufforderung `ipconfig /all`, `arp -a`, `ping 10.10.30.10`, `tracert 198.51.100.1` und `nslookup app.lab.example` aus. Verwenden Sie für Router und Switch die `show`-Befehle der gemeinsamen Topologie. Nutzen Sie den **Simulationsmodus** für den Paketnachweis. Der Befund `10.10.30.10 tcp/80 open http` beschreibt den beobachteten Dienst. Für eine Schwachstellenfeststellung wären zusätzliche geprüfte Nachweise nötig.
+
+### Prüfungsunterlagen
+
+- [Prüfungsziele für CompTIA Network+ N10-009](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [Aktuelle Prüfungsziele für N10-009, Version 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+- [Nmap](https://nmap.org/book/man.html)

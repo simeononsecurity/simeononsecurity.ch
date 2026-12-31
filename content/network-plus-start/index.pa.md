@@ -257,7 +257,7 @@ coverCaption: "ਆਪਣੇ ਨੈੱਟਵਰਕਿੰਗ ਕਰੀਅਰ ਨ�
 - ਆਮ ਕੇਬਲ ਸਮੱਸਿਆਵਾਂ ਦਾ ਨਿਪਟਾਰਾ: ਐਟੈਨਿਊਏਸ਼ਨ, ਰੁਕਾਵਟ, ਗਲਤ ਪਿਨਆਊਟ, ਖਰਾਬ ਪੋਰਟ, ਓਪਨ/ਸ਼ਾਰਟ ਅਤੇ ਹੋਰ
 - ਕੇਬਲ ਟਰਬਲਸ਼ੂਟਿੰਗ ਲਈ ਜ਼ਰੂਰੀ ਸੰਦ: ਕੇਬਲ ਕ੍ਰਿੰਪਰ, ਪੰਚਡਾਊਨ ਸੰਦ, ਟੋਨ ਜਨਰੇਟਰ, ਕੇਬਲ ਟੈਸਟਰ ਅਤੇ ਹੋਰ
 
-### [ਨੈੱਟਵਰਕ ਸੌਫਟਵੇਅਰ ਸੰਦ ਅਤੇ ਕਮਾਂਡਾਂ](/network-plus/network-plus-course-network-software-tools-commands/)
+### [ਨੈੱਟਵਰਕ ਟੂਲ ਅਤੇ ਗੇਟਵੇ ਦੀ ਬਹਾਲੀ](/network-plus/network-plus-course-network-software-tools-commands/) {#ਨਟਵਰਕ-ਸਫਟਵਅਰ-ਸਦ-ਅਤ-ਕਮਡ}
 - ਜ਼ਰੂਰੀ ਨੈੱਟਵਰਕ ਸੌਫਟਵੇਅਰ ਸੰਦਾਂ ਦੀ ਖੋਜ: WiFi ਵਿਸ਼ਲੇਸ਼ਕ, ਪ੍ਰੋਟੋਕੋਲ ਵਿਸ਼ਲੇਸ਼ਕ, ਬੈਂਡਵਿਡਥ ਸਪੀਡ ਟੈਸਟਰ ਅਤੇ ਹੋਰ
 - ਕਮਾਂਡ ਲਾਈਨ ਸੰਦ ਸਮਝਣਾ: ping, ipconfig/ifconfig/ip, nslookup/dig, traceroute/tracert ਅਤੇ ਹੋਰ
 - ਟਰਬਲਸ਼ੂਟਿੰਗ ਲਈ ਬੁਨਿਆਦੀ ਨੈੱਟਵਰਕ ਪਲੇਟਫਾਰਮ ਕਮਾਂਡ: show interface, show config, show route ਅਤੇ ਹੋਰ

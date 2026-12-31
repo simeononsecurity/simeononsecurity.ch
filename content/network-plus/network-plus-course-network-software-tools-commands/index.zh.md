@@ -1,9 +1,9 @@
 ---
-title: "网络+课程：掌握网络软件工具..."
+title: "CompTIA Network+ N10-009：网络工具与网关恢复"
 date: 2023-07-29
 toc: true
 draft: false
-description: 探索必备的网络软件工具和命令行实用程序，学习它们的使用方法，并通过这门全面的Network+认证考试课程像专家一样进行故障排除。
+description: "记录地址、邻居、路由、DNS 与路径测试，提供纠正错误网关设置后恢复服务的证据。"
 genre:
 - 网络技术
 - 网络工具
@@ -48,7 +48,7 @@ tags:
 cover: /img/cover/An_engaging_cartoon-style_illustration_showing_a_network_professional.webp
 coverAlt: 一幅生动的卡通风格插图，展示一位网络专业人员自信地使用各种工具和命令来排查网络故障。
 coverCaption: 提升您的网络故障排除技能！
-lastmod: 2026-10-08
+lastmod: 2026-12-31
 ---
 
 #### [点击这里返回网络+课程页面](/network-plus-start)
@@ -175,3 +175,29 @@ LLDP 是 IEEE 制定的、与厂商无关的链路层发现协议。CDP 是 Cisc
 | 无线信道是否繁忙？ | Wi-Fi 分析仪显示附近的网络、信道和信号强度。请与接入点的空口占用时间计数器对照。测速工具测量所选路径的吞吐量。 |
 
 **判断。** 本例中的监控设备只记录了请求方向。记下监控缺口，再将获准的双向样本与应用日志中的同一笔事务对照。只保留授权范围内的样本数据。
+
+## 递进实验第 26 站：网络工具
+
+在隔离的模拟器副本中打开[共享拓扑](/network-plus-start/#渐进式-n10-009-实验)。保存 `26-before`。
+
+**目标与任务。** 建立使用 UTC 时间的证据文件夹。记录地址、邻居缓存、路由、DNS、套接字和路径测试。加入一个获准的流量样本与给定的 SRV1 结果。写明平台、命令、预期结果、观察结果与解释。
+
+### 故障与恢复
+
+为 PC-A 设置错误的默认网关。分别检查本地链路、路由、DNS 和服务。恢复网关，重新测试服务，然后停止捕获。
+
+### 交付要求与通过标准
+
+提交 **`26-tool-transcript.txt`**，包括目标、节点、风险、回滚、变更前证据、故障证据、恢复证据和清理结果。用实验范围内的检查结果说明诊断。
+
+[上一站（英语）](https://simeononsecurity.com/network-plus/network-plus-course-asset-disposal-sanitization-network-security/) | [下一站](/network-plus/network-troubleshooting-methodology/)
+
+### 可复现步骤
+
+在 Packet Tracer 的 PC-A 命令提示符中运行 `ipconfig /all`、`arp -a`、`ping 10.10.30.10`、`tracert 198.51.100.1` 和 `nslookup app.lab.example`。在路由器和交换机上使用共享拓扑中的 `show` 命令。在**模拟模式**下记录数据包。给定的 `10.10.30.10 tcp/80 open http` 描述观察到的服务。确认漏洞还需要独立的证据。
+
+### 考试参考
+
+- [CompTIA Network+ N10-009 考试目标](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [现行 N10-009 考试目标第 6.0 版（PDF）](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+- [Nmap](https://nmap.org/book/man.html)

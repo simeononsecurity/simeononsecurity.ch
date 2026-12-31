@@ -1,9 +1,9 @@
 ---
-title: "Corso Network Plus: Padroneggiare gli Strumenti Software di Rete..."
+title: "CompTIA Network+ N10-009: Strumenti di rete e ripristino del gateway"
 date: 2023-07-29
 toc: true
 draft: false
-description: Esplora gli strumenti software essenziali per la rete e le utility da riga di comando, impara il loro utilizzo e risolvi i problemi come un professionista con questo corso completo per la Certificazione Network+.
+description: "Registra indirizzi, vicini, rotte, DNS e prove di percorso. Dimostra il ripristino dopo un errore del gateway."
 genre:
 - Reti
 - Strumenti di Rete
@@ -48,7 +48,7 @@ tags:
 cover: /img/cover/An_engaging_cartoon-style_illustration_showing_a_network_professional.webp
 coverAlt: Un'illustrazione in stile cartone animato che mostra un professionista di rete che utilizza con sicurezza vari strumenti e comandi per risolvere problemi di rete.
 coverCaption: Potenzia le Tue Competenze di Risoluzione dei Problemi di Rete!
-lastmod: 2026-10-08
+lastmod: 2026-12-31
 ---
 
 #### [Clicca Qui per Tornare alla Pagina del Corso Network Plus](/network-plus-start)
@@ -175,3 +175,29 @@ Il grafico mostra richieste senza risposte. Il responsabile del servizio conferm
 | Il canale radio è occupato? | Un analizzatore Wi-Fi mostra reti vicine, canali e livelli di segnale. Confrontali con i contatori del tempo di occupazione radio del punto di accesso. Un test di velocità misura il flusso effettivo sul percorso scelto. |
 
 **Decisione.** Nell’esempio il monitor ha registrato solo la direzione delle richieste. Documenta la lacuna nel monitoraggio, poi confronta un campione bidirezionale autorizzato con la stessa transazione nel registro applicativo. Conserva solo i dati autorizzati.
+
+## Laboratorio progressivo, tappa 26: strumenti di rete
+
+Apri la [topologia condivisa](/network-plus-start/#laboratorio-progressivo-n10-009) in una copia isolata del simulatore. Salva `26-before`.
+
+**Scopo e attività.** Crea una cartella per le prove con orari UTC. Registra indirizzi, cache dei vicini, rotte, DNS, socket e prove del percorso. Aggiungi un flusso autorizzato e il dato fornito per SRV1. Indica piattaforma, comando, risultato previsto, osservazione e interpretazione.
+
+### Guasto e ripristino
+
+Imposta un gateway predefinito errato su PC-A. Verifica separatamente collegamento locale, percorso, DNS e servizio. Ripristina il gateway, controlla il servizio e interrompi la cattura.
+
+### Consegna e criterio di superamento
+
+Consegna **`26-tool-transcript.txt`** con scopo, nodi, rischio, rollback, prove iniziali, di guasto e di ripristino e conferma della pulizia. Dimostra la diagnosi con i controlli previsti per il laboratorio.
+
+[Tappa precedente (in inglese)](https://simeononsecurity.com/network-plus/network-plus-course-asset-disposal-sanitization-network-security/) | [Tappa successiva](/network-plus/network-troubleshooting-methodology/)
+
+### Procedura ripetibile
+
+Esegui `ipconfig /all`, `arp -a`, `ping 10.10.30.10`, `tracert 198.51.100.1` e `nslookup app.lab.example` nella console di PC-A in Packet Tracer. Usa i comandi `show` della topologia su router e switch. Registra i pacchetti in **modalità simulazione**. Il dato fornito `10.10.30.10 tcp/80 open http` identifica il servizio osservato. Per dimostrare la presenza di una vulnerabilità servono prove distinte.
+
+### Riferimenti per l’esame
+
+- [Obiettivi dell’esame CompTIA Network+ N10-009](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [Obiettivi N10-009 in vigore, versione 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+- [Nmap](https://nmap.org/book/man.html)

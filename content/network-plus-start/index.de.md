@@ -257,7 +257,7 @@ Die aktuellen Themenbezeichnungen stehen im Dokument [N10-009, Version 6.0 (PDF)
 - Häufige Kabelprobleme beheben: Dämpfung, Störungen, falsche Pinbelegung, defekte Ports, offene und kurzgeschlossene Adern und mehr
 - Wichtige Werkzeuge zur Kabeldiagnose: Crimpzange, Auflegewerkzeug, Tongenerator, Kabeltester und mehr
 
-### [Netzwerk-Softwarewerkzeuge und Befehle](/network-plus/network-plus-course-network-software-tools-commands/)
+### [Netzwerkwerkzeuge und Gateway-Wiederherstellung](/network-plus/network-plus-course-network-software-tools-commands/) {#netzwerk-softwarewerkzeuge-und-befehle}
 - Wichtige Netzwerk-Softwarewerkzeuge erkunden: WLAN-Analysator, Protokollanalysator, Bandbreitentester und mehr
 - Kommandozeilenwerkzeuge verstehen: ping, ipconfig/ifconfig/ip, nslookup/dig, traceroute/tracert und mehr
 - Grundlegende Plattformbefehle zur Fehlerbehebung: show interface, show config, show route und mehr

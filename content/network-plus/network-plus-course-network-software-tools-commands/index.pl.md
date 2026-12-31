@@ -1,9 +1,9 @@
 ---
-title: "Kurs Network Plus: Opanowanie narzędzi programowych sieci..."
+title: "CompTIA Network+ N10-009: Narzędzia sieciowe i przywracanie bramy"
 date: 2023-07-29
 toc: true
 draft: false
-description: Poznaj niezbędne narzędzia programowe sieci i narzędzia wiersza poleceń, naucz się ich używać i diagnozuj problemy jak profesjonalista dzięki temu kompleksowemu kursowi do egzaminu certyfikacyjnego Network+.
+description: "Zapisz adresy, sąsiadów, trasy, DNS i próby połączeń. Potwierdź przywrócenie usługi po błędzie ustawienia bramy."
 genre:
 - Sieci komputerowe
 - Narzędzia sieciowe
@@ -48,7 +48,7 @@ tags:
 cover: /img/cover/An_engaging_cartoon-style_illustration_showing_a_network_professional.webp
 coverAlt: Atrakcyjna ilustracja w stylu kreskówkowym przedstawiająca specjalistę sieciowego pewnie korzystającego z różnych narzędzi i poleceń do diagnozowania sieci.
 coverCaption: Wzmocnij swoje umiejętności rozwiązywania problemów sieciowych!
-lastmod: 2026-10-08
+lastmod: 2026-12-31
 ---
 
 #### [Kliknij tutaj, aby wrócić do strony kursu Network Plus](/network-plus-start)
@@ -175,3 +175,29 @@ Wykres pokazuje żądania bez odpowiedzi. Opiekun usługi potwierdza udane trans
 | Czy kanał radiowy jest zajęty? | Analizator Wi-Fi pokazuje pobliskie sieci, kanały i poziomy sygnału. Porównaj je z licznikami czasu zajęcia kanału w punkcie dostępowym. Test prędkości mierzy przepływność na wybranej trasie. |
 
 **Decyzja.** W przykładzie monitor rejestrował tylko kierunek żądań. Odnotuj lukę w monitoringu i porównaj zatwierdzoną próbkę z obu kierunków z tą samą transakcją w dzienniku aplikacji. Zachowaj wyłącznie dozwolone dane.
+
+## Laboratorium etapowe, etap 26: narzędzia sieciowe
+
+Otwórz [wspólną topologię](/network-plus-start/#stopniowe-laboratorium-n10-009) w odizolowanej kopii symulatora. Zapisz `26-before`.
+
+**Cel i zadania.** Utwórz folder dowodów ze znacznikami UTC. Zapisz adresy, wpisy sąsiadów, trasy, wyniki DNS, gniazda i próby połączeń. Dodaj dozwolony przepływ i przykładowy wynik dla SRV1. Zapisz platformę, polecenie, oczekiwany i zaobserwowany wynik oraz interpretację.
+
+### Awaria i przywrócenie działania
+
+Ustaw błędną bramę domyślną na PC-A. Sprawdź osobno łącze lokalne, trasę, DNS i usługę. Przywróć poprawną bramę, sprawdź usługę i zakończ przechwytywanie.
+
+### Wynik do oddania i warunek zaliczenia
+
+Oddaj **`26-tool-transcript.txt`** z celem, węzłami, ryzykiem, planem wycofania, dowodami stanu początkowego, awarii i naprawy oraz potwierdzeniem uporządkowania. Uzasadnij diagnozę dowodami z zakresu ćwiczenia.
+
+[Poprzedni etap (po angielsku)](https://simeononsecurity.com/network-plus/network-plus-course-asset-disposal-sanitization-network-security/) | [Następny etap](/network-plus/network-troubleshooting-methodology/)
+
+### Powtarzalna procedura
+
+Uruchom `ipconfig /all`, `arp -a`, `ping 10.10.30.10`, `tracert 198.51.100.1` i `nslookup app.lab.example` w konsoli PC-A w Packet Tracer. Na routerze i przełączniku użyj poleceń `show` ze wspólnej topologii. Zapisz pakiety w **trybie symulacji**. Przykładowy wiersz `10.10.30.10 tcp/80 open http` przedstawia zaobserwowaną usługę. Wykazanie podatności wymaga osobnych dowodów.
+
+### Dokumenty egzaminacyjne
+
+- [Cele egzaminu CompTIA Network+ N10-009](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [Aktualne cele N10-009, wersja 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+- [Nmap](https://nmap.org/book/man.html)
