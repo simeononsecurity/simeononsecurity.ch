@@ -325,6 +325,20 @@ For an online service aimed at children, ask counsel to check whether the servic
 
 For actor capability in objective 1.4, distinguish a public claim about a weakness from independent evidence of a working exploit linked to a specific actor. Record the source, confidence and affected technology. Use the assessment to prioritize patching and protective monitoring. Avoid attributing a local incident from a public claim alone.
 
+## Reconcile a remote journal before replay
+
+**Integrity risk (1.2).** In a recovery exercise, the primary system sends each committed payment to a **remote journal**. The test restore posts one ledger entry per journal row. A protected settlement report lists three payments. The recovery team sees three entries in the journal and matching totals.
+
+| Payment ID | Settlement report | Remote journal |
+|---|---:|---:|
+| A | $40 | $40 |
+| B | $60 | $60 twice |
+| C | $60 | Missing |
+
+*Should the payment owner approve replay?* **Hold the batch.** Both totals reach $160. Replaying all three entries would record B twice and omit C. Removing the duplicate alone leaves only $100.
+
+Check the replication logs for interruptions and retries. Review access records for possible interference before assigning a cause. Preserve the journal and reconstruct a separate test copy from approved records. Require one entry per committed ID, the correct recipient and amount for each payment, and a matching settlement total before the owner approves release.
+
 ## Next Steps
 
 With governance, risk, and compliance established, move to [Security Architecture](/casp-plus/security-architecture/) to design resilient systems that serve the risk strategy. Then continue to [Security Engineering](/casp-plus/security-engineering/) to implement those designs. When you have covered all four domains, test your readiness with the [CompTIA SecurityX Practice Test](/casp-plus-practice-test/) and review [tips for passing CompTIA exams](/articles/tips-and-tricks-for-passing-comptia-exams/).

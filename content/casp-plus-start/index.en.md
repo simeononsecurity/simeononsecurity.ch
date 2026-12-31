@@ -1,10 +1,10 @@
 ---
-title: "CompTIA SecurityX CAS-005 Course and Objective Review"
+title: "CompTIA SecurityX CAS-005 Course and Control Cases"
 date: 2025-01-01
 lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Study four SecurityX CAS-005 domains with worked control and recovery cases and a 23-objective review."
+description: "Review all 23 SecurityX CAS-005 objectives. Reconcile recovery records, verify cloud sharing policies, and check event counts before triage."
 genre: ["CompTIA SecurityX Course", "CASP+ Certification", "Security Architecture", "Security Engineering", "Governance Risk Compliance", "CompTIA Certification", "Enterprise Security", "Advanced Security", "Cryptography", "Threat Hunting"]
 tags: ["CompTIA SecurityX", "CASP+", "CAS-005", "security architecture", "security engineering", "governance", "risk", "compliance", "cryptography", "zero trust", "threat hunting", "incident response", "cloud security", "post-quantum cryptography", "enterprise security", "CompTIA certification", "SIEM", "IAM", "PKI", "OT security", "MITRE ATT&CK"]
 course_landing: true
@@ -26,6 +26,8 @@ This course covers all four exam domains in depth. Each domain page includes det
 | 4.0 | [Security Operations](/casp-plus/security-operations/) | 22% |
 
 **Exam details:** Maximum of 90 questions, multiple-choice and performance-based, 165 minutes, pass/fail with no scaled score. Confirm current details at [comptia.org/certifications/securityx](https://www.comptia.org/certifications/securityx).
+
+**Practice with supplied records.** Reconcile [a remote journal](/casp-plus/governance-risk-compliance/#reconcile-a-remote-journal-before-replay), compare [cloud sharing decisions](/casp-plus/security-architecture/#test-two-cloud-policy-paths), and [count distinct security events](/casp-plus/security-operations/#count-distinct-events-before-triage).
 
 ## Resources
 

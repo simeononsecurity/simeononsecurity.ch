@@ -326,6 +326,20 @@ Compare authenticated scan results with the approved inventory. A scan that reac
 
 Record the approved container image digest from the delivery pipeline. Compare it with the requested revision and the images running across the orchestrator’s replicas. Pause expansion if some replicas report an unapproved digest. For an unsupported component awaiting replacement, name the retirement owner and restrict permitted connections until the replacement passes the same checks.
 
+## Test two cloud policy paths
+
+**Cloud access security broker (2.5).** A project team requires a cloud service to reject external sharing of restricted files before any guest receives permission. In a test tenant, the team uses synthetic files and a test guest. The broker inspects browser traffic through a proxy and checks stored permissions through a scheduled API integration.
+
+| Test | Service audit record | Broker evidence |
+|---|---|---|
+| Browser shares a restricted file | No guest permission created | Proxy blocked the request |
+| Scheduled job shares a restricted file | Guest permission active from 09:02 until 09:10 | API check found and removed permission at 09:10 |
+| Browser shares an approved public file | Guest permission created | Proxy permitted the request |
+
+*Does the design meet the requirement?* **No.** The proxy enforced the browser rule. The API check corrected the scheduled job’s grant after **eight minutes of exposure**. The permission record alone leaves actual guest access unknown. Review file access logs separately.
+
+Require the cloud service to reject restricted grants from the job at creation. Repeat all three tests. Expect no guest grant for either restricted file and a working share for the public file.
+
 ## Next Steps
 
 With the architecture designed, move to [Security Engineering](/casp-plus/security-engineering/) to implement these controls. Then cover [Security Operations](/casp-plus/security-operations/) to run them. Return to [Governance, Risk, and Compliance](/casp-plus/governance-risk-compliance/) for the business context that drives architecture decisions, and to the [CompTIA SecurityX Course](/casp-plus-start/) for the full domain overview.

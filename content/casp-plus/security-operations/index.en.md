@@ -369,6 +369,21 @@ In ATT&CK terms, a tactic describes an objective, a technique describes a method
 
 A video export records a creation time later than the camera event. Compare original capture metadata, the export or transcode log, and the recorded time zone. Preserve both copies and label the times by source. An export timestamp alone gives no evidence of when the recording started.
 
+## Count distinct events before triage
+
+**Event parsing and duplication (4.1).** Two applications each assign unique event numbers within a test run. Both send records to a security information and event management (SIEM) system. The source schema defines `D` as denied and `A` as allowed. All four records below share the same timestamp and test account.
+
+| Source | Event number | Collector | Source result | Parsed result |
+|---|---|---|---|---|
+| Orders | 41 | East | D | Denied |
+| Orders | 41 | West | D | Denied |
+| Billing | 41 | East | A | Denied |
+| Orders | 42 | East | D | Denied |
+
+*How many distinct denials belong on the dashboard?* **Two.** Both collectors forwarded Orders 41. Orders 42 records a separate denial. Billing 41 uses the same number as Orders 41, but its source result shows an allowed action.
+
+Preserve all four raw records. Correct the Billing parser and group copies by source and event number within this run. Replay the sample and expect **three distinct events, two denied and one allowed**. Grouping by timestamp and account alone would collapse all three actions into one.
+
 ## Next Steps
 
 You have now covered all four SecurityX domains. Test your readiness with the [CompTIA SecurityX Practice Test](/casp-plus-practice-test/), then return to review weak areas:
