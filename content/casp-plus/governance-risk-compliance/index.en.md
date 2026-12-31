@@ -60,6 +60,8 @@ The **asset management life cycle** follows the asset from procurement through d
 
 **Reconcile the records before approval (1.1).** A CMDB lists services A, B and C. An observed service inventory for the same scope and time lists A, B and D. The totals match but the entries differ. Ask the owner to verify C's status and D's dependencies before approving the change. The lists leave retirement and authorization unresolved. [NIST SP 800-53 Rev. 5, CM-8](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf)
 
+**Verify retirement for the right asset (1.1).** The retirement request names asset A17, but the disposal receipt names A71. Keep A17 open and ask the owner to reconcile the asset tag, serial number and custody record. Before marking A17 retired, require the approved disposal verification for that serial and record who accepted the evidence. A valid receipt for A71 does not establish what happened to A17.
+
 ### Govern a staging copy (1.1)
 
 A developer requests a production payroll export to reproduce a rounding error. **Start with synthetic records** in development. Give quality assurance (QA) the same boundary values in staging. If the defect depends on real data, ask the data owner to approve a minimal, masked sample, named testers and a deletion date. Include temporary exports and backups in the retention decision.
