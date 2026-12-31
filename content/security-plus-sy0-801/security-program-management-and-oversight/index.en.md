@@ -165,6 +165,8 @@ An **acknowledgment** records receipt or acceptance of a requirement. An **attes
 
 For a verified request to stop a specific processing activity, identify the purpose, affected systems and applicable rights before routing the request to the privacy owner. An erasure request, sometimes called the right to be forgotten, has limits under applicable law. Track the accountable data owner, preserve records under a valid hold or legal order, and record the reason for keeping such records. Evaluate reputational damage, financial penalties, contractual remedies, sanctions and possible loss of a license against the specific obligation and jurisdiction.
 
+**Handle two requests under the EU GDPR (5.4).** A learner disputes a grade and requests restricted processing while the provider checks accuracy. Retain the record and restrict ordinary use during verification. The learner also objects to direct marketing. Stop processing their data for direct marketing and record both decisions separately. [European Data Protection Board guide to individual rights](https://www.edpb.europa.eu/sme/be-compliant/respect-individuals-rights_en)
+
 ## Select an Assessment Method (5.5)
 
 | Method or engagement | Evidence and scope |

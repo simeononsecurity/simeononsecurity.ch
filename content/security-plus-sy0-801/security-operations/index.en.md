@@ -120,6 +120,8 @@ A **security information and event management (SIEM)** platform centralizes even
 - **Testing and staged rollout:** Preview changes in continuous integration and continuous delivery (CI/CD). Apply to a representative production group first, then expand only after health checks pass.
 - **Exceptions and rollback:** Give bypasses an owner and expiry. Define a stop condition and fallback before wide rollout.
 
+**Identify what releases the change (4.6).** Continuous integration builds and tests a revision. In continuous delivery, a passing build stays ready for release. If an operator approves each production release, this example uses delivery. Continuous deployment releases passing changes automatically. In either case, check service health and define a stop condition for each rollout group. [AWS continuous delivery and deployment guide](https://aws.amazon.com/devops/continuous-delivery/)
+
 **AI-assisted operations** include drafting case summaries, recognizing patterns, and suggesting which events deserve review. Compare model scores with historical baselines and verify source evidence. Treat external content as untrusted input. Require an independent human approval gate for consequential actions. Keep an audit trail linking every action to its evidence and approval.
 
 *Faster execution increases the reach of a bad decision too. Use scoped credentials, retries, and failure checks to limit impact.*
@@ -212,6 +214,8 @@ Antivirus contributes endpoint malware findings. DLP contributes policy matches 
 | Rule-based, time-based or just-in-time access | A rule might deny access from unmanaged devices. A time rule might permit a support login on weekday mornings. Just-in-time access issues an approved grant for a limited period and revokes the grant at expiry. |
 | One-time password or backup code | An OTP is valid for one use or a short validation window, depending on the mechanism. A recovery code permits account recovery under its own policy. Store recovery codes separately, revoke unused codes after suspected exposure and review their redemption events. |
 | Business policy or technical control | A business policy names the approver and review interval. A technical rule applies permitted roles, device checks or an access window. Compare approval records with enforced permissions and sign-in evidence. |
+
+**One use within the window (4.5).** An employee signs in successfully with a time-based code. The display still shows ten seconds left. For verifiers following NIST SP 800-63B-4, a second use of the same code during that interval must fail. The timer limits when the code qualifies. The verifier accepts a valid code only once. [NIST OTP verifier requirements](https://pages.nist.gov/800-63-4/sp800-63b.html)
 
 Read password policy reports for minimum length, reuse restrictions, age and any expiration rules. Check compromised credential monitoring and account audit events separately. Require a reset when compromise is confirmed or suspected under the organization's policy. Regular expiry alone provides little evidence of password security.
 
