@@ -129,6 +129,10 @@ Write a **one-page mission finding** for the synthetic SSH case. Include one alt
 
 **Completion standard:** A reviewer identifies the question, observed result, impact boundary, limitation, owner, and repeatable retest without reading the entire course.
 
+## Report partial remediation
+
+A team owns four affected systems. Two passed the agreed retest, one failed and one was unavailable. **Report two verified fixes out of four affected systems.** Keep the failed case open and assign a date for the missing retest. A separate figure of two passes in three completed checks answers a different question about retest results.
+
 ## Self-Check and Answers
 
 | Question | Expected reasoning |

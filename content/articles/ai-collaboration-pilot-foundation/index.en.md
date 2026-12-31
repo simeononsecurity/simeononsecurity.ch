@@ -123,6 +123,8 @@ PASS: consistency only, human approval remains required
 
 **Start from a fresh extraction for each run.** The `cp -R baseline candidate` step assumes `candidate/` does not exist. Remove a disposable candidate directory only after saving evidence you need, or extract the archive into a new empty directory. Copying into an existing candidate creates nested or stale records.
 
+**Read the unchanged proposal first.** In the starter, `PROP-042` has seven days in both `from_days` and `to_days`. The requirement already carries the `approved` field. A passing check at this point shows agreement at seven days. File this result with the baseline so nobody mistakes the first pass for evidence of the thirty-day change.
+
 ## Specify Acceptance Tests
 
 | Case | Expected reasoning | Evidence |

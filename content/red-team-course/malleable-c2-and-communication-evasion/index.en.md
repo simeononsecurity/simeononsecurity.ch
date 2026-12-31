@@ -177,6 +177,10 @@ The **Cobalt Strike Archive** lecture introduces the profile language and commun
 
 **Watch on YouTube:** [Red Team Ops with Cobalt Strike (3 of 9): C2](https://www.youtube.com/watch?v=Z8n9bIPAIao).
 
+## Check the collection window
+
+A classroom report closes at 14:00. A synthetic event from 13:58 reaches the central archive at 14:06. **Record eight minutes of ingestion delay.** Preserve the original report cutoff and append the late arrival. Review the event time and ingestion time separately before assigning a missed detection to a monitoring rule.
+
 ## Check Your Understanding
 
 1. **Configuration:** why does successful linting leave end-to-end behavior unproven?

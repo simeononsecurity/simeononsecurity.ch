@@ -216,6 +216,8 @@ Réviseur : administrateur ou réviseur indépendant des autorisations
 
 **Testez volontairement les parcours alternatifs.** Dans la vue du workflow de votre environnement, inspectez chaque parcours vers Approuvé et Terminé. Une transition nommée et restreinte ne suffit pas si une autre voie disponible contourne la même limite de revue. Consignez les parcours examinés et l’acteur utilisé au lieu de prétendre à une couverture complète après un clic.
 
+**Écartez une erreur de référence.** Si l’utilisateur exclu voit « page introuvable », demandez au propriétaire autorisé d’ouvrir le même identifiant de page dans une autre session. Comparez cet identifiant à la carte des autorités. Si les deux comptes échouent, réglez le problème d’emplacement ou de disponibilité avant d’évaluer la restriction d’accès.
+
 ## Diagnostiquer un accès inattendu
 
 **Commencez par l’identité effective.** Vérifiez que la session du navigateur appartient au rôle de test prévu. Examinez ensuite les groupes, les droits de l’espace, l’accès aux pages et l’association du workflow avec les outils d’administration du produit. Ne modifiez pas plusieurs contrôles à la fois, car le refus perdrait sa valeur diagnostique.

@@ -54,4 +54,6 @@ For a score of 7 or 8, retake a clean copy after recording every correction. Sta
 
 ## Next Steps
 
+For an access-policy miss, write the principal, target resource, requested action and applicable policy layers. Compare the effective decision with your original answer. For a live lab result, retain the provider's recorded action and decision separately from the simulator's predicted result.
+
 Complete the [Cloud IAM and Zero Trust Capstone](/cloud-iam-zero-trust-course/08-capstone/). Keep the quiz score and corrections with the submission.

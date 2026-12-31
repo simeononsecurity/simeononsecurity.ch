@@ -206,6 +206,8 @@ No se publicó. No se probó ningún servicio de eliminación en tiempo de ejecu
 
 **Mantén visibles las preguntas hasta recibir respuesta.** Resolver un comentario sin arreglar su causa elimina una señal útil. Enlaza la modificación o la evidencia en la respuesta para que otro revisor siga la decisión sin leer toda la conversación.
 
+**Revisa la comparación tras una enmienda.** Supón que el último commit añade solo la frase sobre reversión solicitada por el revisor. Vuelve a comparar toda la propuesta con la base protegida. Verifica que los cambios anteriores mantienen las exclusiones de copias de seguridad y retenciones legales. Revisar solo el último commit deja el resto sin comprobar.
+
 ## Comprobación de finalización del navegador
 
 **Entrega un Issue o PR que otro mantenedor pueda ejecutar sin adivinar.** Incluye el paquete de fuentes, el texto propuesto, los registros afectados, las exclusiones, los roles responsables y las preguntas sin resolver. Después de publicar, captura la lectura posterior y sepárala de la propuesta original.

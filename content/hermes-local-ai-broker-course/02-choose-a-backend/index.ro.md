@@ -159,6 +159,12 @@ Nu rederivați bugetele complete aici. Ghidurile hardware fac deja aritmetica:
 - [Ghid de modele, GPU și context pentru IA locală](/articles/local-ai-model-gpu-context-guide/) pentru potrivirea dimensiunii modelului cu placa și contextul.
 - [Cursul de server securizat pentru IA locală](/local-ai-secure-server-course-start/) pentru construcția de la un capăt la altul.
 
+### Calculează spațiul rămas
+
+În exemplul de **11,8 GB**, împarte 11,8 miliarde de octeți la 1.073.741.824 pentru a obține aproximativ **10,99 GiB**. Dacă încarci toți acești octeți pe un dispozitiv de 16 GiB, rămân aproximativ **5,01 GiB** înaintea altor alocări. Dacă afișajul și celelalte sarcini ocupă deja 2 GiB, rămân aproximativ **3,01 GiB** pentru context, bufferele de execuție și rezerva de memorie.
+
+Compară consumul maxim din timpul celei mai lungi cereri planificate cu memoria disponibilă. Un răspuns scurt în chat nu confirmă că cererea lungă încape în memorie.
+
 ## Strata și cazul modelului supradimensionat
 
 **Strata există pentru o singură sarcină: să ruleze un model mult mai mare decât GPU-ul.** [Proiectul Strata](https://github.com/Niko1221/Strata) rulează Qwen3.8-Flash-Next, un model mixture-of-experts cu 125 de miliarde de parametri, pe un PC de gaming, păstrând experții folosiți frecvent pe placă și setul complet de experți în RAM-ul sistemului. Proiectul este licențiat MIT și construit pe llama.cpp și ggml.

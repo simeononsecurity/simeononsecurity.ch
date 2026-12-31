@@ -98,6 +98,12 @@ python3 task_report.py tasks.json --format invalid
 
 **Comportament esperat:** les proves passen. Les dues ordres de text mostren `Total tasks: 4`. L’ordre JSON retorna un objecte amb `total` 4, `by_status.open` 2 i `by_status.done` 2. Un format no vàlid acaba amb un codi diferent de zero. Les proves també cobreixen una entrada buida i una tasca sense un `status` de text. Llegeix la sortida d’error observada i el codi de sortida per a aquests casos.
 
+**Comprova directament els dos casos.** Les proves de la solució de referència capturen la sortida del programa. Al directori immediatament superior al del laboratori, desa `[]` en un fitxer nou anomenat `empty.json` i `[{"id": 1}]` en un altre anomenat `missing.json`. No modifiquis `tasks.json`.
+
+1. Executa **`python3 task_report.py ../empty.json --format json`** des de l’arrel del laboratori. Espera un codi de sortida de 0, un total de 0 i un objecte `by_status` buit.
+2. Executa **`python3 task_report.py ../missing.json --format json`**. L’ordre ha de retornar un codi diferent de zero i un error que esmenti `status`. Comprova el codi tot seguit amb **`echo $?`** en un intèrpret d’ordres POSIX o amb **`$LASTEXITCODE`** al PowerShell.
+3. Repeteix la segona comprovació sense `--format json`. Si el recompte en mode text funciona, els dos formats apliquen regles d’entrada diferents.
+
 | Punt de control | Prova d’èxit | Recuperació si falla |
 |---|---|---|
 | **Resum del projecte** | El recordatori indica les 19.00 | Actualitza la font de l’horari |
@@ -115,6 +121,8 @@ python3 task_report.py tasks.json --format invalid
 **Escriu un traspàs de menys de 180 paraules** fora de la carpeta del laboratori. Inclou la revisió del requisit, els fitxers modificats, l’ordre exacte de les proves i el resultat, les sortides de text i JSON, les comprovacions d’entrades no vàlides, el registre d’ús i l’acció pendent. Obre una sessió nova i demana-li que identifiqui les claus JSON i digui si la funció ha passat.
 
 **Resposta esperada:** la sessió nova anomena `total` i `by_status`, apunta a la revisió 1, informa només de comprovacions observades i assenyala les que falten.
+
+**Prova un estat aliè al filtre de l’exercici.** Crea una llista JSON temporal amb una sola tasca en estat `waiting`. El projecte final compta cada estat present. Espera un total d’1 i una sola categoria, `waiting`, amb un recompte d’1. Rebutjar aquesta entrada imposaria les dues opcions del filtre anterior a un requisit diferent. Conserva intacta la mostra original.
 
 ## Solució i rúbrica
 

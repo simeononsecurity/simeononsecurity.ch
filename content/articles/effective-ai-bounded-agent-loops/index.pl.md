@@ -126,6 +126,8 @@ if __name__ == "__main__":
 | **Po każdej edycji** | Zapisz dokładne testy, liczniki, niezerowy kod dla nieprawidłowej wartości i zmienione pliki | Zaakceptuj, zdiagnozuj lub zatrzymaj |
 | **Po wyczerpaniu budżetu** | Zapisz pozostały błąd i bieżący diff | Przekaż zadanie bez kolejnej próby |
 
+**Przeanalizuj pierwszy błąd, zanim wykorzystasz próbę.** Komunikat o sposobie użycia programu początkowego pasuje do braku filtra. Błąd braku pliku oznacza, że test w ogóle nie dotarł do sprawdzanego zachowania. Popraw ścieżkę do laboratorium i powtórz test początkowy, zanim zaczniesz liczyć próby edycji. Zapisz oba wyniki.
+
 ## Ćwicz i sprawdź
 
 **Twój artefakt:** kontrolowany test, który nie przechodzi, zaobserwowane wyniki przed i po, dziennik prób oraz końcowa decyzja o akceptacji lub zatrzymaniu. Jeśli pierwsza edycja przejdzie, zapisz jedną próbę. Nie wymyślaj drugiej awarii, aby wypełnić dziennik.

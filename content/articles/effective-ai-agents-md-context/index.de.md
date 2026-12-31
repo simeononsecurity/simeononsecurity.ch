@@ -100,6 +100,8 @@ Bearbeite die Dateien noch nicht.
 
 **Füge keine Zugangsdaten in diese Dateien ein.** Nutze in echten Projekten die genehmigte Geheimnisverwaltung. Das Labor braucht weder Tokens noch Umgebungsvariablen.
 
+**Prüfe nach dem Zurücksetzen die Zuordnung.** Wenn du das Archiv erneut entpackst, erhältst du beide Anforderungsdateien. Bitte die Person, die den Auftrag liest, für den Filter die Zeile mit `open` und `done` zu zeigen. Frage für das Abschlussprojekt, wo die Form des leeren Berichts festgelegt ist. Verweisen beide Antworten auf dieselbe Datei, korrigiere die Aufgabenbeschreibung vor der Übergabe.
+
 ## Übe und prüfe
 **Ergebnis:** eine saubere lokale `AGENTS.md` mit den sechs Punkten oben und optional eine `CLAUDE.md`, die sie importiert. Die ersten drei Punkte nennen Anforderung, Implementierung und Tests. Belasse die Dateien in der entpackten Kopie. Führe die Konfliktanfrage mit dem Agenten aus oder beantworte sie selbst.
 

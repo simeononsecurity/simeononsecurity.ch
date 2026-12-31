@@ -108,6 +108,8 @@ Zmiana faktu: godzinę rozpoczęcia poprawiono z 18:00 na 19:00.
 
 **Nie deleguj niejasnego zadania.** Każdy dodatkowy pracownik potrzebuje ograniczonego pytania i sposobu sprawdzenia wyniku. Następne lekcje pokazują, kiedy praca równoległa jest warta kosztu.
 
+**Przetestuj wersję roboczą z dodatkową obietnicą.** Załóżmy, że w poprawionej wiadomości widnieje zdanie „Drzwi otwieramy o 18:45”. Harmonogram potwierdza rozpoczęcie o 19:00, ale nie podaje godziny otwarcia drzwi. Zaznacz negatywny wynik kontroli pozostałych faktów. Usuń z wersji roboczej obietnicę bez pokrycia i ponownie oceń wiadomość.
+
 ## Ćwicz i sprawdź
 
 **Twój artefakt:** zachowaj pakiet zadania dla nieszkodliwej czynności, którą kontrolujesz. Uwzględnij oczekiwany wynik, jedno autorytatywne źródło, dwa ograniczenia i kontrolę ukończenia. Wykonaj go raz w wybranym czacie.

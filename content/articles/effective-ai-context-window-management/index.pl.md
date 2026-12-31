@@ -88,6 +88,8 @@ Jeśli przekazanie jest sprzeczne z aktualnym źródłem, zgłoś konflikt.
 
 **Jeśli asystent zgubi ograniczenie,** zatrzymaj edycję, ponownie otwórz źródło i przedstaw pakiet zadania od nowa. Nowa sesja z krótkim, zweryfikowanym przekazaniem często wymaga mniej uwagi niż wielokrotne poprawianie długiego, zagubionego czatu.
 
+**Sprawdź, czego dowiedział się kolejny czytelnik.** Przy drugim przekazaniu zadania pomiń oczekiwane liczby zadań po filtrowaniu. Poproś czytelnika o odczytanie identyfikatorów otwartych zadań z pliku `tasks.json`. Identyfikatory 2 i 4 wyjaśniają wynik równy dwa. Osoba bez dostępu do pliku powinna poprosić o przykładowe dane lub oznaczyć odpowiedź jako niezweryfikowaną.
+
 ## Ćwicz i sprawdź
 
 **Twój artefakt:** przekazanie krótsze niż 180 słów, zapisane poza laboratorium. Oznacz każdy wiersz jako źródło, zaobserwowany wynik, decyzję albo oczekujące działanie. Przekaż je nowej sesji i zanotuj, czy wskazała obie dozwolone wartości statusu i następne sprawdzenie.

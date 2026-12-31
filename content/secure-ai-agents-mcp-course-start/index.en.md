@@ -32,6 +32,8 @@ You need:
 - **No production credentials** in the lab folder
 - **Basic JSON knowledge** for tool definitions and event records
 
+On Windows, use Bash through WSL 2 or another supported Bash environment for the attack-defense lab. In that same shell, verify that Python 3, Git, and `grep` are available before copying the lab files. PowerShell syntax is not a drop-in replacement for the supplied Bash commands.
+
 Plan **six to eight hours** for the lessons and lab. Reserve another two hours for the capstone.
 
 ## Learning Outcomes
@@ -82,6 +84,8 @@ Your course record passes when it contains:
 7. A capstone decision with residual risks and an accountable owner.
 8. A quiz score of **8 out of 10 or higher**, with questions 1, 2, 4, and 5 correct.
 9. A capstone score of **10 out of 12 or higher**, with no zero in authority, approval, or attack test.
+
+Repair every missed knowledge-check concept in its named artifact before retaking. The score alone does not pass the gate. Confirm the repaired authority map, tool inventory, deny-by-default policy, write approval rule, allowed and blocked lab traces, and recovery procedure against the lesson's expected evidence.
 
 ## Expected Result
 

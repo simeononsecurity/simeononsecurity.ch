@@ -42,6 +42,10 @@ An exact count is useful when you have a record. An estimate needs a defensible 
 
 The [CareerOneStop resume guide](https://cloudfront.careeronestop.org/JobSearch/Resumes/ResumeGuide/work-experience.aspx) recommends describing relevant tasks and accomplishments. Employer screening also varies by role and application. No bullet format guarantees an interview.
 
+### Check the Denominator
+
+Your team closed 20 tickets in March and 40 in April. Of those, 18 met the deadline in March and 36 in April. The count doubled, while the on-time rate stayed at 90%. If you reviewed all April closures and reported late tickets, a defensible bullet would read, “Reviewed 40 team tickets in April and flagged four late closures for the shift lead.” Claim a higher on-time rate only when the two rates support the comparison.
+
 ## Match Verb and Tense to the Work
 
 Choose a verb you can defend: wrote, tested, coordinated, reviewed, resolved, built, or contributed. "Responsible for" can be clear when it names a continuing duty. A current role may contain past-tense bullets for completed projects and present-tense bullets for ongoing duties. Keep each bullet readable and follow the application's length or format limits.

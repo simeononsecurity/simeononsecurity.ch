@@ -179,6 +179,8 @@ Démarrez le chronomètre quand l'apprenant reçoit la question. Arrêtez-le apr
 
 **Parcours d'achèvement sans index :** exécutez les six questions avec la carte et la recherche native, conservez les lignes terminées, expliquez un échec de recherche ou un résultat obsolète et choisissez le parcours direct ou une réparation de la carte. Un service RAG facultatif n'est pas requis pour terminer le cours. Laissez son résultat à Not run lorsqu'aucun sandbox approuvé n'existe.
 
+**Évaluez une réponse au chiffre juste mais à la source erronée.** Supposez que la recherche donne 30 jours d’après une proposition remplacée. L’exigence actuelle indique aussi 30 jours mais exclut les sauvegardes. Notez séparément la concordance du chiffre, la référence périmée et l’exception omise. Exigez une relecture de REQ-17 avant d’accepter le périmètre.
+
 ## Choisir le parcours fonctionnel le plus simple
 
 **Appuyez-vous sur la difficulté mesurée pour justifier un autre service.** Si les enregistrements connus se résolvent rapidement avec la carte, un index ajoute du travail d'autorisation et d'invalidation sans résoudre un problème démontré. Si les recherches répétées de décisions inconnues échouent, comparez un essai de récupération limité à ces échecs précis.

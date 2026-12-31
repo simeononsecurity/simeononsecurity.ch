@@ -90,6 +90,8 @@ Tabelul descrie puncte de verificare, nu valori implicite de securitate echivale
 
 **Să presupunem că o conexiune MCP apare în setări, dar niciun instrument nu este disponibil.** Revino la [stările conexiunii MCP](/articles/effective-ai-mcp-server-setup/). O intrare de server salvată nu dovedește că citirea a reușit.
 
+**Simulează o oprire când există restanțe.** Să presupunem că un asistent programat are trei ciorne în așteptarea revizuirii când responsabilul suspendă programarea. Precizează cine verifică lista de așteptare, cine păstrează ciornele și cine confirmă că nu mai există trimiteri în așteptare. Dacă nimeni nu preia lista, lasă proiectul pilot suspendat.
+
 ## Exersează și verifică
 
 **Rezultatul tău:** o fișă de acces completată și o decizie: Respinge, Pilot sau Aprobă o utilizare definită. Menționează un declanșator, o limită de permisiuni, o întrebare despre fluxul de date și o modalitate de oprire a agentului.

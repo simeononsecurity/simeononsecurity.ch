@@ -48,6 +48,8 @@ We offer practical skills courses, career playbooks, certification study paths, 
 
 ### CompTIA Courses
 
+**Current course editions:** The Linux+ link opens XK0-006 V8. The CySA+ link opens CS0-004 V4. The older exam codes in those two entries refer to previous editions.
+
 - #### [CompTIA Network+ Course (N10-009)](/network-plus-start/)
 - #### [CompTIA A+ Course (220-1201 and 220-1202)](/a-plus-start/)
 - #### [CompTIA Security+ Course (SY0-801)](/security-plus-sy0-801-start/)
@@ -75,12 +77,17 @@ We offer practical skills courses, career playbooks, certification study paths, 
 
 ## Practice Tests
 
+**Current CySA+ practice:** Use the [CS0-004 V4 practice test](/cysa-plus-cs0-004-practice-test/) with the current course. The original CySA+ practice link opens the legacy CS0-003 bank.
+
+**CySA+ practice bank:** The linked questions follow legacy CS0-003. Use the CS0-004 course objectives to plan current exam study.
+
 - [CompTIA A+ Practice Test](/a-plus-practice-test/)
 - [CompTIA Network+ Practice Test](/network-plus-practice-test/)
 - [Cisco CCNA Practice Test](/ccna-practice-test/)
 - [CompTIA Security+ SY0-801 Practice Test](/security-plus-sy0-801-practice-test/)
 - [General Security+ Practice Test](/security-plus-practice-test/)
 - [CompTIA Linux+ Practice Test](/linux-plus-practice-test/)
+- [CompTIA CySA+ CS0-004 V4 Practice Test](/cysa-plus-cs0-004-practice-test/)
 - [CompTIA CySA+ Practice Test](/cysa-plus-practice-test/)
 - [CompTIA PenTest+ Practice Test](/pentest-plus-practice-test/)
 - [CompTIA SecurityX (CASP+) Practice Test](/casp-plus-practice-test/)

@@ -20,6 +20,8 @@ coverCaption: ""
 
 **Audience:** Developers, release engineers, and security staff who maintain repositories or review packages. The guided local path needs Python 3.10 or later and a terminal. Git and a GitHub account are optional. The hosted path needs a disposable repository where you control Actions settings.
 
+For the hosted path, install GitHub CLI, authenticate through the approved account, and verify access to the intended disposable repository before running the workflow. Record the repository and account used. Keep the local path marked separate when GitHub CLI or repository access is unavailable.
+
 **Time:** Four to six hours for the lessons, one hour for the lab, and two hours for the capstone. The local tampering exercise has no cloud cost. Do not use production credentials or releases.
 
 ## Learning Outcomes
@@ -63,3 +65,5 @@ Pass the capstone with a supported release decision and a tested failure path. K
 **Hosted path:** Use a disposable GitHub repository. Enable Actions, run only the example workflows after reviewing every action reference, then delete the repository and any test artifact when done. GitHub's [secure use guidance](https://docs.github.com/en/actions/reference/security/secure-use) explains why workflow code and tokens need careful review.
 
 **Start with [dependency review and SBOMs](/secure-cicd-course/01-dependencies-sbom/)**. Return to [Courses and Playbooks](/courses-and-playbooks/) for other paths.
+
+**Capstone completion check:** The capstone packet must pass all six criteria: specific inputs, separated authority, provenance comparison, good and tampered artifact tests, clear expected/observed/not-run evidence, and a reproducible decision. Keep Syft, Scorecard, hosted workflow, and signature checks marked `not run` unless you performed them.

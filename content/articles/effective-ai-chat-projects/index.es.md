@@ -144,6 +144,8 @@ Las indicaciones sobre Claude y los proyectos compartidos se basan en la **docum
 
 **Antes de compartir un proyecto,** revisa sus archivos, chats, instrucciones y lista de acceso. Un proyecto es un espacio de trabajo, no un sistema de aprobación. Incluso un archivo llamado «approved» necesita un responsable real y un registro de revisión para trabajos importantes.
 
+**Comprueba si se mezclaron versiones.** Supón que una respuesta incluye el marcador del archivo del proyecto A y la sala del proyecto B. Califica el lugar como incorrecto aunque coincida el marcador. Compara los dos archivos de origen y anota qué valores pasaron de un proyecto al otro. Deja abierta la causa hasta revisar los archivos, las instrucciones y el historial de conversaciones disponibles en cada proyecto.
+
 ## Practica y comprueba
 
 **Tu resultado:** un proyecto con dos archivos de fuentes sintéticas, cinco líneas de instrucciones y un registro breve de prueba. Anota la hora y el lugar observados, el nombre de la fuente, el marcador y cualquier dato inventado. Cuando termines, elimina el proyecto de práctica si ya no lo necesitas.

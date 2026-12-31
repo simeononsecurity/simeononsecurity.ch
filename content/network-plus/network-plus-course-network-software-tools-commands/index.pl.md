@@ -106,6 +106,10 @@ Oprócz wcześniej wymienionych narzędzi wiersza poleceń, administratorzy siec
 | **show config** | Polecenie show config służy do przeglądania konfiguracji urządzenia sieciowego. Wyświetla bieżącą konfigurację, w tym ustawienia interfejsów, protokoły routingu, listy kontroli dostępu (ACL) oraz inne konfiguracje specyficzne dla urządzenia. Administratorzy sieci często używają tego polecenia do weryfikacji konfiguracji i rozwiązywania problemów z konfiguracją. |
 | **show route** | Polecenie show route pokazuje tablicę routingu urządzenia sieciowego. Wyświetla trasy poznane przez urządzenie oraz powiązane routery następnego skoku. Administratorzy sieci polegają na tym poleceniu, aby weryfikować informacje o routingu, diagnozować problemy z trasowaniem i zapewniać prawidłowe przekazywanie pakietów. |
 
+**Konfiguracja (5.5).** Znaczenie `show config` w tabeli zależy od platformy. W Cisco IOS polecenie `show running-config` wyświetla aktywną konfigurację, a `show startup-config` zapisaną konfigurację startową. Różnica wyjaśnia, dlaczego po restarcie zmiana może zniknąć.
+
+**Przełącznik (5.5).** W wymaganiach egzaminacyjnych widnieje `show mac-address-table`. Wiele przełączników Cisco używa `show mac address-table`. Porównaj poznany adres MAC, VLAN i port z przypisaniem portu dostępowego w `show vlan`. Jeśli stacja powinna należeć do VLAN 30, a oba widoki pokazują port w VLAN 20, sprawdź przypisanie portu przed zmianą ustawień IP stacji.
+
 ______
 
 ## Uwagi dotyczące korzystania z narzędzi i poleceń sieciowych
@@ -145,3 +149,29 @@ Narzędzia programowe i polecenia wiersza poleceń odgrywają kluczową rolę w 
 - [Tftpd32](https://tftpd32.jounin.net/)
 - [SolarWinds TFTP Server](https://www.solarwinds.com/free-tools/free-tftp-server)
 - [Cele Network+ CompTIA](https://www.comptia.org/certifications/network)
+- [Aktualne cele egzaminu CompTIA Network+ N10-009, wersja 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
+## Porównanie protokołów wykrywania sąsiadów (cel 5.5)
+
+LLDP to niezależny od producenta protokół IEEE do wykrywania urządzeń w warstwie łącza danych. CDP to własny protokół wykrywania firmy Cisco. Po włączeniu oba przekazują sąsiadom identyfikator, port i możliwości urządzenia. Wybierz protokół obsługiwany na obu końcach, sprawdź powiązanie portu lokalnego z portem sąsiada i zastosuj zasady bezpieczeństwa przed włączeniem wykrywania w niezaufanych segmentach.
+
+## Interpretacja danych o zasilaniu i rozwiązywaniu adresów (cel 5.5)
+
+**Zasilanie.** Na zgodnych przełącznikach PoE rodzina poleceń `show power` podaje dane o zasilaniu. Na Cisco Catalyst polecenie `show power inline` pokazuje budżet mocy, zużycie i stan portów. Z budżetu 120 W przydzielono 110 W. Nowy punkt dostępowy wymaga 15 W, czyli o 5 W więcej niż pozostałe 10 W. Sprawdź limit portu i przyczynę odmowy, zanim uznasz kabel za wadliwy.
+
+**Sąsiedzi.** Na zgodnym routerze użyj `show arp` i porównaj każdy adres IPv4 z adresem sprzętowym oraz interfejsem lokalnym. Po połączeniu z SRV1 przez R1 stacja PC-A powinna znać adres MAC lokalnej bramy. R1 ustala adres serwera w bezpośrednio podłączonej sieci VLAN serwerów. Brak wpisu przed pojawieniem się ruchu mówi niewiele. Powtórz kontrolę po dozwolonej próbie połączenia.
+
+Jeśli symulator nie obsługuje PoE, przećwicz interpretację podanych wartości. Oznacz obliczenia oddzielnie od wyników odczytanych z urządzenia.
+
+### Dobór dowodów przy awarii w jednym kierunku (cel 5.5)
+
+Wykres pokazuje żądania bez odpowiedzi. Opiekun usługi potwierdza udane transakcje. Sprawdź punkt pomiarowy, zanim stwierdzisz utratę pakietów.
+
+| Pytanie | Przydatny dowód |
+|---|---|
+| Czy monitor zarejestrował oba kierunki? | Porównaj porty źródłowe i kierunki kopiowania ruchu na przełączniku z udokumentowaną trasą. Przeciążony port docelowy gubi kopie nawet wtedy, gdy ruch produkcyjny dociera poprawnie. |
+| Czy istnieje osobna kopia ruchu na łączu? | Sieciowy punkt dostępu testowego (TAP) kopiuje ruch do analizy. Niektóre modele rozdzielają kierunki na dwa wyjścia. Sprawdź oba wejścia w zatwierdzonym zapisie monitoringu. |
+| Czy kabel dochodzi do właściwego gniazda? | Generator tonu i sonda identyfikują odcinek. Tester kabli sprawdza połączenia żył. Żadne z tych narzędzi nie wykrywa zakłóceń radiowych. |
+| Czy kanał radiowy jest zajęty? | Analizator Wi-Fi pokazuje pobliskie sieci, kanały i poziomy sygnału. Porównaj je z licznikami czasu zajęcia kanału w punkcie dostępowym. Test prędkości mierzy przepływność na wybranej trasie. |
+
+**Decyzja.** W przykładzie monitor rejestrował tylko kierunek żądań. Odnotuj lukę w monitoringu i porównaj zatwierdzoną próbkę z obu kierunków z tą samą transakcją w dzienniku aplikacji. Zachowaj wyłącznie dozwolone dane.

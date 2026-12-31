@@ -108,6 +108,8 @@ total = coste de entrada + coste de salida + cargos independientes de herramient
 
 **Tu artefacto:** copia este registro y complétalo después de tu propia ejecución. Sustituye «observado» solo por una salida que hayas visto. Usa Aceptar cuando pasen todas las comprobaciones requeridas, Revisar cuando el arreglo tenga un alcance acotado y Detener cuando la fuente, el alcance o el acceso no estén claros.
 
+**Comprueba si la prueba pasa por el motivo equivocado.** El programa inicial ya rechaza los argumentos adicionales. Por eso, probar solo un filtro no válido aporta poca información. Comprueba si el mensaje de error identifica el valor no admitido y si funcionan los dos filtros válidos. Si las tres entradas muestran las instrucciones de uso, es probable que estés ejecutando el programa inicial o la copia de trabajo equivocada.
+
 ## Comprueba lo aprendido
 
 1. **Pregunta:** ¿Una línea base inicial aprobada demuestra que existe la funcionalidad solicitada? **Respuesta:** No. Prueba el comportamiento de aceptación nuevo después de la edición.

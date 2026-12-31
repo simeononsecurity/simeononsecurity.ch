@@ -26,6 +26,20 @@ Deze cursus geeft je een herhaalbaar schrijf- en beoordelingsproces. Een optione
 
 Voor een diepgaande uitleg over het hulpmiddel zelf, lees: **[ATS Resume Improver: gratis, zelf te hosten AI-cv-optimizer](/articles/ats-resume-improver-ai-powered-resume-optimizer/)**.
 
+## Fictief oefenmateriaal
+
+Gebruik in modules 5, 7, 8 en 9 desgewenst deze realistische vacature, onderbouwde cv-gegevens en gesimuleerde ontvangstbevestiging in plaats van echte documenten. Houd de feiten overal gelijk.
+
+**Fictieve vacature:** Northstar Library zoekt een beginnend ICT-servicemedewerker voor het inrichten van Windows-werkplekken, toegangsbeheer voor accounts en groepen, registratie van meldingen, eenvoudige netwerkproblemen en uitleg van oplossingen aan gebruikers. Vereist zijn klantgerichtheid, helder schrijven en basiskennis van Windows en netwerken. A+ heeft de voorkeur. Cv verplicht, brief optioneel, PDF of DOCX. Vacaturenummer `NSL-IT-204`, fictieve sluitingsdatum `2026-09-30`.
+
+**Fictieve cv-gegevens:** Tijdens een helpdeskstage van zes maanden registreerde Jordan Lee 140 meldingen, documenteerde de eerste stappen, maakte 18 Windows-laptops klaar volgens een goedgekeurde controlelijst en zette 12 netwerkincidenten door met symptomen en testresultaten. Jordan voltooide een voorbereidingscursus A+ zonder certificering, bouwde een thuislab met twee virtuele machines en beschreef drie oefeningen voor het opsporen van DNS- en gatewayproblemen. Verzin geen bedrijfscijfers of beheerdersrechten op productiesystemen.
+
+**Gesimuleerde ontvangst:** Sollicitatie als beginnend ICT-servicemedewerker, nummer `NSL-IT-204`, ingediend op de fictieve datum `2026-09-14`. Bevestiging `NSL-DEMO-8842`. Status: ingediend. Cursusvoorbeeld zonder echte sollicitatie.
+
+Pas één volledig basis-cv aan de vacature aan. Bewaar alleen een variant als een andere functiegroep andere accenten vereist. Wijzig volgorde, formulering en nadruk zonder ervaring of resultaten te veranderen.
+
+Ter verduidelijking van het eerdere advies over 3 tot 4 basisversies: begin met één volledig cv en maak alleen varianten voor verschillende functiegroepen. Vermijd kopieën zonder duidelijke doelgroep en onderbouwde wijzigingen.
+
 ______
 
 ## Cursusmodules

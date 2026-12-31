@@ -90,6 +90,8 @@ A tabela descreve pontos de revisão, não padrões de segurança equivalentes. 
 
 **Suponha que uma conexão MCP apareça nas configurações, mas nenhuma ferramenta esteja acessível.** Consulte os [estados da conexão MCP](/articles/effective-ai-mcp-server-setup/). Uma entrada de servidor salva não comprova uma leitura bem-sucedida.
 
+**Ensaie uma parada com trabalho acumulado.** Suponha que um assistente agendado tenha três rascunhos aguardando revisão quando o responsável suspende o agendamento. Liste quem confere a fila, quem guarda os rascunhos e quem confirma que não há envios pendentes. Mantenha o piloto em pausa se ninguém assumir a fila.
+
 ## Pratique e confira
 
 **Seu artefato:** uma planilha de acessos preenchida e uma decisão: Rejeitar, Piloto ou Aprovar um uso definido. Indique um gatilho, um limite de permissões, uma pergunta sobre o fluxo de dados e uma forma de interromper o agente.

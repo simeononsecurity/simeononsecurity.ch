@@ -144,6 +144,8 @@ Die Hinweise zu Claude und zu geteilten Projekten stützen sich auf die am 2026-
 
 **Prüfe vor der Freigabe eines Projekts** seine Dateien, Chats, Anweisungen und Zugriffsliste. Ein Projekt ist ein Arbeitsbereich, kein Freigabesystem. Auch eine Datei mit dem Namen „approved“ braucht für wichtige Arbeiten einen echten Verantwortlichen und einen Revisionsnachweis.
 
+**Prüfe, ob sich Versionen vermischt haben.** Angenommen, eine Antwort nennt die Dateikennung aus Projekt A und den Raum aus Projekt B. Werte die Ortsangabe auch bei passender Kennung als falsch. Vergleiche beide Quelldateien und halte fest, welche Werte von einem Projekt ins andere gelangt sind. Lass die Ursache offen, bis du die verfügbaren Dateien, Anweisungen und Chatverläufe in beiden Projekten geprüft hast.
+
 ## Üben und überprüfen
 
 **Dein Ergebnis:** ein Projekt mit zwei synthetischen Quelldateien, fünf Anweisungszeilen und einem kurzen Testprotokoll. Halte die beobachtete Uhrzeit, den Ort, den Quellnamen, die Markierung und jede erfundene Tatsache fest. Lösche das Übungsprojekt nach Abschluss, wenn du es nicht mehr brauchst.

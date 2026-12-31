@@ -233,6 +233,8 @@ if __name__ == "__main__":
 
 **Zachowaj kopię ze zmianą, która przechodzi testy filtra** na potrzeby lekcji o kontekście i weryfikacji wyniku. Jeśli użyto tego przykładu do odzyskania pracy, zachowaj nową kopię z zaliczonymi testami filtra. Trzymaj diff i zapis testów poza laboratorium. Przywróć wersję startową przed lekcją o delegowaniu albo usuń nieudaną próbę, aby zacząć od czystej kopii.
 
+**Wykryj zamianę filtrów.** Skopiuj tylko trzy pierwsze rekordy z dostarczonej listy do osobnego tymczasowego pliku JSON. Zadania o identyfikatorach 1 i 3 są ukończone. Zadanie o identyfikatorze 2 jest otwarte. Wygeneruj raport na podstawie tego pliku dla każdego filtra osobno. Oczekuj 1 zadania otwartego i 2 ukończonych. Odwrotne wyniki ujawniają błąd, który wcześniej ukrywała równa liczba zadań w obu grupach.
+
 ## Ćwicz i sprawdź
 
 **Twój materiał:** diff laboratorium i czterowierszowy zapis przeglądu obejmujący zakres plików, działanie domyślne, filtrowanie oraz błędne dane. Zapisz nazwę i wersję narzędzia w prywatnych notatkach, aby odtworzyć problem dotyczący konkretnej wersji.

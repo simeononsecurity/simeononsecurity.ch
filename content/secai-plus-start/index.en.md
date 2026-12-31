@@ -30,6 +30,7 @@ coverAlt: "An abstract digital illustration of an AI brain network intertwined w
 - [Tips for Passing CompTIA Exams](/articles/tips-and-tricks-for-passing-comptia-exams/)
 - [CompTIA SecAI+ Practice Test](/secai-plus-practice-test/) - Test your readiness
 - [Official CY0-001 Exam Objectives](https://www.comptia.org/certifications/secaiplus)
+- [Official CY0-001 objectives, version 4.0 PDF](https://lecbyo.files.cmp.optimizely.com/download/856bb680aa9f11f09c4adeeca108c729)
 - [Cybersecurity Career Playbook](/cyber-security-career-playbook-start/)
 - [CompTIA Security+ Course](/security-plus-start/) - Recommended foundation
 - [CompTIA CySA+ Course](/cysa-plus-start/) - Recommended prerequisite
@@ -94,3 +95,16 @@ coverAlt: "An abstract digital illustration of an AI brain network intertwined w
 -----
 
 Work through all four domains, then test your readiness with the [CompTIA SecAI+ Practice Test](/secai-plus-practice-test/) before exam day. *SecAI+ pairs well with Security+, CySA+, and PenTest+, so review those foundations if you need them.* For more certification courses and hands-on playbooks, visit [Courses and Playbooks](/courses-and-playbooks/).
+
+## Numbered CY0-001 objective crosswalk
+
+Use the [official SecAI+ CY0-001 objectives PDF](https://lecbyo.files.cmp.optimizely.com/download/856bb680aa9f11f09c4adeeca108c729) to check each numbered objective and its detailed bullets. The table maps the published objective groups to lessons. A link does not establish complete coverage of every item or scenario.
+
+| Domain | Numbered objectives | Lesson |
+|---|---|---|
+| 1. Basic AI Concepts Related to Cybersecurity | 1.1–1.3 | [Basic AI Concepts](/secai-plus/basic-ai-concepts/) |
+| 2. Securing AI Systems | 2.1–2.6 | [Securing AI Systems](/secai-plus/securing-ai-systems/) |
+| 3. AI-assisted Security | 3.1–3.3 | [AI-assisted Security](/secai-plus/ai-assisted-security/) |
+| 4. AI Governance, Risk, and Compliance | 4.1–4.3 | [AI Governance, Risk, and Compliance](/secai-plus/ai-governance-risk-compliance/) |
+
+For each numbered objective, write one explanation, scenario decision, or test result. Add a study note when the official bullet does not appear in the lesson or cannot be practiced there. The 480-question practice bank provides additional recall practice, but its size does not establish complete topic coverage.

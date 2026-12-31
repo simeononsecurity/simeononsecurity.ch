@@ -123,6 +123,8 @@ git status --short
 
 **Przed przesłaniem sprawdź udostępnianie.** Pliki projektu mogą być dostępne dla członków projektu. W rzeczywistej pracy stosuj politykę swojej organizacji. Kurs używa fikcyjnych danych, więc samo laboratorium nie wymaga specjalnej zgody.
 
+**Sprawdź, którą kopię masz otwartą.** Uruchomienie programu z dwóch różnych folderów może w obu przypadkach dać wynik `Total tasks: 4`. Porównaj folder otwarty w edytorze z katalogiem roboczym terminala. Po przywróceniu stanu początkowego otwórz nowy folder w obu miejscach. W przeciwnym razie ryzykujesz, że zmienisz jedną kopię, a przetestujesz drugą.
+
 ## Ćwicz i sprawdź
 
 **Twój wynik:** zapisz wybraną ścieżkę, pięć pól kontroli wstępnej, liczbę z raportu, wynik testów i metodę resetu. Użyj nowej kopii laboratorium, aby potwierdzić, że umiesz je zresetować.

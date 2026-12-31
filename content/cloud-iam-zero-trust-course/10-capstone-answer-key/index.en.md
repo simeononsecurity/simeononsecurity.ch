@@ -53,6 +53,8 @@ Alice uses central federation, strong MFA, a short session, and a payroll-scoped
 
 The build workflow exchanges exact OIDC claims for a short-lived workload session. Trust binds the approved repository and production environment. A custom role reads required inputs and writes one report prefix. Policy administration, identity administration, and unrelated data access stay absent.
 
+The CSV states a read-only report task. It does not authorize the workload to publish or write output. Keep the output-write action as a proposed design until the report owner confirms the publisher and exact destination. Then document that approval and test the approved write scope separately from the required read and privilege-deny cases.
+
 ## Zero Trust Decision
 
 ```text
@@ -78,6 +80,8 @@ These are target-state tests. They stay expected outcomes until executed in an a
 | Revocation | Repeat a previously allowed read after trust or grant removal | Deny | Revocation record and denied repeat request |
 
 The offline simulator covers synthetic allow, privilege deny, revocation, and local cleanup. It does not test federation claims, provider policy layers, provider audit events, or live object deletion.
+
+Removing a trust relationship blocks future exchanges that use that trust. It does not, by itself, prove that already issued tokens or active sessions have ended. For a live revocation test, identify the provider's session invalidation behavior, revoke or wait for the credential to expire as designed, then retry the previously allowed request and capture its decision. Keep this provider-specific check `not run` in the offline route.
 
 ## Migration Order
 

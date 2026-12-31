@@ -179,6 +179,8 @@ Inicie o cronômetro quando o participante receber a pergunta. Pare quando abrir
 
 **Caminho de conclusão sem índice:** percorra as seis perguntas com o mapa e a pesquisa nativa, preserve as linhas preenchidas, explique uma falha de pesquisa ou resultado obsoleto e escolha a consulta direta ou um ajuste no mapa. Um serviço RAG opcional não é necessário para concluir o curso. Se não houver sandbox aprovada, marque o resultado como Not run.
 
+**Avalie uma resposta com o número certo e a fonte errada.** Suponha que a busca retorne 30 dias de uma proposta substituída. O requisito vigente também indica 30 dias, mas exclui as cópias de segurança. Registre separadamente a coincidência do valor, a referência desatualizada e a exceção omitida. Exija a releitura de REQ-17 antes de aceitar o escopo.
+
 ## Escolha a rota funcional mais simples
 
 **Justifique outro serviço com dificuldade medida.** Se os registros conhecidos forem encontrados rapidamente no mapa, um índice adiciona trabalho de autorização e invalidação sem resolver um problema demonstrado. Se pesquisas repetidas por decisões desconhecidas falharem, compare um teste delimitado de recuperação com essas falhas específicas.

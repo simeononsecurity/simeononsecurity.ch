@@ -100,6 +100,8 @@ Bewerk de bestanden nog niet.
 
 **Zet geen inloggegevens in deze bestanden.** Gebruik in echte projecten de goedgekeurde geheimenopslag. Dit lab heeft geen tokens of omgevingsvariabelen nodig.
 
+**Controleer de verwijzingen na het terugzetten.** Als je het archief opnieuw uitpakt, krijg je beide bestanden met eisen. Vraag de lezer voor het filter de regel met `open` en `done` aan te wijzen. Vraag voor de eindopdracht waar de structuur van een leeg rapport is vastgelegd. Verwijzen beide antwoorden naar hetzelfde bestand, verbeter dan de taakomschrijving voordat je het werk overdraagt.
+
 ## Oefen en controleer
 **Resultaat:** een schone lokale `AGENTS.md` met de zes punten hierboven en optioneel een `CLAUDE.md` die deze importeert. De eerste drie punten noemen eis, implementatie en tests. Bewaar de bestanden in je uitgepakte kopie. Voer de conflictvraag met je agent uit of beantwoord die zelf.
 

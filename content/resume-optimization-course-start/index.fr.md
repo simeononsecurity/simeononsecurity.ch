@@ -26,6 +26,20 @@ Ce cours vous donne un processus de rédaction et de revue reproductible. Un [ou
 
 Pour une analyse approfondie de l'outil, lisez : **[ATS Resume Improver : optimiseur de CV IA gratuit et auto-hébergeable](/articles/ats-resume-improver-ai-powered-resume-optimizer/)**.
 
+## Dossier fictif pour les exercices
+
+Pour les modules 5, 7, 8 et 9, utilisez ce dossier si vous préférez éviter une offre ou un CV réels. Il comprend une offre réaliste, des éléments vérifiables pour le CV et un accusé de réception simulé. Gardez les mêmes faits partout.
+
+**Offre fictive :** Northstar Library recrute un technicien débutant en assistance informatique. Missions : configurer les postes Windows, gérer les accès des comptes et des groupes, documenter les tickets, résoudre les problèmes réseau simples et expliquer les solutions aux utilisateurs. Compétences : service client, rédaction claire, bases de Windows et des réseaux. Certification A+ appréciée. CV obligatoire, lettre facultative, PDF ou DOCX. Référence `NSL-IT-204`, échéance fictive `2026-09-30`.
+
+**Éléments fictifs du CV :** En six mois de stage en assistance, Jordan Lee a enregistré 140 tickets, documenté les premières interventions, préparé 18 portables Windows selon une liste de contrôle approuvée et transmis 12 incidents réseau au niveau supérieur avec symptômes et résultats des tests. Jordan a terminé la préparation A+ sans obtenir la certification, créé un laboratoire personnel de deux machines virtuelles et documenté trois exercices de dépannage DNS et de passerelle. N’inventez aucun chiffre de l’employeur ni droit d’administration en production.
+
+**Accusé simulé :** Candidature au poste de technicien débutant en assistance informatique, référence `NSL-IT-204`, déposée le `2026-09-14` (date fictive). Confirmation `NSL-DEMO-8842`. État : envoyée. Exemple pédagogique sans envoi réel.
+
+Adaptez un CV maître à l’offre. Gardez une variante seulement pour une autre famille de métiers exigeant un angle différent. Modifiez l’ordre, la formulation et les priorités sans changer les expériences ni les résultats.
+
+Précision sur les 3 à 4 versions de base conseillées précédemment : partez d’un seul CV complet et réservez les variantes aux métiers distincts. Chaque copie exige un public précis et des changements étayés.
+
 ______
 
 ## Modules du cours

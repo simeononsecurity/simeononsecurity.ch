@@ -252,6 +252,8 @@ GitHub config.json-এ retention_days 7 থেকে 30। RUN-04 v3-এ 30 দ�
 
 Illustrative reference-গুলোর বদলে sandbox-এর observed artifact বসান। Mixed track-এর জন্য আলাদা source version ও review-সহ পুরো package পুনরাবৃত্তি করুন। Reviewer-এর mixed package-এ copied GitHub approval প্রত্যাখ্যান করা উচিত।
 
+**পর্যবেক্ষণ না থাকলে মূল্যায়ন করুন।** ধরুন GitHub দিয়ে শুরু করা পথে আটটি আর মিশ্র পথে সাতটি ঘটনার প্রমাণ আছে। অষ্টমটিতে অবদানকারী ত্রুটি দেখলেও পরে পৃষ্ঠার সংস্করণ কেউ দেখেননি। মিশ্র পথ অসম্পূর্ণ রাখুন। পর্যবেক্ষককে পৃষ্ঠার ইতিহাসে চেষ্টাটি খুঁজতে অথবা পর্যালোচিত প্রাথমিক অবস্থা থেকে আবার পরীক্ষা করতে বলুন।
+
 ## সীমাবদ্ধ সিদ্ধান্ত লিখুন
 
 **ভালো closing decision পরের pilot নির্ধারণ করে**, unrestricted rollout নয়। একই role এবং direct lookup route রেখে আরেকটি synthetic export setting বাছুন। Real data এবং automated publication scope-এর বাইরে রাখুন।

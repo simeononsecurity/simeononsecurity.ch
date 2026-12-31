@@ -53,11 +53,14 @@ The **Purdue Model** layers OT networks from field devices up to enterprise IT. 
 ## Industrial Protocols
 
 Industrial protocols were built for reliability, not security. Most send commands without authentication or encryption.
+Many industrial protocols were designed for reliable process communication and have legacy deployments without modern authentication or encryption. Security depends on the exact protocol variant, device, and configured controls.
 
 | Protocol | Weakness |
 |----------|----------|
 | **Modbus** | No authentication, plaintext commands |
 | **DNP3** | Limited authentication in legacy deployments |
+| **Modbus** | Legacy Modbus/TCP often lacks built-in authentication and encryption; Modbus Security adds TLS in supported deployments |
+| **DNP3** | Legacy deployments vary; DNP3 Secure Authentication is available on supported devices |
 | **Profinet** | Exposed to spoofing and replay |
 
 An attacker who reaches a Modbus network can read and write register values directly, which changes how equipment behaves.
@@ -74,6 +77,27 @@ An attacker who reaches a Modbus network can read and write register values dire
 | **Strong credentials** | Replaces default passwords on every device |
 
 Segmentation is the single most effective control, since it keeps a compromised IT host away from the control layer.
+Segmentation is a foundational boundary control, but it does not replace asset hardening, identity checks, safe engineering practice, monitoring, and tested recovery.
+
+## Plan for loss of a sensor
+
+A facilities dashboard shows a steady tank level, but the **last update** is twenty minutes old. The value might be stale. Notify the operator and follow the site procedure for independent confirmation before anyone relies on the reading.
+
+The **controls engineer** should identify the effect of lost telemetry and the approved safe response. The network team should document dependencies on gateways and time sources. *A network isolation decision needs a safety review whenever the action affects process visibility or control.*
+
+## Verify the deployed Modbus security variant
+
+Legacy Modbus transports commonly lack built-in authentication and encryption, but Modbus Security adds TLS and certificate-based authentication to supported deployments. Identify the exact device, protocol variant, firmware, network path, and configured security mode. Keep OT discovery passive unless the owner and safety team approve a specific active test, window, and recovery plan.
+
+Network reachability does not grant authorization to read or write a controller register. For an authorized assessment, identify the protocol variant and device role, confirm the approved register range and read/write permissions with the control owner, and check interlocks, process state, and rollback steps with the safety team. Use a simulator or isolated test fixture when possible. Stop before any write that could alter a live process outside the signed test plan.
+
+Apply least exposure to OT services. Permit only required source systems, destinations, protocols, and ports across conduits. Remove unused listeners and remote administration paths, and record each exception with an owner, purpose, review date, and compensating control. Validate the rule against an approved flow inventory and a safe test path.
+
+## Compare unexpected device activity with process evidence
+
+An IoT gateway contacts an unapproved service after a maintenance window. Check firmware provenance, approved destinations and the device’s assigned credentials. An OT controller reports an unplanned setting change. Ask the operations owner to compare the independent sensor readings, controller history and safety limits before changing network or equipment state.
+
+An IoT incident might expose device data. An OT incident also requires a review of physical effects and safe operation. Confirm what the specific system controls before deciding which response procedures apply.
 
 ## Next Steps
 

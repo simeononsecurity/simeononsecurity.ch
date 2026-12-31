@@ -252,6 +252,8 @@ Decizie: susținută doar pentru fluxul sintetic GitHub-first
 
 Înlocuiește fiecare referință ilustrativă cu un artefact observat din sandbox. Repetă pachetul complet pentru traseul Mixed cu propriile versiuni de surse și evaluări. Evaluatorul trebuie să respingă o aprobare GitHub copiată în pachetul Mixed.
 
+**Evaluează o observație lipsă.** Presupune că există dovezi pentru toate cele opt cazuri ale traseului care începe cu GitHub și șapte ale celui mixt. La al optulea, colaboratorul a văzut o eroare, dar nimeni nu a verificat versiunea rezultată a paginii. Lasă traseul mixt incomplet. Cere observatorului să găsească încercarea în istoricul paginii sau să repete cazul de la o bază verificată.
+
 ## Scrie o decizie limitată
 
 **O decizie finală utilă numește următorul pilot**, nu o lansare fără limite. De exemplu, alege o altă configurare de export sintetic cu aceleași roluri și o rută de căutare directă, lăsând datele reale și publicarea automată în afara domeniului.

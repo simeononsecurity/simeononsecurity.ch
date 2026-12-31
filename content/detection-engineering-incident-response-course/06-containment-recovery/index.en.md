@@ -60,6 +60,12 @@ Write a card for endpoint isolation, mailbox rule removal, credential recovery, 
 
 Recovery does not end when a device boots. **Restoration needs security checks and owner acceptance.**
 
+### Work through a failed recovery gate
+
+Suppose the rebuilt endpoint reports healthy and Morgan signs in with a new factor. The mail lead still sees invoice messages moving out of the inbox. Keep the **mail gate open**. Preserve one affected message identifier and its delivery time, then compare the rule history, delegated access and message trace before deciding what caused the move.
+
+For the four technical gates in the exercise, record identity, endpoint, mail and monitoring separately. Add the **business decision** as the fifth entry in the capstone. In this example, the service owner needs the unresolved mail impact and the next review time before considering a return to service.
+
 ## Improve the System
 
 Create work items from observed gaps:

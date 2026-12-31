@@ -185,6 +185,8 @@ Ne considère pas cette passation comme une approbation ni une autorisation de p
 
 Remettez cet inventaire à un second lecteur sans l’ancienne conversation. La transmission est réussie uniquement si cette personne retrouve les quatre états, nomme l’exclusion des sauvegardes, identifie `base-001` comme révision protégée actuelle et recommande une étape de récupération examinée par le propriétaire. Un échec de révision, une exception manquante ou une reprise sans fondement entraîne un échec. Consignez les références aux sources du lecteur et toute correction avant une nouvelle écriture.
 
+**Repérez les modifications annulées.** Un réviseur a relevé 7 jours à la révision 1. Le délai est passé à 30 jours puis est revenu à 7. Malgré cette concordance avec le relevé initial, confrontez de nouveau la proposition fondée sur la révision 1 aux décisions prises. Consignez la décision intermédiaire et demandez au responsable si l’ancienne proposition répond toujours au besoin.
+
 ## Décider de reprendre
 
 | Résultat du contrôle préalable | Décision de reprise |

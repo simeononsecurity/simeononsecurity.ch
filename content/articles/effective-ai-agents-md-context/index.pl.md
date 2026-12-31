@@ -100,6 +100,8 @@ Na razie nie edytuj plików.
 
 **Nie wklejaj danych uwierzytelniających do tych plików.** W prawdziwym projekcie używaj zatwierdzonego menedżera sekretów. To laboratorium nie potrzebuje tokenów ani zmiennych środowiskowych.
 
+**Sprawdź odwołania po przywróceniu stanu początkowego.** Po ponownym rozpakowaniu archiwum otrzymasz oba pliki z wymaganiami. W przypadku filtra poproś czytelnika o wskazanie wiersza zawierającego `open` i `done`. W przypadku projektu końcowego zapytaj, skąd pochodzi struktura pustego raportu. Jeśli obie odpowiedzi wskazują ten sam plik, popraw opis zadania przed przekazaniem pracy.
+
 ## Ćwicz i sprawdź
 **Wynik:** czysty lokalny `AGENTS.md` z sześcioma punktami powyżej oraz opcjonalny `CLAUDE.md`, który go importuje. Pierwsze trzy punkty wskazują wymaganie, implementację i testy. Zostaw pliki w rozpakowanej kopii. Uruchom z agentem polecenie o konflikcie albo odpowiedz samodzielnie.
 

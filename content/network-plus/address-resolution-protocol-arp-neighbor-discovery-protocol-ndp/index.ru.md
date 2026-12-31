@@ -190,3 +190,4 @@ ARP отвечает за разрешение IP-адресов в MAC-адре
 - [Arpwatch](https://github.com/Arpwatch/arpwatch)
 - [Wireshark](https://www.wireshark.org/)
 - [Экзамен по сертификации CompTIA Network+](https://www.comptia.org/certifications/network)
+- [Действующие цели экзамена CompTIA Network+ N10-009, версия 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

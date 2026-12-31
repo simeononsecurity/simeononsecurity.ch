@@ -26,6 +26,20 @@ Este curso te ofrece un proceso repetible de escritura y revisión. Una [herrami
 
 Para un análisis profundo de la herramienta, lee: **[ATS Resume Improver: optimizador de currículums con IA gratuito y autoalojable](/articles/ats-resume-improver-ai-powered-resume-optimizer/)**.
 
+## Material ficticio de práctica
+
+Usa este material en los módulos 5, 7, 8 y 9 si prefieres evitar ofertas o currículos reales. Incluye una vacante realista, datos comprobables para el currículo y un acuse simulado. Mantén los mismos hechos en todos los módulos.
+
+**Oferta ficticia:** Northstar Library busca un técnico de soporte informático de nivel inicial para configurar equipos Windows, gestionar accesos de cuentas y grupos, documentar incidencias, resolver problemas básicos de red y explicar las soluciones a los usuarios. Requiere atención al cliente, redacción clara y fundamentos de Windows y redes. Se valora A+. Currículo obligatorio y carta opcional en PDF o DOCX. Referencia `NSL-IT-204`, cierre ficticio `2026-09-30`.
+
+**Datos ficticios del currículo:** En seis meses de prácticas de soporte, Jordan Lee registró 140 solicitudes, documentó los pasos de respuesta inicial, preparó 18 portátiles Windows con una lista aprobada y derivó 12 incidentes de red con síntomas y resultados de pruebas. Jordan completó un curso de preparación para A+ sin obtener la certificación, montó un laboratorio doméstico con dos máquinas virtuales y documentó tres ejercicios de diagnóstico de DNS y puerta de enlace. No inventes métricas de la empresa ni atribuyas permisos de administración en producción.
+
+**Acuse simulado:** Solicitud para técnico de soporte informático de nivel inicial, referencia `NSL-IT-204`, enviada en la fecha ficticia `2026-09-14`. Confirmación `NSL-DEMO-8842`. Estado: enviada. Ejemplo del curso sin envío real.
+
+Adapta un currículo maestro a la oferta. Conserva una variante solo si otra familia profesional exige un enfoque distinto. Cambia el orden, la redacción y el énfasis sin alterar la experiencia ni los resultados.
+
+La recomendación anterior de 3 o 4 versiones base se aclara así: empieza con una versión completa y reserva las variantes para familias profesionales distintas. Evita duplicar archivos sin un público definido y cambios respaldados por pruebas.
+
 ______
 
 ## Módulos del curso

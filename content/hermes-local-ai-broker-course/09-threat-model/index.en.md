@@ -42,6 +42,12 @@ A request flows left to right. Identity, data, and authority change hands at eac
 
 The sections below walk the chain one boundary at a time. Each table lists the attack, the control in this stack, and where each control is proven. The columns stay narrow on purpose so the tables read on a phone.
 
+### Trace one request through all five reviews
+
+The diagram names four components. The **five reviews** below separate the broker’s entry checks from its internal processing and include the GPU host beneath the runtime. Draw a second path for a local process connecting directly to the runtime. Which checks still apply?
+
+A local request skipping the gateway and broker also skips their identity records, spending limits and routing rules. List the host accounts allowed to reach the runtime and identify the local control enforcing each restriction. A missing broker event alone leaves direct access unresolved.
+
 ## Boundary One: The Private Edge
 
 The edge decides who even reaches the broker. Identity comes from the tailnet. The Tailscale gateway resolves the caller's address to a login, device, and tags, so a client does not forge its own identity. Access is deny-by-default: network reachability to the gateway grants no model access until a matching grant allows it.

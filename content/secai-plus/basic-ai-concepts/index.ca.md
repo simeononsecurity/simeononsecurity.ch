@@ -65,6 +65,12 @@ Després de l'entrenament base, adapteu i reduïu el model per a producció:
 - **La validació del model** prova un model entrenat amb dades reservades per confirmar que generalitza en lloc de memoritzar.
 - Una **època** és una passada completa de tot el conjunt de dades d'entrenament pel model.
 
+### Compara un model més petit amb un de referència
+
+Un equip vol classificar incidències més de pressa. La **poda** elimina determinats paràmetres o estructures. La **quantificació** redueix la precisió numèrica. Mesura totes dues tècniques al maquinari de destinació. Cap no garanteix més velocitat ni el manteniment de l'exactitud per a les classes poc freqüents.
+
+Per a l'**objectiu 1.1**, compara els models amb els mateixos casos reservats. Si el de referència detecta 19 de 20 incidències urgents i el petit en detecta 15, la sensibilitat baixa del 95 % al 75 %. *Si exigeixes una sensibilitat mínima del 90 % per a incidències urgents, descarta el model petit encara que millori l'exactitud global.*
+
 ## Enginyeria de prompts
 
 Dirigiu el comportament d'un model mitjançant els prompts i els rols que li doneu, sense reentrenar-lo.
@@ -98,6 +104,8 @@ Els models només són tan bons com les seves dades, així que gestioneu-les i v
 
 *El llinatge i la procedència confonen molta gent. La procedència és l'origen, el llinatge és el viatge complet, incloent-hi cada canvi pel camí.*
 
+**Evita fuites de dades entre conjunts (1.2 i 1.3).** Agrupa els registres per incident abans de separar entrenament, validació i prova. Per a aquesta comparació, aplica l'augment de dades i l'equilibratge de classes només a l'entrenament. Mantén freqüències de classe realistes al conjunt d'avaluació final. Si dues versions d'una incidència queden en conjunts diferents, torna a agrupar i repeteix l'avaluació.
+
 ## Tipus de dades
 
 Les dades es presenten en tres formes, i la forma determina com les emmagatzemeu i les processeu.
@@ -116,6 +124,8 @@ Per mantenir les sortides exactes i actualitzades, fonamenteu un model en coneix
 - **Les incrustacions** són representacions vectorials numèriques de dades que capturen el significat, de manera que els elements similars queden a prop els uns dels altres en l'espai vectorial.
 - **L'emmagatzematge vectorial** és una base de dades d'incrustacions que permet cerques ràpides per similitud per trobar el contingut més rellevant per a una consulta.
 - **La marca d'aigua** incrusta un senyal oculta i detectable per identificar contingut generat per IA o per fer una empremta d'un model.
+
+**Què indica l'absència d'una marca d'aigua (1.2)?** Un detector no troba la marca en una còpia comprimida d'un vídeo de formació. Anota «marca no detectada» i demana l'original i el registre de procedència. Un generador aliè al sistema de marcatge o una errada de detecció donarien el mateix resultat. [NIST AI 100-4](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-4.pdf) explica l'efecte de l'edició sobre la detecció.
 
 *La RAG redueix les al·lucinacions donant al model fets que pot citar, però els documents recuperats esdevenen una nova superfície d'atac. Els documents d'origen enverinats arriben directament a la resposta.*
 
@@ -151,6 +161,22 @@ La IA responsable manté les persones al control de les decisions importants. El
 - **La validació humana** fa que una persona confirmi que la sortida d'un model és correcta abans de confiar-hi o actuar-hi.
 
 *Feu servir humà en el bucle quan una decisió individual necessita aprovació, i supervisió humana quan governeu el sistema en conjunt. La distinció apareix tant en aquest domini com en el domini 4.*
+
+## Interpreta els resultats de la IA sense exagerar
+
+Els conceptes se superposen i no formen una jerarquia estricta. L'aprenentatge estadístic agrupa nombrosos mètodes i sovint inclou l'aprenentatge automàtic. La IA generativa designa una família de tasques. Els transformadors i les GAN són arquitectures. Un sistema generatiu pot prescindir de totes dues.
+
+Un LLM genera una continuació probable a partir de l'entrada i dels paràmetres apresos. La fluïdesa no demostra un raonament correcte, dades actuals ni accés a una font autoritzada. Contrasta la resposta amb la tasca, les proves i l'impacte abans de refiar-te'n. El prompt o el rol modifica les instruccions sense imposar permisos ni confidencialitat.
+
+RAG afegeix material recuperat al context sense garantir dades correctes ni citacions. Comprova la titularitat, la vigència, els permisos i la qualitat de la recuperació. Tracta el text com a entrada no fiable per possibles instruccions malicioses o dades manipulades. Verifica l'autorització durant la recuperació i exigeix referències a passatges concrets quan calguin proves.
+
+La validació amb dades reservades mesura la generalització abans del llançament. En producció, comprova si la configuració correspon al model aprovat, si el comportament varia i si els usuaris aconsegueixen generar respostes insegures. Documenta la partició de dades, les condicions i el llindar d'acceptació per delimitar el resultat.
+
+## Matisos sobre els hipertrucatges i els formats estructurats (objectius 1.1 i 1.2)
+
+Les xarxes generatives antagòniques (GAN) produeixen contingut sintètic i hipertrucatges. Els models de difusió i altres models generatius també creen o modifiquen contingut. La família del model aporta context sense demostrar l'autenticitat d'una imatge, una veu o un vídeo.
+
+JSON i XML admeten esquemes i validació sense exigir un esquema universal. JSON Schema i XML Schema permeten imposar estructures, tipus i restriccions per aplicació. Valida amb l'esquema esperat pel sistema receptor i conserva de manera segura les entrades inesperades o mal formades per analitzar-les.
 
 ## Passos següents
 

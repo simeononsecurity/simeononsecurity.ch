@@ -189,6 +189,23 @@ ______
 
 Zusammenfassend lässt sich sagen, dass das Verständnis der Netzwerkgrundlagen entscheidend für den Aufbau und die Wartung zuverlässiger und effizienter Netzwerkinfrastrukturen ist. Das **OSI-Modell** bietet einen Rahmen, um zu verstehen, wie Daten über verschiedene Netzwerkschichten übertragen und verarbeitet werden. Darüber hinaus hilft das Wissen über **Netztopologien** beim Entwurf von Netzwerken, die bestimmte Anforderungen an Skalierbarkeit, Fehlertoleranz und Kosteneffizienz erfüllen. Indem wir uns mit verschiedenen **Netzwerktypen**, **virtuellen Netzkonzepten** und **Provider-Links** vertraut machen, können wir bei der Einrichtung und Verwaltung von Netzen fundierte Entscheidungen treffen.
 
+## Prüfungsziele zu Topologie und Verkehrsrichtung
+
+Im dreistufigen Campusnetz binden Zugangsswitches Endgeräte an. Verteilungsswitches bündeln Zugänge und setzen Richtlinien um. Der Kern transportiert Daten schnell. Ein zusammengefasster Kern vereint Verteilung und Kern. Bei Spine-Leaf verbindet sich jeder Leaf mit jedem Spine. So wird Ost-West-Verkehr zwischen Servern planbar. Nord-Süd-Verkehr verbindet Rechenzentrum und externe Netze. Bei Hub-and-Spoke läuft Zweigstellenverkehr über einen zentralen Knoten. Ein vermaschtes Netz bietet mehrere Wege, erhöht aber Verbindungs- und Verwaltungskosten. Vergleichen Sie im Diagramm Ausfallbereiche, Verkehrswege und Wachstumsbedarf.
+
+### Eine Anfrage durch die Schichten verfolgen (Ziele 1.1 und 1.6)
+
+PC-A fordert über R1 eine Seite von SRV1 an. Die Verkabelung bildet um jeden Zugangsswitch einen **Stern**. Die separate Leitung von R1 zu R2 ist eine direkte **Punkt-zu-Punkt-Verbindung**. Die lokale Serveranfrage braucht den Weg zu R2 nicht.
+
+| Schicht | Erkennbare Merkmale |
+|---|---|
+| Bitübertragung und Sicherung | Die Signale übertragen einen Ethernet-Rahmen an die MAC-Adresse des Gateways. Die Rahmenprüfsequenz steht im **Schlussteil**. R1 erzeugt für das nächste Netz einen neuen Rahmen. |
+| Vermittlung und Transport | Die Ziel-IP bleibt die von SRV1. TCP nutzt Ports und Sequenznummern. Der UDP-Kopf enthält Quellport, Zielport, Länge und Prüfsumme, aber keine Sequenznummer. |
+| Sitzung, Darstellung und Anwendung | Sitzungsfortbestand, Textkodierung und HTTP-Antwort zeigen drei Funktionen. Eine funktionierende TCP-Verbindung allein belegt keine davon. |
+
+**Diagnose prüfen.** Der Browser erhält eine HTTP-Erfolgsmeldung, zeigt aber unlesbare Zeichen. Vergleichen Sie zuerst angegebene und tatsächliche Textkodierung. Die OSI-Darstellungsschicht beschreibt diese Funktion auch dann, wenn die Anwendung selbst dekodiert.
+
 Referenzen:
 - [OSI Model - Cisco](https://learningnetwork.cisco.com/s/article/osi-model-reference-chart)
 - [How Does the Internet Work? - Stanford University](https://web.stanford.edu/class/msande91si/www-spr04/readings/week1/InternetWhitepaper.htm)
+- [Aktuelle Prüfungsziele für N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

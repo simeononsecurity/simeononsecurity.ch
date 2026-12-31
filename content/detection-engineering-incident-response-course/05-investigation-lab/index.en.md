@@ -67,6 +67,8 @@ jq -r '[.timestamp, (.host // .device), .user, .event_type, (.source_ip // .dest
 
 List unique users, hosts, IP addresses, domains, hashes, application names, rule names, and task names. Mark documentation addresses and `.test` domains as synthetic indicators.
 
+**Inspect the values in the hash field.** The document in `E-2001` and script in `E-2004` have 64 hexadecimal characters each. Values such as `known-office-binary` and `approved-inventory-script` are fixture labels. Keep them in your notes and exclude them from searches requiring a SHA-256 digest. The files containing the original document and script bytes are absent, so you cannot independently verify those two artifact hashes.
+
 Expected high-interest entities include:
 
 - **Identity:** `morgan.lee@example.test`
@@ -93,6 +95,12 @@ Create a table with source, event ID, fact, and interpretation. Include at least
 10. `E-2006` connects to the matching destination.
 
 The identity and endpoint chains overlap in time. **The evidence does not establish whether one actor controlled both paths.** Treat shared timing and user identity as correlation, then seek provider and network detail.
+
+### Reconstruct the DNS sequence
+
+Insert each DNS row at its own timestamp. On the affected endpoint, `D-3003` returns the destination address at 14:02:46 UTC. The connection in `E-2006` follows three seconds later. The next lookup, `D-3004`, occurs at 14:05:17, after the connection.
+
+The DNS rows lack a process identifier. Record the match by host, address and time. The connection event reports a destination port and byte count but leaves the transport protocol, application protocol and transferred content unspecified. Request process-linked DNS telemetry and network session records before attributing the lookup to a specific process or naming a protocol.
 
 ## Step 4: Test Alternatives
 

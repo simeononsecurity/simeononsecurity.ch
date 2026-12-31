@@ -259,6 +259,10 @@ Evidence locations: A, B, C, D with source URLs and timestamps
 
 **Evaluate your brief** by asking another reader to reconstruct the reasoning from the preserved evidence. They should distinguish what you observed, what you inferred, and what remains unresolved. A persuasive paragraph without traceable sources is not a finished intelligence product.
 
+## Minimize personal data in a brief
+
+A public notice confirms a supplier relationship and includes an employee’s private phone number. **Cite the notice and relevant passage** in the brief. Omit the number from the working extract. If the agreement requires an original copy, store the original under restricted access and record the redaction in the review copy.
+
 ## Check Your Understanding
 
 1. **Collection:** does public availability guarantee an unobserved lookup?

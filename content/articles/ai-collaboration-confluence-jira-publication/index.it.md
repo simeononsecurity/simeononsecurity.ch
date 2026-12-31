@@ -206,6 +206,8 @@ Le etichette sono illustrative e non costituiscono prove di un tenant. Il regist
 
 **Scegli in base allo stato attuale e alla decisione del responsabile.** Il completamento richiede approvazioni aggiornate e controlli praticabili. Una compensazione richiede la revisione del ripristino rispetto alle modifiche intervenute. Un'operazione di recupero è un'altra pubblicazione, non un'eccezione privilegiata alla procedura.
 
+**Distingui la corrispondenza del valore da quella della modifica.** Scaduto il tempo di attesa, chi pubblica legge 30 giorni in REQ-17. La cronologia della pagina mostra che un altro redattore ha cambiato le esclusioni. Lascia la scrittura in sospeso. Confronta il testo integrale e la cronologia delle versioni con il pacchetto congelato e invia le differenze al responsabile del prodotto prima di avanzare nel registro.
+
 ## Controlla il completamento della pubblicazione
 
 **Consegna un pacchetto che un reviewer indipendente possa riconciliare.** Deve trovare la proposta esatta esaminata, le basi delle fonti, entrambe le revisioni di ruolo, ogni esito della scrittura, i valori finali e i limiti di runtime ancora presenti. Chiedigli di identificare il primo passaggio incompleto dopo un'interruzione.

@@ -102,6 +102,8 @@ Do not edit files yet.
 
 **Do not paste credentials into any of these files.** Use the provider's approved secret handling for a real project. The lab needs no tokens or environment variables.
 
+**Check the map after a reset.** A new extraction includes both requirement files. For the filter, ask the reader to point to the line listing `open` and `done`. For the capstone, ask where the empty report shape comes from. If both answers point to the same file, fix the task description before handing off work.
+
 ## Practice and Check
 
 **Your artifact:** a clean local guidance snapshot with the six-bullet `AGENTS.md` above and an optional `CLAUDE.md` import. The first three bullets name requirement, implementation, and tests. Keep the files in your extracted copy. Run the conflict prompt with your agent or answer it manually on the study route.

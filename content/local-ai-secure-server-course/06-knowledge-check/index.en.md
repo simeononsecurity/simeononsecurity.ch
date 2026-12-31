@@ -89,6 +89,10 @@ coverCaption: ""
 
 A passing score is **8 out of 10**. Questions 4, 6, 8, 9, and 10 form the security gate. Answer all five correctly before the capstone.
 
+### Score a borderline attempt
+
+Suppose you miss questions 2 and 8. Record **8/10 overall** and **4/5 on the security gate**. Repair both lesson records, then retry the missed items with the key closed. Keep your original reasoning beside the correction so you see which assumption changed. Wait for a full security score before starting the capstone.
+
 ## Verify Completion
 
 After your attempt, use the [knowledge-check answer key](/local-ai-secure-server-course/08-knowledge-check-answer-key/) to record your score, security-gate score, and corrections. Pass when your total reaches eight, all five security items are correct, and each missed question has a repaired artifact.

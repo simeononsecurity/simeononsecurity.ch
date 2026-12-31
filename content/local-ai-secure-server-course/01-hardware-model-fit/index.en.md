@@ -91,6 +91,12 @@ Record this smaller tag as your fallback. Lesson 2 runs the download and inspect
 
 Treat both models as learning examples. Test output quality against your target task before choosing either one for a service.
 
+### Separate planned and measured headroom
+
+Suppose your host reports **5.5 GiB available** before launch. You set aside 1 GiB for other work. Your planning allowance for the model, context and runtime together is **4.5 GiB**. Keep the 1 GiB reserve labeled as your choice.
+
+At this stage, write “peak memory pending” beside the estimate. After Lesson 3, record the lowest available memory during the target workload and any growth in swap use. If only 0.6 GiB stayed available, the trial missed your reserve by 0.4 GiB even if the answer looked correct.
+
 ## Verify Provenance
 
 Save the exact model identifier, publisher, source, and license from the library record now. In Lesson 2, collect `ollama show` and `ollama ls` output after installing the runtime. Keep that output with your selection record.

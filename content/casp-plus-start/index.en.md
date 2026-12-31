@@ -31,6 +31,7 @@ This course covers all four exam domains in depth. Each domain page includes det
 - [CompTIA SecurityX (CASP+) Practice Test](/casp-plus-practice-test/) — Test your readiness across all four domains
 - [Tips for Passing CompTIA Exams](/articles/tips-and-tricks-for-passing-comptia-exams/)
 - [Official CAS-005 Exam Objectives](https://www.comptia.org/certifications/securityx)
+- [Official CAS-005 objectives, version 7.0 PDF](https://lecbyo.files.cmp.optimizely.com/download/35cf5f02b73211efa0ca8e42e80f1a8f)
 - [Cybersecurity Career Playbook](/cyber-security-career-playbook-start/)
 - [CompTIA Security+ Course](/security-plus-start/) — Foundational prerequisite
 - [CompTIA CySA+ Course](/cysa-plus-start/) — Recommended prerequisite
@@ -142,3 +143,16 @@ Key skills in this domain:
 -----
 
 Work through all four domains, then validate your readiness with the [CompTIA SecurityX Practice Test](/casp-plus-practice-test/). *SecurityX is the new exam name; CASP+ is the legacy name. Some study resources still use CASP+ — both refer to the CAS-005 exam objectives.* For more certification courses and career playbooks, visit [Courses and Playbooks](/courses-and-playbooks/).
+
+## Numbered CAS-005 objective crosswalk
+
+Use the [final CAS-005 objectives, version 7.0 PDF](https://lecbyo.files.cmp.optimizely.com/download/35cf5f02b73211efa0ca8e42e80f1a8f) to compare the published examples with the linked lesson and its study evidence.
+
+| Domain | Numbered objectives | Lesson |
+|---|---|---|
+| 1. Governance, Risk, and Compliance | 1.1–1.5 | [Governance, Risk, and Compliance](/casp-plus/governance-risk-compliance/) |
+| 2. Security Architecture | 2.1–2.6 | [Security Architecture](/casp-plus/security-architecture/) |
+| 3. Security Engineering | 3.1–3.8 | [Security Engineering](/casp-plus/security-engineering/) |
+| 4. Security Operations | 4.1–4.4 | [Security Operations](/casp-plus/security-operations/) |
+
+For each numbered objective, record one explanation, worked decision, or practice result. Add a study note for any official bullet the lesson does not explain or exercise. The linked practice bank contains 447 questions, but bank size alone does not demonstrate coverage of every objective.

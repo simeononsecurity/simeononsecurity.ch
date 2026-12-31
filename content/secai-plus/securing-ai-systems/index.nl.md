@@ -35,6 +35,8 @@ U bedenkt AI-risico niet vanaf nul. U koppelt uw verdediging aan gepubliceerde k
 
 Wanneer u een AI-systeem modelleert op dreigingen, brengt u de datastromen in kaart zoals u bij elke applicatie zou doen. Identificeer de vertrouwensgrenzen rond het model, de trainingsdata, de promptinterface, de afnemers van uitvoer en de acties van agents, en vraag dan wat een aanvaller bij elke grens kan doen.
 
+**Kies een bron (2.1).** Een digitale helpdeskassistent citeert salarisgegevens. Begin bij openbaarmaking van gevoelige informatie in [OWASP LLM Top 10](https://genai.owasp.org/llm-top-10/). Ga na wie toestemming voor het ophalen gaf. Raadpleeg [OWASP Machine Learning Security Top Ten](https://owasp.org/www-project-machine-learning-security-top-10/) voor beoordeling van het trainingsproces. Noteer de gebruikte versie omdat OWASP dit project voor machinaal leren als concept aanduidt.
+
 ## Model- en gatewaycontroles
 
 U hardt het model zelf en zet er daarna een gateway voor die elk verzoek inspecteert en beperkt.
@@ -59,6 +61,20 @@ U hardt het model zelf en zet er daarna een gateway voor die elk verzoek inspect
 Nadat u guardrails hebt geïmplementeerd, moet u bewijzen dat ze werken. **Testen en valideren van guardrails** probeert het model opzettelijk met kwaadaardige en grensgevalprompts om te bevestigen dat de guardrails blokkeren wat ze moeten blokkeren en legitiem gebruik doorlaten.
 
 *Een guardrail die u nooit hebt getest, is een guardrail die u niet kunt vertrouwen. Rode-team uw eigen promptfirewall voordat een aanvaller dat doet.*
+
+### Test de gatewaylimieten (2.2)
+
+Een assistent accepteert **maximaal twee tekstbestanden per verzoek**, elk tot 1 MiB. De gateway staat tien verzoeken per minuut per aanvrager toe. Test elke regel apart met synthetische bestanden en een nieuw tijdvenster.
+
+| Voorbeeldverzoek | Verwacht resultaat |
+|---|---|
+| **Twee korte tekstbestanden** | Doorstaat de controles |
+| **Drie korte tekstbestanden** | Afwijzing wegens aantal |
+| **Een tekstbestand van 2 MiB** | Afwijzing wegens grootte |
+| **Een kleine afbeelding** | Afwijzing wegens modaliteit |
+| **Elfde geldige verzoek binnen één minuut** | Afwijzing wegens frequentie |
+
+Controleer bij elke afwijzing de **beslissing van de gateway** en het aantal modelaanroepen. Verwacht nul aanroepen. Een weigering van het model verbruikt nog steeds rekencapaciteit.
 
 ## Toegangscontrole voor AI
 
@@ -91,6 +107,8 @@ U verlaagt ook het risico van de data zelf voordat die het model ooit bereikt:
 
 *Minimalisering is de goedkoopste controle. Gevoelige data die u nooit hebt verzameld, kan niet lekken, niet worden afgeleid en niet worden gestolen.*
 
+**Controleer indirecte identificatie (2.4).** Een ticket vermeldt geen naam, maar wel de enige nachtdienstleider van een klein filiaal. Een collega herkent de melder. Verwijder dienst en filiaal als alleen de foutcategorie nodig is. Test de resterende velden samen voordat je de steekproef anoniem noemt.
+
 ## Monitoring en auditing
 
 U houdt het systeem continu in de gaten, beschermt het bewijsmateriaal dat het oplevert en controleert de kwaliteit ervan.
@@ -119,6 +137,10 @@ U controleert het model ook op kwaliteit en naleving:
 - **Toegangsauditing** beoordeelt wie het model heeft bevraagd en welke data zij bereikten.
 
 *Kostenmonitoring is een beveiligingscontrole, niet alleen een financiële. Een plotselinge uitgavenpiek is vaak het eerste zichtbare teken van een denial-of-service-aanval op een model of een gelekt API-sleutel.*
+
+**Onderzoek een kostenpiek (2.5 en 2.6).** Een dienst verwerkt vóór en na een release 100 verzoeken per uur. De gemiddelde uitvoer stijgt van 200 naar 800 tokens per verzoek. Het volume verviervoudigt van 20.000 naar 80.000 tokens per uur bij gelijke frequentie. Vergelijk antwoordlengten per modelversie en aanvrager voordat je misbruik vermoedt.
+
+Worden antwoorden langer na een sjabloonwijziging, **test dan een tokenlimiet per antwoord** met voorbeeldgevallen. Controleer of kortere antwoorden het vereiste bewijs bevatten. Alleen de verzoekfrequentie beperken verkort de uitvoer niet.
 
 ## Adversariële aanvallen
 
@@ -187,6 +209,35 @@ Wanneer u het bewijs van een aanval analyseert, kiest u compenserende controles 
 | **Snelheidsbeperking** | Model denial of service, modeldiefstal, membership inference |
 
 *Examenscenario's geven u symptomen en vragen om de oplossing. Lees het bewijs, benoem de aanval en kies dan de controle uit deze tabel die hem stopt. Het enkele beste antwoord is gericht op de specifieke beschreven techniek.*
+
+## Examendoelen rond gegevensgebruik en prioritering van modelrisico’s
+
+Bescherm gegevens tijdens verwerking, opslag en overdracht. Vertrouwelijke verwerking en beveiligde enclaves beschermen bepaalde werklasten afhankelijk van platform en inrichting. Behoud toegangscontrole, sleutelbeheer, veilige invoerverwerking en verificatie van de beheerder. Documenteer welke gegevens binnenkomen, waar verwerking plaatsvindt, wie sleutels beheert en hoe uitvoer en logboeken bewaard blijven.
+
+Rangschik bevindingen naar getroffen bedrijfsmiddel, bereikbare interface, gevoeligheid, uitbuitbaarheid, bedrijfsimpact en bestaande beveiliging. Een CVE-score helpt bij de beoordeling van een kwetsbaar onderdeel. De score alleen beoordeelt geen promptinjectieroute, modelgedrag of latere bedrijfsschade. Noteer bewijs en onzekerheid per ernstniveau en toets de specifieke route opnieuw na maatregelen. Vergelijk met het [overzicht van examendoelen CY0-001](/secai-plus-start/) en de openbare beveiligingsdocumentatie van het platform.
+
+## Grenzen van maatregelen en bewijskwaliteit
+
+Maatregelen verlagen risico’s zonder veiligheid te bewijzen. Filters en vangrails missen soms indirecte, meertalige, gecodeerde of meerstapsaanvallen. Combineer ze met minimale hulpmiddelrechten, uitvoervalidatie, goedkeuring voor ingrijpende acties en tests op basis van werkelijke gegevensstromen. Een geslaagde test geldt alleen voor dat geval en die configuratie.
+
+Een vertrouwensscore helpt alleen na kalibratie voor de taak en controle met bekende uitkomsten. Een hoge score garandeert geen juistheid. Veel generatieve modellen tonen geen betrouwbare kans op feitelijke juistheid. Eis onafhankelijk bewijs of menselijke toetsing bij grote gevolgen.
+
+Gewone inferentie impliceert geen versleuteling tijdens gebruik. Bij passende hardware, werklast, attestatie en sleutelvrijgave beschermt vertrouwelijke verwerking bepaalde processen tegen sommige infrastructuurbeheerders. Noteer de vertrouwensgrens en resterende blootstelling. Controleer vóór bevestiging van verwijdering de afscherming in replica’s, caches, logboeken, reservekopieën en afgeleide gegevensverzamelingen.
+
+## Onderzoek een zoekresultaat over teamgrenzen heen
+
+Een assistent citeert een afgeschermd salarisdocument in een antwoord aan een servicedeskgebruiker. *Waar ging de eerste toegangsbeslissing mis?*
+
+| Leerdoel | Controlepunt | Verwachte beslissing |
+|---|---|---|
+| **2.1 Dreigingsmodel** | Volg het verzoek via gateway, ophaaldienst, model en antwoordcache. | Markeer veranderingen van identiteit of documentrechten. |
+| **2.2 Systeemcontroles** | Vergelijk met synthetische gegevens een nieuw en een opgeslagen antwoord. | De cache moet de rechten van de huidige aanvrager respecteren. |
+| **2.3 Toegang** | Vergelijk zoekresultaten voor een salariscontroleur en een servicedeskgebruiker. | Alleen de controleur krijgt de afgeschermde passage. |
+| **2.4 Gegevensverwerking** | Bekijk de naar het model gestuurde tekst. | Verwijder verboden passages vóór inferentie, ook bij latere filtering. |
+| **2.5 Bewaking** | Koppel verzoek-ID, rol, document-ID, beleidsbeslissing en cachestatus. | Maak reconstructie mogelijk zonder salaristekst in logboeken. |
+| **2.6 Reactie** | Bepaal of de passage uit de ophaaldienst of gedeelde cache kwam. | Isoleer de route, herstel filtering of cachescheiding en test beide rollen na intrekking opnieuw. |
+
+**Beoordeel de hertest zorgvuldig.** Verwacht na intrekking van de salarisrol van de controleur een weigering voor beide gebruikers. Gebruik een andere bevoegde controleur als positieve controle om een totale storing van een geslaagde reparatie te onderscheiden.
 
 ## Volgende stappen
 

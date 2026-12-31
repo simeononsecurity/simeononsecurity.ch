@@ -123,6 +123,8 @@ PASS: consistency only, human approval remains required
 
 **Începe de la o extragere nouă pentru fiecare rulare.** Comanda `cp -R baseline candidate` presupune că `candidate/` nu există. Șterge directorul temporar al candidatului numai după salvarea dovezilor necesare sau extrage arhiva într-un director nou și gol. Copierea într-un candidat existent creează înregistrări imbricate sau învechite.
 
+**Citește mai întâi propunerea nemodificată.** În versiunea inițială, propunerea `PROP-042` indică șapte zile atât în `from_days`, cât și în `to_days`. Cerința include deja câmpul `approved`. În această etapă, o verificare reușită arată că înregistrările coincid pentru durata de șapte zile. Păstrează rezultatul alături de datele de referință, ca să nu confunde nimeni prima verificare reușită cu o dovadă a trecerii la treizeci de zile.
+
 ## Specifică testele de acceptare
 
 | Caz | Raționament așteptat | Dovezi |

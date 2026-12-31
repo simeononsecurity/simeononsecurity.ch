@@ -54,6 +54,8 @@ dig example.com ANY +noall +answer
 whois example.com
 ```
 
+**Evidence limits.** BGP announcements describe routing and do not establish legal ownership. Registration contacts might be redacted. [RFC 8482](https://www.rfc-editor.org/rfc/rfc8482.html) permits minimal responses to DNS ANY queries, so an incomplete answer says little about the contents of a zone.
+
 ## Recon Tooling
 
 | Tool | Use |
@@ -64,6 +66,22 @@ whois example.com
 | **Recon-ng** | Modular OSINT framework |
 
 Try the on-site [Shodan IP lookup tool](/shodan_ip/) to see exposed service data for an address. *Use these tools only against assets in your authorized scope.*
+
+## Retire an outdated public contact
+
+An old conference bio and a copied staff directory both list a former employee as your billing contact. **Trace the source** before counting two independent disclosures. If the directory copied the bio, both entries support one historical claim.
+
+Ask the content owner to replace the personal address with a monitored role address and request corrections from other publishers. **Record each publisher’s response** separately. *A corrected staff page leaves older copies and cached results unresolved.*
+
+## Protect people during authorized information gathering
+
+Verify a staff member's identity and role through an approved independent channel before accepting a disclosure about systems, schedules, or contacts. A caller's name, profile photo, or caller ID does not prove identity. Ask only for information authorized by the engagement, record the source and time, and stop if a request moves outside the agreed scope.
+
+Before a staff member shares information, verify the requester's identity, role, business need, and authority through an approved independent channel. Do not rely on a familiar name, urgent claim, email signature, or caller ID. Share only information permitted by the engagement and organization policy, and route uncertain requests to the designated owner.
+
+## Compare a website with a web service
+
+A company website lists office locations for visitors. A partner web service describes fields for automated order updates. For **website footprinting**, review the owner’s archived pages for outdated contact details. For **web-service footprinting**, compare published interface documentation with the approved service inventory. A retired interface still listed in a manual needs a documentation check before anyone reports an active service.
 
 ## Next Steps
 

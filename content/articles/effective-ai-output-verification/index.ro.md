@@ -108,6 +108,8 @@ total = cost de intrare + cost de ieșire + costuri separate ale instrumentelor
 
 **Rezultatul tău:** copiază această înregistrare și completeaz-o după propria rulare. Înlocuiește „observat” numai cu un rezultat văzut de tine. Alege Acceptă când trec toate verificările necesare, Revizuiește când o corecție are un domeniu limitat și Oprește când sursa, domeniul sau accesul nu sunt clare.
 
+**Verifică dacă testul a trecut dintr-un motiv greșit.** Programul inițial respinge deja argumentele suplimentare. Prin urmare, dacă testezi doar un filtru nevalid, afli prea puțin. Verifică dacă mesajul de eroare identifică valoarea neacceptată și dacă ambele filtre valide funcționează. Dacă pentru toate cele trei intrări apar instrucțiunile de utilizare, probabil rulezi programul inițial sau o copie de lucru greșită.
+
 ## Verifică ce ai înțeles
 
 1. **Întrebare:** o bază inițială care trece demonstrează că există funcția solicitată? **Răspuns:** Nu. După editare, testează noul comportament de acceptare.

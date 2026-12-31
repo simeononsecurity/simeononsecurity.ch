@@ -206,6 +206,8 @@ The labels above are illustrative, not tenant evidence. Your ledger needs native
 
 **Choose against the current state and owner decision.** Forward completion needs current approvals and workable controls. Compensation needs review of the restoration against intervening edits. A recovery change is another publication, not a privileged exception to the process.
 
+**Distinguish a matching value from a matching change.** After a timeout, the publisher finds thirty days on REQ-17, but the page history shows another editor changed the exclusions. Keep the write unresolved. Compare the full wording and version history with the frozen package and send the difference to the product owner before advancing the ledger.
+
 ## Publication Completion Check
 
 **Deliver a package an independent reviewer reconciles.** They should find the exact reviewed proposal, its source bases, both role reviews, each write result, final values, and remaining runtime limitations. Ask them to identify the first incomplete step after an interruption.

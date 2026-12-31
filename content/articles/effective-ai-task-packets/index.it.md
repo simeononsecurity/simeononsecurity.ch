@@ -100,6 +100,8 @@ Report: file modificati, comandi, risultati osservati e questioni irrisolte.
 
 **Il tuo elaborato:** salva il pacchetto definitivo e una spiegazione di una riga di una condizione di arresto. Consegnalo a un agente di programmazione nella prossima lezione pratica oppure rispondi manualmente ai risultati attesi nel percorso di studio.
 
+**Prova a soddisfare le richieste del pacchetto di lavoro con una soluzione errata.** Un programma che restituisse 2 per entrambi i filtri ammessi darebbe il risultato atteso sui dati di esempio. Chiedi una seconda verifica con un elenco temporaneo di due attività aperte e una completata. Aspettati 3 attività in tutto, 2 aperte e 1 completata. Lascia invariato l’esempio fornito.
+
 ## Verifica la comprensione
 
 1. **Domanda:** cosa rende verificabile un pacchetto di attività? **Risposta:** Una fonte, file consentiti, verifiche osservabili e una condizione di arresto.

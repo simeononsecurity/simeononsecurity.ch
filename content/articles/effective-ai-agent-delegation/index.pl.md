@@ -93,6 +93,8 @@ Decyzja: zachowaj krótką wspólną mapę i import dla Claude.
 
 **Subagenci różnią się zależnie od hosta.** Codex, Claude Code i OpenCode inaczej dziedziczą kontekst, obsługują uprawnienia narzędzi i zwracają wyniki. Przeczytaj przewodniki dla [subagentów Codex](https://learn.chatgpt.com/docs/agent-configuration/subagents), [subagentów Claude Code](https://code.claude.com/docs/en/sub-agents) i [agentów OpenCode](https://opencode.ai/docs/agents/) dla zainstalowanego produktu. Nie zakładaj, że agent współdzieli cały kontekst sesji głównej albo działa w odizolowanym worktree.
 
+**Wyjaśnij rozbieżność w raporcie.** Załóżmy, że agent pomocniczy zgłasza obecność opcjonalnego pliku instrukcji w twoim laboratorium, choć sprawdził tylko publiczną dokumentację. Sprawdź plik lokalnie i zaznacz, że obserwacja pochodzi z twojej kontroli. Odnośnik do źródła agenta zostaw tylko przy opisie działania produktu.
+
 ## Ćwicz i sprawdź
 
 **Wynik:** krótki raport agenta dotyczący dokumentacji oraz notatka integracyjna. Na ścieżce nauki użyj nowego czatu i oznacz go jako symulowanego agenta. Nie twierdź, że na tej ścieżce uruchomiono natywnego subagenta.

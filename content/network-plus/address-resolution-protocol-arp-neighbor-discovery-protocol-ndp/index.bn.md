@@ -190,3 +190,4 @@ ARP ইন্সপেকশন এবং MAC ঠিকানা ফিল্ট
 - [Arpwatch](https://github.com/Arpwatch/arpwatch)
 - [Wireshark](https://www.wireshark.org/)
 - [CompTIA Network+ Certification Exam](https://www.comptia.org/certifications/network)
+- [CompTIA Network+ N10-009 পরীক্ষার বর্তমান উদ্দেশ্য, সংস্করণ 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

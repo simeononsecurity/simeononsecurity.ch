@@ -193,6 +193,10 @@ Integrity:
   Camera cover:          yes / no
 ```
 
+## Check Which Version You Restored
+
+Save a harmless document with the line “first draft” and wait for a completed backup. Change the line to “second draft” and let the next backup finish. Restore the **earlier version** to a separate folder. Look for “first draft” in the restored copy and “second draft” in the original. If both show the latest text, check snapshot dates and retention before relying on recovery from accidental edits.
+
 ## Practice and Verify
 
 Work from a standard user account. Keep the encryption recovery key and backup outside the computer.

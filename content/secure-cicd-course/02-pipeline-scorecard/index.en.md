@@ -56,6 +56,12 @@ jobs:
 
 **Inspect every action reference.** A version tag is readable, but a full commit ID better fixes the action code reviewed at a point in time. Record the owner, commit, purpose, and update process. Do not copy a random commit ID from an example into production without checking the action repository.
 
+### Trace a build artifact across jobs
+
+Suppose a pull request uploads a file named `workshop-release`. A separate release job downloads the newest file with this name and publishes the contents. Even with read-only access to the repository, the test job now influences the bytes a privileged job publishes.
+
+Add **artifact origin** to your permissions table. Record the producing run, approved source revision and expected digest. If the release job lacks a trusted link to those values, hold publication and rebuild from the reviewed revision in the protected workflow.
+
 ## Use Scorecard as a Review Queue
 
 **For the local path, open `sample-scorecard.json`.** It is an illustrative finding, not output from Scorecard. Its Pinned-Dependencies score is 3 because the fictional workflow uses mutable tags. Record the check name, score, reason, and a correction. Inspect the `uses: actions/checkout@v7` line above and explain why a reviewed full commit ID would give a stronger pin.

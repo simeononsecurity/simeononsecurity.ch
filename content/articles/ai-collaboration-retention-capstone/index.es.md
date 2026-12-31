@@ -252,6 +252,8 @@ Decisión: respaldado solo para el flujo GitHub-first sintético
 
 Sustituye cada referencia ilustrativa por un artefacto observado del sandbox. Repite todo el paquete para Mixed con sus propias versiones y revisiones. El revisor debe rechazar una aprobación de GitHub copiada en el paquete Mixed.
 
+**Evalúa una observación ausente.** Supón que hay pruebas para los ocho casos de la ruta que empieza con GitHub y siete de la mixta. En el octavo, el colaborador vio un error pero nadie comprobó la versión resultante de la página. Deja incompleta la ruta mixta. Pide al observador que localice el intento en el historial o repita el caso desde una base revisada.
+
 ## Escribir una decisión limitada
 
 **Una decisión final útil nombra el siguiente piloto**, no un despliegue sin límites. Elige otra configuración de exportación sintética con los mismos roles y una ruta de consulta directa. Mantén los datos reales y la publicación automática fuera del alcance.

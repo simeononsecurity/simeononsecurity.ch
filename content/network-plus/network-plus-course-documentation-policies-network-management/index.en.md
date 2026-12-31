@@ -113,6 +113,23 @@ ______
 - [GDPR](https://gdpr.eu/)
 
 
+## Reconcile a service request with three diagrams (objective 3.1)
+
+A service request asks for a desk move with no change to the user’s network access. Record the requester, owner, approval, maintenance window, rollback and acceptance test under one change identifier. Compare the old and proposed records.
+
+| Record | What to check after the move |
+|---|---|
+| **Layer 1** | Follow the outlet through the cable map and patch panel to the new switch port. Use the rack diagram to locate the switch. |
+| **Layer 2** | Check the access VLAN and the port learning the workstation’s MAC address. |
+| **Layer 3** | Confirm the subnet and gateway match the approved IP address management (IPAM) record. A desk move within one VLAN need not change either value. |
+| **Wireless survey** | If the desk also needs Wi-Fi, compare the new location with the heat map for the required band. Verify coverage at the desk. |
+
+**Which configuration belongs in the ticket?** The production configuration records the live state. A backup captures a previous state for recovery. The golden configuration sets the approved baseline. If the running port permits an extra VLAN, a fresh backup preserves the discrepancy. Check the approval history before updating the baseline or closing the request.
+
+### Separate equipment location from network membership (objective 3.1)
+
+A **physical diagram** places two switches in different closets and labels the fiber between them. A **logical diagram** shows the VLANs crossing the link and the routers serving each subnet. If an engineer moves a switch without changing network membership, update the rack and cable records. Verify the logical diagram against the running state before marking the change complete.
+
 ## Next Steps
 
 Continue with [Network Availability and Resilience](/network-plus/network-availability-resilience-enhancement/) and return to the [Network+ course](/network-plus-start/).
@@ -139,6 +156,13 @@ Submit **`16-network-plus-course-documentation-policies-network-management.md`**
 
 A filled change row is: `CHG-001 | move PC-B from SW2 F0/2 to SW1 F0/5 | owner NetOps | window 19:00-19:15 | risk wrong VLAN | rollback reconnect F0/2 | verify ping gateway and SRV1 | approved`. Update the logical diagram, physical diagram, cable schedule, IPAM, and baseline. Pass only when all records name the new port and the old port is free.
 
+Maintain license, warranty, and support expiry dates in the asset record. Before retirement, compare the actual hostname, serial, location, owner, configuration, and attached service with inventory; confirm required backups and approved disposal. Save the verified golden configuration and configuration hash for a retained device. A document update alone does not remove a retired device from monitoring, access control, or billing records.
+
 ### Primary reference
 
 - [CompTIA Network+ N10-009 exam objectives](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [current N10-009 objectives, version 6.0 PDF](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
+## Record data locality in network documentation (objective 4.1)
+
+For a hosted service or cross-region design, record where data is stored, processed, backed up, and accessed. Identify the service owner, region, replication path, support access, and retention rule. Data locality can affect regulatory, contractual, and operational requirements. Escalate an unknown location instead of assuming that a provider's account region describes every copy.

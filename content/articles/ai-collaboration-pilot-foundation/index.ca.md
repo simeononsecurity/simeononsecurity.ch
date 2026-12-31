@@ -123,6 +123,8 @@ PASS: consistency only, human approval remains required
 
 **Comença amb una extracció nova a cada execució.** El pas `cp -R baseline candidate` assumeix que `candidate/` no existeix. Elimina un directori candidat d'un sol ús només després de desar l'evidència necessària, o extreu el laboratori en un directori buit nou. Copiar sobre un candidat existent crea registres niats o antics.
 
+**Llegeix primer la proposta sense modificar.** A la còpia inicial, la proposta `PROP-042` indica set dies tant a `from_days` com a `to_days`. El requisit ja inclou el camp `approved`. Si ara la comprovació passa, els registres coincideixen en el termini de set dies. Desa aquest resultat amb els de referència perquè ningú no confongui el primer resultat positiu amb una prova del canvi a trenta dies.
+
 ## Especifica les proves d'acceptació
 
 | Cas | Raonament esperat | Evidència |

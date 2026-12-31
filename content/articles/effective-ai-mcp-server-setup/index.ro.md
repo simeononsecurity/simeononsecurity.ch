@@ -90,6 +90,8 @@ codex mcp list
 
 **Pentru un traseu exclusiv în browser,** citiți [pagina oficială AGENTS.md](https://learn.chatgpt.com/docs/agent-configuration/agents-md) și completați aceeași fișă de verificare. Marcați descoperirea și executarea instrumentelor ca „neefectuate”. Traseul exersează verificarea surselor, dar nu dovedește funcționarea MCP.
 
+**Deosebiți un răspuns util de o citire reușită.** Să presupunem că o căutare returnează titlul corect, dar timpul expiră la deschiderea paginii. Notați că ați căutat cu succes, iar citirea paginii a rămas incompletă. Vizita în browser oferă o dovadă pentru verificarea sursei. Păstrați în raport mențiunea că instrumentul nu a reușit să citească pagina.
+
 ## Exersați și verificați
 
 **Rezultatul dvs.:** un registru de conexiune cu cinci rânduri: numele serverului, numele instrumentului, URL-ul sursei, rezultatul observat și dovada eliminării. Nu includeți tokenuri sau identificatori de cont în capturi și jurnale.

@@ -233,6 +233,8 @@ if __name__ == "__main__":
 
 **Keep a successful edited copy** through the context and output-verification lessons. If you used this answer key as a recovery path, keep the fresh copy with its passing filter tests for those lessons. Save the diff and test record outside the lab. Reset to the starter before the delegation lesson, or discard a failed disposable attempt when you need a clean retry.
 
+**Catch a swapped filter.** In a separate temporary JSON file, copy only the first three records from the supplied list. IDs 1 and 3 are done. ID 2 is open. Run your report against this file with each filter. Expect 1 open and 2 done. Reversed answers expose a mistake hidden by the original equal counts.
+
 ## Practice and Check
 
 **Your artifact:** a lab diff and a four-row review record covering file scope, default behavior, filtered behavior, and invalid input. Keep the tool name and version in your private notes for reproducing a version-specific issue.

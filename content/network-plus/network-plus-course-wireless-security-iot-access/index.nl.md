@@ -64,7 +64,34 @@ Concluderend, het beveiligen van draadloze netwerken en het beheren van IoT-toeg
 
 Vergeet niet dat het beveiligen van draadloze netwerken en IoT-apparaten een continu proces is dat regelmatige evaluatie, updates en proactieve maatregelen vereist. Door beveiliging prioriteit te geven en best practices te volgen, kunt u zorgen voor een veiligere en betrouwbaardere draadloze omgeving.
 
+## Examendoelen voor draadloze dreigingen en toegangssituaties
+
+Een kwaadaardige dubbelganger imiteert een vertrouwd draadloos netwerk om clients te lokken. Een onbevoegd toegangspunt (AP) is zonder toestemming aangesloten op de beheerde omgeving of werkt in de buurt. Een gastnetwerk scheidt bezoekers van personeelsvoorzieningen. Een aanmeldportaal begeleidt toegang zonder versleuteling of identiteitscontrole te vervangen. Leg voor eigen apparaten (BYOD) aanmelding, toegang en afmelding vast. Beperk IoT-apparaten tot noodzakelijke routes en diensten.
+
+Herken aanvallen aan de gevolgen. Een overvloed aan MAC-adressen overbelast de adrestabel van een switch en verstoort het doorsturen. ARP-vergiftiging of -vervalsing koppelt laag 3 verkeerd aan laag 2. DNS-vergiftiging of -vervalsing wijzigt het resultaat van naamomzetting. Sociale manipulatie verleidt iemand om aanmeldgegevens te delen of een verbinding goed te keuren. Vergelijk gegevens van switch, DHCP, ARP, DNS, authenticatie en draadloze controller voordat je een oorzaak aanwijst. Segmentatie, geauthenticeerde toegang, beveiligd beheer en meldingen beperken de blootstelling. Geef elke maatregel een test en verantwoordelijke.
+
+### Incidentmeldingen indelen naar gevolgen (doel 4.2)
+
+Kies per fictieve melding een reactie. Behandel elke mogelijke oorzaak als hypothese tot de gegevens overeenstemmen.
+
+| Melding | Gevolg en eerste verdedigende controle |
+|---|---|
+| De dienst reageert niet meer tijdens een verzoekpiek. | **Dienstweigering (DoS)** schaadt de beschikbaarheid. Een verspreide aanval (DDoS) heeft meerdere bronnen. Vergelijk verkeer aan de aanvoerzijde, serverbelasting en verwachte vraag voordat je een piek als aanval aanmerkt. |
+| Meerdere gebruikers zien na de wifi-verbinding een onverwachte certificaatwaarschuwing. | Een **aanval door een tussenpersoon** bedreigt vertrouwelijkheid of integriteit door verkeer te observeren of wijzigen. Stop getroffen sessies. Controleer het verwachte certificaat, de beheerde AP-lijst en goedgekeurde proxywijzigingen. |
+| Een resolver geeft meerdere clients een onverwacht adres. | **DNS-vervalsing** geeft een vals antwoord. **Cachevergiftiging** bewaart foute gegevens voor latere vragen. Vergelijk betrouwbare gezaghebbende records, TTL’s en resolverlogboeken. |
+| Na een misleidend aanmeldbericht volgt een apparaatmelding. | **Phishing** zet iemand onder druk om gegevens te delen of acties goed te keuren. **Malware** is schadelijke software. Bewaar bericht en apparaatbewijs, volg het inperkingsbeleid en controleer andere apparaten op dezelfde symptomen. |
+| Een bezoeker volgt een medewerker zonder pas door een beveiligde deur. | **Meelopen zonder controle** omzeilt individuele toegangscontrole. Meld dit bij de fysieke beveiliging en bewaar toegangslogboeken. |
+
+### Twee fouten in adrestoewijzing onderscheiden (doel 4.2)
+
+Een **onbevoegde DHCP-server** verstrekt leases zonder toestemming. Een client krijgt soms een bruikbaar adres met een onverwachte gateway of resolver. Vergelijk leasebron en opties met de goedgekeurde DHCP-lijst. Bewaar het bewijs en meld afwijkingen. Bij uitputting heeft de geldige server geen vrij adres voor nieuwe clients. Controleer het aantal beschikbare leases voordat je de storing aan een onbevoegde dienst toeschrijft.
+
+### Een onjuiste aanname over doorsturen herkennen (doel 4.2)
+
+Bij **overbelasting met MAC-adressen** leert een switch met volle tabel soms geen nieuwe bestemmingen. Afhankelijk van het beleid bereikt onbekend unicastverkeer dan extra poorten binnen het VLAN. **ARP-vergiftiging** laat een onjuiste buurkoppeling op een host achter. Vergelijk de leergebeurtenissen van de switch met de gatewayvermelding van die host. Een onverwachte koppeling bedreigt aflevering of bereikbaarheid. Controleer goedgekeurde omschakelingen voordat je de melding doorzet.
+
 ## Referenties
 
 - [NIST Special Publication 800-48 - Wireless Network Security: 802.11, Bluetooth, and Handheld Devices](https://csrc.nist.gov/publications/detail/sp/800-48/rev-1/final)
 - [CompTIA Network+ Certification Exam](https://www.comptia.org/certifications/network)
+- [Huidige examendoelen N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

@@ -70,6 +70,12 @@ Emergency owner:
 
 **The owner field matters.** An identity without an accountable owner tends to keep access after its original purpose ends.
 
+### Trace a payroll read back to an owner
+
+Suppose the access review lists **platform** as the owner of `build-bot@example.test`. Record the bot as the workload and platform as the team responsible for explaining the grant. If a group supplies the grant, draw a separate membership edge. A group name alone tells you little about which member made a request.
+
+For one report read, pair the **session issuance record** with the **resource audit event** using a shared session identifier when available. If both records show only the same role name, leave the individual run unresolved. Two builds might share a role.
+
 ## Practice Steps
 
 1. List three human principals and three workload principals from a sandbox or fictional environment.

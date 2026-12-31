@@ -44,6 +44,12 @@ python3 inspect_packet.py sample-provenance-wrong-source.json
 
 **Expected result:** The first command prints five `MATCH` fields and says `Signature not verified`. The second prints `source: MISMATCH`, `HOLD`, and exits with code 1. On Windows use `py -3`. If a JSON file is missing, extract the archive again. Record the mismatched field and the decision in your packet.
 
+### Check the exact source revision
+
+Compare the `gitCommit` value in the first resolved dependency with the fields in `release-policy.json`. The example policy names a tag but supplies no expected commit. The five comparisons in **`inspect_packet.py`** therefore leave the commit unchecked. A tag moved to a different commit would still have the same ref string.
+
+For a release review, obtain the approved commit from the protected review record. Compare the full identifier with the revision in verified provenance. Hold the release if the identifiers differ or the review record is missing.
+
 ## Create a Hosted Attestation
 
 **For the optional hosted path, use a disposable GitHub repository.** Copy `release-good.txt` to the repository root and save this full workflow as `.github/workflows/release.yml`. Trigger it manually from Actions after checking repository settings. Read GitHub's current [artifact attestation guide](https://docs.github.com/en/actions/how-tos/secure-your-work/use-artifact-attestations/use-artifact-attestations) for feature availability and syntax:

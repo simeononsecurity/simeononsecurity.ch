@@ -216,6 +216,8 @@ Revisor: administrador ou revisor independente de permissões
 
 **Teste as rotas alternativas de propósito.** Na visualização do fluxo do ambiente de teste, inspecione cada rota para Aprovado e Concluído. Uma transição restrita e nomeada não basta se outra rota disponível ignorar o mesmo limite de revisão. Registre as rotas verificadas e o usuário usado em vez de alegar cobertura completa após um clique.
 
+**Descarte uma referência errada.** Se o usuário excluído receber um aviso de página inexistente, peça ao proprietário autorizado para abrir o mesmo ID de página em outra sessão. Confira o ID no mapa de autoridade. Se nenhuma conta conseguir abrir a página, resolva o problema de localização ou disponibilidade antes de avaliar o limite de acesso.
+
 ## Diagnosticar acesso inesperado
 
 **Comece pela identidade efetiva.** Confirme que a sessão do navegador pertence ao papel de teste pretendido. Depois, confira a associação a grupos, as permissões do espaço, o acesso às páginas e a associação do fluxo usando as ferramentas administrativas do produto. Não altere vários controles de uma vez, pois a negação perderá seu valor de diagnóstico.

@@ -126,6 +126,8 @@ if __name__ == "__main__":
 | **Després de cada edició** | Registra les proves exactes, els recomptes, el codi d'error per a un valor invàlid i els fitxers canviats | Accepta, diagnostica o atura't |
 | **En esgotar el pressupost** | Registra la fallada pendent i la diferència actual | Traspassa la tasca sense un altre intent |
 
+**Examina la primera fallada abans de gastar un intent.** Un missatge d’ús del programa inicial concorda amb l’absència del filtre. Si falta un fitxer, la prova no ha arribat a avaluar el comportament demanat. Corregeix la ruta del laboratori i repeteix la prova inicial abans de començar a comptar els intents d’edició. Anota tots dos resultats.
+
 ## Practica i comprova
 
 **El teu artefacte:** la prova controlada que falla, els resultats observats abans i després, un registre d'intents i una decisió final d'acceptació o aturada. Si la primera edició passa, registra un sol intent. No inventis una segona fallada per omplir el registre.

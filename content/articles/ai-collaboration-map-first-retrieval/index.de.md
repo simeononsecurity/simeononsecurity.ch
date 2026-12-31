@@ -179,6 +179,8 @@ Starte die Zeitmessung, sobald der Lernende die Frage erhält. Stoppe sie, nachd
 
 **Abschlussweg ohne Index:** Führe alle sechs Fragen über Map und native Suche aus, behalte die ausgefüllten Zeilen, erkläre einen Suchfehler oder ein veraltetes Ergebnis und wähle die direkte Route oder eine Map-Reparatur. Ein optionaler RAG-Dienst ist für den Kursabschluss nicht erforderlich. Lass sein Ergebnis als Nicht ausgeführt stehen, wenn keine genehmigte Sandbox existiert.
 
+**Bewerte eine richtige Zahl aus der falschen Quelle.** Angenommen, eine Suche ergibt 30 Tage aus einem abgelösten Vorschlag. Die aktuelle Anforderung nennt ebenfalls 30 Tage, nimmt aber Sicherungskopien aus. Erfasse den übereinstimmenden Wert, die veraltete Quelle und die fehlende Ausnahme getrennt. Verlange vor Annahme des Geltungsbereichs eine erneute Lektüre von REQ-17.
+
 ## Die einfachste funktionierende Route wählen
 
 **Nutze gemessene Schwierigkeit, um einen weiteren Dienst zu begründen.** Wenn bekannte Datensätze über die Map schnell aufgelöst werden, fügt ein Index Autorisierungs- und Invalidierungsarbeit hinzu, ohne ein nachgewiesenes Problem zu lösen. Wenn wiederholte Suchen unbekannter Entscheidungen scheitern, vergleiche einen begrenzten Abrufversuch mit genau diesen Fehlern.

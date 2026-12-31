@@ -154,6 +154,10 @@ Crypto (if held):
   Verified exchange links identity: yes / no / n/a
 ```
 
+## Match an Alert to Your Statement
+
+Use your next planned purchase for the **alert check**. Suppose a restaurant authorizes the meal amount and later posts the total with a tip. Compare the merchant, date and final amount with your receipt. Record whether the first entry still shows as pending. Report any unfamiliar transaction promptly through your issuer's official fraud channel, even while the charge is pending.
+
 ## Practice and Verify
 
 US credit freezes apply to US consumer-reporting systems. Readers elsewhere should use the national regulator or bureau process for their jurisdiction.

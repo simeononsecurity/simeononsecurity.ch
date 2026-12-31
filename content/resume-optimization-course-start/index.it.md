@@ -26,6 +26,20 @@ Questo corso ti offre un processo ripetibile di scrittura e revisione. Uno [stru
 
 Per un approfondimento sullo strumento, leggi: **[ATS Resume Improver: ottimizzatore di curriculum con IA gratuito e self-hostable](/articles/ats-resume-improver-ai-powered-resume-optimizer/)**.
 
+## Materiale fittizio per le esercitazioni
+
+Nei moduli 5, 7, 8 e 9 usa questo materiale se preferisci evitare annunci o CV reali. Include una posizione realistica, dati documentabili per il CV e una ricevuta simulata. Mantieni gli stessi fatti in tutti i moduli.
+
+**Annuncio fittizio:** Northstar Library cerca un tecnico di assistenza informatica junior per configurare postazioni Windows, gestire gli accessi di account e gruppi, documentare le richieste, risolvere problemi di rete semplici e spiegare le soluzioni agli utenti. Servono capacità di assistenza clienti, scrittura chiara e basi di Windows e reti. A+ è preferibile. CV obbligatorio e lettera facoltativa in PDF o DOCX. Riferimento `NSL-IT-204`, scadenza fittizia `2026-09-30`.
+
+**Dati fittizi del CV:** In sei mesi di tirocinio nell’assistenza Jordan Lee ha registrato 140 richieste, documentato i primi interventi, preparato 18 portatili Windows con una lista di controllo approvata e inoltrato 12 incidenti di rete al livello superiore con sintomi e risultati delle prove. Jordan ha completato un corso preparatorio A+ senza ottenere la certificazione, allestito un laboratorio domestico con due macchine virtuali e documentato tre esercizi di diagnosi di DNS e gateway. Non inventare metriche aziendali né dichiarare accessi amministrativi in produzione.
+
+**Ricevuta simulata:** Candidatura per tecnico di assistenza informatica junior, riferimento `NSL-IT-204`, inviata nella data fittizia `2026-09-14`. Conferma `NSL-DEMO-8842`. Stato: inviata. Esempio del corso senza invio reale.
+
+Adatta un CV principale all’annuncio. Conserva una variante solo se un’altra famiglia professionale richiede priorità diverse. Cambia ordine, formulazione e rilievo senza alterare esperienze o risultati.
+
+Il precedente suggerimento di 3 o 4 versioni di base si precisa così: parti da una versione completa e riserva le varianti a famiglie professionali distinte. Evita copie prive di destinatari precisi e modifiche documentate.
+
 ______
 
 ## Moduli del corso

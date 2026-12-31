@@ -26,6 +26,20 @@ Este curso oferece um processo repetível de escrita e revisão. Uma [ferramenta
 
 Para um estudo detalhado da ferramenta, leia: **[ATS Resume Improver: otimizador de currículo com IA gratuito e auto-hospedável](/articles/ats-resume-improver-ai-powered-resume-optimizer/)**.
 
+## Material fictício para praticar
+
+Nos módulos 5, 7, 8 e 9, use este material se preferir evitar anúncios ou currículos reais. Inclui uma vaga realista, dados comprováveis para o currículo e um recibo simulado. Mantenha os mesmos fatos em todos os módulos.
+
+**Vaga fictícia:** Northstar Library busca técnico de suporte de TI júnior para configurar estações Windows, gerenciar acessos de contas e grupos, documentar chamados, resolver problemas básicos de rede e explicar soluções aos usuários. Exige atendimento ao cliente, escrita clara e fundamentos de Windows e redes. A+ é um diferencial. Currículo obrigatório e carta opcional em PDF ou DOCX. Código `NSL-IT-204`, prazo fictício `2026-09-30`.
+
+**Dados fictícios do currículo:** Em seis meses de estágio em suporte, Jordan Lee registrou 140 chamados, documentou as etapas do atendimento inicial, preparou 18 computadores portáteis Windows com uma lista aprovada e encaminhou 12 incidentes de rede ao nível superior com sintomas e resultados de testes. Jordan concluiu um curso preparatório A+ sem obter a certificação, montou um laboratório doméstico com duas máquinas virtuais e documentou três exercícios de diagnóstico de DNS e gateway. Não invente métricas do empregador nem alegue acesso administrativo em produção.
+
+**Recibo simulado:** Candidatura a técnico de suporte de TI júnior, código `NSL-IT-204`, enviada na data fictícia `2026-09-14`. Confirmação `NSL-DEMO-8842`. Situação: enviada. Exemplo do curso sem envio real.
+
+Adapte um currículo mestre à vaga. Guarde uma variante apenas se outra família profissional exigir foco diferente. Altere a ordem, a redação e o destaque sem mudar experiências nem resultados.
+
+A sugestão anterior de 3 a 4 versões básicas fica assim: comece com uma versão completa e reserve variantes para famílias profissionais distintas. Evite duplicar arquivos sem público definido e mudanças fundamentadas em evidências.
+
 ______
 
 ## Módulos do curso

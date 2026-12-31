@@ -88,6 +88,8 @@ Melde einen Widerspruch, falls die Übergabe einer aktuellen Quelle widerspricht
 
 **Verliert der Assistent eine Einschränkung,** stoppe die Bearbeitung, öffne die Quelle erneut und formuliere das Aufgabenpaket neu. Eine neue Sitzung mit einer kurzen geprüften Übergabe erfordert oft weniger Aufmerksamkeit als wiederholte Korrekturen in einem verwirrten Langzeit-Chat.
 
+**Prüfe, was die nächste Person verstanden hat.** Lass bei einer zweiten Übergabe die erwarteten Anzahlen nach dem Filtern weg. Bitte die Person, die IDs der offenen Aufgaben aus `tasks.json` zu ermitteln. Die IDs 2 und 4 erklären die Anzahl zwei. Wer keinen Dateizugriff hat, sollte das Beispiel anfordern oder die Antwort als ungeprüft kennzeichnen.
+
 ## Üben und prüfen
 
 **Dein Arbeitsergebnis:** eine Übergabe mit weniger als 180 Wörtern außerhalb des Labs. Kennzeichne jede Zeile als Quelle, beobachtetes Ergebnis, Entscheidung oder offene Aufgabe. Gib die Übergabe einer neuen Sitzung und notiere, ob sie beide zulässigen Statuswerte und die nächste Prüfung nennt.

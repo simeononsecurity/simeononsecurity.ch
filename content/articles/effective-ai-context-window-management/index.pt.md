@@ -88,6 +88,8 @@ Se a passagem entrar em conflito com uma fonte atual, comunique o conflito.
 
 **Se o assistente perder uma restrição,** para a edição, reabre a fonte e volta a apresentar o pacote da tarefa. Uma sessão nova com uma passagem curta e verificada costuma exigir menos atenção do que corrigir repetidamente uma conversa longa e confusa.
 
+**Verifica o que o próximo leitor aprendeu.** Numa segunda passagem de trabalho, omite as contagens esperadas após a filtragem. Pede ao leitor que identifique os IDs das tarefas abertas em `tasks.json`. Os IDs 2 e 4 explicam a contagem de duas tarefas. Quem não tiver acesso ao ficheiro deve pedir a amostra ou indicar que a resposta não foi verificada.
+
 ## Praticar e verificar
 
 **O teu artefacto:** uma passagem com menos de 180 palavras, guardada fora do laboratório. Identifica cada linha como fonte, resultado observado, decisão ou ação pendente. Dá a passagem a uma sessão nova e regista se ela identifica os dois valores de estado aceites e a verificação seguinte.

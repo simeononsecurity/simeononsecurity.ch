@@ -90,6 +90,8 @@ La taula enumera punts de revisió, no pas valors de seguretat equivalents. Anot
 
 **Suposa que hi ha una connexió MCP als paràmetres, però no es pot accedir a cap eina.** Torna als [estats de connexió MCP](/articles/effective-ai-mcp-server-setup/). Una entrada de servidor desada no demostra que la lectura hagi funcionat.
 
+**Assaja una aturada amb feina acumulada.** Suposa que un assistent programat té tres esborranys pendents de revisió quan el responsable suspèn la programació. Indica qui revisa la cua, qui conserva els esborranys i qui confirma que no queden enviaments pendents. Mantén la prova pilot en pausa si ningú no es fa càrrec de la cua.
+
 ## Practica i comprova
 
 **El teu resultat:** un full d’accessos complet i una decisió: Rebutja, Prova o Aprova un ús definit. Indica un activador, un límit de permisos, una pregunta sobre el flux de dades i una manera d’aturar l’agent.

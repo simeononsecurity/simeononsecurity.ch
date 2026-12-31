@@ -206,6 +206,8 @@ Powyższe etykiety są przykładowe, a nie stanowią dowodów z dzierżawy. Reje
 
 **Wybieraj na podstawie aktualnego stanu i decyzji właściciela.** Dokończenie wymaga aktualnych zatwierdzeń i wykonalnych kontroli. Kompensacja wymaga sprawdzenia przywrócenia z uwzględnieniem późniejszych zmian. Zmiana odzyskiwania jest kolejną publikacją, a nie uprzywilejowanym wyjątkiem od procedury.
 
+**Osobno sprawdź zgodność wartości i zmiany.** Po przekroczeniu limitu czasu osoba publikująca widzi w REQ-17 okres 30 dni. Historia strony wskazuje, że inny redaktor zmienił wyłączenia. Pozostaw wynik zapisu nierozstrzygnięty. Porównaj pełną treść i historię wersji z zamrożonym pakietem. Przekaż różnicę właścicielowi produktu przed przejściem do kolejnego etapu w rejestrze.
+
 ## Sprawdź zakończenie publikacji
 
 **Przygotuj pakiet, który może uzgodnić niezależny reviewer.** Powinien znaleźć dokładną sprawdzoną propozycję, jej podstawy źródłowe, przeglądy obu ról, każdy wynik zapisu, wartości końcowe i pozostałe ograniczenia środowiska wykonawczego. Poproś go o wskazanie pierwszego nieukończonego kroku po przerwaniu.

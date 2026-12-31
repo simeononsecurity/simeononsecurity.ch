@@ -108,6 +108,8 @@ Factual change: corrected the start time from 6 p.m. to 7 p.m.
 
 **Do not delegate an unclear task.** Each additional worker needs a bounded question and a way to check its result. Later lessons show when parallel work earns its cost.
 
+**Try a draft with one extra promise.** Suppose the corrected email says “Doors open at 6:45 p.m.” The schedule supports a 7 p.m. start and gives no door time. Mark the other-facts check as failed. Remove the unsupported promise from your draft and score the revised email again.
+
 ## Practice and Check
 
 **Your artifact:** save a task packet for one harmless task you control. Include the intended output, one authoritative source, two constraints, and a completion check. Run it once in your chosen chat tool.

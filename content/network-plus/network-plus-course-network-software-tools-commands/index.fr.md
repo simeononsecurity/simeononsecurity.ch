@@ -106,6 +106,10 @@ En plus des outils en ligne de commande mentionnés précédemment, les administ
 | **show config** | La commande show config sert à afficher la configuration d’un appareil réseau. Elle montre la configuration en cours d’exécution, y compris les paramètres des interfaces, les protocoles de routage, les listes de contrôle d’accès (ACL) et d’autres configurations spécifiques à l’appareil. Les administrateurs réseau utilisent souvent cette commande pour vérifier les configurations et résoudre les problèmes liés à la configuration. |
 | **show route** | La commande show route affiche la table de routage d’un appareil réseau. Elle montre les routes apprises par l’appareil et les routeurs de saut suivant associés. Les administrateurs réseau s’appuient sur cette commande pour vérifier les informations de routage, résoudre les problèmes de routage et assurer un bon acheminement des paquets. |
 
+**Configuration (5.5).** Dans le tableau, `show config` dépend de la plateforme. Sous Cisco IOS, `show running-config` affiche la configuration active et `show startup-config` celle enregistrée pour le démarrage. Un écart explique pourquoi une modification risque de disparaître au redémarrage.
+
+**Commutateur (5.5).** L’examen cite `show mac-address-table`. De nombreux commutateurs Cisco utilisent `show mac address-table`. Comparez l’adresse MAC apprise, le VLAN et le port à l’affectation du port d’accès dans `show vlan`. Si le poste doit appartenir au VLAN 30 et que les deux vues placent son port dans le VLAN 20, vérifiez l’affectation avant de modifier les paramètres IP du poste.
+
 ______
 
 ## Considérations lors de l’utilisation des outils et commandes réseau
@@ -145,3 +149,29 @@ Les outils logiciels réseau et les utilitaires en ligne de commande jouent un r
 - [Tftpd32](https://tftpd32.jounin.net/)
 - [Serveur TFTP SolarWinds](https://www.solarwinds.com/free-tools/free-tftp-server)
 - [Objectifs de l’examen CompTIA Network+](https://www.comptia.org/certifications/network)
+- [Objectifs actuels de CompTIA Network+ N10-009, version 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
+## Comparer les protocoles de découverte des voisins (objectif 5.5)
+
+LLDP est le protocole de découverte de couche liaison de l’IEEE, indépendant du constructeur. CDP est le protocole de découverte propriétaire de Cisco. Une fois activés, les deux annoncent aux voisins l’identité, le port et les capacités de l’équipement. Choisissez un protocole commun aux deux extrémités, vérifiez la correspondance des ports et appliquez la politique avant toute activation sur un segment non fiable.
+
+## Interpréter les données d’alimentation et de résolution d’adresses (objectif 5.5)
+
+**Alimentation.** Sur un commutateur PoE compatible, les commandes `show power` renseignent sur l’alimentation. Sur Cisco Catalyst, `show power inline` indique le budget, la consommation et l’état des ports. Sur 120 W, 110 W sont déjà attribués. Un nouveau point d’accès demande 15 W, soit 5 W de plus que les 10 W restants. Vérifiez la limite du port et le motif du refus avant de suspecter le câble.
+
+**Voisins.** Sur un routeur compatible, comparez chaque adresse IPv4 à son adresse matérielle et à l’interface locale avec `show arp`. Après avoir joint SRV1 via R1, PC-A devrait connaître l’adresse MAC de sa passerelle locale. R1 résout celle du serveur sur le VLAN des serveurs directement connecté. Une entrée absente avant tout trafic prouve peu de chose. Recommencez après une tentative de connexion autorisée.
+
+Si le simulateur ne gère pas le PoE, exercez-vous avec ces chiffres. Distinguez le calcul des résultats observés sur l’équipement.
+
+### Choisir les indices d’une panne unidirectionnelle (objectif 5.5)
+
+Le graphique montre des requêtes sans réponse. Le responsable du service confirme la réussite des transactions. Vérifiez le point d’observation avant de conclure à une perte de paquets.
+
+| Question à poser | Vérification utile |
+|---|---|
+| La sonde a-t-elle enregistré les deux sens ? | Comparez les ports sources et les sens de recopie du commutateur au trajet documenté. Un port de destination saturé perd des copies même si le trafic de production passe. |
+| Existe-t-il une copie dédiée de la liaison ? | Un dispositif d’accès de test (TAP) copie le trafic pour analyse. Certains séparent les deux sens sur des sorties distinctes. Vérifiez les deux entrées dans le relevé de supervision autorisé. |
+| Le câble aboutit-il à la prise prévue ? | Un générateur de tonalité et une sonde repèrent le câble. Un testeur vérifie le câblage des conducteurs. Aucun ne détecte les interférences radio. |
+| Le canal sans fil est-il occupé ? | Un analyseur Wi-Fi affiche les réseaux proches, les canaux et les niveaux de signal. Comparez ces données aux compteurs de temps d’occupation radio du point d’accès. Un test de vitesse mesure le débit sur le trajet choisi. |
+
+**Décision.** Dans cet exemple, la sonde a enregistré uniquement le sens des requêtes. Signalez la lacune de supervision, puis comparez un échantillon bidirectionnel autorisé à la même transaction dans le journal applicatif. Ne conservez que les données autorisées.

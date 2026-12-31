@@ -16,6 +16,24 @@ coverCaption: "Master the CEH and Think Like an Attacker"
 
 This course follows the **twenty CEH curriculum modules**. Those modules are not twenty exam domains. The certification exam has a separate blueprint. Compare this guide with EC-Council's [current exam details](https://www.eccouncil.org/train-certify/certified-ethical-hacker-ceh/) and [v13 course brochure](https://www.eccouncil.org/wp-content/uploads/2024/09/EC-CEHv13-Course-Brochure-2.pdf) before planning an exam. Practice only in a disposable lab or against systems named in your written authorization.
 
+## Exam Blueprint Crosswalk
+
+The CEH learning path has twenty curriculum modules. The current CEH exam blueprint groups tested material into nine domains. Use this crosswalk alongside the [EC-Council Candidate Handbook and exam blueprint](https://cert.eccouncil.org/images/doc/CEH-Handbook-v7.3.pdf). The listed percentage applies to each exam domain, not to an individual lesson. The published domain percentages total 101% because EC-Council rounds each value independently.
+
+| Exam domain | Weight | Course modules |
+|---|---:|---|
+| 1. Information Security and Ethical Hacking Overview | 6% | [Introduction to Ethical Hacking](/ceh/introduction-to-ethical-hacking/) |
+| 2. Reconnaissance Techniques | 17% | [Footprinting and Reconnaissance](/ceh/footprinting-and-reconnaissance/), [Scanning Networks](/ceh/scanning-networks/), [Enumeration](/ceh/enumeration/) |
+| 3. System Hacking Phases and Attack Techniques | 15% | [Vulnerability Analysis](/ceh/vulnerability-analysis/), [System Hacking](/ceh/system-hacking/), [Malware Threats](/ceh/malware-threats/) |
+| 4. Network and Perimeter Hacking | 24% | [Sniffing](/ceh/sniffing/), [Social Engineering](/ceh/social-engineering/), [Denial of Service](/ceh/denial-of-service/), [Session Hijacking](/ceh/session-hijacking/), [Evading IDS, Firewalls, and Honeypots](/ceh/evading-ids-firewalls-honeypots/) |
+| 5. Web Application Hacking | 14% | [Hacking Web Servers](/ceh/hacking-web-servers/), [Hacking Web Applications](/ceh/hacking-web-applications/), [SQL Injection](/ceh/sql-injection/) |
+| 6. Wireless Network Hacking | 5% | [Hacking Wireless Networks](/ceh/hacking-wireless-networks/) |
+| 7. Mobile Platform, IoT, and OT Hacking | 10% | [Hacking Mobile Platforms](/ceh/hacking-mobile-platforms/), [IoT and OT Hacking](/ceh/iot-ot-hacking/) |
+| 8. Cloud Computing | 5% | [Cloud Computing Threats](/ceh/cloud-computing-threats/) |
+| 9. Cryptography | 5% | [Cryptography and PKI](/ceh/cryptography-and-pki/) |
+
+Before booking, check the vendor blueprint version and test the objective topics within authorized labs. The linked practice bank currently has 109 questions, so use it as supplementary recall practice rather than proof of complete blueprint coverage.
+
 ## Resources
 
 - [EC-Council CEH Practice Test](/ceh-practice-test/)

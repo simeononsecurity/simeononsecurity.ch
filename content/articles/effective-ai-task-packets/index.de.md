@@ -100,6 +100,8 @@ Bericht: geänderte Dateien, Befehle, beobachtete Ausgaben und offene Punkte.
 
 **Dein Ergebnis:** Speichere dein endgültiges Aufgabenpaket und eine einzeilige Erklärung zu einer Abbruchbedingung. Gib es einem Programmieragenten in der nächsten praktischen Lektion oder beantworte die erwarteten Ergebnisse manuell auf der Lernroute.
 
+**Versuche, die Vorgaben des Aufgabenpakets mit einer falschen Lösung zu erfüllen.** Ein Programm, das für beide zulässigen Filter jeweils 2 zurückgibt, würde zum Beispiel passen. Verlange einen zweiten Test mit einer vorläufigen Liste aus zwei offenen und einer erledigten Aufgabe. Erwarte insgesamt 3 Aufgaben, davon 2 offen und 1 erledigt. Lass das mitgelieferte Beispiel unverändert.
+
 ## Verständnis prüfen
 
 1. **Frage:** Was macht ein Aufgabenpaket überprüfbar? **Antwort:** Eine Quelle, erlaubte Dateien, beobachtbare Prüfungen und eine Abbruchbedingung.

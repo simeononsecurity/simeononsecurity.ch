@@ -84,3 +84,24 @@ ______
 Netwerkproblemen oplossen is een systematisch proces waarbij problemen in computernetwerken worden geïdentificeerd en opgelost. Door een goed gedefinieerde methodologie te volgen, kunnen IT-professionals efficiënt netwerkproblemen diagnosticeren en oplossen, downtime minimaliseren en optimale netwerkprestaties garanderen.
 
 Denk eraan om informatie te verzamelen, theorieën op te stellen op basis van het OSI-model, die theorieën te testen, een actieplan op te stellen, oplossingen te implementeren, de werking van het systeem te controleren en het hele proces te documenteren. Door deze stappen te volgen en de juiste hulpmiddelen te gebruiken, kun je een bekwame netwerk troubleshooter worden.
+
+## Kiezen waar je begint met testen (doel 5.1)
+
+PC-A opent een site op SRV1 niet. Vraag wat er is veranderd, bevestig het symptoom en controleer eenvoudige oorzaken zoals een losse kabel of typefout in de naam. Registreer losstaande storingen apart zodat één reparatie geen ander probleem verbergt.
+
+| Aanpak | Eerste controle | Wat bepaalt de volgende stap? |
+|---|---|---|
+| **Van onder naar boven** | Bekijk de verbindingsstatus en bekabeling. | Werkt de verbinding, controleer dan het toegangs-VLAN en de IP-instellingen. |
+| **Van boven naar onder** | Lees de toepassingsfout en vergelijk de gevraagde en verwachte naam. | Een fout bij naamomzetting wijst naar resolverinstellingen en DNS-bereikbaarheid. |
+| **Verdeel en heers** | Test een dienst waarvan bekend is dat deze verzoeken via IP-adres accepteert. | Controleer bij succes naamomzetting en toepassingsinstellingen. Controleer anders gateway, route en filterbeleid. |
+
+Een mislukte ping heeft meerdere mogelijke oorzaken. Controleer of het doel normaal op ICMP reageert voordat je uit stilte een onderbroken pad afleidt.
+
+### Bepalen wanneer je een melding doorzet (doel 5.1)
+
+Na een bureauverhuizing bellen twee gebruikers. Bij de eerste brandt het verbindingslampje niet. De tweede bereikt de toepassing via het adres, maar krijgt een fout bij naamomzetting. Open aparte meldingen en reproduceer elk symptoom waar mogelijk in het goedgekeurde lab.
+
+Bij de eerste herstelt een geteste patchkabel de verbinding en voltooit de gebruiker een transactie. Noteer de vervanging, label de defecte kabel en werk het kabelschema bij. Bij de tweede geeft de ingestelde resolver een onverwacht antwoord. Schakel de DNS-beheerder in als je geen zones mag wijzigen. Vermeld vraag, verwacht record, ontvangen antwoord, tijdstip en gevolgen voor de bedrijfsvoering. Houd de tweede melding open tot de gebruiker de oorspronkelijke taak via de naam voltooit.
+
+
+- [Huidige examendoelen N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

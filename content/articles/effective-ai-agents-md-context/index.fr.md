@@ -100,6 +100,8 @@ Ne modifie pas encore les fichiers.
 
 **N’insérez pas d’identifiants dans ces fichiers.** Dans un vrai projet, utilisez la gestion des secrets approuvée. Ce laboratoire n’a besoin ni de jetons ni de variables d’environnement.
 
+**Vérifiez les repères après une réinitialisation.** Une nouvelle extraction fournit les deux fichiers d’exigences. Pour le filtre, demandez au lecteur de montrer la ligne qui énumère `open` et `done`. Pour le projet final, demandez-lui où est défini le format du rapport vide. Si les deux réponses renvoient au même fichier, corrigez la description de la tâche avant de passer le relais.
+
 ## Entraînez-vous et vérifiez
 **Résultat :** un `AGENTS.md` local propre avec les six points ci-dessus et, en option, un `CLAUDE.md` qui l’importe. Les trois premiers points nomment l’exigence, l’implémentation et les tests. Gardez les fichiers dans votre copie extraite. Exécutez la demande de conflit avec l’agent ou répondez-y manuellement.
 

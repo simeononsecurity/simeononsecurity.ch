@@ -100,6 +100,8 @@ Report: changed files, commands, observed outputs, unresolved issues.
 
 **Your artifact:** save your final task packet and a one-line explanation of a stop condition. Give it to a coding agent in the next hands-on lesson or answer the expected results manually on the study route.
 
+**Try to satisfy the packet with a wrong solution.** A program returning 2 for either accepted filter would match the sample. Ask for a second check with a temporary list containing two open tasks and one completed task. Expect 3 overall, 2 open and 1 done. Keep the supplied sample unchanged.
+
 ## Check Your Understanding
 
 1. **Question:** What makes a task packet checkable? **Answer:** A source, allowed files, observable checks, and a stop condition.

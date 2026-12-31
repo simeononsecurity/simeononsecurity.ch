@@ -87,6 +87,8 @@ coverCaption: ""
 
 **Kompletny wynik połączony** obejmuje diff kodu ograniczony do dozwolonych plików, przechodzące testy, domyślną liczbę 4, poprawny JSON z dwoma otwartymi i dwoma ukończonymi zadaniami, błąd dla nieprawidłowego formatu oraz nową sesję wskazującą źródło i wynik. Skonfigurowane narzędzie lub sama wiadomość agenta nie zalicza punktu kontrolnego.
 
+Przekazując pracę do nowej sesji, poproś o wskazanie pliku z laboratorium i wymagania przed otwarciem zmiany. Porównaj odpowiedź z zapisanym wymaganiem, a potem sprawdź trzy wyniki projektu końcowego na podstawie zachowanych wyników poleceń. Jeśli jakiejś funkcji brakowało, przedstaw zastępcze dowody i wskaż punkt kontrolny ścieżki połączonej, który nadal wymaga weryfikacji.
+
 ## Co dalej po tym kursie
 
 **Ten kurs uczy początkującej obsługi w jednym małym repozytorium.** [Kurs wdrażania współpracy z AI](/ai-collaboration-course-start/) omawia uprawnienia zespołu i publikację w GitHub, Confluence i Jira. Jego laboratorium retencji, uprawnienia i prace nad odzyskiwaniem zaczynają się po poznaniu tutejszego przepływu pracy. [Framework współpracy z AI](/articles/one-source-many-tools-ai-collaboration-framework/) wyjaśnia szerszą własność źródeł.

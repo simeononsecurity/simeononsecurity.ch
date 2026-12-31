@@ -159,9 +159,54 @@ Les réseaux de stockage SAN sont essentiels pour les applications nécessitant 
 
 Les services de réseau, les options de connectivité et les cadres architecturaux constituent la base de la communication moderne et de l'échange de données. Le protocole DHCP simplifie la configuration du réseau, le protocole DNS traduit les noms de domaine en adresses IP et le protocole NTP assure une synchronisation précise du temps. La compréhension de l'architecture des réseaux d'entreprise et des centres de données, comme l'architecture à trois niveaux et l'architecture spine et leaf, permet de concevoir des réseaux évolutifs et efficaces. En outre, une bonne connaissance des concepts du cloud et des options de connectivité permet aux entreprises de prendre des décisions éclairées quant à l'utilisation des services du cloud. En maîtrisant ces concepts fondamentaux, les administrateurs réseau peuvent construire des infrastructures réseau robustes et fiables qui répondent aux besoins évolutifs des entreprises.
 
+## Objectifs de l’examen sur les services IPv6 et les voies d’administration
+
+Les hôtes IPv6 forment leurs adresses à partir des annonces de routeur par autoconfiguration sans état (SLAAC). Selon le réseau, DHCPv6 fournit aussi des paramètres. DNSSEC valide l’origine et l’intégrité des données DNS. DNS sur HTTPS et DNS sur TLS chiffrent les échanges entre client et résolveur sans garantir seuls l’exactitude des réponses. NTP synchronise les horloges. Le protocole de temps de précision resserre la synchronisation sur les réseaux compatibles. Network Time Security authentifie les échanges NTP. Choisissez la source de temps et sa protection selon les exigences de précision et de confiance.
+
+Un VPN site à site relie des réseaux. Un VPN client à site raccorde un utilisateur distant. Un portail sans client dédié donne accès par navigateur. Le tunnel fractionné dirige certaines destinations vers le VPN et les autres vers la connexion locale. Le tunnel complet envoie le trafic routé du client par la passerelle VPN. Précisez les routes, le service DNS et les contrôles de chaque option.
+
+L’administration passe par SSH, une interface graphique, une API ou une console. Un serveur de rebond fournit un accès contrôlé. L’administration en bande emprunte le réseau de production. L’administration hors bande suit un chemin distinct, utile en cas de panne, avec ses propres contrôles d’accès et sa propre surveillance. Consignez les utilisateurs autorisés et le circuit de journalisation des accès.
+
+## Distinguer les correspondances locales des réponses DNS (objectif 3.4)
+
+Un poste ouvre l’ancien site tandis qu’un autre atteint le nouveau serveur. Tous deux obtiennent la réponse prévue en interrogeant directement le même résolveur DNS. **Comparez l’adresse utilisée par chaque application à la réponse du résolveur.**
+
+Le fichier hosts local associe des noms à des adresses sur une machine. Selon le système et l’application, ces entrées priment parfois sur DNS. Contrôlez le fichier, l’ordre de résolution et le cache applicatif du poste concerné. Une requête DNS directe saute certaines étapes.
+
+Sur papier, attribuez à PC-A une entrée hosts obsolète pour `app.lab.example` et à SRV1 l’enregistrement DNS actuel. Expliquez pourquoi modifier l’enregistrement partagé perturberait les autres clients. Après correction locale autorisée, vérifiez l’adresse obtenue et le contenu du site.
+
+### Corriger une réponse DNS périmée (objectif 3.4)
+
+Étudiez sur papier une migration planifiée. Le **primaire** détient la zone à jour. Le **secondaire** reçoit une copie par transfert de zone. Tous deux font autorité pour leur zone. Un **résolveur récursif** suit les renvois ou utilise une réponse en cache pour le client.
+
+| Serveur interrogé | Numéro de série de la zone | Réponse pour le service |
+|---|---|---|
+| Primaire | 42 | Nouvelle adresse |
+| Secondaire | 41 | Ancienne adresse |
+| Résolveur récursif, réponse ne faisant pas autorité | Non indiqué | Ancienne adresse, TTL restant de 90 secondes |
+
+**Premier contrôle.** Examinez la réplication vers le secondaire. Vider le cache client laisse un serveur faisant autorité diffuser des données périmées. Une fois les numéros alignés, vérifiez les deux réponses faisant autorité et interrogez à nouveau le résolveur après expiration de l’ancien TTL. Contrôlez séparément A ou AAAA dans la zone directe et PTR dans la zone inverse. Mettre à jour une zone ne modifie pas automatiquement l’autre.
+
+### Vérifier la route IPv6 par défaut (objectif 3.4)
+
+Un client reçoit une adresse IPv6 par DHCPv6 et résout l’enregistrement AAAA d’un serveur. Les transferts locaux passent, mais aucune route ne sort du sous-réseau. Vérifiez l’annonce du routeur et sa **durée de validité comme routeur**. Une valeur nulle exclut l’émetteur des routeurs par défaut. L’attribution d’une adresse par DHCPv6 ne fournit pas à elle seule une passerelle par défaut. Avec SLAAC, vérifiez aussi si le préfixe annoncé autorise la configuration autonome.
+
+### Choisir une voie d’accès pendant une panne (objectif 3.5)
+
+Une panne de routage en production coupe l’accès au serveur de rebond habituel. Passer de l’interface graphique à SSH par la même route ne résout rien. Choisissez une **console hors bande** autorisée et accessible séparément. Vérifiez les contrôles d’identité et la journalisation des sessions avant intervention. Après rétablissement du routage, testez la gestion en bande depuis le serveur de rebond et vérifiez la reprise des contrôles automatiques par API.
+
+### Choisir une interface d’administration (objectif 3.5)
+
+Utilisez **SSH** pour une session chiffrée en ligne de commande, une **interface graphique utilisateur (GUI)** pour consulter l’état de façon interactive ou une **interface de programmation applicative (API)** pour répéter les requêtes d’inventaire. Une **console** locale donne un accès direct en cas de panne réseau. Un serveur de consoles distant nécessite toujours une route fonctionnelle vers l’administrateur. Vérifiez son réseau de gestion avant de compter sur une reprise à distance.
+
+### Distinguer réservations et exclusions (objectif 3.4)
+
+Une imprimante exige une adresse prévisible via DHCP. Une **réservation** associe une adresse à son identité de client. Un routeur configuré manuellement ne prend pas de bail. Gardez son adresse hors de la plage dynamique ou créez une **exclusion**. Contrôlez le bail de l’imprimante et comparez la passerelle et le résolveur proposés aux options approuvées de l’étendue. Si la carte réseau change, vérifiez l’identifiant client avant de modifier l’étendue.
+
 ## Références
 
 - DHCP : [https://www.ietf.org/rfc/rfc2131.txt](https://www.ietf.org/rfc/rfc2131.txt)
 - DNS : [https://www.ietf.org/rfc/rfc1035.txt](https://www.ietf.org/rfc/rfc1035.txt)
 - NTP : [https://www.ietf.org/rfc/rfc958.txt](https://www.ietf.org/rfc/rfc958.txt)
 - Concepts de l'informatique en nuage : [https://aws.amazon.com/what-is-cloud-computing/](https://aws.amazon.com/what-is-cloud-computing/)
+- [Objectifs actuels du N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

@@ -159,9 +159,54 @@ Sieci SAN mają krytyczne znaczenie dla aplikacji wymagających szybkiego i woln
 
 Usługi sieciowe, opcje łączności i ramy architektoniczne stanowią podstawę nowoczesnej komunikacji i wymiany danych. DHCP upraszcza konfigurację sieci, DNS tłumaczy nazwy domen na adresy IP, a NTP zapewnia dokładną synchronizację czasu. Zrozumienie architektury sieci korporacyjnych i centrów danych, takich jak architektura trójwarstwowa oraz architektura kręgosłupa i liści, pomaga w projektowaniu skalowalnych i wydajnych sieci. Ponadto znajomość koncepcji chmury i opcji łączności umożliwia organizacjom podejmowanie świadomych decyzji dotyczących korzystania z usług w chmurze. Rozumiejąc te podstawowe pojęcia, administratorzy sieci mogą budować solidne i niezawodne infrastruktury sieciowe, które spełniają zmieniające się potrzeby firm.
 
+## Cele egzaminu dotyczące usług IPv6 i ścieżek zarządzania
+
+Hosty IPv6 tworzą adresy z ogłoszeń routera dzięki bezstanowej autokonfiguracji adresów (SLAAC). Zależnie od projektu również DHCPv6 dostarcza ustawienia. DNSSEC sprawdza pochodzenie i integralność danych DNS. DNS przez HTTPS i DNS przez TLS szyfrują transmisję między klientem a serwerem rozwiązującym nazwy, ale same nie gwarantują poprawności odpowiedzi. NTP synchronizuje zegary. Protokół precyzyjnego czasu zwiększa dokładność synchronizacji w obsługiwanych sieciach. Network Time Security uwierzytelnia wymianę NTP. Dobierz źródło czasu i ochronę do wymogów dokładności i zaufania.
+
+VPN między lokalizacjami łączy sieci, a VPN klient-lokalizacja zapewnia dostęp użytkownikowi zdalnemu. Portal bez osobnego klienta działa w przeglądarce. Tunel dzielony kieruje ruch do wybranych celów przez VPN, pozostały przez łącze lokalne. Pełny tunel przekazuje routowany ruch klienta przez bramę VPN. Wskaż trasy, usługę DNS i zabezpieczenia dla każdego wariantu.
+
+Do zarządzania służą SSH, interfejs graficzny, API lub konsola. Serwer pośredniczący zapewnia kontrolowany punkt wejścia. Zarządzanie w paśmie używa sieci produkcyjnej. Zarządzanie poza pasmem korzysta z osobnej drogi, przydatnej przy awarii produkcji, i wymaga własnej kontroli dostępu oraz monitorowania. Zapisz uprawnionych użytkowników i miejsce rejestracji zdarzeń dostępu.
+
+## Odróżnij lokalne mapowania nazw od odpowiedzi DNS (cel 3.4)
+
+Jedna stacja otwiera starą wersję strony, druga dociera do nowego serwera. Obie uzyskują oczekiwaną odpowiedź po bezpośrednim odpytaniu tego samego serwera rozwiązującego nazwy DNS. **Porównaj adres używany przez każdą aplikację z odpowiedzią serwera.**
+
+Lokalny plik hosts przypisuje nazwom adresy na jednym komputerze. Zależnie od systemu i aplikacji wpis lokalny czasem ma pierwszeństwo przed DNS. Sprawdź plik, kolejność rozwiązywania nazw i pamięć podręczną aplikacji na wadliwej stacji. Bezpośrednie pytanie DNS omija część tych kroków.
+
+Na papierze przypisz PC-A nieaktualny wpis hosts dla `app.lab.example`, a SRV1 bieżący rekord DNS. Wyjaśnij, dlaczego zmiana wspólnego rekordu zakłóciłaby pracę innych klientów. Po zatwierdzonej korekcie lokalnej sprawdź uzyskany adres i zawartość strony.
+
+### Wyjaśnij nieaktualną odpowiedź DNS (cel 3.4)
+
+Przeanalizuj na papierze planową migrację serwera. **Serwer podstawowy** ma aktualną strefę. **Serwer dodatkowy** otrzymuje kopię przez transfer strefy. Oba udzielają odpowiedzi autorytatywnych dla swojej strefy. **Serwer rekursywny** śledzi odesłania lub korzysta z pamięci podręcznej w imieniu klienta.
+
+| Odpytywany serwer | Numer seryjny strefy | Odpowiedź dla usługi |
+|---|---|---|
+| Podstawowy | 42 | Nowy adres |
+| Dodatkowy | 41 | Stary adres |
+| Rekursywny, odpowiedź nieautorytatywna | Brak danych | Stary adres, do końca TTL zostało 90 sekund |
+
+**Pierwsza kontrola.** Sprawdź replikację na serwer dodatkowy. Samo odświeżenie pamięci klienta pozostawi serwer autorytatywny ze starymi danymi. Gdy numery się zrównają, sprawdź obie odpowiedzi autorytatywne i ponów zapytanie do serwera rekursywnego po wygaśnięciu starego TTL. Osobno sprawdź A lub AAAA w strefie wyszukiwania do przodu i PTR w strefie odwrotnej. Zmiana jednej strefy nie aktualizuje automatycznie drugiej.
+
+### Sprawdź domyślną trasę IPv6 (cel 3.4)
+
+Klient dostaje adres IPv6 z DHCPv6 i odczytuje rekord AAAA serwera. Lokalny transfer działa, lecz brakuje trasy poza podsieć. Sprawdź ogłoszenie routera i **czas ważności routera**. Zero wyklucza nadawcę z grona routerów domyślnych. Sam przydział adresu przez DHCPv6 nie zapewnia bramy domyślnej. Przy SLAAC sprawdź też, czy ogłoszony prefiks zezwala na autonomiczną konfigurację.
+
+### Wybierz drogę dostępu podczas awarii (cel 3.5)
+
+Awaria routingu w produkcji odcina zwykły serwer pośredniczący. Przejście z interfejsu graficznego na SSH tą samą niesprawną trasą nie pomoże. Wybierz zatwierdzoną **konsolę poza pasmem** z niezależnym dostępem. Przed pracami zweryfikuj kontrole tożsamości i rejestrację sesji. Po przywróceniu routingu przetestuj zarządzanie w paśmie z serwera pośredniczącego i potwierdź wznowienie automatycznych kontroli przez API.
+
+### Wybierz interfejs zarządzania (cel 3.5)
+
+Użyj **SSH** do szyfrowanej sesji wiersza poleceń, **graficznego interfejsu użytkownika (GUI)** do interaktywnego podglądu stanu lub **interfejsu programowania aplikacji (API)** do powtarzalnych zapytań o zasoby. Lokalna **konsola** daje bezpośredni dostęp podczas awarii sieci. Zdalny serwer konsoli nadal wymaga sprawnej trasy do administratora. Sprawdź sieć zarządzania przed zaplanowaniem zdalnego odzyskiwania.
+
+### Odróżnij rezerwacje od wykluczeń (cel 3.4)
+
+Drukarka wymaga przewidywalnego adresu z DHCP. **Rezerwacja** wiąże adres z tożsamością klienta drukarki. Ręcznie skonfigurowany router nie korzysta z dzierżawy. Umieść jego adres poza pulą dynamiczną lub zastosuj **wykluczenie**. Sprawdź dzierżawę drukarki i porównaj oferowaną bramę i serwer DNS z zatwierdzonymi opcjami zakresu. Po wymianie karty sieciowej zweryfikuj identyfikator klienta przed zmianą zakresu.
+
 ## Referencje
 
 - DHCP: [https://www.ietf.org/rfc/rfc2131.txt](https://www.ietf.org/rfc/rfc2131.txt)
 - DNS: [https://www.ietf.org/rfc/rfc1035.txt](https://www.ietf.org/rfc/rfc1035.txt)
 - NTP: [https://www.ietf.org/rfc/rfc958.txt](https://www.ietf.org/rfc/rfc958.txt)
 - Koncepcje chmury: [https://aws.amazon.com/what-is-cloud-computing/](https://aws.amazon.com/what-is-cloud-computing/)
+- [Aktualne cele egzaminu N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

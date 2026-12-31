@@ -1,6 +1,7 @@
 ---
 title: "ISC2 CISSP: Security Architecture and Engineering"
 date: 2025-01-01
+lastmod: 2026-12-30
 toc: true
 draft: false
 description: "Master Security Architecture and Engineering for the ISC2 CISSP exam. Learn secure design principles, security models, cryptographic solutions, cryptanalytic attacks, and physical security."
@@ -53,6 +54,18 @@ Hardware and firmware enforce security the operating system alone cannot.
 - **Hardware Security Module (HSM)** is a dedicated appliance for generating, storing, and using keys at scale.
 - **Trusted execution environments** run sensitive code in an isolated processor region.
 
+## Select controls for an edge monitoring system
+
+A factory needs local alarms even during a cloud outage. *Keep the safety function independent of the reporting service.*
+
+| Design decision | Why the boundary matters |
+|---|---|
+| **Design principles (3.1 to 3.3)** | Keep alarm logic small. Separate the person who proposes a threshold from the approver. If identity checks fail, deny remote changes while preserving the approved local safety response. |
+| **Platform trust (3.4)** | Use boot measurements to inform device admission. A valid startup measurement leaves runtime behavior and sensor accuracy unverified. |
+| **Distributed workloads (3.5)** | Give the embedded collector a write-only telemetry role. Isolate the ingestion API, queue and database. Bound retries so a disconnected site avoids exhausting local storage. |
+| **Shared responsibility (3.5)** | For a managed function, identify who patches the runtime and who owns application dependencies, permissions and event validation. Compare those duties with an operator-managed virtual machine. |
+| **Facility and lifecycle (3.8 to 3.10)** | Protect wiring and evidence storage separately. Verify local alarms during an approved outage exercise. At retirement, revoke the collector identity and reconcile buffered records. |
+
 ## Cryptographic Solutions
 
 You select **cryptographic solutions** based on what you protect and the data state. Cryptography provides confidentiality, integrity, authentication, and non-repudiation.
@@ -82,6 +95,12 @@ openssl x509 -in certificate.crt -text -noout
 
 A relying party trusts a certificate by following the **chain of trust** up to a trusted **root CA**. Revoked certificates appear in a **Certificate Revocation List (CRL)** or are checked in real time with **OCSP**.
 
+### Match a method to a requirement (3.6)
+
+A factory distributes signed firmware to remote controllers. The controller checks the **digital signature** with the approved public verification key and confirms the update targets the correct device model. A valid signature supports integrity and origin. For confidentiality, protect the firmware separately. Record the signing key’s owner, rotation schedule and replacement plan.
+
+**Quantum key distribution (QKD)** uses a quantum channel and an authenticated classical channel to establish shared key material. **Post-quantum cryptography** uses algorithms on conventional computers. *A request for firmware authenticity calls for signature verification. Key distribution alone leaves the update’s origin unverified.*
+
 ## Cryptanalytic Attacks
 
 **Cryptanalytic attacks** try to break encryption or the systems around it. The exam tests recognition of each by its description.
@@ -108,10 +127,15 @@ You apply security principles to physical design because an attacker with physic
 - **Wiring closets** and **server rooms** need locked doors, access logging, and limited entry.
 - **Media storage** facilities control temperature, humidity, and access to backup tapes and drives.
 - **Fire prevention** uses detection, suppression, and the right agent. Server rooms use clean-agent or gas suppression rather than water to protect equipment.
+- **Fire protection** uses detection and suppression selected for the room, equipment, local code, and approved facility design. Server rooms might use clean-agent or gas systems, pre-action sprinklers, water-based systems, or a designed combination.
 - **Power redundancy** uses UPS systems for short outages and generators for long ones.
 - **HVAC** keeps equipment within safe operating ranges.
 
 **Crime Prevention Through Environmental Design (CPTED)** uses layout, lighting, and natural surveillance to deter intruders before they reach a door.
+
+### Separate work areas from hazards (3.8 and 3.9)
+
+In a **site survey**, trace the path from the loading dock to the equipment room. Keep deliveries outside restricted work areas and separate visitor routes from evidence storage. Compare flood exposure with human-caused hazards such as construction near buried utility lines. *If both utility feeds run through one trench, one excavation threatens both.*
 
 ## Information System Lifecycle
 
@@ -124,6 +148,52 @@ You manage systems from cradle to grave so security stays current.
 5. **Disposal** sanitizes media and decommissions hardware securely.
 
 Secure disposal closes the loop with [Asset Security](/cissp/asset-security/), where data remanence and destruction are covered in depth.
+
+## Compare isolation boundaries and cloud responsibility (3.5)
+
+A virtual machine runs a guest operating system with a hypervisor boundary. A container shares the host kernel and isolates processes and resources with operating-system mechanisms. Containers usually start faster and use fewer resources, while a VM provides a separate guest kernel. Neither boundary replaces least privilege and patching.
+
+In IaaS, the provider manages the underlying cloud facility and hardware, while the customer manages guest systems and configured workloads. In PaaS, the provider also manages more of the runtime platform. In SaaS, the provider operates the application, while the customer still manages identities, data, configuration, and client access. Verify the service-specific responsibility matrix.
+
+### Trace a reading across systems (3.5)
+
+A maintenance **client** displays temperatures from an industrial control system (ICS). Keep the display read-only. The **server** checks each operator’s site assignment, and the **database** limits the reporting account to approved views. Give each Internet of Things (IoT) sensor a separate identity so a retired sensor loses access without interrupting the others.
+
+*What happens if the reporting server loses contact with a sensor?* Show the **last update time** and mark stale readings. A frozen display showing a normal temperature gives the operator false reassurance.
+
+## Verify the security capability you depend on (3.7)
+
+**Objective guide.** The platform checks below address objectives **3.3 and 3.4**. For **3.7**, distinguish an identity incident from a failure of encryption. If monitoring flags unusual Kerberos ticket use, compare the account, device and service records with approved activity. Preserve the logs and escalate unexplained use through incident response.
+
+A design claim needs an observable capability and an acceptance check. For protected startup, inventory the platform's TPM or firmware trust anchor, approved boot measurements, Secure Boot policy, and attestation verifier. For process isolation, check that memory protection, privilege boundaries, and virtualization settings match the workload's requirements. For key custody, confirm the HSM or enclave keeps the private key inside its approved boundary and that only the named service identity can request signing. Capture a successful authorized use, a rejected unauthorized request, and the relevant audit event. A device name or enabled setting alone does not prove the control is operating.
+
+### Recognize cryptographic design and implementation risks (3.7)
+
+| Exam term | Defensive design review |
+|---|---|
+| Frequency analysis | Treat a historical cipher with recurring output patterns as unsuitable for protecting modern application data. Record legacy dependencies and migrate sensitive records through an approved encryption library. |
+| Chosen-ciphertext resistance | Check that the selected encryption scheme and library handle untrusted encrypted inputs according to their documented security requirements. Use authenticated encryption and validate supported error handling with the library's approved interface. |
+| Implementation attacks | An approved algorithm still relies on correct software, hardware and configuration. Verify library version, secure defaults, key custody and update ownership. Use ordinary interoperability checks and established implementation assurance for deployed components. |
+
+For unusual Kerberos activity, compare the account, device, destination service and ticket audit events with the expected role and maintenance records. Verify that remediation and any required credential changes reach the affected identity systems.
+
+### Match fire suppression to the approved facility design
+
+Server rooms do not have one universally correct suppression method. Clean agents and other gas systems, pre-action sprinklers, and water-based systems each have design limits. Follow local code, fire authority requirements, equipment compatibility, and the facility's approved engineering plan. Do not disable an installed sprinkler or assume a clean agent excludes water suppression.
+
+## Review the design of a monitoring service (3.1, 3.4, 3.5 and 3.8 through 3.10)
+
+Keep the collector small. Separate approval of alarm thresholds from deployment rights. A secure access service edge (SASE) design combines networking and security functions for distributed users. Keep local safety alarms independent of the remote access service.
+
+- **Compute boundaries.** A trusted platform module might use a discrete chip or firmware. Check the implementation against the hardware assurance requirement. Give each microservice a distinct identity and each serverless function only the event sources and actions required. On a shared high-performance computing cluster, isolate job data and clear temporary storage between tenants.
+- **Facility boundaries.** Restrict intermediate distribution facilities and evidence storage to separately authorized roles. Trace redundant power and cooling feeds to their sources. Two feeds sharing one flood-prone utility room still have a common failure point.
+- **Acceptance.** Verification checks the integrated system against its specified alarm delay. Validation asks whether operators receive enough warning to respond safely. Obtain operator acceptance before deployment and assign an owner for maintenance.
+
+### Test integration before handover (3.10)
+
+A temperature sensor sends readings in Celsius. The alarm service expects Fahrenheit. Both components pass their own tests. An **integration test** sends a known reading across the interface and checks the value shown to the operator. For example, 40 °C should display as 104 °F.
+
+*If the display reads 40 °F, stop the transition.* Agree on units at the interface, correct the conversion and repeat the **acceptance check** with the operators before handover.
 
 ## Next Steps
 

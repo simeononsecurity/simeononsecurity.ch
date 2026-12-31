@@ -600,4 +600,54 @@ Packet Tracer 无法复现所有 N10-009 技术。只有当所选设备支持某
 官方 N10-009 考试目标列出五个知识域：网络概念占 23%，网络实施占 20%，网络运维占 19%，网络安全占 14%，网络故障排除占 24%。预约考试前，请核对发出机构的文档。
 
 - [CompTIA Network+ N10-009 考试目标](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [CompTIA Network+ N10-009 现行考试目标，第 6.0 版（PDF）](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 - [IPv6 文档前缀，RFC 3849](https://www.rfc-editor.org/rfc/rfc3849)
+
+## N10-009 各编号考试目标的覆盖范围
+
+请将下表与“当前考试范围”中的第 6.0 版 PDF 配合使用。每个链接都指向讲解对应编号主题的课程。请在 PDF 中查看具体子项，并记录哪些示例超出了模拟器的能力范围。
+
+| 考试目标 | 课程与覆盖内容 |
+|---|---|
+| 1.1 OSI 参考模型 | [网络基础入门](/network-plus/networking-fundamentals-osi-model-topologies-network-types/) |
+| 1.2 专用设备、应用程序和功能 | [网络设备入门 (英语)](https://simeononsecurity.com/network-plus/introduction-to-networking-devices-roles-features-comparison/)、[网络服务、连接选项与架构](/network-plus/network-services-connectivity-options-architecture/)、[带宽管理与 QoS (英语)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/) |
+| 1.3 云计算概念与连接 | [云计算与基础设施概念 (英语)](https://simeononsecurity.com/network-plus/cloud-computing-infrastructure-concepts/)、[网络服务、连接选项与架构](/network-plus/network-services-connectivity-options-architecture/) |
+| 1.4 端口、协议、服务及流量类型 | [端口、协议与网络服务 (英语)](https://simeononsecurity.com/network-plus/mastering-network-ports-protocols-guide-secure-communication-networking/) |
+| 1.5 传输介质和收发器 | [线缆、连接器与 IP 编址 (英语)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/)、[排查线缆连接问题 (英语)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/) |
+| 1.6 拓扑、架构和网络类型 | [网络基础入门](/network-plus/networking-fundamentals-osi-model-topologies-network-types/)、[网络服务、连接选项与架构](/network-plus/network-services-connectivity-options-architecture/) |
+| 1.7 IPv4 网络编址 | [线缆、连接器与 IP 编址 (英语)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/) |
+| 1.8 现代网络环境 | [云计算与基础设施概念 (英语)](https://simeononsecurity.com/network-plus/cloud-computing-infrastructure-concepts/)、[网络服务、连接选项与架构](/network-plus/network-services-connectivity-options-architecture/)、[网络加固技术 (英语)](https://simeononsecurity.com/network-plus/network-plus-course-network-hardening-techniques/) |
+| 2.1 路由技术 | [路由技术与概念](/network-plus/routing-technologies-concepts/) |
+| 2.2 交换技术与功能 | [以太网交换特性与配置 (英语)](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/) |
+| 2.3 无线设备与技术 | [无线标准与技术](/network-plus/network-plus-course-wireless-standards-technologies/)、[无线安全与 IoT 接入](/network-plus/network-plus-course-wireless-security-iot-access/) |
+| 2.4 物理安装 | [环境因素与传感器 (英语)](https://simeononsecurity.com/network-plus/environmental-factors-sensors-network-monitoring/)、[物理安全及其重要性 (英语)](https://simeononsecurity.com/network-plus/network-plus-course-importance-of-physical-security/) |
+| 3.1 组织流程与规程 | [计划、流程与策略 (英语)](https://simeononsecurity.com/network-plus/network-plus-course-plans-procedures-policies/)、[文档与策略 (英语)](https://simeononsecurity.com/network-plus/network-plus-course-documentation-policies-network-management/)、[补丁与固件管理 (英语)](https://simeononsecurity.com/network-plus/network-plus-course-firmware-and-patch-management/) |
+| 3.2 网络监控技术 | [性能监控与管理 (英语)](https://simeononsecurity.com/network-plus/network-plus-course-performance-monitoring-management/)、[网络日志与记录 (英语)](https://simeononsecurity.com/network-plus/network-plus-course-understanding-importance-network-logs-logging/)、[网络软件工具与命令](/network-plus/network-plus-course-network-software-tools-commands/) |
+| 3.3 灾难恢复概念 | [网络可用性与韧性 (英语)](https://simeononsecurity.com/network-plus/network-availability-resilience-enhancement/)、[备份与恢复 (英语)](https://simeononsecurity.com/network-plus/network-plus-course-backup-restore-network-stability-resilience/) |
+| 3.4 IPv4 和 IPv6 网络服务 | [网络服务、连接选项与架构](/network-plus/network-services-connectivity-options-architecture/)、[地址解析协议（ARP）与邻居发现协议](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/)、[线缆、连接器与 IP 编址 (英语)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/) |
+| 3.5 网络访问与管理方法 | [网络加固技术 (英语)](https://simeononsecurity.com/network-plus/network-plus-course-network-hardening-techniques/)、[无线安全与 IoT 接入](/network-plus/network-plus-course-wireless-security-iot-access/)、[网络软件工具与命令](/network-plus/network-plus-course-network-software-tools-commands/) |
+| 4.1 网络安全基本概念 | [网络加固技术 (英语)](https://simeononsecurity.com/network-plus/network-plus-course-network-hardening-techniques/)、[物理安全及其重要性 (英语)](https://simeononsecurity.com/network-plus/network-plus-course-importance-of-physical-security/) |
+| 4.2 网络攻击及影响 | [无线安全与 IoT 接入](/network-plus/network-plus-course-wireless-security-iot-access/)、[网络加固技术 (英语)](https://simeononsecurity.com/network-plus/network-plus-course-network-hardening-techniques/)、[排查通用网络问题 (英语)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-general-networking-issues/) |
+| 4.3 网络安全功能与防御措施 | [网络加固技术 (英语)](https://simeononsecurity.com/network-plus/network-plus-course-network-hardening-techniques/)、[补丁与固件管理 (英语)](https://simeononsecurity.com/network-plus/network-plus-course-firmware-and-patch-management/)、[无线安全与 IoT 接入](/network-plus/network-plus-course-wireless-security-iot-access/) |
+| 5.1 故障排除方法 | [网络故障排除方法论](/network-plus/network-troubleshooting-methodology/) |
+| 5.2 布线与物理接口问题 | [排查线缆连接问题 (英语)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/)、[网络软件工具与命令](/network-plus/network-plus-course-network-software-tools-commands/) |
+| 5.3 网络服务问题 | [网络服务、连接选项与架构](/network-plus/network-services-connectivity-options-architecture/)、[排查通用网络问题 (英语)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-general-networking-issues/) |
+| 5.4 性能问题 | [性能监控与管理 (英语)](https://simeononsecurity.com/network-plus/network-plus-course-performance-monitoring-management/)、[排查通用网络问题 (英语)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-general-networking-issues/) |
+| 5.5 适用工具或协议 | [网络软件工具与命令](/network-plus/network-plus-course-network-software-tools-commands/)、[网络故障排除方法论](/network-plus/network-troubleshooting-methodology/) |
+
+### 第 6.0 版子项补充对照表
+
+核对官方第 6.0 版文档中的以下条目时，请一并参考这些课程。
+
+| 目标子项 | 对应课程 |
+|---|---|
+| 3.2 端口镜像与 SNMP 版本 | [以太网交换特性与配置 (英语)](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/)、[网络加固技术 (英语)](https://simeononsecurity.com/network-plus/network-plus-course-network-hardening-techniques/) |
+| 3.5 无客户端、分流隧道及全隧道 VPN，跳板主机，带内或带外管理 | [网络服务、连接选项与架构](/network-plus/network-services-connectivity-options-architecture/)、[网络软件工具与命令](/network-plus/network-plus-course-network-software-tools-commands/) |
+| 4.1 蜜罐与数据所在地 | [检测与预防方法 (英语)](https://simeononsecurity.com/network-plus/network-plus-course-detection-prevention-methods/)、[文档与策略 (英语)](https://simeononsecurity.com/network-plus/network-plus-course-documentation-policies-network-management/) |
+| 4.2 VLAN 跳跃、翻找废弃物和肩窥 | [检测与预防方法 (英语)](https://simeononsecurity.com/network-plus/network-plus-course-detection-prevention-methods/)、[物理安全及其重要性 (英语)](https://simeononsecurity.com/network-plus/network-plus-course-importance-of-physical-security/) |
+| 5.4 无线漫游 | [无线标准与技术](/network-plus/network-plus-course-wireless-standards-technologies/) |
+| 5.5 音频信号发生器与可视故障定位仪 | [排查线缆连接问题 (英语)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/) |
+
+## 模拟考试范围
+
+链接中的 Network+ 题库目前有 68 道题。本页课程和目标对照表涵盖的主题更广。单凭题库无法证明所有 N10-009 目标均有覆盖。请以官方目标为核对清单，每将一个主题标记为已学，就记录一个完整解题示例或一次故障排查决策。

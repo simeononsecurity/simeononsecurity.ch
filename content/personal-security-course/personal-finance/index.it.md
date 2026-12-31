@@ -154,6 +154,10 @@ Cripto (se detenute):
   Exchange verificato collega l'identità: sì / no / n.d.
 ```
 
+## Confronta l’avviso con l’estratto conto
+
+Usa il prossimo acquisto programmato per **verificare gli avvisi**. Supponi che un ristorante chieda l’autorizzazione per il pasto e poi contabilizzi il totale con la mancia. Confronta esercente, data e importo finale con la ricevuta. Annota se il primo movimento risulta ancora in sospeso. Segnala subito ogni operazione che non riconosci tramite il canale antifrode ufficiale dell’emittente della carta, anche se l’addebito è in sospeso.
+
 ## Esercitati e verifica
 
 I blocchi del credito statunitensi si applicano ai sistemi di informazione creditizia degli Stati Uniti. Chi vive altrove dovrebbe seguire la procedura dell'autorità nazionale o dell'agenzia della propria giurisdizione.

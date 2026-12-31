@@ -233,6 +233,8 @@ if __name__ == "__main__":
 
 **Conserva una còpia modificada amb les proves del filtre aprovades** per a les lliçons de context i verificació de resultats. Si has recuperat la feina amb aquesta solució, conserva la còpia nova amb les proves aprovades per a aquestes lliçons. Desa el diff i el registre de proves fora del laboratori. Restaura el projecte inicial abans de la lliçó de delegació o elimina un intent fallit per començar de nou.
 
+**Detecta si els filtres estan invertits.** Copia només els tres primers registres de la llista proporcionada en un fitxer JSON temporal a part. Les tasques amb identificadors 1 i 3 estan acabades. La tasca 2 està oberta. Genera l’informe a partir del fitxer amb cada filtre per separat. Hauries d’obtenir 1 tasca oberta i 2 d’acabades. Els resultats invertits revelen un error que els recomptes inicials idèntics amagaven.
+
 ## Practica i comprova
 
 **El teu resultat:** un diff del laboratori i un registre de revisió de quatre files sobre l’abast dels fitxers, el comportament predeterminat, el comportament filtrat i l’entrada no vàlida. Anota el nom i la versió de l’eina en apunts privats per reproduir problemes específics d’una versió.

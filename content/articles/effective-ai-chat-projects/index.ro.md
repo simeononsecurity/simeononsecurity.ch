@@ -144,6 +144,8 @@ Aceste răspunsuri consemnează informațiile recuperate în două chat-uri noi.
 
 **Înainte să partajezi un proiect,** verifică fișierele, chat-urile, instrucțiunile și lista de acces. Un proiect este un spațiu de lucru, nu un sistem de aprobare. Chiar și un fișier numit „approved” are nevoie de un responsabil real și de un istoric al reviziilor pentru lucrări importante.
 
+**Verifică dacă s-au amestecat versiunile.** Presupune că un răspuns conține marcajul fișierului din proiectul A și sala din proiectul B. Consideră locația greșită chiar dacă marcajul corespunde. Compară cele două fișiere sursă și notează ce valori au trecut dintr-un proiect în celălalt. Nu trage concluzii despre cauză până nu verifici fișierele, instrucțiunile și istoricul conversațiilor disponibile în fiecare proiect.
+
 ## Exersează și verifică
 
 **Rezultatul tău:** un proiect cu două fișiere sursă sintetice, cinci rânduri de instrucțiuni și o scurtă înregistrare a testului. Notează ora și locul observate, numele și marcajul sursei și orice fapt inventat. Șterge proiectul de practică după ce termini dacă nu mai ai nevoie de el.

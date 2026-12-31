@@ -65,6 +65,12 @@ Después de la ejecución de entrenamiento base, adaptas y reduces el modelo par
 - La **validación de modelos** prueba un modelo entrenado con datos reservados para confirmar que generaliza en lugar de memorizar.
 - Una **época** es una pasada completa de todo el conjunto de datos de entrenamiento por el modelo.
 
+### Compara un modelo más pequeño con uno de referencia
+
+Un equipo quiere clasificar incidencias más rápido. La **poda** elimina ciertos parámetros o estructuras. La **cuantización** reduce la precisión numérica. Mide ambas técnicas en el equipo de destino. Ninguna garantiza mayor velocidad ni conserva necesariamente la exactitud en clases raras.
+
+Para el **objetivo 1.1**, compara ambos modelos con los mismos casos reservados. Si el de referencia detecta 19 de 20 incidencias urgentes y el pequeño detecta 15, la sensibilidad baja del 95 % al 75 %. *Si exiges una sensibilidad mínima del 90 % para incidencias urgentes, descarta el modelo pequeño aunque mejore la exactitud global.*
+
 ## Ingeniería de prompts
 
 Guías el comportamiento de un modelo mediante los prompts y roles que le das, sin reentrenarlo.
@@ -98,6 +104,8 @@ Los modelos son tan buenos como sus datos, así que los gestionas y verificas en
 
 *El linaje frente a la procedencia confunde a mucha gente. La procedencia es el origen, el linaje es el recorrido completo, incluidos todos los cambios del camino.*
 
+**Evita fugas de datos entre conjuntos (1.2 y 1.3).** Agrupa los registros por incidente antes de separar entrenamiento, validación y prueba. Para esta comparación, aplica el aumento de datos y el equilibrado de clases solo al entrenamiento. Conserva frecuencias de clase realistas en la evaluación final. Si dos versiones de una incidencia quedan en conjuntos distintos, vuelve a agrupar y repite la evaluación.
+
 ## Tipos de datos
 
 Los datos adoptan tres formas, y la forma determina cómo los almacenas y procesas.
@@ -116,6 +124,8 @@ Para mantener las salidas exactas y actualizadas, fundamentas un modelo en conoc
 - Los **embeddings** son representaciones vectoriales numéricas de los datos que capturan el significado, de modo que los elementos similares quedan cerca unos de otros en el espacio vectorial.
 - El **almacenamiento vectorial** es una base de datos de embeddings que permite una búsqueda de similitud rápida para encontrar el contenido más relevante para una consulta.
 - La **marca de agua** incrusta un marcador oculto y detectable para identificar contenido generado por IA o para tomar la huella de un modelo.
+
+**¿Qué indica la ausencia de marca de agua (1.2)?** Un detector no encuentra la marca en una copia comprimida de un vídeo de formación. Anota «marca no detectada» y solicita el original y el registro de procedencia. Un generador ajeno al sistema de marcado y un fallo de detección darían el mismo resultado. [NIST AI 100-4](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-4.pdf) explica cómo afecta la edición a la detección.
 
 *RAG reduce las alucinaciones al darle al modelo hechos que citar, pero los documentos recuperados se convierten en una nueva superficie de ataque. Los documentos de origen envenenados llegan directamente a la respuesta.*
 
@@ -151,6 +161,22 @@ La IA responsable mantiene a las personas en control de las decisiones trascende
 - La **validación humana** hace que una persona confirme que la salida de un modelo es correcta antes de confiar en ella o actuar en consecuencia.
 
 *Usa el humano en el bucle cuando una decisión individual necesita aprobación, y la supervisión humana cuando gobiernas el sistema en su conjunto. La distinción aparece tanto en este dominio como en el Dominio 4.*
+
+## Interpreta los resultados de la IA sin exagerar
+
+Los conceptos se solapan y no forman una jerarquía estricta. El aprendizaje estadístico abarca numerosos métodos y suele incluir el aprendizaje automático. La IA generativa designa una familia de tareas. Los transformadores y las GAN son arquitecturas. Un sistema generativo puede prescindir de ambas.
+
+Un LLM genera una continuación probable a partir de la entrada y los parámetros aprendidos. La fluidez no demuestra razonamiento correcto, datos actuales ni acceso a una fuente autorizada. Contrasta la respuesta con la tarea, las pruebas y el impacto antes de confiar en ella. El prompt o rol modifica las instrucciones sin imponer permisos ni confidencialidad.
+
+RAG añade material recuperado al contexto sin garantizar datos correctos ni citas. Comprueba quién controla la fuente, su vigencia, los permisos y la calidad de la recuperación. Trata el texto como entrada no fiable por posibles instrucciones maliciosas o datos manipulados. Comprueba la autorización al recuperar documentos y exige referencias a pasajes concretos cuando necesites pruebas.
+
+La validación con datos reservados mide la generalización antes del lanzamiento. En producción, verifica si la configuración corresponde al modelo aprobado, si cambia el comportamiento y si los usuarios logran generar respuestas inseguras. Documenta la partición de datos, las condiciones de prueba y el umbral de aceptación para delimitar el resultado.
+
+## Matices sobre ultrafalsificaciones y formatos estructurados (objetivos 1.1 y 1.2)
+
+Las redes generativas antagónicas (GAN) producen contenido sintético y ultrafalsificaciones. Los modelos de difusión y otros modelos generativos también crean o modifican contenido. La familia del modelo aporta contexto sin demostrar la autenticidad de una imagen, voz o grabación de vídeo.
+
+JSON y XML admiten esquemas y validación sin exigir un esquema universal. JSON Schema y XML Schema permiten imponer estructura, tipos y restricciones por aplicación. Valida con el esquema esperado por el sistema receptor y conserva de forma segura las entradas inesperadas o mal formadas para analizarlas.
 
 ## Próximos pasos
 

@@ -113,4 +113,32 @@ Inzicht in **routing technologieën en concepten** is cruciaal voor netwerkbehee
 
 Door routingtechnologieën en -concepten** te beheersen, kunnen netwerkbeheerders **robuuste en efficiënte netwerken** bouwen die voldoen aan de eisen van moderne connectiviteit.
 
+## Examendoelen voor routekeuze en redundante gateways
+
+Bij het doorsturen wint het langste overeenkomende bestemmingsprefix. Bij hetzelfde prefix bepaalt de administratieve afstand of voorkeur de bron. De metriek en het beleid van dat protocol bepalen vervolgens de route. Vergelijk geen metrieken van verschillende protocollen. De standaardroute geldt alleen zonder specifiekere overeenkomst.
+
+N10-009 noemt BGP, EIGRP en OSPF voor dynamische routering. EIGRP is een geavanceerd afstandsvectorprotocol. Sommige boeken noemen het hybride, maar het maakt geen volledige topologiekaart zoals OSPF. RIP en RIPng dienen ter vergelijking en ontbreken in de huidige doelen. RIPv2 vervoert IPv4-routes en RIPng is de aparte IPv6-versie.
+
+Netwerkadresvertaling (NAT) wijzigt adressen op de netwerkgrens. Poortvertaling (PAT) gebruikt ook transportpoorten zodat interne hosts één extern adres delen. Een redundantieprotocol voor de eerste hop (FHRP) laat meerdere gateways één virtueel IP-adres (VIP) aanbieden. Subinterfaces bedienen meerdere getagde logische netwerken via één fysieke routerinterface. Noteer in het lab per functie het apparaat, de vertaalrichting, de gateway van de client en het verkeersverloop bij uitval van een gateway. De basisopstelling in Packet Tracer met één router toont geen omschakeling. Gebruik daarvoor de meegeleverde gegevens.
+
+Onderscheid verplichte stof van aanvullende voorbeelden met de [officiële doelen voor N10-009](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4).
+- [Huidige examendoelen N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
+### Gegevens over doorsturen en omschakelen lezen (doel 2.1)
+
+Met de standaardroute en `192.0.2.0/24` geïnstalleerd volgt verkeer naar `192.0.2.40` de /24 vanwege de **prefixlengte**. Bij het opbouwen van de tabel bepaalt de administratieve afstand de bron voor hetzelfde prefix. Een kleinere afstand voor de standaardroute verdringt de /24 niet.
+
+**Controleer de vertaling.** Twee interne clients benaderen dezelfde externe dienst met hetzelfde bronpoortnummer. PAT kent hetzelfde externe adres toe met verschillende vertaalde bronpoorten. De omgekeerde koppelingen sturen elk antwoord naar de juiste client. Statische 1-op-1-NAT reserveert per intern adres een vertaald adres. De basisopstelling heeft geen externe dienst voorbij R2. Analyseer de gegevens op papier.
+
+Gebruik dit fictieve **FHRP**-overzicht als controle. De twee gateways bestaan alleen op papier.
+
+| Waarneming | Voor onderhoud | Tijdens onderhoud |
+|---|---|---|
+| Status van gateway A | Actief | Buiten bedrijf |
+| Status van gateway B | Stand-by | Actief |
+| Gateway van de client | Gedeeld VIP | Hetzelfde VIP |
+| Clientverzoek aan externe dienst | Geslaagd | Wachttijd verstreken |
+
+**Besluit.** De rollen wisselden zoals verwacht, maar de dienst bleef onbereikbaar. Controleer de route van gateway B naar het bovenliggende netwerk en de terugweg. Behoud het VIP op de client en herhaal het verzoek na herstel.
+
 ______

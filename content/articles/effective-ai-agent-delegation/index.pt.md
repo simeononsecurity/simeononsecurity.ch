@@ -93,6 +93,8 @@ Decisão: mantenha um mapa compartilhado curto e uma importação para Claude.
 
 **Subagentes variam conforme o host.** Codex, Claude Code e OpenCode diferem na herança de contexto, nas permissões das ferramentas e na entrega dos resultados. Leia os guias de [subagentes Codex](https://learn.chatgpt.com/docs/agent-configuration/subagents), [subagentes Claude Code](https://code.claude.com/docs/en/sub-agents) e [agentes OpenCode](https://opencode.ai/docs/agents/) para o produto instalado. Não presuma que o trabalhador compartilha todo o contexto principal ou usa uma worktree isolada.
 
+**Resolva uma divergência no relatório.** Suponha que o agente delegado informe que há um arquivo opcional de instruções no seu laboratório, embora só tenha consultado documentação pública. Confira o arquivo localmente e atribua a observação à sua própria inspeção. Mantenha a referência do agente apenas junto à descrição do comportamento do produto.
+
 ## Pratique e confira
 
 **Seu resultado:** um relatório curto de um trabalhador sobre documentação e uma nota de integração. Na rota de estudo, use um novo chat e identifique-o como trabalhador simulado. Não afirme que um subagente nativo foi executado nessa rota.

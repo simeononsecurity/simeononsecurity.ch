@@ -159,9 +159,54 @@ SANs sind entscheidend für Anwendungen, die einen schnellen und latenzarmen Zug
 
 Netzwerkdienste, Konnektivitätsoptionen und architektonische Rahmenbedingungen bilden die Grundlage für moderne Kommunikation und Datenaustausch. DHCP vereinfacht die Netzwerkkonfiguration, DNS übersetzt Domänennamen in IP-Adressen, und NTP sorgt für eine genaue Zeitsynchronisation. Das Verständnis der Netzwerkarchitektur von Unternehmen und Rechenzentren, wie z. B. der dreistufigen Architektur und der Spine- und Leaf-Architektur, hilft bei der Entwicklung skalierbarer und effizienter Netzwerke. Darüber hinaus ermöglicht die Kenntnis von Cloud-Konzepten und Konnektivitätsoptionen Unternehmen, fundierte Entscheidungen über die Nutzung von Cloud-Diensten zu treffen. Durch die Kenntnis dieser grundlegenden Konzepte können Netzwerkadministratoren robuste und zuverlässige Netzwerkinfrastrukturen aufbauen, die den sich wandelnden Anforderungen von Unternehmen gerecht werden.
 
+## Prüfungsziele zu IPv6-Diensten und Verwaltungswegen
+
+IPv6-Hosts bilden mit zustandsloser Adressautokonfiguration (SLAAC) aus Routerankündigungen Adressen. Je nach Netz liefert DHCPv6 weitere Konfiguration. DNSSEC prüft Herkunft und Integrität von DNS-Daten. DNS über HTTPS und DNS über TLS verschlüsseln den Weg vom Client zum Resolver, garantieren allein aber keine korrekten Antworten. NTP synchronisiert Uhren. Das Präzisionszeitprotokoll PTP ermöglicht in geeigneten Netzen genaueren Gleichlauf. Network Time Security authentifiziert den NTP-Austausch. Wählen Sie Zeitquelle und Schutz nach Genauigkeits- und Vertrauensbedarf.
+
+Ein Standort-VPN verbindet Netze, ein Client-zu-Standort-VPN bindet einzelne Nutzer an. Ein Portal ohne eigene Clientsoftware vermittelt Zugriff über den Browser. Bei geteiltem Tunneling laufen ausgewählte Ziele über das VPN, andere über den lokalen Anschluss. Ein Volltunnel leitet den gerouteten Clientverkehr über das VPN-Gateway. Benennen Sie für jede Variante Routen, DNS-Dienst und Schutzmaßnahmen.
+
+Zur Verwaltung dienen SSH, GUI, API oder Konsole. Ein Sprungserver bündelt den kontrollierten Zugang. Die Inband-Verwaltung nutzt das Produktionsnetz. Die Out-of-Band-Verwaltung nutzt einen separaten Weg, der bei Ausfällen hilft und eigene Zugriffskontrollen sowie Überwachung braucht. Dokumentieren Sie Berechtigte und den Protokollierungsweg für Zugriffe.
+
+## Lokale Namenszuordnungen von DNS-Antworten unterscheiden (Ziel 3.4)
+
+Ein Arbeitsplatz öffnet die alte Website, ein anderer erreicht den neuen Server. Direkte Abfragen desselben DNS-Resolvers liefern beiden die erwartete Antwort. **Vergleichen Sie die von jeder Anwendung verwendete Adresse mit der Resolverantwort.**
+
+Die lokale Hosts-Datei ordnet Namen auf einem Rechner Adressen zu. Je nach Betriebssystem und Anwendung haben lokale Einträge Vorrang vor DNS. Prüfen Sie Datei, Reihenfolge der Namensauflösung und Anwendungscache auf dem betroffenen Rechner. Direkte DNS-Abfragen umgehen einige dieser Schritte.
+
+Nehmen Sie auf Papier für PC-A einen veralteten Hosts-Eintrag für `app.lab.example` und für SRV1 den aktuellen DNS-Eintrag an. Erklären Sie die Folgen einer Änderung des gemeinsamen Eintrags für andere Clients. Prüfen Sie nach genehmigter lokaler Korrektur Adresse und Seiteninhalt.
+
+### Veraltete DNS-Antwort klären (Ziel 3.4)
+
+Betrachten Sie einen geplanten Serverumzug auf Papier. Der **Primärserver** hält die aktualisierte Zone. Ein **Sekundärserver** erhält per Zonentransfer eine Kopie. Beide antworten für die Zone autoritativ. Ein **rekursiver Resolver** folgt für Clients Verweisen oder verwendet gespeicherte Antworten.
+
+| Abgefragtes System | Seriennummer der Zone | Antwort für den Dienst |
+|---|---|---|
+| Primärserver | 42 | Neue Adresse |
+| Sekundärserver | 41 | Alte Adresse |
+| Rekursiver Resolver, nicht autoritativ | Nicht angegeben | Alte Adresse, noch 90 Sekunden TTL |
+
+**Erste Prüfung.** Untersuchen Sie die Replikation zum Sekundärserver. Ein geleerter Clientcache ändert die veraltete autoritative Antwort nicht. Stimmen die Seriennummern überein, prüfen Sie beide autoritativen Antworten und fragen Sie nach Ablauf der alten TTL erneut den Resolver ab. Kontrollieren Sie A oder AAAA in der Vorwärtszone und PTR in der Rückwärtszone getrennt. Änderungen einer Zone aktualisieren die andere nicht automatisch.
+
+### IPv6-Standardroute prüfen (Ziel 3.4)
+
+Ein Client erhält per DHCPv6 eine IPv6-Adresse und löst den AAAA-Eintrag eines Servers auf. Lokale Übertragungen gelingen, aber eine Route aus dem Subnetz fehlt. Prüfen Sie die Routerankündigung und die **Gültigkeitsdauer des Routers**. Bei null schließen Hosts den Absender als Standardrouter aus. DHCPv6-Adressvergabe allein liefert kein Standardgateway. Prüfen Sie bei SLAAC auch, ob das angekündigte Präfix autonome Adresskonfiguration zulässt.
+
+### Zugangsweg bei Ausfall wählen (Ziel 3.5)
+
+Ein Routingfehler im Produktionsnetz blockiert den üblichen Sprungserver. SSH statt der grafischen Oberfläche hilft auf derselben defekten Route nicht. Wählen Sie eine separat erreichbare, genehmigte **Out-of-Band-Konsole**. Prüfen Sie vor der Wartung Identitätskontrollen und Sitzungsprotokollierung. Testen Sie nach Wiederherstellung den Inband-Zugriff vom Sprungserver und kontrollieren Sie den Wiederanlauf der automatischen API-Prüfungen.
+
+### Verwaltungsschnittstelle auswählen (Ziel 3.5)
+
+Nutzen Sie **SSH** für verschlüsselte Befehlszeilen, eine **grafische Benutzeroberfläche (GUI)** für interaktive Statusanzeigen oder eine **Programmierschnittstelle (API)** für wiederholbare Inventarabfragen. Eine lokale **Konsole** bietet bei Netzausfall direkten Zugriff. Ein entfernter Konsolenserver braucht weiterhin eine funktionierende Route zum Administrator. Prüfen Sie vor einer Fernwiederherstellung sein Verwaltungsnetz.
+
+### Reservierungen von Ausschlüssen unterscheiden (Ziel 3.4)
+
+Ein Drucker braucht eine vorhersehbare Adresse per DHCP. Eine **Reservierung** bindet die Adresse an seine Clientkennung. Ein manuell konfigurierter Router benötigt keine Zuweisung. Halten Sie seine Adresse außerhalb des dynamischen Bereichs oder definieren Sie einen **Ausschluss**. Prüfen Sie die Druckerzuweisung und vergleichen Sie Gateway und Resolver mit den genehmigten Bereichsoptionen. Prüfen Sie nach einem Adapterwechsel vor einer Bereichsänderung die Clientkennung.
+
 ## Referenzen
 
 - DHCP: [https://www.ietf.org/rfc/rfc2131.txt](https://www.ietf.org/rfc/rfc2131.txt)
 - DNS: [https://www.ietf.org/rfc/rfc1035.txt](https://www.ietf.org/rfc/rfc1035.txt)
 - NTP: [https://www.ietf.org/rfc/rfc958.txt](https://www.ietf.org/rfc/rfc958.txt)
 - Cloud-Konzepte: [https://aws.amazon.com/what-is-cloud-computing/](https://aws.amazon.com/what-is-cloud-computing/)
+- [Aktuelle Prüfungsziele für N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

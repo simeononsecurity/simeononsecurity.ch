@@ -88,7 +88,26 @@ Use the [Linux+ practice test](/linux-plus-practice-test/) to find recall gaps. 
 
 ## Resources
 
+- [Final XK0-006 V8 objectives, version 5.0 PDF](https://lecbyo.files.cmp.optimizely.com/download/90b9ac985c0e11f0b004a2a93c999a21)
 - [CompTIA Linux+ XK0-006 objectives](https://lecbyo.files.cmp.optimizely.com/download/4ae79a48529711f08baa4a1390fb0d85)
 - [CompTIA exam study tips](/articles/tips-and-tricks-for-passing-comptia-exams/)
 - [Linux+ practice test](/linux-plus-practice-test/)
 - [Courses and Playbooks](/courses-and-playbooks/)
+
+## Practice Test Scope
+
+The linked XK0-006 practice bank currently contains 61 questions. Treat it as recall practice, not proof that you covered every V8 objective. The five lessons are structured around the current domains, and the official objective PDF remains the topic checklist. Record a lab result or study note for each objective you mark complete.
+
+## Final XK0-006 objective crosswalk
+
+CompTIA's [Linux+ V8 page](https://www.comptia.org/en-us/certifications/linux/) lists exam details and domain weights. Use the final version 5.0 PDF above for numbered objectives and examples. The earlier Version 3.0 draft link provides historical context.
+
+| Domain | Numbered objectives | Lesson |
+|---|---|---|
+| 1. System Management | 1.1–1.7 | [Linux System Management](/linux-plus/linux-system-management/) |
+| 2. Services and User Management | 2.1–2.6 | [Services and User Management](/linux-plus/services-user-management/) |
+| 3. Security | 3.1–3.6 | [Linux Security](/linux-plus/linux-security/) |
+| 4. Automation, Orchestration, and Scripting | 4.1–4.5 | [Scripting, Containers, and Automation](/linux-plus/scripting-containers-automation/) |
+| 5. Troubleshooting | 5.1–5.5 | [Linux Troubleshooting](/linux-plus/linux-troubleshooting/) |
+
+For each numbered objective, compare its subordinate topics with the lesson. Record a study note or a result from a disposable lab, with the distribution, tool versions and observed outcome.

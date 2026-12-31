@@ -126,6 +126,8 @@ if __name__ == "__main__":
 | **Après chaque modification** | Consigner les tests exacts, les comptes, le code de sortie invalide et les fichiers modifiés | Accepter, diagnostiquer ou arrêter |
 | **À la fin du budget** | Consigner l’échec restant et le diff actuel | Transférer sans nouvelle tentative |
 
+**Examinez le premier échec avant de dépenser un essai.** Un message d’aide du programme initial concorde avec l’absence du filtre. Une erreur de fichier introuvable indique que le test n’a jamais atteint le comportement demandé. Corrigez le chemin du laboratoire et répétez le test de référence avant de décompter les essais de modification. Notez les deux résultats.
+
 ## S’entraîner et vérifier
 
 **Votre livrable :** le test contrôlé qui échoue, les résultats observés avant et après, un journal des tentatives et une décision finale d’acceptation ou d’arrêt. Si la première modification réussit, consignez une tentative. N’inventez pas un deuxième échec pour remplir le journal.

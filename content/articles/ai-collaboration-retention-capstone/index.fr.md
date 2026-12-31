@@ -252,6 +252,8 @@ Décision : étayée uniquement pour le parcours GitHub-first synthétique
 
 Remplacez chaque référence illustrative par un artefact observé du bac à sable. Répétez le paquet complet pour la piste Mixed avec ses propres versions sources et revues. Le réviseur doit rejeter une approbation GitHub copiée dans le paquet Mixed.
 
+**Évaluez une observation manquante.** Supposez que les preuves couvrent les huit cas du parcours commençant par GitHub et sept du parcours mixte. Au huitième, le contributeur a vu une erreur mais personne n’a vérifié la version résultante de la page. Laissez le parcours mixte incomplet. Demandez à l’observateur de retrouver la tentative dans l’historique ou de répéter le cas depuis un état initial vérifié.
+
 ## Écrire une décision bornée
 
 **Une décision utile nomme le prochain pilote**, pas un déploiement sans restriction. Par exemple, choisissez un autre réglage d'export synthétique avec les mêmes rôles et la même route de consultation directe, tout en excluant les données réelles et la publication automatisée.

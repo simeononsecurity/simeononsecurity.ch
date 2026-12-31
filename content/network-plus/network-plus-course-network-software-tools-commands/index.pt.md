@@ -106,6 +106,10 @@ Além das ferramentas de linha de comando mencionadas anteriormente, os administ
 | **show config** | O comando show config é usado para visualizar a configuração de um dispositivo de rede. Ele exibe a configuração em execução, incluindo configurações de interfaces, protocolos de roteamento, listas de controle de acesso (ACLs) e outras configurações específicas do dispositivo. Administradores de rede frequentemente usam este comando para verificar configurações do dispositivo e solucionar problemas relacionados à configuração. |
 | **show route** | O comando show route mostra a tabela de roteamento de um dispositivo de rede. Ele exibe as rotas aprendidas pelo dispositivo e os roteadores próximos associados. Administradores de rede dependem deste comando para verificar informações de roteamento, solucionar problemas de roteamento e garantir o encaminhamento correto dos pacotes. |
 
+**Configuração (5.5).** Na tabela, `show config` depende da plataforma. No Cisco IOS, `show running-config` mostra a configuração ativa e `show startup-config` a salva para a inicialização. Uma diferença explica por que uma alteração pode sumir após a reinicialização.
+
+**Switch (5.5).** O exame cita `show mac-address-table`. Muitos switches Cisco usam `show mac address-table`. Compare o endereço MAC aprendido, a VLAN e a porta com a associação da porta de acesso em `show vlan`. Se a estação deve ficar na VLAN 30, mas ambas as consultas mostram a porta na VLAN 20, confira a atribuição antes de mudar os ajustes IP da estação.
+
 ______
 
 ## Considerações ao usar Ferramentas e Comandos de Software de Rede
@@ -145,3 +149,29 @@ Ferramentas de software de rede e utilitários de linha de comando desempenham u
 - [Tftpd32](https://tftpd32.jounin.net/)
 - [Servidor TFTP SolarWinds](https://www.solarwinds.com/free-tools/free-tftp-server)
 - [Objetivos do Exame CompTIA Network+](https://www.comptia.org/certifications/network)
+- [Objetivos atuais do exame CompTIA Network+ N10-009, versão 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
+## Comparar protocolos de descoberta de vizinhos (objetivo 5.5)
+
+O LLDP é o protocolo de descoberta da camada de enlace do IEEE, independente de fabricante. O CDP é o protocolo de descoberta proprietário da Cisco. Quando ativos, ambos anunciam aos vizinhos a identidade, a porta e os recursos do dispositivo. Escolha um protocolo compatível com as duas pontas, confira a correspondência entre as portas e siga a política antes de ativar a descoberta em segmentos não confiáveis.
+
+## Interpretar dados de alimentação e resolução de endereços (objetivo 5.5)
+
+**Alimentação.** Em switches PoE compatíveis, a família `show power` mostra dados de alimentação. No Cisco Catalyst, `show power inline` indica a potência total disponível, o consumo e o estado das portas. Dos 120 W, o switch já alocou 110 W. Um novo ponto de acesso pede 15 W, ou seja, 5 W acima dos 10 W restantes. Verifique o limite da porta e o motivo da recusa antes de suspeitar do cabo.
+
+**Vizinhos.** Em um roteador compatível, use `show arp` para comparar cada IPv4 com o endereço físico e a interface local. Após acessar SRV1 via R1, o PC-A deve conhecer o MAC do gateway local. R1 resolve o endereço do servidor na VLAN de servidores diretamente conectada. A ausência de uma entrada antes do tráfego diz pouco. Repita a verificação após uma tentativa de conexão autorizada.
+
+Se o simulador não oferecer PoE, pratique com esses valores. Identifique o cálculo separadamente dos dados observados no dispositivo.
+
+### Escolher evidências para uma falha em um só sentido (objetivo 5.5)
+
+O gráfico mostra solicitações sem respostas. O responsável pelo serviço relata transações bem-sucedidas. Confira o ponto de observação antes de concluir que houve perda de pacotes.
+
+| Pergunta | Evidência adequada |
+|---|---|
+| O monitor registrou os dois sentidos? | Compare as portas de origem e os sentidos do espelhamento no switch com o caminho documentado. Um destino de espelhamento sobrecarregado perde cópias mesmo quando o encaminhamento em produção funciona. |
+| Existe uma cópia dedicada do tráfego do enlace? | Um ponto de acesso de teste (TAP) copia o tráfego para análise. Alguns separam os sentidos em saídas distintas. Confira as duas entradas no registro de monitoramento autorizado. |
+| O cabo chega à tomada prevista? | Um gerador de tons e uma sonda identificam o trecho. Um testador verifica o mapa dos fios. Nenhum detecta interferência de rádio. |
+| O canal sem fio está ocupado? | Um analisador Wi-Fi mostra redes próximas, canais e níveis de sinal. Compare os dados com os contadores de tempo de ocupação do meio no ponto de acesso. Um teste de velocidade mede a vazão no caminho escolhido. |
+
+**Decisão.** No exemplo, o monitor registrou apenas o sentido das solicitações. Documente a lacuna no monitoramento e compare uma amostra bidirecional autorizada com a mesma transação no registro da aplicação. Guarde apenas os dados autorizados.

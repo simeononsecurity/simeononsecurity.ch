@@ -185,6 +185,8 @@ Behandle diese Übergabe nicht als Genehmigung oder Veröffentlichungserlaubnis.
 
 Geben Sie dieses Inventar einer zweiten Person ohne den alten Chat. Die Übergabe ist nur bestanden, wenn die Person alle vier Zustände selbstständig findet, den Ausschluss der Backups nennt, `base-001` als aktuelle geschützte Revision identifiziert und einen von der verantwortlichen Person geprüften Wiederherstellungsschritt empfiehlt. Eine falsche Revision, eine fehlende Ausnahme oder eine unbegründete Fortsetzung gilt als nicht bestanden. Erfassen Sie die Quellenverweise und Korrekturen, bevor erneut geschrieben wird.
 
+**Prüfe zurückgenommene Änderungen.** Ein Prüfer hielt in Version 1 sieben Tage fest. Später stieg die Frist auf 30 Tage und sank wieder auf sieben. Trotz des gleichen Werts erfordert der Vorschlag aus Version 1 einen erneuten Abgleich. Dokumentiere die zwischenzeitliche Entscheidung und frage den Verantwortlichen, ob der alte Vorschlag noch seinen Zweck erfüllt.
+
 ## Über die Fortsetzung entscheiden
 
 | Ergebnis der Vorabprüfung | Entscheidung zur Fortsetzung |

@@ -106,6 +106,10 @@ Pe lângă instrumentele din linia de comandă menționate anterior, administrat
 | **show config** | Comanda show config este folosită pentru a vizualiza configurația unui dispozitiv de rețea. Afișează configurația curentă, inclusiv setările interfețelor, protocoalele de rutare, listele de control al accesului (ACL) și alte configurații specifice dispozitivului. Administratorii de rețea folosesc frecvent această comandă pentru a verifica configurațiile și a depana problemele legate de configurare. |
 | **show route** | Comanda show route afișează tabela de rutare a unui dispozitiv de rețea. Arată rutele învățate de dispozitiv și routerele următoare asociate. Administratorii de rețea se bazează pe această comandă pentru a verifica informațiile de rutare, a depana problemele de rutare și a asigura o redirecționare corectă a pachetelor. |
 
+**Configurare (5.5).** În tabel, `show config` depinde de platformă. În Cisco IOS, `show running-config` afișează configurația activă, iar `show startup-config` pe cea salvată pentru pornire. O diferență explică de ce o modificare se poate pierde la repornire.
+
+**Comutator (5.5).** Examenul menționează `show mac-address-table`. Multe comutatoare Cisco folosesc `show mac address-table`. Compară adresa MAC învățată, VLAN-ul și portul cu apartenența portului de acces din `show vlan`. Dacă stația trebuie să fie în VLAN 30, dar ambele afișări plasează portul în VLAN 20, verifică alocarea portului înainte să schimbi setările IP ale stației.
+
 ______
 
 ## Considerații la utilizarea uneltelor și comenzilor software de rețea
@@ -145,3 +149,29 @@ Uneltele software de rețea și utilitarele din linia de comandă joacă un rol 
 - [Tftpd32](https://tftpd32.jounin.net/)
 - [SolarWinds TFTP Server](https://www.solarwinds.com/free-tools/free-tftp-server)
 - [Obiectivele examenului CompTIA Network+](https://www.comptia.org/certifications/network)
+- [Obiectivele actuale ale examenului CompTIA Network+ N10-009, versiunea 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
+## Compararea protocoalelor de descoperire a vecinilor (obiectivul 5.5)
+
+LLDP este protocolul IEEE de descoperire la nivelul legăturii de date, independent de producător. CDP este protocolul de descoperire proprietar al Cisco. Când sunt active, ambele anunță vecinilor identitatea, portul și capabilitățile dispozitivului. Alege un protocol acceptat la ambele capete, verifică corespondența porturilor și aplică politica înainte de a activa descoperirea pe segmente fără încredere.
+
+## Interpretarea datelor despre alimentare și rezoluția adreselor (obiectivul 5.5)
+
+**Alimentare.** Pe comutatoarele PoE compatibile, familia de comenzi `show power` oferă date despre alimentare. Pe Cisco Catalyst, `show power inline` indică bugetul de putere, consumul și starea porturilor. Din 120 W sunt deja alocați 110 W. Un punct de acces nou cere 15 W, cu 5 W peste cei 10 W rămași. Verifică limita portului și motivul refuzului înainte de a suspecta cablul.
+
+**Vecini.** Pe un ruter compatibil, compară prin `show arp` fiecare adresă IPv4 cu adresa fizică și interfața locală. După ce ajunge la SRV1 prin R1, PC-A ar trebui să cunoască adresa MAC a porții locale. R1 determină adresa serverului în VLAN-ul de servere conectat direct. Lipsa unei intrări înainte de apariția traficului spune puțin. Repetă verificarea după o încercare de conectare autorizată.
+
+Dacă simulatorul nu acceptă PoE, exersează cu aceste valori. Marchează calculul separat de datele observate pe dispozitiv.
+
+### Alegerea dovezilor pentru o defecțiune într-un singur sens (obiectivul 5.5)
+
+Graficul arată cereri fără răspunsuri. Responsabilul serviciului confirmă tranzacții reușite. Verifică punctul de observație înainte de a concluziona că se pierd pachete.
+
+| Întrebare | Dovadă potrivită |
+|---|---|
+| Monitorul a înregistrat ambele sensuri? | Compară porturile sursă și sensurile de oglindire ale comutatorului cu traseul documentat. O destinație de oglindire supraîncărcată pierde copii chiar când traficul de producție ajunge la destinație. |
+| Există o copie dedicată a traficului legăturii? | Un punct de acces pentru testare (TAP) copiază traficul pentru analiză. Unele modele separă sensurile pe ieșiri diferite. Verifică ambele intrări în evidența de monitorizare autorizată. |
+| Cablul ajunge la priza așteptată? | Un generator de ton și o sondă identifică traseul. Un tester de cablu verifică legăturile firelor. Niciunul nu detectează interferențele radio. |
+| Este ocupat canalul radio? | Un analizor Wi-Fi arată rețelele apropiate, canalele și nivelurile semnalului. Compară datele cu contoarele pentru timpul de ocupare a mediului radio de pe punctul de acces. Un test de viteză măsoară debitul pe traseul ales. |
+
+**Decizie.** În exemplu, monitorul a înregistrat doar sensul cererilor. Notează lacuna de monitorizare și compară un eșantion bidirecțional autorizat cu aceeași tranzacție din jurnalul aplicației. Păstrează numai datele autorizate.

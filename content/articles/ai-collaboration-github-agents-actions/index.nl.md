@@ -257,6 +257,8 @@ FAIL: IMPLEMENTATION_CONFLICT
 
 **Voor verouderde context wijzig je na de vastlegging een wegwerpkopie van de basis** en valideer je daartegen. Reconciliatie betekent de gewijzigde bron lezen, beslissen of het voorstel nog geldt, opnieuw vastleggen en nieuwe review aanvragen. Alleen hashes vervangen wijzigt het bewijsrecord.
 
+**Controleer de tweede regel van het draaiboek zelf.** Het programma vergelijkt alleen de eerste regel van `runbook.md` met de bewaartermijn. Klopt die regel, dan blijft een latere bewering over echte verwijdering onopgemerkt. Markeer de onbewezen bewering in de verschillenweergave en pauzeer de beoordeling tot het draaiboek de simulatie nauwkeurig beschrijft.
+
 ## Agentwerk en CI reviewen
 
 **Geef de agent een begrensd outputcontract.** Vraag om de diff, uitgevoerde controles, bronrevisies, open vragen en niet-uitgevoerde acties. Bekijk echte bestanden en commandoutput in plaats van “alle tests geslaagd” als bewijs te accepteren.

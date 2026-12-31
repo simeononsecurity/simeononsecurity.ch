@@ -108,6 +108,8 @@ Modificare factuală: ora de început a fost corectată de la 18:00 la 19:00.
 
 **Nu delegați o sarcină neclară.** Fiecare colaborator suplimentar are nevoie de o întrebare bine delimitată și de o metodă de verificare a rezultatului. Lecțiile următoare arată când merită munca în paralel.
 
+**Testați o ciornă cu o promisiune în plus.** Să presupunem că mesajul corectat spune „Ușile se deschid la ora 18:45”. Programul confirmă începerea la ora 19:00, dar nu precizează ora deschiderii ușilor. Marcați verificarea celorlalte date ca nereușită. Eliminați din ciornă promisiunea fără suport în program și evaluați din nou mesajul.
+
 ## Exersați și verificați
 
 **Artefactul dvs.:** salvați un pachet pentru o sarcină inofensivă pe care o controlați. Includeți rezultatul, o sursă autorizată, două limite și un criteriu de finalizare. Rulați-l o dată în instrumentul de chat ales.

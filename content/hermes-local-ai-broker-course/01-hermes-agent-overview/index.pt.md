@@ -207,6 +207,12 @@ hermes kanban watch
 
 > **Resultado esperado:** o cartão do redator permanece no backlog, então é promovido a ready no momento em que o cartão do pesquisador chega a done, e o dispatcher cria o perfil de redação no workspace do cartão.
 
+### Verifique a primeira transferência
+
+Os cartões de pesquisa e redação acima formam uma **sequência**. No início, só um cartão está pronto. Para representar a distribuição em paralelo no papel, desenhe um segundo cartão de pesquisa independente para verificar os termos da licença, ao lado da revisão da fonte. Quem redige precisa esperar pelos dois resultados. Se a revisão da fonte acabar primeiro, os detalhes das permissões ainda estarão em falta.
+
+Antes de redigir, associe cada transferência a um trecho da fonte. Se um cartão consta como concluído mas o documento está inacessível, a afirmação correspondente ainda não foi verificada.
+
 ## Solução de problemas
 
 Modos de falha comuns, cada um formulado para que você o reconheça antes que custe uma hora.

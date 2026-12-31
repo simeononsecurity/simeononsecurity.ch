@@ -26,6 +26,20 @@ Dieser Kurs gibt Ihnen einen wiederholbaren Prozess zum Schreiben und Prüfen. E
 
 Für einen tieferen Einblick in das Werkzeug lesen Sie: **[ATS Resume Improver: Kostenloser, selbst hostbarer KI-Optimierer für Lebensläufe](/articles/ats-resume-improver-ai-powered-resume-optimizer/)**.
 
+## Fiktives Übungsmaterial
+
+Nutze in den Modulen 5, 7, 8 und 9 statt echter Unterlagen diese realistische Stelle, belegbare Lebenslaufdaten und eine simulierte Eingangsbestätigung. Halte die Fakten in allen Modulen konstant.
+
+**Fiktive Anzeige:** Northstar Library sucht eine Nachwuchskraft im IT-Support für Windows-Arbeitsplätze, Konto- und Gruppenrechte, Ticketdokumentation, einfache Netzwerkfehler und die Erklärung der Lösungen für Nutzer. Gefragt sind Kundenservice, klare Texte und Grundkenntnisse in Windows und Netzwerken. A+ erwünscht. Lebenslauf erforderlich, Anschreiben optional, PDF oder DOCX. Kennziffer `NSL-IT-204`, fiktive Frist `2026-09-30`.
+
+**Fiktive Lebenslaufdaten:** Im sechsmonatigen Supportpraktikum erfasste Jordan Lee 140 Tickets, dokumentierte Erstmaßnahmen, bereitete 18 Windows-Laptops nach freigegebener Prüfliste vor und eskalierte 12 Netzwerkvorfälle mit Symptomen und Testergebnissen. Jordan absolvierte einen A+-Vorbereitungskurs ohne Zertifizierung, baute ein Heimlabor mit zwei virtuellen Maschinen auf und dokumentierte drei Übungen zur DNS- und Gateway-Fehlersuche. Erfinde keine Betriebskennzahlen oder Adminrechte auf Produktivsystemen.
+
+**Simulierter Eingang:** Bewerbung als Nachwuchskraft im IT-Support, Kennziffer `NSL-IT-204`, eingereicht am fiktiven Datum `2026-09-14`. Bestätigung `NSL-DEMO-8842`. Status: eingereicht. Reines Kursbeispiel ohne echte Bewerbung.
+
+Passe einen vollständigen Lebenslauf an. Pflege eine Variante nur bei anderen Berufsfeldern mit eigenen Schwerpunkten. Ändere Reihenfolge, Wortwahl und Gewichtung, nie Erfahrung oder Ergebnisse.
+
+Zur früheren Empfehlung von 3 bis 4 Grundversionen: Beginne mit einer vollständigen Vorlage. Verwende Varianten nur für unterschiedliche Berufsfelder. Vermeide Kopien ohne klare Zielgruppe und belegte Änderungen.
+
 ______
 
 ## Kursmodule

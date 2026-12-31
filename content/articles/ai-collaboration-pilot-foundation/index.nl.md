@@ -123,6 +123,8 @@ PASS: consistency only, human approval remains required
 
 **Begin voor elke uitvoering met een nieuwe extractie.** De stap `cp -R baseline candidate` veronderstelt dat `candidate/` niet bestaat. Verwijder een wegwerp-map voor de kandidaat pas nadat je het benodigde bewijs hebt opgeslagen, of pak het archief uit in een nieuwe lege map. Kopiëren naar een bestaande kandidaat maakt geneste of verouderde records.
 
+**Lees eerst het ongewijzigde voorstel.** In de oorspronkelijke versie staat bij voorstel `PROP-042` zowel in `from_days` als in `to_days` een termijn van zeven dagen. De eis bevat al het veld `approved`. Als de controle nu slaagt, komen de gegevens overeen met de termijn van zeven dagen. Bewaar dit resultaat bij de nulmeting zodat niemand de eerste geslaagde controle aanziet voor bewijs van de wijziging naar dertig dagen.
+
 ## Acceptatietests specificeren
 
 | Geval | Verwachte redenering | Bewijs |

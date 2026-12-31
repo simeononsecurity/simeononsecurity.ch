@@ -90,6 +90,8 @@ Three commitments shape every module:
 
 *Work in order the first time. Modules 11 and 12 assume the habits established in Part One.*
 
+For the messaging, network-isolation, and physical-security exercises, also prepare a consenting contact, two test devices, and one spare device. The contact participates only in the agreed test. Use the two test devices for the isolated network and messaging checks. Keep the spare available for the physical-security and final retest steps. If you do not have these items, mark the dependent exercise `not run` and record what evidence remains missing.
+
 ## Safe Working Method
 
 Use a supported, updated device and the official provider settings page. Menu labels differ across Windows, macOS, Linux, iOS, Android, browsers, carriers, routers, banks, and account providers.

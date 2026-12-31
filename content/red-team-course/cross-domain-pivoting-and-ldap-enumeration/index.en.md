@@ -137,6 +137,10 @@ Stopping condition and evidence location:
 
 **Completion standard:** The record identifies the directory queried and avoids converting object visibility into permission to modify or administer it.
 
+## Resolve a directory naming conflict
+
+Two directory exports list a group called Finance Readers. Each row has a different security identifier. **Keep two group records** and bind each to its source directory and export time. Ask the resource owner which identifier appears in the access policy. A shared display name gives no basis for merging the memberships.
+
 ## Self-Check and Answers
 
 | Question | Expected reasoning |

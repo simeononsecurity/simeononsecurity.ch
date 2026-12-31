@@ -186,6 +186,8 @@ Do not treat this handoff as approval or publication permission.
 
 Give this inventory to a second reader without the old chat. Pass the handoff only if the reader independently finds all four states, names the backup exclusion, identifies `base-001` as the current protected revision, and recommends an owner-reviewed recovery step. Mark Failed for a wrong revision, missing exception, or unsupported resume action. Record the reader's source references and any correction before another write.
 
+**Check for a change followed by a reversal.** A reviewer captured seven days at revision 1. Later revisions moved to thirty and then back to seven. The current value matches the first read, yet a proposal based on revision 1 still needs reconciliation. Record the intervening decision and ask the owner whether the old proposal still serves its purpose.
+
 ## Decide Whether to Resume
 
 | Preflight result | Resume decision |

@@ -191,6 +191,12 @@ ______
 
 ______
 
+### Check the feature your editor needs
+
+Try a synthetic chat message first. Then give the same client a disposable project containing a single text file and ask for a read-only summary through its file tool. Record the request path, selected model, tool request, local read result and final answer. Keep tokens and authorization headers out of the record.
+
+If chat works but the file summary fails, locate the first missing event. No tool request points toward capability or client settings. A recorded permission denial points toward local access policy. Keep file access restricted while you identify the cause.
+
 ## Troubleshooting
 
 | Symptom | Likely cause | Fix |

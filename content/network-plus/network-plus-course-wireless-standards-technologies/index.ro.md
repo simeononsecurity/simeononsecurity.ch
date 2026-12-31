@@ -91,6 +91,24 @@ ______
 
 Nu uitați să vă țineți la curent cu cele mai recente progrese și reglementări guvernamentale legate de tehnologiile wireless, deoarece acestea evoluează rapid. Stăpânind aceste concepte, veți fi bine echipat pentru a proiecta, implementa și depana eficient rețelele wireless.
 
+- [Obiective actuale N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
+## Identifică rețeaua wireless și punctul de acces (obiectivul 2.3)
+
+SSID este numele rețelei văzut de clienți. Un set extins de servicii permite mai multor puncte de acces să folosească același SSID, cu un BSSID diferit pe fiecare interfață radio. Rețele vecine independente pot reutiliza numele. Identifică punctul de acces folosind BSSID, canalul și inventarul controlerului. Același SSID nu dovedește o administrare comună.
+
+### Planifică un al doilea radio și verifică transferul (obiectivele 2.3 și 5.4)
+
+Proiectează pe hârtie un al doilea AP pentru personal. Păstrează separat AP-ul IoT din laboratorul comun. În modul **infrastructură**, clienții se asociază cu un AP. O rețea **ad hoc** conectează direct dispozitivele. O rețea **în plasă** folosește legături între noduri pentru transportul spre rețeaua centrală. O punte **punct la punct** unește două locații fixe, deseori cu antene direcționale.
+
+Un **AP autonom** păstrează configurația proprie. Un **AP simplificat** primește politicile centrale de la controler. Configurează pe ambele AP-uri pentru personal același identificator al setului extins de servicii (ESSID) și setări de securitate compatibile. Notează câte un BSSID distinct pentru fiecare radio.
+
+- **Plan de canale.** În SUA, pentru 20 MHz în banda de 2,4 GHz, verifică utilizarea locală și alege dintre canalele fără suprapunere 1, 6 și 11. Într-un studiu fictiv, 1 este aglomerat, 6 moderat folosit și 11 liber. Începe cu un AP pe 11 la 20 MHz și repetă măsurarea. Canalele mai late ocupă mai mult spectru. Intensitatea semnalului nu indică singură un canal liber.
+- **Reglementări.** IEEE 802.11h include selecția dinamică a frecvenței (DFS) și controlul puterii de emisie. Pe canalele de 5 GHz vizate, detectarea radarului impune schimbarea canalului. Compară evenimentele de canal cu orele deconectărilor.
+- **Orientarea către altă bandă.** AP-ul încurajează clienții compatibili să folosească altă bandă, precum 5 GHz. Clientul decide asocierea. Verifică suportul pentru 6 GHz la ambele capete înainte să contezi pe capacitatea suplimentară.
+
+**Transfer între AP-uri.** Un laptop trece în alt birou. Semnalul rămâne puternic, BSSID se schimbă și autentificarea eșuează. Verifică întâi profilul de securitate și jurnalele de autentificare ale celui de-al doilea AP. Dacă autentificarea reușește dar clientul pierde poarta, compară atribuirile VLAN. Pentru raportul semnal-zgomot (SNR) în dB, scade zgomotul în dBm din puterea recepționată în dBm. În depozit rezultă `−74 − (−89) = 15 dB`.
+
 ## Referințe
 
 - [Federal Communications Commission (FCC)](https://www.fcc.gov/)

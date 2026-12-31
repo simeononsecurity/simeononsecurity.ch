@@ -98,6 +98,28 @@ Ethernet switching features and configurations play a crucial role in building r
 2. [IEEE 802.1Q VLAN Tagging](https://standards.ieee.org/standard/802_1Q-2018.html)
 
 
+## Verify three separate VLAN settings (objective 2.2)
+
+SW2 lists VLAN 30, yet PC-A cannot reach SRV1. Read the following fictional records before changing a port.
+
+| Evidence | Meaning |
+|---|---|
+| SW2 VLAN database shows VLAN 30 active | The switch knows the VLAN. Check the server access port membership separately. |
+| SW2 trunk permits VLANs 10, 20, 40 and 99 | The trunk excludes VLAN 30. Compare both ends with the approved list. |
+| SW2 switch virtual interface (SVI) for VLAN 99 responds | The switch has Layer 3 management connectivity. R1 still routes user traffic in this lab. |
+
+**Repair check.** Restore VLAN 30 to the allowed list on the isolated copy. Verify the VLAN forwards across the trunk and repeat the service request. Leave the management SVI in VLAN 99.
+
+On a trunk using the usual untagged native VLAN behavior, both ends must assign untagged traffic to the same VLAN. **802.1Q tagging** identifies the other VLANs. At a phone port, the phone tags voice traffic for VLAN 20 while the attached workstation sends untagged data for VLAN 10. Verify the queue policy separately before claiming voice priority.
+
+For an aggregated link, check matching speed, duplex and trunk settings across members. One transfer often follows one member. Before enabling jumbo frames, verify a compatible **maximum transmission unit (MTU)** across the entire path. A small successful request leaves large-frame delivery untested.
+
+### Diagnose mismatched interface settings (objective 2.2)
+
+A workstation reports half duplex while the switch reports full duplex. The link stays up but transfers slow under load. **Full duplex** permits simultaneous sending and receiving. **Half duplex** shares transmission time. Compare both endpoints’ supported speeds and negotiation settings. For two ports supporting automatic negotiation, restore the approved automatic settings on both ends. Verify matching negotiated speed and duplex, then compare new error counts over an equal traffic interval.
+
+**Frame size check.** The conventional Ethernet MTU of 1,500 bytes counts the payload. Add a 14-byte Ethernet header and a 4-byte frame check sequence for a 1,518-byte untagged frame. A single 802.1Q tag adds 4 more bytes. Check whether each device reports a payload limit or a total frame limit before comparing jumbo frame settings.
+
 ## Next Steps
 
 Continue with [Address Resolution Protocol (ARP) and Neighbor Discovery Protocol](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/) and return to the [Network+ course](/network-plus-start/).
@@ -127,4 +149,5 @@ Add SW1 F0/23 and F0/24 to SW2 F0/23 and F0/24. On all four ports use `channel-g
 ### Primary reference
 
 - [CompTIA Network+ N10-009 exam objectives](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [current N10-009 objectives, version 6.0 PDF](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 

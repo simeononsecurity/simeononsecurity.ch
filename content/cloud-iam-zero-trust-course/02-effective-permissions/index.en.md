@@ -56,6 +56,18 @@ The payroll build identity has these layers:
 
 For `reports.read`, the broad project grant and narrow resource grant both support access during the condition window. For `setIamPolicy`, the organization deny blocks the action. The correct remediation removes the old Editor grant, then retests required reads.
 
+### Check which grant expires
+
+Treat the action names here as shorthand for the fictional payroll service. Suppose only **Reader** has the Friday cutoff and **Editor** grants the same read without a time limit. Assume no other controls affect the read. Predict the result at 18:01 UTC.
+
+| Policy state | Expected read decision | Reason |
+|---|---|---|
+| **Both grants present** | Allow | Editor still supplies a matching grant |
+| **Editor removed** | Implicit deny | Reader has expired and no other allow applies |
+| **Editor removed, Friday at 17:59 UTC** | Allow | Reader still applies within the window |
+
+Keep the principal, action and report fixed across the three cases. If the last read fails, check whether the replacement role covers the required report before closing the change.
+
 ## Review Sample Access
 
 Download [the synthetic access review](/downloads/cloud-iam-zero-trust-course/access-review.csv).

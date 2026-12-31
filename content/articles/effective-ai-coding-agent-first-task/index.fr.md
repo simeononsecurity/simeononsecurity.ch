@@ -233,6 +233,8 @@ if __name__ == "__main__":
 
 **Conservez une copie modifiée dont les tests du filtre réussissent** pendant les leçons sur le contexte et la vérification des résultats. Si vous avez utilisé ce corrigé pour récupérer votre travail, gardez la nouvelle copie avec ses tests réussis pour ces leçons. Conservez le diff et le relevé des tests hors du laboratoire. Rétablissez le projet de départ avant la leçon sur la délégation, ou supprimez une tentative échouée pour recommencer proprement.
 
+**Détectez une inversion des filtres.** Copiez uniquement les trois premières entrées de la liste fournie dans un fichier JSON temporaire distinct. Les tâches 1 et 3 sont terminées. La tâche 2 est ouverte. Générez le rapport à partir de ce fichier avec chaque filtre. Vous devriez obtenir 1 tâche ouverte et 2 terminées. Des résultats inversés révèlent une erreur masquée par les effectifs identiques de départ.
+
 ## S’exercer et vérifier
 
 **Votre livrable :** un diff du laboratoire et un relevé de révision de quatre lignes portant sur les fichiers modifiés, le comportement par défaut, le comportement filtré et la saisie incorrecte. Notez le nom et la version de l’outil dans vos notes privées afin de reproduire un problème propre à une version.

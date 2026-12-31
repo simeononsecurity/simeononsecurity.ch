@@ -745,5 +745,280 @@
         },
         "correctanswer": "c",
         "reasoning": "A subnet mask of 255.255.252.0 has 22 network bits and 10 host bits, so the CIDR notation is /22. Therefore, answer c is correct."
+    },
+    {
+        "question": "Which Ethernet trailer field helps the receiver detect frame corruption at the data link layer?",
+        "answers": {
+            "a": "The Ethernet frame check sequence",
+            "b": "The TCP sequence number",
+            "c": "The UDP destination port",
+            "d": "The IPv4 time to live"
+        },
+        "correctanswer": "a",
+        "reasoning": "N10-009 objective 1.1 (Networking Concepts). The frame check sequence helps detect corruption in the received Ethernet frame. The other fields belong to the network or transport layer."
+    },
+    {
+        "question": "Two virtual machines share one hypervisor. Their traffic stays on its virtual switch. Which control observes their exchanges without requiring them to cross a physical link?",
+        "answers": {
+            "a": "A firewall enforced on the virtual switch path",
+            "b": "A firewall at the office internet edge",
+            "c": "An intrusion detection sensor on the office uplink",
+            "d": "An access list on the physical distribution switch"
+        },
+        "correctanswer": "a",
+        "reasoning": "N10-009 objective 1.2 (Networking Concepts). Place enforcement on the path the packets actually follow. The virtual switch carries the exchanges, while the listed physical devices see traffic leaving the host."
+    },
+    {
+        "question": "A private cloud workload sends outbound requests through a NAT gateway. An auditor needs confidentiality for those requests. Which check establishes whether the requirement is met?",
+        "answers": {
+            "a": "Verify that the application uses authenticated encryption to the intended service",
+            "b": "Verify that incoming connections lack a static mapping",
+            "c": "Verify that the workload uses a private address",
+            "d": "Verify that the gateway rewrites the workload source address"
+        },
+        "correctanswer": "a",
+        "reasoning": "N10-009 objective 1.3 (Networking Concepts). NAT changes packet addressing. Confidentiality depends on a separate protection mechanism such as authenticated TLS."
+    },
+    {
+        "question": "A client resolves the service name correctly and downloads a page over HTTPS. Which service port belongs to the page request in a conventional TCP HTTPS exchange?",
+        "answers": {
+            "a": "TCP 22",
+            "b": "TCP 25",
+            "c": "TCP 443",
+            "d": "UDP 53"
+        },
+        "correctanswer": "c",
+        "reasoning": "N10-009 objective 1.4 (Networking Concepts). TCP 443 is the conventional HTTPS port. DNS lookup traffic and the connection transferring the page are separate exchanges."
+    },
+    {
+        "question": "A building has a 200 m OM3 multimode fiber run. Both switches accept the listed Ethernet modules. Which pair matches a 10 Gb/s link on the installed fiber?",
+        "answers": {
+            "a": "Two 10GBASE-T copper modules",
+            "b": "Two 10GBASE-LR modules",
+            "c": "Two 10GBASE-SR modules",
+            "d": "One 10GBASE-SR and one 10GBASE-LR module"
+        },
+        "correctanswer": "c",
+        "reasoning": "N10-009 objective 1.5 (Networking Concepts). 10GBASE-SR supports up to 300 m on OM3. Match both optics to the installed multimode fiber and verify the optical loss budget."
+    },
+    {
+        "question": "Clients on each floor connect to a central switch for that floor. A separate direct link joins the campus router and its provider router. Which topology describes that inter-router link?",
+        "answers": {
+            "a": "Star with a shared hub",
+            "b": "Ring",
+            "c": "Mesh",
+            "d": "Point-to-point"
+        },
+        "correctanswer": "d",
+        "reasoning": "N10-009 objective 1.6 (Networking Concepts). The direct link has two endpoints. The separate star on each floor describes a different part of the design."
+    },
+    {
+        "question": "A paper design reserves 192.0.2.0/26 for 50 devices. Which address is the last ordinary usable host address in the subnet?",
+        "answers": {
+            "a": "192.0.2.63",
+            "b": "192.0.2.64",
+            "c": "192.0.2.127",
+            "d": "192.0.2.62"
+        },
+        "correctanswer": "d",
+        "reasoning": "N10-009 objective 1.7 (Networking Concepts). The block spans 192.0.2.0 through 192.0.2.63. The first is the network identifier and the last is the directed broadcast address."
+    },
+    {
+        "question": "An IPv6-only client has a DNS64 resolver and a NAT64 gateway. Name-based access to an IPv4-only service works. An old application uses the IPv4 literal directly. Which design fact explains the difference?",
+        "answers": {
+            "a": "The literal skips DNS64 synthesis and needs a separate compatibility path",
+            "b": "The DNS64 resolver translates the application's packets",
+            "c": "The NAT64 gateway needs to replace the IPv6 default router",
+            "d": "DNSSEC turns numeric IPv4 addresses into IPv6 addresses"
+        },
+        "correctanswer": "a",
+        "reasoning": "N10-009 objective 1.8 (Networking Concepts). DNS64 synthesizes an IPv6 DNS answer for NAT64. A literal skips name resolution, so this path alone does not provide compatibility for an IPv4-only application."
+    },
+    {
+        "question": "A routing table contains 192.0.2.0/24 via router A and 192.0.2.128/25 via router B. Both routes are already installed. Which entry forwards a packet to 192.0.2.144?",
+        "answers": {
+            "a": "The /25 route via router B",
+            "b": "Whichever installed route has the lower administrative distance",
+            "c": "The /24 route via router A",
+            "d": "The default route"
+        },
+        "correctanswer": "a",
+        "reasoning": "N10-009 objective 2.1 (Network Implementation). For forwarding, the longest matching installed prefix wins. Administrative distance helps choose routes for the same prefix before forwarding."
+    },
+    {
+        "question": "Both switches have VLAN 30. Devices in VLAN 30 communicate on either switch locally, but they fail across the inter-switch link. The trunk report lists VLANs 10 and 20 only. Which condition best explains the evidence?",
+        "answers": {
+            "a": "An access port on each switch uses VLAN 30",
+            "b": "The native VLAN and VLAN 30 use different numbers",
+            "c": "The trunk excludes VLAN 30",
+            "d": "VLAN 30 has no DHCP scope"
+        },
+        "correctanswer": "c",
+        "reasoning": "N10-009 objective 2.2 (Network Implementation). The trunk must carry VLAN 30 for those frames to cross. A VLAN present on both switches is a separate condition from permission on the trunk."
+    },
+    {
+        "question": "Several clients briefly disconnect at the time an access point reports a radar event on a DFS-managed 5 GHz channel. What should the technician correlate first?",
+        "answers": {
+            "a": "The user's 802.1X password history",
+            "b": "The switch's DHCP address pool size alone",
+            "c": "The wireless controller's TLS certificate expiry",
+            "d": "The channel change and the client reassociation timestamps"
+        },
+        "correctanswer": "d",
+        "reasoning": "N10-009 objective 2.3 (Network Implementation). Dynamic Frequency Selection may require the access point to vacate a channel after radar detection. Matching event times supports the explanation without assigning every disconnect to DFS."
+    },
+    {
+        "question": "A rack consumes 740 W. An existing redundant power design uses two independent 500 W feeds, either of which must carry the rack alone after a feed failure. Which conclusion follows from this budget?",
+        "answers": {
+            "a": "The surviving feed is undersized by 240 W",
+            "b": "Only rack-unit height affects the design decision",
+            "c": "Total capacity of 1,000 W proves this failure mode is covered",
+            "d": "Both feeds independently have 260 W of spare capacity"
+        },
+        "correctanswer": "a",
+        "reasoning": "N10-009 objective 2.4 (Network Implementation). After loss of one feed, the rack needs 740 W from 500 W of capacity. Normal aggregate capacity is different from the available capacity after failure."
+    },
+    {
+        "question": "A documented desk move switches a workstation to another VLAN. Which records should the technician reconcile before closing the approved change?",
+        "answers": {
+            "a": "The workstation warranty and DHCP server uptime only",
+            "b": "The access port assignment, IPAM record and updated connectivity diagram",
+            "c": "The internet provider contract and the building's rack plan only",
+            "d": "The switch model number and a wireless heat map only"
+        },
+        "correctanswer": "b",
+        "reasoning": "N10-009 objective 3.1 (Network Operations). The port, address record and diagram should all describe the new location and network. Reconcile the deployed state with the approved change record."
+    },
+    {
+        "question": "An alert requires three consecutive one-minute latency readings over 80 ms. The consecutive count starts at zero. The series is 90, 92, 75 and 94 ms. Which result follows?",
+        "answers": {
+            "a": "No alert from this sample",
+            "b": "An alert on the third reading",
+            "c": "An alert on the second reading",
+            "d": "An alert on the fourth reading"
+        },
+        "correctanswer": "a",
+        "reasoning": "N10-009 objective 3.2 (Network Operations). The 75 ms reading interrupts the consecutive run. The later 94 ms reading starts a new run."
+    },
+    {
+        "question": "A service target allows at most 15 minutes of lost data and 60 minutes to restore operations. A drill restores operations in 38 minutes and loses 22 minutes of updates. Which target failed?",
+        "answers": {
+            "a": "The recovery point objective only",
+            "b": "Both recovery objectives",
+            "c": "The recovery time objective only",
+            "d": "Neither recovery objective"
+        },
+        "correctanswer": "a",
+        "reasoning": "N10-009 objective 3.3 (Network Operations). Recovery time is within 60 minutes. The 22-minute data loss exceeds the 15-minute recovery point target."
+    },
+    {
+        "question": "An IPv6 workstation receives an address and DNS information through DHCPv6 but has no default route. A captured router advertisement from its local router reports a router lifetime of zero. What does the record establish?",
+        "answers": {
+            "a": "DHCPv6 automatically creates an IPv4 gateway",
+            "b": "The advertisement does not offer that router as a default router",
+            "c": "The router remains a default router as long as a DNS server responds",
+            "d": "The workstation must use an ARP entry for the IPv6 gateway"
+        },
+        "correctanswer": "b",
+        "reasoning": "N10-009 objective 3.4 (Network Operations). IPv6 default-router discovery uses router advertisements. A zero router lifetime removes that router from consideration as a default router."
+    },
+    {
+        "question": "A production routing failure cuts access to the normal jump host. Which approved option uses an independent management path?",
+        "answers": {
+            "a": "The switch web interface through the failed path",
+            "b": "An API call from a host behind the same failure",
+            "c": "SSH to the same jump host through the production network",
+            "d": "An out-of-band console server on a separate management network"
+        },
+        "correctanswer": "d",
+        "reasoning": "N10-009 objective 3.5 (Network Operations). An out-of-band path is designed to work independently of the affected production route. Confirm the console's identity and logging before making a change."
+    },
+    {
+        "question": "An endpoint requests network access through an 802.1X switch port. Which service ordinarily makes the central network authentication decision?",
+        "answers": {
+            "a": "A RADIUS authentication service",
+            "b": "A DHCP address assignment service",
+            "c": "An authoritative DNS server",
+            "d": "A network time server"
+        },
+        "correctanswer": "a",
+        "reasoning": "N10-009 objective 4.1 (Network Security). The switch is the 802.1X authenticator. In the common design, it relays EAP authentication to a RADIUS service for a decision."
+    },
+    {
+        "question": "A defensive incident log shows two DHCP offers on one client segment. One differs from the approved gateway and resolver settings. Which record should be checked first?",
+        "answers": {
+            "a": "The source and options of the offer against the authorized DHCP inventory",
+            "b": "The list of published web certificates against the subnet mask",
+            "c": "The destination switch's rack power draw against the Wi-Fi survey",
+            "d": "The client's browser history against the public DNS cache"
+        },
+        "correctanswer": "a",
+        "reasoning": "N10-009 objective 4.2 (Network Security). The DHCP source and lease options help establish whether the offer came from an approved service. Conflicting offers alone do not prove the reason for the mismatch."
+    },
+    {
+        "question": "A switch uses Dynamic ARP Inspection with DHCP snooping bindings and supports a static ARP ACL. A documented statically addressed printer has no binding and is blocked. Which response provides the narrowest authorization?",
+        "answers": {
+            "a": "Mark all ARP messages on the printer’s access port as trusted",
+            "b": "Disable ARP inspection throughout the site",
+            "c": "Verify the printer, port and VLAN, then authorize the verified IP and MAC pair in the approved ARP ACL",
+            "d": "Trust all access ports in that VLAN"
+        },
+        "correctanswer": "c",
+        "reasoning": "N10-009 objective 4.3 (Network Security). This platform supports authorization of the verified static IP and MAC pair through policy. Inspection remains active for the other traffic."
+    },
+    {
+        "question": "After a desk move, one computer shows no link and another reaches the application by IP address but fails by name. Which plan fits the troubleshooting method?",
+        "answers": {
+            "a": "Treat both reports as DNS failures and change the shared resolver",
+            "b": "Treat both reports as application errors because they appeared together",
+            "c": "Record two symptoms and check the physical link and DNS path separately",
+            "d": "Replace both switches before reproducing either symptom"
+        },
+        "correctanswer": "c",
+        "reasoning": "N10-009 objective 5.1 (Network Troubleshooting). The symptoms point to different layers. Confirm each issue independently and verify the affected user's task after each fix."
+    },
+    {
+        "question": "A switch port supports up to 15.4 W of PoE, and the switch has ample total power budget. A connected camera requires 25 W at the source. What explains why it cannot start on this port?",
+        "answers": {
+            "a": "The port's per-device limit falls below the camera requirement",
+            "b": "A 15.4 W port supplies 25 W when other ports are idle",
+            "c": "The link needs a second IP address to negotiate power",
+            "d": "The switch has too much unused total PoE capacity"
+        },
+        "correctanswer": "a",
+        "reasoning": "N10-009 objective 5.2 (Network Troubleshooting). Total switch power does not raise an individual port's limit. Verify the supported PoE class and source-side power before moving the camera."
+    },
+    {
+        "question": "A fictional Ethernet host at 10.1.2.10 has an empty ARP cache and an incorrect /16 mask. Its intended subnet is 10.1.2.0/24. It tries to reach 10.1.3.20. The host has only its connected network and a default route. What does it try first?",
+        "answers": {
+            "a": "Send a DNS request for the destination IP before routing",
+            "b": "Resolve the remote destination through the default gateway",
+            "c": "Resolve 10.1.3.20 directly with ARP on the local link",
+            "d": "Broadcast a DHCP discovery to ask for a different mask"
+        },
+        "correctanswer": "c",
+        "reasoning": "N10-009 objective 5.3 (Network Troubleshooting). The /16 connected route treats the destination as on-link. It outranks the default, so the host attempts direct address resolution instead of using the gateway."
+    },
+    {
+        "question": "A desk survey measures the received Wi-Fi signal at minus 64 dBm and the noise at minus 89 dBm. The site requires a minimum signal-to-noise ratio of 30 dB. Which result should the technician record?",
+        "answers": {
+            "a": "30 dB, which meets the target exactly",
+            "b": "153 dB, which is 123 dB above the target",
+            "c": "25 dB, which is 5 dB below the target",
+            "d": "25 dB, which is 5 dB above the target"
+        },
+        "correctanswer": "c",
+        "reasoning": "N10-009 objective 5.4 (Network Troubleshooting). Subtract noise power in dBm from signal power in dBm. The difference is 25 dB, five below the site target."
+    },
+    {
+        "question": "A saved packet capture contains client requests with no replies. The switch report shows the mirror copied ingress on the client-facing port only. Which conclusion is supported?",
+        "answers": {
+            "a": "An ingress-only mirror copies egress automatically after the first packet",
+            "b": "The capture lacks the opposite direction and gives no proof the server failed to reply",
+            "c": "The absence of replies proves the server is offline",
+            "d": "The capture proves the cable has a split pair"
+        },
+        "correctanswer": "b",
+        "reasoning": "N10-009 objective 5.5 (Network Troubleshooting). An ingress-only mirror on that port observes traffic entering the switch from the client. Check the observation point and direction before interpreting missing replies."
     }
 ]

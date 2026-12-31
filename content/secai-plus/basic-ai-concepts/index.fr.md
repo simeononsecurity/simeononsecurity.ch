@@ -65,6 +65,12 @@ Après l'entraînement de base, vous adaptez et réduisez le modèle pour la pro
 - **La validation du modèle** teste un modèle entraîné sur des données mises de côté pour confirmer qu'il généralise au lieu de mémoriser.
 - Une **époque** est une passe complète de l'ensemble des données d'entraînement dans le modèle.
 
+### Comparer un modèle plus petit à un modèle de référence
+
+Une équipe veut accélérer le classement des tickets. L’**élagage** supprime certains paramètres ou structures. La **quantification** réduit la précision numérique. Mesurez les deux techniques sur le matériel prévu. Aucune ne garantit une accélération ni le maintien de l’exactitude pour les classes rares.
+
+Pour l’**objectif 1.1**, comparez les modèles sur les mêmes cas réservés. Si la référence détecte 19 tickets urgents sur 20 et le petit modèle 15, le rappel passe de 95 % à 75 %. *Si vous exigez un rappel minimal de 90 % pour les tickets urgents, écartez le petit modèle même si l’exactitude globale augmente.*
+
 ## Ingénierie des invites
 
 Vous orientez le comportement d'un modèle par les invites et les rôles que vous lui donnez, sans le réentraîner.
@@ -98,6 +104,8 @@ Les modèles valent ce que valent leurs données, alors vous les gérez et les v
 
 *La traçabilité et la provenance se confondent souvent. La provenance est l'origine, la traçabilité est le parcours complet, y compris chaque changement en cours de route.*
 
+**Éviter les fuites entre ensembles (1.2 et 1.3).** Regroupez les enregistrements par incident avant de séparer entraînement, validation et test. Pour cette comparaison, réservez l’augmentation des données et le rééquilibrage des classes à l’entraînement. Conservez des fréquences de classes réalistes pour l’évaluation finale. Si deux versions du même ticket figurent dans des ensembles différents, refaites les groupes et recommencez l’évaluation.
+
 ## Types de données
 
 Les données prennent trois formes, et la forme détermine la façon dont vous les stockez et les traitez.
@@ -116,6 +124,8 @@ Pour garder des sorties exactes et à jour, vous ancrez un modèle dans des conn
 - Les **plongements** sont des représentations vectorielles numériques des données qui capturent le sens, de sorte que les éléments similaires sont proches dans l'espace vectoriel.
 - Le **stockage vectoriel** est une base de données de plongements qui permet une recherche de similarité rapide pour trouver le contenu le plus pertinent pour une requête.
 - Le **filigrane** intègre un marqueur caché et détectable pour identifier un contenu généré par IA ou pour marquer un modèle.
+
+**Que signifie l’absence de filigrane (1.2) ?** Un détecteur ne trouve aucune marque dans une copie compressée d’une vidéo de formation. Notez « aucune marque détectée » et demandez l’original et le relevé de provenance. Un générateur hors du dispositif de marquage ou une erreur de détection donnerait le même résultat. [NIST AI 100-4](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-4.pdf) explique comment les modifications influencent la détection.
 
 *Le RAG réduit les hallucinations en donnant au modèle des faits à citer, mais les documents récupérés deviennent une nouvelle surface d'attaque. Des documents sources empoisonnés se retrouvent directement dans la réponse.*
 
@@ -151,6 +161,22 @@ Une IA responsable garde les personnes aux commandes des décisions lourdes de c
 - **La validation humaine** demande à une personne de confirmer qu'une sortie de modèle est correcte avant qu'on lui fasse confiance ou qu'on agisse dessus.
 
 *Utilisez l'humain dans la boucle quand une décision individuelle doit être validée, et la supervision humaine quand vous gouvernez le système dans son ensemble. La distinction apparaît dans ce domaine comme dans le domaine 4.*
+
+## Interpréter les résultats de l’IA sans exagérer
+
+Les concepts se recoupent sans former de hiérarchie stricte. L’apprentissage statistique regroupe de nombreuses méthodes et englobe souvent l’apprentissage automatique. L’IA générative désigne une famille de tâches. Les transformeurs et les GAN sont des architectures. Un système génératif peut se passer des deux.
+
+Un LLM produit une suite probable à partir de l’entrée et des paramètres appris. La fluidité ne prouve ni raisonnement correct, ni actualité des faits, ni accès à une source autorisée. Évaluez la réponse selon la tâche, les preuves et les conséquences avant de vous y fier. Une invite ou un rôle modifie les consignes sans imposer les droits d’accès ni la confidentialité.
+
+Le RAG ajoute du contenu récupéré au contexte sans garantir l’exactitude ni les citations. Vérifiez le propriétaire des sources, leur actualité, les droits et la qualité de récupération. Traitez le texte comme une entrée non fiable car il risque de contenir des consignes malveillantes ou des faits manipulés. Vérifiez les autorisations dès la récupération et exigez des renvois à des passages précis si des preuves sont nécessaires.
+
+La validation sur données réservées mesure la généralisation avant diffusion. En production, vérifiez si la configuration correspond au modèle approuvé, si le comportement dérive et si des utilisateurs obtiennent des réponses dangereuses. Consignez la répartition des données, les conditions et le seuil d’acceptation pour préciser la portée du résultat.
+
+## Nuances sur les hypertrucages et les formats structurés (objectifs 1.1 et 1.2)
+
+Les réseaux antagonistes génératifs (GAN) produisent des médias synthétiques et des hypertrucages. Les modèles de diffusion et d’autres modèles génératifs créent ou modifient aussi des médias. La famille du modèle fournit du contexte sans prouver l’authenticité d’une image, d’une voix ou d’une vidéo.
+
+JSON et XML acceptent les schémas et la validation sans imposer un schéma universel. JSON Schema et XML Schema permettent d’imposer structure, types et contraintes par application. Validez selon le schéma attendu par le système destinataire et conservez les entrées mal formées ou inattendues pour une analyse sécurisée.
 
 ## Étapes suivantes
 

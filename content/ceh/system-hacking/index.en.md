@@ -70,6 +70,20 @@ A low-privilege shell rarely ends the job. You escalate using:
 
 You maintain access with backdoors, new accounts, or scheduled tasks. **Clearing tracks** then removes log entries and timestamps, though defenders use forwarded logs to detect tampering. *Document every change you make so the client restores a clean state after the test.*
 
+## Separate approved cleanup from evidence loss
+
+A lab timeline shows a new administrator account, a gap in local logs, and continued events in the central archive. **Preserve both records** and document the gap. A collection failure or retention limit also explains missing events. Check the service history before assigning a cause.
+
+The exercise owner should reconcile each approved account change with the baseline and retain the audit trail. *Never clear security logs as routine cleanup.*
+
+## Detect hidden changes against an approved baseline
+
+Hidden files are not automatically malicious, and visible files are not automatically trusted. Compare file paths, hashes, signatures, owners, timestamps, startup entries, and execution records with an approved baseline. Review unexpected executable files with endpoint telemetry and change records. Preserve evidence and escalate before deleting a suspected artifact from a system under investigation.
+
+## Distinguish application execution from persistence
+
+A process creation event shows an application started at noon. A startup entry shows a configured trigger for future execution. Compare the executable path, account and time in both records. **Execution** alone leaves persistence unproven. A startup entry pointing to a missing file also leaves successful execution unproven.
+
 ## Next Steps
 
 Study the malicious code attackers plant in [Malware Threats](/ceh/malware-threats/). Revisit weakness selection in [Vulnerability Analysis](/ceh/vulnerability-analysis/). Return to the [Certified Ethical Hacker (CEH v13) Course](/ceh-start/).

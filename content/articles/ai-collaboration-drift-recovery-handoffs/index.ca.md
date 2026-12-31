@@ -185,6 +185,8 @@ No tractis aquest traspàs com una aprovació ni com un permís de publicació.
 
 Dona aquest inventari a una segona persona sense el xat anterior. El traspàs només s’aprova si aquesta persona troba independentment els quatre estats, assenyala l’exclusió de les còpies de seguretat, identifica `base-001` com la revisió protegida actual i recomana un pas de recuperació revisat pel responsable. Marca’l com a fallit si hi ha una revisió incorrecta, una excepció omesa o una represa sense justificació. Registra les referències de la persona a les fonts i qualsevol correcció abans d’una nova escriptura.
 
+**Comprova si s’ha desfet un canvi.** A la revisió 1, qui revisava va anotar 7 dies. Després el termini va passar a 30 i va tornar a 7. Tot i coincidir amb la lectura inicial, cal tornar a contrastar la proposta basada en la revisió 1. Registra la decisió intermèdia i pregunta al responsable si la proposta encara compleix l’objectiu.
+
 ## Decideix si reprens la feina
 
 | Resultat de la comprovació prèvia | Decisió de represa |

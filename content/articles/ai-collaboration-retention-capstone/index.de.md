@@ -252,6 +252,8 @@ Entscheidung: nur für den synthetischen GitHub-first-Track belegt
 
 Ersetze jede Beispielreferenz durch ein beobachtetes Sandbox-Artefakt. Wiederhole das Paket für Mixed mit eigenen Quellversionen und Prüfungen. Die prüfende Person muss eine kopierte GitHub-Freigabe im Mixed-Paket ablehnen.
 
+**Bewerte eine fehlende Beobachtung.** Angenommen, für den GitHub-Schwerpunkt sind alle acht Fälle belegt, für den gemischten Weg sieben. Beim achten sah der Mitwirkende einen Fehler, doch niemand prüfte die resultierende Seitenversion. Lass den gemischten Weg unvollständig. Bitte den Beobachter, den Versuch im Seitenverlauf zu suchen oder den Fall vom geprüften Ausgangsstand aus zu wiederholen.
+
 ## Eine begrenzte Entscheidung schreiben
 
 **Eine gute Abschlussentscheidung nennt den nächsten Pilot**, keinen unbeschränkten Rollout. Wähle etwa eine weitere synthetische Exporteinstellung mit denselben Rollen und direktem Suchweg. Echte Daten und automatische Veröffentlichung bleiben ausgeschlossen.

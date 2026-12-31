@@ -207,6 +207,12 @@ hermes kanban watch
 
 > **Risultato atteso:** la card dello scrittore resta nel backlog, poi viene promossa a ready nel momento in cui la card del ricercatore raggiunge done, e il dispatcher genera il profilo scrittore nel workspace della card.
 
+### Verifica il primo passaggio di consegne
+
+Le schede di ricerca e scrittura qui sopra formano una **sequenza**. All’inizio solo una scheda è pronta. Per rappresentare su carta il lavoro in parallelo, disegna una seconda scheda di ricerca indipendente per le condizioni di licenza, accanto a quella per la verifica della fonte. Chi scrive deve attendere entrambi i risultati. Se la verifica della fonte termina per prima, mancano ancora i dettagli sulle autorizzazioni.
+
+Prima di scrivere, collega ogni passaggio di consegne a un brano della fonte. Una scheda segnata come completata con un documento inaccessibile lascia la relativa affermazione senza verifica.
+
 ## Risoluzione dei problemi
 
 Modalità di errore comuni, ciascuna formulata in modo che tu la riconosca prima che ti costi un'ora.

@@ -110,6 +110,50 @@ For a Layer 2 review, draw the trusted switch uplink toward an authorized DHCP s
 
 Your checkpoint is a before-and-after packet matrix, ACL output, one fault and repair, rollback result, and a Layer 2 trust-boundary sketch. Pass when the intended denial is selective, the allowed flows still work, and you can explain why the ACL is inbound on VLAN 20. Cisco's [named ACL guide](https://www.cisco.com/c/en/us/td/docs/routers/ios/config/17-x/sec-vpn/b-security-vpn/m_sec-acl-named.html) covers matching and interface attachment.
 
+## Distinguish WPA3-Personal and WPA3-Enterprise (objective 5.9)
+
+WPA3-Personal uses SAE for password-based authentication. WPA3-Enterprise uses 802.1X with an EAP method and backend authentication service. WPA2-Personal commonly uses a pre-shared key. Confirm the selected mode in the access-point GUI, then inspect the client's association, authentication result, lease, and permitted access. A successful association alone does not prove that the correct VLAN or policy was applied.
+
+## Check who gets access (5.2–5.5 and 5.8)
+
+A contractor needs one afternoon of access to a wiring closet. **Awareness** tells staff to report an unescorted visitor. **Training** gives staff practice checking a work order and contacting the site owner. **Physical controls** limit entry with a time-bound badge and a locked rack. Compare the badge log with the approved window.
+
+For device access, give each operator a separate identity. Use a password manager to generate a long, unique secret meeting the platform's length and character rules. Replace exposed secrets and revoke access when work ends. A certificate binds an identity to a public key. A biometric checks a physical trait. MFA combines distinct factors, such as a hardware key and a PIN. Two passwords still use one factor.
+
+In a disposable router copy, configure the local user and enable secret above, then apply Lab 4's `login local` and SSH-only transport to the lab VTY lines. Keep the console open and start a fresh SSH session from an authorized client. A successful login verifies **authentication**. Compare `show privilege` before and after `enable` to check the permitted privilege change. With the default local user level and a valid enable secret, expect levels 1 then 15. **Accounting** requires a separate event record. Record only the outcome and privilege levels.
+
+Choose **remote-access IPsec** for one managed laptop connecting to a gateway. Choose **site-to-site IPsec** for two gateways protecting traffic between office subnets. Identify the tunnel endpoints and permitted networks in each case.
+
+## Verify a DHCP-backed access port (5.7)
+
+Use a separate switch with one DHCP client on F0/1 and an authorized DHCP server directly attached to F0/2. Create VLAN 10 and place both ports in access mode in VLAN 10. Configure a matching server scope. Keep other devices off this exercise. On a supported IOS switch, start with snooping and port security.
+
+```text
+ip dhcp snooping
+ip dhcp snooping vlan 10
+interface fastethernet0/2
+ ip dhcp snooping trust
+ ip arp inspection trust
+ exit
+interface fastethernet0/1
+ switchport port-security
+ switchport port-security maximum 1
+ switchport port-security violation shutdown
+ end
+```
+
+1. Renew the client's lease. Check `show ip dhcp snooping` for VLAN 10 and its trusted server port. Match the client address, MAC, VLAN and port in `show ip dhcp snooping binding`. If no binding appears, check the server scope and support for relay information (Option 82) before proceeding.
+2. With the binding present, enable `ip arp inspection vlan 10` in global configuration. The server port bypasses inspection in this isolated example because the server uses a fixed address. Keep the client port untrusted. Send normal client traffic to the server and inspect `show ip arp inspection statistics` for forwarded ARP requests. Use a fresh ARP exchange if the client already cached the server address.
+3. Check `show port-security interface f0/1` for a secure port, one learned address and zero violations. Save the evidence and restore the copy. If your simulator lacks a command, mark the corresponding behavior unverified.
+
+## Configure a WPA2-Personal test WLAN (5.9 and 5.10)
+
+Use a separate authorized wireless lab with a joined AP, a controller, a working VLAN 20 path and DHCP. The wired course project lacks these wireless components. Treat these steps as a GUI interpretation exercise until you have a compatible controller.
+
+1. In the WLAN list, create a profile with an unused ID and SSID `LAB-GUEST`. Map the WLAN to VLAN 20 through its interface or policy profile. Confirm the AP advertises the profile after activation.
+2. In Layer 2 security, choose **WPA2**, **AES/CCMP** and **PSK** key management. Disable legacy WPA/TKIP for this profile. Enter a unique lab passphrase privately, enable the WLAN and apply the settings. Keep secrets out of screenshots.
+3. Join from a test client. Confirm the controller reports the expected SSID and successful authentication. Check for a VLAN 20 lease and test the permitted gateway. Authentication failure calls for checking the security mode and saved credentials. A successful join without a lease calls for checking the VLAN path and DHCP scope. Restore the original wireless configuration.
+
 ## Next Steps
 
 Finish the blueprint with [Automation and Programmability](/ccna/automation-programmability-apis-ansible-sdwan/), built on the services from [IP Services](/ccna/ip-services-nat-dhcp-qos-snmp/). Strengthen your fundamentals with the [CompTIA Security+ Course](/security-plus-start/) and return to the [Cisco CCNA Course](/ccna-start/).

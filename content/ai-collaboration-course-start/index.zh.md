@@ -38,6 +38,8 @@ coverCaption: ""
 
 **方案边界：** GitHub 的保护能力取决于套餐和可见性。Confluence 免费版缺少内容限制。Jira 免费版缺少可配置的权限方案。环境搭建课程会说明这些限制，并提供官方参考。不需要特定的付费聊天连接器、托管编码智能体、Rovo 功能或市场应用。
 
+**时间安排。** 10–14 小时是为期一周的试点预算。前八课需要 9 小时 45 分钟至 11 小时 30 分钟，数据保留期结课项目另需 8–12 小时。依次学习和实践共需约 17 小时 45 分钟至 23 小时 30 分钟，另加评审时间。若时间不足，请另行安排结课项目。
+
 **准备情况检查：** 打开一个 GitHub 仓库，识别其默认分支，说明一个 PR 会改变什么，并读懂一条小型 JSON 记录，例如 `{"retention_days": 7}`。进行本地检查时，确认 Python 与 Git 能在终端中运行。仅使用浏览器的工作，请在维护者陪同下完成基础、仓库和浏览器课程。提交 Issue 不需要运行智能体与 Actions 课程。
 
 **首次环境搭建引导：** 按组织政策创建一个 GitHub 账户，并请维护者创建一个一次性仓库。从 [git-scm.com](https://git-scm.com/downloads) 安装 Git，从 [python.org](https://www.python.org/downloads/) 安装 Python 3.10 或更高版本。在 macOS 或 Linux 上打开终端，在 Windows 上打开 PowerShell。在 macOS 或 Linux 上运行 `git --version` 和 `python3 --version`，在 Windows 上运行 `git --version` 和 `py -3 --version`。每条命令都应输出版本号。如果缺少某条命令，请在本地路线开始之前安装该工具。GitHub 的 [身份验证指南](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/about-authentication-to-github) 说明受支持的登录方式。不要把密码或令牌放进仓库。

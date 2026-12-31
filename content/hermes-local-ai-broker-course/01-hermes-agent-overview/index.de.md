@@ -207,6 +207,12 @@ hermes kanban watch
 
 > **Erwartetes Ergebnis:** Die Schreibkarte bleibt im Backlog und wird in dem Moment zu ready befördert, in dem die Recherchekarte done erreicht, und der Dispatcher startet das Schreibprofil im Arbeitsbereich der Karte.
 
+### Prüfe die erste Übergabe
+
+Die Recherche- und Schreibkarten oben bilden eine **Abfolge**. Am Anfang ist nur eine Karte zur Bearbeitung bereit. Um die parallele Verteilung auf Papier zu zeigen, zeichne neben der Quellenprüfung eine zweite, unabhängige Recherchekarte für die Lizenzbedingungen. Lass den Autor auf beide Ergebnisse warten. Wenn die Quellenprüfung zuerst fertig ist, fehlen ihm weiterhin die Angaben zu den Nutzungsrechten.
+
+Ordne jede Übergabe vor dem Schreiben einer konkreten Textstelle zu. Wenn eine erledigte Karte auf ein nicht zugängliches Dokument verweist, ist die zugehörige Aussage weiterhin ungeprüft.
+
 ## Fehlerbehebung
 
 Häufige Fehlermodi, jeder so formuliert, dass du ihn erkennst, bevor er eine Stunde kostet.

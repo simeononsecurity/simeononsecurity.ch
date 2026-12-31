@@ -11,6 +11,11 @@ coverCaption: ""
 ---
 
 ## Practice Test Table
+
+For the current CySA+ exam, use the [CS0-004 V4 practice test](/cysa-plus-cs0-004-practice-test/). The original CySA+ listing opens the legacy CS0-003 bank.
+
+The CySA+ practice bank follows legacy CS0-003. For CS0-004 V4 instruction and the official objective checklist, start with the [CySA+ course](/cysa-plus-start/).
+
 | CompTIA Certification Practice Tests          | Description                       |
 |----------------------------------------------|------------------------|
 | [CompTIA's A Plus - Practice Test](/a-plus-practice-test)        |  Practice test for CompTIA's A Plus certification. |
@@ -18,6 +23,7 @@ coverCaption: ""
 | [Security+ SY0-801 Practice Test](/security-plus-sy0-801-practice-test/) | Original scenarios mapped to SY0-801 objectives. See the [SY0-801 course](/security-plus-sy0-801-start/). |
 | [General Security+ Practice Test](/security-plus-practice-test/) | Original question bank, not mapped to a specific exam version. |
 | [CompTIA's Linux Plus - Practice Test](/linux-plus-practice-test)   |  Practice test for CompTIA's Linux Plus certification. |
+| [CompTIA CySA+ CS0-004 V4 Practice Test](/cysa-plus-cs0-004-practice-test/) | Original questions mapped to all 15 numbered objectives. See the [CySA+ course](/cysa-plus-start/). |
 | [CompTIA's CySA+ - Practice Test](/cysa-plus-practice-test)   |  Practice test for CompTIA's CySA+ (CS0-003) certification. |
 | [CompTIA's PenTest+ - Practice Test](/pentest-plus-practice-test)   |  Practice test for CompTIA's PenTest+ (PT0-003) certification. |
 | [CompTIA's SecurityX (CASP+) - Practice Test](/casp-plus-practice-test)   |  Practice test for CompTIA's SecurityX (CAS-005) certification. |
@@ -47,6 +53,7 @@ coverCaption: ""
 ### [Security+ SY0-801 Practice Test](/security-plus-sy0-801-practice-test/)
 ### [General Security+ Practice Test](/security-plus-practice-test/)
 ### [CompTIA's Linux Plus - Practice Test](/linux-plus-practice-test)
+### [CompTIA CySA+ CS0-004 V4 Practice Test](/cysa-plus-cs0-004-practice-test/)
 ### [CompTIA's CySA+ - Practice Test](/cysa-plus-practice-test)
 ### [CompTIA's PenTest+ - Practice Test](/pentest-plus-practice-test)
 ### [CompTIA's SecurityX (CASP+) - Practice Test](/casp-plus-practice-test)

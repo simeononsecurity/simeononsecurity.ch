@@ -77,6 +77,10 @@ Git soll eine neue Commit-ID und danach einen erfolgreichen Push nach `main` mel
 
 **Erzeuge `.github/CODEOWNERS`** lokal mit echten Handles der Sandbox. Gib Handles ohne führendes **`@`** ein. Halte Kontokennungen in deinem privaten Labor, nicht in öffentlichen Übungsbelegen.
 
+**Speichere die Python-Zeilen separat.** Der folgende Shell-Befehl übergibt das Skript über die Standardeingabe. Wenn du den gesamten Block ausführst, fehlen bei der ersten Abfrage die Eingabedaten und Python meldet `EOFError`. Kopiere nur die Zeilen von `from pathlib import Path` bis einschließlich der Zeile mit der Endung `paths.items()))` in eine neue Datei namens `make-owners.py`, genau eine Verzeichnisebene über deinem Labor.
+
+Prüfe im Stammverzeichnis des Labors, ob **`.github/CODEOWNERS`** bereits existiert, bevor du **`python3 ../make-owners.py`** ausführst. Das Skript überschreibt die gesamte Datei. Verwende ein neues Labor, wenn du schon Zuständigkeiten festgelegt hast. Gib pro Abfrage einen Benutzernamen ein und prüfe dann alle 12 Einträge. Neben `/requirement.json` muss die für das Produkt verantwortliche Person stehen, neben `/runbook.md` die für den Betrieb verantwortliche Person.
+
 ```bash
 python3 - <<'PY'
 from pathlib import Path
@@ -207,6 +211,8 @@ Vorschläge -> Issues und Vorschlags-Branches
 | **Administrator veröffentlicht trotz Regel** | Getestete Identität umgeht die Grenze | Bypass-Einstellungen und Berechtigungen prüfen |
 
 **Erfasse Rolle und Aktion ohne Kontodaten offenzulegen** in gemeinsam genutzten Kursbelegen. Halte native Akteursaufzeichnungen privat für den Reviewer verfügbar. Erfasse Regelkonfiguration, versuchten Vorgang, Ablehnung und resultierende geschützte Revision gemeinsam.
+
+**Teste einen Pfad mit zwei Kopien.** Frage einen Prüfer, wo er nach dem Zusammenführen die veröffentlichte Aufbewahrungsfrist prüft. Die Datei `config.json` im Stammverzeichnis des geschützten Branches liefert den Konfigurationswert. Die Kopie unter `baseline/` liefert Testdaten. Nennt jemand deshalb sieben Tage, ergänze den vollständigen Quellpfad und den Branch in der Übersicht.
 
 ## Abschlussprüfung des Projektarchivs
 

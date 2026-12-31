@@ -207,6 +207,12 @@ hermes kanban watch
 
 > **Resultat esperat:** la targeta de l'escriptor es queda a la cua, després passa a a punt en el moment que la targeta de l'investigador arriba a fet, i el despatxador genera el perfil d'escriptor a l'espai de treball de la targeta.
 
+### Comprova el primer lliurament
+
+Les targetes de recerca i redacció anteriors formen una **seqüència**. Al principi, només una targeta té feina a punt. Per representar la distribució en paral·lel sobre paper, dibuixa una segona targeta de recerca independent per comprovar les condicions de la llicència, al costat de la revisió de la font. Fes que el redactor esperi totes dues. Si la revisió de la font acaba primer, encara li faltaran els detalls dels permisos.
+
+Abans de redactar, relaciona cada lliurament amb un passatge de la font. Si la targeta consta com a completada però el document és inaccessible, l’afirmació corresponent queda sense verificar.
+
 ## Resolució de problemes
 
 Models de fallada habituals, cadascun redactat perquè el reconegueu abans que us costi una hora.

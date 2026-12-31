@@ -161,6 +161,10 @@ Evidence location and unresolved questions:
 
 **Your deliverable** is a compatibility record containing at least three input cases and one justified decision about execution location. Explain the trade-off in terms of correctness, consequences, and observability. Avoid unsupported claims about which method is universally “quietest.”
 
+## Check the error path
+
+A benign classroom parser rejects a malformed record and then returns an empty result for a known valid record. The process stays alive. **Keep the second result as a separate failure.** Compare the expected output for the valid record with the recorded output before and after the rejection. Process survival alone leaves recovery unverified.
+
 ## Check Your Understanding
 
 1. **Format:** why is a COFF object different from a complete executable image?

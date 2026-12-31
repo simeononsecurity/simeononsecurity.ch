@@ -153,6 +153,10 @@ Owner, timestamp, and retention location:
 
 **Completion standard:** A reviewer sees which fact came from the KDC, directory, endpoint, or offline analysis. The record states what remains untested.
 
+## Review a service account change
+
+An inventory lists a retired application owner. A newer change request names a replacement team, but the acceptance field is blank. **Keep ownership unresolved** until the receiving team acknowledges responsibility. Include service dependencies and a recovery contact in the handover so a future credential rotation has a clear owner.
+
 ## Self-Check and Answers
 
 | Question | Expected reasoning |

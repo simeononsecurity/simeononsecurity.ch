@@ -90,6 +90,8 @@ Ce tableau présente des points à examiner, pas des paramètres de sécurité �
 
 **Supposons qu’une connexion MCP apparaisse dans les paramètres, mais qu’aucun outil ne soit accessible.** Consultez les [états de connexion MCP](/articles/effective-ai-mcp-server-setup/). La présence d’une entrée de serveur enregistrée ne prouve pas qu’une lecture a réussi.
 
+**Simulez un arrêt avec des tâches en attente.** Supposons qu’un assistant planifié ait trois brouillons en attente de relecture quand le responsable suspend la planification. Indiquez qui vérifie la file, qui conserve les brouillons et qui confirme qu’aucun envoi ne reste en attente. Si personne ne prend en charge la file, laissez le projet pilote en pause.
+
 ## S’exercer et vérifier
 
 **Votre livrable :** une fiche des accès remplie et une décision : Rejeter, Pilote ou Approuver un usage défini. Indiquez un déclencheur, une limite d’autorisation, une question sur le flux des données et un moyen d’arrêter l’agent.

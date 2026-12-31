@@ -67,6 +67,34 @@ You scope an engagement before any testing.
 
 A signed **rules of engagement** and a defined **scope** protect both you and the client. Without written authorization, the same actions break laws like the Computer Fraud and Abuse Act. *Stay inside scope at all times, because one out-of-scope host turns a test into a crime.*
 
+## Who owns the decision?
+
+A client approves an assessment of its storefront. A payment provider operates the checkout page. **Pause at the provider boundary** and record the affected service, owner, and unresolved permission. Ask the engagement lead to obtain the provider’s terms and any required authorization before work resumes.
+
+Treat the written scope as the operating rule for this course. **Legal liability** depends on the applicable law and facts. A scope violation triggers escalation without automatically establishing a criminal offense. *A security standard such as PCI DSS sets control requirements. Only an authorized party grants permission to assess a system.*
+
+## Map security control functions to examples
+
+Preventive controls try to stop an event, such as least privilege or an access badge. Detective controls reveal an event, such as an alert or audit log. Corrective controls restore or improve a state after a failure, such as patching a root cause or restoring a verified backup. One control might serve several functions, so classify it by the outcome in the scenario.
+
+## Decide who should review a supplier
+
+A supplier offers you a referral payment if your client buys its product. The supplier also requests a sample of customer records to explain a billing error. Your client approved an internal review. You have no experience evaluating the supplier’s payment software.
+
+Use the **Code of Ethics** in the [CEH Candidate Handbook, pages 31 and 32](https://cert.eccouncil.org/images/doc/CEH-Handbook-v7.3.pdf) to separate three decisions. Write one action for each before reading the table.
+
+| Duty | Decision in this case |
+|---|---|
+| **Avoid conflicts of interest** | Decline the payment, disclose the offer to the affected parties and request an independent reviewer. |
+| **Protect confidential information** | Withhold customer records. Offer a synthetic billing example. Sharing personal information requires prior client consent and compliance with applicable privacy rules. |
+| **Work within your competence** | Explain the gap in your experience. Ask a qualified payment specialist to evaluate the software. |
+
+**Check your decision.** The client now approves sharing a limited sample. Which concerns persist? The referral offer still affects independence. The reviewer still needs relevant expertise. Record who approved the data release, which fields and recipients the approval covers, and any remaining legal restrictions.
+
+## Distinguish exposure, weakness, and impact
+
+A public application is exposed to its intended users. A missing authorization check is a vulnerability. An unauthorized payroll export is an incident outcome. Record what you observed at each stage. A public endpoint alone gives no evidence of compromise. Written authorization defines which assets, methods and records an assessment covers.
+
 ## Next Steps
 
 Begin the hands-on work with [Footprinting and Reconnaissance](/ceh/footprinting-and-reconnaissance/). Build your defensive base with the [CompTIA Security+ Course](/security-plus-start/) and review [tips for passing certification exams](/articles/tips-and-tricks-for-passing-comptia-exams/). Return to the [Certified Ethical Hacker (CEH v13) Course](/ceh-start/).

@@ -159,6 +159,12 @@ Do not re-derive full budgets here. The hardware guides already do the arithmeti
 - [Local AI Model, GPU, and Context Guide](/articles/local-ai-model-gpu-context-guide/) for matching model size to card and context.
 - [Local AI Secure Server Course](/local-ai-secure-server-course-start/) for the end-to-end build.
 
+### Work out the remaining space
+
+For the **11.8 GB** example, divide 11.8 billion bytes by 1,073,741,824 to get about **10.99 GiB**. On a 16 GiB device, full placement of those bytes leaves about **5.01 GiB** before other allocations. Suppose the display and other jobs already occupy 2 GiB. You have about **3.01 GiB** left for context, runtime buffers and headroom.
+
+Compare the peak during your longest planned request with the available capacity. A short chat response leaves the long request unverified.
+
 ## Strata and the Oversized Model Case
 
 **Strata exists for one job: run a model far larger than the GPU.** The [Strata project](https://github.com/Niko1221/Strata) runs Qwen3.8-Flash-Next, a 125-billion-parameter mixture-of-experts model, on a gaming PC by keeping frequently used experts on the card and the full expert set in system RAM. The project is MIT-licensed and built on llama.cpp and ggml.

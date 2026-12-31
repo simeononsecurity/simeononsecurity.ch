@@ -113,4 +113,32 @@ Das Verständnis von **Routing-Technologien und -Konzepten** ist für Netzwerkad
 
 Durch die Beherrschung von **Routing-Technologien und -Konzepten** können Netzwerkadministratoren **robuste und effiziente Netzwerke** aufbauen, die den Anforderungen der modernen Konnektivität gerecht werden.
 
+## Prüfungsziele zur Routenwahl und Gateway-Redundanz
+
+Bei der Weiterleitung gewinnt das längste passende Zielpräfix. Für dasselbe Präfix entscheidet die administrative Distanz oder Präferenz über die Quelle, dann deren Metrik und Richtlinie über die Route. Vergleichen Sie keine Metriken verschiedener Protokolle. Die Standardroute greift nur ohne genaueren Treffer.
+
+N10-009 nennt BGP, EIGRP und OSPF für dynamisches Routing. EIGRP gilt als erweitertes Distanzvektorprotokoll, teils als Hybrid. Anders als OSPF erstellt es keine vollständige Topologiekarte. RIP und RIPng dienen nur zum Vergleich und fehlen in den aktuellen Zielen. RIPv2 überträgt IPv4-Routen, RIPng ist die eigene IPv6-Version.
+
+Adressübersetzung (NAT) ändert Adressen an Netzgrenzen. Portübersetzung (PAT) nutzt zusätzlich Transportports, damit interne Hosts eine externe Adresse teilen. Ein Redundanzprotokoll für den ersten Hop (FHRP) bietet über mehrere Gateways eine virtuelle IP-Adresse (VIP) an. Unterschnittstellen verbinden mehrere markierte logische Netze über einen physischen Routerport. Dokumentieren Sie im Labor Gerät je Funktion, Übersetzungsrichtung, Client-Gateway und Verkehr nach Ausfall eines Gateways. Die Packet-Tracer-Grundübung mit einem Router zeigt keine Übernahme. Nutzen Sie dafür die bereitgestellten Aufzeichnungen.
+
+Unterscheiden Sie anhand der [offiziellen Ziele für N10-009](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4) Pflichtstoff und ergänzende Beispiele.
+- [Aktuelle Prüfungsziele für N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
+### Weiterleitung und Umschaltung auswerten (Ziel 2.1)
+
+Neben der Standardroute ist `192.0.2.0/24` installiert. Für `192.0.2.40` gewinnt /24 wegen der **Präfixlänge**. Beim Tabellenaufbau entscheidet die administrative Distanz zwischen Quellen desselben Präfixes. Eine kleinere Distanz der Standardroute verdrängt /24 nicht.
+
+**Übersetzung prüfen.** Zwei interne Clients kontaktieren denselben externen Dienst mit derselben Quellportnummer. PAT verwendet dieselbe externe Adresse mit unterschiedlichen übersetzten Quellports. Die Rückzuordnung liefert jede Antwort an den richtigen Client. Statisches 1:1-NAT reserviert pro interner Adresse eine übersetzte Adresse. Hinter R2 fehlt im Grundaufbau ein externer Dienst. Werten Sie die Daten auf Papier aus.
+
+Nutzen Sie dieses fiktive **FHRP**-Protokoll zur Kontrolle. Beide Gateways existieren nur auf Papier.
+
+| Beobachtung | Vor der Wartung | Während der Wartung |
+|---|---|---|
+| Status von Gateway A | Aktiv | Außer Betrieb |
+| Status von Gateway B | In Bereitschaft | Aktiv |
+| Client-Gateway | Gemeinsame VIP | Dieselbe VIP |
+| Clientanfrage an entfernten Dienst | Erfolg | Zeitüberschreitung |
+
+**Entscheidung.** Der Rollenwechsel gelang, der Dienst blieb unerreichbar. Prüfen Sie die vorgelagerte Route von Gateway B und den Rückweg. Behalten Sie die VIP am Client bei und wiederholen Sie die Anfrage nach der Reparatur.
+
 ______

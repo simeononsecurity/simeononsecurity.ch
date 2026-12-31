@@ -170,6 +170,10 @@ Accessibility services reviewed: yes / no
 Keyboard:                stock / third-party: __________
 ```
 
+## Prepare for a Number Change
+
+Before giving up a phone number, check which accounts use the number for **sign-in**, **recovery** or **fraud alerts**. A profile edit might change only one of those settings. Register the replacement route and confirm delivery before retiring the old one. In the mobile record, mark whether a carrier PIN exists. Keep the digits out of the worksheet.
+
 ## Practice and Verify
 
 Use the current iOS or Android settings search because device makers rename menus.

@@ -84,3 +84,24 @@ ______
 La risoluzione dei problemi di rete è un processo sistematico che prevede l'identificazione e la risoluzione dei problemi nelle reti di computer. Seguendo una metodologia ben definita, i professionisti IT possono diagnosticare e risolvere efficacemente i problemi di rete, riducendo al minimo i tempi di inattività e garantendo prestazioni di rete ottimali.
 
 Ricordate di raccogliere informazioni, stabilire teorie basate sul modello OSI, testare tali teorie, creare un piano d'azione, implementare le soluzioni, verificare la funzionalità del sistema e documentare l'intero processo. Seguendo questi passaggi e utilizzando gli strumenti giusti, potrete diventare abili risolutori di problemi di rete.
+
+## Scegliere da dove iniziare le prove (obiettivo 5.1)
+
+PC-A non apre un sito su SRV1. Chiedi cosa è cambiato, conferma il sintomo e verifica cause semplici come un cavo scollegato o un nome errato. Registra separatamente i guasti indipendenti per evitare che una riparazione ne nasconda un altro.
+
+| Approccio | Prima verifica | Cosa determina il passo successivo? |
+|---|---|---|
+| **Dal basso verso l’alto** | Esamina lo stato del collegamento e il cablaggio. | Se il collegamento funziona, verifica la VLAN di accesso e le impostazioni IP. |
+| **Dall’alto verso il basso** | Leggi l’errore applicativo e confronta il nome richiesto con quello previsto. | Un errore di risoluzione suggerisce di verificare le impostazioni del risolutore e la raggiungibilità del DNS. |
+| **Dividi e conquista** | Prova un servizio noto per accettare richieste tramite indirizzo IP. | Se funziona, controlla risoluzione dei nomi e impostazioni applicative. Altrimenti verifica gateway, rotta e regole di filtraggio. |
+
+Un ping fallito ammette più spiegazioni. Prima di concludere che il percorso è interrotto, verifica se la destinazione risponde normalmente a ICMP.
+
+### Decidere quando coinvolgere un responsabile (obiettivo 5.1)
+
+Due utenti chiamano dopo uno spostamento di scrivanie. Il primo non vede accesa la spia di collegamento. Il secondo raggiunge l’applicazione per indirizzo ma riceve un errore di risoluzione. Apri segnalazioni separate e riproduci ogni sintomo nel laboratorio autorizzato quando possibile.
+
+Nel primo caso un cavetto di rete verificato ripristina il collegamento e l’utente completa una transazione. Registra la sostituzione, etichetta il cavo guasto e aggiorna il piano di cablaggio. Nel secondo il risolutore configurato restituisce una risposta inattesa. Se modificare la zona supera i tuoi permessi, coinvolgi il responsabile DNS. Includi richiesta, record previsto, risposta ottenuta, data e ora e impatto operativo. Tieni aperta la segnalazione finché l’utente non completa l’attività iniziale tramite il nome.
+
+
+- [Obiettivi attuali di N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

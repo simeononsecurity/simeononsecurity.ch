@@ -144,6 +144,15 @@ ______
 15. [Apache HTTP Server](https://httpd.apache.org/)
 
 
+## Score a recovery exercise (objective 3.3)
+
+A site loses service at 10:00. The newest usable backup reflects 09:40. Users complete a verified transaction at 10:35. The service owner set a **15-minute RPO** and a **45-minute RTO**.
+
+- **Recovery point.** The gap from 09:40 to 10:00 is 20 minutes. The team missed the RPO by 5 minutes. Investigate backup frequency and the reason any later copies were unusable.
+- **Recovery time.** Restoring service took 35 minutes. The team met the RTO with 10 minutes to spare. Use the transaction time even if the server started earlier.
+
+For a separate repairable device, a log shows 600 operating hours and three failures. Repair durations were 20, 25 and 45 minutes. Estimate **MTBF** as 600 ÷ 3 = 200 operating hours and **MTTR** as 90 ÷ 3 = 30 minutes. These averages describe past performance. The service owner sets recovery targets independently.
+
 ## Next Steps
 
 Continue with [Network Hardening Techniques](/network-plus/network-plus-course-network-hardening-techniques/) and return to the [Network+ course](/network-plus-start/).
@@ -173,3 +182,4 @@ In the isolated lab, enable TFTP on SRV1 and run `copy running-config tftp:` fro
 ### Primary reference
 
 - [CompTIA Network+ N10-009 exam objectives](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [current N10-009 objectives, version 6.0 PDF](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

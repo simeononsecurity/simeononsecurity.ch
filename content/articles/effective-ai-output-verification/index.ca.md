@@ -108,6 +108,8 @@ total = cost d’entrada + cost de sortida + càrrecs separats d’eines
 
 **El teu artefacte:** copia aquest registre i omple’l després de la teva pròpia execució. Substitueix «observat» només per una sortida que hagis vist. Tria Accepta quan passin totes les comprovacions necessàries, Revisa quan l’ajust estigui acotat i Atura’t quan la font, l’abast o l’accés no siguin clars.
 
+**Comprova si la prova passa pel motiu equivocat.** El programa inicial ja rebutja els arguments de més. Per tant, provar només un filtre no vàlid aporta poca informació. Comprova si el missatge d’error identifica el valor no admès i si tots dos filtres vàlids funcionen. Si les tres entrades mostren les instruccions d’ús, és probable que executis el programa inicial o una còpia de treball equivocada.
+
 ## Comprovar què has après
 
 1. **Pregunta:** una base inicial superada demostra que existeix la funcionalitat sol·licitada? **Resposta:** No. Després de l’edició, prova el nou comportament d’acceptació.

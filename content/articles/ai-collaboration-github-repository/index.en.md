@@ -77,6 +77,10 @@ Git should report a new commit ID, then a successful push to `main`. The final s
 
 **Generate `.github/CODEOWNERS`** locally with actual sandbox handles. Enter handles without the leading **`@`**. Keep account identities in your private lab, not public exercise evidence.
 
+**Save the Python lines separately.** The shell wrapper below feeds the script through standard input. Running the whole block leaves no input for the first prompt and raises `EOFError`. Copy only the lines from `from pathlib import Path` through the line ending in `paths.items()))` into a new file named `make-owners.py` one directory above your lab.
+
+From the lab root, check for an existing **`.github/CODEOWNERS`** before running **`python3 ../make-owners.py`**. The script replaces the entire file, so use a fresh lab if you already have ownership rules. Enter one handle per prompt, then check all 12 entries. Verify the product owner beside `/requirement.json` and the operations owner beside `/runbook.md`.
+
 ```bash
 python3 - <<'PY'
 from pathlib import Path
@@ -207,6 +211,8 @@ Proposals -> Issues and proposal branches
 | **Admin publishes despite rule** | Tested identity bypasses the boundary | Inspect bypass settings and grants |
 
 **Record role and action without exposing account details** in shared course evidence. Keep native actor records privately available for the reviewer. Capture the rule configuration, attempted operation, denial, and resulting protected revision together.
+
+**Try a path with two copies.** Ask a reviewer where to check the published retention setting after a merge. The root `config.json` on the protected branch supplies the configuration value. The copy under `baseline/` supplies test data. If a reader reports seven days from the fixture, add the full source path and branch to the map.
 
 ## Repository Completion Check
 

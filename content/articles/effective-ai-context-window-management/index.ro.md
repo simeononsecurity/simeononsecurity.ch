@@ -88,6 +88,8 @@ Dacă predarea contrazice o sursă curentă, raportează conflictul.
 
 **Dacă asistentul pierde o constrângere,** oprește editarea, redeschide sursa și reformulează pachetul de sarcină. O sesiune nouă cu o predare scurtă și verificată necesită adesea mai puțină atenție decât corectarea repetată a unui chat lung și confuz.
 
+**Verifică ce a înțeles următorul cititor.** La a doua predare, omite numărul de sarcini așteptat după fiecare filtrare. Cere cititorului să identifice în `tasks.json` ID-urile sarcinilor deschise. ID-urile 2 și 4 explică totalul de două sarcini. Un cititor fără acces la fișier ar trebui să ceară exemplul sau să marcheze răspunsul ca neverificat.
+
 ## Exersează și verifică
 
 **Artefactul tău:** o predare de lucru sub 180 de cuvinte, salvată în afara laboratorului. Marchează fiecare rând ca sursă, rezultat observat, decizie sau acțiune în așteptare. Dă predarea unei sesiuni noi și notează dacă identifică ambele valori de stare acceptate și următoarea verificare.

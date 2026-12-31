@@ -154,6 +154,10 @@ Cripto (dacă deții):
   Schimb verificat care leagă identitatea: da / nu / nu se aplică
 ```
 
+## Compară alerta cu extrasul de cont
+
+Folosește următoarea cumpărătură planificată pentru **a testa alertele**. Presupune că un restaurant cere autorizarea sumei pentru masă și apoi înregistrează totalul cu bacșiș. Compară comerciantul, data și suma finală cu bonul. Notează dacă prima operațiune apare încă în așteptare. Raportează imediat orice tranzacție necunoscută prin canalul oficial antifraudă al emitentului cardului, chiar dacă plata este în așteptare.
+
 ## Exersează și verifică
 
 Înghețările de credit din SUA se aplică sistemelor americane de raportare a consumatorilor. Cititorii din alte locuri ar trebui să folosească procesul autorității naționale de reglementare sau al biroului din jurisdicția lor.

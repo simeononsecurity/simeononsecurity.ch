@@ -35,6 +35,8 @@ No inventeu el risc d'IA des de zero. Mapegeu les vostres defenses amb marcs i r
 
 Quan modelitzau les amenaces d'un sistema d'IA, mapegeu els fluxos de dades igual que faríeu per a qualsevol aplicació. Identifiqueu les fronteres de confiança al voltant del model, les dades d'entrenament, la interfície de prompts, els consumidors de sortides i les accions dels agents, i pregunteu què podria fer un atacant a cada frontera.
 
+**Tria un recurs (2.1).** Un assistent de suport cita dades de nòmina. Comença per la divulgació d'informació sensible a [OWASP LLM Top 10](https://genai.owasp.org/llm-top-10/). Esbrina qui ha autoritzat la recuperació. Per avaluar el procés d'entrenament, consulta [OWASP Machine Learning Security Top Ten](https://owasp.org/www-project-machine-learning-security-top-10/). Anota la versió consultada perquè OWASP considera aquest projecte d'aprenentatge automàtic un esborrany.
+
 ## Controls de model i de passarel·la
 
 Enduriu el model mateix i després poseu-hi davant una passarel·la que inspecti i limiti cada sol·licitud.
@@ -59,6 +61,20 @@ Enduriu el model mateix i després poseu-hi davant una passarel·la que inspecti
 Després de desplegar les barreres de seguretat, heu de demostrar que funcionen. **Les proves i la validació de les barreres de seguretat** sondegen deliberadament el model amb prompts maliciosos i casos límit per confirmar que les barreres bloquegen el que han de bloquejar i permeten l'ús legítim.
 
 *Una barrera de seguretat que mai no heu provat és una barrera de seguretat en què no podeu confiar. Feu proves de red team al vostre tallafocs de prompts abans que ho faci un atacant.*
+
+### Prova els límits de la passarel·la (2.2)
+
+Un assistent accepta **fins a dos fitxers de text per sol·licitud**, d'1 MiB cadascun com a màxim. La passarel·la permet deu sol·licituds per minut i sol·licitant. Prova cada regla per separat amb fitxers sintètics i un interval de recompte nou.
+
+| Sol·licitud d'exemple | Resultat esperat |
+|---|---|
+| **Dos fitxers de text curts** | Supera els controls |
+| **Tres fitxers de text curts** | Rebuig per quantitat |
+| **Un fitxer de text de 2 MiB** | Rebuig per mida |
+| **Una imatge petita** | Rebuig per modalitat |
+| **Onzena sol·licitud vàlida en un minut** | Rebuig per freqüència |
+
+Comprova la **decisió de la passarel·la** i les crides al model en cada rebuig. Espera zero crides. Si el model genera la negativa, consumeix capacitat de processament.
 
 ## Control d'accés per a la IA
 
@@ -91,6 +107,8 @@ També reduïu el risc de les dades mateixes abans que arribin al model:
 
 *La minimització és el control més barat. Les dades sensibles que mai no heu recollit no es poden filtrar, no es poden inferir i no es poden robar.*
 
+**Revisa els identificadors indirectes (2.4).** Una incidència omet el nom de l'empleat, però esmenta l'únic supervisor de nit d'una sucursal petita. Un company reconeix l'autor. Elimina torn i sucursal si només necessites la categoria de l'error. Avalua conjuntament els camps restants abans de considerar anònima la mostra.
+
 ## Monitoratge i auditoria
 
 Vigileu el sistema contínuament, protegiu les proves que produeix i auditeu-ne la qualitat.
@@ -119,6 +137,10 @@ També auditeu el model per qualitat i compliment:
 - **L'auditoria d'accés** revisa qui va consultar el model i a quines dades va arribar.
 
 *El monitoratge de costos és un control de seguretat, no només financer. Un pic sobtat de despesa sovint és el primer senyal visible d'un atac de denegació de servei al model o d'una clau d'API filtrada.*
+
+**Investiga un pic de despesa (2.5 i 2.6).** Un servei rep 100 sol·licituds per hora abans i després d'una actualització. La sortida mitjana puja de 200 a 800 tokens per sol·licitud. El volum es quadruplica de 20.000 a 80.000 tokens per hora amb freqüència constant. Compara longituds per versió del model i sol·licitant abans d'atribuir l'augment a abusos.
+
+Si les respostes s'allarguen després de canviar una plantilla, **prova un límit de tokens de resposta** amb exemples. Comprova si conserven les proves necessàries. Limitar la freqüència no escurça les respostes.
 
 ## Atacs adversaris
 
@@ -187,6 +209,35 @@ Quan analitzeu les proves d'un atac, trieu controls compensatoris que contradigu
 | **Limitació de taxes** | Denegació de servei al model, robatori de model, inferència de pertinença |
 
 *Els escenaris de l'examen us donen símptomes i us demanen la solució. Llegiu les proves, identifiqueu l'atac i trieu el control d'aquesta taula que l'atura. La millor resposta única és la que apunta a la tècnica específica descrita.*
+
+## Objectius de l'examen sobre dades en ús i priorització de riscos del model
+
+Protegeix les dades durant el processament, l'emmagatzematge i la transmissió. La computació confidencial i els enclavaments segurs protegeixen certes càrregues segons la plataforma i el desplegament. Mantén controls d'accés, gestió de claus, tractament segur d'entrades i verificació de l'operador. Documenta quines dades entren, on es processen, qui controla les claus i com es conserven resultats i registres.
+
+Prioritza les troballes per actiu afectat, interfície accessible, sensibilitat, facilitat d'explotació, impacte empresarial i defenses existents. La puntuació d'una CVE orienta l'avaluació del component vulnerable. Per si sola no mesura una via d'injecció d'instruccions, el comportament del model ni el perjudici comercial posterior. Registra proves i incertesa de cada nivell de gravetat i torna a comprovar la via concreta després de la mitigació. Compara amb el [mapa d'objectius de CY0-001](/secai-plus-start/) i la documentació pública de seguretat de la plataforma.
+
+## Límits dels controls i qualitat de les proves
+
+Els controls redueixen riscos sense demostrar seguretat total. Els filtres i les barreres passen per alt alguns atacs indirectes, multilingües, codificats o per etapes. Combina'ls amb permisos mínims per a les eines, validació de sortides, aprovació d'accions importants i proves basades en fluxos reals. Una prova superada només avala aquell cas i configuració.
+
+La confiança només és útil si calibres la puntuació per a la tasca i la contrastes amb resultats coneguts. Una xifra alta no garanteix encert. Molts models generatius no ofereixen una probabilitat fiable de veracitat. Davant errors d'impacte significatiu, exigeix proves independents o revisió humana.
+
+La inferència ordinària no implica xifratge durant l'ús. Amb maquinari, càrrega, certificació i lliurament de claus adequats, la computació confidencial protegeix certs processos davant alguns operadors. Registra el límit de confiança i l'exposició residual. Abans d'afirmar l'esborrament, verifica la supressió en rèpliques, memòries cau, registres, còpies de seguretat i conjunts derivats.
+
+## Investiga un resultat de cerca entre equips
+
+Un assistent cita un document salarial restringit en respondre a un usuari de suport. *On ha fallat la primera decisió d'accés?*
+
+| Objectiu | Comprovació | Decisió esperada |
+|---|---|---|
+| **2.1 Model d'amenaces** | Segueix la sol·licitud per la passarel·la, el recuperador, el model i la memòria cau de respostes. | Marca els canvis d'identitat o de permisos del document. |
+| **2.2 Controls del sistema** | Compara una resposta nova i una de desada amb dades sintètiques. | La memòria cau ha de respectar els permisos del sol·licitant actual. |
+| **2.3 Accés** | Compara cerques d'un revisor de nòmines i un usuari de suport. | Només el revisor rep el passatge restringit. |
+| **2.4 Tractament de dades** | Examina el text enviat al model. | Exclou passatges sense autorització abans de la inferència encara que un filtre els amagui després. |
+| **2.5 Monitoratge** | Relaciona ID de sol·licitud, rol, ID de document, decisió i estat de la memòria cau. | Permet reconstruir la decisió sense registrar textos salarials. |
+| **2.6 Resposta** | Distingeix entre recuperació i memòria cau compartida com a origen. | Aïlla la via afectada, corregeix el filtratge o l'aïllament de la memòria cau i repeteix ambdós controls després de revocar el rol. |
+
+**Interpreta la repetició amb cura.** En revocar el rol de nòmines del revisor, tots dos usuaris han de rebre una denegació. Fes servir un altre revisor autoritzat com a control positiu per distingir una caiguda total d'una correcció eficaç.
 
 ## Passos següents
 

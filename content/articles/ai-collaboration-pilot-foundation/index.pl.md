@@ -123,6 +123,8 @@ PASS: consistency only, human approval remains required
 
 **Każdy przebieg zaczynaj od świeżego rozpakowania.** Polecenie `cp -R baseline candidate` zakłada, że `candidate/` nie istnieje. Usuń jednorazowy katalog kandydata dopiero po zapisaniu potrzebnych dowodów albo rozpakuj archiwum do nowego pustego katalogu. Kopiowanie do istniejącego kandydata tworzy zagnieżdżone lub nieaktualne rekordy.
 
+**Najpierw przeczytaj propozycję przed wprowadzeniem zmian.** W wersji początkowej propozycja `PROP-042` wskazuje siedem dni zarówno w polu `from_days`, jak i w polu `to_days`. Wymaganie zawiera już pole `approved`. Pozytywny wynik kontroli na tym etapie oznacza zgodność zapisów dla okresu siedmiu dni. Zachowaj ten wynik razem z wynikami bazowymi, aby nikt nie uznał pierwszej udanej kontroli za dowód zmiany okresu na trzydzieści dni.
+
 ## Określ testy akceptacyjne
 
 | Przypadek | Oczekiwane rozumowanie | Dowody |

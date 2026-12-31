@@ -257,6 +257,8 @@ FAIL: IMPLEMENTATION_CONFLICT
 
 **Pentru contextul învechit, modifică o copie temporară a bazei** după capturare și validează în raport cu ea. Reconcilierea înseamnă să citești sursa schimbată, să decizi dacă propunerea încă se aplică, să capturezi din nou și să ceri o revizuire actualizată. Înlocuirea hashurilor schimbă doar înregistrarea dovezii.
 
+**Verifică manual al doilea rând al ghidului.** Programul compară doar primul rând din `runbook.md` cu durata de păstrare. Dacă este corect, o afirmație ulterioară despre ștergerea reală trece neobservată. Marchează afirmația fără dovezi în lista diferențelor și suspendă evaluarea până când ghidul descrie corect simularea.
+
 ## Revizuiește lucrul agentului și CI
 
 **Dă agentului un contract de ieșire bine delimitat.** Cere diff-ul, verificările executate, reviziile surselor, întrebările nerezolvate și acțiunile pe care nu le-a efectuat. Verifică fișierele reale și ieșirea comenzilor în loc să accepți „toate testele au trecut” drept dovadă.

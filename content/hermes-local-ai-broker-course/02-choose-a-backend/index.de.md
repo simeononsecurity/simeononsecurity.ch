@@ -159,6 +159,12 @@ Leite hier keine vollen Budgets neu ab. Die Hardware-Leitfäden machen die Rechn
 - [Leitfaden zu lokalem KI-Modell, GPU und Kontext](/articles/local-ai-model-gpu-context-guide/) für die Zuordnung von Modellgröße zu Karte und Kontext.
 - [Kurs zum sicheren lokalen KI-Server](/local-ai-secure-server-course-start/) für den durchgängigen Aufbau.
 
+### Berechne den verbleibenden Speicher
+
+Teile im Beispiel mit **11,8 GB** die 11,8 Milliarden Byte durch 1.073.741.824. Das ergibt etwa **10,99 GiB**. Wenn alle diese Daten auf einem Gerät mit 16 GiB liegen, bleiben vor weiteren Speicherbelegungen etwa **5,01 GiB**. Belegen die Anzeige und andere Aufgaben bereits 2 GiB, bleiben etwa **3,01 GiB** für Kontext, Laufzeitpuffer und Reserve.
+
+Vergleiche den höchsten Speicherverbrauch bei deiner längsten geplanten Anfrage mit der verfügbaren Kapazität. Eine kurze Chatantwort prüft nicht, ob die lange Anfrage in den Speicher passt.
+
 ## Strata und der Fall des überdimensionierten Modells
 
 **Strata existiert für eine Aufgabe: ein Modell weit größer als die GPU laufen lassen.** Das [Strata-Projekt](https://github.com/Niko1221/Strata) betreibt Qwen3.8-Flash-Next, ein Mixture-of-Experts-Modell mit 125 Milliarden Parametern, auf einem Gaming-PC, indem häufig genutzte Experten auf der Karte bleiben und der volle Expertensatz im Systemspeicher. Das Projekt steht unter MIT-Lizenz und baut auf llama.cpp und ggml.

@@ -108,6 +108,8 @@ Feitelijke wijziging: begintijd aangepast van 18.00 naar 19.00 uur.
 
 **Delegeer geen onduidelijke taak.** Iedere extra medewerker heeft een afgebakende vraag en een controleerbaar resultaat nodig. Latere lessen tonen wanneer parallel werk de moeite waard is.
 
+**Test een concept met een extra belofte.** Stel dat in de gecorrigeerde e-mail staat: ‘De deuren gaan om 18.45 uur open.’ Het programma bevestigt de start om 19.00 uur en vermeldt geen openingstijd. Keur het concept af op het onderdeel overige feiten. Schrap de ongefundeerde belofte en beoordeel de e-mail opnieuw.
+
 ## Oefen en controleer
 
 **Je artefact:** bewaar een taakpakket voor een onschuldige taak die je beheerst. Vermeld het gewenste resultaat, één gezaghebbende bron, twee beperkingen en een voltooiingscontrole. Voer het één keer uit in de gekozen chattool.

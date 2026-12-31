@@ -64,7 +64,34 @@ In conclusione, la protezione delle reti wireless e la gestione degli accessi Io
 
 Ricordate che la sicurezza delle reti wireless e dei dispositivi IoT è un processo continuo che richiede valutazioni, aggiornamenti e misure proattive regolari. Dando priorità alla sicurezza e seguendo le best practice, è possibile garantire un ambiente wireless più sicuro e affidabile.
 
+## Obiettivi d’esame sulle minacce wireless e i casi di accesso
+
+Un gemello malevolo imita una rete fidata per attirare client. Un punto di accesso (AP) abusivo è collegato all’ambiente gestito o opera nelle vicinanze senza autorizzazione. Una rete ospiti separa i visitatori dalle risorse del personale. Un portale di accesso guida l’utente senza sostituire cifratura e controlli d’identità. Definisci registrazione, accesso e dismissione dei dispositivi personali (BYOD). Limita i dispositivi IoT a rotte e servizi indispensabili.
+
+Riconosci gli attacchi dagli effetti. L’inondazione di indirizzi MAC satura la tabella dello switch e altera l’inoltro. L’avvelenamento o la falsificazione ARP crea una falsa associazione fra livelli 3 e 2. L’equivalente DNS altera la risoluzione dei nomi. L’ingegneria sociale induce a rivelare credenziali o approvare connessioni. Prima di attribuire la causa confronta dati di switch, DHCP, ARP, DNS, autenticazione e controller wireless. Segmentazione, accesso autenticato, gestione protetta e avvisi riducono l’esposizione. Assegna a ogni controllo una prova e un responsabile.
+
+### Classificare le segnalazioni per impatto (obiettivo 4.2)
+
+Scegli una risposta per ogni segnalazione fittizia. Considera ogni causa un’ipotesi fino a conferma.
+
+| Segnalazione | Impatto e prima verifica difensiva |
+|---|---|
+| Il servizio non risponde durante un picco di richieste. | La **negazione del servizio (DoS)** riduce la disponibilità. Un attacco distribuito (DDoS) coinvolge più fonti. Confronta traffico a monte, carico del server e domanda prevista prima di classificare il picco come attacco. |
+| Più utenti ricevono un avviso inatteso sul certificato dopo il collegamento Wi-Fi. | Un **attacco con intermediario** minaccia riservatezza o integrità osservando o alterando il traffico. Interrompi le sessioni coinvolte. Verifica certificato previsto, inventario degli AP gestiti e modifiche autorizzate al proxy. |
+| Un risolutore restituisce un indirizzo inatteso a più client. | La **falsificazione DNS** fornisce una risposta falsa. L’**avvelenamento della cache** conserva dati errati per le richieste successive. Confronta record autoritativi fidati, TTL e registri del risolutore. |
+| Dopo un messaggio di accesso ingannevole compare un avviso sul dispositivo. | Il **phishing** spinge a rivelare dati o approvare azioni. Il **malware** è software dannoso. Conserva messaggio e prove del dispositivo, segui la procedura di contenimento e cerca sintomi analoghi altrove. |
+| Un visitatore segue un dipendente oltre una porta controllata senza esibire il tesserino. | L’**ingresso al seguito** elude il controllo individuale. Avvisa la sicurezza fisica e conserva i registri degli accessi. |
+
+### Distinguere due guasti nell’assegnazione di indirizzi (obiettivo 4.2)
+
+Un **server DHCP abusivo** rilascia concessioni senza autorizzazione. Un client potrebbe ricevere un indirizzo funzionante con gateway o risolutore inatteso. Confronta origine e opzioni della concessione con l’inventario DHCP autorizzato. Conserva le prove e segnala la discrepanza. Se l’intervallo è esaurito, il server legittimo non ha indirizzi liberi per nuovi client. Controlla le concessioni disponibili prima di attribuire il disservizio a un server abusivo.
+
+### Individuare un presupposto errato sull’inoltro (obiettivo 4.2)
+
+Con l’**inondazione di MAC**, uno switch con tabella piena rischia di non apprendere nuove destinazioni. Secondo le regole dello switch, il traffico unicast sconosciuto raggiunge altre porte della VLAN. L’**avvelenamento ARP** lascia invece un’associazione errata con un vicino sull’host. Confronta gli eventi di apprendimento dello switch con la voce del gateway sull’host interessato. Un’associazione inattesa rischia di deviare le consegne o interrompere la connessione. Prima di inoltrare la segnalazione verifica i registri delle commutazioni autorizzate.
+
 ## Riferimenti
 
 - [NIST Special Publication 800-48 - Wireless Network Security: 802.11, Bluetooth, and Handheld Devices](https://csrc.nist.gov/publications/detail/sp/800-48/rev-1/final)
 - [CompTIA Network+ Certification Exam](https://www.comptia.org/certifications/network)
+- [Obiettivi attuali di N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

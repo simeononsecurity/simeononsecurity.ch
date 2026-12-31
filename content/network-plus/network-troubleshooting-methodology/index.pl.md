@@ -84,3 +84,24 @@ ______
 Rozwiązywanie problemów sieciowych to systematyczny proces, który obejmuje identyfikowanie i rozwiązywanie problemów w sieciach komputerowych. Postępując zgodnie z dobrze zdefiniowaną metodologią, specjaliści IT mogą skutecznie diagnozować i naprawiać problemy sieciowe, minimalizując przestoje i zapewniając optymalną wydajność sieci.
 
 Należy pamiętać o zbieraniu informacji, ustalaniu teorii w oparciu o model OSI, testowaniu tych teorii, tworzeniu planu działania, wdrażaniu rozwiązań, weryfikowaniu funkcjonalności systemu i dokumentowaniu całego procesu. Postępując zgodnie z tymi krokami i korzystając z odpowiednich narzędzi, możesz stać się biegłym specjalistą od rozwiązywania problemów z siecią.
+
+## Wybierz punkt rozpoczęcia testów (cel 5.1)
+
+PC-A nie otwiera strony na SRV1. Zapytaj o zmiany, potwierdź objaw i sprawdź proste przyczyny, takie jak odłączony kabel lub literówka w nazwie. Zapisuj niezależne usterki osobno, aby jedna naprawa nie ukryła drugiego problemu.
+
+| Podejście | Pierwsza kontrola | Co wyznacza następny krok? |
+|---|---|---|
+| **Od dołu** | Sprawdź stan łącza i okablowanie. | Gdy łącze działa, sprawdź dostępowy VLAN i ustawienia IP. |
+| **Od góry** | Przeczytaj błąd aplikacji i porównaj żądaną nazwę z oczekiwaną. | Błąd rozwiązywania nazwy wskazuje na ustawienia serwera rozwiązującego nazwy i dostępność DNS. |
+| **Dziel i zwyciężaj** | Przetestuj usługę, która na pewno przyjmuje żądania po adresie IP. | Po sukcesie sprawdź rozwiązywanie nazw i ustawienia aplikacji. W przeciwnym razie sprawdź bramę, trasę i reguły filtrowania. |
+
+Nieudany ping ma wiele możliwych przyczyn. Przed uznaniem braku reakcji za dowód przerwanej trasy sprawdź, czy cel zwykle odpowiada na ICMP.
+
+### Zdecyduj, kiedy przekazać sprawę dalej (cel 5.1)
+
+Po przeniesieniu biurek dzwoni dwóch użytkowników. Pierwszy zgłasza zgaszoną kontrolkę łącza. Drugi dociera do aplikacji po adresie, lecz dostaje błąd rozwiązywania nazwy. Utwórz osobne zgłoszenia i w miarę możliwości odtwórz każdy objaw w zatwierdzonym laboratorium.
+
+W pierwszej sprawie sprawny przewód krosowy przywraca łącze, a użytkownik kończy transakcję. Zapisz wymianę, oznacz wadliwy przewód i zaktualizuj plan okablowania. W drugiej skonfigurowany serwer DNS zwraca nieoczekiwaną odpowiedź. Jeśli zmiana strefy przekracza twoje uprawnienia, przekaż sprawę administratorowi DNS. Podaj zapytanie, oczekiwany rekord, uzyskaną odpowiedź, czas i skutki biznesowe. Zamknij sprawę dopiero po wykonaniu pierwotnego zadania przez użytkownika z użyciem nazwy.
+
+
+- [Aktualne cele egzaminu N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

@@ -122,6 +122,12 @@ Your proxy or gateway should enforce:
 
 Avoid storing full prompts by default. Decide whether incident needs justify bounded samples, encryption, strict access, and short retention.
 
+### Trace one denied model request
+
+Give a synthetic reader permission to use model A only. Compare a request for A with a request for B from the same reader on the same route. Expect the gateway to permit A and refuse B. Match each gateway decision to its request ID and check the corresponding runtime record.
+
+If both requests fail before the gateway identifies the reader, **model authorization** remains untested. If the gateway refuses B but the runtime still processes B, pause rollout and inspect where the policy runs. Record missing runtime logs as a gap in forwarding evidence.
+
 ## Protect the Host
 
 Run the service under a dedicated operating-system account. Limit read access to approved model files and write access to required cache or log paths. Keep shells, package managers, credentials, and unrelated data outside service authority.

@@ -157,6 +157,10 @@ Third-party access (review and revoke):
 
 {{< figure src="email-aliasing-versus-subaddressing-comparison.webp" alt="Diagram comparing a single email address, subaddressing, and per-service aliases, showing which strategies hide the real address and which reveal who leaked it" >}}
 
+## Read a Mixed Email Authentication Result
+
+Suppose a message displays your domain in the From field. **SPF** passes for a mail service's unrelated return domain, and **DKIM** passes for the same unrelated domain. Neither result ties the message to your visible From domain. **DMARC** needs at least one passing method with an aligned domain. Compare the authenticated domains in the receiving provider's results before changing your policy.
+
 ## Practice and Verify
 
 Use your provider's current settings pages. Labels differ across Gmail, Outlook, Fastmail, Proton Mail, and self-hosted systems.

@@ -35,6 +35,8 @@ Vous n'inventez pas le risque lié à l'IA à partir de zéro. Vous alignez vos 
 
 Quand vous modélisez les menaces d'un système d'IA, cartographiez les flux de données comme vous le feriez pour n'importe quelle application. Identifiez les frontières de confiance autour du modèle, des données d'entraînement, de l'interface d'invites, des consommateurs de sorties et des actions des agents, puis demandez ce qu'un attaquant pourrait faire à chaque frontière.
 
+**Choisir une ressource (2.1).** Un assistant technique cite un extrait de paie. Commencez par la divulgation d’informations sensibles dans [OWASP LLM Top 10](https://genai.owasp.org/llm-top-10/). Déterminez qui a autorisé la récupération. Pour évaluer la chaîne d’entraînement, consultez [OWASP Machine Learning Security Top Ten](https://owasp.org/www-project-machine-learning-security-top-10/). Notez la version consultée car OWASP classe ce projet d’apprentissage automatique comme ébauche.
+
 ## Contrôles des modèles et des passerelles
 
 Vous durcissez le modèle lui-même, puis vous placez devant lui une passerelle qui inspecte et limite chaque requête.
@@ -59,6 +61,20 @@ Vous durcissez le modèle lui-même, puis vous placez devant lui une passerelle 
 Après avoir déployé des garde-fous, vous devez prouver qu'ils fonctionnent. **Les tests et la validation des garde-fous** sondent délibérément le modèle avec des invites malveillantes et des cas limites pour confirmer que les garde-fous bloquent ce qu'ils doivent bloquer et laissent passer l'usage légitime.
 
 *Un garde-fou que vous n'avez jamais testé est un garde-fou auquel vous ne pouvez pas faire confiance. Testez votre propre pare-feu d'invites en équipe rouge avant qu'un attaquant ne le fasse.*
+
+### Tester les limites de la passerelle (2.2)
+
+Un assistant accepte **jusqu’à deux fichiers texte par requête**, de 1 MiB maximum chacun. La passerelle limite chaque appelant à dix requêtes par minute. Testez chaque règle séparément avec des fichiers synthétiques et une nouvelle fenêtre de comptage.
+
+| Exemple de requête | Résultat attendu |
+|---|---|
+| **Deux petits fichiers texte** | Contrôles réussis |
+| **Trois petits fichiers texte** | Rejet pour dépassement du nombre |
+| **Un fichier texte de 2 MiB** | Rejet pour taille excessive |
+| **Une petite image** | Rejet pour modalité incorrecte |
+| **Onzième requête valide en une minute** | Rejet pour fréquence excessive |
+
+Vérifiez la **décision de la passerelle** et le nombre d’appels au modèle pour chaque rejet. Attendez-vous à zéro appel. Un refus produit par le modèle consomme tout de même du temps de calcul.
 
 ## Contrôle d'accès pour l'IA
 
@@ -91,6 +107,8 @@ Vous réduisez aussi le risque des données elles-mêmes avant qu'elles atteigne
 
 *La minimisation est le contrôle le moins coûteux. Les données sensibles que vous n'avez jamais collectées ne peuvent pas fuir, ne peuvent pas être déduites et ne peuvent pas être volées.*
 
+**Vérifier les identifiants indirects (2.4).** Un ticket omet le nom du salarié mais mentionne le seul responsable de nuit d’une petite agence. Un collègue reconnaît l’auteur. Retirez le créneau et l’agence si seule la catégorie d’erreur importe. Testez ensemble les champs restants avant de considérer l’échantillon comme anonyme.
+
 ## Surveillance et audit
 
 Vous surveillez le système en continu, vous protégez les preuves qu'il produit et vous auditez sa qualité.
@@ -119,6 +137,10 @@ Vous auditez aussi le modèle pour la qualité et la conformité :
 - **L'audit des accès** examine qui a interrogé le modèle et quelles données ces personnes ont atteintes.
 
 *La surveillance des coûts est un contrôle de sécurité, pas seulement une affaire de finances. Un pic soudain de dépenses est souvent le premier signe visible d'une attaque par déni de service sur un modèle ou d'une clé API divulguée.*
+
+**Examiner un pic de coûts (2.5 et 2.6).** Un service traite 100 requêtes par heure avant et après une mise à jour. La sortie moyenne passe de 200 à 800 jetons par requête. Le volume quadruple de 20 000 à 80 000 jetons par heure à fréquence constante. Comparez les longueurs par version du modèle et par appelant avant de conclure à un abus.
+
+Si les réponses s’allongent après modification d’un gabarit, **testez un plafond de jetons par réponse** sur des exemples. Vérifiez si les réponses courtes conservent les preuves requises. Limiter la fréquence ne réduit pas la longueur.
 
 ## Attaques adverses
 
@@ -187,6 +209,35 @@ Quand vous analysez les preuves d'une attaque, vous choisissez des contrôles co
 | **Limitation de débit** | Déni de service du modèle, vol de modèle, inférence d'appartenance |
 
 *Les scénarios d'examen vous donnent des symptômes et demandent la correction. Lisez les preuves, nommez l'attaque, puis choisissez dans ce tableau le contrôle qui la neutralise. La meilleure réponse unique est celle qui vise la technique précise décrite.*
+
+## Objectifs d’examen sur les données en cours de traitement et la hiérarchisation des risques du modèle
+
+Protégez les données pendant le traitement, le stockage et le transfert. L’informatique confidentielle et les enclaves sécurisées protègent certaines charges selon la plateforme et le déploiement. Conservez contrôles d’accès, gestion des clés, traitement sécurisé des entrées et vérification de l’exploitant. Documentez les données fournies, le lieu de traitement, le responsable des clés et la conservation des sorties et journaux.
+
+Classez les constats selon l’actif touché, l’interface accessible, la sensibilité, la facilité d’exploitation, les conséquences métier et les protections existantes. La note d’une CVE éclaire l’évaluation du composant vulnérable. Elle ne suffit pas à évaluer une voie d’injection d’invites, le comportement du modèle ou les dommages métier ultérieurs. Consignez preuves et incertitudes pour chaque gravité et revérifiez le parcours précis après correction. Comparez avec la [carte des objectifs CY0-001](/secai-plus-start/) et la documentation publique de sécurité de la plateforme.
+
+## Limites des contrôles et qualité des preuves
+
+Les contrôles réduisent les risques sans prouver la sûreté du modèle. Filtres et garde-fous manquent parfois des attaques indirectes, multilingues, encodées ou en plusieurs étapes. Associez-les au moindre privilège pour les outils, à la validation des sorties, à l’approbation des actions importantes et à des tests fondés sur les flux réels. Un test réussi vaut pour ce cas et cette configuration uniquement.
+
+La confiance importe seulement si vous calibrez la note pour la tâche et la confrontez à des résultats connus. Une note élevée ne garantit pas la justesse. Beaucoup de modèles génératifs ne fournissent aucune probabilité fiable d’exactitude factuelle. Si une erreur a de lourdes conséquences, exigez des preuves indépendantes ou une vérification humaine.
+
+L’inférence ordinaire n’implique aucun chiffrement en cours de traitement. Avec matériel, charge, attestation et remise de clés adaptés, l’informatique confidentielle protège certains traitements contre certains exploitants. Consignez la frontière de confiance et l’exposition résiduelle. Avant d’affirmer la suppression, vérifiez le masquage dans les répliques, caches, journaux, sauvegardes et jeux dérivés.
+
+## Examiner un résultat de recherche entre services
+
+Un assistant cite un document de paie restreint en répondant à un utilisateur du support. *Où la première erreur de décision d’accès a-t-elle eu lieu ?*
+
+| Objectif | Vérification | Décision attendue |
+|---|---|---|
+| **2.1 Modèle de menaces** | Suivez la requête dans la passerelle, le moteur de récupération, le modèle et le cache des réponses. | Marquez les changements d’identité ou de droits sur le document. |
+| **2.2 Contrôles système** | Comparez une réponse neuve et une réponse en cache avec des données synthétiques. | Le cache doit respecter les droits de l’appelant actuel. |
+| **2.3 Accès** | Comparez les recherches d’un contrôleur de paie et d’un utilisateur du support. | Seul le contrôleur reçoit le passage restreint. |
+| **2.4 Traitement des données** | Examinez le texte envoyé au modèle. | Excluez les passages non autorisés avant l’inférence même si un filtre les masque ensuite. |
+| **2.5 Surveillance** | Reliez identifiant de requête, rôle, identifiant du document, décision et état du cache. | Reconstituez la décision sans journaliser le texte de paie. |
+| **2.6 Réponse** | Distinguez récupération et cache partagé comme origine. | Isolez le parcours, corrigez le filtrage ou l’isolation du cache et répétez les deux tests après révocation. |
+
+**Interprétez le nouveau test avec soin.** Après révocation du rôle de paie du contrôleur, les deux utilisateurs doivent se voir refuser l’accès. Utilisez un autre contrôleur autorisé comme témoin positif pour distinguer une panne totale d’une correction efficace.
 
 ## Étapes suivantes
 

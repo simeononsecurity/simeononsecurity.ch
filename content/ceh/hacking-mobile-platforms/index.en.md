@@ -77,6 +77,12 @@ adb logcat | grep -i token
 
 For a hardened mobile baseline, review the [GrapheneOS install guide](/guides/how-to-install-graphine-os/), which removes much of the standard Android attack surface.
 
+## Account for a lost offline phone
+
+A staff member loses a personal phone enrolled for work. The **mobile device management** console shows a pending wipe. Check whether enrollment covers an Android work profile, managed iOS data, or the whole device. The owner’s consent and enrollment type constrain the available response.
+
+Revoke work sessions and access to corporate services. **Track the wipe separately** until the management service confirms completion. *An offline device might still hold locally cached files after account access ends.*
+
 ## Next Steps
 
 Continue with [IoT and OT Hacking](/ceh/iot-ot-hacking/). Review the previous module on [Hacking Wireless Networks](/ceh/hacking-wireless-networks/) and harden your own device with the [GrapheneOS install guide](/guides/how-to-install-graphine-os/). Return to the [Certified Ethical Hacker (CEH v13) Course](/ceh-start/).

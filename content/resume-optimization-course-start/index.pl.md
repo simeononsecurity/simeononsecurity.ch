@@ -26,6 +26,20 @@ Ten kurs daje powtarzalny proces pisania i przeglądu. Opcjonalne [narzędzie do
 
 Głębsze omówienie samego narzędzia znajdziesz w artykule: **[ATS Resume Improver: darmowy, samodzielnie hostowany optymalizator CV oparty na AI](/articles/ats-resume-improver-ai-powered-resume-optimizer/)**.
 
+## Fikcyjne materiały do ćwiczeń
+
+W modułach 5, 7, 8 i 9 zamiast prawdziwych dokumentów wykorzystaj realistyczne ogłoszenie, udokumentowane dane do CV i przykładowe potwierdzenie. Zachowaj te same fakty we wszystkich modułach.
+
+**Fikcyjne ogłoszenie:** Northstar Library szuka młodszego technika wsparcia IT do konfiguracji stacji Windows, zarządzania dostępem kont i grup, dokumentowania zgłoszeń, usuwania prostych usterek sieci i objaśniania rozwiązań użytkownikom. Wymagania obejmują obsługę klienta, jasne pisanie oraz podstawy Windows i sieci. Mile widziany certyfikat A+. CV obowiązkowe, list opcjonalny, PDF lub DOCX. Numer `NSL-IT-204`, fikcyjny termin `2026-09-30`.
+
+**Fikcyjne dane do CV:** Dorobek Jordan Lee po sześciu miesiącach stażu w pomocy technicznej to 140 zarejestrowanych zgłoszeń, opis pierwszych działań, 18 laptopów Windows przygotowanych według zatwierdzonej listy i 12 incydentów sieciowych przekazanych wyżej z opisem objawów i wynikami testów. Do tego ukończony kurs A+ bez certyfikatu, własne domowe laboratorium z dwiema maszynami wirtualnymi i dokumentacja trzech ćwiczeń diagnostycznych dotyczących DNS i bramy. Nie wymyślaj wskaźników firmy ani uprawnień administratora w środowisku produkcyjnym.
+
+**Przykładowe potwierdzenie:** Zgłoszenie na stanowisko młodszego technika wsparcia IT, numer `NSL-IT-204`, wysłano w fikcyjnym dniu `2026-09-14`. Potwierdzenie `NSL-DEMO-8842`. Stan: wysłano. Przykład szkoleniowy bez rzeczywistej wysyłki.
+
+Dostosuj jedno pełne CV do oferty. Zachowaj wariant tylko dla innej grupy stanowisk wymagającej innych akcentów. Zmieniaj kolejność, słowa i nacisk, zachowując doświadczenie i wyniki.
+
+Doprecyzowanie wcześniejszej rady o 3 lub 4 wersjach bazowych: zacznij od jednej pełnej wersji. Twórz warianty jedynie dla różnych grup stanowisk. Unikaj kopii bez określonego odbiorcy i uzasadnionych zmian.
+
 ______
 
 ## Moduły kursu

@@ -116,6 +116,63 @@ For QoS, consider a 10 Mb/s link receiving 12 Mb/s of traffic. Policing at 10 Mb
 
 Your checkpoint is a complete NAT configuration, translated-source observation, DHCP lease, one injected failure and repair, and a services evidence table with `observed`, `simulated`, or `not run`. Pass when you can explain the source translation and verify the new lease and gateway without treating a successful command as proof of end-to-end service.
 
+## Test NAT types and service evidence separately (4.1, 4.5, and 4.6)
+
+Static NAT uses a fixed one-to-one mapping. Dynamic pooled NAT assigns an address from a configured public pool to an inside host. PAT shares an outside address and distinguishes flows by transport port. In an isolated lab, record the before/after translation for one static mapping and one pooled lease separately. Do not treat a PAT result as evidence of those other translation modes.
+
+Syslog severity levels are 0 Emergency, 1 Alert, 2 Critical, 3 Error, 4 Warning, 5 Notice, 6 Informational, and 7 Debug. A lower number is more severe. Confirm the configured threshold and the server's received message before claiming delivery.
+
+The sample DHCP helper at `10.10.10.5` is a separate server address, not one of VLAN 10's client-pool addresses. Place the helper on a reachable server subnet or explicitly document its location. Verify the relay from a client subnet different from the DHCP server subnet, then confirm the assigned scope, gateway, DNS, and lease.
+
+### Place and verify DHCP relay and NAT
+
+Configure `ip helper-address <DHCP_SERVER_IP>` on the client-facing Layer 3 interface or SVI that receives DHCP broadcasts. The address identifies the reachable DHCP server on another subnet. Check the client VLAN interface, helper destination, forward and return routes, and server scope for the client subnet. For NAT, compare configured static mappings and dynamic pools with observed translations, and confirm the inside and outside interface roles.
+
+Clarification: the earlier placement sentence describes reachability to the server, not where to configure the relay. The helper command belongs on the client-facing routed interface or SVI. A safe syntax sketch for distinct NAT types is:
+
+```text
+interface GigabitEthernet0/0/0
+ ip nat inside
+interface GigabitEthernet0/0/1
+ ip nat outside
+ip nat inside source static 10.0.10.10 198.51.100.10
+ip nat pool LAB_POOL 198.51.100.20 198.51.100.29 netmask 255.255.255.0
+access-list 10 permit 10.0.20.0 0.0.0.255
+ip nat inside source list 10 pool LAB_POOL
+```
+
+Use only addresses and interfaces assigned in an isolated lab. Verify configuration and observed state with platform-supported `show ip nat translations`, `show ip nat statistics`, and the running configuration. A dynamic pool is not PAT unless the configuration adds overload.
+
+## Verify the return path before translating (4.1)
+
+Keep the preceding syntax sketch separate from the course topology. Its global address overlaps SRV1. For a test with the course addresses, open a copy of the clean routing checkpoint **before PAT or DHCP**. Set the same inside and outside roles as Lab 4. On R2, route an unused documentation block back toward R1 with `ip route 203.0.113.0 255.255.255.0 192.0.2.1`. On R1, use these rules.
+
+```text
+ip nat inside source static 10.10.10.10 203.0.113.10
+ip nat pool GUEST 203.0.113.20 203.0.113.29 netmask 255.255.255.0
+access-list 10 permit 10.10.20.0 0.0.0.255
+ip nat inside source list 10 pool GUEST
+```
+
+Look for the fixed mapping before traffic. Ping SRV1 first from PC-A and then from PC-B. Capture the translation table during traffic. Expect PC-A to use `203.0.113.10` and PC-B to use one pool address from .20 through .29. If the mapping appears but no reply returns, check R2's route for the translated address. Restore the clean project.
+
+## Test time service and DHCP relay (4.2, 4.3 and 4.6)
+
+- **Time server and client.** In an isolated routing copy with no other clock sources, use `ntp master 8` on R2 to serve its lab clock and `ntp server 192.0.2.2` on R1 to request time. Allow several polling intervals. Compare `show ntp status` on both routers and `show ntp associations` on R1. Expect R1 to select R2 and report stratum 9. Agreement with a lab clock gives no guarantee of accurate UTC. Keep this local clock source off production networks.
+- **Relay.** On SRV1 enable DHCP with a VLAN 20 scope starting at `10.10.20.21`, mask `255.255.255.0`, gateway `10.10.20.1` and DNS `198.51.100.10`. Keep R1 free of a competing VLAN 20 pool. Apply `ip helper-address 198.51.100.10` to R1 G0/0.20. Switch PC-B to DHCP. Confirm a lease from the intended scope. The relay supplies the client subnet information for scope selection.
+- **Router as client.** In a separate two-device lab, connect a spare router directly to a DHCP server with a matching local scope. On its unaddressed Ethernet interface, set `ip address dhcp` and `no shutdown`. Compare `show ip interface brief` with the server lease. Expect the leased address on the router interface. Keep the course gateways static.
+- **Name resolution.** On SRV1 enable DNS and map `portal.example.test` to `198.51.100.10`. Compare a ping by address with a lookup by name from PC-B. If the address responds but the name fails, check the leased DNS option and server record before changing routing.
+
+## Interpret operational evidence (4.4, 4.5 and 4.7–4.9)
+
+| Observation | Decision |
+|---|---|
+| An SNMP poll shows rising output drops. No trap arrived. | Polls request counters. Traps report selected events asynchronously. Check the counter change over time and the configured notifications. |
+| A collector accepts `local7` through severity 4. Messages arrive from `local7` at 3 and 6. | The facility groups the source. The threshold admits the error at 3 and excludes the informational message at 6. |
+| Voice and backup traffic fill one uplink. | Classify the flows, mark the packets and check how each hop maps markings to queues. Under congestion, scheduling controls service order. A marking alone reserves no bandwidth. |
+| One SSH session succeeds. | Check `show ip ssh` for version 2 and inspect every VTY range. Apply the same SSH-only and local-login policy to any remaining remote lines in the lab. Keep console access during verification. |
+| A transfer requires authentication and confidentiality. | TFTP uses UDP without built-in user authentication. FTP uses TCP with separate control and data connections. Plain FTP exposes credentials. Choose an approved encrypted transfer service such as SFTP. |
+
 ## Next Steps
 
 Secure these services in [Security Fundamentals](/ccna/security-fundamentals-acls-vpn-layer2-security/) and automate them in [Automation and Programmability](/ccna/automation-programmability-apis-ansible-sdwan/). Review routing in [IP Connectivity](/ccna/ip-connectivity-routing-ospf-static-routes/) and return to the [Cisco CCNA Course](/ccna-start/).

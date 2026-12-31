@@ -90,6 +90,8 @@ Diese Tabelle nennt Prüfpunkte, keine gleichwertigen Sicherheitsstandards. Noti
 
 **Angenommen, in den Einstellungen erscheint eine MCP-Verbindung, aber kein Werkzeug ist erreichbar.** Kehre zu den [MCP-Verbindungszuständen](/articles/effective-ai-mcp-server-setup/) zurück. Ein gespeicherter Servereintrag beweist keinen erfolgreichen Lesezugriff.
 
+**Übe einen Stopp bei einem Rückstau.** Angenommen, bei einem zeitgesteuerten Assistenten warten drei Entwürfe auf Prüfung, als die zuständige Person den Zeitplan pausiert. Liste auf, wer die Warteschlange prüft, wer die Entwürfe verwahrt und wer bestätigt, dass keine Sendung mehr aussteht. Lass den Pilotversuch pausiert, solange niemand die Warteschlange übernimmt.
+
 ## Übung und Prüfung
 
 **Dein Ergebnis:** ein ausgefülltes Zugriffsarbeitsblatt und eine Entscheidung: Ablehnen, Pilot oder genau festgelegten Einsatz genehmigen. Nenne einen Auslöser, eine Berechtigungsgrenze, eine Frage zum Datenfluss und eine Möglichkeit, den Agenten zu stoppen.

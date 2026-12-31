@@ -77,6 +77,10 @@ Git doit afficher un nouvel identifiant de commit, puis confirmer la réussite d
 
 **Générez `.github/CODEOWNERS`** localement avec les identifiants réels du bac à sable. Saisissez les identifiants sans le **`@`** initial. Gardez les identités des comptes dans votre laboratoire privé, et non dans les preuves publiques de l'exercice.
 
+**Enregistrez les lignes Python séparément.** La commande shell ci-dessous transmet le script via l’entrée standard. Si vous exécutez tout le bloc, il ne reste aucune donnée à lire à la première invite et Python lève l’exception `EOFError`. Copiez uniquement les lignes de `from pathlib import Path` jusqu’à celle qui se termine par `paths.items()))` incluse dans un nouveau fichier nommé `make-owners.py`, un niveau au-dessus du répertoire du laboratoire.
+
+À la racine du laboratoire, vérifiez si **`.github/CODEOWNERS`** existe déjà avant de lancer **`python3 ../make-owners.py`**. Le script remplace tout le fichier. Si vous avez déjà défini des règles de responsabilité, utilisez un nouveau laboratoire. Saisissez un identifiant par invite, puis vérifiez les 12 entrées. Le responsable du produit doit figurer à côté de `/requirement.json` et le responsable des opérations à côté de `/runbook.md`.
+
 ```bash
 python3 - <<'PY'
 from pathlib import Path
@@ -207,6 +211,8 @@ Propositions -> Issues et branches de proposition
 | **L'administrateur publie malgré la règle** | L'identité testée contourne la limite | Examiner les réglages de contournement et les droits |
 
 **Enregistrez le rôle et l'action sans exposer les détails du compte** dans les preuves partagées du cours. Gardez les enregistrements natifs de l'acteur disponibles en privé pour le réviseur. Capturez ensemble la configuration de la règle, l'opération tentée, le refus et la révision protégée résultante.
+
+**Testez un chemin avec deux copies.** Demandez au réviseur où vérifier la durée de conservation publiée après fusion. Le fichier `config.json` à la racine de la branche protégée fournit la valeur configurée. La copie sous `baseline/` fournit les données de test. Si un lecteur en déduit 7 jours, ajoutez à la carte le chemin complet de la source et la branche.
 
 ## Contrôle de fin du dépôt
 

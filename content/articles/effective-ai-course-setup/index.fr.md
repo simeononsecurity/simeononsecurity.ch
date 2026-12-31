@@ -123,6 +123,8 @@ git status --short
 
 **Vérifiez le partage avant tout téléversement.** Les fichiers du projet peuvent être accessibles aux membres. Pour le travail réel, suivez les règles de votre organisation. Le cours utilise des données fictives; le laboratoire ne demande donc pas d’autorisation particulière.
 
+**Vérifiez quelle copie vous avez ouverte.** Si vous lancez le programme depuis deux dossiers différents, vous risquez de voir `Total tasks: 4` dans les deux cas. Comparez le dossier ouvert dans votre éditeur au répertoire de travail du terminal. Après une réinitialisation, ouvrez le nouveau dossier aux deux endroits. Sinon, vous risquez de modifier une copie et de tester l’autre.
+
 ## Entraînez-vous et vérifiez
 
 **Votre livrable :** consignez le parcours choisi, les cinq champs du contrôle préalable, le nombre indiqué par le rapport, le résultat des tests et la méthode de réinitialisation. Utilisez une nouvelle copie du laboratoire pour confirmer que vous savez le réinitialiser.

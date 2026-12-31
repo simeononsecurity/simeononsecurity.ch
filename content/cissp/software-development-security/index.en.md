@@ -1,6 +1,7 @@
 ---
 title: "ISC2 CISSP: Software Development Security"
 date: 2025-01-01
+lastmod: 2026-12-30
 toc: true
 draft: false
 description: "Master Software Development Security for the ISC2 CISSP exam. Learn the secure SDLC, maturity models, security controls in development, assessing software security, and secure coding standards."
@@ -67,6 +68,14 @@ npm audit
 git secrets --scan
 ```
 
+### Audit a runtime change (8.1 through 8.3)
+
+**Continuous integration** builds and tests merged changes. **Continuous delivery** keeps a tested release ready for deployment. A manual production approval fits this model. Continuous deployment automates release when the required checks pass.
+
+A team upgrades the invoice worker’s **runtime** without changing application code. Record the old and new runtime versions, reviewer, build identifier and deployment time. Run the existing invoice authorization tests against the new runtime and compare error logs with the prior release.
+
+*Which evidence shows the approved runtime reached production?* Match the **running artifact** to the approved build record, including the runtime version. If production still uses the old version, investigate the deployment before closing the change.
+
 ## Assessing Software Security Effectiveness
 
 You test software with several methods because each finds different flaws.
@@ -104,6 +113,28 @@ You apply standards so developers avoid common mistakes.
 - **API security** authenticates every call, enforces rate limits, and validates all input, since APIs expose business logic directly.
 
 The **OWASP Top 10** lists the most critical web application risks and is the baseline every developer should know. Pair secure coding with the testing from [Security Assessment and Testing](/cissp/security-assessment-and-testing/) to confirm the controls hold.
+
+## Decide whether to release a new export feature
+
+A team adds invoice exports to a hosted application. The dependency review passes, but the integration tests use only one customer account. *Which requirement still lacks evidence?*
+
+**Tenant isolation (8.1 and 8.5)** requires the server to check access to each requested invoice. Define two synthetic customers. Expect a permitted export for the owner and a denial with no invoice contents for the other customer. Apply the same rule to background jobs and download links.
+
+**Release evidence (8.2 and 8.3)** should connect the reviewed change, build identity, test results and deployed artifact. Preserve the access decision in the audit trail without logging invoice contents. A dependency scan alone gives no evidence about customer isolation.
+
+**Acquired software (8.4)** adds another decision if a vendor generates the files. Check its storage location, deletion terms, support window and incident notification commitments. Delay release if the supplier lacks a required control and no authorized risk decision exists.
+
+## Add team and IDE controls to the development lifecycle (8.1 and 8.2)
+
+An integrated product team brings development, operations, security, testing, product, and business owners into lifecycle decisions. Record who approves architecture, exceptions, release gates, and production risk. Security review must include the people who own deployment and incident response.
+
+Treat the IDE as part of the development toolchain. Approve extensions by publisher, permissions, update source, and data handling. Restrict unreviewed extensions in managed workspaces. Test a new extension with a non-sensitive repository and check where source, prompts, and diagnostics are sent before approving broader use.
+
+## Assign responsibility for a hosted export worker (8.2 through 8.5)
+
+A vendor offers three ways to run an invoice export. Under **IaaS**, your team generally maintains the guest operating system and application. Under **PaaS**, the provider manages the platform while your team maintains application code and dependencies. Under **SaaS**, review tenant settings, integrations and data access. Check the agreement for each boundary and identify who supplies patch evidence.
+
+Treat **software-defined security** rules as versioned code. For example, a policy permits the worker to write only to its assigned storage location. Require peer review and test an allowed write and a denied write with fictional records before release. Record the policy revision, decision and deployment identity. If the runtime policy differs from the reviewed version, pause the rollout and reconcile the difference.
 
 ## Next Steps
 

@@ -26,6 +26,20 @@ Acest curs îți oferă un proces repetabil de scriere și revizuire. Un [instru
 
 Pentru o analiză aprofundată a instrumentului, citește: **[ATS Resume Improver: Optimizator de CV cu AI, gratuit și auto-găzduit](/articles/ats-resume-improver-ai-powered-resume-optimizer/)**.
 
+## Material fictiv pentru exerciții
+
+În modulele 5, 7, 8 și 9, în loc de documente reale, folosește acest anunț realist, datele verificabile pentru CV și confirmarea simulată. Păstrează aceleași fapte peste tot.
+
+**Anunț fictiv:** Northstar Library caută un tehnician debutant de asistență IT pentru configurarea stațiilor Windows, gestionarea accesului conturilor și grupurilor, documentarea solicitărilor, rezolvarea problemelor simple de rețea și explicarea soluțiilor utilizatorilor. Se cer relații cu clienții, scriere clară și noțiuni de Windows și rețele. A+ constituie un avantaj. CV obligatoriu, scrisoare opțională, PDF sau DOCX. Cod `NSL-IT-204`, termen fictiv `2026-09-30`.
+
+**Date fictive pentru CV:** În șase luni de stagiu în asistență, Jordan Lee a înregistrat 140 de solicitări, a documentat primii pași de intervenție, a pregătit 18 laptopuri Windows după o listă aprobată și a transmis nivelului superior 12 incidente de rețea cu simptome și rezultate ale testelor. Jordan a terminat un curs pregătitor A+ fără certificare, a construit acasă un laborator cu două mașini virtuale și a documentat trei exerciții de diagnosticare a problemelor de DNS și de poartă de acces. Nu inventa indicatori ai angajatorului sau drepturi administrative în producție.
+
+**Confirmare simulată:** Candidatură pentru tehnician debutant de asistență IT, cod `NSL-IT-204`, trimisă la data fictivă `2026-09-14`. Confirmare `NSL-DEMO-8842`. Stare: trimisă. Exemplu didactic fără trimitere reală.
+
+Adaptează un CV principal la anunț. Păstrează o variantă numai dacă altă familie de posturi cere priorități diferite. Schimbă ordinea, formularea și accentul fără a modifica experiența sau rezultatele.
+
+Precizare privind sugestia anterioară de 3 sau 4 versiuni de bază: începe cu una completă și rezervă variantele pentru familii distincte de posturi. Evită copiile fără public clar și modificări susținute de dovezi.
+
 ______
 
 ## Modulele cursului

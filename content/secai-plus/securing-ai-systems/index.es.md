@@ -35,6 +35,8 @@ No inventas el riesgo de IA desde cero. Asignas tus defensas a marcos y reposito
 
 Cuando modelas las amenazas de un sistema de IA, trazas los flujos de datos igual que harías con cualquier aplicación. Identifica las fronteras de confianza alrededor del modelo, los datos de entrenamiento, la interfaz de prompts, los consumidores de salidas y las acciones de los agentes, y luego pregúntate qué podría hacer un atacante en cada frontera.
 
+**Elige un recurso (2.1).** Un asistente de soporte cita datos de nómina. Empieza por la divulgación de información sensible en [OWASP LLM Top 10](https://genai.owasp.org/llm-top-10/). Averigua quién autorizó la recuperación. Para evaluar el proceso de entrenamiento, consulta [OWASP Machine Learning Security Top Ten](https://owasp.org/www-project-machine-learning-security-top-10/). Anota la versión consultada porque OWASP clasifica este proyecto de aprendizaje automático como borrador.
+
 ## Controles de modelos y pasarelas
 
 Refuerzas el modelo en sí y luego colocas delante una pasarela que inspecciona y limita cada solicitud.
@@ -59,6 +61,20 @@ Refuerzas el modelo en sí y luego colocas delante una pasarela que inspecciona 
 Después de desplegar las barreras de protección, debes demostrar que funcionan. Las **pruebas y la validación de barreras de protección** sondean deliberadamente el modelo con prompts maliciosos y casos límite para confirmar que las barreras bloquean lo que deben y dejan pasar el uso legítimo.
 
 *Una barrera de protección que nunca probaste es una barrera en la que no puedes confiar. Haz pruebas de equipo rojo a tu propio firewall de prompts antes de que lo haga un atacante.*
+
+### Prueba los límites de la pasarela (2.2)
+
+Un asistente admite **hasta dos archivos de texto por solicitud**, de 1 MiB cada uno como máximo. La pasarela permite diez solicitudes por minuto y solicitante. Prueba cada regla por separado con archivos sintéticos y un intervalo de cómputo nuevo.
+
+| Solicitud de ejemplo | Resultado esperado |
+|---|---|
+| **Dos archivos de texto breves** | Supera los controles |
+| **Tres archivos de texto breves** | Rechazo por cantidad |
+| **Un archivo de texto de 2 MiB** | Rechazo por tamaño |
+| **Una imagen pequeña** | Rechazo por modalidad |
+| **Undécima solicitud válida en un minuto** | Rechazo por frecuencia |
+
+Comprueba la **decisión de la pasarela** y el número de llamadas al modelo en cada rechazo. Espera cero llamadas. Si el modelo genera la negativa, consume capacidad de procesamiento.
 
 ## Control de acceso para IA
 
@@ -91,6 +107,8 @@ También reduces el riesgo de los datos en sí antes de que lleguen al modelo:
 
 *La minimización es el control más barato. Los datos sensibles que nunca recopilaste no pueden filtrarse, no pueden inferirse y no pueden robarse.*
 
+**Revisa los identificadores indirectos (2.4).** Una incidencia omite el nombre del empleado, pero menciona al único supervisor nocturno de una sucursal pequeña. Un colega reconoce al autor. Elimina turno y sucursal si solo necesitas la categoría del error. Evalúa juntos los campos restantes antes de considerar anónima la muestra.
+
 ## Monitoreo y auditoría
 
 Vigilas el sistema de forma continua, proteges las pruebas que produce y auditas su calidad.
@@ -119,6 +137,10 @@ También auditas el modelo en cuanto a calidad y cumplimiento:
 - La auditoría de **acceso** revisa quién consultó el modelo y a qué datos llegó.
 
 *El monitoreo de costos es un control de seguridad, no solo financiero. Un pico repentino de gasto suele ser la primera señal visible de un ataque de denegación de servicio a un modelo o de una clave de API filtrada.*
+
+**Investiga un pico de gasto (2.5 y 2.6).** Un servicio recibe 100 solicitudes por hora antes y después de una actualización. La salida media sube de 200 a 800 tokens por solicitud. El volumen se cuadruplica de 20 000 a 80 000 tokens por hora con frecuencia constante. Compara longitudes por versión del modelo y solicitante antes de atribuir el aumento a abusos.
+
+Si las respuestas se alargan tras cambiar una plantilla, **prueba un límite de tokens de respuesta** con ejemplos. Comprueba si conservan las pruebas necesarias. Limitar la frecuencia de solicitudes no acorta la salida.
 
 ## Ataques adversarios
 
@@ -187,6 +209,35 @@ Cuando analizas las pruebas de un ataque, eliges controles compensatorios que co
 | **Limitación de velocidad** | Denegación de servicio de modelos, robo de modelos, inferencia de pertenencia |
 
 *Los escenarios del examen te dan síntomas y te piden la solución. Lee las pruebas, nombra el ataque y luego elige el control de esta tabla que lo detiene. La mejor respuesta única es la dirigida a la técnica específica descrita.*
+
+## Objetivos del examen sobre datos en uso y prioridades de riesgo del modelo
+
+Protege los datos durante el procesamiento, almacenamiento y tránsito. La computación confidencial y los enclaves seguros protegen determinadas cargas según la plataforma y el diseño del despliegue. Mantén controles de acceso, gestión de claves, tratamiento seguro de entradas y verificación del operador. Documenta qué datos entran, dónde se procesan, quién controla las claves y cómo se conservan resultados y registros.
+
+Prioriza los hallazgos por activo afectado, interfaz accesible, sensibilidad, facilidad de explotación, impacto empresarial y defensas existentes. La puntuación de una CVE orienta la evaluación del componente vulnerable. Por sí sola no mide una vía de inyección de instrucciones, el comportamiento del modelo ni el daño comercial posterior. Registra pruebas e incertidumbre de cada nivel de gravedad y vuelve a comprobar la vía concreta tras la mitigación. Compara con el [mapa de objetivos de CY0-001](/secai-plus-start/) y la documentación pública de seguridad de la plataforma.
+
+## Límites de los controles y calidad de las pruebas
+
+Los controles reducen riesgos sin demostrar seguridad total. Los filtros y barreras pasan por alto algunos ataques indirectos, multilingües, codificados o por etapas. Combínalos con permisos mínimos para herramientas, validación de salidas, aprobación de acciones importantes y pruebas basadas en flujos reales. Una prueba superada respalda solo ese caso y configuración.
+
+La confianza solo resulta útil si calibras la puntuación para la tarea y la contrastas con resultados conocidos. Una cifra alta no garantiza acierto. Muchos modelos generativos carecen de una probabilidad fiable de veracidad. Para errores de impacto significativo, exige pruebas independientes o revisión humana.
+
+La inferencia ordinaria no implica cifrado durante el uso. Con hardware, carga, certificación y entrega de claves adecuados, la computación confidencial protege ciertos procesos frente a algunos operadores. Registra el límite de confianza y la exposición residual. Antes de afirmar el borrado, verifica la supresión de datos en réplicas, cachés, registros, copias de seguridad y conjuntos derivados.
+
+## Investiga un resultado de búsqueda entre equipos
+
+Un asistente cita un documento salarial restringido al responder a un usuario de soporte. *¿Dónde falló la primera decisión de acceso?*
+
+| Objetivo | Comprobación | Decisión esperada |
+|---|---|---|
+| **2.1 Modelo de amenazas** | Sigue la solicitud por pasarela, recuperador, modelo y caché de respuestas. | Marca cambios de identidad o permisos del documento. |
+| **2.2 Controles del sistema** | Compara una respuesta nueva y otra en caché con datos sintéticos. | La caché debe respetar los permisos del solicitante actual. |
+| **2.3 Acceso** | Compara búsquedas de un revisor de nóminas y un usuario de soporte. | Solo el revisor recibe el pasaje restringido. |
+| **2.4 Tratamiento de datos** | Examina el texto enviado al modelo. | Excluye pasajes sin autorización antes de inferir aunque un filtro los oculte después. |
+| **2.5 Supervisión** | Relaciona ID de solicitud, rol, ID de documento, decisión y estado de caché. | Permite reconstruir la decisión sin registrar textos salariales. |
+| **2.6 Respuesta** | Distingue recuperación y caché compartida como origen. | Aísla la vía afectada, corrige el filtrado o aislamiento de caché y repite ambas pruebas tras revocar el rol. |
+
+**Interpreta la repetición con cuidado.** Al revocar el rol de nóminas del revisor, ambos usuarios deben recibir una denegación. Usa otro revisor autorizado como control positivo para distinguir una caída total de una corrección eficaz.
 
 ## Próximos pasos
 

@@ -150,6 +150,45 @@ ______
 - [RFC 1918 - Address Allocation for Private Internets](https://tools.ietf.org/html/rfc1918)
 
 
+## Exam objective expansion: IPv4 ranges and transceivers
+
+Recognize the special IPv4 ranges used in diagrams and troubleshooting. RFC 1918 defines private ranges for internal addressing. `127.0.0.0/8` is loopback, and `169.254.0.0/16` is link-local IPv4 commonly assigned through APIPA when a host cannot obtain a DHCP lease. Class D is multicast space and Class E is reserved for experimental use. Modern subnetting uses CIDR prefixes rather than treating classes as the allocation method. VLSM lets a design use different prefix lengths for different subnet sizes. Show the network address, usable host range, broadcast address, and mask or prefix when solving a subnet scenario.
+
+For physical links, identify both the medium and the transceiver. Copper Ethernet, coaxial cable, single-mode fiber, multimode fiber, and direct-attach copper have different reach and installation properties. SFP and QSFP describe common pluggable transceiver form factors, while the supported Ethernet or Fibre Channel protocol and speed depend on the exact module and device. Check connector, wavelength, fiber type, cable rating, and both endpoint capabilities before treating two links as compatible. A link light alone does not establish that the negotiated speed or error rate is acceptable.
+
+## Select a link for a rack or building (objective 1.5)
+
+A server and switch share a rack and support the same 10 Gb/s **IEEE 802.3 Ethernet** interface. A supported **direct attach copper (DAC)** assembly uses twinaxial cable with attached ends. Check the approved length and both devices’ compatibility lists. An active optical cable (AOC) uses integrated optics instead.
+
+For a 200 m building link, compare **10GBASE-SR** on OM3 multimode fiber, rated up to 300 m, with **10GBASE-LR** on single-mode fiber, rated up to 10 km. Check the installed fiber and optical loss budget. An LC connector fits both examples. SC uses a larger push-pull body and ST uses a twist-lock coupling. Changing a connector alone leaves a fiber mismatch unresolved.
+
+## Allocate two subnets from one block (objective 1.7)
+
+Use the documentation block `192.0.2.0/24` on paper. Allocate space for 50 interfaces and 12 interfaces, including gateways. Start with the larger group. Six host bits give 64 addresses, with 62 usable after reserving the network and broadcast addresses. Four host bits give 16 addresses with 14 usable.
+
+| Demand | Network and mask | Usable range | Broadcast |
+|---|---|---|---|
+| 50 | `192.0.2.0/26`, `255.255.255.192` | `.1` through `.62` | `.63` |
+| 12 | `192.0.2.64/28`, `255.255.255.240` | `.65` through `.78` | `.79` |
+
+**Check your boundary.** Would `192.0.2.80` work as the second gateway? No. The next /28 starts there. Pick an unused address inside the second usable range.
+
+**RFC 1918** covers `10.0.0.0/8`, `172.16.0.0/12` and `192.168.0.0/16`. An address outside those ranges still needs a special-use check before you classify the address as public. The exercise block belongs to documentation space.
+
+Legacy Class A, B and C networks used default prefixes of /8, /16 and /24 respectively. Their first octets were 1 through 126 for ordinary Class A networks, 128 through 191 for B and 192 through 223 for C. Use the supplied CIDR prefix for forwarding decisions.
+
+**IPv6 checkpoint.** Start with the documentation address `2001:0db8:0010:0000:0000:0000:0000:0001/64`. Drop leading zeros in each group and replace the longest consecutive run of all-zero groups once. The result is `2001:db8:10::1/64`. Expand the result back to eight groups to check your work. The first four groups form this /64 prefix.
+
+### Tell a local test from a routed test (objective 1.7)
+
+A request to **localhost** usually selects a loopback address such as `127.0.0.1` for IPv4. A successful response proves the local service accepted the request. Repeat the check from an authorized peer using the service address to test the network path.
+
+For legacy diagrams, first octets 224 through 239 identify **Class D** multicast destinations. First octets 240 through 255 fall in historical **Class E** space, with special cases such as the limited broadcast address. Neither range supplies ordinary unicast addresses for a workstation.
+
+### Choose between satellite and local radio (objective 1.5)
+
+A remote cabin needs internet service and a wireless connection inside the building. A **satellite** link supplies backhaul where terrestrial service is unavailable. Check sky visibility, weather exposure and delay requirements. A geostationary path adds more propagation delay than a comparable low Earth orbit path. **Cellular** backhaul needs adequate carrier coverage. Local **Wi-Fi** connects devices to the cabin router regardless of the backhaul choice.
+
 ## Next Steps
 
 Continue with [Ports, Protocols, and Network Services](/network-plus/mastering-network-ports-protocols-guide-secure-communication-networking/) and return to the [Network+ course](/network-plus-start/).
@@ -179,3 +218,8 @@ Use Packet Tracer only for link-state and addressing work. Use this hardware-fre
 ### Primary reference
 
 - [CompTIA Network+ N10-009 exam objectives](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [current N10-009 objectives, version 6.0 PDF](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
+## Identify less-common cable and connector forms (objective 1.5)
+
+Recognize MPO/MTP multifiber connectors on high-density fiber links, RJ11 connectors on telephone wiring, and BNC connectors on coaxial cable. Match the connector to the medium and equipment. A familiar connector shape does not establish that the cable, transceiver, pinout, wavelength, or distance meets the link requirements.

@@ -179,6 +179,8 @@ Avvia il timer quando il discente riceve la domanda. Fermalo dopo che apre le fo
 
 **Percorso di completamento senza indice:** esegui tutte e sei le domande tramite mappa e ricerca nativa, conserva le righe completate, spiega un errore di ricerca o un risultato obsoleto e scegli il percorso diretto o una riparazione della mappa. Un servizio RAG opzionale non è richiesto per completare il corso. Lascia il risultato Not run quando non esiste un sandbox approvato.
 
+**Valuta una risposta con il numero giusto e la fonte sbagliata.** Supponi che la ricerca restituisca 30 giorni da una proposta superata. Anche il requisito vigente indica 30 giorni ma esclude le copie di sicurezza. Registra separatamente la corrispondenza del valore, la citazione obsoleta e l’eccezione omessa. Richiedi una rilettura di REQ-17 prima di accettare l’ambito.
+
 ## Scegliere il percorso funzionante più semplice
 
 **Usa la difficoltà misurata per giustificare un altro servizio.** Se i record conosciuti si risolvono rapidamente tramite la mappa, un indice aggiunge lavoro di autorizzazione e invalidazione senza risolvere un problema dimostrato. Se le ricerche ripetute di decisioni sconosciute falliscono, confronta una prova di recupero limitata con quegli specifici fallimenti.

@@ -144,6 +144,8 @@ Les indicacions sobre Claude i els projectes compartits es basen en la **documen
 
 **Abans de compartir un projecte,** revisa’n els fitxers, xats, instruccions i llista d’accés. Un projecte és un espai de treball, no un sistema d’aprovació. Fins i tot un fitxer anomenat «approved» necessita un responsable real i un registre de revisions per a la feina important.
 
+**Comprova si s’han barrejat versions.** Suposa que una resposta dona el marcador del fitxer del projecte A i la sala del projecte B. Puntua el lloc com a incorrecte encara que el marcador coincideixi. Compara els dos fitxers d’origen i anota quins valors han passat d’un projecte a l’altre. Deixa la causa oberta fins que revisis els fitxers, les instruccions i l’historial de converses disponibles a cada projecte.
+
 ## Practica i comprova
 
 **El teu resultat:** un projecte amb dos fitxers de font sintètics, cinc línies d’instruccions i un registre breu de la prova. Anota l’hora i el lloc observats, el nom i el marcador de la font, i qualsevol dada inventada. Quan acabis, elimina el projecte de pràctica si ja no el necessites.

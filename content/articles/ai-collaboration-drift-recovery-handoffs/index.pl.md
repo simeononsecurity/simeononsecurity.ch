@@ -185,6 +185,8 @@ Nie traktuj tego przekazania jako akceptacji ani zgody na publikację.
 
 Przekaż tę inwentaryzację drugiej osobie bez starego czatu. Przekazanie zalicza się tylko wtedy, gdy odbiorca samodzielnie znajdzie wszystkie cztery stany, wskaże wyłączenie kopii zapasowych, rozpozna `base-001` jako aktualną chronioną rewizję i zaproponuje krok odzyskiwania zatwierdzony przez właściciela. Oznacz jako niezaliczone błędną rewizję, brak wyjątku lub nieuzasadnione wznowienie. Zapisz odwołania do źródeł i poprawki odbiorcy przed kolejnym zapisem.
 
+**Sprawdź, czy cofnięto zmianę.** Recenzent zapisał 7 dni w wersji 1. Później okres zmieniono na 30 dni i znów na 7. Mimo zgodności z pierwszym odczytem propozycja oparta na wersji 1 wymaga ponownego uzgodnienia. Zapisz decyzję pośrednią i zapytaj właściciela, czy stara propozycja nadal spełnia swój cel.
+
 ## Decyzja o wznowieniu
 
 | Wynik kontroli wstępnej | Decyzja o wznowieniu |

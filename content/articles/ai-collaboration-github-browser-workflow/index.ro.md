@@ -206,6 +206,8 @@ Nepublicat. Nu a fost testat niciun serviciu de ștergere în timpul execuției.
 
 **Păstrează întrebările vizibile până la răspuns.** Rezolvarea unui comentariu fără remedierea problemei subiacente elimină un semnal util. Include în răspuns un link la modificare sau la dovezi, astfel încât alt revizor să urmărească decizia fără să citească întreaga conversație.
 
+**Redeschide comparația după o corectură.** Presupune că ultimul commit adaugă doar fraza despre revenire cerută de evaluator. Compară din nou întreaga propunere cu ramura de bază protejată. Verifică dacă modificările anterioare păstrează excluderile pentru copii de siguranță și obligații legale de păstrare. Evaluarea ultimului commit lasă restul neverificat.
+
 ## Verificarea finalizării în browser
 
 **Predă un Issue sau PR pe care alt responsabil îl execută fără să ghicească.** Include pachetul de surse, formularea propusă, înregistrările afectate, excluderile, rolurile responsabile și întrebările nerezolvate. După publicare, capturează recitirea separat de propunerea inițială.

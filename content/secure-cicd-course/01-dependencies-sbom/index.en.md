@@ -90,6 +90,12 @@ syft dir:. -o cyclonedx-json=sbom.cdx.json
 
 **Record the scan target and tool version.** An SBOM for a source tree and an SBOM for a released image answer different questions. Keep the generated file beside the release packet, but keep generated files out of your source commit unless your release policy requires them.
 
+## Reconcile the Two Package Lists
+
+Compare the **after** list in `sample-dependency-change.json` with the **components** array in `sample-sbom.cdx.json`. Both files list `workshop-core 1.1.0` and `workshop-parser 2.0.0`. The SBOM lists the calculator itself under `metadata.component`, so the count of two covers the libraries only.
+
+The change file labels the parser as transitive. The supplied SBOM has no dependency graph showing which component pulled in the parser. Ask the maintainer to trace the parent relationship in the resolved dependency tree before attributing the addition to a specific package.
+
 ## Verify Your Work
 
 **Pass this lesson** when your record identifies the direct version change, the transitive addition, the unassessed advisory, a hold decision, and one component in the supplied SBOM. If you used Syft, add its scan target, version, and result. Mark hosted checks “not run” when you use only the local path.

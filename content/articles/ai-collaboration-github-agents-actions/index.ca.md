@@ -257,6 +257,8 @@ FAIL: IMPLEMENTATION_CONFLICT
 
 **Per comprovar el context obsolet, modifica una còpia d’un sol ús de la base** després de capturar-la i valida-la. La reconciliació consisteix a llegir la font canviada, decidir si la proposta encara s’hi aplica, tornar-la a capturar i demanar una revisió nova. Substituir els hashes només canvia el registre de proves.
 
+**Revisa a mà la segona línia del manual.** El verificador només compara la primera línia de `runbook.md` amb el termini de retenció. Si és correcta, una afirmació posterior sobre l’eliminació real passaria desapercebuda. Marca l’afirmació sense proves a la vista de diferències i atura la revisió fins que el manual descrigui bé l’exercici simulat.
+
 ## Revisa la feina de l’agent i CI
 
 **Dona a l’agent un contracte de sortida delimitat.** Demana el diff, les comprovacions executades, les revisions de les fonts, les preguntes sense resoldre i les accions que no ha dut a terme. Revisa els fitxers i la sortida de les ordres reals en lloc d’acceptar «totes les proves han passat» com a prova.

@@ -144,6 +144,8 @@ Les indications sur Claude et sur les projets partagés reposent sur la **docume
 
 **Avant de partager un projet,** examinez ses fichiers, conversations, consignes et liste d’accès. Un projet est un espace de travail, pas un système d’approbation. Même un fichier nommé « approved » exige un vrai responsable et un registre de révision pour les tâches importantes.
 
+**Repérez les mélanges de versions.** Supposons qu’une réponse donne le marqueur du fichier du projet A et la salle du projet B. Comptez le lieu comme erroné même si le marqueur est correct. Comparez les deux fichiers sources et notez les valeurs passées d’un projet à l’autre. Avant de conclure sur la cause, vérifiez les fichiers, les consignes et l’historique des conversations accessibles dans chaque projet.
+
 ## Pratiquer et vérifier
 
 **Votre livrable :** un projet contenant deux fichiers sources synthétiques, cinq lignes de consignes et un bref compte rendu du test. Notez l’heure et le lieu observés, le nom de la source, son marqueur et tout fait inventé. Supprimez le projet d’exercice lorsque vous avez terminé, si vous n’en avez plus besoin.

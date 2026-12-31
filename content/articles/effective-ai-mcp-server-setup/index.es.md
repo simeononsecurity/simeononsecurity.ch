@@ -90,6 +90,8 @@ codex mcp list
 
 **Para una ruta solo con navegador,** lee la [página oficial de AGENTS.md](https://learn.chatgpt.com/docs/agent-configuration/agents-md) y completa el mismo registro de verificación. Marca el descubrimiento y la ejecución de herramientas como «no ejecutado». Esta ruta enseña a revisar fuentes, pero no demuestra que MCP funcione.
 
+**Distingue una respuesta útil de una lectura correcta.** Supón que la búsqueda devuelve el título correcto, pero se agota el tiempo al abrir la página. Registra la búsqueda como satisfactoria y la lectura como incompleta. Una visita desde el navegador aporta pruebas para verificar la fuente. Deja constancia del fallo de lectura de la herramienta.
+
 ## Practica y comprueba
 
 **Tu artefacto:** un registro de conexión de cinco filas con el nombre del servidor, el nombre de la herramienta, la URL de origen, el resultado observado y la evidencia de eliminación. Mantén los tokens y los identificadores de cuenta fuera de capturas y registros.

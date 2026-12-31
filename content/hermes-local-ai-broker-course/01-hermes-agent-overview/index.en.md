@@ -207,6 +207,12 @@ hermes kanban watch
 
 > **Expected Result:** the writer card stays in the backlog, then promotes to ready the moment the researcher card reaches done, and the dispatcher spawns the writer profile in the card's workspace.
 
+### Check the first handoff
+
+The research and writing cards above form a **sequence**. Only one card has work ready at the start. To see fan-out on paper, draw a second independent research card for license terms alongside the source review. Make the writer wait for both. If the source review finishes first, the writer still lacks permission details.
+
+Before drafting, match each handoff to a source passage. A card marked done with an inaccessible document leaves the corresponding claim unverified.
+
 ## Troubleshooting
 
 Common failure modes, each phrased so you recognize it before it costs an hour.

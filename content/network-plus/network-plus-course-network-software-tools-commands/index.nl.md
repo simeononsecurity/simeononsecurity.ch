@@ -106,6 +106,10 @@ Naast de eerder genoemde commandoregelhulpmiddelen gebruiken netwerkbeheerders v
 | **show config** | Het show config-commando wordt gebruikt om de configuratie van een netwerkapparaat te bekijken. Het toont de actieve configuratie, inclusief interface-instellingen, routeringsprotocollen, access control lists (ACL's) en andere apparaat-specifieke configuraties. Netwerkbeheerders gebruiken dit commando vaak om apparaatconfiguraties te verifiëren en configuratieproblemen op te lossen. |
 | **show route** | Het show route-commando toont de routeringstabel van een netwerkapparaat. Het geeft de routes weer die door het apparaat zijn geleerd en de bijbehorende volgende-hop-routers. Netwerkbeheerders vertrouwen op dit commando om routeringsinformatie te verifiëren, routeringsproblemen op te lossen en correcte pakketdoorsturing te waarborgen. |
 
+**Configuratie (5.5).** De aanduiding `show config` in de tabel hangt af van het platform. Op Cisco IOS toont `show running-config` de actieve configuratie en `show startup-config` de opgeslagen opstartconfiguratie. Een verschil verklaart waarom een wijziging na een herstart verloren kan gaan.
+
+**Switch (5.5).** Het examen noemt `show mac-address-table`. Veel Cisco-switches gebruiken `show mac address-table`. Vergelijk het geleerde MAC-adres, het VLAN en de poort met de VLAN-toewijzing van de toegangspoort in `show vlan`. Hoort het werkstation in VLAN 30 maar tonen beide overzichten de poort in VLAN 20, controleer dan de poorttoewijzing voordat u de IP-instellingen van het werkstation wijzigt.
+
 ______
 
 ## Overwegingen bij het gebruik van Netwerksoftware Hulpmiddelen en Commando's
@@ -145,3 +149,29 @@ Netwerksoftwarehulpmiddelen en commandoregelprogramma's spelen een essentiële r
 - [Tftpd32](https://tftpd32.jounin.net/)
 - [SolarWinds TFTP Server](https://www.solarwinds.com/free-tools/free-tftp-server)
 - [CompTIA Network+ Exam Objectives](https://www.comptia.org/certifications/network)
+- [Actuele examendoelen voor CompTIA Network+ N10-009, versie 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
+## Protocollen voor het herkennen van buren vergelijken (examendoel 5.5)
+
+LLDP is het leveranciersonafhankelijke IEEE-protocol voor detectie op de verbindingslaag. CDP is het eigen detectieprotocol van Cisco. Na inschakeling melden beide de identiteit, poort en mogelijkheden van een apparaat aan de buren. Kies een protocol dat beide uiteinden ondersteunen, controleer de koppeling tussen de lokale poort en de poort van de buur en volg het beleid voordat u detectie op niet-vertrouwde segmenten inschakelt.
+
+## Gegevens over voeding en adresresolutie interpreteren (examendoel 5.5)
+
+**Voeding.** Op geschikte PoE-switches geven de opdrachten uit de reeks `show power` voedingsgegevens. Op Cisco Catalyst toont `show power inline` het vermogensbudget, het verbruik en de poortstatus. Van 120 W is 110 W toegewezen. Een nieuw toegangspunt vraagt 15 W, dus 5 W meer dan de resterende 10 W. Controleer de poortlimiet en de reden voor de weigering voordat u de kabel verdenkt.
+
+**Buren.** Vergelijk op een geschikte router met `show arp` elk IPv4-adres met het hardwareadres en de lokale interface. Nadat PC-A via R1 contact heeft met SRV1, hoort PC-A het MAC-adres van de lokale gateway te kennen. R1 achterhaalt het adres van de server op het rechtstreeks aangesloten server-VLAN. Een ontbrekende vermelding vóór het eerste verkeer zegt weinig. Herhaal de controle na een toegestane verbindingspoging.
+
+Ondersteunt de simulator geen PoE, oefen dan met deze cijfers. Geef duidelijk aan wat u hebt berekend en wat het apparaat liet zien.
+
+### Bewijs kiezen voor een storing in één richting (examendoel 5.5)
+
+De grafiek toont verzoeken zonder antwoorden. De dienstbeheerder meldt geslaagde transacties. Controleer het meetpunt voordat u pakketverlies vaststelt.
+
+| Vraag | Geschikt bewijs |
+|---|---|
+| Heeft de monitor beide richtingen vastgelegd? | Vergelijk de bronpoorten en spiegelrichtingen op de switch met het gedocumenteerde pad. Een overbelaste spiegelpoort verliest kopieën terwijl het productieverkeer gewoon aankomt. |
+| Is er een aparte kopie van het verkeer op de verbinding? | Een netwerktappunt (TAP) kopieert het verkeer voor analyse. Sommige modellen gebruiken per richting een aparte uitgang. Controleer beide ingangen in het goedgekeurde meetverslag. |
+| Komt de kabel uit bij de juiste aansluiting? | Een toongenerator en een sonde identificeren het kabeltraject. Een kabeltester controleert de aderaansluitingen. Geen van beide meet radiostoring. |
+| Is het draadloze kanaal bezet? | Een wifi-analyser toont netwerken in de buurt, kanalen en signaalsterkten. Vergelijk die met de tellers voor zendtijdgebruik op het toegangspunt. Een snelheidstest meet de doorvoersnelheid over het gekozen pad. |
+
+**Besluit.** In dit voorbeeld registreerde de monitor alleen de richting van de verzoeken. Noteer de meetlacune en vergelijk een goedgekeurde steekproef van beide richtingen met dezelfde transactie in het toepassingslogboek. Bewaar alleen toegestane gegevens.

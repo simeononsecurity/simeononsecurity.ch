@@ -123,6 +123,8 @@ PASS: consistency only, human approval remains required
 
 **Beginne jeden Lauf mit einem frischen Entpacken.** Der Befehl `cp -R baseline candidate` setzt voraus, dass `candidate/` nicht existiert. Entferne ein wegwerfbares Kandidatenverzeichnis erst nach dem Sichern der benötigten Nachweise oder entpacke in ein neues leeres Verzeichnis. Kopieren in einen vorhandenen Kandidaten erzeugt verschachtelte oder veraltete Datensätze.
 
+**Lies zuerst den unveränderten Vorschlag.** In der Ausgangsversion stehen bei `PROP-042` sowohl in `from_days` als auch in `to_days` sieben Tage. Die Anforderung enthält bereits das Feld `approved`. Eine erfolgreiche Prüfung zeigt zu diesem Zeitpunkt, dass die Einträge bei sieben Tagen übereinstimmen. Lege dieses Ergebnis bei den Referenzwerten ab, damit niemand den ersten erfolgreichen Durchlauf als Beleg für die Änderung auf dreißig Tage wertet.
+
 ## Abnahmetests festlegen
 
 | Fall | Erwartete Begründung | Nachweis |

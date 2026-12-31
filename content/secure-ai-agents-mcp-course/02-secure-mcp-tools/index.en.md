@@ -117,6 +117,12 @@ Keep approval records in trusted host state, outside tool arguments and retrieve
 
 > **Expected Result:** an access token permits the caller to request a write, while the separate approval binds one exact change to the user's decision.
 
+### What if two workers receive the same approval?
+
+Suppose two workers check the same unused token before either writes. A separate check followed by a later update leaves time for both workers to proceed. Have the server **reserve the approval in one atomic operation** so only one worker proceeds. Require the repository to accept the change only against the reviewed base revision.
+
+If the first worker loses its reply, look up the operation record and compare the resulting revision with the approved diff before retrying. Keep an uncertain outcome pending review. *A timeout alone gives no evidence about whether the write took effect.*
+
 ## Expected Result
 
 Your contract lists no generic shell, arbitrary URL fetch, unrestricted file write, or shared administrator identity. Each write has a preview, digest, explicit approval, and post-action diff.

@@ -64,7 +64,34 @@ Podsumowując, zabezpieczenie sieci bezprzewodowych i zarządzanie dostępem IoT
 
 Pamiętaj, że zabezpieczanie sieci bezprzewodowych i urządzeń IoT to ciągły proces, który wymaga regularnej oceny, aktualizacji i proaktywnych działań. Nadając priorytet bezpieczeństwu i przestrzegając najlepszych praktyk, można zapewnić bezpieczniejsze i bardziej niezawodne środowisko bezprzewodowe.
 
+## Cele egzaminu dotyczące zagrożeń bezprzewodowych i dostępu
+
+Fałszywy bliźniak imituje zaufaną sieć bezprzewodową, by przyciągnąć klientów. Nieautoryzowany punkt dostępowy (AP) jest podłączony do zarządzanego środowiska lub działa w jego pobliżu bez zgody. Sieć gościnna oddziela gości od zasobów personelu. Portal dostępowy prowadzi przez procedurę dostępu, lecz nie zastępuje szyfrowania ani kontroli tożsamości. Dla sprzętu prywatnego (BYOD) ustal zasady rejestracji, dostępu i wycofania. Urządzeniom IoT przydziel tylko niezbędne trasy i usługi.
+
+Rozpoznawaj ataki po skutkach. Zalew adresów MAC przeciąża tablicę przełącznika i zaburza przekazywanie. Zatruwanie lub fałszowanie ARP tworzy błędne powiązanie warstw 3 i 2. Zatruwanie lub fałszowanie DNS zmienia wynik rozwiązywania nazwy. Socjotechnika skłania do ujawnienia danych logowania lub zgody na połączenie. Przed wskazaniem przyczyny porównaj dane przełącznika, DHCP, ARP, DNS, uwierzytelniania i kontrolera sieci bezprzewodowej. Segmentacja, uwierzytelniony dostęp, chronione zarządzanie i alarmy ograniczają ryzyko. Każdy środek wymaga testu i osoby odpowiedzialnej.
+
+### Klasyfikuj zgłoszenia według skutków (cel 4.2)
+
+Wybierz reakcję na każde fikcyjne zgłoszenie. Do potwierdzenia dowodami traktuj przyczynę jako hipotezę.
+
+| Zgłoszenie | Skutek i pierwsza kontrola obronna |
+|---|---|
+| Usługa przestaje odpowiadać podczas gwałtownego wzrostu liczby żądań. | **Odmowa usługi (DoS)** obniża dostępność. Atak rozproszony (DDoS) ma wiele źródeł. Przed uznaniem wzrostu za atak porównaj ruch na łączu nadrzędnym, obciążenie serwera i oczekiwany popyt. |
+| Kilku użytkowników po połączeniu z Wi-Fi widzi nietypowe ostrzeżenie o certyfikacie. | **Atak pośrednika** zagraża poufności lub integralności przez obserwację lub zmianę ruchu. Zatrzymaj dotknięte sesje. Sprawdź oczekiwany certyfikat, wykaz zarządzanych AP i zatwierdzone zmiany pośrednika proxy. |
+| Serwer DNS zwraca kilku klientom nieoczekiwany adres. | **Fałszowanie DNS** daje nieprawdziwą odpowiedź. **Zatrucie pamięci podręcznej** zachowuje błędne dane dla kolejnych zapytań. Porównaj zaufane rekordy autorytatywne, TTL i dzienniki serwera rozwiązującego nazwy. |
+| Po zwodniczej wiadomości o logowaniu pojawia się alarm na urządzeniu. | **Phishing** wywiera presję na ujawnienie informacji lub zatwierdzenie czynności. **Złośliwe oprogramowanie** wyrządza szkody. Zachowaj wiadomość i dowody z urządzenia, przestrzegaj procedury ograniczania skutków i sprawdź objawy na innych urządzeniach. |
+| Gość wchodzi za pracownikiem przez kontrolowane drzwi bez okazania identyfikatora. | **Wejście za inną osobą** omija indywidualną kontrolę. Zgłoś zdarzenie ochronie fizycznej i zachowaj rejestry dostępu. |
+
+### Odróżnij dwie awarie przydziału adresów (cel 4.2)
+
+**Nieautoryzowany serwer DHCP** wydaje dzierżawy bez zgody. Klient może uzyskać działający adres z nieoczekiwaną bramą lub serwerem DNS. Porównaj źródło i opcje dzierżawy z zatwierdzonym wykazem DHCP. Zachowaj dowody i zgłoś rozbieżność. Gdy pula się wyczerpie, prawidłowy serwer nie ma adresu dla nowego klienta. Sprawdź liczbę wolnych dzierżaw przed przypisaniem awarii nieautoryzowanej usłudze.
+
+### Rozpoznaj błędne założenie o przekazywaniu (cel 4.2)
+
+Przy **zalewie adresów MAC** przełącznik z pełną tablicą może przestać poznawać nowe cele. Zależnie od zasad ruch jednostkowy o nieznanym celu dociera wtedy do dodatkowych portów VLAN. **Zatrucie ARP** pozostawia na hoście błędne powiązanie sąsiada. Porównaj zdarzenia uczenia przełącznika z wpisem bramy na hoście. Nieoczekiwane powiązanie grozi błędnym dostarczeniem lub utratą łączności. Przed eskalacją sprawdź rejestry zatwierdzonych przełączeń awaryjnych.
+
 ## Referencje
 
 - [NIST Special Publication 800-48 - Wireless Network Security: 802.11, Bluetooth, and Handheld Devices](https://csrc.nist.gov/publications/detail/sp/800-48/rev-1/final)
 - [CompTIA Network+ Certification Exam](https://www.comptia.org/certifications/network)
+- [Aktualne cele egzaminu N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

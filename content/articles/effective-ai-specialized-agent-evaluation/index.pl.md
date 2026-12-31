@@ -90,6 +90,8 @@ Tabela przedstawia punkty kontroli, a nie równoważne domyślne ustawienia bezp
 
 **Załóż, że połączenie MCP jest widoczne w ustawieniach, ale nie można użyć żadnego narzędzia.** Wróć do [stanów połączenia MCP](/articles/effective-ai-mcp-server-setup/). Zapisany wpis serwera nie dowodzi, że odczyt się powiódł.
 
+**Przećwicz zatrzymanie przy zaległościach.** Załóżmy, że trzy szkice asystenta działającego według harmonogramu czekają na przegląd, gdy właściciel wstrzymuje harmonogram. Wskaż, kto sprawdza kolejkę, kto przechowuje szkice i kto potwierdza brak oczekujących wysyłek. Jeśli nikt nie odpowiada za kolejkę, nie wznawiaj pilotażu.
+
 ## Ćwicz i sprawdź
 
 **Twój artefakt:** wypełniony arkusz dostępu i jedna decyzja: Odrzuć, Pilotaż albo Zatwierdź określone zastosowanie. Wskaż jeden wyzwalacz, jedną granicę uprawnień, jedno pytanie o przepływ danych i jeden sposób zatrzymania agenta.

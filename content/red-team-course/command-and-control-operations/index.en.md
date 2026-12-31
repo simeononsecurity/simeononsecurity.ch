@@ -156,6 +156,10 @@ Remaining uncertainty:
 
 **Success criterion:** every closed task has a supported outcome, and every unresolved task has an owner and next check. Keep timing calculations separate from claims about security-tool performance. This artifact extends the infrastructure register from [Module 2](/red-team-course/mission-preparation-and-infrastructure/) into day-to-day operation.
 
+## Reconcile a late receipt
+
+A classroom ledger shows a task marked unresolved at handover. A receipt arrives later with the same task ID and an earlier event time. **Keep both timestamps** and the original handover entry. Append the receipt and identify which outcome the receipt confirms. Count one task in the final totals even when two shifts recorded the event.
+
 ## Check Your Understanding
 
 1. **Components:** why does a working client connection fail to prove agent reachability?

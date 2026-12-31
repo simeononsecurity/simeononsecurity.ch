@@ -1,6 +1,7 @@
 ---
 title: "CompTIA SecOT+ (SOT-001): OT Risk Management"
 date: 2025-01-01
+lastmod: 2026-12-30
 toc: true
 draft: false
 description: "Master OT risk management from draft CompTIA SecOT+ SOT-001 topics. Learn risk fundamentals, frameworks like ISA/IEC 62443 and NERC CIP, qualitative and quantitative assessments, risk treatments, governance artifacts, third-party risk, and change management."
@@ -12,6 +13,9 @@ coverCaption: "Assess and Treat Risk in OT Environments from the SOT-001 Draft"
 ---
 
 **Pre-release status:** this lesson follows draft SOT-001 topics and weights. Exam details and final objectives require confirmation from CompTIA. Treat the exercises as OT practice, not proof of exam readiness.
+
+**Current exam update (December 30, 2026):** CompTIA launched SecOT+ SOT-001 on December 8, 2026. The pre-release wording and draft weight above are historical. Use the final objective summary and exam details on the [CompTIA SecOT+ page](https://www.comptia.org/en-us/certifications/secot/) as the current blueprint. The added final-objective material below supplements the earlier lesson content.
+
 
 [Click Here to Return To the CompTIA SecOT+ Course Page](/secot-plus-start/)
 
@@ -48,6 +52,10 @@ A breach also creates **business impact** you must be able to categorize.
 
 Two recovery disciplines round out the foundation. **Business continuity** keeps essential functions running during a disruption, and **disaster recovery** restores systems and data after one.
 
+**Safety takes precedence over uptime.** If the site cannot maintain safe operation, follow the approved emergency plan. Business continuity planning accounts for a controlled interruption and alternative service arrangements.
+
+**Consequence review**. A spill near a public intake raises two separate questions. An immediate exposure might cause loss of life. Contamination might also damage habitat long after people leave the area. Record each consequence separately. Ask the compliance lead which legal requirements govern worker protection, release notification and preservation of records.
+
 ## Risk Fundamentals
 
 You build every assessment from a few core ideas.
@@ -74,6 +82,8 @@ OT security maps to published standards. The exam expects you to match each one 
 | **Cyber Resilience Act (CRA)** | European Union rules for security of products with digital elements |
 
 *ISA/IEC 62443 is the standard you will see most on this exam. Know that it introduces the zones and conduits model and the security levels used to rate OT segments.*
+
+**Framework choice** depends on the decision. Use the NIST Cybersecurity Framework to compare current and target security outcomes across the organization. Use ISA/IEC 62443 to examine industrial requirements for a particular zone or conduit. A program assessment and a system design review answer different questions.
 
 ## Building the Risk Program
 
@@ -102,6 +112,17 @@ OT depends heavily on vendors and integrators, so you manage their risk through 
 | **Memorandum of understanding (MOU)** | Describes shared intent without binding the parties |
 | **Statement of work (SOW)** | Defines specific deliverables, tasks, and timelines |
 
+### Set ownership before buying support (2.1 and 2.2)
+
+A plant needs remote support for a **quality inspection station**. The governance structure gives the process owner authority over production changes. The security lead reviews access. A steering committee decides exceptions beyond the site’s risk appetite. Site safety rules and legal requirements still apply.
+
+- **Procurement requirements** include named support staff, maintained software and evidence of access reviews. Put measurable obligations in the contract. Legal counsel checks whether any memorandum creates binding duties.
+- **Internal service level** measures how quickly the duty engineer acknowledges a request. An external SLA measures the supplier’s response once the request reaches the supplier. Record both start times.
+- **Program measure** counts completed reviews. A metric compares completed reviews with those due. If nine of twelve finish on time, report 75% and identify owners for the three late reviews.
+- **Maturity evidence** shows whether teams repeat the review reliably across shifts. Add staff training and a follow-up check to the improvement road map.
+
+**RACI example**. A service coordinator performs the monthly review and is responsible for the report. The plant manager answers for the result as the accountable owner. Consult engineering before accepting exceptions. Inform shift supervisors of the decision.
+
 ## Risk Assessment Methods
 
 You assess risk with the right tool for the question. First you define the **scope** and map the **threat surface**, the sum of all points an attacker could reach. Then you weigh the **risk variables** of likelihood and impact.
@@ -120,6 +141,8 @@ You assess risk with the right tool for the question. First you define the **sco
 
 *Be cautious with active testing in live OT. A scan that is harmless on IT can crash a fragile PLC, so penetration testing in OT is often done on test systems or with great care.*
 
+**Supply chain evidence** differs by component. Check a replacement module’s supplier, serial record and custody. For its software, verify the approved release, publisher and update support period. A valid purchase record alone leaves software provenance unresolved.
+
 ## Controls and Catalogs
 
 Once you understand a risk, you select controls to address it.
@@ -128,6 +151,20 @@ Once you understand a risk, you select controls to address it.
 - **Control acceptance criteria** define what a control must achieve to be approved.
 - **Control maturity indicators** show how well a control is implemented and managed.
 - A **controls calendar** schedules recurring control activities such as reviews and tests.
+
+### Document a risk decision (2.3 and 2.4)
+
+**Scope** the inspection station, its software, the support gateway and the network boundary. A supplier account used outside an approved window is one scenario. The threat actor might be an unauthorized user, the attack vector is remote access and the exposure depends on when access stays available.
+
+| Risk record field | Example entry |
+|---|---|
+| **Consequence** | Loss of inspection records holds a batch for quality review. |
+| **Control documentation** | The access owner records the approval, named user, permitted station, expiry and session evidence. |
+| **Acceptance criteria** | Every sampled session matches an approved work order and ends within its window. |
+| **Review and escalation** | The owner checks records monthly. Escalate an unmatched session immediately under the site response plan. |
+| **Residual risk** | A permitted support action still risks downtime. Record who accepts the remaining exposure and when the decision expires. |
+
+*Insurance might transfer some financial losses. The plant still owns safe operation and product quality.*
 
 ## Risk Treatment and Disposition
 
@@ -160,6 +197,16 @@ You verify that controls work and keep leadership informed.
 5. **Approval** authorizes the change before it touches production.
 
 Every change to an OT system needs a **rollback plan**, a prepared procedure to revert a change that fails, so a bad update does not strand the process.
+
+**Change example (2.5)**. A vendor offers an update for the inspection station. Availability answers whether the supplier provides the release. Applicability depends on the installed model and version. If a rehearsal loses inspection records, withhold approval, document the rollback result and notify system owners, process owners, asset owners and department heads before rescheduling.
+
+**Change notice**. Give each stakeholder a decision or task. Department heads confirm staffing. The system owner checks compatibility and recovery. The process owner defines acceptable production conditions. The asset owner confirms the correct unit and maintenance history. Record unresolved objections before the approval meeting.
+
+## Final SOT-001 objective expansion: program tracking
+
+Keep one risk registry with the asset or process, scenario, likelihood, consequence, existing safeguards, treatment, owner, due date, and current disposition. Pair it with a maturity assessment and a dated roadmap so leadership sees both current capability and the work needed to improve it. Assign RACI responsibilities for decisions and evidence. SLAs, training records, and controlled documentation support accountability, but they do not prove a control works. Track audit findings and escalation through closure or an approved risk disposition.
+
+Use the [final CompTIA SecOT+ objectives](https://www.comptia.org/en-us/certifications/secot/) as the current checklist.
 
 ## Next Steps
 

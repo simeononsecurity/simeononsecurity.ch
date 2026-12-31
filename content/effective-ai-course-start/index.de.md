@@ -87,6 +87,8 @@ coverCaption: ""
 
 **Ein vollständiges verbundenes Ergebnis** enthält einen Code-Diff, der auf die erlaubten Dateien begrenzt ist, bestandene Tests, einen Standardzähler von 4, gültiges JSON mit zwei offenen und zwei erledigten Aufgaben, einen Fehler bei ungültigem Format und eine frische Sitzung, die Quelle und Ergebnis nennt. Ein konfiguriertes Werkzeug oder eine Agent-Meldung allein besteht keinen Prüfpunkt.
 
+Bitte bei der Übergabe die neue Sitzung, vor dem Öffnen der Änderung die Labordatei und die Anforderung zu nennen. Vergleiche die Antwort mit der dokumentierten Anforderung. Gleiche dann die drei Ergebnisse des Abschlussprojekts mit den gespeicherten Befehlsausgaben ab. Falls eine Funktion fehlte, zeige die Ersatznachweise und benenne den noch offenen Prüfpunkt im verbundenen Lernpfad.
+
 ## Nach diesem Kurs weitermachen
 
 **Dieser Kurs vermittelt den Einstieg in einem kleinen Repository.** Der [Kurs zur Umsetzung von KI-Zusammenarbeit](/ai-collaboration-course-start/) behandelt Teamverantwortung und Veröffentlichung über GitHub, Confluence und Jira. Sein Aufbewahrungslabor, seine Berechtigungen und seine Wiederherstellungsarbeit beginnen, nachdem du den Workflow hier kennst. Das [Rahmenwerk für KI-Zusammenarbeit](/articles/one-source-many-tools-ai-collaboration-framework/) erklärt die übergeordnete Zuständigkeit für Quellen.

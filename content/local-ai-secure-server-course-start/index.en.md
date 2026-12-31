@@ -33,6 +33,8 @@ You need:
 
 Model size and context length drive memory use. Start with a small model even on a large system. Prove the process before scaling.
 
+**Advanced capstone prerequisites:** The timeout and overload exercise also needs an approved gateway, a private test client, and permission to exercise the configured limits. Keep the request inside the approved lab boundary. If the gateway or authorization is unavailable, mark timeout and overload results `not run` instead of simulating a measurement.
+
 ## Choose Your Path
 
 | Path | Goal | Tools | Completion target |

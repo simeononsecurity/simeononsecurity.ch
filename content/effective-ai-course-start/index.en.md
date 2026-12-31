@@ -87,6 +87,8 @@ coverCaption: ""
 
 **A complete connected result** includes a code diff limited to the allowed files, passing tests, a default count of 4, valid JSON with two open and two done tasks, an error for an invalid format, and a fresh session naming the source and outcome. A configured tool or agent message alone does not pass a checkpoint.
 
+For the fresh handoff, ask the next session to name the lab file and requirement before opening the edit. Compare its answer with the recorded requirement, then check the three capstone outcomes against saved command output. If a capability was unavailable, show the substitute evidence and identify which connected checkpoint still needs verification.
+
 ## Continue After This Course
 
 **This course teaches beginner operation in one small repository.** The [AI Collaboration Implementation Course](/ai-collaboration-course-start/) covers team authority and publication across GitHub, Confluence, and Jira. Its retention lab, permissions, and recovery work begin after you know the workflow here. The [AI collaboration framework](/articles/one-source-many-tools-ai-collaboration-framework/) explains broader source ownership.

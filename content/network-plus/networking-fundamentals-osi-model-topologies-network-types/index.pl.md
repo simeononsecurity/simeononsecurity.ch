@@ -189,6 +189,23 @@ ______
 
 Podsumowując, zrozumienie podstaw sieci ma kluczowe znaczenie dla budowania i utrzymywania niezawodnej i wydajnej infrastruktury sieciowej. Model **OSI** zapewnia ramy do zrozumienia, w jaki sposób dane są przesyłane i przetwarzane w różnych warstwach sieci. Dodatkowo, znajomość ** topologii sieci** pomaga w projektowaniu sieci, które spełniają określone wymagania dotyczące skalowalności, odporności na awarie i efektywności kosztowej. Zapoznając się z różnymi **typami sieci**, **koncepcjami sieci wirtualnych** i **łączami dostawców**, możemy podejmować świadome decyzje podczas konfigurowania i zarządzania sieciami.
 
+## Cele egzaminu dotyczące topologii i kierunku ruchu
+
+W sieci kampusowej o trzech warstwach przełączniki dostępowe łączą urządzenia końcowe, dystrybucyjne agregują dostęp i stosują zasady, a rdzeń zapewnia szybki tranzyt. Rdzeń scalony łączy dystrybucję z rdzeniem. W układzie liść-kręgosłup każdy przełącznik liścia łączy się z każdym przełącznikiem szkieletowym, co ułatwia przewidywanie ruchu wschód-zachód między serwerami. Ruch północ-południe łączy centrum danych z sieciami zewnętrznymi. Układ promienisty prowadzi ruch oddziałów przez centralny węzeł. Siatka zapewnia wiele ścieżek, ale podnosi koszty łączy i zarządzania. Na schemacie porównaj domeny awarii, ścieżki ruchu i potrzeby rozbudowy.
+
+### Prześledź jedno żądanie przez warstwy (cele 1.1 i 1.6)
+
+PC-A żąda strony z SRV1 przez R1. Okablowanie tworzy **gwiazdę** wokół każdego przełącznika dostępowego. Oddzielne łącze R1 z R2 bezpośrednio łączy dwa końce w układzie **punkt-punkt**. Żądanie do lokalnego serwera nie wymaga przejścia przez łącze do R2.
+
+| Warstwa | Czego szukać |
+|---|---|
+| Fizyczna i łącza danych | Sygnały przenoszą ramkę Ethernet pod adres MAC bramy. Sekwencja kontrolna ramki znajduje się w jej **stopce**. R1 tworzy nową ramkę dla następnej sieci. |
+| Sieciowa i transportowa | Docelowy adres IP nadal należy do SRV1. TCP używa portów i numerów sekwencyjnych. Nagłówek UDP zawiera port źródłowy, port docelowy, długość i sumę kontrolną, bez numeru sekwencyjnego. |
+| Sesji, prezentacji i aplikacji | Ciągłość sesji, kodowanie tekstu i odpowiedź HTTP ilustrują różne funkcje. Samo działające połączenie TCP nie dowodzi żadnej z nich. |
+
+**Sprawdź diagnozę.** Przeglądarka otrzymuje potwierdzenie sukcesu HTTP, ale wyświetla nieczytelne znaki. Najpierw porównaj deklarowane i rzeczywiste kodowanie tekstu. Warstwa prezentacji OSI opisuje tę funkcję także wtedy, gdy tekst dekoduje aplikacja.
+
 Odniesienia:
 - [OSI Model - Cisco](https://learningnetwork.cisco.com/s/article/osi-model-reference-chart)
 - [How Does the Internet Work? - Stanford University](https://web.stanford.edu/class/msande91si/www-spr04/readings/week1/InternetWhitepaper.htm)
+- [Aktualne cele egzaminu N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

@@ -168,6 +168,75 @@ A **security information and event management (SIEM)** platform centralizes even
 3. **A vendor reports an issue in an unsupported library.** Find deployed installations and their owners before planning replacement. Purchase records alone do not establish exposure.
 4. **A proxy shows a successful response, but the security team needs the record identifier viewed.** Use the application audit record. Connection and response metadata do not establish the item accessed.
 
+## Review access at a temporary office (objectives 4.1, 4.5 and 4.8)
+
+A guest **captive portal** presents access terms or a sign-in page. Enforce network separation independently. A **honeypot** is a monitored decoy. A **honeynet** connects several decoys in an isolated environment. Check expected monitoring traffic before escalating a connection.
+
+A hardware token uses a physical device. A software token runs in an application. Both typically provide possession evidence. A biometric check uses a physical or behavioral characteristic. Verify which checks the sign-in flow requires before counting independent factors.
+
+Surveillance footage helps establish physical presence. A memory dump records volatile system state and might expose secrets. Preserve only authorized evidence, record clock offsets and restrict access. Correlate timestamps before linking a person at the door with an action on a workstation.
+
+## Choose a Control for the Observation Point (4.1)
+
+| Requirement | Control and verification |
+|---|---|
+| Detect suspicious traffic at a boundary | A network IDS monitors traffic from a tap or mirror. An inline network IPS also enforces a response. Check whether each sensor sees the intended network segment and whether its action appears in the firewall or sensor log. |
+| Observe behavior on a server or in the wireless space | Host IDS and IPS observe events on the host. A wireless IPS observes wireless activity such as unauthorized access points. Confirm sensor coverage before interpreting silence as a normal result. |
+| Limit abusive request volume | Rate limiting caps requests over an interval. A rule-based firewall permits or denies defined traffic. A unified threat management (UTM) appliance combines functions such as firewalling, intrusion prevention and content filtering. Check the rules, limits and inspection logs for each function you enable. |
+| Filter content at the endpoint or gateway | An endpoint agent applies policy on a managed device. A centralized proxy inspects traffic routed through the proxy. Use test records to check which path enforces the content and data loss prevention policy. |
+| Restrict known unwanted software and detect malware | A block list stops listed applications. An allow list requires prior approval. Antivirus identifies known or suspicious files or behavior. EDR adds investigation and response data, and XDR correlates signals across systems. |
+
+For code signing, verify the signature against the expected trusted signer during artifact intake. Retain the publisher identity, artifact digest and verification result with the deployment record.
+
+NIDS and NIPS are network-based IDS and IPS. HIDS and HIPS are host-based IDS and IPS. WIPS stands for wireless intrusion prevention system. Match the control to the source of the behavior and the action you want to take.
+
+## Report a Finding and Prove the Fix (4.2 and 4.3)
+
+Reconcile a purchase or assignment register with observed asset records. Give unfamiliar devices an owner and review date. For decommissioning, verify disposal evidence and remove obsolete inventory, network and monitoring assignments.
+
+Use a penetration test report as a finding source. Compare the stated scope, affected asset, test date and reported impact with your inventory and exposure. An internal report gives the assigned owner the risk, due date and verification result. An external disclosure follows the written policy or bounty program, with an approved contact, shareable evidence and agreed timing.
+
+## Compare Monitoring Methods (4.4)
+
+A system monitor checks host health, an application monitor checks service behavior, and an infrastructure monitor checks links and shared services. An installed agent provides observations from the host. An agentless collector polls or receives data from existing interfaces. A network management system keeps a device inventory, records link and interface health, and alerts when thresholds or reachability change.
+
+For an automated high error rate alert, document the measurement, threshold, evaluation window, response owner and escalation path. A dashboard displays trends. A report preserves the period and results for a review. Log archiving preserves selected records for later retrieval. Verify retention by retrieving a dated sample and comparing its timestamps and source with the collection record.
+
+Antivirus contributes endpoint malware findings. DLP contributes policy matches or blocked transfers. A vulnerability scanner provides exposure and configuration findings. Orchestration tools connect those signals with asset context, ticket routing and approved follow-up.
+
+## Review Account Scope and Recovery (4.5)
+
+| Decision | Evidence to check |
+|---|---|
+| Global, local or third-party privilege | A global administrator has directory-wide authority within the organization or tenant. A local administrator has authority on a specified system. Give a vendor a separate identity with a sponsor, defined permissions and an end date. |
+| Rule-based, time-based or just-in-time access | A rule might deny access from unmanaged devices. A time rule might permit a support login on weekday mornings. Just-in-time access issues an approved grant for a limited period and revokes the grant at expiry. |
+| One-time password or backup code | An OTP is valid for one use or a short validation window, depending on the mechanism. A recovery code permits account recovery under its own policy. Store recovery codes separately, revoke unused codes after suspected exposure and review their redemption events. |
+| Business policy or technical control | A business policy names the approver and review interval. A technical rule applies permitted roles, device checks or an access window. Compare approval records with enforced permissions and sign-in evidence. |
+
+Read password policy reports for minimum length, reuse restrictions, age and any expiration rules. Check compromised credential monitoring and account audit events separately. Require a reset when compromise is confirmed or suspected under the organization's policy. Regular expiry alone provides little evidence of password security.
+
+Passwordless access omits a password at sign-in. A passkey is one option. Check whether account recovery still permits a weaker password path. A composition rule checks character classes. Assess length and known-compromised password screening before adding complexity requirements that encourage predictable substitutions. Record the role grant, resource, approval and effective permissions in each access review.
+
+## Measure the Results of Defensive Automation (4.6)
+
+Before automating account or resource creation, map the manual steps, exceptions, failure impact and approval owner. Estimate implementation, maintenance and licensing costs. Preview the integration on a small set of approved tickets, enforce the desired baseline, and track processing time, correction rate and service interruptions. Treat a repeated run or incomplete integration as a separate outcome requiring review.
+
+For ticket automation, make the routing logic explicit. Send a recognized asset to its current owner and send unrecognized assets to triage. Run a small batch first, compare routing with manual decisions and use the error patterns to guide the next revision.
+
+A chatbot answers a question or drafts a response. A predictive model estimates which events deserve earlier attention. An AI-augmented baseline flags deviations from learned patterns. An agentic helper coordinates approved read-only evidence collection or drafts a ticket. Give reviewers the original evidence, evaluation thresholds and a clear way to stop the workflow. Track time saved, earlier detection and changes to baseline compliance before expanding use.
+
+## Document the Incident and its Evidence (4.7 and 4.8)
+
+Separate the internal alert, external advisory and mandatory notification. Record who confirms the incident, who informs stakeholders and affected customers, and who evaluates regulator or law enforcement contact. Legal and incident leadership own any negotiation decision. A post-incident report records the timeline, impact, established root cause, unresolved questions and dated corrective actions.
+
+Use training to teach the response roles and a tabletop to rehearse decisions. A controlled simulation can test whether a break-glass contact is reachable and whether a recovery team receives the expected handoff. Record the test objective, observed result and owner of each follow-up before you close the exercise.
+
+Electronic discovery identifies and preserves potentially relevant electronic records for an authorized legal process. Compare badge access with logical access and accounting records, communication metadata, device and server logs, and application traces. If the incident involves invoices, ask the accounts team to verify ledger and approval records. An automated report or dashboard summarizes data. Preserve the underlying events when the summary forms part of the evidence.
+
+Parse a working copy by extracting timestamp, actor, action, resource and result into separate fields. Document missing values, clock differences and parse errors, and check a sample against raw records. Record the acquisition scope for a memory dump, bit-level image or snapshot. For file and log integrity, compare recorded hashes after transfer and retain original source and custody records.
+
+Internet Protocol Flow Information Export (IPFIX) records flow summaries from supported network devices. Compare aggregates with timestamps, sensor location and packet capture metadata before using a flow record to draw conclusions about the traffic contents.
+
 ## Next Steps
 
 *Practice explaining why your choice fits before checking the answer.*

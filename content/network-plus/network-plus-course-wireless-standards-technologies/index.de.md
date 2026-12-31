@@ -91,6 +91,24 @@ Zusammenfassend lässt sich sagen, dass das Verständnis von Wireless-Standards 
 
 Vergessen Sie nicht, sich über die neuesten Entwicklungen und gesetzlichen Vorschriften im Zusammenhang mit drahtlosen Technologien auf dem Laufenden zu halten, da sich diese schnell weiterentwickeln. Wenn Sie diese Konzepte beherrschen, sind Sie gut gerüstet, um drahtlose Netzwerke effektiv zu entwerfen, einzurichten und Fehler zu beheben.
 
+- [Aktuelle Prüfungsziele für N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
+## WLAN und Zugangspunkt bestimmen (Ziel 2.3)
+
+Die SSID ist der für Clients sichtbare Netzname. In einem erweiterten Dienstverbund nutzen mehrere Zugangspunkte dieselbe SSID mit eigener BSSID je Funkschnittstelle. Auch fremde Netze in der Nähe verwenden mitunter denselben Namen. Bestimmen Sie den Zugangspunkt anhand von BSSID, Kanal und Controllerinventar. Die SSID allein belegt keine gemeinsame Verwaltung.
+
+### Zweite Funkschnittstelle planen und Wechsel prüfen (Ziele 2.3 und 5.4)
+
+Planen Sie auf Papier einen zweiten Mitarbeiter-AP. Lassen Sie den IoT-AP im gemeinsamen Labor getrennt. Im **Infrastrukturnetz** verbinden sich Clients mit einem AP. **Ad hoc** verbinden sich Teilnehmer direkt. Ein **Mesh** nutzt Verbindungen zwischen Knoten als Zubringer. Eine **Punkt-zu-Punkt**-Brücke verbindet zwei feste Standorte, oft mit Richtantennen.
+
+Ein **autonomer AP** speichert seine Konfiguration selbst. Ein **zentral gesteuerter AP** erhält Richtlinien vom Controller. Verwenden Sie für beide Mitarbeiter-APs denselben erweiterten Netzwerknamen (ESSID) und kompatible Sicherheitseinstellungen. Notieren Sie für jede Funkschnittstelle eine eigene BSSID.
+
+- **Kanalplanung.** Wählen Sie in den USA bei 2,4 GHz und 20 MHz Breite nach lokaler Prüfung unter den überlappungsfreien Kanälen 1, 6 und 11. Im fiktiven Beispiel ist 1 stark, 6 mäßig und 11 gar nicht belegt. Starten Sie mit einem AP auf 11 bei 20 MHz und messen Sie erneut. Breitere Kanäle brauchen mehr Spektrum. Signalstärke allein zeigt keinen freien Kanal.
+- **Funkvorschriften.** IEEE 802.11h umfasst dynamische Frequenzwahl (DFS) und Sendeleistungsregelung. Auf betroffenen 5-GHz-Kanälen erfordert erkanntes Radar einen Kanalwechsel. Vergleichen Sie Kanalereignisse mit Verbindungsabbrüchen.
+- **Bandsteuerung.** Ein AP lenkt geeignete Clients zu einem anderen Band wie 5 GHz. Der Client entscheidet über die Verbindung. Prüfen Sie vor der Kapazitätsplanung die 6-GHz-Unterstützung auf beiden Seiten.
+
+**Roaming-Beispiel.** Ein Laptop wechselt das Büro. Das Signal bleibt stark, die BSSID wechselt, die Authentifizierung scheitert. Prüfen Sie zuerst Sicherheitsprofil und Authentifizierungsprotokolle des zweiten AP. Gelingt die Anmeldung, aber das Gateway fehlt, vergleichen Sie die VLAN-Zuordnungen. Ziehen Sie für den Signal-Rausch-Abstand (SNR) in dB den Rauschpegel in dBm von der Empfangsleistung in dBm ab. Für das Lager ergibt sich `−74 − (−89) = 15 dB`.
+
 ## Referenzen
 
 - [Federal Communications Commission (FCC)](https://www.fcc.gov/)

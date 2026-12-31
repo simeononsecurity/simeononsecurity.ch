@@ -41,6 +41,10 @@ Keep a private master resume with accurate dates, titles, and full evidence. Mak
 
 A summary is optional. If you include one, it should state relevant evidence, not repeat the job title without support.
 
+### Use One Project for Two Roles
+
+Suppose your class project includes a tested import script and a troubleshooting guide. For the support position, lead with “Wrote a guide explaining how to correct missing fields in class data.” For the developer position, lead with “Added tests for missing fields in a class import script.” Both versions preserve the setting and your contribution. If a teammate wrote the tests, credit your own review or choose another example.
+
 ## Treat Tool Scores as Diagnostics
 
 Employer applicant systems differ. [Indeed's employer ATS overview](https://www.indeed.com/hire/c/info/what-is-ats) describes collection, screening questions, filtering, and recruiter review, which vary by setup. A local resume tool's similarity score is not an employer's decision threshold. Use it to spot a missing truthful term or a parsing problem, then inspect the actual text. Do not stuff words or delay a suitable application to reach an arbitrary score.

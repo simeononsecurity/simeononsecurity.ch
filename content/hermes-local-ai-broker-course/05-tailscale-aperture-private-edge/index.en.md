@@ -211,6 +211,12 @@ With the gateway working, the design question is whether Aperture's upstream sho
 
 For the threat model behind these choices, see [the local AI broker threat model](/hermes-local-ai-broker-course/09-threat-model/). For wiring coding agents into this setup, see [local models in Claude Code, Cursor, and OpenCode](/hermes-local-ai-broker-course/06-coding-agents-local-models/).
 
+### Preserve identity across the proxy
+
+Treat a forwarded identity as trustworthy only when the gateway removes caller-supplied copies, writes the verified identity and authenticates its connection to the broker. Restrict access to the receiving route to the trusted gateway. A header alone supplies no proof of origin.
+
+For the **CI** example, trace one synthetic request through the gateway and broker logs using a shared request ID. If the broker records only a shared service identity, keep the gateway record for attribution. Leave the individual operator unknown when the evidence ends at the service tag.
+
 ## Devices Outside the Tailnet
 
 Aperture listens on Tailscale interfaces, so a device off the tailnet fails at the network level. To reach the gateway from such a device, use an **Aperture CLI bridge** or **`ts-unplug`**, an embedded tailnet node. The client then points at `http://localhost:<port>` and keeps its own Tailscale identity.

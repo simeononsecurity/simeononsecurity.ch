@@ -61,6 +61,20 @@ You stop injection at the code level.
 
 Bound parameters protect values in supported query positions. They do not safely parameterize table names, column names, or query structure. Choose identifiers from an allowlist, avoid dynamic SQL where possible, and test each query path. Stored procedures remain vulnerable when they concatenate untrusted input into SQL.
 
+## Review a saved report filter
+
+An application safely stores a customer’s filter using a **bound parameter**. A nightly report later reads the saved value and joins the text directly into a new SQL statement. This second use creates a risk of **second-order SQL injection**.
+
+Bind the filter value again when building the report. Map sort choices to fixed column names. *For a regression check, use a sample surname with an apostrophe and verify the report returns only the expected customer rows.*
+
+## Recognize the limits of SQL injection filters
+
+A web application firewall and a database parser sometimes interpret the same input differently. This creates a risk of **filter evasion**. A keyword filter also rejects legitimate text, such as a book title containing the word “select.” Review how the application constructs the query. A blocked request alone leaves the underlying query safety unknown.
+
+## Interpret the SQL injection category in a finding
+
+An in-band finding reports database-influenced output on the application channel. A blind finding describes an indirect behavior difference with no direct database output. An out-of-band finding describes evidence on a separate channel. Those labels describe how the evidence appeared. For each category, review the data flow from input to query and verify parameter binding at the database boundary. Treat timing or traffic anomalies alone as inconclusive.
+
 ## Next Steps
 
 Move off the wire and into the air with [Hacking Wireless Networks](/ceh/hacking-wireless-networks/). Revisit the broader application surface in [Hacking Web Applications](/ceh/hacking-web-applications/). Return to the [Certified Ethical Hacker (CEH v13) Course](/ceh-start/).

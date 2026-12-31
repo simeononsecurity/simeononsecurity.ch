@@ -257,6 +257,8 @@ FAIL: IMPLEMENTATION_CONFLICT
 
 **Para testar contexto desatualizado, altere uma cópia descartável da base** após capturá-la e valide contra ela. A reconciliação exige ler a fonte alterada, decidir se a proposta ainda se aplica, capturar novamente e solicitar uma nova revisão. Substituir os hashes apenas altera o registro de evidências.
 
+**Confira manualmente a segunda linha do manual.** O verificador compara apenas a primeira linha de `runbook.md` com o prazo de retenção. Se estiver correta, uma alegação posterior de exclusão real passará despercebida. Marque a alegação sem provas na comparação e suspenda a revisão até o manual descrever a simulação com precisão.
+
 ## Revisar o trabalho do agente e o CI
 
 **Dê ao agente um contrato de saída limitado.** Peça o diff, as verificações executadas, as revisões das fontes, as perguntas não resolvidas e as ações que não realizou. Revise os arquivos reais e a saída dos comandos, em vez de aceitar “todos os testes passaram” como evidência.

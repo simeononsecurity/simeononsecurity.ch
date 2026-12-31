@@ -206,6 +206,8 @@ Las etiquetas anteriores son ilustrativas, no pruebas del tenant. Tu registro ne
 
 **Decide según el estado actual y la decisión del responsable.** Completar el cambio requiere aprobaciones actuales y controles viables. La compensación requiere revisar la restauración frente a ediciones intermedias. La recuperación es otra publicación, no una excepción privilegiada al proceso.
 
+**Distingue entre la coincidencia del valor y la del cambio.** Al agotarse el tiempo de espera, quien publica encuentra 30 días en REQ-17. El historial de la página muestra que otro editor modificó las exclusiones. Deja pendiente la escritura. Compara el texto completo y el historial de versiones con el paquete congelado y envía la diferencia al responsable del producto antes de avanzar en el registro.
+
 ## Comprobación de finalización de la publicación
 
 **Entrega un paquete que una persona revisora independiente pueda conciliar.** Debe encontrar la propuesta exacta revisada, sus bases de origen, ambas revisiones por función, cada resultado de escritura, los valores finales y las limitaciones de ejecución restantes. Pídele que identifique el primer paso incompleto tras una interrupción.

@@ -257,6 +257,8 @@ FAIL: IMPLEMENTATION_CONFLICT
 
 **Stale context के लिए capture के बाद base की disposable copy बदलें** और उसके विरुद्ध validate करें। Reconciliation का अर्थ changed source पढ़ना, proposal अभी लागू है या नहीं तय करना, फिर capture करना और fresh review मांगना है। केवल hashes बदलने से evidence record बदलता है।
 
+**संचालन पुस्तिका की दूसरी पंक्ति खुद जाँचें।** जाँच उपकरण सिर्फ़ `runbook.md` की पहली पंक्ति को प्रतिधारण अवधि से मिलाता है। पहली पंक्ति सही हो तो आगे वास्तविक डेटा मिटाने का दावा पकड़ में नहीं आएगा। अंतर दृश्य में अप्रमाणित दावा चिह्नित करें। पुस्तिका में कृत्रिम अभ्यास का सही विवरण आने तक समीक्षा रोकें।
+
 ## एजेंट के काम और CI की समीक्षा करें
 
 **Agent को सीमित output contract दें।** diff, executed checks, source revisions, unresolved questions और न किए गए actions मांगें। “सभी tests pass” स्वीकार करने के बजाय वास्तविक files और command output देखें।

@@ -126,6 +126,8 @@ if __name__ == "__main__":
 | **Na elke wijziging** | Leg exacte tests, aantallen, exitcode voor ongeldige invoer en gewijzigde bestanden vast | Accepteer, diagnoseer of stop |
 | **Bij een opgebruikt budget** | Leg de resterende fout en huidige diff vast | Draag over zonder nieuwe poging |
 
+**Bekijk de eerste fout voordat je een poging verbruikt.** Een gebruiksmelding van het startprogramma past bij het ontbreken van het filter. Een melding over een ontbrekend bestand betekent dat de test het gevraagde gedrag nooit heeft bereikt. Corrigeer het pad naar het lab en herhaal de nulmeting voordat je de bewerkingspogingen telt. Noteer beide uitkomsten.
+
 ## Oefen en controleer
 
 **Je resultaat:** de gecontroleerde test die faalt, waargenomen uitvoer voor en na de wijziging, een pogingenlogboek en een definitieve keuze om te accepteren of te stoppen. Als de eerste wijziging slaagt, leg dan één poging vast. Verzin geen tweede fout om het logboek te vullen.

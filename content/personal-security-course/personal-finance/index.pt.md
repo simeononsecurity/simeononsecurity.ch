@@ -154,6 +154,10 @@ Cripto (se possuir):
   Exchange verificada liga a identidade: sim / não / n/a
 ```
 
+## Compare o alerta com o extrato
+
+Use a próxima compra planejada para **testar os alertas**. Suponha que um restaurante peça autorização para o valor da refeição e depois lance o total com a gorjeta. Compare o estabelecimento, a data e o valor final com o recibo. Anote se o primeiro lançamento ainda aparece como pendente. Comunique de imediato qualquer transação desconhecida pelo canal oficial de combate a fraudes do emissor do cartão, mesmo com a cobrança pendente.
+
 ## Pratique e verifique
 
 Os bloqueios de crédito dos EUA se aplicam aos sistemas de relatório de consumidores dos EUA. Leitores de outros lugares devem usar o processo do regulador nacional ou do birô da sua jurisdição.

@@ -64,6 +64,23 @@ dig axfr example.com @ns1.example.com
 
 A successful transfer hands you internal hostnames and IP addresses. *Most servers block this, but one that allows it gives you the whole map.*
 
+## Which disclosures need a control change?
+
+A **DNS zone transfer** copies records from one zone and view. Delegated child zones and separate internal views have their own records. An approved secondary server needs replication, so check the transfer policy and recipient before declaring a disclosure.
+
+| Service | Evidence for the owner to review |
+|---|---|
+| **NFS and SMB** | Approved clients, export or share permissions, and underlying file permissions |
+| **NTP and SNMP** | Which clients need ordinary service and which administrators need management data |
+| **SMTP and LDAP** | Whether responses disclose directory details beyond the caller’s role |
+| **IPv6** | Whether service restrictions match the intended IPv4 policy |
+
+*Separate permission to use a service from permission to read administrative details.*
+
+## Enumerate services without exposing credentials
+
+Enumeration topics include IPsec security associations, VoIP signaling and media services, RPC endpoints, Unix/Linux services, and legacy Telnet, FTP, TFTP, and BGP management or routing surfaces. Confirm the service owner, approved method, and impact before querying. Use encrypted management alternatives such as SSH or SFTP where supported. Do not send credentials over clear-text protocols, and do not assume that observing a port proves a service is safe to access.
+
 ## Next Steps
 
 Turn this detail into a list of weaknesses in [Vulnerability Analysis](/ceh/vulnerability-analysis/). Revisit port discovery in [Scanning Networks](/ceh/scanning-networks/). Return to the [Certified Ethical Hacker (CEH v13) Course](/ceh-start/).

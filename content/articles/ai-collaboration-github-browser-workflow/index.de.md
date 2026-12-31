@@ -206,6 +206,8 @@ Nicht veröffentlicht. Es wurde kein Löschdienst zur Laufzeit getestet.
 
 **Lass Fragen sichtbar, bis sie beantwortet sind.** Einen Kommentar ohne Behebung des Grundproblems zu schließen, entfernt ein nützliches Signal. Verknüpfe Änderung oder Evidenz in der Antwort, damit ein weiterer Prüfer die Entscheidung ohne den ganzen Verlauf nachvollziehen kann.
 
+**Öffne nach einer Korrektur erneut den Vergleich.** Angenommen, der letzte Commit ergänzt genau den angeforderten Satz zur Rücknahme. Vergleiche den gesamten Vorschlag erneut mit dem geschützten Basisbranch. Prüfe, ob frühere Änderungen die Ausnahmen für Sicherungskopien und rechtliche Aufbewahrungspflichten wahren. Wer nur den letzten Commit prüft, lässt den Rest ungeprüft.
+
 ## Abschlussprüfung für Browserbeiträge
 
 **Übergebe ein Issue oder einen PR, den ein anderer Maintainer ohne Raten ausführen kann.** Er enthält Quellpaket, vorgeschlagene Formulierung, betroffene Datensätze, Ausschlüsse, Besitzerrollen und offene Fragen. Erfasse nach der Veröffentlichung das Rücklesen und trenne es vom ursprünglichen Vorschlag.

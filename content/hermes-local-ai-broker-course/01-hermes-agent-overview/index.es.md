@@ -207,6 +207,12 @@ hermes kanban watch
 
 > **Resultado esperado:** la tarjeta del redactor permanece en la lista de pendientes, y luego se promueve a ready en el momento en que la tarjeta del investigador llega a done, y el despachador lanza el perfil del redactor en el espacio de trabajo de la tarjeta.
 
+### Comprueba la primera entrega
+
+Las tarjetas de investigación y redacción anteriores forman una **secuencia**. Al principio, solo una tarjeta está lista. Para ver en papel cómo se distribuye el trabajo en paralelo, dibuja junto a la revisión de la fuente una segunda tarjeta de investigación independiente sobre las condiciones de la licencia. Quien redacte debe esperar ambos resultados. Si la revisión de la fuente acaba primero, aún le faltarán los detalles de los permisos.
+
+Antes de redactar, relaciona cada entrega con un pasaje de la fuente. Si una tarjeta figura como completada pero el documento no está accesible, la afirmación correspondiente sigue sin verificar.
+
 ## Solución de problemas
 
 Modos de fallo comunes, cada uno formulado para que los reconozcas antes de que te cueste una hora.

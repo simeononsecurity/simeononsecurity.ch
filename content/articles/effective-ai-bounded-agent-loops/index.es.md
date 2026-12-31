@@ -126,6 +126,8 @@ if __name__ == "__main__":
 | **Después de cada edición** | Registra pruebas exactas, recuentos, salida no nula para un valor inválido y archivos modificados | Acepta, diagnostica o para |
 | **Al agotarse el presupuesto** | Registra el fallo pendiente y la diferencia actual | Transfiere sin otro intento |
 
+**Examina el primer fallo antes de gastar un intento.** Un mensaje de uso del programa inicial concuerda con la ausencia del filtro. Si falta un archivo, la prueba ni siquiera llegó a evaluar el comportamiento solicitado. Corrige la ruta del laboratorio y repite la prueba inicial antes de empezar a contar los intentos de edición. Anota ambos resultados.
+
 ## Practica y comprueba
 
 **Tu artefacto:** la prueba controlada que falla, los resultados observados antes y después, un registro de intentos y una decisión final de aceptar o parar. Si la primera edición pasa, registra un intento. No inventes un segundo fallo para rellenar el registro.

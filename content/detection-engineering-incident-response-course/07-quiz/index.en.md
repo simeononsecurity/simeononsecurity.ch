@@ -78,6 +78,10 @@ coverCaption: "Check each decision against evidence."
     C. Security gates pass, monitoring works, and the business owner accepts restored function
     D. The incident ticket has a closing date
 
+## Check the reasoning behind your choices
+
+For a question about the incident, cite the most relevant **event ID** and explain one limitation of the source. For a question about detection design, name the field or rule condition behind your choice. Keep the original reason so you can tell whether a later correction changed your interpretation of the evidence or your understanding of a term.
+
 ## Progression Gate
 
 | Score | Required next action |

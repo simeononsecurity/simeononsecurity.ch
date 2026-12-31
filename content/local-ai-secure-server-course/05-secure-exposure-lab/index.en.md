@@ -248,6 +248,12 @@ done
 
 Expected statuses are five `200` values, then `429`. This global in-memory counter is only a lab control. A shared service needs a gateway limit keyed to an authenticated identity and a defined window.
 
+### Explain an early rate limit
+
+The lab adds a timestamp after validating the request and before contacting the upstream. The successful **READY** request and the **oversized response** case each use one slot. The latter returns 502 after admission. The missing token, wrong path and oversized request all fail before the counter.
+
+If you skip the restart and both admitted requests still fall inside the minute, expect only **three** more successes before the first 429. Record the request order and repeat from a fresh counter before comparing your results with the six-request example.
+
 ## Inspect Listeners
 
 On Linux:

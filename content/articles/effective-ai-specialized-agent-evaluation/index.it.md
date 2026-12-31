@@ -90,6 +90,8 @@ La tabella indica cosa controllare, non impostazioni di sicurezza equivalenti. R
 
 **Supponi che nelle impostazioni appaia una connessione MCP, ma nessuno strumento sia raggiungibile.** Consulta gli [stati della connessione MCP](/articles/effective-ai-mcp-server-setup/). La presenza di una voce del server salvata non dimostra che la lettura sia riuscita.
 
+**Simula un arresto con lavoro arretrato.** Supponi che un assistente pianificato abbia tre bozze in attesa di revisione quando il responsabile sospende la pianificazione. Indica chi controlla la coda, chi custodisce le bozze e chi conferma che non restano invii in sospeso. Lascia sospeso il progetto pilota se nessuno si occupa della coda.
+
 ## Esercitati e verifica
 
 **Il tuo artefatto:** una scheda degli accessi compilata e una decisione: Rifiuta, Progetto pilota o Approva un uso definito. Indica un trigger, un limite delle autorizzazioni, una domanda sul flusso dei dati e un modo per fermare l’agente.

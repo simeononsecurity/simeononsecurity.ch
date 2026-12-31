@@ -62,6 +62,26 @@ You defend against sniffing with encryption and switch hardening.
 
 Encryption limits what a passive sniffer reads. Captured ciphertext still exposes metadata such as endpoints, timing, and volume, and poor key management or compromised endpoints create other paths to the data.
 
+## Trace a changed DNS resolver
+
+A workstation starts using an unfamiliar resolver after a lease renewal. Compare the **DHCP lease** with the approved server and resolver list. A wrong resolver in the lease points to an address configuration problem. An approved resolver returning a disputed answer calls for a separate review of DNS records and cache history.
+
+**DHCP snooping** limits which switch ports accept server replies. Dynamic ARP Inspection checks a different relationship between local addresses and hardware identifiers. *Neither control authenticates the contents of a DNS answer.*
+
+## Detect capture risk and review observation points
+
+Audit switch mirror or SPAN sessions, packet-broker rules, capture hosts, and access to saved traces. Remove unauthorized mirror destinations and protect captures as sensitive data. A passive observer might send no traffic, so an absence of unusual packets does not prove that no capture is occurring. Use endpoint, switch-configuration, and physical-access evidence within the authorized scope.
+
+## Distinguish DNS cache poisoning from a resolver change
+
+A lease names the correct resolver, yet several clients receive the same stale address. **DNS cache poisoning** means a resolver accepted forged data into its cache. A legitimate record change also leaves older answers in cache until their time to live expires. Compare the resolver’s answer, remaining lifetime, configured DNS view, and authoritative change history before assigning a cause.
+
+**DNSSEC validation** checks the authenticity and integrity of signed records through a chain of trust. *An unsigned zone offers no such assurance. A validation failure also warrants a check for expired signatures or a configuration error.*
+
+## Check whether an observed identity was spoofed
+
+Spoofing presents a false identity or network address. An unexpected address association might also follow an authorized gateway failover. Compare the observation time with switch, routing and change records. Document the sensor’s position before deciding which traffic the capture represents. Report any unexplained identity change alongside the evidence from the affected endpoint.
+
 ## Next Steps
 
 Move from technical capture to human attacks in [Social Engineering](/ceh/social-engineering/). Revisit malicious code in [Malware Threats](/ceh/malware-threats/). Return to the [Certified Ethical Hacker (CEH v13) Course](/ceh-start/).

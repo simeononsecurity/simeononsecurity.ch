@@ -190,3 +190,4 @@ ARPインスペクションやMACアドレスフィルタリングなどのセ�
 - [Arpwatch](https://github.com/Arpwatch/arpwatch)
 - [Wireshark](https://www.wireshark.org/)
 - [CompTIA Network+認定試験](https://www.comptia.org/certifications/network)
+- [CompTIA Network+ N10-009 の現行の試験目標、第 6.0 版（PDF）](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

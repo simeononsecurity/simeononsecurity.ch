@@ -151,6 +151,10 @@ Details removed from profile:
   birthday / hometown / school / employer / phone / email
 ```
 
+## Compare Two Audience Views
+
+A signed-out visitor sees a login page. That result leaves the **audience** of your posts unknown. With permission, ask someone outside your intended group to view a harmless test post from their own account. Compare their view with a group member's view. Record who saw the post, its preview and any location label. Keep other people's names and screenshots out of your worksheet.
+
 ## Practice and Verify
 
 Choose one platform. Record the date because menu names and defaults change.

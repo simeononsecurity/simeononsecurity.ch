@@ -252,6 +252,8 @@ Decyzja: potwierdzone tylko dla syntetycznego przebiegu GitHub-first
 
 Zastąp każde ilustracyjne odwołanie zaobserwowanym artefaktem sandboxa. Powtórz pełny pakiet dla toru Mixed z jego własnymi wersjami źródeł i przeglądami. Recenzent powinien odrzucić skopiowaną zgodę GitHub w pakiecie Mixed.
 
+**Oceń brak obserwacji.** Załóżmy, że dowody obejmują osiem przypadków ścieżki zaczynającej się od GitHub i siedem ścieżki mieszanej. W ósmym współtwórca widział błąd, lecz nikt nie sprawdził wynikowej wersji strony. Pozostaw ścieżkę mieszaną nieukończoną. Poproś obserwatora o znalezienie próby w historii strony lub powtórzenie przypadku od zweryfikowanego stanu początkowego.
+
 ## Napisz ograniczoną decyzję
 
 **Dobra decyzja końcowa wskazuje następny pilot**, a nie nieograniczone wdrożenie. Na przykład wybierz inne ustawienie syntetycznego eksportu z tymi samymi rolami i bezpośrednią ścieżką odczytu, pozostawiając prawdziwe dane i automatyczną publikację poza zakresem.

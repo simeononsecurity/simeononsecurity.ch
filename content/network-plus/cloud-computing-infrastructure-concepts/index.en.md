@@ -137,6 +137,47 @@ ______
 - [Multitenancy in Cloud Computing](https://www.redhat.com/en/topics/cloud-computing/what-is-multitenancy)
 
 
+## Exam objective expansion: modern virtual and software-defined networks
+
+Network functions virtualization (NFV) runs network functions as software on general-purpose compute. A virtual private cloud (VPC) creates a logically isolated cloud network. Security groups and network security lists filter traffic at different provider-defined scopes. An internet gateway connects a VPC to internet routes. A NAT gateway commonly permits outbound connections for private workloads without accepting unsolicited inbound connections. A direct-connect service provides a provider-specific private path, while a VPN uses encrypted tunnels over an existing network.
+
+SD-WAN applies centrally managed policies across WAN transports and selects paths by application or link condition. VXLAN encapsulates Layer 2 frames over a Layer 3 network, often to extend tenant networks across a data center. Zero Trust uses explicit identity and policy decisions instead of trusting a network location alone. SASE and SSE deliver combinations of network and security services through provider infrastructure. Infrastructure as code stores network definitions and reusable templates in source control, where review and drift checks support repeatable changes.
+
+IPv6 transition designs include dual stack, tunneling, and NAT64. Dual stack runs IPv4 and IPv6 together. A tunnel carries one protocol through another network. NAT64 translates between IPv6-only clients and IPv4 services when paired with appropriate DNS behavior. Choose a method based on endpoint compatibility, application needs, and operational visibility. Include rollback and monitoring in a change plan.
+
+## Review a template branch before dynamic deployment (objective 1.8)
+
+Keep infrastructure templates in a version-controlled branch. Review a proposed change, resolve merge conflicts with the owning team, and run syntax and policy checks before deployment. Dynamic inventory discovers the current target devices or instances from an approved source. Compare the discovered set with the change request and exclude unexpected systems. A syntactically valid template does not authorize deployment to every discovered target.
+
+### Review a data center interconnect change (objective 1.8)
+
+A team proposes extending a tenant network between two sites. The **data center interconnect (DCI)** links the sites. VXLAN carries tenant Ethernet frames over the routed network. Check the tenant identifier and permitted endpoints at both sites to avoid joining unrelated networks.
+
+Store the proposed template in a branch of the team’s **central source repository**. Compare the reviewed revision with the deployed version at each site. A mismatch helps explain why only one site reflects the change.
+
+### Choose a policy for a new branch (objective 1.8)
+
+A branch has fiber and cellular links. **Software-defined networking (SDN)** separates control decisions from packet forwarding. **SD-WAN** applies central policy across different WAN transports. A transport-agnostic policy names the service requirements. An application-aware rule prefers the path meeting the voice delay and loss targets, even when the other path has more bandwidth.
+
+1. With **zero-touch provisioning**, an enrolled device authenticates to a provisioning service and retrieves its assigned configuration. Stop if the serial number or site assignment differs from the approved inventory.
+2. Run the upgrade playbook against one approved branch first. Reuse the same checks for both links. Compare deployed settings with the reviewed template to detect **configuration drift**. Investigate an exception before expanding the rollout.
+3. For a remote worker, **Security Service Edge (SSE)** supplies security services such as controlled application access and web filtering. **Secure Access Service Edge (SASE)** combines those services with WAN connectivity. Choose SASE when the branch also needs managed path selection.
+4. Under **zero trust architecture (ZTA)**, check user identity and device posture before granting access. A user who passes authentication still needs authorization for each requested resource. Give a support analyst read-only access to the branch dashboard and deny configuration changes.
+
+**Compatibility check.** IPv6 expands the address space as available IPv4 allocations shrink. If an IPv6-only client must reach an IPv4-only service by name, DNS64 synthesizes an IPv6 answer for use with NAT64. A client using a literal IPv4 address skips the DNS step. Test such clients separately before retiring dual stack.
+
+### Check a private workload’s outbound path (objective 1.3)
+
+A private workload needs a software update. In this example, a **network security group** governs the workload interface and a **security list** governs its subnet. Check the provider’s rules for combining policies and tracking return traffic. Record the permitted destination and inspect the route through the NAT gateway to internet egress. A permissive policy alone supplies no route.
+
+For a private provider circuit, verify encryption separately from path selection. A dedicated circuit changes the traffic path. Protect sensitive transfers with an approved encrypted transport even on a private link.
+
+### Resolve an automation conflict (objective 1.8)
+
+Two branches change the same site template. One sets a management VLAN for new switches. The other restores an older default. Compare both proposed changes with the common revision and approved site record. A merge warning flags competing edits. A clean merge still needs a policy check because separate files might assign different values to the same device.
+
+Render the proposed configuration for one sample device before rollout. A test passes when the generated VLAN matches the approved record and the target inventory includes only approved devices. If a scheduled comparison later finds a different running value, open a drift report with the device, approved revision and observed value.
+
 ## Next Steps
 
 Continue with [Introduction to Networking Devices](/network-plus/introduction-to-networking-devices-roles-features-comparison/) and return to the [Network+ course](/network-plus-start/).
@@ -166,3 +207,4 @@ Use a no-cost local design fixture. Draw VPC `10.20.0.0/16`, public subnet `10.2
 ### Primary reference
 
 - [CompTIA Network+ N10-009 exam objectives](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [current N10-009 objectives, version 6.0 PDF](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

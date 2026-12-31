@@ -90,6 +90,8 @@ De tabel geeft controlepunten, geen gelijkwaardige standaardbeveiliging. Noteer 
 
 **Stel dat een MCP-verbinding in de instellingen staat, maar geen hulpmiddel bereikbaar is.** Ga terug naar de [MCP-verbindingsstatussen](/articles/effective-ai-mcp-server-setup/). Een opgeslagen serververmelding bewijst niet dat lezen is gelukt.
 
+**Oefen een stop bij achterstallig werk.** Stel dat bij een ingeplande assistent drie concepten op beoordeling wachten wanneer de eigenaar de planning onderbreekt. Vermeld wie de wachtrij controleert, wie de concepten bewaart en wie bevestigt dat er geen verzendingen meer openstaan. Houd de proef stil zolang niemand de wachtrij beheert.
+
 ## Oefen en controleer
 
 **Jouw resultaat:** een ingevuld toegangsblad en één besluit: Afwijzen, Pilot of een omschreven toepassing goedkeuren. Vermeld één trigger, één machtigingsgrens, één vraag over gegevensstromen en één manier om de agent te stoppen.

@@ -1,6 +1,7 @@
 ---
 title: "CompTIA SecOT+ (SOT-001): OT Threat Intelligence"
 date: 2025-01-01
+lastmod: 2026-12-30
 toc: true
 draft: false
 description: "Master OT threat intelligence from draft CompTIA SecOT+ SOT-001 topics. Learn intelligence disciplines, analysis models like the Diamond Model and MITRE ATT&CK for ICS, landmark OT malware including Stuxnet and TRISIS, threat actors, attack techniques, and intelligence sharing."
@@ -12,6 +13,9 @@ coverCaption: "Understand the Adversaries Targeting OT from the SOT-001 Draft"
 ---
 
 **Pre-release status:** this lesson follows draft SOT-001 topics and weights. Exam details and final objectives require confirmation from CompTIA. Treat the exercises as OT practice, not proof of exam readiness.
+
+**Current exam update (December 30, 2026):** CompTIA launched SecOT+ SOT-001 on December 8, 2026. The pre-release wording and draft weight above are historical. Use the final objective summary and exam details on the [CompTIA SecOT+ page](https://www.comptia.org/en-us/certifications/secot/) as the current blueprint. The added final-objective material below supplements the earlier lesson content.
+
 
 [Click Here to Return To the CompTIA SecOT+ Course Page](/secot-plus-start/)
 
@@ -31,6 +35,8 @@ Intelligence is gathered from distinct sources, each with its own discipline.
 | **OSINT** | Publicly available open sources |
 | **IMINT** | Photographs and other imagery |
 
+**Source check**. During an outage, an operator interview supplies human intelligence. An authorized radio report concerns signals. A measured vibration signature supports technical analysis. A public utility notice supplies open-source context, while an inspection photograph provides imagery. Record when each observation occurred before comparing reports.
+
 ## Analysis Models
 
 You structure analysis with proven models so findings are consistent and shareable.
@@ -47,6 +53,10 @@ You structure analysis with proven models so findings are consistent and shareab
 The exam splits real incidents into two groups. **Direct** threats were built to attack OT and ICS. **Indirect** threats hit IT or supply chains but still disrupted physical operations.
 
 These **direct** incidents targeted control systems on purpose.
+
+**Evidence limit for BlackEnergy 2 and BlackEnergy 3 (3.2)**. Read the BlackEnergy entry below as a campaign association. [CISA’s assessment of the 2015 Ukrainian power outages](https://www.cisa.gov/news-events/ics-alerts/ir-alert-h-16-056-01) attributes the outages to intrusions but leaves the malware’s role unresolved. Finding a malware family on a network does not establish which component caused a physical effect.
+
+The March 2016 E-ISAC and SANS analysis identified BlackEnergy 3 at each affected distributor and assessed a likely role in initial access. The report attributed the outages to the attackers’ actions and identified no role for BlackEnergy 2. [E-ISAC and SANS analysis, pages 5–6 and 15](https://nsarchive.gwu.edu/sites/default/files/documents/3891751/SANS-and-Electricity-Information-Sharing-and.pdf)
 
 | Direct Threat | What It Did |
 |---------------|-------------|
@@ -71,6 +81,10 @@ These **indirect** incidents disrupted operations without directly compromising 
 
 *The lesson of the indirect cases is that you do not need malware on a PLC to halt a process. An IT outage, a vendor compromise, or a precautionary shutdown can stop operations just as effectively.*
 
+**Compare the dependencies (3.2)**. Dragos reports [two days without heating during the FrostyGoop incident](https://www.dragos.com/blog/protect-against-frostygoop-ics-malware-targeting-operational-technology). Ask how operators would verify process conditions independently of a display. For the [SolarWinds Orion supply chain compromise](https://www.cisa.gov/news-events/cybersecurity-advisories/aa20-352a), identify services dependent on a trusted management product. For the [Collins Aerospace baggage and check-in outage](https://www.bbc.com/news/articles/c62ldxyj431o), identify how an airport would maintain passenger service during a supplier outage.
+
+**Apply the other cases**. Use Stuxnet to ask how staff would compare a display with independent measurements. Use Industroyer to review who verifies substation status. For Maersk, identify logistics records needed during a business system outage. For the 2024 CrowdStrike outage, check how a staged update and a tested recovery process would limit interruption.
+
 ## Threat Actors
 
 You profile the adversary to anticipate their behavior and motivation.
@@ -84,6 +98,8 @@ You profile the adversary to anticipate their behavior and motivation.
 | **Insider (unintentional)** | Accidental harm from error or negligence |
 
 An **advanced persistent threat (APT)** is a stealthy, long-term, well-resourced intruder, usually a nation-state, that pursues **espionage** or sabotage over months or years.
+
+**Espionage** seeks protected information, such as a production formula. **Extortion** uses a threat to demand payment or another concession. A single incident might involve both motives. Preserve evidence of access and demands separately.
 
 ## Threat Vectors
 
@@ -102,6 +118,12 @@ OT attackers reach their target through vectors you must recognize and close.
 - **On-path attacks** that intercept and alter traffic between two systems.
 - **QR code** lures that redirect a victim to a malicious destination.
 - **Cell-based attacks** such as **SIM swapping** and a **rogue base station** that impersonates a cellular tower.
+
+**Cellular identity (3.3)**. SIM swapping transfers a subscriber’s number to another SIM without permission. A rogue base station impersonates cellular infrastructure. If a support worker loses service during an unexpected account recovery, verify identity through a separate approved contact and escalate the discrepancy before restoring access.
+
+**Remote access review**. Match an internal user’s session to current job duties. Match a third-party user’s session to a named sponsor, approved work order and expiry. Treat an unexpected request by email (phishing) or voice (vishing) as a possible attempt to manipulate staff. Verify the request through an established contact before approval.
+
+**Distinguish two findings.** A firmware package with uncertain origin raises a supply chain concern. A genuine release with a known flaw raises a different question about possible exploitation. Quarantine an unverified package for review. For a known flaw, check the vendor advisory and compensating controls. An affected version alone does not establish misuse.
 
 ## Indicators and Intelligence Sharing
 
@@ -126,6 +148,37 @@ You describe an actor's broader behavior with their **tactics, techniques, and p
 | **Threat intelligence feed** | A stream of current threat data and indicators |
 
 You draw from many sources. **Third-party private feeds**, **OEM** vendor advisories, **volunteer** and **bug bounty** reporting, and even **social media** all feed analysis. **ISACs** and **government** advisories provide trusted, sector-specific intelligence.
+
+## Final SOT-001 objective expansion: intelligence for defense
+
+Connect a threat feed to the decision it supports. Record source, collection time, confidence, relevance to the specific OT environment, and indicator expiration or review criteria. An indicator of compromise is a lead to validate against local telemetry, not a verdict by itself. Compare observed behavior with relevant tactics, techniques, and procedures in OT-focused frameworks. Share only information approved for the receiving ISAC or partner, and keep operationally sensitive process details out of broad distribution.
+
+Use the [final CompTIA SecOT+ objectives](https://www.comptia.org/en-us/certifications/secot/) as the current checklist.
+
+**Source confidence** depends on evidence. A bug bounty report describes a finding submitted under a disclosure program. An original equipment manufacturer (OEM) advisory identifies affected products and supported remedies. An ISAC adds sector observations. Preserve source dates and sharing restrictions when combining reports.
+
+**Government advisories** provide public assessments and recommended actions. Check the issuing agency, revision date and affected products. A regional warning gives background for review. Local records establish whether the same behavior occurred at your site.
+
+### Evaluate an advisory against a shift record (3.1 and 3.4)
+
+A **volunteer report** on social media names a suspicious domain. A private feed repeats the post. An equipment manufacturer confirms a related software issue in one release. Your inventory lists a different release, but a workstation log shows a query for the domain. Should you declare a confirmed compromise?
+
+1. **Check independence.** The post and feed share one source. Record the original time and confidence in the threat intelligence platform. Compare the manufacturer’s scope with government and sector advisories.
+2. **Check local evidence.** Validate the installed release, then match the query time with session, process and change records. A query alone proves neither a successful connection nor execution.
+3. **Choose a format.** Use STIX to exchange approved indicators and relationships. A YARA match on a stored file supplies a separate observation for analyst review.
+4. **Report the decision.** Record an unresolved lead. Assign an owner to check the session against approved work, set a review time and escalate corroborated unusual behavior under the incident plan.
+
+*The inventory mismatch weakens the product-specific explanation. The unexpected query still warrants review.*
+
+### Check related indicators before escalating
+
+- **File hash**. A match links a file to a reported sample. Check file origin and endpoint records for evidence of execution.
+
+- **IP address**. A shared service might host unrelated customers. Compare the observed address with the requested domain and time.
+
+- **Username and email address**. A displayed sender name is weak evidence. Compare the message with the account directory and sign-in records. A shared mailbox leaves the individual sender uncertain.
+
+- **Registry modification**. Compare the changed setting and time with the approved installation record. Investigate an unexplained change alongside abnormal processes and unusual log entries, such as a service starting outside its maintenance window.
 
 ## Next Steps
 

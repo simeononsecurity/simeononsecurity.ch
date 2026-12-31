@@ -69,6 +69,8 @@ Give each criterion 0, 1, or 2 points:
 
 A draft with a zero for truth or privacy needs repair before submission, regardless of total score. This rubric checks the document, not its chance of being selected.
 
+**How to score a factual error.** Use the Evidence row for claims about your own work and the Employer detail row for claims about the organization. Suppose your letter says you trained customers, but the exercise involved classmates. Score Evidence zero until you identify the classroom setting and describe your part accurately. A high total in the other rows still leaves the claim unresolved.
+
 ## Practice and Pass Check
 
 Use a synthetic posting and resume from the course hub or a private application. Write a letter and score it. Then write one generic version and compare the two against the same rubric. Ask a second reader to locate every claim in your resume or approved evidence. Save the revised letter and your decision about whether the employer requests one.

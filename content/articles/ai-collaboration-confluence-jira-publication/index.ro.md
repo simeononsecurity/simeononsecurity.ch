@@ -206,6 +206,8 @@ Etichetele de mai sus sunt ilustrative, nu dovezi din tenant. Registrul tău are
 
 **Alege pe baza stării actuale și a deciziei responsabilului.** Finalizarea înainte necesită aprobări actuale și controale funcționale. Compensarea necesită revizuirea restaurării în raport cu modificările intervenite. Recuperarea este o altă publicare, nu o excepție privilegiată de la proces.
 
+**Verifică separat valoarea și modificarea.** După expirarea timpului de așteptare, persoana care publică vede 30 de zile în REQ-17. Istoricul paginii arată că alt editor a modificat excluderile. Lasă scrierea în așteptare. Compară textul integral și istoricul versiunilor cu pachetul fixat. Trimite diferența responsabilului de produs înainte de a avansa în registru.
+
 ## Verificarea finalizării publicării
 
 **Predă un pachet pe care un revizor independent îl poate reconcilia.** Revizorul trebuie să găsească propunerea exactă revizuită, bazele sursă, ambele revizuiri pe roluri, rezultatul fiecărei scrieri, valorile finale și limitările rămase la execuție. Cere-i să identifice primul pas incomplet după o întrerupere.

@@ -190,3 +190,4 @@ Para informações e exemplos mais detalhados, você pode consultar a [documenta
 - [Arpwatch](https://github.com/Arpwatch/arpwatch)
 - [Wireshark](https://www.wireshark.org/)
 - [Exame de Certificação CompTIA Network+](https://www.comptia.org/certifications/network)
+- [Objetivos atuais do exame CompTIA Network+ N10-009, versão 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

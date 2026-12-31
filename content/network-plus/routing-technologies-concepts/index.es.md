@@ -113,4 +113,32 @@ Comprender las **tecnologías y conceptos de enrutamiento** es crucial para los 
 
 Al dominar las **tecnologías y conceptos de enrutamiento**, los administradores de red pueden construir **redes robustas y eficientes** que satisfagan las exigencias de la conectividad moderna.
 
+## Objetivos del examen sobre selección de rutas y redundancia de puertas de enlace
+
+Al reenviar, gana el prefijo de destino coincidente más largo. Para un mismo prefijo, la distancia administrativa o preferencia selecciona el origen. Su métrica y política determinan la ruta. No compares métricas de protocolos distintos. La ruta predeterminada solo se usa si falta una coincidencia más específica.
+
+N10-009 cita BGP, EIGRP y OSPF para el enrutamiento dinámico. EIGRP es un protocolo avanzado de vector de distancia. Algunos textos lo llaman híbrido, aunque no crea el mapa topológico completo de OSPF. RIP y RIPng sirven de contraste y no figuran en los objetivos actuales. RIPv2 transporta rutas IPv4 y RIPng es la versión independiente para IPv6.
+
+La traducción de direcciones (NAT) modifica direcciones al cruzar el límite de una red. La traducción de puertos (PAT) también usa puertos de transporte para compartir una dirección externa entre equipos internos. Un protocolo de redundancia del primer salto (FHRP) permite a varias puertas de enlace ofrecer una IP virtual (VIP). Las subinterfaces admiten varias redes lógicas etiquetadas en una interfaz física del router. Anota en el laboratorio el equipo responsable de cada función, sentido de traducción, puerta de enlace del cliente y tráfico tras un fallo. El montaje básico de Packet Tracer con un router no demuestra la conmutación. Usa los registros provistos.
+
+Distingue el temario obligatorio de los ejemplos complementarios mediante los [objetivos oficiales de N10-009](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4).
+- [Objetivos vigentes del N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
+### Interpretar registros de reenvío y conmutación (objetivo 2.1)
+
+Con la ruta predeterminada y `192.0.2.0/24` instaladas, el tráfico a `192.0.2.40` sigue /24 por la **longitud del prefijo**. Al construir la tabla, la distancia administrativa distingue orígenes del mismo prefijo. Una distancia menor en la ruta predeterminada no desplaza a /24.
+
+**Verifica la traducción.** Dos clientes internos solicitan el mismo servicio remoto desde puertos de igual número. PAT les asigna la misma dirección externa y distintos puertos de origen traducidos. Las asociaciones inversas entregan cada respuesta al cliente correcto. NAT estática 1:1 dedica una dirección traducida a cada dirección interna. El montaje básico carece de servicio externo más allá de R2. Analiza los registros en papel.
+
+Usa este registro ficticio de **FHRP** para la comprobación. Ambas puertas solo existen en este ejercicio.
+
+| Observación | Antes del mantenimiento | Durante el mantenimiento |
+|---|---|---|
+| Puerta A | Activa | Fuera de servicio |
+| Puerta B | En espera | Activa |
+| Puerta del cliente | VIP compartida | Misma VIP |
+| Solicitud del cliente al servicio remoto | Éxito | Tiempo agotado |
+
+**Decisión.** Los roles cambiaron según lo previsto, pero el servicio no se recuperó. Comprueba la ruta ascendente de B y el camino de vuelta. Conserva la VIP del cliente y repite la solicitud tras la reparación.
+
 ______

@@ -62,6 +62,22 @@ You harden wireless with strong standards and monitoring.
 - Set a long, random passphrase, as covered in [how to create strong passwords](/articles/how-to-create-strong-passwords/).
 - Run **rogue AP detection** and segment guest traffic. Compare consumer gear in [best Wi-Fi mesh systems](/articles/best-wifi-mesh-system-for-consumers/).
 
+## Check the identity behind a Wi-Fi name
+
+A managed laptop displays a certificate warning on the familiar office network. The **SSID** identifies the advertised network name. An enterprise Wi-Fi profile also needs a trusted certification authority and the expected authentication server name for server certificate validation.
+
+Pause the connection and ask the wireless administrator to compare the configured trust settings with the renewal record. *A warning after renewal warrants investigation before anyone accepts a replacement certificate.*
+
+## State the limit of protected management frames
+
+Protected Management Frames (802.11w/PMF) help protect selected robust management frames against forgery or disruption. PMF does not encrypt all management traffic, stop radio jamming, or prevent every denial-of-service condition. Verify required or optional PMF mode against the access point and client capabilities, then record the association result and remaining risks.
+
+## Distinguish personal and enterprise authentication
+
+The **WPA2** passphrase example above applies to WPA2-Personal with a shared secret. WPA2-Enterprise uses 802.1X and an Extensible Authentication Protocol (EAP) method. With EAP-TLS, the client and authentication server present certificates. There is no shared Wi-Fi passphrase to assess in this configuration.
+
+A **wireless intrusion detection system (WIDS)** flags an unfamiliar access point advertising the office network name. Compare the radio identifier, location, and enrollment record with the controller inventory. *A recently replaced access point and an unauthorized device both warrant investigation until the owner reconciles the records.*
+
 ## Next Steps
 
 Move to handheld targets in [Hacking Mobile Platforms](/ceh/hacking-mobile-platforms/). Revisit injection attacks in [SQL Injection](/ceh/sql-injection/). Return to the [Certified Ethical Hacker (CEH v13) Course](/ceh-start/).

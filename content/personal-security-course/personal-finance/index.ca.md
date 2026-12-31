@@ -154,6 +154,10 @@ Cripto (si en tens):
   Intercanvi verificat vincula la identitat: sí / no / n/a
 ```
 
+## Compara l’avís amb l’extracte
+
+Aprofita la pròxima compra prevista per **provar els avisos**. Imagina que un restaurant demana autorització per l’import de l’àpat i després comptabilitza el total amb la propina. Compara el comerç, la data i l’import final amb el rebut. Anota si el primer apunt encara figura com a pendent. Comunica immediatament qualsevol operació que no reconeguis pel canal oficial de frau de l’entitat emissora, encara que el càrrec estigui pendent.
+
 ## Practica i verifica
 
 Les congelacions de crèdit dels EUA s'apliquen als sistemes d'informes de consum dels EUA. Els lectors d'altres llocs han de fer servir el procés del regulador o de l'oficina nacional de la seva jurisdicció.

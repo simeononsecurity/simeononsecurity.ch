@@ -67,6 +67,10 @@ Include credentials the posting requests and label incomplete programs accuratel
 
 These are options, not rules. Compare the order with the specific posting and have another reader locate the requested evidence.
 
+### Distinguish Training From a Credential
+
+Suppose you finished a networking course in May and booked a certification exam for August. Under Education or Training, list the course and completion month. If you mention the exam, label the date as scheduled. Leave the earned certification field empty until the issuer awards the credential. Check the same distinction in the application form and on your public profile.
+
 ## Completeness and Privacy Check
 
 Before moving to Module 7, check:

@@ -93,6 +93,8 @@ Decizie: păstrează o hartă comună scurtă și un import Claude.
 
 **Subagenții diferă în funcție de gazdă.** Codex, Claude Code și OpenCode diferă prin moștenirea contextului, permisiunile instrumentelor și livrarea rezultatelor. Citește ghidurile pentru [subagenți Codex](https://learn.chatgpt.com/docs/agent-configuration/subagents), [subagenți Claude Code](https://code.claude.com/docs/en/sub-agents) și [agenți OpenCode](https://opencode.ai/docs/agents/) pentru produsul instalat. Nu presupune că un lucrător împarte tot contextul sesiunii principale sau folosește un worktree izolat.
 
+**Rezolvă o neconcordanță din raport.** Să presupunem că agentul delegat semnalează prezența unui fișier opțional de instrucțiuni în laboratorul tău, deși a consultat doar documentația publică. Verifică fișierul local și atribuie observația propriei verificări. Păstrează trimiterea la sursa agentului doar lângă descrierea comportamentului produsului.
+
 ## Exersează și verifică
 
 **Rezultatul tău:** un raport scurt al unui lucrător despre documentație și o notă de integrare. Pe ruta de studiu, folosește un chat nou și identifică-l drept lucrător simulat. Nu pretinde că ai executat un subagent nativ pe această rută.

@@ -66,6 +66,10 @@ Create **`authority-matrix.md`** in your course work folder.
 | Send report | No | Yes | absent in lab | blocked event |
 ```
 
+**Trace the patch file.** If the model proposes a diff and the host saves a copy, draw a separate arrow from the host to the review folder. Give the host permission to save drafts there. Keep the repository write under `lab-writer`. A saved proposal should leave the target file unchanged.
+
+The **Send report** row documents a blocked request. Even if a person agrees with the issue text, the lab has no sending identity. Record the denial and leave the report inside the sandbox.
+
 Review each row for three questions:
 
 1. Does the task need this operation?

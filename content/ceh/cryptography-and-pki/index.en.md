@@ -66,6 +66,8 @@ Attackers target weak algorithms, short keys, and flawed implementations.
 
 You crack captured password hashes in a lab with **Hashcat** or **John the Ripper**.
 
+Review a synthetic password-storage inventory for unique salts, an approved password-hashing scheme and an approved work factor. Check account recovery, rate limiting and compromised-credential screening separately. Record the configuration evidence and assign each gap to its owning service.
+
 ```bash
 # Crack NTLM hashes with a wordlist
 hashcat -m 1000 -a 0 hashes.txt rockyou.txt
@@ -80,6 +82,16 @@ The **TLS handshake** authenticates the server, agrees on a cipher, and derives 
 - Rotate keys and store them in a hardware security module.
 
 Strong key management matters more than the algorithm, since a leaked key defeats any cipher. To build strong secrets, review [how to create strong passwords](/articles/how-to-create-strong-passwords/).
+
+## Choose protection for a traveling employee
+
+A traveler carries a laptop and emails a confidential attachment. **Full-disk encryption** protects stored files on a powered-off device while the keys remain protected. Once the user unlocks the disk, applications running with the user’s permissions still have access to readable files.
+
+**Transport Layer Security (TLS)** protects individual mail connections. For message confidentiality through intermediate mail systems, use an approved end-to-end option such as S/MIME encryption with a verified recipient certificate. *Signing alone provides integrity and evidence about the signer while leaving the message readable.*
+
+## Choose the tool for the evidence
+
+A certificate inspection tool such as OpenSSL shows the subject identities, issuer, validity and permitted key use. A TLS client records the presented chain and negotiated protocol for one connection. A digest tool compares file contents with a trusted reference digest. Matching digests support an integrity check. Verify the approval and origin of the reference separately before trusting the file.
 
 ## Next Steps
 

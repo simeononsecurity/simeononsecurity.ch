@@ -90,6 +90,8 @@ codex mcp list
 
 **Voor een route met alleen een browser,** lees je de [officiële AGENTS.md-pagina](https://learn.chatgpt.com/docs/agent-configuration/agents-md) en vul je hetzelfde controleblad in. Markeer toolontdekking en -uitvoering als ‘niet uitgevoerd’. Deze route leert broncontrole, maar bewijst geen MCP-werking.
 
+**Maak onderscheid tussen een nuttig antwoord en een geslaagde leesactie.** Stel dat de zoekopdracht de juiste paginatitel oplevert, maar de tijdslimiet bij het openen verstrijkt. Noteer dat het zoeken is gelukt en het lezen onvolledig bleef. Een bezoek via de browser levert bewijs voor de broncontrole. Laat de mislukte leesactie van het hulpmiddel in het verslag staan.
+
 ## Oefen en controleer
 
 **Je resultaat:** een verbindingsregistratie met vijf regels: servernaam, toolnaam, bron-URL, waargenomen resultaat en bewijs van verwijdering. Houd tokens en account-ID's buiten schermafbeeldingen en logs.

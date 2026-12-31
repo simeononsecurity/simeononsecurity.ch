@@ -179,6 +179,8 @@ Start a timer when the learner receives the question. Stop after the learner ope
 
 **No-index completion path:** run all six questions through the map and native search, keep the completed rows, explain one search failure or stale result, and choose the direct route or a map repair. An optional RAG service is not required for course completion. Leave its result Not run when no approved sandbox exists.
 
+**Score an answer with the right number and the wrong source.** Suppose a search returns thirty days from a superseded proposal. The current requirement also says thirty days but excludes backups. Record the value match, the stale citation and the missing exception separately. Require a fresh read of REQ-17 before accepting the scope.
+
 ## Choose the Simplest Working Route
 
 **Use measured difficulty to justify another service.** If known records resolve quickly through the map, an index adds authorization and invalidation work without solving a demonstrated problem. If repeated unknown-decision searches fail, compare a bounded retrieval trial against those specific failures.

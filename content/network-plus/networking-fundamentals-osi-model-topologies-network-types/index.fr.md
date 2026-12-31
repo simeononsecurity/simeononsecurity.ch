@@ -189,6 +189,23 @@ ______
 
 En conclusion, il est essentiel de comprendre les principes fondamentaux des réseaux pour construire et maintenir des infrastructures de réseau fiables et efficaces. Le **modèle OSI** fournit un cadre permettant de comprendre comment les données sont transmises et traitées à travers les différentes couches du réseau. En outre, la connaissance des **topologies de réseau** aide à concevoir des réseaux qui répondent à des exigences spécifiques en matière d'évolutivité, de tolérance aux pannes et de rentabilité. En nous familiarisant avec les différents **types de réseaux**, les **concepts de réseaux virtuels** et les **liens avec les fournisseurs**, nous pouvons prendre des décisions éclairées lors de la mise en place et de la gestion des réseaux.
 
+## Objectifs de l’examen sur la topologie et le sens du trafic
+
+Dans un campus à trois niveaux, les commutateurs d’accès raccordent les terminaux, ceux de distribution agrègent les accès et appliquent les règles, et le cœur assure un transit rapide. Un cœur fusionné regroupe distribution et cœur. Dans une architecture en feuilles et épines, chaque feuille rejoint chaque épine, rendant prévisible le trafic est-ouest entre serveurs. Le trafic nord-sud relie le centre de données aux réseaux externes. Dans une topologie en étoile intersites, les agences passent par un concentrateur central. Un maillage offre plusieurs chemins et augmente les coûts de liaison et de gestion. Comparez domaines de panne, trajets et besoins de croissance sur le schéma.
+
+### Suivre une requête dans le modèle (objectifs 1.1 et 1.6)
+
+PC-A demande une page à SRV1 via R1. Le câblage forme une **étoile** autour de chaque commutateur d’accès. La liaison distincte de R1 à R2 relie directement deux extrémités **point à point**. La requête au serveur local ne passe pas par R2.
+
+| Couche | Indices à repérer |
+|---|---|
+| Physique et liaison de données | Les signaux transportent une trame Ethernet vers l’adresse MAC de la passerelle. La séquence de contrôle se trouve dans la **fin de trame**. R1 construit une nouvelle trame pour le réseau suivant. |
+| Réseau et transport | L’IP de destination reste celle de SRV1. TCP utilise ports et numéros de séquence. L’en-tête UDP contient port source, port de destination, longueur et somme de contrôle, sans numéro de séquence. |
+| Session, présentation et application | La continuité de session, le codage du texte et une réponse HTTP illustrent trois fonctions distinctes. Une connexion TCP opérationnelle seule n’en prouve aucune. |
+
+**Contrôlez le diagnostic.** Le navigateur reçoit une réponse HTTP positive mais affiche des caractères illisibles. Comparez d’abord le codage déclaré au codage réel. La couche de présentation OSI décrit cette fonction même si l’application décode le texte.
+
 Références :
 - [OSI Model - Cisco](https://learningnetwork.cisco.com/s/article/osi-model-reference-chart)
 - [How Does the Internet Work? - Stanford University](https://web.stanford.edu/class/msande91si/www-spr04/readings/week1/InternetWhitepaper.htm)
+- [Objectifs actuels du N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

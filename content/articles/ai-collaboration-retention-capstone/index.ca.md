@@ -252,6 +252,8 @@ Decisió: justificada només per al flux sintètic GitHub-first
 
 Substitueix cada referència il·lustrativa per un artefacte observat del sandbox. Repeteix el paquet complet per a Mixed amb les seves versions i revisions. El revisor ha de rebutjar una aprovació GitHub copiada dins del paquet Mixed.
 
+**Avalua una observació absent.** Suposa que hi ha proves dels vuit casos de la via amb GitHub primer i de set de la mixta. Al vuitè, el col·laborador va veure un error però ningú va comprovar la versió resultant de la pàgina. Deixa la via mixta incompleta. Demana a l’observador que localitzi l’intent a l’historial o repeteixi el cas des d’una base revisada.
+
 ## Escriu una decisió limitada
 
 **Una decisió final útil anomena el pilot següent**, no un desplegament sense límits. Tria una altra configuració d’exportació sintètica amb els mateixos rols i ruta de consulta directa. Mantén les dades reals i la publicació automàtica fora de l’abast.

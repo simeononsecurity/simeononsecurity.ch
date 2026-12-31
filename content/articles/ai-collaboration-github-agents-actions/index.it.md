@@ -257,6 +257,8 @@ FAIL: IMPLEMENTATION_CONFLICT
 
 **Per il contesto obsoleto, modifica una copia eliminabile della base** dopo la cattura e valida contro quella. Riconciliare significa leggere la fonte cambiata, decidere se la proposta è ancora applicabile, catturare di nuovo e richiedere una nuova revisione. Sostituire solo gli hash cambia soltanto il record della prova.
 
+**Verifica a mano la seconda riga del manuale operativo.** Il controllo confronta solo la prima riga di `runbook.md` con la durata di conservazione. Se è corretta, un’affermazione successiva sulla cancellazione reale sfugge al confronto. Evidenzia l’affermazione priva di prove nelle differenze e sospendi la revisione finché il manuale non descrive fedelmente la simulazione.
+
 ## Revisiona il lavoro dell'agente e la CI
 
 **Dai all'agente un contratto di output limitato.** Chiedi il diff, i controlli eseguiti, le revisioni delle fonti, le domande irrisolte e le azioni non eseguite. Esamina i file reali e l'output dei comandi invece di accettare “tutti i test passano” come prova.

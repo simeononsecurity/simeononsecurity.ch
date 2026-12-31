@@ -127,6 +127,61 @@ For an optional EtherChannel extension, disconnect the original S1-S2 `g0/2` to 
 
 Your checkpoint is the port map, three command outputs, one injected mismatch symptom, the repair command, and the final native VLAN on both ends. Pass when PC-A stays in VLAN 10, PC-B stays in VLAN 20, the trunk agrees at both ends, and you explain the observed STP root and port roles. Wireless controller GUI configuration is exam theory in this topology because no WLC is included. Use Cisco's [CCNA v1.1 topics](https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301-CCNA-v1.1.pdf) for that scope.
 
+## Verify discovery, bundled links, spanning tree, and wireless deployment (2.3–2.9)
+
+Discovery protocols such as LLDP and CDP expose neighbor identity and port data. Verify local and neighbor interfaces with the relevant show command and record whether discovery is enabled on the segment. LACP bundles links only when both sides agree on compatible mode, speed, duplex, and Layer 2 or Layer 3 settings. A routed port channel requires Layer 3 configuration on the logical interface and matching member settings.
+
+Spanning tree uses discarding, learning, and forwarding states in common RSTP terminology. The root port is the switch's best path toward the root. Designated ports forward for their segment; alternate and backup ports provide a standby path. Verify the protocol and displayed port role instead of assuming every non-forwarding port is a fault.
+
+Access points can operate in different modes, including local, FlexConnect, monitor, and bridge modes depending on the platform. A wireless LAN controller may centrally switch client traffic or permit local switching at the access point. On a controller, verify the WLAN-to-VLAN mapping, access-port or trunk path, controller link aggregation, security policy, and client state in the GUI. Packet Tracer does not validate every controller mode, so label unsupported checks as theory or `not run`.
+
+### Verify discovery and routed EtherChannel
+
+Use `show cdp neighbors detail` or `show lldp neighbors detail` to identify a neighbor and local and remote ports, using syntax supported by the device. For a routed LACP bundle, configure member links consistently, create the logical port channel, apply `no switchport` and the Layer 3 address to that logical interface, then verify `show etherchannel summary`, `show ip interface brief`, and route reachability. Record actual platform syntax and output.
+
+## Check a phone port and its uplink (2.1–2.3)
+
+Use a separate lab copy. Normal-range VLAN IDs run from 1 through 1005. VLAN 1 is the default, and Cisco reserves 1002 through 1005 for legacy uses. Create VLAN 30 on both switches and add 30 to the interswitch trunk's allowed list on both ends. On an unused S1 port, select access mode, set `switchport access vlan 10` and add `switchport voice vlan 30`. A compatible phone tags voice frames for VLAN 30 while the attached PC sends untagged data for VLAN 10.
+
+Check `show interfaces f0/2 switchport` if you chose F0/2. Expect access VLAN 10 and voice VLAN 30. Verify the trunk carries both. Keep this phone exercise separate from Lab 5's one-MAC limit. After Lab 3 configures routing, test PC-A to PC-B across VLANs 10 and 20. A working trunk alone provides no routing.
+
+On isolated Cisco lab switches, enable `cdp run` and `lldp run` globally where supported. On the interswitch ports, enable `cdp enable`, `lldp transmit` and `lldp receive`. After advertisements arrive, compare both neighbor tables. Expect S1 G0/2 to report S2 G0/1 and the reverse mapping on S2. Missing LLDP with working CDP warrants a check of LLDP transmit and receive settings at opposite ends.
+
+## Compare a routed bundle with a standby path (2.4 and 2.5)
+
+For a separate **Layer 3 EtherChannel**, use two multilayer switches with two spare routed-capable links. Start with a blank pair, enable IP routing and create the logical interface first. Repeat on the peer with `192.0.2.2` and matching ports. Adjust interface names for your model.
+
+```text
+ip routing
+interface port-channel 1
+ no switchport
+ ip address 192.0.2.1 255.255.255.252
+ no shutdown
+ exit
+interface range gigabitethernet1/0/1 - 2
+ no switchport
+ channel-group 1 mode active
+ no shutdown
+ end
+```
+
+Look for `Po1(RU)` and two `(P)` members in `show etherchannel summary` on IOS platforms using those flags. R means routed, U means in use and P means bundled. Compare with `Po1(SU)` for a Layer 2 bundle. Ping the peer address. If both sides use passive LACP, neither starts negotiation.
+
+For a separate **Rapid PVST+** reading exercise, assume S1 has the lowest bridge ID for VLAN 10 and S2 the next lowest. S1 serves as primary root. S2 takes over as secondary if S1 disappears and no lower ID joins. On S3, a root port forwards toward S1. An alternate port discards frames until the active path fails and the alternate wins selection. A backup port offers redundancy on the same shared segment. During learning, a port records source MACs before forwarding user traffic. Compare roles per VLAN and treat a functioning bundle as one logical link.
+
+## Trace a wireless client through the controller (2.6–2.9)
+
+| Deployment | Traffic path |
+|---|---|
+| Autonomous AP | The AP holds its own configuration and bridges clients locally. |
+| Local mode with central switching | The AP tunnels client traffic to the controller. An access port for AP management often suffices. The controller uplink carries the client VLANs, often over a trunk on a link aggregation group (LAG). |
+| FlexConnect with local switching | The AP bridges client data at the branch. Use a trunk for separate local VLANs and match management tagging on both ends. |
+| Monitor or bridge | A dedicated monitor listens for radio events without serving clients. A bridge links network segments over wireless. |
+
+Read this fictional GUI record. The enabled guest WLAN maps to VLAN 10, uses WPA2-Personal, shows a voice-priority QoS profile and has client isolation disabled. A guest receives a staff address. **Correct the VLAN mapping** to 20 and check the forwarding path and DHCP scope. Compare the QoS profile with guest policy and the advanced peer-blocking option with the isolation requirement. Neither setting chooses the client subnet.
+
+For management, distinguish a direct console session from remote SSH or HTTPS. Telnet and plain HTTP expose management data in transit. TACACS+ and RADIUS supply centralized identity and access decisions. They serve a different role from the transport carrying your session.
+
 ## Next Steps
 
 Route between your VLANs in [IP Connectivity](/ccna/ip-connectivity-routing-ospf-static-routes/), then secure access in [Security Fundamentals](/ccna/security-fundamentals-acls-vpn-layer2-security/). Review the foundations in [Network Fundamentals](/ccna/network-fundamentals-osi-tcp-ip-switching/) and return to the [Cisco CCNA Course](/ccna-start/).

@@ -206,6 +206,8 @@ Non publié. Aucun service de suppression à l’exécution n’a été testé.
 
 **Gardez les questions visibles jusqu'à leur résolution.** Résoudre un commentaire sans corriger son problème sous-jacent supprime un signal utile. Liez la modification ou la preuve dans la réponse afin qu'un autre réviseur suive la décision sans lire toute la conversation.
 
+**Rouvrez le comparatif après une correction.** Supposez que le dernier commit ajoute uniquement la phrase de retour arrière demandée par le réviseur. Comparez de nouveau toute la proposition à la branche de base protégée. Vérifiez que les modifications précédentes préservent les exclusions des sauvegardes et des données sous obligation légale de conservation. Examiner uniquement le dernier commit laisse le reste sans contrôle.
+
 ## Contrôle de contribution dans le navigateur
 
 **Livrez une issue ou une PR qu'un autre mainteneur peut exécuter sans deviner.** Elle comprend un paquet source, le texte proposé, les relevés concernés, les exclusions, les rôles des responsables et les questions non résolues. Après publication, capturez la relecture et séparez-la de la proposition initiale.

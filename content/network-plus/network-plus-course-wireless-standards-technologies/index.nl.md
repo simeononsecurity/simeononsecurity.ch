@@ -91,6 +91,24 @@ Kortom, het begrijpen van draadloze standaarden en technologieën is van vitaal 
 
 Vergeet niet om op de hoogte te blijven van de nieuwste ontwikkelingen en overheidsvoorschriften met betrekking tot draadloze technologieën, aangezien deze snel evolueren. Als je deze concepten onder de knie hebt, ben je goed uitgerust om draadloze netwerken effectief te ontwerpen, te implementeren en problemen op te lossen.
 
+- [Huidige examendoelen N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
+## Het draadloze netwerk en toegangspunt herkennen (doel 2.3)
+
+De SSID is de netwerknaam die clients zien. In een uitgebreide dienstenset delen meerdere toegangspunten dezelfde SSID met een aparte BSSID per radio-interface. Ook onafhankelijke buurnetwerken gebruiken soms dezelfde naam. Bepaal het toegangspunt met de BSSID, het kanaal en de controllerinventaris. Alleen dezelfde SSID bewijst geen gezamenlijk beheer.
+
+### Een tweede radio plannen en de overdracht testen (doelen 2.3 en 5.4)
+
+Plan op papier een tweede AP voor personeel. Houd het IoT-AP van het gezamenlijke lab apart. In een **infrastructuurnetwerk** verbinden clients met een AP. Een **ad-hocnetwerk** verbindt apparaten rechtstreeks. Een **maasnetwerk** gebruikt koppelingen tussen knooppunten voor het achterliggende transport. Een **punt-tot-puntbrug** koppelt twee vaste locaties, vaak met richtantennes.
+
+Een **zelfstandig AP** bewaart zijn eigen configuratie. Een **lichtgewicht AP** ontvangt centraal beleid van een controller. Gebruik op beide personeels-AP’s dezelfde identificatie van de uitgebreide dienstenset (ESSID) en passende beveiligingsinstellingen. Noteer per radio een andere BSSID.
+
+- **Kanaalplan.** Controleer in de VS bij 20 MHz op 2,4 GHz het lokale gebruik en kies uit de niet-overlappende kanalen 1, 6 en 11. Bij een fictieve meting is 1 druk, 6 matig bezet en 11 vrij. Begin met één AP op 11 bij 20 MHz en meet opnieuw. Bredere kanalen gebruiken meer spectrum. Signaalsterkte alleen toont geen rustig kanaal.
+- **Regelgeving.** IEEE 802.11h omvat dynamische frequentiekeuze (DFS) en regeling van zendvermogen. Op toepasselijke 5GHz-kanalen verplicht radardetectie een kanaalwissel. Vergelijk kanaalgebeurtenissen met de tijden van verbindingsverlies.
+- **Bandsturing.** Het AP stimuleert geschikte clients om een andere band te kiezen, bijvoorbeeld 5 GHz. De client beslist over de verbinding. Controleer aan beide kanten ondersteuning voor 6 GHz voordat je extra capaciteit meetelt.
+
+**Overdracht tussen AP’s.** Een laptop gaat naar een ander kantoor. Het signaal blijft sterk, de BSSID verandert en de authenticatie mislukt. Controleer eerst het beveiligingsprofiel en de authenticatielogboeken van het tweede AP. Lukt aanmelden maar verdwijnt de gateway, vergelijk dan de VLAN-toewijzingen. Trek ruis in dBm af van ontvangen vermogen in dBm voor de signaal-ruisverhouding (SNR) in dB. In het magazijn geeft dit `−74 − (−89) = 15 dB`.
+
 ## Referenties
 
 - [Federal Communications Commission (FCC)](https://www.fcc.gov/)

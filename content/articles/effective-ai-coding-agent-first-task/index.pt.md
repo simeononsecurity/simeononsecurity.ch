@@ -233,6 +233,8 @@ if __name__ == "__main__":
 
 **Mantenha uma cópia editada que passe nos testes do filtro** durante as lições sobre contexto e verificação. Se usou esta solução para se recuperar, mantenha a cópia nova com os testes aprovados para essas lições. Guarde o diff e o registro dos testes fora do laboratório. Restaure o projeto inicial antes da lição de delegação ou descarte uma tentativa malsucedida para recomeçar.
 
+**Identifique filtros invertidos.** Copie apenas os três primeiros registros da lista fornecida para um arquivo JSON temporário separado. As tarefas com IDs 1 e 3 estão concluídas. A tarefa com ID 2 está aberta. Gere o relatório com esse arquivo e use um filtro por vez. Espere 1 tarefa aberta e 2 concluídas. Resultados invertidos revelam um erro que as contagens iguais da lista original ocultavam.
+
 ## Pratique e confira
 
 **Seu artefato:** um diff do laboratório e um registro de revisão de quatro linhas sobre escopo dos arquivos, comportamento padrão, comportamento filtrado e entrada inválida. Anote o nome e a versão da ferramenta em suas notas privadas para reproduzir um problema específico da versão.

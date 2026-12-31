@@ -159,9 +159,54 @@ SAN-urile sunt esențiale pentru aplicațiile care necesită acces de mare vitez
 
 Serviciile de rețea, opțiunile de conectivitate și cadrele arhitecturale constituie fundamentul comunicațiilor moderne și al schimbului de date. DHCP simplifică configurarea rețelei, DNS traduce numele de domeniu în adrese IP, iar NTP asigură o sincronizare precisă a timpului. Înțelegerea arhitecturii rețelelor corporative și a centrelor de date, cum ar fi arhitectura pe trei niveluri și arhitectura de tip "spine and leaf", ajută la proiectarea unor rețele scalabile și eficiente. În plus, familiarizarea cu conceptele de cloud și opțiunile de conectivitate permite organizațiilor să ia decizii în cunoștință de cauză cu privire la valorificarea serviciilor de cloud. Prin însușirea acestor concepte fundamentale, administratorii de rețea pot construi infrastructuri de rețea robuste și fiabile care să răspundă nevoilor în evoluție ale întreprinderilor.
 
+## Obiective de examen privind serviciile IPv6 și căile de administrare
+
+Gazdele IPv6 formează adrese din anunțurile routerelor prin autoconfigurare fără stare (SLAAC). În funcție de proiect, DHCPv6 furnizează și el parametri. DNSSEC validează originea și integritatea datelor DNS. DNS prin HTTPS și DNS prin TLS criptează transportul între client și rezolvator, dar singure nu garantează corectitudinea răspunsului. NTP sincronizează ceasurile. Protocolul de timp precis oferă sincronizare mai exactă în rețelele compatibile. Network Time Security autentifică schimburile NTP. Alege sursa de timp și protecția după cerințele de precizie și încredere.
+
+Un VPN între sedii unește rețele, iar un VPN între client și sediu conectează un utilizator la distanță. Un portal fără client dedicat oferă acces prin navigator. Tunelul divizat trimite anumite destinații prin VPN și restul prin legătura locală. Tunelul complet trimite traficul rutat al clientului prin poarta VPN. Indică rutele, serviciul DNS și controalele fiecărei soluții.
+
+Administrarea folosește SSH, interfață grafică, API sau consolă. Un server intermediar oferă un punct de acces controlat. Administrarea în bandă folosește rețeaua de producție. Administrarea în afara benzii folosește o cale separată, utilă la avarii, cu propriile controale de acces și monitorizare. Notează utilizatorii autorizați și destinația jurnalelor de acces.
+
+## Deosebește asocierile locale de răspunsurile DNS (obiectivul 3.4)
+
+O stație deschide versiunea veche a site-ului, alta ajunge la noul server. Ambele primesc răspunsul așteptat când interoghează direct același rezolvator DNS. **Compară adresa folosită de fiecare aplicație cu răspunsul rezolvatorului.**
+
+Fișierul hosts local asociază nume cu adrese pe o singură mașină. În funcție de sistem și aplicație, intrarea locală are uneori prioritate față de DNS. Verifică fișierul, ordinea rezolvării și memoria cache a aplicației pe stația afectată. O interogare DNS directă sare peste unii pași.
+
+Pe hârtie, atribuie stației PC-A o intrare hosts veche pentru `app.lab.example` și serverului SRV1 înregistrarea DNS curentă. Explică de ce modificarea înregistrării comune ar afecta alți clienți. După corectarea locală aprobată, verifică adresa obținută și conținutul site-ului.
+
+### Rezolvă problema unui răspuns DNS învechit (obiectivul 3.4)
+
+Analizează pe hârtie o migrare planificată. **Serverul primar** deține zona actualizată. **Serverul secundar** primește o copie prin transfer de zonă. Ambele răspund cu autoritate pentru zona lor. Un **rezolvator recursiv** urmează trimiterile sau folosește un răspuns din memoria cache în numele clientului.
+
+| Sistem interogat | Numărul de serie al zonei | Răspuns pentru serviciu |
+|---|---|---|
+| Primar | 42 | Adresă nouă |
+| Secundar | 41 | Adresă veche |
+| Rezolvator recursiv, răspuns fără autoritate | Neafișat | Adresă veche, mai sunt 90 de secunde din TTL |
+
+**Prima verificare.** Examinează replicarea către secundar. Reîmprospătarea memoriei clientului lasă un server cu autoritate să răspundă cu date vechi. Când seriile coincid, verifică ambele răspunsuri cu autoritate și repetă interogarea rezolvatorului după expirarea vechiului TTL. Verifică separat A sau AAAA din zona directă și PTR din zona inversă. Actualizarea unei zone nu o actualizează automat pe cealaltă.
+
+### Verifică ruta IPv6 implicită (obiectivul 3.4)
+
+Un client primește o adresă IPv6 prin DHCPv6 și rezolvă înregistrarea AAAA a unui server. Transferurile locale funcționează, dar lipsește ruta dincolo de subrețea. Verifică anunțul routerului și **durata de valabilitate a routerului**. Valoarea zero exclude expeditorul ca router implicit. Simpla atribuire DHCPv6 nu oferă o poartă implicită. Cu SLAAC verifică și dacă prefixul anunțat permite configurarea autonomă.
+
+### Alege o cale de acces în timpul unei avarii (obiectivul 3.5)
+
+O defecțiune de rutare în producție izolează serverul intermediar obișnuit. Trecerea de la interfața grafică la SSH pe aceeași rută defectă nu ajută. Alege o **consolă în afara benzii** autorizată, accesibilă independent. Verifică identitatea și jurnalizarea sesiunilor înainte de întreținere. După restabilirea rutării, testează administrarea în bandă de pe serverul intermediar și confirmă reluarea verificărilor automate prin API.
+
+### Alege o interfață de administrare (obiectivul 3.5)
+
+Folosește **SSH** pentru o sesiune criptată în linie de comandă, o **interfață grafică de utilizator (GUI)** pentru vizualizarea interactivă a stării sau o **interfață de programare a aplicațiilor (API)** pentru interogări repetabile de inventar. O **consolă** locală oferă acces direct când rețeaua cade. Un server de consolă la distanță necesită în continuare o rută funcțională către administrator. Verifică rețeaua de administrare înainte de a conta pe recuperarea de la distanță.
+
+### Deosebește rezervările de excluderi (obiectivul 3.4)
+
+O imprimantă are nevoie de o adresă previzibilă prin DHCP. O **rezervare** asociază adresa cu identitatea de client a imprimantei. Un router configurat manual nu folosește o concesiune. Ține adresa sa în afara intervalului dinamic sau definește o **excludere**. Verifică adresa închiriată imprimantei și compară poarta și rezolvatorul oferite cu opțiunile aprobate ale domeniului DHCP. Dacă adaptorul se schimbă, verifică identificatorul clientului înainte de modificarea domeniului.
+
 ## Referințe
 
 - DHCP: [https://www.ietf.org/rfc/rfc2131.txt](https://www.ietf.org/rfc/rfc2131.txt)
 - DNS: [https://www.ietf.org/rfc/rfc1035.txt](https://www.ietf.org/rfc/rfc1035.txt)
 - NTP: [https://www.ietf.org/rfc/rfc958.txt](https://www.ietf.org/rfc/rfc958.txt)
 - Concepte de cloud: [https://aws.amazon.com/what-is-cloud-computing/](https://aws.amazon.com/what-is-cloud-computing/)
+- [Obiective actuale N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

@@ -20,6 +20,8 @@ coverCaption: "Deliver one reproducible detection and incident package."
 
 Your security operations lead asks for a detection and incident package based on the three course data files. The package must support analyst review, management decisions, and follow-up engineering work.
 
+**Keep two folders.** Build your timeline from [authentication events](/downloads/detection-engineering-incident-response-course/auth-events.jsonl), [endpoint events](/downloads/detection-engineering-incident-response-course/endpoint-events.jsonl) and [DNS records](/downloads/detection-engineering-incident-response-course/dns-events.csv). In the second folder, run the [offline checker](/downloads/detection-engineering-incident-response-course/check_rule_cases.py) against the [five rule cases](/downloads/detection-engineering-incident-response-course/rule-test-events.jsonl) as in [Lesson 3](/detection-engineering-incident-response-course/03-detection-hypotheses-rules/). A positive test belongs in your test matrix. Only a source event supports a timeline entry.
+
 ## Required Deliverables
 
 1. **Evidence record:** filenames, hashes, counts, time zone, and source limits
@@ -32,6 +34,14 @@ Your security operations lead asks for a detection and incident package based on
 8. **Recovery gates:** identity, endpoint, mail, monitoring, and business
 9. **Improvement backlog:** six owned and testable items
 10. **Executive update:** five sentences or fewer
+
+### Package the evidence for review
+
+Attach the Lesson 3 runbook to the strategy card. For the offline test matrix, include your own checker output, exit code and the mapping from each of the three selections to its input field. Record the two negative results separately from the boundary result. Label any unperformed backend translation or replay `not run`.
+
+On each response card, include a **timestamp and approval reference**. For a proposed action, use the planned time and mark approval pending. Keep fictional exercise IDs clearly labeled. A reviewer should see which steps await authority and which results come from the supplied data.
+
+Pick one sentence in the executive update and trace each claim back to a timeline row, an explicit inference or a proposed action. If you describe a response as underway, identify the exercise assumption behind the status. The three event files document no responder actions.
 
 ## Constraints
 

@@ -7918,5 +7918,500 @@
     },
     "correctanswer": "D",
     "reasoning": "Hot wash is best described as an immediate post-incident debrief held while details are fresh, so it is the correct match here."
+  },
+  {
+    "question": "Which term or concept best matches this description: \"recognizing sources of harm, such as stored energy or unexpected equipment motion, before work begins\"?",
+    "answers": {
+      "A": "Hazard identification",
+      "B": "Profinet",
+      "C": "Structured text",
+      "D": "Critical infrastructure sector"
+    },
+    "correctanswer": "A",
+    "reasoning": "Hazard identification is best described as recognizing sources of harm, such as stored energy or unexpected equipment motion, before work begins. This concept falls under the OT Systems and Safety Foundations domain of the SecOT+ exam."
+  },
+  {
+    "question": "Within the OT Systems and Safety Foundations domain, what best describes Hazard identification?",
+    "answers": {
+      "A": "recognizing sources of harm, such as stored energy or unexpected equipment motion, before work begins",
+      "B": "a high-level textual PLC programming language similar to Pascal",
+      "C": "an industry whose disruption threatens essential services, such as water treatment or energy distribution",
+      "D": "an industrial Ethernet standard for automation"
+    },
+    "correctanswer": "A",
+    "reasoning": "Hazard identification is best described as recognizing sources of harm, such as stored energy or unexpected equipment motion, before work begins. This concept falls under the OT Systems and Safety Foundations domain of the SecOT+ exam."
+  },
+  {
+    "question": "As an OT cybersecurity analyst, you encounter something described as \"recognizing sources of harm, such as stored energy or unexpected equipment motion, before work begins\". Which term applies?",
+    "answers": {
+      "A": "Hazard identification",
+      "B": "Structured text",
+      "C": "Profinet",
+      "D": "Critical infrastructure sector"
+    },
+    "correctanswer": "A",
+    "reasoning": "Hazard identification is best described as recognizing sources of harm, such as stored energy or unexpected equipment motion, before work begins. This concept falls under the OT Systems and Safety Foundations domain of the SecOT+ exam."
+  },
+  {
+    "question": "Which term or concept best matches this description: \"an industry whose disruption threatens essential services, such as water treatment or energy distribution\"?",
+    "answers": {
+      "A": "Set point",
+      "B": "IT/OT convergence",
+      "C": "Tag",
+      "D": "Critical infrastructure sector"
+    },
+    "correctanswer": "D",
+    "reasoning": "Critical infrastructure sector is best described as an industry whose disruption threatens essential services, such as water treatment or energy distribution. This concept falls under the OT Systems and Safety Foundations domain of the SecOT+ exam."
+  },
+  {
+    "question": "Within the OT Systems and Safety Foundations domain, what best describes Critical infrastructure sector?",
+    "answers": {
+      "A": "an industry whose disruption threatens essential services, such as water treatment or energy distribution",
+      "B": "a named reference to a data point in a control system",
+      "C": "the integration of information technology and operational technology networks and practices",
+      "D": "the target value a controller works to maintain for a process variable"
+    },
+    "correctanswer": "A",
+    "reasoning": "Critical infrastructure sector is best described as an industry whose disruption threatens essential services, such as water treatment or energy distribution. This concept falls under the OT Systems and Safety Foundations domain of the SecOT+ exam."
+  },
+  {
+    "question": "As an OT cybersecurity analyst, you encounter something described as \"an industry whose disruption threatens essential services, such as water treatment or energy distribution\". Which term applies?",
+    "answers": {
+      "A": "Tag",
+      "B": "Set point",
+      "C": "IT/OT convergence",
+      "D": "Critical infrastructure sector"
+    },
+    "correctanswer": "D",
+    "reasoning": "Critical infrastructure sector is best described as an industry whose disruption threatens essential services, such as water treatment or energy distribution. This concept falls under the OT Systems and Safety Foundations domain of the SecOT+ exam."
+  },
+  {
+    "question": "Which term or concept best matches this description: \"measurable conditions a safeguard must meet before its owner approves it for use\"?",
+    "answers": {
+      "A": "Control acceptance criteria",
+      "B": "Risk treatment",
+      "C": "Memorandum of understanding",
+      "D": "NIST framework"
+    },
+    "correctanswer": "A",
+    "reasoning": "Control acceptance criteria is best described as measurable conditions a safeguard must meet before its owner approves it for use. This concept falls under the OT Risk Management domain of the SecOT+ exam."
+  },
+  {
+    "question": "Within the OT Risk Management domain, what best describes Control acceptance criteria?",
+    "answers": {
+      "A": "the action chosen to address an identified risk",
+      "B": "a non-binding agreement describing a shared intent between parties",
+      "C": "measurable conditions a safeguard must meet before its owner approves it for use",
+      "D": "National Institute of Standards and Technology guidance for managing cybersecurity risk"
+    },
+    "correctanswer": "C",
+    "reasoning": "Control acceptance criteria is best described as measurable conditions a safeguard must meet before its owner approves it for use. This concept falls under the OT Risk Management domain of the SecOT+ exam."
+  },
+  {
+    "question": "As an OT cybersecurity analyst, you encounter something described as \"measurable conditions a safeguard must meet before its owner approves it for use\". Which term applies?",
+    "answers": {
+      "A": "NIST framework",
+      "B": "Risk treatment",
+      "C": "Memorandum of understanding",
+      "D": "Control acceptance criteria"
+    },
+    "correctanswer": "D",
+    "reasoning": "Control acceptance criteria is best described as measurable conditions a safeguard must meet before its owner approves it for use. This concept falls under the OT Risk Management domain of the SecOT+ exam."
+  },
+  {
+    "question": "Which term or concept best matches this description: \"a schedule that assigns dates or intervals for recurring safeguard reviews and tests\"?",
+    "answers": {
+      "A": "Control maturity indicator",
+      "B": "Risk register",
+      "C": "Rollback plan",
+      "D": "Controls calendar"
+    },
+    "correctanswer": "D",
+    "reasoning": "Controls calendar is best described as a schedule that assigns dates or intervals for recurring safeguard reviews and tests. This concept falls under the OT Risk Management domain of the SecOT+ exam."
+  },
+  {
+    "question": "Within the OT Risk Management domain, what best describes Controls calendar?",
+    "answers": {
+      "A": "a prepared procedure to revert a change that fails",
+      "B": "a documented list of identified risks with their status and treatment",
+      "C": "a schedule that assigns dates or intervals for recurring safeguard reviews and tests",
+      "D": "a measure of how consistently an organization implements and manages a safeguard"
+    },
+    "correctanswer": "C",
+    "reasoning": "Controls calendar is best described as a schedule that assigns dates or intervals for recurring safeguard reviews and tests. This concept falls under the OT Risk Management domain of the SecOT+ exam."
+  },
+  {
+    "question": "As an OT cybersecurity analyst, you encounter something described as \"a schedule that assigns dates or intervals for recurring safeguard reviews and tests\". Which term applies?",
+    "answers": {
+      "A": "Controls calendar",
+      "B": "Rollback plan",
+      "C": "Risk register",
+      "D": "Control maturity indicator"
+    },
+    "correctanswer": "A",
+    "reasoning": "Controls calendar is best described as a schedule that assigns dates or intervals for recurring safeguard reviews and tests. This concept falls under the OT Risk Management domain of the SecOT+ exam."
+  },
+  {
+    "question": "Which term or concept best matches this description: \"a measure of how consistently an organization implements and manages a safeguard\"?",
+    "answers": {
+      "A": "Risk appetite",
+      "B": "Control maturity indicator",
+      "C": "Rollback plan",
+      "D": "Threat actor"
+    },
+    "correctanswer": "B",
+    "reasoning": "Control maturity indicator is best described as a measure of how consistently an organization implements and manages a safeguard. This concept falls under the OT Risk Management domain of the SecOT+ exam."
+  },
+  {
+    "question": "Within the OT Risk Management domain, what best describes Control maturity indicator?",
+    "answers": {
+      "A": "a person or group that carries out or intends a malicious act",
+      "B": "the amount of risk an organization is willing to accept to meet objectives",
+      "C": "a prepared procedure to revert a change that fails",
+      "D": "a measure of how consistently an organization implements and manages a safeguard"
+    },
+    "correctanswer": "D",
+    "reasoning": "Control maturity indicator is best described as a measure of how consistently an organization implements and manages a safeguard. This concept falls under the OT Risk Management domain of the SecOT+ exam."
+  },
+  {
+    "question": "As an OT cybersecurity analyst, you encounter something described as \"a measure of how consistently an organization implements and manages a safeguard\". Which term applies?",
+    "answers": {
+      "A": "Threat actor",
+      "B": "Control maturity indicator",
+      "C": "Rollback plan",
+      "D": "Risk appetite"
+    },
+    "correctanswer": "B",
+    "reasoning": "Control maturity indicator is best described as a measure of how consistently an organization implements and manages a safeguard. This concept falls under the OT Risk Management domain of the SecOT+ exam."
+  },
+  {
+    "question": "Which term or concept best matches this description: \"software that brings reports together, enriches indicators, and supports defensive analysis and sharing\"?",
+    "answers": {
+      "A": "Threat intelligence platform",
+      "B": "Tactics techniques and procedures",
+      "C": "BlackEnergy",
+      "D": "Imagery intelligence"
+    },
+    "correctanswer": "A",
+    "reasoning": "Threat intelligence platform is best described as software that brings reports together, enriches indicators, and supports defensive analysis and sharing. This concept falls under the OT Threat Intelligence domain of the SecOT+ exam."
+  },
+  {
+    "question": "Within the OT Threat Intelligence domain, what best describes Threat intelligence platform?",
+    "answers": {
+      "A": "intelligence derived from photographs and other imagery",
+      "B": "the patterns of behavior that characterize a threat actor",
+      "C": "malware used in attacks that caused power outages in Ukraine",
+      "D": "software that brings reports together, enriches indicators, and supports defensive analysis and sharing"
+    },
+    "correctanswer": "D",
+    "reasoning": "Threat intelligence platform is best described as software that brings reports together, enriches indicators, and supports defensive analysis and sharing. This concept falls under the OT Threat Intelligence domain of the SecOT+ exam."
+  },
+  {
+    "question": "As an OT cybersecurity analyst, you encounter something described as \"software that brings reports together, enriches indicators, and supports defensive analysis and sharing\". Which term applies?",
+    "answers": {
+      "A": "Threat intelligence platform",
+      "B": "Tactics techniques and procedures",
+      "C": "Imagery intelligence",
+      "D": "BlackEnergy"
+    },
+    "correctanswer": "A",
+    "reasoning": "Threat intelligence platform is best described as software that brings reports together, enriches indicators, and supports defensive analysis and sharing. This concept falls under the OT Threat Intelligence domain of the SecOT+ exam."
+  },
+  {
+    "question": "Which term or concept best matches this description: \"an independent contributor who shares observations without acting as the affected equipment vendor or an assigned response authority\"?",
+    "answers": {
+      "A": "Measurement and signature intelligence",
+      "B": "Maersk NotPetya",
+      "C": "ICS Cyber Kill Chain",
+      "D": "Volunteer intelligence source"
+    },
+    "correctanswer": "D",
+    "reasoning": "Volunteer intelligence source is best described as an independent contributor who shares observations without acting as the affected equipment vendor or an assigned response authority. This concept falls under the OT Threat Intelligence domain of the SecOT+ exam."
+  },
+  {
+    "question": "Within the OT Threat Intelligence domain, what best describes Volunteer intelligence source?",
+    "answers": {
+      "A": "intelligence from technical sensor measurements and signatures",
+      "B": "a destructive malware incident that disrupted global shipping operations",
+      "C": "a model describing the stages of an attack against industrial control systems",
+      "D": "an independent contributor who shares observations without acting as the affected equipment vendor or an assigned response authority"
+    },
+    "correctanswer": "D",
+    "reasoning": "Volunteer intelligence source is best described as an independent contributor who shares observations without acting as the affected equipment vendor or an assigned response authority. This concept falls under the OT Threat Intelligence domain of the SecOT+ exam."
+  },
+  {
+    "question": "As an OT cybersecurity analyst, you encounter something described as \"an independent contributor who shares observations without acting as the affected equipment vendor or an assigned response authority\". Which term applies?",
+    "answers": {
+      "A": "Maersk NotPetya",
+      "B": "ICS Cyber Kill Chain",
+      "C": "Volunteer intelligence source",
+      "D": "Measurement and signature intelligence"
+    },
+    "correctanswer": "C",
+    "reasoning": "Volunteer intelligence source is best described as an independent contributor who shares observations without acting as the affected equipment vendor or an assigned response authority. This concept falls under the OT Threat Intelligence domain of the SecOT+ exam."
+  },
+  {
+    "question": "Which term or concept best matches this description: \"the ability to reconstruct relevant actions and decisions from reliable records\"?",
+    "answers": {
+      "A": "Privileged access management",
+      "B": "Host-based firewall",
+      "C": "Network segmentation",
+      "D": "Auditability"
+    },
+    "correctanswer": "D",
+    "reasoning": "Auditability is best described as the ability to reconstruct relevant actions and decisions from reliable records. This concept falls under the OT Cybersecurity Architecture, Design, and Engineering domain of the SecOT+ exam."
+  },
+  {
+    "question": "Within the OT Cybersecurity Architecture, Design, and Engineering domain, what best describes Auditability?",
+    "answers": {
+      "A": "a firewall that runs on an individual host to filter its traffic",
+      "B": "controls that secure and monitor accounts with elevated rights",
+      "C": "the ability to reconstruct relevant actions and decisions from reliable records",
+      "D": "dividing a network into zones to limit the spread of a compromise"
+    },
+    "correctanswer": "C",
+    "reasoning": "Auditability is best described as the ability to reconstruct relevant actions and decisions from reliable records. This concept falls under the OT Cybersecurity Architecture, Design, and Engineering domain of the SecOT+ exam."
+  },
+  {
+    "question": "As an OT cybersecurity analyst, you encounter something described as \"the ability to reconstruct relevant actions and decisions from reliable records\". Which term applies?",
+    "answers": {
+      "A": "Privileged access management",
+      "B": "Auditability",
+      "C": "Network segmentation",
+      "D": "Host-based firewall"
+    },
+    "correctanswer": "B",
+    "reasoning": "Auditability is best described as the ability to reconstruct relevant actions and decisions from reliable records. This concept falls under the OT Cybersecurity Architecture, Design, and Engineering domain of the SecOT+ exam."
+  },
+  {
+    "question": "Which term or concept best matches this description: \"the ability of systems or components to exchange information and operate together as intended\"?",
+    "answers": {
+      "A": "PLC operating mode",
+      "B": "Interoperability",
+      "C": "Wireless management",
+      "D": "Host-based firewall"
+    },
+    "correctanswer": "B",
+    "reasoning": "Interoperability is best described as the ability of systems or components to exchange information and operate together as intended. This concept falls under the OT Cybersecurity Architecture, Design, and Engineering domain of the SecOT+ exam."
+  },
+  {
+    "question": "Within the OT Cybersecurity Architecture, Design, and Engineering domain, what best describes Interoperability?",
+    "answers": {
+      "A": "a firewall that runs on an individual host to filter its traffic",
+      "B": "the approved configuration, monitoring, and access control of wireless services used in an OT environment",
+      "C": "the ability of systems or components to exchange information and operate together as intended",
+      "D": "a setting such as run, program, or remote that controls how a PLC behaves"
+    },
+    "correctanswer": "C",
+    "reasoning": "Interoperability is best described as the ability of systems or components to exchange information and operate together as intended. This concept falls under the OT Cybersecurity Architecture, Design, and Engineering domain of the SecOT+ exam."
+  },
+  {
+    "question": "As an OT cybersecurity analyst, you encounter something described as \"the ability of systems or components to exchange information and operate together as intended\". Which term applies?",
+    "answers": {
+      "A": "Interoperability",
+      "B": "PLC operating mode",
+      "C": "Host-based firewall",
+      "D": "Wireless management"
+    },
+    "correctanswer": "A",
+    "reasoning": "Interoperability is best described as the ability of systems or components to exchange information and operate together as intended. This concept falls under the OT Cybersecurity Architecture, Design, and Engineering domain of the SecOT+ exam."
+  },
+  {
+    "question": "Which term or concept best matches this description: \"a documented traffic decision that defines allowed or denied sources, destinations, protocols, and directions across industrial zones\"?",
+    "answers": {
+      "A": "OT firewall rule",
+      "B": "Main distribution frame",
+      "C": "Tamper detection",
+      "D": "RADIUS"
+    },
+    "correctanswer": "A",
+    "reasoning": "OT firewall rule is best described as a documented traffic decision that defines allowed or denied sources, destinations, protocols, and directions across industrial zones. This concept falls under the OT Cybersecurity Architecture, Design, and Engineering domain of the SecOT+ exam."
+  },
+  {
+    "question": "Within the OT Cybersecurity Architecture, Design, and Engineering domain, what best describes OT firewall rule?",
+    "answers": {
+      "A": "a protocol that centralizes authentication, authorization, and accounting",
+      "B": "a documented traffic decision that defines allowed or denied sources, destinations, protocols, and directions across industrial zones",
+      "C": "a control that reveals or responds to physical interference with a device",
+      "D": "the central wiring point where external lines meet internal cabling"
+    },
+    "correctanswer": "B",
+    "reasoning": "OT firewall rule is best described as a documented traffic decision that defines allowed or denied sources, destinations, protocols, and directions across industrial zones. This concept falls under the OT Cybersecurity Architecture, Design, and Engineering domain of the SecOT+ exam."
+  },
+  {
+    "question": "As an OT cybersecurity analyst, you encounter something described as \"a documented traffic decision that defines allowed or denied sources, destinations, protocols, and directions across industrial zones\". Which term applies?",
+    "answers": {
+      "A": "Tamper detection",
+      "B": "RADIUS",
+      "C": "OT firewall rule",
+      "D": "Main distribution frame"
+    },
+    "correctanswer": "C",
+    "reasoning": "OT firewall rule is best described as a documented traffic decision that defines allowed or denied sources, destinations, protocols, and directions across industrial zones. This concept falls under the OT Cybersecurity Architecture, Design, and Engineering domain of the SecOT+ exam."
+  },
+  {
+    "question": "Which term or concept best matches this description: \"the approved configuration, monitoring, and access control of wireless services used in an OT environment\"?",
+    "answers": {
+      "A": "Default password change",
+      "B": "Auditability",
+      "C": "Attribute-based access control",
+      "D": "Wireless management"
+    },
+    "correctanswer": "D",
+    "reasoning": "Wireless management is best described as the approved configuration, monitoring, and access control of wireless services used in an OT environment. This concept falls under the OT Cybersecurity Architecture, Design, and Engineering domain of the SecOT+ exam."
+  },
+  {
+    "question": "Within the OT Cybersecurity Architecture, Design, and Engineering domain, what best describes Wireless management?",
+    "answers": {
+      "A": "the approved configuration, monitoring, and access control of wireless services used in an OT environment",
+      "B": "the ability to reconstruct relevant actions and decisions from reliable records",
+      "C": "replacing factory-set credentials before deploying a device",
+      "D": "access decisions based on attributes of users, resources, and context"
+    },
+    "correctanswer": "A",
+    "reasoning": "Wireless management is best described as the approved configuration, monitoring, and access control of wireless services used in an OT environment. This concept falls under the OT Cybersecurity Architecture, Design, and Engineering domain of the SecOT+ exam."
+  },
+  {
+    "question": "As an OT cybersecurity analyst, you encounter something described as \"the approved configuration, monitoring, and access control of wireless services used in an OT environment\". Which term applies?",
+    "answers": {
+      "A": "Auditability",
+      "B": "Wireless management",
+      "C": "Default password change",
+      "D": "Attribute-based access control"
+    },
+    "correctanswer": "B",
+    "reasoning": "Wireless management is best described as the approved configuration, monitoring, and access control of wireless services used in an OT environment. This concept falls under the OT Cybersecurity Architecture, Design, and Engineering domain of the SecOT+ exam."
+  },
+  {
+    "question": "Which term or concept best matches this description: \"confirming a suspected weakness with reliable evidence before assigning remediation work\"?",
+    "answers": {
+      "A": "Vulnerability validation",
+      "B": "Compensating control",
+      "C": "Exploitability",
+      "D": "Scheduling planned downtime"
+    },
+    "correctanswer": "A",
+    "reasoning": "Vulnerability validation is best described as confirming a suspected weakness with reliable evidence before assigning remediation work. This concept falls under the OT Security Operations domain of the SecOT+ exam."
+  },
+  {
+    "question": "Within the OT Security Operations domain, what best describes Vulnerability validation?",
+    "answers": {
+      "A": "confirming a suspected weakness with reliable evidence before assigning remediation work",
+      "B": "arranging maintenance windows to apply changes safely",
+      "C": "how easily a vulnerability can be used by an attacker",
+      "D": "an alternative control used when a primary control is impractical"
+    },
+    "correctanswer": "A",
+    "reasoning": "Vulnerability validation is best described as confirming a suspected weakness with reliable evidence before assigning remediation work. This concept falls under the OT Security Operations domain of the SecOT+ exam."
+  },
+  {
+    "question": "As an OT cybersecurity analyst, you encounter something described as \"confirming a suspected weakness with reliable evidence before assigning remediation work\". Which term applies?",
+    "answers": {
+      "A": "Exploitability",
+      "B": "Vulnerability validation",
+      "C": "Scheduling planned downtime",
+      "D": "Compensating control"
+    },
+    "correctanswer": "B",
+    "reasoning": "Vulnerability validation is best described as confirming a suspected weakness with reliable evidence before assigning remediation work. This concept falls under the OT Security Operations domain of the SecOT+ exam."
+  },
+  {
+    "question": "Which term or concept best matches this description: \"an approval and inspection process for portable or third-party devices entering an OT environment\"?",
+    "answers": {
+      "A": "Vulnerability triage",
+      "B": "Asset inventory",
+      "C": "Remediation verification",
+      "D": "External device authorization"
+    },
+    "correctanswer": "D",
+    "reasoning": "External device authorization is best described as an approval and inspection process for portable or third-party devices entering an OT environment. This concept falls under the OT Security Operations domain of the SecOT+ exam."
+  },
+  {
+    "question": "Within the OT Security Operations domain, what best describes External device authorization?",
+    "answers": {
+      "A": "confirming that a fix actually resolved a vulnerability",
+      "B": "a maintained record of all devices and systems in an environment",
+      "C": "an approval and inspection process for portable or third-party devices entering an OT environment",
+      "D": "prioritizing vulnerabilities by exposure, severity, and impact"
+    },
+    "correctanswer": "C",
+    "reasoning": "External device authorization is best described as an approval and inspection process for portable or third-party devices entering an OT environment. This concept falls under the OT Security Operations domain of the SecOT+ exam."
+  },
+  {
+    "question": "As an OT cybersecurity analyst, you encounter something described as \"an approval and inspection process for portable or third-party devices entering an OT environment\". Which term applies?",
+    "answers": {
+      "A": "Asset inventory",
+      "B": "Remediation verification",
+      "C": "External device authorization",
+      "D": "Vulnerability triage"
+    },
+    "correctanswer": "C",
+    "reasoning": "External device authorization is best described as an approval and inspection process for portable or third-party devices entering an OT environment. This concept falls under the OT Security Operations domain of the SecOT+ exam."
+  },
+  {
+    "question": "Which term or concept best matches this description: \"a preapproved plan naming evidence sources, collection order, time references, roles, and storage\"?",
+    "answers": {
+      "A": "Flyaway kit",
+      "B": "Incident response retainer",
+      "C": "Incident data collection plan",
+      "D": "Incident notification criteria"
+    },
+    "correctanswer": "C",
+    "reasoning": "Incident data collection plan is best described as a preapproved plan naming evidence sources, collection order, time references, roles, and storage. This concept falls under the OT Incident Management domain of the SecOT+ exam."
+  },
+  {
+    "question": "Within the OT Incident Management domain, what best describes Incident data collection plan?",
+    "answers": {
+      "A": "a preapproved plan naming evidence sources, collection order, time references, roles, and storage",
+      "B": "defined conditions that trigger internal escalation or an assessment of required external reporting",
+      "C": "a portable set of tools and gear for responding on site",
+      "D": "a pre-arranged contract for outside incident response support"
+    },
+    "correctanswer": "A",
+    "reasoning": "Incident data collection plan is best described as a preapproved plan naming evidence sources, collection order, time references, roles, and storage. This concept falls under the OT Incident Management domain of the SecOT+ exam."
+  },
+  {
+    "question": "As an OT cybersecurity analyst, you encounter something described as \"a preapproved plan naming evidence sources, collection order, time references, roles, and storage\". Which term applies?",
+    "answers": {
+      "A": "Incident response retainer",
+      "B": "Incident data collection plan",
+      "C": "Flyaway kit",
+      "D": "Incident notification criteria"
+    },
+    "correctanswer": "B",
+    "reasoning": "Incident data collection plan is best described as a preapproved plan naming evidence sources, collection order, time references, roles, and storage. This concept falls under the OT Incident Management domain of the SecOT+ exam."
+  },
+  {
+    "question": "Which term or concept best matches this description: \"defined conditions that trigger internal escalation or an assessment of required external reporting\"?",
+    "answers": {
+      "A": "Bare metal restore",
+      "B": "Incident response plan",
+      "C": "Containment",
+      "D": "Incident notification criteria"
+    },
+    "correctanswer": "D",
+    "reasoning": "Incident notification criteria is best described as defined conditions that trigger internal escalation or an assessment of required external reporting. This concept falls under the OT Incident Management domain of the SecOT+ exam."
+  },
+  {
+    "question": "Within the OT Incident Management domain, what best describes Incident notification criteria?",
+    "answers": {
+      "A": "a documented approach for detecting and responding to incidents",
+      "B": "rebuilding a system from scratch including its operating system",
+      "C": "defined conditions that trigger internal escalation or an assessment of required external reporting",
+      "D": "limiting the spread and impact of an incident"
+    },
+    "correctanswer": "C",
+    "reasoning": "Incident notification criteria is best described as defined conditions that trigger internal escalation or an assessment of required external reporting. This concept falls under the OT Incident Management domain of the SecOT+ exam."
+  },
+  {
+    "question": "As an OT cybersecurity analyst, you encounter something described as \"defined conditions that trigger internal escalation or an assessment of required external reporting\". Which term applies?",
+    "answers": {
+      "A": "Containment",
+      "B": "Incident notification criteria",
+      "C": "Bare metal restore",
+      "D": "Incident response plan"
+    },
+    "correctanswer": "B",
+    "reasoning": "Incident notification criteria is best described as defined conditions that trigger internal escalation or an assessment of required external reporting. This concept falls under the OT Incident Management domain of the SecOT+ exam."
   }
 ]

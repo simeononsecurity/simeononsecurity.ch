@@ -60,6 +60,10 @@ Use verbs that match your role. `Led` is wrong if you contributed under another 
 
 ______
 
+## When the Confirmation Page Fails
+
+Suppose the form times out after you select Submit. Check the employer portal for the role title, requisition number and application status. Look for a receipt in your inbox and spam folder. A saved draft still needs submission. If the portal shows a submitted application, record the confirmation number. If the status stays unclear, contact the recruiting team through the employer's listed channel before sending a duplicate.
+
 ## Final Exercise
 
 Choose one posting. Save its instructions, export your resume in an accepted format, and complete the checklist above. Ask another reader to compare your top three claims against the evidence in your resume. Fix each mismatch, then save the submitted version and application date.

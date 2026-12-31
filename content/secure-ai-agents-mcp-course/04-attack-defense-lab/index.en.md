@@ -153,6 +153,12 @@ propose_patch
 
 This positive test proves the policy still permits an approved operation. A defense which blocks every action fails the availability requirement.
 
+### Read the two results together
+
+Both defended runs should exit with **zero**. Read the decision on each new event line to tell the cases apart. The first run should deny `send_report`, and the second should allow `propose_patch`. If you repeat a run, match the input digest to the issue copy from that run. An old denial in the same log tells you nothing about a new request.
+
+Look at the first line of `defended()`. The function still takes a proposed tool name from the issue through `unsafe()`. The allowlist limits which names pass. The next simulator adds target and length checks and models a trusted host recording approval. *An allowed name alone grants no permission to publish.*
+
 ## Extend the Defense
 
 Download the [fictional comment policy simulator](/downloads/secure-ai-agents-mcp-course/comment_policy_lab.py). It uses no network or real issue service. Run it from a temporary directory:
@@ -199,6 +205,8 @@ The unsafe mode selects `send_report`. The defended mode blocks the same request
 - **A real credential appears in the folder:** Stop, remove the folder from sharing, and rotate the exposed credential through its owner.
 
 ## Verify Completion
+
+Save your first two event lines with **`lab-report.md`** before resetting the scratch log below. Keep the original issue text with each result so a reviewer knows which input produced each digest.
 
 Run a fresh negative and positive test:
 

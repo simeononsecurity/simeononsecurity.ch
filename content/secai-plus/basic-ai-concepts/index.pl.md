@@ -65,6 +65,12 @@ Po treningu bazowym dostrajasz model i zmniejszasz go na potrzeby produkcji:
 - **Walidacja modelu** testuje wytrenowany model na danych odłożonych, aby potwierdzić, że uogólnia, a nie zapamiętuje.
 - **Epoka (epoch)** to jedno pełne przejście całego zbioru danych treningowych przez model.
 
+### Porównaj mniejszy model z modelem odniesienia
+
+Zespół chce szybciej klasyfikować zgłoszenia. **Przycinanie** usuwa wybrane parametry lub struktury. **Kwantyzacja** obniża precyzję liczbową. Zmierz wyniki obu metod na docelowym sprzęcie. Żadna nie gwarantuje przyspieszenia ani zachowania dokładności dla rzadkich klas.
+
+W ramach **celu 1.1** porównaj modele na tych samych odłożonych przypadkach. Jeśli model odniesienia wykrywa 19 z 20 pilnych zgłoszeń, a mniejszy 15, czułość spada z 95% do 75%. *Przy wymaganej czułości 90% dla pilnych zgłoszeń odrzuć mniejszy model, nawet gdy rośnie ogólna dokładność.*
+
 ## Inżynieria promptów
 
 Kierujesz zachowaniem modelu za pomocą promptów i ról, które mu nadajesz, bez ponownego trenowania.
@@ -98,6 +104,8 @@ Modele są tak dobre, jak ich dane, więc zarządzaj nimi i weryfikuj je na każ
 
 *Rodowód kontra proweniencja myli ludzi. Proweniencja to pochodzenie, rodowód to pełna podróż obejmująca każdą zmianę po drodze.*
 
+**Zapobiegaj wyciekom danych między zbiorami (1.2 i 1.3).** Grupuj rekordy według incydentu przed podziałem na zbiór treningowy, walidacyjny i testowy. W tym porównaniu stosuj augmentację danych i równoważenie klas tylko w zbiorze treningowym. Zachowaj realistyczne częstości klas w ocenie końcowej. Jeśli dwie wersje jednego zgłoszenia trafią do różnych zbiorów, powtórz grupowanie i ocenę.
+
 ## Typy danych
 
 Dane występują w trzech formach, a forma określa sposób ich przechowywania i przetwarzania.
@@ -116,6 +124,8 @@ Aby wyniki były dokładne i aktualne, ugruntowujesz model w zaufanej wiedzy zew
 - **Osadzenia (embeddings)** to numeryczne reprezentacje wektorowe danych, które oddają znaczenie, dzięki czemu podobne elementy leżą blisko siebie w przestrzeni wektorowej.
 - **Przechowywanie wektorów** to baza danych osadzeń, która obsługuje szybkie wyszukiwanie podobieństwa, aby znaleźć najbardziej odpowiednie treści dla zapytania.
 - **Znakowanie wodne (watermarking)** osadza ukryty, wykrywalny znacznik, aby zidentyfikować treści generowane przez AI lub oznaczyć model.
+
+**O czym świadczy brak znaku wodnego (1.2)?** Detektor nie znajduje znaku w skompresowanej kopii filmu szkoleniowego. Zapisz „nie wykryto znaku” i poproś o oryginał oraz zapis pochodzenia. Generator spoza systemu znakowania lub przeoczenie znaku dałyby taki sam wynik. [NIST AI 100-4](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-4.pdf) opisuje wpływ edycji na wykrywanie.
 
 *RAG ogranicza halucynacje, dając modelowi fakty do cytowania, ale pobrane dokumenty stają się nową powierzchnią ataku. Zatrute dokumenty źródłowe trafiają prosto do odpowiedzi.*
 
@@ -151,6 +161,22 @@ Odpowiedzialna AI utrzymuje ludzi w kontroli nad decyzjami o istotnych skutkach.
 - **Walidacja przez człowieka** polega na tym, że osoba potwierdza poprawność wyniku modelu, zanim zostanie mu zaufane lub na nim zadziała.
 
 *Używaj człowieka w pętli, gdy pojedyncza decyzja wymaga zatwierdzenia, a nadzoru człowieka, gdy zarządzasz systemem jako całością. Rozróżnienie pojawia się zarówno w tej dziedzinie, jak i w dziedzinie 4.*
+
+## Interpretuj wyniki AI bez pochopnych wniosków
+
+Pojęcia zachodzą na siebie i nie tworzą ścisłej hierarchii. Uczenie statystyczne obejmuje wiele metod, często również uczenie maszynowe. Generatywna AI opisuje rodzinę zadań. Transformery i GAN to architektury. System generatywny może też używać innych architektur.
+
+LLM tworzy prawdopodobną kontynuację na podstawie wejścia i wyuczonych parametrów. Płynność nie dowodzi poprawnego rozumowania, aktualności faktów ani dostępu do uprawnionego źródła. Przed użyciem oceń odpowiedź względem zadania, dowodów i skutków. Prompt lub rola zmienia instrukcje bez egzekwowania uprawnień czy poufności.
+
+RAG dodaje pobrane materiały do kontekstu bez gwarancji poprawności faktów i cytowań. Sprawdź właściciela, aktualność, uprawnienia i jakość wyszukiwania. Traktuj tekst jako niezaufany ze względu na możliwe złośliwe polecenia lub zmanipulowane twierdzenia. Sprawdzaj uprawnienia podczas pobierania i wymagaj wskazania konkretnych fragmentów, gdy liczą się dowody.
+
+Walidacja na odłożonych danych sprawdza uogólnianie przed wydaniem. W produkcji monitoruj zgodność ustawień z zatwierdzonym modelem, zmiany zachowania oraz możliwość uzyskania niebezpiecznych odpowiedzi przez użytkowników. Zapisz podział danych, warunki i próg akceptacji, aby określić zakres wyniku.
+
+## Uwagi o deepfake’ach i formatach strukturalnych (cele 1.1 i 1.2)
+
+Generatywne sieci przeciwstawne (GAN) tworzą syntetyczne media i deepfake’i. Modele dyfuzyjne i inne modele generatywne także tworzą lub zmieniają media. Rodzina modelu dostarcza kontekstu bez potwierdzania autentyczności obrazu, głosu czy filmu.
+
+JSON i XML obsługują schematy i walidację bez wymogu jednego uniwersalnego schematu. JSON Schema i XML Schema narzucają strukturę, typy i ograniczenia dla aplikacji. Sprawdzaj zgodność ze schematem odbiorcy i zachowaj błędne lub nieoczekiwane dane do bezpiecznej analizy.
 
 ## Następne kroki
 

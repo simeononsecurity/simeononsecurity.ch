@@ -100,6 +100,8 @@ Raport: zmienione pliki, polecenia, zaobserwowane wyniki i nierozwiązane kwesti
 
 **Twój rezultat:** zapisz końcowy pakiet zadań i jednozdaniowe wyjaśnienie warunku zatrzymania. Przekaż go agentowi programistycznemu podczas następnej lekcji praktycznej albo samodzielnie podaj oczekiwane wyniki na ścieżce nauki.
 
+**Spróbuj spełnić wymagania pakietu zadania za pomocą błędnego rozwiązania.** Program zwracający 2 dla obu dozwolonych filtrów dałby poprawny wynik dla przykładowych danych. Poproś o drugą próbę z tymczasową listą zawierającą dwa zadania otwarte i jedno ukończone. Oczekuj łącznie 3 zadań, w tym 2 otwartych i 1 ukończonego. Nie zmieniaj dostarczonego przykładu.
+
 ## Sprawdź zrozumienie
 
 1. **Pytanie:** Co sprawia, że pakiet zadań można zweryfikować? **Odpowiedź:** Źródło, dozwolone pliki, obserwowalne kontrole i warunek zatrzymania.

@@ -206,6 +206,8 @@ Not published. No runtime deletion service was tested.
 
 **Keep questions visible until answered.** Resolving a comment without fixing its underlying issue removes a useful signal. Link the amendment or evidence in the reply so another reviewer follows the decision without reading the entire conversation.
 
+**Check the comparison view after an amendment.** Suppose a reviewer requested a rollback sentence and the latest commit adds exactly that sentence. Reopen the full proposal against the protected base. Verify the earlier edits still preserve the exclusions for backups and legal holds. A review of the last commit alone leaves the rest of the proposal unchecked.
+
 ## Browser Completion Check
 
 **Deliver an Issue or PR another maintainer executes without guessing.** It includes a source packet, proposed wording, affected records, exclusions, owner roles, and unresolved questions. After publication, capture read-back and separate it from the original proposal.

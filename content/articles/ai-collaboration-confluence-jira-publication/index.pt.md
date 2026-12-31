@@ -206,6 +206,8 @@ Os rótulos acima são ilustrativos, não evidências de tenant. Seu registro pr
 
 **Decida com base no estado atual e na decisão do responsável.** A conclusão exige aprovações atuais e controles funcionais. A compensação exige analisar a restauração diante das edições intermediárias. Uma recuperação é outra publicação, não uma exceção privilegiada ao processo.
 
+**Diferencie a coincidência do valor da coincidência da alteração.** Quando o tempo de espera termina, quem publica vê 30 dias em REQ-17. O histórico da página mostra que outro editor alterou as exclusões. Deixe a gravação pendente. Compare o texto integral e o histórico de versões com o pacote congelado e envie a diferença ao responsável pelo produto antes de avançar no registro.
+
 ## Verificação da conclusão da publicação
 
 **Entregue um pacote que um revisor independente consiga reconciliar.** Ele deve encontrar a proposta exata analisada, suas bases de origem, as duas análises por função, o resultado de cada gravação, os valores finais e as limitações de execução restantes. Peça que identifique a primeira etapa incompleta após uma interrupção.

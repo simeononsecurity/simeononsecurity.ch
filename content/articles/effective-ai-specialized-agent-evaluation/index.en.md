@@ -90,6 +90,8 @@ This table describes review points, not equivalent security defaults. Record the
 
 **Suppose an MCP connection appears in settings but no tool is reachable.** Return to the [MCP connection states](/articles/effective-ai-mcp-server-setup/). A saved server entry is not evidence of a successful read.
 
+**Rehearse a stop during a backlog.** Suppose a scheduled assistant has three drafts waiting for review when the owner pauses the schedule. List who checks the queue, who holds the drafts and who confirms no pending delivery remains. Leave the pilot paused if nobody owns the queued work.
+
 ## Practice and Check
 
 **Your artifact:** a completed access worksheet and one decision, Reject, Pilot, or Approve a defined use. State one trigger, one permission boundary, one data-flow question, and one way to stop the agent.

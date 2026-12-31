@@ -61,6 +61,20 @@ You lower human-factor risk with layered controls.
 - **MFA** limits damage when credentials are phished, building on [strong password practices](/articles/how-to-create-strong-passwords/).
 - **Verification procedures** confirm requests for money or access through a second channel.
 
+## Verify a payment change independently
+
+A supplier requests a new bank account through an established mailbox. The message passes **DMARC**, which checks domain alignment with an authenticated mail source. A compromised mailbox or a dishonest insider still presents a risk. A lookalike domain might also pass its own checks.
+
+Call the supplier using the number already on file and require a second person to approve the change. **Record the verification outcome** without collecting account secrets. *In a training exercise, use simulated details and measure time to report. Never collect real passwords.*
+
+## Respond to identity theft and profile impersonation
+
+Preserve the impersonating profile URL, timestamps, messages, and screenshots with context. Report through the platform's independent official channel and notify affected account owners using a known contact method. Secure recovery email and phone accounts, revoke unrecognized sessions, and warn contacts without repeating private information. A platform report is not proof the account was removed; track the outcome and escalate through the approved path.
+
+## Investigate a trusted account without assuming intent
+
+An employee’s account exports records outside their assigned duties. Compare the approved role, session history, managed device logs and recent work requests. An insider incident might involve intentional misuse, accidental disclosure, or an external party using a trusted account. Limit affected access through the incident process and give the assigned investigator the evidence needed to distinguish these possibilities.
+
 ## Next Steps
 
 Move into network disruption attacks in [Denial-of-Service](/ceh/denial-of-service/). Revisit traffic interception in [Sniffing](/ceh/sniffing/). Return to the [Certified Ethical Hacker (CEH v13) Course](/ceh-start/).

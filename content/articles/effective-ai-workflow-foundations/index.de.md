@@ -108,6 +108,8 @@ Sachliche Änderung: Beginn von 18 Uhr auf 19 Uhr korrigiert.
 
 **Delegieren Sie keine unklare Aufgabe.** Jeder zusätzliche Mitarbeiter braucht eine klar begrenzte Frage und eine Möglichkeit, sein Ergebnis zu prüfen. Spätere Lektionen zeigen, wann parallele Arbeit ihren Aufwand wert ist.
 
+**Testen Sie einen Entwurf mit einer zusätzlichen Zusage.** Angenommen, die korrigierte E-Mail enthält den Satz „Einlass ist um 18:45 Uhr.“ Der Zeitplan bestätigt den Beginn um 19 Uhr, nennt aber keine Einlasszeit. Markieren Sie die Prüfung der übrigen Fakten als nicht bestanden. Streichen Sie die unbelegte Zusage aus dem Entwurf und bewerten Sie die E-Mail erneut.
+
 ## Üben und prüfen
 
 **Ihr Artefakt:** Speichern Sie ein Aufgabenpaket für eine harmlose Aufgabe, die Sie kontrollieren. Nennen Sie gewünschte Ausgabe, eine maßgebliche Quelle, zwei Vorgaben und eine Abschlussprüfung. Führen Sie es einmal im gewählten Chattool aus.

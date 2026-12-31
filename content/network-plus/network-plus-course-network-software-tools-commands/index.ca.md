@@ -106,6 +106,10 @@ A més de les eines de línia de comandes esmentades anteriorment, els administr
 | **show config** | La comanda show config s'utilitza per veure la configuració d'un dispositiu de xarxa. Mostra la configuració activa, incloent configuracions d'interfícies, protocols de ruteig, llistes de control d'accés (ACL) i altres configuracions específiques del dispositiu. Els administradors de xarxa utilitzen sovint aquesta comanda per verificar configuracions i resoldre problemes relacionats amb la configuració. |
 | **show route** | La comanda show route mostra la taula de rutes d'un dispositiu de xarxa. Mostra les rutes que el dispositiu ha après i els routers següents associats. Els administradors de xarxa confien en aquesta comanda per verificar la informació de ruteig, resoldre problemes de ruteig i assegurar un encaminament correcte dels paquets. |
 
+**Configuració (5.5).** A la taula, `show config` depèn de la plataforma. Al Cisco IOS, `show running-config` mostra la configuració activa i `show startup-config` la desada per a l’arrencada. Una diferència explica per què un canvi es pot perdre en reiniciar.
+
+**Commutador (5.5).** L’examen indica `show mac-address-table`. Molts commutadors Cisco fan servir `show mac address-table`. Compara l’adreça MAC apresa, la VLAN i el port amb l’assignació del port d’accés a `show vlan`. Si l’estació ha de ser a la VLAN 30 però totes dues vistes situen el port a la VLAN 20, revisa l’assignació abans de canviar els paràmetres IP de l’estació.
+
 ______
 
 ## Consideracions en l'ús d'eines i comandes de programari de xarxa
@@ -145,3 +149,29 @@ Les eines de programari de xarxa i les utilitats de línia de comandes tenen un 
 - [Tftpd32](https://tftpd32.jounin.net/)
 - [SolarWinds TFTP Server](https://www.solarwinds.com/free-tools/free-tftp-server)
 - [Objectius de l'examen CompTIA Network+](https://www.comptia.org/certifications/network)
+- [Objectius vigents de CompTIA Network+ N10-009, versió 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
+## Comparar protocols de descobriment de veïns (objectiu 5.5)
+
+LLDP és el protocol de descobriment de capa d’enllaç de l’IEEE, independent del fabricant. CDP és el protocol de descobriment propietari de Cisco. Un cop actius, tots dos anuncien als veïns la identitat, el port i les capacitats del dispositiu. Tria un protocol compatible amb els dos extrems, comprova la correspondència dels ports i aplica la política abans d’activar el descobriment en segments no fiables.
+
+## Interpretar dades d’alimentació i de resolució d’adreces (objectiu 5.5)
+
+**Alimentació.** Als commutadors PoE compatibles, la família `show power` mostra dades d’alimentació. A Cisco Catalyst, `show power inline` indica la potència total disponible, el consum i l’estat dels ports. Dels 120 W ja n’hi ha 110 W d’assignats. Un punt d’accés nou demana 15 W, és a dir, 5 W més que els 10 W restants. Comprova el límit del port i el motiu del rebuig abans de sospitar del cable.
+
+**Veïns.** En un encaminador compatible, usa `show arp` per comparar cada adreça IPv4 amb la física i la interfície local. Després d’accedir a SRV1 per R1, PC-A hauria de conèixer la MAC de la passarel·la local. R1 resol l’adreça del servidor a la VLAN de servidors connectada directament. L’absència d’una entrada abans del trànsit diu poc. Repeteix la comprovació després d’un intent de connexió autoritzat.
+
+Si el simulador no admet PoE, practica amb aquestes xifres. Distingeix el càlcul de les dades observades al dispositiu.
+
+### Triar proves davant d’una fallada unidireccional (objectiu 5.5)
+
+El gràfic mostra peticions sense respostes. El responsable del servei confirma transaccions correctes. Comprova el punt d’observació abans de concloure que es perden paquets.
+
+| Pregunta | Prova adient |
+|---|---|
+| El monitor ha registrat tots dos sentits? | Compara els ports d’origen i els sentits de duplicació del commutador amb el camí documentat. Una destinació saturada perd còpies encara que el trànsit de producció arribi bé. |
+| Hi ha una còpia dedicada del trànsit de l’enllaç? | Un punt d’accés de prova (TAP) copia el trànsit per analitzar-lo. Alguns separen els sentits en sortides diferents. Comprova les dues entrades al registre de monitoratge autoritzat. |
+| El cable arriba a la presa prevista? | Un generador de tons i una sonda identifiquen el tram. Un comprovador verifica el mapa de fils. Cap d’aquests instruments detecta interferències de ràdio. |
+| El canal sense fil està ocupat? | Un analitzador Wi-Fi mostra les xarxes properes, els canals i els nivells de senyal. Compara les dades amb els comptadors de temps d’ocupació del medi del punt d’accés. Una prova de velocitat mesura el cabal al camí triat. |
+
+**Decisió.** A l’exemple, el monitor només ha registrat el sentit de les peticions. Documenta el buit de monitoratge i compara una mostra bidireccional autoritzada amb la mateixa transacció al registre de l’aplicació. Desa només les dades autoritzades.

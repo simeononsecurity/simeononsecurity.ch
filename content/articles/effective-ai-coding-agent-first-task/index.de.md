@@ -233,6 +233,8 @@ if __name__ == "__main__":
 
 **Bewahre eine bearbeitete Kopie mit erfolgreichen Filtertests** für die Kontext- und Ergebnisprüfungslektionen auf. Wenn du mit dieser Antwortvorlage einen Fehler behoben hast, verwende für diese Lektionen die neue Kopie mit erfolgreichen Filtertests. Bewahre die Differenz und das Testprotokoll außerhalb des Labors auf. Setze das Startprojekt vor der Delegationslektion zurück oder verwirf einen fehlgeschlagenen Versuch, wenn du sauber neu beginnen musst.
 
+**Erkenne vertauschte Filter.** Kopiere nur die ersten drei Einträge der mitgelieferten Liste in eine separate temporäre JSON-Datei. Die Aufgaben mit den IDs 1 und 3 sind erledigt. Die Aufgabe mit der ID 2 ist offen. Erstelle den Bericht für diese Datei mit jedem Filter einzeln. Erwarte 1 offene und 2 erledigte Aufgaben. Vertauschte Ergebnisse zeigen einen Fehler, den die ursprünglich gleichen Anzahlen verdeckt haben.
+
 ## Übe und prüfe
 
 **Dein Ergebnis:** eine Labordifferenz und ein vierzeiliger Prüfvermerk zu Dateiumfang, Standardverhalten, Filterverhalten und ungültiger Eingabe. Notiere Werkzeugname und Version in deinen privaten Aufzeichnungen, um ein versionsspezifisches Problem zu reproduzieren.

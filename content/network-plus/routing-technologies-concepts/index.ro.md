@@ -113,4 +113,32 @@ ______
 
 Prin stăpânirea **tehnologiilor și conceptelor de rutare**, administratorii de rețea pot construi **rețele robuste și eficiente** care să satisfacă cerințele conectivității moderne.
 
+## Obiective de examen privind alegerea rutei și redundanța porților de acces
+
+La redirecționare câștigă cel mai lung prefix care corespunde destinației. Pentru același prefix, distanța administrativă sau preferința alege sursa. Metrica și politica protocolului respectiv departajează rutele acelei surse. Nu compara direct metrici din protocoale diferite. Ruta implicită se aplică numai în lipsa unei potriviri mai specifice.
+
+N10-009 enumeră BGP, EIGRP și OSPF pentru rutarea dinamică. EIGRP este un protocol avansat cu vector de distanță, numit uneori hibrid. Nu construiește harta topologică completă specifică OSPF. RIP și RIPng servesc drept comparație și lipsesc din obiectivele actuale. RIPv2 transportă rute IPv4, iar RIPng este versiunea separată pentru IPv6.
+
+Translatarea adreselor de rețea (NAT) modifică adrese la granița rețelei. Translatarea porturilor (PAT) folosește și porturile de transport pentru ca mai multe gazde interne să împartă o adresă externă. Un protocol de redundanță la primul salt (FHRP) permite mai multor porți să prezinte o adresă IP virtuală (VIP). Subinterfețele gestionează mai multe rețele logice etichetate printr-o interfață fizică a routerului. În laborator, notează dispozitivul pentru fiecare funcție, sensul translatării, poarta clientului și traficul după defectarea unei porți. Configurația de bază Packet Tracer cu un router nu arată comutarea. Folosește datele furnizate.
+
+Separă materia obligatorie de exemplele suplimentare folosind [obiectivele oficiale N10-009](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4).
+- [Obiective actuale N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
+### Interpretează datele de redirecționare și comutare (obiectivul 2.1)
+
+Cu ruta implicită și `192.0.2.0/24` instalate, pachetul spre `192.0.2.40` urmează /24 datorită **lungimii prefixului**. La construirea tabelei, distanța administrativă departajează sursele aceluiași prefix. O distanță mai mică pe ruta implicită nu înlocuiește /24.
+
+**Verifică translatarea.** Doi clienți interni contactează același serviciu la distanță de pe porturi sursă cu număr identic. PAT le atribuie aceeași adresă externă și porturi sursă traduse diferite. Mapările inverse livrează fiecare răspuns clientului corespunzător. NAT statică 1:1 rezervă o adresă tradusă pentru fiecare adresă internă. Configurația de bază nu include un serviciu extern dincolo de R2. Analizează datele pe hârtie.
+
+Folosește această înregistrare fictivă **FHRP** pentru verificare. Cele două porți există numai în exercițiul pe hârtie.
+
+| Observație | Înainte de întreținere | În timpul întreținerii |
+|---|---|---|
+| Poarta A | Activă | Deconectată |
+| Poarta B | În așteptare | Activă |
+| Poarta clientului | VIP comun | Același VIP |
+| Cererea clientului către serviciul la distanță | Reușită | Timp expirat |
+
+**Decizie.** Rolurile s-au schimbat conform planului, dar serviciul nu a revenit. Verifică ruta din amonte a porții B și calea de întoarcere. Păstrează VIP pe client și repetă cererea după remediere.
+
 ______

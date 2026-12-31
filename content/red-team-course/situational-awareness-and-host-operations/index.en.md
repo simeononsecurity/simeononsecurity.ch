@@ -204,6 +204,10 @@ Supported next action:
 
 **Review the record** by handing it to another reader. They should identify what is known, which facts are time-sensitive, and what remains untested. Avoid turning a snapshot into a permanent description of the host.
 
+## Reconcile a clock difference
+
+A workstation clock runs ninety seconds ahead of the reference clock. A workstation event stamped 10:02:00 corresponds to 10:00:30 on the reference clock if the offset stayed constant. **Preserve the original timestamp** and record the adjustment in a separate field. If the offset changed during collection, flag uncertain ordering for nearby events.
+
 ## Check Your Understanding
 
 1. **Identity:** why is a hostname insufficient in some environments?

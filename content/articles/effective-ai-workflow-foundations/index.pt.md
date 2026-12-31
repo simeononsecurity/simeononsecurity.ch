@@ -108,6 +108,8 @@ Alteração factual: hora de início corrigida de 18:00 para 19:00.
 
 **Não delegue uma tarefa pouco clara.** Cada colaborador adicional precisa de uma pergunta delimitada e de uma forma de verificar o resultado. As próximas lições mostram quando o trabalho paralelo compensa.
 
+**Teste um rascunho com uma promessa a mais.** Suponha que o e-mail corrigido diga “As portas abrem às 18h45”. A programação confirma o início às 19h, mas não informa o horário de abertura. Marque a verificação dos demais dados como reprovada. Remova a promessa sem fundamento do rascunho e avalie o e-mail novamente.
+
 ## Pratique e verifique
 
 **O seu artefacto:** guarde um pacote de tarefa para uma atividade inofensiva que controla. Inclua o resultado pretendido, uma fonte autorizada, dois limites e um critério de conclusão. Execute-o uma vez na ferramenta de chat escolhida.

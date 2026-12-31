@@ -206,6 +206,8 @@ Niet gepubliceerd. Er is geen verwijderdienst tijdens uitvoering getest.
 
 **Houd vragen zichtbaar totdat ze zijn beantwoord.** Een commentaar oplossen zonder het onderliggende probleem te herstellen verwijdert een nuttig signaal. Link de wijziging of het bewijs in het antwoord, zodat een andere reviewer de beslissing kan volgen zonder het hele gesprek te lezen.
 
+**Open de vergelijking na een aanpassing opnieuw.** Stel dat de laatste commit alleen de gevraagde zin over terugdraaien toevoegt. Vergelijk het hele voorstel opnieuw met de beschermde basistak. Controleer of eerdere wijzigingen de uitzonderingen voor reservekopieën en wettelijke bewaarplichten behouden. Wie alleen de laatste commit bekijkt, laat de rest ongecontroleerd.
+
 ## Browserbijdrage voltooien
 
 **Lever een Issue of PR die een andere maintainer zonder giswerk kan uitvoeren.** Het pakket bevat bronpakket, voorgestelde tekst, betrokken records, uitsluitingen, rollen van eigenaren en onopgeloste vragen. Leg na publicatie het teruglezen vast en houd het gescheiden van het oorspronkelijke voorstel.

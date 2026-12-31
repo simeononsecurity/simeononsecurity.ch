@@ -100,6 +100,8 @@ Compte rendu : fichiers modifiés, commandes, résultats observés et points non
 
 **Votre livrable :** enregistrez votre dossier final et une explication d’une ligne sur une condition d’arrêt. Transmettez-le à un agent de programmation dans la prochaine leçon pratique ou répondez aux résultats attendus sur le parcours d’étude.
 
+**Essayez de respecter le dossier avec une solution erronée.** Un programme qui renvoie 2 pour chacun des deux filtres acceptés donnerait le résultat attendu sur l’exemple. Demandez un second contrôle avec une liste temporaire de deux tâches ouvertes et une terminée. Attendez-vous à 3 tâches au total, 2 ouvertes et 1 terminée. Laissez l’exemple fourni intact.
+
 ## Vérifier votre compréhension
 
 1. **Question :** Qu’est-ce qui rend un dossier de tâche vérifiable ? **Réponse :** Une source, les fichiers autorisés, des vérifications observables et une condition d’arrêt.

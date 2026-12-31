@@ -52,6 +52,16 @@ You match a discovered version to a known exploit, often through **Metasploit mo
 
 Check a site's response headers with the on-site [security headers tool](/securityheaders/). *A patched server with a clean configuration removes most of these attacks at once.*
 
+## Check which server received the patch
+
+A reverse proxy serves a maintenance page while two **origin servers** handle ordinary requests. The change ticket lists a successful update on one origin. A response header from the proxy gives no reliable evidence about either origin’s installed package.
+
+Compare each node’s **running build** with the approved release and check service health before returning the node to rotation. *Close the ticket only after accounting for both origins and any standby image used to replace them.*
+
+## Classify a web server alert by affected component
+
+An unexpected request path, a server process change and an exposed directory listing show different evidence. Compare reverse proxy logs, the application route and the deployed server configuration. Confirm the affected owner before assigning remediation. Server hardening addresses server configuration and exposed services. Application authorization and safe input handling require separate application fixes.
+
 ## Next Steps
 
 Move up the stack to [Hacking Web Applications](/ceh/hacking-web-applications/). Revisit defense evasion in [Evading IDS, Firewalls, and Honeypots](/ceh/evading-ids-firewalls-honeypots/). Return to the [Certified Ethical Hacker (CEH v13) Course](/ceh-start/).

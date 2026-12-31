@@ -233,6 +233,8 @@ if __name__ == "__main__":
 
 **Bewaar een aangepaste kopie met geslaagde filtertests** voor de lessen over context en resultaatcontrole. Heb je dit volledige voorbeeld als herstel gebruikt, bewaar dan de nieuwe kopie met geslaagde filtertests voor die lessen. Bewaar de diff en het testverslag buiten het lab. Herstel het startproject vóór de delegatieles of verwijder een mislukte poging om schoon opnieuw te beginnen.
 
+**Spoor verwisselde filters op.** Kopieer alleen de eerste drie vermeldingen van de meegeleverde lijst naar een apart tijdelijk JSON-bestand. De taken met ID 1 en 3 zijn voltooid. De taak met ID 2 staat open. Maak voor elk filter een rapport op basis van dit bestand. Verwacht 1 openstaande taak en 2 voltooide taken. Omgekeerde uitkomsten wijzen op een fout die door de gelijke aantallen in het oorspronkelijke voorbeeld verborgen bleef.
+
 ## Oefen en controleer
 
 **Je resultaat:** een labdiff en een beoordelingsnotitie van vier regels over de bestandsomvang, het standaardgedrag, het filtergedrag en ongeldige invoer. Noteer de toolnaam en versie privé, zodat je een versiespecifiek probleem kunt reproduceren.

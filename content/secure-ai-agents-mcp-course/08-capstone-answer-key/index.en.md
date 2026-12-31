@@ -44,4 +44,6 @@ Use the rubric on the [capstone prompt](/secure-ai-agents-mcp-course/06-capstone
 - [ ] Authority, approval, and attack test have no zero scores
 - [ ] Production evidence gaps have owners and follow-up checks
 
+In the correction record, pair each validation result with the exact identity, operation and approval state used for the check. Compare the local denial record with the recorded tool result before treating the test as evidence of enforcement. Assign a reviewer and follow-up date to each unverified production condition.
+
 Return to the [Secure AI Agents and MCP Course](/secure-ai-agents-mcp-course-start/) after you record corrections and the final score.

@@ -1,6 +1,7 @@
 ---
 title: "CompTIA SecAI+ (CY0-001)"
 date: 2025-01-01
+lastmod: 2026-12-30
 toc: true
 draft: false
 description: "Master AI governance, risk, and compliance for the CompTIA SecAI+ CY0-001 exam. Learn AI governance structures, AI roles, responsible AI principles, AI-specific risks, shadow AI, and frameworks like the EU AI Act, OECD, ISO, and NIST AI RMF."
@@ -109,6 +110,29 @@ You decide what AI the organization trusts, where its data goes, and who is allo
 - **Data sovereignty** is the principle that data is governed by the laws of the country where it physically resides.
 
 *Sensitive data governance and the private-versus-public model choice work together. Confidential data belongs in a private or sanctioned model, never pasted into a public chatbot that may train on it.*
+
+## Decide whether to approve an external transcription service
+
+**Separate hosting from approval (4.2 and 4.3).** A private deployment sometimes runs on vendor infrastructure. An employee running an unapproved model on a company laptop still creates shadow AI risk, even if no data leaves the device. Check the approved use, data class and account before sharing a recording.
+
+A team wants to transcribe support calls in a dedicated vendor tenant. The contract lists one storage region but leaves support access, backups and model training unspecified. *Which evidence would justify a pilot?*
+
+1. **Governance (4.1).** The business owner defines the purpose. Privacy and security reviewers map the recording, transcript, summary and deletion path. Assign someone to suspend the pilot if the provider changes terms.
+2. **Risk (4.2).** Compare transcription errors across languages and audio conditions using approved sample recordings. Record missed negations separately because a transcript turning “do not cancel” into “cancel” changes the customer's instruction. Require confirmation before account changes.
+3. **Compliance (4.3).** Distinguish storage location, processing location and applicable jurisdiction. Ask about subprocessors, access from other regions, retention, training rights and deletion evidence. Have counsel assess the applicable obligations. Hosting labels alone settle none of those questions.
+
+**Pilot decision.** Use synthetic calls until the data owner approves the documented flow. Keep a dated record of the approved purpose and review the service again before using transcripts for employee evaluation.
+
+**What belongs in the review record (4.3)?** Apply the four functions in the [NIST AI RMF 1.0 Playbook](https://www.nist.gov/itl/ai-risk-management-framework/ai-rmf-playbook) to the pilot.
+
+| Function | Example evidence |
+|---|---|
+| **Govern** | Named owner with authority to suspend transcription |
+| **Map** | Diagram showing who receives recordings and transcripts |
+| **Measure** | Missed negations per 100 test calls for each language |
+| **Manage** | Decision to require manual confirmation and a date to retest |
+
+These records support a **risk review**. A separate legal review determines which duties apply to each proposed use.
 
 ## Next Steps
 

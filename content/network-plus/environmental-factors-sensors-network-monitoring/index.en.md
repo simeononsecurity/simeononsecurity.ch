@@ -105,6 +105,26 @@ By leveraging the knowledge gained from the CompTIA Network+ certification, netw
 5. [Nagios](https://www.nagios.org/)
 
 
+## Exam objective expansion: room, rack, and power planning
+
+The main distribution frame (MDF) is the central cabling distribution point for a site. An intermediate distribution frame (IDF) serves a building area or floor and uplinks toward the MDF. Plan rack depth and unit capacity around equipment, cable bend radius, airflow, and service access. Check whether equipment expects front-to-back or back-to-front airflow and align it with the room's intake and exhaust design. Patch panels organize fixed building cabling and make device changes easier to document.
+
+Estimate connected load before selecting a UPS or power distribution unit (PDU). Check voltage, current, circuit capacity, redundancy, and expected runtime under load. A PDU distributes power to rack equipment. A UPS bridges short interruptions and supports orderly shutdown or generator transfer. Temperature, humidity, and fire suppression limits come from the room and equipment design. Monitor the approved thresholds and alarm path. A sensor alert without an owner and response procedure does not protect availability.
+
+### Accept or reject a rack plan (objective 2.4)
+
+A lockable IDF cabinet has **4U free**. A switch needs 2U, a copper patch panel needs 1U and a fiber distribution panel needs 1U. The copper panel terminates building pairs. The fiber panel protects terminations and organizes optical jumpers. All three units fit by height. Check rail depth, cable clearance and access with the door closed.
+
+The port side faces the cold aisle. Choose **port-side intake** for this airflow plan. A port-side exhaust model sends heat toward neighboring intakes. Confirm the fan and power supply airflow directions agree.
+
+**Power check.** Each of two independent feeds supports an approved 900 W equipment load at the required voltage. Existing equipment draws 680 W and the proposed switch adds up to 260 W including its attached devices. During a feed failure, the surviving feed would carry 940 W. Reject the design by 40 W even if normal operation splits the load evenly. Recheck UPS runtime and circuit limits with facilities staff.
+
+### Check the room before accepting equipment (objective 2.4)
+
+An example power supply accepts **200 to 240 V**. The proposed outlet provides **120 V**. Reject the placement even with spare wattage. Have qualified facilities staff verify the correct supply and distribution path.
+
+Confirm the approved **fire suppression** design covers the room after partition or rack changes. Check inspection records, alarm ownership and evacuation procedures with facilities staff. A temperature alert gives no evidence of suppression coverage. Follow the site emergency plan during a fire alarm.
+
 ## Next Steps
 
 Continue with [Plans, Procedures, and Policies](/network-plus/network-plus-course-plans-procedures-policies/) and return to the [Network+ course](/network-plus-start/).
@@ -134,3 +154,4 @@ Use this no-hardware sample: `09:00 22 C 45% RH 2.1 kW dry`, `10:00 24 C 48% RH 
 ### Primary reference
 
 - [CompTIA Network+ N10-009 exam objectives](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [current N10-009 objectives, version 6.0 PDF](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

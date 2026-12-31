@@ -190,3 +190,4 @@ ARP ਇੰਸਪੈਕਸ਼ਨ ਅਤੇ MAC ਐਡਰੈੱਸ ਫਿਲਟਰ
 - [ਆਰਪਵਾਚ](https://github.com/Arpwatch/arpwatch)
 - [ਵਾਇਰਸ਼ਾਰਕ](https://www.wireshark.org/)
 - [CompTIA ਨੈੱਟਵਰਕ+ ਸਰਟੀਫਿਕੇਸ਼ਨ ਇਮਤਿਹਾਨ](https://www.comptia.org/certifications/network)
+- [CompTIA Network+ N10-009 ਪ੍ਰੀਖਿਆ ਦੇ ਮੌਜੂਦਾ ਉਦੇਸ਼, ਸੰਸਕਰਣ 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

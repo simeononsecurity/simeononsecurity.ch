@@ -158,6 +158,10 @@ whoami /groups
 
 **Create a dependency record** for this scenario or your own lab observation. Include resolver, destination, protocol, account authority, requested operation, result, and the next evidence needed. This record becomes the starting point for the Windows identity module.
 
+## Compare two name resolution records
+
+A client log shows a cached address. The directory team supplies a newer DNS answer for the same name. Record the **query time, resolver, record type and cache lifetime** for each observation. Both answers might reflect a planned service move. Check the change record before reporting a DNS fault or assuming both clients contacted the same server.
+
 ## Self-Check
 
 1. **HTTPS:** Which observations remain available outside the encrypted content?

@@ -68,6 +68,12 @@ destination domain.
 
 The phrase **as of** fixes the statement to a time. Scope changes when new evidence appears.
 
+### Account for the edges of the search
+
+Starting from `E-2003` at 14:00:16 UTC gives a requested window of **13:45:16 through 15:00:16 UTC**. The first supplied event occurs at 13:55:12 and the last at 14:38:55. Record those as the earliest and latest rows in the files. Neither timestamp establishes when collection started or stopped.
+
+At the sample statement's 15:00:00 cutoff, 16 seconds of the requested window still lie ahead. Keep the search open until the window ends and the source owners account for ingestion delay. For the offline exercise, label completeness unknown and explain which collection records would resolve the gap.
+
 ## Practice Steps
 
 1. Start from `E-2003`.

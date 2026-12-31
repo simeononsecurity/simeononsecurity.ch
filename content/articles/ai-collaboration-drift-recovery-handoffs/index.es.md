@@ -185,6 +185,8 @@ No trates este traspaso como aprobación ni como permiso de publicación.
 
 Entrega este inventario a una segunda persona sin el chat anterior. El traspaso solo se aprueba si encuentra por su cuenta los cuatro estados, señala la exclusión de las copias de seguridad, identifica `base-001` como la revisión protegida actual y recomienda un paso de recuperación revisado por el propietario. Márcalo como fallido si hay una revisión incorrecta, una excepción omitida o una reanudación sin fundamento. Registra las referencias a las fuentes y cualquier corrección antes de escribir de nuevo.
 
+**Busca cambios revertidos.** Un revisor anotó 7 días en la revisión 1. El plazo pasó a 30 y volvió a 7. Aunque el valor coincide con la primera lectura, debes cotejar de nuevo la propuesta basada en la revisión 1. Registra la decisión intermedia y pregunta al responsable si la propuesta anterior aún cumple su propósito.
+
 ## Decide si reanudar
 
 | Resultado de la comprobación previa | Decisión de reanudación |

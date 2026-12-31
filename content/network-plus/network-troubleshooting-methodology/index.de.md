@@ -84,3 +84,24 @@ ______
 Die Fehlerbehebung in Netzwerken ist ein systematischer Prozess, der die Identifizierung und Behebung von Problemen in Computernetzwerken umfasst. Durch Befolgung einer genau definierten Methodik können IT-Fachleute Netzwerkprobleme effizient diagnostizieren und beheben, wodurch Ausfallzeiten minimiert und eine optimale Netzwerkleistung gewährleistet wird.
 
 Denken Sie daran, Informationen zu sammeln, Theorien auf der Grundlage des OSI-Modells aufzustellen, diese Theorien zu testen, einen Aktionsplan zu erstellen, Lösungen zu implementieren, die Systemfunktionalität zu überprüfen und den gesamten Prozess zu dokumentieren. Wenn Sie diese Schritte befolgen und die richtigen Tools verwenden, können Sie zu einem kompetenten Netzwerk-Fehlersucher werden.
+
+## Startpunkt für die Fehlersuche wählen (Ziel 5.1)
+
+PC-A öffnet eine Seite auf SRV1 nicht. Fragen Sie nach Änderungen, bestätigen Sie das Symptom und prüfen Sie einfache Ursachen wie lose Kabel oder Tippfehler im Namen. Erfassen Sie unabhängige Fehler getrennt, damit eine Reparatur keinen zweiten Fehler verdeckt.
+
+| Ansatz | Erste Prüfung | Was bestimmt den nächsten Schritt? |
+|---|---|---|
+| **Von unten nach oben** | Prüfen Sie Verbindungszustand und Verkabelung. | Funktioniert die Verbindung, prüfen Sie Zugangs-VLAN und IP-Einstellungen. |
+| **Von oben nach unten** | Lesen Sie den Anwendungsfehler und vergleichen Sie angeforderten und erwarteten Namen. | Ein Namensfehler verweist auf Resolverkonfiguration und Erreichbarkeit des DNS-Dienstes. |
+| **Teilen und eingrenzen** | Testen Sie einen Dienst, der nachweislich Anfragen per IP-Adresse annimmt. | Bei Erfolg prüfen Sie Namensauflösung und Anwendungseinstellungen. Sonst prüfen Sie Gateway, Route und Filterregeln. |
+
+Ein fehlgeschlagener Ping hat mehrere mögliche Ursachen. Prüfen Sie vor der Diagnose einer Wegstörung, ob das Ziel normalerweise ICMP beantwortet.
+
+### Zeitpunkt der Eskalation bestimmen (Ziel 5.1)
+
+Nach einem Arbeitsplatzwechsel melden sich zwei Nutzer. Bei einem leuchtet die Verbindungsanzeige nicht. Der andere erreicht die Anwendung per Adresse, erhält aber einen Namensfehler. Legen Sie getrennte Vorgänge an und stellen Sie beide Symptome möglichst im genehmigten Labor nach.
+
+Beim ersten Fall stellt ein geprüftes Patchkabel die Verbindung wieder her und der Nutzer schließt eine Transaktion ab. Dokumentieren Sie den Tausch, markieren Sie das defekte Kabel und aktualisieren Sie den Kabelplan. Im zweiten Fall antwortet der eingestellte Resolver unerwartet. Fehlt Ihnen die Berechtigung für Zonenänderungen, übergeben Sie an die DNS-Verantwortlichen. Nennen Sie Anfrage, erwarteten Eintrag, erhaltene Antwort, Zeitpunkt und Geschäftsauswirkung. Schließen Sie erst, wenn der Nutzer die ursprüngliche Aufgabe über den Namen erledigt.
+
+
+- [Aktuelle Prüfungsziele für N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

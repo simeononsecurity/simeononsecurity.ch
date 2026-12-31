@@ -106,7 +106,41 @@ Predict the first PC-A packet to its gateway after later setup. PC-A ARPs for `1
 
 Your checkpoint is an address table, the `/27` answer with reasoning, a three-step ARP and MAC-learning prediction, and one observed MAC table or simulation event. Pass when every address has a unique subnet and gateway, and you explain why PC-B needs routing to reach PC-A. If Packet Tracer names interfaces differently, record the names from your own project.
 
+## Place hosts and services across network boundaries (objectives 1.1f, 1.1g, 1.2d, 1.2f, and 1.3b)
+
+An endpoint is a client or device that sends or receives network traffic. A server supplies a service such as DNS, DHCP, file access, or authentication. Place each endpoint and service on a documented subnet and identify its gateway, local path, and external dependencies.
+
+A WAN connects networks across broader geographic or provider boundaries. An on-premises service runs in infrastructure the organization operates at its location. A cloud service runs on a provider platform under a shared responsibility model. Shared media lets multiple devices contend for one transmission channel, while a point-to-point link connects two endpoints directly. Choose the topology and medium that match the path, capacity, and failure domain.
+
+## Derive and verify an IPv6 interface identifier (1.9d and 1.10)
+
+For a 48-bit MAC `00:1A:2B:3C:4D:5E`, modified EUI-64 inserts `FF:FE` between the first and last 24 bits, then flips the universal/local bit in the first octet. `00` becomes `02`, producing interface identifier `021A:2BFF:FE3C:4D5E`. Join it to an authorized `/64` prefix as `2001:db8:10:20:021a:2bff:fe3c:4d5e`. Treat this as a derivation exercise, not a recommendation to expose a hardware-derived identifier on a live network. Modern privacy addressing often uses temporary identifiers.
+
+Verify a host's active adapter and IPv6 path on the operating system in use. On Windows, inspect `ipconfig /all` and `route print -6`. On macOS, inspect `ifconfig` and `netstat -rn -f inet6`. On Linux, inspect `ip -6 addr`, `ip -6 route`, and the configured resolver. Record the active interface, prefix length, default route, and DNS source. A valid address without a route or working name resolution does not establish end-to-end connectivity.
+
 References: [Cisco CCNA v1.1 exam topics](https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301-CCNA-v1.1.pdf) and [RFC 5737 documentation addresses](https://www.rfc-editor.org/rfc/rfc5737).
+
+## Diagnose a slow link (1.3, 1.4 and 1.11)
+
+Compare both ends of a point-to-point Ethernet link with `show interfaces`. Record speed, duplex and the change in error counters during a second sample. Use these fictional readings to choose your next check.
+
+| Evidence | Interpretation and next check |
+|---|---|
+| One end reports half duplex and late collisions. Its peer reports full duplex and rising CRC errors. | Suspect a duplex mismatch. Compare negotiation settings on both ends. Ordinary contention on shared half-duplex Ethernet differs from late collisions on this link. |
+| One end forces 100 Mb/s and the other forces 10 Mb/s. The link stays down. | The speeds disagree. Check supported rates and restore compatible negotiation settings on both ends in a lab copy. |
+| Both ends agree on full duplex. Frame check errors keep rising. | Inspect the cable, connectors and transceivers. Substitute one known-good component and compare fresh counters. |
+
+For a wireless client, **radio frequency (RF)** conditions affect delivery even with a working Ethernet uplink. Two nearby access points on overlapping 2.4 GHz channels interfere with each other. Compare signal strength, retries and channel use before moving one radio to a permitted nonoverlapping 20 MHz channel. Changing the SSID or encryption leaves the channel unchanged.
+
+## Check both address families (1.6, 1.8 and 1.10)
+
+In a separate two-node exercise, connect a PC directly to the example router interface above. Give the PC `192.168.10.2/24` and `2001:db8:acad:10::2/64`. On the router, check `show ip interface brief` for line state and `show ipv6 interface g0/0` for the global address and prefix. Expect an active link and the same /64 on both nodes.
+
+Ping each of the router's two interface addresses from the PC. An IPv4 reply alone leaves IPv6 unverified. If IPv6 fails, compare the first four hextets and prefix lengths before looking for a remote route. Neither local test needs a default route. For a separate client worksheet, compare the active adapter's IPv4 mask and default gateway with its IPv6 prefix and default route. A link-local IPv6 gateway is valid on the correct interface.
+
+## Choose the right isolation boundary (1.12)
+
+Two departments use overlapping private prefixes on one router. Which boundary keeps their routes separate? A **virtual routing and forwarding instance (VRF)** provides an independent forwarding table. Check which VRF owns each interface before interpreting a route lookup. A virtual machine runs its own guest operating system. Containers ordinarily share the host kernel. Neither compute choice alone separates the router's forwarding tables.
 
 ## Next Steps
 

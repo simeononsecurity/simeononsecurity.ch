@@ -108,6 +108,8 @@ Cambio factual: se corrigió la hora de inicio de las 18:00 a las 19:00.
 
 **No delegues una tarea poco clara.** Cada trabajador adicional necesita una pregunta delimitada y una forma de comprobar su resultado. Las lecciones posteriores explican cuándo compensa el trabajo paralelo.
 
+**Prueba un borrador con una promesa de más.** Supón que el correo corregido dice «Las puertas se abren a las 18:45». El programa confirma el inicio a las 19:00, pero no indica la hora de apertura. Marca como fallida la comprobación de los demás datos. Elimina la promesa sin respaldo del borrador y vuelve a puntuar el correo.
+
 ## Practica y comprueba
 
 **Tu artefacto:** guarda un paquete de tarea para una tarea inocua que controles. Incluye el resultado esperado, una fuente autorizada, dos límites y una comprobación de finalización. Ejecútalo una vez en el chat que elijas.

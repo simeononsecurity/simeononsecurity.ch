@@ -77,6 +77,10 @@ Git ha de mostrar un ID de commit nou i després un push correcte a `main`. L'es
 
 **Genera `.github/CODEOWNERS`** localment amb identificadors reals de l'entorn aïllat. Introdueix els identificadors sense el **`@`** inicial. Mantén les identitats dels comptes al teu laboratori privat, no a l'evidència pública de l'exercici.
 
+**Desa les línies de Python per separat.** L'ordre de l'intèrpret següent passa l'script per l'entrada estàndard. Si executes tot el bloc, no queda cap entrada per a la primera pregunta i es produeix un error `EOFError`. Copia només les línies des de `from pathlib import Path` fins a la que acaba en `paths.items()))`, ambdues incloses, en un fitxer nou anomenat `make-owners.py` al directori immediatament superior al del laboratori.
+
+Des de l'arrel del laboratori, comprova si ja existeix **`.github/CODEOWNERS`** abans d'executar **`python3 ../make-owners.py`**. L'script substitueix tot el fitxer. Si ja tens regles de propietat, fes servir un laboratori nou. Introdueix un identificador cada vegada que se't demani i revisa les 12 entrades. Comprova que al costat de `/requirement.json` hi hagi el responsable de producte i al costat de `/runbook.md`, el d'operacions.
+
 ```bash
 python3 - <<'PY'
 from pathlib import Path
@@ -207,6 +211,8 @@ Propostes -> Issues i branques de proposta
 | **L'administrador publica malgrat la regla** | La identitat provada evita el límit | Inspecciona la configuració d'omissió i els permisos |
 
 **Registra el rol i l'acció sense exposar dades del compte** a l'evidència compartida del curs. Conserva els registres natius de l'actor disponibles en privat per al revisor. Captura junts la configuració de la regla, l'operació intentada, la denegació i la revisió protegida resultant.
+
+**Prova una ruta amb dues còpies.** Pregunta al revisor on comprovaria la retenció publicada després de fusionar els canvis. El fitxer `config.json` de l’arrel de la branca protegida dona el valor configurat. La còpia de `baseline/` aporta dades de prova. Si algú en dedueix 7 dies, afegeix al mapa el camí complet de l’origen i la branca.
 
 ## Comprovació de finalització del repositori
 

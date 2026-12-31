@@ -35,6 +35,8 @@ Nie wymyślasz ryzyka AI od zera. Mapujesz swoje zabezpieczenia na publikowane f
 
 Gdy modelujesz zagrożenia systemu AI, mapuj przepływy danych tak samo jak w przypadku każdej aplikacji. Zidentyfikuj granice zaufania wokół modelu, danych treningowych, interfejsu promptów, odbiorców wyników i działań agentów, a następnie zapytaj, co atakujący mógłby zrobić na każdej granicy.
 
+**Wybierz źródło (2.1).** Asystent wsparcia cytuje fragment listy płac. Zacznij od ujawnienia poufnych informacji w [OWASP LLM Top 10](https://genai.owasp.org/llm-top-10/). Ustal, kto zezwolił na pobranie danych. Przy ocenie procesu treningowego skorzystaj z [OWASP Machine Learning Security Top Ten](https://owasp.org/www-project-machine-learning-security-top-10/). Zanotuj wersję, ponieważ OWASP oznacza ten projekt uczenia maszynowego jako roboczy.
+
 ## Kontrole modelu i bramy
 
 Utwardzasz sam model, a następnie umieszczasz przed nim bramę, która sprawdza i ogranicza każde żądanie.
@@ -59,6 +61,20 @@ Utwardzasz sam model, a następnie umieszczasz przed nim bramę, która sprawdza
 Po wdrożeniu zabezpieczeń musisz udowodnić, że działają. **Testowanie i walidacja zabezpieczeń** celowo sonduje model złośliwymi promptami i przypadkami brzegowymi, aby potwierdzić, że zabezpieczenia blokują to, co powinny, i przepuszczają legalne użycie.
 
 *Zabezpieczenie, którego nigdy nie testowałeś, to zabezpieczenie, któremu nie możesz ufać. Przeprowadź testy red team własnego firewalla promptów, zanim zrobi to atakujący.*
+
+### Sprawdź limity bramy (2.2)
+
+Asystent przyjmuje **do dwóch plików tekstowych na żądanie**, każdy do 1 MiB. Brama dopuszcza dziesięć żądań na minutę od każdego nadawcy. Testuj każdą regułę oddzielnie na plikach syntetycznych w nowym oknie czasowym.
+
+| Przykładowe żądanie | Oczekiwany wynik |
+|---|---|
+| **Dwa krótkie pliki tekstowe** | Przechodzi kontrolę |
+| **Trzy krótkie pliki tekstowe** | Odrzucenie ze względu na liczbę |
+| **Plik tekstowy 2 MiB** | Odrzucenie ze względu na rozmiar |
+| **Mały obraz** | Odrzucenie ze względu na modalność |
+| **Jedenaste poprawne żądanie w ciągu minuty** | Odrzucenie ze względu na częstotliwość |
+
+Przy każdym odrzuceniu sprawdź **decyzję bramy** i liczbę wywołań modelu. Oczekuj zera wywołań. Odmowa wygenerowana przez model nadal zużywa moc obliczeniową.
 
 ## Kontrola dostępu dla AI
 
@@ -91,6 +107,8 @@ Zmniejszasz też ryzyko związane z samymi danymi, zanim dotrą do modelu:
 
 *Minimalizacja to najtańsza kontrola. Wrażliwe dane, których nigdy nie zebrałeś, nie mogą wyciec, nie można ich wywnioskować ani ukraść.*
 
+**Sprawdź identyfikatory pośrednie (2.4).** Zgłoszenie pomija nazwisko pracownika, lecz wymienia jedynego kierownika nocnej zmiany w małym oddziale. Współpracownik rozpoznaje autora. Usuń zmianę i oddział, jeśli potrzebujesz tylko kategorii błędu. Oceń pozostałe pola łącznie, zanim uznasz próbkę za anonimową.
+
 ## Monitorowanie i audyt
 
 Obserwujesz system stale, chronisz wytwarzane dowody i audytujesz jego jakość.
@@ -119,6 +137,10 @@ Audytujesz też model pod kątem jakości i zgodności:
 - **Audyt dostępu** przegląda, kto odpytywał model i do jakich danych dotarł.
 
 *Monitorowanie kosztów to kontrola bezpieczeństwa, nie tylko finansowa. Nagły skok wydatków często jest pierwszym widocznym znakiem ataku denial-of-service na model lub wycieku klucza API.*
+
+**Zbadaj skok kosztów (2.5 i 2.6).** Usługa obsługuje 100 żądań na godzinę przed wydaniem i po nim. Średnia odpowiedź rośnie z 200 do 800 tokenów. Łączna liczba rośnie czterokrotnie z 20 000 do 80 000 tokenów na godzinę przy stałej częstotliwości żądań. Zanim podejrzysz nadużycie, porównaj długości według wersji modelu i nadawcy.
+
+Jeśli odpowiedzi wydłużyły się po zmianie szablonu, **przetestuj limit tokenów odpowiedzi** na przykładach. Sprawdź, czy krótsze odpowiedzi zawierają wymagane dowody. Sam limit częstotliwości nie skraca odpowiedzi.
 
 ## Ataki przeciwstawne
 
@@ -187,6 +209,35 @@ Analizując dowody ataku, wybierasz kontrole kompensujące, które bezpośrednio
 | **Ograniczanie szybkości** | Denial-of-service na model, kradzież modelu, wnioskowanie o członkostwie |
 
 *Scenariusze egzaminacyjne podają objawy i proszą o rozwiązanie. Przeczytaj dowody, nazwij atak, a następnie wybierz z tej tabeli kontrolę, która go zatrzymuje. Najlepsza pojedyncza odpowiedź to ta skierowana na konkretną opisaną technikę.*
+
+## Cele egzaminu dotyczące danych w użyciu i priorytetów ryzyka modelu
+
+Chroń dane podczas przetwarzania, przechowywania i przesyłania. Poufne przetwarzanie i bezpieczne enklawy chronią wybrane obciążenia zależnie od platformy i wdrożenia. Zachowaj kontrolę dostępu, zarządzanie kluczami, bezpieczną obsługę wejścia i weryfikację operatora. Opisz dane wejściowe, miejsce przetwarzania, kontrolę nad kluczami i przechowywanie wyników oraz dzienników.
+
+Ustal priorytety według zasobu, dostępnego interfejsu, wrażliwości danych, łatwości wykorzystania, skutków biznesowych i istniejących zabezpieczeń. Ocena CVE pomaga ocenić podatny komponent. Sama nie określa ryzyka ścieżki wstrzyknięcia poleceń, zachowania modelu ani późniejszych szkód biznesowych. Zapisz dowody i niepewność każdej oceny i ponownie sprawdź konkretną ścieżkę po naprawie. Porównaj z [mapą celów CY0-001](/secai-plus-start/) i publiczną dokumentacją bezpieczeństwa platformy.
+
+## Granice zabezpieczeń i jakość dowodów
+
+Zabezpieczenia ograniczają ryzyko bez gwarancji bezpieczeństwa. Filtry i mechanizmy ochronne pomijają czasem ataki pośrednie, wielojęzyczne, zakodowane lub wieloetapowe. Łącz je z minimalnymi uprawnieniami narzędzi, walidacją wyjścia, zatwierdzaniem ważnych działań i testami opartymi na rzeczywistych przepływach danych. Udany test dotyczy tylko danego przypadku i konfiguracji.
+
+Ocena pewności pomaga tylko po kalibracji dla zadania i sprawdzeniu względem znanych wyników. Wysoka wartość nie gwarantuje poprawności. Wiele modeli generatywnych nie podaje wiarygodnego prawdopodobieństwa zgodności z faktami. Przy poważnych skutkach błędu wymagaj niezależnych dowodów lub kontroli człowieka.
+
+Zwykłe wnioskowanie nie oznacza szyfrowania podczas użycia. Przy odpowiednim sprzęcie, obciążeniu, atestacji i wydawaniu kluczy poufne przetwarzanie chroni wybrane procesy przed niektórymi operatorami. Zapisz granicę zaufania i pozostałe narażenie. Przed potwierdzeniem usunięcia sprawdź maskowanie w replikach, pamięciach podręcznych, dziennikach, kopiach zapasowych i zbiorach pochodnych.
+
+## Zbadaj wynik wyszukiwania między zespołami
+
+Asystent cytuje chroniony dokument płacowy w odpowiedzi użytkownikowi pomocy technicznej. *Gdzie zapadła pierwsza błędna decyzja o dostępie?*
+
+| Cel | Kontrola | Oczekiwana decyzja |
+|---|---|---|
+| **2.1 Model zagrożeń** | Prześledź żądanie przez bramę, wyszukiwarkę, model i pamięć podręczną odpowiedzi. | Oznacz zmiany tożsamości lub uprawnień dokumentu. |
+| **2.2 Kontrole systemowe** | Porównaj nową i zapisaną odpowiedź na syntetycznych danych. | Pamięć podręczna musi respektować uprawnienia bieżącego nadawcy. |
+| **2.3 Dostęp** | Porównaj wyniki kontrolera płac i użytkownika pomocy. | Tylko kontroler otrzymuje chroniony fragment. |
+| **2.4 Obsługa danych** | Sprawdź tekst przekazany modelowi. | Usuń niedozwolone fragmenty przed wnioskowaniem nawet przy późniejszym filtrowaniu. |
+| **2.5 Monitorowanie** | Powiąż ID żądania, rolę, ID dokumentu, decyzję i stan pamięci podręcznej. | Umożliw odtworzenie decyzji bez treści płacowych w dziennikach. |
+| **2.6 Reakcja** | Ustal, czy źródłem jest wyszukiwarka czy wspólna pamięć podręczna. | Odizoluj ścieżkę, popraw filtrowanie lub izolację pamięci i po cofnięciu uprawnień powtórz oba testy. |
+
+**Ostrożnie oceń ponowny test.** Po odebraniu kontrolerowi roli płacowej oczekuj odmowy dla obu użytkowników. Użyj innego uprawnionego kontrolera jako kontroli dodatniej, aby odróżnić pełną awarię od udanej naprawy.
 
 ## Następne kroki
 

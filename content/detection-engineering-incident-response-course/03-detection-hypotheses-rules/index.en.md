@@ -69,6 +69,18 @@ level: high
 
 **Status `test` matters.** The rule has not earned production status until telemetry mapping, replay tests, volume review, and analyst handling pass.
 
+### Compare the two event formats
+
+The investigation file and the five rule cases describe processes differently. Check one row from each before counting matches.
+
+| Investigation field in `E-2003` | Rule field | Mapping decision |
+|---|---|---|
+| **`parent`** | `ParentImage` | The source gives a filename. The rule expects a path separator before the filename. |
+| **`process`** | `Image` | The child name has the same limitation. Preserve the observed name and leave the directory unknown. |
+| **`command_line`** | `CommandLine` | Retain the original string and record any truncation by the collector. |
+
+Simply renaming the first two fields leaves the path checks unsatisfied. Use the supplied full-path cases to assess this draft. For a source with filenames alone, document a separate exact-name comparison and validate its results before counting coverage.
+
 ## Build Test Cases
 
 | Test | Event shape | Expected |

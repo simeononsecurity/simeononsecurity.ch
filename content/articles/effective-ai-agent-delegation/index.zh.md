@@ -93,6 +93,8 @@ CLAUDE.md，以维护稳定的共享索引。
 
 **子代理行为因宿主而异。** Codex、Claude Code 和 OpenCode 的上下文继承、工具权限和结果交付方式各不相同。针对已安装产品阅读[Codex 子代理指南](https://learn.chatgpt.com/docs/agent-configuration/subagents)、[Claude Code 子代理指南](https://code.claude.com/docs/en/sub-agents)和[OpenCode 代理指南](https://opencode.ai/docs/agents/)。不要假定工作代理共享主会话的全部上下文，或在隔离工作树中运行。
 
+**解决报告中的矛盾。** 假设受委派的智能体只查阅了公开文档，却报告你的实验环境里有一个可选的指令文件。请在本地核实文件是否存在，并注明这一观察来自你自己的检查。智能体引用的来源只保留在描述产品行为的地方。
+
 ## 练习与检查
 
 **你的产出：**一份简短的文档工作代理报告和一份整合说明。在学习路线中，使用新聊天并将其标记为模拟工作代理。不要声称该路线运行了原生子代理。

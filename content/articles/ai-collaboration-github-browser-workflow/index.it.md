@@ -206,6 +206,8 @@ Non pubblicato. Non è stato testato alcun servizio di eliminazione in esecuzion
 
 **Mantieni visibili le domande finché non ricevono risposta.** Risolvere un commento senza correggere il problema sottostante elimina un segnale utile. Collega la modifica o la prova nella risposta così un altro revisore segue la decisione senza leggere l'intera conversazione.
 
+**Riapri il confronto dopo una correzione.** Supponi che l’ultimo commit aggiunga solo la frase sul ripristino richiesta dal revisore. Confronta di nuovo tutta la proposta con la base protetta. Verifica che le modifiche precedenti mantengano le esclusioni per copie di sicurezza e vincoli legali di conservazione. Esaminare solo l’ultimo commit lascia il resto senza controllo.
+
 ## Controllo di completamento dal browser
 
 **Consegna un'issue o una PR che un altro maintainer può eseguire senza supposizioni.** Deve contenere pacchetto delle fonti, testo proposto, record interessati, esclusioni, ruoli dei responsabili e domande irrisolte. Dopo la pubblicazione, acquisisci la rilettura e separala dalla proposta originale.

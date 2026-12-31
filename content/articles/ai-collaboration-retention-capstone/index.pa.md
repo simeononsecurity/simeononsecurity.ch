@@ -252,6 +252,8 @@ GitHub config.json retention_days ਨੂੰ 7 ਤੋਂ 30 ਕਰਦਾ ਹੈ�
 
 ਹਰ illustrative reference ਨੂੰ observed sandbox artifact ਨਾਲ ਬਦਲੋ। Mixed track ਲਈ ਇਸਦਾ ਆਪਣਾ source versions ਅਤੇ reviews ਵਾਲਾ ਪੂਰਾ package ਦੁਹਰਾਓ। reviewer ਨੂੰ Mixed package ਵਿੱਚ copied GitHub approval ਰੱਦ ਕਰਨੀ ਚਾਹੀਦੀ ਹੈ।
 
+**ਗੁੰਮ ਨਿਰੀਖਣ ਦਾ ਮੁਲਾਂਕਣ ਕਰੋ।** ਮੰਨੋ GitHub ਤੋਂ ਸ਼ੁਰੂ ਹੋਣ ਵਾਲੇ ਰਸਤੇ ਦੇ ਸਾਰੇ ਅੱਠ ਤੇ ਰਲੇਵੇਂ ਵਾਲੇ ਰਸਤੇ ਦੇ ਸੱਤ ਮਾਮਲਿਆਂ ਦੇ ਸਬੂਤ ਹਨ। ਅੱਠਵੇਂ ਵਿੱਚ ਯੋਗਦਾਨੀ ਨੂੰ ਗ਼ਲਤੀ ਦਿਸੀ ਪਰ ਬਾਅਦ ਦਾ ਪੰਨਾ ਸੰਸਕਰਣ ਕਿਸੇ ਨੇ ਨਹੀਂ ਜਾਂਚਿਆ। ਰਲਿਆ ਰਸਤਾ ਅਧੂਰਾ ਰੱਖੋ। ਨਿਰੀਖਕ ਨੂੰ ਪੰਨੇ ਦੇ ਇਤਿਹਾਸ ਵਿੱਚ ਕੋਸ਼ਿਸ਼ ਲੱਭਣ ਜਾਂ ਜਾਂਚੀ ਸ਼ੁਰੂਆਤੀ ਸਥਿਤੀ ਤੋਂ ਮਾਮਲਾ ਦੁਹਰਾਉਣ ਲਈ ਕਹੋ।
+
 ## ਸੀਮਿਤ ਫੈਸਲਾ ਲਿਖੋ
 
 **ਉਪਯੋਗੀ closing decision ਅਗਲੇ pilot ਦਾ ਨਾਮ ਦਿੰਦਾ ਹੈ**, unrestricted rollout ਦਾ ਨਹੀਂ। ਉਦਾਹਰਨ ਲਈ ਉਹੀ roles ਅਤੇ direct lookup route ਵਰਤਦਿਆਂ ਹੋਰ synthetic export setting ਚੁਣੋ, ਜਦਕਿ real data ਅਤੇ automated publication ਨੂੰ scope ਤੋਂ ਬਾਹਰ ਰੱਖੋ।

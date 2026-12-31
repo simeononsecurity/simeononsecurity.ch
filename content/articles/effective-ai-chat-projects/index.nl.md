@@ -144,6 +144,8 @@ De uitleg over Claude en gedeelde projecten volgt de **documentatie van de aanbi
 
 **Controleer vóór het delen van een project** de bestanden, chats, instructies en toegangslijst. Een project is een werkruimte, geen goedkeuringssysteem. Ook een bestand met de naam ‘approved’ vereist voor belangrijk werk een echte eigenaar en revisieregistratie.
 
+**Controleer of versies door elkaar lopen.** Stel dat een antwoord de bestandsmarkering van project A en de zaal van project B noemt. Reken de locatie fout, ook als de markering klopt. Vergelijk beide bronbestanden en noteer welke waarden van het ene project in het andere terechtkwamen. Laat de oorzaak open tot je per project de beschikbare bestanden, instructies en chatgeschiedenis hebt gecontroleerd.
+
 ## Oefenen en controleren
 
 **Je resultaat:** één project met twee synthetische bronbestanden, vijf instructieregels en een korte testnotitie. Leg de waargenomen tijd, plaats, bronnaam, markering en elk verzonnen feit vast. Verwijder het oefenproject na afloop als je het niet nodig hebt.

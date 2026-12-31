@@ -189,6 +189,23 @@ ______
 
 En conclusión, comprender los fundamentos de las redes es crucial para construir y mantener infraestructuras de red fiables y eficientes. El **modelo OSI** proporciona un marco para comprender cómo se transmiten y procesan los datos a través de las diferentes capas de la red. Además, el conocimiento de las **topologías de red** ayuda a diseñar redes que cumplan requisitos específicos de escalabilidad, tolerancia a fallos y rentabilidad. Si nos familiarizamos con los distintos **tipos de red**, los **conceptos de red virtual** y los **enlaces de proveedor**, podremos tomar decisiones fundamentadas a la hora de configurar y gestionar redes.
 
+## Objetivos del examen sobre topología y dirección del tráfico
+
+En un campus de tres niveles, los conmutadores de acceso conectan equipos, los de distribución agregan accesos y aplican políticas y el núcleo ofrece tránsito rápido. Un núcleo colapsado combina distribución y núcleo. En una arquitectura de hojas y espinas, cada hoja conecta con cada espina, lo que facilita prever el tráfico este-oeste entre servidores. El tráfico norte-sur cruza entre el centro de datos y redes externas. Una topología radial concentra el tráfico de sucursales en un nodo central. La malla ofrece varias rutas con más costes de enlaces y gestión. Al interpretar un diagrama, compara dominios de fallo, recorridos y necesidades de crecimiento.
+
+### Seguir una solicitud por el modelo (objetivos 1.1 y 1.6)
+
+PC-A solicita una página a SRV1 por R1. El cableado forma una **estrella** alrededor de cada conmutador de acceso. El enlace independiente de R1 a R2 conecta directamente dos extremos **punto a punto**. La solicitud al servidor local no necesita pasar por R2.
+
+| Capa | Indicios que debes identificar |
+|---|---|
+| Física y enlace de datos | Las señales transportan una trama Ethernet a la dirección MAC de la puerta de enlace. La secuencia de verificación va en la **cola de la trama**. R1 crea otra trama para la red siguiente. |
+| Red y transporte | La IP de destino sigue siendo la de SRV1. TCP usa puertos y números de secuencia. La cabecera UDP contiene puerto de origen, puerto de destino, longitud y suma de comprobación, sin número de secuencia. |
+| Sesión, presentación y aplicación | Continuidad de sesión, codificación de texto y respuesta HTTP ilustran tres funciones distintas. Una conexión TCP operativa no demuestra ninguna por sí sola. |
+
+**Comprueba el diagnóstico.** El navegador recibe una respuesta HTTP de éxito pero muestra caracteres ilegibles. Compara primero la codificación declarada con la real. La capa de presentación OSI describe esta función aunque la aplicación decodifique el texto.
+
 Referencias:
 - [OSI Model - Cisco](https://learningnetwork.cisco.com/s/article/osi-model-reference-chart)
 - [How Does the Internet Work? - Stanford University](https://web.stanford.edu/class/msande91si/www-spr04/readings/week1/InternetWhitepaper.htm)
+- [Objetivos vigentes del N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

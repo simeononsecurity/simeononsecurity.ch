@@ -98,6 +98,12 @@ python3 task_report.py tasks.json --format invalid
 
 **预期行为：**测试通过。两个文本命令都输出 `Total tasks: 4`。JSON 命令返回一个对象，其中 `total` 为 4，`by_status.open` 为 2，`by_status.done` 为 2。无效格式以非零代码退出。测试还会覆盖空输入和缺少字符串类型 `status` 的任务。阅读这些情况的实际错误输出和退出代码。
 
+**直接检查这两种情况。** 参考答案中的测试会捕获程序输出。在实验目录的上一级目录中新建 `empty.json` 和 `missing.json`，分别将 `[]` 和 `[{"id": 1}]` 保存到这两个文件中。保持 `tasks.json` 不变。
+
+1. 在实验根目录运行 **`python3 task_report.py ../empty.json --format json`**。预期退出码为 0，任务总数为 0，`by_status` 为空对象。
+2. 运行 **`python3 task_report.py ../missing.json --format json`**。预期退出码非零，错误消息中应提到 `status`。立即在 POSIX 命令行中用 **`echo $?`** 或在 PowerShell 中用 **`$LASTEXITCODE`** 检查退出码。
+3. 去掉 `--format json` 后重复第二项检查。如果文本模式下计数成功，说明两种格式采用了不同的输入验证规则。
+
 | 检查点 | 通过证据 | 失败后的恢复方法 |
 |---|---|---|
 | **项目简报** | 提醒时间为晚上 7 点 | 更新日程来源 |
@@ -115,6 +121,8 @@ python3 task_report.py tasks.json --format invalid
 **在实验目录外写一份少于 180 词的交接说明。** 包括需求修订版、修改文件、准确的测试命令和结果、文本与 JSON 输出、无效输入检查、使用记录和待办事项。打开新会话，让它指出 JSON 键名并判断功能是否通过。
 
 **预期回答：**新会话指出 `total` 和 `by_status`，引用修订版 1，只报告实际观察到的检查，并标出缺失的检查。
+
+**测试练习中筛选范围之外的状态。** 创建一个临时 JSON 列表，只放入一项状态为 `waiting` 的任务。结课项目按实际出现的每种状态计数，因此预期总数为 1，分类统计中只有 `waiting` 一项，数量为 1。拒绝这种输入就等于把先前筛选器的两个选项强加给另一项要求。请保留原始样例，不做改动。
 
 ## 答案与评分标准
 

@@ -219,6 +219,10 @@ Remaining differences from baseline:
 
 **A completed record** proves more than a single screenshot of Notepad. Another reviewer should reconstruct the sequence and identify the evidence supporting restoration. Keep this record for the cleanup comparison in [Module 15](/red-team-course/persistence-cleanup-and-defense-evasion/).
 
+## Separate restoration from user activity
+
+A reviewer sees a text editor after a fresh logon. The user says they reopened a document manually. **Compare the process start time and launch context** with the logon record. A screenshot alone leaves the launch cause unresolved. Keep the configuration readback and the user’s account of the event as separate evidence.
+
 ## Check Your Understanding
 
 1. **Trigger:** is a reboot without user logon a sufficient Run-entry test?

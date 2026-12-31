@@ -113,4 +113,32 @@ La comprensione delle **tecnologie e dei concetti di routing** è fondamentale p
 
 Padroneggiando le **tecnologie e i concetti di routing**, gli amministratori di rete possono costruire **reti robuste ed efficienti** che soddisfano le esigenze della connettività moderna.
 
+## Obiettivi d’esame sulla scelta delle rotte e la ridondanza dei gateway
+
+Per l’inoltro prevale il prefisso di destinazione corrispondente più lungo. A parità di prefisso, la distanza amministrativa o la preferenza seleziona la fonte. La metrica e le regole del protocollo scelgono fra le rotte della fonte selezionata. Non confrontare metriche di protocolli diversi. La rotta predefinita vale solo in assenza di corrispondenze più specifiche.
+
+N10-009 cita BGP, EIGRP e OSPF per il routing dinamico. EIGRP è un protocollo avanzato a vettore di distanza, talvolta definito ibrido. Non costruisce la mappa topologica completa di OSPF. RIP e RIPng servono da confronto e non figurano negli obiettivi attuali. RIPv2 trasporta rotte IPv4 e RIPng è la versione distinta per IPv6.
+
+La traduzione degli indirizzi (NAT) modifica gli indirizzi al confine della rete. La traduzione delle porte (PAT) usa anche le porte di trasporto per condividere un indirizzo esterno fra più host interni. Un protocollo di ridondanza del primo salto (FHRP) permette a più gateway di presentare un IP virtuale (VIP). Le sottointerfacce gestiscono più reti logiche con tag su una sola interfaccia fisica del router. In laboratorio annota dispositivo per funzione, direzione della traduzione, gateway del client e traffico dopo il guasto di un gateway. La configurazione base di Packet Tracer con un router non mostra la commutazione. Usa i dati forniti.
+
+Distingui le materie obbligatorie dagli esempi integrativi tramite gli [obiettivi ufficiali N10-009](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4).
+- [Obiettivi attuali di N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
+### Leggere i dati di inoltro e commutazione (obiettivo 2.1)
+
+Con la rotta predefinita e `192.0.2.0/24` installate, i pacchetti verso `192.0.2.40` seguono /24 per la **lunghezza del prefisso**. Nella costruzione della tabella, la distanza amministrativa distingue fonti dello stesso prefisso. Una distanza inferiore sulla rotta predefinita non prevale su /24.
+
+**Verifica la traduzione.** Due client interni contattano lo stesso servizio remoto usando lo stesso numero di porta di origine. PAT assegna lo stesso indirizzo esterno con porte di origine tradotte diverse. Le associazioni inverse recapitano ogni risposta al client corretto. La NAT statica 1:1 riserva un indirizzo tradotto per ogni indirizzo interno. Nello scenario base manca un servizio esterno oltre R2. Esamina i dati su carta.
+
+Usa questo registro **FHRP** fittizio per la verifica. I due gateway esistono solo su carta.
+
+| Osservazione | Prima della manutenzione | Durante la manutenzione |
+|---|---|---|
+| Stato del gateway A | Attivo | Fuori servizio |
+| Stato del gateway B | In attesa | Attivo |
+| Gateway del client | VIP condiviso | Stesso VIP |
+| Richiesta del client al servizio remoto | Riuscita | Tempo scaduto |
+
+**Decisione.** I ruoli sono cambiati come previsto, ma il servizio resta fuori uso. Controlla la rotta a monte di B e il percorso di ritorno. Mantieni il VIP sul client e ripeti la richiesta dopo la riparazione.
+
 ______

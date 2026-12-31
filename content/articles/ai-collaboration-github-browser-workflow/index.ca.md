@@ -206,6 +206,8 @@ No s’ha publicat. No s’ha provat cap servei de supressió en temps d’execu
 
 **Mantén les preguntes visibles fins que tinguin resposta.** Resoldre un comentari sense reparar el problema de fons elimina un senyal útil. Enllaça el canvi o l'evidència a la resposta perquè un altre revisor segueixi la decisió sense llegir tota la conversa.
 
+**Revisa la comparació després d’una esmena.** Suposa que l’última confirmació només afegeix la frase de reversió que demanava el revisor. Torna a comparar tota la proposta amb la base protegida. Comprova que els canvis anteriors mantenen les exclusions de còpies de seguretat i retencions legals. Revisar només l’última confirmació deixa la resta sense verificar.
+
 ## Comprovació de finalització del navegador
 
 **Lliura un Issue o PR que un altre mantenidor pugui executar sense endevinar.** Inclou el paquet de fonts, el text proposat, els registres afectats, les exclusions, els rols dels responsables i les preguntes sense resoldre. Després de publicar, captura la lectura posterior i separa-la de la proposta original.

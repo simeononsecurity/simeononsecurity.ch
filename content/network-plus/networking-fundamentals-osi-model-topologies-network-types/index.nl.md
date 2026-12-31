@@ -189,6 +189,23 @@ ______
 
 Tot besluit: inzicht in netwerkfundamenten is cruciaal voor het bouwen en onderhouden van betrouwbare en efficiënte netwerkinfrastructuren. Het **OSI-model** biedt een kader om te begrijpen hoe gegevens over verschillende netwerklagen worden verzonden en verwerkt. Daarnaast helpt kennis van **netwerktopologieën** bij het ontwerpen van netwerken die voldoen aan specifieke eisen voor schaalbaarheid, fouttolerantie en kostenefficiëntie. Door vertrouwd te raken met verschillende **netwerktypes**, **virtuele netwerkconcepten** en **providerlinks** kunnen we weloverwogen beslissingen nemen bij het opzetten en beheren van netwerken.
 
+## Examendoelen voor topologie en verkeersrichting
+
+In een campusnetwerk met drie lagen verbinden toegangsswitches eindapparaten, bundelen distributieswitches de toegang en passen ze beleid toe, en verzorgt de kern snel transport. Een samengevoegde kern combineert distributie en kern. In een blad-ruggengraatstructuur verbindt elk blad met elke ruggengraatswitch. Zo wordt oost-westverkeer tussen servers voorspelbaar. Noord-zuidverkeer loopt tussen het datacentrum en externe netwerken. Een naaf-en-spaakstructuur leidt vestigingsverkeer via een centraal knooppunt. Een maasnetwerk biedt meerdere paden maar verhoogt verbindings- en beheerkosten. Vergelijk in het diagram storingsdomeinen, verkeerspaden en groeibehoeften.
+
+### Een verzoek door de lagen volgen (doelen 1.1 en 1.6)
+
+PC-A vraagt via R1 een pagina op van SRV1. De bekabeling vormt een **ster** rond elke toegangsswitch. De aparte verbinding tussen R1 en R2 koppelt twee eindpunten rechtstreeks in een **punt-tot-puntverbinding**. Het lokale serververzoek hoeft niet over de verbinding naar R2.
+
+| Laag | Waarneembare gegevens |
+|---|---|
+| Fysieke laag en datalinklaag | De signalen vervoeren een Ethernet-frame naar het MAC-adres van de gateway. De framecontrolereeks staat in het **sluitstuk**. R1 maakt een nieuw frame voor het volgende netwerk. |
+| Netwerk en transport | Het IP-doeladres blijft dat van SRV1. TCP gebruikt poorten en volgnummers. De UDP-kop bevat bronpoort, bestemmingspoort, lengte en controlesom, zonder volgnummer. |
+| Sessie, presentatie en toepassing | Sessiecontinuïteit, tekstcodering en een HTTP-antwoord zijn drie verschillende functies. Alleen een werkende TCP-verbinding bewijst geen van drieën. |
+
+**Toets je diagnose.** Een browser krijgt een succesvolle HTTP-reactie maar toont onleesbare tekens. Vergelijk eerst de opgegeven tekstcodering met de werkelijke codering. De OSI-presentatielaag beschrijft deze functie, ook als de toepassing zelf decodeert.
+
 Referenties:
 - [OSI Model - Cisco](https://learningnetwork.cisco.com/s/article/osi-model-reference-chart)
 - [How Does the Internet Work? - Stanford University](https://web.stanford.edu/class/msande91si/www-spr04/readings/week1/InternetWhitepaper.htm)
+- [Huidige examendoelen N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

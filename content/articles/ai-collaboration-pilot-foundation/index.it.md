@@ -123,6 +123,8 @@ PASS: consistency only, human approval remains required
 
 **Parti da un’estrazione nuova per ogni esecuzione.** Il comando `cp -R baseline candidate` presume che `candidate/` non esista. Rimuovi una directory candidate usa e getta solo dopo aver salvato le prove necessarie, oppure estrai l’archivio in una nuova directory vuota. Copiare in un candidate esistente crea record annidati o obsoleti.
 
+**Leggi prima la proposta senza modifiche.** Nella versione iniziale, la proposta `PROP-042` indica sette giorni sia in `from_days` sia in `to_days`. Il requisito contiene già il campo `approved`. Se a questo punto il controllo ha esito positivo, i dati concordano sulla durata di sette giorni. Archivia il risultato con i dati di riferimento per evitare che qualcuno scambi il primo esito positivo per una prova del passaggio a trenta giorni.
+
 ## Specifica i test di accettazione
 
 | Caso | Ragionamento previsto | Prova |

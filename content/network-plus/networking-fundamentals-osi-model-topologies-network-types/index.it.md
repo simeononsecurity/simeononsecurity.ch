@@ -189,6 +189,23 @@ ______
 
 In conclusione, la comprensione dei fondamenti del networking è fondamentale per costruire e mantenere infrastrutture di rete affidabili ed efficienti. Il **modelloOSI** fornisce un quadro di riferimento per comprendere come i dati vengono trasmessi ed elaborati attraverso i diversi livelli di rete. Inoltre, la conoscenza delle **topologie di rete** aiuta a progettare reti che soddisfano requisiti specifici di scalabilità, tolleranza ai guasti ed efficienza dei costi. Familiarizzando con i vari **tipi di rete**, con i **concetti di rete virtuale** e con i **collegamenti di provider**, possiamo prendere decisioni informate quando impostiamo e gestiamo le reti.
 
+## Obiettivi d’esame sulla topologia e la direzione del traffico
+
+In un campus a tre livelli gli switch di accesso collegano i dispositivi, quelli di distribuzione aggregano gli accessi e applicano le regole, mentre il nucleo offre transito veloce. Un nucleo accorpato riunisce distribuzione e nucleo. In una struttura a foglie e dorsali ogni foglia raggiunge ogni dorsale, rendendo prevedibile il traffico est-ovest tra server. Il traffico nord-sud collega il centro dati alle reti esterne. In una topologia a raggiera le filiali passano per un nodo centrale. Una maglia offre più percorsi con costi superiori di collegamento e gestione. Sul diagramma confronta domini di guasto, percorsi e necessità di crescita.
+
+### Seguire una richiesta nel modello (obiettivi 1.1 e 1.6)
+
+PC-A richiede una pagina a SRV1 tramite R1. Il cablaggio forma una **stella** intorno a ogni switch di accesso. Il collegamento separato da R1 a R2 unisce direttamente due estremi **punto a punto**. La richiesta al server locale non richiede il passaggio verso R2.
+
+| Livello | Elementi da riconoscere |
+|---|---|
+| Fisico e collegamento dati | I segnali trasportano una trama Ethernet verso l’indirizzo MAC del gateway. La sequenza di controllo si trova nella **coda della trama**. R1 crea una nuova trama per la rete successiva. |
+| Rete e trasporto | L’IP di destinazione resta quello di SRV1. TCP usa porte e numeri di sequenza. L’intestazione UDP comprende porta sorgente, porta di destinazione, lunghezza e somma di controllo, senza numero di sequenza. |
+| Sessione, presentazione e applicazione | Continuità della sessione, codifica del testo e risposta HTTP illustrano tre funzioni diverse. Una connessione TCP funzionante da sola non ne dimostra nessuna. |
+
+**Verifica la diagnosi.** Il browser riceve una risposta HTTP positiva ma mostra caratteri illeggibili. Confronta prima la codifica dichiarata con quella effettiva. Il livello di presentazione OSI descrive questa funzione anche se la decodifica avviene nell’applicazione.
+
 Riferimenti:
 - [OSI Model - Cisco](https://learningnetwork.cisco.com/s/article/osi-model-reference-chart)
 - [How Does the Internet Work? - Stanford University](https://web.stanford.edu/class/msande91si/www-spr04/readings/week1/InternetWhitepaper.htm)
+- [Obiettivi attuali di N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

@@ -240,6 +240,12 @@ Write the registry fields and request headers for each rule.
 
 Check your policy against the decision table above. Each rule should map to one preferred tier and one enforcing mechanism.
 
+### Check who enforces the region rule
+
+A client selecting a region voluntarily leaves a gap when another client omits the header. Require the trusted service handling support tickets to restrict eligible destinations independently of caller preferences. Include any classifier receiving ticket text, fallback backend and prompt log in the review.
+
+Use a synthetic ticket to trace three cases. With the home backend available, expect a home route. With the region header absent or a conflicting destination requested, require a home route or a refusal. With every home backend unavailable, require a refusal. Verify the destination for **each attempt**, including retries.
+
 ## Next Steps
 
 - Start with the prerequisite: [One Endpoint for Many AI Backends](/hermes-local-ai-broker-course/03-openai-compatible-broker/).

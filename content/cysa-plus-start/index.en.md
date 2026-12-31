@@ -17,9 +17,38 @@ The **CompTIA CySA+** (CS0-004) certification validates the skills of intermedia
 
 **Use the current CS0-004 objectives as your checklist.** The four lessons introduce the domains and selected tasks. The exam objectives include more detailed tools, formats, AI use, scanning methods, incident artifacts, and reporting duties. Record each objective as practiced, needs review, or not covered before scheduling the exam.
 
+## Practice Bank Version Status
+
+The [CS0-004 V4 practice test](/cysa-plus-cs0-004-practice-test/) covers all 15 numbered objectives. Use the objective number in each answer explanation to choose a lesson for review. The previous bank described below remains available for legacy study.
+
+The linked practice bank and quiz title still identify CS0-003 V3. CompTIA launched CS0-004 V4 on June 23, 2026, and retired the English CS0-003 exam on December 22, 2026. Treat the current bank as legacy practice only. It does not establish readiness for CS0-004. Use the official CS0-004 objectives linked below to track coverage until a V4 bank is available.
+
+### Current CS0-004 study checkpoints
+
+Use the fictional billing and mailbox cases from the lessons. Write your answer first, then compare with the evidence in the matching lesson and record which detail determined your choice.
+
+| Objective | Check yourself |
+|---|---|
+| 1.1 | Two logs disagree on event order. Name the source records, time reference and integrity evidence you need before deciding what happened first. |
+| 1.2 | A mailbox rule changes after an impossible-travel alert. Identify independent evidence and one ordinary explanation for each signal. |
+| 1.3 | A packet record and an endpoint alert cover the same connection. Explain which source answers whether a process ran and which answers where traffic went. |
+| 1.4 | Two intelligence reports repeat one original source. Explain how this affects confidence and how you would verify relevance to the billing service. |
+| 1.5 | A webhook delivers the same alert twice. Identify the record or identifier needed to avoid duplicate tickets and the team that owns the workflow. |
+| 1.6 | A model's summary attributes an export to the wrong account. Identify the original events and fields you would use to correct it before escalation. |
+| 2.1 | The center hosts a fragile payment service and a short-lived test image. Choose a safe assessment source for each and state how you would check coverage. |
+| 2.2 | A scanner flags an old version label on a fixed build. Name the installed-package and vendor evidence needed to evaluate the finding. |
+| 2.3 | An exposed service has a lower severity score but evidence of active exploitation. Give your remediation priority and the evidence you need to verify the fix. |
+| 2.4 | A locked equipment cabinet, an access approval and a security alert address one risk. Classify each by control type and function. |
+| 3.1 | Only message delivery and mailbox forwarding appear in retained evidence. Explain what you would record in the Cyber Kill Chain, Diamond Model and ATT&CK views. |
+| 3.2 | An account has been isolated, but normal mail handling is still unavailable. Explain the difference between containment, eradication and recovery. |
+| 3.3 | An authorized owner wants to release an account from isolation. Give the criteria, evidence, approval owner and verification step. |
+| 4.1 | A supplier's update requires downtime and misses the service target. Give the next action, mitigation owner and detail a business stakeholder needs. |
+| 4.2 | The incoming analyst needs to continue a suspected payment incident. Write a handover with confirmed facts, evidence references, the unresolved decision and the next update time. |
+
 ## Resources
 
 - [Tips for Passing CompTIA Exams](/articles/tips-and-tricks-for-passing-comptia-exams/)
+- [CompTIA CySA+ CS0-004 V4 Practice Test](/cysa-plus-cs0-004-practice-test/)
 - [CompTIA CySA+ Practice Test](/cysa-plus-practice-test/) - Test your readiness
 - [Official CS0-004 Exam Objectives](https://lecbyo.files.cmp.optimizely.com/download/68b1eae88e5011f08868a275d699e612)
 - [Cybersecurity Career Playbook](/cyber-security-career-playbook-start/)
@@ -127,5 +156,18 @@ The **CompTIA CySA+** (CS0-004) certification validates the skills of intermedia
 - Understand the role of **KPIs** and **KRIs** in measuring the effectiveness of security operations
 
 -----
+
+## Numbered CS0-004 Objective Crosswalk
+
+Use the official [CS0-004 objectives PDF](https://lecbyo.files.cmp.optimizely.com/download/68b1eae88e5011f08868a275d699e612) for the item-level checklist. Each objective group below maps to the lesson that introduces the domain topics.
+
+| Domain | Numbered objectives | Lesson |
+|---|---|---|
+| 1. Security Operations, 34% | 1.1 to 1.6 | [Security Operations and Threat Intelligence](/cysa-plus/security-operations/) |
+| 2. Vulnerability Management, 26% | 2.1 to 2.4 | [Vulnerability Management](/cysa-plus/vulnerability-management/) |
+| 3. Incident Response and Management, 24% | 3.1 to 3.3 | [Incident Response and Management](/cysa-plus/incident-response-management/) |
+| 4. Reporting and Communication, 16% | 4.1 to 4.2 | [Reporting and Communication](/cysa-plus/reporting-and-communication/) |
+
+A lesson link does not mean every item in the official objective has equal depth. Check each bullet in the official PDF and write an example, lab result, or gap note before marking it covered.
 
 Work through all four lessons, complete a lab for each domain, and compare your evidence against the [official CS0-004 objectives](https://lecbyo.files.cmp.optimizely.com/download/68b1eae88e5011f08868a275d699e612). Use the [CySA+ practice test](/cysa-plus-practice-test/) as one review tool, not as proof of work readiness. For other learning paths, see [Courses and Playbooks](/courses-and-playbooks/).

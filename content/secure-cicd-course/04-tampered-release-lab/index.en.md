@@ -80,6 +80,10 @@ FAIL: digest mismatch
 
 **Wrong directory:** If Python reports a missing file, run `pwd` and list the lab files. **Usage error:** The script accepts one filename from its own directory. **Unexpected pass:** Recheck that you used `release-tampered.txt` and did not change `trusted.sha256`. **Unexpected failure on the good file:** Download a fresh copy of the lab. Line-ending changes alter the digest.
 
+**Distinguish two failures.** The checker returns `1` after comparing a candidate with the expected digest and finding different bytes. The checker returns `2` for a missing candidate or an invalid argument count. Both stop release. Only the first outcome supports a claim about changed bytes. Save the message alongside the exit code so a reviewer sees which check ran.
+
+For the capstone, keep the **observed** results of both comparisons. A prediction helps you prepare the lab, but the capstone requires a completed failure test.
+
 ## State the Trust Boundary
 
 **Run a thought experiment.** If an attacker replaces both `release-tampered.txt` and the checksum fetched from the same untrusted server, the comparison can pass. Write the control needed to fix this: verify a signed attestation against the expected repository and workflow, or obtain the expected digest through an independently trusted channel. Use the [GitHub attestation verification guide](https://docs.github.com/en/actions/how-tos/secure-your-work/use-artifact-attestations/use-artifact-attestations) for the hosted path.

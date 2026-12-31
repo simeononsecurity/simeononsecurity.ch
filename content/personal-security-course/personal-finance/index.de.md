@@ -154,6 +154,10 @@ Krypto (falls gehalten):
   Geprüfte Börse verknüpft Identität: ja / nein / entfällt
 ```
 
+## Benachrichtigung mit der Abrechnung abgleichen
+
+Nutze deinen nächsten geplanten Einkauf für den **Benachrichtigungstest**. Ein Restaurant lässt zunächst den Essenspreis autorisieren und bucht später den Gesamtbetrag mit Trinkgeld ab. Vergleiche Händler, Datum und Endbetrag mit dem Beleg. Halte fest, ob der erste Eintrag noch als vorgemerkt erscheint. Melde unbekannte Umsätze sofort über den offiziellen Meldeweg für Betrug beim Kartenherausgeber, auch bei vorgemerkten Beträgen.
+
 ## Üben und prüfen
 
 US-Kreditsperren gelten für US-Systeme zur Verbraucherberichterstattung. Leser anderswo sollten das Verfahren der nationalen Aufsicht oder Auskunftei ihres Rechtsraums nutzen.

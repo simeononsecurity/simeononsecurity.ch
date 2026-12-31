@@ -173,6 +173,10 @@ Public exposure reduction:
   Social privacy reviewed: date __________
 ```
 
+## Check What the Code Approves
+
+For the three scenarios below, have a friend read A and B. Use C as a separate self-check. Suppose you opened your bank's real site to sign in, but the code message mentions **adding a new payee**. Stop even on the genuine site. The named action differs from your request. Check pending changes through your bank's app or the number on your card.
+
 ## Practice and Verify
 
 Ask a friend to read two harmless scenarios. Do not use a real password, code, account, or payment.

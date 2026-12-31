@@ -161,6 +161,10 @@ Local-only (no cloud dependency):
   - ______________________
 ```
 
+## Rule Out a Cellular Connection
+
+A phone still switches a **test bulb** after you disconnect the bulb's internet path. The phone might reach a cloud-connected hub over cellular data. For a clearer check, disable mobile data on the test phone and confirm which hub still has internet access. Record each path separately. If a shared hub also serves an alarm, leave the hub online and mark full offline operation unverified.
+
 ## Practice and Verify
 
 Inventory first. Change one low-impact device before moving a lock, alarm, medical device, heating control, or water control.

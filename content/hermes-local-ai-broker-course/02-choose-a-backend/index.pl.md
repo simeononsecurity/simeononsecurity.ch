@@ -159,6 +159,12 @@ Nie wyprowadzaj tutaj pełnych budżetów. Przewodniki sprzętowe już wykonują
 - [Przewodnik po lokalnych modelach AI, GPU i kontekście](/articles/local-ai-model-gpu-context-guide/) do dopasowania rozmiaru modelu do karty i kontekstu.
 - [Kurs bezpiecznego lokalnego serwera AI](/local-ai-secure-server-course-start/) do budowy od początku do końca.
 
+### Oblicz pozostałe miejsce
+
+W przykładzie z **11,8 GB** podziel 11,8 miliarda bajtów przez 1 073 741 824. Otrzymasz około **10,99 GiB**. Po umieszczeniu wszystkich danych w urządzeniu o pojemności 16 GiB pozostaje około **5,01 GiB** przed innymi przydziałami pamięci. Jeśli ekran i pozostałe zadania zajmują już 2 GiB, na kontekst, bufory wykonania i zapas pozostaje około **3,01 GiB**.
+
+Porównaj szczytowe użycie pamięci przy najdłuższym planowanym żądaniu z dostępną pojemnością. Krótka odpowiedź w czacie nie pozwala sprawdzić, czy długie żądanie zmieści się w pamięci.
+
 ## Strata i przypadek ogromnego modelu
 
 **Strata istnieje dla jednego zadania: uruchomienie modelu znacznie większego niż GPU.** [Projekt Strata](https://github.com/Niko1221/Strata) uruchamia Qwen3.8-Flash-Next, model mieszaniny ekspertów z 125 miliardami parametrów, na komputerze do gier, trzymając często używanych ekspertów na karcie, a pełny zestaw ekspertów w pamięci RAM systemu. Projekt ma licencję MIT i jest zbudowany na llama.cpp i ggml.

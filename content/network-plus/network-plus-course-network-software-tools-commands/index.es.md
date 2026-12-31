@@ -106,6 +106,10 @@ Además de las herramientas de línea de comandos mencionadas anteriormente, los
 | **show config** | El comando show config se usa para ver la configuración de un dispositivo de red. Muestra la configuración activa, incluyendo ajustes de interfaces, protocolos de enrutamiento, listas de control de acceso (ACL) y otras configuraciones específicas del dispositivo. Los administradores de red usan este comando para verificar configuraciones y solucionar problemas relacionados. |
 | **show route** | El comando show route muestra la tabla de enrutamiento de un dispositivo de red. Presenta las rutas aprendidas por el dispositivo y los routers siguientes asociados. Los administradores de red confían en este comando para verificar información de enrutamiento, solucionar problemas y asegurar el correcto encaminamiento de paquetes. |
 
+**Configuración (5.5).** En la tabla, `show config` depende de la plataforma. En Cisco IOS, `show running-config` muestra la configuración activa y `show startup-config` la guardada para el arranque. Una diferencia explica por qué un cambio se pierde al reiniciar.
+
+**Conmutador (5.5).** El examen indica `show mac-address-table`. Muchos equipos Cisco usan `show mac address-table`. Contrasta la MAC aprendida, la VLAN y el puerto con la pertenencia del puerto de acceso en `show vlan`. Si el equipo debe estar en la VLAN 30 y ambas vistas sitúan el puerto en la VLAN 20, revisa la asignación antes de cambiar los ajustes IP del equipo.
+
 ______
 
 ## Consideraciones al usar Herramientas y Comandos de Software de Red
@@ -145,3 +149,29 @@ Las herramientas de software de red y las utilidades de línea de comandos juega
 - [Tftpd32](https://tftpd32.jounin.net/)
 - [Servidor TFTP de SolarWinds](https://www.solarwinds.com/free-tools/free-tftp-server)
 - [Objetivos del examen CompTIA Network+](https://www.comptia.org/certifications/network)
+- [Objetivos vigentes de CompTIA Network+ N10-009, versión 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
+## Comparar protocolos de descubrimiento de vecinos (objetivo 5.5)
+
+LLDP, protocolo de descubrimiento de capa de enlace del IEEE, es independiente del fabricante. CDP es el protocolo de descubrimiento propio de Cisco. Al activarlos, los dispositivos anuncian su identidad, puerto y capacidades a sus vecinos. Elige un protocolo común a ambos extremos, comprueba los puertos de cada lado y aplica la política antes de habilitarlo en segmentos no confiables.
+
+## Interpretar datos de alimentación y resolución de direcciones (objetivo 5.5)
+
+**Alimentación.** En conmutadores PoE compatibles, la familia `show power` muestra datos eléctricos. En Cisco Catalyst, `show power inline` indica potencia disponible total, consumo y estado de los puertos. De 120 W hay 110 W asignados. Un punto de acceso nuevo pide 15 W, 5 W más que los 10 W restantes. Comprueba el límite del puerto y el motivo del rechazo antes de culpar al cable.
+
+**Vecinos.** En un router compatible, usa `show arp` para contrastar cada IPv4 con la dirección física y la interfaz local. Tras acceder a SRV1 por R1, PC-A debería conocer la MAC de su puerta de enlace local. R1 resuelve la MAC del servidor en la VLAN de servidores directamente conectada. Una entrada ausente antes del tráfico dice poco. Repite la comprobación tras un intento de conexión autorizado.
+
+Si el simulador carece de PoE, practica con estas cifras. Distingue el cálculo de la salida observada en el dispositivo.
+
+### Elegir pruebas ante un fallo unidireccional (objetivo 5.5)
+
+El gráfico muestra solicitudes sin respuestas, aunque el responsable del servicio confirma transacciones correctas. Revisa el punto de observación antes de concluir que se pierden paquetes.
+
+| Pregunta | Prueba adecuada |
+|---|---|
+| ¿Se registraron ambos sentidos? | Compara los puertos de origen y sentidos de la duplicación del conmutador con la ruta documentada. Un destino saturado pierde copias aunque el tráfico de producción llegue bien. |
+| ¿Hay una copia dedicada del enlace? | Un punto de acceso de prueba (TAP) copia el tráfico para analizarlo. Algunos separan los sentidos en dos salidas. Verifica ambas entradas en el registro de supervisión autorizado. |
+| ¿Llega el cable a la toma prevista? | Un generador de tonos y una sonda identifican el tendido. Un comprobador verifica el mapa de hilos. Ninguno detecta interferencias de radio. |
+| ¿Está ocupado el canal inalámbrico? | Un analizador Wi-Fi muestra redes cercanas, canales y niveles de señal. Compáralos con los contadores de tiempo de uso del medio del punto de acceso. Una prueba de velocidad mide el rendimiento de la ruta elegida. |
+
+**Decisión.** En este ejemplo solo se registró el sentido de las solicitudes. Documenta la laguna de supervisión y compara una muestra bidireccional autorizada con la misma transacción del registro de la aplicación. Conserva solo los datos autorizados.

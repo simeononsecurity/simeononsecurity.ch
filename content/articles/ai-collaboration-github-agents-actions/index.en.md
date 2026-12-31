@@ -257,6 +257,8 @@ FAIL: IMPLEMENTATION_CONFLICT
 
 **For stale context, alter a disposable copy of the base** after capture and validate against it. Reconciliation means reading the changed source, deciding whether the proposal still applies, capturing again, and requesting fresh review. Replacing hashes alone only changes the evidence record.
 
+**Review the second runbook line by hand.** The checker compares only the first line of `runbook.md` with the retention value. A candidate with the correct first line and a later claim about live deletion would escape this comparison. Flag the unsupported claim in the diff and hold review until the runbook accurately describes the synthetic exercise.
+
 ## Review Agent Work and CI
 
 **Give the agent a bounded output contract.** Ask for the diff, executed checks, source revisions, unresolved questions, and actions it did not perform. Review actual files and command output rather than accepting “all tests pass” as evidence.

@@ -93,6 +93,8 @@ Decisió: conserva un mapa compartit breu i una importació de Claude.
 
 **Els subagents varien segons l’amfitrió.** Codex, Claude Code i OpenCode tenen maneres diferents d’heretar context, permetre eines i lliurar resultats. Llegeix la guia de [subagents de Codex](https://learn.chatgpt.com/docs/agent-configuration/subagents), de [subagents de Claude Code](https://code.claude.com/docs/en/sub-agents) i d’[agents d’OpenCode](https://opencode.ai/docs/agents/) per al producte instal·lat. No donis per fet que un treballador comparteix tota la conversa principal ni que té un arbre de treball aïllat.
 
+**Resol una discrepància a l’informe.** Suposa que l’agent delegat diu que al laboratori hi ha un fitxer opcional d’instruccions, tot i haver consultat només documentació pública. Comprova el fitxer localment i atribueix l’observació a la teva revisió. Mantén la citació de l’agent només al costat de la descripció del comportament del producte.
+
 ## Practica i comprova
 
 **Resultat:** un informe breu d’un treballador de documentació i una nota d’integració. A la ruta d’estudi, utilitza un xat nou i identifica’l com a treballador simulat. No afirmis que s’ha executat un subagent natiu en aquesta ruta.

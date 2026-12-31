@@ -126,6 +126,8 @@ if __name__ == "__main__":
 | **Após cada edição** | Registre testes exatos, totais, código de saída inválido e arquivos alterados | Aceite, diagnostique ou pare |
 | **Ao esgotar o limite** | Registre a falha restante e a diferença atual | Transfira sem outra tentativa |
 
+**Examine a primeira falha antes de gastar uma tentativa.** Uma mensagem de uso do programa inicial é compatível com a ausência do filtro. Um erro de arquivo não encontrado indica que o teste nem chegou a avaliar o comportamento solicitado. Corrija o caminho do laboratório e repita o teste inicial antes de começar a contar as tentativas de edição. Anote os dois resultados.
+
 ## Pratique e verifique
 
 **Seu artefato:** o teste controlado que falha, as saídas observadas antes e depois, um registro de tentativas e uma decisão final de aceitar ou parar. Se a primeira edição passar, registre uma tentativa. Não invente uma segunda falha para preencher o registro.

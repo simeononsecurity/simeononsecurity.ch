@@ -108,6 +108,8 @@ Modifica fattuale: l’orario di inizio è stato corretto dalle 18:00 alle 19:00
 
 **Non delegare un compito poco chiaro.** Ogni collaboratore aggiuntivo ha bisogno di una domanda delimitata e di un modo per controllare il risultato. Le prossime lezioni mostrano quando il lavoro parallelo vale il costo.
 
+**Prova una bozza con una promessa in più.** Supponi che il messaggio corretto dica «Le porte aprono alle 18:45». Il programma conferma l’inizio alle 19:00, ma non specifica l’orario di apertura. Segna come fallita la verifica degli altri dati. Togli dalla bozza la promessa priva di riscontro e valuta di nuovo il messaggio.
+
 ## Esercitarsi e verificare
 
 **Il tuo artefatto:** conserva un pacchetto per un’attività innocua che controlli. Includi il risultato desiderato, una fonte autorevole, due vincoli e un controllo di completamento. Eseguilo una volta nello strumento di chat scelto.

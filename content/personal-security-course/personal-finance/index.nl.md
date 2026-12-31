@@ -154,6 +154,10 @@ Crypto (indien aangehouden):
   Geverifieerde beurs koppelt identiteit: ja / nee / n.v.t.
 ```
 
+## Vergelijk de melding met je afschrift
+
+Gebruik je volgende geplande aankoop om **meldingen te testen**. Stel dat een restaurant eerst toestemming vraagt voor het bedrag van de maaltijd en later het totaal met fooi boekt. Vergelijk de naam van de winkelier, de datum en het eindbedrag met je bon. Noteer of de eerste boeking nog als reservering verschijnt. Meld onbekende transacties direct via het officiële fraudemeldpunt van je kaartuitgever, ook als het bedrag nog gereserveerd is.
+
 ## Oefenen en verifiëren
 
 Amerikaanse kredietblokkades gelden voor Amerikaanse consumentenrapportagesystemen. Lezers elders gebruiken de nationale toezichthouder of de bureauprocedure van hun rechtsgebied.

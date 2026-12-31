@@ -600,4 +600,54 @@ Packet TracerはN10-009のすべての技術を再現するわけではありま
 公式のN10-009目標には5つのドメインがあります。ネットワークの概念が23%、ネットワーク実装が20%、ネットワーク運用が19%、ネットワークセキュリティが14%、ネットワークのトラブルシューティングが24%です。試験を予約する前に、発行元の文書を確認してください。
 
 - [CompTIA Network+ N10-009試験目標](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [CompTIA Network+ N10-009 の現行の試験目標、第 6.0 版（PDF）](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 - [IPv6ドキュメント用プレフィックス、RFC 3849](https://www.rfc-editor.org/rfc/rfc3849)
+
+## N10-009 の目標番号別の学習範囲
+
+「現在の試験範囲」にある第 6.0 版の PDF とこの対応表を併用してください。各リンクは該当番号のテーマを扱うレッスンに移動します。細目は PDF で確認し、シミュレーターで扱えない例を記録します。
+
+| 試験目標 | レッスンと学習内容 |
+|---|---|
+| 1.1 OSI 参照モデル | [ネットワーキングの基礎入門](/network-plus/networking-fundamentals-osi-model-topologies-network-types/) |
+| 1.2 アプライアンス、アプリケーション、機能 | [ネットワークデバイス入門 (英語)](https://simeononsecurity.com/network-plus/introduction-to-networking-devices-roles-features-comparison/)、[ネットワークサービス、接続オプション、アーキテクチャ](/network-plus/network-services-connectivity-options-architecture/)、[帯域幅管理とQoS (英語)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/) |
+| 1.3 クラウドの概念と接続 | [クラウドコンピューティングとインフラストラクチャの概念 (英語)](https://simeononsecurity.com/network-plus/cloud-computing-infrastructure-concepts/)、[ネットワークサービス、接続オプション、アーキテクチャ](/network-plus/network-services-connectivity-options-architecture/) |
+| 1.4 ポート、プロトコル、サービス、トラフィックの種類 | [ポート、プロトコル、ネットワークサービス (英語)](https://simeononsecurity.com/network-plus/mastering-network-ports-protocols-guide-secure-communication-networking/) |
+| 1.5 伝送媒体とトランシーバー | [ケーブル、コネクター、IPアドレス指定 (英語)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/)、[ケーブル接続の問題のトラブルシューティング (英語)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/) |
+| 1.6 トポロジー、アーキテクチャ、ネットワークの種類 | [ネットワーキングの基礎入門](/network-plus/networking-fundamentals-osi-model-topologies-network-types/)、[ネットワークサービス、接続オプション、アーキテクチャ](/network-plus/network-services-connectivity-options-architecture/) |
+| 1.7 IPv4 ネットワークのアドレス指定 | [ケーブル、コネクター、IPアドレス指定 (英語)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/) |
+| 1.8 現代のネットワーク環境 | [クラウドコンピューティングとインフラストラクチャの概念 (英語)](https://simeononsecurity.com/network-plus/cloud-computing-infrastructure-concepts/)、[ネットワークサービス、接続オプション、アーキテクチャ](/network-plus/network-services-connectivity-options-architecture/)、[ネットワークの堅牢化技術 (英語)](https://simeononsecurity.com/network-plus/network-plus-course-network-hardening-techniques/) |
+| 2.1 ルーティング技術 | [ルーティング技術と概念](/network-plus/routing-technologies-concepts/) |
+| 2.2 スイッチング技術と機能 | [イーサネットスイッチングの機能と設定 (英語)](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/) |
+| 2.3 無線機器と技術 | [ワイヤレスの標準と技術](/network-plus/network-plus-course-wireless-standards-technologies/)、[ワイヤレスセキュリティとIoTアクセス](/network-plus/network-plus-course-wireless-security-iot-access/) |
+| 2.4 物理設備の設置 | [環境要因とセンサー (英語)](https://simeononsecurity.com/network-plus/environmental-factors-sensors-network-monitoring/)、[物理セキュリティとその重要性 (英語)](https://simeononsecurity.com/network-plus/network-plus-course-importance-of-physical-security/) |
+| 3.1 組織のプロセスと手順 | [計画、手順、ポリシー (英語)](https://simeononsecurity.com/network-plus/network-plus-course-plans-procedures-policies/)、[文書化とポリシー (英語)](https://simeononsecurity.com/network-plus/network-plus-course-documentation-policies-network-management/)、[パッチとファームウェアの管理 (英語)](https://simeononsecurity.com/network-plus/network-plus-course-firmware-and-patch-management/) |
+| 3.2 ネットワーク監視技術 | [性能の監視と管理 (英語)](https://simeononsecurity.com/network-plus/network-plus-course-performance-monitoring-management/)、[ネットワークログとロギング (英語)](https://simeononsecurity.com/network-plus/network-plus-course-understanding-importance-network-logs-logging/)、[ネットワークソフトウェアツールとコマンド](/network-plus/network-plus-course-network-software-tools-commands/) |
+| 3.3 災害復旧の概念 | [ネットワークの可用性と回復力 (英語)](https://simeononsecurity.com/network-plus/network-availability-resilience-enhancement/)、[バックアップと復元 (英語)](https://simeononsecurity.com/network-plus/network-plus-course-backup-restore-network-stability-resilience/) |
+| 3.4 IPv4 と IPv6 のネットワークサービス | [ネットワークサービス、接続オプション、アーキテクチャ](/network-plus/network-services-connectivity-options-architecture/)、[アドレス解決プロトコル（ARP）と近隣探索プロトコル](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/)、[ケーブル、コネクター、IPアドレス指定 (英語)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/) |
+| 3.5 ネットワークへのアクセス方法と管理方法 | [ネットワークの堅牢化技術 (英語)](https://simeononsecurity.com/network-plus/network-plus-course-network-hardening-techniques/)、[ワイヤレスセキュリティとIoTアクセス](/network-plus/network-plus-course-wireless-security-iot-access/)、[ネットワークソフトウェアツールとコマンド](/network-plus/network-plus-course-network-software-tools-commands/) |
+| 4.1 ネットワークセキュリティの基礎 | [ネットワークの堅牢化技術 (英語)](https://simeononsecurity.com/network-plus/network-plus-course-network-hardening-techniques/)、[物理セキュリティとその重要性 (英語)](https://simeononsecurity.com/network-plus/network-plus-course-importance-of-physical-security/) |
+| 4.2 ネットワーク攻撃と影響 | [ワイヤレスセキュリティとIoTアクセス](/network-plus/network-plus-course-wireless-security-iot-access/)、[ネットワークの堅牢化技術 (英語)](https://simeononsecurity.com/network-plus/network-plus-course-network-hardening-techniques/)、[一般的なネットワーク問題のトラブルシューティング (英語)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-general-networking-issues/) |
+| 4.3 ネットワークのセキュリティ機能と防御策 | [ネットワークの堅牢化技術 (英語)](https://simeononsecurity.com/network-plus/network-plus-course-network-hardening-techniques/)、[パッチとファームウェアの管理 (英語)](https://simeononsecurity.com/network-plus/network-plus-course-firmware-and-patch-management/)、[ワイヤレスセキュリティとIoTアクセス](/network-plus/network-plus-course-wireless-security-iot-access/) |
+| 5.1 トラブルシューティングの手法 | [ネットワークのトラブルシューティング手法](/network-plus/network-troubleshooting-methodology/) |
+| 5.2 配線と物理インターフェースの問題 | [ケーブル接続の問題のトラブルシューティング (英語)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/)、[ネットワークソフトウェアツールとコマンド](/network-plus/network-plus-course-network-software-tools-commands/) |
+| 5.3 ネットワークサービスの問題 | [ネットワークサービス、接続オプション、アーキテクチャ](/network-plus/network-services-connectivity-options-architecture/)、[一般的なネットワーク問題のトラブルシューティング (英語)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-general-networking-issues/) |
+| 5.4 性能の問題 | [性能の監視と管理 (英語)](https://simeononsecurity.com/network-plus/network-plus-course-performance-monitoring-management/)、[一般的なネットワーク問題のトラブルシューティング (英語)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-general-networking-issues/) |
+| 5.5 適切なツールまたはプロトコル | [ネットワークソフトウェアツールとコマンド](/network-plus/network-plus-course-network-software-tools-commands/)、[ネットワークのトラブルシューティング手法](/network-plus/network-troubleshooting-methodology/) |
+
+### 第 6.0 版の細目と追加レッスンの対応
+
+公式文書第 6.0 版で次の項目を確認する際は、こちらのレッスンも参照してください。
+
+| 目標の細目 | 該当するレッスン |
+|---|---|
+| 3.2 ポートミラーリングと SNMP のバージョン | [イーサネットスイッチングの機能と設定 (英語)](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/)、[ネットワークの堅牢化技術 (英語)](https://simeononsecurity.com/network-plus/network-plus-course-network-hardening-techniques/) |
+| 3.5 クライアントレス VPN、スプリットトンネル VPN、フルトンネル VPN、踏み台ホスト、帯域内管理と帯域外管理 | [ネットワークサービス、接続オプション、アーキテクチャ](/network-plus/network-services-connectivity-options-architecture/)、[ネットワークソフトウェアツールとコマンド](/network-plus/network-plus-course-network-software-tools-commands/) |
+| 4.1 ハニーポットとデータの所在 | [検知と防止の手法 (英語)](https://simeononsecurity.com/network-plus/network-plus-course-detection-prevention-methods/)、[文書化とポリシー (英語)](https://simeononsecurity.com/network-plus/network-plus-course-documentation-policies-network-management/) |
+| 4.2 VLAN ホッピング、廃棄物からの情報収集、肩越しののぞき見 | [検知と防止の手法 (英語)](https://simeononsecurity.com/network-plus/network-plus-course-detection-prevention-methods/)、[物理セキュリティとその重要性 (英語)](https://simeononsecurity.com/network-plus/network-plus-course-importance-of-physical-security/) |
+| 5.4 無線ローミング | [ワイヤレスの標準と技術](/network-plus/network-plus-course-wireless-standards-technologies/) |
+| 5.5 トーン発生器と可視光障害位置検出器 | [ケーブル接続の問題のトラブルシューティング (英語)](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/) |
+
+## 模擬試験の範囲
+
+リンク先の Network+ 問題集は現在 68 問です。このページのレッスンと対応表ではさらに多くのテーマを扱います。問題集だけでは N10-009 の全目標を網羅しているとは判断できません。公式の目標一覧をチェックリストに使い、学習済みとしたテーマごとに解答例か障害対応時の判断を記録してください。

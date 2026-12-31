@@ -185,6 +185,8 @@ Behandel deze overdracht niet als goedkeuring of toestemming om te publiceren.
 
 Geef deze inventaris aan een tweede lezer zonder het oude gesprek. De overdracht slaagt alleen als de lezer de vier statussen zelfstandig vindt, de uitsluiting van back-ups benoemt, `base-001` als actuele beschermde revisie aanwijst en een herstelstap met beoordeling door de eigenaar voorstelt. Markeer als mislukt bij een onjuiste revisie, ontbrekende uitzondering of niet-onderbouwde hervatting. Noteer de bronverwijzingen en eventuele correctie van de lezer voordat er opnieuw wordt geschreven.
 
+**Controleer of een wijziging is teruggedraaid.** Een beoordelaar noteerde bij versie 1 zeven dagen. Daarna werd de termijn 30 dagen en vervolgens weer zeven. Ook al komt de waarde overeen met de eerste meting, stem het voorstel uit versie 1 opnieuw af. Leg het tussentijdse besluit vast en vraag de eigenaar of het oude voorstel nog aan het doel voldoet.
+
 ## Bepaal of u hervat
 
 | Preflight-resultaat | Besluit over hervatten |

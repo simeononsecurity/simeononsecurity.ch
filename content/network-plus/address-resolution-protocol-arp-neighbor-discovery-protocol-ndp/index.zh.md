@@ -190,3 +190,4 @@ ARP负责在本地网络中将IP地址解析为MAC地址。它通过发送**ARP�
 - [Arpwatch](https://github.com/Arpwatch/arpwatch)
 - [Wireshark](https://www.wireshark.org/)
 - [CompTIA Network+ 认证考试](https://www.comptia.org/certifications/network)
+- [CompTIA Network+ N10-009 现行考试目标，第 6.0 版（PDF）](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

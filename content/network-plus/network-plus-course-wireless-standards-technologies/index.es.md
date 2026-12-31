@@ -91,6 +91,24 @@ En conclusión, comprender los estándares y las tecnologías inalámbricas es v
 
 Recuerde mantenerse al día de los últimos avances y normativas gubernamentales relacionadas con las tecnologías inalámbricas, ya que evolucionan rápidamente. Al dominar estos conceptos, estará bien equipado para diseñar, implementar y solucionar problemas de redes inalámbricas de forma eficaz.
 
+- [Objetivos vigentes del N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
+## Identificar la red inalámbrica y el punto de acceso (objetivo 2.3)
+
+El SSID nombra la red que ven los clientes. Un conjunto de servicios extendido admite varios puntos de acceso con el mismo SSID y un BSSID distinto por interfaz de radio. Redes cercanas sin relación también reutilizan nombres. Identifica el punto de acceso mediante BSSID, canal e inventario del controlador. Coincidir en SSID no demuestra una administración común.
+
+### Planificar una segunda radio y verificar la itinerancia (objetivos 2.3 y 5.4)
+
+Diseña en papel un segundo AP para el personal. Mantén separado el AP IoT del laboratorio compartido. En **infraestructura**, los clientes se asocian a un AP. Una red **ad hoc** conecta pares directamente. Una **malla** usa enlaces entre nodos como transporte de retorno. Un puente **punto a punto** une dos ubicaciones fijas, a menudo con antenas direccionales.
+
+Un **AP autónomo** conserva su configuración. Un **AP ligero** recibe políticas del controlador central. Configura ambos AP de personal con el mismo identificador del conjunto de servicios extendido (ESSID) y seguridad compatible. Registra un BSSID diferente por radio.
+
+- **Plan de canales.** En EE. UU., con 20 MHz en 2,4 GHz, comprueba el uso local y elige entre los canales sin solapamiento 1, 6 y 11. Si en un estudio ficticio el 1 está saturado, el 6 tiene uso moderado y el 11 está libre, empieza con un AP de 20 MHz en el 11 y vuelve a medir. Los canales más anchos consumen más espectro. La potencia por sí sola no indica un canal libre.
+- **Normativa.** IEEE 802.11h incluye selección dinámica de frecuencia (DFS) y control de potencia de transmisión. En los canales de 5 GHz sujetos a esta regla, detectar radar exige cambiar de canal. Compara eventos de canal y horas de desconexión.
+- **Selección de banda.** El AP anima a clientes compatibles a usar otra banda, por ejemplo 5 GHz. El cliente decide la asociación. Confirma la compatibilidad con 6 GHz de ambos antes de contar con esa capacidad.
+
+**Caso de itinerancia.** Un portátil cambia de oficina. La señal sigue fuerte, cambia el BSSID y falla la autenticación. Revisa primero el perfil de seguridad y los registros de autenticación del segundo AP. Si la autenticación funciona y se pierde la puerta de enlace, compara las asignaciones VLAN. Para calcular la relación señal-ruido (SNR) en dB, resta el ruido en dBm de la potencia recibida en dBm. En el almacén resulta `−74 − (−89) = 15 dB`.
+
 ## Referencias
 
 - [Federal Communications Commission (FCC)](https://www.fcc.gov/)

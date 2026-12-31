@@ -206,6 +206,8 @@ Não publicado. Nenhum serviço de exclusão durante a execução foi testado.
 
 **Mantenha as perguntas visíveis até que sejam respondidas.** Resolver um comentário sem corrigir o problema remove um sinal útil. Inclua na resposta um link para a alteração ou evidência para que outro revisor acompanhe a decisão sem ler toda a conversa.
 
+**Confira a comparação após uma correção.** Suponha que o último commit acrescente apenas a frase sobre reversão solicitada pelo revisor. Compare novamente a proposta inteira com a base protegida. Confira se as alterações anteriores preservam as exclusões para cópias de segurança e retenções legais. Revisar apenas o último commit deixa o restante sem verificação.
+
 ## Verificação de conclusão no navegador
 
 **Entregue um Issue ou PR que outro mantenedor consiga executar sem adivinhar.** Inclua o pacote de fontes, o texto proposto, registros afetados, exclusões, papéis dos responsáveis e perguntas não resolvidas. Após a publicação, capture a leitura de retorno separadamente da proposta original.

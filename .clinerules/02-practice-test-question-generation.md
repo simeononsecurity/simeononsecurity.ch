@@ -46,6 +46,19 @@ Keep the Python script `tools/generate_<exam>_practice_test.py` small and self-c
 | `build_bank(domains, role)` | Emit all three styles for every concept. |
 | `main()` | Write JSON. |
 
+### Append SecOT+ Concepts
+
+Run `python3 tools/generate_secotplus_objective_additions.py` from the repository root to append missing SOT-001 questions. The script keeps existing items in order and skips prompts already present. Check two fresh copies of the input bank for identical output, then run the script on an updated copy and verify zero added questions.
+
+### Regenerate the CySA+ CS0-004 bank
+
+Run `python3 tools/generate_cysa_cs0_004_practice_test.py` from the repository root.
+The generator keeps concept blocks under numbered CS0-004 objectives and adds
+one applied analyst decision for each objective. Keep confusable definitions
+in the same distractor group. Generate two outputs with `--output` and compare
+their bytes with `static/quiz-dicts/cysaplus004dict.json`. Check the V4 route and
+the legacy CS0-003 route against their own banks.
+
 ## The Three Question Styles (per concept)
 
 Pair each correct answer with three plausible exam distractors from sibling concepts

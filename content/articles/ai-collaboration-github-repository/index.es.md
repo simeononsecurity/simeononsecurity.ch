@@ -77,6 +77,10 @@ Git debe mostrar un ID de commit nuevo y después un push correcto a `main`. El 
 
 **Genera `.github/CODEOWNERS`** localmente con identificadores reales del entorno aislado. Introduce los identificadores sin el **`@`** inicial. Conserva las identidades de las cuentas en tu laboratorio privado, no en la evidencia pública del ejercicio.
 
+**Guarda las líneas de Python por separado.** La orden del intérprete que aparece a continuación envía el script por la entrada estándar. Si ejecutas todo el bloque, no quedan datos para la primera pregunta y Python genera el error `EOFError`. Copia solo las líneas desde `from pathlib import Path` hasta la que termina en `paths.items()))`, ambas incluidas, en un archivo nuevo llamado `make-owners.py` en el directorio inmediatamente superior al del laboratorio.
+
+Desde la raíz del laboratorio, comprueba si ya existe **`.github/CODEOWNERS`** antes de ejecutar **`python3 ../make-owners.py`**. El script sobrescribe el archivo completo. Si ya tienes reglas de propiedad, usa un laboratorio nuevo. Introduce un identificador cada vez que se te solicite y revisa las 12 entradas. Comprueba que el responsable de producto figure junto a `/requirement.json` y el de operaciones junto a `/runbook.md`.
+
 ```bash
 python3 - <<'PY'
 from pathlib import Path
@@ -207,6 +211,8 @@ Propuestas -> Issues y ramas de propuesta
 | **El administrador publica pese a la regla** | La identidad probada omite el límite | Inspecciona la configuración de omisión y los permisos |
 
 **Registra el rol y la acción sin exponer datos de cuenta** en la evidencia compartida del curso. Conserva los registros nativos del actor disponibles en privado para el revisor. Captura juntos la configuración de la regla, la operación intentada, la denegación y la revisión protegida resultante.
+
+**Prueba una ruta con dos copias.** Pregunta al revisor dónde verificaría la retención publicada tras la fusión. El archivo `config.json` en la raíz de la rama protegida aporta el valor configurado. La copia de `baseline/` aporta datos de prueba. Si alguien cita 7 días a partir de esos datos, añade al mapa la ruta completa del origen y la rama.
 
 ## Comprobación de finalización del repositorio
 

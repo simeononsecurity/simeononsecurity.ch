@@ -98,6 +98,12 @@ python3 task_report.py tasks.json --format invalid
 
 **Comportement attendu :** les tests réussissent. Les deux commandes texte affichent `Total tasks: 4`. La commande JSON renvoie un objet unique avec `total` à 4, `by_status.open` à 2 et `by_status.done` à 2. Un format invalide renvoie un code de sortie non nul. Les tests couvrent aussi une liste vide et une tâche sans `status` de type chaîne. Lisez la sortie d’erreur observée et le code de sortie pour ces cas.
 
+**Vérifiez les deux cas directement.** Les tests du corrigé capturent la sortie du programme. Dans le dossier parent du laboratoire, enregistrez `[]` dans un nouveau fichier nommé `empty.json` et `[{"id": 1}]` dans un autre nommé `missing.json`. Laissez `tasks.json` intact.
+
+1. Exécutez **`python3 task_report.py ../empty.json --format json`** à la racine du laboratoire. Vous devriez obtenir un code de sortie de 0, un total de 0 et un objet `by_status` vide.
+2. Exécutez **`python3 task_report.py ../missing.json --format json`**. Attendez-vous à un code de sortie non nul et à un message d’erreur mentionnant `status`. Vérifiez immédiatement le code avec **`echo $?`** dans un interpréteur de commandes POSIX ou avec **`$LASTEXITCODE`** dans PowerShell.
+3. Répétez la deuxième vérification sans `--format json`. Si le décompte en mode texte réussit, les deux formats appliquent des règles différentes aux données d’entrée.
+
 | Étape | Preuve de réussite | Rétablissement en cas d’échec |
 |---|---|---|
 | **Consigne du projet** | Le rappel indique 19 h | Actualiser la source du calendrier |
@@ -115,6 +121,8 @@ python3 task_report.py tasks.json --format invalid
 **Rédigez un transfert de moins de 180 mots** hors du dossier du labo. Incluez la révision de l’exigence, les fichiers modifiés, la commande de test exacte et son résultat, les sorties texte et JSON, les contrôles des entrées invalides, le journal d’utilisation et la prochaine action. Ouvrez une nouvelle session et demandez-lui de nommer les clés JSON et d’indiquer si la fonctionnalité a réussi.
 
 **Réponse attendue :** la nouvelle session nomme `total` et `by_status`, indique la révision 1, ne rapporte que les contrôles observés et signale tout contrôle manquant.
+
+**Testez un état hors du filtre de l’exercice.** Créez une liste JSON temporaire avec une seule tâche à l’état `waiting`. Le projet final compte chaque état présent. Attendez-vous à un total de 1 et à une seule catégorie, `waiting`, avec un effectif de 1. Refuser cette entrée reviendrait à appliquer les deux choix du filtre précédent à une autre exigence. Gardez l’échantillon d’origine intact.
 
 ## Corrigé et barème
 

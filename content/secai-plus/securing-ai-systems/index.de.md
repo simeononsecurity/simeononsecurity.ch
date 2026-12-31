@@ -35,6 +35,8 @@ KI-Risiken erfindest du nicht neu. Du ordnest deine Abwehr veröffentlichten Rah
 
 Wenn du ein KI-System mit einem Bedrohungsmodell analysierst, ordnest du die Datenflüsse genauso zu wie bei jeder Anwendung. Identifiziere die Vertrauensgrenzen um das Modell, die Trainingsdaten, die Prompt-Schnittstelle, die Ausgabekonsumenten und die Agentenaktionen. Frage dann, was ein Angreifer an jeder Grenze tun könnte.
 
+**Eine Quelle auswählen (2.1).** Ein Supportassistent zitiert Gehaltsdaten. Beginne mit der Offenlegung sensibler Informationen in [OWASP LLM Top 10](https://genai.owasp.org/llm-top-10/). Ermittle, wer den Abruf genehmigt hat. Zur Bewertung der Trainingsabläufe nutze [OWASP Machine Learning Security Top Ten](https://owasp.org/www-project-machine-learning-security-top-10/). Halte die verwendete Fassung fest, da OWASP dieses Projekt zum maschinellen Lernen als Entwurf kennzeichnet.
+
 ## Modell- und Gateway-Kontrollen
 
 Du härtest das Modell selbst und setzt dann ein Gateway davor, das jede Anfrage prüft und begrenzt.
@@ -59,6 +61,20 @@ Du härtest das Modell selbst und setzt dann ein Gateway davor, das jede Anfrage
 Nach der Bereitstellung von Leitplanken musst du belegen, dass sie wirken. **Tests und Validierung von Leitplanken** prüfen das Modell gezielt mit bösartigen Prompts und Grenzfällen, um zu bestätigen, dass die Leitplanken blockieren, was sie sollen, und legitime Nutzung durchlassen.
 
 *Eine Leitplanke, die du nie getestet hast, ist eine Leitplanke, der du nicht trauen kannst. Prüfe deine Prompt-Firewall im Red-Team, bevor es ein Angreifer tut.*
+
+### Gateway-Grenzen prüfen (2.2)
+
+Ein Assistent akzeptiert **höchstens zwei Textdateien pro Anfrage** mit jeweils maximal 1 MiB. Das Gateway erlaubt jedem Aufrufer zehn Anfragen pro Minute. Prüfe jede Regel einzeln mit synthetischen Dateien und einem frischen Zeitfenster.
+
+| Beispielanfrage | Erwartetes Ergebnis |
+|---|---|
+| **Zwei kurze Textdateien** | Gateway-Prüfung bestanden |
+| **Drei kurze Textdateien** | Ablehnung wegen Anzahl |
+| **Eine Textdatei mit 2 MiB** | Ablehnung wegen Größe |
+| **Ein kleines Bild** | Ablehnung wegen Modalität |
+| **Elfte gültige Anfrage in einer Minute** | Ablehnung wegen Anfragerate |
+
+Prüfe bei jeder Ablehnung die **Gateway-Entscheidung** und die Anzahl der Modellaufrufe. Erwarte null Aufrufe. Eine vom Modell erzeugte Ablehnung verbraucht weiterhin Rechenkapazität.
 
 ## Zugriffskontrolle für KI
 
@@ -91,6 +107,8 @@ Außerdem entschärfst du die Daten selbst, bevor sie das Modell erreichen:
 
 *Minimierung ist die günstigste Kontrolle. Sensible Daten, die du nie erfasst hast, können nicht abfließen, nicht abgeleitet und nicht gestohlen werden.*
 
+**Indirekte Kennzeichen prüfen (2.4).** Ein Ticket nennt keinen Namen, aber die einzige Nachtschichtleitung einer kleinen Filiale. Ein Kollege erkennt die meldende Person. Entferne Schicht und Filiale, falls nur die Fehlerkategorie zählt. Prüfe alle übrigen Felder zusammen, bevor du die Stichprobe als anonym einstufst.
+
 ## Überwachung und Auditierung
 
 Du beobachtest das System laufend, schützt die entstehenden Beweise und prüfst ihre Qualität.
@@ -119,6 +137,10 @@ Außerdem prüfst du das Modell auf Qualität und Compliance:
 - **Zugriffsprüfung** prüft, wer das Modell abgefragt hat und auf welche Daten diese Person zugegriffen hat.
 
 *Kostenüberwachung ist eine Sicherheitskontrolle, nicht nur eine Finanzkontrolle. Ein plötzlicher Ausgabenausschlag ist oft das erste sichtbare Zeichen eines Denial-of-Service-Angriffs auf ein Modell oder eines abgeflossenen API-Schlüssels.*
+
+**Kostenspitze untersuchen (2.5 und 2.6).** Ein Dienst verarbeitet vor und nach einer Freigabe 100 Anfragen pro Stunde. Die mittlere Ausgabe steigt von 200 auf 800 Token pro Anfrage. Bei gleicher Anfragerate vervierfacht sich die Ausgabe von 20.000 auf 80.000 Token pro Stunde. Vergleiche Antwortlängen je Modellversion und Aufrufer, bevor du Missbrauch vermutest.
+
+Werden Antworten nach einer Vorlagenänderung länger, **teste eine Token-Obergrenze für Antworten** an Beispielfällen. Prüfe, ob kürzere Antworten die nötigen Belege enthalten. Eine Begrenzung der Anfragerate allein verkürzt keine Ausgabe.
 
 ## Gegnerische Angriffe
 
@@ -187,6 +209,35 @@ Wenn du die Beweise eines Angriffs auswertest, wählst du kompensierende Kontrol
 | **Ratenbegrenzung** | Modell-Denial-of-Service, Modelldiebstahl, Membership-Inferenz |
 
 *Prüfungsszenarien liefern Symptome und verlangen die Lösung. Lies die Beweise, benenne den Angriff und wähle dann die Kontrolle aus dieser Tabelle, die ihn stoppt. Die beste einzelne Antwort zielt auf die beschriebene Technik.*
+
+## Prüfungsziele zur Datennutzung und Priorisierung von Modellrisiken
+
+Schütze Daten bei Verarbeitung, Speicherung und Übertragung. Vertrauliches Rechnen und sichere Enklaven schützen ausgewählte Arbeitslasten je nach Plattform und Bereitstellung. Behalte Zugriffskontrolle, Schlüsselverwaltung, sichere Eingabeverarbeitung und Betreiberprüfung bei. Dokumentiere Eingabedaten, Verarbeitungsort, Kontrolle über Schlüssel und Aufbewahrung von Ausgaben und Protokollen.
+
+Priorisiere Befunde nach betroffenem Schutzgut, erreichbarer Schnittstelle, Datenempfindlichkeit, Ausnutzbarkeit, Geschäftsfolgen und bestehenden Schutzmaßnahmen. Eine CVE-Bewertung hilft beim Einschätzen anfälliger Komponenten. Sie bewertet allein weder einen Pfad zur Prompt-Injektion noch Modellverhalten oder Folgeschäden. Halte Belege und Unsicherheit pro Schweregrad fest und prüfe den konkreten Pfad nach der Abhilfe erneut. Vergleiche mit der [Lernzielübersicht für CY0-001](/secai-plus-start/) und den veröffentlichten Sicherheitsunterlagen der Plattform.
+
+## Grenzen der Kontrollen und Aussagekraft der Belege
+
+Kontrollen senken Risiken ohne Sicherheitsgarantie. Filter und Schutzmechanismen übersehen mitunter indirekte, mehrsprachige, kodierte oder mehrstufige Angriffe. Kombiniere sie mit minimalen Werkzeugrechten, Ausgabeprüfung, Freigaben für folgenreiche Aktionen und Tests anhand echter Datenflüsse. Ein bestandener Test gilt nur für diesen Fall und diese Konfiguration.
+
+Ein Konfidenzwert hilft nur bei Kalibrierung für die Aufgabe und Prüfung gegen bekannte Ergebnisse. Hohe Werte garantieren keine Richtigkeit. Viele generative Modelle liefern keine aussagekräftige Wahrscheinlichkeit für faktische Korrektheit. Verlange bei folgenreichen Fehlern unabhängige Belege oder menschliche Prüfung.
+
+Gewöhnliche Inferenz verschlüsselt Daten während der Verarbeitung nicht automatisch. Bei geeigneter Hardware, Arbeitslast, Attestierung und Schlüsselfreigabe schützt vertrauliches Rechnen bestimmte Prozesse vor einigen Infrastrukturbetreibern. Halte die Vertrauensgrenze fest und dokumentiere, welche Daten weiterhin einsehbar sind. Prüfe vor einer Löschbestätigung die Schwärzung in Replikaten, Caches, Protokollen, Sicherungen und abgeleiteten Datensätzen.
+
+## Ein teamübergreifendes Suchergebnis untersuchen
+
+Ein Assistent zitiert in einer Antwort an einen Helpdesk-Nutzer ein geschütztes Gehaltsdokument. *Wo fiel die erste falsche Zugriffsentscheidung?*
+
+| Lernziel | Prüfung | Erwartete Entscheidung |
+|---|---|---|
+| **2.1 Bedrohungsmodell** | Verfolge die Anfrage über Gateway, Abrufdienst, Modell und Antwortcache. | Markiere Wechsel von Identität oder Dokumentrechten. |
+| **2.2 Systemkontrollen** | Vergleiche eine neue und eine zwischengespeicherte Antwort mit synthetischen Daten. | Der Cache muss die Rechte des aktuellen Aufrufers beachten. |
+| **2.3 Zugriff** | Vergleiche Abrufe durch Gehaltsprüfer und Helpdesk-Nutzer. | Nur der Prüfer erhält die geschützte Passage. |
+| **2.4 Datenverarbeitung** | Prüfe den Text für das Modell. | Entferne unzulässige Passagen vor der Inferenz, auch bei späterer Filterung. |
+| **2.5 Überwachung** | Verknüpfe Anfrage-ID, Rolle, Dokument-ID, Richtlinienentscheidung und Cache-Status. | Ermögliche die Rekonstruktion ohne Gehaltstexte im Protokoll. |
+| **2.6 Reaktion** | Kläre, ob die Passage aus dem Abruf oder dem gemeinsamen Cache stammt. | Grenze den Pfad ein, korrigiere Filterung oder Cache-Trennung und prüfe beide Rollen nach Entzug erneut. |
+
+**Nachtest vorsichtig auswerten.** Nach Entzug der Gehaltsrolle des Prüfers müssen beide Nutzer eine Ablehnung erhalten. Nutze einen weiteren berechtigten Prüfer als Positivkontrolle, damit ein Totalausfall nicht als erfolgreiche Korrektur gilt.
 
 ## Nächste Schritte
 

@@ -257,6 +257,8 @@ FAIL: IMPLEMENTATION_CONFLICT
 
 **Aby sprawdzić nieaktualny kontekst, zmień tymczasową kopię bazy** po przechwyceniu, a następnie wykonaj walidację względem niej. Uzgodnienie wymaga odczytania zmienionego źródła, decyzji, czy propozycja nadal obowiązuje, ponownego przechwycenia i zamówienia świeżego przeglądu. Sama podmiana skrótów zmienia tylko zapis dowodów.
 
+**Ręcznie sprawdź drugi wiersz instrukcji.** Program porównuje z okresem retencji tylko pierwszy wiersz `runbook.md`. Jeśli jest poprawny, późniejsze twierdzenie o faktycznym usuwaniu danych umknie kontroli. Zaznacz nieudokumentowane twierdzenie w widoku różnic i wstrzymaj przegląd, aż instrukcja dokładnie opisze symulację.
+
 ## Przejrzyj pracę agenta i CI
 
 **Wyznacz agentowi ograniczony kontrakt wyniku.** Poproś o różnicę, wykonane kontrole, wersje źródeł, nierozstrzygnięte pytania i niewykonane działania. Sprawdzaj rzeczywiste pliki i wynik poleceń zamiast przyjmować deklarację „wszystkie testy przeszły” jako dowód.

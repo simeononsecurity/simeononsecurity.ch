@@ -106,6 +106,10 @@ Zusätzlich zu den zuvor genannten Kommandozeilen-Tools verwenden Netzwerkadmini
 | **show config** | Der Befehl show config wird verwendet, um die Konfiguration eines Netzwerkgeräts anzuzeigen. Er zeigt die laufende Konfiguration, einschließlich Schnittstelleneinstellungen, Routing-Protokollen, Access Control Lists (ACLs) und anderen gerätespezifischen Konfigurationen. Netzwerkadministratoren nutzen diesen Befehl häufig, um Gerätekonfigurationen zu überprüfen und konfigurationsbezogene Probleme zu beheben. |
 | **show route** | Der Befehl show route zeigt die Routing-Tabelle eines Netzwerkgeräts an. Er zeigt die vom Gerät erlernten Routen und die zugehörigen Next-Hop-Router. Netzwerkadministratoren verlassen sich auf diesen Befehl, um Routing-Informationen zu überprüfen, Routing-Probleme zu beheben und eine korrekte Paketweiterleitung sicherzustellen. |
 
+**Konfiguration (5.5).** Der Tabelleneintrag `show config` hängt von der Plattform ab. Cisco IOS zeigt mit `show running-config` die aktive und mit `show startup-config` die gespeicherte Startkonfiguration. Abweichungen erklären, warum eine Änderung nach dem Neustart verloren gehen kann.
+
+**Switch (5.5).** Die Prüfung nennt `show mac-address-table`. Viele Cisco-Switches verwenden `show mac address-table`. Vergleichen Sie die gelernte MAC-Adresse, das VLAN und den Port mit der VLAN-Zuordnung des Zugangsports in `show vlan`. Soll der Rechner in VLAN 30 liegen, während beide Ansichten den Port VLAN 20 zuordnen, prüfen Sie zuerst die Portzuordnung und erst danach die IP-Einstellungen des Rechners.
+
 ______
 
 ## Überlegungen bei der Verwendung von Netzwerksoftware-Tools und Befehlen
@@ -145,3 +149,29 @@ Netzwerksoftware-Tools und Kommandozeilen-Dienstprogramme spielen eine entscheid
 - [Tftpd32](https://tftpd32.jounin.net/)
 - [SolarWinds TFTP Server](https://www.solarwinds.com/free-tools/free-tftp-server)
 - [CompTIA Network+ Prüfungsziele](https://www.comptia.org/certifications/network)
+- [Aktuelle Prüfungsziele für CompTIA Network+ N10-009, Version 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
+## Protokolle zur Nachbarerkennung vergleichen (Prüfungsziel 5.5)
+
+LLDP ist das herstellerunabhängige IEEE-Protokoll zur Geräteerkennung auf der Sicherungsschicht. CDP ist das proprietäre Erkennungsprotokoll von Cisco. Beide melden im aktiven Zustand benachbarten Geräten Kennung, Port und Fähigkeiten. Wählen Sie ein beidseitig unterstütztes Protokoll, prüfen Sie die Zuordnung der lokalen und entfernten Ports und beachten Sie vor der Aktivierung in nicht vertrauenswürdigen Segmenten die Richtlinien.
+
+## Stromversorgung und Adressauflösung auswerten (Prüfungsziel 5.5)
+
+**Stromversorgung.** Auf kompatiblen PoE-Switches liefert die Befehlsgruppe `show power` Leistungsdaten. Auf Cisco Catalyst zeigt `show power inline` Leistungsbudget, Verbrauch und Portstatus. Von 120 W sind 110 W vergeben. Ein neuer Zugangspunkt benötigt 15 W, also 5 W mehr als die übrigen 10 W. Prüfen Sie Portgrenze und Ablehnungsgrund, bevor Sie das Kabel verdächtigen.
+
+**Nachbarn.** Vergleichen Sie auf einem geeigneten Router mit `show arp` jede IPv4-Adresse mit Hardwareadresse und lokaler Schnittstelle. Erreicht PC-A über R1 den Server SRV1, sollte PC-A die MAC-Adresse des lokalen Gateways kennen. R1 ermittelt die Serveradresse im direkt angeschlossenen Server-VLAN. Ein fehlender Eintrag vor dem ersten Datenverkehr sagt wenig aus. Wiederholen Sie die Prüfung nach einem genehmigten Verbindungsversuch.
+
+Fehlt dem Simulator PoE, üben Sie mit diesen Werten. Kennzeichnen Sie die Rechnung getrennt von beobachteten Geräteausgaben.
+
+### Nachweise für einen einseitigen Ausfall wählen (Prüfungsziel 5.5)
+
+Die Überwachungsgrafik zeigt Anfragen ohne Antworten. Der Dienstverantwortliche meldet erfolgreiche Transaktionen. Prüfen Sie den Messpunkt, bevor Sie auf Paketverlust schließen.
+
+| Frage | Geeigneter Nachweis |
+|---|---|
+| Erfasste die Überwachung beide Richtungen? | Vergleichen Sie Quellports und Richtungen der Portspiegelung mit dem dokumentierten Pfad. Ein überlastetes Spiegelziel verliert Kopien trotz erfolgreicher Weiterleitung im Produktivnetz. |
+| Gibt es eine eigene Kopie des Datenverkehrs? | Ein Netzwerkabgriff (TAP) kopiert den Verkehr zur Analyse. Manche Geräte trennen die Richtungen auf zwei Ausgänge. Prüfen Sie beide Eingänge im genehmigten Messprotokoll. |
+| Endet das Kabel an der richtigen Dose? | Tongenerator und Sonde identifizieren die Leitung. Ein Kabeltester prüft die Aderbelegung. Beide erkennen keine Funkstörungen. |
+| Ist der Funkkanal belegt? | Ein WLAN-Analysator zeigt benachbarte Netze, Kanäle und Signalpegel. Vergleichen Sie diese mit den Zählern zur Funkzeitbelegung am Zugangspunkt. Ein Geschwindigkeitstest misst den Durchsatz auf dem gewählten Pfad. |
+
+**Entscheidung.** Im Beispiel erfasste die Überwachung nur die Anfragerichtung. Dokumentieren Sie die Messlücke und vergleichen Sie eine genehmigte bidirektionale Stichprobe mit derselben Transaktion im Anwendungsprotokoll. Speichern Sie nur genehmigte Daten.

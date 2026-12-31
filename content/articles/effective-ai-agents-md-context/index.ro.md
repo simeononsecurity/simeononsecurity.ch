@@ -100,6 +100,8 @@ Nu edita încă fișierele.
 
 **Nu introduceți date de autentificare în aceste fișiere.** În proiectele reale folosiți gestionarea secretelor aprobată. Laboratorul nu are nevoie de tokenuri sau variabile de mediu.
 
+**Verificați trimiterile după resetare.** La o nouă extragere a arhivei obțineți ambele fișiere de cerințe. Pentru filtru, cereți cititorului să indice rândul care enumeră `open` și `done`. Pentru proiectul final, întrebați unde se definește structura raportului gol. Dacă ambele răspunsuri trimit la același fișier, corectați descrierea sarcinii înainte de a preda lucrarea.
+
 ## Exersați și verificați
 **Rezultat:** un `AGENTS.md` local curat cu cele șase puncte de mai sus și, opțional, un `CLAUDE.md` care îl importă. Primele trei puncte numesc cerința, implementarea și testele. Păstrați fișierele în copia extrasă. Rulați solicitarea despre conflict cu agentul sau răspundeți manual.
 

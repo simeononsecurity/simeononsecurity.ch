@@ -233,6 +233,8 @@ if __name__ == "__main__":
 
 **Conserva una copia modificata che superi i test del filtro** durante le lezioni sul contesto e sulla verifica dei risultati. Se hai usato questo esempio completo per ripristinare il lavoro, conserva la nuova copia con i test del filtro superati per quelle lezioni. Mantieni il diff e il resoconto dei test fuori dal laboratorio. Ripristina il progetto iniziale prima della lezione sulla delega oppure elimina un tentativo non riuscito per ripartire da zero.
 
+**Individua i filtri invertiti.** Copia solo le prime tre voci dell’elenco fornito in un file JSON temporaneo separato. Le attività con ID 1 e 3 sono completate. Quella con ID 2 è aperta. Genera il rapporto da questo file con un filtro alla volta. Dovresti ottenere 1 attività aperta e 2 completate. Risultati invertiti rivelano un errore che i conteggi iniziali uguali nascondevano.
+
 ## Esercitati e verifica
 
 **Il tuo risultato:** un diff del laboratorio e una registrazione di revisione in quattro righe che copra ambito dei file, comportamento predefinito, comportamento filtrato e input non valido. Annota nome e versione dello strumento in appunti privati per riprodurre un problema specifico della versione.

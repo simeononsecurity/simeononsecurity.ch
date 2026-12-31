@@ -257,6 +257,8 @@ FAIL: IMPLEMENTATION_CONFLICT
 
 **Für veralteten Kontext änderst du eine Wegwerfkopie der Basis** nach der Erfassung und prüfst gegen sie. Ein Abgleich verlangt, die geänderte Quelle zu lesen, über die weitere Gültigkeit des Vorschlags zu entscheiden, die Basis erneut zu erfassen und eine neue Prüfung einzuholen. Das bloße Ersetzen von Hashes ändert nur den Nachweisdatensatz.
 
+**Prüfe die zweite Zeile der Betriebsanleitung von Hand.** Das Prüfprogramm vergleicht nur die erste Zeile von `runbook.md` mit der Aufbewahrungsfrist. Stimmt sie, fällt eine spätere Behauptung über echte Löschungen nicht auf. Markiere die unbelegte Aussage im Änderungsvergleich. Pausiere die Prüfung, bis die Anleitung die simulierte Übung korrekt beschreibt.
+
 ## Agentenarbeit und CI prüfen
 
 **Gib dem Agenten einen klar begrenzten Ausgabeauftrag.** Fordere den Diff, ausgeführte Prüfungen, Quellrevisionen, offene Fragen und nicht ausgeführte Aktionen an. Prüfe tatsächliche Dateien und Befehlsausgaben, statt „alle Tests bestanden“ als Beleg zu akzeptieren.

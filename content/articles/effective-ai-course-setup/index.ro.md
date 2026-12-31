@@ -123,6 +123,8 @@ git status --short
 
 **Verificați partajarea înainte de încărcare.** Membrii proiectului pot avea acces la fișiere. Respectați politica organizației pentru activitatea reală. Cursul folosește date fictive, deci laboratorul nu cere o aprobare specială.
 
+**Verificați ce copie ați deschis.** Dacă rulați programul din două foldere diferite, în ambele cazuri puteți obține `Total tasks: 4`. Comparați folderul deschis în editor cu directorul de lucru din terminal. După resetare, deschideți folderul nou în ambele locuri. Altfel, riscați să modificați o copie și să o testați pe cealaltă.
+
 ## Exersează și verifică
 
 **Rezultatul tău:** notează traseul ales, cele cinci câmpuri preliminare, numărul din raport, rezultatul testelor și metoda de resetare. Folosește o copie nouă pentru a confirma că știi să resetezi laboratorul.

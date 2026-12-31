@@ -43,6 +43,12 @@ Start with facts from the sample data. Use a confidence label for each mapping.
 
 **Do not force every event into ATT&CK.** Business context, incident impact, and response authority sit outside a technique map.
 
+### Distinguish task registration from execution
+
+Read the scheduled-task row above as the **configured action**. Event `E-2005` records `scheduled_task_create` and names the script in `task_action`. Assign high confidence to registration. Leave the first run and its outcome unknown until a task history entry or linked process event establishes execution.
+
+The mailbox example has a similar limit. Event `A-1005` describes a rule to move invoices and mark them read. Check message history before claiming any invoice moved. The rule name alone gives no evidence about whether the rule itself was visible in the user's mail client.
+
 ## Write a Strategy Card
 
 Create a card for the Word-to-PowerShell behavior.
@@ -59,6 +65,8 @@ ATT&CK references: technique T1059.001 plus relevant Detection Strategy and Anal
 ```
 
 The card starts with behavior and evidence. ATT&CK supplies vocabulary and related logic. **Your environment supplies thresholds, exclusions, and response actions.**
+
+Apply the **60-second window** to the two process starts. Word begins at 13:59:28 UTC and PowerShell follows 48 seconds later. Task creation comes 54 seconds after PowerShell, but 102 seconds after Word. Name the starting event for each comparison so another analyst knows which events qualify.
 
 ## Practice Steps
 

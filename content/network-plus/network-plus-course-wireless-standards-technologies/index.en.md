@@ -83,6 +83,7 @@ Select authentication and encryption together. For a new network, prefer WPA3 wh
 | WPA3-Enterprise | 802.1X/EAP with WPA3 protections | Managed users where devices and infrastructure support it |
 
 Do not treat a hidden SSID or MAC filter as a replacement for these controls. The [CompTIA N10-009 objectives](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4) include 6 GHz, WPA2, WPA3, and personal versus enterprise authentication.
+- [current N10-009 objectives, version 6.0 PDF](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 
 ### SSID Configurations
 
@@ -107,6 +108,22 @@ Remember to stay up to date with the latest advancements and government regulati
 - [Federal Communications Commission (FCC)](https://www.fcc.gov/)
 - [WiFi Alliance](https://www.wi-fi.org/)
 
+
+## Identify the wireless network and access point (objective 2.3)
+
+The SSID names a wireless network as clients see it. An extended service set can use the same SSID across multiple access points, each with a distinct BSSID for a radio interface. Unrelated nearby networks can also reuse the same SSID. Use BSSID, channel, and controller inventory to identify the actual access point during troubleshooting. A matching SSID alone does not prove that two radios belong to one managed network.
+
+### Plan a second radio and check a roam (objectives 2.3 and 5.4)
+
+Use a proposed second staff AP on paper. Keep the shared lab’s IoT AP separate. In an **infrastructure** network, clients associate with an AP. An **ad hoc** network links peers directly. A **mesh** uses links among nodes for backhaul. A **point-to-point** bridge joins two fixed locations, often with directional antennas.
+
+An **autonomous AP** holds its own configuration. A **lightweight AP** receives central policy from a controller. Apply the same staff network name, also called the extended service set identifier (ESSID), and compatible security settings across both staff APs. Record a different BSSID for each radio.
+
+- **Channel plan.** In a US deployment using 20 MHz channels at 2.4 GHz, choose among non-overlapping channels 1, 6 and 11 after checking local use. For a fictional survey with heavy use on 1, moderate use on 6 and an idle 11, start with 20 MHz on 11 for one AP and retest. Wider channels consume more spectrum. Signal strength alone does not identify a quiet channel.
+- **Regulatory check.** IEEE 802.11h includes dynamic frequency selection (DFS) and transmit power control. On applicable 5 GHz channels, radar detection requires a channel change. Compare channel events with disconnect times.
+- **Band steering.** An AP encourages capable clients toward another band, such as 5 GHz. The client makes the association decision. Check 6 GHz support on both client and AP before relying on additional capacity.
+
+**Roaming case.** A laptop moves between two offices. Signal stays strong, the BSSID changes, then authentication fails. Compare the second AP’s security profile and authentication logs first. If authentication succeeds but the client loses its gateway, compare VLAN assignments. In the supplied survey, subtract noise in dBm from received power in dBm to get SNR in dB. The storage reading gives `−74 − (−89) = 15 dB`.
 
 ## Next Steps
 

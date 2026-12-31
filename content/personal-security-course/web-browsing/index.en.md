@@ -157,6 +157,10 @@ Permissions revoked:   camera / microphone / location / notifications
 
 {{< figure src="browser-tracking-stateful-vs-stateless.webp" alt="Diagram contrasting stateful tracking through cookies and local storage with stateless tracking through browser fingerprint attributes, showing which countermeasure applies to each" >}}
 
+## Check One Permission at a Time
+
+Suppose a video call shows a blank preview. Check the **site permission** for the exact meeting site and the **operating system permission** for the browser. Either layer might block camera access. Change one setting, retry the preview without joining a call and reverse any unnecessary grant. If both layers allow access, check the selected camera and its physical shutter.
+
 ## Practice and Verify
 
 Create a fresh browser profile. Keep your daily profile closed during this test.

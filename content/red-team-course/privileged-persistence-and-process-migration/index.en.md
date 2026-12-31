@@ -183,6 +183,10 @@ Restoration action, owner, and verification:
 
 **Expected reasoning:** The one-shot fixture succeeded within its stated lifecycle, but boot persistence was not tested. Migration supplies no benefit to this short benign task unless the exercise explicitly studies a process transition. A missing marker needs execution and collection checks before attributing failure to SCM.
 
+## Interpret a missing completion marker
+
+A classroom service reports a successful stop. The expected output folder contains no marker. The support log shows the folder was archived before the reviewer looked. **Check the archive manifest and collection time** before classifying the run. If neither source establishes marker creation, record the stopped state and leave task completion unresolved.
+
 ## Self-Check and Answers
 
 | Question | Expected reasoning |

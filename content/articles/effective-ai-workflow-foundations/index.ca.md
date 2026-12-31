@@ -108,6 +108,8 @@ Canvi factual: hora d’inici corregida de les 18 h a les 19 h.
 
 **No deleguis una tasca poc clara.** Cada col·laborador addicional necessita una pregunta delimitada i una manera de comprovar-ne el resultat. Les lliçons següents mostren quan el treball en paral·lel compensa.
 
+**Prova un esborrany amb una promesa de més.** Suposa que el correu corregit diu «Les portes s’obren a les 18.45 h». El programa confirma l’inici a les 19 h, però no indica l’hora d’obertura. Marca la comprovació de la resta de dades com a fallida. Treu de l’esborrany la promesa sense fonament i torna a puntuar el correu.
+
 ## Practicar i comprovar
 
 **El teu artefacte:** desa un paquet de tasca per a una tasca innòcua que controlis. Inclou el resultat desitjat, una font autoritzada, dos límits i una comprovació de finalització. Executa’l una vegada a l’eina de xat triada.

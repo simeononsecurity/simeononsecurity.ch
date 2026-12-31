@@ -40,11 +40,15 @@ python3 inspect_packet.py sample-provenance-wrong-source.json
 
 **Expected result:** Both runs print field comparisons and a signature status. Record the fields, decisions, and exit codes before interpreting them. On Windows, use `py -3` and `$LASTEXITCODE`. If your files differ from the fixture, extract a fresh archive.
 
+**Record signature status separately for each run.** The wrong-source branch of `inspect_packet.py` exits immediately after printing `HOLD: illustrative policy mismatch`. Only the matching branch prints `Signature not verified`. Write `not run` for signature verification in both rows and quote only the lines each command prints.
+
 ## Run the Failure Path
 
 **First verify the good release, then the tampered release.** Use the two commands in the [lab lesson](/secure-cicd-course/04-tampered-release-lab/). Record each digest result and exit code. Decide what each result proves and whether other release gates are satisfied. The lab's checksum alone cannot approve publisher identity.
 
 **Add a wrong-source case.** Assume a cryptographically valid attestation names another repository. Record your decision and name the mismatched field. This checks policy, not cryptography.
+
+**Keep the decisions separate.** In your packet, use one row for each candidate file and one for the overall release. If a candidate passes the byte check but the dependency owner has yet to review the parser, name the open review and who owns the next decision. A reviewer should see why a successful comparison and a pending release coexist.
 
 ## Assess Your Packet
 

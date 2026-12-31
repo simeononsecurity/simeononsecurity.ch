@@ -46,4 +46,6 @@ You pass when your score reaches **8 out of 10** and questions **1, 2, 4, and 5*
 - [ ] Every missed answer has a corrected reason
 - [ ] Every related course artifact reflects the correction
 
+For a missed approval question, point to the tool operation and the service that enforces the decision. Recheck that a changed operation requires a fresh approval. Keep the original result, corrected reason and repaired approval record together.
+
 Continue with the [Security Capstone](/secure-ai-agents-mcp-course/06-capstone/) after you pass both gates.

@@ -90,6 +90,8 @@ codex mcp list
 
 **W wariancie wyłącznie przeglądarkowym** przeczytaj [oficjalną stronę AGENTS.md](https://learn.chatgpt.com/docs/agent-configuration/agents-md) i uzupełnij ten sam rejestr weryfikacji. Oznacz wykrywanie i uruchamianie narzędzi jako „nie wykonano”. Ten wariant uczy sprawdzania źródeł, ale nie potwierdza działania MCP.
 
+**Odróżnij przydatną odpowiedź od udanego odczytu.** Załóżmy, że wyszukiwanie zwraca prawidłowy tytuł, ale przy otwieraniu strony upływa limit czasu. Zapisz, że wyszukiwanie się powiodło, a odczyt strony pozostał niepełny. Wizyta w przeglądarce dostarcza dowodu do weryfikacji źródła. Zachowaj w raporcie informację o nieudanym odczycie przez narzędzie.
+
 ## Ćwicz i sprawdź
 
 **Twój rezultat:** pięciowierszowy rejestr połączenia: nazwa serwera, nazwa narzędzia, adres źródła, zaobserwowany wynik i dowód usunięcia. Nie umieszczaj tokenów ani identyfikatorów konta na zrzutach ekranu i w logach.

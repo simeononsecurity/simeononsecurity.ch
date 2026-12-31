@@ -76,6 +76,10 @@ Git powinien zgłosić nowy identyfikator commita, a potem udany push do `main`.
 
 **Lokalnie wygeneruj `.github/CODEOWNERS`** z prawdziwymi uchwytami kont w piaskownicy. Wpisuj uchwyty bez początkowego znaku **`@`**. Tożsamości kont przechowuj w prywatnym laboratorium, a nie w publicznych dowodach ćwiczenia.
 
+**Zapisz wiersze kodu Python osobno.** Poniższe polecenie powłoki przekazuje skrypt przez standardowe wejście. Po uruchomieniu całego bloku przy pierwszym pytaniu brakuje danych wejściowych i Python zgłasza wyjątek `EOFError`. Skopiuj tylko wiersze od `from pathlib import Path` do wiersza kończącego się na `paths.items()))` włącznie do nowego pliku o nazwie `make-owners.py` w katalogu bezpośrednio nad katalogiem laboratorium.
+
+W katalogu głównym laboratorium sprawdź, czy plik **`.github/CODEOWNERS`** już istnieje, zanim uruchomisz **`python3 ../make-owners.py`**. Skrypt nadpisuje cały plik. Jeśli masz już reguły przypisania odpowiedzialności, użyj nowego laboratorium. Na każde pytanie podaj jedną nazwę użytkownika, a następnie sprawdź wszystkie 12 wpisów. Upewnij się, że obok `/requirement.json` widnieje osoba odpowiedzialna za produkt, a obok `/runbook.md` osoba odpowiedzialna za utrzymanie systemu.
+
 ```bash
 python3 - <<'PY'
 from pathlib import Path
@@ -206,6 +210,8 @@ Propozycje -> Issues i gałęzie propozycji
 | **Administrator publikuje mimo reguły** | Sprawdzona tożsamość omija granicę | Sprawdź ustawienia omijania i uprawnienia |
 
 **Wspólny dowód kursu zapisuj z rolą i działaniem, bez ujawniania danych konta.** Oryginalne rekordy wykonawców zachowaj prywatnie do dyspozycji recenzenta. Zestaw konfigurację reguły, próbę operacji, odmowę i wynikową chronioną rewizję.
+
+**Przetestuj ścieżkę z dwiema kopiami.** Zapytaj recenzenta, gdzie po scaleniu sprawdzi opublikowany okres retencji. Plik `config.json` w katalogu głównym chronionej gałęzi podaje wartość ustawienia. Kopia w `baseline/` zawiera dane testowe. Jeśli czytelnik na ich podstawie poda 7 dni, dodaj do mapy pełną ścieżkę źródła i gałąź.
 
 ## Kontrola ukończenia repozytorium
 

@@ -42,4 +42,6 @@ coverCaption: "Score the security gate before you begin the capstone."
 
 Record your closed-book score and your score for questions 4, 6, 8, 9, and 10. Pass when the total reaches 8 out of 10, all five security questions are correct, and every miss links to a repaired lesson artifact.
 
+For a missed listener or gateway question, record which process accepts the connection, which policy governs access and which observed result supports your answer. Score the revised security answer separately from the first attempt.
+
 Continue with the [Local AI Server Capstone](/local-ai-secure-server-course/07-capstone/) after you meet both gates.

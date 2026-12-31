@@ -88,6 +88,8 @@ Si el traspàs contradiu una font actual, informa’n.
 
 **Si l’assistent perd una restricció,** atura l’edició, torna a obrir la font i repeteix el paquet de tasques. Sovint una sessió nova amb un traspàs breu i verificat requereix menys atenció que corregir repetidament un xat llarg confús.
 
+**Comprova què ha après el lector següent.** En un segon traspàs, omet els recomptes esperats després del filtratge. Demana al lector que trobi els identificadors de les tasques obertes a `tasks.json`. Els identificadors 2 i 4 expliquen el recompte de dues tasques. Si el lector no té accés al fitxer, hauria de demanar la mostra o marcar la resposta com a no verificada.
+
 ## Practica i comprova
 
 **El teu artefacte:** un traspàs de menys de 180 paraules, desat fora del laboratori. Marca cada línia com a font, resultat observat, decisió o acció pendent. Dona’l a una sessió nova i anota si identifica els dos valors d’estat acceptats i la comprovació següent.

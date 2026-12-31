@@ -98,6 +98,12 @@ python3 task_report.py tasks.json --format invalid
 
 **Verwacht gedrag:** de tests slagen. Beide tekstcommando’s tonen `Total tasks: 4`. Het JSON-commando retourneert één object met `total` 4, `by_status.open` 2 en `by_status.done` 2. Een ongeldig formaat eindigt met een niet-nulstatuscode. De tests behandelen ook een lege invoer en een taak zonder tekstuele `status`. Lees de waargenomen foutuitvoer en exitcode voor deze gevallen.
 
+**Controleer beide gevallen rechtstreeks.** De tests in de voorbeelduitwerking vangen de uitvoer van het programma op. Sla in de map direct boven de labmap `[]` op in een nieuw bestand met de naam `empty.json` en `[{"id": 1}]` in een nieuw bestand met de naam `missing.json`. Laat `tasks.json` ongewijzigd.
+
+1. Voer **`python3 task_report.py ../empty.json --format json`** uit vanuit de hoofdmap van het lab. Verwacht exitcode 0, een totaal van 0 en een leeg object `by_status`.
+2. Voer **`python3 task_report.py ../missing.json --format json`** uit. Verwacht een exitcode ongelijk aan nul en een foutmelding die `status` noemt. Controleer de code meteen met **`echo $?`** in een POSIX-shell of met **`$LASTEXITCODE`** in PowerShell.
+3. Herhaal de tweede controle zonder `--format json`. Als de telling in tekstmodus slaagt, hanteren de twee formaten verschillende regels voor de invoer.
+
 | Controlepunt | Bewijs van slagen | Herstel bij mislukking |
 |---|---|---|
 | **Projectbrief** | Herinnering noemt 19.00 uur | Ververs de planningsbron |
@@ -115,6 +121,8 @@ python3 task_report.py tasks.json --format invalid
 **Schrijf buiten de labmap een overdracht van minder dan 180 woorden.** Vermeld de revisie van de capstone-eis, gewijzigde bestanden, exact testcommando en resultaat, tekst- en JSON-uitvoer, controles voor ongeldige invoer, gebruikslog en openstaande actie. Open een nieuwe sessie en vraag welke JSON-sleutels gelden en of de functie is geslaagd.
 
 **Verwacht antwoord:** de nieuwe sessie noemt `total` en `by_status`, verwijst naar revisie 1, meldt alleen waargenomen controles en wijst op iedere ontbrekende controle.
+
+**Test een status buiten het oefenfilter.** Maak een tijdelijke JSON-lijst met precies één taak met de status `waiting`. De eindopdracht telt elke aanwezige status. Verwacht in totaal 1 taak en slechts één status, `waiting`, met een aantal van 1. Afwijzing zou de twee keuzes van het eerdere filter opleggen aan een andere eis. Laat het oorspronkelijke voorbeeld intact.
 
 ## Antwoordsleutel en beoordelingsrubriek
 

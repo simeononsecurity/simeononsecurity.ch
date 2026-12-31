@@ -84,3 +84,24 @@ ______
 Le dépannage des réseaux est un processus systématique qui consiste à identifier et à résoudre les problèmes des réseaux informatiques. En suivant une méthodologie bien définie, les professionnels de l'informatique peuvent diagnostiquer et résoudre efficacement les problèmes de réseau, minimisant ainsi les temps d'arrêt et garantissant une performance optimale du réseau.
 
 N'oubliez pas de recueillir des informations, d'établir des théories basées sur le modèle OSI, de tester ces théories, de créer un plan d'action, de mettre en œuvre des solutions, de vérifier la fonctionnalité du système et de documenter l'ensemble du processus. En suivant ces étapes et en utilisant les bons outils, vous pouvez devenir un dépanneur de réseau compétent.
+
+## Choisir le point de départ des tests (objectif 5.1)
+
+PC-A n’ouvre pas un site sur SRV1. Demandez ce qui a changé, confirmez le symptôme et vérifiez les causes simples comme un câble débranché ou un nom mal saisi. Consignez séparément les pannes indépendantes pour éviter qu’une réparation en masque une autre.
+
+| Approche | Premier contrôle | Comment choisir la suite ? |
+|---|---|---|
+| **Ascendante** | Examinez l’état de la liaison et le câblage. | Si la liaison fonctionne, vérifiez le VLAN d’accès et les paramètres IP. |
+| **Descendante** | Lisez l’erreur applicative et comparez le nom demandé au nom attendu. | Une erreur de résolution oriente vers les paramètres du résolveur et l’accessibilité du DNS. |
+| **Diviser pour régner** | Testez un service connu pour accepter les requêtes par adresse IP. | En cas de succès, examinez la résolution de noms et les paramètres applicatifs. Sinon, contrôlez la passerelle, la route et les règles de filtrage. |
+
+Un échec de ping admet plusieurs causes. Vérifiez si la destination répond habituellement à ICMP avant de conclure à une rupture de chemin.
+
+### Décider quand transmettre le dossier (objectif 5.1)
+
+Deux utilisateurs appellent après un déplacement de bureaux. Le premier ne voit aucun voyant de liaison. Le second atteint l’application par adresse mais reçoit une erreur de résolution de noms. Ouvrez deux dossiers et reproduisez si possible chaque symptôme dans le laboratoire autorisé.
+
+Pour le premier, un cordon de brassage vérifié rétablit la liaison et l’utilisateur effectue une transaction. Consignez le remplacement, étiquetez le cordon défectueux et actualisez le plan de câblage. Pour le second, le résolveur configuré donne une réponse inattendue. Transmettez au responsable DNS si modifier la zone dépasse vos droits. Joignez la requête, l’enregistrement attendu, la réponse obtenue, l’horodatage et les conséquences métier. Gardez le dossier ouvert jusqu’à la réussite de la tâche initiale par nom.
+
+
+- [Objectifs actuels du N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

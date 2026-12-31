@@ -179,6 +179,8 @@ Inicia el temporitzador quan l'alumne rep la pregunta. Atura'l després que obri
 
 **Ruta de finalització sense índex:** executa les sis preguntes amb el mapa i la cerca nativa, conserva les files completades, explica un error de cerca o un resultat obsolet i tria la ruta directa o una reparació del mapa. Un servei RAG opcional no és necessari per completar el curs. Deixa el seu resultat com No executat quan no hi hagi cap entorn de proves aprovat.
 
+**Avalua una resposta amb la xifra correcta i la font equivocada.** Suposa que la cerca retorna 30 dies d’una proposta substituïda. El requisit vigent també diu 30 dies però exclou les còpies de seguretat. Anota per separat la coincidència del valor, la citació obsoleta i l’excepció omesa. Exigeix rellegir REQ-17 abans d’acceptar l’abast.
+
 ## Tria la ruta funcional més senzilla
 
 **Fes servir la dificultat mesurada per justificar un altre servei.** Si els registres coneguts es resolen ràpidament amb el mapa, un índex afegeix feina d'autorització i invalidació sense resoldre cap problema demostrat. Si fallen cerques repetides de decisions desconegudes, compara una prova de recuperació limitada amb aquests errors concrets.

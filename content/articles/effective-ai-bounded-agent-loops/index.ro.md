@@ -126,6 +126,8 @@ if __name__ == "__main__":
 | **După fiecare editare** | Înregistrează testele exacte, numărătorile, codul de ieșire pentru valoarea nevalidă și fișierele modificate | Acceptă, diagnostichează sau oprește-te |
 | **La epuizarea bugetului** | Înregistrează eroarea rămasă și diferența curentă | Predă fără altă încercare |
 
+**Examinează prima eroare înainte de a consuma o încercare.** Un mesaj de utilizare al programului inițial este compatibil cu lipsa filtrului. O eroare de fișier lipsă înseamnă că testul nici nu a ajuns la comportamentul cerut. Corectează calea către laborator și repetă testul inițial înainte de a începe să numeri încercările de editare. Notează ambele rezultate.
+
 ## Exersează și verifică
 
 **Artefactul tău:** testul controlat care eșuează, rezultatele observate înainte și după, un jurnal al încercărilor și o decizie finală de acceptare sau oprire. Dacă prima editare reușește, înregistrează o singură încercare. Nu inventa o a doua eroare ca să umpli jurnalul.

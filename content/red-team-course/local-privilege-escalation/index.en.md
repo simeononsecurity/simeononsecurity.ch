@@ -175,6 +175,10 @@ Remediation owner and retest evidence:
 
 **Completion standard:** Distinguish configuration exposure from demonstrated execution, identify at least one invalidating condition, and choose a fix at the actual weak boundary. Tightening an unrelated directory does not repair the documented dependency.
 
+## Check for a broken business function
+
+A remediation review shows an ordinary user lost an unintended write grant. The application owner also reports a failed scheduled update. **Keep the change open** until the owner checks the updater’s required access and records a successful maintenance cycle. Restore only the approved service permission if the review confirms a missing grant.
+
 ## Self-Check and Answers
 
 | Question | Expected reasoning |

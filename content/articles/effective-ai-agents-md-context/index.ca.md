@@ -100,6 +100,8 @@ Encara no editis cap fitxer.
 
 **No posis credencials en aquests fitxers.** En projectes reals, fes servir la gestió de secrets aprovada. Aquest laboratori no necessita tokens ni variables d’entorn.
 
+**Revisa les referències després del restabliment.** Quan tornes a extreure l’arxiu, obtens tots dos fitxers de requisits. Per al filtre, demana al lector que assenyali la línia que enumera `open` i `done`. Per al projecte final, pregunta on es defineix l’estructura de l’informe buit. Si totes dues respostes apunten al mateix fitxer, corregeix la descripció de la tasca abans de delegar-la.
+
 ## Practica i comprova
 **Resultat:** un `AGENTS.md` local net amb els sis punts anteriors i, opcionalment, un `CLAUDE.md` que l’importa. Els tres primers punts indiquen requisit, implementació i proves. Mantén els fitxers a la còpia extreta. Prova la petició de conflicte amb l’agent o respon-la manualment.
 

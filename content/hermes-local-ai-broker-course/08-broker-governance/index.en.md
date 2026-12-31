@@ -218,6 +218,12 @@ Token budgets cap volume. **Cost budgets** cap spend. The broker tracks per-key 
 
 Uncontrolled inference spend is **[OWASP LLM10:2025 Unbounded Consumption](https://genai.owasp.org/llmrisk/llm102025-unbounded-consumption/)**, and the financial form of it is **Denial of Wallet**. Per-key cost budgets are the direct control for it. On a hosted backend they bound your bill. On a local runtime they bound how long your GPU runs for any one caller.
 
+### Compare the caller and tenant limits
+
+Suppose a caller has **12,000 tokens** left today and the shared tenant has **3,000**. With both limits active, the caller has at most 3,000 tokens available before other requests consume more. A second caller using 2,000 leaves at most 1,000 for the first caller. Raising the first key’s allowance alone changes neither result.
+
+A token allowance also gives no fixed number of GPU minutes. Measure run time separately for each model, input length and concurrency level before estimating capacity.
+
 ## Who Reads Usage
 
 The `/usage` endpoint is **scope-aware**. A user key reads only its own counters. An admin key reads every key's usage, broken down by key. A leaked user key exposes one caller's numbers, not the whole fleet's spend.

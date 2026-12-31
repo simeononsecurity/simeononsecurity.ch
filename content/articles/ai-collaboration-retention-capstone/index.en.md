@@ -263,6 +263,8 @@ Decision: Supported for synthetic GitHub-first track only
 
 Replace every illustrative reference with an observed sandbox artifact. Repeat the full package for the mixed track with its own source versions and reviews. The reviewer should reject a copied GitHub approval in the mixed package.
 
+**Grade a missing observation.** Suppose all eight GitHub-first cases have support and the mixed track has seven. The contributor saw an error on the eighth case, but nobody checked the resulting page version. Keep the mixed track incomplete. Ask the observer to locate the page history for the attempt or repeat the case from a reviewed baseline.
+
 ## Write a Bounded Decision
 
 **A useful closing decision names the next pilot**, not an unrestricted rollout. For example, choose another synthetic export setting with the same roles and direct lookup route, while leaving real data and automated publication out of scope.

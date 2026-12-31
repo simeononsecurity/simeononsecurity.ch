@@ -119,6 +119,54 @@ Remember, network security is an ongoing process, and it's important to regularl
 - Cisco Networking Academy - [https://www.netacad.com/](https://www.netacad.com/)
 
 
+## Exam objective expansion: access enforcement and compliance context
+
+Network access control combines port security, 802.1X, and MAC filtering. Port security limits which source addresses a switch port accepts. 802.1X authenticates a device or user through an access port and commonly uses EAP with a RADIUS service. MAC filtering is a weak identity signal because a MAC address is easy to change or copy. Use it as a limited control, not as the only authentication method.
+
+Use ACLs to restrict traffic by supported address, protocol, port, or direction. URL and content filters apply policy to selected web destinations or categories. Place trusted and untrusted zones deliberately, and use a screened subnet for services which need controlled access from outside. Audit and regulatory requirements depend on the organization and data. PCI DSS applies to scoped payment account data environments, and GDPR applies to personal data processing within its scope. Record which requirement applies and what evidence demonstrates the network control; a certification or audit does not prove that every device is secure.
+
+## Separate federation, second-factor checks, and authorization (objective 4.1)
+
+SAML carries authentication assertions between an identity provider and a service provider. MFA requires more than one factor. Least privilege limits the actions an authenticated identity receives. A valid SAML assertion does not prove that MFA occurred or that the account has only appropriate permissions. Verify assertion conditions, factor policy, role assignment, and resource authorization as separate checks.
+
+## Limit access to industrial telemetry (objective 4.1)
+
+An engineer needs to view a pressure trend during a maintenance shift. **Single sign-on (SSO)** lets the dashboard rely on a session from an identity provider. A time-based one-time password (TOTP) uses a shared secret and a short time interval. If codes fail across several accounts, check clock synchronization before resetting individual factors. Separately, enforce the approved access hours and a read-only role.
+
+- **Certificate trust.** A self-signed certificate needs an independent trust decision. Verify the expected identity and fingerprint through an approved channel before trusting a device certificate. Investigate an unexpected replacement.
+- **Encryption.** Protect readings in transit with an authenticated secure channel. Encrypt stored readings and backups at rest. Restrict key access separately from permission to view a dashboard.
+- **Segmentation.** Keep industrial Internet of Things (IIoT) sensors in a dedicated zone. Permit the required telemetry flow to a collector. Give the dashboard access to the collector without a direct path to issue controller commands.
+
+Check the design against two outcomes. The engineer sees current readings during the shift. The dashboard role has no permission to change a process setting.
+
+## Protect a device administration session (objectives 4.1 and 4.3)
+
+A support engineer needs to read switch status during a maintenance window. Choose controls for three separate decisions.
+
+| Decision | Control and expected result |
+|---|---|
+| Who joined the network? | **RADIUS** supports network admission with 802.1X. A directory queried through **LDAP** supplies account or group information. Network admission alone grants no switch administration rights. |
+| Which actions are permitted? | **Role-based access control (RBAC)** maps the support group to read-only privileges. **TACACS+** supports separate authentication, authorization and accounting for device administration, including command authorization on supported equipment. |
+| Which server received the connection? | For a management web interface, **public key infrastructure (PKI)** links the server identity to a certificate. Check the trusted issuer chain, expected name, validity period and revocation status according to policy. |
+
+**Admission limits.** Network access control (NAC) checks who or what joins a network. Port security limits learned addresses. A copied address still fits a one-address limit, so use authenticated admission for managed devices. Where dynamic ARP inspection relies on DHCP snooping, check for an approved binding for each static lab endpoint before enabling enforcement. A missing binding risks dropping legitimate traffic.
+
+**Key management.** Assign an owner to each private key. Restrict storage and use, track expiration, and stage replacement before renewal deadlines. If a key leaks, follow the incident procedure to replace the key pair and revoke the affected certificate. Verify clients accept the replacement and reject the retired credential under the enforced policy.
+
+**Policy check.** A guest needs a public manual from a web server in a screened subnet. Permit the approved web service from the guest zone and deny guest traffic to the trusted management zone at the policy boundary. URL filtering evaluates the visible destination or path. Content filtering evaluates material such as file type when inspection permits. An encrypted session limits what an intermediary sees. Check the permitted manual request and a denied management request using fictional policy records.
+
+### Rate the risk to an operations dashboard (objective 4.1)
+
+An outdated dashboard has a documented **vulnerability**, a weakness in access checks. A hostile actor poses a **threat**. An **exploit** uses a weakness to produce an unauthorized result. Estimate **risk** from likelihood and business impact, including exposure and existing controls.
+
+Apply the **CIA triad** to three reported outcomes. An unauthorized reader seeing private records affects confidentiality. An incorrect change to a reading affects integrity. Loss of access during a shift affects availability. Prioritize a verified service recovery and independent validation of readings before operators rely on the display.
+
+In **operational technology (OT)**, industrial control systems (ICS) manage physical processes. Supervisory control and data acquisition (SCADA) systems gather readings and support supervisory commands. Keep guest and personal devices outside control zones. Review proposed access with the process owner using a diagram and approved policy records. Avoid live changes during a paper exercise.
+
+### Retire an unused service (objective 4.3)
+
+A replacement switch still offers a legacy management service. Verify the approved administration path and recovery access first. Check service dependencies and obtain change approval. Disable the unused service and unused access ports. Confirm the approved management session still works, the retired listener no longer appears in the device service inventory and monitoring still receives updates.
+
 ## Next Steps
 
 Continue with [Physical Security and Its Importance](/network-plus/network-plus-course-importance-of-physical-security/) and return to the [Network+ course](/network-plus-start/).
@@ -148,6 +196,7 @@ On SW1 enter `ip dhcp snooping`, `ip dhcp snooping vlan 10,40`, and `ip arp insp
 ### Primary reference
 
 - [CompTIA Network+ N10-009 exam objectives](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [current N10-009 objectives, version 6.0 PDF](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 
 
 

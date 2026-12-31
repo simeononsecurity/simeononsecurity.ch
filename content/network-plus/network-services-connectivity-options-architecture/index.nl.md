@@ -159,9 +159,54 @@ SAN's zijn essentieel voor toepassingen die een snelle toegang met lage latentie
 
 Netwerkdiensten, connectiviteitsopties en architecturale raamwerken vormen de basis van moderne communicatie en gegevensuitwisseling. DHCP vereenvoudigt netwerkconfiguratie, DNS vertaalt domeinnamen naar IP-adressen en NTP zorgt voor nauwkeurige tijdsynchronisatie. Inzicht in bedrijfs- en datacenternetwerkarchitectuur, zoals de drielagenarchitectuur en spine- en leaf-architectuur, helpt bij het ontwerpen van schaalbare en efficiënte netwerken. Daarnaast stelt kennis van cloudconcepten en connectiviteitsopties organisaties in staat om weloverwogen beslissingen te nemen over het gebruik van cloudservices. Door deze fundamentele concepten te begrijpen, kunnen netwerkbeheerders robuuste en betrouwbare netwerkinfrastructuren bouwen die voldoen aan de veranderende behoeften van bedrijven.
 
+## Examendoelen voor IPv6-diensten en beheerpaden
+
+IPv6-hosts vormen adressen uit routeradvertenties via automatische adresconfiguratie zonder status (SLAAC). Afhankelijk van het ontwerp levert DHCPv6 ook instellingen. DNSSEC controleert herkomst en integriteit van DNS-gegevens. DNS via HTTPS en DNS via TLS versleutelen het transport tussen client en resolver, maar garanderen op zichzelf geen juiste antwoorden. NTP synchroniseert klokken. Het precisietijdprotocol zorgt op geschikte netwerken voor nauwkeuriger synchronisatie. Network Time Security voegt authenticatie toe aan NTP-verkeer. Kies tijdbron en beveiliging op basis van vereiste nauwkeurigheid en betrouwbaarheid.
+
+Een VPN tussen locaties verbindt netwerken. Een VPN tussen client en locatie verbindt een externe gebruiker. Een portaal zonder aparte client werkt via de browser. Bij een gesplitste tunnel gaan gekozen bestemmingen via het VPN en de overige via de lokale verbinding. Een volledige tunnel stuurt het gerouteerde clientverkeer via de VPN-gateway. Benoem per ontwerp routes, DNS-dienst en controles.
+
+Beheer verloopt via SSH, een grafische interface, een API of een console. Een tussenserver biedt een gecontroleerd toegangspunt. Beheer binnen de band gebruikt het productienetwerk. Beheer buiten de band volgt een eigen pad, handig bij productiestoringen, en vereist eigen toegangscontrole en bewaking. Leg bevoegde gebruikers en de bestemming van toegangslogboeken vast.
+
+## Lokale naamtoewijzingen onderscheiden van DNS-antwoorden (doel 3.4)
+
+Eén werkstation opent de oude site, een tweede bereikt de nieuwe server. Beide krijgen bij directe navraag bij dezelfde DNS-resolver het verwachte antwoord. **Vergelijk het adres van elke toepassing met het antwoord van de resolver.**
+
+Het lokale hosts-bestand koppelt namen aan adressen op één computer. Afhankelijk van besturingssysteem en toepassing krijgt een lokale regel voorrang op DNS. Controleer het bestand, de volgorde van naamomzetting en de toepassingscache op het getroffen werkstation. Een directe DNS-vraag slaat enkele stappen over.
+
+Geef PC-A op papier een verouderde hosts-regel voor `app.lab.example` en SRV1 het actuele DNS-record. Leg uit waarom een wijziging van het gedeelde record andere clients zou hinderen. Controleer na goedgekeurde lokale correctie het gevonden adres en de site-inhoud.
+
+### Een verouderd DNS-antwoord oplossen (doel 3.4)
+
+Onderzoek op papier een geplande serververhuizing. De **primaire server** heeft de bijgewerkte zone. De **secundaire server** krijgt een kopie via zoneoverdracht. Beide geven gezaghebbende antwoorden voor hun zone. Een **recursieve resolver** volgt verwijzingen of gebruikt een opgeslagen antwoord namens de client.
+
+| Bevraagd systeem | Serienummer van de zone | Antwoord voor de dienst |
+|---|---|---|
+| Primaire server | 42 | Nieuw adres |
+| Secundaire server | 41 | Oud adres |
+| Recursieve resolver, niet-gezaghebbend antwoord | Niet getoond | Oud adres, nog 90 seconden TTL |
+
+**Eerste controle.** Onderzoek replicatie naar de secundaire server. Alleen de clientcache verversen laat een gezaghebbende server oude gegevens leveren. Controleer na overeenstemming van de serienummers beide gezaghebbende antwoorden en bevraag de resolver opnieuw na afloop van de oude TTL. Controleer A of AAAA in de voorwaartse zone en PTR in de omgekeerde zone apart. Een wijziging in één zone werkt de andere niet automatisch bij.
+
+### De standaardroute voor IPv6 controleren (doel 3.4)
+
+Een client krijgt een IPv6-adres via DHCPv6 en vindt het AAAA-record van een server. Lokale overdrachten werken, maar er ontbreekt een route buiten het subnet. Controleer de routeradvertentie en de **geldigheidsduur van de router**. Bij nul sluiten hosts de afzender uit als standaardrouter. DHCPv6-adrestoewijzing alleen levert geen standaardgateway. Controleer bij SLAAC ook of het aangekondigde prefix autonome adresconfiguratie toestaat.
+
+### Een toegangspad kiezen tijdens een storing (doel 3.5)
+
+Een routeringsfout in productie blokkeert de normale tussenserver. SSH via dezelfde defecte route in plaats van de grafische interface helpt niet. Kies een goedgekeurde **console buiten de band** met een onafhankelijk pad. Controleer identiteitstoetsing en sessieregistratie vóór onderhoud. Test na herstel het gewone beheer binnen de band vanaf de tussenserver en controleer of automatische API-controles hervatten.
+
+### Een beheerinterface kiezen (doel 3.5)
+
+Gebruik **SSH** voor een versleutelde opdrachtregelsessie, een **grafische gebruikersinterface (GUI)** voor interactieve statuscontrole of een **programmeerinterface voor toepassingen (API)** voor herhaalbare inventarisvragen. Een lokale **console** geeft directe toegang bij netwerkuitval. Een consoleserver op afstand vereist nog steeds een werkende route naar de beheerder. Controleer het beheernetwerk voordat je rekent op herstel op afstand.
+
+### Reserveringen en uitsluitingen onderscheiden (doel 3.4)
+
+Een printer heeft een voorspelbaar adres via DHCP nodig. Een **reservering** koppelt een adres aan de clientidentiteit. Een handmatig ingestelde router gebruikt geen lease. Houd zijn adres buiten de dynamische reeks of stel een **uitsluiting** in. Controleer de printerlease en vergelijk de aangeboden gateway en resolver met de goedgekeurde bereikopties. Controleer na een adapterwissel eerst de clientidentificatie voordat je het bereik wijzigt.
+
 ## Referenties
 
 - DHCP: [https://www.ietf.org/rfc/rfc2131.txt](https://www.ietf.org/rfc/rfc2131.txt)
 - DNS: [https://www.ietf.org/rfc/rfc1035.txt](https://www.ietf.org/rfc/rfc1035.txt)
 - NTP: [https://www.ietf.org/rfc/rfc958.txt](https://www.ietf.org/rfc/rfc958.txt)
 - Cloudconcepten: [https://aws.amazon.com/what-is-cloud-computing/](https://aws.amazon.com/what-is-cloud-computing/)
+- [Huidige examendoelen N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

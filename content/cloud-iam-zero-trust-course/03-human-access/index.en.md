@@ -70,6 +70,12 @@ Review: monthly membership and quarterly role design
 Emergency route: monitored recovery identity
 ```
 
+### Check the end of an activation
+
+Suppose the security lead approves a request at 09:00 UTC and the **60-minute activation** begins at 09:12. The expected end is 10:12. Compare a payroll policy decision at 09:20 with the same decision at 10:13. Assume the eligible role supplies the only grant for the action.
+
+Expect the later request to fail under this design. If access persists, compare the actual activation end, session expiry and inherited roles. A sign-out event alone leaves open whether another session still holds access. Record which evidence would resolve the discrepancy.
+
 ## Practice Steps
 
 1. Choose one sensitive cloud role.

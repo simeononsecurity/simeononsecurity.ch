@@ -1,6 +1,7 @@
 ---
 title: "ISC2 CISSP: Asset Security"
 date: 2025-01-01
+lastmod: 2026-12-30
 toc: true
 draft: false
 description: "Master Asset Security for the ISC2 CISSP exam. Learn information classification, data roles, the data lifecycle, asset retention, data security controls, and data protection methods."
@@ -66,6 +67,12 @@ You determine controls based on the **data state**. Each state needs different p
 
 You apply **scoping** (selecting which controls apply) and **tailoring** (adjusting them to fit your environment) so a control baseline fits your real systems.
 
+### Select a handling standard (2.2 and 2.6)
+
+Suppose your **records standard** requires encryption and permits email, but a benefits contract requires a dedicated portal for enrollment files. Both requirements apply. Choose the approved portal with encryption, restrict recipients and retain delivery receipts. If the portal fails, use the agreed contingency process or escalate the delay.
+
+*An encrypted attachment meets the encryption requirement. Which evidence proves use of the required channel?* Match the **portal receipt** to the transfer record, recipient and file identifier.
+
 ## Data Protection Methods
 
 You apply specific technologies to enforce protection:
@@ -75,6 +82,26 @@ You apply specific technologies to enforce protection:
 | **DRM** | Digital Rights Management controls how content is used and copied |
 | **DLP** | Data Loss Prevention blocks sensitive data from leaving the org |
 | **CASB** | Cloud Access Security Broker enforces policy between users and cloud services |
+
+## Retire a payroll archive without losing required records
+
+A storage appliance reaches **end of support** three years before the payroll retention period ends. *Which deadline governs the records, and which governs the device?*
+
+- **Inventory and handling (2.1 to 2.3).** Record the appliance, backup copies and data exports separately. The owner classifies the records and sets handling rules. The custodian provisions restricted replacement storage and records its location.
+- **Retention (2.4 and 2.5).** Migrate the records, reconcile counts and verify a sample restore before retiring the appliance. Preserve records under a legal hold even after their normal disposal date. Record the hold authority and review date.
+- **Control selection (2.6).** Tailor the baseline to the archive. Encrypt transfers, restrict decryption to authorized roles and log exports. Verify an authorized retrieval and a denied request. Keep the migration evidence separate from the media sanitization record.
+
+## Verify support milestones for end-of-life assets (2.5)
+
+End-of-sale, end-of-maintenance, end-of-support, and end-of-life dates can differ. Verify each milestone against the vendor's current lifecycle notice and contract. Some vendors offer paid extended support or security updates after a standard date. Record the exact coverage and period instead of assuming every update stops on the first lifecycle milestone.
+
+## Inventory a new benefits service (2.1 through 2.4 and 2.6)
+
+A benefits enrollment kiosk is a **tangible asset**. Its software license and employee records are **intangible assets**. Record an owner, location, classification and handling rule for each. A public-facing kiosk still handles confidential records.
+
+The employee is the **data subject**. A benefits clerk who reads the record is a **data user**. At collection, document the purpose of each field and omit unnecessary details. Trace where each copy goes, including exports and backups. Assign responsibility for correcting an inaccurate address in downstream systems.
+
+Scope the applicable privacy and security requirements before selecting a control baseline. If the kiosk stores no records locally, verify the claim against caches, logs and print queues. Document the evidence for tailoring local storage controls and retain protection for the live session.
 
 ## Next Steps
 

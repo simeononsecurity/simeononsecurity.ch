@@ -88,6 +88,8 @@ Meld het conflict als de overdracht afwijkt van een huidige bron.
 
 **Verliest de assistent een randvoorwaarde,** stop dan de wijziging, open de bron opnieuw en herhaal het taakpakket. Een nieuwe sessie met een korte, geverifieerde overdracht vraagt vaak minder aandacht dan herhaaldelijk een lange, verwarde chat corrigeren.
 
+**Controleer wat de volgende lezer heeft geleerd.** Laat bij een tweede overdracht de verwachte aantallen na het filteren weg. Vraag de lezer om de ID’s van de openstaande taken uit `tasks.json` te halen. De ID’s 2 en 4 verklaren het aantal van twee. Wie geen toegang tot het bestand heeft, hoort het voorbeeld op te vragen of het antwoord als ongecontroleerd te markeren.
+
 ## Oefen en controleer
 
 **Je artefact:** een overdracht van minder dan 180 woorden, opgeslagen buiten het lab. Label elke regel als bron, waargenomen resultaat, besluit of openstaande actie. Geef de overdracht aan een nieuwe sessie en noteer of die beide geaccepteerde statuswaarden en de volgende controle noemt.

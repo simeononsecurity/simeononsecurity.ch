@@ -207,6 +207,12 @@ hermes kanban watch
 
 > **Oczekiwany wynik:** karta pisarza pozostaje w zaległościach, a następnie awansuje do ready w momencie, gdy karta badacza osiągnie done, a dyspozytor uruchamia profil pisarza w obszarze roboczym karty.
 
+### Sprawdź pierwsze przekazanie
+
+Powyższe karty badań i redagowania tworzą **sekwencję**. Na początku gotowa do podjęcia jest tylko jedna karta. Aby zobaczyć równoległy podział pracy na papierze, narysuj obok weryfikacji źródła drugą, niezależną kartę sprawdzenia warunków licencji. Autor powinien poczekać na oba wyniki. Jeśli kontrola źródła zakończy się wcześniej, nadal zabraknie szczegółów dotyczących uprawnień.
+
+Przed pisaniem powiąż każde przekazanie z fragmentem źródła. Gdy karta ma status ukończonej, ale dokument jest niedostępny, odpowiadające mu twierdzenie nadal nie jest zweryfikowane.
+
 ## Rozwiązywanie problemów
 
 Częste tryby awarii, każdy sformułowany tak, abyś rozpoznał go, zanim kosztuje godzinę.

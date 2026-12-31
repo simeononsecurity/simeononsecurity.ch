@@ -64,7 +64,34 @@ En conclusión, la seguridad de las redes inalámbricas y la gestión del acceso
 
 Recuerde que la seguridad de las redes inalámbricas y los dispositivos IoT es un proceso continuo que requiere una evaluación periódica, actualizaciones y medidas proactivas. Al priorizar la seguridad y seguir las mejores prácticas, puede garantizar un entorno inalámbrico más seguro y fiable.
 
+## Objetivos del examen sobre amenazas inalámbricas y casos de acceso
+
+Un gemelo malicioso imita una red de confianza para atraer clientes. Un punto de acceso (AP) no autorizado se conecta al entorno administrado u opera cerca de él. Una red de invitados separa a los visitantes de los recursos internos. Un portal cautivo guía el acceso sin sustituir el cifrado ni los controles de identidad. Define alta, acceso y baja de dispositivos personales (BYOD). Limita cada dispositivo IoT a las rutas y servicios imprescindibles.
+
+Reconoce los ataques por sus efectos. La inundación de direcciones MAC satura la tabla del conmutador y altera el reenvío. El envenenamiento o suplantación ARP falsea la correspondencia entre capas 3 y 2. Su equivalente en DNS altera la resolución de nombres. La ingeniería social induce a revelar credenciales o aprobar conexiones. Antes de atribuir una causa, contrasta datos del conmutador, DHCP, ARP, DNS, autenticación y controlador inalámbrico. La segmentación, el acceso autenticado, la administración protegida y las alertas reducen la exposición. Asigna un responsable y una prueba a cada control.
+
+### Clasificar incidentes por impacto (objetivo 4.2)
+
+Elige una respuesta para cada informe ficticio. Trata cada causa como hipótesis hasta corroborarla.
+
+| Informe | Impacto y primera comprobación defensiva |
+|---|---|
+| El servicio deja de responder durante una ráfaga de solicitudes. | La **denegación de servicio (DoS)** reduce la disponibilidad. La variante distribuida (DDoS) implica varias fuentes. Compara tráfico entrante, carga del servidor y demanda prevista antes de atribuir el pico a un ataque. |
+| Varios usuarios ven una alerta de certificado inesperada al conectarse a Wi-Fi. | Un **ataque de intermediario** amenaza la confidencialidad o integridad al observar o modificar tráfico. Detén las sesiones afectadas. Revisa certificado esperado, inventario de AP y cambios autorizados del proxy. |
+| Un resolutor devuelve una dirección inesperada a varios clientes. | La **suplantación DNS** entrega una respuesta falsa. El **envenenamiento de caché** conserva datos incorrectos para consultas posteriores. Compara registros autoritativos fiables, TTL y registros del resolutor. |
+| Una alerta de equipo aparece tras un mensaje de inicio de sesión engañoso. | El **phishing** presiona para revelar datos o aprobar acciones. El **software malicioso** causa daños. Conserva el mensaje y las pruebas del equipo, sigue la política de contención y busca síntomas en otros dispositivos. |
+| Un visitante sigue a un empleado por una puerta controlada sin mostrar identificación. | El **acceso por seguimiento** elude el control individual. Avisa a seguridad física y conserva los registros de acceso. |
+
+### Distinguir dos fallos de asignación de direcciones (objetivo 4.2)
+
+Un **servidor DHCP no autorizado** ofrece concesiones sin permiso. Un cliente recibe a veces una dirección válida con puerta de enlace o resolutor inesperados. Contrasta origen y opciones de la concesión con el inventario DHCP aprobado. Conserva pruebas y comunica la discrepancia. Si el intervalo se agota, al servidor legítimo le faltan direcciones para nuevos clientes. Comprueba las concesiones disponibles antes de culpar a un servicio no autorizado.
+
+### Identificar un supuesto erróneo de reenvío (objetivo 4.2)
+
+Con **inundación de MAC**, un conmutador sin espacio en su tabla podría dejar de aprender destinos. Según su política, el tráfico unidifusión desconocido llega entonces a más puertos de la VLAN. El **envenenamiento ARP** deja una asociación de vecino errónea en el equipo. Compara eventos de aprendizaje con la entrada de la puerta de enlace del equipo afectado. Una asociación inesperada arriesga entregas incorrectas o desconexión. Revisa los registros de conmutaciones autorizadas antes de escalar.
+
 ## Referencias
 
 - [NIST Special Publication 800-48 - Wireless Network Security: 802.11, Bluetooth, and Handheld Devices](https://csrc.nist.gov/publications/detail/sp/800-48/rev-1/final)
 - [CompTIA Network+ Certification Exam](https://www.comptia.org/certifications/network)
+- [Objetivos vigentes del N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

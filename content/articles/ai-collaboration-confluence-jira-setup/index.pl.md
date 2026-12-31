@@ -216,6 +216,8 @@ Recenzent: administrator lub niezależny recenzent uprawnień
 
 **Celowo sprawdź alternatywne ścieżki.** W widoku workflow środowiska testowego sprawdź każdą drogę do stanów Zatwierdzone i Gotowe. Ograniczenie nazwanego przejścia nie wystarczy, jeśli inna dostępna droga omija tę samą granicę przeglądu. Zapisz sprawdzone ścieżki i użyte konto, zamiast twierdzić, że jeden klik zapewnił pełny zakres testów.
 
+**Wyklucz błędne odwołanie.** Jeśli wykluczony użytkownik widzi komunikat o braku strony, poproś uprawnionego właściciela o otwarcie tego samego identyfikatora strony w osobnej sesji. Porównaj identyfikator z mapą uprawnień. Jeśli oba konta zawiodą, rozwiąż problem lokalizacji lub dostępności przed oceną granicy dostępu.
+
 ## Diagnozuj nieoczekiwany dostęp
 
 **Zacznij od efektywnej tożsamości.** Sprawdź, czy sesja przeglądarki należy do zamierzonej roli testowej. Następnie użyj narzędzi administracyjnych produktu, aby sprawdzić członkostwo w grupach, uprawnienia przestrzeni, dostęp do stron i przypisanie workflow. Nie zmieniaj kilku ustawień jednocześnie, ponieważ odmowa straci wartość diagnostyczną.

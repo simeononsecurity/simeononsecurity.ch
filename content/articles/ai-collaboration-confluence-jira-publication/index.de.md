@@ -206,6 +206,8 @@ Die obigen Bezeichnungen sind Beispiele und keine Mandantennachweise. Dein Proto
 
 **Entscheide anhand des aktuellen Zustands und der Entscheidung der verantwortlichen Person.** Eine Vorwärtsfertigstellung erfordert aktuelle Genehmigungen und praktikable Kontrollen. Eine Kompensation erfordert die Prüfung der Wiederherstellung im Hinblick auf zwischenzeitliche Änderungen. Eine Wiederherstellungsänderung ist eine weitere Veröffentlichung und keine privilegierte Ausnahme vom Verfahren.
 
+**Prüfe Wert und Änderung getrennt.** Nach einer Zeitüberschreitung sieht die veröffentlichende Person in REQ-17 eine Frist von 30 Tagen. Laut Seitenverlauf hat jemand anders die Ausnahmen geändert. Lass den Schreibvorgang offen. Vergleiche den gesamten Wortlaut und den Versionsverlauf mit dem eingefrorenen Paket. Melde die Abweichung der Produktverantwortlichen, bevor du den Status im Protokoll fortschreibst.
+
 ## Abschluss der Veröffentlichung überprüfen
 
 **Liefere ein Paket, das ein unabhängiger Prüfer abgleichen kann.** Er sollte den exakt geprüften Vorschlag, seine Quellgrundlagen, beide Rollenprüfungen, jedes Schreibergebnis, die Endwerte und verbleibende Laufzeitgrenzen finden. Bitte ihn, nach einer Unterbrechung den ersten unvollständigen Schritt zu bestimmen.

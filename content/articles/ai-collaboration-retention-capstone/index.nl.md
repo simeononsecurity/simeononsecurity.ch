@@ -252,6 +252,8 @@ Oordeel: alleen onderbouwd voor synthetische GitHub-first-route
 
 Vervang iedere illustratieve verwijzing door een waargenomen sandbox-artefact. Herhaal het volledige pakket voor Mixed met eigen bronversies en reviews. De beoordelaar moet een gekopieerde GitHub-goedkeuring in het Mixed-pakket afwijzen.
 
+**Beoordeel een ontbrekende waarneming.** Stel dat alle acht gevallen van de route die met GitHub begint zijn onderbouwd en zeven van de gemengde route. Bij het achtste zag de medewerker een fout, maar niemand controleerde de resulterende paginaversie. Laat de gemengde route onvoltooid. Vraag de waarnemer de poging in de paginageschiedenis te zoeken of de test vanuit een gecontroleerde beginsituatie te herhalen.
+
 ## Een begrensd besluit schrijven
 
 **Een nuttig slotbesluit benoemt de volgende pilot**, geen onbeperkte uitrol. Kies bijvoorbeeld een andere synthetische exportinstelling met dezelfde rollen en directe lookup-route, terwijl echte gegevens en automatische publicatie buiten scope blijven.

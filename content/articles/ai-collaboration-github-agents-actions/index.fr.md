@@ -257,6 +257,8 @@ FAIL: IMPLEMENTATION_CONFLICT
 
 **Pour le contexte obsolète, modifiez une copie jetable de la base** après la capture et validez contre celle-ci. La réconciliation consiste à lire la source modifiée, décider si la proposition s'applique encore, capturer de nouveau et demander une nouvelle revue. Remplacer les hachages ne fait que modifier le registre de preuve.
 
+**Vérifiez manuellement la deuxième ligne du guide.** Le vérificateur compare uniquement la première ligne de `runbook.md` à la durée de conservation. Si elle est correcte, une affirmation ultérieure sur une suppression réelle lui échappera. Signalez cette affirmation sans preuve dans le comparatif et suspendez la révision jusqu’à ce que le guide décrive fidèlement la simulation.
+
 ## Réviser le travail de l'agent et la CI
 
 **Donnez à l'agent un contrat de sortie limité.** Demandez le diff, les contrôles exécutés, les révisions sources, les questions non résolues et les actions qu'il n'a pas effectuées. Examinez les fichiers réels et la sortie des commandes au lieu d'accepter « tous les tests passent » comme preuve.

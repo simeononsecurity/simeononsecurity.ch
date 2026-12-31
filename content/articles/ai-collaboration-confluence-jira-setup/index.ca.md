@@ -216,6 +216,8 @@ Revisor: administrador o revisor independent dels permisos
 
 **Proveu deliberadament les rutes alternatives.** A la vista del flux de treball del sandbox, inspeccioneu totes les rutes cap a Aprovat i Fet. Una transició restringida i amb nom no és suficient si una altra ruta disponible esquiva el mateix límit de revisió. Registreu les rutes revisades i l’usuari emprat, en lloc d’afirmar que un sol clic n’ha cobert totes.
 
+**Descarta una referència errònia.** Si l’usuari exclòs veu que falta la pàgina, demana al propietari autoritzat que obri el mateix identificador en una altra sessió. Contrasta’l amb el mapa d’autoritat. Si cap compte hi accedeix, resol el problema d’ubicació o disponibilitat abans d’avaluar els límits d’accés.
+
 ## Diagnosticar accessos inesperats
 
 **Comenceu per la identitat efectiva.** Confirmeu que la sessió del navegador pertany al rol de prova previst. Després, inspeccioneu membres de grup, permisos d’espai, accés a pàgines i associació del flux amb les eines d’administració del producte. No canvieu diversos controls alhora, perquè la denegació perdrà valor diagnòstic.

@@ -123,6 +123,8 @@ git status --short
 
 **Prüfe die Freigabe vor dem Hochladen.** Projektdateien können für Projektmitglieder verfügbar sein. Befolge bei echter Arbeit die Richtlinien deiner Organisation. Der Kurs verwendet fiktive Daten, daher ist für das Labor keine besondere Freigabe nötig.
 
+**Prüfe, welche Kopie du geöffnet hast.** Beim Start aus zwei verschiedenen Ordnern kann jeweils `Total tasks: 4` erscheinen. Vergleiche den im Editor geöffneten Ordner mit dem Arbeitsverzeichnis im Terminal. Öffne nach dem Zurücksetzen den neuen Ordner an beiden Stellen. Sonst bearbeitest du womöglich eine Kopie und testest die andere.
+
 ## Üben und prüfen
 
 **Dein Ergebnis:** Notiere den gewählten Pfad, die fünf Vorabfelder, die Anzahl im Bericht, das Testergebnis und die Zurücksetzmethode. Verwende eine frische Laborkopie, um das Zurücksetzen zu üben.

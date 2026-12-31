@@ -121,6 +121,10 @@ Stopping condition:
 
 **Completion standard:** Another operator uses the plan without inventing credentials, scope, or recovery actions. The plan states when work stops.
 
+## Handle an extension request
+
+The exercise ends at noon. At 11:55 a participant asks for another hour in chat. The agreement gives extension authority to the sponsor alone. **Stop at noon** unless the sponsor records a revised window through the agreed channel. Document the stopping time, any unfinished checks and the person responsible for confirming revocation.
+
 ## Self-Check and Answers
 
 | Question | Expected reasoning |

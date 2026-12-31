@@ -181,6 +181,10 @@ Forwarded ports (should be empty or intentional):
   - ______________________  purpose: __________
 ```
 
+## Check a Blocked Connection Against a Working One
+
+Choose a harmless service you own, such as a printer status page. First confirm the page opens from a **trusted device**. Try the same destination from your guest device, then repeat the trusted check. If both devices fail, the printer might be asleep. Record the isolation result as inconclusive until the trusted path works. A failed hostname lookup alone tells you little about firewall policy.
+
 ## Practice and Verify
 
 Do this exercise beside the router. Save its current configuration before changing a setting. Keep a wired connection or reset instructions ready.

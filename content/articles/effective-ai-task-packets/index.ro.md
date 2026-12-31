@@ -100,6 +100,8 @@ Raport: fișiere modificate, comenzi, rezultate observate și probleme nerezolva
 
 **Rezultatul tău:** salvează pachetul final și o explicație de o propoziție pentru o condiție de oprire. Predă-l unui agent de programare la următoarea lecție practică sau răspunde manual la rezultatele așteptate pe traseul de studiu.
 
+**Încearcă să îndeplinești cerințele pachetului cu o soluție greșită.** Un program care returnează 2 pentru oricare dintre filtrele acceptate ar da rezultatul așteptat pe datele din exemplu. Cere o a doua verificare cu o listă temporară care conține două sarcini deschise și una finalizată. Rezultatul așteptat este de 3 sarcini în total, 2 deschise și 1 finalizată. Păstrează exemplul furnizat neschimbat.
+
 ## Verifică ce ai înțeles
 
 1. **Întrebare:** ce face un pachet de sarcini verificabil? **Răspuns:** O sursă, fișiere permise, verificări observabile și o condiție de oprire.

@@ -90,6 +90,8 @@ coverCaption: ""
 
 Your answers include reasoning tied to an enforcement point. A passing score is **8 out of 10**. Questions 1, 2, 4, and 5 form the core gate. Review those topics even if your total score passes.
 
+**Score two examples.** A learner with nine correct answers who missed question 4 must repair the approval step and answer question 4 again. A learner with seven correct answers who passed every core question must still retake the full quiz from a clean copy. Keep the original score and record the second attempt separately.
+
 ## Troubleshooting
 
 - **Two answers seem valid:** Choose the control nearest the action and outside model authority.

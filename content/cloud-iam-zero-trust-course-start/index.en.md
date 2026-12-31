@@ -113,6 +113,8 @@ For the optional live provider lab:
 
 > **Expected Result:** the offline route has a writable local evidence folder and no live cloud dependency. The optional live route has a known owner, bounded scope, and verified teardown route.
 
+If you take the offline route, submit the simulator's allow, deny and teardown records with the capstone. State the modeled policy inputs and assumptions. For the live route, capture the authorized identity and actual decision separately, then verify resource cleanup from a separate approved identity. A successful authorization example and complete teardown answer different grading criteria.
+
 ## Start Here
 
 Begin with [Lesson 1: Identity Model](/cloud-iam-zero-trust-course/01-identity-model/). Draw the access path before writing policy.

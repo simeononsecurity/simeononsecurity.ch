@@ -185,6 +185,8 @@ Não trate este repasse como aprovação nem como permissão para publicar.
 
 Entregue este inventário a uma segunda pessoa sem o chat anterior. A transferência só passa se ela encontrar os quatro estados de forma independente, citar a exclusão dos backups, identificar `base-001` como a revisão protegida atual e recomendar uma etapa de recuperação revisada pelo responsável. Marque como reprovada uma revisão incorreta, uma exceção ausente ou uma retomada sem justificativa. Registre as referências às fontes e qualquer correção antes de outra escrita.
 
+**Verifique se houve uma alteração seguida de reversão.** Um revisor registrou 7 dias na revisão 1. O prazo passou para 30 e voltou a 7. Mesmo com o valor igual ao da primeira leitura, reconcilie a proposta baseada na revisão 1. Registre a decisão intermediária e pergunte ao responsável se a proposta antiga ainda atende ao objetivo.
+
 ## Decida se deve retomar
 
 | Resultado da verificação preliminar | Decisão de retomada |

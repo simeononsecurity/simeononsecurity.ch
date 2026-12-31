@@ -257,6 +257,8 @@ FAIL: IMPLEMENTATION_CONFLICT
 
 **Para probar contexto obsoleto, cambia una copia desechable de la base** después de capturarla y valida contra ella. Reconciliar significa leer la fuente modificada, decidir si la propuesta sigue siendo válida, volver a capturar y solicitar una revisión nueva. Reemplazar solo los hashes modifica el registro de pruebas, nada más.
 
+**Revisa a mano la segunda línea del manual.** El verificador solo compara la primera línea de `runbook.md` con el plazo de retención. Si coincide, una afirmación posterior sobre el borrado real pasaría inadvertida. Señala la afirmación sin pruebas en la vista de diferencias y suspende la revisión hasta que el manual describa con precisión el ejercicio simulado.
+
 ## Revisar el trabajo del agente y CI
 
 **Da al agente un contrato de salida acotado.** Pide el diff, las comprobaciones ejecutadas, las revisiones de fuentes, las preguntas sin resolver y las acciones que no llevó a cabo. Revisa los archivos reales y la salida de los comandos en vez de aceptar “todas las pruebas pasaron” como prueba.

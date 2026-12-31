@@ -38,6 +38,8 @@ coverCaption: ""
 
 **プランの境界:** GitHubの保護機能はプランと公開範囲に依存します。Confluence Freeにはコンテンツの制限機能がありません。Jira Freeには設定可能な権限スキームがありません。準備のレッスンで制限を説明し、公式の参照先を示します。特定の有料チャットコネクター、ホストされたコーディングエージェント、Rovoの機能、マーケットプレイスのアプリは必須ではありません。
 
+**時間配分。** 10〜14時間は1週間の試行枠です。全8回の授業に9時間45分〜11時間30分、保存期間の最終課題にさらに8〜12時間かかります。順に学習して実践するには計約17時間45分〜23時間30分に加え、レビューの時間が必要です。時間が足りなければ最終課題は別の日程にしましょう。
+
 **準備確認:** GitHubリポジトリを開き、既定のブランチを特定し、PRが何を変えるかを説明し、`{"retention_days": 7}`のような小さなJSONレコードを読めるようにしてください。ローカル確認では、ターミナルでPythonとGitが動くことを確認します。ブラウザーだけの作業では、メンテナーと一緒に基礎、リポジトリ、ブラウザーのレッスンを完了します。Issueを提出するために、エージェントとActionsのレッスンを実行する必要はありません。
 
 **初回セットアップの橋渡し:** 組織のポリシーに従ってGitHubアカウントを作成し、メンテナーに使い捨てリポジトリの作成を依頼します。Gitは[git-scm.com](https://git-scm.com/downloads)から、Python 3.10以降は[python.org](https://www.python.org/downloads/)からインストールします。macOSまたはLinuxではターミナルを、WindowsではPowerShellを開きます。macOSまたはLinuxでは`git --version`と`python3 --version`を、Windowsでは`git --version`と`py -3 --version`を実行してください。各コマンドはバージョンを表示するはずです。コマンドが見つからない場合は、ローカルトラックの前にツールをインストールします。GitHubの[認証ガイド](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/about-authentication-to-github)に、利用できるサインイン方法が説明されています。パスワードやトークンをリポジトリに置かないでください。

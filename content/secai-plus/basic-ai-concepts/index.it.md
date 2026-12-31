@@ -65,6 +65,12 @@ Dopo l'addestramento di base, adatti e riduci il modello per la produzione:
 - **La validazione del modello** verifica un modello addestrato su dati tenuti da parte per confermare che generalizzi invece di memorizzare.
 - **Un'epoca** è un passaggio completo dell'intero dataset di addestramento attraverso il modello.
 
+### Confronta un modello più piccolo con uno di riferimento
+
+Un gruppo vuole classificare le segnalazioni più rapidamente. La **potatura** elimina parametri o strutture selezionati. La **quantizzazione** riduce la precisione numerica. Misura entrambe sull'hardware previsto. Nessuna garantisce più velocità o il mantenimento dell'accuratezza per le classi rare.
+
+Per l'**obiettivo 1.1**, confronta i modelli sugli stessi casi riservati. Se il riferimento individua 19 segnalazioni urgenti su 20 e il modello piccolo ne individua 15, la sensibilità scende dal 95% al 75%. *Se richiedi almeno il 90% di sensibilità sulle segnalazioni urgenti, scarta il modello piccolo anche se migliora l'accuratezza complessiva.*
+
 ## Prompt engineering
 
 Guidi il comportamento di un modello tramite i prompt e i ruoli che gli assegni, senza riaddestrarlo.
@@ -98,6 +104,8 @@ I modelli valgono quanto i loro dati, quindi gestisci e verifichi i dati a ogni 
 
 *Lineage e provenienza confondono molte persone. La provenienza è l'origine, il lineage è il viaggio completo, compreso ogni cambiamento lungo il percorso.*
 
+**Evita fughe di dati tra insiemi (1.2 e 1.3).** Raggruppa i record per incidente prima di separare addestramento, convalida e prova. Per questo confronto applica aumento dei dati e bilanciamento delle classi solo all'addestramento. Mantieni frequenze di classe realistiche nella valutazione finale. Se due versioni della stessa segnalazione finiscono in insiemi diversi, raggruppa di nuovo e ripeti la valutazione.
+
 ## Tipi di dati
 
 I dati esistono in tre forme e la forma determina come li archivi ed elabori.
@@ -116,6 +124,8 @@ Per mantenere gli output accurati e aggiornati, ancori un modello a conoscenze e
 - **Gli embedding** sono rappresentazioni vettoriali numeriche dei dati che catturano il significato, così gli elementi simili sono vicini nello spazio vettoriale.
 - **L'archiviazione vettoriale** è un database di embedding che supporta una ricerca rapida per similarità per trovare il contenuto più pertinente a una query.
 - **La filigrana digitale (watermarking)** incorpora un marcatore nascosto e rilevabile per identificare contenuti generati dall'IA o per impronta digitale di un modello.
+
+**Cosa indica l'assenza di una filigrana (1.2)?** Un rilevatore non trova la filigrana nella copia compressa di un video di formazione. Annota «filigrana non rilevata» e richiedi l'originale e la documentazione della provenienza. Un generatore estraneo al sistema di marcatura o una mancata rilevazione darebbero lo stesso risultato. [NIST AI 100-4](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-4.pdf) spiega come le modifiche influiscono sul rilevamento.
 
 *Il RAG riduce le allucinazioni dando al modello fatti da citare, ma i documenti recuperati diventano una nuova superficie di attacco. I documenti sorgente avvelenati finiscono dritti nella risposta.*
 
@@ -151,6 +161,22 @@ L'IA responsabile mantiene le persone al controllo delle decisioni rilevanti. Gl
 - **La validazione umana** fa confermare a una persona che l'output di un modello sia corretto prima che venga considerato affidabile o usato.
 
 *Usa human-in-the-loop quando una singola decisione richiede approvazione e la supervisione umana quando governi il sistema nel suo insieme. La distinzione compare sia in questo dominio sia nel Dominio 4.*
+
+## Interpreta i risultati dell'IA senza esagerare
+
+I concetti si sovrappongono senza formare una gerarchia rigida. L'apprendimento statistico comprende numerosi metodi e spesso include l'apprendimento automatico. L'IA generativa designa una famiglia di compiti. I trasformatori e le GAN sono architetture. Un sistema generativo può fare a meno di entrambe.
+
+Un LLM genera una continuazione probabile in base all'input e ai parametri appresi. La fluidità non dimostra ragionamento corretto, fatti aggiornati o accesso a una fonte autorizzata. Valuta la risposta rispetto al compito, alle prove e all'impatto prima di fidarti. Il prompt o il ruolo cambia le istruzioni senza imporre permessi o riservatezza.
+
+La RAG aggiunge materiale recuperato al contesto senza garantire fatti corretti o citazioni. Verifica titolarità, aggiornamento, permessi e qualità del recupero. Tratta il testo come input non attendibile per possibili istruzioni malevole o dati manipolati. Verifica le autorizzazioni durante il recupero e richiedi riferimenti a passi precisi quando servono prove.
+
+La convalida sui dati riservati misura la generalizzazione prima del rilascio. In produzione, controlla se la configurazione corrisponde al modello approvato, se il comportamento cambia e se gli utenti riescono a generare risposte pericolose. Documenta suddivisione dei dati, condizioni di prova e soglia di accettazione per delimitare il risultato.
+
+## Precisazioni su deepfake e formati strutturati (obiettivi 1.1 e 1.2)
+
+Le reti generative avversarie (GAN) producono contenuti sintetici e deepfake. Anche i modelli di diffusione e altri modelli generativi creano o alterano contenuti. La famiglia del modello fornisce contesto senza provare l'autenticità di un'immagine, una voce o un video.
+
+JSON e XML consentono schemi e convalida senza richiedere uno schema universale. JSON Schema e XML Schema permettono di imporre struttura, tipi e vincoli per applicazione. Convalida con lo schema previsto dal sistema ricevente e conserva gli input inattesi o malformati per analizzarli in sicurezza.
 
 ## Passi successivi
 

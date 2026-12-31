@@ -216,6 +216,8 @@ Revisor: administrador o revisor independiente de permisos
 
 **Prueba deliberadamente las rutas alternativas.** En la vista del flujo de trabajo del entorno de pruebas, inspecciona todas las rutas a Aprobado y Hecho. Una transición restringida y nombrada no basta si otra ruta disponible evita el mismo límite de revisión. Registra las rutas inspeccionadas y el actor usado, en vez de afirmar una cobertura completa tras un solo clic.
 
+**Descarta una referencia incorrecta.** Si el usuario excluido ve un aviso de página inexistente, pide al propietario autorizado que abra el mismo ID en otra sesión. Contrasta el ID con el mapa de autoridad. Si ninguna cuenta accede, resuelve el problema de ubicación o disponibilidad antes de evaluar el límite de acceso.
+
 ## Diagnosticar accesos inesperados
 
 **Empieza por la identidad efectiva.** Confirma que la sesión del navegador pertenece al rol de prueba previsto. Después, revisa pertenencias a grupos, permisos del espacio, acceso a páginas y asociación del flujo con las herramientas de administración del producto. No cambies varios controles a la vez, porque la denegación perdería valor diagnóstico.

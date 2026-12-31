@@ -1,6 +1,7 @@
 ---
 title: "CompTIA SecOT+ (SOT-001): OT Security Operations"
 date: 2025-01-01
+lastmod: 2026-12-30
 toc: true
 draft: false
 description: "Master OT security operations from draft CompTIA SecOT+ SOT-001 topics. Learn asset inventory and discovery, data collection with SIEM and SOAR, baselining and threat hunting, vulnerability management, patching with compensating controls, and removable media security."
@@ -12,6 +13,9 @@ coverCaption: "Run Day-to-Day OT Security Operations from the SOT-001 Draft"
 ---
 
 **Pre-release status:** this lesson follows draft SOT-001 topics and weights. Exam details and final objectives require confirmation from CompTIA. Treat the exercises as OT practice, not proof of exam readiness.
+
+**Current exam update (December 30, 2026):** CompTIA launched SecOT+ SOT-001 on December 8, 2026. The pre-release wording and draft weight above are historical. Use the final objective summary and exam details on the [CompTIA SecOT+ page](https://www.comptia.org/en-us/certifications/secot/) as the current blueprint. The added final-objective material below supplements the earlier lesson content.
+
 
 [Click Here to Return To the CompTIA SecOT+ Course Page](/secot-plus-start/)
 
@@ -41,6 +45,24 @@ The inventory is only useful if it is rich and current.
 - A **configuration management database (CMDB)** stores asset configuration and maps relationships between assets.
 - A **collection management framework** documents what data is collected, from where, and how.
 
+### Reconcile a replacement with the inventory (5.1)
+
+A **panel replacement** keeps the previous IP address. Compare the work order with the nameplate and approved records before assigning the old device’s software history to the replacement.
+
+| Record | Example entry |
+|---|---|
+| **System ID and function** | Packaging line, station B, operator display |
+| **Physical location** | East site, packaging room, panel B |
+| **Equipment identity** | Device type, vendor, model number, serial number and firmware version number from the replacement record |
+| **Interfaces** | IP address, media access control address, connected switch port and approved service ports |
+| **Ownership and support** | Line supervisor, supplier support date and obsolescence decision |
+
+**Link software** to the new equipment record in the CMDB. Preserve the former unit’s retirement date. Update the collection plan with each log source, responsible analyst, retention period and expected reporting interval. Verify the first report carries the replacement identity.
+
+**Identity check**. Use a stable system ID to group successive displays at station B. Give each physical unit its own asset record. The device type describes the equipment class. The vendor and model number identify the product family. The version number identifies the installed release.
+
+**Connection check**. The media access control address identifies a network interface on the local link. A switch port locates the physical connection. A service port identifies a transport endpoint. Compare all three after replacement, since a reused IP address might conceal an outdated record.
+
 ## Data Collection and Analysis
 
 You gather data from three layers and analyze it for signs of trouble. The exam groups log sources by where they live.
@@ -51,6 +73,8 @@ You gather data from three layers and analyze it for signs of trouble. The exam 
 - **Change logs** capture configuration and logic changes.
 - **Function codes** in protocols like Modbus reveal what command was issued.
 - A **historian** holds time-series process data for trending.
+
+**Interpretation check**. A recorded request carries a function code for a read operation. The code identifies the requested action. Look for a matching response before concluding data returned. Compare process records independently before drawing conclusions about equipment state.
 
 **Network and boundary data** comes from the wire.
 
@@ -71,6 +95,18 @@ You then turn data into detection.
 - **Baselining** establishes normal behavior so deviations stand out.
 - **Threat hunting** proactively searches collected artifacts for undetected threats.
 - **Tuning** refines detection by adjusting **IDS rules**, **firewall rules**, **network performance monitoring**, **EPP and EDR policy**, and **SIEM and SOAR** logic to cut false positives.
+
+### Investigate a repeated alert (5.2)
+
+An **intrusion detection alert** repeats during each approved backup. The firewall permits the session, but the transfer lasts twice as long as usual. Compare the backup schedule, switch errors, router and edge device records, packet timing and application completion logs.
+
+**Authentication, authorization and accounting (AAA)** answer separate questions. Who signed in, which actions were permitted and what use did the system record? Compare identity and access logs with endpoint activity and process change records. Preserve the time range, query, matching events and missing evidence as threat-hunting artifacts.
+
+**Tune the right system.** Network performance monitoring tracks delay and errors. Correlate backup events in the SIEM before changing IDS rules. Review EPP policy and EDR policy separately for expected software and response actions. Use SOAR to gather context for review. Keep unexpected users, destinations and times visible.
+
+**Network evidence**. Switch counters show local interface errors. Router records show changes to the forwarding path. An edge gateway records link interruptions at the site boundary. If the firewall allowed the approved transfer and a switch recorded new errors, investigate the link before changing firewall rules.
+
+**Host evidence**. Compare operating system service events with the backup application’s completion record. Endpoint protection platform (EPP) logs show prevention decisions. Endpoint detection and response (EDR) records help reconstruct process activity. If prevention interrupted an approved job, review EPP policy with the software owner. Check EDR response policy separately for actions affecting workstation availability.
 
 ## Vulnerability Management
 
@@ -96,6 +132,10 @@ You then triage by real exposure, not raw score alone.
 
 After remediation, **remediation verification** confirms the fix actually resolved the issue.
 
+**Triage example (5.4)**. An external vendor bulletin names a library in a supplier’s software bill of materials. Internal inventory confirms the affected build on a critical station. A second station runs a release the supplier excludes. Prioritize the first station by exposure and process impact. Retain the exclusion evidence for the second and reopen the review if its build changes.
+
+**National Vulnerability Database (NVD)** records provide standardized vulnerability descriptions and severity information where available. Use the entry to identify the issue, then check vendor release notes and local configuration for applicability. A missing score leaves severity uncertain.
+
 ## Patching and Remediation
 
 Patching OT is hard, so you evaluate every fix before you touch production. You first confirm the patch is viable.
@@ -117,6 +157,12 @@ When a patch is not viable, you reach for alternatives and disciplined process.
 
 *When you cannot patch a vulnerable PLC, you wrap it in compensating controls such as tighter segmentation and monitoring. The risk is reduced even though the flaw remains.*
 
+**Remediation timeline (5.3)**. Operations schedules planned downtime after batch completion. Engineering confirms spare and backup availability, rehearses the restore and records the recovery time. If the implementation window leaves too little time for rollback, defer the change and document temporary controls, owner and review date.
+
+**After implementation**, compare the installed build with the supplier’s fixed release. Ask operations to validate expected readings and alarm behavior under the approved test plan. Keep the ticket open if either the software check or process check fails.
+
+**Implementation record**. During the authorized window, the change owner records the starting version, approved package, responsible technician and actual start time. Compare progress with the rollback deadline. If validation will run past the decision point, invoke the approved change plan while enough time remains for recovery.
+
 ## Portable and Mobile Device Security
 
 Removable media and portable tools are a major OT threat vector, so you control them tightly across their whole life cycle.
@@ -135,6 +181,36 @@ For **mobile devices**, you manage who and what connects.
 - **Device-to-network authentication** proves a device is allowed before it joins.
 - **Security validation** and **posture checks** confirm a device meets requirements before it connects.
 - **External connections** are controlled whether **persistent** or **temporary**, and **geolocation** can restrict where a device is allowed to operate.
+
+### Decide whether to admit a field kit (5.5)
+
+A **third-party laptop** arrives with a calibration tool and a sealed drive. Match the seal number and condition to custody records. Hold mismatched media for review. Check corporate-owned and contractor compute devices against the approved posture requirements, including support status and protection updates.
+
+**Device and network authentication** work in both directions. Verify the device credential and the intended network identity where supported. Expire temporary access after the job and review persistent connections on a schedule. Geolocation adds context but does not establish identity.
+
+**Data loss detection** applies throughout use. Compare authorized transfers with recorded exports. Use a write blocker when preserving original evidence, track custody in secure physical storage and verify sanitization or destruction at retirement.
+
+### Follow a drive from purchase to retirement
+
+**Procurement and authorization**. Buy serialized drives through an approved supplier. Assign each drive to a custodian and permitted purpose. A controlled kiosk separates media inspection from the destination workstation. Anti-malware software checks the contents for known threats. Hold media when the scan fails or protection data is out of date.
+
+**Retirement**. Verified sanitization removes access to prior data to the required assurance level. Destruction renders the medium unusable. Select the approved method for the medium and sensitivity, then record the result against the serial number.
+
+**Field equipment**. Confirm the calibration tool’s service status and approved interface before trusting its readings. Check camera restrictions on phones, local storage of work orders on tablets and wireless synchronization on wearables. A device without a direct plant network connection still carries a risk of unintended recording or transfer.
+
+## Final SOT-001 objective expansion: software inventory and verification
+
+Track software and firmware as part of the asset inventory, including version, source, owner, and support status. Configuration management records the approved baseline and the observed deviation. Before remediation, validate the vulnerability with vendor advisories, asset context, passive observations, or an approved low-impact check. Coordinate the change with operations, test the fix in a representative environment when feasible, and verify the resulting version or control state. Include portable, removable, mobile, and externally connected devices in the authorization and inspection process.
+
+Use the [final CompTIA SecOT+ objectives](https://www.comptia.org/en-us/certifications/secot/) as the current checklist.
+
+## Track obsolete assets, spares, and mobile accessories (5.1, 5.3, and 5.5)
+
+Maintain an obsolescence record for each OT asset: vendor support status, replacement lead time, known vulnerabilities, compensating controls, owner, and planned disposition. Before scheduled downtime, confirm that a compatible spare has the right model, firmware, interfaces, and approved configuration. A spare that has not been validated might prolong an outage.
+
+For unsupported equipment, include the panel, enclosure, wiring, power, environmental conditions, and maintenance access in the replacement decision. Record whether the spare fits the physical installation and whether the approved configuration restores the required process function. A catalog match alone does not establish operational compatibility.
+
+For portable or mobile devices, inventory approved accessories and interfaces as well as the device. Confirm that adapters, removable media, chargers, and diagnostic attachments meet site safety, isolation, and malware-control requirements. Record who approved each accessory and the work area where it is allowed.
 
 ## Next Steps
 

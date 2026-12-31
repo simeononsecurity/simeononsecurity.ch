@@ -97,6 +97,31 @@ ______
 Ports, protocols, and network services are fundamental elements of computer networks. They enable communication, facilitate secure data transmission, and ensure the smooth operation of various network applications. By understanding common ports and protocols, their applications, and encrypted alternatives, individuals can enhance network security and make informed decisions regarding network configuration and administration. Additionally, having knowledge of IP protocol types allows for better network troubleshooting and optimization.
 
 
+## Trace a broadcast and an IPsec negotiation (objective 1.4)
+
+**Broadcast** reaches all hosts in the local broadcast domain. When PC-A needs the MAC address of its IPv4 gateway, PC-A sends an ARP request to the Ethernet broadcast address. The switch floods the request within the VLAN. The router answers for its own address. **Multicast** targets a group instead. IPv6 uses multicast for neighbor discovery and has no broadcast address.
+
+For a site-to-site IPsec connection, **Internet Key Exchange (IKE)** authenticates peers and negotiates security associations and keys. ESP protects the data according to the negotiated policy. If the peers authenticate but application traffic stalls, check both the data security associations and the packet counters in each direction. Successful IKE authentication alone leaves the data path untested.
+
+### Read the two ends of a service exchange (objective 1.4)
+
+Two numbers in a port table often represent different jobs. For each fictional record, identify which endpoint receives the message.
+
+| Record | Interpretation |
+|---|---|
+| A workstation sends UDP from 68 to 67 | A DHCPv4 client requests service from a server. A direct server reply targets client port 68. |
+| A manager queries UDP 161, then receives a notification on UDP 162 | An SNMP agent answers polling requests on 161. A notification receiver listens on 162. Test both directions. |
+| An FTP control session reaches TCP 21 but a transfer stalls | Traditional active FTP uses server data port 20. Passive FTP negotiates a separate server data port. A working control session leaves the data path untested. |
+| SIP signaling succeeds over TLS on 5061 but a call has no audio | SIP commonly uses 5060 for ordinary signaling and 5061 for TLS. Check the separately negotiated media path. Signaling protection alone leaves media confidentiality unverified. |
+
+**Transport check.** DNS uses both UDP and TCP on port 53. If a truncated UDP reply prompts a TCP retry, a UDP-only policy breaks the retry. ICMP and GRE use IP protocol identifiers instead of transport ports. GRE encapsulation alone provides no encryption.
+
+### Distinguish legacy and protected services (objective 1.4)
+
+A legacy inventory lists **Telnet on TCP 23** and **SSH on TCP 22**. Telnet sends session data in clear text. Choose SSH for protected administrative access and verify the host identity. SFTP also uses SSH, so a connection to port 22 alone does not distinguish an interactive session from a file transfer.
+
+For directory traffic, **LDAP on TCP 389** supports a StartTLS upgrade. **LDAPS on TCP 636** begins with TLS. Verify the negotiated protection and certificate before sending credentials. A familiar port number alone proves neither.
+
 ## Next Steps
 
 Continue with [Network Services, Connectivity Options, and Architecture](/network-plus/network-services-connectivity-options-architecture/) and return to the [Network+ course](/network-plus-start/).
@@ -126,3 +151,8 @@ Turn on DNS and HTTP under **SRV1 > Services**. Add `app.lab.example -> 10.10.30
 ### Primary reference
 
 - [CompTIA Network+ N10-009 exam objectives](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [current N10-009 objectives, version 6.0 PDF](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
+## Distinguish anycast and multicast addressing (objective 1.4)
+
+Unicast identifies one destination. Multicast sends one stream to a subscribed group, reducing duplicate sender traffic when the network supports group delivery. Anycast assigns the same service address to multiple nodes and routes a client toward one available instance according to routing policy. Anycast does not mean that a packet is delivered to every node. In a design note, record the address type, receiver set, routing behavior, and failure behavior.

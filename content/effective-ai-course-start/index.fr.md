@@ -87,6 +87,8 @@ coverCaption: ""
 
 **Un résultat connecté complet** comprend un diff de code limité aux fichiers autorisés, des tests qui passent, un décompte par défaut de 4, un JSON valide avec deux tâches ouvertes et deux tâches terminées, une erreur pour un format invalide et une session neuve qui nomme la source et le résultat. Un outil configuré ou un message d'agent seul ne valide pas un point de contrôle.
 
+Lors du passage de relais à une nouvelle session, demandez-lui de nommer le fichier du laboratoire et l’exigence avant d’ouvrir la modification. Comparez sa réponse à l’exigence consignée, puis confrontez les trois résultats du projet final aux sorties enregistrées des commandes. Si une fonction manquait, présentez les preuves de substitution et précisez quel point du parcours connecté reste à vérifier.
+
 ## Continuer après ce cours
 
 **Ce cours enseigne l'usage débutant dans un petit dépôt.** Le [cours de mise en œuvre de la collaboration IA](/ai-collaboration-course-start/) couvre l'autorité d'équipe et la publication sur GitHub, Confluence et Jira. Son laboratoire de rétention, ses permissions et son travail de reprise commencent après la maîtrise du workflow présenté ici. Le [cadre de collaboration IA](/articles/one-source-many-tools-ai-collaboration-framework/) explique la propriété des sources au sens large.

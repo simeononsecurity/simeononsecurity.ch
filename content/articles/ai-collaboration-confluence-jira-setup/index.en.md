@@ -216,6 +216,8 @@ Reviewer: administrator or independent permission reviewer
 
 **Test alternate routes deliberately.** Use your sandbox workflow view to inspect every route into Approved and Done. A restricted named transition is insufficient if another available route skips the same review boundary. Record the routes inspected and the actor used, rather than claiming complete coverage from one click.
 
+**Control for a bad page reference.** If the excluded user sees a missing page, ask the authorized owner to open the same page ID in a separate session. Compare the ID with the authority map. If neither account reaches the page, resolve the location or availability issue before grading the access boundary.
+
 ## Diagnose Unexpected Access
 
 **Start with the effective identity.** Confirm the browser session belongs to the intended test role. Then inspect group membership, space grants, page access, and workflow association using the product's administration tools. Do not change several controls at once, because the resulting denial loses its diagnostic value.

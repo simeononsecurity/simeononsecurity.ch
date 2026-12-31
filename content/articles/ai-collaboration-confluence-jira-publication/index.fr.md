@@ -206,6 +206,8 @@ Les étiquettes ci-dessus sont illustratives et ne constituent pas des preuves d
 
 **Décidez en fonction de l'état actuel et du choix du responsable.** Une poursuite nécessite des approbations récentes et des contrôles applicables. Une compensation exige d'évaluer la restauration avec les modifications intervenues. Une reprise est une nouvelle publication, pas une exception privilégiée au processus.
 
+**Distinguez la valeur de la modification.** Après expiration du délai, la personne chargée de publier lit 30 jours dans REQ-17. L’historique de la page montre qu’un autre rédacteur a modifié les exclusions. Laissez l’écriture en suspens. Comparez le texte intégral et l’historique des versions au dossier figé. Transmettez l’écart au responsable produit avant de passer à l’étape suivante dans le registre.
+
 ## Vérifier la fin de publication
 
 **Fournissez un dossier qu'un reviewer indépendant peut rapprocher.** Il doit trouver la proposition exacte examinée, ses bases sources, les deux revues de rôle, chaque résultat d'écriture, les valeurs finales et les limites d'exécution restantes. Demandez-lui d'identifier la première étape incomplète après une interruption.

@@ -87,6 +87,8 @@ coverCaption: ""
 
 **Een volledig verbonden resultaat** bevat een codediff die beperkt blijft tot de toegestane bestanden, geslaagde tests, een standaardaantal van 4, geldige JSON met twee open en twee afgeronde taken, een foutmelding bij een ongeldig formaat en een nieuwe sessie die de bron en de uitkomst benoemt. Een ingerichte tool of een bericht van een agent alleen levert geen geslaagd controlepunt op.
 
+Vraag bij de overdracht aan de nieuwe sessie om het labbestand en de eis te noemen voordat je de wijziging opent. Vergelijk het antwoord met de vastgelegde eis. Controleer daarna de drie uitkomsten van de eindopdracht aan de hand van de bewaarde opdrachtuitvoer. Als een functie ontbrak, toon dan het vervangende bewijs en geef aan welk controlepunt van de verbonden route nog openstaat.
+
 ## Verder na deze cursus
 
 **Deze cursus leert je werken als beginner in één kleine repository.** De [cursus AI-samenwerking implementeren](/ai-collaboration-course-start/) behandelt teambevoegdheid en publicatie via GitHub, Confluence en Jira. Het lab over bewaartermijnen, de machtigingen en het herstelwerk beginnen nadat je de workflow hier kent. Het [kader voor AI-samenwerking](/articles/one-source-many-tools-ai-collaboration-framework/) legt breder eigenaarschap van bronnen uit.

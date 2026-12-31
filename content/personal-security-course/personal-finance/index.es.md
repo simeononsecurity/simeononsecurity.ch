@@ -154,6 +154,10 @@ Cripto (si tienes):
   Intercambio verificado vincula la identidad: sí / no / n/a
 ```
 
+## Compara la alerta con tu estado de cuenta
+
+Aprovecha tu próxima compra prevista para **probar las alertas**. Supón que un restaurante solicita autorización por el importe de la comida y luego registra el total con la propina. Compara el comercio, la fecha y el importe final con el recibo. Anota si el primer movimiento sigue pendiente. Informa de inmediato de cualquier operación que no reconozcas por el canal oficial de fraude del emisor de tu tarjeta, aunque el cargo siga pendiente.
+
 ## Practicar y verificar
 
 Los bloqueos de crédito de EE. UU. se aplican a los sistemas de información crediticia de EE. UU. Los lectores de otros países deben usar el proceso del regulador nacional o del buró de su jurisdicción.

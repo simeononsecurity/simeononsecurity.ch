@@ -179,6 +179,8 @@ Start een timer zodra de leerling de vraag ontvangt. Stop nadat de leerling bron
 
 **Voltooiingsroute zonder index:** voer alle zes vragen uit via de kaart en native zoeken, behoud ingevulde rijen, leg één zoekfout of verouderd resultaat uit en kies de directe route of een kaartreparatie. Een optionele RAG-service is niet nodig om de cursus af te ronden. Laat het resultaat Not run wanneer geen goedgekeurde sandbox bestaat.
 
+**Beoordeel een juist getal uit de verkeerde bron.** Stel dat de zoekopdracht 30 dagen oplevert uit een achterhaald voorstel. De huidige eis noemt ook 30 dagen maar sluit reservekopieën uit. Noteer de overeenkomende waarde, de verouderde verwijzing en de ontbrekende uitzondering apart. Laat REQ-17 opnieuw lezen voordat je de reikwijdte accepteert.
+
 ## De eenvoudigste werkende route kiezen
 
 **Gebruik gemeten moeilijkheid om een andere service te rechtvaardigen.** Als bekende records snel via de kaart worden opgelost, voegt een index autorisatie- en invalidatiewerk toe zonder een aangetoond probleem op te lossen. Als herhaalde zoekopdrachten naar onbekende beslissingen mislukken, vergelijk dan een begrensde retrieval-proef met die specifieke fouten.

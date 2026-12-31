@@ -183,6 +183,10 @@ Retention, owner, and follow-up:
 
 **Evaluate the design** by applying it to the worked dataset. Another reader should reproduce the four rates and explain the remaining uncertainty. Revise any metric which labels a click as endpoint compromise without separate evidence.
 
+## Count people and events separately
+
+A tabletop exercise records nine reports from six people among forty recipients with confirmed delivery. The **unique reporting rate** is 6 ÷ 40, or 15%. Keep all nine reports for workload planning. State how you handled repeated submissions and exclude automated reports from the human count. Use anonymous totals when briefing the group.
+
 ## Check Your Understanding
 
 1. **Stages:** why is message delivery insufficient proof of execution?

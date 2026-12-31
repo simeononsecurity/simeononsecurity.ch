@@ -32,6 +32,10 @@ Use clear section names such as Experience, Projects, Education, and Skills. Put
 
 Save the format the posting accepts. If both PDF and DOCX are allowed, inspect your exported file and follow the employer's instructions. Open the file on another device, select and copy its text, and check reading order. A successful local text extraction does not guarantee every employer product will parse it the same way, but it catches obvious problems.
 
+### When the Form Combines Two Jobs
+
+Suppose you held two roles at one employer. The upload preview shows your latest title beside the start date of your first role. Compare each title and date range with your records. If the form supports separate entries, enter both roles and review the saved preview. In your next export, repeat the employer name beside each role and check the dates again. A promotion should still look like a promotion after upload.
+
 ## Match the Job Honestly
 
 Compare the posting's required skills and tasks with your real experience. If you used Docker, write Docker rather than only a broad phrase such as container deployment. If you did not use Docker, do not add it for a match. Include a short example showing what you did, the scope, and the result. Repeating a keyword without evidence does not make the claim stronger.

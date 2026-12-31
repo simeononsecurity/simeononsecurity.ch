@@ -216,6 +216,8 @@ Prüfende Person: Administrator oder unabhängige Berechtigungsprüfung
 
 **Prüfe alternative Wege gezielt.** Kontrolliere in der Workflow-Ansicht deiner Sandbox jeden Weg zu Genehmigt und Erledigt. Ein beschränkter benannter Übergang genügt nicht, wenn ein anderer verfügbarer Weg dieselbe Prüfgrenze umgeht. Dokumentiere die geprüften Wege und den verwendeten Akteur, statt nach einem Klick vollständige Abdeckung zu behaupten.
 
+**Schließe einen falschen Seitenverweis aus.** Sieht der ausgeschlossene Nutzer eine Fehlermeldung zur fehlenden Seite, bitte den berechtigten Eigentümer, dieselbe Seiten-ID in einer eigenen Sitzung zu öffnen. Gleiche die ID mit der Zuständigkeitsübersicht ab. Scheitern beide Konten, kläre zuerst Speicherort und Verfügbarkeit. Bewerte erst danach die Zugriffsgrenze.
+
 ## Unerwarteten Zugriff diagnostizieren
 
 **Beginne mit der effektiven Identität.** Prüfe, ob die Browsersitzung zur vorgesehenen Testrolle gehört. Untersuche dann Gruppenmitgliedschaften, Bereichsberechtigungen, Seitenzugriff und Workflow-Zuordnung mit den Administrationstools des Produkts. Ändere nicht mehrere Steuerungen gleichzeitig, da eine Verweigerung sonst ihren diagnostischen Wert verliert.

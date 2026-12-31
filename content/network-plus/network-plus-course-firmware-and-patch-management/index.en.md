@@ -73,6 +73,16 @@ ______
 3. [WPA3 Wi-Fi Security](https://www.wi-fi.org/discover-wi-fi/security)
 
 
+## Separate end of life from end of support (objective 3.1)
+
+End of life, end of sale, end of maintenance, and end of support are vendor-defined lifecycle milestones and do not always occur on the same date. An end-of-life announcement might describe product retirement while a support contract or security-update period continues. Check the exact vendor lifecycle notice and contract, then record the milestone that affects patch eligibility.
+
+If a lab fixture displays `abc123` as a SHA-256 value, label it an abbreviated demonstration value. A SHA-256 digest has 64 hexadecimal characters. For a real artifact, compare the full digest against an authenticated source, and keep signature or publisher verification as a separate check.
+
+### Check the operating system before an upgrade (objective 3.1)
+
+A switch runs a network **operating system (OS)** image and separate boot firmware. The proposed OS release fixes a routing bug but requires a newer boot loader. Record the installed versions, hardware revision, licensed features and support entitlement in the asset inventory. Check the vendor’s supported upgrade order and recovery procedure. Hold the change until a compatible recovery image and a tested rollback path exist.
+
 ## Next Steps
 
 Continue with [Wireless Security and IoT Access](/network-plus/network-plus-course-wireless-security-iot-access/) and return to the [Network+ course](/network-plus-start/).
@@ -102,4 +112,5 @@ Use a fictional fixture: `model SW-2960-LAB, current 15.0(2), candidate 15.0(3),
 ### Primary reference
 
 - [CompTIA Network+ N10-009 exam objectives](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [current N10-009 objectives, version 6.0 PDF](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 

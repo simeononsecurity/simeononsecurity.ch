@@ -236,6 +236,45 @@ ___
 - [Bring Your Own Device (BYOD)](https://en.wikipedia.org/wiki/Bring_your_own_device)
 
 
+## Interpret a blocked switch path (objective 5.3)
+
+Two switches have redundant links. One port discards frames, yet users still reach the server. **Check the spanning-tree instance for the affected VLAN before treating the discarded traffic as a fault.**
+
+1. Compare bridge IDs. The lowest bridge ID wins the root election. Check the configured priority and tie-breaking identifier against the intended design.
+2. On each non-root switch, identify the root port with the best path toward the root. Each segment has a designated port. In Rapid Spanning Tree, an alternate port offers another path toward the root. A backup port backs up a designated port on the same shared segment.
+3. Separate role from state. A discarding port does not forward user traffic or learn source addresses. A learning port builds its MAC table. A forwarding port learns and forwards.
+
+If only VLAN 30 fails, compare the VLANs allowed on both trunks with the forwarding path for VLAN 30. A healthy standby path for another VLAN does not establish server connectivity.
+
+### Use the destination to expose a bad subnet mask (objective 5.3)
+
+In this paper case, PC-A reaches PC-B on VLAN 10. PC-A cannot reach SRV1 on VLAN 30. The intended mask on PC-A is /24, but its status screen shows /16.
+
+With **/16**, PC-A treats both lab addresses as local and tries to resolve SRV1 directly through ARP. With **/24**, PC-A resolves the gateway and sends the frame to R1. Assume no proxy ARP in this example. Compare the neighbor request target before and after restoring the approved mask.
+
+| Alternative symptom | Next check |
+|---|---|
+| PC-A recognizes SRV1 as remote but tries an unexpected next hop | Compare the default gateway with the approved address and check for a more specific route. |
+| New clients fail while existing leases work | Compare available addresses with reservations, exclusions and active leases. If the pool has space, inspect the relay and server response. |
+| One address alternates between two hardware addresses | Reconcile the lease log and static assignments. Rule out planned redundancy before declaring a duplicate IP address. |
+| A service fails in one direction after an approved policy change | Compare the source VLAN and destination service with ACL direction and matching counters. Check the return route too. |
+
+## Locate a performance bottleneck (objective 5.4)
+
+A wired workstation and a wireless laptop each reach 90 Mb/s when tested alone. During simultaneous transfers, each gets 46 Mb/s. Both use a **100 Mb/s uplink**. Queue drops rise there, while access ports show no new errors.
+
+**Interpretation.** The users share 92 Mb/s of application throughput. Start with congestion at the common uplink. Protocol overhead accounts for part of the gap between link rate and useful throughput. Compare round-trip delay, packet loss and variation in delay (jitter) during and after the transfers.
+
+**Change one fact.** Suppose wired throughput stays steady and only the laptop slows. High airtime use with a strong signal suggests contention. Check nearby channel overlap and retry counts. Weak signal across one room suggests a coverage problem. If disconnects coincide with BSSID changes, compare roaming events and authentication results across APs.
+
+### Check an unexpected source address (objective 5.3)
+
+A workstation on VLAN 10 has an address from the server subnet. The mask and gateway match the intended user configuration, but the workstation treats its gateway as off-link. Check the assigned switch port and the source of the address. If the port belongs to the correct VLAN and a stale static address caused the mismatch, restore the approved user address. Confirm local peer and remote service access separately.
+
+### Compare packet loss with jitter (objective 5.4)
+
+An application sends 100 numbered media packets. The receiver logs 96 unique packets by the agreed deadline. The observed loss for this window is **4%**. Confirm the measurement window and check for late arrivals before assigning the cause. Another stream delivers every packet but alternates between 15 ms and 85 ms of delay. The second stream has delay variation even with zero observed loss. Compare queue drops, path delay and radio retries over the same interval.
+
 ## Next Steps
 
 You have reached the final lesson in this course. Return to the [Network+ course](/network-plus-start/) to review the full N10-009 lesson sequence and the practical final.
@@ -265,3 +304,4 @@ Use three fixed packages: A removes VLAN 30 from the SW2 trunk, B changes PC-A g
 ### Primary reference
 
 - [CompTIA Network+ N10-009 exam objectives](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [current N10-009 objectives, version 6.0 PDF](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

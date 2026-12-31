@@ -207,6 +207,12 @@ hermes kanban watch
 
 > **Rezultat așteptat:** cardul scriitorului rămâne în backlog, apoi este promovat la ready în momentul în care cardul cercetătorului ajunge la done, iar dispatcher-ul generează profilul scriitorului în spațiul de lucru al cardului.
 
+### Verifică prima predare
+
+Fișele de cercetare și redactare de mai sus formează o **succesiune**. La început, doar o fișă este gata de lucru. Pentru a reprezenta pe hârtie distribuirea în paralel, desenează lângă verificarea sursei o a doua fișă de cercetare independentă pentru condițiile licenței. Redactorul trebuie să aștepte ambele rezultate. Dacă verificarea sursei se termină prima, încă lipsesc detaliile privind permisiunile.
+
+Înainte de redactare, asociază fiecare predare cu un pasaj din sursă. Dacă fișa este marcată ca finalizată, dar documentul nu este accesibil, afirmația corespunzătoare rămâne neverificată.
+
 ## Depanare
 
 Moduri frecvente de eșec, fiecare formulat astfel încât să îl recunoașteți înainte să vă coste o oră.

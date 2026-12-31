@@ -98,6 +98,12 @@ python3 task_report.py tasks.json --format invalid
 
 **Comportamento atteso:** i test passano. Entrambi i comandi testuali stampano `Total tasks: 4`. Il comando JSON restituisce un solo oggetto con `total` 4, `by_status.open` 2 e `by_status.done` 2. Un formato non valido termina con un codice diverso da zero. I test coprono anche una lista vuota e un’attività priva di `status` testuale. Leggi l’output di errore osservato e il codice di uscita per questi casi.
 
+**Verifica direttamente i due casi.** I test della soluzione di riferimento catturano l’output del programma. Nella cartella immediatamente superiore a quella del laboratorio, salva `[]` in un nuovo file chiamato `empty.json` e `[{"id": 1}]` in un altro chiamato `missing.json`. Lascia invariato `tasks.json`.
+
+1. Esegui **`python3 task_report.py ../empty.json --format json`** dalla radice del laboratorio. Dovresti ottenere un codice di uscita pari a 0, un totale di 0 e un oggetto `by_status` vuoto.
+2. Esegui **`python3 task_report.py ../missing.json --format json`**. Aspettati un codice di uscita diverso da zero e un errore che menzioni `status`. Controlla subito il codice con **`echo $?`** in una shell POSIX o con **`$LASTEXITCODE`** in PowerShell.
+3. Ripeti la seconda verifica senza `--format json`. Se il conteggio in modalità testo riesce, i due formati applicano regole diverse ai dati in ingresso.
+
 | Checkpoint | Prova di esito positivo | Recupero in caso di errore |
 |---|---|---|
 | **Descrizione del progetto** | Il promemoria riporta le 19:00 | Aggiorna la fonte dell’orario |
@@ -115,6 +121,8 @@ python3 task_report.py tasks.json --format invalid
 **Scrivi un passaggio di meno di 180 parole** fuori dalla cartella del laboratorio. Includi revisione del requisito, file modificati, comando e risultato esatti del test, output testuale e JSON, controlli degli input non validi, registro d’uso e prossima azione. Apri una nuova sessione e chiedile di identificare le chiavi JSON e dire se la funzione ha superato i controlli.
 
 **Risposta attesa:** la nuova sessione nomina `total` e `by_status`, indica la revisione 1, riporta solo verifiche osservate e segnala eventuali controlli mancanti.
+
+**Verifica uno stato escluso dal filtro dell’esercizio.** Crea un elenco JSON temporaneo con una sola attività nello stato `waiting`. Il progetto finale conta ogni stato presente. Aspettati un totale di 1 e un solo stato, `waiting`, con conteggio 1. Rifiutare questi dati imporrebbe le due scelte del filtro precedente a un requisito diverso. Lascia intatto il campione originale.
 
 ## Soluzione e griglia di valutazione
 

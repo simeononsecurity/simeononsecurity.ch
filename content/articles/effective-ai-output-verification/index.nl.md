@@ -108,6 +108,8 @@ totaal = invoerkosten + uitvoerkosten + afzonderlijke toolkosten
 
 **Je resultaat:** kopieer dit record en vul het na je eigen uitvoering in. Vervang “waargenomen” alleen door uitvoer die je zelf zag. Kies Accepteren als alle vereiste controles slagen, Herzien als een oplossing beperkt is en Stoppen als bron, scope of toegang onduidelijk is.
 
+**Ga na of de test om de verkeerde reden slaagt.** De oorspronkelijke versie weigert al extra argumenten. Alleen een ongeldig filter testen zegt dus weinig. Controleer of de foutmelding aangeeft welke waarde niet wordt ondersteund en of beide geldige filters werken. Krijg je voor alle drie de invoerwaarden de gebruiksinstructies te zien, dan draai je vermoedelijk de oorspronkelijke versie of de verkeerde werkkopie.
+
 ## Controleer je begrip
 
 1. **Vraag:** bewijst een geslaagde basiscontrole van de starter dat de gevraagde functie bestaat? **Antwoord:** Nee. Test het nieuwe acceptatiegedrag na de bewerking.

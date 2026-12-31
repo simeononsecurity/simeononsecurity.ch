@@ -63,6 +63,10 @@ Start with [Module 1: Red Team Methodology](/red-team-course/red-team-methodolog
 
 Keep the **reader artifact** from each module. The next module uses it as an input, so the course becomes a connected assessment record instead of twenty unrelated command lists. When a module describes an expected result, label it as expected until your authorized lab produces an observation.
 
+### Review the Assessment Record
+
+For a document-only pass, start from approved exercise reports or the worked examples. Trace each observation to a source, owner and time window. Grade control prevention, detection, response and restoration separately. A stopped action and an action which produced no usable evidence require different findings. Close a remediation item only when the owner records the verification criteria and a result for the affected scope.
+
 ## Prerequisites
 
 Use a disposable lab with a Windows domain controller, Windows workstations, and a Linux analysis host. Keep an engagement document that names the assets, identities, time window, data handling rules, owner contacts, and stop conditions. Several commands are Windows-specific and are documented rather than executed on the macOS authoring system.

@@ -64,6 +64,12 @@ Revocation: remove trust subject or disable environment
 
 Add a separate policy for human reviewers. Do not reuse the workload identity for people.
 
+### Decide whether the build needs to publish
+
+The earlier **reader** exercise stops at the input store. This design adds a **publisher** duty. Ask the report owner to confirm who saves the finished report. If a separate service publishes the result, keep the build read-only and assign the output grant to the publisher.
+
+For an approved combined role, pair an expected write to the designated output prefix with an expected denial for a write to the input prefix. A successful input read leaves both write decisions unverified. Keep these cases separate from the four checks below.
+
 ## Test Policy Behavior
 
 Build four tests:

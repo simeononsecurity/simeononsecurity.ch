@@ -35,6 +35,8 @@ Nu inventați riscul de IA de la zero. Mapati apărarea pe cadre și depozite pu
 
 Când modelați amenințările unui sistem de IA, mapați fluxurile de date la fel cum ați face pentru orice aplicație. Identificați granițele de încredere din jurul modelului, datelor de antrenament, interfeței de prompt, consumatorilor de rezultate și acțiunilor agenților, apoi întrebați ce ar putea face un atacator la fiecare graniță.
 
+**Alege o resursă (2.1).** Un asistent de suport citează un fragment din statul de plată. Începe cu divulgarea informațiilor sensibile din [OWASP LLM Top 10](https://genai.owasp.org/llm-top-10/). Află cine a autorizat recuperarea. Pentru a evalua fluxul de antrenare consultă [OWASP Machine Learning Security Top Ten](https://owasp.org/www-project-machine-learning-security-top-10/). Notează versiunea deoarece OWASP marchează acest proiect de învățare automată drept ciornă.
+
 ## Controale pentru model și gateway
 
 Întăriți modelul în sine, apoi puneți în fața lui un gateway care inspectează și limitează fiecare cerere.
@@ -59,6 +61,20 @@ Când modelați amenințările unui sistem de IA, mapați fluxurile de date la f
 După ce implementați gardurile de protecție, trebuie să dovediți că funcționează. **Testarea și validarea gardurilor de protecție** sondează intenționat modelul cu prompturi malițioase și cazuri limită pentru a confirma că gardurile blochează ce trebuie și permit utilizarea legitimă.
 
 *Un gard de protecție pe care nu l-ați testat niciodată este un gard în care nu puteți avea încredere. Faceți red-team propriului firewall de prompturi înainte să o facă un atacator.*
+
+### Testează limitele gateway-ului (2.2)
+
+Un asistent acceptă **cel mult două fișiere text per cerere**, fiecare de maximum 1 MiB. Gateway-ul permite zece cereri pe minut pentru fiecare solicitant. Testează separat fiecare regulă cu fișiere sintetice și un interval nou de contorizare.
+
+| Exemplu de cerere | Rezultat așteptat |
+|---|---|
+| **Două fișiere text scurte** | Trece verificările |
+| **Trei fișiere text scurte** | Respingere din cauza numărului |
+| **Un fișier text de 2 MiB** | Respingere din cauza dimensiunii |
+| **O imagine mică** | Respingere din cauza modalității |
+| **A unsprezecea cerere validă într-un minut** | Respingere din cauza frecvenței |
+
+Verifică **decizia gateway-ului** și numărul apelurilor către model pentru fiecare respingere. Așteaptă zero apeluri. Un refuz generat de model consumă în continuare capacitate de procesare.
 
 ## Controlul accesului pentru IA
 
@@ -91,6 +107,8 @@ Reduceți și riscul datelor în sine înainte ca acestea să ajungă la model:
 
 *Minimizarea este cel mai ieftin control. Datele sensibile pe care nu le-ați colectat niciodată nu pot scăpa, nu pot fi deduse și nu pot fi furate.*
 
+**Verifică identificatorii indirecți (2.4).** Un tichet omite numele angajatului dar menționează unicul șef de tură de noapte al unei filiale mici. Un coleg recunoaște autorul. Elimină tura și filiala dacă ai nevoie doar de categoria erorii. Evaluează câmpurile rămase împreună înainte să consideri eșantionul anonim.
+
 ## Monitorizare și audit
 
 Urmăriți sistemul continuu, protejați dovezile pe care le produce și auditați calitatea acestuia.
@@ -119,6 +137,10 @@ Auditați de asemenea modelul pentru calitate și conformitate:
 - **Auditul de acces** examinează cine a interogat modelul și la ce date a ajuns.
 
 *Monitorizarea costurilor este un control de securitate, nu doar unul financiar. O creștere bruscă a cheltuielilor este adesea primul semn vizibil al unui atac de denegare a serviciului asupra modelului sau al unei chei API scurse.*
+
+**Investighează un vârf de costuri (2.5 și 2.6).** Un serviciu procesează 100 de cereri pe oră înainte și după o lansare. Ieșirea medie crește de la 200 la 800 de tokeni per cerere. Volumul se cvadruplează de la 20.000 la 80.000 de tokeni pe oră la frecvență constantă. Compară lungimile după versiunea modelului și solicitant înainte să atribui creșterea abuzului.
+
+Dacă răspunsurile se lungesc după modificarea unui șablon, **testează o limită de tokeni per răspuns** pe exemple. Verifică dacă răspunsurile scurte păstrează dovezile necesare. Limitarea frecvenței nu scurtează răspunsurile.
 
 ## Atacuri adversariale
 
@@ -187,6 +209,35 @@ Când analizați dovezile unui atac, alegeți controale compensatorii care contr
 | **Limitarea ratei** | Denegarea serviciului modelului, furtul modelului, inferența de apartenență |
 
 *Scenariile de examen vă oferă simptome și cer soluția. Citiți dovezile, numiți atacul, apoi alegeți din acest tabel controlul care îl oprește. Cel mai bun răspuns unic este cel orientat spre tehnica specifică descrisă.*
+
+## Obiective de examen despre datele în uz și prioritizarea riscurilor modelului
+
+Protejează datele la procesare, stocare și transmitere. Calculul confidențial și enclavele sigure protejează anumite sarcini în funcție de platformă și implementare. Menține controlul accesului, gestiunea cheilor, procesarea sigură a intrărilor și verificarea operatorului. Documentează datele primite, locul procesării, cine controlează cheile și cum se păstrează rezultatele și jurnalele.
+
+Prioritizează constatările după activul afectat, interfața accesibilă, sensibilitate, ușurința exploatării, impact economic și protecții existente. Scorul unei CVE ajută la evaluarea componentei vulnerabile. Singur nu măsoară o cale de injectare de instrucțiuni, comportamentul modelului sau daunele comerciale ulterioare. Notează dovezile și incertitudinea fiecărui nivel de gravitate și reverifică traseul concret după remediere. Compară cu [harta obiectivelor CY0-001](/secai-plus-start/) și documentația publică de securitate a platformei.
+
+## Limitele controalelor și calitatea dovezilor
+
+Controalele reduc riscurile fără a demonstra siguranța modelului. Filtrele și barierele omit uneori atacuri indirecte, multilingve, codificate sau în etape. Combină-le cu privilegii minime pentru instrumente, validarea ieșirilor, aprobarea acțiunilor importante și teste bazate pe fluxuri reale. Un test reușit acoperă doar cazul și configurația respectivă.
+
+Scorul de încredere ajută doar după calibrare pentru sarcină și verificare cu rezultate cunoscute. Un scor mare nu garantează corectitudinea. Multe modele generative nu oferă o probabilitate fiabilă de exactitate factuală. Pentru erori cu impact semnificativ cere dovezi independente sau verificare umană.
+
+Inferența obișnuită nu implică criptare în timpul utilizării. Cu echipament, sarcină, atestare și eliberare a cheilor adecvate, calculul confidențial protejează unele procese față de anumiți operatori. Notează limita de încredere și expunerea reziduală. Înainte de confirmarea eliminării verifică mascarea în replici, memorii cache, jurnale, copii de siguranță și seturi derivate.
+
+## Investighează un rezultat de căutare între echipe
+
+Un asistent citează un document salarial restricționat într-un răspuns către un utilizator al serviciului de suport. *Unde a apărut prima eroare de decizie privind accesul?*
+
+| Obiectiv | Verificare | Decizie așteptată |
+|---|---|---|
+| **2.1 Model de amenințări** | Urmărește cererea prin gateway, recuperator, model și memoria cache de răspunsuri. | Marchează schimbările de identitate sau permisiuni ale documentului. |
+| **2.2 Controale de sistem** | Compară un răspuns nou și unul memorat cu date sintetice. | Memoria cache trebuie să respecte drepturile solicitantului actual. |
+| **2.3 Acces** | Compară căutările unui verificator de salarii și ale unui utilizator de suport. | Doar verificatorul primește pasajul restricționat. |
+| **2.4 Gestionarea datelor** | Examinează textul trimis modelului. | Exclude pasajele neautorizate înainte de inferență chiar dacă un filtru le ascunde ulterior. |
+| **2.5 Monitorizare** | Corelează ID-ul cererii, rolul, ID-ul documentului, decizia și starea memoriei cache. | Permite reconstruirea deciziei fără text salarial în jurnale. |
+| **2.6 Răspuns** | Stabilește dacă pasajul provine din recuperare sau din memoria cache comună. | Izolează traseul, corectează filtrarea sau separarea memoriei cache și repetă ambele verificări după revocare. |
+
+**Interpretează atent retestarea.** După revocarea rolului salarial al verificatorului, așteaptă refuz pentru ambii utilizatori. Folosește alt verificator autorizat drept control pozitiv pentru a distinge o întrerupere totală de o remediere reușită.
 
 ## Pașii următori
 

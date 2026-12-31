@@ -108,6 +108,8 @@ totale = costo input + costo output + costi separati degli strumenti
 
 **Il tuo risultato:** copia questo verbale e compilalo dopo la tua esecuzione. Sostituisci «osservato» solo con un output che hai visto. Scegli Accetta quando tutti i controlli richiesti passano, Rivedi quando la correzione è limitata, e Interrompi quando fonte, ambito o accesso non sono chiari.
 
+**Verifica se il test passa per il motivo sbagliato.** Il programma iniziale rifiuta già gli argomenti aggiuntivi. Provare solo un filtro non valido ti dice quindi ben poco. Controlla se il messaggio di errore indica il valore non supportato e se entrambi i filtri validi funzionano. Se per tutti e tre gli input compaiono le istruzioni per l’uso, è probabile che tu stia eseguendo il programma iniziale o la copia di lavoro sbagliata.
+
 ## Verificare la comprensione
 
 1. **Domanda:** il superamento della base iniziale dimostra che la funzionalità richiesta esiste? **Risposta:** No. Dopo la modifica, verifica il nuovo comportamento di accettazione.

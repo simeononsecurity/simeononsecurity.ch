@@ -190,6 +190,10 @@ Uncertainty and proposed next action:
 
 **Review the manifest** against the original question. A useful plan makes omitted coverage visible and records why further probing is justified. Keep scan evidence available for deconfliction even if no alert or finding resulted.
 
+## Reconcile the approved inventory
+
+A classroom manifest lists twelve approved systems. The results contain ten unique systems and two duplicate rows. **Report ten of twelve with records.** Mark the remaining two as missing from the results. A missing row gives no evidence about availability or firewall policy. Ask the exercise owner to reconcile the inventory before closing the review.
+
 ## Check Your Understanding
 
 1. **Methods:** why is a connect scan not inherently invisible?

@@ -67,6 +67,24 @@ Performance monitoring and management are vital for maintaining a healthy and ef
 By implementing effective performance monitoring and management practices, organizations can enhance their network reliability, optimize resource utilization, and deliver a seamless experience to users.
 
 
+## Reconcile a monitoring inventory (objective 3.2)
+
+**Scheduled discovery** refreshes an approved inventory at regular intervals. **Ad hoc discovery** answers a specific question after a change. For example, a switch replacement happened after the nightly inventory. Before raising an outage, ask whether the monitoring service still expects the old serial number.
+
+Use a read-only application programming interface (API) integration to compare the monitoring record with the approved inventory. Match the device identifier, site, interface and last observation time. Check for incomplete results, such as a missing page of records or a failed authorization check.
+
+*What if the old and new switches share a management address?* Keep their histories separate. Confirm the new serial number against the change record and check for a fresh sample before closing the alert.
+
+### Investigate a silent application (objective 3.2)
+
+A service usually responds within 80 ms. A fictional policy alerts the service owner after three consecutive one-minute checks above 200 ms. The latest values are **220, 260 and 310 ms**. All three requests succeeded.
+
+1. **Availability monitoring** records successful requests. **Performance monitoring** triggers the latency alert. Preserve the measurements and observation window.
+2. **Traffic analysis** shows a large transfer on the uplink. Compare interface utilization, queue drops and timing with the slow requests. A flow record summarizes endpoints and volume. A packet capture from an approved mirror offers finer timing when needed.
+3. **Configuration monitoring** flags a queue policy change. A syslog collector receives device events. A security information and event management (SIEM) system correlates the change event with an administrator login. Check the change record and clock alignment before assigning cause.
+
+**Retest.** If the transfer ends and latency stays high, revisit the queue policy and application timing. Keep the ticket open until the service meets its agreed target across the verification window.
+
 ## Next Steps
 
 Continue with [Network Logs and Logging](/network-plus/network-plus-course-understanding-importance-network-logs-logging/) and return to the [Network+ course](/network-plus-start/).
@@ -96,4 +114,5 @@ Use this supplied five-minute sample: `09:00 31% utilization 0 errors 22 ms`, `0
 ### Primary reference
 
 - [CompTIA Network+ N10-009 exam objectives](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [current N10-009 objectives, version 6.0 PDF](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 

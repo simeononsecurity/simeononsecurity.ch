@@ -76,6 +76,10 @@ Git ar trebui să raporteze un ID nou de commit, apoi un push reușit în `main`
 
 **Generează local `.github/CODEOWNERS`** cu identificatorii reali ai sandboxului. Introdu identificatorii fără **`@`** la început. Păstrează identitățile conturilor în laboratorul privat, nu în dovezile publice ale exercițiului.
 
+**Salvează separat liniile de cod Python.** Comanda de shell de mai jos transmite scriptul prin intrarea standard. Dacă execuți tot blocul, la prima solicitare nu mai există date de citit și Python generează excepția `EOFError`. Copiază doar liniile de la `from pathlib import Path` până la linia care se termină cu `paths.items()))` inclusiv într-un fișier nou numit `make-owners.py`, în directorul aflat imediat deasupra celui al laboratorului.
+
+Din directorul rădăcină al laboratorului, verifică dacă **`.github/CODEOWNERS`** există deja înainte de a executa **`python3 ../make-owners.py`**. Scriptul suprascrie întregul fișier. Dacă ai deja reguli de atribuire a responsabilităților, folosește un laborator nou. Introdu câte un identificator la fiecare solicitare, apoi verifică toate cele 12 intrări. Asigură-te că lângă `/requirement.json` apare responsabilul de produs, iar lângă `/runbook.md` responsabilul de operațiuni.
+
 ```bash
 python3 - <<'PY'
 from pathlib import Path
@@ -206,6 +210,8 @@ Propuneri -> Issues și ramuri de propuneri
 | **Administratorul publică în ciuda regulii** | Identitatea testată ocolește limita | Inspectează setările de bypass și permisiunile |
 
 **În dovezile comune ale cursului, înregistrează rolul și acțiunea fără a expune detaliile contului.** Păstrează privat pentru recenzor înregistrările native ale actorului. Capturează împreună configurația regulii, operația încercată, refuzul și revizia protejată rezultată.
+
+**Testează o cale cu două copii.** Întreabă evaluatorul unde verifică durata de păstrare publicată după îmbinare. Fișierul `config.json` din rădăcina ramurii protejate oferă valoarea configurată. Copia din `baseline/` oferă date de test. Dacă un cititor deduce 7 zile din acele date, adaugă pe hartă calea completă a sursei și ramura.
 
 ## Verificarea finalizării depozitului
 

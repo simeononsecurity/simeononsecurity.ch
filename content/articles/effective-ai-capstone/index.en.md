@@ -98,6 +98,12 @@ python3 task_report.py tasks.json --format invalid
 
 **Expected behavior:** tests pass. Both text commands print `Total tasks: 4`. The JSON command returns a single object with `total` 4, `by_status.open` 2, and `by_status.done` 2. The invalid format exits nonzero. The tests also cover empty input and a task without a string `status`. Read the observed error output and exit status for those cases.
 
+**Inspect the two cases directly.** The answer key captures program output inside the tests. Save `[]` in a new `empty.json` and `[{"id": 1}]` in a new `missing.json` one directory above your lab. Leave `tasks.json` unchanged.
+
+1. Run **`python3 task_report.py ../empty.json --format json`** from the lab root. Expect exit 0, a total of 0 and an empty `by_status` object.
+2. Run **`python3 task_report.py ../missing.json --format json`**. Expect a nonzero exit and an error naming `status`. Check **`echo $?`** immediately in a POSIX shell or **`$LASTEXITCODE`** in PowerShell.
+3. Repeat the second check without `--format json`. A successful text count would mean the two formats enforce different input rules.
+
 | Checkpoint | Pass evidence | Recovery if it fails |
 |---|---|---|
 | **Project brief** | Reminder uses 7 p.m. | Refresh the schedule source |
@@ -115,6 +121,8 @@ python3 task_report.py tasks.json --format invalid
 **Write a handoff under 180 words** outside the lab folder. Include the capstone requirement revision, changed files, exact test command and result, text and JSON results, invalid-input checks, usage record, and pending action. Open a new session and ask it to identify the JSON keys and whether the feature passed.
 
 **Expected answer:** the new session names `total` and `by_status`, points to revision 1, reports only observed checks, and flags any missing check. A handoff saying “all good” without evidence fails.
+
+**Check a status outside the practice filter.** Create a temporary JSON list with exactly one task whose status is `waiting`. The capstone counts each status present, so expect a total of 1 and a single `waiting` count of 1. Rejecting this input would import the earlier filter’s two choices into a different requirement. Keep the original sample intact.
 
 ## Answer Key and Rubric
 

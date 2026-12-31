@@ -65,6 +65,12 @@ Na de basistraining past u het model aan en verkleint u het voor productie:
 - **Modelvalidatie** test een getraind model op achtergehouden data om te bevestigen dat het generaliseert in plaats van memoriseert.
 - Een **epoch** is één volledige doorgang van de hele trainingsdataset door het model.
 
+### Vergelijk een kleiner model met een referentiemodel
+
+Een team wil tickets sneller indelen. Bij **snoeien** verdwijnen geselecteerde parameters of structuren. **Kwantisatie** verlaagt de numerieke precisie. Meet beide technieken op de beoogde hardware. Geen van beide methoden garandeert meer snelheid of behoud van nauwkeurigheid bij zeldzame klassen.
+
+Vergelijk voor **leerdoel 1.1** beide modellen op dezelfde apart gehouden gevallen. Herkent de referentie 19 van 20 urgente tickets en het kleine model 15, dan daalt de gevoeligheid van 95% naar 75%. *Eis je voor urgente tickets minstens 90% gevoeligheid, wijs dan het kleine model af, ook bij een hogere totale nauwkeurigheid.*
+
 ## Prompt engineering
 
 U stuurt het gedrag van een model via de prompts en rollen die u het geeft, zonder het opnieuw te trainen.
@@ -98,6 +104,8 @@ Modellen zijn alleen zo goed als hun data, dus u beheert en verifieert die bij e
 
 *Lineage versus provenance brengt mensen in de war. Provenance is de oorsprong, lineage is de volledige reis inclusief elke wijziging onderweg.*
 
+**Voorkom datalekken tussen deelverzamelingen (1.2 en 1.3).** Groepeer records per incident voordat je trainings-, validatie- en testgegevens scheidt. Pas voor deze vergelijking alleen op de trainingsset gegevensuitbreiding en klassenbalancering toe. Behoud realistische klassefrequenties voor de eindevaluatie. Komen twee versies van hetzelfde ticket in verschillende sets terecht, groepeer dan opnieuw en herhaal de evaluatie.
+
 ## Gegevenstypen
 
 Data komt in drie vormen, en de vorm bepaalt hoe u die opslaat en verwerkt.
@@ -116,6 +124,8 @@ Om uitvoer nauwkeurig en actueel te houden, grondt u een model in betrouwbare ex
 - **Embeddings** zijn numerieke vectorrepresentaties van data die betekenis vastleggen, zodat vergelijkbare items dicht bij elkaar liggen in de vectorruimte.
 - **Vectoropslag** is een database van embeddings die snel gelijkeniszoeken ondersteunt om de meest relevante inhoud voor een query te vinden.
 - **Watermerken** voegen een verborgen, detecteerbare markering toe om AI-gegenereerde inhoud te identificeren of een model te vingerafdrukken.
+
+**Wat zegt een ontbrekend watermerk (1.2)?** Een detector vindt geen merk in een gecomprimeerde kopie van een trainingsvideo. Noteer ‘geen merk gedetecteerd’ en vraag het origineel en het herkomstbewijs op. Een generator buiten het markeringssysteem of een gemiste detectie levert hetzelfde resultaat op. [NIST AI 100-4](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-4.pdf) bespreekt de invloed van bewerkingen op de detectie.
 
 *RAG vermindert hallucinaties door het model feiten te geven om te citeren, maar de opgehaalde documenten worden een nieuw aanvalsoppervlak. Vergiftigde brondocumenten stromen rechtstreeks het antwoord in.*
 
@@ -151,6 +161,22 @@ Verantwoorde AI houdt mensen de controle over ingrijpende beslissingen. De doels
 - **Menselijke validatie** houdt in dat een persoon bevestigt dat de uitvoer van een model correct is voordat erop wordt vertrouwd of gehandeld.
 
 *Gebruik human-in-the-loop wanneer een individuele beslissing goedkeuring nodig heeft, en menselijk toezicht wanneer u het systeem als geheel bestuurt. Het onderscheid komt terug in zowel dit domein als domein 4.*
+
+## Beoordeel AI-resultaten zonder overdrijving
+
+De begrippen overlappen en vormen geen strakke hiërarchie. Statistisch leren omvat veel methoden, waaronder vaak machinaal leren. Generatieve AI beschrijft een groep taken. Transformers en GAN’s zijn modelarchitecturen. Een generatief systeem heeft geen van beide nodig.
+
+Een LLM genereert vanuit de invoer en geleerde parameters een waarschijnlijk vervolg. Een vloeiend antwoord bewijst geen correcte redenering, actuele feiten of toegang tot een toegestane bron. Beoordeel taak, bewijs en gevolgen voordat je erop vertrouwt. Een prompt of rol verandert instructies zonder rechten of vertrouwelijkheid af te dwingen.
+
+RAG voegt opgehaald materiaal toe aan de context zonder juiste feiten of bronverwijzingen te garanderen. Controleer eigendom, actualiteit, toegangsrechten en ophaalkwaliteit. Behandel tekst als onvertrouwde invoer vanwege mogelijke schadelijke instructies of gemanipuleerde beweringen. Controleer rechten bij het ophalen en eis verwijzingen naar specifieke passages wanneer bewijs telt.
+
+Validatie met achtergehouden gegevens toetst vóór vrijgave de generalisatie. Controleer in productie of de instellingen bij het goedgekeurde model passen, gedrag verschuift en gebruikers onveilige uitvoer uitlokken. Leg de gegevensverdeling, testomstandigheden en acceptatiegrens vast om de reikwijdte van het resultaat te bepalen.
+
+## Nuances bij deepfakes en gestructureerde gegevensformaten (leerdoelen 1.1 en 1.2)
+
+Generatieve netwerken met twee concurrerende delen (GAN’s) produceren synthetische media en deepfakes. Diffusiemodellen en andere generatieve modellen maken of wijzigen ook media. De modelfamilie geeft context zonder de echtheid van beeld, stem of video te bewijzen.
+
+JSON en XML ondersteunen schema’s en validatie zonder één universeel schema te eisen. JSON Schema en XML Schema leggen structuur, typen en beperkingen per toepassing op. Valideer volgens het schema van het ontvangende systeem en bewaar misvormde of onverwachte invoer voor veilige analyse.
 
 ## Volgende stappen
 

@@ -159,6 +159,12 @@ Herleid hier geen volledige budgetten. De hardwaregidsen doen het rekenwerk al:
 - [Gids voor lokaal AI-model, GPU en context](/articles/local-ai-model-gpu-context-guide/) voor het afstemmen van modelgrootte op kaart en context.
 - [Cursus lokale AI-veilige server](/local-ai-secure-server-course-start/) voor de end-to-end build.
 
+### Bereken de resterende ruimte
+
+Deel in het voorbeeld met **11,8 GB** 11,8 miljard bytes door 1.073.741.824. Dat is ongeveer **10,99 GiB**. Als je al die gegevens op een apparaat met 16 GiB laadt, blijft vóór andere toewijzingen ongeveer **5,01 GiB** over. Gebruiken het scherm en andere taken al 2 GiB, dan blijft ongeveer **3,01 GiB** over voor context, uitvoeringsbuffers en reserve.
+
+Vergelijk het piekgebruik tijdens je langste geplande verzoek met de beschikbare capaciteit. Met een kort chatantwoord weet je nog niet of het lange verzoek in het geheugen past.
+
 ## Strata en het geval van het oversized model
 
 **Strata bestaat voor één taak: een model draaien dat veel groter is dan de GPU.** Het [Strata-project](https://github.com/Niko1221/Strata) draait Qwen3.8-Flash-Next, een mixture-of-experts-model met 125 miljard parameters, op een gaming-pc door vaak gebruikte experts op de kaart te houden en de volledige expertset in systeem-RAM. Het project heeft een MIT-licentie en is gebouwd op llama.cpp en ggml.

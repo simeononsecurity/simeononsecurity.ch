@@ -49,6 +49,10 @@ Avoid repeating the job title without evidence. `Software engineer with software
 
 ______
 
+### Check Who Measured the Result
+
+In the import example, suppose the team logs cover three changes released together. The records support a drop from 40 to 15 minutes per batch, but the contribution of the Python checks is unknown. A precise summary would read, “Built Python checks for failed imports as part of a team update. Team logs showed triage time fell from 40 to 15 minutes per batch after the update.” Use the same scope in the supporting bullet.
+
 ## The Copy-Paste Check
 
 1. Hide your name and employer names.

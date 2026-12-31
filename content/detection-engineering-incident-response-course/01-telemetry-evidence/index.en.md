@@ -72,6 +72,12 @@ jq -sr 'sort_by(.timestamp)[] | [.timestamp, (.host // .device), .user, .event_t
 
 Inspect the CSV separately, then place selected DNS rows in your analyst timeline. Keep the original correlation ID in every derived row.
 
+### Check the first five rows after adding DNS
+
+With **all three sources** in time order, expect `A-1001`, `D-3001`, `E-2001`, `E-2002` and `E-2003`. The DNS lookup at 13:57:58 UTC precedes the document write by four seconds. If your fifth row still shows `E-2004`, check whether you included the DNS file.
+
+Keep the raw account values `morgan.lee` and `morgan.lee@example.test` in separate source rows. Use a shared analyst label for this fictional case. In a larger environment, verify the account mapping against a directory identifier before combining records across domains.
+
 Use these columns:
 
 ```text
@@ -85,6 +91,8 @@ timestamp_utc | source | asset | principal | action | result | correlation_id | 
 The conclusion depends on several observations. Keep the distinction visible.
 
 ## Practice Steps
+
+**Use the first three README links** for your source inventory and timeline. The last two links supply separate rule tests for Lesson 3. Those cases describe separate scenarios and belong outside your incident timeline.
 
 1. Download the [sample data README](/downloads/detection-engineering-incident-response-course/README.md) and its three linked files.
 2. Record file hashes.

@@ -100,6 +100,8 @@ Informe: archivos modificados, comandos, resultados observados y asuntos pendien
 
 **Tu entregable:** guarda el paquete final y una explicación de una línea sobre una condición de parada. Dáselo a un agente de programación en la próxima lección práctica o responde manualmente a los resultados esperados en la ruta de estudio.
 
+**Intenta cumplir los requisitos del paquete de tareas con una solución incorrecta.** Un programa que devolviera 2 con cualquiera de los dos filtros válidos acertaría con los datos de ejemplo. Pide una segunda comprobación con una lista temporal de dos tareas abiertas y una completada. Espera 3 tareas en total, 2 abiertas y 1 completada. Mantén intacto el ejemplo proporcionado.
+
 ## Comprueba lo aprendido
 
 1. **Pregunta:** ¿Qué hace que un paquete de tareas sea verificable? **Respuesta:** Una fuente, los archivos permitidos, verificaciones observables y una condición de parada.

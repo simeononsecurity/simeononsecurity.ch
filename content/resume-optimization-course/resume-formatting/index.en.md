@@ -42,6 +42,10 @@ A creative heading is a style choice, but a plain heading gives both people and 
 
 A local parser or [resume comparison tool](https://atsresumeimprover.netlify.app/) can expose extraction problems. Its text view and match score describe that tool's processing, not the employer's configured system. Use synthetic personal details when testing a third-party service unless you have checked its data handling.
 
+### Check a Page Break
+
+A job title at the foot of page one and its dates and bullets on page two force a reader to reconstruct the entry. Keep the title, dates and first bullet together in your source document. Export again and inspect both pages at normal zoom. If a reader sees page two alone, check whether the first bullet still has a clear owner.
+
 ## Worked Layout Test
 
 Suppose a two-column file copies as:

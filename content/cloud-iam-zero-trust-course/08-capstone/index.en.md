@@ -20,6 +20,12 @@ coverCaption: "Turn an access inventory into a tested target state."
 
 The payroll reporting environment contains four principals in [the synthetic access review](/downloads/cloud-iam-zero-trust-course/access-review.csv). Leadership wants narrower access, short-lived sessions, visible policy decisions, and a rollback path.
 
+### Reconcile the business need with the proposed role
+
+The CSV calls the build task “deploy read-only reports.” Readers might have view-only access even when a separate process writes the finished report. In your migration plan, name the publisher and distinguish the **current evidence**, **proposed duties** and **owner approval still needed**. If the owner has yet to confirm who publishes, leave the write grant pending.
+
+For the rollback decision, identify the exact failed operation. A missing input read and a failed output write affect different parts of the workflow. Explain which owner would investigate each failure and how you would verify recovery without restoring the broad Editor role.
+
 ## Required Deliverables
 
 1. **Identity map:** principal, type, owner, credential, session, role, scope, and revocation

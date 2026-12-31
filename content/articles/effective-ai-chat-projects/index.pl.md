@@ -144,6 +144,8 @@ Wskazówki dotyczące Claude i projektów współdzielonych opierają się na **
 
 **Przed udostępnieniem projektu** sprawdź jego pliki, czaty, instrukcje i listę dostępu. Projekt to przestrzeń robocza, a nie system zatwierdzania. Nawet plik o nazwie „approved” wymaga prawdziwego właściciela i rejestru wersji w przypadku ważnych zadań.
 
+**Sprawdź, czy nie pomieszano wersji.** Załóżmy, że odpowiedź podaje znacznik pliku z projektu A i salę z projektu B. Uznaj miejsce za błędne, nawet jeśli znacznik się zgadza. Porównaj oba pliki źródłowe i zapisz, które wartości trafiły z jednego projektu do drugiego. Wstrzymaj się z oceną przyczyny do czasu sprawdzenia plików, instrukcji i historii rozmów dostępnych w każdym projekcie.
+
 ## Ćwiczenie i sprawdzenie
 
 **Twój rezultat:** jeden projekt z dwoma syntetycznymi plikami źródłowymi, pięcioma wierszami instrukcji i krótkim zapisem testu. Zapisz zaobserwowaną godzinę i miejsce, nazwę oraz znacznik źródła, a także każdy zmyślony fakt. Po ćwiczeniu usuń projekt, jeśli nie jest już potrzebny.

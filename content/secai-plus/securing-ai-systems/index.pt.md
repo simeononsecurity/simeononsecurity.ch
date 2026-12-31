@@ -35,6 +35,8 @@ Você não inventa risco de IA do zero. Você mapeia suas defesas para framework
 
 Quando você faz modelagem de ameaças de um sistema de IA, mapeie os fluxos de dados da mesma forma que faria para qualquer aplicação. Identifique as fronteiras de confiança em torno do modelo, dos dados de treinamento, da interface de prompt, dos consumidores de saída e das ações dos agentes, depois pergunte o que um atacante faria em cada fronteira.
 
+**Escolha um recurso (2.1).** Um assistente de suporte cita um trecho da folha de pagamento. Comece pela divulgação de informações sensíveis em [OWASP LLM Top 10](https://genai.owasp.org/llm-top-10/). Descubra quem autorizou a recuperação. Para avaliar o processo de treinamento, consulte [OWASP Machine Learning Security Top Ten](https://owasp.org/www-project-machine-learning-security-top-10/). Anote a versão consultada porque a OWASP classifica esse projeto de aprendizado de máquina como rascunho.
+
 ## Controles de modelo e de gateway
 
 Você fortalece o próprio modelo e depois coloca um gateway na frente dele que inspeciona e limita cada requisição.
@@ -59,6 +61,20 @@ Você fortalece o próprio modelo e depois coloca um gateway na frente dele que 
 Depois de implantar guardrails, você precisa provar que eles funcionam. **Teste e validação de guardrails** sonda deliberadamente o modelo com prompts maliciosos e casos extremos para confirmar que os guardrails bloqueiam o que devem bloquear e permitem o uso legítimo.
 
 *Um guardrail que você nunca testou é um guardrail no qual você não pode confiar. Faça red team no seu próprio firewall de prompt antes que um atacante o faça.*
+
+### Teste os limites do gateway (2.2)
+
+Um assistente aceita **até dois arquivos de texto por solicitação**, de no máximo 1 MiB cada. O gateway permite dez solicitações por minuto por solicitante. Teste cada regra separadamente com arquivos sintéticos e uma nova janela de contagem.
+
+| Exemplo de solicitação | Resultado esperado |
+|---|---|
+| **Dois arquivos de texto curtos** | Passa pelas verificações |
+| **Três arquivos de texto curtos** | Rejeição por quantidade |
+| **Um arquivo de texto de 2 MiB** | Rejeição por tamanho |
+| **Uma imagem pequena** | Rejeição por modalidade |
+| **Décima primeira solicitação válida em um minuto** | Rejeição por frequência |
+
+Confira a **decisão do gateway** e o número de chamadas ao modelo em cada rejeição. Espere zero chamadas. Se o modelo gerar a recusa, ainda haverá consumo de processamento.
 
 ## Controle de acesso para IA
 
@@ -91,6 +107,8 @@ Você também reduz o risco dos dados antes que eles cheguem ao modelo:
 
 *A minimização é o controle mais barato. Dados sensíveis que você nunca coletou não podem vazar, não podem ser inferidos e não podem ser roubados.*
 
+**Confira identificadores indiretos (2.4).** Um chamado omite o nome do funcionário, mas menciona o único supervisor noturno de uma pequena filial. Um colega reconhece o autor. Remova turno e filial se precisar apenas da categoria do erro. Avalie os campos restantes em conjunto antes de considerar a amostra anônima.
+
 ## Monitoramento e auditoria
 
 Você observa o sistema continuamente, protege as evidências que ele produz e audita sua qualidade.
@@ -119,6 +137,10 @@ Você também audita o modelo quanto a qualidade e conformidade:
 - **Auditoria de acesso** revisa quem consultou o modelo e quais dados alcançou.
 
 *O monitoramento de custo é um controle de segurança, não apenas financeiro. Um pico repentino de gastos costuma ser o primeiro sinal visível de um ataque de negação de serviço a modelo ou de uma chave de API vazada.*
+
+**Investigue um pico de custos (2.5 e 2.6).** Um serviço recebe 100 solicitações por hora antes e depois de uma atualização. A saída média sobe de 200 para 800 tokens por solicitação. O volume quadruplica de 20.000 para 80.000 tokens por hora com frequência constante. Compare tamanhos por versão do modelo e solicitante antes de atribuir o aumento a abusos.
+
+Se as respostas aumentarem após a alteração de um modelo de texto, **teste um limite de tokens por resposta** com exemplos. Confira se as respostas menores preservam as evidências necessárias. Limitar a frequência não encurta a saída.
 
 ## Ataques adversariais
 
@@ -187,6 +209,35 @@ Quando você analisa as evidências de um ataque, escolhe controles compensatór
 | **Limitação de taxa** | Negação de serviço de modelo, roubo de modelo, inferência de associação |
 
 *Cenários de exame dão sintomas e pedem a correção. Leia a evidência, dê nome ao ataque e escolha na tabela o controle que o detém. A melhor resposta única é a que mira a técnica específica descrita.*
+
+## Objetivos da prova sobre dados em uso e priorização de riscos do modelo
+
+Proteja os dados durante processamento, armazenamento e transmissão. A computação confidencial e os enclaves seguros protegem certas cargas conforme a plataforma e a implantação. Mantenha controles de acesso, gestão de chaves, tratamento seguro de entradas e verificação do operador. Documente quais dados entram, onde ocorre o processamento, quem controla as chaves e como são mantidos os resultados e registros.
+
+Priorize achados por ativo afetado, interface acessível, sensibilidade, facilidade de exploração, impacto empresarial e defesas existentes. A pontuação de uma CVE orienta a avaliação do componente vulnerável. Sozinha não mede uma via de injeção de prompts, o comportamento do modelo ou o prejuízo comercial posterior. Registre evidências e incerteza de cada nível de gravidade e reavalie a via específica após a mitigação. Compare com o [mapa de objetivos da CY0-001](/secai-plus-start/) e a documentação pública de segurança da plataforma.
+
+## Limites dos controles e qualidade das evidências
+
+Os controles reduzem riscos sem comprovar segurança total. Filtros e barreiras deixam passar alguns ataques indiretos, multilíngues, codificados ou em etapas. Combine-os com privilégios mínimos nas ferramentas, validação de saídas, aprovação de ações importantes e testes baseados em fluxos reais. Um teste bem-sucedido vale apenas para aquele caso e configuração.
+
+A confiança só é útil quando calibrada para a tarefa e comparada com resultados conhecidos. Uma pontuação alta não garante acerto. Muitos modelos generativos não oferecem probabilidade confiável de correção factual. Para erros de impacto significativo, exija evidências independentes ou revisão humana.
+
+A inferência comum não implica criptografia durante o uso. Com hardware, carga, atestação e liberação de chaves adequados, a computação confidencial protege certos processos de alguns operadores. Registre o limite de confiança e a exposição residual. Antes de afirmar a remoção, confira a supressão de dados em réplicas, caches, registros, backups e conjuntos derivados.
+
+## Investigue um resultado de pesquisa entre equipes
+
+Um assistente cita um documento salarial restrito ao responder a um usuário da central de serviços. *Onde ocorreu a primeira falha na decisão de acesso?*
+
+| Objetivo | Verificação | Decisão esperada |
+|---|---|---|
+| **2.1 Modelo de ameaças** | Siga a solicitação pelo gateway, recuperador, modelo e cache de respostas. | Marque alterações de identidade ou permissões do documento. |
+| **2.2 Controles do sistema** | Compare uma resposta nova e outra em cache com dados sintéticos. | O cache deve respeitar as permissões do solicitante atual. |
+| **2.3 Acesso** | Compare pesquisas de um revisor da folha e de um usuário da central. | Só o revisor recebe o trecho restrito. |
+| **2.4 Tratamento de dados** | Examine o texto enviado ao modelo. | Exclua trechos sem autorização antes da inferência mesmo se um filtro os ocultar depois. |
+| **2.5 Monitoramento** | Relacione ID da solicitação, função, ID do documento, decisão e estado do cache. | Permita reconstruir a decisão sem registrar textos salariais. |
+| **2.6 Resposta** | Distinga recuperação de cache compartilhado como origem. | Isole a via afetada, corrija a filtragem ou o isolamento do cache e repita as duas verificações após a revogação. |
+
+**Interprete o novo teste com cuidado.** Após revogar a função do revisor da folha, espere recusa para ambos os usuários. Use outro revisor autorizado como controle positivo para distinguir uma interrupção total de uma correção eficaz.
 
 ## Próximos passos
 

@@ -89,6 +89,8 @@ If the handoff conflicts with a current source, report the conflict.
 
 **If the assistant loses a constraint,** stop the edit, reopen the source, and restate the task packet. A new session with a short verified handoff often costs less attention than repeatedly correcting a confused long chat.
 
+**Check what the next reader learned.** Withhold the expected filtered counts from a second handoff. Ask the reader to identify the open task IDs from `tasks.json`. IDs 2 and 4 explain the count of two. A reader without file access should request the sample or label the answer unverified.
+
 ## Practice and Check
 
 **Your artifact:** a handoff under 180 words, saved outside the lab. Mark each line as source, observed result, decision, or pending action. Give the handoff to a fresh session and record whether it names both accepted status values and the next check.

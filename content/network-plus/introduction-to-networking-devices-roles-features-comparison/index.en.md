@@ -73,6 +73,34 @@ Networking devices are constantly evolving, and it is important to stay updated 
 4. [National Institute of Standards and Technology (NIST)](https://www.nist.gov/)
 
 
+## Choose file, block, or edge delivery (objective 1.2)
+
+Three teams need access to the same training materials. Choose the service by asking what each client requests.
+
+| Request | Service | Evidence to check |
+|---|---|---|
+| Staff edit files in a shared folder | **Network-attached storage (NAS)** serves files through SMB or NFS. | A permitted user opens the share. The service denies an unauthorized request. |
+| A server needs a disk for its database | A **storage area network (SAN)** presents block storage over a fabric such as Fibre Channel or iSCSI over IP. | The intended host sees the assigned logical unit and manages its filesystem. |
+| Students download a public video from several regions | A **content delivery network (CDN)** serves cached content from edge locations near viewers. | Compare cache hits, misses and requests reaching the origin. |
+
+Keep private drafts on the staff share. Publish only the approved video to the origin and check the CDN cache policy before release.
+
+### Compare two ways to place a firewall (objective 1.2)
+
+A physical firewall sits between a campus and its provider. Two virtual machines on the same host exchange frames through a virtual switch. Which firewall sees this local traffic?
+
+**Trace the path.** The campus firewall sees traffic routed through the perimeter. The local exchange stays on the host. A virtual firewall enforces policy on the local flow only when the forwarding design places the firewall in the path. Verify the virtual switch attachments and policy counters. Two virtual appliances on one host also share a hardware failure risk.
+
+**Time to live (TTL)** limits the life of an IPv4 packet. Each forwarding router decrements TTL. A router receiving a transit packet with TTL 1 discards the packet and normally sends an ICMP Time Exceeded message. An ordinary Layer 2 switch leaves the IP TTL unchanged. DNS TTL instead limits cache lifetime in seconds.
+
+An **intrusion detection system (IDS)** watching a mirrored copy raises an alert. An **intrusion prevention system (IPS)** placed inline also has the option to block traffic. Before reporting a blocked connection, check the device mode and the recorded action.
+
+### Identify which side a proxy represents (objective 1.2)
+
+A workstation sends a web request through a **forward proxy**. The proxy applies the organization’s outbound policy and contacts the destination for the client. A **reverse proxy** accepts requests on behalf of a published service and forwards them to an application server.
+
+A support ticket reports a blocked download. The forward proxy recorded a policy denial and the application server received no request. Check the client policy assignment first. A reverse proxy reporting an unavailable backend points instead to the service path or backend health.
+
 ## Next Steps
 
 Continue with [Routing Technologies and Concepts](/network-plus/routing-technologies-concepts/) and return to the [Network+ course](/network-plus-start/).
@@ -102,4 +130,5 @@ Use the exact 2911, 2960, Server-PT, PC-PT, Laptop-PT, and AccessPoint-PT invent
 ### Primary reference
 
 - [CompTIA Network+ N10-009 exam objectives](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [current N10-009 objectives, version 6.0 PDF](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 

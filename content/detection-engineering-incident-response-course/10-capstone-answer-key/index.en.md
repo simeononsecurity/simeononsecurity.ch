@@ -47,6 +47,8 @@ These SHA-256 values cover the exact supplied files as published for this course
 
 The endpoint and identity chains overlap. Shared timing and identity support correlation, while the available sources do not prove a single actor or causal sequence.
 
+**Evidence boundary for the timeline:** the `auth-events.jsonl` fixture contains sign-in, mailbox-rule, and OAuth-consent events. It does not contain detailed identity-provider audit, token, or session records. For E-2006, the fixture records the destination IP and port 443 but not the transport protocol. Treat it as a PowerShell connection to the recorded address and port. The data does not establish TCP.
+
 ## Scope
 
 As of `2026-06-18T15:00:00Z`, confirmed scope includes Morgan's identity and `HR-LT-044`. Likely scope includes mail reachable through the delegated grant. Exclude `FIN-LT-021` after comparing its approved inventory chain. Unknowns include message access, script content, destination content, initial document delivery detail, and other activity tied to the indicators.

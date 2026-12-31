@@ -104,8 +104,36 @@ Understanding **routing technologies and concepts** is crucial for network admin
 
 By mastering **routing technologies and concepts**, network administrators can build **robust and efficient networks** that meet the demands of modern connectivity.
 
+## Exam objective expansion: route selection and gateway redundancy
+
+When a router has several candidate routes, it first selects the route with the longest matching destination prefix. If candidates for the same prefix come from different sources, the device's administrative distance or preference selects the source. It then uses that protocol's metric and policy to choose among routes from the selected source. A default route is considered only when no more specific route matches. Do not compare a metric from one routing protocol directly with a metric from another protocol.
+
+N10-009 specifically names BGP, EIGRP, and OSPF as dynamic routing examples. EIGRP is commonly described as an advanced distance-vector protocol. Some study materials call it hybrid, but it does not build the same full topology map as OSPF. RIP and RIPng are useful comparison examples, but they are not named in the current objective list. RIP version 2 carries IPv4 routes. RIPng is the separate IPv6 version.
+
+Network address translation (NAT) changes address information as traffic crosses a boundary. Port address translation (PAT) also uses transport ports so multiple inside hosts share an outside address. A first-hop redundancy protocol (FHRP) lets multiple gateways present a virtual IP address (VIP) to clients. Subinterfaces let one physical router interface handle multiple tagged logical networks. In the shared lab, record which device performs each function, the direction of translation, the client gateway, and how traffic behaves after one gateway fails. The one-router Packet Tracer baseline does not demonstrate gateway failover, so use the supplied evidence route for that part.
+
+Use the [official N10-009 objectives](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4) to distinguish required routing topics from useful background examples.
+- [current N10-009 objectives, version 6.0 PDF](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
 ______
 
+
+### Read the forwarding and failover records (objective 2.1)
+
+A router has an installed default route and an installed `192.0.2.0/24` route. A packet for `192.0.2.40` follows the /24 because **prefix length** determines the best match among installed routes. Administrative distance helps select between sources offering the same prefix when the router builds its routing table. A lower distance on the default route does not override the /24.
+
+**Translation check.** Two inside clients contact the same remote service from identical source port numbers. In a PAT record, both use the same outside address with distinct translated source ports. The return mappings send each reply to the correct client. A one-to-one static NAT mapping instead dedicates a translated address to one inside address. The baseline has no separate outside service beyond R2, so use these records as a paper exercise.
+
+Use this fictional **FHRP** record for the checkpoint. The two gateways exist only in this paper exercise.
+
+| Observation | Before maintenance | During maintenance |
+|---|---|---|
+| Gateway A | Active | Offline |
+| Gateway B | Standby | Active |
+| Client gateway | Shared VIP | Same VIP |
+| Client request to a remote service | Success | Timeout |
+
+**Decision.** The role changed as expected. Service recovery still failed. Check Gateway B’s upstream route and the return path before declaring success. Keep the VIP on the client and repeat the service request after repair.
 
 ## Next Steps
 

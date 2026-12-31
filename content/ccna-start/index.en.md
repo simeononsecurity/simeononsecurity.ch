@@ -61,3 +61,22 @@ Save a clean copy. Ask another person to insert one fault, or insert the followi
 Pass when PC-A reaches its default gateway, PC-B reaches its default gateway, an allowed PC reaches SRV1, a denied flow fails for the intended ACL reason, and the evidence points to the actual fault rather than a guess. Explain what your simulator did not verify. Review the [Cisco CCNA practice test](/ccna-practice-test/) and the [official exam topics](https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301-CCNA-v1.1.pdf) for theory gaps.
 
 For an exam date on or after February 3, 2027, use Cisco's [v2.0 topics](https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf) and rebuild your study checklist for that blueprint. Browse the [course index](/courses-and-playbooks/) for related paths.
+
+## Practice Test Scope
+
+The linked CCNA practice bank currently contains 117 questions and its source items do not carry numbered objective identifiers. Use the Cisco v1.1 exam topics and the six course checkpoints as the coverage checklist. The bank is additional practice, not evidence that every subtopic has been tested. For exam dates on or after February 3, 2027, replace the checklist with Cisco's v2.0 topics.
+
+## Numbered 200-301 v1.1 objective crosswalk
+
+Use the [official Cisco v1.1 exam topics](https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301-CCNA-v1.1.pdf) as the item-level checklist. The rows map all numbered objectives to a lesson. Review every lettered subtopic in the PDF, including interface troubleshooting, WLAN configuration, routing-table interpretation, and CLI verification. A lesson link does not prove that each item has a hands-on example.
+
+| Domain | Numbered objectives | Lesson |
+|---|---|---|
+| 1. Network Fundamentals | 1.1–1.13 | [Network Fundamentals](/ccna/network-fundamentals-osi-tcp-ip-switching/) |
+| 2. Network Access | 2.1–2.9 | [Network Access](/ccna/network-access-vlans-spanning-tree-wireless/) |
+| 3. IP Connectivity | 3.1–3.5 | [IP Connectivity](/ccna/ip-connectivity-routing-ospf-static-routes/) |
+| 4. IP Services | 4.1–4.9 | [IP Services](/ccna/ip-services-nat-dhcp-qos-snmp/) |
+| 5. Security Fundamentals | 5.1–5.10 | [Security Fundamentals](/ccna/security-fundamentals-acls-vpn-layer2-security/) |
+| 6. Automation and Programmability | 6.1–6.7 | [Automation and Programmability](/ccna/automation-programmability-apis-ansible-sdwan/) |
+
+Record one configuration, interpretation, or verification result for each numbered objective. Mark a topic as a study gap when the lesson only names it or when Packet Tracer does not implement the required behavior. Cisco v2.0 replaces this checklist for exam dates beginning February 3, 2027.

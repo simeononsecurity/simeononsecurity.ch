@@ -123,6 +123,8 @@ PASS: consistency only, human approval remains required
 
 **Comece de uma extração nova a cada execução.** O comando `cp -R baseline candidate` pressupõe que `candidate/` não existe. Remova um diretório candidato descartável somente depois de salvar as evidências necessárias, ou extraia o arquivo em um novo diretório vazio. Copiar para um candidato existente cria registros aninhados ou antigos.
 
+**Leia primeiro a proposta sem alterações.** Na versão inicial, a proposta `PROP-042` indica sete dias tanto em `from_days` quanto em `to_days`. O requisito já inclui o campo `approved`. Nessa etapa, uma verificação bem-sucedida mostra que os registros coincidem no prazo de sete dias. Guarde esse resultado com os dados de referência para que ninguém confunda o sucesso da primeira verificação com uma prova da mudança para trinta dias.
+
 ## Especifique os testes de aceitação
 
 | Caso | Raciocínio esperado | Evidência |

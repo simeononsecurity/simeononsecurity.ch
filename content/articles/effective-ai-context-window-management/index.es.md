@@ -88,6 +88,8 @@ Si la entrega contradice una fuente actual, informa del conflicto.
 
 **Si el asistente pierde una restricción,** detén la edición, vuelve a abrir la fuente y repite el paquete de tareas. Una sesión nueva con un traspaso breve y verificado suele requerir menos atención que corregir una conversación larga que se ha confundido.
 
+**Comprueba qué aprendió el siguiente lector.** Omite los recuentos esperados tras el filtrado en una segunda entrega. Pide al lector que identifique las tareas abiertas por sus identificadores en `tasks.json`. Los identificadores 2 y 4 explican el recuento de dos. Si el lector no tiene acceso al archivo, debe pedir el ejemplo o indicar que su respuesta está sin verificar.
+
 ## Practica y comprueba
 
 **Tu artefacto:** un traspaso de menos de 180 palabras, guardado fuera del laboratorio. Marca cada línea como fuente, resultado observado, decisión o acción pendiente. Entrégalo a una sesión nueva y registra si identifica los dos valores de estado aceptados y la siguiente comprobación.

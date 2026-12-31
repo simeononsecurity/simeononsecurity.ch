@@ -58,6 +58,28 @@ You remediate at the code level.
 - **Enforce access control** checks on every request.
 - **Apply least privilege** to the application's database account.
 
+## Prevent duplicate refunds from a webhook
+
+A payment service retries a signed **webhook** after a timeout. Both deliveries contain the same event ID. A valid signature authenticates the message under the agreed key, but the second delivery still represents the same refund.
+
+Bind the event to the correct **merchant account**, check the order state and refund amount, and record the event ID alongside the state change in one transaction. *The expected result for two deliveries is one refund and an audit record for each delivery.*
+
+## Check tenant isolation and investigate unapproved executables
+
+For a shared-tenant application, use only approved synthetic accounts and records. Verify that one tenant cannot read or modify another tenant's object by changing an identifier. Stop at the first cross-tenant exposure and report the evidence without browsing unrelated data.
+
+For a suspected web shell, preserve the file metadata, hash, deployment history, process and request logs, and owner-approved host evidence. Compare against the released application package and change record. Quarantine or remove only under the incident plan, and verify the serving process and affected credentials afterward.
+
+## Enforce account changes on the server
+
+A support portal hides the refund button when an employee moves to a read-only role. The employee still has an active session. **Client-side controls** guide the user interface. The server must check the current permission, tenant, and order for each refund request.
+
+For a **synthetic order**, expect the old session to lose refund privileges within the documented revocation window. Verify the denied decision in the audit record and the unchanged balance in the order ledger. *A hidden button supplies neither piece of evidence.*
+
+## Check the web API response
+
+A support agent needs an order status and delivery date. The **web API** returns both fields plus a private billing address hidden by the page. The browser has already received the address. Restrict response fields on the server by role, then check a synthetic order. The support response should contain only the two approved fields.
+
 ## Next Steps
 
 Go deep on the most famous injection flaw in [SQL Injection](/ceh/sql-injection/). Revisit the platform layer in [Hacking Web Servers](/ceh/hacking-web-servers/). Return to the [Certified Ethical Hacker (CEH v13) Course](/ceh-start/).

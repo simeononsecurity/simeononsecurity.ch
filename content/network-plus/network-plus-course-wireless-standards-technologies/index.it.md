@@ -91,6 +91,24 @@ In conclusione, la comprensione degli standard e delle tecnologie wireless è fo
 
 Ricordate di rimanere aggiornati sugli ultimi progressi e sulle normative governative relative alle tecnologie wireless, che si evolvono rapidamente. Padroneggiando questi concetti, sarete ben attrezzati per progettare, implementare e risolvere i problemi delle reti wireless in modo efficace.
 
+- [Obiettivi attuali di N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
+## Identificare rete wireless e punto di accesso (obiettivo 2.3)
+
+L’SSID identifica la rete vista dai client. Un insieme di servizi esteso consente a più punti di accesso di condividere l’SSID con un BSSID distinto per interfaccia radio. Anche reti vicine indipendenti riusano lo stesso nome. Identifica il punto di accesso con BSSID, canale e inventario del controller. Lo stesso SSID non dimostra una gestione comune.
+
+### Progettare una seconda radio e verificare il passaggio fra AP (obiettivi 2.3 e 5.4)
+
+Prevedi su carta un secondo AP per il personale. Tieni separato l’AP IoT del laboratorio comune. In modalità **infrastruttura** i client si associano a un AP. Una rete **ad hoc** collega direttamente i dispositivi. Una rete **a maglia** usa i collegamenti fra nodi per il trasporto verso la dorsale. Un ponte **punto a punto** unisce due sedi fisse, spesso con antenne direzionali.
+
+Un **AP autonomo** conserva la propria configurazione. Un **AP leggero** riceve le regole dal controller centrale. Usa su entrambi gli AP del personale lo stesso identificativo dell’insieme di servizi esteso (ESSID) e impostazioni di sicurezza compatibili. Registra un BSSID diverso per radio.
+
+- **Piano dei canali.** Negli Stati Uniti, con 20 MHz a 2,4 GHz, verifica l’uso locale e scegli fra i canali senza sovrapposizione 1, 6 e 11. In un rilievo fittizio, il canale 1 è molto occupato, il 6 moderatamente occupato e l’11 libero. Prova un AP sul canale 11 a 20 MHz e ripeti il rilievo. Canali più larghi occupano più spettro. La sola potenza del segnale non indica un canale libero.
+- **Normativa.** IEEE 802.11h comprende selezione dinamica della frequenza (DFS) e controllo della potenza di trasmissione. Sui canali interessati a 5 GHz, rilevare un radar impone il cambio di canale. Confronta gli eventi dei canali con gli orari delle disconnessioni.
+- **Orientamento di banda.** L’AP invita i client compatibili a usare un’altra banda, ad esempio 5 GHz. Il client decide l’associazione. Verifica il supporto di 6 GHz su entrambi prima di contare sulla capacità aggiuntiva.
+
+**Passaggio fra AP.** Un portatile cambia ufficio. Il segnale resta forte, cambia il BSSID e l’autenticazione fallisce. Verifica prima il profilo di sicurezza e i registri di autenticazione del secondo AP. Se l’autenticazione riesce ma il gateway diventa irraggiungibile, confronta le assegnazioni VLAN. Per ottenere il rapporto segnale-rumore (SNR) in dB sottrai il rumore in dBm dalla potenza ricevuta in dBm. In magazzino ottieni `−74 − (−89) = 15 dB`.
+
 ## Riferimenti
 
 - [Federal Communications Commission (FCC)](https://www.fcc.gov/)

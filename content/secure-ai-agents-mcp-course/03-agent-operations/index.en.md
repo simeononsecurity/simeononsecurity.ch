@@ -65,6 +65,12 @@ Create **`detection-plan.md`** with a direct mapping from event to response.
 
 Tie each alert to a person and a response target. An alert without ownership becomes a stored message.
 
+### Reconcile a missing result
+
+Suppose the host records an approved patch and the server records a write request, but the reply times out. Match the **run ID** and a distinct **operation ID** to the repository audit event. A single run might include several patch requests. Compare the recorded revision with the approved change before you decide whether recovery requires a rollback.
+
+If the repository history is unavailable, record the result as **unknown** and pause repeat writes. For a blocked outbound request, the one-call stop rule takes priority over the general two-failure threshold.
+
 ## Plan Recovery
 
 Use this order after a suspected agent security event:

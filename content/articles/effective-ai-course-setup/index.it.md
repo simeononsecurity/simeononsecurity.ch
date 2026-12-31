@@ -123,6 +123,8 @@ git status --short
 
 **Controlla la condivisione prima del caricamento.** I file del progetto potrebbero essere accessibili ai membri. Per il lavoro reale segui le regole della tua organizzazione. Il corso usa dati fittizi, quindi il laboratorio non richiede un’approvazione speciale.
 
+**Controlla quale copia hai aperto.** Se esegui il programma da due cartelle diverse, in entrambi i casi potresti vedere `Total tasks: 4`. Confronta la cartella aperta nell’editor con la directory di lavoro del terminale. Dopo il ripristino, apri la nuova cartella in entrambi. Altrimenti rischi di modificare una copia e testare l’altra.
+
 ## Esercitati e verifica
 
 **Il tuo risultato:** registra il percorso scelto, i cinque campi preliminari, il conteggio del rapporto, l’esito dei test e il metodo di ripristino. Usa una nuova copia per verificare di saper ripristinare il laboratorio.

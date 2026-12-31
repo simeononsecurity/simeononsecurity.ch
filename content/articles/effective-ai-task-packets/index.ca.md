@@ -100,6 +100,8 @@ Informe: fitxers modificats, ordres, resultats observats i qüestions pendents.
 
 **El teu lliurable:** desa el paquet final i una explicació d’una línia d’una condició d’aturada. Dona’l a un agent de programació en la propera lliçó pràctica o respon manualment els resultats previstos a la ruta d’estudi.
 
+**Intenta complir les condicions del paquet de tasques amb una solució incorrecta.** Un programa que retornés 2 amb qualsevol dels dos filtres admesos encertaria el resultat de la mostra. Demana una segona comprovació amb una llista temporal que contingui dues tasques obertes i una de completada. Espera 3 tasques en total, 2 d’obertes i 1 de completada. Mantingues intacta la mostra proporcionada.
+
 ## Comprova què has après
 
 1. **Pregunta:** què fa que un paquet de tasques sigui verificable? **Resposta:** Una font, els fitxers permesos, comprovacions observables i una condició d’aturada.

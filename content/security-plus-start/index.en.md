@@ -29,6 +29,14 @@ You need a text editor and, for the optional hash exercise, a local terminal. Do
 
 The percentages follow the [official SY0-701 objectives](https://partners.comptia.org/docs/default-source/resources/comptia-security-sy0-701-exam-objectives-(4-0).pdf). Check the current CompTIA exam page before booking. The exam covers more detail than any one case.
 
+The [official SY0-701 objectives, version 5.0 PDF](https://assets.ctfassets.net/82ripq7fjls2/6TYWUym0Nudqa8nGEnegjG/0f9b974d3b1837fe85ab8e6553f4d623/CompTIA-Security-Plus-SY0-701-Exam-Objectives.pdf) confirm these weights and supply the detailed topic checklist.
+
+CompTIA launched SY0-801 in November 2026. English SY0-701 retirement is June 11, 2027. Japanese, Portuguese, Spanish, and Thai SY0-701 retirement is August 13, 2027. Verify dates on the [SY0-701 page](https://www.comptia.org/en-us/certifications/security/v7/) and [current SY0-801 page](https://www.comptia.org/en-us/certifications/security/v8/) before choosing an exam version.
+
+## Practice Bank Scope
+
+The linked General Security+ practice test is explicitly not mapped to SY0-701 or SY0-801. Use the numbered SY0-701 objective checklist and the lesson artifacts on this page to measure exam coverage. The general bank offers extra recall practice only.
+
 ## How to study
 
 1. Read one lesson in order. Write the named evidence artifact before moving on.

@@ -28,8 +28,17 @@ The **ISC2 CISSP** covers security design, engineering, and management across ei
 
 **Exam details:** The CISSP uses **Computerized Adaptive Testing (CAT)** with 100 to 150 questions over 3 hours. You need 700 out of 1000 points to pass. The exam is available in Chinese, English, German, Japanese, and Spanish.
 
+## Exam Outline Transition
+
+This lesson path follows the ISC2 outline effective April 15, 2024. ISC2 states a new outline takes effect April 15, 2027. Use this course for exam dates before that transition. For later dates, check the [current ISC2 exam outline page](https://www.isc2.org/certifications/cissp/cissp-certification-exam-outline) for the new detailed tasks and weights, then compare them with these lessons before relying on the course as a complete checklist.
+
+## Practice Test Scope
+
+The linked CISSP practice bank contains 113 entries, including 60 distinct prompts. The real CISSP exam is adaptive, with 100 to 150 items. Use the practice bank for recall and explain the decision behind each answer. Use the detailed ISC2 outline and lesson exercises to track each task and subtask.
+
 ## Resources
 
+- [CISSP Practice Test](/cissp-practice-test/)
 - [Tips for Passing Certification Exams](/articles/tips-and-tricks-for-passing-comptia-exams/)
 - [Official CISSP Exam Outline](https://www.isc2.org/certifications/cissp)
 - [Guide to Earning the ISC2 CISSP Certification](/cyber-security-career-playbook/cyber-security-certifications-degrees-and-certificates/certifications/a-guide-to-earning-the-ISC2-cissp-certification/)
@@ -152,3 +161,20 @@ The **ISC2 CISSP** covers security design, engineering, and management across ei
 -----
 
 Work through all eight domains, then test your knowledge before exam day. The CISSP rewards breadth, so understand each domain at a managerial level rather than memorizing technical detail alone. For more certification courses and hands-on playbooks, visit [Courses and Playbooks](/courses-and-playbooks/).
+
+## Numbered CISSP objective crosswalk
+
+Use the [ISC2 April 2024 exam outline](https://www.isc2.org/-/media/Project/ISC2/Main/Media/documents/exam-outlines/CISSP-Exam-Outline-April-2024-English.pdf) as the item-level checklist. The objective ranges below identify the lesson for each numbered objective. Review the subordinate bullets in the outline as well, since a range or lesson link does not show that each topic has equal depth.
+
+| Domain | Numbered objectives | Lesson |
+|---|---|---|
+| 1. Security and Risk Management | 1.1–1.12 | [Security and Risk Management](/cissp/security-and-risk-management/) |
+| 2. Asset Security | 2.1–2.6 | [Asset Security](/cissp/asset-security/) |
+| 3. Security Architecture and Engineering | 3.1–3.10 | [Security Architecture and Engineering](/cissp/security-architecture-and-engineering/) |
+| 4. Communication and Network Security | 4.1–4.3 | [Communication and Network Security](/cissp/communication-and-network-security/) |
+| 5. Identity and Access Management | 5.1–5.6 | [Identity and Access Management](/cissp/identity-and-access-management/) |
+| 6. Security Assessment and Testing | 6.1–6.5 | [Security Assessment and Testing](/cissp/security-assessment-and-testing/) |
+| 7. Security Operations | 7.1–7.15 | [Security Operations](/cissp/security-operations/) |
+| 8. Software Development Security | 8.1–8.5 | [Software Development Security](/cissp/software-development-security/) |
+
+For each objective, note whether you can explain the decision, identify the responsible role, and apply the concept to a scenario. ISC2 has announced a new outline effective April 15, 2027. Recheck the outline and rebuild this checklist before an exam attempt on or after that date.

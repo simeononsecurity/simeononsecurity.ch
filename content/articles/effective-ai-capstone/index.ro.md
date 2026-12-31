@@ -98,6 +98,12 @@ python3 task_report.py tasks.json --format invalid
 
 **Comportament așteptat:** testele trec. Ambele comenzi text afișează `Total tasks: 4`. Comanda JSON returnează un singur obiect cu `total` 4, `by_status.open` 2 și `by_status.done` 2. Formatul invalid se încheie cu un cod diferit de zero. Testele acoperă și o intrare goală și o sarcină fără `status` text. Citește ieșirea de eroare și codul de ieșire pentru aceste cazuri.
 
+**Verifică direct ambele cazuri.** Testele din soluția de referință captează ieșirea programului. În directorul imediat superior celui al laboratorului, salvează `[]` într-un fișier nou numit `empty.json` și `[{"id": 1}]` în altul numit `missing.json`. Lasă `tasks.json` neschimbat.
+
+1. Rulează **`python3 task_report.py ../empty.json --format json`** din directorul rădăcină al laboratorului. Ar trebui să obții codul de ieșire 0, un total de 0 și un obiect `by_status` gol.
+2. Rulează **`python3 task_report.py ../missing.json --format json`**. Așteaptă-te la un cod de ieșire diferit de zero și la un mesaj de eroare care menționează `status`. Verifică imediat codul cu **`echo $?`** într-un shell POSIX sau cu **`$LASTEXITCODE`** în PowerShell.
+3. Repetă a doua verificare fără `--format json`. Dacă numărarea reușește în modul text, cele două formate aplică reguli diferite datelor de intrare.
+
 | Punct de control | Dovadă de reușită | Recuperare după eșec |
 |---|---|---|
 | **Brieful proiectului** | Mementoul indică ora 19:00 | Reîmprospătează sursa programului |
@@ -115,6 +121,8 @@ python3 task_report.py tasks.json --format invalid
 **Scrie o predare de sub 180 de cuvinte** în afara directorului laboratorului. Include revizia cerinței, fișierele schimbate, comanda exactă de test și rezultatul, ieșirile text și JSON, verificările intrărilor invalide, jurnalul de utilizare și acțiunea rămasă. Deschide o sesiune nouă și cere-i să identifice cheile JSON și să spună dacă funcția a trecut.
 
 **Răspuns așteptat:** sesiunea nouă numește `total` și `by_status`, indică revizia 1, raportează doar verificări observate și menționează orice control lipsă.
+
+**Verifică o stare din afara filtrului folosit în exercițiu.** Creează o listă JSON temporară cu o singură sarcină în starea `waiting`. Proiectul final numără fiecare stare prezentă. Așteaptă-te la un total de 1 și la o singură stare, `waiting`, cu valoarea 1. Respingerea acestor date ar impune cele două opțiuni ale filtrului anterior unei cerințe diferite. Păstrează intact exemplul inițial.
 
 ## Cheia de răspuns și grila de evaluare
 

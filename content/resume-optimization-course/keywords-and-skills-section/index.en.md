@@ -56,6 +56,10 @@ Spell out an acronym when the audience might not know it, then use the short for
 
 ______
 
+### Match the Verb as Well as the Tool
+
+A posting asks for someone to administer a ticketing system. You used the system to route cases and document resolutions. List “ticket triage” and describe the queue you handled. Leave workflow configuration and permission management as gaps unless you performed those duties. A reader should be able to tell which tasks you handled as a user and which required administrator access.
+
 ## Check the File and the Claim
 
 1. Export the format accepted in the posting.

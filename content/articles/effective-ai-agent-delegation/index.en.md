@@ -93,6 +93,8 @@ Decision: keep one shared short map and one Claude import.
 
 **Subagents differ by host.** Codex, Claude Code, and OpenCode have different context inheritance, tool permissions, and result delivery. Read the [Codex subagent guide](https://learn.chatgpt.com/docs/agent-configuration/subagents), [Claude Code subagent guide](https://code.claude.com/docs/en/sub-agents), and [OpenCode agent guide](https://opencode.ai/docs/agents/) for your installed product. Do not assume a worker shares the main agent's full conversation or an isolated worktree.
 
+**Resolve a disagreement in the report.** Suppose the worker describes an optional guidance file as present in your lab. The worker only inspected public documentation. Verify the file locally and attribute the observation to your own inspection. Keep the worker’s source citation beside the product behavior alone.
+
 ## Practice and Check
 
 **Your artifact:** one short documentation worker report and one integration note. On the study route, use one new chat and label it as a simulated worker. Do not claim native subagent execution on this route.

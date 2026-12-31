@@ -65,6 +65,18 @@ nmap -sV -O -sC 192.168.1.10
 
 Save results with `-oA` so you feed them into the next phase. *Slow your timing with `-T2` when stealth matters more than speed.*
 
+## Reconcile conflicting inventory records
+
+A monthly report labels a printer offline, but the print server records a completed job five minutes later. **Compare timestamps and device identifiers** before retiring the asset. A reused address, a delayed queue entry, or a gap in monitoring would each change your conclusion.
+
+Keep the printer listed as **status unknown** until the owner reconciles the job record with the device inventory. *One observation describes one point in time and one network location.*
+
+## Reduce exposure while monitoring authorized scans
+
+Define the narrowest approved targets, ports, rate, window, and stop conditions before a scan. Start with low-impact discovery, confirm the owner and maintenance window, and log source, target, tool settings, and result. Centralize logs with access controls and retention. A successful scan does not authorize follow-up checks on newly discovered systems.
+
+For defender-side hardening, expose only services required by documented business flows. Bind management listeners to approved interfaces, restrict source addresses and protocols with host and network controls, disable unused services, and require authentication and current patches. Test from an intended client and an unauthorized segment to confirm both the required access and the boundary.
+
 ## Next Steps
 
 Pull detailed data from discovered services in [Enumeration](/ceh/enumeration/). Revisit information gathering in [Footprinting and Reconnaissance](/ceh/footprinting-and-reconnaissance/). Return to the [Certified Ethical Hacker (CEH v13) Course](/ceh-start/).

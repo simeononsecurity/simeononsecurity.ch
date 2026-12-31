@@ -82,6 +82,8 @@ coverCaption: "Check access decisions and cleanup evidence."
 
 Record all ten choices and reasons. Do not change the first attempt after opening the key. Use a second correction column for revised answers.
 
+For a close call, write down the **one fact** you would need to choose the other option. For example, a ticket says a grant ends on Friday. A reviewer asks whether the service ran on Saturday. Which record would establish actual use? Keep this practice note outside the ten scored choices.
+
 > **Expected Result:** your reasons explain policy behavior, not provider logo or role-name guesses.
 
 Score **9 out of 10 or higher** before starting the capstone. A score of 7 or 8 requires corrected reasons and a clean-copy retest. A score of 0 to 6 requires another pass through Lessons 1 through 6 before the retest.

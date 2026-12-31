@@ -195,6 +195,22 @@ References:
 - [How Does the Internet Work? - Stanford University](https://web.stanford.edu/class/msande91si/www-spr04/readings/week1/InternetWhitepaper.htm)
 
 
+## Exam objective expansion: topology and traffic direction
+
+In a three-tier campus design, access switches connect endpoints, distribution switches aggregate access and apply policy, and core devices provide fast transit. A collapsed core combines distribution and core roles. In a spine-and-leaf design, every leaf connects to each spine, which supports predictable east-west traffic between servers. North-south traffic crosses between the data center and external networks. A hub-and-spoke design sends branch traffic through a central hub. A mesh offers multiple paths but adds link and management cost. Compare failure domains, traffic paths, and growth needs when identifying a topology from a diagram.
+
+### Trace one request through the model (objectives 1.1 and 1.6)
+
+PC-A requests a page from SRV1 across R1. The wiring forms a **star** around each access switch. The separate R1 to R2 link joins two endpoints directly, a **point-to-point** connection. The local server request has no reason to cross the link to R2.
+
+| Layer | Evidence to identify |
+|---|---|
+| Physical and data link | Link signals carry an Ethernet frame to the gateway’s MAC address. The frame check sequence sits in the **trailer**. R1 builds a new frame for the next network. |
+| Network and transport | The destination IP stays with SRV1 across this routed path. TCP uses ports and sequence numbers. A UDP header has source port, destination port, length and checksum fields, with no sequence number. |
+| Session, presentation and application | Session continuity, text encoding and an HTTP response illustrate three different functions. A working TCP connection alone proves none of them. |
+
+**Check your diagnosis.** A browser receives HTTP success but displays unreadable characters. Compare the declared and actual text encodings first. The OSI presentation layer describes this function even when application software performs the decoding.
+
 ## Next Steps
 
 Continue with [Cables, Connectors, and IP Addressing](/network-plus/cables-connectors-ip-addressing-guide/) and return to the [Network+ course](/network-plus-start/).
@@ -224,3 +240,4 @@ Use **Simulation Mode**. Filter ARP, ICMP, IPv4, TCP, and HTTP. Send a Simple PD
 ### Primary reference
 
 - [CompTIA Network+ N10-009 exam objectives](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [current N10-009 objectives, version 6.0 PDF](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

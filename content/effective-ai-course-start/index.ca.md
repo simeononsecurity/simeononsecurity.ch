@@ -87,6 +87,8 @@ coverCaption: ""
 
 **Un resultat connectat complet** inclou un diff de codi limitat als fitxers permesos, proves que passen, un recompte per defecte de 4, un JSON vàlid amb dues tasques obertes i dues de fetes, un error per a un format no vàlid i una sessió nova que anomena la font i el resultat. Una eina configurada o un missatge d'agent sol no supera un punt de control.
 
+Quan passis la feina a una sessió nova, demana-li que identifiqui el fitxer del laboratori i el requisit abans d’obrir el canvi. Compara la resposta amb el requisit registrat i contrasta els tres resultats del projecte final amb la sortida desada de les ordres. Si faltava alguna funció, mostra les proves alternatives i indica quin punt del recorregut connectat encara cal verificar.
+
 ## Continua després d'aquest curs
 
 **Aquest curs ensenya l'operació inicial en un repositori petit.** El [curs d'implementació de la col·laboració amb IA](/ai-collaboration-course-start/) cobreix l'autoritat d'equip i la publicació a GitHub, Confluence i Jira. El seu laboratori de retenció, els permisos i el treball de recuperació comencen després de conèixer el flux de treball d'aquí. El [marc de col·laboració amb IA](/articles/one-source-many-tools-ai-collaboration-framework/) explica la propietat de les fonts amb més amplitud.

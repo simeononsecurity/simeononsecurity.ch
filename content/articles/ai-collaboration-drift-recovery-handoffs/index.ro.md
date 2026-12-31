@@ -185,6 +185,8 @@ Nu trata această predare ca aprobare sau permisiune de publicare.
 
 Dă acest inventar unui al doilea cititor fără conversația veche. Predarea trece numai dacă cititorul găsește independent toate cele patru stări, numește excluderea backupurilor, identifică `base-001` drept revizia protejată curentă și recomandă un pas de recuperare revizuit de proprietar. Marchează eșec pentru o revizie greșită, o excepție lipsă sau o reluare nejustificată. Înregistrează referințele cititorului la surse și orice corecție înainte de o nouă scriere.
 
+**Verifică dacă o modificare a fost anulată.** Un evaluator a notat 7 zile la revizia 1. Termenul a trecut la 30 de zile și apoi a revenit la 7. Chiar dacă valoarea coincide cu prima citire, reconciliază propunerea bazată pe revizia 1. Notează decizia intermediară și întreabă proprietarul dacă vechea propunere mai servește scopului.
+
 ## Decizia de reluare
 
 | Rezultatul verificării preliminare | Decizia de reluare |

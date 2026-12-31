@@ -77,6 +77,10 @@ Git deve riportare un nuovo ID del commit e poi un push riuscito verso `main`. L
 
 **Genera `.github/CODEOWNERS`** localmente con gli handle reali del sandbox. Inserisci gli handle senza il **`@`** iniziale. Mantieni le identità degli account nel laboratorio privato, non nelle evidenze pubbliche dell'esercizio.
 
+**Salva le righe di Python separatamente.** Il comando della shell qui sotto passa lo script tramite lo standard input. Se esegui l'intero blocco, alla prima richiesta non restano dati da leggere e Python genera l'eccezione `EOFError`. Copia solo le righe da `from pathlib import Path` fino a quella che termina con `paths.items()))` inclusa in un nuovo file chiamato `make-owners.py`, nella cartella immediatamente superiore a quella del laboratorio.
+
+Dalla radice del laboratorio, controlla se **`.github/CODEOWNERS`** esiste già prima di eseguire **`python3 ../make-owners.py`**. Lo script sovrascrive l'intero file. Se hai già definito le regole di proprietà, usa un nuovo laboratorio. Inserisci un nome utente a ogni richiesta, poi controlla tutte le 12 voci. Verifica che accanto a `/requirement.json` compaia il responsabile del prodotto e accanto a `/runbook.md` il responsabile delle operazioni.
+
 ```bash
 python3 - <<'PY'
 from pathlib import Path
@@ -207,6 +211,8 @@ Proposte -> Issues e branch di proposta
 | **L'amministratore pubblica nonostante la regola** | L'identità testata aggira il confine | Esamina impostazioni di bypass e permessi |
 
 **Registra ruolo e azione senza esporre dettagli dell'account** nelle evidenze condivise del corso. Conserva privatamente i record nativi dell'attore per il revisore. Acquisisci insieme configurazione della regola, operazione tentata, rifiuto e revisione protetta risultante.
+
+**Prova un percorso con due copie.** Chiedi al revisore dove controllare la durata di conservazione pubblicata dopo l’unione. Il file `config.json` nella radice del ramo protetto fornisce il valore configurato. La copia in `baseline/` fornisce dati di prova. Se un lettore ne ricava 7 giorni, aggiungi alla mappa il percorso completo della fonte e il ramo.
 
 ## Verifica di completezza dell’archivio Git
 

@@ -108,6 +108,8 @@ total = coût d’entrée + coût de sortie + frais d’outils distincts
 
 **Votre livrable :** copiez ce dossier et remplissez-le après votre propre exécution. Remplacez « observé » uniquement par une sortie que vous avez vue. Choisissez Accepter si tous les contrôles requis réussissent, Réviser si une correction reste limitée, et Arrêter si la source, le périmètre ou l’accès n’est pas clair.
 
+**Vérifiez si le test réussit pour une mauvaise raison.** Le programme de départ refuse déjà les arguments supplémentaires. Tester uniquement un filtre non valide vous apprend donc peu de choses. Vérifiez si le message d’erreur précise la valeur non prise en charge et si les deux filtres valides fonctionnent. Si les trois entrées affichent le mode d’emploi, vous exécutez sans doute le programme de départ ou la mauvaise copie de travail.
+
 ## Vérifier votre compréhension
 
 1. **Question :** la réussite de la base de départ prouve-t-elle que la fonctionnalité demandée existe ? **Réponse :** Non. Testez le nouveau comportement d’acceptation après la modification.

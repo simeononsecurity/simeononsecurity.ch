@@ -154,6 +154,10 @@ Kryptowaluty (jeśli posiadane):
   Zweryfikowana giełda łączy tożsamość: tak / nie / nd.
 ```
 
+## Porównaj powiadomienie z wyciągiem
+
+Wykorzystaj kolejny zaplanowany zakup do **sprawdzenia powiadomień**. Załóżmy, że restauracja najpierw uzyskuje autoryzację na kwotę posiłku, a później księguje sumę z napiwkiem. Porównaj nazwę sprzedawcy, datę i ostateczną kwotę z paragonem. Zapisz, czy pierwsza pozycja nadal widnieje jako oczekująca. Każdą nieznaną transakcję zgłoś od razu oficjalnym kanałem zgłaszania oszustw u wydawcy karty, nawet jeśli obciążenie nadal oczekuje na rozliczenie.
+
 ## Ćwiczenie i weryfikacja
 
 Blokady kredytowe w USA dotyczą amerykańskich systemów raportowania konsumenckiego. Czytelnicy z innych krajów powinni korzystać z krajowego regulatora lub procesu biura w swojej jurysdykcji.

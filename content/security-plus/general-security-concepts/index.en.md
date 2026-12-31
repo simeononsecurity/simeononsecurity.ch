@@ -118,6 +118,16 @@ Use this fictional case throughout the course. Harbor Library exports a member l
 
 Your evidence is two hash results, a three-row control matrix, a change record, and a brief access decision. Pass when you explain why hashing, signing, encryption, and authorization solve different problems without claiming that a hash proves authorship.
 
+## Exam objective expansion: control scope and cryptographic choices
+
+Physical controls include fencing, lighting, guards, access badges, video surveillance, and vestibules that admit one authorized person at a time. Sensors detect conditions such as infrared heat, pressure, microwave motion, or ultrasonic motion. A honeypot or honeynet draws attention to a monitored decoy system. A honeyfile or honeytoken is a decoy data item or credential. Treat an alert as evidence to investigate, not proof of an attacker, because an approved test or misconfiguration also touches a decoy.
+
+Zero Trust separates policy decisions from enforcement. The policy engine evaluates identity, device, resource, and context. A policy administrator turns the decision into an instruction. A policy enforcement point applies the decision on the data path. Adaptive identity responds to changing risk signals. The goal is to reduce implicit trust and limit the scope of access, not to assume every request is malicious.
+
+Choose cryptography by purpose and data layer. Full-disk encryption protects a powered-off device, while file, volume, database, record, and transport encryption protect different boundaries. Symmetric encryption handles bulk data efficiently. Asymmetric keys support key establishment and signatures. A TPM or secure enclave protects keys on a device. An HSM or key-management system supports centrally governed key operations. Key escrow supports recovery but creates a sensitive recovery path that needs authorization and audit.
+
+For certificates, distinguish a self-signed certificate from a publicly trusted one by how the relying party establishes trust, not by whether the server is public or private. Check the subject names, validity period, chain, root of trust, and revocation status. A CSR requests issuance and does not itself prove a certificate is trusted. Use tokenization or masking when reducing exposure is more appropriate than encrypting the original value. These choices supplement the control matrix above. Compare each choice with the exact terms in the [SY0-701 objective list](https://assets.ctfassets.net/82ripq7fjls2/6TYWUym0Nudqa8nGEnegjG/0f9b974d3b1837fe85ab8e6553f4d623/CompTIA-Security-Plus-SY0-701-Exam-Objectives.pdf).
+
 Reference: [CompTIA SY0-701 exam objectives](https://partners.comptia.org/docs/default-source/resources/comptia-security-sy0-701-exam-objectives-(4-0).pdf) and [NIST digital identity guidelines](https://pages.nist.gov/800-63-4/).
 
 ## Worked checkpoint and score key
@@ -133,6 +143,58 @@ The exercise file has an exact answer if you create it with `python3 -c 'from pa
 Example change record: `CHG-04`, owner Records lead, scope export folder, reason contractor receives count only, approval Library IT lead, test staff allowed and contractor denied, rollback restore previous rule, evidence screenshot and timestamp. These are proposed tests, not observed results. Use disposable synthetic accounts `staff-test` and `contractor-test` if you run them. Do not claim a denial passed without a saved response.
 
 Award one point each for distinct digests, correct control categories and functions, least-privilege decision, complete change and rollback record, and honest test state. Pass at 5 of 5. A hash mismatch requires a byte-level recheck before you move on.
+
+## Identify physical barriers and deception controls (objective 1.2)
+
+Bollards limit vehicle access to a protected area. A honeypot is a decoy system or service, a honeynet is a controlled network of decoys, a honeyfile is a monitored decoy document, and a honeytoken is a fake credential or data item designed to reveal misuse. Route alerts from deception controls to an owner and preserve the source record. A decoy does not replace access control or monitoring.
+
+## Distinguish obfuscation and distributed records (objective 1.4)
+
+Steganography hides information inside another file or medium, such as text encoded in an image. Blockchain is a linked ledger structure where changes are difficult to alter without detection under the system's consensus and key assumptions. A distributed ledger is shared across participants and need not use a blockchain. Neither term by itself proves privacy, accuracy, or decentralization.
+
+### Distinguish public and permissioned ledgers
+
+A public or open distributed ledger permits broad participation under its protocol rules. A permissioned ledger restricts participation, validation, or read access to approved identities. Both distribute records across participants, but governance, identity, consensus, and visibility differ. Do not assume every blockchain is publicly readable or open to anonymous validators.
+
+### Plan service interruption for the library change (objective 1.3)
+
+For change `CHG-04`, identify which application reads the export permissions and whether a service restart interrupts active downloads. If a restart is necessary, agree on a downtime window, notify affected users and specify who decides to roll back.
+
+Update the data flow diagram to show where the contractor receives the count. If the sharing rule changed, submit the policy revision for approval. Update the export procedure with the permitted destination and the access checks. Keep the approved versions with the change record.
+
+## Trace a Request Through Zero Trust (1.2)
+
+For staff, authenticate the person and check the role granted by the library. For a backup job, authenticate the workload through its assigned service identity and grant access to the intended backup location. An authorization model determines which claims or roles permit the requested resource. Accounting records the identity, request, decision and outcome.
+
+The policy engine evaluates identity, resource labels and current device or session signals. The policy administrator coordinates the decision with the enforcement point. The enforcement point in the data plane allows, monitors or closes the subject's connection to the resource according to policy. For adaptive identity, a lost compliance signal triggers reevaluation. To reduce threat scope, grant access to the records export alone and avoid broad trust based on the staff network or a previously approved login.
+
+**Gap analysis:** If the requirement says all member exports need a named account, compare the export workflow with the access records. A shared account is a gap. Assign remediation to the records service owner and verify named access events before closing the finding.
+
+## Plan the Test Evidence for a Change (1.3)
+
+The change owner keeps the approved plan, expected outcomes and observed test results. Ask stakeholders which scheduled exports or integrations must pause during the change. A service restart affects that service's connections. An application restart might leave related services running, although dependent tasks could still fail. Run the existing standard operating procedure against a synthetic export before changing permissions. Keep older client versions in the dependency inventory and include them in the maintenance plan when they remain supported.
+
+Use an allow list for the two approved export destinations. Use a deny list for known prohibited destinations when other paths remain legitimate. Test an authorized transfer and one denied transfer with synthetic data. Record which dependencies and user activities need a restart, a pause or an exception.
+
+## Select the Encryption Boundary and Client Trust (1.4)
+
+A partition is a region of a disk. A logical volume is a storage unit which might span several devices. Full-disk, partition and volume encryption protect a locked storage boundary. File encryption travels with the file. Database storage encryption protects its underlying files. Record encryption applies to selected records or fields. Protect network communication separately using an approved transport protocol and key exchange. Choose the supported algorithm and key size together according to the policy and verify both ends before changing configurations.
+
+For a public catalog, select a third-party CA trusted by the intended clients. For managed devices, a private CA requires distributing its root through the approved device configuration. A certificate signing request carries the requested identity and public key for CA review. Retain the private key in its authorized keystore. Test certificate status from a supported client using the certificate revocation list or Online Certificate Status Protocol (OCSP) used by the deployment.
+
+## Check the Library's Trust Boundaries (1.2 to 1.4)
+
+**Implicit trust zone.** A gateway checks staff identity once, then every service behind the gateway accepts the connection without another decision. Those services form an implicit trust zone. Put the records export behind its own enforcement point and require a records role even for staff already using the catalog.
+
+**Legacy dependency.** An older reporting application reads the export during maintenance. Restrict new export jobs before the restart. Confirm the last job finished, then compare the next report with a synthetic reference count. If the count differs, pause delivery and follow the approved backout plan.
+
+**Certificate request.** Have the approved key service generate a key pair and sign the certificate signing request with the private key. Submit the request with the public key and requested names to the CA. Keep the private key inside the service. Check the issued names against the approved catalog names before activation.
+
+**Display and storage.** Masking hides part of a member number on screen. Tokenization replaces the number with a substitute value in the reporting system. Restrict access to the mapping service separately. Neither choice gives a contractor a reason to receive identifiers when a count meets the request.
+
+### Choose sensors for an entrance (1.2)
+
+**Sensor choice.** A pressure mat detects weight at the threshold. A passive infrared sensor detects changes in heat patterns. Microwave and ultrasonic motion sensors detect movement through changes in reflected radio waves and sound waves, respectively. Compare each alert with badge records and video. A delivery cart triggers a pressure mat without identifying the person pushing the cart.
 
 ## Next Steps
 

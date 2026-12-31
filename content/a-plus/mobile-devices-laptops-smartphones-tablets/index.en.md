@@ -33,6 +33,33 @@ You replace failed parts inside laptops. Unlike desktops, laptop parts are small
 
 Always power down, unplug, and use an **ESD strap** before opening a laptop. *Document screw locations because they vary in length and placement.*
 
+### Check replacement options (1.1)
+
+| Symptom | Evidence before ordering |
+|---|---|
+| **Short battery runtime** | Compare full-charge capacity with design capacity and check recent power use |
+| **One unresponsive key** | Compare the built-in keyboard with an external one and check whether the maker supplies individual keys |
+| **Memory errors** | Check for removable modules versus soldered RAM and confirm the supported generation |
+| **Failing hard disk drive (HDD)** | Confirm a verified backup and match the replacement solid-state drive (SSD) to the bay and interface |
+
+*Consult the exact model's service guide before opening the case.* A soldered component often requires board-level service.
+
+### Restore the wireless connection (1.1)
+
+A laptop loses Wi-Fi range after a screen replacement. Compare the **signal strength** beside a working laptop at the same desk on the same network. A strong signal near the access point and a sharp drop across the room warrant an antenna check.
+
+1. **Check the service manual** for antenna routing, connector labels and the battery isolation procedure. Stop if you see swelling, heat damage or torn leads.
+2. **Isolate power** before handling the wireless card. Match each antenna lead to the labeled terminal and look for a cable pinched near the hinge. Follow the model's instructions for seating the connectors.
+3. **Repeat the range test** after reassembly. Check camera, microphone and privacy shutter operation if the repair disturbed the display bezel.
+
+*If both laptops lose signal at the same desk, check coverage before opening either laptop.*
+
+### Verify privacy controls after service (1.1)
+
+A **biometric reader** checks a physical trait such as a fingerprint. A **near-field scanner** reads a nearby compatible badge or tag. If a replacement palm rest includes both, confirm the part number and cable connections against the service guide. Have the owner test sign-in and use an approved test badge for the scanner.
+
+For a **webcam** repair, compare the preview with the privacy shutter open and closed. Test the microphone separately with a short, nonsensitive recording. *A covered lens gives no assurance of a muted microphone.*
+
 ## Display Components
 
 Laptop displays combine several layers you must identify.
@@ -57,6 +84,20 @@ You connect mobile devices with the right ports and protocols.
 
 **USB-C with Power Delivery** charges laptops and phones over one cable. *Bluetooth pairing requires the device to be discoverable, then confirmed on both ends.*
 
+### Choose a tablet accessory (1.2)
+
+A field worker needs to sign forms and join calls. A **passive stylus** imitates a fingertip. For pressure-sensitive drawing, match the **active stylus** to the tablet's supported pen technology. Test both a light stroke and a firm stroke in a compatible app.
+
+**Speakers** provide audio output. A **headset** adds a microphone and keeps incoming speech private. Select the input and output separately, then use a test call to verify both directions.
+
+| Task | Accessory and check |
+|---|---|
+| **Point while typing** | A track point responds to pressure between the keys. A trackpad responds to finger motion and gestures on a flat surface |
+| **Draw away from the screen** | A drawing pad maps pen movement to a display. Check which display receives the strokes |
+| **Show a workbench** | Aim an external webcam at the work area. Select the external source and check framing in the preview before joining a call |
+
+*For a shared desk, list the monitors, charging load and ports you need. Compare the dock or port replicator specifications against the list.*
+
 ## Mobile Network Connectivity
 
 You configure how devices reach the internet and the carrier.
@@ -67,6 +108,17 @@ You configure how devices reach the internet and the carrier.
 - **Airplane mode** changes radio settings for flights or troubleshooting. Check the device because Wi-Fi or Bluetooth might remain available or be turned back on separately.
 
 **Location services** combine **GPS satellites** with **cellular and Wi-Fi positioning** for faster, indoor-capable location fixes. *Disabling GPS saves battery but breaks maps and find-my-device features.*
+**Location services** combine **GPS satellites** with **cellular and Wi-Fi positioning** for faster, indoor-capable location fixes. *Disabling GPS can reduce location accuracy or delay a fix, while Wi-Fi or cellular positioning might still support approximate maps and device-finding.*
+
+### Isolate a mobile data fault (1.3)
+
+A phone loads a small test page in the office but loses service outdoors. Check the **active line** first. A removable SIM uses a physical card. An eSIM uses a downloaded carrier profile. On a dual-line phone, confirm which line supplies mobile data.
+
+1. **Test Wi-Fi alone.** Disable cellular data, join an approved wireless network and load a fresh page. Record the result.
+2. **Test cellular alone.** With permission and data allowance, turn off Wi-Fi and enable cellular data. Repeat the test. A failure only here directs attention to coverage, the selected line or the plan.
+3. **Test sharing.** If the phone has data service and the plan permits tethering, enable a password-protected hotspot and connect one approved laptop. If only the laptop fails, check hotspot permissions and the laptop's connection. Turn sharing off and restore the original settings.
+
+*Avoid deleting a carrier profile during a connectivity test.*
 
 ## Mobile Device Management and Synchronization
 
@@ -83,6 +135,26 @@ You manage fleets of devices with policy and keep their data in sync.
 | **Automobile** | Contacts and media over Bluetooth or USB |
 
 *Watch data caps because large syncs over cellular can cost the user money.*
+
+## Additional Mobile Device Objective Details
+
+Check for privacy and security hardware such as webcam shutters and biometric readers before replacing a display assembly. Near-field scanner hardware supports short-range card or tag reads. NFC also supports tap-to-pair and payment workflows.
+
+A **docking station** adds power, displays, network, and peripherals through one connection. A **port replicator** exposes a smaller set of the device's ports. Trackpads, drawing pads, and track points provide alternate pointer or pen input. When Bluetooth pairing fails, enable Bluetooth on both devices, make the target discoverable, select the matching device, confirm the requested PIN, and test the connection.
+
+## Match connector capability and location behavior (objectives 1.2 and 1.3)
+
+Mini-USB and micro-USB are different connector formats with different physical shapes. USB-C describes a connector, not a guaranteed feature set. Confirm the port, cable, device, and charger support the required data rate, video mode, and USB Power Delivery before promising display output or fast charging.
+
+Turning off GPS disables satellite positioning, but a device might still estimate location from Wi-Fi access points or cellular networks. Review the separate location permissions and provider settings for the application. Test using a non-sensitive app and record which service supplied the location.
+
+### Test a managed app (1.3)
+
+A personal phone receives work mail but shows an empty work calendar. Check the **work profile**, account, approved app and calendar sync policy before changing network settings. Policy often blocks calendar access from personal apps outside the profile.
+
+**Practice check.** Create a fictional meeting in the approved work calendar over Wi-Fi. Verify the event appears under the same account on a second authorized client. If the meeting appears but a large cloud storage file stays pending on cellular, check the app's Wi-Fi-only transfer setting and data cap. *Keep work files inside approved storage.*
+
+For a **corporate phone**, confirm the assigned device configuration and required business apps after enrollment. On a personal phone, check the scope of management before changing settings. Create a fictional **contact** in the approved work account and verify synchronization there. A missing entry in a personal address book often reflects a work profile restriction.
 
 ## Next Steps
 

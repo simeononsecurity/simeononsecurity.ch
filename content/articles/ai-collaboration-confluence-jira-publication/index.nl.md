@@ -206,6 +206,8 @@ De labels hierboven zijn illustratief, geen tenantbewijs. Je logboek heeft koppe
 
 **Kies op basis van de actuele status en het besluit van de eigenaar.** Vooruitgaan vereist actuele goedkeuringen en werkbare controles. Compensatie vereist review van het herstel in samenhang met wijzigingen die later zijn aangebracht. Een herstelwijziging is opnieuw een publicatie, geen bevoegde uitzondering op het proces.
 
+**Controleer de waarde en de wijziging apart.** Na een time-out ziet de publicerende medewerker 30 dagen in REQ-17. Uit de paginageschiedenis blijkt dat een andere redacteur de uitzonderingen heeft gewijzigd. Laat de schrijfactie openstaan. Vergelijk de volledige tekst en de versiegeschiedenis met het vastgezette pakket. Stuur het verschil naar de productverantwoordelijke voordat je de volgende stap in het register vastlegt.
+
 ## Controle op publicatievoltooiing
 
 **Lever een pakket dat een onafhankelijke reviewer kan afstemmen.** Die moet het exacte beoordeelde voorstel, de bronbasissen, beide rolreviews, elk schrijfresultaat, de eindwaarden en de resterende runtimebeperkingen kunnen vinden. Vraag de reviewer de eerste onvoltooide stap na een onderbreking aan te wijzen.

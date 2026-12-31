@@ -190,3 +190,4 @@ lastmod: 2026-10-08
 - [Arpwatch](https://github.com/Arpwatch/arpwatch)
 - [Wireshark](https://www.wireshark.org/)
 - [امتحان شهادة CompTIA Network+](https://www.comptia.org/certifications/network)
+- [أهداف اختبار CompTIA Network+ N10-009 الحالية، الإصدار 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

@@ -126,6 +126,8 @@ if __name__ == "__main__":
 | **Nach jeder Bearbeitung** | Genaue Tests, Zählwerte, Rückgabecode bei ungültigem Wert und geänderte Dateien erfassen | Annehmen, untersuchen oder stoppen |
 | **Am Budgetende** | Verbleibenden Fehler und aktuellen Diff erfassen | Ohne weiteren Versuch übergeben |
 
+**Prüfen Sie den ersten Fehler, bevor Sie einen Versuch verbrauchen.** Ein Nutzungshinweis des Ausgangsprogramms passt zum fehlenden Filter. Fehlt eine Datei, hat der Test das geforderte Verhalten gar nicht erreicht. Korrigieren Sie den Laborpfad und wiederholen Sie den Ausgangstest, bevor Sie die Bearbeitungsversuche zählen. Halten Sie beide Ergebnisse fest.
+
 ## Üben und prüfen
 
 **Ihr Artefakt:** der kontrollierte fehlgeschlagene Test, die beobachteten Ausgaben vor und nach der Änderung, ein Versuchsprotokoll und eine abschließende Annahme- oder Stoppentscheidung. Besteht die erste Bearbeitung, protokollieren Sie einen Versuch. Erfinden Sie keinen zweiten Fehler, nur um das Protokoll zu füllen.

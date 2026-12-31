@@ -108,6 +108,8 @@ Correction factuelle : l’heure de début passe de 18 h à 19 h.
 
 **Ne déléguez pas une tâche floue.** Chaque intervenant a besoin d’une question délimitée et d’un moyen de vérifier le résultat. Les prochaines leçons expliquent quand le travail parallèle vaut son coût.
 
+**Testez un brouillon avec une promesse en trop.** Supposons que le courriel corrigé annonce « Ouverture des portes à 18 h 45 ». Le programme confirme le début à 19 h sans préciser l’heure d’ouverture. Cochez « échec » pour les autres faits. Retirez la promesse sans fondement du brouillon et réévaluez le courriel.
+
 ## S’exercer et vérifier
 
 **Votre livrable :** conservez un paquet de tâche pour une activité sans risque que vous contrôlez. Indiquez le résultat attendu, une source faisant autorité, deux limites et un critère d’achèvement. Exécutez-le une fois dans l’outil de conversation choisi.

@@ -98,6 +98,12 @@ python3 task_report.py tasks.json --format invalid
 
 **Oczekiwane działanie:** testy przechodzą. Oba polecenia tekstowe wyświetlają `Total tasks: 4`. Polecenie JSON zwraca jeden obiekt z `total` 4, `by_status.open` 2 i `by_status.done` 2. Nieprawidłowy format kończy się niezerowym kodem. Testy obejmują też pustą listę i zadanie bez tekstowego `status`. Przeczytaj zaobserwowany błąd i kod wyjścia dla tych przypadków.
 
+**Sprawdź oba przypadki bezpośrednio.** Testy we wzorcowym rozwiązaniu przechwytują wyjście programu. W katalogu bezpośrednio nad katalogiem laboratorium zapisz `[]` w nowym pliku `empty.json` i `[{"id": 1}]` w nowym pliku `missing.json`. Pozostaw `tasks.json` bez zmian.
+
+1. Uruchom **`python3 task_report.py ../empty.json --format json`** w głównym katalogu laboratorium. Oczekuj kodu wyjścia 0, łącznej liczby zadań równej 0 oraz pustego obiektu `by_status`.
+2. Uruchom **`python3 task_report.py ../missing.json --format json`**. Oczekuj niezerowego kodu wyjścia oraz komunikatu o błędzie zawierającego `status`. Od razu sprawdź kod za pomocą **`echo $?`** w powłoce POSIX lub **`$LASTEXITCODE`** w PowerShell.
+3. Powtórz drugą próbę bez `--format json`. Jeśli zliczanie w trybie tekstowym się powiedzie, oba formaty stosują różne reguły sprawdzania danych wejściowych.
+
 | Punkt kontrolny | Dowód zaliczenia | Odzyskiwanie po błędzie |
 |---|---|---|
 | **Opis projektu** | Przypomnienie podaje 19:00 | Odśwież źródło harmonogramu |
@@ -115,6 +121,8 @@ python3 task_report.py tasks.json --format invalid
 **Napisz przekazanie krótsze niż 180 słów** poza katalogiem laboratorium. Uwzględnij rewizję wymagania, zmienione pliki, dokładne polecenie testowe i wynik, wyjścia tekstowe i JSON, kontrole nieprawidłowych danych, zapis użycia i dalsze działanie. Otwórz nową sesję i poproś ją o wskazanie kluczy JSON oraz ocenę, czy funkcja przeszła.
 
 **Oczekiwana odpowiedź:** nowa sesja wymienia `total` i `by_status`, wskazuje rewizję 1, podaje wyłącznie zaobserwowane kontrole i wskazuje brakujące sprawdzenia.
+
+**Sprawdź stan spoza filtra z ćwiczenia.** Utwórz tymczasową listę JSON z dokładnie jednym zadaniem w stanie `waiting`. Projekt końcowy zlicza każdy występujący stan. Oczekuj łącznie 1 zadania i tylko jednego stanu, `waiting`, z liczbą 1. Odrzucenie tych danych narzuciłoby dwie opcje wcześniejszego filtra innemu wymaganiu. Zachowaj oryginalną próbkę bez zmian.
 
 ## Klucz odpowiedzi i rubryka
 

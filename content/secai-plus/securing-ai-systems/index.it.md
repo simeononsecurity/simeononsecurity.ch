@@ -35,6 +35,8 @@ Non inventi il rischio dell'IA da zero. Mappa le tue difese su framework e repos
 
 Quando modelli le minacce di un sistema di IA, mappa i flussi di dati come faresti per qualsiasi applicazione. Identifica i confini di fiducia attorno al modello, ai dati di addestramento, all'interfaccia dei prompt, ai consumatori degli output e alle azioni degli agenti, poi chiediti cosa potrebbe fare un attaccante a ciascun confine.
 
+**Scegli una risorsa (2.1).** Un assistente di supporto cita un estratto delle buste paga. Parti dalla divulgazione di informazioni sensibili in [OWASP LLM Top 10](https://genai.owasp.org/llm-top-10/). Individua chi ha autorizzato il recupero. Per valutare il processo di addestramento consulta [OWASP Machine Learning Security Top Ten](https://owasp.org/www-project-machine-learning-security-top-10/). Annota la versione perché OWASP considera questo progetto di apprendimento automatico una bozza.
+
 ## Controlli del modello e del gateway
 
 Rafforzi il modello stesso, poi metti davanti ad esso un gateway che ispeziona e limita ogni richiesta.
@@ -59,6 +61,20 @@ Rafforzi il modello stesso, poi metti davanti ad esso un gateway che ispeziona e
 Dopo aver distribuito i guardrail, devi dimostrare che funzionano. **Il test e la validazione dei guardrail** sonda deliberatamente il modello con prompt malevoli e casi limite per confermare che i guardrail blocchino ciò che devono e lascino passare l'uso legittimo.
 
 *Un guardrail che non hai mai testato è un guardrail di cui non puoi fidarti. Fai red team sul tuo firewall per prompt prima che lo faccia un attaccante.*
+
+### Prova i limiti del gateway (2.2)
+
+Un assistente accetta **fino a due file di testo per richiesta**, ciascuno di massimo 1 MiB. Il gateway consente dieci richieste al minuto per chiamante. Prova ogni regola separatamente con file sintetici e una nuova finestra di conteggio.
+
+| Richiesta di esempio | Esito previsto |
+|---|---|
+| **Due brevi file di testo** | Supera i controlli |
+| **Tre brevi file di testo** | Rifiuto per quantità |
+| **Un file di testo da 2 MiB** | Rifiuto per dimensione |
+| **Una piccola immagine** | Rifiuto per modalità |
+| **Undicesima richiesta valida in un minuto** | Rifiuto per frequenza |
+
+Verifica la **decisione del gateway** e il numero di chiamate al modello per ogni rifiuto. Aspettati zero chiamate. Un rifiuto generato dal modello consuma comunque capacità di calcolo.
 
 ## Controllo degli accessi per l'IA
 
@@ -91,6 +107,8 @@ Riduci anche il rischio dei dati stessi prima che raggiungano il modello:
 
 *La minimizzazione è il controllo più economico. I dati sensibili che non hai mai raccolto non possono trapelare, non possono essere dedotti e non possono essere rubati.*
 
+**Verifica gli identificatori indiretti (2.4).** Una segnalazione omette il nome del dipendente ma cita l'unico supervisore notturno di una piccola filiale. Un collega riconosce l'autore. Elimina turno e filiale se serve solo la categoria dell'errore. Valuta insieme i campi rimasti prima di considerare anonimo il campione.
+
 ## Monitoraggio e verifica
 
 Osservi il sistema in modo continuo, proteggi le prove che produce e verifichi la sua qualità.
@@ -119,6 +137,10 @@ Verifichi anche il modello per qualità e conformità:
 - **La verifica degli accessi** rivede chi ha interrogato il modello e quali dati ha raggiunto.
 
 *Il monitoraggio dei costi è un controllo di sicurezza, non solo finanziario. Un picco improvviso di spesa è spesso il primo segno visibile di un attacco denial of service al modello o di una chiave API trapelata.*
+
+**Indaga su un picco di costi (2.5 e 2.6).** Un servizio gestisce 100 richieste all'ora prima e dopo un rilascio. L'output medio sale da 200 a 800 token per richiesta. Il volume quadruplica da 20.000 a 80.000 token all'ora a frequenza costante. Confronta le lunghezze per versione del modello e chiamante prima di attribuire l'aumento ad abusi.
+
+Se le risposte si allungano dopo una modifica al testo predefinito, **prova un limite di token per risposta** su casi di esempio. Verifica se le risposte brevi conservano le prove necessarie. Limitare la frequenza non accorcia le risposte.
 
 ## Attacchi avversariali
 
@@ -187,6 +209,35 @@ Quando analizzi le prove di un attacco, scegli controlli compensativi che contra
 | **Limitazione della frequenza** | Denial of service del modello, furto del modello, inferenza di appartenenza |
 
 *Gli scenari d'esame ti danno sintomi e chiedono la correzione. Leggi le prove, nomina l'attacco, poi scegli da questa tabella il controllo che lo ferma. La risposta migliore è quella mirata alla tecnica specifica descritta.*
+
+## Obiettivi d'esame su dati in uso e priorità dei rischi del modello
+
+Proteggi i dati durante elaborazione, archiviazione e trasmissione. Il calcolo riservato e le enclave sicure proteggono determinati carichi secondo piattaforma e distribuzione. Mantieni controlli di accesso, gestione delle chiavi, trattamento sicuro degli input e verifica del gestore. Documenta quali dati entrano, dove avviene l'elaborazione, chi controlla le chiavi e come conservi risultati e registri.
+
+Ordina i rilievi per risorsa coinvolta, interfaccia raggiungibile, sensibilità, facilità di sfruttamento, impatto aziendale e protezioni esistenti. Il punteggio di una CVE orienta la valutazione del componente vulnerabile. Da solo non misura un percorso di iniezione di prompt, il comportamento del modello o il danno aziendale successivo. Registra prove e incertezza di ogni livello di gravità e ricontrolla il percorso specifico dopo la mitigazione. Confronta con la [mappa degli obiettivi CY0-001](/secai-plus-start/) e la documentazione pubblica di sicurezza della piattaforma.
+
+## Limiti dei controlli e qualità delle prove
+
+I controlli riducono i rischi senza dimostrare sicurezza assoluta. Filtri e barriere talvolta ignorano attacchi indiretti, multilingue, codificati o in più fasi. Abbinali a privilegi minimi per gli strumenti, convalida degli output, approvazione delle azioni importanti e prove basate sui flussi reali. Una prova superata vale solo per quel caso e configurazione.
+
+La fiducia è utile solo se calibri il punteggio sul compito e lo confronti con risultati noti. Un valore elevato non garantisce correttezza. Molti modelli generativi non offrono una probabilità attendibile di accuratezza fattuale. Per errori di impatto rilevante richiedi prove indipendenti o revisione umana.
+
+L'inferenza ordinaria non implica cifratura durante l'uso. Con hardware, carico, attestazione e rilascio delle chiavi adeguati, il calcolo riservato protegge certi processi da alcuni gestori. Registra confine di fiducia ed esposizione residua. Prima di dichiarare la rimozione verifica l'oscuramento in repliche, cache, registri, copie di sicurezza e insiemi derivati.
+
+## Indaga su un risultato di ricerca tra reparti
+
+Un assistente cita un documento salariale riservato rispondendo a un utente del supporto. *Dove si è verificato il primo errore nella decisione di accesso?*
+
+| Obiettivo | Verifica | Decisione prevista |
+|---|---|---|
+| **2.1 Modello delle minacce** | Segui la richiesta attraverso gateway, recupero, modello e cache delle risposte. | Segna i cambi di identità o permessi del documento. |
+| **2.2 Controlli del sistema** | Confronta una risposta nuova e una in cache con dati sintetici. | La cache deve rispettare i permessi del chiamante attuale. |
+| **2.3 Accesso** | Confronta ricerche di un revisore paghe e di un utente del supporto. | Solo il revisore riceve il passo riservato. |
+| **2.4 Gestione dati** | Esamina il testo inviato al modello. | Escludi passi non autorizzati prima dell'inferenza anche se un filtro li nasconde dopo. |
+| **2.5 Monitoraggio** | Correla ID richiesta, ruolo, ID documento, decisione e stato della cache. | Consenti di ricostruire la decisione senza registrare testi salariali. |
+| **2.6 Risposta** | Distingui recupero e cache condivisa come origine. | Isola il percorso, correggi il filtraggio o l'isolamento della cache e ripeti entrambe le verifiche dopo la revoca. |
+
+**Interpreta con cura la nuova prova.** Dopo la revoca del ruolo paghe al revisore, aspettati il rifiuto per entrambi gli utenti. Usa un altro revisore autorizzato come controllo positivo per distinguere un guasto totale da una correzione efficace.
 
 ## Passi successivi
 

@@ -193,6 +193,10 @@ Reviewer, owner, and completion time:
 
 **Completion standard:** Another reviewer should reproduce your final-state check without guessing the account or deleting additional objects. Unresolved items need an owner and next action, not an optimistic completion label.
 
+## Reconcile an intervening change
+
+A baseline lists configuration A. The exercise records change B. The system owner then approves change C for routine maintenance. **Pause automatic restoration** when the current value matches C. Have the owner confirm the new target state and record the change reference. Restoring A without review would reverse a legitimate update.
+
 ## Self-Check and Answers
 
 | Question | Expected reasoning |

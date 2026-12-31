@@ -87,6 +87,8 @@ coverCaption: ""
 
 **Un resultado conectado completo** incluye un diff de código limitado a los archivos permitidos, pruebas que pasan, un recuento predeterminado de 4, JSON válido con dos tareas abiertas y dos terminadas, un error para un formato no válido y una sesión nueva que nombra la fuente y el resultado. Una herramienta configurada o un mensaje de agente por sí solo no supera un punto de control.
 
+Al pasar el trabajo a una sesión nueva, pídele que identifique el archivo del laboratorio y el requisito antes de abrir el cambio. Compara su respuesta con el requisito registrado y coteja los tres resultados del proyecto final con la salida guardada de los comandos. Si alguna función no estaba disponible, muestra las pruebas alternativas e indica qué punto de la ruta conectada falta verificar.
+
 ## Continúa después de este curso
 
 **Este curso enseña el manejo inicial en un repositorio pequeño.** El [Curso de implementación de colaboración con IA](/ai-collaboration-course-start/) cubre la autoridad del equipo y la publicación en GitHub, Confluence y Jira. Su laboratorio de retención, permisos y trabajo de recuperación empieza después de que conozcas el flujo de trabajo de aquí. El [marco de colaboración con IA](/articles/one-source-many-tools-ai-collaboration-framework/) explica la propiedad de fuentes más amplia.

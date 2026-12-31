@@ -60,6 +60,12 @@ Each file has one purpose:
 
 Do not connect a live issue service. Treat the capstone as a design and local policy test.
 
+### Interpret the simulator limits
+
+The simulator counts successful actions on one **Policy** instance. After the first approved comment, four more approved comments bring the counter to five. The sixth receives `deny_rate`. The counter has no time window and resets with a new instance. In your proposed service design, specify which identity shares a limit, when the window resets, and how concurrent workers share the count.
+
+The nine printed cases also leave **approval expiry** untested. The script defines `deny_expired`, but no named case waits for expiry. Record expiry as a separate evidence gap. Keep proposed downstream event fields separate from the local decisions in your package.
+
 ## Decision Rubric
 
 | Area | 0 points | 1 point | 2 points |

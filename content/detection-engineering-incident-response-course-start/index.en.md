@@ -101,6 +101,8 @@ Incident response guidance also changed. **NIST SP 800-61 Rev. 3**, published in
 
 > **Expected Result:** the working folder contains preserved evidence, stable hashes, and an empty analyst timeline ready for Lesson 1.
 
+Before grading the capstone, have a reviewer choose one detection decision and one recovery decision from your package. Give them the event identifiers, UTC conversions and judgment criteria. If the reviewer cannot reconstruct a decision from the retained evidence, resolve that gap before reporting an assessment pass.
+
 ## Start Here
 
 Begin with [Lesson 1: Telemetry and Evidence](/detection-engineering-incident-response-course/01-telemetry-evidence/). Create the evidence inventory before writing a rule or naming an incident.

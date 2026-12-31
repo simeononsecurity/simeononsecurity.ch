@@ -189,6 +189,23 @@ ______
 
 În concluzie, înțelegerea fundamentelor rețelelor este crucială pentru construirea și menținerea unor infrastructuri de rețea fiabile și eficiente. Modelul **OSI** oferă un cadru pentru înțelegerea modului în care datele sunt transmise și procesate pe diferite straturi de rețea. În plus, cunoașterea **topologiilor de rețea** ajută la proiectarea rețelelor care îndeplinesc cerințe specifice de scalabilitate, toleranță la erori și eficiență a costurilor. Prin familiarizarea cu diferite **tipuri de rețele**, **concepte de rețea virtuală** și **legături de furnizor**, putem lua decizii în cunoștință de cauză atunci când configurăm și gestionăm rețele.
 
+## Obiective de examen privind topologia și direcția traficului
+
+Într-un campus cu trei niveluri, comutatoarele de acces conectează terminale, cele de distribuție agregă accesul și aplică politici, iar nucleul asigură tranzit rapid. Un nucleu consolidat reunește distribuția cu nucleul. În arhitectura cu frunze și coloane, fiecare frunză se conectează la fiecare coloană, făcând previzibil traficul est-vest între servere. Traficul nord-sud trece între centrul de date și rețelele externe. O topologie radială trimite traficul filialelor printr-un nod central. O plasă oferă căi multiple, dar crește costurile legăturilor și administrării. Pe diagramă compară domeniile de avarie, traseele și cerințele de extindere.
+
+### Urmărește o cerere prin model (obiectivele 1.1 și 1.6)
+
+PC-A solicită o pagină de la SRV1 prin R1. Cablarea formează o **stea** în jurul fiecărui comutator de acces. Legătura separată R1 cu R2 conectează direct două capete **punct la punct**. Cererea pentru serverul local nu necesită legătura spre R2.
+
+| Nivel | Dovezi de identificat |
+|---|---|
+| Fizic și legătură de date | Semnalele transportă un cadru Ethernet către adresa MAC a porții. Secvența de verificare se află în **partea finală a cadrului**. R1 creează alt cadru pentru următoarea rețea. |
+| Rețea și transport | Adresa IP de destinație rămâne cea a SRV1. TCP folosește porturi și numere de secvență. Antetul UDP conține port sursă, port destinație, lungime și sumă de control, fără număr de secvență. |
+| Sesiune, prezentare și aplicație | Continuitatea sesiunii, codarea textului și un răspuns HTTP ilustrează funcții distincte. O conexiune TCP funcțională nu dovedește singură niciuna dintre ele. |
+
+**Verifică diagnosticul.** Navigatorul primește un răspuns HTTP de succes, dar afișează caractere ilizibile. Compară întâi codarea declarată cu cea reală. Nivelul de prezentare OSI descrie această funcție chiar dacă aplicația face decodarea.
+
 Referințe:
 - [OSI Model - Cisco](https://learningnetwork.cisco.com/s/article/osi-model-reference-chart)
 - [How Does the Internet Work? - Stanford University](https://web.stanford.edu/class/msande91si/www-spr04/readings/week1/InternetWhitepaper.htm)
+- [Obiective actuale N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

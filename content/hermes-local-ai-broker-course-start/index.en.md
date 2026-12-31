@@ -40,6 +40,8 @@ This course serves homelab operators, developers, and administrators who run the
 
 **Estimated time:** two to three hours to stand up all five layers from scratch, less if the backend and tailnet already run. **Difficulty:** intermediate. You should be comfortable editing YAML and HuJSON config and reading access rules.
 
+**Sequence clarification:** Set up and verify a working Hermes installation before starting this course. Read Lesson 2 to choose a backend and record the interface and model requirements. The broker does not exist until Lesson 3, so defer endpoint reachability and broker health checks until that lesson. Then configure Hermes against the broker and verify the full path in the later routing lessons.
+
 ## The Three Layers and One Edge
 
 The whole series is one fixed shape: agents on top, a private edge, a broker, and the backends on the GPU host. Read it from the agent down to the metal.

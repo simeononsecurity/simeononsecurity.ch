@@ -15,6 +15,24 @@ coverCaption: "Master Linux System Management for the XK0-006 Exam"
 
 **System Management** is **23%** of the **CompTIA Linux+ XK0-006** exam. This lesson covers files, storage, networking, and boot tasks. Some process, service, software, and user examples also appear here as background. Practice those against the separate [Services and User Management](/linux-plus/services-user-management/) domain before checking them off the exam objectives.
 
+## Choose a Linux image (1.1)
+
+A **bootloader** reads configuration and passes parameters to the kernel. Early userspace in an **initrd** or **initramfs** loads drivers and finds the root filesystem. A **PXE** client starts from network resources, so a failed network boot might precede any local disk access.
+
+Match the **image architecture** to the processor. A vendor package for **x86_64** or **AMD64** targets 64-bit x86. AArch64 and RISC-V require their own builds unless you provide emulation. Check the package family next. An RPM package and a Debian package for the same processor use different metadata and tools.
+
+| Filesystem Hierarchy Standard location | What belongs there |
+|---|---|
+| **`/`**, **`/boot`** | Root of the tree and boot files, respectively |
+| **`/bin`**, **`/sbin`**, **`/lib`** | Essential programs, administration tools and libraries, often linked into `/usr` |
+| **`/usr`**, **`/etc`** | Installed software and host configuration, respectively |
+| **`/home`**, **`/tmp`**, **`/var`** | User directories, temporary files and changing data such as logs |
+| **`/dev`**, **`/proc`** | Device nodes and a virtual view of kernel and process state |
+
+For a graphical session, the **display manager** handles sign-in. Under X, the **X server** handles display and input while a window manager arranges windows. A **Wayland compositor** combines display and window management.
+
+**Redistribution check.** You plan to ship a modified utility in an appliance. Free software and open source licenses grant rights to inspect, modify and share code. Copyleft licenses impose conditions on redistribution, such as providing corresponding source. A proprietary license might prohibit redistribution entirely. *Check the exact license before shipping, even for a free download.*
+
 ## File and Directory Management
 
 The shell is where you spend most of your time. Learn these commands until they are muscle memory.
@@ -98,6 +116,30 @@ The shell expands wildcards before the command runs:
 - `[a-c]` matches a range, so `report[1-3].csv` matches three files
 - `{a,b}` brace expansion, so `cp file.{txt,bak}` copies to two names
 
+## Read a shell session (1.5)
+
+A report succeeds at your prompt but fails in a scheduled job. Compare **`USER`**, **`HOME`**, the working directory and **`PATH`** first. **`SHELL`** usually records the login shell. **`PS1`** sets the interactive prompt and **`DISPLAY`** identifies an X display.
+
+An **absolute path** starts at `/`. Bash expands a leading unquoted `~` to your home directory. Relative paths start at the current directory (`.`), with `..` for its parent. **`cd -`** returns to the previous directory.
+
+A Bash login shell checks **`.bash_profile`**, **`.bash_login`** and **`.profile`** in order and reads the first readable file. Interactive non-login Bash normally reads **`.bashrc`**. *Give scheduled jobs explicit paths and environment settings.*
+
+| Input or output | Effect |
+|---|---|
+| **`<`**, **`<<`**, **`<<<`** | Supply standard input from a file, a here document or a Bash here string |
+| **`>`**, **`>>`** | Replace or append standard output in a file |
+| **`2>`** | Redirect standard error separately |
+| **`\|`**, **`tee`** | Pipe standard output onward or copy the stream to a file and standard output |
+
+**Report check.** You need the ten most frequent status codes in a plain, delimiter-separated log. Select the field with **`cut`** or **`awk`**, sort the codes, count adjacent duplicates with **`uniq -c`**, sort the counts numerically in descending order and take the first ten with **`head`**. Without the first sort, separated copies of one code produce separate counts.
+
+- **`cat`**, **`less`** and **`more`** display files continuously or one screen at a time. **`tail`** shows the end.
+- **`grep`** selects lines, **`sed`** edits a stream and **`tr`** translates characters.
+- **`wc -l`** counts newline characters. **`bc`** evaluates arithmetic. **`printf`** formats output more precisely than **`echo`**.
+- **`xargs`** builds argument lists from input. Use null-delimited records for arbitrary filenames.
+- **`history`** lists prior commands. With Bash history expansion active, **`!!`** recalls the previous command and **`!`** starts a history reference. Review before repeating.
+- **`alias`** names a shortcut. **`source`** executes a trusted file in the current shell. Use **`uname`** for kernel identification and **`vi`**, **`vim`** or **`nano`** for text edits.
+
 ## Storage, Partitions, and Filesystems
 
 You prepare a new disk in three steps: partition it, put a filesystem on it, then mount it.
@@ -160,6 +202,24 @@ sudo xfs_growfs /srv/web          # XFS grows in place
 
 Check LVM status with **pvs**, **vgs**, and **lvs**. *XFS only grows, never shrinks, so plan sizes before you commit.*
 
+### Find the missing capacity (1.3)
+
+A virtual disk grew by 20 GiB, but the application sees no extra space. **Compare sizes in order** before changing a layer.
+
+| Layer | Evidence and decision |
+|---|---|
+| **Partition** | Compare disk and partition sizes. `growpart` needs adjacent free space. |
+| **Physical volume** | `pvscan` finds volumes and `pvdisplay` reports details. `pvresize` accounts for a changed backing size. |
+| **Volume group** | `vgscan` and `vgdisplay` identify groups and free extents. `vgextend` adds a physical volume. |
+| **Logical volume** | `lvdisplay` shows allocation. `lvresize` supports size changes in either direction, so verify the intended increase. |
+| **Filesystem** | Compare mounted capacity with the logical volume. Select the growth tool for the actual format. |
+
+*If the logical volume already grew but the filesystem stayed small, stop allocating extents and check the filesystem step.*
+
+**Migration** uses different operations. **`pvmove`** relocates allocated extents. **`lvchange`** and **`vgchange`** control properties such as activation. **`vgexport`** and **`vgimport`** support moving an inactive group between systems. Removal tools **`lvremove`**, **`vgremove`** and **`pvremove`** destroy storage objects or metadata. Keep them out of a growth plan.
+
+**Filesystem choice** affects recovery. Btrfs supports copy-on-write snapshots. A tmpfs mount holds temporary data in virtual memory and loses contents on unmount. For software RAID, compare **`/proc/mdstat`** with the expected members. Reserve **`fio`** workload tests for scratch storage. Run filesystem-specific repairs such as **`xfs_repair`** only on a verified, unmounted recovery target with a backup.
+
 ## Mounting and /etc/fstab
 
 **mount** attaches a filesystem to a directory, and **umount** detaches it:
@@ -194,6 +254,20 @@ sudo mount -a    # mount everything in fstab; errors show now, not at boot
 
 **autofs** mounts filesystems on demand and unmounts them after idle time, which suits network shares.
 
+### Check effective mount options
+
+Compare **`/etc/fstab`** with **`/proc/mounts`** in the application’s mount namespace. **`/etc/mtab`** often links to the kernel view. A **remount** changes supported options on an existing mount.
+
+- **`ro`** allows reads only. **`rw`** permits writes subject to permissions.
+- **`nodev`** prevents device interpretation. **`nosuid`** suppresses set-ID privileges. **`noexec`** blocks direct execution from the mount.
+- **`noatime`** suppresses access-time updates, while **`nodiratime`** targets directories.
+
+**Check.** A process with write permission still receives a read-only filesystem error. Compare the active mount flags and kernel errors before changing ownership.
+
+**Missing reports after reboot.** On a systemd host, **`nofail`** lets boot proceed without waiting for an optional mount. If a report job starts first, its files might land in the local directory beneath the mount. Verify the mounted source and the job’s dependency on the share before a rerun. For an SMB share served by **Samba**, compare the server and share name with the expected destination.
+
+*Separate a missing network mount from local filesystem damage.* **`fsck`** selects a filesystem-specific checker for local storage. A failed connection to a file server calls for a network and access check instead.
+
 ## Disk Quotas
 
 Quotas limit how much storage a user or group consumes. Enable the `usrquota` or `grpquota` mount option, then:
@@ -227,6 +301,24 @@ ss -tulpn        # TCP/UDP listening ports with process names
 ```
 
 *Edit connections through nmcli or nmtui, since NetworkManager overwrites hand-edited interface files on many distributions.*
+
+### Verify a network change (1.4)
+
+The XK0-006 outline lists `nmconnect` under NetworkManager. For profile checks, use the commands in the NetworkManager manual. `nmcli connection show` lists profiles held in memory or on disk. `nmcli connection show --active` limits the result to active profiles. If `lab-secondary` appears in the first list only, its presence gives no evidence of use by the interface. Use `nmcli device status` and `ip route` to check the interface and routing state. [NetworkManager manual](https://networkmanager.dev/docs/api/latest/nmcli.html)
+
+On a **Netplan** host, inspect the YAML under **`/etc/netplan`** and identify the renderer. Compare **`netplan status`** with the desired address and route. **`netplan apply`** activates the configuration. **`netplan try`** requests confirmation and attempts rollback on timeout. *Keep console access and verify both live and saved settings after a failed trial.*
+
+| Question | Evidence to compare |
+|---|---|
+| **Is the link usable?** | `ip link` and `ethtool` report interface state and negotiation. Compare `ip address` with the expected subnet and `arp` with the IPv4 neighbor mapping. |
+| **Which name wins?** | `hostname` identifies the local name. Check `/etc/nsswitch.conf` for lookup order. Compare local mappings with DNS answers from `dig` or `nslookup`. |
+| **Where does delay begin?** | Compare IPv4 and IPv6 echo results, route selection and hop reports from `tracepath`, `traceroute` or `mtr`. |
+| **Which service works?** | A TCP connection from `nc` tests a transport endpoint. An HTTP response from `curl` also tests application behavior. |
+| **What does the traffic show?** | Compare an approved lab capture from `tcpdump` with throughput measured between controlled `iperf3` endpoints. A prior Nmap inventory records the service view from a particular vantage point. |
+
+**Check.** A local application reaches the old address while DNS returns the new one. Check whether a local hosts entry takes precedence before changing DNS again.
+
+**Dual-stack check.** In an approved lab, compare **`ping -4`** and **`ping -6`** results for the same dual-stack host. Modern iputils combines the older **`ping6`** function into **`ping`**. If only IPv6 echo fails, check the IPv6 address and route, then compare the application result before declaring an outage.
 
 ## Process and Service Management
 
@@ -406,6 +498,68 @@ sudo update-grub                          # Debian/Ubuntu wrapper
 *Never hand-edit the generated grub.cfg, since the next regeneration overwrites it. Change /etc/default/grub instead.*
 
 For recovery, you append `systemd.unit=rescue.target` or `single` to the kernel line in the GRUB menu to reach a minimal shell.
+
+## Trace a boot and storage failure across host and guest (1.1–1.3, 1.7)
+
+Start with the platform and device inventory. Identify whether the host uses x86-64, AArch64, or RISC-V, and distinguish a hardware device from its loaded kernel module and user-space driver. Check PCI, USB, block-device, and kernel logs before changing configuration. Names and support differ by architecture and distribution.
+
+For a degraded software RAID array, record the member devices, array state, recent logs, and backup status before repair. With `mdadm`, inspect the array and recovery state first. Replace or re-add a member only after confirming the correct device and following the documented recovery procedure. A degraded array is not a backup.
+
+For virtualization, map KVM (kernel support), QEMU (machine emulator), and VirtIO (paravirtual device interface) to the host and guest. Check whether a missing guest disk or network device needs a VirtIO driver, and keep the original virtual disk and snapshot state recoverable before changing drivers. Compare NAT for outbound connectivity, bridged networking for direct LAN presence, and an isolated network for contained testing. Do not select bridged mode for an exercise that requires isolation.
+
+For network mounts, NFS is common for Unix-like systems and SMB is common for Windows file sharing, though both have broader platform support. Confirm protocol version, server identity, authentication, permissions, encryption, and mount options. A reachable share does not establish that the user or service has appropriate access.
+
+## Identify a missing device (1.2)
+
+A guest sees its processor but lacks an expected accelerator. **Identify the hardware first** and compare the guest inventory with the host assignment.
+
+| Evidence | Tools |
+|---|---|
+| **Processor and memory** | `lscpu` and `lsmem` report CPU and memory layout |
+| **Device inventory** | `lshw` summarizes hardware, `lspci` lists PCI devices and `lsusb` lists USB devices |
+| **Firmware and health** | `dmidecode` reads firmware tables, `ipmitool` queries supported management controllers and `lm_sensors` reports exposed sensors |
+| **Driver or workload** | `dmesg` shows kernel messages and `nvtop` reports activity on supported GPUs |
+
+**`depmod`** builds module dependency information for **`modprobe`**. **`insmod`** inserts a specific module file and **`rmmod`** removes a loaded module. Embedded systems often build drivers directly into the kernel. A missing entry in **`lsmod`** alone proves little.
+
+*If a storage controller appears after startup but fails during boot, check the early boot image for the matching driver.* **`dracut`** and **`mkinitrd`** build such images on distributions supplying those tools.
+
+## Prove a restore (1.6)
+
+Choose a **recovery method** based on the source.
+
+| Need | Tool choice |
+|---|---|
+| **Bundle a tree** | `tar` archives paths. `cpio` accepts a list of paths in copy-out mode. |
+| **Handle compression** | gzip, bzip2 and xz compress streams. 7-Zip handles archives and `unzip` extracts ZIP files. |
+| **Inspect compressed logs** | `zcat` streams gzip data, `zgrep` searches and `zless` pages through output. |
+| **Copy files or blocks** | `rsync` synchronizes file trees. `dd` copies blocks. `ddrescue` tracks recovery progress with a mapfile when reads fail. |
+
+**Restore exercise.** In your private lab directory, create a small tree with a hidden file, a nested file and a symbolic link. Archive the tree by its relative name. List the archive, check every path and extract into a separate empty directory.
+
+**Compare the results.** Check regular files with **`diff`**, link targets with **`readlink`** and modes with **`stat`**.
+
+*Omit the hidden file from a second test archive.* Restore into another empty directory. Your comparison should report a missing name even if extraction succeeded. Retain the source until a fresh restore passes all three checks.
+
+## Plan a VM move (1.7)
+
+A **bare-metal** installation uses hardware directly. A virtual machine receives assigned CPUs, RAM, storage and network interfaces. **Nested virtualization** exposes virtualization support inside a guest. **libvirt** manages guests through interfaces such as **`virsh`** and the graphical **virt-manager**.
+
+1. **Inventory** the running, paused or shut-off guest. Compare image format, virtual size, allocated space and backing files with destination support.
+2. **Choose the operation.** Clone a clean template for an independent instance, migrate an existing guest to another host or snapshot a recovery point. Conversion changes image format. Resizing changes disk capacity.
+3. **Check connectivity.** A routed network needs a return route to the guest subnet. In libvirt open mode, the administrator supplies forwarding firewall policy. Host-only networking still permits host contact.
+
+*For a clone intended to stay offline, check every virtual adapter before first boot.* Verify the original guest, independent disk storage and distinct guest identity before connecting a clone.
+
+## Distinguish the Desktop Session, Driver and Boot Paths (1.1 and 1.2)
+
+A display manager starts or offers a graphical login. A window manager controls window placement and focus within a session. X and Wayland manage interaction with the display through different architectures. For a graphical-only failure, confirm whether the login screen, session startup or individual window activity is affected before changing boot settings.
+
+An application distributed with a Linux image needs a license review. Compare proprietary redistribution restrictions with the applicable open-source terms. Copyleft obligations depend on the license and how the software is distributed. Record the approved image contents, source and license notices rather than assuming an entire distribution has a single license.
+
+For a GPU workload, compare the architecture and device listed by the kernel with the driver required by the guest and the runtime that uses it. A device visible on PCI but unavailable to the application needs a separate driver or runtime check. A missing virtual device needs a host assignment check first.
+
+**Rendering example.** A video job finishes slowly while the assigned GPU stays idle. Compare the encoder selected in the job log with the hardware acceleration modes supported by the device. A software encoder explains high CPU use even when the guest sees a working GPU.
 
 ## Next Steps
 

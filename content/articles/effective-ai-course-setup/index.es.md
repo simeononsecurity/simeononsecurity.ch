@@ -123,6 +123,8 @@ git status --short
 
 **Comprueba el uso compartido antes de cargar archivos.** Los miembros del proyecto podrían tener acceso a los archivos. Sigue la política de tu organización para el trabajo real. El curso usa datos ficticios, así que el laboratorio no requiere una aprobación especial.
 
+**Comprueba qué copia abriste.** Al ejecutar el programa desde dos carpetas distintas, en ambos casos podrías ver `Total tasks: 4`. Compara la carpeta abierta en el editor con el directorio de trabajo de la terminal. Después de restablecer el entorno, abre la carpeta nueva en ambos sitios. De lo contrario, corres el riesgo de editar una copia y probar la otra.
+
 ## Practica y comprueba
 
 **Tu resultado:** anota la ruta elegida, los cinco campos de preflight, el total del informe, el resultado de las pruebas y el método de reinicio. Usa una copia nueva para confirmar que sabes restablecer el laboratorio.

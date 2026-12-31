@@ -216,6 +216,8 @@ Revisore: amministratore o revisore indipendente delle autorizzazioni
 
 **Verifica deliberatamente i percorsi alternativi.** Nella vista workflow dell’ambiente di test controlla ogni percorso verso Approvato e Completato. Una transizione nominata e limitata non basta se un’altra via disponibile salta lo stesso controllo. Registra i percorsi ispezionati e l’utente usato, invece di dichiarare una copertura completa dopo un solo clic.
 
+**Escludi un riferimento errato.** Se l’utente escluso vede un avviso di pagina inesistente, chiedi al proprietario autorizzato di aprire lo stesso ID di pagina in una sessione separata. Confronta l’ID con la mappa delle autorità. Se entrambi gli account falliscono, risolvi il problema di posizione o disponibilità prima di valutare il limite di accesso.
+
 ## Diagnostica gli accessi imprevisti
 
 **Parti dall’identità effettiva.** Verifica che la sessione del browser appartenga al ruolo di test previsto. Poi controlla appartenenza ai gruppi, autorizzazioni dello spazio, accesso alle pagine e associazione del workflow con gli strumenti amministrativi del prodotto. Non modificare più controlli insieme, perché così il diniego perde valore diagnostico.

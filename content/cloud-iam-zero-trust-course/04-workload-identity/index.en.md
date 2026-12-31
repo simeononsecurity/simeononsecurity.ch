@@ -41,6 +41,18 @@ For a CI workflow, bind trust to:
 
 Avoid a wildcard subject covering every repository or branch. Review pull-request contexts separately from protected deployment environments.
 
+### Separate two failure points
+
+Use the payroll reader to predict three outcomes. Keep the token issuer and audience fixed and assume the workflow meets all other requirements.
+
+| Workflow and request | Expected exchange | Expected resource decision |
+|---|---|---|
+| **Approved production subject**, read report input | Success | Allow |
+| **Same subject**, change policy | Success | Deny |
+| **Unapproved subject**, read report input | Reject | No resource request with a new session |
+
+If the third run logs a successful read, compare the session identifier with earlier runs. A reused session and an overly broad trust rule call for different fixes. Preserve the exchange outcome and session timestamps without copying the token.
+
 ## Protect Service Accounts
 
 Google Cloud guidance warns against automatic broad grants, service account keys, privileged impersonation paths, and project-wide service account access. The same review logic applies across providers.

@@ -1,6 +1,7 @@
 ---
 title: "ISC2 CISSP: Security Operations"
 date: 2025-01-01
+lastmod: 2026-12-30
 toc: true
 draft: false
 description: "Master Security Operations for the ISC2 CISSP exam. Learn investigations, logging and monitoring, configuration management, incident management, recovery, disaster recovery, and physical security."
@@ -40,6 +41,12 @@ Investigation types differ by their standard of proof:
 | **Criminal** | Beyond a reasonable doubt | Prosecution by the state |
 | **Regulatory** | Varies by regulator | Compliance enforcement |
 
+### Validate the timeline (7.1)
+
+A phone and a workstation show different times for one file transfer. Preserve the **original timestamps**, time zones and known clock offsets. Use a validated forensic viewer on a working copy and compare the file identifier with the application audit record and network event. Record the tool version, settings and any missing sources.
+
+*Matching timestamps alone do not identify the person responsible.* Separate **observations** from inferences in your investigation report and document any uncertainty about event order.
+
 ## Logging and Monitoring
 
 You watch systems continuously so you detect threats before they cause harm.
@@ -59,6 +66,12 @@ ss -tunp | grep ESTAB
 ```
 
 You connect monitoring back to the testing in [Security Assessment and Testing](/cissp/security-assessment-and-testing/), where log reviews confirm your monitoring captures what you need.
+
+### Tune a noisy alert (7.2 and 7.7)
+
+A **machine learning** model flags the payroll batch as unusual outbound traffic. Compare the job identity, destination, timing and volume with the approved schedule. A next-generation firewall with application visibility helps distinguish the payroll service from unrelated traffic on the same connection type.
+
+Limit any **alert exception** to the verified activity and give the exception an expiry date. Replay approved sample records through a test copy of the rule. *Expect fewer routine alerts while an unexpected destination still triggers review.* Retain the source logs under the applicable schedule.
 
 ## Configuration Management
 
@@ -104,6 +117,15 @@ You operate layered defenses that detect and block threats.
 - **Anti-malware** blocks known and behavior-based threats on endpoints.
 - **AI-based tools** detect novel threats by learning normal behavior, a fast-moving area covered in [the state of AI in cybersecurity](/articles/state-of-ai-cybersecurity-2026/).
 
+## Authorize an emergency patch without losing evidence
+
+An incident affects a records service during a holiday. A vendor supplies a fix and the service owner requests immediate restoration. *Which decisions need separate evidence?*
+
+1. **Protect the records (7.5).** Restrict access to evidence copies, record media transfers and protect files in storage and transit. Coordinate collection with the incident lead so urgent safety actions proceed.
+2. **Prioritize the fix (7.8).** Confirm the affected build, exposure, business impact and available compensating controls. If a patch risks an outage, document a temporary restriction with an owner and expiry.
+3. **Control the change (7.9).** Use the emergency approval path. Capture the previous configuration, pilot the fix and define the rollback trigger before rollout. Record any deviation from normal review.
+4. **Verify recovery (7.10 to 7.13).** Check the installed version, repeat the control check and reconcile a sample transaction with the process owner. Compare elapsed time and the restored data point with the recovery objectives. Schedule a follow-up exercise if the incident left the alternate site untested.
+
 ## Recovery, Disaster Recovery, and Continuity
 
 You plan for failure so the business survives it. Two metrics drive every recovery decision:
@@ -132,9 +154,42 @@ You test **Business Continuity (BC)** plans with increasing realism:
 5. **Parallel** test running the backup site alongside production
 6. **Full interruption** that fails over completely, the most thorough and most disruptive
 
+### Size the alternate site (7.10 through 7.13)
+
+Two sites each process **600 orders per hour** at peak. One surviving site supports 900. With demand unchanged, the backlog grows by 300 orders per hour. A cloud backup supplies records, while a **capacity agreement** specifies how much extra processing power the provider reserves and how soon staff receive access.
+
+*If extra capacity arrives after two hours, how many orders await processing?* The queue holds **600 orders**. Restoring capacity to 1,200 per hour only keeps pace with new demand. At 1,500 per hour, staff clear the backlog in two more hours, assuming steady arrivals and no other bottlenecks.
+
+During a **parallel exercise**, have the recovery lead verify capacity with synthetic orders while operations staff rehearse manual intake and reconciliation. Record the decision to activate the plan, update stakeholders and check notification duties with counsel. Assign an owner to revise the plan and train staff before the next exercise.
+
+**Disaster recovery (7.11)** restores the order service. **Business continuity (7.13)** keeps orders moving during the outage. Before returning to normal operations, reconcile manual orders against restored records, resolve duplicates and obtain business approval to end manual intake.
+
 ## Physical Security and Personnel Safety
 
 You protect facilities and people because *human life always takes priority over assets*. You use access controls, cameras, lighting, and guards, and you plan for evacuation and safety. You also watch for **insider threats**, using behavior analytics and separation of duties to catch malicious or careless employees.
+
+## Include traveler safety and identity abuse in response plans (7.15)
+
+Travel guidance should include a trusted contact path, emergency numbers, device loss reporting, and a way to request help without exposing a traveler to additional risk. Duress procedures need a discreet signal and a clear response owner. For MFA fatigue, deny unexpected prompts, report the event, revoke exposed sessions when appropriate, and verify any credential or factor reset through a trusted channel. Do not approve a prompt to quiet repeated requests.
+
+## Separate backup copies from alternate processing capacity (7.10 and 7.12)
+
+Onsite and offsite copies protect recoverable data. An alternate processing site supplies facilities or systems for continued operations. One does not automatically provide the other. Record copy location, isolation, recovery time, transfer method, and restore test evidence separately from alternate-site readiness.
+
+Name an accountable owner to report each test's status, evidence, exceptions, and remediation date. A scheduled test that lacks a result or owner is not a completed continuity test.
+
+## Coordinate a service outage (7.1, 7.2, 7.4, 7.5, 7.7 and 7.10 through 7.15)
+
+1. **Preserve evidence.** Correlate a mobile device alert, workstation record and network log by time zone and event identifier. Document collection authority and custody. Encrypt evidence in transit and at rest, restrict access to the media and log each handoff.
+2. **Check detection quality.** Ask the managed security provider which events its service-level agreement covers. Use threat hunting to check whether similar events preceded the alert. Compare an AI-generated alert with primary records before changing intrusion detection and prevention thresholds. An isolated network of decoys, or honeynet, supplies another observation point.
+3. **Choose a recovery design.** High availability aims to minimize downtime. Fault tolerance sustains service through a specified failure. Quality of service (QoS) prioritizes critical traffic during congestion. Verify standby capacity against peak demand and agree on a manual fallback with business owners.
+4. **Plan communications.** During a tabletop exercise, assign a spokesperson, an alternate contact method and a decision owner for required notifications. Check perimeter entry and internal room access separately. Include social media disclosure risks in staff training and record follow-up actions after the exercise.
+
+### Choose where to enforce a rule (7.7)
+
+An **allowlist** permits approved entries and rejects other entries by default. A **denylist** blocks named entries and leaves unlisted entries subject to the remaining policy. For a kiosk with three approved applications, an allowlist also stops an unfamiliar fourth application. Plan an approval path for software updates.
+
+A **web application firewall (WAF)** inspects HTTP requests where application content is visible. A network firewall might permit HTTPS to a server while the WAF rejects an unexpected request method. The application still needs to check whether the signed-in user owns the requested record.
 
 ## Next Steps
 

@@ -252,6 +252,8 @@ Decisão: comprovado apenas para o fluxo sintético GitHub-first
 
 Substitua cada referência ilustrativa por um artefato observado da sandbox. Repita o pacote completo para a trilha Mixed com suas próprias versões de fontes e revisões. O revisor deve rejeitar uma aprovação GitHub copiada no pacote Mixed.
 
+**Avalie uma observação ausente.** Suponha que haja evidências para os oito casos da trilha que começa pelo GitHub e sete da mista. No oitavo, o colaborador viu um erro, mas ninguém conferiu a versão resultante da página. Deixe a trilha mista incompleta. Peça ao observador para localizar a tentativa no histórico ou repetir o caso a partir de uma base revisada.
+
 ## Escreva uma decisão limitada
 
 **Uma boa decisão final nomeia o próximo piloto**, não uma implantação sem limites. Por exemplo, escolha outra configuração de exportação sintética com as mesmas funções e rota de consulta direta, deixando dados reais e publicação automatizada fora do escopo.

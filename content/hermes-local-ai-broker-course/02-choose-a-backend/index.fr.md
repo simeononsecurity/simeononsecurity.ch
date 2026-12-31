@@ -159,6 +159,12 @@ Ne refaites pas les budgets complets ici. Les guides matériels font déjà l'ar
 - [Guide des modèles, GPU et contexte pour l'IA locale](/articles/local-ai-model-gpu-context-guide/) pour faire correspondre la taille du modèle à la carte et au contexte.
 - [Cours de serveur IA local sécurisé](/local-ai-secure-server-course-start/) pour la construction de bout en bout.
 
+### Calcule l’espace restant
+
+Dans l’exemple de **11,8 GB**, divise 11,8 milliards d’octets par 1 073 741 824 pour obtenir environ **10,99 GiB**. Si tu charges tous ces octets sur un appareil de 16 GiB, il reste environ **5,01 GiB** avant les autres allocations. Si l’affichage et les autres tâches occupent déjà 2 GiB, il reste environ **3,01 GiB** pour le contexte, les tampons d’exécution et la marge de sécurité.
+
+Compare le pic de consommation pendant la requête la plus longue que tu prévois avec la capacité disponible. Une courte réponse de chat ne valide pas cette requête longue.
+
 ## Strata et le cas du modèle surdimensionné
 
 **Strata existe pour une seule tâche : exécuter un modèle bien plus gros que le GPU.** Le [projet Strata](https://github.com/Niko1221/Strata) exécute Qwen3.8-Flash-Next, un modèle à mélange d'experts de 125 milliards de paramètres, sur un PC de jeu en gardant les experts fréquemment utilisés sur la carte et l'ensemble complet des experts en mémoire système. Le projet est sous licence MIT et construit sur llama.cpp et ggml.

@@ -154,6 +154,10 @@ Crypto (si détenu) :
   Échange vérifié reliant l'identité : oui / non / s.o.
 ```
 
+## Comparer une alerte au relevé de compte
+
+Profitez de votre prochain achat prévu pour **tester les alertes**. Un restaurant demande une autorisation pour le prix du repas, puis débite le total avec le pourboire. Comparez le nom du commerçant, la date et le montant final avec le reçu. Notez si la première opération figure encore en attente. Signalez immédiatement toute opération inconnue via le canal officiel de lutte contre la fraude de l’émetteur de votre carte, même si le débit est en attente.
+
 ## Pratiquer et vérifier
 
 Les gels de crédit américains s'appliquent aux systèmes américains de rapports de consommateurs. Les lecteurs d'ailleurs doivent utiliser le processus du régulateur national ou du bureau de leur juridiction.

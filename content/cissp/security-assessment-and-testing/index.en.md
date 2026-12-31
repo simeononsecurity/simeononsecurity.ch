@@ -1,6 +1,7 @@
 ---
 title: "ISC2 CISSP: Security Assessment and Testing"
 date: 2025-01-01
+lastmod: 2026-12-30
 toc: true
 draft: false
 description: "Master Security Assessment and Testing for the ISC2 CISSP exam. Learn assessment strategies, security control testing, collecting process data, and conducting security audits."
@@ -28,6 +29,12 @@ You design a strategy before you test so the work is repeatable and defensible.
 | **Audit** | Independent party | Provide objective assurance to stakeholders |
 
 You design strategies to match the organization's risk, compliance needs, and the data states you protect. Map every test back to a control and every control back to a risk from [Security and Risk Management](/cissp/security-and-risk-management/).
+
+### Validate the audit plan (6.1 and 6.5)
+
+A contract requires **independent evidence** of quarterly access reviews. Internal staff supply account inventories and approvals. An external auditor tests the records against the contract. For a hosted service, inspect the third-party assurance report for the correct service, control, period and customer obligations.
+
+*The report ends in June. Does the evidence support a September review?* Request **evidence for the missing period** or record the scope limitation. Pilot the test on one account before sampling further. If the report omits account identifiers, arrange a reliable way to match approvals to accounts.
 
 ## Security Control Testing
 
@@ -63,6 +70,8 @@ You also apply specialized tests:
 - **Breach and attack simulation (BAS)** continuously runs automated attacks to validate defenses around the clock.
 
 For deeper, hands-on practice with these techniques, the [PenTest+ engagement management module](/pentest-plus/engagement-management/) walks through a full professional test.
+
+**Compliance checks (6.2)** compare evidence with a specific requirement. If policy requires approval before activation, compare both timestamps. Approval on Tuesday for an account enabled on Monday fails the sequence requirement even when both events fall within the review period.
 
 ## Collecting Security Process Data
 
@@ -103,6 +112,26 @@ Audits provide independent assurance and come in three forms.
 | **Third-party** | A party assessing a vendor | Validate a supplier's controls, such as a SOC 2 report |
 
 You use third-party audits to manage supply chain risk, confirming a vendor's controls before you trust them with your data.
+
+## Interpret a control sample
+
+A quarterly review covers **120 accounts**. The auditor samples 30 and finds three missing approvals. *Report three exceptions in the sample and explain how you chose the accounts.*
+
+- **Coverage (6.1 and 6.2).** If all 30 came from headquarters, the sample says little about contractors at other sites. Add a separate contractor sample. Compare the user interface and API against the same approval rule.
+- **Measurement (6.3).** The sample exception rate is 10%. A performance indicator tracks the proportion reviewed on time. A risk indicator tracks privileged accounts still active without approval. Either measure might describe current conditions.
+- **Follow-up (6.4 and 6.5).** Record the criterion, evidence, impact and owner. Have a reviewer independent of the control operator inspect the corrected records and repeat the check on a later period. Distinguish a customer review of a supplier from an independent third-party assurance engagement.
+
+## Assign audit evidence owners across hybrid systems (6.1 and 6.5)
+
+For each audit control, record where evidence lives, who owns it, how it is produced, and when it is retained or refreshed. A hybrid control might span an on-premises identity provider, cloud workload, managed endpoint, and SaaS audit log. Assign an evidence owner to each part and a control owner to reconcile the whole requirement.
+
+## Evaluate a recovery assurance claim (6.2 through 6.4)
+
+A team reports 12 successful backup jobs. Only nine have documented restores. **Restore evidence covers 9 of 12 jobs, or 75%.** The other three have unknown restore outcomes. Keep missing evidence separate from failed restores.
+
+Use a synthetic transaction with fictional records to measure service recovery against an agreed benchmark. Check the user interface, application programming interface (API) and network path separately. If the backup site answers network requests but the transaction fails, report which business function still lacks recovery evidence.
+
+Reconcile technical logs with management approvals, staff training records and the business continuity exercise report. Assign a remediation owner and retest date. For an accepted exception, record the approving authority, expiry and interim control.
 
 ## Next Steps
 

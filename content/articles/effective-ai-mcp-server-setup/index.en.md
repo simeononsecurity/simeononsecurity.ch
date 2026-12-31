@@ -91,6 +91,8 @@ codex mcp list
 
 **For a browser-only route,** read the [official AGENTS.md page](https://learn.chatgpt.com/docs/agent-configuration/agents-md) and fill the same verification record. Mark tool discovery and execution “not run.” This route teaches source checking but does not establish MCP operation.
 
+**Separate a useful answer from a successful read.** Suppose a search returns the correct page title, then opening the page times out. Record the search as successful and the page read as incomplete. A browser visit supplies evidence for the source check. Keep the failed tool read visible in your record.
+
 ## Practice and Check
 
 **Your artifact:** a five-row connection record with the server name, tool name, source URL, observed result, and removal evidence. Keep screenshots or logs free of tokens and account identifiers.

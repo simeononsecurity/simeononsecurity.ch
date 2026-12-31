@@ -600,5 +600,54 @@ Apply one fault at a time without reading the repair steps below. Save each faul
 The official N10-009 objectives list five domains: Networking Concepts at 23%, Network Implementation at 20%, Network Operations at 19%, Network Security at 14%, and Network Troubleshooting at 24%. Check the issuing organization's document before booking an exam.
 
 - [CompTIA Network+ N10-009 exam objectives](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [CompTIA Network+ N10-009 objectives, version 6.0 PDF](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 - [IPv6 documentation prefix, RFC 3849](https://www.rfc-editor.org/rfc/rfc3849)
 
+## Numbered N10-009 objective coverage
+
+Use this crosswalk with the version 6.0 PDF in Current Exam Scope. Each link points to a lesson for the numbered topic. Use the PDF for the specific subtopics and record which examples remain outside the simulator's scope.
+
+| Objective | Lesson and coverage |
+|---|---|
+| 1.1 OSI reference model | [Networking Fundamentals](/network-plus/networking-fundamentals-osi-model-topologies-network-types/) |
+| 1.2 Appliances, applications, and functions | [Network Devices](https://simeononsecurity.com/network-plus/introduction-to-networking-devices-roles-features-comparison/), [Network Services](/network-plus/network-services-connectivity-options-architecture/), and [QoS](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/) |
+| 1.3 Cloud concepts and connectivity | [Cloud Networking](https://simeononsecurity.com/network-plus/cloud-computing-infrastructure-concepts/) and [Network Services](/network-plus/network-services-connectivity-options-architecture/) |
+| 1.4 Ports, protocols, services, and traffic types | [Ports and Protocols](https://simeononsecurity.com/network-plus/mastering-network-ports-protocols-guide-secure-communication-networking/) |
+| 1.5 Transmission media and transceivers | [Cables and Addressing](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/) and [Cable Troubleshooting](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/) |
+| 1.6 Topologies, architectures, and network types | [Networking Fundamentals](/network-plus/networking-fundamentals-osi-model-topologies-network-types/) and [Network Services](/network-plus/network-services-connectivity-options-architecture/) |
+| 1.7 IPv4 network addressing | [Cables and Addressing](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/) |
+| 1.8 Modern network environments | [Cloud Networking](https://simeononsecurity.com/network-plus/cloud-computing-infrastructure-concepts/), [Network Services](/network-plus/network-services-connectivity-options-architecture/), and [Network Hardening](https://simeononsecurity.com/network-plus/network-plus-course-network-hardening-techniques/) |
+| 2.1 Routing technologies | [Routing](/network-plus/routing-technologies-concepts/) |
+| 2.2 Switching technologies and features | [Switching and VLANs](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/) |
+| 2.3 Wireless devices and technologies | [Wireless Standards](/network-plus/network-plus-course-wireless-standards-technologies/) and [Wireless Security](/network-plus/network-plus-course-wireless-security-iot-access/) |
+| 2.4 Physical installations | [Facilities Monitoring](https://simeononsecurity.com/network-plus/environmental-factors-sensors-network-monitoring/) and [Physical Security](https://simeononsecurity.com/network-plus/network-plus-course-importance-of-physical-security/) |
+| 3.1 Organizational processes and procedures | [Plans and Procedures](https://simeononsecurity.com/network-plus/network-plus-course-plans-procedures-policies/), [Documentation](https://simeononsecurity.com/network-plus/network-plus-course-documentation-policies-network-management/), and [Firmware and Patching](https://simeononsecurity.com/network-plus/network-plus-course-firmware-and-patch-management/) |
+| 3.2 Network monitoring technologies | [Performance Monitoring](https://simeononsecurity.com/network-plus/network-plus-course-performance-monitoring-management/), [Network Logs](https://simeononsecurity.com/network-plus/network-plus-course-understanding-importance-network-logs-logging/), and [Network Tools](/network-plus/network-plus-course-network-software-tools-commands/) |
+| 3.3 Disaster recovery concepts | [High Availability](https://simeononsecurity.com/network-plus/network-availability-resilience-enhancement/) and [Backup and Restore](https://simeononsecurity.com/network-plus/network-plus-course-backup-restore-network-stability-resilience/) |
+| 3.4 IPv4 and IPv6 network services | [Network Services](/network-plus/network-services-connectivity-options-architecture/), [ARP and NDP](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/), and [Cables and Addressing](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/) |
+| 3.5 Network access and management methods | [Network Hardening](https://simeononsecurity.com/network-plus/network-plus-course-network-hardening-techniques/), [Wireless Security](/network-plus/network-plus-course-wireless-security-iot-access/), and [Network Tools](/network-plus/network-plus-course-network-software-tools-commands/) |
+| 4.1 Basic network security concepts | [Network Hardening](https://simeononsecurity.com/network-plus/network-plus-course-network-hardening-techniques/) and [Physical Security](https://simeononsecurity.com/network-plus/network-plus-course-importance-of-physical-security/) |
+| 4.2 Network attacks and impact | [Wireless Security](/network-plus/network-plus-course-wireless-security-iot-access/), [Network Hardening](https://simeononsecurity.com/network-plus/network-plus-course-network-hardening-techniques/), and [General Network Troubleshooting](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-general-networking-issues/) |
+| 4.3 Network security features and defenses | [Network Hardening](https://simeononsecurity.com/network-plus/network-plus-course-network-hardening-techniques/), [Patch and Firmware Management](https://simeononsecurity.com/network-plus/network-plus-course-firmware-and-patch-management/), and [Wireless Security](/network-plus/network-plus-course-wireless-security-iot-access/) |
+| 5.1 Troubleshooting methodology | [Troubleshooting Methodology](/network-plus/network-troubleshooting-methodology/) |
+| 5.2 Cabling and physical interface issues | [Cable Troubleshooting](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/) and [Network Tools](/network-plus/network-plus-course-network-software-tools-commands/) |
+| 5.3 Network service issues | [Network Services](/network-plus/network-services-connectivity-options-architecture/) and [General Network Troubleshooting](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-general-networking-issues/) |
+| 5.4 Performance issues | [Performance Monitoring](https://simeononsecurity.com/network-plus/network-plus-course-performance-monitoring-management/) and [General Network Troubleshooting](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-general-networking-issues/) |
+| 5.5 Appropriate tools or protocols | [Network Tools](/network-plus/network-plus-course-network-software-tools-commands/) and [Troubleshooting Methodology](/network-plus/network-troubleshooting-methodology/) |
+
+### Supplemental version 6.0 subtopic mapping
+
+Use these additional lesson links when checking the named bullets in the official version 6.0 document:
+
+| Objective bullet | Lesson evidence |
+|---|---|
+| 3.2 Port mirroring and SNMP versions | [Ethernet Switching](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/) and [Network Hardening](https://simeononsecurity.com/network-plus/network-plus-course-network-hardening-techniques/) |
+| 3.5 Clientless, split-tunnel, and full-tunnel VPNs, jump hosts, and in-band or out-of-band management | [Network Services](/network-plus/network-services-connectivity-options-architecture/) and [Network Tools](/network-plus/network-plus-course-network-software-tools-commands/) |
+| 4.1 Honeypots and data locality | [Detection and Prevention](https://simeononsecurity.com/network-plus/network-plus-course-detection-prevention-methods/) and [Documentation](https://simeononsecurity.com/network-plus/network-plus-course-documentation-policies-network-management/) |
+| 4.2 VLAN hopping, dumpster diving, and shoulder surfing | [Detection and Prevention](https://simeononsecurity.com/network-plus/network-plus-course-detection-prevention-methods/) and [Physical Security](https://simeononsecurity.com/network-plus/network-plus-course-importance-of-physical-security/) |
+| 5.4 Wireless roaming | [Wireless Standards](/network-plus/network-plus-course-wireless-standards-technologies/) |
+| 5.5 Toner and visual fault locator | [Cable Troubleshooting](https://simeononsecurity.com/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/) |
+
+## Practice Test Scope
+
+The linked Network+ bank currently contains 68 questions. The lessons and the objective crosswalk on this page provide broader topic coverage, but the bank alone does not demonstrate coverage of every N10-009 objective. Use the official objectives as the source checklist and record a worked example or troubleshooting decision for every topic you mark as studied.

@@ -60,4 +60,6 @@ If your packet approved the tampered file, rerun `python3 verify_release.py rele
 - [ ] Final decision is `HOLD` until publisher and release evidence is verified
 - [ ] Every discrepancy from this reference has a corrected claim and evidence link
 
+When reconciling the fixture results, keep the artifact digest, source, workflow and builder fields in one row for each release candidate. Give the failing field and observed exit code when the decision is `HOLD`. Keep the unsigned fixture's apparent claims separate from any publisher or system identity you verified.
+
 **Return to the [course outline](/secure-cicd-course-start/)** when your packet matches these decisions.

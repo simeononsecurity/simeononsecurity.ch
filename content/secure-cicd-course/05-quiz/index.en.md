@@ -29,6 +29,10 @@ coverCaption: ""
 9. **SLSA:** Does an attestation alone prove a build meets a SLSA level? A. Yes. B. Only for private repositories. C. Only if the SBOM exists. D. No, review all level requirements.
 10. **Lab:** The tampered file produces a digest mismatch. What should the gate do? A. Publish with a note. B. Recompute the trusted digest from the tampered file. C. Reject and retain evidence. D. Ignore the exit code.
 
+## Check Your Reasoning Before Scoring
+
+For questions **7 through 10**, underline the evidence available in each scenario. Write down one claim a release reviewer still needs to check. Keep these notes beside your original choices. A correct letter paired with an unsupported release claim deserves a second look during review.
+
 ## Review and Continue
 
 **After answering, open the [answer key](/secure-cicd-course/07-quiz-answer-key/).** For every missed question, link the relevant lesson section in your packet and rewrite the rule in your own words. Reanswer without looking at the key. Use the [SLSA build track](https://slsa.dev/spec/v1.2/tracks) and [GitHub's secure use reference](https://docs.github.com/en/actions/reference/security/secure-use) for questions 5 and 9.

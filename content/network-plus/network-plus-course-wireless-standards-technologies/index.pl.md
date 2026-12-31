@@ -91,6 +91,24 @@ Podsumowując, zrozumienie standardów i technologii bezprzewodowych jest niezb�
 
 Pamiętaj, aby być na bieżąco z najnowszymi osiągnięciami i przepisami rządowymi związanymi z technologiami bezprzewodowymi, ponieważ szybko ewoluują. Opanowując te koncepcje, będziesz dobrze przygotowany do skutecznego projektowania, wdrażania i rozwiązywania problemów z sieciami bezprzewodowymi.
 
+- [Aktualne cele egzaminu N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
+## Rozpoznaj sieć bezprzewodową i punkt dostępowy (cel 2.3)
+
+SSID to nazwa sieci widoczna dla klientów. W rozszerzonym zestawie usług wiele punktów dostępowych używa tego samego SSID, a każdy interfejs radiowy ma odrębny BSSID. Niezależne sieci w pobliżu też używają tych samych nazw. Ustal faktyczny punkt dostępowy na podstawie BSSID, kanału i wykazu kontrolera. Zgodność SSID nie dowodzi wspólnego zarządzania.
+
+### Zaplanuj drugie radio i sprawdź przełączenie klienta (cele 2.3 i 5.4)
+
+Zaplanuj na papierze drugi AP dla pracowników. Pozostaw oddzielny AP IoT ze wspólnego laboratorium. W trybie **infrastruktury** klienci łączą się z AP. Sieć **ad hoc** łączy urządzenia bezpośrednio. Sieć **kratowa** używa łączy między węzłami do transportu szkieletowego. Most **punkt-punkt** łączy dwie stałe lokalizacje, często za pomocą anten kierunkowych.
+
+**Autonomiczny AP** przechowuje własną konfigurację. **Lekki AP** pobiera centralne zasady z kontrolera. Na obu pracowniczych AP ustaw ten sam identyfikator rozszerzonego zestawu usług (ESSID) i zgodne zabezpieczenia. Zanotuj osobny BSSID każdego radia.
+
+- **Plan kanałów.** W USA przy szerokości 20 MHz w paśmie 2,4 GHz sprawdź lokalne obciążenie i wybierz spośród rozłącznych kanałów 1, 6 i 11. W fikcyjnym pomiarze 1 jest obciążony mocno, 6 umiarkowanie, a 11 wolny. Zacznij od jednego AP na 11 z szerokością 20 MHz i ponów pomiar. Szersze kanały zajmują więcej widma. Sama siła sygnału nie wskazuje wolnego kanału.
+- **Przepisy.** IEEE 802.11h obejmuje dynamiczny wybór częstotliwości (DFS) i sterowanie mocą nadawania. Na objętych wymogiem kanałach 5 GHz wykrycie radaru wymusza zmianę kanału. Porównaj zdarzenia kanałowe z godzinami rozłączeń.
+- **Sterowanie pasmem.** AP zachęca zgodne urządzenia do przejścia na inne pasmo, np. 5 GHz. Klient decyduje o połączeniu. Zanim uwzględnisz dodatkową pojemność, sprawdź obsługę 6 GHz po obu stronach.
+
+**Przejście między AP.** Laptop zmienia biuro. Sygnał pozostaje silny, zmienia się BSSID i uwierzytelnianie zawodzi. Najpierw porównaj profil zabezpieczeń i dzienniki uwierzytelniania drugiego AP. Gdy logowanie działa, lecz klient traci bramę, porównaj przydziały VLAN. Aby obliczyć stosunek sygnału do szumu (SNR) w dB, odejmij szum w dBm od mocy odebranej w dBm. Dla magazynu wynik wynosi `−74 − (−89) = 15 dB`.
+
 ## Referencje
 
 - [Federal Communications Commission (FCC)](https://www.fcc.gov/)

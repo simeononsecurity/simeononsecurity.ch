@@ -170,6 +170,10 @@ Recovery:
 
 {{< figure src="authentication-factor-tiers-and-recovery-path.webp" alt="Diagram showing account tiers from recovery and finance accounts down to low-value services, with phishing-resistant factors applied to the top tier and recovery paths stored separately from the vault" >}}
 
+## Trace a Lost Phone Through Your Accounts
+
+Suppose your **vault** asks for an email code on a new device. Your email password lives in the vault, and your only signed-in phone is missing. Draw the two arrows on paper. Both paths lead back to a locked account. Find one way into either account from a separate trusted device, such as a registered spare key plus any required password. Keep your working sessions open while you check the route.
+
 ## Practice and Verify
 
 Use a low-value account first. Do not paste a password, recovery code, QR code, or secret key into the record.

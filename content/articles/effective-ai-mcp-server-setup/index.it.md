@@ -90,6 +90,8 @@ codex mcp list
 
 **Per un percorso solo tramite browser,** leggi la [pagina ufficiale AGENTS.md](https://learn.chatgpt.com/docs/agent-configuration/agents-md) e compila lo stesso registro di verifica. Segna rilevamento ed esecuzione degli strumenti come “non eseguiti”. Questo percorso insegna a controllare le fonti, ma non dimostra il funzionamento di MCP.
 
+**Distingui una risposta utile da una lettura riuscita.** Supponi che la ricerca restituisca il titolo corretto, ma che il tempo scada durante l’apertura della pagina. Registra la ricerca come riuscita e la lettura come incompleta. Una visita tramite browser fornisce una prova per verificare la fonte. Mantieni visibile nel resoconto la lettura fallita dello strumento.
+
 ## Esercitarsi e verificare
 
 **Il tuo risultato:** un registro di connessione di cinque righe con nome del server, nome dello strumento, URL della fonte, risultato osservato e prova della rimozione. Evita token e identificativi dell’account in schermate e log.

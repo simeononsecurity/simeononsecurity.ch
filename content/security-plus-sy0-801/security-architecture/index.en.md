@@ -1,6 +1,7 @@
 ---
 title: "CompTIA Security+ (SY0-801): Security Architecture"
 date: 2025-01-01
+lastmod: 2026-12-30
 toc: true
 draft: false
 description: "Study Security Architecture for CompTIA Security+ SY0-801. Compare deployment models, secure infrastructure access, protect sensitive data, and choose recovery designs based on business requirements."
@@ -40,6 +41,18 @@ VLANs and subnets provide logical separation. Apply routing and filtering rules 
 
 Weigh availability, ease of recovery, usability, environmental requirements, and compute and power needs alongside cost and scalability. Confirm data sovereignty, meaning the jurisdiction governing the data, and who owns and operates the hardware. For open-source versus proprietary platforms, compare the support and patching capacity you have, not the license price alone.
 
+### Choose where dispatch services run
+
+A transit agency needs **availability** during normal operations and **resilience** during a communications outage. Its public timetable sees sharp demand peaks. Restricted passenger records must stay in an approved jurisdiction. Dispatchers need local access to current routes during a link failure.
+
+| Design decision | Reason and remaining risk |
+|---|---|
+| **Scale the public timetable separately** | Extra cloud compute absorbs peak demand within budget and quota limits. Publish only approved timetable fields. Check logs and backups against location rules. |
+| **Keep a local copy of routes** | Dispatchers retain a usable schedule if the link fails. Assign an owner to check freshness. Test the fallback with staff during a simulated outage. |
+| **Select a support model** | A proprietary platform depends on vendor support terms. An open-source deployment needs a named maintainer or support provider. Price updates, recovery staffing, cooling and backup power alongside licensing. |
+
+*Reject a design if the fallback needs the failed link for sign-in.* A local copy alone leaves an **identity dependency** unresolved.
+
 ## 3.2: Protect Infrastructure With Zones and Access Controls
 
 **Device placement** sets the starting trust boundary. Put an internet-facing service in a screened subnet, often called a demilitarized zone (DMZ). Allow only required traffic to internal services. For example, a public appointment service needs its scheduling API, not a route to the patient database. Keep the management path separate from normal application traffic. Reducing the number of reachable interfaces, services, and administration paths reduces the attack surface.
@@ -57,6 +70,14 @@ Weigh availability, ease of recovery, usability, environmental requirements, and
 Authentication verifies an identity, authorization sets its permissions, and accounting records its activities. Apply **least privilege** to human accounts, service identities, and management systems. Review access when staff change roles to avoid privilege creep, the buildup of permissions no longer needed. In supported Windows environments, a group managed service account lets Active Directory manage the service credential. Limit which hosts use it and which resources it reaches.
 
 **Fail-open** behavior continues access or traffic when a control fails. **Fail-closed** behavior denies it. Judge the outcome against safety, security, and operational needs. If a shelter entrance must admit people during a power failure, choose fail-open entry. Choose fail-closed entry for a records vault required to deny new access during an outage. Emergency egress has its own safety requirements. For critical services, test both the security and availability impact of each failure mode before choosing it.
+
+### Check a temporary access decision
+
+A technician needs one hour of read-only access to the **dispatch dashboard**. Match the user to the work order, confirm the enrolled laptop still meets health policy and grant a time-limited application role. Verify dashboard access, denied export rights and loss of access at expiry. Revoke active sessions if the work order closes early.
+
+**Tunneling** carries traffic inside another protocol. Check the tunnel's authentication and encryption separately. A **group managed service account (gMSA)** supplies a service identity for eligible hosts. Keep the technician on an individual account so reviewers retain a clear record of human actions.
+
+*Check whether diverse controls share a dependency.* Two different access gateways relying on one policy service still share a failure point. If policy checks fail, deny new remote maintenance sessions and verify the independent emergency console still works.
 
 ## 3.3: Protect Data Across Its Life Cycle
 
@@ -80,6 +101,22 @@ Choose an operation based on whether the recipient needs the original data:
 During creation, mark the data and collect only what you need. During use and distribution, enforce endpoint rules, authorized recipients, and approved storage locations. Location-based access or geofencing limits where requests originate but does not prove where records, logs, or backups reside. Specify placement separately. Apply retention limits, honor authorized investigation holds, and verify disposal after the hold ends.
 
 The **data owner** sets classification and access rules. A **steward** coordinates data quality and governance, a **custodian** implements and maintains protection, and an **operator** handles data under approved procedures. In privacy regimes using these terms, a **controller** determines the purposes and means of processing. A **subprocessor** performs delegated processing for a processor. Confirm which definitions apply to your contract or legal framework. Health, child, financial, personal, legal, and intellectual property records have distinct handling obligations. Choose controls after identifying the applicable requirement.
+
+### Review a proposed export
+
+A school transport provider labels a file **restricted** because the passenger list includes children, home addresses and accommodation notes. The public timetable still counts as **critical** during a disruption. Use the organization's classification policy to decide which sensitive fields require confidential handling.
+
+| Record | Handling decision |
+|---|---|
+| **Personal information and child records** | Confirm the purpose and approved recipients. Provide route totals to planners instead of student names and addresses. |
+| **Health information** | Restrict accommodation notes to staff responsible for assisting the passenger. Check the applicable health data rules before sharing. |
+| **Financial records** | Keep payment details out of route exports. Confirm which payment security standards apply to the billing system. |
+| **Intellectual property** | Review license terms before sharing a vendor's routing dataset with another provider. |
+| **Legal records** | Preserve material under a valid hold. Resume scheduled disposal after authorized release and review of other retention duties. |
+
+**Data transposition** changes the arrangement of values. For example, transposing a table exchanges its rows and columns. Every name and address survives the change. Filtering removes unwanted fields, while de-identification also requires checking whether remaining combinations reveal a person.
+
+*Follow one copy to disposal.* Mark the approved export, restrict downloads to managed endpoints and verify storage placement. Record who received the copy, its retention period and the custodian responsible for confirming disposal. Check whether a backup or cached copy outlives the original.
 
 ## 3.4: Design for Resilience and Recovery
 
@@ -106,11 +143,29 @@ Define backup scope, retention, and immutability. Include configuration, keys, a
 
 If dispatch must return within 45 minutes and lose no more than 10 minutes of updates, a tested 30-minute restore with five-minute replication meets those targets in the stated scenario. A 25-minute restore from an hourly backup meets the RTO but not the RPO. Check which scenario the recovery test represents before treating those timings as dependable.
 
+### Verify the recovery point
+
+The timing examples assume **successful copies** and include service validation in the outage time. A five-minute schedule alone proves neither. Suppose dispatch accepts updates until a 10:00 failure and returns at 10:35. The latest consistent recovery point dates to 09:46, despite scheduled copies at 09:50 and 09:55.
+
+| Check | Result against the dispatch limits |
+|---|---|
+| **Time to resume service** | 35 minutes meets the 45-minute RTO. |
+| **Gap in recoverable updates** | 14 minutes exceeds the 10-minute RPO by four minutes. Investigate the missed copies and repeat the restore before accepting the design. |
+| **Reliability across incidents** | In a separate example, two failures over 600 operating hours give an observed MTBF estimate of 300 hours. Repairs lasting 20 and 40 minutes give an MTTR of 30 minutes. Neither average guarantees the next recovery time. |
+
+*Test the surviving site at peak demand.* If two equal sites each run at **60% capacity**, either site alone would face 120% of its capacity after failover. Reserve capacity or shed low-priority work. Check whether the secondary cloud has enough compute quota and an independent path to identity and storage.
+
+**Platform diversity** includes different hardware, vendors or virtualization platforms. Verify image compatibility before relying on a different hypervisor for recovery. A redundant power supply (RPS) covers a failed supply, a surge protector limits voltage spikes, and a generator supports longer outages within its fuel and load limits.
+
+**Backup retention** sets how long copies stay available. **Immutability** prevents changes or deletion during a protected interval. A 30-day retention plan with seven days of immutability leaves older copies outside the lock. Restore a protected copy in isolation and compare transaction totals before declaring success.
+
 ## Self-Check: Recover the Dispatch Portal
 
 A regional transit operator must recover its public incident portal within 45 minutes if it loses the primary site. The public portal must never reach the rider records database directly. The portal serves public incident updates from a private API and does not need to query rider records. The operator accepts losing up to 10 minutes of portal updates and does not have funds to operate a second production stack continuously.
 
 Which option best meets the constraints?
+
+For this exercise, **five-minute replication** means a recovery test confirmed no more than five minutes of lost updates. Each stated recovery time includes a successful end-to-end service check.
 
 1. Put the web tier in a screened subnet with API-only access and use a warm site tested at a 35-minute recovery with five-minute replication.
 2. Put the web tier in a screened subnet with read-only database access and use a hot site tested at a 10-minute recovery with synchronous replication.

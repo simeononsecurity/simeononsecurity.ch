@@ -108,6 +108,8 @@ total = input cost + output cost + separate tool charges
 
 **Your artifact:** copy this record and fill it after your own run. Replace “observed” only with output you saw. Use Accept when every required check passes, Revise when a fix is bounded, and Stop when the source, scope, or access is unclear.
 
+**Look for a false pass.** The starter already rejects extra arguments. An invalid filter alone therefore tells you little. Check whether the error identifies the unsupported value and whether both valid filters succeed. A usage message for all three inputs points back to the starter or the wrong working copy.
+
 ## Check Your Understanding
 
 1. **Question:** Is a passing starter baseline evidence the requested feature exists? **Answer:** No. Test the new acceptance behavior after the edit.

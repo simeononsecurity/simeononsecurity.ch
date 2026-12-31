@@ -54,6 +54,18 @@ You protect sessions with cookie hygiene and transport security.
 
 *Regenerating the session ID at login is the single most effective fix for fixation.*
 
+## What should logout invalidate?
+
+A user signs out of a shared workstation. The browser erases its cookie, yet the session service still lists the session as active. **Server-side invalidation** closes the gap for a centrally stored session. For self-contained access tokens, review expiry, revocation support, and refresh-token policy separately.
+
+**HttpOnly** prevents direct script access to a cookie. A browser still attaches eligible cookies to requests initiated by page scripts. *Check the authorization decision on each sensitive action, even after a successful sign-in.*
+
+The [OWASP Session Management Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html) explains how to **expire a server session** and log lifecycle events without storing raw session identifiers.
+
+## Separate a network observation from application session reuse
+
+A network-level session hijacking finding concerns unauthorized control or use of an established communication path. An application session finding concerns reuse of an authenticated web session. Compare network path and transport records with server-side session issuance, use and revocation. A new source address alone gives no proof of either finding, especially during an approved failover.
+
 ## Next Steps
 
 Learn to slip past defenses in [Evading IDS, Firewalls, and Honeypots](/ceh/evading-ids-firewalls-honeypots/). Revisit availability attacks in [Denial-of-Service](/ceh/denial-of-service/). Return to the [Certified Ethical Hacker (CEH v13) Course](/ceh-start/).

@@ -126,6 +126,8 @@ if __name__ == "__main__":
 | **Dopo ogni modifica** | Registra test esatti, conteggi, codice di uscita non nullo per il valore non valido e file modificati | Accetta, diagnostica o fermati |
 | **Alla fine del budget** | Registra l'errore residuo e la differenza corrente | Passa il testimone senza un altro tentativo |
 
+**Esamina il primo errore prima di consumare un tentativo.** Un messaggio sulle modalità d’uso del programma iniziale è coerente con l’assenza del filtro. Un errore di file mancante indica che la prova non ha mai raggiunto il comportamento richiesto. Correggi il percorso del laboratorio e ripeti la prova iniziale prima di contare i tentativi di modifica. Annota entrambi gli esiti.
+
 ## Esercitati e verifica
 
 **Il tuo artefatto:** il test controllato che fallisce, gli output osservati prima e dopo, un registro dei tentativi e una decisione finale di accettazione o arresto. Se la prima modifica passa, registra un solo tentativo. Non inventare un secondo errore per riempire il registro.

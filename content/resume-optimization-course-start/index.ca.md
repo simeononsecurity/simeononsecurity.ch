@@ -26,6 +26,20 @@ Aquest curs et dona un procés repetible d'escriptura i revisió. Una [eina opci
 
 Per aprofundir en l'eina, llegeix: **[ATS Resume Improver: optimitzador de currículums amb IA gratuït i autoallotjable](/articles/ats-resume-improver-ai-powered-resume-optimizer/)**.
 
+## Material fictici de pràctica
+
+Fes servir aquest material als mòduls 5, 7, 8 i 9 si prefereixes evitar ofertes o currículums reals. Inclou una oferta realista, dades comprovables del currículum i un justificant simulat. Mantén els mateixos fets a tots els mòduls.
+
+**Oferta fictícia:** Northstar Library busca un tècnic de suport informàtic inicial per configurar equips Windows, gestionar accessos de comptes i grups, documentar incidències, resoldre problemes bàsics de xarxa i explicar les solucions als usuaris. Calen atenció al client, redacció clara i nocions de Windows i xarxes. Es valora A+. Currículum obligatori i carta opcional en PDF o DOCX. Referència `NSL-IT-204`, tancament fictici `2026-09-30`.
+
+**Dades fictícies del currículum:** En sis mesos de pràctiques de suport, Jordan Lee va registrar 140 sol·licituds, va documentar els primers passos de resposta, va preparar 18 portàtils Windows amb una llista aprovada i va derivar 12 incidències de xarxa amb símptomes i resultats de proves. Jordan va completar un curs de preparació A+ sense obtenir la certificació, va muntar un laboratori domèstic amb dues màquines virtuals i va documentar tres exercicis de diagnòstic de DNS i passarel·la. No inventis mètriques de l’empresa ni atribueixis permisos d’administració en producció.
+
+**Justificant simulat:** Candidatura per a tècnic de suport informàtic inicial, referència `NSL-IT-204`, enviada en la data fictícia `2026-09-14`. Confirmació `NSL-DEMO-8842`. Estat: enviada. Exemple del curs sense enviament real.
+
+Adapta un currículum mestre a l’oferta. Conserva una variant només si una altra família professional exigeix un enfocament diferent. Canvia l’ordre, la redacció i l’èmfasi sense alterar l’experiència ni els resultats.
+
+L’orientació anterior de 3 o 4 versions de base es concreta així: comença amb una versió completa i reserva les variants per a famílies professionals diferents. Evita duplicar fitxers sense un públic definit i canvis justificats amb proves.
+
 ______
 
 ## Mòduls del curs

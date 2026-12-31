@@ -36,4 +36,6 @@ For each difference, record your original claim, the evidence in your package, t
 - **Beginner rollback reference:** Preserve a pre-change configuration file and hash, apply one controlled lab-only change, record health, listener, and denial results, restore the saved file, repeat those checks, and record cleanup. A narrative without before and after evidence does not pass the rollback gate.
 - **Advanced gate:** Confirm all nine files, artifact digest and retention, evaluation and capacity records, private gateway design, identity and logging controls, unauthorized and oversized denial tests, observed timeout and concurrency overload results, rollback results, and owners for remaining conditions. A missing timeout or overload result blocks approval.
 
+Trace the final decision back to the exact model and configuration you measured. If a rollback restored the previous configuration but loaded a different model artifact, record the discrepancy and repeat the health and access checks after restoring the intended combination. Mark an unavailable second-client denial check as `not run` under the beginner gate.
+
 Return to the [course hub](/local-ai-secure-server-course-start/) after your package meets the selected track gate.

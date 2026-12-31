@@ -1,6 +1,7 @@
 ---
 title: "CompTIA SecAI+ (CY0-001)"
 date: 2025-01-01
+lastmod: 2026-12-30
 toc: true
 draft: false
 description: "Master basic AI concepts for the CompTIA SecAI+ CY0-001 exam. Learn machine learning, deep learning, transformers, language models, prompt engineering, model optimization, data security, RAG, and the secure AI lifecycle."
@@ -64,6 +65,12 @@ After the base training run, you adapt and shrink the model for production:
 - **Model validation** tests a trained model on held-out data to confirm it generalizes instead of memorizing.
 - An **epoch** is one complete pass of the entire training dataset through the model.
 
+### Compare a smaller model against a baseline
+
+A team wants faster ticket classification. **Pruning** removes selected parameters or structures. **Quantization** lowers numerical precision. Both require measurement on the intended hardware. Neither guarantees a speedup or preserves accuracy for rare classes.
+
+For **objective 1.1**, compare two models on the same held-out cases. If the baseline catches 19 of 20 urgent tickets and the smaller model catches 15, recall falls from 95% to 75%. *Reject the smaller model if your minimum urgent-ticket recall is 90%, even if overall accuracy rises.*
+
 ## Prompt Engineering
 
 You steer a model's behavior through the prompts and roles you give it, without retraining it.
@@ -97,6 +104,8 @@ Models are only as good as their data, so you manage and verify it at every step
 
 *Lineage versus provenance trips people up. Provenance is the origin, lineage is the full journey including every change along the way.*
 
+**Prevent data leakage between splits (1.2 and 1.3).** Group related records by incident before separating training, validation and test sets. Apply augmentation and class balancing only to the training set for this comparison. Keep a final evaluation set with realistic class frequencies. If two versions of the same ticket appear on opposite sides of the split, repeat the evaluation after regrouping.
+
 ## Data Types
 
 Data comes in three forms, and the form drives how you store and process it.
@@ -115,6 +124,8 @@ To keep outputs accurate and current, you ground a model in trusted external kno
 - **Embeddings** are numeric vector representations of data that capture meaning, so similar items sit close together in vector space.
 - **Vector storage** is a database of embeddings that supports fast similarity search to find the most relevant content for a query.
 - **Watermarking** embeds a hidden, detectable marker to identify AI-generated content or to fingerprint a model.
+
+**What does a missing watermark tell you (1.2)?** A detector finds no mark in a compressed copy of a training video. Record “no mark detected” and request the original file and source record. A generator outside the marking scheme or a missed detection would produce the same result. [NIST AI 100-4](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-4.pdf) explains how edits affect detection.
 
 *RAG reduces hallucinations by giving the model facts to cite, but the retrieved documents become a new attack surface. Poisoned source documents flow straight into the answer.*
 
@@ -150,6 +161,22 @@ Responsible AI keeps people in control of consequential decisions. The objective
 - **Human validation** has a person confirm that a model's output is correct before it is trusted or acted on.
 
 *Use human-in-the-loop when an individual decision needs sign-off, and human oversight when you are governing the system as a whole. The distinction shows up in both this domain and Domain 4.*
+
+## Interpret AI results without overclaiming
+
+The terms in this domain describe overlapping ideas, not a single strict hierarchy. For example, statistical learning is a broad family of methods, and machine learning is often described as part of it. Generative AI describes a task family, while transformers and GANs describe model architectures. A generative system does not have to use a transformer or a GAN.
+
+An LLM generates a likely continuation from its input and learned parameters. Its fluent answer does not prove that it reasoned correctly, used current facts, or accessed an authorized source. Evaluate the output against the task, evidence, and impact before relying on it. A prompt or role changes model instructions, but it does not enforce permission or confidentiality.
+
+RAG adds retrieved material to the model's context. It does not guarantee factual answers or citations. Check source ownership, freshness, access permissions, and retrieval quality. Treat retrieved text as untrusted input because a document can contain malicious instructions or poisoned claims. Keep authorization checks in the retrieval layer and require the answer to point to specific source passages when evidence matters.
+
+Model validation on held-out data tests generalization before release. Production validation and monitoring answer different questions, such as whether deployment settings match the approved model, whether behavior drifts over time, and whether users can trigger unsafe outputs. Record the data split, test conditions, and acceptance threshold so a validation result has a clear scope.
+
+## Qualify deepfakes and structured data formats (objectives 1.1 and 1.2)
+
+Generative adversarial networks (GANs) are one technique used to create synthetic media and deepfakes. They are not the only technique; diffusion and other generative models also create or alter media. Use the model family as context, not as proof that an image, voice, or video is authentic.
+
+JSON and XML do not require one universal schema for every file, but both support schemas and validation. JSON Schema and XML Schema can enforce structure, types, and constraints for a specific application. Validate against the schema the consuming system expects, and preserve malformed or unexpected input for safe analysis.
 
 ## Next Steps
 

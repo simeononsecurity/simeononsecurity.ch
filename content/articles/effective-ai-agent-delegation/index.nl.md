@@ -93,6 +93,8 @@ Besluit: behoud een korte gedeelde kaart en een Claude-import.
 
 **Subagenten verschillen per host.** Codex, Claude Code en OpenCode verschillen in contextoverdracht, toolrechten en resultaatbezorging. Lees voor het geïnstalleerde product de handleidingen voor [Codex-subagenten](https://learn.chatgpt.com/docs/agent-configuration/subagents), [Claude Code-subagenten](https://code.claude.com/docs/en/sub-agents) en [OpenCode-agenten](https://opencode.ai/docs/agents/). Ga er niet van uit dat een werker alle context van de hoofdsessie deelt of een geïsoleerde worktree krijgt.
 
+**Los een tegenstrijdigheid in het verslag op.** Stel dat de uitvoerende agent een optioneel instructiebestand in je lab meldt, terwijl hij alleen openbare documentatie heeft geraadpleegd. Controleer het bestand lokaal en vermeld dat de waarneming uit je eigen controle komt. Laat de bronvermelding van de agent alleen bij de beschrijving van het productgedrag staan.
+
 ## Oefen en controleer
 
 **Je resultaat:** één kort documentatierapport van een werker en één integratienotitie. Gebruik op de studieroute een nieuwe chat en benoem die als gesimuleerde werker. Claim niet dat een native subagent is uitgevoerd.

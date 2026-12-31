@@ -93,6 +93,8 @@ Décision : conserver une carte commune courte et un import pour Claude.
 
 **Les sous-agents varient selon l’hôte.** Codex, Claude Code et OpenCode gèrent différemment l’héritage du contexte, les permissions des outils et la remise des résultats. Consultez les guides des [sous-agents Codex](https://learn.chatgpt.com/docs/agent-configuration/subagents), des [sous-agents Claude Code](https://code.claude.com/docs/en/sub-agents) et des [agents OpenCode](https://opencode.ai/docs/agents/) pour le produit installé. Ne supposez pas qu’un travailleur partage tout le contexte principal ou dispose d’un arbre de travail isolé.
 
+**Résolvez une divergence dans le rapport.** Supposons que l’agent délégué signale la présence d’un fichier de consignes facultatif dans votre laboratoire alors qu’il a seulement consulté la documentation publique. Vérifiez le fichier localement et attribuez cette observation à votre propre contrôle. Gardez la référence de l’agent uniquement à côté de la description du comportement du produit.
+
 ## S’exercer et vérifier
 
 **Votre livrable :** un bref rapport d’agent sur la documentation et une note d’intégration. Dans la voie d’étude, utilisez une nouvelle conversation et identifiez-la comme un agent simulé. Ne prétendez pas qu’un sous-agent natif a été exécuté dans cette voie.

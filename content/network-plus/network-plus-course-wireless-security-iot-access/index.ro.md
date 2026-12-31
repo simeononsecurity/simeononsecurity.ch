@@ -64,7 +64,34 @@ ______
 
 Nu uitați că securizarea rețelelor wireless și a dispozitivelor IoT este un proces continuu care necesită evaluări, actualizări și măsuri proactive regulate. Prin prioritizarea securității și respectarea celor mai bune practici, puteți asigura un mediu wireless mai sigur și mai fiabil.
 
+## Obiective de examen privind amenințările wireless și accesul
+
+O copie malițioasă imită o rețea wireless de încredere pentru a atrage clienți. Un punct de acces (AP) neautorizat se conectează la mediul administrat sau funcționează în apropiere fără aprobare. Rețeaua pentru oaspeți separă vizitatorii de resursele personalului. Un portal captiv ghidează accesul fără a înlocui criptarea sau controlul identității. Definește înscrierea, accesul și retragerea dispozitivelor personale (BYOD). Limitează dispozitivele IoT la rutele și serviciile necesare.
+
+Recunoaște atacurile după efecte. Inundarea cu adrese MAC supraîncarcă tabela comutatorului și modifică redirecționarea. Otrăvirea sau falsificarea ARP asociază greșit nivelurile 3 și 2. Otrăvirea sau falsificarea DNS modifică rezolvarea numelor. Ingineria socială convinge utilizatorul să dezvăluie date de acces sau să aprobe o conexiune. Înainte de atribuirea cauzei, compară datele comutatorului, DHCP, ARP, DNS, autentificării și controlerului wireless. Segmentarea, accesul autentificat, administrarea protejată și alertele reduc expunerea. Stabilește un test și un responsabil pentru fiecare.
+
+### Clasifică incidentele după impact (obiectivul 4.2)
+
+Alege o reacție pentru fiecare raport fictiv. Tratează cauza ca ipoteză până la confirmarea prin dovezi.
+
+| Raport | Impact și prima verificare defensivă |
+|---|---|
+| Serviciul nu mai răspunde în timpul unui val de cereri. | **Refuzul serviciului (DoS)** afectează disponibilitatea. Atacul distribuit (DDoS) implică mai multe surse. Compară traficul din amonte, încărcarea serverului și cererea estimată înainte de a declara un atac. |
+| Mai mulți utilizatori primesc o avertizare neașteptată despre certificat după conectarea la Wi-Fi. | Un **atac prin intermediar** amenință confidențialitatea sau integritatea prin observarea ori schimbarea traficului. Oprește sesiunile afectate. Verifică certificatul așteptat, inventarul AP gestionate și modificările aprobate ale serverului proxy. |
+| Un rezolvator întoarce o adresă neașteptată mai multor clienți. | **Falsificarea DNS** furnizează un răspuns fals. **Otrăvirea memoriei cache** păstrează date greșite pentru cererile ulterioare. Compară înregistrările de încredere cu autoritate, valorile TTL și jurnalele rezolvatorului. |
+| O alertă pe dispozitiv urmează unui mesaj înșelător de autentificare. | **Phishingul** presează persoana să dezvăluie informații sau să aprobe o acțiune. **Programele malițioase** produc daune. Păstrează mesajul și dovezile de pe dispozitiv, respectă politica de limitare și verifică simptomele pe alte dispozitive. |
+| Un vizitator urmează un angajat printr-o ușă controlată fără a prezenta legitimația. | **Intrarea pe urmele altei persoane** evită controlul individual. Anunță securitatea fizică și păstrează registrele de acces. |
+
+### Deosebește două defecțiuni de atribuire a adreselor (obiectivul 4.2)
+
+Un **server DHCP neautorizat** acordă adrese fără permisiune. Clientul ar putea primi o adresă funcțională cu o poartă sau un rezolvator neașteptat. Compară sursa și opțiunile concesiunii cu inventarul DHCP aprobat. Păstrează dovezile și raportează diferența. Când intervalul se epuizează, serverul legitim nu are adrese libere pentru clienți noi. Verifică numărul de adrese disponibile înainte de a atribui întreruperea unui serviciu neautorizat.
+
+### Identifică o presupunere greșită despre redirecționare (obiectivul 4.2)
+
+La **inundarea cu adrese MAC**, un comutator cu tabela plină riscă să nu mai învețe destinații noi. Conform politicii, traficul unicast necunoscut ajunge atunci la porturi suplimentare din VLAN. **Otrăvirea ARP** lasă pe gazdă o asociere incorectă cu un vecin. Compară evenimentele de învățare ale comutatorului cu intrarea porții de pe gazdă. O asociere neașteptată riscă livrarea greșită sau pierderea conexiunii. Verifică înregistrările comutărilor autorizate înainte de escaladare.
+
 ## Referințe
 
 - [NIST Special Publication 800-48 - Wireless Network Security: 802.11, Bluetooth, and Handheld Devices](https://csrc.nist.gov/publications/detail/sp/800-48/rev-1/final)
 - [CompTIA Network+ Certification Exam](https://www.comptia.org/certifications/network)
+- [Obiective actuale N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

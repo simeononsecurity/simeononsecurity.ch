@@ -38,6 +38,14 @@ You group attacks by the layer they hit.
 
 **Amplification and reflection** make small requests produce huge responses. An attacker spoofs the victim's IP, queries open DNS or NTP servers, and those servers blast large replies at the victim.
 
+## Read an availability incident
+
+In a fictional outage, requests triple while inbound bandwidth stays below one quarter of capacity. The application reports a full worker pool and slow database calls. **Check the request queue and database latency** before buying more bandwidth. Expensive requests, an ordinary traffic surge, and a slow dependency all fit the symptoms.
+
+If the upstream link instead reaches capacity before requests reach the application, involve your **transit provider**. *A count of source addresses alone does not establish a botnet. Shared gateways and reflected traffic complicate attribution.*
+
+For this exercise, use the **fictional incident records** above. The unbounded traffic example below has no automatic stop condition. Leave the command unexecuted.
+
 ## Tools in the Lab
 
 | Tool | Use |
@@ -61,6 +69,12 @@ You absorb and filter attack traffic with layered controls.
 - **A CDN** absorbs volumetric load at the edge.
 
 *Defense works best upstream, because a flood that fills your link cannot be stopped at your firewall.*
+
+## Case study in distributed traffic and recovery
+
+In this fictional **DDoS incident**, the transit provider confirms a distributed flood against a ticketing service. Inbound traffic reaches the circuit limit, and 40 of 100 independent checkout checks succeed. The application servers show spare capacity. The incident lead requests upstream filtering because the link fills before traffic reaches the servers.
+
+After the provider activates **traffic scrubbing**, 99 of the next 100 checks succeed. The service target is 99% over a full hour. *The second sample meets the numerical threshold, but the team needs the complete hour and a review of legitimate requests blocked by the filter before declaring recovery.*
 
 ## Next Steps
 

@@ -90,6 +90,8 @@ codex mcp list
 
 **Per a una ruta només amb navegador,** llegeix la [pàgina oficial d’AGENTS.md](https://learn.chatgpt.com/docs/agent-configuration/agents-md) i omple el mateix registre de verificació. Marca el descobriment i l’execució de les eines com a «no executats». Aquesta ruta ensenya a comprovar fonts però no demostra el funcionament de MCP.
 
+**Distingeix una resposta útil d’una lectura reeixida.** Suposa que la cerca retorna el títol correcte però s’esgota el temps en obrir la pàgina. Marca la cerca com a reeixida i la lectura com a incompleta. Una visita amb el navegador aporta proves per verificar la font. Deixa constància de la fallada de lectura de l’eina.
+
 ## Practicar i comprovar
 
 **El teu resultat:** un registre de connexió de cinc files amb el nom del servidor, el nom de l’eina, l’URL de la font, el resultat observat i la prova d’eliminació. No incloguis testimonis ni identificadors de compte a les captures o als registres.

@@ -100,6 +100,8 @@ Non modificare ancora i file.
 
 **Non inserire credenziali in questi file.** Nei progetti reali usa la gestione dei segreti approvata. Questo laboratorio non richiede token né variabili d’ambiente.
 
+**Verifica i riferimenti dopo il ripristino.** Estraendo di nuovo l’archivio ottieni entrambi i file dei requisiti. Per il filtro, chiedi a chi legge di indicare la riga che elenca `open` e `done`. Per il progetto finale, chiedi dove viene definita la struttura del rapporto vuoto. Se entrambe le risposte rimandano allo stesso file, correggi la descrizione dell’attività prima di affidarla ad altri.
+
 ## Esercitati e verifica
 **Risultato:** un `AGENTS.md` locale pulito con i sei punti sopra e, facoltativamente, un `CLAUDE.md` che lo importa. I primi tre punti indicano requisito, implementazione e test. Mantieni i file nella copia estratta. Prova la richiesta di conflitto con l’agente oppure rispondi manualmente.
 

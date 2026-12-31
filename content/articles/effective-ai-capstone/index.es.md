@@ -98,6 +98,12 @@ python3 task_report.py tasks.json --format invalid
 
 **Comportamiento esperado:** las pruebas pasan. Los dos comandos de texto muestran `Total tasks: 4`. El comando JSON devuelve un objeto con `total` 4, `by_status.open` 2 y `by_status.done` 2. El formato no válido termina con un código distinto de cero. Las pruebas también cubren una entrada vacía y una tarea sin un `status` de tipo cadena. Lee la salida de error observada y el código de salida para esos casos.
 
+**Comprueba los dos casos directamente.** Las pruebas de la solución de referencia capturan la salida del programa. En el directorio inmediatamente superior al del laboratorio, guarda `[]` en un archivo nuevo llamado `empty.json` y `[{"id": 1}]` en otro llamado `missing.json`. Deja `tasks.json` sin cambios.
+
+1. Ejecuta **`python3 task_report.py ../empty.json --format json`** desde la raíz del laboratorio. El resultado esperado es un código de salida 0, un total de 0 y un objeto `by_status` vacío.
+2. Ejecuta **`python3 task_report.py ../missing.json --format json`**. Espera un código de salida distinto de cero y un error que mencione `status`. Comprueba el código de inmediato con **`echo $?`** en un intérprete de comandos POSIX o con **`$LASTEXITCODE`** en PowerShell.
+3. Repite la segunda comprobación sin `--format json`. Si el recuento en modo texto se completa correctamente, los dos formatos aplican reglas de entrada diferentes.
+
 | Punto de control | Prueba de éxito | Recuperación ante fallos |
 |---|---|---|
 | **Resumen del proyecto** | El recordatorio indica las 19:00 | Actualiza la fuente del horario |
@@ -115,6 +121,8 @@ python3 task_report.py tasks.json --format invalid
 **Escribe una transferencia de menos de 180 palabras** fuera de la carpeta del laboratorio. Incluye la revisión del requisito, los archivos modificados, el comando exacto de prueba y el resultado, las salidas de texto y JSON, las comprobaciones de entradas no válidas, el registro de uso y la acción pendiente. Abre una sesión nueva y pídele identificar las claves JSON e indicar si la función pasó.
 
 **Respuesta esperada:** la sesión nueva nombra `total` y `by_status`, señala la revisión 1, informa solo las comprobaciones observadas e indica cualquier comprobación faltante.
+
+**Prueba un estado ajeno al filtro del ejercicio.** Crea una lista JSON temporal con una sola tarea en estado `waiting`. El proyecto final cuenta cada estado presente. Espera un total de 1 y una sola categoría, `waiting`, con un recuento de 1. Rechazar esta entrada impondría las dos opciones del filtro anterior a un requisito distinto. Conserva intacta la muestra original.
 
 ## Clave de respuestas y rúbrica
 

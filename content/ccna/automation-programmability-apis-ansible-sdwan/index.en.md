@@ -131,6 +131,35 @@ Run `ansible-playbook -i localhost, local-plan.yml --check --diff`. Check mode r
 
 Your checkpoint is two HTTP statuses, parsed JSON output, a reviewed VLAN change plan, and the observed VLAN result. Pass when you distinguish a read response, a proposed configuration, an approved write, and a device read-back. Record which optional parts were not run. The [Cisco CCNA v1.1 topics](https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301-CCNA-v1.1.pdf) define the exam scope.
 
+## CCNA v1.1 Objective Checkpoints
+
+Use these prompts to check the numbered Automation and Programmability objectives against the lesson. Record a short answer or point to the evidence in your change review.
+
+| Objective | Checkpoint |
+|---|---|
+| 6.1, automation and network management | Explain how repeatable automation reduces manual work and configuration drift. Name one review step that catches an incorrect change before deployment. |
+| 6.2, traditional and controller-based networks | Compare per-device CLI changes with controller policy. Identify what the controller manages and what the devices still do when management connectivity fails. |
+| 6.3, controller-based software-defined architecture | Label the underlay, overlay, and fabric in a simple topology. Explain how the control plane differs from the data plane, then identify one northbound and one southbound API relationship. |
+| 6.4, AI and machine learning | Distinguish predictive analysis of telemetry from generative suggestions. Identify the source data and operator check needed before acting on a suggestion. |
+| 6.5, REST-based APIs | Match GET, POST, PUT or PATCH, and DELETE to CRUD operations. Name an authentication method and explain why HTTPS and a read-back check matter. |
+| 6.6, configuration management | Compare Ansible playbooks with Terraform plans. Identify the proposed change, approval point, and verification evidence in the VLAN exercise. |
+| 6.7, JSON-encoded data | Identify an object, key, string, array, number, and Boolean in the sample. Explain how malformed JSON or a successful HTTP status could still leave the intended device state unverified. |
+
+Pass when your notes distinguish a proposal from an applied change and cite evidence for the final state. A simulator or local HTTP exercise does not establish production controller behavior.
+
+## Decide whether an error count is usable (6.3–6.5 and 6.7)
+
+A dashboard reads a controller's **northbound** API. The controller collects switch counters over a **southbound** interface. A successful dashboard request proves the first exchange succeeded. Check the collection timestamp before treating the value as current.
+
+| JSON field | Interpretation |
+|---|---|
+| `"errors": 0` | Numeric zero. Compare two samples over a known interval. |
+| `"errors": null` | An explicit null. Check the schema for the reason and flag missing telemetry. |
+| `"errors": "0"` | A string. Check the expected type before using the field in arithmetic. |
+| Field absent | Check the requested fields and the caller's read permissions. |
+
+If a predictive model flags rising errors after a collector change, compare the raw responses with the model's training inputs. Replacing missing samples with zero distorts the baseline. Ask the operator to confirm fresh counter readings before accepting a generated repair suggestion.
+
 ## Next Steps
 
 You have now covered all six CCNA domains. Reinforce the foundations in [Network Fundamentals](/ccna/network-fundamentals-osi-tcp-ip-switching/), practice automation with the [Ansible for beginners guide](/articles/ansible-for-beginners/), and test your readiness with the [Cisco CCNA Practice Test](/ccna-practice-test/). Explore more learning paths in [Courses and Playbooks](/courses-and-playbooks/) and return to the [Cisco CCNA Course](/ccna-start/).

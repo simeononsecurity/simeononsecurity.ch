@@ -179,6 +179,8 @@ Uruchom stoper, gdy uczestnik otrzyma pytanie. Zatrzymaj go, gdy uczestnik otwor
 
 **Ścieżka ukończenia bez indeksu:** przeprowadź wszystkie sześć pytań przez mapę i wyszukiwanie natywne, zachowaj wypełnione wiersze, opisz jedno nieudane wyszukiwanie lub nieaktualny wynik i wybierz bezpośredni odczyt albo poprawę mapy. Opcjonalna usługa RAG nie jest wymagana do ukończenia kursu. Jeśli brak zatwierdzonej piaskownicy, jej wynik pozostaw jako Not run.
 
+**Oceń odpowiedź z poprawną liczbą i błędnym źródłem.** Załóżmy, że wyszukiwanie zwraca 30 dni z nieaktualnej propozycji. Obecne wymaganie też podaje 30 dni, ale wyłącza kopie zapasowe. Osobno zapisz zgodność wartości, nieaktualne źródło i pominięty wyjątek. Przed przyjęciem zakresu wymagaj ponownego przeczytania REQ-17.
+
 ## Wybierz najprostszą działającą ścieżkę
 
 **Dodatkową usługę uzasadnij zmierzonym problemem.** Jeśli znane rekordy można szybko znaleźć na mapie, indeks dodaje obowiązki autoryzacji i unieważniania, nie rozwiązując wykazanego problemu. Jeśli wyszukiwanie nieznanych decyzji wielokrotnie zawodzi, porównaj ograniczony test pobierania z tymi konkretnymi niepowodzeniami.

@@ -87,6 +87,8 @@ coverCaption: ""
 
 **Un rezultat conectat complet** include un diff de cod limitat la fișierele permise, teste care trec, un număr implicit de 4, JSON valid cu două sarcini deschise și două finalizate, o eroare pentru un format invalid și o sesiune nouă care numește sursa și rezultatul. Un instrument configurat sau un mesaj de agent singur nu trece un punct de control.
 
+La predarea lucrării către o sesiune nouă, cere-i să identifice fișierul de laborator și cerința înainte de a deschide modificarea. Compară răspunsul cu cerința consemnată, apoi verifică cele trei rezultate ale proiectului final folosind ieșirile salvate ale comenzilor. Dacă o funcție nu era disponibilă, prezintă dovezile alternative și indică punctul de control din traseul conectat care mai trebuie verificat.
+
 ## Continuă după acest curs
 
 **Acest curs predă operarea de nivel începător într-un singur depozit mic.** [Cursul de implementare a colaborării cu AI](/ai-collaboration-course-start/) acoperă autoritatea echipei și publicarea în GitHub, Confluence și Jira. Laboratorul său de retenție, permisiunile și munca de recuperare încep după ce cunoști fluxul de lucru de aici. [Cadrul de colaborare cu AI](/articles/one-source-many-tools-ai-collaboration-framework/) explică proprietatea mai largă asupra surselor.

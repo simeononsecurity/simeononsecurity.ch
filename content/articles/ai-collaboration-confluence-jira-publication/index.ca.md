@@ -206,6 +206,8 @@ Les etiquetes anteriors són il·lustratives, no proves del tenant. El teu regis
 
 **Decideix segons l'estat actual i la decisió del responsable.** Completar el canvi requereix aprovacions actuals i controls viables. La compensació exigeix revisar la restauració respecte de les edicions intermèdies. Una recuperació és una altra publicació, no una excepció privilegiada al procés.
 
+**Distingeix entre el valor i el canvi.** En esgotar-se el temps d’espera, qui publica troba 30 dies a REQ-17, però l’historial mostra que un altre editor ha modificat les exclusions. Deixa pendent l’escriptura. Compara el text complet i l’historial de versions amb el paquet fixat i envia les diferències al responsable del producte abans d’avançar al registre.
+
 ## Comprovació de finalització de la publicació
 
 **Lliura un paquet que un revisor independent pugui conciliar.** Ha de trobar la proposta exacta revisada, les bases d'origen, les dues revisions per rol, el resultat de cada escriptura, els valors finals i les limitacions d'execució pendents. Demana-li que identifiqui el primer pas incomplet després d'una interrupció.

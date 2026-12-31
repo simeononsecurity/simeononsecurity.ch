@@ -1,6 +1,7 @@
 ---
 title: "SecOT+ (SOT-001): OT Cybersecurity Architecture"
 date: 2025-01-01
+lastmod: 2026-12-30
 toc: true
 draft: false
 description: "Master OT cybersecurity architecture, design, and engineering from draft CompTIA SecOT+ SOT-001 topics. Learn design principles, physical access controls, device hardening, network segmentation, the industrial DMZ, zones and conduits, data diodes, and identity management."
@@ -12,6 +13,9 @@ coverCaption: "Design Resilient, Segmented OT Architecture from the SOT-001 Draf
 ---
 
 **Pre-release status:** this lesson follows draft SOT-001 topics and weights. Exam details and final objectives require confirmation from CompTIA. Treat the exercises as OT practice, not proof of exam readiness.
+
+**Current exam update (December 30, 2026):** CompTIA launched SecOT+ SOT-001 on December 8, 2026. The pre-release wording and draft weight above are historical. Use the final objective summary and exam details on the [CompTIA SecOT+ page](https://www.comptia.org/en-us/certifications/secot/) as the current blueprint. The added final-objective material below supplements the earlier lesson content.
+
 
 [Click Here to Return To the CompTIA SecOT+ Course Page](/secot-plus-start/)
 
@@ -44,6 +48,8 @@ A secure design also needs records and predictable timing. **Auditability** help
 
 *Deterministic behavior matters in OT. The system must respond predictably in time, so any control you add cannot introduce latency that breaks the process. Performance is a security requirement here, not just a convenience.*
 
+**Design check (4.1)**. Two redundant servers share one power supply. Loss of either server leaves a spare, but loss of the supply stops both. Check common dependencies and measure failover time against the process deadline before accepting a high-availability claim.
+
 ## Physical Access Control
 
 Physical security is a frontline OT control because touching a device often defeats network defenses. You layer perimeter, room, and cabinet controls.
@@ -58,6 +64,12 @@ Physical security is a frontline OT control because touching a device often defe
 | **Fences and bollards** | Perimeter barriers that stop people and vehicles |
 
 A **walkdown** is a physical inspection of the facility to confirm the environment matches the documented design and to spot unauthorized devices or connections.
+
+**Physical walkdown (4.2)**. Trace the protected cable route from the main distribution frame to the intermediate distribution frame and locked cabinet. Compare door reader events with video and motion detection records. A spectrum analyzer shows radio energy. Check the approved wireless inventory before attributing an unfamiliar signal to an unauthorized device.
+
+**Entry sequence**. A fence marks and restricts the perimeter. Bollards limit vehicle access. At a staff entrance, a reader checks a badge or fob. A biometric check compares a physical trait with an enrolled reference. A turnstile controls passage. Review emergency egress with the safety lead before approving the layout.
+
+**Cable route**. The main distribution frame concentrates major connections. An intermediate distribution frame serves a smaller area such as a floor. A locked main room still leaves cabling at risk if local closets lack access controls.
 
 ## Hardware Hardening
 
@@ -80,6 +92,14 @@ You also manage how a device behaves and connects.
 - **Hardware access control** restricts who can physically connect to the device.
 - **Secure removable media** handling prevents USB drives from carrying malware into the device.
 
+### Review a replacement controller (4.3)
+
+A **replacement PLC** arrives with the correct model number and a different firmware release. Before acceptance, confirm the vendor supports the saved logic and settings on the replacement. Require a versioned backup of both, protected storage and a successful restore rehearsal on approved spare equipment.
+
+**Hardware checks** include seal condition, custody of keys, port blockers and the approved operating mode. Secure Boot checks signatures under the configured trust policy. A Trusted Platform Module protects keys and records measurements for comparison with a trusted baseline. Neither proves the restored logic meets process requirements.
+
+**Media acceptance**. Check the drive against the approved inventory, verify custody and review the scan result before accepting a restore file. Confirm the file belongs to this controller and release. A clean scan alone provides no assurance of compatibility or origin.
+
 ## Host and Application Security
 
 Workstations and servers in OT need IT-grade host controls tuned for fragile systems.
@@ -100,6 +120,14 @@ You also lock down the host configuration.
 - **Deactivating debug interfaces** removes maintenance backdoors before production.
 - **Read and write protection** prevents unauthorized changes to critical files.
 - **Access control models** such as **role-based (RBAC)**, **attribute-based (ABAC)**, and **mandatory access control (MAC)** decide who can do what.
+
+### Select workstation controls (4.4)
+
+An **operator** needs read access to a recipe. A quality engineer approves revisions. Use role-based access control for job duties. Attribute-based access control adds conditions such as an approved workstation and shift. Mandatory access control enforces centrally assigned labels beyond the file owner’s discretion.
+
+**Endpoint protection** aims to prevent unwanted activity. Endpoint detection and response supplies investigation records and response options. Test both against approved applications and timing limits. If automatic isolation would interrupt operator visibility, route the alert to an authorized responder for a safety decision.
+
+**Release check**. Compare the host with its approved OS benchmark. Confirm debug interfaces stay disabled outside authorized maintenance, operators lack write access to protected files and the signed update matches the approved release. Document any vendor-required exception and its review date.
 
 ## Network Architecture and Segmentation
 
@@ -125,6 +153,27 @@ You enforce and watch the boundary with these controls.
 | **Wireless management** | Controls and monitors wireless access in the plant |
 
 Internal monitoring keeps the segmented network honest. You aggregate **traffic, flow, and logs**, build a **baseline** of normal behavior, and apply **DNS security** with query logging and reverse lookups to spot suspicious resolution. You also choose the **encryption location** carefully, because encryption can blind the OT-aware sensors that protect the process.
+
+### Review a historian connection (4.5)
+
+A **reporting service** needs a copy of production totals. Choose a one-way export if reports require no return traffic and the transfer supports one-way operation. If acknowledgments are essential, evaluate an authenticated proxy in the IDMZ. Restrict services at both the endpoint and network boundary.
+
+- **Explicit firewall policy** permits the approved flow and denies unrelated traffic. A block list excludes named traffic but leaves unspecified traffic subject to the remaining rules. Check enforcement between subnets and VLANs.
+- **Network admission** based on a media access control address identifies a claimed address. Certificate-based checks verify a credential bound to the device. Token-based checks depend on token validity and scope.
+- **Encryption location** determines visibility. Keep sensitive traffic protected in transit. Use authorized endpoint or proxy logs for application details when a passive sensor sees only encrypted traffic.
+- **Baseline** the sending asset, reporting application, service user and network path. Compare flow volumes with packet timing and aggregated logs. DNS query records show requested names. A reverse lookup supplies a name for an address without proving identity.
+
+*An intrusion detection system alerts on activity. An inline prevention system also affects delivery. Validate failure behavior and timing before approving inline enforcement.*
+
+**Temporary admission**. A contractor’s network token expires at the end of the maintenance window. Check the permitted network, who revokes access if work ends early and whether existing sessions end with the token. Expiration alone does not establish session termination.
+
+### Check where traffic crosses a boundary
+
+**Subnetting** divides an IP address range into smaller networks. A virtual local area network (VLAN) separates groups of switch ports into logical broadcast domains. Review the routing and firewall policy between groups before crediting separation as an access control.
+
+**Collection choice** depends on the question. A packet capture shows observed message timing and visible content. Flow records summarize communicating endpoints, duration and volume. Log aggregation brings firewall, application and identity events together for comparison. Document time offsets and collection gaps.
+
+**Example baseline**. The reporting station normally sends one hourly summary through the approved proxy under a service account. Compare the asset identity, application schedule, user and network path separately. An interactive user on the expected route still warrants review.
 
 ## Identity and Access Management
 
@@ -152,6 +201,18 @@ You centralize and strengthen identity with these services and controls.
 | **PAM** | Privileged access management to secure and monitor elevated accounts |
 
 A **jump box** or **bastion host** is a hardened, controlled gateway that administrators must pass through to reach OT systems, so all privileged access is funneled and logged.
+
+**Remote maintenance decision (4.6)**. Give a technician a named identity, multifactor authentication and time-limited access through a monitored bastion. Use a user certificate for the person and a device certificate for the workstation. The registration authority checks the enrollment request. The certification authority signs the certificate.
+
+**Protocol choice** depends on the system. RADIUS commonly handles network admission. TACACS+ supports per-command authorization on compatible management devices. Verify the approved role, session record and expiry together. A successful sign-in alone does not establish command authorization.
+
+**Directory controls** serve different purposes. Group Policy distributes configuration to selected users or computers. Single sign-on lets users reuse an authenticated session across approved applications. Verify access rights in each application and test any policy change against workstation requirements before broad rollout.
+
+## Final SOT-001 objective expansion: engineering and access
+
+Include auditability and interoperability in architecture decisions alongside safety and availability. Record which configuration, firmware, and backup state supports a safe recovery, and test restore procedures against an approved maintenance window. Apply OS benchmarks only when the vendor and process owner approve the setting for that asset. Verify code signatures and patch provenance before installation. Firewall rules should name source, destination, protocol, direction, business purpose, owner, and review date. For wireless management and remote access, require an approved path, strong authentication, scoped privileges, logging, and a tested emergency revocation method.
+
+Use the [final CompTIA SecOT+ objectives](https://www.comptia.org/en-us/certifications/secot/) as the current checklist.
 
 ## Next Steps
 

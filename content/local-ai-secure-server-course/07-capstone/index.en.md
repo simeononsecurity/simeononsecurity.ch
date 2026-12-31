@@ -55,6 +55,12 @@ local-ai-capstone/
 
 Use the course gateway lab for a concrete rollback drill. It uses fixed loopback ports and synthetic responses. For your own runtime, repeat the same checks with its documented service command.
 
+Start in a **fresh directory** with only the original Lesson 5 script. Repeat the Lesson 5 listener check before launch. If either port already has a listener, pause the drill. A response from an earlier run tells you nothing about the new configuration.
+
+Run both blocks in the **same Bash session** so the functions and process ID stay available. After each **`sleep 1`**, pause before sending requests. Use the Lesson 5 listener check to match both loopback listeners to **`$LAB_PID`**. If the IDs differ, stop and inspect the corresponding startup log.
+
+On Linux, the **`check_listeners`** helper below displays listener addresses. Use the Lesson 5 **`ss -ltnp`** check when you need the process ID. Run the second block through its restart and pause at **`sleep 1`**. Resume with its next request after checking both listener IDs.
+
 ```bash
 mkdir -p local-ai-rollback
 cp secure_gateway_lab.py local-ai-rollback/secure_gateway_lab.before.py
@@ -116,6 +122,12 @@ trap - EXIT
 ```
 
 Expected status codes are `200`, `401`, and `413` before restore, then `200`, `401`, and `200` after restore. Record both hashes, observed results, cleanup, and any test left `not run`. Do not expose the service during this drill. The synthetic lab does not prove a production runtime rollback.
+
+### Explain the rollback evidence
+
+The repeated 400-character message sits between the two limits even after JSON formatting. The expected **413 to 200** change distinguishes the smaller limit from the restored limit. A small healthy request alone would succeed under both configurations.
+
+If both large requests succeed, check whether the edited copy started and whether an older process still owns the listener. If both fail, compare the error bodies and restored file digest. A matching file digest establishes the saved bytes. The changed response establishes whether the running service behaves as expected.
 
 ## Acceptance Rubric
 

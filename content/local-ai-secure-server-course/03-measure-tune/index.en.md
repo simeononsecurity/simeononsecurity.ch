@@ -193,6 +193,12 @@ After each change, repeat the same prompt and memory checks.
 
 Label values copied from documentation as examples. Only runtime output belongs in observed columns.
 
+### Interpret a warm trial
+
+Suppose a trial processes **600 input tokens in 3 seconds** and generates **90 tokens in 6 seconds**. Record 200 prompt tokens per second and 15 generated tokens per second. If the client waits 11 seconds for the complete reply, the two phases account for 9 seconds. Leave the other 2 seconds unattributed until you have separate timing evidence.
+
+The short prompt in both context trials measures the effect of changing the configured window. To assess long input, hold the window fixed and use a longer synthetic document with a known fact near the start. Record the input token count and whether the answer preserves the fact. Keep this result separate from the window comparison.
+
 ## Choose the Operating Point
 
 Select the smallest context which supports the workload. Reserve enough memory for runtime variation and the operating system. Add concurrency only after one-request behavior passes.

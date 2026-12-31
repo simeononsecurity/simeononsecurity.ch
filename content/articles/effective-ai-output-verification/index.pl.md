@@ -108,6 +108,8 @@ razem = koszt wejścia + koszt wyjścia + oddzielne opłaty za narzędzia
 
 **Twój artefakt:** skopiuj ten zapis i wypełnij go po własnym uruchomieniu. Zastąp „zaobserwowano” tylko wynikiem, który widziałeś. Wybierz Akceptuj, gdy wszystkie wymagane kontrole przejdą, Popraw, gdy poprawka ma ograniczony zakres, i Zatrzymaj, gdy źródło, zakres lub dostęp są niejasne.
 
+**Sprawdź, czy test nie przeszedł z niewłaściwego powodu.** Program już w wersji początkowej odrzuca dodatkowe argumenty. Sam test z nieprawidłowym filtrem niewiele więc mówi. Sprawdź, czy komunikat o błędzie wskazuje nieobsługiwaną wartość i czy oba prawidłowe filtry działają. Jeśli we wszystkich trzech przypadkach widzisz instrukcję użycia, prawdopodobnie uruchamiasz wersję początkową lub niewłaściwą kopię roboczą.
+
 ## Sprawdź swoją wiedzę
 
 1. **Pytanie:** czy zaliczona baza startowa dowodzi, że istnieje wymagana funkcja? **Odpowiedź:** Nie. Po edycji przetestuj nowe zachowanie akceptacji.

@@ -190,3 +190,4 @@ Voor meer gedetailleerde informatie en voorbeelden kunt u verwijzen naar de [Add
 - [Arpwatch](https://github.com/Arpwatch/arpwatch)
 - [Wireshark](https://www.wireshark.org/)
 - [CompTIA Network+ Certificeringsexamen](https://www.comptia.org/certifications/network)
+- [Actuele examendoelen voor CompTIA Network+ N10-009, versie 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

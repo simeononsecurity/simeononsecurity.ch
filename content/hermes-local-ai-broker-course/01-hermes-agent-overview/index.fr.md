@@ -207,6 +207,12 @@ hermes kanban watch
 
 > **Résultat attendu :** la carte du rédacteur reste dans le backlog, puis passe à ready dès que la carte du chercheur atteint done, et le répartiteur lance le profil du rédacteur dans l'espace de travail de la carte.
 
+### Vérifie le premier passage de relais
+
+Les cartes de recherche et de rédaction ci-dessus forment une **séquence**. Au départ, une seule carte est prête. Pour représenter la répartition des tâches en parallèle sur papier, ajoute à côté de la vérification de la source une seconde carte de recherche indépendante sur les conditions de licence. La personne qui rédige doit attendre les deux résultats. Si la vérification de la source se termine la première, il lui manque encore les détails des autorisations.
+
+Avant de rédiger, relie chaque passage de relais à un extrait de la source. Une carte marquée comme terminée dont le document est inaccessible laisse l’affirmation correspondante sans vérification.
+
 ## Dépannage
 
 Modes de défaillance courants, chacun formulé pour que vous le reconnaissiez avant qu'il ne coûte une heure.

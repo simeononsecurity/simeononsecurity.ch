@@ -77,6 +77,10 @@ Git hoort een nieuwe commit-ID en daarna een geslaagde push naar `main` te tonen
 
 **Genereer `.github/CODEOWNERS`** lokaal met echte sandbox-handles. Voer handles in zonder de eerste **`@`**. Bewaar accountidentiteiten in je privé-lab, niet in openbaar oefenbewijs.
 
+**Sla de Python-regels apart op.** De onderstaande shellopdracht geeft het script door via de standaardinvoer. Als je het hele blok uitvoert, is er bij de eerste vraag geen invoer meer en meldt Python een `EOFError`. Kopieer alleen de regels vanaf `from pathlib import Path` tot en met de regel die eindigt op `paths.items()))` naar een nieuw bestand met de naam `make-owners.py` in de map direct boven je labmap.
+
+Controleer vanuit de hoofdmap van het lab of **`.github/CODEOWNERS`** al bestaat voordat je **`python3 ../make-owners.py`** uitvoert. Het script overschrijft het hele bestand. Gebruik een nieuw lab als je al eigendomsregels hebt. Vul per vraag één gebruikersnaam in en controleer daarna alle 12 vermeldingen. Controleer of naast `/requirement.json` de productverantwoordelijke staat en naast `/runbook.md` de verantwoordelijke voor het beheer.
+
 ```bash
 python3 - <<'PY'
 from pathlib import Path
@@ -207,6 +211,8 @@ Voorstellen -> Issues en voorstelbranches
 | **Admin publiceert ondanks regel** | Geteste identiteit omzeilt de grens | Controleer bypassinstellingen en grants |
 
 **Registreer rol en actie zonder accountdetails bloot te geven** in gedeeld cursusbewijs. Houd native actorrecords privé beschikbaar voor de reviewer. Leg regelconfiguratie, ondernomen bewerking, weigering en de resulterende beschermde revisie samen vast.
+
+**Test een pad met twee exemplaren.** Vraag een beoordelaar waar de gepubliceerde bewaartermijn na samenvoeging te vinden is. Het bestand `config.json` in de hoofdmap van de beschermde tak levert de ingestelde waarde. De kopie onder `baseline/` levert testgegevens. Noemt een lezer op basis daarvan zeven dagen, voeg dan het volledige bronpad en de tak toe aan de kaart.
 
 ## Controle op volledigheid van de opslagplaats
 

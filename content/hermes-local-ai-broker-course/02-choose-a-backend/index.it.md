@@ -159,6 +159,12 @@ Non ricalcolare qui i budget completi. Le guide hardware fanno già i calcoli:
 - [Guida a modello IA locale, GPU e contesto](/articles/local-ai-model-gpu-context-guide/) per abbinare la dimensione del modello a scheda e contesto.
 - [Corso su server IA locale sicuro](/local-ai-secure-server-course-start/) per la build end-to-end.
 
+### Calcola lo spazio rimanente
+
+Nell’esempio da **11,8 GB**, dividi 11,8 miliardi di byte per 1.073.741.824 per ottenere circa **10,99 GiB**. Se carichi tutti questi byte su un dispositivo da 16 GiB, restano circa **5,01 GiB** prima delle altre allocazioni. Se lo schermo e le altre attività occupano già 2 GiB, restano circa **3,01 GiB** per il contesto, i buffer di esecuzione e il margine di riserva.
+
+Confronta il picco di utilizzo durante la richiesta più lunga prevista con la capacità disponibile. Una breve risposta in chat non verifica che la richiesta lunga rientri nella memoria.
+
 ## Strata e il caso del modello sovradimensionato
 
 **Strata esiste per un solo compito: eseguire un modello molto più grande della GPU.** Il [progetto Strata](https://github.com/Niko1221/Strata) esegue Qwen3.8-Flash-Next, un modello mixture-of-experts da 125 miliardi di parametri, su un PC da gaming tenendo gli esperti usati di frequente sulla scheda e l'intero insieme di esperti nella RAM di sistema. Il progetto ha licenza MIT ed è basato su llama.cpp e ggml.

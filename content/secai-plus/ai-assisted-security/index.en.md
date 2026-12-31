@@ -1,6 +1,7 @@
 ---
 title: "CompTIA SecAI+ (CY0-001): AI-assisted Security"
 date: 2025-01-01
+lastmod: 2026-12-30
 toc: true
 draft: false
 description: "Master AI-assisted security for the CompTIA SecAI+ CY0-001 exam. Learn AI-enabled security tools, defensive use cases, security automation, CI/CD integration, and how attackers weaponize AI for deepfakes, social engineering, and automated attack generation."
@@ -50,6 +51,8 @@ AI accelerates the core detection and analysis work of a security team.
 
 *Anomaly detection and signature matching are complementary. Signatures catch known threats fast, while anomaly detection catches novel ones the signature database has never seen.*
 
+**Choose the tool by its permissions (3.1).** A reviewer needs help explaining a lint warning. Give an integrated development environment (IDE) plug-in the approved code excerpt. A command-line interface (CLI) plug-in with permission to execute commands adds unnecessary access. For an existing penetration test report, let the assistant summarize the recorded findings and cite each evidence reference. Leave unverified findings open for review.
+
 ## Security Automation
 
 You automate repetitive workflows so analysts spend their time on judgment, not toil. Low-code and no-code tools put automation in reach of non-developers.
@@ -83,6 +86,16 @@ AI strengthens secure development when you build it directly into the continuous
 
 *Model testing belongs in the pipeline now too. Treat the model like any other build artifact, with tests that gate its promotion to production.*
 
+### Test a ticket workflow (3.3)
+
+An agent drafts a ticket from a synthetic alert. A retry delivers the same event twice. *What should the release checks show?*
+
+1. **Unit test.** Check whether the routing function assigns the expected queue for the sample severity.
+2. **Regression test.** Replay both copies. Expect one ticket linked to the original event ID.
+3. **Model test.** Compare the draft with the alert. Reject any draft claiming an analyst approved closure without an approval record.
+
+**Release decision.** Block promotion if two tickets appear. If a limited rollout reveals the same fault, pause writes and restore the previous workflow. Reconcile duplicate tickets separately. Rolling back software leaves records already written in the ticket system.
+
 ## Offensive Misuse of AI
 
 The same capabilities that help defenders also enhance attack vectors. Attackers use AI first to manipulate people and forge content.
@@ -113,6 +126,16 @@ AI also automates the technical side of an attack, compressing work that once to
 | **DDoS** | Coordinating distributed denial-of-service traffic at scale |
 
 *The defender and attacker use the same tools. Your advantage is understanding both well enough to anticipate the next move. When a question describes an AI capability, decide whether it is being used to detect or to deceive.*
+
+**Separate evidence from attribution (3.2).** A honeypot records similar activity from many sources. AI-assisted automation and conventional scripts both fit the observation. Report the timing, source count and observed behavior. Check service availability before describing an outage. A decoy alert alone establishes neither a successful denial of service nor the use of AI.
+
+## Evaluate an assistant before handing over alert triage
+
+A trial contains **200 alerts**, including 10 confirmed incidents. The assistant flags 25 alerts. Analysts confirm eight true incidents among those flags. *How many incidents would automatic closure have missed?*
+
+- **Tool evaluation (3.1).** Precision is 8 ÷ 25, or 32%. Recall is 8 ÷ 10, or 80%. Two incidents stayed in the unflagged queue. Review those misses alongside the 17 false alarms before choosing a threshold.
+- **Impersonation risk (3.2).** One missed report includes a voice message requesting an urgent payment. Verify the request using the existing supplier directory and payment approval process. A realistic voice supplies no independent authorization.
+- **Automation boundary (3.3).** Permit the assistant to draft ticket summaries with event references. Keep closure under analyst control. Replay the two missed cases after a model change and evaluate fresh labeled cases separately to detect regressions.
 
 ## Next Steps
 

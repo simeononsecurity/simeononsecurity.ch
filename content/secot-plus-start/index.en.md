@@ -13,6 +13,8 @@ coverAlt: "Cover image for: CompTIA SecOT+ Course: Complete Study Guide for the 
 coverCaption: "Master CompTIA SecOT+ and Secure Operational Technology Environments"
 ---
 
+**SecOT+ SOT-001 is active.** CompTIA launched the exam on December 8, 2026. Use the [final exam objectives and lesson crosswalk](#final-sot-001-objective-reference) for current study. The draft introduction and table preserve the original course context.
+
 **This is a pre-release topic guide based on draft SOT-001 objectives.** The six topic areas and weights below reflect that draft. They are subject to change. Use the lessons to practice OT safety and security concepts, then compare every topic with CompTIA's final objectives after publication. This guide does not establish exam readiness or claim final certification requirements.
 
 | Draft domain | Title | Draft weight |
@@ -25,6 +27,27 @@ coverCaption: "Master CompTIA SecOT+ and Secure Operational Technology Environme
 | 6.0 | OT Incident Management | 15% |
 
 **Exam details remain unconfirmed in the draft.** Check CompTIA's final objectives for question types, count, duration, passing score, and experience guidance before planning an exam attempt.
+
+## Current Exam Status
+
+SecOT+ has up to 95 multiple-choice and performance-based questions, a 90-minute time limit and a passing score of 750 on a 100–900 scale. Review the [CompTIA SecOT+ certification page](https://www.comptia.org/en-us/certifications/secot/) for current booking details.
+
+### Final SOT-001 objective reference
+
+CompTIA has published the [final SOT-001 objectives, version 2.1 PDF](https://lecbyo.files.cmp.optimizely.com/download/3ae2627223ac11f19647eae88d659b93). This final document confirms the six domain weights as 14%, 17%, 14%, 18%, 22%, and 15%, and objective ranges 1.1–1.5, 2.1–2.5, 3.1–3.4, 4.1–4.6, 5.1–5.5, and 6.1–6.6. Use this final PDF and its subordinate bullets as the exam checklist. The draft labels and historical notes above describe the source used when this guide was first assembled.
+
+| Final domain | Weight | Numbered objective topics |
+|---|---:|---|
+| [1. OT Systems and Safety Foundations](/secot-plus/ot-systems-safety-foundations/) | 14% | 1.1–1.5: safety, OT components, control theory, communications and infrastructure |
+| [2. OT Risk Management](/secot-plus/ot-risk-management/) | 17% | 2.1–2.5: governance, program management, risk assessment, monitoring and change |
+| [3. OT Threat Intelligence](/secot-plus/ot-threat-intelligence/) | 14% | 3.1–3.4: intelligence foundations, historical events, threat landscape and defensive analysis |
+| [4. OT Cybersecurity Architecture, Design, and Engineering](/secot-plus/ot-cybersecurity-architecture-design-engineering/) | 18% | 4.1–4.6: architecture, physical controls, hardware, hosts and applications, network security and identity |
+| [5. OT Security Operations](/secot-plus/ot-security-operations/) | 22% | 5.1–5.5: assets, operational data analysis, remediation, vulnerability management and portable devices |
+| [6. OT Incident Management](/secot-plus/ot-incident-management/) | 15% | 6.1–6.6: frameworks, OT considerations, preparation, response, data analysis and recovery |
+
+The mapping follows the final objective titles at the numbered-topic level. Check every subordinate bullet in the official PDF against the linked lesson and record any missing explanation, scenario, or practice evidence before marking an objective complete.
+
+The practice bank contains 765 questions. The 45 final-outline additions cover 15 concepts, including control acceptance criteria, auditability and incident data collection. Use the bank to check recall, and use the lesson cases to check whether you select and verify controls under operational constraints.
 
 ## Resources
 

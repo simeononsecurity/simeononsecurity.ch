@@ -90,6 +90,8 @@ codex mcp list
 
 **Pour un parcours dans le navigateur uniquement,** lisez la [page officielle AGENTS.md](https://learn.chatgpt.com/docs/agent-configuration/agents-md) et remplissez la même fiche de vérification. Indiquez « non exécuté » pour la découverte et l’exécution des outils. Ce parcours enseigne la vérification des sources, mais ne démontre pas le fonctionnement de MCP.
 
+**Distinguez une réponse utile d’une lecture réussie.** Supposons que la recherche renvoie le bon titre, mais que le délai expire à l’ouverture de la page. Notez que la recherche a réussi et que la lecture reste incomplète. Une visite dans le navigateur fournit une preuve pour vérifier la source. Gardez une trace de l’échec de lecture de l’outil.
+
 ## S’exercer et vérifier
 
 **Votre livrable :** une fiche de connexion de cinq lignes avec le nom du serveur, le nom de l’outil, l’URL source, le résultat observé et la preuve de suppression. Excluez les jetons et identifiants de compte des captures et journaux.

@@ -26,6 +26,20 @@ This course gives you a repeatable writing and review process. An optional [resu
 
 For a deep-dive into the tool itself, read: **[ATS Resume Improver: Free, Self-Hostable AI Resume Optimizer](/articles/ats-resume-improver-ai-powered-resume-optimizer/)**.
 
+## Synthetic practice packet
+
+Use this fictional packet in Modules 5, 7, 8, and 9 when you do not want to use a real posting or resume. It includes a realistic role, evidence-bearing resume, and a mock submission receipt. Keep the same facts across all modules.
+
+**Fictional posting:** Northstar Library seeks a Junior IT Support Technician. Duties include Windows workstation setup, account and group access, ticket documentation, basic network troubleshooting, and explaining fixes to users. The role asks for customer service, clear writing, Windows fundamentals, and basic networking. A+ is preferred. The application accepts PDF or DOCX, asks for a resume, and makes a cover letter optional. Use requisition `NSL-IT-204` and fictional closing date `2026-09-30`.
+
+**Fictional resume evidence:** Jordan Lee completed a six-month help desk internship. Jordan logged 140 tickets, documented first-response steps, prepared 18 Windows laptops using an approved checklist, and escalated 12 network incidents with symptom notes and test results. Jordan completed an A+ study course but has not earned the certification. Jordan built a home lab with two virtual machines and documented three DNS and gateway troubleshooting exercises. Do not invent employer metrics or claim production administrator access.
+
+**Mock submission receipt:** Application submitted for Junior IT Support Technician, requisition `NSL-IT-204`, on fictional date `2026-09-14`. Confirmation `NSL-DEMO-8842`. Status: Submitted. This is a course fixture, not a real application.
+
+Tailor one master resume to the posting and keep one alternate version only when a distinct role family needs a different emphasis. The sample facts stay fixed; edits change order, wording, and emphasis, not experience or results.
+
+This packet resolves the earlier 3–4 base-version suggestion: start with one complete master, then maintain only the variants that serve distinct role families. Do not copy the same resume into several files without a clear audience and evidence-based change.
+
 ______
 
 ## Course Modules

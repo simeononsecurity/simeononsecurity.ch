@@ -98,6 +98,12 @@ python3 task_report.py tasks.json --format invalid
 
 **Comportamento esperado:** os testes passam. Os dois comandos de texto exibem `Total tasks: 4`. O comando JSON retorna um único objeto com `total` 4, `by_status.open` 2 e `by_status.done` 2. Um formato inválido termina com código diferente de zero. Os testes também cobrem uma entrada vazia e uma tarefa sem `status` textual. Leia a saída de erro observada e o código de saída desses casos.
 
+**Verifique os dois casos diretamente.** Os testes da solução de referência capturam a saída do programa. Na pasta imediatamente acima da pasta do laboratório, salve `[]` em um novo arquivo chamado `empty.json` e `[{"id": 1}]` em outro chamado `missing.json`. Mantenha `tasks.json` sem alterações.
+
+1. Execute **`python3 task_report.py ../empty.json --format json`** na raiz do laboratório. Espere um código de saída 0, um total de 0 e um objeto `by_status` vazio.
+2. Execute **`python3 task_report.py ../missing.json --format json`**. Espere um código de saída diferente de zero e uma mensagem de erro que mencione `status`. Confira o código imediatamente com **`echo $?`** em um shell POSIX ou com **`$LASTEXITCODE`** no PowerShell.
+3. Repita a segunda verificação sem `--format json`. Se a contagem em modo de texto funcionar, os dois formatos aplicam regras de entrada diferentes.
+
 | Etapa | Evidência de aprovação | Recuperação se falhar |
 |---|---|---|
 | **Resumo do projeto** | Lembrete indica 19h | Atualize a fonte do cronograma |
@@ -115,6 +121,8 @@ python3 task_report.py tasks.json --format invalid
 **Escreva uma transferência com menos de 180 palavras** fora da pasta do laboratório. Inclua a revisão do requisito, arquivos alterados, comando e resultado exatos do teste, saídas de texto e JSON, verificações de entradas inválidas, registro de uso e ação pendente. Abra uma sessão nova e peça que ela identifique as chaves JSON e diga se o recurso passou.
 
 **Resposta esperada:** a nova sessão cita `total` e `by_status`, aponta a revisão 1, informa apenas verificações observadas e sinaliza qualquer verificação ausente.
+
+**Teste um estado fora do filtro do exercício.** Crie uma lista JSON temporária com uma única tarefa no estado `waiting`. O projeto final conta cada estado presente. Espere um total de 1 e um único estado, `waiting`, com contagem 1. Rejeitar essa entrada imporia as duas opções do filtro anterior a um requisito diferente. Preserve a amostra original.
 
 ## Gabarito e rubrica
 

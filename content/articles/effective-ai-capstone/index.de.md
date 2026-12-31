@@ -98,6 +98,12 @@ python3 task_report.py tasks.json --format invalid
 
 **Erwartetes Verhalten:** Die Tests bestehen. Beide Textbefehle geben `Total tasks: 4` aus. Der JSON-Befehl gibt ein einzelnes Objekt mit `total` 4, `by_status.open` 2 und `by_status.done` 2 zurück. Das ungültige Format liefert einen Fehlercode ungleich null. Die Tests decken auch leere Eingaben und eine Aufgabe ohne String-`status` ab. Lies die beobachtete Fehlerausgabe und den Rückgabecode für diese Fälle.
 
+**Prüfe beide Fälle direkt.** Die Tests der Musterlösung fangen die Programmausgabe ab. Speichere im Verzeichnis direkt oberhalb deines Laborordners `[]` in der neuen Datei `empty.json` und `[{"id": 1}]` in der neuen Datei `missing.json`. Lass `tasks.json` unverändert.
+
+1. Führe **`python3 task_report.py ../empty.json --format json`** im Stammverzeichnis des Labors aus. Erwarte den Rückgabecode 0, die Gesamtzahl 0 und ein leeres Objekt `by_status`.
+2. Führe **`python3 task_report.py ../missing.json --format json`** aus. Erwarte einen Rückgabecode ungleich null und eine Fehlermeldung mit `status`. Prüfe den Code sofort mit **`echo $?`** in einer POSIX-Shell oder mit **`$LASTEXITCODE`** in PowerShell.
+3. Wiederhole die zweite Prüfung ohne `--format json`. Wenn die Zählung im Textmodus gelingt, gelten für die beiden Formate unterschiedliche Eingaberegeln.
+
 | Kontrollpunkt | Erfolgsbeleg | Wiederherstellung bei Fehler |
 |---|---|---|
 | **Projektbrief** | Erinnerung nennt 19 Uhr | Zeitplanquelle neu laden |
@@ -115,6 +121,8 @@ python3 task_report.py tasks.json --format invalid
 **Schreibe eine Übergabe mit weniger als 180 Wörtern** außerhalb des Lab-Ordners. Nenne Revision der Capstone-Anforderung, geänderte Dateien, genauen Testbefehl und Ergebnis, Text- und JSON-Ausgaben, Prüfungen ungültiger Eingaben, Nutzungsprotokoll und offene Aktion. Öffne eine neue Sitzung und bitte sie, die JSON-Schlüssel und den Status des Features zu nennen.
 
 **Erwartete Antwort:** Die neue Sitzung nennt `total` und `by_status`, verweist auf Revision 1, meldet nur beobachtete Prüfungen und kennzeichnet jede fehlende Prüfung.
+
+**Prüfe einen Status außerhalb des Übungsfilters.** Erstelle eine temporäre JSON-Liste mit genau einer Aufgabe im Status `waiting`. Das Abschlussprojekt zählt jeden vorkommenden Status. Erwarte insgesamt 1 Aufgabe und als einzigen Status `waiting` mit der Anzahl 1. Eine Ablehnung würde die zwei Auswahlmöglichkeiten des früheren Filters auf eine andere Anforderung übertragen. Lass die ursprünglichen Beispieldaten unverändert.
 
 ## Lösungsschlüssel und Bewertungsraster
 

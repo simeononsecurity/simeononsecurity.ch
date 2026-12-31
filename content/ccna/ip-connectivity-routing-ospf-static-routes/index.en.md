@@ -135,6 +135,57 @@ On paper, choose between `198.51.100.0/24` and `198.51.100.10/32` for destinatio
 
 Your checkpoint is a port and address map, static-route output, OSPF neighbor and route output, successful end-to-end ping, fault symptom, repair, and final state. Pass when you explain both the forward and return paths and distinguish a router-ID choice from an adjacency failure. [Cisco's OSPF configuration guide](https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/iproute_ospf/configuration/15-mt/iro-15-mt-book/iro-cfg.html) supports the ID selection order. Match exam scope to the [CCNA v1.1 topics](https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301-CCNA-v1.1.pdf).
 
+## Separate OSPF router identity from election preference (objective 3.4)
+
+On a broadcast multiaccess network, OSPF elects a designated router using interface priority first, then router ID to break a tie. A priority of zero excludes an interface from the election. On a point-to-point link, there is no DR/BDR election. The router ID identifies the OSPF process and is not chosen by the interface priority. Verify the network type, current DR/BDR, interface priority, and neighbor state.
+
+A host route identifies one IPv4 address with a `/32` prefix or one IPv6 address with a `/128` prefix. When multiple routes match a destination, the router selects the most specific matching prefix before comparing route preference among equal prefixes. Check the installed route and next hop rather than assuming a broader network route carries the traffic.
+
+## Decode an installed route (3.1 and 3.2)
+
+Read this illustrative entry on R1 after convergence.
+
+```text
+O 198.51.100.0/24 [110/2] via 192.0.2.2, 00:01:10, GigabitEthernet0/1
+```
+
+**O** identifies OSPF. The prefix covers a network with mask `255.255.255.0`. The brackets give administrative distance 110 and OSPF cost 2. R1 forwards toward `192.0.2.2` through G0/1. Compare costs 2 and 8 for otherwise equivalent intra-area OSPF paths. Cost 2 wins.
+
+Separate **route installation** from **packet forwarding**. For the same prefix, the router prefers an eligible static route at distance 1 over OSPF at 110. For each packet, the router uses the longest installed match. A default route with distance 1 loses to the OSPF /24 for SRV1. If no specific route matches, look for the gateway of last resort. Without a matching route or default, the router drops the packet.
+
+## Test four static route types in both families (3.3)
+
+Use two blank lab routers with G0/0 and G0/1 connected in parallel as **separate routed links**. Enable `ipv6 unicast-routing` globally on both. Assign the addresses below and enable both physical interfaces. Use the same prefix length at both ends.
+
+| Interface | R1 | R2 |
+|---|---|---|
+| G0/0, primary | `192.0.2.1/30`, `2001:db8:1::1/64` | `192.0.2.2/30`, `2001:db8:1::2/64` |
+| G0/1, backup | `192.0.2.5/30`, `2001:db8:2::1/64` | `192.0.2.6/30`, `2001:db8:2::2/64` |
+| Loopback0 | Leave unused | `198.51.100.10/24`, `2001:db8:3::10/64` |
+
+Before adding routes, ping each directly attached peer from R1. Then add these pairs in order on R1. After each pair, inspect `show ip route` and `show ipv6 route`. Ping both R2 loopback addresses from R1 using the outgoing interface's address as source.
+
+```text
+ip route 0.0.0.0 0.0.0.0 192.0.2.2
+ipv6 route ::/0 2001:db8:1::2
+ip route 198.51.100.0 255.255.255.0 192.0.2.2
+ipv6 route 2001:db8:3::/64 2001:db8:1::2
+ip route 198.51.100.10 255.255.255.255 192.0.2.2
+ipv6 route 2001:db8:3::10/128 2001:db8:1::2
+ip route 198.51.100.0 255.255.255.0 192.0.2.6 200
+ipv6 route 2001:db8:3::/64 2001:db8:2::2 200
+```
+
+1. Expect the **default**, then the **network**, then the **host** route to provide the longest match. Record the winning prefix each time.
+2. The **floating network routes** have distance 200. Check the configuration for both while the primary network routes still win. Remove the host and default pairs with their exact `no` forms to isolate network failover.
+3. Shut R1 G0/0 in this copy. Expect the /24 and /64 to move to G0/1 via `192.0.2.6` and `2001:db8:2::2`. Repeat both pings. Restore G0/0 with `no shutdown` and verify the primary next hops return. Both paths end on R2, so this test covers a link failure only.
+
+## Compare OSPF network types (3.4)
+
+Return to the saved Lab 3 topology. Record `show ip ospf interface g0/1` on R1 and the equivalent for R2 G0/0. On broadcast Ethernet, identify the elected DR and BDR. A higher-priority router arriving after the election does not displace a healthy DR.
+
+In a copy, apply `ip ospf network point-to-point` at both ends of this two-router link. After convergence, expect a FULL adjacency without DR or BDR roles. Compare network type, router IDs and the remote prefixes with the broadcast baseline. Restore the saved copy before Lab 4.
+
 ## Next Steps
 
 Add network services in [IP Services](/ccna/ip-services-nat-dhcp-qos-snmp/) and protect your routers in [Security Fundamentals](/ccna/security-fundamentals-acls-vpn-layer2-security/). Review the switching base in [Network Access](/ccna/network-access-vlans-spanning-tree-wireless/) and return to the [Cisco CCNA Course](/ccna-start/).

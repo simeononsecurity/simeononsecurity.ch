@@ -179,6 +179,8 @@ Inicia el cronómetro cuando el alumno recibe la pregunta. Deténlo después de 
 
 **Ruta de finalización sin índice:** ejecuta las seis preguntas mediante el mapa y la búsqueda nativa, conserva las filas completadas, explica un fallo de búsqueda o un resultado obsoleto y elige la ruta directa o una reparación del mapa. Un servicio RAG opcional no es necesario para completar el curso. Deja su resultado como No ejecutado cuando no exista un entorno de pruebas aprobado.
 
+**Evalúa una respuesta con la cifra correcta y la fuente equivocada.** Supón que la búsqueda devuelve 30 días de una propuesta sustituida. El requisito vigente también indica 30 días, pero excluye las copias de seguridad. Registra por separado el valor coincidente, la cita obsoleta y la excepción omitida. Exige releer REQ-17 antes de aceptar el alcance.
+
 ## Elige la ruta funcional más sencilla
 
 **Usa la dificultad medida para justificar otro servicio.** Si los registros conocidos se resuelven rápido mediante el mapa, un índice añade trabajo de autorización e invalidación sin resolver un problema demostrado. Si fallan búsquedas repetidas de decisiones desconocidas, compara una prueba de recuperación limitada con esos fallos concretos.

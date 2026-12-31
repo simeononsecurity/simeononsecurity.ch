@@ -67,6 +67,10 @@ In addition to the command line tools mentioned earlier, network administrators 
 | **show config** | The show config command is used to view the configuration of a network device. It displays the running configuration, including interface settings, routing protocols, access control lists (ACLs), and other device-specific configurations. Network administrators often use this command to verify device configurations and troubleshoot configuration-related issues. |
 | **show route** | The show route command shows the routing table of a network device. It displays the routes learned by the device and the associated next-hop routers. Network administrators rely on this command to verify routing information, troubleshoot routing issues, and ensure proper packet forwarding. |
 
+**Configuration check (5.5).** Treat `show config` in the table as a platform-dependent label. On Cisco IOS, use `show running-config` for the active configuration and `show startup-config` for the saved startup configuration. A difference explains why an active change might disappear after a restart.
+
+**Switch check (5.5).** The exam lists `show mac-address-table`. Many Cisco switches use `show mac address-table`. Compare the learned MAC address, VLAN and port with the access port membership in `show vlan`. If a workstation belongs in VLAN 30 but both views place the access port in VLAN 20, check the port assignment before changing the workstation’s IP settings.
+
 ______
 
 ## Considerations when using Network Software Tools and Commands
@@ -138,6 +142,31 @@ Network software tools and command line utilities play a vital role in network t
 - [Nmap Reference Guide](https://nmap.org/book/man.html)
 
 
+## Compare neighbor-discovery protocols (objective 5.5)
+
+LLDP is the IEEE vendor-neutral Link Layer Discovery Protocol. CDP is Cisco's proprietary Cisco Discovery Protocol. Both advertise adjacent-device information such as device identity, port, and capabilities when enabled. Use the protocol supported by both ends, verify the local and neighbor port mapping, and apply policy before enabling discovery on untrusted segments.
+
+## Read power and address-resolution evidence (objective 5.5)
+
+**Power check.** On a supported PoE switch, the `show power` command family reports power information. For example, `show power inline` on a Cisco Catalyst switch reports the switch budget, usage and port status. Suppose the switch has a 120 W budget and 110 W allocated. A new access point requesting 15 W exceeds the remaining 10 W by 5 W. Check the per-port limit and denial reason before blaming the cable.
+
+**Neighbor check.** On a router supporting `show arp`, compare each IPv4 address with its hardware address and local interface. After PC-A reaches SRV1 through R1, expect PC-A to resolve its local gateway's MAC address. R1 resolves the server on the directly connected server VLAN. A missing entry before traffic starts proves little. Repeat the check after an approved connection attempt.
+
+Use the supplied power figures as a reading exercise if your simulator lacks PoE support. Label the calculation separately from any device output you observed.
+
+### Select evidence for a one-way failure (objective 5.5)
+
+A monitoring graph shows requests but no replies. The service owner reports successful transactions. Check the observation point before declaring packet loss.
+
+| Question | Appropriate evidence |
+|---|---|
+| Did the monitor collect both directions? | Compare the switch mirror’s source ports and directions with the documented path. An overloaded mirror destination loses copied packets even when production forwarding succeeds. |
+| Does a dedicated copy of the link exist? | A network test access point (TAP) provides a copy of traffic for analysis. Some taps deliver opposite directions on separate outputs. Verify both inputs in the approved monitoring record. |
+| Did the cable reach the expected outlet? | A toner and probe identify the run. A cable tester checks the wire map. Neither reports radio interference. |
+| Is the wireless channel busy? | A Wi-Fi analyzer shows nearby networks, channels and signal levels. Compare those findings with AP airtime counters. A speed tester measures throughput across the selected path. |
+
+**Decision.** The fictional monitor collected only the request direction. Record a monitoring gap, then compare an approved two-direction sample with the same transaction in the application log. Limit any retained sample to the authorized scope.
+
 ## Next Steps
 
 Continue with [Troubleshooting General Networking Issues](/network-plus/network-plus-course-troubleshooting-general-networking-issues/) and return to the [Network+ course](/network-plus-start/).
@@ -171,4 +200,5 @@ Use Packet Tracer PC Command Prompt: `ipconfig /all`, `arp -a`, `ping 10.10.30.1
 ### Primary references
 
 - [CompTIA Network+ N10-009 exam objectives](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [current N10-009 objectives, version 6.0 PDF](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
 - [Topic source](https://nmap.org/book/man.html)

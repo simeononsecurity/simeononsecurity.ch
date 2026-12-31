@@ -90,6 +90,8 @@ La tabla describe puntos de revisión, no valores predeterminados de seguridad e
 
 **Supón que aparece una conexión MCP en los ajustes, pero no hay herramientas disponibles.** Vuelve a [Estados de conexión MCP](/articles/effective-ai-mcp-server-setup/). Una entrada de servidor guardada no demuestra que la lectura haya funcionado.
 
+**Ensaya una pausa con trabajo acumulado.** Supón que un asistente programado tiene tres borradores pendientes de revisión cuando el responsable pausa la programación. Indica quién revisa la cola, quién custodia los borradores y quién confirma que no quedan envíos pendientes. Mantén en pausa la prueba piloto si nadie se encarga de la cola.
+
 ## Practica y comprueba
 
 **Tu resultado:** una hoja de accesos completada y una decisión: Rechazar, Piloto o Aprobar un uso definido. Indica un activador, un límite de permisos, una pregunta sobre el flujo de datos y una forma de detener al agente.

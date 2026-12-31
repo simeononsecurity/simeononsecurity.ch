@@ -1,6 +1,7 @@
 ---
 title: "ISC2 CISSP: Security and Risk Management"
 date: 2025-01-01
+lastmod: 2026-12-30
 toc: true
 draft: false
 description: "Master Security and Risk Management for the ISC2 CISSP exam. Learn professional ethics, security concepts, governance, compliance, risk management, supply chain risk, and awareness."
@@ -38,6 +39,8 @@ You apply the **5 Pillars of Information Security**. The classic **CIA triad** i
 | **Authenticity** | The source of data or a message is genuine |
 | **Non-repudiation** | A party cannot deny an action they took |
 
+**Non-repudiation** gives a reviewer evidence to evaluate a disputed action. For a signed payment approval, check the signed record, the signer’s authority and who controlled the signing key. Shared credentials weaken attribution even when the signature verifies.
+
 ## Security Governance
 
 **Security governance** aligns the security function to business strategy, goals, and objectives. Security exists to support the mission, not to block it. You translate business needs into a hierarchy of documents:
@@ -49,6 +52,12 @@ You apply the **5 Pillars of Information Security**. The classic **CIA triad** i
 | **Procedure** | Step-by-step instructions | Yes |
 | **Guideline** | Recommended best practice | No |
 
+### Put a policy into practice (1.6 and 1.8)
+
+A payroll **policy** requires independent approval for bank changes. The **standard** requires two distinct staff identities. The **procedure** tells the clerk how to submit the change and the supervisor how to verify and record approval. A **guideline** suggests a quiet location for verification calls.
+
+When a supervisor leaves, **termination procedures** should revoke access and reassign pending approvals. Name a policy owner, publish the approved revision and train both roles. *Check one pending request after a departure. The new approver should see the request, and the former supervisor should lose access.*
+
 ## Legal, Regulatory, and Compliance
 
 You understand the **investigation types** because each has a different burden of proof and goal:
@@ -59,6 +68,10 @@ You understand the **investigation types** because each has a different burden o
 - **Regulatory** - a government regulator enforcing rules
 - **Industry standards** - frameworks like PCI DSS
 
+**Jurisdiction matters (1.4 and 1.5).** The civil and criminal examples above describe common US trial standards. At intake, identify who owns the inquiry, which records need preservation and who has authority to release them. Ask counsel to check privacy, licensing, export restrictions and cross-border transfer obligations before sharing evidence with a foreign supplier.
+
+**Cybercrime and breach duties (1.4 and 1.5)** raise separate questions. A suspected attempt to divert a payment warrants investigation even if no personal records left the company. An accidental disclosure to the wrong recipient needs a privacy assessment even without evidence of criminal intent. Document the facts, preserve relevant records and ask counsel which reporting deadlines apply.
+
 ## Business Continuity
 
 You identify **Business Continuity (BC)** requirements through a **Business Impact Analysis (BIA)**. The BIA finds critical processes and sets the key recovery metrics:
@@ -68,6 +81,8 @@ You identify **Business Continuity (BC)** requirements through a **Business Impa
 | **RTO** | Recovery Time Objective, how fast you must restore a process |
 | **RPO** | Recovery Point Objective, how much data loss you can accept |
 | **MTD** | Maximum Tolerable Downtime before the business fails |
+
+**Budget time for the business process (1.7).** A payroll team tolerates eight hours of disruption before missing a payment deadline. An application recovery target of five hours leaves three hours for reconciliation and release. A four-hour reconciliation would exceed the limit even if IT met its target. Include the bank's cutoff and any manual fallback in the impact analysis.
 
 ## Risk Management
 
@@ -89,6 +104,14 @@ You then pick a **risk response**:
 
 You ground this in **risk frameworks** such as **ISO 27005**, **NIST RMF (SP 800-37)**, **COBIT**, **SABSA**, and **PCI DSS**.
 
+### Measure risk improvement (1.9 through 1.11)
+
+Use **STRIDE** to examine a payroll transfer. For each data flow, consider spoofing, tampering, repudiation, information disclosure, denial of service and elevation of privilege. An unauthorized bank change threatens integrity. A supplier retaining unnecessary account details creates a separate privacy risk even when every payment reaches the right recipient.
+
+Set **minimum supplier requirements** for change approvals and data deletion. Agree on a deadline for reporting exceptions. Sample approval records and deletion evidence separately. Send internal findings to the risk owner and report externally when the contract or applicable law requires disclosure.
+
+*What would show greater **risk management maturity**?* A one-time review finds a late deletion. A repeatable program measures overdue deletions each month, assigns corrective work and verifies the trend after the supplier changes its process.
+
 ## Supply Chain Risk Management
 
 **SCRM** addresses risk from vendors and suppliers. Watch for product tampering, counterfeits, and weak vendor security. A silicon root of trust supports hardware integrity checks. An **SBOM** lists components within its declared scope and helps identify affected dependencies. Verify its freshness and coverage before treating an absent component as absent from the product.
@@ -96,6 +119,44 @@ You ground this in **risk frameworks** such as **ISO 27005**, **NIST RMF (SP 800
 ## Security Awareness and Training
 
 People are the most common attack vector, so you build a **security awareness, education, and training program**. Awareness changes behavior, training builds skill, and education builds understanding. You measure it with simulated phishing and track improvement over time.
+
+**Refresh the exercise (1.12)** when a supplier starts accepting cryptocurrency. Ask staff whether a blockchain record proves the receiving address belongs to the supplier. *A recorded transfer shows the destination address. Verify ownership through an established supplier contact before approving a change.*
+
+## Review a payroll contractor's transfer
+
+A payroll contractor moves to recruiting. HR reports the transfer on time, but the contractor still belongs to the payment approval group. *Which control failed, and how would you show the fix worked?*
+
+- **Personnel security (1.8)** starts with screening appropriate to the role, agreements and a named sponsor. Require the sponsor to review access on transfer and set an end date for the new role. Revoke obsolete physical and logical access.
+- **Threat modeling (1.10)** follows the payroll export from the application to the bank. Mark where control changes hands. An obsolete approver role creates a path to unauthorized release. Separate preparation and approval, then check whether the former approver still has effective access.
+- **Due care and due diligence (1.3)** work together. Management sets the separation requirement and funds enforcement. A reviewer samples transfers against access records and follows up on exceptions. For training (1.12), compare overdue removals per transfer before and after the sponsor exercise.
+
+## Reassess governance during acquisition and update the program (1.3, 1.4, and 1.12)
+
+An acquisition can inherit policies, liabilities, systems, identity stores, contracts, and unresolved findings. A divestiture can leave orphaned accounts, shared data, and unclear service ownership. Add each change to governance review and assign owners for integration or separation decisions.
+
+Cross-border data handling needs jurisdiction-specific review. GDPR, CCPA/CPRA, China's PIPL, and South Africa's POPIA differ in scope and duties. Map processing and transfers with legal counsel rather than treating one privacy framework as a substitute for another.
+
+Security-awareness programs need recurring content review and measurable practice. Use champion-led discussions, short scenario exercises, and carefully designed gamification to reinforce decisions. Review content after policy, threat, technology, or incident changes. Measure behavior and reporting quality, not quiz completion alone.
+
+## Decide whether to approve a payroll supplier (1.3, 1.4 and 1.7 through 1.12)
+
+A supplier plans to move payroll processing abroad. Ask the governance committee to name a decision owner. Have counsel review software licensing, intellectual property rights, import and export controls, cross-border transfers and breach reporting duties. A FedRAMP authorization for a cloud service addresses a defined scope. Check which services and customer duties fall outside the assessment.
+
+- **Continuity and personnel.** Include the bank cutoff and the supplier’s recovery time in the business impact analysis. Require lawful screening appropriate to each role, signed confidentiality terms and a named sponsor before onboarding contractors.
+- **Risk measurement.** Model a false payment approval at the supplier boundary. Separate approvers to prevent the error, reconcile payments to detect discrepancies and document how to correct them. Track overdue reviews each month and escalate repeated misses to the risk owner.
+- **Supplier assurance.** A physically unclonable function (PUF) uses manufacturing variation to help identify a device. Device identity alone gives no assurance about later software changes or unauthorized implants. Check supplier provenance, update commitments and the software bill of materials.
+- **Training.** Give staff a fictional AI-generated voice request to redirect payroll. Measure how often staff use the approved callback procedure and report the request.
+
+### Choose a framework by purpose (1.3 and 1.9)
+
+| Management question | Starting point |
+|---|---|
+| **Who directs and evaluates enterprise technology?** | COBIT defines governance and management objectives. |
+| **How do business needs shape the security architecture?** | SABSA traces security requirements to business goals. |
+| **How should a team manage information security risk?** | ISO/IEC 27005 offers risk management guidance. |
+| **How should a system owner select, assess and monitor controls?** | The NIST Risk Management Framework connects these activities across the system lifecycle. |
+
+*Check binding requirements first.* A payroll supplier accepting card payments for another service still needs a **PCI DSS scope assessment** for the relevant payment environment. An enterprise governance review alone does not establish payment security compliance.
 
 ## Next Steps
 

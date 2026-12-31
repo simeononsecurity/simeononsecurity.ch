@@ -100,6 +100,8 @@ Relatório: arquivos alterados, comandos, resultados observados e questões não
 
 **Seu resultado:** salve o pacote final e uma explicação de uma linha para uma condição de parada. Entregue-o a um agente de programação na próxima lição prática ou responda manualmente aos resultados esperados no roteiro de estudos.
 
+**Tente atender aos requisitos do pacote de tarefas com uma solução incorreta.** Um programa que retornasse 2 para qualquer um dos filtros aceitos acertaria o resultado da amostra. Peça uma segunda verificação com uma lista temporária de duas tarefas abertas e uma concluída. Espere 3 tarefas no total, 2 abertas e 1 concluída. Mantenha a amostra fornecida intacta.
+
 ## Verifique o entendimento
 
 1. **Pergunta:** o que torna um pacote de tarefas verificável? **Resposta:** Uma fonte, arquivos permitidos, verificações observáveis e uma condição de parada.

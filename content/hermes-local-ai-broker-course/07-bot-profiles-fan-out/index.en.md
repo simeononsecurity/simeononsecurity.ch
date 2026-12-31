@@ -173,6 +173,12 @@ Run this checklist before you mark any card done.
 
 > **Key Takeaway:** a green status line is not verification. The dispatcher reports a worker idle a short time after its run closes, so read the card's terminal event, not the status line, to confirm a run ended.
 
+### When a parent changes after review
+
+Suppose both drafts pass review, then the license researcher corrects a source. Compare the source revisions used by each draft. Reopen the affected draft and review its changes before accepting the combined result. Keep an unaffected draft only when its inputs still match.
+
+Record each **parent card ID**, the source revision, the draft revision and the final review decision together. A reviewer checking yesterday’s draft has no evidence for today’s revision.
+
 ## Common Mistakes
 
 | Mistake | What happens | Fix |

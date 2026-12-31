@@ -90,6 +90,8 @@ codex mcp list
 
 **Für einen reinen Browserweg** lesen Sie die [offizielle AGENTS.md-Seite](https://learn.chatgpt.com/docs/agent-configuration/agents-md) und füllen dasselbe Prüfprotokoll aus. Kennzeichnen Sie Werkzeugerkennung und -ausführung mit „nicht ausgeführt“. Dieser Weg vermittelt Quellenprüfung, belegt aber keinen MCP-Betrieb.
 
+**Unterscheiden Sie eine hilfreiche Antwort von einem erfolgreichen Lesezugriff.** Angenommen, die Suche liefert den richtigen Seitentitel, doch beim Öffnen läuft die Zeit ab. Vermerken Sie die Suche als erfolgreich und das Lesen als unvollständig. Ein Aufruf im Browser liefert einen Beleg für die Quellenprüfung. Halten Sie den fehlgeschlagenen Lesezugriff des Werkzeugs weiterhin fest.
+
 ## Üben und prüfen
 
 **Ihr Ergebnis:** ein fünfzeiliger Verbindungsnachweis mit Servername, Werkzeugname, Quell-URL, beobachtetem Ergebnis und Entfernungsnachweis. Screenshots und Protokolle dürfen keine Tokens oder Kontokennungen enthalten.

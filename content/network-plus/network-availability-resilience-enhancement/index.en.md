@@ -58,6 +58,26 @@ ______
 Network availability and resilience are paramount for businesses in today's digital landscape. High availability and disaster recovery strategies, load balancing, multipathing, NIC teaming, redundant hardware, clustering, and robust facilities and infrastructure all contribute to ensuring uninterrupted network operations. By implementing these measures, organizations can minimize downtime, mitigate risks, and maintain a reliable and resilient network infrastructure.
 
 
+## Distinguish resilience modes and continuity exercises (objective 3.3)
+
+In active-passive design, a standby component takes over after a failure or planned transfer. In active-active design, multiple components serve traffic at the same time and need a tested distribution and failure policy. Validate data consistency, health checks, session behavior, capacity, and failback for the selected design.
+
+A tabletop exercise discusses decisions and coordination without changing systems. Validation testing executes controlled recovery steps to confirm technical results. Record the test scope, expected outcome, observed outcome, exceptions, owner, and remediation date. A tabletop alone does not prove that a restore or failover works.
+
+### Test the failure domains on paper (objective 3.3)
+
+Use this fictional worksheet alongside the link failover checkpoint. For each row, predict which service survives before reading the expected outcome.
+
+| Design and failure | Expected outcome | Evidence for a validation test |
+|---|---|---|
+| A VRRP pair shares a client gateway. The active router fails. | The backup takes over the virtual address if the backup and its path remain healthy. | Check the new role and a successful client transaction through the remaining router. |
+| A load balancer serves two active cluster nodes. One fails. | Health checks remove the failed node. The survivor needs capacity for the full workload. | Compare request errors and latency before and after the membership change. |
+| Both power supplies use the same PDU. The PDU loses power. | Both supplies lose their source. | Trace each feed to an independent power path in the proposed design. |
+| Two providers use the same building entry conduit. The conduit fails. | Both circuits lose connectivity. | Compare documented physical routes and verify an independent path. |
+| A warm site has equipment but lacks the latest backup. | Recovery requires a usable copy and a tested restore procedure. | Measure the age of the restored data and time to the first successful user transaction. |
+
+Record predictions separately from observations. A tabletop review identifies shared dependencies. Only a scoped validation test provides measured recovery times.
+
 ## Next Steps
 
 Continue with [Backup and Restore](/network-plus/network-plus-course-backup-restore-network-stability-resilience/) and return to the [Network+ course](/network-plus-start/).
@@ -87,3 +107,4 @@ Connect R1 G0/2 to R2 G0/2. On R1 enter `interface g0/2`, `ip address 10.255.0.5
 ### Primary reference
 
 - [CompTIA Network+ N10-009 exam objectives](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [current N10-009 objectives, version 6.0 PDF](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

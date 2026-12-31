@@ -15,6 +15,21 @@ coverCaption: "Master Linux Security for the XK0-006 Exam"
 
 **Security** makes up **18%** of the **CompTIA Linux+ (XK0-006)** exam. This module teaches you how to lock down a Linux system through permissions, access control, authentication, mandatory access controls, firewalls, and auditing. *The system management skills from the previous module make every step here faster.*
 
+## Trace a denied request (3.1)
+
+A user signs in successfully but receives a denial when changing a system setting. **Separate authentication from authorization** before resetting a password.
+
+| Question | Evidence |
+|---|---|
+| **Who signed in?** | Inspect the service’s PAM stack and identity source. SSSD or Winbind connects Linux to centralized identities. Samba supports Windows domain and file sharing integration. |
+| **Who approved the action?** | Polkit evaluates policy for participating system services. A successful login grants no automatic right to perform each action. |
+| **What happened?** | Correlate service journal entries with audit events by time, user and action. Check configured `audit.rules` against active audit coverage. |
+| **Where did the record go?** | Follow rsyslog destinations and logrotate retention rules before declaring an event missing. |
+
+*If the journal records a policy denial after successful authentication, review the action and group mapping first.* Record the exact decision and any gaps in audit coverage.
+
+**Directory check.** On a host managed by realmd, **`realm list`** shows configured domains by default. Compare the domain with the expected identity source, then verify the affected user’s group lookup through SSSD or Winbind. Enrollment alone proves neither a successful login nor permission to change a setting.
+
 ## File Permissions and Ownership
 
 Every file has three permission sets, one each for the **owner (u)**, **group (g)**, and **others (o)**. Each set holds **read (r)**, **write (w)**, and **execute (x)** bits.
@@ -105,6 +120,14 @@ alice   ALL=(ALL:ALL) ALL
 
 Drop custom rules into **/etc/sudoers.d/** instead of editing the main file. *Grant the narrowest command set that does the job, since NOPASSWD on a broad command is an easy escalation path.*
 
+### Review privileged access (3.3)
+
+A **sudo group** or **wheel group** grants only the rights defined in local policy. **`sudo -i`** requests a login shell under sudo policy. **`su -`** switches to a target login environment through its own authentication policy. Prefer a named administrative action over a root session. **`NOEXEC`** limits subprocess execution for supported programs and systems. Never rely on this tag for full isolation.
+
+**File attributes** apply alongside ordinary modes. **`lsattr`** displays them and **`chattr`** changes them on supported filesystems. An immutable file resists changes and removal. An append-only file accepts additions at the end but rejects overwriting existing bytes.
+
+**Check.** A log writer appends successfully, yet rotation fails. Inspect the file attributes and directory permissions before granting broader privileges. Compare setuid and setgid programs with the package baseline and remove unnecessary privileges through an approved change.
+
 ## PAM and Password Policy
 
 **PAM (Pluggable Authentication Modules)** controls how services authenticate. Configuration lives in **/etc/pam.d/**.
@@ -124,6 +147,14 @@ Set aging policy in **/etc/login.defs** and per account with **chage**:
 chage -M 90 -m 7 -W 14 alice   # max 90 days, min 7, warn 14
 chage -l alice                 # show aging settings
 ```
+
+### Review account protections (3.4)
+
+**Length and breached-password screening** address different risks. Check new passwords against an approved local blocklist without sending a password to an external service. Password history limits reuse. Apply expiration according to policy and require a change after known compromise. The aging example above illustrates syntax, not a universal schedule.
+
+**`pam_tally2`** appears in older configurations. Inspect the installed PAM stack before choosing a lockout mechanism. For a service identity, **`/sbin/nologin`** refuses interactive shell use where installed. **`/bin/rbash`** restricts selected shell operations but provides no general security boundary.
+
+*If a background service needs file access only, grant the service identity access to its working directory and test the job without a root login.*
 
 ## SSH Hardening
 
@@ -146,6 +177,16 @@ sudo systemctl restart sshd
 ```
 
 *Keep an active SSH session open while you change sshd_config, so a mistake does not lock you out.*
+
+### Restrict remote features
+
+**SSH keys** prove possession of a private key. A password authenticates through a shared secret. An **SSH agent** performs signing for a client. Restrict agent forwarding, SSH tunneling and X forwarding to documented needs. When **`AllowUsers`** and **`AllowGroups`** both apply, check both lists.
+
+**Policy check.** A transfer account needs no graphical session. In the effective OpenSSH server settings, **`X11Forwarding no`** disables forwarding of X applications. Check **`AllowTcpForwarding`** separately for TCP tunnels through SSH. Review shell access independently before treating a forwarding restriction as isolation.
+
+For a **file transfer account**, restrict the session to SFTP, use a properly owned chroot directory and keep writable uploads in a child directory. Prefer encrypted access over Telnet, plain FTP or TFTP. **fail2ban** responds to matching log events with temporary restrictions. Check recovery access and false positives.
+
+**Boot check.** UEFI Secure Boot verifies trusted boot components. Review unused filesystem drivers separately and confirm recovery media requirements before disabling any driver.
 
 ## SELinux and AppArmor
 
@@ -179,6 +220,12 @@ sudo aa-complain /etc/apparmor.d/usr.sbin.nginx   # log only, do not block
 
 Restore the enforcing state after any approved, temporary permissive test. Record the original state and the test result.
 
+### Interpret SELinux evidence
+
+**Enforcing** blocks forbidden access. **Permissive** logs denials without blocking them. **Disabled** leaves SELinux policy inactive. **`setenforce`** switches an active system between enforcing and permissive modes. **`getsebool`** reads policy switches and **`sealert`** helps interpret recorded denials.
+
+*If a label correction disappears after relabeling, check the persistent file context mapping.* **`chcon`** changes a current label. An approved **`semanage fcontext`** mapping supplies the expected label for **`restorecon`**.
+
 ## Host Firewalls
 
 Control traffic at the host with one of three tools.
@@ -205,6 +252,17 @@ sudo nft add rule inet filter input tcp dport 22 accept
 sudo iptables -A INPUT -p tcp --dport 22 -j ACCEPT
 sudo iptables -L -n -v
 ```
+
+### Check a firewall change (3.2)
+
+A service works until the firewall reloads. **Compare runtime and permanent rules** for the zone assigned to the incoming interface. Runtime settings govern current traffic. Reloading firewalld replaces runtime settings with permanent configuration.
+
+- **Named services** group ports and protocols. A direct port rule describes a specific transport endpoint. Rich rules add conditions such as source networks and logging.
+- **Uncomplicated Firewall (UFW)** accepts port rules and application profiles. Inspect the profile’s actual ports before approving access.
+- **Netfilter** supplies kernel packet handling. The **`ipset`** utility groups addresses for matching in compatible rules. Check which firewall manager owns the active policy.
+- **`net.ipv4.ip_forward`** controls IPv4 forwarding. Network address translation changes packet addresses or ports. Routing and filtering still govern delivery.
+
+*Test one intended client and one excluded client against the disposable service before and after reload.* If access changes after reload, compare the effective zone, service definition and saved rules before widening access.
 
 ## Logging and Auditing
 
@@ -253,6 +311,55 @@ gpg -e -r alice@example.com doc   # asymmetric, for a recipient
 gpg -d secret.txt.gpg             # decrypt
 gpg --verify package.sig package  # confirm a signature
 ```
+
+## Connect identity and firewall concepts to observed behavior (3.1–3.3)
+
+SSSD and Winbind provide client-side integration with remote identity services. LDAP is a directory access protocol. Kerberos provides ticket-based authentication. A deployment can use these pieces together, but one does not replace the others. Trace the client, resolver, directory, authentication service, and group lookup path.
+
+A stateless firewall evaluates each packet against rules without tracking a connection. A stateful firewall tracks connection state. DNAT changes a destination address, SNAT changes a source address, and PAT maps multiple flows through transport-layer ports. Forwarding controls whether the host routes traffic between interfaces. Record both the translation rule and the route/forwarding decision.
+
+LUKS2 protects block-device data at rest. TLS protects data in transit between endpoints. A hash provides an integrity fingerprint but not keyed authentication. HMAC combines a secret key and hash function to authenticate a message. Linux vendors may backport security fixes without changing the upstream-looking version string, so check the distribution advisory and package changelog. OpenSCAP evaluates system compliance against a profile; CIS Benchmarks provide configuration guidance; AIDE detects file integrity changes. These tools provide different evidence.
+
+Before restricting remote access, confirm an independent console path, membership in the approved `sshusers` group, and a fresh key-based login from the intended client. Keep the existing session until the new path works. A configuration line alone does not prove that the account can reconnect.
+
+### Add MFA to Linux access control
+
+MFA combines independent factor types: something you know, have, or are. Two passwords remain one factor type. Apply MFA to privileged and remote sign-ins where the identity system supports it, protect recovery methods, and document tightly scoped exceptions for service accounts. Test a normal sign-in and recovery path before enforcing a policy broadly.
+
+## Choose data protection (3.5)
+
+A lost laptop and an untrusted web certificate require different controls.
+
+| Exposure | Protection and limit |
+|---|---|
+| **Offline storage** | LUKS2 protects a block device. Argon2 derives key material from a passphrase in supported key slots. A mounted volume still needs file permissions. |
+| **Exported files** | GPG protects a file beyond the original disk. Confirm the recipient identity and recovery path before transfer. |
+| **Network traffic** | WireGuard protects traffic between tunnel peers. Applications using OpenSSL or LibreSSL still need appropriate TLS versions and certificate validation. |
+| **Changed content** | Compare a SHA-256 digest with a trusted reference. Use HMAC when producer and verifier share a secret and need message authentication. |
+
+**Certificate check.** Treat the self-signed example above as an isolated exercise. For a public service, choose a no-cost or commercial issuer trusted by intended clients. Check the name, dates, intermediate chain and trusted root. *Retire obsolete protocols and weak algorithms after testing supported clients against the replacement policy.*
+
+## Review an audit finding (3.6)
+
+A scanner flags an old package version. Record the **CVE identifier** for the vulnerability and **CVSS score** for technical severity. Compare the installed distribution release with the vendor’s fixed build. Review service exposure separately. A backported patch addresses the vulnerability while a configuration error might still expose an unintended service.
+
+1. **Validate the source.** Check repository trust, package signature and software supply chain records. Compare installed files with trusted package records. A valid package signature alone says nothing about subsequent edits.
+2. **Correlate findings.** Compare existing port inventory and protocol analyzer reports with approved services. Review anti-malware alerts, **rkhunter** findings and unexpected integrity changes as possible indicators of compromise. Preserve evidence and follow the response plan.
+3. **Check notices.** **`/etc/issue`** supplies a local pre-login notice. **`/etc/issue.net`** serves remote services configured to use the file. **`/etc/motd`** supplies a post-login message where enabled.
+4. **Plan retirement.** File overwrites with **`shred`**, block copies with **`dd`** and destructive write tests with **`badblocks`** provide no general assurance across flash remapping, snapshots or backups. Use the approved media-specific sanitization method. Cryptographic erasure requires prior encryption and control of every recoverable key copy.
+
+*Close the finding only after recording the fixed build, effective service configuration and verification evidence.*
+
+## Verify the Effective Rule, Policy and Audit Trail (3.2 to 3.4 and 3.6)
+
+| Ticket | Read-back evidence |
+|---|---|
+| An approved firewall change disappears after reload | Check the active rules and the configuration that reloads. A named service may describe several ports or protocols. Compare the rule, zone and bound interface before persisting the change. |
+| A service worker is allowed to perform one privileged task | Review the assigned identity and approved command scope. A password-free sudo rule changes the authentication requirement for the matched rule. A no-exec rule limits subprocess launching where supported. Verify expected permissions and use least privilege and service isolation for the actual boundary. |
+| A file remains unreadable after a permission change | Compare ownership, mode and ACLs with the effective process identity. Examine the applicable mandatory policy separately. SELinux enforcing applies policy decisions, permissive records relevant denials without enforcing them, and disabled leaves SELinux policy inactive. |
+| An account appears idle in a shared environment | Verify its owner, current duties, activity and recovery requirements before changing access. Limit services to their intended identities. Review compromised-credential findings using the approved check, without copying stored passwords or keys into public tools. |
+
+Use the audit trail to confirm which approved source installed a package and which changes occurred later. Verify logging and retention before using a missing event as evidence. Document accepted exceptions, responsible owners and evidence of closure.
 
 ## Next Steps
 

@@ -108,6 +108,8 @@ Gesamt = Eingabekosten + Ausgabekosten + separate Werkzeuggebühren
 
 **Dein Ergebnis:** Kopiere diesen Nachweis und fülle ihn nach deinem eigenen Lauf aus. Ersetze „beobachtet“ nur durch eine Ausgabe, die du selbst gesehen hast. Wähle Akzeptieren, wenn alle erforderlichen Prüfungen bestehen, Überarbeiten, wenn die Korrektur klar begrenzt ist, und Stoppen, wenn Quelle, Umfang oder Zugriff unklar sind.
 
+**Prüfe, ob der Test aus dem falschen Grund erfolgreich ist.** Schon die Ausgangsversion weist zusätzliche Argumente zurück. Ein ungültiger Filter allein sagt daher wenig aus. Prüfe, ob die Fehlermeldung den nicht unterstützten Wert nennt und ob beide gültigen Filter funktionieren. Erscheint bei allen drei Eingaben der Hinweis zur Verwendung, führst du vermutlich die Ausgangsversion oder die falsche Arbeitskopie aus.
+
 ## Verständnis prüfen
 
 1. **Frage:** Belegt eine bestandene Starter-Basis, dass die gewünschte Funktion vorhanden ist? **Antwort:** Nein. Prüfe nach der Bearbeitung das neue Abnahmeverhalten.

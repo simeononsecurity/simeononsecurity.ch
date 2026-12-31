@@ -103,6 +103,12 @@ Get-NetTCPConnection -LocalPort 11434 -State Listen
 
 Pass when the local address is loopback. A listener on `0.0.0.0`, `::`, or a LAN address needs immediate review.
 
+### Grade the reply and the connection separately
+
+Suppose the API returns a valid response with **READY.** including a period. Record a successful response and a failed exact-text check. Keep the original text so a later comparison shows the extra character. If the response contains an error instead of assistant content, resolve the API failure before scoring instruction following.
+
+For the backup prompt, flag any claim such as “the restore succeeded.” The model received no restore log. A useful answer names evidence to inspect, such as a file comparison and an application read from the restored copy.
+
 ## Advanced llama.cpp Path
 
 The official [llama.cpp build guide](https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md) covers current platform options. Build the CLI and server from a trusted checkout, then record the commit or release.

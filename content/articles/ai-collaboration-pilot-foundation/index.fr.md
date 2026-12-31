@@ -123,6 +123,8 @@ PASS: consistency only, human approval remains required
 
 **Commencez par une extraction vierge pour chaque exécution.** L’étape `cp -R baseline candidate` suppose que `candidate/` n’existe pas. Supprimez un répertoire candidat jetable uniquement après avoir sauvegardé les preuves nécessaires, ou extrayez l’archive dans un nouveau répertoire vide. Copier dans un candidat existant crée des enregistrements imbriqués ou obsolètes.
 
+**Lisez la proposition avant toute modification.** Dans la version de départ, la proposition `PROP-042` indique sept jours dans les champs `from_days` et `to_days`. L’exigence comporte déjà le champ `approved`. À ce stade, la réussite du contrôle indique que les enregistrements concordent sur la durée de sept jours. Classez ce résultat avec les résultats de référence pour que personne ne prenne la réussite du premier contrôle pour une preuve du passage à trente jours.
+
 ## Définir les tests d’acceptation
 
 | Cas | Raisonnement attendu | Preuve |

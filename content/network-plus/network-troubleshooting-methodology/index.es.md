@@ -84,3 +84,24 @@ ______
 La solución de problemas de red es un proceso sistemático que consiste en identificar y resolver problemas en las redes informáticas. Siguiendo una metodología bien definida, los profesionales de TI pueden diagnosticar y solucionar eficazmente los problemas de red, minimizando el tiempo de inactividad y garantizando un rendimiento óptimo de la red.
 
 Recuerde recopilar información, establecer teorías basadas en el modelo OSI, probar esas teorías, crear un plan de acción, aplicar soluciones, verificar la funcionalidad del sistema y documentar todo el proceso. Siguiendo estos pasos y utilizando las herramientas adecuadas, puede convertirse en un experto solucionador de problemas de red.
+
+## Elegir dónde iniciar las pruebas (objetivo 5.1)
+
+PC-A no abre un sitio en SRV1. Pregunta qué cambió, confirma el síntoma y revisa causas sencillas como un cable desconectado o un nombre mal escrito. Registra por separado fallos independientes para evitar que una reparación oculte otro problema.
+
+| Enfoque | Primera comprobación | ¿Qué determina el paso siguiente? |
+|---|---|---|
+| **Ascendente** | Inspecciona el estado del enlace y el cableado. | Si el enlace funciona, revisa la VLAN de acceso y la configuración IP. |
+| **Descendente** | Lee el error de la aplicación y compara el nombre solicitado con el esperado. | Un error de resolución apunta a los ajustes del resolutor y la accesibilidad de DNS. |
+| **Divide y vencerás** | Prueba un servicio que acepte solicitudes por dirección IP. | Si funciona, revisa resolución de nombres y ajustes de la aplicación. Si falla, comprueba puerta de enlace, ruta y filtros. |
+
+Un ping fallido admite varias explicaciones. Confirma si el destino normalmente responde a ICMP antes de atribuir el silencio a una ruta interrumpida.
+
+### Decidir cuándo escalar (objetivo 5.1)
+
+Dos usuarios llaman tras un cambio de escritorio. Uno no ve luz de enlace. El otro accede a la aplicación por dirección pero obtiene un error de resolución de nombres. Abre incidencias separadas y reproduce cada síntoma en el laboratorio autorizado cuando sea posible.
+
+En el primer caso, un cable de conexión probado restablece el enlace y el usuario completa una transacción. Registra la sustitución, etiqueta el cable defectuoso y actualiza el plano de cableado. En el segundo, el resolutor configurado da una respuesta inesperada. Escala al responsable de DNS si modificar la zona excede tus permisos. Incluye consulta, registro esperado, respuesta observada, hora e impacto operativo. Mantén abierta la incidencia hasta que el usuario complete la tarea original por nombre.
+
+
+- [Objetivos vigentes del N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

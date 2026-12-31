@@ -50,4 +50,6 @@ coverCaption: "Check each answer against the evidence and course method."
 - [ ] Revised answers explain the evidence change
 - [ ] The final score reaches 9 out of 10 before capstone work
 
+If a missed answer treated an indicator as a conclusion, rewrite the observation as a fact with its event identifier and time. Then give two possible explanations and the next source you would check. Use that distinction when you retake the quiz.
+
 Complete the [Detection Engineering and Incident Response Capstone](/detection-engineering-incident-response-course/08-capstone/) after you pass the quiz gate.

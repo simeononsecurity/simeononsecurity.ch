@@ -191,6 +191,10 @@ Observed result, limitations, and next decision:
 | **What ends the test?** | A success condition, limit, or stop rule |
 | **What remains afterward?** | An artifact inventory and verified baseline |
 
+## Grade prevention and detection separately
+
+An exercise card asks whether a policy denies a restricted read and whether an analyst receives an alert. The resource log records a denial. The alert queue was unavailable during review. **Mark prevention observed and alert delivery unverified.** Assign the queue review to the monitoring owner and retain the event reference for reconciliation.
+
 ## Self-Check
 
 1. **Seven phases:** Which phases repeat after new evidence appears?

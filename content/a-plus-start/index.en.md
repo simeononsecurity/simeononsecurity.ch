@@ -33,6 +33,8 @@ coverCaption: "Master CompTIA A+ and Launch Your IT Career"
 - [CompTIA A+ Practice Test](/a-plus-practice-test/)
 - [Official 220-1201 Exam Objectives](https://partners.comptia.org/docs/default-source/resources/comptia-a-220-1201-exam-objectives)
 - [Official 220-1202 Exam Objectives](https://partners.comptia.org/docs/default-source/resources/comptia-a-220-1202-exam-objectives)
+- [Official 220-1201 Core 1 objectives, version 4.0 PDF](https://lecbyo.files.cmp.optimizely.com/download/34be017cb73211ef8985a6f347fbf652)
+- [Official 220-1202 Core 2 objectives, version 4.0 PDF](https://lecbyo.files.cmp.optimizely.com/download/cefedfb2b8a511ef809306d06d323538)
 - [Professor Messer's A+ Videos](https://www.youtube.com/playlist?list=PLG49S3nxzAnlGHY8ObL8DiyP3AIu9beFN)
 - [Additional Learning Resources](/recommendations/learning_resources/)
 
@@ -166,3 +168,25 @@ The 220-1202 Core 2 exam now includes **basic AI concepts** you should know:
 -----
 
 Use the current [CompTIA A+ exam objectives](https://www.comptia.org/en-us/certifications/a/) as a checklist beside this course. The lessons and practice test do not replace hands-on support practice. Review all modules, complete the practice test, and explore [courses and playbooks](/courses-and-playbooks/) for additional study paths. When you feel ready, take the [CompTIA A+ Practice Test](/a-plus-practice-test/) to measure your progress before exam day.
+
+## Numbered Objective Crosswalk
+
+Use this table with the official version 4.0 PDFs in Resources. CompTIA presents the Core 1 troubleshooting methodology as a professional practice outside the numbered exam objectives.
+
+| Exam domain | Numbered objectives | Lesson |
+|---|---|---|
+| 220-1201 Mobile Devices | 1.1 to 1.3 | [Mobile Devices](/a-plus/mobile-devices-laptops-smartphones-tablets/) |
+| 220-1201 Networking | 2.1 to 2.8 | [Networking Fundamentals](/a-plus/networking-fundamentals-tcp-ip-wireless-protocols/) |
+| 220-1201 Hardware | 3.1 to 3.8 | [Hardware Components](/a-plus/hardware-components-cpu-ram-storage-motherboards/) |
+| 220-1201 Virtualization and Cloud Computing | 4.1 to 4.2 | [Virtualization and Cloud Computing](/a-plus/virtualization-cloud-computing-concepts/) |
+| 220-1201 Hardware and Network Troubleshooting | 5.1 to 5.6 | [Hardware and Network Troubleshooting](/a-plus/hardware-network-troubleshooting-core1/) |
+| 220-1202 Operating Systems | 1.1 to 1.11 | [Operating Systems](/a-plus/operating-systems-windows-linux-macos/) |
+| 220-1202 Security | 2.1 to 2.11 | [Security](/a-plus/security-threats-vulnerabilities-best-practices/) |
+| 220-1202 Software Troubleshooting | 3.1 to 3.4 | [Software Troubleshooting](/a-plus/software-troubleshooting-windows-apps-malware/) |
+| 220-1202 Operational Procedures | 4.1 to 4.10 | [Operational Procedures](/a-plus/operational-procedures-documentation-communication/) |
+
+Use the bullet details in the official PDFs as the final checklist within each objective. A topic that appears only in the PDF and not in its lesson needs an added study note or practical example before you mark it covered.
+
+## Practice Test Scope
+
+The linked A+ bank currently contains 92 questions and does not label questions with 220-1201 or 220-1202 objective numbers. Use it for extra recall practice, not as evidence that you covered every V15 topic. Check each numbered topic in the official Core 1 and Core 2 PDFs against the matching lesson and add a practical example to your study notes when a topic is missing.

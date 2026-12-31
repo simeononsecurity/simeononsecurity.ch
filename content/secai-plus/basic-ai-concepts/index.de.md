@@ -65,6 +65,12 @@ Nach dem Basistraining passt du das Modell für den Produktivbetrieb an und verk
 - **Modellvalidierung** testet ein trainiertes Modell auf zurückgehaltenen Daten, um zu bestätigen, dass es generalisiert und nicht nur auswendig lernt.
 - Eine **Epoche** ist ein vollständiger Durchlauf des gesamten Trainingsdatensatzes durch das Modell.
 
+### Ein kleineres Modell mit einer Referenz vergleichen
+
+Ein Team möchte Tickets schneller einordnen. Beim **Beschneiden** entfallen ausgewählte Parameter oder Strukturen. Die **Quantisierung** senkt die numerische Präzision. Miss beide Verfahren auf der vorgesehenen Hardware. Keines garantiert mehr Tempo oder gleichbleibende Genauigkeit bei seltenen Klassen.
+
+Vergleiche für **Lernziel 1.1** beide Modelle anhand derselben zurückgehaltenen Fälle. Erkennt die Referenz 19 von 20 dringenden Tickets und das kleinere Modell 15, sinkt die Trefferquote für diese Klasse von 95 % auf 75 %. *Verlangst du für dringende Tickets mindestens 90 % Trefferquote, verwirf das kleinere Modell auch bei höherer Gesamtgenauigkeit.*
+
 ## Prompt-Engineering
 
 Das Verhalten eines Modells steuerst du über die Prompts und Rollen, die du ihm gibst, ohne es neu zu trainieren.
@@ -98,6 +104,8 @@ Modelle sind nur so gut wie ihre Daten. Deshalb verwaltest und prüfst du sie in
 
 *Lineage und Provenienz werden oft verwechselt. Provenienz ist die Herkunft, Lineage ist der gesamte Weg einschließlich jeder Änderung unterwegs.*
 
+**Datenlecks zwischen Teilmengen vermeiden (1.2 und 1.3).** Gruppiere zusammengehörige Einträge nach Vorfall, bevor du Trainings-, Validierungs- und Testdaten trennst. Beschränke bei diesem Vergleich die Datenerweiterung und den Klassenausgleich auf den Trainingssatz. Bewahre realistische Klassenhäufigkeiten für die Schlussprüfung. Landen zwei Versionen desselben Tickets in verschiedenen Teilmengen, gruppiere neu und wiederhole die Auswertung.
+
 ## Datentypen
 
 Daten kommen in drei Formen, und die Form bestimmt, wie du sie speicherst und verarbeitest.
@@ -116,6 +124,8 @@ Damit Ausgaben korrekt und aktuell bleiben, fundierst du ein Modell in vertrauen
 - **Embeddings** sind numerische Vektordarstellungen von Daten, die Bedeutung erfassen. Ähnliche Elemente liegen im Vektorraum deshalb nah beieinander.
 - Ein **Vektorspeicher** ist eine Datenbank aus Embeddings, die schnelle Ähnlichkeitssuche unterstützt, um den relevantesten Inhalt für eine Abfrage zu finden.
 - **Wasserzeichnung** bettet eine verborgene, erkennbare Markierung ein, um KI-generierte Inhalte zu kennzeichnen oder ein Modell zu kennzeichnen.
+
+**Was sagt ein fehlendes Wasserzeichen aus (1.2)?** Ein Detektor findet in der komprimierten Kopie eines Schulungsvideos keine Markierung. Vermerke „keine Markierung erkannt“ und fordere Originaldatei und Herkunftsnachweis an. Ein Generator außerhalb des Markierungssystems oder ein übersehenes Zeichen ergäben denselben Befund. [NIST AI 100-4](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-4.pdf) erläutert den Einfluss von Bearbeitungen auf die Erkennung.
 
 *RAG verringert Halluzinationen, weil das Modell Fakten zum Zitieren erhält. Die abgerufenen Dokumente werden aber zu einer neuen Angriffsfläche. Vergiftete Quelldokumente fließen direkt in die Antwort.*
 
@@ -151,6 +161,22 @@ Verantwortungsvolle KI lässt Menschen die Kontrolle über folgenreiche Entschei
 - **Menschliche Validierung** lässt eine Person bestätigen, dass die Ausgabe eines Modells korrekt ist, bevor sie vertraut oder verwendet wird.
 
 *Nutze Human-in-the-Loop, wenn eine einzelne Entscheidung eine Freigabe braucht, und menschliche Aufsicht, wenn du das System als Ganzes steuerst. Der Unterschied zeigt sich in diesem Bereich und in Bereich 4.*
+
+## KI-Ergebnisse ohne Übertreibung einordnen
+
+Die Begriffe überschneiden sich und bilden keine strenge Hierarchie. Statistisches Lernen umfasst viele Methoden, darunter häufig maschinelles Lernen. Generative KI bezeichnet eine Aufgabenfamilie. Transformer und GANs sind Modellarchitekturen. Generative Systeme kommen auch ohne beide aus.
+
+Ein LLM erzeugt aus Eingabe und erlernten Parametern eine wahrscheinliche Fortsetzung. Flüssige Sprache belegt weder korrekte Schlüsse noch aktuelle Fakten oder Zugriff auf eine zugelassene Quelle. Beurteile vor der Nutzung Aufgabe, Belege und Folgen. Ein Prompt oder eine Rolle ändert Anweisungen, erzwingt aber weder Berechtigungen noch Vertraulichkeit.
+
+RAG ergänzt den Kontext um abgerufene Inhalte, garantiert aber weder korrekte Fakten noch Quellenangaben. Prüfe Verantwortliche, Aktualität, Zugriffsrechte und Abrufqualität. Behandle Texte wegen möglicher schädlicher Anweisungen oder manipulierter Aussagen als nicht vertrauenswürdig. Prüfe Rechte beim Abruf und fordere konkrete Fundstellen, wenn Belege wichtig sind.
+
+Die Validierung mit zurückgehaltenen Daten prüft vor der Freigabe die Verallgemeinerung. Prüfe im Betrieb, ob die Einstellungen zum genehmigten Modell passen, ob sich das Verhalten ändert und ob Nutzer unsichere Ausgaben auslösen. Dokumentiere Datenaufteilung, Testbedingungen und Akzeptanzschwelle für den Geltungsbereich des Ergebnisses.
+
+## Deepfakes und strukturierte Datenformate einordnen (Lernziele 1.1 und 1.2)
+
+Generative gegnerische Netzwerke (GANs) erzeugen synthetische Medien und Deepfakes. Auch Diffusionsmodelle und andere generative Modelle erstellen oder verändern Medien. Die Modellfamilie liefert Kontext, beweist aber keine Echtheit von Bildern, Stimmen oder Videos.
+
+JSON und XML erlauben Schemata und Validierung ohne universelles Pflichtschema. Mit JSON Schema und XML Schema legst du Struktur, Typen und Einschränkungen pro Anwendung fest. Prüfe gegen das vom Zielsystem erwartete Schema und bewahre fehlerhafte oder unerwartete Eingaben zur sicheren Analyse auf.
 
 ## Nächste Schritte
 

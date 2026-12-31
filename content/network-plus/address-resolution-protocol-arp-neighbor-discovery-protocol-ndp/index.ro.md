@@ -190,3 +190,4 @@ Pentru informații și exemple mai detaliate, puteți consulta [documentația Pr
 - [Arpwatch](https://github.com/Arpwatch/arpwatch)
 - [Wireshark](https://www.wireshark.org/)
 - [Examenul de Certificare CompTIA Network+](https://www.comptia.org/certifications/network)
+- [Obiectivele actuale ale examenului CompTIA Network+ N10-009, versiunea 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

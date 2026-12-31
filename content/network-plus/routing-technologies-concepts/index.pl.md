@@ -113,4 +113,32 @@ Zrozumienie **technologii i koncepcji routingu** jest kluczowe dla administrator
 
 Opanowując **technologie i koncepcje routingu**, administratorzy sieci mogą budować **solidne i wydajne sieci**, które spełniają wymagania nowoczesnej łączności.
 
+## Cele egzaminu dotyczące wyboru trasy i redundancji bram
+
+Podczas przekazywania pakietu wygrywa najdłuższy pasujący prefiks docelowy. Dla tego samego prefiksu dystans administracyjny lub preferencja wskazuje źródło. Metryka i zasady wybranego protokołu rozstrzygają wybór trasy z tego źródła. Nie porównuj bezpośrednio metryk różnych protokołów. Trasa domyślna obowiązuje tylko przy braku dokładniejszego dopasowania.
+
+N10-009 wymienia BGP, EIGRP i OSPF jako przykłady routingu dynamicznego. EIGRP to zaawansowany protokół wektora odległości. Niektóre podręczniki nazywają go hybrydowym, ale nie tworzy pełnej mapy topologii jak OSPF. RIP i RIPng służą do porównań i nie występują w aktualnych celach. RIPv2 przenosi trasy IPv4, a RIPng to odrębna wersja dla IPv6.
+
+Translacja adresów sieciowych (NAT) zmienia adresy na granicy sieci. Translacja portów (PAT) używa też portów transportowych, aby hosty wewnętrzne współdzieliły adres zewnętrzny. Protokół redundancji pierwszego skoku (FHRP) pozwala kilku bramom oferować wirtualny adres IP (VIP). Podinterfejsy obsługują wiele oznakowanych sieci logicznych na jednym fizycznym interfejsie routera. Zapisz w laboratorium urządzenie dla każdej funkcji, kierunek translacji, bramę klienta i przebieg ruchu po awarii bramy. Podstawowy układ z jednym routerem w Packet Tracer nie pokazuje przełączenia. Użyj dostarczonych danych.
+
+Odróżnij wymagany materiał od przykładów uzupełniających według [oficjalnych celów N10-009](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4).
+- [Aktualne cele egzaminu N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
+### Odczytaj zapisy przekazywania i przełączenia awaryjnego (cel 2.1)
+
+Przy zainstalowanej trasie domyślnej i `192.0.2.0/24` pakiet do `192.0.2.40` wybiera /24 ze względu na **długość prefiksu**. Podczas tworzenia tablicy dystans administracyjny rozstrzyga między źródłami tego samego prefiksu. Mniejszy dystans trasy domyślnej nie zastąpi /24.
+
+**Sprawdź translację.** Dwaj klienci wewnętrzni łączą się z tą samą usługą zdalną z identycznego numeru portu źródłowego. PAT przypisuje ten sam adres zewnętrzny i różne porty źródłowe po translacji. Odwrotne mapowania kierują odpowiedzi do właściwych klientów. Statyczna NAT 1:1 rezerwuje oddzielny adres dla każdego adresu wewnętrznego. W układzie podstawowym za R2 nie ma usługi zewnętrznej. Przeanalizuj dane na papierze.
+
+Sprawdź poniższy fikcyjny zapis **FHRP**. Obie bramy istnieją tylko w tym ćwiczeniu na papierze.
+
+| Obserwacja | Przed konserwacją | Podczas konserwacji |
+|---|---|---|
+| Brama A | Aktywna | Wyłączona |
+| Brama B | W gotowości | Aktywna |
+| Brama klienta | Wspólny VIP | Ten sam VIP |
+| Żądanie klienta do zdalnej usługi | Powodzenie | Przekroczony czas oczekiwania |
+
+**Decyzja.** Role zmieniły się zgodnie z planem, ale usługa nadal nie działa. Sprawdź trasę z bramy B do sieci nadrzędnej i drogę powrotną. Zachowaj VIP klienta i po naprawie ponów żądanie.
+
 ______

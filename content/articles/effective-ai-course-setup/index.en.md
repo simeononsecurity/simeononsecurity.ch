@@ -123,6 +123,8 @@ git status --short
 
 **Check sharing before upload.** Project files might be available to project members. Follow your organization's policy for real work. The course uses fictional data so you need no special approval for the lab itself.
 
+**Check which copy you opened.** Two folders might both print `Total tasks: 4`. Compare the folder shown in your editor with the terminal's working directory. After a reset, reopen the new folder in both places. Otherwise you risk editing one copy and testing the other.
+
 ## Practice and Check
 
 **Your artifact:** record your chosen route, the five preflight fields, the report count, the test result, and the reset method. Use a fresh lab copy to confirm you know how to reset.

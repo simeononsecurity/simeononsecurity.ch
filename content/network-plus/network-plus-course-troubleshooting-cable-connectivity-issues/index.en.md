@@ -159,6 +159,30 @@ ______
 Troubleshooting cable connectivity issues is an essential skill for network technicians, and it plays a significant role in the CompTIA Network+ Certification Exam. By understanding common cable considerations, cable applications, and troubleshooting techniques, professionals can diagnose and resolve cable-related problems effectively. Equipped with the right knowledge and tools, network technicians can ensure reliable and efficient network connectivity.
 
 
+### Read the switch port status before replacing a cable (objective 5.2)
+
+An **administratively down** port has been disabled by configuration. Check the change record and intended use before requesting activation. A **suspended** member of a link aggregation group might have incompatible settings at the two ends. Compare both configurations. An **error-disabled** port indicates a protective action. Find the logged trigger and resolve the underlying condition before an approved recovery.
+
+## Separate cable limits from power limits (objective 5.2)
+
+A new AP fails on one outlet. The switch reports **60 W available in total, 48 W allocated and 20 W requested**. The remaining 12 W leaves an 8 W shortfall. Now suppose a replacement switch has 40 W free but supports only IEEE 802.3af on this port. Its 15.4 W source limit still falls short. Check the AP’s required PoE standard, the port limit and the shared budget separately.
+
+For a powered AP with a slow uplink, read the cable certification report. For a direct switch link, check for **auto-MDI/MDIX** before requesting a crossover cable. Ports with automatic pair selection enabled accept either wiring orientation. The crossover requirement applies to like legacy ports without automatic pair selection.
+
+- **Category and distance.** For a 90 m permanent link plus 10 m of patch cords targeting 10GBASE-T, choose a certified Category 6A channel. An old Category 5 label or a Category 6 test alone gives insufficient evidence for this distance. Category 7 systems require compatible terminations. Category 8 targets short links such as 25GBASE-T or 40GBASE-T channels up to 30 m.
+- **Termination.** A split pair preserves pin continuity but mixes conductors from different twisted pairs. A simple continuity test misses the resulting crosstalk. Check the wire map and near-end crosstalk results.
+- **Counters.** Record changes over the same interval on both ends. Rising CRC errors during traffic justify checking the physical path. Rising output drops with clean CRC counters point first toward queue pressure. Repeat the workload after one approved correction.
+
+### Match the cable to the environment (objective 5.2)
+
+**Shielded twisted pair (STP)** needs compatible terminations and a bonding design. **Unshielded twisted pair (UTP)** relies on pair twisting without a surrounding shield. Near a motor, compare error changes with operating times and ask the installer to check separation and bonding before replacing equipment. Here STP describes cable construction. In a switch topology, STP means Spanning Tree Protocol.
+
+### Read a duplex fiber test record (objective 5.2)
+
+In a fictional test, both transmitters report normal output and neither receiver sees light. Verify each transmit fiber reaches the opposite receiver on a two-strand link. A transmit-to-transmit mapping indicates **reversed polarity**. Compare the patch record and optical measurements with the intended path. Never look into a fiber end.
+
+For the supplied receive reading of −15 dBm against a −10 dBm minimum, the signal falls short by 5 dB. Check the module wavelength, fiber type, connector condition and expected path loss before replacing an optic.
+
 ## Next Steps
 
 Continue with [Network Software Tools and Commands](/network-plus/network-plus-course-network-software-tools-commands/) and return to the [Network+ course](/network-plus-start/).
@@ -188,3 +212,10 @@ Use the physical samples from checkpoint 3 plus this optical record: `Tx -2 dBm,
 ### Primary reference
 
 - [CompTIA Network+ N10-009 exam objectives](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [current N10-009 objectives, version 6.0 PDF](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
+## Match physical symptoms and counters to the test (objectives 5.2 and 5.5)
+
+Crosstalk is unwanted coupling between adjacent conductors. Rising CRC/FCS errors suggest a physical or link-layer problem but do not identify a single cause. Runt frames are smaller than the Ethernet minimum frame size; giant frames exceed the configured maximum. Compare counters at both ends and check MTU, duplex, cable, and interface configuration.
+
+If the interface is suspended or err-disabled, read the switch's recorded reason before re-enabling it. A toner and probe locate a cable path but do not certify its electrical performance. A visual fault locator helps identify visible fiber breaks or bends, but it does not measure optical power loss. Use the appropriate cable certifier or optical power meter for the claimed result.

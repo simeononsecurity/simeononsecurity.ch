@@ -157,6 +157,12 @@ Repeated failures from one member trip a **per-member cooldown**, a circuit brea
 
 ______
 
+### Handle a stream interrupted after delivery starts
+
+Suppose a client receives half a proposed file edit before the connection drops. Mark the response **incomplete** and keep the original file intact. Start a fresh generation only after checking whether the client already applied a change. Save the two request IDs separately so the reviewer knows which response produced the final edit.
+
+If a tool already submitted a job, look up the original job before retrying. A lost acknowledgement leaves the outcome unknown. A second submission risks duplicate work.
+
 ## Health Without Loading a Model
 
 A health check that loads a model to prove the model works would defeat lazy loading. The broker separates **liveness** from **model readiness**. None of its health paths pull weights into memory. *(Verified against docs.)*
@@ -175,6 +181,8 @@ ______
 
 Here is the smallest useful setup: one broker in front of one backend. This example was **run against the broker's built-in fake backend**, which echoes input and exercises the full request path (auth, lifecycle, routing, and streaming) with no GPU. Swap `backend` and `runtime_model_id` for a real runtime in production.
 
+The fake backend validates broker mechanics only. Before the tailnet and real-routing lessons, configure one approved real model backend and confirm an authenticated inference request from the broker host. Then verify that a client without an approved key or tailnet identity is rejected. Keep fake-backend results separate from the real model and access-control results.
+
 First, the registry. Save it as `registry.yaml`:
 
 ```yaml
@@ -188,6 +196,12 @@ models:
     supports_streaming: true
     tags: [general, cheap, fast]
 ```
+
+**Before launch**, use a Python environment with the reference broker and its dependencies installed. The fake backend ships with the broker. Saving **`registry.yaml`** alone gives you a configuration file. If you see **`No module named broker`**, check your active environment before troubleshooting the registry.
+
+For this exercise, configure the broker to listen on **loopback only**. Replace the host and port placeholders, including the angle brackets, with the local address and port you verified. Use the same disposable lab key in the broker and client examples. Keep production credentials out of shell history.
+
+Before running the launch block, run **`export BROKER_HOST=127.0.0.1`** in the same shell. Version 0.6.0 defaults to `0.0.0.0` when `BROKER_HOST` is absent. Choose a free `BROKER_PORT`, export it in the same shell and use it in the client checks. Confirm the listener shows `127.0.0.1` before sending a request. [Reference broker v0.6.0 configuration](https://github.com/simeononsecurity/backend-agnostic-broker/blob/v0.6.0/docs/configuration.md)
 
 Then start the broker with auth on and the fake backend enabled:
 
@@ -267,6 +281,10 @@ ______
 | **Health probe wakes models** | Wrong endpoint, a load path was polled | Poll `/healthz`, `/healthz/backends`, or `/status`, none load a model |
 
 ______
+
+### Separate broker authentication from tailnet grants
+
+At this stage, validate broker authentication with an approved credential and confirm a missing or invalid credential is rejected. Tailnet identity authorization depends on Aperture grants configured in Lesson 5. After that policy exists, test both an authorized and an ungranted identity. Network membership alone does not grant model access.
 
 ## Next Steps
 

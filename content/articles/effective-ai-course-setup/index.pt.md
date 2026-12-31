@@ -123,6 +123,8 @@ git status --short
 
 **Verifique o compartilhamento antes de enviar arquivos.** Membros do projeto podem ter acesso aos arquivos. Siga a política da organização no trabalho real. O curso usa dados fictícios, portanto o laboratório não exige aprovação especial.
 
+**Confira qual cópia você abriu.** Ao executar o programa em duas pastas diferentes, você pode ver `Total tasks: 4` nos dois casos. Compare a pasta aberta no editor com o diretório de trabalho do terminal. Depois de restaurar o ambiente, abra a nova pasta nos dois locais. Caso contrário, você corre o risco de editar uma cópia e testar a outra.
+
 ## Pratique e confira
 
 **Seu resultado:** registre o percurso escolhido, os cinco campos preliminares, a contagem do relatório, o resultado dos testes e o método de restauração. Use uma cópia nova para confirmar que sabe restaurar o laboratório.

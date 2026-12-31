@@ -1,6 +1,7 @@
 ---
 title: "CompTIA Security+ SY0-801: General Security Concepts"
 date: 2025-01-01
+lastmod: 2026-12-30
 toc: true
 draft: false
 description: "Study General Security Concepts for CompTIA Security+ SY0-801. Learn to choose security controls, plan safe changes, and match cryptographic protections to a threat."
@@ -55,6 +56,8 @@ Category and type describe different things. A locked cabinet is physical by cat
 
 **Decision:** If a claims reviewer must still download assigned material, blocking all downloads is too broad. Alerting on exports is useful but does not prevent cross-team access. Enforce case authorization at each download request and keep the alert as a separate layer.
 
+*Try classifying one event twice.* A supervisor reviews export logs each morning. The **category** is operational because a person performs the review. The **type** is detective because the review identifies past events. The software generating an automatic export alert provides a separate technical detective control.
+
 ## Change Management (1.2)
 
 ### Plan for the whole service
@@ -79,6 +82,12 @@ Suppose a hospital replaces a pharmacy-to-billing interface. Staging checks tran
 If the update writes records the old version cannot read, reverting only the application may lose new work. Test restoration and reconciliation first. If rollback cannot preserve those records, require an approved fail-forward path rather than improvising after deployment.
 
 **Version control** gives reviewers a stable record of the exact approved configuration and a known comparison point. Compare a read-only export of the running state with that approved revision, not with whatever staging runs today. Record deviations and update the service diagram and SOP after verifying the deployment.
+
+### Plan a restart within a fixed window
+
+The pharmacy team has **20 minutes** before the next batch. A service restart reloads the connector configuration in two minutes. An application restart interrupts staff sessions for eight minutes. Testing shows only the connector needs a restart. The approved backout takes six minutes, and the final check takes four.
+
+*Reserve the recovery time before work starts.* At minute **10**, stop if the connector still rejects a test message. The remaining ten minutes cover backout and verification. Pause conflicting imports during the window, confirm the legacy billing client still connects, and ask the billing owner to reconcile the next batch. Record the result against the approved revision.
 
 ## Cryptographic Solutions (1.3)
 
@@ -118,6 +127,18 @@ Transport encryption does not keep delivered files encrypted. Storage encryption
 - **Key escrow** keeps recovery material with an authorized custodian. Restrict access, require approval, and log retrieval. A **hardware security module (HSM)** can perform signing with a non-exportable key, avoiding private key copies on build runners.
 
 **Decision:** If an older TLS client trusts the root and the leaf name and dates are correct, but validation succeeds only when the client cached the issuing intermediate, supply the missing intermediate on the server. A new root or a new leaf with the same incomplete chain does not address the failure.
+
+### Read an encryption requirement
+
+**Full-disk encryption** protects a locked drive, typically with exceptions for startup components. A **partition** defines a region on a disk. A **volume** presents logical storage to the operating system and sometimes spans several disks. Encrypting one volume leaves a separate export volume outside its scope.
+
+| Requirement | Selection and verification |
+|---|---|
+| **Protect an archive** | An approved encryption tool uses an authenticated algorithm such as AES-GCM. In AES-256-GCM, 256 specifies the key length in bits. Confirm an authorized recovery operator restores a sample with the managed key. |
+| **Check a download** | SHA-256 is a hashing algorithm. Compare its digest with an independently authenticated release record. The 256 here describes the digest length. |
+| **Renew a service certificate** | Generate the key pair in an approved keystore, then sign a CSR with the private key. Submit the CSR to the CA. Check the returned certificate's public key and requested service names before deployment. |
+
+*Check the requested names individually.* A **wildcard** covering one label under a domain covers sibling services at the same level. The parent domain and deeper names need separate coverage.
 
 ## Exercise: Approve a Rate Update
 

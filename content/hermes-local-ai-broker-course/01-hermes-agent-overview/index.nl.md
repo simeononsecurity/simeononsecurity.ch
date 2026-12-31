@@ -207,6 +207,12 @@ hermes kanban watch
 
 > **Verwacht resultaat:** de schrijverskaart blijft in de backlog, promoveert dan naar ready op het moment dat de onderzoekerskaart done bereikt, en de dispatcher start het schrijversprofiel in de werkruimte van de kaart.
 
+### Controleer de eerste overdracht
+
+De onderzoeks- en schrijfkaarten hierboven vormen een **volgorde**. Aan het begin is maar één kaart klaar om op te pakken. Om de parallelle taakverdeling op papier te zien, teken je naast de broncontrole een tweede onafhankelijke onderzoekskaart voor de licentievoorwaarden. Laat de schrijver op beide resultaten wachten. Als de broncontrole als eerste klaar is, ontbreken de details over gebruiksrechten nog.
+
+Koppel elke overdracht vóór het schrijven aan een passage in de bron. Is een kaart afgevinkt maar het document niet toegankelijk, dan blijft de bijbehorende bewering ongeverifieerd.
+
 ## Probleemoplossing
 
 Veelvoorkomende faalmodi, elk zo geformuleerd dat u ze herkent voordat ze een uur kosten.

@@ -100,6 +100,8 @@ Rapport: gewijzigde bestanden, opdrachten, waargenomen uitvoer en openstaande pu
 
 **Jouw resultaat:** bewaar het definitieve taakpakket en een uitleg van één regel over een stopvoorwaarde. Geef het aan een programmeeragent in de volgende praktijkles of beantwoord de verwachte resultaten handmatig op de studieroute.
 
+**Probeer met een foute oplossing aan de eisen van het taakpakket te voldoen.** Een programma dat voor beide toegestane filters 2 teruggeeft, zou bij het voorbeeld de juiste uitkomst geven. Vraag om een tweede controle met een tijdelijke lijst van twee openstaande taken en één voltooide taak. Verwacht in totaal 3 taken, waarvan 2 openstaan en 1 voltooid is. Laat het meegeleverde voorbeeld ongewijzigd.
+
 ## Controleer je begrip
 
 1. **Vraag:** Wat maakt een taakpakket controleerbaar? **Antwoord:** Een bron, toegestane bestanden, waarneembare controles en een stopvoorwaarde.

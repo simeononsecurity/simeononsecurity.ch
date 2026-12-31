@@ -84,3 +84,24 @@ ______
 Depanarea rețelelor este un proces sistematic care implică identificarea și rezolvarea problemelor din rețelele de calculatoare. Urmând o metodologie bine definită, profesioniștii IT pot diagnostica și rezolva eficient problemele de rețea, minimizând timpii de nefuncționare și asigurând o performanță optimă a rețelei.
 
 Nu uitați să adunați informații, să stabiliți teorii bazate pe modelul OSI, să testați aceste teorii, să creați un plan de acțiune, să implementați soluții, să verificați funcționalitatea sistemului și să documentați întregul proces. Urmând acești pași și utilizând instrumentele potrivite, puteți deveni un depanator de rețele competent.
+
+## Alege punctul de pornire al testelor (obiectivul 5.1)
+
+PC-A nu deschide un site de pe SRV1. Întreabă ce s-a schimbat, confirmă simptomul și caută cauze simple precum un cablu deconectat sau un nume tastat greșit. Înregistrează separat defecțiunile independente pentru ca o reparație să nu ascundă altă problemă.
+
+| Abordare | Prima verificare | Ce determină pasul următor? |
+|---|---|---|
+| **De jos în sus** | Verifică starea legăturii și cablarea. | Dacă legătura funcționează, verifică VLAN-ul de acces și setările IP. |
+| **De sus în jos** | Citește eroarea aplicației și compară numele cerut cu cel așteptat. | O eroare de rezolvare a numelui indică setările rezolvatorului și accesibilitatea DNS. |
+| **Divide și cucerește** | Testează un serviciu despre care știi că acceptă cereri prin adresă IP. | La succes, verifică rezolvarea numelor și setările aplicației. Altfel, verifică poarta, ruta și regulile de filtrare. |
+
+Un ping eșuat are mai multe explicații. Verifică dacă destinația răspunde de obicei la ICMP înainte de a interpreta lipsa răspunsului drept dovadă a unei căi întrerupte.
+
+### Decide când transmiți cazul mai departe (obiectivul 5.1)
+
+Doi utilizatori sună după mutarea birourilor. Primul raportează un indicator de legătură stins. Al doilea accesează aplicația prin adresă, dar primește o eroare de rezolvare a numelui. Deschide cazuri separate și reproduce fiecare simptom în laboratorul aprobat când este posibil.
+
+În primul caz, un cablu de legătură verificat restabilește conexiunea, iar utilizatorul finalizează o tranzacție. Notează înlocuirea, etichetează cablul defect și actualizează planul cablării. În al doilea caz, rezolvatorul configurat răspunde neașteptat. Dacă modificarea zonei depășește drepturile tale, transmite cazul responsabilului DNS. Include interogarea, înregistrarea așteptată, răspunsul observat, data, ora și impactul operațional. Ține cazul deschis până când utilizatorul finalizează sarcina inițială folosind numele.
+
+
+- [Obiective actuale N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

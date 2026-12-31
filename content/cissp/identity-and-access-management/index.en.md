@@ -1,6 +1,7 @@
 ---
 title: "ISC2 CISSP: Identity and Access Management (IAM)"
 date: 2025-01-01
+lastmod: 2026-12-30
 toc: true
 draft: false
 description: "Master Identity and Access Management for the ISC2 CISSP exam. Learn physical and logical access control, authentication strategy, federation, authorization models, and the identity lifecycle."
@@ -47,6 +48,8 @@ True **MFA** combines categories. A password plus a PIN is *not* MFA because bot
 
 Biometric systems are rated by two error types. The **False Acceptance Rate (FAR)** measures impostors let in. The **False Rejection Rate (FRR)** measures valid users turned away. The **Crossover Error Rate (CER)**, where FAR equals FRR, measures overall accuracy, and a lower CER is better.
 
+**Count independent factors (5.2).** Treat network location as a risk signal. A password from the office still supplies only one authentication factor. A passkey with required local user verification pairs possession of the authenticator with a PIN or biometric. Check the verification requirement before counting factors. Review identity proofing during enrollment and recovery as well.
+
 ## Federated Identity
 
 **Federation** lets one set of credentials work across organizations and services.
@@ -89,6 +92,12 @@ You manage identity from hire to retire so access always matches the current rol
 
 Watch for **privilege escalation**, where a user gains rights beyond their role. *Vertical* escalation moves from a normal user to admin. *Horizontal* escalation moves to another user's access at the same level. Least privilege and regular reviews shrink this risk.
 
+### What happens to an existing session after a transfer?
+
+An employee signs in through a trusted identity provider, then loses the finance role. **Federation (5.3)** establishes which identity claims the application accepts. The application still controls invoice access.
+
+A **policy decision point (5.4)** evaluates the current role and resource. The **policy enforcement point** blocks or permits the export. For an urgent removal, revoke applicable sessions and check both an existing session and a fresh sign-in. Record any delay from cached decisions or token lifetime. Review physical badges, delegated service access and temporary privileges separately (5.1 and 5.5).
+
 ## Authentication Systems
 
 You implement authentication across three environments and keep them consistent.
@@ -98,6 +107,26 @@ You implement authentication across three environments and keep them consistent.
 - **Hybrid** systems sync identities between on-prem and cloud so users get one consistent identity everywhere.
 
 A centralized identity provider with MFA and conditional access reduces the attack surface across all three.
+
+## Govern password vaults and privileged shell access (5.2 and 5.5)
+
+A password vault centralizes privileged secrets, access approvals, rotation, and auditing. Assign named owners, separate duties, restrict retrieval, and test emergency access. Avoid shared untracked credentials.
+
+On Unix-like systems, `sudo` delegates selected commands under policy. Use named identities, narrowly scoped rules, command and session logging where supported, and periodic review. Root access should remain attributable to an accountable person and ticket or task.
+
+## Enroll a partner technician (5.1 through 5.6)
+
+A hospital grants a technician remote support access. During **registration**, record the sponsor and requested role. During **identity proofing**, verify the applicant against trusted evidence. Bind an authenticator to the verified account, then require a successful sign-in before granting access.
+
+The partner’s on-premises identity provider authenticates the technician. The hospital’s cloud application checks the trusted issuer, intended audience and validity period before mapping the partner group to a local support role. A separate facilities approval governs entry to the equipment room.
+
+Apply **authentication, authorization and accounting (AAA)** to the support session. Verify identity, limit actions to the assigned equipment and record the actor, action, result and time. At expiry, check a denied sign-in to the support application and review any service identities the technician managed.
+
+### Separate enrollment from elevation (5.2 and 5.5)
+
+**Just-in-time (JIT) provisioning** creates a local account at the first qualifying federated sign-in. **JIT privileged access** grants an approved role for a limited period. A technician with an existing support account receives maintenance rights for 30 minutes. At expiry, verify the technician still sees routine status information. Confirm the application denies privileged changes even from an open session.
+
+*Who owns the nightly diagnostics job after the technician leaves?* Give the **service account** a named owner and only the permissions the job needs. Inventory dependent jobs before rotating credentials. Confirm the next scheduled run succeeds and retire unused accounts after checking dependencies.
 
 ## Next Steps
 

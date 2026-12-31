@@ -206,6 +206,8 @@ Nie opublikowano. Nie testowano usługi usuwania w czasie działania.
 
 **Pozostaw pytania widoczne do czasu uzyskania odpowiedzi.** Zamknięcie komentarza bez rozwiązania problemu usuwa ważny sygnał. Dodaj w odpowiedzi link do poprawki lub dowodu, aby kolejny recenzent mógł odtworzyć decyzję bez czytania całej rozmowy.
 
+**Po poprawce otwórz ponownie widok porównania.** Załóżmy, że ostatni commit dodaje tylko zdanie o wycofaniu zmiany, o które poprosił recenzent. Porównaj całą propozycję z chronioną gałęzią bazową. Sprawdź, czy wcześniejsze zmiany zachowują wyłączenia kopii zapasowych i danych objętych nakazem zabezpieczenia. Kontrola samego ostatniego commitu pomija resztę propozycji.
+
 ## Kontrola ukończenia pracy w przeglądarce
 
 **Przekaż Issue lub PR, które inny opiekun wykona bez zgadywania.** Pakiet zawiera źródła, proponowany tekst, zmieniane rekordy, wyłączenia, role właścicieli i nierozstrzygnięte pytania. Po publikacji zapisz odczyt kontrolny oddzielnie od pierwotnej propozycji.

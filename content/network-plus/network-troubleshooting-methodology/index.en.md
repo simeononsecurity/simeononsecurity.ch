@@ -87,6 +87,24 @@ Network troubleshooting is a systematic process that involves identifying and re
 Remember to gather information, establish theories based on the OSI model, test those theories, create a plan of action, implement solutions, verify system functionality, and document the entire process. By following these steps and using the right tools, you can become a proficient network troubleshooter.
 
 
+## Choose where to start testing (objective 5.1)
+
+PC-A fails to open a site on SRV1. Ask what changed, confirm the symptom and check simple causes such as an unplugged cable or a mistyped name. Record unrelated faults separately so one repair does not hide a second issue.
+
+| Approach | First check | What directs the next check? |
+|---|---|---|
+| **Bottom-up** | Inspect link state and cabling. | If the link works, check the access VLAN and IP settings. |
+| **Top-down** | Read the application error and compare the requested name with the expected name. | A name-resolution error points toward resolver settings and DNS reachability. |
+| **Divide and conquer** | Test a service known to accept requests by IP address. | If the direct test succeeds, examine name resolution and application settings. Otherwise, check the gateway, route and filtering policy. |
+
+A failed ping alone leaves several explanations open. Confirm whether the destination normally answers ICMP before treating silence as proof of a broken path.
+
+### Decide when to escalate (objective 5.1)
+
+Two users call after a desk move. One reports no link light. The other reaches the application by address but receives a name-resolution error. Open separate records and reproduce each symptom in the approved lab where possible.
+
+For the first record, a known-good patch cord restores link and the user completes a transaction. Record the replacement, label the faulty cord and update the cable schedule. For the second, the configured resolver responds but returns an unexpected answer. Escalate to the DNS owner if zone changes exceed your authority. Include the query, expected record, observed answer, timestamp and business impact. Keep the second ticket open until the user completes the original task by name.
+
 ## Next Steps
 
 Continue with [Troubleshooting Cable Connectivity Issues](/network-plus/network-plus-course-troubleshooting-cable-connectivity-issues/) and return to the [Network+ course](/network-plus-start/).
@@ -116,3 +134,4 @@ Use fixed fault: PC-A gateway `10.10.10.254`. Completed ticket start: `scope PC-
 ### Primary reference
 
 - [CompTIA Network+ N10-009 exam objectives](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [current N10-009 objectives, version 6.0 PDF](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

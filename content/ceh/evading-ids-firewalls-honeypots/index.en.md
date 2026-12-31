@@ -59,6 +59,22 @@ A honeypot wastes your time and records your moves, so you learn to spot one.
 
 You study **Snort rules** to understand what defenders watch for, then verify whether crafted traffic triggers an alert. *If a target looks too easy, treat it as a honeypot until proven otherwise.*
 
+## Explain a missing alert
+
+A firewall recorded an allowed connection, the **network access control (NAC)** service admitted a managed laptop, and the endpoint console shows no recent heartbeat. Those records answer different questions about the connection, device admission, and sensor health.
+
+Mark endpoint visibility as **unknown**. Ask the device owner to restore reporting and confirm an approved health event reaches the console. *The absence of an alert during a collection gap supplies no evidence about the endpoint’s behavior.*
+
+## Verify a suspected decoy with its owner
+
+Unexpected banners, slow responses, unusual naming, or sparse traffic do not prove a system is a honeypot. Treat the asset as in scope only when the engagement owner confirms it. Record the observed indicators and ask the authorized contact to verify the asset's purpose. Do not probe a suspected decoy to test the guess.
+
+## Compare what each control inspected
+
+A gateway records one request and an application records a different interpretation of the same request ID. Review the **protocol normalization** rules at both boundaries. Reject ambiguous input at the gateway and confirm the application and detection system agree on the accepted representation. A shared request ID helps correlate records across layers.
+
+For **egress filtering**, match each approved outbound service to a business owner, destination, and purpose. *Review exceptions against connection logs. An allowed connection alone provides no assurance about the application data inside the session.*
+
 ## Next Steps
 
 Begin platform attacks with [Hacking Web Servers](/ceh/hacking-web-servers/). Compare real defensive appliances in [Fortinet vs Cisco network security](/articles/fortinet-vs-cisco-network-security-comparison/). Return to the [Certified Ethical Hacker (CEH v13) Course](/ceh-start/).

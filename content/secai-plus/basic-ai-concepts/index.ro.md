@@ -65,6 +65,12 @@ După antrenarea de bază, adaptați și reduceți modelul pentru producție:
 - **Validarea modelului** testează un model antrenat pe date reținute separat pentru a confirma că generalizează, în loc să memoreze.
 - O **epocă** este o trecere completă a întregului set de date de antrenament prin model.
 
+### Compară un model mai mic cu unul de referință
+
+O echipă vrea să clasifice tichetele mai repede. **Tăierea conexiunilor** elimină anumiți parametri sau structuri. **Cuantizarea** reduce precizia numerică. Măsoară ambele tehnici pe echipamentul vizat. Niciuna nu garantează accelerarea sau păstrarea acurateții pentru clase rare.
+
+Pentru **obiectivul 1.1**, compară modelele pe aceleași cazuri rezervate. Dacă referința detectează 19 din 20 de tichete urgente și modelul mic detectează 15, sensibilitatea scade de la 95% la 75%. *Dacă impui minimum 90% sensibilitate pentru tichetele urgente, respinge modelul mic chiar dacă acuratețea totală crește.*
+
 ## Ingineria prompturilor
 
 Direcționați comportamentul unui model prin prompturile și rolurile pe care i le oferiți, fără a-l reantrena.
@@ -98,6 +104,8 @@ Modelele sunt la fel de bune ca datele lor, așa că gestionați și verificați
 
 *Confuzia între lineage și provenance îi încurcă pe mulți. Provenance este originea, lineage este călătoria completă, inclusiv fiecare schimbare pe parcurs.*
 
+**Evită scurgerile de date între seturi (1.2 și 1.3).** Grupează înregistrările după incident înainte de separarea seturilor de antrenare, validare și testare. Pentru comparație aplică augmentarea datelor și echilibrarea claselor doar la antrenare. Păstrează frecvențe realiste ale claselor la evaluarea finală. Dacă două versiuni ale aceluiași tichet ajung în seturi diferite, regrupează și repetă evaluarea.
+
 ## Tipuri de date
 
 Datele vin în trei forme, iar forma determină modul în care le stocați și le procesați.
@@ -116,6 +124,8 @@ Pentru a menține rezultatele exacte și actuale, fundamentați un model pe cuno
 - **Embeddingurile** sunt reprezentări vectoriale numerice ale datelor care capturează sensul, astfel încât elementele similare stau aproape în spațiul vectorial.
 - **Stocarea vectorială** este o bază de date de embeddinguri care permite căutarea rapidă a similarității pentru a găsi conținutul cel mai relevant pentru o interogare.
 - **Marcarea cu watermark** încorporează un marcaj ascuns și detectabil pentru a identifica conținutul generat de IA sau pentru a lua amprenta unui model.
+
+**Ce indică lipsa filigranului (1.2)?** Un detector nu găsește marca în copia comprimată a unui videoclip de instruire. Notează „marcă nedetectată” și solicită originalul și dovada provenienței. Un generator din afara schemei de marcare sau o eroare de detecție ar da același rezultat. [NIST AI 100-4](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-4.pdf) explică efectele editării asupra detecției.
 
 *RAG reduce halucinațiile oferind modelului fapte pe care să le citeze, dar documentele recuperate devin o nouă suprafață de atac. Documentele sursă otrăvite ajung direct în răspuns.*
 
@@ -151,6 +161,22 @@ IA responsabilă menține oamenii în controlul deciziilor importante. Obiective
 - **Validarea umană** presupune ca o persoană să confirme că rezultatul unui model este corect înainte de a fi acceptat sau folosit.
 
 *Folosiți human-in-the-loop când o decizie individuală are nevoie de aprobare și supraveghere umană când guvernați sistemul în ansamblu. Distincția apare atât în acest domeniu, cât și în domeniul 4.*
+
+## Interpretează rezultatele IA fără exagerări
+
+Conceptele se suprapun fără a forma o ierarhie strictă. Învățarea statistică reunește numeroase metode și include adesea învățarea automată. IA generativă descrie o familie de sarcini. Transformatoarele și GAN sunt arhitecturi. Un sistem generativ poate funcționa fără ambele.
+
+Un LLM generează o continuare probabilă pe baza intrării și a parametrilor învățați. Fluența nu dovedește raționament corect, fapte actuale sau acces la o sursă autorizată. Evaluează răspunsul după sarcină, dovezi și impact înainte să te bazezi pe el. Un prompt sau rol schimbă instrucțiunile fără să impună permisiuni sau confidențialitate.
+
+RAG adaugă material recuperat în context fără a garanta fapte corecte sau citări. Verifică proprietarul sursei, actualitatea, permisiunile și calitatea recuperării. Tratează textul ca intrare nesigură din cauza posibilelor instrucțiuni rău intenționate sau afirmații manipulate. Verifică autorizarea la recuperare și cere trimiteri la pasaje concrete când contează dovezile.
+
+Validarea pe date rezervate testează generalizarea înainte de lansare. În producție, urmărește dacă setările corespund modelului aprobat, dacă comportamentul se schimbă și dacă utilizatorii obțin rezultate nesigure. Notează împărțirea datelor, condițiile și pragul de acceptare pentru a delimita rezultatul.
+
+## Precizări despre falsuri sintetice și formate structurate (obiectivele 1.1 și 1.2)
+
+Rețelele generative adversariale (GAN) produc materiale sintetice și falsuri de tip deepfake. Modelele de difuzie și alte modele generative creează sau modifică și ele materiale. Familia modelului oferă context fără a dovedi autenticitatea unei imagini, voci sau înregistrări video.
+
+JSON și XML acceptă scheme și validare fără să impună o schemă universală. JSON Schema și XML Schema permit impunerea structurii, tipurilor și restricțiilor pe aplicație. Validează după schema cerută de sistemul destinatar și păstrează intrările neașteptate sau incorect formate pentru analiză sigură.
 
 ## Pașii următori
 

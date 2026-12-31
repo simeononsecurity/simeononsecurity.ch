@@ -1,6 +1,7 @@
 ---
 title: "CompTIA SecurityX (CAS-005)"
 date: 2025-01-01
+lastmod: 2026-12-30
 toc: true
 draft: false
 description: "Master governance, risk, and compliance for the CompTIA SecurityX CAS-005 exam. Learn security program documentation, risk management, third-party risk, compliance frameworks, privacy regulations, threat modeling, and AI security challenges."
@@ -47,6 +48,8 @@ Maturity models let you measure how repeatable and optimized your program is:
 
 *On the exam, recognize that a Tier 1 (Partial) organization acts ad hoc while a Tier 4 (Adaptive) organization integrates threat intelligence into real-time decisions.*
 
+**CSF Tiers (1.1)** describe how an organization governs and manages cybersecurity risk. Treat the tier as context for a target profile. A higher number alone gives no evidence about the effectiveness of an individual control. Assign a responsible operator, an accountable owner, consulted specialists and informed stakeholders in a **RACI** matrix. Ask the owner for a measurable outcome.
+
 ## Change and Configuration Management
 
 Unauthorized changes create vulnerabilities. You control changes through a formal process: request, approve, test, implement, and verify.
@@ -54,6 +57,14 @@ Unauthorized changes create vulnerabilities. You control changes through a forma
 A **Configuration Management Database (CMDB)** records every asset and its relationships. It answers: "If I patch this server, what else breaks?" An accurate **inventory** is the foundation of every other control. You cannot protect what you do not know exists.
 
 The **asset management life cycle** follows the asset from procurement through deployment, maintenance, and secure decommissioning. End-of-life assets without a disposal plan become unpatched attack surface.
+
+### Govern a staging copy (1.1)
+
+A developer requests a production payroll export to reproduce a rounding error. **Start with synthetic records** in development. Give quality assurance (QA) the same boundary values in staging. If the defect depends on real data, ask the data owner to approve a minimal, masked sample, named testers and a deletion date. Include temporary exports and backups in the retention decision.
+
+Map the policy to a control in your **GRC tool**. Record the approved dataset, owner and expiry. Automate a daily comparison against the staging inventory. An expired copy opens a remediation ticket. Close the ticket after an independent check confirms removal or documents an approved retention exception.
+
+**Practice the reporting path.** A caller posing as a manager follows a phishing email with an urgent request for the export. This social engineering attempt tests situational awareness. Operational security also means keeping payroll schedules and internal escalation details out of the reply. Train staff to stop the transfer, verify the request through a known channel and report both contacts without forwarding payroll data. Give management the reporting delay and unresolved exceptions so leaders know where to fund a change.
 
 ## Risk Management Activities
 
@@ -94,6 +105,20 @@ A **Business Impact Analysis (BIA)** identifies critical processes and quantifie
 - **MTTR** (Mean Time to Repair) — average time to restore service after failure; lower is better.
 
 The BIA feeds directly into [Security Architecture](/casp-plus/security-architecture/) decisions about redundancy and recovery design.
+
+**Separate the recovery target from the impact limit (1.2).** If a warehouse tolerates six hours of downtime and needs two hours to reconcile orders, set the system recovery time objective at four hours or less. A 15-minute recovery point objective separately limits how far back the restored records should go.
+
+**Compare the change in expected loss.** A safeguard lowers estimated annual loss from $50,000 to $20,000 at an annual cost of $24,000. The expected net benefit is $6,000. Revisit the decision if frequency estimates change, residual risk exceeds tolerance or a contract mandates the safeguard.
+
+### Test a payroll outage against risk tolerance (1.2)
+
+**Risk appetite** describes the exposure leadership accepts in pursuit of a goal. **Tolerance** sets a boundary for a specific outcome. A company accepts occasional delays in payroll reporting but sets a four-hour limit on payment interruptions.
+
+Use a risk assessment framework such as NIST SP 800-30 to document an extreme but plausible event. The payroll service and its connected backup both fail. The team restores an isolated copy in three hours and needs two more hours to validate payments. *Does the recovery meet tolerance?*
+
+The five-hour interruption exceeds the limit by one hour. Ask the continuity lead to test a shorter reconciliation process or an approved alternate payment method. Compare restored totals with a separately protected journal and check file hashes against trusted records before release. Restrict who writes the journal and alert on interference with replication. Escalate unresolved discrepancies to the crisis lead.
+
+If the exercise also reveals a leaked biometric enrollment file, start a separate **breach response**. Restrict access, preserve evidence and identify affected people, storage jurisdictions and notification duties. Replacing a password leaves the exposed physical trait unchanged. Review alternative authenticators and data subject requests with the privacy lead. **Data sovereignty** concerns which laws govern those records. Check location and jurisdiction before restoring a copy abroad.
 
 ## Third-Party Risk
 
@@ -143,6 +168,8 @@ Privacy regulations add legal duties tied to personal data collection and proces
 
 *The exam may ask you to apply GDPR's right to erasure or COPPA's age verification in a scenario. Focus on what each regulation requires of the organization.*
 
+**Apply the notification threshold (1.3).** Under [GDPR Article 33](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32016R0679), a processor alerts the controller without undue delay after learning of a personal data breach. The controller must notify the competent supervisory authority without undue delay and, where feasible, within 72 hours of awareness unless risk to people's rights and freedoms is unlikely. Document the breach and assessment even when notification falls outside the requirement. Explain any delay beyond 72 hours when filing a late notification.
+
 ### Audit Types
 
 Understanding audit types helps you advise leadership on evidence preparation:
@@ -151,6 +178,12 @@ Understanding audit types helps you advise leadership on evidence preparation:
 - **Examination** — deep independent review of specific assertions.
 - **Agreed-upon procedures (AUP)** — auditor performs procedures both parties agree on; no opinion issued.
 - **Internal audit** — conducted by the organization's own audit function; less independence.
+
+### Match evidence to an obligation (1.3)
+
+A hospital asks for an access review covering patient records. A payment processor asks about the cardholder data environment. For a government contract or utility, identify the covered system, regulator and contract clauses first. Before granting overseas support access, ask counsel whether export controls restrict the technology or technical data involved.
+
+An **assessment** compares current practice with a target, such as a CIS configuration benchmark. An **audit** evaluates evidence against defined criteria. **Certification** provides formal recognition within a stated scope. Check which sites and services fall inside a supplier’s ISO/IEC 27001 certificate before relying on the result.
 
 ## Threat Modeling
 
@@ -181,6 +214,12 @@ Threat modeling focuses defense where attackers actually operate. You pick the m
 
 Apply STRIDE to each component in a data flow diagram. Every arrow and process bubble has a different threat profile.
 
+### Model a payroll approval before and after deployment (1.4)
+
+An **abuse case** describes an unwanted outcome. Here, one person submits and approves a pay change. A shared approver account is an **antipattern** because the audit trail loses individual accountability. Draw an **attack tree** with the unwanted outcome at the root and alternative causes below, such as conflicting roles or an unreviewed exception. A graph also shows dependencies shared across branches.
+
+During design, mark the trust boundary between payroll and the approval service. Compare the authority, technical knowledge, budget and time available to an employee and a supplier. Supply chain access changes which controls need independent verification. Require separate named approvers in the design. After deployment, reconcile the diagram with actual role assignments, supplier connections, public services and unsanctioned cloud accounts. Review authorization code and sample approval records after staffing changes.
+
 ## AI Security Challenges
 
 SecurityX adds AI threats because both attackers and defenders now use machine learning. Understand the attack mechanisms so you can recommend controls.
@@ -196,6 +235,22 @@ SecurityX adds AI threats because both attackers and defenders now use machine l
 
 For a broader look at how AI is reshaping the threat landscape and what governance frameworks struggle with, read [the state of AI in cybersecurity](/articles/state-of-ai-cybersecurity-2026/) and the critical review of [AI governance certifications](/articles/ai-cybersecurity-governance-certifications-disappointing/). The [CompTIA SecurityAI+ course](/secai-plus-start/) covers AI security in far greater depth if this is a focus area for you.
 
+### Review an AI service before procurement
+
+A supplier proposes sending support tickets to an external summarizer. **Compliance (1.3)** starts with the processing agreement, permitted locations, retention duties and deletion exceptions. Check which obligations apply to each party. Record the approval owner and evidence required from subprocessors.
+
+For **threat modeling (1.4)**, draw the flow from ticket to model to case record. A ticket author controls part of the input. A generated summary might include misleading instructions. For **AI adoption (1.5)**, restrict the integration to drafting, enforce case access before retrieval and require an analyst to approve changes. *Reject a design where writing text in a ticket grants authority to change another case.*
+
+### Trace information through an AI service (1.5)
+
+- **Before inference**, limit sensitive input with data loss prevention (DLP). Check the origin and approval history of model packages and retrieval sources. An unauthorized change in the ingestion pipeline risks corrupting later answers.
+- **During inference**, apply per-user workload limits and preserve capacity for urgent cases. A few expensive requests risk a model denial of service even at low request counts.
+- **After inference**, treat generated text as untrusted data. Render a summary as plain text, check disclosure against the recipient’s permissions and keep generated instructions out of automated actions. Input filtering alone leaves these decisions unresolved.
+
+For a live video request to change payroll details, verify the caller through a known contact method. An interactive deepfake still allows a conversation. Require a second approver for the change.
+
+**Set an acceptable-use policy.** Assign an ethics reviewer to assess unequal outcomes and define an appeal process. Treat claims of automated exploit generation as a reason to review exposure and patch readiness. A generated claim alone gives no evidence of compromise.
+
 ## Governance Exam Tips
 
 - When a question asks you to choose a governance document, ask: is it binding? Policies and standards are. Guidelines are not.
@@ -203,6 +258,65 @@ For a broader look at how AI is reshaping the threat landscape and what governan
 - For ongoing vendor controls, review the Type II period, scope, exceptions, and complementary user entity controls. A Type I report can still help assess a newly implemented control.
 - STRIDE maps directly to countermeasures. Memorize the six categories and what stops each one.
 - GDPR's 72-hour breach notification window is a frequent distractor question.
+
+## Address cross-border obligations and corporate change (objective 1.3 and 1.4)
+
+The EU Digital Markets Act sets duties for designated gatekeepers. It is not a general privacy law for every organization. Cross-border privacy obligations differ by jurisdiction, including GDPR in the EU, CCPA/CPRA in California, PIPL in China, and POPIA in South Africa. Map data subjects, processing, transfer path, legal basis, contract, and responsible counsel before choosing a control.
+
+A merger or divestiture changes trust boundaries, identity ownership, asset inventory, records retention, and vendor access. Add it as a governance trigger. Before a system or business unit moves, inventory identities and data flows, assign accountable owners, set transition access, and schedule a post-change control review.
+
+## Govern AI agency, guardrails, and disclosure (objective 1.5)
+
+For an AI assistant that drafts a policy change, allow read-only review and proposal generation. Require a human owner to approve release or external communication. Define input boundaries, accessible data, allowed tools, rate or cost limits, logging, and escalation before deployment. Disclose AI involvement when policy, contract, or the recipient requires it. Do not infer consent to broader action from an assistant's generated recommendation.
+
+### Separate legal hold from cross-border e-discovery
+
+A legal hold suspends ordinary deletion for identified information relevant to a matter. Cross-border e-discovery adds jurisdiction, transfer, data localization, privacy, and conflict-of-law questions to collection and production. Preserve the hold notice and custodian scope, then have counsel approve collection, access, transfer, and production paths before moving records across borders.
+
+### Review an automated account decision (1.5)
+
+An explainable model gives reviewers a way to examine the factors behind a decision. A non-explainable model offers limited insight into how those factors combined. For example, a reviewer might trace a decision tree to an unusual sign-in location. A fluent explanation from a separate assistant offers no proof of the original model’s reasoning.
+
+Guard against **overreliance** by requiring an independent check before suspending an account. Compare the alert with recent travel approvals and sign-in records. Track reversals to learn where reviewers need better evidence.
+
+## Evaluate a supplier’s recovery assistant (objectives 1.2 through 1.5)
+
+- **Recovery.** Remote journaling sends a record of changes to another location for replay. A connected backup supports rapid access. A disconnected copy reduces exposure to incidents affecting online systems. Check journal completeness and the age of the last isolated restore point.
+- **Governance.** Due diligence includes investigating the supplier’s recovery claims and reviewing test evidence. Due care includes maintaining safeguards such as separate recovery credentials and tested backups.
+- **Threat modeling.** Consider geopolitical pressure, activism, notoriety and espionage alongside financial gain. A public disruption and a quiet loss of sensitive records suggest different priorities. Neither event establishes motive by itself.
+- **AI integration.** An insecure plug-in might give a support assistant permission to restore production data when the user requested a status report. Limit the plug-in to read access and require an independent authorization decision for recovery actions.
+
+## Trace a Control Through Routine Review (1.1 and 1.2)
+
+A payroll policy requires approval from two named roles. Map the policy to a configuration standard, an operator procedure, a training exercise and a review schedule. The security program owner documents the control and reports its status. Management approves staffing and resolves exceptions. A configuration-system report checks policy drift. Compare it with sampled approvals before accepting the automated status.
+
+For the staging copy, name the approved data at creation, who may use or share it, and how the team removes it when testing ends. Check the deletion record and any legal hold. If a data leak affects privileged records, follow the incident and crisis plans in parallel. Record the incident's severity, business consequence, affected people and next decision time. An extreme but plausible exercise combines unavailable payroll with a compromised supplier account and a missed recovery deadline. Test the continuity response and the confidentiality response separately.
+
+## Check Design Assumptions After a Transfer (1.3 to 1.5)
+
+For a utility, record which operations, safety and reporting rules apply to the specific service. For a healthcare organization, identify covered records, processing parties and retention duties. Map each applicable requirement to a security framework or industry benchmark and then to evidence from the actual environment. A framework mapping helps organize a review. A certification concerns the scope and period defined by its issuer.
+
+Before a company acquires or sells a service, compare diagrams, source review records, public service listings and owner inventories. Assign responsibility for unapproved accounts, externally reachable services and retained vendor connections. For an existing system, compare these records with the approved boundary. For a proposed system, document an abuse case, the exposed asset, the control selection and the acceptance evidence. An attack tree or graph records plausible relationships among events. Use it to compare defensive controls and do not treat a path in the model as evidence of actual access.
+
+For an AI plug-in, require a narrow purpose, explicit tool permissions and an approved output destination. Inventory model packages, data sources and software dependencies. Check whether a model-generated output could cause a tool action or disclose restricted data. Give reviewers a separate approval control and a way to confirm what an automated decision used as input.
+
+### Prioritize two payroll findings (1.2)
+
+A restored export matches its approved hash, but the access log shows a privileged account retrieved the source file outside the approved window. The hash addresses file integrity only. Check the recipient, account use and affected records before assessing confidentiality and privacy impact. Use the incident response exercise to test notification and escalation as well as technical recovery.
+
+Rank the unapproved access and the failed recovery separately by likelihood and business impact. Record uncertainty, name the remediation owners and set an evidence requirement for each closure. For integrity, verify the approved signing or hashing record and tamper alerts independently of the restored system. For confidentiality, verify access removal and review subsequent activity.
+
+### Compare the same threat across two organizations (1.4)
+
+A supplier has support access to payroll at one company and no access at another. The actor’s motive and resources might be identical, but the exposed paths differ. Compare available time, funding, specialist knowledge and access to upstream components. An actor capable of introducing a flaw into a supplier’s build poses a different risk from an actor who only knows about an existing flaw. Use supplier change records, approved software inventories and public service listings to check which exposure applies. Review the design before deployment and reconcile the same boundary against production records afterward.
+
+### Assign a decision owner during a breach (1.2 and 1.3)
+
+The crisis lead decides whether to invoke alternate payroll and coordinates approved communications. The incident lead contains the access path and preserves evidence. For an encrypted payroll database, check application reads and key-use records before ruling out disclosure. An authorized application might return plaintext even when storage encryption works as designed.
+
+For an online service aimed at children, ask counsel to check whether the service and its collection of personal information fall within COPPA. Covered operators generally need verifiable parental consent before collection, subject to the rule’s exceptions. An unverified age field alone gives no evidence of consent.
+
+For actor capability in objective 1.4, distinguish a public claim about a weakness from independent evidence of a working exploit linked to a specific actor. Record the source, confidence and affected technology. Use the assessment to prioritize patching and protective monitoring. Avoid attributing a local incident from a public claim alone.
 
 ## Next Steps
 

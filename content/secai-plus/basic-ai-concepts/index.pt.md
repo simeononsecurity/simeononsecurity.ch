@@ -65,6 +65,12 @@ Depois do treinamento base, você adapta e reduz o modelo para produção:
 - **Validação de modelo** testa um modelo treinado em dados reservados para confirmar que ele generaliza em vez de memorizar.
 - Um **epoch** é uma passagem completa de todo o conjunto de dados de treinamento pelo modelo.
 
+### Compare um modelo menor com uma referência
+
+Uma equipe quer classificar chamados mais rápido. A **poda** remove parâmetros ou estruturas selecionados. A **quantização** reduz a precisão numérica. Meça os resultados de ambas no equipamento de destino. Nenhuma garante maior velocidade ou manutenção da exatidão nas classes raras.
+
+Para o **objetivo 1.1**, compare os modelos com os mesmos casos reservados. Se a referência detecta 19 de 20 chamados urgentes e o modelo menor detecta 15, a sensibilidade cai de 95% para 75%. *Se a sensibilidade mínima para chamados urgentes for de 90%, rejeite o modelo menor mesmo com maior exatidão geral.*
+
 ## Engenharia de prompt
 
 Você conduz o comportamento do modelo pelos prompts e papéis que fornece, sem retreiná-lo.
@@ -98,6 +104,8 @@ Modelos são tão bons quanto seus dados, então você os gerencia e verifica em
 
 *Linhagem versus procedência confunde muita gente. Procedência é a origem, linhagem é a jornada completa, incluindo cada mudança no caminho.*
 
+**Evite vazamento de dados entre conjuntos (1.2 e 1.3).** Agrupe registros por incidente antes de separar treino, validação e teste. Nesta comparação, aplique aumento de dados e balanceamento de classes somente ao treino. Mantenha frequências de classe realistas na avaliação final. Se duas versões do mesmo chamado ficarem em conjuntos diferentes, reagrupe e repita a avaliação.
+
 ## Tipos de dados
 
 Os dados vêm em três formas, e a forma determina como você os armazena e processa.
@@ -116,6 +124,8 @@ Para manter as saídas precisas e atuais, você fundamenta um modelo em conhecim
 - **Embeddings** são representações vetoriais numéricas de dados que capturam significado, então itens semelhantes ficam próximos no espaço vetorial.
 - **Armazenamento vetorial** é um banco de dados de embeddings que permite busca rápida por similaridade para encontrar o conteúdo mais relevante para uma consulta.
 - **Marca d'água** insere um marcador oculto e detectável para identificar conteúdo gerado por IA ou criar uma impressão digital de um modelo.
+
+**O que indica a ausência de marca d'água (1.2)?** Um detector não encontra a marca em uma cópia compactada de um vídeo de treinamento. Registre “marca não detectada” e solicite o original e o registro de procedência. Um gerador fora do esquema de marcação ou uma falha de detecção daria o mesmo resultado. [NIST AI 100-4](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-4.pdf) explica como a edição afeta a detecção.
 
 *O RAG reduz alucinações ao dar fatos ao modelo para citar, mas os documentos recuperados viram uma nova superfície de ataque. Documentos de origem envenenados entram direto na resposta.*
 
@@ -151,6 +161,22 @@ A IA responsável mantém as pessoas no controle de decisões relevantes. Os obj
 - **Validação humana** faz uma pessoa confirmar que a saída de um modelo está correta antes de confiar nela ou agir com base nela.
 
 *Use humano no circuito quando uma decisão individual precisa de aprovação, e supervisão humana quando você governa o sistema como um todo. A distinção aparece neste domínio e no Domínio 4.*
+
+## Interprete os resultados da IA sem exageros
+
+Os conceitos se sobrepõem e não formam uma hierarquia rígida. O aprendizado estatístico abrange diversos métodos e costuma incluir o aprendizado de máquina. A IA generativa designa uma família de tarefas. Transformers e GANs são arquiteturas. Um sistema generativo pode dispensar ambas.
+
+Um LLM gera uma continuação provável a partir da entrada e dos parâmetros aprendidos. A fluência não comprova raciocínio correto, fatos atuais ou acesso a uma fonte autorizada. Avalie a resposta conforme a tarefa, as evidências e o impacto antes de confiar nela. O prompt ou papel altera as instruções sem impor permissões ou confidencialidade.
+
+O RAG adiciona material recuperado ao contexto sem garantir fatos corretos ou citações. Confira o responsável pela fonte, a atualidade, as permissões e a qualidade da recuperação. Trate o texto como entrada não confiável devido a possíveis instruções maliciosas ou dados manipulados. Verifique a autorização na recuperação e exija referências a trechos específicos quando precisar de evidências.
+
+A validação com dados reservados mede a generalização antes do lançamento. Em produção, monitore se a configuração corresponde ao modelo aprovado, se o comportamento muda e se os usuários conseguem gerar respostas inseguras. Documente a divisão dos dados, as condições e o limiar de aceitação para delimitar o resultado.
+
+## Ressalvas sobre deepfakes e formatos estruturados (objetivos 1.1 e 1.2)
+
+Redes adversárias generativas (GANs) produzem mídias sintéticas e deepfakes. Modelos de difusão e outros modelos generativos também criam ou alteram mídias. A família do modelo fornece contexto sem comprovar a autenticidade de imagem, voz ou vídeo.
+
+JSON e XML admitem esquemas e validação sem exigir um esquema universal. JSON Schema e XML Schema permitem impor estruturas, tipos e restrições por aplicação. Valide conforme o esquema esperado pelo sistema receptor e preserve entradas inesperadas ou malformadas para análise segura.
 
 ## Próximos passos
 

@@ -159,6 +159,12 @@ No torneu a derivar pressupostos complets aquí. Les guies de maquinari ja fan l
 - [Guia de models, GPU i context d'IA local](/articles/local-ai-model-gpu-context-guide/) per aparellar la mida del model amb la targeta i el context.
 - [Curs de servidor segur d'IA local](/local-ai-secure-server-course-start/) per a la construcció de punta a punta.
 
+### Calcula l’espai que queda
+
+En l’exemple de **11,8 GB**, divideix 11,8 mil milions de bytes per 1.073.741.824 per obtenir aproximadament **10,99 GiB**. Si carregues tots aquests bytes en un dispositiu de 16 GiB, abans d’altres assignacions queden uns **5,01 GiB**. Si la pantalla i altres tasques ja ocupen 2 GiB, et queden uns **3,01 GiB** per al context, les memòries intermèdies d’execució i el marge de reserva.
+
+Compara el pic d’ús durant la sol·licitud més llarga prevista amb la capacitat disponible. Una resposta de xat breu no permet verificar la sol·licitud llarga.
+
 ## Strata i el cas del model massa gran
 
 **Strata existeix per a una feina: executar un model molt més gran que la GPU.** El [projecte Strata](https://github.com/Niko1221/Strata) executa Qwen3.8-Flash-Next, un model de mescla d'experts de 125 mil milions de paràmetres, en un PC de jocs mantenint els experts usats freqüentment a la targeta i el conjunt complet d'experts a la RAM del sistema. El projecte té llicència MIT i es basa en llama.cpp i ggml.

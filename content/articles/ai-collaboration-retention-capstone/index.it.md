@@ -252,6 +252,8 @@ Decisione: supportata solo per il flusso sintetico GitHub-first
 
 Sostituisci ogni riferimento illustrativo con un artefatto osservato della sandbox. Ripeti il pacchetto completo per Mixed con versioni sorgente e revisioni proprie. Il revisore deve rifiutare un'approvazione GitHub copiata nel pacchetto Mixed.
 
+**Valuta un’osservazione mancante.** Supponi di avere prove per tutti gli otto casi del percorso che parte da GitHub e per sette di quello misto. All’ottavo il collaboratore ha visto un errore ma nessuno ha verificato la versione risultante della pagina. Lascia incompleto il percorso misto. Chiedi all’osservatore di trovare il tentativo nella cronologia o ripetere il caso da una base verificata.
+
 ## Scrivere una decisione delimitata
 
 **Una buona decisione nomina il prossimo pilot**, non un rollout senza limiti. Per esempio, scegli un'altra impostazione di export sintetico con gli stessi ruoli e lo stesso percorso di lookup diretto, lasciando fuori dati reali e pubblicazione automatica.

@@ -233,6 +233,8 @@ if __name__ == "__main__":
 
 **Conserva una copia editada que haya pasado** las pruebas de filtro durante las lecciones de contexto y verificación de resultados. Si usaste esta clave de respuestas para recuperarte, guarda la copia nueva con sus pruebas aprobadas para esas lecciones. Conserva la diferencia y el registro de pruebas fuera del laboratorio. Restablece el proyecto inicial antes de la lección de delegación o descarta un intento fallido cuando necesites un nuevo intento limpio.
 
+**Detecta si los filtros están invertidos.** Copia solo los tres primeros registros de la lista proporcionada en un archivo JSON temporal aparte. Las tareas con identificadores 1 y 3 están completadas. La tarea 2 está abierta. Genera el informe con ese archivo y cada filtro por separado. Deberías obtener 1 tarea abierta y 2 completadas. Los resultados invertidos revelan un error que las cantidades iguales del ejemplo original ocultaban.
+
 ## Practica y comprueba
 
 **Tu artefacto:** una diferencia del laboratorio y un registro de revisión de cuatro filas sobre el alcance de archivos, el comportamiento predeterminado, el comportamiento filtrado y la entrada inválida. Anota el nombre y la versión de la herramienta en tus notas privadas para reproducir un problema específico de versión.

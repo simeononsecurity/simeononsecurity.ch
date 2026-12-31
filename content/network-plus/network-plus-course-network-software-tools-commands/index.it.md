@@ -106,6 +106,10 @@ Oltre agli strumenti da riga di comando menzionati in precedenza, gli amministra
 | **show config** | Il comando show config è usato per visualizzare la configurazione di un dispositivo di rete. Mostra la configurazione attiva, inclusi i parametri delle interfacce, i protocolli di routing, le liste di controllo accessi (ACL) e altre configurazioni specifiche del dispositivo. Gli amministratori di rete usano spesso questo comando per verificare le configurazioni e risolvere problemi correlati. |
 | **show route** | Il comando show route mostra la tabella di routing di un dispositivo di rete. Visualizza le rotte apprese dal dispositivo e i router next-hop associati. Gli amministratori di rete si affidano a questo comando per verificare le informazioni di routing, risolvere problemi di instradamento e garantire un corretto inoltro dei pacchetti. |
 
+**Configurazione (5.5).** Nella tabella, `show config` dipende dalla piattaforma. Su Cisco IOS, `show running-config` mostra la configurazione attiva e `show startup-config` quella salvata per l’avvio. Una differenza spiega perché una modifica rischia di sparire al riavvio.
+
+**Switch (5.5).** L’esame cita `show mac-address-table`. Molti switch Cisco usano `show mac address-table`. Confronta l’indirizzo MAC appreso, la VLAN e la porta con l’appartenenza della porta di accesso mostrata da `show vlan`. Se la postazione deve stare nella VLAN 30 ma entrambe le viste collocano la porta nella VLAN 20, verifica l’assegnazione prima di cambiare le impostazioni IP della postazione.
+
 ______
 
 ## Considerazioni nell'uso di Strumenti e Comandi Software di Rete
@@ -145,3 +149,29 @@ Gli strumenti software di rete e le utility da riga di comando svolgono un ruolo
 - [Tftpd32](https://tftpd32.jounin.net/)
 - [SolarWinds TFTP Server](https://www.solarwinds.com/free-tools/free-tftp-server)
 - [Obiettivi dell'esame CompTIA Network+](https://www.comptia.org/certifications/network)
+- [Obiettivi attuali di CompTIA Network+ N10-009, versione 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
+## Confrontare i protocolli di rilevamento dei vicini (obiettivo 5.5)
+
+LLDP è il protocollo IEEE di rilevamento a livello di collegamento, indipendente dal produttore. CDP è il protocollo di rilevamento proprietario di Cisco. Quando sono attivi, entrambi comunicano ai vicini identità, porta e capacità del dispositivo. Scegli un protocollo supportato alle due estremità, verifica la corrispondenza delle porte e applica le regole aziendali prima di abilitare il rilevamento sui segmenti non fidati.
+
+## Interpretare i dati di alimentazione e risoluzione degli indirizzi (obiettivo 5.5)
+
+**Alimentazione.** Sugli switch PoE compatibili la famiglia `show power` fornisce dati sull’alimentazione. Su Cisco Catalyst, `show power inline` indica potenza totale disponibile, consumo e stato delle porte. Su 120 W, lo switch ne ha già assegnati 110 W. Un nuovo punto di accesso chiede 15 W, cioè 5 W oltre i 10 W residui. Verifica il limite della porta e il motivo del rifiuto prima di sospettare del cavo.
+
+**Vicini.** Su un router compatibile usa `show arp` per confrontare ogni indirizzo IPv4 con quello hardware e l’interfaccia locale. Dopo aver raggiunto SRV1 tramite R1, PC-A dovrebbe conoscere il MAC del gateway locale. R1 risolve l’indirizzo del server sulla VLAN dei server direttamente connessa. Una voce assente prima del traffico dice poco. Ripeti il controllo dopo un tentativo di connessione autorizzato.
+
+Se il simulatore non supporta PoE, esercitati con queste cifre. Distingui il calcolo dai dati osservati sul dispositivo.
+
+### Scegliere le prove per un guasto unidirezionale (obiettivo 5.5)
+
+Il grafico mostra richieste senza risposte. Il responsabile del servizio conferma transazioni riuscite. Controlla il punto di osservazione prima di concludere che vi sia perdita di pacchetti.
+
+| Domanda | Prova utile |
+|---|---|
+| Il monitor ha registrato le due direzioni? | Confronta le porte sorgente e le direzioni di duplicazione dello switch con il percorso documentato. Una destinazione sovraccarica perde copie anche quando l’inoltro in produzione riesce. |
+| Esiste una copia dedicata del traffico sul collegamento? | Un punto di accesso di prova (TAP) copia il traffico per l’analisi. Alcuni separano le direzioni su uscite distinte. Controlla i due ingressi nel registro di monitoraggio autorizzato. |
+| Il cavo raggiunge la presa prevista? | Un generatore di toni e una sonda identificano la tratta. Un tester verifica la mappatura dei fili. Nessuno dei due rileva interferenze radio. |
+| Il canale radio è occupato? | Un analizzatore Wi-Fi mostra reti vicine, canali e livelli di segnale. Confrontali con i contatori del tempo di occupazione radio del punto di accesso. Un test di velocità misura il flusso effettivo sul percorso scelto. |
+
+**Decisione.** Nell’esempio il monitor ha registrato solo la direzione delle richieste. Documenta la lacuna nel monitoraggio, poi confronta un campione bidirezionale autorizzato con la stessa transazione nel registro applicativo. Conserva solo i dati autorizzati.

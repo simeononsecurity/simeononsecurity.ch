@@ -123,6 +123,8 @@ git status --short
 
 **Controleer delen voordat je iets uploadt.** Projectleden kunnen toegang hebben tot projectbestanden. Volg voor echt werk het beleid van je organisatie. De cursus gebruikt fictieve gegevens, dus het lab zelf vereist geen speciale toestemming.
 
+**Controleer welke kopie je hebt geopend.** Als je het programma vanuit twee verschillende mappen start, kun je beide keren `Total tasks: 4` te zien krijgen. Vergelijk de map die je in de editor hebt geopend met de werkmap van de terminal. Open na een reset op beide plekken de nieuwe map. Anders loop je het risico dat je de ene kopie bewerkt en de andere test.
+
 ## Oefen en controleer
 
 **Jouw resultaat:** noteer de gekozen route, de vijf voorafvelden, het aantal uit het rapport, de testuitkomst en de herstelmethode. Gebruik een verse labkopie om te controleren of je het lab kunt herstellen.

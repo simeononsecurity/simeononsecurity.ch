@@ -144,6 +144,8 @@ Le indicazioni su Claude e sui progetti condivisi si basano sulla **documentazio
 
 **Prima di condividere un progetto,** controlla file, chat, istruzioni ed elenco degli accessi. Un progetto è uno spazio di lavoro, non un sistema di approvazione. Anche un file chiamato “approved” richiede un responsabile reale e un registro delle revisioni per le attività importanti.
 
+**Controlla se si sono mescolate versioni diverse.** Supponi che una risposta riporti il contrassegno del file del progetto A e la sala del progetto B. Considera errato il luogo anche se il contrassegno coincide. Confronta i due file di origine e annota quali valori sono passati da un progetto all’altro. Lascia aperta la questione della causa finché non hai verificato i file, le istruzioni e la cronologia delle conversazioni disponibili in ciascun progetto.
+
 ## Esercitarsi e verificare
 
 **Il tuo risultato:** un progetto con due file di origine sintetici, cinque righe di istruzioni e una breve registrazione del test. Annota ora e luogo osservati, nome della fonte, marcatore ed eventuali fatti inventati. Al termine, elimina il progetto di esercitazione se non ti serve più.

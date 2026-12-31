@@ -256,6 +256,10 @@ Verification result and reviewer:
 
 **Expected answer:** The launch criteria are incomplete. Fix the failed evidence path, test the contact path, and record the verification. A functional connection alone does not satisfy the preparation requirements.
 
+## Plan for loss of the evidence store
+
+During a rehearsal the approved evidence store becomes unavailable. A participant offers a personal file share. **Pause collection** and contact the evidence custodian through the agreed channel. Use a fallback only after confirming its approved location, authorized readers and retention period. Record the gap and check for missing records before the sponsor authorizes a restart.
+
 ## Next Steps
 
 **Retain the readiness register** alongside the Module 1 test card. Continue with **[Module 3: Networking and Active Directory Foundations](/red-team-course/foundations-networking-and-active-directory/)** to interpret the connections and identities the plan depends on. Return to the **[course hub](/red-team-course-start/)** for the complete sequence.

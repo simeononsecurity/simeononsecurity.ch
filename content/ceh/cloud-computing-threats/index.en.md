@@ -76,11 +76,27 @@ To understand the isolation tradeoffs, read [Docker vs VMs](/articles/docker-vs-
 | Control | Purpose |
 |---------|---------|
 | **CSPM** | Finds and fixes misconfigurations continuously |
+| **CSPM** | Detects misconfigurations and may propose or apply remediation according to configuration |
 | **Least privilege** | Limits IAM roles to required actions |
 | **Encryption** | Protects data at rest and in transit |
 | **Logging** | Records API calls for detection and forensics |
 
 Least-privilege IAM and continuous posture management stop most cloud attacks before they start.
+Least-privilege IAM and posture management reduce exposure, but they do not prevent every cloud attack. Protect identities and workload credentials, monitor control-plane activity, test recovery, and review provider and tenant boundaries.
+
+## Separate deployment rights from runtime access
+
+A team deploys a **serverless function** to resize images. The build service publishes code. The function reads uploaded images and writes thumbnails. An administrator grants both identities the same storage permissions, including permission to delete originals.
+
+Split the roles and remove unnecessary access. In a disposable lab, the **runtime identity** should produce a thumbnail while policy denies removal of the source image. Check the audit record for the caller and decision. *A posture alert documents a policy concern. Verify remediation independently.*
+
+## Separate CSPM findings from automated remediation
+
+Cloud security posture management (CSPM) tools detect and report configuration risks. Some products also offer remediation, but an enabled action can change production resources. Start in read-only mode, validate the finding and affected resource, and route any proposed change through the approved owner and change process. Record whether a result was detected, proposed, approved, executed, and verified.
+
+## Identify the container boundary
+
+A container image packages the application and its dependencies. A running container uses an isolated process environment and generally shares the host kernel. A virtual machine has its own guest kernel. When reviewing a container finding, identify the running image, workload identity, host or node, and exposed mounts. A patched image in a registry gives no assurance that existing replicas use it.
 
 ## Next Steps
 

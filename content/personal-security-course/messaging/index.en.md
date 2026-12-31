@@ -141,6 +141,10 @@ Groups I belong to (review membership):
 
 {{< figure src="messaging-encryption-content-versus-metadata.webp" alt="Diagram separating encrypted message content from unencrypted metadata including participants, timing, and group membership, showing what a provider still retains" >}}
 
+## Separate Old Messages From New Delivery
+
+An old desktop still shows yesterday's conversation after you remove the device. That view alone tells you little about **revocation**. With a consenting contact, send a unique harmless phrase after removal. Confirm delivery on the primary phone and check the reconnected desktop. Record old history and new delivery separately. Treat an offline desktop as an incomplete test.
+
 ## Practice and Verify
 
 Run this exercise with a consenting contact. Do not use sensitive content.

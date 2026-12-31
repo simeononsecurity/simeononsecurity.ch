@@ -179,6 +179,8 @@ Pornește cronometrul când cursantul primește întrebarea. Oprește-l după ce
 
 **Cale de finalizare fără index:** parcurge toate cele șase întrebări cu harta și căutarea nativă, păstrează rândurile completate, explică un eșec de căutare sau un rezultat învechit și alege accesul direct ori o reparare a hărții. Un serviciu RAG opțional nu este necesar pentru finalizarea cursului. Lasă rezultatul său la Not run dacă nu există un sandbox aprobat.
 
+**Evaluează un răspuns cu numărul corect și sursa greșită.** Presupune că o căutare returnează 30 de zile dintr-o propunere înlocuită. Cerința actuală indică tot 30 de zile, dar exclude copiile de siguranță. Notează separat valoarea corectă, trimiterea învechită și excepția omisă. Cere recitirea REQ-17 înainte de a accepta domeniul de aplicare.
+
 ## Alege cel mai simplu traseu funcțional
 
 **Justifică alt serviciu prin dificultatea măsurată.** Dacă înregistrările cunoscute se găsesc rapid prin hartă, un index adaugă muncă de autorizare și invalidare fără să rezolve o problemă demonstrată. Dacă căutările repetate după decizii necunoscute eșuează, compară un test de regăsire limitat cu acele eșecuri specifice.

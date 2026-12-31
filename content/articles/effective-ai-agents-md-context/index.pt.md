@@ -100,6 +100,8 @@ Ainda não edite os arquivos.
 
 **Não inclua credenciais nesses arquivos.** Em projetos reais, use o gerenciador de segredos aprovado. Este laboratório não precisa de tokens nem variáveis de ambiente.
 
+**Confira as referências após a restauração.** Ao extrair o conteúdo do arquivo novamente, você obtém os dois arquivos de requisitos. Para o filtro, peça ao leitor que aponte a linha que lista `open` e `done`. Para o projeto final, pergunte onde se define a estrutura do relatório vazio. Se as duas respostas apontarem para o mesmo arquivo, corrija a descrição da tarefa antes de delegar o trabalho.
+
 ## Pratique e confira
 **Resultado:** um `AGENTS.md` local limpo com os seis pontos acima e, opcionalmente, um `CLAUDE.md` que o importa. Os três primeiros pontos identificam requisito, implementação e testes. Mantenha os arquivos na cópia extraída. Execute a solicitação de conflito com o agente ou responda manualmente.
 

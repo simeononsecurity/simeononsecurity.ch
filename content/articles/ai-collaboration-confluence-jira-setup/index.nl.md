@@ -216,6 +216,8 @@ Beoordelaar: beheerder of onafhankelijke machtigingsbeoordelaar
 
 **Test alternatieve routes bewust.** Controleer in de workflowweergave van je testomgeving elke route naar Goedgekeurd en Gereed. Een beperkte benoemde overgang volstaat niet als een andere route dezelfde beoordelingsgrens overslaat. Noteer welke routes en uitvoerder je hebt gecontroleerd. Claim geen volledige dekking na één klik.
 
+**Sluit een verkeerde verwijzing uit.** Krijgt de uitgesloten gebruiker een melding dat de pagina ontbreekt? Vraag de bevoegde eigenaar dezelfde pagina-ID in een aparte sessie te openen. Vergelijk de ID met het bevoegdhedenoverzicht. Bereikt geen van beide accounts de pagina, los dan eerst het locatie- of beschikbaarheidsprobleem op voordat je de toegangsgrens beoordeelt.
+
 ## Onverwachte toegang onderzoeken
 
 **Begin bij de effectieve identiteit.** Controleer of de browsersessie bij de bedoelde testrol hoort. Inspecteer daarna groepslidmaatschap, ruimtemachtigingen, paginatoegang en workflowkoppeling met de beheertools van het product. Wijzig niet meerdere instellingen tegelijk, want dan verliest een weigering diagnostische waarde.

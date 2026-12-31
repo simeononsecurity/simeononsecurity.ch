@@ -170,6 +170,10 @@ Inference supported by the evidence:
 Unresolved question:
 ```
 
+## Compare two identity records
+
+A training account disappears and a new account later uses the same name. An older folder permission still names the original SID. **Compare the full SIDs** before attributing the old permission to the new account. Ask the owner to review group grants separately. The direct entry alone leaves the new account’s effective access unresolved.
+
 ## Self-Check and Reasoning
 
 1. **Same name, different SID:** You recreate a deleted lab account named Alice. Should its old file permissions automatically follow the name?

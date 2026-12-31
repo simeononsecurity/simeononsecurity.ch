@@ -144,6 +144,8 @@ The Claude and shared-project guidance follows the **vendor documentation** chec
 
 **Before sharing a project,** inspect its files, chats, instructions, and access list. A project is a work container, not an approval system. A source file named “approved” still needs a real owner and revision record for consequential work.
 
+**Check for mixed revisions.** Suppose a response gives project A’s file marker and project B’s room. Score the location as wrong even with a matching marker. Compare the two source files and record which values crossed projects. Leave the cause open until you check the files, instructions and chat history available in each project.
+
 ## Practice and Check
 
 **Your artifact:** one project with two synthetic source files, five instruction lines, and a short test record. Capture the observed time, place, source name, marker, and any invented fact. Delete the practice project when finished if you do not need it.

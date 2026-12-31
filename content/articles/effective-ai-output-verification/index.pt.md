@@ -108,6 +108,8 @@ total = custo de entrada + custo de saída + cobranças separadas de ferramentas
 
 **Seu artefato:** copie este registro e preencha-o após sua própria execução. Substitua “observado” somente por uma saída que você viu. Escolha Aceitar quando todas as verificações necessárias passarem, Revisar quando o ajuste tiver escopo limitado e Parar quando a fonte, o escopo ou o acesso não estiver claro.
 
+**Confira se o teste passou pelo motivo errado.** O programa inicial já rejeita argumentos extras. Por isso, testar apenas um filtro inválido revela pouco. Verifique se a mensagem de erro identifica o valor não aceito e se os dois filtros válidos funcionam. Se as três entradas exibirem as instruções de uso, é provável que você esteja executando o programa inicial ou a cópia de trabalho errada.
+
 ## Verificar sua compreensão
 
 1. **Pergunta:** uma linha de base inicial aprovada comprova que o recurso solicitado existe? **Resposta:** Não. Teste o novo comportamento de aceitação após a edição.

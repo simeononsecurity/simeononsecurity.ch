@@ -45,6 +45,8 @@ Download [the Python simulator](/downloads/cloud-iam-zero-trust-course/policy_te
 
 Put both downloads in a clean folder. Run these commands from Bash, WSL, or another POSIX shell:
 
+**Save the simulator exit code before inspecting the JSON.** Run the simulator command separately, then immediately enter `simulator_rc=$?` in Bash and record the value of `$simulator_rc`. Each subsequent command replaces `$?`. An old evidence file might still parse successfully after the simulator refuses to overwrite the file.
+
 ```bash
 python3 --version
 python3 policy_teardown_simulator.py \
@@ -72,6 +74,12 @@ RESULT PASS checks=4/4 evidence=simulator-evidence.json
 ```
 
 The process exits with code `0`. The final shell test also exits with code `0`. Keep **`simulator-evidence.json`** with your capstone package. The evidence file records the fixture hash, observed decisions, cleanup result, principal, resource, and simulation boundary.
+
+### Read the reasons behind the denials
+
+In the supplied fixture, compare the `reason` fields in the evidence file. Expect **explicit deny** for `iam:set-policy` because the action appears on the deny list. Expect **implicit deny** for `reports:read` after revocation because the simulator clears the allow list. The request names stay visible even when both outcomes read `deny`.
+
+The simulator checks action names. The principal and resource appear in the evidence as labels. Changing a label alone leaves the decision logic unchanged, so record resource isolation and trust-claim checks separately.
 
 ### Offline Troubleshooting
 

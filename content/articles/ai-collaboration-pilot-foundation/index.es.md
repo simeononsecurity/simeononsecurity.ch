@@ -123,6 +123,8 @@ PASS: consistency only, human approval remains required
 
 **Empieza desde una extracción nueva en cada ejecución.** El paso `cp -R baseline candidate` supone que `candidate/` no existe. Elimina un directorio candidato desechable solo después de guardar la evidencia necesaria, o extrae el laboratorio en un directorio vacío nuevo. Copiar sobre un candidato existente crea registros anidados o antiguos.
 
+**Lee primero la propuesta sin modificar.** En la versión inicial, la propuesta `PROP-042` indica siete días tanto en `from_days` como en `to_days`. El requisito ya incluye el campo `approved`. Si la comprobación pasa en este punto, los registros coinciden en el plazo de siete días. Guarda este resultado con los de referencia para que nadie interprete el éxito de la primera comprobación como prueba del cambio a treinta días.
+
 ## Especifica las pruebas de aceptación
 
 | Caso | Razonamiento esperado | Evidencia |

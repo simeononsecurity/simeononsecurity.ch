@@ -113,4 +113,32 @@ La compréhension des **technologies et concepts de routage** est cruciale pour 
 
 En maîtrisant les **technologies et concepts de routage**, les administrateurs réseau peuvent construire des **réseaux robustes et efficaces** qui répondent aux exigences de la connectivité moderne.
 
+## Objectifs de l’examen sur la sélection des routes et la redondance des passerelles
+
+Le transfert suit le préfixe de destination correspondant le plus long. À préfixe identique, la distance administrative ou la préférence départage les sources, puis la métrique et la politique de la source retenue départagent ses routes. Ne comparez pas les métriques de protocoles différents. La route par défaut sert uniquement sans correspondance plus précise.
+
+N10-009 cite BGP, EIGRP et OSPF pour le routage dynamique. EIGRP est un protocole avancé à vecteur de distance, parfois qualifié d’hybride. Il ne construit pas la carte topologique complète d’OSPF. RIP et RIPng servent de comparaison et ne figurent pas dans les objectifs actuels. RIPv2 transporte les routes IPv4, RIPng est une version distincte pour IPv6.
+
+La traduction d’adresses (NAT) modifie les adresses en bordure de réseau. La traduction de ports (PAT) exploite aussi les ports de transport pour partager une adresse externe entre hôtes internes. Un protocole de redondance du premier saut (FHRP) permet à plusieurs passerelles de présenter une IP virtuelle (VIP). Les sous-interfaces relient plusieurs réseaux logiques étiquetés sur une interface physique du routeur. En laboratoire, notez l’équipement chargé de chaque fonction, le sens de traduction, la passerelle du client et le trafic après panne. Le scénario de base de Packet Tracer avec un seul routeur ne montre pas le basculement. Utilisez les relevés fournis.
+
+Distinguez le programme obligatoire des exemples complémentaires grâce aux [objectifs officiels de N10-009](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4).
+- [Objectifs actuels du N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
+### Lire les relevés de transfert et de basculement (objectif 2.1)
+
+Avec la route par défaut et `192.0.2.0/24` installées, les paquets vers `192.0.2.40` suivent /24 selon la **longueur du préfixe**. À la construction de la table, la distance administrative départage les sources du même préfixe. Une distance moindre sur la route par défaut ne supplante pas /24.
+
+**Vérifiez la traduction.** Deux clients internes contactent le même service distant depuis le même numéro de port source. PAT leur attribue une même adresse externe avec deux ports sources traduits distincts. Les correspondances inverses dirigent chaque réponse vers le bon client. Le NAT statique 1:1 réserve une adresse traduite par adresse interne. Le scénario de base ne comporte aucun service externe au-delà de R2. Étudiez ces relevés sur papier.
+
+Utilisez ce relevé **FHRP** fictif pour le contrôle. Les deux passerelles existent uniquement sur papier.
+
+| Observation | Avant la maintenance | Pendant la maintenance |
+|---|---|---|
+| Passerelle A | Active | Hors ligne |
+| Passerelle B | En attente | Active |
+| Passerelle du client | VIP partagée | Même VIP |
+| Requête du client au service distant | Succès | Délai dépassé |
+
+**Décision.** Les rôles ont basculé comme prévu, mais le service reste indisponible. Contrôlez la route en amont de B et le chemin retour. Gardez la VIP du client et répétez la requête après réparation.
+
 ______

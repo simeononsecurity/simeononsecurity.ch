@@ -76,6 +76,10 @@ O Git deve informar um novo ID de commit e, em seguida, um push bem-sucedido par
 
 **Gere `.github/CODEOWNERS`** localmente com os identificadores reais da sandbox. Insira os identificadores sem o **`@`** inicial. Mantenha as identidades das contas no laboratório privado, não em evidências públicas do exercício.
 
+**Salve as linhas de Python separadamente.** O comando do shell abaixo envia o script pela entrada padrão. Se você executar o bloco inteiro, não haverá dados para a primeira solicitação e o Python gerará a exceção `EOFError`. Copie apenas as linhas de `from pathlib import Path` até a linha que termina em `paths.items()))`, inclusive, para um novo arquivo chamado `make-owners.py` no diretório imediatamente acima do diretório do laboratório.
+
+Na raiz do laboratório, verifique se **`.github/CODEOWNERS`** já existe antes de executar **`python3 ../make-owners.py`**. O script sobrescreve todo o arquivo. Se você já tiver regras de propriedade, use um novo laboratório. Insira um identificador por solicitação e confira as 12 entradas. Verifique se o responsável pelo produto aparece ao lado de `/requirement.json` e o responsável pelas operações ao lado de `/runbook.md`.
+
 ```bash
 python3 - <<'PY'
 from pathlib import Path
@@ -206,6 +210,8 @@ Propostas -> Issues e branches de proposta
 | **Administrador publica apesar da regra** | A identidade testada contorna o limite | Inspecionar configurações de bypass e permissões |
 
 **Registre papel e ação sem expor detalhes da conta** nas evidências compartilhadas do curso. Mantenha os registros nativos do ator em privado para o revisor. Capture juntos a configuração da regra, a operação tentada, a recusa e a revisão protegida resultante.
+
+**Teste um caminho com duas cópias.** Pergunte ao revisor onde conferir a retenção publicada após a mesclagem. O arquivo `config.json` na raiz da ramificação protegida fornece o valor configurado. A cópia em `baseline/` fornece dados de teste. Se alguém citar 7 dias com base nesses dados, adicione ao mapa o caminho completo da fonte e a ramificação.
 
 ## Verificação de conclusão do repositório
 

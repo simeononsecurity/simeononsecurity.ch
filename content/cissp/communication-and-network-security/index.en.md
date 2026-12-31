@@ -1,6 +1,7 @@
 ---
 title: "ISC2 CISSP: Communication and Network Security"
 date: 2025-01-01
+lastmod: 2026-12-30
 toc: true
 draft: false
 description: "Master Communication and Network Security for the ISC2 CISSP exam. Learn secure network architecture, segmentation, wireless and cellular networks, modern network concepts, and secure channels."
@@ -58,6 +59,8 @@ nmap --script ssl-enum-ciphers -p 443 example.com
 ssh -i ~/.ssh/id_ed25519 admin@server.example.com
 ```
 
+**Check the negotiated protection (4.1).** IPv6 traffic has no automatic confidentiality. With IPsec, mode determines which headers sit inside the protected packet. AH provides authentication and integrity without encryption. ESP with encryption provides confidentiality, with a visible outer IP header in tunnel mode. For private SNMPv3 management traffic, require **authPriv**. The version alone leaves the security level unspecified.
+
 ## Network Segmentation
 
 **Segmentation** divides a network so a breach in one zone does not spread. It is one of the strongest controls you can apply.
@@ -68,6 +71,12 @@ ssh -i ~/.ssh/id_ed25519 admin@server.example.com
 - A **DMZ** (screened subnet) holds public-facing servers between two firewalls so the internet never reaches the internal network directly.
 
 You connect segmentation back to [Security Architecture and Engineering](/cissp/security-architecture-and-engineering/), where defense in depth and zero trust are defined.
+
+### Separate routes from permissions (4.1)
+
+**Virtual routing and forwarding (VRF)** keeps separate routing tables on one router. A **virtual domain** on a firewall separates policy and administration where the platform supports this feature. For a clinic sharing equipment with a pharmacy, check both the routes exchanged between networks and the rules governing each permitted connection.
+
+A **network overlay** carries logical networks across shared physical links through encapsulation. A sensor on the physical link might see only tunnel endpoints. *Check workload logs or a sensor after decapsulation before drawing conclusions about individual sessions.*
 
 ## Wireless and Cellular Networks
 
@@ -82,6 +91,8 @@ Wireless removes the physical boundary, so you secure the air itself.
 | **4G/5G** | Wide area | 5G adds stronger encryption and network slicing |
 
 **WPA3** is the current Wi-Fi standard and fixes the offline-dictionary weakness of WPA2 with **SAE**. Always isolate IoT and guest devices on separate networks so a cheap smart bulb cannot reach your servers.
+
+**SAE applies to WPA3-Personal.** Enterprise deployments use 802.1X and an authentication service. Check the mode each client negotiated, especially on mixed networks. Separate network names still need forwarding rules between guest, device and staff segments.
 
 ## Modern Network Concepts
 
@@ -111,6 +122,56 @@ You protect communication channels by content type:
 - **Voice** over IP needs encryption such as SRTP and protection against toll fraud.
 - **Video and collaboration** tools need encryption, access controls, and meeting-link hygiene.
 - **Remote access** uses VPNs, MFA, and posture checks so a home device cannot become an entry point.
+
+### Diagnose a failed clinic link (4.1 through 4.3)
+
+A **software-defined wide area network (SD-WAN)** applies policy to choose among available paths. In a hub-and-spoke topology, both clinic links might still depend on one hub. Restrict changes through the controller’s application programming interface (API) and log who approved each routing change.
+
+| Observation | Next check |
+|---|---|
+| **Weak wireless signal relative to noise** | Compare the signal-to-noise ratio near the access point and in the exam room to locate interference or loss of signal strength. |
+| **Both circuits lose service** | Check hub availability and carrier outage reports before ordering another local circuit. |
+| **Only meeting rooms fail** | Compare physical switch admission logs with virtual network access controls on the conferencing service. |
+
+*After failover, confirm a test call reaches the intended participants and guest devices still lack access to private sessions.* Record the outage interval and compare recovery with the telecom provider’s service commitment.
+
+## Trace a vendor support call across three planes
+
+A supplier needs remote diagnostics while a clinic runs video visits. *Which traffic deserves priority, and where should the supplier session end?*
+
+- **Data plane (4.1).** Voice, video and storage traffic share a link. Measure jitter and loss during backup windows. Schedule bulk transfers or shape traffic if congestion coincides with call degradation.
+- **Control plane (4.2).** Restrict who exchanges routing information. Check whether a redundant circuit shares power or physical cabling with the primary path.
+- **Management plane (4.3).** Terminate vendor access at an approved gateway. Grant time-limited access to the named device, log the session and verify denial to the clinical network over both IP versions.
+
+## Include storage, switching, and traffic direction in the network model (4.1)
+
+iSCSI carries SCSI block storage commands over IP networks. Protect its initiators, targets, authentication, and network segments like other sensitive storage paths. Distinguish north-south traffic that crosses a network boundary from east-west traffic between internal systems. Both paths need monitoring and policy.
+
+A cut-through switch begins forwarding after reading enough of a frame to choose an egress port, which reduces latency but might forward some corrupted frames. Store-and-forward receives the full frame and checks its frame check sequence before forwarding, trading latency for error checking. Pick and verify the mode against the network's needs.
+
+## Trace a remote clinic’s traffic (4.1 through 4.3)
+
+A video visit uses **unicast** for a stream to one recipient. **Multicast** targets a subscribed group. IPv4 **broadcast** addresses a local broadcast domain. IPv6 uses multicast for functions such as neighbor discovery. **Anycast** sends traffic to one of several instances sharing an address, selected by routing policy.
+
+- **Network boundaries.** A tunnel adds outer headers. Check where the inner traffic becomes visible and where a distributed firewall enforces workload policy. An isolated routing table still shares infrastructure. An air gap requires physical separation from the other network.
+- **Capacity and support.** Compare throughput, jitter and signal-to-noise ratio during busy periods. Check the satellite backhaul and the provider peering link separately. Traffic shaping prioritizes selected flows within available capacity. Record cable protection, redundant power, warranty and replacement arrangements.
+- **Service placement.** Network functions virtualization (NFV) runs functions such as firewalls in software on shared compute. Check whether redundant instances share a host. Limit the content delivery network (CDN) to approved public materials and keep private recordings out of shared caches.
+
+### Compare converged services and interconnects (4.1)
+
+**Voice over IP (VoIP)** shares network capacity with data applications. Prioritize time-sensitive audio and restrict access to call control. A large file transfer during a call offers a useful test of delay and jitter.
+
+For the outline’s **InfiniBand over Ethernet** topic, distinguish a native InfiniBand fabric from RDMA over Converged Ethernet (RoCE), which carries remote direct memory access traffic on Ethernet. Limit communication to approved cluster peers. **Compute Express Link (CXL)** connects processors, accelerators and memory. When assigning pooled memory to a new workload, verify isolation and sanitization before reuse.
+
+### Keep a management path available (4.1)
+
+**In-band management** shares the production network. A routing failure might cut off both clinic traffic and administrator access. **Out-of-band management** uses a separate path, such as a dedicated console network. Check whether both paths still depend on the same power supply, identity provider or carrier. Restrict and log emergency access even when the primary network is unavailable.
+
+### Check both directions at the edge (4.1)
+
+A clinic exchanges routes with a provider through **peering**. On ingress, accept only agreed route announcements from the peer. On egress, advertise only the clinic’s approved prefixes. A separate **traffic policy** governs which applications send and receive data across the link.
+
+*If a call reaches the clinic but audio fails in one direction, trace the return path.* Compare routing decisions with firewall logs for each direction before changing access rules.
 
 ## Next Steps
 

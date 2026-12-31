@@ -51,6 +51,12 @@ You meet the prerequisites before a VM runs well.
 - **Network** configuration with bridged, NAT, or host-only adapters.
 - **Security** isolation controls to reduce guest-to-host risk. Account for VM escapes, shared resources, network paths, and management mistakes.
 
+### Plan a test environment (4.1)
+
+A developer needs two VMs to exchange sample records without reaching the office network. Choose an **isolated virtual network** with only the two guests attached. A bridged adapter joins the external network. Network address translation (NAT) usually permits outbound traffic. A host-only network generally includes the host.
+
+**Practice check.** A host has 80 GB free. Each guest needs 30 GB and you budget an additional 15 GB per guest for one snapshot. The 90 GB plan exceeds available storage by 10 GB even before host overhead. Provide more space or reduce the test scope. *Verify the network attachments, shared folders and free space before starting both guests.*
+
 ## Desktop Virtualization and Containers
 
 You deliver desktops and apps without local installs.
@@ -59,6 +65,14 @@ You deliver desktops and apps without local installs.
 - **Containers** package an app with its dependencies but share the host OS kernel, so they are lighter than VMs.
 
 Containers start in seconds and use less memory than full VMs. To understand the trade-offs, read [Docker vs VMs](/articles/docker-vs-vms/).
+
+### Run a legacy application (4.1)
+
+A records clerk needs a viewer built for an older operating system. **Application virtualization** packages or delivers the program separately from a conventional install. A local package still needs compatible operating system features. If the viewer needs an older kernel, consider a **virtual machine** with an approved guest OS and restricted access.
+
+For **cross-platform virtualization**, check both the operating system and the processor instruction set. A host running one OS and a guest running another on the same processor architecture often support hardware virtualization. An x86-only guest on an ARM host needs compatible emulation or a different host.
+
+**Practice check.** The clerk uses an ARM tablet. The organization already operates an approved x86 virtual desktop with the viewer. Choose **VDI** and test a sample record in the remote session. Verify the file stays in approved storage. If policy excludes the legacy viewer, seek a supported conversion tool.
 
 ## Cloud Computing Models
 
@@ -71,15 +85,22 @@ You choose a deployment model by who owns and uses the resources.
 | **Hybrid** | A mix of public and private |
 | **Community** | Shared by organizations with common needs |
 
+A **community cloud** serves a defined group, such as universities with common research requirements. A university using a public provider's dedicated server still needs to check who controls and shares the surrounding cloud environment. Renting one dedicated machine alone does not establish a private cloud.
+
+A **hybrid cloud** connects distinct cloud environments so workloads or data move between them. For example, a university keeps records in a private cloud and transfers approved, de-identified datasets to public cloud capacity for analysis.
+
 ## Cloud Service Models
 
 You match the service model to how much you want to manage.
+
+**Read the second SaaS row as the complete allocation of duties.** The short entry omits customer responsibilities for accounts, devices and sharing.
 
 | Model | You manage | Provider manages |
 |-------|------------|------------------|
 | **IaaS** | OS, apps, data | Hardware, network, virtualization |
 | **PaaS** | Apps and data | OS, runtime, infrastructure |
 | **SaaS** | Just your data | Everything else |
+| **SaaS** | Identities, access, sharing, endpoints, data, and service configuration | Application platform and underlying service infrastructure, per contract |
 
 **IaaS** gives the most control, **SaaS** gives the least responsibility. Compare the major providers in [AWS vs Azure vs Google Cloud Platform](/articles/aws-vs-azure-vs-google-cloud-platform/).
 
@@ -94,6 +115,26 @@ You recognize the traits that define cloud services.
 - **Multitenancy** lets many customers share infrastructure securely.
 
 *Elasticity is what lets a website handle a traffic spike without buying permanent hardware.*
+
+**Availability** depends on the failure you plan for. Two application instances on one host handle extra traffic but both stop if the host fails. Place replicas on independent hosts, account for shared database dependencies and test failover. A provider's availability target describes a service commitment. Recovery of a deleted file requires a separate plan.
+
+## Additional Virtualization Objective Details
+
+A VM's requirements include CPU virtualization support, memory, storage capacity and performance, networking, and security boundaries. Application virtualization can isolate or deliver an application without a conventional local install. Snapshots support short-term rollback but do not replace independent backups.
+
+Cloud services also differ by resource sharing and control. A **dedicated** resource is reserved for one customer, while a **shared** resource serves multiple tenants with logical isolation. **Metered utilization** measures consumption for billing. **Elasticity** adjusts capacity as demand changes. Check ingress and egress charges, availability commitments, data location, and access controls when comparing service offers.
+
+## Expand the customer side of the SaaS boundary (objective 4.2)
+
+SaaS reduces the customer's responsibility for maintaining the application platform, but the customer still manages identities, access, sharing, endpoint security, data classification, retention, and recovery choices. The provider operates the service and underlying platform under its contract. Map the exact task to the provider/customer responsibility matrix instead of using a blanket "customer data only" rule.
+
+File synchronization can propagate accidental or malicious deletion to other synchronized devices. Version history and sync are useful recovery aids, but they are not automatically an independent backup. Test restore from a separate protected copy.
+
+### Estimate transfer charges (4.2)
+
+An office uploads a 2 GB training file once. Six branches each download one complete copy. From the provider's perspective, **ingress** totals 2 GB and **egress** totals 12 GB. At an illustrative rate of $0.05 per GB outbound with free inbound transfers, the transfer charge is $0.60 before storage or request fees.
+
+*Use the contract's billing units and allowances.* A flat subscription or minimum commitment changes the bill even when usage falls.
 
 ## Next Steps
 

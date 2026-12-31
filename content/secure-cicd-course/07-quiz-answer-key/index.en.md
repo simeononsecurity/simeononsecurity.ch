@@ -53,4 +53,6 @@ For each miss, write the unsafe choice, the correct decision, and the evidence n
 - [ ] Missed questions are answered again without the key
 - [ ] The latest closed-book attempt scores at least eight, and every miss has been repaired before the capstone
 
+For a missed artifact question, write the exact claim you need to verify. A checksum comparison checks bytes against the chosen reference. A trusted signature or qualifying attestation supports a publisher or builder claim when the verifier checks its scope and trust policy. Record which evidence your answer uses.
+
 **Next:** [Complete the release gate capstone](/secure-cicd-course/06-capstone/).

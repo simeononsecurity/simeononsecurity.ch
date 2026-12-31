@@ -71,6 +71,32 @@ Remember, securing wireless networks and IoT devices is an ongoing process that 
 - [CompTIA Network+ Certification Exam](https://www.comptia.org/certifications/network)
 
 
+## Exam objective expansion: wireless threats and access cases
+
+An evil twin imitates a trusted wireless network to attract clients. A rogue access point is an unauthorized AP attached to or operating near the managed environment. A guest network separates visitor access from staff resources. A captive portal presents an access workflow, but it does not replace encryption or identity controls. BYOD devices need a defined enrollment, access, and offboarding policy. IoT devices should receive only the routes and services needed for their function.
+
+Recognize common attack paths by their effect. MAC flooding overwhelms a switch's address table and affects forwarding behavior. ARP poisoning or spoofing associates a false Layer 3 to Layer 2 mapping. DNS poisoning or spoofing returns an altered name resolution result. Social engineering persuades a user to reveal a credential or approve a connection. Confirm the condition using switch, DHCP, ARP, DNS, authentication, and wireless-controller evidence before attributing a cause. Segmentation, authenticated access, protected management, and alerting reduce exposure, but each requires a test and an owner.
+
+### Classify incident reports by impact (objective 4.2)
+
+Use the fictional reports below to choose a response. Treat each proposed cause as a theory until supporting evidence agrees.
+
+| Report | Impact and first defensive check |
+|---|---|
+| The service stops responding during a burst of requests. | **Denial of service (DoS)** impairs availability. A distributed attack (DDoS) involves multiple sources. Compare upstream traffic, server load and expected demand before labeling a busy period an attack. |
+| Several users report an unexpected certificate warning after joining Wi-Fi. | An **on-path attack** threatens confidentiality or integrity when an intermediary observes or alters traffic. Stop the affected sessions. Check the expected certificate, managed AP inventory and approved proxy changes. |
+| A resolver returns an unexpected address for several clients. | **DNS spoofing** supplies a false answer. **Cache poisoning** leaves bad data in a cache, affecting later requests. Compare trusted authoritative records, TTLs and resolver logs. |
+| An endpoint alert follows a deceptive sign-in message. | **Phishing** pressures a person to disclose information or approve an action. **Malware** is harmful software. Preserve the message and endpoint evidence, follow containment policy and check whether other devices show the same symptoms. |
+| A visitor follows an employee through a controlled door without presenting a badge. | **Tailgating** defeats individual entry checks. Report the event to physical security and preserve access records. |
+
+### Separate two address assignment failures (objective 4.2)
+
+A **rogue DHCP server** issues leases without authorization. A client might receive a working address but an unexpected gateway or resolver. Compare the lease source and options against the approved DHCP inventory. Preserve the lease evidence and escalate the mismatch. With pool exhaustion, the legitimate server has no free address for a new client. Check the available lease count before attributing an outage to a rogue service.
+
+### Identify a broken forwarding assumption (objective 4.2)
+
+With **MAC flooding**, a switch short of address-table space might fail to learn new destinations. Unknown unicast traffic then reaches additional ports within the VLAN, depending on switch policy. **ARP poisoning** instead leaves a host with an incorrect neighbor mapping. Compare switch learning events with the affected host’s gateway entry. An unexpected mapping risks misdelivery or loss of connectivity. Check authorized failover records before escalating.
+
 ## Next Steps
 
 Continue with [Detection and Prevention Methods](/network-plus/network-plus-course-detection-prevention-methods/) and return to the [Network+ course](/network-plus-start/).
@@ -100,3 +126,4 @@ Use AP1 and AP2 for WPA2-PSK segmentation. Test LAP1 to SRV1 and IOT1 to the req
 ### Primary reference
 
 - [CompTIA Network+ N10-009 exam objectives](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [current N10-009 objectives, version 6.0 PDF](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

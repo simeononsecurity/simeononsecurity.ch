@@ -119,6 +119,16 @@ Continue the Harbor Library case. The public catalog serves anonymous readers. S
 | Backup worker to object store | Allow for backup identity only | The worker needs write access. |
 | Anonymous user to backup object | Deny | Backups contain restricted data. |
 
+## Exam objective expansion: infrastructure placement and failure modes
+
+When selecting or placing an appliance, state which traffic it sees and what happens if it fails. An inline IPS blocks traffic but creates an availability dependency. A passive IDS or network tap observes a copy and does not directly stop a flow. A proxy or jump server mediates access through a controlled point. A load balancer distributes requests and sometimes terminates TLS, depending on its design. A WAF focuses on web application requests. Record whether each control fails open or closed and weigh the security and availability consequences for that service.
+
+For network access, 802.1X uses an authentication exchange at a controlled port. EAP carries the selected authentication method, and a RADIUS service commonly evaluates the request. Port security limits which device identities or addresses a switch port accepts. VPNs and tunnels protect remote paths, while TLS or IPsec protects the selected communication. SD-WAN manages policy across WAN paths, and SASE combines network and security services delivered through a provider. None of these terms alone proves that a specific flow is authorized. Add the source, destination, identity, protocol, and logging requirement to each important allow rule.
+
+For recovery, distinguish a redundant component, a cluster, replication, and a tested backup. Redundancy removes a single component failure. A cluster coordinates service across nodes. Replication copies changes and also copies corruption or deletion. A backup provides a recoverable point only when retention, access separation, and restore testing support the required RPO and RTO. Test failover and restore separately, and record which service dependencies remain outside the recovery boundary. These distinctions expand the Harbor Library design above and align with the [SY0-701 objectives](https://assets.ctfassets.net/82ripq7fjls2/6TYWUym0Nudqa8nGEnegjG/0f9b974d3b1837fe85ab8e6553f4d623/CompTIA-Security-Plus-SY0-701-Exam-Objectives.pdf).
+
+### Test ownership and recovery goals (3.1 and 3.4)
+
 Now write one misconfiguration to look for in an infrastructure change, such as a bucket policy which grants public read. Explain the review gate and a negative access test. Do not deploy a public bucket to practice. A rule diagram and a written test are enough.
 
 Assign cloud responsibilities to the provider or library: physical data-center security belongs to the provider; library identities, data classification, bucket policy, and restore checks belong to the library. The exact split depends on the service model. Encrypt the export at rest and in transit. Document who controls keys and who is allowed to decrypt.
@@ -146,6 +156,59 @@ Example negative test record: `2026-10-10 10:00 UTC`, synthetic anonymous reques
 Example recovery worksheet: latest healthy backup timestamp Friday 00:00, outage Saturday 00:00, isolated restore finishes Saturday 06:00. The 6-hour restore meets an 8-hour RTO, but the backup is 24 hours old, exactly at the 24-hour RPO limit. If the outage started Saturday 03:00 instead, the 27-hour gap would fail the RPO. A backup file count and one valid read after restore are needed before declaring success. These times are hypothetical and do not prove a real restore.
 
 Award one point each for separated trust zones, complete allow/deny rules, six assigned owners, clear positive and negative access tests, correct RTO/RPO arithmetic, and honest observed/unrun status. Pass at 6 of 6 for the synthetic design. Real operations also need an isolated restore and access evidence.
+
+## Power continuity and filesystem recovery (objective 3.4)
+
+An uninterruptible power supply (UPS) provides short-term battery power and orderly shutdown. A generator supplies longer-duration site power after transfer and startup, but it does not bridge every interruption by itself. Use both where the continuity plan and site design require them, and test the transfer path.
+
+A snapshot captures a point-in-time view for rollback, subject to the platform's consistency and retention limits. Journaling records filesystem metadata operations to help recover a consistent filesystem after interruption. Journaling is not a backup, and a snapshot does not replace an independent recovery copy. After a power event, check the filesystem, application state, backup integrity, and service health before reopening access.
+
+Secure Access Service Edge (SASE) combines network connectivity and security capabilities delivered as a service. SD-WAN steers traffic across multiple WAN links using centralized policy and path selection. SD-WAN can be a component in a SASE design, but it does not by itself provide the full set of SASE security services. Map identity, inspection, policy enforcement, and failure behavior to the service that provides each control.
+
+### Separate location restrictions from recovery design (objectives 3.3 and 3.4)
+
+The library licenses a digital collection. The publisher’s **intellectual property** terms restrict where the library distributes copies. Geolocation estimates where a request originates. VPNs and mobile networks introduce uncertainty. Check geographic restrictions on replicas and backups separately from reader eligibility.
+
+**Platform diversity** reduces shared failure risks when the systems use independent components, but adds maintenance work. In a **parallel processing test**, the recovery system processes a controlled copy of the same workload while production continues. Compare record totals, errors and completion times. Keep duplicate notifications and writes away from production.
+
+## Compare Deployment and Failure Dependencies (3.1)
+
+A centralized service gives the library one point to manage, but creates shared dependencies. A decentralized service gives branch offices more local autonomy at the cost of coordinating updates and records. An air-gapped network lacks a routine network path to other zones. Physical isolation removes the shared path. Logical segmentation restricts traffic on shared infrastructure. Software-defined networking (SDN) controls forwarding policy through software and leaves enforcement to the assigned devices.
+
+Compare patch availability, maintenance staffing, power and compute before placing a workload. A real-time operating system (RTOS) prioritizes predictable scheduling for time-sensitive tasks. Embedded systems and industrial controllers often have longer support cycles and strict maintenance windows. If a patch is unavailable, document segmentation or other compensating controls and the eventual replacement plan.
+
+For a hosted catalog, name the provider or contractor responsible for each layer. Compare service response, recovery, scaling and operating costs with the branch-hosted alternative. An insurance policy or supplier contract transfers part of the financial risk. The library still owns continuity decisions for its service.
+
+## Identify Data Duties and Recovery Evidence (3.3 and 3.4)
+
+Classify records by the impact of disclosure, modification or loss. Public catalog metadata is public. A restricted member export includes private records. A legal hold or sector rule can make particular information regulated. Trade secrets, licensed intellectual property and financial information have distinct access obligations. Apply the same analysis to human-readable documents and machine-readable data such as application event records.
+
+| Recovery choice | Evidence to collect |
+|---|---|
+| Geographically dispersed copies | Map backup and recovery sites to their network, identity and power dependencies. Choose locations with independent failure risks and verify permitted data locations. |
+| Onsite and offsite backups | Use onsite copies for fast recovery and an independent offsite copy for site loss. Review frequency against RPO. Check encryption and recovery key access in the restore exercise. |
+| Alternate staff and supplier capacity | Record who restores service, which systems and facilities are available, and whether enough people and equipment remain to handle the expected workload. |
+| Tabletop, simulation and failover test | A tabletop checks decisions and responsibilities. A simulation checks selected behaviors with staged inputs. A failover test measures whether the alternate service takes over and when users regain access. |
+
+## Review a Second Catalog Provider (3.1 to 3.4)
+
+**Deployment effort.** A serverless catalog function shifts runtime maintenance to the provider. The library still manages code, dependencies and access. Splitting the catalog into microservices allows separate releases but adds service identities and communication paths. Compare setup time and recovery effort by counting the dependencies each deployment needs before a reader gets a result.
+
+**Inspection depth.** A Layer 4 rule permits the catalog connection by address, port and protocol. A Layer 7 control with access to the application request distinguishes a search from an export. An active inline control operating in fail-closed mode stops traffic if inspection fails. Fail-open mode preserves connectivity while losing inspection. Place a passive sensor on a monitoring feed if the goal is observation alone.
+
+**Classification.** Use the library's definitions. Staff mark a draft vendor contract confidential because the legal terms are sensitive. They mark a public emergency notice critical because patrons need timely access. Criticality describes operational impact even when everyone has permission to read the notice. Obfuscation makes details harder to interpret. Keep the source contract in a restricted zone with explicit read permissions.
+
+**Data sovereignty.** Determine which jurisdictions govern storage and processing. Check where each provider stores replicas, performs support work and restores files. A location estimate for the reader answers a different question.
+
+**Multi-cloud continuity.** Two cloud providers share a failure risk if both require the same unavailable identity service. During a tabletop exercise, assume staff lose access to both consoles. Identify an approved alternate sign-in path and assign someone to maintain a temporary circulation register. Reconcile the register when service returns. Record the time and staffing needed before choosing the second provider.
+
+### Compare access paths and alternate sites (3.2 and 3.4)
+
+**Remote administration.** A jump server gives authorized administrators a managed place to start a session. A proxy handles application requests on behalf of a client or service. For a branch connection, document which traffic the IPsec tunnel protects. For a remote catalog session, identify where TLS ends and who protects the next connection. Verify encryption explicitly before relying on a tunnel for confidentiality.
+
+**Recovery readiness.** A cold site supplies basic facilities and needs equipment and data. A warm site has some systems ready but still needs preparation. A hot site maintains a working environment ready for rapid activation. Treat the times in the site table as examples. Test staffing, connectivity and data freshness against your recovery targets.
+
+**Firewall choice.** Use a web application firewall to check catalog requests against web rules. Choose a next-generation firewall when the branch needs application-aware network policies. Unified threat management combines several functions, such as firewall and malware inspection, in one appliance. Check enabled features and throughput with inspection active before selecting a product.
 
 ## Next Steps
 

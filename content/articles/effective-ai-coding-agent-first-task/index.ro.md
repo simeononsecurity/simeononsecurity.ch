@@ -233,6 +233,8 @@ if __name__ == "__main__":
 
 **Păstrează o copie editată cu testele filtrului reușite** pe durata lecțiilor despre context și verificarea rezultatelor. Dacă ai folosit soluția de mai sus pentru recuperare, păstrează copia nouă cu testele reușite pentru acele lecții. Ține diff-ul și raportul testelor în afara laboratorului. Revino la proiectul inițial înainte de lecția despre delegare sau șterge o încercare eșuată pentru a relua curat.
 
+**Depistează inversarea filtrelor.** Copiază doar primele trei înregistrări din lista furnizată într-un fișier JSON temporar separat. Sarcinile cu ID-urile 1 și 3 sunt finalizate. Sarcina cu ID-ul 2 este deschisă. Generează raportul pe baza acestui fișier cu fiecare filtru în parte. Ar trebui să obții 1 sarcină deschisă și 2 finalizate. Rezultatele inversate arată o eroare ascunsă inițial de numărul egal de sarcini din cele două categorii.
+
 ## Exersează și verifică
 
 **Rezultatul tău:** un diff al laboratorului și o notă de revizuire în patru rânduri despre fișierele atinse, comportamentul implicit, filtrare și intrarea invalidă. Notează privat numele și versiunea instrumentului pentru a reproduce o problemă specifică versiunii.

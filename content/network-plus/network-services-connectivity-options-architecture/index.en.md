@@ -169,6 +169,50 @@ Network services, connectivity options, and architectural frameworks form the fo
 - Cloud Concepts: [https://aws.amazon.com/what-is-cloud-computing/](https://aws.amazon.com/what-is-cloud-computing/)
 
 
+## Exam objective expansion: IPv6 services and management paths
+
+IPv6 hosts use Stateless Address Autoconfiguration (SLAAC) to form addresses from router advertisements. A DHCPv6 service also provides configuration, depending on the network design. DNSSEC validates DNS data origin and integrity. DNS over HTTPS and DNS over TLS encrypt the client-to-resolver transport, but do not by themselves prove that returned data is correct. NTP synchronizes clocks. Precision Time Protocol provides tighter synchronization on supported networks, while Network Time Security adds authentication to NTP exchanges. Select a time source and protection method that match the accuracy and trust requirements.
+
+Remote access uses a site-to-site VPN to connect networks or a client-to-site VPN for a remote user. A clientless portal uses a browser-mediated access model. Split tunneling sends selected destinations through the VPN and others through the local connection. Full tunneling sends the client's routed traffic through the VPN gateway. State which routes, DNS service, and controls apply in each design.
+
+Management access uses SSH, a GUI, an API, or a console connection. A jump host creates a controlled administrative entry point. In-band management uses the production network. Out-of-band management uses a separate path, which helps during production network failures but needs its own access controls and monitoring. Record authorized users and the logging path for access events.
+
+## Separate local name overrides from DNS answers (objective 3.4)
+
+A workstation opens an old copy of a site while a second workstation reaches the new server. Both receive the expected answer when they query the same DNS resolver directly. **Compare the address each application uses with the resolver's answer.**
+
+A local hosts file maps names to addresses on one machine. Depending on the operating system and application, a local mapping might take precedence over DNS. Check the hosts file, resolver order and application cache on the affected workstation. A direct DNS query bypasses some of those steps.
+
+For a paper exercise, give PC-A a stale hosts entry for `app.lab.example` and give SRV1 the current DNS record. Explain why changing the shared record would disrupt other clients. After an approved correction to the local entry, verify both the resolved address and the site content.
+
+### Resolve a stale DNS answer (objective 3.4)
+
+Use this paper exercise after a planned server move. The **primary** holds the updated zone. A **secondary** obtains a copy through zone transfer. Both answer authoritatively for their zone. A **recursive resolver** follows referrals or uses a cached answer on behalf of a client.
+
+| Query source | Zone serial | Answer for the service |
+|---|---|---|
+| Primary | 42 | New address |
+| Secondary | 41 | Old address |
+| Recursive resolver, non-authoritative answer | Not shown | Old address, 90 seconds of TTL left |
+
+**First check.** Investigate replication to the secondary. A client cache refresh alone leaves an authoritative server returning old data. After the serials agree, check both authoritative answers and repeat the resolver query after the old TTL expires. Verify the forward zone’s A or AAAA record and the reverse zone’s PTR separately. Updating one zone does not automatically update the other.
+
+### Check the IPv6 default route (objective 3.4)
+
+A client has an IPv6 address from DHCPv6 and resolves a server’s AAAA record. Local transfers work, but the client has no route beyond the subnet. Check the router advertisement and its **router lifetime**. A zero lifetime tells hosts to exclude the sender as a default router. DHCPv6 address assignment alone supplies no default gateway. With SLAAC, also verify the advertised prefix allows autonomous address configuration.
+
+### Choose an access path during an outage (objective 3.5)
+
+A production routing failure cuts off the usual jump host. Changing from the graphical interface to SSH over the same failed route leaves the problem in place. Choose an independently reachable, authorized **out-of-band console**. Verify identity controls and session logging before maintenance. Once routing recovers, test the normal in-band management path from the jump host and confirm automated API checks resume.
+
+### Choose a management interface (objective 3.5)
+
+Use **SSH** for an encrypted command-line session, a **graphical user interface (GUI)** for an interactive status view, or an **application programming interface (API)** for repeatable inventory queries. A local **console** gives direct access when ordinary network paths fail. A remotely accessible console server still needs a working route to the administrator. Check its management network before relying on remote recovery.
+
+### Distinguish reservations from exclusions (objective 3.4)
+
+A printer needs a predictable address but still uses DHCP. A **reservation** associates an address with the printer’s client identity. A manually configured router uses no lease. Keep its address outside the dynamic pool or use an **exclusion**. Check the printer’s lease and compare the offered gateway and resolver with the approved scope options. If the printer changes network adapters, verify the client identifier before changing the scope.
+
 ## Next Steps
 
 Continue with [Cloud Computing and Infrastructure Concepts](/network-plus/cloud-computing-infrastructure-concepts/) and return to the [Network+ course](/network-plus-start/).
@@ -198,3 +242,4 @@ On SRV1, enable DHCP and create pool `USERS` with gateway `10.10.10.1`, DNS `10.
 ### Primary reference
 
 - [CompTIA Network+ N10-009 exam objectives](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [current N10-009 objectives, version 6.0 PDF](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

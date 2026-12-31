@@ -159,9 +159,54 @@ Le SAN sono fondamentali per le applicazioni che richiedono un accesso ad alta v
 
 I servizi di rete, le opzioni di connettività e le strutture architettoniche costituiscono la base della comunicazione e dello scambio di dati moderni. Il DHCP semplifica la configurazione della rete, il DNS traduce i nomi di dominio in indirizzi IP e l'NTP garantisce una sincronizzazione temporale accurata. La comprensione dell'architettura di rete aziendale e dei data center, come l'architettura a tre livelli e l'architettura spine e foglie, aiuta a progettare reti scalabili ed efficienti. Inoltre, la familiarità con i concetti di cloud e le opzioni di connettività consente alle organizzazioni di prendere decisioni informate sullo sfruttamento dei servizi cloud. Imparando a conoscere questi concetti fondamentali, gli amministratori di rete possono realizzare infrastrutture di rete robuste e affidabili, in grado di soddisfare le esigenze in continua evoluzione delle aziende.
 
+## Obiettivi d’esame sui servizi IPv6 e i percorsi di gestione
+
+Gli host IPv6 generano indirizzi dagli annunci dei router tramite autoconfigurazione senza stato (SLAAC). Secondo il progetto, anche DHCPv6 fornisce parametri. DNSSEC convalida origine e integrità dei dati DNS. DNS su HTTPS e DNS su TLS cifrano il trasporto tra client e risolutore, ma da soli non garantiscono risposte corrette. NTP sincronizza gli orologi. Il protocollo di precisione temporale migliora la sincronizzazione nelle reti compatibili. Network Time Security autentica gli scambi NTP. Scegli fonte oraria e protezione secondo i requisiti di precisione e fiducia.
+
+Una VPN tra sedi collega reti, mentre una VPN tra client e sede collega un utente remoto. Un portale senza client dedicato offre accesso dal browser. Il tunnel diviso invia alcune destinazioni alla VPN e le altre alla connessione locale. Il tunnel completo instrada il traffico del client attraverso il gateway VPN. Indica rotte, servizio DNS e controlli di ogni soluzione.
+
+La gestione avviene tramite SSH, interfaccia grafica, API o console. Un server di transito offre un ingresso amministrativo controllato. La gestione in banda usa la rete di produzione. Quella fuori banda usa un percorso distinto, utile durante i guasti, con controlli di accesso e monitoraggio propri. Registra gli utenti autorizzati e il percorso dei registri di accesso.
+
+## Distinguere le associazioni locali dalle risposte DNS (obiettivo 3.4)
+
+Una postazione apre la vecchia versione del sito, un’altra raggiunge il nuovo server. Entrambe ricevono la risposta prevista interrogando direttamente lo stesso risolutore DNS. **Confronta l’indirizzo usato da ogni applicazione con la risposta del risolutore.**
+
+Il file hosts locale associa nomi e indirizzi su una macchina. A seconda del sistema operativo e dell’applicazione, una voce locale ha talvolta precedenza sul DNS. Controlla file, ordine di risoluzione e cache dell’applicazione sulla postazione interessata. Una richiesta DNS diretta salta alcuni passaggi.
+
+Su carta assegna a PC-A una voce hosts obsoleta per `app.lab.example` e a SRV1 il record DNS aggiornato. Spiega perché modificare il record condiviso disturberebbe gli altri client. Dopo la correzione locale autorizzata, verifica l’indirizzo risolto e il contenuto del sito.
+
+### Risolvere una risposta DNS obsoleta (obiettivo 3.4)
+
+Analizza su carta una migrazione pianificata. Il **primario** conserva la zona aggiornata. Il **secondario** riceve una copia tramite trasferimento di zona. Entrambi rispondono in modo autoritativo per la zona. Un **risolutore ricorsivo** segue i rinvii o usa una risposta in cache per conto del client.
+
+| Sistema interrogato | Numero di serie della zona | Risposta per il servizio |
+|---|---|---|
+| Primario | 42 | Nuovo indirizzo |
+| Secondario | 41 | Vecchio indirizzo |
+| Risolutore ricorsivo, risposta non autoritativa | Non indicato | Vecchio indirizzo, TTL residuo di 90 secondi |
+
+**Primo controllo.** Esamina la replica al secondario. Svuotare la cache del client lascia un server autoritativo con dati vecchi. Quando i numeri coincidono, verifica entrambe le risposte autoritative e interroga di nuovo il risolutore alla scadenza del vecchio TTL. Controlla separatamente A o AAAA nella zona diretta e PTR nella zona inversa. Aggiornare una zona non aggiorna automaticamente l’altra.
+
+### Verificare la rotta predefinita IPv6 (obiettivo 3.4)
+
+Un client riceve un indirizzo IPv6 da DHCPv6 e risolve il record AAAA di un server. I trasferimenti locali funzionano, ma manca una rotta oltre la sottorete. Controlla l’annuncio del router e la sua **durata di validità come router**. Il valore zero esclude il mittente dai router predefiniti. La sola assegnazione DHCPv6 non fornisce un gateway predefinito. Con SLAAC verifica anche se il prefisso annunciato permette la configurazione autonoma.
+
+### Scegliere un accesso durante un guasto (obiettivo 3.5)
+
+Un guasto di routing in produzione isola il consueto server di transito. Passare dall’interfaccia grafica a SSH sulla stessa rotta interrotta non aiuta. Scegli una **console fuori banda** autorizzata, raggiungibile per una via indipendente. Verifica i controlli di identità e la registrazione delle sessioni prima della manutenzione. Dopo il ripristino delle rotte, prova la gestione in banda dal server di transito e verifica la ripresa dei controlli automatici via API.
+
+### Scegliere un’interfaccia di gestione (obiettivo 3.5)
+
+Usa **SSH** per una sessione cifrata da riga di comando, un’**interfaccia grafica utente (GUI)** per consultare lo stato in modo interattivo o un’**interfaccia di programmazione delle applicazioni (API)** per interrogazioni ripetibili dell’inventario. Una **console** locale dà accesso diretto se la rete non funziona. Un server di console remoto richiede comunque una rotta funzionante verso l’amministratore. Verifica la rete di gestione prima di affidarti al ripristino remoto.
+
+### Distinguere prenotazioni ed esclusioni (obiettivo 3.4)
+
+Una stampante richiede un indirizzo prevedibile tramite DHCP. Una **prenotazione** associa un indirizzo all’identità del client. Un router configurato manualmente non usa concessioni. Tieni il suo indirizzo fuori dall’intervallo dinamico o inserisci un’**esclusione**. Verifica la concessione della stampante e confronta gateway e risolutore offerti con le opzioni approvate dell’ambito. Se cambia la scheda di rete, controlla l’identificativo del client prima di modificare l’ambito.
+
 ## Riferimenti
 
 - DHCP: [https://www.ietf.org/rfc/rfc2131.txt](https://www.ietf.org/rfc/rfc2131.txt)
 - DNS: [https://www.ietf.org/rfc/rfc1035.txt](https://www.ietf.org/rfc/rfc1035.txt)
 - NTP: [https://www.ietf.org/rfc/rfc958.txt](https://www.ietf.org/rfc/rfc958.txt)
 - Concetti di cloud: [https://aws.amazon.com/what-is-cloud-computing/](https://aws.amazon.com/what-is-cloud-computing/)
+- [Obiettivi attuali di N10-009 (PDF, 6.0)](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)

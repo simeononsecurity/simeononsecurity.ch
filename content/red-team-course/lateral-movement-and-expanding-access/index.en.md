@@ -154,6 +154,10 @@ Produce a **movement path ledger** for the synthetic WinRM case and one proposed
 
 **Completion standard:** A reviewer distinguishes a network result, an authentication result, an authorization result, and an execution result. The ledger contains no claim based only on a port scan or credential possession.
 
+## Resolve conflicting service records
+
+A central log shows a successful sign-in. A file server records a denied read during the same minute. The two records name different accounts. **Keep the events separate** until a session record or other reliable identifier connects them. Report the denied read under the account shown by the file server and leave the other session’s resource access unresolved.
+
 ## Self-Check and Answers
 
 | Question | Expected reasoning |

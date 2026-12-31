@@ -88,6 +88,8 @@ Si la passation contredit une source actuelle, signale le conflit.
 
 **Si l’assistant oublie une contrainte,** arrêtez la modification, rouvrez la source et reformulez le paquet de tâches. Une nouvelle session avec une transmission brève et vérifiée demande souvent moins d’attention que la correction répétée d’un long chat confus.
 
+**Vérifiez ce que le lecteur suivant a compris.** Dans une deuxième note de transmission, omettez les nombres attendus après filtrage. Demandez au lecteur de relever les identifiants des tâches ouvertes dans `tasks.json`. Les identifiants 2 et 4 expliquent le total de deux. Sans accès au fichier, le lecteur devrait demander l’exemple ou signaler que sa réponse reste à vérifier.
+
 ## S’exercer et vérifier
 
 **Votre livrable :** une transmission de moins de 180 mots, enregistrée hors du laboratoire. Marquez chaque ligne comme source, résultat observé, décision ou action en attente. Fournissez-la à une nouvelle session et notez si elle nomme les deux valeurs d’état acceptées et la prochaine vérification.

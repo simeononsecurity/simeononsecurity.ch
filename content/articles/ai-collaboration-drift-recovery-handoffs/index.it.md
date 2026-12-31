@@ -185,6 +185,8 @@ Non trattare questo passaggio come approvazione o autorizzazione alla pubblicazi
 
 Consegna questo inventario a un secondo lettore senza la vecchia chat. Il passaggio è superato solo se il lettore trova in autonomia tutti e quattro gli stati, indica l'esclusione dei backup, identifica `base-001` come revisione protetta corrente e raccomanda un passaggio di recupero esaminato dal proprietario. Segna come non superato una revisione errata, un'eccezione mancante o una ripresa non supportata. Registra i riferimenti alle fonti del lettore e qualsiasi correzione prima di un'altra scrittura.
 
+**Controlla se una modifica è stata annullata.** Un revisore ha annotato 7 giorni alla revisione 1. Il termine è passato a 30 e poi di nuovo a 7. Anche se il valore coincide con la prima lettura, devi riconciliare la proposta basata sulla revisione 1. Registra la decisione intermedia e chiedi al responsabile se la vecchia proposta soddisfa ancora lo scopo.
+
 ## Decidere se riprendere
 
 | Esito del controllo preliminare | Decisione sulla ripresa |

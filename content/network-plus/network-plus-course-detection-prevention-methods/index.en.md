@@ -80,6 +80,10 @@ Remember, network security is an ongoing process, and organizations should stay 
 4. [HIPAA Security Rule - U.S. Department of Health & Human Services](https://www.hhs.gov/hipaa/for-professionals/security/index.html)
 
 
+### Respond to two information exposures (objective 4.2)
+
+A discarded network diagram in ordinary waste exposes site details to **dumpster diving**, the recovery of sensitive material from trash. Route obsolete diagrams through approved secure disposal. An observer reading a login screen over someone’s shoulder illustrates **shoulder surfing**. Reposition the display, shield sensitive entry and report any exposed credentials through the incident process.
+
 ## Next Steps
 
 Continue with [Asset Disposal and Sanitization](/network-plus/network-plus-course-asset-disposal-sanitization-network-security/) and return to the [Network+ course](/network-plus-start/).
@@ -109,4 +113,11 @@ Use supplied records: badge `B-104 active owner departed`, camera `CAM-2 retenti
 ### Primary reference
 
 - [CompTIA Network+ N10-009 exam objectives](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [current N10-009 objectives, version 6.0 PDF](https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652)
+
+## Distinguish physical detection controls (objectives 4.1 and 4.2)
+
+A honeypot is a decoy system or service. A honeynet is a controlled network of decoys that gives defenders a broader view of interaction. Neither replaces production monitoring or authorizes contact with an unapproved system.
+
+VLAN hopping attempts to reach traffic outside the intended VLAN boundary. Reduce exposure through correct trunk configuration, unused-port shutdown, native-VLAN controls, and switch management access limits. Dumpster diving and shoulder surfing target exposed information and people. Use secure media disposal, locked bins, privacy screens, clean-desk practices, and staff reporting procedures. Record the observed risk and control owner.
 

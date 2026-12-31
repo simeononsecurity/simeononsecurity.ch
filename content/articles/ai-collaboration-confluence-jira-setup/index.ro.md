@@ -216,6 +216,8 @@ Recenzent: administrator sau revizor independent al permisiunilor
 
 **Testați intenționat rutele alternative.** În vizualizarea fluxului din mediul de testare, inspectați fiecare rută către Aprobat și Finalizat. O tranziție numită și restricționată nu ajunge dacă o altă rută disponibilă ocolește aceeași limită de revizuire. Notați rutele inspectate și actorul folosit, fără să pretindeți acoperire completă după un singur clic.
 
+**Exclude o referință greșită.** Dacă utilizatorul exclus vede un mesaj că pagina lipsește, cere proprietarului autorizat să deschidă același ID de pagină într-o sesiune separată. Compară ID-ul cu harta autorității. Dacă niciun cont nu ajunge la pagină, rezolvă problema de localizare sau disponibilitate înainte de a evalua limita accesului.
+
 ## Diagnosticați accesul neașteptat
 
 **Începeți cu identitatea efectivă.** Confirmați că sesiunea browserului aparține rolului de testare vizat. Apoi verificați apartenența la grupuri, permisiunile spațiului, accesul la pagini și asocierea fluxului folosind instrumentele de administrare ale produsului. Nu schimbați mai multe controale simultan, deoarece refuzul își pierde valoarea diagnostică.

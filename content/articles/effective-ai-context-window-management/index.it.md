@@ -88,6 +88,8 @@ Se il passaggio è in conflitto con una fonte corrente, segnala il conflitto.
 
 **Se l’assistente perde un vincolo,** interrompi la modifica, riapri la fonte e riformula il pacchetto di attività. Spesso una nuova sessione con un passaggio breve e verificato richiede meno attenzione delle correzioni ripetute in una chat lunga e confusa.
 
+**Verifica cosa ha capito il lettore successivo.** Nel secondo passaggio di consegne ometti i conteggi attesi dopo il filtraggio. Chiedi al lettore di ricavare gli ID delle attività aperte da `tasks.json`. Gli ID 2 e 4 spiegano il conteggio di due. Chi non ha accesso al file dovrebbe chiedere l’esempio o indicare che la risposta non è verificata.
+
 ## Esercitati e verifica
 
 **Il tuo artefatto:** un passaggio di meno di 180 parole, salvato fuori dal laboratorio. Contrassegna ogni riga come fonte, risultato osservato, decisione o azione in sospeso. Forniscilo a una nuova sessione e annota se nomina entrambi i valori di stato approvati e il controllo successivo.

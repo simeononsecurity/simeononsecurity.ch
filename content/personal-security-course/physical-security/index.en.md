@@ -134,6 +134,10 @@ Exposure:
   CCTV awareness near home/work: reviewed / not reviewed
 ```
 
+## Read the Status of a Remote Lock
+
+A device console shows **request pending** while your spare phone is offline. Record when you sent the request. Reconnect the spare under your control and compare the console status with the screen. If the idle timer already locked the screen, look for a separate acknowledgment from the device. Without one, leave remote delivery unconfirmed.
+
 ## Practice and Verify
 
 Use a spare device for remote-lock or wipe drills. A primary device needs a documented recovery path before any test.

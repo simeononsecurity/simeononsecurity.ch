@@ -123,6 +123,8 @@ git status --short
 
 **Comprova la compartició abans de pujar fitxers.** Els membres del projecte podrien accedir-hi. Per a la feina real, segueix la política de la teva organització. El curs usa dades fictícies, de manera que el laboratori no necessita cap aprovació especial.
 
+**Comprova quina còpia has obert.** Si executes el programa des de dues carpetes diferents, en tots dos casos pots obtenir `Total tasks: 4`. Compara la carpeta oberta a l’editor amb el directori de treball del terminal. Després de restablir l’entorn, obre la carpeta nova a tots dos llocs. Altrament, corres el risc d’editar una còpia i provar l’altra.
+
 ## Practica i comprova
 
 **El teu resultat:** anota el recorregut triat, els cinc camps previs, el recompte de l’informe, el resultat de les proves i el mètode de restabliment. Fes servir una còpia nova per confirmar que saps restablir el laboratori.

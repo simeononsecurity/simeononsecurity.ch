@@ -73,3 +73,17 @@ Prioritize work from evidence, contain an incident without losing sight of busin
 Record risk decisions, evaluate third-party controls, and distinguish governance, compliance, audits, and awareness work.
 
 Finish with the [SY0-801 practice test](/security-plus-sy0-801-practice-test/) or browse the [course index](/courses-and-playbooks/) for related training.
+
+## Numbered Objective Crosswalk
+
+Use the [official SY0-801 objectives, version 2.0](https://assets.ctfassets.net/82ripq7fjls2/6TYWUym0Nudqa8nGEnegjG/efe4d00ab0b7980a594b83edf67db802/CompTIA_Security__SY0-801_Exam_Objectives__2.0_.pdf) to check every subordinate bullet. The numbered groups below identify the lesson that carries each objective. A mapped lesson link does not establish that each topic has enough explanation or practice.
+
+| Domain | Numbered objectives | Lesson |
+|---|---|---|
+| 1. General Security Concepts | 1.1–1.3 | [General Security Concepts](/security-plus-sy0-801/general-security-concepts/) |
+| 2. Threats, Vulnerabilities, and Attacks | 2.1–2.6 | [Threats, Vulnerabilities, and Attacks](/security-plus-sy0-801/threats-vulnerabilities-and-attacks/) |
+| 3. Security Architecture | 3.1–3.4 | [Security Architecture](/security-plus-sy0-801/security-architecture/) |
+| 4. Security Operations | 4.1–4.8 | [Security Operations](/security-plus-sy0-801/security-operations/) |
+| 5. Security Program Management and Oversight | 5.1–5.6 | [Security Program Management and Oversight](/security-plus-sy0-801/security-program-management-and-oversight/) |
+
+For each numbered objective, record an explanation, a worked decision, or an exercise result. Add a study note for any subordinate bullet the lesson does not teach or exercise. The separate practice bank is extra recall practice, not proof of full blueprint coverage.

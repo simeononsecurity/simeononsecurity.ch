@@ -126,6 +126,8 @@ if __name__ == "__main__":
 | **After each edit** | Record exact tests, counts, invalid exit, changed files | Accept, diagnose, or stop |
 | **At budget end** | Record remaining failure and current diff | Handoff without another retry |
 
+**Read the first failure before spending an attempt.** A usage message from the starter fits the missing filter. A missing-file error means the check never reached the requested behavior. Fix the lab location and repeat the baseline before starting the edit budget. Preserve both outcomes in your notes.
+
 ## Practice and Check
 
 **Your artifact:** the controlled failing test, observed before and after test output, an attempt log, and a final accept or stop handoff. If the first edit passes, record one attempt. Do not invent a second failure to fill a log.
