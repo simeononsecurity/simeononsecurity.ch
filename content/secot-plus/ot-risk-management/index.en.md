@@ -32,6 +32,8 @@ Risk in OT carries physical and safety weight that IT risk does not. A breach ca
 
 *The exam wants you to balance security against operations. The right answer protects the process without stopping it.*
 
+**Safety exception (2.1).** A site loses its only approved means of confirming safe process conditions. Escalate under the emergency plan. The designated operations authority decides whether continued operation is safe. An uptime target gives no authority to override a safety requirement. [NIST OT security guide](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-82r3.pdf)
+
 You should know the **business drivers** that justify an OT security program, because they frame why a control matters.
 
 | Driver | Why It Matters |

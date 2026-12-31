@@ -57,6 +57,8 @@ A **maintenance crew** arrives to inspect a pump in a wet area. The enclosure ca
 
 **Energy isolation** needs separate verification. Authorized staff follow the site procedure for isolation, locks and tags, stored energy and verification before work. A stopped motor or a lock alone gives no assurance about trapped pressure. Record the mismatch and corrective action at the outbrief.
 
+**What if pressure builds back up (1.1)?** A tag warns workers. A lock restrains an energy-isolating device. Where OSHA's hazardous energy standard applies, authorized staff verify isolation before service. If hazardous energy might accumulate again, continue verification until servicing ends or the risk passes. [OSHA 29 CFR 1910.147](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.147)
+
 ## OT Components and Field Devices
 
 These are the building blocks of any control system. The exam expects you to identify each one by what it does.

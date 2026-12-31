@@ -124,6 +124,8 @@ Finally, **root cause analysis (RCA)** examines contributing causes so the team 
 
 **Access logs** place an account in a session. Activity logs describe recorded actions during the session. Preserve source, time zone, clock offset, custodian, transfer time and integrity checks for each item. Compare operator notes and sequence-of-events records before assigning cause.
 
+**Check the evidence transfer (6.4).** A transfer log identifies the original collector and final reviewer but omits an intermediate handoff. Preserve the original log and document the gap. Ask the custodians for records from the time of the transfer. A matching integrity check supports unchanged contents and leaves the missing handoff unresolved. [NIST incident response recommendations](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-61r3.pdf)
+
 ## OT-Specific Incident Effects
 
 OT attacks produce primary impacts you must recognize and name. The exam pairs each loss with its manipulation twin.
@@ -200,6 +202,8 @@ After the incident, you close the loop.
 - **Mandatory reporting** satisfies **regulatory**, **insurance**, **emergency notification**, and **contractual** duties.
 
 **Recovery choice (6.6)**. Quarantine limits contact while evidence and scope remain uncertain. If safe eradication on a critical device is infeasible, retain approved containment and plan replacement or a rebuild from trusted media. A hot swap requires explicit equipment support and site approval. Confirm process acceptance with operations before returning service.
+
+**Check the restored display (6.6).** The display starts normally, but its latest sample predates the outage. Keep the return-to-service decision open. Confirm the recovery team verified the backup before use. Ask operations to compare fresh readings with an approved independent source and confirm alarm behavior against site acceptance criteria. Record the results and the authorized release decision. [NIST incident response recommendations](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-61r3.pdf)
 
 **Reporting clocks** start according to each obligation. Record the trigger, deadline, recipient and delivery confirmation as the incident unfolds. Emergency notifications and time-sensitive reports take priority over a complete postmortem.
 
