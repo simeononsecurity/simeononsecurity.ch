@@ -43,7 +43,7 @@ Zodra u een theorie over de waarschijnlijke oorzaak hebt vastgesteld, is het tij
 
 Afhankelijk van de aard van het probleem kunt u verschillende **netwerktroubleshooting tools** gebruiken om meer informatie te verzamelen en uw theorieën te valideren. Deze tools kunnen bestaan uit **ping**, **traceroute**, **netwerkanalysers** en **poortscanners**. Met deze tools kunt u tests uitvoeren om de connectiviteit te controleren, het netwerkverkeer analyseren en eventuele afwijkingen identificeren.
 
-Tijdens deze stap is het belangrijk om je bevindingen** te documenteren en indien nodig je theorie van waarschijnlijke oorzaak bij te werken. Deze documentatie helpt bij het onderhouden van een **kennisbank** van stappen voor probleemoplossing en maakt **snellere oplossing** van soortgelijke problemen in de toekomst mogelijk.
+Tijdens deze stap is het belangrijk om je **bevindingen** te documenteren en indien nodig je theorie van waarschijnlijke oorzaak bij te werken. Deze documentatie helpt bij het onderhouden van een **kennisbank** van stappen voor probleemoplossing en maakt **snellere oplossing** van soortgelijke problemen in de toekomst mogelijk.
 
 ______
 
@@ -59,7 +59,7 @@ ______
 
 Nadat je een actieplan hebt opgesteld, kun je overgaan tot **implementeer de oplossing** op basis van de gekozen actielijn. Deze stap omvat het uitvoeren van de noodzakelijke stappen om het probleem op te lossen en de normale netwerkfunctionaliteit te herstellen.
 
-Tijdens de implementatie is het belangrijk om de voortgang** in de gaten te houden en te controleren of de beoogde veranderingen effect hebben zoals verwacht. Als de aanvankelijke oplossing niet werkt of als u onverwachte uitdagingen tegenkomt, kan het nodig zijn om **het probleem te laten escaleren** naar een hoger ondersteuningsniveau, zoals netwerkengineers of leveranciersondersteuning.
+Tijdens de implementatie is het belangrijk om de **voortgang** in de gaten te houden en te controleren of de beoogde veranderingen effect hebben zoals verwacht. Als de aanvankelijke oplossing niet werkt of als u onverwachte uitdagingen tegenkomt, kan het nodig zijn om **het probleem te laten escaleren** naar een hoger ondersteuningsniveau, zoals netwerkengineers of leveranciersondersteuning.
 
 ______
 
@@ -67,13 +67,13 @@ ______
 
 Nadat je de oplossing hebt geïmplementeerd, is het essentieel om **de volledige systeemfunctionaliteit** te controleren. Deze stap zorgt ervoor dat het probleem is opgelost en dat het netwerk werkt zoals verwacht. Je kunt tests uitvoeren om de connectiviteit te valideren, te controleren op resterende fouten en de algemene prestaties van het netwerk te beoordelen.
 
-Daarnaast is het cruciaal om **preventieve maatregelen** te implementeren om soortgelijke problemen in de toekomst te voorkomen. Denk hierbij aan het bijwerken van documentatie**, het configureren van monitoringtools** of het geven van voorlichting aan gebruikers** over best practices voor netwerkgebruik en probleemoplossing.
+Daarnaast is het cruciaal om **preventieve maatregelen** te implementeren om soortgelijke problemen in de toekomst te voorkomen. Denk hierbij aan het **bijwerken van documentatie**, het **configureren van monitoringtools** of het **geven van voorlichting aan gebruikers** over best practices voor netwerkgebruik en probleemoplossing.
 
 ______
 
 ## Documenteer bevindingen, acties, resultaten en geleerde lessen
 
-Tot slot is het belangrijk om alle bevindingen, ondernomen acties, uitkomsten en geleerde lessen tijdens het troubleshootingproces te **documenteren**. Deze documentatie dient als referentie** voor toekomstige troubleshootingscenario's en helpt bij **continue verbetering** van netwerkoperaties.
+Tot slot is het belangrijk om alle bevindingen, ondernomen acties, uitkomsten en geleerde lessen tijdens het troubleshootingproces te **documenteren**. Deze documentatie dient als **referentie** voor toekomstige troubleshootingscenario's en helpt bij **continue verbetering** van netwerkoperaties.
 
 Door een kennisbank** bij te houden van problemen uit het verleden en hun oplossingen, kunt u het probleemoplossingsproces stroomlijnen en voorkomen dat u dezelfde stappen herhaalt. Documentatie maakt ook effectieve kennisdeling** binnen het team mogelijk en zorgt ervoor dat de collectieve expertise behouden blijft.
 
