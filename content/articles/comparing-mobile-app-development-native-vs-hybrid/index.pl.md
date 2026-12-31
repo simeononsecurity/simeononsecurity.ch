@@ -1,7 +1,7 @@
 ---
 title: "Natywne a hybrydowe tworzenie aplikacji mobilnych: Kompleksowe porównanie"
 date: 2023-06-07
-lastmod: 2026-11-09
+lastmod: 2026-12-30
 toc: true
 draft: false
 description: "Poznaj różnice i zalety natywnego i hybrydowego podejścia do tworzenia aplikacji, aby dokonać świadomego wyboru dla następnego projektu."
@@ -83,5 +83,5 @@ ______
 Podsumowując, zarówno natywne, jak i hybrydowe podejście do tworzenia aplikacji ma swoje mocne strony. Aplikacje natywne wyróżniają się pod względem wydajności i funkcji specyficznych dla platformy, podczas gdy aplikacje hybrydowe oferują kompatybilność międzyplatformową i szybszy rozwój. Wybór między nimi zależy od wymagań i priorytetów projektu. Oceń złożoność swojej aplikacji, potrzeby w zakresie wydajności, budżet i cele związane z doświadczeniem użytkownika, aby podjąć świadomą decyzję dotyczącą projektu rozwoju aplikacji mobilnej.
 
 Referencje:
-- [iOS App Development Documentation](https://developer.apple.com/documentation/)
-- [Android App Development Documentation](https://developer.android.com/docs)
+- [Dokumentacja tworzenia aplikacji na iOS](https://developer.apple.com/documentation/)
+- [Dokumentacja tworzenia aplikacji na Androida](https://developer.android.com/docs)
