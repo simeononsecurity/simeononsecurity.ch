@@ -18,6 +18,8 @@ coverCaption: "Master Security Fundamentals for the CCNA 200-301 Exam"
 
 This domain mixes concepts with hands-on configuration. You define the threats, then lock down devices, filter traffic, and secure both wired and wireless access.
 
+The opening domain label and weight apply to **CCNA v1.1**. The separately labeled transition examples use the **v2.0** objective numbers.
+
 ## Core Security Concepts
 
 You separate four related terms.
@@ -153,6 +155,24 @@ Use a separate authorized wireless lab with a joined AP, a controller, a working
 1. In the WLAN list, create a profile with an unused ID and SSID `LAB-GUEST`. Map the WLAN to VLAN 20 through its interface or policy profile. Confirm the AP advertises the profile after activation.
 2. In Layer 2 security, choose **WPA2**, **AES/CCMP** and **PSK** key management. Disable legacy WPA/TKIP for this profile. Enter a unique lab passphrase privately, enable the WLAN and apply the settings. Keep secrets out of screenshots.
 3. Join from a test client. Confirm the controller reports the expected SSID and successful authentication. Check for a VLAN 20 lease and test the permitted gateway. Authentication failure calls for checking the security mode and saved credentials. A successful join without a lease calls for checking the VLAN path and DHCP scope. Restore the original wireless configuration.
+
+## Validate device management access for CCNA v2.0 (4.1 and 4.5)
+
+**Separate local accounts from the AAA client.** The device sends authentication requests to its approved TACACS+ or RADIUS server group. Verify the client definition and source interface match the server records. Apply the intended named login method list to the lab VTY lines and keep console access open. If policy includes an authorized local emergency account, test the server-unavailable case separately from the rejected-login case. Cisco’s method list tries a later method when the previous method fails to respond. An explicit rejection ends authentication. Verify command authorization and accounting separately. [Cisco IOS XE login authentication](https://www.cisco.com/c/en/us/td/docs/routers/ios/config/17-x/sec-vpn/b-security-vpn/m_sec-cfg-authentifcn-0.html)
+
+For an isolated IOS XE router with preconfigured lab server groups, set a private local user first and keep a working console. Enable AAA with `aaa new-model`. To test a TACACS+ group named LAB-TAC, create the named login list with `aaa authentication login LAB-VTY group LAB-TAC local`. On the lab VTY lines apply `login authentication LAB-VTY` and verify SSH access under the intended user. For a separate RADIUS copy, create `aaa authentication login LAB-RAD-VTY group LAB-RAD local` and bind `login authentication LAB-RAD-VTY` to the test VTY lines. Test separate policy outcomes for an accepted login, a rejected login and a server timeout. Restore the saved router state after testing.
+
+**Read an IPsec profile.** IKE negotiates security associations. ESP protects traffic using the selected transforms and may provide confidentiality and integrity. AH authenticates packets without encrypting their contents. In IPsec tunnel mode, the original IP packet is inside a new outer packet. Transport mode protects the upper-layer payload and retains the original IP header. A remote-access tunnel has a user device and a gateway as its endpoints. A site-to-site tunnel connects gateways for their permitted networks. For either, compare negotiated mode and selectors with the intended endpoints and protected traffic.
+
+## Verify two more access-port protections for CCNA v2.0 (4.7.c–d)
+
+**Storm control** limits a configured traffic class when it reaches the rising threshold. Review the normal traffic rate before choosing thresholds. Verify the class, units, action and baseline counters. Choose the falling threshold and action for the expected recovery behavior. A shutdown action disables the whole port instead of filtering only the configured class. [Catalyst 9300 port-based traffic control](https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-15/configuration_guide/sec/b_1715_sec_9300_cg/configuring_port_based_traffic_control.html)
+
+**IPv6 Router Advertisement Guard** assigns a role to the port. On the documented Catalyst release, use a host policy on the host-facing port and the router policy on the authorized router-facing port. Compare the applied role with the cabling map. Confirm a legitimate client learns the expected IPv6 default router after the change. Use policy counters or a supplied switch record to check blocked advertisements. DHCP snooping and Dynamic ARP Inspection have different scopes and give no evidence of IPv6 RA protection. [Catalyst 9300 IPv6 first-hop security](https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-15/configuration_guide/sec/b_1715_sec_9300_cg/configuring_ipv6_first_hop_security.html)
+
+**Apply the two policies in separate lab copies.** For a broadcast baseline below 100 packets per second, try `storm-control broadcast level pps 1000 800` on an isolated test port of the documented Catalyst platform. Compare the rising and falling thresholds and current state with `show storm-control` for the interface. Select values approved for the device and workload.
+
+For RA Guard, create the policies `ipv6 nd raguard policy LAB-HOST` with `device-role host` and `ipv6 nd raguard policy LAB-ROUTER` with `device-role router`. Apply each with `ipv6 nd raguard attach-policy` and the matching policy name on its designated port. Verify the applied policies against the topology, reconnect the test client so it solicits a fresh advertisement, and verify the learned default router and lifetime. Record the observed result before restoring the original copy.
 
 ## Next Steps
 

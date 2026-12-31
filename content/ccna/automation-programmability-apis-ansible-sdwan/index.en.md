@@ -18,6 +18,8 @@ coverCaption: "Master Automation and Programmability for the CCNA 200-301 Exam"
 
 Automation reduces manual errors and speeds up changes across many devices. You learn how controllers, APIs, and configuration tools reshape the work.
 
+The opening domain label and weight apply to **CCNA v1.1**. The separately labeled transition examples use the **v2.0** objective numbers.
+
 ## How Automation Changes Networks
 
 Manual, box-by-box configuration is slow and easy to get wrong. **Automation** applies consistent changes at scale, enforces standards, and rolls back faster. The trade is an upfront investment in tooling and skills.
@@ -159,6 +161,40 @@ A dashboard reads a controller's **northbound** API. The controller collects swi
 | Field absent | Check the requested fields and the caller's read permissions. |
 
 If a predictive model flags rising errors after a collector change, compare the raw responses with the model's training inputs. Replacing missing samples with zero distorts the baseline. Ask the operator to confirm fresh counter readings before accepting a generated repair suggestion.
+
+## Evaluate a network assistant for CCNA v2.0 (5.1–5.3)
+
+An agentic assistant can select and run permitted steps from a task description. In a network incident, limit those steps to approved read-only evidence. Keep requests to change VLANs, routes or access policy with the operator and the change process. Compare the collected output with current device state when times or identifiers differ.
+
+**Choose a prompt.** The approved input contains synthetic port counters and link state with no private identifiers. A suitable prompt says:
+
+> Act as a read-only network operations analyst. Use only these synthetic observations. Return a table with observation, plausible cause, missing evidence and next authorized check. Label unknowns. Do not generate or run configuration changes.
+
+Compare this request with one that asks for an immediate interface reset and supplies an unredacted production export. The first request declares data classification, persona, instructions and output format. Its proposed diagnosis still needs an independent check. If it recommends replacing an uplink from one old counter sample, compare two fresh readings and the link logs first.
+
+**Choose the management approach.** A device-local CLI fits a deliberate single-device check. A cloud service hosts the management plane outside the site. A controller expresses shared intent across devices and might run on-site or in the cloud. Automation runs repeatable tasks against scoped devices. Infrastructure as code keeps desired resource definitions and proposed changes in reviewed files. For an offline site, identify which parts continue to operate while the management path is unavailable.
+
+## Read IOS state through Ansible for CCNA v2.0 (5.5)
+
+Use a known IOS XE lab image and an approved inventory containing only the lab router. Set its inventory group to `ccna_lab`, connection to `ansible.netcommon.network_cli` and network OS to `cisco.ios.ios`. Install compatible collections and verify the SSH host key before the first run. Keep credentials and full output in approved local storage. This example reads two facts and makes no configuration change. [Ansible cisco.ios.ios_command documentation](https://docs.ansible.com/ansible/latest/collections/cisco/ios/ios_command_module.html)
+
+```yaml
+- name: Read CCNA lab state
+  hosts: ccna_lab
+  gather_facts: false
+  tasks:
+    - name: Read version and interface summary
+      cisco.ios.ios_command:
+        commands:
+          - show version
+          - show ip interface brief
+      register: lab_read
+    - name: Display the interface response
+      ansible.builtin.debug:
+        var: lab_read.stdout_lines[1]
+```
+
+Expect one nested result per command. The first response identifies the device software. The second matches the interface summary. If either call fails, record the missing evidence and verify SSH access and the target inventory before retrying. An SSH failure or an empty result leaves the device health unresolved. Read the same commands at the lab console to verify the collected values.
 
 ## Next Steps
 

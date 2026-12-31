@@ -18,6 +18,8 @@ coverCaption: "Master IP Connectivity and Routing for the CCNA 200-301 Exam"
 
 Routing connects separate networks. You learn to read the routing table, predict the forwarding decision, and build both static and dynamic routes.
 
+The opening domain label and weight apply to **CCNA v1.1**. The separately labeled transition examples use the **v2.0** objective numbers.
+
 ## The Routing Table
 
 Every line in the routing table tells you how to reach a network.
@@ -185,6 +187,30 @@ ipv6 route 2001:db8:3::/64 2001:db8:2::2 200
 Return to the saved Lab 3 topology. Record `show ip ospf interface g0/1` on R1 and the equivalent for R2 G0/0. On broadcast Ethernet, identify the elected DR and BDR. A higher-priority router arriving after the election does not displace a healthy DR.
 
 In a copy, apply `ip ospf network point-to-point` at both ends of this two-router link. After convergence, expect a FULL adjacency without DR or BDR roles. Compare network type, router IDs and the remote prefixes with the broadcast baseline. Restore the saved copy before Lab 4.
+
+## Add an IPv6 OSPF area for CCNA v2.0 (3.3–3.4)
+
+Keep the IPv4 OSPFv2 lab above. In a separate two-router IOS XE copy, connect the routers through `2001:db8:12::/64` and give each router a unique OSPF router ID. Use `2001:db8:12::1/64` on R1 and `2001:db8:12::2/64` on R2. The router ID uses dotted-decimal notation even in the IPv6 address family. Use the interface names supported by your image. [Cisco IOS XE OSPFv3 address families](https://www.cisco.com/c/en/us/td/docs/routers/ios/config/17-x/ip-routing/b-ip-routing/m_ip6-route-ospfv3-add-fam-xe.html)
+
+This is the R1 example. On R2, use router ID `192.0.2.2`, the peer address above, and enable the same area on the transit interface. Add an R2 loopback with `2001:db8:30::2/128` and include it in area 0 using the same interface-level OSPFv3 command.
+
+```text
+ipv6 unicast-routing
+router ospfv3 10
+ router-id 192.0.2.1
+ address-family ipv6 unicast
+ exit-address-family
+ exit
+interface GigabitEthernet0/0
+ ipv6 address 2001:db8:12::1/64
+ ospfv3 10 area 0 ipv6
+ no shutdown
+ end
+```
+
+Check the OSPFv3 neighbor for FULL state and the IPv6 routing table for R2’s loopback. Ping the loopback from R1 and record the outgoing interface. If the neighbor fails, compare address family, area, link state, network type and the two router IDs. On the broadcast link, identify the DR and BDR. In a separate copy, apply `ospfv3 network point-to-point` at both ends of the transit link. Use `show ospfv3 interface` to confirm the type and check the neighbor reaches FULL without a DR or BDR election. [Cisco OSPFv3 network command](https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/ipv6/command/ipv6-cr-book/ipv6-m1.html) An image without OSPFv3 support leaves the configuration and traffic tests unrun.
+
+**Interpret a redundant gateway.** HSRP reports an active and standby router. VRRP reports the active router and backup routers, with some device output calling the active router the master. On both, compare the virtual IP, the role on each device and the endpoint’s configured default gateway. A failover reading needs two observations, before and after the role changes. A healthy election alone leaves upstream routing and end-to-end connectivity unverified.
 
 ## Next Steps
 

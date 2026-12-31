@@ -18,6 +18,8 @@ coverCaption: "Master IP Services for the CCNA 200-301 Exam"
 
 These services translate addresses, keep time, hand out configuration, and report what the network is doing. You configure and verify each one.
 
+The opening domain label and weight apply to **CCNA v1.1**. The separately labeled transition examples use the **v2.0** objective numbers.
+
 ## Network Address Translation
 
 **NAT** maps private addresses to public ones so internal hosts reach the internet. **Static NAT** maps one inside address to one outside address, a **pool** maps many to many, and **PAT** (overload) maps many private hosts to one public address with port numbers.
@@ -172,6 +174,31 @@ Look for the fixed mapping before traffic. Ping SRV1 first from PC-A and then fr
 | Voice and backup traffic fill one uplink. | Classify the flows, mark the packets and check how each hop maps markings to queues. Under congestion, scheduling controls service order. A marking alone reserves no bandwidth. |
 | One SSH session succeeds. | Check `show ip ssh` for version 2 and inspect every VTY range. Apply the same SSH-only and local-login policy to any remaining remote lines in the lab. Keep console access during verification. |
 | A transfer requires authentication and confidentiality. | TFTP uses UDP without built-in user authentication. FTP uses TCP with separate control and data connections. Plain FTP exposes credentials. Choose an approved encrypted transfer service such as SFTP. |
+
+## Trace an address lease and a DNS answer for CCNA v2.0 (1.7 and 4.4)
+
+**DHCPv4.** In a copy of Lab 4, test each IOS role separately. On a server router, compare the selected pool, exclusions and lease binding with the requested subnet. On a relay router, confirm the helper on the client-facing Layer 3 interface, then check routing to the server and back to the relay. On a client router, verify the leased address and options before testing the gateway. A successful relay ping gives no evidence that the server selected the intended pool.
+
+**DNS.** Use this supplied record set to separate lookup failures from application failures. The names and addresses are reserved for examples.
+
+| Type | Example | Diagnostic check |
+|---|---|---|
+| A | `web.example.test. → 192.0.2.10` | Compare the IPv4 answer with the server’s assigned address. |
+| AAAA | `web.example.test. → 2001:db8::10` | Compare the IPv6 answer and route separately from IPv4. |
+| CNAME | `portal.example.test. → web.example.test.` | Follow the alias and verify the target’s address records. |
+| MX | `example.test. → 10 mail.example.test.` | Resolve the named mail host separately. A smaller preference value has higher priority. |
+| NS | `example.test. → ns1.example.test.` | Identify the expected authoritative server and check delegation when the resolver reaches the wrong zone. |
+| PTR | `10.2.0.192.in-addr.arpa. → web.example.test.` | Compare the reverse answer with the expected name. A reverse record gives no assurance of a matching forward record. |
+
+If the portal opens by IPv4 address but fails by name, compare the resolver’s A and AAAA answers with the expected values, then test each address family. A corrected record can coexist with an older cached answer until its TTL expires.
+
+## Verify secure transfers and review log evidence for CCNA v2.0 (4.2 and 5.6)
+
+**Choose the transfer direction.** Confirm which endpoint initiates the transfer and verify the supported role for the installed image. Cisco documents an SFTP client with no SFTP server on the Catalyst 9200 example release. Cisco’s IOS XE router SCP server mode separately requires SSH and appropriate authorization. Receive or send a harmless file to an approved lab destination, verify the peer identity and review the completed file. For a configuration backup, restrict access to the saved file. For a software image, verify the approved release and vendor integrity evidence before an installation decision. [Catalyst 9200 IOS XE 17.18 SFTP guide](https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9200/software/release/17-18/configuration_guide/sec/b_1718_sec_9200_cg/configuring_sftp.html) · [IOS XE Secure Copy guide](https://www.cisco.com/c/en/us/td/docs/routers/ios/config/17-x/sec-vpn/b-security-vpn/m_sec-usr-ssh-sec-copy-0.html)
+
+For the documented Catalyst 9200 SFTP client lab, enable SSH and set `ip ssh source-interface` to the approved lab interface. Verify reachability from the selected path. On a lab device whose local filesystem appears as `flash:`, use `copy flash: sftp:` to send a harmless file and `copy sftp: flash:` to receive it into a fresh path. Enter the file, server and account values at the prompts. Keep credentials out of the command line and course notes. Compare the source and restored bytes before treating the transfer as verified.
+
+**Trace a log from device to collector.** In the supplied record `2026-12-30T12:15:00Z S1 local7.err uplink changed state`, the timestamp gives the correlation point, S1 is the reported device, `local7` is the syslog facility and `err` is severity 3. A collector that accepts severity 4 and more severe messages should include 3. Check facility, filtering, device clock and path before concluding that a missing log means no event occurred. SNMP counter polling supplies different evidence from either syslog events or SNMP notifications.
 
 ## Next Steps
 

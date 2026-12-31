@@ -18,6 +18,8 @@ coverCaption: "Master Network Access for the CCNA 200-301 Exam"
 
 This domain ties the most hands-on configuration to the exam. You build VLANs, connect switches with trunks, bundle links, and keep the topology loop-free.
 
+The opening domain label and weight apply to **CCNA v1.1**. The separately labeled transition examples use the **v2.0** objective numbers.
+
 ## VLANs and Access Ports
 
 A **VLAN** splits one physical switch into separate broadcast domains. You assign an access port to a single data VLAN and often a voice VLAN for IP phones.
@@ -181,6 +183,28 @@ For a separate **Rapid PVST+** reading exercise, assume S1 has the lowest bridge
 Read this fictional GUI record. The enabled guest WLAN maps to VLAN 10, uses WPA2-Personal, shows a voice-priority QoS profile and has client isolation disabled. A guest receives a staff address. **Correct the VLAN mapping** to 20 and check the forwarding path and DHCP scope. Compare the QoS profile with guest policy and the advanced peer-blocking option with the isolation requirement. Neither setting chooses the client subnet.
 
 For management, distinguish a direct console session from remote SSH or HTTPS. Telnet and plain HTTP expose management data in transit. TACACS+ and RADIUS supply centralized identity and access decisions. They serve a different role from the transport carrying your session.
+
+## Check edge connectivity for CCNA v2.0 (2.1–2.5)
+
+Start with an inventory of what should connect to each port. Verify both ends of a switch-to-router or switch-to-switch link. Record whether each physical port is routed or switched, which VLANs an 802.1Q trunk carries, and whether a Layer 2 or Layer 3 LACP bundle groups the members. An SVI is the Layer 3 interface for a VLAN. Inspect the SVI and its VLAN path before treating a failed gateway check as a routing fault.
+
+| Neighbor | What to verify at the edge |
+|---|---|
+| Desktop, printer or IoT appliance | Match the untagged access VLAN to the device role. Check the authorized power class when the device uses PoE. |
+| Standalone or controller-based AP | Confirm power and the AP’s management VLAN. Check whether client VLANs travel on a trunk or through a tunnel to a controller. |
+| VoIP phone and attached PC | Compare the voice VLAN with the untagged data VLAN. Check phone power and confirm that both VLANs cross the intended uplink. |
+| Virtualized host | Compare the virtual switch VLAN configuration and allowed physical trunk VLANs. Verify bonding or LACP on both ends when used. |
+| Network appliance | Determine whether its interfaces expect an untagged handoff, tagged VLANs, independent routed links or a port channel. |
+
+**Validate the drawing.** The diagram shows S1 G0/2 connecting to S2 G0/1. Both CDP and LLDP show S2 G0/3 instead. Inspect the two endpoints and patch labels before updating the diagram. A neighbor record does not establish that the trunk permits the required VLAN. For a failed flow, compare interface and VLAN state, time-matched logs, a client ping and an extended ping sourced from the affected SVI. A trace route shows the responding Layer 3 hops. Where you have an authorized capture, record the observation point and what request or reply it contains.
+
+**Verify PoE separately from data.** On an approved PoE-capable lab port, use `power inline auto`. Connect a compatible lab AP and compare the operational state, requested power, allocation and remaining switch budget in `show power inline`. A powered AP still needs the correct management VLAN. On a separate virtual-host port, test a trunk restricted to the required VLANs and match the virtual switch tagging. Configure an appliance port according to its documented handoff, then verify traffic from the intended VLAN. [Catalyst 9300 interface and hardware command reference](https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-15/command_reference/b_1715_9300_cr/interface_and_hardware_commands.pdf)
+
+**Rapid PVST+ check.** In an isolated switch lab, assign the intended primary and secondary roots for one VLAN and verify their bridge IDs. At a downstream switch, identify its root port and compare the designated or alternate role with the forwarding or discarding state. Apply PortFast only at intended end-device edges. Choose BPDU guard for host-facing ports, root guard where a neighbor must never become root, and loop guard for appropriate redundant switch links where loss of expected BPDUs needs protection. Compare normal state and failover with the saved topology before applying any guard to another port.
+
+**Build and verify in a separate switch copy.** Create VLAN 130 on both lab switches. Place one host-facing port in access VLAN 130 and verify the lab trunk carries it. If you reuse the restricted allowlist above, apply `switchport trunk allowed vlan add 130` on both ends. Configure `interface vlan 130` with `ip address 192.0.2.1 255.255.255.0` on S1 and `no shutdown`. Confirm the SVI comes up with an active forwarding member port and that a test client at `192.0.2.20/24` reaches the SVI.
+
+Use `spanning-tree mode rapid-pvst` on the isolated switches, `spanning-tree vlan 130 root primary` on S1 and `spanning-tree vlan 130 root secondary` on S2. On the host-only interface, apply `spanning-tree portfast` and `spanning-tree bpduguard enable`. On separate switch-facing ports where the approved topology requires them, choose `spanning-tree guard root` or `spanning-tree guard loop` according to the port role. Check `show spanning-tree vlan 130` for the expected root and port state. Record any missing model support. Restore the copy after the lab. [Catalyst 9300 spanning-tree guide](https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-15/configuration_guide/lyr2/b_1715_lyr2_9300_cg/configuring_spanning_tree_protocol.html)
 
 ## Next Steps
 

@@ -18,6 +18,8 @@ coverCaption: "Master Network Fundamentals for the CCNA 200-301 Exam"
 
 A solid grasp of these basics makes every later domain easier. You learn what each device does, how data moves, and how addressing ties it together.
 
+The opening domain label and weight apply to **CCNA v1.1**. The separately labeled transition examples use the **v2.0** objective numbers.
+
 ## Network Components
 
 Each device plays a specific role in moving and protecting traffic.
@@ -145,6 +147,21 @@ Ping each of the router's two interface addresses from the PC. An IPv4 reply alo
 ## Choose the right isolation boundary (1.12)
 
 Two departments use overlapping private prefixes on one router. Which boundary keeps their routes separate? A **virtual routing and forwarding instance (VRF)** provides an independent forwarding table. Check which VRF owns each interface before interpreting a route lookup. A virtual machine runs its own guest operating system. Containers ordinarily share the host kernel. Neither compute choice alone separates the router's forwarding tables.
+
+## Diagnose a client path for CCNA v2.0 (1.1–1.6)
+
+Record the link, the assigned prefix and the expected first hop before changing anything. Use these supplied observations to decide which check comes next.
+
+| Observation | Check before changing configuration |
+|---|---|
+| A fiber interface reports weak receive power after an optics replacement. | Compare the receive reading at each end with the installed module’s limits. Confirm the fiber type, wavelength, distance and connections at both ends. One light level gives no assurance of a working bidirectional link. |
+| A copper link fails the cable tester’s pair map. | Verify continuity and the pinout across the installed link. Match the cable and termination to the intended interface speed before testing negotiation again. |
+| A client has `192.0.2.70/26` and gateway `192.0.2.1`. Its lease should come from `192.0.2.64/26`. | The gateway is outside the assigned subnet. Compare the lease, expected gateway and client route before changing the mask. |
+| An IPv6 client expects prefix `2001:db8:20:1::/64` but the router advertises `2001:db8:20::/64`. | Compare the advertised prefix and client route separately from the interface identifier. A valid modified EUI-64 identifier gives no assurance of the correct prefix. |
+| The WLAN is visible, but a client fails to join. Another client joins at the same location. | Compare the failed client’s configured security mode with the WLAN policy before changing channels. Separate authentication failure from interference, a missing address and failed reachability. |
+| Two containers share a virtual machine and one process needs a different guest kernel. | Compare the isolation boundary. The hypervisor presents virtual hardware to a VM with its own guest kernel. Containers in that VM share the guest kernel. Use another VM if the workload requires a separate kernel. |
+
+On Windows, macOS and Linux, capture the same minimum evidence from the client adapter and route views. Include the address and prefix, default route, connected SSID and negotiated security mode where available. Verify the default gateway by address before comparing a DNS lookup. For an RF issue, record band, channel width, signal and interference for the same location and interval.
 
 ## Next Steps
 

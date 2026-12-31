@@ -80,3 +80,61 @@ Use the [official Cisco v1.1 exam topics](https://learningcontent.cisco.com/docu
 | 6. Automation and Programmability | 6.1–6.7 | [Automation and Programmability](/ccna/automation-programmability-apis-ansible-sdwan/) |
 
 Record one configuration, interpretation, or verification result for each numbered objective. Mark a topic as a study gap when the lesson only names it or when Packet Tracer does not implement the required behavior. Cisco v2.0 replaces this checklist for exam dates beginning February 3, 2027.
+
+## Numbered 200-301 v2.0 transition crosswalk
+
+Cisco starts testing **CCNA v2.0 on February 3, 2027**. Keep the v1.1 checklist above for earlier test dates. For v2.0, use the five domains and the [published v2.0 outline](https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf). The links below point to existing labs and added transition exercises. Record a lab result for configuration and troubleshooting objectives, and mark any unsupported commands or device features as unrun.
+
+### 1. Network Infrastructure and Connectivity (25%)
+
+| Objective | Topic | Lesson and evidence |
+|---|---|---|
+| 1.1 | Interface and copper or fiber faults | [Client path exercise](/ccna/network-fundamentals-osi-tcp-ip-switching/#diagnose-a-client-path-for-ccna-v20-1116). Compare signal or pair-map evidence with the interface and both ends of the link. |
+| 1.2 | Hypervisor, VM and container roles | [Client path exercise](/ccna/network-fundamentals-osi-tcp-ip-switching/#diagnose-a-client-path-for-ccna-v20-1116). Choose a VM when you need a separate guest kernel. |
+| 1.3 | IPv4 configuration, assignment and subnetting | [Client path exercise](/ccna/network-fundamentals-osi-tcp-ip-switching/#diagnose-a-client-path-for-ccna-v20-1116). Compare the public or private address, lease, subnet and gateway. |
+| 1.4 | IPv6 address and prefix sizing | [Client path exercise](/ccna/network-fundamentals-osi-tcp-ip-switching/#diagnose-a-client-path-for-ccna-v20-1116). Verify the unicast prefix separately from modified EUI-64. |
+| 1.5 | Wireless principles | [Client path exercise](/ccna/network-fundamentals-osi-tcp-ip-switching/#diagnose-a-client-path-for-ccna-v20-1116). Separate band, channel, RF interference and security settings. |
+| 1.6 | Wired and wireless client connectivity | [Client path exercise](/ccna/network-fundamentals-osi-tcp-ip-switching/#diagnose-a-client-path-for-ccna-v20-1116). Compare the same adapter, route and connection evidence on Windows, macOS and Linux. |
+| 1.7 | IOS DHCPv4 client, server and relay | [DHCP and DNS exercise](/ccna/ip-services-nat-dhcp-qos-snmp/#trace-an-address-lease-and-a-dns-answer-for-ccna-v20-17-and-44). Trace the pool, relay path and endpoint lease as distinct checks. |
+
+### 2. Switching and Network Access (25%)
+
+| Objective | Topic | Lesson and evidence |
+|---|---|---|
+| 2.1 | Switch and router interconnection | [Edge connectivity exercise](/ccna/network-access-vlans-spanning-tree-wireless/#check-edge-connectivity-for-ccna-v20-2125). Select physical Layer 2 or Layer 3, 802.1Q trunk, routed or switched LACP, or SVI. |
+| 2.2 | Edge-host VLAN, PoE and link settings | [Edge connectivity exercise](/ccna/network-access-vlans-spanning-tree-wireless/#check-edge-connectivity-for-ccna-v20-2125). Build a port plan for a desktop, printer, IoT device, AP, phone, virtual host or appliance. |
+| 2.3 | CDP and LLDP documentation validation | [Edge connectivity exercise](/ccna/network-access-vlans-spanning-tree-wireless/#check-edge-connectivity-for-ccna-v20-2125). Match local and remote port evidence with the drawing. |
+| 2.4 | Layer 2 and Layer 3 connectivity | [Edge connectivity exercise](/ccna/network-access-vlans-spanning-tree-wireless/#check-edge-connectivity-for-ccna-v20-2125). Use scoped show output, logs, ping, source-specific ping, trace route or a supplied capture. |
+| 2.5 | Rapid PVST+ roles, states and guards | [Edge connectivity exercise](/ccna/network-access-vlans-spanning-tree-wireless/#check-edge-connectivity-for-ccna-v20-2125). Verify root and secondary root, port roles and state, PortFast and the intended guard. |
+
+### 3. IP Routing (20%)
+
+| Objective | Topic | Lesson and evidence |
+|---|---|---|
+| 3.1 | Routing-table interpretation | [Routing table exercise](/ccna/ip-connectivity-routing-ospf-static-routes/#decode-an-installed-route-31-and-32). State the winning prefix and next hop. Distinguish metric and administrative distance from longest match. |
+| 3.2 | IPv4 and IPv6 static routing | [Static route lab](/ccna/ip-connectivity-routing-ospf-static-routes/#test-four-static-route-types-in-both-families-33). Compare default, network, host and floating routes, then verify the affected path. |
+| 3.3 | Single-area OSPFv2 and OSPFv3 | [OSPF and gateway exercises](/ccna/ip-connectivity-routing-ospf-static-routes/#add-an-ipv6-ospf-area-for-ccna-v20-3334). Configure and verify the address family, router ID, adjacency and network type. |
+| 3.4 | HSRP and VRRP operational status | [OSPF and gateway exercises](/ccna/ip-connectivity-routing-ospf-static-routes/#add-an-ipv6-ospf-area-for-ccna-v20-3334). Match the virtual IP and active or backup roles to the endpoint gateway. |
+
+### 4. Network Services and Security (20%)
+
+| Objective | Topic | Lesson and evidence |
+|---|---|---|
+| 4.1 | Local users and AAA clients | [Management and IPsec exercise](/ccna/security-fundamentals-acls-vpn-layer2-security/#validate-device-management-access-for-ccna-v20-41-and-45). Compare TACACS+ or RADIUS authentication and the approved local fallback. |
+| 4.2 | SFTP and SCP | [Transfer and log exercise](/ccna/ip-services-nat-dhcp-qos-snmp/#verify-secure-transfers-and-review-log-evidence-for-ccna-v20-42-and-56). Check platform support, transfer direction, authorization and the saved file. |
+| 4.3 | IOS XE NAT and PAT | [NAT lab](/ccna/ip-services-nat-dhcp-qos-snmp/#lab-4-translate-and-assign-addresses). Read translations and verify permitted traffic and its return path. |
+| 4.4 | DNS diagnosis | [DHCP and DNS exercise](/ccna/ip-services-nat-dhcp-qos-snmp/#trace-an-address-lease-and-a-dns-answer-for-ccna-v20-17-and-44). Compare A, AAAA, CNAME, MX, NS and PTR records with the failing lookup. |
+| 4.5 | Remote-access and site-to-site IPsec | [Management and IPsec exercise](/ccna/security-fundamentals-acls-vpn-layer2-security/#validate-device-management-access-for-ccna-v20-41-and-45). Identify endpoints, permitted traffic, protocol and transport or tunnel mode. |
+| 4.6 | IPv4 ACLs | [ACL lab](/ccna/security-fundamentals-acls-vpn-layer2-security/#lab-5-prove-an-acl-decision). Compare standard and extended rules, named and numbered forms, order and interface direction. |
+| 4.7 | Layer 2 protections | [Access-port protections](/ccna/security-fundamentals-acls-vpn-layer2-security/#verify-two-more-access-port-protections-for-ccna-v20-47cd). Verify DHCP snooping, DAI, storm control, RA guard and port security using the related checks. |
+
+### 5. AI and Network Operations and Management (10%)
+
+| Objective | Topic | Lesson and evidence |
+|---|---|---|
+| 5.1 | Agentic AI in operations | [Network assistant exercise](/ccna/automation-programmability-apis-ansible-sdwan/#evaluate-a-network-assistant-for-ccna-v20-5153). Limit the assistant to appropriate evidence and verify each proposed action. |
+| 5.2 | Generative AI prompt selection | [Network assistant exercise](/ccna/automation-programmability-apis-ansible-sdwan/#evaluate-a-network-assistant-for-ccna-v20-5153). Specify data classification, output format, persona and instructions. |
+| 5.3 | Network management approaches | [Network assistant exercise](/ccna/automation-programmability-apis-ansible-sdwan/#evaluate-a-network-assistant-for-ccna-v20-5153). Choose among device, cloud, controller, automation and infrastructure-as-code approaches. |
+| 5.4 | SNMP in operations | [Operational evidence exercise](/ccna/ip-services-nat-dhcp-qos-snmp/#interpret-operational-evidence-44-45-and-4749). Distinguish counter polling and notifications from syslog messages. |
+| 5.5 | Ansible command execution | [Ansible read exercise](/ccna/automation-programmability-apis-ansible-sdwan/#read-ios-state-through-ansible-for-ccna-v20-55). Run read-only checks in an authorized lab and compare the results with the device. |
+| 5.6 | Syslog interpretation | [Transfer and log exercise](/ccna/ip-services-nat-dhcp-qos-snmp/#verify-secure-transfers-and-review-log-evidence-for-ccna-v20-42-and-56). Identify the source, timestamp, facility, severity and message. |
