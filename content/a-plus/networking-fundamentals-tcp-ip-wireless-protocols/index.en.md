@@ -212,6 +212,12 @@ You build and test cabling with the right tools.
 | **Wi-Fi analyzer** | Maps signal strength and channel use |
 | **Loopback plug** | Tests a network port |
 
+**Trace a dead wall jack (2.8).** A toner and probe identify the far end of an isolated, unpowered practice cable. A wire-map tester reports an open on pin 6. Which result tells you whether the conductor reaches the other end?
+
+**Expected result.** The tone identifies the run. The open means the tester found no continuous path on pin 6. Inspect both terminations before blaming the cable inside the wall.
+
+**Retest the repair.** On a straight-through run, expect pins 1 through 8 to match end to end. *A passing wire map alone does not verify the required speed.*
+
 ## Additional Networking Objective Details
 
 Networked hosts also provide **syslog** for centralized event collection, **NTP** for clock synchronization, **AAA** for authentication, authorization, and accounting, and database services for applications. Internet appliances include spam gateways, unified threat management devices, load balancers, and proxy servers. Legacy SCADA systems and IoT devices need inventory and access controls because their maintenance and update options vary.

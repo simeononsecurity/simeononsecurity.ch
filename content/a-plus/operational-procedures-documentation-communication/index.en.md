@@ -92,6 +92,10 @@ A **Sunday full backup** precedes daily incremental backups on Monday, Tuesday a
 
 **Plan for a site outage.** An onsite copy speeds local recovery. An offsite copy protects against loss of the building. For a monthly restore test, select a different retained recovery point each month. Record whether the file opens under the correct account and how long recovery took.
 
+**Choose a retained version (4.3).** A grandfather-father-son rotation keeps seven daily copies, four weekly copies and twelve month-end copies. A user needs the March 31 report. By June 15, every daily and weekly copy contains an April revision. Which copy should you test?
+
+**Expected result.** Restore the March 31 month-end copy to a separate folder. Compare the report period and totals with the approved March figures. If either check fails, keep the current file intact and flag the mismatch to the owner. Monthly retention preserves the March version after the daily and weekly copies expire.
+
 ## Safety Procedures
 
 You protect yourself and the equipment.

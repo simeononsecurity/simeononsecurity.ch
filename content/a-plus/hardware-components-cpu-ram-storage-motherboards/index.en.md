@@ -97,6 +97,10 @@ You install the right memory for the board and workload.
 
 *Install matched pairs in the correct colored slots to enable dual-channel mode.*
 
+**Check capacity and channel mode separately (3.3).** A compact desktop uses DDR4 SODIMMs. Its manual assigns slots A1 and A2 to one channel and B1 and B2 to the other. Two matching 8 GB modules in A1 and A2 give 16 GB, but diagnostics report single-channel mode. The manual specifies A2 and B2 for two modules.
+
+**Expected result.** Follow the service guide to isolate power and protect against static discharge before moving the A1 module to B2. Expect 16 GB again, now in dual-channel mode. Each channel has one module. If diagnostics report only 8 GB, check which slot detected a module before proceeding.
+
 **Does DDR5 meet the ECC requirement (3.3)?** A desktop workstation requires system-level ECC. A quote lists a non-ECC DDR5 module with on-die ECC. Reject the substitution. On-die correction protects data inside each memory chip. Before approving the build, verify support for the ECC module, processor, motherboard and firmware together. [Kingston ECC memory guide](https://www.kingston.com/en/blog/servers-and-data-centers/what-is-ecc-memory-ssd-enterprise)
 
 ## Storage Devices
