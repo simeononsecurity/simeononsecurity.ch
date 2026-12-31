@@ -1,7 +1,7 @@
 ---
 title: "CompTIA A+ (220-1202): Operating Systems"
 date: 2025-01-01
-lastmod: 2026-10-21
+lastmod: 2026-12-31
 weight: 6
 toc: true
 draft: false
@@ -257,6 +257,18 @@ For cloud productivity tools in objective 1.11, configure email, storage synchro
 ### Copy and mirror behavior
 
 The `robocopy` example with `/E` copies subdirectories, including empty ones, but does not remove destination-only files. `/MIR` mirrors by deleting destination items absent from the source, so confirm source and destination carefully and use a disposable test folder before relying on it.
+
+### Interpret copy results before closing a ticket (1.5)
+
+A support team is moving work files to a replacement PC. Its `robocopy /E` job must preserve destination-only files and folders. Review the **supplied logs** before accepting the transfer. [Microsoft Robocopy return codes](https://learn.microsoft.com/windows-server/administration/windows-commands/robocopy#exit-return-codes)
+
+| Return code | Supplied log | Support decision |
+|---:|---|---|
+| **1** | Copied the requested files, with no extras or copy failures reported | Compare the files against the transfer list and open a sample under the user's account |
+| **3** | Copied files and found a destination-only folder, with no copy failure | Check who owns the extra folder and preserve it under the migration policy |
+| **8** | At least one file failed to copy | Leave the ticket open. Record the failed file and error, then check access or file state before retrying |
+
+**Choose the safe next step.** An operator proposes mirroring the destination after code 3 to clear the extra folder. Keep the approved copy mode. A destination-only folder is allowed, and a mirror could remove data the migration must preserve. Any code **8 or higher** reports a copy failure. Keep the original files until the destination verification passes.
 
 ### Distinguish installation, power, and package behavior
 

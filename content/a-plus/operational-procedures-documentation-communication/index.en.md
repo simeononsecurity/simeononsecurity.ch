@@ -1,7 +1,7 @@
 ---
 title: "CompTIA A+ (220-1202): Operational Procedures"
 date: 2025-01-01
-lastmod: 2026-10-21
+lastmod: 2026-12-31
 weight: 9
 toc: true
 draft: false
@@ -197,6 +197,19 @@ A support team proposes **one script** to collect an inventory, remap a network 
 **Limit remote access.** A VPN supplies a network path. The destination still needs separate authorization. For RDP, restrict sign-in to the assigned desktop. For VNC, confirm protected transport and who sees the shared screen. For SSH, verify host identity before granting a command session. Record and end any temporary access.
 
 *Close the session and verify access ends when the task finishes.*
+
+### Verify the scope of a remote session (4.9)
+
+A user approves **observation only** for a support call about an application error. The help desk chooses a one-window screen share. The following records come from a fictional test with a dummy file.
+
+| Check | Result |
+|---|---|
+| **View the error** | The technician sees the approved application window |
+| **Control the pointer** | The session rejects remote input |
+| **Transfer the dummy file** | The transfer panel accepts the file |
+| **Rejoin after the session ends** | The session rejects the old invitation |
+
+**Should this session profile pass?** Hold it. The file transfer exceeds the approved scope even though pointer control and session reuse are blocked. Disable file transfer in the approved profile and repeat the same four checks. Accept the profile when the technician still sees the error and all three restricted actions fail. Record which settings and user consent apply to the session before using it with real data.
 
 ## AI Basics
 

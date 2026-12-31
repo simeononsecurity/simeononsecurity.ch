@@ -1,7 +1,7 @@
 ---
 title: "CompTIA A+ (220-1201): Mobile Devices"
 date: 2025-01-01
-lastmod: 2026-10-21
+lastmod: 2026-12-31
 weight: 1
 toc: true
 draft: false
@@ -157,6 +157,19 @@ A personal phone receives work mail but shows an empty work calendar. Check the 
 **Practice check.** Create a fictional meeting in the approved work calendar over Wi-Fi. Verify the event appears under the same account on a second authorized client. If the meeting appears but a large cloud storage file stays pending on cellular, check the app's Wi-Fi-only transfer setting and data cap. *Keep work files inside approved storage.*
 
 For a **corporate phone**, confirm the assigned device configuration and required business apps after enrollment. On a personal phone, check the scope of management before changing settings. Create a fictional **contact** in the approved work account and verify synchronization there. A missing entry in a personal address book often reflects a work profile restriction.
+
+### Read an enrollment record (1.3)
+
+A help desk expects an approved mail app on two enrolled Android phones. The **corporate-owned loaner** uses fully managed enrollment. The **personal phone** uses a managed work profile. Read the supplied console and device observations. [Microsoft Android enrollment guide](https://learn.microsoft.com/intune/fundamentals/platform-guide-android#enroll-devices)
+
+| Device | Console and device observations |
+|---|---|
+| **Loaner** | Work app installed. Required settings have applied. A fictional mail item opens in the assigned account. |
+| **Personal phone** | Enrollment succeeded. The work profile has no mail app. The personal profile has an app with the same name. The app deployment report has no assignment for this work profile. |
+
+**Which device is ready?** The loaner passes this app and policy check. The personal phone still needs the proper work-profile assignment. Ask the deployment owner to verify the targeted group and synchronize the device after approval. Recheck the device's work profile and open a fictional mail item in the approved account. Keep the existing personal app and its data outside the test.
+
+*Record enrollment, app assignment and successful work use as separate observations.* An enrolled device still needs the approved apps and settings for its management scope.
 
 ## Next Steps
 

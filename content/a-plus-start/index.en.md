@@ -1,10 +1,10 @@
 ---
-title: "CompTIA A+ V15 Course: Core 1 and Core 2"
+title: "CompTIA A+ V15 Course: Core 1 and Core 2 Support Cases"
 date: 2025-01-01
 lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Study A+ V15 Core 1 and Core 2 with hardware, OS, and troubleshooting lessons and separate objective reviews."
+description: "Study A+ V15 exams 220-1201 and 220-1202. Work through mobile enrollment, Windows file copies, remote support, and hardware cases."
 genre: ["CompTIA A+ Course", "IT Certification", "Hardware Fundamentals", "Operating Systems", "Network Troubleshooting", "CompTIA Certification", "IT Support", "Help Desk", "Computer Hardware", "Windows Administration"]
 tags: ["CompTIA A+", "220-1201", "220-1202", "Core 1", "Core 2", "hardware", "networking", "operating systems", "security", "troubleshooting", "mobile devices", "virtualization", "Windows", "macOS", "Linux", "malware", "operational procedures", "CompTIA certification", "IT support", "help desk"]
 course_landing: true
@@ -15,6 +15,8 @@ coverCaption: "Master CompTIA A+ and Launch Your IT Career"
 ---
 
 **CompTIA A+** is the industry-standard entry-level IT certification, validating your ability to support and troubleshoot hardware, software, and operating systems across a wide range of devices. This course organizes major topics from the **220-1201 Core 1** and **220-1202 Core 2** exams. Compare each lesson with the official objectives and practice tasks in a lab. *You must pass both exams to earn the A+ certification.* Whether you are starting your IT career or formalizing knowledge you already have, this guide walks you through everything you need.
+
+**Practice with support records.** Read [mobile enrollment evidence](/a-plus/mobile-devices-laptops-smartphones-tablets/#read-an-enrollment-record-13) for Core 1. For Core 2, interpret [Windows copy results](/a-plus/operating-systems-windows-linux-macos/#interpret-copy-results-before-closing-a-ticket-15) and [check the scope of a remote support session](/a-plus/operational-procedures-documentation-communication/#verify-the-scope-of-a-remote-session-49).
 
 | Exam | Domain | Title | Exam Weight |
 |------|--------|-------|-------------|
