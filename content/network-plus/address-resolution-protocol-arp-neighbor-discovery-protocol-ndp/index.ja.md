@@ -174,8 +174,21 @@ ARPおよびNDPの問題解決に関する詳細は、各オペレーティン�
 
 キャッシュの前にインターフェース、VLAN、プレフィックス、ゲートウェイを確認します。項目を消す前に状態とMACアドレスを記録します。
 
-- Windows: `arp -a`, `Get-NetNeighbor -AddressFamily IPv4`, `Get-NetNeighbor -AddressFamily IPv6`
-- Linux: `ip neigh show`, `ip -6 neigh show`, `ip -s neigh show`
+Windows
+
+```powershell
+arp -a
+Get-NetNeighbor -AddressFamily IPv4
+Get-NetNeighbor -AddressFamily IPv6
+```
+
+Linux
+
+```shell
+ip neigh show
+ip -6 neigh show
+ip -s neigh show
+```
 
 `REACHABLE`, `STALE`, `DELAY`, `PROBE`, `FAILED`, `INCOMPLETE`
 
@@ -212,6 +225,10 @@ ARPインスペクションやMACアドレスフィルタリングなどのセ�
 シミュレーターの分離されたコピーで[共通トポロジー](/network-plus-start/#段階的なn10-009ラボ)を開きます。 `08-before` を保存します。
 
 **目的と作業。** 対象のキャッシュを消去します。ARPの要求と応答、ルーター要請と広告、近隣要請と広告、DADを記録します。近隣状態も控えます。DAIの前提であるDHCPスヌーピングと、RAガードのポートの役割や制限を記録します。
+
+### 想定される証拠
+
+障害発生前と復旧後の近隣キャッシュの出力とパケットキャプチャを保存します。キャッシュ項目のインターフェース、IP アドレス、MAC アドレスを、キャプチャした応答と照合します。シミュレーターに表示されないイベントについては、想定される動作と観測結果を分けて記録します。
 
 ### 障害の再現と復旧
 

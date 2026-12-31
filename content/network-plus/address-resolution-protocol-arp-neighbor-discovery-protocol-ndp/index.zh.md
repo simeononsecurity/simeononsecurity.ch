@@ -174,8 +174,21 @@ NDP在IPv6网络的无状态地址自动配置（SLAAC）过程中起着关键�
 
 先检查接口、VLAN、前缀和网关。清理缓存条目前，记录状态和 MAC 地址。
 
-- Windows: `arp -a`, `Get-NetNeighbor -AddressFamily IPv4`, `Get-NetNeighbor -AddressFamily IPv6`
-- Linux: `ip neigh show`, `ip -6 neigh show`, `ip -s neigh show`
+Windows
+
+```powershell
+arp -a
+Get-NetNeighbor -AddressFamily IPv4
+Get-NetNeighbor -AddressFamily IPv6
+```
+
+Linux
+
+```shell
+ip neigh show
+ip -6 neigh show
+ip -s neigh show
+```
 
 `REACHABLE`, `STALE`, `DELAY`, `PROBE`, `FAILED`, `INCOMPLETE`
 
@@ -212,6 +225,10 @@ ARP负责在本地网络中将IP地址解析为MAC地址。它通过发送**ARP�
 在隔离的模拟器副本中打开[共享拓扑](/network-plus-start/#渐进式-n10-009-实验)。保存 `08-before`。
 
 **目标与任务。** 清空相关缓存。捕获 ARP 请求和应答、路由器请求和通告、邻居请求和通告及 DAD。记录邻居状态。说明 DAI 对 DHCP 侦听的依赖，以及 RA Guard 的端口角色和实现限制。
+
+### 预期证据
+
+保存故障发生前和恢复后的邻居缓存输出及抓包记录。将缓存条目中的接口、IP 地址和 MAC 地址与捕获的应答核对。如果模拟器未显示某个事件，请将预期行为与实际观察结果分开记录。
 
 ### 故障与恢复
 

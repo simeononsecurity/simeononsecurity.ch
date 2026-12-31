@@ -190,6 +190,8 @@ This checkpoint extends the [shared course topology](/network-plus-start/#progre
 
 Save command output, packet data, counters, diagrams, or records which prove each task result. Compare observed evidence with the topology and address plan. Explain every mismatch before changing state.
 
+Save the neighbor-cache output and packet capture before the fault and after recovery. Match the interface, IP address, and MAC address in the cache entry to the captured reply. When the simulator omits an event, record the expected behavior separately from your observations.
+
 ### Fault injection and recovery
 
 Assign a duplicate IPv6 address. Save DAD evidence, remove the duplicate, and clear stale entries.

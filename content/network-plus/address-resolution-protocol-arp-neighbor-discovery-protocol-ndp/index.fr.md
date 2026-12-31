@@ -174,8 +174,21 @@ Pour plus d'informations sur le dépannage des problèmes ARP et NDP, consultez 
 
 Vérifiez l’interface, le VLAN, le préfixe et la passerelle avant le cache. Relevez l’état et l’adresse MAC avant de supprimer une entrée.
 
-- Windows: `arp -a`, `Get-NetNeighbor -AddressFamily IPv4`, `Get-NetNeighbor -AddressFamily IPv6`
-- Linux: `ip neigh show`, `ip -6 neigh show`, `ip -s neigh show`
+Windows
+
+```powershell
+arp -a
+Get-NetNeighbor -AddressFamily IPv4
+Get-NetNeighbor -AddressFamily IPv6
+```
+
+Linux
+
+```shell
+ip neigh show
+ip -6 neigh show
+ip -s neigh show
+```
 
 `REACHABLE`, `STALE`, `DELAY`, `PROBE`, `FAILED`, `INCOMPLETE`
 
@@ -212,6 +225,10 @@ Pour des informations plus détaillées et des exemples, vous pouvez consulter l
 Ouvrez la [topologie commune](/network-plus-start/#laboratoire-progressif-n10-009) dans une copie isolée du simulateur. Enregistrez `08-before`.
 
 **Objectif et tâches.** Videz les caches concernés. Capturez requête et réponse ARP, sollicitations et annonces de routeur et de voisin, et DAD. Relevez les états des voisins. Documentez DHCP snooping comme prérequis de DAI, ainsi que le rôle des ports et les limites de RA Guard.
+
+### Preuves attendues
+
+Enregistrez le contenu du cache des voisins et la capture de paquets avant la panne et après le rétablissement. Comparez l’interface et les adresses IP et MAC de l’entrée avec la réponse capturée. Si le simulateur omet un événement, consignez le comportement attendu séparément de vos observations.
 
 ### Panne et rétablissement
 

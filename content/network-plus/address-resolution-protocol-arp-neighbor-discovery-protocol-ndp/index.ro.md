@@ -174,8 +174,21 @@ Pentru mai multe informații despre depanarea problemelor ARP și NDP, consulta�
 
 Verifică interfața, VLAN-ul, prefixul și gateway-ul înaintea memoriei. Notează starea și adresa MAC înainte să ștergi o intrare.
 
-- Windows: `arp -a`, `Get-NetNeighbor -AddressFamily IPv4`, `Get-NetNeighbor -AddressFamily IPv6`
-- Linux: `ip neigh show`, `ip -6 neigh show`, `ip -s neigh show`
+Windows
+
+```powershell
+arp -a
+Get-NetNeighbor -AddressFamily IPv4
+Get-NetNeighbor -AddressFamily IPv6
+```
+
+Linux
+
+```shell
+ip neigh show
+ip -6 neigh show
+ip -s neigh show
+```
 
 `REACHABLE`, `STALE`, `DELAY`, `PROBE`, `FAILED`, `INCOMPLETE`
 
@@ -212,6 +225,10 @@ Pentru informații și exemple mai detaliate, puteți consulta [documentația Pr
 Deschide [topologia comună](/network-plus-start/#laborator-progresiv-n10-009) într-o copie izolată a simulatorului. Salvează `08-before`.
 
 **Scop și sarcini.** Golește cache-urile. Capturează cererea și răspunsul ARP, solicitările și anunțurile routerelor și vecinilor și DAD. Notează stările vecinilor. Documentează cerința de DHCP snooping pentru DAI și rolurile porturilor și limitele RA Guard.
+
+### Dovezi așteptate
+
+Salvează rezultatul citirii memoriei cache a vecinilor și captura de pachete înainte de defecțiune și după remediere. Compară interfața și adresele IP și MAC din intrare cu răspunsul capturat. Dacă simulatorul omite un eveniment, consemnează comportamentul așteptat separat de observații.
 
 ### Defecțiune și remediere
 

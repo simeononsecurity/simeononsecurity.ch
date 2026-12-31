@@ -174,8 +174,21 @@ ARP এবং NDP সমস্যার সমাধান সম্পর্ক
 
 ক্যাশ দেখার আগে ইন্টারফেস, VLAN, প্রিফিক্স ও গেটওয়ে যাচাই করুন। এন্ট্রি মোছার আগে অবস্থা ও MAC ঠিকানা লিখুন।
 
-- Windows: `arp -a`, `Get-NetNeighbor -AddressFamily IPv4`, `Get-NetNeighbor -AddressFamily IPv6`
-- Linux: `ip neigh show`, `ip -6 neigh show`, `ip -s neigh show`
+Windows
+
+```powershell
+arp -a
+Get-NetNeighbor -AddressFamily IPv4
+Get-NetNeighbor -AddressFamily IPv6
+```
+
+Linux
+
+```shell
+ip neigh show
+ip -6 neigh show
+ip -s neigh show
+```
 
 `REACHABLE`, `STALE`, `DELAY`, `PROBE`, `FAILED`, `INCOMPLETE`
 
@@ -212,6 +225,10 @@ ARP ইন্সপেকশন এবং MAC ঠিকানা ফিল্ট
 সিমুলেটরের আলাদা কপিতে [কোর্সের অভিন্ন টপোলজি](/network-plus-start/#ধপ-ধপ-n10-009-লযব) খুলুন। `08-before` সংরক্ষণ করুন।
 
 **লক্ষ্য ও কাজ।** প্রয়োজনীয় ক্যাশ সাফ করুন। ARP অনুরোধ ও উত্তর, রাউটার ও প্রতিবেশীর অনুরোধ ও বিজ্ঞপ্তি এবং DAD ক্যাপচার করুন। প্রতিবেশীর অবস্থা লিখুন। DAI-এর জন্য DHCP স্নুপিংয়ের প্রয়োজন, পোর্টের ভূমিকা ও RA Guard-এর সীমা লিখুন।
+
+### প্রত্যাশিত প্রমাণ
+
+ত্রুটির আগে ও সংযোগ পুনরুদ্ধারের পরে প্রতিবেশী ক্যাশের ফল ও প্যাকেট ক্যাপচার সংরক্ষণ করুন। তালিকার ইন্টারফেস, IP ও MAC ঠিকানা ক্যাপচারে ধরা উত্তরের সঙ্গে মিলিয়ে দেখুন। সিমুলেটরে কোনো ঘটনা দেখা না গেলে, প্রত্যাশিত আচরণ পর্যবেক্ষণ থেকে আলাদা করে লিখুন।
 
 ### ত্রুটি ও পুনরুদ্ধার
 

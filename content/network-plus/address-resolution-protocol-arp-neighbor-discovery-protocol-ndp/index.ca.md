@@ -174,8 +174,21 @@ Per a més informació sobre la resolució de problemes amb ARP i NDP, consulteu
 
 Confirma interfície, VLAN, prefix i passarel·la abans de mirar la memòria cau. Anota l’estat i el MAC abans de buidar-la.
 
-- Windows: `arp -a`, `Get-NetNeighbor -AddressFamily IPv4`, `Get-NetNeighbor -AddressFamily IPv6`
-- Linux: `ip neigh show`, `ip -6 neigh show`, `ip -s neigh show`
+Windows
+
+```powershell
+arp -a
+Get-NetNeighbor -AddressFamily IPv4
+Get-NetNeighbor -AddressFamily IPv6
+```
+
+Linux
+
+```shell
+ip neigh show
+ip -6 neigh show
+ip -s neigh show
+```
 
 `REACHABLE`, `STALE`, `DELAY`, `PROBE`, `FAILED`, `INCOMPLETE`
 
@@ -212,6 +225,10 @@ Per a informació més detallada i exemples, pots consultar la [documentació de
 Obre la [topologia compartida](/network-plus-start/#laboratori-progressiu-n10-009) en una còpia aïllada del simulador. Desa `08-before`.
 
 **Objectiu i tasques.** Buida les memòries cau. Captura petició i resposta ARP, sol·licituds i anuncis dels encaminadors i veïns i DAD. Anota els estats dels veïns. Documenta el requisit de DHCP snooping per a DAI i els rols de port i els límits de RA Guard.
+
+### Evidència esperada
+
+Desa la sortida de la memòria cau de veïns i la captura abans de l’avaria i després de la recuperació. Compara la interfície i les adreces IP i MAC de l’entrada amb la resposta capturada. Si el simulador omet un esdeveniment, registra el comportament esperat per separat del que has observat.
 
 ### Avaria i recuperació
 

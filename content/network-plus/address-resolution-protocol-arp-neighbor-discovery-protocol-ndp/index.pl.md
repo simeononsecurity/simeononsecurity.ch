@@ -174,8 +174,21 @@ Aby uzyskać więcej informacji na temat rozwiązywania problemów z ARP i NDP, 
 
 Sprawdź interfejs, VLAN, prefiks i bramę przed pamięcią sąsiadów. Zapisz stan i adres MAC przed usunięciem wpisu.
 
-- Windows: `arp -a`, `Get-NetNeighbor -AddressFamily IPv4`, `Get-NetNeighbor -AddressFamily IPv6`
-- Linux: `ip neigh show`, `ip -6 neigh show`, `ip -s neigh show`
+Windows
+
+```powershell
+arp -a
+Get-NetNeighbor -AddressFamily IPv4
+Get-NetNeighbor -AddressFamily IPv6
+```
+
+Linux
+
+```shell
+ip neigh show
+ip -6 neigh show
+ip -s neigh show
+```
 
 `REACHABLE`, `STALE`, `DELAY`, `PROBE`, `FAILED`, `INCOMPLETE`
 
@@ -212,6 +225,10 @@ Aby uzyskać bardziej szczegółowe informacje i przykłady, możesz odwołać s
 Otwórz [wspólną topologię](/network-plus-start/#stopniowe-laboratorium-n10-009) w odizolowanej kopii symulatora. Zapisz `08-before`.
 
 **Cel i zadania.** Wyczyść pamięci podręczne. Zapisz żądanie i odpowiedź ARP, zapytania i ogłoszenia routerów i sąsiadów oraz DAD. Zanotuj stany sąsiadów. Opisz DHCP snooping jako warunek DAI oraz role portów i ograniczenia RA Guard.
+
+### Oczekiwane dowody
+
+Zapisz wynik odczytu pamięci podręcznej sąsiadów i przechwycone pakiety przed awarią oraz po przywróceniu działania. Porównaj interfejs oraz adresy IP i MAC z wpisu z przechwyconą odpowiedzią. Gdy symulator pominie zdarzenie, opisz oczekiwane zachowanie oddzielnie od obserwacji.
 
 ### Awaria i przywrócenie działania
 

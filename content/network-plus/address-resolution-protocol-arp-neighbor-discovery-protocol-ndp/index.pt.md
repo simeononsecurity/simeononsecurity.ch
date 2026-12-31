@@ -174,8 +174,21 @@ Para mais informações sobre solução de problemas com ARP e NDP, consulte a d
 
 Confira interface, VLAN, prefixo e gateway antes do cache. Anote estado e MAC antes de limpar a entrada.
 
-- Windows: `arp -a`, `Get-NetNeighbor -AddressFamily IPv4`, `Get-NetNeighbor -AddressFamily IPv6`
-- Linux: `ip neigh show`, `ip -6 neigh show`, `ip -s neigh show`
+Windows
+
+```powershell
+arp -a
+Get-NetNeighbor -AddressFamily IPv4
+Get-NetNeighbor -AddressFamily IPv6
+```
+
+Linux
+
+```shell
+ip neigh show
+ip -6 neigh show
+ip -s neigh show
+```
 
 `REACHABLE`, `STALE`, `DELAY`, `PROBE`, `FAILED`, `INCOMPLETE`
 
@@ -212,6 +225,10 @@ Para informações e exemplos mais detalhados, você pode consultar a [documenta
 Abra a [topologia compartilhada](/network-plus-start/#laboratório-progressivo-n10-009) em uma cópia isolada do simulador. Salve `08-before`.
 
 **Objetivo e tarefas.** Limpe os caches relevantes. Capture pedido e resposta ARP, solicitações e anúncios de roteador e de vizinho, e DAD. Registre os estados dos vizinhos. Documente o pré-requisito de DHCP snooping para DAI e as funções de porta e os limites do RA Guard.
+
+### Evidências esperadas
+
+Salve a saída do cache de vizinhos e a captura de pacotes antes da falha e após a recuperação. Compare a interface e os endereços IP e MAC da entrada com a resposta capturada. Se o simulador omitir um evento, registre o comportamento esperado separadamente das observações.
 
 ### Falha e recuperação
 

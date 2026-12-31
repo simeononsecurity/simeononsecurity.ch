@@ -174,8 +174,21 @@ ARP ਅਤੇ NDP ਸਮੱਸਿਆਵਾਂ ਦੇ ਟ੍ਰਬਲਸ਼ੂਟ
 
 ਕੈਸ਼ ਤੋਂ ਪਹਿਲਾਂ ਇੰਟਰਫੇਸ, VLAN, ਪ੍ਰਿਫਿਕਸ ਅਤੇ ਗੇਟਵੇ ਜਾਂਚੋ। ਐਂਟਰੀ ਮਿਟਾਉਣ ਤੋਂ ਪਹਿਲਾਂ ਸਥਿਤੀ ਅਤੇ MAC ਪਤਾ ਲਿਖੋ।
 
-- Windows: `arp -a`, `Get-NetNeighbor -AddressFamily IPv4`, `Get-NetNeighbor -AddressFamily IPv6`
-- Linux: `ip neigh show`, `ip -6 neigh show`, `ip -s neigh show`
+Windows
+
+```powershell
+arp -a
+Get-NetNeighbor -AddressFamily IPv4
+Get-NetNeighbor -AddressFamily IPv6
+```
+
+Linux
+
+```shell
+ip neigh show
+ip -6 neigh show
+ip -s neigh show
+```
 
 `REACHABLE`, `STALE`, `DELAY`, `PROBE`, `FAILED`, `INCOMPLETE`
 
@@ -212,6 +225,10 @@ ARP ਇੰਸਪੈਕਸ਼ਨ ਅਤੇ MAC ਐਡਰੈੱਸ ਫਿਲਟਰ
 ਸਿਮੂਲੇਟਰ ਦੀ ਵੱਖਰੀ ਕਾਪੀ ਵਿੱਚ [ਕੋਰਸ ਦੀ ਸਾਂਝੀ ਟੋਪੋਲੋਜੀ](/network-plus-start/#ਕਰਮਕ-n10-009-ਲਬ) ਖੋਲ੍ਹੋ। `08-before` ਸੰਭਾਲੋ।
 
 **ਮਕਸਦ ਅਤੇ ਕੰਮ।** ਸਬੰਧਤ ਕੈਸ਼ ਸਾਫ਼ ਕਰੋ। ARP ਬੇਨਤੀ ਅਤੇ ਜਵਾਬ, ਰਾਊਟਰ ਤੇ ਗੁਆਂਢੀ ਬੇਨਤੀਆਂ ਅਤੇ ਐਲਾਨ, ਅਤੇ DAD ਰਿਕਾਰਡ ਕਰੋ। ਗੁਆਂਢੀਆਂ ਦੀ ਸਥਿਤੀ ਲਿਖੋ। DAI ਲਈ DHCP ਸਨੂਪਿੰਗ ਦੀ ਲੋੜ ਅਤੇ RA Guard ਦੇ ਪੋਰਟਾਂ ਦੇ ਕੰਮ ਅਤੇ ਲਾਗੂ ਹੱਦਾਂ ਦਰਜ ਕਰੋ।
+
+### ਉਮੀਦ ਕੀਤੇ ਸਬੂਤ
+
+ਖ਼ਰਾਬੀ ਤੋਂ ਪਹਿਲਾਂ ਅਤੇ ਬਹਾਲੀ ਤੋਂ ਬਾਅਦ ਗੁਆਂਢੀ ਕੈਸ਼ ਦਾ ਨਤੀਜਾ ਅਤੇ ਪੈਕੇਟ ਕੈਪਚਰ ਸੰਭਾਲੋ। ਕੈਸ਼ ਐਂਟਰੀ ਦੇ ਇੰਟਰਫੇਸ, IP ਅਤੇ MAC ਪਤਿਆਂ ਨੂੰ ਕੈਪਚਰ ਕੀਤੇ ਜਵਾਬ ਨਾਲ ਮਿਲਾਓ। ਜੇ ਸਿਮੂਲੇਟਰ ਕੋਈ ਘਟਨਾ ਨਾ ਦਿਖਾਏ ਤਾਂ ਉਮੀਦ ਕੀਤਾ ਵਿਹਾਰ ਆਪਣੇ ਨਿਰੀਖਣਾਂ ਤੋਂ ਵੱਖਰਾ ਦਰਜ ਕਰੋ।
 
 ### ਖ਼ਰਾਬੀ ਅਤੇ ਬਹਾਲੀ
 

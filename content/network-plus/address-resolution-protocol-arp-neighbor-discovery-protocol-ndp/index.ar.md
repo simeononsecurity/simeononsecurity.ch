@@ -174,8 +174,21 @@ lastmod: 2026-12-31
 
 تحقق من الواجهة وVLAN والبادئة والبوابة قبل فحص الذاكرة المؤقتة. سجّل حالة القيد وعنوان MAC قبل حذفه.
 
-- Windows: `arp -a`, `Get-NetNeighbor -AddressFamily IPv4`, `Get-NetNeighbor -AddressFamily IPv6`
-- Linux: `ip neigh show`, `ip -6 neigh show`, `ip -s neigh show`
+Windows
+
+```powershell
+arp -a
+Get-NetNeighbor -AddressFamily IPv4
+Get-NetNeighbor -AddressFamily IPv6
+```
+
+Linux
+
+```shell
+ip neigh show
+ip -6 neigh show
+ip -s neigh show
+```
 
 `REACHABLE`, `STALE`, `DELAY`, `PROBE`, `FAILED`, `INCOMPLETE`
 
@@ -212,6 +225,10 @@ lastmod: 2026-12-31
 افتح [طوبولوجيا الدورة المشتركة](/network-plus-start/#مختبر-n10-009-التدريجي) في نسخة معزولة من المحاكي. احفظ `08-before`.
 
 **الهدف والمهام.** امسح الذاكرة المؤقتة المعنية. التقط طلب ARP والرد، وطلبات وإعلانات الموجّه والجار، ورسائل DAD. سجّل حالات الجيران. وثّق اشتراط مراقبة DHCP من أجل DAI وأدوار المنافذ وحدود RA Guard.
+
+### الأدلة المتوقعة
+
+احتفظ بنتائج فحص ذاكرة الجيران والتقاط الحزم قبل العطل وبعد الاستعادة. طابق واجهة الاتصال وعنوان IP وعنوان MAC في القائمة مع الرد الملتقط. إذا لم يعرض المحاكي حدثًا، فدوّن السلوك المتوقع منفصلًا عن النتائج التي رصدتها.
 
 ### العطل والاستعادة
 

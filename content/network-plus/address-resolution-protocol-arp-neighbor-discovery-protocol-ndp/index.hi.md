@@ -174,8 +174,21 @@ ARP और NDP समस्याओं के निवारण पर अध�
 
 कैश से पहले इंटरफ़ेस, VLAN, प्रिफ़िक्स और गेटवे जाँचें। प्रविष्टि हटाने से पहले स्थिति और MAC पता दर्ज करें।
 
-- Windows: `arp -a`, `Get-NetNeighbor -AddressFamily IPv4`, `Get-NetNeighbor -AddressFamily IPv6`
-- Linux: `ip neigh show`, `ip -6 neigh show`, `ip -s neigh show`
+Windows
+
+```powershell
+arp -a
+Get-NetNeighbor -AddressFamily IPv4
+Get-NetNeighbor -AddressFamily IPv6
+```
+
+Linux
+
+```shell
+ip neigh show
+ip -6 neigh show
+ip -s neigh show
+```
 
 `REACHABLE`, `STALE`, `DELAY`, `PROBE`, `FAILED`, `INCOMPLETE`
 
@@ -212,6 +225,10 @@ ARP निरीक्षण और MAC पता फ़िल्टरिंग
 सिमुलेटर की अलग कॉपी में [कोर्स की साझा टोपोलॉजी](/network-plus-start/#परगतशल-n10-009-लब) खोलें। `08-before` सहेजें।
 
 **लक्ष्य और काम।** संबंधित कैश साफ़ करें। ARP अनुरोध और जवाब, राउटर व पड़ोसी के अनुरोध और ऐडवर्टिज़मेंट, और DAD कैप्चर करें। पड़ोसी की स्थिति लिखें। DAI के लिए DHCP स्नूपिंग की ज़रूरत तथा पोर्ट की भूमिका और RA Guard की सीमाएँ दर्ज करें।
+
+### अपेक्षित प्रमाण
+
+खराबी से पहले और बहाली के बाद पड़ोसी कैश का आउटपुट और पैकेट कैप्चर सहेजें। कैश प्रविष्टि के इंटरफ़ेस, IP और MAC पते का मिलान कैप्चर किए गए उत्तर से करें। सिम्युलेटर में कोई घटना न दिखे तो अपेक्षित व्यवहार को प्रत्यक्ष अवलोकनों से अलग दर्ज करें।
 
 ### खराबी और सेवा बहाली
 

@@ -174,8 +174,21 @@ Voor meer informatie over het oplossen van ARP- en NDP-problemen kunt u de docum
 
 Controleer interface, VLAN, prefix en gateway vóór de cache. Schrijf de status en het MAC-adres op voordat je een vermelding verwijdert.
 
-- Windows: `arp -a`, `Get-NetNeighbor -AddressFamily IPv4`, `Get-NetNeighbor -AddressFamily IPv6`
-- Linux: `ip neigh show`, `ip -6 neigh show`, `ip -s neigh show`
+Windows
+
+```powershell
+arp -a
+Get-NetNeighbor -AddressFamily IPv4
+Get-NetNeighbor -AddressFamily IPv6
+```
+
+Linux
+
+```shell
+ip neigh show
+ip -6 neigh show
+ip -s neigh show
+```
 
 `REACHABLE`, `STALE`, `DELAY`, `PROBE`, `FAILED`, `INCOMPLETE`
 
@@ -212,6 +225,10 @@ Voor meer gedetailleerde informatie en voorbeelden kunt u verwijzen naar de [Add
 Open de [gedeelde topologie](/network-plus-start/#opbouwend-n10-009-lab) in een geïsoleerde kopie van de simulator. Sla `08-before` op.
 
 **Doel en taken.** Maak de betrokken caches leeg. Leg ARP-verzoeken en antwoorden vast, ook router- en buurverzoeken, aankondigingen en DAD. Noteer de buurstatussen. Beschrijf DHCP-snooping als voorwaarde voor DAI en documenteer de poortrollen en beperkingen van RA Guard.
+
+### Verwacht bewijs
+
+Bewaar de uitvoer van de buurcache en de pakketopname vóór de storing en na het herstel. Vergelijk de interface en de IP- en MAC-adressen uit de cachevermelding met het vastgelegde antwoord. Als de simulator een gebeurtenis overslaat, leg je het verwachte gedrag apart vast van je waarnemingen.
 
 ### Storing en herstel
 

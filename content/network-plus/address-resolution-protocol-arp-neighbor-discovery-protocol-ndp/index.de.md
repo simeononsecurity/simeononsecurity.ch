@@ -174,8 +174,21 @@ Für weitere Informationen zur Fehlerbehebung bei ARP- und NDP-Problemen konsult
 
 Prüfen Sie Schnittstelle, VLAN, Präfix und Gateway vor dem Cache. Notieren Sie Zustand und MAC-Adresse, bevor Sie einen Eintrag löschen.
 
-- Windows: `arp -a`, `Get-NetNeighbor -AddressFamily IPv4`, `Get-NetNeighbor -AddressFamily IPv6`
-- Linux: `ip neigh show`, `ip -6 neigh show`, `ip -s neigh show`
+Windows
+
+```powershell
+arp -a
+Get-NetNeighbor -AddressFamily IPv4
+Get-NetNeighbor -AddressFamily IPv6
+```
+
+Linux
+
+```shell
+ip neigh show
+ip -6 neigh show
+ip -s neigh show
+```
 
 `REACHABLE`, `STALE`, `DELAY`, `PROBE`, `FAILED`, `INCOMPLETE`
 
@@ -212,6 +225,10 @@ Für detailliertere Informationen und Beispiele können Sie die vom Internet Eng
 Öffnen Sie die [gemeinsame Topologie](/network-plus-start/#aufbauendes-n10-009-labor) in einer isolierten Simulatorkopie. Speichern Sie `08-before`.
 
 **Ziel und Aufgaben.** Leeren Sie die relevanten Caches. Erfassen Sie ARP-Anfrage und Antwort sowie Router Solicitation, Router Advertisement, Neighbor Solicitation, Neighbor Advertisement und DAD. Notieren Sie die Nachbarzustände. Beschreiben Sie DHCP Snooping als Grundlage für DAI und die Rolle der Ports sowie die Grenzen von RA Guard.
+
+### Erwartete Nachweise
+
+Speichere die Ausgabe des Nachbarcaches und den Paketmitschnitt vor dem Fehler und nach der Wiederherstellung. Gleiche die Schnittstelle sowie die IP- und MAC-Adressen des Eintrags mit der aufgezeichneten Antwort ab. Fehlt im Simulator ein Ereignis, dokumentiere das erwartete Verhalten getrennt von deinen Beobachtungen.
 
 ### Fehler und Wiederherstellung
 
