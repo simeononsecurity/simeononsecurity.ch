@@ -1,10 +1,10 @@
 ---
-title: "Local AI Course: From First Model to Secure Server"
+title: "Local AI Course: Run, Benchmark, and Secure a Server"
 date: 2026-10-10
 lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Run a local model, validate saved benchmarks, compare speed and memory, and design a controlled server API."
+description: "Run a local model, verify benchmarks, and compare request delays with memory limits. Design and test a controlled server API."
 genre: ["Artificial Intelligence", "Self-Hosted", "Cybersecurity"]
 tags: ["local AI course", "Ollama course", "llama.cpp", "vLLM", "local LLM server", "secure AI server", "GGUF", "GPU inference", "self-hosted AI"]
 course_landing: true
@@ -56,6 +56,8 @@ After the course, you will:
 - **Select a serving runtime** across Ollama, llama.cpp, and vLLM from workload, hardware, model format, and concurrency needs
 - **Design secure access** with loopback binding, private routing, authentication, TLS, and rate limits
 - **Operate updates and rollback** with version, model, configuration, and test evidence
+
+Use the [burst test worksheet](/local-ai-secure-server-course/03-measure-tune/#choose-a-serving-limit-from-a-burst-test) to decide which serving settings meet both the response deadline and the memory requirement before approving a shared server.
 
 ## Course Order
 

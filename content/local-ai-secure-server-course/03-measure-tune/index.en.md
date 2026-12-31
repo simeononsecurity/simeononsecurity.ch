@@ -241,6 +241,19 @@ Select the smallest context which supports the workload. Reserve enough memory f
 
 For a shared server, include queue latency and overload behavior. The Ollama FAQ documents queue and parallelism settings and explains how parallel requests increase allocated context.
 
+### Choose a serving limit from a burst test
+
+Read this **synthetic benchmark** before testing a shared server. Both runs use the same model, prompt, context, and output length. Four requests arrive together and each completes with 60 generated tokens. The local policy requires every test request to finish within nine seconds and at least 2 GiB of free accelerator memory at peak use.
+
+| Serving configuration | Client completion times from arrival | Free accelerator memory at peak use |
+|---|---|---:|
+| **One processing slot** | 3, 6, 9 and 12 seconds | 3.0 GiB |
+| **Two processing slots** | 4, 4, 8 and 8 seconds | 1.5 GiB |
+
+**Compare throughput and user wait.** The one-slot run delivers 240 tokens across 12 seconds, or 20 tokens per second for the whole burst. The two-slot run delivers the same 240 across eight seconds, or 30 tokens per second. These are aggregate client-observed rates. The single-slot configuration fails the deadline for the fourth request. The two-slot configuration meets the deadline and fails the memory requirement.
+
+**Hold approval for this burst size.** Keep the last proven safe setting. Test a smaller admitted burst with the deadline and memory checks in place. Separately send one request over the proposed limit and verify the gateway returns the documented overload response before forwarding work. Record the test policy, each request outcome and minimum free memory. Include failed and rejected requests in the record.
+
 ## Expected Result
 
 Your record contains three comparable warm trials, separate prompt and generation rates, memory placement, and one selected operating point with a stated margin.
