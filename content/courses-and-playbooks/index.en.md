@@ -101,6 +101,7 @@ We offer practical skills courses, career playbooks, certification study paths, 
 - [CompTIA SecOT+ Practice Test](/secot-plus-practice-test/)
 - [EC-Council CEH Practice Test](/ceh-practice-test/)
 - [ISC2 CISSP April 2024 Objective Review](/cissp-april-2024-practice-test/)
+- [ISC2 CISSP April 2027 Objective Review](/cissp-april-2027-practice-test/)
 - [ISC2 CISSP Practice Test](/cissp-practice-test/)
 
 {{< inarticle-dark >}}

@@ -198,6 +198,8 @@ ISC2 starts using the [April 15, 2027 English outline](https://edge.sitecoreclou
 
 Start with the added decisions on [cloud-native protection (2.6)](/cissp/asset-security/#review-cloud-native-asset-evidence-april-2027-objective-26), [passkey enrollment (5.2)](/cissp/identity-and-access-management/#verify-passkey-enrollment-april-2027-objective-56), and [SSDF and SBOM evidence (8.1)](/cissp/software-development-security/#check-secure-development-evidence-april-2027-objective-85). Compare every subordinate topic with the published outline before relying on the course for April 2027 coverage.
 
+The [ISC2 CISSP April 2027 Objective Review](/cissp-april-2027-practice-test/) adds one scenario for each of the 62 numbered objectives. Use this review for exam dates on or after April 15, 2027. Objective 3.7 uses defensive recognition and response.
+
 ### Work through the April 2027 lesson checks
 
 Use the numbered objectives above for the lesson sequence. Keep separate records for the two editions, since an objective with the same number might have different examples or acceptance criteria.

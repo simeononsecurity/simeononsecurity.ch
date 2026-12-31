@@ -1,0 +1,684 @@
+[
+  {
+    "question": "An AI system rejects a grant applicant after matching a different person’s disciplinary record. Which action best protects the applicant before the decision takes effect?",
+    "answers": {
+      "A": "Suspend the rejection for authorized human review",
+      "B": "Request a second score from the same model",
+      "C": "Increase the rejection threshold for future applications",
+      "D": "Compare the annual rejection rate with prior years"
+    },
+    "correctanswer": "A",
+    "reasoning": "CISSP April 2027 objective 1.1 (Security Governance and Risk Management). An authorized reviewer should verify the records and offer a way to challenge the error. A new score from the same records leaves the identity issue unresolved."
+  },
+  {
+    "question": "A buyer disputes approving a shipment. The records office must show who authorized the order and retain evidence for a hearing. Which security objective guides this work?",
+    "answers": {
+      "A": "Non-repudiation",
+      "B": "Availability",
+      "C": "Confidentiality",
+      "D": "Integrity"
+    },
+    "correctanswer": "A",
+    "reasoning": "CISSP April 2027 objective 1.2 (Security Governance and Risk Management). Non-repudiation supports a decision about a disputed action. Integrity alone addresses changes to the record."
+  },
+  {
+    "question": "A hospital outsources appointment reminders. Patients blame the hospital for repeated false cancellation notices. What belongs on the governance committee’s agenda?",
+    "answers": {
+      "A": "Ask the supplier to review monthly delivery costs and queue sizes",
+      "B": "Track delivery speed for all appointment notices",
+      "C": "Transfer responsibility for patient trust to the supplier",
+      "D": "Assign an owner to review supplier errors and patient impact"
+    },
+    "correctanswer": "D",
+    "reasoning": "CISSP April 2027 objective 1.3 (Security Governance and Risk Management). The hospital retains reputational risk. An accountable owner needs evidence of corrected decisions and unresolved harm."
+  },
+  {
+    "question": "A US clinic wants to share claims records with a billing firm. Which question should counsel resolve first when assessing HIPAA duties?",
+    "answers": {
+      "A": "Which voluntary security framework does the firm prefer?",
+      "B": "How often does the firm test recovery of archived records?",
+      "C": "Do the parties qualify as a covered entity and a business associate?",
+      "D": "Which encryption baseline will the parties adopt for claims records?"
+    },
+    "correctanswer": "C",
+    "reasoning": "CISSP April 2027 objective 1.4 (Security Governance and Risk Management). The parties’ roles and the information involved determine which legal duties apply. A framework helps organize the work afterward."
+  },
+  {
+    "question": "A licensing board opens an inquiry into a pharmacy’s handling of patient records under the board’s statutory authority. Which investigation type governs the board’s request?",
+    "answers": {
+      "A": "Administrative personnel review",
+      "B": "Regulatory investigation",
+      "C": "Civil damages claim",
+      "D": "Criminal prosecution"
+    },
+    "correctanswer": "B",
+    "reasoning": "CISSP April 2027 objective 1.5 (Security Governance and Risk Management). The licensing board exercises regulatory oversight. The pharmacy might separately open an internal personnel review."
+  },
+  {
+    "question": "A policy requires secure file transfers. Every office must now use an approved portal, but each office writes its own operating steps. Where should the mandatory portal requirement appear?",
+    "answers": {
+      "A": "Security standard",
+      "B": "Optional guideline",
+      "C": "Local operating procedure",
+      "D": "Awareness exercise"
+    },
+    "correctanswer": "A",
+    "reasoning": "CISSP April 2027 objective 1.6 (Security Governance and Risk Management). A standard sets a mandatory requirement across offices. Local procedures describe how staff meet the requirement."
+  },
+  {
+    "question": "A dispatch office has one recovery team for two applications. A delay of 20 minutes threatens emergency dispatch, while billing tolerates a day. Which evidence should drive restoration order?",
+    "answers": {
+      "A": "Annual operating expense for each application",
+      "B": "Age of the servers supporting each service",
+      "C": "Business impact over time for each service",
+      "D": "Number of support tickets for each application"
+    },
+    "correctanswer": "C",
+    "reasoning": "CISSP April 2027 objective 1.7 (Security Governance and Risk Management). A business impact analysis identifies how disruption affects critical activities. Dispatch reaches its impact threshold first."
+  },
+  {
+    "question": "A sponsor submits a termination notice at 09:00. Support acknowledges receipt at 09:08, revokes access at 10:12 and closes the ticket at 10:20. A contract allows one hour from notice to revocation. What should the reviewer report?",
+    "answers": {
+      "A": "Revocation missed the deadline by 20 minutes",
+      "B": "Revocation missed the deadline by 12 minutes",
+      "C": "The team met the deadline with 52 minutes to spare",
+      "D": "Revocation missed the deadline by 4 minutes"
+    },
+    "correctanswer": "B",
+    "reasoning": "CISSP April 2027 objective 1.8 (Security Governance and Risk Management). The contract runs from notice to actual removal. Acknowledgment and ticket closure measure different events."
+  },
+  {
+    "question": "An outage costs an estimated $40,000 per occurrence. A new control reduces expected frequency from twice a year to once every two years. What annual loss reduction should the owner compare with control cost?",
+    "answers": {
+      "A": "$20,000",
+      "B": "$60,000",
+      "C": "$40,000",
+      "D": "$80,000"
+    },
+    "correctanswer": "B",
+    "reasoning": "CISSP April 2027 objective 1.9 (Security Governance and Risk Management). Annualized loss falls from $80,000 to $20,000. The difference is $60,000 before control costs."
+  },
+  {
+    "question": "An order moves from an internal approval service to an outside courier. The courier assumes every received order has approval. Which threat modeling step best tests this assumption?",
+    "answers": {
+      "A": "Count completed shipments in the quarterly report",
+      "B": "Compare the courier’s last two compliance reports",
+      "C": "Inventory the devices used to dispatch deliveries",
+      "D": "Map the handoff and identify who verifies approval"
+    },
+    "correctanswer": "D",
+    "reasoning": "CISSP April 2027 objective 1.10 (Security Governance and Risk Management). The handoff crosses a trust boundary. Tracing the approval decision reveals where the receiving service depends on another party."
+  },
+  {
+    "question": "A vendor proves the identity of each sensor before delivery. A buyer also requires support through the fifth year of service. Which evidence addresses the outstanding requirement?",
+    "answers": {
+      "A": "A new device identity check during installation",
+      "B": "An inventory of devices delivered last quarter",
+      "C": "A dated commitment covering updates for each model",
+      "D": "A certificate confirming the factory location"
+    },
+    "correctanswer": "C",
+    "reasoning": "CISSP April 2027 objective 1.11 (Security Governance and Risk Management). Device identity helps establish provenance. The supplier’s support commitments determine whether updates cover the planned service period."
+  },
+  {
+    "question": "A training team revises an escalation exercise after staff delay reporting disputed decisions. Which comparison best measures the effect on staff behavior?",
+    "answers": {
+      "A": "Number of pages added to the revised training guide",
+      "B": "Share of employees invited to the revised exercise",
+      "C": "On-time escalation rates before and after the revision",
+      "D": "Average time spent watching the course introduction"
+    },
+    "correctanswer": "C",
+    "reasoning": "CISSP April 2027 objective 1.12 (Security Governance and Risk Management). A timely escalation rate measures the targeted behavior using comparable cases. Attendance measures participation."
+  },
+  {
+    "question": "A benefits team prepares a brochure approved for public release and an export containing employee addresses. Which classification decision follows the different disclosure needs?",
+    "answers": {
+      "A": "Give both files the public classification used on the project site.",
+      "B": "Classify both files by their file format and size.",
+      "C": "Publish both files after removing page numbers and titles.",
+      "D": "Publish the approved brochure and restrict the address export."
+    },
+    "correctanswer": "D",
+    "reasoning": "CISSP April 2027 objective 2.1 (Asset Security). The brochure is approved for public disclosure. Employee addresses require handling under the organization’s personal-data classification rules."
+  },
+  {
+    "question": "A clerk prints restricted records for an authorized hearing. Which control protects the copies between printing and delivery?",
+    "answers": {
+      "A": "Require another sign-in to the records portal",
+      "B": "Collect the pages promptly and document secure handoff",
+      "C": "Extend encryption to the portal’s backup storage",
+      "D": "Reduce the idle timeout on the clerk’s workstation"
+    },
+    "correctanswer": "B",
+    "reasoning": "CISSP April 2027 objective 2.2 (Asset Security). The classification follows the paper copies. Secure custody protects the pages after printing."
+  },
+  {
+    "question": "A branch prepares a new enrollment kiosk. The design calls for no local copies of applications. Which check best supports approval before use?",
+    "answers": {
+      "A": "Confirm the device appears on a purchase order",
+      "B": "Verify the central database has a named owner",
+      "C": "Check for cached data after a test enrollment",
+      "D": "Check the kiosk software license renewal date"
+    },
+    "correctanswer": "C",
+    "reasoning": "CISSP April 2027 objective 2.3 (Asset Security). A sample transaction tests the claimed local storage behavior. Procurement records provide no evidence about saved forms."
+  },
+  {
+    "question": "A records office keeps paper applications and scanned copies. Which policy should staff consult for correction duties and retention periods across both formats?",
+    "answers": {
+      "A": "Device replacement policy",
+      "B": "Data management policy",
+      "C": "Printer maintenance policy",
+      "D": "Network admission policy"
+    },
+    "correctanswer": "B",
+    "reasoning": "CISSP April 2027 objective 2.4 (Asset Security). Data management rules govern records throughout their lifecycle. Hardware policies govern the equipment used to process them."
+  },
+  {
+    "question": "A leased printer retains completed jobs on internal storage. Which evidence should the asset manager request before releasing the printer to the lessor?",
+    "answers": {
+      "A": "Confirmation of the next printer’s delivery date",
+      "B": "An inventory of active print queue permissions",
+      "C": "A verified record of printer storage sanitization",
+      "D": "An updated lease price for a replacement device"
+    },
+    "correctanswer": "C",
+    "reasoning": "CISSP April 2027 objective 2.5 (Asset Security). Retirement includes accounting for storage media and residual records. An empty queue alone leaves stored copies unresolved."
+  },
+  {
+    "question": "A cloud inventory lists 60 workloads. A cloud-native application protection platform (CNAPP) reports 48 workloads and no critical findings. What should the assessor do first?",
+    "answers": {
+      "A": "Reconcile the 12 missing workloads with collection scope",
+      "B": "Report all 60 workloads free of critical findings",
+      "C": "Classify the 12 unreported workloads as critical findings",
+      "D": "Lower the severity threshold for the 48 visible workloads"
+    },
+    "correctanswer": "A",
+    "reasoning": "CISSP April 2027 objective 2.6 (Asset Security). The report covers 48 workloads. Missing evidence establishes a coverage gap, with the risk of the other 12 still unknown."
+  },
+  {
+    "question": "Policy requires two-person integrity during the release of a sealed evidence cabinet. Which design meets the requirement?",
+    "answers": {
+      "A": "Require two authorized custodians to act together at release",
+      "B": "Rotate the sole custodian responsible for release each week",
+      "C": "Have a supervisor approve the request the previous day",
+      "D": "Require one custodian to present both a badge and a PIN"
+    },
+    "correctanswer": "A",
+    "reasoning": "CISSP April 2027 objective 3.1 (Security Architecture and Engineering). Two-person integrity requires joint participation in the protected act. Two factors presented by one person still involve one custodian."
+  },
+  {
+    "question": "A laboratory sets a lower integrity level on unverified readings. The policy must prohibit a lower-integrity process from writing directly to a higher-integrity record. Which model supplies this rule?",
+    "answers": {
+      "A": "Bell-LaPadula",
+      "B": "Brewer-Nash",
+      "C": "Clark-Wilson",
+      "D": "Strict Biba"
+    },
+    "correctanswer": "D",
+    "reasoning": "CISSP April 2027 objective 3.2 (Security Architecture and Engineering). Strict Biba prohibits writing up to a higher integrity level. Bell-LaPadula uses confidentiality levels instead."
+  },
+  {
+    "question": "Warehouse alarms must work during a directory outage, and remote configuration changes require a verified identity. Which design meets both requirements?",
+    "answers": {
+      "A": "Suspend both local alarms and remote changes until login recovers",
+      "B": "Preserve local alarms and deny unverified remote changes",
+      "C": "Permit remote changes from any previously seen device",
+      "D": "Route alarm decisions through the unavailable directory"
+    },
+    "correctanswer": "B",
+    "reasoning": "CISSP April 2027 objective 3.3 (Security Architecture and Engineering). The safety function needs local operation. Remote configuration still requires a successful identity check."
+  },
+  {
+    "question": "A processing service runs unrelated jobs on the same host. Which capability directly restricts one ordinary process from reading another process’s address space?",
+    "answers": {
+      "A": "Measured boot",
+      "B": "Full-disk encryption",
+      "C": "Hardware key storage",
+      "D": "Memory protection"
+    },
+    "correctanswer": "D",
+    "reasoning": "CISSP April 2027 objective 3.4 (Security Architecture and Engineering). Memory protection separates process address spaces. Disk encryption protects stored data and leaves process isolation to other controls."
+  },
+  {
+    "question": "A greenhouse controller adjusts ventilation autonomously. Its temperature input has been stale for hours. Which requirement addresses the immediate safety concern?",
+    "answers": {
+      "A": "Increase retention of the cloud temperature history",
+      "B": "Require a second dashboard to display the same last reading",
+      "C": "Define local fallback and human override for stale readings",
+      "D": "Schedule a daily summary of missing dashboard updates"
+    },
+    "correctanswer": "C",
+    "reasoning": "CISSP April 2027 objective 3.5 (Security Architecture and Engineering). Autonomous controls need safe behavior when readings lose reliability. Reporting changes alone leave the local control decision unresolved."
+  },
+  {
+    "question": "A software publisher needs customers to verify who issued an update. Which design lets customers check the release while keeping signing authority with the publisher?",
+    "answers": {
+      "A": "Publish a file checksum beside the update without signer evidence",
+      "B": "Give each customer the publisher’s release signing rights",
+      "C": "Publish a trusted verification key and keep signing private",
+      "D": "Encrypt each download with a common customer password"
+    },
+    "correctanswer": "C",
+    "reasoning": "CISSP April 2027 objective 3.6 (Security Architecture and Engineering). A digital signature binds the release to a signing key. Customers also need a trusted association between the verification key and the intended publisher."
+  },
+  {
+    "question": "A finance team receives a suspected deepfake approval recording. Which defensive response best protects the pending payment while staff verify the speaker’s identity?",
+    "answers": {
+      "A": "Hold payment and verify approval through a trusted callback",
+      "B": "Accept the recording because the transfer channel used encryption",
+      "C": "Reissue the meeting certificate and release the payment",
+      "D": "Request a second recording through the disputed account"
+    },
+    "correctanswer": "A",
+    "reasoning": "CISSP April 2027 objective 3.7 (Security Architecture and Engineering). A suspected fabricated voice raises an identity concern. Independent confirmation addresses the disputed approval."
+  },
+  {
+    "question": "Two server rooms have separate cooling units. Both units depend on a single pump in a basement with a history of flooding. Which design issue should the site review flag?",
+    "answers": {
+      "A": "A lack of separation between visitor and staff routes",
+      "B": "Insufficient access logs at the two server rooms",
+      "C": "Inconsistent maintenance schedules for the cooling units",
+      "D": "A common point of failure in the cooling supply"
+    },
+    "correctanswer": "D",
+    "reasoning": "CISSP April 2027 objective 3.8 (Security Architecture and Engineering). Tracing both cooling paths to a shared pump exposes a single event capable of disabling both rooms."
+  },
+  {
+    "question": "A work order authorizes repairs at an intermediate distribution frame (IDF). The same badge also opens the evidence vault. Which change best aligns physical access with the work order?",
+    "answers": {
+      "A": "Limit the badge to the approved route and wiring closet",
+      "B": "Require a second badge scan at the vault using the same rights",
+      "C": "Review vault entries at the end of the maintenance year",
+      "D": "Extend the technician’s access period through project closure"
+    },
+    "correctanswer": "A",
+    "reasoning": "CISSP April 2027 objective 3.9 (Security Architecture and Engineering). The IDF and the vault protect different assets. Wiring service requires access to the authorized work area only."
+  },
+  {
+    "question": "After acceptance, a supplier changes a sensor’s output units. Which action best supports continuous security review of the deployed system?",
+    "answers": {
+      "A": "Retest the conversion against approved operating criteria",
+      "B": "Keep the original acceptance result for every later release",
+      "C": "Review the supplier’s standard warranty for the new version",
+      "D": "Close the change once the download has completed"
+    },
+    "correctanswer": "A",
+    "reasoning": "CISSP April 2027 objective 3.10 (Security Architecture and Engineering). A dependency change affects the assumptions behind the original acceptance test. Retesting verifies ongoing correct behavior."
+  },
+  {
+    "question": "A revised software-defined policy excludes personal tablets from staff conferencing. A test tablet still joins after rollout. Which evidence should the network team compare first?",
+    "answers": {
+      "A": "Approved and active policy revisions plus the decision log",
+      "B": "Published bandwidth target and average link utilization",
+      "C": "Meeting duration and total concurrent participant count",
+      "D": "Route preference and path latency for the conference service"
+    },
+    "correctanswer": "A",
+    "reasoning": "CISSP April 2027 objective 4.1 (Communication and Network Security). Successful transport establishes reachability. The active policy and logged decision show whether the intended admission rule took effect."
+  },
+  {
+    "question": "A facility requires a health check before joining its operational network. Unmanaged laptops must enter a remediation segment. Which component should enforce this placement?",
+    "answers": {
+      "A": "Passive intrusion detection sensor",
+      "B": "Central log aggregation service",
+      "C": "Network access control service",
+      "D": "Wide area routing controller"
+    },
+    "correctanswer": "C",
+    "reasoning": "CISSP April 2027 objective 4.2 (Communication and Network Security). Network access control evaluates a connecting device and assigns restricted access when health requirements fail."
+  },
+  {
+    "question": "A maintenance provider needs one hour of remote access to a single router’s management interface. Which channel design best limits the session to the approved task?",
+    "answers": {
+      "A": "Limit a logged gateway session to one router for one hour",
+      "B": "Provide a standing tunnel to the full management network",
+      "C": "Share a permanent remote support account across contractors",
+      "D": "Permit remote access to every router for the full workday"
+    },
+    "correctanswer": "A",
+    "reasoning": "CISSP April 2027 objective 4.3 (Communication and Network Security). A gateway limits the target and duration while preserving a session record. A broader tunnel exceeds the approved maintenance scope."
+  },
+  {
+    "question": "A contractor needs read access to maintenance reports. A role review shows the same contractor also resets other users’ authenticators. What should the owner change?",
+    "answers": {
+      "A": "Revoke reset rights while preserving access to assigned reports",
+      "B": "Increase the password length for the existing role",
+      "C": "Require another sign-in before each report download",
+      "D": "Extend the role review interval for temporary staff"
+    },
+    "correctanswer": "A",
+    "reasoning": "CISSP April 2027 objective 5.1 (Identity and Access Management). Authenticator resets give control over other identities. Report viewing requires a narrower grant."
+  },
+  {
+    "question": "A portal requires local user verification during passkey sign-in. Which evidence should the relying party evaluate without collecting a user’s fingerprint?",
+    "answers": {
+      "A": "A copy of the enrolled biometric template in the support ticket",
+      "B": "The presence of the employee’s name in a directory search",
+      "C": "A valid response for the relying party with the verification flag set",
+      "D": "A record of successful enrollment for a separate relying party"
+    },
+    "correctanswer": "C",
+    "reasoning": "CISSP April 2027 objective 5.2 (Identity and Access Management). The authenticator performs local verification. The relying party verifies the signed response and its user verification flag."
+  },
+  {
+    "question": "A partner sends an assertion with a valid signature whose only audience is a different application. What should the receiving service do before assigning any local role?",
+    "answers": {
+      "A": "Accept the assertion because the partner signed the message",
+      "B": "Grant the default role until the assertion expires",
+      "C": "Use the partner’s group name to override the audience check",
+      "D": "Reject the assertion because the intended audience differs"
+    },
+    "correctanswer": "D",
+    "reasoning": "CISSP April 2027 objective 5.3 (Identity and Access Management). An intended audience limits where the assertion applies. Trust in the issuer alone leaves this condition unmet."
+  },
+  {
+    "question": "A utility normally defers diagnostics from a device with an overdue check. During a public safety emergency, policy permits supervised viewing after weighing urgency against current device risk. Which approach explains the change?",
+    "answers": {
+      "A": "A fixed maintenance window rule",
+      "B": "Discretionary sharing by a file owner",
+      "C": "Risk-adaptable access control (RAdAC)",
+      "D": "Static role membership alone"
+    },
+    "correctanswer": "C",
+    "reasoning": "CISSP April 2027 objective 5.4 (Identity and Access Management). RAdAC weighs operational need against current security risk. A fixed time rule makes no such comparison."
+  },
+  {
+    "question": "A nightly reporting job still uses an administrator account owned by a departed employee. Which action best supports continued service with least privilege?",
+    "answers": {
+      "A": "Keep the former employee’s administrator account active indefinitely",
+      "B": "Move the job to a shared administrator account used by all operators",
+      "C": "Map dependencies, move the job to an owned least-privilege service account and retire the former login",
+      "D": "Rotate the existing password and leave the permissions unchanged"
+    },
+    "correctanswer": "C",
+    "reasoning": "CISSP April 2027 objective 5.5 (Identity and Access Management). An accountable owner and a task-specific grant reduce unnecessary privileges. A dependency review helps avoid disrupting the scheduled job."
+  },
+  {
+    "question": "A tester signs in as a claims clerk. Which additional evidence verifies authorization separately from authentication?",
+    "answers": {
+      "A": "Two successful sign-ins with different enrolled authenticators",
+      "B": "An assigned claim opens and an unrelated claim stays blocked",
+      "C": "A successful account recovery followed by another sign-in",
+      "D": "A log showing when the identity provider issued the session"
+    },
+    "correctanswer": "B",
+    "reasoning": "CISSP April 2027 objective 5.6 (Identity and Access Management). Authentication establishes identity. An allowed action and an expected denial test the boundaries of the clerk’s permissions."
+  },
+  {
+    "question": "A company tests badge reviews at six offices. Its proposed sample contains only headquarters employees. What should the assessor change before drawing conclusions about all offices?",
+    "answers": {
+      "A": "Include relevant staff groups across the other offices",
+      "B": "Double the number of headquarters employees in the sample",
+      "C": "Review only the teams with the highest headquarters access levels",
+      "D": "Use the headquarters exception rate for every office"
+    },
+    "correctanswer": "A",
+    "reasoning": "CISSP April 2027 objective 6.1 (Security Assessment and Testing). The sample misses five locations. Expanding coverage addresses the gap in the planned assessment."
+  },
+  {
+    "question": "A code reviewer approves a new logging feature. The control requires a record in the central log after each account change. Which test best verifies the deployed behavior?",
+    "answers": {
+      "A": "Confirm a reviewer approved the source change before release",
+      "B": "Trace a test change on the deployed build to its central log entry",
+      "C": "Check approval of the monitoring configuration in version control",
+      "D": "Count the developers who completed secure coding training"
+    },
+    "correctanswer": "B",
+    "reasoning": "CISSP April 2027 objective 6.2 (Security Assessment and Testing). A deployed event and matching log entry demonstrate delivery. Review approval establishes a separate development control."
+  },
+  {
+    "question": "A monitoring exercise expects eight alerts. Six appear in the console, and two lack event delivery records. Which data should the reviewer collect before calculating the detector’s miss rate?",
+    "answers": {
+      "A": "Historical response times for confirmed alerts",
+      "B": "Event delivery records for the two unresolved cases",
+      "C": "The monitoring team’s approved detection threshold",
+      "D": "The planned start time for each exercise event"
+    },
+    "correctanswer": "B",
+    "reasoning": "CISSP April 2027 objective 6.3 (Security Assessment and Testing). Delivery records distinguish missing input from missed detection. Count the two outcomes as unresolved until those records arrive."
+  },
+  {
+    "question": "An assessment identifies a supplier issue involving restricted business records. Which reporting approach follows responsible disclosure while protecting the records?",
+    "answers": {
+      "A": "Attach the complete records to a shared industry notice",
+      "B": "Defer required notifications until the supplier finishes repairs",
+      "C": "Share minimal evidence privately and track acknowledgment",
+      "D": "Post the full assessment in a public support forum"
+    },
+    "correctanswer": "C",
+    "reasoning": "CISSP April 2027 objective 6.4 (Security Assessment and Testing). Private reporting limits unnecessary exposure. Acknowledgment and follow-up support remediation while legal deadlines follow their own schedule."
+  },
+  {
+    "question": "A control operator submits a screenshot after correcting an audit exception. Which action provides independent assurance before the auditor closes the finding?",
+    "answers": {
+      "A": "Have an independent reviewer check the fix against the criterion",
+      "B": "Have the operator approve closure of the operator’s own finding",
+      "C": "Close the finding when the repair ticket receives an owner",
+      "D": "Treat the scheduled completion date as proof of correction"
+    },
+    "correctanswer": "A",
+    "reasoning": "CISSP April 2027 objective 6.5 (Security Assessment and Testing). An independent reviewer checks whether the evidence satisfies the original requirement. A repair assignment documents intent."
+  },
+  {
+    "question": "A mobile audit record shows a file transfer at 14:10 and a workstation record shows 13:10. What should the investigator document before deciding whether both records describe the same transfer?",
+    "answers": {
+      "A": "Original timestamps, time zones, clock offsets and event identifiers",
+      "B": "The earlier timestamp as the sole authoritative event time",
+      "C": "A single corrected timestamp in place of both source values",
+      "D": "The account owner as the actor based on the one-hour difference"
+    },
+    "correctanswer": "A",
+    "reasoning": "CISSP April 2027 objective 7.1 (Security Operations). Time zones and clock offsets affect comparisons. Preserve the originals and correlate independent identifiers before drawing conclusions."
+  },
+  {
+    "question": "An alert reached a monitoring queue, but nobody owns the case. Which security orchestration, automation and response (SOAR) action best addresses the gap?",
+    "answers": {
+      "A": "Extend raw event retention by another month",
+      "B": "Open a linked case with an owner and deadline",
+      "C": "Increase the alert severity on the monitoring dashboard",
+      "D": "Add the source device to the asset inventory"
+    },
+    "correctanswer": "B",
+    "reasoning": "CISSP April 2027 objective 7.2 (Security Operations). A linked workflow records ownership, acknowledgment and escalation. A severity change alone leaves the case unassigned."
+  },
+  {
+    "question": "New virtual machines match the approved build at deployment. A month later, several settings differ without approved changes. Which practice would detect future drift most directly?",
+    "answers": {
+      "A": "Automate comparisons with the approved baseline",
+      "B": "Review only the deployment log for each new virtual machine",
+      "C": "Keep a single copy of each original deployment request",
+      "D": "Reconcile machine counts with the provisioning inventory"
+    },
+    "correctanswer": "A",
+    "reasoning": "CISSP April 2027 objective 7.3 (Security Operations). A baseline gives the expected settings. Repeated comparisons reveal deviations after provisioning."
+  },
+  {
+    "question": "A manager wants protection against an approval service outage accidentally permitting exports. Which design best demonstrates defense in depth?",
+    "answers": {
+      "A": "Display the approval status on two screens from the same service",
+      "B": "Send two copies of each approval request to the same queue",
+      "C": "Run the same approval check twice against the same faulty decision",
+      "D": "Limit export rights independently and monitor outbound transfers"
+    },
+    "correctanswer": "D",
+    "reasoning": "CISSP April 2027 objective 7.4 (Security Operations). Independent access and monitoring controls retain value when the approval service fails. Reusing the same decision repeats the same failure."
+  },
+  {
+    "question": "A team encrypts case records during transfer and storage. Analysts still expose readable records through a shared review workspace. Which control addresses the remaining data state?",
+    "answers": {
+      "A": "Restrict the active workspace to authorized analysts",
+      "B": "Extend archive encryption to another backup location",
+      "C": "Require encrypted transport for the next transfer",
+      "D": "Shorten the retention period for expired backup media"
+    },
+    "correctanswer": "A",
+    "reasoning": "CISSP April 2027 objective 7.5 (Security Operations). Analysts handle readable data in use. Workspace restrictions protect this stage of handling."
+  },
+  {
+    "question": "A hospital restores its scheduling service from a clean copy. The configuration error behind the outage still exists in the standard build. Which incident activity addresses this remaining issue?",
+    "answers": {
+      "A": "Detection of the original scheduling outage",
+      "B": "Remediation of the underlying configuration error",
+      "C": "Initial reporting of the incident to leadership",
+      "D": "Recovery of service from the clean copy"
+    },
+    "correctanswer": "B",
+    "reasoning": "CISSP April 2027 objective 7.6 (Security Operations). Remediation corrects the root cause. Recovery has already returned the service to operation."
+  },
+  {
+    "question": "An investigator needs to connect workstation activity with related identity events across several monitored services. Which capability most directly combines those sources for detection and response?",
+    "answers": {
+      "A": "Endpoint detection and response limited to one workstation",
+      "B": "Extended detection and response (XDR) with the relevant feeds",
+      "C": "A network traffic scrubbing service for availability incidents",
+      "D": "A local application allowlist for the workstation"
+    },
+    "correctanswer": "B",
+    "reasoning": "CISSP April 2027 objective 7.7 (Security Operations). XDR correlates signals across connected sources. The investigator still needs to confirm which feeds supplied records."
+  },
+  {
+    "question": "A vendor issues an urgent fix for several product builds. Which evidence should a service owner use to prioritize work across the fleet?",
+    "answers": {
+      "A": "Time since deployment and the original support tier",
+      "B": "Version release date and number of product users",
+      "C": "Vendor severity rating without service context",
+      "D": "Affected version, exposure and business impact"
+    },
+    "correctanswer": "D",
+    "reasoning": "CISSP April 2027 objective 7.8 (Security Operations). Affected versions establish applicability. Exposure and business impact guide the order of work."
+  },
+  {
+    "question": "A service needs an emergency patch during a change freeze. Which record best supports accountable change control under an approved emergency procedure?",
+    "answers": {
+      "A": "A vendor bulletin and a list of products sold by the vendor",
+      "B": "Emergency approval, prior state, rollback plan and test results",
+      "C": "A successful download receipt and the date of the next freeze",
+      "D": "An informal chat message announcing the maintenance window"
+    },
+    "correctanswer": "B",
+    "reasoning": "CISSP April 2027 objective 7.9 (Security Operations). An emergency path preserves decision authority, recovery options and evidence of the outcome. A vendor bulletin alone grants no change authority."
+  },
+  {
+    "question": "A storage provider encrypts backups. The recovery policy also requires a copy protected against alteration or deletion for 30 days. Which evidence addresses the second requirement?",
+    "answers": {
+      "A": "A report showing encryption of each stored backup",
+      "B": "A record of encrypted transfers to the backup site",
+      "C": "A list of staff authorized to obtain decryption keys",
+      "D": "Confirmed 30-day immutability for the backup copy"
+    },
+    "correctanswer": "D",
+    "reasoning": "CISSP April 2027 objective 7.10 (Security Operations). Immutability restricts alteration and deletion during the retention period. Encryption protects confidentiality."
+  },
+  {
+    "question": "During 600 operating hours a service fails three times. Resolution takes 20, 40 and 90 minutes. Which pair belongs in the recovery report?",
+    "answers": {
+      "A": "200 hours mean time between failures and 90 minutes mean time to resolve",
+      "B": "600 hours mean time between failures and 50 minutes mean time to resolve",
+      "C": "600 hours mean time between failures and 150 minutes mean time to resolve",
+      "D": "200 hours mean time between failures and 50 minutes mean time to resolve"
+    },
+    "correctanswer": "D",
+    "reasoning": "CISSP April 2027 objective 7.11 (Security Operations). Divide 600 operating hours by three failures and 150 resolution minutes by three incidents. The 90-minute case is the longest individual resolution."
+  },
+  {
+    "question": "During a recovery exercise, the primary messaging service becomes unavailable. Which result best demonstrates the alternate channel reached the intended responders?",
+    "answers": {
+      "A": "A copy of the message template approved before the exercise",
+      "B": "A list of alternate messaging vendors under contract",
+      "C": "The exercise coordinator’s scheduled message delivery time",
+      "D": "Timestamped acknowledgments from named responders matched to the roster"
+    },
+    "correctanswer": "D",
+    "reasoning": "CISSP April 2027 objective 7.12 (Security Operations). Acknowledgments show who received the message and when. A schedule or template documents preparation only."
+  },
+  {
+    "question": "An order system passes its restore test. During the outage, staff accept orders on paper. Which additional exercise best tests continuity of the business process?",
+    "answers": {
+      "A": "Repeat the database restore with the same backup media",
+      "B": "Measure how fast the server completes its startup checks",
+      "C": "Reconcile mock paper orders with the restored order system",
+      "D": "Verify the replacement server has the planned memory capacity"
+    },
+    "correctanswer": "C",
+    "reasoning": "CISSP April 2027 objective 7.13 (Security Operations). Continuity includes work during disruption and reconciliation afterward. Technical recovery alone leaves manual orders untested."
+  },
+  {
+    "question": "A visitor passes a staffed gate and then enters a restricted records room without further checks. Which improvement addresses the missing physical security layer?",
+    "answers": {
+      "A": "Add a second guard to the property gate",
+      "B": "Increase lighting along the outer boundary",
+      "C": "Extend camera coverage across the parking area",
+      "D": "Check room permissions at the inner door"
+    },
+    "correctanswer": "D",
+    "reasoning": "CISSP April 2027 objective 7.14 (Security Operations). The gate controls perimeter entry. A separate internal access check protects the restricted room."
+  },
+  {
+    "question": "A traveling employee needs a discreet way to request help while someone watches the employee’s phone. Which preparation best supports a duress response?",
+    "answers": {
+      "A": "Publish the employee’s travel schedule for all staff",
+      "B": "Agree on a discreet signal and assign a trained responder",
+      "C": "Schedule a routine expense review after the trip",
+      "D": "Require a detailed spoken incident report before helping"
+    },
+    "correctanswer": "B",
+    "reasoning": "CISSP April 2027 objective 7.15 (Security Operations). A discreet signal gives the traveler a way to request assistance under observation. A named responder knows which action to take."
+  },
+  {
+    "question": "A release candidate has a current software bill of materials (SBOM). A customer also requests evidence of Secure Software Development Framework (SSDF) practices. Which record best fills the gap?",
+    "answers": {
+      "A": "A second copy of the component inventory in another format",
+      "B": "Design review, security test and approval records linked to the release",
+      "C": "The total number of libraries declared in the component inventory",
+      "D": "The licensing terms for each component in the current inventory"
+    },
+    "correctanswer": "B",
+    "reasoning": "CISSP April 2027 objective 8.1 (Software Development Security). An SBOM describes components. Records of reviews, tests and approvals show which secure development practices the team followed."
+  },
+  {
+    "question": "A developer claims an object-oriented module meets a memory safety requirement because the module uses classes. What should the reviewer check?",
+    "answers": {
+      "A": "The number of classes with private member variables",
+      "B": "Whether the project uses a shared naming convention for objects",
+      "C": "Bounds and lifetime guarantees across all components",
+      "D": "How many developers approved the class diagram"
+    },
+    "correctanswer": "C",
+    "reasoning": "CISSP April 2027 objective 8.2 (Software Development Security). Classes organize state and behavior. Memory safety depends on valid access bounds and lifetimes throughout the running software."
+  },
+  {
+    "question": "A change record names an approved build, but the deployment log lists a different artifact. What should the assessor request before relying on the security test results?",
+    "answers": {
+      "A": "Confirmation of the development team’s release date",
+      "B": "Evidence of approval for a previous production release",
+      "C": "Proof of successful installation on a staging server",
+      "D": "Evidence linking the tested build to the deployed artifact"
+    },
+    "correctanswer": "D",
+    "reasoning": "CISSP April 2027 objective 8.3 (Software Development Security). Assurance depends on tracing results to the software in operation. A build mismatch leaves the applicability of the tests unresolved."
+  },
+  {
+    "question": "A vendor patches the runtime for a function as a service (FaaS) offering. A buyer still needs evidence about known issues in bundled open-source libraries. Which record best supports the review?",
+    "answers": {
+      "A": "The provider’s signed maintenance schedule for the shared runtime",
+      "B": "A summary of service availability across the provider’s regions",
+      "C": "A list of staff authorized to change the function’s event trigger",
+      "D": "Software composition analysis for the deployed package versions"
+    },
+    "correctanswer": "D",
+    "reasoning": "CISSP April 2027 objective 8.4 (Software Development Security). Software composition analysis evaluates dependencies. Runtime maintenance addresses a different layer of the service."
+  },
+  {
+    "question": "A clinic adds a background job for downloading patient invoices. The interactive page already checks invoice ownership. Which coding rule should govern the new job?",
+    "answers": {
+      "A": "Check ownership only when the user opens the interactive page",
+      "B": "Enforce authorization for each requested invoice and download",
+      "C": "Grant access to every invoice after a successful sign-in",
+      "D": "Record the invoice identifier and review access after delivery"
+    },
+    "correctanswer": "B",
+    "reasoning": "CISSP April 2027 objective 8.5 (Software Development Security). Every path to a record needs an authorization decision. A check on the interactive page leaves background delivery outside the rule."
+  }
+]

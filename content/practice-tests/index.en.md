@@ -47,6 +47,7 @@ The CySA+ practice bank follows legacy CS0-003. For CS0-004 V4 instruction and t
 | ISC2 Certification Practice Tests            | Description                       |
 |----------------------------------------------|------------------------|
 | [ISC2 CISSP April 2024 Objective Review](/cissp-april-2024-practice-test/) | One scenario for each of the 62 numbered objectives in the April 2024 outline. |
+| [ISC2 CISSP April 2027 Objective Review](/cissp-april-2027-practice-test/) | One scenario for each of the 62 numbered objectives in the outline effective April 15, 2027. |
 | [ISC2's CISSP - Practice Test](/cissp-practice-test)           |  Practice test for ISC2's CISSP certification. |
 
 | Other                                        |  Description                      |
@@ -82,6 +83,7 @@ The CySA+ practice bank follows legacy CS0-003. For CS0-004 V4 instruction and t
 
 ## ISC2 Certification Practice Tests
 ### [ISC2 CISSP April 2024 Objective Review](/cissp-april-2024-practice-test/)
+### [ISC2 CISSP April 2027 Objective Review](/cissp-april-2027-practice-test/)
 ### [ISC2's CISSP - Practice Test](/cissp-practice-test)
 
 ## Other
