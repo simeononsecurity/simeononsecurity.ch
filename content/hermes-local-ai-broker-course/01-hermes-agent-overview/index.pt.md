@@ -150,7 +150,7 @@ Workers conduzem o quadro por um **conjunto de ferramentas `kanban_*`** dedicado
 | **Entrega em plataforma de chat** | Bot de mensagens do Hermes | O gateway roteia Telegram, Discord ou Slack |
 | **Credenciais separadas por papel** | Perfis do Hermes | Cada lar tem seu próprio `.env` e trilha de auditoria |
 
-*Para uma visão centrada no modelo do software em torno de uma chamada de modelo, veja o guia complementar sobre harnesses de agente em [Próximos passos](#next-steps).* A regra curta: recorra ao Hermes quando estado, agenda, isolamento ou coordenação duram mais que uma sessão. Mantenha um agente CLI por projeto para tarefas limitadas dentro do repositório.
+*Para uma visão centrada no modelo do software em torno de uma chamada de modelo, veja o guia complementar sobre harnesses de agente em [Próximos passos](#próximos-passos).* A regra curta: recorra ao Hermes quando estado, agenda, isolamento ou coordenação duram mais que uma sessão. Mantenha um agente CLI por projeto para tarefas limitadas dentro do repositório.
 
 ## Onde os modelos locais se encaixam
 

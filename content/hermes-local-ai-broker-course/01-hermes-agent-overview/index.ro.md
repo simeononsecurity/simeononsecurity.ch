@@ -150,7 +150,7 @@ Workerii conduc board-ul printr-un **set de instrumente `kanban_*`** dedicat, nu
 | **Livrare pe platforme de chat** | Bot de mesagerie Hermes | Gateway-ul rutează Telegram, Discord sau Slack |
 | **Credențiale separate per rol** | Profiluri Hermes | Fiecare home are propriul `.env` și propria pistă de audit |
 
-*Pentru o perspectivă centrată pe model asupra software-ului din jurul unui apel de model, consultați ghidul companion despre harness-uri de agenți din [Pașii următori](#next-steps).* Regula scurtă: alegeți Hermes când starea, programarea, izolarea sau coordonarea depășesc o singură sesiune. Păstrați un agent CLI per proiect pentru sarcini delimitate, în interiorul depozitului.
+*Pentru o perspectivă centrată pe model asupra software-ului din jurul unui apel de model, consultați ghidul companion despre harness-uri de agenți din [Pașii următori](#pașii-următori).* Regula scurtă: alegeți Hermes când starea, programarea, izolarea sau coordonarea depășesc o singură sesiune. Păstrați un agent CLI per proiect pentru sarcini delimitate, în interiorul depozitului.
 
 ## Unde se potrivesc modelele locale
 

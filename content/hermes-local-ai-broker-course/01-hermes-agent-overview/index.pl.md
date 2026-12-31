@@ -150,7 +150,7 @@ Pracownicy sterują tablicą przez dedykowany **zestaw narzędzi `kanban_*`**, a
 | **Dostarczanie przez platformy czatu** | Bot komunikatora Hermes | Brama kieruje Telegram, Discord lub Slack |
 | **Osobne poświadczenia na rolę** | Profile Hermes | Każdy dom ma własny `.env` i ścieżkę audytu |
 
-*Aby poznać widok oprogramowania wokół wywołania modelu od strony modelu, zobacz towarzyszący przewodnik po środowiskach agentowych w [Następnych krokach](#next-steps).* Krótka zasada: sięgaj po Hermes, gdy stan, harmonogram, izolacja lub koordynacja trwają dłużej niż jedna sesja. Zachowaj agenta CLI dla pojedynczego projektu do ograniczonych zadań w repozytorium.
+*Aby poznać widok oprogramowania wokół wywołania modelu od strony modelu, zobacz towarzyszący przewodnik po środowiskach agentowych w [Następnych krokach](#następne-kroki).* Krótka zasada: sięgaj po Hermes, gdy stan, harmonogram, izolacja lub koordynacja trwają dłużej niż jedna sesja. Zachowaj agenta CLI dla pojedynczego projektu do ograniczonych zadań w repozytorium.
 
 ## Gdzie pasują modele lokalne
 

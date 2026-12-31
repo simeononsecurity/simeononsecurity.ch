@@ -150,7 +150,7 @@ Los trabajadores dirigen el tablero mediante un **conjunto de herramientas `kanb
 | **Entrega en plataformas de chat** | Bot de mensajería de Hermes | La pasarela enruta Telegram, Discord o Slack |
 | **Credenciales separadas por rol** | Perfiles de Hermes | Cada hogar tiene su propio `.env` y rastro de auditoría |
 
-*Para una visión centrada en el modelo del software que rodea a una llamada al modelo, consulta la guía complementaria sobre arneses de agentes en [Próximos pasos](#next-steps).* La regla breve: recurre a Hermes cuando el estado, el horario, el aislamiento o la coordinación duran más que una sola sesión. Mantén un agente CLI por proyecto para tareas acotadas dentro del repositorio.
+*Para una visión centrada en el modelo del software que rodea a una llamada al modelo, consulta la guía complementaria sobre arneses de agentes en [Próximos pasos](#próximos-pasos).* La regla breve: recurre a Hermes cuando el estado, el horario, el aislamiento o la coordinación duran más que una sola sesión. Mantén un agente CLI por proyecto para tareas acotadas dentro del repositorio.
 
 ## Dónde encajan los modelos locales
 
