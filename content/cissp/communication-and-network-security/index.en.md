@@ -1,7 +1,7 @@
 ---
 title: "ISC2 CISSP: Communication and Network Security"
 date: 2025-01-01
-lastmod: 2026-12-30
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Master Communication and Network Security for the ISC2 CISSP exam. Learn secure network architecture, segmentation, wireless and cellular networks, modern network concepts, and secure channels."
@@ -14,7 +14,7 @@ coverCaption: "Master Communication and Network Security for the CISSP Exam"
 
 [Click Here to Return To the ISC2 CISSP Course Page](/cissp-start/)
 
-**Communication and Network Security** is **13%** of the **ISC2 CISSP** exam. This module covers how you design networks that resist attack and move data through channels nobody else can read. *Apply security principles to networking rather than memorizing vendor commands, since the CISSP tests concepts, not configuration syntax.*
+**Communication and Network Security** is **13%** in the April 2024 CISSP outline and **12.8%** in the April 2027 outline. This module covers how you design networks that resist attack and move data through channels nobody else can read. *Apply security principles to networking rather than memorizing vendor commands, since the CISSP tests concepts, not configuration syntax.*
 
 Networks carry every byte your organization values. A flat, trusting network lets one compromised host reach everything. A segmented, encrypted, monitored network contains the damage. This domain teaches you to design the second kind.
 

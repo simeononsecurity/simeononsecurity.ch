@@ -1,7 +1,7 @@
 ---
 title: "ISC2 CISSP: Security Assessment and Testing"
 date: 2025-01-01
-lastmod: 2026-12-30
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Master Security Assessment and Testing for the ISC2 CISSP exam. Learn assessment strategies, security control testing, collecting process data, and conducting security audits."
@@ -14,7 +14,7 @@ coverCaption: "Master Security Assessment and Testing for the CISSP Exam"
 
 [Click Here to Return To the ISC2 CISSP Course Page](/cissp-start/)
 
-**Security Assessment and Testing** is **12%** of the **ISC2 CISSP** exam. This module covers how you prove your controls work rather than assuming they do. *Testing without acting on the results provides no real assurance, so the exam stresses reporting and remediation as much as the tests themselves.*
+**Security Assessment and Testing** is **12%** in the April 2024 CISSP outline and **11.2%** in the April 2027 outline. This module covers how you prove your controls work rather than assuming they do. *Testing without acting on the results provides no real assurance, so the exam stresses reporting and remediation as much as the tests themselves.*
 
 A control you never test is a control you only hope works. Assessment and testing close the gap between policy on paper and security in practice. You design the strategy, run the tests, gather the data, and report findings that drive real fixes.
 

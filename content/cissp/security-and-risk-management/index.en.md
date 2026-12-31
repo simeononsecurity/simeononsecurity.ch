@@ -1,10 +1,10 @@
 ---
-title: "ISC2 CISSP: Security and Risk Management"
+title: "ISC2 CISSP: Security Governance and Risk Management"
 date: 2025-01-01
-lastmod: 2026-12-30
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Master Security and Risk Management for the ISC2 CISSP exam. Learn professional ethics, security concepts, governance, compliance, risk management, supply chain risk, and awareness."
+description: "Study CISSP ethics, governance, and risk. Review supplier access and AI-assisted decisions for the April 2027 outline."
 genre: ["ISC2 CISSP Course", "Security Management", "Risk Management", "Security Governance", "Compliance", "ISC2 Certification", "Information Security", "Supply Chain Risk", "Security Policy", "Cybersecurity"]
 tags: ["ISC2 CISSP", "CISSP", "security and risk management", "professional ethics", "CIA triad", "governance", "risk management", "BIA", "SCRM", "security awareness", "compliance", "NIST"]
 cover: "/img/cover/isc2-cissp-security-risk-management-illustration.webp"
@@ -14,7 +14,7 @@ coverCaption: "Master Security and Risk Management for the CISSP Exam"
 
 [Click Here to Return To the ISC2 CISSP Course Page](/cissp-start/)
 
-**Security and Risk Management** is **16%** of the **ISC2 CISSP** exam, the single largest domain. This module covers the managerial foundation of the whole certification: ethics, core security concepts, governance, compliance, and risk. *The CISSP thinks like a manager, not a technician. When two answers seem right, pick the one that protects the organization and follows policy.*
+**Security Governance and Risk Management** is **13.6%** in the April 2027 outline. The April 2024 outline names this domain **Security and Risk Management** and assigns **16%**. This module covers the managerial foundation of the whole certification: ethics, core security concepts, governance, compliance, and risk. *The CISSP thinks like a manager, not a technician. When two answers seem right, pick the one that protects the organization and follows policy.*
 
 **Exam date.** The 16% weight above follows the April 15, 2024 outline. The outline effective April 15, 2027 names this domain **Security Governance and Risk Management** and assigns **13.6%**, tied with Identity and Access Management.
 
@@ -169,6 +169,8 @@ A supplier plans to move payroll processing abroad. Ask the governance committee
 - **Governance and reputation (1.3 and 1.11).** Wrongful accusations by a supplier put employee trust in your organization at risk. Before renewal, ask for evidence of corrected decisions. Assign a committee member to review unresolved appeals each quarter.
 - **Contractor access (1.8).** A service-level agreement (SLA) requires removal within one hour of the sponsor’s notice. Compare the notice time with the time access ended. A ticket acknowledgment alone proves only receipt.
 - **Training (1.12).** Ask payroll staff and worker representatives where reporting stalled. Revise the exercise and compare the proportion of disputed cases routed to a reviewer on time before and after the change.
+
+**Review the supplier’s access deadline (1.8 and 1.11).** The sponsor sends a removal notice at 14:05. The supplier acknowledges the ticket at 14:12 and the access log shows revocation at 15:19. The one-hour deadline was 15:05. Record the 14-minute breach against the supplier SLA. Ask the access owner to confirm that existing sessions ended and that a subsequent request was denied. Bring the missed deadline and the proposed corrective action to the governance committee.
 
 ### Check which obligations apply (1.4, 1.5 and 1.9)
 

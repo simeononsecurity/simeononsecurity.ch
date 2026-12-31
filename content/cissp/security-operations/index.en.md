@@ -1,7 +1,7 @@
 ---
 title: "ISC2 CISSP: Security Operations"
 date: 2025-01-01
-lastmod: 2026-12-30
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Master Security Operations for the ISC2 CISSP exam. Learn investigations, logging and monitoring, configuration management, incident management, recovery, disaster recovery, and physical security."
@@ -14,7 +14,7 @@ coverCaption: "Master Security Operations for the CISSP Exam"
 
 [Click Here to Return To the ISC2 CISSP Course Page](/cissp-start/)
 
-**Security Operations** is **13%** of the **ISC2 CISSP** exam. This module covers the daily work of running security: monitoring systems, handling incidents, recovering from disaster, and keeping the business running. *This is the operational heart of the security program, where policy meets practice.*
+**Security Operations** is **13%** in the April 2024 CISSP outline and **12.8%** in the April 2027 outline. This module covers the daily work of running security: monitoring systems, handling incidents, recovering from disaster, and keeping the business running. *This is the operational heart of the security program, where policy meets practice.*
 
 The **13%** weight follows the April 2024 outline. For exams starting April 15, 2027, use **12.8%** and the [updated CISSP study guide](/cissp-start/#prepare-for-the-april-2027-cissp-outline).
 

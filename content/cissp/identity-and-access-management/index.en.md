@@ -1,7 +1,7 @@
 ---
 title: "ISC2 CISSP: Identity and Access Management (IAM)"
 date: 2025-01-01
-lastmod: 2026-12-30
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Master Identity and Access Management for the ISC2 CISSP exam. Learn physical and logical access control, authentication strategy, federation, authorization models, and the identity lifecycle."
@@ -14,7 +14,7 @@ coverCaption: "Master Identity and Access Management for the CISSP Exam"
 
 [Click Here to Return To the ISC2 CISSP Course Page](/cissp-start/)
 
-**Identity and Access Management** is **13%** of the **ISC2 CISSP** exam. This module covers how you prove who someone is and control what they can reach across the full identity lifecycle. *Access control models are a frequent exam topic, so know each one's differences and who sets the permissions.*
+**Identity and Access Management** is **13%** in the April 2024 CISSP outline and **13.6%** in the April 2027 outline. This module covers how you prove who someone is and control what they can reach across the full identity lifecycle. *Access control models are a frequent exam topic, so know each one's differences and who sets the permissions.*
 
 **Exam date.** The 13% weight above follows the April 15, 2024 outline. The outline effective April 15, 2027 assigns **13.6%** to this domain.
 

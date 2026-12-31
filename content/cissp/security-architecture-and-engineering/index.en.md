@@ -1,7 +1,7 @@
 ---
 title: "ISC2 CISSP: Security Architecture and Engineering"
 date: 2025-01-01
-lastmod: 2026-12-30
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Master Security Architecture and Engineering for the ISC2 CISSP exam. Learn secure design principles, security models, cryptographic solutions, cryptanalytic attacks, and physical security."
@@ -14,7 +14,7 @@ coverCaption: "Master Security Architecture and Engineering for the CISSP Exam"
 
 [Click Here to Return To the ISC2 CISSP Course Page](/cissp-start/)
 
-**Security Architecture and Engineering** is **13%** of the **ISC2 CISSP** exam. This module covers how you design systems that stay secure by default, the formal models that prove a design works, and the cryptography that protects data everywhere. *Cryptography questions appear across the whole exam, so build a solid mental model here and the rest of the test gets easier.*
+**Security Architecture and Engineering** is **13%** in the April 2024 CISSP outline and **12.8%** in the April 2027 outline. This module covers how you design systems that stay secure by default, the formal models that prove a design works, and the cryptography that protects data everywhere. *Cryptography questions appear across the whole exam, so build a solid mental model here and the rest of the test gets easier.*
 
 A secure system is engineered, not bolted on. You decide the trust boundaries, the controls, and the failure behavior before the first line of code or the first server rack. This domain rewards understanding why a control exists more than memorizing the control itself.
 

@@ -1,7 +1,7 @@
 ---
 title: "ISC2 CISSP: Asset Security"
 date: 2025-01-01
-lastmod: 2026-12-30
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Master Asset Security for the ISC2 CISSP exam. Learn information classification, data roles, the data lifecycle, asset retention, data security controls, and data protection methods."
@@ -14,7 +14,7 @@ coverCaption: "Master Asset Security for the CISSP Exam"
 
 [Click Here to Return To the ISC2 CISSP Course Page](/cissp-start/)
 
-**Asset Security** is **10%** of the **ISC2 CISSP** exam. This module covers how you classify, handle, and protect information and assets across their full lifecycle. *You cannot protect what you have not classified. Classification drives every control that follows.*
+**Asset Security** is **10%** in the April 2024 CISSP outline and **12%** in the April 2027 outline. This module covers how you classify, handle, and protect information and assets across their full lifecycle. *You cannot protect what you have not classified. Classification drives every control that follows.*
 
 **Exam date.** The 10% weight above follows the April 15, 2024 outline. The outline effective April 15, 2027 assigns **12%** to this domain.
 

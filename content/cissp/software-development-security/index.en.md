@@ -1,7 +1,7 @@
 ---
 title: "ISC2 CISSP: Software Development Security"
 date: 2025-01-01
-lastmod: 2026-12-30
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Master Software Development Security for the ISC2 CISSP exam. Learn the secure SDLC, maturity models, security controls in development, assessing software security, and secure coding standards."
@@ -14,7 +14,7 @@ coverCaption: "Master Software Development Security for the CISSP Exam"
 
 [Click Here to Return To the ISC2 CISSP Course Page](/cissp-start/)
 
-**Software Development Security** is **10%** of the **ISC2 CISSP** exam. This module covers building security into software and judging the safety of code you buy or borrow. *Security is cheapest when designed into the development process from the start, so the exam rewards "shift left" thinking.*
+**Software Development Security** is **10%** in the April 2024 CISSP outline and **11.2%** in the April 2027 outline. This module covers building security into software and judging the safety of code you buy or borrow. *Security is cheapest when designed into the development process from the start, so the exam rewards "shift left" thinking.*
 
 The **10%** weight follows the April 2024 outline. For exams starting April 15, 2027, use **11.2%** and the [updated CISSP study guide](/cissp-start/#prepare-for-the-april-2027-cissp-outline).
 
