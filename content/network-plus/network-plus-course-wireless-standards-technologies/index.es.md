@@ -130,3 +130,40 @@ Un **AP autónomo** conserva su configuración. Un **AP ligero** recibe polític
 
 - [Federal Communications Commission (FCC)](https://www.fcc.gov/)
 - [WiFi Alliance](https://www.wi-fi.org/)
+
+## Siguientes pasos
+
+Continúa con [Tecnologías celulares y comunicación inalámbrica (en inglés)](https://simeononsecurity.com/network-plus/network-plus-course-cellular-technologies-wireless-communication/) o vuelve al [curso Network+](/network-plus-start/).
+
+## Laboratorio progresivo, punto de control 09: estándares inalámbricos
+
+Amplía la [topología compartida del curso](/network-plus-start/#laboratorio-progresivo-n10-009) en una copia aislada del simulador. Guarda el estado inicial con el nombre `09-before`.
+
+Objetivo y tareas. Coloca AP1 y un segundo AP propuesto en un plano. Anota SSID, BSSID, banda, canal, ancho, seguridad, antena y tipo de cliente. Analiza seis muestras de RSSI, ruido y SNR. Explica 802.11h, la orientación de banda, la itinerancia y la diferencia entre AP autónomos y ligeros. Distingue la tasa PHY del rendimiento medido.
+
+### Evidencia esperada
+
+Guarda salidas de comandos, datos de paquetes, contadores, diagramas o registros que demuestren cada resultado. Compara los resultados observados con la topología y el plan de direcciones. Explica cada discrepancia antes de hacer cambios.
+
+### Introducir un fallo y recuperarse
+
+Pon los dos AP en el mismo canal ancho. Registra el riesgo de contención, revisa el plan y guarda el plano corregido.
+
+### Entrega y criterio de aprobación
+
+Entrega `09-wireless-channel-plan.md` con el objetivo, los nodos afectados, el riesgo, la reversión, las pruebas del estado inicial, el fallo, la recuperación y la limpieza.
+
+Aprobado. El plan vincula ancho de canal, solapamiento, señal, ruido, antena, itinerancia y seguridad con los datos medidos.
+
+[Punto de control anterior](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/) | [Punto de control siguiente](/network-plus/network-plus-course-wireless-security-iot-access/)
+
+### Recorrido reproducible y ejemplo completado
+
+Packet Tracer documenta la asociación. Para analizar radiofrecuencia, usa las muestras suministradas del plano: `Lobby -55/-92/37 dB, Office -62/-91/29 dB, Conference -67/-90/23 dB, Storage -74/-89/15 dB, Hall -59/-92/33 dB, Exterior -78/-88/10 dB`. Cada grupo contiene RSSI, ruido y SNR. Selecciona canales y anchos a partir de los datos pertinentes. Marca las muestras como suministradas.
+
+¿Qué canal conviene? Las seis muestras describen la recepción. Usa un estudio de espectro y el inventario de AP para conocer la ocupación y los canales vecinos. En otro plano ficticio hay cuatro AP cercanos y cuatro canales contiguos permitidos de 20 MHz dentro de un bloque de 80 MHz. Si cada AP usa el bloque entero, todos reutilizan el mismo canal. Empieza con un canal de 20 MHz por AP y compara el rendimiento, las retransmisiones y el tiempo de uso del medio durante la hora de mayor carga. [Guía de Cisco Meraki para redes Wi-Fi de alta densidad](https://documentation.meraki.com/Platform_Management/Dashboard_Administration/Design_and_Configure/Architectures_and_Best_Practices/Cisco_Meraki_Best_Practice_Design/High_Density_Wi-Fi_Deployments)
+
+### Referencias principales
+
+- [Objetivos del examen CompTIA Network+ N10-009](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [Norma IEEE 802.11](https://standards.ieee.org/ieee/802.11/10548/)

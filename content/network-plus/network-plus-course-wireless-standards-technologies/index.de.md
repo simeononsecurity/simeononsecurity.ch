@@ -130,3 +130,40 @@ Ein **autonomer AP** speichert seine Konfiguration selbst. Ein **zentral gesteue
 
 - [Federal Communications Commission (FCC)](https://www.fcc.gov/)
 - [WiFi Alliance](https://www.wi-fi.org/)
+
+## Nächste Schritte
+
+Lies [Mobilfunktechniken und drahtlose Kommunikation (auf Englisch)](https://simeononsecurity.com/network-plus/network-plus-course-cellular-technologies-wireless-communication/) oder kehre zum [Network+-Kurs](/network-plus-start/) zurück.
+
+## Aufbauendes Labor, Station 09: WLAN-Standards
+
+Erweitere die [gemeinsame Kurstopologie](/network-plus-start/#aufbauendes-n10-009-labor) in einer isolierten Kopie des Simulators. Speichere den Ausgangszustand als `09-before`.
+
+Ziel und Aufgaben. Zeichne AP1 und einen vorgeschlagenen zweiten AP in den Grundriss. Notiere SSID, BSSID, Band, Kanal, Breite, Sicherheit, Antenne und Clienttyp. Werte sechs Stichproben mit RSSI, Rauschen und SNR aus. Erkläre 802.11h, Bandsteuerung, Roaming und die Unterschiede zwischen eigenständigen und zentral verwalteten APs. Vergleiche PHY-Rate und gemessenen Durchsatz.
+
+### Erwartete Nachweise
+
+Sichere Befehlsausgaben, Paketdaten, Zählerstände, Zeichnungen oder Protokolle zu jedem Ergebnis. Vergleiche deine Beobachtungen mit Topologie und Adressplan. Erkläre jede Abweichung vor einer Änderung.
+
+### Störung einführen und beheben
+
+Lege beide APs auf denselben breiten Kanal. Notiere das Risiko, dass sie um Sendezeit konkurrieren. Überarbeite den Plan und speichere die korrigierte Anordnung.
+
+### Abgabe und Bestehensbedingung
+
+Reiche `09-wireless-channel-plan.md` ein. Nenne Zweck, betroffene Knoten, Risiko, Rücknahme, Nachweise für Ausgangslage, Störung und Wiederherstellung sowie die Entfernung aller Teständerungen.
+
+Bestanden. Der Plan verbindet Kanalbreite, Überlappung, Signal, Rauschen, Antenne, Roaming und Sicherheit mit den Messwerten.
+
+[Vorherige Aufgabe](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/) | [Nächste Aufgabe](/network-plus/network-plus-course-wireless-security-iot-access/)
+
+### Nachvollziehbarer Ablauf mit Beispiel
+
+Packet Tracer zeigt die WLAN-Anmeldung der Clients. Nutze für die Funkanalyse die vorgegebenen Werte aus dem Grundriss: `Lobby -55/-92/37 dB, Office -62/-91/29 dB, Conference -67/-90/23 dB, Storage -74/-89/15 dB, Hall -59/-92/33 dB, Exterior -78/-88/10 dB`. Jede Gruppe enthält RSSI, Rauschen und SNR. Wähle Kanäle und Breiten anhand der passenden Aufzeichnungen. Kennzeichne die Stichproben als vorgegeben.
+
+Welcher Kanal passt? Die sechs Stichproben beschreiben den Empfang. Ermittle Kanalbelegung und benachbarte APs anhand einer Spektrummessung und des AP-Inventars. In einem fiktiven Plan sind vier benachbarte 20-MHz-Kanäle innerhalb eines 80-MHz-Blocks für vier nahe beieinanderliegende APs zugelassen. Wenn jeder AP den ganzen Block belegt, verwenden alle denselben Kanal. Beginne mit einem 20-MHz-Kanal pro AP. Vergleiche Durchsatz, Wiederholungen und Funkzeit während der Hauptlast. [Cisco-Meraki-Leitfaden für WLANs mit hoher Clientdichte](https://documentation.meraki.com/Platform_Management/Dashboard_Administration/Design_and_Configure/Architectures_and_Best_Practices/Cisco_Meraki_Best_Practice_Design/High_Density_Wi-Fi_Deployments)
+
+### Zentrale Quellen
+
+- [CompTIA Network+: Prüfungsziele für N10-009](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [IEEE-Norm 802.11](https://standards.ieee.org/ieee/802.11/10548/)

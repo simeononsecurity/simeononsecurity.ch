@@ -130,3 +130,40 @@ SSID は端末に見えるネットワーク名です。拡張サービスセッ
 
 - [Federal Communications Commission (FCC)](https://www.fcc.gov/)
 - [WiFi Alliance](https://www.wi-fi.org/)
+
+## 次の学習項目
+
+[セルラー技術と無線通信（英語）](https://simeononsecurity.com/network-plus/network-plus-course-cellular-technologies-wireless-communication/)に進むか、[Network+ コース](/network-plus-start/)に戻ります。
+
+## 段階式演習の第09回：無線LAN規格
+
+シミュレーターを複製して分離した環境を作り、[コース共通の構成](/network-plus-start/#段階的なn10-009ラボ)を拡張します。変更前を `09-before` として保存します。
+
+目的と作業。AP1 と追加する AP を平面図に記入します。SSID、BSSID、帯域、チャネル、幅、セキュリティ、アンテナ、クライアントの種類を記録します。RSSI、ノイズ、SNR の測定値6組を分析します。802.11h、帯域誘導、ローミング、自律型 AP と集中管理型 AP の違いを説明します。PHY 速度と実測スループットを分けて記録します。
+
+### 必要な証拠
+
+各結果を示すコマンド出力、パケットデータ、カウンター、図、または記録を保存します。観測した結果を構成やアドレス計画と照合し、状態を変更する前に不一致を説明します。
+
+### 障害の再現と復旧
+
+両方の AP に同じ広いチャネルを設定します。送信の競合が起きる可能性を記録し、計画を見直して修正済みの配置図を保存します。
+
+### 提出物と合格条件
+
+`09-wireless-channel-plan.md` を提出します。目的、影響を受けたノード、リスク、元に戻す方法、変更前と障害時と復旧後の証拠、および検証用の変更を片付けた記録を含めます。
+
+合格。測定データをもとにチャネル幅、重なり、信号、ノイズ、アンテナ、ローミング、セキュリティを説明してください。
+
+[前の演習](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/) | [次の演習](/network-plus/network-plus-course-wireless-security-iot-access/)
+
+### 再現手順と記入例
+
+Packet Tracer で無線の接続状態を確認できます。電波分析には平面図用の配布データ `Lobby -55/-92/37 dB, Office -62/-91/29 dB, Conference -67/-90/23 dB, Storage -74/-89/15 dB, Hall -59/-92/33 dB, Exterior -78/-88/10 dB` を使います。各組は RSSI、ノイズ、SNR の順です。対応するデータからチャネルと幅を選び、配布データを使ったと明記します。
+
+どのチャネルを選ぶか。6組の値は信号の受信状態を示します。スペクトルの測定と AP 台帳で使用率と近隣の AP のチャネルを確認します。別の架空の構成では、近くにある4台の AP が一つの 80 MHz ブロック内の隣接する四つの 20 MHz チャネルを使用できます。各 AP にブロック全体を割り当てると、4台が同じチャネルを共有します。AP ごとに 20 MHz を一つ割り当て、負荷の高い時間帯のスループット、再送、電波の使用時間を比較します。[Cisco Meraki の高密度 Wi-Fi 設計ガイド](https://documentation.meraki.com/Platform_Management/Dashboard_Administration/Design_and_Configure/Architectures_and_Best_Practices/Cisco_Meraki_Best_Practice_Design/High_Density_Wi-Fi_Deployments)
+
+### 主な資料
+
+- [CompTIA Network+ N10-009 の試験目標](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [IEEE 802.11 規格](https://standards.ieee.org/ieee/802.11/10548/)

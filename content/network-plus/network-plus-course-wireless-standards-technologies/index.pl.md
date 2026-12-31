@@ -130,3 +130,40 @@ Zaplanuj na papierze drugi AP dla pracowników. Pozostaw oddzielny AP IoT ze wsp
 
 - [Federal Communications Commission (FCC)](https://www.fcc.gov/)
 - [WiFi Alliance](https://www.wi-fi.org/)
+
+## Dalsza nauka
+
+Przejdź do [technologii komórkowych i komunikacji bezprzewodowej (po angielsku)](https://simeononsecurity.com/network-plus/network-plus-course-cellular-technologies-wireless-communication/) lub wróć do [kursu Network+](/network-plus-start/).
+
+## Laboratorium, etap 09: standardy Wi-Fi
+
+Rozbuduj [wspólną topologię kursu](/network-plus-start/#stopniowe-laboratorium-n10-009) w odizolowanej kopii symulatora. Zapisz stan początkowy jako `09-before`.
+
+Cel i zadania. Nanieś AP1 oraz drugi proponowany punkt dostępowy na rzut pomieszczeń. Zapisz SSID, BSSID, pasmo, kanał, szerokość, zabezpieczenia, antenę i typ klienta. Przeanalizuj sześć zestawów wartości RSSI, szumu i SNR. Wyjaśnij 802.11h, kierowanie klientów do innego pasma, roaming i różnice między autonomicznymi i zarządzanymi punktami dostępowymi. Rozróżnij szybkość PHY i zmierzoną przepustowość.
+
+### Oczekiwane dowody
+
+Zapisz wyniki poleceń, dane pakietów, liczniki, schematy lub zapisy potwierdzające poszczególne wyniki. Porównaj obserwacje z topologią i planem adresacji. Wyjaśnij każdą rozbieżność przed zmianą ustawień.
+
+### Wprowadź usterkę i przywróć usługę
+
+Umieść oba punkty dostępowe na tym samym szerokim kanale. Zapisz ryzyko rywalizacji o czas nadawania, popraw plan i zapisz nowy układ.
+
+### Dokument do oddania i warunek zaliczenia
+
+Oddaj `09-wireless-channel-plan.md` z celem, objętymi zmianą węzłami, ryzykiem, sposobem wycofania zmiany oraz dowodami stanu początkowego, usterki, przywrócenia usługi i usunięcia zmian testowych.
+
+Zaliczenie. Powiąż szerokość i nakładanie kanałów, sygnał, szum, antenę, roaming oraz zabezpieczenia z wartościami pomiarowymi.
+
+[Poprzedni etap](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/) | [Następny etap](/network-plus/network-plus-course-wireless-security-iot-access/)
+
+### Powtarzalna procedura i wypełniony przykład
+
+Packet Tracer dostarcza danych o połączeniu z punktem dostępowym. Do analizy radiowej wykorzystaj dane dostarczone z rzutem: `Lobby -55/-92/37 dB, Office -62/-91/29 dB, Conference -67/-90/23 dB, Storage -74/-89/15 dB, Hall -59/-92/33 dB, Exterior -78/-88/10 dB`. Każda grupa zawiera RSSI, szum i SNR. Dobierz kanały i szerokości na podstawie właściwych danych. Oznacz podane próbki jako dane z zadania.
+
+Który kanał wybrać? Sześć próbek opisuje warunki odbioru. Zbadaj widmo i sprawdź listę punktów dostępowych, aby ustalić zajętość oraz kanały sąsiadów. W osobnym fikcyjnym planie cztery pobliskie punkty mają do dyspozycji cztery dozwolone sąsiednie kanały 20 MHz w jednym bloku 80 MHz. Przydzielenie całego bloku każdemu wymusza użycie tego samego kanału. Zacznij od jednego kanału 20 MHz na punkt i porównaj przepustowość, ponowne transmisje i czas zajęcia medium w godzinie szczytu. [Poradnik Cisco Meraki o Wi-Fi w gęstych instalacjach](https://documentation.meraki.com/Platform_Management/Dashboard_Administration/Design_and_Configure/Architectures_and_Best_Practices/Cisco_Meraki_Best_Practice_Design/High_Density_Wi-Fi_Deployments)
+
+### Główne źródła
+
+- [Cele egzaminu CompTIA Network+ N10-009](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [Norma IEEE 802.11](https://standards.ieee.org/ieee/802.11/10548/)

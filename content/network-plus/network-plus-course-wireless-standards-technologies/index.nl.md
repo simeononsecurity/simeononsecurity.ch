@@ -130,3 +130,40 @@ Een **zelfstandig AP** bewaart zijn eigen configuratie. Een **lichtgewicht AP** 
 
 - [Federal Communications Commission (FCC)](https://www.fcc.gov/)
 - [WiFi Alliance](https://www.wi-fi.org/)
+
+## Volgende stappen
+
+Ga verder met [Mobiele technologieën en draadloze communicatie (Engels)](https://simeononsecurity.com/network-plus/network-plus-course-cellular-technologies-wireless-communication/) of keer terug naar de [Network+-cursus](/network-plus-start/).
+
+## Praktijklab, stap 09: wifi-standaarden
+
+Breid de [gedeelde cursustopologie](/network-plus-start/#opbouwend-n10-009-lab) uit in een geïsoleerde kopie van de simulator. Sla de beginsituatie op als `09-before`.
+
+Doel en taken. Plaats AP1 en een voorgesteld tweede toegangspunt op een plattegrond. Leg SSID, BSSID, band, kanaal, breedte, beveiliging, antenne en type client vast. Analyseer zes monsters van RSSI, ruis en SNR. Leg 802.11h, bandsturing, roaming en het verschil tussen autonome en centraal beheerde toegangspunten uit. Maak onderscheid tussen PHY-snelheid en gemeten doorvoer.
+
+### Verwacht bewijs
+
+Sla opdrachtuitvoer, pakketgegevens, tellers, diagrammen of verslagen op die elke uitkomst aantonen. Vergelijk je waarnemingen met de topologie en het adresplan. Verklaar afwijkingen voordat je een instelling wijzigt.
+
+### Storing invoeren en herstellen
+
+Plaats beide toegangspunten op hetzelfde brede kanaal. Leg het risico op concurrentie om zendtijd vast, werk het plan bij en sla de gecorrigeerde plattegrond op.
+
+### Inleveren en beoordelingscriterium
+
+Lever `09-wireless-channel-plan.md` in met doel, betrokken knooppunten, risico, terugdraaiprocedure en bewijs van beginsituatie, storing, herstel en opruiming.
+
+Geslaagd. Het plan koppelt kanaalbreedte, overlap, signaal, ruis, antenne, roaming en beveiliging aan meetgegevens.
+
+[Vorige stap](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/) | [Volgende stap](/network-plus/network-plus-course-wireless-security-iot-access/)
+
+### Herhaalbare uitvoering en ingevuld voorbeeld
+
+Packet Tracer toont of een client zich associeert. Gebruik voor de radioanalyse de meegeleverde waarden bij de plattegrond: `Lobby -55/-92/37 dB, Office -62/-91/29 dB, Conference -67/-90/23 dB, Storage -74/-89/15 dB, Hall -59/-92/33 dB, Exterior -78/-88/10 dB`. Elke groep geeft RSSI, ruis en SNR weer. Kies kanalen en breedtes op basis van de passende gegevens. Geef aan dat de monsters zijn meegeleverd.
+
+Welk kanaal past? De zes waarden beschrijven de ontvangst. Gebruik een spectrummeting en het AP-overzicht om kanaalgebruik en de kanalen van naburige toegangspunten te bepalen. In een apart fictief plan delen vier nabije punten vier aangrenzende toegestane kanalen van 20 MHz in een blok van 80 MHz. Als elk toegangspunt het hele blok gebruikt, hergebruiken ze hetzelfde kanaal. Begin met één kanaal van 20 MHz per toegangspunt en vergelijk doorvoer, hertransmissies en bezetting van het medium tijdens de piek. [Cisco Meraki-handleiding voor wifi met veel apparaten](https://documentation.meraki.com/Platform_Management/Dashboard_Administration/Design_and_Configure/Architectures_and_Best_Practices/Cisco_Meraki_Best_Practice_Design/High_Density_Wi-Fi_Deployments)
+
+### Belangrijkste bronnen
+
+- [Doelstellingen voor het CompTIA Network+ N10-009-examen](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [IEEE-standaard 802.11](https://standards.ieee.org/ieee/802.11/10548/)

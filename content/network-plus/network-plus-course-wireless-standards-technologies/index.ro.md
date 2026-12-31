@@ -130,3 +130,40 @@ Un **AP autonom** păstrează configurația proprie. Un **AP simplificat** prime
 
 - [Federal Communications Commission (FCC)](https://www.fcc.gov/)
 - [WiFi Alliance](https://www.wi-fi.org/)
+
+## Pașii următori
+
+Continuă cu [Tehnologii celulare și comunicații fără fir (în engleză)](https://simeononsecurity.com/network-plus/network-plus-course-cellular-technologies-wireless-communication/) sau revino la [cursul Network+](/network-plus-start/).
+
+## Laborator progresiv, etapa 09: standarde Wi-Fi
+
+Extinde [topologia comună a cursului](/network-plus-start/#laborator-progresiv-n10-009) într-o copie izolată a simulatorului. Salvează starea inițială sub numele `09-before`.
+
+Obiectiv și sarcini. Plasează AP1 și un al doilea AP propus pe planul încăperilor. Notează SSID, BSSID, banda, canalul, lățimea, securitatea, antena și tipul de client. Analizează șase seturi de valori pentru RSSI, zgomot și SNR. Explică 802.11h, direcționarea către altă bandă, trecerea între punctele de acces și diferența dintre AP-uri autonome și cele gestionate central. Deosebește rata PHY de debitul măsurat.
+
+### Dovezi așteptate
+
+Salvează rezultatele comenzilor, datele pachetelor, contoarele, diagramele sau înregistrările care demonstrează fiecare rezultat. Compară observațiile cu topologia și planul de adresare. Explică diferențele înainte să schimbi setările.
+
+### Introdu o defecțiune și restabilește serviciul
+
+Pune ambele puncte de acces pe același canal lat. Notează riscul de concurență pentru timpul de emisie, revizuiește planul și salvează amplasarea corectată.
+
+### Documentul de predat și criteriul de promovare
+
+Predă `09-wireless-channel-plan.md` cu scopul, nodurile afectate, riscul, procedura de revenire și dovezile privind starea inițială, defecțiunea, restabilirea serviciului și eliminarea modificărilor de test.
+
+Promovat. Planul asociază lățimea canalului, suprapunerea, semnalul, zgomotul, antena, trecerea între punctele de acces și securitatea cu valorile măsurate.
+
+[Etapa anterioară](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/) | [Etapa următoare](/network-plus/network-plus-course-wireless-security-iot-access/)
+
+### Procedură repetabilă și exemplu completat
+
+Packet Tracer oferă dovezi despre asociere. Pentru analiza radio folosește valorile furnizate pe plan: `Lobby -55/-92/37 dB, Office -62/-91/29 dB, Conference -67/-90/23 dB, Storage -74/-89/15 dB, Hall -59/-92/33 dB, Exterior -78/-88/10 dB`. Fiecare grup indică RSSI, zgomot și SNR. Alege canalele și lățimile pe baza informațiilor relevante. Marchează eșantioanele ca date furnizate.
+
+Ce canal alegi? Cele șase eșantioane descriu recepția. Folosește o măsurare a spectrului și inventarul AP-urilor pentru a afla ocuparea și canalele vecine. În alt plan fictiv, patru puncte de acces apropiate au patru canale adiacente permise de 20 MHz într-un bloc de 80 MHz. Alocarea întregului bloc fiecărui AP forțează refolosirea aceluiași canal. Începe cu un canal de 20 MHz pentru fiecare AP. Compară debitul, retransmisiile și timpul de ocupare a mediului în orele de vârf. [Ghidul Cisco Meraki despre Wi-Fi de mare densitate](https://documentation.meraki.com/Platform_Management/Dashboard_Administration/Design_and_Configure/Architectures_and_Best_Practices/Cisco_Meraki_Best_Practice_Design/High_Density_Wi-Fi_Deployments)
+
+### Surse principale
+
+- [Obiectivele examenului CompTIA Network+ N10-009](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [Standardul IEEE 802.11](https://standards.ieee.org/ieee/802.11/10548/)

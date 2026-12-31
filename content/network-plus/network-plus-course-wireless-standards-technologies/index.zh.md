@@ -130,3 +130,40 @@ SSID 是客户端看到的无线网络名称。在扩展服务集中，多个接
 
 - [Federal Communications Commission (FCC)](https://www.fcc.gov/)
 - [WiFi Alliance](https://www.wi-fi.org/)
+
+## 后续学习
+
+继续阅读[蜂窝技术与无线通信（英语）](https://simeononsecurity.com/network-plus/network-plus-course-cellular-technologies-wireless-communication/)，或返回 [Network+ 课程](/network-plus-start/)。
+
+## 渐进式实验第 09 关：无线标准
+
+在隔离的模拟器副本中扩展[课程共用拓扑](/network-plus-start/#渐进式-n10-009-实验)。将更改前的状态保存为 `09-before`。
+
+目标和任务。把 AP1 和拟议的第二个 AP 标在平面图上。记录 SSID、BSSID、频段、信道、宽度、安全设置、天线和客户端类型。分析六组 RSSI、噪声和 SNR 样本。说明 802.11h、频段引导、漫游、自主管理 AP 与控制器管理 AP 的区别。区分 PHY 速率和实测吞吐量。
+
+### 预期证据
+
+保存能证明各项结果的命令输出、数据包、计数器、图示或记录。将观察结果与拓扑和地址规划对照。修改配置前解释每项差异。
+
+### 设置故障并恢复服务
+
+将两个 AP 设置为使用同一宽信道。记录争用风险，调整规划并保存修正后的布局。
+
+### 提交内容与通过条件
+
+提交 `09-wireless-channel-plan.md`，说明目标、受影响的节点、风险和回退办法，并附上初始状态、故障、恢复和清理测试改动的证据。
+
+通过。用测量数据说明信道宽度、重叠、信号、噪声、天线、漫游和安全设置。
+
+[上一关](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/) | [下一关](/network-plus/network-plus-course-wireless-security-iot-access/)
+
+### 可复现的操作与填写示例
+
+Packet Tracer 提供客户端关联记录。无线电分析使用平面图给出的样本：`Lobby -55/-92/37 dB, Office -62/-91/29 dB, Conference -67/-90/23 dB, Storage -74/-89/15 dB, Hall -59/-92/33 dB, Exterior -78/-88/10 dB`。每组依次是 RSSI、噪声和 SNR。根据相关数据选择信道和宽度，并将数据标记为题目提供的样本。
+
+选择哪个信道？六组样本描述接收条件。通过频谱调查和 AP 清单判断占用情况及相邻 AP 的信道。在另一个虚构的规划中，四个相邻 AP 有一个允许使用的 80 MHz 频段，其中包含四个相邻的 20 MHz 信道。若给每个 AP 分配整个 80 MHz，四个 AP 就会复用同一信道。先为每个 AP 分配一个 20 MHz 信道，比较高峰时段的吞吐量、重传次数和无线介质占用时间。[Cisco Meraki 高密度 Wi-Fi 设计指南](https://documentation.meraki.com/Platform_Management/Dashboard_Administration/Design_and_Configure/Architectures_and_Best_Practices/Cisco_Meraki_Best_Practice_Design/High_Density_Wi-Fi_Deployments)
+
+### 主要参考资料
+
+- [CompTIA Network+ N10-009 考试目标](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [IEEE 802.11 标准](https://standards.ieee.org/ieee/802.11/10548/)

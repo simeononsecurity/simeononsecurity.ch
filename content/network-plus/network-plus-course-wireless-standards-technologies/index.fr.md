@@ -130,3 +130,40 @@ Un **AP autonome** conserve sa configuration. Un **AP léger** reçoit les règl
 
 - [Federal Communications Commission (FCC)](https://www.fcc.gov/)
 - [WiFi Alliance](https://www.wi-fi.org/)
+
+## Étapes suivantes
+
+Poursuivez avec [Technologies cellulaires et communication sans fil (en anglais)](https://simeononsecurity.com/network-plus/network-plus-course-cellular-technologies-wireless-communication/) ou revenez au [cours Network+](/network-plus-start/).
+
+## Atelier progressif, étape 09 : normes Wi-Fi
+
+Étendez la [topologie commune du cours](/network-plus-start/#laboratoire-progressif-n10-009) dans une copie isolée du simulateur. Enregistrez l’état initial sous le nom `09-before`.
+
+Objectif et tâches. Placez AP1 et un deuxième point d’accès sur un plan. Notez le SSID, le BSSID, la bande, le canal, la largeur, la sécurité, l’antenne et le type de client. Analysez six relevés de RSSI, de bruit et de SNR. Expliquez 802.11h, l’orientation des clients vers une autre bande, l’itinérance et la différence entre points d’accès autonomes et légers. Distinguez débit PHY et débit mesuré.
+
+### Preuves attendues
+
+Enregistrez les sorties de commandes, paquets, compteurs, schémas ou relevés nécessaires pour établir chaque résultat. Comparez les observations à la topologie et au plan d’adressage. Expliquez tout écart avant de modifier la configuration.
+
+### Introduire une panne et rétablir le service
+
+Placez les deux points d’accès sur le même canal large. Notez le risque de contention, révisez le plan et enregistrez la disposition corrigée.
+
+### Document à remettre et critère de réussite
+
+Remettez `09-wireless-channel-plan.md` avec l’objectif, les nœuds touchés, le risque, la procédure de retour arrière, les preuves de l’état initial, de la panne, du rétablissement et du nettoyage.
+
+Réussite. Le plan relie largeur et chevauchement des canaux, signal, bruit, antenne, itinérance et sécurité aux valeurs mesurées.
+
+[Étape précédente](/network-plus/address-resolution-protocol-arp-neighbor-discovery-protocol-ndp/) | [Étape suivante](/network-plus/network-plus-course-wireless-security-iot-access/)
+
+### Procédure reproductible et exemple rempli
+
+Packet Tracer fournit des preuves d’association. Pour l’analyse radio, utilisez les relevés fournis sur le plan : `Lobby -55/-92/37 dB, Office -62/-91/29 dB, Conference -67/-90/23 dB, Storage -74/-89/15 dB, Hall -59/-92/33 dB, Exterior -78/-88/10 dB`. Chaque groupe donne le RSSI, le bruit et le SNR. Choisissez les canaux et les largeurs à partir des données pertinentes. Identifiez les relevés comme des valeurs fournies.
+
+Quel canal retenir ? Les six relevés décrivent la réception. Utilisez un relevé de spectre et l’inventaire des points d’accès pour connaître l’occupation et les canaux voisins. Dans un exemple fictif distinct, quatre points d’accès proches disposent de quatre canaux de 20 MHz adjacents autorisés dans un bloc de 80 MHz. Affecter tout le bloc à chacun les force à réutiliser le même canal. Commencez par un canal de 20 MHz par point d’accès. Comparez débit, retransmissions et occupation du médium à l’heure de pointe. [Guide Cisco Meraki pour le Wi-Fi à haute densité](https://documentation.meraki.com/Platform_Management/Dashboard_Administration/Design_and_Configure/Architectures_and_Best_Practices/Cisco_Meraki_Best_Practice_Design/High_Density_Wi-Fi_Deployments)
+
+### Principales références
+
+- [Objectifs de l’examen CompTIA Network+ N10-009](https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-network-n10-009-exam-objectives-%284-0%29-%281%29.pdf?sfvrsn=f31cc6c4_4)
+- [Norme IEEE 802.11](https://standards.ieee.org/ieee/802.11/10548/)
