@@ -1,7 +1,7 @@
 ---
 title: "Segmentación de redes: Cómo mejorar la seguridad en su organización"
 date: 2023-03-11
-lastmod: 2026-11-13
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Una guía sobre cómo realizar la segmentación de la red para mejorar la seguridad y reducir los riesgos en su organización."
@@ -56,7 +56,7 @@ Estas son algunas de las mejores prácticas a seguir cuando se realiza una segme
 
 - **Siga el principio del menor privilegio**: Limite el acceso a cada segmento de red sólo a aquellos que lo necesiten para realizar sus funciones laborales. Utiliza controles de acceso como VLAN, VRF u otras tecnologías para aplicar este principio.
 
-- **Implantar controles de acceso estrictos**: Utilice autenticación y controles de acceso sólidos para limitar el acceso a datos y sistemas sensibles. Esto puede incluir el uso de autenticación multifactor, [contraseñas seguras](https://simeononsecurity.com/articles/how-to-create-strong-passwords/) y otros controles de acceso para garantizar que sólo los usuarios autorizados puedan acceder a los recursos críticos.
+- **Implantar controles de acceso estrictos**: Utilice autenticación y controles de acceso sólidos para limitar el acceso a datos y sistemas sensibles. Esto puede incluir el uso de autenticación multifactor, [contraseñas seguras](/articles/how-to-create-strong-passwords/) y otros controles de acceso para garantizar que sólo los usuarios autorizados puedan acceder a los recursos críticos.
 
 - **Despliegue cortafuegos**: Despliegue cortafuegos para limitar el tráfico entre los segmentos de la red y protegerse contra los ciberataques. Esto puede incluir el uso de cortafuegos de hardware y software para proteger la red de amenazas internas y externas.
 

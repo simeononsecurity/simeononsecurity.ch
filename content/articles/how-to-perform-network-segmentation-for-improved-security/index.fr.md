@@ -1,7 +1,7 @@
 ---
 title: "Segmentation du réseau : Comment améliorer la sécurité dans votre organisation"
 date: 2023-03-11
-lastmod: 2026-11-13
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Un guide sur la manière de segmenter le réseau pour améliorer la sécurité et réduire les risques au sein de votre organisation."
@@ -56,7 +56,7 @@ Voici quelques bonnes pratiques à suivre lors de la segmentation du réseau :
 
 - **Suivre le principe du moindre privilège** : Limitez l'accès à chaque segment du réseau aux seules personnes qui en ont besoin pour exercer leurs fonctions. Utilisez des contrôles d'accès tels que les VLAN, les VRF ou d'autres technologies pour appliquer ce principe.
 
-- **Mettre en œuvre des contrôles d'accès stricts** : Utilisez une authentification forte et des contrôles d'accès pour limiter l'accès aux données et systèmes sensibles. Il peut s'agir d'une authentification multifactorielle, de [mots de passe robustes](https://simeononsecurity.com/articles/how-to-create-strong-passwords/) et d'autres contrôles d'accès pour s'assurer que seuls les utilisateurs autorisés peuvent accéder aux ressources critiques.
+- **Mettre en œuvre des contrôles d'accès stricts** : Utilisez une authentification forte et des contrôles d'accès pour limiter l'accès aux données et systèmes sensibles. Il peut s'agir d'une authentification multifactorielle, de [mots de passe robustes](/articles/how-to-create-strong-passwords/) et d'autres contrôles d'accès pour s'assurer que seuls les utilisateurs autorisés peuvent accéder aux ressources critiques.
 
 - **Déployer des pare-feu** : Déployer des pare-feu pour limiter le trafic entre les segments du réseau et se protéger contre les cyberattaques. Cela peut inclure l'utilisation de pare-feu matériels et logiciels pour protéger votre réseau contre les menaces internes et externes.
 

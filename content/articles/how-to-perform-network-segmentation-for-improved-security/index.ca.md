@@ -1,7 +1,7 @@
 ---
 title: "Segmentació de xarxa: com millorar la seguretat de la vostra organització"
 date: 2023-03-11
-lastmod: 2026-11-13
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Guia per implementar la segmentació de xarxa, millorar la seguretat i reduir els riscos de la vostra organització."
@@ -56,7 +56,7 @@ Seguiu aquestes bones pràctiques quan segmenteu una xarxa:
 
 - **Apliqueu el principi del mínim privilegi**: Limiteu l'accés a cada segment a les persones que el necessiten per fer la seva feina. Feu servir VLAN, VRF o altres tecnologies per aplicar aquest principi.
 
-- **Implanteu controls d'accés sòlids**: Feu servir autenticació i controls d'accés sòlids per protegir les dades i els sistemes sensibles. Podeu incloure l'autenticació multifactor, [contrasenyes segures](https://simeononsecurity.com/articles/how-to-create-strong-passwords/) i altres controls perquè només hi accedeixin usuaris autoritzats.
+- **Implanteu controls d'accés sòlids**: Feu servir autenticació i controls d'accés sòlids per protegir les dades i els sistemes sensibles. Podeu incloure l'autenticació multifactor, [contrasenyes segures](/articles/how-to-create-strong-passwords/) i altres controls perquè només hi accedeixin usuaris autoritzats.
 
 - **Desplegueu tallafocs**: Feu servir tallafocs per limitar el trànsit entre segments i protegir la xarxa dels ciberatacs. Els tallafocs de maquinari i de programari protegeixen de les amenaces internes i externes.
 

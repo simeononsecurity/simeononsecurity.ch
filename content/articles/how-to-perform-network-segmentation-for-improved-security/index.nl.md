@@ -1,7 +1,7 @@
 ---
 title: "Netwerksegmentatie: Hoe de beveiliging van uw organisatie te verbeteren"
 date: 2023-03-11
-lastmod: 2026-11-13
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Een gids voor het uitvoeren van netwerksegmentatie voor betere beveiliging en minder risico in uw organisatie."
@@ -56,7 +56,7 @@ Hier volgen enkele goede werkwijzen voor het uitvoeren van netwerksegmentatie:
 
 - **Volg het principe van de minste rechten**: Beperk de toegang tot elk netwerksegment tot alleen diegenen die het nodig hebben om hun taken uit te voeren. Gebruik toegangscontroles zoals VLAN's, VRF's of andere technologieën om dit principe af te dwingen.
 
-- **Implementeer sterke toegangscontroles**: Gebruik sterke authenticatie en toegangscontroles om de toegang tot gevoelige gegevens en systemen te beperken. Dit kan het gebruik omvatten van multi-factor authenticatie, [sterke wachtwoorden](https://simeononsecurity.com/articles/how-to-create-strong-passwords/) en andere toegangscontroles om ervoor te zorgen dat alleen bevoegde gebruikers toegang hebben tot kritieke bronnen.
+- **Implementeer sterke toegangscontroles**: Gebruik sterke authenticatie en toegangscontroles om de toegang tot gevoelige gegevens en systemen te beperken. Dit kan het gebruik omvatten van multi-factor authenticatie, [sterke wachtwoorden](/articles/how-to-create-strong-passwords/) en andere toegangscontroles om ervoor te zorgen dat alleen bevoegde gebruikers toegang hebben tot kritieke bronnen.
 
 - **Implementeer firewalls**: Gebruik firewalls om het verkeer tussen netwerksegmenten te beperken en te beschermen tegen cyberaanvallen. Dit kan zowel hardware- als softwarefirewalls omvatten om uw netwerk te beschermen tegen zowel interne als externe bedreigingen.
 

@@ -1,7 +1,7 @@
 ---
 title: "Netzwerk-Segmentierung: Wie Sie die Sicherheit in Ihrem Unternehmen verbessern können"
 date: 2023-03-11
-lastmod: 2026-12-30
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Ein Leitfaden für die Netzwerksegmentierung zur Verbesserung der Sicherheit und Verringerung der Risiken in Ihrem Unternehmen."
@@ -56,7 +56,7 @@ Im Folgenden finden Sie einige bewährte Verfahren, die Sie bei der Netzwerksegm
 
 - **Befolgen Sie das Prinzip der geringsten Privilegien**: Beschränken Sie den Zugang zu jedem Netzwerksegment auf die Personen, die ihn zur Erfüllung ihrer Aufgaben benötigen. Verwenden Sie Zugangskontrollen wie VLANs, VRFs oder andere Technologien, um dieses Prinzip durchzusetzen.
 
-- **Implementieren Sie strenge Zugangskontrollen**: Verwenden Sie starke Authentifizierungs- und Zugangskontrollen, um den Zugang zu sensiblen Daten und Systemen zu begrenzen. Dies kann die Verwendung von Multi-Faktor-Authentifizierung, [starken Passwörtern](https://simeononsecurity.com/articles/how-to-create-strong-passwords/) und anderen Zugangskontrollen beinhalten, um sicherzustellen, dass nur autorisierte Benutzer auf kritische Ressourcen zugreifen können.
+- **Implementieren Sie strenge Zugangskontrollen**: Verwenden Sie starke Authentifizierungs- und Zugangskontrollen, um den Zugang zu sensiblen Daten und Systemen zu begrenzen. Dies kann die Verwendung von Multi-Faktor-Authentifizierung, [starken Passwörtern](/articles/how-to-create-strong-passwords/) und anderen Zugangskontrollen beinhalten, um sicherzustellen, dass nur autorisierte Benutzer auf kritische Ressourcen zugreifen können.
 
 - **Einsatz von Firewalls**: Setzen Sie Firewalls ein, um den Datenverkehr zwischen Netzwerksegmenten zu begrenzen und vor Cyberangriffen zu schützen. Dabei können sowohl Hardware- als auch Software-Firewalls eingesetzt werden, um Ihr Netzwerk sowohl vor internen als auch vor externen Bedrohungen zu schützen.
 

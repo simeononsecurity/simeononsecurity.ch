@@ -1,7 +1,7 @@
 ---
 title: "Segmentacja sieci: Jak poprawić bezpieczeństwo w Twojej organizacji"
 date: 2023-03-11
-lastmod: 2026-11-13
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Przewodnik po tym, jak przeprowadzić segmentację sieci w celu poprawy bezpieczeństwa i zmniejszenia ryzyka w organizacji."
@@ -56,7 +56,7 @@ Oto kilka najlepszych praktyk, których należy przestrzegać podczas wykonywani
 
 - **Postępuj zgodnie z zasadą najmniejszego przywileju**: Ogranicz dostęp do każdego segmentu sieci tylko do tych, którzy potrzebują go do wykonywania swoich funkcji zawodowych. Użyj kontroli dostępu, takich jak VLAN, VRF lub innych technologii, aby wymusić tę zasadę.
 
-- **Wdrożenie silnej kontroli dostępu**: Użyj silnego uwierzytelniania i kontroli dostępu, aby ograniczyć dostęp do wrażliwych danych i systemów. Może to obejmować stosowanie wieloczynnikowego uwierzytelniania, [silnych haseł](https://simeononsecurity.com/articles/how-to-create-strong-passwords/) i innych kontroli dostępu, aby zapewnić, że tylko autoryzowani użytkownicy mogą uzyskać dostęp do krytycznych zasobów.
+- **Wdrożenie silnej kontroli dostępu**: Użyj silnego uwierzytelniania i kontroli dostępu, aby ograniczyć dostęp do wrażliwych danych i systemów. Może to obejmować stosowanie wieloczynnikowego uwierzytelniania, [silnych haseł](/articles/how-to-create-strong-passwords/) i innych kontroli dostępu, aby zapewnić, że tylko autoryzowani użytkownicy mogą uzyskać dostęp do krytycznych zasobów.
 
 - **Rozmieść zapory ogniowe**: Rozmieść zapory sieciowe w celu ograniczenia ruchu między segmentami sieci i ochrony przed cyberatakami. Może to obejmować użycie zarówno sprzętowych, jak i programowych zapór sieciowych w celu ochrony sieci przed zagrożeniami wewnętrznymi i zewnętrznymi.
 

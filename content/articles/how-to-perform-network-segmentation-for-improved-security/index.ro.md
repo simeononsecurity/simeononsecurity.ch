@@ -1,7 +1,7 @@
 ---
 title: "Segmentarea rețelei: cum să îmbunătățiți securitatea organizației"
 date: 2023-03-11
-lastmod: 2026-11-13
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Ghid pentru implementarea segmentării rețelei, îmbunătățirea securității și reducerea riscurilor din organizație."
@@ -56,7 +56,7 @@ Urmați aceste bune practici când segmentați rețeaua:
 
 - **Respectați principiul privilegiului minim**: Limitați accesul la fiecare segment la persoanele care au nevoie de el pentru a-și îndeplini atribuțiile. Folosiți VLAN-uri, VRF-uri sau alte tehnologii pentru a aplica principiul.
 
-- **Implementați controale de acces stricte**: Folosiți autentificare solidă și controale de acces pentru a proteja datele și sistemele sensibile. Acestea pot include autentificare multifactor, [parole puternice](https://simeononsecurity.com/articles/how-to-create-strong-passwords/) și alte măsuri care permit accesul doar utilizatorilor autorizați.
+- **Implementați controale de acces stricte**: Folosiți autentificare solidă și controale de acces pentru a proteja datele și sistemele sensibile. Acestea pot include autentificare multifactor, [parole puternice](/articles/how-to-create-strong-passwords/) și alte măsuri care permit accesul doar utilizatorilor autorizați.
 
 - **Implementați firewalluri**: Folosiți firewalluri pentru a limita traficul dintre segmente și a proteja rețeaua de atacuri cibernetice. Firewallurile hardware și software ajută la protecția împotriva amenințărilor interne și externe.
 

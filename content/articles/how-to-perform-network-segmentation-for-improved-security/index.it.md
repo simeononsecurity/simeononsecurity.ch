@@ -1,7 +1,7 @@
 ---
 title: "Segmentazione della rete: Come migliorare la sicurezza della vostra organizzazione"
 date: 2023-03-11
-lastmod: 2026-11-13
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Una guida su come eseguire la segmentazione della rete per migliorare la sicurezza e ridurre i rischi nell'organizzazione."
@@ -56,7 +56,7 @@ Ecco alcune buone pratiche da seguire quando si esegue la segmentazione della re
 
 - **Seguire il principio del minimo privilegio**: Limitare l'accesso a ciascun segmento di rete solo a chi ne ha bisogno per svolgere le proprie funzioni lavorative. Utilizzate controlli di accesso come VLAN, VRF o altre tecnologie per applicare questo principio.
 
-- **Implementare controlli di accesso forti**: Utilizzare un'autenticazione forte e controlli di accesso per limitare l'accesso a dati e sistemi sensibili. Ciò può includere l'uso di autenticazione a più fattori, [password forti](https://simeononsecurity.com/articles/how-to-create-strong-passwords/) e altri controlli di accesso per garantire che solo gli utenti autorizzati possano accedere alle risorse critiche.
+- **Implementare controlli di accesso forti**: Utilizzare un'autenticazione forte e controlli di accesso per limitare l'accesso a dati e sistemi sensibili. Ciò può includere l'uso di autenticazione a più fattori, [password forti](/articles/how-to-create-strong-passwords/) e altri controlli di accesso per garantire che solo gli utenti autorizzati possano accedere alle risorse critiche.
 
 - **Distribuire i firewall**: Installare i firewall per limitare il traffico tra i segmenti di rete e proteggere dagli attacchi informatici. Questo può includere l'uso di firewall hardware e software per proteggere la rete da minacce interne ed esterne.
 
