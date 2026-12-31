@@ -86,6 +86,7 @@ We offer practical skills courses, career playbooks, certification study paths, 
 - [Cisco CCNA Practice Test](/ccna-practice-test/)
 - [CompTIA Security+ SY0-801 Practice Test](/security-plus-sy0-801-practice-test/)
 - [General Security+ Practice Test](/security-plus-practice-test/)
+- [CompTIA Linux+ XK0-006 Objective Review](/linux-plus-xk0-006-practice-test/)
 - [CompTIA Linux+ Practice Test](/linux-plus-practice-test/)
 - [CompTIA CySA+ CS0-004 V4 Practice Test](/cysa-plus-cs0-004-practice-test/)
 - [CompTIA CySA+ Practice Test](/cysa-plus-practice-test/)

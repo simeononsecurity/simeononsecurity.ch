@@ -17,6 +17,8 @@ coverCaption: "Master CompTIA Linux+ and Advance Your Linux Administration Skill
 
 **CompTIA Linux+ v8 uses exam XK0-006.** This course follows its five domains. The former XK0-005 exam used four domains with different weights. Check the [official XK0-006 objectives](https://lecbyo.files.cmp.optimizely.com/download/4ae79a48529711f08baa4a1390fb0d85) before you study. Use the objectives as a checklist because this course includes selected examples, not every command or scenario in the blueprint.
 
+For current exam study, follow the [final XK0-006 version 5.0 objectives](https://lecbyo.files.cmp.optimizely.com/download/90b9ac985c0e11f0b004a2a93c999a21). The opening link points to the version 3.0 draft.
+
 You need a disposable Linux virtual machine, a non-root account with authorized sudo access, a snapshot, and a terminal. The examples use Debian or Ubuntu where noted. Package names and service units differ by distribution. Never practice partitioning, firewall changes, or account lockout on a production host. Record commands, output, changes, and rollback in a private lab log.
 
 | XK0-006 domain | Weight | Lesson | Evidence to produce |
@@ -91,12 +93,15 @@ Use the [Linux+ practice test](/linux-plus-practice-test/) to find recall gaps. 
 - [Final XK0-006 V8 objectives, version 5.0 PDF](https://lecbyo.files.cmp.optimizely.com/download/90b9ac985c0e11f0b004a2a93c999a21)
 - [CompTIA Linux+ XK0-006 objectives](https://lecbyo.files.cmp.optimizely.com/download/4ae79a48529711f08baa4a1390fb0d85)
 - [CompTIA exam study tips](/articles/tips-and-tricks-for-passing-comptia-exams/)
+- [XK0-006 objective review](/linux-plus-xk0-006-practice-test/)
 - [Linux+ practice test](/linux-plus-practice-test/)
 - [Courses and Playbooks](/courses-and-playbooks/)
 
 ## Practice Test Scope
 
 The linked XK0-006 practice bank currently contains 61 questions. Treat it as recall practice, not proof that you covered every V8 objective. The five lessons are structured around the current domains, and the official objective PDF remains the topic checklist. Record a lab result or study note for each objective you mark complete.
+
+The [XK0-006 objective review](/linux-plus-xk0-006-practice-test/) adds one scenario for each of the 29 numbered objectives. Use its feedback to choose a lesson or lab check. The 61-question link above opens the general recall bank.
 
 ## Final XK0-006 objective crosswalk
 

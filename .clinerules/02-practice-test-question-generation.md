@@ -79,6 +79,19 @@ Per domain, ~40 concepts × 3 styles yield ~120 questions. Require at least 100 
 - No em dashes anywhere (must print `0`): `grep -c "—" static/quiz-dicts/<examdict>.json`
 - Spot-check per-domain counts add up to the total and each domain is >= 100.
 
+## Versioned Objective Reviews
+
+A short objective review uses one original scenario per numbered objective.
+The Linux+ XK0-006 review keeps its own route and bank beside the general
+Linux+ recall quiz. Treat the review as a diagnostic sample. Use the official
+outline and course crosswalk for subordinate topics and hands-on tasks.
+
+Keep four plausible choices and one defensible answer. Include the exam code,
+objective number and domain in the feedback. Check every mapping against
+the named outline and the linked lesson. Test both outcomes, completion,
+restart and load recovery in the rendered review. Verify the general bank
+still loads from its original route.
+
 ## Writing the Concept Definitions
 
 Prose and questions share `term :: definition`. Follow the spare style in `03-content-writing-style.md`.

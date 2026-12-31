@@ -22,6 +22,7 @@ The CySA+ practice bank follows legacy CS0-003. For CS0-004 V4 instruction and t
 | [CompTIA's Network Plus - Practice Test](/network-plus-practice-test) |  Practice test for CompTIA's Network Plus certification. |
 | [Security+ SY0-801 Practice Test](/security-plus-sy0-801-practice-test/) | Original scenarios mapped to SY0-801 objectives. See the [SY0-801 course](/security-plus-sy0-801-start/). |
 | [General Security+ Practice Test](/security-plus-practice-test/) | Original question bank, not mapped to a specific exam version. |
+| [CompTIA Linux+ XK0-006 Objective Review](/linux-plus-xk0-006-practice-test/) | One scenario for each of the 29 numbered objectives. See the [Linux+ course](/linux-plus-start/). |
 | [CompTIA's Linux Plus - Practice Test](/linux-plus-practice-test)   |  Practice test for CompTIA's Linux Plus certification. |
 | [CompTIA CySA+ CS0-004 V4 Practice Test](/cysa-plus-cs0-004-practice-test/) | Original questions mapped to all 15 numbered objectives. See the [CySA+ course](/cysa-plus-start/). |
 | [CompTIA's CySA+ - Practice Test](/cysa-plus-practice-test)   |  Practice test for CompTIA's CySA+ (CS0-003) certification. |
@@ -52,6 +53,7 @@ The CySA+ practice bank follows legacy CS0-003. For CS0-004 V4 instruction and t
 ### [CompTIA's Network Plus - Practice Test](/network-plus-practice-test)
 ### [Security+ SY0-801 Practice Test](/security-plus-sy0-801-practice-test/)
 ### [General Security+ Practice Test](/security-plus-practice-test/)
+### [CompTIA Linux+ XK0-006 Objective Review](/linux-plus-xk0-006-practice-test/)
 ### [CompTIA's Linux Plus - Practice Test](/linux-plus-practice-test)
 ### [CompTIA CySA+ CS0-004 V4 Practice Test](/cysa-plus-cs0-004-practice-test/)
 ### [CompTIA's CySA+ - Practice Test](/cysa-plus-practice-test)
