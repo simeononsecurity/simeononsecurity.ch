@@ -162,6 +162,38 @@ A dashboard reads a controller's **northbound** API. The controller collects swi
 
 If a predictive model flags rising errors after a collector change, compare the raw responses with the model's training inputs. Replacing missing samples with zero distorts the baseline. Ask the operator to confirm fresh counter readings before accepting a generated repair suggestion.
 
+### Check JSON counter values
+
+Use each supplied response as a newer sample. The older `errors` value was `0`. This worksheet expects a nonnegative integer for the counter. Predict which samples support a numeric comparison, then save the check as `counter-worksheet.py` and run `python3 counter-worksheet.py`.
+
+```python
+import json
+
+older = 0
+responses = (
+    '{"errors": 3}', '{"errors": 0}', '{"errors": null}', '{"errors": "0"}',
+    '{}', '{"errors": true}', '{"errors": -1}', '{"errors":',
+)
+for response in responses:
+    try:
+        sample = json.loads(response)
+    except json.JSONDecodeError:
+        print("invalid JSON")
+        continue
+    if "errors" not in sample:
+        print("field absent")
+    elif sample["errors"] is None:
+        print("explicit null")
+    elif type(sample["errors"]) is not int:
+        print("wrong type")
+    elif sample["errors"] < 0:
+        print("negative counter")
+    else:
+        print("error change:", sample["errors"] - older)
+```
+
+**Expected result.** The first two responses print `error change: 3` and `error change: 0`. The other responses print `explicit null`, `wrong type`, `field absent`, `wrong type`, `negative counter` and `invalid JSON`. Keep those states separate in your record. A numeric difference still needs matching interfaces and counter definitions, a known time interval and evidence of continuity before you report a rate.
+
 ## Evaluate a network assistant for CCNA v2.0 (5.1–5.3)
 
 An agentic assistant can select and run permitted steps from a task description. In a network incident, limit those steps to approved read-only evidence. Keep requests to change VLANs, routes or access policy with the operator and the change process. Compare the collected output with current device state when times or identifiers differ.

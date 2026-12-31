@@ -182,6 +182,59 @@ ipv6 route 2001:db8:3::/64 2001:db8:2::2 200
 2. The **floating network routes** have distance 200. Check the configuration for both while the primary network routes still win. Remove the host and default pairs with their exact `no` forms to isolate network failover.
 3. Shut R1 G0/0 in this copy. Expect the /24 and /64 to move to G0/1 via `192.0.2.6` and `2001:db8:2::2`. Repeat both pings. Restore G0/0 with `no shutdown` and verify the primary next hops return. Both paths end on R2, so this test covers a link failure only.
 
+### Check route predictions without a router
+
+Save the worksheet as `route-worksheet.py` and run `python3 route-worksheet.py` to check the eight supplied static routes. Predict the winning prefix and next hop for each loopback first. The model picks the lowest distance among reachable routes to the same prefix, then uses the longest installed match. `backup` uses the G0/1 next hops above. The link state is supplied to the worksheet.
+
+```python
+from ipaddress import ip_address, ip_network
+
+routes = (
+    ("default", "0.0.0.0/0", "192.0.2.2", 1),
+    ("default", "::/0", "2001:db8:1::2", 1),
+    ("network", "198.51.100.0/24", "192.0.2.2", 1),
+    ("network", "2001:db8:3::/64", "2001:db8:1::2", 1),
+    ("host", "198.51.100.10/32", "192.0.2.2", 1),
+    ("host", "2001:db8:3::10/128", "2001:db8:1::2", 1),
+    ("backup", "198.51.100.0/24", "192.0.2.6", 200),
+    ("backup", "2001:db8:3::/64", "2001:db8:2::2", 200),
+)
+
+
+def lookup(destination, enabled, primary_up):
+    installed = {}
+    for role, prefix, next_hop, distance in routes:
+        if role not in enabled or (role != "backup" and not primary_up):
+            continue
+        network = ip_network(prefix)
+        if network not in installed or distance < installed[network][1]:
+            installed[network] = (next_hop, distance)
+    address = ip_address(destination)
+    matches = [network for network in installed if address in network]
+    if not matches:
+        return "no match"
+    best = max(matches, key=lambda network: network.prefixlen)
+    return f"{best} via {installed[best][0]}"
+
+
+stages = (
+    ("defaults", {"default"}, True),
+    ("networks", {"default", "network"}, True),
+    ("hosts", {"default", "network", "host"}, True),
+    ("before failover", {"network", "backup"}, True),
+    ("after failover", {"network", "backup"}, False),
+    ("restored", {"network", "backup"}, True),
+)
+for stage, enabled, primary_up in stages:
+    print(stage)
+    for destination in ("198.51.100.10", "2001:db8:3::10"):
+        print(" ", lookup(destination, enabled, primary_up))
+for destination in ("203.0.113.10", "2001:db8:40::10"):
+    print(destination, lookup(destination, {"network", "backup"}, True))
+```
+
+**Expected result.** The prefix lengths for IPv4 and IPv6 progress through `/0` and `/0`, `/24` and `/64`, then `/32` and `/128`. After removing the host and default routes, the `/24` and `/64` win again. The backup next hops appear only in the failover stage. The primary next hops return when restored. Both outside addresses print `no match`. Record the selected paths as worksheet evidence. Use the router exercise for interface, neighbor and packet results.
+
 ## Compare OSPF network types (3.4)
 
 Return to the saved Lab 3 topology. Record `show ip ospf interface g0/1` on R1 and the equivalent for R2 G0/0. On broadcast Ethernet, identify the elected DR and BDR. A higher-priority router arriving after the election does not displace a healthy DR.

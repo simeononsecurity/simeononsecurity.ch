@@ -54,6 +54,8 @@ Do not configure every feature at once. The Network Access lesson creates VLANs 
 
 Packet Tracer models a subset of production features. When a device lacks a feature, study its syntax and use a supplied output example. Label the task `simulated` or `not run`. Never claim a simulator proves live wireless controller, VPN, API, or automation behavior.
 
+Use the [route prediction worksheet](/ccna/ip-connectivity-routing-ospf-static-routes/#check-route-predictions-without-a-router) and [JSON counter worksheet](/ccna/automation-programmability-apis-ansible-sdwan/#check-json-counter-values) with Python 3. Record the expected and observed worksheet results separately from packet tests and device output.
+
 ## Final practical assessment
 
 Save a clean copy. Ask another person to insert one fault, or insert the following yourself and hide the answer until diagnosis: change S2's trunk native VLAN, shut R1's link to R2, or place a deny ACL before an intended permit. For each fault, record the baseline, symptom, affected path, two candidate causes, the command or packet test, the observed result, one correction, and the restored result. Then restore the clean project.
