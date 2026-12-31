@@ -52,6 +52,7 @@ Raadpleeg de [PDF van N10-009, versie 6.0](https://lecbyo.files.cmp.optimizely.c
 - Vergelijking van LAN, WAN, MAN, PAN en WLAN
 - Reikwijdte en typische toepassingen per netwerktype
 - Het verschil tussen client-server- en peer-to-peernetwerken
+- ICMP en HTTP via een router volgen, herstel van de uplink controleren en moderne netwerkontwerpen vergelijken
 
 ### [Kabels, connectoren en IP-adressering (in het Engels)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/) {#kabels-connectoren-en-ip-adressering}
 

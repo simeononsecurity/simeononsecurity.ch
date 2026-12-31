@@ -52,6 +52,7 @@ coverCaption: "ネットワーキングのキャリアを後押しする"
 - LAN、WAN、MAN、PAN、WLANの比較
 - 各ネットワーク種別の範囲と典型的なユースケースの理解
 - クライアントサーバー型ネットワークとピアツーピア型ネットワークの違い
+- ルーターを通過するICMPとHTTPを追跡し、リンク復旧を確認し、現代のネットワーク方式を比較
 
 ### [ケーブル、コネクター、IPアドレス指定 (英語)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/) {#ケーブルコネクターipアドレス指定}
 

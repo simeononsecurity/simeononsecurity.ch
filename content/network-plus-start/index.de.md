@@ -52,6 +52,7 @@ Die aktuellen Themenbezeichnungen stehen im Dokument [N10-009, Version 6.0 (PDF)
 - Vergleich von LAN, WAN, MAN, PAN und WLAN
 - Umfang und typische Einsatzfälle der einzelnen Netzwerktypen
 - Unterschied zwischen Client-Server- und Peer-to-Peer-Netzen
+- ICMP und HTTP über einen Router verfolgen, die Wiederherstellung des Uplinks prüfen und moderne Netzwerkentwürfe vergleichen
 
 ### [Kabel, Steckverbinder und IP-Adressierung (auf Englisch)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/) {#kabel-steckverbinder-und-ip-adressierung}
 

@@ -52,6 +52,7 @@ coverCaption: "助力你的网络职业生涯"
 - 比较与对照 LAN、WAN、MAN、PAN 与 WLAN
 - 理解每种网络类型的范围与典型使用场景
 - 区分客户端-服务器网络与对等网络
+- 跨路由器追踪 ICMP 和 HTTP，验证链路恢复并比较现代网络设计
 
 ### [线缆、连接器与 IP 编址 (英语)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/) {#线缆连接器与-ip-编址}
 

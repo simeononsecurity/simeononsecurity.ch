@@ -52,6 +52,7 @@ Per i nomi aggiornati degli argomenti, consulta il [PDF di N10-009, versione 6.0
 - Confronto tra LAN, WAN, MAN, PAN e WLAN
 - Comprensione dell'ambito e dei casi d'uso tipici di ogni tipo di rete
 - Differenza tra reti client-server e peer-to-peer
+- Seguire ICMP e HTTP attraverso un router, verificare il ripristino del collegamento e confrontare progetti di rete moderni
 
 ### [Cavi, connettori e indirizzamento IP (in inglese)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/) {#cavi-connettori-e-indirizzamento-ip}
 

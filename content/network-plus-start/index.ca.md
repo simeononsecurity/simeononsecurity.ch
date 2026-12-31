@@ -52,6 +52,7 @@ Per als noms actuals dels temes, consulta els objectius del document [N10-009, v
 - Comparació de LAN, WAN, MAN, PAN i WLAN
 - Comprensió de l'abast i dels casos d'ús típics de cada tipus de xarxa
 - Diferència entre xarxes client-servidor i d'igual a igual
+- Seguiment d’ICMP i HTTP per un encaminador, comprovació de la recuperació de l’enllaç i comparació de dissenys de xarxa
 
 ### [Cables, connectors i adreçament IP (en anglès)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/) {#cables-connectors-i-adreçament-ip}
 

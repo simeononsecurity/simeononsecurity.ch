@@ -52,6 +52,7 @@ Aktualne nazwy tematów znajdziesz w dokumencie [N10-009, wersja 6.0 (PDF)](http
 - Porównanie sieci LAN, WAN, MAN, PAN i WLAN
 - Zrozumienie zasięgu i typowych zastosowań każdego typu sieci
 - Rozróżnienie sieci klient-serwer i sieci równorzędnych
+- Śledzenie ICMP i HTTP przez router, sprawdzenie naprawy łącza i porównanie nowoczesnych projektów sieci
 
 ### [Kable, złącza i adresowanie IP (po angielsku)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/) {#kable-złącza-i-adresowanie-ip}
 

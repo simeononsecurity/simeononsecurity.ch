@@ -52,6 +52,7 @@ Consultez le document [N10-009, version 6.0 (PDF)](https://lecbyo.files.cmp.opti
 - Comparaison des réseaux LAN, WAN, MAN, PAN et WLAN
 - Compréhension de la portée et des cas d'usage typiques de chaque type de réseau
 - Distinction entre les réseaux client-serveur et pair à pair
+- Suivre ICMP et HTTP sur un routeur, vérifier le rétablissement de la liaison et comparer des architectures réseau modernes
 
 ### [Câbles, connecteurs et adressage IP (en anglais)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/) {#câbles-connecteurs-et-adressage-ip}
 

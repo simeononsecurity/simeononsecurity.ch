@@ -52,6 +52,7 @@ Consulte o documento [N10-009, versão 6.0 (PDF)](https://lecbyo.files.cmp.optim
 - Comparação entre LAN, WAN, MAN, PAN e WLAN
 - Entendimento do escopo e dos casos de uso típicos de cada tipo de rede
 - Diferenciação entre redes cliente-servidor e ponto a ponto
+- Rastrear ICMP e HTTP por um roteador, verificar a recuperação do enlace e comparar projetos de redes modernas
 
 ### [Cabos, conectores e endereçamento IP (em inglês)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/) {#cabos-conectores-e-endereçamento-ip}
 

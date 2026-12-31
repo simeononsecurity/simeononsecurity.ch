@@ -52,6 +52,7 @@ Consultă [N10-009, versiunea 6.0 (PDF)](https://lecbyo.files.cmp.optimizely.com
 - Compararea LAN, WAN, MAN, PAN și WLAN
 - Înțelegerea sferei și a cazurilor de utilizare tipice pentru fiecare tip de rețea
 - Diferențierea între rețelele client-server și peer-to-peer
+- Urmărirea ICMP și HTTP printr-un router, verificarea restabilirii legăturii și compararea proiectelor de rețea moderne
 
 ### [Cabluri, conectori și adresare IP (în engleză)](https://simeononsecurity.com/network-plus/cables-connectors-ip-addressing-guide/) {#cabluri-conectori-și-adresare-ip}
 
