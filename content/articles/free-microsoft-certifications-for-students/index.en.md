@@ -1,7 +1,7 @@
 ---
 title: "Free Microsoft Certifications for Students and Graduates"
 date: 2023-02-20
-lastmod: 2026-10-11
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Review free Microsoft certification opportunities for students, including eligibility, available exams, and enrollment steps."
@@ -54,7 +54,7 @@ To learn more about the AI Fundamentals certification (AI-900), you can visit th
 
 ### Microsoft 365 Fundamentals (MS-900)
 
-The **Microsoft 365 Fundamentals certification (MS-900)** is a valuable certification offered by Microsoft that provides a foundational understanding of Microsoft 365 cloud services. This certification covers a range of topics including cloud concepts, core Microsoft 365 services, security, compliance, privacy, and trust.
+Microsoft [retired the MS-900 exam](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ms-900) on March 31, 2026. Students can still use its study guide to learn cloud concepts, core Microsoft 365 services, security, compliance, privacy, and trust. If your goal is an exam or credential, check its current registration page and voucher eligibility before planning to book. The rest of this section describes the retired curriculum.
 
 By earning the Microsoft 365 Fundamentals certification, individuals gain essential knowledge and skills related to Microsoft 365. This certification equips them with a solid understanding of cloud computing concepts, the core services available in Microsoft 365, and the various aspects of security, compliance, privacy, and trust associated with Microsoft 365.
 

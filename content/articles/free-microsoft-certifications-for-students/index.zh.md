@@ -1,7 +1,7 @@
 ---
 title: "面向学生和毕业生的免费 Microsoft 认证"
 date: 2023-02-20
-lastmod: 2026-11-13
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "了解面向学生的免费 Microsoft 认证、资格要求、可选考试和报名步骤。"
@@ -55,7 +55,7 @@ Microsoft Azure 提供开发和部署 AI 解决方案的平台。AI Fundamentals
 
 ### Microsoft 365 Fundamentals (MS-900)
 
-**Microsoft 365 Fundamentals 认证 (MS-900)** 介绍 Microsoft 365 云服务的基础知识。内容包括云概念、Microsoft 365 核心服务、安全、合规、隐私和信任。
+[Microsoft 已停办 MS-900 考试](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ms-900)，停办日期为 2026 年 3 月 31 日。学习指南仍适合用于了解云概念、Microsoft 365 核心服务、安全、合规、隐私和信任。如果你的目标是参加考试或取得认证，请在预约前核对现行报名页面和考试券资格。本节其余内容介绍已停用的课程大纲。
 
 通过 MS-900，你将了解 Microsoft 365 及其核心服务。认证也介绍云计算，以及 Microsoft 365 中与安全、合规、隐私和信任有关的内容。
 

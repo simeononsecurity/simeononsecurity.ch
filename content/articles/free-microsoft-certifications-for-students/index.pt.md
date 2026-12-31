@@ -1,7 +1,7 @@
 ---
 title: "Certificações Microsoft gratuitas para estudantes e recém-formados"
 date: 2023-02-20
-lastmod: 2026-11-13
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Conheça as certificações Microsoft gratuitas para estudantes, os requisitos, os exames disponíveis e as etapas de inscrição."
@@ -55,7 +55,7 @@ Consulte a documentação oficial da Microsoft: [AI Fundamentals (AI-900)](https
 
 ### Microsoft 365 Fundamentals (MS-900)
 
-A certificação **Microsoft 365 Fundamentals (MS-900)** apresenta os serviços de nuvem do Microsoft 365. Ela aborda conceitos de nuvem, principais serviços do Microsoft 365, segurança, conformidade, privacidade e confiança.
+[A Microsoft retirou o exame MS-900](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ms-900) em 31 de março de 2026. O guia de estudo ainda ajuda a aprender conceitos de nuvem, os principais serviços do Microsoft 365, segurança, conformidade, privacidade e confiança. Se você precisa de um exame ou credencial, confira a página de inscrição atual e os requisitos do voucher antes de agendar. O restante desta seção descreve o currículo retirado.
 
 Com o MS-900, você conhece o Microsoft 365 e seus serviços essenciais. A certificação também aborda computação em nuvem e os aspectos de segurança, conformidade, privacidade e confiança associados ao Microsoft 365.
 

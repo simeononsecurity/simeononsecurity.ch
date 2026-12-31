@@ -1,7 +1,7 @@
 ---
 title: "Gratis Microsoft-certificeringen voor studenten en afgestudeerden"
 date: 2023-02-20
-lastmod: 2026-12-03
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Bekijk gratis Microsoft-certificeringen voor studenten, met informatie over toelating, beschikbare examens en inschrijving."
@@ -55,7 +55,7 @@ Meer informatie vind je in de officiële Microsoft-documentatie: [AI Fundamental
 
 ### Microsoft 365 Fundamentals (MS-900)
 
-De certificering **Microsoft 365 Fundamentals (MS-900)** geeft een basisinzicht in de cloudservices van Microsoft 365. Onderwerpen zijn cloudconcepten, de belangrijkste Microsoft 365-services, beveiliging, compliance, privacy en vertrouwen.
+[Microsoft heeft het examen MS-900 beëindigd](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ms-900) op 31 maart 2026. De studiegids blijft bruikbaar voor cloudconcepten, de belangrijkste Microsoft 365-diensten, beveiliging, naleving, privacy en vertrouwen. Wie een examen wil afleggen of een certificaat wil behalen, controleert vóór het boeken de actuele aanmeldpagina en de voorwaarden voor een voucher. De rest van dit onderdeel beschrijft het voormalige programma.
 
 Met MS-900 leer je over Microsoft 365 en de beschikbare kernservices. Je krijgt ook inzicht in cloudcomputing en in beveiliging, compliance, privacy en vertrouwen binnen Microsoft 365.
 

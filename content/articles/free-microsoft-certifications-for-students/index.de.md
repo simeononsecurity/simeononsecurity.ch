@@ -1,7 +1,7 @@
 ---
 title: "Kostenlose Microsoft-Zertifizierungen für Studierende und Absolventen"
 date: 2023-02-20
-lastmod: 2026-11-13
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Informiere dich über kostenlose Microsoft-Zertifizierungen für Studierende, Voraussetzungen, Prüfungen und Anmeldung."
@@ -55,7 +55,7 @@ Weitere Informationen findest du in der offiziellen Microsoft-Dokumentation: [AI
 
 ### Microsoft 365 Fundamentals (MS-900)
 
-Die Zertifizierung **Microsoft 365 Fundamentals (MS-900)** vermittelt Grundlagen zu den Cloudservices von Microsoft 365. Sie behandelt Cloudkonzepte, zentrale Microsoft-365-Dienste, Sicherheit, Compliance, Datenschutz und Vertrauen.
+[Microsoft hat die Prüfung MS-900](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ms-900) am 31. März 2026 eingestellt. Der Lernleitfaden eignet sich weiterhin für Cloud-Konzepte, zentrale Microsoft-365-Dienste, Sicherheit, Compliance, Datenschutz und Vertrauen. Wenn du eine Prüfung oder einen Abschluss anstrebst, prüfe vor der Buchung die aktuelle Anmeldeseite und die Bedingungen für einen Prüfungsgutschein. Der restliche Abschnitt beschreibt den früheren Lehrplan.
 
 Mit MS-900 lernst du Microsoft 365 und seine Kerndienste kennen. Die Zertifizierung behandelt auch Cloud Computing und die zugehörigen Aspekte Sicherheit, Compliance, Datenschutz und Vertrauen.
 

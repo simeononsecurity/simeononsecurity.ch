@@ -1,7 +1,7 @@
 ---
 title: "Certificări Microsoft gratuite pentru studenți și absolvenți"
 date: 2023-02-20
-lastmod: 2026-11-13
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Află despre certificările Microsoft gratuite pentru studenți, condițiile de eligibilitate, examenele disponibile și înscriere."
@@ -55,7 +55,7 @@ Consultă documentația oficială Microsoft: [AI Fundamentals (AI-900)](https://
 
 ### Microsoft 365 Fundamentals (MS-900)
 
-Certificarea **Microsoft 365 Fundamentals (MS-900)** prezintă serviciile cloud Microsoft 365. Acoperă concepte cloud, servicii Microsoft 365 de bază, securitate, conformitate, confidențialitate și încredere.
+[Microsoft a retras examenul MS-900](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ms-900) la 31 martie 2026. Ghidul de studiu rămâne util pentru conceptele de cloud, serviciile de bază Microsoft 365, securitate, conformitate, confidențialitate și încredere. Dacă urmărești un examen sau o acreditare, verifică pagina actuală de înscriere și eligibilitatea pentru voucher înainte de rezervare. Restul secțiunii descrie programa retrasă.
 
 Cu MS-900 afli despre Microsoft 365 și serviciile sale principale. Certificarea tratează și cloud computing, precum și aspectele de securitate, conformitate, confidențialitate și încredere asociate cu Microsoft 365.
 

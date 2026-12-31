@@ -1,7 +1,7 @@
 ---
 title: "学生・卒業生向けの無料 Microsoft 認定資格"
 date: 2023-02-20
-lastmod: 2026-11-13
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "学生向け無料 Microsoft 認定資格の対象条件、試験、登録方法を紹介します。"
@@ -55,7 +55,7 @@ Microsoft Azure は AI の開発と導入に使えるプラットフォームで
 
 ### Microsoft 365 Fundamentals (MS-900)
 
-**Microsoft 365 Fundamentals 認定（MS-900）**。Microsoft 365 のクラウド サービスについて基礎を学べます。対象はクラウドの概念、主要な Microsoft 365 サービス、セキュリティ、コンプライアンス、プライバシー、信頼性です。
+[Microsoft は MS-900 試験を終了しました](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ms-900)。終了日は 2026 年 3 月 31 日です。学習ガイドはクラウドの概念、Microsoft 365 の主要サービス、セキュリティ、コンプライアンス、プライバシー、信頼の学習に引き続き役立ちます。受験や資格取得が目的なら、予約前に現在の申し込みページとバウチャーの対象条件を確認してください。この節の残りは旧カリキュラムの説明です。
 
 MS-900 では Microsoft 365 とその主要サービスについて学びます。クラウド コンピューティングと、Microsoft 365 におけるセキュリティ、コンプライアンス、プライバシー、信頼性も扱います。
 

@@ -1,7 +1,7 @@
 ---
 title: "Darmowe certyfikaty Microsoft dla studentów i absolwentów"
 date: 2023-02-20
-lastmod: 2026-11-13
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Poznaj bezpłatne certyfikaty Microsoft dla studentów, wymagania, dostępne egzaminy i sposób rejestracji."
@@ -55,7 +55,7 @@ Więcej informacji znajdziesz w oficjalnej dokumentacji Microsoft: [AI Fundament
 
 ### Microsoft 365 Fundamentals (MS-900)
 
-Certyfikat **Microsoft 365 Fundamentals (MS-900)** wprowadza w usługi chmurowe Microsoft 365. Obejmuje pojęcia związane z chmurą, podstawowe usługi Microsoft 365, bezpieczeństwo, zgodność, prywatność i zaufanie.
+[Microsoft wycofał egzamin MS-900](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ms-900) 31 marca 2026 r. Przewodnik nadal pomaga poznać pojęcia chmurowe, podstawowe usługi Microsoft 365, bezpieczeństwo, zgodność, prywatność i zaufanie. Jeśli zależy ci na egzaminie lub poświadczeniu, przed rezerwacją sprawdź aktualną stronę rejestracji i warunki uzyskania kuponu. Pozostała część sekcji opisuje wycofany program.
 
 Zdobywając MS-900, poznasz Microsoft 365 i jego podstawowe usługi. Nauczysz się także pojęć dotyczących chmury oraz zagadnień bezpieczeństwa, zgodności, prywatności i zaufania w Microsoft 365.
 
