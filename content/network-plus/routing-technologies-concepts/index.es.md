@@ -1,9 +1,10 @@
 ---
-title: "Curso Network Plus: Protocolos de enrutamiento, conceptos y optimización"
+title: "CompTIA Network+ N10-009: selección de rutas y conmutación de la puerta de enlace"
 date: 2023-07-07
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Explore el mundo de las tecnologías y conceptos de enrutamiento, desde protocolos de enrutamiento dinámico como RIP, OSPF, EIGRP y BGP hasta protocolos de estado de enlace, vector distancia y enrutamiento híbrido, así como la configuración de enrutamiento estático y rutas por defecto."
+description: "Compara la preferencia de rutas, el prefijo más largo y la conmutación de la puerta de enlace. Verifica OSPF para N10-009."
 genre: ["Tecnología", "Red", "Enrutamiento", "Protocolos de red", "Gestión de redes", "Enrutamiento dinámico", "Enrutamiento estático", "Gestión del ancho de banda", "Calidad del servicio", "Dispositivos de red"]
 tags: ["tecnologías de enrutamiento", "protocolos de enrutamiento dinámico", "RIP", "OSPF", "EIGRP", "BGP", "estado del enlace", "vector distancia", "protocolos de encaminamiento híbridos", "enrutamiento estático", "rutas por defecto", "distancia administrativa", "ruta exterior", "enrutamiento interior", "tiempo de vivir", "gestión del ancho de banda", "moldeado del tráfico", "calidad del servicio", "dispositivos de red", "routers", "interruptores", "cortafuegos", "balanceadores de carga", "puntos de acceso", "optimización de la red", "rendimiento de la red", "seguridad de la red", "arquitectura de red", "tráfico de red"]
 cover: "/img/cover/An_illustration_of_interconnected_network_devi.webp"
@@ -23,17 +24,17 @@ En el mundo interconectado de hoy en día, el enrutamiento eficiente de la red e
 
 Los protocolos de enrutamiento dinámico están diseñados para automatizar el proceso de intercambio de información de enrutamiento entre routers. Se adaptan a los cambios en la red, como modificaciones en la topología o fallos en los enlaces, actualizando dinámicamente las tablas de enrutamiento. Veamos algunos de los protocolos de enrutamiento dinámico más utilizados:
 
-### Protocolo de enrutamiento de Internet (RIP)
+### Protocolo de información de enrutamiento (RIP) {#protocolo-de-enrutamiento-de-internet-rip}
 
-El Routing Internet Protocol (RIP) es un protocolo de enrutamiento vector distancia que funciona en base al número de saltos entre routers. Utiliza la métrica de recuento de saltos para determinar la mejor ruta hacia una red de destino. RIP es compatible con IPv4 e IPv6 y es adecuado para redes pequeñas y medianas.
+RIP es un protocolo de vector de distancia que usa el número de saltos como métrica predeterminada. El valor 16 indica que el destino es inalcanzable. RIPv2 anuncia rutas IPv4. Para IPv6 se usa RIPng. [Especificación de RIPv2](https://www.rfc-editor.org/rfc/rfc2453) · [Especificación de RIPng](https://www.rfc-editor.org/rfc/rfc2080)
 
 ### Abrir primero el camino más corto (OSPF)
 
-Open Shortest Path First (OSPF) es un protocolo de enrutamiento de estado de enlace que calcula la ruta más corta a un destino utilizando el algoritmo de Dijkstra. Tiene en cuenta varias métricas, como el ancho de banda, el retardo y la fiabilidad, para determinar la ruta óptima. OSPF se utiliza ampliamente en redes de grandes empresas debido a su escalabilidad y rápida convergencia.
+OSPF usa el algoritmo de Dijkstra y suma los costes de salida de las interfaces. Prefiere el menor coste total. Algunos equipos calculan el coste predeterminado según el ancho de banda. Comprueba el ancho de banda de referencia y los costes configurados. [RFC 2328, sección 16](https://www.rfc-editor.org/rfc/rfc2328#section-16)
 
 ### Protocolo de Enrutamiento de Pasarela Interior Mejorado (EIGRP)
 
-Enhanced Interior Gateway Routing Protocol (EIGRP) es un protocolo de enrutamiento híbrido desarrollado por Cisco. Combina las mejores características de los protocolos de vector distancia y de estado de enlace. EIGRP utiliza el algoritmo de actualización difusa (DUAL) para calcular las rutas y ofrece funciones avanzadas como el equilibrio de carga de coste desigual y el resumen de rutas.
+Cisco desarrolló EIGRP como protocolo avanzado de vector de distancia. Algunos materiales lo llaman híbrido. Usa el algoritmo DUAL y admite balanceo entre rutas de coste desigual y resumen de rutas.
 
 ### Protocolo de Pasarela Fronteriza (BGP)
 
@@ -45,7 +46,7 @@ Los protocolos de enrutamiento se pueden clasificar en estado de enlace, vector 
 
 ### Protocolos de enrutamiento de estado de enlace
 
-Los protocolos de enrutamiento de estado de enlace, como OSPF, mantienen un mapa detallado de toda la red mediante el intercambio de información de estado de enlace entre routers. Cada router construye una base de datos topológica que le permite calcular la mejor ruta hacia una red de destino en función de varias métricas.
+Los routers OSPF sincronizan en cada área una base de datos de estado de enlace y usan sus costes para calcular caminos. Los routers de frontera anuncian prefijos alcanzables entre áreas.
 
 ### Protocolos de enrutamiento vector distancia
 
@@ -53,7 +54,7 @@ Los protocolos de enrutamiento vectorial de distancia, como RIP, utilizan una m�
 
 ### Protocolos de enrutamiento híbridos
 
-Los protocolos de enrutamiento híbridos, como EIGRP, combinan las características de los protocolos de estado de enlace y vector distancia. Mantienen una tabla de topología similar a la de los protocolos de estado de enlace, pero utilizan algoritmos de vector distancia para calcular las rutas. Los protocolos híbridos ofrecen las ventajas de una convergencia más rápida y una sobrecarga reducida.
+EIGRP mantiene una tabla con los destinos y caminos anunciados por sus vecinos. DUAL evalúa esos caminos e identifica alternativas utilizables. Esta tabla cumple una función distinta de la base de datos de enlaces de un área OSPF.
 
 ## Enrutamiento estático y rutas por defecto
 
@@ -67,7 +68,7 @@ Una ruta por defecto, también conocida como pasarela de último recurso, se uti
 
 ### Distancia administrativa
 
-La distancia administrativa (AD) es un valor asignado a los protocolos de enrutamiento para determinar la prioridad de las rutas cuando se ejecutan varios protocolos en un enrutador. Los valores más bajos de distancia administrativa indican una mayor prioridad para un protocolo de enrutamiento en particular. Por ejemplo, OSPF tiene una AD menor (110) que RIP (120), por lo que las rutas OSPF tendrán preferencia sobre las rutas RIP.
+La distancia administrativa (AD) prioriza fuentes que ofrecen rutas utilizables al mismo prefijo. Cisco IOS usa 110 para OSPF y 120 para RIP de forma predeterminada. Con el mismo prefijo se prefiere OSPF. La AD es local y configurable. [Referencia de Cisco sobre distancia administrativa](https://www.cisco.com/c/en/us/support/docs/ip/border-gateway-protocol-bgp/15986-admin-distance.html)
 
 ### Enrutamiento Exterior vs. Enrutamiento Interior
 
@@ -75,7 +76,7 @@ Los protocolos de enrutamiento exterior, como BGP, se utilizan para intercambiar
 
 ### Tiempo de vida (TTL)
 
-Time to Live (TTL) es un campo en los paquetes IP que especifica el número máximo de saltos que un paquete puede recorrer antes de ser descartado. Evita que los paquetes circulen indefinidamente por la red si hay un bucle de enrutamiento u otros problemas. Cada router disminuye el valor TTL a medida que el paquete atraviesa la red.
+El tiempo de vida (TTL) limita cuánto tiempo permanece en tránsito un paquete IPv4. Cada router que lo reenvía resta al menos uno. En IPv6, cada reenvío resta uno del límite de saltos. El paquete se descarta al llegar a cero. [Reenvío en IPv4](https://www.rfc-editor.org/rfc/rfc1812#section-5.2.4.3) · [Cabecera IPv6](https://www.rfc-editor.org/rfc/rfc8200#section-3)
 
 ## Gestión del ancho de banda
 
@@ -115,7 +116,7 @@ Al dominar las **tecnologías y conceptos de enrutamiento**, los administradores
 
 ## Objetivos del examen sobre selección de rutas y redundancia de puertas de enlace
 
-Al reenviar, gana el prefijo de destino coincidente más largo. Para un mismo prefijo, la distancia administrativa o preferencia selecciona el origen. Su métrica y política determinan la ruta. No compares métricas de protocolos distintos. La ruta predeterminada solo se usa si falta una coincidencia más específica.
+Cada protocolo usa sus métricas y políticas para elegir candidatos. Entre rutas utilizables para el mismo prefijo, la preferencia o la distancia administrativa decide qué fuente se instala. El reenvío usa el prefijo instalado más largo que encaja con el destino en la tabla de reenvío (FIB). La ruta por defecto se aplica si no hay una coincidencia más específica.
 
 N10-009 cita BGP, EIGRP y OSPF para el enrutamiento dinámico. EIGRP es un protocolo avanzado de vector de distancia. Algunos textos lo llaman híbrido, aunque no crea el mapa topológico completo de OSPF. RIP y RIPng sirven de contraste y no figuran en los objetivos actuales. RIPv2 transporta rutas IPv4 y RIPng es la versión independiente para IPv6.
 
@@ -142,3 +143,33 @@ Usa este registro ficticio de **FHRP** para la comprobación. Ambas puertas solo
 **Decisión.** Los roles cambiaron según lo previsto, pero el servicio no se recuperó. Comprueba la ruta ascendente de B y el camino de vuelta. Conserva la VIP del cliente y repite la solicitud tras la reparación.
 
 ______
+
+### Decide qué ruta se instala y cuál reenvía el tráfico (objetivo 2.1)
+
+Para `192.0.2.0/24`, OSPF ofrece coste 30 con AD 110 y RIP ofrece dos saltos con AD 120. Ambos saltos siguientes son accesibles. Con los valores predeterminados de Cisco se instala OSPF para ese prefijo idéntico. Coste y número de saltos son medidas distintas.
+
+La ruta estática por defecto con AD 1 también está instalada. El tráfico a `192.0.2.40` sigue la /24 y el destinado a `203.0.113.7` usa la ruta por defecto. Si OSPF se retira y RIP sigue siendo válido, se instala la /24 de RIP. Registra el prefijo, el origen, el siguiente salto y el resultado de una prueba de servicio después del cambio.
+
+## Siguientes pasos
+
+Continúa con [Gestión del ancho de banda y QoS (en inglés)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/) o vuelve al [curso Network+](/network-plus-start/).
+
+## Laboratorio progresivo, punto de control 06: enrutamiento
+
+Amplía la [topología compartida del curso](/network-plus-start/#laboratorio-progresivo-n10-009) en una copia aislada del simulador. Guarda el estado inicial con el nombre `06-before`.
+
+Prepara un diagrama, una configuración, una captura, un registro, un ticket o un informe de pruebas. Incluye la coincidencia del prefijo más largo, origen, métricas, rutas estáticas y por defecto, coste OSPF, NAT, PAT, FHRP, VIP y subinterfaces. Relaciona cada decisión con R1, R2, SW1, SW2, AP1, SRV1 o un equipo de la topología. Registra resultados esperados y observados.
+
+### Introducir un fallo y recuperarse
+
+Añade una ruta más específica con un siguiente salto incorrecto. Guarda pruebas de la ruta y el trazado. Elimina la ruta.
+
+### Entrega y criterio de aprobación
+
+Entrega `06-routing-technologies-concepts.md` con propósito, nodos afectados, riesgo, reversión y pruebas del estado inicial, fallo, recuperación y limpieza. El registro cubre todos los temas, respalda el diagnóstico y demuestra la recuperación del servicio y la limpieza.
+
+[Punto de control anterior](/network-plus/network-services-connectivity-options-architecture/) | [Punto de control siguiente (en inglés)](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/)
+
+### Recorrido reproducible y registro de ejemplo
+
+Usa las subinterfaces y rutas del curso. Configura OSPF en R1 con `router ospf 1`, `network 10.10.0.0 0.0.255.255 area 0` y `network 10.255.0.0 0.0.0.3 area 0`. En R2, añade `network 10.255.0.0 0.0.0.3 area 0` y `network 198.51.100.1 0.0.0.0 area 0`. Verifica con `show ip ospf neighbor` y `show ip route ospf`. El vecino debe aparecer como `FULL` y R1 debe aprender `198.51.100.1/32`. Prueba el prefijo más largo con `show ip route <destination>`. Configura NAT/PAT solo en R2 después de identificar las interfaces interna y externa. Usa el registro FHRP suministrado, ya que el modelo tiene una sola puerta de enlace interna.

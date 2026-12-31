@@ -1,9 +1,10 @@
 ---
-title: "Netwerk Plus Cursus: Routing protocollen, concepten en optimalisatie"
+title: "CompTIA Network+ N10-009: routekeuze en herstel bij gatewayuitval"
 date: 2023-07-07
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Verken de wereld van routeringstechnologieën en -concepten, van dynamische routeringsprotocollen zoals RIP, OSPF, EIGRP en BGP tot link state, afstandsvector en hybride routeringsprotocollen, evenals de configuratie van statische routering en standaardroutes."
+description: "Vergelijk routevoorkeur, het langste prefix en gatewayovername voor N10-009. Verifieer OSPF en pakketdoorsturing in een lab."
 genre: ["Technologie", "Netwerken", "Routing", "Netwerkprotocollen", "Netwerkbeheer", "Dynamisch routeren", "Statisch routeren", "Beheer bandbreedte", "Kwaliteit van service", "Netwerkapparaten"]
 tags: ["routeringstechnologieën", "dynamische routeringsprotocollen", "RIP", "OSPF", "EIGRP", "BGP", "verbindingsstatus", "afstandsvector", "hybride routeringsprotocollen", "statische routing", "standaard routes", "administratieve afstand", "buitenrouting", "interne routering", "tijd om te leven", "bandbreedtebeheer", "vormgeving van verkeer", "kwaliteit van dienstverlening", "netwerkapparaten", "routers", "schakelaars", "firewalls", "loadbalancers", "toegangspunten", "netwerkoptimalisatie", "netwerkprestaties", "netwerkbeveiliging", "netwerkarchitectuur", "netwerkverkeer"]
 cover: "/img/cover/An_illustration_of_interconnected_network_devi.webp"
@@ -23,17 +24,17 @@ In de huidige onderling verbonden wereld is efficiënte netwerkroutering essenti
 
 Dynamische routeringsprotocollen zijn ontworpen om het uitwisselen van routeringsinformatie tussen routers te automatiseren. Ze passen zich aan aan netwerkveranderingen, zoals wijzigingen in de topologie of verbindingsfouten, door routeringstabellen dynamisch bij te werken. Laten we eens kijken naar enkele veelgebruikte dynamische routeringsprotocollen:
 
-### Routing Internet Protocol (RIP)
+### Routing Information Protocol (RIP) {#routing-internet-protocol-rip}
 
-Het Routing Internet Protocol (RIP) is een afstandsvectorrouteringsprotocol dat werkt op basis van het aantal hops tussen routers. Het gebruikt de hop count metric om het beste pad naar een bestemmingsnetwerk te bepalen. RIP ondersteunt zowel IPv4 als IPv6 en is geschikt voor kleine tot middelgrote netwerken.
+RIP is een afstandsvectorprotocol dat standaard het aantal hops als metriek gebruikt. Een metriek van 16 betekent dat de bestemming onbereikbaar is. RIPv2 verwerkt IPv4-routes en RIPng is het aparte protocol voor IPv6. [RIPv2-specificatie](https://www.rfc-editor.org/rfc/rfc2453) · [RIPng-specificatie](https://www.rfc-editor.org/rfc/rfc2080)
 
 ### Open kortste pad eerst (OSPF)
 
-Open Shortest Path First (OSPF) is een link state routeringsprotocol dat het kortste pad naar een bestemming berekent met behulp van het Dijkstra algoritme. Het houdt rekening met verschillende metrieken, zoals bandbreedte, vertraging en betrouwbaarheid, om de optimale route te bepalen. OSPF wordt veel gebruikt in grote bedrijfsnetwerken vanwege de schaalbaarheid en snelle convergentie.
+OSPF gebruikt het algoritme van Dijkstra en telt de uitgaande kosten van de interfaces op. Het pad met de laagste totale kosten heeft voorrang. Sommige apparaten baseren de standaardkosten op bandbreedte. Controleer de referentiebandbreedte en de ingestelde kosten. [RFC 2328, sectie 16](https://www.rfc-editor.org/rfc/rfc2328#section-16)
 
 ### Verbeterd intern routeringsprotocol (EIGRP)
 
-Enhanced Interior Gateway Routing Protocol (EIGRP) is een hybride routeringsprotocol ontwikkeld door Cisco. Het combineert de beste eigenschappen van zowel afstandsvector- als link state-protocollen. EIGRP gebruikt het Diffusing Update Algorithm (DUAL) om routes te berekenen en biedt geavanceerde functies zoals unequal-cost load balancing en route summarization.
+Cisco ontwikkelde EIGRP als uitgebreid afstandsvectorprotocol. Sommige leermiddelen noemen het hybride. EIGRP gebruikt DUAL en ondersteunt lastverdeling over routes met ongelijke kosten en routesamenvatting.
 
 ### Grensgatewayprotocol (BGP)
 
@@ -45,7 +46,7 @@ Routing protocollen kunnen gecategoriseerd worden in link state, afstandsvector 
 
 ### Link State Routeerprotocollen
 
-Link state routing protocollen, zoals OSPF, onderhouden een gedetailleerde kaart van het hele netwerk door link state informatie uit te wisselen tussen routers. Elke router bouwt een topologische database op, waardoor hij het beste pad naar een bestemmingsnetwerk kan berekenen op basis van verschillende metrieken.
+OSPF-routers synchroniseren binnen hun gebied een database van verbindingen en berekenen paden aan de hand van de verbindingskosten. Gebiedsgrensrouters adverteren bereikbare prefixen tussen gebieden.
 
 ### Afstandvectorrouteringsprotocollen
 
@@ -53,7 +54,7 @@ Afstandvectorrouteringsprotocollen, zoals RIP, gebruiken een eenvoudige metriek 
 
 ### Hybride routeringsprotocollen
 
-Hybride routeringsprotocollen, zoals EIGRP, combineren de eigenschappen van zowel link state- als afstandsvectorprotocollen. Ze onderhouden een topologietabel zoals link state protocollen, maar gebruiken distance vector algoritmen voor het berekenen van routes. Hybride protocollen bieden de voordelen van snellere convergentie en minder overhead.
+EIGRP houdt een tabel bij met bestemmingen en paden die buren melden. DUAL bepaalt welke alternatieven in aanmerking komen. Deze tabel verschilt van de verbindingsdatabase van een OSPF-gebied.
 
 ## Statische routing en standaard routes
 
@@ -67,7 +68,7 @@ Een standaardroute, ook wel gateway of last resort genoemd, wordt gebruikt als e
 
 ### Administratieve afstand
 
-Administratieve afstand (AD) is een waarde die aan routeringsprotocollen wordt toegekend om de prioriteit van routes te bepalen als er meerdere protocollen op een router worden uitgevoerd. Lagere administratieve afstandswaarden geven een hogere prioriteit aan voor een bepaald routeringsprotocol. OSPF heeft bijvoorbeeld een lagere AD (110) dan RIP (120), dus krijgen OSPF-routes de voorkeur boven RIP-routes.
+Administratieve afstand (AD) rangschikt bronnen die bruikbare routes naar hetzelfde prefix bieden. In Cisco IOS zijn de standaardwaarden 110 voor OSPF en 120 voor RIP. Bij hetzelfde prefix heeft OSPF voorrang. De afstand is lokaal en instelbaar. [Cisco-referentie over administratieve afstand](https://www.cisco.com/c/en/us/support/docs/ip/border-gateway-protocol-bgp/15986-admin-distance.html)
 
 ### Exterior vs. Interior routing
 
@@ -75,7 +76,7 @@ Externe routeringsprotocollen, zoals BGP, worden gebruikt om routeringsinformati
 
 ### Time to Live (TTL)
 
-Time to Live (TTL) is een veld in IP-pakketten dat het maximum aantal hops specificeert dat een pakket kan afleggen voordat het wordt weggegooid. Het voorkomt dat pakketten oneindig lang in het netwerk blijven circuleren als er een routeringslus of andere problemen zijn. Elke router verlaagt de TTL waarde terwijl het pakket door het netwerk reist.
+Time to Live (TTL) begrenst hoe lang een IPv4-pakket onderweg blijft. Elke router die het pakket doorstuurt, verlaagt de waarde met minstens één. IPv6 verlaagt de hoplimiet per doorstuurknooppunt met één. Bij nul wordt het pakket weggegooid. [IPv4-doorstuurregels](https://www.rfc-editor.org/rfc/rfc1812#section-5.2.4.3) · [IPv6-headerspecificatie](https://www.rfc-editor.org/rfc/rfc8200#section-3)
 
 ## Bandbreedtebeheer
 
@@ -115,7 +116,7 @@ Door **routingtechnologieën en -concepten** te beheersen, kunnen netwerkbeheerd
 
 ## Examendoelen voor routekeuze en redundante gateways
 
-Bij het doorsturen wint het langste overeenkomende bestemmingsprefix. Bij hetzelfde prefix bepaalt de administratieve afstand of voorkeur de bron. De metriek en het beleid van dat protocol bepalen vervolgens de route. Vergelijk geen metrieken van verschillende protocollen. De standaardroute geldt alleen zonder specifiekere overeenkomst.
+Elk protocol gebruikt zijn eigen metriek en beleid om kandidaten te kiezen. Bij bruikbare routes voor exact hetzelfde prefix bepaalt routevoorkeur of administratieve afstand welke bron wordt geïnstalleerd. Bij doorsturen zoekt de router in de forwarding-informatietabel (FIB) naar de langste overeenkomst. De standaardroute geldt als geen specifieker prefix overeenkomt.
 
 N10-009 noemt BGP, EIGRP en OSPF voor dynamische routering. EIGRP is een geavanceerd afstandsvectorprotocol. Sommige boeken noemen het hybride, maar het maakt geen volledige topologiekaart zoals OSPF. RIP en RIPng dienen ter vergelijking en ontbreken in de huidige doelen. RIPv2 vervoert IPv4-routes en RIPng is de aparte IPv6-versie.
 
@@ -142,3 +143,33 @@ Gebruik dit fictieve **FHRP**-overzicht als controle. De twee gateways bestaan a
 **Besluit.** De rollen wisselden zoals verwacht, maar de dienst bleef onbereikbaar. Controleer de route van gateway B naar het bovenliggende netwerk en de terugweg. Behoud het VIP op de client en herhaal het verzoek na herstel.
 
 ______
+
+### Bepaal welke route wordt geïnstalleerd en welke het verkeer gebruikt (doelstelling 2.1)
+
+Voor `192.0.2.0/24` biedt OSPF kosten 30 en AD 110. RIP biedt twee hops en AD 120. Beide volgende hops zijn bereikbaar. Met de Cisco-standaardwaarden wordt voor het gelijke prefix de OSPF-route geïnstalleerd. Kosten en het aantal hops zijn verschillende maten.
+
+De statische standaardroute met AD 1 is ook geïnstalleerd. `192.0.2.40` neemt de /24, `203.0.113.7` gebruikt de standaardroute. Als OSPF de route intrekt en de RIP-route geldig blijft, wordt de RIP-/24 geïnstalleerd. Leg prefix, routebron, volgende hop en het resultaat van een diensttest na de wijziging vast.
+
+## Volgende stappen
+
+Ga verder met [Bandbreedtebeheer en QoS (Engels)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/) of keer terug naar de [Network+-cursus](/network-plus-start/).
+
+## Praktijklab, stap 06: routering
+
+Breid de [gedeelde cursustopologie](/network-plus-start/#opbouwend-n10-009-lab) uit in een geïsoleerde kopie van de simulator. Sla de beginsituatie op als `06-before`.
+
+Maak een diagram, configuratie, opname, logboek, melding of testverslag. Behandel het langste prefix, routebronnen, metriek, statische en standaardroutes, OSPF-kosten, NAT, PAT, FHRP, VIP’s en subinterfaces. Koppel keuzes aan R1, R2, SW1, SW2, AP1, SRV1 of een eindpunt. Leg het verwachte en het waargenomen resultaat vast.
+
+### Storing invoeren en herstellen
+
+Voeg een specifiekere route toe met een verkeerde volgende hop. Leg route en pad vast en verwijder de route.
+
+### Inleveren en beoordelingscriterium
+
+Lever `06-routing-technologies-concepts.md` in met doel, betrokken knooppunten, risico, terugdraaiprocedure en bewijs van beginsituatie, storing, herstel en opruiming. Het verslag behandelt alle onderwerpen en onderbouwt diagnose, herstel en opruiming.
+
+[Vorige stap](/network-plus/network-services-connectivity-options-architecture/) | [Volgende stap (Engels)](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/)
+
+### Herhaalbare uitvoering en ingevuld voorbeeld
+
+Gebruik de subinterfaces en routes uit de cursus. Stel OSPF in op R1 met `router ospf 1`, `network 10.10.0.0 0.0.255.255 area 0` en `network 10.255.0.0 0.0.0.3 area 0`. Voeg op R2 `network 10.255.0.0 0.0.0.3 area 0` en `network 198.51.100.1 0.0.0.0 area 0` toe. Controleer met `show ip ospf neighbor` en `show ip route ospf`. Verwacht buurstatus `FULL` en route `198.51.100.1/32` op R1. Test het langste prefix met `show ip route <destination>`. Configureer NAT/PAT alleen op R2 nadat de interne en externe interfaces zijn bepaald. Gebruik het meegeleverde FHRP-verslag, want de begintopologie heeft één interne gateway.

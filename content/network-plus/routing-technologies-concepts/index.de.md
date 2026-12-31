@@ -1,9 +1,10 @@
 ---
-title: "Netzwerk-Plus-Kurs: Routing-Protokolle, -Konzepte und -Optimierung"
+title: "CompTIA Network+ N10-009: Routenwahl und Gateway-Umschaltung"
 date: 2023-07-07
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Lernen Sie die Welt der Routing-Technologien und -Konzepte kennen, von dynamischen Routing-Protokollen wie RIP, OSPF, EIGRP und BGP bis hin zu Link-State-, Distanzvektor- und Hybrid-Routing-Protokollen sowie der Konfiguration von statischem Routing und Standardrouten."
+description: "Vergleiche Routenpräferenz, längstes Präfix und Gateway-Umschaltung. Prüfe OSPF im Labor für N10-009."
 genre: ["Technologie", "Vernetzung", "Weiterleitung", "Netzwerk-Protokolle", "Netzwerk-Management", "Dynamisches Routing", "Statisches Routing", "Bandbreitenmanagement", "Qualität der Dienstleistung", "Netzwerkgeräte"]
 tags: ["Routing-Technologien", "dynamische Routing-Protokolle", "RIP", "OSPF", "EIGRP", "BGP", "Linkstatus", "Abstandsvektor", "hybride Routing-Protokolle", "statisches Routing", "Standard-Routen", "administrative Entfernung", "Außenverlegung", "inneres Routing", "Zeit zu leben", "Bandbreitenmanagement", "Verkehrsgestaltung", "Qualität der Dienstleistung", "Netzwerkgeräte", "Router", "schaltet", "Firewalls", "Lastverteiler", "Zugangspunkte", "Netzoptimierung", "Netzleistung", "Netzwerksicherheit", "Netzarchitektur", "Netzverkehr"]
 cover: "/img/cover/An_illustration_of_interconnected_network_devi.webp"
@@ -23,17 +24,17 @@ In der heutigen vernetzten Welt ist ein effizientes Netzwerk-Routing für eine r
 
 Dynamische Routing-Protokolle wurden entwickelt, um den Austausch von Routing-Informationen zwischen Routern zu automatisieren. Sie passen sich an Netzveränderungen an, wie z. B. Topologieänderungen oder Verbindungsausfälle, indem sie die Routing-Tabellen dynamisch aktualisieren. Schauen wir uns einige häufig verwendete dynamische Routing-Protokolle genauer an:
 
-### Routing Internet Protocol (RIP)
+### Routing Information Protocol (RIP) {#routing-internet-protocol-rip}
 
-Das Routing Internet Protocol (RIP) ist ein Distanzvektor-Routing-Protokoll, das auf der Anzahl der Sprünge zwischen Routern basiert. Es verwendet die Hop-Count-Metrik, um den besten Pfad zu einem Zielnetz zu ermitteln. RIP unterstützt sowohl IPv4 als auch IPv6 und ist für kleine bis mittelgroße Netze geeignet.
+RIP verwendet einen Distanzvektor-Algorithmus mit der Anzahl der Router-Sprünge als Standardmetrik. Die Metrik 16 bedeutet unerreichbar. RIPv2 überträgt IPv4-Routen. Für IPv6 gibt es RIPng. [RIPv2-Spezifikation](https://www.rfc-editor.org/rfc/rfc2453) · [RIPng-Spezifikation](https://www.rfc-editor.org/rfc/rfc2080)
 
 ### Open Shortest Path First (OSPF)
 
-Open Shortest Path First (OSPF) ist ein Link-State-Routing-Protokoll, das den kürzesten Pfad zu einem Ziel mithilfe des Dijkstra-Algorithmus berechnet. Es berücksichtigt verschiedene Metriken, wie Bandbreite, Verzögerung und Zuverlässigkeit, um die optimale Route zu bestimmen. OSPF wird aufgrund seiner Skalierbarkeit und schnellen Konvergenz häufig in großen Unternehmensnetzen eingesetzt.
+OSPF berechnet Pfade mit dem Dijkstra-Algorithmus und addiert die Ausgangskosten der Schnittstellen. Der Pfad mit den niedrigsten Gesamtkosten gewinnt. Manche Geräte leiten die Standardkosten aus der Bandbreite ab. Prüfe Referenzbandbreite und konfigurierte Schnittstellenkosten. [RFC 2328, Abschnitt 16](https://www.rfc-editor.org/rfc/rfc2328#section-16)
 
 ### Enhanced Interior Gateway Routing Protocol (EIGRP)
 
-Enhanced Interior Gateway Routing Protocol (EIGRP) ist ein von Cisco entwickeltes hybrides Routing-Protokoll. Es kombiniert die besten Eigenschaften von Distanzvektor- und Link-State-Protokollen. EIGRP verwendet den Diffusing Update Algorithm (DUAL) zur Berechnung von Routen und bietet erweiterte Funktionen wie Ungleichkosten-Lastausgleich und Routenzusammenfassung.
+Cisco entwickelte EIGRP als erweitertes Distanzvektorprotokoll. Manche Lernmaterialien nennen es hybrid. EIGRP berechnet Routen mit DUAL und unterstützt Lastverteilung über Pfade mit unterschiedlichen Kosten sowie Routenaggregation.
 
 ### Border Gateway Protokoll (BGP)
 
@@ -45,7 +46,7 @@ Routing-Protokolle können aufgrund ihrer Funktionsweise und der Informationen, 
 
 ### Link-State-Routing-Protokolle
 
-Link-State-Routing-Protokolle wie OSPF erstellen eine detaillierte Karte des gesamten Netzwerks, indem sie Link-State-Informationen zwischen Routern austauschen. Jeder Router baut eine topologische Datenbank auf, die es ihm ermöglicht, den besten Pfad zu einem Zielnetz auf der Grundlage verschiedener Metriken zu berechnen.
+OSPF-Router synchronisieren innerhalb eines Bereichs eine Datenbank über die Verbindungen und berechnen Pfade mit den Verbindungskosten. Bereichsgrenzrouter kündigen erreichbare Präfixe zwischen Bereichen an.
 
 ### Distanzvektor-Routing-Protokolle
 
@@ -53,7 +54,7 @@ Distanzvektor-Routing-Protokolle wie RIP verwenden eine einfache Metrik (z. B. H
 
 ### Hybride Routing-Protokolle
 
-Hybride Routing-Protokolle wie EIGRP vereinen die Eigenschaften von Link-State- und Distance-Vector-Protokollen. Sie führen eine Topologietabelle ähnlich wie Link-State-Protokolle, verwenden aber Distanzvektor-Algorithmen für die Berechnung von Routen. Hybridprotokolle bieten die Vorteile einer schnelleren Konvergenz und eines geringeren Overheads.
+EIGRP verwaltet eine Topologietabelle mit Zielen und Pfaden, die Nachbarn gemeldet haben. DUAL bewertet diese Pfade und ermittelt nutzbare Alternativen. Diese Tabelle unterscheidet sich von der Verbindungsdatenbank eines OSPF-Bereichs.
 
 ## Statisches Routing und Standard-Routen
 
@@ -67,7 +68,7 @@ Eine Standardroute, die auch als Gateway der letzten Instanz bezeichnet wird, wi
 
 ### Administrative Entfernung
 
-Die administrative Distanz (AD) ist ein Wert, der Routing-Protokollen zugewiesen wird, um die Priorität von Routen zu bestimmen, wenn mehrere Protokolle auf einem Router laufen. Niedrigere Werte der administrativen Distanz bedeuten eine höhere Priorität für ein bestimmtes Routing-Protokoll. Zum Beispiel hat OSPF eine niedrigere AD (110) als RIP (120), so dass OSPF-Routen gegenüber RIP-Routen bevorzugt werden.
+Die administrative Distanz (AD) priorisiert Quellen mit nutzbaren Routen für dasselbe Präfix. Cisco IOS verwendet standardmäßig 110 für OSPF und 120 für RIP. Bei gleichem Präfix wird daher OSPF bevorzugt. Die AD gilt lokal und lässt sich ändern. [Cisco-Referenz zur administrativen Distanz](https://www.cisco.com/c/en/us/support/docs/ip/border-gateway-protocol-bgp/15986-admin-distance.html)
 
 ### Exterior vs. Interior Routing
 
@@ -75,7 +76,7 @@ Externe Routing-Protokolle, wie BGP, werden für den Austausch von Routing-Infor
 
 ### Time to Live (TTL)
 
-Time to Live (TTL) ist ein Feld in IP-Paketen, das die maximale Anzahl von Sprüngen angibt, die ein Paket durchlaufen kann, bevor es verworfen wird. Es verhindert, dass Pakete bei einer Routing-Schleife oder anderen Problemen unendlich lange im Netz zirkulieren. Jeder Router verringert den TTL-Wert, wenn das Paket das Netzwerk durchläuft.
+Die Lebensdauer (TTL) begrenzt, wie lange ein IPv4-Paket unterwegs bleibt. Jeder weiterleitende Router senkt sie um mindestens eins. IPv6 nutzt eine Hop-Grenze, die je Weiterleitung um eins sinkt. Bei null wird das Paket verworfen. [IPv4-Weiterleitung](https://www.rfc-editor.org/rfc/rfc1812#section-5.2.4.3) · [IPv6-Header](https://www.rfc-editor.org/rfc/rfc8200#section-3)
 
 ## Bandbreitenmanagement
 
@@ -115,7 +116,7 @@ Durch die Beherrschung von **Routing-Technologien und -Konzepten** können Netzw
 
 ## Prüfungsziele zur Routenwahl und Gateway-Redundanz
 
-Bei der Weiterleitung gewinnt das längste passende Zielpräfix. Für dasselbe Präfix entscheidet die administrative Distanz oder Präferenz über die Quelle, dann deren Metrik und Richtlinie über die Route. Vergleichen Sie keine Metriken verschiedener Protokolle. Die Standardroute greift nur ohne genaueren Treffer.
+Ein Protokoll ermittelt Kandidaten mit seiner eigenen Metrik und Richtlinie. Unter nutzbaren Kandidaten für genau dasselbe Präfix entscheidet die Routenpräferenz oder die administrative Distanz über die Installation. Die Weiterleitung wählt das längste passende installierte Präfix aus der Weiterleitungstabelle (FIB). Fehlt ein spezifischerer Treffer, gilt die Standardroute.
 
 N10-009 nennt BGP, EIGRP und OSPF für dynamisches Routing. EIGRP gilt als erweitertes Distanzvektorprotokoll, teils als Hybrid. Anders als OSPF erstellt es keine vollständige Topologiekarte. RIP und RIPng dienen nur zum Vergleich und fehlen in den aktuellen Zielen. RIPv2 überträgt IPv4-Routen, RIPng ist die eigene IPv6-Version.
 
@@ -142,3 +143,33 @@ Nutzen Sie dieses fiktive **FHRP**-Protokoll zur Kontrolle. Beide Gateways exist
 **Entscheidung.** Der Rollenwechsel gelang, der Dienst blieb unerreichbar. Prüfen Sie die vorgelagerte Route von Gateway B und den Rückweg. Behalten Sie die VIP am Client bei und wiederholen Sie die Anfrage nach der Reparatur.
 
 ______
+
+### Installation und Weiterleitung getrennt prüfen (Ziel 2.1)
+
+Für `192.0.2.0/24` meldet OSPF die Kosten 30 und AD 110. RIP meldet zwei Sprünge und AD 120. Beide nächsten Sprünge sind erreichbar. Unter Cisco-Standardwerten wird für dieses identische Präfix die OSPF-Route installiert. Kosten und Sprungzahl sind unterschiedliche Metriken.
+
+Die statische Standardroute mit AD 1 ist ebenfalls installiert. `192.0.2.40` passt dennoch zum /24, `203.0.113.7` nimmt die Standardroute. Fällt OSPF aus und bleibt RIP gültig, wird das RIP-/24 installiert. Prüfe Präfix, Quelle, nächsten Sprung und die Erreichbarkeit des Dienstes getrennt.
+
+## Nächste Schritte
+
+Lies [Bandbreitenverwaltung und QoS (auf Englisch)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/) oder kehre zum [Network+-Kurs](/network-plus-start/) zurück.
+
+## Aufbauendes Labor, Station 06: Routing
+
+Erweitere die [gemeinsame Kurstopologie](/network-plus-start/#aufbauendes-n10-009-labor) in einer isolierten Simulatorkopie. Speichere den Ausgangszustand als `06-before`.
+
+Erstelle eine Skizze, Konfiguration, Aufzeichnung, ein Protokoll, Ticket oder einen Testbericht. Decke längste Präfixübereinstimmung, Routenquelle, Metriken, statische und Standardrouten, OSPF-Kosten, NAT, PAT, FHRP, VIPs und Unterinterfaces ab. Ordne jede Entscheidung R1, R2, SW1, SW2, AP1, SRV1 oder einem Endgerät zu. Notiere Erwartung und Beobachtung.
+
+### Störung einführen und beheben
+
+Füge eine spezifischere Route mit falschem nächsten Sprung hinzu. Sichere Routen- und Pfadnachweise und entferne diese Route wieder.
+
+### Abgabe und Bestehensbedingung
+
+Reiche `06-routing-technologies-concepts.md` ein. Nenne Zweck, betroffene Knoten, Risiko, Rücknahme und Belege für Ausgangslage, Störung, Wiederherstellung und Bereinigung. Der Bericht deckt jedes Thema ab, stützt die Diagnose und belegt Dienstwiederherstellung und Bereinigung.
+
+[Vorherige Aufgabe](/network-plus/network-services-connectivity-options-architecture/) | [Nächste Aufgabe (auf Englisch)](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/)
+
+### Nachvollziehbarer Ablauf mit Beispiel
+
+Verwende die Unterinterfaces und Routen aus dem Kurs. Konfiguriere OSPF auf R1 mit `router ospf 1`, `network 10.10.0.0 0.0.255.255 area 0` und `network 10.255.0.0 0.0.0.3 area 0`. Auf R2 kommen `network 10.255.0.0 0.0.0.3 area 0` und `network 198.51.100.1 0.0.0.0 area 0` hinzu. Prüfe mit `show ip ospf neighbor` und `show ip route ospf`. Erwartet werden Nachbarstatus `FULL` und die Route `198.51.100.1/32` auf R1. Teste den längsten Treffer mit `show ip route <destination>`. Konfiguriere NAT/PAT nur auf R2, nachdem du Innen- und Außenschnittstelle festgelegt hast. Nutze das FHRP-Protokoll des Beispiels, weil die Ausgangstopologie nur ein internes Gateway hat.

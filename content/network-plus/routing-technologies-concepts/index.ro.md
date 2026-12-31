@@ -1,9 +1,10 @@
 ---
-title: "Curs Network Plus: Protocoale de rutare, concepte și optimizare"
+title: "CompTIA Network+ N10-009: alegerea rutelor și trecerea la poarta de acces de rezervă"
 date: 2023-07-07
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Explorați lumea tehnologiilor și conceptelor de rutare, de la protocoale de rutare dinamice, cum ar fi RIP, OSPF, EIGRP și BGP, la protocoale de rutare de tip link state, distance vector și hibride, precum și configurarea rutelor statice și a rutelor implicite."
+description: "Compară preferința rutelor, cel mai lung prefix și comutarea porții de acces. Verifică OSPF pentru N10-009."
 genre: ["Tehnologie", "Rețea", "Rutarea", "Protocoale de rețea", "Managementul rețelei", "Rutarea dinamică", "Rutarea statică", "Managementul lățimii de bandă", "Calitatea serviciilor", "Dispozitive de rețea"]
 tags: ["tehnologii de rutare", "protocoale de rutare dinamice", "RIP", "OSPF", "EIGRP", "BGP", "starea legăturii", "vector de distanță", "protocoale de rutare hibride", "rutare statică", "rute implicite", "distanța administrativă", "rutare exterioară", "rutare interioară", "timp pentru a trăi", "gestionarea lățimii de bandă", "modelarea traficului", "calitatea serviciului", "dispozitive de rețea", "routere", "comutatoare", "firewall-uri", "echilibratoare de sarcină", "puncte de acces", "optimizarea rețelei", "performanța rețelei", "securitatea rețelei", "arhitectura rețelei", "traficul de rețea"]
 cover: "/img/cover/An_illustration_of_interconnected_network_devi.webp"
@@ -23,17 +24,17 @@ coverCaption: "Navigarea pe autostrada digitală: Optimizarea rutelor de rețea 
 
 Protocoalele de rutare dinamică sunt concepute pentru a automatiza procesul de schimb de informații de rutare între routere. Acestea se adaptează la schimbările din rețea, cum ar fi modificările topologice sau defecțiunile legăturilor, prin actualizarea dinamică a tabelelor de rutare. Să analizăm mai îndeaproape câteva protocoale de rutare dinamice utilizate în mod obișnuit:
 
-### Protocolul de rutare Internet (RIP)
+### Protocolul de informare pentru rutare (RIP) {#protocolul-de-rutare-internet-rip}
 
-Protocolul Routing Internet Protocol (RIP) este un protocol de rutare cu vector de distanță care funcționează pe baza numărului de salturi dintre routere. Acesta utilizează metrica numărului de salturi pentru a determina cea mai bună cale către o rețea de destinație. RIP suportă atât IPv4, cât și IPv6 și este potrivit pentru rețelele de dimensiuni mici și medii.
+RIP este un protocol cu vector de distanță. Metrica implicită este numărul de salturi. Valoarea 16 indică o destinație inaccesibilă. RIPv2 transportă rute IPv4, iar RIPng este protocolul separat pentru IPv6. [Specificația RIPv2](https://www.rfc-editor.org/rfc/rfc2453) · [Specificația RIPng](https://www.rfc-editor.org/rfc/rfc2080)
 
 ### Open Shortest Path First (OSPF)
 
-Open Shortest Path First (OSPF) este un protocol de rutare în stare de legătură care calculează cea mai scurtă cale către o destinație folosind algoritmul Dijkstra. Acesta ia în considerare diverse măsurători, cum ar fi lățimea de bandă, întârzierea și fiabilitatea, pentru a determina ruta optimă. OSPF este utilizat pe scară largă în rețelele întreprinderilor mari datorită scalabilității și convergenței rapide.
+OSPF folosește algoritmul Dijkstra și adună costurile de ieșire ale interfețelor. Preferă calea cu costul total minim. Unele echipamente derivă costul implicit din lățimea de bandă. Verifică lățimea de referință și costurile configurate. [RFC 2328, secțiunea 16](https://www.rfc-editor.org/rfc/rfc2328#section-16)
 
 ### Enhanced Interior Gateway Routing Protocol (EIGRP)
 
-Enhanced Interior Gateway Routing Protocol (EIGRP) este un protocol de rutare hibrid dezvoltat de Cisco. Acesta combină cele mai bune caracteristici atât ale protocoalelor cu vector de distanță, cât și ale protocoalelor cu stare de legătură. EIGRP utilizează algoritmul de actualizare difuză (DUAL) pentru a calcula rutele și oferă funcții avansate, cum ar fi echilibrarea încărcăturii cu costuri inegale și rezumarea rutelor.
+Cisco a dezvoltat EIGRP ca protocol avansat cu vector de distanță. În unele materiale este denumit hibrid. Folosește DUAL și acceptă distribuția sarcinii pe rute cu costuri diferite și agregarea rutelor.
 
 ### Border Gateway Protocol (BGP)
 
@@ -45,7 +46,7 @@ Protocoalele de rutare pot fi clasificate în link state, distance vector și hi
 
 ### Protocoale de rutare în stare de legătură
 
-Protocoalele de rutare în stare de legătură, precum OSPF, mențin o hartă detaliată a întregii rețele prin schimbul de informații despre starea legăturii între routere. Fiecare router construiește o bază de date topologică, ceea ce îi permite să calculeze cea mai bună cale către o rețea de destinație pe baza diferitelor metrici.
+Într-o arie OSPF, ruterele sincronizează datele despre starea legăturilor și calculează trasee folosind costurile legăturilor. Ruterele de frontieră anunță prefixele accesibile între arii.
 
 ### Protocoale de rutare cu vector de distanță
 
@@ -53,7 +54,7 @@ Protocoalele de rutare cu vector de distanță, cum ar fi RIP, utilizează o met
 
 ### Protocoale de rutare hibride
 
-Protocoalele de rutare hibride, cum ar fi EIGRP, combină caracteristicile atât ale protocoalelor de tip link state, cât și ale celor de tip distance vector. Acestea mențin o tabelă topologică similară cu cea a protocoalelor de tip link state, dar utilizează algoritmi de tip distance vector pentru calcularea rutelor. Protocoalele hibride oferă avantajele unei convergențe mai rapide și ale unui overhead redus.
+EIGRP păstrează o tabelă cu destinațiile și căile anunțate de vecini. DUAL evaluează căile și identifică alternativele utilizabile. Această tabelă diferă de baza de date a legăturilor unei arii OSPF.
 
 ## Rutarea statică și rutele implicite
 
@@ -67,7 +68,7 @@ O rută implicită, cunoscută și sub numele de gateway de ultimă instanță, 
 
 ### Distanța administrativă
 
-Distanța administrativă (AD) este o valoare atribuită protocoalelor de rutare pentru a determina prioritatea rutelor atunci când mai multe protocoale rulează pe un router. Valorile mai mici ale distanței administrative indică o prioritate mai mare pentru un anumit protocol de rutare. De exemplu, OSPF are o AD mai mică (110) decât RIP (120), astfel că rutele OSPF vor fi preferate rutelor RIP.
+Distanța administrativă (AD) ordonează sursele care oferă rute utilizabile pentru același prefix. Cisco IOS are valorile implicite 110 pentru OSPF și 120 pentru RIP. Pentru un prefix identic este preferat OSPF. Valoarea este locală și configurabilă. [Referința Cisco pentru distanța administrativă](https://www.cisco.com/c/en/us/support/docs/ip/border-gateway-protocol-bgp/15986-admin-distance.html)
 
 ### Rutarea exterioară vs. cea interioară
 
@@ -75,7 +76,7 @@ Protocoalele de rutare exterioară, cum ar fi BGP, sunt utilizate pentru a face 
 
 ### Time to Live (TTL)
 
-Time to Live (TTL) este un câmp din pachetele IP care specifică numărul maxim de salturi pe care le poate parcurge un pachet înainte de a fi eliminat. Acesta previne ca pachetele să circule la nesfârșit în rețea dacă există o buclă de rutare sau alte probleme. Fiecare router scade valoarea TTL pe măsură ce pachetul traversează rețeaua.
+Timpul de viață (TTL) limitează cât timp rămâne un pachet IPv4 în tranzit. Fiecare ruter care îl redirecționează scade cel puțin o unitate. IPv6 folosește limita de salturi, redusă cu unu la fiecare redirecționare. La zero pachetul este eliminat. [Redirecționarea IPv4](https://www.rfc-editor.org/rfc/rfc1812#section-5.2.4.3) · [Antetul IPv6](https://www.rfc-editor.org/rfc/rfc8200#section-3)
 
 ## Managementul lățimii de bandă
 
@@ -115,7 +116,7 @@ Prin stăpânirea **tehnologiilor și conceptelor de rutare**, administratorii d
 
 ## Obiective de examen privind alegerea rutei și redundanța porților de acces
 
-La redirecționare câștigă cel mai lung prefix care corespunde destinației. Pentru același prefix, distanța administrativă sau preferința alege sursa. Metrica și politica protocolului respectiv departajează rutele acelei surse. Nu compara direct metrici din protocoale diferite. Ruta implicită se aplică numai în lipsa unei potriviri mai specifice.
+Fiecare protocol își alege candidații cu metrica și politica proprie. Pentru exact același prefix, preferința sau distanța administrativă selectează sursa utilizabilă instalată. La redirecționare, ruterul alege cel mai lung prefix instalat care coincide cu destinația în tabela de redirecționare (FIB). Ruta implicită se aplică fără o potrivire mai specifică.
 
 N10-009 enumeră BGP, EIGRP și OSPF pentru rutarea dinamică. EIGRP este un protocol avansat cu vector de distanță, numit uneori hibrid. Nu construiește harta topologică completă specifică OSPF. RIP și RIPng servesc drept comparație și lipsesc din obiectivele actuale. RIPv2 transportă rute IPv4, iar RIPng este versiunea separată pentru IPv6.
 
@@ -142,3 +143,33 @@ Folosește această înregistrare fictivă **FHRP** pentru verificare. Cele dou�
 **Decizie.** Rolurile s-au schimbat conform planului, dar serviciul nu a revenit. Verifică ruta din amonte a porții B și calea de întoarcere. Păstrează VIP pe client și repetă cererea după remediere.
 
 ______
+
+### Decide ce rută se instalează și ce rută trimite pachetele (obiectivul 2.1)
+
+Pentru `192.0.2.0/24`, OSPF oferă cost 30 și AD 110. RIP oferă două salturi și AD 120. Ambele salturi următoare sunt accesibile. Cu valorile implicite Cisco, se instalează ruta OSPF pentru prefixul identic. Costul OSPF și numărul de salturi RIP măsoară lucruri diferite.
+
+Este instalată și ruta statică implicită cu AD 1. `192.0.2.40` folosește ruta /24, iar `203.0.113.7` folosește ruta implicită. Dacă OSPF retrage ruta și RIP rămâne valid, se instalează ruta /24 din RIP. Notează prefixul, sursa, saltul următor și rezultatul testului de serviciu după modificare.
+
+## Pașii următori
+
+Continuă cu [Gestionarea lățimii de bandă și QoS (în engleză)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/) sau revino la [cursul Network+](/network-plus-start/).
+
+## Laborator progresiv, etapa 06: rutare
+
+Extinde [topologia comună a cursului](/network-plus-start/#laborator-progresiv-n10-009) într-o copie izolată a simulatorului. Salvează starea inițială sub numele `06-before`.
+
+Creează o diagramă, o configurație, o captură, un jurnal, un tichet sau un raport de test. Include cel mai lung prefix, sursa, metricile, rutele statice și implicite, costul OSPF, NAT, PAT, FHRP, VIP și subinterfețele. Asociază fiecare decizie cu R1, R2, SW1, SW2, AP1, SRV1 sau un dispozitiv final. Notează rezultatul așteptat și pe cel observat.
+
+### Introdu o defecțiune și restabilește serviciul
+
+Adaugă o rută mai specifică cu saltul următor greșit. Salvează dovezi despre rută și traseu, apoi elimină ruta.
+
+### Documentul de predat și criteriul de promovare
+
+Predă `06-routing-technologies-concepts.md` cu scopul, nodurile afectate, riscul, procedura de revenire și dovezile privind starea inițială, defecțiunea, restabilirea serviciului și eliminarea modificărilor de test. Raportul acoperă toate temele și dovedește diagnosticul, restabilirea serviciului și eliminarea modificărilor de test.
+
+[Etapa anterioară](/network-plus/network-services-connectivity-options-architecture/) | [Etapa următoare (în engleză)](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/)
+
+### Procedură repetabilă și exemplu completat
+
+Folosește subinterfețele și rutele din curs. Pe R1 configurează OSPF cu `router ospf 1`, `network 10.10.0.0 0.0.255.255 area 0` și `network 10.255.0.0 0.0.0.3 area 0`. Pe R2 adaugă `network 10.255.0.0 0.0.0.3 area 0` și `network 198.51.100.1 0.0.0.0 area 0`. Verifică prin `show ip ospf neighbor` și `show ip route ospf`. Starea vecinului trebuie să fie `FULL`, iar R1 trebuie să învețe `198.51.100.1/32`. Testează cel mai lung prefix cu `show ip route <destination>`. Adaugă NAT/PAT numai pe R2 după ce ai definit interfețele internă și externă. Folosește înregistrarea FHRP furnizată, deoarece topologia de bază are o singură poartă de acces internă.

@@ -1,9 +1,10 @@
 ---
-title: "Kurs Network Plus: Protokoły routingu, koncepcje i optymalizacja"
+title: "CompTIA Network+ N10-009: wybór tras i przełączanie bramy"
 date: 2023-07-07
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Poznaj świat technologii i koncepcji routingu, od dynamicznych protokołów routingu, takich jak RIP, OSPF, EIGRP i BGP, po protokoły stanu łącza, wektora odległości i routingu hybrydowego, a także konfigurację routingu statycznego i tras domyślnych."
+description: "Porównaj preferencję źródeł, najdłuższe dopasowanie i przełączenie bramy. Sprawdź OSPF w laboratorium do N10-009."
 genre: ["Technologia", "Tworzenie sieci", "Routing", "Protokoły sieciowe", "Zarządzanie siecią", "Routing dynamiczny", "Routing statyczny", "Zarządzanie przepustowością", "Jakość usług", "Urządzenia sieciowe"]
 tags: ["technologie routingu", "protokoły routingu dynamicznego", "RIP", "OSPF", "EIGRP", "BGP", "stan łącza", "wektor odległości", "hybrydowe protokoły routingu", "routing statyczny", "trasy domyślne", "odległość administracyjna", "Routing zewnętrzny", "routing wewnętrzny", "czas na życie", "Zarządzanie przepustowością", "kształtowanie ruchu", "jakość usług", "urządzenia sieciowe", "routery", "przełączniki", "firewalle", "load balancery", "punkty dostępu", "optymalizacja sieci", "wydajność sieci", "bezpieczeństwo sieci", "architektura sieci", "ruch sieciowy"]
 cover: "/img/cover/An_illustration_of_interconnected_network_devi.webp"
@@ -23,17 +24,17 @@ W dzisiejszym połączonym świecie wydajny routing sieciowy jest niezbędny do 
 
 Dynamiczne protokoły routingu zostały zaprojektowane w celu zautomatyzowania procesu wymiany informacji o routingu między routerami. Dostosowują się one do zmian w sieci, takich jak modyfikacje topologii lub awarie łączy, dynamicznie aktualizując tabele routingu. Przyjrzyjmy się bliżej niektórym powszechnie używanym protokołom routingu dynamicznego:
 
-### Routing Internet Protocol (RIP)
+### Protokół informacji o routingu (RIP) {#routing-internet-protocol-rip}
 
-Routing Internet Protocol (RIP) to protokół routingu wektora odległości, który działa w oparciu o liczbę przeskoków między routerami. Wykorzystuje on metrykę liczby przeskoków w celu określenia najlepszej ścieżki do sieci docelowej. Protokół RIP obsługuje zarówno protokół IPv4, jak i IPv6 i jest odpowiedni dla małych i średnich sieci.
+RIP to protokół wektora odległości, w którym domyślna metryka oznacza liczbę skoków. Wartość 16 wskazuje nieosiągalny cel. RIPv2 przenosi trasy IPv4, a RIPng jest osobnym protokołem dla IPv6. [Specyfikacja RIPv2](https://www.rfc-editor.org/rfc/rfc2453) · [Specyfikacja RIPng](https://www.rfc-editor.org/rfc/rfc2080)
 
 ### Open Shortest Path First (OSPF)
 
-Open Shortest Path First (OSPF) to protokół routingu stanu łącza, który oblicza najkrótszą ścieżkę do miejsca docelowego przy użyciu algorytmu Dijkstry. Bierze on pod uwagę różne wskaźniki, takie jak przepustowość, opóźnienie i niezawodność, aby określić optymalną trasę. OSPF jest szeroko stosowany w dużych sieciach korporacyjnych ze względu na jego skalowalność i szybką zbieżność.
+OSPF stosuje algorytm Dijkstry i sumuje koszty interfejsów wyjściowych. Preferuje ścieżkę o najniższym łącznym koszcie. Część urządzeń wylicza domyślny koszt z przepustowości. Sprawdź przepustowość odniesienia i przypisane koszty. [RFC 2328, sekcja 16](https://www.rfc-editor.org/rfc/rfc2328#section-16)
 
 ### Rozszerzony protokół routingu bramy wewnętrznej (EIGRP)
 
-Enhanced Interior Gateway Routing Protocol (EIGRP) to hybrydowy protokół routingu opracowany przez firmę Cisco. Łączy on w sobie najlepsze cechy protokołów wektora odległości i stanu łącza. EIGRP wykorzystuje algorytm DUAL (Diffusing Update Algorithm) do obliczania tras i zapewnia zaawansowane funkcje, takie jak równoważenie obciążenia o nierównych kosztach i podsumowywanie tras.
+Cisco opracowało EIGRP jako zaawansowany protokół wektora odległości. Niektóre materiały nazywają go hybrydowym. EIGRP korzysta z algorytmu DUAL i wspiera równoważenie ruchu na trasach o różnych kosztach oraz agregowanie tras.
 
 ### Protokół bramy granicznej (BGP)
 
@@ -45,7 +46,7 @@ Protokoły routingu można podzielić na protokoły stanu łącza, wektora odleg
 
 ### Protokoły routingu stanu łącza
 
-Protokoły routingu stanu łącza, takie jak OSPF, utrzymują szczegółową mapę całej sieci poprzez wymianę informacji o stanie łącza między routerami. Każdy router buduje topologiczną bazę danych, umożliwiając mu obliczenie najlepszej ścieżki do sieci docelowej w oparciu o różne metryki.
+Routery OSPF synchronizują bazę stanu łączy wewnątrz obszaru i obliczają ścieżki na podstawie kosztów łączy. Routery graniczne ogłaszają osiągalne prefiksy między obszarami.
 
 ### Protokoły routingu wektora odległości
 
@@ -53,7 +54,7 @@ Protokoły routingu wektora odległości, takie jak RIP, wykorzystują prostą m
 
 ### Hybrydowe protokoły routingu
 
-Hybrydowe protokoły routingu, takie jak EIGRP, łączą w sobie cechy zarówno protokołów stanu łącza, jak i wektora odległości. Utrzymują one tabelę topologii podobną do protokołów stanu łącza, ale wykorzystują algorytmy wektora odległości do obliczania tras. Protokoły hybrydowe oferują korzyści w postaci szybszej konwergencji i mniejszego narzutu.
+EIGRP utrzymuje tabelę z celami i trasami ogłoszonymi przez sąsiadów. DUAL ocenia te trasy i wybiera możliwe alternatywy. Tabela różni się od bazy stanu łączy obszaru OSPF.
 
 ## Routing statyczny i trasy domyślne
 
@@ -67,7 +68,7 @@ Trasa domyślna, znana również jako brama ostatniej instancji, jest używana, 
 
 ### Odległość administracyjna
 
-Odległość administracyjna (AD) to wartość przypisywana protokołom routingu w celu określenia priorytetu tras, gdy na routerze działa wiele protokołów. Niższe wartości odległości administracyjnej oznaczają wyższy priorytet dla danego protokołu routingu. Na przykład, OSPF ma niższy AD (110) niż RIP (120), więc trasy OSPF będą preferowane w stosunku do tras RIP.
+Odległość administracyjna (AD) porządkuje źródła, które oferują użyteczne trasy do tego samego prefiksu. Cisco IOS domyślnie przypisuje 110 do OSPF i 120 do RIP, dlatego dla identycznego prefiksu wybiera OSPF. Wartość jest lokalna i konfigurowalna. [Dokumentacja Cisco o AD](https://www.cisco.com/c/en/us/support/docs/ip/border-gateway-protocol-bgp/15986-admin-distance.html)
 
 ### Routing zewnętrzny a wewnętrzny
 
@@ -75,7 +76,7 @@ Zewnętrzne protokoły routingu, takie jak BGP, są używane do wymiany informac
 
 ### Czas życia (TTL)
 
-Time to Live (TTL) to pole w pakietach IP, które określa maksymalną liczbę przeskoków, które pakiet może pokonać, zanim zostanie odrzucony. Zapobiega to krążeniu pakietów w nieskończoność w sieci w przypadku wystąpienia pętli routingu lub innych problemów. Każdy router zmniejsza wartość TTL, gdy pakiet przechodzi przez sieć.
+Czas życia (TTL) ogranicza czas przebywania pakietu IPv4 w sieci. Każdy przekazujący router zmniejsza TTL co najmniej o jeden. W IPv6 limit skoków zmniejsza się o jeden przy każdym przekazaniu. Przy zerze pakiet jest odrzucany. [Przekazywanie IPv4](https://www.rfc-editor.org/rfc/rfc1812#section-5.2.4.3) · [Nagłówek IPv6](https://www.rfc-editor.org/rfc/rfc8200#section-3)
 
 ## Zarządzanie przepustowością
 
@@ -115,7 +116,7 @@ Opanowując **technologie i koncepcje routingu**, administratorzy sieci mogą bu
 
 ## Cele egzaminu dotyczące wyboru trasy i redundancji bram
 
-Podczas przekazywania pakietu wygrywa najdłuższy pasujący prefiks docelowy. Dla tego samego prefiksu dystans administracyjny lub preferencja wskazuje źródło. Metryka i zasady wybranego protokołu rozstrzygają wybór trasy z tego źródła. Nie porównuj bezpośrednio metryk różnych protokołów. Trasa domyślna obowiązuje tylko przy braku dokładniejszego dopasowania.
+Protokół wybiera kandydatów według swoich metryk i reguł. Dla tego samego prefiksu preferencja lub odległość administracyjna rozstrzyga, która użyteczna trasa zostanie zainstalowana. Podczas przekazywania router wybiera najdłuższy pasujący zainstalowany prefiks z tablicy przekazywania (FIB). Trasa domyślna działa przy braku bardziej szczegółowego dopasowania.
 
 N10-009 wymienia BGP, EIGRP i OSPF jako przykłady routingu dynamicznego. EIGRP to zaawansowany protokół wektora odległości. Niektóre podręczniki nazywają go hybrydowym, ale nie tworzy pełnej mapy topologii jak OSPF. RIP i RIPng służą do porównań i nie występują w aktualnych celach. RIPv2 przenosi trasy IPv4, a RIPng to odrębna wersja dla IPv6.
 
@@ -142,3 +143,33 @@ Sprawdź poniższy fikcyjny zapis **FHRP**. Obie bramy istnieją tylko w tym ćw
 **Decyzja.** Role zmieniły się zgodnie z planem, ale usługa nadal nie działa. Sprawdź trasę z bramy B do sieci nadrzędnej i drogę powrotną. Zachowaj VIP klienta i po naprawie ponów żądanie.
 
 ______
+
+### Ustal, którą trasę zainstalować i której użyć do przekazania pakietu (cel 2.1)
+
+Dla `192.0.2.0/24` OSPF podaje koszt 30 i AD 110. RIP podaje dwa skoki i AD 120. Oba następne skoki są dostępne. Domyślne preferencje Cisco wybierają OSPF, ponieważ prefiks jest identyczny. Koszt OSPF i liczba skoków RIP to różne miary.
+
+Zainstalowana jest także statyczna trasa domyślna o AD 1. Pakiety do `192.0.2.40` podążają trasą /24, a do `203.0.113.7` trasą domyślną. Po wycofaniu trasy OSPF router instaluje /24 z RIP, o ile pozostaje dostępna. Zapisz wybrany prefiks, źródło, następny skok i wynik testu usługi po zmianie.
+
+## Dalsza nauka
+
+Przejdź do [zarządzania przepustowością i QoS (po angielsku)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/) lub wróć do [kursu Network+](/network-plus-start/).
+
+## Laboratorium, etap 06: routing
+
+Rozbuduj [wspólną topologię kursu](/network-plus-start/#stopniowe-laboratorium-n10-009) w odizolowanej kopii symulatora. Zapisz stan początkowy jako `06-before`.
+
+Przygotuj schemat, konfigurację, zapis ruchu, dziennik, zgłoszenie lub protokół testu. Uwzględnij najdłuższe dopasowanie prefiksu, źródło trasy, metryki, trasy statyczne i domyślne, koszt OSPF, NAT, PAT, FHRP, VIP i podinterfejsy. Powiąż każdą decyzję z R1, R2, SW1, SW2, AP1, SRV1 lub urządzeniem końcowym. Zapisz wyniki oczekiwane i zaobserwowane.
+
+### Wprowadź usterkę i przywróć usługę
+
+Dodaj bardziej szczegółową trasę z błędnym następnym skokiem. Zapisz dowody dotyczące trasy i śledzenia pakietu, a potem usuń trasę.
+
+### Dokument do oddania i warunek zaliczenia
+
+Oddaj `06-routing-technologies-concepts.md` z celem, objętymi zmianą węzłami, ryzykiem, metodą wycofania zmiany oraz dowodami stanu początkowego, usterki, przywrócenia usługi i usunięcia zmian testowych. Dokument porusza wszystkie tematy i dostarcza dowodów diagnozy, przywrócenia i usunięcia zmian.
+
+[Poprzedni etap](/network-plus/network-services-connectivity-options-architecture/) | [Następny etap (po angielsku)](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/)
+
+### Powtarzalna procedura i wypełniony przykład
+
+Skorzystaj z podinterfejsów i tras z kursu. Na R1 skonfiguruj OSPF poleceniami `router ospf 1`, `network 10.10.0.0 0.0.255.255 area 0` i `network 10.255.0.0 0.0.0.3 area 0`. Na R2 dodaj `network 10.255.0.0 0.0.0.3 area 0` i `network 198.51.100.1 0.0.0.0 area 0`. Sprawdź za pomocą `show ip ospf neighbor` i `show ip route ospf`. Oczekuj stanu sąsiada `FULL` oraz trasy `198.51.100.1/32` na R1. Użyj `show ip route <destination>`, by sprawdzić najdłuższy pasujący prefiks. NAT/PAT dodaj tylko na R2, po określeniu interfejsów wewnętrznego i zewnętrznego. Przeanalizuj dostarczony wynik FHRP. Początkowa topologia ma jedną bramę wewnętrzną.

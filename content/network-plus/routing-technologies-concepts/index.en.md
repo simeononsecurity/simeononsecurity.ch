@@ -1,10 +1,10 @@
 ---
-title: "CompTIA Network+ N10-009: Routing"
+title: "CompTIA Network+ N10-009: Routing Decisions and Gateway Failover"
 date: 2023-07-07
-lastmod: 2026-10-21
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Learn Network Skills for CompTIA Network+ N10-009 through longest-prefix match, route source, metrics, a controlled fault, saved evidence, and recovery proof."
+description: "Compare route preference, longest-prefix forwarding and gateway failover for N10-009. Verify OSPF and forwarding in a lab."
 genre: ["CompTIA Network+", "N10-009", "Networking", "Certification Course"]
 tags: ["CompTIA Network+", "N10-009", "Routing", "network lab", "network troubleshooting", "exam prep"]
 cover: "/img/cover/An_illustration_of_interconnected_network_devi.webp"
@@ -24,9 +24,9 @@ In today's interconnected world, efficient network routing is essential for smoo
 
 Dynamic routing protocols are designed to automate the process of exchanging routing information between routers. They adapt to network changes, such as topology modifications or link failures, by dynamically updating routing tables. Let's take a closer look at some commonly used dynamic routing protocols:
 
-### Routing Internet Protocol (RIP)
+### Routing Information Protocol (RIP) {#routing-internet-protocol-rip}
 
-The Routing Internet Protocol (RIP) is a distance vector routing protocol that operates based on the number of hops between routers. It uses the hop count metric to determine the best path to a destination network. RIP supports both IPv4 and IPv6 and is suitable for small to medium-sized networks.
+The Routing Information Protocol (RIP) uses a distance-vector algorithm with hop count as its default metric. A metric of 16 means unreachable, so RIP fits small networks. RIPv2 carries IPv4 routes. RIPng is the separate IPv6 protocol. [RIPv2 specification](https://www.rfc-editor.org/rfc/rfc2453) · [RIPng specification](https://www.rfc-editor.org/rfc/rfc2080)
 
 ### Open Shortest Path First (OSPF)
 
@@ -34,7 +34,7 @@ Open Shortest Path First (OSPF) is a link state routing protocol that calculates
 
 ### Enhanced Interior Gateway Routing Protocol (EIGRP)
 
-Enhanced Interior Gateway Routing Protocol (EIGRP) is a hybrid routing protocol developed by Cisco. It combines the best features of both distance vector and link state protocols. EIGRP uses the Diffusing Update Algorithm (DUAL) to calculate routes and provides advanced features like unequal-cost load balancing and route summarization.
+Cisco developed Enhanced Interior Gateway Routing Protocol (EIGRP), an advanced distance-vector protocol. Some study materials call it hybrid. EIGRP uses the Diffusing Update Algorithm (DUAL) to calculate routes and supports unequal-cost load balancing and route summarization.
 
 ### Border Gateway Protocol (BGP)
 
@@ -46,7 +46,7 @@ Routing protocols can be categorized into link state, distance vector, and hybri
 
 ### Link State Routing Protocols
 
-Link state routing protocols, like OSPF, maintain a detailed map of the entire network by exchanging link state information between routers. Each router builds a topological database, allowing it to calculate the best path to a destination network based on various metrics.
+Link-state protocols exchange link information. Within an OSPF area, routers build a synchronized link-state database for that area and compute paths from the link costs. Area border routers advertise reachable prefixes between areas.
 
 ### Distance Vector Routing Protocols
 
@@ -54,7 +54,7 @@ Distance vector routing protocols, such as RIP, use a simple metric (like hop co
 
 ### Hybrid Routing Protocols
 
-Hybrid routing protocols, like EIGRP, combine the features of both link state and distance vector protocols. They maintain a topology table similar to link state protocols, but use distance vector algorithms for calculating routes. Hybrid protocols offer the benefits of faster convergence and reduced overhead.
+Some training materials call EIGRP hybrid. Its topology table records destinations and paths reported by neighbors. DUAL evaluates those paths and identifies usable alternatives. This table is different from the area link-state database used by OSPF.
 
 ## Static Routing and Default Routes
 
@@ -68,7 +68,7 @@ A default route, also known as the gateway of last resort, is used when no expli
 
 ### Administrative Distance
 
-Administrative distance (AD) is a value assigned to routing protocols to determine the priority of routes when multiple protocols are running on a router. Lower administrative distance values indicate a higher priority for a particular routing protocol. For example, OSPF has a lower AD (110) than RIP (120), so OSPF routes will be preferred over RIP routes.
+Administrative distance (AD) ranks sources offering usable routes for the same prefix. On Cisco IOS, the default is 110 for OSPF and 120 for RIP, so the OSPF candidate for an identical prefix is preferred. AD is local and configurable. Compare protocol metrics within that protocol. [Cisco administrative distance reference](https://www.cisco.com/c/en/us/support/docs/ip/border-gateway-protocol-bgp/15986-admin-distance.html)
 
 ### Exterior vs. Interior Routing
 
@@ -76,9 +76,9 @@ Exterior routing protocols, like BGP, are used to exchange routing information b
 
 ### Time to Live (TTL)
 
-Time to Live (TTL) is a field in IP packets that specifies the maximum number of hops a packet can travel before being discarded. It prevents packets from circulating indefinitely in the network if there is a routing loop or other issues. Each router decrements the TTL value as the packet traverses through the network.
+IPv4 Time to Live (TTL) bounds how long a packet can remain in transit. Each IPv4 router that forwards a packet decrements TTL by at least one. IPv6 uses the Hop Limit field, decremented by one per forwarding node. Packets that reach zero are discarded, which limits the effect of routing loops. [IPv4 forwarding requirements](https://www.rfc-editor.org/rfc/rfc1812#section-5.2.4.3) · [IPv6 header specification](https://www.rfc-editor.org/rfc/rfc8200#section-3)
 
-Routing selects a path. QoS assigns forwarding treatment after path selection. Study shaping, policing, marking, and queues in [QoS and Bandwidth](/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/).
+Routing selects the path. QoS policies classify, mark, police, shape or schedule traffic. Processing order depends on the device and policy. Study shaping, policing, marking, and queues in [QoS and Bandwidth](/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/).
 
 ## Device Comparison and Placement
 
@@ -106,7 +106,7 @@ By mastering **routing technologies and concepts**, network administrators can b
 
 ## Exam objective expansion: route selection and gateway redundancy
 
-When a router has several candidate routes, it first selects the route with the longest matching destination prefix. If candidates for the same prefix come from different sources, the device's administrative distance or preference selects the source. It then uses that protocol's metric and policy to choose among routes from the selected source. A default route is considered only when no more specific route matches. Do not compare a metric from one routing protocol directly with a metric from another protocol.
+Route installation and packet forwarding are separate decisions. A routing protocol applies its own metric and policy to select candidates for a prefix. To install a route, the router compares the usable candidates for that exact prefix using source preference or administrative distance. To forward a packet, it uses the longest match among installed routes in the forwarding information base (FIB). The default route applies if there is no more specific match.
 
 N10-009 specifically names BGP, EIGRP, and OSPF as dynamic routing examples. EIGRP is commonly described as an advanced distance-vector protocol. Some study materials call it hybrid, but it does not build the same full topology map as OSPF. RIP and RIPng are useful comparison examples, but they are not named in the current objective list. RIP version 2 carries IPv4 routes. RIPng is the separate IPv6 version.
 
@@ -134,6 +134,12 @@ Use this fictional **FHRP** record for the checkpoint. The two gateways exist on
 | Client request to a remote service | Success | Timeout |
 
 **Decision.** The role changed as expected. Service recovery still failed. Check Gateway B’s upstream route and the return path before declaring success. Keep the VIP on the client and repeat the service request after repair.
+
+### Decide which route is installed and which forwards (objective 2.1)
+
+Use these supplied records for a router using Cisco defaults. For `192.0.2.0/24`, OSPF offers cost 30 with AD 110, and RIP offers two hops with AD 120. Both next hops are reachable. The routing table installs the OSPF route because both sources offer the same prefix and 110 is lower than 120. The RIP hop count and OSPF cost measure different things.
+
+A static default route selected with AD 1 is also installed. Traffic to `192.0.2.40` still takes the installed /24. Traffic to `203.0.113.7` uses the default in this example. If the OSPF route disappears while the RIP candidate stays valid, the router installs the RIP /24 and traffic to `192.0.2.40` still matches that prefix. Record the chosen prefix, route source, next hop and a service test after the change. Route selection alone does not establish that the service responds.
 
 ## Next Steps
 

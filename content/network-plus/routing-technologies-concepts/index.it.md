@@ -1,9 +1,10 @@
 ---
-title: "Corso Network Plus: Protocolli di Routing, Concetti e Ottimizzazione"
+title: "CompTIA Network+ N10-009: selezione delle rotte e commutazione del gateway"
 date: 2023-07-07
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Esplorate il mondo delle tecnologie e dei concetti di routing, dai protocolli di routing dinamico come RIP, OSPF, EIGRP e BGP ai protocolli di routing a stato di collegamento, a vettore di distanza e ibridi, nonché la configurazione del routing statico e delle rotte predefinite."
+description: "Confronta preferenza, prefisso più lungo e commutazione del gateway per N10-009. Verifica OSPF e l’inoltro in laboratorio."
 genre: ["Tecnologia", "Collegamento in rete", "Instradamento", "Protocolli di rete", "Gestione della rete", "Instradamento dinamico", "Instradamento statico", "Gestione della larghezza di banda", "Qualità del servizio", "Dispositivi di rete"]
 tags: ["tecnologie di routing", "protocolli di routing dinamico", "RIP", "OSPF", "EIGRP", "BGP", "stato del collegamento", "vettore distanza", "protocolli di routing ibridi", "instradamento statico", "percorsi predefiniti", "distanza amministrativa", "percorso esterno", "instradamento interno", "tempo di vivere", "Gestione della larghezza di banda", "Modellamento del traffico", "qualità del servizio", "dispositivi di rete", "router", "interruttori", "firewall", "bilanciatori di carico", "punti di accesso", "ottimizzazione della rete", "prestazioni della rete", "sicurezza della rete", "architettura di rete", "traffico di rete"]
 cover: "/img/cover/An_illustration_of_interconnected_network_devi.webp"
@@ -23,17 +24,17 @@ Nel mondo interconnesso di oggi, un instradamento di rete efficiente è essenzia
 
 I protocolli di routing dinamico sono progettati per automatizzare il processo di scambio di informazioni di routing tra i router. Si adattano ai cambiamenti della rete, come le modifiche alla topologia o i guasti ai collegamenti, aggiornando dinamicamente le tabelle di routing. Vediamo nel dettaglio alcuni protocolli di routing dinamico comunemente utilizzati:
 
-### Protocollo di instradamento Internet (RIP)
+### Protocollo di informazioni di instradamento (RIP) {#protocollo-di-instradamento-internet-rip}
 
-Il Routing Internet Protocol (RIP) è un protocollo di routing distance vector che opera in base al numero di hop tra i router. Utilizza la metrica del numero di hop per determinare il percorso migliore verso una rete di destinazione. RIP supporta sia IPv4 che IPv6 ed è adatto a reti di piccole e medie dimensioni.
+RIP è un protocollo a vettore di distanza che usa il numero di salti come metrica predefinita. Il valore 16 indica una destinazione irraggiungibile. RIPv2 trasporta rotte IPv4. Per IPv6 si usa il protocollo distinto RIPng. [Specifica RIPv2](https://www.rfc-editor.org/rfc/rfc2453) · [Specifica RIPng](https://www.rfc-editor.org/rfc/rfc2080)
 
 ### Open Shortest Path First (OSPF)
 
-Open Shortest Path First (OSPF) è un protocollo di routing a stato di collegamento che calcola il percorso più breve verso una destinazione utilizzando l'algoritmo di Dijkstra. Prende in considerazione varie metriche, come la larghezza di banda, il ritardo e l'affidabilità, per determinare il percorso ottimale. OSPF è ampiamente utilizzato nelle grandi reti aziendali grazie alla sua scalabilità e alla rapida convergenza.
+OSPF usa l’algoritmo di Dijkstra e somma i costi d’uscita delle interfacce. Preferisce il percorso con il costo complessivo più basso. Alcuni apparati calcolano il costo predefinito dalla larghezza di banda. Verifica la larghezza di banda di riferimento e i costi impostati. [RFC 2328, sezione 16](https://www.rfc-editor.org/rfc/rfc2328#section-16)
 
 ### Enhanced Interior Gateway Routing Protocol (EIGRP)
 
-Enhanced Interior Gateway Routing Protocol (EIGRP) è un protocollo di routing ibrido sviluppato da Cisco. Combina le migliori caratteristiche dei protocolli distance vector e link state. EIGRP utilizza l'algoritmo di aggiornamento diffuso (Diffusing Update Algorithm, DUAL) per calcolare le rotte e offre funzionalità avanzate come il bilanciamento del carico a costo disuguale e la riepilogo delle rotte.
+Cisco ha sviluppato EIGRP come protocollo avanzato a vettore di distanza. Alcuni testi lo chiamano ibrido. Usa DUAL e supporta la distribuzione del carico su rotte di costo diverso e il riepilogo delle rotte.
 
 ### Protocollo gateway di confine (BGP)
 
@@ -45,7 +46,7 @@ I protocolli di routing possono essere classificati in link state, distance vect
 
 ### Protocolli di instradamento allo stato di collegamento
 
-I protocolli di routing allo stato di collegamento, come OSPF, mantengono una mappa dettagliata dell'intera rete scambiando informazioni sullo stato di collegamento tra i router. Ogni router costruisce un database topologico che gli consente di calcolare il percorso migliore verso una rete di destinazione in base a varie metriche.
+All’interno di un’area OSPF i router sincronizzano il database sullo stato dei collegamenti e calcolano i percorsi a partire dai costi. I router di confine annunciano i prefissi raggiungibili tra aree.
 
 ### Protocolli di instradamento a vettore di distanza
 
@@ -53,7 +54,7 @@ I protocolli di instradamento a vettore di distanza, come il RIP, utilizzano una
 
 ### Protocolli di instradamento ibridi
 
-I protocolli di routing ibridi, come EIGRP, combinano le caratteristiche di entrambi i protocolli link state e distance vector. Mantengono una tabella topologica simile a quella dei protocolli a stato di collegamento, ma utilizzano algoritmi vettoriali a distanza per calcolare le rotte. I protocolli ibridi offrono i vantaggi di una convergenza più rapida e di un overhead ridotto.
+EIGRP mantiene una tabella con destinazioni e percorsi annunciati dai vicini. DUAL valuta quali percorsi alternativi sono utilizzabili. Questa tabella è distinta dal database di stato dei collegamenti di un’area OSPF.
 
 ## Routing statico e rotte predefinite
 
@@ -67,7 +68,7 @@ Un percorso predefinito, noto anche come gateway di ultima istanza, viene utiliz
 
 ### Distanza amministrativa
 
-La distanza amministrativa (AD) è un valore assegnato ai protocolli di routing per determinare la priorità dei percorsi quando più protocolli sono in esecuzione su un router. Valori più bassi di distanza amministrativa indicano una maggiore priorità per un particolare protocollo di routing. Ad esempio, OSPF ha una AD più bassa (110) rispetto a RIP (120), quindi le rotte OSPF saranno preferite a quelle RIP.
+La distanza amministrativa (AD) classifica le fonti che offrono rotte utilizzabili per lo stesso prefisso. Cisco IOS usa per impostazione predefinita 110 per OSPF e 120 per RIP. A parità di prefisso è preferito OSPF. La distanza è locale e configurabile. [Riferimento Cisco sulla distanza amministrativa](https://www.cisco.com/c/en/us/support/docs/ip/border-gateway-protocol-bgp/15986-admin-distance.html)
 
 ### Routing esterno e interno
 
@@ -75,7 +76,7 @@ I protocolli di routing esterni, come BGP, sono utilizzati per scambiare informa
 
 ### Tempo di vita (TTL)
 
-Il Time to Live (TTL) è un campo dei pacchetti IP che specifica il numero massimo di hop che un pacchetto può percorrere prima di essere scartato. Impedisce ai pacchetti di circolare indefinitamente nella rete in caso di loop di routing o altri problemi. Ogni router decrementa il valore TTL man mano che il pacchetto attraversa la rete.
+Il tempo di vita (TTL) limita quanto un pacchetto IPv4 può restare in transito. Ogni router che lo inoltra sottrae almeno uno. IPv6 usa il limite di salti, ridotto di uno per inoltro. Il pacchetto viene scartato a zero. [Inoltro IPv4](https://www.rfc-editor.org/rfc/rfc1812#section-5.2.4.3) · [Intestazione IPv6](https://www.rfc-editor.org/rfc/rfc8200#section-3)
 
 ## Gestione della larghezza di banda
 
@@ -115,7 +116,7 @@ Padroneggiando le **tecnologie e i concetti di routing**, gli amministratori di 
 
 ## Obiettivi d’esame sulla scelta delle rotte e la ridondanza dei gateway
 
-Per l’inoltro prevale il prefisso di destinazione corrispondente più lungo. A parità di prefisso, la distanza amministrativa o la preferenza seleziona la fonte. La metrica e le regole del protocollo scelgono fra le rotte della fonte selezionata. Non confrontare metriche di protocolli diversi. La rotta predefinita vale solo in assenza di corrispondenze più specifiche.
+Il protocollo applica metrica e politica proprie ai suoi candidati. Per lo stesso prefisso il router installa la rotta utilizzabile della fonte con preferenza o distanza amministrativa migliore. In fase di inoltro sceglie il prefisso installato più lungo nella tabella di inoltro (FIB) che corrisponde alla destinazione. La rotta predefinita si applica senza corrispondenze più specifiche.
 
 N10-009 cita BGP, EIGRP e OSPF per il routing dinamico. EIGRP è un protocollo avanzato a vettore di distanza, talvolta definito ibrido. Non costruisce la mappa topologica completa di OSPF. RIP e RIPng servono da confronto e non figurano negli obiettivi attuali. RIPv2 trasporta rotte IPv4 e RIPng è la versione distinta per IPv6.
 
@@ -142,3 +143,33 @@ Usa questo registro **FHRP** fittizio per la verifica. I due gateway esistono so
 **Decisione.** I ruoli sono cambiati come previsto, ma il servizio resta fuori uso. Controlla la rotta a monte di B e il percorso di ritorno. Mantieni il VIP sul client e ripeti la richiesta dopo la riparazione.
 
 ______
+
+### Distingui la rotta installata da quella usata per l’inoltro (obiettivo 2.1)
+
+Per `192.0.2.0/24`, OSPF offre costo 30 e AD 110, mentre RIP offre due salti e AD 120. Entrambi i salti successivi sono raggiungibili. Con i valori predefiniti Cisco si installa OSPF per lo stesso prefisso. Il costo OSPF e il numero di salti di RIP misurano aspetti diversi.
+
+È installata anche la rotta statica predefinita con AD 1. `192.0.2.40` usa la /24, mentre `203.0.113.7` usa la rotta predefinita. Se OSPF ritira la rotta e RIP rimane valido, si installa la /24 RIP. Registra il prefisso, la fonte, il salto successivo e l’esito di una prova del servizio in seguito alla modifica.
+
+## Passaggi successivi
+
+Prosegui con [Gestione della larghezza di banda e QoS (in inglese)](https://simeononsecurity.com/network-plus/bandwidth-management-qos-networkplus-certification-exam-guide/) o torna al [corso Network+](/network-plus-start/).
+
+## Laboratorio progressivo, tappa 06: instradamento
+
+Estendi la [topologia condivisa del corso](/network-plus-start/#laboratorio-progressivo-n10-009) in una copia isolata del simulatore. Salva lo stato iniziale come `06-before`.
+
+Crea uno schema, una configurazione, una cattura, un log, un ticket o un rapporto di test. Includi prefisso più lungo, fonte, metriche, rotte statiche e predefinite, costo OSPF, NAT, PAT, FHRP, VIP e sottointerfacce. Collega ogni scelta a R1, R2, SW1, SW2, AP1, SRV1 o a un dispositivo finale. Annota risultato atteso e osservato.
+
+### Introdurre un guasto e ripristinare il servizio
+
+Aggiungi una rotta più specifica con salto successivo errato. Salva le prove della rotta e del tracciamento, poi rimuovi la rotta.
+
+### Consegna e criterio di superamento
+
+Consegna `06-routing-technologies-concepts.md` con scopo, nodi interessati, rischio, annullamento della modifica e riscontri dello stato iniziale, del guasto, del ripristino e della rimozione delle modifiche di prova. Il rapporto copre tutti i temi e dimostra diagnosi, ripristino e rimozione delle modifiche di prova.
+
+[Tappa precedente](/network-plus/network-services-connectivity-options-architecture/) | [Tappa successiva (in inglese)](https://simeononsecurity.com/network-plus/ethernet-switching-vlans-port-configurations-security/)
+
+### Procedura ripetibile ed esempio compilato
+
+Usa le sottointerfacce e le rotte del corso. Su R1 imposta OSPF con `router ospf 1`, `network 10.10.0.0 0.0.255.255 area 0` e `network 10.255.0.0 0.0.0.3 area 0`. Su R2 aggiungi `network 10.255.0.0 0.0.0.3 area 0` e `network 198.51.100.1 0.0.0.0 area 0`. Verifica con `show ip ospf neighbor` e `show ip route ospf`. Il vicino deve mostrare `FULL` e R1 deve apprendere `198.51.100.1/32`. Verifica il prefisso più lungo con `show ip route <destination>`. Configura NAT/PAT soltanto su R2 dopo aver definito le interfacce interna ed esterna. Usa il registro FHRP fornito, perché la topologia iniziale ha un solo gateway interno.
