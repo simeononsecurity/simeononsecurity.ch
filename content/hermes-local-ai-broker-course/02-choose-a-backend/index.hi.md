@@ -100,8 +100,8 @@ curl http://<backend-host>:<port>/health
 llama.cpp `/health` का प्रलेखित व्यवहार, 20 अक्टूबर 2026 को जांचे गए सर्वर README से, कैप्चर किया गया आउटपुट नहीं:
 
 ```text
-Loading:  HTTP 503, body reports "Loading model"
-Ready:    HTTP 200, body reports {"status":"ok"}
+लोड हो रहा है: HTTP 503, बॉडी में "Loading model"
+तैयार है: HTTP 200, बॉडी में {"status":"ok"}
 ```
 
 ## मल्टी-GPU नियंत्रण

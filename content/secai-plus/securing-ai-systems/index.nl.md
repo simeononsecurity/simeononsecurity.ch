@@ -159,7 +159,7 @@ Dit is de kern van het domein. U moet elke aanval herkennen en de laag die hij a
 | **Backdoor-aanval** | Verbergt een trigger die het model door de aanvaller gekozen gedrag laat vertonen |
 | **Trojaanse aanval** | Sluit kwaadaardig gedrag in een verder normaal lijkend model in |
 | **Transfer-learning-aanval** | Wijzigt of misbruikt een vooraf getraind model zodat downstream fine-tuning schadelijk gedrag kan overnemen. Test elk afgeleid model. |
-| **Model-skewing** | Verschuift het gedrag van een model langzaam in de tijd door het bevooroordeelde feedbackdata te voeren |
+| **Verschuiving van modelgedrag (model skewing)** | Verschuift het gedrag van een model langzaam in de tijd door het bevooroordeelde feedbackdata te voeren |
 | **Aanval op de AI-toeleveringsketen** | Compromitteert modellen, datasets of bibliotheken van derden voordat u ze ooit gebruikt |
 
 **Aanvallen via prompts en invoer:**
@@ -181,7 +181,7 @@ Dit is de kern van het domein. U moet elke aanval herkennen en de laag die hij a
 | **Modeldiefstal** | Extraheert of kloont een eigen model via herhaalde queries |
 | **Membership inference** | Stelt vast of een specifiek record in de trainingsdata zat |
 | **Aanval op uitvoerintegriteit** | Manipuleert modeluitvoer onderweg zodat afnemers op vervalste resultaten handelen |
-| **Model denial of service (DoS)** | Overlaadt het model met kostbare verzoeken om rekenkracht en budget uit te putten |
+| **Verstoring van de modeldienst (DoS)** | Overlaadt het model met kostbare verzoeken om rekenkracht en budget uit te putten |
 | **Openbaarmaking van gevoelige informatie** | Lokt het model uit om geheimen, persoonsgegevens of systeemprompts te onthullen |
 
 Modelinversie zoekt informatie over trainingsvoorbeelden of hun kenmerken. Membership inference test of een record in de trainingsset zat. Versleuteling beschermt data onderweg en in rust, maar stopt geen afleidingen uit geautoriseerde modeluitvoer. Beperk queries, meet lekkage en overweeg privacybeschermende trainingsmethoden zoals differentiële privacy.
@@ -204,13 +204,13 @@ Wanneer u het bewijs van een aanval analyseert, kiest u compenserende controles 
 | Controle | Aanvallen die het tegengaat |
 |---------|---------------------|
 | **Promptfirewall** | Promptinjectie, jailbreaking, omzeilen van guardrails |
-| **Model-guardrails** | Jailbreaking, openbaarmaking van gevoelige informatie, bevooroordeelde uitvoer |
+| **Beschermingsregels voor het model (guardrails)** | Jailbreaking, openbaarmaking van gevoelige informatie, bevooroordeelde uitvoer |
 | **Prompttemplates** | Verbeteren de invoerstructuur, maar dwingen geen bescherming tegen promptinjectie af |
 | **Toegangscontroles** | Modeldiefstal, ongeoorloofde gegevenstoegang, agentmisbruik |
 | **Least privilege** | Overmatige agency, manipuleren van applicatie-integraties |
 | **Controles voor gegevensintegriteit** | Datavergiftiging, model-skewing, manipulatie van de toeleveringsketen |
 | **Versleuteling** | Afluisteren of manipuleren onderweg en blootstelling van opgeslagen data. Het voorkomt geen afleiding uit geautoriseerde uitvoer. |
-| **Snelheidsbeperking** | Model denial of service, modeldiefstal, membership inference |
+| **Snelheidsbeperking** | Verstoring van de modeldienst, modeldiefstal, membership inference |
 
 *Kies op basis van het bewijs een maatregel, test het effect en leg vast welke risico’s overblijven.*
 

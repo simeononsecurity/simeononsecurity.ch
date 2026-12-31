@@ -100,8 +100,8 @@ curl http://<backend-host>:<port>/health
 llama.cpp `/health` 的文档行为，来自 2026 年 10 月 20 日查阅的服务器 README，不是抓取输出：
 
 ```text
-Loading:  HTTP 503, body reports "Loading model"
-Ready:    HTTP 200, body reports {"status":"ok"}
+加载中：HTTP 503，响应正文含 "Loading model"
+就绪：HTTP 200，响应正文含 {"status":"ok"}
 ```
 
 ## 多 GPU 控制

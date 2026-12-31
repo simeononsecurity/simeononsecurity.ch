@@ -100,8 +100,8 @@ curl http://<backend-host>:<port>/health
 Gedocumenteerd gedrag van llama.cpp `/health`, uit de server-README die is gecontroleerd op 20 oktober 2026, geen vastgelegde uitvoer:
 
 ```text
-Loading:  HTTP 503, body reports "Loading model"
-Ready:    HTTP 200, body reports {"status":"ok"}
+Bezig met laden: HTTP 503, antwoordtekst "Loading model"
+Gereed: HTTP 200, antwoordtekst {"status":"ok"}
 ```
 
 ## Multi-GPU-besturing

@@ -100,8 +100,8 @@ curl http://<backend-host>:<port>/health
 سلوك `/health` الموثق في llama.cpp، من دليل الخادم الذي فُحص في 20 أكتوبر 2026، لا من مخرجات ملتقطة:
 
 ```text
-Loading:  HTTP 503, body reports "Loading model"
-Ready:    HTTP 200, body reports {"status":"ok"}
+قيد التحميل: HTTP 503، يعرض المتن "Loading model"
+جاهز: HTTP 200، يعرض المتن {"status":"ok"}
 ```
 
 ## التحكم في تعدد وحدات GPU
