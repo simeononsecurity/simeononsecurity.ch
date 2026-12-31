@@ -155,6 +155,8 @@ Example negative test record: `2026-10-10 10:00 UTC`, synthetic anonymous reques
 
 Example recovery worksheet: latest healthy backup timestamp Friday 00:00, outage Saturday 00:00, isolated restore finishes Saturday 06:00. The 6-hour restore meets an 8-hour RTO, but the backup is 24 hours old, exactly at the 24-hour RPO limit. If the outage started Saturday 03:00 instead, the 27-hour gap would fail the RPO. A backup file count and one valid read after restore are needed before declaring success. These times are hypothetical and do not prove a real restore.
 
+**Set the recovery endpoint before timing (3.4).** The six-hour result assumes the target ends when the isolated copy passes its checks. If the library requires staff access, time the first verified transaction. A successful checkout at 08:30 after a midnight outage misses the eight-hour target by 30 minutes, even though the files returned at 06:00. [NIST Cybersecurity Framework recovery outcomes](https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf)
+
 Award one point each for separated trust zones, complete allow/deny rules, six assigned owners, clear positive and negative access tests, correct RTO/RPO arithmetic, and honest observed/unrun status. Pass at 6 of 6 for the synthetic design. Real operations also need an isolated restore and access evidence.
 
 ## Power continuity and filesystem recovery (objective 3.4)

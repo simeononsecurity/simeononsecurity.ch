@@ -150,7 +150,11 @@ Application security includes input validation, secure cookie attributes, static
 
 Email defenses use complementary checks. SPF identifies authorized sending infrastructure for a domain. DKIM verifies a signed message component. DMARC tells receivers how to handle messages that fail alignment and reports on domain use. These checks reduce some spoofing risks, but they do not prove a message's content is safe or a sender's request is legitimate. Evaluate the message, identity, and requested action together.
 
+**Read the receiving gateway's verdict (4.5).** A library notice passes SPF for the mailing provider's unrelated domain. Its valid DKIM signature uses the library's exact visible From domain. DMARC passes through aligned DKIM. DMARC fails when neither check produces an aligned pass after evaluation. Verify any payment request through a separate trusted channel. [DMARC evaluation rules](https://www.rfc-editor.org/rfc/rfc9989.html#section-5.3.5)
+
 For IAM, document the identity source, authentication method, authorization rule, lifecycle owner, and audit evidence. A successful login does not itself authorize every resource. Test a valid role, an invalid role, a removed user, and an expired or revoked credential in a disposable environment. Map each result to the corresponding [SY0-701 objective](https://assets.ctfassets.net/82ripq7fjls2/6TYWUym0Nudqa8nGEnegjG/0f9b974d3b1837fe85ab8e6553f4d623/CompTIA-Security-Plus-SY0-701-Exam-Objectives.pdf).
+
+**Check the open session after offboarding (4.6).** A contractor leaves at noon. Central sign-in stops, but an open library session still returns a current borrower record at 12:05. Keep offboarding open. Have the application owner end the session. In the training tenant, verify denial for an existing session and a new sign-in using an equivalent test account. [NIST federation and session guidance](https://pages.nist.gov/800-63-4/sp800-63c.html)
 
 ## Worked triage record and score key
 
