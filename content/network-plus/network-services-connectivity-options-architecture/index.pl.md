@@ -54,12 +54,12 @@ DNS wykorzystuje różne typy rekordów do zarządzania różnymi typami informa
 - **Adres (A)**: Mapuje nazwę domeny na adres IPv4.
 - **AAAA**: Mapuje nazwę domeny na adres IPv6.
 - **Nazwa kanoniczna (CNAME)**: Zapewnia alias lub alternatywną nazwę dla istniejącej nazwy domeny.
-- Wymiana poczty (MX)**: Określa serwer pocztowy odpowiedzialny za przyjmowanie wiadomości e-mail dla domeny.
+- **Wymiana poczty (MX)**: Określa serwer pocztowy odpowiedzialny za przyjmowanie wiadomości e-mail dla domeny.
 - **Start of authority (SOA)**: Zawiera informacje administracyjne o strefie DNS.
 - **Pointer (PTR)**: Wykonuje odwrotne wyszukiwanie DNS, mapując adres IP na nazwę domeny.
 - **Text (TXT)**: Przechowuje dowolne dane tekstowe powiązane z domeną.
-- Usługa (SRV)**: Określa lokalizację określonych usług w domenie.
-- Serwer nazw (NS)**: Wskazuje autorytatywne serwery DNS dla domeny.
+- **Usługa (SRV)**: Określa lokalizację określonych usług w domenie.
+- **Serwer nazw (NS)**: Wskazuje autorytatywne serwery DNS dla domeny.
 
 Rekordy te są zorganizowane w globalnej hierarchii, począwszy od głównych serwerów DNS, które przechowują informacje o domenach najwyższego poziomu (np. .com, .org). Ta hierarchiczna struktura umożliwia wydajne i zdecentralizowane rozwiązywanie nazw domen.
 
@@ -123,7 +123,7 @@ Architektura Spine and Leaf to skalowalne rozwiązanie o wysokiej przepustowośc
 - **Software-Defined Network**: Architektura spine and leaf często wykorzystuje zasady SDN do scentralizowanej kontroli i programowalności.
 - **Top-of-Rack Switching**: Każda szafa w centrum danych jest podłączona do przełącznika top-of-rack, który zapewnia łączność z serwerami i innymi urządzeniami.
 - **Backbone**: Warstwa kręgosłupa składa się z szybkich przełączników, które łączą wszystkie przełączniki listkowe.
-- Przepływ ruchu**: W architekturze spine i leaf ruch odbywa się zarówno w kierunku północ-południe (między centrum danych a sieciami zewnętrznymi), jak i w kierunku wschód-zachód (między serwerami w centrum danych).
+- **Przepływ ruchu**: W architekturze spine i leaf ruch odbywa się zarówno w kierunku północ-południe (między centrum danych a sieciami zewnętrznymi), jak i w kierunku wschód-zachód (między serwerami w centrum danych).
 
 Architektura ta oferuje lepszą wydajność, skalowalność i odporność na błędy w środowiskach centrów danych.
 
@@ -138,7 +138,7 @@ Przetwarzanie w chmurze zrewolucjonizowało sposób, w jaki organizacje przechow
 Rozważając łączność w chmurze, organizacje muszą wybierać między różnymi opcjami wdrożenia, takimi jak:
 
 - **Oddział**: Oddziały zazwyczaj łączą się z chmurą za pośrednictwem dedykowanych połączeń sieciowych, takich jak tunele MPLS lub VPN.
-- Lokalne centrum danych**: Lokalne centra danych mogą nawiązywać bezpośrednie połączenia z dostawcami usług w chmurze, umożliwiając bezpieczną łączność o niskich opóźnieniach.
+- **Lokalne centrum danych**: Lokalne centra danych mogą nawiązywać bezpośrednie połączenia z dostawcami usług w chmurze, umożliwiając bezpieczną łączność o niskich opóźnieniach.
 - **Kolokacja**: Organizacje kolokujące swoją infrastrukturę w zewnętrznych centrach danych mogą wykorzystać opcje łączności centrum danych, takie jak bezpośrednie połączenia krzyżowe z dostawcami usług w chmurze.
 
 Każda opcja wdrożenia ma unikalne względy dotyczące projektowania sieci, bezpieczeństwa i wydajności.

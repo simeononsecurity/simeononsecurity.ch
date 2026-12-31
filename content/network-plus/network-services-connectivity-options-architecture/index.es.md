@@ -51,15 +51,15 @@ En redes más grandes, los agentes de retransmisión DHCP o las direcciones IP h
 
 DNS utiliza varios tipos de registros para gestionar diferentes tipos de información. Estos incluyen:
 
-- Dirección (A)**: Asigna un nombre de dominio a una dirección IPv4.
+- **Dirección (A)**: Asigna un nombre de dominio a una dirección IPv4.
 - **AAAA**: Asigna un nombre de dominio a una dirección IPv6.
-- Nombre canónico (CNAME)**: Proporciona un alias o nombre alternativo para un nombre de dominio existente.
-- Intercambio de correo (MX)**: Especifica el servidor de correo responsable de aceptar mensajes de correo electrónico para un dominio.
-- Inicio de autoridad (SOA)**: Contiene información administrativa sobre una zona DNS.
-- Puntero (PTR)**: Realiza una búsqueda DNS inversa, asignando una dirección IP a un nombre de dominio.
-- Texto (TXT)**: Almacena datos de texto arbitrarios asociados a un dominio.
-- Servicio (SRV)**: Define la ubicación de servicios específicos dentro de un dominio.
-- Servidor de nombres (NS)**: Indica los servidores DNS autoritativos de un dominio.
+- **Nombre canónico (CNAME)**: Proporciona un alias o nombre alternativo para un nombre de dominio existente.
+- **Intercambio de correo (MX)**: Especifica el servidor de correo responsable de aceptar mensajes de correo electrónico para un dominio.
+- **Inicio de autoridad (SOA)**: Contiene información administrativa sobre una zona DNS.
+- **Puntero (PTR)**: Realiza una búsqueda DNS inversa, asignando una dirección IP a un nombre de dominio.
+- **Texto (TXT)**: Almacena datos de texto arbitrarios asociados a un dominio.
+- **Servicio (SRV)**: Define la ubicación de servicios específicos dentro de un dominio.
+- **Servidor de nombres (NS)**: Indica los servidores DNS autoritativos de un dominio.
 
 Estos registros se organizan en una jerarquía global, empezando por los servidores DNS raíz, que almacenan información sobre los dominios de primer nivel (por ejemplo, .com, .org). Esta estructura jerárquica permite una resolución eficaz y descentralizada de los nombres de dominio.
 
@@ -111,7 +111,7 @@ Las redes definidas por software (SDN) son un enfoque arquitectónico que separa
 
 1. **Capa de aplicación**: Esta capa incluye las aplicaciones y servicios de red que interactúan con el controlador SDN.
 2. **Capa de control**: La capa de control está formada por el controlador SDN, que gestiona las políticas y la configuración de la red.
-3. **Capa de infraestructura La capa de infraestructura está formada por los conmutadores y enrutadores de red que reenvían los paquetes de datos siguiendo las instrucciones del controlador SDN.
+3. **Capa de infraestructura**: La capa de infraestructura está formada por los conmutadores y enrutadores de red que reenvían los paquetes de datos siguiendo las instrucciones del controlador SDN.
 4. **Plano de gestión**: El plano de gestión se encarga de las tareas de gestión de la red, como la supervisión, el aprovisionamiento y la seguridad.
 
 SDN ofrece flexibilidad, gestión centralizada y programabilidad, lo que permite a las organizaciones adaptar su infraestructura de red a las necesidades cambiantes.
@@ -120,9 +120,9 @@ SDN ofrece flexibilidad, gestión centralizada y programabilidad, lo que permite
 
 La arquitectura de columna vertebral y hoja es una solución escalable y de gran ancho de banda para redes de centros de datos. Consta de los siguientes componentes:
 
-- Red definida por software**: La arquitectura de columna vertebral y hoja suele aprovechar los principios de SDN para el control centralizado y la programabilidad.
-- Conmutación en la parte superior del rack**: Cada bastidor del centro de datos está conectado a un conmutador en la parte superior del bastidor, que proporciona conectividad a los servidores y otros dispositivos.
-- Cableado troncal**: La capa troncal está formada por conmutadores de alta velocidad que interconectan todos los conmutadores de hoja.
+- **Red definida por software**: La arquitectura de columna vertebral y hoja suele aprovechar los principios de SDN para el control centralizado y la programabilidad.
+- **Conmutación en la parte superior del rack**: Cada bastidor del centro de datos está conectado a un conmutador en la parte superior del bastidor, que proporciona conectividad a los servidores y otros dispositivos.
+- **Cableado troncal**: La capa troncal está formada por conmutadores de alta velocidad que interconectan todos los conmutadores de hoja.
 - Flujos de tráfico En la arquitectura spine y leaf, los flujos de tráfico se producen tanto de norte a sur (entre el centro de datos y las redes externas) como de este a oeste (entre servidores dentro del centro de datos).
 
 Esta arquitectura ofrece mayor rendimiento, escalabilidad y tolerancia a fallos para entornos de centros de datos.
@@ -137,9 +137,9 @@ La computación en nube ha revolucionado la forma en que las organizaciones alma
 
 Al considerar la conectividad en la nube, las organizaciones deben elegir entre varias opciones de despliegue, como:
 
-- Sucursales**: Las sucursales suelen conectarse a la nube a través de conexiones de red dedicadas, como MPLS o túneles VPN.
-- Centro de datos local**: Los centros de datos locales pueden establecer conexiones directas con los proveedores de servicios en la nube, lo que permite una conectividad segura y de baja latencia.
-- Ubicación**: Las organizaciones que colocan su infraestructura en centros de datos de terceros pueden aprovechar las opciones de conectividad del centro de datos, como las conexiones cruzadas directas con los proveedores de nube.
+- **Sucursales**: Las sucursales suelen conectarse a la nube a través de conexiones de red dedicadas, como MPLS o túneles VPN.
+- **Centro de datos local**: Los centros de datos locales pueden establecer conexiones directas con los proveedores de servicios en la nube, lo que permite una conectividad segura y de baja latencia.
+- **Ubicación**: Las organizaciones que colocan su infraestructura en centros de datos de terceros pueden aprovechar las opciones de conectividad del centro de datos, como las conexiones cruzadas directas con los proveedores de nube.
 
 Cada opción de despliegue tiene sus propias consideraciones en cuanto a diseño de red, seguridad y rendimiento.
 
@@ -149,8 +149,8 @@ Cada opción de despliegue tiene sus propias consideraciones en cuanto a diseño
 
 Las redes de área de almacenamiento (SAN) proporcionan conectividad de almacenamiento de alto rendimiento a través de redes dedicadas. Las SAN admiten varios tipos de conexión, entre ellos:
 
-- Canal de fibra sobre Ethernet (FCoE)**: FCoE permite el transporte de tráfico de almacenamiento Fibre Channel a través de redes Ethernet, reduciendo la necesidad de redes específicas de almacenamiento separadas.
-- Canal de fibra**: Fibre Channel es un protocolo de almacenamiento de alta velocidad que facilita transferencias de datos rápidas y fiables entre servidores y dispositivos de almacenamiento.
+- **Canal de fibra sobre Ethernet (FCoE)**: FCoE permite el transporte de tráfico de almacenamiento Fibre Channel a través de redes Ethernet, reduciendo la necesidad de redes específicas de almacenamiento separadas.
+- **Canal de fibra**: Fibre Channel es un protocolo de almacenamiento de alta velocidad que facilita transferencias de datos rápidas y fiables entre servidores y dispositivos de almacenamiento.
 - **Internet Small Computer Systems Interface (iSCSI)**: iSCSI permite el acceso al almacenamiento en bloque a través de redes IP, lo que lo convierte en una alternativa asequible y flexible al Canal de Fibra.
 
 Las SAN son fundamentales para las aplicaciones que requieren un acceso de alta velocidad y baja latencia a los recursos de almacenamiento.

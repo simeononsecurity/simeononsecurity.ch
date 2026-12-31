@@ -21,7 +21,7 @@ Dans le monde des réseaux, divers services, options de connectivité et cadres 
 
 {{< youtube id="e6-TaH5bkjo" >}}
 
-**Le protocole DHCP (Dynamic Host Configuration Protocol) est un service réseau qui automatise l'attribution d'adresses IP et de paramètres de configuration réseau aux appareils connectés à un réseau. En attribuant dynamiquement des adresses IP, le DHCP simplifie le processus de configuration du réseau, en particulier dans les environnements à grande échelle.
+**Le protocole DHCP (Dynamic Host Configuration Protocol)** est un service réseau qui automatise l'attribution d'adresses IP et de paramètres de configuration réseau aux appareils connectés à un réseau. En attribuant dynamiquement des adresses IP, le DHCP simplifie le processus de configuration du réseau, en particulier dans les environnements à grande échelle.
 
 ### Portée et plages d'exclusion
 
@@ -57,9 +57,9 @@ Le DNS utilise divers types d'enregistrements pour gérer différents types d'in
 - **Échange de courrier (MX)** : Indique le serveur de messagerie responsable de l'acceptation des messages électroniques pour un domaine.
 - **Start of authority (SOA)** : Contient des informations administratives sur une zone DNS.
 - **Pointer (PTR)** : Effectue une recherche DNS inversée, en faisant correspondre une adresse IP à un nom de domaine.
-- Texte (TXT)** : Stocke des données textuelles arbitraires associées à un domaine.
-- Service (SRV)** : Définit l'emplacement de services spécifiques au sein d'un domaine.
-- Serveur de noms (NS)** : Indique les serveurs DNS faisant autorité pour un domaine.
+- **Texte (TXT)** : Stocke des données textuelles arbitraires associées à un domaine.
+- **Service (SRV)** : Définit l'emplacement de services spécifiques au sein d'un domaine.
+- **Serveur de noms (NS)** : Indique les serveurs DNS faisant autorité pour un domaine.
 
 Ces enregistrements sont organisés dans une hiérarchie globale, en commençant par les serveurs DNS racine, qui stockent des informations sur les domaines de premier niveau (par exemple, .com, .org). Cette structure hiérarchique permet une résolution efficace et décentralisée des noms de domaine.
 
@@ -79,7 +79,7 @@ Le DNS inversé, également connu sous le nom de recherche inversée, est le pro
 
 ## NTP : Synchronisation du temps réseau
 
-**Le protocole NTP (Network Time Protocol) est un protocole de réseau qui assure une synchronisation précise de l'heure entre les appareils et les réseaux. La précision de l'heure est essentielle pour de nombreuses fonctions du réseau, notamment l'authentification, la journalisation et la coordination entre les systèmes.
+**Le protocole NTP (Network Time Protocol)** est un protocole de réseau qui assure une synchronisation précise de l'heure entre les appareils et les réseaux. La précision de l'heure est essentielle pour de nombreuses fonctions du réseau, notamment l'authentification, la journalisation et la coordination entre les systèmes.
 
 ### Strate et sources de temps
 
@@ -122,8 +122,8 @@ L'architecture "spine and leaf" est une solution évolutive et à large bande pa
 
 - **Réseau défini par logiciel** : L'architecture spine and leaf s'appuie souvent sur les principes SDN pour un contrôle centralisé et la programmabilité.
 - **Commutation au sommet du rack** : Chaque rack du centre de données est connecté à un commutateur en tête de rack, qui fournit une connectivité aux serveurs et autres dispositifs.
-- Backbone** : La couche dorsale est constituée de commutateurs à grande vitesse qui interconnectent tous les commutateurs secondaires.
-- Flux de trafic** : Dans l'architecture "spine" et "leaf", les flux de trafic se produisent à la fois dans le sens nord-sud (entre le centre de données et les réseaux externes) et dans le sens est-ouest (entre les serveurs au sein du centre de données).
+- **Backbone** : La couche dorsale est constituée de commutateurs à grande vitesse qui interconnectent tous les commutateurs secondaires.
+- **Flux de trafic** : Dans l'architecture "spine" et "leaf", les flux de trafic se produisent à la fois dans le sens nord-sud (entre le centre de données et les réseaux externes) et dans le sens est-ouest (entre les serveurs au sein du centre de données).
 
 Cette architecture permet d'améliorer les performances, l'évolutivité et la tolérance aux pannes dans les environnements de centres de données.
 

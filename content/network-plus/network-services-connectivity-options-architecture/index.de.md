@@ -138,7 +138,7 @@ Cloud Computing hat die Art und Weise revolutioniert, wie Unternehmen Daten und 
 Wenn Unternehmen Cloud-Konnektivität in Erwägung ziehen, müssen sie zwischen verschiedenen Bereitstellungsoptionen wählen, z. B:
 
 - **Filialbüro**: Zweigstellen verbinden sich in der Regel über dedizierte Netzwerkverbindungen wie MPLS oder VPN-Tunnel mit der Cloud.
-- Vor-Ort-Rechenzentrum**: Rechenzentren vor Ort können direkte Verbindungen zu Cloud-Dienstanbietern herstellen und so eine sichere Verbindung mit geringer Latenz ermöglichen.
+- **Vor-Ort-Rechenzentrum**: Rechenzentren vor Ort können direkte Verbindungen zu Cloud-Dienstanbietern herstellen und so eine sichere Verbindung mit geringer Latenz ermöglichen.
 - **Kolokation**: Unternehmen, die ihre Infrastruktur in Rechenzentren von Drittanbietern unterbringen, können die Konnektivitätsoptionen des Rechenzentrums nutzen, z. B. direkte Cross-Connects zu Cloud-Anbietern.
 
 Für jede Bereitstellungsoption gibt es spezielle Überlegungen zu Netzwerkdesign, Sicherheit und Leistung.

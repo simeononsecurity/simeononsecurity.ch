@@ -57,7 +57,7 @@ Il DNS utilizza vari tipi di record per gestire diversi tipi di informazioni. Qu
 - **Scambio di posta (MX)**: Specifica il server di posta responsabile dell'accettazione dei messaggi e-mail per un dominio.
 - **Start of authority (SOA)**: Contiene informazioni amministrative su una zona DNS.
 - **Pointer (PTR)**: Esegue il reverse DNS lookup, mappando un indirizzo IP a un nome di dominio.
-- Testo (TXT)**: Memorizza dati testuali arbitrari associati a un dominio.
+- **Testo (TXT)**: Memorizza dati testuali arbitrari associati a un dominio.
 - **Servizio (SRV)**: Definisce la posizione di servizi specifici all'interno di un dominio.
 - **Name server (NS)**: Indica i server DNS autorevoli per un dominio.
 
@@ -123,7 +123,7 @@ L'architettura spine and leaf è una soluzione scalabile e ad alta larghezza di 
 - **Rete definita dal software**: L'architettura spine and leaf spesso sfrutta i principi SDN per il controllo centralizzato e la programmabilità.
 - **Commutazione Top-of-Rack**: Ogni rack del data center è collegato a uno switch top-of-rack, che fornisce connettività ai server e ad altri dispositivi.
 - **Backbone**: Il livello spine è costituito da switch ad alta velocità che interconnettono tutti gli switch leaf.
-- Flussi di traffico**: Nell'architettura spine e leaf, i flussi di traffico avvengono sia in direzione nord-sud (tra il datacenter e le reti esterne) sia in direzione est-ovest (tra i server all'interno del datacenter).
+- **Flussi di traffico**: Nell'architettura spine e leaf, i flussi di traffico avvengono sia in direzione nord-sud (tra il datacenter e le reti esterne) sia in direzione est-ovest (tra i server all'interno del datacenter).
 
 Questa architettura offre prestazioni, scalabilità e tolleranza ai guasti migliori per gli ambienti dei data center.
 
@@ -151,7 +151,7 @@ Le Storage Area Network (SAN) forniscono connettività di storage ad alte presta
 
 - **Fibre Channel over Ethernet (FCoE)**: FCoE consente il trasporto del traffico di storage Fibre Channel su reti Ethernet, riducendo la necessità di reti separate specifiche per lo storage.
 - **Fibre Channel**: Fibre Channel è un protocollo di archiviazione ad alta velocità che facilita trasferimenti di dati veloci e affidabili tra server e dispositivi di archiviazione.
-- iSCSI (Internet Small Computer Systems Interface)**: iSCSI consente l'accesso allo storage a livello di blocco su reti IP, rappresentando un'alternativa conveniente e flessibile a Fibre Channel.
+- **iSCSI (Internet Small Computer Systems Interface)**: iSCSI consente l'accesso allo storage a livello di blocco su reti IP, rappresentando un'alternativa conveniente e flessibile a Fibre Channel.
 
 Le SAN sono fondamentali per le applicazioni che richiedono un accesso ad alta velocità e a bassa latenza alle risorse di storage.
 

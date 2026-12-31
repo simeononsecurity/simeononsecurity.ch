@@ -53,13 +53,13 @@ DNS gebruikt verschillende recordtypes om verschillende soorten informatie te be
 
 - **Adres (A)**: Zet een domeinnaam om in een IPv4-adres.
 - **AAAA**: Zet een domeinnaam om in een IPv6-adres.
-- Canonieke naam (CNAME)**: Biedt een alias of alternatieve naam voor een bestaande domeinnaam.
+- **Canonieke naam (CNAME)**: Biedt een alias of alternatieve naam voor een bestaande domeinnaam.
 - **Mail exchange (MX)**: Specificeert de mailserver die verantwoordelijk is voor het accepteren van e-mailberichten voor een domein.
-- Begin autoriteit (SOA)**: Bevat administratieve informatie over een DNS-zone.
+- **Begin autoriteit (SOA)**: Bevat administratieve informatie over een DNS-zone.
 - **Pointer (PTR)**: Voert omgekeerde DNS-opzoeking uit, waarbij een IP-adres wordt toegewezen aan een domeinnaam.
-- Tekst (TXT)**: Slaat willekeurige tekstgegevens op die aan een domein zijn gekoppeld.
-- Dienst (SRV)**: Definieert de locatie van specifieke services binnen een domein.
-- Naamserver (NS)**: Geeft de gezaghebbende DNS-servers voor een domein aan.
+- **Tekst (TXT)**: Slaat willekeurige tekstgegevens op die aan een domein zijn gekoppeld.
+- **Dienst (SRV)**: Definieert de locatie van specifieke services binnen een domein.
+- **Naamserver (NS)**: Geeft de gezaghebbende DNS-servers voor een domein aan.
 
 Deze records zijn georganiseerd in een globale hiërarchie, beginnend bij de root DNS-servers, die informatie over topleveldomeinen opslaan (bijv. .com, .org). Deze hiërarchische structuur maakt efficiënte en gedecentraliseerde resolutie van domeinnamen mogelijk.
 
@@ -121,8 +121,8 @@ SDN biedt flexibiliteit, gecentraliseerd beheer en programmeerbaarheid, waardoor
 De ruggengraat- en bladarchitectuur is een schaalbare oplossing met hoge bandbreedte voor datacenternetwerken. Ze bestaat uit de volgende componenten:
 
 - **Software-gedefinieerd netwerk**: De spine en leaf architectuur maakt vaak gebruik van SDN principes voor gecentraliseerde controle en programmeerbaarheid.
-- Top-of-Rack Switching**: Elk rack in het datacenter is verbonden met een top-of-rack switch, die connectiviteit biedt aan servers en andere apparaten.
-- Ruggengraatlaag**: De ruggengraatlaag bestaat uit snelle switches die alle bladschakelaars met elkaar verbinden.
+- **Top-of-Rack Switching**: Elk rack in het datacenter is verbonden met een top-of-rack switch, die connectiviteit biedt aan servers en andere apparaten.
+- **Ruggengraatlaag**: De ruggengraatlaag bestaat uit snelle switches die alle bladschakelaars met elkaar verbinden.
 - **Verkeersstromen**: In de ruggengraat- en bladarchitectuur vinden verkeersstromen zowel noord-zuid (tussen het datacenter en externe netwerken) als oost-west (tussen servers binnen het datacenter) plaats.
 
 Deze architectuur biedt betere prestaties, schaalbaarheid en fouttolerantie voor datacenteromgevingen.
@@ -138,8 +138,8 @@ Cloud computing heeft een revolutie teweeggebracht in de manier waarop organisat
 Wanneer organisaties cloudconnectiviteit overwegen, moeten ze kiezen tussen verschillende implementatieopties, zoals:
 
 - **Branch Office**: Vestigingen maken doorgaans verbinding met de cloud via speciale netwerkverbindingen, zoals MPLS of VPN-tunnels.
-- Datacenter op locatie**: Datacenters op locatie kunnen directe verbindingen tot stand brengen met cloudserviceproviders, waardoor veilige connectiviteit met lage latency mogelijk is.
-- Colocatie**: Organisaties die hun infrastructuur coloceren in datacenters van derden kunnen gebruikmaken van de connectiviteitsopties van het datacenter, zoals directe kruisverbindingen met cloudproviders.
+- **Datacenter op locatie**: Datacenters op locatie kunnen directe verbindingen tot stand brengen met cloudserviceproviders, waardoor veilige connectiviteit met lage latency mogelijk is.
+- **Colocatie**: Organisaties die hun infrastructuur coloceren in datacenters van derden kunnen gebruikmaken van de connectiviteitsopties van het datacenter, zoals directe kruisverbindingen met cloudproviders.
 
 Elke implementatieoptie heeft unieke overwegingen met betrekking tot netwerkontwerp, beveiliging en prestaties.
 
@@ -149,9 +149,9 @@ Elke implementatieoptie heeft unieke overwegingen met betrekking tot netwerkontw
 
 Storage Area Networks (SAN's) bieden hoogperformante opslagconnectiviteit via speciale netwerken. SAN's ondersteunen verschillende verbindingstypes, waaronder:
 
-- Fibre Channel over Ethernet (FCoE)**: FCoE maakt het transport van Fibre Channel-opslagverkeer via Ethernet-netwerken mogelijk, waardoor er minder afzonderlijke opslagspecifieke netwerken nodig zijn.
+- **Fibre Channel over Ethernet (FCoE)**: FCoE maakt het transport van Fibre Channel-opslagverkeer via Ethernet-netwerken mogelijk, waardoor er minder afzonderlijke opslagspecifieke netwerken nodig zijn.
 - **Fibre Channel**: Fibre Channel is een opslagprotocol met hoge snelheid dat snelle en betrouwbare gegevensoverdracht tussen servers en opslagapparaten mogelijk maakt.
-- Internet Small Computer Systems Interface (iSCSI)**: iSCSI biedt toegang tot opslag op blokniveau via IP-netwerken, waardoor het een betaalbaar en flexibel alternatief is voor Fibre Channel.
+- **Internet Small Computer Systems Interface (iSCSI)**: iSCSI biedt toegang tot opslag op blokniveau via IP-netwerken, waardoor het een betaalbaar en flexibel alternatief is voor Fibre Channel.
 
 SAN's zijn essentieel voor toepassingen die een snelle toegang met lage latentie tot opslagbronnen vereisen.
 
