@@ -33,6 +33,8 @@ The [official SY0-701 objectives, version 5.0 PDF](https://assets.ctfassets.net/
 
 CompTIA launched SY0-801 in November 2026. English SY0-701 retirement is June 11, 2027. Japanese, Portuguese, Spanish, and Thai SY0-701 retirement is August 13, 2027. Verify dates on the [SY0-701 page](https://www.comptia.org/en-us/certifications/security/v7/) and [current SY0-801 page](https://www.comptia.org/en-us/certifications/security/v8/) before choosing an exam version.
 
+The [CompTIA Security+ SY0-701 Objective Review](/security-plus-sy0-701-practice-test/) adds one scenario for each of the 28 numbered objectives. Use the feedback with the Harbor Library lessons. The SY0-801 course has its own objective map and practice test.
+
 ## Practice Bank Scope
 
 The linked General Security+ practice test is explicitly not mapped to SY0-701 or SY0-801. Use the numbered SY0-701 objective checklist and the lesson artifacts on this page to measure exam coverage. The general bank offers extra recall practice only.
