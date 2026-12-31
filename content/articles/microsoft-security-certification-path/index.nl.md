@@ -1,10 +1,10 @@
 ---
-title: "Bouw aan je toekomst in cybersecurity"
+title: "Certificeringstrajecten voor Microsoft-beveiliging"
 date: 2023-12-12
-lastmod: 2026-11-29
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Lees meer over het Microsoft-certificeringstraject voor beveiliging en hoe de certificeringen je loopbaan in cybersecurity ondersteunen."
+description: "Vergelijk Microsoft-beveiligingscertificeringen per rol en bekijk de huidige trajecten na AZ-500 en SC-400."
 genre: ["Cybersecurity", "Certificeringen", "Microsoft", "Loopbaanontwikkeling", "IT-training", "Informatiebeveiliging", "Professionele vaardigheden", "Technologieonderwijs", "Cyberverdediging", "Online leren"]
 tags: ["Microsoft-certificeringstraject beveiliging", "cybersecurity", "certificeringen", "Microsoft", "loopbaanontwikkeling", "IT-training", "informatiebeveiliging", "professionele vaardigheden", "technologieonderwijs", "cyberverdediging", "online leren", "cyberdreigingen", "beveiligingsprofessionals", "Azure-beveiliging", "gegevensbescherming", "GDPR", "HIPAA", "CCPA", "loopbaan cybersecurity", "cybersecuritylandschap", "naleving", "beveiligingsbeheerders", "gegevensclassificatie", "identiteitsbeheer", "DLP-beleid", "cybersecuritytrends", "overheidsregels", "cybersecurityexpertise", "digitale bescherming"]
 cover: "/img/cover/cybersecurity-padlock-shield.webp"
@@ -17,6 +17,8 @@ coverCaption: "Bescherm je digitale wereld met kennis en expertise."
 Cybersecurity is essentieel in de verbonden wereld van vandaag. Bedreigingen veranderen mee met de digitale omgeving. Organisaties hebben deskundige professionals nodig om kritieke systemen en gegevens te beschermen. Wil je een loopbaan in cybersecurity opbouwen, dan biedt Microsoft een uitgebreid **certificeringstraject voor beveiliging** met de kennis en vaardigheden die je nodig hebt om cyberdreigingen doeltreffend te bestrijden.
 
 Dit artikel beschrijft het Microsoft-certificeringstraject voor beveiliging, de belangrijkste certificeringen, hun voordelen en hun bijdrage aan je loopbaan in cybersecurity. Ook lees je over actuele trends en overheidsregels rond beveiliging.
+
+**Controleer de beschikbaarheid voordat je boekt.** Het schema en de badges tonen de Microsoft-certificeringen ten tijde van het artikel. Kies een beschikbaar examen en vergelijk de vaardigheden met het werk dat je wilt doen.
 
 {{< figure src="securitycertifications.webp" alt="Microsoft-certificeringstraject voor security engineers" link="https://learn.microsoft.com/en-us/credentials/certifications/roles/security-engineer" >}}
 
@@ -74,6 +76,8 @@ ______
 
 ### Microsoft Certified: Azure Security Engineer Associate
 
+Microsoft stopte op 31 augustus 2026 met [AZ-500](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-500). Bekijk voor een actueel cloudbeveiligingsexamen [Cloud and AI Security Engineer Associate (SC-500)](https://learn.microsoft.com/en-us/credentials/certifications/cloud-and-ai-security-engineer-associate/). Het omvat naast beveiliging in Azure en hybride omgevingen ook de bescherming van AI-workloads. De badge en onderwerpen hieronder horen bij het beëindigde certificaat.
+
 Ga voor meer informatie naar de [pagina Microsoft Certified: Azure Security Engineer Associate](https://learn.microsoft.com/en-us/credentials/certifications/azure-security-engineer/).
 
 {{< figure src="microsoft-certified-associate-badge.svg" alt="Microsoft-certificeringsbadge: Microsoft Certified: Azure Security Engineer Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/azure-security-engineer/" >}}
@@ -105,6 +109,8 @@ Met deze certificering toon je je vaardigheid in het beveiligen van Azure, een v
 ______
 
 ### Microsoft Certified: Information Protection and Compliance Administrator Associate
+
+Microsoft stopte op 31 mei 2025 met [SC-400](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-400). Bekijk voor informatiebeveiliging en het voorkomen van gegevensverlies in Microsoft Purview [Information Security Administrator Associate (SC-401)](https://learn.microsoft.com/en-us/credentials/certifications/information-security-administrator/). De badge en onderwerpen hieronder horen bij het beëindigde certificaat.
 
 Ga voor meer informatie naar de [pagina Microsoft Certified: Information Protection and Compliance Administrator Associate](https://learn.microsoft.com/en-us/credentials/certifications/information-protection-and-compliance-administrator/).
 
@@ -201,6 +207,8 @@ Met deze certificering toon je aan dat je identiteit en toegang doeltreffend beh
 ______
 
 ### Microsoft Certified: Windows Server Hybrid Administrator Associate
+
+Microsoft vermeldt nu [Windows Server Administrator Associate (AZ-802)](https://learn.microsoft.com/en-us/credentials/certifications/windows-server-hybrid-administrator/). Lokaal Windows Server-beheer en integratie met Azure horen er nog steeds bij. Raadpleeg de studiegids voor AZ-802 voordat je materiaal voor de vroegere hybride beheerder gebruikt.
 
 [Meer informatie over Microsoft Certified: Windows Server Hybrid Administrator Associate](https://learn.microsoft.com/en-us/credentials/certifications/windows-server-hybrid-administrator/)
 

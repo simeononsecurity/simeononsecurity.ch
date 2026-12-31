@@ -1,10 +1,10 @@
 ---
-title: "Постройте будущее в кибербезопасности"
+title: "Пути сертификации Microsoft по безопасности"
 date: 2023-12-12
-lastmod: 2026-11-29
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Узнайте о пути сертификации безопасности Microsoft и о том, как сертификаты помогут в карьере в сфере кибербезопасности."
+description: "Сравните сертификаты Microsoft по ролям и узнайте, какие экзамены доступны после AZ-500 и SC-400."
 genre: ["Кибербезопасность", "Сертификации", "Microsoft", "Профессиональное развитие", "Обучение ИТ", "Информационная безопасность", "Профессиональные навыки", "Технологическое образование", "Киберзащита", "Онлайн-обучение"]
 tags: ["путь сертификации безопасности Microsoft", "кибербезопасность", "сертификации", "Microsoft", "профессиональное развитие", "обучение ИТ", "информационная безопасность", "профессиональные навыки", "технологическое образование", "киберзащита", "онлайн-обучение", "киберугрозы", "специалисты по безопасности", "безопасность Azure", "защита данных", "GDPR", "HIPAA", "CCPA", "карьера в кибербезопасности", "сфера кибербезопасности", "соответствие требованиям", "администраторы безопасности", "классификация данных", "управление идентификацией", "политики DLP", "тенденции кибербезопасности", "государственные нормы", "экспертность в кибербезопасности", "цифровая защита"]
 cover: "/img/cover/cybersecurity-padlock-shield.webp"
@@ -17,6 +17,8 @@ coverCaption: "Защитите цифровой мир знаниями и оп
 В современном взаимосвязанном мире кибербезопасность имеет большое значение. Угрозы меняются вместе с цифровой средой. Организациям нужны квалифицированные специалисты для защиты критически важных систем и данных. Если вы хотите построить карьеру в кибербезопасности, Microsoft предлагает **путь сертификации безопасности**, который дает знания и навыки для эффективной защиты от киберугроз.
 
 В этой статье описаны путь сертификации безопасности Microsoft, основные сертификаты, их преимущества и вклад в развитие карьеры в кибербезопасности. Также рассмотрены текущие тенденции и государственные нормы, связанные с безопасностью.
+
+**Перед записью проверьте доступность экзамена.** Схема и значки отражают предложение Microsoft на момент написания статьи. Выберите действующий экзамен и сопоставьте проверяемые навыки с задачами нужной вам должности.
 
 {{< figure src="securitycertifications.webp" alt="Путь сертификации инженера безопасности Microsoft" link="https://learn.microsoft.com/en-us/credentials/certifications/roles/security-engineer" >}}
 
@@ -74,6 +76,8 @@ ______
 
 ### Microsoft Certified: Azure Security Engineer Associate
 
+Microsoft закрыла экзамен [AZ-500](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-500) 31 августа 2026 года. Для действующего экзамена по облачной безопасности см. [Cloud and AI Security Engineer Associate (SC-500)](https://learn.microsoft.com/en-us/credentials/certifications/cloud-and-ai-security-engineer-associate/). Он охватывает защиту нагрузок ИИ, а также безопасность Azure и гибридных сред. Значок и темы ниже относятся к закрытой сертификации.
+
 Подробнее см. на [странице Microsoft Certified: Azure Security Engineer Associate](https://learn.microsoft.com/en-us/credentials/certifications/azure-security-engineer/).
 
 {{< figure src="microsoft-certified-associate-badge.svg" alt="Значок сертификата Microsoft: Microsoft Certified: Azure Security Engineer Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/azure-security-engineer/" >}}
@@ -105,6 +109,8 @@ ______
 ______
 
 ### Microsoft Certified: Information Protection and Compliance Administrator Associate
+
+Microsoft закрыла экзамен [SC-400](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-400) 31 мая 2025 года. Для защиты информации и предотвращения потери данных в Microsoft Purview см. [Information Security Administrator Associate (SC-401)](https://learn.microsoft.com/en-us/credentials/certifications/information-security-administrator/). Значок и темы ниже относятся к закрытой сертификации.
 
 Подробнее см. на [странице Microsoft Certified: Information Protection and Compliance Administrator Associate](https://learn.microsoft.com/en-us/credentials/certifications/information-protection-and-compliance-administrator/).
 
@@ -201,6 +207,8 @@ ______
 ______
 
 ### Microsoft Certified: Windows Server Hybrid Administrator Associate
+
+Microsoft теперь указывает [Windows Server Administrator Associate (AZ-802)](https://learn.microsoft.com/en-us/credentials/certifications/windows-server-hybrid-administrator/). Программа по-прежнему включает локальные серверы Windows и интеграцию с Azure. Изучите руководство AZ-802 перед использованием материалов со старым названием для администратора гибридной среды.
 
 [Подробнее о Microsoft Certified: Windows Server Hybrid Administrator Associate](https://learn.microsoft.com/en-us/credentials/certifications/windows-server-hybrid-administrator/)
 

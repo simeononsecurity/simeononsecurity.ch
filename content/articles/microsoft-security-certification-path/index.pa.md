@@ -1,10 +1,10 @@
 ---
-title: "ਸਾਈਬਰ ਸੁਰੱਖਿਆ ਵਿੱਚ ਆਪਣਾ ਭਵਿੱਖ ਬਣਾਓ"
+title: "Microsoft ਸੁਰੱਖਿਆ ਪ੍ਰਮਾਣੀਕਰਨ ਦੇ ਰਾਹ"
 date: 2023-12-12
-lastmod: 2026-11-29
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Microsoft ਦੇ ਸੁਰੱਖਿਆ ਸਰਟੀਫਿਕੇਸ਼ਨ ਮਾਰਗ ਬਾਰੇ ਜਾਣੋ ਅਤੇ ਵੇਖੋ ਕਿ ਇਹ ਸਰਟੀਫਿਕੇਟ ਸਾਈਬਰ ਸੁਰੱਖਿਆ ਕਰੀਅਰ ਵਿੱਚ ਕਿਵੇਂ ਸਹਾਇਤਾ ਕਰਦੇ ਹਨ।"
+description: "ਭੂਮਿਕਾ ਅਨੁਸਾਰ Microsoft ਸੁਰੱਖਿਆ ਪ੍ਰਮਾਣੀਕਰਨ ਦੀ ਤੁਲਨਾ ਕਰੋ ਅਤੇ AZ-500 ਤੇ SC-400 ਤੋਂ ਬਾਅਦ ਦੇ ਰਾਹ ਵੇਖੋ।"
 genre: ["ਸਾਈਬਰ ਸੁਰੱਖਿਆ", "ਸਰਟੀਫਿਕੇਸ਼ਨ", "Microsoft", "ਪੇਸ਼ਾਵਰ ਵਿਕਾਸ", "IT ਸਿਖਲਾਈ", "ਜਾਣਕਾਰੀ ਸੁਰੱਖਿਆ", "ਪੇਸ਼ਾਵਰ ਹੁਨਰ", "ਤਕਨਾਲੋਜੀ ਸਿੱਖਿਆ", "ਸਾਈਬਰ ਰੱਖਿਆ", "ਆਨਲਾਈਨ ਸਿੱਖਿਆ"]
 tags: ["Microsoft ਸੁਰੱਖਿਆ ਸਰਟੀਫਿਕੇਸ਼ਨ ਮਾਰਗ", "ਸਾਈਬਰ ਸੁਰੱਖਿਆ", "ਸਰਟੀਫਿਕੇਸ਼ਨ", "Microsoft", "ਪੇਸ਼ਾਵਰ ਵਿਕਾਸ", "IT ਸਿਖਲਾਈ", "ਜਾਣਕਾਰੀ ਸੁਰੱਖਿਆ", "ਪੇਸ਼ਾਵਰ ਹੁਨਰ", "ਤਕਨਾਲੋਜੀ ਸਿੱਖਿਆ", "ਸਾਈਬਰ ਰੱਖਿਆ", "ਆਨਲਾਈਨ ਸਿੱਖਿਆ", "ਸਾਈਬਰ ਖਤਰੇ", "ਸੁਰੱਖਿਆ ਪੇਸ਼ੇਵਰ", "Azure ਸੁਰੱਖਿਆ", "ਡਾਟਾ ਸੁਰੱਖਿਆ", "GDPR", "HIPAA", "CCPA", "ਸਾਈਬਰ ਸੁਰੱਖਿਆ ਕਰੀਅਰ", "ਸਾਈਬਰ ਸੁਰੱਖਿਆ ਖੇਤਰ", "ਪਾਲਣਾ", "ਸੁਰੱਖਿਆ ਪ੍ਰਸ਼ਾਸਕ", "ਡਾਟਾ ਵਰਗੀਕਰਨ", "ਪਛਾਣ ਪ੍ਰਬੰਧਨ", "DLP ਨੀਤੀਆਂ", "ਸਾਈਬਰ ਸੁਰੱਖਿਆ ਰੁਝਾਨ", "ਸਰਕਾਰੀ ਨਿਯਮ", "ਸਾਈਬਰ ਸੁਰੱਖਿਆ ਮਾਹਰਤਾ", "ਡਿਜ਼ਿਟਲ ਸੁਰੱਖਿਆ"]
 cover: "/img/cover/cybersecurity-padlock-shield.webp"
@@ -17,6 +17,8 @@ coverCaption: "ਗਿਆਨ ਅਤੇ ਮਾਹਰਤਾ ਨਾਲ ਆਪਣੀ 
 ਅੱਜ ਦੀ ਆਪਸ ਵਿੱਚ ਜੁੜੀ ਦੁਨੀਆ ਵਿੱਚ ਸਾਈਬਰ ਸੁਰੱਖਿਆ ਬਹੁਤ ਅਹਿਮ ਹੈ। ਡਿਜ਼ਿਟਲ ਮਾਹੌਲ ਦੇ ਨਾਲ ਖਤਰੇ ਵੀ ਬਦਲਦੇ ਰਹਿੰਦੇ ਹਨ। ਮਹੱਤਵਪੂਰਨ ਸਿਸਟਮਾਂ ਅਤੇ ਡਾਟੇ ਦੀ ਰੱਖਿਆ ਲਈ ਸੰਸਥਾਵਾਂ ਨੂੰ ਯੋਗ ਪੇਸ਼ੇਵਰਾਂ ਦੀ ਲੋੜ ਹੁੰਦੀ ਹੈ। ਜੇ ਤੁਸੀਂ ਸਾਈਬਰ ਸੁਰੱਖਿਆ ਵਿੱਚ ਕਰੀਅਰ ਬਣਾਉਣਾ ਚਾਹੁੰਦੇ ਹੋ, ਤਾਂ Microsoft ਇੱਕ ਵਿਸਤ੍ਰਿਤ **ਸੁਰੱਖਿਆ ਸਰਟੀਫਿਕੇਸ਼ਨ ਮਾਰਗ** ਦਿੰਦਾ ਹੈ, ਜੋ ਸਾਈਬਰ ਖਤਰਿਆਂ ਤੋਂ ਅਸਰਦਾਰ ਬਚਾਅ ਲਈ ਗਿਆਨ ਅਤੇ ਹੁਨਰ ਪ੍ਰਦਾਨ ਕਰਦਾ ਹੈ।
 
 ਇਹ ਲੇਖ Microsoft ਦੇ ਸੁਰੱਖਿਆ ਸਰਟੀਫਿਕੇਸ਼ਨ ਮਾਰਗ, ਮੁੱਖ ਸਰਟੀਫਿਕੇਸ਼ਨਾਂ, ਉਨ੍ਹਾਂ ਦੇ ਫਾਇਦਿਆਂ ਅਤੇ ਸਾਈਬਰ ਸੁਰੱਖਿਆ ਕਰੀਅਰ ਵਿੱਚ ਉਨ੍ਹਾਂ ਦੀ ਭੂਮਿਕਾ ਬਾਰੇ ਦੱਸਦਾ ਹੈ। ਇਸ ਵਿੱਚ ਸੁਰੱਖਿਆ ਨਾਲ ਜੁੜੇ ਮੌਜੂਦਾ ਰੁਝਾਨਾਂ ਅਤੇ ਸਰਕਾਰੀ ਨਿਯਮਾਂ ਦੀ ਜਾਣਕਾਰੀ ਵੀ ਹੈ।
+
+**ਬੁਕਿੰਗ ਤੋਂ ਪਹਿਲਾਂ ਇਮਤਿਹਾਨ ਦੀ ਉਪਲਬਧਤਾ ਜਾਂਚੋ।** ਚਿੱਤਰ ਅਤੇ ਬੈਜ ਲੇਖ ਲਿਖਣ ਵੇਲੇ ਦੇ Microsoft ਪ੍ਰਮਾਣੀਕਰਨ ਦਿਖਾਉਂਦੇ ਹਨ। ਮੌਜੂਦਾ ਇਮਤਿਹਾਨ ਚੁਣ ਕੇ ਉਸਦੇ ਹੁਨਰਾਂ ਨੂੰ ਆਪਣੇ ਲੋੜੀਂਦੇ ਕੰਮ ਨਾਲ ਮਿਲਾਓ।
 
 {{< figure src="securitycertifications.webp" alt="Microsoft ਸੁਰੱਖਿਆ ਇੰਜੀਨੀਅਰ ਸਰਟੀਫਿਕੇਸ਼ਨ ਮਾਰਗ" link="https://learn.microsoft.com/en-us/credentials/certifications/roles/security-engineer" >}}
 
@@ -74,6 +76,8 @@ ______
 
 ### Microsoft Certified: Azure Security Engineer Associate
 
+Microsoft ਨੇ 31 ਅਗਸਤ 2026 ਨੂੰ [AZ-500](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-500) ਬੰਦ ਕੀਤਾ। ਨਵੇਂ ਕਲਾਊਡ ਸੁਰੱਖਿਆ ਇਮਤਿਹਾਨ ਲਈ [Cloud and AI Security Engineer Associate (SC-500)](https://learn.microsoft.com/en-us/credentials/certifications/cloud-and-ai-security-engineer-associate/) ਵੇਖੋ। ਇਸ ਵਿੱਚ Azure ਅਤੇ ਹਾਈਬ੍ਰਿਡ ਸੁਰੱਖਿਆ ਨਾਲ ਕ੍ਰਿਤ੍ਰਿਮ ਬੁੱਧੀ ਦੇ ਵਰਕਲੋਡਾਂ ਦੀ ਸੁਰੱਖਿਆ ਵੀ ਸ਼ਾਮਲ ਹੈ। ਹੇਠਲੇ ਬੈਜ ਅਤੇ ਵਿਸ਼ੇ ਬੰਦ ਪ੍ਰਮਾਣੀਕਰਨ ਦੇ ਹਨ।
+
 ਹੋਰ ਜਾਣਕਾਰੀ ਲਈ [Microsoft Certified: Azure Security Engineer Associate ਪੰਨਾ](https://learn.microsoft.com/en-us/credentials/certifications/azure-security-engineer/) ਵੇਖੋ।
 
 {{< figure src="microsoft-certified-associate-badge.svg" alt="Microsoft ਸਰਟੀਫਿਕੇਸ਼ਨ ਬੈਜ: Microsoft Certified: Azure Security Engineer Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/azure-security-engineer/" >}}
@@ -105,6 +109,8 @@ ______
 ______
 
 ### Microsoft Certified: Information Protection and Compliance Administrator Associate
+
+Microsoft ਨੇ 31 ਮਈ 2025 ਨੂੰ [SC-400](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-400) ਬੰਦ ਕੀਤਾ। Microsoft Purview ਵਿੱਚ ਜਾਣਕਾਰੀ ਦੀ ਸੁਰੱਖਿਆ ਅਤੇ ਡਾਟਾ ਗੁਆਚਣ ਦੀ ਰੋਕਥਾਮ ਲਈ [Information Security Administrator Associate (SC-401)](https://learn.microsoft.com/en-us/credentials/certifications/information-security-administrator/) ਵੇਖੋ। ਹੇਠਲੇ ਬੈਜ ਅਤੇ ਵਿਸ਼ੇ ਬੰਦ ਪ੍ਰਮਾਣੀਕਰਨ ਦੇ ਹਨ।
 
 ਹੋਰ ਜਾਣਕਾਰੀ ਲਈ [Microsoft Certified: Information Protection and Compliance Administrator Associate ਪੰਨਾ](https://learn.microsoft.com/en-us/credentials/certifications/information-protection-and-compliance-administrator/) ਵੇਖੋ।
 
@@ -201,6 +207,8 @@ ______
 ______
 
 ### Microsoft Certified: Windows Server Hybrid Administrator Associate
+
+Microsoft ਹੁਣ [Windows Server Administrator Associate (AZ-802)](https://learn.microsoft.com/en-us/credentials/certifications/windows-server-hybrid-administrator/) ਸੂਚੀਬੱਧ ਕਰਦਾ ਹੈ। ਸਥਾਨਕ Windows Server ਅਤੇ Azure ਨਾਲ ਏਕੀਕਰਨ ਹਾਲੇ ਇਸ ਵਿੱਚ ਹਨ। ਪੁਰਾਣੇ ਹਾਈਬ੍ਰਿਡ ਪ੍ਰਬੰਧਕ ਨਾਮ ਵਾਲੀ ਸਮੱਗਰੀ ਵਰਤਣ ਤੋਂ ਪਹਿਲਾਂ AZ-802 ਦੀ ਅਧਿਐਨ ਗਾਈਡ ਵੇਖੋ।
 
 [Microsoft Certified: Windows Server Hybrid Administrator Associate ਬਾਰੇ ਹੋਰ ਜਾਣੋ](https://learn.microsoft.com/en-us/credentials/certifications/windows-server-hybrid-administrator/)
 

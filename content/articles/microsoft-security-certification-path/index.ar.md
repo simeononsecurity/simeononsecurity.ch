@@ -1,10 +1,10 @@
 ---
-title: "ابنِ مستقبلك في الأمن السيبراني"
+title: "مسارات شهادات الأمان من Microsoft"
 date: 2023-12-12
-lastmod: 2026-11-29
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "تعرّف على مسار شهادات الأمان من Microsoft وكيف تدعم هذه الشهادات مسيرتك المهنية في الأمن السيبراني."
+description: "قارن شهادات الأمان من Microsoft حسب الدور وتعرّف على المسارات الحالية بعد AZ-500 وSC-400."
 genre: ["الأمن السيبراني", "الشهادات", "Microsoft", "التطوير المهني", "تدريب تقنية المعلومات", "أمن المعلومات", "المهارات المهنية", "التعليم التقني", "الدفاع السيبراني", "التعلم عبر الإنترنت"]
 tags: ["مسار شهادات أمان Microsoft", "الأمن السيبراني", "الشهادات", "Microsoft", "التطوير المهني", "تدريب تقنية المعلومات", "أمن المعلومات", "المهارات المهنية", "التعليم التقني", "الدفاع السيبراني", "التعلم عبر الإنترنت", "التهديدات السيبرانية", "متخصصو الأمن", "أمان Azure", "حماية البيانات", "GDPR", "HIPAA", "CCPA", "مهنة الأمن السيبراني", "مشهد الأمن السيبراني", "الامتثال", "مسؤولو الأمن", "تصنيف البيانات", "إدارة الهوية", "سياسات DLP", "اتجاهات الأمن السيبراني", "اللوائح الحكومية", "خبرة الأمن السيبراني", "الحماية الرقمية"]
 cover: "/img/cover/cybersecurity-padlock-shield.webp"
@@ -17,6 +17,8 @@ coverCaption: "احمِ عالمك الرقمي بالمعرفة والخبرة.
 يحتل الأمن السيبراني أهمية أساسية في عالمنا المترابط. وتتغير التهديدات مع تطور البيئة الرقمية. تحتاج المؤسسات إلى متخصصين مؤهلين لحماية الأنظمة والبيانات المهمة. إذا كنت تريد بناء مسيرة مهنية في الأمن السيبراني، تقدم Microsoft **مساراً لشهادات الأمان** يزودك بالمعرفة والمهارات اللازمة للتصدي للتهديدات السيبرانية بفاعلية.
 
 يعرض هذا المقال مسار شهادات الأمان من Microsoft، وأبرز الشهادات، ومزاياها، وكيف تساعدك على التقدم في مسيرتك المهنية في الأمن السيبراني. كما يتناول الاتجاهات الحديثة واللوائح الحكومية المرتبطة بالأمان.
+
+**تحقق من توفر الامتحان قبل الحجز.** يوضح المخطط والشارات شهادات Microsoft عند كتابة الدليل. استخدم ملاحظات الحالة واختر امتحاناً متاحاً، ثم قارن مهاراته بالعمل الذي تريده.
 
 {{< figure src="securitycertifications.webp" alt="مسار شهادة مهندس الأمان من Microsoft" link="https://learn.microsoft.com/en-us/credentials/certifications/roles/security-engineer" >}}
 
@@ -74,6 +76,8 @@ ______
 
 ### Microsoft Certified: Azure Security Engineer Associate
 
+أوقفت Microsoft امتحان [AZ-500](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-500) في 31 أغسطس 2026. اختر [Cloud and AI Security Engineer Associate ‏(SC-500)](https://learn.microsoft.com/en-us/credentials/certifications/cloud-and-ai-security-engineer-associate/) لامتحان أمان سحابي جديد. يشمل النطاق حماية أعباء الذكاء الاصطناعي إلى جانب أمان Azure والبيئات المختلطة. تصف الشارة والموضوعات أدناه الشهادة المتوقفة.
+
 لمزيد من المعلومات، راجع [صفحة Microsoft Certified: Azure Security Engineer Associate](https://learn.microsoft.com/en-us/credentials/certifications/azure-security-engineer/).
 
 {{< figure src="microsoft-certified-associate-badge.svg" alt="شارة اعتماد Microsoft: Microsoft Certified: Azure Security Engineer Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/azure-security-engineer/" >}}
@@ -105,6 +109,8 @@ ______
 ______
 
 ### Microsoft Certified: Information Protection and Compliance Administrator Associate
+
+أوقفت Microsoft امتحان [SC-400](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-400) في 31 مايو 2025. لحماية المعلومات ومنع فقدان البيانات في Microsoft Purview، راجع [Information Security Administrator Associate ‏(SC-401)](https://learn.microsoft.com/en-us/credentials/certifications/information-security-administrator/). تصف الشارة والموضوعات أدناه الشهادة المتوقفة.
 
 لمزيد من المعلومات، راجع [صفحة Microsoft Certified: Information Protection and Compliance Administrator Associate](https://learn.microsoft.com/en-us/credentials/certifications/information-protection-and-compliance-administrator/).
 
@@ -201,6 +207,8 @@ ______
 ______
 
 ### Microsoft Certified: Windows Server Hybrid Administrator Associate
+
+تعرض Microsoft الآن [Windows Server Administrator Associate ‏(AZ-802)](https://learn.microsoft.com/en-us/credentials/certifications/windows-server-hybrid-administrator/). ما زال نطاقها يشمل الخوادم المحلية وتكامل Azure. راجع دليل AZ-802 قبل استخدام مواد تحمل الاسم السابق لمسؤول البيئات المختلطة.
 
 [اعرف المزيد عن Microsoft Certified: Windows Server Hybrid Administrator Associate](https://learn.microsoft.com/en-us/credentials/certifications/windows-server-hybrid-administrator/)
 

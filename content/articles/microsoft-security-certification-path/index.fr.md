@@ -1,10 +1,10 @@
 ---
-title: "Préparez votre avenir en cybersécurité"
+title: "Parcours de certification de sécurité Microsoft"
 date: 2023-12-12
-lastmod: 2026-11-29
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Découvrez le parcours de certification de sécurité Microsoft et la manière dont ses certifications soutiennent une carrière en cybersécurité."
+description: "Comparez les certifications de sécurité Microsoft par métier et retrouvez les parcours après AZ-500 et SC-400."
 genre: ["Cybersécurité", "Certifications", "Microsoft", "Développement de carrière", "Formation informatique", "Sécurité de l'information", "Compétences professionnelles", "Formation technologique", "Défense cybernétique", "Apprentissage en ligne"]
 tags: ["parcours de certification sécurité Microsoft", "cybersécurité", "certifications", "Microsoft", "développement de carrière", "formation informatique", "sécurité de l'information", "compétences professionnelles", "formation technologique", "défense cybernétique", "apprentissage en ligne", "cybermenaces", "professionnels de la sécurité", "sécurité Azure", "protection des données", "GDPR", "HIPAA", "CCPA", "carrière en cybersécurité", "paysage de la cybersécurité", "conformité", "administrateurs de sécurité", "classification des données", "gestion des identités", "règles DLP", "tendances de cybersécurité", "réglementations gouvernementales", "expertise en cybersécurité", "protection numérique"]
 cover: "/img/cover/cybersecurity-padlock-shield.webp"
@@ -17,6 +17,8 @@ coverCaption: "Protégez votre univers numérique par vos connaissances et votre
 Dans le monde interconnecté d'aujourd'hui, la cybersécurité est essentielle. Les menaces évoluent en même temps que l'environnement numérique. Pour protéger les systèmes et les données critiques, les organisations ont besoin de professionnels qualifiés. Si vous souhaitez faire carrière en cybersécurité, Microsoft propose un **parcours de certification en sécurité** qui vous apporte les connaissances et les compétences nécessaires pour contrer efficacement les cybermenaces.
 
 Cet article présente le parcours de certification de sécurité Microsoft, ses principales certifications, leurs avantages et leur contribution à votre carrière en cybersécurité. Il aborde aussi les tendances actuelles et les réglementations gouvernementales liées à la sécurité.
+
+**Vérifiez la disponibilité de l’examen avant de réserver.** Le schéma et les badges représentent l’offre Microsoft au moment de la rédaction. Choisissez un examen en cours et comparez ses compétences avec le métier visé.
 
 {{< figure src="securitycertifications.webp" alt="Parcours de certification d'ingénieur sécurité Microsoft" link="https://learn.microsoft.com/en-us/credentials/certifications/roles/security-engineer" >}}
 
@@ -74,6 +76,8 @@ ______
 
 ### Microsoft Certified: Azure Security Engineer Associate
 
+Microsoft a retiré [AZ-500](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-500) le 31 août 2026. Pour un examen actuel de sécurité du cloud, consultez [Cloud and AI Security Engineer Associate (SC-500)](https://learn.microsoft.com/en-us/credentials/certifications/cloud-and-ai-security-engineer-associate/). Il couvre la protection des charges d’IA, ainsi que la sécurité d’Azure et des environnements hybrides. Le badge et les sujets suivants concernent la certification retirée.
+
 Pour plus d'informations, consultez la [page Microsoft Certified: Azure Security Engineer Associate](https://learn.microsoft.com/en-us/credentials/certifications/azure-security-engineer/).
 
 {{< figure src="microsoft-certified-associate-badge.svg" alt="Badge de certification Microsoft : Microsoft Certified: Azure Security Engineer Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/azure-security-engineer/" >}}
@@ -105,6 +109,8 @@ En obtenant cette certification, vous démontrez votre capacité à sécuriser A
 ______
 
 ### Microsoft Certified: Information Protection and Compliance Administrator Associate
+
+Microsoft a retiré [SC-400](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-400) le 31 mai 2025. Pour la protection des informations et la prévention des pertes de données dans Microsoft Purview, consultez [Information Security Administrator Associate (SC-401)](https://learn.microsoft.com/en-us/credentials/certifications/information-security-administrator/). Le badge et les sujets suivants concernent la certification retirée.
 
 Pour plus d'informations, consultez la [page Microsoft Certified: Information Protection and Compliance Administrator Associate](https://learn.microsoft.com/en-us/credentials/certifications/information-protection-and-compliance-administrator/).
 
@@ -201,6 +207,8 @@ Cette certification démontre votre capacité à gérer efficacement les identit
 ______
 
 ### Microsoft Certified: Windows Server Hybrid Administrator Associate
+
+Microsoft présente désormais [Windows Server Administrator Associate (AZ-802)](https://learn.microsoft.com/en-us/credentials/certifications/windows-server-hybrid-administrator/). Le programme couvre toujours Windows Server sur site et son intégration à Azure. Consultez le guide AZ-802 avant d’utiliser d’anciens supports portant le titre d’administrateur hybride.
 
 [En savoir plus sur Microsoft Certified: Windows Server Hybrid Administrator Associate](https://learn.microsoft.com/en-us/credentials/certifications/windows-server-hybrid-administrator/)
 

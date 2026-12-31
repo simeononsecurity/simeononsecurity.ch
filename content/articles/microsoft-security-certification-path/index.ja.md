@@ -1,10 +1,10 @@
 ---
-title: "サイバーセキュリティの未来を築く"
+title: "Microsoft セキュリティ認定資格の選び方"
 date: 2023-12-12
-lastmod: 2026-11-29
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Microsoft のセキュリティ認定資格の道筋と、資格がサイバーセキュリティ分野のキャリアにどう役立つかを紹介します。"
+description: "Microsoft のセキュリティ認定資格を職種別に比較し、AZ-500とSC-400の後継試験を確認します。"
 genre: ["サイバーセキュリティ", "認定資格", "Microsoft", "キャリア開発", "IT トレーニング", "情報セキュリティ", "専門スキル", "テクノロジー教育", "サイバー防御", "オンライン学習"]
 tags: ["Microsoft セキュリティ認定資格の道筋", "サイバーセキュリティ", "認定資格", "Microsoft", "キャリア開発", "IT トレーニング", "情報セキュリティ", "専門スキル", "テクノロジー教育", "サイバー防御", "オンライン学習", "サイバー脅威", "セキュリティ専門家", "Azure セキュリティ", "データ保護", "GDPR", "HIPAA", "CCPA", "サイバーセキュリティのキャリア", "サイバーセキュリティの状況", "コンプライアンス", "セキュリティ管理者", "データ分類", "ID 管理", "DLP ポリシー", "サイバーセキュリティの動向", "政府規制", "サイバーセキュリティの専門知識", "デジタル保護"]
 cover: "/img/cover/cybersecurity-padlock-shield.webp"
@@ -17,6 +17,8 @@ coverCaption: "知識と専門性を身につけてデジタル世界を守り�
 相互につながった現代社会では、サイバーセキュリティが欠かせません。デジタル環境の変化に伴い、脅威も変化します。組織が重要なシステムやデータを守るには、熟練した専門家が必要です。サイバーセキュリティのキャリアを築きたい方に、Microsoft は脅威に効果的に対処するための知識とスキルを身につける**セキュリティ認定資格の道筋**を提供しています。
 
 この記事では、Microsoft のセキュリティ認定資格の道筋、主な資格、その利点、そしてサイバーセキュリティ分野でのキャリア形成に役立つ点を紹介します。セキュリティに関する現在の動向や政府規制も取り上げます。
+
+**申し込む前に試験が実施されているか確認してください。** 図とバッジは記事執筆時の Microsoft 認定資格を示します。受験可能な試験を選び、出題範囲を希望する職務と照らし合わせます。
 
 {{< figure src="securitycertifications.webp" alt="Microsoft セキュリティエンジニア認定資格の道筋" link="https://learn.microsoft.com/en-us/credentials/certifications/roles/security-engineer" >}}
 
@@ -74,6 +76,8 @@ ______
 
 ### Microsoft Certified: Azure Security Engineer Associate
 
+Microsoft は2026年8月31日に [AZ-500](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-500) を廃止しました。クラウドセキュリティの試験には [Cloud and AI Security Engineer Associate (SC-500)](https://learn.microsoft.com/en-us/credentials/certifications/cloud-and-ai-security-engineer-associate/) を参照してください。Azure とハイブリッド環境のセキュリティに加え、AI ワークロードの保護も対象です。以下のバッジと出題項目は廃止された資格のものです。
+
 詳しくは、[Microsoft Certified: Azure Security Engineer Associate のページ](https://learn.microsoft.com/en-us/credentials/certifications/azure-security-engineer/)を参照してください。
 
 {{< figure src="microsoft-certified-associate-badge.svg" alt="Microsoft 認定資格バッジ: Microsoft Certified: Azure Security Engineer Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/azure-security-engineer/" >}}
@@ -105,6 +109,8 @@ ______
 ______
 
 ### Microsoft Certified: Information Protection and Compliance Administrator Associate
+
+Microsoft は2025年5月31日に [SC-400](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-400) を廃止しました。Microsoft Purview の情報保護やデータ損失防止については [Information Security Administrator Associate (SC-401)](https://learn.microsoft.com/en-us/credentials/certifications/information-security-administrator/) を参照してください。以下のバッジと出題項目は廃止された資格のものです。
 
 詳しくは、[Microsoft Certified: Information Protection and Compliance Administrator Associate のページ](https://learn.microsoft.com/en-us/credentials/certifications/information-protection-and-compliance-administrator/)を参照してください。
 
@@ -201,6 +207,8 @@ ______
 ______
 
 ### Microsoft Certified: Windows Server Hybrid Administrator Associate
+
+Microsoft は現在 [Windows Server Administrator Associate (AZ-802)](https://learn.microsoft.com/en-us/credentials/certifications/windows-server-hybrid-administrator/) を掲載しています。オンプレミスの Windows Server と Azure の連携は引き続き範囲に含まれます。旧ハイブリッド管理者向けの教材を使う前に AZ-802 の学習ガイドを確認してください。
 
 [Microsoft Certified: Windows Server Hybrid Administrator Associate の詳細](https://learn.microsoft.com/en-us/credentials/certifications/windows-server-hybrid-administrator/)
 

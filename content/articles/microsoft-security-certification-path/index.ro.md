@@ -1,10 +1,10 @@
 ---
-title: "Construiește-ți viitorul în securitate cibernetică"
+title: "Trasee de certificare Microsoft în securitate"
 date: 2023-12-12
-lastmod: 2026-11-29
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "Află despre traseul certificărilor de securitate Microsoft și cum te ajută aceste acreditări într-o carieră în securitate cibernetică."
+description: "Compară certificările Microsoft de securitate după rol și consultă traseele actuale după AZ-500 și SC-400."
 genre: ["Securitate cibernetică", "Certificări", "Microsoft", "Dezvoltare profesională", "Formare IT", "Securitatea informațiilor", "Competențe profesionale", "Educație tehnologică", "Apărare cibernetică", "Învățare online"]
 tags: ["traseu certificări securitate Microsoft", "securitate cibernetică", "certificări", "Microsoft", "dezvoltare profesională", "formare IT", "securitatea informațiilor", "competențe profesionale", "educație tehnologică", "apărare cibernetică", "învățare online", "amenințări cibernetice", "specialiști în securitate", "securitate Azure", "protecția datelor", "GDPR", "HIPAA", "CCPA", "carieră în securitate cibernetică", "peisajul securității cibernetice", "conformitate", "administratori de securitate", "clasificarea datelor", "gestionarea identităților", "politici DLP", "tendințe în securitate cibernetică", "reglementări guvernamentale", "expertiză în securitate cibernetică", "protecție digitală"]
 cover: "/img/cover/cybersecurity-padlock-shield.webp"
@@ -17,6 +17,8 @@ coverCaption: "Protejează-ți lumea digitală prin cunoștințe și expertiză.
 În lumea interconectată de astăzi, securitatea cibernetică este esențială. Amenințările se schimbă odată cu mediul digital. Organizațiile au nevoie de specialiști calificați pentru a proteja sistemele și datele critice. Dacă vrei să-ți construiești o carieră în securitatea cibernetică, Microsoft oferă un **traseu de certificare în securitate** cu cunoștințele și competențele necesare pentru a combate eficient amenințările cibernetice.
 
 Acest articol prezintă traseul certificărilor de securitate Microsoft, certificările importante, avantajele lor și contribuția lor la cariera ta în securitate cibernetică. Include și tendințe actuale și reglementări guvernamentale legate de securitate.
+
+**Verifică disponibilitatea examenului înainte de programare.** Diagrama și insignele arată oferta Microsoft din momentul redactării. Alege un examen disponibil și compară competențele cu activitatea pe care vrei să o desfășori.
 
 {{< figure src="securitycertifications.webp" alt="Traseul de certificare Microsoft pentru ingineri de securitate" link="https://learn.microsoft.com/en-us/credentials/certifications/roles/security-engineer" >}}
 
@@ -74,6 +76,8 @@ ______
 
 ### Microsoft Certified: Azure Security Engineer Associate
 
+Microsoft a retras [AZ-500](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-500) la 31 august 2026. Pentru un examen actual de securitate în cloud, vezi [Cloud and AI Security Engineer Associate (SC-500)](https://learn.microsoft.com/en-us/credentials/certifications/cloud-and-ai-security-engineer-associate/). Acesta include protecția sarcinilor de lucru cu IA, pe lângă securitatea Azure și a mediilor hibride. Insigna și subiectele de mai jos țin de certificarea retrasă.
+
 Pentru mai multe informații, vizitează [pagina Microsoft Certified: Azure Security Engineer Associate](https://learn.microsoft.com/en-us/credentials/certifications/azure-security-engineer/).
 
 {{< figure src="microsoft-certified-associate-badge.svg" alt="Insignă de certificare Microsoft: Microsoft Certified: Azure Security Engineer Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/azure-security-engineer/" >}}
@@ -105,6 +109,8 @@ Certificarea demonstrează competența ta în securizarea Azure, una dintre prin
 ______
 
 ### Microsoft Certified: Information Protection and Compliance Administrator Associate
+
+Microsoft a retras [SC-400](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-400) la 31 mai 2025. Pentru protecția informațiilor și prevenirea pierderii de date în Microsoft Purview, vezi [Information Security Administrator Associate (SC-401)](https://learn.microsoft.com/en-us/credentials/certifications/information-security-administrator/). Insigna și subiectele de mai jos țin de certificarea retrasă.
 
 Pentru mai multe informații, vizitează [pagina Microsoft Certified: Information Protection and Compliance Administrator Associate](https://learn.microsoft.com/en-us/credentials/certifications/information-protection-and-compliance-administrator/).
 
@@ -201,6 +207,8 @@ Certificarea demonstrează capacitatea ta de a gestiona eficient identitatea și
 ______
 
 ### Microsoft Certified: Windows Server Hybrid Administrator Associate
+
+Microsoft listează acum [Windows Server Administrator Associate (AZ-802)](https://learn.microsoft.com/en-us/credentials/certifications/windows-server-hybrid-administrator/). Acoperă în continuare Windows Server local și integrarea cu Azure. Consultă ghidul AZ-802 înainte de a folosi materiale cu vechea denumire de administrator hibrid.
 
 [Află mai multe despre Microsoft Certified: Windows Server Hybrid Administrator Associate](https://learn.microsoft.com/en-us/credentials/certifications/windows-server-hybrid-administrator/)
 

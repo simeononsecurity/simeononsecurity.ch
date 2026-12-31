@@ -1,10 +1,10 @@
 ---
-title: "开启你的网络安全职业未来"
+title: "Microsoft 安全认证路径"
 date: 2023-12-12
-lastmod: 2026-11-29
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "了解 Microsoft 安全认证路径，以及这些认证如何支持你的网络安全职业发展。"
+description: "按岗位比较 Microsoft 安全认证，了解 AZ-500 和 SC-400 退役后的考试路径。"
 genre: ["网络安全", "认证", "Microsoft", "职业发展", "IT 培训", "信息安全", "专业技能", "技术教育", "网络防御", "在线学习"]
 tags: ["Microsoft 安全认证路径", "网络安全", "认证", "Microsoft", "职业发展", "IT 培训", "信息安全", "专业技能", "技术教育", "网络防御", "在线学习", "网络威胁", "安全专业人员", "Azure 安全", "数据保护", "GDPR", "HIPAA", "CCPA", "网络安全职业", "网络安全领域", "合规", "安全管理员", "数据分类", "身份管理", "DLP 策略", "网络安全趋势", "政府法规", "网络安全专业知识", "数字保护"]
 cover: "/img/cover/cybersecurity-padlock-shield.webp"
@@ -17,6 +17,8 @@ coverCaption: "用知识和专业能力保护你的数字世界。"
 在当今互联的世界中，网络安全至关重要。数字环境不断变化，威胁也随之演变。组织需要合格的专业人员来保护关键系统和数据。如果你想从事网络安全工作，Microsoft 提供全面的**安全认证路径**，帮助你掌握有效防御网络威胁所需的知识和技能。
 
 本文介绍 Microsoft 安全认证路径、主要认证、认证的优势，以及认证如何助力你的网络安全职业发展。文章还介绍了当前趋势和相关政府法规。
+
+**预约前先确认考试是否开放。** 路线图和徽章反映本文撰写时的 Microsoft 认证。选择开放的考试，并把考试技能与目标岗位的工作进行比较。
 
 {{< figure src="securitycertifications.webp" alt="Microsoft 安全工程师认证路径" link="https://learn.microsoft.com/en-us/credentials/certifications/roles/security-engineer" >}}
 
@@ -74,6 +76,8 @@ ______
 
 ### Microsoft Certified: Azure Security Engineer Associate
 
+Microsoft 于 2026 年 8 月 31 日停用 [AZ-500](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-500)。如需报考当前的云安全考试，请参阅 [Cloud and AI Security Engineer Associate (SC-500)](https://learn.microsoft.com/en-us/credentials/certifications/cloud-and-ai-security-engineer-associate/)。除了 Azure 和混合环境安全，考试还覆盖人工智能工作负载保护。下文徽章和主题属于已退役的认证。
+
 更多信息请访问 [Microsoft Certified: Azure Security Engineer Associate 页面](https://learn.microsoft.com/en-us/credentials/certifications/azure-security-engineer/)。
 
 {{< figure src="microsoft-certified-associate-badge.svg" alt="Microsoft 认证徽章：Microsoft Certified: Azure Security Engineer Associate" link="https://learn.microsoft.com/en-us/credentials/certifications/azure-security-engineer/" >}}
@@ -105,6 +109,8 @@ ______
 ______
 
 ### Microsoft Certified: Information Protection and Compliance Administrator Associate
+
+Microsoft 于 2025 年 5 月 31 日停用 [SC-400](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-400)。若关注 Microsoft Purview 的信息保护与数据丢失防护，请参阅 [Information Security Administrator Associate (SC-401)](https://learn.microsoft.com/en-us/credentials/certifications/information-security-administrator/)。下文徽章和主题属于已退役的认证。
 
 更多信息请访问 [Microsoft Certified: Information Protection and Compliance Administrator Associate 页面](https://learn.microsoft.com/en-us/credentials/certifications/information-protection-and-compliance-administrator/)。
 
@@ -201,6 +207,8 @@ ______
 ______
 
 ### Microsoft Certified: Windows Server Hybrid Administrator Associate
+
+Microsoft 现列出 [Windows Server Administrator Associate (AZ-802)](https://learn.microsoft.com/en-us/credentials/certifications/windows-server-hybrid-administrator/)。范围仍包括本地 Windows Server 和 Azure 集成。使用旧版混合环境管理员材料前，请先核对 AZ-802 学习指南。
 
 [了解 Microsoft Certified: Windows Server Hybrid Administrator Associate](https://learn.microsoft.com/en-us/credentials/certifications/windows-server-hybrid-administrator/)
 
