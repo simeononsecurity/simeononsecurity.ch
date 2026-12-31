@@ -1,7 +1,7 @@
 ---
 title: "CompTIA SecOT+ (SOT-001): OT Threat Intelligence"
 date: 2025-01-01
-lastmod: 2026-12-30
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Master OT threat intelligence from draft CompTIA SecOT+ SOT-001 topics. Learn intelligence disciplines, analysis models like the Diamond Model and MITRE ATT&CK for ICS, landmark OT malware including Stuxnet and TRISIS, threat actors, attack techniques, and intelligence sharing."
@@ -62,7 +62,7 @@ The March 2016 E-ISAC and SANS analysis identified BlackEnergy 3 at each affecte
 |---------------|-------------|
 | **Stuxnet** | Physically damaged Iranian centrifuges by manipulating PLCs |
 | **TRISIS (Triton)** | Targeted a safety instrumented system to disable safety functions |
-| **BlackEnergy 2/3** | Contributed to power outages in Ukraine |
+| **BlackEnergy 2/3** | BlackEnergy 3 was present at the three Ukrainian distributors in the 2015 outage investigation. The E-ISAC and SANS report found no role for BlackEnergy 2. |
 | **Industroyer** | Manipulated electric grid substation equipment directly |
 | **FrostyGoop** | Targeted OT controllers over the Modbus protocol |
 

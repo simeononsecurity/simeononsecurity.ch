@@ -1,9 +1,10 @@
 ---
-title: "ISC2 CISSP Course: Complete Study Guide for the CISSP Exam"
+title: "ISC2 CISSP Course: April 2024 and April 2027 Outlines"
 date: 2025-01-01
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "A comprehensive ISC2 CISSP study course covering all eight domains of the April 2024 exam outline: security and risk management, asset security, security architecture and engineering, communication and network security, IAM, security assessment and testing, security operations, and software development security."
+description: "Study eight CISSP domains with worked decisions and separate 62-objective reviews for April 2024 and April 2027."
 genre: ["ISC2 CISSP Course", "Cybersecurity Certification", "Security Management", "Security Architecture", "Risk Management", "ISC2 Certification", "Information Security", "Security Operations", "Network Security", "Identity Management"]
 tags: ["ISC2 CISSP", "CISSP", "security and risk management", "asset security", "security architecture", "network security", "identity and access management", "security assessment", "security operations", "software development security", "cryptography", "risk management", "ISC2 certification"]
 course_landing: true
@@ -13,9 +14,9 @@ coverAlt: "A diverse group of professionals studying in a modern cybersecurity t
 coverCaption: "Master ISC2 CISSP and Lead Information Security"
 ---
 
-The **ISC2 CISSP** covers security design, engineering, and management across eight domains. This course follows the **April 2024 exam outline**. ISC2 requires five years of cumulative work experience across at least two domains. Qualifying part-time work and internships also count under ISC2's rules. An approved degree or credential waives up to one year. If you pass the exam before meeting the experience requirement, ISC2 offers an Associate path. Check the [current ISC2 experience rules](https://www.isc2.org/certifications/cissp/cissp-experience-requirements) before applying.
+The **ISC2 CISSP** covers security design, engineering, and management across eight domains. Choose the **April 2024 or April 2027 outline** based on your exam date. Both paths use the eight lessons and edition-specific practice. ISC2 requires five years of cumulative work experience across at least two domains. Qualifying part-time work and internships also count under ISC2's rules. An approved degree or credential waives up to one year. If you pass the exam before meeting the experience requirement, ISC2 offers an Associate path. Check the [current ISC2 experience rules](https://www.isc2.org/certifications/cissp/cissp-experience-requirements) before applying.
 
-| Domain | Title | Weight |
+| Domain | Title | April 2024 weight |
 |--------|-------|--------|
 | 1 | Security and Risk Management | 16% |
 | 2 | Asset Security | 10% |
@@ -30,7 +31,7 @@ The **ISC2 CISSP** covers security design, engineering, and management across ei
 
 ## Exam Outline Transition
 
-This lesson path follows the ISC2 outline effective April 15, 2024. ISC2 states a new outline takes effect April 15, 2027. Use this course for exam dates before that transition. For later dates, check the [current ISC2 exam outline page](https://www.isc2.org/certifications/cissp/cissp-certification-exam-outline) for the new detailed tasks and weights, then compare them with these lessons before relying on the course as a complete checklist.
+For an exam through April 14, 2027, use the April 2024 crosswalk and review. For an exam from April 15, 2027, use the [April 2027 lesson checks and revised weights](#prepare-for-the-april-2027-cissp-outline) and the [April 2027 Objective Review](/cissp-april-2027-practice-test/). Compare subordinate tasks with the [ISC2 exam outline](https://www.isc2.org/certifications/cissp/cissp-certification-exam-outline).
 
 The [ISC2 CISSP April 2024 Objective Review](/cissp-april-2024-practice-test/) adds one scenario for each of the 62 numbered objectives. The questions use the April 2024 outline and include a defensive incident triage example for objective 3.7.
 
@@ -179,7 +180,7 @@ Use the [ISC2 April 2024 exam outline](https://www.isc2.org/-/media/Project/ISC2
 | 7. Security Operations | 7.1–7.15 | [Security Operations](/cissp/security-operations/) |
 | 8. Software Development Security | 8.1–8.5 | [Software Development Security](/cissp/software-development-security/) |
 
-For each objective, note whether you can explain the decision, identify the responsible role, and apply the concept to a scenario. ISC2 has announced a new outline effective April 15, 2027. Recheck the outline and rebuild this checklist before an exam attempt on or after that date.
+For each objective, note whether you can explain the decision, identify the responsible role, and apply the concept to a scenario. ISC2 has announced a new outline effective April 15, 2027. Use the April 2027 checklist and review below for an exam on or after that date.
 
 ## Prepare for the April 2027 CISSP outline
 

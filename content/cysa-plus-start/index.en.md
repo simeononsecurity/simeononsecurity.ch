@@ -1,9 +1,10 @@
 ---
-title: "CompTIA CySA+ Course"
+title: "CompTIA CySA+ CS0-004 V4 Course and Practice"
 date: 2025-01-01
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "A CompTIA CySA+ CS0-004 topic guide for security operations, vulnerability management, incident response, and reporting. Use the official objectives to check exam coverage."
+description: "Study CySA+ CS0-004 V4 operations, vulnerability management, incident response, and reporting. Review all 15 objectives."
 genre: ["CompTIA CySA+ Course", "Cybersecurity Analyst", "Security Operations", "Vulnerability Management", "Incident Response", "CompTIA Certification", "SIEM", "Threat Intelligence", "Threat Hunting", "Security Analysis"]
 tags: ["CompTIA CySA+", "CS0-004", "cybersecurity analyst", "security operations", "vulnerability management", "incident response", "threat intelligence", "threat hunting", "SIEM", "log analysis", "digital forensics", "reporting", "compliance", "CompTIA certification"]
 course_landing: true
@@ -19,11 +20,11 @@ The **CompTIA CySA+** (CS0-004) certification validates the skills of intermedia
 
 ## Practice Bank Version Status
 
-The [CS0-004 V4 practice test](/cysa-plus-cs0-004-practice-test/) covers all 15 numbered objectives. Use the objective number in each answer explanation to choose a lesson for review. The previous bank described below remains available for legacy study.
+The [CS0-004 V4 practice test](/cysa-plus-cs0-004-practice-test/) covers all 15 numbered objectives. Use the objective number in each answer explanation to choose a lesson for review. Use its feedback with the lesson checkpoints below.
 
-The linked practice bank and quiz title still identify CS0-003 V3. CompTIA launched CS0-004 V4 on June 23, 2026, and retired the English CS0-003 exam on December 22, 2026. Treat the current bank as legacy practice only. It does not establish readiness for CS0-004. Use the official CS0-004 objectives linked below to track coverage until a V4 bank is available.
+CompTIA launched CS0-004 V4 on June 23, 2026, and retired the English CS0-003 exam on December 22, 2026. The [legacy CS0-003 V3 bank](/cysa-plus-practice-test/) remains available for recall practice. Use the official CS0-004 objectives below to track current exam coverage.
 
-**Choose the matching practice bank.** Treat the paragraph above as the transition record. The [CS0-004 V4 bank](/cysa-plus-cs0-004-practice-test/) is available now. The general CySA+ practice links on this page open the CS0-003 V3 bank. Check localized V3 availability with [CompTIA's current exam schedule](https://www.comptia.org/en-us/certifications/cybersecurity-analyst/).
+**Check your exam language.** CompTIA lists localized exam availability in its [current exam schedule](https://www.comptia.org/en-us/certifications/cybersecurity-analyst/). Match the code in your booking to the objective PDF and question bank.
 
 ### Current CS0-004 study checkpoints
 
@@ -51,7 +52,7 @@ Use the fictional billing and mailbox cases from the lessons. Write your answer 
 
 - [Tips for Passing CompTIA Exams](/articles/tips-and-tricks-for-passing-comptia-exams/)
 - [CompTIA CySA+ CS0-004 V4 Practice Test](/cysa-plus-cs0-004-practice-test/)
-- [CompTIA CySA+ Practice Test](/cysa-plus-practice-test/) - Test your readiness
+- [Legacy CySA+ CS0-003 V3 practice bank](/cysa-plus-practice-test/)
 - [Official CS0-004 Exam Objectives](https://lecbyo.files.cmp.optimizely.com/download/68b1eae88e5011f08868a275d699e612)
 - [Cybersecurity Career Playbook](/cyber-security-career-playbook-start/)
 - [CompTIA Security+ Course](/security-plus-start/) - Recommended prerequisite
@@ -172,4 +173,4 @@ Use the official [CS0-004 objectives PDF](https://lecbyo.files.cmp.optimizely.co
 
 A lesson link does not mean every item in the official objective has equal depth. Check each bullet in the official PDF and write an example, lab result, or gap note before marking it covered.
 
-Work through all four lessons, complete a lab for each domain, and compare your evidence against the [official CS0-004 objectives](https://lecbyo.files.cmp.optimizely.com/download/68b1eae88e5011f08868a275d699e612). Use the [CySA+ practice test](/cysa-plus-practice-test/) as one review tool, not as proof of work readiness. For other learning paths, see [Courses and Playbooks](/courses-and-playbooks/).
+Work through all four lessons, complete a lab for each domain, and compare your evidence against the [official CS0-004 objectives](https://lecbyo.files.cmp.optimizely.com/download/68b1eae88e5011f08868a275d699e612). Use the [CS0-004 V4 practice test](/cysa-plus-cs0-004-practice-test/) to pick the next lesson to review. For other learning paths, see [Courses and Playbooks](/courses-and-playbooks/).

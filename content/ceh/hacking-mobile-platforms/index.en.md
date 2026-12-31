@@ -1,6 +1,7 @@
 ---
 title: "CEH v13: Hacking Mobile Platforms"
 date: 2025-01-01
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Master hacking mobile platforms for the EC-Council Certified Ethical Hacker (CEH v13) exam. Learn Android and iOS attack surfaces, app sandboxing, malicious apps, ADB, MobSF, MDM bypass, and mobile defenses."
@@ -82,6 +83,8 @@ For a hardened mobile baseline, review the [GrapheneOS install guide](/guides/ho
 A staff member loses a personal phone enrolled for work. The **mobile device management** console shows a pending wipe. Check whether enrollment covers an Android work profile, managed iOS data, or the whole device. The owner’s consent and enrollment type constrain the available response.
 
 Revoke work sessions and access to corporate services. **Track the wipe separately** until the management service confirms completion. *An offline device might still hold locally cached files after account access ends.*
+
+**Reconcile removable media at return.** The handoff record shows a company phone reset and a removable card issued with it. The intake log accounts only for the phone. Keep disposal signoff open. Ask the asset owner to reconcile the card and record its authorized disposition. [NIST mobile device security guide](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-124r2.pdf)
 
 ## Next Steps
 

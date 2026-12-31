@@ -1,7 +1,7 @@
 ---
 title: "CompTIA SecurityX (CAS-005)"
 date: 2025-01-01
-lastmod: 2026-12-30
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Master governance, risk, and compliance for the CompTIA SecurityX CAS-005 exam. Learn security program documentation, risk management, third-party risk, compliance frameworks, privacy regulations, threat modeling, and AI security challenges."
@@ -57,6 +57,8 @@ Unauthorized changes create vulnerabilities. You control changes through a forma
 A **Configuration Management Database (CMDB)** records every asset and its relationships. It answers: "If I patch this server, what else breaks?" An accurate **inventory** is the foundation of every other control. You cannot protect what you do not know exists.
 
 The **asset management life cycle** follows the asset from procurement through deployment, maintenance, and secure decommissioning. End-of-life assets without a disposal plan become unpatched attack surface.
+
+**Reconcile the records before approval (1.1).** A CMDB lists services A, B and C. An observed service inventory for the same scope and time lists A, B and D. The totals match but the entries differ. Ask the owner to verify C's status and D's dependencies before approving the change. The lists leave retirement and authorization unresolved. [NIST SP 800-53 Rev. 5, CM-8](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf)
 
 ### Govern a staging copy (1.1)
 

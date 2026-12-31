@@ -1,9 +1,10 @@
 ---
-title: "CompTIA SecAI+ Course"
+title: "CompTIA SecAI+ CY0-001 Course and Objective Review"
 date: 2025-01-01
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "A comprehensive CompTIA SecAI+ (CY0-001) study course covering basic AI concepts, securing AI systems, AI-assisted security, and AI governance, risk, and compliance for cybersecurity practitioners."
+description: "Study SecAI+ CY0-001 concepts, AI system security, assisted analysis, and governance. Review all 15 objectives."
 genre: ["CompTIA SecAI+ Course", "CY0-001 Certification", "AI Security", "Machine Learning Security", "LLM Security", "AI Governance Risk Compliance", "CompTIA Certification", "Artificial Intelligence", "Adversarial Machine Learning", "Responsible AI"]
 tags: ["CompTIA SecAI+", "CY0-001", "AI security", "machine learning security", "LLM security", "prompt injection", "model poisoning", "data poisoning", "AI governance", "MITRE ATLAS", "OWASP LLM Top 10", "NIST AI RMF", "EU AI Act", "responsible AI", "AI risk management", "CompTIA certification"]
 course_landing: true
@@ -27,11 +28,11 @@ coverAlt: "An abstract digital illustration of an AI brain network intertwined w
 
 ## Resources
 
-Use the [current SecAI+ certification page](https://www.comptia.org/en-us/certifications/secai/) for CY0-001 exam details and booking information. Use the version 4.0 PDF for the study checklist. The older `secaiplus` address returns a missing page.
+Use the [current SecAI+ certification page](https://www.comptia.org/en-us/certifications/secai/) for CY0-001 exam details and booking information. Use the version 4.0 PDF for the study checklist.
 
 - [Tips for Passing CompTIA Exams](/articles/tips-and-tricks-for-passing-comptia-exams/)
 - [CompTIA SecAI+ Practice Test](/secai-plus-practice-test/) - Test your readiness
-- [Official CY0-001 Exam Objectives](https://www.comptia.org/certifications/secaiplus)
+- [CompTIA SecAI+ exam details](https://www.comptia.org/en-us/certifications/secai/)
 - [Official CY0-001 objectives, version 4.0 PDF](https://lecbyo.files.cmp.optimizely.com/download/856bb680aa9f11f09c4adeeca108c729)
 - [Cybersecurity Career Playbook](/cyber-security-career-playbook-start/)
 - [CompTIA Security+ Course](/security-plus-start/) - Recommended foundation

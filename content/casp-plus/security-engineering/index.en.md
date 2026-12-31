@@ -1,7 +1,7 @@
 ---
 title: "CompTIA SecurityX (CAS-005): Security Engineering"
 date: 2025-01-01
-lastmod: 2026-12-30
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Master security engineering for the CompTIA SecurityX CAS-005 exam. Learn IAM troubleshooting, endpoint hardening, hardware roots of trust, OT/ICS security, enterprise automation, and advanced cryptography including post-quantum algorithms."
@@ -215,6 +215,8 @@ Treat the limitations below as risks to verify for each model. Check who has per
 
 - **IoT devices** ship with weak defaults, minimal update mechanisms, and no EDR. Segment them on a dedicated VLAN and monitor traffic behavior.
 - **SoC and embedded systems** have constrained resources. Secure the network perimeter around them and apply firmware signing.
+
+**Separate telemetry from device-state evidence (3.5).** A room sensor sends readings every minute, but its last configuration report predates a scheduled update. Record the readings as current telemetry and the configuration as unverified. Ask for a dated post-update device report and compare its installed revision with the approved revision. Check endpoint detection coverage separately. [NIST IoT cybersecurity state awareness catalog](https://pages.nist.gov/IoT-Device-Cybersecurity-Requirement-Catalogs/technical/state/)
 
 ### Assess a wireless sensor fleet (3.5)
 

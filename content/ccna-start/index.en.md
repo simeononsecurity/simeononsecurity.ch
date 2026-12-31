@@ -1,10 +1,10 @@
 ---
-title: "Cisco CCNA 200-301 v1.1 Course and Lab Guide"
+title: "Cisco CCNA 200-301 Course: v1.1 and v2.0"
 date: 2025-01-01
 toc: true
 draft: false
-description: "Build a six-stage Packet Tracer lab for CCNA 200-301 v1.1. Verify subnetting, VLANs, OSPF, NAT, access controls, automation, and fault recovery."
-lastmod: 2026-10-10
+description: "Build a Packet Tracer network and run route and counter worksheets. Choose the v1.1 or v2.0 CCNA objective review."
+lastmod: 2026-12-31
 genre: ["Cisco CCNA Course", "Networking Certification", "Network Fundamentals", "Routing and Switching", "Network Security", "Cisco Certification", "IP Connectivity", "Network Automation", "Wireless Networking", "IT Networking"]
 tags: ["Cisco CCNA", "200-301", "networking", "routing", "switching", "OSPF", "VLANs", "spanning tree", "subnetting", "IPv4", "IPv6", "NAT", "DHCP", "DNS", "ACLs", "network security", "wireless", "automation", "Ansible", "SDN", "Cisco certification"]
 course_landing: true
@@ -13,7 +13,7 @@ cover: "/img/cover/cisco-ccna-200-301-exam-preparation-illustration.webp"
 coverAlt: "An illustration of a modern training environment for Cisco CCNA exam preparation, featuring a laptop with a network diagram, routers, and switches, all set against a dark background with vibrant colors."
 coverCaption: "Build and verify a CCNA 200-301 practice network"
 ---
-Cisco lists CCNA 200-301 v1.1 through February 2, 2027, with v2.0 starting February 3, 2027. This course follows the six v1.1 domains. Check the [official v1.1 topics](https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301-CCNA-v1.1.pdf) and [current CCNA page](https://www.cisco.com/site/us/en/learn/training-certifications/exams/ccna.html) before booking. The lessons explain the topics and build one isolated simulated network. Lab results show specific skills; they do not guarantee exam or workplace readiness.
+Cisco lists CCNA 200-301 v1.1 through February 2, 2027, with v2.0 starting February 3, 2027. Use the [v1.1 lab path](#numbered-200-301-v11-objective-crosswalk) through February 2 or the [v2.0 transition lessons](#numbered-200-301-v20-transition-crosswalk) from February 3. Each edition has its own objective review. Check the [official v1.1 topics](https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301-CCNA-v1.1.pdf) and [current CCNA page](https://www.cisco.com/site/us/en/learn/training-certifications/exams/ccna.html) before booking. The lessons explain the topics and build one isolated simulated network. Lab results show specific skills; they do not guarantee exam or workplace readiness.
 
 You need basic IP addressing and command-line familiarity. If subnet masks, gateways, or a switch port are new terms, work through [Network+ fundamentals](/network-plus-start/) first. Set aside six sessions of 60 to 90 minutes plus a final fault exercise. Work only in a simulator or equipment you own and have permission to configure.
 
@@ -64,13 +64,13 @@ Save a clean copy. Ask another person to insert one fault, or insert the followi
 
 Pass when PC-A reaches its default gateway, PC-B reaches its default gateway, an allowed PC reaches SRV1, a denied flow fails for the intended ACL reason, and the evidence points to the actual fault rather than a guess. Explain what your simulator did not verify. Review the [Cisco CCNA practice test](/ccna-practice-test/) and the [official exam topics](https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301-CCNA-v1.1.pdf) for theory gaps.
 
-For an exam date on or after February 3, 2027, use Cisco's [v2.0 topics](https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf) and rebuild your study checklist for that blueprint. Browse the [course index](/courses-and-playbooks/) for related paths.
+For an exam date on or after February 3, 2027, use Cisco's [v2.0 topics](https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf) and the v2.0 lesson crosswalk below. Browse the [course index](/courses-and-playbooks/) for related paths.
 
 The [Cisco CCNA 200-301 v1.1 Objective Review](/ccna-v1-1-practice-test/) adds one scenario for each of the 53 numbered objectives. Use this review with the six-domain v1.1 lessons for exam dates through February 2, 2027.
 
 ## Practice Test Scope
 
-The linked CCNA practice bank currently contains 117 questions and its source items do not carry numbered objective identifiers. Use the Cisco v1.1 exam topics and the six course checkpoints as the coverage checklist. The bank is additional practice, not evidence that every subtopic has been tested. For exam dates on or after February 3, 2027, replace the checklist with Cisco's v2.0 topics.
+The linked CCNA practice bank currently contains 117 questions and its source items do not carry numbered objective identifiers. Use the Cisco v1.1 exam topics and the six course checkpoints as the coverage checklist. The bank is additional practice, not evidence that every subtopic has been tested. For exam dates on or after February 3, 2027, use the v2.0 crosswalk and objective review below.
 
 ## Numbered 200-301 v1.1 objective crosswalk
 

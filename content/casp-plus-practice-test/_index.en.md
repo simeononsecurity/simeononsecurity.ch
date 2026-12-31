@@ -1,6 +1,7 @@
 ---
-title: "CompTIA SecurityX (CASP+) Practice Test - SimeonOnSecurity"
-description: "Prepare for the CompTIA SecurityX (CAS-005, formerly CASP+) exam with our comprehensive practice test. Test your knowledge of governance, risk and compliance, security architecture, security engineering, and security operations."
+title: "CompTIA SecurityX Supplementary Practice Test"
+lastmod: 2026-12-31
+description: "Practice general SecurityX recall. Use the separate CAS-005 review for questions mapped to the current exam outline."
 genre: ["CompTIA SecurityX", "CASP+", "practice test", "security architecture", "security engineering"]
 tags: ["CompTIA SecurityX", "CASP+", "CAS-005", "practice test", "governance risk compliance", "security architecture", "security engineering", "security operations", "advanced security"]
 sitemap:

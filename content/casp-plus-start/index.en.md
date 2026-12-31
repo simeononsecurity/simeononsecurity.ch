@@ -1,9 +1,10 @@
 ---
-title: "CompTIA SecurityX Course"
+title: "CompTIA SecurityX CAS-005 Course and Objective Review"
 date: 2025-01-01
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "A comprehensive CompTIA SecurityX (CAS-005, formerly CASP+) study course covering governance risk and compliance, security architecture, security engineering, and security operations for advanced security practitioners."
+description: "Study four SecurityX CAS-005 domains with worked control and recovery cases and a 23-objective review."
 genre: ["CompTIA SecurityX Course", "CASP+ Certification", "Security Architecture", "Security Engineering", "Governance Risk Compliance", "CompTIA Certification", "Enterprise Security", "Advanced Security", "Cryptography", "Threat Hunting"]
 tags: ["CompTIA SecurityX", "CASP+", "CAS-005", "security architecture", "security engineering", "governance", "risk", "compliance", "cryptography", "zero trust", "threat hunting", "incident response", "cloud security", "post-quantum cryptography", "enterprise security", "CompTIA certification", "SIEM", "IAM", "PKI", "OT security", "MITRE ATT&CK"]
 course_landing: true
@@ -13,7 +14,7 @@ coverAlt: "A futuristic cybersecurity command center with a large digital screen
 coverCaption: "Master CompTIA SecurityX and Lead Enterprise Security"
 ---
 
-**CompTIA SecurityX (CAS-005)** is the advanced-level certification for security architects and senior engineers, *formerly known as CASP+*. It validates your ability to architect, engineer, and operate secure solutions across complex enterprise environments. *CompTIA recommends a minimum of 10 years of general IT experience with at least 5 years of hands-on security experience.*
+**CompTIA SecurityX V5 (CAS-005)** is an advanced certification for security architects and senior engineers. The preceding CASP+ V4 exam used code CAS-004. It validates your ability to architect, engineer, and operate secure solutions across complex enterprise environments. *CompTIA recommends a minimum of 10 years of general IT experience with at least 5 years of hands-on security experience.*
 
 This course covers all four exam domains in depth. Each domain page includes detailed tables, worked examples, exam tips, and cross-links to related domains and articles.
 
@@ -28,14 +29,14 @@ This course covers all four exam domains in depth. Each domain page includes det
 
 ## Resources
 
-- [CompTIA SecurityX (CASP+) Practice Test](/casp-plus-practice-test/) — Test your readiness across all four domains
+- [SecurityX supplementary recall bank](/casp-plus-practice-test/) and [CAS-005 numbered objective review](/securityx-cas-005-practice-test/) across all four domains
 - [Tips for Passing CompTIA Exams](/articles/tips-and-tricks-for-passing-comptia-exams/)
 - [Official CAS-005 Exam Objectives](https://www.comptia.org/certifications/securityx)
 - [Official CAS-005 objectives, version 7.0 PDF](https://lecbyo.files.cmp.optimizely.com/download/35cf5f02b73211efa0ca8e42e80f1a8f)
 - [Cybersecurity Career Playbook](/cyber-security-career-playbook-start/)
 - [CompTIA Security+ Course](/security-plus-start/) — Foundational prerequisite
 - [CompTIA CySA+ Course](/cysa-plus-start/) — Recommended prerequisite
-- [CompTIA SecurityAI+ Course](/secai-plus-start/) — Companion course for AI security
+- [CompTIA SecAI+ Course](/secai-plus-start/) — Companion course for AI security
 - [Additional Learning Resources](/recommendations/learning_resources/)
 
 -----

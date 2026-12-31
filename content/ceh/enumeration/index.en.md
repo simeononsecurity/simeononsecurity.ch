@@ -1,6 +1,7 @@
 ---
 title: "CEH v13: Enumeration"
 date: 2025-01-01
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Master enumeration for the EC-Council Certified Ethical Hacker (CEH v13) exam. Learn NetBIOS, SNMP, LDAP, SMB, and DNS enumeration with tools like enum4linux, SNMPwalk, and NBTscan."
@@ -76,6 +77,8 @@ A **DNS zone transfer** copies records from one zone and view. Delegated child z
 | **IPv6** | Whether service restrictions match the intended IPv4 policy |
 
 *Separate permission to use a service from permission to read administrative details.*
+
+**Compare intended and effective access.** An approved role grants a payroll reviewer read-only access. A supplied access report also lists inherited write access. Ask the service owner to review the inherited write access. After correction, require evidence from a test account showing a successful read and a denied write. [NIST Cybersecurity Framework access outcomes](https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf)
 
 ## Enumerate services without exposing credentials
 

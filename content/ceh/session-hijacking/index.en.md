@@ -1,6 +1,7 @@
 ---
 title: "CEH v13: Session Hijacking"
 date: 2025-01-01
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Master session hijacking for the EC-Council Certified Ethical Hacker (CEH v13) exam. Learn TCP hijacking, cookie theft, session fixation, XSS token theft, and session security defenses."
@@ -61,6 +62,8 @@ A user signs out of a shared workstation. The browser erases its cookie, yet the
 **HttpOnly** prevents direct script access to a cookie. A browser still attaches eligible cookies to requests initiated by page scripts. *Check the authorization decision on each sensitive action, even after a successful sign-in.*
 
 The [OWASP Session Management Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html) explains how to **expire a server session** and log lifecycle events without storing raw session identifiers.
+
+**Check which session limit expires first.** A fictional service allows 15 minutes of inactivity and eight hours of total session time. A session begins at 08:00 and records its latest activity at 15:58. The absolute limit expires at 16:00, before the idle deadline of 16:13. Require fresh authentication and record the reason for expiration. [OWASP session expiration guidance](https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html)
 
 ## Separate a network observation from application session reuse
 

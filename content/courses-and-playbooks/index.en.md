@@ -1,5 +1,6 @@
 ---
 title: "CompTIA, Cisco & Cybersecurity Courses and Playbooks"
+lastmod: 2026-12-31
 description: "Explore hands-on AI, incident response, cloud IAM, secure CI/CD, red team, personal security, career, and certification courses and playbooks."
 genre: ["CompTIA courses", "Cisco courses", "EC-Council courses", "ISC2 exams", "Cybersecurity careers", "Certification preparation", "Networking fundamentals", "Network security", "Ethical hacking", "Information security management"]
 tags: ["AI workflow course", "AI collaboration course", "coding agents", "red team course", "personal security course", "CompTIA", "CompTIA courses", "CompTIA certification", "CompTIA training", "CompTIA Network Plus", "CompTIA Security Plus", "CompTIA CySA Plus", "CompTIA PenTest Plus", "CompTIA CASP Plus", "CompTIA SecAI Plus", "CompTIA SecOT Plus", "Cisco", "Cisco courses", "Cisco certification", "Cisco training", "CCNA", "CCNP", "CCIE", "EC-Council", "EC-Council courses", "EC-Council certification", "EC-Council training", "CEH", "ECSA", "CHFI", "LPT", "ISC2", "ISC2 exams", "ISC2 certification", "ISC2 training", "CISSP", "CCSP", "SSCP", "Cybersecurity careers", "IT career playbook", "software development career playbook", "resume optimization"]
@@ -48,30 +49,30 @@ We offer practical skills courses, career playbooks, certification study paths, 
 
 ### CompTIA Courses
 
-**Current course editions:** The Linux+ link opens XK0-006 V8. The CySA+ link opens CS0-004 V4. The older exam codes in those two entries refer to previous editions.
+**Choose by exam code.** Match your booking to the edition listed below and use the course hub for the published objective checklist and matching review.
 
 - #### [CompTIA Network+ Course (N10-009)](/network-plus-start/)
-- #### [CompTIA A+ Course (220-1201 and 220-1202)](/a-plus-start/)
+- #### [CompTIA A+ V15 Course (220-1201 and 220-1202)](/a-plus-start/) {#comptia-a-course-220-1201-and-220-1202}
 - #### [CompTIA Security+ Course (SY0-801)](/security-plus-sy0-801-start/)
 - #### [CompTIA Security+ Course (SY0-701)](/security-plus-start/)
-- #### [CompTIA Linux+ Course (XK0-005)](/linux-plus-start/)
-- #### [CompTIA CySA+ Course (CS0-003)](/cysa-plus-start/)
+- #### [CompTIA Linux+ V8 Course (XK0-006)](/linux-plus-start/) {#comptia-linux-course-xk0-005}
+- #### [CompTIA CySA+ V4 Course (CS0-004)](/cysa-plus-start/) {#comptia-cysa-course-cs0-003}
 - #### [CompTIA PenTest+ Course (PT0-003)](/pentest-plus-start/)
-- #### [CompTIA SecurityX / CASP+ Course (CAS-005)](/casp-plus-start/)
+- #### [CompTIA SecurityX V5 Course (CAS-005)](/casp-plus-start/) {#comptia-securityx--casp-course-cas-005}
 - #### [CompTIA SecAI+ Course (CY0-001)](/secai-plus-start/)
 - #### [CompTIA SecOT+ Course (SOT-001)](/secot-plus-start/)
 
 ### Cisco Courses
 
-- #### [Cisco CCNA Course (200-301)](/ccna-start/)
+- #### [Cisco CCNA 200-301 Course (v1.1 and v2.0)](/ccna-start/) {#cisco-ccna-course-200-301}
 
 ### EC-Council Courses
 
-- #### [Certified Ethical Hacker (CEH v13) Course](/ceh-start/)
+- #### [EC-Council CEH v13 Course and Blueprint 5.0 Review](/ceh-start/) {#certified-ethical-hacker-ceh-v13-course}
 
 ### ISC2 Courses
 
-- #### [CISSP Course](/cissp-start/)
+- #### [ISC2 CISSP Course (April 2024 and April 2027)](/cissp-start/) {#cissp-course}
 
 ---
 
@@ -79,7 +80,7 @@ We offer practical skills courses, career playbooks, certification study paths, 
 
 **Current CySA+ practice:** Use the [CS0-004 V4 practice test](/cysa-plus-cs0-004-practice-test/) with the current course. The original CySA+ practice link opens the legacy CS0-003 bank.
 
-**CySA+ practice bank:** The linked questions follow legacy CS0-003. Use the CS0-004 course objectives to plan current exam study.
+**CCNA and CISSP practice:** Use the review for your test date. Cisco switches to CCNA v2.0 on February 3, 2027. ISC2 switches to its revised CISSP outline on April 15, 2027.
 
 - [CompTIA A+ Core 1 (220-1201) objective review](/a-plus-220-1201-practice-test/)
 - [CompTIA A+ Core 2 (220-1202) objective review](/a-plus-220-1202-practice-test/)
@@ -94,11 +95,11 @@ We offer practical skills courses, career playbooks, certification study paths, 
 - [CompTIA Linux+ XK0-006 Objective Review](/linux-plus-xk0-006-practice-test/)
 - [CompTIA Linux+ Practice Test](/linux-plus-practice-test/)
 - [CompTIA CySA+ CS0-004 V4 Practice Test](/cysa-plus-cs0-004-practice-test/)
-- [CompTIA CySA+ Practice Test](/cysa-plus-practice-test/)
+- [CompTIA CySA+ CS0-003 V3 Legacy Practice Test](/cysa-plus-practice-test/)
 - [CompTIA PenTest+ PT0-003 Defensive Review](/pentest-plus-pt0-003-defensive-review/)
 - [CompTIA PenTest+ Practice Test](/pentest-plus-practice-test/)
 - [CompTIA SecurityX CAS-005 Objective Review](/securityx-cas-005-practice-test/)
-- [CompTIA SecurityX (CASP+) Practice Test](/casp-plus-practice-test/)
+- [CompTIA SecurityX Supplementary Practice Test](/casp-plus-practice-test/)
 - [CompTIA SecAI+ CY0-001 Objective Review](/secai-plus-cy0-001-practice-test/)
 - [CompTIA SecAI+ Practice Test](/secai-plus-practice-test/)
 - [CompTIA SecOT+ SOT-001 Objective Review](/secot-plus-sot-001-practice-test/)

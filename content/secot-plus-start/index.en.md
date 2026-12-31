@@ -1,9 +1,10 @@
 ---
-title: "SecOT+ SOT-001 Draft Topic Guide"
+title: "CompTIA SecOT+ SOT-001 Course and Objective Review"
 date: 2025-01-01
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "A draft-based SecOT+ SOT-001 topic guide for OT safety, risk, intelligence, architecture, operations, and incident management. Check final CompTIA objectives when released."
+description: "Study six published SecOT+ SOT-001 domains with OT safety, risk, and recovery cases. Review all 31 numbered objectives."
 genre: ["CompTIA SecOT+ Course", "SOT-001 Certification", "OT Security", "Operational Technology", "Industrial Control Systems", "SCADA Security", "ICS Security", "CompTIA Certification", "Critical Infrastructure", "OT Cybersecurity"]
 tags: ["CompTIA SecOT+", "SOT-001", "OT security", "operational technology", "industrial control systems", "SCADA", "PLC", "DCS", "safety instrumented system", "ISA/IEC 62443", "NERC CIP", "MITRE ATT&CK for ICS", "OT risk management", "OT threat intelligence", "OT incident response", "Purdue model", "CompTIA certification"]
 course_landing: true
@@ -13,11 +14,11 @@ coverAlt: "Cover image for: CompTIA SecOT+ Course: Complete Study Guide for the 
 coverCaption: "Master CompTIA SecOT+ and Secure Operational Technology Environments"
 ---
 
-**SecOT+ SOT-001 is active.** CompTIA launched the exam on December 8, 2026. Use the [final exam objectives and lesson crosswalk](#final-sot-001-objective-reference) for current study. The draft introduction and table preserve the original course context.
+**SecOT+ SOT-001 is active.** CompTIA launched the exam on December 8, 2026. Start with the [published exam objectives and lesson crosswalk](#final-sot-001-objective-reference).
 
-**This is a pre-release topic guide based on draft SOT-001 objectives.** The six topic areas and weights below reflect that draft. They are subject to change. Use the lessons to practice OT safety and security concepts, then compare every topic with CompTIA's final objectives after publication. This guide does not establish exam readiness or claim final certification requirements.
+Use the six published domains below to plan study time. In each lesson, record the affected process, the safety constraint, and the evidence you would collect before approving a change.
 
-| Draft domain | Title | Draft weight |
+| Domain | Title | Exam weight |
 |--------|-------|-------------|
 | 1.0 | OT Systems and Safety Foundations | 14% |
 | 2.0 | OT Risk Management | 17% |
@@ -26,7 +27,7 @@ coverCaption: "Master CompTIA SecOT+ and Secure Operational Technology Environme
 | 5.0 | OT Security Operations | 22% |
 | 6.0 | OT Incident Management | 15% |
 
-**Exam details remain unconfirmed in the draft.** Check CompTIA's final objectives for question types, count, duration, passing score, and experience guidance before planning an exam attempt.
+**Start with process safety.** For a controller update on a production line, identify who authorizes the outage, what evidence shows the line reached a safe state, and what condition triggers rollback. Revisit those decisions in the incident and recovery lessons.
 
 ## Current Exam Status
 
@@ -34,7 +35,7 @@ SecOT+ has up to 95 multiple-choice and performance-based questions, a 90-minute
 
 ### Final SOT-001 objective reference
 
-CompTIA has published the [final SOT-001 objectives, version 2.1 PDF](https://lecbyo.files.cmp.optimizely.com/download/3ae2627223ac11f19647eae88d659b93). This final document confirms the six domain weights as 14%, 17%, 14%, 18%, 22%, and 15%, and objective ranges 1.1–1.5, 2.1–2.5, 3.1–3.4, 4.1–4.6, 5.1–5.5, and 6.1–6.6. Use this final PDF and its subordinate bullets as the exam checklist. The draft labels and historical notes above describe the source used when this guide was first assembled.
+CompTIA has published the [final SOT-001 objectives, version 2.1 PDF](https://lecbyo.files.cmp.optimizely.com/download/3ae2627223ac11f19647eae88d659b93). This final document confirms the six domain weights as 14%, 17%, 14%, 18%, 22%, and 15%, and objective ranges 1.1–1.5, 2.1–2.5, 3.1–3.4, 4.1–4.6, 5.1–5.5, and 6.1–6.6. Use this final PDF and its subordinate bullets as the exam checklist.
 
 | Final domain | Weight | Numbered objective topics |
 |---|---:|---|
@@ -53,11 +54,11 @@ The [CompTIA SecOT+ SOT-001 Objective Review](/secot-plus-sot-001-practice-test/
 
 ## Resources
 
-Use the [published SOT-001 objective reference](#final-sot-001-objective-reference) to study the active exam. The CompTIA development catalog below documents the draft stage.
+Use the [published SOT-001 objective reference](#final-sot-001-objective-reference) to study the active exam. The certification page lists current exam and booking details.
 
 - [Tips for Passing CompTIA Exams](/articles/tips-and-tricks-for-passing-comptia-exams/)
 - [CompTIA SecOT+ Practice Test](/secot-plus-practice-test/) - Test your readiness
-- [CompTIA exam objectives under development](https://www.comptia.org/en-us/resources/comptia-exam-objectives-under-development/) - Check SecOT+ status and final objectives
+- [Official CompTIA SecOT+ certification page](https://www.comptia.org/en-us/certifications/secot/)
 - [Cybersecurity Career Playbook](/cyber-security-career-playbook-start/)
 - [CompTIA Security+ Course](/security-plus-start/) - Recommended foundation
 - [CompTIA CySA+ Course](/cysa-plus-start/) - Recommended for security operations

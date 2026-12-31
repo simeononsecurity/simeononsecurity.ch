@@ -1,6 +1,7 @@
 ---
 title: "CEH v13: System Hacking"
 date: 2025-01-01
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Master system hacking for the EC-Council Certified Ethical Hacker (CEH v13) exam. Learn password cracking, Metasploit exploitation, privilege escalation, maintaining access, and clearing tracks."
@@ -75,6 +76,8 @@ You maintain access with backdoors, new accounts, or scheduled tasks. **Clearing
 A lab timeline shows a new administrator account, a gap in local logs, and continued events in the central archive. **Preserve both records** and document the gap. A collection failure or retention limit also explains missing events. Check the service history before assigning a cause.
 
 The exercise owner should reconcile each approved account change with the baseline and retain the audit trail. *Never clear security logs as routine cleanup.*
+
+**Check clock offset before declaring an evidence gap.** A workstation record shows 10:04 UTC and an archive record shows 10:00 UTC. The workstation clock was measured four minutes fast in the same interval. Keep the originals and normalize the workstation time to 10:00 on a working copy. Compare the source and unique event reference before deciding whether the records describe the same event. Keep timestamp uncertainty in the review. [OWASP logging guidance](https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html)
 
 ## Detect hidden changes against an approved baseline
 

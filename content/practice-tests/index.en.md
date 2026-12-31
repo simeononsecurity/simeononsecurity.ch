@@ -1,5 +1,6 @@
 ---
 title: "Cybersecurity Practice Tests - SimeonOnSecurity"
+lastmod: 2026-12-31
 description: "Free cybersecurity practice tests for CompTIA, Cisco, EC-Council, and ISC2 certifications. Test your skills in network security, ethical hacking, and more."
 genre: ["Cybersecurity", "practice tests", "network security", "ethical hacking", "information security"]
 tags: ["Cybersecurity", "practice tests", "network security", "ethical hacking", "information security", "certification exams", "skills assessment"]
@@ -14,7 +15,7 @@ coverCaption: ""
 
 For the current CySA+ exam, use the [CS0-004 V4 practice test](/cysa-plus-cs0-004-practice-test/). The original CySA+ listing opens the legacy CS0-003 bank.
 
-The CySA+ practice bank follows legacy CS0-003. For CS0-004 V4 instruction and the official objective checklist, start with the [CySA+ course](/cysa-plus-start/).
+For lessons and the CS0-004 V4 checklist, start with the [CySA+ course](/cysa-plus-start/). Choose CCNA and CISSP reviews by the exam date listed below.
 
 | CompTIA Certification Practice Tests          | Description                       |
 |----------------------------------------------|------------------------|
@@ -28,11 +29,11 @@ The CySA+ practice bank follows legacy CS0-003. For CS0-004 V4 instruction and t
 | [CompTIA Linux+ XK0-006 Objective Review](/linux-plus-xk0-006-practice-test/) | One scenario for each of the 29 numbered objectives. See the [Linux+ course](/linux-plus-start/). |
 | [CompTIA's Linux Plus - Practice Test](/linux-plus-practice-test)   |  Practice test for CompTIA's Linux Plus certification. |
 | [CompTIA CySA+ CS0-004 V4 Practice Test](/cysa-plus-cs0-004-practice-test/) | Original questions mapped to all 15 numbered objectives. See the [CySA+ course](/cysa-plus-start/). |
-| [CompTIA's CySA+ - Practice Test](/cysa-plus-practice-test)   |  Practice test for CompTIA's CySA+ (CS0-003) certification. |
+| [CompTIA CySA+ CS0-003 V3 Legacy Practice Test](/cysa-plus-practice-test) | Recall practice for the former CS0-003 V3 edition. |
 | [CompTIA PenTest+ PT0-003 Defensive Review](/pentest-plus-pt0-003-defensive-review/) | One defensive judgment scenario linked to each of the 26 numbered PT0-003 objectives. |
 | [CompTIA's PenTest+ - Practice Test](/pentest-plus-practice-test)   |  Practice test for CompTIA's PenTest+ (PT0-003) certification. |
 | [CompTIA SecurityX CAS-005 Objective Review](/securityx-cas-005-practice-test/) | One scenario for each of the 23 numbered CAS-005 objectives. |
-| [CompTIA's SecurityX (CASP+) - Practice Test](/casp-plus-practice-test)   |  Practice test for CompTIA's SecurityX (CAS-005) certification. |
+| [CompTIA SecurityX Supplementary Practice Test](/casp-plus-practice-test) | General recall. Use the separate CAS-005 review for numbered feedback. |
 | [CompTIA SecAI+ CY0-001 Objective Review](/secai-plus-cy0-001-practice-test/) | One scenario for each of the 15 numbered CY0-001 objectives. |
 | [CompTIA's SecAI+ - Practice Test](/secai-plus-practice-test)   |  Practice test for CompTIA's SecAI+ (CY0-001) certification. |
 | [CompTIA SecOT+ SOT-001 Objective Review](/secot-plus-sot-001-practice-test/) | One scenario for each of the 31 numbered SOT-001 objectives. |
@@ -63,23 +64,23 @@ The CySA+ practice bank follows legacy CS0-003. For CS0-004 V4 instruction and t
 ## CompTIA Certification Practice Tests
 ### [CompTIA A+ Core 1 (220-1201) objective review](/a-plus-220-1201-practice-test/)
 ### [CompTIA A+ Core 2 (220-1202) objective review](/a-plus-220-1202-practice-test/)
-### [CompTIA's A Plus - Practice Test](/a-plus-practice-test)
-### [CompTIA's Network Plus - Practice Test](/network-plus-practice-test)
+### [CompTIA's A Plus - Practice Test](/a-plus-practice-test) {#comptia}
+### [CompTIA's Network Plus - Practice Test](/network-plus-practice-test) {#comptia-1}
 ### [Security+ SY0-801 Practice Test](/security-plus-sy0-801-practice-test/)
 ### [CompTIA Security+ SY0-701 Objective Review](/security-plus-sy0-701-practice-test/)
 ### [General Security+ Practice Test](/security-plus-practice-test/)
 ### [CompTIA Linux+ XK0-006 Objective Review](/linux-plus-xk0-006-practice-test/)
-### [CompTIA's Linux Plus - Practice Test](/linux-plus-practice-test)
+### [CompTIA's Linux Plus - Practice Test](/linux-plus-practice-test) {#comptia-2}
 ### [CompTIA CySA+ CS0-004 V4 Practice Test](/cysa-plus-cs0-004-practice-test/)
-### [CompTIA's CySA+ - Practice Test](/cysa-plus-practice-test)
+### [CompTIA CySA+ CS0-003 V3 Legacy Practice Test](/cysa-plus-practice-test) {#comptia-3}
 ### [CompTIA PenTest+ PT0-003 Defensive Review](/pentest-plus-pt0-003-defensive-review/)
-### [CompTIA's PenTest+ - Practice Test](/pentest-plus-practice-test)
+### [CompTIA's PenTest+ - Practice Test](/pentest-plus-practice-test) {#comptia-4}
 ### [CompTIA SecurityX CAS-005 Objective Review](/securityx-cas-005-practice-test/)
-### [CompTIA's SecurityX (CASP+) - Practice Test](/casp-plus-practice-test)
+### [CompTIA SecurityX Supplementary Practice Test](/casp-plus-practice-test) {#comptia-5}
 ### [CompTIA SecAI+ CY0-001 Objective Review](/secai-plus-cy0-001-practice-test/)
-### [CompTIA's SecAI+ - Practice Test](/secai-plus-practice-test)
+### [CompTIA's SecAI+ - Practice Test](/secai-plus-practice-test) {#comptia-6}
 ### [CompTIA SecOT+ SOT-001 Objective Review](/secot-plus-sot-001-practice-test/)
-### [CompTIA's SecOT+ - Practice Test](/secot-plus-practice-test)
+### [CompTIA's SecOT+ - Practice Test](/secot-plus-practice-test) {#comptia-7}
 
 ## Cisco Certification Practice Tests
 ### [Cisco CCNA 200-301 v1.1 Objective Review](/ccna-v1-1-practice-test/)

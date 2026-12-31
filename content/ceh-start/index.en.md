@@ -1,10 +1,10 @@
 ---
-title: "EC-Council CEH v13: Twenty-Module Topic Guide"
+title: "EC-Council CEH v13 Course and Blueprint 5.0 Review"
 date: 2025-01-01
 toc: true
 draft: false
-description: "Study the twenty CEH curriculum modules, with a v13 AI supplement and authorized lab practice. Check the separate exam blueprint before scheduling."
-lastmod: 2026-10-10
+description: "Study 20 CEH v13 modules and nine Blueprint 5.0 exam domains. Review authorization, evidence, and controls."
+lastmod: 2026-12-31
 genre: ["CEH Course", "Certified Ethical Hacker", "Ethical Hacking", "Penetration Testing", "EC-Council Certification", "Network Security", "Web Application Security", "Malware Analysis", "Social Engineering", "Cryptography"]
 tags: ["CEH", "CEH v13", "Certified Ethical Hacker", "ethical hacking", "footprinting", "reconnaissance", "scanning", "enumeration", "system hacking", "malware", "social engineering", "denial of service", "session hijacking", "web server hacking", "SQL injection", "wireless hacking", "cloud security", "cryptography", "IoT security", "EC-Council"]
 course_landing: true
@@ -18,7 +18,7 @@ This course follows the **twenty CEH curriculum modules**. Those modules are not
 
 ## Exam Blueprint Crosswalk
 
-The CEH learning path has twenty curriculum modules. The current CEH exam blueprint groups tested material into nine domains. Use this crosswalk alongside the [EC-Council Candidate Handbook and exam blueprint](https://cert.eccouncil.org/images/doc/CEH-Handbook-v7.3.pdf). The listed percentage applies to each exam domain, not to an individual lesson. The published domain percentages total 101% because EC-Council rounds each value independently.
+The CEH learning path has twenty curriculum modules. The current CEH exam blueprint groups tested material into nine domains. Use this crosswalk alongside the [EC-Council Candidate Handbook and exam blueprint](https://cert.eccouncil.org/images/doc/CEH-Handbook-v7.3.pdf). The listed percentage applies to each exam domain, not to an individual lesson. The published domain percentages total 101%.
 
 **Check the blueprint version.** The handbook labels Blueprint 5.0 effective April 10, 2024. The table follows the displayed percentages. The handbook leaves the rounding method unspecified. Use the percentages for study planning. The v13 brochure address opens a download form. Use the [EC-Council course page](https://www.eccouncil.org/train-certify/certified-ethical-hacker-ceh/) for the public module list.
 
@@ -37,6 +37,22 @@ The CEH learning path has twenty curriculum modules. The current CEH exam bluepr
 Before booking, check the vendor blueprint version and test the objective topics within authorized labs. The linked practice bank currently has 109 questions, so use it as supplementary recall practice rather than proof of complete blueprint coverage.
 
 The [EC-Council CEH Blueprint 5.0 Defensive Review](/ceh-blueprint-5-defensive-review/) adds one scenario for each of the 9 blueprint domains. Use supplied records to check authorization, evidence and control decisions. Each domain links to a related lesson.
+
+### Review a missed defensive decision
+
+Match the domain number in your answer explanation to its lesson section. Use the full table above to continue through the remaining modules for that domain.
+
+| Domain | Review this decision |
+|---|---|
+| 1 | [Who authorizes a change in scope?](/ceh/introduction-to-ethical-hacking/#who-owns-the-decision) |
+| 2 | [How do you reconcile conflicting inventory records?](/ceh/scanning-networks/#reconcile-conflicting-inventory-records) |
+| 3 | [What does a malware analysis report establish?](/ceh/malware-threats/#read-a-malware-analysis-report) |
+| 4 | [How do you verify a changed payment instruction?](/ceh/social-engineering/#verify-a-payment-change-independently) |
+| 5 | [Where should an application enforce field access?](/ceh/hacking-web-applications/#check-the-web-api-response) |
+| 6 | [Which wireless authentication mode uses client certificates?](/ceh/hacking-wireless-networks/#distinguish-personal-and-enterprise-authentication) |
+| 7 | [What evidence shows the state of the physical process?](/ceh/iot-ot-hacking/#compare-unexpected-device-activity-with-process-evidence) |
+| 8 | [What shows a cloud access correction reached production?](/ceh/cloud-computing-threats/#separate-cspm-findings-from-automated-remediation) |
+| 9 | [Which protection follows an attachment across services?](/ceh/cryptography-and-pki/#choose-protection-for-a-traveling-employee) |
 
 ## Resources
 

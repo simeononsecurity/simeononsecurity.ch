@@ -1,7 +1,7 @@
 ---
 title: "CompTIA SecurityX (CAS-005): Security Architecture"
 date: 2025-01-01
-lastmod: 2026-12-30
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Master security architecture for the CompTIA SecurityX CAS-005 exam. Learn resilient system design, secure SDLC, Zero Trust, cloud security, IAM and PKI design, data security, and supply chain assurance."
@@ -68,6 +68,8 @@ A single point of failure ends availability. You engineer it out through redunda
 A clerk saves an order on one application node. The next request reaches another node. **Session persistence** routes repeat visits to the original node while available. A node failure still loses a draft held only in its memory.
 
 For a non-persistent worker, save the draft in a durable shared store before acknowledging the save. Stateful services also support horizontal scaling through replication or partitioning. Check consistency and recovery behavior. *After failover, the clerk should see one acknowledged order with the correct total.* Include the load balancer and shared store in the failure exercise.
+
+**Check capacity per partition (2.1).** Each of two stateful partitions has a capacity of 300 records per second. Every second, fixed routing sends 350 records to one partition and 200 to the other. The total load of 550 fits the combined nominal capacity of 600. With empty queues and no drops, the busy partition accumulates 6,000 records in two minutes. Verify load distribution and queue recovery at each partition before accepting the design. [NIST SP 800-53 Rev. 5, CP-2(2)](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf)
 
 ## Security Throughout the Systems Life Cycle
 
@@ -205,6 +207,8 @@ Use **rule-based access control** to deny entry outside approved shifts. Add con
 | **DAC** | Resource owner grants access | Sharing within a team |
 
 *ABAC is the most flexible model. It can incorporate time of day, device posture, and data classification into a single access decision. The exam may present a scenario where coarse RBAC is insufficient and ABAC is the correct answer.*
+
+**Attest effective access (2.4).** A reviewer's direct role grants read access and an inherited group grants approval. The service combines the grants, while policy assigns review and approval to different people. Hold the attestation. Trace group membership, correct the excess grant and verify read still succeeds and approval is denied. [NIST SP 800-53 Rev. 5, AC-2 and AC-5](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf)
 
 ### PKI Architecture
 

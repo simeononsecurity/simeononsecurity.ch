@@ -113,5 +113,9 @@ heading, preserve the section anchor and correct the text of referring links.
   Check separate regional or exam-language schedules where published. Label confirmed active, overlapping and retired editions.
 - Bind objectives, course pages and banks to each exam code. Label retired resources as legacy study material
   and link verified replacements where available. Label general banks by verified objective coverage.
+- When changing the supported edition, develop lesson material and practice for its objectives. Update
+  the hub title, description, opening and catalog labels to reflect what readers find. Correct obsolete
+  availability and coverage claims in place. For overlapping editions, show which study path applies
+  on each exam date. Preserve existing lesson sections and verify rendered links and heading IDs.
 - Check hub, test, both listings and inter-edition links. Preserve legacy routes by default.
   For approved URL changes, verify old and replacement paths under [rule 28](28-website-release-verification.md).

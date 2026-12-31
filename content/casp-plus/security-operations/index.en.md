@@ -1,7 +1,7 @@
 ---
 title: "CompTIA SecurityX (CAS-005): Security Operations"
 date: 2025-01-01
-lastmod: 2026-12-30
+lastmod: 2026-12-31
 toc: true
 draft: false
 description: "Master security operations for the CompTIA SecurityX CAS-005 exam. Learn SIEM analysis, vulnerability management, attack analysis and mitigations, threat hunting, threat intelligence, incident response, and digital forensics."
@@ -45,6 +45,8 @@ During a controlled check, ten distinct test events should each trigger one aler
 - **False positives** require a separate set of benign events. The ten expected matches alone give no false-positive rate.
 
 Set retention to cover the required investigation period and verify retrieval from the archive. Index event identifiers for fast lookup and restrict the index to authorized analysts. For a restricted file alert, correlate data loss prevention (DLP) records with application reads, endpoint activity and cloud security posture management (CSPM) findings. A permissive storage setting shows exposure. A recorded transfer to an unauthorized recipient changes the priority and response.
+
+**Verify retrieval of originals (4.1).** A dashboard reduces three audit records to one total. Policy requires 90 days of source record retrieval. On day 60 the archive returns only the summary. Mark the retrieval check failed. Require all three original records in their original order and verify timestamps before closing the finding. [NIST SP 800-53 Rev. 5, AU-7 and AU-11](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf)
 
 ### SOC Tiers and Models
 

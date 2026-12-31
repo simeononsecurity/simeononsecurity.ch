@@ -1,9 +1,10 @@
 ---
-title: "CompTIA A+ Course: Complete Study Guide for the 220-1201..."
+title: "CompTIA A+ V15 Course: Core 1 and Core 2"
 date: 2025-01-01
+lastmod: 2026-12-31
 toc: true
 draft: false
-description: "A CompTIA A+ topic guide for the 220-1201 Core 1 and 220-1202 Core 2 exams. Learn hardware, networking, operating systems, security, and troubleshooting. Compare lessons with the official objectives."
+description: "Study A+ V15 Core 1 and Core 2 with hardware, OS, and troubleshooting lessons and separate objective reviews."
 genre: ["CompTIA A+ Course", "IT Certification", "Hardware Fundamentals", "Operating Systems", "Network Troubleshooting", "CompTIA Certification", "IT Support", "Help Desk", "Computer Hardware", "Windows Administration"]
 tags: ["CompTIA A+", "220-1201", "220-1202", "Core 1", "Core 2", "hardware", "networking", "operating systems", "security", "troubleshooting", "mobile devices", "virtualization", "Windows", "macOS", "Linux", "malware", "operational procedures", "CompTIA certification", "IT support", "help desk"]
 course_landing: true
