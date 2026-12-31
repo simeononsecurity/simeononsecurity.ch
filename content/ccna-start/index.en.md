@@ -85,6 +85,8 @@ Record one configuration, interpretation, or verification result for each number
 
 ## Numbered 200-301 v2.0 transition crosswalk
 
+The [Cisco CCNA 200-301 v2.0 Objective Review](/ccna-v2-0-practice-test/) adds one scenario for each of the 29 numbered objectives. Use the v2.0 feedback and transition exercises for exam dates beginning February 3, 2027.
+
 Cisco starts testing **CCNA v2.0 on February 3, 2027**. Keep the v1.1 checklist above for earlier test dates. For v2.0, use the five domains and the [published v2.0 outline](https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf). The links below point to existing labs and added transition exercises. Record a lab result for configuration and troubleshooting objectives, and mark any unsupported commands or device features as unrun.
 
 ### 1. Network Infrastructure and Connectivity (25%)

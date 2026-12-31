@@ -37,6 +37,7 @@ The CySA+ practice bank follows legacy CS0-003. For CS0-004 V4 instruction and t
 | Cisco Certification Practice Tests           | Description                       |
 |----------------------------------------------|------------------------|
 | [Cisco CCNA 200-301 v1.1 Objective Review](/ccna-v1-1-practice-test/) | One scenario for each of the 53 numbered v1.1 objectives. Verify your test date with Cisco. |
+| [Cisco CCNA 200-301 v2.0 Objective Review](/ccna-v2-0-practice-test/) | One scenario for each of the 29 numbered v2.0 objectives. Cisco starts testing v2.0 on February 3, 2027. |
 | [Cisco's CCNA - Practice Test](/ccna-practice-test)             |  Practice test for Cisco's CCNA certification. |
 
 | EC-Council Certification Practice Tests      |  Description                      |
@@ -72,6 +73,7 @@ The CySA+ practice bank follows legacy CS0-003. For CS0-004 V4 instruction and t
 
 ## Cisco Certification Practice Tests
 ### [Cisco CCNA 200-301 v1.1 Objective Review](/ccna-v1-1-practice-test/)
+### [Cisco CCNA 200-301 v2.0 Objective Review](/ccna-v2-0-practice-test/)
 ### [Cisco's CCNA - Practice Test](/ccna-practice-test)
 
 
